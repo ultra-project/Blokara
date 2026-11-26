@@ -5,7 +5,7 @@ import { findRecipe, smeltResult, fuelValue, breakTime, canHarvest, blockDrops }
 import { getItem, ITEMS } from '../src/items/items.js';
 import { Inventory } from '../src/items/Inventory.js';
 import { BLOCK } from '../src/world/blocks.js';
-import recipes from '../src/data/recipes.json' with { type: 'json' };
+import { RECIPES as recipes } from '../src/gameplay/crafting.js';
 
 const g3 = (...cells) => cells.map((c) => c ?? null);
 
