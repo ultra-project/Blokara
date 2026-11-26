@@ -1,1 +1,18 @@
-{"tags":{},"shaped":[],"shapeless":[],"smelting":[],"fuels":{}}
+{
+ "tags": {},
+ "shaped": [
+  { "pattern": ["BBB"], "key": { "B": "ble" }, "result": { "id": "pain", "count": 1 } },
+  { "pattern": ["CCC"], "key": { "C": "canne_a_sucre" }, "result": { "id": "papier", "count": 3 } },
+  { "pattern": ["BBB", "BBB", "BBB"], "key": { "B": "ble" }, "result": { "id": "botte_foin", "count": 1 } }
+ ],
+ "shapeless": [
+  { "ingredients": ["canne_a_sucre"], "result": { "id": "sucre", "count": 1 } },
+  { "ingredients": ["papier", "papier", "papier", "cuir"], "result": { "id": "livre", "count": 1 } },
+  { "ingredients": ["botte_foin"], "result": { "id": "ble", "count": 9 } },
+  { "ingredients": ["os"], "result": { "id": "poudre_os", "count": 3 } }
+ ],
+ "smelting": [
+  { "input": "pomme_de_terre", "result": "pomme_de_terre_cuite" }
+ ],
+ "fuels": {}
+}

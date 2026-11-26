@@ -2,7 +2,8 @@ import { Chunk } from './Chunk.js';
 import { TerrainGenerator } from './TerrainGenerator.js';
 import { WorkerPool } from './WorkerPool.js';
 import { PAD, paddedIndex } from './mesher.js';
-import { LightEngine, EDGE_XM, EDGE_XP, EDGE_ZM, EDGE_ZP } from './light.js';
+import { LightEngine, OPACITY, EMISSION, EDGE_XM, EDGE_XP, EDGE_ZM, EDGE_ZP } from './light.js';
+import { Simulation } from './simulation.js';
 import { isSolid, BLOCK } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y, blockIndex } from './constants.js';
 import { createTerrainMaterial } from '../render/TerrainMaterial.js';
@@ -14,26 +15,39 @@ import { createWaterMaterial } from '../render/WaterMaterial.js';
  * voisins -> maillage (worker) -> déchargement + sauvegarde.
  * Lumière : voir light.js. Chaque chunk garde son tableau de lumière ; `getSkyLight` et
  * `getBlockLight` donnent les valeurs affichées.
+ * Simulation : voir simulation.js. `update` fait avancer les ticks (20/s) ; chaque `setBlock`
+ * prévient la simulation (voisins, liquides, gravité). Les blocs changés PAR la simulation sont
+ * sauvegardés comme ceux du joueur, mais leurs chunks ne sont remaillés qu'une fois par
+ * SIM_REMESH_MS au plus (`simDirty`), au lieu d'une fois par bloc.
  */
 
 // Temps maximal consacré par image au raccord de la lumière des chunks qui arrivent (ms).
 const STITCH_BUDGET_MS = 3;
+// Délai minimal entre deux remaillages d'un même chunk demandés par la simulation (ms).
+const SIM_REMESH_MS = 150;
 
 export class World {
-  constructor(scene, { seed, renderDistance, storage, savedChunks }) {
+  /**
+   * `pool` et `materials` peuvent être fournis (tests sans navigateur : pas de workers ni de shaders).
+   */
+  constructor(scene, { seed, renderDistance, storage, savedChunks, pool, materials }) {
     this.scene = scene;
     this.seed = seed;
     this.renderDistance = renderDistance;
     this.storage = storage;
     this.savedChunks = savedChunks ?? new Set(); // chunks présents sur disque
     this.generator = new TerrainGenerator(seed); // fil principal : hauteurs et biomes seulement
-    this.pool = new WorkerPool(seed);
+    this.pool = pool ?? new WorkerPool(seed);
     this.chunks = new Map();
     this.unsaved = new Map(); // chunks modifiés pas encore écrits (y compris déchargés)
-    this.materials = { solid: createTerrainMaterial(), water: createWaterMaterial() };
+    this.materials = materials ?? { solid: createTerrainMaterial(), water: createWaterMaterial() };
     this.center = null;
     this.wanted = [];
     this.urgent = new Set(); // chunks à remailler en priorité (bloc posé/cassé)
+    this.simDirty = new Set(); // chunks changés par la simulation : remaillage groupé
+    this.simulation = new Simulation(this, { seed, simDistance: Math.min(renderDistance ?? 8, 8) });
+    // Cache du dernier chunk lu par getBlock (les lectures sont très locales).
+    this._gc = null; this._gcx = 0; this._gcz = 0;
     this.light = new LightEngine((cx, cz) => this.chunks.get(this.key(cx, cz)));
     this.meshJobs = 0; // nombre de maillages lancés (diagnostic)
     this.toStitch = []; // chunks dont la lumière doit encore être raccordée à celle des voisins
@@ -52,9 +66,25 @@ export class World {
   getBlock(wx, wy, wz) {
     if (wy < MIN_Y || wy > MAX_Y) return BLOCK.AIR;
     const cx = Math.floor(wx / S), cz = Math.floor(wz / S);
-    const chunk = this.chunks.get(this.key(cx, cz));
-    if (!chunk || !chunk.ready) return BLOCK.AIR;
+    let chunk = this._gc;
+    if (!chunk || cx !== this._gcx || cz !== this._gcz) {
+      chunk = this.chunks.get(this.key(cx, cz));
+      if (!chunk || !chunk.ready) return BLOCK.AIR;
+      this._gc = chunk; this._gcx = cx; this._gcz = cz;
+    }
     return chunk.data[blockIndex(wx - cx * S, wy, wz - cz * S)];
+  }
+
+  /** À appeler quand l'ensemble des chunks change (chargement, déchargement). */
+  invalidateChunkCache() {
+    this._gc = null;
+    this.light.invalidateCache();
+    this.simulation.invalidateCache();
+  }
+
+  /** Programme un tick du bloc en (x, y, z) dans `delay` ticks de jeu (20 par seconde). */
+  scheduleTick(wx, wy, wz, delay = 1) {
+    return this.simulation.scheduleTick(wx, wy, wz, delay);
   }
 
   isChunkReadyAt(wx, wz) {
@@ -67,25 +97,34 @@ export class World {
     const chunk = this.getChunk(cx, cz);
     if (!chunk || !chunk.ready) return false;
     const lx = wx - cx * S, lz = wz - cz * S;
+    const old = chunk.data[blockIndex(lx, wy, lz)];
+    if (old === id) return true;
     chunk.setLocal(lx, wy, lz, id);
     this.unsaved.set(chunk.cx + ',' + chunk.cz, chunk);
-    this.urgent.add(chunk);
+    // Bloc changé par le joueur : remaillage immédiat. Par la simulation : groupé (voir update).
+    const remesh = this.simulation.ticking ? this.simDirty : this.urgent;
+    remesh.add(chunk);
     // Lumière : retrait puis re-propagation autour du bloc, tout de suite (travail borné par la
-    // portée de 15 blocs), pour que l'API et le prochain maillage soient à jour.
-    const t0 = performance.now();
-    this.light.invalidateCache();
-    this.light.onBlockChanged(wx, wy, wz, id);
-    this.flushLight(true);
-    this.lightStats.editMs += performance.now() - t0;
-    this.lightStats.editCount++;
+    // portée de 15 blocs), pour que l'API et le prochain maillage soient à jour. Inutile si le
+    // nouveau bloc laisse passer et émet autant de lumière que l'ancien (niveau d'eau, âge d'une culture…).
+    if (OPACITY[old] !== OPACITY[id] || EMISSION[old] !== EMISSION[id]) {
+      const t0 = performance.now();
+      this.light.invalidateCache();
+      this.light.onBlockChanged(wx, wy, wz, id);
+      this.flushLight(remesh);
+      this.lightStats.editMs += performance.now() - t0;
+      this.lightStats.editCount++;
+    }
     // Les voisins touchés (faces de bord + occlusion ambiante) sont remaillés aussi.
     const xs = [0, lx === 0 ? -1 : lx === S - 1 ? 1 : 0];
     const zs = [0, lz === 0 ? -1 : lz === S - 1 ? 1 : 0];
     for (const dx of xs) for (const dz of zs) {
       if (!dx && !dz) continue;
       const n = this.getChunk(cx + dx, cz + dz);
-      if (n?.ready) { n.version++; this.urgent.add(n); }
+      if (n?.ready) { n.version++; remesh.add(n); }
     }
+    // Simulation : voisins prévenus, liquides et sable réveillés.
+    this.simulation.onBlockChanged(wx, wy, wz, old, id);
     return true;
   }
 
@@ -103,8 +142,12 @@ export class World {
     return this.light.getBlockLight(wx, wy, wz);
   }
 
-  /** Les chunks dont la lumière vient de changer (et leurs voisins touchés au bord) sont à remailler. */
+  /**
+   * Les chunks dont la lumière vient de changer (et leurs voisins touchés au bord) sont à remailler.
+   * `urgent` : false, true (file prioritaire) ou l'ensemble où les inscrire (`urgent`, `simDirty`).
+   */
   flushLight(urgent) {
+    const target = urgent === true ? this.urgent : urgent || null;
     const dirty = this.light.dirty;
     if (dirty.size === 0) return;
     const remesh = new Set();
@@ -124,7 +167,7 @@ export class World {
     for (const chunk of remesh) {
       if (!chunk?.ready) continue;
       chunk.version++;
-      if (urgent) this.urgent.add(chunk);
+      if (target) target.add(chunk);
     }
   }
 
@@ -169,7 +212,18 @@ export class World {
     }
 
     this.stitchPending();
+    this.simulation.update();
 
+    // Chunks changés par la simulation : au plus un remaillage par SIM_REMESH_MS et par chunk.
+    if (this.simDirty.size) {
+      const now = performance.now();
+      for (const chunk of this.simDirty) {
+        if (now - (chunk.simMeshedAt ?? 0) < SIM_REMESH_MS) continue;
+        chunk.simMeshedAt = now;
+        this.simDirty.delete(chunk);
+        this.urgent.add(chunk);
+      }
+    }
     // Priorité aux chunks modifiés par le joueur.
     for (const chunk of this.urgent) {
       if (!chunk.ready || this.tryMesh(chunk) || !this.chunks.has(this.key(chunk.cx, chunk.cz))) this.urgent.delete(chunk);
@@ -181,7 +235,7 @@ export class World {
       if (this.pool.busy >= maxInFlight) break;
       const chunk = this.chunks.get(w.key);
       if (!chunk) this.requestData(w.cx, w.cz);
-      else if (w.dist <= this.renderDistance) this.tryMesh(chunk);
+      else if (w.dist <= this.renderDistance && !this.simDirty.has(chunk)) this.tryMesh(chunk);
     }
   }
 
@@ -223,8 +277,9 @@ export class World {
     }
     if (this.chunks.get(key) !== chunk) return; // déchargé entre-temps
     chunk.setData(data, light);
-    this.light.invalidateCache();
+    this.invalidateChunkCache();
     this.toStitch.push(chunk);
+    this.simulation.onChunkReady(chunk);
     if (pendingEdit) {
       chunk.modified = true;
       this.unsaved.set(key, chunk);
@@ -276,7 +331,8 @@ export class World {
       chunk.dispose();
       this.chunks.delete(key);
       this.urgent.delete(chunk);
-      this.light.invalidateCache();
+      this.simDirty.delete(chunk);
+      this.invalidateChunkCache();
       // Un chunk modifié reste dans `unsaved` jusqu'à la prochaine sauvegarde.
     }
   }
