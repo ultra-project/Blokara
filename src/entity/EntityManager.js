@@ -155,6 +155,22 @@ export class EntityManager {
   /** Les créatures qui se chevauchent s'écartent doucement. */
   separate() {
     const mobs = this.mobs;
+    // Le joueur est un obstacle fixe : aucune créature ne reste plantée dans sa boîte.
+    const pl = this.player;
+    if (pl && !pl.dead) {
+      for (const m of mobs) {
+        if (m.dead || m.frozen) continue;
+        const dx = m.position.x - pl.position.x, dz = m.position.z - pl.position.z;
+        const min = (m.spec.width + (pl.width ?? 0.6)) / 2 + (m.hostile ? 0.7 : 0.05);
+        const d = Math.hypot(dx, dz);
+        if (d >= min) continue;
+        const dy = m.position.y - pl.position.y;
+        if (dy > (pl.height ?? 1.8) || dy < -m.spec.height) continue;
+        const nx = d > 0.01 ? dx / d : 1, nz = d > 0.01 ? dz / d : 0;
+        m.body.velocity.x += nx * (min - d) * 6;
+        m.body.velocity.z += nz * (min - d) * 6;
+      }
+    }
     for (let i = 0; i < mobs.length; i++) {
       const a = mobs[i];
       if (a.dead || a.frozen) continue;

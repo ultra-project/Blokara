@@ -291,6 +291,19 @@ test('physique : chute, appui au sol, distance de chute et mur', () => {
   assert.ok(b2.hitWall);
 });
 
+test('physique : flottaison dans l\'eau', () => {
+  // Bassin de 3 blocs de profondeur (eau de Y = 1 à 3, fond à Y = 0).
+  const world = makeWorld({ floor: PIERRE });
+  for (let x = -3; x <= 3; x++) for (let z = -3; z <= 3; z++) for (let y = 1; y <= 3; y++) world.set(x, y, z, EAU);
+  const reader = new BlockReader(world);
+  const body = new Body(0.9, 1.4);
+  body.position.set(0.5, 1, 0.5); // posée au fond
+  for (let i = 0; i < 200; i++) body.step(reader);
+  assert.ok(body.inWater);
+  assert.ok(body.position.y > 2.2 && body.position.y < 3.6, `flotte près de la surface (y = ${body.position.y.toFixed(2)})`);
+  assert.ok(body.position.y + body.height > 4, 'la tête dépasse de l\'eau');
+});
+
 // --- Gestionnaire complet (sans rendu) -------------------------------------------------
 
 function makeManager(world, playerProps = {}) {
@@ -330,6 +343,20 @@ test('combat : dégâts, invulnérabilité 0,5 s, recul, mort et butin', () => {
   run(entities, 1.2);
   assert.equal(entities.mobs.length, 0);
   assert.ok(entities.items.some((it) => it.stack.id === 'boeuf_cru'), 'butin lâché à la mort');
+});
+
+test('chunks non chargés : la créature gèle, et ne sort pas de la zone chargée', () => {
+  const world = makeWorld();
+  world.isChunkReadyAt = (x) => x < 16;
+  const { entities } = makeManager(world, { mode: 'creatif' });
+  const frozen = entities.spawnMob('vache', 20.5, 5, 0.5); // en l'air dans un chunk absent
+  const walker = entities.spawnMob('cochon', 13.5, 1, 0.5);
+  walker.goals.goals.length = 0;
+  walker.navigateTo(22, 1, 0, 3);
+  run(entities, 5);
+  assert.ok(frozen.frozen);
+  assert.equal(frozen.position.y, 5, 'ne tombe pas dans le vide');
+  assert.ok(walker.position.x > 15 && walker.position.x < 16, `arrêté à la frontière (x = ${walker.position.x.toFixed(2)})`);
 });
 
 test('visée : pickEntity retourne la créature vivante la plus proche sur le rayon', () => {

@@ -34,7 +34,7 @@ const ICONS = {
   flesh: ['........', '.##.#...', '#+###...', '.#-###..', '.###-##.', '..#####.', '...#.#..', '........'],
   leather: ['.#.##.#.', '########', '.#++++#.', '.#+###-.', '.#+###-.', '########', '.#.--.#.', '........'],
   feather: ['.....##.', '....#+#.', '...#+#..', '..#+#...', '.-##....', '.-#.....', '-.......', '........'],
-  bone: ['.....#.#', '.....##.', '....#+#.', '...#+...', '..#+....', '###.....', '.##.....', '#.#.....'],
+  bone: ['.....#.#', '.....###', '....#+..', '...#+...', '..#+....', '###.....', '#.#.....', '........'],
   arrow: ['.....###', '......##', '.....h.#', '....h...', '...h....', '.+h.....', '++......', '.+......'],
   string: ['.##.....', '#..#....', '#...#...', '.#...#..', '..#..#..', '...##.#.', '.......#', '........'],
   stick: ['......#.', '.....#..', '....#...', '...#....', '..#.....', '.#......', '#.......', '........'],
@@ -94,10 +94,38 @@ function blockGeometry(num) {
     for (let k = 0; k < 4; k++) colors.set([c.r, c.g, c.b], (f * 4 + k) * 3);
   }
   geo.setAttribute('color', new THREE.BufferAttribute(colors, 3));
+  softenNormals(geo);
   geometries.set(num, geo);
   return geo;
 }
 let spriteGeo = null;
+
+/** Normales tirées vers le haut : un petit objet reste lisible quelle que soit sa rotation face au soleil. */
+function softenNormals(geo) {
+  const n = geo.attributes.normal;
+  const v = new THREE.Vector3();
+  for (let i = 0; i < n.count; i++) {
+    v.fromBufferAttribute(n, i).multiplyScalar(0.45);
+    v.y += 0.9;
+    v.normalize();
+    n.setXYZ(i, v.x, v.y, v.z);
+  }
+}
+
+/** Sprite plat à deux faces (deux quadrilatères dos à dos, éclairés comme une surface tournée vers le ciel). */
+function spriteGeometry() {
+  const front = new THREE.PlaneGeometry(0.4, 0.4);
+  const geo = new THREE.BufferGeometry();
+  const pos = front.attributes.position.array, uv = front.attributes.uv.array;
+  geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array([...pos, ...pos]), 3));
+  geo.setAttribute('uv', new THREE.BufferAttribute(new Float32Array([...uv, ...uv]), 2));
+  const normals = new Float32Array(8 * 3);
+  for (let i = 0; i < 8; i++) { normals[i * 3] = 0; normals[i * 3 + 1] = 0.9; normals[i * 3 + 2] = i < 4 ? 0.43 : -0.43; }
+  geo.setAttribute('normal', new THREE.BufferAttribute(normals, 3));
+  const idx = [...front.index.array];
+  geo.setIndex([...idx, ...idx.map((_, k) => 4 + idx[k - (k % 3) + [0, 2, 1][k % 3]])]);
+  return geo;
+}
 
 // Matériaux partagés, un par niveau de luminosité (les objets s'assombrissent dans les grottes).
 const materials = new Map();
@@ -166,10 +194,10 @@ export class ItemEntity {
         );
         mesh.position.set(i * 0.07 - (copies - 1) * 0.035, i * 0.06, i === 1 ? 0.08 : i === 2 ? -0.07 : 0);
       } else {
-        spriteGeo ??= new THREE.PlaneGeometry(0.4, 0.4);
+        spriteGeo ??= spriteGeometry();
         const item = this.item ?? { key: '?', icon: null };
         mesh = new THREE.Mesh(spriteGeo, material(item.key, this.lightLevel, () => new THREE.MeshLambertMaterial({
-          map: iconTexture(item), alphaTest: 0.5, side: THREE.DoubleSide,
+          map: iconTexture(item), alphaTest: 0.5,
         })));
         mesh.position.set(0, 0.06 + i * 0.03, i * 0.04);
       }

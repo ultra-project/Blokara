@@ -212,10 +212,10 @@ export class MeleeGoal extends ChaseGoal {
     m.lookAtPlayer();
     if (dist < 2.5 && Math.abs(dy) < 1.3) {
       m.stopNav();
-      if (dist > 0.75) m.steer(dx, dz, m.spec.runSpeed);
+      if (dist > 1.5) m.steer(dx, dz, m.spec.runSpeed); // à portée de bras, sans coller au joueur
       else m.faceToward(dx, dz);
     } else this.chase(dist);
-    const reach = (m.spec.width + (t.width ?? 0.6)) / 2 + 0.6;
+    const reach = (m.spec.width + (t.width ?? 0.6)) / 2 + 1.3;
     if (m.attackCooldown <= 0 && dist < reach && dy > -m.spec.height && dy < (t.height ?? 1.8)) {
       m.attackCooldown = m.spec.attackInterval;
       m.attackAnim = 1;

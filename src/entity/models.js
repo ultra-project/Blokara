@@ -33,12 +33,14 @@ const grain = (p, s = 0) => hash(Math.round(p.mx * 64), Math.round(p.my * 64), M
 
 // --- Atlas ----------------------------------------------------------------------
 const ATLAS = 128;
+const EMISSIVE = 1.6;          // intensité émissive du matériau
+const GLOW = 1;                // pixels lumineux (yeux)
+const FILL = 0.22 / EMISSIVE;   // lueur minimale du reste du corps
 
 class Atlas {
   constructor() {
     this.color = new Uint8Array(ATLAS * ATLAS * 4);
     this.glow = new Uint8Array(ATLAS * ATLAS * 4);
-    this.hasGlow = false;
     this.x = 0; this.y = 0; this.rowH = 0;
   }
 
@@ -57,12 +59,12 @@ class Atlas {
     this.color[i + 1] = Math.max(0, Math.min(255, c[1]));
     this.color[i + 2] = Math.max(0, Math.min(255, c[2]));
     this.color[i + 3] = 255;
-    if (c[3]) {
-      this.hasGlow = true;
-      this.glow[i] = this.color[i] * c[3];
-      this.glow[i + 1] = this.color[i + 1] * c[3];
-      this.glow[i + 2] = this.color[i + 2] * c[3];
-    }
+    // Texture émissive : les pixels lumineux (yeux) à pleine intensité, le reste à peine, pour que la
+    // créature ne soit jamais une silhouette noire (faces à contre-jour la nuit, grottes).
+    const k = c[3] ? GLOW : FILL;
+    this.glow[i] = this.color[i] * k;
+    this.glow[i + 1] = this.color[i + 1] * k;
+    this.glow[i + 2] = this.color[i + 2] * k;
     this.glow[i + 3] = 255;
   }
 
@@ -202,11 +204,11 @@ function cochon() {
 }
 
 function mouton() {
-  const wool = rgb(0xece6d6), face = rgb(0x363030), muzzle = rgb(0x5a504c), hoof = rgb(0x1c1818);
+  const wool = rgb(0xf6f1e4), face = rgb(0x363030), muzzle = rgb(0x5a504c), hoof = rgb(0x1c1818);
   const fleece = (p) => {
     // Boucles : petites taches claires et sombres.
     const n = vnoise(p.mx * 9, p.my * 9, p.mz * 9, 31);
-    return mul(wool, n > 0.62 ? 1.04 : n < 0.36 ? 0.84 : 0.94);
+    return mul(wool, n > 0.62 ? 1.0 : n < 0.36 ? 0.86 : 0.94);
   };
   const legSpec = { size: [0.16, 0.5, 0.16], center: [0, -0.25, 0], paint: (p) => (p.y < -0.18 ? hoof : p.y > 0.12 ? fleece(p) : face) };
   return {
@@ -409,7 +411,7 @@ function prepare(type) {
   entry = {
     def, geos,
     map: atlas.texture(atlas.color),
-    glow: atlas.hasGlow ? atlas.texture(atlas.glow) : null,
+    glow: atlas.texture(atlas.glow),
   };
   cache.set(type, entry);
   return entry;
@@ -421,12 +423,9 @@ function prepare(type) {
  */
 export function buildModel(type) {
   const { def, geos, map, glow } = prepare(type);
-  const material = new THREE.MeshLambertMaterial({ map });
-  if (glow) {
-    material.emissiveMap = glow;
-    material.emissive = new THREE.Color(0xffffff);
-    material.emissiveIntensity = 1.6;
-  }
+  const material = new THREE.MeshLambertMaterial({
+    map, emissiveMap: glow, emissive: new THREE.Color(0xffffff), emissiveIntensity: EMISSIVE,
+  });
   const group = new THREE.Group();
   const parts = {};
   for (const part of def.parts) {

@@ -386,7 +386,7 @@ export class Mob {
     // Teinte : lumière ambiante, éclair rouge quand touchée, lueur du feu.
     this.shownLight += (this.light - this.shownLight) * Math.min(1, dt * 4);
     const c = model.material.color;
-    c.setScalar(0.22 + 0.78 * this.shownLight);
+    c.setScalar(0.22 + 0.9 * this.shownLight);
     if (this.flash > 0 || this.dead) c.multiply(HURT_TINT).multiplyScalar(1.25);
     else if (this.fireTime > 0) c.lerp(FIRE_TINT, 0.5 + Math.sin(time * 20 + this.id) * 0.15);
     this.renderFlames(time);
@@ -400,7 +400,7 @@ export class Mob {
     }
     if (!this.flames) {
       this.flames = new THREE.Group();
-      for (let i = 0; i < 5; i++) {
+      for (let i = 0; i < 9; i++) {
         const f = new THREE.Mesh(FLAME_GEO, i % 2 ? FLAME_MAT_A : FLAME_MAT_B);
         f.userData.seed = i * 2.1 + this.id;
         this.flames.add(f);
@@ -413,8 +413,8 @@ export class Mob {
       const s = f.userData.seed;
       const life = (time * 1.6 + s * 0.37) % 1; // chaque flamme monte puis renaît
       const a = s * 2.4 + Math.floor(time * 1.6 + s * 0.37) * 1.9;
-      f.position.set(Math.cos(a) * w * 0.42, h * (0.25 + 0.8 * life) + 0.1, Math.sin(a) * w * 0.42);
-      f.scale.set(1 - life * 0.6, 1.2 + Math.sin(time * 30 + s) * 0.4, 1 - life * 0.6);
+      f.position.set(Math.cos(a) * w * 0.6, h * (0.1 + 0.95 * life) + 0.1, Math.sin(a) * w * 0.6);
+      f.scale.set(1.3 - life * 0.9, 1.5 + Math.sin(time * 30 + s) * 0.5, 1.3 - life * 0.9);
       f.rotation.y = time * 3 + s;
     }
   }
