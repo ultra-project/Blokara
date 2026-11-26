@@ -625,6 +625,44 @@
     "side": "#8f4634",
     "bottom": "#7f3d2d"
    }
+  },
+  {
+   "num": 35,
+   "id": "blokara:torche",
+   "key": "torche",
+   "pattern": "none",
+   "layer": "cutout",
+   "model": "torch",
+   "collision": false,
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 14,
+   "gravity": false,
+   "colors": {
+    "top": "#ffd36a",
+    "side": "#7a5230",
+    "bottom": "#7a5230"
+   }
+  },
+  {
+   "num": 36,
+   "id": "blokara:laine_blanche",
+   "key": "laine_blanche",
+   "pattern": "none",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eeeeea",
+    "side": "#e6e6e2",
+    "bottom": "#dcdcd8"
+   }
   }
  ]
 }

@@ -23,7 +23,8 @@ for (const b of data.blocks) {
   const def = {
     ...b,
     name: b.key,
-    solid: layer === 'opaque' || layer === 'cutout',
+    // `collision: false` (torche…) : on traverse le bloc. Sinon : opaque et découpé sont solides.
+    solid: b.collision === false ? false : layer === 'opaque' || layer === 'cutout',
     transparent: layer !== 'opaque',
     liquid: layer === 'liquid' || layer === 'lava',
     patternId: PATTERN[b.pattern],
@@ -41,6 +42,9 @@ export const DATA_VERSION = data.dataVersion;
 
 /** Blocs disponibles dans la palette créative (tout sauf air et liquides). */
 export const PLACEABLE = BLOCK_DEFS.filter((d) => d && d.num !== 0 && !d.liquid).map((d) => d.num);
+
+/** Numéro d'un bloc à partir de sa clé ("pierre") ; undefined si ce n'est pas un bloc. */
+export const BLOCK_BY_KEY = Object.fromEntries(BLOCK_DEFS.filter(Boolean).map((d) => [d.key, d.num]));
 
 /** Barre d'action par défaut (9 emplacements). */
 export const DEFAULT_HOTBAR = [

@@ -1,0 +1,716 @@
+{
+ "items": [
+  {
+   "key": "pioche_bois",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pioche",
+    "tier": "bois",
+    "level": 0,
+    "durability": 59,
+    "speed": 2,
+    "damage": 2,
+    "attackSpeed": 1.2
+   },
+   "icon": {
+    "shape": "pickaxe",
+    "color": "#a0783c"
+   }
+  },
+  {
+   "key": "pelle_bois",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pelle",
+    "tier": "bois",
+    "level": 0,
+    "durability": 59,
+    "speed": 2,
+    "damage": 2.5,
+    "attackSpeed": 1.0
+   },
+   "icon": {
+    "shape": "shovel",
+    "color": "#a0783c"
+   }
+  },
+  {
+   "key": "hache_bois",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "hache",
+    "tier": "bois",
+    "level": 0,
+    "durability": 59,
+    "speed": 2,
+    "damage": 7,
+    "attackSpeed": 0.8
+   },
+   "icon": {
+    "shape": "axe",
+    "color": "#a0783c"
+   }
+  },
+  {
+   "key": "houe_bois",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "houe",
+    "tier": "bois",
+    "level": 0,
+    "durability": 59,
+    "speed": 2,
+    "damage": 1,
+    "attackSpeed": 1.0
+   },
+   "icon": {
+    "shape": "hoe",
+    "color": "#a0783c"
+   }
+  },
+  {
+   "key": "epee_bois",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "epee",
+    "tier": "bois",
+    "level": 0,
+    "durability": 59,
+    "speed": 2,
+    "damage": 4,
+    "attackSpeed": 1.6
+   },
+   "icon": {
+    "shape": "sword",
+    "color": "#a0783c"
+   }
+  },
+  {
+   "key": "pioche_pierre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pioche",
+    "tier": "pierre",
+    "level": 1,
+    "durability": 131,
+    "speed": 4,
+    "damage": 3,
+    "attackSpeed": 1.2
+   },
+   "icon": {
+    "shape": "pickaxe",
+    "color": "#8a8a8a"
+   }
+  },
+  {
+   "key": "pelle_pierre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pelle",
+    "tier": "pierre",
+    "level": 1,
+    "durability": 131,
+    "speed": 4,
+    "damage": 3.5,
+    "attackSpeed": 1.0
+   },
+   "icon": {
+    "shape": "shovel",
+    "color": "#8a8a8a"
+   }
+  },
+  {
+   "key": "hache_pierre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "hache",
+    "tier": "pierre",
+    "level": 1,
+    "durability": 131,
+    "speed": 4,
+    "damage": 9,
+    "attackSpeed": 0.8
+   },
+   "icon": {
+    "shape": "axe",
+    "color": "#8a8a8a"
+   }
+  },
+  {
+   "key": "houe_pierre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "houe",
+    "tier": "pierre",
+    "level": 1,
+    "durability": 131,
+    "speed": 4,
+    "damage": 1,
+    "attackSpeed": 2.0
+   },
+   "icon": {
+    "shape": "hoe",
+    "color": "#8a8a8a"
+   }
+  },
+  {
+   "key": "epee_pierre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "epee",
+    "tier": "pierre",
+    "level": 1,
+    "durability": 131,
+    "speed": 4,
+    "damage": 5,
+    "attackSpeed": 1.6
+   },
+   "icon": {
+    "shape": "sword",
+    "color": "#8a8a8a"
+   }
+  },
+  {
+   "key": "pioche_fer",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pioche",
+    "tier": "fer",
+    "level": 2,
+    "durability": 250,
+    "speed": 6,
+    "damage": 4,
+    "attackSpeed": 1.2
+   },
+   "icon": {
+    "shape": "pickaxe",
+    "color": "#d8d8d8"
+   }
+  },
+  {
+   "key": "pelle_fer",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pelle",
+    "tier": "fer",
+    "level": 2,
+    "durability": 250,
+    "speed": 6,
+    "damage": 4.5,
+    "attackSpeed": 1.0
+   },
+   "icon": {
+    "shape": "shovel",
+    "color": "#d8d8d8"
+   }
+  },
+  {
+   "key": "hache_fer",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "hache",
+    "tier": "fer",
+    "level": 2,
+    "durability": 250,
+    "speed": 6,
+    "damage": 9,
+    "attackSpeed": 0.9
+   },
+   "icon": {
+    "shape": "axe",
+    "color": "#d8d8d8"
+   }
+  },
+  {
+   "key": "houe_fer",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "houe",
+    "tier": "fer",
+    "level": 2,
+    "durability": 250,
+    "speed": 6,
+    "damage": 1,
+    "attackSpeed": 3.0
+   },
+   "icon": {
+    "shape": "hoe",
+    "color": "#d8d8d8"
+   }
+  },
+  {
+   "key": "epee_fer",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "epee",
+    "tier": "fer",
+    "level": 2,
+    "durability": 250,
+    "speed": 6,
+    "damage": 6,
+    "attackSpeed": 1.6
+   },
+   "icon": {
+    "shape": "sword",
+    "color": "#d8d8d8"
+   }
+  },
+  {
+   "key": "pioche_or",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pioche",
+    "tier": "or",
+    "level": 0,
+    "durability": 32,
+    "speed": 12,
+    "damage": 2,
+    "attackSpeed": 1.2
+   },
+   "icon": {
+    "shape": "pickaxe",
+    "color": "#f2cf3a"
+   }
+  },
+  {
+   "key": "pelle_or",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pelle",
+    "tier": "or",
+    "level": 0,
+    "durability": 32,
+    "speed": 12,
+    "damage": 2.5,
+    "attackSpeed": 1.0
+   },
+   "icon": {
+    "shape": "shovel",
+    "color": "#f2cf3a"
+   }
+  },
+  {
+   "key": "hache_or",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "hache",
+    "tier": "or",
+    "level": 0,
+    "durability": 32,
+    "speed": 12,
+    "damage": 7,
+    "attackSpeed": 1.0
+   },
+   "icon": {
+    "shape": "axe",
+    "color": "#f2cf3a"
+   }
+  },
+  {
+   "key": "houe_or",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "houe",
+    "tier": "or",
+    "level": 0,
+    "durability": 32,
+    "speed": 12,
+    "damage": 1,
+    "attackSpeed": 1.0
+   },
+   "icon": {
+    "shape": "hoe",
+    "color": "#f2cf3a"
+   }
+  },
+  {
+   "key": "epee_or",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "epee",
+    "tier": "or",
+    "level": 0,
+    "durability": 32,
+    "speed": 12,
+    "damage": 4,
+    "attackSpeed": 1.6
+   },
+   "icon": {
+    "shape": "sword",
+    "color": "#f2cf3a"
+   }
+  },
+  {
+   "key": "pioche_diamant",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pioche",
+    "tier": "diamant",
+    "level": 3,
+    "durability": 1561,
+    "speed": 8,
+    "damage": 5,
+    "attackSpeed": 1.2
+   },
+   "icon": {
+    "shape": "pickaxe",
+    "color": "#5fe0d8"
+   }
+  },
+  {
+   "key": "pelle_diamant",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pelle",
+    "tier": "diamant",
+    "level": 3,
+    "durability": 1561,
+    "speed": 8,
+    "damage": 5.5,
+    "attackSpeed": 1.0
+   },
+   "icon": {
+    "shape": "shovel",
+    "color": "#5fe0d8"
+   }
+  },
+  {
+   "key": "hache_diamant",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "hache",
+    "tier": "diamant",
+    "level": 3,
+    "durability": 1561,
+    "speed": 8,
+    "damage": 9,
+    "attackSpeed": 1.0
+   },
+   "icon": {
+    "shape": "axe",
+    "color": "#5fe0d8"
+   }
+  },
+  {
+   "key": "houe_diamant",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "houe",
+    "tier": "diamant",
+    "level": 3,
+    "durability": 1561,
+    "speed": 8,
+    "damage": 1,
+    "attackSpeed": 4.0
+   },
+   "icon": {
+    "shape": "hoe",
+    "color": "#5fe0d8"
+   }
+  },
+  {
+   "key": "epee_diamant",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "epee",
+    "tier": "diamant",
+    "level": 3,
+    "durability": 1561,
+    "speed": 8,
+    "damage": 7,
+    "attackSpeed": 1.6
+   },
+   "icon": {
+    "shape": "sword",
+    "color": "#5fe0d8"
+   }
+  },
+  {
+   "key": "baton",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "stick",
+    "color": "#8a6232"
+   }
+  },
+  {
+   "key": "charbon",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#2a2a2a"
+   }
+  },
+  {
+   "key": "charbon_de_bois",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#3a2e24"
+   }
+  },
+  {
+   "key": "lingot_fer",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "ingot",
+    "color": "#d8d8d8"
+   }
+  },
+  {
+   "key": "lingot_or",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "ingot",
+    "color": "#f2cf3a"
+   }
+  },
+  {
+   "key": "diamant",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "gem",
+    "color": "#5fe0d8"
+   }
+  },
+  {
+   "key": "cuir",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "leather",
+    "color": "#8b5a2b"
+   }
+  },
+  {
+   "key": "plume",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "feather",
+    "color": "#f0f0f0"
+   }
+  },
+  {
+   "key": "ficelle",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "string",
+    "color": "#e8e8e8"
+   }
+  },
+  {
+   "key": "os",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "bone",
+    "color": "#ece6d2"
+   }
+  },
+  {
+   "key": "fleche",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "arrow",
+    "color": "#9a9a9a"
+   }
+  },
+  {
+   "key": "silex",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#4a4a4a"
+   }
+  },
+  {
+   "key": "arc",
+   "kind": "weapon",
+   "stack": 1,
+   "tool": {
+    "type": "arc",
+    "durability": 384,
+    "damage": 1
+   },
+   "icon": {
+    "shape": "bow",
+    "color": "#8a6232"
+   }
+  },
+  {
+   "key": "pomme",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 4,
+    "saturation": 2.4
+   },
+   "icon": {
+    "shape": "apple",
+    "color": "#d8322a"
+   }
+  },
+  {
+   "key": "boeuf_cru",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 3,
+    "saturation": 1.8
+   },
+   "icon": {
+    "shape": "meat",
+    "color": "#c84a4a"
+   }
+  },
+  {
+   "key": "steak",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 8,
+    "saturation": 12.8
+   },
+   "icon": {
+    "shape": "meat",
+    "color": "#8b4a2a"
+   }
+  },
+  {
+   "key": "porc_cru",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 3,
+    "saturation": 1.8
+   },
+   "icon": {
+    "shape": "meat",
+    "color": "#f0a0a0"
+   }
+  },
+  {
+   "key": "cotelette_cuite",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 8,
+    "saturation": 12.8
+   },
+   "icon": {
+    "shape": "meat",
+    "color": "#b06a3a"
+   }
+  },
+  {
+   "key": "mouton_cru",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 2,
+    "saturation": 1.2
+   },
+   "icon": {
+    "shape": "meat",
+    "color": "#d86a6a"
+   }
+  },
+  {
+   "key": "mouton_cuit",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 6,
+    "saturation": 9.6
+   },
+   "icon": {
+    "shape": "meat",
+    "color": "#9a5a30"
+   }
+  },
+  {
+   "key": "poulet_cru",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 2,
+    "saturation": 1.2,
+    "effect": {
+     "type": "faim",
+     "chance": 0.3,
+     "seconds": 30
+    }
+   },
+   "icon": {
+    "shape": "drumstick",
+    "color": "#f0c8b0"
+   }
+  },
+  {
+   "key": "poulet_cuit",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 6,
+    "saturation": 7.2
+   },
+   "icon": {
+    "shape": "drumstick",
+    "color": "#c8884a"
+   }
+  },
+  {
+   "key": "chair_putrefiee",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 4,
+    "saturation": 0.8,
+    "effect": {
+     "type": "faim",
+     "chance": 0.8,
+     "seconds": 30
+    }
+   },
+   "icon": {
+    "shape": "flesh",
+    "color": "#7a8a4a"
+   }
+  }
+ ]
+}
