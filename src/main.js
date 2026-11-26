@@ -16,6 +16,7 @@ import { EntityManager } from './entity/EntityManager.js';
 import './gameplay/index.js';
 import { setSimulationContext } from './gameplay/simulation-hooks.js';
 import { events } from './events.js';
+import { initAudioAndParticles } from './audio/index.js';
 import { t, blockName } from './i18n.js';
 
 import { BIOME_NAMES_FR as BIOME_NAMES } from './world/TerrainGenerator.js';
@@ -105,6 +106,8 @@ const hud = new Hud(player);
 
 // Créatures et objets au sol (§8) : le joueur s'en sert pour lâcher des objets et frapper.
 const entities = new EntityManager({ scene, world, player, cycle });
+// Sons, musique et particules (branchement provisoire) : abonnés au bus d'événements.
+const fx = initAudioAndParticles({ events, scene, camera, player, cycle, world });
 if (meta?.entities) entities.restore(meta.entities);
 player.entities = entities;
 // Simulation du monde : le lit a besoin de l'heure et de l'écran, les blocs détruits par l'eau ou
@@ -307,6 +310,7 @@ function frame() {
   clouds.update(camera, cycle, elapsed);
   world.updateShaders(elapsed, cycle);
   updateFog();
+  fx.update(dt);
 
   if (readyTime === null) {
     const progress = world.spawnProgress(player.position);
@@ -400,4 +404,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };
+window.blokara = { audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };

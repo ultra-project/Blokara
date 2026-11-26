@@ -1,0 +1,381 @@
+// Synthèse des bruitages : tout est fabriqué par code avec la Web Audio API (bruit filtré,
+// oscillateurs, enveloppes), sans aucun fichier audio. Chaque son varie un peu à chaque fois
+// (hauteur, durée, nombre de grains) pour ne pas sonner répétitif.
+//
+// Une « recette » a la forme (ctx, out, t, params) → durée en secondes : elle branche ses nœuds
+// sur `out` à partir de l'instant `t` et tous ses nœuds s'arrêtent d'eux-mêmes. Elle fonctionne
+// aussi bien dans un AudioContext que dans une OfflineAudioContext (export WAV, offline.js).
+
+export const rand = (a, b) => a + Math.random() * (b - a);
+export const pick = (list) => list[Math.floor(Math.random() * list.length)];
+
+// --- Briques de base ---------------------------------------------------------------------------
+
+const resources = new WeakMap(); // contexte → tampons de bruit et formes d'onde partagés
+
+function shared(ctx) {
+  let r = resources.get(ctx);
+  if (!r) { r = { noise: {}, waves: {} }; resources.set(ctx, r); }
+  return r;
+}
+
+/** Tampon de bruit de 2 s partagé par tous les sons : blanc, ou brun (grave, pour les grondements). */
+export function noiseBuffer(ctx, kind = 'white') {
+  const r = shared(ctx);
+  if (r.noise[kind]) return r.noise[kind];
+  const length = Math.floor(ctx.sampleRate * 2);
+  const buffer = ctx.createBuffer(1, length, ctx.sampleRate);
+  const data = buffer.getChannelData(0);
+  let last = 0;
+  for (let i = 0; i < length; i++) {
+    const white = Math.random() * 2 - 1;
+    if (kind === 'brown') { last = (last + 0.02 * white) / 1.02; data[i] = last * 3.5; }
+    else data[i] = white;
+  }
+  r.noise[kind] = buffer;
+  return buffer;
+}
+
+/** Source de bruit démarrée à `t` pour `dur` secondes (départ aléatoire dans le tampon). */
+export function noise(ctx, t, dur, kind = 'white', rate = 1) {
+  const src = ctx.createBufferSource();
+  src.buffer = noiseBuffer(ctx, kind);
+  src.loop = true;
+  src.playbackRate.value = rate;
+  src.start(t, Math.random() * 1.8);
+  src.stop(t + dur);
+  return src;
+}
+
+export function filter(ctx, type, frequency, q = 0.7) {
+  const f = ctx.createBiquadFilter();
+  f.type = type;
+  f.frequency.value = Math.min(frequency, ctx.sampleRate * 0.45);
+  f.Q.value = q;
+  return f;
+}
+
+/** Gain avec enveloppe attaque / décroissance exponentielle (percussive). */
+export function envAD(ctx, t, attack, decay, peak) {
+  const g = ctx.createGain();
+  g.gain.setValueAtTime(0, t);
+  g.gain.linearRampToValueAtTime(Math.max(peak, 0.00011), t + attack);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + attack + decay);
+  return g;
+}
+
+/** Gain avec enveloppe attaque / tenue / relâchement (sons tenus : cris, souffles). */
+export function envASR(ctx, t, attack, hold, release, peak) {
+  const g = ctx.createGain();
+  g.gain.setValueAtTime(0, t);
+  g.gain.linearRampToValueAtTime(peak, t + attack);
+  g.gain.setValueAtTime(peak, t + attack + hold);
+  g.gain.linearRampToValueAtTime(0, t + attack + hold + release);
+  return g;
+}
+
+/** Oscillateur glissant de f0 à f1 sur `dur`, arrêté tout seul. */
+export function sweepOsc(ctx, t, type, f0, f1, dur) {
+  const o = ctx.createOscillator();
+  o.type = type;
+  o.frequency.setValueAtTime(Math.max(f0, 1), t);
+  if (f1 !== f0) o.frequency.exponentialRampToValueAtTime(Math.max(f1, 1), t + dur);
+  o.start(t);
+  o.stop(t + dur + 0.03);
+  return o;
+}
+
+/** Forme d'onde périodique partagée, définie par l'amplitude de ses harmoniques. */
+export function wave(ctx, name, harmonics) {
+  const r = shared(ctx);
+  if (!r.waves[name]) {
+    const real = new Float32Array(harmonics.length + 1);
+    const imag = new Float32Array(harmonics.length + 1);
+    harmonics.forEach((h, i) => { imag[i + 1] = h; });
+    r.waves[name] = ctx.createPeriodicWave(real, imag);
+  }
+  return r.waves[name];
+}
+
+// --- Blocs : casse, pose, coup de pioche, pas, atterrissage ---------------------------------------
+
+/**
+ * Timbre de chaque matériau : un ou deux bruits filtrés (le « grain »), un ton grave optionnel
+ * (le « corps » du choc) et des partiels sinusoïdaux pour ce qui tinte (verre, métal).
+ */
+export const MATERIAL_SOUNDS = {
+  pierre: {
+    noise: [{ type: 'bandpass', f: 1900, q: 0.9, dur: 0.055, gain: 0.9 }],
+    tone: { wave: 'sine', f: 170, to: 85, dur: 0.05, gain: 0.5 },
+    grains: 4, gap: 0.045,
+  },
+  bois: {
+    noise: [
+      { type: 'bandpass', f: 520, q: 4, dur: 0.08, gain: 1.5 },
+      { type: 'bandpass', f: 1150, q: 5, dur: 0.05, gain: 0.6 },
+    ],
+    tone: { wave: 'triangle', f: 240, to: 165, dur: 0.07, gain: 0.45 },
+    grains: 3, gap: 0.055,
+  },
+  terre: {
+    noise: [{ type: 'lowpass', f: 900, q: 0.7, dur: 0.09, gain: 0.8, attack: 0.004 }],
+    tone: { wave: 'sine', f: 110, to: 60, dur: 0.06, gain: 0.35 },
+    grains: 3, gap: 0.05,
+  },
+  gravier: {
+    noise: [{ type: 'bandpass', f: 1500, q: 0.8, dur: 0.045, gain: 0.8 }],
+    tone: { wave: 'sine', f: 130, to: 70, dur: 0.04, gain: 0.2 },
+    grains: 6, gap: 0.032, stepGrains: 3,
+  },
+  sable: {
+    noise: [{ type: 'bandpass', f: 3800, q: 0.6, dur: 0.11, gain: 0.5, attack: 0.015 }],
+    grains: 3, gap: 0.05, stepGrains: 2,
+  },
+  herbe: {
+    noise: [{ type: 'bandpass', f: 2600, q: 0.7, dur: 0.08, gain: 0.5, attack: 0.008 }],
+    tone: { wave: 'sine', f: 120, to: 70, dur: 0.05, gain: 0.3 },
+    grains: 3, gap: 0.05,
+  },
+  plante: {
+    noise: [{ type: 'highpass', f: 3500, q: 0.5, dur: 0.06, gain: 0.32, attack: 0.01 }],
+    grains: 4, gap: 0.035, stepGrains: 2,
+  },
+  verre: {
+    noise: [{ type: 'highpass', f: 4500, q: 0.7, dur: 0.05, gain: 0.35 }],
+    partials: { f: 2100, gain: 0.16, list: [[1, 1, 0.25], [1.52, 0.7, 0.2], [2.41, 0.5, 0.15], [3.37, 0.35, 0.1]] },
+    grains: 5, gap: 0.04,
+  },
+  laine: {
+    noise: [{ type: 'lowpass', f: 420, q: 0.5, dur: 0.1, gain: 1.1, attack: 0.01 }],
+    grains: 2, gap: 0.06,
+  },
+  neige: {
+    noise: [
+      { type: 'bandpass', f: 1100, q: 1.5, dur: 0.09, gain: 0.8, attack: 0.012 },
+      { type: 'highpass', f: 5000, q: 0.7, dur: 0.05, gain: 0.16, attack: 0.02 },
+    ],
+    grains: 3, gap: 0.06, stepGrains: 2,
+  },
+  metal: {
+    noise: [{ type: 'highpass', f: 3000, q: 0.7, dur: 0.02, gain: 0.35 }],
+    tone: { wave: 'sine', f: 180, to: 120, dur: 0.04, gain: 0.3 },
+    partials: { f: 620, gain: 0.14, list: [[1, 1, 0.45], [2.76, 0.6, 0.35], [5.4, 0.35, 0.2], [8.9, 0.2, 0.12]] },
+    grains: 2, gap: 0.08,
+  },
+  liquide: {
+    noise: [{ type: 'lowpass', f: 700, q: 0.7, dur: 0.12, gain: 0.5, attack: 0.01 }],
+    tone: { wave: 'sine', f: 260, to: 620, dur: 0.09, gain: 0.35 },
+    grains: 2, gap: 0.07,
+  },
+};
+
+/** Façon de jouer le matériau selon l'action. */
+const ACTIONS = {
+  break: { grains: 'all', gain: 0.9, pitch: 0.95, dur: 1.3, tone: 1 },
+  place: { grains: 1, gain: 0.7, pitch: 0.8, dur: 1.0, tone: 1.4 },
+  hit: { grains: 1, gain: 0.42, pitch: 1.18, dur: 0.8, tone: 0.6 },
+  step: { grains: 'step', gain: 0.3, pitch: 1.05, dur: 0.9, tone: 0.5 },
+  land: { grains: 'step', gain: 0.5, pitch: 0.85, dur: 1.2, tone: 1.2 },
+};
+
+function grain(ctx, out, t, m, gain, pitch, durMul, toneMul) {
+  let end = t;
+  for (const layer of m.noise) {
+    const dur = layer.dur * durMul * rand(0.85, 1.2);
+    const attack = layer.attack ?? 0.002;
+    const src = noise(ctx, t, attack + dur + 0.02);
+    const f = filter(ctx, layer.type, layer.f * pitch * rand(0.88, 1.14), layer.q);
+    const g = envAD(ctx, t, attack, dur, layer.gain * gain);
+    src.connect(f).connect(g).connect(out);
+    end = Math.max(end, t + attack + dur);
+  }
+  if (m.tone && toneMul > 0) {
+    const dur = m.tone.dur * durMul;
+    const o = sweepOsc(ctx, t, m.tone.wave, m.tone.f * pitch, m.tone.to * pitch, dur);
+    o.connect(envAD(ctx, t, 0.002, dur, m.tone.gain * gain * toneMul)).connect(out);
+    end = Math.max(end, t + dur);
+  }
+  if (m.partials) {
+    const base = m.partials.f * pitch * rand(0.85, 1.2);
+    for (const [ratio, level, decay] of m.partials.list) {
+      const dur = decay * durMul;
+      const o = sweepOsc(ctx, t, 'sine', base * ratio, base * ratio, dur);
+      o.connect(envAD(ctx, t, 0.001, dur, level * gain * m.partials.gain)).connect(out);
+      end = Math.max(end, t + dur);
+    }
+  }
+  return end;
+}
+
+/**
+ * Son d'un bloc. params : { material, action: 'break'|'place'|'hit'|'step'|'land', intensity }.
+ * Pour 'land', intensity suit la hauteur de chute : un choc sourd s'ajoute.
+ */
+export function blockSound(ctx, out, t, p = {}) {
+  const m = MATERIAL_SOUNDS[p.material] ?? MATERIAL_SOUNDS.pierre;
+  const a = ACTIONS[p.action] ?? ACTIONS.hit;
+  const intensity = p.intensity ?? 1;
+  const count = a.grains === 'all' ? m.grains : a.grains === 'step' ? (m.stepGrains ?? 1) : a.grains;
+  let time = t;
+  let end = t;
+  for (let i = 0; i < count; i++) {
+    const gain = a.gain * intensity * (i === 0 ? 1 : rand(0.45, 0.8));
+    end = Math.max(end, grain(ctx, out, time, m, gain, a.pitch * rand(0.92, 1.1), a.dur, a.tone));
+    time += m.gap * rand(0.6, 1.5);
+  }
+  if (p.action === 'land') {
+    const dur = 0.09 + 0.03 * intensity;
+    sweepOsc(ctx, t, 'sine', 95, 45, dur).connect(envAD(ctx, t, 0.003, dur, 0.35 * intensity)).connect(out);
+    end = Math.max(end, t + dur);
+  }
+  return end - t + 0.02;
+}
+
+// --- Joueur --------------------------------------------------------------------------------------
+
+/** Saut : léger froissement, presque inaudible. */
+export function jumpSound(ctx, out, t) {
+  const src = noise(ctx, t, 0.14);
+  const f = filter(ctx, 'bandpass', 500, 0.8);
+  f.frequency.setValueAtTime(380 * rand(0.9, 1.1), t);
+  f.frequency.exponentialRampToValueAtTime(900, t + 0.1);
+  src.connect(f).connect(envAD(ctx, t, 0.025, 0.09, 0.16)).connect(out);
+  return 0.16;
+}
+
+/** Voix courte du joueur : « ouf » quand il prend un coup, plus long et descendant à la mort. */
+function playerVoice(ctx, out, t, f0, f1, dur, gain) {
+  const o = sweepOsc(ctx, t, 'sawtooth', f0, f1, dur);
+  const mix = envASR(ctx, t, 0.012, dur * 0.35, dur * 0.6, gain);
+  for (const [freq, q, level] of [[650, 4, 1], [1150, 5, 0.5], [2500, 6, 0.15]]) {
+    const band = filter(ctx, 'bandpass', freq * rand(0.94, 1.06), q);
+    const g = ctx.createGain();
+    g.gain.value = level;
+    o.connect(band).connect(g).connect(mix);
+  }
+  mix.connect(out);
+}
+
+export function hurtSound(ctx, out, t) {
+  const p = rand(0.92, 1.1);
+  playerVoice(ctx, out, t, 250 * p, 150 * p, 0.17, 0.75);
+  // Le choc lui-même.
+  noise(ctx, t, 0.08).connect(filter(ctx, 'lowpass', 600, 0.7)).connect(envAD(ctx, t, 0.002, 0.06, 0.5)).connect(out);
+  sweepOsc(ctx, t, 'sine', 140, 60, 0.07).connect(envAD(ctx, t, 0.002, 0.07, 0.4)).connect(out);
+  return 0.24;
+}
+
+export function deathSound(ctx, out, t) {
+  playerVoice(ctx, out, t, 230, 70, 0.75, 0.7);
+  sweepOsc(ctx, t + 0.05, 'sine', 110, 38, 0.6).connect(envAD(ctx, t + 0.05, 0.01, 0.6, 0.5)).connect(out);
+  noise(ctx, t + 0.55, 0.25).connect(filter(ctx, 'lowpass', 300, 0.7)).connect(envAD(ctx, t + 0.55, 0.004, 0.2, 0.5)).connect(out);
+  return 0.9;
+}
+
+/** Manger : trois « croc » rapprochés (bruit haché, comme une bouchée croquante). */
+export function eatSound(ctx, out, t) {
+  let time = t;
+  for (let bite = 0; bite < 3; bite++) {
+    const freq = rand(900, 1500);
+    for (let k = 0; k < 4; k++) { // chaque croc = 4 éclats de 12 ms
+      const tk = time + k * rand(0.011, 0.017);
+      const band = filter(ctx, 'bandpass', freq * rand(0.8, 1.3), 1.6);
+      noise(ctx, tk, 0.03).connect(band).connect(envAD(ctx, tk, 0.001, 0.016, rand(0.35, 0.6))).connect(out);
+    }
+    sweepOsc(ctx, time, 'sine', 210, 150, 0.05).connect(envAD(ctx, time, 0.003, 0.05, 0.12)).connect(out);
+    time += rand(0.15, 0.2);
+  }
+  return time - t + 0.05;
+}
+
+/** Coup dans le vide : souffle bref qui monte puis redescend. */
+export function swingSound(ctx, out, t) {
+  const dur = rand(0.16, 0.2);
+  const f = filter(ctx, 'bandpass', 600, 1.4);
+  const p = rand(0.85, 1.2);
+  f.frequency.setValueAtTime(450 * p, t);
+  f.frequency.exponentialRampToValueAtTime(1700 * p, t + dur * 0.45);
+  f.frequency.exponentialRampToValueAtTime(700 * p, t + dur);
+  noise(ctx, t, dur + 0.02).connect(f).connect(envASR(ctx, t, dur * 0.4, 0, dur * 0.6, 0.3)).connect(out);
+  return dur + 0.03;
+}
+
+/** Bulle : petite note sinusoïdale qui monte. */
+export function bubble(ctx, out, t, freq = rand(350, 900), gain = 0.2) {
+  const dur = rand(0.05, 0.09);
+  sweepOsc(ctx, t, 'sine', freq, freq * rand(1.6, 2.2), dur).connect(envAD(ctx, t, 0.004, dur, gain)).connect(out);
+  return dur;
+}
+
+/** Éclaboussure : gerbe de bruit qui s'assourdit, corps grave et quelques bulles. */
+export function splashSound(ctx, out, t, p = {}) {
+  const k = p.intensity ?? 1;
+  const f = filter(ctx, 'lowpass', 3000, 0.8);
+  f.frequency.setValueAtTime(3500, t);
+  f.frequency.exponentialRampToValueAtTime(450, t + 0.45);
+  noise(ctx, t, 0.55).connect(f).connect(envAD(ctx, t, 0.012, 0.5, 0.5 * k)).connect(out);
+  const hp = filter(ctx, 'highpass', 2500, 0.7);
+  noise(ctx, t, 0.3).connect(hp).connect(envAD(ctx, t, 0.02, 0.25, 0.12 * k)).connect(out);
+  sweepOsc(ctx, t, 'sine', 160, 70, 0.14).connect(envAD(ctx, t, 0.004, 0.14, 0.35 * k)).connect(out);
+  for (let i = 0; i < 5; i++) bubble(ctx, out, t + 0.12 + i * rand(0.04, 0.09), rand(300, 800), 0.12 * k);
+  return 0.75;
+}
+
+/** Ramassage d'objet : « pop ». */
+export function pickupSound(ctx, out, t) {
+  const f = rand(520, 760);
+  sweepOsc(ctx, t, 'sine', f, f * 2.1, 0.07).connect(envAD(ctx, t, 0.003, 0.09, 0.3)).connect(out);
+  sweepOsc(ctx, t, 'triangle', f * 2, f * 3, 0.04).connect(envAD(ctx, t, 0.002, 0.04, 0.06)).connect(out);
+  return 0.12;
+}
+
+/** Clic d'interface : tic sec et discret. */
+export function clickSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'triangle', 1250, 900, 0.03).connect(envAD(ctx, t, 0.001, 0.035, 0.22)).connect(out);
+  noise(ctx, t, 0.02).connect(filter(ctx, 'highpass', 3500, 0.7)).connect(envAD(ctx, t, 0.001, 0.012, 0.12)).connect(out);
+  return 0.06;
+}
+
+/** Coup porté sur une créature : claque sourde. */
+export function thwackSound(ctx, out, t) {
+  noise(ctx, t, 0.09).connect(filter(ctx, 'bandpass', rand(700, 1000), 1.1)).connect(envAD(ctx, t, 0.002, 0.07, 0.55)).connect(out);
+  sweepOsc(ctx, t, 'sine', 190, 80, 0.08).connect(envAD(ctx, t, 0.002, 0.08, 0.45)).connect(out);
+  return 0.12;
+}
+
+// --- Explosion -----------------------------------------------------------------------------------
+
+/** Explosion : claquement, grondement de bruit brun qui s'assourdit, infra-basse. `power` ≈ 4 pour la dynamite. */
+export function explosionSound(ctx, out, t, p = {}) {
+  const k = Math.min(1.4, 0.6 + (p.power ?? 4) * 0.12);
+  const dur = 1.1 + 0.25 * k;
+  const pitch = rand(0.85, 1.15);
+  // Claquement initial.
+  noise(ctx, t, 0.12).connect(filter(ctx, 'bandpass', 1400 * pitch, 0.6)).connect(envAD(ctx, t, 0.001, 0.1, 0.7 * k)).connect(out);
+  // Corps : bruit brun dont le passe-bas se referme.
+  const lp = filter(ctx, 'lowpass', 1000, 0.8);
+  lp.frequency.setValueAtTime(1200 * pitch, t);
+  lp.frequency.exponentialRampToValueAtTime(70, t + dur);
+  noise(ctx, t, dur + 0.05, 'brown', rand(0.8, 1.1)).connect(lp).connect(envAD(ctx, t, 0.006, dur, 1.5 * k)).connect(out);
+  // Débris qui retombent.
+  const hp = filter(ctx, 'bandpass', 2600, 0.5);
+  noise(ctx, t + 0.05, 0.7).connect(hp).connect(envAD(ctx, t + 0.05, 0.05, 0.6, 0.1 * k)).connect(out);
+  // Infra-basse.
+  sweepOsc(ctx, t, 'sine', 85 * pitch, 30, 0.7).connect(envAD(ctx, t, 0.004, 0.7, 0.8 * k)).connect(out);
+  return dur + 0.08;
+}
+
+/** Mèche d'un rampeur : sifflement qui enfle avant l'explosion. */
+export function fuseSound(ctx, out, t, p = {}) {
+  const dur = p.duration ?? 1.5;
+  const f = filter(ctx, 'bandpass', 5200, 1.2);
+  f.frequency.setValueAtTime(4200, t);
+  f.frequency.linearRampToValueAtTime(7000, t + dur);
+  const g = ctx.createGain();
+  g.gain.setValueAtTime(0, t);
+  g.gain.linearRampToValueAtTime(0.14, t + 0.08);
+  g.gain.linearRampToValueAtTime(0.3, t + dur - 0.05);
+  g.gain.linearRampToValueAtTime(0, t + dur);
+  noise(ctx, t, dur + 0.02).connect(f).connect(g).connect(out);
+  return dur + 0.03;
+}

@@ -1,0 +1,88 @@
+// Branchement des bruitages sur le bus d'événements (src/events.js) : chaque événement du jeu
+// déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
+// 3D quand l'événement a une position dans le monde.
+import { blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
+  clickSound, thwackSound, explosionSound, fuseSound } from './synth.js';
+import { mobVoice } from './mobVoices.js';
+
+/** Priorités : en cas de polyphonie pleine, les sons les moins importants cèdent leur voix. */
+const P = { ambient: 0, low: 1, normal: 2, high: 3, vital: 5 };
+
+/**
+ * @param events    bus d'événements
+ * @param engine    AudioEngine
+ * @param materials table numéro de bloc → matériau sonore (buildMaterialTable)
+ * @returns fonction de désabonnement
+ */
+export function bindSoundEvents(events, engine, materials) {
+  const block = (name, action, e, priority, intensity = 1) => {
+    const material = materials[e.num];
+    if (!material) return;
+    engine.play(name, blockSound, { material, action, intensity }, {
+      category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority, burst: BLOCK_BURST,
+    });
+  };
+  const mob = (kind, e, priority) => {
+    engine.play(`mob:${kind}`, mobVoice, { type: e.type ?? e.mob?.type, kind }, {
+      category: 'creatures', x: e.x, y: e.y + 0.8, z: e.z, priority, maxDistance: kind === 'ambient' ? 20 : 24,
+    });
+  };
+
+  const off = [
+    // Blocs.
+    events.on('block:break', (e) => {
+      const byPlayer = e.by === 'player' || e.by === undefined;
+      block('block:break', 'break', e, byPlayer ? P.high : P.low, byPlayer ? 1 : 0.7);
+    }),
+    events.on('block:place', (e) => block('block:place', 'place', e, P.normal)),
+    events.on('block:hit', (e) => block('block:hit', 'hit', e, P.normal)),
+
+    // Joueur : sons « dans la tête », sans position.
+    events.on('player:step', (e) => {
+      const material = materials[e.num];
+      if (!material) return;
+      engine.play('player:step', blockSound, { material, action: 'step', intensity: e.sprint ? 1.2 : 1 },
+        { category: 'joueur', priority: P.low });
+    }),
+    events.on('player:jump', () => engine.play('player:jump', jumpSound, null, { category: 'joueur', priority: P.low })),
+    events.on('player:land', (e) => {
+      const fall = e.fall ?? 0;
+      if (fall < 0.4) return; // simple descente d'une marche
+      const intensity = Math.min(2.2, 0.6 + fall * 0.2); // plus fort si la chute est haute
+      engine.play('player:land', blockSound, { material: materials[e.num] ?? 'pierre', action: 'land', intensity },
+        { category: 'joueur', priority: fall > 3 ? P.high : P.normal });
+    }),
+    events.on('player:hurt', () => engine.play('player:hurt', hurtSound, null, { category: 'joueur', priority: P.vital, burst: ONCE })),
+    events.on('player:death', () => engine.play('player:death', deathSound, null, { category: 'joueur', priority: P.vital, burst: ONCE })),
+    events.on('player:eat', () => engine.play('player:eat', eatSound, null, { category: 'joueur', priority: P.normal })),
+    events.on('player:swing', () => engine.play('player:swing', swingSound, null, { category: 'joueur', priority: P.low, gain: 0.8 })),
+    events.on('player:splash', (e) => engine.play('player:splash', splashSound, null, {
+      category: 'joueur', priority: P.high, x: e.x, y: e.y, z: e.z,
+    })),
+    events.on('item:pickup', () => engine.play('item:pickup', pickupSound, null, { category: 'joueur', priority: P.normal, burst: PICKUP_BURST })),
+    events.on('ui:click', () => engine.play('ui:click', clickSound, null, { category: 'joueur', priority: P.high, burst: ONCE })),
+
+    // Créatures.
+    events.on('mob:ambient', (e) => mob('ambient', e, P.low)),
+    events.on('mob:hurt', (e) => {
+      engine.play('mob:impact', thwackSound, null, { category: 'creatures', x: e.x, y: e.y + 0.8, z: e.z, priority: P.normal });
+      mob('hurt', e, P.normal);
+    }),
+    events.on('mob:death', (e) => mob('death', e, P.high)),
+    // Mèche d'un rampeur (si l'événement est publié un jour) : { x, y, z, duration }.
+    events.on('mob:fuse', (e) => engine.play('mob:fuse', fuseSound, { duration: e.duration ?? 1.5 }, {
+      category: 'creatures', x: e.x, y: e.y + 0.8, z: e.z, priority: P.high,
+    })),
+
+    // Explosion : s'entend de loin.
+    events.on('explosion', (e) => engine.play('explosion', explosionSound, { power: e.power ?? 4 }, {
+      category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.vital, maxDistance: 16 + (e.power ?? 4) * 12, burst: EXPLOSION_BURST,
+    })),
+  ];
+  return () => off.forEach((fn) => fn());
+}
+
+const BLOCK_BURST = [3, 0.08];
+const PICKUP_BURST = [2, 0.07];
+const EXPLOSION_BURST = [2, 0.1];
+const ONCE = [1, 0.08];
