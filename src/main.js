@@ -13,6 +13,7 @@ import { BlockEntities } from './gameplay/BlockEntities.js';
 import { EntityManager } from './entity/EntityManager.js';
 import './gameplay/index.js';
 import { events } from './events.js';
+import { initAudioAndParticles } from './audio/index.js';
 import { t, blockName } from './i18n.js';
 
 const BIOME_NAMES = {
@@ -79,6 +80,8 @@ const hud = new Hud(player);
 
 // Créatures et objets au sol (§8) : le joueur s'en sert pour lâcher des objets et frapper.
 const entities = new EntityManager({ scene, world, player, cycle });
+// Sons, musique et particules (branchement provisoire) : abonnés au bus d'événements.
+const fx = initAudioAndParticles({ events, scene, camera, player, cycle, world });
 if (meta?.entities) entities.restore(meta.entities);
 player.entities = entities;
 const screen = new InventoryScreen(player);
@@ -235,6 +238,7 @@ function frame() {
   clouds.update(camera, cycle, elapsed);
   world.updateShaders(elapsed, cycle);
   updateFog();
+  fx.update(dt);
 
   if (readyTime === null) {
     const progress = world.spawnProgress(player.position);
@@ -327,4 +331,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };
+window.blokara = { audio: fx.audio, particles: fx.particles, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };
