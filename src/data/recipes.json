@@ -602,10 +602,6 @@
   {
    "input": "argile",
    "result": "briques"
-  },
-  {
-   "input": "sable",
-   "result": "gres"
   }
  ],
  "smeltSeconds": 10,

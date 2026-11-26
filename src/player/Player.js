@@ -625,7 +625,7 @@ export class Player {
     if (p.y === MIN_Y) return; // on garde le fond du monde intact
     if (!this.world.setBlock(p.x, p.y, p.z, BLOCK.AIR)) return;
     this.actionCooldown = CREATIVE_REPEAT;
-    events.emit('block:break', { x: p.x, y: p.y, z: p.z, num: id, by: 'player' });
+    events.emit('block:break', { x: p.x, y: p.y, z: p.z, num: id, by: 'player', world: this.world });
     blockBroken({ world: this.world, player: this, x: p.x, y: p.y, z: p.z, num: id });
 
     // Contenu des coffres et fourneaux.
@@ -666,7 +666,7 @@ export class Player {
       }
     }
     for (const w of writes) if (!this.world.setBlock(w.x, w.y, w.z, w.num)) return;
-    for (const w of writes) events.emit('block:place', { x: w.x, y: w.y, z: w.z, num: w.num, by: 'player' });
+    for (const w of writes) events.emit('block:place', { x: w.x, y: w.y, z: w.z, num: w.num, by: 'player', world: this.world });
     if (this.blockEntities && CONTAINER_TYPES[block]) this.blockEntities.ensure(p.x, p.y, p.z, block);
     if (!this.creative) this.inventory.removeFrom(this.selected, 1);
   }

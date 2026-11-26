@@ -2,9 +2,10 @@
 // les sons, particules et statistiques s'y abonnent sans dépendre de qui publie.
 //
 // Événements publiés (données entre accolades) :
-//   block:break  { x, y, z, num, by }        bloc cassé (par 'player', 'explosion', 'physics'…)
-//   block:place  { x, y, z, num, by }        bloc posé
+//   block:break  { x, y, z, num, by, world } bloc cassé (par 'player', 'explosion', 'physics'…)
+//   block:place  { x, y, z, num, by, world } bloc posé
 //   block:hit    { x, y, z, num, progress }  coup de pioche pendant le minage (~4 par seconde)
+//   block:use    { x, y, z, num, open }      porte, trappe ou portillon ouvert/fermé
 //   player:step  { x, y, z, num, sprint }    pas du joueur (num = bloc sous les pieds)
 //   player:jump  { x, y, z }
 //   player:land  { x, y, z, num, fall }      atterrissage (fall = blocs de chute)
