@@ -1,0 +1,117 @@
+// Fabrication et cuisson (cahier des charges §6.1-6.2), pilotées par src/data/recipes.json.
+import recipes from '../data/recipes.json' with { type: 'json' };
+import loot from '../data/loot.json' with { type: 'json' };
+import { BLOCK_DEFS } from '../world/blocks.js';
+import { getItem } from '../items/items.js';
+
+const TIER_LEVEL = { bois: 0, pierre: 1, fer: 2, diamant: 3 };
+
+/** L'ingrédient `want` (clé ou "#tag") accepte-t-il l'objet `id` ? */
+export function matches(want, id) {
+  if (!id) return false;
+  if (want.startsWith('#')) return (recipes.tags[want] ?? []).includes(id);
+  return want === id;
+}
+
+/** Réduit une grille (tableau w×h de clés ou null) à son rectangle occupé. */
+function trim(grid, w, h) {
+  let minX = w, minY = h, maxX = -1, maxY = -1;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    if (grid[y * w + x]) { minX = Math.min(minX, x); maxX = Math.max(maxX, x); minY = Math.min(minY, y); maxY = Math.max(maxY, y); }
+  }
+  if (maxX < 0) return null;
+  const rows = [];
+  for (let y = minY; y <= maxY; y++) rows.push(grid.slice(y * w + minX, y * w + maxX + 1));
+  return rows;
+}
+
+function shapedMatch(recipe, rows, mirror) {
+  const pat = recipe.pattern;
+  if (pat.length !== rows.length) return false;
+  const pw = Math.max(...pat.map((r) => r.length));
+  if (rows[0].length !== pw) return false;
+  for (let y = 0; y < pat.length; y++) {
+    for (let x = 0; x < pw; x++) {
+      const ch = (pat[y][mirror ? pw - 1 - x : x] ?? ' ');
+      const id = rows[y][x];
+      if (ch === ' ') { if (id) return false; continue; }
+      if (!matches(recipe.key[ch], id)) return false;
+    }
+  }
+  return true;
+}
+
+/**
+ * Cherche la recette correspondant à la grille (clés d'objets, null = vide).
+ * Recettes ordonnées (miroir horizontal accepté) puis non ordonnées.
+ * @returns {{ id, count } | null}
+ */
+export function findRecipe(grid, w, h) {
+  const rows = trim(grid, w, h);
+  if (!rows) return null;
+  for (const r of recipes.shaped) {
+    if (shapedMatch(r, rows, false) || shapedMatch(r, rows, true)) return { ...r.result };
+  }
+  const items = grid.filter(Boolean);
+  for (const r of recipes.shapeless) {
+    if (r.ingredients.length !== items.length) continue;
+    const left = [...items];
+    let ok = true;
+    for (const want of r.ingredients) {
+      const i = left.findIndex((id) => matches(want, id));
+      if (i < 0) { ok = false; break; }
+      left.splice(i, 1);
+    }
+    if (ok) return { ...r.result };
+  }
+  return null;
+}
+
+export function smeltResult(id) {
+  const r = recipes.smelting.find((s) => matches(s.input, id));
+  return r ? r.result : null;
+}
+
+/** Nombre d'objets cuits par unité de combustible (0 = pas un combustible). */
+export function fuelValue(id) {
+  return recipes.fuels[id] ?? 0;
+}
+
+export const SMELT_SECONDS = recipes.smeltSeconds;
+
+/** Le bloc peut-il être récolté avec cet outil (objet tenu, ou null) ? */
+export function canHarvest(blockNum, toolItem) {
+  const def = BLOCK_DEFS[blockNum];
+  if (!def || def.hardness < 0) return false;
+  if (!def.toolLevel) return true;
+  const tool = toolItem?.tool;
+  return !!tool && tool.type === def.tool && tool.level >= TIER_LEVEL[def.toolLevel];
+}
+
+/** Temps de minage en secondes (§4.3) avec l'objet tenu. Infinity si incassable. */
+export function breakTime(blockNum, toolItem) {
+  const def = BLOCK_DEFS[blockNum];
+  if (!def || def.hardness < 0) return Infinity;
+  if (def.hardness === 0) return 0;
+  const tool = toolItem?.tool;
+  const speed = tool && def.tool && tool.type === def.tool ? tool.speed : 1;
+  return (def.hardness * (canHarvest(blockNum, toolItem) ? 1.5 : 5)) / speed;
+}
+
+/** Objets lâchés par un bloc cassé. `rand` : fonction 0..1 (injectable pour les tests). */
+export function blockDrops(blockNum, toolItem, rand = Math.random) {
+  const def = BLOCK_DEFS[blockNum];
+  if (!def || !canHarvest(blockNum, toolItem)) return [];
+  const table = loot.blocks[def.key];
+  if (!table) return getItem(def.key) ? [{ id: def.key, count: 1 }] : [];
+  const out = [];
+  for (const e of table) {
+    if (e.chance === undefined || rand() < e.chance) {
+      const n = e.min !== undefined ? e.min + Math.floor(rand() * (e.max - e.min + 1)) : 1;
+      out.push({ id: e.id, count: n });
+    } else if (e.otherwise) {
+      out.push({ id: e.otherwise, count: 1 });
+    }
+  }
+  return out;
+}

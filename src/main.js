@@ -8,6 +8,8 @@ import { DayCycle, DAY_LENGTH } from './render/DayCycle.js';
 import { PostFX } from './render/PostFX.js';
 import { WorldStorage } from './storage/WorldStorage.js';
 import { Hud } from './ui/Hud.js';
+import { InventoryScreen } from './ui/InventoryScreen.js';
+import { BlockEntities } from './gameplay/BlockEntities.js';
 import { t, blockName } from './i18n.js';
 
 const BIOME_NAMES = {
@@ -67,7 +69,33 @@ else {
   const s = findSpawn(world.generator);
   player.spawnAt(s.x + 0.5, s.z + 0.5);
 }
+const blockEntities = new BlockEntities();
+blockEntities.restore(meta?.blockEntities);
+player.blockEntities = blockEntities;
 const hud = new Hud(player);
+const screen = new InventoryScreen(player);
+player.onOpenScreen = (kind, be) => screen.open(kind, be);
+screen.onClose = () => { if (!player.dead) player.lock(); };
+player.onHurt = () => hud.flashHurt();
+
+// --- Mort et réapparition (§7.3) --------------------------------------------
+const DEATH_MESSAGES = {
+  chute: 'Tu es tombé de trop haut.', lave: 'Tu as essayé de nager dans la lave.', feu: 'Tu as brûlé vif.',
+  noyade: 'Tu t\'es noyé.', faim: 'Tu es mort de faim.', vide: 'Tu es tombé hors du monde.',
+  suffocation: 'Tu as suffoqué dans un mur.', mob: 'Une créature a eu raison de toi.', projectile: 'Tu as été abattu par une flèche.',
+};
+const deathEl = document.getElementById('death');
+player.onDeath = (cause) => {
+  document.getElementById('death-cause').textContent = DEATH_MESSAGES[cause] ?? 'Tu es mort.';
+  screen.close();
+  deathEl.classList.remove('hidden');
+  document.exitPointerLock();
+};
+document.getElementById('respawn-btn').addEventListener('click', () => {
+  player.respawn();
+  deathEl.classList.add('hidden');
+  player.lock();
+});
 
 // --- Écran titre / chargement ------------------------------------------------
 const overlay = document.getElementById('overlay');
@@ -99,18 +127,19 @@ newWorldBtn.addEventListener('click', async () => {
 
 document.addEventListener('pointerlockchange', () => {
   const locked = document.pointerLockElement === renderer.domElement;
-  overlay.classList.toggle('hidden', locked || hud.paletteOpen);
-  if (!locked && !hud.paletteOpen) save('pause');
+  const busy = screen.isOpen || !deathEl.classList.contains('hidden');
+  overlay.classList.toggle('hidden', locked || busy);
+  if (!locked && !busy) save('pause');
 });
 
 document.addEventListener('keydown', (e) => {
   if (e.code === 'F1') { e.preventDefault(); document.body.classList.toggle('no-hud'); }
   if (e.code === 'F3') { e.preventDefault(); hud.toggleDebug(); }
   if (e.code === 'KeyE') {
-    if (hud.paletteOpen) hud.closePalette(true);
-    else if (player.locked) hud.openPalette();
+    if (screen.isOpen) screen.close();
+    else if (player.locked && !player.dead) screen.open('inventaire');
   }
-  if (e.code === 'Escape' && hud.paletteOpen) hud.closePalette(false);
+  if (e.code === 'Escape' && screen.isOpen) screen.close();
   if (!player.locked) return;
   if (e.code === 'KeyN') cycle.speed = cycle.speed === 1 ? 60 : 1;
   if (e.code === 'KeyG') {
@@ -137,7 +166,10 @@ async function save(reason) {
   saving = true;
   const chunks = world.takeUnsaved();
   try {
-    await storage.save({ seed, time: cycle.time, player: player.serialize(), created: meta?.created ?? Date.now() }, chunks);
+    await storage.save({
+      seed, time: cycle.time, player: player.serialize(), blockEntities: blockEntities.serialize(),
+      created: meta?.created ?? Date.now(),
+    }, chunks);
     meta = { ...(meta ?? {}), created: meta?.created ?? Date.now() };
     world.markSaved(chunks);
     if (reason === 'autosave') hud.toast(t('hud.saved'));
@@ -162,7 +194,8 @@ function frame() {
   frames++; fpsTimer += dt;
   if (fpsTimer >= 0.5) { fps = Math.round(frames / fpsTimer); frames = 0; fpsTimer = 0; }
 
-  if (!hud.paletteOpen) player.update(dt);
+  player.update(dt);
+  blockEntities.tick(dt);
   world.update(player.position);
   cycle.update(dt, player.position);
   sky.update(camera, cycle);
@@ -189,6 +222,8 @@ function frame() {
     if (elapsed - lastAutosave > AUTOSAVE_INTERVAL) { lastAutosave = elapsed; save('autosave'); }
   }
 
+  hud.update();
+  screen.update();
   postfx.render(elapsed, player.headInWater || player.headInLava);
   hud.updateDebug(debugLines());
   requestAnimationFrame(frame);
@@ -223,6 +258,7 @@ function debugLines() {
     `Biome ${BIOME_NAMES[world.generator.getBiome(bx, bz)]} · face ${facing}`,
     `Visé ${tg ? `${blockName(tg.id)} @ ${tg.pos.x} ${tg.pos.y} ${tg.pos.z}` : '—'}`,
     `Mode ${t('mode.' + player.mode)}${player.flying ? ' (vol)' : ''}${player.sprinting ? ' · sprint' : ''}${player.sneaking ? ' · accroupi' : ''}`,
+    `Vie ${player.vitals.health.toFixed(1)} · faim ${player.vitals.hunger} · saturation ${player.vitals.saturation.toFixed(1)} · épuisement ${player.vitals.exhaustion.toFixed(2)} · air ${player.vitals.air.toFixed(1)}`,
     `Chunks affichés ${world.loadedChunkCount} / chargés ${world.chunks.size} · tâches ${world.pool.busy}`,
     `Génération ${world.pool.averageGenMs.toFixed(1)} ms/chunk · ${world.pool.size} workers`,
     `Jour ${Math.floor(cycle.time / DAY_LENGTH)} · tick ${cycle.ticks} · lune ${cycle.moonPhase}/8`,
@@ -255,4 +291,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { world, player, scene, camera, seed, cycle, renderer, postfx, save, storage };
+window.blokara = { world, player, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };

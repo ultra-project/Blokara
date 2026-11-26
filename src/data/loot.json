@@ -1,0 +1,75 @@
+{
+ "_comment": "Butin des blocs cassés. Absent = le bloc lui-même. Rien n'est lâché si l'outil requis (blocks.json) manque.",
+ "blocks": {
+  "pierre": [
+   {
+    "id": "pierre_taillee"
+   }
+  ],
+  "ardoisombre": [
+   {
+    "id": "ardoisombre_taillee"
+   }
+  ],
+  "bloc_herbe": [
+   {
+    "id": "terre"
+   }
+  ],
+  "terre_labouree": [
+   {
+    "id": "terre"
+   }
+  ],
+  "minerai_charbon": [
+   {
+    "id": "charbon"
+   }
+  ],
+  "minerai_charbon_ardoisombre": [
+   {
+    "id": "charbon"
+   }
+  ],
+  "minerai_diamant": [
+   {
+    "id": "diamant"
+   }
+  ],
+  "minerai_diamant_ardoisombre": [
+   {
+    "id": "diamant"
+   }
+  ],
+  "feuilles_chene": [
+   {
+    "id": "pomme",
+    "chance": 0.03
+   },
+   {
+    "id": "baton",
+    "chance": 0.04,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "gravier": [
+   {
+    "id": "silex",
+    "chance": 0.1,
+    "otherwise": "gravier"
+   }
+  ],
+  "roche_mere": [],
+  "argile": [
+   {
+    "id": "argile"
+   }
+  ],
+  "bloc_neige": [
+   {
+    "id": "bloc_neige"
+   }
+  ]
+ }
+}

@@ -1,0 +1,614 @@
+{
+ "tags": {
+  "#planches": [
+   "planches_chene"
+  ],
+  "#pierres_taillees": [
+   "pierre_taillee",
+   "ardoisombre_taillee"
+  ],
+  "#buches": [
+   "buche_chene"
+  ],
+  "#charbons": [
+   "charbon",
+   "charbon_de_bois"
+  ]
+ },
+ "shaped": [
+  {
+   "pattern": [
+    "XXX",
+    " | ",
+    " | "
+   ],
+   "key": {
+    "X": "#planches",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pioche_bois",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "|",
+    "|"
+   ],
+   "key": {
+    "X": "#planches",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pelle_bois",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    "X|",
+    " |"
+   ],
+   "key": {
+    "X": "#planches",
+    "|": "baton"
+   },
+   "result": {
+    "id": "hache_bois",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    " |",
+    " |"
+   ],
+   "key": {
+    "X": "#planches",
+    "|": "baton"
+   },
+   "result": {
+    "id": "houe_bois",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "X",
+    "|"
+   ],
+   "key": {
+    "X": "#planches",
+    "|": "baton"
+   },
+   "result": {
+    "id": "epee_bois",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    " | ",
+    " | "
+   ],
+   "key": {
+    "X": "#pierres_taillees",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pioche_pierre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "|",
+    "|"
+   ],
+   "key": {
+    "X": "#pierres_taillees",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pelle_pierre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    "X|",
+    " |"
+   ],
+   "key": {
+    "X": "#pierres_taillees",
+    "|": "baton"
+   },
+   "result": {
+    "id": "hache_pierre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    " |",
+    " |"
+   ],
+   "key": {
+    "X": "#pierres_taillees",
+    "|": "baton"
+   },
+   "result": {
+    "id": "houe_pierre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "X",
+    "|"
+   ],
+   "key": {
+    "X": "#pierres_taillees",
+    "|": "baton"
+   },
+   "result": {
+    "id": "epee_pierre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    " | ",
+    " | "
+   ],
+   "key": {
+    "X": "lingot_fer",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pioche_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "|",
+    "|"
+   ],
+   "key": {
+    "X": "lingot_fer",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pelle_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    "X|",
+    " |"
+   ],
+   "key": {
+    "X": "lingot_fer",
+    "|": "baton"
+   },
+   "result": {
+    "id": "hache_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    " |",
+    " |"
+   ],
+   "key": {
+    "X": "lingot_fer",
+    "|": "baton"
+   },
+   "result": {
+    "id": "houe_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "X",
+    "|"
+   ],
+   "key": {
+    "X": "lingot_fer",
+    "|": "baton"
+   },
+   "result": {
+    "id": "epee_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    " | ",
+    " | "
+   ],
+   "key": {
+    "X": "lingot_or",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pioche_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "|",
+    "|"
+   ],
+   "key": {
+    "X": "lingot_or",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pelle_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    "X|",
+    " |"
+   ],
+   "key": {
+    "X": "lingot_or",
+    "|": "baton"
+   },
+   "result": {
+    "id": "hache_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    " |",
+    " |"
+   ],
+   "key": {
+    "X": "lingot_or",
+    "|": "baton"
+   },
+   "result": {
+    "id": "houe_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "X",
+    "|"
+   ],
+   "key": {
+    "X": "lingot_or",
+    "|": "baton"
+   },
+   "result": {
+    "id": "epee_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    " | ",
+    " | "
+   ],
+   "key": {
+    "X": "diamant",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pioche_diamant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "|",
+    "|"
+   ],
+   "key": {
+    "X": "diamant",
+    "|": "baton"
+   },
+   "result": {
+    "id": "pelle_diamant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    "X|",
+    " |"
+   ],
+   "key": {
+    "X": "diamant",
+    "|": "baton"
+   },
+   "result": {
+    "id": "hache_diamant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XX",
+    " |",
+    " |"
+   ],
+   "key": {
+    "X": "diamant",
+    "|": "baton"
+   },
+   "result": {
+    "id": "houe_diamant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X",
+    "X",
+    "|"
+   ],
+   "key": {
+    "X": "diamant",
+    "|": "baton"
+   },
+   "result": {
+    "id": "epee_diamant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "#planches"
+   },
+   "result": {
+    "id": "etabli",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "#planches"
+   },
+   "result": {
+    "id": "baton",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "C",
+    "|"
+   ],
+   "key": {
+    "C": "#charbons",
+    "|": "baton"
+   },
+   "result": {
+    "id": "torche",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "# #",
+    "###"
+   ],
+   "key": {
+    "#": "#pierres_taillees"
+   },
+   "result": {
+    "id": "fourneau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "# #",
+    "###"
+   ],
+   "key": {
+    "#": "#planches"
+   },
+   "result": {
+    "id": "coffre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "ficelle"
+   },
+   "result": {
+    "id": "laine_blanche",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "sable"
+   },
+   "result": {
+    "id": "gres",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " |S",
+    "| S",
+    " |S"
+   ],
+   "key": {
+    "|": "baton",
+    "S": "ficelle"
+   },
+   "result": {
+    "id": "arc",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "F",
+    "|",
+    "P"
+   ],
+   "key": {
+    "F": "silex",
+    "|": "baton",
+    "P": "plume"
+   },
+   "result": {
+    "id": "fleche",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "pierre"
+   },
+   "result": {
+    "id": "pierre_taillee",
+    "count": 4
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "#buches"
+   ],
+   "result": {
+    "id": "planches_chene",
+    "count": 4
+   }
+  }
+ ],
+ "smelting": [
+  {
+   "input": "minerai_fer",
+   "result": "lingot_fer"
+  },
+  {
+   "input": "minerai_fer_ardoisombre",
+   "result": "lingot_fer"
+  },
+  {
+   "input": "minerai_or",
+   "result": "lingot_or"
+  },
+  {
+   "input": "minerai_or_ardoisombre",
+   "result": "lingot_or"
+  },
+  {
+   "input": "pierre_taillee",
+   "result": "pierre"
+  },
+  {
+   "input": "ardoisombre_taillee",
+   "result": "ardoisombre"
+  },
+  {
+   "input": "#buches",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "boeuf_cru",
+   "result": "steak"
+  },
+  {
+   "input": "porc_cru",
+   "result": "cotelette_cuite"
+  },
+  {
+   "input": "mouton_cru",
+   "result": "mouton_cuit"
+  },
+  {
+   "input": "poulet_cru",
+   "result": "poulet_cuit"
+  },
+  {
+   "input": "argile",
+   "result": "briques"
+  },
+  {
+   "input": "sable",
+   "result": "gres"
+  }
+ ],
+ "smeltSeconds": 10,
+ "fuels": {
+  "charbon": 8,
+  "charbon_de_bois": 8,
+  "buche_chene": 1.5,
+  "planches_chene": 1.5,
+  "baton": 0.5,
+  "etabli": 1.5,
+  "coffre": 1.5,
+  "pioche_bois": 1,
+  "pelle_bois": 1,
+  "hache_bois": 1,
+  "houe_bois": 1,
+  "epee_bois": 1,
+  "arc": 1
+ }
+}
