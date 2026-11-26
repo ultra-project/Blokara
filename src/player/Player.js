@@ -634,7 +634,7 @@ export class Player {
 
     // Contenu des coffres et fourneaux.
     if (this.blockEntities && CONTAINER_TYPES[id]) {
-      for (const stack of this.blockEntities.remove(p.x, p.y, p.z)) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
+      for (const stack of this.blockEntities.remove(p.x, p.y, p.z, id)) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
     }
     if (this.creative) return;
 
@@ -671,7 +671,7 @@ export class Player {
     }
     for (const w of writes) if (!this.world.setBlock(w.x, w.y, w.z, w.num)) return;
     for (const w of writes) events.emit('block:place', { x: w.x, y: w.y, z: w.z, num: w.num, by: 'player', world: this.world });
-    if (this.blockEntities && CONTAINER_TYPES[block]) this.blockEntities.ensure(p.x, p.y, p.z, block);
+    if (this.blockEntities && CONTAINER_TYPES[block]) this.blockEntities.ensure(p.x, p.y, p.z, block, { placed: true });
     if (!this.creative) this.inventory.removeFrom(this.selected, 1);
   }
 

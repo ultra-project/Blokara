@@ -23,7 +23,12 @@ export class BlockEntities {
   }
 
   /** Crée l'entité de bloc si besoin (à la pose ou à la première ouverture). */
-  ensure(x, y, z, blockNum) {
+  /**
+   * `opts.placed` : le joueur vient de poser le bloc (pas de remplissage automatique).
+   * Sinon, à la première création, `this.onCreate(be, x, y, z)` peut remplir le contenu
+   * (coffres des villages, mines et donjons).
+   */
+  ensure(x, y, z, blockNum, opts = {}) {
     const type = CONTAINER_TYPES[blockNum];
     if (!type) return null;
     const k = this.key(x, y, z);
@@ -33,13 +38,16 @@ export class BlockEntities {
         ? { type, slots: new Array(27).fill(null) }
         : { type, slots: [null, null, null], burn: 0, burnMax: 0, cook: 0 };
       this.map.set(k, be);
+      if (!opts.placed) this.onCreate?.(be, x, y, z);
     }
     return be;
   }
 
   /** Supprime l'entité et retourne son contenu (à lâcher au sol quand le bloc est cassé). */
-  remove(x, y, z) {
+  remove(x, y, z, blockNum) {
     const k = this.key(x, y, z);
+    // Coffre de structure jamais ouvert : on le remplit avant de le casser pour lâcher son butin.
+    if (!this.map.has(k) && blockNum !== undefined) this.ensure(x, y, z, blockNum);
     const be = this.map.get(k);
     this.map.delete(k);
     return be ? be.slots.filter(Boolean) : [];

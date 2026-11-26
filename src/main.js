@@ -18,7 +18,10 @@ import { setSimulationContext } from './gameplay/simulation-hooks.js';
 import { events } from './events.js';
 import { t, blockName } from './i18n.js';
 
-const BIOME_NAMES = {
+import { BIOME_NAMES_FR as BIOME_NAMES } from './world/TerrainGenerator.js';
+import { LOOT_TABLES } from './world/structures/index.js';
+import { mulberry32 } from './world/noise.js';
+const OLD_BIOME_NAMES = {
   ocean: 'Océan', plage: 'Plage', plaines: 'Plaines', foret: 'Forêt', desert: 'Désert',
   plaines_enneigees: 'Plaines enneigées', montagnes: 'Montagnes',
 };
@@ -78,6 +81,26 @@ else {
 const blockEntities = new BlockEntities();
 blockEntities.restore(meta?.blockEntities);
 player.blockEntities = blockEntities;
+// Coffres des villages, mines et donjons : remplis à la première ouverture, tirage déterministe
+// par position (le même monde donne le même butin).
+blockEntities.onCreate = (be, x, y, z) => {
+  if (be.type !== 'coffre') return;
+  const cx = Math.floor(x / CHUNK_SIZE), cz = Math.floor(z / CHUNK_SIZE);
+  const chest = world.generator.structures?.chestsInChunk(cx, cz).find((c) => c.x === x && c.y === y && c.z === z);
+  const table = chest && LOOT_TABLES[chest.loot ?? chest.structure];
+  if (!table) return;
+  const rng = mulberry32((seed ^ Math.imul(x, 73856093) ^ Math.imul(y, 19349663) ^ Math.imul(z, 83492791)) >>> 0);
+  const total = table.entries.reduce((n, e) => n + e.weight, 0);
+  const rolls = table.rolls[0] + Math.floor(rng() * (table.rolls[1] - table.rolls[0] + 1));
+  for (let r = 0; r < rolls; r++) {
+    let pick = rng() * total;
+    const e = table.entries.find((en) => (pick -= en.weight) < 0) ?? table.entries[0];
+    const count = e.count[0] + Math.floor(rng() * (e.count[1] - e.count[0] + 1));
+    let slot = Math.floor(rng() * 27);
+    for (let k = 0; k < 27 && be.slots[slot]; k++) slot = (slot + 1) % 27;
+    if (!be.slots[slot]) be.slots[slot] = { id: e.item, count };
+  }
+};
 const hud = new Hud(player);
 
 // Créatures et objets au sol (§8) : le joueur s'en sert pour lâcher des objets et frapper.
@@ -338,7 +361,7 @@ function debugLines() {
     `Blokara · ${fps} FPS · distance ${renderDistance} chunks`,
     `XYZ ${p.x.toFixed(2)} / ${p.y.toFixed(2)} / ${p.z.toFixed(2)}`,
     `Bloc ${bx} ${by} ${bz} · chunk ${cx} ${cz} (local ${bx - cx * CHUNK_SIZE} ${bz - cz * CHUNK_SIZE})`,
-    `Biome ${BIOME_NAMES[world.generator.getBiome(bx, bz)]} · face ${facing}`,
+    `Biome ${BIOME_NAMES[world.generator.getBiome3D?.(bx, by, bz) ?? world.generator.getBiome(bx, bz)] ?? world.generator.getBiome(bx, bz)} · face ${facing}`,
     `Visé ${tg ? `${blockName(tg.id)} @ ${tg.pos.x} ${tg.pos.y} ${tg.pos.z}` : '—'}`,
     `Lumière ciel ${world.getSkyLight(bx, by + 1, bz)} · bloc ${world.getBlockLight(bx, by + 1, bz)} · calcul ${world.pool.averageLightMs?.toFixed(2) ?? '?'} ms/chunk`,
     `Mode ${t('mode.' + player.mode)}${player.flying ? ' (vol)' : ''}${player.sprinting ? ' · sprint' : ''}${player.sneaking ? ' · accroupi' : ''}`,
