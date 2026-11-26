@@ -136,6 +136,17 @@ function drawBlock(ctx, def) {
           const speck = hashPix(x >> 2, y >> 2, def.num) > 0.62 && hashPix(x, y, 9) > 0.3;
           if (!speck) col = def.pattern === 'ore' ? [0.52, 0.52, 0.52] : [0.31, 0.31, 0.34];
         }
+        // Bûche : stries verticales d'écorce sur les côtés, cernes sur le dessus.
+        if (def.pattern === 'log') {
+          if (fi > 0) k *= (x >> 1) % 3 === 0 ? 0.7 : 1.05;
+          else { const d = Math.hypot(x - 16, (y - 9) * 2); k *= Math.floor(d / 4) % 2 ? 0.85 : 1.05; }
+        }
+        // Planches : lattes horizontales séparées par un joint sombre.
+        if (def.pattern === 'planks' || def.pattern === 'chest' || def.pattern === 'table') {
+          if (fi > 0 && (y >> 1) % 4 === 0) k *= 0.72;
+        }
+        if (def.pattern === 'cobble' || def.pattern === 'furnace') k *= hashPix(x >> 2, y >> 2, 5) > 0.5 ? 1.08 : 0.85;
+        if (def.pattern === 'brick' && fi > 0) k *= ((y >> 1) % 3 === 0 || ((x >> 1) + ((y >> 3) % 2) * 2) % 5 === 0) ? 1.3 : 1;
         if (def.pattern === 'grass' && fi > 0) {
           const edgeY = fi === 1 ? 9 + (x - 2) / 2 : 16 - (x - 16) / 2; // haut du côté
           if (y < edgeY + 3 + hashPix(x, 0, 4) * 3) col = def.top;
