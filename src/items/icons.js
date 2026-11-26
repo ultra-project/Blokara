@@ -66,6 +66,10 @@ const MASKS = {
     '................', '.......oooo.....', '.....oosSSow....', '....osSoo..w....', '...osSo....w....',
     '...oSo.....w....', '..osSo.....w....', '..oSo......w....', '..oSo......w....', '..osSo.....w....',
     '...oSo.....w....', '...osSo....w....', '....osSoo..w....', '.....oosSSow....', '.......oooo.....', '................'],
+  bucket: [
+    '................', '................', '...oooooooooo...', '..oHHHHHHHHHHo..', '..oDhhhhhhhhDo..',
+    '..oHDDDDDDDDHo..', '..owwwwwwwwwwo..', '...owwwwwwwwo...', '...owwwwwwwwo...', '....owwwwwwo....',
+    '....owwwwwwo....', '.....oooooo.....', '................', '................', '................', '................'],
   apple: [
     '................', '........o.......', '.......oSo......', '......ooSoo.....', '....ooHhohhoo...',
     '...oHHhhhhhhDo..', '...oHhhhhhhhDo..', '..oHhhhhhhhhDDo.', '..ohhhhhhhhhDDo.', '..ohhhhhhhhDDDo.',
@@ -100,10 +104,10 @@ function hashPix(x, y, s) {
   return ((h >>> 0) % 1000) / 1000;
 }
 
-function drawMask(ctx, mask, color) {
+function drawMask(ctx, mask, color, metal = false) {
   const pal = {
     h: color, H: shade(color, 1.3), D: shade(color, 0.62), o: 'rgba(20,16,12,0.9)',
-    s: '#8a6232', S: '#5a3e1e', w: '#f4f1ea', r: '#9a2a22',
+    s: '#8a6232', S: '#5a3e1e', w: metal ? '#c8ccd2' : '#f4f1ea', r: '#9a2a22',
   };
   for (let y = 0; y < 16; y++) {
     for (let x = 0; x < 16; x++) {
@@ -181,7 +185,7 @@ export function iconCanvas(key) {
     if (def.model === 'torch') drawTorch(ctx);
     else drawBlock(ctx, def);
   } else if (item) {
-    drawMask(ctx, MASKS[item.icon?.shape] ?? MASKS.lump, item.icon?.color ?? '#888888');
+    drawMask(ctx, MASKS[item.icon?.shape] ?? MASKS.lump, item.icon?.color ?? '#888888', item.icon?.shape === 'bucket');
   }
   cache.set(key, { canvas, url: null });
   return canvas;

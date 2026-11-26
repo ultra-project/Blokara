@@ -472,6 +472,7 @@ export class Player {
     }
     const item = this.heldItem;
     if (!item) return;
+    if (item.kind === 'bucket') { this.useBucket(item); return; }
     if (item.kind === 'food') {
       if (this.creative || this.vitals.hunger < 20) this.eating = 0.0001;
       return;
@@ -564,6 +565,36 @@ export class Player {
     if (!this.world.setBlock(p.x, p.y, p.z, block)) return;
     if (this.blockEntities && CONTAINER_TYPES[block]) this.blockEntities.ensure(p.x, p.y, p.z, block);
     if (!this.creative) this.inventory.removeFrom(this.selected, 1);
+  }
+
+  /**
+   * Seau (§9) : un seau plein pose sa source devant le bloc visé ; un seau vide récupère
+   * la source d'eau ou de lave visée. Les liquides ne s'écoulent pas encore.
+   */
+  useBucket(item) {
+    if (item.places) {
+      const tg = this.target;
+      if (!tg) return;
+      const p = tg.pos.clone().add(tg.normal);
+      if (p.y < MIN_Y || p.y > MAX_Y) return;
+      const existing = this.world.getBlock(p.x, p.y, p.z);
+      if (existing !== BLOCK.AIR && !isLiquid(existing)) return;
+      if (!this.world.setBlock(p.x, p.y, p.z, BLOCK[item.places.toUpperCase()])) return;
+      if (!this.creative) this.inventory.set(this.selected, { id: 'seau', count: 1 });
+      return;
+    }
+    const hit = raycastVoxels(this.world, this.camera.position, this.lookDir, this.reach, true);
+    if (!hit || !isLiquid(hit.id)) return;
+    this.world.setBlock(hit.pos.x, hit.pos.y, hit.pos.z, BLOCK.AIR);
+    const full = hit.id === BLOCK.LAVE ? 'seau_lave' : 'seau_eau';
+    if (this.creative) return;
+    const s = this.selectedStack;
+    if (s.count <= 1) this.inventory.set(this.selected, { id: full, count: 1 });
+    else {
+      this.inventory.removeFrom(this.selected, 1);
+      const left = this.inventory.add(full, 1);
+      if (left) this.spawnDrop(this.position.x, this.position.y + 1, this.position.z, { id: full, count: 1 });
+    }
   }
 
   /** Coup porté à une créature : dégâts selon l'arme et la recharge, critique en chute (§5.3). */
@@ -718,8 +749,8 @@ function createCrack() {
   return mesh;
 }
 
-/** Parcours de voxels (Amanatides & Woo) : premier bloc non-air et non-liquide. */
-function raycastVoxels(world, origin, dir, maxDist) {
+/** Parcours de voxels (Amanatides & Woo) : premier bloc non-air (et non-liquide, sauf `liquids`). */
+function raycastVoxels(world, origin, dir, maxDist, liquids = false) {
   let x = Math.floor(origin.x), y = Math.floor(origin.y), z = Math.floor(origin.z);
   const stepX = Math.sign(dir.x), stepY = Math.sign(dir.y), stepZ = Math.sign(dir.z);
   const tDeltaX = stepX ? Math.abs(1 / dir.x) : Infinity;
@@ -732,7 +763,7 @@ function raycastVoxels(world, origin, dir, maxDist) {
   let t = 0;
   while (t <= maxDist) {
     const id = world.getBlock(x, y, z);
-    if (id !== BLOCK.AIR && !isLiquid(id)) return { pos: new THREE.Vector3(x, y, z), normal: normal.clone(), id, distance: t };
+    if (id !== BLOCK.AIR && (liquids || !isLiquid(id))) return { pos: new THREE.Vector3(x, y, z), normal: normal.clone(), id, distance: t };
     if (tMaxX < tMaxY && tMaxX < tMaxZ) { x += stepX; t = tMaxX; tMaxX += tDeltaX; normal.set(-stepX, 0, 0); }
     else if (tMaxY < tMaxZ) { y += stepY; t = tMaxY; tMaxY += tDeltaY; normal.set(0, -stepY, 0); }
     else { z += stepZ; t = tMaxZ; tMaxZ += tDeltaZ; normal.set(0, 0, -stepZ); }

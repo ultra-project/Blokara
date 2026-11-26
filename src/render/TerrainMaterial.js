@@ -176,7 +176,18 @@ export function createTerrainMaterial() {
               if (inRect(f, vec2(0.44, 0.45), vec2(0.56, 0.68))) { col = vec3(0.6, 0.6, 0.65); detail = 1.0; }
             }
           } else if (bPat == P_SNOW) {
-            detail = mix(0.96, 1.02, grain) + step(0.985, hash21(texel + 3.0)) * 0.25;
+            // Neige : congères douces, creux légèrement bleutés, grains fins et quelques cristaux brillants.
+            float drift = valueNoise(plane * 1.7 + cell * 0.31);
+            float fineN = hash21(floor(plane * 8.0) / 8.0 + cell);
+            col = mix(vec3(0.78, 0.85, 1.0), vec3(1.0), 0.45 + 0.55 * drift) * 1.06;
+            detail = mix(0.97, 1.03, grain) * mix(0.97, 1.02, fineN);
+            if (bFace == 2.0) {
+              // Côtés : strates de neige tassée, plus marquées vers le bas du bloc.
+              float layer = fract(plane.y * 4.0 + hash21(vec2(cell.x + cell.y * 7.0, 1.0)) * 0.5);
+              detail *= layer < 0.12 ? 0.9 : 1.0;
+              detail *= mix(0.94, 1.0, f.y);
+            }
+            detail += step(0.988, hash21(texel + 3.0)) * 0.35 + step(0.996, hash21(texel + 9.0)) * 0.4;
           } else if (bPat == P_BRICK) {
             float row = floor(plane.y * 4.0);
             vec2 b = fract(vec2(plane.x * 2.0 + mod(row, 2.0) * 0.5, plane.y * 4.0));

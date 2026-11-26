@@ -133,6 +133,9 @@ export class TerrainGenerator {
           } else {
             const depth = height - y;
             if (depth === 0) id = this.surfaceBlock(biome, wx, wz, height);
+            // Zones enneigées : 3 blocs de neige, pour que les côtés des marches et des falaises
+            // basses soient blancs eux aussi, pas seulement le dessus.
+            else if (depth <= 3 && this.isSnowy(biome, height)) id = BLOCK.BLOC_NEIGE;
             else if (depth <= subDepth) id = this.subSurfaceBlock(biome, wx, wz, height);
             else if (y < 0 || (y < 8 && hash2D(wx, wz * 17 + y, this.seed + 3) < (8 - y) / 8)) id = BLOCK.ARDOISOMBRE;
             else id = BLOCK.PIERRE;
@@ -168,6 +171,10 @@ export class TerrainGenerator {
         return BLOCK.BLOC_HERBE;
       default: return BLOCK.BLOC_HERBE;
     }
+  }
+
+  isSnowy(biome, height) {
+    return biome === 'plaines_enneigees' || (biome === 'montagnes' && height > 175);
   }
 
   subSurfaceBlock(biome, x, z, height) {
@@ -279,10 +286,11 @@ export class TerrainGenerator {
         const biome = biomes[i];
         if (h <= SEA_LEVEL || h > MAX_Y - 12) continue;
         const ground = data[blockIndex(lx, h, lz)];
-        if (ground !== BLOCK.BLOC_HERBE && ground !== BLOCK.BLOC_NEIGE) continue;
+        // Aucun arbre sur la neige (cahier : rien ne pousse dans les biomes enneigés).
+        if (ground !== BLOCK.BLOC_HERBE) continue;
         if (data[blockIndex(lx, h + 1, lz)] !== 0) continue;
         const density = biome === 'foret' ? 0.05 : biome === 'plaines' ? 0.005
-          : biome === 'plaines_enneigees' ? 0.01 : biome === 'montagnes' ? 0.008 : 0;
+          : biome === 'montagnes' ? 0.008 : 0;
         if (hash2D(ox + lx, oz + lz, this.seed) < density) {
           if (ground === BLOCK.BLOC_HERBE) data[blockIndex(lx, h, lz)] = BLOCK.TERRE;
           this.placeTree(data, lx, h + 1, lz, hash2D(ox + lx, oz + lz, this.seed + 99));

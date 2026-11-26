@@ -6,6 +6,7 @@ import { ITEMS, getItem, maxStack, maxDurability } from '../items/items.js';
 import { iconURL } from '../items/icons.js';
 import { findRecipe, fuelValue, smeltResult, SMELT_SECONDS } from '../gameplay/crafting.js';
 import { t } from '../i18n.js';
+import { CATEGORIES, itemsInCategory, normalize } from '../items/categories.js';
 
 export function itemName(id) {
   const it = getItem(id);
@@ -67,7 +68,7 @@ export class InventoryScreen {
   open(kind, be = null) {
     this.kind = kind;
     this.be = be;
-    this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' ? 4 : 0).fill(null);
+    this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : 0).fill(null);
     this.build();
     this.root.classList.remove('hidden');
     document.exitPointerLock();
@@ -116,8 +117,44 @@ export class InventoryScreen {
     const FLAME = `<svg class="flame-icon" viewBox="0 0 24 24" width="22" height="22"><path fill="#e8574b" stroke="#2a1c17" stroke-width="2" stroke-linejoin="round" d="M12 2.5c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2.6 1.4-4 2.4-5.3.3 1.6 1 2.6 2 3 .1-3 .5-5.6 1.1-8.7Z"/><path fill="#f5b921" d="M12 12c.6 1.6 2.4 2.4 2.4 4.4a2.4 2.4 0 0 1-4.8 0c0-1.4.9-2.4 2.4-4.4Z"/></svg>`;
     const craftOut = (n) => slot({ group: 'craftOut', output: true, get: () => findRecipe(this.craft.map((s) => s?.id ?? null), n, n), set: () => {}, accepts: () => false }, 'output');
 
-    let title = 'Inventaire', plank = '', subtitle = '', top = '';
-    if (k === 'inventaire') {
+    let title = 'Inventaire', plank = '', subtitle = '', top = '', showBag = true, hint = 'Clic droit : moitié · Maj+clic : ranger';
+    let tabs = '';
+    let tab = null;
+    if (k === 'creatif') {
+      title = 'Créatif'; plank = 'gold';
+      tab = this.creativeTab ?? 'construction';
+      const tabBtn = (id, icon, label) => `<button class="tab${tab === id ? ' active' : ''}" data-tab="${id}" title="${label}">
+        ${icon}<span>${label}</span></button>`;
+      const SEARCH = `<svg viewBox="0 0 24 24" width="22" height="22"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>`;
+      const BAG = `<svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 7V6a4 4 0 0 1 8 0v1h3l1 14H4L5 7h3Zm2 0h4V6a2 2 0 0 0-4 0v1Z"/></svg>`;
+      tabs = `<nav class="tabs">${CATEGORIES.map((c) => tabBtn(c.id, `<img src="${iconURL(c.icon)}" alt="">`, c.label)).join('')}
+        ${tabBtn('recherche', SEARCH, 'Recherche')}${tabBtn('inventaire', BAG, 'Inventaire')}</nav>`;
+    }
+    if (k === 'creatif' && tab !== 'inventaire') {
+      // Liste d'objets : catégorie ou résultats de recherche, par pages de 5 rangées.
+      showBag = false;
+      const q = normalize(this.search ?? '');
+      const keys = tab === 'recherche'
+        ? Object.keys(ITEMS).filter((id) => !q || normalize(itemName(id)).includes(q) || id.includes(q.replace(/ /g, '_')))
+        : itemsInCategory(tab);
+      const per = 45;
+      const pages = Math.max(1, Math.ceil(keys.length / per));
+      this.creativePage = Math.min(this.creativePage ?? 0, pages - 1);
+      const shown = keys.slice(this.creativePage * per, this.creativePage * per + per);
+      while (shown.length < per) shown.push(null);
+      const label = tab === 'recherche' ? 'Recherche' : CATEGORIES.find((c) => c.id === tab).label;
+      const search = tab === 'recherche'
+        ? `<input class="search" type="text" placeholder="Rechercher un objet…" value="${(this.search ?? '').replace(/"/g, '&quot;')}">` : '';
+      const pager = pages > 1 ? `<span class="pager"><button data-page="-1">◀</button>${this.creativePage + 1} / ${pages}<button data-page="1">▶</button></span>` : '';
+      const empty = tab === 'recherche' && keys.length === 0 ? '<p class="no-result">Aucun objet ne correspond.</p>' : '';
+      top = `<div class="box"><div class="box-head"><span class="box-title">${label}</span>${search}${pager}</div>
+        <div class="creative-list">${grid(shown.map((id) => slot({ group: 'creative', id, get: () => (id ? { id, count: 1 } : null), set: () => {}, accepts: () => false })), 9)}${empty}</div></div>`;
+      const TRASH = `<svg class="keep" viewBox="0 0 24 24" width="26" height="26"><path fill="#f6e6cb" d="M9 3h6l1 2h4v2H4V5h4l1-2Zm-3 6h12l-1 12H7L6 9Zm4 2v8h1.6v-8H10Zm2.4 0v8H14v-8h-1.6Z"/></svg>`;
+      const hotCells = Array.from({ length: 9 }, (_, i) => slot(this.invRef(i), '', `<span class="num">${i + 1}</span>`));
+      top += `<div class="box"><span class="box-title">Barre des blocs</span>
+        <div class="hot-row">${grid(hotCells, 9)}${slot({ group: 'trash', get: () => null, set: () => {}, accepts: () => true }, 'trash', TRASH)}</div></div>`;
+      hint = 'Clic droit : un seul · Maj+clic : dans la barre';
+    } else if (k === 'inventaire' || k === 'creatif') {
       const cells = this.craft.map((_, i) => slot(this.arrayRef('craft', this.craft, i)));
       top = `<div class="top-row">
         <div class="box avatar" aria-label="Aperçu du personnage"><div class="head"></div>
@@ -126,18 +163,6 @@ export class InventoryScreen {
         <div class="box craft-box"><span class="box-title">Fabrication</span>
           <div class="craft">${grid(cells, 2, 'grid')}${ARROW}<div class="result">${craftOut(2)}<span class="result-name"></span></div></div></div>
       </div>`;
-      if (this.player.creative) {
-        // Tous les objets, par pages de 2 rangées (pas de barre de défilement).
-        const keys = Object.keys(ITEMS);
-        const per = 18;
-        const pages = Math.ceil(keys.length / per);
-        this.creativePage = Math.min(this.creativePage ?? 0, pages - 1);
-        const shown = keys.slice(this.creativePage * per, this.creativePage * per + per);
-        while (shown.length < per) shown.push(null);
-        top += `<div class="box"><div class="box-head"><span class="box-title">Tous les objets</span>
-          <span class="pager"><button data-page="-1">◀</button>${this.creativePage + 1} / ${pages}<button data-page="1">▶</button></span></div>
-          ${grid(shown.map((id) => slot({ group: 'creative', id, get: () => (id ? { id, count: 1 } : null), set: () => {}, accepts: () => false })), 9)}</div>`;
-      }
     } else if (k === 'etabli') {
       title = 'Établi'; plank = 'red'; subtitle = 'Fabrication 3×3';
       const cells = this.craft.map((_, i) => slot(this.arrayRef('craft', this.craft, i)));
@@ -163,15 +188,23 @@ export class InventoryScreen {
       <div class="plank ${plank}"><span class="nail"></span><h1>${title}</h1><span class="nail"></span></div>
       <button class="close-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24" width="22" height="22"><path stroke="#fff" stroke-width="4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button>
       <div class="wood"><section class="paper">
+        ${tabs}
         ${subtitle ? `<p class="subtitle">${subtitle}</p>` : ''}
         ${top}
-        <div class="box"><span class="box-title">Sac</span>${bag}<span class="box-title sep">Barre des blocs</span>${hot}</div>
+        ${showBag ? `<div class="box"><span class="box-title">Sac</span>${bag}<span class="box-title sep">Barre des blocs</span>${hot}</div>` : ''}
         <footer class="inv-footer"><div><span class="name"></span><span class="meta"></span></div>
-          <span class="hint">Clic droit : moitié · Maj+clic : ranger</span></footer>
+          <span class="hint">${hint}</span></footer>
       </section></div></div>`;
     this.hovered = null;
     this.render();
     this.fit();
+    const input = this.root.querySelector('.search');
+    if (input) {
+      input.addEventListener('input', () => { this.search = input.value; this.creativePage = 0; this.build(); });
+      input.addEventListener('mousedown', (e) => e.stopPropagation());
+      input.focus();
+      input.setSelectionRange(input.value.length, input.value.length);
+    }
   }
 
   /** Réduit le cadre pour qu'il tienne entièrement dans la fenêtre (jamais de défilement). */
@@ -189,7 +222,7 @@ export class InventoryScreen {
     for (const el of this.root.querySelectorAll('[data-ref]')) {
       const ref = this.refs[Number(el.dataset.ref)];
       const s = ref.get();
-      const num = el.querySelector('.num')?.outerHTML ?? '';
+      const num = [...el.querySelectorAll('.num, .keep')].map((n) => n.outerHTML).join('');
       el.innerHTML = num + slotInner(s);
       el.classList.toggle('empty', !s && !ref.output);
     }
@@ -210,7 +243,7 @@ export class InventoryScreen {
     const meta = this.root.querySelector('.inv-footer .meta');
     if (!s) { name.textContent = ''; meta.textContent = ''; return; }
     const it = getItem(s.id);
-    const kinds = { block: 'Bloc', tool: 'Outil', weapon: 'Arme', food: 'Nourriture', material: 'Matériau' };
+    const kinds = { block: 'Bloc', tool: 'Outil', weapon: 'Arme', food: 'Nourriture', material: 'Matériau', bucket: 'Seau' };
     const max = maxDurability(s.id);
     name.textContent = itemName(s.id);
     meta.textContent = `${kinds[it?.kind] ?? ''} · ${max ? `${max - (s.damage ?? 0)}/${max}` : `×${s.count}`}`;
@@ -247,9 +280,16 @@ export class InventoryScreen {
   onMouseDown(e) {
     e.preventDefault();
     if (e.target.closest('[data-close]')) { this.close(); return; }
+    const tabBtn = e.target.closest('[data-tab]');
+    if (tabBtn) {
+      this.creativeTab = tabBtn.dataset.tab;
+      this.creativePage = 0;
+      this.build();
+      return;
+    }
     const pageBtn = e.target.closest('[data-page]');
     if (pageBtn) {
-      const pages = Math.ceil(Object.keys(ITEMS).length / 18);
+      const pages = Number(pageBtn.parentElement.textContent.match(/\/\s*(\d+)/)[1]);
       this.creativePage = ((this.creativePage ?? 0) + Number(pageBtn.dataset.page) + pages) % pages;
       this.build();
       return;
@@ -265,7 +305,8 @@ export class InventoryScreen {
       return;
     }
     const ref = this.refs[Number(el.dataset.ref)];
-    if (ref.group === 'creative') { if (ref.id) this.clickCreative(ref, e); }
+    if (ref.group === 'creative') { if (ref.id || this.cursor) this.clickCreative(ref, e); }
+    else if (ref.group === 'trash') { this.cursor = null; }
     else if (ref.output) this.clickOutput(ref, e.shiftKey);
     else if (e.shiftKey) this.quickMove(ref);
     else this.clickSlot(ref, e.button);

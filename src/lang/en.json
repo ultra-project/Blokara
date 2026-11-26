@@ -91,5 +91,8 @@
  "item.mouton_cuit": "Cooked mutton",
  "item.poulet_cru": "Raw chicken",
  "item.poulet_cuit": "Cooked chicken",
- "item.chair_putrefiee": "Rotten flesh"
+ "item.chair_putrefiee": "Rotten flesh",
+ "item.seau": "Bucket",
+ "item.seau_eau": "Water bucket",
+ "item.seau_lave": "Lava bucket"
 }

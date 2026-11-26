@@ -711,6 +711,35 @@
     "shape": "flesh",
     "color": "#7a8a4a"
    }
+  },
+  {
+   "key": "seau",
+   "kind": "bucket",
+   "stack": 16,
+   "icon": {
+    "shape": "bucket",
+    "color": "#c8ccd2"
+   }
+  },
+  {
+   "key": "seau_eau",
+   "kind": "bucket",
+   "stack": 1,
+   "icon": {
+    "shape": "bucket",
+    "color": "#2f6fd6"
+   },
+   "places": "eau"
+  },
+  {
+   "key": "seau_lave",
+   "kind": "bucket",
+   "stack": 1,
+   "icon": {
+    "shape": "bucket",
+    "color": "#e8641c"
+   },
+   "places": "lave"
   }
  ]
 }

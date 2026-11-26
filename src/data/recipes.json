@@ -528,6 +528,19 @@
     "id": "pierre_taillee",
     "count": 4
    }
+  },
+  {
+   "pattern": [
+    "# #",
+    " # "
+   ],
+   "key": {
+    "#": "lingot_fer"
+   },
+   "result": {
+    "id": "seau",
+    "count": 1
+   }
   }
  ],
  "shapeless": [
@@ -609,6 +622,7 @@
   "hache_bois": 1,
   "houe_bois": 1,
   "epee_bois": 1,
-  "arc": 1
+  "arc": 1,
+  "seau_lave": 100
  }
 }

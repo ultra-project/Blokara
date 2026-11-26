@@ -91,5 +91,8 @@
  "item.mouton_cuit": "Mouton cuit",
  "item.poulet_cru": "Poulet cru",
  "item.poulet_cuit": "Poulet cuit",
- "item.chair_putrefiee": "Chair putréfiée"
+ "item.chair_putrefiee": "Chair putréfiée",
+ "item.seau": "Seau",
+ "item.seau_eau": "Seau d'eau",
+ "item.seau_lave": "Seau de lave"
 }

@@ -162,9 +162,10 @@ document.getElementById('quit-btn').addEventListener('click', async () => {
 document.addEventListener('keydown', (e) => {
   if (e.code === 'F1') { e.preventDefault(); document.body.classList.toggle('no-hud'); }
   if (e.code === 'F3') { e.preventDefault(); hud.toggleDebug(); }
+  if (e.target instanceof HTMLInputElement && e.code !== 'Escape') return; // saisie dans un champ (recherche, seed)
   if (e.code === 'KeyE') {
     if (screen.isOpen) screen.close();
-    else if (player.locked && !player.dead) screen.open('inventaire');
+    else if (player.locked && !player.dead) screen.open(player.creative ? 'creatif' : 'inventaire');
   }
   if (e.code === 'Escape' && screen.isOpen) screen.close();
   else if (e.code === 'Escape' && !pauseEl.classList.contains('hidden')) player.lock();

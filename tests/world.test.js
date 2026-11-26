@@ -91,3 +91,27 @@ test('performance : génération d\'un chunk', () => {
   console.log(`  génération : ${ms.toFixed(1)} ms/chunk`);
   assert.ok(ms < 50);
 });
+
+test('biomes enneigés : aucun arbre, 3 blocs de neige en surface', () => {
+  const gen = new TerrainGenerator(7);
+  let snowCols = 0;
+  for (let cx = -12; cx < 12 && snowCols < 400; cx++) for (let cz = -12; cz < 12 && snowCols < 400; cz++) {
+    const d = new Uint8Array(SIZE);
+    gen.fillChunk(cx, cz, d);
+    for (let x = 0; x < CHUNK_SIZE; x++) for (let z = 0; z < CHUNK_SIZE; z++) {
+      const h = gen.getHeight(cx * CHUNK_SIZE + x, cz * CHUNK_SIZE + z);
+      if (gen.getBiome(cx * CHUNK_SIZE + x, cz * CHUNK_SIZE + z, h) !== 'plaines_enneigees') continue;
+      snowCols++;
+      for (let y = h + 1; y < h + 12; y++) {
+        const id = d[blockIndex(x, y, z)];
+        assert.ok(id !== BLOCK.BUCHE_CHENE && id !== BLOCK.FEUILLES_CHENE, `arbre en ${cx * 16 + x},${y},${cz * 16 + z}`);
+      }
+      // Les trois blocs du haut sont de la neige (sauf si une grotte les a creusés).
+      for (let k = 0; k < 3; k++) {
+        const id = d[blockIndex(x, h - k, z)];
+        if (id !== 0) assert.equal(id, BLOCK.BLOC_NEIGE);
+      }
+    }
+  }
+  assert.ok(snowCols > 50, `trop peu de colonnes enneigées testées (${snowCols})`);
+});
