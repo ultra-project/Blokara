@@ -539,6 +539,10 @@ export class Player {
   }
 
   onRightPress() {
+    // Créature visée plus proche que le bloc : nourrir, tondre, apprivoiser…
+    const hit = this.entities?.pickEntity(this.camera.position, this.lookDir, ATTACK_REACH);
+    if (hit && (!this.target || hit.distance < this.target.distance)
+      && this.entities.interact?.(hit.entity, this)) return;
     const tg = this.target;
     // Blocs utilisables (sauf accroupi, pour pouvoir poser contre).
     if (tg && !this.sneaking) {

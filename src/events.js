@@ -18,6 +18,8 @@
 //   mob:hurt     { mob, x, y, z, type }
 //   mob:death    { mob, x, y, z, type }
 //   mob:ambient  { mob, x, y, z, type }       cri spontané d'une créature
+//   mob:breed    { x, y, z, type, baby }     naissance d'un petit
+//   explosion    { x, y, z, power }
 //   ui:click     {}
 //   world:ready  {}
 const listeners = new Map();
