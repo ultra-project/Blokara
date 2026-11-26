@@ -1,6 +1,7 @@
 // Menu d'options (depuis la pause) : distance de rendu, champ de vision, sensibilité, difficulté,
 // volumes si le moteur audio est présent. Réglages persistés dans le navigateur (try/catch).
 const KEY = 'blokara.options';
+const VOLUME_LABELS = { general: 'Volume général', musique: 'Musique', blocs: 'Blocs', creatures: 'Créatures', joueur: 'Joueur', ambiance: 'Ambiance' };
 export const DEFAULT_OPTIONS = { renderDistance: 8, fov: 75, sensitivity: 1, showFps: false };
 
 export function loadOptions() {
@@ -58,7 +59,7 @@ export class Options {
     const o = this.options;
     const audio = this.getAudio();
     const volumes = audio?.getVolume ? ['general', 'musique', 'blocs', 'creatures', 'joueur', 'ambiance']
-      .map((c) => this.slider(`vol:${c}`, `Volume ${c}`, 0, 1, 0.05, audio.getVolume(c) ?? 1, (v) => `${Math.round(v * 100)} %`)).join('') : '';
+      .map((c) => this.slider(`vol:${c}`, VOLUME_LABELS[c] ?? `Volume ${c}`, 0, 1, 0.05, audio.getVolume(c) ?? 1, (v) => `${Math.round(v * 100)} %`)).join('') : '';
     const diff = this.getDifficulty();
     this.root.querySelector('.opt-body').innerHTML = `
       ${this.slider('renderDistance', 'Distance de rendu', 2, 16, 1, o.renderDistance, (v) => `${v} chunks`)}
