@@ -2,14 +2,39 @@
 // on évite donc les clés texte de World.getBlock en gardant le dernier chunk consulté.
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT } from '../world/blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y } from '../world/constants.js';
+import { collisionBoxes, FULL } from '../world/behaviors.js';
 
 export const SOLID = new Uint8Array(BLOCK_COUNT);
 export const LIQUID = new Uint8Array(BLOCK_COUNT);
 export const OPAQUE = new Uint8Array(BLOCK_COUNT); // arrête la lumière du ciel
+export const IS_LAVA = new Uint8Array(BLOCK_COUNT); // tous les états de la lave (niveaux d'écoulement)
+export const IS_WATER = new Uint8Array(BLOCK_COUNT);
 for (const d of BLOCK_DEFS) {
+  IS_LAVA[d.num] = d.key === 'lave' ? 1 : 0;
+  IS_WATER[d.num] = d.liquid && d.key !== 'lave' ? 1 : 0;
   SOLID[d.num] = d.solid ? 1 : 0;
   LIQUID[d.num] = d.liquid ? 1 : 0;
   OPAQUE[d.num] = d.lightOpacity >= 15 ? 1 : 0;
+}
+
+/**
+ * Hauteur du haut de la collision d'un bloc, d'après ses boîtes exactes (src/world/behaviors.js) :
+ * 0 = on le traverse, 0,5 = dalle basse, 1 = cube, 1,5 = barrière.
+ */
+export function blockTop(num) {
+  if (!SOLID[num]) return 0;
+  const boxes = collisionBoxes(num);
+  if (boxes === FULL) return 1;
+  let top = 0;
+  for (let i = 0; i < boxes.length; i++) if (boxes[i][4] > top) top = boxes[i][4];
+  return top;
+}
+
+/** Le bloc porte-t-il une créature debout sur sa face supérieure (cube, dalle haute, chemin…) ? */
+export function supports(num) {
+  if (!SOLID[num]) return false;
+  const top = blockTop(num);
+  return top >= 0.9 && top <= 1;
 }
 
 export const LAVA = BLOCK.LAVE;
@@ -51,6 +76,8 @@ export class BlockReader {
   }
 
   solid(x, y, z) { return SOLID[this.get(x, y, z)] === 1; }
+  /** Haut de la collision du bloc (0 à 1,5), voir blockTop. */
+  top(x, y, z) { return blockTop(this.get(x, y, z)); }
   liquid(x, y, z) { return LIQUID[this.get(x, y, z)] === 1; }
 
   /** Le chunk contenant (x, z) a-t-il ses données ? */

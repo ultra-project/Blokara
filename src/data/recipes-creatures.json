@@ -1,0 +1,16 @@
+{
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": ["PP", "PP"],
+   "key": { "P": "peau_lapin" },
+   "result": { "id": "cuir", "count": 1 }
+  }
+ ],
+ "shapeless": [],
+ "smelting": [
+  { "input": "lapin_cru", "result": "lapin_cuit" },
+  { "input": "morue_crue", "result": "morue_cuite" }
+ ],
+ "fuels": {}
+}

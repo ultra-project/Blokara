@@ -2,6 +2,8 @@
 // Chaque but réserve des « canaux » (déplacement, regard) ; le but le plus prioritaire (petit nombre) qui peut
 // démarrer prend le canal et interrompt les buts moins prioritaires qui l'occupaient.
 import { canStandAt } from './spawning.js';
+import { IS_WATER, OPAQUE } from './blockReader.js';
+import { BLOCK } from '../world/blocks.js';
 
 export const MOVE = 1;
 export const LOOK = 2;
@@ -66,24 +68,33 @@ export function findGround(reader, x, y, z, height, up = 4, down = 6) {
   return null;
 }
 
+const widthOf = (t) => t.spec?.width ?? t.width ?? 0.6;
+const heightOf = (t) => t.spec?.height ?? t.height ?? 1.8;
+
+/** Choisit un point où fuir, à l'opposé de (fx, fz), et y envoie la créature. Retourne la direction. */
+function fleeFrom(m, fx, fz, speed) {
+  const ctx = m.ctx, p = m.position;
+  let ax = p.x - fx, az = p.z - fz;
+  const len = Math.hypot(ax, az);
+  if (len < 0.01) { const a = ctx.rng() * Math.PI * 2; ax = Math.cos(a); az = Math.sin(a); } else { ax /= len; az /= len; }
+  for (let tries = 0; tries < 4; tries++) {
+    const a = Math.atan2(az, ax) + (ctx.rng() - 0.5) * 1.6;
+    const d = 6 + ctx.rng() * 5;
+    const x = Math.floor(p.x + Math.cos(a) * d), z = Math.floor(p.z + Math.sin(a) * d);
+    const y = findGround(ctx.reader, x, Math.floor(p.y), z, m.spec.height);
+    if (y !== null) { m.navigateTo(x, y, z, speed); break; }
+  }
+  return { x: ax, z: az };
+}
+
 /** Fuite après un coup (passifs). */
 export class PanicGoal extends Goal {
   constructor(mob) { super(mob, 1, MOVE); }
   canStart() { return this.mob.panicTime > 0; }
   start() { this.pick(); }
   pick() {
-    const m = this.mob, ctx = m.ctx, p = m.position;
-    let ax = p.x - (m.threat?.x ?? p.x), az = p.z - (m.threat?.z ?? p.z);
-    const len = Math.hypot(ax, az);
-    if (len < 0.01) { const a = ctx.rng() * Math.PI * 2; ax = Math.cos(a); az = Math.sin(a); } else { ax /= len; az /= len; }
-    this.away = { x: ax, z: az };
-    for (let tries = 0; tries < 4; tries++) {
-      const a = Math.atan2(az, ax) + (ctx.rng() - 0.5) * 1.6;
-      const d = 6 + ctx.rng() * 5;
-      const x = Math.floor(p.x + Math.cos(a) * d), z = Math.floor(p.z + Math.sin(a) * d);
-      const y = findGround(ctx.reader, x, Math.floor(p.y), z, m.spec.height);
-      if (y !== null) { m.navigateTo(x, y, z, m.spec.runSpeed); return; }
-    }
+    const m = this.mob, p = m.position;
+    this.away = fleeFrom(m, m.threat?.x ?? p.x, m.threat?.z ?? p.z, m.spec.runSpeed);
   }
   tick() {
     const m = this.mob;
@@ -94,14 +105,42 @@ export class PanicGoal extends Goal {
   stop() { this.mob.stopNav(); }
 }
 
-/** Promenade au hasard. */
+/** Créature farouche (lapin, renard) : s'écarte du joueur qui approche debout, sauf s'il tient sa nourriture. */
+export class AvoidPlayerGoal extends Goal {
+  constructor(mob, priority = 3) { super(mob, priority, MOVE); }
+  near(d) {
+    const m = this.mob, pl = m.ctx.player;
+    if (!pl || pl.dead || pl.sneaking || m.tamed) return false;
+    if (m.spec.food && m.ctx.playerHolds === m.spec.food) return false;
+    return m.position.distanceToSquared(pl.position) < d * d;
+  }
+  canStart() { return this.near(this.mob.spec.shy); }
+  canContinue() { return this.near(this.mob.spec.shy + 3); }
+  start() { this.pick(); }
+  pick() {
+    const m = this.mob, pl = m.ctx.player;
+    this.away = fleeFrom(m, pl.position.x, pl.position.z, m.spec.runSpeed);
+  }
+  tick() {
+    const m = this.mob;
+    if (m.nav.done) this.pick();
+    if (!m.nav.path) m.steer(this.away.x, this.away.z, m.spec.runSpeed);
+  }
+  stop() { this.mob.stopNav(); }
+}
+
+/** Promenade au hasard (autour de son point d'attache pour un villageois). */
 export class WanderGoal extends Goal {
   constructor(mob, priority = 5) { super(mob, priority, MOVE); this.timer = 0; }
   canStart() {
     const m = this.mob, ctx = m.ctx;
     if (ctx.rng() > 0.025) return false;
-    const p = m.position;
-    const x = Math.floor(p.x + (ctx.rng() - 0.5) * 16), z = Math.floor(p.z + (ctx.rng() - 0.5) * 16);
+    const p = m.position, a = m.anchor;
+    let x = Math.floor(p.x + (ctx.rng() - 0.5) * 16), z = Math.floor(p.z + (ctx.rng() - 0.5) * 16);
+    if (a && Math.hypot(x - a.x, z - a.z) > a.radius) {
+      x = Math.floor(a.x + (ctx.rng() - 0.5) * a.radius * 1.4);
+      z = Math.floor(a.z + (ctx.rng() - 0.5) * a.radius * 1.4);
+    }
     const y = findGround(ctx.reader, x, Math.floor(p.y), z, m.spec.height);
     if (y === null) return false;
     // Les créatures qui brûlent ne sortent pas se promener au soleil.
@@ -135,7 +174,7 @@ export class LookAtPlayerGoal extends Goal {
   stop() { this.mob.lookAt = null; }
 }
 
-/** Au repos : regarder ailleurs, ou brouter (vache, mouton). */
+/** Au repos : regarder ailleurs. */
 export class IdleLookGoal extends Goal {
   constructor(mob, priority = 7) { super(mob, priority, LOOK); this.timer = 0; }
   canStart() { return this.mob.ctx.rng() < 0.02; }
@@ -143,17 +182,122 @@ export class IdleLookGoal extends Goal {
   start() {
     const m = this.mob, rng = m.ctx.rng;
     this.timer = 30 + Math.floor(rng() * 50);
-    this.grazing = m.spec.grazes && !m.nav.path && rng() < 0.5;
     const a = m.yaw + (rng() - 0.5) * 2.4;
     m.lookAt = {
       x: m.position.x + Math.sin(a) * 4, y: m.position.y + m.spec.eye + (rng() - 0.6) * 1.5, z: m.position.z + Math.cos(a) * 4,
     };
   }
-  tick() {
-    this.timer--;
-    if (this.grazing) this.mob.grazeTarget = this.mob.nav.path ? 0 : 1;
+  tick() { this.timer--; }
+  stop() { this.mob.lookAt = null; }
+}
+
+/**
+ * Brouter (vache, mouton) : la tête baissée deux secondes, puis l'herbe est mangée (le bloc d'herbe devient
+ * de la terre, les herbes hautes disparaissent). La laine du mouton tondu repousse, le petit grandit plus vite.
+ */
+export class EatGrassGoal extends Goal {
+  constructor(mob, priority = 4) { super(mob, priority, MOVE | LOOK); this.timer = 0; }
+  grassAt() {
+    const m = this.mob, r = m.ctx.reader, p = m.position;
+    const x = Math.floor(p.x), y = Math.floor(p.y + 0.3), z = Math.floor(p.z);
+    if (BLOCK.HERBE_HAUTE !== undefined && r.get(x, y, z) === BLOCK.HERBE_HAUTE) return { x, y, z, tall: true };
+    if (r.get(x, y - 1, z) === BLOCK.BLOC_HERBE) return { x, y: y - 1, z, tall: false };
+    return null;
   }
-  stop() { this.mob.lookAt = null; this.mob.grazeTarget = 0; }
+  canStart() {
+    const m = this.mob;
+    if (!m.body.onGround || m.ctx.rng() > (m.sheared || m.baby ? 0.02 : 0.004)) return false;
+    return this.grassAt() !== null;
+  }
+  canContinue() { return this.timer > 0; }
+  start() { this.timer = 40; this.mob.stopNav(); this.mob.lookAt = null; }
+  tick() {
+    const m = this.mob;
+    m.grazeTarget = 1;
+    if (--this.timer === 4) {
+      const g = this.grassAt();
+      if (g) m.ctx.grassEaten(m, g);
+    }
+  }
+  stop() { this.mob.grazeTarget = 0; }
+}
+
+/** Suivre le joueur qui tient la nourriture de l'espèce. */
+export class TemptGoal extends Goal {
+  constructor(mob, priority = 3) { super(mob, priority, MOVE | LOOK); this.repathAt = 0; }
+  tempted(d) {
+    const m = this.mob, pl = m.ctx.player;
+    if (!pl || pl.dead || m.ctx.playerHolds !== m.spec.food) return false;
+    return m.position.distanceToSquared(pl.position) < d * d;
+  }
+  canStart() { return this.tempted(10); }
+  canContinue() { return this.tempted(12); }
+  start() { this.repathAt = 0; }
+  tick() {
+    const m = this.mob, t = m.ctx.player.position;
+    m.lookAtPlayer();
+    const dx = t.x - m.position.x, dz = t.z - m.position.z;
+    const dist = Math.hypot(dx, dz);
+    if (dist < 2.2) { m.stopNav(); m.faceToward(dx, dz); return; }
+    if (m.age >= this.repathAt) {
+      m.navigateTo(t.x, t.y + 0.3, t.z, m.spec.speed * 1.25, 1.5);
+      this.repathAt = m.age + 15;
+    }
+    if (!m.nav.path) m.steer(dx, dz, m.spec.speed * 1.25);
+  }
+  stop() { this.mob.stopNav(); this.mob.lookAt = null; }
+}
+
+/** Reproduction : deux adultes nourris se rejoignent ; un petit naît après deux secondes côte à côte. */
+export class BreedGoal extends Goal {
+  constructor(mob, priority = 2) { super(mob, priority, MOVE | LOOK); this.partner = null; this.together = 0; }
+  canStart() {
+    const m = this.mob;
+    if (m.loveTicks <= 0 || m.baby || m.age % 10 !== 0) return false;
+    this.partner = m.ctx.findMate(m);
+    return this.partner !== null;
+  }
+  canContinue() {
+    const p = this.partner;
+    return this.mob.loveTicks > 0 && p && p.alive && p.loveTicks > 0;
+  }
+  start() { this.together = 0; }
+  tick() {
+    const m = this.mob, o = this.partner;
+    const dx = o.position.x - m.position.x, dz = o.position.z - m.position.z;
+    const dist = Math.hypot(dx, dz);
+    m.lookAt = { x: o.position.x, y: o.position.y + o.spec.eye, z: o.position.z };
+    if (dist > (m.spec.width + o.spec.width) / 2 + 0.5) {
+      if (m.age % 15 === 0 || m.nav.done) m.navigateTo(o.position.x, o.position.y + 0.3, o.position.z, m.spec.speed * 1.2, 1);
+      if (!m.nav.path) m.steer(dx, dz, m.spec.speed * 1.2);
+      return;
+    }
+    m.stopNav();
+    m.faceToward(dx, dz);
+    if (++this.together >= 40) m.ctx.breed(m, o);
+  }
+  stop() { this.mob.stopNav(); this.mob.lookAt = null; this.partner = null; }
+}
+
+/** Un petit reste près d'un adulte de son espèce. */
+export class FollowParentGoal extends Goal {
+  constructor(mob, priority = 4) { super(mob, priority, MOVE); this.parent = null; }
+  canStart() {
+    const m = this.mob;
+    if (!m.baby || m.age % 40 !== 0) return false;
+    this.parent = m.ctx.nearestAdult(m, 16);
+    return this.parent !== null && this.parent.position.distanceToSquared(m.position) > 16;
+  }
+  canContinue() {
+    const m = this.mob, p = this.parent;
+    return m.baby && p && p.alive && p.position.distanceToSquared(m.position) > 6;
+  }
+  tick() {
+    const m = this.mob, t = this.parent.position;
+    if (m.age % 20 === 0 || m.nav.done) m.navigateTo(t.x, t.y + 0.3, t.z, m.spec.speed * 1.3, 1.5);
+    if (!m.nav.path) m.steer(t.x - m.position.x, t.z - m.position.z, m.spec.speed * 1.3);
+  }
+  stop() { this.mob.stopNav(); this.parent = null; }
 }
 
 /** Se mettre à l'ombre quand le soleil brûle (zombie, squelette). */
@@ -178,7 +322,94 @@ export class SeekShadeGoal extends Goal {
   stop() { this.mob.stopNav(); this.nextTry = this.mob.age + 40; }
 }
 
-/** Base des buts d'attaque : poursuite du joueur par A*, recalculé toutes les 10 à 40 ticks. */
+/** Villageois : à la tombée de la nuit, il rentre sous un toit près de chez lui et y reste jusqu'au matin. */
+export class GoHomeGoal extends Goal {
+  constructor(mob, priority = 2) { super(mob, priority, MOVE); this.nextTry = 0; }
+  sheltered() {
+    const m = this.mob, p = m.position;
+    return m.ctx.reader.skyLight(Math.floor(p.x), Math.floor(p.y + 1), Math.floor(p.z)) < 15;
+  }
+  canStart() {
+    const m = this.mob, ctx = m.ctx;
+    if (ctx.daylight > 0.3 || m.age < this.nextTry) return false;
+    if (m.home) { this.dest = m.home; return true; }
+    if (this.sheltered()) {
+      m.home = { x: Math.floor(m.position.x), y: Math.floor(m.position.y + 0.3), z: Math.floor(m.position.z) };
+      this.dest = m.home;
+      return true;
+    }
+    const a = m.anchor ?? { x: m.position.x, z: m.position.z, radius: 14 };
+    for (let i = 0; i < 12; i++) {
+      const x = Math.floor(a.x + (ctx.rng() - 0.5) * a.radius * 2), z = Math.floor(a.z + (ctx.rng() - 0.5) * a.radius * 2);
+      const y = findGround(ctx.reader, x, Math.floor(m.position.y), z, m.spec.height, 4, 4);
+      if (y === null || ctx.reader.skyLight(x, y + 1, z) >= 15) continue;
+      m.home = { x, y, z };
+      this.dest = m.home;
+      return true;
+    }
+    this.nextTry = m.age + 100; // aucun abri : il reste dehors (et réessaiera)
+    return false;
+  }
+  canContinue() { return this.mob.ctx.daylight <= 0.35; }
+  start() { this.go(); }
+  go() {
+    const m = this.mob, d = this.dest;
+    m.navigateTo(d.x, d.y, d.z, m.spec.speed * 1.4);
+  }
+  tick() {
+    const m = this.mob, d = this.dest;
+    if (!m.nav.done) return;
+    const far = Math.hypot(d.x + 0.5 - m.position.x, d.z + 0.5 - m.position.z) > 1.5;
+    if (far && m.age % 40 === 0) {
+      // Abri inaccessible depuis ici : on en cherchera un autre.
+      if (m.nav.failed && m.ctx.rng() < 0.3) { m.home = null; this.nextTry = m.age + 40; this.dest = { ...d }; }
+      this.go();
+    }
+  }
+  stop() { this.mob.stopNav(); }
+}
+
+/** Loup apprivoisé : assis, il ne bouge plus. */
+export class SitGoal extends Goal {
+  constructor(mob) { super(mob, 1, MOVE); }
+  canStart() { return this.mob.sitting && !this.mob.target; }
+  start() { this.mob.stopNav(); }
+  tick() { this.mob.stopNav(); }
+}
+
+/** Loup apprivoisé : il suit son maître, et le rejoint d'un bond s'il est trop loin. */
+export class FollowOwnerGoal extends Goal {
+  constructor(mob, priority = 3) { super(mob, priority, MOVE); this.repathAt = 0; }
+  far(d) {
+    const m = this.mob, pl = m.ctx.player;
+    return m.tamed && !m.sitting && pl && !pl.dead && m.position.distanceToSquared(pl.position) > d * d;
+  }
+  canStart() { return this.far(6); }
+  canContinue() { return this.far(3); }
+  start() { this.repathAt = 0; }
+  tick() {
+    const m = this.mob, ctx = m.ctx, t = ctx.player.position;
+    const dist = m.position.distanceTo(t);
+    if (dist > 20 && m.age % 20 === 0) {
+      // Trop loin : il réapparaît à côté de son maître.
+      for (let i = 0; i < 8; i++) {
+        const x = Math.floor(t.x + (ctx.rng() - 0.5) * 6), z = Math.floor(t.z + (ctx.rng() - 0.5) * 6);
+        const y = findGround(ctx.reader, x, Math.floor(t.y), z, m.spec.height, 2, 3);
+        if (y === null) continue;
+        m.teleport(x + 0.5, y, z + 0.5);
+        return;
+      }
+    }
+    if (m.age >= this.repathAt) {
+      m.navigateTo(t.x, t.y + 0.3, t.z, dist > 10 ? m.spec.runSpeed : m.spec.speed * 1.6, 2);
+      this.repathAt = m.age + 15;
+    }
+    if (!m.nav.path) m.steer(t.x - m.position.x, t.z - m.position.z, m.spec.speed * 1.6);
+  }
+  stop() { this.mob.stopNav(); }
+}
+
+/** Base des buts d'attaque : poursuite de la cible par A*, recalculé toutes les 10 à 40 ticks. */
 class ChaseGoal extends Goal {
   constructor(mob, priority) { super(mob, priority, MOVE | LOOK); this.repathAt = 0; }
   canStart() { return this.mob.target !== null; }
@@ -193,7 +424,11 @@ class ChaseGoal extends Goal {
       this.repathAt = m.age + 10 + Math.floor(m.ctx.rng() * 10) + (dist > 16 ? 20 : 0);
     }
     // Sans chemin (calcul en attente, but inaccessible), on avance droit sur la cible.
-    if (!m.nav.path) m.steer(t.x - m.position.x, t.z - m.position.z, m.spec.runSpeed);
+    // L'araignée fait de même dès que le chemin s'arrête au pied d'un mur : elle l'escalade.
+    if (!m.nav.path || (m.spec.climbs && m.nav.failed && m.body.hitWall)) {
+      if (m.nav.path && m.spec.climbs) { m.nav.path = null; m.nav.done = true; }
+      m.steer(t.x - m.position.x, t.z - m.position.z, m.spec.runSpeed);
+    }
   }
   stop() {
     this.mob.stopNav();
@@ -202,24 +437,28 @@ class ChaseGoal extends Goal {
   }
 }
 
-/** Mêlée (zombie). */
+/** Mêlée (zombie, loup, ours, araignée qui bondit). */
 export class MeleeGoal extends ChaseGoal {
   constructor(mob) { super(mob, 2); }
   tick() {
     const m = this.mob, t = m.target;
     const dx = t.position.x - m.position.x, dz = t.position.z - m.position.z, dy = t.position.y - m.position.y;
     const dist = Math.hypot(dx, dz);
-    m.lookAtPlayer();
-    if (dist < 2.5 && Math.abs(dy) < 1.3) {
+    m.lookAtTarget();
+    const reach = (m.spec.width + widthOf(t)) / 2 + 1.3;
+    if (dist < reach + 0.9 && Math.abs(dy) < 1.3) {
       m.stopNav();
-      if (dist > 1.5) m.steer(dx, dz, m.spec.runSpeed); // à portée de bras, sans coller au joueur
+      if (dist > reach - 0.1) m.steer(dx, dz, m.spec.runSpeed); // à portée de bras, sans coller à la cible
       else m.faceToward(dx, dz);
     } else this.chase(dist);
-    const reach = (m.spec.width + (t.width ?? 0.6)) / 2 + 1.3;
-    if (m.attackCooldown <= 0 && dist < reach && dy > -m.spec.height && dy < (t.height ?? 1.8)) {
+    // L'araignée bondit sur sa proie.
+    if (m.spec.leaps && m.body.onGround && dist > 2 && dist < 5 && Math.abs(dy) < 2 && m.ctx.rng() < 0.06) {
+      m.leap(dx / dist, dz / dist);
+    }
+    if (m.attackCooldown <= 0 && dist < reach && dy > -m.spec.height && dy < heightOf(t)) {
       m.attackCooldown = m.spec.attackInterval;
       m.attackAnim = 1;
-      m.ctx.hurtPlayer(m, m.spec.melee, 'mob', dx, dz);
+      m.ctx.hurtTarget(m, t, m.spec.melee, dx, dz);
     }
   }
 }
@@ -235,7 +474,7 @@ export class RangedGoal extends ChaseGoal {
     const m = this.mob, t = m.target, ctx = m.ctx;
     const dx = t.position.x - m.position.x, dz = t.position.z - m.position.z;
     const dist = Math.hypot(dx, dz);
-    m.lookAtPlayer();
+    m.lookAtTarget();
     if (!m.canSeeTarget || dist > 15) {
       m.aimTarget = 0;
       this.chase(dist);
@@ -261,5 +500,172 @@ export class RangedGoal extends ChaseGoal {
       m.attackCooldown = m.spec.attackInterval * (0.8 + ctx.rng() * 0.5);
       ctx.shootArrow(m, t);
     }
+  }
+}
+
+/**
+ * Rampeur : il s'approche, s'immobilise à moins de 3 blocs et gonfle 1,5 s avant d'exploser.
+ * La mèche s'éteint si la cible s'éloigne à plus de 7 blocs ou disparaît derrière un mur.
+ */
+export class ExplodeGoal extends ChaseGoal {
+  constructor(mob) { super(mob, 2); this.lit = false; }
+  start() { super.start(); this.lit = false; }
+  tick() {
+    const m = this.mob, t = m.target;
+    const dx = t.position.x - m.position.x, dz = t.position.z - m.position.z, dy = t.position.y - m.position.y;
+    const dist = Math.hypot(dx, dy, dz);
+    m.lookAtTarget();
+    if (this.lit) { if (dist > 7 || !m.canSeeTarget) this.lit = false; }
+    else if (dist < 3 && m.canSeeTarget) this.lit = true;
+    if (this.lit) {
+      m.stopNav();
+      m.faceToward(dx, dz);
+      m.fusing = true;
+    } else this.chase(dist);
+  }
+  stop() { super.stop(); this.lit = false; }
+}
+
+/** Slime : bonds vers sa cible, sinon dans une direction qui change de temps en temps ; blesse au contact. */
+export class SlimeGoal extends Goal {
+  constructor(mob) { super(mob, 2, MOVE | LOOK); this.heading = 0; this.turnAt = 0; }
+  canStart() { return true; }
+  canContinue() { return true; }
+  tick() {
+    const m = this.mob, t = m.target, rng = m.ctx.rng;
+    if (t) {
+      const dx = t.position.x - m.position.x, dz = t.position.z - m.position.z, dy = t.position.y - m.position.y;
+      const dist = Math.hypot(dx, dz);
+      m.lookAtTarget();
+      m.hopEager = true;
+      if (dist > 0.05) m.steer(dx, dz, m.spec.runSpeed);
+      const reach = (m.spec.width + widthOf(t)) / 2 + 0.25;
+      if (m.spec.melee > 0 && m.attackCooldown <= 0 && dist < reach && dy > -m.spec.height - 0.2 && dy < heightOf(t)) {
+        m.attackCooldown = m.spec.attackInterval;
+        m.ctx.hurtTarget(m, t, m.spec.melee, dx, dz);
+      }
+      return;
+    }
+    m.hopEager = false;
+    if (m.age >= this.turnAt) {
+      this.turnAt = m.age + 60 + Math.floor(rng() * 100);
+      this.heading = rng() * Math.PI * 2;
+      this.idle = rng() < 0.3;
+    }
+    if (!this.idle) m.steer(Math.sin(this.heading), Math.cos(this.heading), m.spec.speed);
+  }
+  stop() { this.mob.lookAt = null; }
+}
+
+/** Nage (poisson, calmar) : va d'un point d'eau à un autre ; file tout droit quand on l'effraie. */
+export class SwimGoal extends Goal {
+  constructor(mob) { super(mob, 5, MOVE); this.timer = 0; }
+  canStart() { return true; }
+  canContinue() { return true; }
+  pick() {
+    const m = this.mob, ctx = m.ctx, r = ctx.reader, p = m.position;
+    const scared = m.panicTime > 0;
+    const range = scared ? 9 : 6;
+    this.timer = scared ? 20 : 40 + Math.floor(ctx.rng() * 80);
+    m.swimSpeed = scared ? m.spec.runSpeed : m.spec.speed;
+    for (let i = 0; i < 6; i++) {
+      let x = p.x + (ctx.rng() - 0.5) * 2 * range, z = p.z + (ctx.rng() - 0.5) * 2 * range;
+      if (scared && m.threat && (x - p.x) * (p.x - m.threat.x) + (z - p.z) * (p.z - m.threat.z) < 0) {
+        x = p.x * 2 - x; z = p.z * 2 - z; // à l'opposé de la menace
+      }
+      const y = p.y + (ctx.rng() - 0.5) * 4;
+      const bx = Math.floor(x), by = Math.floor(y), bz = Math.floor(z);
+      if (!IS_WATER[r.get(bx, by, bz)] || !IS_WATER[r.get(bx, by + 1, bz)]) continue;
+      // Pas à travers un mur : le milieu du trajet doit être dans l'eau lui aussi.
+      if (!IS_WATER[r.get(Math.floor((x + p.x) / 2), Math.floor((y + p.y) / 2), Math.floor((z + p.z) / 2))]) continue;
+      m.swimTarget = { x, y: by + 0.3, z };
+      return;
+    }
+    m.swimTarget = null;
+    this.timer = 15;
+  }
+  tick() {
+    const m = this.mob;
+    if (!m.body.inWater) { m.swimTarget = null; this.timer = 0; return; }
+    const t = m.swimTarget;
+    const arrived = t && m.position.distanceToSquared(t) < 0.5;
+    if (--this.timer <= 0 || arrived || (m.panicTime > 0 && m.swimSpeed < m.spec.runSpeed)) this.pick();
+  }
+}
+
+/**
+ * Vol : la chauve-souris volette dans le noir et se suspend parfois au plafond ; le perroquet s'envole
+ * de temps en temps (ou quand on l'effraie) puis se repose.
+ */
+export class FlyGoal extends Goal {
+  constructor(mob, priority = 4) { super(mob, priority, MOVE); this.timer = 0; this.rest = 0; }
+  canStart() {
+    const m = this.mob;
+    if (m.spec.flies) return true;
+    return m.panicTime > 0 || (m.body.onGround && m.ctx.rng() < 0.004);
+  }
+  canContinue() {
+    const m = this.mob;
+    return m.spec.flies || this.flight > 0;
+  }
+  start() {
+    const m = this.mob;
+    this.flight = 80 + Math.floor(m.ctx.rng() * 120);
+    m.flying = true;
+    this.timer = 0;
+  }
+  airAt(x, y, z) {
+    const r = this.mob.ctx.reader;
+    return r.ready(x, z) && r.get(Math.floor(x), Math.floor(y), Math.floor(z)) === 0;
+  }
+  pick() {
+    const m = this.mob, ctx = m.ctx, r = ctx.reader, p = m.position;
+    const bat = m.spec.flies;
+    this.timer = 20 + Math.floor(ctx.rng() * 40);
+    for (let i = 0; i < 6; i++) {
+      const x = p.x + (ctx.rng() - 0.5) * 12, z = p.z + (ctx.rng() - 0.5) * 12;
+      let y = p.y + (ctx.rng() - 0.5) * (bat ? 5 : 3);
+      if (!bat) {
+        // Le perroquet reste à quelques blocs au-dessus du sol.
+        const g = findGround(r, Math.floor(x), Math.floor(p.y), Math.floor(z), 1, 6, 8);
+        if (g === null) continue;
+        y = Math.min(Math.max(y, g + 1.5), g + 5);
+      }
+      if (!this.airAt(x, y, z) || !this.airAt((x + p.x) / 2, (y + p.y) / 2, (z + p.z) / 2)) continue;
+      // La chauve-souris fuit la lumière du jour.
+      if (bat && ctx.daylight > 0.5 && r.skyLight(Math.floor(x), Math.floor(y), Math.floor(z)) > 8) continue;
+      m.flyTarget = { x, y, z };
+      return;
+    }
+    m.flyTarget = null;
+  }
+  tick() {
+    const m = this.mob, ctx = m.ctx, p = m.position;
+    if (m.hanging) {
+      // Suspendue : elle se réveille si on la dérange ou si son plafond disparaît.
+      const pl = ctx.player;
+      const disturbed = m.panicTime > 0 || (pl && !pl.dead && pl.position.distanceToSquared(p) < 16);
+      const roof = OPAQUE[ctx.reader.get(Math.floor(p.x), Math.floor(p.y + m.spec.height + 0.2), Math.floor(p.z))];
+      if (--this.rest <= 0 || disturbed || !roof) { m.hanging = false; this.timer = 0; }
+      return;
+    }
+    if (!m.spec.flies) this.flight--;
+    const t = m.flyTarget;
+    if (--this.timer <= 0 || !t || p.distanceToSquared(t) < 0.4 || m.body.hitWall) this.pick();
+    // Un plafond juste au-dessus : la chauve-souris s'y accroche un moment.
+    if (m.spec.flies && m.panicTime <= 0 && m.age % 20 === 0 && ctx.rng() < 0.15) {
+      const top = Math.floor(p.y + m.spec.height + 0.35);
+      if (OPAQUE[ctx.reader.get(Math.floor(p.x), top, Math.floor(p.z))]) {
+        m.hanging = true;
+        m.flyTarget = null;
+        this.rest = 100 + Math.floor(ctx.rng() * 300);
+      }
+    }
+  }
+  stop() {
+    const m = this.mob;
+    m.flying = false;
+    m.hanging = false;
+    m.flyTarget = null;
   }
 }

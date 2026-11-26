@@ -1,7 +1,9 @@
 // Recherche de chemin A* sur la grille de blocs (cahier des charges §8.6).
 // Un nœud = le bloc où se trouvent les pieds. Déplacements : marche (8 directions, sans couper les coins),
 // saut d'un bloc, chute de 3 blocs au plus, nage (coûteuse). La lave est interdite.
-import { SOLID, LIQUID, LAVA } from './blockReader.js';
+// Les blocs non cubiques comptent d'après leurs boîtes de collision exactes : on marche sur une dalle
+// basse (nœud « surélevé »), on ne passe ni sur ni par-dessus une barrière (1,5 bloc de haut).
+import { SOLID, LIQUID, IS_LAVA, blockTop } from './blockReader.js';
 
 const BLOCKED = 0, GROUND = 1, SWIM = 2, OPEN = 3;
 const RANGE = 48;             // rayon maximal autour du départ
@@ -20,16 +22,23 @@ const DIRS = [
 /** Type du nœud (x, y, z) pour une créature haute de `h` blocs. */
 function classify(reader, x, y, z, h) {
   const feet = reader.get(x, y, z);
-  if (SOLID[feet] || feet === LAVA) return BLOCKED;
+  if (IS_LAVA[feet]) return BLOCKED;
+  const top = blockTop(feet);
+  if (top > 0.5) return BLOCKED;
   for (let i = 1; i < h; i++) {
     const id = reader.get(x, y + i, z);
-    if (SOLID[id] || id === LAVA) return BLOCKED;
+    if (SOLID[id] || IS_LAVA[id]) return BLOCKED;
   }
+  if (top > 0) return GROUND; // dalle basse, tapis : on se tient dessus
   if (LIQUID[feet]) return SWIM;
-  const below = reader.get(x, y - 1, z);
-  if (SOLID[below]) return GROUND;
+  const below = blockTop(reader.get(x, y - 1, z));
+  if (below > 1) return BLOCKED; // barrière ou muret en dessous : il dépasse dans ce bloc
+  if (below >= 0.9) return GROUND;
   return OPEN;
 }
+
+/** Hauteur du sol dans le bloc des pieds (0, ou le haut d'une dalle basse). */
+const floorOffset = (reader, x, y, z) => blockTop(reader.get(x, y, z));
 
 /**
  * @param reader  BlockReader (ou objet avec get(x, y, z))
@@ -161,6 +170,8 @@ export function findPath(reader, start, goal, opts = {}) {
         // Bloqué : saut d'un bloc s'il y a la place au-dessus de la tête.
         if (SOLID[reader.get(x, y + h, z)]) continue;
         const up = type(nx, y + 1, nz);
+        // Une dalle posée sur l'obstacle le rend trop haut (1,5 bloc), sauf depuis une autre dalle.
+        if (up === GROUND && floorOffset(reader, nx, y + 1, nz) - floorOffset(reader, x, y, z) > 0.3) continue;
         if (up === GROUND) visit(n, nx, y + 1, nz, 1 + JUMP_COST);
         else if (up === SWIM) visit(n, nx, y + 1, nz, 1 + JUMP_COST + WATER_COST);
       }

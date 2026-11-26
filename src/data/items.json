@@ -1367,6 +1367,130 @@
     "toughness": 2,
     "durability": 429
    }
+  },
+  {
+   "key": "lapin_cru",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 3,
+    "saturation": 1.8
+   },
+   "icon": {
+    "shape": "meat",
+    "color": "#e0948a"
+   }
+  },
+  {
+   "key": "lapin_cuit",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 5,
+    "saturation": 6
+   },
+   "icon": {
+    "shape": "meat",
+    "color": "#b8763e"
+   }
+  },
+  {
+   "key": "peau_lapin",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "leather",
+    "color": "#b89068"
+   }
+  },
+  {
+   "key": "patte_lapin",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "bone",
+    "color": "#c8a47a"
+   }
+  },
+  {
+   "key": "ecaille_tortue",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "gem",
+    "color": "#5aa04a"
+   }
+  },
+  {
+   "key": "morue_crue",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 2,
+    "saturation": 0.4
+   },
+   "icon": {
+    "shape": "meat",
+    "color": "#9ab0b8"
+   }
+  },
+  {
+   "key": "morue_cuite",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 5,
+    "saturation": 6
+   },
+   "icon": {
+    "shape": "meat",
+    "color": "#d8b07a"
+   }
+  },
+  {
+   "key": "poche_encre",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#24263a"
+   }
+  },
+  {
+   "key": "oeil_araignee",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 2,
+    "saturation": 3.2,
+    "effect": {
+     "type": "poison",
+     "chance": 1,
+     "seconds": 5
+    }
+   },
+   "icon": {
+    "shape": "flesh",
+    "color": "#a8283a"
+   }
+  },
+  {
+   "key": "poudre_a_canon",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "powder",
+    "color": "#5a5a5e"
+   }
+  },
+  {
+   "key": "boule_slime",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#6ccf5a"
+   }
   }
  ]
 }

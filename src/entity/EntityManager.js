@@ -1,36 +1,56 @@
 // Gestionnaire des entités (cahier des charges §8) : créatures, flèches et objets au sol.
 // La simulation tourne à pas fixe (20 ticks/s) ; le rendu interpole entre deux ticks.
+//
+// API utilisée par le reste du jeu :
+//   update(dt)                              à chaque image
+//   spawnMob(type, x, y, z, opts)           fait apparaître une créature (opts : hp, yaw, variant, baby, size, tamed)
+//   spawnVillagers(x, y, z, n)              n villageois attachés au village centré en (x, z)
+//   spawnItem(x, y, z, stack, opts)         lâche un objet au sol
+//   pickEntity(origin, dir, maxDist)        créature visée (clic gauche et clic droit)
+//   attack(entity, damage, dir, opts)       coup du joueur
+//   interact(entity, player) → bool         clic droit du joueur sur une créature (nourrir, tondre, apprivoiser)
+//   explode(x, y, z, power, opts)           explosion (dégâts, blocs cassés, événement `explosion`)
+//   serialize() / restore(data)             sauvegarde
 import * as THREE from 'three';
 import { TICK } from './Body.js';
-import { BlockReader, SOLID } from './blockReader.js';
+import { BlockReader, SOLID, LIQUID, IS_WATER } from './blockReader.js';
 import { Mob } from './Mob.js';
 import { Arrow, aimArrow } from './Arrow.js';
 import { ItemEntity, mergeStacks, canMergeStacks, MERGE_RADIUS, PICKUP_DELAY_DEFAULT } from './ItemEntity.js';
-import { SPECIES, FOLLOW_RANGE } from './species.js';
+import { SPECIES, FOLLOW_RANGE, SLIME_SIZES, LOVE_TICKS, BREED_COOLDOWN, GROW_TICKS, woolItem } from './species.js';
 import { rollLoot } from './loot.js';
 import {
-  PASSIVE_CAP, HOSTILE_CAP, HOSTILE_MIN_DIST, HOSTILE_MAX_DIST,
-  canSpawnHostileAt, canSpawnPassiveAt, shouldDespawnHostile, pickPassiveType, chunkRoll,
+  PASSIVE_CAP, HOSTILE_CAP, WATER_CAP, AMBIENT_CAP, VILLAGER_CAP, HOSTILE_MIN_DIST, HOSTILE_MAX_DIST,
+  canSpawnHostileAt, canSpawnPassiveAt, canSpawnInWaterAt, canSpawnBatAt, shouldDespawnHostile,
+  pickPassiveType, pickWaterType, pickHostileType, herdSize, chunkRoll,
 } from './spawning.js';
 import { findGround } from './ai.js';
-import { getItem } from '../items/items.js';
+import { Effects } from './effects.js';
+import { events } from '../events.js';
+import { getItem, maxStack } from '../items/items.js';
+import { blockDrops } from '../gameplay/crafting.js';
+import { blockBroken } from '../world/behaviors.js';
+import { BLOCK, BLOCK_DEFS } from '../world/blocks.js';
 import { CHUNK_SIZE, MIN_Y, MAX_Y } from '../world/constants.js';
 
 const AI_BUDGET_MS = 1.0;        // temps de calcul de chemins autorisé par tick
 const MAX_TICKS_PER_FRAME = 5;   // à très bas FPS le monde ralentit plutôt que de saccader
 const MAX_ITEMS = 256;
 const HERD_CHANCE = 0.14;        // part des chunks qui reçoivent un troupeau à leur création
+const SHOAL_CHANCE = 0.2;        // part des chunks d'eau qui reçoivent un banc de poissons
 const POPULATE_RADIUS = 6;       // chunks autour du joueur
 const SAVE_RADIUS = 96;          // blocs : créatures passives sauvegardées
 const SAVE_MAX_MOBS = 40;
 const SAVE_MAX_ITEMS = 64;
 const SAVE_MAX_CHUNKS = 1024;
+const VILLAGE_RADIUS = 16;       // rayon de promenade des villageois autour de leur village
+const EXPLOSION_RAYS = 12;       // rayons par arête du cube de directions (12³ − 10³ = 728 rayons)
 
 export class EntityManager {
   /**
    * @param scene  THREE.Scene
-   * @param world  World (getBlock, chunks, isChunkReadyAt, generator ; getSkyLight / getBlockLight facultatifs)
-   * @param player Player (position, width, height, mode, dead, damage(), inventory.add())
+   * @param world  World (getBlock, setBlock, chunks, isChunkReadyAt, generator ; getSkyLight / getBlockLight facultatifs)
+   * @param player Player (position, velocity, width, height, mode, dead, damage(), inventory, heldItem…)
    * @param cycle  DayCycle (daylight)
    * @param rng    source de hasard (tests)
    */
@@ -43,6 +63,7 @@ export class EntityManager {
     this.reader = new BlockReader(world);
     this.followRange = FOLLOW_RANGE;
     this.spawning = true;          // apparitions naturelles (désactivable pour les tests)
+    this.playerHolds = null;       // clé de l'objet tenu par le joueur (mise à jour à chaque tick)
 
     this.mobs = [];
     this.items = [];
@@ -50,6 +71,7 @@ export class EntityManager {
     this.group = new THREE.Group();
     this.group.name = 'entites';
     scene?.add(this.group);
+    this.effects = scene ? new Effects(this.group) : null;
 
     this.populated = new Set();    // chunks dont le troupeau initial a déjà été tiré
     this.accumulator = 0;
@@ -69,6 +91,13 @@ export class EntityManager {
     return this.mobs.length + this.items.length + this.arrows.length;
   }
 
+  countCategory(category) {
+    let n = 0;
+    for (const m of this.mobs) if (m.category === category) n++;
+    return n;
+  }
+
+  /** Créatures non hostiles (animaux, poissons, chauves-souris, villageois). */
   get passiveCount() {
     let n = 0;
     for (const m of this.mobs) if (!m.hostile) n++;
@@ -76,9 +105,7 @@ export class EntityManager {
   }
 
   get hostileCount() {
-    let n = 0;
-    for (const m of this.mobs) if (m.hostile) n++;
-    return n;
+    return this.countCategory('hostile');
   }
 
   // --- Boucle -----------------------------------------------------------------------
@@ -101,6 +128,7 @@ export class EntityManager {
     for (const m of this.mobs) m.render(dt, alpha, this.time);
     for (const it of this.items) it.render(alpha, this.time);
     for (const a of this.arrows) a.render(alpha);
+    this.effects?.update(dt);
   }
 
   /** Un pas de simulation de 50 ms. Retourne le temps passé dans l'IA (ms). */
@@ -108,6 +136,8 @@ export class EntityManager {
     this.tickCount++;
     const reader = this.reader;
     reader.reset();
+    const pl = this.player;
+    this.playerHolds = pl ? pl.heldItem?.key ?? pl.selectedStack?.id ?? null : null;
 
     // 1. IA : perception, buts, puis calculs de chemin dans la limite du budget.
     const t0 = performance.now();
@@ -120,9 +150,10 @@ export class EntityManager {
 
     // 2. Physique.
     this.separate();
-    for (const m of this.mobs) {
-      if (!m.frozen) m.simulate();
-      if (m.removed && m.dead) this.dropLoot(m);
+    for (let i = 0, n = this.mobs.length; i < n; i++) {
+      const m = this.mobs[i];
+      if (!m.frozen && !m.removed) m.simulate();
+      if (m.removed && m.dead && !m.looted) this.onDeath(m);
     }
     for (const a of this.arrows) a.tick(this);
     for (const it of this.items) {
@@ -152,38 +183,50 @@ export class EntityManager {
     }
   }
 
-  /** Les créatures qui se chevauchent s'écartent doucement. */
+  /** Les créatures qui se chevauchent s'écartent doucement ; le joueur et les créatures se repoussent. */
   separate() {
     const mobs = this.mobs;
-    // Le joueur est un obstacle fixe : aucune créature ne reste plantée dans sa boîte.
     const pl = this.player;
     if (pl && !pl.dead) {
+      const pw = pl.width ?? 0.6, ph = pl.height ?? 1.8;
+      const pv = pl.velocity, pushable = pv && !pl.flying;
       for (const m of mobs) {
-        if (m.dead || m.frozen) continue;
+        if (m.dead || m.frozen || m.hanging) continue;
         const dx = m.position.x - pl.position.x, dz = m.position.z - pl.position.z;
-        const min = (m.spec.width + (pl.width ?? 0.6)) / 2 + (m.hostile ? 0.7 : 0.05);
+        const contact = (m.spec.width + pw) / 2;
+        // Les hostiles au corps à corps gardent en plus une longueur de bras.
+        const min = contact + (m.hostile && !m.base.slime ? 0.7 : 0.05);
         const d = Math.hypot(dx, dz);
         if (d >= min) continue;
         const dy = m.position.y - pl.position.y;
-        if (dy > (pl.height ?? 1.8) || dy < -m.spec.height) continue;
+        if (dy > ph || dy < -m.spec.height) continue;
         const nx = d > 0.01 ? dx / d : 1, nz = d > 0.01 ? dz / d : 0;
-        m.body.velocity.x += nx * (min - d) * 6;
-        m.body.velocity.z += nz * (min - d) * 6;
+        const heavy = m.spec.width > 1.5 ? 0.3 : 1; // un gros slime ne se pousse pas comme un lapin
+        m.body.velocity.x += nx * (min - d) * 6 * heavy;
+        m.body.velocity.z += nz * (min - d) * 6 * heavy;
+        // Le joueur ne traverse pas la créature : sa vitesse vers elle est freinée selon l'enfoncement,
+        // et il est repoussé doucement hors de sa boîte.
+        if (!pushable || d >= contact) continue;
+        const depth = Math.min(1, (contact - d) / 0.3);
+        const toward = pv.x * nx + pv.z * nz;
+        if (toward > 0) { pv.x -= nx * toward * depth; pv.z -= nz * toward * depth; }
+        const push = (contact - d) * 3;
+        pv.x -= nx * push; pv.z -= nz * push;
       }
     }
     for (let i = 0; i < mobs.length; i++) {
       const a = mobs[i];
-      if (a.dead || a.frozen) continue;
+      if (a.dead || a.frozen || a.hanging) continue;
       for (let j = i + 1; j < mobs.length; j++) {
         const b = mobs[j];
-        if (b.dead || b.frozen) continue;
+        if (b.dead || b.frozen || b.hanging) continue;
         const dx = b.position.x - a.position.x, dz = b.position.z - a.position.z;
         const min = (a.spec.width + b.spec.width) / 2;
         if (Math.abs(dx) >= min || Math.abs(dz) >= min) continue;
         if (Math.abs(b.position.y - a.position.y) > Math.max(a.spec.height, b.spec.height)) continue;
         const d = Math.hypot(dx, dz);
         const nx = d > 0.01 ? dx / d : 1, nz = d > 0.01 ? dz / d : 0;
-        const push = (min - d) * 2;
+        const push = Math.max(0, min - d) * 2;
         a.body.velocity.x -= nx * push; a.body.velocity.z -= nz * push;
         b.body.velocity.x += nx * push; b.body.velocity.z += nz * push;
       }
@@ -207,20 +250,69 @@ export class EntityManager {
 
   // --- Créatures --------------------------------------------------------------------
 
-  /** Fait apparaître une créature (pieds en x, y, z). */
-  spawnMob(type, x, y, z, { hp, yaw } = {}) {
-    const mob = new Mob(type, x, y, z);
+  /**
+   * Fait apparaître une créature (pieds en x, y, z).
+   * @param opts { hp, yaw, variant (robe), baby (petit), growTicks, size (slime), tamed, biome }
+   */
+  spawnMob(type, x, y, z, opts = {}) {
+    const mob = new Mob(type, x, y, z, { rng: this.rng, ...opts });
     mob.ctx = this;
-    if (hp !== undefined) mob.hp = Math.min(mob.maxHp, hp);
-    if (yaw !== undefined) mob.yaw = yaw;
+    if (opts.hp !== undefined) mob.hp = Math.min(mob.maxHp, opts.hp);
+    if (opts.yaw !== undefined) mob.yaw = opts.yaw;
     if (this.scene) mob.attach(this.group);
     this.mobs.push(mob);
     return mob;
   }
 
-  dropLoot(mob) {
+  /** Apparition naturelle : annulée si la créature serait coincée dans un bloc (espèces larges). */
+  trySpawn(type, x, y, z, opts) {
+    const mob = this.spawnMob(type, x, y, z, opts);
+    if (!mob.body.collides(this.reader)) return mob;
+    mob.detach();
+    this.mobs.pop();
+    return null;
+  }
+
+  /**
+   * Fait apparaître `n` villageois autour de (x, y, z) et les attache à ce village : ils s'y promènent le
+   * jour et rentrent sous un toit la nuit. À appeler par le générateur de villages.
+   * @returns les créatures apparues
+   */
+  spawnVillagers(x, y, z, n = 2) {
+    const out = [];
+    const bx = Math.floor(x), by = Math.floor(y), bz = Math.floor(z);
+    for (let i = 0; i < n * 4 && out.length < n; i++) {
+      const mx = i === 0 ? bx : bx + Math.floor((this.rng() - 0.5) * 8), mz = i === 0 ? bz : bz + Math.floor((this.rng() - 0.5) * 8);
+      const my = findGround(this.reader, mx, by, mz, 2, 3, 4);
+      if (my === null || this.occupied(mx + 0.5, my, mz + 0.5)) continue;
+      const mob = this.spawnMob('villageois', mx + 0.5, my, mz + 0.5);
+      mob.anchor = { x: bx + 0.5, z: bz + 0.5, radius: VILLAGE_RADIUS };
+      out.push(mob);
+    }
+    return out;
+  }
+
+  /** Mort d'une créature (après son animation) : butin, et division du slime en plus petits. */
+  onDeath(mob) {
+    mob.looted = true;
     const p = mob.position;
-    for (const stack of rollLoot(mob.type, this.rng)) this.spawnItem(p.x, p.y + 0.3, p.z, stack);
+    for (const stack of rollLoot(mob.type, this.rng, mob)) this.spawnItem(p.x, p.y + 0.3, p.z, stack);
+    if (mob.base.slime && mob.size > 1) {
+      const size = mob.size / 2, n = 2 + Math.floor(this.rng() * 3);
+      const r = SLIME_SIZES[size].width * 0.6;
+      for (let i = 0; i < n; i++) {
+        const a = (i / n) * Math.PI * 2 + this.rng();
+        const child = this.spawnMob('slime', p.x + Math.cos(a) * r, p.y + 0.1, p.z + Math.sin(a) * r, { size });
+        if (child.body.collides(this.reader)) child.body.position.set(p.x, p.y + 0.1, p.z);
+        child.body.velocity.set(Math.cos(a) * 2.5, 4, Math.sin(a) * 2.5);
+        child.target = mob.target;
+      }
+    }
+  }
+
+  /** @deprecated ancien nom de `onDeath`. */
+  dropLoot(mob) {
+    this.onDeath(mob);
   }
 
   /**
@@ -245,22 +337,32 @@ export class EntityManager {
    */
   attack(entity, damage, knockbackDir, { critical = false } = {}) {
     if (!(entity instanceof Mob) || !entity.alive) return false;
+    const pl = this.player;
     let dir = knockbackDir;
     if (!dir || (dir.x === 0 && dir.z === 0)) {
-      const pp = this.player?.position;
+      const pp = pl?.position;
       dir = pp ? { x: entity.position.x - pp.x, z: entity.position.z - pp.z } : null;
     }
-    const hit = entity.hurt(damage, dir, { critical, attacker: this.player });
-    if (hit && !entity.hostile) {
-      // Le troupeau s'affole avec elle.
-      for (const m of this.mobs) {
-        if (m !== entity && m.type === entity.type && m.alive && m.position.distanceToSquared(entity.position) < 49) {
-          m.panicTime = Math.max(m.panicTime, 3);
-          m.threat = entity.threat;
-        }
+    const hit = entity.hurt(damage, dir, { critical, attacker: pl });
+    if (!hit) return false;
+    const s = entity.base;
+    const survival = pl && !pl.dead && pl.mode === 'survie';
+    for (const m of this.mobs) {
+      if (m === entity || !m.alive || m.type !== entity.type && !m.tamed) continue;
+      const near2 = m.position.distanceToSquared(entity.position);
+      if (m.tamed) {
+        // Les loups apprivoisés s'en prennent à ce que frappe leur maître (sauf à un des leurs).
+        if (!entity.tamed && !m.sitting && near2 < 20 * 20) m.target = entity;
+      } else if (s.neutral) {
+        // Meute de loups, ours adultes défendant un petit : toute l'espèce alentour se fâche.
+        if (survival && !entity.tamed && near2 < 16 * 16) m.provoke(pl);
+      } else if (!s.hostile && near2 < 49) {
+        // Le troupeau s'affole avec elle.
+        m.panicTime = Math.max(m.panicTime, 3);
+        m.threat = entity.threat;
       }
     }
-    return hit;
+    return true;
   }
 
   /** Dégâts infligés au joueur par une créature ou un projectile (l'invulnérabilité est gérée par le joueur). */
@@ -269,12 +371,28 @@ export class EntityManager {
     if (!pl || pl.dead || typeof pl.damage !== 'function') return false;
     const knockback = new THREE.Vector3(dx, 0, dz);
     if (knockback.lengthSq() > 0) knockback.normalize();
-    return pl.damage(amount, { source, knockback, attacker });
+    const hit = pl.damage(amount, { source, knockback, attacker });
+    if (hit && attacker instanceof Mob && attacker.alive) {
+      // Les loups apprivoisés défendent leur maître.
+      for (const m of this.mobs) {
+        if (m.tamed && m.alive && !m.sitting && m !== attacker && !m.target
+          && m.position.distanceToSquared(pl.position) < 20 * 20) m.target = attacker;
+      }
+    }
+    return hit;
+  }
+
+  /** Coup de mêlée d'une créature sur sa cible (le joueur ou une autre créature). */
+  hurtTarget(attacker, target, amount, dx, dz) {
+    if (target === this.player) return this.hurtPlayer(attacker, amount, 'mob', dx, dz);
+    if (target instanceof Mob) return target.hurt(amount, { x: dx, z: dz }, { attacker, knockback: 0.6 });
+    return false;
   }
 
   shootArrow(mob, target) {
     const from = new THREE.Vector3(mob.position.x, mob.position.y + mob.spec.eye - 0.15, mob.position.z);
-    const to = new THREE.Vector3(target.position.x, target.position.y + (target.height ?? 1.8) * 0.65, target.position.z);
+    const th = target.height ?? target.spec?.height ?? 1.8;
+    const to = new THREE.Vector3(target.position.x, target.position.y + th * 0.65, target.position.z);
     const velocity = aimArrow(from, to, this.rng);
     from.addScaledVector(velocity, 0.5 / velocity.length());
     const arrow = new Arrow(from, velocity, { shooter: mob, damage: 2 + Math.floor(this.rng() * 3) });
@@ -287,7 +405,11 @@ export class EntityManager {
   lineOfSight(mob, target) {
     const r = this.reader;
     const ax = mob.position.x, ay = mob.position.y + mob.spec.eye, az = mob.position.z;
-    const bx = target.position.x, by = target.position.y + (target.eyeHeight ?? 1.62), bz = target.position.z;
+    const eye = target.eyeHeight ?? target.spec?.eye ?? 1.62;
+    return this.clearLine(ax, ay, az, target.position.x, target.position.y + eye, target.position.z, r);
+  }
+
+  clearLine(ax, ay, az, bx, by, bz, r = this.reader) {
     const dx = bx - ax, dy = by - ay, dz = bz - az;
     const steps = Math.ceil(Math.hypot(dx, dy, dz) / 0.5);
     for (let i = 1; i < steps; i++) {
@@ -295,6 +417,274 @@ export class EntityManager {
       if (SOLID[r.get(Math.floor(ax + dx * t), Math.floor(ay + dy * t), Math.floor(az + dz * t))]) return false;
     }
     return true;
+  }
+
+  /** Particules d'effet (cœurs, fumée) ; sans scène, rien n'est affiché. */
+  particles(kind, x, y, z, n = 1, opts) {
+    this.effects?.spawn(kind, x, y, z, n, opts);
+  }
+
+  // --- Interaction, élevage, tonte, apprivoisement --------------------------------------
+
+  /**
+   * Clic droit du joueur sur une créature, avec l'objet qu'il tient :
+   *   - nourriture de l'espèce : un adulte a envie de se reproduire (cœurs), un petit grandit plus vite ;
+   *   - cisailles sur un mouton adulte non tondu : 1 à 3 laines de sa couleur ;
+   *   - os sur un loup sauvage : une chance sur trois de l'apprivoiser ; os sur un loup apprivoisé blessé : soin ;
+   *   - main vide (ou autre objet) sur un loup apprivoisé : assis / debout.
+   * @returns true si l'interaction a eu lieu (le joueur ne doit alors ni poser de bloc ni manger).
+   */
+  interact(entity, player = this.player) {
+    if (!(entity instanceof Mob) || !entity.alive || !player) return false;
+    const held = player.heldItem?.key ?? player.selectedStack?.id ?? null;
+    const s = entity.base, p = entity.position;
+    const top = p.y + entity.spec.height + 0.25;
+
+    if (held === 'cisailles' && entity.type === 'mouton') {
+      if (entity.sheared || entity.baby) return false;
+      entity.sheared = true;
+      const n = 1 + Math.floor(this.rng() * 3);
+      for (let i = 0; i < n; i++) this.spawnItem(p.x, p.y + 0.8, p.z, { id: woolItem(entity.variant), count: 1 });
+      player.useDurability?.(player.selected, 1);
+      events.emit('mob:ambient', { mob: entity, x: p.x, y: p.y, z: p.z, type: entity.type, shear: true });
+      return true;
+    }
+
+    if (held && held === s.food) {
+      if (entity.baby) {
+        // Chaque bouchée fait gagner 10 % du temps de croissance restant.
+        entity.growTicks = Math.floor(entity.growTicks * 0.9);
+        this.consumeHeld(player);
+        this.particles('spark', p.x, top, p.z, 3, { speed: 0.5, size: 0.14 });
+        return true;
+      }
+      if (entity.loveTicks > 0 || entity.breedCooldown > 0) return false;
+      entity.loveTicks = LOVE_TICKS;
+      entity.panicTime = 0;
+      this.consumeHeld(player);
+      this.particles('heart', p.x, top, p.z, 5);
+      return true;
+    }
+
+    if (s.tameFood) {
+      if (held === s.tameFood && !entity.tamed) {
+        if (entity.angryTicks > 0 || entity.baby) return false;
+        this.consumeHeld(player);
+        if (this.rng() < 1 / 3) {
+          entity.tamed = true;
+          entity.maxHp = s.tamedHp;
+          entity.hp = s.tamedHp;
+          entity.target = null;
+          entity.sitting = true;
+          this.particles('heart', p.x, top, p.z, 7);
+        } else this.particles('smoke', p.x, top, p.z, 5, { size: 0.22 });
+        return true;
+      }
+      if (entity.tamed) {
+        if (held === s.tameFood && entity.hp < entity.maxHp) {
+          entity.hp = Math.min(entity.maxHp, entity.hp + 8);
+          this.consumeHeld(player);
+          this.particles('heart', p.x, top, p.z, 2);
+        } else {
+          entity.sitting = !entity.sitting;
+          entity.target = null;
+        }
+        return true;
+      }
+    }
+    return false;
+  }
+
+  /** Retire un exemplaire de l'objet tenu (rien en Créatif). */
+  consumeHeld(player) {
+    if (player.creative || player.mode === 'creatif') return;
+    player.inventory?.removeFrom?.(player.selected ?? 0, 1);
+  }
+
+  /** Partenaire pour `mob` : un adulte de son espèce, lui aussi nourri, à moins de 8 blocs. */
+  findMate(mob) {
+    let best = null, bestD = 64;
+    for (const o of this.mobs) {
+      if (o === mob || o.type !== mob.type || !o.alive || o.baby || o.loveTicks <= 0) continue;
+      const d = o.position.distanceToSquared(mob.position);
+      if (d < bestD) { bestD = d; best = o; }
+    }
+    return best;
+  }
+
+  /** Adulte de la même espèce le plus proche (pour un petit), ou null. */
+  nearestAdult(mob, range) {
+    let best = null, bestD = range * range;
+    for (const o of this.mobs) {
+      if (o === mob || o.type !== mob.type || !o.alive || o.baby) continue;
+      const d = o.position.distanceToSquared(mob.position);
+      if (d < bestD) { bestD = d; best = o; }
+    }
+    return best;
+  }
+
+  /** Naissance : un petit apparaît entre ses parents, qui devront attendre 5 minutes. */
+  breed(a, b) {
+    if (!a.alive || !b.alive || a.loveTicks <= 0 || b.loveTicks <= 0) return null;
+    a.loveTicks = b.loveTicks = 0;
+    a.breedCooldown = b.breedCooldown = BREED_COOLDOWN;
+    const x = (a.position.x + b.position.x) / 2, z = (a.position.z + b.position.z) / 2;
+    const y = Math.max(a.position.y, b.position.y);
+    const baby = this.spawnMob(a.type, x, y, z, {
+      baby: true, growTicks: GROW_TICKS, variant: (this.rng() < 0.5 ? a : b).variant,
+    });
+    this.particles('heart', x, y + a.spec.height + 0.2, z, 8, { spread: 0.6 });
+    events.emit('mob:breed', { x, y, z, type: a.type, baby });
+    return baby;
+  }
+
+  /** L'ours adulte défend ses petits : le joueur s'approche-t-il d'un ourson voisin ? */
+  cubThreatened(mob) {
+    const pl = this.player;
+    if (!pl || pl.dead) return false;
+    for (const o of this.mobs) {
+      if (o.type !== mob.type || !o.baby || !o.alive) continue;
+      if (o.position.distanceToSquared(mob.position) > 16 * 16) continue;
+      if (o.position.distanceToSquared(pl.position) < 6 * 6) return true;
+    }
+    return false;
+  }
+
+  /**
+   * Une créature vient de brouter en `g` = { x, y, z, tall }. Seuls les moutons tondus et les agneaux
+   * entament vraiment le sol (herbes hautes arrachées, bloc d'herbe changé en terre) : la laine repousse,
+   * le petit grandit plus vite.
+   */
+  grassEaten(mob, g) {
+    if (mob.type !== 'mouton' || (!mob.sheared && !mob.baby)) return;
+    if (typeof this.world.setBlock === 'function') {
+      const before = this.reader.get(g.x, g.y, g.z);
+      if (this.world.setBlock(g.x, g.y, g.z, g.tall ? BLOCK.AIR : BLOCK.TERRE)) {
+        events.emit('block:break', { x: g.x, y: g.y, z: g.z, num: before, by: 'mob' });
+      }
+    }
+    mob.sheared = false;
+    if (mob.baby) mob.growTicks = Math.floor(mob.growTicks * 0.9);
+  }
+
+  // --- Explosions ---------------------------------------------------------------------------
+
+  /** Le rampeur explose : il disparaît sans butin. */
+  explodeMob(mob) {
+    const p = mob.position;
+    mob.removed = true;
+    mob.looted = true;
+    this.explode(p.x, p.y + mob.spec.height * 0.5, p.z, mob.base.power ?? 3, { source: mob });
+  }
+
+  /**
+   * Explosion de puissance `power` (rampeur : 3) centrée en (x, y, z).
+   *   - Créatures et joueur à moins de 2 × power blocs : dégâts (i² + i) / 2 × 14 × power + 1, où
+   *     i = (1 − distance / (2 × power)) × part du corps exposée (0 derrière un mur) ; recul proportionnel.
+   *   - Blocs : des rayons partent du centre avec une force power × (0,7 à 1,3), perdent 0,225 par pas de
+   *     0,3 bloc et (résistance + 0,3) × 0,3 dans chaque bloc traversé ; tout bloc atteint avec une force
+   *     restante est détruit (la roche-mère et les liquides jamais) et lâche ses objets.
+   *   - Publie `explosion` { x, y, z, power } et `block:break` (by: 'explosion') pour chaque bloc.
+   * @param opts { source (créature à l'origine, épargnée), breakBlocks (défaut true) }
+   * @returns { blocks: nombre de blocs détruits, hurt: nombre d'entités touchées }
+   */
+  explode(x, y, z, power, { source = null, breakBlocks = true } = {}) {
+    const reader = this.reader, rng = this.rng, world = this.world;
+    const radius = power * 2;
+
+    // 1. Dégâts aux êtres vivants (avant de casser les blocs : un mur protège).
+    let hurt = 0;
+    const blast = (pos, w, h) => {
+      const cx = pos.x, cy = pos.y + h / 2, cz = pos.z;
+      const dist = Math.hypot(cx - x, cy - y, cz - z);
+      if (dist >= radius) return null;
+      const impact = (1 - dist / radius) * this.exposure(x, y, z, pos, w, h);
+      if (impact <= 0) return null;
+      const dx = cx - x, dz = cz - z;
+      return { damage: Math.floor((impact * impact + impact) / 2 * 7 * radius + 1), impact, dx, dz };
+    };
+    for (const m of this.mobs) {
+      if (m === source || !m.alive || m.frozen) continue;
+      const b = blast(m.position, m.spec.width, m.spec.height);
+      if (!b) continue;
+      m.hurtTime = 0;
+      if (m.hurt(b.damage, { x: b.dx, z: b.dz }, { attacker: source?.target === this.player ? null : source, knockback: 0.5 + b.impact })) hurt++;
+    }
+    const pl = this.player;
+    if (pl && !pl.dead) {
+      const b = blast(pl.position, pl.width ?? 0.6, pl.height ?? 1.8);
+      if (b && this.hurtPlayer(source, b.damage, 'explosion', b.dx, b.dz)) hurt++;
+    }
+    for (const it of this.items) {
+      const dx = it.position.x - x, dy = it.position.y - y, dz = it.position.z - z;
+      const d = Math.hypot(dx, dy, dz);
+      if (d < radius && d > 0.01) it.body?.velocity.set(dx / d * 6, 4, dz / d * 6);
+    }
+
+    // 2. Blocs détruits selon leur résistance.
+    const destroyed = new Map();
+    if (breakBlocks && typeof world.setBlock === 'function') {
+      const N = EXPLOSION_RAYS;
+      for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) for (let k = 0; k < N; k++) {
+        if (i > 0 && i < N - 1 && j > 0 && j < N - 1 && k > 0 && k < N - 1) continue;
+        let dx = i / (N - 1) * 2 - 1, dy = j / (N - 1) * 2 - 1, dz = k / (N - 1) * 2 - 1;
+        const len = Math.hypot(dx, dy, dz);
+        dx = dx / len * 0.3; dy = dy / len * 0.3; dz = dz / len * 0.3;
+        let force = power * (0.7 + rng() * 0.6);
+        let px = x, py = y, pz = z;
+        while (force > 0) {
+          const bx = Math.floor(px), by = Math.floor(py), bz = Math.floor(pz);
+          const id = reader.get(bx, by, bz);
+          if (id !== 0) {
+            const def = BLOCK_DEFS[id];
+            force -= ((def.resistance ?? 0) + 0.3) * 0.3;
+            if (force > 0 && !LIQUID[id] && def.hardness >= 0 && by > MIN_Y) {
+              const key = bx + ',' + by + ',' + bz;
+              if (!destroyed.has(key)) destroyed.set(key, { x: bx, y: by, z: bz, id });
+            }
+          }
+          px += dx; py += dy; pz += dz;
+          force -= 0.225;
+        }
+      }
+    }
+    let broken = 0;
+    const piles = new Map(); // objet -> piles déjà lâchées (on regroupe pour ne pas noyer le sol d'entités)
+    for (const b of destroyed.values()) {
+      if (!world.setBlock(b.x, b.y, b.z, BLOCK.AIR)) continue;
+      broken++;
+      events.emit('block:break', { x: b.x, y: b.y, z: b.z, num: b.id, by: 'explosion' });
+      try { blockBroken({ world, player: pl, x: b.x, y: b.y, z: b.z, num: b.id }); } catch (err) { console.error(err); }
+      const def = BLOCK_DEFS[b.id];
+      // L'explosion récolte comme le bon outil : la pierre donne de la pierre taillée, le minerai son butin.
+      const drops = blockDrops(b.id, def.tool ? { tool: { type: def.tool, level: 3 } } : null, rng);
+      for (const stack of pl?.blockEntities?.remove?.(b.x, b.y, b.z) ?? []) drops.push(stack);
+      for (const stack of drops) {
+        const list = piles.get(stack.id) ?? [];
+        piles.set(stack.id, list);
+        const into = stack.damage || list.length < 3 ? null
+          : list.find((it) => !it.removed && it.stack.count + stack.count <= maxStack(stack.id));
+        if (into) into.stack.count += stack.count;
+        else {
+          const item = this.spawnItem(b.x + 0.5, b.y + 0.5, b.z + 0.5, { ...stack });
+          if (item) list.push(item);
+        }
+      }
+    }
+    this.effects?.explosion(x, y, z, power);
+    events.emit('explosion', { x, y, z, power });
+    return { blocks: broken, hurt };
+  }
+
+  /** Part (0 à 1) du corps en `pos` (largeur w, hauteur h) visible depuis (x, y, z). */
+  exposure(x, y, z, pos, w, h) {
+    let seen = 0, total = 0;
+    for (let i = 0; i <= 1; i++) for (let j = 0; j <= 2; j++) for (let k = 0; k <= 1; k++) {
+      total++;
+      const tx = pos.x + (i - 0.5) * w * 0.8, ty = pos.y + 0.1 + j * (h - 0.2) / 2, tz = pos.z + (k - 0.5) * w * 0.8;
+      if (this.clearLine(x, y, z, tx, ty, tz)) seen++;
+    }
+    return seen / total;
   }
 
   // --- Objets au sol ------------------------------------------------------------------
@@ -345,9 +735,11 @@ export class EntityManager {
       const hw = (pl.width ?? 0.6) / 2 + 1;
       if (Math.abs(p.x - q.x) > hw || Math.abs(p.z - q.z) > hw) continue;
       if (p.y < q.y - 0.5 || p.y > q.y + (pl.height ?? 1.8) + 0.5) continue;
-      const left = pl.inventory.add(it.stack.id, it.stack.count, it.stack.damage ?? 0);
+      const had = it.stack.count;
+      const left = pl.inventory.add(it.stack.id, had, it.stack.damage ?? 0);
+      if (left < had) events.emit('item:pickup', { id: it.stack.id, count: had - Math.max(0, left) });
       if (left <= 0) it.removed = true;
-      else if (left < it.stack.count) it.stack.count = left;
+      else if (left < had) it.stack.count = left;
       else it.pickupDelay = 0.5; // inventaire plein : on réessaiera
     }
   }
@@ -364,6 +756,13 @@ export class EntityManager {
     }
     if (t % 400 === 200 && this.rng() < 0.35) this.respawnPassives();
     if (t % 40 === 10) this.spawnHostiles();
+    if (t % 100 === 50) this.spawnWater();
+    if (t % 80 === 30) this.spawnBats();
+  }
+
+  biomeAt(x, z) {
+    const g = this.world.generator;
+    return g?.getBiome ? g.getBiome(x, z) : 'plaines';
   }
 
   /** Premier bloc libre au-dessus du sol en (x, z), ou null si le chunk n'est pas prêt. */
@@ -376,20 +775,36 @@ export class EntityManager {
     return null;
   }
 
-  /** Troupeaux de 2 à 4 animaux sur l'herbe, tirés une seule fois par chunk à sa création. */
+  /** Comme `surfaceY`, sans compter la végétation ni la neige que l'on traverse (herbes, fleurs, couche de neige). */
+  groundY(x, z) {
+    let y = this.surfaceY(x, z);
+    if (y === null) return null;
+    const r = this.reader;
+    for (let i = 0; i < 2; i++) {
+      const id = r.get(x, y - 1, z);
+      if (id !== 0 && !SOLID[id] && !LIQUID[id]) y--;
+      else break;
+    }
+    return y;
+  }
+
+  /** Troupeaux, bancs de poissons et villageois, tirés une seule fois par chunk à sa création. */
   populateChunks() {
     const chunks = this.world.chunks;
     if (!(chunks instanceof Map)) return;
     const pcx = Math.floor(this.player.position.x / CHUNK_SIZE), pcz = Math.floor(this.player.position.z / CHUNK_SIZE);
-    let passives = this.passiveCount;
+    let passives = this.countCategory('passive'), water = this.countCategory('water');
+    const seed = this.world.seed ?? 0;
     for (const [key, chunk] of chunks) {
       if (!chunk.ready || this.populated.has(key)) continue;
       if (Math.max(Math.abs(chunk.cx - pcx), Math.abs(chunk.cz - pcz)) > POPULATE_RADIUS) continue;
       this.populated.add(key);
-      if (passives >= PASSIVE_CAP || chunkRoll(this.world.seed ?? 0, chunk.cx, chunk.cz) >= HERD_CHANCE) continue;
       const x = chunk.cx * CHUNK_SIZE + 3 + Math.floor(this.rng() * 10);
       const z = chunk.cz * CHUNK_SIZE + 3 + Math.floor(this.rng() * 10);
-      passives += this.spawnHerd(x, z, 1);
+      this.populateVillage(chunk);
+      const roll = chunkRoll(seed, chunk.cx, chunk.cz);
+      if (passives < PASSIVE_CAP && roll < HERD_CHANCE) passives += this.spawnHerd(x, z, 1);
+      else if (water < WATER_CAP && roll > 1 - SHOAL_CHANCE) water += this.spawnShoal(x, z);
     }
     if (this.populated.size > SAVE_MAX_CHUNKS * 4) {
       const drop = this.populated.size - SAVE_MAX_CHUNKS * 2;
@@ -398,31 +813,99 @@ export class EntityManager {
     }
   }
 
+  /**
+   * En attendant que le générateur de villages appelle `spawnVillagers`, un chunk traversé par un chemin
+   * de terre (bloc `chemin_terre`, qui n'existe que dans les villages) reçoit deux villageois.
+   */
+  populateVillage(chunk) {
+    const path = BLOCK.CHEMIN_TERRE;
+    if (path === undefined || this.countCategory('villager') >= VILLAGER_CAP) return;
+    const gen = this.world.generator;
+    for (let i = 0; i < 6; i++) {
+      const x = chunk.cx * CHUNK_SIZE + Math.floor(this.rng() * CHUNK_SIZE);
+      const z = chunk.cz * CHUNK_SIZE + Math.floor(this.rng() * CHUNK_SIZE);
+      const from = gen?.getHeight ? Math.min(MAX_Y, gen.getHeight(x, z) + 6) : MAX_Y;
+      const y = this.surfaceY(x, z, from);
+      if (y === null || this.reader.get(x, y - 1, z) !== path) continue;
+      this.spawnVillagers(x, y, z, 2);
+      return;
+    }
+  }
+
   /** Rares réapparitions de passifs, hors de vue immédiate du joueur. */
   respawnPassives() {
-    if (this.passiveCount >= PASSIVE_CAP) return;
+    if (this.countCategory('passive') >= PASSIVE_CAP) return;
     const p = this.player.position;
     const a = this.rng() * Math.PI * 2, d = 24 + this.rng() * 40;
     this.spawnHerd(Math.floor(p.x + Math.cos(a) * d), Math.floor(p.z + Math.sin(a) * d), this.daylight);
   }
 
-  /** Tente de placer un troupeau autour de (x, z). Retourne le nombre d'animaux apparus. */
+  /** Tente de placer un troupeau autour de (x, z), de l'espèce du biome. Retourne le nombre d'animaux apparus. */
   spawnHerd(x, z, daylight) {
-    const biome = this.world.generator?.getBiome ? this.world.generator.getBiome(x, z) : 'plaines';
+    const biome = this.biomeAt(x, z);
     const type = pickPassiveType(biome, this.rng);
     if (!type) return 0;
-    const size = 2 + Math.floor(this.rng() * 3);
-    const height = SPECIES[type].height;
+    const spec = SPECIES[type];
+    const [min, max] = herdSize(type);
+    const size = min + Math.floor(this.rng() * (max - min + 1));
     let spawned = 0;
     for (let i = 0; i < size * 3 && spawned < size; i++) {
       const mx = x + Math.floor((this.rng() - 0.5) * 7), mz = z + Math.floor((this.rng() - 0.5) * 7);
-      const y = this.surfaceY(mx, mz);
-      if (y === null || !canSpawnPassiveAt(this.reader, mx, y, mz, daylight, height)) continue;
+      const y = this.groundY(mx, mz);
+      if (y === null || !canSpawnPassiveAt(this.reader, mx, y, mz, daylight, spec.height, type)) continue;
       if (this.occupied(mx + 0.5, y, mz + 0.5)) continue;
-      this.spawnMob(type, mx + 0.5, y, mz + 0.5);
-      spawned++;
+      // Le premier est toujours un adulte ; ensuite quelques petits (surtout chez les ours).
+      const baby = spawned > 0 && this.rng() < (spec.babyChance ?? (spec.food ? 0.1 : 0));
+      if (this.trySpawn(type, mx + 0.5, y, mz + 0.5, { baby, biome })) spawned++;
     }
     return spawned;
+  }
+
+  /** Banc de poissons (ou calmars) dans l'eau autour de (x, z). Retourne le nombre apparu. */
+  spawnShoal(x, z) {
+    const r = this.reader;
+    let top = this.surfaceY(x, z);
+    if (top === null) return 0;
+    // Sous la banquise ou les nénuphars, l'eau commence un peu plus bas.
+    let wy = top - 1;
+    for (let i = 0; i < 3 && !IS_WATER[r.get(x, wy, z)]; i++) wy--;
+    if (!IS_WATER[r.get(x, wy, z)]) return 0;
+    const type = pickWaterType(this.biomeAt(x, z), this.rng);
+    if (!type) return 0;
+    const [min, max] = herdSize(type);
+    const size = min + Math.floor(this.rng() * (max - min + 1));
+    let spawned = 0;
+    for (let i = 0; i < size * 3 && spawned < size; i++) {
+      const mx = x + Math.floor((this.rng() - 0.5) * 6), mz = z + Math.floor((this.rng() - 0.5) * 6);
+      const my = wy - 1 - Math.floor(this.rng() * 5);
+      if (!canSpawnInWaterAt(r, mx, my, mz)) continue;
+      if (this.trySpawn(type, mx + 0.5, my + 0.2, mz + 0.5)) spawned++;
+    }
+    return spawned;
+  }
+
+  /** Poissons et calmars : dans l'eau, à l'écart du joueur. */
+  spawnWater() {
+    if (this.countCategory('water') >= WATER_CAP) return;
+    const p = this.player.position;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const a = this.rng() * Math.PI * 2, d = 12 + this.rng() * 36;
+      if (this.spawnShoal(Math.floor(p.x + Math.cos(a) * d), Math.floor(p.z + Math.sin(a) * d)) > 0) return;
+    }
+  }
+
+  /** Chauves-souris : dans l'obscurité des grottes proches du joueur. */
+  spawnBats() {
+    if (this.countCategory('ambient') >= AMBIENT_CAP) return;
+    const p = this.player.position, rng = this.rng;
+    for (let attempt = 0; attempt < 4; attempt++) {
+      const a = rng() * Math.PI * 2, d = 8 + rng() * 28;
+      const x = Math.floor(p.x + Math.cos(a) * d), z = Math.floor(p.z + Math.sin(a) * d);
+      const y = Math.floor(p.y + 8 - rng() * 32);
+      if (!canSpawnBatAt(this.reader, x, y, z)) continue;
+      this.trySpawn('chauve_souris', x + 0.5, y, z + 0.5);
+      return;
+    }
   }
 
   /** Hostiles : dans le noir, entre 24 et 64 blocs du joueur, en surface la nuit ou dans les grottes. */
@@ -432,17 +915,20 @@ export class EntityManager {
     for (let attempt = 0; attempt < 3; attempt++) {
       const a = rng() * Math.PI * 2, d = HOSTILE_MIN_DIST + rng() * (HOSTILE_MAX_DIST - HOSTILE_MIN_DIST);
       const x = Math.floor(p.x + Math.cos(a) * d), z = Math.floor(p.z + Math.sin(a) * d);
-      const top = this.surfaceY(x, z);
+      const top = this.groundY(x, z);
       if (top === null) continue;
-      let y = top;
+      let y = top, underground = false;
       if (rng() < 0.5) {
         // Grotte : on part d'une hauteur au hasard sous la surface et on descend jusqu'à un sol.
         const from = Math.min(top - 4, Math.floor(p.y + 24 - rng() * 64));
         y = findGround(reader, x, Math.max(MIN_Y + 2, from), z, 2, 0, 20);
         if (y === null) continue;
+        underground = true;
       }
-      const type = rng() < 0.6 ? 'zombie' : 'squelette';
-      const pack = 1 + Math.floor(rng() * 3);
+      const type = pickHostileType(this.biomeAt(x, z), y, rng, underground);
+      if (!type) continue;
+      const [min, max] = type === 'zombie' || type === 'squelette' ? [1, 3] : herdSize(type);
+      const pack = min + Math.floor(rng() * (max - min + 1));
       let spawned = 0;
       for (let i = 0; i < pack * 2 && spawned < pack; i++) {
         const mx = i === 0 ? x : x + Math.floor((rng() - 0.5) * 6), mz = i === 0 ? z : z + Math.floor((rng() - 0.5) * 6);
@@ -450,8 +936,13 @@ export class EntityManager {
         if (my === null || !canSpawnHostileAt(reader, mx, my, mz, this.daylight, 2)) continue;
         if (Math.hypot(mx + 0.5 - p.x, my - p.y, mz + 0.5 - p.z) < HOSTILE_MIN_DIST) continue;
         if (this.occupied(mx + 0.5, my, mz + 0.5)) continue;
-        this.spawnMob(type, mx + 0.5, my, mz + 0.5);
-        spawned++;
+        // Slime : la plus grande taille qui tient dans la place disponible.
+        let mob = null;
+        if (type === 'slime') {
+          const want = [4, 2, 1][Math.floor(rng() * 3)];
+          for (let size = want; size >= 1 && !mob; size /= 2) mob = this.trySpawn(type, mx + 0.5, my, mz + 0.5, { size });
+        } else mob = this.trySpawn(type, mx + 0.5, my, mz + 0.5);
+        if (mob) spawned++;
       }
       if (spawned > 0) return;
     }
@@ -468,10 +959,13 @@ export class EntityManager {
     const p = this.player.position;
     const chunks = this.world.chunks;
     for (const m of this.mobs) {
-      if (m.dead) continue;
+      if (m.dead || m.tamed) continue;
       const dist = m.position.distanceTo(p);
-      if (m.hostile) {
+      if (m.category === 'hostile') {
         if (shouldDespawnHostile(dist, this.rng)) m.removed = true;
+      } else if (m.category === 'water' || m.category === 'ambient') {
+        // Poissons et chauves-souris vont et viennent comme les hostiles, de plus près.
+        if (dist > 96 || (dist > 48 && this.rng() < 0.03)) m.removed = true;
       } else if (dist > SAVE_RADIUS && chunks instanceof Map) {
         // Passif resté dans un chunk déchargé : il ne compte plus dans le plafond.
         const key = `${Math.floor(m.position.x / CHUNK_SIZE)},${Math.floor(m.position.z / CHUNK_SIZE)}`;
@@ -482,17 +976,18 @@ export class EntityManager {
 
   // --- Persistance ------------------------------------------------------------------------
 
-  /** État à sauvegarder : passifs proches, objets au sol, chunks déjà peuplés (tailles plafonnées). */
+  /** État à sauvegarder : animaux et villageois proches, objets au sol, chunks déjà peuplés (tailles plafonnées). */
   serialize() {
     const p = this.player?.position;
     const near = (e) => !p || e.position.distanceToSquared(p) < SAVE_RADIUS * SAVE_RADIUS;
-    const d2 = (e) => (p ? e.position.distanceToSquared(p) : 0);
-    const mobs = this.mobs.filter((m) => m.alive && !m.hostile && near(m))
+    const d2 = (e) => (p ? e.position.distanceToSquared(p) : 0) - (e.tamed ? 1e9 : 0);
+    const kept = (m) => m.category === 'passive' || m.category === 'villager';
+    const mobs = this.mobs.filter((m) => m.alive && kept(m) && near(m))
       .sort((a, b) => d2(a) - d2(b)).slice(0, SAVE_MAX_MOBS).map((m) => m.serialize());
     const items = this.items.filter((it) => !it.removed && near(it))
       .sort((a, b) => d2(a) - d2(b)).slice(0, SAVE_MAX_ITEMS).map((it) => it.serialize());
     const populated = [...this.populated].slice(-SAVE_MAX_CHUNKS);
-    return { v: 1, mobs, items, populated };
+    return { v: 2, mobs, items, populated };
   }
 
   restore(data) {
@@ -500,7 +995,17 @@ export class EntityManager {
     if (!data || typeof data !== 'object') return;
     for (const m of Array.isArray(data.mobs) ? data.mobs.slice(0, SAVE_MAX_MOBS) : []) {
       if (!SPECIES[m.t] || ![m.x, m.y, m.z].every(Number.isFinite)) continue;
-      this.spawnMob(m.t, m.x, m.y, m.z, { hp: m.hp > 0 ? m.hp : undefined, yaw: Number.isFinite(m.yaw) ? m.yaw : undefined });
+      const mob = this.spawnMob(m.t, m.x, m.y, m.z, {
+        yaw: Number.isFinite(m.yaw) ? m.yaw : undefined,
+        variant: typeof m.v === 'string' ? m.v : undefined,
+        baby: m.b > 0, growTicks: m.b > 0 ? Math.min(GROW_TICKS, Math.floor(m.b)) : undefined,
+        size: m.s, tamed: m.tm === 1,
+      });
+      if (m.hp > 0) mob.hp = Math.min(mob.maxHp, m.hp);
+      mob.sheared = m.sh === 1 && mob.type === 'mouton';
+      mob.sitting = m.si === 1 && mob.tamed;
+      if (m.cd > 0) mob.breedCooldown = Math.min(BREED_COOLDOWN, Math.floor(m.cd));
+      if (Array.isArray(m.a) && m.a.every(Number.isFinite)) mob.anchor = { x: m.a[0], z: m.a[1], radius: m.a[2] || VILLAGE_RADIUS };
     }
     for (const it of Array.isArray(data.items) ? data.items.slice(0, SAVE_MAX_ITEMS) : []) {
       if (![it.x, it.y, it.z].every(Number.isFinite)) continue;
@@ -517,6 +1022,7 @@ export class EntityManager {
     for (const m of this.mobs) m.detach();
     for (const a of this.arrows) a.detach();
     for (const it of this.items) it.group.removeFromParent();
+    this.effects?.clear();
     this.mobs.length = 0;
     this.arrows.length = 0;
     this.items.length = 0;

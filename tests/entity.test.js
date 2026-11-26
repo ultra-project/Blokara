@@ -7,7 +7,11 @@ import { BlockReader } from '../src/entity/blockReader.js';
 import { findPath } from '../src/entity/pathfinding.js';
 import { LOOT, rollLoot } from '../src/entity/loot.js';
 import { getItem } from '../src/items/items.js';
-import { SPECIES } from '../src/entity/species.js';
+import { SPECIES, GROW_TICKS, BREED_COOLDOWN } from '../src/entity/species.js';
+import { BIOME_IDS, biomeSpawns, pickHostileType, pickWaterType } from '../src/entity/spawning.js';
+import { buildModel, animateModel, disposeModel, MODEL_TYPES } from '../src/entity/models.js';
+import { registerShape, resetShapeCache } from '../src/world/behaviors.js';
+import { events } from '../src/events.js';
 import {
   effectiveSkyLight, canStandAt, canSpawnHostileAt, canSpawnPassiveAt, shouldDespawnHostile, pickPassiveType,
 } from '../src/entity/spawning.js';
@@ -23,6 +27,7 @@ function makeWorld({ floor = BLOC_HERBE, light = null } = {}) {
   const k = (x, y, z) => `${x},${y},${z}`;
   const world = {
     set(x, y, z, id) { blocks.set(k(x, y, z), id); return world; },
+    setBlock(x, y, z, id) { blocks.set(k(x, y, z), id); return true; },
     getBlock(x, y, z) {
       const b = blocks.get(k(x, y, z));
       if (b !== undefined) return b;
@@ -158,7 +163,7 @@ test('butin : objets connus, quantités dans les bornes', () => {
     zombie: { chair_putrefiee: [0, 2] },
     squelette: { os: [0, 2], fleche: [0, 2] },
   };
-  assert.deepEqual(Object.keys(LOOT).sort(), Object.keys(expected).sort());
+  assert.deepEqual(Object.keys(LOOT).sort(), Object.keys(SPECIES).sort(), 'une table par espèce');
   for (const [type, table] of Object.entries(expected)) {
     assert.ok(SPECIES[type], type);
     const seen = {};
@@ -184,9 +189,13 @@ test('butin : objets connus, quantités dans les bornes', () => {
   assert.deepEqual(rollLoot('vache', () => 0.999), [{ id: 'cuir', count: 2 }, { id: 'boeuf_cru', count: 3 }]);
 });
 
-test('points de vie des 6 créatures', () => {
+test('points de vie des 20 créatures', () => {
   const hp = Object.fromEntries(Object.entries(SPECIES).map(([k, s]) => [k, s.hp]));
-  assert.deepEqual(hp, { vache: 10, cochon: 10, mouton: 8, poulet: 4, zombie: 20, squelette: 20 });
+  assert.deepEqual(hp, {
+    vache: 10, cochon: 10, mouton: 8, poulet: 4, lapin: 3, chevre: 10, renard: 10, perroquet: 6, tortue: 30,
+    villageois: 20, poisson: 3, calmar: 10, chauve_souris: 6, loup: 8, ours_polaire: 30,
+    zombie: 20, squelette: 20, araignee: 16, rampeur: 20, slime: 16,
+  });
 });
 
 test('objets au sol : fusion des piles', () => {
@@ -265,9 +274,9 @@ test('apparition : disparition des hostiles et biomes des passifs', () => {
   assert.ok(shouldDespawnHostile(129));
   assert.equal(shouldDespawnHostile(30, () => 0), false);
   assert.equal(shouldDespawnHostile(100, () => 0.5), false);
-  assert.equal(pickPassiveType('desert'), null);
+  assert.equal(pickPassiveType('desert'), 'lapin');
   assert.equal(pickPassiveType('ocean'), null);
-  assert.ok(['vache', 'mouton', 'cochon', 'poulet'].includes(pickPassiveType('plaines')));
+  assert.ok(['vache', 'mouton', 'cochon', 'poulet', 'lapin'].includes(pickPassiveType('plaines')));
 });
 
 test('physique : chute, appui au sol, distance de chute et mur', () => {
@@ -306,7 +315,19 @@ test('physique : flottaison dans l\'eau', () => {
 
 // --- Gestionnaire complet (sans rendu) -------------------------------------------------
 
-function makeManager(world, playerProps = {}) {
+/** Hasard reproductible (mulberry32). */
+function seeded(seed = 1) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function makeManager(world, playerProps = {}, { rng } = {}) {
   const player = {
     position: new THREE.Vector3(0.5, 1, 0.5), width: 0.6, height: 1.8, mode: 'survie', dead: false,
     hits: [], picked: [],
@@ -314,7 +335,7 @@ function makeManager(world, playerProps = {}) {
     inventory: { add: (id, count) => { player.picked.push({ id, count }); return 0; } },
     ...playerProps,
   };
-  const entities = new EntityManager({ scene: null, world, player, cycle: { daylight: 0 } });
+  const entities = new EntityManager({ scene: null, world, player, cycle: { daylight: 0 }, rng });
   entities.spawning = false;
   return { entities, player };
 }
@@ -492,4 +513,415 @@ test('persistance : les passifs proches et les objets survivent, taille plafonn�
     items: [{ id: 'inconnu', count: 1, x: 0, y: 0, z: 0 }],
   });
   assert.equal(again.count, 0, 'données invalides ignorées');
+});
+
+// --- Jalon 3 : nouvelles créatures, élevage, tonte, explosions ----------------------------------
+
+const NEW_TYPES = ['lapin', 'chevre', 'renard', 'perroquet', 'tortue', 'poisson', 'calmar', 'chauve_souris', 'villageois',
+  'loup', 'ours_polaire', 'araignee', 'rampeur', 'slime'];
+
+/** Écoute un événement pendant `fn` et retourne les données publiées. */
+function listen(name, fn) {
+  const got = [];
+  const off = events.on(name, (d) => got.push(d));
+  try { fn(); } finally { off(); }
+  return got;
+}
+
+test('chaque espèce s\'instancie, a un modèle animable et un nom', async () => {
+  const fr = (await import('../src/lang/fr.json', { with: { type: 'json' } })).default;
+  const en = (await import('../src/lang/en.json', { with: { type: 'json' } })).default;
+  assert.equal(Object.keys(SPECIES).length, 20);
+  for (const t of NEW_TYPES) assert.ok(SPECIES[t], t);
+  const { entities } = makeManager(makeWorld(), { mode: 'creatif' });
+  for (const type of Object.keys(SPECIES)) {
+    const m = entities.spawnMob(type, 0.5, 1, 0.5);
+    assert.equal(m.hp, m.maxHp, type);
+    assert.ok(MODEL_TYPES.includes(type), `modèle de ${type}`);
+    const model = buildModel(type, m.modelKey());
+    animateModel(model, { walk: 1, amount: 1, headYaw: 0.2, headPitch: 0.1, time: 2, airborne: true, attack: 0.5, sit: 1, flying: true, inWater: true, baby: true });
+    assert.ok(Object.keys(model.parts).length >= 3);
+    disposeModel(model);
+    assert.ok(fr[`mob.${type}`] && en[`mob.${type}`], `nom de ${type}`);
+  }
+  run(entities, 2);
+  // Robes : moutons colorés et tondus, lapins, perroquets, villageois, loups.
+  for (const key of ['blanche', 'noire+tondu', 'rose', 'marron+tondu']) buildModel('mouton', key);
+  for (const key of ['brun', 'pie', 'blanc']) buildModel('lapin', key);
+  for (const key of ['rouge', 'bleu', 'vert', 'jaune']) buildModel('perroquet', key);
+  for (const key of ['fermier', 'forgeron', 'erudit']) buildModel('villageois', key);
+  for (const key of ['', 'apprivoise', 'colere']) buildModel('loup', key);
+});
+
+test('butin des 20 créatures : objets connus, bornes respectées, petits et tondus', async () => {
+  const fr = (await import('../src/lang/fr.json', { with: { type: 'json' } })).default;
+  const rng = seeded(3);
+  for (const [type, table] of Object.entries(LOOT)) {
+    for (const e of table) {
+      assert.ok(getItem(e.id), `${type} : objet ${e.id}`);
+      assert.ok(fr[`item.${e.id}`] || fr[`block.${e.id}`], `nom de ${e.id}`);
+    }
+    for (let i = 0; i < 200; i++) {
+      for (const d of rollLoot(type, rng)) {
+        const e = table.find((x) => x.id === d.id);
+        assert.ok(e, `${type} lâche ${d.id}`);
+        assert.ok(d.count >= Math.max(1, e.min) && d.count <= e.max);
+      }
+    }
+  }
+  for (const id of ['poudre_a_canon', 'boule_slime', 'oeil_araignee', 'morue_crue', 'poche_encre', 'lapin_cru', 'peau_lapin']) {
+    assert.ok(Object.values(LOOT).some((t) => t.some((e) => e.id === id)), `${id} est lâché par une créature`);
+  }
+  assert.deepEqual(rollLoot('vache', () => 0.999, { baby: true }), [], 'un petit ne lâche rien');
+  assert.deepEqual(rollLoot('mouton', () => 0.999, { variant: 'noire' })[0], { id: 'laine_noire', count: 1 });
+  assert.ok(!rollLoot('mouton', () => 0.999, { variant: 'noire', sheared: true }).some((d) => d.id.startsWith('laine')));
+  assert.deepEqual(rollLoot('slime', () => 0.999, { size: 4 }), [], 'seul le petit slime lâche des boules');
+  assert.deepEqual(rollLoot('slime', () => 0.999, { size: 1 }), [{ id: 'boule_slime', count: 2 }]);
+});
+
+test('cuisson et fabrication : recettes des créatures fusionnables', async () => {
+  const r = (await import('../src/data/recipes-creatures.json', { with: { type: 'json' } })).default;
+  for (const k of ['tags', 'shaped', 'shapeless', 'smelting', 'fuels']) assert.ok(k in r, k);
+  for (const { input, result } of r.smelting) { assert.ok(getItem(input), input); assert.ok(getItem(result), result); }
+  assert.ok(r.smelting.some((x) => x.input === 'lapin_cru' && x.result === 'lapin_cuit'));
+  assert.ok(r.smelting.some((x) => x.input === 'morue_crue' && x.result === 'morue_cuite'));
+});
+
+test('élevage : nourrir deux adultes donne un petit qui grandit ; délai de 5 minutes', () => {
+  const held = { key: 'ble' };
+  const { entities, player } = makeManager(makeWorld(), { mode: 'survie', heldItem: held, used: 0 }, { rng: seeded(7) });
+  player.position.set(30.5, 1, 0.5);
+  const a = entities.spawnMob('vache', 0.5, 1, 0.5), b = entities.spawnMob('vache', 2.5, 1, 0.5);
+  assert.equal(entities.interact(a, player), true);
+  assert.ok(a.loveTicks > 0);
+  assert.equal(entities.interact(a, player), false, 'déjà nourrie');
+  held.key = 'carotte';
+  assert.equal(entities.interact(b, player), false, 'la vache ne mange pas de carotte');
+  held.key = 'ble';
+  assert.ok(entities.interact(b, player));
+  let births = [];
+  births = listen('mob:breed', () => run(entities, 6));
+  const babies = entities.mobs.filter((m) => m.baby);
+  assert.equal(babies.length, 1, 'un petit est né');
+  assert.equal(births.length, 1);
+  assert.equal(births[0].type, 'vache');
+  const baby = babies[0];
+  assert.equal(baby.scale, 0.5);
+  assert.ok(baby.spec.height < a.spec.height * 0.6);
+  assert.equal(a.breedCooldown > BREED_COOLDOWN - 200 && b.breedCooldown > 0, true);
+  assert.equal(entities.interact(a, player), false, 'pas de nouvelle portée avant 5 minutes');
+  assert.deepEqual(rollLoot('vache', () => 0.5, baby), []);
+  // Grandir : 20 minutes ; la nourriture accélère.
+  assert.ok(baby.growTicks > GROW_TICKS - 200);
+  const before = baby.growTicks;
+  assert.ok(entities.interact(baby, player));
+  assert.ok(baby.growTicks <= before * 0.9 + 1);
+  baby.growTicks = 30;
+  run(entities, 2);
+  assert.equal(baby.baby, false, 'le petit est devenu adulte');
+  assert.equal(baby.spec.height, SPECIES.vache.height);
+  // Délai écoulé : de nouveau prête.
+  a.breedCooldown = 1;
+  run(entities, 0.1);
+  assert.ok(entities.interact(a, player));
+});
+
+test('élevage : nourriture de chaque espèce ; les animaux suivent qui la tient ; les poules pondent', () => {
+  const foods = { vache: 'ble', mouton: 'ble', chevre: 'ble', cochon: 'carotte', lapin: 'carotte', poulet: 'graines_ble' };
+  for (const [type, food] of Object.entries(foods)) assert.equal(SPECIES[type].food, food, type);
+
+  const held = { key: 'graines_ble' };
+  const { entities, player } = makeManager(makeWorld(), { mode: 'survie', heldItem: held }, { rng: seeded(11) });
+  player.position.set(0.5, 1, 0.5);
+  const hen = entities.spawnMob('poulet', 8.5, 1, 0.5);
+  run(entities, 8);
+  assert.ok(hen.position.distanceTo(player.position) < 4, `la poule suit les graines (${hen.position.distanceTo(player.position).toFixed(1)})`);
+  held.key = null;
+  player.position.set(-40, 1, 0.5); // loin : on ne ramasse pas l'œuf
+  hen.eggTicks = 2;
+  run(entities, 0.5);
+  assert.ok(entities.items.some((it) => it.stack.id === 'oeuf'), 'un œuf est pondu');
+});
+
+test('tonte : 1 à 3 laines de la couleur du mouton, qui repousse en broutant', () => {
+  const held = { key: 'cisailles' };
+  const world = makeWorld();
+  const { entities, player } = makeManager(world, { mode: 'survie', heldItem: held, useDurability() { this.worn = (this.worn ?? 0) + 1; } }, { rng: seeded(5) });
+  player.position.set(-40, 1, 0.5);
+  const counts = new Set();
+  for (let i = 0; i < 12; i++) {
+    const sheep = entities.spawnMob('mouton', 0.5 + i * 3, 1, 5.5, { variant: 'grise' });
+    sheep.goals.goals.length = 0;
+    const before = entities.items.length;
+    assert.ok(entities.interact(sheep, player));
+    assert.ok(sheep.sheared);
+    assert.equal(entities.interact(sheep, player), false, 'déjà tondu');
+    const wool = entities.items.slice(before);
+    assert.ok(wool.every((it) => it.stack.id === 'laine_grise'));
+    counts.add(wool.length);
+  }
+  assert.deepEqual([...counts].sort(), [1, 2, 3]);
+  assert.equal(player.worn, 12, 'les cisailles s\'usent');
+  const lamb = entities.spawnMob('mouton', 0.5, 1, -5.5, { baby: true });
+  assert.equal(entities.interact(lamb, player), false, 'on ne tond pas un agneau');
+
+  // Robes variées à l'apparition.
+  const colors = new Set();
+  const rng = seeded(9);
+  for (let i = 0; i < 400; i++) colors.add(entities.spawnMob('mouton', 100, 1, 100, { rng }).variant);
+  for (const c of colors) assert.ok(getItem(`laine_${c}`), `laine_${c}`);
+  assert.ok(colors.size >= 4 && colors.has('blanche'));
+  entities.mobs.length = 0;
+
+  // Repousse : le mouton tondu broute l'herbe sous lui, qui devient de la terre.
+  const sheep = entities.spawnMob('mouton', 0.5, 1, 0.5);
+  sheep.sheared = true;
+  const eaten = listen('block:break', () => { for (let i = 0; i < 120 * 20 && sheep.sheared; i++) entities.tick(); });
+  assert.equal(sheep.sheared, false, 'la laine a repoussé');
+  assert.equal(eaten.length, 1);
+  assert.equal(world.getBlock(eaten[0].x, eaten[0].y, eaten[0].z), BLOCK.TERRE);
+  assert.equal(sheep.modelKey(), sheep.variant);
+});
+
+test('rampeur : gonfle 1,5 s puis explose (dégâts selon la distance, blocs cassés, roche-mère intacte)', () => {
+  const world = makeWorld({ floor: PIERRE, light: DARK });
+  for (let x = -6; x <= 6; x++) for (let z = -6; z <= 6; z++) {
+    world.set(x, -1, z, PIERRE); world.set(x, -2, z, BLOCK.ROCHE_MERE);
+  }
+  const { entities, player } = makeManager(world, {}, { rng: seeded(2) });
+  player.position.set(2.5, 1, 0.5);
+  const far = entities.spawnMob('vache', -5.5, 1, 0.5);
+  const near = entities.spawnMob('cochon', 0.5, 1, 2.5);
+  const creeper = entities.spawnMob('rampeur', 0.5, 1, 0.5);
+  far.goals.goals.length = 0; near.goals.goals.length = 0;
+  let ticks = 0;
+  const booms = listen('explosion', () => {
+    for (; ticks < 100 && entities.mobs.includes(creeper); ticks++) entities.tick();
+  });
+  assert.equal(booms.length, 1);
+  assert.equal(booms[0].power, 3);
+  assert.ok(ticks >= 30 && ticks <= 45, `mèche de 1,5 s (${ticks} ticks)`);
+  assert.ok(player.hits.length === 1 && player.hits[0].source === 'explosion');
+  assert.ok(player.hits[0].amount > 10, `gros dégâts de près (${player.hits[0].amount})`);
+  assert.ok(near.hp < SPECIES.cochon.hp, 'le cochon voisin est touché');
+  assert.ok(far.hp > near.hp || far.dead === false, 'plus on est loin, moins on a mal');
+  // Cratère : pierre cassée autour du centre, roche-mère intacte, objets lâchés.
+  let broken = 0;
+  for (let x = -3; x <= 3; x++) for (let z = -3; z <= 3; z++) for (let y = -1; y <= 0; y++) if (world.getBlock(x, y, z) === AIR) broken++;
+  assert.ok(broken >= 6, `blocs cassés : ${broken}`);
+  for (let x = -6; x <= 6; x++) for (let z = -6; z <= 6; z++) assert.equal(world.getBlock(x, -2, z), BLOCK.ROCHE_MERE);
+  assert.ok(entities.items.some((it) => it.stack.id === 'pierre_taillee'), 'la pierre lâche de la pierre taillée');
+
+  // Mèche éteinte si l'on s'éloigne.
+  const fresh = makeManager(makeWorld({ light: DARK }), {}, { rng: seeded(4) });
+  fresh.player.position.set(2.5, 1, 0.5);
+  const c2 = fresh.entities.spawnMob('rampeur', 0.5, 1, 0.5);
+  run(fresh.entities, 0.8);
+  assert.ok(c2.fuse > 0, 'la mèche brûle');
+  fresh.player.position.set(14.5, 1, 0.5);
+  run(fresh.entities, 3);
+  assert.ok(fresh.entities.mobs.includes(c2), 'pas d\'explosion');
+  assert.equal(fresh.player.hits.length, 0);
+});
+
+test('explosion : un mur protège, la puissance règle la portée', () => {
+  const world = makeWorld({ floor: PIERRE });
+  for (let z = -3; z <= 3; z++) for (let y = 1; y <= 3; y++) world.set(3, y, z, BLOCK.ROCHE_MERE);
+  const { entities, player } = makeManager(world);
+  player.position.set(4.5, 1, 0.5); // derrière le mur
+  const exposed = entities.spawnMob('vache', -2.5, 1, 0.5);
+  entities.explode(0.5, 1.5, 0.5, 3);
+  assert.equal(player.hits.length, 0, 'abrité derrière la roche-mère');
+  assert.ok(exposed.hp < 10);
+  const r = entities.explode(40.5, 1.5, 0.5, 1, { breakBlocks: false });
+  assert.equal(r.blocks, 0);
+});
+
+test('slime : se divise en 2 à 4 plus petits, jusqu\'aux plus petits qui lâchent les boules', () => {
+  const { entities, player } = makeManager(makeWorld({ light: DARK }), { mode: 'creatif' }, { rng: seeded(6) });
+  player.position.set(-40, 1, 0);
+  const big = entities.spawnMob('slime', 0.5, 1, 0.5, { size: 4 });
+  assert.equal(big.maxHp, 16);
+  assert.equal(big.spec.width, 2);
+  big.hurt(100, { x: 1, z: 0 });
+  run(entities, 1.5);
+  const mids = entities.mobs.filter((m) => m.type === 'slime');
+  assert.ok(mids.length >= 2 && mids.length <= 4, `${mids.length} slimes moyens`);
+  assert.ok(mids.every((m) => m.size === 2 && m.maxHp === 4 && m.spec.width === 1));
+  assert.equal(entities.items.length, 0, 'le gros ne lâche rien');
+  for (const m of mids) m.hurt(100, { x: 1, z: 0 });
+  run(entities, 1.5);
+  const small = entities.mobs.filter((m) => m.type === 'slime');
+  assert.ok(small.length >= 4 && small.every((m) => m.size === 1 && m.maxHp === 1));
+  for (const m of small) m.hurt(100, null);
+  run(entities, 1.5);
+  assert.equal(entities.mobs.length, 0, 'le plus petit ne se divise plus');
+  assert.ok(entities.items.every((it) => it.stack.id === 'boule_slime'));
+  // Apparition en profondeur.
+  let slimes = 0;
+  const rng = seeded(8);
+  for (let i = 0; i < 300; i++) if (pickHostileType('plaines', 10, rng, true) === 'slime') slimes++;
+  assert.ok(slimes > 30, `slimes en profondeur : ${slimes}/300`);
+  for (let i = 0; i < 300; i++) assert.notEqual(pickHostileType('plaines', 70, rng, false), 'slime', 'pas de slime en surface hors des marais');
+});
+
+test('poisson : nage dans l\'eau, se débat et meurt hors de l\'eau', () => {
+  const world = makeWorld({ floor: PIERRE });
+  for (let x = -4; x <= 4; x++) for (let z = -4; z <= 4; z++) for (let y = 1; y <= 4; y++) world.set(x, y, z, EAU);
+  const { entities, player } = makeManager(world, { mode: 'creatif' }, { rng: seeded(12) });
+  player.position.set(-40, 1, 0);
+  const wet = entities.spawnMob('poisson', 0.5, 2.5, 0.5);
+  const squid = entities.spawnMob('calmar', 2.5, 2.2, 2.5);
+  const dry = entities.spawnMob('poisson', 20.5, 1, 0.5);
+  const start = wet.position.clone();
+  run(entities, 10);
+  assert.equal(wet.hp, 3);
+  assert.equal(squid.hp, 10);
+  assert.ok(wet.body.inWater && wet.position.distanceTo(start) > 0.5, 'il nage');
+  assert.ok(wet.position.y > 1 && wet.position.y < 5, 'reste dans l\'eau');
+  assert.ok(dry.dead || !entities.mobs.includes(dry), 'asphyxié hors de l\'eau');
+});
+
+test('physique et A* : dalles et barrières d\'après collisionBoxes', () => {
+  const SLAB = BLOCK.DALLE_CHENE, FENCE = BLOCK.BARRIERE_CHENE;
+  // Formes de test (le chantier construction enregistre les vraies) : dalle basse, poteau de 1,5 bloc.
+  registerShape('slab', { collision: () => [[0, 0, 0, 1, 0.5, 1]] });
+  registerShape('fence', { collision: () => [[0.375, 0, 0.375, 0.625, 1.5, 0.625], [0, 0, 0.375, 1, 1.5, 0.625]] });
+  resetShapeCache();
+  try {
+    // Une créature se tient sur une dalle basse et la monte sans sauter.
+    const world = makeWorld();
+    for (let z = -2; z <= 2; z++) for (let x = 3; x <= 6; x++) world.set(x, 1, z, SLAB);
+    const reader = new BlockReader(world);
+    const body = new Body(0.9, 1.4);
+    body.stepHeight = 0.6;
+    body.position.set(0.5, 1, 0.5);
+    body.onGround = true;
+    for (let i = 0; i < 40; i++) { body.velocity.x = 3; body.step(reader); }
+    assert.ok(body.position.x > 4, `elle avance sur les dalles (x = ${body.position.x.toFixed(2)})`);
+    assert.ok(Math.abs(body.position.y - 1.5) < 1e-6, `posée sur la dalle (y = ${body.position.y})`);
+
+    // Une barrière (1,5 bloc) ne se franchit ni en marchant ni en sautant.
+    const w2 = makeWorld();
+    for (let z = -60; z <= 60; z++) w2.set(3, 1, z, FENCE);
+    const r2 = new BlockReader(w2);
+    const b2 = new Body(0.6, 1.8);
+    b2.stepHeight = 0.6;
+    b2.position.set(0.5, 1, 0.5);
+    for (let i = 0; i < 60; i++) {
+      b2.velocity.x = 4;
+      if (b2.onGround) b2.velocity.y = 9.6;
+      b2.step(r2);
+    }
+    assert.ok(b2.position.x < 3, `arrêtée par la barrière (x = ${b2.position.x.toFixed(2)})`);
+    assert.ok(Math.abs(b2.position.x - (3 - 0.3)) < 1e-3, 'contre la planche (boîte exacte)');
+    const res = findPath(r2, { x: 0, y: 1, z: 0 }, { x: 6, y: 1, z: 0 }, { maxNodes: 500 });
+    assert.equal(res.reached, false, 'A* : pas de chemin par-dessus une barrière');
+    // Mais une dalle se gravit dans un chemin.
+    const r3 = new BlockReader(world);
+    const ok = findPath(r3, { x: 0, y: 1, z: 0 }, { x: 5, y: 1, z: 0 });
+    assert.ok(ok.reached);
+
+    // Une vache poussée contre la barrière ne passe pas ; sur les dalles, elle marche.
+    const { entities } = makeManager(w2, { mode: 'creatif' });
+    const cow = entities.spawnMob('vache', 0.5, 1, 0.5);
+    cow.think = () => { cow.wantJump = false; cow.steer(1, 0, 3); }; // fonce droit sur la barrière
+    run(entities, 5);
+    assert.ok(cow.position.x > 1.8 && cow.position.x < 3, `la vache reste derrière la barrière (x = ${cow.position.x.toFixed(2)})`);
+    const { entities: e3 } = makeManager(world, { mode: 'creatif' });
+    const cow2 = e3.spawnMob('vache', 0.5, 1, 0.5);
+    cow2.think = () => { cow2.wantJump = false; cow2.steer(1, 0, 3); };
+    for (let i = 0; i < 60 && cow2.position.x < 5; i++) e3.tick();
+    assert.ok(cow2.position.x >= 5 && cow2.position.y === 1.5, `elle monte sur les dalles sans sauter (x = ${cow2.position.x.toFixed(2)}, y = ${cow2.position.y})`);
+  } finally {
+    registerShape('slab', {});
+    registerShape('fence', {});
+    resetShapeCache();
+  }
+});
+
+test('collision joueur ↔ créatures : repoussement doux par la vitesse du joueur', () => {
+  const { entities, player } = makeManager(makeWorld(), { mode: 'creatif', velocity: new THREE.Vector3() });
+  const cow = entities.spawnMob('vache', 0.9, 1, 0.5);
+  cow.goals.goals.length = 0;
+  player.velocity.set(2, 0, 0); // le joueur marche vers la vache
+  entities.tick();
+  assert.ok(player.velocity.x < 2, 'freiné');
+  assert.ok(player.velocity.x < 0.5, `ne traverse pas (vx = ${player.velocity.x.toFixed(2)})`);
+  assert.ok(Math.abs(player.velocity.x) < 4, 'pas de rebond violent');
+  run(entities, 1);
+  assert.ok(cow.position.x - player.position.x > 0.6, 'la vache s\'est écartée');
+});
+
+test('loups en meute, ours qui défend son petit, araignée neutre le jour qui grimpe aux murs', () => {
+  const world = makeWorld({ light: { sky: () => 15, block: () => 0 } });
+  for (let z = -3; z <= 3; z++) for (let y = 1; y <= 4; y++) world.set(-4, y, z, PIERRE);
+  const { entities, player } = makeManager(world, {}, { rng: seeded(13) });
+  entities.cycle.daylight = 1;
+  const wolves = [0, 1, 2].map((i) => entities.spawnMob('loup', 6.5 + i, 1, 4.5));
+  run(entities, 1);
+  assert.ok(wolves.every((w) => w.target === null), 'neutres tant qu\'on ne les frappe pas');
+  entities.attack(wolves[0], 1, new THREE.Vector3(1, 0, 0));
+  run(entities, 0.6);
+  assert.ok(wolves.every((w) => w.target === player), 'toute la meute attaque');
+
+  const bear = entities.spawnMob('ours_polaire', 20.5, 1, -10.5);
+  const cub = entities.spawnMob('ours_polaire', 22.5, 1, -10.5, { baby: true });
+  run(entities, 1);
+  assert.equal(bear.target, null);
+  player.position.set(23.5, 1, -8.5);
+  run(entities, 1);
+  assert.equal(bear.target, player, 'l\'ourse défend son petit');
+  assert.equal(cub.target, null);
+
+  player.position.set(0.5, 1, 0.5);
+  const spider = entities.spawnMob('araignee', 3.5, 1, 0.5);
+  run(entities, 1);
+  assert.equal(spider.target, null, 'neutre en plein jour');
+  spider.goals.goals.length = 0;
+  player.position.set(0.5, 1, 12.5);
+  spider.think = () => { spider.wantJump = false; spider.steer(-1, 0, 2); }; // pousse contre le mur
+  run(entities, 4);
+  assert.ok(spider.position.y > 2, `elle grimpe au mur (y = ${spider.position.y.toFixed(2)})`);
+});
+
+test('apparition par biome : 25 biomes, repli, villageois', () => {
+  const ids = ['ocean', 'ocean_profond', 'ocean_gele', 'plage', 'riviere', 'plaines', 'plaines_fleuries', 'plaines_enneigees',
+    'foret', 'foret_bouleaux', 'foret_sombre', 'bosquet_cerisiers', 'taiga', 'taiga_enneigee', 'jungle', 'savane', 'desert',
+    'badlands', 'marais', 'champs_champignons', 'prairie_alpine', 'montagnes', 'pics_enneiges', 'grottes_luxuriantes', 'grottes_concretions'];
+  assert.deepEqual([...BIOME_IDS].sort(), [...ids].sort());
+  const seen = new Set();
+  const rng = seeded(21);
+  for (const b of ids) {
+    const spawns = biomeSpawns(b);
+    for (const [t] of [...spawns.passive, ...(spawns.water ?? []), ...(spawns.hostile ?? [])]) assert.ok(SPECIES[t], `${b} : ${t}`);
+    for (let i = 0; i < 50; i++) { seen.add(pickPassiveType(b, rng)); seen.add(pickWaterType(b, rng)); }
+  }
+  for (const t of ['lapin', 'chevre', 'renard', 'perroquet', 'tortue', 'loup', 'ours_polaire', 'poisson', 'calmar']) assert.ok(seen.has(t), `${t} apparaît quelque part`);
+  assert.ok(['vache', 'mouton', 'cochon', 'poulet'].includes(pickPassiveType('biome_inconnu', rng)), 'repli : animaux de ferme');
+  assert.ok(['poisson', 'calmar'].includes(pickWaterType('biome_inconnu', rng)));
+  assert.equal(pickPassiveType('champs_champignons', () => 0), 'vache');
+
+  const { entities } = makeManager(makeWorld(), { mode: 'creatif' }, { rng: seeded(22) });
+  const v = entities.spawnVillagers(10.5, 1, 10.5, 3);
+  assert.equal(v.length, 3);
+  assert.ok(v.every((m) => m.type === 'villageois' && m.anchor && m.anchor.radius > 0));
+  run(entities, 20);
+  assert.ok(v.every((m) => Math.hypot(m.position.x - 10.5, m.position.z - 10.5) <= m.anchor.radius + 3), 'restent près du village');
+  const data = JSON.parse(JSON.stringify(entities.serialize()));
+  assert.equal(data.mobs.filter((m) => m.t === 'villageois' && m.a).length, 3, 'le village est sauvegardé');
+});
+
+test('coût de l\'IA : 60 créatures en moins de 2 ms par tick', () => {
+  const world = makeWorld({ light: DARK });
+  for (let i = 0; i < 40; i++) world.set((i * 7) % 30 - 15, 1, (i * 13) % 30 - 15, PIERRE);
+  const { entities, player } = makeManager(world, {}, { rng: seeded(31) });
+  const types = Object.keys(SPECIES).filter((t) => !SPECIES[t].swims);
+  for (let i = 0; i < 60; i++) entities.spawnMob(types[i % types.length], (i % 10) * 3 - 14.5, 1, Math.floor(i / 10) * 4 - 11.5);
+  run(entities, 2); // échauffement (JIT)
+  let total = 0, n = 0;
+  for (let i = 0; i < 200; i++) { total += entities.tick(); n++; if (i % 50 === 0) player.position.x += 1; }
+  const avg = total / n;
+  assert.ok(avg < 2, `IA : ${avg.toFixed(3)} ms par tick en moyenne`);
+  console.log(`# coût de l'IA (60 créatures) : ${avg.toFixed(3)} ms/tick, ${entities.stats.paths} chemins`);
 });
