@@ -1,0 +1,147 @@
+// Structures déterministes posées sur une grille de régions (cahier des charges §3.5) :
+// villages (surface), mines abandonnées et donjons (souterrain). Chaque structure peut chevaucher
+// plusieurs chunks : son plan est calculé une fois par région (fonction pure de la seed, mis en
+// cache), et chaque chunk n'en écrit que la partie qui le concerne.
+import { CHUNK_SIZE as S } from '../constants.js';
+import { ChunkWriter } from './common.js';
+import { planVillage, VILLAGE_REGION } from './village.js';
+import { planMine, planDungeon, MINE_REGION, MINE_EXTENT, DUNGEON_REGION } from './underground.js';
+
+/**
+ * Butin souhaité des coffres de structure, par type (`loot` de chaque coffre). Ce module ne remplit
+ * pas les coffres : il pose le bloc `coffre` et décrit ici ce qu'il devrait contenir.
+ * rolls : nombre de tirages [min, max] ; chaque entrée : objet, quantité [min, max], poids.
+ */
+export const LOOT_TABLES = {
+  village: {
+    rolls: [3, 7],
+    entries: [
+      { item: 'pain', count: [1, 4], weight: 15 }, { item: 'pomme', count: [1, 5], weight: 15 },
+      { item: 'ble', count: [2, 8], weight: 10 }, { item: 'graines_ble', count: [2, 6], weight: 10 },
+      { item: 'carotte', count: [1, 4], weight: 8 }, { item: 'pomme_de_terre', count: [1, 4], weight: 8 },
+      { item: 'lingot_fer', count: [1, 3], weight: 5 }, { item: 'emeraude', count: [1, 2], weight: 3 },
+      { item: 'cuir', count: [1, 3], weight: 5 }, { item: 'pousse_chene', count: [1, 3], weight: 5 },
+    ],
+  },
+  mine: {
+    rolls: [3, 6],
+    entries: [
+      { item: 'pain', count: [1, 3], weight: 15 }, { item: 'charbon', count: [3, 8], weight: 10 },
+      { item: 'lingot_fer', count: [1, 5], weight: 10 }, { item: 'lingot_or', count: [1, 3], weight: 5 },
+      { item: 'poudre_voltite', count: [4, 9], weight: 5 }, { item: 'lapis', count: [4, 9], weight: 5 },
+      { item: 'diamant', count: [1, 2], weight: 3 }, { item: 'pioche_fer', count: [1, 1], weight: 1 },
+      { item: 'torche', count: [4, 12], weight: 10 },
+    ],
+  },
+  donjon: {
+    rolls: [4, 8],
+    entries: [
+      { item: 'os', count: [1, 8], weight: 10 }, { item: 'chair_putrefiee', count: [1, 8], weight: 10 },
+      { item: 'ficelle', count: [1, 8], weight: 10 }, { item: 'pain', count: [1, 1], weight: 15 },
+      { item: 'ble', count: [1, 4], weight: 10 }, { item: 'lingot_fer', count: [1, 4], weight: 10 },
+      { item: 'lingot_or', count: [1, 4], weight: 5 }, { item: 'poudre_voltite', count: [1, 4], weight: 15 },
+      { item: 'seau', count: [1, 1], weight: 10 }, { item: 'diamant', count: [1, 1], weight: 2 },
+    ],
+  },
+};
+
+/**
+ * Coffres de structure posés par les générations faites dans ce fil d'exécution (Node, fil
+ * principal) : { x, y, z, loot, structure }. Les chunks générés dans un Worker n'y figurent pas ;
+ * sur le fil principal, `world.generator.structures.chestsInChunk(cx, cz)` donne la même liste
+ * pour n'importe quel chunk (calcul pur, sans générer le chunk).
+ */
+export const STRUCTURE_CHESTS = [];
+const recorded = new Set();
+
+const KINDS = [
+  // Ordre d'écriture : mines (creusées puis étayées), donjons, villages.
+  { name: 'mine', region: MINE_REGION, extent: MINE_EXTENT, plan: planMine },
+  { name: 'donjon', region: DUNGEON_REGION, extent: 8, plan: planDungeon },
+  { name: 'village', region: VILLAGE_REGION, extent: 64, plan: planVillage },
+];
+
+export class Structures {
+  constructor(gen) {
+    this.gen = gen;
+    this.cache = new Map();
+  }
+
+  /** Plan (ou null) de la structure de type `kind` dans la région (rx, rz), mis en cache. */
+  plan(kind, rx, rz) {
+    const key = `${kind.name}:${rx},${rz}`;
+    let p = this.cache.get(key);
+    if (p === undefined) {
+      if (this.cache.size > 2048) this.cache.clear();
+      p = kind.plan(this.gen, rx, rz);
+      this.cache.set(key, p);
+    }
+    return p;
+  }
+
+  /** Plans de type `kind` dont l'emprise touche la boîte [x0..x1]×[z0..z1]. */
+  plansIn(kind, x0, z0, x1, z1) {
+    const out = [];
+    const R = kind.region, E = kind.extent;
+    for (let rx = Math.floor((x0 - E) / R); rx <= Math.floor((x1 + E) / R); rx++) {
+      for (let rz = Math.floor((z0 - E) / R); rz <= Math.floor((z1 + E) / R); rz++) {
+        const p = this.plan(kind, rx, rz);
+        if (p && p.x1 >= x0 && p.x0 <= x1 && p.z1 >= z0 && p.z0 <= z1) out.push(p);
+      }
+    }
+    return out;
+  }
+
+  /** Écrit dans le chunk la partie de chaque structure qui le touche. */
+  place(ctx) {
+    const w = new ChunkWriter(ctx);
+    const ox = ctx.ox, oz = ctx.oz;
+    for (const kind of KINDS) {
+      const plans = this.plansIn(kind, ox, oz, ox + S - 1, oz + S - 1);
+      if (!plans.length) continue;
+      const pieces = [];
+      for (const p of plans) for (const piece of p.pieces) if (w.touches(piece.x0, piece.z0, piece.x1, piece.z1)) pieces.push(piece);
+      if (kind.name === 'mine') {
+        // Toutes les galeries sont creusées avant d'être étayées : un croisement ne détruit pas un étai.
+        for (const piece of pieces) piece.carve(w);
+        for (const piece of pieces) piece.decorate(w);
+      } else {
+        for (const piece of pieces) piece.build(w);
+      }
+      for (const p of plans) {
+        for (const c of p.chests) {
+          if (!w.inside(c.x, c.z)) continue;
+          const k = `${c.x},${c.y},${c.z}`;
+          if (recorded.has(k)) continue;
+          recorded.add(k);
+          STRUCTURE_CHESTS.push(c);
+        }
+      }
+    }
+  }
+
+  /** Coffres de structure du chunk (cx, cz) : [{ x, y, z, loot, structure }] (calcul pur). */
+  chestsInChunk(cx, cz) {
+    const x0 = cx * S, z0 = cz * S, x1 = x0 + S - 1, z1 = z0 + S - 1;
+    const out = [];
+    for (const kind of KINDS) {
+      for (const p of this.plansIn(kind, x0, z0, x1, z1)) {
+        for (const c of p.chests) if (c.x >= x0 && c.x <= x1 && c.z >= z0 && c.z <= z1) out.push(c);
+      }
+    }
+    return out;
+  }
+
+  /** Les arbres évitent les villages (zone dégagée autour des bâtiments). */
+  blocksTree(x, z, r) {
+    const kind = KINDS[2];
+    const p = this.plan(kind, Math.floor(x / kind.region), Math.floor(z / kind.region));
+    return !!p && x + r >= p.x0 && x - r <= p.x1 && z + r >= p.z0 && z - r <= p.z1;
+  }
+
+  /** Structures dont l'emprise touche la boîte donnée (outils, tests) : { kind, cx, cz, ... }. */
+  find(name, x0, z0, x1, z1) {
+    const kind = KINDS.find((k) => k.name === name);
+    return kind ? this.plansIn(kind, x0, z0, x1, z1) : [];
+  }
+}

@@ -89,14 +89,22 @@ test('maillage : un bloc isolé donne 6 faces', () => {
   assert.equal(mesh.water.idx.length, 0);
 });
 
-test('performance : génération d\'un chunk', () => {
+test('performance : génération d\'un chunk (≤ 8 ms en moyenne)', () => {
   const gen = new TerrainGenerator(11);
   const d = new Uint16Array(SIZE);
-  const t0 = performance.now();
-  for (let i = 0; i < 20; i++) gen.fillChunk(i, i, d);
-  const ms = (performance.now() - t0) / 20;
-  console.log(`  génération : ${ms.toFixed(1)} ms/chunk`);
-  assert.ok(ms < 50);
+  // Échauffement : les premiers chunks mesurent surtout la compilation JIT, pas la génération.
+  for (let i = 0; i < 24; i++) gen.fillChunk(-100 - i * 5, 50 + i * 7, d);
+  // Chunks dispersés (aucun cache de structure partagé) puis un bloc de chunks voisins (cas du jeu).
+  // Temps CPU du processus plutôt que temps écoulé : `npm test` lance les fichiers de test en
+  // parallèle, et une machine chargée fausserait la mesure (le seuil vise le coût réel par chunk).
+  const c0 = process.cpuUsage();
+  let n = 0;
+  for (let i = 0; i < 30; i++, n++) gen.fillChunk(i * 3, i * 2 - 30, d);
+  for (let x = 0; x < 6; x++) for (let z = 0; z < 5; z++, n++) gen.fillChunk(200 + x, 40 + z, d);
+  const c1 = process.cpuUsage(c0);
+  const ms = (c1.user + c1.system) / 1000 / n;
+  console.log(`  génération : ${ms.toFixed(1)} ms/chunk (temps CPU)`);
+  assert.ok(ms < 8, `${ms.toFixed(1)} ms/chunk`);
 });
 
 test('biomes enneigés : aucun arbre, 3 blocs de neige en surface', () => {

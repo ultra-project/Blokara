@@ -1,17 +1,25 @@
 import { SimplexNoise, hash2D, mulberry32 } from './noise.js';
 import { BLOCK } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y, SEA_LEVEL, blockIndex } from './constants.js';
+import { BIOMES, B, BIOME_NAMES_FR } from './features/biomes.js';
+import { placeTrees } from './features/treePlacement.js';
+import { placeVegetation, decorateCaves } from './features/vegetation.js';
+import { Structures } from './structures/index.js';
 
 /**
  * Générateur déterministe (cahier des charges §3) : même seed = même monde, bloc pour bloc.
- * Étapes : relief (continentalité, érosion, crêtes) -> biomes (température, humidité)
- * -> remplissage pierre/ardoisombre/roche-mère -> grottes (fromage + spaghetti) -> minerais -> arbres.
+ * Étapes : climat (continentalité, érosion, crêtes, température, humidité, bizarrerie, rivières)
+ * -> hauteur et biome -> remplissage -> grottes (fromage + spaghetti) et biomes de grotte
+ * -> roches et minerais -> structures (villages, mines, donjons) -> arbres -> petite végétation.
  * Ne dépend pas du navigateur : utilisable dans un Worker et dans les tests Node.
+ *
+ * Tout ce qui peut chevaucher une frontière de chunk (arbres, structures) est une fonction pure
+ * de la seed et de la position monde : chaque chunk n'écrit que sa partie, quel que soit l'ordre.
  */
 
 // Spline continentalité -> hauteur de base.
 const CONTINENT_SPLINE = [
-  [-1.0, 22], [-0.45, 30], [-0.2, 48], [-0.06, 58], [0.0, 64], [0.12, 69], [0.35, 82], [1.0, 105],
+  [-1.0, 20], [-0.5, 28], [-0.3, 40], [-0.2, 50], [-0.06, 58], [0.0, 64], [0.12, 69], [0.35, 82], [1.0, 105],
 ];
 
 function spline(points, x) {
@@ -32,14 +40,30 @@ const smooth = (e0, e1, x) => {
   return t * t * (3 - 2 * t);
 };
 
+// Seuils climatiques (température : bruit × 1,3 moins l'altitude ; humidité et bizarrerie : bruit brut).
+const T_SNOW = -0.52;   // en dessous : neige et glace
+const T_COLD = -0.22;   // taïga
+const T_WARM = 0.22;    // savane, jungle
+const T_HOT = 0.38;     // désert, badlands
+const DEEP_OCEAN = 44;  // fond sous cette hauteur : océan profond
+const MOUNTAIN_Y = 122; // au-dessus : famille des montagnes
+
 // Minerais (§3.4) : plage Y, pic, tentatives par chunk, taille de veine.
 const ORES = [
   { id: BLOCK.MINERAI_CHARBON, deep: BLOCK.MINERAI_CHARBON_ARDOISOMBRE, min: 0, max: 320, peak: 96, tries: 20, size: 10 },
+  { id: BLOCK.MINERAI_CUIVRE, deep: BLOCK.MINERAI_CUIVRE_ARDOISOMBRE, min: -16, max: 112, peak: 48, tries: 12, size: 9 },
   { id: BLOCK.MINERAI_FER, deep: BLOCK.MINERAI_FER_ARDOISOMBRE, min: -64, max: 72, peak: 16, tries: 10, size: 7 },
   { id: BLOCK.MINERAI_FER, deep: BLOCK.MINERAI_FER_ARDOISOMBRE, min: 80, max: 320, peak: 232, tries: 8, size: 7 },
+  { id: BLOCK.MINERAI_LAPIS, deep: BLOCK.MINERAI_LAPIS_ARDOISOMBRE, min: -64, max: 64, peak: 0, tries: 3, size: 6, airExposed: 0.7 },
   { id: BLOCK.MINERAI_OR, deep: BLOCK.MINERAI_OR_ARDOISOMBRE, min: -64, max: 32, peak: -16, tries: 4, size: 6 },
+  { id: BLOCK.MINERAI_VOLTITE, deep: BLOCK.MINERAI_VOLTITE_ARDOISOMBRE, min: -64, max: 15, peak: -59, tries: 7, size: 7 },
   { id: BLOCK.MINERAI_DIAMANT, deep: BLOCK.MINERAI_DIAMANT_ARDOISOMBRE, min: -64, max: 16, peak: -59, tries: 4, size: 5, airExposed: 0.5 },
 ];
+// Bonus par biome (§3.4) : charbon et émeraude en montagne, or en badlands, cuivre dans les concrétions.
+const ORE_COAL_MOUNTAIN = { id: BLOCK.MINERAI_CHARBON, deep: BLOCK.MINERAI_CHARBON_ARDOISOMBRE, min: 90, max: 320, peak: 150, tries: 12, size: 10 };
+const ORE_EMERALD = { id: BLOCK.MINERAI_EMERAUDE, deep: BLOCK.MINERAI_EMERAUDE_ARDOISOMBRE, min: -16, max: 320, peak: 236, tries: 26, size: 2 };
+const ORE_GOLD_BADLANDS = { id: BLOCK.MINERAI_OR, deep: BLOCK.MINERAI_OR_ARDOISOMBRE, min: 32, max: 256, peak: 80, tries: 14, size: 6 };
+const ORE_COPPER_DRIPSTONE = { id: BLOCK.MINERAI_CUIVRE, deep: BLOCK.MINERAI_CUIVRE_ARDOISOMBRE, min: -16, max: 112, peak: 30, tries: 16, size: 12 };
 
 // Poches de roches décoratives dans la pierre.
 const ROCK_BLOBS = [
@@ -48,12 +72,25 @@ const ROCK_BLOBS = [
   { id: BLOCK.ANDESITE, min: 0, max: 128, tries: 2, radius: 3.2 },
   { id: BLOCK.GRAVIER, min: -40, max: 100, tries: 2, radius: 2.4 },
   { id: BLOCK.TERRE, min: 0, max: 100, tries: 2, radius: 2.4 },
+  { id: BLOCK.TUF, min: -60, max: 0, tries: 1, radius: 3.4 },
+  { id: BLOCK.CALCITE, min: -30, max: 60, tries: 1, radius: 2.2 },
+];
+
+// Strates des badlands, de bas en haut, répétées (une entrée par niveau Y).
+const STRATA = [
+  BLOCK.TERRE_CUITE, BLOCK.TERRE_CUITE, BLOCK.GRES_ROUGE, BLOCK.TERRE_CUITE, BLOCK.TERRE_STERILE,
+  BLOCK.TERRE_CUITE, BLOCK.TERRE_CUITE, BLOCK.CALCITE, BLOCK.TERRE_CUITE, BLOCK.GRES_ROUGE,
+  BLOCK.GRES_ROUGE, BLOCK.TERRE_CUITE, BLOCK.GRES_LISSE, BLOCK.TERRE_CUITE, BLOCK.TERRE_CUITE,
+  BLOCK.TERRE_STERILE, BLOCK.TERRE_CUITE, BLOCK.GRES_ROUGE, BLOCK.TERRE_CUITE, BLOCK.CALCITE,
+  BLOCK.TERRE_CUITE, BLOCK.TERRE_CUITE, BLOCK.TERRE_STERILE, BLOCK.GRES_ROUGE,
 ];
 
 const CAVE_STEP_XZ = 4;
 const CAVE_STEP_Y = 8;
 const GX = S / CAVE_STEP_XZ + 1;          // 5
 const GY = H / CAVE_STEP_Y + 1;           // 49
+
+export { BIOMES, B, BIOME_NAMES_FR };
 
 export class TerrainGenerator {
   constructor(seed = 1337) {
@@ -69,44 +106,148 @@ export class TerrainGenerator {
     this.spagA = new SimplexNoise(s + 8);
     this.spagB = new SimplexNoise(s + 9);
     this.surface = new SimplexNoise(s + 10);
+    this.weird = new SimplexNoise(s + 12);
+    this.river = new SimplexNoise(s + 13);
+    this.caveBiome = new SimplexNoise(s + 14);
+    this.structures = new Structures(this);
+    this._o = {};
+    this.colA = new Float64Array(GY);
+    this.colB = new Float64Array(GY);
+    this.colC = new Float64Array(GY);
+  }
+
+  /**
+   * Climat, hauteur et biome de la colonne (x, z). Remplit et retourne `o` :
+   * h (hauteur du sol), b (numéro de biome), t (température), hu (humidité), w (bizarrerie),
+   * c (continentalité), cave (0, ou numéro du biome de grotte présent en profondeur).
+   * Le relief ne dépend que de grandeurs continues : pas de falaise aux frontières de biomes.
+   */
+  sample(x, z, o = this._o) {
+    const c = this.continent.fbm2D(x * 0.0016, z * 0.0016, 4) * 1.4 + 0.2;
+    const e = (this.erosion.fbm2D(x * 0.0022 + 300, z * 0.0022, 3) + 1) / 2; // 0 escarpé .. 1 plat
+    const t0 = this.temperature.fbm2D(x * 0.0015 + 100, z * 0.0015, 2) * 1.3;
+    const hu = this.humidity.fbm2D(x * 0.0019 - 100, z * 0.0019, 2);
+    const w = this.weird.fbm2D(x * 0.0027, z * 0.0027 + 500, 2);
+
+    const hn = this.hills.fbm2D(x * 0.011, z * 0.011, 4);
+    let h = spline(CONTINENT_SPLINE, c) + hn * (4 + 9 * (1 - e)) * smooth(-0.1, 0.05, c);
+    const r = this.ridges.fbm2D(x * 0.0045, z * 0.0045, 4);
+    const mountain = (1 - Math.abs(r)) ** 2 * 150 * smooth(0.0, 0.35, c) * smooth(0.65, 0.2, e);
+    h += mountain;
+
+    // Badlands : mesas à deux étages, dont la hauteur s'annule en douceur à la frontière.
+    const bad = smooth(T_HOT - 0.06, T_HOT + 0.06, t0) * smooth(0.05, -0.08, hu) * smooth(0.0, 0.15, w) * smooth(0.0, 0.1, c);
+    if (bad > 0) {
+      const m = this.hills.noise2D(x * 0.007 + 900, z * 0.007 - 900);
+      h += bad * (4 + 15 * smooth(-0.2, -0.08, m) + 10 * smooth(0.28, 0.38, m));
+    }
+    // Marais : terrain aplati juste sous le niveau de la mer (eau peu profonde et îlots).
+    const sw = smooth(0.1, 0.22, hu) * smooth(T_COLD - 0.03, T_COLD + 0.1, t0) * smooth(T_HOT + 0.08, T_HOT - 0.04, t0)
+      * smooth(-0.03, 0.04, c) * smooth(0.45, 0.3, c);
+    if (sw > 0) {
+      const n = this.surface.noise2D(x * 0.04 + 40, z * 0.04);
+      h += (62.6 + n * 1.9 - h) * sw;
+    }
+    // Champs de champignons : île au milieu de l'océan.
+    const mu = smooth(0.36, 0.46, w) * smooth(-0.2, -0.32, c);
+    if (mu > 0) h += (66.5 + hn * 5 - h) * mu;
+    // Rivières : lignes de niveau zéro d'un bruit basse fréquence (elles serpentent), vallée puis lit.
+    let riv = 0;
+    const a = Math.abs(this.river.noise2D(x * 0.0013, z * 0.0013) + 0.2 * this.river.noise2D(x * 0.0055 + 77, z * 0.0055));
+    if (a < 0.14) {
+      const f = smooth(-0.14, -0.05, c) * smooth(70, 25, mountain) * (1 - mu);
+      if (f > 0) {
+        if (h > 66) h += (66 - h) * (1 - smooth(0.035, 0.14, a)) * 0.65 * f;
+        riv = (1 - smooth(0.012, 0.036, a)) * f;
+        if (h > 57.3) h += (57.3 - h) * riv;
+      }
+    }
+
+    const hi = Math.max(MIN_Y + 8, Math.min(MAX_Y - 24, Math.floor(h)));
+    o.h = hi; o.c = c; o.hu = hu; o.w = w; o.t0 = t0;
+    o.bad = bad; o.sw = sw; o.mu = mu; o.riv = riv;
+    o.t = t0 - Math.max(0, hi - SEA_LEVEL) / 400;
+    o.b = this.classify(o, hi);
+    // Biomes de grotte (§3.2) : présents en profondeur sous cette colonne.
+    const cn = this.caveBiome.noise2D(x * 0.0045, z * 0.0045);
+    o.cave = cn > 0.42 && hu > -0.15 ? B.GROTTES_LUXURIANTES : cn < -0.5 ? B.GROTTES_CONCRETIONS : 0;
+    return o;
+  }
+
+  /** Biome de surface d'une colonne dont le climat est dans `o`, pour un sol à la hauteur `h`. */
+  classify(o, h) {
+    const t = o.t0 - Math.max(0, h - SEA_LEVEL) / 400;
+    if (o.mu > 0.5 && h >= SEA_LEVEL - 1) return B.CHAMPS_CHAMPIGNONS;
+    if (h < SEA_LEVEL - 3) {
+      if (o.riv > 0.4 && o.c > -0.1) return B.RIVIERE;
+      if (o.sw > 0.5) return B.MARAIS;
+      if (t < T_SNOW) return B.OCEAN_GELE;
+      return h < DEEP_OCEAN ? B.OCEAN_PROFOND : B.OCEAN;
+    }
+    if (o.sw > 0.5 && h <= SEA_LEVEL + 3) return B.MARAIS;
+    if (o.riv > 0.4 && h < SEA_LEVEL) return B.RIVIERE;
+    if (h <= SEA_LEVEL + 1) return B.PLAGE;
+    if (h > MOUNTAIN_Y) {
+      const snowline = Math.max(150, Math.min(200, 176 + o.t0 * 60));
+      if (h >= snowline) return B.PICS_ENNEIGES;
+      if (h > 146) return B.MONTAGNES;
+      if (t >= T_SNOW) return B.PRAIRIE_ALPINE;
+    }
+    if (o.bad > 0.5) return B.BADLANDS;
+    const { hu, w } = o;
+    if (t < T_SNOW) return hu > 0 ? B.TAIGA_ENNEIGEE : B.PLAINES_ENNEIGEES;
+    if (t < T_COLD) return hu > -0.15 ? B.TAIGA : B.PLAINES;
+    if (t > T_HOT) return hu < 0 ? B.DESERT : hu < 0.2 ? B.SAVANE : B.JUNGLE;
+    if (t > T_WARM) {
+      if (hu < -0.1) return B.SAVANE;
+      if (hu > 0.12) return B.JUNGLE;
+      return w > -0.1 ? B.FORET : B.PLAINES;
+    }
+    if (hu < -0.28) return w > 0.1 ? B.PLAINES_FLEURIES : B.PLAINES;
+    if (hu < 0.14) return w > 0.25 ? B.BOSQUET_CERISIERS : w < -0.2 ? B.FORET_BOULEAUX : B.FORET;
+    return w > 0.3 ? B.BOSQUET_CERISIERS : w < -0.22 ? B.FORET_BOULEAUX : B.FORET_SOMBRE;
   }
 
   /** Hauteur du sol (dernier bloc plein) en (x, z) monde. */
   getHeight(x, z) {
-    const c = this.continent.fbm2D(x * 0.0016, z * 0.0016, 4) * 1.4 + 0.1;
-    const e = (this.erosion.fbm2D(x * 0.0022 + 300, z * 0.0022, 3) + 1) / 2; // 0 escarpé .. 1 plat
-    const base = spline(CONTINENT_SPLINE, c);
-    const hills = this.hills.fbm2D(x * 0.011, z * 0.011, 4) * (4 + 9 * (1 - e)) * smooth(-0.1, 0.05, c);
-    const r = this.ridges.fbm2D(x * 0.0045, z * 0.0045, 4);
-    const ridged = (1 - Math.abs(r)) ** 2;
-    const mountain = ridged * 150 * smooth(0.0, 0.35, c) * smooth(0.65, 0.2, e);
-    const h = base + hills + mountain;
-    return Math.max(MIN_Y + 8, Math.min(MAX_Y - 24, Math.floor(h)));
+    return this.sample(x, z).h;
   }
 
-  getBiome(x, z, height = this.getHeight(x, z)) {
-    if (height < SEA_LEVEL - 3) return 'ocean';
-    if (height <= SEA_LEVEL + 1) return 'plage';
-    if (height > SEA_LEVEL + 70) return 'montagnes';
-    const t = this.temperature.fbm2D(x * 0.0016 + 100, z * 0.0016, 2) * 1.3 - (height - SEA_LEVEL) / 400;
-    const hu = this.humidity.fbm2D(x * 0.0016 - 100, z * 0.0016, 2);
-    if (t < -0.33) return 'plaines_enneigees';
-    if (t > 0.22 && hu < 0.05) return 'desert';
-    if (hu > 0.12) return 'foret';
-    return 'plaines';
+  /** Identifiant du biome de surface en (x, z) (voir BIOMES). `height` : hauteur déjà connue. */
+  getBiome(x, z, height) {
+    const o = this.sample(x, z);
+    return BIOMES[height === undefined || height === o.h ? o.b : this.classify(o, height)];
   }
 
-  /** Remplit `data` (Uint8Array CHUNK_SIZE² × CHUNK_HEIGHT) pour le chunk (cx, cz). */
+  /** Biome en un point 3D : biome de grotte en profondeur, biome de surface sinon. */
+  getBiome3D(x, y, z) {
+    const o = this.sample(x, z);
+    return BIOMES[o.cave && this.inCaveBiomeRange(y, o.h) ? o.cave : o.b];
+  }
+
+  inCaveBiomeRange(y, height) {
+    return y < height - 14 && y < 52 && y > -56;
+  }
+
+  /** Remplit `data` (Uint16Array CHUNK_SIZE² × CHUNK_HEIGHT) pour le chunk (cx, cz). */
   fillChunk(cx, cz, data) {
     const ox = cx * S;
     const oz = cz * S;
     const heights = new Int16Array(S * S);
-    const biomes = new Array(S * S);
+    const biomes = new Uint8Array(S * S);
+    const temps = new Float32Array(S * S);
+    const caveBiomes = new Uint8Array(S * S);
+    const o = this._o;
+    let anyCaveBiome = false;
     for (let lx = 0; lx < S; lx++) {
       for (let lz = 0; lz < S; lz++) {
-        const h = this.getHeight(ox + lx, oz + lz);
-        heights[lx * S + lz] = h;
-        biomes[lx * S + lz] = this.getBiome(ox + lx, oz + lz, h);
+        this.sample(ox + lx, oz + lz, o);
+        const i = lx * S + lz;
+        heights[i] = o.h;
+        biomes[i] = o.b;
+        temps[i] = o.t;
+        caveBiomes[i] = o.cave;
+        if (o.cave) anyCaveBiome = true;
       }
     }
 
@@ -115,32 +256,41 @@ export class TerrainGenerator {
     for (let lx = 0; lx < S; lx++) {
       for (let lz = 0; lz < S; lz++) {
         const wx = ox + lx, wz = oz + lz;
-        const height = heights[lx * S + lz];
-        const biome = biomes[lx * S + lz];
-        const col = (lx * S + lz) * H;
+        const ci = lx * S + lz;
+        const height = heights[ci];
+        const biome = biomes[ci];
+        const col = ci * H;
         const subDepth = 3 + Math.floor(hash2D(wx, wz, this.seed + 11) * 2);
-        const underwater = height < SEA_LEVEL;
-        // Les grottes ne percent pas le fond des océans (l'eau ne coule pas encore).
-        const carveTop = underwater ? height - 6 : height;
+        // Les grottes ne percent ni le fond de l'eau ni les berges (l'eau s'y engouffrerait).
+        const carveTop = height <= SEA_LEVEL + 1 ? height - 6 : height;
+        const top = this.surfaceBlock(biome, wx, wz, height);
+        const sub = this.subSurfaceBlock(biome, wx, wz, height);
+        const snowy = top === BLOCK.BLOC_NEIGE;
+        const strata = biome === B.BADLANDS
+          ? 240 + Math.floor(this.surface.noise2D(wx * 0.012, wz * 0.012) * 2.5) : -1;
+        this.prepareCaveColumn(caves, lx, lz);
+        const frozen = temps[ci] < T_SNOW
+          && (biome !== B.OCEAN_GELE || this.surface.noise2D(wx * 0.02 + 9, wz * 0.02) > -0.4);
 
         for (let y = MIN_Y; y <= Math.max(height, SEA_LEVEL); y++) {
           const i = col + (y - MIN_Y);
           let id;
           if (y > height) {
-            id = BLOCK.EAU;
+            id = y === SEA_LEVEL && frozen ? BLOCK.GLACE : BLOCK.EAU;
           } else if (y < MIN_Y + 5 && (y === MIN_Y || hash2D(wx * 31 + y, wz, this.seed) < (MIN_Y + 5 - y) / 5)) {
             id = BLOCK.ROCHE_MERE;
           } else {
             const depth = height - y;
-            if (depth === 0) id = this.surfaceBlock(biome, wx, wz, height);
+            if (depth === 0) id = top;
             // Zones enneigées : 3 blocs de neige, pour que les côtés des marches et des falaises
             // basses soient blancs eux aussi, pas seulement le dessus.
-            else if (depth <= 3 && this.isSnowy(biome, height)) id = BLOCK.BLOC_NEIGE;
-            else if (depth <= subDepth) id = this.subSurfaceBlock(biome, wx, wz, height);
+            else if (depth <= 3 && snowy) id = BLOCK.BLOC_NEIGE;
+            else if (strata >= 0 && depth <= 26 && y >= 58) id = STRATA[(y + strata) % STRATA.length];
+            else if (depth <= subDepth) id = sub;
             else if (y < 0 || (y < 8 && hash2D(wx, wz * 17 + y, this.seed + 3) < (8 - y) / 8)) id = BLOCK.ARDOISOMBRE;
             else id = BLOCK.PIERRE;
 
-            if (y <= carveTop && this.isCave(caves, lx, y, lz, height - y)) {
+            if (y <= carveTop && this.isCave(y, height - y)) {
               id = y < -54 ? BLOCK.LAVE : 0;
             }
           }
@@ -150,41 +300,74 @@ export class TerrainGenerator {
     }
 
     const rng = mulberry32((this.seed ^ Math.imul(cx, 73856093) ^ Math.imul(cz, 19349663)) >>> 0);
+    const center = biomes[8 * S + 8];
     this.placeRocks(data, rng);
-    this.placeOres(data, rng);
-    this.decorate(cx, cz, data, heights, biomes);
+    for (const ore of ORES) this.placeOre(data, rng, ore);
+    if (center === B.PRAIRIE_ALPINE || center === B.MONTAGNES || center === B.PICS_ENNEIGES) {
+      this.placeOre(data, rng, ORE_COAL_MOUNTAIN);
+      this.placeOre(data, rng, ORE_EMERALD);
+    }
+    if (center === B.BADLANDS) this.placeOre(data, rng, ORE_GOLD_BADLANDS);
+    if (caveBiomes[8 * S + 8] === B.GROTTES_CONCRETIONS) this.placeOre(data, rng, ORE_COPPER_DRIPSTONE);
+
+    const ctx = { gen: this, cx, cz, ox, oz, data, heights, biomes, temps, caveBiomes };
+    if (anyCaveBiome) decorateCaves(ctx);
+    this.structures.place(ctx);
+    placeTrees(ctx);
+    placeVegetation(ctx);
   }
 
+  /** Bloc de surface « naturel » de la colonne (fonction pure : sert aussi aux arbres des chunks voisins). */
   surfaceBlock(biome, x, z, height) {
     switch (biome) {
-      case 'ocean': {
+      case B.OCEAN: case B.RIVIERE: {
         const n = this.surface.noise2D(x * 0.05, z * 0.05);
         if (height > SEA_LEVEL - 8 && n > 0.45) return BLOCK.ARGILE;
         return n < -0.2 ? BLOCK.GRAVIER : BLOCK.SABLE;
       }
-      case 'plage': return BLOCK.SABLE;
-      case 'desert': return this.surface.noise2D(x * 0.02, z * 0.02) > 0.35 ? BLOCK.SABLE_ROUGE : BLOCK.SABLE;
-      case 'plaines_enneigees': return BLOCK.BLOC_NEIGE;
-      case 'montagnes':
-        if (height > 175) return BLOCK.BLOC_NEIGE;
-        if (height > 150) return BLOCK.PIERRE;
-        return BLOCK.BLOC_HERBE;
+      case B.OCEAN_PROFOND: case B.OCEAN_GELE:
+        return this.surface.noise2D(x * 0.05, z * 0.05) < 0.25 ? BLOCK.GRAVIER : BLOCK.SABLE;
+      case B.PLAGE: return BLOCK.SABLE;
+      case B.DESERT: return this.surface.noise2D(x * 0.02, z * 0.02) > 0.35 ? BLOCK.SABLE_ROUGE : BLOCK.SABLE;
+      case B.BADLANDS:
+        if (height < 70) return BLOCK.SABLE_ROUGE;
+        return STRATA[(height + 240 + Math.floor(this.surface.noise2D(x * 0.012, z * 0.012) * 2.5)) % STRATA.length];
+      case B.MARAIS: {
+        if (height < SEA_LEVEL) return this.surface.noise2D(x * 0.07, z * 0.07) > 0.3 ? BLOCK.ARGILE : BLOCK.BOUE;
+        return this.surface.noise2D(x * 0.06 + 31, z * 0.06) > 0.45 ? BLOCK.BOUE : BLOCK.BLOC_HERBE;
+      }
+      case B.SAVANE: return this.surface.noise2D(x * 0.025, z * 0.025) > -0.25 ? BLOCK.HERBE_SECHE : BLOCK.BLOC_HERBE;
+      case B.TAIGA: return this.surface.noise2D(x * 0.035, z * 0.035) > 0.2 ? BLOCK.PODZOL : BLOCK.BLOC_HERBE;
+      case B.FORET_SOMBRE: return this.surface.noise2D(x * 0.05, z * 0.05) > 0.55 ? BLOCK.PODZOL : BLOCK.BLOC_HERBE;
+      case B.JUNGLE: return this.surface.noise2D(x * 0.05, z * 0.05) > 0.6 ? BLOCK.PODZOL : BLOCK.BLOC_HERBE;
+      case B.CHAMPS_CHAMPIGNONS: return BLOCK.MYCELIUM;
+      case B.PLAINES_ENNEIGEES: case B.PICS_ENNEIGES: return BLOCK.BLOC_NEIGE;
+      // Taïga enneigée : clairières de podzol sans neige, les seuls endroits où poussent les épicéas.
+      case B.TAIGA_ENNEIGEE: return this.surface.noise2D(x * 0.03 + 500, z * 0.03) > 0.12 ? BLOCK.PODZOL : BLOCK.BLOC_NEIGE;
+      case B.MONTAGNES: {
+        const n = this.surface.noise2D(x * 0.04, z * 0.04);
+        if (n > 0.5) return BLOCK.GRAVIER;
+        return n < -0.35 - (height - 146) / 60 ? BLOCK.BLOC_HERBE : BLOCK.PIERRE;
+      }
       default: return BLOCK.BLOC_HERBE;
     }
   }
 
-  isSnowy(biome, height) {
-    return biome === 'plaines_enneigees' || (biome === 'montagnes' && height > 175);
-  }
-
   subSurfaceBlock(biome, x, z, height) {
     switch (biome) {
-      case 'ocean':
-      case 'plage': return BLOCK.SABLE;
-      case 'desert': return BLOCK.GRES;
-      case 'montagnes': return height > 150 ? BLOCK.PIERRE : BLOCK.TERRE;
+      case B.OCEAN: case B.RIVIERE: case B.PLAGE: return BLOCK.SABLE;
+      case B.OCEAN_PROFOND: case B.OCEAN_GELE: return BLOCK.GRAVIER;
+      case B.DESERT: return BLOCK.GRES;
+      case B.BADLANDS: return BLOCK.GRES_ROUGE;
+      case B.MONTAGNES: return BLOCK.PIERRE;
+      case B.PICS_ENNEIGES: return BLOCK.PIERRE;
       default: return BLOCK.TERRE;
     }
+  }
+
+  /** La colonne est-elle couverte de neige ? (fonction pure) */
+  isSnowyColumn(biome, x, z, height) {
+    return this.surfaceBlock(biome, x, z, height) === BLOCK.BLOC_NEIGE;
   }
 
   /** Bruits de grottes échantillonnés sur une grille grossière puis interpolés (bien plus rapide). */
@@ -205,26 +388,70 @@ export class TerrainGenerator {
     return { cheese, a, b };
   }
 
-  isCave(grids, lx, y, lz, depthBelowSurface) {
-    const fx = lx / CAVE_STEP_XZ, fz = lz / CAVE_STEP_XZ, fy = (y - MIN_Y) / CAVE_STEP_Y;
-    const x0 = Math.floor(fx), z0 = Math.floor(fz), y0 = Math.min(GY - 2, Math.floor(fy));
-    const tx = fx - x0, tz = fz - z0, ty = fy - y0;
-    const lerp3 = (g) => {
-      const at = (x, z, yy) => g[(x * GX + z) * GY + yy];
-      const c00 = at(x0, z0, y0) * (1 - tx) + at(x0 + 1, z0, y0) * tx;
-      const c10 = at(x0, z0 + 1, y0) * (1 - tx) + at(x0 + 1, z0 + 1, y0) * tx;
-      const c01 = at(x0, z0, y0 + 1) * (1 - tx) + at(x0 + 1, z0, y0 + 1) * tx;
-      const c11 = at(x0, z0 + 1, y0 + 1) * (1 - tx) + at(x0 + 1, z0 + 1, y0 + 1) * tx;
-      return (c00 * (1 - tz) + c10 * tz) * (1 - ty) + (c01 * (1 - tz) + c11 * tz) * ty;
-    };
+  /**
+   * Prépare le test de grotte d'une colonne : interpolation bilinéaire (en X/Z) des trois bruits à
+   * chaque niveau de la grille. Le test d'un bloc n'est plus qu'une interpolation linéaire en Y,
+   * avec exactement les mêmes opérations que l'interpolation trilinéaire d'origine.
+   */
+  prepareCaveColumn(grids, lx, lz) {
+    const fx = lx / CAVE_STEP_XZ, fz = lz / CAVE_STEP_XZ;
+    const x0 = Math.floor(fx), z0 = Math.floor(fz);
+    const tx = fx - x0, tz = fz - z0;
+    const ix = GX * GY, iz = GY;
+    const base = (x0 * GX + z0) * GY;
+    const { colA, colB, colC } = this;
+    for (let gy = 0; gy < GY; gy++) {
+      const i = base + gy;
+      for (let k = 0; k < 3; k++) {
+        const g = k === 0 ? grids.a : k === 1 ? grids.b : grids.cheese;
+        const v = (g[i] * (1 - tx) + g[i + ix] * tx) * (1 - tz) + (g[i + iz] * (1 - tx) + g[i + ix + iz] * tx) * tz;
+        if (k === 0) colA[gy] = v; else if (k === 1) colB[gy] = v; else colC[gy] = v;
+      }
+    }
+  }
+
+  /** Le bloc à l'altitude y de la colonne préparée est-il creusé par une grotte ? */
+  isCave(y, depthBelowSurface) {
+    const fy = (y - MIN_Y) / CAVE_STEP_Y;
+    const y0 = Math.min(GY - 2, Math.floor(fy));
+    const ty = fy - y0;
     // Grottes "spaghetti" : intersection de deux surfaces de bruit -> tunnels.
-    const sa = lerp3(grids.a), sb = lerp3(grids.b);
+    const sa = this.colA[y0] * (1 - ty) + this.colA[y0 + 1] * ty;
+    const sb = this.colB[y0] * (1 - ty) + this.colB[y0 + 1] * ty;
     if (sa * sa + sb * sb < 0.0045) return true;
     // Grottes "fromage" : grandes cavités, seulement en profondeur.
     if (depthBelowSurface > 12 && y < 40) {
-      const c = lerp3(grids.cheese);
+      const c = this.colC[y0] * (1 - ty) + this.colC[y0 + 1] * ty;
       const threshold = 0.5 + Math.max(0, (y - 0) / 40) * 0.2;
       if (c > threshold) return true;
+    }
+    return false;
+  }
+
+  /**
+   * Même test que isCave, mais en un point monde quelconque (sans grille de chunk) : la grille
+   * d'interpolation est alignée sur le monde, le résultat est donc identique d'un chunk à l'autre.
+   * Sert aux arbres des chunks voisins et au choix de l'emplacement des donjons.
+   */
+  isCaveAt(x, y, z, depthBelowSurface) {
+    const bx = Math.floor(x / CAVE_STEP_XZ) * CAVE_STEP_XZ, bz = Math.floor(z / CAVE_STEP_XZ) * CAVE_STEP_XZ;
+    const gy = Math.min(GY - 2, Math.floor((y - MIN_Y) / CAVE_STEP_Y));
+    const by = MIN_Y + gy * CAVE_STEP_Y;
+    const tx = (x - bx) / CAVE_STEP_XZ, tz = (z - bz) / CAVE_STEP_XZ, ty = (y - by) / CAVE_STEP_Y;
+    const lerp3 = (noise, fxz, fy) => {
+      const at = (dx, dz, dy) => Math.fround(noise.noise3D(
+        (bx + dx * CAVE_STEP_XZ) * fxz, (by + dy * CAVE_STEP_Y) * fy, (bz + dz * CAVE_STEP_XZ) * fxz));
+      const c00 = at(0, 0, 0) * (1 - tx) + at(1, 0, 0) * tx;
+      const c10 = at(0, 1, 0) * (1 - tx) + at(1, 1, 0) * tx;
+      const c01 = at(0, 0, 1) * (1 - tx) + at(1, 0, 1) * tx;
+      const c11 = at(0, 1, 1) * (1 - tx) + at(1, 1, 1) * tx;
+      return (c00 * (1 - tz) + c10 * tz) * (1 - ty) + (c01 * (1 - tz) + c11 * tz) * ty;
+    };
+    const sa = lerp3(this.spagA, 0.03, 0.045), sb = lerp3(this.spagB, 0.03, 0.045);
+    if (sa * sa + sb * sb < 0.0045) return true;
+    if (depthBelowSurface > 12 && y < 40) {
+      const c = lerp3(this.cheese, 0.018, 0.03);
+      if (c > 0.5 + Math.max(0, y / 40) * 0.2) return true;
     }
     return false;
   }
@@ -234,30 +461,29 @@ export class TerrainGenerator {
       for (let t = 0; t < r.tries; t++) {
         const cx = rng() * S, cz = rng() * S, cy = r.min + rng() * (r.max - r.min);
         const rad = r.radius * (0.7 + rng() * 0.6);
-        this.blob(data, cx, cy, cz, rad, (old) => (old === BLOCK.PIERRE ? r.id : old));
+        const from = r.id === BLOCK.TUF ? BLOCK.ARDOISOMBRE : BLOCK.PIERRE;
+        this.blob(data, cx, cy, cz, rad, (old) => (old === from ? r.id : old));
       }
     }
   }
 
-  placeOres(data, rng) {
-    for (const ore of ORES) {
-      for (let t = 0; t < ore.tries; t++) {
-        const y = triangular(rng(), ore.min, ore.max, ore.peak);
-        let x = Math.floor(rng() * S), z = Math.floor(rng() * S), yy = Math.round(y);
-        for (let n = 0; n < ore.size; n++) {
-          if (x >= 0 && x < S && z >= 0 && z < S && yy > MIN_Y && yy < MAX_Y) {
-            const i = blockIndex(x, yy, z);
-            const old = data[i];
-            const target = old === BLOCK.PIERRE ? ore.id : old === BLOCK.ARDOISOMBRE ? ore.deep : 0;
-            if (target && !(ore.airExposed && touchesAir(data, x, yy, z) && rng() < ore.airExposed)) {
-              data[i] = target;
-            }
+  placeOre(data, rng, ore) {
+    for (let t = 0; t < ore.tries; t++) {
+      const y = triangular(rng(), ore.min, ore.max, ore.peak);
+      let x = Math.floor(rng() * S), z = Math.floor(rng() * S), yy = Math.round(y);
+      for (let n = 0; n < ore.size; n++) {
+        if (x >= 0 && x < S && z >= 0 && z < S && yy > MIN_Y && yy < MAX_Y) {
+          const i = blockIndex(x, yy, z);
+          const old = data[i];
+          const target = old === BLOCK.PIERRE ? ore.id : old === BLOCK.ARDOISOMBRE ? ore.deep : 0;
+          if (target && !(ore.airExposed && touchesAir(data, x, yy, z) && rng() < ore.airExposed)) {
+            data[i] = target;
           }
-          // Marche aléatoire pour former une veine.
-          const d = Math.floor(rng() * 6);
-          if (d === 0) x++; else if (d === 1) x--; else if (d === 2) z++;
-          else if (d === 3) z--; else if (d === 4) yy++; else yy--;
         }
+        // Marche aléatoire pour former une veine.
+        const d = Math.floor(rng() * 6);
+        if (d === 0) x++; else if (d === 1) x--; else if (d === 2) z++;
+        else if (d === 3) z--; else if (d === 4) yy++; else yy--;
       }
     }
   }
@@ -274,46 +500,6 @@ export class TerrainGenerator {
         }
       }
     }
-  }
-
-  /** Arbres : entièrement contenus dans le chunk (un arbre ne déborde pas encore sur le voisin). */
-  decorate(cx, cz, data, heights, biomes) {
-    const ox = cx * S, oz = cz * S;
-    for (let lx = 2; lx < S - 2; lx++) {
-      for (let lz = 2; lz < S - 2; lz++) {
-        const i = lx * S + lz;
-        const h = heights[i];
-        const biome = biomes[i];
-        if (h <= SEA_LEVEL || h > MAX_Y - 12) continue;
-        const ground = data[blockIndex(lx, h, lz)];
-        // Aucun arbre sur la neige (cahier : rien ne pousse dans les biomes enneigés).
-        if (ground !== BLOCK.BLOC_HERBE) continue;
-        if (data[blockIndex(lx, h + 1, lz)] !== 0) continue;
-        const density = biome === 'foret' ? 0.05 : biome === 'plaines' ? 0.005
-          : biome === 'montagnes' ? 0.008 : 0;
-        if (hash2D(ox + lx, oz + lz, this.seed) < density) {
-          if (ground === BLOCK.BLOC_HERBE) data[blockIndex(lx, h, lz)] = BLOCK.TERRE;
-          this.placeTree(data, lx, h + 1, lz, hash2D(ox + lx, oz + lz, this.seed + 99));
-        }
-      }
-    }
-  }
-
-  placeTree(data, x, y, z, r) {
-    const trunk = 4 + Math.floor(r * 3);
-    for (let i = 0; i < trunk; i++) data[blockIndex(x, y + i, z)] = BLOCK.BUCHE_CHENE;
-    const top = y + trunk;
-    for (let dy = -2; dy <= 1; dy++) {
-      const radius = dy === 1 ? 1 : 2;
-      for (let dx = -radius; dx <= radius; dx++) {
-        for (let dz = -radius; dz <= radius; dz++) {
-          if (Math.abs(dx) === radius && Math.abs(dz) === radius && dy !== 0) continue;
-          const i = blockIndex(x + dx, top + dy, z + dz);
-          if (data[i] === 0) data[i] = BLOCK.FEUILLES_CHENE;
-        }
-      }
-    }
-    data[blockIndex(x, top + 1, z)] = BLOCK.FEUILLES_CHENE;
   }
 }
 

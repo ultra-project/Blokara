@@ -1,0 +1,222 @@
+// Petite végétation (1 ou 2 blocs de haut, toujours dans sa colonne : aucun débordement entre
+// chunks) et décor des biomes de grotte. Tout est tiré d'un hachage de la position monde.
+import { hash2D } from '../noise.js';
+import { BLOCK, BLOCK_DEFS, withState } from '../blocks.js';
+import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, SEA_LEVEL, blockIndex } from '../constants.js';
+import { B } from './biomes.js';
+
+const upper = (num) => withState(num, { half: 'upper' });
+const K = BLOCK;
+
+// Par biome : [fleurs, fleurs en massif, fleurs hautes, herbe, fougère, grande herbe, champignons].
+const VEG = [];
+const FLOWERS = [];
+const TALL_FLOWERS = [];
+function veg(biome, probs, flowers = [], tall = []) {
+  VEG[biome] = probs; FLOWERS[biome] = flowers; TALL_FLOWERS[biome] = tall;
+}
+veg(B.PLAINES, [0.008, 0.1, 0.003, 0.22, 0, 0.03, 0],
+  [K.PISSENLIT, K.COQUELICOT, K.BLEUET, K.MARGUERITE, K.HOUSTONIE, K.TULIPE_ROUGE, K.TULIPE_ORANGE], [K.TOURNESOL]);
+veg(B.PLAINES_FLEURIES, [0.2, 0.26, 0.04, 0.2, 0, 0.03, 0],
+  [K.TULIPE_ROUGE, K.TULIPE_ORANGE, K.TULIPE_BLANCHE, K.TULIPE_ROSE, K.ALLIUM, K.HOUSTONIE, K.MARGUERITE,
+    K.BLEUET, K.PISSENLIT, K.COQUELICOT], [K.LILAS, K.ROSIER, K.PIVOINE, K.TOURNESOL]);
+veg(B.FORET, [0.01, 0.05, 0.01, 0.1, 0.02, 0.01, 0.003],
+  [K.PISSENLIT, K.COQUELICOT, K.MUGUET, K.ALLIUM], [K.LILAS, K.ROSIER, K.PIVOINE]);
+veg(B.FORET_BOULEAUX, [0.014, 0.06, 0.012, 0.12, 0.01, 0.02, 0.002],
+  [K.MUGUET, K.PISSENLIT, K.MARGUERITE, K.ALLIUM], [K.LILAS, K.PIVOINE]);
+veg(B.FORET_SOMBRE, [0.004, 0, 0.004, 0.04, 0.02, 0, 0.03], [K.MUGUET], [K.ROSIER]);
+veg(B.BOSQUET_CERISIERS, [0.05, 0.12, 0.01, 0.2, 0, 0.02, 0],
+  [K.TULIPE_ROSE, K.HOUSTONIE, K.ALLIUM, K.TULIPE_BLANCHE], [K.PIVOINE, K.LILAS]);
+veg(B.TAIGA, [0.004, 0.02, 0, 0.06, 0.16, 0, 0.012], [K.PISSENLIT, K.COQUELICOT]);
+veg(B.TAIGA_ENNEIGEE, [0, 0, 0, 0.02, 0.1, 0, 0.006]);
+veg(B.JUNGLE, [0.006, 0.03, 0.004, 0.22, 0.14, 0.06, 0.002], [K.COQUELICOT, K.ALLIUM, K.PISSENLIT], [K.ROSIER]);
+veg(B.SAVANE, [0.002, 0, 0, 0.28, 0, 0.12, 0], [K.PISSENLIT]);
+veg(B.MARAIS, [0.02, 0.05, 0, 0.18, 0.04, 0.04, 0.02], [K.ORCHIDEE_BLEUE]);
+veg(B.CHAMPS_CHAMPIGNONS, [0, 0, 0, 0, 0, 0, 0.06]);
+veg(B.PRAIRIE_ALPINE, [0.05, 0.12, 0, 0.22, 0, 0.02, 0],
+  [K.BLEUET, K.PISSENLIT, K.MARGUERITE, K.ALLIUM, K.HOUSTONIE, K.COQUELICOT]);
+veg(B.MONTAGNES, [0.01, 0, 0, 0.1, 0, 0, 0], [K.PISSENLIT]);
+
+const GREEN_SOIL = new Uint8Array(BLOCK_DEFS.length);
+for (const k of [K.BLOC_HERBE, K.PODZOL, K.HERBE_SECHE, K.TERRE, K.BOUE]) GREEN_SOIL[k] = 1;
+const SEABED = new Uint8Array(BLOCK_DEFS.length);
+for (const k of [K.SABLE, K.GRAVIER, K.ARGILE, K.BOUE, K.TERRE]) SEABED[k] = 1;
+
+/** Herbes, fleurs, cactus, canne à sucre, nénuphars, algues, varech, citrouilles et pastèques. */
+export function placeVegetation(ctx) {
+  const { gen, ox, oz, data, heights, biomes } = ctx;
+  const seed = gen.seed;
+  const heightAt = (lx, lz) => (lx >= 0 && lx < S && lz >= 0 && lz < S
+    ? heights[lx * S + lz] : gen.getHeight(ox + lx, oz + lz));
+
+  for (let lx = 0; lx < S; lx++) {
+    for (let lz = 0; lz < S; lz++) {
+      const i = lx * S + lz;
+      const h = heights[i], biome = biomes[i];
+      const wx = ox + lx, wz = oz + lz;
+      const gi = blockIndex(lx, h, lz);
+      const ground = data[gi];
+      const r = hash2D(wx, wz, seed + 700);
+
+      // --- Sous l'eau ---------------------------------------------------------------------
+      if (h < SEA_LEVEL) {
+        if (!SEABED[ground] || data[gi + 1] !== K.EAU) continue;
+        const depth = SEA_LEVEL - h;
+        const swamp = biome === B.MARAIS;
+        const surfaceI = gi + depth;
+        if ((swamp ? r > 0.9 : biome === B.RIVIERE && r > 0.985) && data[surfaceI] === K.EAU && data[surfaceI + 1] === 0) {
+          data[surfaceI + 1] = K.NENUPHAR;
+        }
+        if ((biome === B.OCEAN || biome === B.OCEAN_PROFOND) && depth >= 5 && r < 0.2
+          && gen.surface.noise2D(wx * 0.03 + 200, wz * 0.03) > 0.25) {
+          // Varech : colonne qui monte vers la surface sans l'atteindre.
+          const len = Math.min(depth - 2, 2 + Math.floor(hash2D(wx, wz, seed + 701) * Math.min(depth - 3, 12)));
+          for (let k = 1; k <= len; k++) {
+            data[gi + k] = k === len ? withState(K.VARECH, { age: Math.floor(r * 20) % 4 }) : K.VARECH;
+          }
+        } else if (r < (swamp || biome === B.RIVIERE ? 0.2 : biome === B.OCEAN_PROFOND ? 0.05 : 0.12) && biome !== B.OCEAN_GELE) {
+          data[gi + 1] = K.ALGUES;
+        }
+        continue;
+      }
+
+      if (data[gi + 1] !== 0) continue;
+
+      // --- Canne à sucre : au niveau de l'eau, contre une colonne d'eau libre -----------------
+      if (h === SEA_LEVEL && r < 0.16 && (ground === K.SABLE || GREEN_SOIL[ground]) && ctx.temps[i] > -0.45
+        && gen.surface.noise2D(wx * 0.06 - 90, wz * 0.06) > -0.1
+        && (heightAt(lx + 1, lz) < h || heightAt(lx - 1, lz) < h || heightAt(lx, lz + 1) < h || heightAt(lx, lz - 1) < h)) {
+        const len = 1 + Math.floor(hash2D(wx, wz, seed + 702) * 3);
+        for (let k = 1; k <= len; k++) data[gi + k] = K.CANNE_A_SUCRE;
+        continue;
+      }
+
+      // --- Désert et badlands ------------------------------------------------------------
+      if (biome === B.DESERT || biome === B.BADLANDS) {
+        const sand = ground === K.SABLE || ground === K.SABLE_ROUGE;
+        if (r < 0.004 && sand && lx > 0 && lx < S - 1 && lz > 0 && lz < S - 1
+          && heights[i + 1] <= h && heights[i - 1] <= h && heights[i + S] <= h && heights[i - S] <= h) {
+          // Cactus : jamais collé à un bloc plein.
+          const len = 1 + Math.floor(hash2D(wx, wz, seed + 702) * 3);
+          for (let k = 1; k <= len; k++) data[gi + k] = K.CACTUS;
+        } else if (r > 0.99 && (sand || ground === K.TERRE_CUITE || ground === K.TERRE_STERILE)) {
+          data[gi + 1] = K.BUISSON_MORT;
+        }
+        continue;
+      }
+
+      const probs = VEG[biome];
+      if (!probs) continue;
+      if (biome === B.CHAMPS_CHAMPIGNONS) {
+        if (ground === K.MYCELIUM && r < probs[6]) data[gi + 1] = r < probs[6] / 2 ? K.CHAMPIGNON_ROUGE : K.CHAMPIGNON_BRUN;
+        continue;
+      }
+      // Rien de vert sur la neige, la pierre ou le sable.
+      if (!GREEN_SOIL[ground] || ground === K.TERRE) continue;
+
+      // Citrouilles (climats tempérés et froids) et pastèques (jungle), rares.
+      if (r > 0.9994 && (biome === B.PLAINES || biome === B.FORET || biome === B.TAIGA || biome === B.FORET_BOULEAUX)) {
+        data[gi + 1] = K.CITROUILLE; continue;
+      }
+      if (r > 0.997 && biome === B.JUNGLE) { data[gi + 1] = K.PASTEQUE; continue; }
+
+      let p = probs[0];
+      const patch = gen.surface.noise2D(wx * 0.045 + 300, wz * 0.045);
+      if (probs[1] > 0 && patch > 0.35) p += probs[1];
+      const flowers = FLOWERS[biome];
+      if (r < p && flowers.length) {
+        // Massifs : une espèce dominante par zone, quelques intruses.
+        const zone = (gen.surface.noise2D(wx * 0.02 - 300, wz * 0.02) + 1) / 2;
+        const mix = hash2D(wx, wz, seed + 703);
+        const k = Math.floor(zone * flowers.length * 1.999 + (mix < 0.3 ? mix * 20 : 0)) % flowers.length;
+        data[gi + 1] = flowers[k];
+        continue;
+      }
+      p += probs[2];
+      if (r < p && TALL_FLOWERS[biome].length && data[gi + 2] === 0) {
+        const tall = TALL_FLOWERS[biome];
+        const num = tall[Math.floor(hash2D(wx, wz, seed + 703) * tall.length)];
+        data[gi + 1] = num; data[gi + 2] = upper(num);
+        continue;
+      }
+      p += probs[3];
+      if (r < p) { data[gi + 1] = K.HERBE_HAUTE; continue; }
+      p += probs[4];
+      if (r < p) { data[gi + 1] = K.FOUGERE; continue; }
+      p += probs[5];
+      if (r < p && data[gi + 2] === 0) { data[gi + 1] = K.GRANDE_HERBE; data[gi + 2] = upper(K.GRANDE_HERBE); continue; }
+      p += probs[6];
+      if (r < p) data[gi + 1] = hash2D(wx, wz, seed + 703) < 0.5 ? K.CHAMPIGNON_ROUGE : K.CHAMPIGNON_BRUN;
+    }
+  }
+}
+
+// --- Biomes de grotte ----------------------------------------------------------------------------
+
+const CAVE_ROCK = new Uint8Array(BLOCK_DEFS.length);
+for (const k of [K.PIERRE, K.ARDOISOMBRE, K.GRANITE, K.DIORITE, K.ANDESITE, K.TUF, K.CALCITE, K.GRAVIER, K.TERRE]) CAVE_ROCK[k] = 1;
+const VINE_E = withState(K.LIANES, { facing: 'e' }), VINE_W = withState(K.LIANES, { facing: 'w' });
+const VINE_S = withState(K.LIANES, { facing: 's' }), VINE_N = withState(K.LIANES, { facing: 'n' });
+const LUSH_FLOWERS = [K.ORCHIDEE_BLEUE, K.ALLIUM, K.MUGUET, K.HOUSTONIE];
+
+/**
+ * Grottes luxuriantes (sol d'herbe, d'argile et de pierre moussue, plantes, lianes sur les parois,
+ * pierre lumineuse au plafond) et grottes à concrétions (sols et plafonds en concrétion,
+ * stalagmites et stalactites). Ne modifie que des colonnes du chunk, à partir de leur seul contenu.
+ */
+export function decorateCaves(ctx) {
+  const { gen, ox, oz, data, heights, caveBiomes } = ctx;
+  const seed = gen.seed;
+  for (let lx = 0; lx < S; lx++) {
+    for (let lz = 0; lz < S; lz++) {
+      const ci = lx * S + lz;
+      const cb = caveBiomes[ci];
+      if (!cb) continue;
+      const wx = ox + lx, wz = oz + lz;
+      const yMax = Math.min(heights[ci] - 15, 51);
+      const base = blockIndex(lx, 0, lz);
+      const lush = cb === B.GROTTES_LUXURIANTES;
+      const clay = lush && gen.surface.noise2D(wx * 0.08 + 700, wz * 0.08) > 0.4;
+      for (let y = -55; y <= yMax; y++) {
+        const i = base + y;
+        if (data[i] !== 0) continue;
+        const below = data[i - 1], above = data[i + 1];
+        const r = hash2D(wx * 31 + y, wz, seed + 800);
+        if (lush) {
+          if (CAVE_ROCK[below]) {
+            data[i - 1] = clay ? K.ARGILE : r > 0.88 ? K.PIERRE_MOUSSUE_TAILLEE : K.BLOC_HERBE;
+            if (!clay && r <= 0.88) {
+              if (r < 0.26) data[i] = K.HERBE_HAUTE;
+              else if (r < 0.36) data[i] = K.FOUGERE;
+              else if (r < 0.41) data[i] = LUSH_FLOWERS[Math.floor(r * 1000) % LUSH_FLOWERS.length];
+              else if (r < 0.46 && above === 0) { data[i] = K.GRANDE_HERBE; data[i + 1] = upper(K.GRANDE_HERBE); y++; }
+            }
+          } else if (CAVE_ROCK[above]) {
+            if (r < 0.03) data[i + 1] = K.PIERRE_LUMINEUSE;
+          } else if (r < 0.1) {
+            // Liane plaquée contre une paroi du chunk.
+            const num = lx > 0 && CAVE_ROCK[data[i - S * H]] ? VINE_E
+              : lx < S - 1 && CAVE_ROCK[data[i + S * H]] ? VINE_W
+                : lz > 0 && CAVE_ROCK[data[i - H]] ? VINE_S
+                  : lz < S - 1 && CAVE_ROCK[data[i + H]] ? VINE_N : 0;
+            if (num) data[i] = num;
+          }
+        } else if (CAVE_ROCK[below]) {
+          if (r < 0.8) data[i - 1] = K.BLOC_CONCRETION;
+          if (r < 0.14) {
+            // Stalagmite.
+            const len = 1 + Math.floor(r * 28);
+            for (let k = 0; k < len && data[i + k] === 0; k++) data[i + k] = K.BLOC_CONCRETION;
+          }
+        } else if (CAVE_ROCK[above]) {
+          data[i + 1] = K.BLOC_CONCRETION;
+          if (r < 0.16) {
+            // Stalactite : on s'arrête au-dessus du sol pour laisser le passage.
+            const len = 1 + Math.floor(r * 25);
+            for (let k = 0; k < len && data[i - k] === 0 && data[i - k - 1] === 0; k++) data[i - k] = K.BLOC_CONCRETION;
+          }
+        }
+      }
+    }
+  }
+}
