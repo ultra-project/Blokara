@@ -12,6 +12,9 @@ export class Chunk {
     this.cx = cx;
     this.cz = cz;
     this.data = null;
+    this.light = null;      // ciel << 4 | bloc par cellule (voir light.js)
+    this.lit = false;       // lumière raccordée à celle des voisins : le chunk peut être maillé
+    this.lightEdges = 0;    // bords touchés par la dernière propagation (LightEngine)
     this.state = 'loading';
     this.version = 0;
     this.meshedVersion = -1;
@@ -33,9 +36,11 @@ export class Chunk {
     return this.ready && !this.meshing && this.meshedVersion !== this.version;
   }
 
-  setData(data) {
-    if (data.length !== CHUNK_SIZE * CHUNK_SIZE * CHUNK_HEIGHT) throw new Error('Taille de chunk invalide');
+  setData(data, light) {
+    const size = CHUNK_SIZE * CHUNK_SIZE * CHUNK_HEIGHT;
+    if (data.length !== size || light.length !== size) throw new Error('Taille de chunk invalide');
     this.data = data;
+    this.light = light;
     this.state = 'ready';
     this.version++;
   }
@@ -86,6 +91,7 @@ function makeMesh(buf, material) {
   geo.setAttribute('normal', new THREE.BufferAttribute(buf.nor, 3));
   geo.setAttribute('color', new THREE.BufferAttribute(buf.col, 3));
   geo.setAttribute('blockInfo', new THREE.BufferAttribute(buf.info, 3));
+  geo.setAttribute('lightLevels', new THREE.BufferAttribute(buf.lit, 2));
   geo.setIndex(new THREE.BufferAttribute(buf.idx, 1));
   geo.computeBoundingSphere();
   const mesh = new THREE.Mesh(geo, material);
