@@ -4,41 +4,44 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Blokara</title>
-    <style>
-      html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font-family: system-ui, sans-serif; }
-      canvas { display: block; }
-      #crosshair {
-        position: fixed; left: 50%; top: 50%; width: 20px; height: 20px;
-        transform: translate(-50%, -50%); pointer-events: none;
-      }
-      #crosshair::before, #crosshair::after {
-        content: ''; position: absolute; background: rgba(255,255,255,0.85);
-      }
-      #crosshair::before { left: 9px; top: 0; width: 2px; height: 20px; }
-      #crosshair::after { top: 9px; left: 0; width: 20px; height: 2px; }
-      #hud {
-        position: fixed; left: 12px; top: 12px; color: #fff; font-size: 13px;
-        text-shadow: 0 1px 2px #000; line-height: 1.5; pointer-events: none; white-space: pre;
-      }
-      #overlay {
-        position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
-        background: rgba(0,0,0,0.55); color: #fff; text-align: center; cursor: pointer;
-      }
-      #overlay.hidden { display: none; }
-      #overlay h1 { font-size: 48px; margin: 0 0 8px; letter-spacing: 4px; }
-      #overlay p { margin: 4px 0; opacity: 0.85; }
-    </style>
+    <link rel="stylesheet" href="/src/ui/style.css" />
   </head>
   <body>
     <div id="crosshair"></div>
-    <div id="hud"></div>
+    <div id="debug" class="hidden"></div>
+    <div id="toast"></div>
+    <div id="item-name"></div>
+    <div id="hotbar"></div>
+    <div id="palette" class="hidden">
+      <div class="panel">
+        <h2 id="palette-title"></h2>
+        <div id="palette-grid"></div>
+      </div>
+    </div>
     <div id="overlay">
-      <div>
+      <div class="panel">
         <h1>BLOKARA</h1>
-        <p>Clique pour jouer</p>
-        <p>ZQSD / WASD : se déplacer · Espace : sauter · Shift : courir</p>
-        <p>Clic gauche : casser · Clic droit : poser · Molette : changer de bloc</p>
-        <p>N : accélérer le temps · Échap : libérer la souris</p>
+        <p id="overlay-status"></p>
+        <div id="progress"><div id="progress-bar"></div></div>
+        <p id="overlay-world"></p>
+        <table class="controls">
+          <tr><td>ZQSD / WASD</td><td>Se déplacer</td></tr>
+          <tr><td>Espace</td><td>Sauter · double appui en Créatif : voler</td></tr>
+          <tr><td>Ctrl ou double avant</td><td>Sprinter</td></tr>
+          <tr><td>Maj</td><td>S'accroupir (ne tombe pas des bords) · descendre en vol</td></tr>
+          <tr><td>Clic gauche (maintenu)</td><td>Casser</td></tr>
+          <tr><td>Clic droit</td><td>Poser</td></tr>
+          <tr><td>Clic molette</td><td>Choisir le bloc visé</td></tr>
+          <tr><td>1–9, molette</td><td>Barre d'action</td></tr>
+          <tr><td>E</td><td>Palette de blocs</td></tr>
+          <tr><td>G</td><td>Basculer Survie / Créatif</td></tr>
+          <tr><td>F1 · F3</td><td>Masquer l'interface · Débogage</td></tr>
+          <tr><td>N</td><td>Accélérer le temps</td></tr>
+        </table>
+        <div class="new-world">
+          <input id="seed-input" type="text" />
+          <button id="new-world-btn"></button>
+        </div>
       </div>
     </div>
     <script type="module" src="/src/main.js"></script>

@@ -1,0 +1,88 @@
+// Physique du joueur (cahier des charges §7.5), simulée sans navigateur.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import * as THREE from 'three';
+
+globalThis.document ??= { addEventListener() {} };
+globalThis.window ??= { addEventListener() {} };
+const { Player } = await import('../src/player/Player.js');
+
+function makePlayer(solidBlocks) {
+  const solid = new Set(solidBlocks);
+  const k = (x, y, z) => `${Math.floor(x)},${Math.floor(y)},${Math.floor(z)}`;
+  const world = {
+    isSolidAt: (x, y, z) => solid.has(k(x, y, z)),
+    getBlock: (x, y, z) => (solid.has(k(x, y, z)) ? 2 : 0),
+    isChunkReadyAt: () => true,
+  };
+  const p = new Player(new THREE.PerspectiveCamera(), world, { addEventListener() {} });
+  p.frozen = false;
+  p.updateTarget = () => {};
+  p.updateActions = () => {};
+  return p;
+}
+
+// Plateforme 5 × 63 à Y = 249, le joueur posé dessus à (0.5, 250, 0.5).
+function platform() {
+  const blocks = [];
+  for (let x = -2; x <= 2; x++) for (let z = -60; z <= 2; z++) blocks.push(`${x},249,${z}`);
+  const p = makePlayer(blocks);
+  p.position.set(0.5, 250, 0.5);
+  p.onGround = true;
+  p.setMode('survie');
+  return p;
+}
+
+function speed(p, keys, secs = 2) {
+  p.keys = new Set(keys);
+  for (let i = 0; i < 20; i++) p.step(0.05);
+  const a = p.position.clone();
+  for (let i = 0; i < secs * 20; i++) p.step(0.05);
+  return Math.hypot(p.position.x - a.x, p.position.z - a.z) / secs;
+}
+
+test('vitesses : marche 4,3 · sprint 5,6 · accroupi 1,3 m/s', () => {
+  assert.ok(Math.abs(speed(platform(), ['KeyW']) - 4.3) < 0.05);
+  const s = platform(); s.sprinting = true;
+  assert.ok(Math.abs(speed(s, ['KeyW']) - 5.6) < 0.05);
+  assert.ok(Math.abs(speed(platform(), ['KeyW', 'ShiftLeft']) - 1.3) < 0.05);
+});
+
+test('saut : environ 1,25 bloc, jamais 2', () => {
+  const p = platform();
+  p.keys = new Set(['Space']);
+  const y0 = p.position.y;
+  let max = y0;
+  for (let i = 0; i < 40; i++) { p.step(0.05); p.keys.delete('Space'); max = Math.max(max, p.position.y); }
+  const h = max - y0;
+  assert.ok(h > 1.15 && h < 1.4, `hauteur de saut ${h.toFixed(2)}`);
+  assert.equal(p.position.y, y0, 'retombe sur la plateforme');
+});
+
+test('accroupi : ne tombe pas du bord', () => {
+  const p = platform();
+  p.yaw = Math.PI / 2; // vers -X, bord de la plateforme à x = -2
+  p.keys = new Set(['KeyW', 'ShiftLeft']);
+  for (let i = 0; i < 100; i++) p.step(0.05);
+  assert.equal(p.position.y, 250);
+  assert.ok(p.position.x > -2.4, `x = ${p.position.x}`);
+});
+
+test('sans s\'accroupir, on tombe du bord', () => {
+  const p = platform();
+  p.yaw = Math.PI / 2;
+  p.keys = new Set(['KeyW']);
+  for (let i = 0; i < 100; i++) p.step(0.05);
+  assert.ok(p.position.y < 249);
+});
+
+test('collision avec un mur : le joueur s\'arrête contre le bloc', () => {
+  const blocks = [];
+  for (let x = -2; x <= 2; x++) for (let z = -10; z <= 2; z++) blocks.push(`${x},249,${z}`);
+  blocks.push('0,250,-3', '0,251,-3', '-1,250,-3', '1,250,-3', '-1,251,-3', '1,251,-3');
+  const p = makePlayer(blocks);
+  p.position.set(0.5, 250, 0.5); p.onGround = true;
+  p.keys = new Set(['KeyW']); // yaw 0 -> vers -Z
+  for (let i = 0; i < 60; i++) p.step(0.05);
+  assert.ok(Math.abs(p.position.z - (-2 + 0.3)) < 0.01, `z = ${p.position.z}`);
+});

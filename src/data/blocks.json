@@ -1,0 +1,630 @@
+{
+ "dataVersion": 1,
+ "blocks": [
+  {
+   "num": 0,
+   "id": "blokara:air",
+   "key": "air",
+   "pattern": "none",
+   "layer": "air",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false
+  },
+  {
+   "num": 1,
+   "id": "blokara:roche_mere",
+   "key": "roche_mere",
+   "pattern": "bedrock",
+   "layer": "opaque",
+   "hardness": -1,
+   "resistance": 3600000,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2b2b2b",
+    "side": "#2b2b2b",
+    "bottom": "#2b2b2b"
+   }
+  },
+  {
+   "num": 2,
+   "id": "blokara:pierre",
+   "key": "pierre",
+   "pattern": "stone",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#848484",
+    "side": "#848484",
+    "bottom": "#848484"
+   }
+  },
+  {
+   "num": 3,
+   "id": "blokara:pierre_taillee",
+   "key": "pierre_taillee",
+   "pattern": "cobble",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a7a7a",
+    "side": "#7a7a7a",
+    "bottom": "#7a7a7a"
+   }
+  },
+  {
+   "num": 4,
+   "id": "blokara:ardoisombre",
+   "key": "ardoisombre",
+   "pattern": "deepslate",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4e4e57",
+    "side": "#4e4e57",
+    "bottom": "#4e4e57"
+   }
+  },
+  {
+   "num": 5,
+   "id": "blokara:ardoisombre_taillee",
+   "key": "ardoisombre_taillee",
+   "pattern": "cobble",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#48484f",
+    "side": "#48484f",
+    "bottom": "#48484f"
+   }
+  },
+  {
+   "num": 6,
+   "id": "blokara:granite",
+   "key": "granite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a6b58",
+    "side": "#9a6b58",
+    "bottom": "#9a6b58"
+   }
+  },
+  {
+   "num": 7,
+   "id": "blokara:diorite",
+   "key": "diorite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c9c7c3",
+    "side": "#c9c7c3",
+    "bottom": "#c9c7c3"
+   }
+  },
+  {
+   "num": 8,
+   "id": "blokara:andesite",
+   "key": "andesite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8c8a",
+    "side": "#8a8c8a",
+    "bottom": "#8a8c8a"
+   }
+  },
+  {
+   "num": 9,
+   "id": "blokara:terre",
+   "key": "terre",
+   "pattern": "dirt",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#86592f",
+    "side": "#86592f",
+    "bottom": "#86592f"
+   }
+  },
+  {
+   "num": 10,
+   "id": "blokara:bloc_herbe",
+   "key": "bloc_herbe",
+   "pattern": "grass",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5fae3a",
+    "side": "#86592f",
+    "bottom": "#86592f"
+   }
+  },
+  {
+   "num": 11,
+   "id": "blokara:terre_labouree",
+   "key": "terre_labouree",
+   "pattern": "farmland",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5c3b1f",
+    "side": "#86592f",
+    "bottom": "#86592f"
+   }
+  },
+  {
+   "num": 12,
+   "id": "blokara:sable",
+   "key": "sable",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#e3d59b",
+    "side": "#e3d59b",
+    "bottom": "#e3d59b"
+   }
+  },
+  {
+   "num": 13,
+   "id": "blokara:sable_rouge",
+   "key": "sable_rouge",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#c0662f",
+    "side": "#c0662f",
+    "bottom": "#c0662f"
+   }
+  },
+  {
+   "num": 14,
+   "id": "blokara:gres",
+   "key": "gres",
+   "pattern": "sandstone",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0d29a",
+    "side": "#d6c48a",
+    "bottom": "#e0d29a"
+   }
+  },
+  {
+   "num": 15,
+   "id": "blokara:gravier",
+   "key": "gravier",
+   "pattern": "gravel",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#8f8a84",
+    "side": "#8f8a84",
+    "bottom": "#8f8a84"
+   }
+  },
+  {
+   "num": 16,
+   "id": "blokara:argile",
+   "key": "argile",
+   "pattern": "clay",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a0a7b4",
+    "side": "#a0a7b4",
+    "bottom": "#a0a7b4"
+   }
+  },
+  {
+   "num": 17,
+   "id": "blokara:minerai_charbon",
+   "key": "minerai_charbon",
+   "pattern": "ore",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#262626",
+    "side": "#262626",
+    "bottom": "#262626"
+   }
+  },
+  {
+   "num": 18,
+   "id": "blokara:minerai_fer",
+   "key": "minerai_fer",
+   "pattern": "ore",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8a982",
+    "side": "#d8a982",
+    "bottom": "#d8a982"
+   }
+  },
+  {
+   "num": 19,
+   "id": "blokara:minerai_or",
+   "key": "minerai_or",
+   "pattern": "ore",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f2cf3a",
+    "side": "#f2cf3a",
+    "bottom": "#f2cf3a"
+   }
+  },
+  {
+   "num": 20,
+   "id": "blokara:minerai_diamant",
+   "key": "minerai_diamant",
+   "pattern": "ore",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5fe0d8",
+    "side": "#5fe0d8",
+    "bottom": "#5fe0d8"
+   }
+  },
+  {
+   "num": 21,
+   "id": "blokara:minerai_charbon_ardoisombre",
+   "key": "minerai_charbon_ardoisombre",
+   "pattern": "ore_deep",
+   "layer": "opaque",
+   "hardness": 4.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1c1c1c",
+    "side": "#1c1c1c",
+    "bottom": "#1c1c1c"
+   }
+  },
+  {
+   "num": 22,
+   "id": "blokara:minerai_fer_ardoisombre",
+   "key": "minerai_fer_ardoisombre",
+   "pattern": "ore_deep",
+   "layer": "opaque",
+   "hardness": 4.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8a982",
+    "side": "#d8a982",
+    "bottom": "#d8a982"
+   }
+  },
+  {
+   "num": 23,
+   "id": "blokara:minerai_or_ardoisombre",
+   "key": "minerai_or_ardoisombre",
+   "pattern": "ore_deep",
+   "layer": "opaque",
+   "hardness": 4.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f2cf3a",
+    "side": "#f2cf3a",
+    "bottom": "#f2cf3a"
+   }
+  },
+  {
+   "num": 24,
+   "id": "blokara:minerai_diamant_ardoisombre",
+   "key": "minerai_diamant_ardoisombre",
+   "pattern": "ore_deep",
+   "layer": "opaque",
+   "hardness": 4.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5fe0d8",
+    "side": "#5fe0d8",
+    "bottom": "#5fe0d8"
+   }
+  },
+  {
+   "num": 25,
+   "id": "blokara:buche_chene",
+   "key": "buche_chene",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b08a58",
+    "side": "#6b4a2b",
+    "bottom": "#b08a58"
+   }
+  },
+  {
+   "num": 26,
+   "id": "blokara:planches_chene",
+   "key": "planches_chene",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b8945f",
+    "side": "#b8945f",
+    "bottom": "#b8945f"
+   }
+  },
+  {
+   "num": 27,
+   "id": "blokara:feuilles_chene",
+   "key": "feuilles_chene",
+   "pattern": "leaves",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4da03a",
+    "side": "#479636",
+    "bottom": "#3b7f2c"
+   }
+  },
+  {
+   "num": 28,
+   "id": "blokara:eau",
+   "key": "eau",
+   "pattern": "water",
+   "layer": "liquid",
+   "hardness": 100,
+   "resistance": 100,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2f6fd6",
+    "side": "#2a63c2",
+    "bottom": "#2457ad"
+   }
+  },
+  {
+   "num": 29,
+   "id": "blokara:lave",
+   "key": "lave",
+   "pattern": "lava",
+   "layer": "lava",
+   "hardness": 100,
+   "resistance": 100,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#e8641c",
+    "side": "#d9561a",
+    "bottom": "#c44c16"
+   }
+  },
+  {
+   "num": 30,
+   "id": "blokara:etabli",
+   "key": "etabli",
+   "pattern": "table",
+   "layer": "opaque",
+   "hardness": 2.5,
+   "resistance": 2.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a87a45",
+    "side": "#9c6f3e",
+    "bottom": "#b8945f"
+   }
+  },
+  {
+   "num": 31,
+   "id": "blokara:fourneau",
+   "key": "fourneau",
+   "pattern": "furnace",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f6f6f",
+    "side": "#737373",
+    "bottom": "#6f6f6f"
+   }
+  },
+  {
+   "num": 32,
+   "id": "blokara:coffre",
+   "key": "coffre",
+   "pattern": "chest",
+   "layer": "opaque",
+   "hardness": 2.5,
+   "resistance": 2.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a0702f",
+    "side": "#98692b",
+    "bottom": "#a0702f"
+   }
+  },
+  {
+   "num": 33,
+   "id": "blokara:bloc_neige",
+   "key": "bloc_neige",
+   "pattern": "snow",
+   "layer": "opaque",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": "pelle",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f4f8ff",
+    "side": "#e8eef7",
+    "bottom": "#d5dde8"
+   }
+  },
+  {
+   "num": 34,
+   "id": "blokara:briques",
+   "key": "briques",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9b4d3a",
+    "side": "#8f4634",
+    "bottom": "#7f3d2d"
+   }
+  }
+ ]
+}

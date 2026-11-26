@@ -1,50 +1,51 @@
-// Registre des types de blocs. Les couleurs sont appliquées en vertex colors
-// (pas de textures externes pour l'instant) avec une variante dessus/côtés.
+// Registre des blocs, construit à partir de src/data/blocks.json (cahier des charges §4.2).
+// Les identifiants numériques sont stockés dans les sauvegardes : ne jamais les réutiliser.
+import data from '../data/blocks.json' with { type: 'json' };
 
-export const BLOCK = {
-  AIR: 0,
-  STONE: 1,
-  DIRT: 2,
-  GRASS: 3,
-  SAND: 4,
-  WATER: 5,
-  LOG: 6,
-  LEAVES: 7,
-  SNOW: 8,
-  GRAVEL: 9,
-  BEDROCK: 10,
-  PLANKS: 11,
-  BRICK: 12,
-};
+/** Motifs procéduraux du shader de terrain. L'ordre fixe le numéro envoyé au GPU. */
+export const PATTERNS = [
+  'none', 'stone', 'cobble', 'deepslate', 'speckle', 'dirt', 'grass', 'farmland', 'sand',
+  'sandstone', 'gravel', 'clay', 'ore', 'ore_deep', 'log', 'planks', 'leaves', 'water', 'lava',
+  'table', 'furnace', 'chest', 'snow', 'brick', 'bedrock',
+];
+export const PATTERN = Object.fromEntries(PATTERNS.map((p, i) => [p, i]));
 
-function rgb(hex) {
-  return [((hex >> 16) & 255) / 255, ((hex >> 8) & 255) / 255, (hex & 255) / 255];
+function hexToRgb(hex) {
+  const n = parseInt(hex.slice(1), 16);
+  return [((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255];
 }
 
-/**
- * Pour chaque bloc : nom, couleur du dessus / des côtés / du dessous,
- * solidité (collision), transparence (rendu et culling des faces).
- */
-export const BLOCK_DEFS = {
-  [BLOCK.AIR]:     { name: 'Air', solid: false, transparent: true, top: rgb(0x000000), side: rgb(0x000000), bottom: rgb(0x000000) },
-  [BLOCK.STONE]:   { name: 'Pierre', solid: true, transparent: false, top: rgb(0x8a8a8a), side: rgb(0x7f7f7f), bottom: rgb(0x6f6f6f) },
-  [BLOCK.DIRT]:    { name: 'Terre', solid: true, transparent: false, top: rgb(0x8b5a2b), side: rgb(0x80522a), bottom: rgb(0x6f4722) },
-  [BLOCK.GRASS]:   { name: 'Herbe', solid: true, transparent: false, top: rgb(0x5fae3a), side: rgb(0x7a6238), bottom: rgb(0x6f4722) },
-  [BLOCK.SAND]:    { name: 'Sable', solid: true, transparent: false, top: rgb(0xe3d59b), side: rgb(0xd8c98f), bottom: rgb(0xc9ba82) },
-  [BLOCK.WATER]:   { name: 'Eau', solid: false, transparent: true, liquid: true, top: rgb(0x2f6fd6), side: rgb(0x2a63c2), bottom: rgb(0x2457ad) },
-  [BLOCK.LOG]:     { name: 'Bois', solid: true, transparent: false, top: rgb(0xa88556), side: rgb(0x6b4a2b), bottom: rgb(0xa88556) },
-  [BLOCK.LEAVES]:  { name: 'Feuilles', solid: true, transparent: true, top: rgb(0x4da03a), side: rgb(0x479636), bottom: rgb(0x3b7f2c) },
-  [BLOCK.SNOW]:    { name: 'Neige', solid: true, transparent: false, top: rgb(0xf4f8ff), side: rgb(0xe6edf7), bottom: rgb(0xd5dde8) },
-  [BLOCK.GRAVEL]:  { name: 'Gravier', solid: true, transparent: false, top: rgb(0x9a948c), side: rgb(0x8f8981), bottom: rgb(0x807a73) },
-  [BLOCK.BEDROCK]: { name: 'Bedrock', solid: true, transparent: false, top: rgb(0x2b2b2b), side: rgb(0x262626), bottom: rgb(0x202020) },
-  [BLOCK.PLANKS]:  { name: 'Planches', solid: true, transparent: false, top: rgb(0xb8945f), side: rgb(0xad8a57), bottom: rgb(0x9c7c4e) },
-  [BLOCK.BRICK]:   { name: 'Brique', solid: true, transparent: false, top: rgb(0x9b4d3a), side: rgb(0x8f4634), bottom: rgb(0x7f3d2d) },
-};
+export const BLOCK = {};       // BLOCK.PIERRE -> 2
+export const BLOCK_DEFS = [];  // indexé par numéro
 
-/** Blocs que le joueur peut poser (molette pour choisir). */
-export const PLACEABLE = [
-  BLOCK.STONE, BLOCK.DIRT, BLOCK.GRASS, BLOCK.SAND, BLOCK.LOG,
-  BLOCK.LEAVES, BLOCK.PLANKS, BLOCK.BRICK, BLOCK.SNOW, BLOCK.GRAVEL,
+for (const b of data.blocks) {
+  const layer = b.layer;
+  const def = {
+    ...b,
+    name: b.key,
+    solid: layer === 'opaque' || layer === 'cutout',
+    transparent: layer !== 'opaque',
+    liquid: layer === 'liquid' || layer === 'lava',
+    patternId: PATTERN[b.pattern],
+    top: b.colors ? hexToRgb(b.colors.top) : [0, 0, 0],
+    side: b.colors ? hexToRgb(b.colors.side) : [0, 0, 0],
+    bottom: b.colors ? hexToRgb(b.colors.bottom) : [0, 0, 0],
+  };
+  // La lave est rendue comme un bloc opaque (pas de faces cachées entre lave et pierre).
+  if (layer === 'lava') def.transparent = false;
+  BLOCK_DEFS[b.num] = def;
+  BLOCK[b.key.toUpperCase()] = b.num;
+}
+
+export const DATA_VERSION = data.dataVersion;
+
+/** Blocs disponibles dans la palette créative (tout sauf air et liquides). */
+export const PLACEABLE = BLOCK_DEFS.filter((d) => d && d.num !== 0 && !d.liquid).map((d) => d.num);
+
+/** Barre d'action par défaut (9 emplacements). */
+export const DEFAULT_HOTBAR = [
+  BLOCK.PIERRE, BLOCK.PIERRE_TAILLEE, BLOCK.TERRE, BLOCK.BLOC_HERBE, BLOCK.PLANCHES_CHENE,
+  BLOCK.BUCHE_CHENE, BLOCK.BRIQUES, BLOCK.SABLE, BLOCK.FEUILLES_CHENE,
 ];
 
 export function isSolid(id) {
@@ -53,4 +54,8 @@ export function isSolid(id) {
 
 export function isTransparent(id) {
   return BLOCK_DEFS[id]?.transparent ?? true;
+}
+
+export function isLiquid(id) {
+  return BLOCK_DEFS[id]?.liquid ?? false;
 }

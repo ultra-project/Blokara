@@ -1,11 +1,39 @@
 import * as THREE from 'three';
 import { World } from './world/World.js';
 import { Player } from './player/Player.js';
-import { CHUNK_SIZE, RENDER_DISTANCE } from './world/constants.js';
+import { CHUNK_SIZE, DEFAULT_RENDER_DISTANCE, SEA_LEVEL } from './world/constants.js';
 import { Sky } from './render/Sky.js';
 import { Clouds } from './render/Clouds.js';
-import { DayCycle } from './render/DayCycle.js';
+import { DayCycle, DAY_LENGTH } from './render/DayCycle.js';
 import { PostFX } from './render/PostFX.js';
+import { WorldStorage } from './storage/WorldStorage.js';
+import { Hud } from './ui/Hud.js';
+import { t, blockName } from './i18n.js';
+
+const BIOME_NAMES = {
+  ocean: 'Océan', plage: 'Plage', plaines: 'Plaines', foret: 'Forêt', desert: 'Désert',
+  plaines_enneigees: 'Plaines enneigées', montagnes: 'Montagnes',
+};
+const AUTOSAVE_INTERVAL = 5 * 60; // s (cahier des charges §1.2)
+const EDIT_SAVE_DELAY = 3;        // s : les blocs modifiés sont écrits peu après
+
+const params = new URLSearchParams(location.search);
+const worldName = params.get('world') || 'monde';
+const renderDistance = Math.max(2, Math.min(32, Number(params.get('rd')) || DEFAULT_RENDER_DISTANCE));
+
+// --- Sauvegarde : lecture du monde existant ---------------------------------
+const storage = await WorldStorage.open(worldName);
+let meta = null;
+let savedChunks = new Set();
+if (storage) {
+  try {
+    meta = await storage.loadMeta();
+    savedChunks = await storage.listChunks();
+  } catch (err) {
+    alert(`Impossible de charger le monde : ${err.message}`);
+  }
+}
+const seed = meta?.seed ?? parseSeed(params.get('seed')) ?? Math.floor(Math.random() * 2 ** 31);
 
 // --- Rendu -------------------------------------------------------------------
 const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
@@ -15,43 +43,80 @@ renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.05;
-document.body.appendChild(renderer.domElement);
+document.body.prepend(renderer.domElement);
 
 const scene = new THREE.Scene();
-const fogFar = RENDER_DISTANCE * CHUNK_SIZE;
+const fogFar = renderDistance * CHUNK_SIZE;
 scene.fog = new THREE.Fog(0x87b7e8, fogFar * 0.72, fogFar * 1.02);
+const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1200);
 
-const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 900);
-
-const cycle = new DayCycle(scene, 0.32);
+const cycle = new DayCycle(scene, 0.3);
+if (meta?.time !== undefined) cycle.time = meta.time;
 const sky = new Sky();
 scene.add(sky.mesh);
-const clouds = new Clouds(118);
+const clouds = new Clouds(200);
 scene.add(clouds.mesh);
 const postfx = new PostFX(renderer, scene, camera);
 
 // --- Monde & joueur ----------------------------------------------------------
-const seedParam = new URLSearchParams(location.search).get('seed');
-const seed = seedParam ? Number(seedParam) || hashString(seedParam) : Math.floor(Math.random() * 1e9);
-
-const world = new World(scene, seed);
+const world = new World(scene, { seed, renderDistance, storage, savedChunks });
 const player = new Player(camera, world, renderer.domElement);
-scene.add(player.highlight);
+scene.add(player.highlight, player.crack);
+if (meta?.player) player.restore(meta.player);
+else {
+  const s = findSpawn(world.generator);
+  player.spawnAt(s.x + 0.5, s.z + 0.5);
+}
+const hud = new Hud(player);
 
-// Spawn : on cherche un point au-dessus de l'eau près de l'origine.
-const spawn = findSpawn(world);
-world.preload(spawn.x, spawn.z, 2);
-player.spawnAt(spawn.x + 0.5, spawn.z + 0.5);
-
-// --- UI ----------------------------------------------------------------------
+// --- Écran titre / chargement ------------------------------------------------
 const overlay = document.getElementById('overlay');
-const hud = document.getElementById('hud');
-overlay.addEventListener('click', () => player.lock());
-document.addEventListener('pointerlockchange', () => {
-  overlay.classList.toggle('hidden', document.pointerLockElement === renderer.domElement);
+const status = document.getElementById('overlay-status');
+const progressBar = document.getElementById('progress-bar');
+document.getElementById('overlay-world').textContent =
+  `Monde « ${worldName} » · seed ${seed}${storage ? '' : ' · sauvegarde indisponible'}`;
+const seedInput = document.getElementById('seed-input');
+seedInput.placeholder = t('title.seed');
+const newWorldBtn = document.getElementById('new-world-btn');
+newWorldBtn.textContent = t('title.new_world');
+
+const startTime = performance.now();
+let readyTime = null;
+
+overlay.addEventListener('click', (e) => {
+  if (e.target.closest('.new-world')) return;
+  if (readyTime !== null) player.lock();
 });
+newWorldBtn.addEventListener('click', async () => {
+  if (!confirm(`Le monde « ${worldName} » sera supprimé et remplacé. Continuer ?`)) return;
+  const newSeed = parseSeed(seedInput.value) ?? Math.floor(Math.random() * 2 ** 31);
+  stopSaving = true;
+  await storage?.deleteWorld();
+  const url = new URL(location.href);
+  url.searchParams.set('seed', newSeed);
+  location.href = url.toString();
+});
+
+document.addEventListener('pointerlockchange', () => {
+  const locked = document.pointerLockElement === renderer.domElement;
+  overlay.classList.toggle('hidden', locked || hud.paletteOpen);
+  if (!locked && !hud.paletteOpen) save('pause');
+});
+
 document.addEventListener('keydown', (e) => {
-  if (e.code === 'KeyN') cycle.speed = cycle.speed === 1 ? 60 : 1; // accélérer le temps
+  if (e.code === 'F1') { e.preventDefault(); document.body.classList.toggle('no-hud'); }
+  if (e.code === 'F3') { e.preventDefault(); hud.toggleDebug(); }
+  if (e.code === 'KeyE') {
+    if (hud.paletteOpen) hud.closePalette(true);
+    else if (player.locked) hud.openPalette();
+  }
+  if (e.code === 'Escape' && hud.paletteOpen) hud.closePalette(false);
+  if (!player.locked) return;
+  if (e.code === 'KeyN') cycle.speed = cycle.speed === 1 ? 60 : 1;
+  if (e.code === 'KeyG') {
+    player.setMode(player.mode === 'creatif' ? 'survie' : 'creatif');
+    hud.toast(`Mode ${t('mode.' + player.mode)}`);
+  }
 });
 
 window.addEventListener('resize', () => {
@@ -60,6 +125,31 @@ window.addEventListener('resize', () => {
   renderer.setSize(window.innerWidth, window.innerHeight);
   postfx.setSize(window.innerWidth, window.innerHeight);
 });
+
+// --- Sauvegarde --------------------------------------------------------------
+let saving = false;
+let stopSaving = false;
+let lastAutosave = 0;
+let editTimer = 0;
+
+async function save(reason) {
+  if (!storage || saving || stopSaving || readyTime === null) return;
+  saving = true;
+  const chunks = world.takeUnsaved();
+  try {
+    await storage.save({ seed, time: cycle.time, player: player.serialize(), created: meta?.created ?? Date.now() }, chunks);
+    meta = { ...(meta ?? {}), created: meta?.created ?? Date.now() };
+    world.markSaved(chunks);
+    if (reason === 'autosave') hud.toast(t('hud.saved'));
+  } catch (err) {
+    console.error('Échec de la sauvegarde', err);
+    hud.toast('Échec de la sauvegarde');
+  } finally {
+    saving = false;
+  }
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden) save('hidden'); });
+window.addEventListener('pagehide', () => save('pagehide'));
 
 // --- Boucle ------------------------------------------------------------------
 const clock = new THREE.Clock();
@@ -72,58 +162,97 @@ function frame() {
   frames++; fpsTimer += dt;
   if (fpsTimer >= 0.5) { fps = Math.round(frames / fpsTimer); frames = 0; fpsTimer = 0; }
 
-  player.update(dt);
+  if (!hud.paletteOpen) player.update(dt);
   world.update(player.position);
   cycle.update(dt, player.position);
   sky.update(camera, cycle);
   clouds.update(camera, cycle, elapsed);
   world.updateShaders(elapsed, cycle);
+  updateFog();
 
-  // Brouillard : couleur de l'horizon, resserré sous l'eau.
-  const underwater = player.headInWater;
-  if (underwater) {
-    scene.fog.color.set(0x12407f).multiplyScalar(0.4 + 0.6 * cycle.daylight);
-    scene.fog.near = 1;
-    scene.fog.far = 22;
+  if (readyTime === null) {
+    const progress = world.spawnProgress(player.position);
+    progressBar.style.width = `${Math.round(progress * 100)}%`;
+    status.textContent = t('title.loading');
+    if (progress >= 1 && !player.frozen) {
+      readyTime = (performance.now() - startTime) / 1000;
+      status.textContent = t('title.play');
+      document.getElementById('progress').classList.add('hidden');
+      if (!meta) save('create');
+    }
   } else {
-    scene.fog.color.copy(cycle.horizon);
-    scene.fog.near = fogFar * 0.72;
-    scene.fog.far = fogFar * 1.02;
+    // Sauvegarde : peu après une modification, et toutes les 5 minutes.
+    if (world.unsaved.size > 0) {
+      editTimer += dt;
+      if (editTimer > EDIT_SAVE_DELAY) { editTimer = 0; save('edit'); }
+    } else editTimer = 0;
+    if (elapsed - lastAutosave > AUTOSAVE_INTERVAL) { lastAutosave = elapsed; save('autosave'); }
   }
 
-  postfx.render(elapsed, underwater);
-
-  const p = player.position;
-  hud.textContent =
-    `Blokara  ·  seed ${seed}  ·  ${cycle.clockText}${cycle.speed > 1 ? ' ⏩' : ''}\n` +
-    `FPS ${fps}  ·  chunks ${world.loadedChunkCount}\n` +
-    `x ${p.x.toFixed(1)}  y ${p.y.toFixed(1)}  z ${p.z.toFixed(1)}\n` +
-    `Bloc : ${player.selectedBlockName}`;
-
+  postfx.render(elapsed, player.headInWater || player.headInLava);
+  hud.updateDebug(debugLines());
   requestAnimationFrame(frame);
 }
 frame();
 
-// --- Utilitaires -------------------------------------------------------------
-function findSpawn(world) {
-  // Spirale depuis l'origine jusqu'à trouver un sol émergé.
-  for (let r = 0; r < 40; r++) {
-    for (let i = 0; i < Math.max(1, r * 8); i++) {
-      const a = (i / Math.max(1, r * 8)) * Math.PI * 2;
-      const x = Math.round(Math.cos(a) * r * 8);
-      const z = Math.round(Math.sin(a) * r * 8);
-      const h = world.generator.getHeight(x, z);
-      if (h > 34) return { x, z, h };
+function updateFog() {
+  if (player.headInLava) {
+    scene.fog.color.set(0xb33a0a);
+    scene.fog.near = 0.1; scene.fog.far = 3;
+  } else if (player.headInWater) {
+    scene.fog.color.set(0x12407f).multiplyScalar(0.4 + 0.6 * cycle.daylight);
+    scene.fog.near = 1; scene.fog.far = 22;
+  } else {
+    scene.fog.color.copy(cycle.horizon);
+    scene.fog.near = fogFar * 0.72; scene.fog.far = fogFar * 1.02;
+  }
+}
+
+function debugLines() {
+  const p = player.position;
+  const bx = Math.floor(p.x), by = Math.floor(p.y), bz = Math.floor(p.z);
+  const cx = Math.floor(bx / CHUNK_SIZE), cz = Math.floor(bz / CHUNK_SIZE);
+  const yaw = ((player.yaw % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI);
+  const facing = ['Nord (-Z)', 'Ouest (-X)', 'Sud (+Z)', 'Est (+X)'][Math.round(yaw / (Math.PI / 2)) % 4];
+  const tg = player.target;
+  const mem = performance.memory ? `${Math.round(performance.memory.usedJSHeapSize / 1048576)} Mo` : 'n/d';
+  return [
+    `Blokara · ${fps} FPS · distance ${renderDistance} chunks`,
+    `XYZ ${p.x.toFixed(2)} / ${p.y.toFixed(2)} / ${p.z.toFixed(2)}`,
+    `Bloc ${bx} ${by} ${bz} · chunk ${cx} ${cz} (local ${bx - cx * CHUNK_SIZE} ${bz - cz * CHUNK_SIZE})`,
+    `Biome ${BIOME_NAMES[world.generator.getBiome(bx, bz)]} · face ${facing}`,
+    `Visé ${tg ? `${blockName(tg.id)} @ ${tg.pos.x} ${tg.pos.y} ${tg.pos.z}` : '—'}`,
+    `Mode ${t('mode.' + player.mode)}${player.flying ? ' (vol)' : ''}${player.sprinting ? ' · sprint' : ''}${player.sneaking ? ' · accroupi' : ''}`,
+    `Chunks affichés ${world.loadedChunkCount} / chargés ${world.chunks.size} · tâches ${world.pool.busy}`,
+    `Génération ${world.pool.averageGenMs.toFixed(1)} ms/chunk · ${world.pool.size} workers`,
+    `Jour ${Math.floor(cycle.time / DAY_LENGTH)} · tick ${cycle.ticks} · lune ${cycle.moonPhase}/8`,
+    `Mémoire JS ${mem} · non sauvegardés ${world.unsaved.size}`,
+    `Monde prêt en ${readyTime?.toFixed(1) ?? '…'} s · seed ${seed}`,
+  ];
+}
+
+function findSpawn(gen) {
+  // Spirale depuis l'origine jusqu'à un sol émergé et pas trop haut.
+  for (let r = 0; r < 64; r++) {
+    const n = Math.max(1, r * 8);
+    for (let i = 0; i < n; i++) {
+      const a = (i / n) * Math.PI * 2;
+      const x = Math.round(Math.cos(a) * r * 8), z = Math.round(Math.sin(a) * r * 8);
+      const h = gen.getHeight(x, z);
+      if (h > SEA_LEVEL + 1 && h < SEA_LEVEL + 40) return { x, z };
     }
   }
   return { x: 0, z: 0 };
 }
 
-function hashString(s) {
+function parseSeed(value) {
+  if (value === null || value === undefined || value === '') return null;
+  const n = Number(value);
+  if (Number.isFinite(n)) return Math.floor(n) | 0;
   let h = 2166136261;
-  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
-  return h >>> 0;
+  for (let i = 0; i < value.length; i++) { h ^= value.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h | 0;
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { world, player, scene, camera, seed, cycle, renderer, postfx };
+window.blokara = { world, player, scene, camera, seed, cycle, renderer, postfx, save, storage };

@@ -13,6 +13,7 @@ export class Sky {
       uHorizon: { value: new THREE.Color() },
       uSunColor: { value: new THREE.Color() },
       uDaylight: { value: 1 },
+      uMoonPhase: { value: 0 },
     };
     const material = new THREE.ShaderMaterial({
       uniforms: this.uniforms,
@@ -34,6 +35,7 @@ export class Sky {
         uniform vec3 uHorizon;
         uniform vec3 uSunColor;
         uniform float uDaylight;
+        uniform float uMoonPhase;
         varying vec3 vDir;
         ${GLSL_NOISE}
 
@@ -54,11 +56,21 @@ export class Sky {
           color += uSunColor * (disc * 6.0 + halo) * smoothstep(-0.15, 0.05, uSunDir.y + 0.1);
 
           // Lune à l'opposé du soleil.
+          // Lune à l'opposé du soleil, avec 8 phases (terminateur elliptique).
           vec3 moonDir = -uSunDir;
+          vec3 tA = normalize(cross(moonDir, vec3(0.0, 0.0, 1.0)));
+          vec3 tB = cross(moonDir, tA);
+          vec2 mp = vec2(dot(d, tA), dot(d, tB)) / 0.045;
           float md = dot(d, moonDir);
-          float moon = smoothstep(0.9988, 0.9992, md);
-          float moonGlow = pow(max(md, 0.0), 60.0) * 0.25;
-          color += vec3(0.85, 0.9, 1.0) * (moon * 1.4 + moonGlow) * (1.0 - uDaylight);
+          float inDisc = step(0.0, md) * (1.0 - smoothstep(0.92, 1.0, length(mp)));
+          float a = uMoonPhase / 8.0 * 6.2831853;
+          float side = uMoonPhase < 4.0 ? 1.0 : -1.0;
+          float lit = step(-cos(a) * sqrt(max(0.0, 1.0 - mp.y * mp.y)), mp.x * side);
+          float crater = 0.85 + 0.15 * valueNoise(mp * 3.0 + 4.0);
+          float moonGlow = pow(max(md, 0.0), 60.0) * 0.25 * (0.3 + 0.7 * cos(a * 0.5) * cos(a * 0.5));
+          float moonNight = 1.0 - uDaylight;
+          color = mix(color, color * 0.4 + vec3(0.02), inDisc * moonNight);
+          color += vec3(0.85, 0.9, 1.0) * (inDisc * lit * 1.4 * crater + moonGlow) * moonNight;
 
           // Étoiles : grille de cellules sur la direction, visibles la nuit.
           vec3 sp = d * 260.0;
@@ -87,5 +99,6 @@ export class Sky {
     this.uniforms.uHorizon.value.copy(cycle.horizon);
     this.uniforms.uSunColor.value.copy(cycle.sunColor);
     this.uniforms.uDaylight.value = cycle.daylight;
+    this.uniforms.uMoonPhase.value = cycle.moonPhase;
   }
 }

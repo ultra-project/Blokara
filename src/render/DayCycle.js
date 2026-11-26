@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 
-const DAY_LENGTH = 600; // secondes pour un cycle complet
+// Une journée = 20 minutes réelles = 24 000 ticks (cahier des charges §10.1).
+export const DAY_LENGTH = 1200;
 
 const ZENITH_DAY = new THREE.Color(0x2f6fd6);
 const ZENITH_SUNSET = new THREE.Color(0x3a3f8a);
@@ -39,6 +40,16 @@ export class DayCycle {
 
     this.ambient = new THREE.HemisphereLight(0xcfe6ff, 0x5a4a3a, 0.8);
     scene.add(this.ambient);
+  }
+
+  /** Phase de lune (0 = pleine lune … 4 = nouvelle lune), change chaque nuit. */
+  get moonPhase() {
+    return Math.floor(this.time / DAY_LENGTH + 0.5) % 8;
+  }
+
+  /** Heure du jeu en ticks (0 = lever du soleil, comme le cahier des charges). */
+  get ticks() {
+    return Math.floor(((this.dayFraction - 0.25 + 1) % 1) * 24000);
   }
 
   /** Fraction du jour dans [0, 1[. 0 = minuit, 0.5 = midi. */
