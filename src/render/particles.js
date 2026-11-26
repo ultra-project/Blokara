@@ -1,0 +1,472 @@
+// Particules : éclats de bloc, miettes de minage, poussière, bulles, éclaboussures, fumée et
+// étincelles des torches, cœurs, fumée d'explosion, dégâts et mort des créatures.
+//
+// Tout tient dans un seul THREE.Points (un seul appel de dessin) alimenté par un pool de taille
+// fixe : des tableaux typés alloués une fois, les particules vivantes tassées au début, aucune
+// allocation par image. Quand le pool est plein, les plus anciennes sont recyclées.
+import * as THREE from 'three';
+import { BLOCK_DEFS } from '../world/blocks.js';
+
+/** Dessin du point : carré (éclat), rond flou (fumée), cœur, bulle, lueur (étincelle). */
+export const SHAPE = { SQUARE: 0, SOFT: 1, HEART: 2, BUBBLE: 3, GLOW: 4 };
+/** Comportements : rebondit sur le sol, n'existe que dans l'eau, s'efface en fin de vie, rétrécit. */
+export const FLAG = { COLLIDE: 1, WATER_ONLY: 2, FADE: 4, SHRINK: 8 };
+
+export const DEFAULT_CAPACITY = 3000;
+
+/**
+ * Pool de particules, sans dépendance au rendu (testé dans tests/audio.test.js).
+ * `position`, `color` et `info` sont directement les tampons envoyés au GPU.
+ */
+export class ParticlePool {
+  constructor(capacity = DEFAULT_CAPACITY) {
+    this.capacity = capacity;
+    this.count = 0;       // particules vivantes : indices 0 .. count-1
+    this.cursor = 0;      // prochaine particule recyclée quand le pool est plein
+    this.spawned = 0;
+    this.recycled = 0;
+    this.position = new Float32Array(capacity * 3);
+    this.color = new Float32Array(capacity * 4);
+    this.info = new Float32Array(capacity * 2); // (taille en blocs, forme)
+    this.velocity = new Float32Array(capacity * 3);
+    this.life = new Float32Array(capacity);
+    this.maxLife = new Float32Array(capacity);
+    this.size = new Float32Array(capacity);
+    this.grow = new Float32Array(capacity);
+    this.alpha = new Float32Array(capacity);
+    this.gravity = new Float32Array(capacity);
+    this.drag = new Float32Array(capacity);
+    this.flags = new Uint8Array(capacity);
+    /** (x, y, z) → vrai si ce point est dans l'eau ; fourni par le système (bulles). */
+    this.inWater = null;
+  }
+
+  /**
+   * Fait naître une particule ; retourne son indice. Pool plein : la plus ancienne place du
+   * tour est écrasée (le nombre de particules ne dépasse jamais la capacité).
+   */
+  spawn(x, y, z, vx, vy, vz, life, size, r, g, b, alpha = 1, shape = 0, gravity = 0, drag = 0, flags = 0, grow = 0) {
+    let i;
+    if (this.count < this.capacity) i = this.count++;
+    else { i = this.cursor; this.cursor = (this.cursor + 1) % this.capacity; this.recycled++; }
+    this.spawned++;
+    const p = i * 3, c = i * 4;
+    this.position[p] = x; this.position[p + 1] = y; this.position[p + 2] = z;
+    this.velocity[p] = vx; this.velocity[p + 1] = vy; this.velocity[p + 2] = vz;
+    this.color[c] = r; this.color[c + 1] = g; this.color[c + 2] = b; this.color[c + 3] = alpha;
+    this.info[i * 2] = size; this.info[i * 2 + 1] = shape;
+    this.life[i] = life; this.maxLife[i] = life;
+    this.size[i] = size; this.grow[i] = grow; this.alpha[i] = alpha;
+    this.gravity[i] = gravity; this.drag[i] = drag; this.flags[i] = flags;
+    return i;
+  }
+
+  /** Retire la particule i en mettant la dernière à sa place (le tableau reste tassé). */
+  kill(i) {
+    const j = --this.count;
+    if (i === j) return;
+    const p = i * 3, q = j * 3, c = i * 4, d = j * 4;
+    const { position, velocity, color, info } = this;
+    position[p] = position[q]; position[p + 1] = position[q + 1]; position[p + 2] = position[q + 2];
+    velocity[p] = velocity[q]; velocity[p + 1] = velocity[q + 1]; velocity[p + 2] = velocity[q + 2];
+    color[c] = color[d]; color[c + 1] = color[d + 1]; color[c + 2] = color[d + 2]; color[c + 3] = color[d + 3];
+    info[i * 2] = info[j * 2]; info[i * 2 + 1] = info[j * 2 + 1];
+    this.life[i] = this.life[j]; this.maxLife[i] = this.maxLife[j];
+    this.size[i] = this.size[j]; this.grow[i] = this.grow[j]; this.alpha[i] = this.alpha[j];
+    this.gravity[i] = this.gravity[j]; this.drag[i] = this.drag[j]; this.flags[i] = this.flags[j];
+  }
+
+  clear() {
+    this.count = 0;
+    this.cursor = 0;
+  }
+
+  /**
+   * Avance la simulation. `world` (optionnel) : { isSolidAt(x, y, z) } pour les rebonds.
+   */
+  update(dt, world = null) {
+    const { position, velocity, color, info, life, maxLife, size, grow, alpha, gravity, drag, flags } = this;
+    for (let i = this.count - 1; i >= 0; i--) {
+      life[i] -= dt;
+      if (life[i] <= 0) { this.kill(i); continue; }
+      const p = i * 3;
+      const f = flags[i];
+      let vx = velocity[p], vy = velocity[p + 1] - gravity[i] * dt, vz = velocity[p + 2];
+      if (drag[i] > 0) {
+        const k = Math.max(0, 1 - drag[i] * dt);
+        vx *= k; vy *= k; vz *= k;
+      }
+      const x = position[p], y = position[p + 1], z = position[p + 2];
+      let nx = x + vx * dt, ny = y + vy * dt, nz = z + vz * dt;
+      if ((f & FLAG.COLLIDE) && world && world.isSolidAt(nx, ny, nz)) {
+        if (!world.isSolidAt(nx, y, nz)) { // sol ou plafond
+          ny = y;
+          if (vy < 0) { vy = -vy * 0.25; vx *= 0.55; vz *= 0.55; if (vy < 0.6) vy = 0; } else vy = 0;
+        } else { // mur
+          nx = x; nz = z;
+          vx = -vx * 0.3; vz = -vz * 0.3;
+          if (world.isSolidAt(x, ny, z)) { ny = y; vy = vy < 0 ? -vy * 0.25 : 0; }
+        }
+      }
+      if ((f & FLAG.WATER_ONLY) && this.inWater && !this.inWater(nx, ny, nz)) { this.kill(i); continue; }
+      position[p] = nx; position[p + 1] = ny; position[p + 2] = nz;
+      velocity[p] = vx; velocity[p + 1] = vy; velocity[p + 2] = vz;
+      const u = life[i] / maxLife[i]; // 1 à la naissance, 0 à la mort
+      color[i * 4 + 3] = (f & FLAG.FADE) ? alpha[i] * Math.min(1, u * 2.5) : alpha[i];
+      let s = size[i] * (1 + grow[i] * (1 - u));
+      if (f & FLAG.SHRINK) s *= Math.min(1, u * 3);
+      info[i * 2] = s;
+    }
+  }
+}
+
+const VERTEX = /* glsl */ `
+  attribute vec4 pColor;
+  attribute vec2 pInfo;
+  uniform float uScale;
+  varying vec4 vColor;
+  varying float vShape;
+  #include <fog_pars_vertex>
+  void main() {
+    vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+    gl_Position = projectionMatrix * mvPosition;
+    gl_PointSize = clamp(pInfo.x * uScale / max(0.05, -mvPosition.z), 1.0, 256.0);
+    vColor = pColor;
+    vShape = pInfo.y;
+    #include <fog_vertex>
+  }
+`;
+
+const FRAGMENT = /* glsl */ `
+  varying vec4 vColor;
+  varying float vShape;
+  #include <fog_pars_fragment>
+  void main() {
+    vec2 p = gl_PointCoord * 2.0 - 1.0;
+    vec3 rgb = vColor.rgb;
+    float a = vColor.a;
+    if (vShape < 0.5) {
+      // Éclat carré, bord légèrement assombri pour le relief.
+      rgb *= 1.0 - 0.18 * step(0.6, max(abs(p.x), abs(p.y)));
+    } else if (vShape < 1.5) {
+      a *= smoothstep(1.0, 0.25, length(p)); // fumée : rond flou
+    } else if (vShape < 2.5) {
+      // Cœur : courbe implicite (x² + y² − 1)³ − x² y³ < 0.
+      vec2 h = vec2(p.x * 1.25, -p.y * 1.25 + 0.25);
+      float v = pow(h.x * h.x + h.y * h.y - 1.0, 3.0) - h.x * h.x * h.y * h.y * h.y;
+      if (v > 0.0) discard;
+      rgb *= 0.8 + 0.4 * smoothstep(0.6, -0.4, p.y + p.x);
+    } else if (vShape < 3.5) {
+      // Bulle : anneau clair et reflet.
+      float d = length(p);
+      float ring = smoothstep(1.0, 0.86, d) * (0.25 + 0.75 * smoothstep(0.5, 0.82, d));
+      float shine = smoothstep(0.3, 0.0, length(p - vec2(-0.35, -0.35)));
+      a *= max(ring, shine);
+    } else {
+      float d = max(0.0, 1.0 - length(p)); // lueur : cœur très clair qui déclenche le bloom
+      a *= d;
+      rgb *= 1.0 + 2.0 * d * d;
+    }
+    if (a < 0.02) discard;
+    gl_FragColor = vec4(rgb, a);
+    #include <fog_fragment>
+  }
+`;
+
+const rnd = (a, b) => a + Math.random() * (b - a);
+const GRAVITY = 20;
+
+export class ParticleSystem {
+  /**
+   * @param scene  scène Three.js (peut être null : simulation seule)
+   * @param world  { isSolidAt, getBlock, getSkyLight, getBlockLight }
+   * @param cycle  { daylight } pour assombrir les éclats la nuit
+   */
+  constructor({ scene = null, world = null, cycle = null, capacity = DEFAULT_CAPACITY } = {}) {
+    this.world = world;
+    this.cycle = cycle;
+    this.pool = new ParticlePool(capacity);
+    this.enabled = true;
+    this.pool.inWater = (x, y, z) => {
+      if (!world?.getBlock) return false;
+      const def = BLOCK_DEFS[world.getBlock(Math.floor(x), Math.floor(y), Math.floor(z))];
+      return def !== undefined && def.layer === 'liquid';
+    };
+
+    const geometry = new THREE.BufferGeometry();
+    this.attributes = {
+      position: new THREE.BufferAttribute(this.pool.position, 3),
+      pColor: new THREE.BufferAttribute(this.pool.color, 4),
+      pInfo: new THREE.BufferAttribute(this.pool.info, 2),
+    };
+    for (const [name, attribute] of Object.entries(this.attributes)) {
+      attribute.setUsage(THREE.DynamicDrawUsage);
+      geometry.setAttribute(name, attribute);
+    }
+    geometry.setDrawRange(0, 0);
+    this.material = new THREE.ShaderMaterial({
+      uniforms: THREE.UniformsUtils.merge([THREE.UniformsLib.fog, { uScale: { value: 500 } }]),
+      vertexShader: VERTEX,
+      fragmentShader: FRAGMENT,
+      transparent: true,
+      depthWrite: false,
+      fog: true,
+    });
+    this.points = new THREE.Points(geometry, this.material);
+    this.points.frustumCulled = false; // les particules sont partout autour du joueur
+    this.points.renderOrder = 10;      // après l'eau et les nuages
+    this.points.name = 'particules';
+    const size = new THREE.Vector2();
+    this.points.onBeforeRender = (renderer, _scene, camera) => {
+      // Taille à l'écran : un point de 1 bloc à 1 bloc de distance occupe uScale pixels.
+      const target = renderer.getRenderTarget();
+      const height = target ? target.height : renderer.getDrawingBufferSize(size).y;
+      this.material.uniforms.uScale.value = height / (2 * Math.tan((camera.fov * Math.PI) / 360));
+    };
+    scene?.add(this.points);
+
+    // Accumulateurs des émetteurs continus (torches, bulles, lave).
+    this.acc = { bubbles: 0, lava: 0 };
+    this.frame = 0;
+  }
+
+  get count() { return this.pool.count; }
+
+  /** Luminosité (0..1) à un endroit : lumière du ciel selon l'heure, ou lumière des blocs. */
+  lightAt(x, y, z) {
+    const w = this.world;
+    if (!w?.getSkyLight) return 1;
+    const bx = Math.floor(x), by = Math.floor(y), bz = Math.floor(z);
+    const day = this.cycle ? 0.22 + 0.78 * this.cycle.daylight : 1;
+    const l = Math.max((w.getSkyLight(bx, by, bz) / 15) * day, w.getBlockLight(bx, by, bz) / 15);
+    return 0.1 + 0.9 * l * Math.sqrt(l);
+  }
+
+  /** Un éclat aux couleurs du bloc `num` (dessus ou côté, avec une légère variation). */
+  chip(num, x, y, z, vx, vy, vz, light, size, life, flags = FLAG.COLLIDE | FLAG.SHRINK) {
+    const def = BLOCK_DEFS[num];
+    if (!def) return;
+    const c = Math.random() < 0.35 ? def.top : def.side;
+    const k = light * rnd(0.78, 1.08);
+    this.pool.spawn(x, y, z, vx, vy, vz, life, size, c[0] * k, c[1] * k, c[2] * k, 1, SHAPE.SQUARE, GRAVITY, 0.6, flags);
+  }
+
+  /** Casse d'un bloc : gerbe d'éclats partant de tout son volume. */
+  blockBreak(x, y, z, num, count = 26) {
+    const light = this.lightAt(x, y, z);
+    for (let i = 0; i < count; i++) {
+      const ox = Math.random(), oy = Math.random(), oz = Math.random();
+      this.chip(num, x + ox, y + oy, z + oz,
+        (ox - 0.5) * 3 + rnd(-0.6, 0.6), (oy - 0.5) * 2 + rnd(1, 3), (oz - 0.5) * 3 + rnd(-0.6, 0.6),
+        light, rnd(0.07, 0.15), rnd(0.5, 1.1));
+    }
+  }
+
+  /** Coup de pioche : quelques miettes sur la face tournée vers (cx, cy, cz). */
+  blockHit(x, y, z, num, cx, cy, cz, count = 4) {
+    let dx = cx - (x + 0.5), dy = cy - (y + 0.5), dz = cz - (z + 0.5);
+    const m = Math.max(Math.abs(dx), Math.abs(dy), Math.abs(dz)) || 1;
+    dx /= m; dy /= m; dz /= m; // point de la surface du cube en direction du joueur
+    const light = this.lightAt(x + 0.5 + dx * 0.7, y + 0.5 + dy * 0.7, z + 0.5 + dz * 0.7);
+    for (let i = 0; i < count; i++) {
+      // Dispersion sur la face : seulement le long des axes qui ne sont pas la normale.
+      const jx = Math.abs(dx) === 1 ? 0 : rnd(-0.3, 0.3), jy = Math.abs(dy) === 1 ? 0 : rnd(-0.3, 0.3), jz = Math.abs(dz) === 1 ? 0 : rnd(-0.3, 0.3);
+      this.chip(num,
+        x + 0.5 + Math.max(-0.5, Math.min(0.5, dx * 0.5 + jx)) + dx * 0.04,
+        y + 0.5 + Math.max(-0.5, Math.min(0.5, dy * 0.5 + jy)) + dy * 0.04,
+        z + 0.5 + Math.max(-0.5, Math.min(0.5, dz * 0.5 + jz)) + dz * 0.04,
+        dx * rnd(0.3, 1.4) + rnd(-0.7, 0.7), dy * rnd(0.3, 1.2) + rnd(0.3, 1.8), dz * rnd(0.3, 1.4) + rnd(-0.7, 0.7),
+        light, rnd(0.05, 0.1), rnd(0.3, 0.6));
+    }
+  }
+
+  /** Poussière soulevée au sol (sprint, atterrissage), aux couleurs du bloc sous les pieds. */
+  dust(x, y, z, num, count, spread = 1.2) {
+    const light = this.lightAt(x, y + 0.2, z);
+    for (let i = 0; i < count; i++) {
+      const a = Math.random() * Math.PI * 2, s = rnd(0.3, spread);
+      this.chip(num, x + Math.cos(a) * 0.25, y + 0.05, z + Math.sin(a) * 0.25,
+        Math.cos(a) * s, rnd(0.6, 1.8), Math.sin(a) * s, light, rnd(0.05, 0.09), rnd(0.25, 0.5));
+    }
+  }
+
+  /** Éclaboussure : gouttes projetées en couronne et quelques bulles. */
+  splash(x, y, z, count = 26) {
+    const light = this.lightAt(x, y + 1, z);
+    for (let i = 0; i < count; i++) {
+      const a = Math.random() * Math.PI * 2, s = rnd(0.5, 2.4);
+      const k = light * rnd(0.85, 1.1);
+      this.pool.spawn(x + Math.cos(a) * 0.3, y + 0.1, z + Math.sin(a) * 0.3, Math.cos(a) * s, rnd(2, 5), Math.sin(a) * s,
+        rnd(0.4, 0.8), rnd(0.05, 0.09), 0.62 * k, 0.8 * k, 1.0 * k, 0.85, SHAPE.SQUARE, GRAVITY, 0.3, FLAG.SHRINK);
+    }
+    for (let i = 0; i < 8; i++) this.bubble(x + rnd(-0.4, 0.4), y - rnd(0.2, 1), z + rnd(-0.4, 0.4));
+  }
+
+  /** Bulle qui monte et disparaît en sortant de l'eau. */
+  bubble(x, y, z) {
+    this.pool.spawn(x, y, z, rnd(-0.1, 0.1), rnd(0.5, 1.1), rnd(-0.1, 0.1), rnd(1.2, 2.6), rnd(0.05, 0.11),
+      0.85, 0.93, 1, 0.8, SHAPE.BUBBLE, 0, 0, FLAG.WATER_ONLY | FLAG.FADE);
+  }
+
+  /** Volute de fumée grise qui monte, grossit et s'efface. */
+  smoke(x, y, z, shade = 0.3, size = 0.16, life = 1.3, spread = 0.1) {
+    const s = shade * rnd(0.7, 1.2);
+    this.pool.spawn(x, y, z, rnd(-spread, spread), rnd(0.3, 0.6), rnd(-spread, spread), life * rnd(0.8, 1.2), size,
+      s, s, s, 0.55, SHAPE.SOFT, -0.3, 0.8, FLAG.FADE, 1.6);
+  }
+
+  /** Étincelle lumineuse (torche, lave, explosion). */
+  spark(x, y, z, vx, vy, vz, life = 0.5, size = 0.07, gravity = 4) {
+    this.pool.spawn(x, y, z, vx, vy, vz, life, size, 1.0, rnd(0.45, 0.75), 0.15, 1, SHAPE.GLOW, gravity, 0.5, FLAG.FADE | FLAG.SHRINK);
+  }
+
+  /** Cœurs au-dessus d'une créature (reproduction). */
+  hearts(x, y, z, count = 7) {
+    for (let i = 0; i < count; i++) {
+      this.pool.spawn(x + rnd(-0.5, 0.5), y + rnd(0, 0.6), z + rnd(-0.5, 0.5), rnd(-0.1, 0.1), rnd(0.4, 0.9), rnd(-0.1, 0.1),
+        rnd(0.9, 1.5), rnd(0.2, 0.28), 0.95, 0.16, 0.22, 1, SHAPE.HEART, 0, 0.6, FLAG.FADE);
+    }
+  }
+
+  /** Explosion : boule de fumée, éclair clair et gerbe d'étincelles. */
+  explosion(x, y, z, power = 4) {
+    const r = Math.min(4, 0.6 + power * 0.35);
+    const n = Math.min(90, Math.round(18 + power * 9));
+    for (let i = 0; i < n; i++) {
+      // Direction uniforme sur la sphère.
+      const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u);
+      const dx = h * Math.cos(a), dy = u, dz = h * Math.sin(a);
+      const d = r * Math.cbrt(Math.random()) * 0.6;
+      const shade = i % 5 === 0 ? rnd(0.75, 1) : rnd(0.12, 0.42); // quelques volutes claires dans la fumée sombre
+      this.pool.spawn(x + dx * d, y + dy * d, z + dz * d, dx * rnd(0.6, 2.4), dy * rnd(0.6, 2.4) + 0.5, dz * rnd(0.6, 2.4),
+        rnd(1.0, 2.2), rnd(0.5, 1.0) * (0.6 + r * 0.25), shade, shade, shade * 0.98, 0.6, SHAPE.SOFT, -0.5, 1.4, FLAG.FADE, 1.2);
+    }
+    for (let i = 0; i < n * 0.5; i++) {
+      const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u);
+      const s = rnd(4, 11);
+      this.spark(x, y, z, h * Math.cos(a) * s, u * s + 2, h * Math.sin(a) * s, rnd(0.4, 0.9), rnd(0.1, 0.2), 12);
+    }
+  }
+
+  /** Créature blessée : éclats rouge sombre. */
+  mobHurt(x, y, z, count = 9) {
+    const light = this.lightAt(x, y, z);
+    for (let i = 0; i < count; i++) {
+      const k = light * rnd(0.7, 1.1);
+      this.pool.spawn(x + rnd(-0.25, 0.25), y + rnd(-0.2, 0.3), z + rnd(-0.25, 0.25), rnd(-1.6, 1.6), rnd(0.8, 2.8), rnd(-1.6, 1.6),
+        rnd(0.3, 0.6), rnd(0.05, 0.09), 0.7 * k, 0.07 * k, 0.07 * k, 1, SHAPE.SQUARE, GRAVITY, 0.5, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+  }
+
+  /** Créature morte : nuage blanc qui se dissipe. */
+  mobDeath(x, y, z, count = 18) {
+    const light = 0.35 + 0.65 * this.lightAt(x, y, z);
+    for (let i = 0; i < count; i++) {
+      const s = light * rnd(0.8, 1);
+      this.pool.spawn(x + rnd(-0.45, 0.45), y + rnd(-0.4, 0.5), z + rnd(-0.45, 0.45), rnd(-0.5, 0.5), rnd(0.1, 0.8), rnd(-0.5, 0.5),
+        rnd(0.6, 1.2), rnd(0.2, 0.34), s, s, s, 0.75, SHAPE.SOFT, -0.2, 1.2, FLAG.FADE, 0.8);
+    }
+  }
+
+  /**
+   * Émetteurs continus : fumée et étincelles des torches, bulles autour du joueur sous l'eau,
+   * braises au-dessus de la lave.
+   * @param around Surroundings (src/audio/surroundings.js) ou null
+   * @param eye    position de la caméra
+   */
+  emitAmbient(dt, around, eye, headInWater) {
+    if (around) {
+      const t = around.torches;
+      for (let i = 0; i < around.torchCount; i++) {
+        const x = t[i * 3], y = t[i * 3 + 1] + 0.22, z = t[i * 3 + 2];
+        if (Math.random() < dt * 1.3) this.smoke(x + rnd(-0.03, 0.03), y, z + rnd(-0.03, 0.03), 0.28, 0.09, 1.1, 0.04);
+        if (Math.random() < dt * 0.9) this.spark(x, y - 0.05, z, rnd(-0.25, 0.25), rnd(0.4, 1), rnd(-0.25, 0.25), rnd(0.3, 0.6), 0.05, 1.5);
+      }
+      if (around.lavaCount > 0 && around.lava.distance < 14) {
+        this.acc.lava += dt * Math.min(4, 0.6 + around.lavaCount * 0.05);
+        while (this.acc.lava >= 1) {
+          this.acc.lava -= 1;
+          const l = around.lava;
+          this.spark(l.x + rnd(-0.5, 0.5), l.y + 0.45, l.z + rnd(-0.5, 0.5), rnd(-0.6, 0.6), rnd(1.5, 4), rnd(-0.6, 0.6), rnd(0.5, 1.1), rnd(0.06, 0.11), 7);
+        }
+      }
+    }
+    if (headInWater) {
+      this.acc.bubbles += dt * 7;
+      while (this.acc.bubbles >= 1) {
+        this.acc.bubbles -= 1;
+        this.bubble(eye.x + rnd(-4, 4), eye.y + rnd(-2.5, 1), eye.z + rnd(-4, 4));
+      }
+    } else this.acc.bubbles = 0;
+  }
+
+  /** À appeler chaque image, après les émissions. */
+  update(dt) {
+    const pool = this.pool;
+    this.frame++;
+    pool.update(Math.min(dt, 0.1), this.world?.isSolidAt ? this.world : null);
+    const n = pool.count;
+    this.points.geometry.setDrawRange(0, n);
+    this.points.visible = this.enabled && n > 0;
+    if (n > 0) {
+      const { position, pColor, pInfo } = this.attributes;
+      position.clearUpdateRanges(); position.addUpdateRange(0, n * 3); position.needsUpdate = true;
+      pColor.clearUpdateRanges(); pColor.addUpdateRange(0, n * 4); pColor.needsUpdate = true;
+      pInfo.clearUpdateRanges(); pInfo.addUpdateRange(0, n * 2); pInfo.needsUpdate = true;
+    }
+  }
+
+  dispose() {
+    this.points.parent?.remove(this.points);
+    this.points.geometry.dispose();
+    this.material.dispose();
+  }
+}
+
+/**
+ * Abonne le système de particules aux événements du jeu. Retourne une fonction de désabonnement.
+ * @param ctx { camera } pour orienter les miettes de minage et placer les miettes de repas
+ */
+export function bindParticleEvents(events, particles, { camera = null } = {}) {
+  const dir = new THREE.Vector3();
+  let burst = 0; // éclats déjà émis pendant cette image par des casses « non joueur » (explosion)
+  let burstFrame = -1;
+  const off = [
+    events.on('block:break', (e) => {
+      if (e.by === 'player' || e.by === undefined) { particles.blockBreak(e.x, e.y, e.z, e.num); return; }
+      // Explosion, physique… : beaucoup de blocs d'un coup, donc peu d'éclats chacun et un plafond par image.
+      if (burstFrame !== particles.frame) { burstFrame = particles.frame; burst = 0; }
+      if (burst >= 240) return;
+      burst += 6;
+      particles.blockBreak(e.x, e.y, e.z, e.num, 6);
+    }),
+    events.on('block:hit', (e) => {
+      const c = camera?.position;
+      if (c) particles.blockHit(e.x, e.y, e.z, e.num, c.x, c.y, c.z);
+      else particles.blockHit(e.x, e.y, e.z, e.num, e.x + 0.5, e.y + 2, e.z + 0.5);
+    }),
+    events.on('player:step', (e) => { if (e.sprint && e.num) particles.dust(e.x, e.y, e.z, e.num, 3, 0.8); }),
+    events.on('player:land', (e) => { if (e.fall > 1.5 && e.num) particles.dust(e.x, e.y, e.z, e.num, Math.min(22, Math.round(e.fall * 3)), 1.8); }),
+    events.on('player:splash', (e) => particles.splash(e.x, Math.floor(e.y) + 0.9, e.z)),
+    events.on('player:eat', () => {
+      if (!camera) return;
+      camera.getWorldDirection(dir);
+      const p = camera.position;
+      for (let i = 0; i < 6; i++) {
+        particles.pool.spawn(p.x + dir.x * 0.45, p.y - 0.22 + dir.y * 0.45, p.z + dir.z * 0.45, rnd(-0.6, 0.6), rnd(0.2, 1.2), rnd(-0.6, 0.6),
+          rnd(0.25, 0.45), rnd(0.025, 0.045), 0.8, 0.62, 0.36, 1, SHAPE.SQUARE, GRAVITY, 0.5, FLAG.SHRINK);
+      }
+    }),
+    events.on('explosion', (e) => particles.explosion(e.x, e.y, e.z, e.power ?? 4)),
+    events.on('mob:hurt', (e) => particles.mobHurt(e.x, e.y + mobMid(e), e.z)),
+    events.on('mob:death', (e) => particles.mobDeath(e.x, e.y + mobMid(e), e.z)),
+    events.on('mob:breed', (e) => particles.hearts(e.x, e.y + mobMid(e) * 2 + 0.2, e.z)),
+  ];
+  return () => off.forEach((fn) => fn());
+}
+
+/** Mi-hauteur de la créature d'un événement (les positions publiées sont aux pieds). */
+function mobMid(e) {
+  const h = e.mob?.spec?.height ?? e.mob?.body?.height ?? e.mob?.height ?? 1;
+  return h * 0.5;
+}
