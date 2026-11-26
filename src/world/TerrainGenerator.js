@@ -1,7 +1,7 @@
 import { SimplexNoise, hash2D, mulberry32 } from './noise.js';
 import { BLOCK } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y, SEA_LEVEL, blockIndex } from './constants.js';
-import { BIOMES, B } from './features/biomes.js';
+import { BIOMES, B, BIOME_NAMES_FR } from './features/biomes.js';
 import { placeTrees } from './features/treePlacement.js';
 import { placeVegetation, decorateCaves } from './features/vegetation.js';
 import { Structures } from './structures/index.js';
@@ -90,7 +90,7 @@ const CAVE_STEP_Y = 8;
 const GX = S / CAVE_STEP_XZ + 1;          // 5
 const GY = H / CAVE_STEP_Y + 1;           // 49
 
-export { BIOMES, B };
+export { BIOMES, B, BIOME_NAMES_FR };
 
 export class TerrainGenerator {
   constructor(seed = 1337) {
@@ -203,8 +203,8 @@ export class TerrainGenerator {
       if (hu > 0.12) return B.JUNGLE;
       return w > -0.1 ? B.FORET : B.PLAINES;
     }
-    if (hu < -0.12) return w > 0.1 ? B.PLAINES_FLEURIES : B.PLAINES;
-    if (hu < 0.14) return w > 0.22 ? B.BOSQUET_CERISIERS : w < -0.15 ? B.FORET_BOULEAUX : B.FORET;
+    if (hu < -0.28) return w > 0.1 ? B.PLAINES_FLEURIES : B.PLAINES;
+    if (hu < 0.14) return w > 0.25 ? B.BOSQUET_CERISIERS : w < -0.2 ? B.FORET_BOULEAUX : B.FORET;
     return w > 0.3 ? B.BOSQUET_CERISIERS : w < -0.22 ? B.FORET_BOULEAUX : B.FORET_SOMBRE;
   }
 
