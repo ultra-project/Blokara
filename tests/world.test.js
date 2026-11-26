@@ -89,14 +89,19 @@ test('maillage : un bloc isolé donne 6 faces', () => {
   assert.equal(mesh.water.idx.length, 0);
 });
 
-test('performance : génération d\'un chunk', () => {
+test('performance : génération d\'un chunk (≤ 8 ms en moyenne)', () => {
   const gen = new TerrainGenerator(11);
   const d = new Uint16Array(SIZE);
+  // Échauffement : les premiers chunks mesurent surtout la compilation JIT, pas la génération.
+  for (let i = 0; i < 8; i++) gen.fillChunk(-100 - i, 50, d);
+  // Chunks dispersés (aucun cache de structure partagé) puis un bloc de chunks voisins (cas du jeu).
   const t0 = performance.now();
-  for (let i = 0; i < 20; i++) gen.fillChunk(i, i, d);
-  const ms = (performance.now() - t0) / 20;
+  let n = 0;
+  for (let i = 0; i < 30; i++, n++) gen.fillChunk(i * 3, i * 2 - 30, d);
+  for (let x = 0; x < 6; x++) for (let z = 0; z < 5; z++, n++) gen.fillChunk(200 + x, 40 + z, d);
+  const ms = (performance.now() - t0) / n;
   console.log(`  génération : ${ms.toFixed(1)} ms/chunk`);
-  assert.ok(ms < 50);
+  assert.ok(ms < 8, `${ms.toFixed(1)} ms/chunk`);
 });
 
 test('biomes enneigés : aucun arbre, 3 blocs de neige en surface', () => {
