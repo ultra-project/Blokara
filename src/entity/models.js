@@ -203,40 +203,50 @@ function cochon() {
   };
 }
 
-function mouton() {
-  const wool = rgb(0xf6f1e4), face = rgb(0x363030), muzzle = rgb(0x5a504c), hoof = rgb(0x1c1818);
+/** Couleurs de laine des moutons (clé de robe -> [laine, ombre]). */
+export const WOOL_COLORS = {
+  blanche: 0xf6f1e4, gris_clair: 0xb4b2aa, grise: 0x5e5e62, noire: 0x2a2628, marron: 0x76502e, rose: 0xf2aac2,
+};
+
+function mouton(key = '') {
+  const [color, state] = key.split('+');
+  const sheared = state === 'tondu';
+  const wool = rgb(WOOL_COLORS[color] ?? WOOL_COLORS.blanche), face = rgb(0x363030), muzzle = rgb(0x5a504c), hoof = rgb(0x1c1818);
+  const skin = rgb(0xd8c4a8);
   const fleece = (p) => {
+    if (sheared) return mul(skin, vnoise(p.mx * 9, p.my * 9, p.mz * 9, 31) > 0.6 ? 0.94 : 1); // peau rase
     // Boucles : petites taches claires et sombres.
     const n = vnoise(p.mx * 9, p.my * 9, p.mz * 9, 31);
     return mul(wool, n > 0.62 ? 1.0 : n < 0.36 ? 0.86 : 0.94);
   };
   const legSpec = { size: [0.16, 0.5, 0.16], center: [0, -0.25, 0], paint: (p) => (p.y < -0.18 ? hoof : p.y > 0.12 ? fleece(p) : face) };
-  return {
-    kind: 'quad', density: 16, legSwing: 0.65,
-    parts: [
-      { name: 'body', size: [0.8, 0.68, 1.12], pivot: [0, 0.8, 0], paint: fleece },
-      { name: 'tuft1', parent: 'body', size: [0.56, 0.1, 0.8], pivot: [0, 0.38, -0.02], paint: fleece },
-      { name: 'tuft2', parent: 'body', size: [0.9, 0.4, 0.86], pivot: [0, 0.02, -0.02], paint: fleece },
-      {
-        name: 'head', size: [0.36, 0.4, 0.4], pivot: [0, 0.98, 0.52], center: [0, 0, 0.2],
-        paint: (p) => {
-          if (p.face === 'pz') {
-            if (p.j === 2 && (p.i === 0 || p.i === p.W - 1)) return rgb(0xe8b040);
-            if (p.j >= 4) return p.j === 5 && (p.i === 2 || p.i === 3) ? rgb(0x1c1818) : muzzle;
-          }
-          return face;
-        },
+  const parts = [
+    { name: 'body', size: sheared ? [0.66, 0.56, 1.0] : [0.8, 0.68, 1.12], pivot: [0, 0.8, 0], paint: fleece },
+    {
+      name: 'head', size: [0.36, 0.4, 0.4], pivot: [0, 0.98, 0.52], center: [0, 0, 0.2],
+      paint: (p) => {
+        if (p.face === 'pz') {
+          if (p.j === 2 && (p.i === 0 || p.i === p.W - 1)) return rgb(0xe8b040);
+          if (p.j >= 4) return p.j === 5 && (p.i === 2 || p.i === 3) ? rgb(0x1c1818) : muzzle;
+        }
+        return face;
       },
-      { name: 'cap', parent: 'head', size: [0.42, 0.16, 0.34], pivot: [0, 0.2, 0.12], paint: fleece },
-      { name: 'earL', parent: 'head', geo: 'ear', size: [0.16, 0.08, 0.06], pivot: [0.18, 0.06, 0.1], center: [0.08, 0, 0], rot: [0, 0, -0.5], paint: () => face },
-      { name: 'earR', parent: 'head', geo: 'ear', size: [0.16, 0.08, 0.06], pivot: [-0.18, 0.06, 0.1], center: [-0.08, 0, 0], rot: [0, 0, 0.5] },
-      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.22, 0.5, 0.38] },
-      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.22, 0.5, 0.38] },
-      { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.22, 0.5, -0.38] },
-      { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.22, 0.5, -0.38] },
-      { name: 'tail', size: [0.16, 0.2, 0.1], pivot: [0, 0.98, -0.58], center: [0, -0.06, 0], paint: fleece },
-    ],
-  };
+    },
+    { name: 'earL', parent: 'head', geo: 'ear', size: [0.16, 0.08, 0.06], pivot: [0.18, 0.06, 0.1], center: [0.08, 0, 0], rot: [0, 0, -0.5], paint: () => face },
+    { name: 'earR', parent: 'head', geo: 'ear', size: [0.16, 0.08, 0.06], pivot: [-0.18, 0.06, 0.1], center: [-0.08, 0, 0], rot: [0, 0, 0.5] },
+    { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.22, 0.5, 0.38] },
+    { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.22, 0.5, 0.38] },
+    { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.22, 0.5, -0.38] },
+    { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.22, 0.5, -0.38] },
+    { name: 'tail', size: [0.16, 0.2, 0.1], pivot: [0, 0.98, sheared ? -0.52 : -0.58], center: [0, -0.06, 0], paint: fleece },
+  ];
+  if (!sheared) {
+    parts.splice(1, 0,
+      { name: 'tuft1', parent: 'body', size: [0.56, 0.1, 0.8], pivot: [0, 0.38, -0.02], paint: fleece },
+      { name: 'tuft2', parent: 'body', size: [0.9, 0.4, 0.86], pivot: [0, 0.02, -0.02], paint: fleece });
+    parts.splice(4, 0, { name: 'cap', parent: 'head', size: [0.42, 0.16, 0.34], pivot: [0, 0.2, 0.12], paint: fleece });
+  }
+  return { kind: 'quad', density: 16, legSwing: 0.65, parts };
 }
 
 function poulet() {
@@ -375,6 +385,416 @@ function squelette() {
   };
 }
 
+// --- Nouvelles créatures (jalon 3) -------------------------------------------------
+
+/** Yeux sur la face avant : `rows` lignes (depuis le haut), colonnes à `inset` pixels des bords. */
+const eyes = (p, row, inset, color, rows = 1) => p.face === 'pz' && p.j >= row && p.j < row + rows
+  && (p.i === inset || p.i === p.W - 1 - inset) ? color : null;
+
+const RABBIT_COATS = {
+  brun: [0x8a6440, 0xb89070], creme: [0xd8c39a, 0xf0e2c4], gris: [0x8c8a86, 0xbcb8b2],
+  noir: [0x2e2a28, 0x5a5450], pie: [0xf2efe8, 0x2e2a28], blanc: [0xf2f0ea, 0xfaf8f4],
+};
+
+function lapin(key = 'brun') {
+  const [a, b] = RABBIT_COATS[key] ?? RABBIT_COATS.brun;
+  const main = rgb(a), light = rgb(b), white = rgb(0xf6f2ec), pink = rgb(0xe8a0a8);
+  const coat = key === 'pie'
+    ? (p) => (vnoise(p.mx * 6 + 3, p.my * 6, p.mz * 6, 81) > 0.62 ? light : main)
+    : (p) => (p.my < 0.16 || (p.face === 'pz' && p.my < 0.3) ? mix(main, light, 0.7) : main);
+  return {
+    kind: 'rabbit', density: 32, legSwing: 0.5,
+    parts: [
+      { name: 'body', size: [0.28, 0.24, 0.4], pivot: [0, 0.22, -0.02], rot: [-0.12, 0, 0], paint: coat },
+      {
+        name: 'head', size: [0.22, 0.2, 0.2], pivot: [0, 0.3, 0.16], center: [0, 0.04, 0.08],
+        paint: (p) => eyes(p, 2, 1, rgb(0x141010)) ?? (p.face === 'pz' && p.j === 4 && Math.abs(p.x) < 0.03 ? pink : coat(p)),
+      },
+      { name: 'earL', parent: 'head', geo: 'ear', size: [0.06, 0.22, 0.035], pivot: [0.05, 0.13, 0.03], center: [0, 0.11, 0], rot: [-0.25, 0, -0.12], paint: (p) => (p.face === 'pz' && Math.abs(p.y) < 0.08 ? pink : main) },
+      { name: 'earR', parent: 'head', geo: 'ear', size: [0.06, 0.22, 0.035], pivot: [-0.05, 0.13, 0.03], center: [0, 0.11, 0], rot: [-0.25, 0, 0.12] },
+      { name: 'tail', size: [0.1, 0.1, 0.08], pivot: [0, 0.28, -0.24], paint: () => white },
+      { name: 'legFL', geo: 'leg', size: [0.05, 0.14, 0.05], pivot: [0.07, 0.13, 0.12], center: [0, -0.065, 0], paint: (p) => (p.y < -0.04 ? light : main) },
+      { name: 'legFR', geo: 'leg', size: [0.05, 0.14, 0.05], pivot: [-0.07, 0.13, 0.12], center: [0, -0.065, 0] },
+      { name: 'legBL', geo: 'haunch', size: [0.08, 0.12, 0.2], pivot: [0.12, 0.12, -0.12], center: [0, -0.06, 0.03], paint: (p) => (p.y < -0.03 ? light : main) },
+      { name: 'legBR', geo: 'haunch', size: [0.08, 0.12, 0.2], pivot: [-0.12, 0.12, -0.12], center: [0, -0.06, 0.03] },
+    ],
+  };
+}
+
+function chevre() {
+  const coat = rgb(0xe2dac8), shade = rgb(0xb8ae98), stripe = rgb(0x8a7c66), horn = rgb(0x6a7280), hoof = rgb(0x3a3430);
+  const fleece = (p) => {
+    if (Math.abs(p.mx) < 0.06 && p.my > 0.98) return stripe;           // raie dorsale
+    const n = vnoise(p.mx * 8, p.my * 8, p.mz * 8, 91);
+    return p.my < 0.62 && n > 0.4 ? shade : mul(coat, n > 0.7 ? 0.92 : 1); // franges du ventre
+  };
+  const legSpec = { size: [0.13, 0.54, 0.13], center: [0, -0.27, 0], paint: (p) => (p.y < -0.2 ? hoof : mix(coat, shade, 0.4)) };
+  const hornPaint = (p) => mul(horn, 0.85 + 0.3 * ((Math.round(p.my * 30) % 2)));
+  return {
+    kind: 'quad', density: 16, legSwing: 0.6,
+    parts: [
+      { name: 'body', size: [0.5, 0.5, 0.86], pivot: [0, 0.8, 0], paint: fleece },
+      {
+        name: 'head', size: [0.28, 0.3, 0.34], pivot: [0, 1.02, 0.42], center: [0, 0.02, 0.15],
+        paint: (p) => eyes(p, 1, 0, rgb(0xd8a020)) ?? coat,
+      },
+      { name: 'muzzle', parent: 'head', size: [0.2, 0.16, 0.12], pivot: [0, -0.06, 0.36], paint: (p) => (p.face === 'pz' && p.j === 0 && (p.i === 0 || p.i === p.W - 1) ? rgb(0x4a3a30) : shade) },
+      { name: 'beard', parent: 'head', size: [0.08, 0.18, 0.06], pivot: [0, -0.14, 0.32], center: [0, -0.08, 0], paint: () => stripe },
+      { name: 'hornL', parent: 'head', geo: 'horn', size: [0.07, 0.22, 0.07], pivot: [0.08, 0.15, 0.06], center: [0, 0.1, 0], rot: [-0.6, 0, -0.18], paint: hornPaint },
+      { name: 'hornR', parent: 'head', geo: 'horn', size: [0.07, 0.22, 0.07], pivot: [-0.08, 0.15, 0.06], center: [0, 0.1, 0], rot: [-0.6, 0, 0.18] },
+      { name: 'hornTipL', parent: 'hornL', geo: 'hornTip', size: [0.06, 0.16, 0.06], pivot: [0, 0.2, 0], center: [0, 0.07, 0], rot: [-0.9, 0, 0], paint: hornPaint },
+      { name: 'hornTipR', parent: 'hornR', geo: 'hornTip', size: [0.06, 0.16, 0.06], pivot: [0, 0.2, 0], center: [0, 0.07, 0], rot: [-0.9, 0, 0] },
+      { name: 'earL', parent: 'head', geo: 'ear', size: [0.14, 0.06, 0.05], pivot: [0.14, 0.06, 0.06], center: [0.07, 0, 0], rot: [0, 0, 0.3], paint: () => shade },
+      { name: 'earR', parent: 'head', geo: 'ear', size: [0.14, 0.06, 0.05], pivot: [-0.14, 0.06, 0.06], center: [-0.07, 0, 0], rot: [0, 0, -0.3] },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.15, 0.54, 0.3] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.15, 0.54, 0.3] },
+      { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.15, 0.54, -0.3] },
+      { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.15, 0.54, -0.3] },
+      { name: 'tail', size: [0.08, 0.14, 0.06], pivot: [0, 1.0, -0.44], center: [0, 0.05, 0], rot: [-0.5, 0, 0], paint: () => stripe },
+    ],
+  };
+}
+
+function renard() {
+  const fur = rgb(0xd2692e), dark = rgb(0xa04a22), white = rgb(0xf2ebe0), black = rgb(0x221a18);
+  const coat = (p) => (p.my < 0.36 && p.face !== 'py' ? white : vnoise(p.mx * 7, p.my * 7, p.mz * 7, 101) > 0.66 ? dark : fur);
+  const legSpec = { size: [0.08, 0.3, 0.08], center: [0, -0.15, 0], paint: (p) => (p.y < -0.02 ? black : fur) };
+  return {
+    kind: 'quad', density: 20, legSwing: 0.75,
+    parts: [
+      { name: 'body', size: [0.34, 0.28, 0.64], pivot: [0, 0.44, 0], paint: coat },
+      {
+        name: 'head', size: [0.32, 0.26, 0.26], pivot: [0, 0.5, 0.32], center: [0, 0.03, 0.11],
+        paint: (p) => eyes(p, 2, 1, rgb(0x1a1210)) ?? (p.y < -0.04 || (p.face === 'pz' && Math.abs(p.x) > 0.1 && p.y < 0.02) ? white : fur),
+      },
+      { name: 'snout', parent: 'head', size: [0.13, 0.1, 0.14], pivot: [0, -0.05, 0.3], paint: (p) => (p.face === 'pz' && p.j === 0 ? black : p.y < -0.01 ? white : fur) },
+      { name: 'earL', parent: 'head', geo: 'ear', size: [0.09, 0.13, 0.04], pivot: [0.09, 0.15, 0.06], center: [0, 0.06, 0], paint: (p) => (p.y > 0.03 ? black : p.face === 'pz' ? white : fur) },
+      { name: 'earR', parent: 'head', geo: 'ear', size: [0.09, 0.13, 0.04], pivot: [-0.09, 0.15, 0.06], center: [0, 0.06, 0] },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.1, 0.3, 0.22] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.1, 0.3, 0.22] },
+      { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.1, 0.3, -0.22] },
+      { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.1, 0.3, -0.22] },
+      { name: 'tail', size: [0.16, 0.16, 0.46], pivot: [0, 0.5, -0.3], center: [0, -0.02, -0.21], rot: [-0.35, 0, 0], paint: (p) => (p.z < -0.14 ? white : fur) },
+    ],
+  };
+}
+
+const PARROT_PLUMES = {
+  rouge: [0xd2302a, 0x2e5ad0, 0xf0c43a], bleu: [0x2e6ad8, 0xf0c43a, 0x2a2a6a],
+  vert: [0x3aa83a, 0xd8382c, 0x2e6ad8], jaune: [0xe8c030, 0x2ea0a0, 0xd8582c],
+};
+
+function perroquet(key = 'rouge') {
+  const [a, b, c] = (PARROT_PLUMES[key] ?? PARROT_PLUMES.rouge).map(rgb);
+  const beak = rgb(0x3a3636), feet = rgb(0x5a5450);
+  return {
+    kind: 'bird', density: 32, legSwing: 0.8,
+    parts: [
+      { name: 'body', size: [0.2, 0.3, 0.2], pivot: [0, 0.32, 0], rot: [0.3, 0, 0], paint: (p) => (p.face === 'pz' && p.y < 0 ? c : a) },
+      {
+        name: 'head', size: [0.18, 0.18, 0.2], pivot: [0, 0.48, 0.06], center: [0, 0.08, 0.02],
+        paint: (p) => {
+          if ((p.face === 'px' || p.face === 'nx') && p.j === 2 && p.z > 0.02) return rgb(0x0c0a0a);
+          if ((p.face === 'px' || p.face === 'nx') && p.j >= 1 && p.j <= 3 && p.z > -0.02) return rgb(0xf2f0ea);
+          return a;
+        },
+      },
+      { name: 'beak', parent: 'head', size: [0.07, 0.11, 0.09], pivot: [0, 0.06, 0.14], rot: [0.35, 0, 0], paint: () => beak },
+      { name: 'crest', parent: 'head', size: [0.04, 0.1, 0.12], pivot: [0, 0.2, -0.04], rot: [-0.5, 0, 0], paint: () => c },
+      { name: 'wingL', geo: 'wing', size: [0.04, 0.26, 0.16], pivot: [0.12, 0.44, -0.02], center: [0, -0.12, 0], paint: (p) => (p.y < -0.06 ? b : a) },
+      { name: 'wingR', geo: 'wing', size: [0.04, 0.26, 0.16], pivot: [-0.12, 0.44, -0.02], center: [0, -0.12, 0] },
+      { name: 'tail', size: [0.1, 0.32, 0.04], pivot: [0, 0.24, -0.1], center: [0, -0.14, 0], rot: [0.55, 0, 0], paint: (p) => (p.y < -0.06 ? b : a) },
+      { name: 'legL', geo: 'leg', size: [0.04, 0.12, 0.04], pivot: [0.05, 0.13, 0.02], center: [0, -0.06, 0], paint: () => feet },
+      { name: 'legR', geo: 'leg', size: [0.04, 0.12, 0.04], pivot: [-0.05, 0.13, 0.02], center: [0, -0.06, 0] },
+    ],
+  };
+}
+
+function tortue() {
+  const shell = rgb(0x4a7a3a), shellDark = rgb(0x2e5226), rim = rgb(0x6e5a32), skin = rgb(0x7aa266), belly = rgb(0xd8cc94);
+  const plates = (p) => {
+    // Écailles hexagonales approximées : un réseau décalé de lignes sombres.
+    const u = p.mx * 7, v = p.mz * 6 + (Math.floor(p.mx * 7) % 2) * 0.5;
+    return (u - Math.floor(u) < 0.14 || v - Math.floor(v) < 0.14) ? shellDark : shell;
+  };
+  const flipper = (p) => (hash(p.i, p.j, 3, 111) > 0.8 ? mul(skin, 0.85) : skin);
+  return {
+    kind: 'turtle', density: 16, legSwing: 0.5,
+    parts: [
+      { name: 'shell', size: [0.82, 0.2, 0.88], pivot: [0, 0.24, 0], paint: (p) => (p.face === 'py' ? plates(p) : p.face === 'ny' ? belly : rim) },
+      { name: 'dome', parent: 'shell', size: [0.6, 0.12, 0.66], pivot: [0, 0.16, -0.02], paint: plates },
+      {
+        name: 'head', size: [0.22, 0.18, 0.24], pivot: [0, 0.22, 0.42], center: [0, 0, 0.1],
+        paint: (p) => ((p.face === 'px' || p.face === 'nx') && p.j === 1 && p.z > 0.04 ? rgb(0x101010) : skin),
+      },
+      { name: 'legFL', geo: 'flipF', size: [0.28, 0.05, 0.14], pivot: [0.36, 0.14, 0.26], center: [0.13, 0, 0], paint: flipper },
+      { name: 'legFR', geo: 'flipF', size: [0.28, 0.05, 0.14], pivot: [-0.36, 0.14, 0.26], center: [-0.13, 0, 0] },
+      { name: 'legBL', geo: 'flipB', size: [0.18, 0.05, 0.14], pivot: [0.3, 0.14, -0.34], center: [0.08, 0, -0.02], paint: flipper },
+      { name: 'legBR', geo: 'flipB', size: [0.18, 0.05, 0.14], pivot: [-0.3, 0.14, -0.34], center: [-0.08, 0, -0.02] },
+    ],
+  };
+}
+
+function poisson() {
+  const back = rgb(0x4a6e6a), belly = rgb(0xe6dcc0), stripe = rgb(0xc8902e), fin = rgb(0x7a9890);
+  const scales = (p) => {
+    if (p.my < 0.1) return belly;
+    if (Math.abs(p.my - 0.15) < 0.025) return stripe;                     // ligne latérale ocre
+    return hash(Math.round(p.mx * 40), Math.round(p.my * 40), Math.round(p.mz * 40), 121) > 0.85 ? mul(back, 0.7) : back;
+  };
+  return {
+    kind: 'fish', density: 40,
+    parts: [
+      { name: 'body', size: [0.14, 0.22, 0.32], pivot: [0, 0.15, 0], paint: scales },
+      {
+        name: 'snout', size: [0.12, 0.17, 0.08], pivot: [0, 0.14, 0.2],
+        paint: (p) => ((p.face === 'px' || p.face === 'nx') && p.j === 2 && p.z < 0.01 ? rgb(0x0e0c0a) : scales(p)),
+      },
+      { name: 'tail', size: [0.02, 0.22, 0.14], pivot: [0, 0.15, -0.16], center: [0, 0, -0.07], paint: () => fin },
+      { name: 'dorsal', size: [0.02, 0.08, 0.16], pivot: [0, 0.29, -0.02], paint: () => fin },
+      { name: 'finL', geo: 'fin', size: [0.08, 0.02, 0.06], pivot: [0.07, 0.08, 0.06], center: [0.04, 0, 0], paint: () => fin },
+      { name: 'finR', geo: 'fin', size: [0.08, 0.02, 0.06], pivot: [-0.07, 0.08, 0.06], center: [-0.04, 0, 0] },
+    ],
+  };
+}
+
+function calmar() {
+  const mantle = rgb(0x2c3a6e), spot = rgb(0x5a4a96), inner = rgb(0x6a3a6e), eye = rgb(0xe8e0c8);
+  const skin = (p) => (vnoise(p.mx * 9, p.my * 9, p.mz * 9, 131) > 0.64 ? spot : mantle);
+  const parts = [
+    {
+      name: 'body', size: [0.5, 0.52, 0.5], pivot: [0, 0.46, 0],
+      paint: (p) => {
+        if ((p.face === 'px' || p.face === 'nx') && p.j >= 4 && p.j <= 5 && p.z > 0.05 && p.z < 0.16) {
+          return p.j === 5 ? rgb(0x101018) : eye;
+        }
+        return skin(p);
+      },
+    },
+  ];
+  for (let k = 0; k < 8; k++) {
+    const a = (k / 8) * Math.PI * 2;
+    const part = { name: `t${k}`, geo: 'tentacle', size: [0.08, 0.44, 0.08], pivot: [Math.sin(a) * 0.17, 0.22, Math.cos(a) * 0.17], center: [0, -0.22, 0], rot: [0.25, a + Math.PI, 0] };
+    if (k === 0) part.paint = (p) => (p.y < -0.12 ? inner : skin(p));
+    parts.push(part);
+  }
+  return { kind: 'squid', density: 20, parts };
+}
+
+function chauve_souris() {
+  const fur = rgb(0x4a3a30), membrane = rgb(0x2e2420), bone = rgb(0x5a4a40);
+  const wing = (p) => (Math.abs(p.my - 0.34) < 0.015 || hash(p.i, p.j, 0, 141) > 0.93 ? bone : membrane);
+  return {
+    kind: 'bat', density: 32,
+    parts: [
+      { name: 'body', size: [0.16, 0.22, 0.14], pivot: [0, 0.26, 0], paint: () => fur },
+      {
+        name: 'head', size: [0.16, 0.14, 0.14], pivot: [0, 0.37, 0], center: [0, 0.07, 0.02],
+        paint: (p) => eyes(p, 1, 1, [255, 176, 96, 1]) ?? fur,
+      },
+      { name: 'earL', parent: 'head', geo: 'ear', size: [0.05, 0.08, 0.03], pivot: [0.05, 0.16, 0.02], center: [0, 0.03, 0], paint: () => membrane },
+      { name: 'earR', parent: 'head', geo: 'ear', size: [0.05, 0.08, 0.03], pivot: [-0.05, 0.16, 0.02], center: [0, 0.03, 0] },
+      { name: 'wingL', geo: 'wing', size: [0.24, 0.2, 0.02], pivot: [0.08, 0.34, 0], center: [0.12, -0.07, 0], paint: wing },
+      { name: 'wingR', geo: 'wing', size: [0.24, 0.2, 0.02], pivot: [-0.08, 0.34, 0], center: [-0.12, -0.07, 0] },
+      { name: 'tipL', parent: 'wingL', geo: 'tip', size: [0.2, 0.16, 0.02], pivot: [0.24, 0, 0], center: [0.1, -0.06, 0], paint: wing },
+      { name: 'tipR', parent: 'wingR', geo: 'tip', size: [0.2, 0.16, 0.02], pivot: [-0.24, 0, 0], center: [-0.1, -0.06, 0] },
+      { name: 'feet', size: [0.1, 0.06, 0.04], pivot: [0, 0.13, 0], paint: () => bone },
+    ],
+  };
+}
+
+const VILLAGER_ROBES = {
+  fermier: { robe: 0x6a7a3a, trim: 0x8a6a3a, hat: 0xd8b85a },
+  forgeron: { robe: 0x4a4644, trim: 0x7a5230, hat: null },
+  erudit: { robe: 0x6a3e86, trim: 0xd8c47a, hat: null },
+};
+
+function villageois(key = 'fermier') {
+  const style = VILLAGER_ROBES[key] ?? VILLAGER_ROBES.fermier;
+  const skin = rgb(0xc89a78), skinDark = rgb(0xa87a5a), hair = rgb(0x4a3424);
+  const robe = rgb(style.robe), trim = rgb(style.trim);
+  const cloth = (p) => {
+    if (key === 'forgeron' && p.face === 'pz' && Math.abs(p.x) < 0.16 && p.my < 1.2) return trim; // tablier de cuir
+    if (Math.abs(p.my - 0.62) < 0.03) return trim;                                            // ceinture
+    return Math.round(p.my * 20) % 4 === 0 ? mul(robe, 0.88) : robe;
+  };
+  const parts = [
+    { name: 'legL', geo: 'leg', size: [0.18, 0.6, 0.18], pivot: [0.1, 0.6, 0], center: [0, -0.3, 0], paint: (p) => (p.y < -0.22 ? rgb(0x3a2a20) : mul(robe, 0.7)) },
+    { name: 'legR', geo: 'leg', size: [0.18, 0.6, 0.18], pivot: [-0.1, 0.6, 0], center: [0, -0.3, 0] },
+    { name: 'torso', size: [0.46, 0.72, 0.28], pivot: [0, 0.6, 0], center: [0, 0.36, 0], paint: cloth },
+    { name: 'skirt', parent: 'torso', size: [0.5, 0.36, 0.32], pivot: [0, 0, 0], center: [0, -0.16, 0], paint: cloth },
+    { name: 'arms', parent: 'torso', size: [0.54, 0.16, 0.16], pivot: [0, 0.44, 0.2], paint: (p) => (Math.abs(p.x) < 0.1 ? skin : robe) },
+    {
+      name: 'head', size: [0.4, 0.46, 0.4], pivot: [0, 1.32, 0], center: [0, 0.23, 0],
+      paint: (p) => {
+        if (p.face === 'py' || (p.face !== 'pz' && p.j <= 1)) return hair;
+        if (p.face === 'pz') {
+          if (p.j === 0) return hair;
+          if (p.j === 2 && p.i >= 1 && p.i <= p.W - 2) return key === 'erudit' && (p.i === 2 || p.i === p.W - 3) ? rgb(0xd8c47a) : hair; // sourcils, lunettes
+          const e = eyes(p, 3, 1, rgb(0x2e6a3a));
+          if (e) return e;
+          if (key === 'forgeron' && p.j >= 5 && p.j <= 6 && p.i >= 1 && p.i <= p.W - 2) return hair; // moustache
+        }
+        return skin;
+      },
+    },
+    { name: 'nose', parent: 'head', size: [0.09, 0.17, 0.09], pivot: [0, 0.14, 0.24], paint: () => skinDark },
+  ];
+  if (style.hat) {
+    parts.push(
+      { name: 'brim', parent: 'head', size: [0.62, 0.04, 0.62], pivot: [0, 0.47, 0], paint: (p) => (hash(p.i, p.j, 7, 151) > 0.7 ? mul(rgb(style.hat), 0.8) : rgb(style.hat)) },
+      { name: 'crown', parent: 'head', size: [0.42, 0.12, 0.42], pivot: [0, 0.54, 0], paint: (p) => (p.j === p.H - 1 ? rgb(0x9a3a2a) : rgb(style.hat)) },
+    );
+  }
+  return { kind: 'villager', density: 16, legSwing: 0.5, parts };
+}
+
+function loup(key = '') {
+  const grey = rgb(0x9c9a96), back = rgb(0x6e6c6a), cream = rgb(0xe4ddd0), black = rgb(0x1e1a1a);
+  const fur = (p) => (p.my < 0.48 ? cream : vnoise(p.mx * 8, p.my * 8, p.mz * 8, 161) > 0.55 && p.my > 0.66 ? back : grey);
+  const eye = key === 'colere' ? [255, 60, 40, 1] : key === 'apprivoise' ? rgb(0x3a2a1a) : [232, 196, 80, 1];
+  const legSpec = { size: [0.12, 0.38, 0.12], center: [0, -0.19, 0], paint: (p) => (p.y < -0.14 ? cream : grey) };
+  const parts = [
+    { name: 'body', size: [0.38, 0.36, 0.76], pivot: [0, 0.56, -0.04], paint: fur },
+    { name: 'mane', parent: 'body', size: [0.46, 0.44, 0.32], pivot: [0, 0.03, 0.28], paint: fur },
+    {
+      name: 'head', size: [0.32, 0.28, 0.28], pivot: [0, 0.7, 0.44], center: [0, 0.02, 0.11],
+      paint: (p) => eyes(p, 2, 1, eye) ?? (p.y < -0.06 ? cream : grey),
+    },
+    { name: 'snout', parent: 'head', size: [0.15, 0.12, 0.16], pivot: [0, -0.06, 0.32], paint: (p) => (p.face === 'pz' && p.j === 0 ? black : p.y < 0 ? cream : grey) },
+    { name: 'earL', parent: 'head', geo: 'ear', size: [0.08, 0.12, 0.05], pivot: [0.09, 0.15, 0.06], center: [0, 0.06, 0], paint: (p) => (p.y > 0.03 ? back : grey) },
+    { name: 'earR', parent: 'head', geo: 'ear', size: [0.08, 0.12, 0.05], pivot: [-0.09, 0.15, 0.06], center: [0, 0.06, 0] },
+    { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.12, 0.38, 0.24] },
+    { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.12, 0.38, 0.24] },
+    { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.12, 0.38, -0.3] },
+    { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.12, 0.38, -0.3] },
+    { name: 'tail', size: [0.1, 0.42, 0.1], pivot: [0, 0.68, -0.42], center: [0, -0.2, 0], rot: [key === 'apprivoise' ? -0.2 : 0.5, 0, 0], paint: (p) => (p.y < -0.14 ? back : grey) },
+  ];
+  if (key === 'apprivoise') {
+    parts.splice(2, 0, { name: 'collar', parent: 'mane', size: [0.5, 0.07, 0.36], pivot: [0, 0.16, 0], paint: (p) => (p.face === 'pz' && Math.abs(p.x) < 0.04 ? rgb(0xe8c040) : rgb(0xc42a2a)) });
+  }
+  return { kind: 'quad', density: 16, legSwing: 0.7, parts };
+}
+
+function ours_polaire() {
+  const fur = rgb(0xf0ece2), shade = rgb(0xd4cebe), black = rgb(0x1a1616);
+  const coat = (p) => (vnoise(p.mx * 6, p.my * 6, p.mz * 6, 171) > 0.62 ? shade : p.face === 'ny' ? shade : fur);
+  const legSpec = { size: [0.26, 0.54, 0.28], center: [0, -0.27, 0], paint: (p) => (p.y < -0.22 && p.face === 'pz' ? mul(shade, 0.85) : coat(p)) };
+  return {
+    kind: 'quad', density: 12, legSwing: 0.45, rears: true,
+    parts: [
+      { name: 'body', size: [0.82, 0.7, 1.36], pivot: [0, 0.9, -0.04], paint: coat },
+      { name: 'hump', parent: 'body', size: [0.7, 0.14, 0.5], pivot: [0, 0.38, 0.3], paint: coat },
+      {
+        name: 'head', size: [0.44, 0.4, 0.4], pivot: [0, 1.04, 0.66], center: [0, 0, 0.16],
+        paint: (p) => eyes(p, 1, 1, black) ?? coat(p),
+      },
+      { name: 'snout', parent: 'head', size: [0.24, 0.18, 0.18], pivot: [0, -0.08, 0.42], paint: (p) => (p.face === 'pz' && p.j <= 1 && Math.abs(p.x) < 0.06 ? black : fur) },
+      { name: 'earL', parent: 'head', geo: 'ear', size: [0.1, 0.1, 0.06], pivot: [0.17, 0.22, 0.1], paint: () => shade },
+      { name: 'earR', parent: 'head', geo: 'ear', size: [0.1, 0.1, 0.06], pivot: [-0.17, 0.22, 0.1] },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.26, 0.54, 0.46] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.26, 0.54, 0.46] },
+      { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.26, 0.54, -0.5] },
+      { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.26, 0.54, -0.5] },
+      { name: 'tail', size: [0.16, 0.14, 0.1], pivot: [0, 1.06, -0.74], paint: () => shade },
+    ],
+  };
+}
+
+function araignee() {
+  const umber = rgb(0x3a2c26), dark = rgb(0x241a16), ochre = rgb(0xc08a3a), hair = rgb(0x5a463a);
+  const red = [255, 54, 40, 1];
+  const abdomen = (p) => {
+    // Chevrons ocre sur le dos.
+    if (p.face === 'py' || p.face === 'nz') {
+      const v = (p.face === 'py' ? -p.mz : p.my) * 7, u = Math.abs(p.mx) * 7;
+      if (Math.abs(((v + u) % 1.4) - 0.7) < 0.18 && Math.abs(p.mx) < 0.28) return ochre;
+    }
+    return hash(p.i, p.j, p.face.charCodeAt(1), 181) > 0.8 ? hair : umber;
+  };
+  const parts = [
+    { name: 'thorax', size: [0.42, 0.3, 0.38], pivot: [0, 0.48, 0.04], paint: (p) => (hash(p.i, p.j, 1, 183) > 0.75 ? hair : dark) },
+    { name: 'abdomen', size: [0.72, 0.54, 0.72], pivot: [0, 0.56, -0.46], rot: [-0.12, 0, 0], paint: abdomen },
+    {
+      name: 'head', size: [0.36, 0.3, 0.3], pivot: [0, 0.5, 0.22], center: [0, 0, 0.13],
+      paint: (p) => {
+        if (p.face === 'pz') {
+          // Six yeux rouges luisants : deux gros, quatre petits.
+          if (p.j === 2 && (p.i === 1 || p.i === p.W - 2)) return red;
+          if (p.j === 1 && (p.i === 2 || p.i === p.W - 3)) return red;
+        }
+        return dark;
+      },
+    },
+    { name: 'fangL', parent: 'head', geo: 'fang', size: [0.05, 0.1, 0.05], pivot: [0.06, -0.13, 0.25], center: [0, -0.04, 0], paint: () => rgb(0xd8c8a8) },
+    { name: 'fangR', parent: 'head', geo: 'fang', size: [0.05, 0.1, 0.05], pivot: [-0.06, -0.13, 0.25], center: [0, -0.04, 0] },
+  ];
+  const spread = [-0.75, -0.25, 0.25, 0.75], zs = [0.16, 0.06, -0.04, -0.14];
+  for (let k = 0; k < 8; k++) {
+    const s = k < 4 ? 1 : -1, n = k % 4;
+    const upper = { name: `leg${k}`, geo: 'legUp', size: [0.36, 0.07, 0.07], pivot: [s * 0.18, 0.5, zs[n]], center: [s * 0.18, 0, 0], rot: [0, s * spread[n], s * 0.5] };
+    const lower = { name: `foot${k}`, parent: `leg${k}`, geo: 'legLow', size: [0.66, 0.06, 0.06], pivot: [s * 0.36, 0, 0], center: [s * 0.33, 0, 0], rot: [0, 0, -s * 1.55] };
+    if (k === 0) { upper.paint = (p) => (Math.abs(p.x) > 0.14 ? ochre : umber); lower.paint = (p) => (Math.abs(p.x) > 0.3 ? dark : umber); }
+    if (k === 4) { upper.geo = 'legUpR'; lower.geo = 'legLowR'; upper.paint = (p) => (Math.abs(p.x) > 0.14 ? ochre : umber); lower.paint = (p) => (Math.abs(p.x) > 0.3 ? dark : umber); }
+    if (k > 4) { upper.geo = 'legUpR'; lower.geo = 'legLowR'; }
+    parts.push(upper, lower);
+  }
+  return { kind: 'spider', density: 16, legSwing: 0.45, parts };
+}
+
+function rampeur() {
+  // Golem d'écorce et de lichen, fendu de braises qui s'embrasent quand il va exploser.
+  const bark = rgb(0x5e6650), lichen = rgb(0x8fa262), moss = rgb(0x3e4a36), ember = [255, 146, 52, 1];
+  const crust = (p) => {
+    const n = vnoise(p.mx * 5, p.my * 5, p.mz * 5, 191);
+    if (Math.abs(n - 0.5) < 0.025) return ember;                          // fissures incandescentes
+    if (n > 0.66) return lichen;
+    return n < 0.32 ? moss : bark;
+  };
+  const legSpec = { size: [0.2, 0.36, 0.2], center: [0, -0.18, 0], paint: (p) => (p.y < -0.12 ? moss : crust(p)) };
+  return {
+    kind: 'quad', density: 16, legSwing: 0.55,
+    parts: [
+      { name: 'body', size: [0.46, 0.8, 0.34], pivot: [0, 0.36, 0], center: [0, 0.4, 0], paint: crust },
+      {
+        name: 'head', size: [0.5, 0.46, 0.46], pivot: [0, 1.15, 0], center: [0, 0.23, 0.02],
+        paint: (p) => {
+          if (p.face === 'pz') {
+            const socket = (p.j === 2 || p.j === 3) && (p.i === 1 || p.i === 2 || p.i === p.W - 2 || p.i === p.W - 3);
+            if (socket) return p.j === 3 ? ember : rgb(0x161410);
+            // Bouche : une fente dentelée qui rougeoie.
+            if (p.j === 5 && p.i >= 2 && p.i <= p.W - 3) return (p.i % 2 === 0) ? ember : rgb(0x161410);
+            if (p.j === 6 && p.i >= 3 && p.i <= p.W - 4) return rgb(0x161410);
+          }
+          if (p.face === 'py') return vnoise(p.mx * 9, 1, p.mz * 9, 193) > 0.45 ? lichen : moss;
+          return crust(p);
+        },
+      },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.12, 0.36, 0.1] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.12, 0.36, 0.1] },
+      { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.12, 0.36, -0.1] },
+      { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.12, 0.36, -0.1] },
+    ],
+  };
+}
+
+function slime() {
+  const jelly = rgb(0x74d462), edge = rgb(0x4aa83e), core = rgb(0x3e9a3a), dark = rgb(0x0a140a);
+  return {
+    kind: 'slime', density: 12,
+    parts: [
+      { name: 'core', size: [1.0, 1.0, 1.0], pivot: [0, 0.78, 0], paint: (p) => (vnoise(p.mx * 4, p.my * 4, p.mz * 4, 201) > 0.6 ? mul(core, 1.2) : core) },
+      { name: 'eyeL', geo: 'eye', size: [0.3, 0.34, 0.08], pivot: [0.4, 1.3, 0.92], paint: (p) => (p.face === 'pz' && p.i === 0 && p.j === 0 ? rgb(0xf0fff0) : dark) },
+      { name: 'eyeR', geo: 'eye', size: [0.3, 0.34, 0.08], pivot: [-0.4, 1.3, 0.92] },
+      { name: 'mouth', size: [0.24, 0.12, 0.08], pivot: [0.16, 0.84, 0.92], paint: () => dark },
+      {
+        name: 'shell', shell: true, size: [2.0, 2.0, 2.0], pivot: [0, 1.0, 0],
+        paint: (p) => (p.i === 0 || p.j === 0 || p.i === p.W - 1 || p.j === p.H - 1 ? edge : vnoise(p.mx * 3, p.my * 3, p.mz * 3, 203) > 0.7 ? mul(jelly, 1.12) : jelly),
+      },
+    ],
+  };
+}
+
 function fleche() {
   const wood = rgb(0x8a6a44);
   return {
@@ -388,24 +808,37 @@ function fleche() {
   };
 }
 
-const DEFS = { vache, cochon, mouton, poulet, zombie, squelette, fleche };
+const DEFS = {
+  vache, cochon, mouton, poulet, zombie, squelette, fleche,
+  lapin, chevre, renard, perroquet, tortue, poisson, calmar, chauve_souris, villageois, loup, ours_polaire,
+  araignee, rampeur, slime,
+};
 const cache = new Map();
 
-function prepare(type) {
-  let entry = cache.get(type);
+/** Espèces qui ont un modèle (tests). */
+export const MODEL_TYPES = Object.keys(DEFS);
+
+/** Prépare (une fois par espèce et par robe) géométries peintes et textures. `key` : robe, tonte, etc. */
+function prepare(type, key = '') {
+  const id = `${type}|${key}`;
+  let entry = cache.get(id);
   if (entry) return entry;
-  const def = DEFS[type]();
+  const make = DEFS[type];
+  if (!make) throw new Error(`Modèle inconnu : ${type}`);
+  const def = make(key || undefined);
   const atlas = new Atlas();
   const geos = new Map();
   const origins = new Map(); // position du pivot de chaque pièce dans le repère du modèle (au repos)
+  const paints = new Map();  // peinture partagée par les pièces d'une même géométrie
   def.parts.forEach((part, n) => {
     const base = part.parent ? origins.get(part.parent) : [0, 0, 0];
     const pivot = [base[0] + part.pivot[0], base[1] + part.pivot[1], base[2] + part.pivot[2]];
     origins.set(part.name, pivot);
-    const key = part.geo ?? part.name;
-    if (!geos.has(key)) {
+    const gk = part.geo ?? part.name;
+    if (part.paint) paints.set(gk, part.paint);
+    if (!geos.has(gk)) {
       const c = part.center ?? [0, 0, 0];
-      geos.set(key, paintedBox(atlas, part.size, [pivot[0] + c[0], pivot[1] + c[1], pivot[2] + c[2]], def.density, part.paint, n));
+      geos.set(gk, paintedBox(atlas, part.size, [pivot[0] + c[0], pivot[1] + c[1], pivot[2] + c[2]], def.density, paints.get(gk), n));
     }
   });
   entry = {
@@ -413,19 +846,21 @@ function prepare(type) {
     map: atlas.texture(atlas.color),
     glow: atlas.texture(atlas.glow),
   };
-  cache.set(type, entry);
+  cache.set(id, entry);
   return entry;
 }
 
 /**
- * Construit une instance de modèle : { group, parts: { nom: Group }, material, kind, def }.
- * Les géométries et textures sont partagées par espèce ; le matériau est propre à l'instance (teinte).
+ * Construit une instance de modèle : { group, parts: { nom: Group }, material, shell, kind, def, emissiveBase }.
+ * Les géométries et textures sont partagées par espèce et par robe ; les matériaux sont propres à l'instance
+ * (teinte). `shell` : matériau translucide des pièces `shell` (gelée du slime), ou null.
  */
-export function buildModel(type) {
-  const { def, geos, map, glow } = prepare(type);
+export function buildModel(type, key = '') {
+  const { def, geos, map, glow } = prepare(type, key);
   const material = new THREE.MeshLambertMaterial({
     map, emissiveMap: glow, emissive: new THREE.Color(0xffffff), emissiveIntensity: EMISSIVE,
   });
+  let shell = null;
   const group = new THREE.Group();
   const parts = {};
   for (const part of def.parts) {
@@ -434,61 +869,155 @@ export function buildModel(type) {
     joint.rotation.order = 'YXZ';
     if (part.rot) joint.rotation.set(part.rot[0], part.rot[1], part.rot[2]);
     joint.userData.rest = part.rot ?? [0, 0, 0];
-    const mesh = new THREE.Mesh(geos.get(part.geo ?? part.name), material);
+    joint.userData.pos = part.pivot;
+    let mat = material;
+    if (part.shell) {
+      shell ??= new THREE.MeshLambertMaterial({
+        map, emissiveMap: glow, emissive: new THREE.Color(0xffffff), emissiveIntensity: EMISSIVE,
+        transparent: true, opacity: 0.62, depthWrite: false,
+      });
+      mat = shell;
+    }
+    const mesh = new THREE.Mesh(geos.get(part.geo ?? part.name), mat);
     if (part.center) mesh.position.fromArray(part.center);
-    mesh.castShadow = true;
+    mesh.castShadow = !part.shell;
     mesh.receiveShadow = false;
+    if (part.shell) mesh.renderOrder = 1; // après le noyau opaque
     joint.add(mesh);
     (part.parent ? parts[part.parent] : group).add(joint);
     parts[part.name] = joint;
   }
-  return { group, parts, material, kind: def.kind, def };
+  return { group, parts, material, shell, kind: def.kind, def, emissiveBase: EMISSIVE };
 }
 
-/** Libère le matériau d'une instance (géométries et textures restent en cache). */
+/** Libère les matériaux d'une instance (géométries et textures restent en cache). */
 export function disposeModel(model) {
   model.group.removeFromParent();
   model.material.dispose();
+  model.shell?.dispose();
 }
 
 /**
  * Anime un modèle. `s` : { walk (phase, rad), amount (0..1 intensité de marche), headYaw, headPitch, time,
- * airborne, attack (0..1), aiming (0..1), graze (0..1) }.
+ * airborne, attack (0..1), aiming (0..1), graze (0..1), sit (0..1), flying, hanging, inWater, vy, speed, baby }.
  */
 export function animateModel(model, s) {
   const P = model.parts;
-  const swing = Math.sin(s.walk) * model.def.legSwing * s.amount;
+  const swing = Math.sin(s.walk) * (model.def.legSwing ?? 0.5) * s.amount;
+  const hit = Math.sin(Math.PI * (s.attack ?? 1)); // 0 au repos, 1 au milieu d'un coup
   if (P.head) {
     const rest = P.head.userData.rest;
     P.head.rotation.y = rest[1] + s.headYaw;
     P.head.rotation.x = rest[0] - s.headPitch + (s.graze ?? 0) * 0.9;
+    // Le petit a une grosse tête (proportions d'un jeune animal).
+    P.head.scale.setScalar(s.baby ? 1.5 : 1);
   }
   switch (model.kind) {
-    case 'quad':
-      P.legFL.rotation.x = swing; P.legBR.rotation.x = swing;
-      P.legFR.rotation.x = -swing; P.legBL.rotation.x = -swing;
-      if (P.tail) P.tail.rotation.z = Math.sin(s.time * 2.4) * 0.22 + swing * 0.3;
+    case 'quad': {
+      const sit = s.sit ?? 0;
+      P.legFL.rotation.x = swing; P.legBR.rotation.x = swing * (1 - sit) - 1.3 * sit;
+      P.legFR.rotation.x = -swing; P.legBL.rotation.x = -swing * (1 - sit) - 1.3 * sit;
+      if (sit > 0 && P.body) {
+        // Assis (loup) : l'arrière-train s'abaisse, le buste se redresse.
+        P.body.rotation.x = -0.45 * sit;
+        P.body.position.y = P.body.userData.pos[1] - 0.16 * sit;
+        P.legBL.position.y = P.legBR.position.y = P.legBL.userData.pos[1] - 0.2 * sit;
+      } else if (P.body) {
+        P.body.rotation.x = 0;
+        P.body.position.y = P.body.userData.pos[1];
+        if (P.legBL.userData.pos) P.legBL.position.y = P.legBR.position.y = P.legBL.userData.pos[1];
+      }
+      if (P.head && hit > 0) P.head.rotation.x -= hit * 0.5; // coup de tête / de crocs
+      if (model.def.rears && hit > 0) { P.legFL.rotation.x -= hit * 1.2; P.legFR.rotation.x -= hit * 1.2; } // l'ours se dresse
+      if (P.tail) {
+        const rest = P.tail.userData.rest;
+        P.tail.rotation.z = Math.sin(s.time * 2.4) * 0.22 + swing * 0.3;
+        P.tail.rotation.x = rest[0];
+      }
       if (P.earL) {
         const flick = Math.max(0, Math.sin(s.time * 1.7 + 1)) ** 8 * 0.4;
         P.earL.rotation.z = P.earL.userData.rest[2] - flick;
         P.earR.rotation.z = P.earR.userData.rest[2] + flick;
       }
       break;
+    }
     case 'bird': {
-      P.legL.rotation.x = swing; P.legR.rotation.x = -swing;
-      const flap = s.airborne ? 1.0 + Math.sin(s.time * 34) * 0.7 : 0;
+      const fly = s.airborne || s.flying;
+      P.legL.rotation.x = fly ? 0.6 : swing; P.legR.rotation.x = fly ? 0.6 : -swing;
+      const flap = fly ? 1.0 + Math.sin(s.time * 34) * 0.7 : 0;
       P.wingL.rotation.z = flap; P.wingR.rotation.z = -flap;
-      P.head.position.z = 0.17 + Math.sin(s.walk * 2) * 0.03 * s.amount; // tête qui picore en marchant
-      P.tail.rotation.x = P.tail.userData.rest[0] + Math.sin(s.time * 3) * 0.05;
+      P.head.position.z = P.head.userData.pos[2] + Math.sin(s.walk * 2) * 0.03 * s.amount; // tête qui picore
+      P.tail.rotation.x = P.tail.userData.rest[0] + Math.sin(s.time * 3) * 0.05 + (fly ? 0.3 : 0);
+      break;
+    }
+    case 'rabbit': {
+      const air = s.airborne ? 1 : 0;
+      P.legBL.rotation.x = P.legBR.rotation.x = 0.9 * air;   // les pattes arrière se détendent
+      P.legFL.rotation.x = P.legFR.rotation.x = -0.7 * air;
+      const ear = Math.max(-0.4, Math.min(0.4, (s.vy ?? 0) * 0.08));
+      P.earL.rotation.x = P.earR.rotation.x = P.earL.userData.rest[0] - ear;
+      P.body.rotation.x = P.body.userData.rest[0] - 0.25 * air;
+      break;
+    }
+    case 'turtle': {
+      const paddle = s.inWater ? Math.sin(s.time * 5) * 0.6 : Math.sin(s.walk) * 0.35 * s.amount;
+      P.legFL.rotation.y = paddle; P.legFR.rotation.y = -paddle;
+      P.legBL.rotation.y = -paddle * 0.7; P.legBR.rotation.y = paddle * 0.7;
+      const flap = s.inWater ? Math.sin(s.time * 5 + 1) * 0.3 : 0;
+      P.legFL.rotation.z = flap; P.legFR.rotation.z = -flap;
+      break;
+    }
+    case 'fish': {
+      const beat = s.inWater ? 6 + (s.speed ?? 0) * 6 : 22;
+      P.tail.rotation.y = Math.sin(s.time * beat) * (s.inWater ? 0.45 : 0.8);
+      P.finL.rotation.z = Math.sin(s.time * 7) * 0.4; P.finR.rotation.z = -P.finL.rotation.z;
+      break;
+    }
+    case 'squid': {
+      // Les tentacules s'ouvrent puis se referment : la poussée du calmar.
+      const pulse = s.inWater ? 0.25 + 0.55 * Math.max(0, Math.sin(s.time * 2.6)) : 0.05;
+      for (let k = 0; k < 8; k++) {
+        const t = P[`t${k}`];
+        t.rotation.x = pulse + Math.sin(s.time * 3 + k) * 0.06;
+      }
+      break;
+    }
+    case 'bat': {
+      if (s.hanging) {
+        P.wingL.rotation.set(0, -1.25, -0.2); P.wingR.rotation.set(0, 1.25, 0.2);
+        P.tipL.rotation.y = -1.4; P.tipR.rotation.y = 1.4;
+      } else {
+        const f = Math.sin(s.time * 26);
+        P.wingL.rotation.set(0, 0, f * 0.9); P.wingR.rotation.set(0, 0, -f * 0.9);
+        P.tipL.rotation.y = 0; P.tipR.rotation.y = 0;
+        P.tipL.rotation.z = f * 0.5; P.tipR.rotation.z = -f * 0.5;
+      }
+      break;
+    }
+    case 'villager': {
+      P.legL.rotation.x = swing; P.legR.rotation.x = -swing;
+      P.torso.rotation.z = Math.sin(s.walk) * 0.03 * s.amount;
+      break;
+    }
+    case 'spider': {
+      // Marche en quinconce : les pattes 0, 2, 5, 7 avancent pendant que 1, 3, 4, 6 reculent.
+      const climb = s.airborne ? 0.15 : 0;
+      for (let k = 0; k < 8; k++) {
+        const leg = P[`leg${k}`], rest = leg.userData.rest;
+        const side = k < 4 ? 1 : -1, phase = (k % 2 === 0) === (k < 4) ? 1 : -1;
+        const sw = Math.sin(s.walk * 1.5) * phase * 0.35 * s.amount;
+        leg.rotation.y = rest[1] + sw;
+        leg.rotation.z = rest[2] + side * (Math.max(0, Math.cos(s.walk * 1.5) * phase) * 0.3 * s.amount + climb);
+      }
+      if (P.fangL) { P.fangL.rotation.z = -hit * 0.5; P.fangR.rotation.z = hit * 0.5; }
       break;
     }
     case 'zombie': {
       P.legL.rotation.x = swing; P.legR.rotation.x = -swing;
       const sway = Math.sin(s.time * 1.6) * 0.07;
-      const hit = Math.sin(Math.PI * (s.attack ?? 0)) * 0.9;
-      P.armL.rotation.x = P.armL.userData.rest[0] + sway - hit;
-      P.armR.rotation.x = P.armR.userData.rest[0] - sway - hit * 0.8;
-      P.torso.rotation.x = P.torso.userData.rest[0] + Math.sin(s.walk * 2) * 0.03 * s.amount + hit * 0.15;
+      P.armL.rotation.x = P.armL.userData.rest[0] + sway - hit * 0.9;
+      P.armR.rotation.x = P.armR.userData.rest[0] - sway - hit * 0.72;
+      P.torso.rotation.x = P.torso.userData.rest[0] + Math.sin(s.walk * 2) * 0.03 * s.amount + hit * 0.135;
       P.torso.rotation.z = Math.sin(s.walk) * 0.05 * s.amount;
       break;
     }

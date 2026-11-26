@@ -1,13 +1,17 @@
 // Une créature : corps physique, vie, navigation le long d'un chemin A*, buts d'IA et modèle animé.
 import * as THREE from 'three';
 import { Body, TICK } from './Body.js';
-import { SPECIES } from './species.js';
-import { SOLID } from './blockReader.js';
+import { SPECIES, SLIME_SIZES, GROW_TICKS, pickVariant, validVariant } from './species.js';
+import { SOLID, IS_WATER, blockTop } from './blockReader.js';
+import { effectiveSkyLight } from './spawning.js';
 import { findPath } from './pathfinding.js';
 import { buildModel, animateModel, disposeModel } from './models.js';
 import {
   GoalSelector, PanicGoal, WanderGoal, LookAtPlayerGoal, IdleLookGoal, SeekShadeGoal, MeleeGoal, RangedGoal,
+  AvoidPlayerGoal, EatGrassGoal, TemptGoal, BreedGoal, FollowParentGoal, GoHomeGoal, SitGoal, FollowOwnerGoal,
+  ExplodeGoal, SlimeGoal, SwimGoal, FlyGoal,
 } from './ai.js';
+import { events } from '../events.js';
 import { MIN_Y } from '../world/constants.js';
 
 const JUMP_SPEED = 9.6;         // un peu plus d'un bloc
@@ -15,26 +19,87 @@ const INVULNERABLE = 0.5;       // s après un coup (§7.3)
 const DEATH_TIME = 0.9;         // s : bascule puis disparition
 const FIRE_TIME = 8;            // s de feu après une exposition au soleil
 const PATH_NODES = 220;
+const ANGRY_TICKS = 30 * 20;    // une créature neutre provoquée reste en colère 30 s
+const AMBIENT_RANGE2 = 32 * 32; // cris spontanés : seulement près du joueur
 
 let nextId = 1;
 const HURT_TINT = new THREE.Color(1, 0.32, 0.28);
 const FIRE_TINT = new THREE.Color(1, 0.62, 0.35);
 
+function buildGoals(m) {
+  const s = m.base;
+  if (s.swims) return [new SwimGoal(m)];
+  if (s.flies) return [new FlyGoal(m, 1)];
+  if (s.slime) return [new SlimeGoal(m)];
+  const idle = [new WanderGoal(m), new LookAtPlayerGoal(m), new IdleLookGoal(m)];
+  if (s.explodes) return [new ExplodeGoal(m), ...idle];
+  if (s.hostile) {
+    const attack = s.ranged ? new RangedGoal(m) : new MeleeGoal(m);
+    return s.burns ? [new SeekShadeGoal(m), attack, ...idle] : [attack, ...idle];
+  }
+  if (s.neutral) {
+    // Les petits fuient (PanicGoal), les adultes se battent (MeleeGoal ne démarre qu'avec une cible).
+    return [new PanicGoal(m), new SitGoal(m), new MeleeGoal(m), new FollowOwnerGoal(m), new FollowParentGoal(m), ...idle];
+  }
+  const goals = [new PanicGoal(m), ...idle];
+  if (s.category === 'villager') goals.push(new GoHomeGoal(m));
+  if (s.food) goals.push(new BreedGoal(m), new TemptGoal(m), new FollowParentGoal(m));
+  if (s.shy) goals.push(new AvoidPlayerGoal(m));
+  if (s.grazes) goals.push(new EatGrassGoal(m));
+  if (s.flutters) goals.push(new FlyGoal(m, 2));
+  return goals;
+}
+
 export class Mob {
-  constructor(type, x, y, z) {
-    const spec = SPECIES[type];
-    if (!spec) throw new Error(`Créature inconnue : ${type}`);
+  /**
+   * @param opts { variant (robe), baby (petit), size (slime : 4, 2 ou 1), tamed } — tirés au hasard à défaut.
+   */
+  constructor(type, x, y, z, opts = {}) {
+    const base = SPECIES[type];
+    if (!base) throw new Error(`Créature inconnue : ${type}`);
     this.id = nextId++;
     this.type = type;
-    this.spec = spec;
-    this.hostile = spec.hostile;
-    this.body = new Body(spec.width, spec.height);
+    this.base = base;
+    // Caractéristiques de l'individu : celles de l'espèce, taille et dégâts ajustés (petit, slime).
+    this.spec = Object.create(base);
+    this.hostile = base.hostile;
+    this.category = base.category;
+
+    this.variant = validVariant(type, opts.variant) ? opts.variant : pickVariant(type, opts.rng ?? Math.random, opts.biome);
+    this.baby = !!opts.baby && !base.hostile && !base.swims && !base.flies && type !== 'villageois';
+    this.growTicks = this.baby ? opts.growTicks ?? GROW_TICKS : 0;
+    this.size = base.slime ? (SLIME_SIZES[opts.size] ? opts.size : 4) : 1;
+    this.sheared = false;
+    this.tamed = !!opts.tamed && !!base.tameFood;
+    this.sitting = false;
+    this.loveTicks = 0;
+    this.breedCooldown = 0;
+    this.angryTicks = 0;
+    this.eggTicks = base.laysEggs ? 6000 + Math.floor(Math.random() * 6000) : 0;
+    this.fuse = 0;                // ticks de mèche du rampeur
+    this.fusing = false;
+    this.airTicks = 0;            // temps hors de l'eau (poisson, calmar)
+    this.flying = false;
+    this.hanging = false;         // chauve-souris suspendue au plafond
+    this.climbing = false;
+    this.hopCooldown = 0;
+    this.hopEager = false;
+    this.swimTarget = null;
+    this.swimSpeed = base.speed;
+    this.flyTarget = null;
+    this.anchor = null;           // { x, z, radius } : zone de promenade (villageois)
+    this.home = null;             // abri du villageois pour la nuit
+
+    this.body = new Body(base.width, base.height);
     this.body.position.set(x, y, z);
     this.body.previous.set(x, y, z);
     this.body.fallPeak = y;
-    if (spec.slowFall) this.body.maxFall = 2.2; // le poulet plane
-    this.maxHp = spec.hp;
-    this.hp = spec.hp;
+    this.body.stepHeight = 0.6;
+    if (base.slowFall) this.body.maxFall = 2.2; // le poulet et le perroquet planent
+    if (base.swims) { this.body.swimmer = true; this.body.floats = false; }
+    this.applyShape();
+    this.maxHp = this.tamed ? base.tamedHp : base.slime ? SLIME_SIZES[this.size].hp : base.hp;
+    this.hp = this.maxHp;
     this.age = Math.floor(Math.random() * 20); // décale les tâches périodiques d'une créature à l'autre
     this.yaw = Math.random() * Math.PI * 2;
     this.headYaw = 0;
@@ -44,7 +109,7 @@ export class Mob {
     this.wantJump = false;
     this.nav = { goal: null, reach: 0, speed: 0, path: null, i: 0, pending: false, done: true, failed: false, wpTicks: 0 };
 
-    this.target = null;           // joueur poursuivi (hostiles)
+    this.target = null;           // joueur ou créature poursuivie
     this.canSeeTarget = false;
     this.panicTime = 0;
     this.threat = null;
@@ -63,18 +128,19 @@ export class Mob {
     this.removed = false;
     this.frozen = false;          // chunk pas prêt : la créature attend
     this.light = 1;               // luminosité à sa position (0..1)
+    this.brightness = 1;          // idem, en tenant compte de l'heure
     this.ctx = null;              // EntityManager (monde, joueur, hasard…)
 
-    this.goals = new GoalSelector(spec.hostile
-      ? [new SeekShadeGoal(this), spec.ranged ? new RangedGoal(this) : new MeleeGoal(this),
-        new WanderGoal(this), new LookAtPlayerGoal(this), new IdleLookGoal(this)]
-      : [new PanicGoal(this), new WanderGoal(this), new LookAtPlayerGoal(this), new IdleLookGoal(this)]);
+    this.goals = new GoalSelector(buildGoals(this));
 
     this.model = null;
     this.flames = null;
     this.walkPhase = Math.random() * 6;
     this.walkAmount = 0;
     this.shownLight = 1;
+    this.squash = 0;
+    this.shownClimb = 0;
+    this.shownSit = 0;
   }
 
   get position() {
@@ -83,6 +149,34 @@ export class Mob {
 
   get alive() {
     return !this.dead && !this.removed;
+  }
+
+  /** Taille de l'individu : espèce, moitié pour un petit, selon la taille pour un slime. */
+  applyShape() {
+    const base = this.base, s = this.spec;
+    let w = base.width, h = base.height, eye = base.eye;
+    if (base.slime) {
+      const k = SLIME_SIZES[this.size];
+      w = k.width; h = k.height; eye = k.eye;
+      s.melee = k.melee;
+    }
+    if (this.baby) { w *= 0.5; h = Math.max(0.3, h * 0.5); eye *= 0.55; }
+    s.width = w; s.height = h; s.eye = eye;
+    this.body.width = w;
+    this.body.height = h;
+  }
+
+  /** Échelle du modèle (1 = adulte). */
+  get scale() {
+    if (this.base.slime) return this.size / 4;
+    return this.baby ? 0.5 : 1;
+  }
+
+  /** Le petit devient adulte. */
+  growUp() {
+    this.baby = false;
+    this.growTicks = 0;
+    this.applyShape();
   }
 
   // --- IA -----------------------------------------------------------------------
@@ -103,30 +197,65 @@ export class Mob {
     const ctx = this.ctx, p = this.position, reader = ctx.reader;
     const x = Math.floor(p.x), z = Math.floor(p.z);
     const headY = Math.floor(p.y + this.spec.height * 0.9);
-    const sky = reader.skyLight(x, headY, z);
-    this.light = Math.max(sky, reader.blockLight(x, headY, z)) / 15;
+    const sky = reader.skyLight(x, headY, z), block = reader.blockLight(x, headY, z);
+    this.light = Math.max(sky, block) / 15;
+    this.brightness = Math.max(effectiveSkyLight(sky, ctx.daylight), block) / 15;
     this.sunExposed = !!this.spec.burns && ctx.daylight > 0.75 && sky >= 15 && !this.body.inWater;
     if (this.sunExposed) this.fireTime = FIRE_TIME;
+    this.updateTarget();
+  }
 
-    if (!this.hostile) return;
-    const pl = ctx.player;
-    const valid = pl && !pl.dead && pl.mode === 'survie';
-    const dist = valid ? p.distanceTo(pl.position) : Infinity;
-    if (!valid || dist > (this.target ? ctx.followRange + 5 : ctx.followRange)) {
+  /** Choix et suivi de la cible : le joueur pour les hostiles, l'agresseur pour les neutres. */
+  updateTarget() {
+    const ctx = this.ctx, s = this.base, pl = ctx.player;
+    const t = this.target;
+    if (t && t !== pl) {
+      // Cible créature (loup apprivoisé qui défend son maître, créature qui se défend).
+      if (!t.alive || t.position.distanceToSquared(this.position) > 24 * 24) this.target = null;
+      else this.canSeeTarget = ctx.lineOfSight(this, t);
+      return;
+    }
+    if (!s.hostile && !s.neutral) return;
+    let wants = true;
+    if (s.neutral) {
+      wants = !this.tamed && !this.baby
+        && (this.angryTicks > 0 || (!!s.guardsYoung && ctx.cubThreatened(this)));
+    }
+    const valid = wants && pl && !pl.dead && pl.mode === 'survie';
+    const dist = valid ? this.position.distanceTo(pl.position) : Infinity;
+    if (!valid || dist > (t ? ctx.followRange + 5 : ctx.followRange)) {
       this.target = null;
       this.canSeeTarget = false;
       return;
     }
     this.canSeeTarget = ctx.lineOfSight(this, pl);
-    if (!this.target && (dist < 12 || this.canSeeTarget)) this.target = pl; // vu, ou flairé de près
+    if (this.target) return;
+    if (s.neutral) { this.target = pl; return; }
+    // L'araignée laisse le joueur tranquille en pleine lumière, sauf si on l'a frappée.
+    if (s.dayNeutral && this.angryTicks <= 0 && this.brightness > 0.6) return;
+    if (dist < 12 || this.canSeeTarget) this.target = pl; // vu, ou flairé de près
+  }
+
+  /** La créature est provoquée : elle s'en prend à `attacker` pendant 30 s. */
+  provoke(attacker) {
+    if (this.tamed || this.baby || !this.alive) return;
+    this.angryTicks = ANGRY_TICKS;
+    if (attacker && attacker.alive !== false && !attacker.dead) this.target = attacker;
   }
 
   lookAtPlayer() {
-    const pl = this.ctx.player;
+    this.lookAtEntity(this.ctx.player);
+  }
+
+  lookAtTarget() {
+    if (this.target) this.lookAtEntity(this.target);
+  }
+
+  lookAtEntity(e) {
     const l = this.lookAt ?? (this.lookAt = { x: 0, y: 0, z: 0 });
-    l.x = pl.position.x;
-    l.y = pl.position.y + (pl.eyeHeight ?? 1.62);
-    l.z = pl.position.z;
+    l.x = e.position.x;
+    l.y = e.position.y + (e.eyeHeight ?? e.spec?.eye ?? 1.62);
+    l.z = e.position.z;
   }
 
   /** Avance dans une direction horizontale (pas forcément normalisée). */
@@ -141,6 +270,23 @@ export class Mob {
 
   faceToward(dx, dz) {
     this.faceYaw = Math.atan2(dx, dz);
+  }
+
+  /** Bond vers l'avant (araignée). */
+  leap(nx, nz) {
+    const v = this.body.velocity;
+    v.x = nx * 6.5;
+    v.z = nz * 6.5;
+    v.y = 6.5;
+    this.body.onGround = false;
+  }
+
+  teleport(x, y, z) {
+    this.body.position.set(x, y, z);
+    this.body.previous.set(x, y, z);
+    this.body.velocity.set(0, 0, 0);
+    this.body.fallPeak = y;
+    this.stopNav();
   }
 
   /** Peut-on faire un pas dans cette direction sans tomber de haut ni entrer dans un liquide ? */
@@ -205,14 +351,15 @@ export class Mob {
       return;
     }
     this.steer(dx, dz, n.speed);
-    if (wp.y > p.y + 0.4 && (b.onGround || b.inWater) && dx * dx + dz * dz < 2.6) this.wantJump = true;
+    // Saut vers un nœud plus haut (pas pour une simple dalle, qui se monte en marchant).
+    if (wp.y > p.y + 0.65 && (b.onGround || b.inWater) && dx * dx + dz * dz < 2.6) this.wantJump = true;
   }
 
   // --- Simulation -----------------------------------------------------------------
 
   /** Physique et états du tick (après `think`). */
   simulate() {
-    const ctx = this.ctx, b = this.body, v = b.velocity;
+    const ctx = this.ctx, b = this.body, v = b.velocity, s = this.base;
     this.age++;
     if (this.hurtTime > 0) this.hurtTime -= TICK;
     if (this.flash > 0) this.flash -= TICK;
@@ -224,28 +371,17 @@ export class Mob {
     if (this.dead) {
       this.deathTime += TICK;
       v.x *= 0.8; v.z *= 0.8;
+      b.gravityScale = 1;
       b.step(ctx.reader);
       if (this.deathTime >= DEATH_TIME) this.removed = true;
       return;
     }
+    this.lifeCycle();
+    if (this.removed) return;
 
-    // Déplacement voulu par l'IA.
-    const m = this.move;
-    const stunned = this.hurtTime > INVULNERABLE - 0.25; // le recul prime juste après un coup
-    const k = stunned ? 0.04 : b.onGround ? 0.45 : b.inWater ? 0.2 : 0.1;
-    const speed = b.inWater ? m.speed * 0.6 : m.speed;
-    v.x += (m.x * speed - v.x) * k;
-    v.z += (m.z * speed - v.z) * k;
-
-    if (m.speed > 0) {
-      if (m.turn !== false) this.faceYaw = Math.atan2(m.x, m.z);
-      // Un bloc barre la route : on saute s'il n'en fait qu'un de haut.
-      if (b.hitWall && (b.onGround || b.inWater) && this.canHop(m.x, m.z)) this.wantJump = true;
-    }
-    if (this.wantJump) {
-      if (b.onGround) v.y = JUMP_SPEED;
-      else if (b.inWater) v.y = Math.max(v.y, 4.5);
-    }
+    if (s.swims) this.simulateSwim();
+    else if (this.flying) this.simulateFly();
+    else this.simulateWalk();
 
     if (this.faceYaw !== undefined) {
       let d = this.faceYaw - this.yaw;
@@ -256,7 +392,8 @@ export class Mob {
 
     b.step(ctx.reader);
 
-    if (b.landedFrom > 3 && !this.spec.slowFall) this.damage(Math.floor(b.landedFrom - 3));
+    if (b.landedFrom > (s.safeFall ?? 3) && !s.slowFall && !s.flies) this.damage(Math.floor(b.landedFrom - (s.safeFall ?? 3)));
+    if (b.landedFrom > 0.4 && s.slime) this.squash = 1;
     if (b.inLava && this.age % 10 === 0) { this.damage(4); this.fireTime = FIRE_TIME; }
     if (this.fireTime > 0) {
       this.fireTime -= TICK;
@@ -266,6 +403,137 @@ export class Mob {
     if (b.position.y < MIN_Y - 16) this.removed = true;
   }
 
+  /** Horloges de la créature : croissance, envie de se reproduire, colère, ponte, mèche, cris. */
+  lifeCycle() {
+    const ctx = this.ctx, s = this.base, p = this.position;
+    if (this.baby && --this.growTicks <= 0) this.growUp();
+    if (this.breedCooldown > 0) this.breedCooldown--;
+    if (this.loveTicks > 0) {
+      this.loveTicks--;
+      if (this.age % 12 === 0) ctx.particles('heart', p.x, p.y + this.spec.height + 0.2, p.z, 1);
+    }
+    if (this.angryTicks > 0 && --this.angryTicks === 0 && s.neutral && this.target === ctx.player) this.target = null;
+    if (this.eggTicks > 0 && !this.baby && --this.eggTicks === 0) {
+      this.eggTicks = 6000 + Math.floor(ctx.rng() * 6000);
+      ctx.spawnItem(p.x, p.y + 0.2, p.z, { id: 'oeuf', count: 1 }, { velocity: { x: 0, y: 1.5, z: 0 } });
+    }
+    if (s.explodes) {
+      if (this.fusing) {
+        if (this.fuse === 0) events.emit('mob:ambient', { mob: this, x: p.x, y: p.y, z: p.z, type: this.type, fuse: true });
+        if (++this.fuse >= s.fuse * 20) { ctx.explodeMob(this); return; }
+      } else if (this.fuse > 0) this.fuse--;
+      this.fusing = false;
+    }
+    // Cri spontané, rare, et seulement à portée d'oreille du joueur.
+    if (this.age % 20 === 0 && !s.swims && ctx.rng() < 0.012) {
+      const pl = ctx.player;
+      if (pl && pl.position.distanceToSquared(p) < AMBIENT_RANGE2) {
+        events.emit('mob:ambient', { mob: this, x: p.x, y: p.y, z: p.z, type: this.type });
+      }
+    }
+  }
+
+  simulateWalk() {
+    const b = this.body, v = b.velocity, s = this.base, m = this.move;
+    b.gravityScale = 1;
+    const stunned = this.hurtTime > INVULNERABLE - 0.25; // le recul prime juste après un coup
+    let speed = m.speed;
+    if (b.inWater) speed = s.amphibious ? Math.max(speed, speed > 0 ? s.swimSpeed : 0) : speed * 0.6;
+
+    if (s.hops && !b.inWater) {
+      // Bonds : l'élan est pris au décollage, on ne glisse pas au sol entre deux bonds.
+      if (b.onGround) {
+        if (!stunned) { v.x *= 0.5; v.z *= 0.5; }
+        if (this.hopCooldown > 0) this.hopCooldown--;
+        else if (speed > 0 && !stunned) {
+          const boost = s.slime ? 1.5 : 1.25;
+          v.x = m.x * speed * boost;
+          v.z = m.z * speed * boost;
+          v.y = s.slime ? 8.6 : 4.6;
+          b.onGround = false;
+          this.hopCooldown = s.slime
+            ? (this.hopEager ? 6 : 14) + Math.floor(this.ctx.rng() * (this.hopEager ? 8 : 26))
+            : speed > s.speed * 1.5 ? 0 : 2;
+          this.squash = -1;
+        }
+      } else if (speed > 0 && !stunned) {
+        v.x += (m.x * speed - v.x) * 0.06;
+        v.z += (m.z * speed - v.z) * 0.06;
+      }
+    } else {
+      const k = stunned ? 0.04 : b.onGround ? 0.45 : b.inWater ? 0.2 : 0.1;
+      v.x += (m.x * speed - v.x) * k;
+      v.z += (m.z * speed - v.z) * k;
+    }
+
+    this.climbing = false;
+    if (m.speed > 0) {
+      if (m.turn !== false) this.faceYaw = Math.atan2(m.x, m.z);
+      if (s.climbs && b.hitWall) {
+        // L'araignée monte le long du mur contre lequel elle pousse.
+        v.y = 3.4;
+        this.climbing = true;
+      } else if (b.hitWall && (b.onGround || b.inWater) && this.canHop(m.x, m.z)) {
+        // Un bloc barre la route : on saute s'il n'en fait qu'un de haut.
+        this.wantJump = true;
+      }
+    }
+    if (this.wantJump) {
+      if (b.onGround) v.y = JUMP_SPEED;
+      else if (b.inWater) v.y = Math.max(v.y, 4.5);
+    }
+  }
+
+  /** Poisson, calmar : nage libre vers `swimTarget` ; hors de l'eau, il se débat et s'asphyxie. */
+  simulateSwim() {
+    const b = this.body, v = b.velocity, p = b.position, ctx = this.ctx;
+    if (b.inWater) {
+      this.airTicks = 0;
+      const t = this.swimTarget;
+      if (t) {
+        const dx = t.x - p.x, dy = t.y - p.y, dz = t.z - p.z;
+        const len = Math.hypot(dx, dy, dz) || 1;
+        const sp = this.swimSpeed;
+        v.x += (dx / len * sp - v.x) * 0.15;
+        v.y += (dy / len * sp - v.y) * 0.15;
+        v.z += (dz / len * sp - v.z) * 0.15;
+        if (Math.hypot(dx, dz) > 0.2) this.faceYaw = Math.atan2(dx, dz);
+      } else { v.x *= 0.9; v.z *= 0.9; }
+      // On ne crève pas la surface.
+      if (v.y > 0 && !IS_WATER[ctx.reader.get(Math.floor(p.x), Math.floor(p.y + this.spec.height + 0.35), Math.floor(p.z))]) v.y = -0.2;
+      return;
+    }
+    this.airTicks++;
+    if (b.onGround) {
+      v.x *= 0.6; v.z *= 0.6;
+      if (this.age % 12 === 0) { // soubresauts
+        v.y = 3.5;
+        v.x = (ctx.rng() - 0.5) * 2.5;
+        v.z = (ctx.rng() - 0.5) * 2.5;
+        this.faceYaw = ctx.rng() * Math.PI * 2;
+      }
+    }
+    if (this.airTicks > 30 && this.airTicks % 20 === 0) this.damage(1);
+  }
+
+  /** Vol libre vers `flyTarget` (chauve-souris, perroquet en l'air). */
+  simulateFly() {
+    const b = this.body, v = b.velocity, p = b.position;
+    b.gravityScale = 0;
+    if (this.hanging) { v.set(0, 0, 0); return; }
+    if (b.inWater) { v.y += 1; }
+    const t = this.flyTarget;
+    if (!t) { v.multiplyScalar(0.85); v.y += 0.05; return; }
+    const dx = t.x - p.x, dy = t.y - p.y, dz = t.z - p.z;
+    const len = Math.hypot(dx, dy, dz) || 1;
+    const sp = this.base.flySpeed ?? 2.5;
+    const bob = this.base.flies ? Math.sin(this.age * 0.9 + this.id) * 1.2 : 0; // vol heurté de la chauve-souris
+    v.x += (dx / len * sp - v.x) * 0.2;
+    v.y += (dy / len * sp + bob - v.y) * 0.2;
+    v.z += (dz / len * sp - v.z) * 0.2;
+    if (Math.hypot(dx, dz) > 0.2) this.faceYaw = Math.atan2(dx, dz);
+  }
+
   /** Y a-t-il devant un obstacle d'un seul bloc de haut, franchissable en sautant ? */
   canHop(dx, dz) {
     const p = this.position, r = this.ctx.reader;
@@ -273,41 +541,56 @@ export class Mob {
     if (SOLID[r.get(Math.floor(p.x), y + h, Math.floor(p.z))]) return false;
     const step = (ox, oz) => {
       const x = Math.floor(p.x + ox), z = Math.floor(p.z + oz);
-      if (!SOLID[r.get(x, y, z)]) return false;
+      const top = blockTop(r.get(x, y, z));
+      if (top <= 0 || y + top - p.y > 1.2) return false; // rien à franchir, ou trop haut (barrière)
       for (let i = 1; i <= h; i++) if (SOLID[r.get(x, y + i, z)]) return false;
       return true;
     };
     return (Math.abs(dx) > 0.3 && step(Math.sign(dx) * reach, 0)) || (Math.abs(dz) > 0.3 && step(0, Math.sign(dz) * reach));
   }
 
-  /** Dégâts d'environnement (chute, feu, lave) : pas d'invulnérabilité ni de recul. */
+  /** Dégâts d'environnement (chute, feu, lave, asphyxie) : pas d'invulnérabilité ni de recul. */
   damage(amount) {
     if (this.dead || amount <= 0) return;
     this.hp -= amount;
     this.flash = 0.25;
+    const p = this.position;
+    events.emit('mob:hurt', { mob: this, x: p.x, y: p.y, z: p.z, type: this.type });
     if (this.hp <= 0) this.die();
   }
 
   /**
-   * Coup porté par un attaquant. `dir` : direction horizontale du recul { x, z }.
+   * Coup porté par un attaquant (joueur ou créature). `dir` : direction horizontale du recul { x, z }.
    * Retourne false si la créature est morte ou encore invulnérable.
    */
-  hurt(amount, dir, { critical = false, attacker = null } = {}) {
+  hurt(amount, dir, { critical = false, attacker = null, knockback = 1 } = {}) {
     if (this.dead || this.removed || this.hurtTime > 0) return false;
     this.hp -= amount;
     this.hurtTime = INVULNERABLE;
     this.flash = critical ? 0.45 : 0.3;
+    this.hanging = false;
+    this.sitting = false;
     const v = this.body.velocity;
-    if (dir) {
+    if (dir && knockback > 0) {
       const len = Math.hypot(dir.x, dir.z) || 1;
-      const kb = critical ? 9.5 : 8;
+      const kb = (critical ? 9.5 : 8) * knockback * (this.base.slime && this.size > 1 ? 0.5 : 1);
       v.x = (dir.x / len) * kb;
       v.z = (dir.z / len) * kb;
-      if (this.body.onGround || this.body.inWater) v.y = 6.4;
+      if (this.body.onGround || this.body.inWater) v.y = this.base.swims ? 2 : 6.4;
     }
     this.body.onGround = false;
-    if (this.hostile) {
-      if (attacker && !attacker.dead && attacker.mode === 'survie') this.target = attacker;
+    const p = this.position;
+    events.emit('mob:hurt', { mob: this, x: p.x, y: p.y, z: p.z, type: this.type });
+
+    const s = this.base;
+    const byPlayer = attacker && attacker === this.ctx?.player;
+    const canFight = attacker && !attacker.dead && (byPlayer ? attacker.mode === 'survie' : attacker.alive !== false);
+    const fights = (s.hostile || s.neutral) && !this.baby && !(this.tamed && byPlayer);
+    if (fights) {
+      if (canFight) {
+        this.target = attacker;
+        this.angryTicks = ANGRY_TICKS;
+      }
     } else {
       this.panicTime = 5;
       this.threat = attacker ? { x: attacker.position.x, z: attacker.position.z }
@@ -318,18 +601,34 @@ export class Mob {
   }
 
   die() {
+    if (this.dead) return;
     this.hp = 0;
     this.dead = true;
     this.deathTime = 0;
     this.goals.stopAll();
     this.move.speed = 0;
+    this.flying = false;
+    this.hanging = false;
     this.fallSide = Math.random() < 0.5 ? 1 : -1;
+    const p = this.position;
+    events.emit('mob:death', { mob: this, x: p.x, y: p.y, z: p.z, type: this.type });
   }
 
   // --- Rendu ------------------------------------------------------------------------
 
+  /** Clé de l'apparence : robe, tonte, collier du loup apprivoisé, regard du loup en colère. */
+  modelKey() {
+    if (this.type === 'mouton') return `${this.variant}${this.sheared ? '+tondu' : ''}`;
+    if (this.type === 'loup') return this.tamed ? 'apprivoise' : this.angryTicks > 0 ? 'colere' : '';
+    return this.variant ?? '';
+  }
+
   attach(parent) {
-    this.model = buildModel(this.type);
+    this.parent = parent;
+    const key = this.modelKey();
+    this.model = buildModel(this.type, key);
+    this.model.key = key;
+    this.model.group.rotation.order = 'YXZ';
     parent.add(this.model.group);
   }
 
@@ -340,13 +639,19 @@ export class Mob {
   }
 
   render(dt, alpha, time) {
-    const model = this.model;
+    let model = this.model;
     if (!model) return;
-    const g = model.group, b = this.body;
+    if (model.key !== this.modelKey()) {
+      // L'apparence a changé (tonte, laine repoussée, apprivoisement) : on reconstruit le modèle.
+      this.detach();
+      this.attach(this.parent);
+      model = this.model;
+    }
+    const g = model.group, b = this.body, s = this.base;
     g.visible = !this.frozen;
     if (this.frozen) return;
     g.position.lerpVectors(b.previous, b.position, alpha);
-    g.rotation.y = this.yaw;
+    g.rotation.set(0, this.yaw, 0);
 
     // Marche : la phase suit la distance parcourue.
     const speed = Math.hypot(b.velocity.x, b.velocity.z);
@@ -367,12 +672,36 @@ export class Mob {
     this.headYaw += (ty - this.headYaw) * kh;
     this.headPitch += (tp - this.headPitch) * kh;
     if (this.attackAnim > 0) this.attackAnim = Math.max(0, this.attackAnim - dt * 3);
+    this.shownSit += ((this.sitting ? 1 : 0) - this.shownSit) * Math.min(1, dt * 8);
+    this.shownClimb += ((this.climbing ? 1 : 0) - this.shownClimb) * Math.min(1, dt * 8);
 
+    const airborne = !b.onGround && !b.inWater;
     animateModel(model, {
       walk: this.walkPhase, amount: this.walkAmount, headYaw: this.headYaw, headPitch: this.headPitch,
-      time: time + this.id * 1.7, airborne: !b.onGround && !b.inWater, attack: 1 - this.attackAnim,
-      aiming: this.aim, graze: this.graze,
+      time: time + this.id * 1.7, airborne, attack: 1 - this.attackAnim,
+      aiming: this.aim, graze: this.graze, sit: this.shownSit, flying: this.flying && !this.hanging,
+      hanging: this.hanging, inWater: b.inWater, vy: b.velocity.y, speed,
+      fuse: s.explodes ? this.fuse / (s.fuse * 20) : 0, baby: this.baby,
     });
+
+    // Échelle : petit, slime selon sa taille (qui s'écrase à l'atterrissage et s'étire au saut), rampeur qui gonfle.
+    let sx = this.scale, sy = sx;
+    if (s.slime) {
+      this.squash += (0 - this.squash) * Math.min(1, dt * 6);
+      const stretch = airborne ? Math.max(-0.2, Math.min(0.3, b.velocity.y * 0.03)) : 0;
+      const k = 1 + stretch - this.squash * 0.3 + Math.sin(time * 3 + this.id) * 0.03;
+      sy *= k; sx *= 1 / Math.sqrt(Math.max(0.4, k));
+    }
+    if (s.explodes && this.fuse > 0) {
+      const f = this.fuse / (s.fuse * 20);
+      const k = 1 + f * f * 0.35 + Math.sin(f * f * 40) * 0.04 * f;
+      sx *= k; sy *= 1 + (k - 1) * 0.6;
+    }
+    g.scale.set(sx, sy, sx);
+
+    if (this.shownClimb > 0.01) g.rotation.x = -this.shownClimb * 1.35;      // l'araignée se plaque au mur
+    if (this.hanging) { g.rotation.z = Math.PI; g.position.y += this.spec.height; } // la tête en bas
+    if (s.swims && !b.inWater && !this.dead) { g.rotation.z = Math.PI / 2; g.position.y += this.spec.width * 0.3; }
 
     // Mort : la créature bascule sur le côté.
     if (this.dead) {
@@ -380,15 +709,21 @@ export class Mob {
       const a = (1 - (1 - t) * (1 - t)) * (Math.PI / 2);
       g.rotation.z = a * this.fallSide;
       g.position.y += Math.sin(a) * this.spec.width * 0.45;
-      g.scale.setScalar(this.deathTime > 0.7 ? Math.max(0.05, 1 - (this.deathTime - 0.7) / 0.2) : 1);
+      if (this.deathTime > 0.7) g.scale.multiplyScalar(Math.max(0.05, 1 - (this.deathTime - 0.7) / 0.2));
     }
 
-    // Teinte : lumière ambiante, éclair rouge quand touchée, lueur du feu.
+    // Teinte : lumière ambiante, éclair rouge quand touchée, lueur du feu, rampeur chauffé à blanc.
     this.shownLight += (this.light - this.shownLight) * Math.min(1, dt * 4);
     const c = model.material.color;
     c.setScalar(0.22 + 0.9 * this.shownLight);
     if (this.flash > 0 || this.dead) c.multiply(HURT_TINT).multiplyScalar(1.25);
     else if (this.fireTime > 0) c.lerp(FIRE_TINT, 0.5 + Math.sin(time * 20 + this.id) * 0.15);
+    if (s.explodes) {
+      const f = this.fuse / (s.fuse * 20);
+      const pulse = f > 0 ? f * (0.5 + 0.5 * Math.sin(f * f * 40)) : 0;
+      model.material.emissiveIntensity = model.emissiveBase * (1 + pulse * 5);
+    }
+    if (model.shell) model.shell.color.copy(c);
     this.renderFlames(time);
   }
 
@@ -419,12 +754,20 @@ export class Mob {
     }
   }
 
+  /** État sauvegardé (compact : les champs par défaut sont omis). */
   serialize() {
     const p = this.position;
-    return {
-      t: this.type, x: Math.round(p.x * 100) / 100, y: Math.round(p.y * 100) / 100, z: Math.round(p.z * 100) / 100,
-      yaw: Math.round(this.yaw * 100) / 100, hp: this.hp,
-    };
+    const r2 = (n) => Math.round(n * 100) / 100;
+    const out = { t: this.type, x: r2(p.x), y: r2(p.y), z: r2(p.z), yaw: r2(this.yaw), hp: this.hp };
+    if (this.variant) out.v = this.variant;
+    if (this.baby) out.b = this.growTicks;
+    if (this.sheared) out.sh = 1;
+    if (this.tamed) out.tm = 1;
+    if (this.sitting) out.si = 1;
+    if (this.base.slime) out.s = this.size;
+    if (this.breedCooldown > 0) out.cd = this.breedCooldown;
+    if (this.anchor) out.a = [Math.round(this.anchor.x), Math.round(this.anchor.z), this.anchor.radius];
+    return out;
   }
 }
 
