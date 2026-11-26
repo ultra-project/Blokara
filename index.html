@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blokara</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font-family: system-ui, sans-serif; }
+      canvas { display: block; }
+      #crosshair {
+        position: fixed; left: 50%; top: 50%; width: 20px; height: 20px;
+        transform: translate(-50%, -50%); pointer-events: none;
+      }
+      #crosshair::before, #crosshair::after {
+        content: ''; position: absolute; background: rgba(255,255,255,0.85);
+      }
+      #crosshair::before { left: 9px; top: 0; width: 2px; height: 20px; }
+      #crosshair::after { top: 9px; left: 0; width: 20px; height: 2px; }
+      #hud {
+        position: fixed; left: 12px; top: 12px; color: #fff; font-size: 13px;
+        text-shadow: 0 1px 2px #000; line-height: 1.5; pointer-events: none; white-space: pre;
+      }
+      #overlay {
+        position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+        background: rgba(0,0,0,0.55); color: #fff; text-align: center; cursor: pointer;
+      }
+      #overlay.hidden { display: none; }
+      #overlay h1 { font-size: 48px; margin: 0 0 8px; letter-spacing: 4px; }
+      #overlay p { margin: 4px 0; opacity: 0.85; }
+    </style>
+  </head>
+  <body>
+    <div id="crosshair"></div>
+    <div id="hud"></div>
+    <div id="overlay">
+      <div>
+        <h1>BLOKARA</h1>
+        <p>Clique pour jouer</p>
+        <p>ZQSD / WASD : se déplacer · Espace : sauter · Shift : courir</p>
+        <p>Clic gauche : casser · Clic droit : poser · Molette : changer de bloc</p>
+        <p>Échap : libérer la souris</p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
