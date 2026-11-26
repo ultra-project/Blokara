@@ -2,6 +2,7 @@ import { Chunk } from './Chunk.js';
 import { TerrainGenerator } from './TerrainGenerator.js';
 import { WorkerPool } from './WorkerPool.js';
 import { PAD, paddedIndex } from './mesher.js';
+import { LightEngine, EDGE_XM, EDGE_XP, EDGE_ZM, EDGE_ZP } from './light.js';
 import { isSolid, BLOCK } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y, blockIndex } from './constants.js';
 import { createTerrainMaterial } from '../render/TerrainMaterial.js';
@@ -9,8 +10,15 @@ import { createWaterMaterial } from '../render/WaterMaterial.js';
 
 /**
  * Gère les chunks autour du joueur (cahier des charges §2.4) :
- * demande -> lecture disque OU génération (worker) -> prêt -> maillage (worker) -> déchargement + sauvegarde.
+ * demande -> lecture disque OU génération (worker) -> lumière (worker) -> raccord de la lumière aux
+ * voisins -> maillage (worker) -> déchargement + sauvegarde.
+ * Lumière : voir light.js. Chaque chunk garde son tableau de lumière ; `getSkyLight` et
+ * `getBlockLight` donnent les valeurs affichées.
  */
+
+// Temps maximal consacré par image au raccord de la lumière des chunks qui arrivent (ms).
+const STITCH_BUDGET_MS = 3;
+
 export class World {
   constructor(scene, { seed, renderDistance, storage, savedChunks }) {
     this.scene = scene;
@@ -26,6 +34,11 @@ export class World {
     this.center = null;
     this.wanted = [];
     this.urgent = new Set(); // chunks à remailler en priorité (bloc posé/cassé)
+    this.light = new LightEngine((cx, cz) => this.chunks.get(this.key(cx, cz)));
+    this.meshJobs = 0; // nombre de maillages lancés (diagnostic)
+    this.toStitch = []; // chunks dont la lumière doit encore être raccordée à celle des voisins
+    /** Mesures (ms cumulées et nombre) du raccord entre chunks et des mises à jour après modification. */
+    this.lightStats = { stitchMs: 0, stitchCount: 0, editMs: 0, editCount: 0 };
   }
 
   key(cx, cz) {
@@ -57,6 +70,14 @@ export class World {
     chunk.setLocal(lx, wy, lz, id);
     this.unsaved.set(chunk.cx + ',' + chunk.cz, chunk);
     this.urgent.add(chunk);
+    // Lumière : retrait puis re-propagation autour du bloc, tout de suite (travail borné par la
+    // portée de 15 blocs), pour que l'API et le prochain maillage soient à jour.
+    const t0 = performance.now();
+    this.light.invalidateCache();
+    this.light.onBlockChanged(wx, wy, wz, id);
+    this.flushLight(true);
+    this.lightStats.editMs += performance.now() - t0;
+    this.lightStats.editCount++;
     // Les voisins touchés (faces de bord + occlusion ambiante) sont remaillés aussi.
     const xs = [0, lx === 0 ? -1 : lx === S - 1 ? 1 : 0];
     const zs = [0, lz === 0 ? -1 : lz === S - 1 ? 1 : 0];
@@ -66,6 +87,65 @@ export class World {
       if (n?.ready) { n.version++; this.urgent.add(n); }
     }
     return true;
+  }
+
+  /**
+   * Lumière du ciel (0–15) en coordonnées monde entières, telle qu'elle est affichée. C'est la
+   * valeur « de jour » : la nuit, le rendu la ramène à 4 au plus (§10.1), le tableau ne change pas.
+   * Au-dessus de Y = 319 : 15 ; sous Y = −64 : 0 ; chunk non chargé : 15 (inconnu, supposé à ciel ouvert).
+   */
+  getSkyLight(wx, wy, wz) {
+    return this.light.getSkyLight(wx, wy, wz);
+  }
+
+  /** Lumière de bloc (0–15 : torches, lave) en coordonnées monde entières ; 0 si chunk non chargé. */
+  getBlockLight(wx, wy, wz) {
+    return this.light.getBlockLight(wx, wy, wz);
+  }
+
+  /** Les chunks dont la lumière vient de changer (et leurs voisins touchés au bord) sont à remailler. */
+  flushLight(urgent) {
+    const dirty = this.light.dirty;
+    if (dirty.size === 0) return;
+    const remesh = new Set();
+    for (const chunk of dirty) {
+      const e = chunk.lightEdges;
+      chunk.lightEdges = 0;
+      remesh.add(chunk);
+      // Les deux bords opposés peuvent être touchés à la fois : on teste chaque bit.
+      for (const [bit, ox, oz] of [[EDGE_XM, -1, 0], [EDGE_XP, 1, 0], [EDGE_ZM, 0, -1], [EDGE_ZP, 0, 1]]) {
+        if (!(e & bit)) continue;
+        remesh.add(this.getChunk(chunk.cx + ox, chunk.cz + oz));
+        // Coins : le voisin en diagonale lit aussi cette colonne (lumière douce).
+        if (ox !== 0) for (const z2 of [-1, 1]) if (e & (z2 < 0 ? EDGE_ZM : EDGE_ZP)) remesh.add(this.getChunk(chunk.cx + ox, chunk.cz + z2));
+      }
+    }
+    dirty.clear();
+    for (const chunk of remesh) {
+      if (!chunk?.ready) continue;
+      chunk.version++;
+      if (urgent) this.urgent.add(chunk);
+    }
+  }
+
+  /** Raccorde la lumière des chunks arrivés depuis la dernière image, dans la limite du budget. */
+  stitchPending() {
+    if (this.toStitch.length === 0) return;
+    const t0 = performance.now();
+    let n = 0;
+    while (this.toStitch.length) {
+      const chunk = this.toStitch.shift();
+      if (this.chunks.get(this.key(chunk.cx, chunk.cz)) !== chunk) continue; // déchargé entre-temps
+      // Seulement avec les voisins déjà raccordés : les autres feront le raccord à leur tour.
+      const sides = [[-1, 0], [1, 0], [0, -1], [0, 1]].filter(([dx, dz]) => this.getChunk(chunk.cx + dx, chunk.cz + dz)?.lit);
+      this.light.stitch(chunk.cx, chunk.cz, sides);
+      chunk.lit = true;
+      n++;
+      if (performance.now() - t0 > STITCH_BUDGET_MS) break;
+    }
+    this.flushLight(false);
+    this.lightStats.stitchMs += performance.now() - t0;
+    this.lightStats.stitchCount += n;
   }
 
   isSolidAt(wx, wy, wz) {
@@ -87,6 +167,8 @@ export class World {
       this.rebuildWanted(cx, cz);
       this.unloadFar(cx, cz);
     }
+
+    this.stitchPending();
 
     // Priorité aux chunks modifiés par le joueur.
     for (const chunk of this.urgent) {
@@ -131,40 +213,53 @@ export class World {
         console.error(`Chunk ${key} illisible, régénéré :`, err);
       }
     }
-    if (!data) data = (await this.pool.run({ type: 'generate', cx, cz })).data;
+    let light;
+    if (data) {
+      // Relu du disque ou repris en mémoire : la lumière n'est pas sauvegardée, le worker la recalcule
+      // (les données sont copiées vers le worker, pas transférées).
+      light = (await this.pool.run({ type: 'light', data })).light;
+    } else {
+      ({ data, light } = await this.pool.run({ type: 'generate', cx, cz }));
+    }
     if (this.chunks.get(key) !== chunk) return; // déchargé entre-temps
-    chunk.setData(data);
+    chunk.setData(data, light);
+    this.light.invalidateCache();
+    this.toStitch.push(chunk);
     if (pendingEdit) {
       chunk.modified = true;
       this.unsaved.set(key, chunk);
     }
   }
 
-  /** Lance le maillage si le chunk et ses 8 voisins ont leurs données. */
+  /** Lance le maillage si le chunk et ses 8 voisins ont leurs données et leur lumière raccordée. */
   tryMesh(chunk) {
     if (!chunk.needsMesh || this.chunks.get(this.key(chunk.cx, chunk.cz)) !== chunk) return false;
     const neighbors = [];
     for (let dx = -1; dx <= 1; dx++) {
       for (let dz = -1; dz <= 1; dz++) {
         const n = this.getChunk(chunk.cx + dx, chunk.cz + dz);
-        if (!n || !n.ready) return false;
-        neighbors.push({ dx, dz, data: n.data });
+        if (!n || !n.lit) return false;
+        neighbors.push(n);
       }
     }
     const padded = new Uint8Array(PAD * PAD * H);
+    const paddedLight = new Uint8Array(PAD * PAD * H);
     for (let px = -1; px <= S; px++) {
       for (let pz = -1; pz <= S; pz++) {
         const dx = px < 0 ? -1 : px >= S ? 1 : 0;
         const dz = pz < 0 ? -1 : pz >= S ? 1 : 0;
-        const src = neighbors[(dx + 1) * 3 + (dz + 1)].data;
+        const src = neighbors[(dx + 1) * 3 + (dz + 1)];
         const lx = px - dx * S, lz = pz - dz * S;
         const from = (lx * S + lz) * H;
-        padded.set(src.subarray(from, from + H), paddedIndex(px, MIN_Y, pz));
+        const to = paddedIndex(px, MIN_Y, pz);
+        padded.set(src.data.subarray(from, from + H), to);
+        paddedLight.set(src.light.subarray(from, from + H), to);
       }
     }
     const version = chunk.version;
     chunk.meshing = true;
-    this.pool.run({ type: 'mesh', cx: chunk.cx, cz: chunk.cz, padded }, [padded.buffer]).then(({ mesh }) => {
+    this.meshJobs++;
+    this.pool.run({ type: 'mesh', cx: chunk.cx, cz: chunk.cz, padded, paddedLight }, [padded.buffer, paddedLight.buffer]).then(({ mesh }) => {
       chunk.meshing = false;
       if (this.chunks.get(this.key(chunk.cx, chunk.cz)) !== chunk) return;
       chunk.applyMesh(mesh, this.materials);
@@ -181,6 +276,7 @@ export class World {
       chunk.dispose();
       this.chunks.delete(key);
       this.urgent.delete(chunk);
+      this.light.invalidateCache();
       // Un chunk modifié reste dans `unsaved` jusqu'à la prochaine sauvegarde.
     }
   }
@@ -222,7 +318,9 @@ export class World {
   }
 
   updateShaders(time, cycle) {
-    this.materials.solid.userData.uniforms.uTime.value = time;
+    const t = this.materials.solid.userData.uniforms;
+    t.uTime.value = time;
+    t.uDaylight.value = cycle.daylight;
     const w = this.materials.water.userData.uniforms;
     w.uTime.value = time;
     w.uSunDir.value.copy(cycle.sunDir);

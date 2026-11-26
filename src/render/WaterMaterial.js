@@ -1,9 +1,10 @@
 import * as THREE from 'three';
-import { GLSL_NOISE } from './shaderLib.js';
+import { GLSL_NOISE, GLSL_LIGHT } from './shaderLib.js';
 
 /**
  * Eau : vagues animées en vertex, normales perturbées, fresnel vers la couleur
- * du ciel, reflet spéculaire du soleil, brouillard de la scène.
+ * du ciel, reflet spéculaire du soleil, brouillard de la scène. Assombrie par la lumière du ciel
+ * et réchauffée par la lumière des blocs (attribut `lightLevels`), comme le terrain.
  */
 export function createWaterMaterial() {
   const uniforms = THREE.UniformsUtils.merge([
@@ -28,6 +29,8 @@ export function createWaterMaterial() {
       varying vec3 vWorldPos;
       varying vec3 vColor;
       attribute vec3 color;
+      attribute vec2 lightLevels;
+      varying vec2 vLight;
 
       float wave(vec2 p, float t) {
         return sin(p.x * 1.3 + t * 1.1) * 0.5 + sin(p.y * 1.7 - t * 0.9) * 0.3 + sin((p.x + p.y) * 0.8 + t * 1.6) * 0.2;
@@ -40,6 +43,7 @@ export function createWaterMaterial() {
         vec3 transformed = position + vec3(0.0, h, 0.0);
         vWorldPos = (modelMatrix * vec4(transformed, 1.0)).xyz;
         vColor = color;
+        vLight = lightLevels;
         vec4 mvPosition = modelViewMatrix * vec4(transformed, 1.0);
         gl_Position = projectionMatrix * mvPosition;
         #include <fog_vertex>
@@ -54,7 +58,9 @@ export function createWaterMaterial() {
       uniform float uDaylight;
       varying vec3 vWorldPos;
       varying vec3 vColor;
+      varying vec2 vLight;
       ${GLSL_NOISE}
+      ${GLSL_LIGHT}
 
       void main() {
         // Normale perturbée par deux couches de bruit qui défilent.
@@ -72,18 +78,25 @@ export function createWaterMaterial() {
         vec3 base = mix(deep, shallow, n1 * 0.6 + 0.2) * shade;
 
         // Reflet du ciel + éclat du soleil (Blinn-Phong).
-        vec3 color = mix(base, uSkyColor * (0.35 + 0.45 * uDaylight), fresnel * 0.55);
+        // Lumière du ciel et des blocs au sommet : une nappe souterraine reste sombre.
+        float skyC = lightCurve(vLight.x);
+        vec3 glow = blockGlow(vLight, uDaylight) + LIGHT_FLOOR;
+        base = base * skyC + mix(deep, shallow, 0.5) * glow;
+        vec3 color = mix(base, uSkyColor * (0.35 + 0.45 * uDaylight) * skyC, fresnel * 0.55);
         vec3 H = normalize(uSunDir + V);
         float spec = pow(max(dot(N, H), 0.0), 220.0) * 1.6 * max(uSunDir.y, 0.0);
-        color += uSunColor * spec;
+        color += uSunColor * spec * smoothstep(0.3, 0.85, vLight.x);
 
         // Écume : crêtes claires selon le bruit.
         float foam = smoothstep(0.86, 0.95, n2 * 0.6 + n1 * 0.5);
-        color = mix(color, vec3(0.8, 0.9, 1.0) * shade, foam * 0.18);
+        color = mix(color, vec3(0.8, 0.9, 1.0) * shade * (skyC + glow), foam * 0.18);
 
         float alpha = 0.7 + fresnel * 0.25;
         gl_FragColor = vec4(color, alpha);
-        #include <fog_fragment>
+        #ifdef USE_FOG
+          float fogFactor = smoothstep(fogNear, fogFar, vFogDepth);
+          gl_FragColor.rgb = mix(gl_FragColor.rgb, fogColor * max(skyC, 0.02), fogFactor);
+        #endif
       }
     `,
   });

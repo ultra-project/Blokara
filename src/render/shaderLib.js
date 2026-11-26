@@ -27,3 +27,25 @@ float fbm(vec2 p) {
   return v;
 }
 `;
+
+// Lumière du ciel / des blocs (niveaux 0..1 = 0..15 du moteur de lumière, voir world/light.js).
+export const GLSL_LIGHT = /* glsl */ `
+// Minimum de lumière partout : les grottes sont très sombres, jamais totalement noires.
+const vec3 LIGHT_FLOOR = vec3(0.022, 0.024, 0.034);
+// Teinte chaude des torches et de la lave.
+const vec3 BLOCK_LIGHT_COLOR = vec3(1.0, 0.73, 0.45);
+// Niveau du ciel la nuit : 4 sur 15 (cahier des charges §10.1).
+const float NIGHT_SKY = 4.0 / 15.0;
+
+// Courbe niveau -> luminosité : douce près de la source, longue traîne sombre (0 -> 0, 1 -> 1).
+float lightCurve(float l) {
+  l = clamp(l, 0.0, 1.0);
+  return l / (3.0 - 2.0 * l);
+}
+// Part de la lumière de bloc qui dépasse la lumière du ciel du moment :
+// luminosité totale = max(ciel × jour/nuit, bloc).
+vec3 blockGlow(vec2 light, float daylight) {
+  float skyNow = lightCurve(light.x * mix(NIGHT_SKY, 1.0, daylight));
+  return BLOCK_LIGHT_COLOR * max(lightCurve(light.y) - skyNow, 0.0) * 1.15;
+}
+`;

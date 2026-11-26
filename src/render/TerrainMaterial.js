@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { GLSL_NOISE } from './shaderLib.js';
+import { GLSL_NOISE, GLSL_LIGHT } from './shaderLib.js';
 import { PATTERNS } from '../world/blocks.js';
 
 // Constantes GLSL générées depuis la liste des motifs (blocks.js) : P_STONE, P_GRASS…
@@ -9,10 +9,17 @@ const PATTERN_DEFINES = PATTERNS.map((p, i) => `#define P_${p.toUpperCase()} ${i
  * Matériau du terrain : MeshStandardMaterial (PBR, ombres, brouillard) enrichi par injection :
  *  - motifs pixel-art 16×16 calculés en espace monde (pas d'atlas pour l'instant)
  *  - éclairage par sommet (ombrage directionnel × occlusion ambiante) cuit par le mailleur
- *  - feuilles animées par le vent, lave animée et émissive
+ *  - feuilles animées par le vent, lave animée et émissive, flamme des torches
+ *  - lumière du ciel et des blocs (attribut `lightLevels`, 0..1 par sommet, lissée par le mailleur) :
+ *      · le soleil/la lune (lumière directe + ombres portées) et l'ambiance hémisphérique sont
+ *        modulés par la lumière du ciel du sommet : une grotte reste sombre en plein jour ;
+ *      · la lumière des blocs (torches, lave) s'ajoute en teinte chaude, seulement pour la part qui
+ *        dépasse la lumière du ciel du moment : luminosité = max(ciel × jour/nuit, bloc) ;
+ *      · un minimum très faible évite le noir total ;
+ *      · sous terre, le brouillard tire vers le noir et non vers la couleur du ciel.
  */
 export function createTerrainMaterial() {
-  const uniforms = { uTime: { value: 0 } };
+  const uniforms = { uTime: { value: 0 }, uDaylight: { value: 1 } };
   const material = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, metalness: 0 });
 
   material.onBeforeCompile = (shader) => {
@@ -22,7 +29,9 @@ export function createTerrainMaterial() {
       .replace('#include <common>', /* glsl */ `
         #include <common>
         ${PATTERN_DEFINES}
-        attribute vec3 blockInfo; // (motif, type de face : 0 dessus 1 dessous 2 côté, lumière du sommet)
+        attribute vec3 blockInfo; // (motif, type de face : 0 dessus 1 dessous 2 côté 3 flamme, ombrage × AO)
+        attribute vec2 lightLevels; // (lumière du ciel, lumière des blocs) du sommet, 0..1
+        varying vec2 vLight;
         varying vec3 vWorldPos;
         varying vec3 vBlockInfo;
         varying vec3 vFaceNormal;
@@ -39,6 +48,7 @@ export function createTerrainMaterial() {
         }
         vWorldPos = (modelMatrix * vec4(transformed, 1.0)).xyz;
         vBlockInfo = blockInfo;
+        vLight = lightLevels;
         vFaceNormal = normal;
       `);
 
@@ -49,8 +59,11 @@ export function createTerrainMaterial() {
         varying vec3 vWorldPos;
         varying vec3 vBlockInfo;
         varying vec3 vFaceNormal;
+        varying vec2 vLight;
         uniform float uTime;
+        uniform float uDaylight;
         ${GLSL_NOISE}
+        ${GLSL_LIGHT}
 
         vec2 facePlane(vec3 p, vec3 n) {
           vec3 a = abs(n);
@@ -171,16 +184,47 @@ export function createTerrainMaterial() {
             detail = mix(detail, 1.35, mortar);
             col *= mix(vec3(1.0), vec3(0.75, 0.72, 0.7), mortar);
           }
+          if (bFace == 3.0) {
+            // Flamme de torche : dégradé jaune -> orange qui vacille, non éclairé (émissif plus bas).
+            float flick = 0.85 + 0.15 * sin(uTime * 11.0 + cell.x * 3.1 + cell.y * 1.7) * sin(uTime * 6.3 + 1.3);
+            col = mix(vec3(1.0, 0.45, 0.08), vec3(1.0, 0.86, 0.4), grain) * flick;
+            detail = 1.0;
+          }
           diffuseColor.rgb = col * detail * (bPat == P_LAVA ? 1.0 : bLight);
         }
       `)
       .replace('#include <emissivemap_fragment>', /* glsl */ `
         #include <emissivemap_fragment>
         if (bPat == P_LAVA) totalEmissiveRadiance += diffuseColor.rgb * 1.6;
+        if (bFace == 3.0) totalEmissiveRadiance += diffuseColor.rgb * 2.2;
+      `)
+      .replace('#include <lights_fragment_end>', /* glsl */ `
+        #include <lights_fragment_end>
+        {
+          float skyC = lightCurve(vLight.x);
+          // Soleil et lune n'atteignent que ce qui voit le ciel (les ombres portées font le reste).
+          float sunMask = smoothstep(0.3, 0.85, vLight.x);
+          reflectedLight.directDiffuse *= sunMask;
+          reflectedLight.directSpecular *= sunMask;
+          reflectedLight.indirectDiffuse *= skyC;
+          reflectedLight.indirectSpecular *= skyC;
+          reflectedLight.indirectDiffuse += diffuseColor.rgb * (blockGlow(vLight, uDaylight) + LIGHT_FLOOR);
+        }
+      `)
+      .replace('#include <fog_fragment>', /* glsl */ `
+        #ifdef USE_FOG
+          #ifdef FOG_EXP2
+            float fogFactor = 1.0 - exp(-fogDensity * fogDensity * vFogDepth * vFogDepth);
+          #else
+            float fogFactor = smoothstep(fogNear, fogFar, vFogDepth);
+          #endif
+          // Sous terre, le lointain se perd dans le noir, pas dans la couleur du ciel.
+          gl_FragColor.rgb = mix(gl_FragColor.rgb, fogColor * max(lightCurve(vLight.x), 0.02), fogFactor);
+        #endif
       `);
   };
 
-  material.customProgramCacheKey = () => 'blokara-terrain-v2';
+  material.customProgramCacheKey = () => 'blokara-terrain-v3';
   material.userData.uniforms = uniforms;
   return material;
 }

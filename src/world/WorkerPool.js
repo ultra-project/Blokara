@@ -8,6 +8,7 @@ export class WorkerPool {
     this.pending = new Map();
     this.nextId = 1;
     this.genTimes = [];
+    this.lightTimes = [];
     for (let i = 0; i < size; i++) {
       const w = new Worker(new URL('./chunkWorker.js', import.meta.url), { type: 'module' });
       w.postMessage({ type: 'init', seed });
@@ -47,6 +48,10 @@ export class WorkerPool {
       this.genTimes.push(result.ms);
       if (this.genTimes.length > 60) this.genTimes.shift();
     }
+    if (result.lightMs !== undefined) {
+      this.lightTimes.push(result.lightMs);
+      if (this.lightTimes.length > 60) this.lightTimes.shift();
+    }
     job?.resolve(result);
     this.pump();
   }
@@ -54,5 +59,11 @@ export class WorkerPool {
   get averageGenMs() {
     if (!this.genTimes.length) return 0;
     return this.genTimes.reduce((a, b) => a + b, 0) / this.genTimes.length;
+  }
+
+  /** Temps moyen du calcul de lumière d'un chunk dans le worker (ms). */
+  get averageLightMs() {
+    if (!this.lightTimes.length) return 0;
+    return this.lightTimes.reduce((a, b) => a + b, 0) / this.lightTimes.length;
   }
 }
