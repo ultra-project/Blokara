@@ -1,1 +1,152 @@
-{"blocks":{}}
+{
+ "_comment": "Butin du chantier « blocs non cubiques et construction ». Absent = le bloc lui-même ; une table remplace ce comportement.",
+ "blocks": {
+  "feuilles_chene": [
+   {
+    "id": "pousse_chene",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "id": "pomme",
+    "chance": 0.005
+   }
+  ],
+  "feuilles_epicea": [
+   {
+    "id": "pousse_epicea",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "feuilles_bouleau": [
+   {
+    "id": "pousse_bouleau",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "feuilles_acajou": [
+   {
+    "id": "pousse_acajou",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "feuilles_acacia": [
+   {
+    "id": "pousse_acacia",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "feuilles_chene_noir": [
+   {
+    "id": "pousse_chene_noir",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "id": "pomme",
+    "chance": 0.005
+   }
+  ],
+  "feuilles_cerisier": [
+   {
+    "id": "pousse_cerisier",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "herbe_haute": [
+   {
+    "id": "graines_ble",
+    "chance": 0.125
+   }
+  ],
+  "fougere": [
+   {
+    "id": "graines_ble",
+    "chance": 0.125
+   }
+  ],
+  "grande_herbe": [
+   {
+    "id": "graines_ble",
+    "chance": 0.125
+   }
+  ],
+  "buisson_mort": [
+   {
+    "id": "baton",
+    "min": 0,
+    "max": 2
+   }
+  ],
+  "toile": [
+   {
+    "id": "ficelle"
+   }
+  ],
+  "bibliotheque": [
+   {
+    "id": "livre",
+    "min": 3,
+    "max": 3
+   }
+  ],
+  "verre": [],
+  "vitre": [],
+  "glace": [],
+  "couche_neige": [
+   {
+    "id": "boule_neige"
+   }
+  ],
+  "chemin_terre": [
+   {
+    "id": "terre"
+   }
+  ],
+  "pierre_lumineuse": [
+   {
+    "id": "pierre_lumineuse"
+   }
+  ]
+ }
+}
