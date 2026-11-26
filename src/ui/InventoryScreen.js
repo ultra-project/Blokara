@@ -53,6 +53,7 @@ export class InventoryScreen {
       this.hovered = ref?.get() ?? null;
       this.renderFooter();
     });
+    window.addEventListener('resize', () => { if (this.isOpen) this.fit(); });
     document.addEventListener('mousemove', (e) => {
       this.cursorEl.style.left = `${e.clientX}px`;
       this.cursorEl.style.top = `${e.clientY}px`;
@@ -126,9 +127,16 @@ export class InventoryScreen {
           <div class="craft">${grid(cells, 2, 'grid')}${ARROW}<div class="result">${craftOut(2)}<span class="result-name"></span></div></div></div>
       </div>`;
       if (this.player.creative) {
+        // Tous les objets, par pages de 2 rangées (pas de barre de défilement).
         const keys = Object.keys(ITEMS);
-        top += `<div class="box"><span class="box-title">Tous les objets (Créatif)</span>
-          ${grid(keys.map((id) => slot({ group: 'creative', id, get: () => ({ id, count: 1 }), set: () => {}, accepts: () => false })), 9, 'inv-grid creative-grid')}</div>`;
+        const per = 18;
+        const pages = Math.ceil(keys.length / per);
+        this.creativePage = Math.min(this.creativePage ?? 0, pages - 1);
+        const shown = keys.slice(this.creativePage * per, this.creativePage * per + per);
+        while (shown.length < per) shown.push(null);
+        top += `<div class="box"><div class="box-head"><span class="box-title">Tous les objets</span>
+          <span class="pager"><button data-page="-1">◀</button>${this.creativePage + 1} / ${pages}<button data-page="1">▶</button></span></div>
+          ${grid(shown.map((id) => slot({ group: 'creative', id, get: () => (id ? { id, count: 1 } : null), set: () => {}, accepts: () => false })), 9)}</div>`;
       }
     } else if (k === 'etabli') {
       title = 'Établi'; plank = 'red'; subtitle = 'Fabrication 3×3';
@@ -151,8 +159,7 @@ export class InventoryScreen {
     const hot = grid(Array.from({ length: 9 }, (_, i) => slot(this.invRef(i), '', `<span class="num">${i + 1}</span>`)), 9);
 
     this.root.className = 'modal';
-    const compact = k === 'coffre' || (k === 'inventaire' && this.player.creative);
-    this.root.innerHTML = `<div class="frame${compact ? ' compact' : ''}">
+    this.root.innerHTML = `<div class="frame">
       <div class="plank ${plank}"><span class="nail"></span><h1>${title}</h1><span class="nail"></span></div>
       <button class="close-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24" width="22" height="22"><path stroke="#fff" stroke-width="4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button>
       <div class="wood"><section class="paper">
@@ -164,6 +171,18 @@ export class InventoryScreen {
       </section></div></div>`;
     this.hovered = null;
     this.render();
+    this.fit();
+  }
+
+  /** Réduit le cadre pour qu'il tienne entièrement dans la fenêtre (jamais de défilement). */
+  fit() {
+    const frame = this.root.querySelector('.frame');
+    if (!frame) return;
+    frame.style.transform = '';
+    const h = frame.offsetHeight + 40; // planche du titre au-dessus du cadre
+    const w = frame.offsetWidth + 20;
+    const scale = Math.min(1, (window.innerHeight - 24) / h, (window.innerWidth - 24) / w);
+    if (scale < 1) frame.style.transform = `scale(${scale})`;
   }
 
   render() {
@@ -228,6 +247,13 @@ export class InventoryScreen {
   onMouseDown(e) {
     e.preventDefault();
     if (e.target.closest('[data-close]')) { this.close(); return; }
+    const pageBtn = e.target.closest('[data-page]');
+    if (pageBtn) {
+      const pages = Math.ceil(Object.keys(ITEMS).length / 18);
+      this.creativePage = ((this.creativePage ?? 0) + Number(pageBtn.dataset.page) + pages) % pages;
+      this.build();
+      return;
+    }
     const el = e.target.closest('[data-ref]');
     if (!el) {
       // Clic hors du panneau : on jette la pile tenue.
@@ -239,7 +265,7 @@ export class InventoryScreen {
       return;
     }
     const ref = this.refs[Number(el.dataset.ref)];
-    if (ref.group === 'creative') this.clickCreative(ref, e);
+    if (ref.group === 'creative') { if (ref.id) this.clickCreative(ref, e); }
     else if (ref.output) this.clickOutput(ref, e.shiftKey);
     else if (e.shiftKey) this.quickMove(ref);
     else this.clickSlot(ref, e.button);

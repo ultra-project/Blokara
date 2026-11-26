@@ -26,6 +26,7 @@
   --nail: #b7c08f;
   --wobbly: 14px 9px 16px 10px / 10px 15px 9px 14px;
   --wobbly-s: 9px 6px 10px / 6px 10px 6px 9px;
+  --slot-r: 5px 4px 6px 4px;
   --title: 'Londrina Solid', Nunito, system-ui, sans-serif;
   --body: Nunito, system-ui, sans-serif;
 }
@@ -71,18 +72,19 @@ body.no-hud #hud-bottom, body.no-hud #crosshair, body.no-hud #debug, body.no-hud
   box-sizing: border-box; background: rgba(42, 28, 23, 0.55); z-index: 5; }
 
 /* Cadre bois + papier (inventaire, écran titre) */
-.frame { position: relative; width: min(688px, 100%); max-height: calc(100% - 40px); margin-top: 30px; }
+.frame { position: relative; width: 688px; max-width: 100%; margin-top: 30px; transform-origin: center center; }
 .frame::before, .frame::after { content: ''; position: absolute; pointer-events: none; }
 .frame::before { inset: 8px -8px -8px; background: var(--paper-3); transform: rotate(-1.4deg); }
 .frame::after { inset: -6px -6px 4px; background: var(--paper-2); transform: rotate(1.1deg); }
 .frame > .wood {
   position: relative; z-index: 1; padding: 10px; background: var(--wood); border: 4px solid var(--outline);
   border-radius: var(--wobbly); box-shadow: inset 0 4px 0 var(--wood-light), inset 0 -5px 0 var(--wood-dark), 0 8px 0 rgba(0,0,0,0.35);
-  max-height: calc(100vh - 80px); display: flex; flex-direction: column; box-sizing: border-box;
+  display: flex; flex-direction: column; box-sizing: border-box;
 }
+.title-frame > .wood { max-height: calc(100vh - 80px); }
 .paper {
   position: relative; box-sizing: border-box; padding: 44px 24px 18px; background: var(--paper); color: var(--ink);
-  display: flex; flex-direction: column; gap: 14px; overflow-y: auto; width: 100%; min-height: 0;
+  display: flex; flex-direction: column; gap: 12px; overflow: hidden; width: 100%; min-height: 0;
 }
 .paper > * { flex-shrink: 0; }
 .frame > .plank { position: absolute; left: 22px; top: -30px; z-index: 2; }
@@ -94,14 +96,14 @@ body.no-hud #hud-bottom, body.no-hud #crosshair, body.no-hud #debug, body.no-hud
 .subtitle { margin: -10px 0 0; font: 800 14px var(--body); color: var(--ink-soft); }
 .box {
   box-sizing: border-box; background: var(--panel); border: 3px solid var(--panel-border); border-radius: var(--wobbly);
-  box-shadow: inset 0 4px 0 rgba(58, 39, 32, 0.18); padding: 12px 12px 14px; display: flex; flex-direction: column; gap: 8px;
+  box-shadow: inset 0 4px 0 rgba(58, 39, 32, 0.18); padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 6px;
 }
 .box-title { font: 400 18px var(--title); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); }
 .box-title.sep { margin-top: 4px; padding-top: 8px; border-top: 3px dashed var(--panel-border); }
 
 /* --- Cases d'objets ---------------------------------------------------------------- */
 .slot {
-  position: relative; box-sizing: border-box; aspect-ratio: 1 / 1; border-radius: var(--wobbly-s); user-select: none;
+  position: relative; box-sizing: border-box; aspect-ratio: 1 / 1; border-radius: var(--slot-r); user-select: none;
   display: flex; align-items: center; justify-content: center; background: var(--slot); border: 3px solid var(--paper);
   box-shadow: inset 0 4px 0 rgba(0, 0, 0, 0.25);
 }
@@ -144,7 +146,7 @@ body.no-hud #hud-bottom, body.no-hud #crosshair, body.no-hud #debug, body.no-hud
 .bar.air .fill { background: var(--teal); }
 #bars.low .bar.health { animation: shake 0.3s infinite; }
 @keyframes shake { 50% { transform: translateY(-2px); } }
-#hotbar { display: grid; grid-template-columns: repeat(9, minmax(0, 66px)); gap: 8px; width: 100%; justify-content: center; }
+#hotbar { display: grid; grid-template-columns: repeat(9, minmax(0, 62px)); gap: 4px; width: 100%; justify-content: center; }
 #hotbar .slot { box-shadow: inset 0 4px 0 rgba(0,0,0,0.25), 0 5px 0 rgba(0,0,0,0.35); transition: transform 120ms; }
 #hotbar .slot.selected { border: 4px solid var(--gold); transform: translateY(-6px) rotate(-3deg); }
 
@@ -172,17 +174,21 @@ body.no-hud #hud-bottom, body.no-hud #crosshair, body.no-hud #debug, body.no-hud
 .avatar .legs { display: flex; outline: 3px solid var(--outline); }
 .avatar .legs div { width: 15px; height: 44px; background: #6b4a3a; box-shadow: inset 0 -8px 0 var(--outline); }
 .craft-box { flex: 1; }
-.craft { flex: 1; display: flex; align-items: center; justify-content: center; gap: 14px; }
-.craft .grid { display: grid; gap: 6px; }
+.craft { flex: 1; display: flex; align-items: center; justify-content: center; gap: 14px; padding-bottom: 22px; }
+.craft .grid { display: grid; gap: 3px; }
 .craft .grid .slot { width: 54px; }
 .arrow-icon { flex-shrink: 0; }
-.result { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.result { position: relative; display: flex; align-items: center; justify-content: center; }
 .result .slot.output { width: 76px; }
-.result-name { font: 400 18px var(--title); letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink); min-height: 22px; text-align: center; }
-.inv-grid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 6px; }
+.result-name { position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); white-space: nowrap;
+  font: 400 17px var(--title); letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink); text-align: center; }
+.inv-grid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 3px; }
 .inv-grid .slot { cursor: pointer; }
 .inv-grid .slot:hover, .craft .slot:hover, .furnace .slot:hover, .result .slot:hover { filter: brightness(1.18); }
-.creative-grid { max-height: 196px; overflow-y: auto; padding-right: 4px; }
+.box-head { display: flex; align-items: center; justify-content: space-between; }
+.pager { display: flex; align-items: center; gap: 6px; font: 800 13px var(--body); color: var(--ink); }
+.pager button { width: 28px; height: 26px; padding: 0 0 2px; border: 3px solid var(--outline); border-radius: var(--slot-r);
+  background: var(--tan); box-shadow: inset 0 -3px 0 var(--tan-shadow); color: var(--ink); font: 900 14px var(--body); cursor: pointer; }
 .furnace { display: flex; align-items: center; justify-content: center; gap: 28px; padding: 6px 0; }
 .furnace .col { display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .furnace .col .slot { width: 58px; cursor: pointer; }
@@ -202,7 +208,8 @@ body.no-hud #hud-bottom, body.no-hud #crosshair, body.no-hud #debug, body.no-hud
 
 /* --- Écran titre --------------------------------------------------------------------- */
 #overlay { cursor: pointer; }
-.title-frame .paper { align-items: stretch; cursor: default; }
+.title-frame .paper { align-items: stretch; cursor: default; overflow-y: auto; scrollbar-width: none; }
+.title-frame .paper::-webkit-scrollbar { display: none; }
 #overlay-status { margin: 0; text-align: center; font: 900 26px var(--title); letter-spacing: 0.04em; text-transform: uppercase; }
 #overlay-world { margin: -6px 0 0; text-align: center; font: 800 14px var(--body); color: var(--ink-soft); }
 #progress { height: 22px; box-sizing: border-box; padding: 3px; background: var(--outline); border: 3px solid var(--paper-3); border-radius: 14px 10px; }
@@ -246,20 +253,5 @@ body.no-hud #hud-bottom, body.no-hud #crosshair, body.no-hud #debug, body.no-hud
   #bars { gap: 8px; }
   .bar .value { font-size: 16px; }
   .top-row { flex-direction: column; }
-  .avatar { display: none; }
 }
 
-/* Écrans très remplis (coffre, Créatif) : cases plus petites pour éviter le défilement. */
-.frame.compact .inv-grid { grid-template-columns: repeat(9, 50px) !important; justify-content: center; gap: 5px; }
-.frame.compact .paper { gap: 10px; padding-top: 36px; }
-.frame.compact .box { padding: 8px 10px 10px; gap: 6px; }
-.frame.compact .slot .count { font-size: 14px; }
-.frame.compact .creative-grid { max-height: 112px; }
-.frame.compact .avatar { display: none; }
-.frame.compact .craft .grid .slot { width: 46px; }
-.frame.compact .result .slot.output { width: 62px; }
-.frame.compact .paper { gap: 8px; padding-bottom: 10px; }
-.frame.compact .creative-grid { max-height: 104px; }
-.frame.compact .craft-box .box-title { display: none; }
-.frame.compact .result-name { min-height: 0; font-size: 15px; }
-.frame.compact .inv-footer { min-height: 24px; }
