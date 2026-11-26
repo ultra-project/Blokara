@@ -10,6 +10,7 @@ import { WorldStorage } from './storage/WorldStorage.js';
 import { Hud } from './ui/Hud.js';
 import { InventoryScreen } from './ui/InventoryScreen.js';
 import { BlockEntities } from './gameplay/BlockEntities.js';
+import { EntityManager } from './entity/EntityManager.js';
 import { t, blockName } from './i18n.js';
 
 const BIOME_NAMES = {
@@ -73,6 +74,11 @@ const blockEntities = new BlockEntities();
 blockEntities.restore(meta?.blockEntities);
 player.blockEntities = blockEntities;
 const hud = new Hud(player);
+
+// Créatures et objets au sol (§8) : le joueur s'en sert pour lâcher des objets et frapper.
+const entities = new EntityManager({ scene, world, player, cycle });
+if (meta?.entities) entities.restore(meta.entities);
+player.entities = entities;
 const screen = new InventoryScreen(player);
 player.onOpenScreen = (kind, be) => screen.open(kind, be);
 screen.onClose = () => { if (!player.dead) player.lock(); };
@@ -168,6 +174,7 @@ async function save(reason) {
   try {
     await storage.save({
       seed, time: cycle.time, player: player.serialize(), blockEntities: blockEntities.serialize(),
+      entities: entities.serialize(),
       created: meta?.created ?? Date.now(),
     }, chunks);
     meta = { ...(meta ?? {}), created: meta?.created ?? Date.now() };
@@ -198,6 +205,7 @@ function frame() {
   blockEntities.tick(dt);
   world.update(player.position);
   cycle.update(dt, player.position);
+  if (readyTime !== null) entities.update(dt);
   sky.update(camera, cycle);
   clouds.update(camera, cycle, elapsed);
   world.updateShaders(elapsed, cycle);
@@ -262,6 +270,7 @@ function debugLines() {
     `Vie ${player.vitals.health.toFixed(1)} · faim ${player.vitals.hunger} · saturation ${player.vitals.saturation.toFixed(1)} · épuisement ${player.vitals.exhaustion.toFixed(2)} · air ${player.vitals.air.toFixed(1)}`,
     `Chunks affichés ${world.loadedChunkCount} / chargés ${world.chunks.size} · tâches ${world.pool.busy}`,
     `Génération ${world.pool.averageGenMs.toFixed(1)} ms/chunk · ${world.pool.size} workers`,
+    `Entités ${entities.count} (${entities.passiveCount} passives, ${entities.hostileCount} hostiles) · IA ${entities.stats.aiMs.toFixed(2)} ms`,
     `Jour ${Math.floor(cycle.time / DAY_LENGTH)} · tick ${cycle.ticks} · lune ${cycle.moonPhase}/8`,
     `Mémoire JS ${mem} · non sauvegardés ${world.unsaved.size}`,
     `Monde prêt en ${readyTime?.toFixed(1) ?? '…'} s · seed ${seed}`,
@@ -292,4 +301,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { world, player, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };
+window.blokara = { world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };

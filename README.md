@@ -75,9 +75,10 @@ génération et maillage dans des Web Workers.
 | Vie, faim, oxygène | ✅ Régénération, famine, chute, noyade, lave, vide ; mort et réapparition |
 | Lumière | ✅ Ciel + blocs 0–15 par BFS entre chunks, lumière douce, torche (14) |
 | Jour / nuit | ✅ 20 minutes, 8 phases de lune |
-| 6 créatures | ⏳ En cours |
+| 6 créatures | ✅ Vache, cochon, mouton, poulet (passifs), zombie, squelette (hostiles) : IA par buts, A*, apparition selon la lumière, butin |
+| Combat, objets au sol | ✅ Recharge d'attaque, critiques, recul ; objets lâchés ramassés au contact, perdus à la mort |
 
-**Pas encore fait** (jalons suivants) : blocs non cubiques (escaliers, dalles, portes, fleurs), torches murales,
+**Pas encore fait** (jalons suivants) : élevage, tonte, sons et particules, collision joueur ↔ créatures, blocs non cubiques (escaliers, dalles, portes, fleurs), torches murales,
 eau et lave qui coulent, gravité du sable, armures, lits, structures, multijoueur.
 Les arbres ne débordent pas encore sur les chunks voisins.
 
@@ -108,6 +109,7 @@ src/
     chunkWorker.js         Worker : génération + maillage
     WorkerPool.js          Pool de workers
     Chunk.js, World.js     Cycle de vie des chunks : demande → disque ou génération → maillage → déchargement
+  entity/                  Créatures (Mob, modèles articulés, IA par buts, A*), objets au sol, flèches, apparition
   render/                  Shaders terrain et eau, ciel (8 phases de lune), nuages, jour/nuit 20 min, post-traitement
 tests/                     Tests Node : génération, sauvegarde, maillage, lumière, physique, fabrication, survie
 ```

@@ -68,7 +68,7 @@ body.no-hud #bars, body.no-hud #attack-charge { display: none; }
 #cursor-stack img { width: 32px; height: 32px; margin: 4px; image-rendering: pixelated; }
 #cursor-stack .count { position: absolute; right: 2px; bottom: 0; font: bold 13px/1 ui-monospace, monospace;
   text-shadow: 1px 1px 0 #000, -1px -1px 0 #000; }
-#item-name { position: fixed; bottom: 74px; left: 50%; transform: translateX(-50%); font-size: 14px;
+#item-name { position: fixed; bottom: 112px; left: 50%; transform: translateX(-50%); font-size: 14px;
   text-shadow: 0 1px 2px #000; opacity: 0; transition: opacity 0.4s; pointer-events: none; }
 #item-name.show { opacity: 1; transition: none; }
 
