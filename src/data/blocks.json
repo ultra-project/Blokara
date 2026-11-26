@@ -603,9 +603,9 @@
    "light": 0,
    "gravity": false,
    "colors": {
-    "top": "#f4f8ff",
-    "side": "#e8eef7",
-    "bottom": "#d5dde8"
+    "top": "#d9e1ec",
+    "side": "#cdd6e3",
+    "bottom": "#c2cbd8"
    }
   },
   {

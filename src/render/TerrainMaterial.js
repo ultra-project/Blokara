@@ -179,8 +179,8 @@ export function createTerrainMaterial() {
             // Neige : congères douces, creux légèrement bleutés, grains fins et quelques cristaux brillants.
             float drift = valueNoise(plane * 1.7 + cell * 0.31);
             float fineN = hash21(floor(plane * 8.0) / 8.0 + cell);
-            col = mix(vec3(0.78, 0.85, 1.0), vec3(1.0), 0.45 + 0.55 * drift) * 1.06;
-            detail = mix(0.97, 1.03, grain) * mix(0.97, 1.02, fineN);
+            col *= mix(vec3(0.74, 0.82, 0.98), vec3(1.0), smoothstep(0.15, 0.85, drift));
+            detail = mix(0.95, 1.04, grain) * mix(0.95, 1.03, fineN);
             if (bFace == 2.0) {
               // Côtés : strates de neige tassée, plus marquées vers le bas du bloc.
               float layer = fract(plane.y * 4.0 + hash21(vec2(cell.x + cell.y * 7.0, 1.0)) * 0.5);
