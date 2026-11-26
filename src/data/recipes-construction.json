@@ -1,1 +1,1942 @@
-{"tags":{},"shaped":[],"shapeless":[],"smelting":[],"fuels":{}}
+{
+ "_comment": "Recettes du chantier « blocs non cubiques et construction » (fusionnées par src/gameplay/crafting.js).",
+ "tags": {
+  "#planches": [
+   "planches_chene",
+   "planches_epicea",
+   "planches_bouleau",
+   "planches_acajou",
+   "planches_acacia",
+   "planches_chene_noir",
+   "planches_cerisier"
+  ],
+  "#laines": [
+   "laine_blanche",
+   "laine_orange",
+   "laine_magenta",
+   "laine_bleu_clair",
+   "laine_jaune",
+   "laine_vert_clair",
+   "laine_rose",
+   "laine_grise",
+   "laine_gris_clair",
+   "laine_cyan",
+   "laine_violette",
+   "laine_bleue",
+   "laine_marron",
+   "laine_verte",
+   "laine_rouge",
+   "laine_noire"
+  ],
+  "#buches_toutes": [
+   "buche_chene",
+   "buche_epicea",
+   "buche_bouleau",
+   "buche_acajou",
+   "buche_acacia",
+   "buche_chene_noir",
+   "buche_cerisier"
+  ]
+ },
+ "shaped": [
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_chene"
+   },
+   "result": {
+    "id": "escaliers_chene",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_chene"
+   },
+   "result": {
+    "id": "dalle_chene",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_chene"
+   },
+   "result": {
+    "id": "porte_chene",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_chene"
+   },
+   "result": {
+    "id": "trappe_chene",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#|#",
+    "#|#"
+   ],
+   "key": {
+    "#": "planches_chene",
+    "|": "baton"
+   },
+   "result": {
+    "id": "barriere_chene",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "|#|",
+    "|#|"
+   ],
+   "key": {
+    "#": "planches_chene",
+    "|": "baton"
+   },
+   "result": {
+    "id": "portillon_chene",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_epicea"
+   },
+   "result": {
+    "id": "escaliers_epicea",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_epicea"
+   },
+   "result": {
+    "id": "dalle_epicea",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_epicea"
+   },
+   "result": {
+    "id": "porte_epicea",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_epicea"
+   },
+   "result": {
+    "id": "trappe_epicea",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#|#",
+    "#|#"
+   ],
+   "key": {
+    "#": "planches_epicea",
+    "|": "baton"
+   },
+   "result": {
+    "id": "barriere_epicea",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "|#|",
+    "|#|"
+   ],
+   "key": {
+    "#": "planches_epicea",
+    "|": "baton"
+   },
+   "result": {
+    "id": "portillon_epicea",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_bouleau"
+   },
+   "result": {
+    "id": "escaliers_bouleau",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_bouleau"
+   },
+   "result": {
+    "id": "dalle_bouleau",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_bouleau"
+   },
+   "result": {
+    "id": "porte_bouleau",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_bouleau"
+   },
+   "result": {
+    "id": "trappe_bouleau",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#|#",
+    "#|#"
+   ],
+   "key": {
+    "#": "planches_bouleau",
+    "|": "baton"
+   },
+   "result": {
+    "id": "barriere_bouleau",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "|#|",
+    "|#|"
+   ],
+   "key": {
+    "#": "planches_bouleau",
+    "|": "baton"
+   },
+   "result": {
+    "id": "portillon_bouleau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_acajou"
+   },
+   "result": {
+    "id": "escaliers_acajou",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_acajou"
+   },
+   "result": {
+    "id": "dalle_acajou",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_acajou"
+   },
+   "result": {
+    "id": "porte_acajou",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_acajou"
+   },
+   "result": {
+    "id": "trappe_acajou",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#|#",
+    "#|#"
+   ],
+   "key": {
+    "#": "planches_acajou",
+    "|": "baton"
+   },
+   "result": {
+    "id": "barriere_acajou",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "|#|",
+    "|#|"
+   ],
+   "key": {
+    "#": "planches_acajou",
+    "|": "baton"
+   },
+   "result": {
+    "id": "portillon_acajou",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_acacia"
+   },
+   "result": {
+    "id": "escaliers_acacia",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_acacia"
+   },
+   "result": {
+    "id": "dalle_acacia",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_acacia"
+   },
+   "result": {
+    "id": "porte_acacia",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_acacia"
+   },
+   "result": {
+    "id": "trappe_acacia",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#|#",
+    "#|#"
+   ],
+   "key": {
+    "#": "planches_acacia",
+    "|": "baton"
+   },
+   "result": {
+    "id": "barriere_acacia",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "|#|",
+    "|#|"
+   ],
+   "key": {
+    "#": "planches_acacia",
+    "|": "baton"
+   },
+   "result": {
+    "id": "portillon_acacia",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_chene_noir"
+   },
+   "result": {
+    "id": "escaliers_chene_noir",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_chene_noir"
+   },
+   "result": {
+    "id": "dalle_chene_noir",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_chene_noir"
+   },
+   "result": {
+    "id": "porte_chene_noir",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_chene_noir"
+   },
+   "result": {
+    "id": "trappe_chene_noir",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#|#",
+    "#|#"
+   ],
+   "key": {
+    "#": "planches_chene_noir",
+    "|": "baton"
+   },
+   "result": {
+    "id": "barriere_chene_noir",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "|#|",
+    "|#|"
+   ],
+   "key": {
+    "#": "planches_chene_noir",
+    "|": "baton"
+   },
+   "result": {
+    "id": "portillon_chene_noir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_cerisier"
+   },
+   "result": {
+    "id": "escaliers_cerisier",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_cerisier"
+   },
+   "result": {
+    "id": "dalle_cerisier",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_cerisier"
+   },
+   "result": {
+    "id": "porte_cerisier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_cerisier"
+   },
+   "result": {
+    "id": "trappe_cerisier",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#|#",
+    "#|#"
+   ],
+   "key": {
+    "#": "planches_cerisier",
+    "|": "baton"
+   },
+   "result": {
+    "id": "barriere_cerisier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "|#|",
+    "|#|"
+   ],
+   "key": {
+    "#": "planches_cerisier",
+    "|": "baton"
+   },
+   "result": {
+    "id": "portillon_cerisier",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "pierre"
+   },
+   "result": {
+    "id": "escaliers_pierre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "pierre"
+   },
+   "result": {
+    "id": "dalle_pierre",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "pierre_taillee"
+   },
+   "result": {
+    "id": "escaliers_pierre_taillee",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "pierre_taillee"
+   },
+   "result": {
+    "id": "dalle_pierre_taillee",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "pierre_taillee"
+   },
+   "result": {
+    "id": "muret_pierre_taillee",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "briques"
+   },
+   "result": {
+    "id": "escaliers_briques",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "briques"
+   },
+   "result": {
+    "id": "dalle_briques",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "briques"
+   },
+   "result": {
+    "id": "muret_briques",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "briques_pierre"
+   },
+   "result": {
+    "id": "escaliers_briques_pierre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "briques_pierre"
+   },
+   "result": {
+    "id": "dalle_briques_pierre",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "briques_pierre"
+   },
+   "result": {
+    "id": "muret_briques_pierre",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "gres"
+   },
+   "result": {
+    "id": "escaliers_gres",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "gres"
+   },
+   "result": {
+    "id": "dalle_gres",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "ardoisombre_taillee"
+   },
+   "result": {
+    "id": "escaliers_ardoisombre_taillee",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "ardoisombre_taillee"
+   },
+   "result": {
+    "id": "dalle_ardoisombre_taillee",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "ardoisombre_taillee"
+   },
+   "result": {
+    "id": "muret_ardoisombre_taillee",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "pierre"
+   },
+   "result": {
+    "id": "briques_pierre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "ardoisombre_polie"
+   },
+   "result": {
+    "id": "briques_ardoisombre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "brique"
+   },
+   "result": {
+    "id": "briques",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "granite"
+   },
+   "result": {
+    "id": "granite_poli",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "diorite"
+   },
+   "result": {
+    "id": "diorite_polie",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "andesite"
+   },
+   "result": {
+    "id": "andesite_polie",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "ardoisombre_taillee"
+   },
+   "result": {
+    "id": "ardoisombre_polie",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "sable_rouge"
+   },
+   "result": {
+    "id": "gres_rouge",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_gres"
+   },
+   "result": {
+    "id": "gres_taille",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "verre"
+   },
+   "result": {
+    "id": "vitre",
+    "count": 16
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "lingot_fer"
+   },
+   "result": {
+    "id": "barreaux_fer",
+    "count": 16
+   }
+  },
+  {
+   "pattern": [
+    "CCC"
+   ],
+   "key": {
+    "C": "canne_a_sucre"
+   },
+   "result": {
+    "id": "papier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "LLL",
+    "###"
+   ],
+   "key": {
+    "#": "#planches",
+    "L": "livre"
+   },
+   "result": {
+    "id": "bibliotheque",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "| |",
+    "|||",
+    "| |"
+   ],
+   "key": {
+    "|": "baton"
+   },
+   "result": {
+    "id": "echelle",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "F",
+    "T",
+    "F"
+   ],
+   "key": {
+    "F": "lingot_fer",
+    "T": "torche"
+   },
+   "result": {
+    "id": "lanterne",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "VT",
+    "TV"
+   ],
+   "key": {
+    "V": "verre",
+    "T": "torche"
+   },
+   "result": {
+    "id": "pierre_lumineuse",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "###"
+   ],
+   "key": {
+    "L": "#laines",
+    "#": "#planches"
+   },
+   "result": {
+    "id": "lit",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "bloc_neige"
+   },
+   "result": {
+    "id": "couche_neige",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "boule_neige"
+   },
+   "result": {
+    "id": "bloc_neige",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "glace"
+   },
+   "result": {
+    "id": "glace_compactee",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "ble"
+   },
+   "result": {
+    "id": "botte_foin",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "tranche_pasteque"
+   },
+   "result": {
+    "id": "pasteque",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "lingot_fer"
+   },
+   "result": {
+    "id": "bloc_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "lingot_or"
+   },
+   "result": {
+    "id": "bloc_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "diamant"
+   },
+   "result": {
+    "id": "bloc_diamant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "emeraude"
+   },
+   "result": {
+    "id": "bloc_emeraude",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "lapis"
+   },
+   "result": {
+    "id": "bloc_lapis",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "charbon"
+   },
+   "result": {
+    "id": "bloc_charbon",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "lingot_cuivre"
+   },
+   "result": {
+    "id": "bloc_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "poudre_voltite"
+   },
+   "result": {
+    "id": "bloc_voltite",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "buche_epicea"
+   ],
+   "result": {
+    "id": "planches_epicea",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_bouleau"
+   ],
+   "result": {
+    "id": "planches_bouleau",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_acajou"
+   ],
+   "result": {
+    "id": "planches_acajou",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_acacia"
+   ],
+   "result": {
+    "id": "planches_acacia",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_chene_noir"
+   ],
+   "result": {
+    "id": "planches_chene_noir",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_cerisier"
+   ],
+   "result": {
+    "id": "planches_cerisier",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_taillee",
+    "lianes"
+   ],
+   "result": {
+    "id": "pierre_moussue_taillee",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "briques_pierre",
+    "lianes"
+   ],
+   "result": {
+    "id": "briques_pierre_moussues",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_orange"
+   ],
+   "result": {
+    "id": "laine_orange",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_magenta"
+   ],
+   "result": {
+    "id": "laine_magenta",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_bleu_clair"
+   ],
+   "result": {
+    "id": "laine_bleu_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_jaune"
+   ],
+   "result": {
+    "id": "laine_jaune",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_vert_clair"
+   ],
+   "result": {
+    "id": "laine_vert_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_rose"
+   ],
+   "result": {
+    "id": "laine_rose",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_gris"
+   ],
+   "result": {
+    "id": "laine_grise",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_gris_clair"
+   ],
+   "result": {
+    "id": "laine_gris_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_cyan"
+   ],
+   "result": {
+    "id": "laine_cyan",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_violet"
+   ],
+   "result": {
+    "id": "laine_violette",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_bleu"
+   ],
+   "result": {
+    "id": "laine_bleue",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_marron"
+   ],
+   "result": {
+    "id": "laine_marron",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_vert"
+   ],
+   "result": {
+    "id": "laine_verte",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_rouge"
+   ],
+   "result": {
+    "id": "laine_rouge",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "laine_blanche",
+    "colorant_noir"
+   ],
+   "result": {
+    "id": "laine_noire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pissenlit"
+   ],
+   "result": {
+    "id": "colorant_jaune",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "coquelicot"
+   ],
+   "result": {
+    "id": "colorant_rouge",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "orchidee_bleue"
+   ],
+   "result": {
+    "id": "colorant_bleu_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "allium"
+   ],
+   "result": {
+    "id": "colorant_magenta",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "houstonie"
+   ],
+   "result": {
+    "id": "colorant_gris_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "tulipe_rouge"
+   ],
+   "result": {
+    "id": "colorant_rouge",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "tulipe_orange"
+   ],
+   "result": {
+    "id": "colorant_orange",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "tulipe_blanche"
+   ],
+   "result": {
+    "id": "colorant_gris_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "tulipe_rose"
+   ],
+   "result": {
+    "id": "colorant_rose",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "marguerite"
+   ],
+   "result": {
+    "id": "colorant_gris_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bleuet"
+   ],
+   "result": {
+    "id": "colorant_bleu",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "muguet"
+   ],
+   "result": {
+    "id": "colorant_blanc",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "tournesol"
+   ],
+   "result": {
+    "id": "colorant_jaune",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "lilas"
+   ],
+   "result": {
+    "id": "colorant_magenta",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "rosier"
+   ],
+   "result": {
+    "id": "colorant_rouge",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "pivoine"
+   ],
+   "result": {
+    "id": "colorant_rose",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "poudre_os"
+   ],
+   "result": {
+    "id": "colorant_blanc",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "lapis"
+   ],
+   "result": {
+    "id": "colorant_bleu",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "betterave"
+   ],
+   "result": {
+    "id": "colorant_rouge",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "charbon"
+   ],
+   "result": {
+    "id": "colorant_noir",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "colorant_jaune",
+    "colorant_rouge"
+   ],
+   "result": {
+    "id": "colorant_orange",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "colorant_bleu",
+    "colorant_blanc"
+   ],
+   "result": {
+    "id": "colorant_bleu_clair",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "colorant_rouge",
+    "colorant_blanc"
+   ],
+   "result": {
+    "id": "colorant_rose",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "colorant_vert",
+    "colorant_blanc"
+   ],
+   "result": {
+    "id": "colorant_vert_clair",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "colorant_noir",
+    "colorant_blanc"
+   ],
+   "result": {
+    "id": "colorant_gris",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "colorant_gris",
+    "colorant_blanc"
+   ],
+   "result": {
+    "id": "colorant_gris_clair",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "colorant_bleu",
+    "colorant_vert"
+   ],
+   "result": {
+    "id": "colorant_cyan",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "colorant_bleu",
+    "colorant_rouge"
+   ],
+   "result": {
+    "id": "colorant_violet",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "colorant_violet",
+    "colorant_rose"
+   ],
+   "result": {
+    "id": "colorant_magenta",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "colorant_rouge",
+    "colorant_vert"
+   ],
+   "result": {
+    "id": "colorant_marron",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "papier",
+    "papier",
+    "papier",
+    "cuir"
+   ],
+   "result": {
+    "id": "livre",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "botte_foin"
+   ],
+   "result": {
+    "id": "ble",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_fer"
+   ],
+   "result": {
+    "id": "lingot_fer",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_or"
+   ],
+   "result": {
+    "id": "lingot_or",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_diamant"
+   ],
+   "result": {
+    "id": "diamant",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_emeraude"
+   ],
+   "result": {
+    "id": "emeraude",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_lapis"
+   ],
+   "result": {
+    "id": "lapis",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_charbon"
+   ],
+   "result": {
+    "id": "charbon",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_cuivre"
+   ],
+   "result": {
+    "id": "lingot_cuivre",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_voltite"
+   ],
+   "result": {
+    "id": "poudre_voltite",
+    "count": 9
+   }
+  }
+ ],
+ "smelting": [
+  {
+   "input": "buche_epicea",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_bouleau",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_acajou",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_acacia",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_chene_noir",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_cerisier",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "pierre",
+   "result": "pierre_lisse"
+  },
+  {
+   "input": "briques_pierre",
+   "result": "briques_pierre_fissurees"
+  },
+  {
+   "input": "gres",
+   "result": "gres_lisse"
+  },
+  {
+   "input": "boule_argile",
+   "result": "brique"
+  },
+  {
+   "input": "sable_rouge",
+   "result": "verre"
+  },
+  {
+   "input": "sable",
+   "result": "verre"
+  },
+  {
+   "input": "cactus",
+   "result": "colorant_vert"
+  },
+  {
+   "input": "argile",
+   "result": "terre_cuite"
+  }
+ ],
+ "fuels": {
+  "buche_chene": 1.5,
+  "planches_chene": 1.5,
+  "barriere_chene": 1.5,
+  "portillon_chene": 1.5,
+  "escaliers_chene": 1.5,
+  "trappe_chene": 1.5,
+  "dalle_chene": 0.75,
+  "porte_chene": 1,
+  "buche_epicea": 1.5,
+  "planches_epicea": 1.5,
+  "barriere_epicea": 1.5,
+  "portillon_epicea": 1.5,
+  "escaliers_epicea": 1.5,
+  "trappe_epicea": 1.5,
+  "dalle_epicea": 0.75,
+  "porte_epicea": 1,
+  "buche_bouleau": 1.5,
+  "planches_bouleau": 1.5,
+  "barriere_bouleau": 1.5,
+  "portillon_bouleau": 1.5,
+  "escaliers_bouleau": 1.5,
+  "trappe_bouleau": 1.5,
+  "dalle_bouleau": 0.75,
+  "porte_bouleau": 1,
+  "buche_acajou": 1.5,
+  "planches_acajou": 1.5,
+  "barriere_acajou": 1.5,
+  "portillon_acajou": 1.5,
+  "escaliers_acajou": 1.5,
+  "trappe_acajou": 1.5,
+  "dalle_acajou": 0.75,
+  "porte_acajou": 1,
+  "buche_acacia": 1.5,
+  "planches_acacia": 1.5,
+  "barriere_acacia": 1.5,
+  "portillon_acacia": 1.5,
+  "escaliers_acacia": 1.5,
+  "trappe_acacia": 1.5,
+  "dalle_acacia": 0.75,
+  "porte_acacia": 1,
+  "buche_chene_noir": 1.5,
+  "planches_chene_noir": 1.5,
+  "barriere_chene_noir": 1.5,
+  "portillon_chene_noir": 1.5,
+  "escaliers_chene_noir": 1.5,
+  "trappe_chene_noir": 1.5,
+  "dalle_chene_noir": 0.75,
+  "porte_chene_noir": 1,
+  "buche_cerisier": 1.5,
+  "planches_cerisier": 1.5,
+  "barriere_cerisier": 1.5,
+  "portillon_cerisier": 1.5,
+  "escaliers_cerisier": 1.5,
+  "trappe_cerisier": 1.5,
+  "dalle_cerisier": 0.75,
+  "porte_cerisier": 1,
+  "bloc_charbon": 80,
+  "echelle": 1.5,
+  "bibliotheque": 1.5
+ }
+}

@@ -1,7 +1,25 @@
 // Construction du maillage d'un chunk (exécuté dans un Web Worker).
 // Entrée : volume "rembourré" de 18×18 colonnes (le chunk + 1 colonne de chaque voisin),
 // pour le culling des faces en bordure, l'occlusion ambiante et la lumière douce par sommet.
-import { BLOCK, BLOCK_DEFS, BLOCK_COUNT } from './blocks.js';
+//
+// Modèles (champ `model` de blocks.json) : cube, liquid, cross, crop, slab, stairs, door, trapdoor,
+// fence, fence_gate, wall, pane, ladder, vine, torch, layer, path, lantern, lily, cactus, bed.
+// Les formes en boîtes (modelBoxes) servent aussi aux collisions (src/gameplay/blocks-behaviors.js).
+//
+// Conventions d'orientation (état `facing`, n = −Z, e = +X, s = +Z, w = −X) :
+//   escaliers       : sens de la montée (la partie haute est du côté `facing`)
+//   porte           : direction du regard du poseur ; fermée, elle est sur le bord opposé (côté poseur) ;
+//                     `hinge` = côté des gonds vu par le poseur ; ouverte, elle pivote vers `facing`
+//   trappe, échelle, lianes, torche murale : direction opposée au support (le bloc porteur est derrière)
+//   portillon       : direction du regard du poseur (les battants s'ouvrent vers `facing`)
+//   lit             : du pied vers la tête
+//
+// Attributs par sommet (formats imposés par Chunk.js) :
+//   info.x = motif + 64 × variante (variante : tuile de sprite, moitié de porte, fil du bois…)
+//   info.y = type de face + 8 × (u + 64 × v), u et v en seizièmes (sprites seulement)
+//   info.z = ombrage directionnel × teinte de colonne × occlusion ambiante
+import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS } from './blocks.js';
+const PATTERN_COUNT = PATTERNS.length;
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
 
@@ -23,24 +41,255 @@ const FACES = [
 ];
 const AO_LEVELS = [0.42, 0.62, 0.82, 1.0];
 
-// Tables précalculées pour la boucle chaude.
-const TRANSPARENT = new Uint8Array(BLOCK_COUNT);
-const OCCLUDES = new Uint8Array(BLOCK_COUNT);
+// Types de face envoyés au shader.
+export const FACE_TOP = 0, FACE_BOTTOM = 1, FACE_SIDE = 2;
+export const FACE_FLAME = 3;        // émissive (flamme de torche, cœur de lanterne)
+export const FACE_SPRITE = 4;       // tuile de l'atlas de sprites (TerrainMaterial.js), pixels transparents rejetés
+export const FACE_SPRITE_SWAY = 5;  // idem, agitée par le vent (plantes d'un bloc)
+export const FACE_SPRITE_LOW = 6;   // moitié basse d'une plante haute
+export const FACE_SPRITE_HIGH = 7;  // moitié haute d'une plante haute
+const VARIANT = 64;                 // info.x = motif + VARIANT × variante
+
+// --- Tables précalculées pour la boucle chaude -------------------------------------------------
+const OCCLUDES = new Uint8Array(BLOCK_COUNT);   // cube plein opaque : masque les faces et assombrit (AO)
+const LEAFY = new Uint8Array(BLOCK_COUNT);      // feuilles ajourées : faces internes dessinées
+const AXIS = new Uint8Array(BLOCK_COUNT);       // bûches : 0 = y, 1 = x, 2 = z
+const LIQ = new Uint8Array(BLOCK_COUNT);        // 0 = aucun, 1 = eau (ou bloc immergé), 2 = lave
+const LIQ_H = new Float32Array(BLOCK_COUNT);    // hauteur de la surface du liquide dans sa case
+const SOLIDISH = new Uint8Array(BLOCK_COUNT);   // retient le liquide (ne tire pas sa surface vers le bas)
+const FALLING = new Uint8Array(BLOCK_COUNT);    // liquide qui tombe (colonne pleine)
+const WOOD = new Uint8Array(BLOCK_COUNT);       // essence de bois (motifs planches et portes), 0 = chêne
+/** Essences de bois, dans l'ordre des variantes du shader (TerrainMaterial.js). */
+export const ESSENCES = ['chene', 'epicea', 'bouleau', 'acajou', 'acacia', 'chene_noir', 'cerisier'];
+const essenceOf = (key) => {
+  if (key.endsWith('_chene_noir')) return 5;
+  const i = ESSENCES.findIndex((e) => key.endsWith('_' + e));
+  return i < 0 ? 0 : i;
+};
+/** Tuile de l'atlas de sprites de chaque état (−1 = aucune) : plantes, cultures, nénuphar, lianes. */
+export const SPRITE_TILE = new Int16Array(BLOCK_COUNT).fill(-1);
+const SPRITE_MODELS = new Set(['cross', 'crop', 'lily', 'vine']);
+let spriteCount = 0;
 for (let i = 0; i < BLOCK_COUNT; i++) {
   const d = BLOCK_DEFS[i];
-  TRANSPARENT[i] = d.transparent ? 1 : 0;
-  OCCLUDES[i] = d.fullCube && d.layer === 'opaque' ? 1 : 0;
+  // Les dalles doubles opaques masquent et assombrissent comme un cube.
+  OCCLUDES[i] = (d.fullCube || (d.model === 'slab' && d.state.type === 'double')) && d.layer === 'opaque' ? 1 : 0;
+  if (d.pattern === 'planks' || d.pattern === 'door') WOOD[i] = essenceOf(d.key);
+  LEAFY[i] = d.pattern === 'leaves' ? 1 : 0;
+  AXIS[i] = d.state.axis === 'x' ? 1 : d.state.axis === 'z' ? 2 : 0;
+  SOLIDISH[i] = d.solid ? 1 : 0;
+  if (d.liquid) {
+    LIQ[i] = d.layer === 'lava' ? 2 : 1;
+    LIQ_H[i] = d.state.falling ? 1 : (8 - (d.state.level ?? 0)) / 9;
+    FALLING[i] = d.state.falling ? 1 : 0;
+  } else if (d.waterlogged) {
+    LIQ[i] = 1;
+    LIQ_H[i] = 8 / 9;
+  }
+  if (SPRITE_MODELS.has(d.model)) SPRITE_TILE[i] = spriteCount++;
+}
+export const SPRITE_COUNT = spriteCount;
+if (PATTERN_COUNT > 64) throw new Error('Trop de motifs : info.x = motif + 64 × variante');
+
+// --- Formes en boîtes --------------------------------------------------------------------------
+// Une boîte = [minX, minY, minZ, maxX, maxY, maxZ, style?] en coordonnées locales (0..1).
+const B = (x0, y0, z0, x1, y1, z1, style) => [x0 / 16, y0 / 16, z0 / 16, x1 / 16, y1 / 16, z1 / 16, style];
+
+export const DIRS = { n: [0, 0, -1], e: [1, 0, 0], s: [0, 0, 1], w: [-1, 0, 0] };
+export const DIR_NAMES = ['n', 'e', 's', 'w'];
+export const OPPOSITE = { n: 's', e: 'w', s: 'n', w: 'e' };
+/** Bits de connexion (barrières, murets, vitres). */
+export const CONN = { n: 1, e: 2, s: 4, w: 8, up: 16 };
+
+/** Tourne une boîte décrite pour `facing = n` vers une autre orientation (quarts de tour autour de Y). */
+export function rotateBox(b, facing) {
+  if (facing === 'e') return [1 - b[5], b[1], b[0], 1 - b[2], b[4], b[3], b[6]];
+  if (facing === 's') return [1 - b[3], b[1], 1 - b[5], 1 - b[0], b[4], 1 - b[2], b[6]];
+  if (facing === 'w') return [b[2], b[1], 1 - b[3], b[5], b[4], 1 - b[0], b[6]];
+  return b;
+}
+const rotateAll = (boxes, facing) => (facing === 'n' ? boxes : boxes.map((b) => rotateBox(b, facing)));
+
+/** Le bloc `def` (barrière, muret, vitre) se raccorde-t-il au voisin `n` ? */
+export function connectsTo(def, n) {
+  if (!n || n.num === 0) return false;
+  if (n.fullCube && n.layer === 'opaque') return true;
+  if (def.model === 'fence') return n.model === 'fence' || n.model === 'fence_gate';
+  if (def.model === 'wall') return n.model === 'wall' || n.model === 'fence_gate';
+  if (def.model === 'pane') return n.model === 'pane' || n.model === 'wall' || (n.fullCube && n.pattern === 'glass');
+  return false;
+}
+
+/** Masque de connexions d'un bloc à partir d'une fonction `get(dx, dy, dz) → numéro` de ses voisins. */
+export function connectionMask(def, get) {
+  let m = 0;
+  for (const k of DIR_NAMES) {
+    const d = DIRS[k];
+    if (connectsTo(def, BLOCK_DEFS[get(d[0], 0, d[2])])) m |= CONN[k];
+  }
+  if (def.model === 'wall' && get(0, 1, 0) !== 0) m |= CONN.up;
+  return m;
+}
+
+const boxCache = new Map();
+
+/**
+ * Boîtes de rendu d'un bloc non cubique (aussi utilisées pour les collisions des formes simples).
+ * `conn` : masque de connexions pour les barrières, murets et vitres.
+ */
+export function modelBoxes(def, conn = 0) {
+  const key = def.num * 32 + conn;
+  let boxes = boxCache.get(key);
+  if (!boxes) {
+    boxes = computeBoxes(def, conn);
+    boxCache.set(key, boxes);
+  }
+  return boxes;
+}
+
+function computeBoxes(def, conn) {
+  const st = def.state;
+  switch (def.model) {
+    case 'slab':
+      return st.type === 'double' ? [B(0, 0, 0, 16, 16, 16)] : st.type === 'top' ? [B(0, 8, 0, 16, 16, 16)] : [B(0, 0, 0, 16, 8, 16)];
+    case 'stairs': {
+      // Partie haute pleine du côté de la montée, marche basse (ou haute, à l'envers) de l'autre.
+      const step = st.half === 'top' ? B(0, 8, 8, 16, 16, 16) : B(0, 0, 8, 16, 8, 16);
+      return rotateAll([B(0, 0, 0, 16, 16, 8), step], st.facing);
+    }
+    case 'door': {
+      if (!st.open) return rotateAll([B(0, 0, 13, 16, 16, 16, 'z')], st.facing);
+      return rotateAll([st.hinge === 'right' ? B(13, 0, 0, 16, 16, 16, 'x') : B(0, 0, 0, 3, 16, 16, 'x')], st.facing);
+    }
+    case 'trapdoor':
+      if (st.open) return rotateAll([B(0, 0, 13, 16, 16, 16, 'z')], st.facing);
+      return [st.half === 'top' ? B(0, 13, 0, 16, 16, 16, 'y') : B(0, 0, 0, 16, 3, 16, 'y')];
+    case 'fence': {
+      const out = [B(6, 0, 6, 10, 16, 10)];
+      for (const k of DIR_NAMES) {
+        if (!(conn & CONN[k])) continue;
+        out.push(rotateBox(B(7, 6, 0, 9, 9, 6), k), rotateBox(B(7, 12, 0, 9, 15, 6), k));
+      }
+      return out;
+    }
+    case 'fence_gate': {
+      const posts = [B(0, 5, 7, 2, 16, 9), B(14, 5, 7, 16, 16, 9)];
+      const leaves = st.open
+        ? [B(0, 6, 1, 2, 9, 7), B(0, 12, 1, 2, 15, 7), B(0, 9, 1, 2, 12, 3),
+          B(14, 6, 1, 16, 9, 7), B(14, 12, 1, 16, 15, 7), B(14, 9, 1, 16, 12, 3)]
+        : [B(2, 6, 7, 14, 9, 9), B(2, 12, 7, 14, 15, 9), B(6, 9, 7, 10, 12, 9)];
+      return rotateAll([...posts, ...leaves], st.facing);
+    }
+    case 'wall': {
+      const c = conn & 15;
+      // Mur droit sans rien au-dessus : un segment continu, sans poteau.
+      if (!(conn & CONN.up) && c === (CONN.n | CONN.s)) return [B(5, 0, 0, 11, 14, 16)];
+      if (!(conn & CONN.up) && c === (CONN.e | CONN.w)) return [B(0, 0, 5, 16, 14, 11)];
+      const out = [B(4, 0, 4, 12, 16, 12)];
+      for (const k of DIR_NAMES) if (conn & CONN[k]) out.push(rotateBox(B(5, 0, 0, 11, 14, 4), k));
+      return out;
+    }
+    case 'pane': {
+      let c = conn & 15;
+      if (c === 0) c = 15; // isolée : une croix
+      const out = [];
+      const ns = c & (CONN.n | CONN.s);
+      if (ns) {
+        out.push(B(7, 0, c & CONN.n ? 0 : 7, 9, 16, c & CONN.s ? 16 : 9, 'z'));
+        if (c & CONN.e) out.push(B(9, 0, 7, 16, 16, 9, 'x'));
+        if (c & CONN.w) out.push(B(0, 0, 7, 7, 16, 9, 'x'));
+      } else {
+        out.push(B(c & CONN.w ? 0 : 7, 0, 7, c & CONN.e ? 16 : 9, 16, 9, 'x'));
+      }
+      return out;
+    }
+    case 'ladder':
+    case 'vine':
+      return rotateAll([B(0, 0, 15, 16, 16, 16, 'z')], st.facing);
+    case 'layer':
+      return [B(0, 0, 0, 16, (st.layers ?? 1) * 2, 16)];
+    case 'path':
+      return [B(0, 0, 0, 16, 15, 16)];
+    case 'cactus':
+      return [B(1, 0, 1, 15, 16, 15)];
+    case 'lantern': {
+      const y = st.hanging ? 1 : 0;
+      const out = [
+        B(5, y, 5, 11, y + 1, 11, 'frame'), B(5, y + 6, 5, 11, y + 7, 11, 'frame'),
+        B(5, y + 1, 5, 6, y + 6, 6, 'frame'), B(10, y + 1, 5, 11, y + 6, 6, 'frame'),
+        B(5, y + 1, 10, 6, y + 6, 11, 'frame'), B(10, y + 1, 10, 11, y + 6, 11, 'frame'),
+        B(6, y + 1, 6, 10, y + 6, 10, 'glow'), B(6.5, y + 7, 6.5, 9.5, y + 9, 9.5, 'frame'),
+      ];
+      if (st.hanging) out.push(B(7.5, 10, 7.5, 8.5, 16, 8.5, 'frame'));
+      return out;
+    }
+    case 'bed': {
+      const head = st.part === 'head';
+      const out = [B(0, 3, 0, 16, 6, 16, 'wood')];
+      if (head) {
+        out.push(B(0, 0, 0, 3, 3, 3, 'wood'), B(13, 0, 0, 16, 3, 3, 'wood'));
+        out.push(B(0, 6, 0, 16, 9, 7, 'sheet'), B(0, 6, 7, 16, 9, 16, 'blanket'), B(2, 9, 1, 14, 10, 6, 'pillow'));
+      } else {
+        out.push(B(0, 0, 13, 3, 3, 16, 'wood'), B(13, 0, 13, 16, 3, 16, 'wood'));
+        out.push(B(0, 6, 0, 16, 9, 16, 'blanket'));
+      }
+      return rotateAll(out, st.facing);
+    }
+    default:
+      return [B(0, 0, 0, 16, 16, 16)];
+  }
+}
+
+// --- État du maillage en cours (un seul à la fois par worker) ----------------------------------
+let gPadded = null, gLight = null;
+function at(x, y, z) {
+  return y < MIN_Y || y >= MIN_Y + H ? 0 : gPadded[paddedIndex(x, y, z)];
+}
+// Lumière d'une cellule (octet ciel|bloc) ; plein ciel au-dessus du monde, noir en dessous.
+function lightAt(x, y, z) {
+  if (y >= MIN_Y + H) return 0xf0;
+  if (y < MIN_Y) return 0;
+  return gLight ? gLight[paddedIndex(x, y, z)] : 0xf0;
 }
 
 function makeBuffer() {
   return { pos: [], nor: [], col: [], info: [], lit: [], idx: [] };
 }
 
-// Type de face envoyé au shader : 0 dessus, 1 dessous, 2 côté, 3 flamme (émissive).
-const FACE_FLAME = 3;
+// Résultat de cornerLight (évite d'allouer dans la boucle chaude).
+let L_SKY = 0, L_BLK = 0, L_AO = 1;
 
 /**
- * @param {Uint8Array} padded volume PAD×PAD×H des blocs
+ * Lumière douce et occlusion ambiante d'un sommet de face. (bx, by, bz) = cellule devant la face,
+ * `front` sa lumière, (c0, c1, c2) = coin du cube (0 ou 1 par axe).
+ * Moyenne des 4 cellules autour du sommet dans le plan devant la face. Une cellule opaque (ou cachée
+ * derrière deux cellules opaques) ne contient pas de lumière : elle prend la valeur de face,
+ * l'assombrissement des coins restant le rôle de l'occlusion ambiante.
+ */
+function cornerLight(dx, dy, dz, c0, c1, c2, bx, by, bz, front, noAO) {
+  const tx = dx !== 0 ? 0 : (c0 ? 1 : -1);
+  const ty = dy !== 0 ? 0 : (c1 ? 1 : -1);
+  const tz = dz !== 0 ? 0 : (c2 ? 1 : -1);
+  let x1, y1, z1, x2, y2, z2;
+  if (dx !== 0) { x1 = bx; y1 = by + ty; z1 = bz; x2 = bx; y2 = by; z2 = bz + tz; }
+  else if (dy !== 0) { x1 = bx + tx; y1 = by; z1 = bz; x2 = bx; y2 = by; z2 = bz + tz; }
+  else { x1 = bx + tx; y1 = by; z1 = bz; x2 = bx; y2 = by + ty; z2 = bz; }
+  const s1 = OCCLUDES[at(x1, y1, z1)] === 1;
+  const s2 = OCCLUDES[at(x2, y2, z2)] === 1;
+  const corner = OCCLUDES[at(bx + tx, by + ty, bz + tz)] === 1;
+  const level = noAO ? 3 : s1 && s2 ? 0 : 3 - ((s1 ? 1 : 0) + (s2 ? 1 : 0) + (corner ? 1 : 0));
+  const l1 = s1 ? front : lightAt(x1, y1, z1);
+  const l2 = s2 ? front : lightAt(x2, y2, z2);
+  const l3 = corner || (s1 && s2) ? front : lightAt(bx + tx, by + ty, bz + tz);
+  L_SKY = ((front >> 4) + (l1 >> 4) + (l2 >> 4) + (l3 >> 4)) / 60;
+  L_BLK = ((front & 15) + (l1 & 15) + (l2 & 15) + (l3 & 15)) / 60;
+  L_AO = AO_LEVELS[level];
+}
+
+const aoTmp = [0, 0, 0, 0];
+
+/**
+ * @param {Uint16Array} padded volume PAD×PAD×H des blocs
  * @param {number} cx, cz coordonnées du chunk (pour la teinte par colonne)
  * @param {Uint8Array} [paddedLight] volume PAD×PAD×H de lumière (ciel << 4 | bloc, voir light.js) ;
  *   absent = plein ciel partout
@@ -50,14 +299,9 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
   const solid = makeBuffer();
   const water = makeBuffer();
   const ox = cx * S, oz = cz * S;
-  const at = (x, y, z) => (y < MIN_Y || y >= MIN_Y + H ? BLOCK.AIR : padded[paddedIndex(x, y, z)]);
-  // Lumière d'une cellule (octet ciel|bloc) ; plein ciel au-dessus du monde, noir en dessous.
-  const lightAt = (x, y, z) => {
-    if (y >= MIN_Y + H) return 0xf0;
-    if (y < MIN_Y) return 0;
-    return paddedLight ? paddedLight[paddedIndex(x, y, z)] : 0xf0;
-  };
-  const ao = [0, 0, 0, 0];
+  gPadded = padded;
+  gLight = paddedLight;
+  const ao = aoTmp;
 
   for (let x = 0; x < S; x++) {
     for (let z = 0; z < S; z++) {
@@ -68,88 +312,335 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
         if (id === 0) continue;
         const y = yi + MIN_Y;
         const def = BLOCK_DEFS[id];
-        if (def.model === 'torch') {
-          pushTorch(solid, def, x, y, z, paddedLight ? paddedLight[column + yi] : 0xf0);
+        if (def.model !== 'cube') {
+          const light = paddedLight ? paddedLight[column + yi] : 0xf0;
+          if (LIQ[id] !== 0) pushLiquid(LIQ[id] === 1 ? water : solid, def.liquid ? def : BLOCK_DEFS[BLOCK.EAU], LIQ[id], x, y, z, tint);
+          if (!def.liquid) pushModel(solid, def, x, y, z, ox + x, oz + z, tint, light);
           continue;
         }
-        const isWater = def.layer === 'liquid';
-        const target = isWater ? water : solid;
+        const axis = AXIS[id];
+        const leafy = LEAFY[id] === 1;
 
         for (let f = 0; f < 6; f++) {
           const face = FACES[f];
           const dx = face.dir[0], dy = face.dir[1], dz = face.dir[2];
           const neighbor = at(x + dx, y + dy, z + dz);
-          if (!TRANSPARENT[neighbor] || neighbor === id) continue;
-          if (isWater && face.type !== 0 && neighbor !== BLOCK.AIR) continue;
+          // Face cachée par un cube opaque, ou commune à deux blocs identiques (verre, glace) ;
+          // les feuilles, ajourées, gardent leurs faces internes.
+          if (OCCLUDES[neighbor] === 1 || (neighbor === id && !leafy)) continue;
 
-          const base = def[face.which];
-          const start = target.pos.length / 3;
-          const yOff = isWater && face.type === 0 ? -0.12 : 0;
+          // Bûches couchées : les cernes sont sur les faces de l'axe, l'écorce suit l'axe.
+          let which = face.which, type = face.type, pat = def.patternId;
+          if (axis !== 0) {
+            const end = axis === 1 ? dx !== 0 : dz !== 0;
+            which = end ? 'top' : 'side';
+            type = end ? FACE_TOP : FACE_SIDE;
+            if (!end && (axis === 1 || dx !== 0)) pat += VARIANT; // fil du bois tourné
+          }
+          pat += VARIANT * WOOD[id];
+          const base = def[which];
+          const start = solid.pos.length / 3;
           const bx = x + dx, by = y + dy, bz = z + dz;
           // Lumière de la cellule devant la face : c'est elle qui éclaire la face.
           const front = lightAt(bx, by, bz);
 
           for (let ci = 0; ci < 4; ci++) {
             const c = face.corners[ci];
-            const tx = dx !== 0 ? 0 : (c[0] ? 1 : -1);
-            const ty = dy !== 0 ? 0 : (c[1] ? 1 : -1);
-            const tz = dz !== 0 ? 0 : (c[2] ? 1 : -1);
-            // Les trois autres cellules qui touchent ce sommet dans le plan devant la face.
-            let x1, y1, z1, x2, y2, z2;
-            if (dx !== 0) { x1 = bx; y1 = by + ty; z1 = bz; x2 = bx; y2 = by; z2 = bz + tz; }
-            else if (dy !== 0) { x1 = bx + tx; y1 = by; z1 = bz; x2 = bx; y2 = by; z2 = bz + tz; }
-            else { x1 = bx + tx; y1 = by; z1 = bz; x2 = bx; y2 = by + ty; z2 = bz; }
-            const s1 = OCCLUDES[at(x1, y1, z1)] === 1;
-            const s2 = OCCLUDES[at(x2, y2, z2)] === 1;
-            const corner = OCCLUDES[at(bx + tx, by + ty, bz + tz)] === 1;
-            const level = def.liquid ? 3 : s1 && s2 ? 0 : 3 - ((s1 ? 1 : 0) + (s2 ? 1 : 0) + (corner ? 1 : 0));
-            // Lumière douce : moyenne des 4 cellules autour du sommet. Une cellule opaque (ou cachée
-            // derrière deux cellules opaques) ne contient pas de lumière : elle prend la valeur de face,
-            // l'assombrissement des coins restant le rôle de l'occlusion ambiante.
-            const l1 = s1 ? front : lightAt(x1, y1, z1);
-            const l2 = s2 ? front : lightAt(x2, y2, z2);
-            const l3 = corner || (s1 && s2) ? front : lightAt(bx + tx, by + ty, bz + tz);
-            const sky = ((front >> 4) + (l1 >> 4) + (l2 >> 4) + (l3 >> 4)) / 60;
-            const blk = ((front & 15) + (l1 & 15) + (l2 & 15) + (l3 & 15)) / 60;
-            ao[ci] = AO_LEVELS[level] * (0.25 + Math.max(sky, blk));
-            target.pos.push(x + c[0], y + c[1] + yOff, z + c[2]);
-            target.nor.push(dx, dy, dz);
-            target.col.push(base[0], base[1], base[2]);
-            target.info.push(def.patternId, face.type, face.shade * tint * AO_LEVELS[level]);
-            target.lit.push(sky, blk);
+            cornerLight(dx, dy, dz, c[0], c[1], c[2], bx, by, bz, front, false);
+            ao[ci] = L_AO * (0.25 + Math.max(L_SKY, L_BLK));
+            solid.pos.push(x + c[0], y + c[1], z + c[2]);
+            solid.nor.push(dx, dy, dz);
+            solid.col.push(base[0], base[1], base[2]);
+            solid.info.push(pat, type, face.shade * tint * L_AO);
+            solid.lit.push(L_SKY, L_BLK);
           }
           // Diagonale orientée selon la luminosité (AO × lumière) pour éviter les artefacts d'interpolation.
-          if (ao[0] + ao[2] > ao[1] + ao[3]) target.idx.push(start + 1, start + 2, start + 3, start + 1, start + 3, start);
-          else target.idx.push(start, start + 1, start + 2, start, start + 2, start + 3);
+          if (ao[0] + ao[2] > ao[1] + ao[3]) solid.idx.push(start + 1, start + 2, start + 3, start + 1, start + 3, start);
+          else solid.idx.push(start, start + 1, start + 2, start, start + 2, start + 3);
         }
       }
     }
   }
+  gPadded = null;
+  gLight = null;
   return { solid: toTyped(solid), water: toTyped(water) };
 }
 
-// Torche : bâton de 2/16 de large et 10/16 de haut, centré, dont les 2/16 du haut sont la flamme.
-const T_MIN = 7 / 16, T_MAX = 9 / 16, T_STICK = 8 / 16, T_TOP = 10 / 16;
+// --- Boîtes ------------------------------------------------------------------------------------
 
-function pushTorch(target, def, x, y, z, light) {
+/**
+ * Ajoute les faces d'une boîte. Une face posée sur le bord de la case est masquée par un voisin
+ * cube opaque (ou par `o.cull(voisin, face)`) et éclairée par la case voisine ; les autres le sont
+ * par la case du bloc. Options : color, pattern, variant (nombre ou fonction de la face), type
+ * (force le type de face), skip (masque de faces à ne pas dessiner).
+ */
+function pushBox(t, def, x, y, z, b, tint, o) {
+  const pattern = o?.pattern ?? def.patternId;
+  const flame = o?.type === FACE_FLAME;
+  for (let f = 0; f < 6; f++) {
+    if (o?.skip && (o.skip >> f) & 1) continue;
+    const face = FACES[f];
+    const dx = face.dir[0], dy = face.dir[1], dz = face.dir[2];
+    const edge = dx > 0 ? b[3] >= 1 : dx < 0 ? b[0] <= 0 : dy > 0 ? b[4] >= 1 : dy < 0 ? b[1] <= 0 : dz > 0 ? b[5] >= 1 : b[2] <= 0;
+    let bx = x, by = y, bz = z;
+    if (edge) {
+      const n = at(x + dx, y + dy, z + dz);
+      if (OCCLUDES[n] === 1) continue;
+      if (o?.cull && n !== 0 && o.cull(BLOCK_DEFS[n], f)) continue;
+      bx += dx; by += dy; bz += dz;
+    }
+    const front = lightAt(bx, by, bz);
+    const color = o?.color ?? def[face.which];
+    const variant = o?.variant === undefined ? WOOD[def.num] : typeof o.variant === 'function' ? o.variant(f) : o.variant;
+    const infoX = pattern + VARIANT * variant;
+    const type = o?.type ?? face.type;
+    const start = t.pos.length / 3;
+    for (let ci = 0; ci < 4; ci++) {
+      const c = face.corners[ci];
+      cornerLight(dx, dy, dz, c[0], c[1], c[2], bx, by, bz, front, flame);
+      aoTmp[ci] = L_AO * (0.25 + Math.max(L_SKY, L_BLK));
+      t.pos.push(x + (c[0] ? b[3] : b[0]), y + (c[1] ? b[4] : b[1]), z + (c[2] ? b[5] : b[2]));
+      t.nor.push(dx, dy, dz);
+      t.col.push(color[0], color[1], color[2]);
+      t.info.push(infoX, type, flame ? 1 : face.shade * tint * L_AO);
+      t.lit.push(L_SKY, L_BLK);
+    }
+    if (aoTmp[0] + aoTmp[2] > aoTmp[1] + aoTmp[3]) t.idx.push(start + 1, start + 2, start + 3, start + 1, start + 3, start);
+    else t.idx.push(start, start + 1, start + 2, start, start + 2, start + 3);
+  }
+}
+
+/**
+ * Quadrilatère libre (sprites, surfaces de liquide). p = 12 coordonnées, uv = 8 seizièmes ou null.
+ * `both` : visible des deux côtés (mêmes sommets, second sens de parcours).
+ */
+function pushQuad(t, p, nx, ny, nz, col, infoX, type, uv, shade, sky, blk, both) {
+  const start = t.pos.length / 3;
+  for (let i = 0; i < 4; i++) {
+    t.pos.push(p[i * 3], p[i * 3 + 1], p[i * 3 + 2]);
+    t.nor.push(nx, ny, nz);
+    t.col.push(col[0], col[1], col[2]);
+    t.info.push(infoX, uv ? type + 8 * (uv[i * 2] + 64 * uv[i * 2 + 1]) : type, shade);
+    t.lit.push(sky, blk);
+  }
+  t.idx.push(start, start + 1, start + 2, start, start + 2, start + 3);
+  if (both) t.idx.push(start, start + 2, start + 1, start, start + 3, start + 2);
+}
+
+// --- Modèles -----------------------------------------------------------------------------------
+
+const SAME_MODEL = (def) => (n) => n.model === def.model;
+const UV_FULL = [0, 0, 16, 0, 16, 16, 0, 16];
+const WHITE = [1, 1, 1];
+const SHEET = [0.93, 0.93, 0.9];
+const PILLOW = [0.98, 0.98, 0.96];
+// Plantes fixes : pas de décalage aléatoire ni de balancement.
+const RIGID = new Set(['canne_a_sucre', 'toile', 'buisson_mort', 'champignon_brun', 'champignon_rouge']);
+const NO_JITTER = new Set(['canne_a_sucre', 'toile', 'varech']);
+
+function pushModel(t, def, x, y, z, wx, wz, tint, light) {
   const sky = (light >> 4) / 15, blk = (light & 15) / 15;
+  const st = def.state;
+  switch (def.model) {
+    case 'torch': pushTorch(t, def, x, y, z, light); return;
+    case 'cross': {
+      let jx = 0, jz = 0;
+      if (!NO_JITTER.has(def.key) && !def.key.startsWith('pousse_')) {
+        jx = (hash2D(wx, wz, 11) - 0.5) * 0.3;
+        jz = (hash2D(wx, wz, 12) - 0.5) * 0.3;
+      }
+      const type = RIGID.has(def.key) || def.key.startsWith('pousse_') ? FACE_SPRITE
+        : st.half === 'lower' ? FACE_SPRITE_LOW : st.half === 'upper' ? FACE_SPRITE_HIGH : FACE_SPRITE_SWAY;
+      const infoX = def.patternId + VARIANT * SPRITE_TILE[def.num];
+      const a = 0.1, b = 0.9;
+      const x0 = x + jx, z0 = z + jz;
+      pushQuad(t, [x0 + a, y, z0 + a, x0 + b, y, z0 + b, x0 + b, y + 1, z0 + b, x0 + a, y + 1, z0 + a], 0, 1, 0, WHITE, infoX, type, UV_FULL, tint, sky, blk, true);
+      pushQuad(t, [x0 + a, y, z0 + b, x0 + b, y, z0 + a, x0 + b, y + 1, z0 + a, x0 + a, y + 1, z0 + b], 0, 1, 0, WHITE, infoX, type, UV_FULL, tint, sky, blk, true);
+      return;
+    }
+    case 'crop': {
+      const infoX = def.patternId + VARIANT * SPRITE_TILE[def.num];
+      for (const k of [4 / 16, 12 / 16]) {
+        pushQuad(t, [x, y, z + k, x + 1, y, z + k, x + 1, y + 1, z + k, x, y + 1, z + k], 0, 1, 0, WHITE, infoX, FACE_SPRITE, UV_FULL, tint, sky, blk, true);
+        pushQuad(t, [x + k, y, z, x + k, y, z + 1, x + k, y + 1, z + 1, x + k, y + 1, z], 0, 1, 0, WHITE, infoX, FACE_SPRITE, UV_FULL, tint, sky, blk, true);
+      }
+      return;
+    }
+    case 'lily': {
+      // Posé sur l'eau de la case du dessous (dont la surface est un peu sous le bord de la case).
+      const yy = y + (LIQ[at(x, y - 1, z)] !== 0 ? -0.035 : 0.02);
+      const r = Math.floor(hash2D(wx, wz, 13) * 4);
+      const uv = [];
+      for (let i = 0; i < 4; i++) uv.push(UV_FULL[((i + r) % 4) * 2], UV_FULL[((i + r) % 4) * 2 + 1]);
+      pushQuad(t, [x, yy, z + 1, x + 1, yy, z + 1, x + 1, yy, z, x, yy, z], 0, 1, 0, WHITE, def.patternId + VARIANT * SPRITE_TILE[def.num], FACE_SPRITE, uv, tint, sky, blk, true);
+      return;
+    }
+    case 'ladder':
+    case 'vine': {
+      // Plan à 1/16 du support (derrière, à l'opposé de `facing`).
+      const d = DIRS[st.facing] ?? DIRS.n;
+      const k = 15 / 16;
+      const p = st.facing === 'n' ? [x + 1, y, z + k, x, y, z + k, x, y + 1, z + k, x + 1, y + 1, z + k]
+        : st.facing === 's' ? [x, y, z + 1 - k, x + 1, y, z + 1 - k, x + 1, y + 1, z + 1 - k, x, y + 1, z + 1 - k]
+          : st.facing === 'e' ? [x + 1 - k, y, z + 1, x + 1 - k, y, z, x + 1 - k, y + 1, z, x + 1 - k, y + 1, z + 1]
+            : [x + k, y, z, x + k, y, z + 1, x + k, y + 1, z + 1, x + k, y + 1, z];
+      const shade = (d[0] !== 0 ? 0.78 : 0.8) * tint;
+      if (def.model === 'vine') pushQuad(t, p, d[0], 0, d[2], WHITE, def.patternId + VARIANT * SPRITE_TILE[def.num], FACE_SPRITE, UV_FULL, shade, sky, blk, true);
+      else pushQuad(t, p, d[0], 0, d[2], def.side, def.patternId, FACE_SIDE, null, shade, sky, blk, true);
+      return;
+    }
+    case 'slab': {
+      const cull = st.type === 'double' ? undefined : (n, f) => f > 1 && n.num === def.num;
+      pushBox(t, def, x, y, z, modelBoxes(def)[0], tint, { cull });
+      return;
+    }
+    case 'layer':
+      pushBox(t, def, x, y, z, modelBoxes(def)[0], tint, { cull: (n, f) => f > 1 && n.num === def.num });
+      return;
+    case 'cactus':
+      pushBox(t, def, x, y, z, modelBoxes(def)[0], tint, { cull: (n, f) => f < 2 && n.key === def.key });
+      return;
+    case 'door':
+    case 'trapdoor': {
+      // Variantes du motif « door » : 0 bas de porte, 1 haut de porte (fenêtre), 2 chant, 3 trappe.
+      const b = modelBoxes(def)[0];
+      const big = b[6] === 'z' ? [4, 5] : b[6] === 'x' ? [2, 3] : [0, 1];
+      const panel = def.model === 'trapdoor' ? 3 : st.half === 'upper' ? 1 : 0;
+      pushBox(t, def, x, y, z, b, tint, {
+        variant: (f) => (f === big[0] || f === big[1] ? panel : 2) + 4 * WOOD[def.num],
+        cull: def.model === 'door' ? (n, f) => f < 2 && n.key === def.key : undefined,
+      });
+      return;
+    }
+    case 'pane': {
+      // Verre : 0 vitre, 1 chant (cadre plein). Barreaux (motif « metal ») : 1 barreaux, 2 chant.
+      const bars = def.pattern !== 'glass';
+      const conn = connectionMask(def, (dx, dy, dz) => at(x + dx, y + dy, z + dz));
+      for (const b of modelBoxes(def, conn)) {
+        const big = b[6] === 'z' ? 2 : 4;
+        pushBox(t, def, x, y, z, b, tint, {
+          variant: (f) => (f === big || f === big + 1 ? (bars ? 1 : 0) : (bars ? 2 : 1)),
+          cull: SAME_MODEL(def),
+        });
+      }
+      return;
+    }
+    case 'fence':
+    case 'wall': {
+      const conn = connectionMask(def, (dx, dy, dz) => at(x + dx, y + dy, z + dz));
+      const o = { cull: SAME_MODEL(def) };
+      for (const b of modelBoxes(def, conn)) pushBox(t, def, x, y, z, b, tint, o);
+      return;
+    }
+    case 'lantern':
+      for (const b of modelBoxes(def)) {
+        if (b[6] === 'glow') pushBox(t, def, x, y, z, b, tint, { type: FACE_FLAME, color: def.top });
+        else pushBox(t, def, x, y, z, b, tint, { color: def.side, pattern: PATTERN.metal ?? 0 });
+      }
+      return;
+    case 'bed':
+      for (const b of modelBoxes(def)) {
+        const o = b[6] === 'wood' ? { color: def.side, pattern: PATTERN.planks }
+          : b[6] === 'blanket' ? { color: def.top }
+            : { color: b[6] === 'pillow' ? PILLOW : SHEET };
+        pushBox(t, def, x, y, z, b, tint, o);
+      }
+      return;
+    default:
+      for (const b of modelBoxes(def)) pushBox(t, def, x, y, z, b, tint, undefined);
+  }
+}
+
+// Torche : bâton de 2/16 de large et 10/16 de haut dont les 2/16 du haut sont la flamme.
+// Au sol : centrée et droite. Au mur : le pied contre le support, penchée vers `facing`.
+const T_HALF = 1 / 16, T_STICK = 8 / 16, T_TOP = 10 / 16, T_TILT = 0.45, T_WALL_Y = 3 / 16;
+
+function pushTorch(t, def, x, y, z, light) {
+  const sky = (light >> 4) / 15, blk = (light & 15) / 15;
+  const d = DIRS[def.state.facing];
+  const cx = d ? 0.5 - d[0] * (7 / 16) : 0.5, cz = d ? 0.5 - d[2] * (7 / 16) : 0.5;
+  const sx = d ? d[0] * T_TILT : 0, sz = d ? d[2] * T_TILT : 0;
+  const y00 = d ? T_WALL_Y : 0;
   const box = (y0, y1, color, type, withTop) => {
     for (let f = 0; f < 6; f++) {
       const face = FACES[f];
       if (f === 1 || (f === 0 && !withTop)) continue; // jamais de dessous, dessus seulement pour la flamme
-      const start = target.pos.length / 3;
+      const start = t.pos.length / 3;
       for (const c of face.corners) {
-        target.pos.push(x + (c[0] ? T_MAX : T_MIN), y + (c[1] ? y1 : y0), z + (c[2] ? T_MAX : T_MIN));
-        target.nor.push(face.dir[0], face.dir[1], face.dir[2]);
-        target.col.push(color[0], color[1], color[2]);
-        target.info.push(def.patternId, type, type === FACE_FLAME ? 1 : face.shade);
-        target.lit.push(sky, blk);
+        const yy = c[1] ? y1 : y0;
+        t.pos.push(x + cx + (c[0] ? T_HALF : -T_HALF) + sx * yy, y + y00 + yy, z + cz + (c[2] ? T_HALF : -T_HALF) + sz * yy);
+        t.nor.push(face.dir[0], face.dir[1], face.dir[2]);
+        t.col.push(color[0], color[1], color[2]);
+        t.info.push(def.patternId, type, type === FACE_FLAME ? 1 : face.shade);
+        t.lit.push(sky, blk);
       }
-      target.idx.push(start, start + 1, start + 2, start, start + 2, start + 3);
+      t.idx.push(start, start + 1, start + 2, start, start + 2, start + 3);
     }
   };
-  box(0, T_STICK, def.side, 2, false);
+  box(0, T_STICK, def.side, FACE_SIDE, false);
   box(T_STICK, T_TOP, def.top, FACE_FLAME, true);
+}
+
+// --- Liquides ----------------------------------------------------------------------------------
+
+/**
+ * Hauteur de la surface au coin commun aux 4 colonnes (x−1..x, z−1..z) : moyenne des liquides
+ * identiques (les sources pèsent plus lourd), tirée vers le bas par les cases vides ; pleine
+ * hauteur si l'une des colonnes a le même liquide au-dessus.
+ */
+function liquidCorner(kind, x, y, z) {
+  let total = 0, weight = 0;
+  for (let i = 0; i < 4; i++) {
+    const nx = x - (i & 1), nz = z - (i >> 1);
+    const n = at(nx, y, nz);
+    if (LIQ[n] === kind) {
+      if (LIQ[at(nx, y + 1, nz)] === kind || FALLING[n] === 1) return 1; // colonne qui tombe : pleine
+      const h = LIQ_H[n];
+      const w = h >= 0.8 ? 10 : 1;
+      total += h * w;
+      weight += w;
+    } else if (SOLIDISH[n] === 0) weight += 1;
+  }
+  return weight > 0 ? total / weight : 0;
+}
+
+function pushLiquid(t, def, kind, x, y, z, tint) {
+  const above = at(x, y + 1, z);
+  const full = LIQ[above] === kind;
+  // Hauteurs des 4 coins : (x, z), (x+1, z), (x, z+1), (x+1, z+1).
+  const h00 = full ? 1 : liquidCorner(kind, x, y, z);
+  const h10 = full ? 1 : liquidCorner(kind, x + 1, y, z);
+  const h01 = full ? 1 : liquidCorner(kind, x, y, z + 1);
+  const h11 = full ? 1 : liquidCorner(kind, x + 1, y, z + 1);
+  const hAt = (cx, cz) => (cx ? (cz ? h11 : h10) : (cz ? h01 : h00));
+  const pat = def.patternId;
+
+  for (let f = 0; f < 6; f++) {
+    const face = FACES[f];
+    const dx = face.dir[0], dy = face.dir[1], dz = face.dir[2];
+    const n = at(x + dx, y + dy, z + dz);
+    if (LIQ[n] === kind) continue;                       // même liquide : pas de face
+    if (f === 0) { if (OCCLUDES[n] === 1 && h00 + h10 + h01 + h11 >= 4) continue; }
+    else if (OCCLUDES[n] === 1) continue;
+    // La surface sous un plafond est éclairée par la case du liquide.
+    const own = f === 0 && OCCLUDES[n] === 1;
+    const bx = own ? x : x + dx, by = own ? y : y + dy, bz = own ? z : z + dz;
+    const front = lightAt(bx, by, bz);
+    const base = def[face.which];
+    const start = t.pos.length / 3;
+    for (let ci = 0; ci < 4; ci++) {
+      const c = face.corners[ci];
+      cornerLight(dx, dy, dz, c[0], c[1], c[2], bx, by, bz, front, true);
+      aoTmp[ci] = L_SKY + L_BLK;
+      t.pos.push(x + c[0], y + (c[1] ? hAt(c[0], c[2]) : 0), z + c[2]);
+      t.nor.push(dx, dy, dz);
+      t.col.push(base[0], base[1], base[2]);
+      t.info.push(pat, face.type, face.shade * tint);
+      t.lit.push(L_SKY, L_BLK);
+    }
+    if (aoTmp[0] + aoTmp[2] > aoTmp[1] + aoTmp[3]) t.idx.push(start + 1, start + 2, start + 3, start + 1, start + 3, start);
+    else t.idx.push(start, start + 1, start + 2, start, start + 2, start + 3);
+  }
 }
 
 function toTyped(b) {

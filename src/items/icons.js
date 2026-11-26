@@ -1,7 +1,8 @@
 // Icônes d'objets générées par code (cahier des charges §11.5 : style original, aucune texture reprise).
-// Blocs : petit cube isométrique. Objets : silhouettes pixel-art 16×16 colorées selon le matériau.
+// Blocs : petit cube isométrique, boîtes isométriques (escaliers, dalles…) ou sprite plat (plantes, portes…). Objets : silhouettes pixel-art 16×16 colorées selon le matériau.
 import { getItem } from './items.js';
-import { BLOCK_DEFS } from '../world/blocks.js';
+import { BLOCK_DEFS, withState } from '../world/blocks.js';
+import { modelBoxes, CONN, ESSENCES } from '../world/mesher.js';
 
 // Légende : h = couleur du matériau, H = matériau clair, D = matériau sombre,
 // s = bois du manche, S = manche sombre, o = contour, w = blanc, r = rouge.
@@ -119,6 +120,471 @@ function drawMask(ctx, mask, color, metal = false) {
   }
 }
 
+// --- Sprites 16×16 des plantes (atlas du terrain et icônes) ---------------------------------------
+// Dessinés par code, une image par état de bloc : rangée 0 = haut de l'image, RGBA 0..255.
+
+const hex = (h) => {
+  const n = parseInt(h.slice(1), 16);
+  return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+};
+const toByte = (c) => c.map((v) => Math.round(v * 255));
+const sh = (c, k) => c.map((v) => Math.max(0, Math.min(255, Math.round(v * k))));
+const mixc = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+
+const GREEN = hex('#4f9a32');
+const GREEN_D = hex('#356e22');
+const GREEN_L = hex('#78c04a');
+const STEM = hex('#3f7f2a');
+const BARK = hex('#6b4a2b');
+const WHITE_P = hex('#f4f4ee');
+const YELLOW_P = hex('#f4d23a');
+
+function strHash(s) {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+  return h >>> 0;
+}
+
+/** Petit générateur pseudo-aléatoire déterministe (mulberry32). */
+function rng(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+class Px {
+  constructor() { this.d = new Uint8Array(16 * 16 * 4); }
+  set(x, y, c, a = 255) {
+    x = Math.round(x); y = Math.round(y);
+    if (x < 0 || y < 0 || x > 15 || y > 15) return;
+    const i = (y * 16 + x) * 4;
+    this.d[i] = c[0]; this.d[i + 1] = c[1]; this.d[i + 2] = c[2]; this.d[i + 3] = a;
+  }
+  has(x, y) { return x >= 0 && y >= 0 && x < 16 && y < 16 && this.d[(y * 16 + x) * 4 + 3] > 0; }
+  line(x0, y0, x1, y1, c) {
+    const n = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0), 1);
+    for (let i = 0; i <= n; i++) this.set(x0 + ((x1 - x0) * i) / n, y0 + ((y1 - y0) * i) / n, typeof c === 'function' ? c(i / n) : c);
+  }
+  disc(cx, cy, r, c, r2 = r) {
+    for (let y = Math.floor(cy - r2); y <= Math.ceil(cy + r2); y++)
+      for (let x = Math.floor(cx - r); x <= Math.ceil(cx + r); x++)
+        if (((x - cx) / r) ** 2 + ((y - cy) / r2) ** 2 <= 1) this.set(x, y, typeof c === 'function' ? c(x, y) : c);
+  }
+  rect(x0, y0, x1, y1, c) {
+    for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) this.set(x, y, typeof c === 'function' ? c(x, y) : c);
+  }
+  /** Contour sombre d'un pixel autour de la forme (lisibilité des fleurs). */
+  outline(c, only = null) {
+    const add = [];
+    for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) {
+      if (this.has(x, y)) continue;
+      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+        if (!this.has(x + dx, y + dy)) continue;
+        const i = ((y + dy) * 16 + x + dx) * 4;
+        if (only && !only(this.d[i], this.d[i + 1], this.d[i + 2])) continue;
+        add.push([x, y]); break;
+      }
+    }
+    for (const [x, y] of add) this.set(x, y, c);
+  }
+}
+
+/** Touffe de brins : `n` brins de hauteur `h0..h1` partant du bas (ou de `base`). */
+function blades(p, r, color, n, h0, h1, base = 15, lean = 1.5, full = false) {
+  for (let i = 0; i < n; i++) {
+    const x0 = 1 + Math.floor(r() * 14);
+    const h = h0 + Math.floor(r() * (h1 - h0 + 1));
+    const dx = (r() - 0.5) * 2 * lean;
+    const top = base - h;
+    const c = sh(color, 0.78 + r() * 0.4);
+    p.line(x0, base, x0 + dx, Math.max(full ? 0 : -1, top), (t) => sh(c, 0.85 + t * 0.25));
+  }
+}
+
+function stem(p, x, y0, y1, c = STEM) {
+  for (let y = y0; y <= y1; y++) p.set(x, y, sh(c, y === y0 ? 1.15 : 1));
+}
+
+function leaf(p, x, y, dir, c = GREEN) {
+  p.set(x + dir, y, c); p.set(x + 2 * dir, y - 1, sh(c, 1.1)); p.set(x + dir, y - 1, sh(c, 0.85));
+}
+
+/** Fleurs d'un bloc (forme selon la clé), couleur principale `c`. */
+function drawFlower(p, key, c, r) {
+  const dark = sh(c, 0.7), light = sh(c, 1.2);
+  switch (key) {
+    case 'pissenlit': // pompon jaune sur tige courte
+      stem(p, 8, 9, 15); leaf(p, 8, 13, -1); leaf(p, 8, 12, 1);
+      p.disc(8, 7, 2.6, (x, y) => ((x + y) % 2 ? c : light));
+      p.set(8, 7, dark);
+      break;
+    case 'coquelicot': // quatre pétales rouges, cœur noir
+      stem(p, 8, 8, 15); leaf(p, 8, 12, 1);
+      p.disc(8, 6, 3.2, c, 2.6); p.disc(6, 5, 1.4, light); p.disc(10, 5, 1.2, dark);
+      p.set(8, 6, [30, 24, 20]); p.set(8, 7, [30, 24, 20]);
+      break;
+    case 'orchidee_bleue': // plusieurs petites fleurs étoilées
+      p.line(8, 15, 8, 6, STEM); p.line(8, 10, 5, 6, STEM); p.line(8, 9, 11, 5, STEM);
+      for (const [x, y] of [[8, 4], [5, 5], [11, 4]]) {
+        p.set(x, y, c); p.set(x - 1, y, light); p.set(x + 1, y, c); p.set(x, y - 1, light); p.set(x, y + 1, dark);
+      }
+      break;
+    case 'allium': // boule violette au bout d'une longue tige
+      stem(p, 8, 7, 15); leaf(p, 8, 14, -1);
+      p.disc(8, 4, 3.2, (x, y) => (((x * 3 + y * 5) % 4) ? c : light));
+      break;
+    case 'houstonie': // touffe de minuscules fleurs blanches
+      blades(p, r, GREEN, 5, 3, 6);
+      for (const [x, y] of [[4, 9], [8, 7], [11, 9], [6, 11], [10, 11], [13, 8]]) {
+        p.set(x, y, c); p.set(x + 1, y, c); p.set(x, y + 1, c); p.set(x + 1, y + 1, YELLOW_P);
+      }
+      break;
+    case 'tulipe_rouge': case 'tulipe_orange': case 'tulipe_blanche': case 'tulipe_rose': // coupe
+      stem(p, 8, 8, 15); leaf(p, 8, 13, -1); leaf(p, 8, 11, 1);
+      p.rect(6, 4, 10, 7, (x) => (x === 6 ? dark : x === 10 ? sh(c, 0.85) : c));
+      p.set(6, 3, c); p.set(8, 3, light); p.set(10, 3, c); p.set(7, 4, light);
+      break;
+    case 'marguerite': // pétales blancs, cœur jaune
+      stem(p, 8, 9, 15); leaf(p, 8, 13, 1);
+      for (const [dx, dy] of [[0, -3], [0, 3], [-3, 0], [3, 0], [-2, -2], [2, -2], [-2, 2], [2, 2]]) p.line(8, 6, 8 + dx, 6 + dy, c);
+      p.disc(8, 6, 1.1, YELLOW_P);
+      break;
+    case 'bleuet': // fleur bleue hérissée
+      stem(p, 8, 8, 15); leaf(p, 8, 12, -1);
+      for (const [dx, dy] of [[0, -3], [-3, -1], [3, -1], [-2, 1], [2, 1], [-1, -3], [1, -3]]) p.line(8, 5, 8 + dx, 5 + dy, (t) => (t > 0.6 ? light : c));
+      p.set(8, 5, dark);
+      break;
+    case 'muguet': // tige courbée et clochettes
+      p.line(7, 15, 7, 5, STEM); p.line(7, 5, 11, 4, STEM); leaf(p, 7, 14, -1); leaf(p, 7, 12, -1);
+      for (const [x, y] of [[8, 6], [10, 6], [12, 5], [11, 8]]) { p.set(x, y, c); p.set(x, y + 1, c); p.set(x - 1, y + 1, sh(c, 0.85)); }
+      break;
+    default:
+      stem(p, 8, 8, 15); p.disc(8, 6, 2.5, c);
+  }
+}
+
+/** Image 16×16 d'un état de bloc (modèles cross, crop, lily, vine). */
+export function spritePixels(num) {
+  const def = BLOCK_DEFS[num];
+  const p = new Px();
+  if (!def) return p.d;
+  const key = def.key;
+  const st = def.state ?? {};
+  const r = rng(strHash(key + (st.half ?? '') + (st.age ?? '')));
+  const c = toByte(def.top);
+  if (key.startsWith('pousse_')) {
+    // Pousse : tige de bois et houppier (conique pour l'épicéa, fleuri pour le cerisier).
+    p.line(8, 15, 8, 8, BARK); p.set(7, 15, BARK); p.line(8, 11, 10, 9, BARK);
+    if (key === 'pousse_epicea') {
+      for (let y = 2; y <= 11; y++) { const w = Math.floor((y - 1) / 2.2); for (let x = 8 - w; x <= 8 + w; x++) if (r() > 0.15) p.set(x, y, sh(c, 0.8 + r() * 0.4)); }
+    } else {
+      p.disc(8, 6, 5, (x, y) => sh(c, 0.75 + r() * 0.45), 4.2);
+      p.disc(11, 9, 2.2, (x, y) => sh(c, 0.7 + r() * 0.3));
+      for (let i = 0; i < 10; i++) { const x = 3 + Math.floor(r() * 11), y = 2 + Math.floor(r() * 9); if (p.has(x, y)) p.set(x, y, sh(c, 1.25)); }
+      for (let i = 0; i < 6; i++) p.set(3 + Math.floor(r() * 11), 2 + Math.floor(r() * 9), [0, 0, 0], 0); // trous
+    }
+    return p.d;
+  }
+  switch (key) {
+    case 'canne_a_sucre':
+      for (const x of [3, 8, 12]) {
+        const off = Math.floor(r() * 4);
+        for (let y = 0; y < 16; y++) {
+          const node = (y + off) % 5 === 0;
+          p.set(x, y, sh(c, node ? 0.72 : 1.08)); p.set(x + 1, y, sh(c, node ? 0.62 : 0.86));
+        }
+        p.line(x + 2, 6 + off, x + 4, 3 + off, sh(c, 0.9));
+      }
+      return p.d;
+    case 'toile': {
+      const w = [232, 232, 236];
+      for (const [dx, dy] of [[1, 0], [0, 1], [1, 1], [1, -1]]) p.line(8 - dx * 8, 8 - dy * 8, 8 + dx * 7, 8 + dy * 7, w);
+      for (const rad of [3, 6]) for (let a = 0; a < 32; a++) {
+        const t = (a / 32) * Math.PI * 2;
+        if ((a % 4) !== 0) p.set(8 + Math.cos(t) * rad, 8 + Math.sin(t) * rad * 0.95, w);
+      }
+      return p.d;
+    }
+    case 'herbe_haute':
+      blades(p, r, c, 16, 4, 11);
+      return p.d;
+    case 'grande_herbe':
+      if (st.half === 'upper') blades(p, r, c, 11, 6, 14, 15, 2.5);
+      else { blades(p, r, c, 18, 12, 16, 15, 1.5, true); }
+      return p.d;
+    case 'algues':
+      blades(p, r, c, 9, 7, 15, 15, 2.5);
+      return p.d;
+    case 'fougere': {
+      for (const [x0, x1, top] of [[8, 4, 3], [8, 12, 4], [7, 8, 1], [8, 2, 8], [9, 14, 8]]) {
+        p.line(8, 15, x1, top, sh(c, 0.85));
+        // folioles le long de la fronde
+        for (let i = 1; i < 6; i++) {
+          const t = i / 6, fx = 8 + (x1 - 8) * t, fy = 15 + (top - 15) * t;
+          p.set(fx - 1, fy, sh(c, 1.1)); p.set(fx + 1, fy - 1, sh(c, 0.95));
+        }
+        void x0;
+      }
+      return p.d;
+    }
+    case 'buisson_mort': {
+      const b = sh(c, 0.9);
+      p.line(8, 15, 8, 9, b); p.line(8, 10, 4, 5, b); p.line(8, 9, 12, 4, b); p.line(6, 8, 3, 8, b);
+      p.line(11, 6, 13, 7, b); p.line(5, 6, 5, 3, b); p.line(8, 12, 11, 10, b); p.line(11, 10, 13, 10, b); p.line(10, 5, 10, 2, b);
+      return p.d;
+    }
+    case 'champignon_brun':
+      p.rect(7, 10, 8, 15, (x) => (x === 7 ? [232, 220, 200] : [200, 186, 166]));
+      p.disc(7.5, 9, 5, (x, y) => sh(c, y < 8 ? 1.12 : 0.9), 2.2);
+      return p.d;
+    case 'champignon_rouge':
+      p.rect(7, 10, 8, 15, (x) => (x === 7 ? [232, 220, 200] : [200, 186, 166]));
+      p.disc(7.5, 8, 4.2, (x, y) => sh(c, y < 7 ? 1.1 : 0.9), 3.2);
+      for (const [x, y] of [[5, 7], [9, 6], [7, 5], [10, 9], [5, 9]]) p.set(x, y, WHITE_P);
+      p.rect(4, 10, 11, 10, sh(c, 0.6)); p.rect(7, 10, 8, 10, [232, 220, 200]);
+      return p.d;
+    case 'tournesol':
+      if (st.half === 'lower') {
+        p.rect(7, 0, 8, 15, (x) => (x === 7 ? sh(STEM, 1.1) : STEM));
+        for (const y of [4, 10]) { p.line(8, y, 13, y - 3, GREEN); p.line(9, y, 13, y - 2, GREEN_D); p.line(7, y + 3, 2, y, GREEN); }
+      } else {
+        p.rect(7, 9, 8, 15, (x) => (x === 7 ? sh(STEM, 1.1) : STEM));
+        leaf(p, 8, 13, 1);
+        p.disc(8, 5, 5, (x, y) => sh(c, 0.85 + r() * 0.3), 4.5);
+        p.disc(8, 5, 2.4, (x, y) => ((x + y) % 2 ? [92, 58, 24] : [70, 42, 16]), 2.2);
+      }
+      return p.d;
+    case 'lilas': case 'rosier': case 'pivoine': {
+      // Arbuste à fleurs : feuillage dense en bas, grappes de fleurs en haut.
+      const leafC = key === 'rosier' ? GREEN_D : GREEN;
+      if (st.half === 'lower') {
+        for (let i = 0; i < 9; i++) p.disc(2 + r() * 12, 2 + r() * 12, 1.6 + r() * 1.4, () => sh(leafC, 0.72 + r() * 0.5));
+        p.line(8, 15, 8, 4, BARK); p.line(8, 10, 4, 6, BARK); p.line(8, 9, 12, 5, BARK);
+        if (key === 'rosier') for (const [x, y] of [[4, 5], [11, 8]]) p.disc(x, y, 1.3, c);
+      } else {
+        for (let i = 0; i < 6; i++) p.disc(3 + r() * 10, 8 + r() * 7, 1.4 + r() * 1.2, () => sh(leafC, 0.72 + r() * 0.5));
+        const spots = key === 'lilas' ? [[5, 4], [10, 3], [8, 7], [12, 7], [4, 8]] : key === 'rosier' ? [[5, 6], [10, 5], [8, 9], [12, 10], [4, 11]] : [[6, 5], [11, 6], [8, 9]];
+        for (const [x, y] of spots) {
+          if (key === 'lilas') p.disc(x, y, 1.6, (xx, yy) => sh(c, (xx + yy) % 2 ? 1.15 : 0.85), 2.4);
+          else if (key === 'rosier') { p.disc(x, y, 1.4, c); p.set(x, y, sh(c, 0.6)); p.set(x - 1, y - 1, sh(c, 1.25)); }
+          else { p.disc(x, y, 2.6, (xx, yy) => sh(c, 0.85 + ((xx * 7 + yy * 3) % 5) * 0.08), 2.2); p.set(x, y, sh(c, 1.25)); }
+        }
+      }
+      return p.d;
+    }
+    case 'nenuphar': {
+      // Feuille ronde vue de dessus, encoche en pointe, nervures claires.
+      p.disc(7.5, 7.5, 7.2, () => sh(c, 0.85 + r() * 0.3));
+      const d = p.d;
+      for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) {
+        const a = Math.atan2(y - 7.5, x - 7.5);
+        if (a > 0.2 && a < 0.75) d[(y * 16 + x) * 4 + 3] = 0;
+      }
+      for (const a of [-2.6, -1.6, -0.6, 1.4, 2.4]) p.line(7.5, 7.5, 7.5 + 5.5 * Math.cos(a), 7.5 + 5.5 * Math.sin(a), sh(c, 1.25));
+      return p.d;
+    }
+    case 'lianes': {
+      // Tiges pendantes avec feuilles, ajourées.
+      for (const x0 of [1, 5, 9, 13]) {
+        let x = x0 + Math.floor(r() * 2);
+        const len = 9 + Math.floor(r() * 7);
+        for (let y = 0; y < len; y++) {
+          p.set(x, y, sh(c, 0.75));
+          if (r() > 0.55) { p.set(x + 1, y, sh(c, 1.1)); p.set(x - 1, y + 1, sh(c, 1.0)); }
+          if (r() > 0.8) x += r() > 0.5 ? 1 : -1;
+        }
+      }
+      return p.d;
+    }
+    case 'varech': {
+      // Ruban ondulé avec des flotteurs.
+      for (let y = 0; y < 16; y++) {
+        const x = 7 + Math.round(Math.sin(y * 0.7) * 1.5);
+        p.set(x, y, sh(c, 0.9)); p.set(x + 1, y, sh(c, 1.15)); p.set(x + 2, y, sh(c, 0.8));
+        if (y % 6 === 3) { p.set(x - 1, y, sh(c, 1.3)); p.set(x - 2, y - 1, [200, 180, 60]); }
+      }
+      return p.d;
+    }
+    default:
+      break;
+  }
+  if (def.model === 'crop') return cropSprite(p, def, r);
+  drawFlower(p, key, c, r);
+  p.outline([34, 60, 24], (rr, gg, bb) => !(gg > rr + 10 && gg > bb + 10)); // contour discret autour des pétales
+  return p.d;
+}
+
+function cropSprite(p, def, r) {
+  const st = def.state;
+  const max = def.base.states.age.length - 1;
+  const t = (st.age ?? 0) / max; // 0..1
+  const ripe = st.age === max;
+  const c = toByte(def.top);
+  switch (def.key) {
+    case 'culture_ble': {
+      const h = 2 + Math.round(t * 12);
+      const green = mixc(GREEN_L, [200, 180, 70], Math.max(0, t - 0.55) * 2.2);
+      for (let i = 0; i < 7; i++) {
+        const x = 1 + i * 2 + (r() > 0.5 ? 1 : 0);
+        const hh = Math.max(1, h - Math.floor(r() * 3));
+        p.line(x, 15, x + (r() - 0.5) * 2, 15 - hh, (u) => sh(green, 0.8 + u * 0.3));
+        if (t > 0.6) { // épis
+          const top = 15 - hh;
+          for (let k = 0; k < 3; k++) p.set(x + (k % 2 ? 1 : 0), top + k, ripe ? sh(c, 1.1 - k * 0.1) : sh(green, 1.15));
+        }
+      }
+      return p.d;
+    }
+    case 'culture_carottes':
+    case 'culture_pommes_de_terre':
+    case 'culture_betteraves': {
+      // Trois touffes de feuilles qui grandissent ; mûres, la racine affleure (carotte, betterave)
+      // ou la plante fleurit (pomme de terre).
+      const kind = def.key.replace('culture_', '');
+      const h = 2 + Math.round(t * (kind === 'pommes_de_terre' ? 8 : 9));
+      const leafC = kind === 'pommes_de_terre' ? GREEN : kind === 'carottes' ? GREEN_L : hex('#4f8f3a');
+      for (const cx of [3, 8, 13]) {
+        const hh = Math.max(1, h - Math.floor(r() * 2));
+        const n = 2 + Math.round(t * 3);
+        for (let i = 0; i < n; i++) {
+          const dx = (i - (n - 1) / 2) * (1 + t * 1.2);
+          const tx = cx + dx, ty = 15 - hh + Math.abs(dx) * 0.6;
+          p.line(cx, 15, tx, ty, kind === 'betteraves' && t > 0.3 ? [150, 40, 60] : sh(STEM, 1.1));
+          if (kind === 'carottes') { p.set(tx - 1, ty, sh(leafC, 1.1)); p.set(tx + 1, ty + 1, sh(leafC, 0.9)); p.set(tx, ty - 1, leafC); }
+          else p.disc(tx, ty, 1 + t * 0.9, () => sh(leafC, 0.75 + r() * 0.45), 0.7 + t * 0.8);
+        }
+        if (ripe) {
+          if (kind === 'carottes') { p.rect(cx - 1, 14, cx + 1, 15, (x) => sh(c, x === cx - 1 ? 1.1 : 0.85)); }
+          if (kind === 'betteraves') { p.rect(cx - 1, 14, cx + 1, 15, (x) => sh(c, x === cx - 1 ? 1.15 : 0.8)); }
+          if (kind === 'pommes_de_terre') { p.set(cx, 15 - hh - 1, WHITE_P); p.set(cx + 1, 15 - hh - 1, WHITE_P); p.set(cx, 15 - hh - 2, YELLOW_P); }
+        }
+      }
+      return p.d;
+    }
+    default:
+      blades(p, r, c, 8, 2, 2 + Math.round(t * 12));
+      return p.d;
+  }
+}
+
+// --- Icônes des blocs -----------------------------------------------------------------------
+
+// Projection isométrique de l'icône : (x, y, z) dans 0..1 → pixels du canvas 32×32.
+const iso = (x, y, z) => [16 + (x - z) * 14, 2 + (x + z) * 7 + (1 - y) * 14];
+
+/** Remplit un polygone avec un grain pixelisé (comme les faces des cubes). */
+function fillFace(ctx, pts, color, k, seed, opts = {}) {
+  ctx.save();
+  ctx.beginPath();
+  pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+  ctx.closePath();
+  ctx.clip();
+  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  const x0 = Math.max(0, Math.floor(Math.min(...xs) / 2) * 2), x1 = Math.min(32, Math.max(...xs));
+  const y0 = Math.max(0, Math.floor(Math.min(...ys) / 2) * 2), y1 = Math.min(32, Math.max(...ys));
+  for (let y = y0; y < y1; y += 2) {
+    for (let x = x0; x < x1; x += 2) {
+      let kk = k * (0.9 + hashPix(x, y, seed) * 0.2);
+      if (opts.boards && (y >> 1) % 4 === 0) kk *= 0.75;
+      ctx.fillStyle = rgbArr(color, kk);
+      if (opts.alpha) ctx.globalAlpha = opts.alpha;
+      ctx.fillRect(x, y, 2, 2);
+    }
+  }
+  ctx.restore();
+}
+
+/** Icône en boîtes isométriques (escaliers, dalles, barrières, murets, lits…). */
+function drawIsoBoxes(ctx, def, boxes) {
+  const sorted = [...boxes].sort((a, b) => (a[0] + a[2] + a[1] * 0.01) - (b[0] + b[2] + b[1] * 0.01));
+  const boards = def.pattern === 'planks' || def.pattern === 'door';
+  for (const [bi, b] of sorted.entries()) {
+    const [x0, y0, z0, x1, y1, z1] = b;
+    const top = b[6] === 'blanket' ? def.top : b[6] === 'sheet' || b[6] === 'pillow' ? [0.94, 0.94, 0.9] : def.top;
+    const side = b[6] === 'blanket' ? def.top : b[6] === 'sheet' || b[6] === 'pillow' ? [0.9, 0.9, 0.86] : def.side;
+    const wood = b[6] === 'wood';
+    const o = { boards: boards || wood };
+    fillFace(ctx, [iso(x0, y1, z0), iso(x1, y1, z0), iso(x1, y1, z1), iso(x0, y1, z1)], wood ? def.side : top, 1.0, def.num + bi, o);
+    fillFace(ctx, [iso(x0, y1, z1), iso(x1, y1, z1), iso(x1, y0, z1), iso(x0, y0, z1)], side, 0.8, def.num + bi + 7, o);
+    fillFace(ctx, [iso(x1, y1, z1), iso(x1, y1, z0), iso(x1, y0, z0), iso(x1, y0, z1)], side, 0.62, def.num + bi + 13, o);
+  }
+}
+
+/** Sprite 16×16 agrandi ×2 (plantes). */
+function drawSprite(ctx, pixels) {
+  for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) {
+    const i = (y * 16 + x) * 4;
+    if (pixels[i + 3] < 128) continue;
+    ctx.fillStyle = `rgb(${pixels[i]},${pixels[i + 1]},${pixels[i + 2]})`;
+    ctx.fillRect(x * 2, y * 2, 2, 2);
+  }
+}
+
+/** Porte vue de face : cadre, lattes et fenêtre (même forme que le motif du terrain, par essence). */
+function drawDoor(ctx, def) {
+  const ess = ESSENCES.indexOf(def.key.replace(/^porte_/, ''));
+  const c = def.side;
+  for (let y = 0; y < 32; y++) {
+    for (let x = 8; x < 24; x++) {
+      const px = (x - 8), py = y;           // 16 × 32
+      const lp = [px, 15 - (py % 16)];      // pixel dans la moitié (y vers le haut)
+      const upper = py < 16;
+      let k = 0.85 + 0.12 * hashPix(px >> 1, py, ess + 3);
+      const frame = px <= 1 || px >= 14 || py <= 1 || py >= 30 || py === 15 || py === 16;
+      if (frame) k = 1.0;
+      else if ((px - 2) % 3 === 0) k *= 0.82;
+      if (upper && doorWindow(ess, lp)) { ctx.fillStyle = 'rgba(0,0,0,0)'; continue; }
+      ctx.fillStyle = rgbArr(c, k);
+      ctx.fillRect(x, y, 1, 1);
+    }
+  }
+  ctx.fillStyle = '#4a4a4a'; ctx.fillRect(20, 19, 2, 2);
+}
+
+function doorWindow(ess, [x, y]) {
+  const inR = (x0, y0, x1, y1) => x >= x0 && x <= x1 && y >= y0 && y <= y1;
+  if (ess === 0) return inR(3, 5, 6, 12) || inR(9, 5, 12, 12);
+  if (ess === 2) return inR(3, 4, 12, 12) && x % 3 !== 2 && y % 3 !== 0;
+  if (ess === 3) return inR(4, 6, 11, 12) && x !== 7 && x !== 8 && y !== 9;
+  if (ess === 4) return [4, 5, 10, 11].includes(x) && y >= 3 && y <= 12;
+  if (ess === 5) return inR(6, 7, 9, 11);
+  if (ess === 6) return Math.hypot(x + 0.5 - 8, y + 0.5 - 8.5) < 4.6 && x !== 7 && x !== 8 && y !== 8;
+  return false;
+}
+
+function drawLadder(ctx, def) {
+  for (const x of [6, 22]) { ctx.fillStyle = rgbArr(def.side, 1.05); ctx.fillRect(x, 1, 2, 30); ctx.fillStyle = rgbArr(def.side, 0.75); ctx.fillRect(x + 2, 1, 2, 30); }
+  for (let y = 4; y < 32; y += 8) { ctx.fillStyle = rgbArr(def.side, 0.95); ctx.fillRect(8, y, 14, 2); ctx.fillStyle = rgbArr(def.side, 0.7); ctx.fillRect(8, y + 2, 14, 1); }
+}
+
+function drawPane(ctx, def) {
+  if (def.pattern === 'glass') {
+    ctx.fillStyle = 'rgba(200,228,236,0.35)'; ctx.fillRect(2, 2, 28, 28);
+    ctx.fillStyle = rgbArr(def.side, 1.05);
+    ctx.fillRect(2, 2, 28, 2); ctx.fillRect(2, 28, 28, 2); ctx.fillRect(2, 2, 2, 28); ctx.fillRect(28, 2, 2, 28);
+    ctx.fillStyle = 'rgba(255,255,255,0.9)';
+    for (let i = 0; i < 5; i++) { ctx.fillRect(18 + i * 2, 22 - i * 2, 2, 2); ctx.fillRect(8 + i * 2, 14 - i * 2, 2, 2); }
+  } else {
+    for (let x = 2; x < 32; x += 8) { ctx.fillStyle = rgbArr(def.side, 1.15); ctx.fillRect(x + 2, 2, 2, 28); ctx.fillStyle = rgbArr(def.side, 0.75); ctx.fillRect(x + 4, 2, 2, 28); }
+    ctx.fillStyle = rgbArr(def.side, 0.95); ctx.fillRect(2, 4, 28, 2); ctx.fillRect(2, 26, 28, 2);
+  }
+}
+
+function drawLantern(ctx, def) {
+  const frame = def.side;
+  ctx.fillStyle = rgbArr(frame, 1.1); ctx.fillRect(13, 2, 6, 2); ctx.fillRect(14, 4, 4, 2);
+  ctx.fillStyle = rgbArr(frame, 1.0); ctx.fillRect(9, 8, 14, 3); ctx.fillRect(9, 26, 14, 3);
+  ctx.fillStyle = rgbArr(frame, 0.8); ctx.fillRect(9, 11, 2, 15); ctx.fillRect(21, 11, 2, 15);
+  ctx.fillStyle = rgbArr(def.top, 1.0); ctx.fillRect(11, 11, 10, 15);
+  ctx.fillStyle = '#fff1b8'; ctx.fillRect(14, 14, 4, 8);
+  ctx.fillStyle = rgbArr(frame, 0.8); ctx.fillRect(15, 11, 2, 15);
+}
+
 function drawBlock(ctx, def) {
   // Cube isométrique 32×32 : dessus, côté gauche, côté droit, avec un grain pixelisé.
   const faces = [
@@ -126,6 +592,7 @@ function drawBlock(ctx, def) {
     { pts: [[2, 9], [16, 16], [16, 30], [2, 23]], color: def.side, k: 0.8 },
     { pts: [[16, 16], [30, 9], [30, 23], [16, 30]], color: def.side, k: 0.62 },
   ];
+  const glass = def.pattern === 'glass';
   faces.forEach((f, fi) => {
     ctx.save();
     ctx.beginPath();
@@ -149,18 +616,46 @@ function drawBlock(ctx, def) {
         if (def.pattern === 'planks' || def.pattern === 'chest' || def.pattern === 'table') {
           if (fi > 0 && (y >> 1) % 4 === 0) k *= 0.72;
         }
-        if (def.pattern === 'cobble' || def.pattern === 'furnace') k *= hashPix(x >> 2, y >> 2, 5) > 0.5 ? 1.08 : 0.85;
+        if (def.pattern === 'cobble' || def.pattern === 'furnace' || def.pattern === 'cobble_mossy') k *= hashPix(x >> 2, y >> 2, 5) > 0.5 ? 1.08 : 0.85;
+        if (def.pattern === 'cobble_mossy' && hashPix(x >> 2, y >> 2, 17) > 0.6) col = [0.32, 0.46, 0.2];
         if (def.pattern === 'brick' && fi > 0) k *= ((y >> 1) % 3 === 0 || ((x >> 1) + ((y >> 3) % 2) * 2) % 5 === 0) ? 1.3 : 1;
+        if (def.pattern.startsWith('stone_bricks') && fi > 0 && ((y >> 1) % 4 === 0 || ((x >> 1) + ((y >> 3) % 2) * 4) % 8 === 0)) k *= 0.7;
+        if (def.pattern === 'stone_bricks_mossy' && hashPix(x >> 2, y >> 2, 23) > 0.65) col = [0.32, 0.46, 0.2];
+        if (def.pattern === 'wool') k *= ((x >> 1) + (y >> 1)) % 3 === 0 ? 0.9 : 1.02;
+        if (def.pattern === 'metal') k *= (x + y) % 12 < 2 ? 1.15 : 1;
+        if (def.pattern === 'bookshelf' && fi > 0) {
+          const row = (y >> 1) % 8;
+          if (row > 1 && row < 7) { col = [[0.55, 0.16, 0.14], [0.16, 0.3, 0.55], [0.2, 0.45, 0.2], [0.6, 0.48, 0.2]][((x >> 2) + (y >> 4)) % 4]; }
+        }
+        if ((def.pattern === 'pumpkin' || def.pattern === 'cactus') && fi > 0) k *= (x >> 1) % 4 === 0 ? 0.75 : 1;
+        if (def.pattern === 'melon' && fi > 0) k *= (x >> 1) % 4 < 2 ? 1.2 : 0.9;
+        if (def.pattern === 'hay' && fi > 0 && ((y >> 1) % 8 === 2 || (y >> 1) % 8 === 5)) col = [0.55, 0.22, 0.15];
+        if (def.pattern === 'glowstone' || def.pattern === 'magma') k *= hashPix(x >> 2, y >> 2, 31) > 0.5 ? 1.2 : 0.75;
         if (def.pattern === 'grass' && fi > 0) {
           const edgeY = fi === 1 ? 9 + (x - 2) / 2 : 16 - (x - 16) / 2; // haut du côté
           if (y < edgeY + 3 + hashPix(x, 0, 4) * 3) col = def.top;
         }
-        ctx.fillStyle = rgbArr(col, k);
+        if (glass) {
+          const edge = x < 4 || x > 27 || hashPix(x, y, 3) > 0.92;
+          ctx.fillStyle = edge ? rgbArr(col, 1.05) : rgbArr(col, k);
+          ctx.globalAlpha = edge ? 1 : 0.3;
+        } else ctx.fillStyle = rgbArr(col, k);
         ctx.fillRect(x, y, 2, 2);
+        ctx.globalAlpha = 1;
       }
     }
     ctx.restore();
   });
+  if (glass) {
+    ctx.strokeStyle = rgbArr(def.side, 1.1);
+    ctx.lineWidth = 1.5;
+    for (const f of faces) {
+      ctx.beginPath();
+      f.pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+      ctx.closePath();
+      ctx.stroke();
+    }
+  }
 }
 
 function drawTorch(ctx) {
@@ -169,6 +664,41 @@ function drawTorch(ctx) {
   ctx.fillStyle = '#ff8a1c'; ctx.fillRect(12, 6, 8, 8);
   ctx.fillStyle = '#ffd36a'; ctx.fillRect(14, 4, 4, 8);
   ctx.fillStyle = '#fff6c8'; ctx.fillRect(14, 8, 2, 2);
+}
+
+/** Boîtes représentatives d'un modèle pour son icône (barrières raccordées, lit entier…). */
+function iconBoxes(def) {
+  switch (def.model) {
+    case 'fence': case 'wall': return modelBoxes(def, CONN.n | CONN.s);
+    case 'pane': return modelBoxes(def, CONN.n | CONN.s);
+    case 'stairs': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
+    case 'fence_gate': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
+    case 'bed': {
+      // Pied et tête à l'échelle d'un seul bloc.
+      const foot = modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e', part: 'foot' })]);
+      const head = modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e', part: 'head' })]);
+      const s = (b, dx) => [(b[0] + dx) / 2, b[1], b[2], (b[3] + dx) / 2, b[4], b[5], b[6]];
+      return [...foot.map((b) => s(b, 0)), ...head.map((b) => s(b, 1))].map((b) => [b[0], b[1] * 0.9, b[2], b[3], b[4] * 0.9 + 0.05, b[5], b[6]]);
+    }
+    default: return modelBoxes(def);
+  }
+}
+
+function drawBlockIcon(ctx, def) {
+  switch (def.model) {
+    case 'torch': drawTorch(ctx); return;
+    case 'cross': case 'crop': case 'lily': case 'vine': {
+      const n = def.base.states?.half ? withState(def.num, { half: def.key === 'grande_herbe' ? 'lower' : 'upper' }) : def.num;
+      drawSprite(ctx, spritePixels(n));
+      return;
+    }
+    case 'door': drawDoor(ctx, def); return;
+    case 'ladder': drawLadder(ctx, def); return;
+    case 'pane': drawPane(ctx, def); return;
+    case 'lantern': drawLantern(ctx, def); return;
+    case 'cube': case 'liquid': drawBlock(ctx, def); return;
+    default: drawIsoBoxes(ctx, def, iconBoxes(def));
+  }
 }
 
 const cache = new Map();
@@ -181,9 +711,7 @@ export function iconCanvas(key) {
   const ctx = canvas.getContext('2d');
   const item = getItem(key);
   if (item?.kind === 'block') {
-    const def = BLOCK_DEFS[item.block];
-    if (def.model === 'torch') drawTorch(ctx);
-    else drawBlock(ctx, def);
+    drawBlockIcon(ctx, BLOCK_DEFS[item.block]);
   } else if (item) {
     drawMask(ctx, MASKS[item.icon?.shape] ?? MASKS.lump, item.icon?.color ?? '#888888', item.icon?.shape === 'bucket');
   }

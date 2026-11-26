@@ -1,15 +1,17 @@
 import * as THREE from 'three';
 import { GLSL_NOISE, GLSL_LIGHT } from './shaderLib.js';
-import { PATTERNS } from '../world/blocks.js';
+import { PATTERNS, BLOCK_COUNT } from '../world/blocks.js';
+import { SPRITE_TILE, SPRITE_COUNT } from '../world/mesher.js';
+import { spritePixels } from '../items/icons.js';
 
 // Constantes GLSL générées depuis la liste des motifs (blocks.js) : P_STONE, P_GRASS…
 const PATTERN_DEFINES = PATTERNS.map((p, i) => `#define P_${p.toUpperCase()} ${i}.0`).join('\n');
 
 /**
  * Matériau du terrain : MeshStandardMaterial (PBR, ombres, brouillard) enrichi par injection :
- *  - motifs pixel-art 16×16 calculés en espace monde (pas d'atlas pour l'instant)
+ *  - motifs pixel-art 16×16 calculés en espace monde (pas d'atlas de textures)
  *  - éclairage par sommet (ombrage directionnel × occlusion ambiante) cuit par le mailleur
- *  - feuilles animées par le vent, lave animée et émissive, flamme des torches
+ *  - feuilles et plantes animées par le vent, lave animée et émissive, flamme des torches
  *  - lumière du ciel et des blocs (attribut `lightLevels`, 0..1 par sommet, lissée par le mailleur) :
  *      · le soleil/la lune (lumière directe + ombres portées) et l'ambiance hémisphérique sont
  *        modulés par la lumière du ciel du sommet : une grotte reste sombre en plein jour ;
@@ -17,10 +19,202 @@ const PATTERN_DEFINES = PATTERNS.map((p, i) => `#define P_${p.toUpperCase()} ${i
  *        dépasse la lumière du ciel du moment : luminosité = max(ciel × jour/nuit, bloc) ;
  *      · un minimum très faible évite le noir total ;
  *      · sous terre, le brouillard tire vers le noir et non vers la couleur du ciel.
+ *  - couches de rendu :
+ *      · « cutout » : les pixels transparents des motifs (feuilles ajourées, verre, fenêtres de porte,
+ *        échelles, barreaux) et des sprites (plantes, cultures, lianes, nénuphar) sont rejetés (discard) ;
+ *        les sprites viennent d'un petit atlas généré par code (items/icons.js), une tuile 16×16 par état ;
+ *      · « translucent » (glace) : rendue opaque, bleutée, givrée et striée — une vraie translucidité
+ *        demanderait un troisième maillage trié par chunk (Chunk.js / World.js), hors de ce module.
+ *  - ombres portées : un matériau de profondeur dédié rejette les mêmes pixels (sprites et motifs
+ *    ajourés) ; le verre ne projette pas d'ombre.
+ *
+ * Attributs du mailleur (voir mesher.js) : blockInfo = (motif + 64 × variante,
+ * type de face + 8 × (u + 64 × v), ombrage). Variante : essence de bois (planches), 4 × essence + partie
+ * (portes, trappes), fil du bois tourné (bûches, foin), partie de vitre/barreaux, ou tuile de sprite.
  */
+
+/** Atlas des sprites : 16 tuiles de 16×16 par ligne, ligne 0 de chaque tuile = bas du sprite. */
+function createSpriteAtlas() {
+  const rows = Math.max(1, Math.ceil(SPRITE_COUNT / 16));
+  const w = 256, h = rows * 16;
+  const data = new Uint8Array(w * h * 4);
+  for (let num = 0; num < BLOCK_COUNT; num++) {
+    const tile = SPRITE_TILE[num];
+    if (tile < 0) continue;
+    const px = spritePixels(num);
+    const ox = (tile % 16) * 16, oy = Math.floor(tile / 16) * 16;
+    for (let y = 0; y < 16; y++) {
+      for (let x = 0; x < 16; x++) {
+        const from = ((15 - y) * 16 + x) * 4, to = ((oy + y) * w + ox + x) * 4;
+        data[to] = px[from]; data[to + 1] = px[from + 1]; data[to + 2] = px[from + 2]; data[to + 3] = px[from + 3];
+      }
+    }
+  }
+  const tex = new THREE.DataTexture(data, w, h, THREE.RGBAFormat);
+  tex.magFilter = tex.minFilter = THREE.NearestFilter;
+  tex.generateMipmaps = false;
+  tex.needsUpdate = true;
+  return tex;
+}
+
+// Décodage des attributs, commun au matériau de terrain et au matériau de profondeur.
+const GLSL_DECODE_PARS = /* glsl */ `
+  attribute vec3 blockInfo;
+  varying vec3 vBlockInfo;  // (motif, type de face, ombrage × AO)
+  varying float vVariant;   // variante du motif ou tuile de sprite
+  varying vec2 vSprite;     // coordonnées dans le sprite, 0..1
+  varying vec3 vWorldPos;   // position au repos (les motifs ne glissent pas quand le vent agite le bloc)
+  varying vec3 vFaceNormal;
+  uniform float uTime;
+`;
+const GLSL_DECODE = /* glsl */ `
+  float bVariantV = floor(blockInfo.x / 64.0 + 0.004);
+  float bPatV = blockInfo.x - 64.0 * bVariantV;
+  float bUvV = floor(blockInfo.y / 8.0 + 0.03);
+  float bTypeV = blockInfo.y - 8.0 * bUvV;
+  float bVV = floor(bUvV / 64.0 + 0.004);
+  vSprite = vec2(bUvV - 64.0 * bVV, bVV) / 16.0;
+  vVariant = bVariantV;
+  vBlockInfo = vec3(bPatV, bTypeV, blockInfo.z);
+  vec3 transformed = vec3(position);
+  vec3 wp = (modelMatrix * vec4(position, 1.0)).xyz;
+  vWorldPos = wp;
+  vFaceNormal = normal;
+  if (abs(bPatV - P_LEAVES) < 0.5) {
+    float sway = sin(uTime * 1.6 + wp.x * 0.5 + wp.z * 0.3) * 0.05
+               + sin(uTime * 2.7 + wp.y * 0.8) * 0.025;
+    transformed.x += sway;
+    transformed.z += sway * 0.6;
+  }
+  if (bTypeV > 4.5) {
+    // Plantes : le haut se balance, le pied reste fixe (plantes hautes : continuité entre les moitiés).
+    float amount = bTypeV < 5.5 ? vSprite.y : bTypeV < 6.5 ? vSprite.y * 0.5 : 0.5 + vSprite.y * 0.5;
+    vec2 cellP = floor(wp.xz + 0.5);
+    float sway = sin(uTime * 1.9 + cellP.x * 0.9 + cellP.y * 0.6) * 0.06 + sin(uTime * 3.1 + cellP.y * 1.3) * 0.025;
+    transformed.x += sway * amount;
+    transformed.z += sway * 0.7 * amount;
+  }
+`;
+
+// Fonctions communes des fragments : plan de face, sprites, pixels ajourés.
+const GLSL_FRAG_COMMON = /* glsl */ `
+  uniform sampler2D uSprites;
+  vec4 spriteTexel(float tile, vec2 uv) {
+    vec2 px = clamp(floor(uv * 16.0), 0.0, 15.0);
+    float row = floor(tile / 16.0 + 0.004);
+    return texelFetch(uSprites, ivec2(int(tile - row * 16.0) * 16 + int(px.x), int(row) * 16 + int(px.y)), 0);
+  }
+  vec2 facePlane(vec3 p, vec3 n) {
+    vec3 a = abs(n);
+    if (a.y > 0.5) return p.xz;
+    if (a.x > 0.5) return vec2(p.z, p.y);
+    return vec2(p.x, p.y);
+  }
+  bool inPx(vec2 p, vec2 lo, vec2 hi) { // pixels lo..hi inclus (coordonnées 0..15)
+    return p.x >= lo.x && p.x <= hi.x && p.y >= lo.y && p.y <= hi.y;
+  }
+  // Fenêtres des portes (part 1 = haut de porte) et des trappes (part 3), une forme par essence.
+  bool woodWindow(float ess, float part, vec2 p) {
+    if (part == 3.0) {
+      if (ess == 0.0) return inPx(p, vec2(3.0, 3.0), vec2(6.0, 6.0)) || inPx(p, vec2(9.0, 3.0), vec2(12.0, 6.0))
+                          || inPx(p, vec2(3.0, 9.0), vec2(6.0, 12.0)) || inPx(p, vec2(9.0, 9.0), vec2(12.0, 12.0));
+      if (ess == 2.0) return inPx(p, vec2(3.0), vec2(12.0)) && mod(p.x, 3.0) == 1.0 && mod(p.y, 3.0) == 1.0;
+      if (ess == 3.0) return inPx(p, vec2(4.0), vec2(11.0)) && p.x != 7.0 && p.x != 8.0;
+      if (ess == 4.0) return (p.x == 4.0 || p.x == 5.0 || p.x == 10.0 || p.x == 11.0) && inPx(p, vec2(0.0, 3.0), vec2(15.0, 12.0));
+      if (ess == 6.0) return length(p + 0.5 - 8.0) < 4.6 && p.x != 7.0 && p.x != 8.0 && p.y != 7.0 && p.y != 8.0;
+      return false;
+    }
+    if (part != 1.0) return false;
+    if (ess == 0.0) return (inPx(p, vec2(3.0, 5.0), vec2(6.0, 12.0)) || inPx(p, vec2(9.0, 5.0), vec2(12.0, 12.0)));
+    if (ess == 2.0) return inPx(p, vec2(3.0, 4.0), vec2(12.0, 12.0)) && mod(p.x, 3.0) != 2.0 && mod(p.y, 3.0) != 0.0;
+    if (ess == 3.0) return inPx(p, vec2(4.0, 6.0), vec2(11.0, 12.0)) && p.x != 7.0 && p.x != 8.0 && p.y != 9.0;
+    if (ess == 4.0) return (p.x == 4.0 || p.x == 5.0 || p.x == 10.0 || p.x == 11.0) && inPx(p, vec2(0.0, 3.0), vec2(15.0, 12.0));
+    if (ess == 5.0) return inPx(p, vec2(6.0, 7.0), vec2(9.0, 11.0));
+    if (ess == 6.0) return length(p + 0.5 - vec2(8.0, 8.5)) < 4.6 && p.x != 7.0 && p.x != 8.0 && p.y != 8.0;
+    return false;
+  }
+  // Verre : cadre d'un pixel et quelques reflets, le reste est transparent.
+  bool glassPixel(vec2 p) {
+    if (p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0) return true;
+    float d = p.x + p.y;
+    if ((d == 17.0 || d == 18.0) && p.x >= 9.0 && p.x <= 13.0) return true;
+    if (d == 10.0 && p.x >= 3.0 && p.x <= 6.0) return true;
+    return false;
+  }
+  /**
+   * Pixel transparent d'un motif « cutout » ? (même test pour le rendu et pour les ombres)
+   * face : type de face (0..3), variant : variante (voir l'en-tête).
+   */
+  bool patternHole(float pat, float variant, float face, vec3 wpos, vec3 n) {
+    if (face > 2.5) return false;
+    vec2 plane = facePlane(wpos - n * 0.01, n);
+    vec2 p = floor(fract(plane) * 16.0);
+    if (pat == P_LEAVES) return hash21(floor(plane * 16.0) / 16.0 + 31.7) > 0.84;
+    if (pat == P_GLASS) return variant < 0.5 && !glassPixel(p);
+    if (pat == P_LADDER) {
+      bool rail = p.x == 2.0 || p.x == 3.0 || p.x == 12.0 || p.x == 13.0;
+      bool rung = mod(p.y, 4.0) == 2.0 && p.x > 1.0 && p.x < 14.0;
+      return !(rail || rung);
+    }
+    if (pat == P_METAL && variant > 0.5 && variant < 1.5) {
+      // Barreaux de fer : barres verticales de 2 pixels, traverses en haut et en bas.
+      return !(mod(p.x, 4.0) == 1.0 || mod(p.x, 4.0) == 2.0 || p.y == 1.0 || p.y == 14.0);
+    }
+    if (pat == P_DOOR) {
+      float ess = floor(variant / 4.0 + 0.01);
+      return woodWindow(ess, variant - 4.0 * ess, p);
+    }
+    return false;
+  }
+`;
+
+/** Couleurs des livres de la bibliothèque (choisies au hasard par pixel de colonne). */
+const GLSL_BOOKS = /* glsl */ `
+  vec3 bookColor(float h) {
+    if (h < 0.2) return vec3(0.55, 0.16, 0.14);
+    if (h < 0.4) return vec3(0.16, 0.3, 0.55);
+    if (h < 0.55) return vec3(0.2, 0.45, 0.2);
+    if (h < 0.7) return vec3(0.6, 0.48, 0.2);
+    if (h < 0.85) return vec3(0.42, 0.22, 0.45);
+    return vec3(0.75, 0.7, 0.6);
+  }
+`;
+
 export function createTerrainMaterial() {
-  const uniforms = { uTime: { value: 0 }, uDaylight: { value: 1 } };
+  const uniforms = { uTime: { value: 0 }, uDaylight: { value: 1 }, uSprites: { value: createSpriteAtlas() } };
   const material = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, metalness: 0 });
+
+  // Ombres : même découpe que le terrain. Le maillage de chunk (Chunk.js) ne connaît pas
+  // ce matériau : on le lui attache au premier rendu.
+  const depthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking });
+  depthMaterial.onBeforeCompile = (shader) => {
+    Object.assign(shader.uniforms, uniforms);
+    shader.vertexShader = shader.vertexShader
+      .replace('#include <common>', `#include <common>\n${PATTERN_DEFINES}\n${GLSL_DECODE_PARS}`)
+      .replace('#include <begin_vertex>', GLSL_DECODE);
+    shader.fragmentShader = shader.fragmentShader
+      .replace('#include <common>', `#include <common>\n${PATTERN_DEFINES}
+        varying vec3 vBlockInfo;
+        varying float vVariant;
+        varying vec2 vSprite;
+        varying vec3 vWorldPos;
+        varying vec3 vFaceNormal;
+        ${GLSL_NOISE}
+        ${GLSL_FRAG_COMMON}`)
+      .replace('#include <map_fragment>', /* glsl */ `
+        {
+          float dPat = floor(vBlockInfo.x + 0.5), dFace = floor(vBlockInfo.y + 0.5), dVar = floor(vVariant + 0.5);
+          if (dFace > 3.5 && spriteTexel(dVar, vSprite).a < 0.5) discard;
+          if (dPat == P_GLASS) discard;
+          if (patternHole(dPat, dVar, dFace, vWorldPos, vFaceNormal)) discard;
+        }
+      `);
+  };
+  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v2';
+  material.onBeforeRender = (renderer, scene, camera, geometry, object) => {
+    if (object.customDepthMaterial !== depthMaterial) object.customDepthMaterial = depthMaterial;
+  };
+  material.userData.depthMaterial = depthMaterial;
 
   material.onBeforeCompile = (shader) => {
     Object.assign(shader.uniforms, uniforms);
@@ -29,27 +223,13 @@ export function createTerrainMaterial() {
       .replace('#include <common>', /* glsl */ `
         #include <common>
         ${PATTERN_DEFINES}
-        attribute vec3 blockInfo; // (motif, type de face : 0 dessus 1 dessous 2 côté 3 flamme, ombrage × AO)
+        ${GLSL_DECODE_PARS}
         attribute vec2 lightLevels; // (lumière du ciel, lumière des blocs) du sommet, 0..1
         varying vec2 vLight;
-        varying vec3 vWorldPos;
-        varying vec3 vBlockInfo;
-        varying vec3 vFaceNormal;
-        uniform float uTime;
       `)
       .replace('#include <begin_vertex>', /* glsl */ `
-        vec3 transformed = vec3(position);
-        vec3 wp = (modelMatrix * vec4(position, 1.0)).xyz;
-        if (abs(blockInfo.x - P_LEAVES) < 0.5) {
-          float sway = sin(uTime * 1.6 + wp.x * 0.5 + wp.z * 0.3) * 0.05
-                     + sin(uTime * 2.7 + wp.y * 0.8) * 0.025;
-          transformed.x += sway;
-          transformed.z += sway * 0.6;
-        }
-        vWorldPos = (modelMatrix * vec4(transformed, 1.0)).xyz;
-        vBlockInfo = blockInfo;
+        ${GLSL_DECODE}
         vLight = lightLevels;
-        vFaceNormal = normal;
       `);
 
     shader.fragmentShader = shader.fragmentShader
@@ -58,19 +238,17 @@ export function createTerrainMaterial() {
         ${PATTERN_DEFINES}
         varying vec3 vWorldPos;
         varying vec3 vBlockInfo;
+        varying float vVariant;
+        varying vec2 vSprite;
         varying vec3 vFaceNormal;
         varying vec2 vLight;
         uniform float uTime;
         uniform float uDaylight;
         ${GLSL_NOISE}
         ${GLSL_LIGHT}
+        ${GLSL_FRAG_COMMON}
+        ${GLSL_BOOKS}
 
-        vec2 facePlane(vec3 p, vec3 n) {
-          vec3 a = abs(n);
-          if (a.y > 0.5) return p.xz;
-          if (a.x > 0.5) return vec2(p.z, p.y);
-          return vec2(p.x, p.y);
-        }
         bool inRect(vec2 f, vec2 lo, vec2 hi) {
           return f.x > lo.x && f.x < hi.x && f.y > lo.y && f.y < hi.y;
         }
@@ -82,6 +260,63 @@ export function createTerrainMaterial() {
           float stone = 0.78 + 0.36 * hash21(floor(q) + cell * 7.0);
           return stone * (edge < 0.13 ? 0.62 : 1.0) * mix(0.93, 1.07, grain);
         }
+        // Briques de pierre : deux rangées de 8 pixels par bloc, décalées d'une demi-brique.
+        float stoneBricks(vec2 p, vec2 cell, float grain, out float mortar, out vec2 brick) {
+          float row = floor(p.y / 8.0);
+          float bx = p.x + mod(row + cell.y, 2.0) * 8.0;
+          brick = vec2(floor(bx / 16.0) + cell.x * 2.0, row + cell.y * 2.0);
+          float lx = mod(bx, 16.0), ly = mod(p.y, 8.0);
+          mortar = (lx == 0.0 || ly == 0.0) ? 1.0 : 0.0;
+          float bevel = (lx == 1.0 || ly == 7.0) ? 1.1 : (lx == 15.0 || ly == 1.0) ? 0.9 : 1.0;
+          return mix((0.9 + 0.12 * hash21(brick)) * bevel * mix(0.94, 1.06, grain), 0.62, mortar);
+        }
+        // Mousse : taches vertes irrégulières (pierre moussue, briques moussues).
+        float mossAmount(vec2 plane) {
+          float n = valueNoise(plane * 3.0) * 0.7 + valueNoise(plane * 9.0) * 0.3;
+          return smoothstep(0.52, 0.6, n);
+        }
+        // Planches selon l'essence : nombre de lattes, joints, veinage.
+        float planks(vec2 plane, vec2 p, vec2 cell, float ess, float grain) {
+          float board = floor(p.y / 4.0);
+          float ly = mod(p.y, 4.0);
+          float seamX = mod(floor(hash21(vec2(board, cell.y) + cell.x * 3.7) * 4.0) * 4.0 + 2.0 + board * 6.0, 16.0);
+          float tone = 0.9 + 0.2 * hash21(vec2(board + cell.y * 4.0, cell.x));
+          float d = tone;
+          if (ess == 0.0) {        // chêne : lattes larges, veinage doux, joints décalés
+            d *= mix(0.92, 1.06, hash21(vec2(floor(p.x / 3.0), p.y) + cell));
+            if (ly == 0.0) d *= 0.68;
+            if (p.x == seamX) d *= 0.75;
+          } else if (ess == 1.0) { // épicéa : lattes étroites et sombres, veines marquées
+            d *= mix(0.86, 1.08, hash21(vec2(floor(p.x / 5.0), p.y) + cell));
+            if (ly == 0.0) d *= 0.6;
+            if (mod(p.x + board * 5.0, 8.0) == 0.0) d *= 0.78;
+          } else if (ess == 2.0) { // bouleau : lisse, clair, quelques nœuds
+            d = mix(0.96, 1.04, tone - 0.9 + 0.5) * mix(0.97, 1.03, grain);
+            if (ly == 0.0) d *= 0.8;
+            if (hash21(vec2(p.x, board) + cell * 1.3) > 0.94 && ly == 2.0) d *= 0.72;
+            if (p.x == seamX) d *= 0.84;
+          } else if (ess == 3.0) { // acajou : courts tronçons rectangulaires
+            float seg = floor((p.x + board * 3.0) / 5.0);
+            d = (0.88 + 0.22 * hash21(vec2(seg, board) + cell)) * mix(0.95, 1.05, grain);
+            if (ly == 0.0) d *= 0.66;
+            if (mod(p.x + board * 3.0, 5.0) == 0.0) d *= 0.8;
+          } else if (ess == 4.0) { // acacia : longues veines contrastées
+            float streak = step(0.72, hash21(vec2(floor(p.x / 6.0) + board * 9.0, p.y) + cell));
+            d *= mix(1.0, 0.78, streak) * mix(0.95, 1.05, grain);
+            if (ly == 0.0) d *= 0.62;
+            if (p.x == seamX) d *= 0.72;
+          } else if (ess == 5.0) { // chêne noir : contraste fort, joints profonds
+            d *= mix(0.85, 1.12, hash21(vec2(floor(p.x / 2.0), p.y) + cell));
+            if (ly == 0.0 || ly == 3.0) d *= ly == 0.0 ? 0.55 : 0.85;
+            if (p.x == seamX) d *= 0.6;
+          } else {                 // cerisier : reflets clairs le long des lattes
+            d *= mix(0.95, 1.05, grain);
+            if (ly == 1.0 && hash21(vec2(floor(p.x / 4.0), board) + cell) > 0.5) d *= 1.1;
+            if (ly == 0.0) d *= 0.72;
+            if (p.x == seamX) d *= 0.8;
+          }
+          return d;
+        }
       `)
       .replace('#include <color_fragment>', /* glsl */ `
         #include <color_fragment>
@@ -89,11 +324,20 @@ export function createTerrainMaterial() {
         float bPat = floor(vBlockInfo.x + 0.5);
         float bFace = floor(vBlockInfo.y + 0.5);
         float bLight = vBlockInfo.z;
-        {
+        float bVar = floor(vVariant + 0.5);
+        float bEmit = 0.0;
+        if (bFace > 3.5) {
+          // Sprites (plantes, cultures, lianes, nénuphar) : couleur de l'atlas, pixels vides rejetés.
+          vec4 s = spriteTexel(bVar, vSprite);
+          if (s.a < 0.5) discard;
+          diffuseColor.rgb = s.rgb * bLight;
+        } else {
+          if (patternHole(bPat, bVar, bFace, vWorldPos, vFaceNormal)) discard;
           vec2 plane = facePlane(vWorldPos - vFaceNormal * 0.01, vFaceNormal);
           vec2 texel = floor(plane * 16.0) / 16.0;
           vec2 cell = floor(plane);
           vec2 f = fract(plane);
+          vec2 p = floor(f * 16.0);
           float grain = hash21(texel);
           float coarse = hash21(floor(plane * 4.0) / 4.0);
           vec3 col = diffuseColor.rgb;
@@ -106,6 +350,10 @@ export function createTerrainMaterial() {
             detail = mix(0.45, 1.7, hash21(floor(plane * 8.0) / 8.0));
           } else if (bPat == P_COBBLE) {
             detail = cobble(plane, cell, grain);
+          } else if (bPat == P_COBBLE_MOSSY) {
+            detail = cobble(plane, cell, grain);
+            float m = mossAmount(plane);
+            col = mix(vec3(0.48, 0.5, 0.47), vec3(0.3, 0.46, 0.18) * mix(0.85, 1.15, grain), m);
           } else if (bPat == P_DEEPSLATE) {
             detail = mix(0.8, 1.15, hash21(vec2(floor(texel.x * 4.0), texel.y))) * mix(0.95, 1.05, grain);
           } else if (bPat == P_SPECKLE) {
@@ -142,14 +390,16 @@ export function createTerrainMaterial() {
             col = mix(host * hostDetail, col * mix(0.85, 1.15, grain), nug);
             detail = 1.0;
           } else if (bPat == P_LOG) {
-            if (bFace == 2.0) detail = 0.8 + 0.4 * hash21(vec2(texel.x, cell.y));
+            // Variante 1 : bûche couchée, l'écorce suit l'autre axe du plan.
+            float along = bVar == 1.0 ? texel.y : texel.x;
+            float across = bVar == 1.0 ? cell.x : cell.y;
+            if (bFace == 2.0) detail = 0.8 + 0.4 * hash21(vec2(along, across));
             else detail = 0.9 + 0.12 * sin(length(f - 0.5) * 28.0);
           } else if (bPat == P_PLANKS) {
-            float gap = step(fract(plane.y * 2.0), 0.06);
-            detail = (0.9 + 0.2 * hash21(vec2(texel.x, floor(plane.y * 2.0)))) * (1.0 - gap * 0.5);
+            detail = planks(plane, p, cell, bVar, grain);
           } else if (bPat == P_LEAVES) {
             detail = mix(0.72, 1.18, grain);
-            if (grain > 0.92) detail *= 0.5;
+            if (grain > 0.92) detail *= 0.6;
           } else if (bPat == P_LAVA) {
             float n = fbm(plane * 1.2 + vec2(uTime * 0.12, -uTime * 0.08));
             col = mix(vec3(0.6, 0.06, 0.0), vec3(1.0, 0.55, 0.08), smoothstep(0.3, 0.72, n));
@@ -194,9 +444,174 @@ export function createTerrainMaterial() {
             float mortar = clamp(step(b.x, 0.08) + step(b.y, 0.12), 0.0, 1.0);
             detail = mix(detail, 1.35, mortar);
             col *= mix(vec3(1.0), vec3(0.75, 0.72, 0.7), mortar);
+          } else if (bPat == P_WOOL) {
+            // Laine : mailles en chevrons, duvet léger.
+            float knit = mod(p.x + abs(mod(p.y, 4.0) - 2.0), 4.0);
+            detail = (knit < 1.0 ? 0.88 : knit > 2.5 ? 1.06 : 1.0) * mix(0.95, 1.05, grain) * (0.97 + 0.06 * coarse);
+          } else if (bPat == P_POLISHED) {
+            // Pierre polie : surface lisse, liseré clair en haut à gauche et sombre en bas à droite.
+            detail = mix(0.97, 1.03, grain) * (0.98 + 0.04 * valueNoise(plane * 2.0));
+            if (p.x == 0.0 || p.y == 15.0) detail *= 1.1;
+            if (p.x == 15.0 || p.y == 0.0) detail *= 0.8;
+          } else if (bPat == P_STONE_BRICKS || bPat == P_STONE_BRICKS_MOSSY || bPat == P_STONE_BRICKS_CRACKED) {
+            float mortar; vec2 brick;
+            detail = stoneBricks(p, cell, grain, mortar, brick);
+            if (bPat == P_STONE_BRICKS_MOSSY) {
+              float m = max(mossAmount(plane), mortar * step(0.4, valueNoise(plane * 4.0)));
+              col = mix(col, vec3(0.3, 0.47, 0.18) * mix(0.85, 1.15, grain), m * 0.9);
+            }
+            if (bPat == P_STONE_BRICKS_CRACKED) {
+              // Fissures : un chemin d'un pixel qui serpente dans certaines briques.
+              float line = abs(p.x - (8.0 + floor(4.0 * sin(p.y * 0.9 + hash21(cell) * 6.0))));
+              if (line < 0.5 && hash21(brick + 2.3) > 0.35) detail *= 0.5;
+              if (hash21(texel + 5.1) > 0.97) detail *= 0.7;
+            }
+          } else if (bPat == P_OBSIDIAN) {
+            // Obsidienne : noir violacé, éclats vitreux plus clairs.
+            float shard = step(0.82, hash21(floor(plane * 6.0 + vec2(p.y * 0.0, 0.0)) / 6.0 + cell));
+            col = mix(col, vec3(0.32, 0.2, 0.45), shard * step(0.4, grain));
+            detail = mix(0.85, 1.15, grain);
+            if (hash21(texel + 13.0) > 0.985) col = vec3(0.6, 0.5, 0.8);
+          } else if (bPat == P_MAGMA) {
+            // Magma : croûte sombre en plaques, fissures incandescentes qui pulsent.
+            vec2 q = plane * 3.0;
+            vec2 g = fract(q + vec2(hash21(floor(q)) * 0.3, 0.0));
+            float edge = min(min(g.x, 1.0 - g.x), min(g.y, 1.0 - g.y));
+            float glow = (1.0 - smoothstep(0.04, 0.12, edge)) * (0.75 + 0.25 * sin(uTime * 2.0 + hash21(floor(q)) * 6.28));
+            col = mix(col * mix(0.7, 1.0, grain), vec3(1.0, 0.45, 0.08), glow);
+            bEmit = glow * 1.3;
+            detail = 1.0;
+          } else if (bPat == P_ICE) {
+            // Glace : bleu clair, givre en surface et longues fissures blanches obliques.
+            float frost = valueNoise(plane * 2.5) * 0.5 + 0.5 * valueNoise(plane * 7.0);
+            col = mix(col * 0.9, col * 1.15 + 0.05, frost);
+            float crack = abs(fract((p.x + p.y * 0.6 + hash21(cell) * 16.0) / 11.0) - 0.5);
+            if (crack < 0.04) col = mix(col, vec3(0.92, 0.96, 1.0), 0.75);
+            if (p.x == 0.0 || p.y == 15.0) col *= 1.08;
+            detail = mix(0.97, 1.03, grain);
+          } else if (bPat == P_DRIPSTONE) {
+            // Concrétion : bandes verticales ondulées.
+            float band = sin(p.x * 1.1 + sin(p.y * 0.5 + cell.x) * 1.5 + cell.y * 3.0);
+            detail = (0.9 + 0.12 * band) * mix(0.93, 1.07, grain);
+          } else if (bPat == P_GLOWSTONE) {
+            // Pierre lumineuse : cristaux clairs et éclats sombres, émissive.
+            float c = hash21(floor(plane * 5.0) / 5.0 + cell);
+            col = mix(col * 0.6, mix(col, vec3(1.0, 0.95, 0.75), 0.5), smoothstep(0.25, 0.75, c));
+            if (grain > 0.9) col = vec3(1.0, 0.98, 0.85);
+            bEmit = 0.65;
+            detail = 1.0;
+          } else if (bPat == P_BOOKSHELF) {
+            detail = planks(plane, p, cell, 0.0, grain);
+            col = vec3(0.72, 0.58, 0.37);
+            if (bFace == 2.0) {
+              // Deux étagères de livres entre trois planches.
+              bool shelf = p.y <= 1.0 || p.y >= 14.0 || (p.y >= 7.0 && p.y <= 8.0);
+              if (!shelf) {
+                float row = p.y > 8.0 ? 1.0 : 0.0;
+                float slot = floor((p.x + row * 2.0) / 2.0);
+                float h = hash21(vec2(slot, row) + cell * 1.7);
+                float top = row == 1.0 ? 13.0 - floor(h * 2.5) : 6.0 - floor(h * 2.5);
+                if (p.y > top) col = vec3(0.16, 0.1, 0.06);
+                else {
+                  col = bookColor(h);
+                  detail = (mod(p.x + row * 2.0, 2.0) == 1.0 ? 0.82 : 1.0) * mix(0.95, 1.05, grain);
+                  if (p.y == top - 1.0 || p.y == (row == 1.0 ? 10.0 : 3.0)) detail *= 1.25; // filets dorés
+                }
+              } else detail *= p.y == 1.0 || p.y == 8.0 || p.y == 15.0 ? 1.08 : 0.82;
+            }
+          } else if (bPat == P_LADDER) {
+            bool rail = p.x == 2.0 || p.x == 3.0 || p.x == 12.0 || p.x == 13.0;
+            detail = rail ? (p.x == 2.0 || p.x == 12.0 ? 1.08 : 0.85) : (mod(p.y, 4.0) == 2.0 ? 1.0 : 0.9);
+            detail *= mix(0.93, 1.07, grain);
+          } else if (bPat == P_DOOR) {
+            float ess = floor(bVar / 4.0 + 0.01);
+            float part = bVar - 4.0 * ess;
+            if (part == 2.0) {
+              detail = planks(plane, p, cell, ess, grain);
+            } else {
+              // Cadre de 2 pixels, panneaux de lattes verticales, ferrures.
+              bool frame = p.x <= 1.0 || p.x >= 14.0 || (part == 3.0 ? (p.y <= 1.0 || p.y >= 14.0) : (part == 0.0 ? p.y <= 1.0 : p.y >= 14.0));
+              if (part == 0.0 && (p.y == 9.0 || p.y == 10.0)) frame = true;
+              if (part == 1.0 && (p.y == 2.0 || p.y == 3.0)) frame = true;
+              if (frame) detail = (p.x == 0.0 || p.y == 15.0 ? 1.1 : 0.95) * mix(0.94, 1.06, grain);
+              else {
+                float slat = floor((p.x - 2.0) / 3.0);
+                detail = (0.82 + 0.14 * hash21(vec2(slat, ess) + cell)) * (mod(p.x - 2.0, 3.0) == 0.0 ? 0.8 : 1.0);
+              }
+              if (ess == 1.0 || ess == 5.0) {
+                // Épicéa et chêne noir : clous et ferrures sombres.
+                if ((p.y == 4.0 || p.y == 12.0) && part != 3.0) detail *= 0.55;
+              }
+              if (part == 0.0 && (p.x == 12.0 || p.x == 3.0) && p.y >= 11.0 && p.y <= 12.0) { col = vec3(0.3); detail = 1.0; }
+            }
+          } else if (bPat == P_GLASS) {
+            // Pixels restants du verre : cadre et reflets ; chants des vitres pleins.
+            col = mix(col, vec3(1.0), 0.35);
+            detail = bVar > 0.5 ? 0.9 : (p.x == 0.0 || p.y == 15.0 ? 1.1 : 1.0);
+          } else if (bPat == P_METAL) {
+            if (bVar > 0.5) {
+              // Barreaux (1) et leur chant (2) : métal arrondi.
+              float r = mod(p.x, 4.0);
+              detail = bVar < 1.5 ? (r == 1.0 ? 1.15 : 0.85) : mix(0.9, 1.05, grain);
+            } else {
+              // Blocs de ressources : plaque biseautée, reflets diagonaux et rivets aux coins.
+              bool rim = p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0;
+              detail = rim ? ((p.x == 0.0 || p.y == 15.0) ? 1.18 : 0.72) : 1.0;
+              float diag = mod(p.x + p.y, 7.0);
+              if (!rim && diag < 1.0) detail *= 1.12;
+              if (inPx(p, vec2(2.0), vec2(13.0)) && (p.x == 2.0 || p.x == 13.0) && (p.y == 2.0 || p.y == 13.0)) detail *= 0.7;
+              if (!rim && (p.x == 1.0 || p.y == 14.0)) detail *= 1.06;
+              detail *= mix(0.96, 1.04, grain);
+            }
+          } else if (bPat == P_BED) {
+            // Lit : couverture avec un ourlet et un liseré, draps et oreiller unis.
+            detail = mix(0.95, 1.04, grain);
+            if (bFace == 0.0 && mod(p.y + p.x * 0.0, 8.0) == 0.0) detail *= 0.88;
+            if (bFace == 2.0 && p.y == 9.0) detail *= 0.82;
+          } else if (bPat == P_CACTUS) {
+            // Cactus : côtes verticales, épines claires ; dessus en étoile.
+            if (bFace == 2.0) {
+              float rib = mod(p.x, 4.0);
+              detail = rib == 0.0 ? 0.75 : rib == 2.0 ? 1.12 : 1.0;
+              if (rib == 0.0 && mod(p.y + floor(p.x / 4.0) * 2.0, 5.0) == 0.0) { col = vec3(0.92, 0.9, 0.7); detail = 1.0; }
+            } else {
+              float d = length(f - 0.5);
+              detail = d < 0.12 ? 1.25 : (mod(floor(atan(f.y - 0.5, f.x - 0.5) * 2.55), 2.0) == 0.0 ? 1.0 : 0.88);
+            }
+            detail *= mix(0.95, 1.05, grain);
+          } else if (bPat == P_PUMPKIN) {
+            // Citrouille : côtes verticales ; dessus avec la tige.
+            if (bFace == 2.0) {
+              float rib = mod(p.x, 4.0);
+              detail = (rib == 0.0 ? 0.72 : rib == 2.0 ? 1.08 : 1.0) * mix(0.95, 1.05, grain);
+              if (p.y == 15.0 || p.y == 0.0) detail *= 0.85;
+            } else {
+              detail = (0.9 + 0.1 * sin(length(f - 0.5) * 30.0)) * mix(0.95, 1.05, grain);
+              if (bFace == 0.0 && inPx(p, vec2(7.0), vec2(8.0))) col = vec3(0.35, 0.28, 0.12);
+            }
+          } else if (bPat == P_MELON) {
+            // Pastèque : rayures vertes claires et foncées ; dessus en cercles.
+            if (bFace == 2.0) {
+              float s = mod(p.x + floor(sin(p.y * 0.8 + cell.x) * 1.2), 5.0);
+              col = s < 2.0 ? col * 1.25 + vec3(0.05, 0.08, 0.0) : col * 0.9;
+            } else {
+              col *= 0.9 + 0.2 * step(0.5, fract(length(f - 0.5) * 5.0));
+            }
+            detail = mix(0.93, 1.07, grain);
+          } else if (bPat == P_HAY) {
+            // Botte de foin : brins dans le sens de l'axe, deux liens rouges ; bouts hérissés.
+            float along = bVar == 1.0 ? p.y : p.x;
+            float across = bVar == 1.0 ? p.x : p.y;
+            if (bFace == 2.0) {
+              detail = 0.86 + 0.24 * hash21(vec2(along, cell.x + cell.y));
+              if (across == 3.0 || across == 4.0 || across == 11.0 || across == 12.0) { col = vec3(0.55, 0.22, 0.15); detail = across == 3.0 || across == 11.0 ? 1.1 : 0.9; }
+            } else {
+              detail = mix(0.7, 1.15, grain);
+              if (p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0) detail *= 0.85;
+            }
           }
           if (bFace == 3.0) {
-            // Flamme de torche : dégradé jaune -> orange qui vacille, non éclairé (émissif plus bas).
+            // Flamme de torche, cœur de lanterne : dégradé jaune -> orange qui vacille, émissif.
             float flick = 0.85 + 0.15 * sin(uTime * 11.0 + cell.x * 3.1 + cell.y * 1.7) * sin(uTime * 6.3 + 1.3);
             col = mix(vec3(1.0, 0.45, 0.08), vec3(1.0, 0.86, 0.4), grain) * flick;
             detail = 1.0;
@@ -208,6 +623,7 @@ export function createTerrainMaterial() {
         #include <emissivemap_fragment>
         if (bPat == P_LAVA) totalEmissiveRadiance += diffuseColor.rgb * 1.6;
         if (bFace == 3.0) totalEmissiveRadiance += diffuseColor.rgb * 2.2;
+        totalEmissiveRadiance += diffuseColor.rgb * bEmit;
       `)
       .replace('#include <lights_fragment_end>', /* glsl */ `
         #include <lights_fragment_end>
@@ -235,7 +651,7 @@ export function createTerrainMaterial() {
       `);
   };
 
-  material.customProgramCacheKey = () => 'blokara-terrain-v3';
+  material.customProgramCacheKey = () => 'blokara-terrain-v5';
   material.userData.uniforms = uniforms;
   return material;
 }

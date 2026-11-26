@@ -656,7 +656,7 @@
   {
    "id": "blokara:laine_blanche",
    "key": "laine_blanche",
-   "pattern": "none",
+   "pattern": "wool",
    "layer": "opaque",
    "hardness": 0.8,
    "resistance": 0.8,
@@ -838,7 +838,25 @@
     "side": "#b8945f",
     "bottom": "#a28254"
    },
-   "model": "fence"
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:portillon_chene",
@@ -1096,7 +1114,25 @@
     "side": "#7a5a38",
     "bottom": "#6b4f31"
    },
-   "model": "fence"
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:portillon_epicea",
@@ -1354,7 +1390,25 @@
     "side": "#d6c58a",
     "bottom": "#bcad79"
    },
-   "model": "fence"
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:portillon_bouleau",
@@ -1612,7 +1666,25 @@
     "side": "#b07a52",
     "bottom": "#9b6b48"
    },
-   "model": "fence"
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:portillon_acajou",
@@ -1870,7 +1942,25 @@
     "side": "#b9603a",
     "bottom": "#a35433"
    },
-   "model": "fence"
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:portillon_acacia",
@@ -2128,7 +2218,25 @@
     "side": "#4a2f1a",
     "bottom": "#412917"
    },
-   "model": "fence"
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:portillon_chene_noir",
@@ -2386,7 +2494,25 @@
     "side": "#e2b8b0",
     "bottom": "#c7a29b"
    },
-   "model": "fence"
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:portillon_cerisier",
@@ -3037,7 +3163,25 @@
     "side": "#7a7a7a",
     "bottom": "#6b6b6b"
    },
-   "model": "wall"
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:escaliers_briques",
@@ -3110,7 +3254,25 @@
     "side": "#9b4d3a",
     "bottom": "#884433"
    },
-   "model": "wall"
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:escaliers_briques_pierre",
@@ -3183,7 +3345,25 @@
     "side": "#808080",
     "bottom": "#717171"
    },
-   "model": "wall"
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:escaliers_gres",
@@ -3311,7 +3491,25 @@
     "side": "#48484f",
     "bottom": "#3f3f46"
    },
-   "model": "wall"
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:minerai_cuivre",
@@ -3618,7 +3816,25 @@
     "side": "#c8e4ec",
     "bottom": "#b0c9d0"
    },
-   "model": "pane"
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:barreaux_fer",
@@ -3636,7 +3852,25 @@
     "side": "#9ca0a4",
     "bottom": "#898d90"
    },
-   "model": "pane"
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
   },
   {
    "id": "blokara:laine_orange",
