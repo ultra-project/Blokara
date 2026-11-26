@@ -12,6 +12,7 @@ import { InventoryScreen } from './ui/InventoryScreen.js';
 import { BlockEntities } from './gameplay/BlockEntities.js';
 import { EntityManager } from './entity/EntityManager.js';
 import './gameplay/index.js';
+import { setSimulationContext } from './gameplay/simulation-hooks.js';
 import { events } from './events.js';
 import { t, blockName } from './i18n.js';
 
@@ -81,6 +82,10 @@ const hud = new Hud(player);
 const entities = new EntityManager({ scene, world, player, cycle });
 if (meta?.entities) entities.restore(meta.entities);
 player.entities = entities;
+// Simulation du monde : le lit a besoin de l'heure et de l'écran, les blocs détruits par l'eau ou
+// le sable lâchent leur butin, les écoulements en cours reprennent après un chargement.
+setSimulationContext({ world, cycle, hud, entities, player, t });
+world.simulation.restore(meta?.simulation);
 const screen = new InventoryScreen(player);
 player.onOpenScreen = (kind, be) => screen.open(kind, be);
 screen.onClose = () => { if (!player.dead) player.lock(); };
@@ -200,6 +205,7 @@ async function save(reason) {
     await storage.save({
       seed, time: cycle.time, player: player.serialize(), blockEntities: blockEntities.serialize(),
       entities: entities.serialize(),
+      simulation: world.simulation.serialize(),
       created: meta?.created ?? Date.now(),
     }, chunks);
     meta = { ...(meta ?? {}), created: meta?.created ?? Date.now() };
@@ -298,6 +304,7 @@ function debugLines() {
     `Génération ${world.pool.averageGenMs.toFixed(1)} ms/chunk · ${world.pool.size} workers`,
     `Entités ${entities.count} (${entities.passiveCount} passives, ${entities.hostileCount} hostiles) · IA ${entities.stats.aiMs.toFixed(2)} ms`,
     `Jour ${Math.floor(cycle.time / DAY_LENGTH)} · tick ${cycle.ticks} · lune ${cycle.moonPhase}/8`,
+    `Simulation tick ${world.simulation.tickCount} · ${world.simulation.pendingCount} en attente · ${world.simulation.stats.lastTickMs.toFixed(2)} ms/tick`,
     `Mémoire JS ${mem} · non sauvegardés ${world.unsaved.size}`,
     `Monde prêt en ${readyTime?.toFixed(1) ?? '…'} s · seed ${seed}`,
   ];
