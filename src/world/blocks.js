@@ -33,7 +33,7 @@ export const BLOCK_DEFS = {
   [BLOCK.SAND]:    { name: 'Sable', solid: true, transparent: false, top: rgb(0xe3d59b), side: rgb(0xd8c98f), bottom: rgb(0xc9ba82) },
   [BLOCK.WATER]:   { name: 'Eau', solid: false, transparent: true, liquid: true, top: rgb(0x2f6fd6), side: rgb(0x2a63c2), bottom: rgb(0x2457ad) },
   [BLOCK.LOG]:     { name: 'Bois', solid: true, transparent: false, top: rgb(0xa88556), side: rgb(0x6b4a2b), bottom: rgb(0xa88556) },
-  [BLOCK.LEAVES]:  { name: 'Feuilles', solid: true, transparent: true, top: rgb(0x3f8f2e), side: rgb(0x3a842b), bottom: rgb(0x327224) },
+  [BLOCK.LEAVES]:  { name: 'Feuilles', solid: true, transparent: true, top: rgb(0x4da03a), side: rgb(0x479636), bottom: rgb(0x3b7f2c) },
   [BLOCK.SNOW]:    { name: 'Neige', solid: true, transparent: false, top: rgb(0xf4f8ff), side: rgb(0xe6edf7), bottom: rgb(0xd5dde8) },
   [BLOCK.GRAVEL]:  { name: 'Gravier', solid: true, transparent: false, top: rgb(0x9a948c), side: rgb(0x8f8981), bottom: rgb(0x807a73) },
   [BLOCK.BEDROCK]: { name: 'Bedrock', solid: true, transparent: false, top: rgb(0x2b2b2b), side: rgb(0x262626), bottom: rgb(0x202020) },

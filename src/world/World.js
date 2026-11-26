@@ -3,6 +3,8 @@ import { Chunk, blockIndex } from './Chunk.js';
 import { TerrainGenerator } from './TerrainGenerator.js';
 import { BLOCK, isSolid } from './blocks.js';
 import { CHUNK_SIZE, CHUNK_HEIGHT, RENDER_DISTANCE, CHUNKS_PER_FRAME } from './constants.js';
+import { createTerrainMaterial } from '../render/TerrainMaterial.js';
+import { createWaterMaterial } from '../render/WaterMaterial.js';
 
 /**
  * Gère l'ensemble des chunks : génération à la demande autour du joueur,
@@ -14,8 +16,8 @@ export class World {
     this.generator = new TerrainGenerator(seed);
     this.chunks = new Map(); // "cx,cz" -> Chunk
     this.materials = {
-      solid: new THREE.MeshLambertMaterial({ vertexColors: true }),
-      water: new THREE.MeshLambertMaterial({ vertexColors: true, transparent: true, opacity: 0.65, depthWrite: false }),
+      solid: createTerrainMaterial(),
+      water: createWaterMaterial(),
     };
     this.lastCenter = { cx: Infinity, cz: Infinity };
     this.queue = []; // chunks à générer/mailler, triés par distance
@@ -168,6 +170,17 @@ export class World {
     for (let dx = -radius; dx <= radius; dx++) {
       for (let dz = -radius; dz <= radius; dz++) this.loadChunk(cx + dx, cz + dz);
     }
+  }
+
+  /** Met à jour les uniforms des shaders (temps, soleil). */
+  updateShaders(time, cycle) {
+    this.materials.solid.userData.uniforms.uTime.value = time;
+    const w = this.materials.water.userData.uniforms;
+    w.uTime.value = time;
+    w.uSunDir.value.copy(cycle.sunDir);
+    w.uSunColor.value.copy(cycle.sunColor);
+    w.uSkyColor.value.copy(cycle.horizon);
+    w.uDaylight.value = cycle.daylight;
   }
 
   get loadedChunkCount() {
