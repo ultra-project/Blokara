@@ -671,7 +671,7 @@ function iconBoxes(def) {
   switch (def.model) {
     case 'fence': case 'wall': return modelBoxes(def, CONN.n | CONN.s);
     case 'pane': return modelBoxes(def, CONN.n | CONN.s);
-    case 'stairs': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
+    case 'stairs': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'w' })]);
     case 'fence_gate': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
     case 'bed': {
       // Pied et tête à l'échelle d'un seul bloc.

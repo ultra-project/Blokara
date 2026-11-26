@@ -284,12 +284,12 @@ export function createTerrainMaterial() {
           float d = tone;
           if (ess == 0.0) {        // chêne : lattes larges, veinage doux, joints décalés
             d *= mix(0.92, 1.06, hash21(vec2(floor(p.x / 3.0), p.y) + cell));
-            if (ly == 0.0) d *= 0.68;
-            if (p.x == seamX) d *= 0.75;
+            if (ly == 0.0) d *= 0.74;
+            if (p.x == seamX) d *= 0.88;
           } else if (ess == 1.0) { // épicéa : lattes étroites et sombres, veines marquées
             d *= mix(0.86, 1.08, hash21(vec2(floor(p.x / 5.0), p.y) + cell));
-            if (ly == 0.0) d *= 0.6;
-            if (mod(p.x + board * 5.0, 8.0) == 0.0) d *= 0.78;
+            if (ly == 0.0) d *= 0.66;
+            if (mod(p.x + board * 5.0, 16.0) == 0.0) d *= 0.85;
           } else if (ess == 2.0) { // bouleau : lisse, clair, quelques nœuds
             d = mix(0.96, 1.04, tone - 0.9 + 0.5) * mix(0.97, 1.03, grain);
             if (ly == 0.0) d *= 0.8;
@@ -298,22 +298,22 @@ export function createTerrainMaterial() {
           } else if (ess == 3.0) { // acajou : courts tronçons rectangulaires
             float seg = floor((p.x + board * 3.0) / 5.0);
             d = (0.88 + 0.22 * hash21(vec2(seg, board) + cell)) * mix(0.95, 1.05, grain);
-            if (ly == 0.0) d *= 0.66;
-            if (mod(p.x + board * 3.0, 5.0) == 0.0) d *= 0.8;
+            if (ly == 0.0) d *= 0.7;
+            if (mod(p.x + board * 3.0, 5.0) == 0.0) d *= 0.9;
           } else if (ess == 4.0) { // acacia : longues veines contrastées
             float streak = step(0.72, hash21(vec2(floor(p.x / 6.0) + board * 9.0, p.y) + cell));
             d *= mix(1.0, 0.78, streak) * mix(0.95, 1.05, grain);
-            if (ly == 0.0) d *= 0.62;
-            if (p.x == seamX) d *= 0.72;
+            if (ly == 0.0) d *= 0.7;
+            if (p.x == seamX) d *= 0.86;
           } else if (ess == 5.0) { // chêne noir : contraste fort, joints profonds
             d *= mix(0.85, 1.12, hash21(vec2(floor(p.x / 2.0), p.y) + cell));
             if (ly == 0.0 || ly == 3.0) d *= ly == 0.0 ? 0.55 : 0.85;
-            if (p.x == seamX) d *= 0.6;
+            if (p.x == seamX) d *= 0.8;
           } else {                 // cerisier : reflets clairs le long des lattes
             d *= mix(0.95, 1.05, grain);
             if (ly == 1.0 && hash21(vec2(floor(p.x / 4.0), board) + cell) > 0.5) d *= 1.1;
-            if (ly == 0.0) d *= 0.72;
-            if (p.x == seamX) d *= 0.8;
+            if (ly == 0.0) d *= 0.76;
+            if (p.x == seamX) d *= 0.9;
           }
           return d;
         }
@@ -330,7 +330,7 @@ export function createTerrainMaterial() {
           // Sprites (plantes, cultures, lianes, nénuphar) : couleur de l'atlas, pixels vides rejetés.
           vec4 s = spriteTexel(bVar, vSprite);
           if (s.a < 0.5) discard;
-          diffuseColor.rgb = s.rgb * bLight;
+          diffuseColor.rgb = mix(s.rgb, s.rgb * s.rgb, 0.4) * bLight; // un peu plus saturé : les sprites n'ont pas de grain
         } else {
           if (patternHole(bPat, bVar, bFace, vWorldPos, vFaceNormal)) discard;
           vec2 plane = facePlane(vWorldPos - vFaceNormal * 0.01, vFaceNormal);

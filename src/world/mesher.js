@@ -103,9 +103,11 @@ export const CONN = { n: 1, e: 2, s: 4, w: 8, up: 16 };
 
 /** Tourne une boîte décrite pour `facing = n` vers une autre orientation (quarts de tour autour de Y). */
 export function rotateBox(b, facing) {
-  if (facing === 'e') return [1 - b[5], b[1], b[0], 1 - b[2], b[4], b[3], b[6]];
+  // Le style 'x' / 'z' (axe des grandes faces d'un panneau) tourne avec la boîte.
+  const st = b[6] === 'x' ? 'z' : b[6] === 'z' ? 'x' : b[6];
+  if (facing === 'e') return [1 - b[5], b[1], b[0], 1 - b[2], b[4], b[3], st];
   if (facing === 's') return [1 - b[3], b[1], 1 - b[5], 1 - b[0], b[4], 1 - b[2], b[6]];
-  if (facing === 'w') return [b[2], b[1], 1 - b[3], b[5], b[4], 1 - b[0], b[6]];
+  if (facing === 'w') return [b[2], b[1], 1 - b[3], b[5], b[4], 1 - b[0], st];
   return b;
 }
 const rotateAll = (boxes, facing) => (facing === 'n' ? boxes : boxes.map((b) => rotateBox(b, facing)));
