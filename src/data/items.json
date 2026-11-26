@@ -740,6 +740,633 @@
     "color": "#e8641c"
    },
    "places": "lave"
+  },
+  {
+   "key": "graines_ble",
+   "kind": "seed",
+   "stack": 64,
+   "icon": {
+    "shape": "seeds",
+    "color": "#8ab43a"
+   },
+   "plants": "culture_ble"
+  },
+  {
+   "key": "ble",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "wheat",
+    "color": "#d8c04a"
+   }
+  },
+  {
+   "key": "pain",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "bread",
+    "color": "#c88a3a"
+   },
+   "food": {
+    "hunger": 5,
+    "saturation": 6
+   }
+  },
+  {
+   "key": "carotte",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "carrot",
+    "color": "#f0882a"
+   },
+   "food": {
+    "hunger": 3,
+    "saturation": 3.6
+   },
+   "plants": "culture_carottes"
+  },
+  {
+   "key": "pomme_de_terre",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "potato",
+    "color": "#c8a85a"
+   },
+   "food": {
+    "hunger": 1,
+    "saturation": 0.6
+   },
+   "plants": "culture_pommes_de_terre"
+  },
+  {
+   "key": "pomme_de_terre_cuite",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "potato",
+    "color": "#d8a03a"
+   },
+   "food": {
+    "hunger": 5,
+    "saturation": 6
+   }
+  },
+  {
+   "key": "graines_betterave",
+   "kind": "seed",
+   "stack": 64,
+   "icon": {
+    "shape": "seeds",
+    "color": "#a8803a"
+   },
+   "plants": "culture_betteraves"
+  },
+  {
+   "key": "betterave",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "beetroot",
+    "color": "#a82a3a"
+   },
+   "food": {
+    "hunger": 1,
+    "saturation": 1.2
+   }
+  },
+  {
+   "key": "tranche_pasteque",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "melon_slice",
+    "color": "#e04a3a"
+   },
+   "food": {
+    "hunger": 2,
+    "saturation": 1.2
+   }
+  },
+  {
+   "key": "graines_citrouille",
+   "kind": "seed",
+   "stack": 64,
+   "icon": {
+    "shape": "seeds",
+    "color": "#e8d8a0"
+   }
+  },
+  {
+   "key": "sucre",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "powder",
+    "color": "#f4f4f4"
+   }
+  },
+  {
+   "key": "papier",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "paper",
+    "color": "#f0ecd8"
+   }
+  },
+  {
+   "key": "livre",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "book",
+    "color": "#8a4a2a"
+   }
+  },
+  {
+   "key": "oeuf",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "egg",
+    "color": "#f0e0c0"
+   }
+  },
+  {
+   "key": "cisailles",
+   "kind": "tool",
+   "stack": 1,
+   "icon": {
+    "shape": "shears",
+    "color": "#c8ccd2"
+   },
+   "tool": {
+    "type": "cisailles",
+    "level": 0,
+    "durability": 238,
+    "speed": 2,
+    "damage": 1,
+    "attackSpeed": 4
+   }
+  },
+  {
+   "key": "poudre_os",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "powder",
+    "color": "#ece6d2"
+   }
+  },
+  {
+   "key": "lingot_cuivre",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "ingot",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "poudre_voltite",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "powder",
+    "color": "#e02b2b"
+   }
+  },
+  {
+   "key": "lapis",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "gem",
+    "color": "#2a5ad6"
+   }
+  },
+  {
+   "key": "emeraude",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "gem",
+    "color": "#2fd06a"
+   }
+  },
+  {
+   "key": "brique",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "ingot",
+    "color": "#9b4d3a"
+   }
+  },
+  {
+   "key": "boule_argile",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#a0a7b4"
+   }
+  },
+  {
+   "key": "boule_neige",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "lump",
+    "color": "#f4f8ff"
+   }
+  },
+  {
+   "key": "colorant_blanc",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#eeeeea"
+   }
+  },
+  {
+   "key": "colorant_orange",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#f0802a"
+   }
+  },
+  {
+   "key": "colorant_magenta",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#c24cc0"
+   }
+  },
+  {
+   "key": "colorant_bleu_clair",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#4ab0de"
+   }
+  },
+  {
+   "key": "colorant_jaune",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#f8d23a"
+   }
+  },
+  {
+   "key": "colorant_vert_clair",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#78c42a"
+   }
+  },
+  {
+   "key": "colorant_rose",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#f09ab8"
+   }
+  },
+  {
+   "key": "colorant_gris",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#4a4e52"
+   }
+  },
+  {
+   "key": "colorant_gris_clair",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#9c9c96"
+   }
+  },
+  {
+   "key": "colorant_cyan",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#1a8a92"
+   }
+  },
+  {
+   "key": "colorant_violet",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#7a32aa"
+   }
+  },
+  {
+   "key": "colorant_bleu",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#3a42a0"
+   }
+  },
+  {
+   "key": "colorant_marron",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#784e2e"
+   }
+  },
+  {
+   "key": "colorant_vert",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#566e22"
+   }
+  },
+  {
+   "key": "colorant_rouge",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#a42a24"
+   }
+  },
+  {
+   "key": "colorant_noir",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "dye",
+    "color": "#1c1c22"
+   }
+  },
+  {
+   "key": "casque_cuir",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "casque",
+    "color": "#8b5a2b"
+   },
+   "armor": {
+    "slot": "head",
+    "defense": 1,
+    "toughness": 0,
+    "durability": 55
+   }
+  },
+  {
+   "key": "plastron_cuir",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "plastron",
+    "color": "#8b5a2b"
+   },
+   "armor": {
+    "slot": "chest",
+    "defense": 3,
+    "toughness": 0,
+    "durability": 80
+   }
+  },
+  {
+   "key": "jambieres_cuir",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "jambieres",
+    "color": "#8b5a2b"
+   },
+   "armor": {
+    "slot": "legs",
+    "defense": 2,
+    "toughness": 0,
+    "durability": 75
+   }
+  },
+  {
+   "key": "bottes_cuir",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "bottes",
+    "color": "#8b5a2b"
+   },
+   "armor": {
+    "slot": "feet",
+    "defense": 1,
+    "toughness": 0,
+    "durability": 65
+   }
+  },
+  {
+   "key": "casque_fer",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "casque",
+    "color": "#d8d8d8"
+   },
+   "armor": {
+    "slot": "head",
+    "defense": 2,
+    "toughness": 0,
+    "durability": 165
+   }
+  },
+  {
+   "key": "plastron_fer",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "plastron",
+    "color": "#d8d8d8"
+   },
+   "armor": {
+    "slot": "chest",
+    "defense": 6,
+    "toughness": 0,
+    "durability": 240
+   }
+  },
+  {
+   "key": "jambieres_fer",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "jambieres",
+    "color": "#d8d8d8"
+   },
+   "armor": {
+    "slot": "legs",
+    "defense": 5,
+    "toughness": 0,
+    "durability": 225
+   }
+  },
+  {
+   "key": "bottes_fer",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "bottes",
+    "color": "#d8d8d8"
+   },
+   "armor": {
+    "slot": "feet",
+    "defense": 2,
+    "toughness": 0,
+    "durability": 195
+   }
+  },
+  {
+   "key": "casque_or",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "casque",
+    "color": "#f2cf3a"
+   },
+   "armor": {
+    "slot": "head",
+    "defense": 2,
+    "toughness": 0,
+    "durability": 77
+   }
+  },
+  {
+   "key": "plastron_or",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "plastron",
+    "color": "#f2cf3a"
+   },
+   "armor": {
+    "slot": "chest",
+    "defense": 5,
+    "toughness": 0,
+    "durability": 112
+   }
+  },
+  {
+   "key": "jambieres_or",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "jambieres",
+    "color": "#f2cf3a"
+   },
+   "armor": {
+    "slot": "legs",
+    "defense": 3,
+    "toughness": 0,
+    "durability": 105
+   }
+  },
+  {
+   "key": "bottes_or",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "bottes",
+    "color": "#f2cf3a"
+   },
+   "armor": {
+    "slot": "feet",
+    "defense": 1,
+    "toughness": 0,
+    "durability": 91
+   }
+  },
+  {
+   "key": "casque_diamant",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "casque",
+    "color": "#5fe0d8"
+   },
+   "armor": {
+    "slot": "head",
+    "defense": 3,
+    "toughness": 2,
+    "durability": 363
+   }
+  },
+  {
+   "key": "plastron_diamant",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "plastron",
+    "color": "#5fe0d8"
+   },
+   "armor": {
+    "slot": "chest",
+    "defense": 8,
+    "toughness": 2,
+    "durability": 528
+   }
+  },
+  {
+   "key": "jambieres_diamant",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "jambieres",
+    "color": "#5fe0d8"
+   },
+   "armor": {
+    "slot": "legs",
+    "defense": 6,
+    "toughness": 2,
+    "durability": 495
+   }
+  },
+  {
+   "key": "bottes_diamant",
+   "kind": "armor",
+   "stack": 1,
+   "icon": {
+    "shape": "bottes",
+    "color": "#5fe0d8"
+   },
+   "armor": {
+    "slot": "feet",
+    "defense": 3,
+    "toughness": 2,
+    "durability": 429
+   }
   }
  ]
 }

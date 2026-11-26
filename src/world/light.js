@@ -20,7 +20,7 @@
 // Règles : −1 par bloc traversé ; la lumière du ciel à 15 descend sans perte dans l'air ; feuilles
 // et eau (opacité 1) lui font perdre 1 par bloc en descendant ; les blocs opaques arrêtent tout.
 // Ce module ne dépend ni de Three.js ni du DOM : il tourne dans le worker, le fil principal et Node.
-import { BLOCK_DEFS } from './blocks.js';
+import { BLOCK_DEFS, BLOCK_COUNT } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y } from './constants.js';
 
 const N = S * S * H;
@@ -28,16 +28,13 @@ const XSTEP = S * H; // décalage d'index pour ±1 en X
 const ZSTEP = H;     // décalage d'index pour ±1 en Z
 
 /** Opacité à la lumière : 0 = air/torche, 1 = feuilles/eau, 15 = opaque (lave comprise). */
-export const OPACITY = new Uint8Array(256);
+export const OPACITY = new Uint8Array(BLOCK_COUNT);
 /** Lumière de bloc émise (0–15). */
-export const EMISSION = new Uint8Array(256);
-for (let i = 0; i < 256; i++) {
+export const EMISSION = new Uint8Array(BLOCK_COUNT);
+for (let i = 0; i < BLOCK_COUNT; i++) {
   const d = BLOCK_DEFS[i];
-  if (!d || d.num === 0) continue;
   EMISSION[i] = d.light ?? 0;
-  if (d.model) OPACITY[i] = 0; // modèles non cubiques (torche) : laissent tout passer
-  else if (d.layer === 'cutout' || d.layer === 'liquid') OPACITY[i] = 1;
-  else OPACITY[i] = 15;
+  OPACITY[i] = d.lightOpacity; // calculée par le registre (blocks.js)
 }
 
 export const SKY_FULL = 0xf0; // octet d'une cellule à ciel ouvert, sans lumière de bloc

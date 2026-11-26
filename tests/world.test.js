@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { TerrainGenerator } from '../src/world/TerrainGenerator.js';
 import { CHUNK_SIZE, CHUNK_HEIGHT, MIN_Y, MAX_Y, SEA_LEVEL, blockIndex } from '../src/world/constants.js';
-import { BLOCK, BLOCK_DEFS } from '../src/world/blocks.js';
+import { BLOCK, BLOCK_DEFS, withState, stateOf, blockFromStateKey, BLOCK_BY_KEY } from '../src/world/blocks.js';
 import { rleEncode, rleDecode } from '../src/storage/rle.js';
 import { buildChunkMesh, PAD } from '../src/world/mesher.js';
 import data from '../src/data/blocks.json' with { type: 'json' };
@@ -13,7 +13,7 @@ import data from '../src/data/blocks.json' with { type: 'json' };
 const SIZE = CHUNK_SIZE * CHUNK_SIZE * CHUNK_HEIGHT;
 
 function chunk(seed, cx, cz) {
-  const d = new Uint8Array(SIZE);
+  const d = new Uint16Array(SIZE);
   new TerrainGenerator(seed).fillChunk(cx, cz, d);
   return d;
 }
@@ -64,18 +64,25 @@ test('RLE : données corrompues détectées', () => {
   assert.throws(() => rleDecode(new Uint8Array([1, 255]), 10));
 });
 
-test('registre : 30 blocs P1 au moins, identifiants uniques et stables', () => {
-  const nonAir = data.blocks.filter((b) => b.num !== 0);
-  assert.ok(nonAir.length >= 30);
-  assert.equal(new Set(data.blocks.map((b) => b.num)).size, data.blocks.length);
+test('registre : 150 blocs (objectif alpha), clés uniques, états développés', () => {
+  const nonAir = data.blocks.filter((b) => b.key !== 'air');
+  assert.ok(nonAir.length >= 150, `${nonAir.length} blocs`);
   assert.equal(new Set(data.blocks.map((b) => b.id)).size, data.blocks.length);
+  // Chaque état a sa clé texte unique, retrouvable depuis la sauvegarde.
+  const keys = new Set(BLOCK_DEFS.map((d) => d.stateKey));
+  assert.equal(keys.size, BLOCK_DEFS.length);
+  const door = withState(BLOCK.PORTE_CHENE, { open: true, facing: 'e' });
+  assert.equal(stateOf(door).open, true);
+  assert.equal(stateOf(door).facing, 'e');
+  assert.equal(blockFromStateKey(BLOCK_DEFS[door].stateKey), door);
+  assert.equal(blockFromStateKey('porte_chene[open=true,facing=e,inconnu=1]'), door);
   for (const b of data.blocks) assert.ok(b.id.startsWith('blokara:'));
   assert.equal(BLOCK.AIR, 0);
   assert.equal(BLOCK_DEFS[BLOCK.ROCHE_MERE].hardness, -1);
 });
 
 test('maillage : un bloc isolé donne 6 faces', () => {
-  const padded = new Uint8Array(PAD * PAD * CHUNK_HEIGHT);
+  const padded = new Uint16Array(PAD * PAD * CHUNK_HEIGHT);
   padded[((5 + 1) * PAD + (5 + 1)) * CHUNK_HEIGHT + (70 - MIN_Y)] = BLOCK.PIERRE;
   const mesh = buildChunkMesh(padded, 0, 0);
   assert.equal(mesh.solid.idx.length, 6 * 6);
@@ -84,7 +91,7 @@ test('maillage : un bloc isolé donne 6 faces', () => {
 
 test('performance : génération d\'un chunk', () => {
   const gen = new TerrainGenerator(11);
-  const d = new Uint8Array(SIZE);
+  const d = new Uint16Array(SIZE);
   const t0 = performance.now();
   for (let i = 0; i < 20; i++) gen.fillChunk(i, i, d);
   const ms = (performance.now() - t0) / 20;
@@ -96,7 +103,7 @@ test('biomes enneigés : aucun arbre, 3 blocs de neige en surface', () => {
   const gen = new TerrainGenerator(7);
   let snowCols = 0;
   for (let cx = -12; cx < 12 && snowCols < 400; cx++) for (let cz = -12; cz < 12 && snowCols < 400; cz++) {
-    const d = new Uint8Array(SIZE);
+    const d = new Uint16Array(SIZE);
     gen.fillChunk(cx, cz, d);
     for (let x = 0; x < CHUNK_SIZE; x++) for (let z = 0; z < CHUNK_SIZE; z++) {
       const h = gen.getHeight(cx * CHUNK_SIZE + x, cz * CHUNK_SIZE + z);
@@ -114,4 +121,31 @@ test('biomes enneigés : aucun arbre, 3 blocs de neige en surface', () => {
     }
   }
   assert.ok(snowCols > 50, `trop peu de colonnes enneigées testées (${snowCols})`);
+});
+
+import { encodeChunk, decodeChunk } from '../src/storage/WorldStorage.js';
+import { rleEncode as rle16 } from '../src/storage/rle.js';
+
+test('sauvegarde v2 (palette) : aller-retour sans perte, états compris', () => {
+  const d = chunk(5, 2, -3);
+  d[100] = withState(BLOCK.PORTE_CHENE, { open: true });
+  d[101] = withState(BLOCK.EAU, { level: 3 });
+  const rec = encodeChunk(d);
+  assert.equal(rec.v, 2);
+  assert.ok(rec.palette.includes('porte_chene[facing=n,half=lower,open=true,hinge=left]'));
+  assert.deepEqual(decodeChunk(rec), d);
+});
+
+test('sauvegarde v1 (8 bits) : migration vers les nouveaux numéros', () => {
+  const old = new Uint8Array(SIZE);
+  old[0] = 2;   // pierre
+  old[1] = 36;  // laine blanche
+  old[2] = 35;  // torche
+  const enc8 = [];
+  for (let i = 0; i < old.length; i++) enc8.push(old[i], 0);
+  const out = decodeChunk({ data: new Uint8Array(enc8) });
+  assert.equal(out[0], BLOCK_BY_KEY.pierre);
+  assert.equal(out[1], BLOCK_BY_KEY.laine_blanche);
+  assert.equal(out[2], BLOCK_BY_KEY.torche);
+  assert.equal(out[3], 0);
 });

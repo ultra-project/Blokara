@@ -1,0 +1,40 @@
+// Bus d'événements du jeu : les systèmes publient ce qui se passe (bloc cassé, pas, coup…),
+// les sons, particules et statistiques s'y abonnent sans dépendre de qui publie.
+//
+// Événements publiés (données entre accolades) :
+//   block:break  { x, y, z, num, by }        bloc cassé (par 'player', 'explosion', 'physics'…)
+//   block:place  { x, y, z, num, by }        bloc posé
+//   block:hit    { x, y, z, num, progress }  coup de pioche pendant le minage (~4 par seconde)
+//   player:step  { x, y, z, num, sprint }    pas du joueur (num = bloc sous les pieds)
+//   player:jump  { x, y, z }
+//   player:land  { x, y, z, num, fall }      atterrissage (fall = blocs de chute)
+//   player:hurt  { amount, source }
+//   player:death { cause }
+//   player:eat   { id }
+//   player:swing {}                           coup dans le vide ou sur une créature
+//   player:splash { x, y, z }                 entrée dans l'eau
+//   item:pickup  { id, count }
+//   mob:hurt     { mob, x, y, z, type }
+//   mob:death    { mob, x, y, z, type }
+//   mob:ambient  { mob, x, y, z, type }       cri spontané d'une créature
+//   ui:click     {}
+//   world:ready  {}
+const listeners = new Map();
+
+export const events = {
+  on(name, fn) {
+    if (!listeners.has(name)) listeners.set(name, new Set());
+    listeners.get(name).add(fn);
+    return () => listeners.get(name).delete(fn);
+  },
+  emit(name, data = {}) {
+    const set = listeners.get(name);
+    if (!set) return;
+    for (const fn of set) {
+      try { fn(data); } catch (err) { console.error(`Erreur dans un abonné à « ${name} »`, err); }
+    }
+  },
+  clear() {
+    listeners.clear();
+  },
+};

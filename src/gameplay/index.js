@@ -1,0 +1,5 @@
+// Point d'entrée des modules de contenu : chaque module enregistre ses comportements
+// (src/world/behaviors.js) et ses abonnements aux événements (src/events.js) à l'import.
+// Chaque fichier ci-dessous appartient à un chantier distinct du jalon 3.
+import './blocks-behaviors.js';   // formes, pose orientée, portes, trappes, échelles… (blocs non cubiques)
+import './simulation-hooks.js';   // liquides, gravité, cultures, lit (simulation du monde)

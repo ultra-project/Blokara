@@ -1,7 +1,7 @@
 // Construction du maillage d'un chunk (exécuté dans un Web Worker).
 // Entrée : volume "rembourré" de 18×18 colonnes (le chunk + 1 colonne de chaque voisin),
 // pour le culling des faces en bordure, l'occlusion ambiante et la lumière douce par sommet.
-import { BLOCK, BLOCK_DEFS } from './blocks.js';
+import { BLOCK, BLOCK_DEFS, BLOCK_COUNT } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
 
@@ -24,12 +24,12 @@ const FACES = [
 const AO_LEVELS = [0.42, 0.62, 0.82, 1.0];
 
 // Tables précalculées pour la boucle chaude.
-const TRANSPARENT = new Uint8Array(256);
-const OCCLUDES = new Uint8Array(256);
-for (let i = 0; i < 256; i++) {
+const TRANSPARENT = new Uint8Array(BLOCK_COUNT);
+const OCCLUDES = new Uint8Array(BLOCK_COUNT);
+for (let i = 0; i < BLOCK_COUNT; i++) {
   const d = BLOCK_DEFS[i];
-  TRANSPARENT[i] = d ? (d.transparent ? 1 : 0) : 1;
-  OCCLUDES[i] = d && d.layer === 'opaque' ? 1 : 0;
+  TRANSPARENT[i] = d.transparent ? 1 : 0;
+  OCCLUDES[i] = d.fullCube && d.layer === 'opaque' ? 1 : 0;
 }
 
 function makeBuffer() {

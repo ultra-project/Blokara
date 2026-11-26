@@ -20,7 +20,7 @@ class MiniWorld {
 
   /** Ajoute un chunk rempli par `fill(data, cx, cz)`, calcule sa lumière et la raccorde aux voisins. */
   add(cx, cz, fill) {
-    const data = new Uint8Array(SIZE);
+    const data = new Uint16Array(SIZE);
     fill(data, cx, cz);
     const chunk = { cx, cz, data, light: computeChunkLight(data), lightEdges: 0 };
     this.chunks.set(`${cx},${cz}`, chunk);
@@ -75,7 +75,7 @@ test('ciel ouvert = 15, roche = 0, au-dessus du monde = 15', () => {
 });
 
 test('terrain généré : 15 au-dessus de la surface', () => {
-  const data = new Uint8Array(SIZE);
+  const data = new Uint16Array(SIZE);
   new TerrainGenerator(7).fillChunk(0, 0, data);
   const light = computeChunkLight(data);
   for (let lx = 0; lx < S; lx++) {
@@ -225,7 +225,7 @@ test('mise à jour incrémentale = recalcul complet (terrain réel, modification
 });
 
 test('maillage : la torche est un petit modèle, ne masque pas ses voisins et porte sa lumière', () => {
-  const padded = new Uint8Array(PAD * PAD * H);
+  const padded = new Uint16Array(PAD * PAD * H);
   const light = new Uint8Array(PAD * PAD * H).fill(0xf0);
   padded[paddedIndex(5, 70, 5)] = BLOCK.PIERRE;
   const alone = buildChunkMesh(padded, 0, 0, light);
@@ -257,11 +257,11 @@ test('performance : lumière d\'un chunk et raccord aux voisins', () => {
   const gen = new TerrainGenerator(11);
   const datas = [];
   for (let cx = 0; cx < 5; cx++) for (let cz = 0; cz < 5; cz++) {
-    const d = new Uint8Array(SIZE);
+    const d = new Uint16Array(SIZE);
     gen.fillChunk(cx, cz, d);
     datas.push({ cx, cz, d });
   }
-  const light = new Uint8Array(SIZE);
+  const light = new Uint16Array(SIZE);
   for (const c of datas.slice(0, 5)) computeChunkLight(c.d, light); // échauffement
   let t0 = performance.now();
   for (const c of datas) computeChunkLight(c.d, light);

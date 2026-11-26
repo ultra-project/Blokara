@@ -2,9 +2,9 @@
 // - store "worlds" : métadonnées (seed, heure, joueur, DataVersion)
 // - store "chunks" : uniquement les chunks modifiés par le joueur, compressés en RLE
 // Chaque sauvegarde est une seule transaction : tout est écrit, ou rien (écriture atomique).
-import { rleEncode, rleDecode } from './rle.js';
+import { rleEncode, rleDecode, rleDecode8 } from './rle.js';
 import { CHUNK_SIZE, CHUNK_HEIGHT } from '../world/constants.js';
-import { DATA_VERSION } from '../world/blocks.js';
+import { DATA_VERSION, BLOCK_DEFS, BLOCK_BY_KEY, V1_KEYS, blockFromStateKey } from '../world/blocks.js';
 
 const DB_NAME = 'blokara';
 const DB_VERSION = 1;
@@ -75,7 +75,7 @@ export class WorldStorage {
     const tx = this.db.transaction('chunks', 'readonly');
     const rec = await req(tx.objectStore('chunks').get(this.chunkKey(cx, cz)));
     if (!rec) return null;
-    return rleDecode(rec.data, CHUNK_BYTES);
+    return decodeChunk(rec);
   }
 
   /**
@@ -84,10 +84,10 @@ export class WorldStorage {
    * @param {Array<{cx:number, cz:number, data:Uint8Array}>} chunks
    */
   async save(meta, chunks) {
-    const encoded = chunks.map((c) => ({ key: this.chunkKey(c.cx, c.cz), data: rleEncode(c.data) }));
+    const encoded = chunks.map((c) => ({ key: this.chunkKey(c.cx, c.cz), rec: encodeChunk(c.data) }));
     const tx = this.db.transaction(['worlds', 'chunks'], 'readwrite');
     const store = tx.objectStore('chunks');
-    for (const c of encoded) store.put({ data: c.data }, c.key);
+    for (const c of encoded) store.put(c.rec, c.key);
     tx.objectStore('worlds').put({ ...meta, dataVersion: DATA_VERSION, savedAt: Date.now() }, this.world);
     await done(tx);
   }
@@ -98,4 +98,41 @@ export class WorldStorage {
     tx.objectStore('worlds').delete(this.world);
     await done(tx);
   }
+}
+
+/**
+ * Format d'un chunk sauvegardé (v2) : palette de clés d'état texte + indices compressés.
+ * Les numéros de blocs changent d'une version à l'autre ; les clés texte, non.
+ */
+export function encodeChunk(data) {
+  const palette = [];
+  const index = new Map();
+  const local = new Uint16Array(data.length);
+  for (let i = 0; i < data.length; i++) {
+    const id = data[i];
+    let p = index.get(id);
+    if (p === undefined) {
+      p = palette.length;
+      palette.push(BLOCK_DEFS[id]?.stateKey ?? 'air');
+      index.set(id, p);
+    }
+    local[i] = p;
+  }
+  return { v: 2, palette, data: rleEncode(local) };
+}
+
+export function decodeChunk(rec) {
+  if (rec.v === 2) {
+    const local = rleDecode(rec.data, CHUNK_BYTES);
+    const map = rec.palette.map((k) => blockFromStateKey(k) ?? 0);
+    const out = new Uint16Array(CHUNK_BYTES);
+    for (let i = 0; i < out.length; i++) out[i] = map[local[i]];
+    return out;
+  }
+  // v1 : octets = anciens numéros de blocs (V1_KEYS).
+  const old = rleDecode8(rec.data, CHUNK_BYTES);
+  const map = V1_KEYS.map((k) => BLOCK_BY_KEY[k] ?? 0);
+  const out = new Uint16Array(CHUNK_BYTES);
+  for (let i = 0; i < out.length; i++) out[i] = map[old[i]] ?? 0;
+  return out;
 }

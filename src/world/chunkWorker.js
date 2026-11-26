@@ -14,7 +14,7 @@ self.onmessage = (e) => {
   }
   if (msg.type === 'generate') {
     const t0 = performance.now();
-    const data = new Uint8Array(CHUNK_SIZE * CHUNK_SIZE * CHUNK_HEIGHT);
+    const data = new Uint16Array(CHUNK_SIZE * CHUNK_SIZE * CHUNK_HEIGHT);
     generator.fillChunk(msg.cx, msg.cz, data);
     const t1 = performance.now();
     const light = computeChunkLight(data);

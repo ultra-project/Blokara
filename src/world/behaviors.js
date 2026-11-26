@@ -1,0 +1,90 @@
+// Comportements des blocs non cubiques et interactifs, enregistrés par modèle ou par clé de bloc.
+// Utilisé sur le fil principal (joueur, entités). Le maillage (worker) a sa propre géométrie dans mesher.js.
+//
+// Les modules de contenu s'enregistrent ici (voir src/gameplay/index.js) :
+//   registerShape(model, { collision(num) → boxes, selection(num) → boxes })
+//   registerPlacement(keyOrModel, (ctx) → [{ x, y, z, num }] | null)
+//   registerUse(keyOrModel, (ctx) → bool)       clic droit sur le bloc ; true = action faite
+//   registerBreak(keyOrModel, (ctx) → void)     après la casse (ex. retirer l'autre moitié d'une porte)
+//   registerNeighborUpdate(keyOrModel, (ctx) → void)  un voisin a changé (ex. plante sans support)
+// Une boîte = [minX, minY, minZ, maxX, maxY, maxZ] en coordonnées locales du bloc (0..1, maxY peut dépasser 1).
+import { BLOCK_DEFS } from './blocks.js';
+
+export const FULL = [[0, 0, 0, 1, 1, 1]];
+const NONE = [];
+
+const shapes = new Map();
+const placements = new Map();
+const uses = new Map();
+const breaks = new Map();
+const neighbors = new Map();
+
+export function registerShape(model, shape) { shapes.set(model, shape); }
+export function registerPlacement(key, fn) { placements.set(key, fn); }
+export function registerUse(key, fn) { uses.set(key, fn); }
+export function registerBreak(key, fn) { breaks.set(key, fn); }
+export function registerNeighborUpdate(key, fn) { neighbors.set(key, fn); }
+
+function lookup(map, num) {
+  const d = BLOCK_DEFS[num];
+  if (!d) return null;
+  return map.get(d.key) ?? map.get(d.model) ?? null;
+}
+
+// Caches par numéro (les formes ne dépendent que de l'état).
+const collisionCache = [];
+const selectionCache = [];
+
+/** Boîtes de collision du bloc (vides si on le traverse). */
+export function collisionBoxes(num) {
+  let c = collisionCache[num];
+  if (c) return c;
+  const d = BLOCK_DEFS[num];
+  const shape = lookup(shapes, num);
+  c = !d || !d.solid ? NONE : shape?.collision ? shape.collision(num) : FULL;
+  collisionCache[num] = c;
+  return c;
+}
+
+/** Boîtes de sélection (visée, contour noir). Les plantes sont visables sans être solides. */
+export function selectionBoxes(num) {
+  let c = selectionCache[num];
+  if (c) return c;
+  const d = BLOCK_DEFS[num];
+  const shape = lookup(shapes, num);
+  c = !d || num === 0 || d.liquid ? NONE : shape?.selection ? shape.selection(num) : shape?.collision && d.solid ? shape.collision(num) : FULL;
+  selectionCache[num] = c;
+  return c;
+}
+
+/** Vide les caches (après l'enregistrement d'une nouvelle forme). */
+export function resetShapeCache() {
+  collisionCache.length = 0;
+  selectionCache.length = 0;
+}
+
+/**
+ * Pose d'un bloc. ctx = { world, player, num, x, y, z (case visée + normale), face: {x,y,z} (normale),
+ *   hit: {x,y,z} (point touché en local 0..1), yaw, target: { x, y, z, num } }.
+ * Retourne les blocs à écrire ([{ x, y, z, num }]) ou null pour annuler.
+ */
+export function placementFor(ctx) {
+  const fn = lookup(placements, ctx.num);
+  return fn ? fn(ctx) : [{ x: ctx.x, y: ctx.y, z: ctx.z, num: ctx.num }];
+}
+
+/** Clic droit sur un bloc. ctx = { world, player, x, y, z, num }. */
+export function useBlock(ctx) {
+  const fn = lookup(uses, ctx.num);
+  return fn ? fn(ctx) === true : false;
+}
+
+/** Après la casse d'un bloc. ctx = { world, player, x, y, z, num (bloc cassé) }. */
+export function blockBroken(ctx) {
+  lookup(breaks, ctx.num)?.(ctx);
+}
+
+/** Un voisin de (x, y, z) a changé. ctx = { world, x, y, z, num }. */
+export function neighborChanged(ctx) {
+  lookup(neighbors, ctx.num)?.(ctx);
+}

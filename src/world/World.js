@@ -242,7 +242,7 @@ export class World {
         neighbors.push(n);
       }
     }
-    const padded = new Uint8Array(PAD * PAD * H);
+    const padded = new Uint16Array(PAD * PAD * H);
     const paddedLight = new Uint8Array(PAD * PAD * H);
     for (let px = -1; px <= S; px++) {
       for (let pz = -1; pz <= S; pz++) {

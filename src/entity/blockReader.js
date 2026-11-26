@@ -1,18 +1,16 @@
 // Lecture rapide des blocs pour les entités : la physique et l'A* lisent des milliers de blocs par tick,
 // on évite donc les clés texte de World.getBlock en gardant le dernier chunk consulté.
-import { BLOCK, BLOCK_DEFS } from '../world/blocks.js';
+import { BLOCK, BLOCK_DEFS, BLOCK_COUNT } from '../world/blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y } from '../world/constants.js';
 
-export const SOLID = new Uint8Array(256);
-export const LIQUID = new Uint8Array(256);
-export const OPAQUE = new Uint8Array(256); // arrête la lumière du ciel
+export const SOLID = new Uint8Array(BLOCK_COUNT);
+export const LIQUID = new Uint8Array(BLOCK_COUNT);
+export const OPAQUE = new Uint8Array(BLOCK_COUNT); // arrête la lumière du ciel
 for (const d of BLOCK_DEFS) {
-  if (!d) continue;
   SOLID[d.num] = d.solid ? 1 : 0;
   LIQUID[d.num] = d.liquid ? 1 : 0;
-  OPAQUE[d.num] = d.solid && !d.transparent ? 1 : 0;
+  OPAQUE[d.num] = d.lightOpacity >= 15 ? 1 : 0;
 }
-OPAQUE[BLOCK.LAVE] = 1;
 
 export const LAVA = BLOCK.LAVE;
 export const WATER = BLOCK.EAU;

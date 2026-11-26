@@ -11,6 +11,8 @@ import { Hud } from './ui/Hud.js';
 import { InventoryScreen } from './ui/InventoryScreen.js';
 import { BlockEntities } from './gameplay/BlockEntities.js';
 import { EntityManager } from './entity/EntityManager.js';
+import './gameplay/index.js';
+import { events } from './events.js';
 import { t, blockName } from './i18n.js';
 
 const BIOME_NAMES = {
@@ -243,6 +245,7 @@ function frame() {
       status.textContent = t('title.play');
       document.getElementById('progress').classList.add('hidden');
       if (!meta) save('create');
+      events.emit('world:ready', {});
     }
   } else {
     // Sauvegarde : peu après une modification, et toutes les 5 minutes.
@@ -324,4 +327,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };
+window.blokara = { events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };

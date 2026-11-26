@@ -1,13 +1,14 @@
 // Registre des objets (cahier des charges §5) : chaque bloc est aussi un objet (même clé),
 // plus les objets purs de src/data/items.json (outils, matériaux, nourriture).
 import data from '../data/items.json' with { type: 'json' };
-import { BLOCK_DEFS } from '../world/blocks.js';
+import { BLOCK_DEFS, PLACEABLE } from '../world/blocks.js';
 
 export const ITEMS = {};
 
-for (const d of BLOCK_DEFS) {
-  if (!d || d.num === 0 || d.liquid) continue;
-  ITEMS[d.key] = { key: d.key, kind: 'block', block: d.num, stack: 64 };
+// Un objet par bloc de base (état par défaut), sauf air, liquides et blocs sans objet (cultures).
+for (const num of PLACEABLE) {
+  const d = BLOCK_DEFS[num];
+  ITEMS[d.key] = { key: d.key, kind: 'block', block: num, stack: d.stack ?? 64 };
 }
 for (const it of data.items) ITEMS[it.key] = { ...it };
 

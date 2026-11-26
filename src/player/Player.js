@@ -6,6 +6,8 @@ import { getItem, itemKeyForBlock, maxDurability } from '../items/items.js';
 import { Vitals } from './Vitals.js';
 import { breakTime, blockDrops } from '../gameplay/crafting.js';
 import { CONTAINER_TYPES } from '../gameplay/BlockEntities.js';
+import { collisionBoxes, selectionBoxes, placementFor, useBlock, blockBroken } from '../world/behaviors.js';
+import { events } from '../events.js';
 
 // Valeurs du cahier des charges §7.5 (1 tick = 1/20 s).
 const GRAVITY = 32;               // 0,08 bloc/tick²
@@ -283,11 +285,23 @@ export class Player {
     if (this.eating > 0) speed = Math.min(speed, SPEED.sneak);
     if (move.lengthSq() > 0) move.normalize().multiplyScalar(speed);
 
-    const control = this.flying ? 10 : this.onGround ? 20 : this.inLiquid ? 8 : 5;
+    const feetDef = BLOCK_DEFS[this.world.getBlock(Math.floor(this.position.x), Math.floor(this.position.y + 0.1), Math.floor(this.position.z))];
+    if (feetDef?.slowdown) move.multiplyScalar(feetDef.slowdown);
+    const groundDef = BLOCK_DEFS[this.blockUnderFeet()];
+    const slippery = this.onGround && groundDef?.slipperiness;
+    const control = this.flying ? 10 : slippery ? 2.5 : this.onGround ? 20 : this.inLiquid ? 8 : 5;
     const k = Math.min(1, control * dt);
     this.velocity.x += (move.x - this.velocity.x) * k;
     this.velocity.z += (move.z - this.velocity.z) * k;
 
+    // Échelles et lianes : on grimpe en avançant contre elles, on descend lentement sinon.
+    this.climbing = !this.flying && !!(feetDef?.climbable || BLOCK_DEFS[this.world.getBlock(Math.floor(this.position.x), Math.floor(this.position.y + 1), Math.floor(this.position.z))]?.climbable);
+    if (this.climbing) {
+      this.fallDistance = 0;
+      if (move.lengthSq() > 0 || this.isPressed('Space')) this.velocity.y = 2.35;
+      else if (this.sneaking) this.velocity.y = 0;
+      else this.velocity.y = Math.max(this.velocity.y, -2.35);
+    }
     if (this.flying) {
       let vy = 0;
       if (this.isPressed('Space')) vy += speed * 0.75;
@@ -298,6 +312,7 @@ export class Player {
       else if (this.onGround) {
         this.velocity.y = JUMP_SPEED;
         this.onGround = false;
+        events.emit('player:jump', { x: this.position.x, y: this.position.y, z: this.position.z });
         this.vitals.addExhaustion(this.sprinting ? 0.2 : 0.05);
         if (this.sprinting) { // élan du saut en sprint (~7,1 m/s)
           this.velocity.x += forward.x * 1.5;
@@ -335,6 +350,19 @@ export class Player {
     const dy = this.position.y - before.y;
     if (this.flying || this.inLiquid || this.creative) this.fallDistance = 0;
     else if (dy < 0) this.fallDistance -= dy;
+    if (this.onGround && !wasOnGround) {
+      events.emit('player:land', { x: this.position.x, y: this.position.y, z: this.position.z,
+        num: this.blockUnderFeet(), fall: this.fallDistance });
+    }
+    // Pas : un événement tous les ~1,7 bloc parcourus au sol.
+    if (this.onGround && horiz > 0) {
+      this.stepDistance = (this.stepDistance ?? 0) + horiz;
+      if (this.stepDistance > (this.sprinting ? 2.1 : 1.7)) {
+        this.stepDistance = 0;
+        events.emit('player:step', { x: this.position.x, y: this.position.y, z: this.position.z,
+          num: this.blockUnderFeet(), sprint: this.sprinting });
+      }
+    }
     if (this.onGround) {
       const dmg = Math.ceil(this.fallDistance - 3);
       if (dmg > 0) {
@@ -350,46 +378,93 @@ export class Player {
     }
   }
 
+  /** Boîte du joueur [minX, minY, minZ, maxX, maxY, maxZ] (à une position donnée). */
+  aabb(p = this.position) {
+    const h = this.width / 2;
+    return [p.x - h, p.y, p.z - h, p.x + h, p.y + this.height, p.z + h];
+  }
+
+  /** Boîtes de collision des blocs qui touchent la zone donnée (coordonnées monde). */
+  boxesIn(minX, minY, minZ, maxX, maxY, maxZ) {
+    const out = [];
+    // Une case plus bas : les barrières et murets dépassent de 0,5 bloc vers le haut.
+    for (let x = Math.floor(minX); x <= Math.floor(maxX); x++)
+      for (let y = Math.floor(minY) - 1; y <= Math.floor(maxY); y++)
+        for (let z = Math.floor(minZ); z <= Math.floor(maxZ); z++) {
+          const num = this.world.getBlock(x, y, z);
+          if (!num) continue;
+          for (const b of collisionBoxes(num)) out.push([x + b[0], y + b[1], z + b[2], x + b[3], y + b[4], z + b[5]]);
+        }
+    return out;
+  }
+
+  /**
+   * Déplacement sur un axe par balayage contre les boîtes (§7.5 : Y puis X puis Z).
+   * Retourne la distance réellement parcourue.
+   */
+  sweep(axis, delta) {
+    if (delta === 0) return 0;
+    const ai = axis === 'x' ? 0 : axis === 'y' ? 1 : 2;
+    const a = this.aabb();
+    const lo = [...a.slice(0, 3)], hi = [...a.slice(3)];
+    if (delta > 0) hi[ai] += delta; else lo[ai] += delta;
+    const EPS = 1e-7;
+    let d = delta;
+    for (const b of this.boxesIn(lo[0], lo[1], lo[2], hi[0], hi[1], hi[2])) {
+      // Les deux autres axes doivent se chevaucher strictement.
+      let overlap = true;
+      for (let k = 0; k < 3; k++) {
+        if (k === ai) continue;
+        if (b[k + 3] <= a[k] + EPS || b[k] >= a[k + 3] - EPS) { overlap = false; break; }
+      }
+      if (!overlap) continue;
+      if (d > 0 && b[ai] >= a[ai + 3] - EPS) d = Math.min(d, b[ai] - a[ai + 3]);
+      else if (d < 0 && b[ai + 3] <= a[ai] + EPS) d = Math.max(d, b[ai + 3] - a[ai]);
+    }
+    this.position[axis] += d;
+    return d;
+  }
+
   moveAxis(axis, delta, wasOnGround) {
     if (delta === 0) return;
-    const before = this.position[axis];
-    this.position[axis] += delta;
-
-    if (!this.collides()) {
-      // Accroupi : on ne tombe pas du bord.
-      if (axis !== 'y' && this.sneaking && wasOnGround && !this.hasGroundBelow()) {
-        this.position[axis] = before;
-        this.velocity[axis] = 0;
-      }
-      return;
-    }
+    const start = this.position.clone();
+    const moved = this.sweep(axis, delta);
+    const blocked = Math.abs(moved - delta) > 1e-6;
 
     if (axis === 'y') {
-      if (delta < 0) {
-        this.position.y = Math.floor(this.position.y) + 1;
-        this.onGround = true;
-      } else {
-        this.position.y = Math.ceil(this.position.y + this.height) - 1 - this.height - 1e-4;
+      if (blocked) {
+        if (delta < 0) this.onGround = true;
+        this.velocity.y = 0;
       }
-      this.velocity.y = 0;
       return;
     }
 
-    // Montée automatique des marches basses (≤ 0,6 bloc).
-    if (wasOnGround) {
-      const y0 = this.position.y;
-      this.position.y += STEP_HEIGHT;
-      if (!this.collides()) {
-        while (this.position.y > y0 && !this.collidesAt(this.position.y - 0.05)) this.position.y -= 0.05;
+    // Montée automatique des marches basses (≤ 0,6 bloc : dalles, escaliers, chemins).
+    if (blocked && wasOnGround) {
+      const after = this.position.clone();
+      this.position.copy(start);
+      const up = this.sweep('y', STEP_HEIGHT);
+      const moved2 = this.sweep(axis, delta);
+      if (Math.abs(moved2) > Math.abs(moved) + 1e-4) {
+        this.sweep('y', -up);
         return;
       }
-      this.position.y = y0;
+      this.position.copy(after);
     }
 
-    const half = this.width / 2;
-    const edge = this.position[axis] + (delta > 0 ? half : -half);
-    this.position[axis] = delta > 0 ? Math.floor(edge) - half - 1e-4 : Math.ceil(edge) + half + 1e-4;
-    this.velocity[axis] = 0;
+    // Accroupi : on ne tombe pas du bord.
+    if (this.sneaking && wasOnGround && !this.hasGroundBelow()) {
+      this.position.copy(start);
+      this.velocity[axis] = 0;
+      return;
+    }
+    if (blocked) this.velocity[axis] = 0;
+  }
+
+  /** Bloc sur lequel le joueur se tient (pour le son des pas). */
+  blockUnderFeet() {
+    const p = this.position;
+    return this.world.getBlock(Math.floor(p.x), Math.floor(p.y - 0.05), Math.floor(p.z));
   }
 
   collidesAt(y) {
@@ -401,22 +476,20 @@ export class Player {
   }
 
   collides() {
-    const half = this.width / 2;
-    const p = this.position;
-    for (let x = Math.floor(p.x - half); x <= Math.floor(p.x + half); x++)
-      for (let y = Math.floor(p.y); y <= Math.floor(p.y + this.height); y++)
-        for (let z = Math.floor(p.z - half); z <= Math.floor(p.z + half); z++)
-          if (this.world.isSolidAt(x, y, z)) return true;
+    const a = this.aabb();
+    const EPS = 1e-7;
+    for (const b of this.boxesIn(...a)) {
+      if (b[0] < a[3] - EPS && b[3] > a[0] + EPS && b[1] < a[4] - EPS && b[4] > a[1] + EPS && b[2] < a[5] - EPS && b[5] > a[2] + EPS) return true;
+    }
     return false;
   }
 
   hasGroundBelow() {
-    const half = this.width / 2 - 0.05;
-    const p = this.position;
-    const y = Math.floor(p.y - 0.05);
-    for (let x = Math.floor(p.x - half); x <= Math.floor(p.x + half); x++)
-      for (let z = Math.floor(p.z - half); z <= Math.floor(p.z + half); z++)
-        if (this.world.isSolidAt(x, y, z)) return true;
+    const a = this.aabb();
+    const EPS = 1e-7;
+    for (const b of this.boxesIn(a[0] + 0.05, a[1] - 0.1, a[2] + 0.05, a[3] - 0.05, a[1], a[5] - 0.05)) {
+      if (b[0] < a[3] - 0.05 && b[3] > a[0] + 0.05 && b[2] < a[5] - 0.05 && b[5] > a[2] + 0.05 && b[4] >= a[1] - 0.1 && b[4] <= a[1] + EPS) return true;
+    }
     return false;
   }
 
@@ -437,8 +510,10 @@ export class Player {
     this.target = raycastVoxels(this.world, this.camera.position, this.lookDir, this.reach);
     if (this.target) {
       const p = this.target.pos;
+      const b = this.target.box ?? [0, 0, 0, 1, 1, 1];
       this.highlight.visible = true;
-      this.highlight.position.set(p.x + 0.5, p.y + 0.5, p.z + 0.5);
+      this.highlight.position.set(p.x + (b[0] + b[3]) / 2, p.y + (b[1] + b[4]) / 2, p.z + (b[2] + b[5]) / 2);
+      this.highlight.scale.set(b[3] - b[0], b[4] - b[1], b[5] - b[2]);
     } else {
       this.highlight.visible = false;
     }
@@ -463,6 +538,7 @@ export class Player {
     const tg = this.target;
     // Blocs utilisables (sauf accroupi, pour pouvoir poser contre).
     if (tg && !this.sneaking) {
+      if (useBlock({ world: this.world, player: this, x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id })) return;
       if (tg.id === BLOCK.ETABLI) { this.onOpenScreen('etabli'); return; }
       if (CONTAINER_TYPES[tg.id] && this.blockEntities) {
         const be = this.blockEntities.ensure(tg.pos.x, tg.pos.y, tg.pos.z, tg.id);
@@ -484,6 +560,7 @@ export class Player {
       return;
     }
     if (item.kind === 'block') this.placeBlock();
+    else if (item.plants) this.placeBlock(BLOCK[item.plants.toUpperCase()]); // graines, carottes…
   }
 
   updateActions(dt) {
@@ -498,6 +575,7 @@ export class Player {
         this.eating += dt;
         if (this.eating >= EAT_TIME) {
           this.vitals.eat(item.food);
+          events.emit('player:eat', { id: item.key });
           if (!this.creative) this.inventory.removeFrom(this.selected, 1);
           this.eating = 0;
         }
@@ -517,6 +595,12 @@ export class Player {
     const key = this.target.pos.toArray().join(',');
     if (this.mining.key !== key) this.mining = { key, progress: 0 };
     this.mining.progress += time > 0 ? dt / time : 1;
+    this.mining.hitTimer = (this.mining.hitTimer ?? 0) + dt;
+    if (this.mining.hitTimer > 0.25) {
+      this.mining.hitTimer = 0;
+      const tp = this.target.pos;
+      events.emit('block:hit', { x: tp.x, y: tp.y, z: tp.z, num: this.target.id, progress: this.mining.progress });
+    }
     this.crack.visible = true;
     this.crack.position.copy(this.highlight.position);
     this.crack.material.opacity = 0.15 + 0.5 * Math.min(1, this.mining.progress);
@@ -533,9 +617,12 @@ export class Player {
     const p = this.target.pos;
     const id = this.world.getBlock(p.x, p.y, p.z);
     if (!this.creative && BLOCK_DEFS[id].hardness < 0) return;
+    events.emit('player:swing', {});
     if (p.y === MIN_Y) return; // on garde le fond du monde intact
     if (!this.world.setBlock(p.x, p.y, p.z, BLOCK.AIR)) return;
     this.actionCooldown = CREATIVE_REPEAT;
+    events.emit('block:break', { x: p.x, y: p.y, z: p.z, num: id, by: 'player' });
+    blockBroken({ world: this.world, player: this, x: p.x, y: p.y, z: p.z, num: id });
 
     // Contenu des coffres et fourneaux.
     if (this.blockEntities && CONTAINER_TYPES[id]) {
@@ -549,20 +636,33 @@ export class Player {
     if (held?.tool && BLOCK_DEFS[id].hardness > 0) this.useDurability(this.selected, held.tool.type === 'epee' ? 2 : 1);
   }
 
-  placeBlock() {
-    const block = this.selectedBlock;
-    if (!this.target || block === null) return;
-    const p = this.target.pos.clone().add(this.target.normal);
+  /** Pose le bloc tenu (ou `block`) contre la face visée, selon les règles de pose du bloc. */
+  placeBlock(block = this.selectedBlock) {
+    const tg = this.target;
+    if (!tg || block === null || block === undefined) return;
+    // Viser une plante ou une couche de neige la remplace au lieu de poser à côté.
+    const replaceTarget = BLOCK_DEFS[tg.id].replaceable;
+    const p = replaceTarget ? tg.pos.clone() : tg.pos.clone().add(tg.normal);
     if (p.y < MIN_Y || p.y > MAX_Y) return;
-    const existing = this.world.getBlock(p.x, p.y, p.z);
-    if (existing !== BLOCK.AIR && !isLiquid(existing)) return;
-    const half = this.width / 2;
-    const pos = this.position;
-    const overlaps = p.x + 1 > pos.x - half && p.x < pos.x + half
-      && p.z + 1 > pos.z - half && p.z < pos.z + half
-      && p.y + 1 > pos.y && p.y < pos.y + this.height;
-    if (overlaps && BLOCK_DEFS[block].solid) return;
-    if (!this.world.setBlock(p.x, p.y, p.z, block)) return;
+    const ctx = {
+      world: this.world, player: this, num: block, x: p.x, y: p.y, z: p.z,
+      face: { x: tg.normal.x, y: tg.normal.y, z: tg.normal.z },
+      hit: tg.hit ?? { x: 0.5, y: 0.5, z: 0.5 }, yaw: this.yaw,
+      target: { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id },
+    };
+    const writes = placementFor(ctx);
+    if (!writes || !writes.length) return;
+    const a = this.aabb();
+    for (const w of writes) {
+      if (w.y < MIN_Y || w.y > MAX_Y) return;
+      const existing = this.world.getBlock(w.x, w.y, w.z);
+      if (existing !== BLOCK.AIR && !isLiquid(existing) && !BLOCK_DEFS[existing].replaceable) return;
+      for (const b of collisionBoxes(w.num)) {
+        if (w.x + b[0] < a[3] && w.x + b[3] > a[0] && w.y + b[1] < a[4] && w.y + b[4] > a[1] && w.z + b[2] < a[5] && w.z + b[5] > a[2]) return;
+      }
+    }
+    for (const w of writes) if (!this.world.setBlock(w.x, w.y, w.z, w.num)) return;
+    for (const w of writes) events.emit('block:place', { x: w.x, y: w.y, z: w.z, num: w.num, by: 'player' });
     if (this.blockEntities && CONTAINER_TYPES[block]) this.blockEntities.ensure(p.x, p.y, p.z, block);
     if (!this.creative) this.inventory.removeFrom(this.selected, 1);
   }
@@ -599,6 +699,7 @@ export class Player {
 
   /** Coup porté à une créature : dégâts selon l'arme et la recharge, critique en chute (§5.3). */
   attackEntity(entity) {
+    events.emit('player:swing', {});
     const held = this.heldItem;
     const charge = this.attackCharge;
     const base = held?.tool?.damage ?? HAND.damage;
@@ -665,6 +766,7 @@ export class Player {
       this.onGround = false;
     }
     this.onHurt(amount, source);
+    events.emit('player:hurt', { amount, source });
     if (this.vitals.dead) this.die();
     return true;
   }
@@ -680,7 +782,12 @@ export class Player {
       inSolid: this.headInSolid,
       belowVoid: this.position.y < MIN_Y - 2,
     });
-    if (this.vitals.health < hpBefore) this.onHurt(hpBefore - this.vitals.health, this.vitals.lastDamage?.source);
+    if (this.vitals.health < hpBefore) {
+      this.onHurt(hpBefore - this.vitals.health, this.vitals.lastDamage?.source);
+      events.emit('player:hurt', { amount: hpBefore - this.vitals.health, source: this.vitals.lastDamage?.source });
+    }
+    if (this.inWater && !this.wasInWater) events.emit('player:splash', { x: this.position.x, y: this.position.y, z: this.position.z });
+    this.wasInWater = this.inWater;
     if (this.vitals.dead && !this.dead) this.die();
   }
 
@@ -696,6 +803,7 @@ export class Player {
       });
     }
     this.onDeath(this.vitals.lastDamage?.source ?? 'inconnu');
+    events.emit('player:death', { cause: this.vitals.lastDamage?.source ?? 'inconnu' });
   }
 
   respawnPosition() {
@@ -749,7 +857,33 @@ function createCrack() {
   return mesh;
 }
 
-/** Parcours de voxels (Amanatides & Woo) : premier bloc non-air (et non-liquide, sauf `liquids`). */
+/** Intersection rayon / boîte : distance d'entrée et normale, ou null. */
+function rayBox(o, d, b) {
+  let tmin = -Infinity, tmax = Infinity, axis = -1, sign = 0;
+  for (let k = 0; k < 3; k++) {
+    const oc = k === 0 ? o.x : k === 1 ? o.y : o.z;
+    const dc = k === 0 ? d.x : k === 1 ? d.y : d.z;
+    if (Math.abs(dc) < 1e-12) {
+      if (oc < b[k] || oc > b[k + 3]) return null;
+      continue;
+    }
+    let t1 = (b[k] - oc) / dc, t2 = (b[k + 3] - oc) / dc;
+    let s1 = -1;
+    if (t1 > t2) { [t1, t2] = [t2, t1]; s1 = 1; }
+    if (t1 > tmin) { tmin = t1; axis = k; sign = s1; }
+    tmax = Math.min(tmax, t2);
+    if (tmin > tmax) return null;
+  }
+  if (tmax < 0) return null;
+  const normal = new THREE.Vector3();
+  if (axis >= 0) normal.setComponent(axis, sign);
+  return { t: Math.max(tmin, 0), normal };
+}
+
+/**
+ * Parcours de voxels (Amanatides & Woo), puis test des boîtes de sélection de chaque case :
+ * premier bloc visé (liquides ignorés sauf `liquids`). Rend { pos, normal, id, distance, box, hit }.
+ */
 function raycastVoxels(world, origin, dir, maxDist, liquids = false) {
   let x = Math.floor(origin.x), y = Math.floor(origin.y), z = Math.floor(origin.z);
   const stepX = Math.sign(dir.x), stepY = Math.sign(dir.y), stepZ = Math.sign(dir.z);
@@ -759,14 +893,25 @@ function raycastVoxels(world, origin, dir, maxDist, liquids = false) {
   let tMaxX = stepX > 0 ? (x + 1 - origin.x) * tDeltaX : stepX < 0 ? (origin.x - x) * tDeltaX : Infinity;
   let tMaxY = stepY > 0 ? (y + 1 - origin.y) * tDeltaY : stepY < 0 ? (origin.y - y) * tDeltaY : Infinity;
   let tMaxZ = stepZ > 0 ? (z + 1 - origin.z) * tDeltaZ : stepZ < 0 ? (origin.z - z) * tDeltaZ : Infinity;
-  const normal = new THREE.Vector3();
   let t = 0;
   while (t <= maxDist) {
     const id = world.getBlock(x, y, z);
-    if (id !== BLOCK.AIR && (liquids || !isLiquid(id))) return { pos: new THREE.Vector3(x, y, z), normal: normal.clone(), id, distance: t };
-    if (tMaxX < tMaxY && tMaxX < tMaxZ) { x += stepX; t = tMaxX; tMaxX += tDeltaX; normal.set(-stepX, 0, 0); }
-    else if (tMaxY < tMaxZ) { y += stepY; t = tMaxY; tMaxY += tDeltaY; normal.set(0, -stepY, 0); }
-    else { z += stepZ; t = tMaxZ; tMaxZ += tDeltaZ; normal.set(0, 0, -stepZ); }
+    if (id !== BLOCK.AIR) {
+      const boxes = liquids && isLiquid(id) ? [[0, 0, 0, 1, 1, 1]] : selectionBoxes(id);
+      let best = null;
+      for (const b of boxes) {
+        const hit = rayBox(origin, dir, [x + b[0], y + b[1], z + b[2], x + b[3], y + b[4], z + b[5]]);
+        if (hit && hit.t <= maxDist && (!best || hit.t < best.t)) best = { ...hit, box: b };
+      }
+      if (best) {
+        const hp = origin.clone().addScaledVector(dir, best.t);
+        return { pos: new THREE.Vector3(x, y, z), normal: best.normal, id, distance: best.t, box: best.box,
+          hit: { x: hp.x - x, y: hp.y - y, z: hp.z - z } };
+      }
+    }
+    if (tMaxX < tMaxY && tMaxX < tMaxZ) { x += stepX; t = tMaxX; tMaxX += tDeltaX; }
+    else if (tMaxY < tMaxZ) { y += stepY; t = tMaxY; tMaxY += tDeltaY; }
+    else { z += stepZ; t = tMaxZ; tMaxZ += tDeltaZ; }
   }
   return null;
 }
