@@ -88,3 +88,16 @@ export function blockBroken(ctx) {
 export function neighborChanged(ctx) {
   lookup(neighbors, ctx.num)?.(ctx);
 }
+
+// --- Ticks du monde (implémentés par la simulation : src/world/simulation.js) -------------------
+// Tick aléatoire : quelques blocs au hasard par chunk et par tick (pousse des cultures, des arbres…).
+// Tick programmé : demandé par world.scheduleTick(x, y, z, délaiEnTicks) (écoulement des liquides…).
+// ctx = { world, x, y, z, num, rng }.
+const randomTicks = new Map();
+const scheduledTicks = new Map();
+export function registerRandomTick(key, fn) { randomTicks.set(key, fn); }
+export function registerScheduledTick(key, fn) { scheduledTicks.set(key, fn); }
+/** Le bloc reçoit-il des ticks aléatoires ? (pour ne parcourir que les blocs concernés) */
+export function hasRandomTick(num) { return lookup(randomTicks, num) !== null; }
+export function randomTick(ctx) { lookup(randomTicks, ctx.num)?.(ctx); }
+export function scheduledTick(ctx) { lookup(scheduledTicks, ctx.num)?.(ctx); }

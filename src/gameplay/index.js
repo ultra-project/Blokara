@@ -3,3 +3,4 @@
 // Chaque fichier ci-dessous appartient à un chantier distinct du jalon 3.
 import './blocks-behaviors.js';   // formes, pose orientée, portes, trappes, échelles… (blocs non cubiques)
 import './simulation-hooks.js';   // liquides, gravité, cultures, lit (simulation du monde)
+import './saplings.js';           // pousses qui deviennent des arbres (biomes et structures)
