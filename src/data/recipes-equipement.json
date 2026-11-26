@@ -1,1 +1,237 @@
-{"tags":{},"shaped":[],"shapeless":[],"smelting":[],"fuels":{}}
+{
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "XXX",
+    "X X"
+   ],
+   "key": {
+    "X": "cuir"
+   },
+   "result": {
+    "id": "casque_cuir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+   ],
+   "key": {
+    "X": "cuir"
+   },
+   "result": {
+    "id": "plastron_cuir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "cuir"
+   },
+   "result": {
+    "id": "jambieres_cuir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "cuir"
+   },
+   "result": {
+    "id": "bottes_cuir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X"
+   ],
+   "key": {
+    "X": "lingot_fer"
+   },
+   "result": {
+    "id": "casque_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+   ],
+   "key": {
+    "X": "lingot_fer"
+   },
+   "result": {
+    "id": "plastron_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "lingot_fer"
+   },
+   "result": {
+    "id": "jambieres_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "lingot_fer"
+   },
+   "result": {
+    "id": "bottes_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X"
+   ],
+   "key": {
+    "X": "lingot_or"
+   },
+   "result": {
+    "id": "casque_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+   ],
+   "key": {
+    "X": "lingot_or"
+   },
+   "result": {
+    "id": "plastron_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "lingot_or"
+   },
+   "result": {
+    "id": "jambieres_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "lingot_or"
+   },
+   "result": {
+    "id": "bottes_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X"
+   ],
+   "key": {
+    "X": "diamant"
+   },
+   "result": {
+    "id": "casque_diamant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+   ],
+   "key": {
+    "X": "diamant"
+   },
+   "result": {
+    "id": "plastron_diamant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "diamant"
+   },
+   "result": {
+    "id": "jambieres_diamant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "X X"
+   ],
+   "key": {
+    "X": "diamant"
+   },
+   "result": {
+    "id": "bottes_diamant",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " X",
+    "X "
+   ],
+   "key": {
+    "X": "lingot_fer"
+   },
+   "result": {
+    "id": "cisailles",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [],
+ "smelting": [],
+ "fuels": {}
+}

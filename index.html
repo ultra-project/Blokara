@@ -45,11 +45,24 @@
         <div class="scroll-paper">
           <h1>Pause</h1>
           <button id="resume-btn" class="btn btn-teal">Reprendre</button>
+          <button id="options-btn" class="btn btn-gold">Options</button>
           <button id="quit-btn" class="btn btn-red">Sauvegarder et quitter</button>
         </div>
         <div class="scroll-rod"></div>
       </div>
     </div>
+
+    <!-- Options -->
+    <div id="options" class="modal hidden">
+      <div class="frame options-frame">
+        <div class="plank gold"><span class="nail"></span><h1>Options</h1><span class="nail"></span></div>
+        <button class="close-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24" width="22" height="22"><path stroke="#fff" stroke-width="4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button>
+        <div class="wood"><section class="paper"><div class="box opt-body"></div></section></div>
+      </div>
+    </div>
+
+    <!-- Commandes -->
+    <div id="chat"><div class="chat-log"></div><input type="text" maxlength="256" placeholder="Tape une commande (/aide)" autocomplete="off" spellcheck="false"></div>
 
     <!-- Écran titre / chargement -->
     <div id="overlay" class="modal">
@@ -73,6 +86,7 @@
               <tr><td>E</td><td>Inventaire</td></tr>
               <tr><td>A (AZERTY) / Q (QWERTY)</td><td>Jeter l'objet tenu (Ctrl : toute la pile)</td></tr>
               <tr><td>G</td><td>Basculer Survie / Créatif</td></tr>
+              <tr><td>T ou /</td><td>Commandes (/aide, /give, /gamemode, /time, /tp…)</td></tr>
               <tr><td>F1 · F3 · N</td><td>Masquer l'interface · Débogage · Accélérer le temps</td></tr>
             </table>
           </div>

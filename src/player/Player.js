@@ -4,6 +4,7 @@ import { MIN_Y, MAX_Y } from '../world/constants.js';
 import { Inventory } from '../items/Inventory.js';
 import { getItem, itemKeyForBlock, maxDurability } from '../items/items.js';
 import { Vitals } from './Vitals.js';
+import { armorStats, reduceDamage, ARMORED_SOURCES } from './armor.js';
 import { breakTime, blockDrops } from '../gameplay/crafting.js';
 import { CONTAINER_TYPES } from '../gameplay/BlockEntities.js';
 import { collisionBoxes, selectionBoxes, placementFor, useBlock, blockBroken } from '../world/behaviors.js';
@@ -57,6 +58,7 @@ export class Player {
     this.dead = false;
 
     this.inventory = new Inventory(36);
+    this.armor = new Inventory(4); // tête, torse, jambes, pieds (armor.js)
     this.vitals = new Vitals();
     this.selected = 0;
 
@@ -82,6 +84,7 @@ export class Player {
     this.highlight = createHighlight();
     this.crack = createCrack();
     this.inventory.onChange(() => this.onHotbarChange());
+    this.armor.onChange(() => this.onHotbarChange());
     this.bindEvents();
   }
 
@@ -152,8 +155,9 @@ export class Player {
 
     document.addEventListener('mousemove', (e) => {
       if (!this.locked) return;
-      this.yaw -= e.movementX * 0.0022;
-      this.pitch -= e.movementY * 0.0022;
+      const k = 0.0022 * (this.sensitivity ?? 1);
+      this.yaw -= e.movementX * k;
+      this.pitch -= e.movementY * k;
       const limit = Math.PI / 2 - 0.01;
       this.pitch = Math.max(-limit, Math.min(limit, this.pitch));
     });
@@ -756,8 +760,34 @@ export class Player {
   // --- Vie ---------------------------------------------------------------------
 
   /** API pour les créatures et l'environnement (§7.3). Retourne true si les dégâts sont appliqués. */
+  /** Points d'armure et robustesse portés. */
+  get armorStats() {
+    return armorStats(this.armor.slots);
+  }
+
   damage(amount, { source = 'mob', knockback = null } = {}) {
     if (this.creative || this.dead) return false;
+    // Difficulté (§7.3) : les créatures frappent plus ou moins fort.
+    if (source === 'mob' || source === 'projectile') {
+      if (this.difficulty === 'paisible') return false;
+      if (this.difficulty === 'facile') amount = Math.min(amount / 2 + 1, amount);
+      else if (this.difficulty === 'difficile') amount *= 1.5;
+    }
+    // Armure : réduction, puis usure des pièces portées.
+    if (ARMORED_SOURCES.has(source)) {
+      const { defense, toughness } = this.armorStats;
+      if (defense > 0 && this.vitals.invulnerable <= 0) {
+        amount = reduceDamage(amount, defense, toughness);
+        const wear = Math.max(1, Math.floor(amount / 4));
+        for (let i = 0; i < 4; i++) {
+          const st = this.armor.get(i);
+          if (!st) continue;
+          st.damage = (st.damage ?? 0) + wear;
+          if (st.damage >= maxDurability(st.id)) this.armor.set(i, null);
+        }
+        this.armor.changed();
+      }
+    }
     if (!this.vitals.damage(amount, source)) return false;
     if (knockback) {
       this.velocity.x += knockback.x * 6;
@@ -773,6 +803,12 @@ export class Player {
 
   updateVitals(dt) {
     const hpBefore = this.vitals.health;
+    // Paisible : la faim ne baisse pas et la vie remonte d'elle-même.
+    if (this.difficulty === 'paisible' && !this.creative) {
+      this.vitals.hunger = 20;
+      this.peacefulRegen = (this.peacefulRegen ?? 0) + dt;
+      if (this.peacefulRegen > 2) { this.peacefulRegen = 0; this.vitals.heal(1); }
+    }
     this.vitals.tick(dt, {
       creative: this.creative,
       difficulty: this.difficulty,
@@ -796,7 +832,7 @@ export class Player {
     this.eating = 0;
     this.mouse.left = this.mouse.right = false;
     const p = this.position;
-    for (const stack of this.inventory.takeAll()) {
+    for (const stack of [...this.inventory.takeAll(), ...this.armor.takeAll()]) {
       const a = Math.random() * Math.PI * 2;
       this.spawnDrop(p.x, Math.max(p.y, MIN_Y + 1) + 1, p.z, stack, {
         velocity: new THREE.Vector3(Math.cos(a) * 2, 3, Math.sin(a) * 2), pickupDelay: 2,
@@ -824,6 +860,7 @@ export class Player {
       x: this.position.x, y: this.position.y, z: this.position.z, yaw: this.yaw, pitch: this.pitch,
       mode: this.mode, flying: this.flying, selected: this.selected, dead: this.dead,
       spawnPoint: this.spawnPoint, inventory: this.inventory.serialize(), vitals: this.vitals.serialize(),
+      armor: this.armor.serialize(), difficulty: this.difficulty,
     };
   }
 
@@ -836,6 +873,8 @@ export class Player {
     this.selected = s.selected ?? 0;
     this.spawnPoint = s.spawnPoint ?? null;
     this.inventory.restore(s.inventory);
+    this.armor.restore(s.armor);
+    this.difficulty = s.difficulty ?? 'normal';
     this.vitals.restore(s.vitals);
     if (s.dead || this.vitals.dead) this.respawn();
   }

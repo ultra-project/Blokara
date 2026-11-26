@@ -4,9 +4,10 @@ import fr from './lang/fr.json' with { type: 'json' };
 import en from './lang/en.json' with { type: 'json' };
 import { BLOCK_DEFS } from './world/blocks.js';
 
-const LANGS = { fr, en };
-const param = new URLSearchParams(location.search).get('lang');
-const nav = (navigator.language || 'fr').slice(0, 2);
+export const LANGS = { fr, en };
+// Gardé utilisable hors navigateur (tests Node).
+const param = typeof location !== 'undefined' ? new URLSearchParams(location.search).get('lang') : null;
+const nav = (typeof navigator !== 'undefined' && navigator.language ? navigator.language : 'fr').slice(0, 2);
 export const lang = LANGS[param] ? param : LANGS[nav] ? nav : 'fr';
 
 export function t(key) {

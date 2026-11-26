@@ -9,6 +9,8 @@ import { PostFX } from './render/PostFX.js';
 import { WorldStorage } from './storage/WorldStorage.js';
 import { Hud } from './ui/Hud.js';
 import { InventoryScreen } from './ui/InventoryScreen.js';
+import { Chat } from './ui/Chat.js';
+import { Options } from './ui/Options.js';
 import { BlockEntities } from './gameplay/BlockEntities.js';
 import { EntityManager } from './entity/EntityManager.js';
 import './gameplay/index.js';
@@ -51,7 +53,7 @@ renderer.toneMappingExposure = 1.05;
 document.body.prepend(renderer.domElement);
 
 const scene = new THREE.Scene();
-const fogFar = renderDistance * CHUNK_SIZE;
+let fogFar = renderDistance * CHUNK_SIZE;
 scene.fog = new THREE.Fog(0x87b7e8, fogFar * 0.72, fogFar * 1.02);
 const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1200);
 
@@ -144,7 +146,7 @@ newWorldBtn.addEventListener('click', async () => {
 
 document.addEventListener('pointerlockchange', () => {
   const locked = document.pointerLockElement === renderer.domElement;
-  const busy = screen.isOpen || !deathEl.classList.contains('hidden') || !overlay.classList.contains('hidden');
+  const busy = screen.isOpen || chat.isOpen || options.isOpen || !deathEl.classList.contains('hidden') || !overlay.classList.contains('hidden');
   if (locked) { overlay.classList.add('hidden'); pauseEl.classList.add('hidden'); }
   else if (!busy && readyTime !== null) {
     // Menu pause (maquette « Menu pause ») : la partie est sauvegardée à chaque pause.
@@ -154,6 +156,40 @@ document.addEventListener('pointerlockchange', () => {
 });
 
 document.getElementById('resume-btn').addEventListener('click', () => player.lock());
+
+// --- Difficulté, commandes, options ----------------------------------------
+function setDifficulty(d) {
+  player.difficulty = d;
+  if (d === 'paisible') removeHostiles();
+  hud.toast(`Difficulté : ${d}`);
+}
+function removeHostiles() {
+  for (const m of entities.mobs ?? []) if (m.hostile && !m.dead) m.removed = true; // disparaissent sans butin
+}
+const chat = new Chat(() => ({ player, world, cycle, entities, seed, DAY_LENGTH, setDifficulty }));
+chat.onClose = () => { if (!player.dead && !screen.isOpen) player.lock(); };
+const options = new Options({
+  apply: (o) => {
+    camera.fov = o.fov;
+    camera.updateProjectionMatrix();
+    player.sensitivity = o.sensitivity;
+    // La distance de l'URL (?rd=) reste prioritaire si elle est donnée.
+    const rd = params.get('rd') ? renderDistance : o.renderDistance;
+    if (world.renderDistance !== rd) {
+      world.renderDistance = rd;
+      world.center = null; // recalcule les chunks voulus et décharge les lointains
+    }
+    fogFar = rd * CHUNK_SIZE;
+  },
+  getAudio: () => window.blokara?.audio ?? null,
+  getDifficulty: () => player.difficulty,
+  setDifficulty,
+  onClose: () => pauseEl.classList.remove('hidden'),
+});
+document.getElementById('options-btn').addEventListener('click', () => {
+  pauseEl.classList.add('hidden');
+  options.open();
+});
 document.getElementById('quit-btn').addEventListener('click', async () => {
   await save('quit');
   pauseEl.classList.add('hidden');
@@ -165,11 +201,17 @@ document.addEventListener('keydown', (e) => {
   if (e.code === 'F1') { e.preventDefault(); document.body.classList.toggle('no-hud'); }
   if (e.code === 'F3') { e.preventDefault(); hud.toggleDebug(); }
   if (e.target instanceof HTMLInputElement && e.code !== 'Escape') return; // saisie dans un champ (recherche, seed)
+  if ((e.code === 'KeyT' || e.code === 'Slash' || e.key === '/') && player.locked && !player.dead) {
+    e.preventDefault();
+    chat.open(e.code === 'KeyT' ? '' : '/');
+    return;
+  }
   if (e.code === 'KeyE') {
     if (screen.isOpen) screen.close();
     else if (player.locked && !player.dead) screen.open(player.creative ? 'creatif' : 'inventaire');
   }
-  if (e.code === 'Escape' && screen.isOpen) screen.close();
+  if (e.code === 'Escape' && options.isOpen) options.close();
+  else if (e.code === 'Escape' && screen.isOpen) screen.close();
   else if (e.code === 'Escape' && !pauseEl.classList.contains('hidden')) player.lock();
   if (!player.locked) return;
   if (e.code === 'KeyN') cycle.speed = cycle.speed === 1 ? 60 : 1;
@@ -231,6 +273,7 @@ function frame() {
   world.update(player.position);
   cycle.update(dt, player.position);
   if (readyTime !== null) entities.update(dt);
+  if (player.difficulty === 'paisible') removeHostiles();
   sky.update(camera, cycle);
   clouds.update(camera, cycle, elapsed);
   world.updateShaders(elapsed, cycle);
@@ -327,4 +370,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };
+window.blokara = { chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };

@@ -128,3 +128,45 @@ test('vitals : épuisement -> saturation puis faim', () => {
   assert.equal(v.hunger, 20);
   assert.equal(v.saturation, 12.8);
 });
+
+import { reduceDamage, armorStats, fitsSlot } from '../src/player/armor.js';
+
+test('armure : points, réduction plafonnée, emplacements', () => {
+  const full = ['casque_diamant', 'plastron_diamant', 'jambieres_diamant', 'bottes_diamant'].map((id) => ({ id, count: 1 }));
+  assert.deepEqual(armorStats(full), { defense: 20, toughness: 8 });
+  assert.equal(reduceDamage(10, 0, 0), 10);
+  assert.ok(Math.abs(reduceDamage(10, 20, 8) - 3) < 1e-9); // 70 % de réduction ici
+  assert.ok(reduceDamage(100, 20, 0) > 20); // les gros coups percent l’armure
+  assert.ok(reduceDamage(1, 30, 30) >= 0.2 - 1e-9); // jamais plus de 80 %
+  assert.ok(Math.abs(reduceDamage(10, 7, 0) - 9.2) < 1e-9);
+  assert.equal(fitsSlot({ id: 'casque_fer', count: 1 }, 'head'), true);
+  assert.equal(fitsSlot({ id: 'casque_fer', count: 1 }, 'feet'), false);
+  assert.ok(findRecipe(['lingot_fer', 'lingot_fer', 'lingot_fer', 'lingot_fer', null, 'lingot_fer', null, null, null], 3, 3).id === 'casque_fer');
+});
+
+import { runCommand, findItem } from '../src/gameplay/commands.js';
+
+test('commandes : give, gamemode, time, tp, difficulty, erreurs', () => {
+  const player = {
+    inventory: new Inventory(36), mode: 'survie', difficulty: 'normal',
+    position: { x: 0, y: 70, z: 0, set(x, y, z) { this.x = x; this.y = y; this.z = z; } },
+    velocity: { set() {} }, setMode(m) { this.mode = m; },
+  };
+  const cycle = { time: 0, get ticks() { return Math.floor(((this.time / 1200 - 0.25 + 1) % 1) * 24000); }, clockText: '' };
+  const ctx = { player, cycle, DAY_LENGTH: 1200, seed: 42, setDifficulty: (d) => { player.difficulty = d; } };
+  assert.equal(findItem('pioche en diamant'), 'pioche_diamant');
+  assert.equal(findItem('Bûche de chêne'), 'buche_chene');
+  assert.ok(runCommand('/give pain 5', ctx).ok);
+  assert.equal(player.inventory.count('pain'), 5);
+  assert.equal(runCommand('/gamemode c', ctx).ok, true);
+  assert.equal(player.mode, 'creatif');
+  runCommand('/time set midi', ctx);
+  assert.ok(Math.abs(cycle.ticks - 6000) <= 1);
+  runCommand('/tp ~10 80 ~-5', ctx);
+  assert.deepEqual([player.position.x, player.position.y, player.position.z], [10, 80, -5]);
+  runCommand('/difficulty peaceful', ctx);
+  assert.equal(player.difficulty, 'paisible');
+  assert.equal(runCommand('/give truc_inexistant', ctx).ok, false);
+  assert.equal(runCommand('/nimporte', ctx).ok, false);
+  assert.equal(runCommand('/seed', ctx).text, 'Seed : 42');
+});

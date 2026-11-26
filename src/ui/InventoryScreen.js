@@ -7,6 +7,7 @@ import { iconURL } from '../items/icons.js';
 import { findRecipe, fuelValue, smeltResult, SMELT_SECONDS } from '../gameplay/crafting.js';
 import { t } from '../i18n.js';
 import { CATEGORIES, itemsInCategory, normalize } from '../items/categories.js';
+import { ARMOR_SLOTS, SLOT_LABELS, fitsSlot } from '../player/armor.js';
 
 export function itemName(id) {
   const it = getItem(id);
@@ -103,6 +104,37 @@ export class InventoryScreen {
     return { group: 'inv', index: i, get: () => inv.get(i), set: (s) => inv.set(i, s), accepts: () => true };
   }
 
+  armorRef(i) {
+    const inv = this.player.armor;
+    const slot = ARMOR_SLOTS[i];
+    return { group: 'armor', index: i, slot, get: () => inv.get(i), set: (s) => inv.set(i, s), accepts: (st) => fitsSlot(st, slot) };
+  }
+
+  /** Aperçu du joueur avec les couleurs de l'armure portée, et les 4 emplacements d'armure. */
+  avatarHtml(slot) {
+    const color = (i) => {
+      const s = this.player.armor.get(i);
+      return s ? getItem(s.id)?.icon?.color : null;
+    };
+    const [head, chest, legs, feet] = [0, 1, 2, 3].map(color);
+    const ARMOR_ICONS = {
+      head: '<path d="M5 13V9a7 7 0 0 1 14 0v4h-3v-3H8v3Z"/>',
+      chest: '<path d="M8 3 4 5v6h3v10h10V11h3V5l-4-2a4 4 0 0 1-8 0Z"/>',
+      legs: '<path d="M6 3h12v18h-4l-2-10-2 10H6Z"/>',
+      feet: '<path d="M5 9h5v6h9v4H5Z"/>',
+    };
+    const slots = ARMOR_SLOTS.map((name, i) => slot(this.armorRef(i), 'armor-slot',
+      `<svg class="keep ghost" viewBox="0 0 24 24" width="22" height="22" fill="#e3c9a4">${ARMOR_ICONS[name]}</svg>`)).join('');
+    return `<div class="box avatar" aria-label="Aperçu du personnage">
+        <div class="head" style="${head ? `box-shadow: inset 0 12px 0 ${head}` : ''}"></div>
+        <div class="torso"><div class="arm" style="${chest ? `box-shadow: inset 0 16px 0 ${chest}` : ''}"></div>
+          <div class="chest" style="${chest ? `background:${chest}` : ''}"></div>
+          <div class="arm" style="${chest ? `box-shadow: inset 0 16px 0 ${chest}` : ''}"></div></div>
+        <div class="legs"><div style="${legs ? `background:${legs}` : ''}${feet ? `;box-shadow: inset 0 -10px 0 ${feet}` : ''}"></div>
+          <div style="${legs ? `background:${legs}` : ''}${feet ? `;box-shadow: inset 0 -10px 0 ${feet}` : ''}"></div></div>
+      </div><div class="armor-col">${slots}</div>`;
+  }
+
   arrayRef(group, arr, i, accepts = () => true) {
     return { group, index: i, get: () => arr[i], set: (s) => { arr[i] = s && s.count > 0 ? s : null; }, accepts };
   }
@@ -157,9 +189,7 @@ export class InventoryScreen {
     } else if (k === 'inventaire' || k === 'creatif') {
       const cells = this.craft.map((_, i) => slot(this.arrayRef('craft', this.craft, i)));
       top = `<div class="top-row">
-        <div class="box avatar" aria-label="Aperçu du personnage"><div class="head"></div>
-          <div class="torso"><div class="arm"></div><div class="chest"></div><div class="arm"></div></div>
-          <div class="legs"><div></div><div></div></div></div>
+        ${this.avatarHtml(slot)}
         <div class="box craft-box"><span class="box-title">Fabrication</span>
           <div class="craft">${grid(cells, 2, 'grid')}${ARROW}<div class="result">${craftOut(2)}<span class="result-name"></span></div></div></div>
       </div>`;
@@ -243,7 +273,7 @@ export class InventoryScreen {
     const meta = this.root.querySelector('.inv-footer .meta');
     if (!s) { name.textContent = ''; meta.textContent = ''; return; }
     const it = getItem(s.id);
-    const kinds = { block: 'Bloc', tool: 'Outil', weapon: 'Arme', food: 'Nourriture', material: 'Matériau', bucket: 'Seau' };
+    const kinds = { block: 'Bloc', tool: 'Outil', weapon: 'Arme', food: 'Nourriture', material: 'Matériau', bucket: 'Seau', armor: 'Armure', seed: 'Graines' };
     const max = maxDurability(s.id);
     name.textContent = itemName(s.id);
     meta.textContent = `${kinds[it?.kind] ?? ''} · ${max ? `${max - (s.damage ?? 0)}/${max}` : `×${s.count}`}`;
@@ -294,6 +324,7 @@ export class InventoryScreen {
       this.build();
       return;
     }
+    const armorBefore = JSON.stringify(this.player.armor.slots);
     const el = e.target.closest('[data-ref]');
     if (!el) {
       // Clic hors du panneau : on jette la pile tenue.
@@ -310,7 +341,8 @@ export class InventoryScreen {
     else if (ref.output) this.clickOutput(ref, e.shiftKey);
     else if (e.shiftKey) this.quickMove(ref);
     else this.clickSlot(ref, e.button);
-    this.render();
+    if (JSON.stringify(this.player.armor.slots) !== armorBefore) this.build();
+    else this.render();
   }
 
   clickSlot(ref, button) {
@@ -398,7 +430,11 @@ export class InventoryScreen {
     if (!s) return;
     const inv = this.player.inventory;
     let left = s.count;
-    if (ref.group !== 'inv') {
+    const armorIndex = ARMOR_SLOTS.findIndex((slot) => fitsSlot(s, slot));
+    if (ref.group === 'inv' && armorIndex >= 0 && !this.player.armor.get(armorIndex) && (this.kind === 'inventaire' || this.kind === 'creatif')) {
+      this.player.armor.set(armorIndex, s);
+      left = 0;
+    } else if (ref.group !== 'inv') {
       left = inv.add(s.id, s.count, s.damage ?? 0);
     } else if (this.kind === 'coffre') {
       left = this.addToArray(this.be.slots, s);
