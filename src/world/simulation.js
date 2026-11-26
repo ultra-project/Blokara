@@ -237,11 +237,14 @@ export class Simulation {
     if (!this.enabled) return 0;
     this.acc = Math.min(this.acc + dt, MAX_TICKS_PER_FRAME * 2 * TICK_SECONDS);
     let n = 0;
+    // Les ticks d'une même image se partagent FRAME_BUDGET_MS : un rattrapage (affichage lent)
+    // ne fait pas exploser le temps de l'image, le travail en trop est reporté.
+    const frameDeadline = now + FRAME_BUDGET_MS;
     while (this.acc >= TICK_SECONDS && n < MAX_TICKS_PER_FRAME) {
       this.acc -= TICK_SECONDS;
-      this.tick();
+      this.tick(frameDeadline);
       n++;
-      if (this.budget && performance.now() - now > FRAME_BUDGET_MS) break;
+      if (this.budget && performance.now() > frameDeadline) break;
     }
     const ms = performance.now() - now;
     const st = this.stats;
@@ -256,14 +259,17 @@ export class Simulation {
     for (let i = 0; i < n; i++) this.tick();
   }
 
-  /** Un tick de jeu : ticks programmés dus, puis ticks aléatoires. */
-  tick() {
+  /**
+   * Un tick de jeu : ticks programmés dus, puis ticks aléatoires. Les ticks programmés s'arrêtent
+   * à TICK_BUDGET_MS, ou plus tôt à `frameDeadline` (horodatage performance.now()).
+   */
+  tick(frameDeadline = Infinity) {
     const t0 = performance.now();
     this.tickCount++;
     this._has = false;
     this.ticking = true;
     try {
-      this.runScheduled(t0);
+      this.runScheduled(Math.min(t0 + TICK_BUDGET_MS, frameDeadline));
       this.runRandom();
     } finally {
       this.ticking = false;
@@ -272,14 +278,15 @@ export class Simulation {
     this.stats.lastTickMs = performance.now() - t0;
   }
 
-  runScheduled(t0) {
+  runScheduled(deadline) {
     const list = this.queue.get(this.tickCount);
     if (!list) return;
     this.queue.delete(this.tickCount);
     const world = this.world;
     let i = 0, done = 0;
     for (; i < list.length; i += 3) {
-      if (this.budget && (done >= MAX_UPDATES_PER_TICK || ((done & 15) === 15 && performance.now() - t0 > TICK_BUDGET_MS))) break;
+      // Temps vérifié à chaque bloc : une mise à jour qui change la lumière coûte jusqu'à ~1 ms.
+      if (this.budget && done > 0 && (done >= MAX_UPDATES_PER_TICK || performance.now() > deadline)) break;
       const x = list[i], y = list[i + 1], z = list[i + 2];
       this.pending.delete(posKey(x, y, z));
       if (!this.areaReady(x, z)) { this.park(x, y, z); continue; }
