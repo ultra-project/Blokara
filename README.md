@@ -38,8 +38,10 @@ npm test
 | Clic droit | Poser |
 | Clic molette | Choisir le bloc visé |
 | 1–9, molette | Barre d'action |
-| E | Palette de blocs |
-| G | Basculer Survie / Créatif (en attendant `/gamemode`) |
+| E | Inventaire (fabrication 2×2 ; en Créatif, tous les objets) |
+| Clic droit sur établi / fourneau / coffre | L'ouvrir · avec de la nourriture, maintenir pour manger |
+| A (AZERTY) / Q (QWERTY) | Jeter l'objet tenu (Ctrl : toute la pile) |
+| G | Basculer Survie / Créatif (Survie par défaut, en attendant `/gamemode`) |
 | F1 · F3 | Masquer l'interface · Écran de débogage |
 | N | Accélérer le temps |
 | Échap | Pause (sauvegarde) |
@@ -63,9 +65,21 @@ génération et maillage dans des Web Workers.
 | Déterminisme | ✅ Même seed = même chunk (testé par hash) |
 | Génération < 5 ms / chunk | ✅ ≈ 3 à 5 ms en Node |
 
-**Pas encore fait** (jalons suivants) : propagation de la lumière et torches, blocs non cubiques
-(escaliers, dalles, portes, fleurs), eau et lave qui coulent, gravité du sable, inventaire et craft, vie et faim,
-mobs, structures, multijoueur. Les arbres ne débordent pas encore sur les chunks voisins.
+**Jalon 2 – Survie de base** :
+
+| Exigence | État |
+| --- | --- |
+| Inventaire 36 cases, fabrication 2×2 et 3×3 | ✅ Recettes en données (`src/data/recipes.json`), tags, miroir |
+| Fourneau, coffre | ✅ Cuisson 10 s par objet, combustibles du §6.2, contenus sauvegardés |
+| Outils | ✅ 5 matériaux × 5 outils, usure, vitesse et niveau de minage |
+| Vie, faim, oxygène | ✅ Régénération, famine, chute, noyade, lave, vide ; mort et réapparition |
+| Lumière | ✅ Ciel + blocs 0–15 par BFS entre chunks, lumière douce, torche (14) |
+| Jour / nuit | ✅ 20 minutes, 8 phases de lune |
+| 6 créatures | ⏳ En cours |
+
+**Pas encore fait** (jalons suivants) : blocs non cubiques (escaliers, dalles, portes, fleurs), torches murales,
+eau et lave qui coulent, gravité du sable, armures, lits, structures, multijoueur.
+Les arbres ne débordent pas encore sur les chunks voisins.
 
 ## Architecture
 
@@ -74,20 +88,26 @@ src/
   main.js                  Boucle de jeu, sauvegarde automatique, écran titre, F3
   i18n.js, lang/*.json     Traductions FR / EN (clés block.*, ui)
   data/blocks.json         Registre des blocs : id, dureté, résistance, outil, couche de rendu, couleurs
-  player/Player.js         Joueur : physique AABB par sous-pas, modes, minage, barre d'action
+  player/Player.js         Joueur : physique AABB par sous-pas, modes, minage, combat, nourriture, mort
+  player/Vitals.js         Vie, faim, saturation, épuisement, oxygène, dégâts d'environnement
+  items/                   Registre des objets (blocs + items.json), inventaire, icônes pixel-art générées
+  gameplay/                Fabrication, cuisson, butin, minage ; coffres et fourneaux (BlockEntities)
+  data/                    blocks.json, items.json, recipes.json, loot.json
   storage/
     WorldStorage.js        Sauvegarde IndexedDB (métadonnées + chunks modifiés), écriture atomique
     rle.js                 Compression des chunks
-  ui/Hud.js, style.css     Barre d'action, palette, toasts, débogage
+  ui/Hud.js, style.css     Barre d'action, cœurs, faim, bulles, recharge d'attaque, débogage
+  ui/InventoryScreen.js    Inventaire, établi, fourneau, coffre, onglet Créatif
   world/
     constants.js           Dimensions du monde, index des blocs
     blocks.js              Registre chargé depuis blocks.json
     noise.js               Bruit simplex 2D/3D seedé
     TerrainGenerator.js    Relief (spline de continentalité, érosion, crêtes), biomes, grottes, minerais, arbres
-    mesher.js              Maillage d'un chunk (faces visibles, AO)
+    mesher.js              Maillage d'un chunk (faces visibles, AO, lumière douce, modèle de torche)
+    light.js               Lumière ciel + blocs : calcul initial (worker), raccord entre chunks, mises à jour BFS
     chunkWorker.js         Worker : génération + maillage
     WorkerPool.js          Pool de workers
     Chunk.js, World.js     Cycle de vie des chunks : demande → disque ou génération → maillage → déchargement
   render/                  Shaders terrain et eau, ciel (8 phases de lune), nuages, jour/nuit 20 min, post-traitement
-tests/                     Tests Node : génération, sauvegarde, maillage, physique du joueur
+tests/                     Tests Node : génération, sauvegarde, maillage, lumière, physique, fabrication, survie
 ```

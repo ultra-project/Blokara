@@ -257,6 +257,7 @@ function debugLines() {
     `Bloc ${bx} ${by} ${bz} · chunk ${cx} ${cz} (local ${bx - cx * CHUNK_SIZE} ${bz - cz * CHUNK_SIZE})`,
     `Biome ${BIOME_NAMES[world.generator.getBiome(bx, bz)]} · face ${facing}`,
     `Visé ${tg ? `${blockName(tg.id)} @ ${tg.pos.x} ${tg.pos.y} ${tg.pos.z}` : '—'}`,
+    `Lumière ciel ${world.getSkyLight(bx, by + 1, bz)} · bloc ${world.getBlockLight(bx, by + 1, bz)} · calcul ${world.pool.averageLightMs?.toFixed(2) ?? '?'} ms/chunk`,
     `Mode ${t('mode.' + player.mode)}${player.flying ? ' (vol)' : ''}${player.sprinting ? ' · sprint' : ''}${player.sneaking ? ' · accroupi' : ''}`,
     `Vie ${player.vitals.health.toFixed(1)} · faim ${player.vitals.hunger} · saturation ${player.vitals.saturation.toFixed(1)} · épuisement ${player.vitals.exhaustion.toFixed(2)} · air ${player.vitals.air.toFixed(1)}`,
     `Chunks affichés ${world.loadedChunkCount} / chargés ${world.chunks.size} · tâches ${world.pool.busy}`,

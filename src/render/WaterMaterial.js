@@ -74,7 +74,8 @@ export function createWaterMaterial() {
 
         vec3 deep = vColor * 0.45;
         vec3 shallow = vColor * 0.95;
-        float shade = 0.6 + 0.4 * uDaylight;
+        // La nuit, l'eau s'assombrit comme le terrain (reflet bleuté de la lune seulement).
+        float shade = mix(0.13, 1.0, uDaylight);
         vec3 base = mix(deep, shallow, n1 * 0.6 + 0.2) * shade;
 
         // Reflet du ciel + éclat du soleil (Blinn-Phong).
