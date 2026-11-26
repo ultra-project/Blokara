@@ -40,10 +40,33 @@ const GradeShader = {
   `,
 };
 
+/**
+ * Nettoyage avant le halo : une seule valeur infinie ou indéfinie (NaN) dans l'image se propage
+ * dans le flou du bloom et noircit de grandes zones. On borne la couleur et on remplace les NaN.
+ */
+const SanitizeShader = {
+  uniforms: { tDiffuse: { value: null } },
+  vertexShader: /* glsl */ `
+    varying vec2 vUv;
+    void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }
+  `,
+  fragmentShader: /* glsl */ `
+    uniform sampler2D tDiffuse;
+    varying vec2 vUv;
+    float fix(float v) { return (v != v || v > 1e4 || v < -1e4) ? 0.0 : v; }
+    void main() {
+      vec4 c = texture2D(tDiffuse, vUv);
+      c = vec4(fix(c.r), fix(c.g), fix(c.b), fix(c.a));
+      gl_FragColor = clamp(c, 0.0, 32.0);
+    }
+  `,
+};
+
 export class PostFX {
   constructor(renderer, scene, camera) {
     this.composer = new EffectComposer(renderer);
     this.composer.addPass(new RenderPass(scene, camera));
+    this.composer.addPass(new ShaderPass(SanitizeShader));
     const size = new THREE.Vector2();
     renderer.getSize(size);
     this.bloom = new UnrealBloomPass(size, 0.45, 0.7, 0.88);
