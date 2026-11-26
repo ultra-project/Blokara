@@ -38,7 +38,7 @@ export class InventoryScreen {
     this.refs = [];
     this.root = document.createElement('div');
     this.root.id = 'screen';
-    this.root.className = 'hidden';
+    this.root.className = 'modal hidden';
     document.body.appendChild(this.root);
     this.cursorEl = document.createElement('div');
     this.cursorEl.id = 'cursor-stack';
@@ -47,6 +47,12 @@ export class InventoryScreen {
 
     this.root.addEventListener('mousedown', (e) => this.onMouseDown(e));
     this.root.addEventListener('contextmenu', (e) => e.preventDefault());
+    this.root.addEventListener('mouseover', (e) => {
+      const el = e.target.closest('[data-ref]');
+      const ref = el ? this.refs[Number(el.dataset.ref)] : null;
+      this.hovered = ref?.get() ?? null;
+      this.renderFooter();
+    });
     document.addEventListener('mousemove', (e) => {
       this.cursorEl.style.left = `${e.clientX}px`;
       this.cursorEl.style.top = `${e.clientY}px`;
@@ -78,7 +84,7 @@ export class InventoryScreen {
     this.cursor = null;
     this.kind = null;
     this.be = null;
-    this.root.classList.add('hidden');
+    this.root.className = 'modal hidden';
     this.renderCursor();
     this.onClose();
   }
@@ -101,41 +107,62 @@ export class InventoryScreen {
 
   build() {
     const k = this.kind;
-    const titles = { inventaire: 'Inventaire', etabli: 'Établi', fourneau: 'Fourneau', coffre: 'Coffre' };
     this.refs = [];
     const add = (ref) => { this.refs.push(ref); return this.refs.length - 1; };
-    const slot = (ref, cls = '') => `<div class="slot ${cls}" data-ref="${add(ref)}"></div>`;
-    const grid = (refs, cols) => `<div class="grid" style="grid-template-columns:repeat(${cols},40px)">${refs.join('')}</div>`;
+    const slot = (ref, cls = '', extra = '') => `<div class="slot ${cls}" data-ref="${add(ref)}">${extra}</div>`;
+    const grid = (cells, cols, cls = 'inv-grid') => `<div class="${cls}" style="grid-template-columns:repeat(${cols},minmax(0,1fr))">${cells.join('')}</div>`;
+    const ARROW = `<svg class="arrow-icon" viewBox="0 0 32 24" width="34" height="26"><path fill="#f5b921" stroke="#2a1c17" stroke-width="3" stroke-linejoin="round" d="M3 8h14V3l12 9-12 9v-5H3z"/></svg>`;
+    const FLAME = `<svg class="flame-icon" viewBox="0 0 24 24" width="22" height="22"><path fill="#e8574b" stroke="#2a1c17" stroke-width="2" stroke-linejoin="round" d="M12 2.5c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2.6 1.4-4 2.4-5.3.3 1.6 1 2.6 2 3 .1-3 .5-5.6 1.1-8.7Z"/><path fill="#f5b921" d="M12 12c.6 1.6 2.4 2.4 2.4 4.4a2.4 2.4 0 0 1-4.8 0c0-1.4.9-2.4 2.4-4.4Z"/></svg>`;
+    const craftOut = (n) => slot({ group: 'craftOut', output: true, get: () => findRecipe(this.craft.map((s) => s?.id ?? null), n, n), set: () => {}, accepts: () => false }, 'output');
 
-    let top = '';
-    if (k === 'inventaire' || k === 'etabli') {
-      const n = k === 'etabli' ? 3 : 2;
+    let title = 'Inventaire', plank = '', subtitle = '', top = '';
+    if (k === 'inventaire') {
       const cells = this.craft.map((_, i) => slot(this.arrayRef('craft', this.craft, i)));
-      const out = slot({ group: 'craftOut', output: true, get: () => findRecipe(this.craft.map((s) => s?.id ?? null), n, n), set: () => {}, accepts: () => false }, 'output');
-      top = `<div class="craft">${grid(cells, n)}<div class="arrow">➜</div>${out}</div>`;
+      top = `<div class="top-row">
+        <div class="box avatar" aria-label="Aperçu du personnage"><div class="head"></div>
+          <div class="torso"><div class="arm"></div><div class="chest"></div><div class="arm"></div></div>
+          <div class="legs"><div></div><div></div></div></div>
+        <div class="box craft-box"><span class="box-title">Fabrication</span>
+          <div class="craft">${grid(cells, 2, 'grid')}${ARROW}<div class="result">${craftOut(2)}<span class="result-name"></span></div></div></div>
+      </div>`;
+      if (this.player.creative) {
+        const keys = Object.keys(ITEMS);
+        top += `<div class="box"><span class="box-title">Tous les objets (Créatif)</span>
+          ${grid(keys.map((id) => slot({ group: 'creative', id, get: () => ({ id, count: 1 }), set: () => {}, accepts: () => false })), 9, 'inv-grid creative-grid')}</div>`;
+      }
+    } else if (k === 'etabli') {
+      title = 'Établi'; plank = 'red'; subtitle = 'Fabrication 3×3';
+      const cells = this.craft.map((_, i) => slot(this.arrayRef('craft', this.craft, i)));
+      top = `<div class="box"><div class="craft">${grid(cells, 3, 'grid')}${ARROW}<div class="result">${craftOut(3)}<span class="result-name"></span></div></div></div>`;
     } else if (k === 'fourneau') {
+      title = 'Fourneau'; plank = 'gold'; subtitle = '<span class="furnace-state"></span>';
       const s = this.be.slots;
-      const input = slot(this.arrayRef('furnace', s, 0));
-      const fuel = slot(this.arrayRef('furnace', s, 1, (st) => fuelValue(st.id) > 0));
-      const out = slot({ ...this.arrayRef('furnaceOut', s, 2), output: true, accepts: () => false }, 'output');
-      top = `<div class="furnace"><div class="col">${input}<div class="flame"><span></span></div>${fuel}</div>
-        <div class="progress"><span></span></div>${out}</div>`;
+      top = `<div class="box"><div class="furnace">
+        <div class="col">${slot(this.arrayRef('furnace', s, 0))}${FLAME}${slot(this.arrayRef('furnace', s, 1, (st) => fuelValue(st.id) > 0))}</div>
+        <div class="cook"><div class="track"><div class="fill"></div></div><span class="remaining"></span></div>
+        <div class="result">${slot({ ...this.arrayRef('furnaceOut', s, 2), output: true, accepts: () => false }, 'output')}<span class="result-name"></span></div>
+      </div></div>`;
     } else if (k === 'coffre') {
-      top = grid(this.be.slots.map((_, i) => slot(this.arrayRef('chest', this.be.slots, i))), 9);
+      title = 'Coffre';
+      top = `<div class="box"><span class="box-title">Coffre</span>${grid(this.be.slots.map((_, i) => slot(this.arrayRef('chest', this.be.slots, i))), 9)}</div>`;
     }
 
-    const main = grid(Array.from({ length: 27 }, (_, i) => slot(this.invRef(9 + i))), 9);
-    const hot = grid(Array.from({ length: 9 }, (_, i) => slot(this.invRef(i))), 9);
+    const bag = grid(Array.from({ length: 27 }, (_, i) => slot(this.invRef(9 + i))), 9);
+    const hot = grid(Array.from({ length: 9 }, (_, i) => slot(this.invRef(i), '', `<span class="num">${i + 1}</span>`)), 9);
 
-    let creative = '';
-    if (k === 'inventaire' && this.player.creative) {
-      const keys = Object.keys(ITEMS);
-      creative = `<div class="creative"><h3>Créatif — tous les objets (clic : une pile, Maj+clic : dans l'inventaire, poser une pile ici la détruit)</h3>
-        ${grid(keys.map((id) => slot({ group: 'creative', id, get: () => ({ id, count: 1 }), set: () => {}, accepts: () => false })), 9)}</div>`;
-    }
-
-    this.root.innerHTML = `<div class="panel inv-panel">
-      <h2>${titles[k]}</h2>${top}${creative}<h3>Inventaire</h3>${main}<div class="gap"></div>${hot}</div>`;
+    this.root.className = 'modal';
+    const compact = k === 'coffre' || (k === 'inventaire' && this.player.creative);
+    this.root.innerHTML = `<div class="frame${compact ? ' compact' : ''}">
+      <div class="plank ${plank}"><span class="nail"></span><h1>${title}</h1><span class="nail"></span></div>
+      <button class="close-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24" width="22" height="22"><path stroke="#fff" stroke-width="4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div class="wood"><section class="paper">
+        ${subtitle ? `<p class="subtitle">${subtitle}</p>` : ''}
+        ${top}
+        <div class="box"><span class="box-title">Sac</span>${bag}<span class="box-title sep">Barre des blocs</span>${hot}</div>
+        <footer class="inv-footer"><div><span class="name"></span><span class="meta"></span></div>
+          <span class="hint">Clic droit : moitié · Maj+clic : ranger</span></footer>
+      </section></div></div>`;
+    this.hovered = null;
     this.render();
   }
 
@@ -143,23 +170,48 @@ export class InventoryScreen {
     for (const el of this.root.querySelectorAll('[data-ref]')) {
       const ref = this.refs[Number(el.dataset.ref)];
       const s = ref.get();
-      el.innerHTML = slotInner(s);
-      el.title = s ? itemName(s.id) : '';
+      const num = el.querySelector('.num')?.outerHTML ?? '';
+      el.innerHTML = num + slotInner(s);
+      el.classList.toggle('empty', !s && !ref.output);
+    }
+    for (const el of this.root.querySelectorAll('.result')) {
+      const out = this.refs[Number(el.querySelector('[data-ref]').dataset.ref)].get();
+      el.querySelector('.result-name').textContent = out ? itemName(out.id) : '';
     }
     if (this.kind === 'fourneau') this.renderFurnace();
+    this.renderFooter();
     this.renderCursor();
+  }
+
+  /** Pied de l'écran : objet survolé (sinon objet tenu en main). */
+  renderFooter() {
+    const name = this.root.querySelector('.inv-footer .name');
+    if (!name) return;
+    const s = this.hovered ?? this.player.selectedStack;
+    const meta = this.root.querySelector('.inv-footer .meta');
+    if (!s) { name.textContent = ''; meta.textContent = ''; return; }
+    const it = getItem(s.id);
+    const kinds = { block: 'Bloc', tool: 'Outil', weapon: 'Arme', food: 'Nourriture', material: 'Matériau' };
+    const max = maxDurability(s.id);
+    name.textContent = itemName(s.id);
+    meta.textContent = `${kinds[it?.kind] ?? ''} · ${max ? `${max - (s.damage ?? 0)}/${max}` : `×${s.count}`}`;
   }
 
   renderFurnace() {
     const f = this.be;
-    const flame = this.root.querySelector('.flame span');
-    const prog = this.root.querySelector('.progress span');
-    if (flame) flame.style.height = `${f.burnMax ? Math.round((f.burn / f.burnMax) * 100) : 0}%`;
-    if (prog) prog.style.width = `${Math.round((f.cook / SMELT_SECONDS) * 100)}%`;
+    const input = f.slots[0];
+    const cooking = f.burn > 0 && input && smeltResult(input.id);
+    this.root.querySelector('.flame-icon')?.classList.toggle('lit', f.burn > 0);
+    const fill = this.root.querySelector('.cook .fill');
+    if (fill) fill.style.width = `${Math.round((f.cook / SMELT_SECONDS) * 100)}%`;
+    const rem = this.root.querySelector('.cook .remaining');
+    if (rem) rem.textContent = cooking ? `${Math.ceil(SMELT_SECONDS - f.cook)} s restantes` : f.burn > 0 ? 'Feu allumé' : 'Éteint';
+    const state = this.root.querySelector('.furnace-state');
+    if (state) state.textContent = cooking ? 'Cuisson en cours' : 'Mets un objet à cuire et du combustible';
   }
 
   renderCursor() {
-    this.cursorEl.innerHTML = slotInner(this.cursor);
+    this.cursorEl.innerHTML = this.cursor ? `<div class="slot">${slotInner(this.cursor)}</div>` : '';
     this.cursorEl.style.display = this.cursor ? 'block' : 'none';
   }
 
@@ -175,10 +227,11 @@ export class InventoryScreen {
 
   onMouseDown(e) {
     e.preventDefault();
+    if (e.target.closest('[data-close]')) { this.close(); return; }
     const el = e.target.closest('[data-ref]');
     if (!el) {
       // Clic hors du panneau : on jette la pile tenue.
-      if (!e.target.closest('.panel') && this.cursor) {
+      if (!e.target.closest('.frame') && this.cursor) {
         this.throwStack(this.cursor);
         this.cursor = null;
         this.render();

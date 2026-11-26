@@ -337,7 +337,10 @@ export class Player {
     else if (dy < 0) this.fallDistance -= dy;
     if (this.onGround) {
       const dmg = Math.ceil(this.fallDistance - 3);
-      if (dmg > 0) this.damage(dmg, { source: 'chute' });
+      if (dmg > 0) {
+        this.lastFallBlocks = Math.round(this.fallDistance);
+        this.damage(dmg, { source: 'chute' });
+      }
       this.fallDistance = 0;
     }
 

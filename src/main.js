@@ -86,13 +86,22 @@ player.onHurt = () => hud.flashHurt();
 
 // --- Mort et réapparition (§7.3) --------------------------------------------
 const DEATH_MESSAGES = {
-  chute: 'Tu es tombé de trop haut.', lave: 'Tu as essayé de nager dans la lave.', feu: 'Tu as brûlé vif.',
-  noyade: 'Tu t\'es noyé.', faim: 'Tu es mort de faim.', vide: 'Tu es tombé hors du monde.',
-  suffocation: 'Tu as suffoqué dans un mur.', mob: 'Une créature a eu raison de toi.', projectile: 'Tu as été abattu par une flèche.',
+  chute: ['Tu es tombé de trop haut', () => `Une chute de ${player.lastFallBlocks ?? '?'} blocs.`],
+  lave: ['Tu as nagé dans la lave', () => 'Mauvaise idée.'],
+  feu: ['Tu as brûlé vif', () => 'Saute dans l\'eau pour éteindre les flammes.'],
+  noyade: ['Tu t\'es noyé', () => 'Remonte respirer avant que l\'oxygène s\'épuise.'],
+  faim: ['Tu es mort de faim', () => 'Mange avant que la barre de faim soit vide.'],
+  vide: ['Tu es tombé hors du monde', () => 'Il n\'y a rien sous la roche-mère.'],
+  suffocation: ['Tu as suffoqué', () => 'Ta tête était coincée dans un bloc.'],
+  mob: ['Une créature t\'a eu', () => 'Les monstres sortent la nuit et dans le noir.'],
+  projectile: ['Abattu par une flèche', () => 'Les squelettes tirent de loin : abrite-toi.'],
 };
 const deathEl = document.getElementById('death');
+const pauseEl = document.getElementById('pause');
 player.onDeath = (cause) => {
-  document.getElementById('death-cause').textContent = DEATH_MESSAGES[cause] ?? 'Tu es mort.';
+  const [title, detail] = DEATH_MESSAGES[cause] ?? ['Tu es mort', () => ''];
+  document.getElementById('death-cause').textContent = title;
+  document.getElementById('death-detail').textContent = detail();
   screen.close();
   deathEl.classList.remove('hidden');
   document.exitPointerLock();
@@ -133,9 +142,21 @@ newWorldBtn.addEventListener('click', async () => {
 
 document.addEventListener('pointerlockchange', () => {
   const locked = document.pointerLockElement === renderer.domElement;
-  const busy = screen.isOpen || !deathEl.classList.contains('hidden');
-  overlay.classList.toggle('hidden', locked || busy);
-  if (!locked && !busy) save('pause');
+  const busy = screen.isOpen || !deathEl.classList.contains('hidden') || !overlay.classList.contains('hidden');
+  if (locked) { overlay.classList.add('hidden'); pauseEl.classList.add('hidden'); }
+  else if (!busy && readyTime !== null) {
+    // Menu pause (maquette « Menu pause ») : la partie est sauvegardée à chaque pause.
+    pauseEl.classList.remove('hidden');
+    save('pause');
+  }
+});
+
+document.getElementById('resume-btn').addEventListener('click', () => player.lock());
+document.getElementById('quit-btn').addEventListener('click', async () => {
+  await save('quit');
+  pauseEl.classList.add('hidden');
+  overlay.classList.remove('hidden');
+  hud.toast(t('hud.saved'));
 });
 
 document.addEventListener('keydown', (e) => {
@@ -146,6 +167,7 @@ document.addEventListener('keydown', (e) => {
     else if (player.locked && !player.dead) screen.open('inventaire');
   }
   if (e.code === 'Escape' && screen.isOpen) screen.close();
+  else if (e.code === 'Escape' && !pauseEl.classList.contains('hidden')) player.lock();
   if (!player.locked) return;
   if (e.code === 'KeyN') cycle.speed = cycle.speed === 1 ? 60 : 1;
   if (e.code === 'KeyG') {

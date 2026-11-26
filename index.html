@@ -4,50 +4,83 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Blokara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Nunito:wght@400;700;800;900&display=swap" />
     <link rel="stylesheet" href="/src/ui/style.css" />
   </head>
   <body>
     <div id="crosshair"></div>
     <div id="debug" class="hidden"></div>
     <div id="toast"></div>
-    <div id="item-name"></div>
     <div id="attack-charge"><span></span></div>
     <div id="hurt"></div>
-    <div id="bars"></div>
-    <div id="hotbar"></div>
-    <div id="death" class="hidden">
-      <div class="panel">
-        <h1>Tu es mort !</h1>
-        <p id="death-cause"></p>
-        <button id="respawn-btn">Réapparaître</button>
+
+    <!-- HUD : nom de l'objet, barres, barre des blocs -->
+    <div id="hud-bottom">
+      <div id="item-name" class="label-paper"></div>
+      <section id="bars"></section>
+      <nav id="hotbar"></nav>
+    </div>
+
+    <!-- Écran de mort -->
+    <div id="death" class="modal hidden">
+      <div class="death-card">
+        <div class="plank"><span class="nail"></span><h1>Tu es mort</h1><span class="nail"></span></div>
+        <div class="death-paper">
+          <div class="skull" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="44" height="44"><path fill="#f6e6cb" d="M12 2C7 2 4 5.6 4 10c0 2.7 1.3 4.6 3 5.6V19a1 1 0 0 0 1 1h1v-2h2v2h2v-2h2v2h1a1 1 0 0 0 1-1v-3.4c1.7-1 3-2.9 3-5.6 0-4.4-3-8-8-8Zm-3.5 11A2 2 0 1 1 8.5 9a2 2 0 0 1 0 4Zm7 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg>
+          </div>
+          <h2 id="death-cause"></h2>
+          <p id="death-detail"></p>
+          <button id="respawn-btn" class="btn btn-paper">Réapparaître</button>
+        </div>
       </div>
     </div>
-    <div id="overlay">
-      <div class="panel">
-        <h1>BLOKARA</h1>
-        <p id="overlay-status"></p>
-        <div id="progress"><div id="progress-bar"></div></div>
-        <p id="overlay-world"></p>
-        <table class="controls">
-          <tr><td>ZQSD / WASD</td><td>Se déplacer</td></tr>
-          <tr><td>Espace</td><td>Sauter · double appui en Créatif : voler</td></tr>
-          <tr><td>Ctrl ou double avant</td><td>Sprinter</td></tr>
-          <tr><td>Maj</td><td>S'accroupir (ne tombe pas des bords) · descendre en vol</td></tr>
-          <tr><td>Clic gauche (maintenu)</td><td>Casser</td></tr>
-          <tr><td>Clic droit</td><td>Poser</td></tr>
-          <tr><td>Clic molette</td><td>Choisir le bloc visé</td></tr>
-          <tr><td>1–9, molette</td><td>Barre d'action</td></tr>
-          <tr><td>E</td><td>Inventaire (fabrication 2×2 ; en Créatif, tous les objets)</td></tr>
-          <tr><td>Clic droit sur un établi, fourneau, coffre</td><td>L'ouvrir · maintenir avec de la nourriture : manger</td></tr>
-          <tr><td>A (AZERTY) / Q (QWERTY)</td><td>Jeter l'objet tenu (Ctrl : toute la pile)</td></tr>
-          <tr><td>G</td><td>Basculer Survie / Créatif (Survie par défaut)</td></tr>
-          <tr><td>F1 · F3</td><td>Masquer l'interface · Débogage</td></tr>
-          <tr><td>N</td><td>Accélérer le temps</td></tr>
-        </table>
-        <div class="new-world">
-          <input id="seed-input" type="text" />
-          <button id="new-world-btn"></button>
+
+    <!-- Menu pause -->
+    <div id="pause" class="modal hidden">
+      <div class="scroll">
+        <div class="scroll-rod"></div>
+        <div class="scroll-paper">
+          <h1>Pause</h1>
+          <button id="resume-btn" class="btn btn-teal">Reprendre</button>
+          <button id="quit-btn" class="btn btn-red">Sauvegarder et quitter</button>
         </div>
+        <div class="scroll-rod"></div>
+      </div>
+    </div>
+
+    <!-- Écran titre / chargement -->
+    <div id="overlay" class="modal">
+      <div class="frame title-frame">
+        <div class="plank"><span class="nail"></span><h1>Blokara</h1><span class="nail"></span></div>
+        <div class="wood"><section class="paper">
+          <p id="overlay-status"></p>
+          <div id="progress"><div id="progress-bar"></div></div>
+          <p id="overlay-world"></p>
+          <div class="box">
+            <span class="box-title">Contrôles</span>
+            <table class="controls">
+              <tr><td>ZQSD / WASD</td><td>Se déplacer</td></tr>
+              <tr><td>Espace</td><td>Sauter · double appui en Créatif : voler</td></tr>
+              <tr><td>Ctrl ou double avant</td><td>Sprinter</td></tr>
+              <tr><td>Maj</td><td>S'accroupir (ne tombe pas des bords) · descendre en vol</td></tr>
+              <tr><td>Clic gauche (maintenu)</td><td>Casser · frapper</td></tr>
+              <tr><td>Clic droit</td><td>Poser · ouvrir établi, fourneau, coffre · manger (maintenir)</td></tr>
+              <tr><td>Clic molette</td><td>Choisir le bloc visé</td></tr>
+              <tr><td>1–9, molette</td><td>Barre des blocs</td></tr>
+              <tr><td>E</td><td>Inventaire</td></tr>
+              <tr><td>A (AZERTY) / Q (QWERTY)</td><td>Jeter l'objet tenu (Ctrl : toute la pile)</td></tr>
+              <tr><td>G</td><td>Basculer Survie / Créatif</td></tr>
+              <tr><td>F1 · F3 · N</td><td>Masquer l'interface · Débogage · Accélérer le temps</td></tr>
+            </table>
+          </div>
+          <div class="new-world">
+            <input id="seed-input" type="text" />
+            <button id="new-world-btn" class="btn btn-small"></button>
+          </div>
+        </section></div>
       </div>
     </div>
     <script type="module" src="/src/main.js"></script>
