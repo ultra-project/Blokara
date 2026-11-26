@@ -191,7 +191,7 @@ export class AudioEngine {
     const t = now + 0.004;
     let duration;
     try {
-      duration = recipe(ctx, out, t, params);
+      duration = recipe(ctx, out, t, params ?? NO_PARAMS); // les recettes lisent p.x sans tester null
     } catch (err) {
       console.error(`Son « ${name} » : erreur de synthèse`, err);
       return false;
@@ -216,3 +216,4 @@ export class AudioEngine {
 }
 
 const DEFAULT_BURST = [3, 0.06];
+const NO_PARAMS = Object.freeze({});

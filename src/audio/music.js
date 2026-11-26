@@ -273,7 +273,7 @@ export function scheduleEvent(ctx, out, t, e) {
  * Bus de la musique : signal direct + réverbération à convolution (réponse impulsionnelle
  * synthétique : bruit qui décroît et s'assombrit). Retourne { input, output }.
  */
-export function createMusicBus(ctx, { reverbSeconds = 3.2, wet = 0.55 } = {}) {
+export function createMusicBus(ctx, { reverbSeconds = 2.6, wet = 0.55 } = {}) {
   const input = ctx.createGain();
   const output = ctx.createGain();
   const length = Math.floor(ctx.sampleRate * reverbSeconds);
@@ -317,6 +317,15 @@ export class MusicDirector {
     this.bus = null;
     this.played = 0;
     this.scheduled = 0;
+    // Le bus (réverbération : ~20-40 ms de calcul bloquant) est préparé dès le démarrage du
+    // contexte, pendant le premier clic, plutôt qu'au lancement d'un morceau en plein jeu.
+    engine.onStart?.(() => this.ensureBus());
+  }
+
+  ensureBus() {
+    if (this.bus || !this.engine.ctx) return;
+    this.bus = createMusicBus(this.engine.ctx);
+    this.bus.output.connect(this.engine.bus('musique'));
   }
 
   /** Ambiance à jouer selon le contexte : sous terre > nuit > jour. */
@@ -330,10 +339,7 @@ export class MusicDirector {
     if (!this.engine.running) return null;
     const ctx = this.engine.ctx;
     this.stop(0.5);
-    if (!this.bus) {
-      this.bus = createMusicBus(ctx);
-      this.bus.output.connect(this.engine.bus('musique'));
-    }
+    this.ensureBus();
     // Chaque morceau a son propre gain : stop() peut ainsi le faire taire en fondu.
     this.pieceGain = ctx.createGain();
     this.pieceGain.connect(this.bus.input);

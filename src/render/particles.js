@@ -153,7 +153,9 @@ const FRAGMENT = /* glsl */ `
     } else if (vShape < 2.5) {
       // Cœur : courbe implicite (x² + y² − 1)³ − x² y³ < 0.
       vec2 h = vec2(p.x * 1.25, -p.y * 1.25 + 0.25);
-      float v = pow(h.x * h.x + h.y * h.y - 1.0, 3.0) - h.x * h.x * h.y * h.y * h.y;
+      // (pow() n'est pas défini en GLSL pour une base négative, c'est-à-dire à l'intérieur du cœur.)
+      float q = h.x * h.x + h.y * h.y - 1.0;
+      float v = q * q * q - h.x * h.x * h.y * h.y * h.y;
       if (v > 0.0) discard;
       rgb *= 0.8 + 0.4 * smoothstep(0.6, -0.4, p.y + p.x);
     } else if (vShape < 3.5) {
