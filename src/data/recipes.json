@@ -552,6 +552,16 @@
     "id": "planches_chene",
     "count": 4
    }
+  },
+  {
+   "ingredients": [
+    "lingot_fer",
+    "silex"
+   ],
+   "result": {
+    "id": "briquet",
+    "count": 1
+   }
   }
  ],
  "smelting": [

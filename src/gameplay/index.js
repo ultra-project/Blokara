@@ -4,3 +4,4 @@
 import './blocks-behaviors.js';   // formes, pose orientée, portes, trappes, échelles… (blocs non cubiques)
 import './simulation-hooks.js';   // liquides, gravité, cultures, lit (simulation du monde)
 import './saplings.js';           // pousses qui deviennent des arbres (biomes et structures)
+import './portal.js';              // portail de la Fournaise (allumage, extinction)

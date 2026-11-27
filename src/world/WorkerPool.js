@@ -1,6 +1,6 @@
 /** Petit pool de Web Workers avec file d'attente et promesses. */
 export class WorkerPool {
-  constructor(seed, size = Math.max(1, Math.min(4, (navigator.hardwareConcurrency || 4) - 1))) {
+  constructor(seed, size = Math.max(1, Math.min(4, (navigator.hardwareConcurrency || 4) - 1)), dimension = 'surface') {
     this.size = size;
     this.workers = [];
     this.idle = [];
@@ -11,7 +11,7 @@ export class WorkerPool {
     this.lightTimes = [];
     for (let i = 0; i < size; i++) {
       const w = new Worker(new URL('./chunkWorker.js', import.meta.url), { type: 'module' });
-      w.postMessage({ type: 'init', seed });
+      w.postMessage({ type: 'init', seed, dimension });
       w.onmessage = (e) => this.onResult(w, e.data);
       w.onerror = (e) => console.error('Erreur worker', e.message);
       this.workers.push(w);

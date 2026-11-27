@@ -226,6 +226,11 @@ export class Simulation {
 
   // --- Boucle ----------------------------------------------------------------------------------
 
+  /** Délai de la lave : 30 ticks en surface, 10 dans la Fournaise. */
+  lavaRate() {
+    return this.world.dimension?.fastLava ? 10 : LAVA_TICK_RATE;
+  }
+
   /**
    * Avance la simulation du temps écoulé depuis le dernier appel (ou de `dt` secondes).
    * Rend le nombre de ticks exécutés.
@@ -357,7 +362,7 @@ export class Simulation {
     this._has = false;
     const kind = KIND[num];
     if (kind === KIND_LAVA) { if (this.mixLava(x, y, z, num)) return; }
-    if (kind !== 0) this.scheduleTick(x, y, z, kind === KIND_GRAVITY ? GRAVITY_DELAY : kind === KIND_WATER ? WATER_TICK_RATE : LAVA_TICK_RATE);
+    if (kind !== 0) this.scheduleTick(x, y, z, kind === KIND_GRAVITY ? GRAVITY_DELAY : kind === KIND_WATER ? WATER_TICK_RATE : this.lavaRate());
     const world = this.world;
     for (let i = 0; i < 6; i++) {
       const nx = x + N6[i][0], ny = y + N6[i][1], nz = z + N6[i][2];
@@ -366,7 +371,7 @@ export class Simulation {
       const k = KIND[n];
       if (k === KIND_GRAVITY) this.scheduleTick(nx, ny, nz, GRAVITY_DELAY);
       else if (k === KIND_WATER) this.scheduleTick(nx, ny, nz, WATER_TICK_RATE);
-      else if (k === KIND_LAVA) { if (!this.mixLava(nx, ny, nz, n)) this.scheduleTick(nx, ny, nz, LAVA_TICK_RATE); }
+      else if (k === KIND_LAVA) { if (!this.mixLava(nx, ny, nz, n)) this.scheduleTick(nx, ny, nz, this.lavaRate()); }
       else neighborChanged({ world, x: nx, y: ny, z: nz, num: n, from: { x, y, z } });
     }
   }
@@ -411,7 +416,9 @@ export class Simulation {
   liquidTick(x, y, z, num, kind) {
     const world = this.world;
     const water = kind === KIND_WATER;
-    const drop = water ? 1 : 2;
+    // Fournaise : la lave coule loin (7 blocs) et vite comme l'eau (§9).
+    const fast = this.world.dimension?.fastLava;
+    const drop = water || fast ? 1 : 2;
     let level = LEVEL[num]; // 0 = source, 1..7 = courant, 8 = chute
 
     if (!SOURCE[num]) {

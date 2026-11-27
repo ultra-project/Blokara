@@ -181,7 +181,8 @@ const GLSL_BOOKS = /* glsl */ `
 `;
 
 export function createTerrainMaterial() {
-  const uniforms = { uTime: { value: 0 }, uDaylight: { value: 1 }, uSprites: { value: createSpriteAtlas() } };
+  const uniforms = { uTime: { value: 0 }, uDaylight: { value: 1 }, uSprites: { value: createSpriteAtlas() },
+    uAmbient: { value: new THREE.Color(0, 0, 0) }, uFogFloor: { value: 0.02 } };
   const material = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, metalness: 0 });
 
   // Ombres : même découpe que le terrain. Le maillage de chunk (Chunk.js) ne connaît pas
@@ -635,7 +636,7 @@ export function createTerrainMaterial() {
           reflectedLight.directSpecular *= sunMask;
           reflectedLight.indirectDiffuse *= skyC;
           reflectedLight.indirectSpecular *= skyC;
-          reflectedLight.indirectDiffuse += diffuseColor.rgb * (blockGlow(vLight, uDaylight) + LIGHT_FLOOR);
+          reflectedLight.indirectDiffuse += diffuseColor.rgb * (blockGlow(vLight, uDaylight) + LIGHT_FLOOR + uAmbient);
         }
       `)
       .replace('#include <fog_fragment>', /* glsl */ `
@@ -646,7 +647,7 @@ export function createTerrainMaterial() {
             float fogFactor = smoothstep(fogNear, fogFar, vFogDepth);
           #endif
           // Sous terre, le lointain se perd dans le noir, pas dans la couleur du ciel.
-          gl_FragColor.rgb = mix(gl_FragColor.rgb, fogColor * max(lightCurve(vLight.x), 0.02), fogFactor);
+          gl_FragColor.rgb = mix(gl_FragColor.rgb, fogColor * max(lightCurve(vLight.x), uFogFloor), fogFactor);
         #endif
       `);
   };

@@ -30,6 +30,10 @@ float fbm(vec2 p) {
 
 // Lumière du ciel / des blocs (niveaux 0..1 = 0..15 du moteur de lumière, voir world/light.js).
 export const GLSL_LIGHT = /* glsl */ `
+// Lumière ambiante propre à la dimension (0 en surface ; teinte rouge sourde dans la Fournaise,
+// qui n'a ni ciel ni jour : cahier des charges §10.1) et plancher du brouillard.
+uniform vec3 uAmbient;
+uniform float uFogFloor;
 // Minimum de lumière partout : les grottes sont très sombres, jamais totalement noires.
 const vec3 LIGHT_FLOOR = vec3(0.022, 0.024, 0.034);
 // Teinte chaude des torches et de la lave.

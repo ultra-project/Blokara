@@ -1491,6 +1491,69 @@
     "shape": "lump",
     "color": "#6ccf5a"
    }
+  },
+  {
+   "key": "briquet",
+   "kind": "igniter",
+   "stack": 1,
+   "icon": {
+    "shape": "flint_steel",
+    "color": "#c8ccd2"
+   },
+   "tool": {
+    "type": "briquet",
+    "level": 0,
+    "durability": 64,
+    "speed": 1,
+    "damage": 1,
+    "attackSpeed": 4
+   }
+  },
+  {
+   "key": "quartz_ardent",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "gem",
+    "color": "#ece4da"
+   }
+  },
+  {
+   "key": "pepite_or",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#f2cf3a"
+   }
+  },
+  {
+   "key": "verrue_ardente",
+   "kind": "seed",
+   "stack": 64,
+   "icon": {
+    "shape": "seeds",
+    "color": "#a01e22"
+   },
+   "plants": "culture_verrue_ardente"
+  },
+  {
+   "key": "brique_ardente",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "ingot",
+    "color": "#4a1e22"
+   }
+  },
+  {
+   "key": "fragment_scories",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#6a4a3e"
+   }
   }
  ]
 }

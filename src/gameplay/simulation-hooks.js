@@ -338,6 +338,12 @@ function monsterNear(entities, x, y, z) {
  */
 export function useBed({ world, player, x, y, z }) {
   const entities = player?.entities ?? context.entities;
+  // Dans la Fournaise, les lits explosent (cahier des charges §3.6).
+  if (world?.dimension?.bedsExplode) {
+    if (entities?.explode) entities.explode(x + 0.5, y + 0.5, z + 0.5, 5, { source: 'lit', breakBlocks: true });
+    else world.setBlock(x, y, z, 0);
+    return 'explode';
+  }
   const cycle = context.cycle;
   if (cycle && canSleepAt(dayTicks(cycle)) && monsterNear(entities, x + 0.5, y, z + 0.5)) {
     say('sleep.monsters', 'Tu ne peux pas dormir : des monstres rôdent');

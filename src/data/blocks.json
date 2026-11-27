@@ -5069,6 +5069,710 @@
    },
    "collision": false,
    "noItem": true
+  },
+  {
+   "id": "blokara:portail_fournaise",
+   "key": "portail_fournaise",
+   "pattern": "portal",
+   "layer": "translucent",
+   "hardness": -1,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 11,
+   "gravity": false,
+   "colors": {
+    "top": "#7a2cc8",
+    "side": "#7a2cc8",
+    "bottom": "#6b27b0"
+   },
+   "model": "portal",
+   "states": {
+    "axis": [
+     "x",
+     "z"
+    ]
+   },
+   "collision": false,
+   "noItem": true
+  },
+  {
+   "id": "blokara:roche_ardente",
+   "key": "roche_ardente",
+   "pattern": "netherrack",
+   "layer": "opaque",
+   "hardness": 0.4,
+   "resistance": 0.4,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e2a26",
+    "side": "#6e2a26",
+    "bottom": "#612521"
+   }
+  },
+  {
+   "id": "blokara:sable_ames",
+   "key": "sable_ames",
+   "pattern": "soul_sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#54402f",
+    "side": "#54402f",
+    "bottom": "#4a3829"
+   },
+   "slowdown": 0.4
+  },
+  {
+   "id": "blokara:terre_ames",
+   "key": "terre_ames",
+   "pattern": "soul_soil",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a3a2c",
+    "side": "#4a3a2c",
+    "bottom": "#413327"
+   }
+  },
+  {
+   "id": "blokara:minerai_quartz_ardent",
+   "key": "minerai_quartz_ardent",
+   "pattern": "ore_nether",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#ece4da",
+    "side": "#ece4da",
+    "bottom": "#d0c9c0"
+   }
+  },
+  {
+   "id": "blokara:minerai_or_ardent",
+   "key": "minerai_or_ardent",
+   "pattern": "ore_nether",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f2cf3a",
+    "side": "#f2cf3a",
+    "bottom": "#d5b633"
+   }
+  },
+  {
+   "id": "blokara:scories_anciennes",
+   "key": "scories_anciennes",
+   "pattern": "ancient_debris",
+   "layer": "opaque",
+   "hardness": 30,
+   "resistance": 1200,
+   "tool": "pioche",
+   "toolLevel": "diamant",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6a4a3e",
+    "side": "#5a3e34",
+    "bottom": "#4f372e"
+   }
+  },
+  {
+   "id": "blokara:basalte",
+   "key": "basalte",
+   "pattern": "basalt",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4c4c52",
+    "side": "#55555c",
+    "bottom": "#4b4b51"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:basalte_poli",
+   "key": "basalte_poli",
+   "pattern": "basalt",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5c5c62",
+    "side": "#626268",
+    "bottom": "#56565c"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:pierre_noire",
+   "key": "pierre_noire",
+   "pattern": "blackstone",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c2629",
+    "side": "#2c2629",
+    "bottom": "#272124"
+   }
+  },
+  {
+   "id": "blokara:pierre_noire_polie",
+   "key": "pierre_noire_polie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#363034",
+    "side": "#363034",
+    "bottom": "#302a2e"
+   }
+  },
+  {
+   "id": "blokara:briques_pierre_noire",
+   "key": "briques_pierre_noire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#302a2e",
+    "side": "#302a2e",
+    "bottom": "#2a2528"
+   }
+  },
+  {
+   "id": "blokara:pierre_noire_doree",
+   "key": "pierre_noire_doree",
+   "pattern": "blackstone_gilded",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c2629",
+    "side": "#2c2629",
+    "bottom": "#272124"
+   }
+  },
+  {
+   "id": "blokara:champylium_carmin",
+   "key": "champylium_carmin",
+   "pattern": "nylium",
+   "layer": "opaque",
+   "hardness": 0.4,
+   "resistance": 0.4,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a2026",
+    "side": "#6e2a26",
+    "bottom": "#612521"
+   }
+  },
+  {
+   "id": "blokara:champylium_biscornu",
+   "key": "champylium_biscornu",
+   "pattern": "nylium",
+   "layer": "opaque",
+   "hardness": 0.4,
+   "resistance": 0.4,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1f8a7e",
+    "side": "#6e2a26",
+    "bottom": "#612521"
+   }
+  },
+  {
+   "id": "blokara:tige_carmin",
+   "key": "tige_carmin",
+   "pattern": "stem",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6a3448",
+    "side": "#7a2a3c",
+    "bottom": "#6b2535"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:tige_biscornue",
+   "key": "tige_biscornue",
+   "pattern": "stem",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2a5e5a",
+    "side": "#3a3a52",
+    "bottom": "#333348"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:planches_carmin",
+   "key": "planches_carmin",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e3448",
+    "side": "#6e3448",
+    "bottom": "#612e3f"
+   }
+  },
+  {
+   "id": "blokara:planches_biscornues",
+   "key": "planches_biscornues",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c6e66",
+    "side": "#2c6e66",
+    "bottom": "#27615a"
+   }
+  },
+  {
+   "id": "blokara:bloc_verrue_ardente",
+   "key": "bloc_verrue_ardente",
+   "pattern": "wart",
+   "layer": "opaque",
+   "hardness": 1,
+   "resistance": 1,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a0e10",
+    "side": "#7a0e10",
+    "bottom": "#6b0c0e"
+   }
+  },
+  {
+   "id": "blokara:bloc_verrue_biscornue",
+   "key": "bloc_verrue_biscornue",
+   "pattern": "wart",
+   "layer": "opaque",
+   "hardness": 1,
+   "resistance": 1,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#127a72",
+    "side": "#127a72",
+    "bottom": "#106b64"
+   }
+  },
+  {
+   "id": "blokara:lumichampi",
+   "key": "lumichampi",
+   "pattern": "shroomlight",
+   "layer": "opaque",
+   "hardness": 1,
+   "resistance": 1,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#f0a048",
+    "side": "#f0a048",
+    "bottom": "#d38d3f"
+   }
+  },
+  {
+   "id": "blokara:champignon_carmin",
+   "key": "champignon_carmin",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b02a2a",
+    "side": "#b02a2a",
+    "bottom": "#9b2525"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:champignon_biscornu",
+   "key": "champignon_biscornu",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1f9a8a",
+    "side": "#1f9a8a",
+    "bottom": "#1b8879"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:racines_carmin",
+   "key": "racines_carmin",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a02a3a",
+    "side": "#a02a3a",
+    "bottom": "#8d2533"
+   },
+   "model": "cross",
+   "collision": false,
+   "replaceable": true
+  },
+  {
+   "id": "blokara:racines_biscornues",
+   "key": "racines_biscornues",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1a9a8a",
+    "side": "#1a9a8a",
+    "bottom": "#178879"
+   },
+   "model": "cross",
+   "collision": false,
+   "replaceable": true
+  },
+  {
+   "id": "blokara:culture_verrue_ardente",
+   "key": "culture_verrue_ardente",
+   "pattern": "crop",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a01e22",
+    "side": "#a01e22",
+    "bottom": "#8d1a1e"
+   },
+   "model": "crop",
+   "states": {
+    "age": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "collision": false,
+   "noItem": true
+  },
+  {
+   "id": "blokara:briques_ardentes",
+   "key": "briques_ardentes",
+   "pattern": "nether_bricks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a1a1e",
+    "side": "#3a1a1e",
+    "bottom": "#33171a"
+   }
+  },
+  {
+   "id": "blokara:escaliers_briques_ardentes",
+   "key": "escaliers_briques_ardentes",
+   "pattern": "nether_bricks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a1a1e",
+    "side": "#3a1a1e",
+    "bottom": "#33171a"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_briques_ardentes",
+   "key": "dalle_briques_ardentes",
+   "pattern": "nether_bricks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a1a1e",
+    "side": "#3a1a1e",
+    "bottom": "#33171a"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:barriere_briques_ardentes",
+   "key": "barriere_briques_ardentes",
+   "pattern": "nether_bricks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a1a1e",
+    "side": "#3a1a1e",
+    "bottom": "#33171a"
+   },
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bloc_quartz",
+   "key": "bloc_quartz",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#ece6dc",
+    "side": "#ece6dc",
+    "bottom": "#d0cac2"
+   }
+  },
+  {
+   "id": "blokara:obsidienne_pleureuse",
+   "key": "obsidienne_pleureuse",
+   "pattern": "obsidian",
+   "layer": "opaque",
+   "hardness": 50,
+   "resistance": 1200,
+   "tool": "pioche",
+   "toolLevel": "diamant",
+   "light": 10,
+   "gravity": false,
+   "colors": {
+    "top": "#1e0e30",
+    "side": "#1e0e30",
+    "bottom": "#1a0c2a"
+   }
+  },
+  {
+   "id": "blokara:feu",
+   "key": "feu",
+   "pattern": "fire",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#ff9a2a",
+    "side": "#ff9a2a",
+    "bottom": "#e08825"
+   },
+   "model": "cross",
+   "collision": false,
+   "noItem": true,
+   "damage": 1,
+   "replaceable": true
+  },
+  {
+   "id": "blokara:feu_ames",
+   "key": "feu_ames",
+   "pattern": "fire",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 10,
+   "gravity": false,
+   "colors": {
+    "top": "#5ad8e8",
+    "side": "#5ad8e8",
+    "bottom": "#4fbecc"
+   },
+   "model": "cross",
+   "collision": false,
+   "noItem": true,
+   "damage": 2,
+   "replaceable": true
   }
  ]
 }

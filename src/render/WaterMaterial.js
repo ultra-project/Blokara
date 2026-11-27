@@ -15,6 +15,8 @@ export function createWaterMaterial() {
       uSunColor: { value: new THREE.Color(1, 1, 1) },
       uSkyColor: { value: new THREE.Color(0x87b7e8) },
       uDaylight: { value: 1 },
+      uAmbient: { value: new THREE.Color(0, 0, 0) },
+      uFogFloor: { value: 0.02 },
     },
   ]);
 
@@ -81,7 +83,7 @@ export function createWaterMaterial() {
         // Reflet du ciel + éclat du soleil (Blinn-Phong).
         // Lumière du ciel et des blocs au sommet : une nappe souterraine reste sombre.
         float skyC = lightCurve(vLight.x);
-        vec3 glow = blockGlow(vLight, uDaylight) + LIGHT_FLOOR;
+        vec3 glow = blockGlow(vLight, uDaylight) + LIGHT_FLOOR + uAmbient;
         base = base * skyC + mix(deep, shallow, 0.5) * glow;
         vec3 color = mix(base, uSkyColor * (0.35 + 0.45 * uDaylight) * skyC, fresnel * 0.55);
         vec3 H = normalize(uSunDir + V);
@@ -96,7 +98,7 @@ export function createWaterMaterial() {
         gl_FragColor = vec4(color, alpha);
         #ifdef USE_FOG
           float fogFactor = smoothstep(fogNear, fogFar, vFogDepth);
-          gl_FragColor.rgb = mix(gl_FragColor.rgb, fogColor * max(skyC, 0.02), fogFactor);
+          gl_FragColor.rgb = mix(gl_FragColor.rgb, fogColor * max(skyC, uFogFloor), fogFactor);
         #endif
       }
     `,

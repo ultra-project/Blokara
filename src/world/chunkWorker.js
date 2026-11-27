@@ -1,5 +1,5 @@
 // Web Worker : génération de terrain et maillage hors du fil principal (cahier des charges §2.8).
-import { TerrainGenerator } from './TerrainGenerator.js';
+import { createGenerator } from './dimensions.js';
 import { buildChunkMesh, transferList } from './mesher.js';
 import { computeChunkLight } from './light.js';
 import { CHUNK_SIZE, CHUNK_HEIGHT } from './constants.js';
@@ -9,7 +9,7 @@ let generator = null;
 self.onmessage = (e) => {
   const msg = e.data;
   if (msg.type === 'init') {
-    generator = new TerrainGenerator(msg.seed);
+    generator = createGenerator(msg.dimension ?? 'surface', msg.seed);
     return;
   }
   if (msg.type === 'generate') {

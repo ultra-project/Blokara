@@ -233,6 +233,7 @@ export class Player {
 
   step(dt) {
     this.clock += dt;
+    this.stepDt = dt;
     if (this.dead) { this.updateCamera(); return; }
 
     if (this.frozen) {
@@ -258,6 +259,19 @@ export class Player {
     const { x, y, z } = this.position;
     const bx = Math.floor(x), bz = Math.floor(z);
     const feet = this.world.getBlock(bx, Math.floor(y + 0.3), bz);
+    // Portail : rester dedans 4 s (instantané en Créatif) déclenche le voyage. Après une arrivée,
+    // il faut d'abord en sortir.
+    const inPortal = BLOCK_DEFS[feet]?.key === 'portail_fournaise'
+      || BLOCK_DEFS[this.world.getBlock(bx, Math.floor(y + 1.2), bz)]?.key === 'portail_fournaise';
+    if (!inPortal) { this.portalTime = 0; this.portalCooldown = false; }
+    else if (!this.portalCooldown) {
+      this.portalTime = (this.portalTime ?? 0) + (this.stepDt ?? 0.05);
+      if (this.portalTime >= (this.creative ? 0.5 : 4)) {
+        this.portalTime = 0;
+        this.portalCooldown = true;
+        this.onPortal?.();
+      }
+    }
     const eyes = this.world.getBlock(bx, Math.floor(y + this.eyeHeight), bz);
     this.inLiquid = isLiquid(feet);
     this.inWater = feet === BLOCK.EAU || eyes === BLOCK.EAU;
@@ -680,6 +694,13 @@ export class Player {
    * la source d'eau ou de lave visée. Les liquides ne s'écoulent pas encore.
    */
   useBucket(item) {
+    // Dans la Fournaise, l'eau s'évapore aussitôt (cahier des charges §3.6).
+    if (item.places === 'eau' && this.world.dimension?.waterEvaporates && this.target) {
+      const p = this.target.pos.clone().add(this.target.normal);
+      events.emit('water:evaporate', { x: p.x + 0.5, y: p.y + 0.5, z: p.z + 0.5 });
+      if (!this.creative) this.inventory.set(this.selected, { id: 'seau', count: 1 });
+      return;
+    }
     if (item.places) {
       const tg = this.target;
       if (!tg) return;

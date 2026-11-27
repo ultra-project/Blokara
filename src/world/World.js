@@ -1,5 +1,5 @@
 import { Chunk } from './Chunk.js';
-import { TerrainGenerator } from './TerrainGenerator.js';
+import { getDimension, createGenerator } from './dimensions.js';
 import { WorkerPool } from './WorkerPool.js';
 import { PAD, paddedIndex } from './mesher.js';
 import { LightEngine, OPACITY, EMISSION, EDGE_XM, EDGE_XP, EDGE_ZM, EDGE_ZP } from './light.js';
@@ -30,14 +30,16 @@ export class World {
   /**
    * `pool` et `materials` peuvent être fournis (tests sans navigateur : pas de workers ni de shaders).
    */
-  constructor(scene, { seed, renderDistance, storage, savedChunks, pool, materials }) {
+  constructor(scene, { seed, renderDistance, storage, savedChunks, pool, materials, dimension = 'surface' }) {
     this.scene = scene;
     this.seed = seed;
     this.renderDistance = renderDistance;
     this.storage = storage;
     this.savedChunks = savedChunks ?? new Set(); // chunks présents sur disque
-    this.generator = new TerrainGenerator(seed); // fil principal : hauteurs et biomes seulement
-    this.pool = pool ?? new WorkerPool(seed);
+    this.dimension = getDimension(dimension);
+    // Fil principal : hauteurs et biomes seulement (la génération se fait dans les workers).
+    this.generator = createGenerator(this.dimension.id, seed);
+    this.pool = pool ?? new WorkerPool(seed, undefined, this.dimension.id);
     this.chunks = new Map();
     this.unsaved = new Map(); // chunks modifiés pas encore écrits (y compris déchargés)
     this.materials = materials ?? { solid: createTerrainMaterial(), water: createWaterMaterial() };
