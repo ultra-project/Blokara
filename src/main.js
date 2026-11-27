@@ -19,8 +19,13 @@ import { events } from './events.js';
 import { initAudioAndParticles } from './audio/index.js';
 import { t, blockName } from './i18n.js';
 
-import { BIOME_NAMES_FR as BIOME_NAMES } from './world/TerrainGenerator.js';
-import { LOOT_TABLES } from './world/structures/index.js';
+import { BIOME_NAMES_FR as SURFACE_BIOME_NAMES } from './world/TerrainGenerator.js';
+import { LOOT_TABLES as SURFACE_LOOT_TABLES } from './world/structures/index.js';
+import { NETHER_BIOME_NAMES_FR } from './world/NetherGenerator.js';
+import { NETHER_LOOT_TABLES } from './world/structures/nether/index.js';
+// Noms des biomes (F3) et butin des coffres de structure, toutes dimensions confondues.
+const BIOME_NAMES = { ...SURFACE_BIOME_NAMES, ...NETHER_BIOME_NAMES_FR };
+const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...NETHER_LOOT_TABLES };
 import { mulberry32 } from './world/noise.js';
 import { DIMENSIONS, getDimension } from './world/dimensions.js';
 import { BLOCK } from './world/blocks.js';
