@@ -279,6 +279,9 @@ export class Player {
     this.headInWater = eyes === BLOCK.EAU;
     this.headInLava = eyes === BLOCK.LAVE;
     this.headInSolid = isSolid(eyes) && BLOCK_DEFS[eyes].layer === 'opaque';
+    // Feu (et feu des âmes) : on prend feu en le traversant.
+    this.inFire = !BLOCK_DEFS[feet]?.solid && BLOCK_DEFS[feet]?.damage > 0 && BLOCK_DEFS[feet].pattern === 'fire'
+      || BLOCK_DEFS[eyes]?.pattern === 'fire';
   }
 
   applyInput(dt) {
@@ -305,6 +308,9 @@ export class Player {
 
     const feetDef = BLOCK_DEFS[this.world.getBlock(Math.floor(this.position.x), Math.floor(this.position.y + 0.1), Math.floor(this.position.z))];
     if (feetDef?.slowdown) move.multiplyScalar(feetDef.slowdown);
+    // Sable des âmes : ralentit quand on marche dessus.
+    const underDef = BLOCK_DEFS[this.blockUnderFeet()];
+    if (this.onGround && underDef?.slowdown && underDef.solid) move.multiplyScalar(underDef.slowdown);
     const groundDef = BLOCK_DEFS[this.blockUnderFeet()];
     const slippery = this.onGround && groundDef?.slipperiness;
     const control = this.flying ? 10 : slippery ? 2.5 : this.onGround ? 20 : this.inLiquid ? 8 : 5;
@@ -840,6 +846,7 @@ export class Player {
       headInWater: this.headInWater,
       inWater: this.inWater,
       inLava: this.inLava,
+      inFire: this.inFire,
       inSolid: this.headInSolid,
       belowVoid: this.position.y < MIN_Y - 2,
     });

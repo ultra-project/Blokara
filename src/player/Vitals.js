@@ -123,6 +123,7 @@ export class Vitals {
     }
 
     // Lave : 4 PV / 0,5 s, puis le joueur brûle 1 PV/s pendant quelques secondes.
+    if (env.inFire && !env.inLava) this.fire = Math.max(this.fire, 8);
     if (env.inLava) {
       this.fire = 8;
       t.lava += dt;

@@ -213,6 +213,7 @@ export const NETHER_SPAWNS = {
 export const STRUCTURE_SPAWNS = {
   citadelle: [['flambeur', 10], ['squelette_fletri', 8], ['cube_magma', 3]],
   bastion: [['groinard', 20], ['sanglier_ardent', 3]],
+  vestige_bastion: [['groinard', 20], ['sanglier_ardent', 3]], // nom renvoyé par le générateur
   ruines_portail: [],
 };
 /** Probabilité, par tentative, de chercher plutôt un arpenteur sur la lave. */
