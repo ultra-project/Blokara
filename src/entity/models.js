@@ -843,7 +843,7 @@ function biped({ legH, legW, torso, armW, armL, head, legPaint, torsoPaint, armP
   if (ingot) {
     parts.push({
       name: 'ingot', parent: 'armL', size: [0.1, 0.07, 0.18], pivot: [0, -armL + 0.08, 0.06],
-      paint: (p) => (p.face === 'py' ? glow(0xffe680, 0.9) : rgb(0xd8a828)),
+      paint: (p) => (p.face === 'py' ? glow(0xffe680, 0.95) : glow(0xd8a828, 0.85)),
     });
   }
   parts.push(...extras);
@@ -1045,17 +1045,21 @@ function flambeur() {
 
 function cube_magma() {
   const crust = rgb(0x3a2220), crustLight = rgb(0x5a3428), seam = [255, 120, 30, 1], hot = [255, 196, 80, 1];
-  const slab = (seed) => (p) => {
-    const n = vnoise(p.mx * 4, p.my * 4, p.mz * 4, seed);
-    if (p.face === 'py' || p.face === 'ny') return n > 0.5 ? seam : hot;  // faces internes incandescentes
-    if (Math.abs(n - 0.5) < 0.05) return seam;
-    return n > 0.62 ? crustLight : crust;
+  // Une tranche : croûte sombre, bords incandescents (la fente entre deux tranches), quelques braises ;
+  // ses faces internes (dessus et dessous, sauf en haut et en bas du cube) sont en fusion.
+  const slab = (k) => (p) => {
+    const inner = (p.face === 'py' && k < 3) || (p.face === 'ny' && k > 0);
+    if (inner) return hash(p.i, p.j, k, 357) > 0.5 ? seam : hot;
+    if (p.face !== 'py' && p.face !== 'ny' && p.j === p.H - 1 && k > 0 && hash(p.i, k, 1, 359) > 0.25) return seam;
+    const h = hash(p.i, p.j, p.face.charCodeAt(1) + k * 7, 355);
+    if (h > 0.96) return seam;                                           // braises
+    return vnoise(p.mx * 6, p.my * 6, p.mz * 6, 353 + k) > 0.58 ? crustLight : crust;
   };
   const parts = [
     { name: 'core', size: [1.3, 1.6, 1.3], pivot: [0, 1.0, 0], paint: (p) => (vnoise(p.mx * 3, p.my * 3, p.mz * 3, 351) > 0.5 ? hot : seam) },
   ];
   for (let k = 0; k < 4; k++) {
-    parts.push({ name: `slab${k}`, size: [2.0, 0.5, 2.0], pivot: [0, 0.25 + k * 0.5, 0], paint: slab(353 + k) });
+    parts.push({ name: `slab${k}`, size: [2.0, 0.5, 2.0], pivot: [0, 0.25 + k * 0.5, 0], paint: slab(k) });
   }
   parts.push(
     { name: 'eyeL', geo: 'eye', size: [0.34, 0.2, 0.06], pivot: [0.42, 1.38, 1.02], paint: (p) => (p.i === 0 && p.j === 0 ? [255, 255, 220, 1] : [255, 200, 60, 1]) },
@@ -1103,7 +1107,7 @@ function spectre() {
 }
 
 function arpenteur() {
-  const red = rgb(0xb0342c), redDark = rgb(0x7a1e1e), lip = rgb(0x4a1214), eye = [255, 220, 120, 1];
+  const red = rgb(0xd8483a), redDark = rgb(0x9e2c28), lip = rgb(0x4a1214), eye = [255, 220, 120, 1];
   const parts = [
     {
       name: 'body', size: [0.9, 0.66, 0.84], pivot: [0, 1.24, 0],
@@ -1385,7 +1389,7 @@ export function animateModel(model, s) {
       P.armR.rotation.x = fwd * 0.5 + swing * 0.6 - hit * 1.5;
       P.armR.rotation.z = hit * 0.25;
       if (P.ingot) P.ingot.scale.setScalar(barter > 0 ? 1 : 0.001);
-      if (barter > 0 && P.head) P.head.rotation.x += 0.55 + Math.sin(s.time * 3) * 0.08;
+      if (barter > 0 && P.head) P.head.rotation.x += Math.sin(s.time * 3) * 0.08; // il retourne le lingot du regard
       P.torso.rotation.z = Math.sin(s.walk) * 0.04 * s.amount;
       if (P.braid) P.braid.rotation.x = P.braid.userData.rest[0] + Math.abs(swing) * 0.4 + Math.sin(s.time * 1.5) * 0.05;
       if (P.sashEnd) P.sashEnd.rotation.x = P.sashEnd.userData.rest[0] - Math.abs(swing) * 0.4;

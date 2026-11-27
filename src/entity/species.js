@@ -31,6 +31,7 @@
 //   lavaWalker                  arpenteur : marche à la surface de la lave, frissonne hors de la lave
 //   blockLightMax               n'apparaît pas si la lumière de bloc dépasse cette valeur
 //   avoids                      clé du bloc qu'elle fuit (sanglier : champylium biscornu)
+//   followRange                 portée de repérage propre à l'espèce (spectre : 48 blocs)
 export const SPECIES = {
   // --- Passives -------------------------------------------------------------------------------
   vache: { hp: 10, width: 0.9, height: 1.4, speed: 1.3, runSpeed: 3.0, eye: 1.25, grazes: true, food: 'ble' },
@@ -105,7 +106,7 @@ export const SPECIES = {
   },
   spectre: {
     hp: 10, width: 3.6, height: 3.6, hostile: true, speed: 1.0, runSpeed: 2.0, eye: 2.0, nether: true, fireImmune: true,
-    ghast: true, flySpeed: 1.6, attackInterval: 3.0, safeFall: Infinity, blockLightMax: 11,
+    ghast: true, flySpeed: 1.6, attackInterval: 3.0, safeFall: Infinity, blockLightMax: 11, followRange: 48,
   },
   arpenteur: {
     hp: 20, width: 0.9, height: 1.7, speed: 1.3, runSpeed: 3.0, eye: 1.5, nether: true, fireImmune: true,

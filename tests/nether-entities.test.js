@@ -105,6 +105,8 @@ test('Fournaise : chaque créature s\'instancie, avec un modèle animable et un 
 });
 
 test('Fournaise : butins, objets nouveaux, troc et recettes', () => {
+  assert.ok(getItem(SPECIES.sanglier_ardent.food) && getItem(SPECIES.arpenteur.food), 'nourritures d\'élevage connues');
+  assert.equal(SPECIES.sanglier_ardent.food, 'champignon_carmin');
   for (const id of ['baton_flambeur', 'poudre_flambeur', 'creme_magma', 'larme_spectre', 'crane_fletri']) {
     assert.ok(getItem(id), id);
     assert.ok(fr[`item.${id}`] && en[`item.${id}`], `nom de ${id}`);

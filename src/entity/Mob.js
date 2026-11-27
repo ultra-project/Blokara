@@ -25,8 +25,9 @@ const AMBIENT_RANGE2 = 32 * 32; // cris spontanés : seulement près du joueur
 
 let nextId = 1;
 const HURT_TINT = new THREE.Color(1, 0.32, 0.28);
-const COLD_TINT = new THREE.Color(0.62, 0.55, 0.95); // arpenteur transi, hors de la lave
-const NETHER_MIN_LIGHT = 0.42; // la Fournaise baigne dans une lueur rouge : pas de créature noire
+const COLD_TINT = new THREE.Color(0.78, 0.72, 1.0); // arpenteur transi, hors de la lave
+const NETHER_MIN_LIGHT = 0.72; // la Fournaise baigne dans une lueur rouge : pas de créature noire
+const NETHER_GLOW = 2.3;       // ni soleil ni lune : la lueur propre des créatures y est renforcée
 const FIRE_TINT = new THREE.Color(1, 0.62, 0.35);
 
 function buildGoals(m) {
@@ -794,16 +795,19 @@ export class Mob {
     c.setScalar(0.22 + 0.9 * this.shownLight);
     if (this.flash > 0 || this.dead) c.multiply(HURT_TINT).multiplyScalar(1.25);
     else if (this.fireTime > 0) c.lerp(FIRE_TINT, 0.5 + Math.sin(time * 20 + this.id) * 0.15);
+    let glow = this.ctx?.inNether ? NETHER_GLOW : 1;
     if (s.explodes) {
       const f = this.fuse / (s.fuse * 20);
       const pulse = f > 0 ? f * (0.5 + 0.5 * Math.sin(f * f * 40)) : 0;
-      model.material.emissiveIntensity = model.emissiveBase * (1 + pulse * 5);
+      glow *= 1 + pulse * 5;
     }
     if (s.hovers || s.ghast) {
       // Le flambeur s'embrase et le spectre rougeoie avant de tirer.
       const k = Math.min(1, this.chargeTicks / 20);
-      model.material.emissiveIntensity = model.emissiveBase * (1 + k * (s.hovers ? 1.5 : 0.8) + (s.hovers ? Math.sin(time * 9 + this.id) * 0.15 : 0));
+      glow *= 1 + k * (s.hovers ? 1.5 : 0.8) + (s.hovers ? Math.sin(time * 9 + this.id) * 0.15 : 0);
     }
+    model.material.emissiveIntensity = model.emissiveBase * glow;
+    if (model.shell) model.shell.emissiveIntensity = model.emissiveBase * glow;
     if (this.cold && !this.dead && this.flash <= 0) c.multiply(COLD_TINT);
     if (model.shell) model.shell.color.copy(c);
     this.renderFlames(time);
