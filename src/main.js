@@ -22,6 +22,9 @@ import { t, blockName } from './i18n.js';
 import { BIOME_NAMES_FR as BIOME_NAMES } from './world/TerrainGenerator.js';
 import { LOOT_TABLES } from './world/structures/index.js';
 import { mulberry32 } from './world/noise.js';
+import { DIMENSIONS, getDimension } from './world/dimensions.js';
+import { BLOCK } from './world/blocks.js';
+import { findNearbyPortal, findPortalSite, buildPortal } from './gameplay/portal.js';
 const OLD_BIOME_NAMES = {
   ocean: 'Océan', plage: 'Plage', plaines: 'Plaines', foret: 'Forêt', desert: 'Désert',
   plaines_enneigees: 'Plaines enneigées', montagnes: 'Montagnes',
@@ -47,6 +50,16 @@ if (storage) {
 }
 const seed = meta?.seed ?? parseSeed(params.get('seed')) ?? Math.floor(Math.random() * 2 ** 31);
 
+// --- Dimension courante (§3.6) ----------------------------------------------
+// La surface garde la sauvegarde principale ; chaque autre dimension a ses chunks à part.
+// Les données propres à une dimension (coffres, créatures, simulation) sont dans meta.dims.
+const dimensionId = meta?.dimension ?? 'surface';
+const dimension = getDimension(dimensionId);
+const chunkStorage = dimensionId === 'surface' || !storage ? storage : await WorldStorage.open(`${worldName}::${dimensionId}`);
+let dimChunks = savedChunks;
+if (chunkStorage && chunkStorage !== storage) dimChunks = await chunkStorage.listChunks();
+const dimMeta = meta?.dims?.[dimensionId] ?? (dimensionId === 'surface' ? meta : null) ?? {};
+
 // --- Rendu -------------------------------------------------------------------
 const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
@@ -71,7 +84,7 @@ scene.add(clouds.mesh);
 const postfx = new PostFX(renderer, scene, camera);
 
 // --- Monde & joueur ----------------------------------------------------------
-const world = new World(scene, { seed, renderDistance, storage, savedChunks });
+const world = new World(scene, { seed, renderDistance, storage: chunkStorage, savedChunks: dimChunks, dimension: dimensionId });
 const player = new Player(camera, world, renderer.domElement);
 scene.add(player.highlight, player.crack);
 if (meta?.player) player.restore(meta.player);
@@ -79,8 +92,43 @@ else {
   const s = findSpawn(world.generator);
   player.spawnAt(s.x + 0.5, s.z + 0.5);
 }
+// Arrivée après un voyage : on charge d'abord les chunks autour du point d'arrivée, puis on place
+// le joueur (portail existant, nouveau portail, point de réapparition…) avant qu'il ne bouge.
+let arrival = meta?.arrival ?? null;
+if (arrival) {
+  if (arrival.spawn) {
+    const s = findSpawn(world.generator);
+    arrival = { x: s.x + 0.5, z: s.z + 0.5, spawn: true };
+  }
+  player.position.set(arrival.x, arrival.y ?? 64, arrival.z);
+  player.velocity.set(0, 0, 0);
+  player.frozen = true;
+}
+
+function completeArrival() {
+  const a = arrival;
+  arrival = null;
+  const { minY, maxY } = dimension;
+  if (a.exact) { player.spawnAt(a.x, a.z, a.y); return; }
+  if (a.spawn) { player.spawnAt(a.x, a.z); return; }
+  // Portail : un portail existant à proximité, sinon on en construit un.
+  const radius = dimensionId === 'fournaise' ? 16 : 32;
+  const found = findNearbyPortal(world, a.x, a.z, radius, minY, maxY);
+  let spot;
+  if (found) spot = found;
+  else {
+    const site = findPortalSite(world, Math.floor(a.x), Math.floor(a.z), minY, maxY, 16);
+    const y = site ? site.y : dimensionId === 'fournaise' ? 70 : world.getSurfaceHeight(Math.floor(a.x), Math.floor(a.z));
+    const x = site ? site.x : Math.floor(a.x), z = site ? site.z : Math.floor(a.z);
+    buildPortal(world, x, y, z, 'x');
+    spot = { x, y, z };
+  }
+  player.spawnAt(spot.x + 0.5, spot.z + 0.5, spot.y);
+  player.yaw = 0;
+  player.portalCooldown = true; // il faut sortir du portail avant de pouvoir repartir
+}
 const blockEntities = new BlockEntities();
-blockEntities.restore(meta?.blockEntities);
+blockEntities.restore(dimMeta.blockEntities);
 player.blockEntities = blockEntities;
 // Coffres des villages, mines et donjons : remplis à la première ouverture, tirage déterministe
 // par position (le même monde donne le même butin).
@@ -102,18 +150,30 @@ blockEntities.onCreate = (be, x, y, z) => {
     if (!be.slots[slot]) be.slots[slot] = { id: e.item, count };
   }
 };
+// Ambiance de la dimension : ciel, nuages, ombres, lumière ambiante des shaders.
+if (!dimension.hasSky) {
+  sky.mesh.visible = false;
+  clouds.mesh.visible = false;
+  cycle.sun.castShadow = false;
+  scene.background = new THREE.Color(dimension.fogColor);
+}
+for (const m of [world.materials.solid, world.materials.water]) {
+  const u = m.userData.uniforms;
+  u.uAmbient?.value.setRGB(...dimension.ambient);
+  if (u.uFogFloor) u.uFogFloor.value = dimension.fogFloor;
+}
 const hud = new Hud(player);
 
 // Créatures et objets au sol (§8) : le joueur s'en sert pour lâcher des objets et frapper.
 const entities = new EntityManager({ scene, world, player, cycle });
 // Sons, musique et particules (branchement provisoire) : abonnés au bus d'événements.
 const fx = initAudioAndParticles({ events, scene, camera, player, cycle, world });
-if (meta?.entities) entities.restore(meta.entities);
+if (dimMeta.entities) entities.restore(dimMeta.entities);
 player.entities = entities;
 // Simulation du monde : le lit a besoin de l'heure et de l'écran, les blocs détruits par l'eau ou
 // le sable lâchent leur butin, les écoulements en cours reprennent après un chargement.
 setSimulationContext({ world, cycle, hud, entities, player, t });
-world.simulation.restore(meta?.simulation);
+world.simulation.restore(dimMeta.simulation);
 const screen = new InventoryScreen(player);
 player.onOpenScreen = (kind, be) => screen.open(kind, be);
 screen.onClose = () => { if (!player.dead) player.lock(); };
@@ -142,6 +202,14 @@ player.onDeath = (cause) => {
   document.exitPointerLock();
 };
 document.getElementById('respawn-btn').addEventListener('click', () => {
+  // On réapparaît toujours en surface (point de réapparition ou point de départ).
+  if (dimensionId !== 'surface') {
+    player.vitals.reset();
+    player.dead = false;
+    const sp = player.spawnPoint;
+    travel('surface', sp ? { x: sp.x, y: sp.y, z: sp.z, exact: true } : { spawn: true });
+    return;
+  }
   player.respawn();
   deathEl.classList.add('hidden');
   player.lock();
@@ -152,7 +220,7 @@ const overlay = document.getElementById('overlay');
 const status = document.getElementById('overlay-status');
 const progressBar = document.getElementById('progress-bar');
 document.getElementById('overlay-world').textContent =
-  `Monde « ${worldName} » · seed ${seed}${storage ? '' : ' · sauvegarde indisponible'}`;
+  `Monde « ${worldName} » · ${dimension.name} · seed ${seed}${storage ? '' : ' · sauvegarde indisponible'}`;
 const seedInput = document.getElementById('seed-input');
 seedInput.placeholder = t('title.seed');
 const newWorldBtn = document.getElementById('new-world-btn');
@@ -170,6 +238,7 @@ newWorldBtn.addEventListener('click', async () => {
   const newSeed = parseSeed(seedInput.value) ?? Math.floor(Math.random() * 2 ** 31);
   stopSaving = true;
   await storage?.deleteWorld();
+  for (const d of Object.keys(DIMENSIONS)) if (d !== 'surface') await (await WorldStorage.open(`${worldName}::${d}`))?.deleteWorld();
   const url = new URL(location.href);
   url.searchParams.set('seed', newSeed);
   location.href = url.toString();
@@ -261,6 +330,31 @@ window.addEventListener('resize', () => {
 
 // --- Sauvegarde --------------------------------------------------------------
 let saving = false;
+let pendingDimension = null; // voyage en cours : dimension d'arrivée
+let pendingArrival = null;   // { x, z, portal } enregistré pour la dimension d'arrivée
+
+/**
+ * Voyage vers une autre dimension : position convertie (1 bloc de Fournaise = 8 en surface),
+ * sauvegarde, puis rechargement de la page dans la nouvelle dimension.
+ * opts : { portal: true } (chercher ou construire un portail), { exact: true, x, y, z }, { spawn: true }.
+ */
+async function travel(target, opts = {}) {
+  if (pendingDimension) return;
+  const to = getDimension(target);
+  const k = dimension.scale / to.scale;
+  const p = player.position;
+  pendingArrival = opts.exact ? { x: opts.x, y: opts.y, z: opts.z, exact: true }
+    : opts.spawn ? { spawn: true }
+    : { x: Math.floor(p.x * k) + 0.5, z: Math.floor(p.z * k) + 0.5, portal: !!opts.portal };
+  pendingDimension = target;
+  hud.toast(target === 'fournaise' ? 'Voyage vers la Fournaise…' : 'Retour à la surface…');
+  document.exitPointerLock();
+  // Attendre une éventuelle sauvegarde en cours, puis sauvegarder avec la nouvelle dimension.
+  while (saving) await new Promise((r) => setTimeout(r, 50));
+  await save('travel');
+  location.reload();
+}
+player.onPortal = () => travel(dimensionId === 'fournaise' ? 'surface' : 'fournaise', { portal: true });
 let stopSaving = false;
 let lastAutosave = 0;
 let editTimer = 0;
@@ -270,13 +364,21 @@ async function save(reason) {
   saving = true;
   const chunks = world.takeUnsaved();
   try {
-    await storage.save({
-      seed, time: cycle.time, player: player.serialize(), blockEntities: blockEntities.serialize(),
-      entities: entities.serialize(),
-      simulation: world.simulation.serialize(),
-      created: meta?.created ?? Date.now(),
-    }, chunks);
-    meta = { ...(meta ?? {}), created: meta?.created ?? Date.now() };
+    const dims = { ...(meta?.dims ?? {}) };
+    dims[dimensionId] = {
+      blockEntities: blockEntities.serialize(), entities: entities.serialize(), simulation: world.simulation.serialize(),
+    };
+    const nextMeta = {
+      seed, time: cycle.time, player: player.serialize(), dimension: pendingDimension ?? dimensionId, dims,
+      arrival: pendingArrival, created: meta?.created ?? Date.now(),
+    };
+    if (chunkStorage !== storage) {
+      await chunkStorage.save({ of: worldName }, chunks);
+      await storage.save(nextMeta, []);
+    } else {
+      await storage.save(nextMeta, chunks);
+    }
+    meta = nextMeta;
     world.markSaved(chunks);
     if (reason === 'autosave') hud.toast(t('hud.saved'));
   } catch (err) {
@@ -300,10 +402,21 @@ function frame() {
   frames++; fpsTimer += dt;
   if (fpsTimer >= 0.5) { fps = Math.round(frames / fpsTimer); frames = 0; fpsTimer = 0; }
 
-  player.update(dt);
+  if (arrival) {
+    if (world.spawnProgress(player.position, 2) >= 1) completeArrival();
+  } else {
+    player.update(dt);
+  }
   blockEntities.tick(dt);
   world.update(player.position);
   cycle.update(dt, player.position);
+  if (!dimension.hasSky) {
+    // Fournaise : ni soleil ni lune, lumière ambiante fixe et chaude.
+    cycle.sun.intensity = 0;
+    cycle.ambient.intensity = 0.55;
+    cycle.ambient.color.setRGB(1.0, 0.55, 0.42);
+    cycle.ambient.groundColor.setRGB(0.45, 0.12, 0.08);
+  }
   if (readyTime !== null) entities.update(dt);
   if (player.difficulty === 'paisible') removeHostiles();
   sky.update(camera, cycle);
@@ -347,6 +460,9 @@ function updateFog() {
   } else if (player.headInWater) {
     scene.fog.color.set(0x12407f).multiplyScalar(0.4 + 0.6 * cycle.daylight);
     scene.fog.near = 1; scene.fog.far = 22;
+  } else if (!dimension.hasSky) {
+    scene.fog.color.set(dimension.fogColor);
+    scene.fog.near = fogFar * dimension.fogNear; scene.fog.far = fogFar * dimension.fogFar;
   } else {
     scene.fog.color.copy(cycle.horizon);
     scene.fog.near = fogFar * 0.72; scene.fog.far = fogFar * 1.02;
@@ -365,7 +481,7 @@ function debugLines() {
     `Blokara · ${fps} FPS · distance ${renderDistance} chunks`,
     `XYZ ${p.x.toFixed(2)} / ${p.y.toFixed(2)} / ${p.z.toFixed(2)}`,
     `Bloc ${bx} ${by} ${bz} · chunk ${cx} ${cz} (local ${bx - cx * CHUNK_SIZE} ${bz - cz * CHUNK_SIZE})`,
-    `Biome ${BIOME_NAMES[world.generator.getBiome3D?.(bx, by, bz) ?? world.generator.getBiome(bx, bz)] ?? world.generator.getBiome(bx, bz)} · face ${facing}`,
+    `${dimension.name} · biome ${BIOME_NAMES[world.generator.getBiome3D?.(bx, by, bz) ?? world.generator.getBiome(bx, bz)] ?? world.generator.getBiome(bx, bz)} · face ${facing}`,
     `Visé ${tg ? `${blockName(tg.id)} @ ${tg.pos.x} ${tg.pos.y} ${tg.pos.z}` : '—'}`,
     `Lumière ciel ${world.getSkyLight(bx, by + 1, bz)} · bloc ${world.getBlockLight(bx, by + 1, bz)} · calcul ${world.pool.averageLightMs?.toFixed(2) ?? '?'} ms/chunk`,
     `Mode ${t('mode.' + player.mode)}${player.flying ? ' (vol)' : ''}${player.sprinting ? ' · sprint' : ''}${player.sneaking ? ' · accroupi' : ''}`,
@@ -404,4 +520,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud };
+window.blokara = { audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel };

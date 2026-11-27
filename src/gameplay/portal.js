@@ -46,11 +46,20 @@ export function findFrame(world, x, y, z, axis) {
   return { axis, x0: lx, y0: by, z0: lz, w, h };
 }
 
+// Pendant le remplissage, les blocs posés n'ont pas encore tous leurs voisins de portail :
+// on suspend la vérification « portail ouvert → extinction ».
+let filling = false;
+
 /** Remplit l'intérieur du cadre de blocs de portail. */
 export function fillFrame(world, f) {
   const num = withState(BLOCK.PORTAIL_FOURNAISE, { axis: f.axis });
   const dx = f.axis === 'x' ? 1 : 0, dz = f.axis === 'z' ? 1 : 0;
-  for (let i = 0; i < f.w; i++) for (let j = 0; j < f.h; j++) world.setBlock(f.x0 + dx * i, f.y0 + j, f.z0 + dz * i, num);
+  filling = true;
+  try {
+    for (let i = 0; i < f.w; i++) for (let j = 0; j < f.h; j++) world.setBlock(f.x0 + dx * i, f.y0 + j, f.z0 + dz * i, num);
+  } finally {
+    filling = false;
+  }
 }
 
 /** Allume un portail dont l'intérieur contient (x, y, z). Rend le cadre allumé ou null. */
@@ -65,6 +74,15 @@ export function tryLight(world, x, y, z) {
  * d'obsidienne de chaque côté et de l'air autour (arrivée dans un monde sans portail proche).
  */
 export function buildPortal(world, x, y, z, axis = 'x') {
+  filling = true;
+  try {
+    return buildPortalInner(world, x, y, z, axis);
+  } finally {
+    filling = false;
+  }
+}
+
+function buildPortalInner(world, x, y, z, axis) {
   const dx = axis === 'x' ? 1 : 0, dz = axis === 'z' ? 1 : 0;
   const px = dz, pz = dx; // perpendiculaire
   for (let i = -1; i <= 2; i++) {
@@ -117,7 +135,7 @@ export function findPortalSite(world, x, z, minY, maxY, radius = 16) {
     for (let a = 0; a < Math.max(1, r * 4); a++) {
       const ang = (a / Math.max(1, r * 4)) * Math.PI * 2;
       const bx = Math.round(x + Math.cos(ang) * r), bz = Math.round(z + Math.sin(ang) * r);
-      for (let y = minY + 1; y <= maxY - 5; y++) {
+      for (let y = maxY - 5; y >= minY + 1; y--) {
         let ok = true;
         for (let i = -1; i <= 2 && ok; i++) {
           if (!solid(world.getBlock(bx + i, y - 1, bz))) ok = false;
@@ -141,6 +159,7 @@ registerShape('portal', {
 // Un voisin a changé : si le portail n'est plus fermé dans son plan, il s'éteint (et ses voisins
 // de portail suivent par notifications successives).
 registerNeighborUpdate('portail_fournaise', ({ world, x, y, z, num }) => {
+  if (filling) return;
   const axis = stateOf(num).axis;
   const dx = axis === 'x' ? 1 : 0, dz = axis === 'z' ? 1 : 0;
   const ok = (n) => isObsidian(n) || isPortal(n);
