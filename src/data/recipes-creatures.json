@@ -7,10 +7,21 @@
    "result": { "id": "cuir", "count": 1 }
   }
  ],
- "shapeless": [],
+ "shapeless": [
+  {
+   "ingredients": ["baton_flambeur"],
+   "result": { "id": "poudre_flambeur", "count": 2 }
+  },
+  {
+   "ingredients": ["poudre_flambeur", "boule_slime"],
+   "result": { "id": "creme_magma", "count": 1 }
+  }
+ ],
  "smelting": [
   { "input": "lapin_cru", "result": "lapin_cuit" },
   { "input": "morue_crue", "result": "morue_cuite" }
  ],
- "fuels": {}
+ "fuels": {
+  "baton_flambeur": 12
+ }
 }

@@ -22,17 +22,57 @@ export const LOOT = {
   araignee: [{ id: 'ficelle', min: 0, max: 2 }, { id: 'oeil_araignee', min: 1, max: 1, chance: 0.33 }],
   rampeur: [{ id: 'poudre_a_canon', min: 0, max: 2 }],
   slime: [{ id: 'boule_slime', min: 0, max: 2 }],
+  // Fournaise.
+  groinard: [{ id: 'epee_or', min: 1, max: 1, chance: 0.085 }],
+  groinard_zombifie: [
+    { id: 'chair_putrefiee', min: 0, max: 1 }, { id: 'pepite_or', min: 0, max: 1 }, { id: 'lingot_or', min: 1, max: 1, chance: 0.025 },
+  ],
+  sanglier_ardent: [{ id: 'porc_cru', min: 2, max: 4 }, { id: 'cuir', min: 0, max: 1 }],
+  flambeur: [{ id: 'baton_flambeur', min: 0, max: 1 }],
+  squelette_fletri: [{ id: 'os', min: 0, max: 2 }, { id: 'charbon', min: 0, max: 1 }, { id: 'crane_fletri', min: 1, max: 1, chance: 0.025 }],
+  cube_magma: [{ id: 'creme_magma', min: 0, max: 1 }],
+  spectre: [{ id: 'larme_spectre', min: 0, max: 1 }, { id: 'poudre_a_canon', min: 0, max: 2 }],
+  arpenteur: [{ id: 'ficelle', min: 2, max: 5 }],
 };
+
+/**
+ * Troc du groinard (clic droit avec un lingot d'or) : [objet, poids, min, max]. Un tirage par lingot.
+ */
+export const BARTER = [
+  ['quartz_ardent', 20, 2, 6],
+  ['ficelle', 20, 3, 9],
+  ['cuir', 20, 2, 4],
+  ['verrue_ardente', 15, 1, 3],
+  ['pierre_noire', 20, 4, 12],
+  ['sable_ames', 20, 2, 8],
+  ['obsidienne', 8, 1, 1],
+  ['brique_ardente', 15, 2, 6],
+  ['creme_magma', 6, 1, 2],
+  ['larme_spectre', 4, 1, 1],
+  ['briquet', 2, 1, 1],
+];
+
+/** Tire l'objet donné par un groinard contre un lingot d'or : { id, count }. */
+export function rollBarter(rng = Math.random) {
+  let total = 0;
+  for (const e of BARTER) total += e[1];
+  let r = rng() * total;
+  let pick = BARTER[BARTER.length - 1];
+  for (const e of BARTER) { if ((r -= e[1]) < 0) { pick = e; break; } }
+  const [id, , min, max] = pick;
+  return { id, count: Math.min(max, min + Math.floor(rng() * (max - min + 1))) };
+}
 
 /**
  * Tire le butin d'une créature : liste de piles { id, count } (les quantités nulles sont omises).
  * `mob` (facultatif) précise l'individu : un petit ne lâche rien, un mouton donne la laine de sa couleur
- * (rien s'il est tondu), et seul le plus petit slime lâche des boules.
+ * (rien s'il est tondu), seul le plus petit slime lâche des boules, et le plus petit cube de magma rien.
  */
 export function rollLoot(type, rng = Math.random, mob = null) {
   const out = [];
   if (mob?.baby) return out;
   if (type === 'slime' && mob && mob.size > 1) return out;
+  if (type === 'cube_magma' && mob && mob.size === 1) return out; // seuls les gros et moyens lâchent de la crème
   for (const e of LOOT[type] ?? []) {
     let id = e.id;
     if (type === 'mouton' && id === 'laine_blanche' && mob) {

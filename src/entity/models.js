@@ -808,10 +808,352 @@ function fleche() {
   };
 }
 
+// --- Créatures de la Fournaise -------------------------------------------------------
+// Designs originaux : peuple-sanglier aux crêtes tressées, sanglier à crinière de braises, flambeur en
+// cage de basalte entourée d'éclats de flamme, spectre-lanterne aux longs filaments, arpenteur échassier.
+
+const glow = (hex, k = 1) => [...mul(rgb(hex), k), 1];
+
+/**
+ * Bipède de la Fournaise (groinard, groinard zombifié, squelette flétri) : jambes, torse, bras, tête,
+ * une épée dans la main droite, un lingot d'or (troc) dans la main gauche, masqué au repos.
+ */
+function biped({ legH, legW, torso, armW, armL, head, legPaint, torsoPaint, armPaint, headPaint, extras = [], sword, ingot = false }) {
+  const hipY = legH, shoulderY = legH + torso[1];
+  const parts = [
+    { name: 'legL', geo: 'leg', size: [legW, legH, legW], pivot: [torso[0] / 4, hipY, 0], center: [0, -legH / 2, 0], paint: legPaint },
+    { name: 'legR', geo: 'leg', size: [legW, legH, legW], pivot: [-torso[0] / 4, hipY, 0], center: [0, -legH / 2, 0] },
+    { name: 'torso', size: torso, pivot: [0, hipY, 0], center: [0, torso[1] / 2, 0], paint: torsoPaint },
+    { name: 'head', size: head, pivot: [0, shoulderY, 0], center: [0, head[1] / 2, 0.02], paint: headPaint },
+    { name: 'armL', geo: 'arm', size: [armW, armL, armW], pivot: [torso[0] / 2 + armW / 2, shoulderY - 0.06, 0], center: [0, -armL / 2 + 0.06, 0], paint: armPaint },
+    { name: 'armR', geo: 'arm', size: [armW, armL, armW], pivot: [-torso[0] / 2 - armW / 2, shoulderY - 0.06, 0], center: [0, -armL / 2 + 0.06, 0] },
+  ];
+  if (sword) {
+    // Lame tenue horizontalement vers l'avant, bras au repos.
+    const { blade, grip, guard, length } = sword;
+    parts.push(
+      { name: 'grip', parent: 'armR', size: [0.05, 0.05, 0.16], pivot: [0, -armL + 0.1, 0.02], paint: () => grip },
+      { name: 'guard', parent: 'grip', size: [0.2, 0.05, 0.05], pivot: [0, 0, 0.1], paint: () => guard },
+      {
+        name: 'blade', parent: 'grip', size: [0.07, 0.035, length], pivot: [0, 0, 0.12 + length / 2],
+        paint: (p) => (p.face === 'py' && Math.abs(p.x) < 0.012 ? mul(blade, 1.25) : sword.broken && p.z > length / 2 - 0.06 ? mul(blade, 0.6) : blade),
+      },
+    );
+  }
+  if (ingot) {
+    parts.push({
+      name: 'ingot', parent: 'armL', size: [0.1, 0.07, 0.18], pivot: [0, -armL + 0.08, 0.06],
+      paint: (p) => (p.face === 'py' ? glow(0xffe680, 0.9) : rgb(0xd8a828)),
+    });
+  }
+  parts.push(...extras);
+  return parts;
+}
+
+function groinard() {
+  const skin = rgb(0xd89878), skinDark = rgb(0xb06e54), snout = rgb(0xeab494), crest = rgb(0x5a2e22);
+  const leather = rgb(0x6e4226), leatherDark = rgb(0x4e2c18), gold = rgb(0xe8be3c), trousers = rgb(0x3c2c2a);
+  const torsoPaint = (p) => {
+    if (Math.abs(p.y + 0.18) < 0.035) return gold;                          // ceinture à plaques d'or
+    if ((p.face === 'pz' || p.face === 'nz') && Math.abs(p.x) < 0.04 && p.y > -0.1) return gold; // lacet doré
+    if (p.y > 0.2 && Math.abs(p.x) > 0.15) return skin;                    // épaules nues
+    return vnoise(p.mx * 9, p.my * 9, p.mz * 9, 301) > 0.6 ? leatherDark : leather;
+  };
+  const headPaint = (p) => {
+    if (p.face === 'py') return Math.abs(p.x) < 0.07 ? crest : skinDark;
+    if (p.face === 'pz') {
+      if (p.j === 3 && (p.i === 1 || p.i === p.W - 2)) return [255, 178, 60, 1];  // yeux ambrés
+      if (p.j === 2 && p.i >= 1 && p.i <= p.W - 2 && p.i !== 4 && p.i !== p.W - 5) return skinDark; // arcades
+    }
+    if (p.face !== 'pz' && p.face !== 'ny' && p.y > 0.12) return hash(p.i, p.j, p.face.charCodeAt(1), 303) > 0.6 ? crest : skinDark;
+    return vnoise(p.mx * 7, p.my * 7, p.mz * 7, 305) > 0.66 ? skinDark : skin;
+  };
+  const parts = biped({
+    legH: 0.72, legW: 0.22, torso: [0.52, 0.62, 0.3], armW: 0.18, armL: 0.62, head: [0.56, 0.48, 0.5],
+    legPaint: (p) => (p.y < -0.26 ? leatherDark : p.y > 0.26 ? leather : trousers),
+    torsoPaint,
+    armPaint: (p) => (p.y < -0.22 ? skinDark : Math.abs(p.y + 0.05) < 0.03 ? gold : skin), // bracelet d'or
+    headPaint,
+    sword: { blade: rgb(0xf2cc46), grip: rgb(0x5a3a20), guard: rgb(0xc89a28), length: 0.62 },
+    ingot: true,
+    extras: [
+      {
+        name: 'snout', parent: 'head', size: [0.3, 0.22, 0.14], pivot: [0, 0.13, 0.31],
+        paint: (p) => (p.face === 'pz' && p.j === 1 && (p.i === 1 || p.i === p.W - 2) ? rgb(0x6a3428) : snout),
+      },
+      { name: 'tuskL', parent: 'head', geo: 'tusk', size: [0.05, 0.12, 0.05], pivot: [0.12, 0.06, 0.36], center: [0, 0.05, 0], paint: () => rgb(0xf0e6cc) },
+      { name: 'tuskR', parent: 'head', geo: 'tusk', size: [0.05, 0.12, 0.05], pivot: [-0.12, 0.06, 0.36], center: [0, 0.05, 0] },
+      { name: 'earL', parent: 'head', geo: 'ear', size: [0.18, 0.06, 0.2], pivot: [0.28, 0.36, 0.02], center: [0.08, 0, 0], rot: [0, 0, -0.7], paint: (p) => (p.face === 'ny' ? rgb(0xe8a088) : skinDark) },
+      { name: 'earR', parent: 'head', geo: 'ear', size: [0.18, 0.06, 0.2], pivot: [-0.28, 0.36, 0.02], center: [-0.08, 0, 0], rot: [0, 0, 0.7] },
+      // Crête tressée qui retombe dans le dos, nouée d'anneaux d'or.
+      { name: 'braid', parent: 'head', size: [0.09, 0.42, 0.09], pivot: [0, 0.4, -0.26], center: [0, -0.2, -0.02], rot: [0.35, 0, 0], paint: (p) => (Math.abs(p.y + 0.12) < 0.03 ? gold : crest) },
+    ],
+  });
+  return { kind: 'biped', density: 16, legSwing: 0.6, parts };
+}
+
+function groinard_zombifie() {
+  const flesh = rgb(0x9aae8a), rot = rgb(0x6e8462), pinkish = rgb(0xc89a8a), bone = rgb(0xe2dac6), rag = rgb(0x4e4436);
+  const skin = (p) => {
+    const n = vnoise(p.mx * 7, p.my * 7, p.mz * 7, 311);
+    return n > 0.68 ? rot : n < 0.3 ? pinkish : flesh;
+  };
+  const torsoPaint = (p) => {
+    // Côtes à nu sur le flanc gauche, haillons de l'ancienne tunique.
+    if (p.face === 'pz' && p.x > 0.04 && p.y > -0.12 && p.y < 0.2) return p.j % 2 === 0 ? bone : rgb(0x3a2a26);
+    if (p.y < -0.12) return hash(p.i, p.j, p.face.charCodeAt(1), 313) > 0.75 ? skin(p) : rag;
+    return skin(p);
+  };
+  const headPaint = (p) => {
+    if (p.face === 'pz') {
+      if (p.j === 3 && p.i === 1) return [236, 240, 160, 1];             // un œil pâle
+      if (p.j === 3 && p.i === p.W - 2) return rgb(0x2a2a22);             // orbite vide
+      if (p.j === 2 && p.i >= p.W - 3) return bone;                       // os du front à nu
+    }
+    if (p.face === 'nx' && p.j < 3 && p.i > 2) return bone;
+    return skin(p);
+  };
+  const parts = biped({
+    legH: 0.72, legW: 0.22, torso: [0.52, 0.62, 0.3], armW: 0.18, armL: 0.62, head: [0.56, 0.48, 0.5],
+    legPaint: (p) => (p.y > 0.0 && hash(p.i, p.j, 1, 315) > 0.3 ? rag : skin(p)),
+    torsoPaint,
+    armPaint: (p) => (p.y < -0.1 && p.face === 'px' ? bone : skin(p)),
+    headPaint,
+    sword: { blade: rgb(0xc8a440), grip: rgb(0x3a2a1a), guard: rgb(0x8a7230), length: 0.4, broken: true },
+    extras: [
+      {
+        name: 'snout', parent: 'head', size: [0.3, 0.22, 0.14], pivot: [0, 0.13, 0.31],
+        paint: (p) => (p.face === 'pz' && p.j === 1 && (p.i === 1 || p.i === p.W - 2) ? rgb(0x3a2a22) : skin(p)),
+      },
+      { name: 'tuskL', parent: 'head', size: [0.05, 0.14, 0.05], pivot: [0.12, 0.06, 0.36], center: [0, 0.06, 0], paint: () => bone },
+      // Une seule oreille, déchirée.
+      { name: 'earL', parent: 'head', size: [0.16, 0.06, 0.14], pivot: [0.28, 0.36, 0.02], center: [0.07, 0, 0], rot: [0, 0, -0.9], paint: (p) => (p.i === p.W - 1 ? rot : skin(p)) },
+    ],
+  });
+  return { kind: 'biped', density: 16, legSwing: 0.45, armsForward: true, parts };
+}
+
+function squelette_fletri() {
+  const bone = rgb(0x2c2a2c), boneEdge = rgb(0x4c4a4e), ash = rgb(0x6a6670), hollow = rgb(0x0c0a0c);
+  const ember = [255, 92, 40, 1], sash = rgb(0x3a1e22);
+  const limb = (len) => (p) => (Math.abs(p.y) < 0.04 ? boneEdge : Math.abs(p.y) > len / 2 - 0.05 ? ash : bone);
+  const parts = biped({
+    legH: 0.95, legW: 0.13, torso: [0.46, 0.7, 0.24], armW: 0.12, armL: 0.82, head: [0.48, 0.48, 0.48],
+    legPaint: limb(0.95),
+    torsoPaint: (p) => {
+      if (p.face === 'py' || p.face === 'ny') return hollow;
+      if (Math.abs(p.y + 0.24) < 0.06) return vnoise(p.mx * 9, 1, p.mz * 9, 321) > 0.45 ? sash : mul(sash, 0.7); // ceinture d'étoffe
+      if ((p.face === 'pz' || p.face === 'nz') && Math.abs(p.x) < 0.04) return boneEdge;
+      return p.j % 2 === 0 && p.j < p.H - 3 ? bone : hollow;
+    },
+    armPaint: limb(0.82),
+    headPaint: (p) => {
+      if (p.face === 'pz') {
+        const socket = (p.j === 2 || p.j === 3) && (p.i === 1 || p.i === 2 || p.i === p.W - 2 || p.i === p.W - 3);
+        if (socket) return p.j === 3 && (p.i === 2 || p.i === p.W - 3) ? ember : hollow;
+        if (p.j === 4 && (p.i === 3 || p.i === 4)) return hollow;
+        if (p.j === 5) return p.i % 2 === 0 ? ash : hollow;
+      }
+      // Fêlures cendrées sur le crâne.
+      if (p.face === 'py' && (p.i === p.j || p.i === p.j + 1) && p.j < 5) return ash;
+      if (p.face === 'px' && p.j === p.W - 1 - p.i) return ash;
+      return bone;
+    },
+    sword: { blade: rgb(0x8c8c90), grip: rgb(0x4a3020), guard: rgb(0x5c5c60), length: 0.66 },
+    extras: [
+      { name: 'pelvis', parent: 'torso', size: [0.38, 0.1, 0.2], pivot: [0, -0.02, 0], paint: () => bone },
+      { name: 'sashEnd', parent: 'torso', size: [0.12, 0.42, 0.04], pivot: [0.12, 0.12, 0.13], center: [0, -0.2, 0], rot: [-0.1, 0, 0.06], paint: (p) => (p.y < -0.16 && hash(p.i, p.j, 0, 323) > 0.5 ? mul(sash, 0.6) : sash) },
+    ],
+  });
+  return { kind: 'biped', density: 14, legSwing: 0.55, parts };
+}
+
+function sanglier_ardent() {
+  const hide = rgb(0x8a3a2c), hideDark = rgb(0x5e2420), mane = rgb(0xd0501e), maneTip = [255, 150, 60, 1];
+  const tusk = rgb(0xeee2c4), snout = rgb(0xb06450), hoof = rgb(0x2e2020);
+  const coat = (p) => {
+    const n = vnoise(p.mx * 5, p.my * 5, p.mz * 5, 331);
+    if (p.face === 'ny') return hideDark;
+    return n > 0.64 ? hideDark : hash(p.i, p.j, p.face.charCodeAt(1), 333) > 0.85 ? mul(hide, 1.18) : hide;
+  };
+  const legSpec = { size: [0.26, 0.55, 0.26], center: [0, -0.27, 0], paint: (p) => (p.y < -0.19 ? hoof : coat(p)) };
+  return {
+    kind: 'quad', density: 12, legSwing: 0.55,
+    parts: [
+      { name: 'body', size: [0.98, 0.78, 1.42], pivot: [0, 0.94, -0.06], paint: coat },
+      // Crinière de braises le long de l'échine.
+      {
+        name: 'mane', parent: 'body', size: [0.26, 0.26, 1.3], pivot: [0, 0.46, 0.06],
+        paint: (p) => (p.face === 'py' && hash(p.i, p.j, 0, 335) > 0.55 ? maneTip : vnoise(p.mx * 10, p.my * 10, p.mz * 10, 337) > 0.5 ? mane : mul(mane, 0.7)),
+      },
+      {
+        name: 'head', size: [0.66, 0.56, 0.6], pivot: [0, 0.98, 0.66], center: [0, -0.14, 0.26], rot: [0.35, 0, 0],
+        paint: (p) => {
+          if (p.face === 'pz' && p.j === 1 && (p.i === 0 || p.i === p.W - 1)) return [255, 120, 40, 1]; // petits yeux de braise
+          return coat(p);
+        },
+      },
+      {
+        name: 'snout', parent: 'head', size: [0.36, 0.26, 0.14], pivot: [0, -0.26, 0.6],
+        paint: (p) => (p.face === 'pz' && p.j === 1 && (p.i === 1 || p.i === p.W - 2) ? rgb(0x3a1a16) : snout),
+      },
+      { name: 'tuskL', parent: 'head', geo: 'tusk', size: [0.08, 0.32, 0.08], pivot: [0.22, -0.3, 0.5], center: [0, 0.14, 0], rot: [-0.35, 0, -0.25], paint: (p) => (p.y > 0.08 ? rgb(0xfaf4e2) : tusk) },
+      { name: 'tuskR', parent: 'head', geo: 'tusk', size: [0.08, 0.32, 0.08], pivot: [-0.22, -0.3, 0.5], center: [0, 0.14, 0], rot: [-0.35, 0, 0.25] },
+      { name: 'earL', parent: 'head', geo: 'ear', size: [0.2, 0.06, 0.12], pivot: [0.33, 0.08, 0.1], center: [0.08, 0, 0], rot: [0, 0, -0.4], paint: () => hideDark },
+      { name: 'earR', parent: 'head', geo: 'ear', size: [0.2, 0.06, 0.12], pivot: [-0.33, 0.08, 0.1], center: [-0.08, 0, 0], rot: [0, 0, 0.4] },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.3, 0.56, 0.42] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.3, 0.56, 0.42] },
+      { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.3, 0.56, -0.52] },
+      { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.3, 0.56, -0.52] },
+      { name: 'tail', size: [0.08, 0.36, 0.08], pivot: [0, 1.22, -0.76], center: [0, -0.16, 0], rot: [0.4, 0, 0], paint: (p) => (p.y < -0.1 ? maneTip : hideDark) },
+    ],
+  };
+}
+
+const ROD_COUNT = 12;
+
+function flambeur() {
+  const basalt = rgb(0x2e2626), basaltLight = rgb(0x4a3e3a), crack = [255, 196, 70, 1], eye = [255, 244, 170, 1];
+  const parts = [
+    {
+      name: 'head', size: [0.5, 0.5, 0.5], pivot: [0, 1.25, 0], center: [0, 0.25, 0],
+      paint: (p) => {
+        if (p.face === 'pz') {
+          if (p.j === 3 && (p.i === 1 || p.i === 2 || p.i === p.W - 2 || p.i === p.W - 3)) return eye; // fentes lumineuses
+          if (p.j === 5 && p.i >= 2 && p.i <= p.W - 3) return crack;                                    // bouche de braise
+        }
+        const n = vnoise(p.mx * 9, p.my * 9, p.mz * 9, 341);
+        if (Math.abs(n - 0.5) < 0.04) return crack;                                                     // fissures
+        return n > 0.62 ? basaltLight : basalt;
+      },
+    },
+    // Cœur : brasero suspendu sous la tête.
+    {
+      name: 'core', size: [0.26, 0.5, 0.26], pivot: [0, 0.98, 0],
+      paint: (p) => (Math.abs(p.y) < 0.18 && hash(p.i, p.j, 1, 343) > 0.35 ? glow(0xff9a2a) : basalt),
+    },
+  ];
+  // Éclats de flamme qui tournent en trois anneaux autour du cœur (positions animées).
+  for (let k = 0; k < ROD_COUNT; k++) {
+    parts.push({
+      name: `rod${k}`, geo: 'rod', size: [0.11, 0.46, 0.11], pivot: [0, 0.9, 0], rot: [0, 0, 0],
+      paint: (p) => (p.y > 0.12 ? glow(0xffe070) : p.y < -0.14 ? glow(0xd8501a) : glow(0xff9a28)),
+    });
+  }
+  return { kind: 'blaze', density: 20, parts };
+}
+
+function cube_magma() {
+  const crust = rgb(0x3a2220), crustLight = rgb(0x5a3428), seam = [255, 120, 30, 1], hot = [255, 196, 80, 1];
+  const slab = (seed) => (p) => {
+    const n = vnoise(p.mx * 4, p.my * 4, p.mz * 4, seed);
+    if (p.face === 'py' || p.face === 'ny') return n > 0.5 ? seam : hot;  // faces internes incandescentes
+    if (Math.abs(n - 0.5) < 0.05) return seam;
+    return n > 0.62 ? crustLight : crust;
+  };
+  const parts = [
+    { name: 'core', size: [1.3, 1.6, 1.3], pivot: [0, 1.0, 0], paint: (p) => (vnoise(p.mx * 3, p.my * 3, p.mz * 3, 351) > 0.5 ? hot : seam) },
+  ];
+  for (let k = 0; k < 4; k++) {
+    parts.push({ name: `slab${k}`, size: [2.0, 0.5, 2.0], pivot: [0, 0.25 + k * 0.5, 0], paint: slab(353 + k) });
+  }
+  parts.push(
+    { name: 'eyeL', geo: 'eye', size: [0.34, 0.2, 0.06], pivot: [0.42, 1.38, 1.02], paint: (p) => (p.i === 0 && p.j === 0 ? [255, 255, 220, 1] : [255, 200, 60, 1]) },
+    { name: 'eyeR', geo: 'eye', size: [0.34, 0.2, 0.06], pivot: [-0.42, 1.38, 1.02] },
+  );
+  return { kind: 'magma', density: 8, parts };
+}
+
+function spectre() {
+  const pale = rgb(0xe6e0ea), mist = rgb(0xc6bed8), soul = [120, 200, 255, 1], tearC = rgb(0x8aa2c0), dark = rgb(0x2a2232);
+  const body = (p) => {
+    if (p.face === 'pz') {
+      // Visage triste : yeux clos en arc, traînées de larmes, bouche tombante.
+      const cx = p.W / 2;
+      if (p.j === 5 && Math.abs(Math.abs(p.i + 0.5 - cx) - 3.5) < 1.5) return dark;
+      if (p.j >= 6 && p.j <= 9 && Math.abs(Math.abs(p.i + 0.5 - cx) - 3.5) < 0.6) return tearC;
+      if (p.j === 11 && Math.abs(p.i + 0.5 - cx) < 2) return dark;
+      if (p.j === 12 && Math.abs(Math.abs(p.i + 0.5 - cx) - 2.5) < 0.6) return dark;
+    }
+    const n = vnoise(p.mx * 1.6, p.my * 1.6, p.mz * 1.6, 361);
+    if (n > 0.74 && p.face !== 'pz') return soul;                     // lueurs d'âmes sous la peau
+    return n > 0.56 ? mist : pale;
+  };
+  const parts = [
+    { name: 'body', size: [3.2, 2.8, 3.2], pivot: [0, 2.2, 0], paint: body },
+    // Yeux et bouche qui s'ouvrent avant le tir (animés à l'échelle).
+    { name: 'eyeL', geo: 'eye', size: [0.5, 0.36, 0.06], pivot: [0.7, 2.6, 1.62], paint: () => [255, 70, 60, 1] },
+    { name: 'eyeR', geo: 'eye', size: [0.5, 0.36, 0.06], pivot: [-0.7, 2.6, 1.62] },
+    { name: 'mouth', size: [0.9, 0.5, 0.06], pivot: [0, 1.6, 1.62], paint: (p) => (p.j === 0 ? dark : [255, 120, 60, 1]) },
+  ];
+  // Filaments : 9 longs voiles qui pendent sous le corps.
+  const lengths = [1.3, 1.0, 1.5, 0.9, 1.6, 1.1, 1.4, 1.0, 1.2];
+  let k = 0;
+  for (const x of [-1, 0, 1]) {
+    for (const z of [-1, 0, 1]) {
+      const len = lengths[k];
+      parts.push({
+        name: `t${k}`, geo: `t${len}`, size: [0.28, len, 0.28], pivot: [x * 1.05, 0.85, z * 1.05], center: [0, -len / 2, 0],
+        paint: (p) => (p.y < -len / 2 + 0.2 ? soul : p.y > 0 ? pale : mist),
+      });
+      k++;
+    }
+  }
+  return { kind: 'spectre', density: 5, parts };
+}
+
+function arpenteur() {
+  const red = rgb(0xb0342c), redDark = rgb(0x7a1e1e), lip = rgb(0x4a1214), eye = [255, 220, 120, 1];
+  const parts = [
+    {
+      name: 'body', size: [0.9, 0.66, 0.84], pivot: [0, 1.24, 0],
+      paint: (p) => {
+        if (p.face === 'pz') {
+          if (p.j === 3 && (p.i === 3 || p.i === p.W - 4)) return eye;
+          if (p.j === 7 && p.i >= 2 && p.i <= p.W - 3) return lip;                       // large bouche
+          if (p.j === 8 && (p.i === 2 || p.i === p.W - 3)) return lip;
+        }
+        return vnoise(p.mx * 6, p.my * 6, p.mz * 6, 371) > 0.62 ? redDark : red;
+      },
+    },
+    { name: 'legL', geo: 'leg', size: [0.16, 0.92, 0.16], pivot: [0.24, 0.92, 0], center: [0, -0.46, 0], paint: (p) => (p.y < -0.38 ? rgb(0x2e1012) : redDark) },
+    { name: 'legR', geo: 'leg', size: [0.16, 0.92, 0.16], pivot: [-0.24, 0.92, 0], center: [0, -0.46, 0] },
+  ];
+  // Filaments dressés sur le dos (ils retombent quand il a froid).
+  for (let k = 0; k < 6; k++) {
+    const x = ((k % 3) - 1) * 0.28, z = k < 3 ? 0.18 : -0.18;
+    parts.push({
+      name: `spine${k}`, geo: 'spine', size: [0.06, 0.4, 0.06], pivot: [x, 0.33, z], center: [0, 0.2, 0], parent: 'body',
+      paint: (p) => (p.y > 0.1 ? [255, 150, 70, 1] : redDark),
+    });
+  }
+  return { kind: 'strider', density: 18, legSwing: 0.7, parts };
+}
+
+function boule_feu(key = 'petite') {
+  const big = key === 'grosse';
+  const s = big ? 0.9 : 0.32;
+  return {
+    kind: 'static', density: big ? 12 : 24,
+    parts: [
+      {
+        name: 'ball', size: [s, s, s], pivot: [0, 0, 0],
+        paint: (p) => {
+          const n = vnoise(p.mx * 6, p.my * 6, p.mz * 6, 381);
+          if (big && n > 0.68) return glow(0x5a2a1a);                     // croûte sombre
+          return n > 0.5 ? glow(0xffd060) : glow(0xff7a20);
+        },
+      },
+      { name: 'halo', size: [s * 0.7, s * 1.3, s * 0.7], pivot: [0, 0, 0], paint: () => glow(0xffa030, 0.95) },
+    ],
+  };
+}
+
 const DEFS = {
   vache, cochon, mouton, poulet, zombie, squelette, fleche,
   lapin, chevre, renard, perroquet, tortue, poisson, calmar, chauve_souris, villageois, loup, ours_polaire,
   araignee, rampeur, slime,
+  groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
 };
 const cache = new Map();
 
@@ -899,7 +1241,8 @@ export function disposeModel(model) {
 
 /**
  * Anime un modèle. `s` : { walk (phase, rad), amount (0..1 intensité de marche), headYaw, headPitch, time,
- * airborne, attack (0..1), aiming (0..1), graze (0..1), sit (0..1), flying, hanging, inWater, vy, speed, baby }.
+ * airborne, attack (0..1), aiming (0..1), graze (0..1), sit (0..1), flying, hanging, inWater, vy, speed, baby,
+ * charge (0..1 : flambeur, spectre avant le tir), barter (groinard qui examine un lingot), cold (arpenteur) }.
  */
 export function animateModel(model, s) {
   const P = model.parts;
@@ -1030,6 +1373,76 @@ export function animateModel(model, s) {
       P.armR.rotation.x = swing * 0.7 * (1 - a) + (-Math.PI / 2 - s.headPitch) * 0.85 * a;
       P.armR.rotation.y = -0.5 * a;
       P.scarfEnd.rotation.x = P.scarfEnd.userData.rest[0] - Math.abs(swing) * 0.4 + Math.sin(s.time * 2) * 0.04;
+      break;
+    }
+    case 'biped': {
+      // Groinards et squelette flétri : épée dans la main droite, lingot examiné dans la main gauche.
+      P.legL.rotation.x = swing; P.legR.rotation.x = -swing;
+      const fwd = model.def.armsForward ? -1.1 : 0;
+      const barter = s.barter ?? 0;
+      P.armL.rotation.x = (fwd - swing * 0.6) * (1 - barter) - 0.95 * barter;
+      P.armL.rotation.y = 0.35 * barter;
+      P.armR.rotation.x = fwd * 0.5 + swing * 0.6 - hit * 1.5;
+      P.armR.rotation.z = hit * 0.25;
+      if (P.ingot) P.ingot.scale.setScalar(barter > 0 ? 1 : 0.001);
+      if (barter > 0 && P.head) P.head.rotation.x += 0.55 + Math.sin(s.time * 3) * 0.08;
+      P.torso.rotation.z = Math.sin(s.walk) * 0.04 * s.amount;
+      if (P.braid) P.braid.rotation.x = P.braid.userData.rest[0] + Math.abs(swing) * 0.4 + Math.sin(s.time * 1.5) * 0.05;
+      if (P.sashEnd) P.sashEnd.rotation.x = P.sashEnd.userData.rest[0] - Math.abs(swing) * 0.4;
+      break;
+    }
+    case 'blaze': {
+      // Trois anneaux d'éclats qui tournent en sens alternés, plus vite quand il s'embrase.
+      const spin = 1.3 + (s.charge ?? 0) * 3.5;
+      for (let k = 0; k < ROD_COUNT; k++) {
+        const ring = k % 3, idx = Math.floor(k / 3);
+        const a = (idx / 4) * Math.PI * 2 + s.time * spin * (ring === 1 ? -1 : 1) + ring * 0.4;
+        const r = [0.5, 0.42, 0.32][ring], y = [1.2, 0.84, 0.48][ring] + Math.sin(s.time * 3 + k) * 0.06;
+        const rod = P[`rod${k}`];
+        rod.position.set(Math.cos(a) * r, y, Math.sin(a) * r);
+        rod.rotation.set(0, -a, Math.sin(s.time * 2 + k) * 0.18);
+      }
+      P.core.rotation.y = s.time * 2.5;
+      P.head.position.y = P.head.userData.pos[1] + Math.sin(s.time * 2) * 0.04;
+      break;
+    }
+    case 'magma': {
+      // Les tranches s'écartent en plein saut et laissent voir le cœur en fusion.
+      const spread = s.airborne ? Math.min(0.32, 0.1 + Math.abs(s.vy ?? 0) * 0.025) : 0.015 + Math.sin(s.time * 2.2) * 0.012;
+      for (let k = 0; k < 4; k++) {
+        const slab = P[`slab${k}`];
+        slab.position.y = slab.userData.pos[1] + k * spread;
+        slab.rotation.y = Math.sin(s.time * 1.3 + k) * 0.04 * (s.airborne ? 2 : 1);
+      }
+      P.eyeL.position.y = P.eyeL.userData.pos[1] + 2 * spread;
+      P.eyeR.position.y = P.eyeR.userData.pos[1] + 2 * spread;
+      P.core.scale.y = 1 + spread * 1.6;
+      P.core.position.y = P.core.userData.pos[1] + spread * 1.5;
+      break;
+    }
+    case 'spectre': {
+      const open = Math.min(1, (s.charge ?? 0) * 1.6);
+      P.eyeL.scale.set(1, Math.max(0.001, open), 1);
+      P.eyeR.scale.set(1, Math.max(0.001, open), 1);
+      P.mouth.scale.set(1, Math.max(0.001, open), 1);
+      for (let k = 0; k < 9; k++) {
+        const t = P[`t${k}`];
+        t.rotation.x = Math.sin(s.time * 1.3 + k * 0.9) * 0.2 - Math.min(0.4, (s.speed ?? 0) * 0.2);
+        t.rotation.z = Math.cos(s.time * 1.1 + k * 1.7) * 0.15;
+      }
+      P.body.position.y = P.body.userData.pos[1] + Math.sin(s.time * 1.2) * 0.06;
+      break;
+    }
+    case 'strider': {
+      P.legL.rotation.x = swing; P.legR.rotation.x = -swing;
+      const shiver = s.cold ? Math.sin(s.time * 47) * 0.045 : 0;
+      P.body.rotation.z = shiver + Math.sin(s.walk) * 0.06 * s.amount;
+      P.body.position.y = P.body.userData.pos[1] + Math.abs(Math.sin(s.walk)) * 0.05 * s.amount - (s.cold ? 0.04 : 0);
+      for (let k = 0; k < 6; k++) {
+        const sp = P[`spine${k}`];
+        sp.rotation.x = (s.cold ? 1.2 : 0) + Math.sin(s.time * 3 + k) * 0.12;
+        sp.rotation.z = ((k % 3) - 1) * 0.35;
+      }
       break;
     }
     default:

@@ -407,5 +407,19 @@
  "item.pepite_or": "Pépite d’or",
  "item.verrue_ardente": "Verrue ardente",
  "item.brique_ardente": "Brique ardente",
- "item.fragment_scories": "Fragment de scories"
+ "item.fragment_scories": "Fragment de scories",
+ "item.baton_flambeur": "Bâton de flambeur",
+ "item.poudre_flambeur": "Poudre de flambeur",
+ "item.creme_magma": "Crème de magma",
+ "item.larme_spectre": "Larme de spectre",
+ "item.crane_fletri": "Crâne de squelette flétri",
+ "mob.groinard": "Groinard",
+ "mob.groinard_zombifie": "Groinard zombifié",
+ "mob.sanglier_ardent": "Sanglier ardent",
+ "mob.flambeur": "Flambeur",
+ "mob.squelette_fletri": "Squelette flétri",
+ "mob.cube_magma": "Cube de magma",
+ "mob.spectre": "Spectre",
+ "mob.arpenteur": "Arpenteur",
+ "effect.fletrissement": "Flétrissement"
 }

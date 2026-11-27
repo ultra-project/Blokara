@@ -2,8 +2,9 @@
 // Chaque but réserve des « canaux » (déplacement, regard) ; le but le plus prioritaire (petit nombre) qui peut
 // démarrer prend le canal et interrompt les buts moins prioritaires qui l'occupaient.
 import { canStandAt } from './spawning.js';
-import { IS_WATER, OPAQUE } from './blockReader.js';
+import { IS_WATER, IS_LAVA, OPAQUE, SOLID } from './blockReader.js';
 import { BLOCK } from '../world/blocks.js';
+import { events } from '../events.js';
 
 export const MOVE = 1;
 export const LOOK = 2;
@@ -455,6 +456,10 @@ export class MeleeGoal extends ChaseGoal {
     if (m.spec.leaps && m.body.onGround && dist > 2 && dist < 5 && Math.abs(dy) < 2 && m.ctx.rng() < 0.06) {
       m.leap(dx / dist, dz / dist);
     }
+    // Le sanglier ardent fonce tête baissée sur sa cible.
+    if (m.spec.charges && m.body.onGround && dist > 3 && dist < 8 && Math.abs(dy) < 1.5 && m.canSeeTarget && m.ctx.rng() < 0.04) {
+      m.dash(dx / dist, dz / dist);
+    }
     if (m.attackCooldown <= 0 && dist < reach && dy > -m.spec.height && dy < heightOf(t)) {
       m.attackCooldown = m.spec.attackInterval;
       m.attackAnim = 1;
@@ -668,4 +673,183 @@ export class FlyGoal extends Goal {
     m.hanging = false;
     m.flyTarget = null;
   }
+}
+
+// --- Fournaise ----------------------------------------------------------------------------------
+
+/** Le volume (largeur `w`, hauteur `h`) centré en (x, y, z) est-il libre ? (quelques points sondés) */
+function airBox(reader, x, y, z, w, h) {
+  const r = w / 2;
+  for (const [ox, oz] of [[0, 0], [-r, -r], [r, -r], [-r, r], [r, r]]) {
+    for (const oy of [0, h * 0.5, h]) {
+      const bx = Math.floor(x + ox), by = Math.floor(y + oy), bz = Math.floor(z + oz);
+      if (!reader.ready(bx, bz) || reader.get(bx, by, bz) !== 0) return false;
+    }
+  }
+  return true;
+}
+
+/** Hauteur du sol sous (x, y, z) dans la limite de `depth` blocs (haut du premier bloc solide), ou null. */
+function floorBelow(reader, x, y, z, depth) {
+  const bx = Math.floor(x), bz = Math.floor(z);
+  for (let yy = Math.floor(y); yy >= Math.floor(y) - depth; yy--) {
+    const id = reader.get(bx, yy, bz);
+    if (id !== 0 && !IS_WATER[id]) return yy + 1; // solide, ou lave (on plane au-dessus)
+  }
+  return null;
+}
+
+/**
+ * Groinard : il examine le lingot d'or qu'on lui a donné (immobile, la tête baissée vers sa main),
+ * puis lâche l'objet tiré dans la table de troc.
+ */
+export class BarterGoal extends Goal {
+  constructor(mob) { super(mob, 0, MOVE | LOOK); }
+  canStart() { return this.mob.barterTicks > 0; }
+  start() { this.mob.stopNav(); this.mob.target = null; }
+  tick() {
+    const m = this.mob, p = m.position;
+    m.stopNav();
+    m.lookAt = { x: p.x + Math.sin(m.yaw) * 0.6, y: p.y + 0.9, z: p.z + Math.cos(m.yaw) * 0.6 };
+    if (--m.barterTicks <= 0) m.ctx.finishBarter(m);
+  }
+  stop() { this.mob.lookAt = null; }
+}
+
+/**
+ * Flambeur : il plane à 1,5 à 4 blocs du sol et dérive autour de son point d'apparition ; face à sa cible,
+ * il se tient à 5 à 10 blocs, un peu au-dessus d'elle, s'embrase une seconde puis tire une rafale de trois
+ * petites boules de feu (une toutes les 0,3 s), avant une pause de `attackInterval` secondes.
+ */
+export class HoverGoal extends Goal {
+  constructor(mob) { super(mob, 2, MOVE | LOOK); this.timer = 0; this.burst = 0; this.gap = 0; }
+  canStart() { return true; }
+  canContinue() { return true; }
+  start() { this.mob.flying = true; }
+  pickIdle() {
+    const m = this.mob, ctx = m.ctx, r = ctx.reader, p = m.position;
+    this.timer = 40 + Math.floor(ctx.rng() * 60);
+    for (let i = 0; i < 5; i++) {
+      const x = p.x + (ctx.rng() - 0.5) * 10, z = p.z + (ctx.rng() - 0.5) * 10;
+      const ground = floorBelow(r, x, p.y + 2, z, 12);
+      const y = ground === null ? p.y - 1 : ground + 1.5 + ctx.rng() * 2.5;
+      if (!airBox(r, x, y, z, m.spec.width, m.spec.height)) continue;
+      m.flyTarget = { x, y, z };
+      return;
+    }
+    m.flyTarget = { x: p.x, y: p.y, z: p.z };
+  }
+  tick() {
+    const m = this.mob, ctx = m.ctx, p = m.position, t = m.target;
+    m.flying = true;
+    if (!t) {
+      m.chargeTicks = 0;
+      this.burst = 0;
+      if (--this.timer <= 0 || !m.flyTarget) this.pickIdle();
+      return;
+    }
+    const dx = t.position.x - p.x, dz = t.position.z - p.z;
+    const dist = Math.hypot(dx, dz) || 1;
+    m.lookAtTarget();
+    m.faceToward(dx, dz);
+    if (m.age % 10 === 0 || !m.flyTarget) {
+      let k = 0;
+      if (dist > 10) k = 3; else if (dist < 5) k = -3;
+      const x = p.x + dx / dist * k + (ctx.rng() - 0.5) * 2, z = p.z + dz / dist * k + (ctx.rng() - 0.5) * 2;
+      const y = t.position.y + 2 + Math.sin(m.age * 0.05) * 0.8;
+      m.flyTarget = airBox(ctx.reader, x, y, z, m.spec.width, m.spec.height) ? { x, y, z } : { x: p.x, y: p.y, z: p.z };
+    }
+    if (this.burst > 0) {
+      if (--this.gap <= 0) {
+        ctx.shootFireball(m, t, 'petite');
+        this.gap = 6;
+        if (--this.burst === 0) { m.chargeTicks = 0; m.attackCooldown = m.spec.attackInterval; }
+      }
+    } else if (m.attackCooldown <= 0 && m.canSeeTarget && dist < 18) {
+      if (++m.chargeTicks >= 20) { this.burst = 3; this.gap = 0; }
+    } else if (m.chargeTicks > 0) m.chargeTicks--;
+  }
+  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; }
+}
+
+/**
+ * Spectre : il dérive lentement dans les grands espaces ; quand il voit sa cible (jusqu'à 48 blocs), il
+ * crie, ouvre les yeux et la bouche pendant une seconde puis crache une grosse boule de feu explosive.
+ */
+export class GhastGoal extends Goal {
+  constructor(mob) { super(mob, 2, MOVE | LOOK); this.timer = 0; }
+  canStart() { return true; }
+  canContinue() { return true; }
+  start() { this.mob.flying = true; }
+  pick() {
+    const m = this.mob, ctx = m.ctx, r = ctx.reader, p = m.position;
+    this.timer = 60 + Math.floor(ctx.rng() * 100);
+    for (let i = 0; i < 6; i++) {
+      const x = p.x + (ctx.rng() - 0.5) * 24, y = p.y + (ctx.rng() - 0.5) * 10, z = p.z + (ctx.rng() - 0.5) * 24;
+      if (!airBox(r, x, y, z, m.spec.width, m.spec.height)) continue;
+      if (!airBox(r, (x + p.x) / 2, (y + p.y) / 2, (z + p.z) / 2, m.spec.width, m.spec.height)) continue;
+      m.flyTarget = { x, y, z };
+      return;
+    }
+    m.flyTarget = null;
+  }
+  tick() {
+    const m = this.mob, ctx = m.ctx, p = m.position, t = m.target;
+    m.flying = true;
+    if (--this.timer <= 0 || !m.flyTarget || m.body.hitWall || p.distanceToSquared(m.flyTarget) < 1) this.pick();
+    if (!t) { if (m.chargeTicks > 0) m.chargeTicks--; return; }
+    const dx = t.position.x - p.x, dz = t.position.z - p.z;
+    m.lookAtTarget();
+    m.faceToward(dx, dz);
+    const dist = Math.hypot(dx, t.position.y - p.y, dz);
+    if (m.attackCooldown <= 0 && m.canSeeTarget && dist < 48) {
+      if (m.chargeTicks === 0) events.emit('mob:ambient', { mob: m, x: p.x, y: p.y, z: p.z, type: m.type, scream: true });
+      if (++m.chargeTicks >= 20) {
+        ctx.shootFireball(m, t, 'grosse');
+        m.chargeTicks = 0;
+        m.attackCooldown = m.spec.attackInterval * (0.8 + ctx.rng() * 0.5);
+      }
+    } else if (m.chargeTicks > 0) m.chargeTicks--;
+  }
+  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; }
+}
+
+/**
+ * Arpenteur : il se promène à la surface de la lave, sans A* (la lave est interdite aux chemins), d'un
+ * point de lave à un autre ; transi sur la terre ferme, il cherche plus loin la lave la plus proche.
+ */
+export class StriderGoal extends Goal {
+  constructor(mob) { super(mob, 5, MOVE); this.timer = 0; this.dest = null; }
+  canStart() { return true; }
+  canContinue() { return true; }
+  pick() {
+    const m = this.mob, ctx = m.ctx, r = ctx.reader, p = m.position;
+    const y = Math.floor(p.y + 0.3);
+    this.timer = 40 + Math.floor(ctx.rng() * 80);
+    this.dest = null;
+    const cold = m.cold;
+    for (let i = 0; i < (cold ? 16 : 6); i++) {
+      const range = cold ? 10 : 7;
+      const x = Math.floor(p.x + (ctx.rng() - 0.5) * 2 * range), z = Math.floor(p.z + (ctx.rng() - 0.5) * 2 * range);
+      if (!r.ready(x, z)) continue;
+      for (const dy of [0, -1, 1]) {
+        const below = r.get(x, y - 1 + dy, z);
+        if (!IS_LAVA[below]) continue; // il ne quitte pas la lave de son plein gré
+        if (r.get(x, y + dy, z) !== 0 || r.get(x, y + 1 + dy, z) !== 0) continue;
+        this.dest = { x: x + 0.5, z: z + 0.5 };
+        return;
+      }
+    }
+    if (!cold && ctx.rng() < 0.4) this.timer = 30; // une pause
+  }
+  tick() {
+    const m = this.mob;
+    if (--this.timer <= 0 || (m.cold && !this.dest && m.age % 20 === 0)) this.pick();
+    const d = this.dest;
+    if (!d) return;
+    const dx = d.x - m.position.x, dz = d.z - m.position.z;
+    if (dx * dx + dz * dz < 0.3) { this.dest = null; return; }
+    m.steer(dx, dz, m.cold ? m.spec.speed * 0.5 : m.spec.speed);
+  }
+  stop() { this.dest = null; }
 }

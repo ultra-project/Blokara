@@ -18,6 +18,19 @@
 //   shy                         distance à laquelle elle s'écarte du joueur qui approche sans s'accroupir
 //   safeFall                    hauteur de chute sans dégâts (3 par défaut)
 //   babyChance                  part des individus qui apparaissent petits
+//
+// Créatures de la Fournaise (cahier des charges §8, lexique : Piglin → Groinard, Wither → Flétri) :
+//   nether                      n'apparaît que dans la Fournaise (et les créatures de surface jamais là-bas)
+//   fireImmune                  insensible au feu et à la lave
+//   piglin                      groinard : hostile au joueur qui ne porte aucune pièce d'armure en or, troc
+//   charges                     sanglier ardent : charge et projette sa cible en l'air
+//   hovers                      flambeur : vole en restant à quelques blocs du sol, tire des rafales de boules de feu
+//   ghast                       spectre : grande créature flottante, boules de feu explosives
+//   withers                     squelette flétri : secondes de flétrissement infligées par coup
+//   magma                       cube de magma : slime ignifugé qui saute haut
+//   lavaWalker                  arpenteur : marche à la surface de la lave, frissonne hors de la lave
+//   blockLightMax               n'apparaît pas si la lumière de bloc dépasse cette valeur
+//   avoids                      clé du bloc qu'elle fuit (sanglier : champylium biscornu)
 export const SPECIES = {
   // --- Passives -------------------------------------------------------------------------------
   vache: { hp: 10, width: 0.9, height: 1.4, speed: 1.3, runSpeed: 3.0, eye: 1.25, grazes: true, food: 'ble' },
@@ -64,6 +77,40 @@ export const SPECIES = {
     hp: 16, width: 2.0, height: 2.0, hostile: true, speed: 1.4, runSpeed: 2.6, eye: 1.2,
     hops: true, slime: true, melee: 4, attackInterval: 0.8, safeFall: Infinity,
   },
+  // --- Fournaise -------------------------------------------------------------------------------
+  groinard: {
+    hp: 16, width: 0.6, height: 1.95, speed: 1.2, runSpeed: 3.6, eye: 1.7, nether: true, category: 'hostile',
+    neutral: true, piglin: true, melee: 5, attackInterval: 1.0, pack: true, blockLightMax: 11,
+  },
+  groinard_zombifie: {
+    hp: 20, width: 0.6, height: 1.95, speed: 1.0, runSpeed: 3.4, eye: 1.7, nether: true, fireImmune: true,
+    category: 'hostile', neutral: true, pack: true, melee: 5, attackInterval: 1.0, blockLightMax: 11,
+  },
+  sanglier_ardent: {
+    hp: 40, width: 1.3, height: 1.4, hostile: true, speed: 1.2, runSpeed: 3.8, eye: 1.0, nether: true,
+    melee: 6, attackInterval: 1.5, charges: true, food: 'champignon_carmin', babyChance: 0.2, avoids: 'champylium_biscornu',
+    blockLightMax: 11,
+  },
+  flambeur: {
+    hp: 20, width: 0.7, height: 1.8, hostile: true, speed: 1.0, runSpeed: 2.6, eye: 1.5, nether: true, fireImmune: true,
+    hovers: true, flySpeed: 2.4, attackInterval: 3.5, safeFall: Infinity,
+  },
+  squelette_fletri: {
+    hp: 20, width: 0.7, height: 2.4, hostile: true, speed: 1.3, runSpeed: 3.6, eye: 2.1, nether: true, fireImmune: true,
+    melee: 8, attackInterval: 1.0, withers: 10, blockLightMax: 11,
+  },
+  cube_magma: {
+    hp: 16, width: 2.0, height: 2.0, hostile: true, speed: 1.4, runSpeed: 2.8, eye: 1.2, nether: true, fireImmune: true,
+    hops: true, slime: true, magma: true, melee: 6, attackInterval: 0.8, safeFall: Infinity,
+  },
+  spectre: {
+    hp: 10, width: 3.6, height: 3.6, hostile: true, speed: 1.0, runSpeed: 2.0, eye: 2.0, nether: true, fireImmune: true,
+    ghast: true, flySpeed: 1.6, attackInterval: 3.0, safeFall: Infinity, blockLightMax: 11,
+  },
+  arpenteur: {
+    hp: 20, width: 0.9, height: 1.7, speed: 1.3, runSpeed: 3.0, eye: 1.5, nether: true, fireImmune: true,
+    lavaWalker: true, food: 'champignon_biscornu', babyChance: 0.15, safeFall: 6,
+  },
 };
 
 for (const [type, s] of Object.entries(SPECIES)) {
@@ -78,6 +125,18 @@ export const SLIME_SIZES = {
   2: { hp: 4, width: 1.0, height: 1.0, eye: 0.6, melee: 2 },
   1: { hp: 1, width: 0.5, height: 0.5, eye: 0.3, melee: 0 },
 };
+
+/** Tailles du cube de magma : mêmes boîtes que le slime, plus coriace et plus dangereux. */
+export const MAGMA_SIZES = {
+  4: { hp: 16, width: 2.0, height: 2.0, eye: 1.2, melee: 6 },
+  2: { hp: 4, width: 1.0, height: 1.0, eye: 0.6, melee: 4 },
+  1: { hp: 1, width: 0.5, height: 0.5, eye: 0.3, melee: 3 },
+};
+
+/** Table des tailles d'une espèce qui se divise (slime, cube de magma), ou null. */
+export function sizesOf(type) {
+  return type === 'cube_magma' ? MAGMA_SIZES : SPECIES[type]?.slime ? SLIME_SIZES : null;
+}
 
 /** Robes tirées à l'apparition. Mouton : surtout blanc, parfois gris / noir / marron, rose très rare. */
 export const SHEEP_COLORS = [
@@ -117,4 +176,19 @@ export const PASSIVE_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].categ
 export const NEUTRAL_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].neutral);
 export const HOSTILE_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].hostile);
 export const ALL_TYPES = Object.keys(SPECIES);
+/** Créatures de la Fournaise, et celles de la surface. */
+export const NETHER_TYPES = ALL_TYPES.filter((t) => SPECIES[t].nether);
+export const SURFACE_TYPES = ALL_TYPES.filter((t) => !SPECIES[t].nether);
+/** Pièces d'armure en or : le groinard laisse en paix qui en porte au moins une. */
+export const GOLD_ARMOR = new Set(['casque_or', 'plastron_or', 'jambieres_or', 'bottes_or']);
+
+/** Le joueur porte-t-il au moins une pièce d'armure en or ? (`player.armor` : Inventory de 4 cases) */
+export function wearsGold(player) {
+  const armor = player?.armor;
+  if (!armor) return false;
+  const slots = armor.slots ?? (typeof armor.get === 'function' ? [0, 1, 2, 3].map((i) => armor.get(i)) : armor);
+  if (!slots || typeof slots[Symbol.iterator] !== 'function') return false;
+  for (const st of slots) if (st && GOLD_ARMOR.has(st.id)) return true;
+  return false;
+}
 export const FOLLOW_RANGE = 35; // portée de suivi des hostiles (§8.6)

@@ -1,6 +1,6 @@
 // Règles d'apparition (cahier des charges §8.5), sans dépendance au rendu pour être testables.
 import { BLOCK_BY_KEY } from '../world/blocks.js';
-import { SOLID, LIQUID, OPAQUE, IS_WATER, supports } from './blockReader.js';
+import { SOLID, LIQUID, OPAQUE, IS_WATER, IS_LAVA, supports } from './blockReader.js';
 
 // Plafonds par catégorie (§8.5) : 64 créatures au plus autour du joueur, villageois compris.
 export const PASSIVE_CAP = 20;
@@ -190,4 +190,83 @@ export function chunkRoll(seed, cx, cz) {
   h = Math.imul(h ^ (h >>> 13), 1274126177);
   h ^= h >>> 16;
   return (h >>> 0) / 4294967296;
+}
+
+// --- Fournaise ------------------------------------------------------------------------------------
+// Ni ciel ni jour : la lumière ne bloque pas l'apparition, sauf une lumière de bloc forte (≥ 12) pour les
+// espèces qui ont `blockLightMax` ; les créatures apparaissent sur un bloc solide, jamais dans la lave,
+// sauf l'arpenteur qui naît à la surface des lacs de lave. Les structures (citadelle, bastion) ont leur
+// propre table, prioritaire sur celle du biome.
+export const NETHER_CAP = 28;          // créatures hostiles et neutres autour du joueur
+export const NETHER_PASSIVE_CAP = 6;   // arpenteurs
+export const NETHER_MIN_DIST = 20;
+export const NETHER_MAX_DIST = 64;
+export const NETHER_BIOME_IDS = ['desert_fournaise', 'vallee_ames', 'foret_carmin', 'foret_biscornue', 'deltas_basalte'];
+
+export const NETHER_SPAWNS = {
+  desert_fournaise: [['groinard_zombifie', 60], ['spectre', 12], ['cube_magma', 6], ['groinard', 10]],
+  vallee_ames: [['spectre', 30], ['squelette_fletri', 4], ['groinard_zombifie', 6], ['cube_magma', 3]],
+  foret_carmin: [['groinard', 25], ['sanglier_ardent', 20], ['groinard_zombifie', 6]],
+  foret_biscornue: [['cube_magma', 2], ['spectre', 1]],      // forêt calme ; les sangliers la fuient
+  deltas_basalte: [['cube_magma', 60], ['spectre', 8]],
+};
+export const STRUCTURE_SPAWNS = {
+  citadelle: [['flambeur', 10], ['squelette_fletri', 8], ['cube_magma', 3]],
+  bastion: [['groinard', 20], ['sanglier_ardent', 3]],
+  ruines_portail: [],
+};
+/** Probabilité, par tentative, de chercher plutôt un arpenteur sur la lave. */
+export const STRIDER_CHANCE = 0.2;
+
+/** Table d'apparition d'un biome de la Fournaise (repli : le désert). */
+export function netherSpawns(biome) {
+  return Object.hasOwn(NETHER_SPAWNS, biome) ? NETHER_SPAWNS[biome] : NETHER_SPAWNS.desert_fournaise;
+}
+
+/**
+ * Espèce de la Fournaise qui apparaît en (biome, structures). `structures` : noms rendus par
+ * `world.generator.structuresAt` (citadelle, bastion…), ou rien.
+ */
+export function pickNetherType(biome, structures = null, rng = Math.random) {
+  if (structures) {
+    for (const s of structures) {
+      if (Object.hasOwn(STRUCTURE_SPAWNS, s) && STRUCTURE_SPAWNS[s].length) return weighted(STRUCTURE_SPAWNS[s], rng);
+    }
+  }
+  return weighted(netherSpawns(biome), rng);
+}
+
+/** Taille d'un groupe de la Fournaise : [min, max]. */
+export function netherGroupSize(type) {
+  switch (type) {
+    case 'groinard_zombifie': case 'groinard': case 'sanglier_ardent': return [2, 4];
+    case 'cube_magma': return [1, 3];
+    case 'arpenteur': case 'flambeur': return [1, 2];
+    default: return [1, 1];
+  }
+}
+
+/**
+ * Une créature de la Fournaise peut-elle apparaître les pieds en (x, y, z) ? Sur un bloc solide, au sec
+ * (jamais dans la lave), et sans lumière de bloc forte pour les espèces qui la craignent.
+ */
+export function canSpawnNetherAt(reader, x, y, z, spec) {
+  if (!canStandAt(reader, x, y, z, Math.min(spec.height, 4))) return false;
+  if (spec.blockLightMax !== undefined && reader.blockLight(x, y, z) > spec.blockLightMax) return false;
+  return true;
+}
+
+/**
+ * Surface d'un lac de lave dans la colonne (x, z), en descendant de `from` à `to` : hauteur des pieds
+ * d'un arpenteur posé dessus (bloc de lave en dessous, deux blocs d'air au-dessus), ou null.
+ */
+export function lavaSurfaceY(reader, x, z, from, to) {
+  if (!reader.ready(x, z)) return null;
+  for (let y = from; y >= to; y--) {
+    const id = reader.get(x, y, z);
+    if (id === 0) continue;
+    if (IS_LAVA[id] && reader.get(x, y + 1, z) === 0 && reader.get(x, y + 2, z) === 0) return y + 1;
+    if (SOLID[id] || LIQUID[id]) return null; // premier obstacle : sol ou autre liquide
+  }
+  return null;
 }

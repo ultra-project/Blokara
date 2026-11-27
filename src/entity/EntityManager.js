@@ -10,19 +10,28 @@
 //   attack(entity, damage, dir, opts)       coup du joueur
 //   interact(entity, player) → bool         clic droit du joueur sur une créature (nourrir, tondre, apprivoiser)
 //   explode(x, y, z, power, opts)           explosion (dégâts, blocs cassés, événement `explosion`)
+//   shootFireball(mob, target, kind)        boule de feu ('petite' : flambeur, 'grosse' : spectre)
+//   ignite(x, y, z)                         allume un feu dans une case d'air posée sur un bloc solide
+//   applyWither(seconds)                    flétrissement du joueur (squelette flétri)
 //   serialize() / restore(data)             sauvegarde
+//
+// Fournaise (world.dimension.id === 'fournaise') : seules les créatures de la Fournaise y apparaissent
+// (table par biome et par structure, `world.generator.structuresAt`), et elles n'apparaissent jamais ailleurs.
 import * as THREE from 'three';
 import { TICK } from './Body.js';
 import { BlockReader, SOLID, LIQUID, IS_WATER } from './blockReader.js';
 import { Mob } from './Mob.js';
 import { Arrow, aimArrow } from './Arrow.js';
+import { Fireball, aimFireball } from './Fireball.js';
 import { ItemEntity, mergeStacks, canMergeStacks, MERGE_RADIUS, PICKUP_DELAY_DEFAULT } from './ItemEntity.js';
-import { SPECIES, FOLLOW_RANGE, SLIME_SIZES, LOVE_TICKS, BREED_COOLDOWN, GROW_TICKS, woolItem } from './species.js';
-import { rollLoot } from './loot.js';
+import { SPECIES, FOLLOW_RANGE, LOVE_TICKS, BREED_COOLDOWN, GROW_TICKS, woolItem } from './species.js';
+import { rollLoot, rollBarter } from './loot.js';
 import {
   PASSIVE_CAP, HOSTILE_CAP, WATER_CAP, AMBIENT_CAP, VILLAGER_CAP, HOSTILE_MIN_DIST, HOSTILE_MAX_DIST,
   canSpawnHostileAt, canSpawnPassiveAt, canSpawnInWaterAt, canSpawnBatAt, shouldDespawnHostile,
   pickPassiveType, pickWaterType, pickHostileType, herdSize, chunkRoll,
+  NETHER_CAP, NETHER_PASSIVE_CAP, NETHER_MIN_DIST, NETHER_MAX_DIST, STRIDER_CHANCE,
+  pickNetherType, netherGroupSize, canSpawnNetherAt, lavaSurfaceY,
 } from './spawning.js';
 import { findGround } from './ai.js';
 import { Effects } from './effects.js';
@@ -45,6 +54,8 @@ const SAVE_MAX_ITEMS = 64;
 const SAVE_MAX_CHUNKS = 1024;
 const VILLAGE_RADIUS = 16;       // rayon de promenade des villageois autour de leur village
 const EXPLOSION_RAYS = 12;       // rayons par arête du cube de directions (12³ − 10³ = 728 rayons)
+const BARTER_TICKS = 60;         // le groinard examine le lingot 3 s avant de lâcher son troc
+const WITHER_PERIOD = 40;        // flétrissement : 1 PV toutes les 2 s
 
 export class EntityManager {
   /**
@@ -68,6 +79,9 @@ export class EntityManager {
     this.mobs = [];
     this.items = [];
     this.arrows = [];
+    this.fireballs = [];
+    this.wither = 0;               // s de flétrissement restantes (joueur)
+    this.witherClock = 0;
     this.group = new THREE.Group();
     this.group.name = 'entites';
     scene?.add(this.group);
@@ -86,9 +100,14 @@ export class EntityManager {
     return this.cycle?.daylight ?? 1;
   }
 
-  /** Nombre d'entités (créatures + objets + flèches), pour l'écran de débogage. */
+  /** Nombre d'entités (créatures + objets + projectiles), pour l'écran de débogage. */
   get count() {
-    return this.mobs.length + this.items.length + this.arrows.length;
+    return this.mobs.length + this.items.length + this.arrows.length + this.fireballs.length;
+  }
+
+  /** Le monde est-il la Fournaise ? */
+  get inNether() {
+    return this.world?.dimension?.id === 'fournaise';
   }
 
   countCategory(category) {
@@ -128,6 +147,7 @@ export class EntityManager {
     for (const m of this.mobs) m.render(dt, alpha, this.time);
     for (const it of this.items) it.render(alpha, this.time);
     for (const a of this.arrows) a.render(alpha);
+    for (const f of this.fireballs) f.render(alpha, this.time);
     this.effects?.update(dt);
   }
 
@@ -156,6 +176,8 @@ export class EntityManager {
       if (m.removed && m.dead && !m.looted) this.onDeath(m);
     }
     for (const a of this.arrows) a.tick(this);
+    for (let i = 0; i < this.fireballs.length; i++) if (!this.fireballs[i].removed) this.fireballs[i].tick(this);
+    this.updateWither();
     for (const it of this.items) {
       if (reader.ready(it.position.x, it.position.z)) it.tick(reader);
     }
@@ -234,7 +256,7 @@ export class EntityManager {
   }
 
   sweep() {
-    for (const list of [this.mobs, this.arrows]) {
+    for (const list of [this.mobs, this.arrows, this.fireballs]) {
       for (let i = list.length - 1; i >= 0; i--) {
         if (!list[i].removed) continue;
         list[i].detach();
@@ -292,17 +314,17 @@ export class EntityManager {
     return out;
   }
 
-  /** Mort d'une créature (après son animation) : butin, et division du slime en plus petits. */
+  /** Mort d'une créature (après son animation) : butin, et division du slime (ou du cube de magma) en plus petits. */
   onDeath(mob) {
     mob.looted = true;
     const p = mob.position;
     for (const stack of rollLoot(mob.type, this.rng, mob)) this.spawnItem(p.x, p.y + 0.3, p.z, stack);
-    if (mob.base.slime && mob.size > 1) {
+    if (mob.sizes && mob.size > 1) {
       const size = mob.size / 2, n = 2 + Math.floor(this.rng() * 3);
-      const r = SLIME_SIZES[size].width * 0.6;
+      const r = mob.sizes[size].width * 0.6;
       for (let i = 0; i < n; i++) {
         const a = (i / n) * Math.PI * 2 + this.rng();
-        const child = this.spawnMob('slime', p.x + Math.cos(a) * r, p.y + 0.1, p.z + Math.sin(a) * r, { size });
+        const child = this.spawnMob(mob.type, p.x + Math.cos(a) * r, p.y + 0.1, p.z + Math.sin(a) * r, { size });
         if (child.body.collides(this.reader)) child.body.position.set(p.x, p.y + 0.1, p.z);
         child.body.velocity.set(Math.cos(a) * 2.5, 4, Math.sin(a) * 2.5);
         child.target = mob.target;
@@ -327,6 +349,13 @@ export class EntityManager {
       const t = rayBox(origin, dir, p.x - hw, p.y, p.z - hw, p.x + hw, p.y + m.spec.height + 0.05, p.z + hw);
       if (t !== null && t <= bestT) { bestT = t; best = m; }
     }
+    // Les boules de feu se renvoient d'un coup : on peut les viser aussi (boîte un peu élargie).
+    for (const f of this.fireballs) {
+      if (f.removed) continue;
+      const p = f.position, r = f.radius + 0.35;
+      const t = rayBox(origin, dir, p.x - r, p.y - r, p.z - r, p.x + r, p.y + r, p.z + r);
+      if (t !== null && t <= bestT) { bestT = t; best = f; }
+    }
     return best ? { entity: best, distance: bestT } : null;
   }
 
@@ -336,8 +365,16 @@ export class EntityManager {
    * @returns true si le coup a porté (false : morte ou invulnérable pendant 0,5 s).
    */
   attack(entity, damage, knockbackDir, { critical = false } = {}) {
-    if (!(entity instanceof Mob) || !entity.alive) return false;
     const pl = this.player;
+    if (entity instanceof Fireball) {
+      // Boule de feu renvoyée dans la direction du regard du joueur.
+      if (entity.removed) return false;
+      const look = pl?.lookDir ?? knockbackDir;
+      if (!look) return false;
+      entity.deflect(look, pl);
+      return true;
+    }
+    if (!(entity instanceof Mob) || !entity.alive) return false;
     let dir = knockbackDir;
     if (!dir || (dir.x === 0 && dir.z === 0)) {
       const pp = pl?.position;
@@ -382,11 +419,65 @@ export class EntityManager {
     return hit;
   }
 
-  /** Coup de mêlée d'une créature sur sa cible (le joueur ou une autre créature). */
+  /**
+   * Coup de mêlée d'une créature sur sa cible (le joueur ou une autre créature). Le sanglier ardent
+   * projette sa cible en l'air ; le squelette flétri inflige le flétrissement au joueur.
+   */
   hurtTarget(attacker, target, amount, dx, dz) {
-    if (target === this.player) return this.hurtPlayer(attacker, amount, 'mob', dx, dz);
-    if (target instanceof Mob) return target.hurt(amount, { x: dx, z: dz }, { attacker, knockback: 0.6 });
+    const s = attacker?.base;
+    if (target === this.player) {
+      const hit = this.hurtPlayer(attacker, amount, 'mob', dx, dz);
+      if (hit && s?.charges && target.velocity) {
+        const len = Math.hypot(dx, dz) || 1;
+        target.velocity.x += dx / len * 5;
+        target.velocity.z += dz / len * 5;
+        target.velocity.y = Math.max(target.velocity.y, 9);
+        target.onGround = false;
+      }
+      if (hit && s?.withers) this.applyWither(s.withers);
+      return hit;
+    }
+    if (target instanceof Mob) {
+      const hit = target.hurt(amount, { x: dx, z: dz }, { attacker, knockback: s?.charges ? 1.4 : 0.6 });
+      if (hit && s?.charges) target.body.velocity.y = 8;
+      return hit;
+    }
     return false;
+  }
+
+  /**
+   * Flétrissement (squelette flétri) : le joueur perd 1 PV toutes les 2 s pendant `seconds` secondes
+   * (dégâts de source 'fletrissement', qui peuvent tuer, contrairement à la faim). L'effet est recopié
+   * dans `player.vitals.effects` ({ type: 'fletrissement', seconds }) pour l'affichage.
+   */
+  applyWither(seconds) {
+    const pl = this.player;
+    if (!pl || pl.dead || pl.mode === 'creatif' || pl.creative) return;
+    this.wither = Math.max(this.wither, seconds);
+    this.syncWitherEffect();
+  }
+
+  syncWitherEffect() {
+    const fx = this.player?.vitals?.effects;
+    if (!Array.isArray(fx)) return;
+    const e = fx.find((x) => x.type === 'fletrissement');
+    if (this.wither > 0) {
+      if (e) e.seconds = this.wither;
+      else fx.push({ type: 'fletrissement', seconds: this.wither });
+    } else if (e) e.seconds = 0;
+  }
+
+  updateWither() {
+    if (this.wither <= 0) return;
+    const pl = this.player;
+    if (!pl || pl.dead) { this.wither = 0; this.witherClock = 0; this.syncWitherEffect(); return; }
+    this.wither = Math.max(0, this.wither - TICK);
+    if (++this.witherClock >= WITHER_PERIOD) {
+      this.witherClock = 0;
+      if (typeof pl.damage === 'function') pl.damage(1, { source: 'fletrissement' });
+    }
+    if (this.wither <= 0) this.witherClock = 0;
+    this.syncWitherEffect();
   }
 
   shootArrow(mob, target) {
@@ -399,6 +490,57 @@ export class EntityManager {
     if (this.scene) arrow.attach(this.group);
     this.arrows.push(arrow);
     return arrow;
+  }
+
+  /** Boule de feu tirée par `mob` vers `target` ('petite' : flambeur, 'grosse' : spectre). */
+  shootFireball(mob, target, kind = 'petite') {
+    const big = kind === 'grosse';
+    const from = new THREE.Vector3(mob.position.x, mob.position.y + mob.spec.eye - (big ? 0.6 : 0.2), mob.position.z);
+    const th = target.height ?? target.spec?.height ?? 1.8;
+    const to = new THREE.Vector3(target.position.x, target.position.y + th * 0.5, target.position.z);
+    const ball = new Fireball(kind, from, aimFireball(from, to, big ? 11 : 14, this.rng, big ? 0.02 : 0.07), { shooter: mob });
+    // Elle part du bord de la créature, pas de son centre.
+    ball.position.addScaledVector(ball.velocity, (mob.spec.width / 2 + 0.4) / ball.velocity.length());
+    ball.previous.copy(ball.position);
+    if (this.scene) ball.attach(this.group);
+    this.fireballs.push(ball);
+    const p = mob.position;
+    events.emit('mob:shoot', { mob, x: p.x, y: p.y, z: p.z, type: mob.type, kind });
+    return ball;
+  }
+
+  /** Une boule de feu touche le joueur : brûlure (petite) ou choc (grosse, qui explose ensuite). */
+  fireballHitPlayer(ball) {
+    const pl = this.player, v = ball.velocity;
+    const hit = this.hurtPlayer(ball.shooter instanceof Mob ? ball.shooter : null, ball.cfg.damage, ball.big ? 'projectile' : 'feu', v.x, v.z);
+    if (hit && !ball.big && pl.vitals) pl.vitals.fire = Math.max(pl.vitals.fire ?? 0, ball.cfg.fire);
+    return hit;
+  }
+
+  /** Une boule de feu touche une créature ; un spectre frappé par sa propre boule renvoyée en meurt. */
+  fireballHitMob(ball, mob) {
+    if (!ball.big && mob.base.fireImmune) return false;
+    const attacker = ball.shooter === this.player ? this.player : ball.shooter;
+    const v = ball.velocity;
+    const dmg = ball.deflected && mob.base.ghast ? mob.maxHp * 10 : ball.cfg.damage;
+    mob.hurtTime = 0;
+    const hit = mob.hurt(dmg, { x: v.x, z: v.z }, { attacker });
+    if (hit && !mob.base.fireImmune) mob.fireTime = Math.max(mob.fireTime, 5);
+    return hit;
+  }
+
+  /**
+   * Allume un feu en (x, y, z) si la case est de l'air posée sur un bloc solide.
+   * @returns true si le feu a pris
+   */
+  ignite(x, y, z) {
+    const fire = BLOCK.FEU;
+    if (fire === undefined || typeof this.world.setBlock !== 'function') return false;
+    const r = this.reader;
+    if (!r.ready(x, z) || r.get(x, y, z) !== 0 || !SOLID[r.get(x, y - 1, z)]) return false;
+    if (!this.world.setBlock(x, y, z, fire)) return false;
+    events.emit('block:place', { x, y, z, num: fire, by: 'mob' });
+    return true;
   }
 
   /** La créature voit-elle la cible ? (aucun bloc solide entre les yeux) */
@@ -439,6 +581,17 @@ export class EntityManager {
     const held = player.heldItem?.key ?? player.selectedStack?.id ?? null;
     const s = entity.base, p = entity.position;
     const top = p.y + entity.spec.height + 0.25;
+
+    if (s.piglin && held === 'lingot_or') {
+      // Troc : le groinard prend le lingot, l'examine 3 s puis lâche un objet. Pas s'il est en colère.
+      if (entity.baby || entity.angryTicks > 0 || entity.barterTicks > 0) return false;
+      this.consumeHeld(player);
+      entity.barterTicks = BARTER_TICKS;
+      entity.target = null;
+      entity.stopNav();
+      events.emit('mob:ambient', { mob: entity, x: p.x, y: p.y, z: p.z, type: entity.type, barter: true });
+      return true;
+    }
 
     if (held === 'cisailles' && entity.type === 'mouton') {
       if (entity.sheared || entity.baby) return false;
@@ -493,6 +646,21 @@ export class EntityManager {
       }
     }
     return false;
+  }
+
+  /** Fin du troc : l'objet tiré est lancé vers le joueur. */
+  finishBarter(mob) {
+    mob.barterTicks = 0;
+    if (!mob.alive) return null;
+    const p = mob.position, pl = this.player;
+    const stack = rollBarter(this.rng);
+    let vx = Math.sin(mob.yaw), vz = Math.cos(mob.yaw);
+    if (pl) {
+      const dx = pl.position.x - p.x, dz = pl.position.z - p.z, d = Math.hypot(dx, dz);
+      if (d > 0.1) { vx = dx / d; vz = dz / d; }
+    }
+    this.particles('spark', p.x, p.y + mob.spec.height + 0.2, p.z, 4, { size: 0.16 });
+    return this.spawnItem(p.x + vx * 0.5, p.y + 1.1, p.z + vz * 0.5, stack, { velocity: { x: vx * 2.2, y: 3, z: vz * 2.2 } });
   }
 
   /** Retire un exemplaire de l'objet tenu (rien en Créatif). */
@@ -588,7 +756,7 @@ export class EntityManager {
    * @param opts { source (créature à l'origine, épargnée), breakBlocks (défaut true) }
    * @returns { blocks: nombre de blocs détruits, hurt: nombre d'entités touchées }
    */
-  explode(x, y, z, power, { source = null, breakBlocks = true } = {}) {
+  explode(x, y, z, power, { source = null, breakBlocks = true, fire = false } = {}) {
     const reader = this.reader, rng = this.rng, world = this.world;
     const radius = power * 2;
 
@@ -671,6 +839,14 @@ export class EntityManager {
         }
       }
     }
+    if (fire) {
+      // Explosion incendiaire (boule du spectre) : un tiers des cases soufflées prend feu.
+      for (const b of destroyed.values()) if (rng() < 1 / 3) this.ignite(b.x, b.y, b.z);
+      for (let i = 0; i < 6; i++) {
+        const fx = Math.floor(x + (rng() - 0.5) * radius * 2), fz = Math.floor(z + (rng() - 0.5) * radius * 2);
+        for (let fy = Math.floor(y) + 1; fy >= Math.floor(y) - 2; fy--) if (this.ignite(fx, fy, fz)) break;
+      }
+    }
     this.effects?.explosion(x, y, z, power);
     events.emit('explosion', { x, y, z, power });
     return { blocks: broken, hurt };
@@ -750,6 +926,12 @@ export class EntityManager {
     const pl = this.player;
     if (!pl) return;
     const t = this.tickCount;
+    if (this.inNether) {
+      // Fournaise : ni troupeaux, ni poissons, ni chauves-souris ; seulement ses propres créatures.
+      if (t % 20 === 0) this.despawn();
+      if (t % 20 === 10) this.spawnNether();
+      return;
+    }
     if (t % 20 === 0) {
       this.populateChunks();
       this.despawn();
@@ -948,6 +1130,80 @@ export class EntityManager {
     }
   }
 
+  /** Structures de la Fournaise en (x, z) (citadelle, bastion…) d'après le générateur, ou []. */
+  structuresAt(x, z) {
+    let s = null;
+    try { s = this.world.generator?.structuresAt?.(x, z); } catch { s = null; }
+    if (!s) return [];
+    if (typeof s === 'string') return [s];
+    return Array.isArray(s) ? s : typeof s[Symbol.iterator] === 'function' ? [...s] : [];
+  }
+
+  /**
+   * Apparitions dans la Fournaise, entre 20 et 64 blocs du joueur : groupes de l'espèce du biome (ou de la
+   * structure) sur un sol solide à une hauteur proche de la sienne, ou arpenteurs à la surface de la lave.
+   * La lumière ne compte pas, sauf une lumière de bloc ≥ 12 pour les espèces qui ont `blockLightMax`.
+   */
+  spawnNether() {
+    const rng = this.rng, p = this.player.position, reader = this.reader;
+    let hostiles = this.countCategory('hostile');
+    const passives = this.countCategory('passive');
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const a = rng() * Math.PI * 2, d = NETHER_MIN_DIST + rng() * (NETHER_MAX_DIST - NETHER_MIN_DIST);
+      const x = Math.floor(p.x + Math.cos(a) * d), z = Math.floor(p.z + Math.sin(a) * d);
+      if (!reader.ready(x, z)) continue;
+      const top = Math.min(MAX_Y - 4, Math.floor(p.y + 20)), bottom = Math.max(MIN_Y + 1, Math.floor(p.y - 40));
+      if (rng() < STRIDER_CHANCE) {
+        if (passives >= NETHER_PASSIVE_CAP) continue;
+        // Arpenteurs : à la surface d'un lac de lave.
+        const y = lavaSurfaceY(reader, x, z, top, bottom);
+        if (y === null) continue;
+        const [min, max] = netherGroupSize('arpenteur');
+        const n = min + Math.floor(rng() * (max - min + 1));
+        let spawned = 0;
+        for (let i = 0; i < n * 3 && spawned < n; i++) {
+          const mx = i === 0 ? x : x + Math.floor((rng() - 0.5) * 6), mz = i === 0 ? z : z + Math.floor((rng() - 0.5) * 6);
+          const my = i === 0 ? y : lavaSurfaceY(reader, mx, mz, y + 1, y - 2);
+          if (my === null || this.occupied(mx + 0.5, my, mz + 0.5)) continue;
+          if (this.trySpawn('arpenteur', mx + 0.5, my, mz + 0.5, { baby: spawned > 0 && rng() < SPECIES.arpenteur.babyChance })) spawned++;
+        }
+        if (spawned > 0) return;
+        continue;
+      }
+      if (hostiles >= NETHER_CAP) continue;
+      const type = pickNetherType(this.biomeAt(x, z), this.structuresAt(x, z), rng);
+      if (!type) continue;
+      const spec = SPECIES[type];
+      // Un sol solide sous une hauteur tirée autour de celle du joueur.
+      const from = Math.floor(bottom + rng() * (top - bottom));
+      const y = findGround(reader, x, from, z, Math.min(spec.height, 4), 0, 24);
+      if (y === null || !canSpawnNetherAt(reader, x, y, z, spec)) continue;
+      const [min, max] = netherGroupSize(type);
+      const n = min + Math.floor(rng() * (max - min + 1));
+      let spawned = 0;
+      for (let i = 0; i < n * 2 && spawned < n; i++) {
+        const mx = i === 0 ? x : x + Math.floor((rng() - 0.5) * 6), mz = i === 0 ? z : z + Math.floor((rng() - 0.5) * 6);
+        const my = i === 0 ? y : findGround(reader, mx, y, mz, Math.min(spec.height, 4), 2, 3);
+        if (my === null || !canSpawnNetherAt(reader, mx, my, mz, spec)) continue;
+        if (Math.hypot(mx + 0.5 - p.x, my - p.y, mz + 0.5 - p.z) < NETHER_MIN_DIST) continue;
+        if (this.occupied(mx + 0.5, my, mz + 0.5)) continue;
+        let mob = null;
+        if (spec.slime) {
+          const want = [4, 2, 1][Math.floor(rng() * 3)];
+          for (let size = want; size >= 1 && !mob; size /= 2) mob = this.trySpawn(type, mx + 0.5, my, mz + 0.5, { size });
+        } else if (spec.ghast || spec.hovers) {
+          // Les volants naissent un peu au-dessus du sol, s'il y a la place.
+          mob = this.trySpawn(type, mx + 0.5, my + (spec.ghast ? 1 : 0.5), mz + 0.5);
+        } else {
+          const baby = spawned > 0 && rng() < (spec.babyChance ?? 0);
+          mob = this.trySpawn(type, mx + 0.5, my, mz + 0.5, { baby });
+        }
+        if (mob) { spawned++; hostiles++; }
+      }
+      if (spawned > 0) return;
+    }
+  }
+
   occupied(x, y, z) {
     for (const m of this.mobs) {
       if (Math.abs(m.position.x - x) < 0.9 && Math.abs(m.position.z - z) < 0.9 && Math.abs(m.position.y - y) < 2) return true;
@@ -1021,10 +1277,12 @@ export class EntityManager {
   clear() {
     for (const m of this.mobs) m.detach();
     for (const a of this.arrows) a.detach();
+    for (const f of this.fireballs) f.detach();
     for (const it of this.items) it.group.removeFromParent();
     this.effects?.clear();
     this.mobs.length = 0;
     this.arrows.length = 0;
+    this.fireballs.length = 0;
     this.items.length = 0;
     this.populated.clear();
   }

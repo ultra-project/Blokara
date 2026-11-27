@@ -1554,6 +1554,51 @@
     "shape": "lump",
     "color": "#6a4a3e"
    }
+  },
+  {
+   "key": "baton_flambeur",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "stick",
+    "color": "#f2a228"
+   }
+  },
+  {
+   "key": "poudre_flambeur",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "powder",
+    "color": "#f6b42c"
+   }
+  },
+  {
+   "key": "creme_magma",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#e2642a"
+   }
+  },
+  {
+   "key": "larme_spectre",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "gem",
+    "color": "#d4ecf2"
+   }
+  },
+  {
+   "key": "crane_fletri",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "bone",
+    "color": "#34302e"
+   }
   }
  ]
 }

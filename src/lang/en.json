@@ -407,5 +407,19 @@
  "item.pepite_or": "Gold nugget",
  "item.verrue_ardente": "Ember wart",
  "item.brique_ardente": "Ember brick",
- "item.fragment_scories": "Slag scrap"
+ "item.fragment_scories": "Slag scrap",
+ "item.baton_flambeur": "Flamer rod",
+ "item.poudre_flambeur": "Flamer powder",
+ "item.creme_magma": "Magma cream",
+ "item.larme_spectre": "Wraith tear",
+ "item.crane_fletri": "Withered skeleton skull",
+ "mob.groinard": "Snoutling",
+ "mob.groinard_zombifie": "Zombified snoutling",
+ "mob.sanglier_ardent": "Ember boar",
+ "mob.flambeur": "Flamer",
+ "mob.squelette_fletri": "Withered skeleton",
+ "mob.cube_magma": "Magma cube",
+ "mob.spectre": "Wraith",
+ "mob.arpenteur": "Lavastrider",
+ "effect.fletrissement": "Withering"
 }
