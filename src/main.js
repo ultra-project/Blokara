@@ -24,12 +24,12 @@ import { LOOT_TABLES as SURFACE_LOOT_TABLES } from './world/structures/index.js'
 import { NETHER_BIOME_NAMES_FR } from './world/NetherGenerator.js';
 import { NETHER_LOOT_TABLES } from './world/structures/nether/index.js';
 // Noms des biomes (F3) et butin des coffres de structure, toutes dimensions confondues.
-const BIOME_NAMES = { ...SURFACE_BIOME_NAMES, ...NETHER_BIOME_NAMES_FR };
+const BIOME_NAMES = { ...SURFACE_BIOME_NAMES, ...NETHER_BIOME_NAMES_FR, ...ELISE_BIOME_NAMES_FR };
 const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...NETHER_LOOT_TABLES };
 import { mulberry32 } from './world/noise.js';
 import { DIMENSIONS, getDimension } from './world/dimensions.js';
 import { BLOCK } from './world/blocks.js';
-import { findNearbyPortal, findPortalSite, buildPortal } from './gameplay/portal.js';
+import { findNearbyPortal, findPortalSite, buildPortal, portalTypeOf, PORTAL_TYPES } from './gameplay/portal.js';
 const OLD_BIOME_NAMES = {
   ocean: 'Océan', plage: 'Plage', plaines: 'Plaines', foret: 'Forêt', desert: 'Désert',
   plaines_enneigees: 'Plaines enneigées', montagnes: 'Montagnes',
@@ -116,20 +116,27 @@ function completeArrival() {
   const { minY, maxY } = dimension;
   if (a.exact) { player.spawnAt(a.x, a.z, a.y); return; }
   if (a.spawn) { player.spawnAt(a.x, a.z); return; }
-  // Portail : un portail existant à proximité, sinon on en construit un.
+  // Portail : un portail existant à proximité, sinon on en construit un (du type emprunté).
+  const T = portalTypeOf(BLOCK[(a.portalKey ?? 'portail_fournaise').toUpperCase()]) ?? PORTAL_TYPES.fournaise;
   const radius = dimensionId === 'fournaise' ? 16 : 32;
-  const found = findNearbyPortal(world, a.x, a.z, radius, minY, maxY);
+  const found = findNearbyPortal(world, a.x, a.z, radius, minY, maxY, T);
   let spot;
   if (found) spot = found;
-  else {
+  else if (dimension.fixedArrival) {
+    // Arrivée fixe (Élise) : portail posé au sol, sur l'allée du parc.
+    const x = Math.floor(a.x), z = Math.floor(a.z);
+    const y = world.generator.getHeight(x, z) + 1;
+    buildPortal(world, x, y, z, 'x', T);
+    spot = { x, y, z };
+  } else {
     const site = findPortalSite(world, Math.floor(a.x), Math.floor(a.z), minY, maxY, 16);
     const y = site ? site.y : dimensionId === 'fournaise' ? 70 : world.getSurfaceHeight(Math.floor(a.x), Math.floor(a.z));
     const x = site ? site.x : Math.floor(a.x), z = site ? site.z : Math.floor(a.z);
-    buildPortal(world, x, y, z, 'x');
+    buildPortal(world, x, y, z, 'x', T);
     spot = { x, y, z };
   }
   player.spawnAt(spot.x + 0.5, spot.z + 0.5, spot.y);
-  player.yaw = 0;
+  player.yaw = dimension.fixedArrival ? Math.PI : 0; // Élise : face à la maison
   player.portalCooldown = true; // il faut sortir du portail avant de pouvoir repartir
 }
 const blockEntities = new BlockEntities();
@@ -158,10 +165,16 @@ blockEntities.onCreate = (be, x, y, z) => {
 // Ambiance de la dimension : ciel, nuages, ombres, lumière ambiante des shaders.
 if (!dimension.hasSky) {
   sky.mesh.visible = false;
-  clouds.mesh.visible = false;
-  cycle.sun.castShadow = false;
+  clouds.mesh.visible = dimension.fixedDay === true;
+  cycle.sun.castShadow = dimension.fixedDay === true;
   scene.background = new THREE.Color(dimension.fogColor);
 }
+// Élise : plein jour permanent, soleil fixe (ombres des tours), pour les shaders et les créatures.
+const FIXED_SUN = new THREE.Vector3(0.45, 0.82, 0.35).normalize();
+const fixedDayCycle = {
+  daylight: 1, sunDir: FIXED_SUN, sunColor: new THREE.Color(0xfffbe8),
+  horizon: new THREE.Color(dimension.fogColor ?? 0xffffff),
+};
 for (const m of [world.materials.solid, world.materials.water]) {
   const u = m.userData.uniforms;
   u.uAmbient?.value.setRGB(...dimension.ambient);
@@ -348,9 +361,16 @@ async function travel(target, opts = {}) {
   const to = getDimension(target);
   const k = dimension.scale / to.scale;
   const p = player.position;
+  // Points de retour : en quittant une dimension, on retient où l'on était (pour y revenir quand
+  // la dimension visée a une arrivée fixe, comme Élise).
+  const returnPoints = { ...(meta?.returnPoints ?? {}), [dimensionId]: { x: p.x, z: p.z } };
+  meta = { ...(meta ?? {}), returnPoints };
+  const back = target === 'surface' && to.scale === dimension.scale ? returnPoints.surface : null;
   pendingArrival = opts.exact ? { x: opts.x, y: opts.y, z: opts.z, exact: true }
     : opts.spawn ? { spawn: true }
-    : { x: Math.floor(p.x * k) + 0.5, z: Math.floor(p.z * k) + 0.5, portal: !!opts.portal };
+    : to.fixedArrival ? { ...to.fixedArrival, portal: !!opts.portal, portalKey: opts.portalKey }
+    : back ? { x: back.x, z: back.z, portal: true, portalKey: opts.portalKey }
+    : { x: Math.floor(p.x * k) + 0.5, z: Math.floor(p.z * k) + 0.5, portal: !!opts.portal, portalKey: opts.portalKey };
   pendingDimension = target;
   hud.toast(target === 'fournaise' ? 'Voyage vers la Fournaise…' : 'Retour à la surface…');
   document.exitPointerLock();
@@ -359,7 +379,11 @@ async function travel(target, opts = {}) {
   await save('travel');
   location.reload();
 }
-player.onPortal = () => travel(dimensionId === 'fournaise' ? 'surface' : 'fournaise', { portal: true });
+// Portail : de la surface vers la dimension du portail, et de toute autre dimension vers la surface.
+player.onPortal = (key) => {
+  const target = dimensionId !== 'surface' ? 'surface' : key === 'portail_elise' ? 'elise' : 'fournaise';
+  travel(target, { portal: true, portalKey: key });
+};
 let stopSaving = false;
 let lastAutosave = 0;
 let editTimer = 0;
@@ -375,7 +399,7 @@ async function save(reason) {
     };
     const nextMeta = {
       seed, time: cycle.time, player: player.serialize(), dimension: pendingDimension ?? dimensionId, dims,
-      arrival: pendingArrival, created: meta?.created ?? Date.now(),
+      arrival: pendingArrival, returnPoints: meta?.returnPoints, created: meta?.created ?? Date.now(),
     };
     if (chunkStorage !== storage) {
       await chunkStorage.save({ of: worldName }, chunks);
@@ -415,7 +439,17 @@ function frame() {
   blockEntities.tick(dt);
   world.update(player.position);
   cycle.update(dt, player.position);
-  if (!dimension.hasSky) {
+  if (dimension.fixedDay) {
+    // Élise : soleil fixe, ciel vert clair, lumière douce.
+    cycle.sun.intensity = 2.2;
+    cycle.sun.color.copy(fixedDayCycle.sunColor);
+    cycle.sun.position.copy(player.position).addScaledVector(FIXED_SUN, 160);
+    cycle.sun.target.position.copy(player.position);
+    cycle.ambient.intensity = 1.05;
+    cycle.ambient.color.setRGB(0.86, 1.0, 0.84);
+    cycle.ambient.groundColor.setRGB(0.42, 0.52, 0.38);
+    cycle.daylight = 1;
+  } else if (!dimension.hasSky) {
     // Fournaise : ni soleil ni lune, lumière ambiante fixe et chaude.
     cycle.sun.intensity = 0;
     cycle.ambient.intensity = 0.55;
@@ -426,7 +460,7 @@ function frame() {
   if (player.difficulty === 'paisible') removeHostiles();
   sky.update(camera, cycle);
   clouds.update(camera, cycle, elapsed);
-  world.updateShaders(elapsed, cycle);
+  world.updateShaders(elapsed, dimension.fixedDay ? fixedDayCycle : cycle);
   updateFog();
   fx.update(dt);
 

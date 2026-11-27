@@ -6,15 +6,29 @@ import { registerNeighborUpdate, registerShape, registerUse } from '../world/beh
 
 export const MIN_W = 2, MIN_H = 3, MAX_INNER = 21;
 
-const isObsidian = (n) => n === BLOCK.OBSIDIENNE;
-const isPortal = (n) => BLOCK_DEFS[n]?.key === 'portail_fournaise';
-const isFillable = (n) => n === BLOCK.AIR || BLOCK_DEFS[n]?.key === 'feu' || isPortal(n);
+/**
+ * Types de portails : cadre, bloc de portail, dimension visée. La Fournaise s'ouvre avec un cadre
+ * d'obsidienne et un briquet ; Élise avec un cadre de bibliothèques et un marteau de juge.
+ */
+export const PORTAL_TYPES = {
+  fournaise: { key: 'portail_fournaise', frame: BLOCK.OBSIDIENNE, portal: BLOCK.PORTAIL_FOURNAISE, dimension: 'fournaise' },
+  elise: { key: 'portail_elise', frame: BLOCK.BIBLIOTHEQUE, portal: BLOCK.PORTAIL_ELISE, dimension: 'elise' },
+};
+const FOURNAISE = PORTAL_TYPES.fournaise;
+const isAnyPortal = (n) => BLOCK_DEFS[n]?.model === 'portal';
+const isFillable = (n) => n === BLOCK.AIR || BLOCK_DEFS[n]?.key === 'feu' || isAnyPortal(n);
+/** Type de portail d'un bloc (ou null). */
+export function portalTypeOf(num) {
+  const key = BLOCK_DEFS[num]?.key;
+  return Object.values(PORTAL_TYPES).find((t) => t.key === key) ?? null;
+}
 
 /**
  * Cherche un cadre valide qui contient la case (x, y, z), dans le plan `axis` ('x' : le portail
  * s'étend en X, 'z' : en Z). Rend { axis, x0, y0, z0, w, h } (coin bas de l'intérieur) ou null.
  */
-export function findFrame(world, x, y, z, axis) {
+export function findFrame(world, x, y, z, axis, T = FOURNAISE) {
+  const isObsidian = (n) => n === T.frame;
   if (!isFillable(world.getBlock(x, y, z))) return null;
   const dx = axis === 'x' ? 1 : 0, dz = axis === 'z' ? 1 : 0;
   // Descendre jusqu'au bas de l'intérieur.
@@ -51,8 +65,8 @@ export function findFrame(world, x, y, z, axis) {
 let filling = false;
 
 /** Remplit l'intérieur du cadre de blocs de portail. */
-export function fillFrame(world, f) {
-  const num = withState(BLOCK.PORTAIL_FOURNAISE, { axis: f.axis });
+export function fillFrame(world, f, T = FOURNAISE) {
+  const num = withState(T.portal, { axis: f.axis });
   const dx = f.axis === 'x' ? 1 : 0, dz = f.axis === 'z' ? 1 : 0;
   filling = true;
   try {
@@ -63,9 +77,9 @@ export function fillFrame(world, f) {
 }
 
 /** Allume un portail dont l'intérieur contient (x, y, z). Rend le cadre allumé ou null. */
-export function tryLight(world, x, y, z) {
-  const f = findFrame(world, x, y, z, 'x') ?? findFrame(world, x, y, z, 'z');
-  if (f) fillFrame(world, f);
+export function tryLight(world, x, y, z, T = FOURNAISE) {
+  const f = findFrame(world, x, y, z, 'x', T) ?? findFrame(world, x, y, z, 'z', T);
+  if (f) fillFrame(world, f, T);
   return f;
 }
 
@@ -73,16 +87,16 @@ export function tryLight(world, x, y, z) {
  * Construit un portail de 4×5 dont l'intérieur bas-gauche est en (x, y, z), avec une plateforme
  * d'obsidienne de chaque côté et de l'air autour (arrivée dans un monde sans portail proche).
  */
-export function buildPortal(world, x, y, z, axis = 'x') {
+export function buildPortal(world, x, y, z, axis = 'x', T = FOURNAISE) {
   filling = true;
   try {
-    return buildPortalInner(world, x, y, z, axis);
+    return buildPortalInner(world, x, y, z, axis, T);
   } finally {
     filling = false;
   }
 }
 
-function buildPortalInner(world, x, y, z, axis) {
+function buildPortalInner(world, x, y, z, axis, T) {
   const dx = axis === 'x' ? 1 : 0, dz = axis === 'z' ? 1 : 0;
   const px = dz, pz = dx; // perpendiculaire
   for (let i = -1; i <= 2; i++) {
@@ -92,14 +106,14 @@ function buildPortalInner(world, x, y, z, axis) {
       // Dégage l'air devant et derrière, pose la plateforme dessous.
       for (const side of [-1, 1]) {
         const sx = bx + px * side, sz = bz + pz * side;
-        if (j === -1) world.setBlock(sx, y - 1, sz, BLOCK.OBSIDIENNE);
+        if (j === -1) world.setBlock(sx, y - 1, sz, T.frame);
         else if (j <= 2) world.setBlock(sx, y + j, sz, BLOCK.AIR);
       }
-      world.setBlock(bx, y + j, bz, frame ? BLOCK.OBSIDIENNE : BLOCK.AIR);
+      world.setBlock(bx, y + j, bz, frame ? T.frame : BLOCK.AIR);
     }
   }
   const f = { axis, x0: x, y0: y, z0: z, w: 2, h: 3 };
-  fillFrame(world, f);
+  fillFrame(world, f, T);
   return f;
 }
 
@@ -107,7 +121,8 @@ function buildPortalInner(world, x, y, z, axis) {
  * Cherche un bloc de portail dans un rayon horizontal autour de (x, z), dans les chunks chargés.
  * Rend { x, y, z } du bloc de portail le plus bas et le plus proche, ou null.
  */
-export function findNearbyPortal(world, x, z, radius, minY, maxY) {
+export function findNearbyPortal(world, x, z, radius, minY, maxY, T = FOURNAISE) {
+  const isPortal = (n) => n >= T.portal && n < T.portal + 2;
   let best = null, bestD = Infinity;
   for (let bx = Math.floor(x - radius); bx <= x + radius; bx++) {
     for (let bz = Math.floor(z - radius); bz <= z + radius; bz++) {
@@ -158,16 +173,28 @@ registerShape('portal', {
 
 // Un voisin a changé : si le portail n'est plus fermé dans son plan, il s'éteint (et ses voisins
 // de portail suivent par notifications successives).
-registerNeighborUpdate('portail_fournaise', ({ world, x, y, z, num }) => {
-  if (filling) return;
-  const axis = stateOf(num).axis;
-  const dx = axis === 'x' ? 1 : 0, dz = axis === 'z' ? 1 : 0;
-  const ok = (n) => isObsidian(n) || isPortal(n);
-  const neighbors = [
-    world.getBlock(x, y - 1, z), world.getBlock(x, y + 1, z),
-    world.getBlock(x - dx, y, z - dz), world.getBlock(x + dx, y, z + dz),
-  ];
-  if (!neighbors.every(ok)) world.setBlock(x, y, z, BLOCK.AIR);
+for (const T of Object.values(PORTAL_TYPES)) {
+  registerNeighborUpdate(T.key, ({ world, x, y, z, num }) => {
+    if (filling) return;
+    const axis = stateOf(num).axis;
+    const dx = axis === 'x' ? 1 : 0, dz = axis === 'z' ? 1 : 0;
+    const ok = (n) => n === T.frame || BLOCK_DEFS[n]?.key === T.key;
+    const neighbors = [
+      world.getBlock(x, y - 1, z), world.getBlock(x, y + 1, z),
+      world.getBlock(x - dx, y, z - dz), world.getBlock(x + dx, y, z + dz),
+    ];
+    if (!neighbors.every(ok)) world.setBlock(x, y, z, BLOCK.AIR);
+  });
+}
+
+// Clic droit sur une bibliothèque avec le marteau de juge : ouvre le portail d'Élise.
+registerUse('bibliotheque', ({ world, player }) => {
+  const item = player?.heldItem;
+  if (item?.kind !== 'gavel' || !player.target) return false;
+  const p = player.target.pos.clone().add(player.target.normal);
+  if (!tryLight(world, p.x, p.y, p.z, PORTAL_TYPES.elise)) return false;
+  player.useDurability?.(player.selected, 1);
+  return true;
 });
 
 // Clic droit sur de l'obsidienne avec un briquet : allume le portail devant la face visée.

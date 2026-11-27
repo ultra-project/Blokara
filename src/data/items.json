@@ -1602,7 +1602,7 @@
   },
   {
    "key": "marteau_juge",
-   "kind": "igniter",
+   "kind": "gavel",
    "stack": 1,
    "icon": {
     "shape": "hammer",
