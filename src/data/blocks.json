@@ -4139,9 +4139,9 @@
    "light": 15,
    "gravity": false,
    "colors": {
-    "top": "#f0c86a",
-    "side": "#f0c86a",
-    "bottom": "#d3b05d"
+    "top": "#eab250",
+    "side": "#eab250",
+    "bottom": "#cc9a46"
    }
   },
   {
@@ -5211,9 +5211,9 @@
    "light": 0,
    "gravity": false,
    "colors": {
-    "top": "#4c4c52",
-    "side": "#55555c",
-    "bottom": "#4b4b51"
+    "top": "#3e3e44",
+    "side": "#46464c",
+    "bottom": "#3a3a40"
    },
    "states": {
     "axis": [
@@ -5235,9 +5235,9 @@
    "light": 0,
    "gravity": false,
    "colors": {
-    "top": "#5c5c62",
-    "side": "#626268",
-    "bottom": "#56565c"
+    "top": "#4c4c52",
+    "side": "#525258",
+    "bottom": "#46464c"
    },
    "states": {
     "axis": [
@@ -5361,9 +5361,9 @@
    "light": 0,
    "gravity": false,
    "colors": {
-    "top": "#6a3448",
-    "side": "#7a2a3c",
-    "bottom": "#6b2535"
+    "top": "#5a2a3a",
+    "side": "#5c1a28",
+    "bottom": "#501722"
    },
    "states": {
     "axis": [
@@ -5443,9 +5443,9 @@
    "light": 0,
    "gravity": false,
    "colors": {
-    "top": "#7a0e10",
-    "side": "#7a0e10",
-    "bottom": "#6b0c0e"
+    "top": "#680c10",
+    "side": "#680c10",
+    "bottom": "#5a0a0e"
    }
   },
   {

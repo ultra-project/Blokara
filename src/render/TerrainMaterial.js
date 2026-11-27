@@ -330,8 +330,26 @@ export function createTerrainMaterial() {
         if (bFace > 3.5) {
           // Sprites (plantes, cultures, lianes, nénuphar) : couleur de l'atlas, pixels vides rejetés.
           vec4 s = spriteTexel(bVar, vSprite);
+          if (bPat == P_FIRE) {
+            // Feu : langues de flammes pixelisées qui montent, couleur du sprite (orange ou bleu des âmes).
+            vec2 sp = (floor(vSprite * 16.0) + 0.5) / 16.0;
+            vec2 cellF = floor(vWorldPos.xz + 0.5);
+            float n = valueNoise(vec2(sp.x * 5.0 + cellF.x * 3.1 + cellF.y * 1.7, sp.y * 3.5 - uTime * 2.6));
+            float n2 = valueNoise(vec2(sp.x * 9.0 - cellF.y, sp.y * 6.0 - uTime * 4.1));
+            float heat = n * 0.75 + n2 * 0.35 + (1.0 - sp.y) * 1.05 - 0.62 - abs(sp.x - 0.5) * 0.9;
+            if (heat < 0.1) discard;
+            vec3 tint = spriteTexel(bVar, vec2(0.5, 0.06)).rgb;
+            bool soul = tint.b > tint.r;
+            vec3 c0 = soul ? vec3(0.05, 0.35, 0.55) : vec3(0.7, 0.12, 0.02);
+            vec3 c1 = soul ? vec3(0.25, 0.8, 0.95) : vec3(1.0, 0.5, 0.06);
+            vec3 c2 = soul ? vec3(0.8, 1.0, 1.0) : vec3(1.0, 0.92, 0.45);
+            vec3 fc = heat < 0.35 ? mix(c0, c1, (heat - 0.1) / 0.25) : mix(c1, c2, clamp((heat - 0.35) / 0.4, 0.0, 1.0));
+            diffuseColor.rgb = fc;
+            bEmit = 1.6;
+          } else {
           if (s.a < 0.5) discard;
           diffuseColor.rgb = mix(s.rgb, s.rgb * s.rgb, 0.4) * bLight; // un peu plus saturé : les sprites n'ont pas de grain
+          }
         } else {
           if (patternHole(bPat, bVar, bFace, vWorldPos, vFaceNormal)) discard;
           vec2 plane = facePlane(vWorldPos - vFaceNormal * 0.01, vFaceNormal);
@@ -610,6 +628,144 @@ export function createTerrainMaterial() {
               detail = mix(0.7, 1.15, grain);
               if (p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0) detail *= 0.85;
             }
+          } else if (bPat == P_PORTAL) {
+            // Portail : nappe violette continue d'un bloc à l'autre, tourbillons qui dérivent
+            // lentement (déformation du domaine qui tourne avec le temps), pixelisée, émissive.
+            vec2 q = texel * 1.4;
+            float t = uTime;
+            vec2 warp = vec2(sin(t * 0.9 + q.y * 2.3), cos(t * 0.7 + q.x * 2.1)) * 0.45;
+            float ang = t * 0.35;
+            mat2 rot = mat2(cos(ang), -sin(ang), sin(ang), cos(ang));
+            float n = fbm(rot * (q + warp) + vec2(t * 0.15, -t * 0.25));
+            float band = sin(n * 14.0 - t * 2.4) * 0.5 + 0.5;
+            float v = n * 0.7 + band * 0.3;
+            col = mix(vec3(0.16, 0.02, 0.34), vec3(0.5, 0.14, 0.86), smoothstep(0.3, 0.75, v));
+            if (band > 0.93 && n > 0.45) col = vec3(0.78, 0.55, 1.0);
+            if (hash21(texel + floor(t * 5.0) * 0.37) > 0.99) col = vec3(0.95, 0.85, 1.0); // étincelles
+            bEmit = 0.9;
+            detail = 1.0;
+          } else if (bPat == P_NETHERRACK) {
+            // Roche ardente : grumeaux de 2×2 pixels de tons variés, veines sombres sinueuses.
+            float clump = hash21(floor(plane * 8.0) / 8.0 + cell * 0.13);
+            detail = mix(0.78, 1.16, clump) * mix(0.92, 1.06, grain);
+            float vein = abs(fract((p.y + floor(3.0 * sin(p.x * 0.55 + hash21(cell) * 6.0))) / 7.0) - 0.5);
+            if (vein < 0.05 && hash21(vec2(p.x, cell.x + cell.y)) > 0.3) detail *= 0.62;
+            if (hash21(texel + 3.7) > 0.95) col = col * vec3(1.3, 0.95, 0.85);
+          } else if (bPat == P_SOUL_SAND) {
+            // Sable des âmes : grain sombre et, çà et là, des visages discrets (yeux, bouche).
+            vec2 qd = floor(p / 8.0);
+            vec2 lp = p - qd * 8.0;
+            float hf = hash21(qd + cell * 2.0 + 5.3);
+            detail = mix(0.82, 1.12, grain) * (0.92 + 0.16 * coarse);
+            if (hf > 0.5) {
+              float ox = floor(hash21(qd + cell + 1.7) * 2.0);
+              vec2 lq = lp - vec2(ox, 0.0);
+              bool eye = lq.y == 5.0 && (lq.x == 1.0 || lq.x == 4.0);
+              bool mouth = (lq.y == 2.0 && lq.x >= 2.0 && lq.x <= 3.0) || (hf > 0.8 && lq.y == 1.0 && lq.x >= 2.0 && lq.x <= 3.0);
+              if (eye || mouth) detail *= 0.5;
+              else if (lq.y == 6.0 && (lq.x == 1.0 || lq.x == 4.0)) detail *= 1.12;
+            }
+          } else if (bPat == P_SOUL_SOIL) {
+            // Terre des âmes : terre sombre, cailloux pâles, strates sur les côtés.
+            detail = mix(0.84, 1.1, grain) * (0.94 + 0.12 * coarse);
+            if (hash21(floor(plane * 5.0) / 5.0 + cell) > 0.82 && grain > 0.4) detail *= 1.25;
+            if (bFace == 2.0 && mod(p.y + floor(hash21(vec2(floor(p.x / 4.0), cell.y)) * 3.0), 5.0) == 0.0) detail *= 0.8;
+          } else if (bPat == P_ORE_NETHER) {
+            // Minerais ardents : roche ardente et cristaux (quartz) ou paillettes (or) de la couleur du bloc.
+            vec3 host = vec3(0.43, 0.165, 0.15);
+            float clump = hash21(floor(plane * 8.0) / 8.0 + cell * 0.13);
+            vec2 q = plane * 5.0;
+            float nug = step(0.58, hash21(floor(q) + cell * 3.1)) * step(0.3, hash21(texel + 11.0));
+            // Cristaux allongés en diagonale.
+            float diag = mod(p.x + p.y, 3.0) == 0.0 ? 1.0 : 0.0;
+            vec3 gem = col * mix(0.8, 1.18, grain) * (1.0 + diag * 0.12);
+            col = mix(host * mix(0.8, 1.12, clump), gem, nug);
+            detail = 1.0;
+          } else if (bPat == P_ANCIENT_DEBRIS) {
+            // Scories anciennes : couches tourbillonnantes sur les côtés, cernes sur le dessus.
+            if (bFace == 2.0) {
+              float band = sin(p.y * 1.25 + sin(p.x * 0.7 + cell.x) * 1.6);
+              detail = (0.88 + 0.16 * band) * mix(0.92, 1.08, grain);
+              if (p.x == 0.0 || p.x == 15.0) detail *= 0.75;
+            } else {
+              float ring = sin(length(f - 0.5) * 34.0 + atan(f.y - 0.5, f.x - 0.5) * 2.0);
+              detail = (0.86 + 0.18 * ring) * mix(0.92, 1.08, grain);
+            }
+            if (hash21(texel + 4.2) > 0.94) col = mix(col, vec3(0.62, 0.52, 0.48), 0.5);
+          } else if (bPat == P_BASALT) {
+            // Basalte : stries dans le sens de l'axe sur les côtés, bout rugueux bordé.
+            if (bFace == 2.0) {
+              float along = bVar == 1.0 ? p.y : p.x;
+              float across = bVar == 1.0 ? cell.x + cell.y : cell.y + cell.x;
+              detail = 0.66 + 0.32 * hash21(vec2(floor(along / 2.0), across));
+              if (mod(along, 2.0) == 0.0) detail *= 0.86;
+              detail *= mix(0.94, 1.06, grain);
+            } else {
+              detail = mix(0.72, 1.0, hash21(floor(plane * 8.0) / 8.0));
+              if (p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0) detail *= 0.72;
+              else if (p.x == 1.0 || p.y == 14.0) detail *= 1.12;
+            }
+          } else if (bPat == P_BLACKSTONE || bPat == P_BLACKSTONE_GILDED) {
+            // Pierre noire : très sombre, éclats gris bleutés ; dorée : pépites d'or brillantes.
+            detail = mix(0.78, 1.2, grain) * (0.88 + 0.24 * coarse);
+            if (hash21(texel + 6.1) > 0.93) col = mix(col, vec3(0.38, 0.36, 0.42), 0.7);
+            if (bPat == P_BLACKSTONE_GILDED) {
+              float g = valueNoise(plane * 3.5 + cell * 1.7);
+              if (g > 0.62 && hash21(texel + 2.0) > 0.25) {
+                col = mix(vec3(0.85, 0.62, 0.12), vec3(1.0, 0.86, 0.35), grain);
+                detail = 1.0;
+                bEmit = 0.12;
+              }
+            }
+          } else if (bPat == P_NYLIUM) {
+            // Champylium : dessus duveteux (carmin ou biscornu selon la variante), côtés de roche ardente.
+            vec3 moss = bVar == 1.0 ? vec3(0.1, 0.5, 0.45) : vec3(0.6, 0.11, 0.13);
+            float clump = hash21(floor(plane * 8.0) / 8.0 + cell * 0.13);
+            if (bFace == 0.0) {
+              col = moss * mix(0.82, 1.18, valueNoise(plane * 4.0)) ;
+              detail = mix(0.85, 1.12, grain);
+              if (hash21(texel + 8.0) > 0.93) detail *= 1.3;
+            } else {
+              detail = mix(0.78, 1.16, clump) * mix(0.92, 1.06, grain);
+              float edge = 1.0 - (2.0 + floor(hash21(vec2(texel.x, cell.y)) * 4.0)) / 16.0;
+              if (bFace == 2.0 && f.y > edge) { col = moss; detail = mix(0.85, 1.1, grain); }
+            }
+          } else if (bPat == P_STEM) {
+            // Tige : fibres verticales et pores lumineux ; bout : écorce autour d'une chair plus claire.
+            if (bFace == 2.0) {
+              float along = bVar == 1.0 ? p.y : p.x;
+              detail = 0.58 + 0.28 * hash21(vec2(along, cell.x + cell.y));
+              if (mod(along, 4.0) == 0.0) detail *= 0.78;
+              if (hash21(texel + 1.3) > 0.988) { col = col * 1.3 + vec3(0.08, 0.04, 0.0); detail = 1.0; bEmit = 0.15; }
+            } else {
+              bool bark = p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0 || p.x == 1.0 || p.y == 14.0;
+              detail = bark ? 0.72 : (0.98 + 0.12 * sin(length(f - 0.5) * 26.0)) * 1.15;
+              if (!bark) col = mix(col, col * vec3(1.35, 1.2, 1.25), 0.6);
+            }
+            detail *= mix(0.95, 1.05, grain);
+          } else if (bPat == P_WART) {
+            // Bloc de verrue : bosses charnues et petits pores sombres.
+            float bump = valueNoise(texel * 6.0 + cell * 3.0) * 0.6 + valueNoise(texel * 13.0) * 0.4;
+            detail = (0.62 + 0.55 * bump) * mix(0.9, 1.08, grain);
+            if (hash21(texel + 2.7) > 0.93) detail *= 0.5;
+            if (bump > 0.72) detail *= 1.12;
+          } else if (bPat == P_SHROOMLIGHT) {
+            // Lumichampi : cellules orangées lumineuses aux bords plus sombres.
+            vec2 q = plane * 4.0;
+            vec2 g = fract(q + vec2(hash21(floor(q.yy)) * 0.5, 0.0));
+            float edge = min(min(g.x, 1.0 - g.x), min(g.y, 1.0 - g.y));
+            col = mix(col * vec3(0.72, 0.45, 0.3), col * vec3(1.05, 0.95, 0.8), smoothstep(0.05, 0.22, edge));
+            if (grain > 0.94) col = vec3(1.0, 0.82, 0.5);
+            bEmit = 0.35;
+            detail = 1.0;
+          } else if (bPat == P_NETHER_BRICKS) {
+            // Briques ardentes : petites briques de 8×4 pixels, joints épais, arêtes claires.
+            float row = floor(p.y / 4.0);
+            float bx = p.x + mod(row, 2.0) * 4.0;
+            vec2 brick = vec2(floor(bx / 8.0) + cell.x * 2.0, row + cell.y * 4.0);
+            float lx = mod(bx, 8.0), ly = mod(p.y, 4.0);
+            bool mortar = lx == 0.0 || ly == 0.0;
+            detail = mortar ? 0.45 : (0.88 + 0.22 * hash21(brick)) * (ly == 3.0 ? 1.12 : lx == 7.0 ? 0.88 : 1.0) * mix(0.94, 1.06, grain);
           }
           if (bFace == 3.0) {
             // Flamme de torche, cœur de lanterne : dégradé jaune -> orange qui vacille, émissif.
@@ -617,7 +773,7 @@ export function createTerrainMaterial() {
             col = mix(vec3(1.0, 0.45, 0.08), vec3(1.0, 0.86, 0.4), grain) * flick;
             detail = 1.0;
           }
-          diffuseColor.rgb = col * detail * (bPat == P_LAVA ? 1.0 : bLight);
+          diffuseColor.rgb = col * detail * (bPat == P_LAVA || bPat == P_PORTAL ? 1.0 : bLight);
         }
       `)
       .replace('#include <emissivemap_fragment>', /* glsl */ `
@@ -652,7 +808,7 @@ export function createTerrainMaterial() {
       `);
   };
 
-  material.customProgramCacheKey = () => 'blokara-terrain-v5';
+  material.customProgramCacheKey = () => 'blokara-terrain-v6';
   material.userData.uniforms = uniforms;
   return material;
 }

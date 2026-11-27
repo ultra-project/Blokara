@@ -8,7 +8,9 @@
    "planches_acajou",
    "planches_acacia",
    "planches_chene_noir",
-   "planches_cerisier"
+   "planches_cerisier",
+   "planches_carmin",
+   "planches_biscornues"
   ],
   "#laines": [
    "laine_blanche",
@@ -1219,6 +1221,139 @@
     "id": "bloc_voltite",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "brique_ardente"
+   },
+   "result": {
+    "id": "briques_ardentes",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "briques_ardentes"
+   },
+   "result": {
+    "id": "escaliers_briques_ardentes",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "briques_ardentes"
+   },
+   "result": {
+    "id": "dalle_briques_ardentes",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#|#",
+    "#|#"
+   ],
+   "key": {
+    "#": "briques_ardentes",
+    "|": "brique_ardente"
+   },
+   "result": {
+    "id": "barriere_briques_ardentes",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "quartz_ardent"
+   },
+   "result": {
+    "id": "bloc_quartz",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "pierre_noire"
+   },
+   "result": {
+    "id": "pierre_noire_polie",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "pierre_noire_polie"
+   },
+   "result": {
+    "id": "briques_pierre_noire",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "basalte"
+   },
+   "result": {
+    "id": "basalte_poli",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "pepite_or"
+   },
+   "result": {
+    "id": "lingot_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "verrue_ardente"
+   },
+   "result": {
+    "id": "bloc_verrue_ardente",
+    "count": 1
+   }
   }
  ],
  "shapeless": [
@@ -1818,6 +1953,33 @@
     "id": "poudre_voltite",
     "count": 9
    }
+  },
+  {
+   "ingredients": [
+    "tige_carmin"
+   ],
+   "result": {
+    "id": "planches_carmin",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "tige_biscornue"
+   ],
+   "result": {
+    "id": "planches_biscornues",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "lingot_or"
+   ],
+   "result": {
+    "id": "pepite_or",
+    "count": 9
+   }
   }
  ],
  "smelting": [
@@ -1876,6 +2038,22 @@
   {
    "input": "argile",
    "result": "terre_cuite"
+  },
+  {
+   "input": "roche_ardente",
+   "result": "brique_ardente"
+  },
+  {
+   "input": "minerai_quartz_ardent",
+   "result": "quartz_ardent"
+  },
+  {
+   "input": "minerai_or_ardent",
+   "result": "lingot_or"
+  },
+  {
+   "input": "scories_anciennes",
+   "result": "fragment_scories"
   }
  ],
  "fuels": {

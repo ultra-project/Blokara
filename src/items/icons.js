@@ -87,7 +87,35 @@ const MASKS = {
     '................', '................', '.....ooo........', '....oHhhoo......', '...oHhDhhhoo....',
     '...ohhhhDhhho...', '..oHhrhhhhhhDo..', '..ohhhhhhrhhDo..', '..ohhDhhhhhDDo..', '...ohhhhrhhDo...',
     '....oohhhhDo....', '......ooDDo.....', '........oo......', '................', '................', '................'],
+  // Briquet : anneau d'acier (couleur de l'objet) et éclat de silex (g/G).
+  flint_steel: [
+    '................', '..oooooo........', '.oHHhhhDo.......', '.oHooooDo.......', '.oho...oo.......',
+    '.oho............', '.ohDo...........', '..oDDoo.........', '...ooo..ooo.....', '.......oGGgo....',
+    '......oGGggGo...', '......oGgggGgo..', '.......ogggggo..', '........ogggo...', '.........ooo....', '................'],
+  seeds: [
+    '................', '................', '................', '.........oo.....', '....oo..oHho....',
+    '...oHho..oDo....', '...ohDo...o..oo.', '....oo......oHho', '.......oo...ohDo', '......oHho...oo.',
+    '..oo..ohDo......', '.oHho..oo...oo..', '.ohDo.......oHo.', '..oo........oDo.', '.............o..', '................'],
+  nugget: [
+    '................', '................', '................', '................', '..........oo....',
+    '.........oHho...', '...ooo...ohDo...', '..oHhho...oo....', '..ohhDo.........', '...oDo...ooo....',
+    '....o...oHhho...', '.......oHhhDo...', '........ohDDo...', '.........ooo....', '................', '................'],
+  quartz: [
+    '................', '..........o.....', '.........oHo....', '....o...oHhDo...', '...oHo..oHhDo...',
+    '...oHho.oHhDo...', '...oHhDooHhDo.o.', '....oHhDoHhDooHo', '....oHhhDhhDoHDo', '.....oHhhhhDoHDo',
+    '...ooohhhhhhDDo.', '..oHHhhhhhhhDo..', '...ooDDDDDDDo...', '.....oooooooo...', '................', '................'],
+  wart: [
+    '................', '................', '................', '......oo........', '.....oHho.oo....',
+    '....oHhhooHho...', '...oHhhhhhhhDo..', '..oHhohhhDhhhDo.', '..ohhhhhhhhohDo.', '..oHhhDhhhhhhDo.',
+    '...ohhhhhohhDDo.', '...oohhhhhhDDo..', '.....ooDDDDoo...', '.......oooo.....', '................', '................'],
+  scrap: [
+    '................', '................', '................', '....oooooo......', '...oHhhhhhoo....',
+    '..oHDhhhhDhhoo..', '..ohhDDhhhDhhDo.', '..ohhhhDDhhhhDo.', '..oDhhhhhDDhhDo.', '..ohDDhhhhhhDDo.',
+    '...ohhDDhhhDDo..', '...oohhhDDDDo...', '.....oooooo.....', '................', '................', '................'],
 };
+
+/** Formes propres à certains objets (sinon : forme `icon.shape` de items.json). */
+const SHAPE_BY_KEY = { quartz_ardent: 'quartz', pepite_or: 'nugget', verrue_ardente: 'wart', fragment_scories: 'scrap' };
 
 function shade(hex, k) {
   const n = parseInt(hex.slice(1), 16);
@@ -109,6 +137,7 @@ function drawMask(ctx, mask, color, metal = false) {
   const pal = {
     h: color, H: shade(color, 1.3), D: shade(color, 0.62), o: 'rgba(20,16,12,0.9)',
     s: '#8a6232', S: '#5a3e1e', w: metal ? '#c8ccd2' : '#f4f1ea', r: '#9a2a22',
+    g: '#3a3840', G: '#6c6a74',
   };
   for (let y = 0; y < 16; y++) {
     for (let x = 0; x < 16; x++) {
@@ -401,6 +430,46 @@ export function spritePixels(num) {
       }
       return p.d;
     }
+    case 'champignon_carmin': case 'champignon_biscornu': {
+      // Champignons de la Fournaise : pied clair, chapeau en dôme ; taches orange (biscornu)
+      // ou jaunes (carmin), liseré sombre sous le chapeau.
+      const carmin = key === 'champignon_carmin';
+      const foot = carmin ? [214, 190, 170] : [200, 196, 176];
+      p.rect(7, 9, 8, 15, (x, y) => (x === 7 ? foot : sh(foot, 0.8)));
+      p.set(6, 15, sh(foot, 0.75)); p.set(9, 15, sh(foot, 0.7));
+      p.disc(7.5, 7, 5.2, (x, y) => sh(c, y < 6 ? 1.15 : 0.92), 3.4);
+      p.rect(3, 9, 12, 9, sh(c, 0.55));
+      p.rect(7, 9, 8, 9, foot);
+      const spot = carmin ? [250, 210, 90] : [250, 140, 50];
+      for (const [x, y] of carmin ? [[5, 5], [9, 4], [11, 7], [4, 8]] : [[6, 4], [10, 6], [4, 7]]) p.set(x, y, spot);
+      return p.d;
+    }
+    case 'racines_carmin': case 'racines_biscornues': {
+      // Racines : touffe de filaments tordus qui se terminent en petites boules.
+      for (let i = 0; i < 7; i++) {
+        let x = 2 + i * 2 + (r() > 0.5 ? 1 : 0);
+        const top = 3 + Math.floor(r() * 8);
+        for (let y = 15; y >= top; y--) {
+          p.set(x, y, sh(c, 0.7 + (15 - y) * 0.03));
+          if (r() > 0.75) x += r() > 0.5 ? 1 : -1;
+        }
+        p.set(x, top - 1, sh(c, 1.25)); p.set(x + 1, top, sh(c, 1.1));
+      }
+      return p.d;
+    }
+    case 'feu': case 'feu_ames': {
+      // Feu : silhouette de flammes (le terrain l'anime dans le shader ; l'icône reste fixe).
+      const soul = key === 'feu_ames';
+      const c0 = soul ? [20, 110, 150] : [190, 40, 8], c1 = soul ? [80, 210, 240] : [255, 140, 20], c2 = soul ? [210, 255, 255] : [255, 230, 120];
+      for (let x = 0; x < 16; x++) {
+        const h = 6 + Math.round((Math.sin(x * 1.3) * 0.5 + 0.5) * 6 + r() * 3 - Math.abs(x - 7.5) * 0.4);
+        for (let y = 15; y >= 15 - h; y--) {
+          const t = (15 - y) / Math.max(1, h);
+          p.set(x, y, t > 0.75 ? c0 : t > 0.35 ? c1 : (Math.abs(x - 7.5) < 4 ? c2 : c1));
+        }
+      }
+      return p.d;
+    }
     case 'varech': {
       // Ruban ondulé avec des flotteurs.
       for (let y = 0; y < 16; y++) {
@@ -463,6 +532,21 @@ function cropSprite(p, def, r) {
           if (kind === 'betteraves') { p.rect(cx - 1, 14, cx + 1, 15, (x) => sh(c, x === cx - 1 ? 1.15 : 0.8)); }
           if (kind === 'pommes_de_terre') { p.set(cx, 15 - hh - 1, WHITE_P); p.set(cx + 1, 15 - hh - 1, WHITE_P); p.set(cx, 15 - hh - 2, YELLOW_P); }
         }
+      }
+      return p.d;
+    }
+    case 'culture_verrue_ardente': {
+      // Verrue ardente : bourgeons charnus qui gonflent et rougissent avec l'âge.
+      const age = st.age ?? 0;
+      const col = mixc([150, 60, 50], c, Math.min(1, t + 0.2));
+      const spots = [[3, 13], [8, 12], [12, 13], [5, 9], [10, 8], [7, 5], [13, 10], [2, 10]];
+      const n = 3 + age * 2;
+      for (let i = 0; i < Math.min(n, spots.length); i++) {
+        const [x, y0] = spots[i];
+        const y = Math.max(y0, 15 - 2 - age * 3 + (i % 3));
+        p.line(x, 15, x, y + 1, sh(col, 0.6));
+        p.disc(x, y, 0.8 + age * 0.45, (xx, yy) => sh(col, yy < y ? 1.2 : 0.85));
+        if (ripe) p.set(x - 1, y - 1, [255, 120, 100]);
       }
       return p.d;
     }
@@ -631,6 +715,24 @@ function drawBlock(ctx, def) {
         if (def.pattern === 'melon' && fi > 0) k *= (x >> 1) % 4 < 2 ? 1.2 : 0.9;
         if (def.pattern === 'hay' && fi > 0 && ((y >> 1) % 8 === 2 || (y >> 1) % 8 === 5)) col = [0.55, 0.22, 0.15];
         if (def.pattern === 'glowstone' || def.pattern === 'magma') k *= hashPix(x >> 2, y >> 2, 31) > 0.5 ? 1.2 : 0.75;
+        // Fournaise.
+        if (def.pattern === 'netherrack' || def.pattern === 'nylium') k *= hashPix(x >> 2, y >> 2, 41) > 0.5 ? 1.1 : 0.82;
+        if (def.pattern === 'nylium' && fi > 0) {
+          const edgeY = fi === 1 ? 9 + (x - 2) / 2 : 16 - (x - 16) / 2;
+          if (y < edgeY + 3 + hashPix(x, 0, 4) * 3) col = def.top; else col = def.side;
+        }
+        if (def.pattern === 'ore_nether') {
+          const speck = hashPix(x >> 2, y >> 2, def.num) > 0.6 && hashPix(x, y, 9) > 0.3;
+          if (!speck) col = [0.43, 0.165, 0.15];
+        }
+        if (def.pattern === 'nether_bricks' && fi > 0 && ((y >> 1) % 3 === 0 || ((x >> 1) + ((y >> 2) % 2) * 2) % 4 === 0)) k *= 0.5;
+        if (def.pattern === 'nether_bricks' && fi === 0 && ((x + y) >> 1) % 4 === 0) k *= 0.6;
+        if ((def.pattern === 'basalt' || def.pattern === 'stem') && fi > 0) k *= (x >> 1) % 2 === 0 ? 0.8 : 1.08;
+        if (def.pattern === 'blackstone_gilded' && hashPix(x >> 2, y >> 2, 51) > 0.7) col = [0.95, 0.75, 0.22];
+        if (def.pattern === 'shroomlight') k *= ((x >> 2) + (y >> 2)) % 2 ? 1.15 : 0.85;
+        if (def.pattern === 'wart') k *= hashPix(x >> 2, y >> 2, 61) > 0.5 ? 1.15 : 0.8;
+        if (def.pattern === 'soul_sand' && fi > 0 && (x >> 1) % 4 === 1 && (y >> 1) % 6 === 3) k *= 0.5;
+        if (def.pattern === 'ancient_debris') k *= ((y >> 1) + Math.round(Math.sin(x * 0.4) * 2)) % 3 === 0 ? 0.75 : 1.05;
         if (def.pattern === 'grass' && fi > 0) {
           const edgeY = fi === 1 ? 9 + (x - 2) / 2 : 16 - (x - 16) / 2; // haut du côté
           if (y < edgeY + 3 + hashPix(x, 0, 4) * 3) col = def.top;
@@ -713,7 +815,8 @@ export function iconCanvas(key) {
   if (item?.kind === 'block') {
     drawBlockIcon(ctx, BLOCK_DEFS[item.block]);
   } else if (item) {
-    drawMask(ctx, MASKS[item.icon?.shape] ?? MASKS.lump, item.icon?.color ?? '#888888', item.icon?.shape === 'bucket');
+    const shape = SHAPE_BY_KEY[key] ?? item.icon?.shape;
+    drawMask(ctx, MASKS[shape] ?? MASKS.lump, item.icon?.color ?? '#888888', shape === 'bucket');
   }
   cache.set(key, { canvas, url: null });
   return canvas;

@@ -72,6 +72,9 @@ function topSupport(num) {
 
 const SOIL = new Set(['bloc_herbe', 'terre', 'podzol', 'terre_labouree', 'mycelium', 'herbe_seche', 'boue', 'terre_sterile']);
 const SAND = new Set(['sable', 'sable_rouge']);
+// Fournaise : champylium et terre des âmes portent les champignons et les racines.
+const NETHER_SOIL = new Set(['champylium_carmin', 'champylium_biscornu', 'terre_ames']);
+const SOUL = new Set(['sable_ames', 'terre_ames']);
 
 // --- Formes -------------------------------------------------------------------------------------
 
@@ -195,11 +198,19 @@ export function canSurvive(world, num, x, y, z) {
       if (d.key === 'toile') return true;
       if (d.key === 'canne_a_sucre') return bd?.key === 'canne_a_sucre' || SOIL.has(bd?.key) || SAND.has(bd?.key);
       if (d.waterlogged) return sturdy(below) || bd?.key === d.key; // algues, varech (empilable)
+      // Feu : sur un bloc plein ; feu des âmes : sur le sable ou la terre des âmes.
+      if (d.key === 'feu') return sturdy(below);
+      if (d.key === 'feu_ames') return SOUL.has(bd?.key);
+      // Champignons et racines de la Fournaise : sur champylium (ou terre des âmes, ou une terre).
+      if (d.key === 'champignon_carmin' || d.key === 'champignon_biscornu' || d.key.startsWith('racines_')) {
+        return NETHER_SOIL.has(bd?.key) || SOIL.has(bd?.key);
+      }
       if (d.key.startsWith('champignon_')) return sturdy(below);
       if (d.key === 'buisson_mort') return SOIL.has(bd?.key) || SAND.has(bd?.key) || bd?.key === 'argile' || bd?.key === 'terre_cuite';
       return SOIL.has(bd?.key);
     }
-    case 'crop': return bd?.key === 'terre_labouree';
+    // La verrue ardente pousse sur le sable des âmes, les autres cultures sur la terre labourée.
+    case 'crop': return d.key === 'culture_verrue_ardente' ? bd?.key === 'sable_ames' : bd?.key === 'terre_labouree';
     case 'cactus': return bd?.key === 'cactus' || SAND.has(bd?.key);
     case 'lily': return isLiquid(below) && bd?.key === 'eau';
     case 'layer': return sturdy(below) || bd?.pattern === 'leaves' || (bd?.model === 'layer' && bd.state.layers === 8);

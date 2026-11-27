@@ -3,7 +3,7 @@
 // pour le culling des faces en bordure, l'occlusion ambiante et la lumière douce par sommet.
 //
 // Modèles (champ `model` de blocks.json) : cube, liquid, cross, crop, slab, stairs, door, trapdoor,
-// fence, fence_gate, wall, pane, ladder, vine, torch, layer, path, lantern, lily, cactus, bed.
+// fence, fence_gate, wall, pane, ladder, vine, torch, layer, path, lantern, lily, cactus, bed, portal.
 // Les formes en boîtes (modelBoxes) servent aussi aux collisions (src/gameplay/blocks-behaviors.js).
 //
 // Conventions d'orientation (état `facing`, n = −Z, e = +X, s = +Z, w = −X) :
@@ -75,6 +75,8 @@ for (let i = 0; i < BLOCK_COUNT; i++) {
   // Les dalles doubles opaques masquent et assombrissent comme un cube.
   OCCLUDES[i] = (d.fullCube || (d.model === 'slab' && d.state.type === 'double')) && d.layer === 'opaque' ? 1 : 0;
   if (d.pattern === 'planks' || d.pattern === 'door') WOOD[i] = essenceOf(d.key);
+  // Champylium : la variante choisit la couleur du dessus (0 = carmin, 1 = biscornu).
+  if (d.pattern === 'nylium') WOOD[i] = d.key.endsWith('_biscornu') ? 1 : 0;
   LEAFY[i] = d.pattern === 'leaves' ? 1 : 0;
   AXIS[i] = d.state.axis === 'x' ? 1 : d.state.axis === 'z' ? 2 : 0;
   SOLIDISH[i] = d.solid ? 1 : 0;
@@ -438,13 +440,24 @@ const SHEET = [0.93, 0.93, 0.9];
 const PILLOW = [0.98, 0.98, 0.96];
 // Plantes fixes : pas de décalage aléatoire ni de balancement.
 const RIGID = new Set(['canne_a_sucre', 'toile', 'buisson_mort', 'champignon_brun', 'champignon_rouge']);
-const NO_JITTER = new Set(['canne_a_sucre', 'toile', 'varech']);
+const NO_JITTER = new Set(['canne_a_sucre', 'toile', 'varech', 'feu', 'feu_ames']);
 
 function pushModel(t, def, x, y, z, wx, wz, tint, light) {
   const sky = (light >> 4) / 15, blk = (light & 15) / 15;
   const st = def.state;
   switch (def.model) {
     case 'torch': pushTorch(t, def, x, y, z, light); return;
+    case 'portal': {
+      // Portail : un plan vertical au milieu de la case, visible des deux côtés, selon `axis`
+      // (x : le portail s'étend en X). Il ne masque pas ses voisins (pas un cube plein).
+      const k = 0.5;
+      const p = st.axis === 'z'
+        ? [x + k, y, z + 1, x + k, y, z, x + k, y + 1, z, x + k, y + 1, z + 1]
+        : [x, y, z + k, x + 1, y, z + k, x + 1, y + 1, z + k, x, y + 1, z + k];
+      const n = st.axis === 'z' ? [1, 0, 0] : [0, 0, 1];
+      pushQuad(t, p, n[0], n[1], n[2], def.side, def.patternId, FACE_SIDE, null, 1, sky, blk, true);
+      return;
+    }
     case 'cross': {
       let jx = 0, jz = 0;
       if (!NO_JITTER.has(def.key) && !def.key.startsWith('pousse_')) {
