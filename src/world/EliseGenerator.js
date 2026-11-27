@@ -439,12 +439,14 @@ export class EliseGenerator {
       }
     }
     // Entablement et fronton triangulaire en marbre vert.
-    col(hallTop + 1, BLOCK.MARBRE_BLANC);
+    // Entablement plein au-dessus des colonnes : il porte l'inscription, bien visible.
+    const frieze = hallTop + 13;
+    for (let y = hallTop + 1; y <= frieze; y++) col(y, y === hallTop + 1 || y === frieze ? BLOCK.MARBRE_VERT : BLOCK.MARBRE_BLANC);
     const mid = (a + bnd) / 2, half = (bnd - a) / 2;
     const roofH = Math.max(0, Math.round((half - Math.abs(lx - mid)) / 2));
-    for (let y = hallTop + 2; y <= hallTop + 1 + roofH; y++) col(y, lz === front - 3 ? BLOCK.MARBRE_BLANC : BLOCK.MARBRE_VERT);
+    for (let y = frieze + 1; y <= frieze + roofH; y++) col(y, lz === front - 3 ? BLOCK.MARBRE_BLANC : BLOCK.MARBRE_VERT);
     // Inscription dorée sur l'entablement (face sud), centrée.
-    if (lz === front - 3) this.inscription(L.lines, lx, mid, hallTop - 6, col);
+    if (lz === front - 3) this.inscription(L.lines, lx, mid, frieze - 1, col);
   }
 
   institutionTower(plot, L, x, z, col) {
