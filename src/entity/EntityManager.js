@@ -1173,6 +1173,8 @@ export class EntityManager {
       if (hostiles >= NETHER_CAP) continue;
       const type = pickNetherType(this.biomeAt(x, z), this.structuresAt(x, z), rng);
       if (!type) continue;
+      // Les cubes de magma se divisent en mourant : on en limite le nombre pour garder de la variété.
+      if (type === 'cube_magma' && this.mobs.filter((m) => m.type === 'cube_magma' && !m.dead).length >= 8) continue;
       const spec = SPECIES[type];
       // Un sol solide sous une hauteur tirée autour de celle du joueur.
       const from = Math.floor(bottom + rng() * (top - bottom));
