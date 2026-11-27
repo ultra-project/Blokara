@@ -139,7 +139,7 @@ export const SPECIES = {
   },
   citoyen: { hp: 16, width: 0.6, height: 1.85, speed: 1.0, runSpeed: 3.2, eye: 1.56, elise: true },
   vice_de_procedure: {
-    hp: 8, width: 0.7, height: 0.9, hostile: true, speed: 1.0, runSpeed: 2.6, eye: 0.6, elise: true,
+    hp: 8, width: 0.8, height: 1.0, hostile: true, speed: 1.0, runSpeed: 2.6, eye: 0.7, elise: true,
     paper: true, flySpeed: 2.8, attackInterval: 2.2, safeFall: Infinity,
   },
   pile_de_dossiers: {
