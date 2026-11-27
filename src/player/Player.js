@@ -19,7 +19,10 @@ const STEP_HEIGHT = 0.6;
 const REACH = { survie: 4.5, creatif: 5 };
 const ATTACK_REACH = 3;
 const DOUBLE_TAP = 0.3;           // s
-const CREATIVE_REPEAT = 0.25;     // s entre deux actions en maintenant le clic
+const CREATIVE_REPEAT = 0.25;
+const PLACE_REPEAT_FIRST = 0.3;  // s avant que la pose se répète en maintenant le clic droit
+const PLACE_REPEAT = 0.2;        // s entre deux poses ensuite
+const RIGHT_GUARD_MS = 180;      // ms : un clic gauche si proche d'un clic droit est ignoré     // s entre deux actions en maintenant le clic
 const EAT_TIME = 1.6;             // s
 const HAND = { damage: 1, attackSpeed: 4 };
 
@@ -75,6 +78,7 @@ export class Player {
     this.clock = 0;
     this.locked = false;
     this.mouse = { left: false, right: false };
+    this.lastLeftDown = -1e9; this.lastRightDown = -1e9; this.placeRepeat = 0;
     this.actionCooldown = 0;
     this.mining = { key: null, progress: 0 };
     this.eating = 0;
@@ -169,8 +173,22 @@ export class Player {
 
     this.dom.addEventListener('mousedown', (e) => {
       if (!this.locked || this.dead) return;
-      if (e.button === 0) this.onLeftPress();
-      if (e.button === 2) { this.mouse.right = true; this.onRightPress(); }
+      const now = performance.now();
+      if (e.button === 0) {
+        // Clic gauche parasite pendant (ou juste après) un clic droit — pavé tactile, souris
+        // qui rebondit, deux boutons pressés ensemble : on l'ignore pour ne pas casser le bloc.
+        if (this.mouse.right || (e.buttons & 2) || now - this.lastRightDown < RIGHT_GUARD_MS) return;
+        this.lastLeftDown = now;
+        this.onLeftPress();
+      }
+      if (e.button === 2) {
+        this.lastRightDown = now;
+        // Un clic gauche arrivé juste avant le droit : on annule le minage en cours.
+        if (now - this.lastLeftDown < RIGHT_GUARD_MS) { this.mouse.left = false; this.mining = { key: null, progress: 0 }; }
+        this.mouse.right = true;
+        this.placeRepeat = PLACE_REPEAT_FIRST;
+        this.onRightPress();
+      }
       if (e.button === 1) { e.preventDefault(); this.pickBlock(); }
     });
     document.addEventListener('mouseup', (e) => {
@@ -608,6 +626,19 @@ export class Player {
           events.emit('player:eat', { id: item.key });
           if (!this.creative) this.inventory.removeFrom(this.selected, 1);
           this.eating = 0;
+        }
+      }
+    }
+
+    // Maintenir le clic droit avec un bloc en main : pose en continu.
+    if (this.mouse.right && !this.mouse.left) {
+      const item = this.heldItem;
+      if (item && (item.kind === 'block' || item.plants)) {
+        this.placeRepeat -= dt;
+        if (this.placeRepeat <= 0) {
+          this.placeRepeat = PLACE_REPEAT;
+          if (item.kind === 'block') this.placeBlock();
+          else this.placeBlock(BLOCK[item.plants.toUpperCase()]);
         }
       }
     }
