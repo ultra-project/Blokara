@@ -1652,6 +1652,24 @@
     "shape": "book",
     "color": "#2a4aa8"
    }
+  },
+  {
+   "key": "boulette_papier",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#ece6d2"
+   }
+  },
+  {
+   "key": "dossier",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "book",
+    "color": "#d8b86a"
+   }
   }
  ]
 }

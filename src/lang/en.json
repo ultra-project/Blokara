@@ -444,5 +444,18 @@
  "item.convention_1999": "1999 Convention",
  "desc.convention_1999": "International Convention for the Suppression of the Financing of Terrorism, New York, 9 December 1999.",
  "item.statut_rome": "Rome Statute",
- "desc.statut_rome": "1998 treaty creating the International Criminal Court."
+ "desc.statut_rome": "1998 treaty creating the International Criminal Court.",
+ "mob.juge": "Judge",
+ "mob.avocat": "Lawyer",
+ "mob.greffier": "Court Clerk",
+ "mob.gendarme": "Gendarme",
+ "mob.agent_antiterroriste": "PNAT Officer",
+ "mob.citoyen": "Citizen",
+ "mob.vice_de_procedure": "Procedural Flaw",
+ "mob.pile_de_dossiers": "Pile of Case Files",
+ "item.boulette_papier": "Paper Ball",
+ "desc.boulette_papier": "Thrown by a procedural flaw. Smoothed out, it is paper again.",
+ "item.dossier": "Case File",
+ "desc.dossier": "A cardboard folder full of court documents. Unpacks into three sheets of paper.",
+ "hint.avocat_conseil": "Right-click with paper: the lawyer drafts a legal text."
 }

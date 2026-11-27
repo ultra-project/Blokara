@@ -15,6 +15,14 @@
   {
    "ingredients": ["poudre_flambeur", "boule_slime"],
    "result": { "id": "creme_magma", "count": 1 }
+  },
+  {
+   "ingredients": ["boulette_papier"],
+   "result": { "id": "papier", "count": 1 }
+  },
+  {
+   "ingredients": ["dossier"],
+   "result": { "id": "papier", "count": 3 }
   }
  ],
  "smelting": [

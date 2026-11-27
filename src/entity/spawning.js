@@ -271,3 +271,63 @@ export function lavaSurfaceY(reader, x, z, from, to) {
   }
   return null;
 }
+
+// --- Élise ----------------------------------------------------------------------------------------
+// Ville du droit : la foule (citoyens, juges, avocats, greffiers, gendarmes, agents) se promène de jour
+// comme de nuit (moins nombreuse la nuit) ; les hostiles (vices de procédure, piles de dossiers) ne sortent
+// que dans le noir : la nuit, ou au fond des ruelles sombres entre les tours. Tous apparaissent sur un bloc
+// solide, au sec, à une hauteur proche de celle du joueur (on évite ainsi les toits des tours).
+export const ELISE_CIVIL_CAP = 24;     // foule autour du joueur (non hostiles)
+export const ELISE_HOSTILE_CAP = 12;
+export const ELISE_AGENT_CAP = 6;      // trois binômes au plus
+export const ELISE_MIN_DIST = 18;
+export const ELISE_MAX_DIST = 56;
+export const ELISE_HOSTILE_MIN_DIST = 22;
+export const ELISE_ANCHOR_RADIUS = 22; // rayon de promenade autour du point d'apparition
+export const ELISE_BIOME_IDS = ['elise_ville', 'elise_parc', 'elise_justice'];
+
+export const ELISE_SPAWNS = {
+  elise_ville: {
+    civil: [['citoyen', 60], ['gendarme', 10], ['avocat', 8], ['greffier', 5], ['juge', 3]],
+    hostile: [['vice_de_procedure', 50], ['pile_de_dossiers', 50]],
+  },
+  elise_parc: {
+    civil: [['citoyen', 75], ['gendarme', 7], ['avocat', 4], ['juge', 2]],
+    hostile: [['vice_de_procedure', 70], ['pile_de_dossiers', 30]],
+  },
+  elise_justice: {
+    civil: [['juge', 22], ['avocat', 22], ['greffier', 18], ['agent_antiterroriste', 12], ['gendarme', 10], ['citoyen', 16]],
+    hostile: [['pile_de_dossiers', 60], ['vice_de_procedure', 40]],
+  },
+};
+
+/** Table d'apparition d'un biome d'Élise (repli : les rues). */
+export function eliseSpawns(biome) {
+  return Object.hasOwn(ELISE_SPAWNS, biome) ? ELISE_SPAWNS[biome] : ELISE_SPAWNS.elise_ville;
+}
+
+/** Espèce d'Élise qui apparaît dans `biome` : `hostile` vrai pour un hostile, sinon une créature de la foule. */
+export function pickEliseType(biome, hostile = false, rng = Math.random) {
+  const t = eliseSpawns(biome);
+  return weighted(hostile ? t.hostile : t.civil, rng);
+}
+
+/** Taille d'un groupe d'Élise : [min, max]. Les agents vont toujours par deux. */
+export function eliseGroupSize(type) {
+  switch (type) {
+    case 'agent_antiterroriste': return [2, 2];
+    case 'citoyen': return [1, 3];
+    case 'avocat': case 'vice_de_procedure': return [1, 2];
+    default: return [1, 1];
+  }
+}
+
+/**
+ * Une créature d'Élise peut-elle apparaître les pieds en (x, y, z) ? Sur un bloc solide et opaque (pas sur
+ * un feuillage ni dans l'eau), avec la place de se tenir debout ; les hostiles en plus dans le noir.
+ */
+export function canSpawnEliseAt(reader, x, y, z, spec, daylight = 1) {
+  if (spec.hostile) return canSpawnHostileAt(reader, x, y, z, daylight, Math.min(spec.height, 4));
+  if (!canStandAt(reader, x, y, z, spec.height)) return false;
+  return !!OPAQUE[reader.get(x, y - 1, z)];
+}

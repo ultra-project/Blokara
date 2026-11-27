@@ -444,5 +444,18 @@
  "item.convention_1999": "Convention de 1999",
  "desc.convention_1999": "Convention internationale pour la répression du financement du terrorisme, New York, 9 décembre 1999.",
  "item.statut_rome": "Statut de Rome",
- "desc.statut_rome": "Traité de 1998 qui crée la Cour pénale internationale (génocide, crimes contre l’humanité, crimes de guerre, crime d’agression)."
+ "desc.statut_rome": "Traité de 1998 qui crée la Cour pénale internationale (génocide, crimes contre l’humanité, crimes de guerre, crime d’agression).",
+ "mob.juge": "Juge",
+ "mob.avocat": "Avocat",
+ "mob.greffier": "Greffier",
+ "mob.gendarme": "Gendarme",
+ "mob.agent_antiterroriste": "Agent du PNAT",
+ "mob.citoyen": "Citoyen",
+ "mob.vice_de_procedure": "Vice de procédure",
+ "mob.pile_de_dossiers": "Pile de dossiers",
+ "item.boulette_papier": "Boulette de papier",
+ "desc.boulette_papier": "Lancée par un vice de procédure. Une fois défroissée, c'est encore du papier.",
+ "item.dossier": "Dossier",
+ "desc.dossier": "Chemise cartonnée pleine de pièces de procédure. Se défait en trois feuilles de papier.",
+ "hint.avocat_conseil": "Clic droit avec un papier : l'avocat rédige un texte juridique."
 }

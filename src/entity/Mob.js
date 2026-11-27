@@ -10,6 +10,7 @@ import {
   GoalSelector, PanicGoal, WanderGoal, LookAtPlayerGoal, IdleLookGoal, SeekShadeGoal, MeleeGoal, RangedGoal,
   AvoidPlayerGoal, EatGrassGoal, TemptGoal, BreedGoal, FollowParentGoal, GoHomeGoal, SitGoal, FollowOwnerGoal,
   ExplodeGoal, SlimeGoal, SwimGoal, FlyGoal, BarterGoal, HoverGoal, GhastGoal, StriderGoal,
+  CounselGoal, FollowPartnerGoal, PaperGoal,
 } from './ai.js';
 import { BLOCK } from '../world/blocks.js';
 import { events } from '../events.js';
@@ -40,6 +41,14 @@ function buildGoals(m) {
     return [new PanicGoal(m), new BreedGoal(m), new TemptGoal(m), new FollowParentGoal(m), new StriderGoal(m), ...look()];
   }
   if (s.piglin) return [new BarterGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
+  // Élise.
+  if (s.paper) return [new PaperGoal(m)];
+  if (s.counsel) return [new CounselGoal(m), new PanicGoal(m), new WanderGoal(m), ...look()];
+  if (s.guard) {
+    const goals = [new MeleeGoal(m), new WanderGoal(m), ...look()];
+    if (s.patrols) goals.push(new FollowPartnerGoal(m));
+    return goals;
+  }
   if (s.hostile && s.food) {
     // Sanglier ardent : les adultes chargent, les petits suivent leurs parents ; tous fuient le champylium biscornu.
     return [new PanicGoal(m), new BreedGoal(m), new MeleeGoal(m), new TemptGoal(m), new FollowParentGoal(m), new WanderGoal(m), ...look()];
@@ -109,6 +118,8 @@ export class Mob {
     this.barterTicks = 0;         // groinard : temps restant à examiner un lingot d'or
     this.chargeTicks = 0;         // flambeur, spectre : préparation du tir (20 ticks)
     this.cold = false;            // arpenteur hors de la lave
+    this.counselTicks = 0;        // avocat : temps restant à rédiger
+    this.leader = null;           // agent : équipier de tête du binôme (null pour celui de tête)
 
     this.body = new Body(base.width, base.height);
     this.body.position.set(x, y, z);
@@ -234,6 +245,11 @@ export class Mob {
         this.panicTime = 3;
         this.threat = { x: fx + 0.5, z: fz + 0.5 };
       }
+    }
+    // Gendarme, agent : ils s'en prennent aux hostiles qui rôdent près d'eux.
+    if (s.guard && !this.target && this.age % 20 === 0) {
+      const foe = ctx.findThreat?.(this, s.guard);
+      if (foe) this.target = foe;
     }
     this.updateTarget();
   }
@@ -600,7 +616,7 @@ export class Mob {
     const dx = t.x - p.x, dy = t.y - p.y, dz = t.z - p.z;
     const len = Math.hypot(dx, dy, dz) || 1;
     // Flambeur et spectre ralentissent à l'approche du point visé (pas d'oscillation autour).
-    const glide = this.base.hovers || this.base.ghast;
+    const glide = this.base.hovers || this.base.ghast || this.base.paper;
     const sp = (this.base.flySpeed ?? 2.5) * (glide ? Math.min(1, len / 1.5) : 1);
     const bob = this.base.flies ? Math.sin(this.age * 0.9 + this.id) * 1.2 // vol heurté de la chauve-souris
       : glide ? Math.sin(this.age * 0.12 + this.id) * 0.35 : 0;      // lente respiration en vol stationnaire
@@ -759,6 +775,7 @@ export class Mob {
       hanging: this.hanging, inWater: b.inWater, vy: b.velocity.y, speed,
       fuse: s.explodes ? this.fuse / (s.fuse * 20) : 0, baby: this.baby,
       charge: this.chargeTicks / 20, barter: this.barterTicks > 0 ? 1 : 0, cold: this.cold,
+      counsel: this.counselTicks > 0 ? 1 : 0,
     });
 
     // Échelle : petit, slime selon sa taille (qui s'écrase à l'atterrissage et s'étire au saut), rampeur qui gonfle.

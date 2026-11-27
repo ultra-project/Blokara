@@ -8,15 +8,21 @@
 //   spawnItem(x, y, z, stack, opts)         lâche un objet au sol
 //   pickEntity(origin, dir, maxDist)        créature visée (clic gauche et clic droit)
 //   attack(entity, damage, dir, opts)       coup du joueur
-//   interact(entity, player) → bool         clic droit du joueur sur une créature (nourrir, tondre, apprivoiser)
+//   interact(entity, player) → bool         clic droit du joueur sur une créature (nourrir, tondre, apprivoiser,
+//                                           troquer, demander conseil à un avocat avec un papier)
 //   explode(x, y, z, power, opts)           explosion (dégâts, blocs cassés, événement `explosion`)
-//   shootFireball(mob, target, kind)        boule de feu ('petite' : flambeur, 'grosse' : spectre)
+//   shootFireball(mob, target, kind)        boule de feu ('petite' : flambeur, 'grosse' : spectre) ou boulette de
+//                                           papier ('boulette' : vice de procédure)
 //   ignite(x, y, z)                         allume un feu dans une case d'air posée sur un bloc solide
 //   applyWither(seconds)                    flétrissement du joueur (squelette flétri)
 //   serialize() / restore(data)             sauvegarde
 //
 // Fournaise (world.dimension.id === 'fournaise') : seules les créatures de la Fournaise y apparaissent
 // (table par biome et par structure, `world.generator.structuresAt`), et elles n'apparaissent jamais ailleurs.
+//
+// Élise (world.dimension.id === 'elise') : de même, seules les créatures d'Élise y apparaissent (table par
+// biome : elise_ville, elise_parc, elise_justice), et jamais ailleurs. Les gendarmes et agents défendent la
+// foule : ils attaquent les hostiles proches (`findThreat`) et le joueur qui frappe une créature paisible.
 import * as THREE from 'three';
 import { TICK } from './Body.js';
 import { BlockReader, SOLID, LIQUID, IS_WATER } from './blockReader.js';
@@ -25,13 +31,15 @@ import { Arrow, aimArrow } from './Arrow.js';
 import { Fireball, aimFireball } from './Fireball.js';
 import { ItemEntity, mergeStacks, canMergeStacks, MERGE_RADIUS, PICKUP_DELAY_DEFAULT } from './ItemEntity.js';
 import { SPECIES, FOLLOW_RANGE, LOVE_TICKS, BREED_COOLDOWN, GROW_TICKS, woolItem } from './species.js';
-import { rollLoot, rollBarter } from './loot.js';
+import { rollLoot, rollBarter, rollCounsel } from './loot.js';
 import {
   PASSIVE_CAP, HOSTILE_CAP, WATER_CAP, AMBIENT_CAP, VILLAGER_CAP, HOSTILE_MIN_DIST, HOSTILE_MAX_DIST,
   canSpawnHostileAt, canSpawnPassiveAt, canSpawnInWaterAt, canSpawnBatAt, shouldDespawnHostile,
   pickPassiveType, pickWaterType, pickHostileType, herdSize, chunkRoll,
   NETHER_CAP, NETHER_PASSIVE_CAP, NETHER_MIN_DIST, NETHER_MAX_DIST, STRIDER_CHANCE,
   pickNetherType, netherGroupSize, canSpawnNetherAt, lavaSurfaceY,
+  ELISE_CIVIL_CAP, ELISE_HOSTILE_CAP, ELISE_AGENT_CAP, ELISE_MIN_DIST, ELISE_MAX_DIST, ELISE_HOSTILE_MIN_DIST,
+  ELISE_ANCHOR_RADIUS, pickEliseType, eliseGroupSize, canSpawnEliseAt,
 } from './spawning.js';
 import { findGround } from './ai.js';
 import { Effects } from './effects.js';
@@ -56,6 +64,8 @@ const VILLAGE_RADIUS = 16;       // rayon de promenade des villageois autour de 
 const EXPLOSION_RAYS = 12;       // rayons par arête du cube de directions (12³ − 10³ = 728 rayons)
 const BARTER_TICKS = 60;         // le groinard examine le lingot 3 s avant de lâcher son troc
 const WITHER_PERIOD = 40;        // flétrissement : 1 PV toutes les 2 s
+const COUNSEL_TICKS = 50;        // l'avocat rédige 2,5 s avant de remettre son texte
+const GUARD_ALERT = 16;          // blocs : gendarmes et agents qui voient le joueur frapper un passant
 
 export class EntityManager {
   /**
@@ -108,6 +118,11 @@ export class EntityManager {
   /** Le monde est-il la Fournaise ? */
   get inNether() {
     return this.world?.dimension?.id === 'fournaise';
+  }
+
+  /** Le monde est-il Élise (dimension du droit) ? */
+  get inElise() {
+    return this.world?.dimension?.id === 'elise';
   }
 
   countCategory(category) {
@@ -399,7 +414,35 @@ export class EntityManager {
         m.threat = entity.threat;
       }
     }
+    // Élise : qui frappe un passant, un juge, un avocat ou un greffier a affaire aux gendarmes et aux agents.
+    if (survival && s.elise && !s.hostile && !s.guard) this.alertGuards(entity, pl);
     return true;
+  }
+
+  /** Les gendarmes et agents qui voient `victim` se faire frapper s'en prennent à `attacker`. */
+  alertGuards(victim, attacker) {
+    let n = 0;
+    for (const m of this.mobs) {
+      if (m === victim || !m.alive || !m.base.guard) continue;
+      if (m.position.distanceToSquared(victim.position) > GUARD_ALERT * GUARD_ALERT) continue;
+      m.provoke(attacker);
+      n++;
+    }
+    return n;
+  }
+
+  /**
+   * Hostile le plus proche de `guard` à moins de `range` blocs, s'il le voit (gendarme, agent), ou null.
+   * Appelé toutes les secondes par chaque garde sans cible.
+   */
+  findThreat(guard, range) {
+    let best = null, bestD = range * range;
+    for (const m of this.mobs) {
+      if (!m.hostile || !m.alive || m.frozen) continue;
+      const d = m.position.distanceToSquared(guard.position);
+      if (d < bestD) { bestD = d; best = m; }
+    }
+    return best && this.lineOfSight(guard, best) ? best : null;
   }
 
   /** Dégâts infligés au joueur par une créature ou un projectile (l'invulnérabilité est gérée par le joueur). */
@@ -428,10 +471,11 @@ export class EntityManager {
     if (target === this.player) {
       const hit = this.hurtPlayer(attacker, amount, 'mob', dx, dz);
       if (hit && s?.charges && target.velocity) {
-        const len = Math.hypot(dx, dz) || 1;
-        target.velocity.x += dx / len * 5;
-        target.velocity.z += dz / len * 5;
-        target.velocity.y = Math.max(target.velocity.y, 9);
+        // Le sanglier projette en l'air ; la pile de dossiers repousse loin, à ras du sol.
+        const len = Math.hypot(dx, dz) || 1, push = s.shoves ? 9 : 5;
+        target.velocity.x += dx / len * push;
+        target.velocity.z += dz / len * push;
+        target.velocity.y = Math.max(target.velocity.y, s.shoves ? 5 : 9);
         target.onGround = false;
       }
       if (hit && s?.withers) this.applyWither(s.withers);
@@ -439,7 +483,7 @@ export class EntityManager {
     }
     if (target instanceof Mob) {
       const hit = target.hurt(amount, { x: dx, z: dz }, { attacker, knockback: s?.charges ? 1.4 : 0.6 });
-      if (hit && s?.charges) target.body.velocity.y = 8;
+      if (hit && s?.charges) target.body.velocity.y = s.shoves ? 5 : 8;
       return hit;
     }
     return false;
@@ -492,13 +536,14 @@ export class EntityManager {
     return arrow;
   }
 
-  /** Boule de feu tirée par `mob` vers `target` ('petite' : flambeur, 'grosse' : spectre). */
+  /** Boule de feu tirée par `mob` vers `target` ('petite' : flambeur, 'grosse' : spectre, 'boulette' : papier). */
   shootFireball(mob, target, kind = 'petite') {
-    const big = kind === 'grosse';
+    const big = kind === 'grosse', paper = kind === 'boulette';
     const from = new THREE.Vector3(mob.position.x, mob.position.y + mob.spec.eye - (big ? 0.6 : 0.2), mob.position.z);
     const th = target.height ?? target.spec?.height ?? 1.8;
     const to = new THREE.Vector3(target.position.x, target.position.y + th * 0.5, target.position.z);
-    const ball = new Fireball(kind, from, aimFireball(from, to, big ? 11 : 14, this.rng, big ? 0.02 : 0.07), { shooter: mob });
+    const speed = big ? 11 : paper ? 12 : 14, spread = big ? 0.02 : paper ? 0.05 : 0.07;
+    const ball = new Fireball(kind, from, aimFireball(from, to, speed, this.rng, spread), { shooter: mob });
     // Elle part du bord de la créature, pas de son centre.
     ball.position.addScaledVector(ball.velocity, (mob.spec.width / 2 + 0.4) / ball.velocity.length());
     ball.previous.copy(ball.position);
@@ -509,23 +554,24 @@ export class EntityManager {
     return ball;
   }
 
-  /** Une boule de feu touche le joueur : brûlure (petite) ou choc (grosse, qui explose ensuite). */
+  /** Une boule de feu touche le joueur : brûlure (petite), choc (grosse, qui explose ensuite), ou boulette de papier. */
   fireballHitPlayer(ball) {
     const pl = this.player, v = ball.velocity;
-    const hit = this.hurtPlayer(ball.shooter instanceof Mob ? ball.shooter : null, ball.cfg.damage, ball.big ? 'projectile' : 'feu', v.x, v.z);
-    if (hit && !ball.big && pl.vitals) pl.vitals.fire = Math.max(pl.vitals.fire ?? 0, ball.cfg.fire);
+    const source = ball.big || ball.paper ? 'projectile' : 'feu';
+    const hit = this.hurtPlayer(ball.shooter instanceof Mob ? ball.shooter : null, ball.cfg.damage, source, v.x, v.z);
+    if (hit && source === 'feu' && pl.vitals) pl.vitals.fire = Math.max(pl.vitals.fire ?? 0, ball.cfg.fire);
     return hit;
   }
 
   /** Une boule de feu touche une créature ; un spectre frappé par sa propre boule renvoyée en meurt. */
   fireballHitMob(ball, mob) {
-    if (!ball.big && mob.base.fireImmune) return false;
+    if (!ball.big && !ball.paper && mob.base.fireImmune) return false;
     const attacker = ball.shooter === this.player ? this.player : ball.shooter;
     const v = ball.velocity;
     const dmg = ball.deflected && mob.base.ghast ? mob.maxHp * 10 : ball.cfg.damage;
     mob.hurtTime = 0;
     const hit = mob.hurt(dmg, { x: v.x, z: v.z }, { attacker });
-    if (hit && !mob.base.fireImmune) mob.fireTime = Math.max(mob.fireTime, 5);
+    if (hit && !ball.paper && !mob.base.fireImmune) mob.fireTime = Math.max(mob.fireTime, 5);
     return hit;
   }
 
@@ -590,6 +636,18 @@ export class EntityManager {
       entity.target = null;
       entity.stopNav();
       events.emit('mob:ambient', { mob: entity, x: p.x, y: p.y, z: p.z, type: entity.type, barter: true });
+      return true;
+    }
+
+    if (s.counsel && held === 'papier') {
+      // Conseil : l'avocat prend la feuille, rédige 2,5 s puis remet un texte juridique.
+      if (entity.counselTicks > 0 || entity.panicTime > 0) return false;
+      this.consumeHeld(player);
+      entity.counselTicks = COUNSEL_TICKS;
+      entity.target = null;
+      entity.stopNav();
+      if (player.position) entity.faceToward(player.position.x - p.x, player.position.z - p.z);
+      events.emit('mob:ambient', { mob: entity, x: p.x, y: p.y, z: p.z, type: entity.type, counsel: true });
       return true;
     }
 
@@ -661,6 +719,22 @@ export class EntityManager {
     }
     this.particles('spark', p.x, p.y + mob.spec.height + 0.2, p.z, 4, { size: 0.16 });
     return this.spawnItem(p.x + vx * 0.5, p.y + 1.1, p.z + vz * 0.5, stack, { velocity: { x: vx * 2.2, y: 3, z: vz * 2.2 } });
+  }
+
+  /** Fin du conseil : l'avocat tend au joueur le texte qu'il a rédigé. */
+  finishCounsel(mob) {
+    mob.counselTicks = 0;
+    if (!mob.alive) return null;
+    const p = mob.position, pl = this.player;
+    const stack = rollCounsel(this.rng);
+    let vx = Math.sin(mob.yaw), vz = Math.cos(mob.yaw);
+    if (pl) {
+      const dx = pl.position.x - p.x, dz = pl.position.z - p.z, d = Math.hypot(dx, dz);
+      if (d > 0.1) { vx = dx / d; vz = dz / d; }
+    }
+    this.particles('paper', p.x, p.y + mob.spec.height + 0.2, p.z, 4, { size: 0.16 });
+    events.emit('mob:ambient', { mob, x: p.x, y: p.y, z: p.z, type: mob.type, counsel: true, done: true, item: stack.id });
+    return this.spawnItem(p.x + vx * 0.5, p.y + 1.1, p.z + vz * 0.5, stack, { velocity: { x: vx * 2, y: 3, z: vz * 2 } });
   }
 
   /** Retire un exemplaire de l'objet tenu (rien en Créatif). */
@@ -930,6 +1004,13 @@ export class EntityManager {
       // Fournaise : ni troupeaux, ni poissons, ni chauves-souris ; seulement ses propres créatures.
       if (t % 20 === 0) this.despawn();
       if (t % 20 === 10) this.spawnNether();
+      return;
+    }
+    if (this.inElise) {
+      // Élise : la foule va et vient autour du joueur ; les hostiles sortent dans le noir.
+      if (t % 20 === 0) this.despawn();
+      if (t % 20 === 10) this.spawnElise(false);
+      if (t % 40 === 30) this.spawnElise(true);
       return;
     }
     if (t % 20 === 0) {
@@ -1206,6 +1287,58 @@ export class EntityManager {
     }
   }
 
+  /**
+   * Apparitions dans Élise : un groupe de la foule (ou un hostile si `hostile`) de l'espèce du biome, entre
+   * 18 et 56 blocs du joueur (22 pour les hostiles), sur un sol solide à une hauteur proche de la sienne.
+   * La foule s'attache à son point d'apparition (promenade dans un rayon de 22 blocs) ; les agents forment
+   * un binôme dont le second suit le premier. La nuit, la foule se fait plus rare.
+   * @returns nombre de créatures apparues
+   */
+  spawnElise(hostile) {
+    const rng = this.rng, p = this.player.position, reader = this.reader;
+    let civils = 0, hostiles = 0, agents = 0;
+    for (const m of this.mobs) {
+      if (!m.alive) continue;
+      if (m.hostile) hostiles++;
+      else civils++;
+      if (m.type === 'agent_antiterroriste') agents++;
+    }
+    if (hostile ? hostiles >= ELISE_HOSTILE_CAP : civils >= ELISE_CIVIL_CAP) return 0;
+    if (!hostile && this.daylight < 0.3 && civils >= ELISE_CIVIL_CAP / 2) return 0;
+    const minDist = hostile ? ELISE_HOSTILE_MIN_DIST : ELISE_MIN_DIST;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const a = rng() * Math.PI * 2, d = minDist + rng() * (ELISE_MAX_DIST - minDist);
+      const x = Math.floor(p.x + Math.cos(a) * d), z = Math.floor(p.z + Math.sin(a) * d);
+      if (!reader.ready(x, z)) continue;
+      const biome = this.biomeAt(x, z);
+      const type = pickEliseType(biome, hostile, rng);
+      if (!type) continue;
+      if (type === 'agent_antiterroriste' && agents >= ELISE_AGENT_CAP) continue;
+      const spec = SPECIES[type];
+      const h = Math.min(spec.height, 4);
+      // Pas sur les toits : on cherche un sol entre 10 blocs sous le joueur et 6 au-dessus.
+      const y = findGround(reader, x, Math.floor(p.y), z, h, 6, 10);
+      if (y === null || !canSpawnEliseAt(reader, x, y, z, spec, this.daylight)) continue;
+      const [min, max] = eliseGroupSize(type);
+      const n = min + Math.floor(rng() * (max - min + 1));
+      const group = [];
+      for (let i = 0; i < n * 3 && group.length < n; i++) {
+        const mx = i === 0 ? x : x + Math.floor((rng() - 0.5) * 5), mz = i === 0 ? z : z + Math.floor((rng() - 0.5) * 5);
+        const my = i === 0 ? y : findGround(reader, mx, y, mz, h, 1, 2);
+        if (my === null || !canSpawnEliseAt(reader, mx, my, mz, spec, this.daylight)) continue;
+        if (Math.hypot(mx + 0.5 - p.x, my - p.y, mz + 0.5 - p.z) < minDist) continue;
+        if (this.occupied(mx + 0.5, my, mz + 0.5)) continue;
+        const mob = this.trySpawn(type, mx + 0.5, my + (spec.paper ? 1 : 0), mz + 0.5, { biome });
+        if (!mob) continue;
+        if (!hostile) mob.anchor = { x: x + 0.5, z: z + 0.5, radius: ELISE_ANCHOR_RADIUS };
+        if (spec.patrols && group.length > 0) mob.leader = group[0];
+        group.push(mob);
+      }
+      if (group.length > 0) return group.length;
+    }
+    return 0;
+  }
+
   occupied(x, y, z) {
     for (const m of this.mobs) {
       if (Math.abs(m.position.x - x) < 0.9 && Math.abs(m.position.z - z) < 0.9 && Math.abs(m.position.y - y) < 2) return true;
@@ -1221,8 +1354,8 @@ export class EntityManager {
       const dist = m.position.distanceTo(p);
       if (m.category === 'hostile') {
         if (shouldDespawnHostile(dist, this.rng)) m.removed = true;
-      } else if (m.category === 'water' || m.category === 'ambient') {
-        // Poissons et chauves-souris vont et viennent comme les hostiles, de plus près.
+      } else if (m.category === 'water' || m.category === 'ambient' || m.base.elise) {
+        // Poissons, chauves-souris et foule d'Élise vont et viennent comme les hostiles, de plus près.
         if (dist > 96 || (dist > 48 && this.rng() < 0.03)) m.removed = true;
       } else if (dist > SAVE_RADIUS && chunks instanceof Map) {
         // Passif resté dans un chunk déchargé : il ne compte plus dans le plafond.

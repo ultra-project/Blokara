@@ -33,7 +33,42 @@ export const LOOT = {
   cube_magma: [{ id: 'creme_magma', min: 0, max: 1 }],
   spectre: [{ id: 'larme_spectre', min: 0, max: 1 }, { id: 'poudre_a_canon', min: 0, max: 2 }],
   arpenteur: [{ id: 'ficelle', min: 2, max: 5 }],
+  // Élise.
+  juge: [
+    { id: 'papier', min: 0, max: 2 }, { id: 'code_penal', min: 1, max: 1, chance: 0.08 },
+    { id: 'marteau_juge', min: 1, max: 1, chance: 0.025 },
+  ],
+  avocat: [{ id: 'papier', min: 0, max: 2 }, { id: 'livre', min: 1, max: 1, chance: 0.1 }],
+  greffier: [{ id: 'papier', min: 1, max: 3 }, { id: 'dossier', min: 0, max: 1 }],
+  gendarme: [{ id: 'pain', min: 0, max: 1 }],
+  agent_antiterroriste: [{ id: 'pomme', min: 0, max: 1 }, { id: 'emeraude', min: 1, max: 1, chance: 0.05 }],
+  citoyen: [{ id: 'papier', min: 0, max: 1 }],
+  vice_de_procedure: [{ id: 'papier', min: 1, max: 2 }, { id: 'boulette_papier', min: 0, max: 2 }],
+  pile_de_dossiers: [
+    { id: 'papier', min: 2, max: 5 }, { id: 'dossier', min: 1, max: 2 }, { id: 'livre', min: 1, max: 1, chance: 0.15 },
+    { id: 'code_penal', min: 1, max: 1, chance: 0.03 },
+  ],
 };
+
+/**
+ * Conseil de l'avocat (clic droit avec un papier) : [objet, poids]. Un texte juridique par papier.
+ */
+export const COUNSEL = [
+  ['code_penal', 25],
+  ['resolution_1373', 20],
+  ['convention_1999', 20],
+  ['statut_rome', 20],
+  ['livre', 15],
+];
+
+/** Tire le texte rédigé par un avocat contre un papier : { id, count: 1 }. */
+export function rollCounsel(rng = Math.random) {
+  let total = 0;
+  for (const e of COUNSEL) total += e[1];
+  let r = rng() * total;
+  for (const [id, w] of COUNSEL) { if ((r -= w) < 0) return { id, count: 1 }; }
+  return { id: COUNSEL[COUNSEL.length - 1][0], count: 1 };
+}
 
 /**
  * Troc du groinard (clic droit avec un lingot d'or) : [objet, poids, min, max]. Un tirage par lingot.

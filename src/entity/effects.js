@@ -6,6 +6,7 @@ const SHAPES = {
   heart: { color: [232, 48, 72], light: [255, 150, 160], rows: ['.##.##.', '#+###+#', '#######', '#######', '.#####.', '..###..', '...#...'] },
   smoke: { color: [150, 150, 150], light: [205, 205, 205], rows: ['..###..', '.#+++#.', '#++++##', '#+++###', '#######', '.#####.', '..###..'] },
   spark: { color: [255, 190, 60], light: [255, 245, 190], rows: ['...#...', '..#+#..', '.#+++#.', '#+++++#', '.#+++#.', '..#+#..', '...#...'] },
+  paper: { color: [236, 232, 218], light: [255, 255, 250], rows: ['.......', '..##+..', '.#++##.', '.#+###.', '.###+#.', '..###..', '.......'] },
   note: { color: [70, 70, 78], light: [120, 120, 130], rows: ['.......', '.#...#.', '..#.#..', '...#...', '..#.#..', '.#...#.', '.......'] },
 };
 const MAX_PARTICLES = 160;
@@ -45,7 +46,7 @@ export class Effects {
     this.flashes = [];
   }
 
-  /** Lance `n` particules d'un type ('heart', 'smoke', 'spark', 'note') autour d'un point. */
+  /** Lance `n` particules d'un type ('heart', 'smoke', 'spark', 'note', 'paper') autour d'un point. */
   spawn(kind, x, y, z, n = 1, { spread = 0.35, speed = 1, life = 1.1, size = 0.28 } = {}) {
     for (let i = 0; i < n && this.particles.length < MAX_PARTICLES; i++) {
       const mat = new THREE.SpriteMaterial({ map: texture(kind), transparent: true, depthWrite: false, fog: false });
