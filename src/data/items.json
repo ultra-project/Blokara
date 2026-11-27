@@ -1599,6 +1599,59 @@
     "shape": "bone",
     "color": "#34302e"
    }
+  },
+  {
+   "key": "marteau_juge",
+   "kind": "igniter",
+   "stack": 1,
+   "icon": {
+    "shape": "hammer",
+    "color": "#8a5a32"
+   },
+   "tool": {
+    "type": "marteau",
+    "level": 0,
+    "durability": 64,
+    "speed": 1,
+    "damage": 2,
+    "attackSpeed": 2
+   }
+  },
+  {
+   "key": "code_penal",
+   "kind": "material",
+   "stack": 1,
+   "icon": {
+    "shape": "book",
+    "color": "#b8282a"
+   }
+  },
+  {
+   "key": "resolution_1373",
+   "kind": "material",
+   "stack": 1,
+   "icon": {
+    "shape": "paper",
+    "color": "#4a8ad8"
+   }
+  },
+  {
+   "key": "convention_1999",
+   "kind": "material",
+   "stack": 1,
+   "icon": {
+    "shape": "paper",
+    "color": "#2a9a6a"
+   }
+  },
+  {
+   "key": "statut_rome",
+   "kind": "material",
+   "stack": 1,
+   "icon": {
+    "shape": "book",
+    "color": "#2a4aa8"
+   }
   }
  ]
 }

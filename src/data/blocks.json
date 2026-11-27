@@ -5773,6 +5773,236 @@
    "noItem": true,
    "damage": 2,
    "replaceable": true
+  },
+  {
+   "id": "blokara:portail_elise",
+   "key": "portail_elise",
+   "pattern": "portal",
+   "layer": "translucent",
+   "hardness": -1,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 11,
+   "gravity": false,
+   "colors": {
+    "top": "#7fe08a",
+    "side": "#7fe08a",
+    "bottom": "#70c579"
+   },
+   "model": "portal",
+   "states": {
+    "axis": [
+     "x",
+     "z"
+    ]
+   },
+   "collision": false,
+   "noItem": true
+  },
+  {
+   "id": "blokara:beton_vert_clair",
+   "key": "beton_vert_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b6e8b0",
+    "side": "#b6e8b0",
+    "bottom": "#a0cc9b"
+   }
+  },
+  {
+   "id": "blokara:beton_blanc",
+   "key": "beton_blanc",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eef2ec",
+    "side": "#eef2ec",
+    "bottom": "#d1d5d0"
+   }
+  },
+  {
+   "id": "blokara:verre_vert_clair",
+   "key": "verre_vert_clair",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8f0b8",
+    "side": "#a8f0b8",
+    "bottom": "#94d3a2"
+   }
+  },
+  {
+   "id": "blokara:marbre_blanc",
+   "key": "marbre_blanc",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f2f2ee",
+    "side": "#ecece6",
+    "bottom": "#d0d0ca"
+   }
+  },
+  {
+   "id": "blokara:marbre_vert",
+   "key": "marbre_vert",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5fae7a",
+    "side": "#5fae7a",
+    "bottom": "#54996b"
+   }
+  },
+  {
+   "id": "blokara:asphalte",
+   "key": "asphalte",
+   "pattern": "gravel",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3c4140",
+    "side": "#3c4140",
+    "bottom": "#353938"
+   }
+  },
+  {
+   "id": "blokara:marquage_route",
+   "key": "marquage_route",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f4f4ea",
+    "side": "#f4f4ea",
+    "bottom": "#d7d7ce"
+   }
+  },
+  {
+   "id": "blokara:trottoir",
+   "key": "trottoir",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c4cbc2",
+    "side": "#c4cbc2",
+    "bottom": "#acb3ab"
+   }
+  },
+  {
+   "id": "blokara:crepi",
+   "key": "crepi",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 1.2,
+   "resistance": 4,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e6d6b4",
+    "side": "#e6d6b4",
+    "bottom": "#cabc9e"
+   }
+  },
+  {
+   "id": "blokara:tuiles",
+   "key": "tuiles",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 4,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8503a",
+    "side": "#a8503a",
+    "bottom": "#944633"
+   }
+  },
+  {
+   "id": "blokara:lettre_or",
+   "key": "lettre_or",
+   "pattern": "metal",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 4,
+   "gravity": false,
+   "colors": {
+    "top": "#f2cf3a",
+    "side": "#f2cf3a",
+    "bottom": "#d5b633"
+   }
+  },
+  {
+   "id": "blokara:lampadaire",
+   "key": "lampadaire",
+   "pattern": "glowstone",
+   "layer": "opaque",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#f4f8d8",
+    "side": "#f4f8d8",
+    "bottom": "#d7dabe"
+   }
   }
  ]
 }

@@ -541,6 +541,21 @@
     "id": "seau",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "XX",
+    "X|",
+    " |"
+   ],
+   "key": {
+    "X": "#buches",
+    "|": "baton"
+   },
+   "result": {
+    "id": "marteau_juge",
+    "count": 1
+   }
   }
  ],
  "shapeless": [
@@ -560,6 +575,16 @@
    ],
    "result": {
     "id": "briquet",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "livre",
+    "poudre_voltite"
+   ],
+   "result": {
+    "id": "code_penal",
     "count": 1
    }
   }
