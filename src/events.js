@@ -20,6 +20,7 @@
 //   mob:ambient  { mob, x, y, z, type }       cri spontané d'une créature
 //   mob:breed    { x, y, z, type, baby }     naissance d'un petit
 //   explosion    { x, y, z, power }
+//   mob:shoot    { mob, x, y, z, type, kind } tir d'une boule de feu
 //   ui:click     {}
 //   world:ready  {}
 const listeners = new Map();
