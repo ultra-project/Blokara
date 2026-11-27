@@ -639,9 +639,11 @@ export function createTerrainMaterial() {
             float n = fbm(rot * (q + warp) + vec2(t * 0.15, -t * 0.25));
             float band = sin(n * 14.0 - t * 2.4) * 0.5 + 0.5;
             float v = n * 0.7 + band * 0.3;
-            col = mix(vec3(0.16, 0.02, 0.34), vec3(0.5, 0.14, 0.86), smoothstep(0.3, 0.75, v));
-            if (band > 0.93 && n > 0.45) col = vec3(0.78, 0.55, 1.0);
-            if (hash21(texel + floor(t * 5.0) * 0.37) > 0.99) col = vec3(0.95, 0.85, 1.0); // étincelles
+            // Teinte du bloc : violet pour la Fournaise, vert clair pour Élise.
+            vec3 pc = diffuseColor.rgb;
+            col = mix(pc * 0.33, pc * 1.08, smoothstep(0.3, 0.75, v));
+            if (band > 0.93 && n > 0.45) col = mix(pc, vec3(1.0), 0.55);
+            if (hash21(texel + floor(t * 5.0) * 0.37) > 0.99) col = mix(pc, vec3(1.0), 0.85); // étincelles
             bEmit = 0.9;
             detail = 1.0;
           } else if (bPat == P_NETHERRACK) {
