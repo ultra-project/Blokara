@@ -22,6 +22,7 @@ import { t, blockName } from './i18n.js';
 import { BIOME_NAMES_FR as SURFACE_BIOME_NAMES } from './world/TerrainGenerator.js';
 import { LOOT_TABLES as SURFACE_LOOT_TABLES } from './world/structures/index.js';
 import { NETHER_BIOME_NAMES_FR } from './world/NetherGenerator.js';
+import { ELISE_BIOME_NAMES_FR } from './world/EliseGenerator.js';
 import { NETHER_LOOT_TABLES } from './world/structures/nether/index.js';
 // Noms des biomes (F3) et butin des coffres de structure, toutes dimensions confondues.
 const BIOME_NAMES = { ...SURFACE_BIOME_NAMES, ...NETHER_BIOME_NAMES_FR, ...ELISE_BIOME_NAMES_FR };
