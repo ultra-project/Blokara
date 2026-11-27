@@ -448,12 +448,12 @@ export class NetherGenerator {
   /** Champignon géant de la case (gx, gz), ou null : { x, y, z, h, r, carmin }. Fonction pure. */
   fungusAt(gx, gz) {
     const C = 7, hseed = this.seed + 801;
-    if (hash2D(gx, gz, hseed) >= 0.62) return null;
+    if (hash2D(gx, gz, hseed) >= 0.48) return null;
     const x = gx * C + 1 + Math.floor(hash2D(gx, gz, hseed + 1) * (C - 2));
     const z = gz * C + 1 + Math.floor(hash2D(gx, gz, hseed + 2) * (C - 2));
     const b = this.biomeIndex(x, z);
     if (b !== CARMIN && b !== BISCORNUE) return null;
-    const big = hash2D(gx, gz, hseed + 3) < 0.15;
+    const big = hash2D(gx, gz, hseed + 3) < 0.12;
     const h = (big ? 10 : 5) + Math.floor(hash2D(gx, gz, hseed + 4) * (big ? 8 : 5));
     const y = this.floorAt(x, z, h + 3);
     if (y < 0) return null;

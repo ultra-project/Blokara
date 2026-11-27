@@ -734,9 +734,9 @@ export function createTerrainMaterial() {
             // Tige : fibres verticales et pores lumineux ; bout : écorce autour d'une chair plus claire.
             if (bFace == 2.0) {
               float along = bVar == 1.0 ? p.y : p.x;
-              detail = 0.74 + 0.3 * hash21(vec2(along, cell.x + cell.y));
-              if (mod(along, 4.0) == 0.0) detail *= 0.8;
-              if (hash21(texel + 1.3) > 0.978) { col = col * 1.35 + vec3(0.1, 0.05, 0.0); detail = 1.0; bEmit = 0.2; }
+              detail = 0.58 + 0.28 * hash21(vec2(along, cell.x + cell.y));
+              if (mod(along, 4.0) == 0.0) detail *= 0.78;
+              if (hash21(texel + 1.3) > 0.988) { col = col * 1.3 + vec3(0.08, 0.04, 0.0); detail = 1.0; bEmit = 0.15; }
             } else {
               bool bark = p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0 || p.x == 1.0 || p.y == 14.0;
               detail = bark ? 0.72 : (0.98 + 0.12 * sin(length(f - 0.5) * 26.0)) * 1.15;
