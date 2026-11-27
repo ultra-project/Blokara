@@ -11,7 +11,7 @@ export const DIMENSIONS = {
   fournaise: {
     id: 'fournaise', name: 'Fournaise', scale: 8, hasSky: false, minY: 0, maxY: 127,
     // Ni jour ni nuit : lumière ambiante fixe, rouge sourd (§10.1) ; brouillard épais et chaud.
-    ambient: [0.2, 0.085, 0.06], fogFloor: 1, fogColor: 0x3a0e0a, fogNear: 0.12, fogFar: 0.75,
+    ambient: [0.27, 0.12, 0.09], fogFloor: 1, fogColor: 0x45120c, fogNear: 0.12, fogFar: 0.75,
     lavaLevel: 31, waterEvaporates: true, bedsExplode: true, fastLava: true,
   },
 };

@@ -147,6 +147,47 @@
    {
     "id": "pierre_lumineuse"
    }
+  ],
+  "minerai_quartz_ardent": [
+   {
+    "id": "quartz_ardent"
+   }
+  ],
+  "minerai_or_ardent": [
+   {
+    "id": "pepite_or",
+    "min": 2,
+    "max": 6
+   }
+  ],
+  "scories_anciennes": [
+   {
+    "id": "fragment_scories"
+   }
+  ],
+  "culture_verrue_ardente": [
+   {
+    "id": "verrue_ardente"
+   }
+  ],
+  "champylium_carmin": [
+   {
+    "id": "roche_ardente"
+   }
+  ],
+  "champylium_biscornu": [
+   {
+    "id": "roche_ardente"
+   }
+  ],
+  "pierre_noire_doree": [
+   {
+    "id": "pepite_or",
+    "chance": 0.1,
+    "min": 2,
+    "max": 5,
+    "otherwise": "pierre_noire_doree"
+   }
   ]
  }
 }
