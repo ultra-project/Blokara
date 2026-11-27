@@ -1,6 +1,8 @@
 // Boules de feu de la Fournaise : celle du flambeur (petite, enflamme ce qu'elle touche) et celle du
 // spectre (grosse, explose). Projectiles sans gravité qui avancent en ligne droite par petits pas.
 // Un joueur peut renvoyer une boule de feu d'un coup (elle part alors dans la direction de son regard).
+// Élise : la boulette de papier du vice de procédure (kind 'boulette') suit le même trajet, sans feu ni
+// explosion ; elle fait 2 dégâts et retombe en confettis.
 import * as THREE from 'three';
 import { TICK } from './Body.js';
 import { SOLID } from './blockReader.js';
@@ -9,17 +11,19 @@ import { MIN_Y } from '../world/constants.js';
 
 export const SMALL_FIREBALL = { speed: 14, damage: 5, fire: 5, radius: 0.3 };
 export const LARGE_FIREBALL = { speed: 11, damage: 6, power: 1, radius: 0.6 };
+export const PAPER_BALL = { speed: 12, damage: 2, radius: 0.2 };
 const LIFETIME = 6; // s
 
 export class Fireball {
   /**
-   * @param kind 'petite' (flambeur) ou 'grosse' (spectre)
+   * @param kind 'petite' (flambeur), 'grosse' (spectre) ou 'boulette' (vice de procédure, papier)
    * @param position, velocity Vector3
    */
   constructor(kind, position, velocity, { shooter = null } = {}) {
     this.kind = kind;
     this.big = kind === 'grosse';
-    this.cfg = this.big ? LARGE_FIREBALL : SMALL_FIREBALL;
+    this.paper = kind === 'boulette';
+    this.cfg = this.big ? LARGE_FIREBALL : this.paper ? PAPER_BALL : SMALL_FIREBALL;
     this.position = position.clone();
     this.previous = position.clone();
     this.velocity = velocity.clone();
@@ -88,6 +92,7 @@ export class Fireball {
       ctx.explode(p.x, p.y, p.z, this.cfg.power, { source: this.shooter, fire: true });
       return;
     }
+    if (this.paper) { ctx.particles('paper', p.x, p.y, p.z, 4, { size: 0.16, speed: 0.8 }); return; }
     ctx.particles('smoke', p.x, p.y, p.z, 3, { size: 0.2 });
     if (!hitBlock) return;
     if (!ctx.ignite(ax, ay, az)) ctx.ignite(hx, hy + 1, hz);
@@ -104,7 +109,7 @@ export class Fireball {
   }
 
   attach(parent) {
-    this.model = buildModel('boule_feu', this.big ? 'grosse' : 'petite');
+    this.model = this.paper ? buildModel('boulette_papier') : buildModel('boule_feu', this.big ? 'grosse' : 'petite');
     parent.add(this.model.group);
   }
 
@@ -118,7 +123,7 @@ export class Fireball {
     const g = this.model.group;
     g.position.lerpVectors(this.previous, this.position, alpha);
     g.rotation.set(time * 5 + this.spin, time * 7 + this.spin, time * 3);
-    g.scale.setScalar(1 + Math.sin(time * 25 + this.spin) * 0.08);
+    g.scale.setScalar(this.paper ? 1 : 1 + Math.sin(time * 25 + this.spin) * 0.08);
   }
 }
 

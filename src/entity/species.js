@@ -32,6 +32,16 @@
 //   blockLightMax               n'apparaît pas si la lumière de bloc dépasse cette valeur
 //   avoids                      clé du bloc qu'elle fuit (sanglier : champylium biscornu)
 //   followRange                 portée de repérage propre à l'espèce (spectre : 48 blocs)
+//
+// Créatures d'Élise (dimension du droit : ville moderne, palais de justice, cour internationale) :
+//   elise                       n'apparaît que dans Élise (et ni les créatures de surface ni celles de la Fournaise là-bas)
+//   counsel                     avocat : clic droit avec un papier, il rédige puis donne un texte juridique
+//   carries                     greffier : porte une pile de dossiers (bras tendus en avant)
+//   guard                       gendarme, agent : attaque les hostiles proches et qui frappe une créature paisible d'Élise ;
+//                               valeur = portée de surveillance (blocs)
+//   patrols                     agent : patrouille en binôme (le second suit le premier)
+//   paper                       vice de procédure : feuille volante qui tire des boulettes de papier
+//   shoves                      pile de dossiers : charge et repousse sa cible (recul surtout horizontal)
 export const SPECIES = {
   // --- Passives -------------------------------------------------------------------------------
   vache: { hp: 10, width: 0.9, height: 1.4, speed: 1.3, runSpeed: 3.0, eye: 1.25, grazes: true, food: 'ble' },
@@ -112,6 +122,30 @@ export const SPECIES = {
     hp: 20, width: 0.9, height: 1.7, speed: 1.3, runSpeed: 3.0, eye: 1.5, nether: true, fireImmune: true,
     lavaWalker: true, food: 'champignon_biscornu', babyChance: 0.15, safeFall: 6,
   },
+  // --- Élise -----------------------------------------------------------------------------------
+  juge: {
+    hp: 20, width: 0.6, height: 1.95, speed: 0.9, runSpeed: 3.0, eye: 1.62, elise: true,
+    neutral: true, melee: 4, attackInterval: 1.2,
+  },
+  avocat: { hp: 16, width: 0.6, height: 1.9, speed: 1.1, runSpeed: 3.2, eye: 1.6, elise: true, counsel: true },
+  greffier: { hp: 14, width: 0.6, height: 1.85, speed: 1.0, runSpeed: 2.9, eye: 1.56, elise: true, carries: true },
+  gendarme: {
+    hp: 26, width: 0.6, height: 1.95, speed: 1.1, runSpeed: 3.8, eye: 1.62, elise: true,
+    neutral: true, guard: 14, melee: 5, attackInterval: 1.0,
+  },
+  agent_antiterroriste: {
+    hp: 40, width: 0.65, height: 1.95, speed: 1.2, runSpeed: 4.3, eye: 1.62, elise: true,
+    neutral: true, guard: 20, patrols: true, melee: 8, attackInterval: 0.9,
+  },
+  citoyen: { hp: 16, width: 0.6, height: 1.85, speed: 1.0, runSpeed: 3.2, eye: 1.56, elise: true },
+  vice_de_procedure: {
+    hp: 8, width: 0.8, height: 1.0, hostile: true, speed: 1.0, runSpeed: 2.6, eye: 0.7, elise: true,
+    paper: true, flySpeed: 2.8, attackInterval: 2.2, safeFall: Infinity,
+  },
+  pile_de_dossiers: {
+    hp: 30, width: 0.9, height: 1.9, hostile: true, speed: 0.9, runSpeed: 3.0, eye: 1.55, elise: true,
+    melee: 5, attackInterval: 1.4, charges: true, shoves: true,
+  },
 };
 
 for (const [type, s] of Object.entries(SPECIES)) {
@@ -148,6 +182,11 @@ export const VARIANTS = {
   lapin: [['brun', 0.4], ['creme', 0.15], ['gris', 0.2], ['noir', 0.1], ['pie', 0.1], ['blanc', 0.05]],
   perroquet: [['rouge', 0.3], ['bleu', 0.25], ['vert', 0.25], ['jaune', 0.2]],
   villageois: [['fermier', 0.4], ['forgeron', 0.3], ['erudit', 0.3]],
+  // Foule d'Élise : huit tenues (et autant d'allures).
+  citoyen: [
+    ['promeneuse', 0.14], ['etudiant', 0.14], ['joggeuse', 0.12], ['touriste', 0.12],
+    ['cadre', 0.14], ['artiste', 0.1], ['retraite', 0.12], ['cycliste', 0.12],
+  ],
 };
 
 /** Tire une robe pour l'espèce (ou null si elle n'en a qu'une). `biome` : lieu d'apparition. */
@@ -177,9 +216,10 @@ export const PASSIVE_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].categ
 export const NEUTRAL_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].neutral);
 export const HOSTILE_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].hostile);
 export const ALL_TYPES = Object.keys(SPECIES);
-/** Créatures de la Fournaise, et celles de la surface. */
+/** Créatures de la Fournaise, d'Élise, et celles de la surface. */
 export const NETHER_TYPES = ALL_TYPES.filter((t) => SPECIES[t].nether);
-export const SURFACE_TYPES = ALL_TYPES.filter((t) => !SPECIES[t].nether);
+export const ELISE_TYPES = ALL_TYPES.filter((t) => SPECIES[t].elise);
+export const SURFACE_TYPES = ALL_TYPES.filter((t) => !SPECIES[t].nether && !SPECIES[t].elise);
 /** Pièces d'armure en or : le groinard laisse en paix qui en porte au moins une. */
 export const GOLD_ARMOR = new Set(['casque_or', 'plastron_or', 'jambieres_or', 'bottes_or']);
 

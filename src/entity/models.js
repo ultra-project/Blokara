@@ -1153,11 +1153,463 @@ function boule_feu(key = 'petite') {
   };
 }
 
+// --- Élise : la foule de la ville du droit ------------------------------------------------------
+// Personnages en boîtes : jambes, torse, bras, tête (7 × 7 pixels de face), coiffures et couvre-chefs
+// peints par code. Repère : la créature regarde vers +Z, sa gauche est en +X.
+
+const SKINS = [0xf0c8a0, 0xe0b08a, 0xc8946a, 0xa87048, 0x7a4e30, 0x5a3622];
+
+/**
+ * Peinture d'une tête de 0,44 bloc : visage (yeux, nez, bouche), coiffure et accessoires.
+ * `style` : 'court', 'long', 'chignon', 'chauve' (couronne de cheveux), 'aucun' (sous un casque).
+ */
+function headPainter({ skin, hair, style = 'court', eye = 0x2a2220, mouth = 0x8e4a44, brows = null, mustache = null, glasses = null, blush = false }) {
+  const S = rgb(skin), H = rgb(hair), E = rgb(eye), M = rgb(mouth), shade = mul(rgb(skin), 0.86);
+  const isHair = (p) => {
+    const side = p.face === 'px' || p.face === 'nx';
+    switch (style) {
+      case 'aucun': return false;
+      case 'chauve': return (side || p.face === 'nz') && p.y > -0.08 && p.y < 0.1 && (p.face === 'nz' || p.z < 0.08);
+      case 'long':
+        return p.face === 'py' || p.face === 'nz' || p.y > 0.15 || (side && (p.z < 0.08 || p.y > 0.02))
+          || (p.face === 'pz' && Math.abs(p.x) > 0.16 && p.y > -0.14);
+      default: // court, chignon
+        return p.face === 'py' || p.y > 0.16 || (p.face === 'nz' && p.y > -0.06) || (side && p.z < -0.04 && p.y > -0.06)
+          || (side && p.y > 0.08);
+    }
+  };
+  return (p) => {
+    if (p.face === 'pz') {
+      const { i, j } = p;
+      if (glasses !== null && j === 3 && (i === 0 || i === 2 || i === 4 || i === 6)) return rgb(glasses);
+      if (glasses !== null && j === 3 && i === 3) return mul(rgb(glasses), 0.8);
+      if (j === 3 && (i === 1 || i === 5)) return E;
+      if (j === 2 && brows !== null && i >= 1 && i <= 5 && i !== 3) return rgb(brows);
+      if (mustache !== null && j === 5 && i >= 1 && i <= 5) return i === 3 ? M : rgb(mustache);
+      if (j === 5 && i >= 2 && i <= 4) return i === 3 ? M : mix(M, S, 0.6);
+      if (j === 4 && i === 3) return shade;
+      if (blush && j === 4 && (i === 1 || i === 5)) return mix(S, [230, 120, 110], 0.35);
+    }
+    if (isHair(p)) return vnoise(p.mx * 14, p.my * 14, p.mz * 14, 701) > 0.62 ? mul(H, 0.82) : H;
+    return p.face === 'ny' ? shade : S;
+  };
+}
+
+/** Jambe : pantalon (ou bas de robe), chaussures en bas. */
+const legPainter = (trousers, shoes = 0x2a2420, sock = null) => (p) => {
+  if (p.y < -0.29) return p.face === 'py' ? rgb(trousers) : rgb(shoes);
+  if (sock !== null && p.y < -0.2) return rgb(sock);
+  return rgb(trousers);
+};
+
+/** Bras : manche, main nue en bas (ou gant). */
+const armPainter = (sleeve, skin, { cuff = null, glove = null, sleeveLen = 0.24 } = {}) => (p) => {
+  if (p.y < -sleeveLen) return glove !== null ? rgb(glove) : p.face === 'ny' ? mul(rgb(skin), 0.85) : rgb(skin);
+  if (cuff !== null && p.y < -sleeveLen + 0.05) return rgb(cuff);
+  if (typeof sleeve === 'function') return sleeve(p);
+  return rgb(sleeve);
+};
+
+/**
+ * Personnage d'Élise : { legs, torso, head, arms } et pièces en plus. `torsoW` : carrure,
+ * `gown` : peinture d'un bas de robe (robe d'audience, robe d'été) qui couvre le haut des jambes.
+ */
+function person({ legPaint, torsoPaint, armPaint, headPaint, torsoW = 0.5, gown = null, gownLen = 0.5, extras = [] }) {
+  const parts = [
+    { name: 'legL', geo: 'leg', size: [0.2, 0.72, 0.2], pivot: [0.12, 0.72, 0], center: [0, -0.36, 0], paint: legPaint },
+    { name: 'legR', geo: 'leg', size: [0.2, 0.72, 0.2], pivot: [-0.12, 0.72, 0], center: [0, -0.36, 0] },
+    { name: 'torso', size: [torsoW, 0.66, 0.28], pivot: [0, 0.72, 0], center: [0, 0.33, 0], paint: torsoPaint },
+    { name: 'head', size: [0.44, 0.44, 0.42], pivot: [0, 1.38, 0], center: [0, 0.22, 0], paint: headPaint },
+    { name: 'armL', geo: 'arm', size: [0.16, 0.66, 0.18], pivot: [torsoW / 2 + 0.08, 1.32, 0], center: [0, -0.27, 0], paint: armPaint },
+    { name: 'armR', geo: 'arm', size: [0.16, 0.66, 0.18], pivot: [-torsoW / 2 - 0.08, 1.32, 0], center: [0, -0.27, 0] },
+  ];
+  if (gown) {
+    parts.push({ name: 'gown', parent: 'torso', size: [torsoW + 0.06, gownLen, 0.34], pivot: [0, 0.04, 0], center: [0, -gownLen / 2, 0], paint: gown });
+  }
+  parts.push(...extras);
+  return parts;
+}
+
+/** Robe d'audience noire : plis verticaux, reflets discrets. */
+const ROBE = 0x1a1a22;
+const robeCloth = (p) => {
+  const c = rgb(ROBE);
+  const fold = Math.round((p.face === 'px' || p.face === 'nx' ? p.mz : p.mx) * 16) % 3 === 0;
+  return fold ? mul(c, 0.8) : vnoise(p.mx * 6, p.my * 3, p.mz * 6, 711) > 0.7 ? mix(c, [70, 70, 90], 0.35) : c;
+};
+/** Rabat blanc (deux pans) sous le col, sur le devant du torse. */
+const rabat = (p) => p.face === 'pz' && Math.abs(p.x) < 0.08 && p.y > 0.1
+  ? (Math.abs(p.x) < 0.012 ? rgb(0xc8c8c8) : rgb(0xf6f6f2)) : null;
+
+function juge() {
+  const skin = 0xe2b48e;
+  const torsoPaint = (p) => {
+    const r = rabat(p);
+    if (r) return r;
+    if (p.face === 'pz' && p.x > 0.12 && p.x < 0.18 && Math.abs(p.y - 0.12) < 0.03) return rgb(0xc83030); // ruban rouge
+    if (p.face === 'pz' && Math.abs(p.x) < 0.02 && p.y < 0.08 && Math.round(p.my * 16) % 3 === 0) return rgb(0x55555e); // boutons
+    return robeCloth(p);
+  };
+  const parts = person({
+    legPaint: legPainter(ROBE, 0x141010),
+    torsoPaint,
+    armPaint: armPainter(robeCloth, skin, { cuff: 0x2a2a34, sleeveLen: 0.22 }),
+    headPaint: headPainter({ skin, hair: 0xd8d8d4, style: 'chauve', brows: 0xe8e8e4, mustache: 0xf0f0ec }),
+    gown: robeCloth, gownLen: 0.56,
+    extras: [
+      // Toque à deux galons dorés.
+      {
+        name: 'toque', parent: 'head', size: [0.42, 0.22, 0.42], pivot: [0, 0.42, 0], center: [0, 0.11, 0],
+        paint: (p) => (p.face !== 'py' && p.face !== 'ny' && p.j === 2 ? rgb(0xd8b040) : p.face === 'py' ? rgb(0x22222a) : rgb(0x141418)),
+      },
+      { name: 'pompon', parent: 'toque', size: [0.08, 0.04, 0.08], pivot: [0, 0.24, 0], paint: () => rgb(0x2a2a32) },
+      // Marteau de juge dans la main droite.
+      { name: 'handle', parent: 'armR', size: [0.05, 0.05, 0.3], pivot: [0, -0.54, 0.05], center: [0, 0, 0.12], paint: () => rgb(0x6a3e20) },
+      {
+        name: 'gavel', parent: 'handle', size: [0.22, 0.12, 0.12], pivot: [0, 0, 0.3],
+        paint: (p) => (Math.abs(p.x) > 0.07 && Math.abs(p.x) < 0.09 ? rgb(0xd8b040) : p.face === 'py' ? rgb(0x9a6436) : rgb(0x7e4c28)),
+      },
+    ],
+  });
+  return { kind: 'human', density: 16, legSwing: 0.4, parts };
+}
+
+function avocat() {
+  const skin = 0xc8946a;
+  const parts = person({
+    legPaint: legPainter(0x24242c, 0x101010),
+    torsoPaint: (p) => rabat(p) ?? robeCloth(p),
+    armPaint: armPainter(robeCloth, skin, { cuff: 0xf2f2ee, sleeveLen: 0.22 }),
+    headPaint: headPainter({ skin, hair: 0x2e2018, style: 'court', brows: 0x2e2018 }),
+    gown: robeCloth, gownLen: 0.5,
+    extras: [
+      // Épitoge sur l'épaule gauche : bande noire, terminée par l'hermine (blanche mouchetée de noir).
+      { name: 'epaule', parent: 'torso', size: [0.14, 0.05, 0.32], pivot: [0.17, 0.68, 0], paint: () => rgb(0x101014) },
+      {
+        name: 'epitoge', parent: 'torso', size: [0.12, 0.52, 0.03], pivot: [0.17, 0.66, 0.16], center: [0, -0.26, 0],
+        paint: (p) => (p.y < -0.12 ? (hash(p.i, p.j, 3, 721) > 0.8 ? rgb(0x141414) : rgb(0xf8f6f0)) : rgb(0x101014)),
+      },
+      {
+        name: 'epitogeDos', parent: 'torso', size: [0.12, 0.42, 0.03], pivot: [0.17, 0.66, -0.16], center: [0, -0.21, 0],
+        paint: (p) => (p.y < -0.1 ? (hash(p.i, p.j, 5, 723) > 0.8 ? rgb(0x141414) : rgb(0xf8f6f0)) : rgb(0x101014)),
+      },
+      // Serviette de cuir (main gauche) ; feuille et stylo pendant qu'il rédige un conseil.
+      {
+        name: 'briefcase', parent: 'armL', size: [0.08, 0.24, 0.34], pivot: [0.02, -0.66, 0], center: [0, -0.1, 0],
+        paint: (p) => (Math.abs(p.y - 0.08) < 0.02 ? rgb(0xc8a040) : p.face === 'py' ? rgb(0x5a2e18) : rgb(0x7a4222)),
+      },
+      {
+        name: 'sheet', parent: 'armL', size: [0.24, 0.02, 0.3], pivot: [-0.08, -0.58, 0.08],
+        paint: (p) => (p.face === 'py' && p.j % 2 === 1 && p.i > 0 && p.i < p.W - 1 ? rgb(0x8aa0c8) : rgb(0xfaf8f0)),
+      },
+      { name: 'pen', parent: 'armR', size: [0.03, 0.03, 0.2], pivot: [0.02, -0.6, 0.08], paint: (p) => (p.z > 0.07 ? rgb(0xd8b040) : rgb(0x2a3a8a)) },
+    ],
+  });
+  return { kind: 'human', density: 16, legSwing: 0.5, parts };
+}
+
+function greffier() {
+  const skin = 0xe8bc94;
+  const jacket = rgb(0x5e5a54);
+  const torsoPaint = (p) => {
+    if (p.face === 'pz' && Math.abs(p.x) < 0.07 && p.y > -0.05) return Math.abs(p.x) < 0.025 ? rgb(0x8a2a3a) : rgb(0xf2f2ec); // chemise, cravate
+    if (p.face === 'pz' && Math.abs(Math.abs(p.x) - 0.09) < 0.02) return mul(jacket, 0.75); // revers
+    return vnoise(p.mx * 9, p.my * 9, p.mz * 9, 731) > 0.65 ? mul(jacket, 0.9) : jacket;
+  };
+  // Pile de dossiers portée à bout de bras : chemises de couleur, tranches de papier, sangle rouge.
+  const COLORS = [0xd8c08a, 0xd88a9a, 0x7a9ad0, 0x8ac08a];
+  const file = (k) => (p) => {
+    if (p.face === 'py' && Math.abs(p.x) < 0.025) return rgb(0xc83a30);           // sangle
+    if (p.face !== 'py' && p.face !== 'ny' && Math.abs(p.y) < 0.02) return rgb(0xf6f2e4); // tranche des feuilles
+    if ((p.face === 'pz' || p.face === 'nz') && Math.abs(p.x) < 0.025) return rgb(0xc83a30);
+    return rgb(COLORS[k]);
+  };
+  const parts = person({
+    legPaint: legPainter(0x3e3c44, 0x4a2e1e),
+    torsoPaint,
+    armPaint: armPainter(jacket, skin, { cuff: 0xf2f2ec }),
+    headPaint: headPainter({ skin, hair: 0x9a4a28, style: 'chignon', glasses: 0x3a2a1a, blush: true }),
+    extras: [
+      { name: 'bun', parent: 'head', size: [0.18, 0.16, 0.14], pivot: [0, 0.34, -0.24], paint: (p) => (vnoise(p.mx * 14, p.my * 14, p.mz * 14, 733) > 0.6 ? rgb(0x7e3a1e) : rgb(0x9a4a28)) },
+      { name: 'file0', parent: 'torso', size: [0.46, 0.08, 0.34], pivot: [0, 0.38, 0.36], paint: file(0) },
+      { name: 'file1', parent: 'file0', size: [0.44, 0.08, 0.32], pivot: [0.02, 0.08, -0.01], rot: [0, 0.12, 0], paint: file(1) },
+      { name: 'file2', parent: 'file1', size: [0.42, 0.08, 0.3], pivot: [-0.03, 0.08, 0.01], rot: [0, -0.22, 0], paint: file(2) },
+    ],
+  });
+  return { kind: 'human', density: 16, legSwing: 0.45, carries: true, parts };
+}
+
+function gendarme() {
+  const skin = 0xd0a07a, navy = rgb(0x1c2a4a), silver = rgb(0xc8ccd6);
+  const torsoPaint = (p) => {
+    if (Math.abs(p.y + 0.2) < 0.03) return Math.abs(p.x) < 0.04 && p.face === 'pz' ? silver : rgb(0x101014); // ceinturon
+    if (p.face === 'pz' && p.y > 0.25 && Math.abs(p.x) < 0.05) return rgb(0x9ab8e0);               // col de chemise
+    if (p.face === 'pz' && p.x > 0.1 && p.x < 0.17 && Math.abs(p.y - 0.12) < 0.035) return silver; // écusson
+    if (p.face === 'pz' && Math.abs(p.x) < 0.015 && p.y < 0.22 && p.y > -0.15) return mul(navy, 0.7);
+    if (p.face === 'py' && Math.abs(p.x) > 0.17) return silver;                                     // épaulettes
+    return vnoise(p.mx * 8, p.my * 8, p.mz * 8, 741) > 0.7 ? mul(navy, 0.88) : navy;
+  };
+  const parts = person({
+    legPaint: (p) => (p.y < -0.27 ? rgb(0x0c0c10) : (p.face === 'px' || p.face === 'nx') && Math.abs(p.z) < 0.02 ? rgb(0x0e1626) : rgb(0x18223a)),
+    torsoPaint,
+    armPaint: armPainter(navy, skin, { glove: 0xf0f0ec, sleeveLen: 0.25 }),
+    headPaint: headPainter({ skin, hair: 0x2a2018, style: 'court', brows: 0x2a2018 }),
+    extras: [
+      // Képi bleu nuit à bandeau argenté, visière noire.
+      {
+        name: 'kepi', parent: 'head', size: [0.42, 0.15, 0.42], pivot: [0, 0.42, 0], center: [0, 0.075, -0.01],
+        paint: (p) => (p.face === 'py' ? rgb(0x1a2440) : p.y < -0.025 ? silver : rgb(0x16203a)),
+      },
+      { name: 'visor', parent: 'head', size: [0.4, 0.03, 0.14], pivot: [0, 0.43, 0.24], rot: [0.12, 0, 0], paint: () => rgb(0x08080c) },
+      { name: 'insigne', parent: 'kepi', size: [0.06, 0.06, 0.02], pivot: [0, 0.09, 0.21], paint: () => silver },
+    ],
+  });
+  return { kind: 'human', density: 16, legSwing: 0.55, parts };
+}
+
+function agent_antiterroriste() {
+  const skin = 0xb8845c, suit = rgb(0x22262e), vest = rgb(0x30363e), strap = rgb(0x1a1c20);
+  const torsoPaint = (p) => (Math.abs(p.y + 0.2) < 0.03 ? strap : suit);
+  const vestPaint = (p) => {
+    const front = p.face === 'pz', back = p.face === 'nz';
+    // Bande d'identification claire, lettres sombres stylisées (pas un vrai logo).
+    if ((front && Math.abs(p.y - 0.08) < 0.04) || (back && Math.abs(p.y - 0.06) < 0.07)) {
+      const letter = (p.i % 3 === 1) && p.i > 0 && p.i < p.W - 1 && hash(p.i, p.j, 9, 751) > 0.25;
+      return letter ? rgb(0x1a2030) : rgb(0xe8eaee);
+    }
+    if (front && p.y < -0.02 && Math.abs(Math.abs(p.x) - 0.12) < 0.06) return p.j % 3 === 0 ? strap : mul(vest, 0.85); // poches
+    if (p.face === 'px' && p.y > 0.02 && p.y < 0.1 && Math.abs(p.z) < 0.08) {
+      // Petit drapeau bleu-blanc-rouge sur l'épaule gauche.
+      return p.z > 0.03 ? rgb(0x2a4ab0) : p.z > -0.03 ? rgb(0xf2f2f2) : rgb(0xd03030);
+    }
+    return vnoise(p.mx * 10, p.my * 10, p.mz * 10, 753) > 0.66 ? mul(vest, 0.85) : vest;
+  };
+  const parts = person({
+    torsoW: 0.54,
+    legPaint: (p) => (p.y < -0.27 ? rgb(0x0e0e10) : Math.abs(p.y + 0.02) < 0.07 && p.face === 'pz' ? rgb(0x3a3e46) : rgb(0x262a32)), // genouillères
+    torsoPaint,
+    armPaint: armPainter((p) => (Math.abs(p.y - 0.16) < 0.04 ? rgb(0x2a8ac8) : suit), skin, { glove: 0x16181c, sleeveLen: 0.24 }),
+    headPaint: headPainter({ skin, hair: 0x1a1410, style: 'aucun', brows: 0x1a1410 }),
+    extras: [
+      { name: 'vest', parent: 'torso', size: [0.6, 0.46, 0.36], pivot: [0, 0.4, 0], paint: vestPaint },
+      // Casque d'intervention, visière relevée, mentonnière.
+      {
+        name: 'helmet', parent: 'head', size: [0.52, 0.2, 0.5], pivot: [0, 0.31, -0.01],
+        paint: (p) => (p.face === 'py' && p.x < -0.06 && p.z > 0.02 && p.x > -0.16 ? rgb(0x6a7484) : vnoise(p.mx * 10, p.my * 10, p.mz * 10, 755) > 0.7 ? rgb(0x323a46) : rgb(0x3c4452)),
+      },
+      { name: 'dome', parent: 'helmet', size: [0.4, 0.08, 0.38], pivot: [0, 0.13, 0], paint: (p) => (p.face === 'py' && p.x < -0.04 && p.x > -0.14 ? rgb(0x6a7484) : rgb(0x3c4452)) },
+      { name: 'rim', parent: 'helmet', size: [0.56, 0.04, 0.54], pivot: [0, -0.1, 0], paint: () => rgb(0x262c36) },
+      { name: 'visor', parent: 'helmet', size: [0.48, 0.07, 0.06], pivot: [0, 0.06, 0.27], rot: [-0.35, 0, 0], paint: (p) => (p.face === 'pz' ? [70, 120, 170, 1] : rgb(0x202630)) },
+      { name: 'chinL', parent: 'head', size: [0.02, 0.26, 0.04], pivot: [0.23, 0.12, 0.04], paint: () => strap },
+      { name: 'chinR', parent: 'head', size: [0.02, 0.26, 0.04], pivot: [-0.23, 0.12, 0.04], paint: () => strap },
+    ],
+  });
+  return { kind: 'human', density: 16, legSwing: 0.6, parts };
+}
+
+/** Tenues de la foule : haut, bas, chaussures, peau, cheveux, coiffure et accessoire. */
+const OUTFITS = {
+  promeneuse: { top: 0xd8584a, bottom: 0xd8584a, shoes: 0xe8e2d4, skin: SKINS[0], hair: 0xe0c060, style: 'long', dress: true, pattern: 'pois' },
+  etudiant: { top: 0x4a8a5a, bottom: 0x3a5a8a, shoes: 0xf2f2f2, skin: SKINS[4], hair: 0x16120e, style: 'court', extra: 'sac', hood: true },
+  joggeuse: { top: 0x2aa8a0, bottom: 0x2aa8a0, shoes: 0xf06a8a, skin: SKINS[5], hair: 0x16120e, style: 'chignon', stripes: true },
+  touriste: { top: 0xe8c040, bottom: 0xd8c8a0, shoes: 0x8a5a3a, skin: SKINS[1], hair: 0x8a5a30, style: 'court', hat: 'chapeau', pattern: 'fleurs', extra: 'appareil', shorts: true },
+  cadre: { top: 0x3a3e48, bottom: 0x3a3e48, shoes: 0x1a1210, skin: SKINS[2], hair: 0x4a3020, style: 'court', tie: 0x2a5ab0 },
+  artiste: { top: 0x7a4aa0, bottom: 0x2a2a30, shoes: 0x6a3a20, skin: SKINS[3], hair: 0x5a3a22, style: 'long', hat: 'beret', scarf: 0xe8b830 },
+  retraite: { top: 0xc8b490, bottom: 0x7a7a80, shoes: 0x4a3a2a, skin: SKINS[1], hair: 0xd0d0cc, style: 'chauve', glasses: 0x6a5a4a, brows: 0xd0d0cc },
+  cycliste: { top: 0xf0d020, bottom: 0x1a1a1e, shoes: 0x2a2a30, skin: SKINS[2], hair: 0x2a1a10, style: 'court', hat: 'casque_velo', stripes: true, shorts: true },
+};
+
+function citoyen(key = 'promeneuse') {
+  const o = OUTFITS[key] ?? OUTFITS.promeneuse;
+  const top = rgb(o.top);
+  const cloth = (p) => {
+    if (o.pattern === 'pois' && hash(Math.round(p.mx * 16), Math.round(p.my * 16), Math.round(p.mz * 16), 761) > 0.86) return rgb(0xf8f0e8);
+    if (o.pattern === 'fleurs' && hash(Math.round(p.mx * 16), Math.round(p.my * 16), Math.round(p.mz * 16), 763) > 0.8) return hash(p.i, p.j, 1, 765) > 0.5 ? rgb(0xe0503a) : rgb(0x3aa060);
+    if (o.stripes && (p.face === 'px' || p.face === 'nx') && Math.abs(p.z) < 0.03) return rgb(0xf4f4f4);
+    return vnoise(p.mx * 9, p.my * 9, p.mz * 9, 767) > 0.7 ? mul(top, 0.9) : top;
+  };
+  const torsoPaint = (p) => {
+    if (o.tie && p.face === 'pz' && Math.abs(p.x) < 0.07 && p.y > -0.08) return Math.abs(p.x) < 0.025 ? rgb(o.tie) : rgb(0xf4f4f0);
+    if (o.extra === 'appareil' && p.face === 'pz' && Math.abs(p.x - 0.06) < 0.012 && p.y > 0.02) return rgb(0x1a1a1a); // courroie
+    if (o.hood && p.face === 'nz' && p.y > 0.18) return mul(top, 0.8);
+    if (!o.dress && Math.abs(p.y + 0.3) < 0.03) return mul(rgb(o.bottom), 0.85); // ceinture
+    return cloth(p);
+  };
+  const legPaint = (p) => {
+    if (p.y < -0.29) return rgb(o.shoes);
+    if ((o.shorts || o.dress) && p.y < (o.dress ? 0.05 : -0.02)) return rgb(o.skin);
+    if (o.stripes && (p.face === 'px' || p.face === 'nx') && Math.abs(p.z) < 0.03) return rgb(0xf4f4f4);
+    return rgb(o.bottom);
+  };
+  const extras = [];
+  if (o.hat === 'chapeau') {
+    extras.push(
+      { name: 'brim', parent: 'head', size: [0.62, 0.04, 0.62], pivot: [0, 0.44, 0], paint: (p) => (hash(p.i, p.j, 7, 771) > 0.7 ? rgb(0xc8b080) : rgb(0xe0cc9a)) },
+      { name: 'crown', parent: 'head', size: [0.4, 0.12, 0.4], pivot: [0, 0.52, 0], paint: (p) => (p.j === p.H - 1 && p.face !== 'py' ? rgb(0x2a6ab0) : rgb(0xe0cc9a)) },
+    );
+  } else if (o.hat === 'beret') {
+    extras.push(
+      { name: 'beret', parent: 'head', size: [0.48, 0.08, 0.46], pivot: [0.03, 0.46, -0.01], rot: [0, 0, -0.12], paint: () => rgb(0xb02a30) },
+      { name: 'queue', parent: 'beret', size: [0.04, 0.05, 0.04], pivot: [0, 0.06, 0], paint: () => rgb(0x8a1a20) },
+    );
+  } else if (o.hat === 'casque_velo') {
+    extras.push({
+      name: 'casque', parent: 'head', size: [0.48, 0.14, 0.5], pivot: [0, 0.47, -0.01],
+      paint: (p) => (p.face === 'py' && p.i % 3 === 1 ? rgb(0x1a1a20) : rgb(0x2a8ad8)),
+    });
+  }
+  if (o.style === 'chignon') extras.push({ name: 'bun', parent: 'head', size: [0.18, 0.16, 0.14], pivot: [0, 0.38, -0.2], paint: () => rgb(o.hair) });
+  if (o.extra === 'sac') {
+    extras.push({
+      name: 'sac', parent: 'torso', size: [0.38, 0.44, 0.14], pivot: [0, 0.34, -0.21],
+      paint: (p) => (Math.abs(p.y + 0.06) < 0.025 ? rgb(0x2a2a2a) : rgb(0xe07a2a)),
+    });
+  }
+  if (o.extra === 'appareil') {
+    extras.push({
+      name: 'appareil', parent: 'torso', size: [0.16, 0.11, 0.08], pivot: [0.06, 0.34, 0.18],
+      paint: (p) => (p.face === 'pz' && p.i >= 1 && p.i <= 2 && p.j >= 0 && p.j <= 1 ? [120, 170, 220, 1] : rgb(0x222224)),
+    });
+  }
+  if (o.scarf) extras.push({ name: 'scarf', parent: 'torso', size: [0.44, 0.08, 0.32], pivot: [0, 0.62, 0], paint: () => rgb(o.scarf) });
+  const parts = person({
+    legPaint,
+    torsoPaint,
+    armPaint: armPainter(cloth, o.skin, { sleeveLen: o.shorts || o.dress ? 0.02 : 0.24 }),
+    headPaint: headPainter({ skin: o.skin, hair: o.hair, style: o.style, glasses: o.glasses ?? null, brows: o.brows ?? null, blush: o.style === 'long' }),
+    gown: o.dress ? cloth : null, gownLen: 0.42,
+    extras,
+  });
+  return { kind: 'human', density: 16, legSwing: 0.5, parts };
+}
+
+/**
+ * Vice de procédure : une feuille de cahier volante, pliée en trois et froissée, l'air vexé. Elle bat
+ * des pans comme des ailes, se froisse avant de lancer une boulette.
+ */
+function vice_de_procedure() {
+  const paper = rgb(0xf2eedc), line = rgb(0x9cb4d8), margin = rgb(0xd84a4a), ink = rgb(0x22264a);
+  const sheet = (p, seed) => {
+    const crease = vnoise(p.mx * 9, p.my * 9, p.mz * 9, seed);
+    const base = crease > 0.68 ? mul(paper, 0.84) : crease < 0.2 ? mul(paper, 1.04) : paper;
+    if (p.face !== 'pz' && p.face !== 'nz') return mul(paper, 0.9);
+    if (p.j % 4 === 3) return mix(base, line, 0.6);
+    return base;
+  };
+  return {
+    kind: 'feuille', density: 24,
+    parts: [
+      {
+        name: 'body', size: [0.42, 0.92, 0.03], pivot: [0, 0.52, 0],
+        paint: (p) => {
+          if (p.face === 'pz') {
+            const { i, j, W } = p;
+            if (j === 7 && (i === 2 || i === W - 3)) return [70, 90, 210, 1];                     // yeux d'encre
+            if (j === 5 && (i === 1 || i === 2 || i === W - 3 || i === W - 2)) return ink;        // sourcils froncés
+            if (j === 6 && (i === 3 || i === W - 4)) return ink;
+            if (j === 11 && i >= 3 && i <= W - 4) return ink;                                     // moue
+            if (j === 12 && (i === 2 || i === W - 3)) return ink;
+          }
+          return sheet(p, 781);
+        },
+      },
+      {
+        name: 'wingL', parent: 'body', size: [0.34, 0.86, 0.025], pivot: [0.21, 0.01, 0], center: [0.17, 0, 0], rot: [0, 0.55, 0.04],
+        paint: (p) => {
+          // Tampon rouge « nul » (cadre et barre) sur le pan gauche.
+          if (p.face === 'pz' && p.my > 0.44 && p.my < 0.62) {
+            const edge = p.my < 0.46 || p.my > 0.6 || p.i === 1 || p.i === p.W - 2;
+            if (p.i >= 1 && p.i <= p.W - 2 && (edge || Math.abs(p.my - 0.53) < 0.012)) return mix(margin, paper, 0.15);
+          }
+          return sheet(p, 783);
+        },
+      },
+      {
+        name: 'wingR', parent: 'body', size: [0.34, 0.86, 0.025], pivot: [-0.21, -0.01, 0], center: [-0.17, 0, 0], rot: [0, -0.55, -0.05],
+        paint: (p) => (p.face === 'pz' && p.i === p.W - 3 ? margin : sheet(p, 785)),
+      },
+      { name: 'corner', parent: 'wingL', size: [0.12, 0.12, 0.02], pivot: [0.28, 0.37, 0.02], rot: [0.5, -0.6, 0.78], paint: (p) => sheet(p, 787) },
+      { name: 'flap', parent: 'body', size: [0.32, 0.09, 0.02], pivot: [0, -0.46, 0.02], rot: [0.7, 0, 0.1], paint: (p) => sheet(p, 789) },
+    ],
+  };
+}
+
+/**
+ * Pile de dossiers : golem de chemises cartonnées ficelées de rouge (« paperasse »), tête en boîte
+ * d'archives dont la poignée sert de bouche, bras en rouleaux de documents scellés à la cire.
+ */
+function pile_de_dossiers() {
+  const COLORS = [0xd4b478, 0xcaa868, 0xd88a8a, 0xd4b478, 0x8aa6d4, 0xc8a464, 0x96c08a, 0xd4b478];
+  const ribbon = rgb(0xc8302a), pages = rgb(0xf4f0e2);
+  const stack = (seed, band = 0.16) => (p) => {
+    const layer = Math.floor((p.my + 10) / band);
+    const c = rgb(COLORS[(layer * 7 + seed) % COLORS.length]);
+    const within = ((p.my + 10) / band) % 1;
+    if (within < 0.14) return pages;                                   // tranches de feuilles entre deux chemises
+    if (p.face !== 'py' && p.face !== 'ny' && hash(layer, seed, p.face.charCodeAt(1), 791) > 0.5 && (p.face === 'px' || p.face === 'nx')) return mul(pages, 0.94);
+    return vnoise(p.mx * 8, p.my * 8, p.mz * 8, 793 + seed) > 0.7 ? mul(c, 0.88) : c;
+  };
+  const body = stack(0);
+  const torsoPaint = (p) => {
+    if ((p.face === 'pz' || p.face === 'nz' || p.face === 'py') && Math.abs(p.x) < 0.035) return ribbon; // ficelle rouge
+    if ((p.face === 'px' || p.face === 'nx' || p.face === 'py') && Math.abs(p.z) < 0.035) return ribbon;
+    if (p.face === 'pz' && p.x > 0.12 && p.x < 0.34 && p.y > 0.04 && p.y < 0.18) {
+      // Étiquette « URGENT » : cadre rouge, lignes.
+      const edge = p.y < 0.06 || p.y > 0.16 || p.x < 0.14 || p.x > 0.32;
+      return edge ? ribbon : p.j % 2 === 0 ? mix(ribbon, pages, 0.4) : pages;
+    }
+    return body(p);
+  };
+  const box = rgb(0xc8a070), boxDark = rgb(0xa07c50);
+  return {
+    kind: 'golem', density: 16, legSwing: 0.4,
+    parts: [
+      { name: 'legL', geo: 'leg', size: [0.3, 0.7, 0.32], pivot: [0.21, 0.7, 0], center: [0, -0.35, 0], paint: stack(3, 0.14) },
+      { name: 'legR', geo: 'leg', size: [0.3, 0.7, 0.32], pivot: [-0.21, 0.7, 0], center: [0, -0.35, 0] },
+      { name: 'torso', size: [0.84, 0.68, 0.5], pivot: [0, 0.7, 0], center: [0, 0.34, 0], paint: torsoPaint },
+      {
+        name: 'head', parent: 'torso', size: [0.5, 0.42, 0.44], pivot: [0, 0.68, 0], center: [0, 0.21, 0.02],
+        paint: (p) => {
+          if (p.face === 'pz') {
+            const { i, j } = p;
+            if (j === 2 && (i === 2 || i === 5)) return [255, 214, 70, 1];                  // yeux
+            if (j === 1 && (i === 1 || i === 2 || i === 5 || i === 6)) return mul(boxDark, 0.6); // sourcils
+            if (j >= 4 && j <= 5 && i >= 2 && i <= 5) return rgb(0x2a1a10);               // poignée-bouche
+          }
+          if (Math.abs(p.y - 0.13) < 0.03 && p.face !== 'py') return boxDark;               // couvercle
+          if (p.face === 'px' && p.y < 0.08 && p.y > -0.12 && Math.abs(p.z) < 0.13) return p.j % 2 ? rgb(0x3a3a3a) : pages; // étiquette de cote
+          return vnoise(p.mx * 10, p.my * 10, p.mz * 10, 795) > 0.7 ? boxDark : box;
+        },
+      },
+      {
+        name: 'armL', geo: 'arm', parent: 'torso', size: [0.2, 0.7, 0.2], pivot: [0.53, 0.6, 0], center: [0, -0.3, 0], rot: [0, 0, 0.08],
+        paint: (p) => (p.y < -0.29 ? (p.face === 'ny' ? ribbon : mul(ribbon, 0.8)) : Math.abs(p.y + 0.05) < 0.03 || Math.abs(p.y - 0.2) < 0.03 ? ribbon
+          : p.face === 'ny' || p.face === 'py' ? mix(pages, [200, 190, 160], 0.4) : pages),
+      },
+      { name: 'armR', geo: 'arm', parent: 'torso', size: [0.2, 0.7, 0.2], pivot: [-0.53, 0.6, 0], center: [0, -0.3, 0], rot: [0, 0, -0.08] },
+      { name: 'feuillet', parent: 'torso', size: [0.24, 0.3, 0.02], pivot: [0.22, 0.5, 0.26], rot: [0.1, 0.3, 0.2], paint: (p) => (p.j % 2 === 1 && p.face === 'pz' ? rgb(0x9cb4d8) : pages) },
+    ],
+  };
+}
+
+function boulette_papier() {
+  const paper = rgb(0xf0ecdc);
+  const crumple = (s) => (p) => (vnoise(p.mx * 30, p.my * 30, p.mz * 30, s) > 0.6 ? mul(paper, 0.78) : vnoise(p.mx * 20, p.my * 20, p.mz * 20, s + 1) > 0.75 ? rgb(0x9cb4d8) : paper);
+  return {
+    kind: 'static', density: 40,
+    parts: [
+      { name: 'ball', size: [0.22, 0.2, 0.22], pivot: [0, 0, 0], paint: crumple(801) },
+      { name: 'pli', size: [0.17, 0.25, 0.17], pivot: [0, 0, 0], rot: [0.6, 0.7, 0.3], paint: crumple(803) },
+    ],
+  };
+}
+
 const DEFS = {
   vache, cochon, mouton, poulet, zombie, squelette, fleche,
   lapin, chevre, renard, perroquet, tortue, poisson, calmar, chauve_souris, villageois, loup, ours_polaire,
   araignee, rampeur, slime,
   groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
+  juge, avocat, greffier, gendarme, agent_antiterroriste, citoyen, vice_de_procedure, pile_de_dossiers, boulette_papier,
 };
 const cache = new Map();
 
@@ -1246,7 +1698,8 @@ export function disposeModel(model) {
 /**
  * Anime un modèle. `s` : { walk (phase, rad), amount (0..1 intensité de marche), headYaw, headPitch, time,
  * airborne, attack (0..1), aiming (0..1), graze (0..1), sit (0..1), flying, hanging, inWater, vy, speed, baby,
- * charge (0..1 : flambeur, spectre avant le tir), barter (groinard qui examine un lingot), cold (arpenteur) }.
+ * charge (0..1 : flambeur, spectre avant le tir ; vice de procédure qui se froisse), barter (groinard qui examine
+ * un lingot), cold (arpenteur), counsel (avocat qui rédige) }.
  */
 export function animateModel(model, s) {
   const P = model.parts;
@@ -1447,6 +1900,55 @@ export function animateModel(model, s) {
         sp.rotation.x = (s.cold ? 1.2 : 0) + Math.sin(s.time * 3 + k) * 0.12;
         sp.rotation.z = ((k % 3) - 1) * 0.35;
       }
+      break;
+    }
+    case 'human': {
+      // Foule d'Élise : bras ballants ; le greffier porte ses dossiers à bout de bras ; l'avocat rédige.
+      P.legL.rotation.x = swing; P.legR.rotation.x = -swing;
+      const counsel = s.counsel ?? 0;
+      if (model.def.carries) {
+        const bob = Math.sin(s.walk * 2) * 0.04 * s.amount;
+        P.armL.rotation.x = -1.2 + bob - hit * 0.6;
+        P.armR.rotation.x = -1.2 + bob - hit * 0.6;
+        P.armL.rotation.z = -0.12; P.armR.rotation.z = 0.12;
+      } else {
+        P.armL.rotation.x = -swing * 0.8 * (1 - counsel) - 1.0 * counsel;
+        P.armL.rotation.z = -0.3 * counsel;
+        const write = Math.sin(s.time * 16) * 0.1;
+        P.armR.rotation.x = swing * 0.8 * (1 - counsel) - (0.85 + write) * counsel - hit * 1.7;
+        P.armR.rotation.z = 0.4 * counsel + hit * 0.15;
+      }
+      if (P.sheet) {
+        P.sheet.scale.setScalar(counsel > 0 ? 1 : 0.001);
+        P.pen.scale.setScalar(counsel > 0 ? 1 : 0.001);
+        P.briefcase.scale.setScalar(counsel > 0 ? 0.001 : 1);
+      }
+      if (counsel > 0 && P.head) P.head.rotation.x += 0.3 + Math.sin(s.time * 2.5) * 0.05; // penché sur sa feuille
+      P.torso.rotation.z = Math.sin(s.walk) * 0.03 * s.amount;
+      if (P.gown) P.gown.rotation.x = Math.abs(swing) * 0.15; // la robe s'évase en marchant
+      break;
+    }
+    case 'feuille': {
+      // Les pans battent comme des ailes ; la feuille se froisse (pans repliés) avant de tirer.
+      const crumple = Math.min(1, (s.charge ?? 0) * 2);
+      const flap = Math.sin(s.time * 7) * 0.35 * (1 - crumple);
+      P.wingL.rotation.y = P.wingL.userData.rest[1] + flap + 0.9 * crumple;
+      P.wingR.rotation.y = P.wingR.userData.rest[1] - flap - 0.9 * crumple;
+      P.body.rotation.z = Math.sin(s.time * 2.1) * 0.12;
+      P.body.rotation.x = Math.sin(s.time * 1.7) * 0.08 - hit * 0.7;
+      P.body.position.y = P.body.userData.pos[1] + Math.sin(s.time * 3) * 0.05;
+      P.flap.rotation.x = P.flap.userData.rest[0] + Math.sin(s.time * 9) * 0.25;
+      break;
+    }
+    case 'golem': {
+      // Pile de dossiers : pas lourds, les bras-rouleaux s'abattent ensemble.
+      P.legL.rotation.x = swing; P.legR.rotation.x = -swing;
+      P.armL.rotation.x = -swing * 0.7 - hit * 2.0;
+      P.armR.rotation.x = swing * 0.7 - hit * 2.0;
+      P.torso.rotation.x = hit * 0.2;
+      P.torso.rotation.z = Math.sin(s.walk) * 0.05 * s.amount;
+      P.torso.position.y = P.torso.userData.pos[1] + Math.abs(Math.sin(s.walk)) * 0.05 * s.amount;
+      P.feuillet.rotation.x = P.feuillet.userData.rest[0] + Math.sin(s.time * 4) * 0.15 + Math.abs(swing) * 0.3;
       break;
     }
     default:

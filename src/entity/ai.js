@@ -853,3 +853,103 @@ export class StriderGoal extends Goal {
   }
   stop() { this.dest = null; }
 }
+
+// --- Élise ----------------------------------------------------------------------------------------
+
+/**
+ * Avocat : il a reçu un papier ; immobile, la tête penchée sur la feuille, il rédige pendant
+ * `counselTicks` ticks puis remet un texte juridique (EntityManager.finishCounsel).
+ */
+export class CounselGoal extends Goal {
+  constructor(mob) { super(mob, 0, MOVE | LOOK); }
+  canStart() { return this.mob.counselTicks > 0; }
+  start() { this.mob.stopNav(); this.mob.panicTime = 0; }
+  tick() {
+    const m = this.mob, p = m.position;
+    m.stopNav();
+    m.lookAt = { x: p.x + Math.sin(m.yaw) * 0.5, y: p.y + 0.95, z: p.z + Math.cos(m.yaw) * 0.5 };
+    if (--m.counselTicks <= 0) m.ctx.finishCounsel(m);
+  }
+  stop() { this.mob.lookAt = null; }
+}
+
+/** Agent en patrouille : le second du binôme suit le premier à quelques pas. */
+export class FollowPartnerGoal extends Goal {
+  constructor(mob, priority = 4) { super(mob, priority, MOVE); this.repathAt = 0; }
+  far(d) {
+    const m = this.mob, l = m.leader;
+    return !!l && l.alive && !m.target && l.position.distanceToSquared(m.position) > d * d;
+  }
+  canStart() { return this.mob.age % 10 === 0 && this.far(4); }
+  canContinue() { return this.far(2.2); }
+  start() { this.repathAt = 0; }
+  tick() {
+    const m = this.mob, t = m.leader.position;
+    const d = m.position.distanceTo(t);
+    if (d > 24 && m.age % 20 === 0) {
+      // Semé (chute, détour impossible) : il rejoint son équipier.
+      const ctx = m.ctx, x = Math.floor(t.x - 1), z = Math.floor(t.z);
+      const y = findGround(ctx.reader, x, Math.floor(t.y), z, m.spec.height, 2, 3);
+      if (y !== null) { m.teleport(x + 0.5, y, z + 0.5); return; }
+    }
+    if (m.age >= this.repathAt) {
+      m.navigateTo(t.x, t.y + 0.3, t.z, d > 8 ? m.spec.runSpeed : m.spec.speed * 1.3, 1.6);
+      this.repathAt = m.age + 20;
+    }
+    if (!m.nav.path) m.steer(t.x - m.position.x, t.z - m.position.z, m.spec.speed * 1.3);
+  }
+  stop() { this.mob.stopNav(); }
+}
+
+/**
+ * Vice de procédure : feuille volante qui plane à 1 à 3 blocs du sol en dérivant ; face à sa cible, elle
+ * se tient à 4 à 9 blocs, se froisse une demi-seconde puis lance une boulette de papier.
+ */
+export class PaperGoal extends Goal {
+  constructor(mob) { super(mob, 2, MOVE | LOOK); this.timer = 0; }
+  canStart() { return true; }
+  canContinue() { return true; }
+  start() { this.mob.flying = true; }
+  pickIdle() {
+    const m = this.mob, ctx = m.ctx, r = ctx.reader, p = m.position;
+    this.timer = 30 + Math.floor(ctx.rng() * 50);
+    for (let i = 0; i < 5; i++) {
+      const x = p.x + (ctx.rng() - 0.5) * 9, z = p.z + (ctx.rng() - 0.5) * 9;
+      const ground = floorBelow(r, x, p.y + 2, z, 10);
+      const y = ground === null ? p.y - 1 : ground + 1 + ctx.rng() * 2;
+      if (!airBox(r, x, y, z, m.spec.width, m.spec.height)) continue;
+      m.flyTarget = { x, y, z };
+      return;
+    }
+    m.flyTarget = { x: p.x, y: p.y, z: p.z };
+  }
+  tick() {
+    const m = this.mob, ctx = m.ctx, p = m.position, t = m.target;
+    m.flying = true;
+    if (!t) {
+      m.chargeTicks = 0;
+      if (--this.timer <= 0 || !m.flyTarget) this.pickIdle();
+      return;
+    }
+    const dx = t.position.x - p.x, dz = t.position.z - p.z;
+    const dist = Math.hypot(dx, dz) || 1;
+    m.lookAtTarget();
+    m.faceToward(dx, dz);
+    if (m.age % 10 === 0 || !m.flyTarget) {
+      let k = 0;
+      if (dist > 9) k = 3; else if (dist < 4) k = -2.5;
+      const x = p.x + dx / dist * k + (ctx.rng() - 0.5) * 2.5, z = p.z + dz / dist * k + (ctx.rng() - 0.5) * 2.5;
+      const y = t.position.y + 1.6 + Math.sin(m.age * 0.07) * 0.6;
+      m.flyTarget = airBox(ctx.reader, x, y, z, m.spec.width, m.spec.height) ? { x, y, z } : { x: p.x, y: p.y, z: p.z };
+    }
+    if (m.attackCooldown <= 0 && m.canSeeTarget && dist < 16) {
+      if (++m.chargeTicks >= 10) {
+        ctx.shootFireball(m, t, 'boulette');
+        m.chargeTicks = 0;
+        m.attackAnim = 1;
+        m.attackCooldown = m.spec.attackInterval * (0.8 + ctx.rng() * 0.4);
+      }
+    } else if (m.chargeTicks > 0) m.chargeTicks--;
+  }
+  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; }
+}
