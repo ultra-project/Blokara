@@ -3,6 +3,7 @@
 import { icon, decorate } from './icons.js';
 import { formatDuration, formatDistance } from './Stats.js';
 import { clockText } from './Hud.js';
+import { keybinds } from '../input/keybinds.js';
 
 export const SPLASHES = [
   'Fait avec des cubes !', 'Cent pour cent carré !', 'Les lucioles approuvent !', 'Creuse, mais pas tout droit !',
@@ -28,42 +29,47 @@ export const TIPS = [
   'Dans les options, tu peux afficher tes coordonnées et changer la taille de l\'interface.',
 ];
 
-const GROUPS = [
-  ['Déplacement', [
-    ['Avancer, reculer, côtés', [['Z', 'Q', 'S', 'D'], '(WASD)']],
-    ['Sauter · nager', [['Espace']]],
-    ['Voler (Créatif)', [['Espace'], '×2']],
-    ['Sprinter', [['Ctrl'], 'ou avant ×2']],
-    ['S\'accroupir · descendre', [['Maj']]],
-  ]],
-  ['Actions', [
-    ['Casser · frapper', [['Clic gauche']]],
-    ['Poser · utiliser · manger', [['Clic droit']]],
-    ['Prendre le bloc visé', [['Clic molette']]],
-    ['Choisir dans la barre', [['1'], '…', ['9'], 'ou molette']],
-    ['Jeter l\'objet tenu', [['A'], '(AZERTY)']],
-    ['Jeter toute la pile', [['Ctrl'], '+', ['A']]],
-  ]],
-  ['Interface', [
-    ['Inventaire', [['E']]],
-    ['Commandes', [['T'], 'ou', ['/']]],
-    ['Pause', [['Échap']]],
-    ['Masquer l\'interface', [['F1']]],
-    ['Débogage', [['F3']]],
-    ['Changer de vue', [['F5'], '1re · dos · face']],
-  ]],
-  ['Monde', [
-    ['Survie / Créatif', [['G']]],
-    ['Accélérer le temps', [['N']]],
-    ['Rangement rapide', [['Maj'], '+ clic']],
-    ['Moitié d\'une pile', [['Clic droit']]],
-  ]],
-];
+/** Liste des commandes, construite à partir des touches réglées dans Options › Contrôles. */
+function groups() {
+  const k = (id) => [keybinds.labelFor(id)];
+  return [
+    ['Déplacement', [
+      ['Avancer, reculer, côtés', [[keybinds.labelFor('forward'), keybinds.labelFor('left'), keybinds.labelFor('back'), keybinds.labelFor('right')], 'ou flèches']],
+      ['Sauter · nager', [k('jump')]],
+      ['Voler (Créatif)', [k('jump'), '×2']],
+      ['Sprinter', [k('sprint'), 'ou avant ×2']],
+      ['S\'accroupir · descendre', [k('sneak')]],
+    ]],
+    ['Actions', [
+      ['Casser · frapper', [['Clic gauche']]],
+      ['Poser · utiliser · manger', [['Clic droit']]],
+      ['Prendre le bloc visé', [['Clic molette']]],
+      ['Choisir dans la barre', [['1'], '…', ['9'], 'ou molette']],
+      ['Jeter l\'objet tenu', [k('drop')]],
+      ['Jeter toute la pile', [['Ctrl'], '+', k('drop')]],
+    ]],
+    ['Interface', [
+      ['Inventaire', [k('inventory')]],
+      ['Commandes', [k('chat'), 'ou', ['/']]],
+      ['Changer de vue', [k('perspective'), '1re · dos · face']],
+      ['Pause', [['Échap']]],
+      ['Masquer l\'interface', [k('hideHud')]],
+      ['Débogage', [k('debug')]],
+    ]],
+    ['Monde', [
+      ['Survie / Créatif', [k('gamemode')]],
+      ['Accélérer le temps', [k('fastTime')]],
+      ['Rangement rapide', [['Maj'], '+ clic']],
+      ['Moitié d\'une pile', [['Clic droit']]],
+    ]],
+  ];
+}
 
 export function controlsHtml() {
-  const keys = (parts) => parts.map((p) => (Array.isArray(p) ? p.map((k) => `<kbd>${k}</kbd>`).join('') : `<em>${p}</em>`)).join('');
-  return `<div class="keys-grid">${GROUPS.map(([title, rows]) => `<div class="key-group"><span class="box-title">${title}</span>
-    ${rows.map(([label, parts]) => `<div class="key-row"><span>${label}</span><span class="keys">${keys(parts)}</span></div>`).join('')}</div>`).join('')}</div>`;
+  const keys = (parts) => parts.map((p) => (Array.isArray(p) ? p.map((k) => `<kbd>${escapeHtml(k)}</kbd>`).join('') : `<em>${p}</em>`)).join('');
+  return `<div class="keys-grid">${groups().map(([title, rows]) => `<div class="key-group"><span class="box-title">${title}</span>
+    ${rows.map(([label, parts]) => `<div class="key-row"><span>${label}</span><span class="keys">${keys(parts)}</span></div>`).join('')}</div>`).join('')}</div>
+    <p class="keys-note">Les touches se changent dans Options › Contrôles.</p>`;
 }
 
 export function creditsHtml() {
