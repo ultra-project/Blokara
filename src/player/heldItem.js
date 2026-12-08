@@ -6,6 +6,69 @@ import * as THREE from 'three';
 import { getItem } from '../items/items.js';
 import { BLOCK_DEFS } from '../world/blocks.js';
 import { iconCanvas, blockFacePixels, iconBoxes, isFlatBlockIcon } from '../items/icons.js';
+import { buildChunkMesh, PAD, paddedIndex } from '../world/mesher.js';
+import { CHUNK_HEIGHT } from '../world/constants.js';
+
+// --- Blocs dessinés comme dans le monde ----------------------------------------------------------
+// Un bloc tenu ou animé passe par le même mailleur et le même shader que les blocs posés : mêmes
+// motifs, même ombrage des faces, même éclairage (ciel, torches, jour et nuit). Le matériau est une
+// variante « locale » du matériau du terrain (motifs liés au bloc, pas à sa position dans le monde),
+// fournie par main.js ; sans lui (tests sans navigateur), on retombe sur des cubes texturés simples.
+let terrainMaterial = null;
+export function setTerrainMaterial(material) {
+  terrainMaterial = material;
+}
+
+const terrainGeos = new Map();
+function terrainGeometry(num) {
+  if (terrainGeos.has(num)) return terrainGeos.get(num);
+  const padded = new Uint16Array(PAD * PAD * CHUNK_HEIGHT);
+  padded[paddedIndex(0, 0, 0)] = num;
+  const { solid } = buildChunkMesh(padded, 0, 0, null);
+  let geo = null;
+  if (solid.idx.length) {
+    geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(solid.pos, 3));
+    geo.setAttribute('normal', new THREE.BufferAttribute(solid.nor, 3));
+    geo.setAttribute('color', new THREE.BufferAttribute(solid.col, 3));
+    geo.setAttribute('blockInfo', new THREE.BufferAttribute(solid.info, 3));
+    geo.setAttribute('lightLevels', new THREE.BufferAttribute(solid.lit, 2));
+    geo.setIndex(new THREE.BufferAttribute(solid.idx, 1));
+    geo.computeBoundingSphere();
+  }
+  terrainGeos.set(num, geo);
+  return geo;
+}
+
+function buildTerrainBlock(num) {
+  const base = terrainGeometry(num);
+  if (!base) return null;
+  // Géométrie propre à l'instance : seul l'attribut de lumière change, le reste est partagé.
+  const geo = new THREE.BufferGeometry();
+  for (const name of ['position', 'normal', 'color', 'blockInfo']) geo.setAttribute(name, base.getAttribute(name));
+  geo.setIndex(base.index);
+  const light = base.getAttribute('lightLevels').clone();
+  geo.setAttribute('lightLevels', light);
+  geo.boundingSphere = base.boundingSphere;
+  const mesh = new THREE.Mesh(geo, terrainMaterial);
+  mesh.position.set(-0.5, -0.5, -0.5); // le maillage va de 0 à 1 : on le centre
+  mesh.castShadow = true;
+  const group = new THREE.Group();
+  group.add(mesh);
+  let lastSky = -1, lastBlock = -1;
+  return {
+    group, kind: 'block', materials: [], terrain: true,
+    /** Niveaux de lumière (0..1) du ciel et des blocs, comme ceux d'un bloc posé à cet endroit. */
+    setLight(sky, block) {
+      if (Math.abs(sky - lastSky) < 0.004 && Math.abs(block - lastBlock) < 0.004) return;
+      lastSky = sky; lastBlock = block;
+      for (let i = 0; i < light.count; i++) light.setXY(i, sky, block);
+      light.needsUpdate = true;
+    },
+    dispose() { geo.dispose(); },
+  };
+}
+
 
 const faceTextures = new Map();
 function faceTexture(num, face) {
@@ -102,6 +165,10 @@ function flatGeometry(key) {
  */
 export function buildBlockMesh(num) {
   if (!BLOCK_DEFS[num] || isFlatBlockIcon(num)) return null;
+  if (terrainMaterial) {
+    const t = buildTerrainBlock(num);
+    if (t) return t;
+  }
   const def = BLOCK_DEFS[num];
   const group = new THREE.Group();
   const materials = [];
@@ -149,5 +216,6 @@ export function tintHeldItem(held, k) {
 
 export function disposeHeldItem(held) {
   held?.group.removeFromParent();
+  held?.dispose?.();
   for (const m of held?.materials ?? []) m.dispose();
 }

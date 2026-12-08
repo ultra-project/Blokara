@@ -52,10 +52,13 @@ export class PlayerView {
     // pour que la main ne rentre jamais dans les murs.
     this.handScene = new THREE.Scene();
     this.handCamera = new THREE.PerspectiveCamera(70, camera.aspect, 0.01, 10);
+    // Lumières recopiées chaque image de celles du monde (soleil ou lune, ciel), tournées dans le repère
+    // de la caméra : un bloc en main est éclairé comme le même bloc posé devant soi.
     this.handAmbient = new THREE.HemisphereLight(0xffffff, 0x8a8478, 1.6);
     this.handSun = new THREE.DirectionalLight(0xffffff, 1.4);
     this.handSun.position.set(-0.4, 1, 0.6);
-    this.handScene.add(this.handAmbient, this.handSun);
+    this.handScene.add(this.handAmbient, this.handSun, this.handSun.target);
+    this.overlayPass = null; // passe de rendu de la main (PostFX), fournie par main.js
     this.rig = new THREE.Group();          // suit les animations (balancement, coup…)
     this.handScene.add(this.rig);
     const armModel = buildModel('joueur');
@@ -111,6 +114,9 @@ export class PlayerView {
     const daylight = this.cycle?.daylight ?? 1;
     const target = Math.max((sky / 15) * (0.25 + 0.75 * daylight), block / 15);
     this.light = ease(this.light, target, Math.min(1, dt * 4));
+    // Niveaux bruts (0..1) pour les blocs dessinés avec le shader du terrain, lissés eux aussi.
+    this.skyLevel = ease(this.skyLevel ?? sky / 15, sky / 15, Math.min(1, dt * 4));
+    this.blockLevel = ease(this.blockLevel ?? block / 15, block / 15, Math.min(1, dt * 4));
 
     // Marche.
     const v = p.velocity;
@@ -235,7 +241,8 @@ export class PlayerView {
     });
     const k = 0.22 + 0.9 * this.light;
     this.model.material.color.setScalar(k);
-    if (this.held3) tintHeldItem(this.held3, 0.3 + 0.75 * this.light);
+    if (this.held3?.setLight) this.held3.setLight(this.skyLevel, this.blockLevel);
+    else if (this.held3) tintHeldItem(this.held3, 0.3 + 0.75 * this.light);
   }
 
   /** Main et objet tenu à la 1re personne. */
@@ -284,17 +291,42 @@ export class PlayerView {
       this.armHolder.rotation.set(1.85, 0.25, 0.3);
       this.armHolder.scale.setScalar(1);
     }
-    // Lumière : la main s'assombrit dans les grottes et la nuit.
-    const k = 0.25 + 0.85 * this.light;
-    this.handAmbient.intensity = 1.6 * k;
-    this.handSun.intensity = 1.4 * k;
-    this.armMaterial.color.setScalar(1);
-    this.armMaterial.emissiveIntensity = 0.4 * k;
+    // Lumière : celles du monde, vues depuis la caméra. Le bloc tenu reçoit en plus les niveaux de
+    // lumière de la case des yeux (le shader du terrain gère ciel, nuit et torches) ; bras et objets
+    // plats sont assombris comme les créatures.
+    this.copyWorldLights();
+    const k = 0.22 + 0.9 * this.light;
+    if (held?.setLight) held.setLight(this.skyLevel, this.blockLevel);
+    else if (held) tintHeldItem(held, k);
+    this.armMaterial.color.setScalar(k);
   }
 
-  /** Dessine la main par-dessus l'image du monde (à appeler après le rendu principal). */
+  copyWorldLights() {
+    const sun = this.cycle?.sun, amb = this.cycle?.ambient;
+    const inv = this._inv ??= new THREE.Quaternion();
+    inv.copy(this.camera.quaternion).invert();
+    if (sun) {
+      this.handSun.color.copy(sun.color);
+      this.handSun.intensity = sun.intensity;
+      this.handSun.position.copy(sun.position).sub(sun.target.position).normalize().applyQuaternion(inv);
+      this.handSun.target.position.set(0, 0, 0);
+    }
+    if (amb) {
+      this.handAmbient.color.copy(amb.color);
+      this.handAmbient.groundColor.copy(amb.groundColor);
+      this.handAmbient.intensity = amb.intensity;
+      this.handAmbient.position.set(0, 1, 0).applyQuaternion(inv);
+    }
+  }
+
+  /**
+   * Main à la 1re personne : à appeler avant le rendu de l'image. Elle est dessinée par PostFX juste
+   * après le monde (même bloom, même étalonnage), ou directement si PostFX n'est pas branché.
+   */
   renderHand(visible) {
-    if (!visible || !this.firstPerson || this.player.dead) return;
+    const show = visible && this.firstPerson && !this.player.dead;
+    if (this.overlayPass) { this.overlayPass.enabled = show; return; }
+    if (!show) return;
     const r = this.renderer;
     const auto = r.autoClear;
     r.autoClear = false;

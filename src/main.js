@@ -2,6 +2,8 @@ import * as THREE from 'three';
 import { World } from './world/World.js';
 import { Player } from './player/Player.js';
 import { PlayerView } from './player/PlayerView.js';
+import { setTerrainMaterial } from './player/heldItem.js';
+import { createTerrainMaterial } from './render/TerrainMaterial.js';
 import { keybinds } from './input/keybinds.js';
 import { CHUNK_SIZE, DEFAULT_RENDER_DISTANCE, SEA_LEVEL } from './world/constants.js';
 import { Sky } from './render/Sky.js';
@@ -114,6 +116,9 @@ const player = new Player(camera, world, renderer.domElement);
 scene.add(player.highlight, player.crack);
 // Vues (1re personne, 3e personne de dos et de face), main à l'écran, champ de vision du sprint.
 const view = new PlayerView({ renderer, scene, camera, player, world, cycle });
+view.overlayPass = postfx.addOverlay(view.handScene, view.handCamera);
+// Blocs tenus en main et blocs animés : même shader que les blocs posés (motifs liés au bloc).
+setTerrainMaterial(createTerrainMaterial({ local: true, shareWith: world.materials.solid }));
 if (meta?.player) player.restore(meta.player);
 else {
   const s = findSpawn(world.generator);
@@ -619,8 +624,8 @@ function frame() {
   const loading = readyTime === null || !!arrival;
   if (!loading || elapsed - lastLoadingRender >= 0.5) {
     lastLoadingRender = elapsed;
-    postfx.render(elapsed, player.headInWater || player.headInLava);
     view.renderHand(readyTime !== null && !title.isOpen && !document.body.classList.contains('no-hud'));
+    postfx.render(elapsed, player.headInWater || player.headInLava);
   }
   hud.updateDebug(debugLines());
   requestAnimationFrame(frame);

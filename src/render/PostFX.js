@@ -66,6 +66,7 @@ export class PostFX {
   constructor(renderer, scene, camera) {
     this.composer = new EffectComposer(renderer);
     this.composer.addPass(new RenderPass(scene, camera));
+    this.overlayIndex = 1; // les calques (main à la 1re personne) s'insèrent juste après le rendu du monde
     this.composer.addPass(new ShaderPass(SanitizeShader));
     const size = new THREE.Vector2();
     renderer.getSize(size);
@@ -74,6 +75,19 @@ export class PostFX {
     this.grade = new ShaderPass(GradeShader);
     this.composer.addPass(this.grade);
     this.composer.addPass(new OutputPass());
+  }
+
+  /**
+   * Ajoute une scène dessinée par-dessus le monde (profondeur effacée), avant le bloom et
+   * l'étalonnage : elle reçoit exactement le même traitement d'image que le monde.
+   */
+  addOverlay(scene, camera) {
+    const pass = new RenderPass(scene, camera);
+    pass.clear = false;
+    pass.clearDepth = true;
+    pass.enabled = false;
+    this.composer.insertPass(pass, this.overlayIndex++);
+    return pass;
   }
 
   setSize(w, h) {

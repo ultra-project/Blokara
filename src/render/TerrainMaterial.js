@@ -180,9 +180,17 @@ const GLSL_BOOKS = /* glsl */ `
   }
 `;
 
-export function createTerrainMaterial() {
-  const uniforms = { uTime: { value: 0 }, uDaylight: { value: 1 }, uSprites: { value: createSpriteAtlas() },
+/**
+ * Matériau du terrain. Options (bloc tenu en main, blocs animés) :
+ *   `local` : les motifs suivent la position locale du maillage (0..1) et non la position dans le monde,
+ *             pour qu'ils ne glissent pas quand le bloc bouge ;
+ *   `shareWith` : autre matériau de terrain dont on reprend les uniforms (heure, jour, lumière de la dimension).
+ */
+export function createTerrainMaterial({ local = false, shareWith = null } = {}) {
+  const uniforms = shareWith?.userData.uniforms ?? { uTime: { value: 0 }, uDaylight: { value: 1 }, uSprites: { value: createSpriteAtlas() },
     uAmbient: { value: new THREE.Color(0, 0, 0) }, uFogFloor: { value: 0.02 } };
+  const decode = local ? GLSL_DECODE.replace('vec3 wp = (modelMatrix * vec4(position, 1.0)).xyz;', 'vec3 wp = position;') : GLSL_DECODE;
+  const key = local ? '-local' : '';
   const material = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, metalness: 0 });
 
   // Ombres : même découpe que le terrain. Le maillage de chunk (Chunk.js) ne connaît pas
@@ -192,7 +200,7 @@ export function createTerrainMaterial() {
     Object.assign(shader.uniforms, uniforms);
     shader.vertexShader = shader.vertexShader
       .replace('#include <common>', `#include <common>\n${PATTERN_DEFINES}\n${GLSL_DECODE_PARS}`)
-      .replace('#include <begin_vertex>', GLSL_DECODE);
+      .replace('#include <begin_vertex>', decode);
     shader.fragmentShader = shader.fragmentShader
       .replace('#include <common>', `#include <common>\n${PATTERN_DEFINES}
         varying vec3 vBlockInfo;
@@ -211,7 +219,7 @@ export function createTerrainMaterial() {
         }
       `);
   };
-  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v2';
+  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v2' + key;
   material.onBeforeRender = (renderer, scene, camera, geometry, object) => {
     if (object.customDepthMaterial !== depthMaterial) object.customDepthMaterial = depthMaterial;
   };
@@ -229,7 +237,7 @@ export function createTerrainMaterial() {
         varying vec2 vLight;
       `)
       .replace('#include <begin_vertex>', /* glsl */ `
-        ${GLSL_DECODE}
+        ${decode}
         vLight = lightLevels;
       `);
 
@@ -810,7 +818,7 @@ export function createTerrainMaterial() {
       `);
   };
 
-  material.customProgramCacheKey = () => 'blokara-terrain-v6';
+  material.customProgramCacheKey = () => 'blokara-terrain-v6' + key;
   material.userData.uniforms = uniforms;
   return material;
 }
