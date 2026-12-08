@@ -155,6 +155,20 @@ Données : `src/data/recipes-nature.json`, `src/data/loot-nature.json` ; cueille
 
 Code : `src/gameplay/` (`xp.js`, `xpOrbs.js`, `enchanting.js`, `potions.js`, `fishing.js`, `farming.js`, `sleep.js`, `survival.js`), HUD : `src/ui/SurvivalHud.js` ; données : `src/data/recipes-survie.json`, `src/data/loot-survie.json` ; tests : `tests/survie.test.js`.
 
+## Blocs génériques
+
+276 blocs de plus, tous en données (`src/data/blocks.json`, `src/data/recipes-blocs.json`, `src/data/loot-blocs.json`) :
+
+| Famille | Détail |
+| --- | --- |
+| **16 couleurs** | Terre cuite (8 terre cuite + colorant), béton, béton en poudre (colorant + 4 sable + 4 gravier ; durcit au contact de l'eau), verre et vitres teintés, tapis (2 laines → 3), lits (lit + colorant) |
+| **Pierres** | Escaliers, dalles et murets du granite, de la diorite, de l'andésite, du tuf, de la calcite, de la pierre noire, du grès rouge, des briques d'ardoisombre… Nouveaux : tuf poli, briques de tuf, carreaux d'ardoisombre, briques fissurées, grès rouge lisse et taillé, quartz lisse, briques de quartz, boue tassée, briques de terre crue, terre racineuse |
+| **Bois** | Pour les 10 essences : bois (écorce sur les 6 faces), bûche écorcée, bois écorcé (**clic droit à la hache**). Portes, trappes et portillons en érable, saule et sylvelune |
+| **Cuivre** | Le cuivre se **patine** tout seul avec le temps : terni, vert-de-gris, patiné. La hache le gratte d'un stade. Cuivre taillé, escaliers et dalles à chaque stade, barreaux de cuivre |
+| **Nature** | Coraux (tubulaire, cerveau, bulles, de feu, corné ; blocs vivants qui meurent hors de l'eau), cristaux et bloc d'améthyste, glace bleue, bloc d'os, blocs de miel et de rayons, **éponge** (boit l'eau autour d'elle ; sèche au fourneau), blocs de champignon, tapis de mousse, feuilles d'azalée, lanterne des âmes |
+
+Code : `src/gameplay/blocs.js` (hache, patine, coraux, éponge) ; tests : `tests/blocs.test.js`.
+
 ## Architecture
 
 ```

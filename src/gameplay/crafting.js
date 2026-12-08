@@ -6,16 +6,18 @@ import recipesEquipement from '../data/recipes-equipement.json' with { type: 'js
 import recipesCreatures from '../data/recipes-creatures.json' with { type: 'json' };
 import recipesNature from '../data/recipes-nature.json' with { type: 'json' };
 import recipesSurvie from '../data/recipes-survie.json' with { type: 'json' };
+import recipesBlocs from '../data/recipes-blocs.json' with { type: 'json' };
 import baseLoot from '../data/loot.json' with { type: 'json' };
 import lootConstruction from '../data/loot-construction.json' with { type: 'json' };
 import lootAgriculture from '../data/loot-agriculture.json' with { type: 'json' };
 import lootEquipement from '../data/loot-equipement.json' with { type: 'json' };
 import lootNature from '../data/loot-nature.json' with { type: 'json' };
 import lootSurvie from '../data/loot-survie.json' with { type: 'json' };
+import lootBlocs from '../data/loot-blocs.json' with { type: 'json' };
 
 // Chaque chantier a ses fichiers de recettes et de butin ; on les fusionne ici.
 const recipes = { tags: {}, shaped: [], shapeless: [], smelting: [], fuels: {}, smeltSeconds: baseRecipes.smeltSeconds };
-for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures, recipesNature, recipesSurvie]) {
+for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures, recipesNature, recipesSurvie, recipesBlocs]) {
   for (const [k, v] of Object.entries(r.tags ?? {})) recipes.tags[k] = [...new Set([...(recipes.tags[k] ?? []), ...v])];
   recipes.shaped.push(...(r.shaped ?? []));
   recipes.shapeless.push(...(r.shapeless ?? []));
@@ -23,7 +25,7 @@ for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEq
   Object.assign(recipes.fuels, r.fuels ?? {});
 }
 const loot = { blocks: {} };
-for (const l of [baseLoot, lootConstruction, lootAgriculture, lootEquipement, lootNature, lootSurvie]) Object.assign(loot.blocks, l.blocks ?? {});
+for (const l of [baseLoot, lootConstruction, lootAgriculture, lootEquipement, lootNature, lootSurvie, lootBlocs]) Object.assign(loot.blocks, l.blocks ?? {});
 export const RECIPES = recipes;
 import { BLOCK_DEFS } from '../world/blocks.js';
 import { getItem } from '../items/items.js';

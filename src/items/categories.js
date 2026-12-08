@@ -19,9 +19,9 @@ export const CATEGORIES = [
 ];
 
 const WOODS = ['chene_noir', 'chene', 'epicea', 'bouleau', 'acajou', 'acacia', 'cerisier', 'erable', 'saule', 'sylvelune', 'carmin', 'biscornu'];
-const WOOD_PARTS = /^(buche|planches|feuilles|pousse|escaliers|dalle|porte|trappe|barriere|portillon|tige|champylium|racines)_/;
-const BUILD = /(^|_)(planches|escaliers|dalle|muret|briques|taillee?|polie?|lisse|beton|marbre|crepi|tuiles|verre|vitre|terre_cuite|asphalte|trottoir|marquage|quartz|gres)(_|$)/;
-const DECOR = /^(laine_|lanterne|lampadaire|bibliotheque|echelle|lit$|pierre_lumineuse|toile|lettre_|barreaux_)/;
+const WOOD_PARTS = /^(buche|bois|planches|feuilles|pousse|escaliers|dalle|porte|trappe|barriere|portillon|tige|champylium|racines)_/;
+const BUILD = /(^|_)(planches|escaliers|dalle|muret|briques|taillee?|polie?|lisse|beton|marbre|crepi|tuiles|verre|vitre|terre_cuite|asphalte|trottoir|marquage|quartz|gres|cuivre|carreaux)(_|$)/;
+const DECOR = /^(laine_|tapis_|lit_|lanterne|lampadaire|bibliotheque|echelle|lit$|pierre_lumineuse|toile|lettre_|barreaux_)/;
 const FUNCTIONAL = new Set(['etabli', 'fourneau', 'coffre', 'torche', 'terre_labouree', 'briquet', 'table_enchantement', 'alambic', 'composteur']);
 const MINERAL = new Set(['charbon', 'lingot_fer', 'lingot_or', 'lingot_cuivre', 'diamant', 'emeraude', 'lapis', 'pepite_or', 'quartz_ardent', 'poudre_voltite']);
 
@@ -36,7 +36,7 @@ export function itemCategory(key) {
     if (FUNCTIONAL.has(key)) return 'fonctionnels';
     if (key.startsWith('minerai_') || /^bloc_(charbon|fer|or|diamant|lapis|voltite|cuivre|emeraude)$/.test(key)) return 'minerais';
     const d = blockDef(it);
-    if (d?.pattern === 'plant' || d?.pattern === 'cactus' || /^(citrouille|pasteque|botte_foin|canne_a_sucre|bloc_mousse)$/.test(key)) return 'plantes';
+    if (d?.pattern === 'plant' || d?.pattern === 'cactus' || /^(citrouille|pasteque|botte_foin|canne_a_sucre|bloc_mousse|tapis_mousse|feuilles_azalee.*|bloc_corail_.*|bloc_champignon_.*|tige_champignon|eponge.*)$/.test(key)) return 'plantes';
     if (WOOD_PARTS.test(key) || WOODS.some((w) => key.endsWith(`_${w}`) || key.endsWith(`_${w}e`) || key.endsWith(`_${w}es`))) return 'bois';
     if (DECOR.test(key)) return 'decoration';
     if (BUILD.test(key)) return 'construction';

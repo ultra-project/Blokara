@@ -29,7 +29,7 @@ function remember(ctx) {
   if (ctx?.world) lastWorld = ctx.world;
   if (ctx?.player) lastPlayer = ctx.player;
 }
-const currentWorld = () => lastWorld ?? globalThis.blokara?.world ?? null;
+export const currentWorld = () => lastWorld ?? globalThis.blokara?.world ?? null;
 const currentPlayer = () => lastPlayer ?? globalThis.blokara?.player ?? null;
 
 // --- Outils -------------------------------------------------------------------------------------
@@ -89,6 +89,7 @@ registerShape('stairs', { collision: (n) => boxesOf(n) });
 registerShape('door', { collision: (n) => boxesOf(n) });
 registerShape('trapdoor', { collision: (n) => boxesOf(n) });
 registerShape('path', { collision: (n) => boxesOf(n) });
+registerShape('carpet', { collision: (n) => boxesOf(n) });
 registerShape('bed', { collision: () => [B(0, 0, 0, 16, 9, 16)] });
 registerShape('cactus', { collision: () => [B(1, 0, 1, 15, 15, 15)], selection: () => [B(1, 0, 1, 15, 16, 15)] });
 registerShape('lily', { collision: () => [B(1, 0, 1, 15, 1.5, 15)] });
@@ -196,6 +197,7 @@ export function canSurvive(world, num, x, y, z) {
     case 'cross': {
       if (st.half === 'upper') return below === withState(num, { half: 'lower' });
       if (d.key === 'toile') return true;
+      if (d.key === 'cristal_amethyste') return sturdy(below);
       if (d.key === 'canne_a_sucre') return bd?.key === 'canne_a_sucre' || SOIL.has(bd?.key) || SAND.has(bd?.key);
       if (d.waterlogged) return sturdy(below) || bd?.key === d.key; // algues, varech (empilable)
       // Feu : sur un bloc plein ; feu des âmes : sur le sable ou la terre des âmes.
@@ -215,6 +217,7 @@ export function canSurvive(world, num, x, y, z) {
     case 'crop': return d.key === 'culture_verrue_ardente' ? bd?.key === 'sable_ames' : bd?.key === 'terre_labouree';
     case 'cactus': return bd?.key === 'cactus' || SAND.has(bd?.key);
     case 'lily': return isLiquid(below) && bd?.key === 'eau';
+    case 'carpet': return !!bd && bd.key !== 'air' && !bd.liquid;
     case 'layer': return sturdy(below) || bd?.pattern === 'leaves' || (bd?.model === 'layer' && bd.state.layers === 8);
     case 'torch': {
       if (st.facing === 'floor') return topSupport(below);
