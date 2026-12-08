@@ -6,3 +6,4 @@ import './simulation-hooks.js';   // liquides, gravité, cultures, lit (simulati
 import './saplings.js';           // pousses qui deviennent des arbres (biomes et structures)
 import './portal.js';              // portail de la Fournaise (allumage, extinction)
 import './nether-behaviors.js';      // Fournaise : verrue ardente, feu, briquet (terrain et structures de la Fournaise)
+import './nature.js';              // nature : buissons de baies sauvages (cueillette)

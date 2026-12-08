@@ -98,6 +98,19 @@ génération et maillage dans des Web Workers.
 eau et lave qui coulent, gravité du sable, armures, lits, structures, multijoueur.
 Les arbres ne débordent pas encore sur les chunks voisins.
 
+## Contenu « nature »
+
+| Ajout | Détail |
+| --- | --- |
+| 3 essences | **Érable** (feuillage flamboyant, forêts), **saule pleureur** (rideaux de feuilles, marais et rivières), **sylvelune** (essence inventée : tronc pâle, feuillage bleu qui luit la nuit, forêts sombres et taïgas). Bûche, planches, feuilles, pousse, escaliers, dalle, barrière pour chacune |
+| 8 fleurs | Lavande, edelweiss, myosotis, campanule, chardon, iris, rose des sables (désert), **fleur de lune** (inventée, lumineuse). Chacune donne un colorant |
+| Plantes | Trèfle, roseaux au bord de l'eau, **buissons de baies** (pousse en 4 stades, clic droit pour cueillir, poudre d'os) |
+| Blocs | Bloc de mousse (grottes luxuriantes), **lanterne de lune** (4 fleurs de lune + verre) |
+| 5 créatures | **Cerf** (farouche, aime les baies, venaison), **canard** (3 plumages, nage), **hérisson**, **papillon** (4 couleurs, vole presque tout le temps), **moussard** (créature inventée : petite souche moussue aux yeux de luciole, se reproduit à la poudre d'os, lâche de la mousse) |
+| Nourriture | Baies sauvages, tarte aux baies, venaison, canard (crus et cuits) |
+
+Données : `src/data/recipes-nature.json`, `src/data/loot-nature.json` ; cueillette : `src/gameplay/nature.js` ; tests : `tests/nature.test.js`.
+
 ## Architecture
 
 ```

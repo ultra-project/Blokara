@@ -23,6 +23,9 @@ const SAPLINGS = {
   acacia: { single: () => 'acacia' },
   chene_noir: { square: () => 'chene_noir' },
   cerisier: { single: () => 'cerisier' },
+  erable: { single: () => 'erable' },
+  saule: { single: () => 'saule' },
+  sylvelune: { single: () => 'sylvelune' },
 };
 
 /** Sols sur lesquels une pousse devient un arbre. */

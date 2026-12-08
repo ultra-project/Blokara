@@ -206,6 +206,8 @@ export function canSurvive(world, num, x, y, z) {
         return NETHER_SOIL.has(bd?.key) || SOIL.has(bd?.key);
       }
       if (d.key.startsWith('champignon_')) return sturdy(below);
+      if (d.key === 'rose_des_sables') return SAND.has(bd?.key) || SOIL.has(bd?.key);
+      if (d.key === 'roseau') return SOIL.has(bd?.key) || SAND.has(bd?.key) || bd?.key === 'argile';
       if (d.key === 'buisson_mort') return SOIL.has(bd?.key) || SAND.has(bd?.key) || bd?.key === 'argile' || bd?.key === 'terre_cuite';
       return SOIL.has(bd?.key);
     }

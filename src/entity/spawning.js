@@ -53,6 +53,9 @@ const SPAWN_GROUND = {
   ours_polaire: keys('glace', 'glace_compactee', 'bloc_neige', 'bloc_herbe', 'herbe_enneigee'),
   perroquet: keys('bloc_herbe', 'podzol'),
   villageois: keys('chemin_terre', 'bloc_herbe', 'planches_chene', 'pierre_taillee', 'gravier'),
+  canard: keys('bloc_herbe', 'sable', 'boue', 'gravier', 'argile'),
+  moussard: keys('bloc_herbe', 'podzol', 'bloc_mousse', 'boue'),
+  cerf: keys('bloc_herbe', 'podzol', 'herbe_enneigee'),
 };
 
 /** Blocs sur lesquels l'espèce peut apparaître. */
@@ -106,26 +109,26 @@ export const BIOME_SPAWNS = {
   ocean_profond: { passive: [], water: [['poisson', 3], ['calmar', 3]] },
   ocean_gele: { passive: [['ours_polaire', 3], ['lapin', 1]], water: [['poisson', 3], ['calmar', 1]] },
   plage: { passive: [['tortue', 1]], water: FISH },
-  riviere: { passive: [], water: [['poisson', 1]] },
-  plaines: { passive: [...FARM, ['lapin', 1]] },
-  plaines_fleuries: { passive: [...FARM, ['lapin', 3]] },
+  riviere: { passive: [['canard', 1]], water: [['poisson', 1]] },
+  plaines: { passive: [...FARM, ['lapin', 1], ['papillon', 1], ['canard', 0.5], ['herisson', 0.5]] },
+  plaines_fleuries: { passive: [...FARM, ['lapin', 3], ['papillon', 4]] },
   plaines_enneigees: { passive: [['lapin', 3], ['mouton', 2], ['ours_polaire', 2], ['renard', 1], ['loup', 1]] },
-  foret: { passive: [['cochon', 3], ['poulet', 2], ['vache', 2], ['loup', 2], ['mouton', 1]] },
-  foret_bouleaux: { passive: [['cochon', 2], ['poulet', 2], ['vache', 2], ['mouton', 2], ['lapin', 1]] },
+  foret: { passive: [['cochon', 3], ['poulet', 2], ['vache', 2], ['loup', 2], ['mouton', 1], ['cerf', 2], ['herisson', 1]] },
+  foret_bouleaux: { passive: [['cochon', 2], ['poulet', 2], ['vache', 2], ['mouton', 2], ['lapin', 1], ['cerf', 2], ['herisson', 1]] },
   foret_sombre: {
-    passive: [['cochon', 2], ['vache', 1], ['loup', 1]],
+    passive: [['cochon', 2], ['vache', 1], ['loup', 1], ['moussard', 2]],
     hostile: [['zombie', 30], ['squelette', 25], ['araignee', 30], ['rampeur', 15]],
   },
-  bosquet_cerisiers: { passive: [['mouton', 3], ['lapin', 3], ['cochon', 2], ['poulet', 1]] },
-  taiga: { passive: [['renard', 3], ['loup', 3], ['lapin', 2], ['mouton', 1]] },
+  bosquet_cerisiers: { passive: [['mouton', 3], ['lapin', 3], ['cochon', 2], ['poulet', 1], ['papillon', 3], ['cerf', 1]] },
+  taiga: { passive: [['renard', 3], ['loup', 3], ['lapin', 2], ['mouton', 1], ['cerf', 2], ['moussard', 0.5]] },
   taiga_enneigee: { passive: [['renard', 3], ['loup', 2], ['lapin', 3]] },
-  jungle: { passive: [['perroquet', 4], ['cochon', 2], ['poulet', 2]] },
+  jungle: { passive: [['perroquet', 4], ['cochon', 2], ['poulet', 2], ['papillon', 2], ['moussard', 1]] },
   savane: { passive: [['vache', 3], ['mouton', 2], ['poulet', 1], ['cochon', 1]] },
   desert: { passive: [['lapin', 1]] },
   badlands: { passive: [['lapin', 1]] },
-  marais: { passive: [['cochon', 1], ['poulet', 1], ['vache', 1]], water: [['poisson', 1]], slimes: true },
+  marais: { passive: [['cochon', 1], ['poulet', 1], ['vache', 1], ['canard', 3], ['moussard', 1]], water: [['poisson', 1]], slimes: true },
   champs_champignons: { passive: [['vache', 1]], hostile: [] },
-  prairie_alpine: { passive: [['lapin', 3], ['mouton', 3], ['chevre', 2], ['vache', 1]] },
+  prairie_alpine: { passive: [['lapin', 3], ['mouton', 3], ['chevre', 2], ['vache', 1], ['papillon', 2], ['cerf', 1]] },
   montagnes: { passive: [['chevre', 4], ['mouton', 2], ['vache', 1]] },
   pics_enneiges: { passive: [['chevre', 4], ['lapin', 1], ['ours_polaire', 1]] },
   grottes_luxuriantes: { passive: [], water: [['poisson', 1]] },
@@ -174,7 +177,7 @@ export function pickHostileType(biome, y, rng = Math.random, underground = y < S
 export function herdSize(type) {
   switch (type) {
     case 'loup': return [2, 4];
-    case 'ours_polaire': case 'tortue': case 'renard': return [1, 2];
+    case 'ours_polaire': case 'tortue': case 'renard': case 'herisson': case 'moussard': return [1, 2];
     case 'lapin': case 'perroquet': return [2, 3];
     case 'poisson': return [3, 5];
     case 'calmar': return [1, 2];

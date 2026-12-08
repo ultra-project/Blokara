@@ -1,0 +1,326 @@
+{
+ "_comment": "Recettes du contenu « nature » : nouvelles essences (érable, saule, sylvelune), fleurs, baies, gibier (fusionnées par src/gameplay/crafting.js).",
+ "tags": {
+  "#planches": [
+   "planches_erable",
+   "planches_saule",
+   "planches_sylvelune"
+  ],
+  "#buches_toutes": [
+   "buche_erable",
+   "buche_saule",
+   "buche_sylvelune"
+  ]
+ },
+ "shaped": [
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_erable"
+   },
+   "result": {
+    "id": "escaliers_erable",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_erable"
+   },
+   "result": {
+    "id": "dalle_erable",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#B#",
+    "#B#"
+   ],
+   "key": {
+    "#": "planches_erable",
+    "B": "baton"
+   },
+   "result": {
+    "id": "barriere_erable",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_saule"
+   },
+   "result": {
+    "id": "escaliers_saule",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_saule"
+   },
+   "result": {
+    "id": "dalle_saule",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#B#",
+    "#B#"
+   ],
+   "key": {
+    "#": "planches_saule",
+    "B": "baton"
+   },
+   "result": {
+    "id": "barriere_saule",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_sylvelune"
+   },
+   "result": {
+    "id": "escaliers_sylvelune",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_sylvelune"
+   },
+   "result": {
+    "id": "dalle_sylvelune",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#B#",
+    "#B#"
+   ],
+   "key": {
+    "#": "planches_sylvelune",
+    "B": "baton"
+   },
+   "result": {
+    "id": "barriere_sylvelune",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    " F ",
+    "FVF",
+    " F "
+   ],
+   "key": {
+    "F": "fleur_de_lune",
+    "V": "verre"
+   },
+   "result": {
+    "id": "lanterne_lune",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "BBB",
+    "B B",
+    "BBB"
+   ],
+   "key": {
+    "B": "baies_sauvages"
+   },
+   "result": {
+    "id": "tarte_baies",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "buche_erable"
+   ],
+   "result": {
+    "id": "planches_erable",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_saule"
+   ],
+   "result": {
+    "id": "planches_saule",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_sylvelune"
+   ],
+   "result": {
+    "id": "planches_sylvelune",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "lavande"
+   ],
+   "result": {
+    "id": "colorant_violet",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "edelweiss"
+   ],
+   "result": {
+    "id": "colorant_blanc",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "myosotis"
+   ],
+   "result": {
+    "id": "colorant_bleu_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "campanule"
+   ],
+   "result": {
+    "id": "colorant_bleu",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "chardon"
+   ],
+   "result": {
+    "id": "colorant_magenta",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "iris"
+   ],
+   "result": {
+    "id": "colorant_violet",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "rose_des_sables"
+   ],
+   "result": {
+    "id": "colorant_rose",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "fleur_de_lune"
+   ],
+   "result": {
+    "id": "colorant_cyan",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "terre",
+    "lianes"
+   ],
+   "result": {
+    "id": "bloc_mousse",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_taillee",
+    "bloc_mousse"
+   ],
+   "result": {
+    "id": "pierre_moussue_taillee",
+    "count": 1
+   }
+  }
+ ],
+ "smelting": [
+  {
+   "input": "buche_erable",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_saule",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_sylvelune",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "venaison_crue",
+   "result": "venaison_cuite"
+  },
+  {
+   "input": "canard_cru",
+   "result": "canard_cuit"
+  }
+ ],
+ "fuels": {
+  "buche_erable": 1.5,
+  "planches_erable": 1.5,
+  "escaliers_erable": 1.5,
+  "barriere_erable": 1.5,
+  "dalle_erable": 0.75,
+  "buche_saule": 1.5,
+  "planches_saule": 1.5,
+  "escaliers_saule": 1.5,
+  "barriere_saule": 1.5,
+  "dalle_saule": 0.75,
+  "buche_sylvelune": 1.5,
+  "planches_sylvelune": 1.5,
+  "escaliers_sylvelune": 1.5,
+  "barriere_sylvelune": 1.5,
+  "dalle_sylvelune": 0.75
+ }
+}
