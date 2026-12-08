@@ -11,6 +11,9 @@ import { Hud } from './ui/Hud.js';
 import { InventoryScreen } from './ui/InventoryScreen.js';
 import { Chat } from './ui/Chat.js';
 import { Options } from './ui/Options.js';
+import { TitleScreen, Sheet, controlsHtml, statsHtml, pauseInfoHtml } from './ui/Menus.js';
+import { Stats, formatDuration, removeStats } from './ui/Stats.js';
+import { decorate } from './ui/icons.js';
 import { BlockEntities } from './gameplay/BlockEntities.js';
 import { EntityManager } from './entity/EntityManager.js';
 import './gameplay/index.js';
@@ -97,6 +100,9 @@ if (meta?.player) player.restore(meta.player);
 else {
   const s = findSpawn(world.generator);
   player.spawnAt(s.x + 0.5, s.z + 0.5);
+  // Monde tout neuf créé depuis l'écran « Mondes » : mode et difficulté choisis.
+  if (params.get('mode') === 'creatif') player.setMode('creatif');
+  if (['paisible', 'facile', 'normal', 'difficile'].includes(params.get('difficulty'))) player.difficulty = params.get('difficulty');
 }
 // Arrivée après un voyage : on charge d'abord les chunks autour du point d'arrivée, puis on place
 // le joueur (portail existant, nouveau portail, point de réapparition…) avant qu'il ne bouge.
@@ -182,6 +188,22 @@ for (const m of [world.materials.solid, world.materials.water]) {
   if (u.uFogFloor) u.uFogFloor.value = dimension.fogFloor;
 }
 const hud = new Hud(player);
+const stats = new Stats(worldName, events);
+events.on('item:pickup', (e) => hud.pickup(e.id, e.count ?? 1));
+hud.setContext({
+  cycle, dayLength: DAY_LENGTH,
+  fixedTime: dimension.hasSky ? undefined : 0.5,
+  getFps: () => fps,
+  getPlace: () => {
+    if (readyTime === null || title.isOpen) return null;
+    const p = player.position;
+    const bx = Math.floor(p.x), by = Math.floor(p.y), bz = Math.floor(p.z);
+    const g = world.generator;
+    const id = g.getBiome3D?.(bx, by, bz) ?? g.getBiome(bx, bz);
+    const name = BIOME_NAMES[id] ?? OLD_BIOME_NAMES[id];
+    return name ? { title: name, subtitle: dimension.name } : null;
+  },
+});
 
 // Créatures et objets au sol (§8) : le joueur s'en sert pour lâcher des objets et frapper.
 const entities = new EntityManager({ scene, world, player, cycle });
@@ -216,7 +238,15 @@ player.onDeath = (cause) => {
   const [title, detail] = DEATH_MESSAGES[cause] ?? ['Tu es mort', () => ''];
   document.getElementById('death-cause').textContent = title;
   document.getElementById('death-detail').textContent = detail();
+  const p = player.position;
+  document.getElementById('death-stats').innerHTML = `
+    <div><dt>Survie</dt><dd>${formatDuration(stats.sinceDeath)}</dd></div>
+    <div><dt>Jour</dt><dd>${Math.floor(cycle.time / DAY_LENGTH) + 1}</dd></div>
+    <div><dt>Position</dt><dd>${Math.floor(p.x)} ${Math.floor(p.y)} ${Math.floor(p.z)}</dd></div>`;
+  stats.sinceDeath = 0;
   screen.close();
+  chat.close?.();
+  sheet.close();
   deathEl.classList.remove('hidden');
   document.exitPointerLock();
 };
@@ -233,54 +263,92 @@ document.getElementById('respawn-btn').addEventListener('click', () => {
   deathEl.classList.add('hidden');
   player.lock();
 });
+document.getElementById('death-menu-btn').addEventListener('click', async () => {
+  if (dimensionId !== 'surface') { document.getElementById('respawn-btn').click(); return; }
+  player.respawn();
+  deathEl.classList.add('hidden');
+  await quitToTitle();
+});
 
 // --- Écran titre / chargement ------------------------------------------------
 const overlay = document.getElementById('overlay');
-const status = document.getElementById('overlay-status');
-const progressBar = document.getElementById('progress-bar');
-document.getElementById('overlay-world').textContent =
-  `Monde « ${worldName} » · ${dimension.name} · seed ${seed}${storage ? '' : ' · sauvegarde indisponible'}`;
-const seedInput = document.getElementById('seed-input');
-seedInput.placeholder = t('title.seed');
-const newWorldBtn = document.getElementById('new-world-btn');
-newWorldBtn.textContent = t('title.new_world');
+const sheet = new Sheet();
+decorate(document);
+document.getElementById('version').textContent = 'v0.2 · Lanterne';
+document.getElementById('overlay-world').textContent = worldName;
+document.getElementById('world-badge').textContent = dimension.name;
+document.getElementById('overlay-status').textContent =
+  `${meta ? 'Seed' : 'Nouveau monde · seed'} ${seed}${storage ? '' : ' · sauvegarde indisponible'}`;
 
 const startTime = performance.now();
 let readyTime = null;
+let titleYaw = null; // panorama : orientation à rendre au joueur en reprenant la partie
 
-overlay.addEventListener('click', (e) => {
-  if (e.target.closest('.new-world')) return;
-  if (readyTime !== null) player.lock();
-});
-newWorldBtn.addEventListener('click', async () => {
-  if (!confirm(`Le monde « ${worldName} » sera supprimé et remplacé. Continuer ?`)) return;
-  const newSeed = parseSeed(seedInput.value) ?? Math.floor(Math.random() * 2 ** 31);
+/** Ouvre (ou crée) un autre monde : la page est rechargée avec ses paramètres. */
+async function openWorld(name, opts = {}) {
+  await save('quit');
   stopSaving = true;
-  await storage?.deleteWorld();
-  for (const d of Object.keys(DIMENSIONS)) if (d !== 'surface') await (await WorldStorage.open(`${worldName}::${d}`))?.deleteWorld();
   const url = new URL(location.href);
-  url.searchParams.set('seed', newSeed);
+  for (const k of ['seed', 'mode', 'difficulty', 'world']) url.searchParams.delete(k);
+  url.searchParams.set('world', name);
+  if (opts.seed) url.searchParams.set('seed', opts.seed);
+  if (opts.mode) url.searchParams.set('mode', opts.mode);
+  if (opts.difficulty) url.searchParams.set('difficulty', opts.difficulty);
   location.href = url.toString();
+}
+async function deleteWorld(name) {
+  if (name === worldName) stopSaving = true;
+  await (await WorldStorage.open(name))?.deleteWorld();
+  for (const d of Object.keys(DIMENSIONS)) if (d !== 'surface') await (await WorldStorage.open(`${name}::${d}`))?.deleteWorld();
+  removeStats(name);
+}
+const title = new TitleScreen({
+  worldName, sheet, dayLength: DAY_LENGTH,
+  listWorlds: () => WorldStorage.listWorlds(),
+  deleteWorld, openWorld,
+  onPlay: () => player.lock(),
+  onOptions: () => options.open(() => {}),
 });
 
 document.addEventListener('pointerlockchange', () => {
   const locked = document.pointerLockElement === renderer.domElement;
-  const busy = screen.isOpen || chat.isOpen || options.isOpen || !deathEl.classList.contains('hidden') || !overlay.classList.contains('hidden');
-  if (locked) { overlay.classList.add('hidden'); pauseEl.classList.add('hidden'); }
-  else if (!busy && readyTime !== null) {
-    // Menu pause (maquette « Menu pause ») : la partie est sauvegardée à chaque pause.
-    pauseEl.classList.remove('hidden');
+  const busy = screen.isOpen || chat.isOpen || options.isOpen || sheet.isOpen || !deathEl.classList.contains('hidden') || title.isOpen;
+  if (locked) {
+    if (title.isOpen && titleYaw !== null) { player.yaw = titleYaw; titleYaw = null; }
+    title.hide(); pauseEl.classList.add('hidden'); sheet.close();
+  } else if (!busy && readyTime !== null) {
+    // Menu pause : la partie est sauvegardée à chaque pause.
+    showPause();
     save('pause');
   }
 });
 
+function showPause() {
+  document.getElementById('pause-info').innerHTML = pauseInfoHtml({
+    worldName, dimension, cycle, dayLength: DAY_LENGTH, fixedDay: dimension.fixedDay === true, player, stats,
+  });
+  pauseEl.classList.remove('hidden');
+}
+
+async function quitToTitle() {
+  await save('quit');
+  stats.save();
+  pauseEl.classList.add('hidden');
+  title.setReady('Reprendre');
+  title.show();
+  hud.toast(t('hud.saved'), 'ok');
+}
+
 document.getElementById('resume-btn').addEventListener('click', () => player.lock());
+document.getElementById('pause-controls-btn').addEventListener('click', () => sheet.show('Commandes', 'keys', controlsHtml()));
+document.getElementById('pause-stats-btn').addEventListener('click', () => sheet.show(`Statistiques · ${worldName}`, 'chart', statsHtml(stats.data)));
+pauseEl.addEventListener('click', (e) => { if (e.target === pauseEl) player.lock(); });
 
 // --- Difficulté, commandes, options ----------------------------------------
 function setDifficulty(d) {
   player.difficulty = d;
   if (d === 'paisible') removeHostiles();
-  hud.toast(`Difficulté : ${d}`);
+  hud.toast(`Difficulté : ${d}`, 'info', 'sword');
 }
 function removeHostiles() {
   for (const m of entities.mobs ?? []) if (m.hostile && !m.dead) m.removed = true; // disparaissent sans butin
@@ -292,6 +360,10 @@ const options = new Options({
     camera.fov = o.fov;
     camera.updateProjectionMatrix();
     player.sensitivity = o.sensitivity;
+    player.invertY = !!o.invertY;
+    document.documentElement.style.setProperty('--ui-scale', o.uiScale ?? 1);
+    hud.applySettings({ showCoords: o.showCoords, showFps: o.showFps, showCompass: o.showCompass });
+    screen.fit?.();
     // La distance de l'URL (?rd=) reste prioritaire si elle est donnée.
     const rd = params.get('rd') ? renderDistance : o.renderDistance;
     if (world.renderDistance !== rd) {
@@ -303,18 +375,13 @@ const options = new Options({
   getAudio: () => window.blokara?.audio ?? null,
   getDifficulty: () => player.difficulty,
   setDifficulty,
-  onClose: () => pauseEl.classList.remove('hidden'),
+  onClose: () => {},
 });
 document.getElementById('options-btn').addEventListener('click', () => {
   pauseEl.classList.add('hidden');
-  options.open();
+  options.open(() => showPause());
 });
-document.getElementById('quit-btn').addEventListener('click', async () => {
-  await save('quit');
-  pauseEl.classList.add('hidden');
-  overlay.classList.remove('hidden');
-  hud.toast(t('hud.saved'));
-});
+document.getElementById('quit-btn').addEventListener('click', () => quitToTitle());
 
 document.addEventListener('keydown', (e) => {
   if (e.code === 'F1') { e.preventDefault(); document.body.classList.toggle('no-hud'); }
@@ -329,6 +396,7 @@ document.addEventListener('keydown', (e) => {
     if (screen.isOpen) screen.close();
     else if (player.locked && !player.dead) screen.open(player.creative ? 'creatif' : 'inventaire');
   }
+  if (e.code === 'Escape' && sheet.isOpen) { sheet.close(); return; }
   if (e.code === 'Escape' && options.isOpen) options.close();
   else if (e.code === 'Escape' && screen.isOpen) screen.close();
   else if (e.code === 'Escape' && !pauseEl.classList.contains('hidden')) player.lock();
@@ -336,7 +404,7 @@ document.addEventListener('keydown', (e) => {
   if (e.code === 'KeyN') cycle.speed = cycle.speed === 1 ? 60 : 1;
   if (e.code === 'KeyG') {
     player.setMode(player.mode === 'creatif' ? 'survie' : 'creatif');
-    hud.toast(`Mode ${t('mode.' + player.mode)}`);
+    hud.toast(`Mode ${t('mode.' + player.mode)}`, 'ok', player.mode === 'creatif' ? 'sparkle' : 'heart');
   }
 });
 
@@ -400,7 +468,7 @@ async function save(reason) {
     };
     const nextMeta = {
       seed, time: cycle.time, player: player.serialize(), dimension: pendingDimension ?? dimensionId, dims,
-      arrival: pendingArrival, returnPoints: meta?.returnPoints, created: meta?.created ?? Date.now(),
+      arrival: pendingArrival, returnPoints: meta?.returnPoints, created: meta?.created ?? Date.now(), played: Date.now(),
     };
     if (chunkStorage !== storage) {
       await chunkStorage.save({ of: worldName }, chunks);
@@ -410,10 +478,11 @@ async function save(reason) {
     }
     meta = nextMeta;
     world.markSaved(chunks);
-    if (reason === 'autosave') hud.toast(t('hud.saved'));
+    if (reason === 'autosave') hud.toast(t('hud.saved'), 'ok', 'cube');
+    if (reason !== 'travel') stats.save();
   } catch (err) {
     console.error('Échec de la sauvegarde', err);
-    hud.toast('Échec de la sauvegarde');
+    hud.toast('Échec de la sauvegarde', 'warn');
   } finally {
     saving = false;
   }
@@ -467,16 +536,19 @@ function frame() {
 
   if (readyTime === null) {
     const progress = world.spawnProgress(player.position);
-    progressBar.style.width = `${Math.round(progress * 100)}%`;
-    status.textContent = t('title.loading');
+    title.setProgress(progress);
     if (progress >= 1 && !player.frozen) {
       readyTime = (performance.now() - startTime) / 1000;
-      status.textContent = t('title.play');
-      document.getElementById('progress').classList.add('hidden');
+      title.setReady(meta?.player ? 'Reprendre' : 'Jouer');
       if (!meta) save('create');
       events.emit('world:ready', {});
     }
   } else {
+    // Écran titre : la caméra tourne lentement pour faire un panorama du monde.
+    if (title.isOpen && !player.locked) {
+      if (titleYaw === null) titleYaw = player.yaw;
+      player.yaw += dt * 0.04;
+    }
     // Sauvegarde : peu après une modification, et toutes les 5 minutes.
     if (world.unsaved.size > 0) {
       editTimer += dt;
@@ -485,6 +557,7 @@ function frame() {
     if (elapsed - lastAutosave > AUTOSAVE_INTERVAL) { lastAutosave = elapsed; save('autosave'); }
   }
 
+  stats.tick(dt, player, player.locked && readyTime !== null);
   hud.update();
   screen.update();
   postfx.render(elapsed, player.headInWater || player.headInLava);
@@ -560,4 +633,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel };
+window.blokara = { stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel };

@@ -161,7 +161,7 @@ export class Player {
       if (!this.locked) return;
       const k = 0.0022 * (this.sensitivity ?? 1);
       this.yaw -= e.movementX * k;
-      this.pitch -= e.movementY * k;
+      this.pitch -= e.movementY * k * (this.invertY ? -1 : 1);
       const limit = Math.PI / 2 - 0.01;
       this.pitch = Math.max(-limit, Math.min(limit, this.pitch));
     });
