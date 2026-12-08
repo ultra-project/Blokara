@@ -25,6 +25,10 @@ export const UI_ICONS = {
   cube: P('<path fill="currentColor" d="M12 2 21 7v10l-9 5-9-5V7l9-5Zm0 2.3L5.6 7.8 12 11.3l6.4-3.5L12 4.3ZM5 9.5v6.3l6 3.4v-6.4L5 9.5Zm14 0-6 3.3v6.4l6-3.4V9.5Z"/>'),
   flame: P('<path fill="currentColor" d="M12 2.5c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2.6 1.4-4 2.4-5.3.3 1.6 1 2.6 2 3 .1-3 .5-5.6 1.1-8.7Z"/>'),
   chest: P('<path fill="currentColor" d="M5 4h14a2 2 0 0 1 2 2v4H3V6a2 2 0 0 1 2-2Zm-2 8h7v2h4v-2h7v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6Z"/>'),
+  star: P('<path fill="currentColor" d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/>'),
+  grid: P('<path fill="currentColor" d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z"/>'),
+  bag: P('<path fill="currentColor" d="M8 7V6a4 4 0 0 1 8 0v1h3l1 14H4L5 7h3Zm2 0h4V6a2 2 0 0 0-4 0v1Z"/>'),
+  search: P('<circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'),
   info: P('<path fill="currentColor" d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Zm-1 8v8h2v-8h-2Zm0-4v2h2V6h-2Z"/>'),
 };
 

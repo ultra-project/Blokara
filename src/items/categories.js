@@ -1,9 +1,14 @@
-// Onglets de l'écran Créatif : chaque objet appartient à une catégorie.
+// Catégories de l'écran Créatif : chaque objet appartient à une catégorie, déduite de sa clé,
+// de son type et de la forme de son bloc (les nouveaux contenus se rangent donc tout seuls).
 import { ITEMS } from './items.js';
+import { BLOCK_DEFS } from '../world/blocks.js';
 
 export const CATEGORIES = [
   { id: 'construction', label: 'Construction', icon: 'briques' },
-  { id: 'nature', label: 'Nature', icon: 'bloc_herbe' },
+  { id: 'bois', label: 'Bois & arbres', icon: 'buche_chene' },
+  { id: 'nature', label: 'Terrain', icon: 'bloc_herbe' },
+  { id: 'plantes', label: 'Fleurs & plantes', icon: 'coquelicot' },
+  { id: 'decoration', label: 'Décoration', icon: 'lanterne' },
   { id: 'minerais', label: 'Minerais', icon: 'minerai_diamant' },
   { id: 'fonctionnels', label: 'Blocs utiles', icon: 'etabli' },
   { id: 'outils', label: 'Outils', icon: 'pioche_fer' },
@@ -12,27 +17,41 @@ export const CATEGORIES = [
   { id: 'materiaux', label: 'Matériaux', icon: 'lingot_fer' },
 ];
 
-const CONSTRUCTION = new Set(['pierre_taillee', 'ardoisombre_taillee', 'planches_chene', 'briques', 'gres', 'laine_blanche']);
-const FUNCTIONAL = new Set(['etabli', 'fourneau', 'coffre', 'torche', 'terre_labouree']);
+const WOODS = ['chene_noir', 'chene', 'epicea', 'bouleau', 'acajou', 'acacia', 'cerisier', 'erable', 'saule', 'sylvelune', 'carmin', 'biscornu'];
+const WOOD_PARTS = /^(buche|planches|feuilles|pousse|escaliers|dalle|porte|trappe|barriere|portillon|tige|champylium|racines)_/;
+const BUILD = /(^|_)(planches|escaliers|dalle|muret|briques|taillee?|polie?|lisse|beton|marbre|crepi|tuiles|verre|vitre|terre_cuite|asphalte|trottoir|marquage|quartz|gres)(_|$)/;
+const DECOR = /^(laine_|lanterne|lampadaire|bibliotheque|echelle|lit$|pierre_lumineuse|toile|lettre_|barreaux_)/;
+const FUNCTIONAL = new Set(['etabli', 'fourneau', 'coffre', 'torche', 'terre_labouree', 'briquet']);
+const MINERAL = new Set(['charbon', 'lingot_fer', 'lingot_or', 'lingot_cuivre', 'diamant', 'emeraude', 'lapis', 'pepite_or', 'quartz_ardent', 'poudre_voltite']);
+
+function blockDef(it) {
+  return it.block !== undefined ? BLOCK_DEFS[it.block] : null;
+}
 
 export function itemCategory(key) {
   const it = ITEMS[key];
   if (!it) return null;
   if (it.kind === 'block') {
-    if (CONSTRUCTION.has(key)) return 'construction';
     if (FUNCTIONAL.has(key)) return 'fonctionnels';
-    if (key.startsWith('minerai_')) return 'minerais';
+    if (key.startsWith('minerai_') || /^bloc_(charbon|fer|or|diamant|lapis|voltite|cuivre|emeraude)$/.test(key)) return 'minerais';
+    const d = blockDef(it);
+    if (d?.pattern === 'plant' || d?.pattern === 'cactus' || /^(citrouille|pasteque|botte_foin|canne_a_sucre|bloc_mousse)$/.test(key)) return 'plantes';
+    if (WOOD_PARTS.test(key) || WOODS.some((w) => key.endsWith(`_${w}`) || key.endsWith(`_${w}e`) || key.endsWith(`_${w}es`))) return 'bois';
+    if (DECOR.test(key)) return 'decoration';
+    if (BUILD.test(key)) return 'construction';
     return 'nature';
   }
   if (it.kind === 'food') return 'nourriture';
   if (it.kind === 'bucket') return 'fonctionnels';
+  if (it.kind === 'armor' || /^(casque|plastron|jambieres|bottes)_/.test(key)) return 'combat';
   if (it.kind === 'weapon' || it.tool?.type === 'epee' || key === 'fleche') return 'combat';
   if (it.kind === 'tool') return 'outils';
-  if (['charbon', 'lingot_fer', 'lingot_or', 'diamant'].includes(key)) return 'minerais';
+  if (MINERAL.has(key)) return 'minerais';
   return 'materiaux';
 }
 
 export function itemsInCategory(cat) {
+  if (cat === 'tout') return Object.keys(ITEMS);
   return Object.keys(ITEMS).filter((k) => itemCategory(k) === cat);
 }
 

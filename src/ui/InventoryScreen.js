@@ -6,9 +6,19 @@ import { ITEMS, getItem, maxStack, maxDurability } from '../items/items.js';
 import { iconURL } from '../items/icons.js';
 import { findRecipe, fuelValue, smeltResult, SMELT_SECONDS } from '../gameplay/crafting.js';
 import { t } from '../i18n.js';
-import { CATEGORIES, itemsInCategory, normalize } from '../items/categories.js';
+import { CATEGORIES, itemsInCategory, itemCategory, normalize } from '../items/categories.js';
 import { ARMOR_SLOTS, SLOT_LABELS, fitsSlot } from '../player/armor.js';
 import { icon } from './icons.js';
+
+const FAV_KEY = 'blokara.creative.favoris';
+const RECENT_KEY = 'blokara.creative.recents';
+function loadList(key) {
+  try { const v = JSON.parse(localStorage.getItem(key) ?? '[]'); return Array.isArray(v) ? v : []; } catch { return []; }
+}
+function saveList(key, list) {
+  try { localStorage.setItem(key, JSON.stringify(list)); } catch { /* stockage indisponible */ }
+}
+const escapeHtml = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', '\'': '&#39;' })[c]);
 
 const SCREEN_ICONS = { inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', fourneau: 'flame', coffre: 'chest' };
 
@@ -156,40 +166,12 @@ export class InventoryScreen {
     let tabs = '';
     let tab = null;
     if (k === 'creatif') {
-      title = 'Créatif'; plank = 'gold';
-      tab = this.creativeTab ?? 'construction';
-      const tabBtn = (id, icon, label) => `<button class="tab${tab === id ? ' active' : ''}" data-tab="${id}" title="${label}">
-        ${icon}<span>${label}</span></button>`;
-      const SEARCH = `<svg viewBox="0 0 24 24" width="22" height="22"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>`;
-      const BAG = `<svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 7V6a4 4 0 0 1 8 0v1h3l1 14H4L5 7h3Zm2 0h4V6a2 2 0 0 0-4 0v1Z"/></svg>`;
-      tabs = `<nav class="tabs">${CATEGORIES.map((c) => tabBtn(c.id, `<img src="${iconURL(c.icon)}" alt="">`, c.label)).join('')}
-        ${tabBtn('recherche', SEARCH, 'Recherche')}${tabBtn('inventaire', BAG, 'Inventaire')}</nav>`;
+      title = 'Créatif';
+      tab = this.creativeTab ?? 'tout';
+      if (tab !== 'inventaire') { this.buildCreative(add, slot, grid); return; }
+      tabs = `<nav class="tabs"><button class="tab back" data-tab="tout">${icon('back')}<span>Retour aux objets</span></button></nav>`;
     }
-    if (k === 'creatif' && tab !== 'inventaire') {
-      // Liste d'objets : catégorie ou résultats de recherche, par pages de 5 rangées.
-      showBag = false;
-      const q = normalize(this.search ?? '');
-      const keys = tab === 'recherche'
-        ? Object.keys(ITEMS).filter((id) => !q || normalize(itemName(id)).includes(q) || id.includes(q.replace(/ /g, '_')))
-        : itemsInCategory(tab);
-      const per = 45;
-      const pages = Math.max(1, Math.ceil(keys.length / per));
-      this.creativePage = Math.min(this.creativePage ?? 0, pages - 1);
-      const shown = keys.slice(this.creativePage * per, this.creativePage * per + per);
-      while (shown.length < per) shown.push(null);
-      const label = tab === 'recherche' ? 'Recherche' : CATEGORIES.find((c) => c.id === tab).label;
-      const search = tab === 'recherche'
-        ? `<input class="search" type="text" placeholder="Rechercher un objet…" value="${(this.search ?? '').replace(/"/g, '&quot;')}">` : '';
-      const pager = pages > 1 ? `<span class="pager"><button data-page="-1">◀</button>${this.creativePage + 1} / ${pages}<button data-page="1">▶</button></span>` : '';
-      const empty = tab === 'recherche' && keys.length === 0 ? '<p class="no-result">Aucun objet ne correspond.</p>' : '';
-      top = `<div class="box"><div class="box-head"><span class="box-title">${label}</span>${search}${pager}</div>
-        <div class="creative-list">${grid(shown.map((id) => slot({ group: 'creative', id, get: () => (id ? { id, count: 1 } : null), set: () => {}, accepts: () => false })), 9)}${empty}</div></div>`;
-      const TRASH = `<svg class="keep" viewBox="0 0 24 24" width="26" height="26"><path fill="#fff" d="M9 3h6l1 2h4v2H4V5h4l1-2Zm-3 6h12l-1 12H7L6 9Zm4 2v8h1.6v-8H10Zm2.4 0v8H14v-8h-1.6Z"/></svg>`;
-      const hotCells = Array.from({ length: 9 }, (_, i) => slot(this.invRef(i), '', `<span class="num">${i + 1}</span>`));
-      top += `<div class="box"><span class="box-title">Barre des blocs</span>
-        <div class="hot-row">${grid(hotCells, 9)}${slot({ group: 'trash', get: () => null, set: () => {}, accepts: () => true }, 'trash', TRASH)}</div></div>`;
-      hint = 'Clic droit : un seul · Maj+clic : dans la barre';
-    } else if (k === 'inventaire' || k === 'creatif') {
+    if (k === 'inventaire' || k === 'creatif') {
       const cells = this.craft.map((_, i) => slot(this.arrayRef('craft', this.craft, i)));
       top = `<div class="top-row">
         ${this.avatarHtml(slot)}
@@ -238,6 +220,94 @@ export class InventoryScreen {
       input.focus();
       input.setSelectionRange(input.value.length, input.value.length);
     }
+  }
+
+  /**
+   * Écran Créatif : recherche toujours active, catégories en colonne, objets récents,
+   * grille qui défile, fiche de l'objet choisi (prendre ×1, ×64, favori), barre et corbeille.
+   */
+  buildCreative(add, slot, grid) {
+    const tab = this.creativeTab ?? 'tout';
+    const q = normalize(this.search ?? '');
+    const favs = loadList(FAV_KEY);
+    const recents = loadList(RECENT_KEY).filter((id) => ITEMS[id]);
+    const match = (id) => !q || normalize(itemName(id)).includes(q) || id.includes(q.replace(/ /g, '_'));
+    let keys = tab === 'favoris' ? favs.filter((id) => ITEMS[id]) : itemsInCategory(tab);
+    if (q) keys = Object.keys(ITEMS).filter(match); // la recherche porte sur tous les objets
+    const pick = (id) => slot({ group: 'creative', id, get: () => ({ id, count: 1 }), set: () => {}, accepts: () => false }, id === this.creativeSel ? 'sel' : '');
+    const cats = [{ id: 'tout', label: 'Tout' }, { id: 'favoris', label: 'Favoris' }, ...CATEGORIES];
+    const count = (id) => (id === 'favoris' ? favs.length : itemsInCategory(id).length);
+    const rail = cats.map((c) => `<button class="cat${!q && c.id === tab ? ' on' : ''}" data-tab="${c.id}">
+      ${c.icon ? `<img src="${iconURL(c.icon)}" alt="">` : icon(c.id === 'favoris' ? 'star' : 'grid')}<span class="cat-label">${c.label}</span><span class="cat-n">${count(c.id)}</span></button>`).join('')
+      + `<button class="cat bag" data-tab="inventaire">${icon('bag')}<span class="cat-label">Mon inventaire</span></button>`;
+    const label = q ? `Résultats pour « ${escapeHtml(this.search.trim())} »` : cats.find((c) => c.id === tab)?.label ?? '';
+    const filled = (ids, cols) => {
+      const cells = ids.map(pick);
+      const pad = (cols - (cells.length % cols)) % cols;
+      for (let i = 0; i < pad; i++) cells.push('<div class="slot empty ghost-cell"></div>');
+      return grid(cells, cols);
+    };
+    let list = '';
+    if (!q && recents.length && tab !== 'favoris') list += `<div class="sec">Récents</div>${filled(recents.slice(0, 10), 10)}`;
+    list += `<div class="sec">${label} <small>${keys.length} objet${keys.length > 1 ? 's' : ''}</small></div>`;
+    list += keys.length ? filled(keys, 10)
+      : `<p class="no-result">${q ? 'Aucun objet ne correspond.' : tab === 'favoris' ? 'Pas encore de favori : choisis un objet puis « Favori ».' : 'Rien ici.'}</p>`;
+    const sel = this.creativeSel && ITEMS[this.creativeSel] ? this.creativeSel : null;
+    const isFav = sel && favs.includes(sel);
+    const catOf = sel ? CATEGORIES.find((c) => c.id === itemCategory(sel))?.label ?? '' : '';
+    const detail = sel ? `<div class="big-icon"><img src="${iconURL(sel)}" alt=""></div>
+        <p class="dname">${escapeHtml(itemName(sel))}</p><p class="dmeta">${catOf} · pile de ${maxStack(sel)}</p>
+        <button class="dbtn primary" data-take="1">Prendre ×1</button>
+        ${maxStack(sel) > 1 ? `<button class="dbtn" data-take="${maxStack(sel)}">Prendre ×${maxStack(sel)}</button>` : ''}
+        <button class="dbtn${isFav ? ' on' : ''}" data-fav>${icon('star')}${isFav ? 'Retirer des favoris' : 'Favori'}</button>`
+      : `<div class="big-icon empty">${icon('cube')}</div><p class="dmeta">Clique sur un objet pour voir sa fiche.<br>Survole-le puis appuie sur 1–9 pour le ranger directement dans ta barre.</p>`;
+    const hotCells = Array.from({ length: 9 }, (_, i) => slot(this.invRef(i), '', `<span class="num">${i + 1}</span>`));
+    const TRASH = `<span class="keep">${icon('trash')}</span>`;
+    this.root.className = 'modal';
+    this.root.innerHTML = `<div class="frame panel creative-panel">
+      <header class="panel-head"><span class="panel-icon">${icon('sparkle')}</span><h1>Créatif</h1>
+        <label class="search-box">${icon('search')}<input class="search" type="text" placeholder="Tape pour chercher un bloc, une fleur, un outil…" value="${escapeHtml(this.search ?? '')}"></label>
+        <button class="close-btn" data-close aria-label="Fermer">${icon('close')}</button></header>
+      <section class="panel-body creative-body">
+        <nav class="rail" aria-label="Catégories">${rail}</nav>
+        <div class="creative-list">${list}</div>
+        <aside class="detail">${detail}</aside>
+      </section>
+      <footer class="creative-foot">
+        <div class="hot-row">${grid(hotCells, 9)}${slot({ group: 'trash', get: () => null, set: () => {}, accepts: () => true }, 'trash', TRASH)}</div>
+        <p class="hint">Glisse un objet vers la barre · Maj+clic : pile entière · survole un objet puis 1–9 : directement dans la case</p>
+      </footer></div>`;
+    this.hovered = null;
+    this.render();
+    this.fit();
+    const list$ = this.root.querySelector('.creative-list');
+    list$.scrollTop = this.creativeScroll ?? 0;
+    list$.addEventListener('scroll', () => { this.creativeScroll = list$.scrollTop; });
+    const input = this.root.querySelector('.search');
+    input.addEventListener('input', () => { this.search = input.value; this.creativeScroll = 0; this.build(); });
+    input.addEventListener('mousedown', (e) => e.stopPropagation());
+    input.addEventListener('keydown', (e) => this.onCreativeKey(e));
+    input.focus();
+    input.setSelectionRange(input.value.length, input.value.length);
+  }
+
+  /** 1–9 en survolant un objet de la palette : pile entière dans la case de la barre. */
+  onCreativeKey(e) {
+    if (!/^Digit[1-9]$/.test(e.code)) return;
+    const el = this.root.querySelector('.creative-list [data-ref]:hover');
+    const ref = el && this.refs[Number(el.dataset.ref)];
+    if (!ref?.id) return;
+    e.preventDefault();
+    this.player.inventory.set(Number(e.code.slice(5)) - 1, { id: ref.id, count: maxStack(ref.id) });
+    this.remember(ref.id);
+    this.render();
+  }
+
+  /** Objets récents de la palette Créatif (les 10 derniers pris). */
+  remember(id) {
+    const list = loadList(RECENT_KEY).filter((x) => x !== id);
+    list.unshift(id);
+    saveList(RECENT_KEY, list.slice(0, 10));
   }
 
   /** Réduit le cadre pour qu'il tienne entièrement dans la fenêtre (jamais de défilement). */
@@ -318,6 +388,23 @@ export class InventoryScreen {
     if (tabBtn) {
       this.creativeTab = tabBtn.dataset.tab;
       this.creativePage = 0;
+      this.creativeScroll = 0;
+      this.search = '';
+      this.build();
+      return;
+    }
+    const take = e.target.closest('[data-take]');
+    if (take && this.creativeSel) {
+      this.player.inventory.add(this.creativeSel, Number(take.dataset.take));
+      this.remember(this.creativeSel);
+      this.build();
+      return;
+    }
+    if (e.target.closest('[data-fav]') && this.creativeSel) {
+      const favs = loadList(FAV_KEY);
+      const i = favs.indexOf(this.creativeSel);
+      if (i >= 0) favs.splice(i, 1); else favs.unshift(this.creativeSel);
+      saveList(FAV_KEY, favs);
       this.build();
       return;
     }
@@ -340,7 +427,21 @@ export class InventoryScreen {
       return;
     }
     const ref = this.refs[Number(el.dataset.ref)];
-    if (ref.group === 'creative') { if (ref.id || this.cursor) this.clickCreative(ref, e); }
+    if (ref.group === 'creative') {
+      if (ref.id && !this.cursor && ref.id !== this.creativeSel) {
+        // Choisir un objet : sa fiche s'affiche, et il est pris en main.
+        this.creativeSel = ref.id;
+        this.clickCreative(ref, e);
+        this.remember(ref.id);
+        this.build();
+        return;
+      }
+      if (ref.id || this.cursor) {
+        const had = !!this.cursor;
+        this.clickCreative(ref, e);
+        if (ref.id && !had) this.remember(ref.id);
+      }
+    }
     else if (ref.group === 'trash') { this.cursor = null; }
     else if (ref.output) this.clickOutput(ref, e.shiftKey);
     else if (e.shiftKey) this.quickMove(ref);
