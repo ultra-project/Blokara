@@ -393,4 +393,4 @@ export function useBed({ world, player, x, y, z, num }) {
   return 'slept';
 }
 
-registerUse('lit', (ctx) => { useBed(ctx); return true; });
+registerUse('bed', (ctx) => { useBed(ctx); return true; }); // tous les lits, de toutes les couleurs

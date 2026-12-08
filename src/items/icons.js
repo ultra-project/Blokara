@@ -601,8 +601,36 @@ export function spritePixels(num) {
       }
       return p.d;
     }
+    case 'cristal_amethyste': {
+      // Faisceau de prismes violets qui partent d'un socle, pointes claires.
+      for (const [x0, x1, top, w] of [[8, 8, 1, 2], [5, 3, 5, 1], [11, 13, 4, 1], [6, 6, 8, 1], [10, 10, 7, 1]]) {
+        for (let i = 0; i <= 15 - top; i++) {
+          const t = i / (15 - top), x = x0 + (x1 - x0) * t, y = 15 - i;
+          for (let k = -w; k <= w; k++) p.set(x + k, y, sh(c, (k < 0 ? 1.25 : 0.85) * (0.8 + 0.4 * t)));
+        }
+        p.set(x1, top, sh(c, 1.6));
+      }
+      return p.d;
+    }
     default:
       break;
+  }
+  if (key.startsWith('corail_')) {
+    // Corail : branches ramifiées (tubes, boules ou éventail selon l'espèce).
+    const kind = key.slice(7);
+    if (kind === 'cerveau' || kind === 'bulles') {
+      for (const [cx, cy, rad] of [[8, 9, 4], [4, 12, 2.5], [12, 11, 3], [7, 4, 2.5]]) {
+        p.disc(cx, cy, rad, (x, y) => sh(c, ((x + y) % 3 === 0 ? 0.8 : 1.05) + (kind === 'bulles' && (x * y) % 5 === 0 ? 0.35 : 0)));
+      }
+    } else {
+      const tips = kind === 'tubulaire' ? [[3, 3], [7, 1], [11, 2], [14, 5]] : [[2, 4], [6, 1], [10, 2], [14, 3], [8, 6]];
+      for (const [tx, ty] of tips) {
+        p.line(8, 15, tx, ty, (t) => sh(c, 0.75 + t * 0.4));
+        if (kind !== 'tubulaire') p.line((8 + tx) / 2, (15 + ty) / 2, tx + (tx < 8 ? -2 : 2), ty + 4, sh(c, 0.95));
+        else p.set(tx, ty, sh(c, 1.35));
+      }
+    }
+    return p.d;
   }
   if (def.model === 'crop') return cropSprite(p, def, r);
   drawFlower(p, key, c, r);

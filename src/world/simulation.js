@@ -71,6 +71,12 @@ for (let n = 0; n < BLOCK_COUNT; n++) {
   } else if (d.gravity) KIND[n] = KIND_GRAVITY;
   BLOCKED[n] = d.solid || d.waterlogged || WATERPROOF.has(d.key) ? 1 : 0;
 }
+/** Béton en poudre : numéro du béton qu'il devient au contact de l'eau (0 = aucun). */
+const HARDENS = new Uint16Array(BLOCK_COUNT);
+for (let n = 0; n < BLOCK_COUNT; n++) {
+  const to = BLOCK_DEFS[n].hardensTo;
+  if (to && BLOCK[to.toUpperCase()] !== undefined) HARDENS[n] = BLOCK[to.toUpperCase()];
+}
 /** Numéro du liquide `kind` au niveau 0..7, ou 8 pour la colonne qui tombe. */
 const FLUID = [null, new Uint16Array(9), new Uint16Array(9)];
 for (const [kind, base] of [[KIND_WATER, BLOCK.EAU], [KIND_LAVA, BLOCK.LAVE]]) {
@@ -514,6 +520,14 @@ export class Simulation {
   // --- Gravité ---------------------------------------------------------------------------------
 
   gravityTick(x, y, z, num) {
+    // Béton en poudre : durcit dès qu'il touche de l'eau (au repos comme en tombant dedans).
+    if (HARDENS[num]) {
+      for (let i = 0; i < 6; i++) {
+        if (KIND[this.get(x + N6[i][0], y + N6[i][1], z + N6[i][2])] !== KIND_WATER) continue;
+        this.world.setBlock(x, y, z, HARDENS[num]);
+        return;
+      }
+    }
     const b = this.get(x, y - 1, z);
     // block:settle / block:fall : seulement pour l'affichage (chute animée, render/blockAnimations.js).
     if (blocked(b)) { events.emit('block:settle', { x, y, z, num }); return; }

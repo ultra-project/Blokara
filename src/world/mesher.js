@@ -214,6 +214,8 @@ function computeBoxes(def, conn) {
       return [B(0, 0, 0, 16, (st.layers ?? 1) * 2, 16)];
     case 'path':
       return [B(0, 0, 0, 16, 15, 16)];
+    case 'carpet':
+      return [B(0, 0, 0, 16, 1, 16)];
     case 'cactus':
       return [B(1, 0, 1, 15, 16, 15)];
     case 'lantern': {
@@ -510,6 +512,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'layer':
+    case 'carpet':
       pushBox(t, def, x, y, z, modelBoxes(def)[0], tint, { cull: (n, f) => f > 1 && n.num === def.num });
       return;
     case 'cactus':

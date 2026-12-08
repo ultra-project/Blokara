@@ -436,7 +436,8 @@
     "top": "#b08a58",
     "side": "#6b4a2b",
     "bottom": "#b08a58"
-   }
+   },
+   "strippedTo": "buche_ecorcee_chene"
   },
   {
    "id": "blokara:planches_chene",
@@ -910,7 +911,8 @@
      "x",
      "z"
     ]
-   }
+   },
+   "strippedTo": "buche_ecorcee_epicea"
   },
   {
    "id": "blokara:planches_epicea",
@@ -1186,7 +1188,8 @@
      "x",
      "z"
     ]
-   }
+   },
+   "strippedTo": "buche_ecorcee_bouleau"
   },
   {
    "id": "blokara:planches_bouleau",
@@ -1462,7 +1465,8 @@
      "x",
      "z"
     ]
-   }
+   },
+   "strippedTo": "buche_ecorcee_acajou"
   },
   {
    "id": "blokara:planches_acajou",
@@ -1738,7 +1742,8 @@
      "x",
      "z"
     ]
-   }
+   },
+   "strippedTo": "buche_ecorcee_acacia"
   },
   {
    "id": "blokara:planches_acacia",
@@ -2014,7 +2019,8 @@
      "x",
      "z"
     ]
-   }
+   },
+   "strippedTo": "buche_ecorcee_chene_noir"
   },
   {
    "id": "blokara:planches_chene_noir",
@@ -2290,7 +2296,8 @@
      "x",
      "z"
     ]
-   }
+   },
+   "strippedTo": "buche_ecorcee_cerisier"
   },
   {
    "id": "blokara:planches_cerisier",
@@ -3764,7 +3771,8 @@
     "top": "#c8714a",
     "side": "#c8714a",
     "bottom": "#b06341"
-   }
+   },
+   "agesTo": "cuivre_terni"
   },
   {
    "id": "blokara:bloc_emeraude",
@@ -6026,7 +6034,8 @@
      "x",
      "z"
     ]
-   }
+   },
+   "strippedTo": "buche_ecorcee_erable"
   },
   {
    "id": "blokara:planches_erable",
@@ -6200,7 +6209,8 @@
      "x",
      "z"
     ]
-   }
+   },
+   "strippedTo": "buche_ecorcee_saule"
   },
   {
    "id": "blokara:planches_saule",
@@ -6374,7 +6384,8 @@
      "x",
      "z"
     ]
-   }
+   },
+   "strippedTo": "buche_ecorcee_sylvelune"
   },
   {
    "id": "blokara:planches_sylvelune",
@@ -6912,6 +6923,6463 @@
    },
    "collision": false,
    "noItem": true
+  },
+  {
+   "id": "blokara:terre_cuite_blanche",
+   "key": "terre_cuite_blanche",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c7ad9f",
+    "side": "#c7ad9f",
+    "bottom": "#af988c"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_blanc",
+   "key": "beton_poudre_blanc",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#e5e4df",
+    "side": "#e5e4df",
+    "bottom": "#cac9c4"
+   },
+   "hardensTo": "beton_blanc"
+  },
+  {
+   "id": "blokara:verre_blanc",
+   "key": "verre_blanc",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f2f2ef",
+    "side": "#f2f2ef",
+    "bottom": "#d5d5d2"
+   }
+  },
+  {
+   "id": "blokara:vitre_blanche",
+   "key": "vitre_blanche",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f2f2ef",
+    "side": "#f2f2ef",
+    "bottom": "#d5d5d2"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_blanc",
+   "key": "tapis_blanc",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eeeeea",
+    "side": "#eeeeea",
+    "bottom": "#d1d1ce"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_blanc",
+   "key": "lit_blanc",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eeeeea",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_orange",
+   "key": "terre_cuite_orange",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c87136",
+    "side": "#c87136",
+    "bottom": "#b06330"
+   }
+  },
+  {
+   "id": "blokara:beton_orange",
+   "key": "beton_orange",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e78031",
+    "side": "#e78031",
+    "bottom": "#cb712b"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_orange",
+   "key": "beton_poudre_orange",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#e79655",
+    "side": "#e79655",
+    "bottom": "#cb844b"
+   },
+   "hardensTo": "beton_orange"
+  },
+  {
+   "id": "blokara:verre_orange",
+   "key": "verre_orange",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f4a05f",
+    "side": "#f4a05f",
+    "bottom": "#d78d54"
+   }
+  },
+  {
+   "id": "blokara:vitre_orange",
+   "key": "vitre_orange",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f4a05f",
+    "side": "#f4a05f",
+    "bottom": "#d78d54"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_orange",
+   "key": "tapis_orange",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f0802a",
+    "side": "#f0802a",
+    "bottom": "#d37125"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_orange",
+   "key": "lit_orange",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f0802a",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_magenta",
+   "key": "terre_cuite_magenta",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#af5488",
+    "side": "#af5488",
+    "bottom": "#9a4a78"
+   }
+  },
+  {
+   "id": "blokara:beton_magenta",
+   "key": "beton_magenta",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#bd50bb",
+    "side": "#bd50bb",
+    "bottom": "#a646a5"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_magenta",
+   "key": "beton_poudre_magenta",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#c670c1",
+    "side": "#c670c1",
+    "bottom": "#ae63aa"
+   },
+   "hardensTo": "beton_magenta"
+  },
+  {
+   "id": "blokara:verre_magenta",
+   "key": "verre_magenta",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d179d0",
+    "side": "#d179d0",
+    "bottom": "#b86ab7"
+   }
+  },
+  {
+   "id": "blokara:vitre_magenta",
+   "key": "vitre_magenta",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d179d0",
+    "side": "#d179d0",
+    "bottom": "#b86ab7"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_magenta",
+   "key": "tapis_magenta",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c24cc0",
+    "side": "#c24cc0",
+    "bottom": "#ab43a9"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_magenta",
+   "key": "lit_magenta",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c24cc0",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_bleu_clair",
+   "key": "terre_cuite_bleu_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6d8b99",
+    "side": "#6d8b99",
+    "bottom": "#607a87"
+   }
+  },
+  {
+   "id": "blokara:beton_bleu_clair",
+   "key": "beton_bleu_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4eacd6",
+    "side": "#4eacd6",
+    "bottom": "#4597bc"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_bleu_clair",
+   "key": "beton_poudre_bleu_clair",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#6fb8d6",
+    "side": "#6fb8d6",
+    "bottom": "#62a2bc"
+   },
+   "hardensTo": "beton_bleu_clair"
+  },
+  {
+   "id": "blokara:verre_bleu_clair",
+   "key": "verre_bleu_clair",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#77c4e6",
+    "side": "#77c4e6",
+    "bottom": "#69acca"
+   }
+  },
+  {
+   "id": "blokara:vitre_bleu_clair",
+   "key": "vitre_bleu_clair",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#77c4e6",
+    "side": "#77c4e6",
+    "bottom": "#69acca"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_bleu_clair",
+   "key": "tapis_bleu_clair",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4ab0de",
+    "side": "#4ab0de",
+    "bottom": "#419bc3"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_bleu_clair",
+   "key": "lit_bleu_clair",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4ab0de",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_jaune",
+   "key": "terre_cuite_jaune",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#cd9e3e",
+    "side": "#cd9e3e",
+    "bottom": "#b48b37"
+   }
+  },
+  {
+   "id": "blokara:beton_jaune",
+   "key": "beton_jaune",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eecb40",
+    "side": "#eecb40",
+    "bottom": "#d1b338"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_jaune",
+   "key": "beton_poudre_jaune",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#ecd061",
+    "side": "#ecd061",
+    "bottom": "#d0b755"
+   },
+   "hardensTo": "beton_jaune"
+  },
+  {
+   "id": "blokara:verre_jaune",
+   "key": "verre_jaune",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#fadd6b",
+    "side": "#fadd6b",
+    "bottom": "#dcc25e"
+   }
+  },
+  {
+   "id": "blokara:vitre_jaune",
+   "key": "vitre_jaune",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#fadd6b",
+    "side": "#fadd6b",
+    "bottom": "#dcc25e"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_jaune",
+   "key": "tapis_jaune",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f8d23a",
+    "side": "#f8d23a",
+    "bottom": "#dab933"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_jaune",
+   "key": "lit_jaune",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f8d23a",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_vert_clair",
+   "key": "terre_cuite_vert_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#869636",
+    "side": "#869636",
+    "bottom": "#768430"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_vert_clair",
+   "key": "beton_poudre_vert_clair",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#91c755",
+    "side": "#91c755",
+    "bottom": "#80af4b"
+   },
+   "hardensTo": "beton_vert_clair"
+  },
+  {
+   "id": "blokara:vitre_vert_clair",
+   "key": "vitre_vert_clair",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9ad35f",
+    "side": "#9ad35f",
+    "bottom": "#88ba54"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_vert_clair",
+   "key": "tapis_vert_clair",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#78c42a",
+    "side": "#78c42a",
+    "bottom": "#6aac25"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_vert_clair",
+   "key": "lit_vert_clair",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#78c42a",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_rose",
+   "key": "terre_cuite_rose",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c87f84",
+    "side": "#c87f84",
+    "bottom": "#b07074"
+   }
+  },
+  {
+   "id": "blokara:beton_rose",
+   "key": "beton_rose",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e798b4",
+    "side": "#e798b4",
+    "bottom": "#cb869e"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_rose",
+   "key": "beton_poudre_rose",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#e7a8bb",
+    "side": "#e7a8bb",
+    "bottom": "#cb94a5"
+   },
+   "hardensTo": "beton_rose"
+  },
+  {
+   "id": "blokara:verre_rose",
+   "key": "verre_rose",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f4b3ca",
+    "side": "#f4b3ca",
+    "bottom": "#d79eb2"
+   }
+  },
+  {
+   "id": "blokara:vitre_rose",
+   "key": "vitre_rose",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f4b3ca",
+    "side": "#f4b3ca",
+    "bottom": "#d79eb2"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_rose",
+   "key": "tapis_rose",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f09ab8",
+    "side": "#f09ab8",
+    "bottom": "#d388a2"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_rose",
+   "key": "lit_rose",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f09ab8",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_grise",
+   "key": "terre_cuite_grise",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6d554c",
+    "side": "#6d554c",
+    "bottom": "#604b43"
+   }
+  },
+  {
+   "id": "blokara:beton_gris",
+   "key": "beton_gris",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4e5256",
+    "side": "#4e5256",
+    "bottom": "#45484c"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_gris",
+   "key": "beton_poudre_gris",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#6f7272",
+    "side": "#6f7272",
+    "bottom": "#626464"
+   },
+   "hardensTo": "beton_gris"
+  },
+  {
+   "id": "blokara:verre_gris",
+   "key": "verre_gris",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#777a7d",
+    "side": "#777a7d",
+    "bottom": "#696b6e"
+   }
+  },
+  {
+   "id": "blokara:vitre_grise",
+   "key": "vitre_grise",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#777a7d",
+    "side": "#777a7d",
+    "bottom": "#696b6e"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_gris",
+   "key": "tapis_gris",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a4e52",
+    "side": "#4a4e52",
+    "bottom": "#414548"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_gris",
+   "key": "lit_gris",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a4e52",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_gris_clair",
+   "key": "terre_cuite_gris_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a8071",
+    "side": "#9a8071",
+    "bottom": "#887163"
+   }
+  },
+  {
+   "id": "blokara:beton_gris_clair",
+   "key": "beton_gris_clair",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a9a94",
+    "side": "#9a9a94",
+    "bottom": "#888882"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_gris_clair",
+   "key": "beton_poudre_gris_clair",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#abaaa3",
+    "side": "#abaaa3",
+    "bottom": "#96968f"
+   },
+   "hardensTo": "beton_gris_clair"
+  },
+  {
+   "id": "blokara:verre_gris_clair",
+   "key": "verre_gris_clair",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b5b5b0",
+    "side": "#b5b5b0",
+    "bottom": "#9f9f9b"
+   }
+  },
+  {
+   "id": "blokara:vitre_gris_clair",
+   "key": "vitre_gris_clair",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b5b5b0",
+    "side": "#b5b5b0",
+    "bottom": "#9f9f9b"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_gris_clair",
+   "key": "tapis_gris_clair",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9c9c96",
+    "side": "#9c9c96",
+    "bottom": "#898984"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_gris_clair",
+   "key": "lit_gris_clair",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9c9c96",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_cyan",
+   "key": "terre_cuite_cyan",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#53766f",
+    "side": "#53766f",
+    "bottom": "#496862"
+   }
+  },
+  {
+   "id": "blokara:beton_cyan",
+   "key": "beton_cyan",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#228991",
+    "side": "#228991",
+    "bottom": "#1e7980"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_cyan",
+   "key": "beton_poudre_cyan",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#4d9da0",
+    "side": "#4d9da0",
+    "bottom": "#448a8d"
+   },
+   "hardensTo": "beton_cyan"
+  },
+  {
+   "id": "blokara:verre_cyan",
+   "key": "verre_cyan",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#53a7ad",
+    "side": "#53a7ad",
+    "bottom": "#499398"
+   }
+  },
+  {
+   "id": "blokara:vitre_cyan",
+   "key": "vitre_cyan",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#53a7ad",
+    "side": "#53a7ad",
+    "bottom": "#499398"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_cyan",
+   "key": "tapis_cyan",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1a8a92",
+    "side": "#1a8a92",
+    "bottom": "#177980"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_cyan",
+   "key": "lit_cyan",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1a8a92",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_violette",
+   "key": "terre_cuite_violette",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#88467c",
+    "side": "#88467c",
+    "bottom": "#783e6d"
+   }
+  },
+  {
+   "id": "blokara:beton_violet",
+   "key": "beton_violet",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a38a7",
+    "side": "#7a38a7",
+    "bottom": "#6b3193"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_violet",
+   "key": "beton_poudre_violet",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#925db1",
+    "side": "#925db1",
+    "bottom": "#80529c"
+   },
+   "hardensTo": "beton_violet"
+  },
+  {
+   "id": "blokara:verre_violet",
+   "key": "verre_violet",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9b65bf",
+    "side": "#9b65bf",
+    "bottom": "#8859a8"
+   }
+  },
+  {
+   "id": "blokara:vitre_violette",
+   "key": "vitre_violette",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9b65bf",
+    "side": "#9b65bf",
+    "bottom": "#8859a8"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_violet",
+   "key": "tapis_violet",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a32aa",
+    "side": "#7a32aa",
+    "bottom": "#6b2c96"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_violet",
+   "key": "lit_violet",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a32aa",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_bleue",
+   "key": "terre_cuite_bleue",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#644f77",
+    "side": "#644f77",
+    "bottom": "#584669"
+   }
+  },
+  {
+   "id": "blokara:beton_bleu",
+   "key": "beton_bleu",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#40479d",
+    "side": "#40479d",
+    "bottom": "#383e8a"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_bleu",
+   "key": "beton_poudre_bleu",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#6569aa",
+    "side": "#6569aa",
+    "bottom": "#595c96"
+   },
+   "hardensTo": "beton_bleu"
+  },
+  {
+   "id": "blokara:verre_bleu",
+   "key": "verre_bleu",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6b71b8",
+    "side": "#6b71b8",
+    "bottom": "#5e63a2"
+   }
+  },
+  {
+   "id": "blokara:vitre_bleue",
+   "key": "vitre_bleue",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6b71b8",
+    "side": "#6b71b8",
+    "bottom": "#5e63a2"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_bleu",
+   "key": "tapis_bleu",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a42a0",
+    "side": "#3a42a0",
+    "bottom": "#333a8d"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_bleu",
+   "key": "lit_bleu",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a42a0",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_marron",
+   "key": "terre_cuite_marron",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#865538",
+    "side": "#865538",
+    "bottom": "#764b31"
+   }
+  },
+  {
+   "id": "blokara:beton_marron",
+   "key": "beton_marron",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#795235",
+    "side": "#795235",
+    "bottom": "#6a482f"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_marron",
+   "key": "beton_poudre_marron",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#917258",
+    "side": "#917258",
+    "bottom": "#80644d"
+   },
+   "hardensTo": "beton_marron"
+  },
+  {
+   "id": "blokara:verre_marron",
+   "key": "verre_marron",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a7a62",
+    "side": "#9a7a62",
+    "bottom": "#886b56"
+   }
+  },
+  {
+   "id": "blokara:vitre_marron",
+   "key": "vitre_marron",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a7a62",
+    "side": "#9a7a62",
+    "bottom": "#886b56"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_marron",
+   "key": "tapis_marron",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#784e2e",
+    "side": "#784e2e",
+    "bottom": "#6a4528"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_marron",
+   "key": "lit_marron",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#784e2e",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_verte",
+   "key": "terre_cuite_verte",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#746731",
+    "side": "#746731",
+    "bottom": "#665b2b"
+   }
+  },
+  {
+   "id": "blokara:beton_vert",
+   "key": "beton_vert",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#596f2a",
+    "side": "#596f2a",
+    "bottom": "#4e6225"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_vert",
+   "key": "beton_poudre_vert",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#788850",
+    "side": "#788850",
+    "bottom": "#6a7846"
+   },
+   "hardensTo": "beton_vert"
+  },
+  {
+   "id": "blokara:verre_vert",
+   "key": "verre_vert",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#809259",
+    "side": "#809259",
+    "bottom": "#71804e"
+   }
+  },
+  {
+   "id": "blokara:vitre_verte",
+   "key": "vitre_verte",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#809259",
+    "side": "#809259",
+    "bottom": "#71804e"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_vert",
+   "key": "tapis_vert",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#566e22",
+    "side": "#566e22",
+    "bottom": "#4c611e"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_vert",
+   "key": "lit_vert",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#566e22",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:terre_cuite_rouge",
+   "key": "terre_cuite_rouge",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9f4132",
+    "side": "#9f4132",
+    "bottom": "#8c392c"
+   }
+  },
+  {
+   "id": "blokara:beton_rouge",
+   "key": "beton_rouge",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a1312b",
+    "side": "#a1312b",
+    "bottom": "#8e2b26"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_rouge",
+   "key": "beton_poudre_rouge",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#b05851",
+    "side": "#b05851",
+    "bottom": "#9b4d47"
+   },
+   "hardensTo": "beton_rouge"
+  },
+  {
+   "id": "blokara:verre_rouge",
+   "key": "verre_rouge",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#bb5f5b",
+    "side": "#bb5f5b",
+    "bottom": "#a55450"
+   }
+  },
+  {
+   "id": "blokara:vitre_rouge",
+   "key": "vitre_rouge",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#bb5f5b",
+    "side": "#bb5f5b",
+    "bottom": "#a55450"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_rouge",
+   "key": "tapis_rouge",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a42a24",
+    "side": "#a42a24",
+    "bottom": "#902520"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:terre_cuite_noire",
+   "key": "terre_cuite_noire",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.25,
+   "resistance": 4.2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#543a31",
+    "side": "#543a31",
+    "bottom": "#4a332b"
+   }
+  },
+  {
+   "id": "blokara:beton_noir",
+   "key": "beton_noir",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.8,
+   "resistance": 1.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#24242a",
+    "side": "#24242a",
+    "bottom": "#202025"
+   }
+  },
+  {
+   "id": "blokara:beton_poudre_noir",
+   "key": "beton_poudre_noir",
+   "pattern": "sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": true,
+   "colors": {
+    "top": "#4f4e50",
+    "side": "#4f4e50",
+    "bottom": "#464546"
+   },
+   "hardensTo": "beton_noir"
+  },
+  {
+   "id": "blokara:verre_noir",
+   "key": "verre_noir",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#555559",
+    "side": "#555559",
+    "bottom": "#4b4b4e"
+   }
+  },
+  {
+   "id": "blokara:vitre_noire",
+   "key": "vitre_noire",
+   "pattern": "glass",
+   "layer": "cutout",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#555559",
+    "side": "#555559",
+    "bottom": "#4b4b4e"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:tapis_noir",
+   "key": "tapis_noir",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1c1c22",
+    "side": "#1c1c22",
+    "bottom": "#19191e"
+   },
+   "model": "carpet",
+   "replaceable": false
+  },
+  {
+   "id": "blokara:lit_noir",
+   "key": "lit_noir",
+   "pattern": "bed",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1c1c22",
+    "side": "#b8945f",
+    "bottom": "#a28254"
+   },
+   "model": "bed",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "part": [
+     "foot",
+     "head"
+    ]
+   }
+  },
+  {
+   "id": "blokara:tuf_poli",
+   "key": "tuf_poli",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#71726b",
+    "side": "#71726b",
+    "bottom": "#63645e"
+   }
+  },
+  {
+   "id": "blokara:briques_tuf",
+   "key": "briques_tuf",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e6f68",
+    "side": "#6e6f68",
+    "bottom": "#61625c"
+   }
+  },
+  {
+   "id": "blokara:gres_rouge_lisse",
+   "key": "gres_rouge_lisse",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c06a32",
+    "side": "#c06a32",
+    "bottom": "#a95d2c"
+   }
+  },
+  {
+   "id": "blokara:gres_rouge_taille",
+   "key": "gres_rouge_taille",
+   "pattern": "sandstone",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c86e34",
+    "side": "#b45f2c",
+    "bottom": "#9e5427"
+   }
+  },
+  {
+   "id": "blokara:quartz_lisse",
+   "key": "quartz_lisse",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f1ebe0",
+    "side": "#f1ebe0",
+    "bottom": "#d4cfc5"
+   }
+  },
+  {
+   "id": "blokara:briques_quartz",
+   "key": "briques_quartz",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e7e1d8",
+    "side": "#e7e1d8",
+    "bottom": "#cbc6be"
+   }
+  },
+  {
+   "id": "blokara:carreaux_ardoisombre",
+   "key": "carreaux_ardoisombre",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3f3f48",
+    "side": "#3f3f48",
+    "bottom": "#37373f"
+   }
+  },
+  {
+   "id": "blokara:briques_ardoisombre_fissurees",
+   "key": "briques_ardoisombre_fissurees",
+   "pattern": "stone_bricks_cracked",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#464650",
+    "side": "#464650",
+    "bottom": "#3e3e46"
+   }
+  },
+  {
+   "id": "blokara:carreaux_ardoisombre_fissures",
+   "key": "carreaux_ardoisombre_fissures",
+   "pattern": "stone_bricks_cracked",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3f3f48",
+    "side": "#3f3f48",
+    "bottom": "#37373f"
+   }
+  },
+  {
+   "id": "blokara:briques_pierre_noire_fissurees",
+   "key": "briques_pierre_noire_fissurees",
+   "pattern": "stone_bricks_cracked",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#302a2e",
+    "side": "#302a2e",
+    "bottom": "#2a2528"
+   }
+  },
+  {
+   "id": "blokara:boue_tassee",
+   "key": "boue_tassee",
+   "pattern": "dirt",
+   "layer": "opaque",
+   "hardness": 1,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8e6b50",
+    "side": "#8e6b50",
+    "bottom": "#7d5e46"
+   }
+  },
+  {
+   "id": "blokara:briques_terre_crue",
+   "key": "briques_terre_crue",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a08466",
+    "side": "#a08466",
+    "bottom": "#8d745a"
+   }
+  },
+  {
+   "id": "blokara:terre_racines",
+   "key": "terre_racines",
+   "pattern": "dirt",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pelle",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#90674a",
+    "side": "#90674a",
+    "bottom": "#7f5b41"
+   }
+  },
+  {
+   "id": "blokara:escaliers_granite",
+   "key": "escaliers_granite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a6b58",
+    "side": "#9a6b58",
+    "bottom": "#885e4d"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_granite",
+   "key": "dalle_granite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a6b58",
+    "side": "#9a6b58",
+    "bottom": "#885e4d"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_granite",
+   "key": "muret_granite",
+   "pattern": "speckle",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a6b58",
+    "side": "#9a6b58",
+    "bottom": "#885e4d"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_granite_poli",
+   "key": "escaliers_granite_poli",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a06e5a",
+    "side": "#a06e5a",
+    "bottom": "#8d614f"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_granite_poli",
+   "key": "dalle_granite_poli",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a06e5a",
+    "side": "#a06e5a",
+    "bottom": "#8d614f"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_diorite",
+   "key": "escaliers_diorite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c9c7c3",
+    "side": "#c9c7c3",
+    "bottom": "#b1afac"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_diorite",
+   "key": "dalle_diorite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c9c7c3",
+    "side": "#c9c7c3",
+    "bottom": "#b1afac"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_diorite",
+   "key": "muret_diorite",
+   "pattern": "speckle",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c9c7c3",
+    "side": "#c9c7c3",
+    "bottom": "#b1afac"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_diorite_polie",
+   "key": "escaliers_diorite_polie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#cfcdca",
+    "side": "#cfcdca",
+    "bottom": "#b6b4b2"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_diorite_polie",
+   "key": "dalle_diorite_polie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#cfcdca",
+    "side": "#cfcdca",
+    "bottom": "#b6b4b2"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_andesite",
+   "key": "escaliers_andesite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8c8a",
+    "side": "#8a8c8a",
+    "bottom": "#797b79"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_andesite",
+   "key": "dalle_andesite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8c8a",
+    "side": "#8a8c8a",
+    "bottom": "#797b79"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_andesite",
+   "key": "muret_andesite",
+   "pattern": "speckle",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8c8a",
+    "side": "#8a8c8a",
+    "bottom": "#797b79"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_andesite_polie",
+   "key": "escaliers_andesite_polie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8e918f",
+    "side": "#8e918f",
+    "bottom": "#7d807e"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_andesite_polie",
+   "key": "dalle_andesite_polie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8e918f",
+    "side": "#8e918f",
+    "bottom": "#7d807e"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_ardoisombre_polie",
+   "key": "escaliers_ardoisombre_polie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a4a50",
+    "side": "#4a4a50",
+    "bottom": "#414146"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_ardoisombre_polie",
+   "key": "dalle_ardoisombre_polie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a4a50",
+    "side": "#4a4a50",
+    "bottom": "#414146"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_ardoisombre_polie",
+   "key": "muret_ardoisombre_polie",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a4a50",
+    "side": "#4a4a50",
+    "bottom": "#414146"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_briques_ardoisombre",
+   "key": "escaliers_briques_ardoisombre",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#464650",
+    "side": "#464650",
+    "bottom": "#3e3e46"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_briques_ardoisombre",
+   "key": "dalle_briques_ardoisombre",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#464650",
+    "side": "#464650",
+    "bottom": "#3e3e46"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_briques_ardoisombre",
+   "key": "muret_briques_ardoisombre",
+   "pattern": "stone_bricks",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#464650",
+    "side": "#464650",
+    "bottom": "#3e3e46"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_carreaux_ardoisombre",
+   "key": "escaliers_carreaux_ardoisombre",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3f3f48",
+    "side": "#3f3f48",
+    "bottom": "#37373f"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_carreaux_ardoisombre",
+   "key": "dalle_carreaux_ardoisombre",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3f3f48",
+    "side": "#3f3f48",
+    "bottom": "#37373f"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_carreaux_ardoisombre",
+   "key": "muret_carreaux_ardoisombre",
+   "pattern": "stone_bricks",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3f3f48",
+    "side": "#3f3f48",
+    "bottom": "#37373f"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_tuf",
+   "key": "escaliers_tuf",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6c6d66",
+    "side": "#6c6d66",
+    "bottom": "#5f605a"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_tuf",
+   "key": "dalle_tuf",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6c6d66",
+    "side": "#6c6d66",
+    "bottom": "#5f605a"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_tuf",
+   "key": "muret_tuf",
+   "pattern": "speckle",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6c6d66",
+    "side": "#6c6d66",
+    "bottom": "#5f605a"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_tuf_poli",
+   "key": "escaliers_tuf_poli",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#71726b",
+    "side": "#71726b",
+    "bottom": "#63645e"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_tuf_poli",
+   "key": "dalle_tuf_poli",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#71726b",
+    "side": "#71726b",
+    "bottom": "#63645e"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_tuf_poli",
+   "key": "muret_tuf_poli",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#71726b",
+    "side": "#71726b",
+    "bottom": "#63645e"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_briques_tuf",
+   "key": "escaliers_briques_tuf",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e6f68",
+    "side": "#6e6f68",
+    "bottom": "#61625c"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_briques_tuf",
+   "key": "dalle_briques_tuf",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e6f68",
+    "side": "#6e6f68",
+    "bottom": "#61625c"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_briques_tuf",
+   "key": "muret_briques_tuf",
+   "pattern": "stone_bricks",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e6f68",
+    "side": "#6e6f68",
+    "bottom": "#61625c"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_pierre_noire",
+   "key": "escaliers_pierre_noire",
+   "pattern": "blackstone",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c2629",
+    "side": "#2c2629",
+    "bottom": "#272124"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_pierre_noire",
+   "key": "dalle_pierre_noire",
+   "pattern": "blackstone",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c2629",
+    "side": "#2c2629",
+    "bottom": "#272124"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_pierre_noire",
+   "key": "muret_pierre_noire",
+   "pattern": "blackstone",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c2629",
+    "side": "#2c2629",
+    "bottom": "#272124"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_pierre_noire_polie",
+   "key": "escaliers_pierre_noire_polie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#363034",
+    "side": "#363034",
+    "bottom": "#302a2e"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_pierre_noire_polie",
+   "key": "dalle_pierre_noire_polie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#363034",
+    "side": "#363034",
+    "bottom": "#302a2e"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_pierre_noire_polie",
+   "key": "muret_pierre_noire_polie",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#363034",
+    "side": "#363034",
+    "bottom": "#302a2e"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_briques_pierre_noire",
+   "key": "escaliers_briques_pierre_noire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#302a2e",
+    "side": "#302a2e",
+    "bottom": "#2a2528"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_briques_pierre_noire",
+   "key": "dalle_briques_pierre_noire",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#302a2e",
+    "side": "#302a2e",
+    "bottom": "#2a2528"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_briques_pierre_noire",
+   "key": "muret_briques_pierre_noire",
+   "pattern": "stone_bricks",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#302a2e",
+    "side": "#302a2e",
+    "bottom": "#2a2528"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_pierre_moussue_taillee",
+   "key": "escaliers_pierre_moussue_taillee",
+   "pattern": "cobble_mossy",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f7f63",
+    "side": "#6f7f63",
+    "bottom": "#627057"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_pierre_moussue_taillee",
+   "key": "dalle_pierre_moussue_taillee",
+   "pattern": "cobble_mossy",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f7f63",
+    "side": "#6f7f63",
+    "bottom": "#627057"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_pierre_moussue_taillee",
+   "key": "muret_pierre_moussue_taillee",
+   "pattern": "cobble_mossy",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f7f63",
+    "side": "#6f7f63",
+    "bottom": "#627057"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_briques_pierre_moussues",
+   "key": "escaliers_briques_pierre_moussues",
+   "pattern": "stone_bricks_mossy",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#717f68",
+    "side": "#717f68",
+    "bottom": "#63705c"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_briques_pierre_moussues",
+   "key": "dalle_briques_pierre_moussues",
+   "pattern": "stone_bricks_mossy",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#717f68",
+    "side": "#717f68",
+    "bottom": "#63705c"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_briques_pierre_moussues",
+   "key": "muret_briques_pierre_moussues",
+   "pattern": "stone_bricks_mossy",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#717f68",
+    "side": "#717f68",
+    "bottom": "#63705c"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_gres",
+   "key": "muret_gres",
+   "pattern": "sandstone",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0d29a",
+    "side": "#d6c48a",
+    "bottom": "#bcac79"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_gres_lisse",
+   "key": "escaliers_gres_lisse",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0d29a",
+    "side": "#e0d29a",
+    "bottom": "#c5b988"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_gres_lisse",
+   "key": "dalle_gres_lisse",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0d29a",
+    "side": "#e0d29a",
+    "bottom": "#c5b988"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_gres_taille",
+   "key": "dalle_gres_taille",
+   "pattern": "sandstone",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e3d59e",
+    "side": "#dacb92",
+    "bottom": "#c0b380"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_gres_rouge",
+   "key": "escaliers_gres_rouge",
+   "pattern": "sandstone",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c06a32",
+    "side": "#b45f2c",
+    "bottom": "#9e5427"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_gres_rouge",
+   "key": "dalle_gres_rouge",
+   "pattern": "sandstone",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c06a32",
+    "side": "#b45f2c",
+    "bottom": "#9e5427"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_gres_rouge",
+   "key": "muret_gres_rouge",
+   "pattern": "sandstone",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c06a32",
+    "side": "#b45f2c",
+    "bottom": "#9e5427"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_gres_rouge_lisse",
+   "key": "escaliers_gres_rouge_lisse",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c06a32",
+    "side": "#c06a32",
+    "bottom": "#a95d2c"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_gres_rouge_lisse",
+   "key": "dalle_gres_rouge_lisse",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c06a32",
+    "side": "#c06a32",
+    "bottom": "#a95d2c"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_gres_rouge_taille",
+   "key": "dalle_gres_rouge_taille",
+   "pattern": "sandstone",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c86e34",
+    "side": "#b45f2c",
+    "bottom": "#9e5427"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_quartz",
+   "key": "escaliers_quartz",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#ece6dc",
+    "side": "#ece6dc",
+    "bottom": "#d0cac2"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_quartz",
+   "key": "dalle_quartz",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 0.8,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#ece6dc",
+    "side": "#ece6dc",
+    "bottom": "#d0cac2"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_quartz_lisse",
+   "key": "escaliers_quartz_lisse",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f1ebe0",
+    "side": "#f1ebe0",
+    "bottom": "#d4cfc5"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_quartz_lisse",
+   "key": "dalle_quartz_lisse",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f1ebe0",
+    "side": "#f1ebe0",
+    "bottom": "#d4cfc5"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_pierre_lisse",
+   "key": "dalle_pierre_lisse",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a9a9a",
+    "side": "#9a9a9a",
+    "bottom": "#888888"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_briques_ardentes",
+   "key": "muret_briques_ardentes",
+   "pattern": "nether_bricks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a1a1e",
+    "side": "#3a1a1e",
+    "bottom": "#33171a"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_briques_terre_crue",
+   "key": "escaliers_briques_terre_crue",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a08466",
+    "side": "#a08466",
+    "bottom": "#8d745a"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_briques_terre_crue",
+   "key": "dalle_briques_terre_crue",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a08466",
+    "side": "#a08466",
+    "bottom": "#8d745a"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_briques_terre_crue",
+   "key": "muret_briques_terre_crue",
+   "pattern": "brick",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 3,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a08466",
+    "side": "#a08466",
+    "bottom": "#8d745a"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_calcite",
+   "key": "escaliers_calcite",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 0.75,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#dfe0dc",
+    "side": "#dfe0dc",
+    "bottom": "#c4c5c2"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_calcite",
+   "key": "dalle_calcite",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 0.75,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#dfe0dc",
+    "side": "#dfe0dc",
+    "bottom": "#c4c5c2"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_calcite",
+   "key": "muret_calcite",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 0.75,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#dfe0dc",
+    "side": "#dfe0dc",
+    "bottom": "#c4c5c2"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bois_chene",
+   "key": "bois_chene",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6b4a2b",
+    "side": "#6b4a2b",
+    "bottom": "#6b4a2b"
+   },
+   "strippedTo": "bois_ecorce_chene"
+  },
+  {
+   "id": "blokara:buche_ecorcee_chene",
+   "key": "buche_ecorcee_chene",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b08a58",
+    "side": "#b5905c",
+    "bottom": "#b08a58"
+   }
+  },
+  {
+   "id": "blokara:bois_ecorce_chene",
+   "key": "bois_ecorce_chene",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b5905c",
+    "side": "#b5905c",
+    "bottom": "#b5905c"
+   }
+  },
+  {
+   "id": "blokara:bois_epicea",
+   "key": "bois_epicea",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3e2c1c",
+    "side": "#3e2c1c",
+    "bottom": "#3e2c1c"
+   },
+   "strippedTo": "bois_ecorce_epicea"
+  },
+  {
+   "id": "blokara:buche_ecorcee_epicea",
+   "key": "buche_ecorcee_epicea",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a5a38",
+    "side": "#7a5a38",
+    "bottom": "#7a5a38"
+   }
+  },
+  {
+   "id": "blokara:bois_ecorce_epicea",
+   "key": "bois_ecorce_epicea",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a5a38",
+    "side": "#7a5a38",
+    "bottom": "#7a5a38"
+   }
+  },
+  {
+   "id": "blokara:bois_bouleau",
+   "key": "bois_bouleau",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e8e4d8",
+    "side": "#e8e4d8",
+    "bottom": "#e8e4d8"
+   },
+   "strippedTo": "bois_ecorce_bouleau"
+  },
+  {
+   "id": "blokara:buche_ecorcee_bouleau",
+   "key": "buche_ecorcee_bouleau",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d6c58a",
+    "side": "#d6c58a",
+    "bottom": "#d6c58a"
+   }
+  },
+  {
+   "id": "blokara:bois_ecorce_bouleau",
+   "key": "bois_ecorce_bouleau",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d6c58a",
+    "side": "#d6c58a",
+    "bottom": "#d6c58a"
+   }
+  },
+  {
+   "id": "blokara:bois_acajou",
+   "key": "bois_acajou",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5a4520",
+    "side": "#5a4520",
+    "bottom": "#5a4520"
+   },
+   "strippedTo": "bois_ecorce_acajou"
+  },
+  {
+   "id": "blokara:buche_ecorcee_acajou",
+   "key": "buche_ecorcee_acajou",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b07a52",
+    "side": "#b07a52",
+    "bottom": "#b07a52"
+   }
+  },
+  {
+   "id": "blokara:bois_ecorce_acajou",
+   "key": "bois_ecorce_acajou",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b07a52",
+    "side": "#b07a52",
+    "bottom": "#b07a52"
+   }
+  },
+  {
+   "id": "blokara:bois_acacia",
+   "key": "bois_acacia",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6a645c",
+    "side": "#6a645c",
+    "bottom": "#6a645c"
+   },
+   "strippedTo": "bois_ecorce_acacia"
+  },
+  {
+   "id": "blokara:buche_ecorcee_acacia",
+   "key": "buche_ecorcee_acacia",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b9603a",
+    "side": "#b9603a",
+    "bottom": "#b9603a"
+   }
+  },
+  {
+   "id": "blokara:bois_ecorce_acacia",
+   "key": "bois_ecorce_acacia",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b9603a",
+    "side": "#b9603a",
+    "bottom": "#b9603a"
+   }
+  },
+  {
+   "id": "blokara:bois_chene_noir",
+   "key": "bois_chene_noir",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a2a18",
+    "side": "#3a2a18",
+    "bottom": "#3a2a18"
+   },
+   "strippedTo": "bois_ecorce_chene_noir"
+  },
+  {
+   "id": "blokara:buche_ecorcee_chene_noir",
+   "key": "buche_ecorcee_chene_noir",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a2f1a",
+    "side": "#4a2f1a",
+    "bottom": "#4a2f1a"
+   }
+  },
+  {
+   "id": "blokara:bois_ecorce_chene_noir",
+   "key": "bois_ecorce_chene_noir",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a2f1a",
+    "side": "#4a2f1a",
+    "bottom": "#4a2f1a"
+   }
+  },
+  {
+   "id": "blokara:bois_cerisier",
+   "key": "bois_cerisier",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3a2228",
+    "side": "#3a2228",
+    "bottom": "#3a2228"
+   },
+   "strippedTo": "bois_ecorce_cerisier"
+  },
+  {
+   "id": "blokara:buche_ecorcee_cerisier",
+   "key": "buche_ecorcee_cerisier",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e2b8b0",
+    "side": "#e2b8b0",
+    "bottom": "#e2b8b0"
+   }
+  },
+  {
+   "id": "blokara:bois_ecorce_cerisier",
+   "key": "bois_ecorce_cerisier",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e2b8b0",
+    "side": "#e2b8b0",
+    "bottom": "#e2b8b0"
+   }
+  },
+  {
+   "id": "blokara:bois_erable",
+   "key": "bois_erable",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5a3b2a",
+    "side": "#5a3b2a",
+    "bottom": "#5a3b2a"
+   },
+   "strippedTo": "bois_ecorce_erable"
+  },
+  {
+   "id": "blokara:buche_ecorcee_erable",
+   "key": "buche_ecorcee_erable",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d9b98a",
+    "side": "#cf9d68",
+    "bottom": "#d9b98a"
+   }
+  },
+  {
+   "id": "blokara:bois_ecorce_erable",
+   "key": "bois_ecorce_erable",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#cf9d68",
+    "side": "#cf9d68",
+    "bottom": "#cf9d68"
+   }
+  },
+  {
+   "id": "blokara:porte_erable",
+   "key": "porte_erable",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c98a52",
+    "side": "#c98a52",
+    "bottom": "#b17948"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ]
+   }
+  },
+  {
+   "id": "blokara:trappe_erable",
+   "key": "trappe_erable",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c98a52",
+    "side": "#c98a52",
+    "bottom": "#b17948"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:portillon_erable",
+   "key": "portillon_erable",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c98a52",
+    "side": "#c98a52",
+    "bottom": "#b17948"
+   },
+   "model": "fence_gate",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bois_saule",
+   "key": "bois_saule",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5e5a3e",
+    "side": "#5e5a3e",
+    "bottom": "#5e5a3e"
+   },
+   "strippedTo": "bois_ecorce_saule"
+  },
+  {
+   "id": "blokara:buche_ecorcee_saule",
+   "key": "buche_ecorcee_saule",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#bfae84",
+    "side": "#bbaf7e",
+    "bottom": "#bfae84"
+   }
+  },
+  {
+   "id": "blokara:bois_ecorce_saule",
+   "key": "bois_ecorce_saule",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#bbaf7e",
+    "side": "#bbaf7e",
+    "bottom": "#bbaf7e"
+   }
+  },
+  {
+   "id": "blokara:porte_saule",
+   "key": "porte_saule",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b9b07a",
+    "side": "#b9b07a",
+    "bottom": "#a39b6b"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ]
+   }
+  },
+  {
+   "id": "blokara:trappe_saule",
+   "key": "trappe_saule",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b9b07a",
+    "side": "#b9b07a",
+    "bottom": "#a39b6b"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:portillon_saule",
+   "key": "portillon_saule",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b9b07a",
+    "side": "#b9b07a",
+    "bottom": "#a39b6b"
+   },
+   "model": "fence_gate",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bois_sylvelune",
+   "key": "bois_sylvelune",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d6dcea",
+    "side": "#d6dcea",
+    "bottom": "#d6dcea"
+   },
+   "strippedTo": "bois_ecorce_sylvelune"
+  },
+  {
+   "id": "blokara:buche_ecorcee_sylvelune",
+   "key": "buche_ecorcee_sylvelune",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8d4ee",
+    "side": "#b5c1e6",
+    "bottom": "#c8d4ee"
+   }
+  },
+  {
+   "id": "blokara:bois_ecorce_sylvelune",
+   "key": "bois_ecorce_sylvelune",
+   "pattern": "log",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b5c1e6",
+    "side": "#b5c1e6",
+    "bottom": "#b5c1e6"
+   }
+  },
+  {
+   "id": "blokara:porte_sylvelune",
+   "key": "porte_sylvelune",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a9b4e0",
+    "side": "#a9b4e0",
+    "bottom": "#959ec5"
+   },
+   "model": "door",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "lower",
+     "upper"
+    ],
+    "open": [
+     false,
+     true
+    ],
+    "hinge": [
+     "left",
+     "right"
+    ]
+   }
+  },
+  {
+   "id": "blokara:trappe_sylvelune",
+   "key": "trappe_sylvelune",
+   "pattern": "door",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a9b4e0",
+    "side": "#a9b4e0",
+    "bottom": "#959ec5"
+   },
+   "model": "trapdoor",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:portillon_sylvelune",
+   "key": "portillon_sylvelune",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a9b4e0",
+    "side": "#a9b4e0",
+    "bottom": "#959ec5"
+   },
+   "model": "fence_gate",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "open": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:cuivre_taille",
+   "key": "cuivre_taille",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#be6b46",
+    "side": "#be6b46",
+    "bottom": "#a75e3e"
+   },
+   "agesTo": "cuivre_taille_terni"
+  },
+  {
+   "id": "blokara:escaliers_cuivre_taille",
+   "key": "escaliers_cuivre_taille",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#be6b46",
+    "side": "#be6b46",
+    "bottom": "#a75e3e"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   },
+   "agesTo": "escaliers_cuivre_taille_terni"
+  },
+  {
+   "id": "blokara:dalle_cuivre_taille",
+   "key": "dalle_cuivre_taille",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#be6b46",
+    "side": "#be6b46",
+    "bottom": "#a75e3e"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   },
+   "agesTo": "dalle_cuivre_taille_terni"
+  },
+  {
+   "id": "blokara:cuivre_terni",
+   "key": "cuivre_terni",
+   "pattern": "metal",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "scrapesTo": "bloc_cuivre",
+   "agesTo": "cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:cuivre_taille_terni",
+   "key": "cuivre_taille_terni",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a07a65",
+    "side": "#a07a65",
+    "bottom": "#8d6b59"
+   },
+   "scrapesTo": "cuivre_taille",
+   "agesTo": "cuivre_taille_vert_de_gris"
+  },
+  {
+   "id": "blokara:escaliers_cuivre_taille_terni",
+   "key": "escaliers_cuivre_taille_terni",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a07a65",
+    "side": "#a07a65",
+    "bottom": "#8d6b59"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   },
+   "scrapesTo": "escaliers_cuivre_taille",
+   "agesTo": "escaliers_cuivre_taille_vert_de_gris"
+  },
+  {
+   "id": "blokara:dalle_cuivre_taille_terni",
+   "key": "dalle_cuivre_taille_terni",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a07a65",
+    "side": "#a07a65",
+    "bottom": "#8d6b59"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   },
+   "scrapesTo": "dalle_cuivre_taille",
+   "agesTo": "dalle_cuivre_taille_vert_de_gris"
+  },
+  {
+   "id": "blokara:cuivre_vert_de_gris",
+   "key": "cuivre_vert_de_gris",
+   "pattern": "metal",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "scrapesTo": "cuivre_terni",
+   "agesTo": "cuivre_patine"
+  },
+  {
+   "id": "blokara:cuivre_taille_vert_de_gris",
+   "key": "cuivre_taille_vert_de_gris",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#699274",
+    "side": "#699274",
+    "bottom": "#5c8066"
+   },
+   "scrapesTo": "cuivre_taille_terni",
+   "agesTo": "cuivre_taille_patine"
+  },
+  {
+   "id": "blokara:escaliers_cuivre_taille_vert_de_gris",
+   "key": "escaliers_cuivre_taille_vert_de_gris",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#699274",
+    "side": "#699274",
+    "bottom": "#5c8066"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   },
+   "scrapesTo": "escaliers_cuivre_taille_terni",
+   "agesTo": "escaliers_cuivre_taille_patine"
+  },
+  {
+   "id": "blokara:dalle_cuivre_taille_vert_de_gris",
+   "key": "dalle_cuivre_taille_vert_de_gris",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#699274",
+    "side": "#699274",
+    "bottom": "#5c8066"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   },
+   "scrapesTo": "dalle_cuivre_taille_terni",
+   "agesTo": "dalle_cuivre_taille_patine"
+  },
+  {
+   "id": "blokara:cuivre_patine",
+   "key": "cuivre_patine",
+   "pattern": "metal",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "scrapesTo": "cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:cuivre_taille_patine",
+   "key": "cuivre_taille_patine",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4b9d88",
+    "side": "#4b9d88",
+    "bottom": "#428a78"
+   },
+   "scrapesTo": "cuivre_taille_vert_de_gris"
+  },
+  {
+   "id": "blokara:escaliers_cuivre_taille_patine",
+   "key": "escaliers_cuivre_taille_patine",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4b9d88",
+    "side": "#4b9d88",
+    "bottom": "#428a78"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   },
+   "scrapesTo": "escaliers_cuivre_taille_vert_de_gris"
+  },
+  {
+   "id": "blokara:dalle_cuivre_taille_patine",
+   "key": "dalle_cuivre_taille_patine",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4b9d88",
+    "side": "#4b9d88",
+    "bottom": "#428a78"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   },
+   "scrapesTo": "dalle_cuivre_taille_vert_de_gris"
+  },
+  {
+   "id": "blokara:barreaux_cuivre",
+   "key": "barreaux_cuivre",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "model": "pane",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:glace_bleue",
+   "key": "glace_bleue",
+   "pattern": "ice",
+   "layer": "opaque",
+   "hardness": 2.8,
+   "resistance": 2.8,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#74a6f0",
+    "side": "#74a6f0",
+    "bottom": "#6692d3"
+   },
+   "slipperiness": 0.989
+  },
+  {
+   "id": "blokara:bloc_amethyste",
+   "key": "bloc_amethyste",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a6cd0",
+    "side": "#8a5cc0",
+    "bottom": "#7951a9"
+   }
+  },
+  {
+   "id": "blokara:cristal_amethyste",
+   "key": "cristal_amethyste",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 5,
+   "gravity": false,
+   "colors": {
+    "top": "#b88ae8",
+    "side": "#b88ae8",
+    "bottom": "#a279cc"
+   },
+   "model": "cross",
+   "collision": false
+  },
+  {
+   "id": "blokara:bloc_os",
+   "key": "bloc_os",
+   "pattern": "hay",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e2dcc4",
+    "side": "#d6cfb4",
+    "bottom": "#bcb69e"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:bloc_miel",
+   "key": "bloc_miel",
+   "pattern": "ice",
+   "layer": "translucent",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f3a72c",
+    "side": "#f3a72c",
+    "bottom": "#d69327"
+   },
+   "slowdown": 0.4
+  },
+  {
+   "id": "blokara:rayon_miel",
+   "key": "rayon_miel",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e59a28",
+    "side": "#d98f22",
+    "bottom": "#bf7e1e"
+   }
+  },
+  {
+   "id": "blokara:eponge",
+   "key": "eponge",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d6c94a",
+    "side": "#cdbf42",
+    "bottom": "#b4a83a"
+   },
+   "absorbs": true
+  },
+  {
+   "id": "blokara:eponge_mouillee",
+   "key": "eponge_mouillee",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a9a23a",
+    "side": "#9d9633",
+    "bottom": "#8a842d"
+   }
+  },
+  {
+   "id": "blokara:bloc_champignon_brun",
+   "key": "bloc_champignon_brun",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#957056",
+    "side": "#8d6a50",
+    "bottom": "#7c5d46"
+   }
+  },
+  {
+   "id": "blokara:bloc_champignon_rouge",
+   "key": "bloc_champignon_rouge",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8302c",
+    "side": "#bc2b28",
+    "bottom": "#a52623"
+   }
+  },
+  {
+   "id": "blokara:tige_champignon",
+   "key": "tige_champignon",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8d2c2",
+    "side": "#cbc4b2",
+    "bottom": "#b3ac9d"
+   }
+  },
+  {
+   "id": "blokara:tapis_mousse",
+   "key": "tapis_mousse",
+   "pattern": "wool",
+   "layer": "cutout",
+   "hardness": 0.1,
+   "resistance": 0.1,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5e8f34",
+    "side": "#5e8f34",
+    "bottom": "#537e2e"
+   },
+   "model": "carpet"
+  },
+  {
+   "id": "blokara:feuilles_azalee",
+   "key": "feuilles_azalee",
+   "pattern": "leaves",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5f8a2c",
+    "side": "#5f8a2c",
+    "bottom": "#547927"
+   }
+  },
+  {
+   "id": "blokara:feuilles_azalee_fleurie",
+   "key": "feuilles_azalee_fleurie",
+   "pattern": "leaves",
+   "layer": "cutout",
+   "hardness": 0.2,
+   "resistance": 0.2,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a9c3a",
+    "side": "#86a040",
+    "bottom": "#768d38"
+   }
+  },
+  {
+   "id": "blokara:lanterne_ames",
+   "key": "lanterne_ames",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 10,
+   "gravity": false,
+   "colors": {
+    "top": "#6ad8e8",
+    "side": "#3a3a40",
+    "bottom": "#333338"
+   },
+   "model": "lantern",
+   "states": {
+    "hanging": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bloc_corail_tubulaire",
+   "key": "bloc_corail_tubulaire",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3554cc",
+    "side": "#324fc0",
+    "bottom": "#2c46a9"
+   },
+   "diesTo": "bloc_corail_tubulaire_mort"
+  },
+  {
+   "id": "blokara:bloc_corail_tubulaire_mort",
+   "key": "bloc_corail_tubulaire_mort",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#837e82",
+    "side": "#837e82",
+    "bottom": "#736f72"
+   }
+  },
+  {
+   "id": "blokara:corail_tubulaire",
+   "key": "corail_tubulaire",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3554cc",
+    "side": "#3554cc",
+    "bottom": "#2f4ab4"
+   },
+   "model": "cross",
+   "collision": false,
+   "waterlogged": true
+  },
+  {
+   "id": "blokara:bloc_corail_cerveau",
+   "key": "bloc_corail_cerveau",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d0559c",
+    "side": "#c45093",
+    "bottom": "#ac4681"
+   },
+   "diesTo": "bloc_corail_cerveau_mort"
+  },
+  {
+   "id": "blokara:bloc_corail_cerveau_mort",
+   "key": "bloc_corail_cerveau_mort",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#907e7f",
+    "side": "#907e7f",
+    "bottom": "#7f6f70"
+   }
+  },
+  {
+   "id": "blokara:corail_cerveau",
+   "key": "corail_cerveau",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d0559c",
+    "side": "#d0559c",
+    "bottom": "#b74b89"
+   },
+   "model": "cross",
+   "collision": false,
+   "waterlogged": true
+  },
+  {
+   "id": "blokara:bloc_corail_bulles",
+   "key": "bloc_corail_bulles",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a62ca4",
+    "side": "#9c299a",
+    "bottom": "#892488"
+   },
+   "diesTo": "bloc_corail_bulles_mort"
+  },
+  {
+   "id": "blokara:bloc_corail_bulles_mort",
+   "key": "bloc_corail_bulles_mort",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8c7b7f",
+    "side": "#8c7b7f",
+    "bottom": "#7b6c70"
+   }
+  },
+  {
+   "id": "blokara:corail_bulles",
+   "key": "corail_bulles",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a62ca4",
+    "side": "#a62ca4",
+    "bottom": "#922790"
+   },
+   "model": "cross",
+   "collision": false,
+   "waterlogged": true
+  },
+  {
+   "id": "blokara:bloc_corail_feu",
+   "key": "bloc_corail_feu",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c83a34",
+    "side": "#bc3731",
+    "bottom": "#a5302b"
+   },
+   "diesTo": "bloc_corail_feu_mort"
+  },
+  {
+   "id": "blokara:bloc_corail_feu_mort",
+   "key": "bloc_corail_feu_mort",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8f7c76",
+    "side": "#8f7c76",
+    "bottom": "#7e6d68"
+   }
+  },
+  {
+   "id": "blokara:corail_feu",
+   "key": "corail_feu",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c83a34",
+    "side": "#c83a34",
+    "bottom": "#b0332e"
+   },
+   "model": "cross",
+   "collision": false,
+   "waterlogged": true
+  },
+  {
+   "id": "blokara:bloc_corail_corne",
+   "key": "bloc_corail_corne",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8c63e",
+    "side": "#cbba3a",
+    "bottom": "#b3a433"
+   },
+   "diesTo": "bloc_corail_corne_mort"
+  },
+  {
+   "id": "blokara:bloc_corail_corne_mort",
+   "key": "bloc_corail_corne_mort",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 1.5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#908777",
+    "side": "#908777",
+    "bottom": "#7f7769"
+   }
+  },
+  {
+   "id": "blokara:corail_corne",
+   "key": "corail_corne",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8c63e",
+    "side": "#d8c63e",
+    "bottom": "#beae37"
+   },
+   "model": "cross",
+   "collision": false,
+   "waterlogged": true
   }
  ]
 }

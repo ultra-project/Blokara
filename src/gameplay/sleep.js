@@ -16,14 +16,14 @@ const LYING_EYE = 0.3;
 const FACING = { n: [0, -1], s: [0, 1], e: [1, 0], w: [-1, 0] };
 
 function isBed(world, x, y, z) {
-  return BLOCK_DEFS[world.getBlock(x, y, z)]?.key === 'lit';
+  return BLOCK_DEFS[world.getBlock(x, y, z)]?.model === 'bed';
 }
 
 /** Une case où un joueur tient debout : deux cases libres sur un sol solide. */
 function standable(world, x, y, z) {
   const free = (yy) => {
     const d = BLOCK_DEFS[world.getBlock(x, yy, z)];
-    return !d || (!d.solid && !d.liquid) || d.key === 'lit';
+    return !d || (!d.solid && !d.liquid) || d.model === 'bed';
   };
   return free(y) && free(y + 1) && isSolid(world.getBlock(x, y - 1, z));
 }
