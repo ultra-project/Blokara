@@ -10,6 +10,7 @@ import { Fishing, setFishing } from './fishing.js';
 import { SleepController } from './sleep.js';
 import { setSimulationContext } from './simulation-hooks.js';
 import { oreXp, mobXp } from './xp.js';
+import { drinkMessage } from './potions.js';
 import './farming.js';
 
 // Table d'enchantement : ouvre l'écran d'enchantement (les objets reviennent à la fermeture).
@@ -54,6 +55,13 @@ export function initSurvival({ scene, world, player, entities, cycle, hud }) {
       const xp = player.xp.dropOnDeath();
       if (xp > 0) orbs.spawn(p.x, p.y + 0.5, p.z, xp);
       fishing.cancel();
+    }),
+    // Potion bue : l'effet est annoncé, et quelques étincelles de sa couleur.
+    events.on('player:drink', ({ id }) => {
+      const text = drinkMessage(id);
+      if (text) say(text, 'ok', 'sparkle');
+      const p = player.position;
+      entities?.particles?.('spark', p.x, p.y + 1.2, p.z, 8, { spread: 0.5, speed: 1, size: 0.14 });
     }),
     events.on('player:bed-missing', () => say('Ton lit a disparu ou est bloqué : retour au point de départ', 'warn')),
   ];

@@ -33,7 +33,7 @@ export class SurvivalHud {
       this.levelEl.textContent = p.xp.level;
       this.levelEl.classList.toggle('zero', p.xp.level === 0);
     }
-    const list = p.creative ? [] : p.vitals.effects.filter((e) => EFFECT_INFO[e.type]);
+    const list = p.vitals.effects.filter((e) => EFFECT_INFO[e.type]);
     const sig = list.map((e) => `${e.type}:${Math.ceil(e.seconds)}`).join('|');
     if (sig !== this.lastEffects) {
       this.lastEffects = sig;

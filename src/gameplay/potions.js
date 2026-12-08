@@ -103,13 +103,23 @@ export const EFFECT_INFO = {
   repos: { name: 'Bien reposé', color: '#f0d27a' },
 };
 
-/** Bonus de déplacement (Rapidité : +20 %, Lenteur : -30 %), de saut (+50 %) et de dégâts (Force : +3). */
+/** Bonus de déplacement (Rapidité : +40 %, Lenteur : -30 %), de saut (≈ 2,3 blocs au lieu de 1,25) et de dégâts (Force : +3). */
 export function speedFactor(vitals) {
-  return (vitals.hasEffect?.('rapidite') ? 1.2 : 1) * (vitals.hasEffect?.('lenteur') ? 0.7 : 1);
+  return (vitals.hasEffect?.('rapidite') ? 1.4 : 1) * (vitals.hasEffect?.('lenteur') ? 0.7 : 1);
 }
 
 export function jumpFactor(vitals) {
-  return vitals.hasEffect?.('saut') ? 1.22 : 1;
+  return vitals.hasEffect?.('saut') ? 1.36 : 1;
+}
+
+/** Texte affiché quand on boit une potion : « Rapidité · 3:00 », « Soin : +4 cœurs »… */
+export function drinkMessage(id) {
+  const p = getItem(id)?.potion;
+  const e = p?.effect;
+  if (!e) return p?.base ? 'Pas d\'effet : c\'est une base pour l\'alambic' : null;
+  if (e.type === 'soin') return `Soin : +${(e.amount ?? 4) / 2} cœurs`;
+  const s = e.seconds ?? 0;
+  return `${EFFECT_INFO[e.type]?.name ?? e.type} · ${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 }
 
 export function strengthBonus(vitals) {

@@ -332,3 +332,13 @@ test('noms traduits des nouveaux objets', () => {
   for (const key of ['pied_citrouille', 'pied_pasteque', 'composteur']) assert.ok(BASES[key], key);
   void withState; void BLOCK_DEFS;
 });
+
+test('potions en Créatif : les effets durent (seuls les néfastes disparaissent)', () => {
+  const v = new Vitals();
+  drinkPotion(v, 'potion_rapidite');
+  drinkPotion(v, 'potion_poison');
+  for (let i = 0; i < 10; i++) v.tick(0.1, { creative: true });
+  assert.ok(v.hasEffect('rapidite'));
+  assert.ok(!v.hasEffect('poison'));
+  assert.ok(v.effect('rapidite').seconds < 180);
+});

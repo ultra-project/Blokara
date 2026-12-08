@@ -91,7 +91,7 @@ export class Fishing {
 
   cast(player) {
     const dir = player.lookDir;
-    const eye = player.camera.position;
+    const eye = player.eye ?? player.camera.position;
     const stack = player.selectedStack;
     this.bobber = {
       pos: new THREE.Vector3(eye.x + dir.x * 0.5, eye.y + dir.y * 0.5 - 0.1, eye.z + dir.z * 0.5),

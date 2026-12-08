@@ -101,7 +101,7 @@ registerItemUse({ key: 'arrosoir' }, ({ player, target }) => {
   const stack = player.selectedStack;
   // Remplir à l'eau.
   const liquid = lookedAtLiquid(player);
-  if (liquid?.water && (!target || liquid && Math.hypot(liquid.x + 0.5 - player.camera.position.x, liquid.y + 0.5 - player.camera.position.y, liquid.z + 0.5 - player.camera.position.z) <= target.distance + 0.8)) {
+  if (liquid?.water && (!target || liquid && Math.hypot(liquid.x + 0.5 - (player.eye ?? player.camera.position).x, liquid.y + 0.5 - (player.eye ?? player.camera.position).y, liquid.z + 0.5 - (player.eye ?? player.camera.position).z) <= target.distance + 0.8)) {
     if (stack.damage) { delete stack.damage; player.inventory.changed(); }
     events.emit('player:splash', { x: liquid.x + 0.5, y: liquid.y + 0.9, z: liquid.z + 0.5, small: true });
     return true;
