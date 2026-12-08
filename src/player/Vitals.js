@@ -96,9 +96,12 @@ export class Vitals {
     this.invulnerable = Math.max(0, this.invulnerable - dt);
     const t = this.timers;
     if (env.creative) {
+      // Créatif : ni dégâts ni faim, mais les effets des potions (rapidité, saut, vision nocturne…)
+      // durent comme en Survie ; seuls les effets néfastes disparaissent.
       this.air = MAX_AIR;
       this.fire = 0;
-      this.effects = [];
+      for (const e of this.effects) e.seconds -= dt;
+      this.effects = this.effects.filter((e) => e.seconds > 0 && e.type !== 'poison' && e.type !== 'faim');
       return;
     }
 

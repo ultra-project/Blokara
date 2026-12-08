@@ -19,7 +19,7 @@ export function useItem(ctx) {
 
 /** Premier liquide (eau, lave) sur le rayon du regard du joueur, à portée : { x, y, z, num } ou null. */
 export function lookedAtLiquid(player, maxDist = player.reach ?? 4.5) {
-  const o = player.camera.position, d = player.lookDir;
+  const o = player.eye ?? player.camera.position, d = player.lookDir;
   for (let t = 0; t <= maxDist; t += 0.1) {
     const x = Math.floor(o.x + d.x * t), y = Math.floor(o.y + d.y * t), z = Math.floor(o.z + d.z * t);
     const num = player.world.getBlock(x, y, z);
