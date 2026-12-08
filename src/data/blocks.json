@@ -13380,6 +13380,57 @@
    "model": "cross",
    "collision": false,
    "waterlogged": true
+  },
+  {
+   "id": "blokara:bloc_fer_brut",
+   "key": "bloc_fer_brut",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8af93",
+    "side": "#d8af93",
+    "bottom": "#d8af93"
+   }
+  },
+  {
+   "id": "blokara:bloc_or_brut",
+   "key": "bloc_or_brut",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f2c83a",
+    "side": "#f2c83a",
+    "bottom": "#f2c83a"
+   }
+  },
+  {
+   "id": "blokara:bloc_cuivre_brut",
+   "key": "bloc_cuivre_brut",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "pierre",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#c8714a"
+   }
   }
  ]
 }

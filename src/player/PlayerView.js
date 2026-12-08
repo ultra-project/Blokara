@@ -136,7 +136,8 @@ export class PlayerView {
     this.hurtShake = Math.max(0, this.hurtShake - dt * 2.5);
 
     // Champ de vision : plus large en sprint et en vol.
-    const fovTarget = (p.sprinting && horiz > 1 ? SPRINT_FOV : 1) * (p.flying ? FLY_FOV : 1);
+    const zoom = p.mouse?.right && p.heldItem?.zoom ? p.heldItem.zoom : 1; // longue-vue
+    const fovTarget = (p.sprinting && horiz > 1 ? SPRINT_FOV : 1) * (p.flying ? FLY_FOV : 1) * zoom;
     this.fovScale = ease(this.fovScale, fovTarget, Math.min(1, dt * 10));
     const fov = this.baseFov * this.fovScale;
     if (Math.abs(this.camera.fov - fov) > 0.01) {

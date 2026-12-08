@@ -142,10 +142,27 @@ const MASKS = {
     '................', '................', '................', '................', '................', '................', '..oooooooooooo..', '.oHHHhhhhhhhhDo.', '.oSssssssssssSo.', '..oSsssssssSSo..', '...oSSsssSSSo...', '....ooSSSSoo....', '.....oooooo.....', '................', '................', '................'],
   can: [
     '................', '................', '.....oooooo.....', '....o......o....', '....o.oooooooo..', '..oooHHHHhhhDo..', '.oHoHhhhhhhhDo..', 'oHo.ohhhhhhhDo..', 'oo..ohhhhhhhDo..', '....ohhhhhhhDoo.', '....ohhhhhhhDDHo', '....ohhhhhhhDo.o', '....oDDDDDDDDo..', '.....oooooooo...', '................', '................'],
+  // Objets génériques : lance, alvéole, cookie, gâteau, boussole, montre, longue-vue, bouclier.
+  spear: [
+    '..............oo', '.............oHo', '............oHDo', '...........oHDo.', '..........oDDo..', '.........osoo...', '........osSo....', '.......osSo.....', '......osSo......', '.....osSo.......', '....osSo........', '...osSo.........', '..osSo..........', '.oSo............', '..o.............', '................'],
+  honeycomb: [
+    '................', '................', '.....oooooo.....', '....oHHhhhDo....', '...oHoohhooDo...', '..oHhohhhhohDo..', '..ohhhoooohhDo..', '..oHhohhhhohDo..', '..ohhhoooohhDo..', '..oHhohhhhohDo..', '...ohoohhooDo...', '....oDhhhhDo....', '.....oooooo.....', '................', '................', '................'],
+  cookie: [
+    '................', '................', '................', '.....oooooo.....', '....oHhhhhhDo...', '...oHhSHhhShDo..', '..oHhhhhhhhhhDo.', '..ohhShhhhShhDo.', '..ohhhhhShhhhDo.', '..oHhhhhhhhhDDo.', '...ohShhhhShDo..', '....oDhhhhhDo...', '.....oooooo.....', '................', '................', '................'],
+  cake: [
+    '................', '................', '................', '......oooo......', '...oooHrrHooo...', '..oHHHHHHHHHHo..', '.oHwHwHHwHHwHDo.', '.owhwhwwhwwhwDo.', '.oSSSSSSSSSSSSo.', '.ohhhhhhhhhhhDo.', '.oSSSSSSSSSSSSo.', '.ohhhhhhhhhhhDo.', '.oDDDDDDDDDDDDo.', '..oooooooooooo..', '................', '................'],
+  compass: [
+    '................', '................', '.....oooooo.....', '...ooHHHHHHoo...', '..oHHwwwwwwHDo..', '..oHwwwwrwwwDo..', '.oHwwwwwrwwwwDo.', '.oHwwwwrrwwwwDo.', '.oHwwwwSwwwwwDo.', '.oHwwwSSwwwwwDo.', '..oDwwwSwwwwDo..', '..oDwwwwwwwwDo..', '...ooDDDDDDoo...', '.....oooooo.....', '................', '................'],
+  clock: [
+    '................', '................', '.....oooooo.....', '...ooHHHHHHoo...', '..oHHwwwwwwHDo..', '..oHwwwwowwwDo..', '.oHwwwwwowwwwDo.', '.oHwwwwwowwwwDo.', '.oHwwwwwoooowDo.', '.oHwwwwwwwwwwDo.', '..oDwwwwwwwwDo..', '..oDwwwwwwwwDo..', '...ooDDDDDDoo...', '.....oooooo.....', '................', '................'],
+  spyglass: [
+    '................', '................', '...........ooo..', '..........oHHHo.', '.........oHhhwo.', '........oHhhDo..', '.......oHhhDo...', '......oSShDo....', '.....oSSSDo.....', '....oHhhDo......', '...oHhhDo.......', '..oHhhDo........', '..ohhDo.........', '..oDDo..........', '...oo...........', '................'],
+  shield: [
+    '................', '..oooooooooooo..', '..oHHHHsHHHHHo..', '..oHhhhsShhhDo..', '..oHhhhsShhhDo..', '..oHhhhsShhhDo..', '..ossssssSSSSo..', '..oSSSSsSSSSSo..', '..oHhhhsShhhDo..', '...oHhhsShhDo...', '...oHhhsShhDo...', '....oHhsShDo....', '.....oHsSDo.....', '......oSSo......', '.......oo.......', '................'],
 };
 
 /** Formes propres à certains objets (sinon : forme `icon.shape` de items.json). */
-const SHAPE_BY_KEY = { quartz_ardent: 'quartz', pepite_or: 'nugget', verrue_ardente: 'wart', fragment_scories: 'scrap' };
+const SHAPE_BY_KEY = { quartz_ardent: 'quartz', pepite_or: 'nugget', pepite_fer: 'nugget', pepite_cuivre: 'nugget', verrue_ardente: 'wart', fragment_scories: 'scrap' };
 
 function shade(hex, k) {
   const n = parseInt(hex.slice(1), 16);

@@ -2090,6 +2090,570 @@
     "shape": "can",
     "color": "#9ab0b8"
    }
+  },
+  {
+   "key": "pioche_cuivre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pioche",
+    "tier": "cuivre",
+    "level": 1,
+    "durability": 190,
+    "speed": 5,
+    "damage": 3,
+    "attackSpeed": 1.2
+   },
+   "icon": {
+    "shape": "pickaxe",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "pelle_cuivre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "pelle",
+    "tier": "cuivre",
+    "level": 1,
+    "durability": 190,
+    "speed": 5,
+    "damage": 3.5,
+    "attackSpeed": 1.0
+   },
+   "icon": {
+    "shape": "shovel",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "hache_cuivre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "hache",
+    "tier": "cuivre",
+    "level": 1,
+    "durability": 190,
+    "speed": 5,
+    "damage": 8,
+    "attackSpeed": 0.9
+   },
+   "icon": {
+    "shape": "axe",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "houe_cuivre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "houe",
+    "tier": "cuivre",
+    "level": 1,
+    "durability": 190,
+    "speed": 5,
+    "damage": 1,
+    "attackSpeed": 2.0
+   },
+   "icon": {
+    "shape": "hoe",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "epee_cuivre",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "epee",
+    "tier": "cuivre",
+    "level": 1,
+    "durability": 190,
+    "speed": 5,
+    "damage": 5,
+    "attackSpeed": 1.6
+   },
+   "icon": {
+    "shape": "sword",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "lance_bois",
+   "kind": "weapon",
+   "stack": 1,
+   "tool": {
+    "type": "lance",
+    "tier": "bois",
+    "level": 0,
+    "durability": 59,
+    "speed": 1,
+    "damage": 4,
+    "attackSpeed": 0.9,
+    "reach": 1.5
+   },
+   "icon": {
+    "shape": "spear",
+    "color": "#a0783c"
+   }
+  },
+  {
+   "key": "lance_pierre",
+   "kind": "weapon",
+   "stack": 1,
+   "tool": {
+    "type": "lance",
+    "tier": "pierre",
+    "level": 1,
+    "durability": 131,
+    "speed": 1,
+    "damage": 5,
+    "attackSpeed": 0.9,
+    "reach": 1.5
+   },
+   "icon": {
+    "shape": "spear",
+    "color": "#8a8a8a"
+   }
+  },
+  {
+   "key": "lance_cuivre",
+   "kind": "weapon",
+   "stack": 1,
+   "tool": {
+    "type": "lance",
+    "tier": "cuivre",
+    "level": 1,
+    "durability": 190,
+    "speed": 1,
+    "damage": 5.5,
+    "attackSpeed": 0.9,
+    "reach": 1.5
+   },
+   "icon": {
+    "shape": "spear",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "lance_fer",
+   "kind": "weapon",
+   "stack": 1,
+   "tool": {
+    "type": "lance",
+    "tier": "fer",
+    "level": 2,
+    "durability": 250,
+    "speed": 1,
+    "damage": 6.5,
+    "attackSpeed": 0.9,
+    "reach": 1.5
+   },
+   "icon": {
+    "shape": "spear",
+    "color": "#d8d8d8"
+   }
+  },
+  {
+   "key": "lance_or",
+   "kind": "weapon",
+   "stack": 1,
+   "tool": {
+    "type": "lance",
+    "tier": "or",
+    "level": 0,
+    "durability": 32,
+    "speed": 1,
+    "damage": 4.5,
+    "attackSpeed": 0.9,
+    "reach": 1.5
+   },
+   "icon": {
+    "shape": "spear",
+    "color": "#f2cf3a"
+   }
+  },
+  {
+   "key": "lance_diamant",
+   "kind": "weapon",
+   "stack": 1,
+   "tool": {
+    "type": "lance",
+    "tier": "diamant",
+    "level": 3,
+    "durability": 1561,
+    "speed": 1,
+    "damage": 7.5,
+    "attackSpeed": 0.9,
+    "reach": 1.5
+   },
+   "icon": {
+    "shape": "spear",
+    "color": "#5ae0d8"
+   }
+  },
+  {
+   "key": "casque_cuivre",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "head",
+    "defense": 2,
+    "toughness": 0,
+    "durability": 121
+   },
+   "icon": {
+    "shape": "casque",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "plastron_cuivre",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "chest",
+    "defense": 4,
+    "toughness": 0,
+    "durability": 176
+   },
+   "icon": {
+    "shape": "plastron",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "jambieres_cuivre",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "legs",
+    "defense": 3,
+    "toughness": 0,
+    "durability": 165
+   },
+   "icon": {
+    "shape": "jambieres",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "bottes_cuivre",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "feet",
+    "defense": 1,
+    "toughness": 0,
+    "durability": 143
+   },
+   "icon": {
+    "shape": "bottes",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "casque_mailles",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "head",
+    "defense": 2,
+    "toughness": 0,
+    "durability": 165
+   },
+   "icon": {
+    "shape": "casque",
+    "color": "#a8acb0"
+   }
+  },
+  {
+   "key": "plastron_mailles",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "chest",
+    "defense": 5,
+    "toughness": 0,
+    "durability": 240
+   },
+   "icon": {
+    "shape": "plastron",
+    "color": "#a8acb0"
+   }
+  },
+  {
+   "key": "jambieres_mailles",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "legs",
+    "defense": 4,
+    "toughness": 0,
+    "durability": 225
+   },
+   "icon": {
+    "shape": "jambieres",
+    "color": "#a8acb0"
+   }
+  },
+  {
+   "key": "bottes_mailles",
+   "kind": "armor",
+   "stack": 1,
+   "armor": {
+    "slot": "feet",
+    "defense": 1,
+    "toughness": 0,
+    "durability": 195
+   },
+   "icon": {
+    "shape": "bottes",
+    "color": "#a8acb0"
+   }
+  },
+  {
+   "key": "pepite_fer",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "nugget",
+    "color": "#d8d8d8"
+   }
+  },
+  {
+   "key": "pepite_cuivre",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "nugget",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "anneaux_fer",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "string",
+    "color": "#b8bcc0"
+   }
+  },
+  {
+   "key": "fer_brut",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#d8af93"
+   }
+  },
+  {
+   "key": "or_brut",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#f2c83a"
+   }
+  },
+  {
+   "key": "cuivre_brut",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "lump",
+    "color": "#c8714a"
+   }
+  },
+  {
+   "key": "eclat_amethyste",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "quartz",
+    "color": "#b88ae8"
+   }
+  },
+  {
+   "key": "alveole_miel",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "honeycomb",
+    "color": "#e59a28"
+   }
+  },
+  {
+   "key": "feves_cacao",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "seeds",
+    "color": "#7a4a2a"
+   }
+  },
+  {
+   "key": "cookie",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 2,
+    "saturation": 0.4
+   },
+   "icon": {
+    "shape": "cookie",
+    "color": "#c8884a"
+   }
+  },
+  {
+   "key": "gateau",
+   "kind": "food",
+   "stack": 1,
+   "food": {
+    "hunger": 14,
+    "saturation": 2.8
+   },
+   "icon": {
+    "shape": "cake",
+    "color": "#f4ece0"
+   }
+  },
+  {
+   "key": "pomme_doree",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 4,
+    "saturation": 9.6,
+    "alwaysEdible": true,
+    "effect": {
+     "type": "regeneration",
+     "seconds": 5,
+     "chance": 1
+    }
+   },
+   "icon": {
+    "shape": "apple",
+    "color": "#f4c84a"
+   }
+  },
+  {
+   "key": "algue_sechee",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 1,
+    "saturation": 0.6
+   },
+   "icon": {
+    "shape": "leather",
+    "color": "#3a5a2a"
+   }
+  },
+  {
+   "key": "ragout_lapin",
+   "kind": "food",
+   "stack": 1,
+   "food": {
+    "hunger": 10,
+    "saturation": 12,
+    "returns": "bol"
+   },
+   "icon": {
+    "shape": "bowl",
+    "color": "#a8703a"
+   }
+  },
+  {
+   "key": "fiole_miel",
+   "kind": "food",
+   "stack": 16,
+   "food": {
+    "hunger": 6,
+    "saturation": 1.2,
+    "returns": "fiole",
+    "alwaysEdible": true
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#f3a72c"
+   }
+  },
+  {
+   "key": "pomme_de_terre_empoisonnee",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 2,
+    "saturation": 1.2,
+    "effect": {
+     "type": "poison",
+     "seconds": 5,
+     "chance": 0.6
+    }
+   },
+   "icon": {
+    "shape": "potato",
+    "color": "#a8b84a"
+   }
+  },
+  {
+   "key": "seau_lait",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "clears": true,
+    "returns": "seau"
+   },
+   "icon": {
+    "shape": "bucket",
+    "color": "#f4f4ee"
+   }
+  },
+  {
+   "key": "boussole",
+   "kind": "gadget",
+   "stack": 1,
+   "icon": {
+    "shape": "compass",
+    "color": "#d8d8d8"
+   }
+  },
+  {
+   "key": "montre",
+   "kind": "gadget",
+   "stack": 1,
+   "icon": {
+    "shape": "clock",
+    "color": "#f2cf3a"
+   }
+  },
+  {
+   "key": "longue_vue",
+   "kind": "gadget",
+   "stack": 1,
+   "zoom": 0.25,
+   "icon": {
+    "shape": "spyglass",
+    "color": "#d77a4e"
+   }
+  },
+  {
+   "key": "bouclier",
+   "kind": "shield",
+   "stack": 1,
+   "tool": {
+    "type": "bouclier",
+    "durability": 336
+   },
+   "icon": {
+    "shape": "shield",
+    "color": "#a0783c"
+   }
   }
  ]
 }

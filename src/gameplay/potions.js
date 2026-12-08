@@ -83,7 +83,9 @@ export function drinkPotion(vitals, id) {
   const p = getItem(id)?.potion;
   const e = p?.effect;
   if (e) vitals.addEffect(e.type, e.seconds ?? 0, { amount: e.amount });
-  return { id: 'fiole', count: 1 };
+  // Seau de lait : chasse tous les effets (poison compris) et rend le seau.
+  if (p?.clears) vitals.effects = [];
+  return { id: p?.returns ?? 'fiole', count: 1 };
 }
 
 /** Effets connus : nom affiché et couleur (HUD). */

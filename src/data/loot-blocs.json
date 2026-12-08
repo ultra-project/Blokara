@@ -36,8 +36,9 @@
   "glace_bleue": [],
   "cristal_amethyste": [
    {
-    "id": "bloc_amethyste",
-    "chance": 0.25
+    "id": "eclat_amethyste",
+    "min": 2,
+    "max": 4
    }
   ],
   "bloc_champignon_brun": [
@@ -102,6 +103,36 @@
     "id": "bloc_corail_corne_mort"
    }
   ],
-  "corail_corne": []
+  "corail_corne": [],
+  "minerai_fer": [
+   {
+    "id": "fer_brut"
+   }
+  ],
+  "minerai_fer_ardoisombre": [
+   {
+    "id": "fer_brut"
+   }
+  ],
+  "minerai_or": [
+   {
+    "id": "or_brut"
+   }
+  ],
+  "minerai_or_ardoisombre": [
+   {
+    "id": "or_brut"
+   }
+  ],
+  "minerai_cuivre": [
+   {
+    "id": "cuivre_brut"
+   }
+  ],
+  "minerai_cuivre_ardoisombre": [
+   {
+    "id": "cuivre_brut"
+   }
+  ]
  }
 }
