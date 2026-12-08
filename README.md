@@ -4,7 +4,16 @@ Jeu sandbox voxel (référence fonctionnelle : Minecraft Java 1.21, noms et cont
 avec [Three.js](https://threejs.org/) et [Vite](https://vite.dev/). Le cahier des charges complet et la liste
 des blocs sont la référence : ce dépôt avance jalon par jalon (§13.3).
 
+## Jouer en ligne
+
+**https://ultra-project.github.io/Blokara/** (aucune installation, les mondes sont sauvegardés dans le navigateur).
+
+Le site est republié automatiquement (workflow `.github/workflows/pages.yml`) à chaque fusion sur la branche
+principale, après les tests. Les paramètres d'URL ci-dessous marchent aussi en ligne, par exemple
+`https://ultra-project.github.io/Blokara/?seed=1234`.
+
 ## Lancer
+
 
 ```bash
 npm install

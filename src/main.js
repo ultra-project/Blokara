@@ -518,6 +518,7 @@ window.addEventListener('pagehide', () => save('pagehide'));
 const clock = new THREE.Clock();
 let elapsed = 0;
 let fps = 0, frames = 0, fpsTimer = 0;
+let lastLoadingRender = -1;
 
 function frame() {
   const dt = clock.getDelta();
@@ -532,6 +533,9 @@ function frame() {
   }
   view.update(dt, elapsed);
   blockEntities.tick(dt);
+  // Pendant un chargement (écran titre ou arrivée dans une dimension), les workers sont relancés
+  // dès qu'ils rendent un résultat, sans attendre l'image suivante.
+  world.setEager(readyTime === null || !!arrival);
   world.update(player.position);
   cycle.update(dt, player.position);
   if (dimension.fixedDay) {
@@ -586,8 +590,14 @@ function frame() {
   tutorial.update(dt);
   hud.update();
   screen.update();
-  postfx.render(elapsed, player.headInWater || player.headInLava);
-  view.renderHand(readyTime !== null && !title.isOpen && !document.body.classList.contains('no-hud'));
+  // Pendant la génération du point d'apparition, l'image de fond est rendue au plus 2 fois par
+  // seconde : le temps ainsi libéré va au chargement des chunks (gros gain sur les petites machines).
+  const loading = readyTime === null || !!arrival;
+  if (!loading || elapsed - lastLoadingRender >= 0.5) {
+    lastLoadingRender = elapsed;
+    postfx.render(elapsed, player.headInWater || player.headInLava);
+    view.renderHand(readyTime !== null && !title.isOpen && !document.body.classList.contains('no-hud'));
+  }
   hud.updateDebug(debugLines());
   requestAnimationFrame(frame);
 }

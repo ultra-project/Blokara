@@ -226,6 +226,32 @@ export class World {
         this.urgent.add(chunk);
       }
     }
+    this.dispatch();
+  }
+
+  /**
+   * Mode « chargement » : tant qu'il est actif, chaque résultat de worker relance aussitôt la file
+   * (raccord de lumière + nouveaux travaux) sans attendre l'image suivante. Le remplissage du monde ne
+   * dépend alors plus du nombre d'images par seconde, souvent bas pendant le chargement.
+   */
+  setEager(on) {
+    this.eager = on;
+    if (on) this.kick();
+  }
+
+  kick() {
+    if (!this.eager || this.kickQueued || !this.center) return;
+    this.kickQueued = true;
+    setTimeout(() => {
+      this.kickQueued = false;
+      if (!this.eager) return;
+      this.stitchPending();
+      this.dispatch();
+    }, 0);
+  }
+
+  /** Envoie aux workers les chunks à générer et à mailler, du plus urgent au plus lointain. */
+  dispatch() {
     // Priorité aux chunks modifiés par le joueur.
     for (const chunk of this.urgent) {
       if (!chunk.ready || this.tryMesh(chunk) || !this.chunks.has(this.key(chunk.cx, chunk.cz))) this.urgent.delete(chunk);
@@ -281,6 +307,7 @@ export class World {
     chunk.setData(data, light);
     this.invalidateChunkCache();
     this.toStitch.push(chunk);
+    this.kick();
     this.simulation.onChunkReady(chunk);
     if (pendingEdit) {
       chunk.modified = true;
@@ -322,6 +349,7 @@ export class World {
       chunk.applyMesh(mesh, this.materials);
       chunk.meshedVersion = version;
       if (!chunk.group.parent) this.scene.add(chunk.group);
+      this.kick();
     });
     return true;
   }
