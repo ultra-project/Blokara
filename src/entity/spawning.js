@@ -61,6 +61,8 @@ const SPAWN_GROUND = {
   lucine: keys('bloc_herbe', 'podzol', 'boue', 'bloc_mousse', 'mycelium'),
   tatou: keys('sable_rouge', 'terre_cuite', 'bloc_herbe', 'sable'),
   grenouille: keys('bloc_herbe', 'boue', 'argile', 'sable'),
+  crabe: keys('sable', 'gravier', 'argile'),
+  phoque: keys('glace', 'glace_compactee', 'bloc_neige', 'sable', 'gravier', 'pierre'),
 };
 
 /** Blocs sur lesquels l'espèce peut apparaître. */
@@ -120,10 +122,10 @@ const OPEN_HOSTILES = [...HOSTILES_SURFACE, ['brigand', 7]];
 const SWAMP_HOSTILES = [['zombie', 30], ['noye', 8], ['squelette', 22], ['araignee', 20], ['rampeur', 15], ['herboriste', 9], ...NIGHT];
 
 export const BIOME_SPAWNS = {
-  ocean: { passive: [], water: [['poisson', 4], ['calmar', 2], ['dauphin', 1]], hostile: SHORE_HOSTILES },
-  ocean_profond: { passive: [], water: [['poisson', 3], ['calmar', 3], ['dauphin', 2], ['baudroie', 1]], hostile: SHORE_HOSTILES },
-  ocean_gele: { passive: [['ours_polaire', 3], ['lapin', 1]], water: [['poisson', 3], ['calmar', 1]], hostile: COLD_HOSTILES },
-  plage: { passive: [['tortue', 1]], water: FISH, hostile: SHORE_HOSTILES },
+  ocean: { passive: [], water: [['poisson', 4], ['calmar', 2], ['dauphin', 1], ['raie', 0.6], ['meduse', 0.8], ['pieuvre', 0.6], ['hippocampe', 0.5], ['requin', 0.3], ['orque', 0.2]], hostile: SHORE_HOSTILES },
+  ocean_profond: { passive: [], water: [['poisson', 3], ['calmar', 3], ['dauphin', 2], ['baudroie', 1], ['baleine', 0.6], ['requin', 0.6], ['orque', 0.4], ['raie', 0.5], ['meduse', 0.8], ['beluga', 0.3]], hostile: SHORE_HOSTILES },
+  ocean_gele: { passive: [['ours_polaire', 3], ['phoque', 3], ['lapin', 1]], water: [['poisson', 3], ['calmar', 1], ['beluga', 2], ['orque', 0.4]], hostile: COLD_HOSTILES },
+  plage: { passive: [['tortue', 1], ['crabe', 2]], water: [...FISH, ['hippocampe', 0.6], ['pieuvre', 0.3]], hostile: SHORE_HOSTILES },
   riviere: { passive: [['grenouille', 1], ['canard', 1]], water: [['poisson', 1]], hostile: SHORE_HOSTILES },
   plaines: { passive: [...FARM, ['cheval', 1], ['ane', 0.5], ['abeille', 0.5], ['lapin', 1], ['papillon', 1], ['canard', 0.5], ['herisson', 0.5], ['fouisseur', 0.3]], hostile: OPEN_HOSTILES },
   plaines_fleuries: { passive: [...FARM, ['abeille', 3], ['cheval', 1], ['lapin', 3], ['papillon', 4]] },
@@ -195,7 +197,10 @@ export function herdSize(type) {
     case 'ours_polaire': case 'tortue': case 'renard': case 'herisson': case 'moussard': return [1, 2];
     case 'lapin': case 'perroquet': return [2, 3];
     case 'poisson': return [3, 5];
-    case 'calmar': return [1, 2];
+    case 'calmar': case 'pieuvre': case 'meduse': return [1, 2];
+    case 'beluga': case 'orque': case 'raie': case 'phoque': case 'crabe': return [1, 3];
+    case 'hippocampe': return [2, 3];
+    case 'baleine': case 'requin': return [1, 1];
     case 'chauve_souris': return [1, 3];
     case 'araignee': case 'rampeur': case 'slime': return [1, 2];
     case 'rodeur': case 'engoulevent': case 'herboriste': case 'brigand': case 'lucine': case 'fouisseur': return [1, 2];

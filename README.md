@@ -201,6 +201,23 @@ Données : `src/data/items.json`, `src/data/recipes-objets.json` ; tests : `test
 
 Code : `src/entity/species.js`, `src/entity/models.js` (gabarit `quadAnimal`) ; tests : `tests/faune.test.js`.
 
+### Faune marine
+
+| Animal | Où | Particularité |
+| --- | --- | --- |
+| Béluga | Océans gelés, océans profonds | Baleine blanche au front bombé, siffle et gazouille |
+| Orque | Océans, océans gelés | Paisible, rapide |
+| Baleine à bosse | Océans profonds | Géante (80 PV), long chant grave |
+| Requin | Océans | Mord le joueur qui nage près de lui |
+| Raie manta | Océans | Ailes qui battent lentement |
+| Méduse | Océans | Luit, pique (poison) qui la frôle |
+| Pieuvre | Océans, plages | Lâche de l'encre |
+| Hippocampe (3 couleurs) | Plages, océans | Minuscule, dressé |
+| Crabe | Plages (sable, gravier) | Amphibie, farouche |
+| Phoque | Océans gelés | Amphibie, se reproduit avec de la morue crue |
+
+Code : `src/entity/species.js`, `src/entity/models.js`, `src/entity/ai-inventees.js` (`StingGoal`) ; tests : `tests/faune-marine.test.js`.
+
 ## Blocs inventés
 
 À la place de blocs propres à d'autres jeux, des blocs originaux qui jouent un rôle proche :

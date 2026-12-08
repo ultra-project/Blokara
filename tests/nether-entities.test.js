@@ -82,7 +82,7 @@ const GOLD_HELMET = { slots: [{ id: 'casque_or', count: 1 }, null, null, null] }
 test('Fournaise : chaque créature s\'instancie, avec un modèle animable et un nom', () => {
   const expected = ['groinard', 'groinard_zombifie', 'sanglier_ardent', 'flambeur', 'squelette_fletri', 'cube_magma', 'spectre', 'arpenteur'];
   assert.deepEqual([...NETHER_TYPES].sort(), [...expected].sort());
-  assert.equal(SURFACE_TYPES.length, 48);
+  assert.equal(SURFACE_TYPES.length, 58);
   const hp = { groinard: 16, groinard_zombifie: 20, sanglier_ardent: 40, flambeur: 20, squelette_fletri: 20, cube_magma: 16, spectre: 10, arpenteur: 20 };
   const { entities } = makeManager(makeWorld(), { mode: 'creatif' });
   for (const type of NETHER_TYPES) {

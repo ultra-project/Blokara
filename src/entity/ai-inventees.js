@@ -172,3 +172,22 @@ export class LurkGoal extends SwimGoal {
     }
   }
 }
+
+/**
+ * Méduse : elle dérive lentement (nage ordinaire) et pique le nageur qui la frôle ; le poison vient de
+ * `poisons` (appliqué par hurtPlayer). Elle ne poursuit personne.
+ */
+export class StingGoal extends SwimGoal {
+  tick() {
+    super.tick();
+    const m = this.mob, pl = m.ctx.player;
+    if (!pl || pl.dead || pl.mode !== 'survie' || !pl.inWater || m.attackCooldown > 0) return;
+    const t = { x: pl.position.x, y: pl.position.y + 0.6, z: pl.position.z };
+    const { dx, dy, dz } = offset(m, t);
+    if (Math.hypot(dx, dy, dz) < 1.1) {
+      m.attackCooldown = m.spec.attackInterval;
+      m.attackAnim = 1;
+      m.ctx.hurtTarget(m, pl, m.spec.melee, dx, dz);
+    }
+  }
+}

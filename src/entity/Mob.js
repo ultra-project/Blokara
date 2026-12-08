@@ -12,7 +12,7 @@ import {
   ExplodeGoal, SlimeGoal, SwimGoal, FlyGoal, BarterGoal, HoverGoal, GhastGoal, StriderGoal,
   CounselGoal, FollowPartnerGoal, PaperGoal,
 } from './ai.js';
-import { SwoopGoal, LucineGoal, LurkGoal } from './ai-inventees.js';
+import { SwoopGoal, LucineGoal, LurkGoal, StingGoal } from './ai-inventees.js';
 import { BLOCK } from '../world/blocks.js';
 import { events } from '../events.js';
 import { MIN_Y } from '../world/constants.js';
@@ -49,6 +49,7 @@ function buildGoals(m) {
   if (s.swoops) return [new SwoopGoal(m)];
   if (s.collects) return [new LucineGoal(m)];
   if (s.lurks) return [new LurkGoal(m)];
+  if (s.stings) return [new StingGoal(m)];
   if (s.guard) {
     const goals = [s.ranged ? new RangedGoal(m) : new MeleeGoal(m), new WanderGoal(m), ...look()];
     if (s.patrols) goals.push(new FollowPartnerGoal(m));
