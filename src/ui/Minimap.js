@@ -1,4 +1,4 @@
-// Minicarte en haut à droite : le terrain vu du dessus autour du joueur, qui tourne avec lui (ce qui
+// Minicarte carrée en haut à droite : le terrain vu du dessus autour du joueur, qui tourne avec lui (ce qui
 // est devant toi est toujours en haut). Le « N » sur le bord indique le nord, les points montrent les
 // créatures proches (rouge = hostile). Touche M : taille normale ↔ agrandie ; option pour la masquer.
 //
@@ -172,9 +172,6 @@ export class Minimap {
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, w, w);
     ctx.save();
-    ctx.beginPath();
-    ctx.arc(w / 2, w / 2, w / 2, 0, Math.PI * 2);
-    ctx.clip();
     ctx.fillStyle = `rgb(${AIR_COLOR.join(',')})`;
     ctx.fillRect(0, 0, w, w);
     ctx.imageSmoothingEnabled = false;
@@ -200,7 +197,7 @@ export class Minimap {
       if (m.dead || m.removed) continue;
       const q = m.position;
       const dx = q.x - p.x, dz = q.z - p.z;
-      if (dx * dx + dz * dz > radius * radius) continue;
+      if (dx * dx + dz * dz > 2 * radius * radius) continue; // coins du carré compris
       ctx.beginPath();
       ctx.arc(q.x, q.z, dot, 0, Math.PI * 2);
       ctx.fillStyle = m.hostile ? '#ff4d5e' : '#ffffff';
@@ -227,8 +224,10 @@ export class Minimap {
     ctx.restore();
 
     // « N » sur le bord, du côté du nord (−Z) une fois la carte tournée.
-    const r = px / 2 - 2;
-    this.northEl.style.transform = `translate(${Math.sin(yaw) * r}px, ${-Math.cos(yaw) * r}px)`;
+    // Sur le bord du carré : on prolonge la direction du nord jusqu'au côté le plus proche.
+    const sx = Math.sin(yaw), sy = -Math.cos(yaw);
+    const r = (px / 2 - 2) / Math.max(Math.abs(sx), Math.abs(sy));
+    this.northEl.style.transform = `translate(${sx * r}px, ${sy * r}px)`;
     if ((this.frame = (this.frame ?? 0) + 1) % 120 === 0) this.prune(pcx, pcz, reach + 4);
   }
 }
