@@ -2007,6 +2007,253 @@ function dauphin() {
   };
 }
 
+// --- Faune marine (chantier « animaux marins ») ----------------------------------------------------
+
+/** Béluga : baleine blanche au front bombé (le « melon »), sans aileron, petit bec et sourire. */
+function beluga() {
+  const white = rgb(0xeef2f0), shade = rgb(0xd2dcdc), crease = rgb(0xbcc8ca), dark = rgb(0x1a2024);
+  const skin = (p) => (p.my < 0.24 ? shade : vnoise(p.mx * 6, p.my * 6, p.mz * 6, 1301) > 0.7 ? crease : white);
+  return {
+    kind: 'fish', density: 14,
+    parts: [
+      { name: 'body', size: [0.56, 0.5, 1.0], pivot: [0, 0.42, 0], paint: skin },
+      {
+        name: 'head', size: [0.48, 0.44, 0.3], pivot: [0, 0.42, 0.62],
+        paint: (p) => {
+          if ((p.face === 'px' || p.face === 'nx') && p.j === Math.floor(p.H / 2) && p.z > 0) return dark; // petits yeux sur les côtés
+          return skin(p);
+        },
+      },
+      { name: 'melon', parent: 'head', size: [0.4, 0.2, 0.16], pivot: [0, 0.14, 0.2], paint: () => white },
+      {
+        name: 'snout', parent: 'head', size: [0.22, 0.1, 0.12], pivot: [0, -0.12, 0.2],
+        paint: (p) => ((p.face === 'px' || p.face === 'nx') && p.j === p.H - 1 ? crease : white), // le sourire
+      },
+      { name: 'tail', size: [0.22, 0.2, 0.5], pivot: [0, 0.44, -0.5], center: [0, 0, -0.25], paint: skin },
+      { name: 'fluke', parent: 'tail', size: [0.62, 0.04, 0.18], pivot: [0, 0, -0.5], paint: () => shade },
+      { name: 'ridge', size: [0.08, 0.05, 0.42], pivot: [0, 0.68, -0.12], paint: () => crease }, // crête dorsale (pas d'aileron)
+      { name: 'finL', geo: 'fin', size: [0.26, 0.04, 0.16], pivot: [0.28, 0.24, 0.3], center: [0.12, 0, 0], paint: () => shade },
+      { name: 'finR', geo: 'fin', size: [0.26, 0.04, 0.16], pivot: [-0.28, 0.24, 0.3], center: [-0.12, 0, 0] },
+    ],
+  };
+}
+
+/** Orque : dos noir, ventre blanc, tache blanche derrière l'œil, selle grise et grand aileron droit. */
+function orque() {
+  const black = rgb(0x141618), white = rgb(0xf2f2ee), grey = rgb(0x6a7074);
+  const skin = (p) => {
+    if (p.my < 0.32 && Math.abs(p.mx) < 0.3) return white;                     // ventre
+    if (p.my > 0.7 && p.mz < -0.1 && p.mz > -0.5) return grey;                // selle
+    return black;
+  };
+  return {
+    kind: 'fish', density: 10,
+    parts: [
+      { name: 'body', size: [0.7, 0.66, 1.5], pivot: [0, 0.5, 0], paint: skin },
+      {
+        name: 'head', size: [0.6, 0.54, 0.44], pivot: [0, 0.48, 0.96],
+        paint: (p) => {
+          const side = p.face === 'px' || p.face === 'nx';
+          if (side && p.my > 0.56 && p.my < 0.68 && p.z < 0.06) return white;   // tache blanche
+          if (side && p.my > 0.46 && p.my < 0.52 && p.z > 0.06 && p.z < 0.16) return rgb(0x050505);
+          return p.my < 0.34 ? white : black;
+        },
+      },
+      { name: 'tail', size: [0.26, 0.24, 0.62], pivot: [0, 0.54, -0.74], center: [0, 0, -0.3], paint: skin },
+      { name: 'fluke', parent: 'tail', size: [0.92, 0.06, 0.26], pivot: [0, 0, -0.62], paint: (p) => (p.face === 'ny' ? white : black) },
+      { name: 'dorsal', size: [0.08, 0.62, 0.3], pivot: [0, 0.82, 0.0], center: [0, 0.3, 0], rot: [-0.12, 0, 0], paint: () => black },
+      { name: 'finL', geo: 'fin', size: [0.42, 0.06, 0.26], pivot: [0.34, 0.24, 0.44], center: [0.2, 0, 0], paint: () => black },
+      { name: 'finR', geo: 'fin', size: [0.42, 0.06, 0.26], pivot: [-0.34, 0.24, 0.44], center: [-0.2, 0, 0] },
+    ],
+  };
+}
+
+/** Baleine à bosse : géante gris-bleu au ventre sillonné, très longues nageoires pectorales blanches. */
+function baleine() {
+  const back = rgb(0x3a4654), backDark = rgb(0x2a323c), belly = rgb(0xd8dcd8), groove = rgb(0x9aa2a4), barnacle = rgb(0xc8c2b4);
+  const skin = (p) => {
+    if (p.my < 0.5) return Math.round(p.mx * 10) % 2 === 0 ? groove : belly;   // sillons ventraux
+    if (hash(p.i, p.j, p.face.charCodeAt(1), 1311) > 0.94) return barnacle;      // balanes
+    return vnoise(p.mx * 3, p.my * 3, p.mz * 3, 1313) > 0.6 ? backDark : back;
+  };
+  return {
+    kind: 'fish', density: 6,
+    parts: [
+      { name: 'body', size: [1.5, 1.2, 2.8], pivot: [0, 0.82, 0], paint: skin },
+      {
+        name: 'head', size: [1.3, 1.0, 1.0], pivot: [0, 0.74, 1.8],
+        paint: (p) => ((p.face === 'px' || p.face === 'nx') && p.j === 4 && p.z < -0.2 ? rgb(0x0c0c10) : skin(p)),
+      },
+      { name: 'jaw', parent: 'head', size: [1.2, 0.26, 0.9], pivot: [0, -0.5, 0.02], paint: (p) => (p.face === 'py' ? back : groove) },
+      { name: 'tail', size: [0.6, 0.56, 1.5], pivot: [0, 0.9, -1.3], center: [0, 0, -0.75], paint: skin },
+      { name: 'fluke', parent: 'tail', size: [2.2, 0.12, 0.7], pivot: [0, 0, -1.5], paint: (p) => (p.face === 'ny' ? belly : backDark) },
+      { name: 'hump', size: [0.2, 0.24, 0.5], pivot: [0, 1.5, -0.7], paint: () => backDark },
+      { name: 'finL', geo: 'fin', size: [1.6, 0.1, 0.42], pivot: [0.7, 0.5, 0.9], center: [0.8, 0, 0], rot: [0, -0.3, 0], paint: (p) => (hash(p.i, p.j, 0, 1317) > 0.9 ? groove : belly) },
+      { name: 'finR', geo: 'fin', size: [1.6, 0.1, 0.42], pivot: [-0.7, 0.5, 0.9], center: [-0.8, 0, 0], rot: [0, 0.3, 0] },
+    ],
+  };
+}
+
+/** Requin : gris dessus, blanc dessous, aileron triangulaire, queue haute et rangée de dents. */
+function requin() {
+  const grey = rgb(0x6a7680), greyDark = rgb(0x4e5862), white = rgb(0xe8eaea), tooth = rgb(0xf8f8f0);
+  const skin = (p) => (p.my < 0.3 ? white : grey);
+  return {
+    kind: 'fish', density: 16,
+    parts: [
+      { name: 'body', size: [0.46, 0.44, 1.1], pivot: [0, 0.4, 0], paint: skin },
+      {
+        name: 'head', size: [0.42, 0.36, 0.42], pivot: [0, 0.4, 0.74],
+        paint: (p) => {
+          if ((p.face === 'px' || p.face === 'nx') && p.j === 2 && p.z > 0.05) return rgb(0x060606);
+          if (p.face === 'pz' && p.j === p.H - 2) return p.i % 2 === 0 ? tooth : rgb(0x3a1818); // gueule
+          return skin(p);
+        },
+      },
+      { name: 'tail', size: [0.12, 0.18, 0.46], pivot: [0, 0.42, -0.55], center: [0, 0, -0.22], paint: () => grey },
+      { name: 'caudal', parent: 'tail', size: [0.06, 0.64, 0.2], pivot: [0, 0.08, -0.44], rot: [0.35, 0, 0], paint: () => greyDark },
+      { name: 'dorsal', size: [0.06, 0.4, 0.28], pivot: [0, 0.6, 0.05], center: [0, 0.18, -0.04], rot: [-0.25, 0, 0], paint: () => greyDark },
+      { name: 'finL', geo: 'fin', size: [0.34, 0.04, 0.2], pivot: [0.22, 0.24, 0.3], center: [0.16, 0, 0], rot: [0, -0.3, -0.25], paint: () => greyDark },
+      { name: 'finR', geo: 'fin', size: [0.34, 0.04, 0.2], pivot: [-0.22, 0.24, 0.3], center: [-0.16, 0, 0], rot: [0, 0.3, 0.25] },
+    ],
+  };
+}
+
+/** Raie manta : grand losange plat noir dessus, blanc dessous ; les ailes battent lentement. */
+function raie() {
+  const top = rgb(0x24282e), shoulder = rgb(0xdcdcd4), under = rgb(0xf0f0ea);
+  const back = (p) => (p.face === 'ny' ? under : p.face === 'py' && Math.abs(p.mx) > 0.18 && p.mz > 0.1 && p.mz < 0.3 ? shoulder : top);
+  return {
+    kind: 'fish', density: 16,
+    parts: [
+      { name: 'body', size: [0.56, 0.16, 0.8], pivot: [0, 0.2, 0], paint: back },
+      { name: 'hornL', geo: 'horn', size: [0.08, 0.1, 0.2], pivot: [0.2, 0.2, 0.46], paint: () => top },
+      { name: 'hornR', geo: 'horn', size: [0.08, 0.1, 0.2], pivot: [-0.2, 0.2, 0.46] },
+      { name: 'tail', size: [0.04, 0.04, 0.8], pivot: [0, 0.2, -0.4], center: [0, 0, -0.4], paint: () => top },
+      { name: 'finL', geo: 'fin', size: [0.7, 0.06, 0.5], pivot: [0.28, 0.2, -0.02], center: [0.35, 0, 0], paint: back },
+      { name: 'finR', geo: 'fin', size: [0.7, 0.06, 0.5], pivot: [-0.28, 0.2, -0.02], center: [-0.35, 0, 0] },
+    ],
+  };
+}
+
+/** Méduse : cloche translucide qui luit doucement, cœur rose et huit longs filaments. */
+function meduse() {
+  const bell = glow(0x88b0f0, 0.6), rim = glow(0xc880e0, 0.7), core = glow(0xe05a9a, 0.75), thread = rgb(0xc8b0e8);
+  const parts = [
+    { name: 'core', size: [0.26, 0.16, 0.26], pivot: [0, 0.62, 0], paint: () => core },
+    { name: 'body', size: [0.56, 0.34, 0.56], pivot: [0, 0.66, 0], shell: true, paint: (p) => (p.my < 0.52 ? rim : bell) },
+  ];
+  for (let k = 0; k < 8; k++) {
+    const a = (k / 8) * Math.PI * 2;
+    const part = { name: `t${k}`, geo: 'tentacle', size: [0.03, 0.5, 0.03], pivot: [Math.sin(a) * 0.2, 0.5, Math.cos(a) * 0.2], center: [0, -0.25, 0], rot: [0.1, a + Math.PI, 0] };
+    if (k === 0) part.paint = (p) => (p.y < -0.18 ? rim : thread);
+    parts.push(part);
+  }
+  return { kind: 'squid', density: 24, parts };
+}
+
+/** Pieuvre : manteau rouge orangé tacheté, gros yeux dorés, huit bras aux ventouses claires. */
+function pieuvre() {
+  const red = rgb(0xc8502e), redDark = rgb(0x9a3a22), sucker = rgb(0xf0c8a8), gold = rgb(0xe8c040);
+  const skin = (p) => (vnoise(p.mx * 10, p.my * 10, p.mz * 10, 1321) > 0.62 ? redDark : red);
+  const parts = [
+    {
+      name: 'body', size: [0.44, 0.48, 0.48], pivot: [0, 0.56, -0.04], rot: [-0.3, 0, 0],
+      paint: (p) => {
+        if ((p.face === 'px' || p.face === 'nx') && p.my < 0.48 && p.my > 0.4 && p.z > 0.04 && p.z < 0.18) {
+          return p.my < 0.43 ? rgb(0x101010) : gold;
+        }
+        return skin(p);
+      },
+    },
+  ];
+  for (let k = 0; k < 8; k++) {
+    const a = (k / 8) * Math.PI * 2;
+    const part = { name: `t${k}`, geo: 'tentacle', size: [0.07, 0.4, 0.07], pivot: [Math.sin(a) * 0.14, 0.3, Math.cos(a) * 0.14], center: [0, -0.2, 0], rot: [0.5, a + Math.PI, 0] };
+    if (k === 0) part.paint = (p) => (p.face === 'pz' && p.j % 2 === 0 ? sucker : skin(p));
+    parts.push(part);
+  }
+  return { kind: 'squid', density: 22, parts };
+}
+
+const SEAHORSE_COLORS = { jaune: [0xe8c030, 0xb08a20], orange: [0xe8782a, 0xb05420], corail: [0xe86070, 0xa83a4a] };
+
+/** Hippocampe : petit cheval de mer dressé, museau en tube, queue enroulée sous lui. */
+function hippocampe(key = 'jaune') {
+  const [a, b] = SEAHORSE_COLORS[key] ?? SEAHORSE_COLORS.jaune;
+  const main = rgb(a), dark = rgb(b), fin = mix(rgb(a), [255, 255, 255], 0.4);
+  const rings = (p) => (Math.round(p.my * 40) % 3 === 0 ? dark : main);
+  return {
+    kind: 'fish', density: 40,
+    parts: [
+      { name: 'body', size: [0.1, 0.24, 0.14], pivot: [0, 0.32, 0], rot: [0.15, 0, 0], paint: rings },
+      {
+        name: 'head', size: [0.1, 0.1, 0.12], pivot: [0, 0.48, 0.03], center: [0, 0, 0.02],
+        paint: (p) => ((p.face === 'px' || p.face === 'nx') && p.j === 1 && p.z > 0 ? rgb(0x101010) : main),
+      },
+      { name: 'snout', parent: 'head', size: [0.04, 0.04, 0.1], pivot: [0, -0.02, 0.1], paint: () => dark },
+      { name: 'crown', parent: 'head', size: [0.04, 0.06, 0.04], pivot: [0, 0.07, -0.02], paint: () => dark },
+      { name: 'tail', size: [0.06, 0.18, 0.06], pivot: [0, 0.2, -0.02], center: [0, -0.09, 0], rot: [-0.3, 0, 0], paint: rings },
+      { name: 'curl', parent: 'tail', size: [0.05, 0.05, 0.1], pivot: [0, -0.18, -0.03], paint: () => dark },
+      { name: 'dorsal', size: [0.02, 0.08, 0.06], pivot: [0, 0.3, -0.08], paint: () => fin },
+      { name: 'finL', geo: 'fin', size: [0.04, 0.03, 0.04], pivot: [0.05, 0.42, 0.02], center: [0.02, 0, 0], paint: () => fin },
+      { name: 'finR', geo: 'fin', size: [0.04, 0.03, 0.04], pivot: [-0.05, 0.42, 0.02], center: [-0.02, 0, 0] },
+    ],
+  };
+}
+
+/** Crabe : carapace rouge large et plate, yeux sur pédoncules, deux pinces et huit pattes. */
+function crabe() {
+  const shell = rgb(0xc83a28), shellDark = rgb(0x8a2618), belly = rgb(0xe8c8a0), claw = rgb(0xd84a30), tip = rgb(0x2a1a14);
+  const carapace = (p) => (p.face === 'ny' ? belly : vnoise(p.mx * 14, 1, p.mz * 14, 1331) > 0.68 ? shellDark : shell);
+  const parts = [
+    { name: 'body', size: [0.5, 0.16, 0.36], pivot: [0, 0.22, 0], paint: carapace },
+    { name: 'head', size: [0.2, 0.04, 0.04], pivot: [0, 0.26, 0.18], paint: () => shellDark },
+    { name: 'stalkL', parent: 'head', geo: 'stalk', size: [0.03, 0.1, 0.03], pivot: [0.06, 0.05, 0], center: [0, 0.03, 0], paint: (p) => (p.y > 0.03 ? tip : shell) },
+    { name: 'stalkR', parent: 'head', geo: 'stalk', size: [0.03, 0.1, 0.03], pivot: [-0.06, 0.05, 0] , center: [0, 0.03, 0] },
+    { name: 'fangL', geo: 'claw', size: [0.14, 0.1, 0.18], pivot: [0.22, 0.2, 0.24], center: [0.02, 0, 0.06], rot: [0, -0.35, 0], paint: (p) => (p.z > 0.1 ? tip : claw) },
+    { name: 'fangR', geo: 'claw', size: [0.14, 0.1, 0.18], pivot: [-0.22, 0.2, 0.24], center: [-0.02, 0, 0.06], rot: [0, 0.35, 0] },
+  ];
+  const spread = [-0.6, -0.2, 0.2, 0.6], zs = [0.1, 0.03, -0.04, -0.11];
+  for (let k = 0; k < 8; k++) {
+    const s = k < 4 ? 1 : -1, n = k % 4;
+    const upper = { name: `leg${k}`, geo: k < 4 ? 'legUp' : 'legUpR', size: [0.16, 0.035, 0.035], pivot: [s * 0.22, 0.2, zs[n]], center: [s * 0.08, 0, 0], rot: [0, s * spread[n], s * 0.4] };
+    const lower = { name: `foot${k}`, parent: `leg${k}`, geo: k < 4 ? 'legLow' : 'legLowR', size: [0.2, 0.03, 0.03], pivot: [s * 0.16, 0, 0], center: [s * 0.1, 0, 0], rot: [0, 0, -s * 1.3] };
+    if (k === 0 || k === 4) { upper.paint = () => shell; lower.paint = (p) => (Math.abs(p.x) > 0.07 ? shellDark : shell); }
+    parts.push(upper, lower);
+  }
+  return { kind: 'spider', density: 32, legSwing: 0.5, parts };
+}
+
+/** Phoque : corps fuselé gris tacheté, grands yeux noirs, moustaches et nageoires. */
+function phoque() {
+  const grey = rgb(0x8a8e8c), spot = rgb(0x5a605e), belly = rgb(0xc8c8c0), black = rgb(0x0c0c0e), whisker = rgb(0xe8e8e0);
+  const coat = (p) => (p.my < 0.14 ? belly : vnoise(p.mx * 12, p.my * 12, p.mz * 12, 1341) > 0.66 ? spot : grey);
+  const flipper = () => spot;
+  return {
+    kind: 'turtle', density: 18,
+    parts: [
+      { name: 'body', size: [0.46, 0.38, 0.86], pivot: [0, 0.22, 0], paint: coat },
+      {
+        name: 'head', size: [0.3, 0.28, 0.28], pivot: [0, 0.3, 0.44], center: [0, 0.02, 0.06],
+        paint: (p) => {
+          if (p.face === 'pz') {
+            if (p.j === 1 && (p.i === 1 || p.i === p.W - 2)) return black;               // grands yeux
+            if (p.j === 3 && p.i > 1 && p.i < p.W - 2) return black;                     // truffe
+            if (p.j === 4 && (p.i === 0 || p.i === p.W - 1)) return whisker;             // moustaches
+          }
+          return coat(p);
+        },
+      },
+      { name: 'tailpiece', size: [0.3, 0.2, 0.24], pivot: [0, 0.14, -0.52], paint: coat },
+      { name: 'legFL', geo: 'flipF', size: [0.2, 0.04, 0.14], pivot: [0.24, 0.06, 0.24], center: [0.09, 0, 0], paint: flipper },
+      { name: 'legFR', geo: 'flipF', size: [0.2, 0.04, 0.14], pivot: [-0.24, 0.06, 0.24], center: [-0.09, 0, 0] },
+      { name: 'legBL', geo: 'flipB', size: [0.12, 0.04, 0.2], pivot: [0.08, 0.1, -0.66], center: [0.04, 0, -0.08], paint: flipper },
+      { name: 'legBR', geo: 'flipB', size: [0.12, 0.04, 0.2], pivot: [-0.08, 0.1, -0.66], center: [-0.04, 0, -0.08] },
+    ],
+  };
+}
+
 // --- Créatures inventées (chantier « créatures ») --------------------------------------------------
 
 /** Recolore toutes les pièces d'un modèle (les pixels lumineux, comme les yeux, gardent leur couleur). */
@@ -2346,6 +2593,7 @@ const DEFS = {
   araignee, rampeur, slime,
   cerf, canard, herisson, papillon, moussard,
   cheval, ane, chat, panda, tatou, dromadaire, lama, grenouille, axolotl, abeille, dauphin,
+  beluga, orque, baleine, requin, raie, meduse, pieuvre, hippocampe, crabe, phoque,
   momie, noye, squelette_givre, sentinelle, bonhomme_givre, rodeur, herboriste, brigand, engoulevent, baudroie,
   lucine, fouisseur,
   bateau, wagonnet,

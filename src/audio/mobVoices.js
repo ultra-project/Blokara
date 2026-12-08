@@ -103,6 +103,28 @@ function shape(kind, v) {
  * `p` est un facteur de hauteur aléatoire propre à ce cri.
  */
 const VOICES = {
+  // Béluga, « canari des mers » : trilles et sifflements aigus qui montent et descendent.
+  beluga(ctx, out, t, kind, p) {
+    const count = kind === 'ambient' ? 2 + Math.floor(Math.random() * 3) : 1;
+    let time = t;
+    for (let i = 0; i < count; i++) {
+      const dur = rand(0.12, 0.3), f = rand(900, 1500) * p;
+      vocal(ctx, out, time, shape(kind, {
+        f: [f, f * rand(1.2, 1.5), f * rand(0.8, 1.1)], dur, attack: 0.02, release: dur * 0.4, gain: 0.32, wave: 'sine',
+        formants: [[f * 1.2, 1.5, 1], [2600, 3, 0.4]], vibrato: [rand(14, 22), 40],
+      }));
+      time += dur + rand(0.03, 0.09);
+    }
+    return time - t;
+  },
+  // Baleine : long chant grave et plaintif qui glisse lentement.
+  baleine(ctx, out, t, kind, p) {
+    const dur = rand(1.6, 2.4);
+    return vocal(ctx, out, t, shape(kind, {
+      f: [70 * p, 110 * p, 160 * p, 95 * p], dur, attack: 0.4, release: 0.8, gain: 0.6, wave: 'triangle',
+      formants: [[220, 3, 1], [480, 4, 0.5]], vibrato: [3, 4],
+    }));
+  },
   // « Meuh » : grave, long, qui descend ; la bouche s'ouvre puis se referme (formants qui montent).
   vache(ctx, out, t, kind, p) {
     const dur = rand(0.8, 1.15);

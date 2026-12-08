@@ -88,6 +88,27 @@ export const SPECIES = {
   dauphin: { hp: 10, width: 0.9, height: 0.6, speed: 2.4, runSpeed: 5.0, eye: 0.4, swims: true, category: 'water' },
   axolotl: { hp: 14, width: 0.6, height: 0.4, speed: 1.0, runSpeed: 2.6, eye: 0.2, swims: true, category: 'water' },
   calmar: { hp: 10, width: 0.7, height: 0.7, speed: 0.8, runSpeed: 2.4, eye: 0.35, swims: true, category: 'water' },
+  // Faune marine : cétacés, poissons, invertébrés et animaux des rivages.
+  beluga: { hp: 14, width: 1.0, height: 0.75, speed: 1.8, runSpeed: 4.0, eye: 0.45, swims: true, category: 'water' },
+  orque: { hp: 30, width: 1.3, height: 1.0, speed: 2.0, runSpeed: 4.8, eye: 0.6, swims: true, category: 'water' },
+  baleine: { hp: 80, width: 2.2, height: 1.6, speed: 1.2, runSpeed: 2.6, eye: 0.9, swims: true, category: 'water', knockbackResist: 0.8 },
+  requin: {
+    hp: 20, width: 1.0, height: 0.7, speed: 1.6, runSpeed: 4.4, eye: 0.4, swims: true, category: 'water',
+    lurks: true, melee: 5, attackInterval: 1.2,
+  },
+  raie: { hp: 16, width: 1.4, height: 0.3, speed: 1.3, runSpeed: 3.4, eye: 0.2, swims: true, category: 'water' },
+  // Méduse : elle dérive au gré du courant et pique (poison) le nageur qui la frôle.
+  meduse: {
+    hp: 4, width: 0.6, height: 0.8, speed: 0.4, runSpeed: 0.9, eye: 0.5, swims: true, category: 'water',
+    stings: true, melee: 1, poisons: 4, attackInterval: 1.5,
+  },
+  pieuvre: { hp: 10, width: 0.7, height: 0.6, speed: 0.9, runSpeed: 2.8, eye: 0.45, swims: true, category: 'water' },
+  hippocampe: { hp: 3, width: 0.3, height: 0.55, speed: 0.5, runSpeed: 1.4, eye: 0.45, swims: true, category: 'water' },
+  crabe: { hp: 6, width: 0.6, height: 0.35, speed: 0.9, runSpeed: 2.4, eye: 0.3, amphibious: true, swimSpeed: 1.2, shy: 4, safeFall: 5 },
+  phoque: {
+    hp: 12, width: 0.9, height: 0.6, speed: 0.6, runSpeed: 1.6, eye: 0.45, amphibious: true, swimSpeed: 3.0,
+    food: 'morue_crue', babyChance: 0.15,
+  },
   chauve_souris: { hp: 6, width: 0.4, height: 0.5, speed: 2.2, runSpeed: 3.5, eye: 0.3, flies: true, flySpeed: 2.6, category: 'ambient' },
   // --- Neutres ---------------------------------------------------------------------------------
   loup: {
@@ -280,6 +301,7 @@ export const VARIANTS = {
   chat: [['tigre', 0.4], ['roux', 0.25], ['noir', 0.2], ['siamois', 0.15]],
   lama: [['creme', 0.35], ['brun', 0.3], ['blanc', 0.2], ['gris', 0.15]],
   grenouille: [['vert', 0.5], ['brun', 0.3], ['gris', 0.2]],
+  hippocampe: [['jaune', 0.4], ['orange', 0.35], ['corail', 0.25]],
   axolotl: [['rose', 0.4], ['sauvage', 0.3], ['or', 0.25], ['bleu', 0.05]],
   villageois: [['fermier', 0.4], ['forgeron', 0.3], ['erudit', 0.3]],
   // Foule d'Élise : huit tenues (et autant d'allures).
