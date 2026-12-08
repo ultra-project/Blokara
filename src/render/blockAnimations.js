@@ -95,6 +95,7 @@ export class BlockAnimations {
     if (!m) return;
     m.group.removeFromParent?.();
     for (const mat of m.materials ?? []) mat.dispose?.();
+    m.dispose?.();
   }
 
   place(m, x, y, z, scale = 1, light = null) {
@@ -102,7 +103,11 @@ export class BlockAnimations {
     const g = m.group;
     g.position.set(x + 0.5, y + 0.5, z + 0.5);
     g.scale.setScalar(scale);
-    if (light !== null) for (const mat of m.materials ?? []) mat.color?.setScalar(0.25 + 0.8 * light);
+    // Bloc dessiné avec le shader du terrain : mêmes niveaux de lumière qu'un bloc posé dans cette case.
+    if (m.setLight && this.world?.getSkyLight) {
+      const cx = Math.floor(x), cy = Math.floor(y + 0.5), cz = Math.floor(z);
+      m.setLight(this.world.getSkyLight(cx, cy, cz) / 15, this.world.getBlockLight(cx, cy, cz) / 15);
+    } else if (light !== null) for (const mat of m.materials ?? []) mat.color?.setScalar(0.25 + 0.8 * light);
   }
 
   // --- Chute -------------------------------------------------------------------------------------
