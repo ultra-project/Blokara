@@ -426,13 +426,14 @@ body.has-minimap.minimap-large #toasts { --minimap-top: 284px; }
 .title-left { width: 470px; max-width: 100%; display: flex; flex-direction: column; gap: 40px; max-height: 100%; min-height: 0; }
 .title-right { width: 340px; flex-shrink: 0; align-self: flex-end; }
 .title-view { min-height: 0; display: flex; flex-direction: column; }
-.logo { position: relative; display: flex; align-items: center; gap: 16px; }
-.logo-text { font: 700 72px/0.9 var(--title); letter-spacing: -0.04em; color: var(--ink); text-shadow: 0 10px 30px rgba(255, 255, 255, 0.6); }
-.logo-cube { position: relative; width: 58px; height: 58px; flex-shrink: 0; transform: rotate(-8deg); animation: bob 3.4s ease-in-out infinite; }
-.logo-cube i { position: absolute; display: block; }
-.logo-cube i:nth-child(1) { inset: 0 0 20px 0; background: #6fd36a; border-radius: 12px 12px 4px 4px; z-index: 1; box-shadow: inset 0 -4px 0 #4fae4a; }
-.logo-cube i:nth-child(2) { inset: 24px 0 0 0; background: #9b6a43; border-radius: 4px 4px 12px 12px; box-shadow: inset 0 -5px 0 #7a5232, 0 12px 24px rgba(15, 36, 64, 0.25); }
-.logo-cube i:nth-child(3) { left: 10px; top: 10px; width: 12px; height: 7px; background: rgba(255, 255, 255, 0.55); border-radius: 4px; z-index: 2; }
+.logo { position: relative; display: flex; align-items: center; margin-left: -10px; }
+/* Logo officiel : légère ombre pour le détacher du ciel, et un balancement très lent. */
+.logo-img { display: block; width: 440px; height: auto; filter: drop-shadow(0 14px 22px rgba(15, 36, 64, 0.28)); animation: logo-float 5s ease-in-out infinite; user-select: none; }
+/* En-tête des crédits : l'icône de l'app à côté du nom. */
+.credits-brand { display: flex; align-items: center; gap: 10px; }
+.credits-brand img { width: 40px; height: 40px; filter: drop-shadow(0 4px 8px rgba(15, 36, 64, 0.2)); }
+.credits-brand h3 { margin: 0; }
+@keyframes logo-float { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-6px) rotate(0.5deg); } }
 @keyframes bob { 50% { transform: rotate(-4deg) translateY(-5px); } }
 .splash { position: absolute; left: 76px; top: 100%; margin-top: 4px; white-space: nowrap; font: 600 16px var(--body); color: var(--blue); animation: splash 1.4s ease-in-out infinite alternate; }
 @keyframes splash { to { opacity: 0.6; } }
@@ -548,7 +549,7 @@ body.has-minimap.minimap-large #toasts { --minimap-top: 284px; }
 @media (max-width: 900px) {
   .title-layout { flex-direction: column; align-items: stretch; justify-content: center; gap: 20px; }
   .title-right { width: auto; align-self: stretch; }
-  .logo-text { font-size: 54px; }
+  .logo-img { width: 330px; }
   .pause-side { display: none; }
   .detail { display: none; }
 }

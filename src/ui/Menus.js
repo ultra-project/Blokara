@@ -76,7 +76,7 @@ export function controlsHtml() {
 
 export function creditsHtml() {
   return `<div class="credits">
-    <h3>Blokara</h3><p>Un monde de blocs à explorer, construire et habiter.</p>
+    <div class="credits-brand"><img src="brand/icon-64.png" alt="" width="40" height="40" /><h3>Blokara</h3></div><p>Un monde de blocs à explorer, construire et habiter.</p>
     <h3>Moteur</h3><p>Three.js pour le rendu 3D · Vite pour le développement</p>
     <h3>Sons et musique</h3><p>Synthétisés en direct dans le navigateur, sans aucun fichier audio</p>
     <h3>Monde</h3><p>Généré à partir de bruit : chaque seed donne une terre différente</p>
