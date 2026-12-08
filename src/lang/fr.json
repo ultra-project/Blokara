@@ -904,5 +904,19 @@
  "mob.squelette_givre": "Squelette givré",
  "mob.brigand": "Brigand",
  "mob.lucine": "Lucine",
- "mob.fouisseur": "Fouisseur"
+ "mob.fouisseur": "Fouisseur",
+ "block.rail": "Rail",
+ "block.rail_propulseur": "Rail propulseur",
+ "item.arbalete": "Arbalète",
+ "item.wagonnet": "Wagonnet",
+ "item.bateau_chene": "Bateau en chêne",
+ "item.bateau_epicea": "Bateau en épicéa",
+ "item.bateau_bouleau": "Bateau en bouleau",
+ "item.bateau_acajou": "Bateau en acajou",
+ "item.bateau_acacia": "Bateau en acacia",
+ "item.bateau_chene_noir": "Bateau en chêne noir",
+ "item.bateau_cerisier": "Bateau en cerisier",
+ "item.bateau_erable": "Bateau en érable",
+ "item.bateau_saule": "Bateau en saule",
+ "item.bateau_sylvelune": "Bateau en sylvelune"
 }

@@ -12,6 +12,7 @@ import { events } from '../events.js';
 import { Experience } from '../gameplay/xp.js';
 import { bedRespawnSpot } from '../gameplay/sleep.js';
 import { useItem } from '../gameplay/itemUse.js';
+import { updateDrawing } from '../gameplay/tir.js';
 import { drinkPotion, DRINK_TIME, speedFactor, jumpFactor, strengthBonus } from '../gameplay/potions.js';
 import { miningMultiplier, bonusDamage, ignoresWear, armorEnchantReduction, fortuneDrops, enchantLevel } from '../gameplay/enchanting.js';
 import { SPECIES } from '../entity/species.js';
@@ -99,6 +100,8 @@ export class Player {
     this.actionCooldown = 0;
     this.mining = { key: null, progress: 0 };
     this.eating = 0;
+    this.drawing = 0;              // arc ou arbalète en train d'être bandé (s), src/gameplay/tir.js
+    this.vehicle = null;           // bateau ou wagonnet occupé
     this.lastAttack = -10;
 
     this.target = null; // { pos, normal, id, distance }
@@ -160,6 +163,7 @@ export class Player {
   selectSlot(i) {
     this.selected = (i + 9) % 9;
     this.eating = 0;
+    this.drawing = 0;
     this.onHotbarChange();
   }
 
@@ -247,6 +251,7 @@ export class Player {
 
   /** Place le joueur à (x, z) ; la hauteur exacte est fixée quand le chunk est chargé. */
   spawnAt(x, z, y = null) {
+    if (this.vehicle) this.dismount();
     this.position.set(x, y ?? 200, z);
     this.velocity.set(0, 0, 0);
     this.fallDistance = 0;
@@ -292,8 +297,11 @@ export class Player {
     }
 
     this.updateEnvironment();
-    this.applyInput(dt);
-    this.applyPhysics(dt);
+    if (this.vehicle) this.ride();
+    if (!this.vehicle) {
+      this.applyInput(dt);
+      this.applyPhysics(dt);
+    }
     this.updateCamera();
     this.updateTarget();
     this.updateActions(dt);
@@ -331,6 +339,31 @@ export class Player {
       || BLOCK_DEFS[eyes]?.pattern === 'fire';
   }
 
+  /** En véhicule : le joueur suit son siège ; s'accroupir le fait descendre. */
+  ride() {
+    const v = this.vehicle;
+    if (v.removed || this.isAction('sneak') || this.dead) { this.dismount(); return; }
+    const s = v.seat();
+    this.position.set(s.x, s.y, s.z);
+    this.velocity.set(0, 0, 0);
+    this.fallDistance = 0;
+    this.onGround = true;
+    this.sprinting = false;
+    this.sneaking = false;
+  }
+
+  /** Descend du véhicule, posé juste au-dessus. */
+  dismount() {
+    const v = this.vehicle;
+    if (!v) return;
+    this.vehicle = null;
+    if (v.rider === this) v.rider = null;
+    this.position.set(v.position.x, v.position.y + v.spec.height + 0.05, v.position.z);
+    this.velocity.set(0, 0, 0);
+    this.fallDistance = 0;
+    events.emit('vehicle:dismount', { type: v.type });
+  }
+
   applyInput(dt) {
     const forward = new THREE.Vector3(-Math.sin(this.yaw), 0, -Math.cos(this.yaw));
     const right = new THREE.Vector3(-forward.z, 0, forward.x);
@@ -352,7 +385,7 @@ export class Player {
     else if (this.inLiquid) speed = this.sprinting ? SPEED.sprint : SPEED.swim;
     else if (this.sneaking) speed = SPEED.sneak;
     else speed = this.sprinting ? SPEED.sprint : SPEED.walk;
-    if (this.eating > 0) speed = Math.min(speed, SPEED.sneak);
+    if (this.eating > 0 || this.drawing > 0) speed = Math.min(speed, SPEED.sneak);
     if (move.lengthSq() > 0) move.normalize().multiplyScalar(speed * speedFactor(this.vitals));
 
     const feetDef = BLOCK_DEFS[this.world.getBlock(Math.floor(this.position.x), Math.floor(this.position.y + 0.1), Math.floor(this.position.z))];
@@ -655,6 +688,7 @@ export class Player {
   updateActions(dt) {
     this.actionCooldown -= dt;
     this.crack.visible = false;
+    updateDrawing(this, dt);
 
     // Manger ou boire : maintenir le clic droit 1,6 s.
     if (this.eating > 0) {
@@ -994,6 +1028,7 @@ export class Player {
   }
 
   die() {
+    if (this.vehicle) this.dismount();
     this.dead = true;
     this.sleeping = null;
     this.eating = 0;

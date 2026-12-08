@@ -1,4 +1,4 @@
-// Flèche tirée par un squelette : projectile soumis à la gravité, qui se plante dans les blocs.
+// Flèche tirée par un squelette ou par le joueur (arc, arbalète) : projectile soumis à la gravité, qui se plante dans les blocs.
 import * as THREE from 'three';
 import { TICK } from './Body.js';
 import { SOLID } from './blockReader.js';
@@ -57,7 +57,9 @@ export class Arrow {
     const sx = (v.x * TICK) / steps, sy = (v.y * TICK) / steps, sz = (v.z * TICK) / steps;
     this.dir.copy(v).normalize();
     const pl = ctx.player;
-    const hittable = pl && !pl.dead && pl.mode === 'survie';
+    const hittable = pl && !pl.dead && pl.mode === 'survie' && this.shooter !== pl;
+    // Les flèches du joueur touchent les créatures.
+    const mobs = this.shooter === pl && ctx.mobs ? ctx.mobs : null;
     for (let i = 0; i < steps; i++) {
       p.x += sx; p.y += sy; p.z += sz;
       if (hittable) {
@@ -67,6 +69,17 @@ export class Arrow {
           ctx.hurtPlayer(this.shooter, this.damage, 'projectile', v.x, v.z);
           this.removed = true;
           return;
+        }
+      }
+      if (mobs) {
+        for (const m of mobs) {
+          if (!m.alive) continue;
+          const q = m.position, hw = m.spec.width / 2 + 0.1;
+          if (Math.abs(p.x - q.x) < hw && Math.abs(p.z - q.z) < hw && p.y > q.y - 0.1 && p.y < q.y + m.spec.height + 0.1) {
+            ctx.arrowHitMob?.(this, m);
+            this.removed = true;
+            return;
+          }
         }
       }
       if (SOLID[ctx.reader.get(Math.floor(p.x), Math.floor(p.y), Math.floor(p.z))]) {

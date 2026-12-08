@@ -157,6 +157,12 @@ const MASKS = {
     '................', '................', '.....oooooo.....', '...ooHHHHHHoo...', '..oHHwwwwwwHDo..', '..oHwwwwowwwDo..', '.oHwwwwwowwwwDo.', '.oHwwwwwowwwwDo.', '.oHwwwwwoooowDo.', '.oHwwwwwwwwwwDo.', '..oDwwwwwwwwDo..', '..oDwwwwwwwwDo..', '...ooDDDDDDoo...', '.....oooooo.....', '................', '................'],
   spyglass: [
     '................', '................', '...........ooo..', '..........oHHHo.', '.........oHhhwo.', '........oHhhDo..', '.......oHhhDo...', '......oSShDo....', '.....oSSSDo.....', '....oHhhDo......', '...oHhhDo.......', '..oHhhDo........', '..ohhDo.........', '..oDDo..........', '...oo...........', '................'],
+  crossbow: [
+    '................', '..ooo.......ooo.', '.oSSSo.....oSSo.', '.oSssSo...oSsSo.', '..oSssSo.oSsSo..', '...oSsSSoSsSo...', '....oSSHhSSo....', '.....oSHhSo.....', '....oSoHhoSo....', '...oSo.oswo.....', '..oSo...oswo....', '..oo.....oswo...', '..........osSo..', '...........osSo.', '............oSo.', '.............o..'],
+  minecart: [
+    '................', '................', '................', '.oooooooooooooo.', '.oHHHHHHHHHHHHo.', '.oHggggggggggDo.', '.oHggggggggggDo.', '.ohhhhhhhhhhhDo.', '.ohhhhhhhhhhhDo.', '..oDhhhhhhhhDo..', '..oDDDDDDDDDDo..', '...oooooooooo...', '...oGgo..oGgo...', '...oggo..oggo...', '....oo....oo....', '................'],
+  boat: [
+    '................', '................', '................', '................', '.oo..........oo.', '.oHo........oHo.', '.ohHooooooooHho.', '.ohhSSSSSSSShho.', '.oDhhhhhhhhhhDo.', '..oDhhhhhhhhDo..', '...oDDhhhhDDo...', '....oooooooo....', '................', '................', '................', '................'],
   shield: [
     '................', '..oooooooooooo..', '..oHHHHsHHHHHo..', '..oHhhhsShhhDo..', '..oHhhhsShhhDo..', '..oHhhhsShhhDo..', '..ossssssSSSSo..', '..oSSSSsSSSSSo..', '..oHhhhsShhhDo..', '...oHhhsShhDo...', '...oHhhsShhDo...', '....oHhsShDo....', '.....oHsSDo.....', '......oSSo......', '.......oo.......', '................'],
 };
@@ -395,7 +401,37 @@ function drawFlower(p, key, c, r) {
   }
 }
 
-/** Image 16×16 d'un état de bloc (modèles cross, crop, lily, vine). */
+/**
+ * Rail vu de dessus : traverses (couleur `tie`) et deux rails (`metal`). L'image est posée à plat :
+ * colonne 0 = ouest, rangée 0 = nord. `shape` : ns, ew, ou un virage (ne, nw, se, sw) qui relie deux côtés.
+ */
+function drawRail(p, shape, metal, tie, boost) {
+  const hi = sh(metal, 1.25), lo = sh(metal, 0.7), dark = sh(tie, 0.7);
+  if (shape === 'ns' || shape === 'ew') {
+    const put = (a, b, col) => (shape === 'ns' ? p.set(a, b, col) : p.set(b, a, col));
+    for (const y of [1, 5, 9, 13]) for (let x = 1; x <= 14; x++) { put(x, y, tie); put(x, y + 1, dark); }
+    for (let y = 0; y < 16; y++) {
+      for (const x of [3, 12]) { put(x, y, hi); put(x + 1, y, lo); }
+      if (boost && y % 4 === 2) for (let x = 6; x <= 9; x++) put(x, y, [220, 60, 40]); // repères rouges
+    }
+    return;
+  }
+  // Virage : arcs centrés sur le coin commun aux deux côtés reliés.
+  const cx = shape.includes('e') ? 16 : 0, cy = shape.includes('s') ? 16 : 0;
+  for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) {
+    const d = Math.hypot(x + 0.5 - cx, y + 0.5 - cy), a = Math.atan2(y + 0.5 - cy, x + 0.5 - cx);
+    const band = Math.round(a / (Math.PI / 2) * 5 * 2) % 2 === 0;
+    if (d >= 2 && d <= 15 && band) p.set(x, y, Math.abs(d - 8.5) < 5.5 ? tie : dark);
+  }
+  for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) {
+    const d = Math.hypot(x + 0.5 - cx, y + 0.5 - cy);
+    if (Math.abs(d - 4) < 0.6 || Math.abs(d - 13) < 0.6) p.set(x, y, hi);
+    else if (Math.abs(d - 4.9) < 0.45 || Math.abs(d - 13.9) < 0.45) p.set(x, y, lo);
+    else if (boost && Math.abs(d - 8.5) < 0.6 && Math.round(d * 7 + x) % 5 === 0) p.set(x, y, [220, 60, 40]);
+  }
+}
+
+/** Image 16×16 d'un état de bloc (modèles cross, crop, lily, vine, rail). */
 export function spritePixels(num) {
   const def = BLOCK_DEFS[num];
   const p = new Px();
@@ -404,6 +440,7 @@ export function spritePixels(num) {
   const st = def.state ?? {};
   const r = rng(strHash(key + (st.half ?? '') + (st.age ?? '')));
   const c = toByte(def.top);
+  if (def.model === 'rail') { drawRail(p, st.shape ?? 'ns', c, toByte(def.side), !!def.boost); return p.d; }
   if (key.startsWith('pousse_')) {
     // Pousse : tige de bois et houppier (conique pour l'épicéa, fleuri pour le cerisier).
     p.line(8, 15, 8, 8, BARK); p.set(7, 15, BARK); p.line(8, 11, 10, 9, BARK);
@@ -978,7 +1015,7 @@ function iconBoxes(def) {
 function drawBlockIcon(ctx, def) {
   switch (def.model) {
     case 'torch': drawTorch(ctx); return;
-    case 'cross': case 'crop': case 'lily': case 'vine': {
+    case 'cross': case 'crop': case 'lily': case 'vine': case 'rail': {
       const n = def.base.states?.half ? withState(def.num, { half: def.key === 'grande_herbe' ? 'lower' : 'upper' }) : def.num;
       drawSprite(ctx, spritePixels(n));
       return;

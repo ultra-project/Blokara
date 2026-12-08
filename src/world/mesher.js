@@ -68,7 +68,7 @@ const essenceOf = (key) => {
 };
 /** Tuile de l'atlas de sprites de chaque état (−1 = aucune) : plantes, cultures, nénuphar, lianes. */
 export const SPRITE_TILE = new Int16Array(BLOCK_COUNT).fill(-1);
-const SPRITE_MODELS = new Set(['cross', 'crop', 'lily', 'vine']);
+const SPRITE_MODELS = new Set(['cross', 'crop', 'lily', 'vine', 'rail']);
 let spriteCount = 0;
 for (let i = 0; i < BLOCK_COUNT; i++) {
   const d = BLOCK_DEFS[i];
@@ -481,6 +481,12 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
         pushQuad(t, [x, y, z + k, x + 1, y, z + k, x + 1, y + 1, z + k, x, y + 1, z + k], 0, 1, 0, WHITE, infoX, FACE_SPRITE, UV_FULL, tint, sky, blk, true);
         pushQuad(t, [x + k, y, z, x + k, y, z + 1, x + k, y + 1, z + 1, x + k, y + 1, z], 0, 1, 0, WHITE, infoX, FACE_SPRITE, UV_FULL, tint, sky, blk, true);
       }
+      return;
+    }
+    case 'rail': {
+      // À plat, juste au-dessus du sol ; l'image de chaque état (droit ou virage) est déjà orientée.
+      const yy = y + 0.02;
+      pushQuad(t, [x, yy, z + 1, x + 1, yy, z + 1, x + 1, yy, z, x, yy, z], 0, 1, 0, WHITE, def.patternId + VARIANT * SPRITE_TILE[def.num], FACE_SPRITE, UV_FULL, tint, sky, blk, true);
       return;
     }
     case 'lily': {

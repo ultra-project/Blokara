@@ -22,7 +22,7 @@ const WOODS = ['chene_noir', 'chene', 'epicea', 'bouleau', 'acajou', 'acacia', '
 const WOOD_PARTS = /^(buche|bois|planches|feuilles|pousse|escaliers|dalle|porte|trappe|barriere|portillon|tige|champylium|racines)_/;
 const BUILD = /(^|_)(planches|escaliers|dalle|muret|briques|taillee?|polie?|lisse|beton|marbre|crepi|tuiles|verre|vitre|terre_cuite|asphalte|trottoir|marquage|quartz|gres|cuivre|carreaux)(_|$)/;
 const DECOR = /^(laine_|tapis_|lit_|lanterne|lampadaire|bibliotheque|echelle|lit$|pierre_lumineuse|toile|lettre_|barreaux_)/;
-const FUNCTIONAL = new Set(['etabli', 'fourneau', 'coffre', 'torche', 'terre_labouree', 'briquet', 'table_enchantement', 'alambic', 'composteur']);
+const FUNCTIONAL = new Set(['etabli', 'fourneau', 'coffre', 'torche', 'terre_labouree', 'briquet', 'table_enchantement', 'alambic', 'composteur', 'rail', 'rail_propulseur']);
 const MINERAL = new Set(['fer_brut', 'or_brut', 'cuivre_brut', 'pepite_fer', 'pepite_cuivre', 'eclat_amethyste', 'charbon', 'lingot_fer', 'lingot_or', 'lingot_cuivre', 'diamant', 'emeraude', 'lapis', 'pepite_or', 'quartz_ardent', 'poudre_voltite']);
 
 function blockDef(it) {
@@ -47,7 +47,7 @@ export function itemCategory(key) {
   if (it.kind === 'bucket') return 'fonctionnels';
   if (it.kind === 'armor' || /^(casque|plastron|jambieres|bottes)_/.test(key)) return 'combat';
   if (it.kind === 'shield') return 'combat';
-  if (it.kind === 'gadget') return 'outils';
+  if (it.kind === 'gadget' || it.kind === 'vehicle') return 'outils';
   if (it.kind === 'weapon' || it.tool?.type === 'epee' || key === 'fleche') return 'combat';
   if (it.kind === 'potion') return 'nourriture';
   if (it.kind === 'tool' || it.kind === 'rod' || it.kind === 'watering_can') return 'outils';

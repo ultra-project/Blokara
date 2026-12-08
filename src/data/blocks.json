@@ -13874,6 +13874,67 @@
     "bottom": "#281d3f"
    },
    "respawnPoint": true
+  },
+  {
+   "id": "blokara:rail",
+   "key": "rail",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0.7,
+   "resistance": 0.7,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8a90",
+    "side": "#6a4a2a",
+    "bottom": "#6a4a2a"
+   },
+   "model": "rail",
+   "states": {
+    "shape": [
+     "ns",
+     "ew",
+     "ne",
+     "nw",
+     "se",
+     "sw"
+    ]
+   },
+   "collision": false,
+   "rail": true
+  },
+  {
+   "id": "blokara:rail_propulseur",
+   "key": "rail_propulseur",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0.7,
+   "resistance": 0.7,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e8c040",
+    "side": "#7a2a22",
+    "bottom": "#7a2a22"
+   },
+   "model": "rail",
+   "states": {
+    "shape": [
+     "ns",
+     "ew",
+     "ne",
+     "nw",
+     "se",
+     "sw"
+    ]
+   },
+   "collision": false,
+   "rail": true,
+   "boost": true
   }
  ]
 }
