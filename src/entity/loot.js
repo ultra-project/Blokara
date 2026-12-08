@@ -12,7 +12,7 @@ export const LOOT = {
   perroquet: [{ id: 'plume', min: 1, max: 2 }],
   tortue: [{ id: 'ecaille_tortue', min: 0, max: 1 }],
   poisson: [{ id: 'morue_crue', min: 1, max: 1 }],
-  calmar: [{ id: 'poche_encre', min: 1, max: 3 }],
+  calmar: [{ id: 'poche_encre', min: 1, max: 3 }, { id: 'eclat_recifite', min: 1, max: 1, chance: 0.3 }],
   chauve_souris: [],
   villageois: [],
   cerf: [{ id: 'cuir', min: 0, max: 1 }, { id: 'venaison_crue', min: 1, max: 2 }],

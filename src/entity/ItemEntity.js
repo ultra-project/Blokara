@@ -145,7 +145,7 @@ let nextId = 1;
 export class ItemEntity {
   constructor(stack, x, y, z, { velocity, pickupDelay = PICKUP_DELAY_DEFAULT, age = 0 } = {}) {
     this.id = nextId++;
-    this.stack = { id: stack.id, count: stack.count ?? 1, ...(stack.damage ? { damage: stack.damage } : {}), ...(stack.ench ? { ench: { ...stack.ench } } : {}) };
+    this.stack = { id: stack.id, count: stack.count ?? 1, ...(stack.damage ? { damage: stack.damage } : {}), ...(stack.ench ? { ench: { ...stack.ench } } : {}), ...(stack.contents ? { contents: stack.contents } : {}) };
     this.item = getItem(stack.id);
     this.body = new Body(SIZE, SIZE);
     this.body.bounce = 0.35;

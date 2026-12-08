@@ -16,7 +16,8 @@ const LYING_EYE = 0.3;
 const FACING = { n: [0, -1], s: [0, 1], e: [1, 0], w: [-1, 0] };
 
 function isBed(world, x, y, z) {
-  return BLOCK_DEFS[world.getBlock(x, y, z)]?.model === 'bed';
+  const d = BLOCK_DEFS[world.getBlock(x, y, z)];
+  return d?.model === 'bed' || !!d?.respawnPoint; // lits et ancre de retour
 }
 
 /** Une case où un joueur tient debout : deux cases libres sur un sol solide. */

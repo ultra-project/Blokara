@@ -10,6 +10,7 @@ export const CONTAINER_TYPES = {
   [BLOCK.COFFRE]: 'coffre',
   [BLOCK.FOURNEAU]: 'fourneau',
   [BLOCK.ALAMBIC]: 'alambic',
+  [BLOCK.MALLE_VOYAGE]: 'coffre', // malle de voyage : un coffre qui garde son contenu une fois cassé
 };
 
 export class BlockEntities {

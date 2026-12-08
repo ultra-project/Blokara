@@ -13431,6 +13431,443 @@
     "side": "#c8714a",
     "bottom": "#c8714a"
    }
+  },
+  {
+   "id": "blokara:recifite",
+   "key": "recifite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5aa89a",
+    "side": "#52a092",
+    "bottom": "#488c80"
+   }
+  },
+  {
+   "id": "blokara:briques_recifite",
+   "key": "briques_recifite",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6abcae",
+    "side": "#6abcae",
+    "bottom": "#5da599"
+   }
+  },
+  {
+   "id": "blokara:recifite_sombre",
+   "key": "recifite_sombre",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2e5a58",
+    "side": "#2e5a58",
+    "bottom": "#284f4d"
+   }
+  },
+  {
+   "id": "blokara:lanterne_recifite",
+   "key": "lanterne_recifite",
+   "pattern": "glowstone",
+   "layer": "opaque",
+   "hardness": 0.3,
+   "resistance": 0.3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#bfeee0",
+    "side": "#bfeee0",
+    "bottom": "#a8d1c5"
+   }
+  },
+  {
+   "id": "blokara:escaliers_recifite",
+   "key": "escaliers_recifite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5aa89a",
+    "side": "#52a092",
+    "bottom": "#488c80"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_recifite",
+   "key": "dalle_recifite",
+   "pattern": "speckle",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5aa89a",
+    "side": "#52a092",
+    "bottom": "#488c80"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:muret_recifite",
+   "key": "muret_recifite",
+   "pattern": "speckle",
+   "layer": "cutout",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5aa89a",
+    "side": "#52a092",
+    "bottom": "#488c80"
+   },
+   "model": "wall",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_briques_recifite",
+   "key": "escaliers_briques_recifite",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6abcae",
+    "side": "#6abcae",
+    "bottom": "#5da599"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_briques_recifite",
+   "key": "dalle_briques_recifite",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6abcae",
+    "side": "#6abcae",
+    "bottom": "#5da599"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_recifite_sombre",
+   "key": "escaliers_recifite_sombre",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2e5a58",
+    "side": "#2e5a58",
+    "bottom": "#284f4d"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_recifite_sombre",
+   "key": "dalle_recifite_sombre",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2e5a58",
+    "side": "#2e5a58",
+    "bottom": "#284f4d"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:opaline",
+   "key": "opaline",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8c8e8",
+    "side": "#cfbfe0",
+    "bottom": "#b6a8c5"
+   }
+  },
+  {
+   "id": "blokara:briques_opaline",
+   "key": "briques_opaline",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#cbb8e0",
+    "side": "#cbb8e0",
+    "bottom": "#b2a1c5"
+   }
+  },
+  {
+   "id": "blokara:pilier_opaline",
+   "key": "pilier_opaline",
+   "pattern": "hay",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0d4ec",
+    "side": "#d4c4e6",
+    "bottom": "#baacca"
+   },
+   "states": {
+    "axis": [
+     "y",
+     "x",
+     "z"
+    ]
+   }
+  },
+  {
+   "id": "blokara:escaliers_opaline",
+   "key": "escaliers_opaline",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8c8e8",
+    "side": "#cfbfe0",
+    "bottom": "#b6a8c5"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_opaline",
+   "key": "dalle_opaline",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8c8e8",
+    "side": "#cfbfe0",
+    "bottom": "#b6a8c5"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:malle_voyage",
+   "key": "malle_voyage",
+   "pattern": "chest",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6a4a8a",
+    "side": "#5e4280",
+    "bottom": "#523a70"
+   },
+   "keepsContents": true,
+   "stack": 1
+  },
+  {
+   "id": "blokara:phare",
+   "key": "phare",
+   "pattern": "glowstone",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 3,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#f8f4dc",
+    "side": "#f0ead0",
+    "bottom": "#d3cdb7"
+   },
+   "beacon": true
+  },
+  {
+   "id": "blokara:ancre_retour",
+   "key": "ancre_retour",
+   "pattern": "obsidian",
+   "layer": "opaque",
+   "hardness": 50,
+   "resistance": 1200,
+   "tool": "pioche",
+   "toolLevel": "diamant",
+   "light": 6,
+   "gravity": false,
+   "colors": {
+    "top": "#3a2a5a",
+    "side": "#2e2248",
+    "bottom": "#281d3f"
+   },
+   "respawnPoint": true
   }
  ]
 }
