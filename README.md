@@ -171,6 +171,6 @@ src/
     WorkerPool.js          Pool de workers
     Chunk.js, World.js     Cycle de vie des chunks : demande → disque ou génération → maillage → déchargement
   entity/                  Créatures (Mob, modèles articulés, IA par buts, A*), objets au sol, flèches, apparition
-  render/                  Shaders terrain et eau, ciel (8 phases de lune), nuages, jour/nuit 20 min, post-traitement
+  render/                  Shaders terrain et eau, ciel (8 phases de lune), nuages, jour/nuit 20 min, post-traitement, animations de blocs (chute du sable, casse, pose)
 tests/                     Tests Node : génération, sauvegarde, maillage, lumière, physique, fabrication, survie
 ```
