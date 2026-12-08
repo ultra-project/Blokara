@@ -676,6 +676,7 @@ export class Mob {
 
     const s = this.base;
     const byPlayer = attacker && attacker === this.ctx?.player;
+    if (byPlayer) this.hitByPlayer = true; // expérience à sa mort (src/gameplay/survival.js)
     const canFight = attacker && !attacker.dead && (byPlayer ? attacker.mode === 'survie' : attacker.alive !== false);
     const fights = (s.hostile || s.neutral) && !this.baby && !(this.tamed && byPlayer);
     if (fights) {

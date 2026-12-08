@@ -564,3 +564,41 @@ body.no-compass #compass { display: none; }
 body.in-title #tutorial, body.no-hud #tutorial { display: none; }
 @media (max-width: 760px) { #tutorial { top: auto; bottom: 150px; transform: none; width: calc(100vw - 28px); } }
 body:has(#death:not(.hidden)) #tutorial, body:has(#screen:not(.hidden)) #tutorial, body:has(#options:not(.hidden)) #tutorial, body:has(#sheet:not(.hidden)) #tutorial { display: none; }
+
+/* --- Survie : expérience, effets, sommeil, enchantement, alambic --------------------------- */
+#xp { position: relative; width: 100%; box-sizing: border-box; padding: 0 6px; margin: 2px 0 -2px; }
+#xp.off { display: none; }
+#xp .xp-track { height: 8px; border-radius: 4px; background: var(--glass); border: 1px solid rgba(255, 255, 255, 0.8); overflow: hidden; box-sizing: border-box; }
+#xp .xp-fill { height: 100%; width: 0; border-radius: 4px; background: linear-gradient(90deg, #6fd02a, #c6f04a); box-shadow: 0 0 8px rgba(160, 240, 60, 0.7); transition: width 0.25s; }
+#xp .xp-level { position: absolute; left: 50%; top: -11px; transform: translateX(-50%); font: 700 15px var(--title); color: #7ee03a;
+  text-shadow: 0 0 2px #0b0f19, 0 1px 0 #0b0f19, 1px 0 0 #0b0f19, -1px 0 0 #0b0f19, 0 -1px 0 #0b0f19; }
+#xp .xp-level.zero { display: none; }
+#effects { position: fixed; left: 14px; top: 64px; display: flex; flex-direction: column; gap: 6px; pointer-events: none; }
+#effects .effect { display: flex; align-items: center; gap: 8px; padding: 6px 12px 6px 8px; border-radius: 12px; background: var(--glass);
+  border: 1px solid var(--edge); box-shadow: var(--shadow-s); font: 600 13px var(--body); color: var(--ink); backdrop-filter: blur(12px); }
+#effects .effect i { width: 14px; height: 14px; border-radius: 50%; background: var(--c); box-shadow: 0 0 8px var(--c); }
+#effects .effect b { font: 600 12px var(--body); color: var(--ink-soft); }
+body.no-hud #effects, body.in-title #effects { display: none; }
+#sleep-fade { position: fixed; inset: 0; pointer-events: none; background: #05070d; opacity: 0; display: none; z-index: 5; }
+.slot .glint { position: absolute; inset: 4px; border-radius: 8px; pointer-events: none; mix-blend-mode: screen;
+  background: linear-gradient(115deg, transparent 30%, rgba(190, 120, 255, 0.55) 45%, rgba(255, 200, 255, 0.6) 50%, transparent 65%);
+  background-size: 250% 100%; animation: glint 2.4s linear infinite; }
+@keyframes glint { from { background-position: 120% 0; } to { background-position: -120% 0; } }
+.enchant { display: flex; align-items: center; justify-content: center; gap: 26px; padding: 6px 0; }
+.enchant .col { display: flex; flex-direction: column; gap: 10px; }
+.enchant .col .slot { width: 58px; cursor: pointer; }
+.enchant .offers { display: flex; flex-direction: column; gap: 8px; width: 330px; }
+.offer { display: flex; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); text-align: left;
+  background: var(--glass-strong); color: var(--ink); cursor: pointer; font: 500 13px var(--body); transition: border-color 0.12s, background 0.12s; }
+.offer:hover { border-color: #8a4ad8; background: #fff; }
+.offer.off { opacity: 0.45; cursor: default; }
+.offer-cost { min-width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: #eaf8d8; color: #3f8a12; font: 700 14px var(--title); }
+.offer-text { display: flex; flex-direction: column; gap: 2px; }
+.offer-text b { font: 700 14px var(--title); color: #5a2a9a; }
+.offer-text small { color: var(--ink-soft); }
+.brewing { display: flex; align-items: center; justify-content: center; gap: 36px; padding: 6px 0; }
+.brewing .col { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.brewing .col .slot, .brewing .bottles .slot { width: 56px; cursor: pointer; }
+.brewing .bottles { display: flex; gap: 10px; }
+.brewing .cook .fill { background: #8a4ad8; }
+.brewing .fuel-left { font: 500 12px var(--body); color: var(--ink-soft); }

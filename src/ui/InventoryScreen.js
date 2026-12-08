@@ -9,6 +9,12 @@ import { t } from '../i18n.js';
 import { CATEGORIES, itemsInCategory, itemCategory, normalize } from '../items/categories.js';
 import { ARMOR_SLOTS, SLOT_LABELS, fitsSlot } from '../player/armor.js';
 import { icon } from './icons.js';
+import { enchantOffers, applyOffer, applyBook, bookCost, countBookshelves, describeEnchants, enchantLabel, isEnchantable } from '../gameplay/enchanting.js';
+import { INGREDIENTS, BREW_SECONDS, FUEL_BREWS, canBrew } from '../gameplay/potions.js';
+import { EFFECT_INFO } from '../gameplay/potions.js';
+import { takeFurnaceXp } from '../gameplay/BlockEntities.js';
+import { events } from '../events.js';
+import { lang } from '../i18n.js';
 
 const FAV_KEY = 'blokara.creative.favoris';
 const RECENT_KEY = 'blokara.creative.recents';
@@ -20,7 +26,7 @@ function saveList(key, list) {
 }
 const escapeHtml = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', '\'': '&#39;' })[c]);
 
-const SCREEN_ICONS = { inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', fourneau: 'flame', coffre: 'chest' };
+const SCREEN_ICONS = { inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', fourneau: 'flame', coffre: 'chest', enchantement: 'star', alambic: 'flame' };
 
 export function itemName(id) {
   const it = getItem(id);
@@ -28,14 +34,15 @@ export function itemName(id) {
   return t(it.kind === 'block' ? `block.${id}` : `item.${id}`);
 }
 
-const same = (a, b) => a && b && a.id === b.id && !a.damage && !b.damage;
+const same = (a, b) => a && b && a.id === b.id && !a.damage && !b.damage && !a.ench && !b.ench;
 
 /** Contenu HTML d'une case (icône, quantité, barre d'usure). */
 export function slotInner(stack) {
   if (!stack) return '';
   let html = `<img src="${iconURL(stack.id)}" draggable="false" alt="">`;
+  if (stack.ench) html += '<span class="glint"></span>';
   if (stack.count > 1) html += `<span class="count">${stack.count}</span>`;
-  const max = maxDurability(stack.id);
+  const max = maxDurability(stack.id) || getItem(stack.id)?.capacity || 0;
   if (max && stack.damage) {
     const f = Math.max(0, 1 - stack.damage / max);
     html += `<span class="dura"><span style="width:${Math.round(f * 100)}%;background:hsl(${Math.round(f * 120)},80%,45%)"></span></span>`;
@@ -82,7 +89,9 @@ export class InventoryScreen {
   open(kind, be = null) {
     this.kind = kind;
     this.be = be;
-    this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : 0).fill(null);
+    // Table d'enchantement : ses deux cases (objet, lapis ou livre) sont rendues à la fermeture comme la grille.
+    this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : kind === 'enchantement' ? 2 : 0).fill(null);
+    if (kind === 'enchantement' && be) this.shelves = countBookshelves(this.player.world, be.x, be.y, be.z);
     this.build();
     this.root.classList.remove('hidden');
     document.exitPointerLock();
@@ -93,7 +102,7 @@ export class InventoryScreen {
     // Les objets de la grille de fabrication et la pile tenue reviennent dans l'inventaire.
     for (const s of [...this.craft, this.cursor]) {
       if (!s) continue;
-      const left = this.player.inventory.add(s.id, s.count, s.damage ?? 0);
+      const left = this.player.inventory.add(s.id, s.count, s.damage ?? 0, s.ench);
       if (left > 0) this.throwStack({ ...s, count: left });
     }
     this.craft = [];
@@ -189,6 +198,26 @@ export class InventoryScreen {
         <div class="col">${slot(this.arrayRef('furnace', s, 0))}${FLAME}${slot(this.arrayRef('furnace', s, 1, (st) => fuelValue(st.id) > 0))}</div>
         <div class="cook"><div class="track"><div class="fill"></div></div><span class="remaining"></span></div>
         <div class="result">${slot({ ...this.arrayRef('furnaceOut', s, 2), output: true, accepts: () => false }, 'output')}<span class="result-name"></span></div>
+      </div></div>`;
+    } else if (k === 'enchantement') {
+      title = 'Table d\'enchantement'; plank = 'violet';
+      subtitle = `${this.shelves ?? 0} bibliothèque${(this.shelves ?? 0) > 1 ? 's' : ''} autour · niveau <b class="xp-level"></b>`;
+      hint = 'Pose un objet et du lapis, puis choisis un enchantement · un livre enchanté s\'applique ici aussi';
+      const c = this.craft;
+      top = `<div class="box"><div class="enchant">
+        <div class="col">${slot(this.arrayRef('enchant', c, 0, (st) => st.count === 1 || st.id === 'livre'), 'ench-item')}
+          ${slot(this.arrayRef('enchant', c, 1, (st) => st.id === 'lapis' || st.id === 'livre_enchante'), 'ench-lapis')}</div>
+        <div class="offers"></div></div></div>`;
+    } else if (k === 'alambic') {
+      title = 'Alambic'; plank = 'gold'; subtitle = '<span class="brew-state"></span>';
+      hint = 'Fioles d\'eau en bas, ingrédient en haut, poudre de flambeur pour le feu';
+      const s = this.be.slots;
+      const isPotion = (st) => getItem(st.id)?.kind === 'potion';
+      top = `<div class="box"><div class="brewing">
+        <div class="col">${slot(this.arrayRef('brew', s, 4, (st) => st.id === 'poudre_flambeur'))}<span class="fuel-left"></span></div>
+        <div class="col center">${slot(this.arrayRef('brew', s, 3, (st) => INGREDIENTS.has(st.id)))}
+          <div class="cook"><div class="track"><div class="fill"></div></div></div>
+          <div class="bottles">${[0, 1, 2].map((i) => slot(this.arrayRef('brew', s, i, isPotion))).join('')}</div></div>
       </div></div>`;
     } else if (k === 'coffre') {
       title = 'Coffre';
@@ -335,6 +364,8 @@ export class InventoryScreen {
       el.querySelector('.result-name').textContent = out ? itemName(out.id) : '';
     }
     if (this.kind === 'fourneau') this.renderFurnace();
+    if (this.kind === 'alambic') this.renderBrewing();
+    if (this.kind === 'enchantement') this.renderEnchant();
     this.renderFooter();
     this.renderCursor();
   }
@@ -350,7 +381,78 @@ export class InventoryScreen {
     const kinds = { block: 'Bloc', tool: 'Outil', weapon: 'Arme', food: 'Nourriture', material: 'Matériau', bucket: 'Seau', armor: 'Armure', seed: 'Graines' };
     const max = maxDurability(s.id);
     name.textContent = itemName(s.id);
-    meta.textContent = `${kinds[it?.kind] ?? ''} · ${max ? `${max - (s.damage ?? 0)}/${max}` : `×${s.count}`}`;
+    const extra = [];
+    if (s.ench) extra.push(describeEnchants(s, lang));
+    const effect = it?.potion?.effect;
+    if (effect) {
+      const sec = effect.seconds ?? 0;
+      extra.push(effect.type === 'soin' ? 'Soin instantané' : `${EFFECT_INFO[effect.type]?.name ?? effect.type} ${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`);
+    }
+    if (it?.capacity) extra.push(`eau ${it.capacity - (s.damage ?? 0)}/${it.capacity}`);
+    Object.assign(kinds, { potion: 'Potion', rod: 'Outil', book: 'Livre', watering_can: 'Outil' });
+    meta.textContent = [kinds[it?.kind] ?? '', max ? `${max - (s.damage ?? 0)}/${max}` : `×${s.count}`, ...extra.filter(Boolean)].join(' · ');
+  }
+
+  /** Table d'enchantement : trois offres (ou l'application d'un livre). */
+  renderEnchant() {
+    const box = this.root.querySelector('.enchant .offers');
+    if (!box) return;
+    const p = this.player;
+    const [item, lapis] = this.craft;
+    const lvl = this.root.querySelector('.xp-level');
+    if (lvl) lvl.textContent = p.xp.level;
+    const can = (cost, lap) => p.creative || (p.xp.level >= cost && (lap === 0 || (lapis?.id === 'lapis' && lapis.count >= lap)));
+    let html = '';
+    if (item && lapis?.id === 'livre_enchante') {
+      const cost = bookCost(lapis);
+      const result = applyBook(item, lapis);
+      html = `<button class="offer${result && can(cost, 0) ? '' : ' off'}" data-book>
+        <span class="offer-cost">${cost}</span><span class="offer-text"><b>Appliquer le livre</b>
+        <small>${result ? describeEnchants(result, lang) : 'Rien ne s\'applique à cet objet'}</small></span></button>`;
+    } else {
+      this.offers = isEnchantable(item) ? enchantOffers(item, this.shelves ?? 0, p.xp.seed) : [];
+      html = [0, 1, 2].map((i) => {
+        const o = this.offers[i];
+        if (!o) return `<button class="offer off" disabled><span class="offer-cost">—</span><span class="offer-text"><small>${i === 0 ? 'Pose un outil, une arme, une armure, une canne ou un livre' : ''}</small></span></button>`;
+        const n = Object.keys(o.ench).length;
+        return `<button class="offer${can(o.cost, o.lapis) ? '' : ' off'}" data-offer="${i}">
+          <span class="offer-cost">${o.cost}</span><span class="offer-text"><b>${enchantLabel(o.hint.id, o.hint.level, lang)}${n > 1 ? ' …' : ''}</b>
+          <small>${o.lapis} lapis · ${o.lapis} niveau${o.lapis > 1 ? 'x' : ''}${n > 1 ? ` · ${n} enchantements` : ''}</small></span></button>`;
+      }).join('');
+    }
+    if (html !== this.lastOffers) { this.lastOffers = html; box.innerHTML = html; }
+  }
+
+  /** Clic sur une offre (ou sur « Appliquer le livre »). */
+  clickEnchant(target) {
+    const p = this.player;
+    const [item, lapis] = this.craft;
+    if (target.dataset.book !== undefined) {
+      const cost = bookCost(lapis);
+      const result = applyBook(item, lapis);
+      if (!result || (!p.creative && !p.xp.spend(cost))) return;
+      this.craft[0] = result;
+      this.craft[1] = null;
+    } else {
+      const o = this.offers?.[Number(target.dataset.offer)];
+      const result = applyOffer(item, o, p, lapis);
+      if (!result) return;
+      this.craft[0] = result;
+      if (lapis && lapis.count <= 0) this.craft[1] = null;
+      p.xp.reseed();
+    }
+    events.emit('player:enchant', {});
+    this.lastOffers = null;
+  }
+
+  renderBrewing() {
+    const be = this.be;
+    const fill = this.root.querySelector('.brewing .fill');
+    if (fill) fill.style.width = `${Math.round((be.brew / BREW_SECONDS) * 100)}%`;
+    const fuel = this.root.querySelector('.fuel-left');
+    if (fuel) fuel.textContent = be.fuel > 0 ? `${be.fuel}/${FUEL_BREWS}` : '';
+    const state = this.root.querySelector('.brew-state');
+    if (state) state.textContent = canBrew(be) ? (be.fuel > 0 || be.slots[4] ? `Infusion · ${Math.ceil(BREW_SECONDS - be.brew)} s` : 'Il manque de la poudre de flambeur') : 'Fiole d\'eau + verrue ardente pour commencer';
   }
 
   renderFurnace() {
@@ -373,6 +475,13 @@ export class InventoryScreen {
 
   /** Appelé chaque image : rafraîchit le fourneau (cuisson en cours). */
   update() {
+    if (this.kind === 'enchantement') { this.renderEnchant(); return; }
+    if (this.kind === 'alambic') {
+      this.renderBrewing();
+      const sig = JSON.stringify(this.be.slots);
+      if (sig !== this.lastSig) { this.lastSig = sig; this.render(); }
+      return;
+    }
     if (this.kind !== 'fourneau') return;
     this.renderFurnace();
     const sig = JSON.stringify(this.be.slots);
@@ -384,6 +493,8 @@ export class InventoryScreen {
   onMouseDown(e) {
     e.preventDefault();
     if (e.target.closest('[data-close]')) { this.close(); return; }
+    const offer = e.target.closest('[data-offer], [data-book]');
+    if (offer) { if (!offer.classList.contains('off')) { this.clickEnchant(offer); this.render(); } return; }
     const tabBtn = e.target.closest('[data-tab]');
     if (tabBtn) {
       this.creativeTab = tabBtn.dataset.tab;
@@ -487,6 +598,9 @@ export class InventoryScreen {
     if (ref.group === 'furnaceOut') {
       const s = ref.get();
       if (!s) return;
+      // L'expérience de la cuisson est rendue quand on vide la sortie.
+      const xp = takeFurnaceXp(this.be);
+      if (xp) events.emit('furnace:take', { xp });
       if (shift) {
         const left = this.player.inventory.add(s.id, s.count);
         ref.set(left ? { ...s, count: left } : null);
@@ -540,9 +654,20 @@ export class InventoryScreen {
       this.player.armor.set(armorIndex, s);
       left = 0;
     } else if (ref.group !== 'inv') {
-      left = inv.add(s.id, s.count, s.damage ?? 0);
+      left = inv.add(s.id, s.count, s.damage ?? 0, s.ench);
     } else if (this.kind === 'coffre') {
       left = this.addToArray(this.be.slots, s);
+    } else if (this.kind === 'alambic') {
+      const slots = this.be.slots;
+      const target = s.id === 'poudre_flambeur' && !(slots[3] && slots[4]) ? (slots[4] ? 3 : 4)
+        : INGREDIENTS.has(s.id) ? 3 : getItem(s.id)?.kind === 'potion' ? 0 : -1;
+      if (target === 0) {
+        for (let i = 0; i < 3 && left > 0; i++) if (!slots[i]) { slots[i] = { ...s, count: 1 }; left--; }
+      } else if (target >= 0) left = this.addToArray(slots, s, target, target + 1);
+    } else if (this.kind === 'enchantement') {
+      const i = s.id === 'lapis' || s.id === 'livre_enchante' ? 1 : 0;
+      if (!this.craft[i] && (i === 1 || s.count === 1 || s.id === 'livre')) { this.craft[i] = s; left = 0; }
+      else if (i === 1 && same(this.craft[1], s)) left = this.addToArray(this.craft, s, 1, 2);
     } else if (this.kind === 'fourneau') {
       const slots = this.be.slots;
       const target = fuelValue(s.id) > 0 && !(smeltResult(s.id) && !slots[0]) ? 1 : smeltResult(s.id) ? 0 : -1;

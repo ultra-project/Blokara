@@ -1,0 +1,26 @@
+{
+ "_comment": "Chantier « survie » : enchantement, potions, pêche, agriculture. Fusionné par src/gameplay/crafting.js.",
+ "tags": {},
+ "shaped": [
+  { "pattern": [" L ", "DOD", "OOO"], "key": { "L": "livre", "D": "diamant", "O": "obsidienne" }, "result": { "id": "table_enchantement", "count": 1 } },
+  { "pattern": [" B ", "PPP"], "key": { "B": "baton_flambeur", "P": "#pierres_taillees" }, "result": { "id": "alambic", "count": 1 } },
+  { "pattern": ["V V", " V "], "key": { "V": "verre" }, "result": { "id": "fiole", "count": 3 } },
+  { "pattern": ["  B", " BF", "B F"], "key": { "B": "baton", "F": "ficelle" }, "result": { "id": "canne_a_peche", "count": 1 } },
+  { "pattern": ["P P", "P P", "PPP"], "key": { "P": "#planches" }, "result": { "id": "composteur", "count": 1 } },
+  { "pattern": ["P P", " P "], "key": { "P": "#planches" }, "result": { "id": "bol", "count": 4 } },
+  { "pattern": ["I  ", "ISI", " I "], "key": { "I": "lingot_fer", "S": "seau" }, "result": { "id": "arrosoir", "count": 1 } },
+  { "pattern": ["NNN", "NCN", "NNN"], "key": { "N": "pepite_or", "C": "carotte" }, "result": { "id": "carotte_doree", "count": 1 } },
+  { "pattern": ["NNN", "NCN", "NNN"], "key": { "N": "pepite_or", "C": "tranche_pasteque" }, "result": { "id": "pasteque_scintillante", "count": 1 } }
+ ],
+ "shapeless": [
+  { "ingredients": ["citrouille"], "result": { "id": "graines_citrouille", "count": 4 } },
+  { "ingredients": ["tranche_pasteque"], "result": { "id": "graines_pasteque", "count": 1 } },
+  { "ingredients": ["citrouille", "sucre", "oeuf"], "result": { "id": "tarte_citrouille", "count": 1 } },
+  { "ingredients": ["bol", "betterave", "betterave", "betterave", "betterave", "betterave", "betterave"], "result": { "id": "soupe_betterave", "count": 1 } },
+  { "ingredients": ["bol", "champignon_brun", "champignon_rouge"], "result": { "id": "ragout_champignons", "count": 1 } }
+ ],
+ "smelting": [
+  { "input": "saumon_cru", "result": "saumon_cuit" }
+ ],
+ "fuels": {}
+}
