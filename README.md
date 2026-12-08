@@ -169,6 +169,19 @@ Code : `src/gameplay/` (`xp.js`, `xpOrbs.js`, `enchanting.js`, `potions.js`, `fi
 
 Code : `src/gameplay/blocs.js` (hache, patine, coraux, éponge) ; tests : `tests/blocs.test.js`.
 
+## Objets génériques
+
+| Famille | Détail |
+| --- | --- |
+| **Cuivre** | Pioche, pelle, hache, houe, épée (entre la pierre et le fer), casque, plastron, jambières, bottes |
+| **Mailles** | Armure de mailles, faite d'anneaux de fer (8 pépites de fer → 2 anneaux) |
+| **Lances** | Du bois au diamant : 1,5 bloc d'allonge, coup lent et lourd |
+| **Minerais bruts** | Les minerais de fer, d'or et de cuivre donnent du minerai brut, à cuire ; blocs de minerai brut ; pépites de fer et de cuivre |
+| **Nourriture** | Cookie, gâteau, pomme dorée (régénération), algue séchée, ragoût de lapin, fiole de miel, pomme de terre verte (poison) |
+| **Objets** | **Seau de lait** (seau sur une vache ; chasse tous les effets), boussole, montre, **longue-vue** (clic droit maintenu : zoom), **bouclier** (clic droit maintenu : arrête les coups des créatures et les flèches), éclat d'améthyste, alvéole de miel, fèves de cacao |
+
+Données : `src/data/items.json`, `src/data/recipes-objets.json` ; tests : `tests/objets.test.js`.
+
 ## Architecture
 
 ```

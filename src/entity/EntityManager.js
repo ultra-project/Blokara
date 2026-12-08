@@ -659,6 +659,17 @@ export class EntityManager {
       return true;
     }
 
+    if (held === 'seau' && entity.type === 'vache' && !entity.baby) {
+      // Traite : le seau vide devient un seau de lait.
+      if (!player.creative && player.mode !== 'creatif' && player.inventory) {
+        const slot = player.selected ?? 0;
+        if ((player.inventory.get?.(slot)?.count ?? 1) <= 1) player.inventory.set(slot, { id: 'seau_lait', count: 1 });
+        else { player.inventory.removeFrom(slot, 1); player.inventory.add('seau_lait', 1); }
+      }
+      events.emit('mob:ambient', { mob: entity, x: p.x, y: p.y, z: p.z, type: entity.type, milk: true });
+      return true;
+    }
+
     if (held === 'cisailles' && entity.type === 'mouton') {
       if (entity.sheared || entity.baby) return false;
       entity.sheared = true;

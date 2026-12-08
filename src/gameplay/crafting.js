@@ -7,6 +7,7 @@ import recipesCreatures from '../data/recipes-creatures.json' with { type: 'json
 import recipesNature from '../data/recipes-nature.json' with { type: 'json' };
 import recipesSurvie from '../data/recipes-survie.json' with { type: 'json' };
 import recipesBlocs from '../data/recipes-blocs.json' with { type: 'json' };
+import recipesObjets from '../data/recipes-objets.json' with { type: 'json' };
 import baseLoot from '../data/loot.json' with { type: 'json' };
 import lootConstruction from '../data/loot-construction.json' with { type: 'json' };
 import lootAgriculture from '../data/loot-agriculture.json' with { type: 'json' };
@@ -17,7 +18,7 @@ import lootBlocs from '../data/loot-blocs.json' with { type: 'json' };
 
 // Chaque chantier a ses fichiers de recettes et de butin ; on les fusionne ici.
 const recipes = { tags: {}, shaped: [], shapeless: [], smelting: [], fuels: {}, smeltSeconds: baseRecipes.smeltSeconds };
-for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures, recipesNature, recipesSurvie, recipesBlocs]) {
+for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEquipement, recipesCreatures, recipesNature, recipesSurvie, recipesBlocs, recipesObjets]) {
   for (const [k, v] of Object.entries(r.tags ?? {})) recipes.tags[k] = [...new Set([...(recipes.tags[k] ?? []), ...v])];
   recipes.shaped.push(...(r.shaped ?? []));
   recipes.shapeless.push(...(r.shapeless ?? []));

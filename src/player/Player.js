@@ -26,6 +26,11 @@ const STEP_HEIGHT = 0.6;
 const WATER_CLIMB_SPEED = 5.5;   // sortie de l'eau : ~0,5 bloc au-dessus de la surface
 const REACH = { survie: 4.5, creatif: 5 };
 const ATTACK_REACH = 3;
+
+/** Le bouclier levé arrête-t-il ce coup ? (créatures et projectiles ; pas la chute, le feu, la faim…) */
+export function shieldBlocks(source, blocking) {
+  return !!blocking && (source === 'mob' || source === 'projectile');
+}
 const DOUBLE_TAP = 0.3;           // s
 const CREATIVE_REPEAT = 0.25;
 const PLACE_REPEAT_FIRST = 0.3;  // s avant que la pose se répète en maintenant le clic droit
@@ -601,7 +606,7 @@ export class Player {
     this.mouse.left = true;
     this.actionCooldown = 0;
     // Une créature plus proche que le bloc visé : on frappe.
-    const hit = this.entities?.pickEntity(this.eye, this.lookDir, ATTACK_REACH);
+    const hit = this.entities?.pickEntity(this.eye, this.lookDir, ATTACK_REACH + (this.heldItem?.tool?.reach ?? 0));
     if (hit && (!this.target || hit.distance < this.target.distance)) {
       this.attackEntity(hit.entity);
       this.mouse.left = false;
@@ -894,6 +899,11 @@ export class Player {
   // --- Vie ---------------------------------------------------------------------
 
   /** API pour les créatures et l'environnement (§7.3). Retourne true si les dégâts sont appliqués. */
+  /** Bouclier tenu et levé (clic droit maintenu). */
+  get blocking() {
+    return !!this.mouse?.right && this.heldItem?.kind === 'shield';
+  }
+
   /** Points d'armure et robustesse portés. */
   get armorStats() {
     return armorStats(this.armor.slots);
@@ -906,6 +916,12 @@ export class Player {
       if (this.difficulty === 'paisible') return false;
       if (this.difficulty === 'facile') amount = Math.min(amount / 2 + 1, amount);
       else if (this.difficulty === 'difficile') amount *= 1.5;
+    }
+    // Bouclier levé (clic droit maintenu) : il encaisse les coups des créatures et les projectiles.
+    if (shieldBlocks(source, this.blocking)) {
+      this.useDurability(this.selected, Math.max(1, Math.floor(amount)));
+      events.emit('player:block', { amount, source });
+      return false;
     }
     // Armure : réduction, puis usure des pièces portées.
     if (ARMORED_SOURCES.has(source)) {
