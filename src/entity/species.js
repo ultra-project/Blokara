@@ -119,6 +119,66 @@ export const SPECIES = {
     hp: 16, width: 2.0, height: 2.0, hostile: true, speed: 1.4, runSpeed: 2.6, eye: 1.2,
     hops: true, slime: true, melee: 4, attackInterval: 0.8, safeFall: Infinity,
   },
+  // --- Créatures inventées (chantier « créatures ») -----------------------------------------------
+  // Sentinelle de pierre : gardienne des villages, lente et lourde ; elle frappe les hostiles proches et
+  // se défend si on la frappe. Bonhomme de givre : garde des terres enneigées qui lance des boules de neige.
+  sentinelle: {
+    hp: 60, width: 1.2, height: 2.6, speed: 0.9, runSpeed: 2.4, eye: 2.25, guard: 16, neutral: true,
+    melee: 10, attackInterval: 1.4, safeFall: Infinity, knockbackResist: 0.8,
+  },
+  bonhomme_givre: {
+    hp: 8, width: 0.6, height: 1.8, speed: 0.9, runSpeed: 2.0, eye: 1.5, guard: 12, ranged: true,
+    projectile: 'boulette', attackInterval: 1.2,
+  },
+  // Rôdeur d'ombre : grande silhouette encapuchonnée de la nuit ; neutre, il se téléporte quand on le
+  // blesse (ou quand il tombe à l'eau) et déplace parfois un bloc de terre ou de sable.
+  rodeur: {
+    hp: 40, width: 0.6, height: 2.9, speed: 1.3, runSpeed: 4.6, eye: 2.6, category: 'hostile', neutral: true,
+    melee: 7, attackInterval: 1.0, teleports: true, movesBlocks: true,
+  },
+  // Engoulevent de nuit : oiseau nocturne qui tourne haut au-dessus du joueur puis pique sur lui.
+  engoulevent: {
+    hp: 20, width: 0.9, height: 0.5, hostile: true, speed: 1.4, runSpeed: 3.0, eye: 0.3, swoops: true,
+    flySpeed: 6.5, melee: 4, attackInterval: 1.0, safeFall: Infinity,
+  },
+  // Herboriste : ermite des marais qui lance des fioles empoisonnées.
+  herboriste: {
+    hp: 26, width: 0.6, height: 1.95, hostile: true, speed: 1.1, runSpeed: 3.0, eye: 1.62, ranged: true,
+    projectile: 'boulette', poisons: 5, attackInterval: 2.4,
+  },
+  // Baudroie des abysses : poisson-lanterne des fonds marins qui mord le nageur.
+  baudroie: {
+    hp: 24, width: 0.9, height: 0.7, speed: 1.0, runSpeed: 3.6, eye: 0.4, swims: true, category: 'water',
+    lurks: true, melee: 4, attackInterval: 1.2,
+  },
+  // Variantes de biome des morts-vivants.
+  momie: {
+    hp: 20, width: 0.6, height: 1.9, hostile: true, speed: 1.2, runSpeed: 3.5, eye: 1.65,
+    melee: 3, attackInterval: 1.0, hungers: 6,
+  },
+  noye: {
+    hp: 20, width: 0.6, height: 1.9, hostile: true, speed: 1.2, runSpeed: 3.5, eye: 1.65, burns: true,
+    melee: 3, attackInterval: 1.0, amphibious: true, swimSpeed: 2.4,
+  },
+  squelette_givre: {
+    hp: 20, width: 0.6, height: 1.9, hostile: true, speed: 1.2, runSpeed: 3.2, eye: 1.65, burns: true,
+    ranged: true, attackInterval: 1.8, chills: 4,
+  },
+  // Brigand : bandit des grands chemins, armé d'un arc.
+  brigand: {
+    hp: 24, width: 0.6, height: 1.9, hostile: true, speed: 1.3, runSpeed: 3.4, eye: 1.62, ranged: true,
+    attackInterval: 1.6,
+  },
+  // Lucine : luciole géante et paisible ; elle rapporte au joueur les objets pareils à celui qu'il tient.
+  lucine: {
+    hp: 10, width: 0.4, height: 0.4, speed: 1.0, runSpeed: 2.6, eye: 0.2, collects: true, flySpeed: 3.6,
+    slowFall: true, safeFall: Infinity, silent: true,
+  },
+  // Fouisseur : gros herbivore au long museau qui déterre des graines.
+  fouisseur: {
+    hp: 28, width: 1.4, height: 1.5, speed: 0.8, runSpeed: 2.0, eye: 1.2, food: 'graines_citrouille', digs: true,
+    babyChance: 0.15,
+  },
   // --- Fournaise -------------------------------------------------------------------------------
   groinard: {
     hp: 16, width: 0.6, height: 1.95, speed: 1.2, runSpeed: 3.6, eye: 1.7, nether: true, category: 'hostile',

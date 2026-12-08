@@ -892,5 +892,17 @@
  "block.phare": "Phare",
  "block.ancre_retour": "Ancre de retour",
  "block.phare.on": "Le phare brille : Rapidité et Force alentour",
- "block.ancre_retour.set": "Point de réapparition fixé à l'ancre"
+ "block.ancre_retour.set": "Point de réapparition fixé à l'ancre",
+ "mob.sentinelle": "Sentinelle de pierre",
+ "mob.bonhomme_givre": "Bonhomme de givre",
+ "mob.rodeur": "Rôdeur d'ombre",
+ "mob.engoulevent": "Engoulevent de nuit",
+ "mob.herboriste": "Herboriste",
+ "mob.baudroie": "Baudroie des abysses",
+ "mob.momie": "Momie des sables",
+ "mob.noye": "Noyé des marées",
+ "mob.squelette_givre": "Squelette givré",
+ "mob.brigand": "Brigand",
+ "mob.lucine": "Lucine",
+ "mob.fouisseur": "Fouisseur"
 }

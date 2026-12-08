@@ -12,6 +12,7 @@ import {
   ExplodeGoal, SlimeGoal, SwimGoal, FlyGoal, BarterGoal, HoverGoal, GhastGoal, StriderGoal,
   CounselGoal, FollowPartnerGoal, PaperGoal,
 } from './ai.js';
+import { SwoopGoal, LucineGoal, LurkGoal } from './ai-inventees.js';
 import { BLOCK } from '../world/blocks.js';
 import { events } from '../events.js';
 import { MIN_Y } from '../world/constants.js';
@@ -44,8 +45,12 @@ function buildGoals(m) {
   // Élise.
   if (s.paper) return [new PaperGoal(m)];
   if (s.counsel) return [new CounselGoal(m), new PanicGoal(m), new WanderGoal(m), ...look()];
+  // Créatures inventées.
+  if (s.swoops) return [new SwoopGoal(m)];
+  if (s.collects) return [new LucineGoal(m)];
+  if (s.lurks) return [new LurkGoal(m)];
   if (s.guard) {
-    const goals = [new MeleeGoal(m), new WanderGoal(m), ...look()];
+    const goals = [s.ranged ? new RangedGoal(m) : new MeleeGoal(m), new WanderGoal(m), ...look()];
     if (s.patrols) goals.push(new FollowPartnerGoal(m));
     return goals;
   }
@@ -665,7 +670,7 @@ export class Mob {
     const v = this.body.velocity;
     if (dir && knockback > 0) {
       const len = Math.hypot(dir.x, dir.z) || 1;
-      const kb = (critical ? 9.5 : 8) * knockback * (this.base.slime && this.size > 1 ? 0.5 : this.base.ghast ? 0.4 : 1);
+      const kb = (critical ? 9.5 : 8) * knockback * (1 - (this.base.knockbackResist ?? 0)) * (this.base.slime && this.size > 1 ? 0.5 : this.base.ghast ? 0.4 : 1);
       v.x = (dir.x / len) * kb;
       v.z = (dir.z / len) * kb;
       if (this.body.onGround || this.body.inWater) v.y = this.base.swims ? 2 : 6.4;
@@ -690,6 +695,7 @@ export class Mob {
         : dir ? { x: this.position.x - dir.x, z: this.position.z - dir.z } : null;
     }
     if (this.hp <= 0) this.die();
+    else if (s.teleports) this.ctx?.teleportAway?.(this); // rôdeur d'ombre : il disparaît et reparaît plus loin
     return true;
   }
 
@@ -777,6 +783,7 @@ export class Mob {
       fuse: s.explodes ? this.fuse / (s.fuse * 20) : 0, baby: this.baby,
       charge: this.chargeTicks / 20, barter: this.barterTicks > 0 ? 1 : 0, cold: this.cold,
       counsel: this.counselTicks > 0 ? 1 : 0,
+      holding: this.heldBlock != null ? 1 : 0,
     });
 
     // Échelle : petit, slime selon sa taille (qui s'écrase à l'atterrissage et s'étire au saut), rampeur qui gonfle.

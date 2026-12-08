@@ -43,6 +43,8 @@ import {
   ELISE_ANCHOR_RADIUS, pickEliseType, eliseGroupSize, canSpawnEliseAt,
 } from './spawning.js';
 import { findGround } from './ai.js';
+import { carryItems } from './ai-inventees.js';
+import { specialTick, teleportAway } from './specials.js';
 import { Effects } from './effects.js';
 import { events } from '../events.js';
 import { getItem, maxStack } from '../items/items.js';
@@ -198,6 +200,8 @@ export class EntityManager {
       if (reader.ready(it.position.x, it.position.z)) it.tick(reader);
     }
     this.updateItems();
+    carryItems(this.items);
+    for (const m of this.mobs) if (!m.frozen && m.alive && (m.base.digs || m.base.teleports)) specialTick(this, m);
 
     // 3. Apparitions et disparitions.
     if (this.spawning) this.updateSpawning();
@@ -446,6 +450,11 @@ export class EntityManager {
     return best && this.lineOfSight(guard, best) ? best : null;
   }
 
+  /** Rôdeur d'ombre : il disparaît et reparaît sur un sol libre à quelques blocs de là. */
+  teleportAway(mob) {
+    return teleportAway(this, mob);
+  }
+
   /** Dégâts infligés au joueur par une créature ou un projectile (l'invulnérabilité est gérée par le joueur). */
   hurtPlayer(attacker, amount, source, dx, dz) {
     const pl = this.player;
@@ -453,6 +462,13 @@ export class EntityManager {
     const knockback = new THREE.Vector3(dx, 0, dz);
     if (knockback.lengthSq() > 0) knockback.normalize();
     const hit = pl.damage(amount, { source, knockback, attacker });
+    // Créatures inventées : poison (herboriste), faim (momie), lenteur (squelette givré), coups et projectiles.
+    const fx = attacker?.base;
+    if (hit && fx && pl.vitals?.addEffect && pl.mode !== 'creatif') {
+      if (fx.poisons) pl.vitals.addEffect('poison', fx.poisons);
+      if (fx.hungers) pl.vitals.addEffect('faim', fx.hungers);
+      if (fx.chills) pl.vitals.addEffect('lenteur', fx.chills);
+    }
     if (hit && attacker instanceof Mob && attacker.alive) {
       // Les loups apprivoisés défendent leur maître.
       for (const m of this.mobs) {
@@ -526,6 +542,8 @@ export class EntityManager {
   }
 
   shootArrow(mob, target) {
+    // Bonhomme de givre, herboriste : boule de neige ou fiole plutôt qu'une flèche.
+    if (mob.base?.projectile) return this.shootFireball(mob, target, mob.base.projectile);
     const from = new THREE.Vector3(mob.position.x, mob.position.y + mob.spec.eye - 0.15, mob.position.z);
     const th = target.height ?? target.spec?.height ?? 1.8;
     const to = new THREE.Vector3(target.position.x, target.position.y + th * 0.65, target.position.z);
@@ -1125,6 +1143,12 @@ export class EntityManager {
       const y = this.surfaceY(x, z, from);
       if (y === null || this.reader.get(x, y - 1, z) !== path) continue;
       this.spawnVillagers(x, y, z, 2);
+      // Une sentinelle de pierre veille sur un village sur trois.
+      const guarded = this.mobs.some((m) => m.type === 'sentinelle' && m.position.distanceToSquared({ x, y, z }) < 48 * 48);
+      if (!guarded && this.rng() < 0.35) {
+        const s = this.spawnMob('sentinelle', x + 0.5, y, z + 0.5);
+        s.anchor = { x: x + 0.5, z: z + 0.5, radius: VILLAGE_RADIUS };
+      }
       return;
     }
   }

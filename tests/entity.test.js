@@ -189,7 +189,7 @@ test('butin : objets connus, quantités dans les bornes', () => {
   assert.deepEqual(rollLoot('vache', () => 0.999), [{ id: 'cuir', count: 2 }, { id: 'boeuf_cru', count: 3 }]);
 });
 
-test('points de vie des 36 créatures de surface', () => {
+test('points de vie des 48 créatures de surface', () => {
   const hp = Object.fromEntries(Object.entries(SPECIES).filter(([, s]) => !s.nether && !s.elise).map(([k, s]) => [k, s.hp]));
   assert.deepEqual(hp, {
     vache: 10, cochon: 10, mouton: 8, poulet: 4, lapin: 3, chevre: 10, renard: 10, perroquet: 6, tortue: 30,
@@ -198,6 +198,8 @@ test('points de vie des 36 créatures de surface', () => {
     cheval: 22, ane: 18, chat: 10, panda: 20, tatou: 12, dromadaire: 32, lama: 20, grenouille: 8, abeille: 10,
     dauphin: 10, axolotl: 14,
     zombie: 20, squelette: 20, araignee: 16, rampeur: 20, slime: 16,
+    sentinelle: 60, bonhomme_givre: 8, rodeur: 40, engoulevent: 20, herboriste: 26, baudroie: 24,
+    momie: 20, noye: 20, squelette_givre: 20, brigand: 24, lucine: 10, fouisseur: 28,
   });
 });
 
@@ -281,7 +283,7 @@ test('apparition : disparition des hostiles et biomes des passifs', () => {
   assert.equal(pickPassiveType('ocean'), null);
   for (let i = 0; i < 200; i++) {
     const t = pickPassiveType('plaines');
-    assert.ok(['vache', 'mouton', 'cochon', 'poulet', 'lapin', 'papillon', 'canard', 'herisson', 'cheval', 'ane', 'abeille'].includes(t), t);
+    assert.ok(['vache', 'mouton', 'cochon', 'poulet', 'lapin', 'papillon', 'canard', 'herisson', 'cheval', 'ane', 'abeille', 'fouisseur'].includes(t), t);
   }
 });
 
@@ -537,7 +539,7 @@ function listen(name, fn) {
 test('chaque espèce s\'instancie, a un modèle animable et un nom', async () => {
   const fr = (await import('../src/lang/fr.json', { with: { type: 'json' } })).default;
   const en = (await import('../src/lang/en.json', { with: { type: 'json' } })).default;
-  assert.equal(Object.keys(SPECIES).filter((t) => !SPECIES[t].nether && !SPECIES[t].elise).length, 36, '36 créatures de surface');
+  assert.equal(Object.keys(SPECIES).filter((t) => !SPECIES[t].nether && !SPECIES[t].elise).length, 48, '48 créatures de surface');
   for (const t of NEW_TYPES) assert.ok(SPECIES[t], t);
   const { entities } = makeManager(makeWorld(), { mode: 'creatif' });
   for (const type of Object.keys(SPECIES)) {

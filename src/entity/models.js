@@ -2007,6 +2007,269 @@ function dauphin() {
   };
 }
 
+// --- Créatures inventées (chantier « créatures ») --------------------------------------------------
+
+/** Recolore toutes les pièces d'un modèle (les pixels lumineux, comme les yeux, gardent leur couleur). */
+function retint(def, fn) {
+  for (const part of def.parts) {
+    if (!part.paint) continue;
+    const base = part.paint;
+    part.paint = (p) => { const c = base(p); return c[3] ? c : fn(c, p); };
+  }
+  return def;
+}
+const lum = (c) => (c[0] * 0.3 + c[1] * 0.55 + c[2] * 0.15) / 255;
+
+/** Momie des sables : mort-vivant du désert, emmailloté de bandelettes jaunies. */
+function momie() {
+  const cloth = rgb(0xd8c49a), clothDark = rgb(0xa88e62), gap = rgb(0x4a3a2a);
+  return retint(zombie(), (c, p) => {
+    const band = (Math.round(p.my * 22 + p.mx * 5 + p.mz * 3) % 4 + 4) % 4;
+    if (band === 0) return clothDark;
+    if (lum(c) < 0.14) return gap;
+    return vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1101) > 0.72 ? mul(cloth, 0.9) : cloth;
+  });
+}
+
+/** Noyé des marées : mort-vivant gorgé d'eau, peau verdâtre et algues accrochées. */
+function noye() {
+  const sea = [52, 128, 118], weed = rgb(0x2e6a32);
+  return retint(zombie(), (c, p) => {
+    if (vnoise(p.mx * 7, p.my * 5, p.mz * 7, 1103) > 0.74) return weed;
+    return mix(c, sea, 0.5);
+  });
+}
+
+/** Squelette givré : squelette des terres gelées, os bleutés et écharpe de givre. */
+function squelette_givre() {
+  const ice = [176, 214, 240];
+  return retint(squelette(), (c, p) => {
+    const frost = vnoise(p.mx * 10, p.my * 10, p.mz * 10, 1107) > 0.7;
+    return frost ? mix(c, [240, 250, 255], 0.7) : mix(c, ice, 0.4);
+  });
+}
+
+/** Sentinelle de pierre : grand gardien de pierre taillée, mousse aux épaules, rune lumineuse au torse. */
+function sentinelle() {
+  const stone = rgb(0x8e8c86), stoneDark = rgb(0x6a6862), moss = rgb(0x4e7a3a), rune = glow(0x6ae0e8, 0.95);
+  const rock = (p) => {
+    const n = vnoise(p.mx * 5, p.my * 5, p.mz * 5, 1111);
+    if (p.face === 'py' && n > 0.55) return moss;
+    if (Math.abs(Math.round(p.my * 6) - p.my * 6) < 0.06) return stoneDark; // assises de pierre
+    return n > 0.7 ? mul(stone, 0.9) : n < 0.25 ? mul(stone, 1.08) : stone;
+  };
+  const torsoPaint = (p) => {
+    if (p.face === 'pz' && Math.abs(p.x) < 0.1 && Math.abs(p.y) < 0.14 && (Math.abs(p.x) < 0.03 || Math.abs(Math.abs(p.y) - 0.1) < 0.03)) return rune;
+    return rock(p);
+  };
+  const headPaint = (p) => {
+    if (p.face === 'pz') {
+      if (p.j === 2 && (p.i === 1 || p.i === p.W - 2)) return glow(0x7af0ff);
+      if (p.j === 1 && p.i >= 1 && p.i <= p.W - 2) return stoneDark; // arcade
+    }
+    return rock(p);
+  };
+  const parts = biped({
+    legH: 0.95, legW: 0.34, torso: [0.98, 0.95, 0.56], armW: 0.3, armL: 1.3, head: [0.48, 0.5, 0.48],
+    legPaint: rock, torsoPaint, armPaint: (p) => (p.y < -0.5 ? stoneDark : rock(p)), headPaint,
+    extras: [
+      { name: 'brow', parent: 'head', size: [0.52, 0.1, 0.12], pivot: [0, 0.34, 0.24], paint: rock },
+      { name: 'mossL', parent: 'torso', geo: 'moss', size: [0.3, 0.08, 0.5], pivot: [0.32, 0.98, 0], paint: () => moss },
+      { name: 'mossR', parent: 'torso', geo: 'moss', size: [0.3, 0.08, 0.5], pivot: [-0.32, 0.98, 0] },
+    ],
+  });
+  return { kind: 'biped', density: 12, legSwing: 0.4, parts };
+}
+
+/** Bonhomme de givre : trois boules de neige, bras en branches, bonnet et écharpe tricotés. */
+function bonhomme_givre() {
+  const snow = rgb(0xf2f6fa), shade = rgb(0xd4e0ea), twig = rgb(0x5a3e26), coal = rgb(0x1a1a1e);
+  const red = rgb(0xc8323a), stripe = rgb(0xf0e6d0);
+  const snowy = (p) => (vnoise(p.mx * 8, p.my * 8, p.mz * 8, 1121) > 0.7 ? shade : snow);
+  const headPaint = (p) => {
+    if (p.face === 'pz') {
+      if (p.j === 2 && (p.i === 1 || p.i === p.W - 2)) return coal;
+      if (p.j === 5 && p.i >= 2 && p.i <= p.W - 3 && p.i % 2 === 0) return coal; // sourire de charbon
+    }
+    return snowy(p);
+  };
+  const parts = biped({
+    legH: 0.45, legW: 0.34, torso: [0.62, 0.6, 0.56], armW: 0.06, armL: 0.62, head: [0.46, 0.44, 0.44],
+    legPaint: snowy,
+    torsoPaint: (p) => (p.face === 'pz' && Math.abs(p.x) < 0.04 && (p.j % 3 === 1) ? coal : snowy(p)),
+    armPaint: () => twig, headPaint,
+    extras: [
+      { name: 'base', size: [0.78, 0.46, 0.7], pivot: [0, 0.23, 0], paint: snowy },
+      { name: 'nose', parent: 'head', size: [0.06, 0.06, 0.18], pivot: [0, 0.18, 0.3], paint: () => rgb(0xe8782a) },
+      { name: 'cap', parent: 'head', size: [0.48, 0.16, 0.46], pivot: [0, 0.48, 0], paint: (p) => (Math.round(p.my * 24) % 2 === 0 ? red : stripe) },
+      { name: 'pompon', parent: 'cap', size: [0.12, 0.12, 0.12], pivot: [0, 0.14, 0], paint: () => stripe },
+      { name: 'scarf', parent: 'torso', size: [0.5, 0.1, 0.5], pivot: [0, 0.6, 0], paint: (p) => (Math.round((p.mx + p.mz) * 20) % 3 === 0 ? stripe : red) },
+    ],
+  });
+  return { kind: 'biped', density: 16, legSwing: 0.15, parts };
+}
+
+/** Rôdeur d'ombre : longue silhouette encapuchonnée, cape en lambeaux, yeux ambrés dans l'ombre du capuchon. */
+function rodeur() {
+  const cloak = rgb(0x2e2838), cloakDark = rgb(0x1c1824), trim = rgb(0x5a4a6a), shadow = rgb(0x0c0a10);
+  const cloth = (p) => (Math.round((p.face === 'px' || p.face === 'nx' ? p.mz : p.mx) * 14) % 3 === 0 ? cloakDark
+    : vnoise(p.mx * 6, p.my * 3, p.mz * 6, 1131) > 0.72 ? mix(cloak, trim, 0.4) : cloak);
+  const headPaint = (p) => {
+    if (p.face === 'pz') {
+      if (p.j === 3 && (p.i === 1 || p.i === p.W - 2)) return glow(0xffb040);
+      if (p.j >= 1) return shadow; // visage noyé d'ombre
+    }
+    return cloth(p);
+  };
+  const parts = biped({
+    legH: 1.4, legW: 0.16, torso: [0.46, 0.9, 0.26], armW: 0.13, armL: 1.25, head: [0.42, 0.46, 0.42],
+    legPaint: (p) => (p.y < -0.62 ? shadow : cloakDark), torsoPaint: cloth,
+    armPaint: (p) => (p.y < -1.0 ? rgb(0x3a3442) : cloth(p)), headPaint,
+    extras: [
+      { name: 'hood', parent: 'head', size: [0.48, 0.2, 0.48], pivot: [0, 0.44, -0.02], paint: cloth },
+      {
+        name: 'cape', parent: 'torso', size: [0.5, 1.5, 0.06], pivot: [0, 0.86, -0.16], center: [0, -0.75, 0], rot: [0.08, 0, 0],
+        paint: (p) => (p.y < -0.62 && hash(p.i, 0, 0, 1133) > 0.5 ? shadow : cloth(p)),
+      },
+      // Bloc emporté, tenu à deux mains devant lui (masqué au repos).
+      {
+        name: 'held', parent: 'torso', size: [0.42, 0.42, 0.42], pivot: [0, 0.28, 0.5],
+        paint: (p) => (p.face === 'py' ? rgb(0x5a9a3a) : vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1135) > 0.6 ? rgb(0x6a4a30) : rgb(0x86603c)),
+      },
+    ],
+  });
+  return { kind: 'biped', density: 16, legSwing: 0.45, holds: true, parts };
+}
+
+/** Herboriste : ermite des marais en robe de mousse, capuche, fioles vertes à la ceinture. */
+function herboriste() {
+  const skin = 0xc8a07a, robe = rgb(0x3e5a32), robeDark = rgb(0x2a4022), sash = rgb(0x7a5a2e);
+  const cloth = (p) => (vnoise(p.mx * 7, p.my * 7, p.mz * 7, 1141) > 0.68 ? robeDark : robe);
+  const parts = person({
+    legPaint: legPainter(0x2a4022, 0x3a2a1a), torsoW: 0.5,
+    torsoPaint: (p) => {
+      if (Math.abs(p.y + 0.22) < 0.035) return sash;
+      if (p.face === 'pz' && Math.abs(p.y + 0.29) < 0.04 && Math.abs(p.x - 0.14) < 0.04) return glow(0x7af05a, 0.9); // fiole
+      return cloth(p);
+    },
+    armPaint: armPainter(cloth, skin, { sleeveLen: 0.22 }),
+    headPaint: headPainter({ skin, hair: 0xb8b4a8, style: 'long', eye: 0x3a7a2a, brows: 0x9a968a }),
+    gown: cloth, gownLen: 0.56,
+    extras: [
+      { name: 'hood', parent: 'head', size: [0.5, 0.22, 0.48], pivot: [0, 0.4, -0.02], paint: cloth },
+      { name: 'hoodTip', parent: 'hood', size: [0.18, 0.18, 0.18], pivot: [0, 0.1, -0.2], rot: [0.6, 0, 0], paint: cloth },
+      { name: 'pouch', parent: 'torso', size: [0.12, 0.14, 0.08], pivot: [-0.16, 0.06, 0.16], paint: () => sash },
+    ],
+  });
+  return { kind: 'human', density: 16, legSwing: 0.5, parts };
+}
+
+/** Brigand : bandit en gilet de cuir, foulard rouge sur le visage, chapeau à large bord, arc à la main. */
+function brigand() {
+  const skin = 0xb8865a, leather = rgb(0x6a4626), leatherDark = rgb(0x4a2e18), shirt = rgb(0x8a8270), red = rgb(0xa82a2a);
+  const face = headPainter({ skin, hair: 0x2a1a10, style: 'court', brows: 0x2a1a10 });
+  const parts = person({
+    legPaint: legPainter(0x3a3430, 0x2a1a10),
+    torsoPaint: (p) => {
+      if (Math.abs(p.y + 0.2) < 0.03) return leatherDark;
+      if (p.face === 'pz' && Math.abs(p.x) < 0.07) return shirt; // chemise sous le gilet ouvert
+      return vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1151) > 0.7 ? leatherDark : leather;
+    },
+    armPaint: armPainter(shirt, skin, { glove: 0x4a2e18, sleeveLen: 0.2 }),
+    headPaint: (p) => (p.face !== 'py' && p.y < -0.02 && p.y > -0.2 && p.face !== 'nz' ? red : face(p)),
+    extras: [
+      { name: 'brim', parent: 'head', size: [0.64, 0.04, 0.62], pivot: [0, 0.44, 0], paint: () => leatherDark },
+      { name: 'crown', parent: 'head', size: [0.4, 0.16, 0.4], pivot: [0, 0.46, 0], center: [0, 0.08, 0], paint: (p) => (p.y < -0.04 ? red : leather) },
+      { name: 'bow', parent: 'armL', size: [0.04, 0.05, 0.44], pivot: [0, -0.56, 0.04], paint: () => rgb(0x785430) },
+      { name: 'bowTipA', parent: 'bow', geo: 'bowTip', size: [0.04, 0.05, 0.22], pivot: [0, 0, 0.22], center: [0, 0, 0.1], rot: [0.6, 0, 0], paint: () => rgb(0x785430) },
+      { name: 'bowTipB', parent: 'bow', geo: 'bowTip', size: [0.04, 0.05, 0.22], pivot: [0, 0, -0.22], center: [0, 0, -0.1], rot: [-0.6, 0, 0] },
+      { name: 'quiver', parent: 'torso', size: [0.13, 0.42, 0.1], pivot: [0.08, 0.36, -0.18], rot: [0, 0, -0.45], paint: (p) => (p.face === 'py' ? rgb(0xd8d4c8) : leatherDark) },
+    ],
+  });
+  return { kind: 'human', density: 16, legSwing: 0.55, parts };
+}
+
+/** Engoulevent de nuit : grand oiseau crépusculaire au plumage gris-bleu tacheté, yeux pâles luisants. */
+function engoulevent() {
+  const plume = rgb(0x4a5068), dark = rgb(0x2a2e40), pale = rgb(0x9aa0b8);
+  const mottled = (p) => (vnoise(p.mx * 14, p.my * 14, p.mz * 14, 1161) > 0.66 ? pale : hash(p.i, p.j, p.face.charCodeAt(1), 1163) > 0.8 ? dark : plume);
+  return {
+    kind: 'bird', density: 24, legSwing: 0.4,
+    parts: [
+      { name: 'body', size: [0.36, 0.22, 0.6], pivot: [0, 0.24, 0], paint: mottled },
+      {
+        name: 'head', size: [0.28, 0.2, 0.22], pivot: [0, 0.3, 0.32], center: [0, 0.02, 0.08],
+        paint: (p) => (p.face === 'pz' && p.j === 1 && (p.i === 0 || p.i === p.W - 1) ? glow(0xe8f0a0) : p.face === 'pz' && p.j === 3 && p.i > 0 && p.i < p.W - 1 ? dark : mottled(p)),
+      },
+      { name: 'wingL', geo: 'wing', size: [0.04, 0.7, 0.3], pivot: [0.18, 0.3, 0.02], center: [0, -0.34, 0], paint: (p) => (p.y < -0.26 ? dark : mottled(p)) },
+      { name: 'wingR', geo: 'wing', size: [0.04, 0.7, 0.3], pivot: [-0.18, 0.3, 0.02], center: [0, -0.34, 0] },
+      { name: 'tail', size: [0.34, 0.34, 0.03], pivot: [0, 0.26, -0.3], center: [0, -0.16, 0], rot: [1.3, 0, 0], paint: (p) => (Math.round(p.my * 30) % 3 === 0 ? pale : dark) },
+      { name: 'legL', geo: 'leg', size: [0.04, 0.12, 0.04], pivot: [0.08, 0.13, 0.02], center: [0, -0.06, 0], paint: () => dark },
+      { name: 'legR', geo: 'leg', size: [0.04, 0.12, 0.04], pivot: [-0.08, 0.13, 0.02], center: [0, -0.06, 0] },
+    ],
+  };
+}
+
+/** Baudroie des abysses : gros poisson sombre à la gueule hérissée, lanterne bleue au bout d'une antenne. */
+function baudroie() {
+  const skin = rgb(0x3a3a2e), skinDark = rgb(0x24241c), belly = rgb(0x6a6650), tooth = rgb(0xe8e4d0);
+  const hide = (p) => (p.my < 0.25 ? belly : vnoise(p.mx * 10, p.my * 10, p.mz * 10, 1171) > 0.65 ? skinDark : skin);
+  return {
+    kind: 'fish', density: 18,
+    parts: [
+      {
+        name: 'body', size: [0.66, 0.56, 0.62], pivot: [0, 0.36, 0],
+        paint: (p) => {
+          if (p.face === 'pz') {
+            if (p.j === 2 && (p.i === 1 || p.i === p.W - 2)) return glow(0xd8f0a0, 0.8);
+            if (p.j === 6 || p.j === 8) return p.i % 2 === 0 ? tooth : skinDark;            // rangées de dents
+            if (p.j === 7) return rgb(0x120e0c);                                          // gueule
+          }
+          return hide(p);
+        },
+      },
+      { name: 'jaw', parent: 'body', size: [0.7, 0.12, 0.2], pivot: [0, -0.24, 0.26], paint: hide },
+      { name: 'stalk', parent: 'body', size: [0.04, 0.04, 0.42], pivot: [0, 0.32, 0.12], center: [0, 0, 0.2], rot: [-0.5, 0, 0], paint: () => skinDark },
+      { name: 'lure', parent: 'stalk', size: [0.12, 0.12, 0.12], pivot: [0, 0, 0.44], paint: () => glow(0x7ad8ff) },
+      { name: 'tail', size: [0.1, 0.3, 0.3], pivot: [0, 0.38, -0.3], center: [0, 0, -0.15], paint: () => skinDark },
+      { name: 'finL', geo: 'fin', size: [0.22, 0.04, 0.16], pivot: [0.32, 0.26, 0.05], center: [0.1, 0, 0], paint: () => skinDark },
+      { name: 'finR', geo: 'fin', size: [0.22, 0.04, 0.16], pivot: [-0.32, 0.26, 0.05], center: [-0.1, 0, 0] },
+    ],
+  };
+}
+
+/** Lucine : grande luciole paisible, abdomen qui luit d'un vert doré, ailes translucides bleutées. */
+function lucine() {
+  const shell = rgb(0x2a2a3a), wing = rgb(0xc8e0f4), light = glow(0xd8f06a, 1.0);
+  return {
+    kind: 'butterfly', density: 40,
+    parts: [
+      { name: 'body', size: [0.18, 0.18, 0.32], pivot: [0, 0.2, 0], paint: (p) => (p.mz < -0.02 ? light : p.face === 'pz' ? (eyes(p, 2, 0, glow(0xf0f0ff)) ?? shell) : shell) },
+      { name: 'antL', parent: 'body', geo: 'ant', size: [0.02, 0.1, 0.02], pivot: [0.04, 0.09, 0.14], center: [0, 0.05, 0], rot: [0.6, 0, -0.3], paint: () => shell },
+      { name: 'antR', parent: 'body', geo: 'ant', size: [0.02, 0.1, 0.02], pivot: [-0.04, 0.09, 0.14], center: [0, 0.05, 0], rot: [0.6, 0, 0.3] },
+      { name: 'wingL', geo: 'wing', size: [0.2, 0.01, 0.16], pivot: [0.05, 0.3, 0.02], center: [0.1, 0, 0], paint: (p) => (hash(p.i, p.j, 0, 1181) > 0.85 ? mul(wing, 1.1) : wing) },
+      { name: 'wingR', geo: 'wing', size: [0.2, 0.01, 0.16], pivot: [-0.05, 0.3, 0.02], center: [-0.1, 0, 0] },
+    ],
+  };
+}
+
+/** Fouisseur : gros herbivore trapu à la fourrure ocre rayée, long museau fouisseur et griffes claires. */
+function fouisseur() {
+  const fur = rgb(0xb07a3e), stripe = rgb(0x6a4422), moss = rgb(0x5a8a3a), claw = rgb(0xe8dcc4);
+  const coat = (p) => {
+    if (p.face === 'py' && vnoise(p.mx * 5, 1, p.mz * 5, 1191) > 0.6) return moss; // mousse sur le dos
+    if ((Math.round(p.mz * 8) % 3 + 3) % 3 === 0 && p.face !== 'ny') return stripe;
+    return vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1193) > 0.7 ? mul(fur, 0.9) : fur;
+  };
+  return quadAnimal({
+    density: 12, bodyY: 0.86, body: [1.0, 0.76, 1.3], head: [0.56, 0.48, 0.44], headAt: [0.96, 0.72], headRot: [0.25, 0, 0],
+    ear: [0.12, 0.14, 0.06], earTilt: 0.5, leg: [0.26, 0.5], legX: 0.32, legZ: 0.44,
+    coat, headPaint: coat, legPaint: (p) => (p.y < -0.2 ? claw : stripe), eyeRow: 1, eyeInset: 0,
+    snout: [0.24, 0.2, 0.46], snoutY: -0.1, snoutPaint: (p) => (p.face === 'pz' ? rgb(0x3a2418) : mul(fur, 0.8)),
+    tail: [0.12, 0.36, 0.12], tailPaint: () => stripe, legSwing: 0.35,
+  });
+}
+
 function joueur() {
   const skin = 0xd9a77e, jacket = rgb(0x2f8f8a), jacketDark = rgb(0x22706c), zip = rgb(0xd8d4c8);
   const jacketPaint = (p) => {
@@ -2035,6 +2298,8 @@ const DEFS = {
   araignee, rampeur, slime,
   cerf, canard, herisson, papillon, moussard,
   cheval, ane, chat, panda, tatou, dromadaire, lama, grenouille, axolotl, abeille, dauphin,
+  momie, noye, squelette_givre, sentinelle, bonhomme_givre, rodeur, herboriste, brigand, engoulevent, baudroie,
+  lucine, fouisseur,
   groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
   juge, avocat, greffier, gendarme, agent_antiterroriste, citoyen, vice_de_procedure, pile_de_dossiers, boulette_papier,
 };
@@ -2295,6 +2560,12 @@ export function animateModel(model, s) {
       P.armR.rotation.x = fwd * 0.5 + swing * 0.6 - hit * 1.5;
       P.armR.rotation.z = hit * 0.25;
       if (P.ingot) P.ingot.scale.setScalar(barter > 0 ? 1 : 0.001);
+      if (P.held) {
+        // Rôdeur d'ombre : il porte un bloc à deux mains.
+        const hold = s.holding ?? 0;
+        P.held.scale.setScalar(hold > 0 ? 1 : 0.001);
+        if (hold > 0) { P.armL.rotation.x = -1.0; P.armR.rotation.x = -1.0; }
+      }
       if (barter > 0 && P.head) P.head.rotation.x += Math.sin(s.time * 3) * 0.08; // il retourne le lingot du regard
       P.torso.rotation.z = Math.sin(s.walk) * 0.04 * s.amount;
       if (P.braid) P.braid.rotation.x = P.braid.userData.rest[0] + Math.abs(swing) * 0.4 + Math.sin(s.time * 1.5) * 0.05;

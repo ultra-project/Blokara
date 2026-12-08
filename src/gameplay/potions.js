@@ -99,12 +99,13 @@ export const EFFECT_INFO = {
   saut: { name: 'Saut', color: '#5ae07a' },
   poison: { name: 'Poison', color: '#6a9a2a' },
   faim: { name: 'Faim', color: '#8a6a3a' },
+  lenteur: { name: 'Lenteur', color: '#8aa0b8' },
   repos: { name: 'Bien reposé', color: '#f0d27a' },
 };
 
-/** Bonus de déplacement (Rapidité : +20 %), de saut (+50 %) et de dégâts (Force : +3). */
+/** Bonus de déplacement (Rapidité : +20 %, Lenteur : -30 %), de saut (+50 %) et de dégâts (Force : +3). */
 export function speedFactor(vitals) {
-  return vitals.hasEffect?.('rapidite') ? 1.2 : 1;
+  return (vitals.hasEffect?.('rapidite') ? 1.2 : 1) * (vitals.hasEffect?.('lenteur') ? 0.7 : 1);
 }
 
 export function jumpFactor(vitals) {
