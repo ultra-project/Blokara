@@ -492,7 +492,7 @@ test('le lit fait passer la nuit, fixe la réapparition, refuse le jour et près
   const messages = [];
   const cycle = { time: 3.9 * DAY_LENGTH }; // 21 h 36 du jour 3
   const mobs = [];
-  const player = { spawnPoint: null, entities: { mobs } };
+  const player = { bedSpawn: null, entities: { mobs } };
   setSimulationContext({ world, cycle, onMessage: (m) => messages.push(m) });
   const click = () => useBlock({ world, player, x: 8, y: Y, z: 8, num: world.getBlock(8, Y, 8) });
 
@@ -501,7 +501,7 @@ test('le lit fait passer la nuit, fixe la réapparition, refuse le jour et près
   mobs.push({ hostile: true, dead: false, position: { x: 13, y: Y, z: 8.5 } });
   assert.equal(click(), true);
   assert.equal(cycle.time, 3.9 * DAY_LENGTH);
-  assert.equal(player.spawnPoint, null);
+  assert.equal(player.bedSpawn, null);
   assert.match(messages.at(-1), /monstres/);
   // Le zombie mort (ou une vache) ne gêne pas.
   mobs[0].dead = true;
@@ -509,7 +509,7 @@ test('le lit fait passer la nuit, fixe la réapparition, refuse le jour et près
   click();
   assert.equal(cycle.time, 4.25 * DAY_LENGTH, 'matin du jour suivant');
   assert.equal(dayTicks(cycle), 0);
-  assert.deepEqual(player.spawnPoint, { x: 8.5, y: Y + 1, z: 8.5 });
+  assert.deepEqual(player.bedSpawn, { x: 8, y: Y, z: 8 });
 
   // Après minuit : on se réveille le matin du même jour.
   cycle.time = 7.1 * DAY_LENGTH;
@@ -518,10 +518,10 @@ test('le lit fait passer la nuit, fixe la réapparition, refuse le jour et près
 
   // En plein jour : l'heure ne change pas, le point de réapparition si.
   cycle.time = 2.5 * DAY_LENGTH;
-  player.spawnPoint = null;
+  player.bedSpawn = null;
   click();
   assert.equal(cycle.time, 2.5 * DAY_LENGTH);
-  assert.ok(player.spawnPoint);
+  assert.ok(player.bedSpawn);
   assert.match(messages.at(-1), /nuit/);
   setSimulationContext({ world: null, cycle: null, onMessage: null });
 });

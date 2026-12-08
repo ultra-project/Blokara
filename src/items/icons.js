@@ -122,6 +122,21 @@ const MASKS = {
     '................', '................', '................', '....oooooo......', '...oHhhhhhoo....',
     '..oHDhhhhDhhoo..', '..ohhDDhhhDhhDo.', '..ohhhhDDhhhhDo.', '..oDhhhhhDDhhDo.', '..ohDDhhhhhhDDo.',
     '...ohhDDhhhDDo..', '...oohhhDDDDo...', '.....oooooo.....', '................', '................', '................'],
+  // Survie : fiole, potion, livre, canne à pêche, poisson, bol, arrosoir.
+  bottle: [
+    '................', '......oooo......', '......owwo......', '......oSSo......', '......owwo......', '.....owwwwo.....', '....owwwwwwo....', '...owwhhwwwwo...', '...owhwwwwwwo...', '...owwwwwwwwo...', '...owwwwwwwwo...', '...owwwwwwwDo...', '....owwwwwDo....', '.....oooooo.....', '................', '................'],
+  potion: [
+    '................', '......oooo......', '......owwo......', '......oSSo......', '......owwo......', '.....owwwwo.....', '....owHHhhwo....', '...owHwhhhhho...', '...ohHhhhhhhDo..', '...ohhhhhhhhDo..', '...ohhhhhhhDDo..', '...oDhhhhhhDDo..', '....oDDhhDDDo...', '.....oooooo.....', '................', '................'],
+  book: [
+    '................', '................', '...ooooooooo....', '..oHhhhhhhhDo...', '..oHhhhhhhhDwo..', '..ohhhHHhhhDwo..', '..ohhHwwHhhDwo..', '..ohhhHHhhhDwo..', '..ohhhhhhhhDwo..', '..ohhhhhhhhDwo..', '..ohhhhhhhhDwo..', '..oDDDDDDDDDwo..', '...owwwwwwwwwo..', '....ooooooooo...', '................', '................'],
+  rod: [
+    '................', '............oo..', '...........osSo.', '..........osSow.', '.........osSo.w.', '........osSo..w.', '.......osSo...w.', '......osSo....w.', '.....osSo.....w.', '....osSo......w.', '...osSo.......w.', '..oDDo.......ow.', '.oDDo.......oro.', '..oo.........o..', '................', '................'],
+  fish: [
+    '................', '................', '................', '................', '..........oo....', '.ooo....ooHHoo..', 'oHHHo.ooHHhhhho.', '.ohhDoHHhhhwohho', '..ohhhhhhhhhhhho', '.ohhDoDhhhhhhhDo', 'oDDDo.ooDDDDDDo.', '.ooo....ooDDoo..', '..........oo....', '................', '................', '................'],
+  bowl: [
+    '................', '................', '................', '................', '................', '................', '..oooooooooooo..', '.oHHHhhhhhhhhDo.', '.oSssssssssssSo.', '..oSsssssssSSo..', '...oSSsssSSSo...', '....ooSSSSoo....', '.....oooooo.....', '................', '................', '................'],
+  can: [
+    '................', '................', '.....oooooo.....', '....o......o....', '....o.oooooooo..', '..oooHHHHhhhDo..', '.oHoHhhhhhhhDo..', 'oHo.ohhhhhhhDo..', 'oo..ohhhhhhhDo..', '....ohhhhhhhDoo.', '....ohhhhhhhDDHo', '....ohhhhhhhDo.o', '....oDDDDDDDDo..', '.....oooooooo...', '................', '................'],
 };
 
 /** Formes propres à certains objets (sinon : forme `icon.shape` de items.json). */
@@ -634,6 +649,20 @@ function cropSprite(p, def, r) {
           if (kind === 'pommes_de_terre') { p.set(cx, 15 - hh - 1, WHITE_P); p.set(cx + 1, 15 - hh - 1, WHITE_P); p.set(cx, 15 - hh - 2, YELLOW_P); }
         }
       }
+      return p.d;
+    }
+    case 'pied_citrouille':
+    case 'pied_pasteque': {
+      // Pied de citrouille / pastèque : une tige qui monte, deux grandes feuilles ; mûr, la tige jaunit
+      // et se couche, prête à porter son fruit.
+      const h = 3 + Math.round(t * 9);
+      const stemC = ripe ? [176, 150, 60] : mixc(GREEN_L, c, t);
+      const top = 15 - h;
+      if (ripe) { p.line(8, 15, 8, 10, stemC); p.line(8, 10, 14, 7, stemC); p.line(8, 12, 3, 10, sh(stemC, 0.85)); }
+      else { p.line(8, 15, 8, top, (u) => sh(stemC, 0.85 + u * 0.3)); p.line(7, 15, 7, top + 2, sh(stemC, 0.75)); }
+      const leafC = () => sh(GREEN, 0.75 + r() * 0.45);
+      p.disc(5, ripe ? 9 : top + 3, 1.4 + t * 1.6, leafC, 1.2 + t);
+      p.disc(11, ripe ? 6 : top + 5, 1.2 + t * 1.4, leafC, 1 + t);
       return p.d;
     }
     case 'culture_verrue_ardente': {

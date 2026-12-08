@@ -20,9 +20,9 @@ export function maxStack(key) {
   return ITEMS[key]?.stack ?? 64;
 }
 
-/** Durabilité maximale (outils) ou 0. */
+/** Durabilité maximale (outils, armures) ou 0. */
 export function maxDurability(key) {
-  return ITEMS[key]?.tool?.durability ?? 0;
+  return ITEMS[key]?.tool?.durability ?? ITEMS[key]?.armor?.durability ?? 0;
 }
 
 /** Clé d'objet d'un bloc posé (numéro -> clé). */

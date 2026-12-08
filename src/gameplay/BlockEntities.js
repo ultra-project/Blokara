@@ -3,10 +3,13 @@
 import { smeltResult, fuelValue, SMELT_SECONDS } from './crafting.js';
 import { maxStack } from '../items/items.js';
 import { BLOCK } from '../world/blocks.js';
+import { newBrewingStand, tickBrewingStand } from './potions.js';
+import { SMELT_XP } from './xp.js';
 
 export const CONTAINER_TYPES = {
   [BLOCK.COFFRE]: 'coffre',
   [BLOCK.FOURNEAU]: 'fourneau',
+  [BLOCK.ALAMBIC]: 'alambic',
 };
 
 export class BlockEntities {
@@ -34,8 +37,8 @@ export class BlockEntities {
     const k = this.key(x, y, z);
     let be = this.map.get(k);
     if (!be || be.type !== type) {
-      be = type === 'coffre'
-        ? { type, slots: new Array(27).fill(null) }
+      be = type === 'coffre' ? { type, slots: new Array(27).fill(null) }
+        : type === 'alambic' ? newBrewingStand()
         : { type, slots: [null, null, null], burn: 0, burnMax: 0, cook: 0 };
       this.map.set(k, be);
       if (!opts.placed) this.onCreate?.(be, x, y, z);
@@ -54,7 +57,10 @@ export class BlockEntities {
   }
 
   tick(dt) {
-    for (const be of this.map.values()) if (be.type === 'fourneau') tickFurnace(be, dt);
+    for (const be of this.map.values()) {
+      if (be.type === 'fourneau') tickFurnace(be, dt);
+      else if (be.type === 'alambic') tickBrewingStand(be, dt);
+    }
   }
 
   serialize() {
@@ -89,10 +95,21 @@ export function tickFurnace(f, dt) {
         if (input.count <= 0) f.slots[0] = null;
         if (output) output.count++;
         else f.slots[2] = { id: result, count: 1 };
+        // Expérience en réserve, rendue quand le joueur retire la sortie (voir takeFurnaceXp).
+        f.xp = (f.xp ?? 0) + (SMELT_XP[result] ?? 0);
       }
       return;
     }
   }
   // Sans feu ou sans recette valide, la cuisson en cours redescend.
   f.cook = Math.max(0, f.cook - dt * 2);
+}
+
+/** Expérience accumulée par un fourneau (points entiers, la fraction est tirée au sort), remise à zéro. */
+export function takeFurnaceXp(f, rand = Math.random) {
+  const total = f?.xp ?? 0;
+  if (!total) return 0;
+  f.xp = 0;
+  const whole = Math.floor(total);
+  return whole + (rand() < total - whole ? 1 : 0);
 }
