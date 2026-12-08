@@ -22,6 +22,7 @@ export const ACTIONS = [
   ['perspective', 'Changer de vue', 'Interface', 'F5', []],
   ['hideHud', 'Masquer l\'interface', 'Interface', 'F1', []],
   ['debug', 'Débogage', 'Interface', 'F3', []],
+  ['minimap', 'Agrandir la minicarte', 'Interface', 'KeyM', []],
   ['gamemode', 'Survie / Créatif', 'Monde', 'KeyG', []],
   ['fastTime', 'Accélérer le temps', 'Monde', 'KeyN', []],
 ].map(([id, label, group, def, alt]) => ({ id, label, group, def, alt }));

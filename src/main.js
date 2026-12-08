@@ -9,6 +9,7 @@ import { Clouds } from './render/Clouds.js';
 import { DayCycle, DAY_LENGTH } from './render/DayCycle.js';
 import { PostFX } from './render/PostFX.js';
 import { WorldStorage } from './storage/WorldStorage.js';
+import { Minimap } from './ui/Minimap.js';
 import { Hud } from './ui/Hud.js';
 import { InventoryScreen } from './ui/InventoryScreen.js';
 import { Chat } from './ui/Chat.js';
@@ -231,6 +232,11 @@ const blockAnims = new BlockAnimations({ scene, world, cycle, particles: fx.part
 bindBlockAnimations(events, blockAnims);
 if (dimMeta.entities) entities.restore(dimMeta.entities);
 player.entities = entities;
+const minimap = new Minimap({
+  root: document.getElementById('minimap'), world, player,
+  getMobs: () => entities.mobs ?? [],
+  ceiling: dimensionId === 'fournaise',
+});
 // Simulation du monde : le lit a besoin de l'heure et de l'écran, les blocs détruits par l'eau ou
 // le sable lâchent leur butin, les écoulements en cours reprennent après un chargement.
 setSimulationContext({ world, cycle, hud, entities, player, t });
@@ -390,6 +396,7 @@ const options = new Options({
     player.invertY = !!o.invertY;
     document.documentElement.style.setProperty('--ui-scale', o.uiScale ?? 1);
     hud.applySettings({ showCoords: o.showCoords, showFps: o.showFps, showCompass: o.showCompass });
+    minimap.setEnabled(o.showMinimap !== false);
     screen.fit?.();
     // La distance de l'URL (?rd=) reste prioritaire si elle est donnée.
     const rd = params.get('rd') ? renderDistance : o.renderDistance;
@@ -435,6 +442,9 @@ document.addEventListener('keydown', (e) => {
   else if (e.code === 'Escape' && !pauseEl.classList.contains('hidden')) player.lock();
   if (!player.locked) return;
   if (keybinds.matches('fastTime', e.code)) cycle.speed = cycle.speed === 1 ? 60 : 1;
+  if (keybinds.matches('minimap', e.code) && minimap.enabled) {
+    hud.toast(minimap.toggleSize() === 'large' ? 'Minicarte agrandie' : 'Minicarte normale', 'info', 'eye');
+  }
   if (keybinds.matches('gamemode', e.code)) {
     player.setMode(player.mode === 'creatif' ? 'survie' : 'creatif');
     hud.toast(`Mode ${t('mode.' + player.mode)}`, 'ok', player.mode === 'creatif' ? 'sparkle' : 'heart');
@@ -601,6 +611,7 @@ function frame() {
   stats.tick(dt, player, player.locked && readyTime !== null);
   tutorial.update(dt);
   hud.update();
+  if (readyTime !== null && !title.isOpen) minimap.update();
   survivalHud.update();
   screen.update();
   // Pendant la génération du point d'apparition, l'image de fond est rendue au plus 2 fois par

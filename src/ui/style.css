@@ -36,9 +36,9 @@ canvas { display: block; }
 .hidden { display: none !important; }
 button { font: inherit; color: inherit; }
 ::selection { background: var(--blue); color: #fff; }
-body.in-title #hud-bottom, body.in-title #crosshair, body.in-title #hud-top, body.in-title #pickups, body.in-title #place-title, body.in-title #attack-charge, body.in-title #vignette,
+body.in-title #hud-bottom, body.in-title #crosshair, body.in-title #hud-top, body.in-title #minimap, body.in-title #pickups, body.in-title #place-title, body.in-title #attack-charge, body.in-title #vignette,
 body.no-hud #hud-bottom, body.no-hud #crosshair, body.no-hud #debug, body.no-hud #attack-charge,
-body.no-hud #hud-top, body.no-hud #pickups, body.no-hud #place-title { display: none; }
+body.no-hud #hud-top, body.no-hud #minimap, body.no-hud #pickups, body.no-hud #place-title { display: none; }
 body.view-face #crosshair { display: none; } /* vue de face : on regarde le joueur, pas ce qu'il vise */
 .ico { flex-shrink: 0; display: block; }
 
@@ -187,6 +187,15 @@ kbd { display: inline-flex; align-items: center; justify-content: center; min-wi
 .compass-strip span.card.n { color: var(--rose); }
 .compass-needle { position: absolute; left: 50%; top: 0; width: 2px; height: 7px; margin-left: -1px; background: var(--blue); border-radius: 0 0 2px 2px; }
 body.no-compass #compass { display: none; }
+/* Minicarte (en haut à droite) : disque de terrain cerclé de verre, « N » qui tourne sur le bord. */
+#minimap { --minimap-size: 168px; position: fixed; top: 14px; right: 14px; width: var(--minimap-size); height: var(--minimap-size); border-radius: 50%;
+  padding: 5px; background: var(--glass); border: 1px solid rgba(255, 255, 255, 0.75); box-shadow: var(--shadow-s);
+  backdrop-filter: blur(16px) saturate(1.3); -webkit-backdrop-filter: blur(16px) saturate(1.3); pointer-events: none; zoom: var(--ui-scale); transition: width 0.2s, height 0.2s; }
+#minimap canvas { border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(15, 36, 64, 0.25); }
+.minimap-n { position: absolute; left: 50%; top: 50%; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%;
+  background: var(--rose); color: #fff; font: 700 11px/20px var(--title); text-align: center; box-shadow: 0 1px 4px rgba(15, 36, 64, 0.35); }
+body.has-minimap #toasts { top: calc(14px + var(--minimap-top, 192px)); }
+body.has-minimap.minimap-large #toasts { --minimap-top: 284px; }
 
 #place-title { position: fixed; left: 50%; top: 17%; transform: translateX(-50%); text-align: center; pointer-events: none; opacity: 0; transition: opacity 0.8s; zoom: var(--ui-scale); }
 #place-title.show { opacity: 1; transition: opacity 0.4s; }
