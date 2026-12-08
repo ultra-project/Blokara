@@ -2810,17 +2810,35 @@ export function animateModel(model, s) {
       break;
     }
     case 'player': {
-      // Joueur : bras ballants, coup du bras droit, accroupi (buste penché), sprint (bras plus amples).
+      // Joueur : bras ballants ; coups selon l'arme (taille d'épée, coup de hache, estoc de lance, coup
+      // de poing ou d'outil) ; arc bandé, arbalète chargée ou en chargement ; bouclier levé ; manger,
+      // boire ; accroupi (buste penché).
       const sneak = s.sneak ?? 0;
+      const aim = s.aim ?? 0, block = s.block ?? 0, load = s.load ?? 0, eat = s.eat ?? 0, drink = s.drink ?? 0;
+      const kind = s.swingKind ?? 'default';
       P.legL.rotation.x = swing; P.legR.rotation.x = -swing;
-      P.armL.rotation.x = -swing * 0.9 - 0.1 * sneak;
-      P.armL.rotation.z = -0.05;
       const hold = s.holding ? 0.25 : 0;
-      P.armR.rotation.x = swing * 0.9 - hold - hit * 1.6 - (s.eat ?? 0) * 1.3;
-      P.armR.rotation.y = hit * 0.4 + (s.eat ?? 0) * 0.5;
-      P.armR.rotation.z = 0.05 + hit * 0.2;
+      // Bras droit : balancement, puis le geste en cours.
+      let rx = swing * 0.9 - hold, ry = 0, rz = 0.05;
+      if (kind === 'slash') { rx -= hit * 1.5; ry = -0.9 + 1.8 * (s.attack ?? 1); rz += hit * 0.5; ry *= hit; }
+      else if (kind === 'chop') { rx -= hit * 2.6 - Math.max(0, (s.attack ?? 1) - 0.5) * 2; }
+      else if (kind === 'thrust') { rx = rx * (1 - hit) - hit * 1.45; }
+      else { rx -= hit * 1.6; ry = hit * 0.4; rz += hit * 0.2; }
+      const level = -Math.PI / 2 - s.headPitch; // bras à l'horizontale du regard
+      rx = rx * (1 - aim) + level * aim;
+      ry = ry * (1 - aim) + 0.3 * aim; // vers l'intérieur
+      rx = rx * (1 - block) - 1.05 * block; ry = ry * (1 - block) + 0.55 * block;
+      rx = rx * (1 - load) - 0.75 * load; ry = ry * (1 - load) + 0.35 * load;
+      rx -= eat * 1.3 + drink * 1.6; ry += eat * 0.5 + drink * 0.45;
+      P.armR.rotation.x = rx; P.armR.rotation.y = ry; P.armR.rotation.z = rz;
+      // Bras gauche : il tient l'arc ou l'arbalète (le droit tire la corde) ou aide à charger.
+      const lAim = Math.max(aim, load * 0.8);
+      P.armL.rotation.x = (-swing * 0.9 - 0.1 * sneak) * (1 - lAim) + (level - (s.bowString ?? 0) * 0.15) * aim - 0.9 * load;
+      P.armL.rotation.y = -0.45 * aim - 0.45 * load;
+      P.armL.rotation.z = -0.05;
       P.torso.rotation.x = 0.45 * sneak;
-      P.torso.rotation.y = -hit * 0.35;
+      P.torso.rotation.y = kind === 'slash' ? -hit * 0.5 : kind === 'chop' ? 0 : -hit * 0.35;
+      if (kind === 'chop') P.torso.rotation.x += hit * 0.25;
       P.head.position.z = P.head.userData.pos[2] + 0.28 * sneak;
       P.head.position.y = P.head.userData.pos[1] - 0.1 * sneak;
       for (const a of [P.armL, P.armR]) { a.position.z = a.userData.pos[2] + 0.28 * sneak; a.position.y = a.userData.pos[1] - 0.1 * sneak; }

@@ -149,3 +149,19 @@ test('eau : nager contre la berge et sauter permet de sortir de l\'eau', async (
   for (let i = 0; i < 20 * 4; i++) p.step(0.05);
   assert.ok(p.position.x > 1.2 && p.position.y >= 63 - 1e-6, `sorti de l'eau : (${p.position.x.toFixed(2)}, ${p.position.y.toFixed(2)})`);
 });
+
+test('modèle du joueur : gestes d\'arme (taille, coup de hache, estoc, arc, arbalète, bouclier, boire)', async () => {
+  const { buildModel, animateModel, disposeModel } = await import('../src/entity/models.js');
+  const m = buildModel('joueur');
+  const base = { walk: 0, amount: 0, headYaw: 0, headPitch: 0, time: 0, attack: 1 };
+  const armX = (extra) => { animateModel(m, { ...base, ...extra }); return m.parts.armR.rotation.x; };
+  const rest = armX({});
+  for (const kind of ['slash', 'chop', 'thrust', 'default']) {
+    const x = armX({ attack: 0.5, swingKind: kind });
+    assert.ok(Number.isFinite(x) && x < rest, `${kind} : le bras se lève`);
+  }
+  assert.ok(Math.abs(armX({ aim: 1 }) + Math.PI / 2) < 0.05, 'arc bandé : bras à l\'horizontale');
+  assert.ok(armX({ block: 1 }) < rest - 0.5, 'bouclier levé');
+  assert.ok(armX({ drink: 1 }) < rest - 1, 'boire : la fiole à la bouche');
+  disposeModel(m);
+});

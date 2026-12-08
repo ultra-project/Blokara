@@ -645,6 +645,7 @@ export class Player {
       this.mouse.left = false;
       return;
     }
+    if (!this.target) events.emit('player:swing', {}); // coup dans le vide : le bras bouge quand même
     if (this.creative) this.breakTarget();
   }
 

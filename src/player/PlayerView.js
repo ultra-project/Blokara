@@ -6,12 +6,19 @@ import { buildModel, animateModel } from '../entity/models.js';
 import { BLOCK_DEFS, isSolid } from '../world/blocks.js';
 import { buildHeldItem, tintHeldItem, disposeHeldItem } from './heldItem.js';
 import { events } from '../events.js';
+import { BOW_FULL, CROSSBOW_LOAD } from '../gameplay/tir.js';
 
 export const VIEWS = ['premiere', 'dos', 'face'];
 export const VIEW_NAMES = { premiere: 'Première personne', dos: 'Troisième personne (dos)', face: 'Troisième personne (face)' };
 const STORAGE_KEY = 'blokara.view';
 const THIRD_DISTANCE = 4;      // blocs entre les yeux et la caméra
-const SWING_TIME = 0.3;        // s : un coup de bras
+const SWING_TIME = 0.3;        // s : un coup de bras (outil, poing)
+// Geste selon l'arme : taille d'épée, coup de hache par-dessus l'épaule, estoc de lance, coup de poing.
+const SWING_KIND = { epee: 'slash', hache: 'chop', lance: 'thrust', marteau: 'chop', canne: 'chop' };
+const SWING_TIMES = { slash: 0.34, chop: 0.42, thrust: 0.3, punch: 0.25, default: SWING_TIME };
+const BOW_ZOOM = 0.86;         // champ de vision à pleine tension de l'arc
+const smooth = (t) => t * t * (3 - 2 * t);
+const q1 = new THREE.Quaternion(), q2 = new THREE.Quaternion(), e1 = new THREE.Euler();
 const EQUIP_TIME = 0.22;       // s : l'objet descend puis remonte quand on change d'objet
 const SPRINT_FOV = 1.13;       // champ de vision élargi en sprint
 const FLY_FOV = 1.05;
@@ -30,6 +37,12 @@ export class PlayerView {
     this.walkDist = 0;        // distance parcourue au sol (balancement des bras et jambes)
     this.walkAmount = 0;
     this.swing = 1;           // 0 → 1 pendant un coup, 1 au repos
+    this.swingKind = 'default';
+    this.kick = 0;            // recul après un tir (arc, arbalète)
+    // Postures lissées (0..1) : arc bandé, arbalète en chargement, arbalète chargée, bouclier levé,
+    // longue-vue, boire.
+    this.pose = { aim: 0, load: 0, loaded: 0, block: 0, zoom: 0, drink: 0 };
+    this.draw = 0;            // tension de l'arc (0..1)
     this.equip = 0;           // 1 = objet baissé (changement d'objet en cours)
     this.heldKey = undefined;
     this.bodyYaw = player.yaw;
@@ -73,6 +86,9 @@ export class PlayerView {
     this.held1 = null;
 
     events.on('player:swing', () => this.startSwing());
+    events.on('player:shoot', () => { this.kick = 1; });
+    events.on('fishing:cast', () => this.startSwing(true));
+    events.on('fishing:reel', () => this.startSwing(true));
     events.on('block:place', (e) => { if (e.by === 'player') this.startSwing(); });
     events.on('player:hurt', (e) => { if ((e.amount ?? 1) > 0) this.hurtShake = 1; });
   }
@@ -93,9 +109,12 @@ export class PlayerView {
     return VIEW_NAMES[this.view];
   }
 
-  startSwing() {
+  startSwing(force = false) {
     // Un nouveau coup ne repart qu'à mi-course du précédent (minage en continu : mouvement régulier).
-    if (this.swing >= 0.5) this.swing = 0;
+    if (this.swing < 0.5 && !force) return;
+    const item = this.player.heldItem;
+    this.swingKind = !item ? 'punch' : SWING_KIND[item.tool?.type] ?? 'default';
+    this.swing = 0;
   }
 
   resize(w, h) {
@@ -127,7 +146,9 @@ export class PlayerView {
 
     // Coup : en continu tant qu'on mine.
     if (p.mouse?.left && p.mining?.key && !p.creative) this.startSwing();
-    this.swing = Math.min(1, this.swing + dt / SWING_TIME);
+    this.swing = Math.min(1, this.swing + dt / (SWING_TIMES[this.swingKind] ?? SWING_TIME));
+    this.kick = Math.max(0, this.kick - dt * 5);
+    this.updatePose(dt);
 
     // Changement d'objet tenu.
     const stack = p.selectedStack;
@@ -143,7 +164,8 @@ export class PlayerView {
 
     // Champ de vision : plus large en sprint et en vol.
     const zoom = p.mouse?.right && p.heldItem?.zoom ? p.heldItem.zoom : 1; // longue-vue
-    const fovTarget = (p.sprinting && horiz > 1 ? SPRINT_FOV : 1) * (p.flying ? FLY_FOV : 1) * zoom;
+    const bowZoom = 1 - (1 - BOW_ZOOM) * this.draw * this.draw;        // on vise en bandant l'arc
+    const fovTarget = (p.sprinting && horiz > 1 ? SPRINT_FOV : 1) * (p.flying ? FLY_FOV : 1) * zoom * bowZoom;
     this.fovScale = ease(this.fovScale, fovTarget, Math.min(1, dt * 10));
     const fov = this.baseFov * this.fovScale;
     if (Math.abs(this.camera.fov - fov) > 0.01) {
@@ -155,6 +177,35 @@ export class PlayerView {
     this.updateModel(dt, time);
     this.updateHand(dt, time);
     document.body.classList.toggle('view-face', !this.firstPerson && this.view === 'face');
+  }
+
+  /** Postures de l'objet tenu : arc, arbalète, bouclier, longue-vue, potion. */
+  updatePose(dt) {
+    const p = this.player;
+    const item = p.heldItem;
+    const key = item?.key;
+    const drawing = p.drawing > 0 ? p.drawing : 0;
+    this.draw = key === 'arc' ? Math.min(1, drawing / BOW_FULL) : 0;
+    const target = {
+      aim: key === 'arc' && drawing > 0 ? 1 : 0,
+      load: key === 'arbalete' && drawing > 0 ? 1 : 0,
+      loaded: key === 'arbalete' && p.selectedStack?.loaded && !(drawing > 0) ? 1 : 0,
+      block: p.blocking ? 1 : 0,
+      zoom: p.mouse?.right && item?.zoom ? 1 : 0,
+      drink: p.eating > 0 && item?.kind === 'potion' ? 1 : 0,
+    };
+    const k = Math.min(1, dt * 14);
+    for (const n in target) this.pose[n] = ease(this.pose[n], target[n], k);
+    this.loadProgress = key === 'arbalete' ? Math.min(1, drawing / CROSSBOW_LOAD) : 0;
+  }
+
+  /** Flèche encochée (arc bandé, arbalète chargée), à la 1re personne. */
+  ensureArrow() {
+    if (this.arrow1) return this.arrow1;
+    this.arrow1 = buildHeldItem('fleche');
+    this.rig.add(this.arrow1.group);
+    this.arrow1.group.visible = false;
+    return this.arrow1;
   }
 
   rebuildHeld() {
@@ -236,8 +287,12 @@ export class PlayerView {
     animateModel(this.model, {
       walk: this.walkDist * 2.4, amount: this.walkAmount * (p.sprinting ? 1.3 : 1),
       headYaw: diff, headPitch: p.pitch, time,
-      attack: this.swing, airborne: !p.onGround, sneak: p.sneaking ? 1 : 0,
-      holding: !!this.held3, eat: p.eating > 0 ? 0.8 + Math.sin(time * 20) * 0.1 : 0,
+      attack: this.swing, swingKind: this.swingKind === 'punch' ? 'default' : this.swingKind,
+      airborne: !p.onGround, sneak: p.sneaking ? 1 : 0, holding: !!this.held3,
+      eat: p.eating > 0 && !this.pose.drink ? 0.8 + Math.sin(time * 20) * 0.1 : 0,
+      drink: this.pose.drink * (0.9 + Math.sin(time * 9) * 0.06),
+      aim: Math.max(this.pose.aim, this.pose.loaded), bowString: this.draw,
+      load: this.pose.load * (1 + Math.sin(time * 30) * 0.04), block: this.pose.block,
     });
     const k = 0.22 + 0.9 * this.light;
     this.model.material.color.setScalar(k);
@@ -255,21 +310,64 @@ export class PlayerView {
     this.lastYaw = p.yaw; this.lastPitch = p.pitch;
 
     const bobPhase = this.walkDist * 2.4;
-    const bob = this.walkAmount;
+    const P = this.pose;
+    const busy = Math.max(P.aim, P.load, P.loaded, P.block, P.drink);
+    const bob = this.walkAmount * (1 - 0.7 * busy);
     const s = this.swing < 1 ? this.swing : 1;
-    const swingA = Math.sin(s * Math.PI);           // 0 → 1 → 0
+    const env = Math.sin(s * Math.PI);              // 0 → 1 → 0
     const swingB = Math.sin(Math.sqrt(s) * Math.PI); // départ plus vif
-    const eat = p.eating > 0 ? Math.min(1, p.eating * 4) : 0;
+    const eat = p.eating > 0 && !P.drink ? Math.min(1, p.eating * 4) : 0;
     const drop = this.equip;
+    // Après un coup, l'arme remonte à mesure que l'attaque se recharge.
+    const cooldown = p.lastAttack > -10 ? 1 - (p.attackCharge ?? 1) : 0;
+    const shake = (amp, f) => Math.sin(time * f) * amp;
+
+    // Position et rotation de base, puis geste en cours.
+    let x = 0.5, y = -0.4, z = -0.9, rx = 0, ry = 0, rz = 0;
+    switch (this.swingKind) {
+      case 'slash': { // taille : de la droite vers la gauche, lame inclinée
+        const a = smooth(s);
+        x += (0.2 - 0.75 * a) * env; y += 0.12 * env; z -= 0.12 * env;
+        ry += (0.9 - 1.2 * a) * env; rz += (-0.8 + 1.6 * a) * env; rx -= 0.5 * env;
+        break;
+      }
+      case 'chop': { // on lève l'arme puis on l'abat
+        const lift = 1.6 * env * (1 - 2.6 * s);
+        rx += lift; y += 0.18 * env - 0.1 * Math.max(0, -lift); z -= 0.1 * env; x -= 0.12 * env;
+        break;
+      }
+      case 'thrust': case 'punch': { // estoc, coup de poing : droit devant
+        const jab = Math.sin(Math.min(1, s * 1.6) * Math.PI) * (s < 0.6 ? 1 : 0.6);
+        z -= 0.38 * jab; x -= 0.18 * jab; y += 0.06 * jab; rx -= 0.2 * jab;
+        break;
+      }
+      default: // outils : coup vers le bas et vers la gauche
+        x -= swingB * 0.22; y += swingB * 0.12; z -= env * 0.12;
+        rx -= env * 0.9; ry += swingB * 0.35; rz -= env * 0.25;
+    }
+    // Arc bandé : au centre, tiré vers soi, tremblant à pleine tension.
+    const tremble = this.draw >= 1 ? 1 : 0;
+    x = ease(x, 0.16 + shake(0.004, 47) * tremble, P.aim); y = ease(y, -0.27 + shake(0.004, 39) * tremble, P.aim);
+    z = ease(z, -0.78 + 0.07 * this.draw, P.aim);
+    // Arbalète : en chargement, relevée contre soi et secouée ; chargée, tenue à plat pour viser.
+    x = ease(x, 0.3 + shake(0.008, 33), P.load); y = ease(y, -0.5, P.load); z = ease(z, -0.72, P.load);
+    rx += (0.55 + shake(0.03, 21)) * P.load;
+    x = ease(x, 0.14, P.loaded); y = ease(y, -0.3, P.loaded); z = ease(z, -0.75, P.loaded);
+    // Bouclier levé devant soi.
+    x = ease(x, 0.34, P.block); y = ease(y, -0.42, P.block); z = ease(z, -0.75, P.block);
+    // Boire : la fiole monte à la bouche et s'incline.
+    x = ease(x, 0.16, P.drink); y = ease(y, -0.2 + Math.abs(shake(0.03, 9)), P.drink); z = ease(z, -0.55, P.drink);
+    rx += 0.95 * P.drink;
 
     const r = this.rig;
     r.position.set(
-      0.5 + Math.sin(bobPhase) * 0.035 * bob + this.sway.x * 0.4 - swingB * 0.22 - eat * 0.3,
-      -0.4 - Math.abs(Math.cos(bobPhase)) * 0.035 * bob - this.sway.y * 0.4 + swingB * 0.12 - drop * 0.6
+      x + Math.sin(bobPhase) * 0.035 * bob + this.sway.x * 0.4 - eat * 0.3,
+      y - Math.abs(Math.cos(bobPhase)) * 0.035 * bob - this.sway.y * 0.4 - drop * 0.6 - cooldown * 0.25
         + eat * (0.12 + Math.abs(Math.sin(time * 18)) * 0.05),
-      -0.9 - swingA * 0.12,
+      z + 0.12 * this.kick,
     );
-    r.rotation.set(-swingA * 0.9, swingB * 0.35 + eat * 0.6, -swingA * 0.25);
+    r.rotation.set(rx + 0.35 * this.kick, ry + eat * 0.6, rz);
+    r.visible = P.zoom < 0.5; // longue-vue à l'œil : on ne voit plus la main
 
     const held = this.held1;
     this.armHolder.visible = !held;
@@ -280,16 +378,40 @@ export class PlayerView {
         g.position.set(0, 0, 0);
         g.rotation.set(0, Math.PI / 4, 0);
       } else {
-        g.scale.setScalar(0.5);
+        g.scale.setScalar(0.5 - 0.08 * P.aim);
         g.position.set(0.02, 0.1, 0.05);
         // Outil : manche dans la main en bas, pointe vers le haut et vers l'avant.
-        g.rotation.set(0, -Math.PI / 2 + 0.25, held.tool ? 0.35 : 0.2);
+        g.quaternion.setFromEuler(e1.set(0, -Math.PI / 2 + 0.25, held.tool ? 0.35 : 0.2));
+        // Arc bandé : on voit le bois de face, la corde vers soi.
+        if (P.aim > 0.01) g.quaternion.slerp(q2.setFromEuler(e1.set(0, -Math.PI / 2 + 0.75, -0.3)), P.aim);
+        // Arbalète : couchée à plat, les branches devant.
+        const flat = Math.max(P.load, P.loaded);
+        if (flat > 0.01) g.quaternion.slerp(q2.setFromEuler(e1.set(-Math.PI / 2 + 0.25, 0, -Math.PI / 4)), flat);
+        // Bouclier : face à l'ennemi.
+        if (P.block > 0.01) g.quaternion.slerp(q2.setFromEuler(e1.set(0, 0.3, 0)), P.block);
       }
     } else {
       // Bras nu : avant-bras qui monte du bas de l'écran.
       this.armHolder.position.set(0.22, -0.22, 0.2);
       this.armHolder.rotation.set(1.85, 0.25, 0.3);
       this.armHolder.scale.setScalar(1);
+    }
+    // Flèche encochée : elle recule avec la corde ; sur l'arbalète chargée, posée dans l'axe.
+    const showArrow = (P.aim > 0.5 && this.draw > 0.05) || P.loaded > 0.5;
+    if (showArrow || this.arrow1) {
+      const a = this.ensureArrow();
+      a.group.visible = showArrow;
+      if (showArrow) {
+        a.group.scale.setScalar(0.42);
+        if (P.loaded > 0.5) {
+          a.group.position.set(0.0, 0.07, -0.02);
+          a.group.rotation.set(0, Math.PI / 2, -Math.PI / 4);
+        } else {
+          a.group.position.set(-0.02, 0.1, -0.12 + 0.2 * this.draw);
+          a.group.rotation.set(0, Math.PI / 2, -Math.PI / 4);
+        }
+        tintHeldItem(a, 0.22 + 0.9 * this.light);
+      }
     }
     // Lumière : celles du monde, vues depuis la caméra. Le bloc tenu reçoit en plus les niveaux de
     // lumière de la case des yeux (le shader du terrain gère ciel, nuit et torches) ; bras et objets
