@@ -215,6 +215,26 @@ Code : `src/entity/species.js`, `src/entity/models.js` (gabarit `quadAnimal`) ; 
 
 Code : `src/gameplay/blocs.js` (phare), `src/data/recipes-inventes.json` ; tests : `tests/inventes.test.js`.
 
+## Créatures inventées
+
+Des créatures originales, chacune avec son modèle, son butin, son œuf d'apparition et ses biomes :
+
+| Créature | Où | Comportement |
+| --- | --- | --- |
+| **Sentinelle de pierre** | Un village sur trois | Garde lente et lourde (60 PV) : frappe les hostiles proches, riposte si on la frappe |
+| **Bonhomme de givre** | Plaines, taïga et pics enneigés | Garde qui lance des boules de neige sur les hostiles |
+| **Rôdeur d'ombre** | La nuit en surface | Grand, encapuchonné, neutre ; se téléporte quand on le blesse ou qu'il touche l'eau, déplace des blocs de terre ou de sable |
+| **Engoulevent de nuit** | La nuit en surface | Tourne haut au-dessus du joueur puis pique sur lui |
+| **Herboriste** | Marais | Lance des fioles empoisonnées |
+| **Baudroie des abysses** | Océan profond | Poisson-lanterne qui mord les nageurs ; lâche des éclats de récifite |
+| **Momie des sables**, **noyé des marées**, **squelette givré** | Désert, rives, terres gelées | Variantes : faim, nage, flèches qui ralentissent (effet Lenteur) |
+| **Brigand** | Plaines, savane, taïga, prairie alpine | Bandit armé d'un arc |
+| **Lucine** | Marais, forêt sombre, bosquet, jungle | Luciole paisible : rapporte les objets pareils à celui que le joueur tient |
+| **Fouisseur** | Plaines, savane, prairie alpine | Gros herbivore qui déterre des graines |
+
+Code : `src/entity/ai-inventees.js` (piqué, lucine, baudroie), `src/entity/specials.js` (téléportation, blocs, graines) ;
+tests : `tests/creatures-inventees.test.js`.
+
 ## Architecture
 
 ```

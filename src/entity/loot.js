@@ -38,6 +38,19 @@ export const LOOT = {
   araignee: [{ id: 'ficelle', min: 0, max: 2 }, { id: 'oeil_araignee', min: 1, max: 1, chance: 0.33 }],
   rampeur: [{ id: 'poudre_a_canon', min: 0, max: 2 }],
   slime: [{ id: 'boule_slime', min: 0, max: 2 }],
+  // Créatures inventées.
+  sentinelle: [{ id: 'pierre_taillee', min: 2, max: 5 }, { id: 'pepite_fer', min: 1, max: 4 }],
+  bonhomme_givre: [{ id: 'boule_neige', min: 2, max: 8 }, { id: 'baton', min: 0, max: 2 }],
+  rodeur: [{ id: 'ficelle', min: 0, max: 2 }, { id: 'eclat_amethyste', min: 0, max: 1 }],
+  engoulevent: [{ id: 'plume', min: 1, max: 3 }, { id: 'cuir', min: 0, max: 1 }],
+  herboriste: [{ id: 'fiole', min: 0, max: 2 }, { id: 'sucre', min: 0, max: 2 }, { id: 'oeil_araignee', min: 0, max: 1 }],
+  baudroie: [{ id: 'eclat_recifite', min: 1, max: 2 }, { id: 'morue_crue', min: 0, max: 1 }],
+  momie: [{ id: 'chair_putrefiee', min: 0, max: 2 }, { id: 'ficelle', min: 0, max: 2 }],
+  noye: [{ id: 'chair_putrefiee', min: 0, max: 2 }, { id: 'eclat_recifite', min: 1, max: 1, chance: 0.1 }],
+  squelette_givre: [{ id: 'os', min: 0, max: 2 }, { id: 'fleche', min: 0, max: 2 }, { id: 'glace', min: 0, max: 1 }],
+  brigand: [{ id: 'fleche', min: 0, max: 2 }, { id: 'pain', min: 0, max: 1 }, { id: 'emeraude', min: 1, max: 1, chance: 0.1 }],
+  lucine: [],
+  fouisseur: [{ id: 'cuir', min: 0, max: 2 }, { id: 'graines_citrouille', min: 0, max: 2 }],
   // Fournaise.
   groinard: [{ id: 'epee_or', min: 1, max: 1, chance: 0.085 }],
   groinard_zombifie: [

@@ -892,5 +892,17 @@
  "block.phare": "Lighthouse lamp",
  "block.ancre_retour": "Homing anchor",
  "block.phare.on": "The lighthouse shines: Speed and Strength nearby",
- "block.ancre_retour.set": "Respawn point set at the anchor"
+ "block.ancre_retour.set": "Respawn point set at the anchor",
+ "mob.sentinelle": "Stone Sentinel",
+ "mob.bonhomme_givre": "Frost Snowman",
+ "mob.rodeur": "Shadow Prowler",
+ "mob.engoulevent": "Night Nightjar",
+ "mob.herboriste": "Herbalist",
+ "mob.baudroie": "Abyssal Anglerfish",
+ "mob.momie": "Sand Mummy",
+ "mob.noye": "Tide Drowned",
+ "mob.squelette_givre": "Frosted Skeleton",
+ "mob.brigand": "Brigand",
+ "mob.lucine": "Glowfly",
+ "mob.fouisseur": "Burrower"
 }

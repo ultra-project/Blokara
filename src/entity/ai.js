@@ -48,7 +48,7 @@ export class GoalSelector {
   }
 }
 
-class Goal {
+export class Goal {
   constructor(mob, priority, flags) {
     this.mob = mob;
     this.priority = priority;
@@ -678,7 +678,7 @@ export class FlyGoal extends Goal {
 // --- Fournaise ----------------------------------------------------------------------------------
 
 /** Le volume (largeur `w`, hauteur `h`) centré en (x, y, z) est-il libre ? (quelques points sondés) */
-function airBox(reader, x, y, z, w, h) {
+export function airBox(reader, x, y, z, w, h) {
   const r = w / 2;
   for (const [ox, oz] of [[0, 0], [-r, -r], [r, -r], [-r, r], [r, r]]) {
     for (const oy of [0, h * 0.5, h]) {
@@ -690,7 +690,7 @@ function airBox(reader, x, y, z, w, h) {
 }
 
 /** Hauteur du sol sous (x, y, z) dans la limite de `depth` blocs (haut du premier bloc solide), ou null. */
-function floorBelow(reader, x, y, z, depth) {
+export function floorBelow(reader, x, y, z, depth) {
   const bx = Math.floor(x), bz = Math.floor(z);
   for (let yy = Math.floor(y); yy >= Math.floor(y) - depth; yy--) {
     const id = reader.get(bx, yy, bz);
