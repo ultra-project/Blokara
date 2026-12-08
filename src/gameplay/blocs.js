@@ -8,11 +8,12 @@
 //   scrapesTo   cuivre patiné → stade précédent (clic droit à la hache)
 //   diesTo      bloc de corail vivant → mort, s'il ne touche pas d'eau
 //   absorbs     éponge : retire l'eau autour d'elle à la pose et devient mouillée
-import { registerRandomTick } from '../world/behaviors.js';
+import { registerRandomTick, registerScheduledTick } from '../world/behaviors.js';
 import { BLOCK, BLOCK_DEFS, BASES, withState, isLiquid } from '../world/blocks.js';
 import { registerItemUse } from './itemUse.js';
 import { events } from '../events.js';
 import { currentWorld } from './blocks-behaviors.js';
+import { currentPlayer } from './simulation-hooks.js';
 
 /** Chance, par tick aléatoire, qu'un bloc de cuivre passe au stade de patine suivant. */
 export const COPPER_AGE_CHANCE = 1 / 1200;
@@ -97,4 +98,41 @@ events.on('block:place', (e) => {
   if (!def(e.num)?.absorbs) return;
   const world = e.world ?? currentWorld();
   if (world) absorbWater(world, e.x, e.y, e.z);
+});
+
+// --- Phare ----------------------------------------------------------------------------------------
+// Posé à ciel ouvert sur une dalle de 3×3 blocs de métal ou de pierres précieuses, il donne Rapidité et
+// Force au joueur à moins de PHARE_RANGE blocs. Il se vérifie toutes les 4 s (tick programmé).
+export const PHARE_RANGE = 24;
+export const PHARE_PERIOD = 80;
+const PHARE_BASE = new Set(['bloc_fer', 'bloc_or', 'bloc_diamant', 'bloc_emeraude', 'bloc_cuivre', 'bloc_lapis', 'bloc_voltite']);
+
+/** Le phare en (x, y, z) est-il allumé (socle complet, rien d'opaque au-dessus) ? */
+export function phareActive(world, x, y, z, skyCheck = 48) {
+  for (let dx = -1; dx <= 1; dx++) for (let dz = -1; dz <= 1; dz++) {
+    if (!PHARE_BASE.has(def(world.getBlock(x + dx, y - 1, z + dz))?.key)) return false;
+  }
+  for (let dy = 1; dy <= skyCheck; dy++) {
+    const d = def(world.getBlock(x, y + dy, z));
+    if (d && d.solid && !d.transparent) return false;
+  }
+  return true;
+}
+
+/** Applique l'effet du phare au joueur s'il est à portée. Rend true si le joueur en profite. */
+export function phareTick(world, x, y, z, player) {
+  if (!player?.vitals || !player.position || !phareActive(world, x, y, z)) return false;
+  const dx = player.position.x - (x + 0.5), dz = player.position.z - (z + 0.5);
+  if (dx * dx + dz * dz > PHARE_RANGE * PHARE_RANGE) return false;
+  player.vitals.addEffect('rapidite', 10);
+  player.vitals.addEffect('force', 10);
+  return true;
+}
+
+registerScheduledTick('phare', ({ world, x, y, z }) => {
+  phareTick(world, x, y, z, currentPlayer());
+  world.scheduleTick?.(x, y, z, PHARE_PERIOD);
+});
+events.on('block:place', (e) => {
+  if (def(e.num)?.beacon) (e.world ?? currentWorld())?.scheduleTick?.(e.x, e.y, e.z, 1);
 });

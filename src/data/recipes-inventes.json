@@ -1,0 +1,271 @@
+{
+ "_comment": "Blocs inventés qui jouent le rôle de blocs propres à d'autres jeux (récifite, opaline, malle, phare, ancre).",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "eclat_recifite"
+   },
+   "result": {
+    "id": "recifite",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "eclat_recifite"
+   },
+   "result": {
+    "id": "briques_recifite",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "#E#",
+    "###"
+   ],
+   "key": {
+    "#": "eclat_recifite",
+    "E": "poche_encre"
+   },
+   "result": {
+    "id": "recifite_sombre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#V#",
+    "VLV",
+    "#V#"
+   ],
+   "key": {
+    "#": "eclat_recifite",
+    "V": "verre",
+    "L": "pierre_lumineuse"
+   },
+   "result": {
+    "id": "lanterne_recifite",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "recifite"
+   },
+   "result": {
+    "id": "escaliers_recifite",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "recifite"
+   },
+   "result": {
+    "id": "dalle_recifite",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "recifite"
+   },
+   "result": {
+    "id": "muret_recifite",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "briques_recifite"
+   },
+   "result": {
+    "id": "escaliers_briques_recifite",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "briques_recifite"
+   },
+   "result": {
+    "id": "dalle_briques_recifite",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "recifite_sombre"
+   },
+   "result": {
+    "id": "escaliers_recifite_sombre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "recifite_sombre"
+   },
+   "result": {
+    "id": "dalle_recifite_sombre",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "QQ",
+    "QA"
+   ],
+   "key": {
+    "Q": "bloc_quartz",
+    "A": "eclat_amethyste"
+   },
+   "result": {
+    "id": "opaline",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "opaline"
+   },
+   "result": {
+    "id": "briques_opaline",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "opaline"
+   },
+   "result": {
+    "id": "pilier_opaline",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "opaline"
+   },
+   "result": {
+    "id": "escaliers_opaline",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "opaline"
+   },
+   "result": {
+    "id": "dalle_opaline",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "CLC",
+    "L#L",
+    "CLC"
+   ],
+   "key": {
+    "C": "cuir",
+    "L": "lingot_fer",
+    "#": "coffre"
+   },
+   "result": {
+    "id": "malle_voyage",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "VVV",
+    "VDV",
+    "OOO"
+   ],
+   "key": {
+    "V": "verre",
+    "D": "diamant",
+    "O": "obsidienne"
+   },
+   "result": {
+    "id": "phare",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "OOO",
+    "LLL",
+    "OOO"
+   ],
+   "key": {
+    "O": "obsidienne_pleureuse",
+    "L": "pierre_lumineuse"
+   },
+   "result": {
+    "id": "ancre_retour",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [],
+ "smelting": [],
+ "fuels": {}
+}

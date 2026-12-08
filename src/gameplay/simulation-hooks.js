@@ -394,3 +394,15 @@ export function useBed({ world, player, x, y, z, num }) {
 }
 
 registerUse('bed', (ctx) => { useBed(ctx); return true; }); // tous les lits, de toutes les couleurs
+// Ancre de retour : fixe le point de réapparition, de jour comme de nuit, dans toutes les dimensions.
+registerUse('ancre_retour', ({ player, x, y, z }) => {
+  if (!player) return false;
+  player.bedSpawn = { x, y, z };
+  say('block.ancre_retour.set', 'Point de réapparition fixé à l\'ancre');
+  return true;
+});
+
+/** Joueur courant (pour les blocs qui agissent autour d'eux : phare). */
+export function currentPlayer() {
+  return context.player ?? context.entities?.player ?? null;
+}

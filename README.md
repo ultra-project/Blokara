@@ -201,6 +201,20 @@ Données : `src/data/items.json`, `src/data/recipes-objets.json` ; tests : `test
 
 Code : `src/entity/species.js`, `src/entity/models.js` (gabarit `quadAnimal`) ; tests : `tests/faune.test.js`.
 
+## Blocs inventés
+
+À la place de blocs propres à d'autres jeux, des blocs originaux qui jouent un rôle proche :
+
+| Bloc | Rôle |
+| --- | --- |
+| **Récifite** (pierre, briques, sombre, lanterne ; escaliers, dalles, muret) | Pierre marine bleu-vert. Éclats lâchés par les calmars (4 éclats → 1 bloc) |
+| **Opaline** (bloc, briques, pilier ; escaliers, dalle) | Pierre laiteuse aux reflets lilas : 3 blocs de quartz + 1 éclat d'améthyste → 4 |
+| **Malle de voyage** | Coffre de 27 cases qui, cassé, part en un seul objet avec tout son contenu |
+| **Phare** | À ciel ouvert sur 3×3 blocs de métal ou de gemmes : Rapidité et Force à 24 blocs alentour |
+| **Ancre de retour** | Clic droit : point de réapparition, de jour comme de nuit et dans toutes les dimensions |
+
+Code : `src/gameplay/blocs.js` (phare), `src/data/recipes-inventes.json` ; tests : `tests/inventes.test.js`.
+
 ## Architecture
 
 ```

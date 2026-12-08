@@ -2663,6 +2663,15 @@
     "shape": "leather",
     "color": "#b88a6a"
    }
+  },
+  {
+   "key": "eclat_recifite",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "quartz",
+    "color": "#5ab0a0"
+   }
   }
  ]
 }

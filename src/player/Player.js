@@ -740,6 +740,14 @@ export class Player {
     events.emit('block:break', { x: p.x, y: p.y, z: p.z, num: id, by: 'player', world: this.world });
     blockBroken({ world: this.world, player: this, x: p.x, y: p.y, z: p.z, num: id });
 
+    // Malle de voyage : elle part avec tout son contenu, dans un seul objet.
+    if (BLOCK_DEFS[id]?.keepsContents) {
+      const contents = this.blockEntities?.remove(p.x, p.y, p.z, id) ?? [];
+      if (!this.creative || contents.length) {
+        this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, { id: BLOCK_DEFS[id].key, count: 1, ...(contents.length ? { contents } : {}) });
+      }
+      return;
+    }
     // Contenu des coffres et fourneaux.
     if (this.blockEntities && CONTAINER_TYPES[id]) {
       for (const stack of this.blockEntities.remove(p.x, p.y, p.z, id)) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
@@ -798,7 +806,11 @@ export class Player {
     }
     for (const w of writes) if (!this.world.setBlock(w.x, w.y, w.z, w.num)) return;
     for (const w of writes) events.emit('block:place', { x: w.x, y: w.y, z: w.z, num: w.num, by: 'player', world: this.world });
-    if (this.blockEntities && CONTAINER_TYPES[block]) this.blockEntities.ensure(p.x, p.y, p.z, block, { placed: true });
+    if (this.blockEntities && CONTAINER_TYPES[block]) {
+      const be = this.blockEntities.ensure(p.x, p.y, p.z, block, { placed: true });
+      const packed = this.selectedStack?.contents;
+      if (packed && be?.slots) packed.forEach((st, i) => { if (i < be.slots.length) be.slots[i] = st ? { ...st } : null; });
+    }
     if (!this.creative) this.inventory.removeFrom(this.selected, 1);
   }
 
@@ -893,7 +905,7 @@ export class Player {
   /** Fait apparaître un objet au sol (ou directement dans l'inventaire sans gestionnaire d'entités). */
   spawnDrop(x, y, z, stack, opts) {
     if (this.entities) this.entities.spawnItem(x, y, z, stack, opts);
-    else this.inventory.add(stack.id, stack.count, stack.damage ?? 0, stack.ench);
+    else this.inventory.add(stack.id, stack.count, stack.damage ?? 0, stack.ench, stack.contents ? { contents: stack.contents } : null);
   }
 
   // --- Vie ---------------------------------------------------------------------
