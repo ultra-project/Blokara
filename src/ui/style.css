@@ -173,13 +173,11 @@ kbd { display: inline-flex; align-items: center; justify-content: center; min-wi
   background: var(--glass); border: 1px solid rgba(255, 255, 255, 0.75);
   backdrop-filter: blur(16px) saturate(1.3); -webkit-backdrop-filter: blur(16px) saturate(1.3); box-shadow: var(--shadow-s); }
 #hud-top { position: fixed; top: 14px; left: 14px; right: 14px; display: flex; align-items: flex-start; justify-content: center; pointer-events: none; zoom: var(--ui-scale); }
-.chip { display: inline-flex; align-items: center; gap: 10px; height: 36px; padding: 0 14px 0 10px; border-radius: 18px;
+.chip { display: inline-flex; align-items: center; gap: 10px; height: 36px; padding: 0 14px 0 5px; border-radius: 18px;
   font: 600 13px var(--body); color: var(--ink); font-variant-numeric: tabular-nums; }
 #hud-info { position: absolute; left: 0; top: 0; }
-#hud-info > span:not(.clock) + span:not(.hidden) { padding-left: 10px; border-left: 1px solid var(--line); }
+#hud-info > span:not(.sky) + span:not(.hidden) { padding-left: 10px; border-left: 1px solid var(--line); }
 #hud-coords, #hud-fps { color: var(--ink-soft); }
-.clock { position: relative; width: 20px; height: 20px; border-radius: 50%; overflow: hidden; background: conic-gradient(from 180deg, #ffd36b 0 50%, #3a5a9a 50% 100%); }
-.clock-hand { position: absolute; left: 9px; top: 2px; width: 2px; height: 8px; background: #fff; transform-origin: 1px 8px; border-radius: 1px; box-shadow: 0 0 2px rgba(0, 0, 0, 0.4); }
 #compass { position: relative; width: 300px; height: 32px; border-radius: 16px; overflow: hidden; }
 .compass-strip { position: absolute; top: 0; left: 50%; height: 100%; white-space: nowrap; display: flex; }
 .compass-strip span { width: 30px; flex-shrink: 0; text-align: center; font: 600 10px/32px var(--body); color: var(--ink-dim); }
@@ -260,6 +258,39 @@ body.has-minimap.minimap-large #toasts { --minimap-top: 284px; }
 .pickup b { color: var(--mint); font-weight: 700; }
 .pickup.out { opacity: 0; }
 #debug { position: fixed; left: 14px; top: 60px; font: 12px/1.5 ui-monospace, monospace; white-space: pre; color: var(--ink); padding: 8px 12px; border-radius: 12px; pointer-events: none; }
+
+/* Mini-ciel : horloge jour / nuit (HUD et carnet de la pause) */
+.sky { position: relative; display: block; overflow: hidden; flex-shrink: 0; isolation: isolate;
+  background: linear-gradient(180deg, var(--sky-top, #3d8fe8), var(--sky-bottom, #bfe0ff)); transition: background 1.5s; }
+.sky-stars { position: absolute; inset: 0; opacity: var(--stars, 0); transition: opacity 1.5s;
+  background: radial-gradient(1px 1px at 12% 22%, #fff 99%, transparent), radial-gradient(1px 1px at 30% 52%, #fff 99%, transparent),
+    radial-gradient(1.4px 1.4px at 46% 18%, #fff 99%, transparent), radial-gradient(1px 1px at 63% 40%, #fff 99%, transparent),
+    radial-gradient(1.2px 1.2px at 78% 14%, #fff 99%, transparent), radial-gradient(1px 1px at 88% 48%, #fff 99%, transparent),
+    radial-gradient(1px 1px at 22% 70%, #fffbe0 99%, transparent), radial-gradient(1.3px 1.3px at 55% 64%, #fff 99%, transparent); }
+.sky-glow { position: absolute; left: -10%; right: -10%; bottom: 0; height: 70%; opacity: var(--glow, 0); transition: opacity 1.5s;
+  background: radial-gradient(ellipse 60% 70% at var(--body-x, 50%) 100%, rgba(255, 170, 90, 0.85), transparent 70%); }
+.sky-arc { position: absolute; left: 8%; right: 8%; bottom: 26%; height: 58%; border: 1px dashed rgba(255, 255, 255, 0.35); border-bottom: 0;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0; }
+.sky-body { position: absolute; left: var(--body-x, 50%); bottom: calc(26% + var(--body-y, 50%) * 0.58); width: 9px; height: 9px; border-radius: 50%;
+  transform: translate(-50%, 50%); transition: left 0.6s linear, bottom 0.6s linear; z-index: 1; }
+.sky[data-body="sun"] .sky-body { background: radial-gradient(circle at 40% 40%, #fffbe6, #ffd24a 60%, #ffb020);
+  box-shadow: 0 0 6px 2px rgba(255, 210, 80, 0.75), 0 0 16px 6px rgba(255, 190, 60, 0.35); }
+.sky[data-body="moon"] .sky-body { background: #eef2ff; box-shadow: inset -2.5px -1px 0 0 #b9c4e6, 0 0 8px 2px rgba(210, 222, 255, 0.55); }
+.sky-hills { position: absolute; left: 0; right: 0; bottom: 0; height: 30%; z-index: 2;
+  background: radial-gradient(ellipse 40% 90% at 22% 100%, #4f9a5a 98%, transparent), radial-gradient(ellipse 50% 70% at 78% 100%, #3f8550 98%, transparent),
+    linear-gradient(#2f6e42, #2f6e42) bottom / 100% 35% no-repeat; }
+.sky-hills::after { content: ''; position: absolute; inset: 0; background: #07122b; opacity: calc(var(--stars, 0) * 0.65); transition: opacity 1.5s; }
+.sky-chip { width: 46px; height: 26px; border-radius: 13px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5); }
+.sky-chip .sky-arc { display: none; }
+.sky-chip .sky-body { width: 7px; height: 7px; }
+.sky-row { display: flex; align-items: center; gap: 14px; }
+.sky-card { flex: 1; height: 92px; border-radius: 16px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5), var(--shadow-s); }
+.sky-card .sky-body { width: 16px; height: 16px; }
+.sky-card[data-body="moon"] .sky-body { box-shadow: inset -5px -2px 0 0 #b9c4e6, 0 0 14px 4px rgba(210, 222, 255, 0.5); }
+.sky-label { width: 92px; flex-shrink: 0; display: flex; flex-direction: column; gap: 2px; }
+.sky-label b { font: 700 20px/1.1 var(--title); color: var(--ink); }
+.sky-label small { font: 700 22px/1.1 var(--title); color: var(--ink); font-variant-numeric: tabular-nums; }
+.sky-label em { font: 600 12px var(--body); font-style: normal; color: var(--ink-soft); text-transform: capitalize; }
 
 /* --- Inventaire et conteneurs -------------------------------------------------------- */
 #screen { z-index: 4; }
@@ -444,11 +475,6 @@ body.has-minimap.minimap-large #toasts { --minimap-top: 284px; }
 .stat-list { display: grid; grid-template-columns: auto 1fr; gap: 9px 14px; margin: 0; font: 500 14px var(--body); }
 .stat-list dt { color: var(--ink-soft); }
 .stat-list dd { margin: 0; text-align: right; color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
-.mini-map { position: relative; height: 92px; border-radius: 14px; background: rgba(255, 255, 255, 0.55); display: flex; align-items: center; justify-content: center; gap: 16px; }
-.day-dial { position: relative; width: 66px; height: 66px; border-radius: 50%; background: conic-gradient(from 180deg, #ffd36b 0 50%, #3a5a9a 50% 100%); box-shadow: 0 6px 14px rgba(15, 36, 64, 0.2); }
-.day-dial i { position: absolute; left: 31px; top: 6px; width: 4px; height: 27px; background: #fff; border-radius: 2px; transform-origin: 2px 27px; }
-.day-label b { display: block; font: 700 22px var(--title); color: var(--ink); }
-.day-label small { font: 500 13px var(--body); color: var(--ink-soft); }
 
 /* --- Options --------------------------------------------------------------------------- */
 #options { z-index: 9; }
