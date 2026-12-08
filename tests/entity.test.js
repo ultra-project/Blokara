@@ -277,7 +277,10 @@ test('apparition : disparition des hostiles et biomes des passifs', () => {
   assert.equal(shouldDespawnHostile(100, () => 0.5), false);
   assert.equal(pickPassiveType('desert'), 'lapin');
   assert.equal(pickPassiveType('ocean'), null);
-  assert.ok(['vache', 'mouton', 'cochon', 'poulet', 'lapin'].includes(pickPassiveType('plaines')));
+  for (let i = 0; i < 200; i++) {
+    const t = pickPassiveType('plaines');
+    assert.ok(['vache', 'mouton', 'cochon', 'poulet', 'lapin', 'papillon', 'canard', 'herisson'].includes(t), t);
+  }
 });
 
 test('physique : chute, appui au sol, distance de chute et mur', () => {
