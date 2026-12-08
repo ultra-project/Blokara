@@ -857,7 +857,8 @@
    "icon": {
     "shape": "seeds",
     "color": "#e8d8a0"
-   }
+   },
+   "plants": "pied_citrouille"
   },
   {
    "key": "sucre",
@@ -1430,7 +1431,7 @@
     "saturation": 0.4
    },
    "icon": {
-    "shape": "meat",
+    "shape": "fish",
     "color": "#9ab0b8"
    }
   },
@@ -1443,7 +1444,7 @@
     "saturation": 6
    },
    "icon": {
-    "shape": "meat",
+    "shape": "fish",
     "color": "#d8b07a"
    }
   },
@@ -1748,6 +1749,346 @@
    "food": {
     "hunger": 6,
     "saturation": 7.2
+   }
+  },
+  {
+   "key": "fiole",
+   "kind": "material",
+   "stack": 16,
+   "icon": {
+    "shape": "bottle",
+    "color": "#cfe6ee"
+   }
+  },
+  {
+   "key": "fiole_eau",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#3a6ee8"
+   }
+  },
+  {
+   "key": "potion_etrange",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#4a62c8"
+   }
+  },
+  {
+   "key": "potion_soin",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "soin",
+     "amount": 8
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#f0455a"
+   }
+  },
+  {
+   "key": "potion_regeneration",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 45
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#e07ab4"
+   }
+  },
+  {
+   "key": "potion_rapidite",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#7cc8f0"
+   }
+  },
+  {
+   "key": "potion_force",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "force",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#a8323a"
+   }
+  },
+  {
+   "key": "potion_resistance_feu",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "resistance_feu",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#f0a03a"
+   }
+  },
+  {
+   "key": "potion_respiration",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "respiration",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#3a8ad8"
+   }
+  },
+  {
+   "key": "potion_vision_nocturne",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "vision_nocturne",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#2a3ab0"
+   }
+  },
+  {
+   "key": "potion_saut",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "saut",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5ae07a"
+   }
+  },
+  {
+   "key": "potion_poison",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "poison",
+     "seconds": 45
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5a8a2a"
+   }
+  },
+  {
+   "key": "pasteque_scintillante",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "melon_slice",
+    "color": "#f4c84a"
+   }
+  },
+  {
+   "key": "carotte_doree",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 6,
+    "saturation": 14.4
+   },
+   "icon": {
+    "shape": "carrot",
+    "color": "#f4c84a"
+   }
+  },
+  {
+   "key": "livre_enchante",
+   "kind": "book",
+   "stack": 1,
+   "icon": {
+    "shape": "book",
+    "color": "#8a3ab4"
+   }
+  },
+  {
+   "key": "canne_a_peche",
+   "kind": "rod",
+   "stack": 1,
+   "tool": {
+    "type": "canne",
+    "durability": 64,
+    "damage": 1
+   },
+   "icon": {
+    "shape": "rod",
+    "color": "#8a6232"
+   }
+  },
+  {
+   "key": "saumon_cru",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 2,
+    "saturation": 0.4
+   },
+   "icon": {
+    "shape": "fish",
+    "color": "#d8684a"
+   }
+  },
+  {
+   "key": "saumon_cuit",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 6,
+    "saturation": 9.6
+   },
+   "icon": {
+    "shape": "fish",
+    "color": "#c88a5a"
+   }
+  },
+  {
+   "key": "poisson_tropical",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 1,
+    "saturation": 0.2
+   },
+   "icon": {
+    "shape": "fish",
+    "color": "#f08a2a"
+   }
+  },
+  {
+   "key": "poisson_globe",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 1,
+    "saturation": 0.2,
+    "effect": {
+     "type": "poison",
+     "chance": 1,
+     "seconds": 12
+    }
+   },
+   "icon": {
+    "shape": "fish",
+    "color": "#e0c84a"
+   }
+  },
+  {
+   "key": "graines_pasteque",
+   "kind": "seed",
+   "stack": 64,
+   "plants": "pied_pasteque",
+   "icon": {
+    "shape": "seeds",
+    "color": "#3a2a1a"
+   }
+  },
+  {
+   "key": "bol",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "bowl",
+    "color": "#9a6a3a"
+   }
+  },
+  {
+   "key": "soupe_betterave",
+   "kind": "food",
+   "stack": 1,
+   "food": {
+    "hunger": 6,
+    "saturation": 7.2,
+    "returns": "bol"
+   },
+   "icon": {
+    "shape": "bowl",
+    "color": "#a82a3a"
+   }
+  },
+  {
+   "key": "ragout_champignons",
+   "kind": "food",
+   "stack": 1,
+   "food": {
+    "hunger": 6,
+    "saturation": 7.2,
+    "returns": "bol"
+   },
+   "icon": {
+    "shape": "bowl",
+    "color": "#c8a07a"
+   }
+  },
+  {
+   "key": "tarte_citrouille",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 8,
+    "saturation": 4.8
+   },
+   "icon": {
+    "shape": "pie",
+    "color": "#e09a2a"
+   }
+  },
+  {
+   "key": "arrosoir",
+   "kind": "watering_can",
+   "stack": 1,
+   "capacity": 24,
+   "icon": {
+    "shape": "can",
+    "color": "#9ab0b8"
    }
   }
  ]

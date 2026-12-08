@@ -21,6 +21,8 @@ import { BlockEntities } from './gameplay/BlockEntities.js';
 import { EntityManager } from './entity/EntityManager.js';
 import './gameplay/index.js';
 import { setSimulationContext } from './gameplay/simulation-hooks.js';
+import { initSurvival } from './gameplay/survival.js';
+import { SurvivalHud } from './ui/SurvivalHud.js';
 import { events } from './events.js';
 import { initAudioAndParticles } from './audio/index.js';
 import { t, blockName } from './i18n.js';
@@ -229,6 +231,9 @@ player.entities = entities;
 // le sable lâchent leur butin, les écoulements en cours reprennent après un chargement.
 setSimulationContext({ world, cycle, hud, entities, player, t });
 world.simulation.restore(dimMeta.simulation);
+// Survie : expérience (orbes), pêche, sommeil, enchantement, potions, composteur, arrosoir.
+const survival = initSurvival({ scene, world, player, entities, cycle, hud });
+const survivalHud = new SurvivalHud(player, survival.sleep);
 const screen = new InventoryScreen(player);
 player.onOpenScreen = (kind, be) => screen.open(kind, be);
 screen.onClose = () => { if (!player.dead) player.lock(); };
@@ -269,7 +274,8 @@ document.getElementById('respawn-btn').addEventListener('click', () => {
   if (dimensionId !== 'surface') {
     player.vitals.reset();
     player.dead = false;
-    const sp = player.spawnPoint;
+    const bed = player.bedSpawn;
+    const sp = bed ? { x: bed.x + 0.5, y: bed.y + 0.6, z: bed.z + 0.5 } : player.spawnPoint;
     travel('surface', sp ? { x: sp.x, y: sp.y, z: sp.z, exact: true } : { spawn: true });
     return;
   }
@@ -555,7 +561,8 @@ function frame() {
     cycle.ambient.color.setRGB(1.0, 0.55, 0.42);
     cycle.ambient.groundColor.setRGB(0.45, 0.12, 0.08);
   }
-  if (readyTime !== null) entities.update(dt);
+  if (readyTime !== null) { entities.update(dt); survival.update(dt); }
+  updateNightVision();
   if (player.difficulty === 'paisible') removeHostiles();
   sky.update(camera, cycle);
   clouds.update(camera, cycle, elapsed);
@@ -589,6 +596,7 @@ function frame() {
   stats.tick(dt, player, player.locked && readyTime !== null);
   tutorial.update(dt);
   hud.update();
+  survivalHud.update();
   screen.update();
   // Pendant la génération du point d'apparition, l'image de fond est rendue au plus 2 fois par
   // seconde : le temps ainsi libéré va au chargement des chunks (gros gain sur les petites machines).
@@ -602,6 +610,18 @@ function frame() {
   requestAnimationFrame(frame);
 }
 frame();
+
+// Vision nocturne (potion) : le terrain reçoit une lumière ambiante forte.
+function updateNightVision() {
+  const on = player.vitals.hasEffect('vision_nocturne');
+  if (on === !!updateNightVision.on) return;
+  updateNightVision.on = on;
+  for (const m of [world.materials.solid, world.materials.water]) {
+    const u = m.userData.uniforms;
+    if (on) u.uAmbient?.value.setRGB(...dimension.ambient.map((a) => Math.max(a, 0.55)));
+    else u.uAmbient?.value.setRGB(...dimension.ambient);
+  }
+}
 
 function updateFog() {
   if (player.headInLava) {
@@ -635,6 +655,7 @@ function debugLines() {
     `Visé ${tg ? `${blockName(tg.id)} @ ${tg.pos.x} ${tg.pos.y} ${tg.pos.z}` : '—'}`,
     `Lumière ciel ${world.getSkyLight(bx, by + 1, bz)} · bloc ${world.getBlockLight(bx, by + 1, bz)} · calcul ${world.pool.averageLightMs?.toFixed(2) ?? '?'} ms/chunk`,
     `Mode ${t('mode.' + player.mode)}${player.flying ? ' (vol)' : ''}${player.sprinting ? ' · sprint' : ''}${player.sneaking ? ' · accroupi' : ''}`,
+    `Niveau ${player.xp.level} (${player.xp.points} pts) · effets ${player.vitals.effects.map((e) => `${e.type} ${Math.ceil(e.seconds)} s`).join(', ') || 'aucun'}`,
     `Vie ${player.vitals.health.toFixed(1)} · faim ${player.vitals.hunger} · saturation ${player.vitals.saturation.toFixed(1)} · épuisement ${player.vitals.exhaustion.toFixed(2)} · air ${player.vitals.air.toFixed(1)}`,
     `Chunks affichés ${world.loadedChunkCount} / chargés ${world.chunks.size} · tâches ${world.pool.busy}`,
     `Génération ${world.pool.averageGenMs.toFixed(1)} ms/chunk · ${world.pool.size} workers`,
@@ -672,4 +693,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { view, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel };
+window.blokara = { view, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel, survival };

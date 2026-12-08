@@ -69,6 +69,7 @@ Touches par défaut (codes physiques : la même place sur un clavier AZERTY ou Q
 | G | Basculer Survie / Créatif |
 | F1 · F3 | Masquer l'interface · Écran de débogage |
 | N | Accélérer le temps |
+| Clic droit sur un lit (la nuit) · s'accroupir | Dormir · se relever |
 | Échap | Pause (sauvegarde) · non modifiable |
 
 ## Interfaces (style « Verre givré »)
@@ -140,6 +141,19 @@ et deux autres dimensions reliées par des portails : la **Fournaise** et **Éli
 | Nourriture | Baies sauvages, tarte aux baies, venaison, canard (crus et cuits) |
 
 Données : `src/data/recipes-nature.json`, `src/data/loot-nature.json` ; cueillette : `src/gameplay/nature.js` ; tests : `tests/nature.test.js`.
+
+## Survie approfondie
+
+| Ajout | Détail |
+| --- | --- |
+| **Expérience et niveaux** | Orbes vertes lâchées par les créatures tuées, les minerais (charbon, diamant, lapis, émeraude, quartz…), le fourneau (quand on vide la sortie), l'élevage et la pêche. Barre et niveau au-dessus de la barre des blocs. À la mort, 7 points par niveau (100 au plus) restent sur place |
+| **Enchantement** | Table d'enchantement (livre, 2 diamants, 4 obsidiennes) : objet + lapis, 3 offres payées en niveaux. Jusqu'à 15 bibliothèques à deux blocs rendent les offres plus fortes. Efficacité, Tranchant, Solidité, Fortune, Protection, Chute amortie, Apnée, Appât, Chance de la mer. Un livre enchanté s'applique sur la même table. Les objets enchantés brillent |
+| **Potions** | Fiole (3 verres) remplie à l'eau, alambic (bâton de flambeur + 3 pierres taillées) chauffé à la poudre de flambeur. Fiole d'eau + verrue ardente → potion étrange, puis : soin (pastèque scintillante), régénération (larme de spectre), rapidité (sucre), force (poudre de flambeur), résistance au feu (crème de magma), respiration (poisson-globe), vision nocturne (carotte dorée), saut (patte de lapin), poison (œil d'araignée). Effets affichés en haut à gauche |
+| **Pêche** | Canne à pêche (3 bâtons, 2 ficelles). Clic droit pour lancer, attendre que le bouchon plonge, clic droit pour ferrer. Morue, saumon, poisson-globe, poisson tropical ; parfois un déchet ; rarement un trésor (livre enchanté, canne enchantée…) |
+| **Agriculture** | Pieds de citrouille et de pastèque (graines sur terre labourée : une fois mûrs, le fruit pousse à côté). Composteur (déchets végétaux → poudre d'os). Arrosoir (fer + seau, se remplit dans l'eau, fait pousser un carré de 3 × 3). Bol, soupe de betterave, ragoût de champignons, tarte à la citrouille, carotte dorée |
+| **Lits** | La nuit, on s'allonge, l'écran s'assombrit puis c'est le matin, et l'on se réveille reposé (quelques secondes de régénération). Maj pour se relever, un monstre proche réveille. On réapparaît à côté de son lit ; s'il a disparu ou s'il est muré, au point de départ |
+
+Code : `src/gameplay/` (`xp.js`, `xpOrbs.js`, `enchanting.js`, `potions.js`, `fishing.js`, `farming.js`, `sleep.js`, `survival.js`), HUD : `src/ui/SurvivalHud.js` ; données : `src/data/recipes-survie.json`, `src/data/loot-survie.json` ; tests : `tests/survie.test.js`.
 
 ## Architecture
 
