@@ -9,6 +9,11 @@ import { breakTime, blockDrops } from '../gameplay/crafting.js';
 import { CONTAINER_TYPES } from '../gameplay/BlockEntities.js';
 import { collisionBoxes, selectionBoxes, placementFor, useBlock, blockBroken } from '../world/behaviors.js';
 import { events } from '../events.js';
+import { Experience } from '../gameplay/xp.js';
+import { bedRespawnSpot } from '../gameplay/sleep.js';
+import { useItem } from '../gameplay/itemUse.js';
+import { drinkPotion, DRINK_TIME, speedFactor, jumpFactor, strengthBonus } from '../gameplay/potions.js';
+import { miningMultiplier, bonusDamage, ignoresWear, armorEnchantReduction, fortuneDrops, enchantLevel } from '../gameplay/enchanting.js';
 
 // Valeurs du cahier des charges §7.5 (1 tick = 1/20 s).
 const GRAVITY = 32;               // 0,08 bloc/tick²
@@ -63,6 +68,9 @@ export class Player {
     this.inventory = new Inventory(36);
     this.armor = new Inventory(4); // tête, torse, jambes, pieds (armor.js)
     this.vitals = new Vitals();
+    this.xp = new Experience();   // expérience et niveaux (src/gameplay/xp.js)
+    this.bedSpawn = null;         // { x, y, z } du lit où l'on réapparaît (src/gameplay/sleep.js)
+    this.sleeping = null;         // sommeil en cours (src/gameplay/sleep.js)
     this.selected = 0;
 
     // Branchements fournis par main.js
@@ -253,6 +261,7 @@ export class Player {
     this.clock += dt;
     this.stepDt = dt;
     if (this.dead) { this.updateCamera(); return; }
+    if (this.sleeping) { this.velocity.set(0, 0, 0); this.updateCamera(); this.updateVitals(dt); return; }
 
     if (this.frozen) {
       if (!this.world.isChunkReadyAt(this.position.x, this.position.z)) { this.updateCamera(); return; }
@@ -324,7 +333,7 @@ export class Player {
     else if (this.sneaking) speed = SPEED.sneak;
     else speed = this.sprinting ? SPEED.sprint : SPEED.walk;
     if (this.eating > 0) speed = Math.min(speed, SPEED.sneak);
-    if (move.lengthSq() > 0) move.normalize().multiplyScalar(speed);
+    if (move.lengthSq() > 0) move.normalize().multiplyScalar(speed * speedFactor(this.vitals));
 
     const feetDef = BLOCK_DEFS[this.world.getBlock(Math.floor(this.position.x), Math.floor(this.position.y + 0.1), Math.floor(this.position.z))];
     if (feetDef?.slowdown) move.multiplyScalar(feetDef.slowdown);
@@ -354,7 +363,7 @@ export class Player {
     } else if (this.isPressed('Space')) {
       if (this.inLiquid) this.velocity.y = Math.min(this.velocity.y + 16 * dt, 4);
       else if (this.onGround) {
-        this.velocity.y = JUMP_SPEED;
+        this.velocity.y = JUMP_SPEED * jumpFactor(this.vitals);
         this.onGround = false;
         events.emit('player:jump', { x: this.position.x, y: this.position.y, z: this.position.z });
         this.vitals.addExhaustion(this.sprinting ? 0.2 : 0.05);
@@ -596,9 +605,12 @@ export class Player {
     }
     const item = this.heldItem;
     if (!item) return;
+    // Canne à pêche, arrosoir, fiole… (src/gameplay/itemUse.js)
+    if (useItem({ player: this, item, target: tg })) return;
     if (item.kind === 'bucket') { this.useBucket(item); return; }
+    if (item.kind === 'potion') { this.eating = 0.0001; return; }
     if (item.kind === 'food') {
-      if (this.creative || this.vitals.hunger < 20) this.eating = 0.0001;
+      if (this.creative || this.vitals.hunger < 20 || item.food?.alwaysEdible) this.eating = 0.0001;
       return;
     }
     if (item.tool?.type === 'houe' && tg && (tg.id === BLOCK.TERRE || tg.id === BLOCK.BLOC_HERBE)
@@ -615,16 +627,28 @@ export class Player {
     this.actionCooldown -= dt;
     this.crack.visible = false;
 
-    // Manger : maintenir le clic droit 1,6 s.
+    // Manger ou boire : maintenir le clic droit 1,6 s.
     if (this.eating > 0) {
       const item = this.heldItem;
-      if (!this.mouse.right || item?.kind !== 'food') this.eating = 0;
+      if (!this.mouse.right || (item?.kind !== 'food' && item?.kind !== 'potion')) this.eating = 0;
       else {
         this.eating += dt;
-        if (this.eating >= EAT_TIME) {
-          this.vitals.eat(item.food);
-          events.emit('player:eat', { id: item.key });
-          if (!this.creative) this.inventory.removeFrom(this.selected, 1);
+        if (this.eating >= (item.kind === 'potion' ? DRINK_TIME : EAT_TIME)) {
+          if (item.kind === 'potion') {
+            const empty = drinkPotion(this.vitals, item.key);
+            events.emit('player:drink', { id: item.key });
+            if (!this.creative) this.inventory.set(this.selected, empty);
+          } else {
+            this.vitals.eat(item.food);
+            events.emit('player:eat', { id: item.key });
+            if (!this.creative) {
+              this.inventory.removeFrom(this.selected, 1);
+              // Soupes : le bol revient.
+              if (item.food.returns && this.inventory.add(item.food.returns, 1) > 0) {
+                this.spawnDrop(this.position.x, this.position.y + 1, this.position.z, { id: item.food.returns, count: 1 });
+              }
+            }
+          }
           this.eating = 0;
         }
       }
@@ -651,7 +675,9 @@ export class Player {
     }
 
     // Survie : temps de minage selon dureté et outil (§4.3).
-    const time = breakTime(this.target.id, this.heldItem);
+    const held = this.heldItem;
+    const rightTool = !!held?.tool && held.tool.type === BLOCK_DEFS[this.target.id]?.tool;
+    const time = breakTime(this.target.id, held) / miningMultiplier(this.selectedStack, rightTool);
     if (!Number.isFinite(time)) return;
     const key = this.target.pos.toArray().join(',');
     if (this.mining.key !== key) this.mining = { key, progress: 0 };
@@ -692,7 +718,9 @@ export class Player {
     if (this.creative) return;
 
     const held = this.heldItem;
-    for (const stack of blockDrops(id, held)) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
+    const drops = fortuneDrops(blockDrops(id, held), BLOCK_DEFS[id].key, this.selectedStack);
+    for (const stack of drops) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
+    if (drops.length) events.emit('block:harvested', { x: p.x, y: p.y, z: p.z, num: id, key: BLOCK_DEFS[id].key });
     this.vitals.addExhaustion(0.005);
     if (held?.tool && BLOCK_DEFS[id].hardness > 0) this.useDurability(this.selected, held.tool.type === 'epee' ? 2 : 1);
   }
@@ -770,7 +798,7 @@ export class Player {
     events.emit('player:swing', {});
     const held = this.heldItem;
     const charge = this.attackCharge;
-    const base = held?.tool?.damage ?? HAND.damage;
+    const base = (held?.tool?.damage ?? HAND.damage) + bonusDamage(this.selectedStack) + strengthBonus(this.vitals);
     let damage = base * (0.2 + 0.8 * charge * charge);
     const critical = charge > 0.9 && this.velocity.y < 0 && !this.onGround && !this.inLiquid && !this.flying;
     if (critical) damage *= 1.5;
@@ -788,6 +816,7 @@ export class Player {
     const s = this.inventory.get(i);
     const max = s ? maxDurability(s.id) : 0;
     if (!max) return;
+    if (ignoresWear(s)) return; // Solidité
     s.damage = (s.damage ?? 0) + amount;
     if (s.damage >= max) this.inventory.set(i, null);
     else this.inventory.changed();
@@ -806,7 +835,7 @@ export class Player {
     const s = this.selectedStack;
     if (!s) return;
     const n = all ? s.count : 1;
-    const stack = { id: s.id, count: n, ...(s.damage ? { damage: s.damage } : {}) };
+    const stack = { id: s.id, count: n, ...(s.damage ? { damage: s.damage } : {}), ...(s.ench ? { ench: s.ench } : {}) };
     this.inventory.removeFrom(this.selected, n);
     const eye = this.camera.position;
     const dir = this.lookDir;
@@ -818,7 +847,7 @@ export class Player {
   /** Fait apparaître un objet au sol (ou directement dans l'inventaire sans gestionnaire d'entités). */
   spawnDrop(x, y, z, stack, opts) {
     if (this.entities) this.entities.spawnItem(x, y, z, stack, opts);
-    else this.inventory.add(stack.id, stack.count, stack.damage ?? 0);
+    else this.inventory.add(stack.id, stack.count, stack.damage ?? 0, stack.ench);
   }
 
   // --- Vie ---------------------------------------------------------------------
@@ -845,13 +874,15 @@ export class Player {
         const wear = Math.max(1, Math.floor(amount / 4));
         for (let i = 0; i < 4; i++) {
           const st = this.armor.get(i);
-          if (!st) continue;
+          if (!st || ignoresWear(st)) continue;
           st.damage = (st.damage ?? 0) + wear;
           if (st.damage >= maxDurability(st.id)) this.armor.set(i, null);
         }
         this.armor.changed();
       }
     }
+    // Armures enchantées : Protection, Chute amortie.
+    amount *= 1 - armorEnchantReduction(this.armor.slots, source);
     if (!this.vitals.damage(amount, source)) return false;
     if (knockback) {
       this.velocity.x += knockback.x * 6;
@@ -882,6 +913,7 @@ export class Player {
       inFire: this.inFire,
       inSolid: this.headInSolid,
       belowVoid: this.position.y < MIN_Y - 2,
+      apnea: enchantLevel(this.armor.get(0), 'apnee'),
     });
     if (this.vitals.health < hpBefore) {
       this.onHurt(hpBefore - this.vitals.health, this.vitals.lastDamage?.source);
@@ -894,6 +926,7 @@ export class Player {
 
   die() {
     this.dead = true;
+    this.sleeping = null;
     this.eating = 0;
     this.mouse.left = this.mouse.right = false;
     const p = this.position;
@@ -908,6 +941,13 @@ export class Player {
   }
 
   respawnPosition() {
+    // Dernier lit utilisé (s'il existe encore et qu'il y a de la place autour), sinon point de départ.
+    if (this.bedSpawn) {
+      const spot = bedRespawnSpot(this.world, this.bedSpawn);
+      if (spot) { this.spawnAt(spot.x, spot.z, spot.y); return; }
+      this.bedSpawn = null;
+      events.emit('player:bed-missing', {});
+    }
     const sp = this.spawnPoint;
     if (sp) this.spawnAt(sp.x, sp.z, null);
     else this.spawnAt(this.position.x, this.position.z, null);
@@ -925,7 +965,7 @@ export class Player {
       x: this.position.x, y: this.position.y, z: this.position.z, yaw: this.yaw, pitch: this.pitch,
       mode: this.mode, flying: this.flying, selected: this.selected, dead: this.dead,
       spawnPoint: this.spawnPoint, inventory: this.inventory.serialize(), vitals: this.vitals.serialize(),
-      armor: this.armor.serialize(), difficulty: this.difficulty,
+      armor: this.armor.serialize(), difficulty: this.difficulty, xp: this.xp.serialize(), bedSpawn: this.bedSpawn,
     };
   }
 
@@ -940,6 +980,8 @@ export class Player {
     this.inventory.restore(s.inventory);
     this.armor.restore(s.armor);
     this.difficulty = s.difficulty ?? 'normal';
+    this.xp.restore(s.xp);
+    this.bedSpawn = s.bedSpawn ?? null;
     this.vitals.restore(s.vitals);
     if (s.dead || this.vitals.dead) this.respawn();
   }

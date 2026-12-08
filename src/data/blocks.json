@@ -6784,6 +6784,134 @@
     "side": "#a8d0fa",
     "bottom": "#90b4dc"
    }
+  },
+  {
+   "id": "blokara:table_enchantement",
+   "key": "table_enchantement",
+   "pattern": "table",
+   "layer": "opaque",
+   "hardness": 5,
+   "resistance": 1200,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 7,
+   "gravity": false,
+   "colors": {
+    "top": "#4a2a8a",
+    "side": "#2a1f3d",
+    "bottom": "#17121f"
+   }
+  },
+  {
+   "id": "blokara:alambic",
+   "key": "alambic",
+   "pattern": "metal",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 1,
+   "gravity": false,
+   "colors": {
+    "top": "#c8a04a",
+    "side": "#9a7a3a",
+    "bottom": "#6a5430"
+   }
+  },
+  {
+   "id": "blokara:composteur",
+   "key": "composteur",
+   "pattern": "hay",
+   "layer": "opaque",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5a3e1e",
+    "side": "#8a6232",
+    "bottom": "#6b4a2b"
+   },
+   "states": {
+    "level": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "id": "blokara:pied_citrouille",
+   "key": "pied_citrouille",
+   "pattern": "crop",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7aa83a",
+    "side": "#7aa83a",
+    "bottom": "#7aa83a"
+   },
+   "model": "crop",
+   "states": {
+    "age": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "collision": false,
+   "noItem": true
+  },
+  {
+   "id": "blokara:pied_pasteque",
+   "key": "pied_pasteque",
+   "pattern": "crop",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6a9a3a",
+    "side": "#6a9a3a",
+    "bottom": "#6a9a3a"
+   },
+   "model": "crop",
+   "states": {
+    "age": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "collision": false,
+   "noItem": true
   }
  ]
 }

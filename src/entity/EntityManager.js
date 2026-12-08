@@ -986,7 +986,7 @@ export class EntityManager {
       if (Math.abs(p.x - q.x) > hw || Math.abs(p.z - q.z) > hw) continue;
       if (p.y < q.y - 0.5 || p.y > q.y + (pl.height ?? 1.8) + 0.5) continue;
       const had = it.stack.count;
-      const left = pl.inventory.add(it.stack.id, had, it.stack.damage ?? 0);
+      const left = pl.inventory.add(it.stack.id, had, it.stack.damage ?? 0, it.stack.ench);
       if (left < had) events.emit('item:pickup', { id: it.stack.id, count: had - Math.max(0, left) });
       if (left <= 0) it.removed = true;
       else if (left < had) it.stack.count = left;
@@ -1400,7 +1400,7 @@ export class EntityManager {
     }
     for (const it of Array.isArray(data.items) ? data.items.slice(0, SAVE_MAX_ITEMS) : []) {
       if (![it.x, it.y, it.z].every(Number.isFinite)) continue;
-      this.spawnItem(it.x, it.y, it.z, { id: it.id, count: it.count, damage: it.damage },
+      this.spawnItem(it.x, it.y, it.z, { id: it.id, count: it.count, damage: it.damage, ench: it.ench },
         { velocity: { x: 0, y: 0, z: 0 }, age: it.age > 0 ? it.age : 0 });
     }
     if (Array.isArray(data.populated)) {

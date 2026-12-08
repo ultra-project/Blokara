@@ -1,0 +1,8 @@
+{
+ "_comment": "Butin du chantier « survie ». « blocks » : format de loot.json. Les pieds de citrouille et de pastèque lâchent en plus 0 à 2 graines quand ils sont mûrs (« mature » de loot-agriculture.json).",
+ "blocks": {
+  "pied_citrouille": [{ "id": "graines_citrouille" }],
+  "pied_pasteque": [{ "id": "graines_pasteque" }],
+  "pasteque": [{ "id": "tranche_pasteque", "min": 3, "max": 7 }]
+ }
+}
