@@ -88,7 +88,7 @@ export class SleepController {
     player.pitch = 0.35;
     this.player = player;
     this.waking = 0;
-    this.say('Bonne nuit… (Maj pour se relever)');
+    this.say('Bonne nuit… (accroupis-toi pour te relever)');
     events.emit('player:bed', { x, y, z });
   }
 
@@ -117,7 +117,7 @@ export class SleepController {
       this.fade = Math.min(1, s.time / FALL_ASLEEP);
       const cycle = this.ctx.cycle;
       if (p.dead) { p.sleeping = null; this.fade = 0; return; }
-      if (p.isPressed?.('ShiftLeft', 'ShiftRight') && s.time > 0.3) { this.wake('manual'); return; }
+      if ((p.isAction ? p.isAction('sneak') : p.isPressed?.('ShiftLeft', 'ShiftRight')) && s.time > 0.3) { this.wake('manual'); return; }
       if (this.monsterNear(p)) { this.wake('monsters'); return; }
       if (s.time >= FALL_ASLEEP) {
         if (cycle && canSleepAt(dayTicks(cycle))) {

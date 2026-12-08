@@ -1,7 +1,8 @@
-// Options (depuis l'écran titre ou la pause), en quatre onglets : affichage, interface, contrôles,
-// sons et partie. Réglages persistés dans le navigateur (try/catch : stockage parfois indisponible).
+// Options (depuis l'écran titre ou la pause), en cinq onglets : affichage, interface, contrôles
+// (sensibilité et touches reconfigurables), sons et partie (difficulté, tutoriel). Réglages persistés dans le navigateur (try/catch : stockage parfois indisponible).
 import { icon, decorate } from './icons.js';
 import { lang } from '../i18n.js';
+import { keybinds, ACTIONS, RESERVED } from '../input/keybinds.js';
 
 const KEY = 'blokara.options';
 const VOLUME_LABELS = { general: 'Volume général', musique: 'Musique', blocs: 'Blocs', creatures: 'Créatures', joueur: 'Joueur', ambiance: 'Ambiance' };
@@ -15,6 +16,8 @@ const DIFFICULTIES = [
   ['normal', 'L\'aventure telle que prévue'],
   ['difficile', 'Dégâts augmentés, faim impitoyable'],
 ];
+
+const escapeHtml = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', '\'': '&#39;' })[c]);
 
 export function loadOptions() {
   try {
@@ -45,7 +48,9 @@ const TABS = [
 
 export class Options {
   /** apply(options) applique les réglages ; getAudio() rend le moteur audio ou null. */
-  constructor({ apply, getAudio, getDifficulty, setDifficulty, onClose }) {
+  constructor({ apply, getAudio, getDifficulty, setDifficulty, onClose, tutorial = null }) {
+    this.tutorial = tutorial; // { restart(), skip(), active } facultatif
+    this.capturing = null; // action dont on attend la nouvelle touche
     this.apply = apply;
     this.getAudio = getAudio;
     this.getDifficulty = getDifficulty;
@@ -63,6 +68,15 @@ export class Options {
       if (e.target === this.root) { this.close(); return; }
       const tab = e.target.closest('[data-tab]');
       if (tab) { this.tab = tab.dataset.tab; this.build(); return; }
+      const bind = e.target.closest('[data-bind]');
+      if (bind) { this.capturing = this.capturing === bind.dataset.bind ? null : bind.dataset.bind; this.build(); return; }
+      if (e.target.closest('[data-keys-reset]')) { keybinds.reset(); this.capturing = null; this.build(); return; }
+      const tuto = e.target.closest('[data-tutorial]');
+      if (tuto && this.tutorial) {
+        if (tuto.dataset.tutorial === 'skip') this.tutorial.skip(); else this.tutorial.restart();
+        this.build();
+        return;
+      }
       const d = e.target.closest('[data-difficulty]');
       if (d) { this.setDifficulty(d.dataset.difficulty); this.build(); return; }
       const sw = e.target.closest('[data-toggle]');
@@ -77,12 +91,47 @@ export class Options {
       }
       if (e.target.closest('[data-reset]')) {
         this.options = { ...DEFAULT_OPTIONS };
+        keybinds.reset();
+        this.capturing = null;
         saveOptions(this.options);
         this.apply(this.options);
         this.build();
       }
     });
+    // Capture de la nouvelle touche : avant tous les autres gestionnaires (Échap ne ferme pas les options).
+    window.addEventListener('keydown', (e) => this.onCaptureKey(e), true);
+    keybinds.onChange(() => { if (this.isOpen && this.tab === 'controles' && !this.capturing) this.build(); });
     this.apply(this.options);
+  }
+
+  onCaptureKey(e) {
+    if (!this.capturing || !this.isOpen) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    if (e.code === 'Escape') { this.capturing = null; this.build(); return; }
+    if (RESERVED.has(e.code) || !e.code) { this.flash = 'Cette touche est réservée (Échap, 1 à 9).'; this.build(); return; }
+    const id = this.capturing;
+    const swapped = keybinds.set(id, e.code);
+    this.capturing = null;
+    const label = (a) => ACTIONS.find((x) => x.id === a).label;
+    this.flash = swapped ? `« ${label(swapped)} » passe sur ${keybinds.labelFor(swapped)}.` : '';
+    this.build();
+  }
+
+  keysHtml() {
+    let html = '<div class="opt-sep">Touches</div>';
+    let group = '';
+    for (const a of ACTIONS) {
+      if (a.group !== group) { group = a.group; html += `<div class="opt-sub">${group}</div>`; }
+      const busy = this.capturing === a.id;
+      const changed = keybinds.get(a.id) !== a.def;
+      html += `<div class="opt opt-key"><span class="opt-label">${a.label}${a.alt.length ? `<small>aussi ${a.alt.map((c) => keybinds.label(c)).join(', ')}</small>` : ''}</span>
+        <button class="key-btn${busy ? ' listening' : ''}${changed ? ' changed' : ''}" data-bind="${a.id}" aria-label="${a.label} : changer la touche">${busy ? 'Appuie sur une touche…' : `<kbd>${escapeHtml(keybinds.labelFor(a.id))}</kbd>`}</button></div>`;
+    }
+    const note = this.flash ? `<p class="keys-flash">${escapeHtml(this.flash)}</p>` : '';
+    this.flash = '';
+    return html + note + `<div class="opt-foot-row"><small>Clique sur une touche puis appuie sur la nouvelle. Échap annule.</small>
+      <button class="btn btn-ghost btn-small" data-keys-reset${keybinds.isDefault() ? ' disabled' : ''}>Touches par défaut</button></div>`;
   }
 
   get isOpen() {
@@ -97,6 +146,7 @@ export class Options {
   }
 
   close() {
+    this.capturing = null;
     this.root.classList.add('hidden');
     this.onClose();
   }
@@ -137,7 +187,8 @@ export class Options {
           </div></div>`;
     } else if (this.tab === 'controles') {
       html = this.slider('sensitivity', 'Sensibilité', 0.2, 2.5, 0.05, o.sensitivity, FORMATS.sensitivity)
-        + this.toggle('invertY', 'Inverser l\'axe vertical', 'Pousser la souris vers le haut fait regarder en bas');
+        + this.toggle('invertY', 'Inverser l\'axe vertical', 'Pousser la souris vers le haut fait regarder en bas')
+        + this.keysHtml();
     } else if (this.tab === 'sons') {
       const audio = this.getAudio();
       html = audio?.getVolume
@@ -149,6 +200,10 @@ export class Options {
       html = `<div class="opt-sep">Difficulté</div>` + DIFFICULTIES.map(([d, hint]) =>
         `<div class="opt"><span class="opt-label" style="text-transform:capitalize">${d}<small>${hint}</small></span><span></span>
           <button class="switch${d === diff ? ' on' : ''}" data-difficulty="${d}" role="radio" aria-checked="${d === diff}" aria-label="${d}"></button></div>`).join('');
+      if (this.tutorial) {
+        html += `<div class="opt-sep">Premiers pas</div><div class="opt"><span class="opt-label">Tutoriel<small>${this.tutorial.active ? 'En cours' : 'Les bases : regarder, bouger, casser, poser, inventaire'}</small></span><span></span>
+          <button class="btn btn-small" data-tutorial="${this.tutorial.active ? 'skip' : 'restart'}">${this.tutorial.active ? 'Passer' : 'Revoir'}</button></div>`;
+      }
     }
     this.body.innerHTML = html;
   }

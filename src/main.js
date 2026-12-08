@@ -1,6 +1,8 @@
 import * as THREE from 'three';
 import { World } from './world/World.js';
 import { Player } from './player/Player.js';
+import { PlayerView } from './player/PlayerView.js';
+import { keybinds } from './input/keybinds.js';
 import { CHUNK_SIZE, DEFAULT_RENDER_DISTANCE, SEA_LEVEL } from './world/constants.js';
 import { Sky } from './render/Sky.js';
 import { Clouds } from './render/Clouds.js';
@@ -14,6 +16,7 @@ import { Options } from './ui/Options.js';
 import { TitleScreen, Sheet, controlsHtml, statsHtml, pauseInfoHtml } from './ui/Menus.js';
 import { Stats, formatDuration, removeStats } from './ui/Stats.js';
 import { decorate } from './ui/icons.js';
+import { Tutorial } from './ui/Tutorial.js';
 import { BlockEntities } from './gameplay/BlockEntities.js';
 import { EntityManager } from './entity/EntityManager.js';
 import './gameplay/index.js';
@@ -107,6 +110,8 @@ const postfx = new PostFX(renderer, scene, camera);
 const world = new World(scene, { seed, renderDistance, storage: chunkStorage, savedChunks: dimChunks, dimension: dimensionId });
 const player = new Player(camera, world, renderer.domElement);
 scene.add(player.highlight, player.crack);
+// Vues (1re personne, 3e personne de dos et de face), main à l'écran, champ de vision du sprint.
+const view = new PlayerView({ renderer, scene, camera, player, world, cycle });
 if (meta?.player) player.restore(meta.player);
 else {
   const s = findSpawn(world.generator);
@@ -331,6 +336,7 @@ document.addEventListener('pointerlockchange', () => {
   if (locked) {
     if (title.isOpen && titleYaw !== null) { player.yaw = titleYaw; titleYaw = null; }
     title.hide(); pauseEl.classList.add('hidden'); sheet.close();
+    tutorial.start();
   } else if (!busy && readyTime !== null) {
     // Menu pause : la partie est sauvegardée à chaque pause.
     showPause();
@@ -370,10 +376,12 @@ function removeHostiles() {
 }
 const chat = new Chat(() => ({ player, world, cycle, entities, seed, DAY_LENGTH, setDifficulty }));
 chat.onClose = () => { if (!player.dead && !screen.isOpen) player.lock(); };
+// Tutoriel du premier lancement : démarre à la première entrée en jeu.
+const tutorial = new Tutorial({ player, isScreenOpen: () => screen.isOpen });
 const options = new Options({
+  tutorial,
   apply: (o) => {
-    camera.fov = o.fov;
-    camera.updateProjectionMatrix();
+    view.setBaseFov(o.fov);
     player.sensitivity = o.sensitivity;
     player.invertY = !!o.invertY;
     document.documentElement.style.setProperty('--ui-scale', o.uiScale ?? 1);
@@ -399,15 +407,21 @@ document.getElementById('options-btn').addEventListener('click', () => {
 document.getElementById('quit-btn').addEventListener('click', () => quitToTitle());
 
 document.addEventListener('keydown', (e) => {
-  if (e.code === 'F1') { e.preventDefault(); document.body.classList.toggle('no-hud'); }
-  if (e.code === 'F3') { e.preventDefault(); hud.toggleDebug(); }
   if (e.target instanceof HTMLInputElement && e.code !== 'Escape') return; // saisie dans un champ (recherche, seed)
-  if ((e.code === 'KeyT' || e.code === 'Slash' || e.key === '/') && player.locked && !player.dead) {
-    e.preventDefault();
-    chat.open(e.code === 'KeyT' ? '' : '/');
+  if (keybinds.matches('hideHud', e.code)) { e.preventDefault(); document.body.classList.toggle('no-hud'); }
+  if (keybinds.matches('debug', e.code)) { e.preventDefault(); hud.toggleDebug(); }
+  if (keybinds.matches('perspective', e.code) && player.locked && !player.dead) {
+    e.preventDefault(); // F5 recharge la page sinon
+    hud.toast(view.cycle(), 'info', 'eye');
     return;
   }
-  if (e.code === 'KeyE') {
+  const chatKey = keybinds.matches('chat', e.code);
+  if ((chatKey || e.code === 'Slash' || e.key === '/') && player.locked && !player.dead) {
+    e.preventDefault();
+    chat.open(chatKey ? '' : '/');
+    return;
+  }
+  if (keybinds.matches('inventory', e.code)) {
     if (screen.isOpen) screen.close();
     else if (player.locked && !player.dead) screen.open(player.creative ? 'creatif' : 'inventaire');
   }
@@ -416,8 +430,8 @@ document.addEventListener('keydown', (e) => {
   else if (e.code === 'Escape' && screen.isOpen) screen.close();
   else if (e.code === 'Escape' && !pauseEl.classList.contains('hidden')) player.lock();
   if (!player.locked) return;
-  if (e.code === 'KeyN') cycle.speed = cycle.speed === 1 ? 60 : 1;
-  if (e.code === 'KeyG') {
+  if (keybinds.matches('fastTime', e.code)) cycle.speed = cycle.speed === 1 ? 60 : 1;
+  if (keybinds.matches('gamemode', e.code)) {
     player.setMode(player.mode === 'creatif' ? 'survie' : 'creatif');
     hud.toast(`Mode ${t('mode.' + player.mode)}`, 'ok', player.mode === 'creatif' ? 'sparkle' : 'heart');
   }
@@ -428,6 +442,7 @@ window.addEventListener('resize', () => {
   camera.updateProjectionMatrix();
   renderer.setSize(window.innerWidth, window.innerHeight);
   postfx.setSize(window.innerWidth, window.innerHeight);
+  view.resize(window.innerWidth, window.innerHeight);
 });
 
 // --- Sauvegarde --------------------------------------------------------------
@@ -509,6 +524,7 @@ window.addEventListener('pagehide', () => save('pagehide'));
 const clock = new THREE.Clock();
 let elapsed = 0;
 let fps = 0, frames = 0, fpsTimer = 0;
+let lastLoadingRender = -1;
 
 function frame() {
   const dt = clock.getDelta();
@@ -521,7 +537,11 @@ function frame() {
   } else {
     player.update(dt);
   }
+  view.update(dt, elapsed);
   blockEntities.tick(dt);
+  // Pendant un chargement (écran titre ou arrivée dans une dimension), les workers sont relancés
+  // dès qu'ils rendent un résultat, sans attendre l'image suivante.
+  world.setEager(readyTime === null || !!arrival);
   world.update(player.position);
   cycle.update(dt, player.position);
   if (dimension.fixedDay) {
@@ -574,10 +594,18 @@ function frame() {
   }
 
   stats.tick(dt, player, player.locked && readyTime !== null);
+  tutorial.update(dt);
   hud.update();
   survivalHud.update();
   screen.update();
-  postfx.render(elapsed, player.headInWater || player.headInLava);
+  // Pendant la génération du point d'apparition, l'image de fond est rendue au plus 2 fois par
+  // seconde : le temps ainsi libéré va au chargement des chunks (gros gain sur les petites machines).
+  const loading = readyTime === null || !!arrival;
+  if (!loading || elapsed - lastLoadingRender >= 0.5) {
+    lastLoadingRender = elapsed;
+    postfx.render(elapsed, player.headInWater || player.headInLava);
+    view.renderHand(readyTime !== null && !title.isOpen && !document.body.classList.contains('no-hud'));
+  }
   hud.updateDebug(debugLines());
   requestAnimationFrame(frame);
 }
@@ -665,4 +693,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel, survival };
+window.blokara = { view, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel, survival };

@@ -4,7 +4,16 @@ Jeu sandbox voxel (référence fonctionnelle : Minecraft Java 1.21, noms et cont
 avec [Three.js](https://threejs.org/) et [Vite](https://vite.dev/). Le cahier des charges complet et la liste
 des blocs sont la référence : ce dépôt avance jalon par jalon (§13.3).
 
+## Jouer en ligne
+
+**https://ultra-project.github.io/Blokara/** (aucune installation, les mondes sont sauvegardés dans le navigateur).
+
+Le site est republié automatiquement (workflow `.github/workflows/pages.yml`) à chaque fusion sur la branche
+principale, après les tests. Les paramètres d'URL ci-dessous marchent aussi en ligne, par exemple
+`https://ultra-project.github.io/Blokara/?seed=1234`.
+
 ## Lancer
+
 
 ```bash
 npm install
@@ -26,26 +35,42 @@ Tests unitaires :
 npm test
 ```
 
+## Premiers pas
+
+Au premier lancement, une petite carte à gauche de l'écran guide le joueur pas à pas : regarder autour de soi,
+se déplacer, sauter, courir, casser un bloc, en poser un, ouvrir l'inventaire, changer de vue. Chaque étape passe
+toute seule dès qu'elle est faite, et l'avancement est retenu (on reprend où on en était). « Passer le tutoriel »
+l'arrête ; **Options › Partie › Tutoriel** permet de le revoir. Code : `src/ui/Tutorial.js`.
+
 ## Contrôles (§7.1)
+
+Les touches du clavier se changent dans **Options › Contrôles** : clic sur une touche, puis appui sur la nouvelle
+(Échap annule). Si la touche était déjà prise, les deux actions s'échangent. « Touches par défaut » remet tout comme
+avant. Les réglages sont gardés dans le navigateur ; la liste des commandes (menu pause) suit les touches choisies.
+Code : `src/input/keybinds.js`.
+
+Touches par défaut (codes physiques : la même place sur un clavier AZERTY ou QWERTY) :
 
 | Touche | Action |
 | --- | --- |
-| ZQSD / WASD / flèches | Se déplacer |
+| ZQSD (AZERTY) / WASD (QWERTY), ou flèches | Se déplacer |
 | Espace | Sauter, nager vers le haut · double appui en Créatif : voler |
 | Ctrl ou double appui avant | Sprinter |
 | Maj | S'accroupir (ne tombe pas des bords) · descendre en vol |
+| F5 | Changer de vue (première personne, de dos, de face) |
 | Clic gauche (maintenu) | Casser (temps de minage en Survie) |
-| Clic droit | Poser |
+| Clic droit (maintenu) | Poser, en continu |
 | Clic molette | Choisir le bloc visé |
-| 1–9, molette | Barre d'action |
+| 1–9, molette | Barre d'action (non modifiables) |
 | E | Inventaire (fabrication 2×2 ; en Créatif, tous les objets) |
 | Clic droit sur établi / fourneau / coffre | L'ouvrir · avec de la nourriture, maintenir pour manger |
 | A (AZERTY) / Q (QWERTY) | Jeter l'objet tenu (Ctrl : toute la pile) |
-| G | Basculer Survie / Créatif (Survie par défaut, en attendant `/gamemode`) |
+| T ou / | Commandes (`/aide`) |
+| G | Basculer Survie / Créatif |
 | F1 · F3 | Masquer l'interface · Écran de débogage |
 | N | Accélérer le temps |
-| Clic droit sur un lit (la nuit) · Maj | Dormir · se relever |
-| Échap | Pause (sauvegarde) |
+| Clic droit sur un lit (la nuit) · s'accroupir | Dormir · se relever |
+| Échap | Pause (sauvegarde) · non modifiable |
 
 ## Interfaces (style « Verre givré »)
 
@@ -56,7 +81,7 @@ polices Space Grotesk (titres) et Inter. Le code est dans `src/ui/` :
 | --- | --- |
 | Écran titre (`Menus.js`) | Logo animé, phrase du jour, panorama du monde qui tourne, astuces, bouton Jouer avec progression |
 | Mondes (`Menus.js`) | Liste des mondes sauvegardés (ouvrir, supprimer) et création : nom, seed, mode, difficulté |
-| Options (`Options.js`) | Onglets Affichage, Interface (taille, boussole, coordonnées, FPS, langue), Contrôles (sensibilité, inversion Y), Sons, Partie |
+| Options (`Options.js`) | Onglets Affichage, Interface (taille, boussole, coordonnées, FPS, langue), Contrôles (sensibilité, inversion Y, touches reconfigurables), Sons, Partie (difficulté, tutoriel) |
 | Pause | Reprendre, options, commandes, statistiques, carnet de route (jour, heure, position, temps de jeu) |
 | Statistiques (`Stats.js`) | Temps de jeu, distance, blocs cassés et posés, créatures, objets ramassés… par monde |
 | HUD (`Hud.js`) | Horloge jour / nuit, boussole, titre du biome traversé, messages empilés, objets ramassés, vignette de santé basse |
@@ -96,9 +121,12 @@ génération et maillage dans des Web Workers.
 | 6 créatures | ✅ Vache, cochon, mouton, poulet (passifs), zombie, squelette (hostiles) : IA par buts, A*, apparition selon la lumière, butin |
 | Combat, objets au sol | ✅ Recharge d'attaque, critiques, recul ; objets lâchés ramassés au contact, perdus à la mort |
 
-**Pas encore fait** (jalons suivants) : élevage, tonte, sons et particules, collision joueur ↔ créatures, blocs non cubiques (escaliers, dalles, portes, fleurs), torches murales,
-eau et lave qui coulent, gravité du sable, armures, lits, structures, multijoueur.
-Les arbres ne débordent pas encore sur les chunks voisins.
+**Jalon 3 et au-delà** (déjà fusionné) : blocs non cubiques (escaliers, dalles, portes, barrières, fleurs), eau et
+lave qui coulent, gravité du sable, cultures, lit, armures, commandes (`/aide`), difficulté, 20 nouvelles créatures
+avec élevage et tonte, explosions, 25 biomes avec villages, mines et donjons, sons et musique synthétisés, particules,
+et deux autres dimensions reliées par des portails : la **Fournaise** et **Élise**.
+
+**Pas encore fait** : multijoueur, expérience et enchantements, potions, pêche, mise en ligne publique.
 
 ## Contenu « nature »
 
@@ -132,6 +160,7 @@ Code : `src/gameplay/` (`xp.js`, `xpOrbs.js`, `enchanting.js`, `potions.js`, `fi
 src/
   main.js                  Boucle de jeu, sauvegarde automatique, écran titre, F3
   i18n.js, lang/*.json     Traductions FR / EN (clés block.*, ui)
+  input/keybinds.js        Touches reconfigurables : actions, touches par défaut, échange, sauvegarde
   data/blocks.json         Registre des blocs : id, dureté, résistance, outil, couche de rendu, couleurs
   player/Player.js         Joueur : physique AABB par sous-pas, modes, minage, combat, nourriture, mort
   player/Vitals.js         Vie, faim, saturation, épuisement, oxygène, dégâts d'environnement
@@ -143,6 +172,8 @@ src/
     rle.js                 Compression des chunks
   ui/Hud.js, style.css     Barre d'action, cœurs, faim, bulles, recharge d'attaque, débogage
   ui/InventoryScreen.js    Inventaire, établi, fourneau, coffre, onglet Créatif
+  ui/Options.js, Menus.js  Options à onglets (dont les touches), écran titre, pause, commandes
+  ui/Tutorial.js           Tutoriel du premier lancement
   world/
     constants.js           Dimensions du monde, index des blocs
     blocks.js              Registre chargé depuis blocks.json
