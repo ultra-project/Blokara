@@ -522,3 +522,44 @@ body.no-compass #compass { display: none; }
 }
 @media (max-height: 640px) { .title-right .tip { display: none; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* --- Touches reconfigurables (Options › Contrôles) ----------------------------------------- */
+.opt-sub { margin: 4px 0 -2px 4px; font: 600 12px var(--body); color: var(--ink-dim); }
+.opt-key { min-height: 44px; }
+.key-btn { grid-column: 2 / 4; justify-self: end; min-width: 92px; height: 36px; padding: 0 10px; border: 1px solid transparent; border-radius: 11px;
+  background: var(--tint); cursor: pointer; font: 600 13px var(--body); color: var(--ink-soft); transition: background 0.15s, border-color 0.15s; }
+.key-btn:hover { background: var(--blue-soft); }
+.key-btn kbd { pointer-events: none; }
+.key-btn.changed kbd { color: var(--blue); border-color: #b9cff5; box-shadow: 0 2px 0 #b9cff5; }
+.key-btn.listening { background: var(--blue); color: #fff; border-color: var(--blue); animation: key-pulse 1s ease-in-out infinite; }
+@keyframes key-pulse { 50% { box-shadow: 0 0 0 5px rgba(31, 95, 209, 0.18); } }
+.keys-flash { margin: 2px 0 0; padding: 8px 14px; border-radius: 11px; background: var(--blue-soft); font: 500 13px var(--body); color: var(--blue); }
+.opt-foot-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; padding: 0 4px; }
+.opt-foot-row small { font: 500 12px var(--body); color: var(--ink-dim); }
+.opt-foot-row .btn[disabled] { opacity: 0.45; pointer-events: none; }
+.keys-note { margin: 14px 0 0; font: 500 12px var(--body); color: var(--ink-dim); text-align: center; }
+
+/* --- Tutoriel du premier lancement (Tutorial.js) ------------------------------------------ */
+#tutorial { position: fixed; left: 14px; top: 50%; transform: translateY(-50%); z-index: 7; width: 300px; box-sizing: border-box; padding: 14px 16px 12px;
+  border-radius: var(--r); background: var(--glass-strong); border: 1px solid var(--edge); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+  box-shadow: var(--shadow); color: var(--ink); zoom: var(--ui-scale); animation: tuto-in 0.4s cubic-bezier(0.2, 1.1, 0.3, 1); }
+#tutorial.hidden { display: none; }
+#tutorial.bump { animation: tuto-bump 0.45s cubic-bezier(0.2, 1.2, 0.3, 1); }
+@keyframes tuto-in { from { opacity: 0; transform: translate(-20px, -50%); } }
+@keyframes tuto-bump { 40% { transform: translateY(-50%) scale(1.04); } }
+.tuto-count { font: 600 11px var(--body); letter-spacing: 0.09em; text-transform: uppercase; color: var(--blue); }
+#tutorial.final .tuto-count { color: var(--mint); }
+.tuto-title { margin: 4px 0 6px; font: 700 20px/1.2 var(--title); letter-spacing: -0.01em; }
+.tuto-text { margin: 0; font: 500 14px/1.55 var(--body); color: var(--ink-soft); }
+.tuto-text b { color: var(--ink); }
+.tuto-text kbd { height: 24px; min-width: 24px; padding: 0 6px; margin: 0 1px; vertical-align: 1px; }
+.tuto-bar { height: 5px; margin: 12px 0 10px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.tuto-bar span { display: block; height: 100%; border-radius: 3px; background: var(--blue); transition: width 0.5s ease; }
+#tutorial.final .tuto-bar span { background: var(--mint); }
+.tuto-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.tuto-hint { font: 500 11px var(--body); color: var(--ink-dim); }
+.tuto-skip { border: 0; padding: 4px 8px; border-radius: 8px; background: transparent; cursor: pointer; font: 600 12px var(--body); color: var(--ink-soft); }
+.tuto-skip:hover { background: var(--tint); color: var(--ink); }
+body.in-title #tutorial, body.no-hud #tutorial { display: none; }
+@media (max-width: 760px) { #tutorial { top: auto; bottom: 150px; transform: none; width: calc(100vw - 28px); } }
+body:has(#death:not(.hidden)) #tutorial, body:has(#options:not(.hidden)) #tutorial, body:has(#sheet:not(.hidden)) #tutorial { display: none; }

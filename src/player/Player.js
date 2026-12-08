@@ -9,6 +9,7 @@ import { breakTime, blockDrops } from '../gameplay/crafting.js';
 import { CONTAINER_TYPES } from '../gameplay/BlockEntities.js';
 import { collisionBoxes, selectionBoxes, placementFor, useBlock, blockBroken } from '../world/behaviors.js';
 import { events } from '../events.js';
+import { keybinds } from '../input/keybinds.js';
 
 // Valeurs du cahier des charges §7.5 (1 tick = 1/20 s).
 const GRAVITY = 32;               // 0,08 bloc/tick²
@@ -74,7 +75,7 @@ export class Player {
     this.onDeath = () => {};       // (cause)
 
     this.keys = new Set();
-    this.lastTap = { KeyW: -1, ArrowUp: -1, Space: -1 };
+    this.lastTap = { forward: -1, jump: -1 };
     this.clock = 0;
     this.locked = false;
     this.mouse = { left: false, right: false };
@@ -149,10 +150,10 @@ export class Player {
   bindEvents() {
     document.addEventListener('keydown', (e) => {
       if (!this.locked) return;
-      if (e.code === 'Space' || e.code.startsWith('Arrow') || e.ctrlKey) e.preventDefault();
+      if (e.code === 'Space' || e.code.startsWith('Arrow') || e.ctrlKey || /^F([1-9]|1[01])$/.test(e.code)) e.preventDefault();
       if (!e.repeat) this.onKeyPress(e.code, e);
       this.keys.add(e.code);
-      if ((e.code === 'ControlLeft' || e.code === 'ControlRight') && this.vitals.canSprint) this.sprinting = true;
+      if (keybinds.matches('sprint', e.code) && this.vitals.canSprint) this.sprinting = true;
     });
     document.addEventListener('keyup', (e) => this.keys.delete(e.code));
     window.addEventListener('blur', () => { this.keys.clear(); this.mouse.left = this.mouse.right = false; });
@@ -210,20 +211,20 @@ export class Player {
       if (n >= 1 && n <= 9) this.selectSlot(n - 1);
     }
     // Touche physique Q (A en AZERTY) : jeter l'objet tenu ; avec Ctrl, toute la pile.
-    if (code === 'KeyQ' && !this.dead) this.dropSelected(e?.ctrlKey);
+    if (keybinds.matches('drop', code) && !this.dead) this.dropSelected(e?.ctrlKey);
     // Double appui sur avancer = sprint.
-    if (code === 'KeyW' || code === 'ArrowUp') {
-      if (now - this.lastTap[code] < DOUBLE_TAP && this.vitals.canSprint) this.sprinting = true;
-      this.lastTap[code] = now;
+    if (keybinds.matches('forward', code)) {
+      if (now - this.lastTap.forward < DOUBLE_TAP && this.vitals.canSprint) this.sprinting = true;
+      this.lastTap.forward = now;
     }
-    // Double appui sur espace = activer / couper le vol (Créatif).
-    if (code === 'Space' && this.creative) {
-      if (now - this.lastTap.Space < DOUBLE_TAP) {
+    // Double appui sur sauter = activer / couper le vol (Créatif).
+    if (keybinds.matches('jump', code) && this.creative) {
+      if (now - this.lastTap.jump < DOUBLE_TAP) {
         this.flying = !this.flying;
         this.velocity.y = 0;
-        this.lastTap.Space = -1;
+        this.lastTap.jump = -1;
       } else {
-        this.lastTap.Space = now;
+        this.lastTap.jump = now;
       }
     }
   }
@@ -239,6 +240,11 @@ export class Player {
 
   isPressed(...codes) {
     return codes.some((c) => this.keys.has(c));
+  }
+
+  /** Action maintenue (touches de Options › Contrôles). */
+  isAction(id) {
+    return keybinds.isDown(id, this.keys);
   }
 
   update(frameDt) {
@@ -308,14 +314,14 @@ export class Player {
     const forward = new THREE.Vector3(-Math.sin(this.yaw), 0, -Math.cos(this.yaw));
     const right = new THREE.Vector3(-forward.z, 0, forward.x);
     const move = new THREE.Vector3();
-    // Codes physiques : ZQSD en AZERTY = WASD en QWERTY.
-    const goingForward = this.isPressed('KeyW', 'ArrowUp');
+    // Touches réglables (src/input/keybinds.js) : ZQSD en AZERTY = WASD en QWERTY par défaut.
+    const goingForward = this.isAction('forward');
     if (goingForward) move.add(forward);
-    if (this.isPressed('KeyS', 'ArrowDown')) move.sub(forward);
-    if (this.isPressed('KeyA', 'ArrowLeft')) move.sub(right);
-    if (this.isPressed('KeyD', 'ArrowRight')) move.add(right);
+    if (this.isAction('back')) move.sub(forward);
+    if (this.isAction('left')) move.sub(right);
+    if (this.isAction('right')) move.add(right);
 
-    this.sneaking = this.isPressed('ShiftLeft', 'ShiftRight') && !this.flying;
+    this.sneaking = this.isAction('sneak') && !this.flying;
     if (!goingForward || this.sneaking || (!this.creative && !this.vitals.canSprint)) this.sprinting = false;
 
     let speed;
@@ -342,16 +348,16 @@ export class Player {
     this.climbing = !this.flying && !!(feetDef?.climbable || BLOCK_DEFS[this.world.getBlock(Math.floor(this.position.x), Math.floor(this.position.y + 1), Math.floor(this.position.z))]?.climbable);
     if (this.climbing) {
       this.fallDistance = 0;
-      if (move.lengthSq() > 0 || this.isPressed('Space')) this.velocity.y = 2.35;
+      if (move.lengthSq() > 0 || this.isAction('jump')) this.velocity.y = 2.35;
       else if (this.sneaking) this.velocity.y = 0;
       else this.velocity.y = Math.max(this.velocity.y, -2.35);
     }
     if (this.flying) {
       let vy = 0;
-      if (this.isPressed('Space')) vy += speed * 0.75;
-      if (this.isPressed('ShiftLeft', 'ShiftRight')) vy -= speed * 0.75;
+      if (this.isAction('jump')) vy += speed * 0.75;
+      if (this.isAction('sneak')) vy -= speed * 0.75;
       this.velocity.y += (vy - this.velocity.y) * k;
-    } else if (this.isPressed('Space')) {
+    } else if (this.isAction('jump')) {
       if (this.inLiquid) this.velocity.y = Math.min(this.velocity.y + 16 * dt, 4);
       else if (this.onGround) {
         this.velocity.y = JUMP_SPEED;

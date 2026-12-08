@@ -14,6 +14,8 @@ import { Options } from './ui/Options.js';
 import { TitleScreen, Sheet, controlsHtml, statsHtml, pauseInfoHtml } from './ui/Menus.js';
 import { Stats, formatDuration, removeStats } from './ui/Stats.js';
 import { decorate } from './ui/icons.js';
+import { Tutorial } from './ui/Tutorial.js';
+import { keybinds } from './input/keybinds.js';
 import { BlockEntities } from './gameplay/BlockEntities.js';
 import { EntityManager } from './entity/EntityManager.js';
 import './gameplay/index.js';
@@ -325,6 +327,7 @@ document.addEventListener('pointerlockchange', () => {
   if (locked) {
     if (title.isOpen && titleYaw !== null) { player.yaw = titleYaw; titleYaw = null; }
     title.hide(); pauseEl.classList.add('hidden'); sheet.close();
+    tutorial.start();
   } else if (!busy && readyTime !== null) {
     // Menu pause : la partie est sauvegardée à chaque pause.
     showPause();
@@ -364,7 +367,10 @@ function removeHostiles() {
 }
 const chat = new Chat(() => ({ player, world, cycle, entities, seed, DAY_LENGTH, setDifficulty }));
 chat.onClose = () => { if (!player.dead && !screen.isOpen) player.lock(); };
+// Tutoriel du premier lancement : démarre à la première entrée en jeu.
+const tutorial = new Tutorial({ player, isScreenOpen: () => screen.isOpen });
 const options = new Options({
+  tutorial,
   apply: (o) => {
     camera.fov = o.fov;
     camera.updateProjectionMatrix();
@@ -393,15 +399,16 @@ document.getElementById('options-btn').addEventListener('click', () => {
 document.getElementById('quit-btn').addEventListener('click', () => quitToTitle());
 
 document.addEventListener('keydown', (e) => {
-  if (e.code === 'F1') { e.preventDefault(); document.body.classList.toggle('no-hud'); }
-  if (e.code === 'F3') { e.preventDefault(); hud.toggleDebug(); }
   if (e.target instanceof HTMLInputElement && e.code !== 'Escape') return; // saisie dans un champ (recherche, seed)
-  if ((e.code === 'KeyT' || e.code === 'Slash' || e.key === '/') && player.locked && !player.dead) {
+  if (keybinds.matches('hideHud', e.code)) { e.preventDefault(); document.body.classList.toggle('no-hud'); }
+  if (keybinds.matches('debug', e.code)) { e.preventDefault(); hud.toggleDebug(); }
+  const chatKey = keybinds.matches('chat', e.code);
+  if ((chatKey || e.code === 'Slash' || e.key === '/') && player.locked && !player.dead) {
     e.preventDefault();
-    chat.open(e.code === 'KeyT' ? '' : '/');
+    chat.open(chatKey ? '' : '/');
     return;
   }
-  if (e.code === 'KeyE') {
+  if (keybinds.matches('inventory', e.code)) {
     if (screen.isOpen) screen.close();
     else if (player.locked && !player.dead) screen.open(player.creative ? 'creatif' : 'inventaire');
   }
@@ -410,8 +417,8 @@ document.addEventListener('keydown', (e) => {
   else if (e.code === 'Escape' && screen.isOpen) screen.close();
   else if (e.code === 'Escape' && !pauseEl.classList.contains('hidden')) player.lock();
   if (!player.locked) return;
-  if (e.code === 'KeyN') cycle.speed = cycle.speed === 1 ? 60 : 1;
-  if (e.code === 'KeyG') {
+  if (keybinds.matches('fastTime', e.code)) cycle.speed = cycle.speed === 1 ? 60 : 1;
+  if (keybinds.matches('gamemode', e.code)) {
     player.setMode(player.mode === 'creatif' ? 'survie' : 'creatif');
     hud.toast(`Mode ${t('mode.' + player.mode)}`, 'ok', player.mode === 'creatif' ? 'sparkle' : 'heart');
   }
@@ -567,6 +574,7 @@ function frame() {
   }
 
   stats.tick(dt, player, player.locked && readyTime !== null);
+  tutorial.update(dt);
   hud.update();
   screen.update();
   postfx.render(elapsed, player.headInWater || player.headInLava);
