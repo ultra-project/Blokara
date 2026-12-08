@@ -2,6 +2,7 @@
 // plus les objets purs de src/data/items.json (outils, matériaux, nourriture).
 import data from '../data/items.json' with { type: 'json' };
 import { BLOCK_DEFS, PLACEABLE } from '../world/blocks.js';
+import { spawnEggItems } from './spawnEggs.js';
 
 export const ITEMS = {};
 
@@ -11,6 +12,8 @@ for (const num of PLACEABLE) {
   ITEMS[d.key] = { key: d.key, kind: 'block', block: num, stack: d.stack ?? 64 };
 }
 for (const it of data.items) ITEMS[it.key] = { ...it };
+// Œufs d'apparition : un par créature (écran Créatif).
+for (const it of spawnEggItems()) ITEMS[it.key] = it;
 
 export function getItem(key) {
   return ITEMS[key] ?? null;

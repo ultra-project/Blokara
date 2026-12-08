@@ -7,6 +7,11 @@ import { modelBoxes, CONN, ESSENCES } from '../world/mesher.js';
 // Légende : h = couleur du matériau, H = matériau clair, D = matériau sombre,
 // s = bois du manche, S = manche sombre, o = contour, w = blanc, r = rouge.
 const MASKS = {
+  // Œuf d'apparition : coquille (h) mouchetée de taches (p, P : couleur des taches).
+  spawn_egg: [
+    '................', '.......oo.......', '......oHHo......', '.....oHHhho.....', '....oHHpphho....',
+    '....oHppphho....', '...oHhhhhhpDo...', '...ohhhhhppDo...', '...ophhhhhhDo...', '...oPphhhhDDo...',
+    '...ohhhhpPhDo...', '....ohhhPPDo....', '....oDhhhDDo....', '.....oDDDDo.....', '......oooo......', '................'],
   pickaxe: [
     '................', '...ooooooooo....', '..oHhhhhhhhDo...', '...oDDoooDDDo...', '.......osSoDo...',
     '......osSo.oo...', '.....osSo.......', '....osSo........', '...osSo.........', '..osSo..........',
@@ -143,8 +148,9 @@ function hashPix(x, y, s) {
   return ((h >>> 0) % 1000) / 1000;
 }
 
-function drawMask(ctx, mask, color, metal = false) {
+function drawMask(ctx, mask, color, metal = false, spots = '#4a4a4a') {
   const pal = {
+    p: spots, P: shade(spots, 0.7),
     h: color, H: shade(color, 1.3), D: shade(color, 0.62), o: 'rgba(20,16,12,0.9)',
     s: '#8a6232', S: '#5a3e1e', w: metal ? '#c8ccd2' : '#f4f1ea', r: '#9a2a22',
     g: '#3a3840', G: '#6c6a74',
@@ -925,7 +931,7 @@ export function iconCanvas(key) {
     drawBlockIcon(ctx, BLOCK_DEFS[item.block]);
   } else if (item) {
     const shape = SHAPE_BY_KEY[key] ?? item.icon?.shape;
-    drawMask(ctx, MASKS[shape] ?? MASKS.lump, item.icon?.color ?? '#888888', shape === 'bucket');
+    drawMask(ctx, MASKS[shape] ?? MASKS.lump, item.icon?.color ?? '#888888', shape === 'bucket', item.icon?.spots);
   }
   cache.set(key, { canvas, url: null });
   return canvas;

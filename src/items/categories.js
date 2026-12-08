@@ -15,6 +15,7 @@ export const CATEGORIES = [
   { id: 'combat', label: 'Combat', icon: 'epee_diamant' },
   { id: 'nourriture', label: 'Nourriture', icon: 'pomme' },
   { id: 'materiaux', label: 'Matériaux', icon: 'lingot_fer' },
+  { id: 'creatures', label: 'Créatures', icon: 'oeuf_apparition_vache' },
 ];
 
 const WOODS = ['chene_noir', 'chene', 'epicea', 'bouleau', 'acajou', 'acacia', 'cerisier', 'erable', 'saule', 'sylvelune', 'carmin', 'biscornu'];
@@ -41,6 +42,7 @@ export function itemCategory(key) {
     if (BUILD.test(key)) return 'construction';
     return 'nature';
   }
+  if (it.kind === 'spawn_egg') return 'creatures';
   if (it.kind === 'food') return 'nourriture';
   if (it.kind === 'bucket') return 'fonctionnels';
   if (it.kind === 'armor' || /^(casque|plastron|jambieres|bottes)_/.test(key)) return 'combat';

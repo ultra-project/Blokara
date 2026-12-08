@@ -9,6 +9,7 @@ import { breakTime, blockDrops } from '../gameplay/crafting.js';
 import { CONTAINER_TYPES } from '../gameplay/BlockEntities.js';
 import { collisionBoxes, selectionBoxes, placementFor, useBlock, blockBroken } from '../world/behaviors.js';
 import { events } from '../events.js';
+import { SPECIES } from '../entity/species.js';
 import { keybinds } from '../input/keybinds.js';
 
 // Valeurs du cahier des charges §7.5 (1 tick = 1/20 s).
@@ -609,6 +610,7 @@ export class Player {
     const item = this.heldItem;
     if (!item) return;
     if (item.kind === 'bucket') { this.useBucket(item); return; }
+    if (item.spawns) { this.useSpawnEgg(item); return; }
     if (item.kind === 'food') {
       if (this.creative || this.vitals.hunger < 20) this.eating = 0.0001;
       return;
@@ -710,6 +712,23 @@ export class Player {
   }
 
   /** Pose le bloc tenu (ou `block`) contre la face visée, selon les règles de pose du bloc. */
+  /**
+   * Œuf d'apparition : la créature apparaît sur la face visée (posée dessus, à côté, ou suspendue dessous).
+   * Viser une plante ou une couche de neige la fait apparaître à sa place.
+   */
+  useSpawnEgg(item) {
+    const tg = this.target;
+    if (!tg || !this.entities?.spawnFromEgg) return null;
+    const box = tg.box ?? [0, 0, 0, 1, 1, 1];
+    const n = BLOCK_DEFS[tg.id]?.replaceable ? { x: 0, y: 1, z: 0 } : tg.normal;
+    let y = tg.pos.y + (BLOCK_DEFS[tg.id]?.replaceable ? 0 : box[4]);
+    if (n.y < 0) y = tg.pos.y + box[1] - (SPECIES[item.spawns]?.height ?? 1);
+    else if (n.y === 0) y = tg.pos.y;
+    const x = tg.pos.x + 0.5 + (n.y === 0 ? n.x : 0);
+    const z = tg.pos.z + 0.5 + (n.y === 0 ? n.z : 0);
+    return this.entities.spawnFromEgg(item.spawns, x, y, z, this);
+  }
+
   placeBlock(block = this.selectedBlock) {
     const tg = this.target;
     if (!tg || block === null || block === undefined) return;
