@@ -76,6 +76,15 @@ renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.05;
 document.body.prepend(renderer.domElement);
 
+// Carte graphique réellement utilisée par le navigateur (F3) : un rendu logiciel
+// (SwiftShader, llvmpipe, Basic Render) ou un GPU intégré explique un FPS bas.
+const gpuName = (() => {
+  const gl = renderer.getContext();
+  const ext = gl.getExtension('WEBGL_debug_renderer_info');
+  return String((ext && gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)) || gl.getParameter(gl.RENDERER) || 'inconnu');
+})();
+const gpuSoftware = /swiftshader|llvmpipe|software|basic render/i.test(gpuName);
+
 const scene = new THREE.Scene();
 let fogFar = renderDistance * CHUNK_SIZE;
 scene.fog = new THREE.Fog(0x87b7e8, fogFar * 0.72, fogFar * 1.02);
@@ -532,6 +541,8 @@ function debugLines() {
     `Jour ${Math.floor(cycle.time / DAY_LENGTH)} · tick ${cycle.ticks} · lune ${cycle.moonPhase}/8`,
     `Simulation tick ${world.simulation.tickCount} · ${world.simulation.pendingCount} en attente · ${world.simulation.stats.lastTickMs.toFixed(2)} ms/tick`,
     `Mémoire JS ${mem} · non sauvegardés ${world.unsaved.size}`,
+    `GPU ${gpuName}${gpuSoftware ? ' ⚠ RENDU LOGICIEL : activer l\'accélération matérielle' : ''}`,
+    `Écran ${renderer.domElement.width}×${renderer.domElement.height} px (ratio ${renderer.getPixelRatio()})`,
     `Monde prêt en ${readyTime?.toFixed(1) ?? '…'} s · seed ${seed}`,
   ];
 }
