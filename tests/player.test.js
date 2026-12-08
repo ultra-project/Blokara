@@ -124,3 +124,28 @@ test('modèle du joueur (3e personne) : construit et animé sans erreur', async 
   assert.ok(m.parts.armR.rotation.x !== 0, 'le bras droit bouge');
   disposeModel(m);
 });
+
+test('eau : nager contre la berge et sauter permet de sortir de l\'eau', async () => {
+  const { BLOCK } = await import('../src/world/blocks.js');
+  // Bassin : eau de Y 58 à 62 pour x ≤ 0, berge pleine jusqu'à Y 62 (dessus à 63) pour x ≥ 1.
+  const k = (x, y, z) => `${Math.floor(x)},${Math.floor(y)},${Math.floor(z)}`;
+  const solid = new Set(), water = new Set();
+  for (let x = -6; x <= 30; x++) for (let z = -3; z <= 3; z++) {
+    solid.add(`${x},57,${z}`);
+    for (let y = 58; y <= 62; y++) (x >= 1 ? solid : water).add(`${x},${y},${z}`);
+  }
+  const world = {
+    isSolidAt: (x, y, z) => solid.has(k(x, y, z)),
+    getBlock: (x, y, z) => (solid.has(k(x, y, z)) ? 2 : water.has(k(x, y, z)) ? BLOCK.EAU : 0),
+    isChunkReadyAt: () => true,
+  };
+  const p = new Player(new THREE.PerspectiveCamera(), world, { addEventListener() {} });
+  p.frozen = false; p.updateTarget = () => {}; p.updateActions = () => {};
+  p.setMode('survie');
+  p.position.set(-1.5, 61.6, 0.5); // à la surface, la tête hors de l'eau
+  p.yaw = -Math.PI / 2; // vers +X (la berge)
+  p.pitch = 0;
+  p.keys = new Set(['KeyW', 'Space']);
+  for (let i = 0; i < 20 * 4; i++) p.step(0.05);
+  assert.ok(p.position.x > 1.2 && p.position.y >= 63 - 1e-6, `sorti de l'eau : (${p.position.x.toFixed(2)}, ${p.position.y.toFixed(2)})`);
+});

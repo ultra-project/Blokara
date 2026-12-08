@@ -22,6 +22,7 @@ const AIR_DRAG_PER_TICK = 0.98;
 const JUMP_SPEED = 10.2;          // ≈ 1,25 bloc de saut avec cette intégration (voir tests/player.test.js)
 const SPEED = { sneak: 1.3, walk: 4.3, sprint: 5.6, swim: 2.2, fly: 10.9, flySprint: 21.6 };
 const STEP_HEIGHT = 0.6;
+const WATER_CLIMB_SPEED = 5.5;   // sortie de l'eau : ~0,5 bloc au-dessus de la surface
 const REACH = { survie: 4.5, creatif: 5 };
 const ATTACK_REACH = 3;
 const DOUBLE_TAP = 0.3;           // s
@@ -273,7 +274,11 @@ export class Player {
     if (this.frozen) {
       if (!this.world.isChunkReadyAt(this.position.x, this.position.z)) { this.updateCamera(); return; }
       if (this.needsGroundSnap) {
-        this.position.y = this.world.getSurfaceHeight(Math.floor(this.position.x), Math.floor(this.position.z)) + 0.01;
+        // Sol sûr le plus proche (pas la cime d'un arbre ni le fond de l'eau), sinon le point le plus haut.
+        const bx = Math.floor(this.position.x), bz = Math.floor(this.position.z);
+        const safe = this.world.findSafeGround?.(bx, bz);
+        if (safe) this.position.set(safe.x + 0.5, safe.y + 0.01, safe.z + 0.5);
+        else this.position.y = this.world.getSurfaceHeight(bx, bz) + 0.01;
         this.needsGroundSnap = false;
         if (!this.spawnPoint) this.spawnPoint = { x: this.position.x, y: this.position.y, z: this.position.z };
       }
@@ -520,7 +525,12 @@ export class Player {
       this.velocity[axis] = 0;
       return;
     }
-    if (blocked) this.velocity[axis] = 0;
+    if (blocked) {
+      this.velocity[axis] = 0;
+      // Dans l'eau contre un bord : petite poussée vers le haut pour se hisser sur la berge
+      // (sinon on reste à flotter sous le niveau du bloc voisin sans jamais pouvoir monter dessus).
+      if (this.inLiquid && !this.flying) this.velocity.y = Math.max(this.velocity.y, WATER_CLIMB_SPEED);
+    }
   }
 
   /** Bloc sur lequel le joueur se tient (pour le son des pas). */

@@ -83,7 +83,8 @@ export class Vitals {
   eat(food, rand = Math.random) {
     this.hunger = Math.min(MAX_HUNGER, this.hunger + food.hunger);
     this.saturation = Math.min(this.hunger, this.saturation + food.saturation);
-    if (food.effect && rand() < food.effect.chance) this.effects.push({ type: food.effect.type, seconds: food.effect.seconds });
+    // addEffect prolonge un effet déjà actif au lieu de l'empiler (deux poisons ne doublaient pas les dégâts, mais s'additionnaient en durée affichée).
+    if (food.effect && rand() < food.effect.chance) this.addEffect(food.effect.type, food.effect.seconds);
   }
 
   /**
