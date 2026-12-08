@@ -46,10 +46,10 @@ npm test
 | N | Accélérer le temps |
 | Échap | Pause (sauvegarde) |
 
-## Interfaces (style « Lanterne »)
+## Interfaces (style « Verre givré »)
 
-Toutes les interfaces partagent un même style : panneaux d'ardoise nuit aux arêtes biseautées, accents ambre et menthe,
-police Lilita One pour les titres. Le code est dans `src/ui/` :
+Toutes les interfaces partagent un même style : panneaux de verre blanc dépoli posés sur le monde, accent bleu,
+polices Space Grotesk (titres) et Inter. Le code est dans `src/ui/` :
 
 | Écran | Contenu |
 | --- | --- |
@@ -59,7 +59,8 @@ police Lilita One pour les titres. Le code est dans `src/ui/` :
 | Pause | Reprendre, options, commandes, statistiques, carnet de route (jour, heure, position, temps de jeu) |
 | Statistiques (`Stats.js`) | Temps de jeu, distance, blocs cassés et posés, créatures, objets ramassés… par monde |
 | HUD (`Hud.js`) | Horloge jour / nuit, boussole, titre du biome traversé, messages empilés, objets ramassés, vignette de santé basse |
-| Inventaire, établi, fourneau, coffre, Créatif | Même logique qu'avant, nouvel habillage |
+| Créatif | Recherche toujours active, catégories en colonne (bois, fleurs, décoration…), récents, favoris, grille qui défile, fiche de l’objet (prendre ×1 / ×64), 1–9 en survol pour ranger dans la barre |
+| Inventaire, établi, fourneau, coffre | Même logique qu’avant, nouvel habillage |
 | Mort | Cause, temps de survie, jour, position ; réapparaître ou revenir au menu |
 
 ## État par rapport au cahier des charges
