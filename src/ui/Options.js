@@ -8,7 +8,7 @@ const KEY = 'blokara.options';
 const VOLUME_LABELS = { general: 'Volume général', musique: 'Musique', blocs: 'Blocs', creatures: 'Créatures', joueur: 'Joueur', ambiance: 'Ambiance' };
 export const DEFAULT_OPTIONS = {
   renderDistance: 8, fov: 75, sensitivity: 1, invertY: false,
-  uiScale: 1, showFps: false, showCoords: false, showCompass: true,
+  uiScale: 1, showFps: false, showCoords: false, showCompass: true, showMinimap: true,
 };
 const DIFFICULTIES = [
   ['paisible', 'Aucun monstre, la vie remonte seule'],
@@ -180,6 +180,7 @@ export class Options {
     } else if (this.tab === 'interface') {
       html = this.slider('uiScale', 'Taille de l\'interface', 0.75, 1.3, 0.05, o.uiScale, FORMATS.uiScale)
         + this.toggle('showCompass', 'Boussole', 'En haut de l\'écran')
+        + this.toggle('showMinimap', 'Minicarte', 'En haut à droite · M pour l\'agrandir')
         + this.toggle('showCoords', 'Coordonnées', 'Position X Y Z à côté de l\'horloge')
         + this.toggle('showFps', 'Images par seconde', 'Compteur de FPS')
         + `<div class="opt"><span class="opt-label">Langue<small>Recharge la page</small></span><div class="opt-choices">
