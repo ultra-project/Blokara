@@ -175,6 +175,13 @@ export function connectedState(world, num, x, y, z) {
 
 /** Recalcule les connexions des 4 voisins horizontaux de (x, y, z). */
 export function updateConnectionsAround(world, x, y, z) {
+  // Rails : la case elle-même et ses quatre voisines reprennent la forme que dictent leurs voisins.
+  for (const [dx, dz] of [[0, 0], [0, -1], [1, 0], [0, 1], [-1, 0]]) {
+    const n = world.getBlock(x + dx, y, z + dz);
+    if (!def(n)?.rail) continue;
+    const shape = railShape(world, x + dx, y, z + dz, def(n).state.shape);
+    if (shape !== def(n).state.shape) world.setBlock(x + dx, y, z + dz, withState(n, { shape }));
+  }
   for (const k of DIR_NAMES) {
     const [dx, , dz] = DIRS[k];
     const n = world.getBlock(x + dx, y, z + dz);
@@ -182,6 +189,21 @@ export function updateConnectionsAround(world, x, y, z) {
     const next = connectedState(world, n, x + dx, y, z + dz);
     if (next !== n) world.setBlock(x + dx, y, z + dz, next);
   }
+}
+
+/**
+ * Forme d'un rail selon les rails voisins à la même hauteur : droit (ns, ew), ou virage (ne, nw, se, sw)
+ * quand il relie deux côtés perpendiculaires. Sans voisin, `fallback`.
+ */
+export function railShape(world, x, y, z, fallback = 'ns') {
+  const has = (k) => { const [dx, , dz] = DIRS[k]; return !!def(world.getBlock(x + dx, y, z + dz))?.rail; };
+  const n = has('n'), s = has('s'), e = has('e'), w = has('w');
+  if (n && s) return 'ns';
+  if (e && w) return 'ew';
+  if ((n || s) && (e || w)) return (n ? 'n' : 's') + (e ? 'e' : 'w');
+  if (n || s) return 'ns';
+  if (e || w) return 'ew';
+  return fallback;
 }
 
 // --- Supports -----------------------------------------------------------------------------------
@@ -218,6 +240,7 @@ export function canSurvive(world, num, x, y, z) {
     case 'cactus': return bd?.key === 'cactus' || SAND.has(bd?.key);
     case 'lily': return isLiquid(below) && bd?.key === 'eau';
     case 'carpet': return !!bd && bd.key !== 'air' && !bd.liquid;
+    case 'rail': return sturdy(below);
     case 'layer': return sturdy(below) || bd?.pattern === 'leaves' || (bd?.model === 'layer' && bd.state.layers === 8);
     case 'torch': {
       if (st.facing === 'floor') return topSupport(below);
@@ -487,6 +510,15 @@ registerPlacement('lily', (ctx) => {
   const pos = { ...ctx, y };
   return canSurvive(world, ctx.num, ctx.x, y, ctx.z) ? one(pos, ctx.num) : null;
 });
+
+registerPlacement('rail', (ctx) => {
+  remember(ctx);
+  const facing = lookFacing(ctx.yaw);
+  const fallback = facing === 'n' || facing === 's' ? 'ns' : 'ew';
+  const num = withState(ctx.num, { shape: railShape(ctx.world, ctx.x, ctx.y, ctx.z, fallback) });
+  return canSurvive(ctx.world, num, ctx.x, ctx.y, ctx.z) ? one(ctx, num) : null;
+});
+registerShape('rail', { selection: () => [[0, 0, 0, 1, 0.125, 1]] });
 
 registerPlacement('lantern', (ctx) => {
   remember(ctx);

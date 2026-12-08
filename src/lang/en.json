@@ -904,5 +904,19 @@
  "mob.squelette_givre": "Frosted Skeleton",
  "mob.brigand": "Brigand",
  "mob.lucine": "Glowfly",
- "mob.fouisseur": "Burrower"
+ "mob.fouisseur": "Burrower",
+ "block.rail": "Rail",
+ "block.rail_propulseur": "Booster Rail",
+ "item.arbalete": "Crossbow",
+ "item.wagonnet": "Minecart",
+ "item.bateau_chene": "Oak Boat",
+ "item.bateau_epicea": "Spruce Boat",
+ "item.bateau_bouleau": "Birch Boat",
+ "item.bateau_acajou": "Mahogany Boat",
+ "item.bateau_acacia": "Acacia Boat",
+ "item.bateau_chene_noir": "Dark Oak Boat",
+ "item.bateau_cerisier": "Cherry Boat",
+ "item.bateau_erable": "Maple Boat",
+ "item.bateau_saule": "Willow Boat",
+ "item.bateau_sylvelune": "Moonwood Boat"
 }

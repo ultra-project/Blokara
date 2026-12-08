@@ -2672,6 +2672,140 @@
     "shape": "quartz",
     "color": "#5ab0a0"
    }
+  },
+  {
+   "key": "arbalete",
+   "kind": "weapon",
+   "stack": 1,
+   "tool": {
+    "type": "arbalete",
+    "durability": 465,
+    "damage": 1
+   },
+   "icon": {
+    "shape": "crossbow",
+    "color": "#7a5230"
+   }
+  },
+  {
+   "key": "wagonnet",
+   "kind": "vehicle",
+   "vehicle": "wagonnet",
+   "stack": 1,
+   "icon": {
+    "shape": "minecart",
+    "color": "#9a9aa2"
+   }
+  },
+  {
+   "key": "bateau_chene",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "chene",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#b8945f"
+   }
+  },
+  {
+   "key": "bateau_epicea",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "epicea",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#7a5a38"
+   }
+  },
+  {
+   "key": "bateau_bouleau",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "bouleau",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#d6c58a"
+   }
+  },
+  {
+   "key": "bateau_acajou",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "acajou",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#b07a52"
+   }
+  },
+  {
+   "key": "bateau_acacia",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "acacia",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#b9603a"
+   }
+  },
+  {
+   "key": "bateau_chene_noir",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "chene_noir",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#4a2f1a"
+   }
+  },
+  {
+   "key": "bateau_cerisier",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "cerisier",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#e2b8b0"
+   }
+  },
+  {
+   "key": "bateau_erable",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "erable",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#c98a52"
+   }
+  },
+  {
+   "key": "bateau_saule",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "saule",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#b9b07a"
+   }
+  },
+  {
+   "key": "bateau_sylvelune",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "sylvelune",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#a9b4e0"
+   }
   }
  ]
 }

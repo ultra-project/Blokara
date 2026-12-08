@@ -1,0 +1,197 @@
+{
+ "_comment": "Recettes des rails, wagonnets, bateaux et de l'arbalète.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "X X",
+    "X#X",
+    "X X"
+   ],
+   "key": {
+    "X": "lingot_fer",
+    "#": "baton"
+   },
+   "result": {
+    "id": "rail",
+    "count": 16
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "X#X",
+    "XAX"
+   ],
+   "key": {
+    "X": "lingot_or",
+    "#": "baton",
+    "A": "eclat_amethyste"
+   },
+   "result": {
+    "id": "rail_propulseur",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "lingot_fer"
+   },
+   "result": {
+    "id": "wagonnet",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#X#",
+    "F F",
+    " # "
+   ],
+   "key": {
+    "#": "baton",
+    "X": "lingot_fer",
+    "F": "ficelle"
+   },
+   "result": {
+    "id": "arbalete",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_chene"
+   },
+   "result": {
+    "id": "bateau_chene",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_epicea"
+   },
+   "result": {
+    "id": "bateau_epicea",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_bouleau"
+   },
+   "result": {
+    "id": "bateau_bouleau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_acajou"
+   },
+   "result": {
+    "id": "bateau_acajou",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_acacia"
+   },
+   "result": {
+    "id": "bateau_acacia",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_chene_noir"
+   },
+   "result": {
+    "id": "bateau_chene_noir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_cerisier"
+   },
+   "result": {
+    "id": "bateau_cerisier",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_erable"
+   },
+   "result": {
+    "id": "bateau_erable",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_saule"
+   },
+   "result": {
+    "id": "bateau_saule",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_sylvelune"
+   },
+   "result": {
+    "id": "bateau_sylvelune",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": []
+}

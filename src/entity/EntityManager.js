@@ -28,7 +28,7 @@ import * as THREE from 'three';
 import { TICK } from './Body.js';
 import { BlockReader, SOLID, LIQUID, IS_WATER } from './blockReader.js';
 import { Mob } from './Mob.js';
-import { Arrow, aimArrow } from './Arrow.js';
+import { Arrow, aimArrow, ARROW_SPEED } from './Arrow.js';
 import { Fireball, aimFireball } from './Fireball.js';
 import { ItemEntity, mergeStacks, canMergeStacks, MERGE_RADIUS, PICKUP_DELAY_DEFAULT } from './ItemEntity.js';
 import { SPECIES, FOLLOW_RANGE, LOVE_TICKS, BREED_COOLDOWN, GROW_TICKS, woolItem } from './species.js';
@@ -44,6 +44,7 @@ import {
 } from './spawning.js';
 import { findGround } from './ai.js';
 import { carryItems } from './ai-inventees.js';
+import { Vehicle } from './Vehicle.js';
 import { specialTick, teleportAway } from './specials.js';
 import { Effects } from './effects.js';
 import { events } from '../events.js';
@@ -93,6 +94,7 @@ export class EntityManager {
     this.items = [];
     this.arrows = [];
     this.fireballs = [];
+    this.vehicles = [];            // bateaux et wagonnets
     this.wither = 0;               // s de flétrissement restantes (joueur)
     this.witherClock = 0;
     this.group = new THREE.Group();
@@ -166,6 +168,7 @@ export class EntityManager {
     for (const it of this.items) it.render(alpha, this.time);
     for (const a of this.arrows) a.render(alpha);
     for (const f of this.fireballs) f.render(alpha, this.time);
+    for (const v of this.vehicles) v.render(alpha);
     this.effects?.update(dt);
   }
 
@@ -193,6 +196,7 @@ export class EntityManager {
       if (!m.frozen && !m.removed) m.simulate();
       if (m.removed && m.dead && !m.looted) this.onDeath(m);
     }
+    for (const v of this.vehicles) if (!v.removed && reader.ready(v.position.x, v.position.z)) v.tick(this);
     for (const a of this.arrows) a.tick(this);
     for (let i = 0; i < this.fireballs.length; i++) if (!this.fireballs[i].removed) this.fireballs[i].tick(this);
     this.updateWither();
@@ -276,7 +280,8 @@ export class EntityManager {
   }
 
   sweep() {
-    for (const list of [this.mobs, this.arrows, this.fireballs]) {
+    for (const v of this.vehicles) if (v.removed && v.rider) v.rider.dismount?.();
+    for (const list of [this.mobs, this.arrows, this.fireballs, this.vehicles]) {
       for (let i = list.length - 1; i >= 0; i--) {
         if (!list[i].removed) continue;
         list[i].detach();
@@ -369,6 +374,12 @@ export class EntityManager {
       const t = rayBox(origin, dir, p.x - hw, p.y, p.z - hw, p.x + hw, p.y + m.spec.height + 0.05, p.z + hw);
       if (t !== null && t <= bestT) { bestT = t; best = m; }
     }
+    for (const v of this.vehicles) {
+      if (v.removed || v.rider === this.player) continue;
+      const p = v.position, hw = v.spec.width / 2;
+      const t = rayBox(origin, dir, p.x - hw, p.y, p.z - hw, p.x + hw, p.y + v.spec.height, p.z + hw);
+      if (t !== null && t <= bestT) { bestT = t; best = v; }
+    }
     // Les boules de feu se renvoient d'un coup : on peut les viser aussi (boîte un peu élargie).
     for (const f of this.fireballs) {
       if (f.removed) continue;
@@ -394,6 +405,7 @@ export class EntityManager {
       entity.deflect(look, pl);
       return true;
     }
+    if (entity instanceof Vehicle) return this.hitVehicle(entity);
     if (!(entity instanceof Mob) || !entity.alive) return false;
     let dir = knockbackDir;
     if (!dir || (dir.x === 0 && dir.z === 0)) {
@@ -448,6 +460,39 @@ export class EntityManager {
       if (d < bestD) { bestD = d; best = m; }
     }
     return best && this.lineOfSight(guard, best) ? best : null;
+  }
+
+  // --- Véhicules ---------------------------------------------------------------------
+
+  /** Pose un bateau ('bateau', opts.wood) ou un wagonnet ('wagonnet'), pieds en (x, y, z). */
+  spawnVehicle(type, x, y, z, opts = {}) {
+    const v = new Vehicle(type, x, y, z, opts);
+    if (this.scene) v.attach(this.group);
+    this.vehicles.push(v);
+    events.emit('vehicle:place', { type, x, y, z });
+    return v;
+  }
+
+  /** Le joueur monte dans le véhicule (s'il est libre). */
+  mount(vehicle, player = this.player) {
+    if (!player || vehicle.removed || vehicle.rider || player.vehicle || player.sneaking) return false;
+    vehicle.rider = player;
+    player.vehicle = vehicle;
+    events.emit('vehicle:mount', { type: vehicle.type });
+    return true;
+  }
+
+  /** Coup du joueur sur un véhicule : cassé au second coup (au premier en Créatif), il rend son objet. */
+  hitVehicle(vehicle) {
+    if (vehicle.removed) return false;
+    const pl = this.player;
+    const creative = !!(pl?.creative || pl?.mode === 'creatif');
+    if (!vehicle.hit(creative)) return true;
+    if (vehicle.rider) vehicle.rider.dismount?.();
+    const p = vehicle.position;
+    if (!creative) this.spawnItem(p.x, p.y + 0.4, p.z, { id: vehicle.item, count: 1 });
+    events.emit('vehicle:break', { type: vehicle.type, x: p.x, y: p.y, z: p.z });
+    return true;
   }
 
   /** Rôdeur d'ombre : il disparaît et reparaît sur un sol libre à quelques blocs de là. */
@@ -555,6 +600,26 @@ export class EntityManager {
     return arrow;
   }
 
+  /**
+   * Flèche tirée par le joueur dans la direction de son regard. `speed` : fraction de la vitesse d'une
+   * flèche (1 = 26 blocs/s), `damage` : dégâts à l'impact.
+   */
+  shootPlayerArrow(player, speed, damage) {
+    const dir = player.lookDir.clone().normalize();
+    const eye = player.eye ?? new THREE.Vector3(player.position.x, player.position.y + (player.eyeHeight ?? 1.62), player.position.z);
+    const from = new THREE.Vector3(eye.x, eye.y - 0.1, eye.z).addScaledVector(dir, 0.5);
+    const arrow = new Arrow(from, dir.multiplyScalar(ARROW_SPEED * speed), { shooter: player, damage });
+    if (this.scene) arrow.attach(this.group);
+    this.arrows.push(arrow);
+    return arrow;
+  }
+
+  /** Une flèche du joueur touche une créature. */
+  arrowHitMob(arrow, mob) {
+    const v = arrow.velocity;
+    return mob.hurt(arrow.damage, { x: v.x, z: v.z }, { attacker: arrow.shooter, knockback: 0.5 });
+  }
+
   /** Boule de feu tirée par `mob` vers `target` ('petite' : flambeur, 'grosse' : spectre, 'boulette' : papier). */
   shootFireball(mob, target, kind = 'petite') {
     const big = kind === 'grosse', paper = kind === 'boulette';
@@ -642,6 +707,7 @@ export class EntityManager {
    * @returns true si l'interaction a eu lieu (le joueur ne doit alors ni poser de bloc ni manger).
    */
   interact(entity, player = this.player) {
+    if (entity instanceof Vehicle) return this.mount(entity, player);
     if (!(entity instanceof Mob) || !entity.alive || !player) return false;
     const held = player.heldItem?.key ?? player.selectedStack?.id ?? null;
     const s = entity.base, p = entity.position;
@@ -1436,7 +1502,8 @@ export class EntityManager {
     const items = this.items.filter((it) => !it.removed && near(it))
       .sort((a, b) => d2(a) - d2(b)).slice(0, SAVE_MAX_ITEMS).map((it) => it.serialize());
     const populated = [...this.populated].slice(-SAVE_MAX_CHUNKS);
-    return { v: 2, mobs, items, populated };
+    const vehicles = this.vehicles.filter((v) => !v.removed && near(v)).slice(0, SAVE_MAX_ITEMS).map((v) => v.serialize());
+    return { v: 2, mobs, items, populated, vehicles };
   }
 
   restore(data) {
@@ -1461,6 +1528,10 @@ export class EntityManager {
       this.spawnItem(it.x, it.y, it.z, { id: it.id, count: it.count, damage: it.damage, ench: it.ench },
         { velocity: { x: 0, y: 0, z: 0 }, age: it.age > 0 ? it.age : 0 });
     }
+    for (const v of Array.isArray(data.vehicles) ? data.vehicles.slice(0, SAVE_MAX_ITEMS) : []) {
+      if ((v.t !== 'bateau' && v.t !== 'wagonnet') || ![v.x, v.y, v.z].every(Number.isFinite)) continue;
+      this.spawnVehicle(v.t, v.x, v.y, v.z, { wood: typeof v.w === 'string' ? v.w : 'chene', yaw: Number.isFinite(v.yaw) ? v.yaw : 0 });
+    }
     if (Array.isArray(data.populated)) {
       for (const k of data.populated.slice(-SAVE_MAX_CHUNKS)) if (typeof k === 'string') this.populated.add(k);
     }
@@ -1471,11 +1542,13 @@ export class EntityManager {
     for (const m of this.mobs) m.detach();
     for (const a of this.arrows) a.detach();
     for (const f of this.fireballs) f.detach();
+    for (const v of this.vehicles) { if (v.rider) v.rider.dismount?.(); v.detach(); }
     for (const it of this.items) it.group.removeFromParent();
     this.effects?.clear();
     this.mobs.length = 0;
     this.arrows.length = 0;
     this.fireballs.length = 0;
+    this.vehicles.length = 0;
     this.items.length = 0;
     this.populated.clear();
   }

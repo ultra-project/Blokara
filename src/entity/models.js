@@ -2270,6 +2270,54 @@ function fouisseur() {
   });
 }
 
+// --- Véhicules (bateaux, wagonnet) ----------------------------------------------------------------
+// L'avant est vers +Z (comme les créatures : yaw = atan2(dx, dz)).
+
+/** Couleur des planches de chaque essence (bateaux). */
+export const BOAT_WOODS = {
+  chene: 0xa8834e, epicea: 0x6e5131, bouleau: 0xc8b47a, acajou: 0x9a5a3a, acacia: 0xb8643a,
+  chene_noir: 0x4a3220, cerisier: 0xe0a8a0, erable: 0xc87a4a, saule: 0x9a9a6a, sylvelune: 0x7a8ab8,
+};
+
+function bateau(key = 'chene') {
+  const wood = rgb(BOAT_WOODS[key] ?? BOAT_WOODS.chene), dark = mul(wood, 0.72), seam = mul(wood, 0.55);
+  const plank = (p) => (Math.abs(Math.round(p.my * 10) - p.my * 10) < 0.12 ? seam : vnoise(p.mx * 3, p.my * 12, p.mz * 3, 1201) > 0.7 ? dark : wood);
+  const oar = rgb(0x6a4a2a);
+  return {
+    kind: 'vehicle', density: 12,
+    parts: [
+      { name: 'hull', size: [1.2, 0.12, 1.8], pivot: [0, 0.06, 0], paint: plank },
+      { name: 'sideL', geo: 'side', size: [0.1, 0.42, 1.8], pivot: [0.55, 0.33, 0], paint: plank },
+      { name: 'sideR', geo: 'side', size: [0.1, 0.42, 1.8], pivot: [-0.55, 0.33, 0] },
+      { name: 'bow', size: [1.0, 0.42, 0.1], pivot: [0, 0.33, 0.85], paint: plank },
+      { name: 'stern', size: [1.0, 0.42, 0.1], pivot: [0, 0.33, -0.85], paint: plank },
+      { name: 'prow', size: [0.5, 0.3, 0.3], pivot: [0, 0.38, 0.98], paint: (p) => mul(plank(p), 0.9) },
+      { name: 'seat', size: [1.0, 0.06, 0.3], pivot: [0, 0.3, -0.15], paint: () => dark },
+      { name: 'oarL', geo: 'oar', size: [0.06, 0.06, 1.1], pivot: [0.62, 0.5, -0.1], center: [0, 0, 0], rot: [0.25, 0.5, 0], paint: (p) => (p.z < -0.35 ? dark : oar) },
+      { name: 'oarR', geo: 'oar', size: [0.06, 0.06, 1.1], pivot: [-0.62, 0.5, -0.1], center: [0, 0, 0], rot: [0.25, -0.5, 0] },
+    ],
+  };
+}
+
+function wagonnet() {
+  const metal = rgb(0x8e9098), dark = rgb(0x5a5c62), rust = rgb(0x8a5a3a), wheel = rgb(0x2a2a2e);
+  const plate = (p) => (Math.abs(p.my * 10 - Math.round(p.my * 10)) < 0.1 ? dark : vnoise(p.mx * 6, p.my * 6, p.mz * 6, 1211) > 0.78 ? rust : metal);
+  return {
+    kind: 'vehicle', density: 16,
+    parts: [
+      { name: 'floor', size: [0.9, 0.08, 1.1], pivot: [0, 0.18, 0], paint: () => dark },
+      { name: 'sideL', geo: 'side', size: [0.06, 0.5, 1.1], pivot: [0.42, 0.45, 0], paint: plate },
+      { name: 'sideR', geo: 'side', size: [0.06, 0.5, 1.1], pivot: [-0.42, 0.45, 0] },
+      { name: 'front', geo: 'end', size: [0.78, 0.5, 0.06], pivot: [0, 0.45, 0.52], paint: plate },
+      { name: 'back', geo: 'end', size: [0.78, 0.5, 0.06], pivot: [0, 0.45, -0.52] },
+      { name: 'wheelFL', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [0.43, 0.1, 0.35], paint: () => wheel },
+      { name: 'wheelFR', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [-0.43, 0.1, 0.35] },
+      { name: 'wheelBL', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [0.43, 0.1, -0.35] },
+      { name: 'wheelBR', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [-0.43, 0.1, -0.35] },
+    ],
+  };
+}
+
 function joueur() {
   const skin = 0xd9a77e, jacket = rgb(0x2f8f8a), jacketDark = rgb(0x22706c), zip = rgb(0xd8d4c8);
   const jacketPaint = (p) => {
@@ -2300,6 +2348,7 @@ const DEFS = {
   cheval, ane, chat, panda, tatou, dromadaire, lama, grenouille, axolotl, abeille, dauphin,
   momie, noye, squelette_givre, sentinelle, bonhomme_givre, rodeur, herboriste, brigand, engoulevent, baudroie,
   lucine, fouisseur,
+  bateau, wagonnet,
   groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
   juge, avocat, greffier, gendarme, agent_antiterroriste, citoyen, vice_de_procedure, pile_de_dossiers, boulette_papier,
 };

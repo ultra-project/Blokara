@@ -235,6 +235,22 @@ Des créatures originales, chacune avec son modèle, son butin, son œuf d'appar
 Code : `src/entity/ai-inventees.js` (piqué, lucine, baudroie), `src/entity/specials.js` (téléportation, blocs, graines) ;
 tests : `tests/creatures-inventees.test.js`.
 
+## Transport et tir
+
+| Objet | Utilisation |
+| --- | --- |
+| **Rail** (16 pour 6 lingots de fer et un bâton) | Se pose au sol ; il se raccorde tout seul à ses voisins, en ligne droite ou en virage |
+| **Rail propulseur** (or et éclat d'améthyste) | Relance le wagonnet jusqu'à 8 blocs/s |
+| **Wagonnet** (5 lingots de fer) | Clic droit sur un rail pour le poser, puis sur le wagonnet pour monter. Avancer le pousse dans le sens du regard, reculer freine |
+| **Bateau** (5 planches, un par essence) | Clic droit sur l'eau. Avancer, reculer et tourner avec les touches de déplacement |
+| **Arc** | Maintenir le clic droit pour bander (pleine puissance en 1 s), relâcher pour tirer |
+| **Arbalète** (bâtons, ficelles, lingot de fer) | Maintenir le clic droit 1,25 s pour la charger ; un clic droit tire ensuite aussitôt (9 dégâts) |
+
+On descend d'un véhicule en s'accroupissant ; deux coups le cassent et rendent l'objet. Il faut des flèches dans
+l'inventaire pour tirer (sauf en Créatif). Les rails restent à plat (pas de pente).
+
+Code : `src/entity/Vehicle.js`, `src/gameplay/vehicules.js`, `src/gameplay/tir.js` ; tests : `tests/transport.test.js`.
+
 ## Architecture
 
 ```
