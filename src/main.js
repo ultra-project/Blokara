@@ -25,6 +25,7 @@ import { initSurvival } from './gameplay/survival.js';
 import { SurvivalHud } from './ui/SurvivalHud.js';
 import { events } from './events.js';
 import { initAudioAndParticles } from './audio/index.js';
+import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.js';
 import { t, blockName } from './i18n.js';
 
 import { BIOME_NAMES_FR as SURFACE_BIOME_NAMES } from './world/TerrainGenerator.js';
@@ -225,6 +226,9 @@ hud.setContext({
 const entities = new EntityManager({ scene, world, player, cycle });
 // Sons, musique et particules (branchement provisoire) : abonnés au bus d'événements.
 const fx = initAudioAndParticles({ events, scene, camera, player, cycle, world });
+// Animations de blocs : chute du sable et du gravier, casse et pose (render/blockAnimations.js).
+const blockAnims = new BlockAnimations({ scene, world, cycle, particles: fx.particles, eye: () => player.eye ?? camera.position });
+bindBlockAnimations(events, blockAnims);
 if (dimMeta.entities) entities.restore(dimMeta.entities);
 player.entities = entities;
 // Simulation du monde : le lit a besoin de l'heure et de l'écran, les blocs détruits par l'eau ou
@@ -569,6 +573,7 @@ function frame() {
   world.updateShaders(elapsed, dimension.fixedDay ? fixedDayCycle : cycle);
   updateFog();
   fx.update(dt);
+  blockAnims.update(dt);
 
   if (readyTime === null) {
     const progress = world.spawnProgress(player.position);
@@ -693,4 +698,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { view, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel, survival };
+window.blokara = { view, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel, survival };

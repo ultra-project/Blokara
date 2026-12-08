@@ -96,6 +96,31 @@ function flatGeometry(key) {
 }
 
 /**
+ * Maillage 3D du bloc numéro `num` : { group, kind: 'block', materials }, cube de 1 centré sur
+ * l'origine (ou ses boîtes), ou null pour un bloc dessiné à plat (plante, torche…) ou inconnu.
+ * Sert à l'objet tenu en main et aux animations de blocs (render/blockAnimations.js).
+ */
+export function buildBlockMesh(num) {
+  if (!BLOCK_DEFS[num] || isFlatBlockIcon(num)) return null;
+  const def = BLOCK_DEFS[num];
+  const group = new THREE.Group();
+  const materials = [];
+  const glass = def.pattern === 'glass' || def.layer === 'translucent';
+  const make = (face) => {
+    const m = new THREE.MeshLambertMaterial({ map: faceTexture(num, face), transparent: glass, alphaTest: glass ? 0.05 : 0 });
+    materials.push(m);
+    return m;
+  };
+  const side = make('side'), top = make('top'), bottom = make('bottom');
+  for (const geo of blockGeometries(num)) {
+    const mesh = new THREE.Mesh(geo, [side, side, top, bottom, side, side]);
+    mesh.castShadow = true;
+    group.add(mesh);
+  }
+  return { group, kind: 'block', materials };
+}
+
+/**
  * Maillage de l'objet `key` : { group, kind: 'block' | 'flat', materials }. Le bloc est un cube de 1
  * centré sur l'origine ; l'objet plat un carré de 1 dans le plan XY (pointe des outils en haut à droite).
  */
@@ -105,21 +130,9 @@ export function buildHeldItem(key) {
   const materials = [];
   if (!item) return { group, kind: 'none', materials };
   const num = item.kind === 'block' ? item.block : null;
-  if (num !== null && num !== undefined && BLOCK_DEFS[num] && !isFlatBlockIcon(num)) {
-    const def = BLOCK_DEFS[num];
-    const glass = def.pattern === 'glass' || def.layer === 'translucent';
-    const make = (face) => {
-      const m = new THREE.MeshLambertMaterial({ map: faceTexture(num, face), transparent: glass, alphaTest: glass ? 0.05 : 0 });
-      materials.push(m);
-      return m;
-    };
-    const side = make('side'), top = make('top'), bottom = make('bottom');
-    for (const geo of blockGeometries(num)) {
-      const mesh = new THREE.Mesh(geo, [side, side, top, bottom, side, side]);
-      mesh.castShadow = true;
-      group.add(mesh);
-    }
-    return { group, kind: 'block', materials };
+  if (num !== null && num !== undefined) {
+    const block = buildBlockMesh(num);
+    if (block) return block;
   }
   const m = new THREE.MeshLambertMaterial({ vertexColors: true });
   materials.push(m);
