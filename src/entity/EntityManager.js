@@ -9,7 +9,8 @@
 //   pickEntity(origin, dir, maxDist)        créature visée (clic gauche et clic droit)
 //   attack(entity, damage, dir, opts)       coup du joueur
 //   interact(entity, player) → bool         clic droit du joueur sur une créature (nourrir, tondre, apprivoiser,
-//                                           troquer, demander conseil à un avocat avec un papier)
+//                                           troquer, demander conseil à un avocat avec un papier, œuf d'apparition)
+//   spawnFromEgg(type, x, y, z, player, opts)  œuf d'apparition : fait apparaître une créature face au joueur
 //   explode(x, y, z, power, opts)           explosion (dégâts, blocs cassés, événement `explosion`)
 //   shootFireball(mob, target, kind)        boule de feu ('petite' : flambeur, 'grosse' : spectre) ou boulette de
 //                                           papier ('boulette' : vice de procédure)
@@ -339,7 +340,7 @@ export class EntityManager {
       const r = mob.sizes[size].width * 0.6;
       for (let i = 0; i < n; i++) {
         const a = (i / n) * Math.PI * 2 + this.rng();
-        const child = this.spawnMob(mob.type, p.x + Math.cos(a) * r, p.y + 0.1, p.z + Math.sin(a) * r, { size });
+        const child = this.spawnMob(mob.type, p.x + Math.cos(a) * r, p.y + 0.1, p.z + Math.sin(a) * r, { size, variant: mob.variant });
         if (child.body.collides(this.reader)) child.body.position.set(p.x, p.y + 0.1, p.z);
         child.body.velocity.set(Math.cos(a) * 2.5, 4, Math.sin(a) * 2.5);
         child.target = mob.target;
@@ -628,6 +629,13 @@ export class EntityManager {
     const s = entity.base, p = entity.position;
     const top = p.y + entity.spec.height + 0.25;
 
+    // Œuf d'apparition de la même espèce : un petit apparaît à côté (un adulte pour les espèces sans petits).
+    const egg = getItem(held)?.spawns;
+    if (egg) {
+      if (egg !== entity.type) return false;
+      return !!this.spawnFromEgg(egg, p.x, p.y, p.z, player, { baby: true });
+    }
+
     if (s.piglin && held === 'lingot_or') {
       // Troc : le groinard prend le lingot, l'examine 3 s puis lâche un objet. Pas s'il est en colère.
       if (entity.baby || entity.angryTicks > 0 || entity.barterTicks > 0) return false;
@@ -738,6 +746,21 @@ export class EntityManager {
   }
 
   /** Retire un exemplaire de l'objet tenu (rien en Créatif). */
+  /**
+   * Œuf d'apparition : fait apparaître une créature `type` pieds en (x, y, z), tournée vers le joueur, puis
+   * consomme l'œuf (sauf en Créatif). N'importe quelle créature, dans n'importe quelle dimension.
+   * @param opts options de spawnMob (baby, variant, size…)
+   * @returns la créature, ou null si l'espèce est inconnue
+   */
+  spawnFromEgg(type, x, y, z, player = this.player, opts = {}) {
+    if (!SPECIES[type]) return null;
+    const mob = this.spawnMob(type, x, y, z, opts);
+    if (player?.position) mob.faceToward(player.position.x - x, player.position.z - z);
+    if (player) this.consumeHeld(player);
+    events.emit('mob:ambient', { mob, x, y, z, type });
+    return mob;
+  }
+
   consumeHeld(player) {
     if (player.creative || player.mode === 'creatif') return;
     player.inventory?.removeFrom?.(player.selected ?? 0, 1);

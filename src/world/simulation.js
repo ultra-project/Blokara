@@ -515,12 +515,13 @@ export class Simulation {
 
   gravityTick(x, y, z, num) {
     const b = this.get(x, y - 1, z);
-    if (blocked(b)) return;
+    // block:settle / block:fall : seulement pour l'affichage (chute animée, render/blockAnimations.js).
+    if (blocked(b)) { events.emit('block:settle', { x, y, z, num }); return; }
     // La case quittée devient de l'air (les liquides voisins la rempliront), puis le bloc prend
     // la place du dessous : son arrivée programme le tick suivant, et le départ réveille le bloc
     // du dessus (une colonne de sable descend d'un seul tenant).
     this.world.setBlock(x, y, z, AIR);
-    this.replace(x, y - 1, z, KIND[b] !== 0 ? AIR : b, num, 'gravity');
+    if (this.replace(x, y - 1, z, KIND[b] !== 0 ? AIR : b, num, 'gravity')) events.emit('block:fall', { x, y, z, num });
   }
 
   // --- Sauvegarde ------------------------------------------------------------------------------

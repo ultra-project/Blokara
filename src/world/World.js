@@ -47,6 +47,8 @@ export class World {
     this.wanted = [];
     this.urgent = new Set(); // chunks à remailler en priorité (bloc posé/cassé)
     this.simDirty = new Set(); // chunks changés par la simulation : remaillage groupé
+    /** Cases masquées au maillage (bloc qui tombe, bloc qui apparaît) : animées à part, voir render/blockAnimations.js. */
+    this.hidden = new Map();
     this.simulation = new Simulation(this, { seed, simDistance: Math.min(renderDistance ?? 8, 8) });
     // Cache du dernier chunk lu par getBlock (les lectures sont très locales).
     this._gc = null; this._gcx = 0; this._gcz = 0;
@@ -137,6 +139,28 @@ export class World {
    */
   getSkyLight(wx, wy, wz) {
     return this.light.getSkyLight(wx, wy, wz);
+  }
+
+  /**
+   * Masque (ou réaffiche) la case (x, y, z) dans le maillage du terrain, sans toucher aux données :
+   * collisions, lumière et sauvegarde voient toujours le bloc. Sert aux animations (un bloc de sable
+   * qui tombe est dessiné à part, en mouvement continu). Rend le chunk de la case (ou null), dont la
+   * `version` après l'appel indique quel maillage tiendra compte du changement.
+   */
+  setHidden(wx, wy, wz, on) {
+    const key = `${wx},${wy},${wz}`;
+    if (on ? this.hidden.has(key) : !this.hidden.has(key)) return this.getChunk(Math.floor(wx / S), Math.floor(wz / S));
+    if (on) this.hidden.set(key, [wx, wy, wz]); else this.hidden.delete(key);
+    const cx = Math.floor(wx / S), cz = Math.floor(wz / S);
+    const lx = wx - cx * S, lz = wz - cz * S;
+    const remesh = this.simulation.ticking ? this.simDirty : this.urgent;
+    const xs = [0, lx === 0 ? -1 : lx === S - 1 ? 1 : 0];
+    const zs = [0, lz === 0 ? -1 : lz === S - 1 ? 1 : 0];
+    for (const dx of xs) for (const dz of zs) {
+      const n = this.getChunk(cx + dx, cz + dz);
+      if (n?.ready) { n.version++; remesh.add(n); }
+    }
+    return this.getChunk(cx, cz);
   }
 
   /** Lumière de bloc (0–15 : torches, lave) en coordonnées monde entières ; 0 si chunk non chargé. */
@@ -361,6 +385,17 @@ export class World {
         const to = paddedIndex(px, MIN_Y, pz);
         padded.set(src.data.subarray(from, from + H), to);
         paddedLight.set(src.light.subarray(from, from + H), to);
+      }
+    }
+    // Cases masquées (animations) : de l'air pour le maillage, éclairé comme la case du dessus.
+    if (this.hidden.size) {
+      const ox = chunk.cx * S, oz = chunk.cz * S;
+      for (const [x, y, z] of this.hidden.values()) {
+        const px = x - ox, pz = z - oz;
+        if (px < -1 || px > S || pz < -1 || pz > S || y < MIN_Y || y > MAX_Y) continue;
+        const i = paddedIndex(px, y, pz);
+        padded[i] = BLOCK.AIR;
+        if (y < MAX_Y) paddedLight[i] = paddedLight[i + 1];
       }
     }
     const version = chunk.version;

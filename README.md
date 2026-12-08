@@ -86,6 +86,7 @@ polices Space Grotesk (titres) et Inter. Le code est dans `src/ui/` :
 | Statistiques (`Stats.js`) | Temps de jeu, distance, blocs cassés et posés, créatures, objets ramassés… par monde |
 | HUD (`Hud.js`) | Horloge jour / nuit, boussole, titre du biome traversé, messages empilés, objets ramassés, vignette de santé basse |
 | Créatif | Recherche toujours active, catégories en colonne (bois, fleurs, décoration…), récents, favoris, grille qui défile, fiche de l’objet (prendre ×1 / ×64), 1–9 en survol pour ranger dans la barre |
+| Œufs d’apparition | Catégorie « Créatures » du Créatif : un œuf par créature (surface, Fournaise, Élise). Clic droit sur un bloc : elle apparaît sur la face visée ; sur une créature de la même espèce : un petit |
 | Inventaire, établi, fourneau, coffre | Même logique qu’avant, nouvel habillage |
 | Mort | Cause, temps de survie, jour, position ; réapparaître ou revenir au menu |
 
@@ -185,6 +186,6 @@ src/
     WorkerPool.js          Pool de workers
     Chunk.js, World.js     Cycle de vie des chunks : demande → disque ou génération → maillage → déchargement
   entity/                  Créatures (Mob, modèles articulés, IA par buts, A*), objets au sol, flèches, apparition
-  render/                  Shaders terrain et eau, ciel (8 phases de lune), nuages, jour/nuit 20 min, post-traitement
+  render/                  Shaders terrain et eau, ciel (8 phases de lune), nuages, jour/nuit 20 min, post-traitement, animations de blocs (chute du sable, casse, pose)
 tests/                     Tests Node : génération, sauvegarde, maillage, lumière, physique, fabrication, survie
 ```

@@ -5,6 +5,8 @@
 //   block:break  { x, y, z, num, by, world } bloc cassé (par 'player', 'explosion', 'physics'…)
 //   block:place  { x, y, z, num, by, world } bloc posé
 //   block:hit    { x, y, z, num, progress }  coup de pioche pendant le minage (~4 par seconde)
+//   block:fall   { x, y, z, num }            bloc soumis à la gravité descendu de (x, y, z) à (x, y − 1, z)
+//   block:settle { x, y, z, num }            bloc soumis à la gravité qui ne peut plus descendre
 //   block:use    { x, y, z, num, open }      porte, trappe ou portillon ouvert/fermé
 //   player:step  { x, y, z, num, sprint }    pas du joueur (num = bloc sous les pieds)
 //   player:jump  { x, y, z }

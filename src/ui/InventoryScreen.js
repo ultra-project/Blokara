@@ -31,6 +31,7 @@ const SCREEN_ICONS = { inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', f
 export function itemName(id) {
   const it = getItem(id);
   if (!it) return id;
+  if (it.spawns) return t('item.oeuf_apparition').replace('{mob}', t(`mob.${it.spawns}`));
   return t(it.kind === 'block' ? `block.${id}` : `item.${id}`);
 }
 
