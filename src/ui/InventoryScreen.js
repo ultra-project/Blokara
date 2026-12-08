@@ -73,9 +73,12 @@ export class InventoryScreen {
     this.root.addEventListener('mouseover', (e) => {
       const el = e.target.closest('[data-ref]');
       const ref = el ? this.refs[Number(el.dataset.ref)] : null;
+      if (ref) this.paintOver(Number(el.dataset.ref), e);
       this.hovered = ref?.get() ?? null;
       this.renderFooter();
     });
+    window.addEventListener('mouseup', (e) => { if (e.button === 2) this.paint = null; });
+    window.addEventListener('blur', () => { this.paint = null; });
     window.addEventListener('resize', () => { if (this.isOpen) this.fit(); });
     document.addEventListener('mousemove', (e) => {
       this.cursorEl.style.left = `${e.clientX}px`;
@@ -172,7 +175,7 @@ export class InventoryScreen {
     const FLAME = `<svg class="flame-icon" viewBox="0 0 24 24" width="22" height="22"><path fill="#ff7a3c" stroke="#0b0f19" stroke-width="2" stroke-linejoin="round" d="M12 2.5c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2.6 1.4-4 2.4-5.3.3 1.6 1 2.6 2 3 .1-3 .5-5.6 1.1-8.7Z"/><path fill="#ffd36b" d="M12 12c.6 1.6 2.4 2.4 2.4 4.4a2.4 2.4 0 0 1-4.8 0c0-1.4.9-2.4 2.4-4.4Z"/></svg>`;
     const craftOut = (n) => slot({ group: 'craftOut', output: true, get: () => findRecipe(this.craft.map((s) => s?.id ?? null), n, n), set: () => {}, accepts: () => false }, 'output');
 
-    let title = 'Inventaire', plank = '', subtitle = '', top = '', showBag = true, hint = 'Clic droit : moitié · Maj+clic : ranger';
+    let title = 'Inventaire', plank = '', subtitle = '', top = '', showBag = true, hint = 'Clic droit : moitié · clic droit glissé : une par case · Maj+clic : ranger';
     let tabs = '';
     let tab = null;
     if (k === 'creatif') {
@@ -305,7 +308,7 @@ export class InventoryScreen {
       </section>
       <footer class="creative-foot">
         <div class="hot-row">${grid(hotCells, 9)}${slot({ group: 'trash', get: () => null, set: () => {}, accepts: () => true }, 'trash', TRASH)}</div>
-        <p class="hint">Glisse un objet vers la barre · Maj+clic : pile entière · survole un objet puis 1–9 : directement dans la case</p>
+        <p class="hint">Maj+clic : pile entière · clic droit glissé : une par case · 1–9 sur un objet : dans la case · Maj+clic corbeille : tout vider</p>
       </footer></div>`;
     this.hovered = null;
     this.render();
@@ -554,10 +557,33 @@ export class InventoryScreen {
         if (ref.id && !had) this.remember(ref.id);
       }
     }
-    else if (ref.group === 'trash') { this.cursor = null; }
+    else if (ref.group === 'trash') {
+      // Corbeille : détruit la pile tenue ; Maj+clic vide tout l'inventaire (barre et sac, pas l'armure).
+      if (e.shiftKey) this.player.inventory.takeAll();
+      this.cursor = null;
+    }
     else if (ref.output) this.clickOutput(ref, e.shiftKey);
     else if (e.shiftKey) this.quickMove(ref);
-    else this.clickSlot(ref, e.button);
+    else {
+      const holding = !!this.cursor;
+      this.clickSlot(ref, e.button);
+      // Clic droit maintenu avec une pile en main : on « peint » une unité dans chaque case survolée.
+      if (e.button === 2 && holding) this.paint = new Set([Number(el.dataset.ref)]);
+    }
+    if (JSON.stringify(this.player.armor.slots) !== armorBefore) this.build();
+    else this.render();
+  }
+
+  /** Clic droit glissé : pose une unité de la pile tenue dans chaque nouvelle case survolée. */
+  paintOver(index, e) {
+    if (!this.paint || !this.cursor) return;
+    if (!(e.buttons & 2)) { this.paint = null; return; }
+    if (this.paint.has(index)) return;
+    const ref = this.refs[index];
+    if (!ref || ref.output || ref.group === 'creative' || ref.group === 'trash') return;
+    this.paint.add(index);
+    const armorBefore = JSON.stringify(this.player.armor.slots);
+    this.clickSlot(ref, 2);
     if (JSON.stringify(this.player.armor.slots) !== armorBefore) this.build();
     else this.render();
   }
