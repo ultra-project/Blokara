@@ -2654,6 +2654,15 @@
     "shape": "shield",
     "color": "#a0783c"
    }
+  },
+  {
+   "key": "ecaille_tatou",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "leather",
+    "color": "#b88a6a"
+   }
   }
  ]
 }

@@ -858,5 +858,17 @@
  "item.boussole": "Boussole",
  "item.montre": "Montre",
  "item.longue_vue": "Longue-vue",
- "item.bouclier": "Bouclier"
+ "item.bouclier": "Bouclier",
+ "mob.cheval": "Cheval",
+ "mob.ane": "Âne",
+ "mob.chat": "Chat",
+ "mob.panda": "Panda",
+ "mob.tatou": "Tatou",
+ "mob.dromadaire": "Dromadaire",
+ "mob.lama": "Lama",
+ "mob.grenouille": "Grenouille",
+ "mob.abeille": "Abeille",
+ "mob.dauphin": "Dauphin",
+ "mob.axolotl": "Axolotl",
+ "item.ecaille_tatou": "Écaille de tatou"
 }
