@@ -8,7 +8,9 @@ export const LANGS = { fr, en };
 // Gardé utilisable hors navigateur (tests Node).
 const param = typeof location !== 'undefined' ? new URLSearchParams(location.search).get('lang') : null;
 const nav = (typeof navigator !== 'undefined' && navigator.language ? navigator.language : 'fr').slice(0, 2);
-export const lang = LANGS[param] ? param : LANGS[nav] ? nav : 'fr';
+let stored = null;
+try { stored = typeof localStorage !== 'undefined' ? localStorage.getItem('blokara.lang') : null; } catch { /* stockage indisponible */ }
+export const lang = LANGS[param] ? param : LANGS[stored] ? stored : LANGS[nav] ? nav : 'fr';
 
 export function t(key) {
   return LANGS[lang][key] ?? fr[key] ?? key;

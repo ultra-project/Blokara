@@ -46,6 +46,22 @@ npm test
 | N | Accélérer le temps |
 | Échap | Pause (sauvegarde) |
 
+## Interfaces (style « Lanterne »)
+
+Toutes les interfaces partagent un même style : panneaux d'ardoise nuit aux arêtes biseautées, accents ambre et menthe,
+police Lilita One pour les titres. Le code est dans `src/ui/` :
+
+| Écran | Contenu |
+| --- | --- |
+| Écran titre (`Menus.js`) | Logo animé, phrase du jour, panorama du monde qui tourne, astuces, bouton Jouer avec progression |
+| Mondes (`Menus.js`) | Liste des mondes sauvegardés (ouvrir, supprimer) et création : nom, seed, mode, difficulté |
+| Options (`Options.js`) | Onglets Affichage, Interface (taille, boussole, coordonnées, FPS, langue), Contrôles (sensibilité, inversion Y), Sons, Partie |
+| Pause | Reprendre, options, commandes, statistiques, carnet de route (jour, heure, position, temps de jeu) |
+| Statistiques (`Stats.js`) | Temps de jeu, distance, blocs cassés et posés, créatures, objets ramassés… par monde |
+| HUD (`Hud.js`) | Horloge jour / nuit, boussole, titre du biome traversé, messages empilés, objets ramassés, vignette de santé basse |
+| Inventaire, établi, fourneau, coffre, Créatif | Même logique qu'avant, nouvel habillage |
+| Mort | Cause, temps de survie, jour, position ; réapparaître ou revenir au menu |
+
 ## État par rapport au cahier des charges
 
 **Jalon 0 – Prototype technique** : rendu de chunks, maillage avec culling et occlusion ambiante par sommet,

@@ -47,6 +47,21 @@ export class WorldStorage {
     }
   }
 
+  /**
+   * Mondes sauvegardés (sans les sauvegardes annexes des dimensions, « nom::dimension »),
+   * du plus récemment joué au plus ancien : [{ name, meta }].
+   */
+  static async listWorlds() {
+    const s = await WorldStorage.open('');
+    if (!s) return [];
+    const tx = s.db.transaction('worlds', 'readonly');
+    const store = tx.objectStore('worlds');
+    const [keys, metas] = await Promise.all([req(store.getAllKeys()), req(store.getAll())]);
+    return keys.map((name, i) => ({ name, meta: metas[i] }))
+      .filter((w) => typeof w.name === 'string' && !w.name.includes('::'))
+      .sort((a, b) => (b.meta?.played ?? b.meta?.created ?? 0) - (a.meta?.played ?? a.meta?.created ?? 0));
+  }
+
   chunkKey(cx, cz) {
     return `${this.world}/${cx},${cz}`;
   }

@@ -8,6 +8,9 @@ import { findRecipe, fuelValue, smeltResult, SMELT_SECONDS } from '../gameplay/c
 import { t } from '../i18n.js';
 import { CATEGORIES, itemsInCategory, normalize } from '../items/categories.js';
 import { ARMOR_SLOTS, SLOT_LABELS, fitsSlot } from '../player/armor.js';
+import { icon } from './icons.js';
+
+const SCREEN_ICONS = { inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', fourneau: 'flame', coffre: 'chest' };
 
 export function itemName(id) {
   const it = getItem(id);
@@ -124,7 +127,7 @@ export class InventoryScreen {
       feet: '<path d="M5 9h5v6h9v4H5Z"/>',
     };
     const slots = ARMOR_SLOTS.map((name, i) => slot(this.armorRef(i), 'armor-slot',
-      `<svg class="keep ghost" viewBox="0 0 24 24" width="22" height="22" fill="#e3c9a4">${ARMOR_ICONS[name]}</svg>`)).join('');
+      `<svg class="keep ghost" viewBox="0 0 24 24" width="22" height="22" fill="#a9b4d6">${ARMOR_ICONS[name]}</svg>`)).join('');
     return `<div class="box avatar" aria-label="Aperçu du personnage">
         <div class="head" style="${head ? `box-shadow: inset 0 12px 0 ${head}` : ''}"></div>
         <div class="torso"><div class="arm" style="${chest ? `box-shadow: inset 0 16px 0 ${chest}` : ''}"></div>
@@ -145,8 +148,8 @@ export class InventoryScreen {
     const add = (ref) => { this.refs.push(ref); return this.refs.length - 1; };
     const slot = (ref, cls = '', extra = '') => `<div class="slot ${cls}" data-ref="${add(ref)}">${extra}</div>`;
     const grid = (cells, cols, cls = 'inv-grid') => `<div class="${cls}" style="grid-template-columns:repeat(${cols},minmax(0,1fr))">${cells.join('')}</div>`;
-    const ARROW = `<svg class="arrow-icon" viewBox="0 0 32 24" width="34" height="26"><path fill="#f5b921" stroke="#2a1c17" stroke-width="3" stroke-linejoin="round" d="M3 8h14V3l12 9-12 9v-5H3z"/></svg>`;
-    const FLAME = `<svg class="flame-icon" viewBox="0 0 24 24" width="22" height="22"><path fill="#e8574b" stroke="#2a1c17" stroke-width="2" stroke-linejoin="round" d="M12 2.5c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2.6 1.4-4 2.4-5.3.3 1.6 1 2.6 2 3 .1-3 .5-5.6 1.1-8.7Z"/><path fill="#f5b921" d="M12 12c.6 1.6 2.4 2.4 2.4 4.4a2.4 2.4 0 0 1-4.8 0c0-1.4.9-2.4 2.4-4.4Z"/></svg>`;
+    const ARROW = `<svg class="arrow-icon" viewBox="0 0 32 24" width="34" height="26"><path fill="#ffc548" stroke="#0b0f19" stroke-width="3" stroke-linejoin="round" d="M3 8h14V3l12 9-12 9v-5H3z"/></svg>`;
+    const FLAME = `<svg class="flame-icon" viewBox="0 0 24 24" width="22" height="22"><path fill="#ff7a3c" stroke="#0b0f19" stroke-width="2" stroke-linejoin="round" d="M12 2.5c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2.6 1.4-4 2.4-5.3.3 1.6 1 2.6 2 3 .1-3 .5-5.6 1.1-8.7Z"/><path fill="#ffd36b" d="M12 12c.6 1.6 2.4 2.4 2.4 4.4a2.4 2.4 0 0 1-4.8 0c0-1.4.9-2.4 2.4-4.4Z"/></svg>`;
     const craftOut = (n) => slot({ group: 'craftOut', output: true, get: () => findRecipe(this.craft.map((s) => s?.id ?? null), n, n), set: () => {}, accepts: () => false }, 'output');
 
     let title = 'Inventaire', plank = '', subtitle = '', top = '', showBag = true, hint = 'Clic droit : moitié · Maj+clic : ranger';
@@ -181,7 +184,7 @@ export class InventoryScreen {
       const empty = tab === 'recherche' && keys.length === 0 ? '<p class="no-result">Aucun objet ne correspond.</p>' : '';
       top = `<div class="box"><div class="box-head"><span class="box-title">${label}</span>${search}${pager}</div>
         <div class="creative-list">${grid(shown.map((id) => slot({ group: 'creative', id, get: () => (id ? { id, count: 1 } : null), set: () => {}, accepts: () => false })), 9)}${empty}</div></div>`;
-      const TRASH = `<svg class="keep" viewBox="0 0 24 24" width="26" height="26"><path fill="#f6e6cb" d="M9 3h6l1 2h4v2H4V5h4l1-2Zm-3 6h12l-1 12H7L6 9Zm4 2v8h1.6v-8H10Zm2.4 0v8H14v-8h-1.6Z"/></svg>`;
+      const TRASH = `<svg class="keep" viewBox="0 0 24 24" width="26" height="26"><path fill="#fff" d="M9 3h6l1 2h4v2H4V5h4l1-2Zm-3 6h12l-1 12H7L6 9Zm4 2v8h1.6v-8H10Zm2.4 0v8H14v-8h-1.6Z"/></svg>`;
       const hotCells = Array.from({ length: 9 }, (_, i) => slot(this.invRef(i), '', `<span class="num">${i + 1}</span>`));
       top += `<div class="box"><span class="box-title">Barre des blocs</span>
         <div class="hot-row">${grid(hotCells, 9)}${slot({ group: 'trash', get: () => null, set: () => {}, accepts: () => true }, 'trash', TRASH)}</div></div>`;
@@ -214,17 +217,17 @@ export class InventoryScreen {
     const hot = grid(Array.from({ length: 9 }, (_, i) => slot(this.invRef(i), '', `<span class="num">${i + 1}</span>`)), 9);
 
     this.root.className = 'modal';
-    this.root.innerHTML = `<div class="frame">
-      <div class="plank ${plank}"><span class="nail"></span><h1>${title}</h1><span class="nail"></span></div>
-      <button class="close-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24" width="22" height="22"><path stroke="#fff" stroke-width="4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button>
-      <div class="wood"><section class="paper">
+    this.root.innerHTML = `<div class="frame panel">
+      <header class="panel-head"><span class="panel-icon">${icon(SCREEN_ICONS[k] ?? 'cube')}</span><h1>${title}</h1>
+        ${subtitle ? `<span class="panel-sub">${subtitle}</span>` : ''}
+        <button class="close-btn" data-close aria-label="Fermer">${icon('close')}</button></header>
+      <section class="panel-body">
         ${tabs}
-        ${subtitle ? `<p class="subtitle">${subtitle}</p>` : ''}
         ${top}
         ${showBag ? `<div class="box"><span class="box-title">Sac</span>${bag}<span class="box-title sep">Barre des blocs</span>${hot}</div>` : ''}
         <footer class="inv-footer"><div><span class="name"></span><span class="meta"></span></div>
           <span class="hint">${hint}</span></footer>
-      </section></div></div>`;
+      </section></div>`;
     this.hovered = null;
     this.render();
     this.fit();
@@ -242,8 +245,9 @@ export class InventoryScreen {
     const frame = this.root.querySelector('.frame');
     if (!frame) return;
     frame.style.transform = '';
-    const h = frame.offsetHeight + 40; // planche du titre au-dessus du cadre
-    const w = frame.offsetWidth + 20;
+    const zoom = Number(getComputedStyle(document.documentElement).getPropertyValue('--ui-scale')) || 1;
+    const h = frame.offsetHeight * zoom + 24;
+    const w = frame.offsetWidth * zoom + 20;
     const scale = Math.min(1, (window.innerHeight - 24) / h, (window.innerWidth - 24) / w);
     if (scale < 1) frame.style.transform = `scale(${scale})`;
   }
