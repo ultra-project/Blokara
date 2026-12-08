@@ -770,6 +770,65 @@ function drawLantern(ctx, def) {
   ctx.fillStyle = rgbArr(frame, 0.8); ctx.fillRect(15, 11, 2, 15);
 }
 
+/**
+ * Couleur d'un pixel (pas de 2) d'une face de bloc : `fi` 0 = dessus, 1 et 2 = côtés.
+ * `flat` : face carrée vue de face (texture du bloc tenu en main) au lieu du losange isométrique.
+ */
+function blockPixel(def, fi, x, y, color, k, flat = false) {
+  let col = color;
+  if (def.pattern === 'ore' || def.pattern === 'ore_deep') {
+    const speck = hashPix(x >> 2, y >> 2, def.num) > 0.62 && hashPix(x, y, 9) > 0.3;
+    if (!speck) col = def.pattern === 'ore' ? [0.52, 0.52, 0.52] : [0.31, 0.31, 0.34];
+  }
+  // Bûche : stries verticales d'écorce sur les côtés, cernes sur le dessus.
+  if (def.pattern === 'log') {
+    if (fi > 0) k *= (x >> 1) % 3 === 0 ? 0.7 : 1.05;
+    else { const d = Math.hypot(x - 16, flat ? y - 16 : (y - 9) * 2); k *= Math.floor(d / 4) % 2 ? 0.85 : 1.05; }
+  }
+  // Planches : lattes horizontales séparées par un joint sombre.
+  if (def.pattern === 'planks' || def.pattern === 'chest' || def.pattern === 'table') {
+    if (fi > 0 && (y >> 1) % 4 === 0) k *= 0.72;
+  }
+  if (def.pattern === 'cobble' || def.pattern === 'furnace' || def.pattern === 'cobble_mossy') k *= hashPix(x >> 2, y >> 2, 5) > 0.5 ? 1.08 : 0.85;
+  if (def.pattern === 'cobble_mossy' && hashPix(x >> 2, y >> 2, 17) > 0.6) col = [0.32, 0.46, 0.2];
+  if (def.pattern === 'brick' && fi > 0) k *= ((y >> 1) % 3 === 0 || ((x >> 1) + ((y >> 3) % 2) * 2) % 5 === 0) ? 1.3 : 1;
+  if (def.pattern.startsWith('stone_bricks') && fi > 0 && ((y >> 1) % 4 === 0 || ((x >> 1) + ((y >> 3) % 2) * 4) % 8 === 0)) k *= 0.7;
+  if (def.pattern === 'stone_bricks_mossy' && hashPix(x >> 2, y >> 2, 23) > 0.65) col = [0.32, 0.46, 0.2];
+  if (def.pattern === 'wool') k *= ((x >> 1) + (y >> 1)) % 3 === 0 ? 0.9 : 1.02;
+  if (def.pattern === 'metal') k *= (x + y) % 12 < 2 ? 1.15 : 1;
+  if (def.pattern === 'bookshelf' && fi > 0) {
+    const row = (y >> 1) % 8;
+    if (row > 1 && row < 7) { col = [[0.55, 0.16, 0.14], [0.16, 0.3, 0.55], [0.2, 0.45, 0.2], [0.6, 0.48, 0.2]][((x >> 2) + (y >> 4)) % 4]; }
+  }
+  if ((def.pattern === 'pumpkin' || def.pattern === 'cactus') && fi > 0) k *= (x >> 1) % 4 === 0 ? 0.75 : 1;
+  if (def.pattern === 'melon' && fi > 0) k *= (x >> 1) % 4 < 2 ? 1.2 : 0.9;
+  if (def.pattern === 'hay' && fi > 0 && ((y >> 1) % 8 === 2 || (y >> 1) % 8 === 5)) col = [0.55, 0.22, 0.15];
+  if (def.pattern === 'glowstone' || def.pattern === 'magma') k *= hashPix(x >> 2, y >> 2, 31) > 0.5 ? 1.2 : 0.75;
+  // Fournaise.
+  if (def.pattern === 'netherrack' || def.pattern === 'nylium') k *= hashPix(x >> 2, y >> 2, 41) > 0.5 ? 1.1 : 0.82;
+  if (def.pattern === 'nylium' && fi > 0) {
+    const edgeY = flat ? 0 : fi === 1 ? 9 + (x - 2) / 2 : 16 - (x - 16) / 2;
+    if (y < edgeY + 3 + hashPix(x, 0, 4) * 3) col = def.top; else col = def.side;
+  }
+  if (def.pattern === 'ore_nether') {
+    const speck = hashPix(x >> 2, y >> 2, def.num) > 0.6 && hashPix(x, y, 9) > 0.3;
+    if (!speck) col = [0.43, 0.165, 0.15];
+  }
+  if (def.pattern === 'nether_bricks' && fi > 0 && ((y >> 1) % 3 === 0 || ((x >> 1) + ((y >> 2) % 2) * 2) % 4 === 0)) k *= 0.5;
+  if (def.pattern === 'nether_bricks' && fi === 0 && ((x + y) >> 1) % 4 === 0) k *= 0.6;
+  if ((def.pattern === 'basalt' || def.pattern === 'stem') && fi > 0) k *= (x >> 1) % 2 === 0 ? 0.8 : 1.08;
+  if (def.pattern === 'blackstone_gilded' && hashPix(x >> 2, y >> 2, 51) > 0.7) col = [0.95, 0.75, 0.22];
+  if (def.pattern === 'shroomlight') k *= ((x >> 2) + (y >> 2)) % 2 ? 1.15 : 0.85;
+  if (def.pattern === 'wart') k *= hashPix(x >> 2, y >> 2, 61) > 0.5 ? 1.15 : 0.8;
+  if (def.pattern === 'soul_sand' && fi > 0 && (x >> 1) % 4 === 1 && (y >> 1) % 6 === 3) k *= 0.5;
+  if (def.pattern === 'ancient_debris') k *= ((y >> 1) + Math.round(Math.sin(x * 0.4) * 2)) % 3 === 0 ? 0.75 : 1.05;
+  if (def.pattern === 'grass' && fi > 0) {
+    const edgeY = flat ? 0 : fi === 1 ? 9 + (x - 2) / 2 : 16 - (x - 16) / 2; // haut du côté
+    if (y < edgeY + 3 + hashPix(x, 0, 4) * 3) col = def.top;
+  }
+  return [col, k];
+}
+
 function drawBlock(ctx, def) {
   // Cube isométrique 32×32 : dessus, côté gauche, côté droit, avec un grain pixelisé.
   const faces = [
@@ -786,58 +845,7 @@ function drawBlock(ctx, def) {
     ctx.clip();
     for (let y = 0; y < 32; y += 2) {
       for (let x = 0; x < 32; x += 2) {
-        let k = f.k * (0.9 + hashPix(x, y, def.num * 3 + fi) * 0.2);
-        let col = f.color;
-        if (def.pattern === 'ore' || def.pattern === 'ore_deep') {
-          const speck = hashPix(x >> 2, y >> 2, def.num) > 0.62 && hashPix(x, y, 9) > 0.3;
-          if (!speck) col = def.pattern === 'ore' ? [0.52, 0.52, 0.52] : [0.31, 0.31, 0.34];
-        }
-        // Bûche : stries verticales d'écorce sur les côtés, cernes sur le dessus.
-        if (def.pattern === 'log') {
-          if (fi > 0) k *= (x >> 1) % 3 === 0 ? 0.7 : 1.05;
-          else { const d = Math.hypot(x - 16, (y - 9) * 2); k *= Math.floor(d / 4) % 2 ? 0.85 : 1.05; }
-        }
-        // Planches : lattes horizontales séparées par un joint sombre.
-        if (def.pattern === 'planks' || def.pattern === 'chest' || def.pattern === 'table') {
-          if (fi > 0 && (y >> 1) % 4 === 0) k *= 0.72;
-        }
-        if (def.pattern === 'cobble' || def.pattern === 'furnace' || def.pattern === 'cobble_mossy') k *= hashPix(x >> 2, y >> 2, 5) > 0.5 ? 1.08 : 0.85;
-        if (def.pattern === 'cobble_mossy' && hashPix(x >> 2, y >> 2, 17) > 0.6) col = [0.32, 0.46, 0.2];
-        if (def.pattern === 'brick' && fi > 0) k *= ((y >> 1) % 3 === 0 || ((x >> 1) + ((y >> 3) % 2) * 2) % 5 === 0) ? 1.3 : 1;
-        if (def.pattern.startsWith('stone_bricks') && fi > 0 && ((y >> 1) % 4 === 0 || ((x >> 1) + ((y >> 3) % 2) * 4) % 8 === 0)) k *= 0.7;
-        if (def.pattern === 'stone_bricks_mossy' && hashPix(x >> 2, y >> 2, 23) > 0.65) col = [0.32, 0.46, 0.2];
-        if (def.pattern === 'wool') k *= ((x >> 1) + (y >> 1)) % 3 === 0 ? 0.9 : 1.02;
-        if (def.pattern === 'metal') k *= (x + y) % 12 < 2 ? 1.15 : 1;
-        if (def.pattern === 'bookshelf' && fi > 0) {
-          const row = (y >> 1) % 8;
-          if (row > 1 && row < 7) { col = [[0.55, 0.16, 0.14], [0.16, 0.3, 0.55], [0.2, 0.45, 0.2], [0.6, 0.48, 0.2]][((x >> 2) + (y >> 4)) % 4]; }
-        }
-        if ((def.pattern === 'pumpkin' || def.pattern === 'cactus') && fi > 0) k *= (x >> 1) % 4 === 0 ? 0.75 : 1;
-        if (def.pattern === 'melon' && fi > 0) k *= (x >> 1) % 4 < 2 ? 1.2 : 0.9;
-        if (def.pattern === 'hay' && fi > 0 && ((y >> 1) % 8 === 2 || (y >> 1) % 8 === 5)) col = [0.55, 0.22, 0.15];
-        if (def.pattern === 'glowstone' || def.pattern === 'magma') k *= hashPix(x >> 2, y >> 2, 31) > 0.5 ? 1.2 : 0.75;
-        // Fournaise.
-        if (def.pattern === 'netherrack' || def.pattern === 'nylium') k *= hashPix(x >> 2, y >> 2, 41) > 0.5 ? 1.1 : 0.82;
-        if (def.pattern === 'nylium' && fi > 0) {
-          const edgeY = fi === 1 ? 9 + (x - 2) / 2 : 16 - (x - 16) / 2;
-          if (y < edgeY + 3 + hashPix(x, 0, 4) * 3) col = def.top; else col = def.side;
-        }
-        if (def.pattern === 'ore_nether') {
-          const speck = hashPix(x >> 2, y >> 2, def.num) > 0.6 && hashPix(x, y, 9) > 0.3;
-          if (!speck) col = [0.43, 0.165, 0.15];
-        }
-        if (def.pattern === 'nether_bricks' && fi > 0 && ((y >> 1) % 3 === 0 || ((x >> 1) + ((y >> 2) % 2) * 2) % 4 === 0)) k *= 0.5;
-        if (def.pattern === 'nether_bricks' && fi === 0 && ((x + y) >> 1) % 4 === 0) k *= 0.6;
-        if ((def.pattern === 'basalt' || def.pattern === 'stem') && fi > 0) k *= (x >> 1) % 2 === 0 ? 0.8 : 1.08;
-        if (def.pattern === 'blackstone_gilded' && hashPix(x >> 2, y >> 2, 51) > 0.7) col = [0.95, 0.75, 0.22];
-        if (def.pattern === 'shroomlight') k *= ((x >> 2) + (y >> 2)) % 2 ? 1.15 : 0.85;
-        if (def.pattern === 'wart') k *= hashPix(x >> 2, y >> 2, 61) > 0.5 ? 1.15 : 0.8;
-        if (def.pattern === 'soul_sand' && fi > 0 && (x >> 1) % 4 === 1 && (y >> 1) % 6 === 3) k *= 0.5;
-        if (def.pattern === 'ancient_debris') k *= ((y >> 1) + Math.round(Math.sin(x * 0.4) * 2)) % 3 === 0 ? 0.75 : 1.05;
-        if (def.pattern === 'grass' && fi > 0) {
-          const edgeY = fi === 1 ? 9 + (x - 2) / 2 : 16 - (x - 16) / 2; // haut du côté
-          if (y < edgeY + 3 + hashPix(x, 0, 4) * 3) col = def.top;
-        }
+        const [col, k] = blockPixel(def, fi, x, y, f.color, f.k * (0.9 + hashPix(x, y, def.num * 3 + fi) * 0.2));
         if (glass) {
           const edge = x < 4 || x > 27 || hashPix(x, y, 3) > 0.92;
           ctx.fillStyle = edge ? rgbArr(col, 1.05) : rgbArr(col, k);
@@ -929,4 +937,41 @@ export function iconURL(key) {
   const entry = cache.get(key);
   if (!entry.url) entry.url = entry.canvas.toDataURL();
   return entry.url;
+}
+
+/**
+ * Pixels 16×16 (RGBA) d'une face de bloc pour le bloc tenu en main. `face` : 'top', 'side' ou 'bottom'.
+ * Mêmes motifs que l'icône de l'inventaire, vus de face.
+ */
+export function blockFacePixels(num, face) {
+  const def = BLOCK_DEFS[num];
+  const out = new Uint8ClampedArray(16 * 16 * 4);
+  if (!def) return out;
+  const fi = face === 'side' ? 1 : 0;
+  const base = face === 'top' ? def.top : face === 'bottom' ? def.bottom : def.side;
+  const glass = def.pattern === 'glass';
+  for (let j = 0; j < 16; j++) {
+    for (let i = 0; i < 16; i++) {
+      const x = i * 2, y = j * 2;
+      let [col, k] = blockPixel(def, fi, x, y, base, 0.9 + hashPix(x, y, def.num * 3 + fi) * 0.2, true);
+      // Herbe, nylium : liseré du dessus en haut des côtés.
+      if (face === 'side' && (def.pattern === 'grass' || def.pattern === 'nylium')) col = j < 3 + hashPix(x, 0, 4) * 3 ? def.top : def.side;
+      let a = 255;
+      if (glass) {
+        const edge = i === 0 || i === 15 || j === 0 || j === 15 || hashPix(x, y, 3) > 0.92;
+        if (edge) k = 1.05; else a = 70;
+      }
+      const o = (j * 16 + i) * 4;
+      out[o] = col[0] * 255 * k; out[o + 1] = col[1] * 255 * k; out[o + 2] = col[2] * 255 * k; out[o + 3] = a;
+    }
+  }
+  return out;
+}
+
+/** Boîtes (unités de bloc, [x0, y0, z0, x1, y1, z1]) d'un bloc non cubique, telles que dessinées dans l'icône. */
+export { iconBoxes };
+
+/** Le bloc se dessine-t-il comme un sprite plat (plante, torche, porte…) plutôt qu'en volume ? */
+export function isFlatBlockIcon(num) {
+  return ['torch', 'cross', 'crop', 'lily', 'vine', 'door', 'ladder', 'pane', 'lantern'].includes(BLOCK_DEFS[num]?.model);
 }

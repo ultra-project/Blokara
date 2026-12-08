@@ -429,7 +429,9 @@ export class ParticleSystem {
  * Abonne le système de particules aux événements du jeu. Retourne une fonction de désabonnement.
  * @param ctx { camera } pour orienter les miettes de minage et placer les miettes de repas
  */
-export function bindParticleEvents(events, particles, { camera = null } = {}) {
+export function bindParticleEvents(events, particles, { camera = null, player = null } = {}) {
+  // Yeux du joueur (la caméra peut être derrière lui en vue à la 3e personne).
+  const eyes = () => player?.eye ?? camera?.position;
   const dir = new THREE.Vector3();
   let burst = 0; // éclats déjà émis pendant cette image par des casses « non joueur » (explosion)
   let burstFrame = -1;
@@ -443,7 +445,7 @@ export function bindParticleEvents(events, particles, { camera = null } = {}) {
       particles.blockBreak(e.x, e.y, e.z, e.num, 6);
     }),
     events.on('block:hit', (e) => {
-      const c = camera?.position;
+      const c = eyes();
       if (c) particles.blockHit(e.x, e.y, e.z, e.num, c.x, c.y, c.z);
       else particles.blockHit(e.x, e.y, e.z, e.num, e.x + 0.5, e.y + 2, e.z + 0.5);
     }),
@@ -451,9 +453,9 @@ export function bindParticleEvents(events, particles, { camera = null } = {}) {
     events.on('player:land', (e) => { if (e.fall > 1.5 && e.num) particles.dust(e.x, e.y, e.z, e.num, Math.min(22, Math.round(e.fall * 3)), 1.8); }),
     events.on('player:splash', (e) => particles.splash(e.x, Math.floor(e.y) + 0.9, e.z)),
     events.on('player:eat', () => {
-      if (!camera) return;
-      camera.getWorldDirection(dir);
-      const p = camera.position;
+      if (!camera && !player) return;
+      if (player) dir.copy(player.lookDir); else camera.getWorldDirection(dir);
+      const p = eyes();
       for (let i = 0; i < 6; i++) {
         particles.pool.spawn(p.x + dir.x * 0.45, p.y - 0.22 + dir.y * 0.45, p.z + dir.z * 0.45, rnd(-0.6, 0.6), rnd(0.2, 1.2), rnd(-0.6, 0.6),
           rnd(0.25, 0.45), rnd(0.025, 0.045), 0.8, 0.62, 0.36, 1, SHAPE.SQUARE, GRAVITY, 0.5, FLAG.SHRINK);
