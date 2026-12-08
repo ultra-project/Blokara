@@ -43,6 +43,7 @@ export class Player {
     this.width = 0.6;
     this.height = 1.8;
     this.eyeHeight = 1.62;
+    this.eye = new THREE.Vector3(0, 101.62, 0); // position des yeux (la caméra peut être ailleurs en vue à la 3e personne)
     this.yaw = 0;
     this.pitch = 0;
 
@@ -322,6 +323,8 @@ export class Player {
     if (this.isAction('right')) move.add(right);
 
     this.sneaking = this.isAction('sneak') && !this.flying;
+    // Sprint : Ctrl maintenu en avançant (même si Ctrl a été pressé avant d'avancer), ou double appui sur avancer.
+    if (goingForward && !this.sneaking && keybinds.isDown('sprint', this.keys) && (this.creative || this.vitals.canSprint)) this.sprinting = true;
     if (!goingForward || this.sneaking || (!this.creative && !this.vitals.canSprint)) this.sprinting = false;
 
     let speed;
@@ -545,19 +548,22 @@ export class Player {
 
   updateCamera() {
     const eye = this.dead ? 0.3 : this.sneaking ? this.eyeHeight - 0.15 : this.eyeHeight;
-    this.camera.position.set(this.position.x, this.position.y + eye, this.position.z);
+    this.eye.set(this.position.x, this.position.y + eye, this.position.z);
+    this.camera.position.copy(this.eye);
     this.camera.rotation.set(0, 0, 0);
     this.camera.rotateY(this.yaw);
     this.camera.rotateX(this.pitch);
     if (this.dead) this.camera.rotateZ(0.6);
   }
 
+  /** Direction du regard (indépendante de la caméra, qui peut être derrière ou devant le joueur). */
   get lookDir() {
-    return new THREE.Vector3(0, 0, -1).applyQuaternion(this.camera.quaternion);
+    const c = Math.cos(this.pitch);
+    return new THREE.Vector3(-Math.sin(this.yaw) * c, Math.sin(this.pitch), -Math.cos(this.yaw) * c);
   }
 
   updateTarget() {
-    this.target = raycastVoxels(this.world, this.camera.position, this.lookDir, this.reach);
+    this.target = raycastVoxels(this.world, this.eye, this.lookDir, this.reach);
     if (this.target) {
       const p = this.target.pos;
       const b = this.target.box ?? [0, 0, 0, 1, 1, 1];
@@ -575,7 +581,7 @@ export class Player {
     this.mouse.left = true;
     this.actionCooldown = 0;
     // Une créature plus proche que le bloc visé : on frappe.
-    const hit = this.entities?.pickEntity(this.camera.position, this.lookDir, ATTACK_REACH);
+    const hit = this.entities?.pickEntity(this.eye, this.lookDir, ATTACK_REACH);
     if (hit && (!this.target || hit.distance < this.target.distance)) {
       this.attackEntity(hit.entity);
       this.mouse.left = false;
@@ -586,7 +592,7 @@ export class Player {
 
   onRightPress() {
     // Créature visée plus proche que le bloc : nourrir, tondre, apprivoiser…
-    const hit = this.entities?.pickEntity(this.camera.position, this.lookDir, ATTACK_REACH);
+    const hit = this.entities?.pickEntity(this.eye, this.lookDir, ATTACK_REACH);
     if (hit && (!this.target || hit.distance < this.target.distance)
       && this.entities.interact?.(hit.entity, this)) return;
     const tg = this.target;
@@ -757,7 +763,7 @@ export class Player {
       if (!this.creative) this.inventory.set(this.selected, { id: 'seau', count: 1 });
       return;
     }
-    const hit = raycastVoxels(this.world, this.camera.position, this.lookDir, this.reach, true);
+    const hit = raycastVoxels(this.world, this.eye, this.lookDir, this.reach, true);
     if (!hit || !isLiquid(hit.id)) return;
     this.world.setBlock(hit.pos.x, hit.pos.y, hit.pos.z, BLOCK.AIR);
     const full = hit.id === BLOCK.LAVE ? 'seau_lave' : 'seau_eau';
@@ -814,7 +820,7 @@ export class Player {
     const n = all ? s.count : 1;
     const stack = { id: s.id, count: n, ...(s.damage ? { damage: s.damage } : {}) };
     this.inventory.removeFrom(this.selected, n);
-    const eye = this.camera.position;
+    const eye = this.eye;
     const dir = this.lookDir;
     this.spawnDrop(eye.x + dir.x * 0.4, eye.y - 0.3, eye.z + dir.z * 0.4, stack, {
       velocity: new THREE.Vector3(dir.x * 6, dir.y * 6 + 2, dir.z * 6), pickupDelay: 2,

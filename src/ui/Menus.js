@@ -51,7 +51,7 @@ function groups() {
     ['Interface', [
       ['Inventaire', [k('inventory')]],
       ['Commandes', [k('chat'), 'ou', ['/']]],
-      ['Changer de vue', [k('perspective')]],
+      ['Changer de vue', [k('perspective'), '1re · dos · face']],
       ['Pause', [['Échap']]],
       ['Masquer l\'interface', [k('hideHud')]],
       ['Débogage', [k('debug')]],

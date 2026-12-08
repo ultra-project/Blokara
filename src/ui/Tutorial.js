@@ -64,7 +64,7 @@ export const STEPS = [
   },
   {
     id: 'view', title: 'Change de vue',
-    text: () => `${kbd('perspective')} passe de la première à la troisième personne.`,
+    text: () => `${kbd('perspective')} change de vue : première personne, de dos, de face.`,
     key: 'perspective',
   },
   {

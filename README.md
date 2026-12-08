@@ -48,7 +48,7 @@ Touches par défaut (codes physiques : la même place sur un clavier AZERTY ou Q
 | Espace | Sauter, nager vers le haut · double appui en Créatif : voler |
 | Ctrl ou double appui avant | Sprinter |
 | Maj | S'accroupir (ne tombe pas des bords) · descendre en vol |
-| F5 | Changer de vue (première / troisième personne) |
+| F5 | Changer de vue (première personne, de dos, de face) |
 | Clic gauche (maintenu) | Casser (temps de minage en Survie) |
 | Clic droit (maintenu) | Poser, en continu |
 | Clic molette | Choisir le bloc visé |

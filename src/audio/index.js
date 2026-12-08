@@ -42,7 +42,7 @@ export function initAudioAndParticles({ events, scene, camera, player, cycle, wo
 
   const unbind = [
     bindSoundEvents(events, engine, buildMaterialTable(BLOCK_DEFS)),
-    bindParticleEvents(events, particles, { camera }),
+    bindParticleEvents(events, particles, { camera, player }),
   ];
 
   // --- Démarrage au premier geste, pause quand l'onglet est caché --------------------------------
