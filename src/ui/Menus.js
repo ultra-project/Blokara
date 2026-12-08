@@ -50,6 +50,7 @@ const GROUPS = [
     ['Pause', [['Échap']]],
     ['Masquer l\'interface', [['F1']]],
     ['Débogage', [['F3']]],
+    ['Changer de vue', [['F5'], '1re · dos · face']],
   ]],
   ['Monde', [
     ['Survie / Créatif', [['G']]],

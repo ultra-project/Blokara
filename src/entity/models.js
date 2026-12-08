@@ -1776,7 +1776,30 @@ function moussard() {
   };
 }
 
+/** Le joueur, vu à la 3e personne : veste sarcelle à capuche, jean, baskets. Design original. */
+function joueur() {
+  const skin = 0xd9a77e, jacket = rgb(0x2f8f8a), jacketDark = rgb(0x22706c), zip = rgb(0xd8d4c8);
+  const jacketPaint = (p) => {
+    if (p.face === 'pz' && Math.abs(p.x) < 0.02 && p.y > -0.28) return zip;              // fermeture éclair
+    if (p.face === 'pz' && p.y < -0.06 && p.y > -0.16 && Math.abs(Math.abs(p.x) - 0.13) < 0.06) return jacketDark; // poches
+    if (p.y < -0.28) return jacketDark;                                                     // bas côtelé
+    if (p.face === 'nz' && p.y > 0.12) return jacketDark;                                   // capuche rabattue
+    return vnoise(p.mx * 9, p.my * 9, p.mz * 9, 801) > 0.7 ? mul(jacket, 0.92) : jacket;
+  };
+  const parts = person({
+    legPaint: (p) => {
+      if (p.y < -0.29) return p.face === 'py' ? rgb(0x2c4a78) : p.y < -0.34 ? rgb(0xeeeeea) : rgb(0x3a3a44); // baskets
+      return Math.round(p.my * 16) % 5 === 0 && p.face === 'pz' ? rgb(0x3a5a8c) : rgb(0x2c4a78);
+    },
+    torsoPaint: jacketPaint,
+    armPaint: armPainter((p) => (p.y < -0.2 ? jacketDark : jacketPaint(p)), skin, { sleeveLen: 0.24 }),
+    headPaint: headPainter({ skin, hair: 0x4a3020, style: 'court', brows: 0x3a2418 }),
+  });
+  return { kind: 'player', density: 16, legSwing: 0.6, parts };
+}
+
 const DEFS = {
+  joueur,
   vache, cochon, mouton, poulet, zombie, squelette, fleche,
   lapin, chevre, renard, perroquet, tortue, poisson, calmar, chauve_souris, villageois, loup, ours_polaire,
   araignee, rampeur, slime,
@@ -1991,6 +2014,24 @@ export function animateModel(model, s) {
         leg.rotation.z = rest[2] + side * (Math.max(0, Math.cos(s.walk * 1.5) * phase) * 0.3 * s.amount + climb);
       }
       if (P.fangL) { P.fangL.rotation.z = -hit * 0.5; P.fangR.rotation.z = hit * 0.5; }
+      break;
+    }
+    case 'player': {
+      // Joueur : bras ballants, coup du bras droit, accroupi (buste penché), sprint (bras plus amples).
+      const sneak = s.sneak ?? 0;
+      P.legL.rotation.x = swing; P.legR.rotation.x = -swing;
+      P.armL.rotation.x = -swing * 0.9 - 0.1 * sneak;
+      P.armL.rotation.z = -0.05;
+      const hold = s.holding ? 0.25 : 0;
+      P.armR.rotation.x = swing * 0.9 - hold - hit * 1.6 - (s.eat ?? 0) * 1.3;
+      P.armR.rotation.y = hit * 0.4 + (s.eat ?? 0) * 0.5;
+      P.armR.rotation.z = 0.05 + hit * 0.2;
+      P.torso.rotation.x = 0.45 * sneak;
+      P.torso.rotation.y = -hit * 0.35;
+      P.head.position.z = P.head.userData.pos[2] + 0.28 * sneak;
+      P.head.position.y = P.head.userData.pos[1] - 0.1 * sneak;
+      for (const a of [P.armL, P.armR]) { a.position.z = a.userData.pos[2] + 0.28 * sneak; a.position.y = a.userData.pos[1] - 0.1 * sneak; }
+      for (const l of [P.legL, P.legR]) l.position.z = l.userData.pos[2] - 0.12 * sneak;
       break;
     }
     case 'zombie': {

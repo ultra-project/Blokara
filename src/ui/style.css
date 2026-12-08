@@ -39,6 +39,7 @@ button { font: inherit; color: inherit; }
 body.in-title #hud-bottom, body.in-title #crosshair, body.in-title #hud-top, body.in-title #pickups, body.in-title #place-title, body.in-title #attack-charge, body.in-title #vignette,
 body.no-hud #hud-bottom, body.no-hud #crosshair, body.no-hud #debug, body.no-hud #attack-charge,
 body.no-hud #hud-top, body.no-hud #pickups, body.no-hud #place-title { display: none; }
+body.view-face #crosshair { display: none; } /* vue de face : on regarde le joueur, pas ce qu'il vise */
 .ico { flex-shrink: 0; display: block; }
 
 /* --- Panneaux de verre ---------------------------------------------------------------- */
