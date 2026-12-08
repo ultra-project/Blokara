@@ -31,10 +31,10 @@ export const WOOD = {
 export const LOGS = new Set(Object.values(WOOD).map((w) => w.log));
 export const LEAVES = new Set(Object.values(WOOD).map((w) => w.leaves));
 
-// Champignons géants : pas de bloc dédié dans le registre, on emprunte calcite (pied) et laine (chapeau).
-const MUSHROOM_STEM = BLOCK.CALCITE;
-const MUSHROOM_RED = BLOCK.LAINE_ROUGE;
-const MUSHROOM_BROWN = BLOCK.LAINE_MARRON;
+// Champignons géants : pied en tige de champignon, chapeau en bloc de champignon rouge ou brun.
+const MUSHROOM_STEM = BLOCK.TIGE_CHAMPIGNON;
+const MUSHROOM_RED = BLOCK.BLOC_CHAMPIGNON_ROUGE;
+const MUSHROOM_BROWN = BLOCK.BLOC_CHAMPIGNON_BRUN;
 
 // Convention d'orientation (comme les échelles) : une liane « regarde » à l'opposé de son support.
 // n = −Z, s = +Z, e = +X, w = −X.

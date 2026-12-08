@@ -29,6 +29,7 @@ for (const r of [baseRecipes, recipesConstruction, recipesAgriculture, recipesEq
 const loot = { blocks: {} };
 for (const l of [baseLoot, lootConstruction, lootAgriculture, lootEquipement, lootNature, lootSurvie, lootBlocs]) Object.assign(loot.blocks, l.blocks ?? {});
 export const RECIPES = recipes;
+export const LOOT_BLOCKS = loot.blocks;
 import { BLOCK_DEFS } from '../world/blocks.js';
 import { getItem } from '../items/items.js';
 
@@ -142,4 +143,24 @@ export function blockDrops(blockNum, toolItem, rand = Math.random) {
     }
   }
   return out;
+}
+
+/** Les cisailles récoltent ce bloc tel quel (feuilles, herbes, fougères, toiles…). */
+export function isShearable(blockNum) {
+  const def = BLOCK_DEFS[blockNum];
+  return !!def && (def.pattern === 'leaves' || !!def.shearable);
+}
+
+/**
+ * Butin d'un bloc cassé par le joueur avec `stack` en main (pile, pour ses enchantements) :
+ * Toucher de soie, ou des cisailles sur un bloc qui s'y prête, rendent le bloc lui-même
+ * (minerai, bloc d'herbe, verre, feuilles…) ; sinon, le butin habituel.
+ */
+export function harvestDrops(blockNum, toolItem, stack = null, rand = Math.random) {
+  const def = BLOCK_DEFS[blockNum];
+  if (!def || !canHarvest(blockNum, toolItem)) return [];
+  const silk = !!stack?.ench?.toucher_soie && !!toolItem?.tool;
+  const shears = toolItem?.tool?.type === 'cisailles' && isShearable(blockNum);
+  if ((silk || shears) && getItem(def.key)) return [{ id: def.key, count: 1 }];
+  return blockDrops(blockNum, toolItem, rand);
 }

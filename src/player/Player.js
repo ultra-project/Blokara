@@ -5,7 +5,7 @@ import { Inventory } from '../items/Inventory.js';
 import { getItem, itemKeyForBlock, maxDurability } from '../items/items.js';
 import { Vitals } from './Vitals.js';
 import { armorStats, reduceDamage, ARMORED_SOURCES } from './armor.js';
-import { breakTime, blockDrops } from '../gameplay/crafting.js';
+import { breakTime, harvestDrops } from '../gameplay/crafting.js';
 import { CONTAINER_TYPES } from '../gameplay/BlockEntities.js';
 import { collisionBoxes, selectionBoxes, placementFor, useBlock, blockBroken } from '../world/behaviors.js';
 import { events } from '../events.js';
@@ -755,7 +755,7 @@ export class Player {
     if (this.creative) return;
 
     const held = this.heldItem;
-    const drops = fortuneDrops(blockDrops(id, held), BLOCK_DEFS[id].key, this.selectedStack);
+    const drops = fortuneDrops(harvestDrops(id, held, this.selectedStack), BLOCK_DEFS[id].key, this.selectedStack);
     for (const stack of drops) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
     if (drops.length) events.emit('block:harvested', { x: p.x, y: p.y, z: p.z, num: id, key: BLOCK_DEFS[id].key });
     this.vitals.addExhaustion(0.005);

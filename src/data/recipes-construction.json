@@ -1354,6 +1354,19 @@
     "id": "bloc_verrue_ardente",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "boule_argile"
+   },
+   "result": {
+    "id": "argile",
+    "count": 1
+   }
   }
  ],
  "shapeless": [
