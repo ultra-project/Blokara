@@ -1818,6 +1818,195 @@ function moussard() {
 }
 
 /** Le joueur, vu à la 3e personne : veste sarcelle à capuche, jean, baskets. Design original. */
+// --- Faune réelle (chantier « créatures ») --------------------------------------------------------
+// Quadrupèdes construits par un même gabarit : corps, tête, museau, oreilles, quatre pattes, queue.
+
+/**
+ * Gabarit de quadrupède. `o` : { bodyY, body [l, h, p], head [l, h, p], headAt [y, z], snout?, ear?, earTilt,
+ * leg [l, h], legX, legZ, tail?, coat (p) → couleur, headPaint?, legPaint?, eye, extras: [] }.
+ */
+function quadAnimal(o) {
+  const [bw, bh, bd] = o.body;
+  const [lw, lh] = o.leg;
+  const legPaint = o.legPaint ?? o.coat;
+  const legSpec = { size: [lw, lh, lw], center: [0, -lh / 2, 0], paint: legPaint };
+  const top = o.bodyY - bh / 2 + 0.02;
+  const parts = [
+    { name: 'body', size: o.body, pivot: [0, o.bodyY, 0], paint: o.coat },
+    {
+      name: 'head', size: o.head, pivot: [0, o.headAt[0], o.headAt[1]], center: [0, 0, o.head[2] / 2 - 0.02],
+      rot: o.headRot, paint: (p) => eyes(p, o.eyeRow ?? 1, o.eyeInset ?? 0, o.eye ?? rgb(0x141010)) ?? (o.headPaint ?? o.coat)(p),
+    },
+    { ...legSpec, name: 'legFL', geo: 'leg', pivot: [o.legX, top, o.legZ] },
+    { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-o.legX, top, o.legZ] },
+    { ...legSpec, name: 'legBL', geo: 'leg', pivot: [o.legX, top, -o.legZ] },
+    { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-o.legX, top, -o.legZ] },
+  ];
+  if (o.snout) parts.push({ name: 'snout', parent: 'head', size: o.snout, pivot: [0, o.snoutY ?? -0.03, o.head[2] - 0.02 + o.snout[2] / 2], paint: o.snoutPaint ?? o.headPaint ?? o.coat });
+  if (o.ear) {
+    const t = o.earTilt ?? 0.3, ex = o.head[0] / 2 - o.ear[0] / 2;
+    parts.push({ name: 'earL', parent: 'head', geo: 'ear', size: o.ear, pivot: [ex, o.head[1] / 2, o.head[2] * 0.3], center: [0, o.ear[1] / 2, 0], rot: [0, 0, -t], paint: o.earPaint ?? o.headPaint ?? o.coat });
+    parts.push({ name: 'earR', parent: 'head', geo: 'ear', size: o.ear, pivot: [-ex, o.head[1] / 2, o.head[2] * 0.3], center: [0, o.ear[1] / 2, 0], rot: [0, 0, t] });
+  }
+  if (o.tail) parts.push({ name: 'tail', size: o.tail, pivot: [0, o.tailY ?? o.bodyY + bh * 0.3, -bd / 2], center: [0, -o.tail[1] / 2, -0.02], rot: [o.tailRot ?? 0.3, 0, 0], paint: o.tailPaint ?? o.coat });
+  parts.push(...(o.extras ?? []));
+  return { kind: 'quad', density: o.density ?? 16, legSwing: o.legSwing ?? 0.6, parts };
+}
+
+const HORSE_COATS = { bai: 0x7a4a2a, alezan: 0xa8622e, gris: 0xb8b4ac, noir: 0x2a2624, blanc: 0xe8e4dc };
+function cheval(key = 'bai') {
+  const coat = rgb(HORSE_COATS[key] ?? HORSE_COATS.bai);
+  const mane = key === 'blanc' || key === 'gris' ? mul(coat, 0.7) : rgb(0x1e1a18), hoof = rgb(0x2a2420);
+  const fur = (p) => (vnoise(p.mx * 5, p.my * 5, p.mz * 5, 951) > 0.7 ? mul(coat, 0.92) : coat);
+  return quadAnimal({
+    bodyY: 1.12, body: [0.5, 0.5, 1.1], head: [0.24, 0.26, 0.5], headAt: [1.62, 0.66], headRot: [0.55, 0, 0],
+    ear: [0.06, 0.12, 0.05], earTilt: 0.1, leg: [0.14, 0.86], legX: 0.16, legZ: 0.4, legSwing: 0.55,
+    tail: [0.1, 0.6, 0.1], tailRot: 0.35, tailPaint: () => mane, coat: fur, eyeRow: 2,
+    legPaint: (p) => (p.y < -0.74 ? hoof : fur(p)),
+    extras: [
+      { name: 'neck', parent: 'body', size: [0.2, 0.5, 0.26], pivot: [0, 0.18, 0.46], center: [0, 0.2, 0], rot: [0.6, 0, 0], paint: fur },
+      { name: 'mane', parent: 'neck', size: [0.06, 0.5, 0.1], pivot: [0, 0.22, -0.13], paint: () => mane },
+    ],
+  });
+}
+
+function ane() {
+  const coat = rgb(0x8a8078), belly = rgb(0xd8d0c4), dark = rgb(0x3a3430);
+  const fur = (p) => (p.my < 0.9 && p.face !== 'py' ? mix(coat, belly, 0.6) : Math.abs(p.mx) < 0.04 && p.face === 'py' ? dark : coat);
+  return quadAnimal({
+    bodyY: 0.96, body: [0.44, 0.44, 0.92], head: [0.22, 0.24, 0.42], headAt: [1.36, 0.56], headRot: [0.5, 0, 0],
+    ear: [0.06, 0.26, 0.05], earTilt: 0.15, leg: [0.12, 0.74], legX: 0.14, legZ: 0.34, coat: fur,
+    headPaint: (p) => (p.z > 0.32 ? belly : coat), tail: [0.06, 0.4, 0.06], tailPaint: () => dark,
+    legPaint: (p) => (p.y < -0.64 ? dark : belly),
+  });
+}
+
+const CAT_COATS = { tigre: [0xb08a5a, 0x5a4026], noir: [0x24201e, 0x18140f], roux: [0xd8823a, 0xa85a22], siamois: [0xece0cc, 0x5a4030] };
+function chat(key = 'tigre') {
+  const [a, b] = CAT_COATS[key] ?? CAT_COATS.tigre;
+  const coat = rgb(a), mark = rgb(b);
+  const fur = (p) => {
+    if (key === 'siamois') return p.my < 0.25 || p.mz < -0.3 ? mark : coat;
+    return key === 'tigre' && Math.round(p.mz * 22) % 3 === 0 ? mark : coat;
+  };
+  return quadAnimal({
+    density: 32, bodyY: 0.34, body: [0.22, 0.22, 0.56], head: [0.22, 0.2, 0.2], headAt: [0.46, 0.26],
+    ear: [0.06, 0.07, 0.03], earTilt: 0.15, leg: [0.07, 0.24], legX: 0.07, legZ: 0.2, coat: fur,
+    headPaint: (p) => (key === 'siamois' && p.face === 'pz' ? mark : coat), eye: rgb(0x6ac83a),
+    snout: [0.1, 0.06, 0.04], snoutPaint: () => (key === 'noir' ? mark : rgb(0xf0e6d8)),
+    tail: [0.05, 0.42, 0.05], tailRot: -0.9, tailY: 0.4, tailPaint: (p) => (key === 'siamois' ? mark : fur(p)),
+  });
+}
+
+function panda() {
+  const white = rgb(0xf0eeea), black = rgb(0x1e1c1e);
+  return quadAnimal({
+    density: 14, bodyY: 0.66, body: [0.74, 0.62, 1.02], head: [0.46, 0.4, 0.36], headAt: [0.82, 0.56],
+    ear: [0.12, 0.12, 0.06], earTilt: 0.2, earPaint: () => black, leg: [0.22, 0.4], legX: 0.24, legZ: 0.32,
+    coat: (p) => (p.mz > 0.12 && p.mz < 0.36 ? black : white), legPaint: () => black, eye: rgb(0xf0f0f0), eyeRow: 2, eyeInset: 1,
+    headPaint: (p) => (p.face === 'pz' && p.j >= 1 && p.j <= 3 && (p.i <= 2 || p.i >= p.W - 3) ? black : white),
+    snout: [0.18, 0.12, 0.08], snoutPaint: (p) => (p.face === 'pz' && p.j === 0 ? black : white), legSwing: 0.4,
+  });
+}
+
+function tatou() {
+  const plate = rgb(0xb88a6a), band = rgb(0x8a5a44), skin = rgb(0xd8a890);
+  return quadAnimal({
+    density: 32, bodyY: 0.22, body: [0.28, 0.24, 0.48], head: [0.14, 0.12, 0.2], headAt: [0.2, 0.24],
+    ear: [0.05, 0.07, 0.02], earTilt: 0.4, leg: [0.06, 0.12], legX: 0.1, legZ: 0.16, legPaint: () => skin,
+    coat: (p) => (p.face === 'ny' ? skin : Math.round(p.mz * 26) % 2 === 0 ? band : plate), headPaint: () => plate,
+    snout: [0.07, 0.06, 0.1], snoutPaint: () => skin, tail: [0.05, 0.26, 0.05], tailRot: -1.2, tailY: 0.2, tailPaint: () => band,
+  });
+}
+
+function dromadaire() {
+  const coat = rgb(0xc89a5e), dark = rgb(0x9a7040);
+  const fur = (p) => (vnoise(p.mx * 4, p.my * 4, p.mz * 4, 961) > 0.7 ? mul(coat, 0.94) : coat);
+  return quadAnimal({
+    density: 12, bodyY: 1.5, body: [0.6, 0.6, 1.2], head: [0.24, 0.24, 0.44], headAt: [2.16, 0.98],
+    ear: [0.05, 0.08, 0.04], earTilt: 0.5, leg: [0.16, 1.2], legX: 0.2, legZ: 0.44, coat: fur, legSwing: 0.5,
+    tail: [0.06, 0.4, 0.06], tailPaint: () => dark, eyeRow: 1,
+    extras: [
+      { name: 'hump', parent: 'body', size: [0.4, 0.34, 0.46], pivot: [0, 0.42, -0.04], paint: fur },
+      { name: 'neck', parent: 'body', size: [0.2, 0.66, 0.24], pivot: [0, 0.14, 0.56], center: [0, 0.26, 0.1], rot: [0.45, 0, 0], paint: fur },
+    ],
+  });
+}
+
+const LLAMA_COATS = { creme: 0xe4d4b0, brun: 0x8a6440, blanc: 0xf0ece4, gris: 0x9a9690 };
+function lama(key = 'creme') {
+  const coat = rgb(LLAMA_COATS[key] ?? LLAMA_COATS.creme);
+  const wool = (p) => (hash(Math.round(p.mx * 30), Math.round(p.my * 30), Math.round(p.mz * 30), 971) > 0.7 ? mul(coat, 0.9) : coat);
+  return quadAnimal({
+    density: 14, bodyY: 1.0, body: [0.5, 0.5, 0.86], head: [0.22, 0.24, 0.34], headAt: [1.86, 0.42],
+    ear: [0.06, 0.16, 0.05], earTilt: 0.05, leg: [0.14, 0.76], legX: 0.15, legZ: 0.3, coat: wool,
+    snout: [0.14, 0.12, 0.1], snoutPaint: () => mul(coat, 0.85), tail: [0.1, 0.18, 0.08],
+    extras: [{ name: 'neck', parent: 'body', size: [0.22, 0.7, 0.24], pivot: [0, 0.2, 0.36], center: [0, 0.3, 0], paint: wool }],
+  });
+}
+
+const FROG_SKINS = { vert: [0x5a9a3a, 0xc8d890], brun: [0x9a6a3a, 0xe0c890], gris: [0x8a948a, 0xe0e4d8] };
+function grenouille(key = 'vert') {
+  const [a, b] = FROG_SKINS[key] ?? FROG_SKINS.vert;
+  const skin = rgb(a), belly = rgb(b);
+  return quadAnimal({
+    density: 32, bodyY: 0.16, body: [0.3, 0.16, 0.32], head: [0.3, 0.12, 0.2], headAt: [0.24, 0.1],
+    leg: [0.07, 0.1], legX: 0.13, legZ: 0.12, legSwing: 0.9, coat: (p) => (p.face === 'ny' || p.my < 0.12 ? belly : skin),
+    headPaint: (p) => (p.y < -0.03 ? belly : skin), eye: rgb(0x1a1410), eyeRow: 0,
+    extras: [
+      { name: 'eyeL', parent: 'head', geo: 'bulb', size: [0.08, 0.06, 0.08], pivot: [0.09, 0.08, 0.06], paint: (p) => (p.face === 'pz' ? rgb(0x1a1410) : skin) },
+      { name: 'eyeR', parent: 'head', geo: 'bulb', size: [0.08, 0.06, 0.08], pivot: [-0.09, 0.08, 0.06] },
+    ],
+  });
+}
+
+const AXOLOTL_SKINS = { rose: 0xf0a8c0, sauvage: 0x7a6a4a, or: 0xf0c860, bleu: 0x6a8ad8 };
+function axolotl(key = 'rose') {
+  const skin = rgb(AXOLOTL_SKINS[key] ?? AXOLOTL_SKINS.rose), gill = mul(skin, 0.75);
+  return quadAnimal({
+    density: 32, bodyY: 0.12, body: [0.2, 0.14, 0.4], head: [0.26, 0.14, 0.18], headAt: [0.14, 0.2],
+    leg: [0.05, 0.08], legX: 0.1, legZ: 0.12, legSwing: 0.8, coat: () => skin, eyeRow: 1, eyeInset: 1,
+    tail: [0.03, 0.12, 0.32], tailY: 0.14, tailRot: 0, tailPaint: () => gill,
+    extras: [
+      { name: 'gillL', parent: 'head', geo: 'gill', size: [0.1, 0.12, 0.02], pivot: [0.15, 0.04, 0.04], center: [0.04, 0.04, 0], rot: [0, 0, -0.4], paint: () => gill },
+      { name: 'gillR', parent: 'head', geo: 'gill', size: [0.1, 0.12, 0.02], pivot: [-0.15, 0.04, 0.04], center: [-0.04, 0.04, 0], rot: [0, 0, 0.4] },
+    ],
+  });
+}
+
+function abeille() {
+  const yellow = rgb(0xf0c030), black = rgb(0x1e1a14), wing = rgb(0xdceef4);
+  return {
+    kind: 'butterfly', density: 40,
+    parts: [
+      { name: 'body', size: [0.2, 0.2, 0.28], pivot: [0, 0.22, 0], paint: (p) => (p.face === 'pz' ? (eyes(p, 1, 0, black) ?? yellow) : Math.round(p.mz * 28) % 3 === 0 ? black : yellow) },
+      { name: 'sting', parent: 'body', size: [0.03, 0.03, 0.06], pivot: [0, -0.02, -0.16], paint: () => black },
+      { name: 'antL', parent: 'body', geo: 'ant', size: [0.02, 0.08, 0.02], pivot: [0.05, 0.1, 0.12], center: [0, 0.04, 0], rot: [0.5, 0, 0], paint: () => black },
+      { name: 'antR', parent: 'body', geo: 'ant', size: [0.02, 0.08, 0.02], pivot: [-0.05, 0.1, 0.12], center: [0, 0.04, 0], rot: [0.5, 0, 0] },
+      { name: 'wingL', geo: 'wing', size: [0.16, 0.01, 0.12], pivot: [0.05, 0.33, 0], center: [0.08, 0, 0], paint: () => wing },
+      { name: 'wingR', geo: 'wing', size: [0.16, 0.01, 0.12], pivot: [-0.05, 0.33, 0], center: [-0.08, 0, 0] },
+    ],
+  };
+}
+
+function dauphin() {
+  const back = rgb(0x6a7a8a), belly = rgb(0xd8dce0), fin = rgb(0x5a6878);
+  const skin = (p) => (p.my < 0.32 ? belly : back);
+  return {
+    kind: 'fish', density: 18,
+    parts: [
+      { name: 'body', size: [0.4, 0.4, 0.9], pivot: [0, 0.4, 0], paint: skin },
+      { name: 'head', size: [0.32, 0.3, 0.24], pivot: [0, 0.4, 0.5], paint: (p) => eyes(p, 2, 0, rgb(0x141418)) ?? skin(p) },
+      { name: 'snout', parent: 'head', size: [0.12, 0.08, 0.2], pivot: [0, -0.07, 0.2], paint: () => belly },
+      { name: 'tail', size: [0.12, 0.12, 0.4], pivot: [0, 0.42, -0.45], center: [0, 0, -0.2], paint: () => back },
+      { name: 'fluke', parent: 'tail', size: [0.5, 0.04, 0.16], pivot: [0, 0, -0.4], paint: () => fin },
+      { name: 'dorsal', size: [0.04, 0.22, 0.18], pivot: [0, 0.66, -0.04], rot: [-0.4, 0, 0], paint: () => fin },
+      { name: 'finL', geo: 'fin', size: [0.22, 0.04, 0.12], pivot: [0.2, 0.28, 0.18], center: [0.1, 0, 0], paint: () => fin },
+      { name: 'finR', geo: 'fin', size: [0.22, 0.04, 0.12], pivot: [-0.2, 0.28, 0.18], center: [-0.1, 0, 0] },
+    ],
+  };
+}
+
 function joueur() {
   const skin = 0xd9a77e, jacket = rgb(0x2f8f8a), jacketDark = rgb(0x22706c), zip = rgb(0xd8d4c8);
   const jacketPaint = (p) => {
@@ -1845,6 +2034,7 @@ const DEFS = {
   lapin, chevre, renard, perroquet, tortue, poisson, calmar, chauve_souris, villageois, loup, ours_polaire,
   araignee, rampeur, slime,
   cerf, canard, herisson, papillon, moussard,
+  cheval, ane, chat, panda, tatou, dromadaire, lama, grenouille, axolotl, abeille, dauphin,
   groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
   juge, avocat, greffier, gendarme, agent_antiterroriste, citoyen, vice_de_procedure, pile_de_dossiers, boulette_papier,
 };

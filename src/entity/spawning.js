@@ -56,6 +56,9 @@ const SPAWN_GROUND = {
   canard: keys('bloc_herbe', 'sable', 'boue', 'gravier', 'argile'),
   moussard: keys('bloc_herbe', 'podzol', 'bloc_mousse', 'boue'),
   cerf: keys('bloc_herbe', 'podzol', 'herbe_enneigee'),
+  dromadaire: keys('sable', 'sable_rouge'),
+  tatou: keys('sable_rouge', 'terre_cuite', 'bloc_herbe', 'sable'),
+  grenouille: keys('bloc_herbe', 'boue', 'argile', 'sable'),
 };
 
 /** Blocs sur lesquels l'espèce peut apparaître. */
@@ -105,33 +108,33 @@ const FISH = [['poisson', 4], ['calmar', 1]];
 const HOSTILES_DEFAULT = [['zombie', 35], ['squelette', 25], ['araignee', 22], ['rampeur', 18]];
 
 export const BIOME_SPAWNS = {
-  ocean: { passive: [], water: [['poisson', 4], ['calmar', 2]] },
-  ocean_profond: { passive: [], water: [['poisson', 3], ['calmar', 3]] },
+  ocean: { passive: [], water: [['poisson', 4], ['calmar', 2], ['dauphin', 1]] },
+  ocean_profond: { passive: [], water: [['poisson', 3], ['calmar', 3], ['dauphin', 2]] },
   ocean_gele: { passive: [['ours_polaire', 3], ['lapin', 1]], water: [['poisson', 3], ['calmar', 1]] },
   plage: { passive: [['tortue', 1]], water: FISH },
-  riviere: { passive: [['canard', 1]], water: [['poisson', 1]] },
-  plaines: { passive: [...FARM, ['lapin', 1], ['papillon', 1], ['canard', 0.5], ['herisson', 0.5]] },
-  plaines_fleuries: { passive: [...FARM, ['lapin', 3], ['papillon', 4]] },
+  riviere: { passive: [['grenouille', 1], ['canard', 1]], water: [['poisson', 1]] },
+  plaines: { passive: [...FARM, ['cheval', 1], ['ane', 0.5], ['abeille', 0.5], ['lapin', 1], ['papillon', 1], ['canard', 0.5], ['herisson', 0.5]] },
+  plaines_fleuries: { passive: [...FARM, ['abeille', 3], ['cheval', 1], ['lapin', 3], ['papillon', 4]] },
   plaines_enneigees: { passive: [['lapin', 3], ['mouton', 2], ['ours_polaire', 2], ['renard', 1], ['loup', 1]] },
-  foret: { passive: [['cochon', 3], ['poulet', 2], ['vache', 2], ['loup', 2], ['mouton', 1], ['cerf', 2], ['herisson', 1]] },
+  foret: { passive: [['chat', 0.5], ['cochon', 3], ['poulet', 2], ['vache', 2], ['loup', 2], ['mouton', 1], ['cerf', 2], ['herisson', 1]] },
   foret_bouleaux: { passive: [['cochon', 2], ['poulet', 2], ['vache', 2], ['mouton', 2], ['lapin', 1], ['cerf', 2], ['herisson', 1]] },
   foret_sombre: {
     passive: [['cochon', 2], ['vache', 1], ['loup', 1], ['moussard', 2]],
     hostile: [['zombie', 30], ['squelette', 25], ['araignee', 30], ['rampeur', 15]],
   },
-  bosquet_cerisiers: { passive: [['mouton', 3], ['lapin', 3], ['cochon', 2], ['poulet', 1], ['papillon', 3], ['cerf', 1]] },
+  bosquet_cerisiers: { passive: [['abeille', 2], ['mouton', 3], ['lapin', 3], ['cochon', 2], ['poulet', 1], ['papillon', 3], ['cerf', 1]] },
   taiga: { passive: [['renard', 3], ['loup', 3], ['lapin', 2], ['mouton', 1], ['cerf', 2], ['moussard', 0.5]] },
   taiga_enneigee: { passive: [['renard', 3], ['loup', 2], ['lapin', 3]] },
-  jungle: { passive: [['perroquet', 4], ['cochon', 2], ['poulet', 2], ['papillon', 2], ['moussard', 1]] },
-  savane: { passive: [['vache', 3], ['mouton', 2], ['poulet', 1], ['cochon', 1]] },
-  desert: { passive: [['lapin', 1]] },
-  badlands: { passive: [['lapin', 1]] },
-  marais: { passive: [['cochon', 1], ['poulet', 1], ['vache', 1], ['canard', 3], ['moussard', 1]], water: [['poisson', 1]], slimes: true },
+  jungle: { passive: [['panda', 2], ['chat', 1], ['perroquet', 4], ['cochon', 2], ['poulet', 2], ['papillon', 2], ['moussard', 1]] },
+  savane: { passive: [['cheval', 2], ['ane', 1], ['lama', 1], ['tatou', 2], ['vache', 3], ['mouton', 2], ['poulet', 1], ['cochon', 1]] },
+  desert: { passive: [['dromadaire', 2], ['lapin', 1]] },
+  badlands: { passive: [['tatou', 2], ['lapin', 1]] },
+  marais: { passive: [['grenouille', 3], ['cochon', 1], ['poulet', 1], ['vache', 1], ['canard', 3], ['moussard', 1]], water: [['poisson', 1]], slimes: true },
   champs_champignons: { passive: [['vache', 1]], hostile: [] },
-  prairie_alpine: { passive: [['lapin', 3], ['mouton', 3], ['chevre', 2], ['vache', 1], ['papillon', 2], ['cerf', 1]] },
-  montagnes: { passive: [['chevre', 4], ['mouton', 2], ['vache', 1]] },
+  prairie_alpine: { passive: [['lama', 1], ['cheval', 1], ['lapin', 3], ['mouton', 3], ['chevre', 2], ['vache', 1], ['papillon', 2], ['cerf', 1]] },
+  montagnes: { passive: [['lama', 2], ['chevre', 4], ['mouton', 2], ['vache', 1]] },
   pics_enneiges: { passive: [['chevre', 4], ['lapin', 1], ['ours_polaire', 1]] },
-  grottes_luxuriantes: { passive: [], water: [['poisson', 1]] },
+  grottes_luxuriantes: { passive: [], water: [['poisson', 1], ['axolotl', 3]] },
   grottes_concretions: { passive: [] },
 };
 /** Repli pour un biome inconnu (ajouté plus tard par le générateur) : animaux de ferme, eaux poissonneuses. */

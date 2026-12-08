@@ -70,8 +70,23 @@ export const SPECIES = {
   // Moussard (créature inventée) : petite souche moussue qui marche, aux yeux de luciole. Paisible ;
   // la poudre d'os la fait se reproduire. Elle lâche de la mousse.
   moussard: { hp: 12, width: 0.6, height: 0.85, speed: 0.8, runSpeed: 2.2, eye: 0.6, food: 'poudre_os', babyChance: 0.2 },
+  // Faune réelle (chantier « créatures ») : animaux de ferme, de compagnie et sauvages.
+  cheval: { hp: 22, width: 1.3, height: 1.6, speed: 1.8, runSpeed: 5.5, eye: 1.5, grazes: true, food: 'pomme', safeFall: 4 },
+  ane: { hp: 18, width: 1.2, height: 1.4, speed: 1.5, runSpeed: 4.4, eye: 1.3, grazes: true, food: 'carotte' },
+  chat: { hp: 10, width: 0.5, height: 0.6, speed: 1.4, runSpeed: 4.6, eye: 0.45, shy: 4, food: 'morue_crue', safeFall: 8 },
+  panda: { hp: 20, width: 1.2, height: 1.2, speed: 0.8, runSpeed: 2.2, eye: 0.9, food: 'canne_a_sucre', babyChance: 0.2 },
+  tatou: { hp: 12, width: 0.6, height: 0.5, speed: 1.0, runSpeed: 2.6, eye: 0.3, shy: 6, food: 'oeil_araignee' },
+  dromadaire: { hp: 32, width: 1.6, height: 2.3, speed: 1.3, runSpeed: 3.6, eye: 2.1, food: 'cactus', safeFall: 4 },
+  lama: { hp: 20, width: 0.9, height: 1.9, speed: 1.3, runSpeed: 3.6, eye: 1.8, food: 'botte_foin', safeFall: 4 },
+  grenouille: { hp: 8, width: 0.5, height: 0.4, speed: 0.9, runSpeed: 2.4, eye: 0.3, hops: true, amphibious: true, swimSpeed: 2.0, food: 'boule_slime', safeFall: 6 },
+  abeille: {
+    hp: 10, width: 0.4, height: 0.4, speed: 1.0, runSpeed: 2.6, eye: 0.25, flutters: true, flutterChance: 0.08,
+    flySpeed: 2.4, slowFall: true, safeFall: Infinity, food: 'coquelicot',
+  },
   // --- Aquatiques et ambiantes ----------------------------------------------------------------
   poisson: { hp: 3, width: 0.4, height: 0.3, speed: 1.2, runSpeed: 3.2, eye: 0.15, swims: true, category: 'water' },
+  dauphin: { hp: 10, width: 0.9, height: 0.6, speed: 2.4, runSpeed: 5.0, eye: 0.4, swims: true, category: 'water' },
+  axolotl: { hp: 14, width: 0.6, height: 0.4, speed: 1.0, runSpeed: 2.6, eye: 0.2, swims: true, category: 'water' },
   calmar: { hp: 10, width: 0.7, height: 0.7, speed: 0.8, runSpeed: 2.4, eye: 0.35, swims: true, category: 'water' },
   chauve_souris: { hp: 6, width: 0.4, height: 0.5, speed: 2.2, runSpeed: 3.5, eye: 0.3, flies: true, flySpeed: 2.6, category: 'ambient' },
   // --- Neutres ---------------------------------------------------------------------------------
@@ -201,6 +216,11 @@ export const VARIANTS = {
   papillon: [['monarque', 0.3], ['azur', 0.25], ['citron', 0.25], ['nacre', 0.2]],
   // Slimes en brioches vapeur kawaii : cinq pâtes pastel et une rare arc-en-ciel.
   slime: [['menthe', 0.19], ['ciel', 0.19], ['lilas', 0.19], ['rose', 0.19], ['fraise', 0.19], ['arc_en_ciel', 0.05]],
+  cheval: [['bai', 0.3], ['alezan', 0.25], ['gris', 0.2], ['noir', 0.15], ['blanc', 0.1]],
+  chat: [['tigre', 0.4], ['roux', 0.25], ['noir', 0.2], ['siamois', 0.15]],
+  lama: [['creme', 0.35], ['brun', 0.3], ['blanc', 0.2], ['gris', 0.15]],
+  grenouille: [['vert', 0.5], ['brun', 0.3], ['gris', 0.2]],
+  axolotl: [['rose', 0.4], ['sauvage', 0.3], ['or', 0.25], ['bleu', 0.05]],
   villageois: [['fermier', 0.4], ['forgeron', 0.3], ['erudit', 0.3]],
   // Foule d'Élise : huit tenues (et autant d'allures).
   citoyen: [

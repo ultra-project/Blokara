@@ -182,6 +182,25 @@ Code : `src/gameplay/blocs.js` (hache, patine, coraux, éponge) ; tests : `tests
 
 Données : `src/data/items.json`, `src/data/recipes-objets.json` ; tests : `tests/objets.test.js`.
 
+## Faune réelle
+
+11 animaux de plus, chacun avec son modèle en boîtes peint par code, ses robes, son butin, son œuf et ses biomes :
+
+| Créature | Où | Détail |
+| --- | --- | --- |
+| Cheval (5 robes), âne | Plaines, savane, prairie alpine | Broutent ; pomme / carotte pour l'élevage |
+| Chat (4 robes) | Forêts, jungle | Farouche ; morue crue |
+| Panda | Jungle | Canne à sucre |
+| Tatou | Savane, badlands | Lâche des écailles de tatou |
+| Dromadaire | Désert | Cactus |
+| Lama (4 robes) | Savane, montagnes | Botte de foin |
+| Grenouille (3 couleurs) | Marais, rivières | Avance par bonds, nage |
+| Abeille | Plaines fleuries, cerisiers | Vole ; lâche parfois une alvéole de miel |
+| Dauphin | Océans | Nage vite |
+| Axolotl (4 couleurs) | Grottes luxuriantes | Dans l'eau |
+
+Code : `src/entity/species.js`, `src/entity/models.js` (gabarit `quadAnimal`) ; tests : `tests/faune.test.js`.
+
 ## Architecture
 
 ```

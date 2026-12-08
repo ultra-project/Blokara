@@ -858,5 +858,17 @@
  "item.boussole": "Compass",
  "item.montre": "Clock",
  "item.longue_vue": "Spyglass",
- "item.bouclier": "Shield"
+ "item.bouclier": "Shield",
+ "mob.cheval": "Horse",
+ "mob.ane": "Donkey",
+ "mob.chat": "Cat",
+ "mob.panda": "Panda",
+ "mob.tatou": "Armadillo",
+ "mob.dromadaire": "Dromedary",
+ "mob.lama": "Llama",
+ "mob.grenouille": "Frog",
+ "mob.abeille": "Bee",
+ "mob.dauphin": "Dolphin",
+ "mob.axolotl": "Axolotl",
+ "item.ecaille_tatou": "Armadillo scute"
 }

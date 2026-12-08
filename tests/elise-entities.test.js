@@ -87,7 +87,7 @@ test('Élise : chaque créature s\'instancie, avec un modèle animable et un nom
   const expected = ['juge', 'avocat', 'greffier', 'gendarme', 'agent_antiterroriste', 'citoyen', 'vice_de_procedure', 'pile_de_dossiers'];
   assert.deepEqual([...ELISE_TYPES].sort(), [...expected].sort());
   assert.ok(ELISE_TYPES.length >= 7);
-  assert.equal(SURFACE_TYPES.length, 25, 'la surface garde ses 25 créatures');
+  assert.equal(SURFACE_TYPES.length, 36, 'la surface garde ses 36 créatures');
   assert.ok(ELISE_TYPES.every((t) => !NETHER_TYPES.includes(t) && !SURFACE_TYPES.includes(t)));
   const hp = { juge: 20, avocat: 16, greffier: 14, gendarme: 26, agent_antiterroriste: 40, citoyen: 16, vice_de_procedure: 8, pile_de_dossiers: 30 };
   const { entities } = makeManager(makeWorld(), { mode: 'creatif' });
