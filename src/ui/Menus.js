@@ -3,6 +3,7 @@
 import { icon, decorate } from './icons.js';
 import { formatDuration, formatDistance } from './Stats.js';
 import { clockText } from './Hud.js';
+import { skyState } from './SkyClock.js';
 import { keybinds } from '../input/keybinds.js';
 
 export const SPLASHES = [
@@ -323,9 +324,11 @@ export function pauseInfoHtml({ worldName, dimension, cycle, dayLength, fixedDay
   const frac = cycle.dayFraction;
   const day = Math.floor(cycle.time / dayLength) + 1;
   const p = player.position;
-  const night = frac < 0.25 || frac > 0.75;
-  return `<div class="mini-map"><div class="day-dial"><i style="transform:rotate(${frac * 360 + 180}deg)"></i></div>
-      <div class="day-label"><b>Jour ${day}</b><small>${fixedDay ? 'Plein jour éternel' : `${clockText(frac)} · ${night ? 'nuit' : 'jour'}`}</small></div></div>
+  const sky = skyState(fixedDay ? 0.5 : frac);
+  return `<div class="sky-row"><div class="sky sky-card" data-body="${sky.body}" style="--sky-top:${sky.top};--sky-bottom:${sky.bottom};--body-x:${sky.x}%;--body-y:${sky.y}%;--stars:${sky.stars.toFixed(2)};--glow:${sky.glow.toFixed(2)}">
+      <span class="sky-stars"></span><span class="sky-glow"></span><span class="sky-arc"></span><span class="sky-body"></span><span class="sky-hills"></span>
+</div>
+      <span class="sky-label"><b>Jour ${day}</b><small>${fixedDay ? 'Plein jour éternel' : `${clockText(frac)}`}</small><em>${fixedDay ? '' : sky.period}</em></span></div>
     <dl class="stat-list">
       <dt>Monde</dt><dd>${escapeHtml(worldName)}</dd>
       <dt>Dimension</dt><dd>${escapeHtml(dimension.name)}</dd>

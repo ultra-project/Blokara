@@ -5,6 +5,7 @@ import { slotInner, itemName } from './InventoryScreen.js';
 import { MAX_HEALTH, MAX_HUNGER, MAX_AIR } from '../player/Vitals.js';
 import { iconURL } from '../items/icons.js';
 import { icon } from './icons.js';
+import { applySky, skyState } from './SkyClock.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -47,7 +48,7 @@ export class Hud {
     this.vignetteEl = $('vignette');
     this.chargeEl = $('attack-charge');
     this.timeEl = $('hud-time');
-    this.clockHand = document.querySelector('#hud-clock .clock-hand');
+    this.skyEl = $('hud-clock');
     this.coordsEl = $('hud-coords');
     this.fpsEl = $('hud-fps');
     this.compassStrip = document.querySelector('#compass .compass-strip');
@@ -140,9 +141,9 @@ export class Hud {
     // Horloge : aiguille sur un cadran jour / nuit, texte « Jour 3 · 14:20 ».
     const frac = ctx.fixedTime ?? ctx.cycle.dayFraction;
     const day = Math.floor(ctx.cycle.time / ctx.dayLength) + 1;
-    const text = `Jour ${day} · ${ctx.fixedTime !== undefined ? '—' : clockText(frac)}`;
+    const text = ctx.fixedTime !== undefined ? `Jour ${day} · plein jour` : `Jour ${day} · ${clockText(frac)} · ${skyState(frac).period}`;
     if (text !== this.lastTime) { this.lastTime = text; this.timeEl.textContent = text; }
-    this.clockHand.style.transform = `rotate(${frac * 360 + 180}deg)`;
+    if (Math.abs(frac - (this.lastSky ?? -1)) > 0.002) { this.lastSky = frac; applySky(this.skyEl, frac); }
     if (this.settings.showCoords) {
       const pos = p.position;
       const c = `${Math.floor(pos.x)} ${Math.floor(pos.y)} ${Math.floor(pos.z)}`;
