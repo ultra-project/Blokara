@@ -1,6 +1,8 @@
 import * as THREE from 'three';
 import { World } from './world/World.js';
 import { Player } from './player/Player.js';
+import { PlayerView } from './player/PlayerView.js';
+import { keybinds } from './input/keybinds.js';
 import { CHUNK_SIZE, DEFAULT_RENDER_DISTANCE, SEA_LEVEL } from './world/constants.js';
 import { Sky } from './render/Sky.js';
 import { Clouds } from './render/Clouds.js';
@@ -105,6 +107,8 @@ const postfx = new PostFX(renderer, scene, camera);
 const world = new World(scene, { seed, renderDistance, storage: chunkStorage, savedChunks: dimChunks, dimension: dimensionId });
 const player = new Player(camera, world, renderer.domElement);
 scene.add(player.highlight, player.crack);
+// Vues (1re personne, 3e personne de dos et de face), main à l'écran, champ de vision du sprint.
+const view = new PlayerView({ renderer, scene, camera, player, world, cycle });
 if (meta?.player) player.restore(meta.player);
 else {
   const s = findSpawn(world.generator);
@@ -366,8 +370,7 @@ const chat = new Chat(() => ({ player, world, cycle, entities, seed, DAY_LENGTH,
 chat.onClose = () => { if (!player.dead && !screen.isOpen) player.lock(); };
 const options = new Options({
   apply: (o) => {
-    camera.fov = o.fov;
-    camera.updateProjectionMatrix();
+    view.setBaseFov(o.fov);
     player.sensitivity = o.sensitivity;
     player.invertY = !!o.invertY;
     document.documentElement.style.setProperty('--ui-scale', o.uiScale ?? 1);
@@ -395,6 +398,11 @@ document.getElementById('quit-btn').addEventListener('click', () => quitToTitle(
 document.addEventListener('keydown', (e) => {
   if (e.code === 'F1') { e.preventDefault(); document.body.classList.toggle('no-hud'); }
   if (e.code === 'F3') { e.preventDefault(); hud.toggleDebug(); }
+  if (keybinds.matches('perspective', e.code) && player.locked && !player.dead) {
+    e.preventDefault(); // F5 recharge la page sinon
+    hud.toast(view.cycle(), 'info', 'eye');
+    return;
+  }
   if (e.target instanceof HTMLInputElement && e.code !== 'Escape') return; // saisie dans un champ (recherche, seed)
   if ((e.code === 'KeyT' || e.code === 'Slash' || e.key === '/') && player.locked && !player.dead) {
     e.preventDefault();
@@ -422,6 +430,7 @@ window.addEventListener('resize', () => {
   camera.updateProjectionMatrix();
   renderer.setSize(window.innerWidth, window.innerHeight);
   postfx.setSize(window.innerWidth, window.innerHeight);
+  view.resize(window.innerWidth, window.innerHeight);
 });
 
 // --- Sauvegarde --------------------------------------------------------------
@@ -516,6 +525,7 @@ function frame() {
   } else {
     player.update(dt);
   }
+  view.update(dt, elapsed);
   blockEntities.tick(dt);
   // Pendant un chargement (écran titre ou arrivée dans une dimension), les workers sont relancés
   // dès qu'ils rendent un résultat, sans attendre l'image suivante.
@@ -579,6 +589,7 @@ function frame() {
   if (!loading || elapsed - lastLoadingRender >= 0.5) {
     lastLoadingRender = elapsed;
     postfx.render(elapsed, player.headInWater || player.headInLava);
+    view.renderHand(readyTime !== null && !title.isOpen && !document.body.classList.contains('no-hud'));
   }
   hud.updateDebug(debugLines());
   requestAnimationFrame(frame);
@@ -654,4 +665,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel };
+window.blokara = { view, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel };

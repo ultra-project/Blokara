@@ -48,6 +48,33 @@ test('vitesses : marche 4,3 · sprint 5,6 · accroupi 1,3 m/s', () => {
   assert.ok(Math.abs(speed(platform(), ['KeyW', 'ShiftLeft']) - 1.3) < 0.05);
 });
 
+test('sprint : Ctrl maintenu en avançant, même pressé avant d\'avancer', () => {
+  // Ctrl seul (sans avancer) ne lance pas le sprint, mais il démarre dès qu'on avance.
+  const p = platform();
+  p.keys = new Set(['ControlLeft']);
+  p.step(0.05);
+  assert.equal(p.sprinting, false);
+  assert.ok(Math.abs(speed(p, ['ControlLeft', 'KeyW']) - 5.6) < 0.05);
+  // On lâche Ctrl en avançant : le sprint continue ; on s'arrête : il se coupe.
+  assert.ok(Math.abs(speed(p, ['KeyW']) - 5.6) < 0.05);
+  p.keys = new Set(); p.step(0.05);
+  assert.equal(p.sprinting, false);
+  // Affamé : pas de sprint en Survie.
+  const h = platform(); h.vitals.hunger = 4;
+  assert.ok(Math.abs(speed(h, ['ControlLeft', 'KeyW']) - 4.3) < 0.05);
+});
+
+test('regard : lookDir suit yaw et pitch sans dépendre de la caméra', () => {
+  const p = platform();
+  p.yaw = Math.PI / 2; p.pitch = 0;
+  const d = p.lookDir;
+  assert.ok(Math.abs(d.x + 1) < 1e-9 && Math.abs(d.y) < 1e-9 && Math.abs(d.z) < 1e-9, 'yaw π/2 : vers −X');
+  p.pitch = Math.PI / 4;
+  assert.ok(p.lookDir.y > 0.7, 'pitch positif : vers le haut');
+  p.step(0.05);
+  assert.ok(Math.abs(p.eye.y - p.position.y - p.eyeHeight) < 1e-9, 'yeux à 1,62 au-dessus des pieds');
+});
+
 test('saut : environ 1,25 bloc, jamais 2', () => {
   const p = platform();
   p.keys = new Set(['Space']);
@@ -85,4 +112,15 @@ test('collision avec un mur : le joueur s\'arrête contre le bloc', () => {
   p.keys = new Set(['KeyW']); // yaw 0 -> vers -Z
   for (let i = 0; i < 60; i++) p.step(0.05);
   assert.ok(Math.abs(p.position.z - (-2 + 0.3)) < 0.01, `z = ${p.position.z}`);
+});
+
+test('modèle du joueur (3e personne) : construit et animé sans erreur', async () => {
+  const { buildModel, animateModel, disposeModel } = await import('../src/entity/models.js');
+  const m = buildModel('joueur');
+  for (const s of [0, 0.5, 1]) {
+    animateModel(m, { walk: s * 3, amount: s, headYaw: 0.3, headPitch: -0.2, time: s, attack: s, sneak: s, holding: true, eat: 0 });
+  }
+  for (const part of ['head', 'torso', 'armL', 'armR', 'legL', 'legR']) assert.ok(m.parts[part], part);
+  assert.ok(m.parts.armR.rotation.x !== 0, 'le bras droit bouge');
+  disposeModel(m);
 });
