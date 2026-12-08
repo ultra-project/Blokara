@@ -1670,6 +1670,85 @@
     "shape": "book",
     "color": "#d8b86a"
    }
+  },
+  {
+   "key": "baies_sauvages",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "berries",
+    "color": "#d4283c"
+   },
+   "food": {
+    "hunger": 2,
+    "saturation": 0.4
+   },
+   "plants": "buisson_baies"
+  },
+  {
+   "key": "tarte_baies",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "pie",
+    "color": "#c0303c"
+   },
+   "food": {
+    "hunger": 8,
+    "saturation": 6
+   }
+  },
+  {
+   "key": "venaison_crue",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "meat",
+    "color": "#c8524a"
+   },
+   "food": {
+    "hunger": 3,
+    "saturation": 1.8
+   }
+  },
+  {
+   "key": "venaison_cuite",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "meat",
+    "color": "#8a4a2a"
+   },
+   "food": {
+    "hunger": 8,
+    "saturation": 12
+   }
+  },
+  {
+   "key": "canard_cru",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "drumstick",
+    "color": "#e8b0a0"
+   },
+   "food": {
+    "hunger": 2,
+    "saturation": 1.2
+   }
+  },
+  {
+   "key": "canard_cuit",
+   "kind": "food",
+   "stack": 64,
+   "icon": {
+    "shape": "drumstick",
+    "color": "#c07a3a"
+   },
+   "food": {
+    "hunger": 6,
+    "saturation": 7.2
+   }
   }
  ]
 }

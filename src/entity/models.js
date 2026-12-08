@@ -1604,10 +1604,183 @@ function boulette_papier() {
   };
 }
 
+// --- Faune « nature » : cerf, canard, hérisson, papillon, moussard -----------------------------
+
+function cerf() {
+  const coat = rgb(0x9a6640), dark = rgb(0x6e4428), belly = rgb(0xe8dcc4), white = rgb(0xf4efe6), black = rgb(0x1c1614);
+  const antler = rgb(0xd8c8a4);
+  const fur = (p) => {
+    if (p.my < 0.82 && p.face !== 'py') return mix(coat, belly, 0.75);            // ventre clair
+    if (Math.abs(p.mx) < 0.05 && p.my > 1.15) return dark;                         // raie du dos
+    return vnoise(p.mx * 6, p.my * 6, p.mz * 6, 901) > 0.66 ? mul(coat, 0.9) : coat;
+  };
+  const legSpec = { size: [0.11, 0.72, 0.11], center: [0, -0.36, 0], paint: (p) => (p.y < -0.32 ? black : p.y < -0.2 ? dark : coat) };
+  const tine = (p) => mul(antler, 0.85 + 0.25 * ((Math.round(p.my * 40) % 2)));
+  return {
+    kind: 'quad', density: 16, legSwing: 0.65,
+    parts: [
+      { name: 'body', size: [0.46, 0.46, 0.96], pivot: [0, 0.98, 0], paint: fur },
+      { name: 'neck', parent: 'body', size: [0.22, 0.42, 0.24], pivot: [0, 0.22, 0.4], center: [0, 0.14, 0.04], rot: [0.5, 0, 0], paint: fur },
+      {
+        name: 'head', size: [0.24, 0.26, 0.3], pivot: [0, 1.42, 0.6], center: [0, 0.02, 0.1],
+        paint: (p) => eyes(p, 1, 0, black) ?? coat,
+      },
+      { name: 'snout', parent: 'head', size: [0.16, 0.14, 0.16], pivot: [0, -0.05, 0.3], paint: (p) => (p.face === 'pz' && p.j <= 1 ? black : p.y < -0.02 ? belly : coat) },
+      { name: 'earL', parent: 'head', geo: 'ear', size: [0.16, 0.08, 0.04], pivot: [0.12, 0.1, 0.0], center: [0.08, 0, 0], rot: [0, 0, 0.35], paint: (p) => (p.face === 'pz' ? belly : coat) },
+      { name: 'earR', parent: 'head', geo: 'ear', size: [0.16, 0.08, 0.04], pivot: [-0.12, 0.1, 0.0], center: [-0.08, 0, 0], rot: [0, 0, -0.35] },
+      // Bois : merrain incliné vers l'arrière, deux andouillers vers l'avant.
+      { name: 'antlerL', parent: 'head', geo: 'antler', size: [0.05, 0.36, 0.05], pivot: [0.07, 0.12, 0.02], center: [0, 0.18, 0], rot: [-0.35, 0, -0.35], paint: tine },
+      { name: 'antlerR', parent: 'head', geo: 'antler', size: [0.05, 0.36, 0.05], pivot: [-0.07, 0.12, 0.02], center: [0, 0.18, 0], rot: [-0.35, 0, 0.35] },
+      { name: 'tineL1', parent: 'antlerL', geo: 'tine', size: [0.04, 0.16, 0.04], pivot: [0, 0.14, 0], center: [0, 0.08, 0], rot: [0.9, 0, 0], paint: tine },
+      { name: 'tineR1', parent: 'antlerR', geo: 'tine', size: [0.04, 0.16, 0.04], pivot: [0, 0.14, 0], center: [0, 0.08, 0], rot: [0.9, 0, 0] },
+      { name: 'tineL2', parent: 'antlerL', geo: 'tine', size: [0.04, 0.16, 0.04], pivot: [0, 0.3, 0], center: [0, 0.08, 0], rot: [0.7, 0, -0.3] },
+      { name: 'tineR2', parent: 'antlerR', geo: 'tine', size: [0.04, 0.16, 0.04], pivot: [0, 0.3, 0], center: [0, 0.08, 0], rot: [0.7, 0, 0.3] },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.14, 0.76, 0.36] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.14, 0.76, 0.36] },
+      { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.14, 0.76, -0.36] },
+      { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.14, 0.76, -0.36] },
+      { name: 'tail', size: [0.12, 0.14, 0.06], pivot: [0, 1.14, -0.48], center: [0, -0.05, 0], rot: [0.4, 0, 0], paint: (p) => (p.face === 'nz' ? white : coat) },
+    ],
+  };
+}
+
+const DUCK_PLUMES = {
+  colvert: { head: 0x2a6a3a, body: 0xb8b0a0, back: 0x7a6a58, chest: 0x7a4a30, collar: true },
+  cane: { head: 0x8a6a48, body: 0x9a7a58, back: 0x6a5038, chest: 0x8a6a48, collar: false },
+  blanc: { head: 0xf2f0ea, body: 0xf4f2ec, back: 0xe4e0d6, chest: 0xf4f2ec, collar: false },
+};
+
+function canard(key = 'colvert') {
+  const c = DUCK_PLUMES[key] ?? DUCK_PLUMES.colvert;
+  const head = rgb(c.head), body = rgb(c.body), back = rgb(c.back), chest = rgb(c.chest);
+  const bill = key === 'colvert' ? rgb(0xd8c040) : rgb(0xe8902a), foot = rgb(0xec8a2a), speculum = rgb(0x3a5ac8);
+  const feathers = (p) => {
+    if (p.mz > 0.12 && p.face !== 'py') return chest;
+    if (p.face === 'py') return back;
+    return key === 'cane' && hash(Math.round(p.mx * 30), Math.round(p.my * 30), Math.round(p.mz * 30), 911) < 0.3 ? mul(body, 0.75) : body;
+  };
+  const legSpec = { size: [0.05, 0.14, 0.05], center: [0, -0.07, 0], paint: () => foot };
+  return {
+    kind: 'bird', density: 28, legSwing: 0.8,
+    parts: [
+      { name: 'body', size: [0.32, 0.24, 0.48], pivot: [0, 0.27, 0], paint: feathers },
+      {
+        name: 'head', size: [0.18, 0.2, 0.2], pivot: [0, 0.38, 0.2], center: [0, 0.12, 0.04],
+        paint: (p) => {
+          if ((p.face === 'px' || p.face === 'nx') && p.j === 2 && p.z > 0.02 && p.z < 0.08) return rgb(0x0c0a08);
+          if (c.collar && p.y < -0.07) return rgb(0xf4f2ec);
+          return head;
+        },
+      },
+      { name: 'beak', parent: 'head', size: [0.12, 0.05, 0.14], pivot: [0, 0.06, 0.2], paint: () => bill },
+      { name: 'wingL', geo: 'wing', size: [0.04, 0.16, 0.34], pivot: [0.17, 0.36, -0.02], center: [0, -0.08, 0], paint: (p) => (p.z < -0.06 && p.z > -0.12 ? speculum : back) },
+      { name: 'wingR', geo: 'wing', size: [0.04, 0.16, 0.34], pivot: [-0.17, 0.36, -0.02], center: [0, -0.08, 0] },
+      { name: 'tail', size: [0.18, 0.08, 0.1], pivot: [0, 0.33, -0.24], center: [0, 0.02, -0.03], rot: [-0.5, 0, 0], paint: () => (key === 'colvert' ? rgb(0x1a1a1a) : back) },
+      { ...legSpec, name: 'legL', geo: 'leg', pivot: [0.08, 0.14, 0.02] },
+      { ...legSpec, name: 'legR', geo: 'leg', pivot: [-0.08, 0.14, 0.02] },
+      { name: 'footL', parent: 'legL', geo: 'foot', size: [0.12, 0.025, 0.12], pivot: [0, -0.13, 0.04], paint: () => foot },
+      { name: 'footR', parent: 'legR', geo: 'foot', size: [0.12, 0.025, 0.12], pivot: [0, -0.13, 0.04] },
+    ],
+  };
+}
+
+function herisson() {
+  const spine = rgb(0x5a4430), tip = rgb(0xe6dcc6), face = rgb(0xc8a880), belly = rgb(0xd8c4a4), black = rgb(0x141010);
+  const quills = (p) => {
+    if (p.face === 'ny') return belly;
+    const h = hash(Math.round(p.mx * 40), Math.round(p.my * 40), Math.round(p.mz * 40), 921);
+    return h > 0.55 ? tip : h > 0.2 ? spine : mul(spine, 0.7);
+  };
+  const legSpec = { size: [0.06, 0.08, 0.06], center: [0, -0.04, 0], paint: () => mul(face, 0.7) };
+  return {
+    kind: 'quad', density: 40, legSwing: 0.8,
+    parts: [
+      { name: 'body', size: [0.36, 0.24, 0.44], pivot: [0, 0.2, -0.02], paint: quills },
+      { name: 'crest', parent: 'body', size: [0.28, 0.06, 0.36], pivot: [0, 0.14, 0], paint: quills },
+      {
+        name: 'head', size: [0.2, 0.16, 0.16], pivot: [0, 0.16, 0.2], center: [0, 0, 0.06],
+        paint: (p) => eyes(p, 1, 2, black) ?? (p.face === 'py' || p.z < -0.04 ? quills(p) : face),
+      },
+      { name: 'snout', parent: 'head', size: [0.08, 0.07, 0.09], pivot: [0, -0.03, 0.17], paint: (p) => (p.face === 'pz' && p.j === 0 ? black : face) },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.11, 0.08, 0.12] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.11, 0.08, 0.12] },
+      { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.11, 0.08, -0.14] },
+      { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.11, 0.08, -0.14] },
+    ],
+  };
+}
+
+const BUTTERFLY_WINGS = {
+  monarque: [0xe8781a, 0x1a1410, 0xf4f0e8],
+  azur: [0x4a8ae8, 0x1c2a58, 0xd8ecff],
+  citron: [0xf2dc48, 0x8a7a20, 0xfffbe0],
+  nacre: [0xf4eef0, 0xc87aa8, 0xffffff],
+};
+
+function papillon(key = 'monarque') {
+  const [main, vein, spot] = (BUTTERFLY_WINGS[key] ?? BUTTERFLY_WINGS.monarque).map(rgb);
+  const wing = (p) => {
+    const ax = Math.abs(p.mx);
+    if (ax > 0.2 || Math.abs(p.mz) > 0.11) return vein;                                    // liseré
+    if ((ax > 0.15 && hash(Math.round(p.mx * 60), 0, Math.round(p.mz * 60), 931) > 0.6)) return spot; // points du bord
+    if (Math.abs(ax - 0.1) < 0.012 || Math.abs(p.mz) < 0.01) return vein;                 // nervures
+    return main;
+  };
+  const body = rgb(0x221a14);
+  return {
+    kind: 'butterfly', density: 64,
+    parts: [
+      { name: 'body', size: [0.04, 0.04, 0.18], pivot: [0, 0.12, 0], paint: () => body },
+      { name: 'head', size: [0.05, 0.05, 0.05], pivot: [0, 0.13, 0.1], paint: () => body },
+      { name: 'antL', parent: 'head', geo: 'ant', size: [0.01, 0.01, 0.1], pivot: [0.015, 0.02, 0.02], center: [0, 0, 0.05], rot: [-0.6, 0.3, 0], paint: () => body },
+      { name: 'antR', parent: 'head', geo: 'ant', size: [0.01, 0.01, 0.1], pivot: [-0.015, 0.02, 0.02], center: [0, 0, 0.05], rot: [-0.6, -0.3, 0] },
+      { name: 'wingL', size: [0.22, 0.01, 0.24], pivot: [0.02, 0.13, 0], center: [0.11, 0, 0], paint: wing },
+      { name: 'wingR', size: [0.22, 0.01, 0.24], pivot: [-0.02, 0.13, 0], center: [-0.11, 0, 0], paint: wing },
+    ],
+  };
+}
+
+function moussard() {
+  const bark = rgb(0x5a3e28), barkD = rgb(0x3e2a1a), ring = rgb(0xc8a070), moss = rgb(0x5e9a34), mossL = rgb(0x86c04a);
+  const glow = [220, 255, 150, 1];
+  const trunk = (p) => {
+    if (p.face === 'py') return vnoise(p.mx * 10, 0, p.mz * 10, 941) > 0.3 ? (vnoise(p.mx * 20, 3, p.mz * 20, 942) > 0.6 ? mossL : moss) : ring;
+    // Mousse qui coule sur les flancs, écorce à sillons.
+    if (p.my > 0.62 - vnoise(p.mx * 9, 0, p.mz * 9, 943) * 0.25) return vnoise(p.mx * 20, p.my * 20, p.mz * 20, 944) > 0.55 ? mossL : moss;
+    return Math.round((p.mx + p.mz) * 30) % 3 === 0 ? barkD : bark;
+  };
+  const face = (p) => {
+    if (p.face === 'pz') {
+      // Deux yeux de luciole et une bouche en creux.
+      if (p.j === 3 && (p.i === 2 || p.i === 3 || p.i === p.W - 3 || p.i === p.W - 4)) return glow;
+      if (p.j === 4 && (p.i === 2 || p.i === 3 || p.i === p.W - 3 || p.i === p.W - 4)) return [160, 230, 110, 1];
+      if (p.j === 7 && p.i > 3 && p.i < p.W - 4) return barkD;
+    }
+    return trunk(p);
+  };
+  const root = (p) => (p.y < -0.06 ? barkD : bark);
+  const legSpec = { size: [0.12, 0.22, 0.12], center: [0, -0.11, 0], paint: root };
+  return {
+    kind: 'quad', density: 20, legSwing: 0.5,
+    parts: [
+      { name: 'body', size: [0.5, 0.48, 0.5], pivot: [0, 0.44, 0], paint: face },
+      { name: 'lid', size: [0.56, 0.1, 0.56], pivot: [0, 0.7, 0], paint: (p) => (p.face === 'ny' ? bark : trunk({ ...p, face: 'py' })) },
+      { name: 'stipe', parent: 'lid', size: [0.06, 0.12, 0.06], pivot: [0.12, 0.1, -0.1], center: [0, 0.06, 0], paint: () => rgb(0xe8dcc8) },
+      { name: 'cap', parent: 'stipe', size: [0.18, 0.08, 0.18], pivot: [0, 0.14, 0], paint: (p) => (p.face === 'ny' ? rgb(0xe0c8b0) : hash(p.i, p.j, 0, 945) > 0.8 ? rgb(0xf4ece0) : rgb(0xc8462a)) },
+      { name: 'sprout', parent: 'lid', size: [0.04, 0.14, 0.1], pivot: [-0.14, 0.1, 0.12], center: [0, 0.07, 0], rot: [0.3, 0, 0.2], paint: () => mossL },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.16, 0.22, 0.16] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.16, 0.22, 0.16] },
+      { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.16, 0.22, -0.16] },
+      { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.16, 0.22, -0.16] },
+    ],
+  };
+}
+
 const DEFS = {
   vache, cochon, mouton, poulet, zombie, squelette, fleche,
   lapin, chevre, renard, perroquet, tortue, poisson, calmar, chauve_souris, villageois, loup, ours_polaire,
   araignee, rampeur, slime,
+  cerf, canard, herisson, papillon, moussard,
   groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
   juge, avocat, greffier, gendarme, agent_antiterroriste, citoyen, vice_de_procedure, pile_de_dossiers, boulette_papier,
 };
@@ -1739,6 +1912,14 @@ export function animateModel(model, s) {
         P.earL.rotation.z = P.earL.userData.rest[2] - flick;
         P.earR.rotation.z = P.earR.userData.rest[2] + flick;
       }
+      break;
+    }
+    case 'butterfly': {
+      // Ailes repliées au-dessus du dos au repos, battements rapides en vol.
+      const fly = s.flying || s.airborne;
+      const beat = fly ? 0.35 + Math.sin(s.time * 24) * 0.95 : 1.25 + Math.sin(s.time * 1.3) * 0.12;
+      P.wingL.rotation.z = beat; P.wingR.rotation.z = -beat;
+      P.body.rotation.x = fly ? -0.25 : 0;
       break;
     }
     case 'bird': {

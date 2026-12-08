@@ -16,26 +16,30 @@ function veg(biome, probs, flowers = [], tall = []) {
   VEG[biome] = probs; FLOWERS[biome] = flowers; TALL_FLOWERS[biome] = tall;
 }
 veg(B.PLAINES, [0.008, 0.1, 0.003, 0.22, 0, 0.03, 0],
-  [K.PISSENLIT, K.COQUELICOT, K.BLEUET, K.MARGUERITE, K.HOUSTONIE, K.TULIPE_ROUGE, K.TULIPE_ORANGE], [K.TOURNESOL]);
+  [K.PISSENLIT, K.COQUELICOT, K.BLEUET, K.MARGUERITE, K.HOUSTONIE, K.TULIPE_ROUGE, K.TULIPE_ORANGE, K.LAVANDE, K.CHARDON], [K.TOURNESOL]);
 veg(B.PLAINES_FLEURIES, [0.2, 0.26, 0.04, 0.2, 0, 0.03, 0],
   [K.TULIPE_ROUGE, K.TULIPE_ORANGE, K.TULIPE_BLANCHE, K.TULIPE_ROSE, K.ALLIUM, K.HOUSTONIE, K.MARGUERITE,
-    K.BLEUET, K.PISSENLIT, K.COQUELICOT], [K.LILAS, K.ROSIER, K.PIVOINE, K.TOURNESOL]);
+    K.BLEUET, K.PISSENLIT, K.COQUELICOT, K.LAVANDE, K.MYOSOTIS, K.IRIS], [K.LILAS, K.ROSIER, K.PIVOINE, K.TOURNESOL]);
 veg(B.FORET, [0.01, 0.05, 0.01, 0.1, 0.02, 0.01, 0.003],
-  [K.PISSENLIT, K.COQUELICOT, K.MUGUET, K.ALLIUM], [K.LILAS, K.ROSIER, K.PIVOINE]);
+  [K.PISSENLIT, K.COQUELICOT, K.MUGUET, K.ALLIUM, K.MYOSOTIS, K.CAMPANULE], [K.LILAS, K.ROSIER, K.PIVOINE]);
 veg(B.FORET_BOULEAUX, [0.014, 0.06, 0.012, 0.12, 0.01, 0.02, 0.002],
-  [K.MUGUET, K.PISSENLIT, K.MARGUERITE, K.ALLIUM], [K.LILAS, K.PIVOINE]);
-veg(B.FORET_SOMBRE, [0.004, 0, 0.004, 0.04, 0.02, 0, 0.03], [K.MUGUET], [K.ROSIER]);
+  [K.MUGUET, K.PISSENLIT, K.MARGUERITE, K.ALLIUM, K.CAMPANULE], [K.LILAS, K.PIVOINE]);
+veg(B.FORET_SOMBRE, [0.008, 0, 0.004, 0.04, 0.02, 0, 0.03], [K.MUGUET, K.FLEUR_DE_LUNE], [K.ROSIER]);
 veg(B.BOSQUET_CERISIERS, [0.05, 0.12, 0.01, 0.2, 0, 0.02, 0],
   [K.TULIPE_ROSE, K.HOUSTONIE, K.ALLIUM, K.TULIPE_BLANCHE], [K.PIVOINE, K.LILAS]);
-veg(B.TAIGA, [0.004, 0.02, 0, 0.06, 0.16, 0, 0.012], [K.PISSENLIT, K.COQUELICOT]);
+veg(B.TAIGA, [0.004, 0.02, 0, 0.06, 0.16, 0, 0.012], [K.PISSENLIT, K.COQUELICOT, K.CAMPANULE, K.FLEUR_DE_LUNE]);
 veg(B.TAIGA_ENNEIGEE, [0, 0, 0, 0.02, 0.1, 0, 0.006]);
 veg(B.JUNGLE, [0.006, 0.03, 0.004, 0.22, 0.14, 0.06, 0.002], [K.COQUELICOT, K.ALLIUM, K.PISSENLIT], [K.ROSIER]);
-veg(B.SAVANE, [0.002, 0, 0, 0.28, 0, 0.12, 0], [K.PISSENLIT]);
-veg(B.MARAIS, [0.02, 0.05, 0, 0.18, 0.04, 0.04, 0.02], [K.ORCHIDEE_BLEUE]);
+veg(B.SAVANE, [0.004, 0, 0, 0.28, 0, 0.12, 0], [K.PISSENLIT, K.CHARDON]);
+veg(B.MARAIS, [0.02, 0.05, 0, 0.18, 0.04, 0.04, 0.02], [K.ORCHIDEE_BLEUE, K.IRIS, K.MYOSOTIS]);
 veg(B.CHAMPS_CHAMPIGNONS, [0, 0, 0, 0, 0, 0, 0.06]);
 veg(B.PRAIRIE_ALPINE, [0.05, 0.12, 0, 0.22, 0, 0.02, 0],
-  [K.BLEUET, K.PISSENLIT, K.MARGUERITE, K.ALLIUM, K.HOUSTONIE, K.COQUELICOT]);
-veg(B.MONTAGNES, [0.01, 0, 0, 0.1, 0, 0, 0], [K.PISSENLIT]);
+  [K.BLEUET, K.PISSENLIT, K.MARGUERITE, K.ALLIUM, K.HOUSTONIE, K.COQUELICOT, K.EDELWEISS, K.LAVANDE]);
+veg(B.MONTAGNES, [0.016, 0, 0, 0.1, 0, 0, 0], [K.PISSENLIT, K.EDELWEISS]);
+
+/** Probabilité d'un buisson de baies / d'une touffe de trèfle par colonne, selon le biome. */
+const BERRY_BIOMES = { [B.TAIGA]: 0.012, [B.TAIGA_ENNEIGEE]: 0.006, [B.FORET]: 0.004, [B.FORET_BOULEAUX]: 0.004, [B.PRAIRIE_ALPINE]: 0.003 };
+const CLOVER_BIOMES = { [B.PLAINES]: 0.08, [B.PLAINES_FLEURIES]: 0.1, [B.FORET]: 0.05, [B.BOSQUET_CERISIERS]: 0.08, [B.PRAIRIE_ALPINE]: 0.06 };
 
 const GREEN_SOIL = new Uint8Array(BLOCK_DEFS.length);
 for (const k of [K.BLOC_HERBE, K.PODZOL, K.HERBE_SECHE, K.TERRE, K.BOUE]) GREEN_SOIL[k] = 1;
@@ -91,6 +95,16 @@ export function placeVegetation(ctx) {
         continue;
       }
 
+      // --- Roseaux : au bord de l'eau, en touffes (marais, rivières, plaines, forêts) ---------------
+      if (h === SEA_LEVEL && (GREEN_SOIL[ground] || ground === K.SABLE) && data[gi + 2] === 0
+        && (biome === B.MARAIS || biome === B.RIVIERE || biome === B.PLAINES || biome === B.FORET || biome === B.PLAINES_FLEURIES)
+        && hash2D(wx, wz, seed + 705) < (biome === B.MARAIS ? 0.3 : 0.12)
+        && gen.surface.noise2D(wx * 0.08 + 410, wz * 0.08) > 0.1
+        && (heightAt(lx + 1, lz) < h || heightAt(lx - 1, lz) < h || heightAt(lx, lz + 1) < h || heightAt(lx, lz - 1) < h)) {
+        data[gi + 1] = K.ROSEAU; data[gi + 2] = upper(K.ROSEAU);
+        continue;
+      }
+
       // --- Désert et badlands ------------------------------------------------------------
       if (biome === B.DESERT || biome === B.BADLANDS) {
         const sand = ground === K.SABLE || ground === K.SABLE_ROUGE;
@@ -101,6 +115,8 @@ export function placeVegetation(ctx) {
           for (let k = 1; k <= len; k++) data[gi + k] = K.CACTUS;
         } else if (r > 0.99 && (sand || ground === K.TERRE_CUITE || ground === K.TERRE_STERILE)) {
           data[gi + 1] = K.BUISSON_MORT;
+        } else if (r > 0.9865 && sand) {
+          data[gi + 1] = K.ROSE_DES_SABLES;
         }
         continue;
       }
@@ -119,6 +135,11 @@ export function placeVegetation(ctx) {
         data[gi + 1] = K.CITROUILLE; continue;
       }
       if (r > 0.997 && biome === B.JUNGLE) { data[gi + 1] = K.PASTEQUE; continue; }
+
+      // Buissons de baies sauvages (forêts et taïgas), mûrs ou presque ; tapis de trèfle dans l'herbe.
+      const r2 = hash2D(wx, wz, seed + 706);
+      if (r2 < (BERRY_BIOMES[biome] ?? 0)) { data[gi + 1] = withState(K.BUISSON_BAIES, { age: 1 + Math.floor(r2 * 1e4) % 3 }); continue; }
+      if (r2 > 1 - (CLOVER_BIOMES[biome] ?? 0) && gen.surface.noise2D(wx * 0.07 - 520, wz * 0.07) > 0.3) { data[gi + 1] = K.TREFLE; continue; }
 
       let p = probs[0];
       const patch = gen.surface.noise2D(wx * 0.045 + 300, wz * 0.045);
@@ -184,7 +205,7 @@ export function decorateCaves(ctx) {
         const r = hash2D(wx * 31 + y, wz, seed + 800);
         if (lush) {
           if (CAVE_ROCK[below]) {
-            data[i - 1] = clay ? K.ARGILE : r > 0.88 ? K.PIERRE_MOUSSUE_TAILLEE : K.BLOC_HERBE;
+            data[i - 1] = clay ? K.ARGILE : r > 0.88 ? K.PIERRE_MOUSSUE_TAILLEE : r > 0.7 ? K.BLOC_MOUSSE : K.BLOC_HERBE;
             if (!clay && r <= 0.88) {
               if (r < 0.26) data[i] = K.HERBE_HAUTE;
               else if (r < 0.36) data[i] = K.FOUGERE;

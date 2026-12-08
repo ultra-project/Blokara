@@ -170,6 +170,52 @@ const VOICES = {
     }
     return time - t + 0.05;
   },
+  // Coin-coin nasal, en deux ou trois syllabes.
+  canard(ctx, out, t, kind, p) {
+    const count = kind === 'death' ? 1 : 2 + Math.floor(Math.random() * 2);
+    let time = t;
+    for (let i = 0; i < count; i++) {
+      const dur = kind === 'death' ? 0.4 : rand(0.1, 0.15);
+      const f = rand(380, 440) * p;
+      vocal(ctx, out, time, shape(kind, {
+        f: [f * 1.1, f, f * 0.85], dur, attack: 0.01, release: dur * 0.5, gain: 0.45, breath: 0.1,
+        formants: [[900, 3, 1], [1800, 4, 0.9], [3000, 6, 0.3]], rough: [55, 0.6],
+      }));
+      time += dur + rand(0.04, 0.08);
+    }
+    return time - t;
+  },
+  // Brame grave et soufflé, qui monte puis s'éteint.
+  cerf(ctx, out, t, kind, p) {
+    const dur = kind === 'ambient' ? rand(0.8, 1.2) : rand(0.25, 0.4);
+    return vocal(ctx, out, t, shape(kind, {
+      f: [120 * p, 170 * p, 150 * p, 100 * p], dur, attack: 0.08, release: dur * 0.5, gain: 0.5, breath: 0.25,
+      formants: [[380, 3, 1], [900, 4, 0.5], [2200, 6, 0.1]], rough: [18, 0.4], vibrato: [4, 4],
+    }));
+  },
+  // Reniflements et petits cris pointus.
+  herisson(ctx, out, t, kind, p) {
+    let time = t;
+    for (let i = 0; i < (kind === 'ambient' ? 3 : 1); i++) {
+      const dur = rand(0.04, 0.07);
+      noise(ctx, time, dur).connect(filter(ctx, 'bandpass', rand(2000, 3200) * p, 3)).connect(envAD(ctx, time, 0.005, dur, 0.35)).connect(out);
+      time += dur + rand(0.03, 0.06);
+    }
+    if (kind !== 'ambient') {
+      vocal(ctx, out, time, { wave: 'triangle', f: [2200 * p, 2600 * p, 1900 * p], dur: 0.09, attack: 0.005, release: 0.05, gain: 0.25, formants: [[2400, 2, 1]] });
+      time += 0.1;
+    }
+    return time - t;
+  },
+  // Craquement de bois et ronronnement sourd de souche.
+  moussard(ctx, out, t, kind, p) {
+    const dur = rand(0.5, 0.8);
+    clack(ctx, out, t, rand(300, 500) * p, 6, 0.8, 0.05);
+    return vocal(ctx, out, t + 0.04, shape(kind, {
+      wave: 'triangle', f: [90 * p, 110 * p, 95 * p], dur, attack: 0.1, release: dur * 0.5, gain: 0.45, breath: 0.15,
+      formants: [[260, 3, 1], [620, 4, 0.5]], rough: [11, 0.5],
+    })) + 0.04;
+  },
   // Petit couinement aigu.
   lapin(ctx, out, t, kind, p) {
     const dur = rand(0.07, 0.11);
@@ -237,6 +283,7 @@ const ALIASES = {
   cow: 'vache', pig: 'cochon', sheep: 'mouton', chicken: 'poulet', poule: 'poulet', skeleton: 'squelette',
   rabbit: 'lapin', goat: 'chevre', 'chèvre': 'chevre', wolf: 'loup', chien: 'loup', spider: 'araignee',
   'araignée': 'araignee', creeper: 'rampeur', gelee: 'slime', 'gelée': 'slime',
+  duck: 'canard', deer: 'cerf', hedgehog: 'herisson', 'hérisson': 'herisson',
 };
 
 /** Espèce dont la recette sera utilisée pour ce type (ou 'defaut'). Logique pure, testée. */

@@ -607,7 +607,7 @@ export class FlyGoal extends Goal {
   canStart() {
     const m = this.mob;
     if (m.spec.flies) return true;
-    return m.panicTime > 0 || (m.body.onGround && m.ctx.rng() < 0.004);
+    return m.panicTime > 0 || (m.body.onGround && m.ctx.rng() < (m.spec.flutterChance ?? 0.004));
   }
   canContinue() {
     const m = this.mob;

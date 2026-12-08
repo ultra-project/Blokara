@@ -189,11 +189,12 @@ test('butin : objets connus, quantités dans les bornes', () => {
   assert.deepEqual(rollLoot('vache', () => 0.999), [{ id: 'cuir', count: 2 }, { id: 'boeuf_cru', count: 3 }]);
 });
 
-test('points de vie des 20 créatures', () => {
+test('points de vie des 25 créatures de surface', () => {
   const hp = Object.fromEntries(Object.entries(SPECIES).filter(([, s]) => !s.nether && !s.elise).map(([k, s]) => [k, s.hp]));
   assert.deepEqual(hp, {
     vache: 10, cochon: 10, mouton: 8, poulet: 4, lapin: 3, chevre: 10, renard: 10, perroquet: 6, tortue: 30,
     villageois: 20, poisson: 3, calmar: 10, chauve_souris: 6, loup: 8, ours_polaire: 30,
+    cerf: 14, canard: 4, herisson: 6, papillon: 2, moussard: 12,
     zombie: 20, squelette: 20, araignee: 16, rampeur: 20, slime: 16,
   });
 });
@@ -531,7 +532,7 @@ function listen(name, fn) {
 test('chaque espèce s\'instancie, a un modèle animable et un nom', async () => {
   const fr = (await import('../src/lang/fr.json', { with: { type: 'json' } })).default;
   const en = (await import('../src/lang/en.json', { with: { type: 'json' } })).default;
-  assert.equal(Object.keys(SPECIES).filter((t) => !SPECIES[t].nether && !SPECIES[t].elise).length, 20, '20 créatures de surface');
+  assert.equal(Object.keys(SPECIES).filter((t) => !SPECIES[t].nether && !SPECIES[t].elise).length, 25, '25 créatures de surface');
   for (const t of NEW_TYPES) assert.ok(SPECIES[t], t);
   const { entities } = makeManager(makeWorld(), { mode: 'creatif' });
   for (const type of Object.keys(SPECIES)) {

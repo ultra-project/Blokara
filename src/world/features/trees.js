@@ -24,6 +24,9 @@ export const WOOD = {
   acacia: { log: BLOCK.BUCHE_ACACIA, leaves: BLOCK.FEUILLES_ACACIA },
   chene_noir: { log: BLOCK.BUCHE_CHENE_NOIR, leaves: BLOCK.FEUILLES_CHENE_NOIR },
   cerisier: { log: BLOCK.BUCHE_CERISIER, leaves: BLOCK.FEUILLES_CERISIER },
+  erable: { log: BLOCK.BUCHE_ERABLE, leaves: BLOCK.FEUILLES_ERABLE },
+  saule: { log: BLOCK.BUCHE_SAULE, leaves: BLOCK.FEUILLES_SAULE },
+  sylvelune: { log: BLOCK.BUCHE_SYLVELUNE, leaves: BLOCK.FEUILLES_SYLVELUNE },
 };
 export const LOGS = new Set(Object.values(WOOD).map((w) => w.log));
 export const LEAVES = new Set(Object.values(WOOD).map((w) => w.leaves));
@@ -303,6 +306,73 @@ function cerisier(io, x, y, z, rng) {
   blob(io, x, y + th + 1, z, 2.6, 1.7, F, rng, 0.3);
 }
 
+/** Érable : tronc droit, grosses branches et dôme de feuillage flamboyant (rouge, orange). */
+function erable(io, x, y, z, rng) {
+  const { log: L, leaves: F } = WOOD.erable;
+  const th = 5 + int(rng, 3);
+  for (let i = 0; i < th; i++) log(io, x, y + i, z, L);
+  const start = int(rng, 4);
+  for (let b = 0; b < 2; b++) {
+    const [dx, dz] = DIRS4[(start + b * 2) % 4];
+    const by = y + th - 2 - int(rng, 2);
+    log(io, x + dx, by, z + dz, withState(L, { axis: dx ? 'x' : 'z' }));
+    log(io, x + 2 * dx, by + 1, z + 2 * dz, L);
+    blob(io, x + 2 * dx, by + 2, z + 2 * dz, 1.8, 1.3, F, rng, 0.3);
+  }
+  blob(io, x, y + th, z, 3.2, 2.4, F, rng, 0.3);
+  leaf(io, x, y + th + 2, z, F);
+}
+
+/** Saule pleureur : tronc trapu, dôme aplati et rideaux de feuilles qui retombent jusqu'au sol. */
+function saule(io, x, y, z, rng) {
+  const { log: L, leaves: F } = WOOD.saule;
+  const th = 4 + int(rng, 3);
+  for (let i = 0; i < th; i++) log(io, x, y + i, z, L);
+  // Racines dans l'eau ou la boue (rive).
+  for (let k = 1; k <= 2; k++) {
+    const o = io.get(x, y - k, z);
+    if (o < 0 || !SOFT[o]) break;
+    io.set(x, y - k, z, L);
+  }
+  const tl = y + th - 1;
+  for (const [dx, dz] of DIRS4) log(io, x + dx, tl, z + dz, withState(L, { axis: dx ? 'x' : 'z' }));
+  disc(io, x, tl, z, 3.6, F, rng, 0.2);
+  disc(io, x, tl + 1, z, 3.0, F, rng, 0.2);
+  disc(io, x, tl + 2, z, 1.6, F, rng, 0.1);
+  // Rideaux : longueur tirée d'avance pour chaque colonne (déterminisme), arrêt au premier obstacle.
+  for (let dx = -4; dx <= 4; dx++) {
+    for (let dz = -4; dz <= 4; dz++) {
+      const d2 = dx * dx + dz * dz;
+      const len = 2 + int(rng, Math.max(1, th - 3)); // s'arrête au-dessus du sol : on passe dessous
+      const keep = rng() < 0.7;
+      if (d2 < 7 || d2 > 17 || !keep) continue;
+      for (let k = 0; k < len; k++) {
+        if (io.get(x + dx, tl - k, z + dz) !== 0) break;
+        io.set(x + dx, tl - k, z + dz, F);
+      }
+    }
+  }
+}
+
+/**
+ * Sylvelune (essence inventée) : tronc pâle et élancé, feuillage bleu qui luit doucement la nuit,
+ * étagé en trois couronnes comme une lanterne.
+ */
+function sylvelune(io, x, y, z, rng) {
+  const { log: L, leaves: F } = WOOD.sylvelune;
+  const th = 7 + int(rng, 4);
+  for (let i = 0; i < th; i++) log(io, x, y + i, z, L);
+  const top = y + th;
+  for (let t = 0; t < 3; t++) {
+    const cy = top - 1 - t * 3;
+    const rr = 1.4 + t * 0.7;
+    disc(io, x, cy, z, rr, F, rng, 0.25);
+    disc(io, x, cy - 1, z, rr + 0.6, F, rng, 0.35);
+  }
+  leaf(io, x, top, z, F);
+  leaf(io, x, top + 1, z, F);
+}
+
 /** Chêne des marais : houppier large et plat, lianes qui pendent tout autour. */
 function cheneMarais(io, x, y, z, rng) {
   const { log: L, leaves: F } = WOOD.chene;
@@ -371,6 +441,9 @@ export const TREES = {
   acacia: { grow: acacia, radius: 6, height: 11 },
   chene_noir: { grow: cheneNoir, radius: 5, height: 11, wide: true },
   cerisier: { grow: cerisier, radius: 6, height: 12 },
+  erable: { grow: erable, radius: 4, height: 12 },
+  saule: { grow: saule, radius: 4, height: 9 },
+  sylvelune: { grow: sylvelune, radius: 3, height: 12 },
   chene_marais: { grow: cheneMarais, radius: 4, height: 10 },
   champignon_rouge: { grow: champignonRouge, radius: 2, height: 8 },
   champignon_brun: { grow: champignonBrun, radius: 3, height: 8 },

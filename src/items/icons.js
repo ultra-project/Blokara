@@ -75,6 +75,16 @@ const MASKS = {
     '................', '........o.......', '.......oSo......', '......ooSoo.....', '....ooHhohhoo...',
     '...oHHhhhhhhDo..', '...oHhhhhhhhDo..', '..oHhhhhhhhhDDo.', '..ohhhhhhhhhDDo.', '..ohhhhhhhhDDDo.',
     '...ohhhhhhhDDo..', '...ohhhhhhDDDo..', '....oohhoDDoo...', '......oooo......', '................', '................'],
+  // Grappe de baies sur un brin feuillu (s/S : tige).
+  berries: [
+    '................', '.........oo.....', '........oSSo....', '.......oSo.oo...', '......oSo.oSSo..',
+    '....oooooo.oo...', '...oHhooHho.....', '...ohDooohDo....', '....ooHhooo.....', '....ooohDo......',
+    '...oHhooooHho...', '...ohDo..ohDo...', '....oo....oo....', '................', '................', '................'],
+  // Tarte : croûte dorée (w) et garniture couleur de l'objet.
+  pie: [
+    '................', '................', '................', '................', '.....oooooo.....',
+    '...ooHhhhhhoo...', '..oHhwhhhwhhDo..', '.oHhhhhwhhhhhDo.', '.owhhhhhhhhhhwo.', '.owwwwwwwwwwwwo.',
+    '.oDwwwwwwwwwwDo.', '..oDDDDDDDDDDo..', '...oooooooooo...', '................', '................', '................'],
   meat: [
     '................', '................', '......oooo......', '....ooHhhhoo....', '...oHhhhhhhhoo..',
     '..oHhhwwhhhhhDo.', '..ohhwwwwhhhhDo.', '..ohhhwwhhhhhDo.', '..ohhhhhhhhhDDo.', '...ohhhhhhhDDo..',
@@ -292,6 +302,56 @@ function drawFlower(p, key, c, r) {
       p.line(7, 15, 7, 5, STEM); p.line(7, 5, 11, 4, STEM); leaf(p, 7, 14, -1); leaf(p, 7, 12, -1);
       for (const [x, y] of [[8, 6], [10, 6], [12, 5], [11, 8]]) { p.set(x, y, c); p.set(x, y + 1, c); p.set(x - 1, y + 1, sh(c, 0.85)); }
       break;
+    case 'lavande': // épis violets serrés sur trois tiges
+      for (const [x, top] of [[5, 4], [8, 2], [11, 5]]) {
+        p.line(x, 15, x, top + 4, STEM);
+        for (let y = top; y < top + 5; y++) { p.set(x, y, (y % 2 ? c : light)); if (y > top) p.set(x + (y % 2 ? 1 : -1), y, dark); }
+      }
+      leaf(p, 8, 13, -1); leaf(p, 8, 12, 1);
+      break;
+    case 'edelweiss': // étoile laineuse blanche à cœur jaune pâle
+      stem(p, 8, 9, 15, GREEN_L); leaf(p, 8, 14, -1, GREEN_L); leaf(p, 8, 13, 1, GREEN_L);
+      for (const [dx, dy] of [[0, -3], [0, 3], [-3, 0], [3, 0], [-2, -2], [2, -2], [-2, 2], [2, 2]]) {
+        p.line(8, 6, 8 + dx, 6 + dy, (t) => (t > 0.5 ? sh(c, 0.9) : c));
+      }
+      p.disc(8, 6, 1.2, [226, 214, 140]); p.set(8, 6, [200, 180, 90]);
+      break;
+    case 'myosotis': // bouquet de minuscules fleurs bleues à œil jaune
+      blades(p, r, GREEN, 4, 4, 7);
+      p.line(8, 15, 8, 8, STEM); p.line(8, 11, 5, 8, STEM); p.line(8, 10, 11, 7, STEM);
+      for (const [x, y] of [[8, 6], [5, 7], [11, 6], [6, 10], [10, 9], [3, 9], [12, 9]]) {
+        p.set(x - 1, y, c); p.set(x + 1, y, c); p.set(x, y - 1, light); p.set(x, y + 1, dark); p.set(x, y, YELLOW_P);
+      }
+      break;
+    case 'campanule': // tige arquée portant des cloches bleues pendantes
+      p.line(6, 15, 6, 4, STEM); p.line(6, 4, 11, 3, STEM); leaf(p, 6, 13, -1); leaf(p, 6, 11, 1);
+      for (const [x, y] of [[8, 5], [11, 4], [7, 8]]) {
+        p.rect(x - 1, y, x + 1, y + 2, (xx) => (xx === x - 1 ? dark : xx === x + 1 ? c : light));
+        p.set(x - 2, y + 3, c); p.set(x + 2, y + 3, c); p.set(x, y + 3, dark);
+      }
+      break;
+    case 'chardon': // feuilles piquantes, pompon violet sur un calice vert
+      stem(p, 8, 8, 15);
+      for (const y of [14, 11]) { p.line(8, y, 3, y - 2, GREEN_D); p.line(8, y, 13, y - 2, GREEN_D); p.set(4, y - 3, GREEN_L); p.set(12, y - 3, GREEN_L); }
+      p.rect(6, 6, 10, 8, (x, y) => ((x + y) % 2 ? GREEN : GREEN_D));
+      for (let x = 6; x <= 10; x++) p.line(x, 5, 8 + (x - 8) * 1.6, 1, (t) => (t > 0.5 ? light : c));
+      break;
+    case 'iris': // trois pétales retombants et deux dressés, longues feuilles en lame
+      p.line(5, 15, 3, 6, GREEN_D); p.line(11, 15, 13, 7, GREEN_D); p.line(9, 15, 10, 8, GREEN);
+      stem(p, 8, 8, 15);
+      p.rect(7, 2, 9, 5, (x) => (x === 7 ? dark : light));
+      p.line(7, 5, 4, 8, c); p.line(9, 5, 12, 8, c); p.line(8, 6, 8, 8, c);
+      p.set(5, 7, YELLOW_P); p.set(11, 7, YELLOW_P);
+      break;
+    case 'rose_des_sables': // rosette charnue rose posée à même le sable
+      for (const [x, y, rr] of [[8, 11, 4.2], [8, 9, 3], [8, 7.5, 1.8]]) p.disc(x, y, rr, (xx, yy) => sh(c, 0.75 + ((xx * 5 + yy * 3) % 4) * 0.12), rr * 0.7);
+      p.line(3, 14, 13, 14, [120, 140, 70]); p.set(8, 7, light);
+      break;
+    case 'fleur_de_lune': // corolle pâle et lumineuse, étamines argentées
+      stem(p, 8, 8, 15, [70, 110, 120]); leaf(p, 8, 13, -1, [90, 140, 150]); leaf(p, 8, 11, 1, [90, 140, 150]);
+      for (const [dx, dy] of [[-3, -1], [3, -1], [-2, -3], [2, -3], [0, -4], [-3, 1], [3, 1]]) p.line(8, 6, 8 + dx, 6 + dy, (t) => (t > 0.6 ? [240, 252, 255] : c));
+      p.disc(8, 6, 1.2, [255, 255, 236]); p.set(7, 3, [255, 255, 255]); p.set(10, 2, [255, 255, 255]);
+      break;
     default:
       stem(p, 8, 8, 15); p.disc(8, 6, 2.5, c);
   }
@@ -466,6 +526,47 @@ export function spritePixels(num) {
         for (let y = 15; y >= 15 - h; y--) {
           const t = (15 - y) / Math.max(1, h);
           p.set(x, y, t > 0.75 ? c0 : t > 0.35 ? c1 : (Math.abs(x - 7.5) < 4 ? c2 : c1));
+        }
+      }
+      return p.d;
+    }
+    case 'trefle': {
+      // Tapis de trèfles à trois feuilles, une fleur rose de-ci de-là.
+      for (const [x, y] of [[3, 12], [7, 10], [11, 12], [5, 14], [13, 9], [9, 13], [2, 9]]) {
+        p.line(x, 15, x, y + 1, sh(c, 0.75));
+        p.set(x - 1, y, sh(c, 1.1)); p.set(x + 1, y, c); p.set(x, y - 1, sh(c, 1.2)); p.set(x, y, sh(c, 0.85));
+      }
+      p.disc(7, 7, 1.3, [236, 150, 190]); p.set(7, 6, [250, 200, 220]); p.line(7, 9, 7, 10, sh(c, 0.75));
+      return p.d;
+    }
+    case 'roseau': {
+      // Tiges raides ; la moitié haute porte des massettes brunes.
+      const stems = [[3, 0], [7, 1], [11, 0], [13, 2]];
+      if (st.half === 'lower') {
+        for (const [x] of stems) p.line(x, 15, x, 0, (t) => sh(c, 0.8 + t * 0.3));
+        p.line(5, 15, 2, 4, sh(GREEN, 0.9)); p.line(9, 15, 12, 5, GREEN);
+      } else {
+        for (const [x, off] of stems) {
+          p.line(x, 15, x, 3 + off, sh(c, 1.05));
+          if (x !== 13) p.rect(x, 4 + off, x + 1, 8 + off, (xx) => (xx === x ? [110, 72, 40] : [88, 56, 30]));
+        }
+        p.line(9, 15, 12, 3, GREEN_L);
+      }
+      return p.d;
+    }
+    case 'buisson_baies': {
+      // Buisson bas ; les baies rougissent en mûrissant (âges 2 et 3).
+      const age = st.age ?? 0;
+      const h = 6 + age * 2;
+      for (let i = 0; i < 10 + age * 3; i++) {
+        p.disc(2 + r() * 12, 16 - h + r() * (h - 2), 1.4 + r() * 1.3, () => sh(c, 0.75 + r() * 0.5));
+      }
+      p.line(8, 15, 8, 16 - h + 2, BARK); p.line(8, 13, 4, 16 - h + 3, BARK); p.line(8, 12, 12, 16 - h + 3, BARK);
+      if (age >= 2) {
+        const berry = age === 3 ? [214, 40, 60] : [150, 170, 70];
+        for (let i = 0; i < (age === 3 ? 9 : 5); i++) {
+          const x = 3 + Math.floor(r() * 10), y = 16 - h + 1 + Math.floor(r() * (h - 3));
+          p.set(x, y, berry); p.set(x + 1, y, sh(berry, 0.75)); if (age === 3) p.set(x, y - 1, [255, 140, 150]);
         }
       }
       return p.d;

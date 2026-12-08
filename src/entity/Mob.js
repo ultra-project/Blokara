@@ -513,7 +513,7 @@ export class Mob {
       this.fusing = false;
     }
     // Cri spontané, rare, et seulement à portée d'oreille du joueur.
-    if (this.age % 20 === 0 && !s.swims && ctx.rng() < 0.012) {
+    if (this.age % 20 === 0 && !s.swims && !s.silent && ctx.rng() < 0.012) {
       const pl = ctx.player;
       if (pl && pl.position.distanceToSquared(p) < AMBIENT_RANGE2) {
         events.emit('mob:ambient', { mob: this, x: p.x, y: p.y, z: p.z, type: this.type });

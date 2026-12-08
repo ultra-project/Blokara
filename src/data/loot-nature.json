@@ -1,0 +1,56 @@
+{
+ "_comment": "Butin des blocs du contenu « nature » (format de loot.json).",
+ "blocks": {
+  "feuilles_erable": [
+   {
+    "id": "pousse_erable",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "id": "pomme",
+    "chance": 0.005
+   }
+  ],
+  "feuilles_saule": [
+   {
+    "id": "pousse_saule",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "feuilles_sylvelune": [
+   {
+    "id": "pousse_sylvelune",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   }
+  ],
+  "trefle": [
+   {
+    "id": "graines_ble",
+    "chance": 0.1
+   }
+  ],
+  "buisson_baies": [
+   {
+    "id": "baies_sauvages"
+   }
+  ]
+ }
+}

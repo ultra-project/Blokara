@@ -18,6 +18,8 @@
 //   shy                         distance à laquelle elle s'écarte du joueur qui approche sans s'accroupir
 //   safeFall                    hauteur de chute sans dégâts (3 par défaut)
 //   babyChance                  part des individus qui apparaissent petits
+//   flutterChance               chance par tick de s'envoler (perroquet : 0,004 ; papillon : bien plus)
+//   silent                      ne pousse jamais de cri spontané (papillon)
 //
 // Créatures de la Fournaise (cahier des charges §8, lexique : Piglin → Groinard, Wither → Flétri) :
 //   nether                      n'apparaît que dans la Fournaise (et les créatures de surface jamais là-bas)
@@ -54,6 +56,20 @@ export const SPECIES = {
   perroquet: { hp: 6, width: 0.4, height: 0.7, speed: 1.1, runSpeed: 2.6, eye: 0.6, slowFall: true, flutters: true, flySpeed: 3.2 },
   tortue: { hp: 30, width: 0.9, height: 0.5, speed: 0.6, runSpeed: 1.1, eye: 0.35, amphibious: true, swimSpeed: 2.2 },
   villageois: { hp: 20, width: 0.6, height: 1.9, speed: 1.1, runSpeed: 3.0, eye: 1.65, category: 'villager' },
+  // Faune des bois, des rives et des prés (contenu « nature »).
+  cerf: { hp: 14, width: 0.8, height: 1.6, speed: 1.4, runSpeed: 5.0, eye: 1.45, shy: 9, food: 'baies_sauvages', safeFall: 5 },
+  canard: {
+    hp: 4, width: 0.45, height: 0.6, speed: 1.1, runSpeed: 2.6, eye: 0.5, amphibious: true, swimSpeed: 1.8,
+    slowFall: true, food: 'graines_ble',
+  },
+  herisson: { hp: 6, width: 0.45, height: 0.35, speed: 0.9, runSpeed: 1.8, eye: 0.25, shy: 4, food: 'baies_sauvages' },
+  papillon: {
+    hp: 2, width: 0.3, height: 0.3, speed: 0.8, runSpeed: 2.2, eye: 0.15, flutters: true, flutterChance: 0.06,
+    flySpeed: 2.2, slowFall: true, safeFall: Infinity, silent: true,
+  },
+  // Moussard (créature inventée) : petite souche moussue qui marche, aux yeux de luciole. Paisible ;
+  // la poudre d'os la fait se reproduire. Elle lâche de la mousse.
+  moussard: { hp: 12, width: 0.6, height: 0.85, speed: 0.8, runSpeed: 2.2, eye: 0.6, food: 'poudre_os', babyChance: 0.2 },
   // --- Aquatiques et ambiantes ----------------------------------------------------------------
   poisson: { hp: 3, width: 0.4, height: 0.3, speed: 1.2, runSpeed: 3.2, eye: 0.15, swims: true, category: 'water' },
   calmar: { hp: 10, width: 0.7, height: 0.7, speed: 0.8, runSpeed: 2.4, eye: 0.35, swims: true, category: 'water' },
@@ -181,6 +197,8 @@ export const VARIANTS = {
   mouton: SHEEP_COLORS,
   lapin: [['brun', 0.4], ['creme', 0.15], ['gris', 0.2], ['noir', 0.1], ['pie', 0.1], ['blanc', 0.05]],
   perroquet: [['rouge', 0.3], ['bleu', 0.25], ['vert', 0.25], ['jaune', 0.2]],
+  canard: [['colvert', 0.45], ['cane', 0.45], ['blanc', 0.1]],
+  papillon: [['monarque', 0.3], ['azur', 0.25], ['citron', 0.25], ['nacre', 0.2]],
   villageois: [['fermier', 0.4], ['forgeron', 0.3], ['erudit', 0.3]],
   // Foule d'Élise : huit tenues (et autant d'allures).
   citoyen: [
