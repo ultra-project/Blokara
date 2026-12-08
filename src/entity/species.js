@@ -199,6 +199,8 @@ export const VARIANTS = {
   perroquet: [['rouge', 0.3], ['bleu', 0.25], ['vert', 0.25], ['jaune', 0.2]],
   canard: [['colvert', 0.45], ['cane', 0.45], ['blanc', 0.1]],
   papillon: [['monarque', 0.3], ['azur', 0.25], ['citron', 0.25], ['nacre', 0.2]],
+  // Slimes en brioches vapeur kawaii : cinq pâtes pastel et une rare arc-en-ciel.
+  slime: [['menthe', 0.19], ['ciel', 0.19], ['lilas', 0.19], ['rose', 0.19], ['fraise', 0.19], ['arc_en_ciel', 0.05]],
   villageois: [['fermier', 0.4], ['forgeron', 0.3], ['erudit', 0.3]],
   // Foule d'Élise : huit tenues (et autant d'allures).
   citoyen: [

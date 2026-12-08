@@ -29,7 +29,7 @@ export const EGG_COLORS = {
   squelette: ['#c8c8c8', '#4a4a4a'],
   araignee: ['#3a3030', '#b01818'],
   rampeur: ['#3aa02a', '#101010'],
-  slime: ['#5ab84a', '#2a7a2a'],
+  slime: ['#f6bcd2', '#8ccdf2'],
   groinard: ['#e8a090', '#f0c840'],
   groinard_zombifie: ['#e090a0', '#4a7a3a'],
   sanglier_ardent: ['#8a5a3e', '#e8c080'],
