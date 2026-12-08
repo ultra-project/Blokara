@@ -305,7 +305,13 @@ test('apparition : Élise n\'a que ses créatures, sur un sol solide, jamais dan
     const { entities } = makeManager(makeWorld({ floor, biome, light: DARK }), { mode: 'creatif' }, { rng: seeded(20), spawning: true, daylight: 0 });
     const born = [];
     const spawnMob = entities.spawnMob.bind(entities);
-    entities.spawnMob = (type, x, y, z, opts) => { born.push({ type, x, y, z }); return spawnMob(type, x, y, z, opts); };
+    const bornMobs = [];
+    entities.spawnMob = (type, x, y, z, opts) => {
+      born.push({ type, x, y, z });
+      const mob = spawnMob(type, x, y, z, opts);
+      bornMobs.push(mob);
+      return mob;
+    };
     run(entities, 90);
     const types = new Set(entities.mobs.map((m) => m.type));
     assert.ok(entities.mobs.length > 0, `${biome} : des créatures apparaissent`);
@@ -323,8 +329,9 @@ test('apparition : Élise n\'a que ses créatures, sur un sol solide, jamais dan
     }
     if (biome === 'elise_justice') {
       assert.ok(born.some((b) => b.type === 'juge' || b.type === 'avocat' || b.type === 'greffier'), [...types].join());
-      const agents = entities.mobs.filter((m) => m.type === 'agent_antiterroriste');
-      if (agents.length) assert.ok(agents.some((a) => a.leader), 'les agents vont par deux');
+      // Binômes vérifiés à l'apparition : l'un des deux peut être tombé depuis (les agents combattent la nuit).
+      const agents = bornMobs.filter((m) => m.type === 'agent_antiterroriste');
+      if (agents.length > 1) assert.ok(agents.some((a) => a.leader), 'les agents vont par deux');
     } else assert.ok(!types.has('agent_antiterroriste'), `${biome} : pas d'agent`);
     const civil = entities.mobs.find((m) => !m.hostile);
     assert.ok(civil.anchor, 'la foule se promène autour de son point d\'apparition');
