@@ -4,7 +4,7 @@ import { WorkerPool } from './WorkerPool.js';
 import { PAD, paddedIndex } from './mesher.js';
 import { LightEngine, OPACITY, EMISSION, EDGE_XM, EDGE_XP, EDGE_ZM, EDGE_ZP } from './light.js';
 import { Simulation } from './simulation.js';
-import { isSolid, BLOCK } from './blocks.js';
+import { isSolid, isLiquid, BLOCK, BLOCK_DEFS } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y, blockIndex } from './constants.js';
 import { createTerrainMaterial } from '../render/TerrainMaterial.js';
 import { createWaterMaterial } from '../render/WaterMaterial.js';
@@ -215,6 +215,29 @@ export class World {
     this.flushLight(false);
     this.lightStats.stitchMs += performance.now() - t0;
     this.lightStats.stitchCount += n;
+  }
+
+  /**
+   * Point d'apparition sûr près de (wx, wz) : un sol « naturel » (ni feuillage ni tronc, pas sous
+   * l'eau), cherché en spirale dans les chunks déjà chargés. Évite d'apparaître sur la cime d'un
+   * arbre et de se blesser en descendant. Retourne { x, y, z } (y = premier bloc libre) ou null.
+   */
+  findSafeGround(wx, wz, radius = 12) {
+    for (let r = 0; r <= radius; r++) {
+      for (let dx = -r; dx <= r; dx++) {
+        for (let dz = -r; dz <= r; dz++) {
+          if (Math.max(Math.abs(dx), Math.abs(dz)) !== r) continue;
+          const x = wx + dx, z = wz + dz;
+          if (!this.isChunkReadyAt(x, z)) continue;
+          const y = this.getSurfaceHeight(x, z);
+          const ground = BLOCK_DEFS[this.getBlock(x, y - 1, z)];
+          if (!ground || ground.pattern === 'leaves' || ground.pattern === 'log') continue;
+          if (isLiquid(this.getBlock(x, y, z)) || isSolid(this.getBlock(x, y + 1, z))) continue;
+          return { x, y, z };
+        }
+      }
+    }
+    return null;
   }
 
   isSolidAt(wx, wy, wz) {

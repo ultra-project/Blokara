@@ -423,7 +423,7 @@ document.addEventListener('keydown', (e) => {
   if (keybinds.matches('debug', e.code)) { e.preventDefault(); hud.toggleDebug(); }
   if (keybinds.matches('perspective', e.code) && player.locked && !player.dead) {
     e.preventDefault(); // F5 recharge la page sinon
-    hud.toast(view.cycle(), 'info', 'eye');
+    hud.toast(view.cyclePerspective(), 'info', 'eye');
     return;
   }
   const chatKey = keybinds.matches('chat', e.code);
@@ -686,17 +686,22 @@ function debugLines() {
 }
 
 function findSpawn(gen) {
-  // Spirale depuis l'origine jusqu'à un sol émergé et pas trop haut.
+  // Spirale depuis l'origine jusqu'à un sol émergé, pas trop haut et assez plat : sur un flanc de
+  // montagne, les premiers pas faisaient dévaler une pente de 20 blocs et coûtaient la moitié de la vie.
+  const flat = (x, z, h) => [[4, 0], [-4, 0], [0, 4], [0, -4]].every(([dx, dz]) => Math.abs(gen.getHeight(x + dx, z + dz) - h) <= 3);
+  let fallback = null;
   for (let r = 0; r < 64; r++) {
     const n = Math.max(1, r * 8);
     for (let i = 0; i < n; i++) {
       const a = (i / n) * Math.PI * 2;
       const x = Math.round(Math.cos(a) * r * 8), z = Math.round(Math.sin(a) * r * 8);
       const h = gen.getHeight(x, z);
-      if (h > SEA_LEVEL + 1 && h < SEA_LEVEL + 40) return { x, z };
+      if (h <= SEA_LEVEL + 1 || h >= SEA_LEVEL + 40) continue;
+      if (flat(x, z, h)) return { x, z };
+      fallback ??= { x, z };
     }
   }
-  return { x: 0, z: 0 };
+  return fallback ?? { x: 0, z: 0 };
 }
 
 function parseSeed(value) {

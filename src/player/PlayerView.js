@@ -83,7 +83,7 @@ export class PlayerView {
   }
 
   /** Passe à la vue suivante (touche F5). Retourne le nom de la nouvelle vue. */
-  cycle() {
+  cyclePerspective() {
     this.view = VIEWS[(VIEWS.indexOf(this.view) + 1) % VIEWS.length];
     try { localStorage.setItem(STORAGE_KEY, this.view); } catch { /* stockage indisponible */ }
     this.thirdDist = 0.5; // la caméra recule en douceur
