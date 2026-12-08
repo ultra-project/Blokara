@@ -21,6 +21,7 @@ export const LOOT_TABLES = {
       { item: 'carotte', count: [1, 4], weight: 8 }, { item: 'pomme_de_terre', count: [1, 4], weight: 8 },
       { item: 'lingot_fer', count: [1, 3], weight: 5 }, { item: 'emeraude', count: [1, 2], weight: 3 },
       { item: 'cuir', count: [1, 3], weight: 5 }, { item: 'pousse_chene', count: [1, 3], weight: 5 },
+      { item: 'graines_betterave', count: [2, 6], weight: 6 }, { item: 'betterave', count: [1, 4], weight: 6 },
     ],
   },
   mine: {

@@ -4404,7 +4404,8 @@
    },
    "model": "cross",
    "collision": false,
-   "slowdown": 0.25
+   "slowdown": 0.25,
+   "shearable": true
   },
   {
    "id": "blokara:herbe_haute",
@@ -4424,7 +4425,8 @@
    },
    "model": "cross",
    "collision": false,
-   "replaceable": true
+   "replaceable": true,
+   "shearable": true
   },
   {
    "id": "blokara:fougere",
@@ -4444,7 +4446,8 @@
    },
    "model": "cross",
    "collision": false,
-   "replaceable": true
+   "replaceable": true,
+   "shearable": true
   },
   {
    "id": "blokara:buisson_mort",
@@ -4464,7 +4467,8 @@
    },
    "model": "cross",
    "collision": false,
-   "replaceable": true
+   "replaceable": true,
+   "shearable": true
   },
   {
    "id": "blokara:pissenlit",
@@ -4756,7 +4760,8 @@
     ]
    },
    "collision": false,
-   "replaceable": true
+   "replaceable": true,
+   "shearable": true
   },
   {
    "id": "blokara:tournesol",
@@ -6707,7 +6712,8 @@
    },
    "model": "cross",
    "collision": false,
-   "replaceable": true
+   "replaceable": true,
+   "shearable": true
   },
   {
    "id": "blokara:roseau",

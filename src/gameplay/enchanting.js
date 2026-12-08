@@ -20,6 +20,8 @@ export const ENCHANTMENTS = {
   tranchant: { max: 5, weight: 10, tools: ['epee', 'hache'], name: 'Tranchant', en: 'Sharpness' },
   solidite: { max: 3, weight: 5, tools: [...TOOLS, 'epee', 'canne', 'arrosoir'], armor: ['head', 'chest', 'legs', 'feet'], name: 'Solidité', en: 'Unbreaking' },
   fortune: { max: 3, weight: 2, tools: ['pioche', 'pelle', 'hache', 'houe'], name: 'Fortune', en: 'Fortune' },
+  // Le bloc cassé tombe tel quel (minerai, bloc d'herbe, verre, corail…) : voir harvestDrops (crafting.js).
+  toucher_soie: { max: 1, weight: 1, tools: ['pioche', 'pelle', 'hache', 'houe'], name: 'Toucher de soie', en: 'Silk Touch' },
   protection: { max: 4, weight: 10, armor: ['head', 'chest', 'legs', 'feet'], name: 'Protection', en: 'Protection' },
   chute_amortie: { max: 4, weight: 5, armor: ['feet'], name: 'Chute amortie', en: 'Feather Falling' },
   apnee: { max: 3, weight: 2, armor: ['head'], name: 'Apnée', en: 'Respiration' },
@@ -113,9 +115,11 @@ export function rollEnchants(key, cost, rand) {
   return out;
 }
 
-/** Deux enchantements de protection d'armure ne se cumulent pas sur la même pièce. */
+/** Paires qui ne se cumulent pas sur le même objet. */
+const EXCLUSIVE = [['protection', 'chute_amortie'], ['fortune', 'toucher_soie']];
+
 function compatible(current, id) {
-  return !(id === 'protection' && current.chute_amortie) && !(id === 'chute_amortie' && current.protection);
+  return !EXCLUSIVE.some(([a, b]) => (id === a && current[b]) || (id === b && current[a]));
 }
 
 /**
@@ -168,7 +172,7 @@ export function applyBook(stack, book) {
   const ench = { ...(stack.ench ?? {}) };
   let changed = false;
   for (const [id, lvl] of Object.entries(book.ench)) {
-    if (!ok.has(id)) continue;
+    if (!ok.has(id) || (!ench[id] && !compatible(ench, id))) continue;
     const cur = ench[id] ?? 0;
     const next = cur === lvl ? Math.min(ENCHANTMENTS[id].max, lvl + 1) : Math.max(cur, lvl);
     if (next !== cur) { ench[id] = next; changed = true; }

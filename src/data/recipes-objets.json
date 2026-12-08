@@ -580,6 +580,16 @@
     "id": "fiole_miel",
     "count": 4
    }
+  },
+  {
+   "ingredients": [
+    "fiole",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "fiole_miel",
+    "count": 1
+   }
   }
  ],
  "smelting": [

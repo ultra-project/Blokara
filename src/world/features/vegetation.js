@@ -46,7 +46,11 @@ for (const k of [K.BLOC_HERBE, K.PODZOL, K.HERBE_SECHE, K.TERRE, K.BOUE]) GREEN_
 const SEABED = new Uint8Array(BLOCK_DEFS.length);
 for (const k of [K.SABLE, K.GRAVIER, K.ARGILE, K.BOUE, K.TERRE]) SEABED[k] = 1;
 
-/** Herbes, fleurs, cactus, canne à sucre, nénuphars, algues, varech, citrouilles et pastèques. */
+/** Coraux des récifs : [bloc, plante]. Les récifs poussent dans les océans plus chauds que CORAL_TEMP. */
+const CORALS = ['tubulaire', 'cerveau', 'bulles', 'feu', 'corne'].map((c) => [K[`BLOC_CORAIL_${c.toUpperCase()}`], K[`CORAIL_${c.toUpperCase()}`]]);
+const CORAL_TEMP = 0.2;
+
+/** Herbes, fleurs, cactus, canne à sucre, nénuphars, algues, varech, coraux, citrouilles et pastèques. */
 export function placeVegetation(ctx) {
   const { gen, ox, oz, data, heights, biomes } = ctx;
   const seed = gen.seed;
@@ -70,6 +74,14 @@ export function placeVegetation(ctx) {
         const surfaceI = gi + depth;
         if ((swamp ? r > 0.9 : biome === B.RIVIERE && r > 0.985) && data[surfaceI] === K.EAU && data[surfaceI + 1] === 0) {
           data[surfaceI + 1] = K.NENUPHAR;
+        }
+        // Récifs de corail : océans chauds peu profonds, par plaques.
+        if (biome === B.OCEAN && depth >= 3 && depth <= 14 && ctx.temps[i] > CORAL_TEMP
+          && gen.surface.noise2D(wx * 0.05 + 400, wz * 0.05 - 300) > 0.15) {
+          const kind = Math.floor(hash2D(wx >> 2, wz >> 2, seed + 703) * CORALS.length);
+          data[gi] = CORALS[kind][0];
+          if (r < 0.45) data[gi + 1] = CORALS[Math.floor(r * 1000) % CORALS.length][1];
+          continue;
         }
         if ((biome === B.OCEAN || biome === B.OCEAN_PROFOND) && depth >= 5 && r < 0.2
           && gen.surface.noise2D(wx * 0.03 + 200, wz * 0.03) > 0.25) {
@@ -211,9 +223,12 @@ export function decorateCaves(ctx) {
               else if (r < 0.36) data[i] = K.FOUGERE;
               else if (r < 0.41) data[i] = LUSH_FLOWERS[Math.floor(r * 1000) % LUSH_FLOWERS.length];
               else if (r < 0.46 && above === 0) { data[i] = K.GRANDE_HERBE; data[i + 1] = upper(K.GRANDE_HERBE); y++; }
+              // Buisson d'azalée sur la mousse.
+              else if (r > 0.84) data[i] = r > 0.865 ? K.FEUILLES_AZALEE_FLEURIE : K.FEUILLES_AZALEE;
             }
           } else if (CAVE_ROCK[above]) {
             if (r < 0.03) data[i + 1] = K.PIERRE_LUMINEUSE;
+            else if (r < 0.2) data[i + 1] = K.TERRE_RACINES;
           } else if (r < 0.1) {
             // Liane plaquée contre une paroi du chunk.
             const num = lx > 0 && CAVE_ROCK[data[i - S * H]] ? VINE_E
@@ -224,6 +239,7 @@ export function decorateCaves(ctx) {
           }
         } else if (CAVE_ROCK[below]) {
           if (r < 0.8) data[i - 1] = K.BLOC_CONCRETION;
+          else if (r > 0.985) { data[i - 1] = K.BLOC_AMETHYSTE; data[i] = K.CRISTAL_AMETHYSTE; } // amas d'améthyste
           if (r < 0.14) {
             // Stalagmite.
             const len = 1 + Math.floor(r * 28);
