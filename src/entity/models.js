@@ -778,19 +778,60 @@ function rampeur() {
   };
 }
 
-function slime() {
-  const jelly = rgb(0x74d462), edge = rgb(0x4aa83e), core = rgb(0x3e9a3a), dark = rgb(0x0a140a);
+// Brioche vapeur kawaii : pâte pastel plissée au sommet, grands yeux brillants, joues roses et petit sourire.
+// Robes : menthe, ciel, lilas, rose, fraise et, plus rare, arc-en-ciel pailleté.
+const BAO_COLORS = {
+  menthe: 0x62e2b4, ciel: 0x62c0f6, lilas: 0xb48cf2, rose: 0xffa2c4, fraise: 0xff6680,
+};
+function slime(variant = 'rose') {
+  const rainbow = variant === 'arc_en_ciel';
+  const base = rgb(BAO_COLORS[variant] ?? BAO_COLORS.rose);
+  const cream = rgb(0xfff6e6), ink = rgb(0x2a1838), iris = rgb(0x5a3a8c), shine = [255, 255, 255, 1];
+  const blush = rgb(0xff8fa8), smile = rgb(0x4a2030);
+  const RAINBOW = [0xfff0a0, 0xffc6a8, 0xffa8cc, 0xd8b0f4, 0xa8c8f8, 0x9ce8d8].map(rgb);
+  // Teinte de la pâte : unie (un peu plus claire en haut), ou en bandes pastel pour l'arc-en-ciel.
+  const dough = (p) => {
+    if (!rainbow) return mix(base, cream, Math.max(0, Math.min(0.35, (p.my - 0.4) * 0.3)));
+    const a = Math.atan2(p.mz, p.mx) / (Math.PI * 2) + 0.5 + p.my * 0.25 + vnoise(p.mx * 2, p.my * 2, p.mz * 2, 211) * 0.2;
+    const t = ((a % 1) + 1) % 1 * RAINBOW.length, k = Math.floor(t);
+    return mix(RAINBOW[k], RAINBOW[(k + 1) % RAINBOW.length], t - k);
+  };
+  // Plis rayonnants depuis le nœud du sommet, quelques paillettes.
+  const pleat = (p) => Math.cos(Math.atan2(p.mz, p.mx) * 9) > 0.72;
+  const sparkle = (p) => hash(Math.round(p.mx * 16), Math.round(p.my * 16), Math.round(p.mz * 16), 213) > (rainbow ? 0.95 : 0.993);
+  const skin = (p, { top = false } = {}) => {
+    if (sparkle(p)) return [...mix(dough(p), [255, 255, 255], 0.75), 1];
+    let c = dough(p);
+    if (top && pleat(p)) c = mul(c, 0.86);
+    if (p.face === 'ny') c = mul(c, 0.8);
+    return c;
+  };
+  // Visage, peint sur l'avant du corps (repère du modèle : x vers la gauche du mob, y vers le haut).
+  const face = (p) => {
+    if (p.face !== 'pz') return skin(p);
+    const x = p.mx, y = p.my;
+    for (const ex of [0.36, -0.36]) {
+      const dx = (x - ex) / 0.17, dy = (y - 0.6) / 0.2;
+      if (dx * dx + dy * dy < 1) {
+        if ((x - (ex + 0.06)) ** 2 + (y - 0.68) ** 2 < 0.004) return shine;           // reflet
+        if ((x - (ex - 0.06)) ** 2 + (y - 0.52) ** 2 < 0.0018) return shine;          // petit reflet
+        return y < 0.56 ? iris : ink;
+      }
+      const bx = (x - ex * 1.65) / 0.16, by = (y - 0.43) / 0.07;
+      if (bx * bx + by * by < 1) return mix(skin(p), blush, 0.75);                  // joues
+    }
+    const sy = 0.37 + 6 * x * x;                                                      // sourire
+    if (Math.abs(x) < 0.15 && Math.abs(y - sy) < 0.045) return smile;
+    return skin(p);
+  };
   return {
-    kind: 'slime', density: 12,
+    kind: 'slime', density: 14,
     parts: [
-      { name: 'core', size: [1.0, 1.0, 1.0], pivot: [0, 0.78, 0], paint: (p) => (vnoise(p.mx * 4, p.my * 4, p.mz * 4, 201) > 0.6 ? mul(core, 1.2) : core) },
-      { name: 'eyeL', geo: 'eye', size: [0.3, 0.34, 0.08], pivot: [0.4, 1.3, 0.92], paint: (p) => (p.face === 'pz' && p.i === 0 && p.j === 0 ? rgb(0xf0fff0) : dark) },
-      { name: 'eyeR', geo: 'eye', size: [0.3, 0.34, 0.08], pivot: [-0.4, 1.3, 0.92] },
-      { name: 'mouth', size: [0.24, 0.12, 0.08], pivot: [0.16, 0.84, 0.92], paint: () => dark },
-      {
-        name: 'shell', shell: true, size: [2.0, 2.0, 2.0], pivot: [0, 1.0, 0],
-        paint: (p) => (p.i === 0 || p.j === 0 || p.i === p.W - 1 || p.j === p.H - 1 ? edge : vnoise(p.mx * 3, p.my * 3, p.mz * 3, 203) > 0.7 ? mul(jelly, 1.12) : jelly),
-      },
+      { name: 'foot', size: [1.6, 0.14, 1.6], pivot: [0, 0.07, 0], paint: (p) => mul(skin(p), 0.9) },
+      { name: 'core', size: [1.9, 0.72, 1.9], pivot: [0, 0.5, 0], paint: face },
+      { name: 'shoulder', size: [1.62, 0.34, 1.62], pivot: [0, 1.03, 0], paint: (p) => skin(p, { top: true }) },
+      { name: 'crown', size: [1.12, 0.24, 1.12], pivot: [0, 1.32, 0], paint: (p) => skin(p, { top: true }) },
+      { name: 'knot', size: [0.42, 0.16, 0.42], pivot: [0, 1.52, 0], paint: (p) => mul(skin(p, { top: true }), 0.94) },
     ],
   };
 }

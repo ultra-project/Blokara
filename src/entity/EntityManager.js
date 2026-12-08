@@ -340,7 +340,7 @@ export class EntityManager {
       const r = mob.sizes[size].width * 0.6;
       for (let i = 0; i < n; i++) {
         const a = (i / n) * Math.PI * 2 + this.rng();
-        const child = this.spawnMob(mob.type, p.x + Math.cos(a) * r, p.y + 0.1, p.z + Math.sin(a) * r, { size });
+        const child = this.spawnMob(mob.type, p.x + Math.cos(a) * r, p.y + 0.1, p.z + Math.sin(a) * r, { size, variant: mob.variant });
         if (child.body.collides(this.reader)) child.body.position.set(p.x, p.y + 0.1, p.z);
         child.body.velocity.set(Math.cos(a) * 2.5, 4, Math.sin(a) * 2.5);
         child.target = mob.target;
