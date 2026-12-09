@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L62"
+community: "ChunkWriter"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "Mob.js"
-location: "L71"
+community: "SleepController"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/SleepController
 ---
 
 # .constructor()
 
 ## Connections
-- [[SniffGoal]] - `method` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/SleepController

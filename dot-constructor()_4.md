@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "Mob.js"
-location: "L871"
+community: "attelage.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/attelagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[CounselGoal]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

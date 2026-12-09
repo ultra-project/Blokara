@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "ParticlePool"
-location: "L31"
+community: "introWater.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticlePool
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-start()_21]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticlePool
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

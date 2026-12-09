@@ -15,6 +15,7 @@ tags:
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[WorldStorage.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]
+- [[buildingTextures.js]] - `imports` [EXTRACTED]
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]

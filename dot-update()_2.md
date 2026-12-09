@@ -15,7 +15,7 @@ tags:
 - [[dot-put()]] - `calls` [EXTRACTED]
 - [[LeashRenderer]] - `method` [EXTRACTED]
 - [[collarPoint()]] - `calls` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[frame()_2]] - `calls` [INFERRED]
 - [[holderPoint()]] - `calls` [EXTRACTED]
 - [[ropePoints()]] - `calls` [EXTRACTED]
 

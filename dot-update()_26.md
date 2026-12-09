@@ -1,21 +1,18 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "audio.test.js"
-location: "L470"
+community: "explosionFX.js"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/explosionFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-endTrack()]] - `calls` [EXTRACTED]
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()_1]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

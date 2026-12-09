@@ -10,15 +10,15 @@ members: 14
 ## Members
 - [[dot-build()_2]] - code - src/render/bannerCloth.js
 - [[dot-burst()]] - code - src/render/bannerCloth.js
-- [[dot-constructor()_48]] - code - src/render/bannerCloth.js
-- [[dot-count()]] - code - src/render/bannerCloth.js
+- [[dot-constructor()_22]] - code - src/render/bannerCloth.js
+- [[dot-count()_2]] - code - src/render/bannerCloth.js
 - [[dot-dispose()_3]] - code - src/render/bannerCloth.js
 - [[dot-fibers()]] - code - src/render/bannerCloth.js
-- [[dot-lightAt()_1]] - code - src/render/bannerCloth.js
-- [[dot-onPlace()]] - code - src/render/bannerCloth.js
+- [[dot-lightAt()_2]] - code - src/render/bannerCloth.js
+- [[dot-onPlace()_1]] - code - src/render/bannerCloth.js
 - [[dot-paint()]] - code - src/render/bannerCloth.js
-- [[dot-scan()_2]] - code - src/render/bannerCloth.js
-- [[dot-update()_11]] - code - src/render/bannerCloth.js
+- [[dot-scan()_1]] - code - src/render/bannerCloth.js
+- [[dot-update()_13]] - code - src/render/bannerCloth.js
 - [[dot-worldDir()]] - code - src/render/bannerCloth.js
 - [[dot-worldPoint()]] - code - src/render/bannerCloth.js
 - [[BannerCloth]] - code - src/render/bannerCloth.js
@@ -36,7 +36,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[BannerCloth]] - degree 15, connects to 2 communities
-- [[dot-scan()_2]] - degree 7, connects to 1 community
-- [[dot-update()_11]] - degree 6, connects to 1 community
+- [[dot-scan()_1]] - degree 7, connects to 1 community
+- [[dot-update()_13]] - degree 6, connects to 1 community
 - [[dot-build()_2]] - degree 5, connects to 1 community
 - [[dot-paint()]] - degree 5, connects to 1 community

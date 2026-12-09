@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "explosionFX.js"
-location: "L79"
+community: "Goal"
+location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[shadedCube()_1]] - `calls` [EXTRACTED]
+- [[FollowParentGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/Goal

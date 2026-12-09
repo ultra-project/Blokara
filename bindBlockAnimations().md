@@ -15,6 +15,6 @@ tags:
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[setup()_1]] - `calls` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

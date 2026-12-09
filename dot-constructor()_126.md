@@ -1,21 +1,22 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "t"
-location: "L66"
+community: "keybinds.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/keybindsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_10]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-read()]] - `calls` [EXTRACTED]
+- [[dot-render()_10]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
+- [[createRoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

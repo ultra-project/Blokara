@@ -1,22 +1,22 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "Throwables"
-location: "L162"
+community: "BannerCloth"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/BannerCloth
 ---
 
 # .update()
 
 ## Connections
-- [[dot-hitsMob()]] - `calls` [EXTRACTED]
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()_2]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
-- [[run()_3]] - `calls` [INFERRED]
-- [[solidAt()]] - `calls` [EXTRACTED]
+- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-fibers()]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[rowsAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Keybinds"
+community: "Options.js"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Optionsjs
 ---
 
 # .keysHtml()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-build()_10]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
-- [[escapeHtml()]] - `calls` [EXTRACTED]
+- [[escapeHtml()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "introWater.js"
-location: "L22"
+community: "explosionFX.js"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onResult()]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

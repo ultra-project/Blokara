@@ -12,7 +12,7 @@ tags:
 # .shoot()
 
 ## Connections
-- [[dot-tick()_48]] - `calls` [EXTRACTED]
+- [[dot-tick()_41]] - `calls` [EXTRACTED]
 - [[FletriGoal]] - `method` [EXTRACTED]
 - [[headPos()]] - `calls` [EXTRACTED]
 

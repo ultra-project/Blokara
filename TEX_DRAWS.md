@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "buildChunkMesh"
-location: "L21"
+community: "TerrainMaterial.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/TerrainMaterialjs
 ---
 
 # TEX_DRAWS
@@ -16,4 +16,4 @@ tags:
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

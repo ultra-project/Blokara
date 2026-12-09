@@ -12,7 +12,7 @@ tags:
 # animatedStation()
 
 ## Connections
-- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

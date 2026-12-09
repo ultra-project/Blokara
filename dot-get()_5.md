@@ -1,28 +1,25 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Blast.js"
-location: "L69"
+community: "Simulation"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/Simulation
 ---
 
 # .get()
 
 ## Connections
-- [[dot-_load()]] - `calls` [EXTRACTED]
-- [[dot-after()]] - `calls` [INFERRED]
-- [[dot-columnSky()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_112]] - `calls` [INFERRED]
-- [[dot-fallbackSkyLight()]] - `calls` [EXTRACTED]
-- [[dot-grassEaten()]] - `calls` [INFERRED]
-- [[dot-liquid()]] - `calls` [EXTRACTED]
-- [[dot-populateVillage()]] - `calls` [INFERRED]
-- [[dot-solid()]] - `calls` [EXTRACTED]
-- [[dot-top()]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
-- [[assertValidPath()]] - `calls` [INFERRED]
+- [[dot-destroyBlock()]] - `calls` [EXTRACTED]
+- [[dot-flowCosts()]] - `calls` [EXTRACTED]
+- [[dot-gravityTick()]] - `calls` [EXTRACTED]
+- [[dot-liquidTick()]] - `calls` [EXTRACTED]
+- [[dot-mixLava()]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-slope()]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

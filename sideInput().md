@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "emitPower"
+community: "voltite.js"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emitPower
+  - community/voltitejs
 ---
 
 # sideInput()
 
 ## Connections
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_6]] - `calls` [EXTRACTED]
 - [[emitPower()]] - `calls` [EXTRACTED]
 - [[isWire()]] - `calls` [EXTRACTED]
 - [[neighbor()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/emitPower
+#graphify/code #graphify/EXTRACTED #community/voltitejs

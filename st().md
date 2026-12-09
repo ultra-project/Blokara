@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "blocks.js"
+community: "behaviors.js"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/behaviorsjs
 ---
 
 # st()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBlock()]] - `calls` [INFERRED]
 - [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

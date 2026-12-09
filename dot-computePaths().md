@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager"
+community: "dynamite.test.js"
 location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/dynamitetestjs
 ---
 
 # .computePaths()
 
 ## Connections
-- [[dot-tick()_55]] - `calls` [EXTRACTED]
+- [[dot-tick()_31]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

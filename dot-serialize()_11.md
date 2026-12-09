@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Mob"
-location: "L1170"
+community: "potions-lot10.test.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/potions-lot10testjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[Mob]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

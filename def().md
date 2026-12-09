@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/objets.js"
 type: "code"
-community: "behaviors.js"
-location: "L20"
+community: "InventoryScreen.js"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/InventoryScreenjs
 ---
 
 # def()
 
 ## Connections
-- [[boxes()]] - `calls` [EXTRACTED]
-- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[brush()]] - `calls` [EXTRACTED]
+- [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

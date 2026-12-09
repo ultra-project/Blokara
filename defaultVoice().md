@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "mobVoices.js"
+community: "filter"
 location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobVoicesjs
+  - community/filter
 ---
 
 # defaultVoice()
@@ -15,8 +15,8 @@ tags:
 - [[hash01()]] - `calls` [EXTRACTED]
 - [[mobVoice()]] - `calls` [EXTRACTED]
 - [[mobVoices.js]] - `contains` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[rand()_2]] - `calls` [EXTRACTED]
 - [[shape()]] - `calls` [EXTRACTED]
 - [[vocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobVoicesjs
+#graphify/code #graphify/EXTRACTED #community/filter

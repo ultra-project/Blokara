@@ -1,26 +1,26 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "SleepController"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/SleepController
 ---
 
 # SleepController
 
 ## Connections
-- [[dot-active()_5]] - `method` [EXTRACTED]
-- [[dot-constructor()_133]] - `method` [EXTRACTED]
+- [[dot-active()]] - `method` [EXTRACTED]
+- [[dot-constructor()_18]] - `method` [EXTRACTED]
 - [[dot-monsterNear()]] - `method` [EXTRACTED]
 - [[dot-say()]] - `method` [EXTRACTED]
-- [[dot-start()_36]] - `method` [EXTRACTED]
-- [[dot-update()_46]] - `method` [EXTRACTED]
+- [[dot-start()_2]] - `method` [EXTRACTED]
+- [[dot-update()_10]] - `method` [EXTRACTED]
 - [[dot-wake()]] - `method` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]
 - [[sleep.js]] - `contains` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/SleepController

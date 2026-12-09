@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/livres.js"
 type: "code"
-community: "events.js"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/InventoryScreenjs
 ---
 
 # livres.js
@@ -26,4 +26,4 @@ tags:
 - [[saveDraft()]] - `contains` [EXTRACTED]
 - [[signBook()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "treeFall.js"
-location: "L163"
+community: "chestAnimations.js"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/chestAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

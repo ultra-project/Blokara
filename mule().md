@@ -12,7 +12,7 @@ tags:
 # mule()
 
 ## Connections
-- [[mix()]] - `calls` [EXTRACTED]
+- [[mix()_2]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()_3]] - `calls` [EXTRACTED]
 - [[quadAnimal()]] - `calls` [EXTRACTED]

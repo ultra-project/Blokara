@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
 - [[BannerCloth]] - `method` [EXTRACTED]
 - [[bannerSig()]] - `calls` [EXTRACTED]
 - [[clothRect()]] - `calls` [EXTRACTED]

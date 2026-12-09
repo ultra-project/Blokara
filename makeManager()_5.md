@@ -1,8 +1,8 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/elise-defis.test.js"
 type: "code"
 community: "getItem"
-location: "L37"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,8 +13,7 @@ tags:
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[makeWorld()_8]] - `calls` [EXTRACTED]
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[seeded()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

@@ -12,8 +12,8 @@ tags:
 # voltite-machines.js
 
 ## Connections
-- [[dot-key()]] - `indirect_call` [INFERRED]
-- [[B()_4]] - `contains` [EXTRACTED]
+- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[B()_3]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[containerAt()]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
-- [[def()_5]] - `contains` [EXTRACTED]
+- [[def()_6]] - `contains` [EXTRACTED]
 - [[dispense()]] - `contains` [EXTRACTED]
 - [[emitPower()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
@@ -53,7 +53,7 @@ tags:
 - [[fuelValue()]] - `imports` [EXTRACTED]
 - [[fullness()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[hookLine()]] - `contains` [EXTRACTED]
 - [[hopperStep()]] - `contains` [EXTRACTED]
 - [[ignite()]] - `imports` [EXTRACTED]
@@ -75,7 +75,7 @@ tags:
 - [[neighbor()]] - `imports` [EXTRACTED]
 - [[now()_1]] - `contains` [EXTRACTED]
 - [[onVoltiteFrame()]] - `imports` [EXTRACTED]
-- [[one()_3]] - `imports` [EXTRACTED]
+- [[one()_4]] - `imports` [EXTRACTED]
 - [[openTrapped]] - `contains` [EXTRACTED]
 - [[placeLiquid()]] - `contains` [EXTRACTED]
 - [[posKey()_1]] - `contains` [EXTRACTED]

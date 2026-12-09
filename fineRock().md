@@ -1,20 +1,21 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
-location: "L379"
+community: "ramp"
+location: "L392"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/ramp
 ---
 
 # fineRock()
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `indirect_call` [INFERRED]
 - [[fbm()]] - `calls` [EXTRACTED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
+- [[tileNoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/ramp

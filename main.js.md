@@ -12,7 +12,7 @@ tags:
 # main.js
 
 ## Connections
-- [[ACHIEVEMENTS_2]] - `imports` [EXTRACTED]
+- [[ACHIEVEMENTS_1]] - `imports` [EXTRACTED]
 - [[AchievementToast]] - `imports` [EXTRACTED]
 - [[Achievements]] - `imports` [EXTRACTED]
 - [[AchievementsView.js]] - `imports_from` [EXTRACTED]
@@ -127,7 +127,7 @@ tags:
 - [[WorldStorage]] - `imports` [EXTRACTED]
 - [[WorldStorage.js]] - `imports_from` [EXTRACTED]
 - [[achToast]] - `contains` [EXTRACTED]
-- [[achievements_1]] - `contains` [EXTRACTED]
+- [[achievements_2]] - `contains` [EXTRACTED]
 - [[achievements.js]] - `imports_from` [EXTRACTED]
 - [[applyQuality()]] - `contains` [EXTRACTED]
 - [[applyRenderDistance()]] - `contains` [EXTRACTED]
@@ -195,7 +195,7 @@ tags:
 - [[findSpawn()]] - `contains` [EXTRACTED]
 - [[fixedDayCycle]] - `contains` [EXTRACTED]
 - [[formatDuration()]] - `imports` [EXTRACTED]
-- [[frame()_1]] - `contains` [EXTRACTED]
+- [[frame()_2]] - `contains` [EXTRACTED]
 - [[frissons_1]] - `contains` [EXTRACTED]
 - [[frissons.js]] - `imports_from` [EXTRACTED]
 - [[fx]] - `contains` [EXTRACTED]
@@ -260,7 +260,7 @@ tags:
 - [[previewWarmObjects()]] - `imports` [EXTRACTED]
 - [[qualityLevel()]] - `indirect_call` [INFERRED]
 - [[quitToTitle()]] - `contains` [EXTRACTED]
-- [[ready()_1]] - `contains` [EXTRACTED]
+- [[ready()]] - `contains` [EXTRACTED]
 - [[removeAchievements()]] - `imports` [EXTRACTED]
 - [[removeHostiles()]] - `contains` [EXTRACTED]
 - [[removeStats()]] - `imports` [EXTRACTED]
@@ -277,7 +277,7 @@ tags:
 - [[setTerrainMaterial()]] - `imports` [EXTRACTED]
 - [[setTridentModel()]] - `imports` [EXTRACTED]
 - [[shaderGuard.js]] - `imports_from` [EXTRACTED]
-- [[sheet_2]] - `contains` [EXTRACTED]
+- [[sheet_1]] - `contains` [EXTRACTED]
 - [[shellBoxes_1]] - `contains` [EXTRACTED]
 - [[shellBoxes.js]] - `imports_from` [EXTRACTED]
 - [[showCurseFlash()]] - `imports` [EXTRACTED]
@@ -329,7 +329,7 @@ tags:
 - [[weatherSounds.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnims]] - `contains` [EXTRACTED]
-- [[world_3]] - `contains` [EXTRACTED]
+- [[world_2]] - `contains` [EXTRACTED]
 - [[worldMap_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainjs

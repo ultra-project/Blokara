@@ -1,20 +1,18 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Player"
-location: "L645"
+community: "dynamite.test.js"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/dynamitetestjs
 ---
 
 # .sweep()
 
 ## Connections
-- [[dot-aabb()]] - `calls` [EXTRACTED]
-- [[dot-boxesIn()]] - `calls` [EXTRACTED]
-- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-tick()_31]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

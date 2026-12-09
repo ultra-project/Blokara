@@ -1,17 +1,23 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "WeatherState"
-location: "L294"
+community: "SleepController"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/SleepController
 ---
 
 # .update()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[dot-monsterNear()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[dot-wake()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[canSleepAt()]] - `calls` [EXTRACTED]
+- [[dayTicks()]] - `calls` [EXTRACTED]
+- [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/SleepController

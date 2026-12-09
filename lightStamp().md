@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "buildHeldItem"
+community: "AvatarPreview.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/AvatarPreviewjs
 ---
 
 # lightStamp()
@@ -15,4 +15,4 @@ tags:
 - [[guardShaders()]] - `calls` [EXTRACTED]
 - [[shaderGuard.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

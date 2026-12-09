@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "getItem"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/InventoryScreenjs
 ---
 
 # InventoryScreen.js
@@ -72,18 +72,18 @@ tags:
 - [[enchantLabel()]] - `imports` [EXTRACTED]
 - [[enchantOffers()]] - `imports` [EXTRACTED]
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
-- [[escapeHtml()_1]] - `contains` [EXTRACTED]
+- [[escapeHtml()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[fitsSlot()]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[i18n.js]] - `imports_from` [EXTRACTED]
 - [[icon()]] - `imports` [EXTRACTED]
 - [[iconURL()]] - `imports` [EXTRACTED]
 - [[ingredientItems()]] - `imports` [EXTRACTED]
-- [[insertInto()_1]] - `imports` [EXTRACTED]
+- [[insertInto()]] - `imports` [EXTRACTED]
 - [[isBundle()]] - `imports` [EXTRACTED]
 - [[isEnchantable()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
@@ -122,4 +122,4 @@ tags:
 - [[trimLabel()]] - `imports` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

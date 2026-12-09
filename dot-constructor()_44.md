@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "TrialFX"
-location: "L89"
+community: "Preparation"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/Preparation
 ---
 
 # .constructor()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
-- [[keyVoxels()]] - `calls` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/Preparation

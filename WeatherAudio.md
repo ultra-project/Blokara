@@ -12,10 +12,10 @@ tags:
 # WeatherAudio
 
 ## Connections
-- [[dot-build()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_51]] - `method` [EXTRACTED]
+- [[dot-build()_4]] - `method` [EXTRACTED]
+- [[dot-constructor()_32]] - `method` [EXTRACTED]
 - [[dot-thunder()]] - `method` [EXTRACTED]
-- [[dot-update()_14]] - `method` [EXTRACTED]
+- [[dot-update()_19]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[weatherSounds.js]] - `contains` [EXTRACTED]
 

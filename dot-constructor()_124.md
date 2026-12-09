@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "t"
-location: "L7"
+community: "audio.test.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_8]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

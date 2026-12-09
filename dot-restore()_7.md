@@ -1,23 +1,23 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L1896"
+community: "potions-lot10.test.js"
+location: "L1248"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - graphify/INFERRED
+  - community/potions-lot10testjs
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-clear()_10]] - `calls` [EXTRACTED]
-- [[dot-spawnItem()]] - `calls` [EXTRACTED]
-- [[dot-spawnMob()]] - `calls` [EXTRACTED]
-- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[setAbsorbed()]] - `calls` [EXTRACTED]
+- [[dot-add()_3]] - `calls` [INFERRED]
+- [[dot-respawn()]] - `calls` [EXTRACTED]
+- [[dot-restore()_3]] - `calls` [INFERRED]
+- [[dot-restore()_2]] - `calls` [INFERRED]
+- [[dot-restore()_8]] - `calls` [INFERRED]
+- [[dot-spawnAt()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/INFERRED #community/potions-lot10testjs

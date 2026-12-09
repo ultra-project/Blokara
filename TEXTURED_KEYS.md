@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "buildChunkMesh"
-location: "L729"
+community: "blockTextures.js"
+location: "L782"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/blockTexturesjs
 ---
 
 # TEXTURED_KEYS
@@ -15,4 +15,4 @@ tags:
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Blokara"
-location: "L976"
+community: "Mob.js"
+location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/Mobjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[dot-near()_7]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[SulfurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blokara
+#graphify/code #graphify/EXTRACTED #community/Mobjs

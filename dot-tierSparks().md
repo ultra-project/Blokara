@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "beaconBeams.js"
+community: "balise.js"
 location: "L506"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/balisejs
 ---
 
 # .tierSparks()
@@ -15,6 +15,6 @@ tags:
 - [[dot-shard()]] - `calls` [EXTRACTED]
 - [[dot-updateRig()]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
-- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[rnd()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "events.js"
+community: "InventoryScreen.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/InventoryScreenjs
 ---
 
 # REVEALED
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

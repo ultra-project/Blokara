@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "MobArmorFX"
-location: "L21"
+community: "Stats"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MobArmorFX
+  - community/Stats
 ---
 
 # .constructor()
 
 ## Connections
-- [[MobArmorFX]] - `method` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MobArmorFX
+#graphify/code #graphify/EXTRACTED #community/Stats

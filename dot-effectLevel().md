@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: ".updateVitals"
+community: "potions-lot10.test.js"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateVitals
+  - community/potions-lot10testjs
 ---
 
 # .effectLevel()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [EXTRACTED]
-- [[dot-tick()_29]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
+- [[dot-tick()_56]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateVitals
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

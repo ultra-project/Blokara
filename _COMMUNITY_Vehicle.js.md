@@ -8,13 +8,13 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[dot-alive()]] - code - src/entity/Vehicle.js
+- [[dot-alive()_1]] - code - src/entity/Vehicle.js
 - [[dot-attach()_3]] - code - src/entity/Vehicle.js
 - [[dot-exitSpot()]] - code - src/entity/Vehicle.js
 - [[dot-hit()_1]] - code - src/entity/Vehicle.js
 - [[dot-input()]] - code - src/entity/Vehicle.js
 - [[dot-nextRail()]] - code - src/entity/Vehicle.js
-- [[dot-position()_2]] - code - src/entity/Vehicle.js
+- [[dot-position()_3]] - code - src/entity/Vehicle.js
 - [[dot-railAt()]] - code - src/entity/Vehicle.js
 - [[dot-render()_9]] - code - src/entity/Vehicle.js
 - [[dot-seat()_1]] - code - src/entity/Vehicle.js
@@ -34,7 +34,7 @@ members: 31
 - [[SPECS]] - code - src/entity/Vehicle.js
 - [[Vehicle]] - code - src/entity/Vehicle.js
 - [[Vehicle.js]] - code - src/entity/Vehicle.js
-- [[clamp()_3]] - code - src/entity/Vehicle.js
+- [[clamp()_4]] - code - src/entity/Vehicle.js
 - [[railExits()]] - code - src/entity/Vehicle.js
 - [[railHeight()]] - code - src/entity/Vehicle.js
 - [[railUp()]] - code - src/entity/Vehicle.js
@@ -48,22 +48,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_EntityManager.js]]
-- 4 edges to [[_COMMUNITY_EntityManager]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_blockReader.js]]
+- 5 edges to [[_COMMUNITY_blockReader.js]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
 - 3 edges to [[_COMMUNITY_dynamite.test.js]]
-- 3 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_ai-merveilles.js]]
+- 3 edges to [[_COMMUNITY_EntityManager]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_entity.test.js]]
+- 2 edges to [[_COMMUNITY_transport.test.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
 - 1 edge to [[_COMMUNITY_Blast.js]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
 
 ## Top bridge nodes
-- [[Vehicle.js]] - degree 29, connects to 8 communities
-- [[IS_WATER_1]] - degree 6, connects to 3 communities
-- [[Vehicle]] - degree 19, connects to 2 communities
-- [[dot-spawnVehicle()]] - degree 4, connects to 2 communities
+- [[Vehicle.js]] - degree 29, connects to 9 communities
+- [[IS_WATER_1]] - degree 6, connects to 4 communities
+- [[Vehicle]] - degree 19, connects to 3 communities
 - [[dot-serialize()_9]] - degree 3, connects to 2 communities
+- [[dot-spawnVehicle()]] - degree 4, connects to 1 community

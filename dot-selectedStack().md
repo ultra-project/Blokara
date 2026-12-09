@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Inventory"
+community: ".get"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/get
 ---
 
 # .selectedStack()
 
 ## Connections
-- [[dot-get()_7]] - `calls` [INFERRED]
+- [[dot-get()_2]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/get

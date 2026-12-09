@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Mob.js"
-location: "L81"
+community: "CloudGoal"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/CloudGoal
 ---
 
 # .canContinue()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/CloudGoal

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "crafting.js"
+community: "NetherGenerator.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/NetherGeneratorjs
 ---
 
 # DIMENSIONS
@@ -15,4 +15,4 @@ tags:
 - [[dimensions.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

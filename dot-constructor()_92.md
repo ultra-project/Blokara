@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "audio.test.js"
-location: "L17"
+community: "frissons.js"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/frissonsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager.js"
+community: "entity.test.js"
 location: "L1459"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/entitytestjs
 ---
 
 # .updateItems()
 
 ## Connections
-- [[dot-tick()_55]] - `calls` [EXTRACTED]
+- [[dot-tick()_31]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[canMergeStacks()]] - `calls` [EXTRACTED]
 - [[mergeStacks()]] - `calls` [EXTRACTED]
 - [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

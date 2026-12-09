@@ -1,17 +1,20 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "creatures-lot6e.test.js"
-location: "L148"
+community: ".serialize"
+location: "L1237"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/creatures-lot6etestjs
+  - graphify/INFERRED
+  - community/serialize
 ---
 
 # .serialize()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-serialize()_3]] - `calls` [INFERRED]
+- [[dot-serialize()_5]] - `calls` [INFERRED]
+- [[dot-serialize()_2]] - `calls` [INFERRED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs
+#graphify/code #graphify/INFERRED #community/serialize

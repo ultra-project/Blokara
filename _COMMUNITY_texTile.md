@@ -1,20 +1,24 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # texTile
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[dot-constructor()_54]] - code - src/world/blockTextures.js
-- [[dot-each()_1]] - code - src/world/blockTextures.js
-- [[dot-get()_2]] - code - src/world/blockTextures.js
+- [[dot-constructor()_24]] - code - src/world/blockTextures.js
+- [[dot-each()]] - code - src/world/blockTextures.js
+- [[dot-get()_1]] - code - src/world/blockTextures.js
+- [[dot-getA()]] - code - src/world/blockTextures.js
 - [[dot-set()_3]] - code - src/world/blockTextures.js
+- [[dot-setA()]] - code - src/world/blockTextures.js
 - [[dot-shade()]] - code - src/world/blockTextures.js
 - [[Tile]] - code - src/world/blockTextures.js
-- [[lum()_1]] - code - src/world/blockTextures.js
+- [[W()]] - code - src/world/blockTextures.js
+- [[clamp01()_1]] - code - src/world/blockTextures.js
+- [[lum()]] - code - src/world/blockTextures.js
 - [[rng()_2]] - code - src/world/blockTextures.js
 - [[texPixel()]] - code - src/world/blockTextures.js
 - [[texTile()]] - code - src/world/blockTextures.js
@@ -27,14 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_blockTextures.js]]
-- 2 edges to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
-- 1 edge to [[_COMMUNITY_buildChunkMesh]]
+- 7 edges to [[_COMMUNITY_blockTextures.js]]
+- 5 edges to [[_COMMUNITY_ramp]]
+- 3 edges to [[_COMMUNITY_itemsicons.js]]
+- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_AvatarPreview.js]]
 
 ## Top bridge nodes
-- [[texTile()]] - degree 11, connects to 3 communities
-- [[texPixel()]] - degree 4, connects to 2 communities
-- [[Tile]] - degree 7, connects to 1 community
-- [[dot-get()_2]] - degree 4, connects to 1 community
-- [[dot-set()_3]] - degree 3, connects to 1 community
+- [[texTile()]] - degree 13, connects to 3 communities
+- [[W()]] - degree 9, connects to 3 communities
+- [[texPixel()]] - degree 5, connects to 2 communities
+- [[clamp01()_1]] - degree 3, connects to 2 communities
+- [[Tile]] - degree 9, connects to 1 community

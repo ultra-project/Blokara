@@ -1,20 +1,19 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: ".restore"
-location: "L87"
+community: "Simulation"
+location: "L560"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/Simulation
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-restore()_5]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[dot-park()]] - `calls` [EXTRACTED]
+- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/Simulation

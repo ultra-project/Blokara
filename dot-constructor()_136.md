@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "commands.js"
-location: "L5"
+community: "particles.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/particlesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_11]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

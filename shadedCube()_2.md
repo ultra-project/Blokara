@@ -12,7 +12,7 @@ tags:
 # shadedCube()
 
 ## Connections
-- [[dot-constructor()_141]] - `calls` [EXTRACTED]
+- [[dot-constructor()_137]] - `calls` [EXTRACTED]
 - [[poleSlideFX.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

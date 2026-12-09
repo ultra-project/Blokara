@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "mannequins.js"
-location: "L39"
+community: "bannerPatterns.js"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/bannerPatternsjs
 ---
 
 # hash()
 
 ## Connections
-- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[bannerPatterns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/weather.js"
 type: "code"
-community: "Weather.js"
+community: "trident.js"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/tridentjs
 ---
 
 # isRainingAt()
@@ -21,4 +21,4 @@ tags:
 - [[weather.js]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/tridentjs

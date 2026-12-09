@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "retintAll"
+community: "vnoise"
 location: "L1275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/retintAll
+  - community/vnoise
 ---
 
 # sanglier_ardent()
@@ -18,4 +18,4 @@ tags:
 - [[sanglier_zombifie()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/retintAll
+#graphify/code #graphify/EXTRACTED #community/vnoise

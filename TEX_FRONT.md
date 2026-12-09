@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "buildChunkMesh"
-location: "L635"
+community: "items/icons.js"
+location: "L655"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/items/iconsjs
 ---
 
 # TEX_FRONT
@@ -16,4 +16,4 @@ tags:
 - [[itemsicons.js]] - `imports` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

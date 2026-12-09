@@ -12,7 +12,7 @@ tags:
 # .park()
 
 ## Connections
-- [[dot-restore()_8]] - `calls` [EXTRACTED]
+- [[dot-restore()_4]] - `calls` [EXTRACTED]
 - [[dot-runScheduled()]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
 

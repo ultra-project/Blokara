@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "texTile"
-location: "L90"
+community: "balise.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/balisejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/balisejs

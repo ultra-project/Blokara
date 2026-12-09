@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "EliseGenerator"
+community: ".landmarkColumn"
 location: "L534"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/landmarkColumn
 ---
 
 # .landmarkColumn()
@@ -19,4 +19,4 @@ tags:
 - [[dot-institutionTower()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/landmarkColumn

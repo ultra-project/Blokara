@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "enchantFX.js"
+community: "Player.js"
 location: "L792"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantFXjs
+  - community/Playerjs
 ---
 
 # .clickEnchant()
@@ -19,4 +19,4 @@ tags:
 - [[bookCost()]] - `calls` [EXTRACTED]
 - [[enchantBurstUI()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantFXjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

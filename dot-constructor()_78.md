@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "LucineGoal"
-location: "L78"
+community: "dynamite.test.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

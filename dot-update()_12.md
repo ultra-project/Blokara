@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "WeaponFX"
-location: "L165"
+community: ".step"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/step
 ---
 
 # .update()
 
 ## Connections
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/step

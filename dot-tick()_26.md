@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Quality.js"
-location: "L94"
+community: "buildGoals"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/buildGoals
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
-- [[run()_2]] - `calls` [INFERRED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

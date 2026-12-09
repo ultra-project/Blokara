@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-level()_1]] - `calls` [EXTRACTED]
 - [[dot-paint()_1]] - `calls` [EXTRACTED]
-- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
 - [[WaterSim]] - `method` [EXTRACTED]
 - [[smooth()_4]] - `calls` [EXTRACTED]
 

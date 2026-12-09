@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "ItemPreview"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/ItemPreview
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

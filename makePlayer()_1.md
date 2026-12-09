@@ -1,18 +1,18 @@
 ---
-source_file: "tests/player.test.js"
+source_file: "tests/mannequin.test.js"
 type: "code"
-community: "three"
-location: "L10"
+community: "Player.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Playerjs
 ---
 
 # makePlayer()
 
 ## Connections
-- [[platform()_1]] - `calls` [EXTRACTED]
-- [[player.test.js]] - `contains` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[mannequin.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Playerjs

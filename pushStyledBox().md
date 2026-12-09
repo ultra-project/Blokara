@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
-location: "L1170"
+community: "items/icons.js"
+location: "L1186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/items/iconsjs
 ---
 
 # pushStyledBox()
@@ -18,4 +18,4 @@ tags:
 - [[pushModel()]] - `calls` [EXTRACTED]
 - [[pushStation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

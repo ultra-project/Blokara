@@ -12,7 +12,7 @@ tags:
 # ._load()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[dot-ready()]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 

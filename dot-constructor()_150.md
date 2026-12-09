@@ -1,25 +1,24 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "Inventory"
-location: "L59"
+community: "Options.js"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/Optionsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-bindEvents()]] - `calls` [EXTRACTED]
-- [[dot-onChange()_2]] - `calls` [INFERRED]
-- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
-- [[Experience]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[createCrack()]] - `calls` [EXTRACTED]
-- [[createHighlight()]] - `calls` [EXTRACTED]
+- [[dot-build()_10]] - `calls` [EXTRACTED]
+- [[dot-close()_11]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-onInput()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
+- [[loadOptions()]] - `calls` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

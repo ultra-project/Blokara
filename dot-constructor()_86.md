@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "introWater.js"
-location: "L104"
+community: "explosionFX.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[rng()_4]] - `calls` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

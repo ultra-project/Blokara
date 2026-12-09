@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "offline.js"
+community: "rand"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/rand
 ---
 
 # ambience.js
@@ -29,8 +29,8 @@ tags:
 - [[noise()]] - `imports` [EXTRACTED]
 - [[noiseBuffer()]] - `imports` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
-- [[pick()_2]] - `imports` [EXTRACTED]
-- [[rand()]] - `imports` [EXTRACTED]
+- [[pick()_3]] - `imports` [EXTRACTED]
+- [[rand()_2]] - `imports` [EXTRACTED]
 - [[rumbleSound()]] - `contains` [EXTRACTED]
 - [[smooth()_6]] - `contains` [EXTRACTED]
 - [[sweepOsc()]] - `imports` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[waterfallLevel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/rand

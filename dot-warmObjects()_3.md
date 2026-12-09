@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "TrialFX"
-location: "L547"
+community: "balise.js"
+location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/balisejs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/balisejs

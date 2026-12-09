@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
+community: "glow"
 location: "L1319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/glow
 ---
 
 # flambeur()
@@ -17,4 +17,4 @@ tags:
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/glow

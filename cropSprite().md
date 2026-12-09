@@ -17,10 +17,10 @@ tags:
 - [[dot-rect()]] - `calls` [INFERRED]
 - [[dot-set()_9]] - `calls` [INFERRED]
 - [[blades()]] - `calls` [EXTRACTED]
-- [[hex()_2]] - `calls` [EXTRACTED]
+- [[hex()_3]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[mixc()]] - `calls` [EXTRACTED]
-- [[sh()]] - `calls` [EXTRACTED]
+- [[sh()_1]] - `calls` [EXTRACTED]
 - [[spritePixels()]] - `calls` [EXTRACTED]
 - [[toByte()]] - `calls` [EXTRACTED]
 

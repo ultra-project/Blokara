@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "bannerPatterns.js"
-location: "L2088"
+location: "L2108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -18,7 +18,7 @@ tags:
 - [[drawMask()]] - `calls` [EXTRACTED]
 - [[drawTemplateIcon()]] - `calls` [EXTRACTED]
 - [[encodeIcons()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[iconCanvas()]] - `calls` [EXTRACTED]
 - [[iconMask()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]

@@ -48,6 +48,7 @@ tags:
 - [[blocs.test.js]] - `imports` [EXTRACTED]
 - [[bois.test.js]] - `imports` [EXTRACTED]
 - [[boite-clapet.test.js]] - `imports` [EXTRACTED]
+- [[buildingTextures.js]] - `imports` [EXTRACTED]
 - [[carrieres.test.js]] - `imports` [EXTRACTED]
 - [[categories.js]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]

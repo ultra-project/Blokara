@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "t"
-location: "L142"
+community: "workbenchAnimations.js"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/workbenchAnimationsjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_126]] - `calls` [EXTRACTED]
-- [[dot-onClose()_5]] - `calls` [EXTRACTED]
-- [[dot-trade()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[dot-start()_34]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

@@ -1,19 +1,19 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "InventoryScreen"
-location: "L2148"
+community: "bannerPatterns.js"
+location: "L2168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/bannerPatternsjs
 ---
 
 # iconURL()
 
 ## Connections
 - [[dot-bookCell()]] - `calls` [EXTRACTED]
-- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-next()]] - `calls` [EXTRACTED]
 - [[dot-pickup()]] - `calls` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[stackIconURL()]] - `calls` [EXTRACTED]
 - [[stackIcons.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

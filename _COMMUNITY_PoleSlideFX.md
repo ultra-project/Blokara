@@ -9,20 +9,20 @@ members: 25
 
 ## Members
 - [[dot-add()_5]] - code - src/render/poleSlideFX.js
-- [[dot-clear()_11]] - code - src/render/poleSlideFX.js
-- [[dot-constructor()_141]] - code - src/render/poleSlideFX.js
+- [[dot-clear()_12]] - code - src/render/poleSlideFX.js
+- [[dot-constructor()_137]] - code - src/render/poleSlideFX.js
 - [[dot-contact()]] - code - src/render/poleSlideFX.js
 - [[dot-dispose()_12]] - code - src/render/poleSlideFX.js
 - [[dot-frame()_2]] - code - src/render/poleSlideFX.js
 - [[dot-grab()]] - code - src/render/poleSlideFX.js
 - [[dot-groundBelow()]] - code - src/render/poleSlideFX.js
 - [[dot-heatBand()]] - code - src/render/poleSlideFX.js
-- [[dot-land()]] - code - src/render/poleSlideFX.js
+- [[dot-land()_1]] - code - src/render/poleSlideFX.js
 - [[dot-move()_1]] - code - src/render/poleSlideFX.js
 - [[dot-release()_1]] - code - src/render/poleSlideFX.js
 - [[dot-sliding()]] - code - src/render/poleSlideFX.js
 - [[dot-spark()_2]] - code - src/render/poleSlideFX.js
-- [[dot-update()_51]] - code - src/render/poleSlideFX.js
+- [[dot-update()_52]] - code - src/render/poleSlideFX.js
 - [[HEAT_RAMP]] - code - src/render/poleSlideFX.js
 - [[KIND_2]] - code - src/render/poleSlideFX.js
 - [[MAX_POLE_VOXELS]] - code - src/render/poleSlideFX.js
@@ -44,9 +44,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[poleSlideFX.js]] - degree 13, connects to 3 communities
 - [[PoleSlideFX]] - degree 17, connects to 1 community
-- [[dot-update()_51]] - degree 6, connects to 1 community
+- [[dot-update()_52]] - degree 6, connects to 1 community

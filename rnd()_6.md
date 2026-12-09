@@ -1,22 +1,23 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "ElytraFX"
-location: "L12"
+community: "balise.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/balisejs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onBoost()]] - `calls` [EXTRACTED]
-- [[dot-onClose()]] - `calls` [EXTRACTED]
-- [[dot-onCrash()]] - `calls` [EXTRACTED]
-- [[dot-onOpen()]] - `calls` [EXTRACTED]
-- [[dot-update()_16]] - `calls` [EXTRACTED]
-- [[elytraFX.js]] - `contains` [EXTRACTED]
+- [[dot-ambient()]] - `calls` [EXTRACTED]
+- [[dot-burst()_1]] - `calls` [EXTRACTED]
+- [[dot-deactivate()]] - `calls` [EXTRACTED]
+- [[dot-suck()]] - `calls` [EXTRACTED]
+- [[dot-tierSparks()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[beaconBeams.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/balisejs

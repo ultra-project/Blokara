@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-areaReady()]] - `method` [EXTRACTED]
-- [[dot-constructor()_30]] - `calls` [EXTRACTED]
-- [[dot-constructor()_131]] - `method` [EXTRACTED]
+- [[dot-constructor()_141]] - `calls` [EXTRACTED]
+- [[dot-constructor()_125]] - `method` [EXTRACTED]
 - [[dot-destroyBlock()]] - `method` [EXTRACTED]
 - [[dot-flowCosts()]] - `method` [EXTRACTED]
-- [[dot-get()_6]] - `method` [EXTRACTED]
+- [[dot-get()_5]] - `method` [EXTRACTED]
 - [[dot-gravityTick()]] - `method` [EXTRACTED]
 - [[dot-invalidateCache()]] - `method` [EXTRACTED]
 - [[dot-lavaRate()]] - `method` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[dot-refreshActive()]] - `method` [EXTRACTED]
 - [[dot-refreshBehaviors()]] - `method` [EXTRACTED]
 - [[dot-replace()]] - `method` [EXTRACTED]
-- [[dot-restore()_8]] - `method` [EXTRACTED]
+- [[dot-restore()_4]] - `method` [EXTRACTED]
 - [[dot-rng()]] - `method` [EXTRACTED]
 - [[dot-run()_1]] - `method` [EXTRACTED]
 - [[dot-runRandom()]] - `method` [EXTRACTED]

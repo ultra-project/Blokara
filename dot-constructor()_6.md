@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "Mob.js"
-location: "L285"
+community: "WeatherState"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/WeatherState
 ---
 
 # .constructor()
 
 ## Connections
-- [[FollowParentGoal]] - `method` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

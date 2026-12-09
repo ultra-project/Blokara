@@ -29,7 +29,7 @@ members: 28
 - [[dot-takeUnsaved()]] - code - src/world/World.js
 - [[dot-tryMesh()]] - code - src/world/World.js
 - [[dot-unloadFar()]] - code - src/world/World.js
-- [[dot-update()_48]] - code - src/world/World.js
+- [[dot-update()_50]] - code - src/world/World.js
 - [[dot-updateShaders()]] - code - src/world/World.js
 - [[World]] - code - src/world/World.js
 - [[equalBytes()]] - code - src/world/World.js
@@ -47,17 +47,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 24 edges to [[_COMMUNITY_blockIndex]]
 - 11 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 6 edges to [[_COMMUNITY_LightEngine]]
+- 8 edges to [[_COMMUNITY_behaviors.js]]
+- 7 edges to [[_COMMUNITY_LightEngine]]
 - 5 edges to [[_COMMUNITY_Simulation]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
 - 1 edge to [[_COMMUNITY_buildChunkMesh]]
 
 ## Top bridge nodes
-- [[World]] - degree 53, connects to 9 communities
+- [[World]] - degree 53, connects to 7 communities
 - [[dot-setBlock()]] - degree 11, connects to 3 communities
 - [[dot-requestData()]] - degree 8, connects to 2 communities
 - [[dot-stitchPending()]] - degree 7, connects to 2 communities

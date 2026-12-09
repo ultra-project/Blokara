@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "portal.js"
-location: "L177"
+community: "NetherGenerator.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

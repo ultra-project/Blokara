@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "TrialFX"
-location: "L179"
+community: "SleepController"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/SleepController
 ---
 
 # .active()
 
 ## Connections
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/SleepController

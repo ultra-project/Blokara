@@ -1,17 +1,28 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Keybinds"
-location: "L81"
+community: "Blast.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Blastjs
 ---
 
 # .get()
 
 ## Connections
-- [[Keybinds]] - `method` [EXTRACTED]
+- [[dot-_load()]] - `calls` [EXTRACTED]
+- [[dot-after()]] - `calls` [INFERRED]
+- [[dot-columnSky()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_96]] - `calls` [INFERRED]
+- [[dot-fallbackSkyLight()]] - `calls` [EXTRACTED]
+- [[dot-grassEaten()]] - `calls` [INFERRED]
+- [[dot-liquid()]] - `calls` [EXTRACTED]
+- [[dot-populateVillage()]] - `calls` [INFERRED]
+- [[dot-solid()]] - `calls` [EXTRACTED]
+- [[dot-top()]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
+- [[assertValidPath()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Blastjs

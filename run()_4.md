@@ -1,18 +1,18 @@
 ---
-source_file: "tests/weather.test.js"
+source_file: "tests/throwables.test.js"
 type: "code"
-community: ".update"
-location: "L18"
+community: "Throwables"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/Throwables
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_19]] - `calls` [INFERRED]
-- [[weather.test.js]] - `contains` [EXTRACTED]
+- [[dot-update()_16]] - `calls` [INFERRED]
+- [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/Throwables

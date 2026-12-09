@@ -1,20 +1,23 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "Achievements"
-location: "L224"
+community: "potions-lot10.test.js"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/potions-lot10testjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-save()_4]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
+- [[dot-effectLevel()]] - `calls` [EXTRACTED]
+- [[dot-hasEffect()]] - `calls` [EXTRACTED]
+- [[dot-heal()]] - `calls` [EXTRACTED]
+- [[dot-updateVitals()]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

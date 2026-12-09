@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blocs.js]] - `contains` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
-- [[def()_7]] - `calls` [EXTRACTED]
+- [[def()_9]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocsjs

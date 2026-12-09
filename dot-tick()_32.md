@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "EatGrassGoal"
-location: "L215"
+community: "dynamite.test.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EatGrassGoal
+  - community/dynamitetestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-grassAt()]] - `calls` [EXTRACTED]
-- [[EatGrassGoal]] - `method` [EXTRACTED]
+- [[dot-detonate()]] - `calls` [EXTRACTED]
+- [[dot-tick()_31]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EatGrassGoal
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

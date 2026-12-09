@@ -12,7 +12,7 @@ tags:
 # rayGrid()
 
 ## Connections
-- [[dot-constructor()_112]] - `calls` [EXTRACTED]
+- [[dot-constructor()_96]] - `calls` [EXTRACTED]
 - [[Blast.js]] - `imports` [EXTRACTED]
 - [[explosifs.test.js]] - `imports` [EXTRACTED]
 - [[explosives.js]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.test.js"
+community: "balise.js"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/balisejs
 ---
 
 # inRange()
@@ -16,4 +16,4 @@ tags:
 - [[beaconRange()]] - `calls` [EXTRACTED]
 - [[pulseBeacon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

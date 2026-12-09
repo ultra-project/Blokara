@@ -1,18 +1,18 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "pyramides.test.js"
-location: "L22"
+community: "behaviors.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pyramidestestjs
+  - community/behaviorsjs
 ---
 
 # key()
 
 ## Connections
-- [[at()_1]] - `calls` [EXTRACTED]
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[dot-getBlock()]] - `calls` [INFERRED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pyramidestestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

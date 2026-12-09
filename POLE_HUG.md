@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampes.js"
 type: "code"
-community: "Player.js"
+community: "mobilier.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/mobilierjs
 ---
 
 # POLE_HUG
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[rampes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

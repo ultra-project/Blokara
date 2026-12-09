@@ -1,23 +1,17 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "World"
-location: "L264"
+community: "TerrainMaterial.js"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/TerrainMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_44]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

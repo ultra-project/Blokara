@@ -1,24 +1,17 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L115"
+community: "WeatherState"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/WeatherState
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drop()]] - `calls` [EXTRACTED]
-- [[dot-puff()]] - `calls` [EXTRACTED]
-- [[ShellBoxes]] - `method` [EXTRACTED]
-- [[easeIn()]] - `calls` [EXTRACTED]
-- [[easeOutBack()]] - `calls` [EXTRACTED]
-- [[isBox()]] - `calls` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
-- [[withState()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

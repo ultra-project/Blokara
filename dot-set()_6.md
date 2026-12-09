@@ -1,18 +1,26 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "Keybinds"
-location: "L157"
+community: "Player.js"
+location: "L26"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Keybinds
+  - graphify/INFERRED
+  - community/Playerjs
 ---
 
 # .set()
 
 ## Connections
-- [[Options]] - `method` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[archer()]] - `calls` [INFERRED]
+- [[fakePlayer()_4]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/INFERRED #community/Playerjs

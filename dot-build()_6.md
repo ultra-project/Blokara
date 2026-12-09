@@ -1,25 +1,21 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L348"
+community: "mannequins.js"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/mannequinsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-open()_4]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[geometryFrom()]] - `calls` [EXTRACTED]
-- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[glowMaterial()]] - `calls` [EXTRACTED]
-- [[meshOne()]] - `calls` [EXTRACTED]
-- [[splitBarrel()]] - `calls` [EXTRACTED]
-- [[splitChest()]] - `calls` [EXTRACTED]
-- [[textures()]] - `calls` [EXTRACTED]
+- [[dot-applyPose()]] - `calls` [EXTRACTED]
+- [[dot-geo()]] - `calls` [EXTRACTED]
+- [[dot-rigAt()]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

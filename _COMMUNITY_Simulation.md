@@ -9,10 +9,10 @@ members: 32
 
 ## Members
 - [[dot-areaReady()]] - code - src/world/simulation.js
-- [[dot-constructor()_131]] - code - src/world/simulation.js
+- [[dot-constructor()_125]] - code - src/world/simulation.js
 - [[dot-destroyBlock()]] - code - src/world/simulation.js
 - [[dot-flowCosts()]] - code - src/world/simulation.js
-- [[dot-get()_6]] - code - src/world/simulation.js
+- [[dot-get()_5]] - code - src/world/simulation.js
 - [[dot-gravityTick()]] - code - src/world/simulation.js
 - [[dot-invalidateCache()]] - code - src/world/simulation.js
 - [[dot-lavaRate()]] - code - src/world/simulation.js
@@ -26,7 +26,7 @@ members: 32
 - [[dot-refreshActive()]] - code - src/world/simulation.js
 - [[dot-refreshBehaviors()]] - code - src/world/simulation.js
 - [[dot-replace()]] - code - src/world/simulation.js
-- [[dot-restore()_8]] - code - src/world/simulation.js
+- [[dot-restore()_4]] - code - src/world/simulation.js
 - [[dot-rng()]] - code - src/world/simulation.js
 - [[dot-run()_1]] - code - src/world/simulation.js
 - [[dot-runRandom()]] - code - src/world/simulation.js
@@ -49,10 +49,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 8 edges to [[_COMMUNITY_behaviors.js]]
 - 5 edges to [[_COMMUNITY_World]]
-- 5 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 3 edges to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_LightEngine]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes

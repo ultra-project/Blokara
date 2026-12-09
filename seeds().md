@@ -2,7 +2,7 @@
 source_file: "src/world/blockTextures.js"
 type: "code"
 community: "blockTextures.js"
-location: "L67"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # seeds()
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `indirect_call` [INFERRED]
 - [[coral()]] - `calls` [EXTRACTED]
 - [[crystalline()]] - `calls` [EXTRACTED]
 - [[facets()]] - `calls` [EXTRACTED]

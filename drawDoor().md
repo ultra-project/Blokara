@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[doorWindow()]] - `calls` [EXTRACTED]
 - [[drawBlockIcon()]] - `calls` [EXTRACTED]
+- [[drawPaintedTile()]] - `calls` [EXTRACTED]
 - [[hashPix()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[rgbArr()]] - `calls` [EXTRACTED]

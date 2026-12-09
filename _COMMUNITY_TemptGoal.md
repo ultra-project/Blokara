@@ -8,13 +8,13 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-canContinue()_19]] - code - src/entity/ai.js
-- [[dot-canStart()_25]] - code - src/entity/ai.js
-- [[dot-constructor()_64]] - code - src/entity/ai.js
-- [[dot-start()_21]] - code - src/entity/ai.js
-- [[dot-stop()_23]] - code - src/entity/ai.js
+- [[dot-canContinue()_9]] - code - src/entity/ai.js
+- [[dot-canStart()_11]] - code - src/entity/ai.js
+- [[dot-constructor()_43]] - code - src/entity/ai.js
+- [[dot-start()_11]] - code - src/entity/ai.js
+- [[dot-stop()_10]] - code - src/entity/ai.js
 - [[dot-tempted()]] - code - src/entity/ai.js
-- [[dot-tick()_35]] - code - src/entity/ai.js
+- [[dot-tick()_14]] - code - src/entity/ai.js
 - [[TemptGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
@@ -25,7 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_buildGoals]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_Goal]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes
-- [[TemptGoal]] - degree 11, connects to 1 community
+- [[TemptGoal]] - degree 11, connects to 4 communities

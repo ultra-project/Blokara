@@ -1,12 +1,12 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "survie.test.js"
+community: "blocks.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/blocksjs
 ---
 
 # temples
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

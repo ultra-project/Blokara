@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-drawVignette()]] - `calls` [EXTRACTED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]
 - [[smooth()_5]] - `calls` [EXTRACTED]
 - [[threatLevel()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/passage.js"
 type: "code"
-community: "passage.test.js"
+community: "passage.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagetestjs
+  - community/passagejs
 ---
 
 # EYE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[passage.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagetestjs
+#graphify/code #graphify/EXTRACTED #community/passagejs

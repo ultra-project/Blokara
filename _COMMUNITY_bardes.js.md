@@ -29,13 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_faune.js]]
-- 1 edge to [[_COMMUNITY_GoalSelector]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_Mob]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_attelage.js]]
+- 1 edge to [[_COMMUNITY_potionEffects.js]]
 
 ## Top bridge nodes
-- [[bardes.js]] - degree 21, connects to 4 communities
+- [[bardes.js]] - degree 21, connects to 7 communities
 - [[absorbMobArmor()]] - degree 5, connects to 3 communities
 - [[bardeArmor()]] - degree 3, connects to 1 community

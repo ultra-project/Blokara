@@ -1,48 +1,60 @@
 ---
 type: community
-members: 35
+members: 47
 ---
 
 # dynamite.test.js
 
-**Members:** 35 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[dot-attach()_2]] - code - src/entity/PrimedDynamite.js
 - [[dot-center()]] - code - src/entity/PrimedDynamite.js
-- [[dot-clear()_10]] - code - src/entity/EntityManager.js
-- [[dot-collides()]] - code - src/entity/Body.js
-- [[dot-constructor()_121]] - code - src/entity/Body.js
-- [[dot-constructor()_122]] - code - src/entity/PrimedDynamite.js
-- [[dot-constructor()_123]] - code - src/entity/Vehicle.js
+- [[dot-clear()_6]] - code - src/entity/EntityManager.js
+- [[dot-computePaths()]] - code - src/entity/EntityManager.js
+- [[dot-constructor()_78]] - code - src/entity/PrimedDynamite.js
 - [[dot-detach()_3]] - code - src/entity/PrimedDynamite.js
 - [[dot-detach()_4]] - code - src/entity/Vehicle.js
 - [[dot-detonate()]] - code - src/entity/PrimedDynamite.js
-- [[dot-explodeKind()]] - code - src/entity/EntityManager.js
-- [[dot-moveAxis()]] - code - src/entity/Body.js
 - [[dot-position()_1]] - code - src/entity/PrimedDynamite.js
-- [[dot-primeDynamite()]] - code - src/entity/EntityManager.js
-- [[dot-push()_1]] - code - src/entity/PrimedDynamite.js
-- [[dot-render()_7]] - code - src/entity/PrimedDynamite.js
-- [[dot-scan()_5]] - code - src/entity/Body.js
-- [[dot-step()_7]] - code - src/entity/Body.js
-- [[dot-tick()_50]] - code - src/entity/PrimedDynamite.js
-- [[Body]] - code - src/entity/Body.js
+- [[dot-push()]] - code - src/entity/PrimedDynamite.js
+- [[dot-render()_6]] - code - src/entity/PrimedDynamite.js
+- [[dot-separate()]] - code - src/entity/EntityManager.js
+- [[dot-sweep()_1]] - code - src/entity/EntityManager.js
+- [[dot-tick()_31]] - code - src/entity/EntityManager.js
+- [[dot-tick()_32]] - code - src/entity/PrimedDynamite.js
+- [[dot-update()_25]] - code - src/entity/EntityManager.js
+- [[dot-updateBlasts()]] - code - src/entity/EntityManager.js
 - [[CHAIN_FUSE]] - code - src/entity/PrimedDynamite.js
+- [[CREATIVE_EXPLOSIVES]] - code - src/entity/explosives.js
 - [[DYNAMITE_FUSE]] - code - src/entity/PrimedDynamite.js
 - [[DYNAMITE_POWER]] - code - src/entity/PrimedDynamite.js
+- [[EXPLOSIVES]] - code - src/entity/explosives.js
+- [[EXPLOSIVE_BLOCKS]] - code - src/entity/explosives.js
 - [[FLASH_GEO]] - code - src/entity/PrimedDynamite.js
 - [[LED_GEO]] - code - src/entity/PrimedDynamite.js
 - [[PrimedDynamite]] - code - src/entity/PrimedDynamite.js
 - [[PrimedDynamite.js]] - code - src/entity/PrimedDynamite.js
+- [[carryItems()]] - code - src/entity/ai-inventees.js
 - [[dynamite.test.js]] - code - tests/dynamite.test.js
+- [[explosiveOf()]] - code - src/entity/explosives.js
+- [[explosives.js]] - code - src/entity/explosives.js
 - [[fuseLook()]] - code - src/entity/PrimedDynamite.js
 - [[isDynamiteItem()]] - code - tests/dynamite.test.js
 - [[ledOn()]] - code - src/entity/PrimedDynamite.js
-- [[makeWorld()_10]] - code - tests/dynamite.test.js
-- [[seeded()_4]] - code - tests/dynamite.test.js
-- [[setup()_4]] - code - tests/dynamite.test.js
+- [[makeWorld()_6]] - code - tests/dynamite.test.js
+- [[run()_6]] - code - tests/attelage.test.js
+- [[run()_7]] - code - tests/creatures-inventees.test.js
+- [[run()_8]] - code - tests/dragons.test.js
+- [[run()_9]] - code - tests/elise-defis.test.js
+- [[run()_10]] - code - tests/elise-entities.test.js
+- [[run()_11]] - code - tests/entity.test.js
+- [[run()_12]] - code - tests/nether-entities.test.js
+- [[run()_13]] - code - tests/potions-lot10.test.js
+- [[run()_14]] - code - tests/transport.test.js
+- [[seeded()_2]] - code - tests/dynamite.test.js
+- [[setup()_5]] - code - tests/dynamite.test.js
 - [[ticks()_1]] - code - tests/dynamite.test.js
+- [[ticks()_2]] - code - tests/explosifs.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,26 +64,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_EntityManager]]
+- 15 edges to [[_COMMUNITY_EntityManager]]
 - 9 edges to [[_COMMUNITY_blocks.js]]
-- 8 edges to [[_COMMUNITY_EntityManager.js]]
+- 8 edges to [[_COMMUNITY_getItem]]
+- 7 edges to [[_COMMUNITY_EntityManager.js]]
+- 6 edges to [[_COMMUNITY_crafting.js]]
 - 5 edges to [[_COMMUNITY_explosionFX.js]]
-- 4 edges to [[_COMMUNITY_three]]
-- 4 edges to [[_COMMUNITY_blockReader.js]]
+- 5 edges to [[_COMMUNITY_voltite.js]]
+- 5 edges to [[_COMMUNITY_blockReader.js]]
+- 4 edges to [[_COMMUNITY_entity.test.js]]
 - 3 edges to [[_COMMUNITY_Vehicle.js]]
 - 3 edges to [[_COMMUNITY_Blast.js]]
-- 3 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_voltite.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_ai-merveilles.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 2 edges to [[_COMMUNITY_transport.test.js]]
+- 2 edges to [[_COMMUNITY_fire.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
+- 1 edge to [[_COMMUNITY_ai.js]]
+- 1 edge to [[_COMMUNITY_profondeurs.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_potions-lot10.test.js]]
 
 ## Top bridge nodes
 - [[dynamite.test.js]] - degree 29, connects to 8 communities
 - [[PrimedDynamite.js]] - degree 21, connects to 6 communities
-- [[Body]] - degree 15, connects to 6 communities
-- [[dot-primeDynamite()]] - degree 6, connects to 3 communities
-- [[dot-clear()_10]] - degree 4, connects to 2 communities
+- [[explosives.js]] - degree 13, connects to 6 communities
+- [[dot-tick()_31]] - degree 24, connects to 4 communities
+- [[EXPLOSIVES]] - degree 6, connects to 4 communities

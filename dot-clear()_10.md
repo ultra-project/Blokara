@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L1949"
+community: "TreeFalls"
+location: "L729"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/TreeFalls
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-detach()_3]] - `calls` [INFERRED]
-- [[dot-detach()_4]] - `calls` [INFERRED]
-- [[dot-restore()_7]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

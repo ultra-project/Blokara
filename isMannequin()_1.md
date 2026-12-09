@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-rigAt()]] - `calls` [EXTRACTED]
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
 - [[mannequins.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

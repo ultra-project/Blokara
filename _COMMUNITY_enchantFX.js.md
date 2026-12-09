@@ -1,14 +1,13 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # enchantFX.js
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-clickEnchant()]] - code - src/ui/InventoryScreen.js
 - [[build()]] - code - src/ui/enchantFX.js
 - [[drawGlyph()]] - code - src/ui/enchantFX.js
 - [[enchantBurstUI()]] - code - src/ui/enchantFX.js
@@ -25,12 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
-- [[dot-clickEnchant()]] - degree 6, connects to 3 communities
+- [[enchantBurstUI()]] - degree 4, connects to 2 communities
 - [[offerRunes()]] - degree 4, connects to 2 communities
 - [[enchantFX.js]] - degree 7, connects to 1 community
-- [[enchantBurstUI()]] - degree 4, connects to 1 community

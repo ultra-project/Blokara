@@ -17,6 +17,7 @@ tags:
 - [[drawDoor()]] - `calls` [EXTRACTED]
 - [[drawLadder()]] - `calls` [EXTRACTED]
 - [[drawLantern()]] - `calls` [EXTRACTED]
+- [[drawPaintedTile()]] - `calls` [EXTRACTED]
 - [[drawPane()]] - `calls` [EXTRACTED]
 - [[fillFace()]] - `calls` [EXTRACTED]
 - [[fillParallelogram()]] - `calls` [EXTRACTED]

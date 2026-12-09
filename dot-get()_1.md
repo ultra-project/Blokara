@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "creatures-lot6e.test.js"
-location: "L78"
+community: "texTile"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6etestjs
+  - community/texTile
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-each()]] - `calls` [EXTRACTED]
+- [[dot-shade()]] - `calls` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[W()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs
+#graphify/code #graphify/EXTRACTED #community/texTile

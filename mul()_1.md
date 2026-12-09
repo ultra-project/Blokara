@@ -1,35 +1,18 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/items/explosiveTexture.js"
 type: "code"
-community: "blockTextures.js"
-location: "L27"
+community: "explosiveTexture.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/explosiveTexturejs
 ---
 
 # mul()
 
 ## Connections
-- [[dot-shade()]] - `calls` [EXTRACTED]
-- [[baleEnd()]] - `calls` [EXTRACTED]
-- [[baleSide()]] - `calls` [EXTRACTED]
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[comb()]] - `calls` [EXTRACTED]
-- [[crystalline()]] - `calls` [EXTRACTED]
-- [[deadCoral()]] - `calls` [EXTRACTED]
-- [[fineRock()]] - `calls` [EXTRACTED]
-- [[hiveBody()]] - `calls` [EXTRACTED]
-- [[hiveTop()]] - `calls` [EXTRACTED]
-- [[kelpEnd()]] - `calls` [EXTRACTED]
-- [[kelpSide()]] - `calls` [EXTRACTED]
-- [[marble()]] - `calls` [EXTRACTED]
-- [[moss()]] - `calls` [EXTRACTED]
-- [[mushroom()]] - `calls` [EXTRACTED]
-- [[nestFront()]] - `calls` [EXTRACTED]
-- [[nestPaper()]] - `calls` [EXTRACTED]
-- [[nestTop()]] - `calls` [EXTRACTED]
-- [[nuggets()]] - `calls` [EXTRACTED]
+- [[explosivePixel()]] - `calls` [EXTRACTED]
+- [[explosiveTexture.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/explosiveTexturejs

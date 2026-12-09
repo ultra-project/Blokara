@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[applyRenderDistance()]] - `calls` [EXTRACTED]
-- [[frame()_1]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[options_1]] - `calls` [EXTRACTED]
 - [[pixelRatioFor()]] - `calls` [EXTRACTED]

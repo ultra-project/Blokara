@@ -1,11 +1,11 @@
 ---
 type: community
-members: 43
+members: 46
 ---
 
 # bannerPatterns.js
 
-**Members:** 43 nodes
+**Members:** 46 nodes
 
 ## Members
 - [[BANNER_H]] - code - src/items/bannerPatterns.js
@@ -19,13 +19,14 @@ members: 43
 - [[OUTLINE]] - code - src/items/patternIcons.js
 - [[PATTERNS_1]] - code - src/items/bannerPatterns.js
 - [[ROT]] - code - src/render/bannerCloth.js
+- [[TalismanFlash.js]] - code - src/ui/TalismanFlash.js
 - [[WEAVE]] - code - src/render/bannerCloth.js
 - [[art()]] - code - src/items/bannerPatterns.js
 - [[bannerCloth.js]] - code - src/render/bannerCloth.js
 - [[bannerPatterns.js]] - code - src/items/bannerPatterns.js
 - [[bannerSig()]] - code - src/items/bannerPatterns.js
 - [[bindBannerCloth()]] - code - src/render/bannerCloth.js
-- [[cache_8]] - code - src/items/stackIcons.js
+- [[cache_6]] - code - src/items/stackIcons.js
 - [[canvas32()]] - code - src/items/stackIcons.js
 - [[clothRect()]] - code - src/render/bannerCloth.js
 - [[composeBanner()]] - code - src/items/bannerPatterns.js
@@ -34,11 +35,12 @@ members: 43
 - [[drawBannerPatternIcon()]] - code - src/items/patternIcons.js
 - [[drawIcon()]] - code - src/items/icons.js
 - [[drawTemplateIcon()]] - code - src/items/patternIcons.js
-- [[hash()_8]] - code - src/items/bannerPatterns.js
-- [[hash()_9]] - code - src/items/patternIcons.js
+- [[hash()_7]] - code - src/items/bannerPatterns.js
+- [[hash()_8]] - code - src/items/patternIcons.js
 - [[hexRGB()_1]] - code - src/items/bannerPatterns.js
 - [[iconCanvas()]] - code - src/items/icons.js
-- [[mix()_4]] - code - src/items/patternIcons.js
+- [[iconURL()]] - code - src/items/icons.js
+- [[mix()_3]] - code - src/items/patternIcons.js
 - [[mul()_2]] - code - src/items/patternIcons.js
 - [[overlayTrimIcon()]] - code - src/items/patternIcons.js
 - [[patternAt()]] - code - src/items/bannerPatterns.js
@@ -46,6 +48,7 @@ members: 43
 - [[px()]] - code - src/items/patternIcons.js
 - [[rgb()]] - code - src/items/patternIcons.js
 - [[rowsAt()]] - code - src/render/bannerCloth.js
+- [[showTalismanFlash()]] - code - src/ui/TalismanFlash.js
 - [[stackIconCanvas()]] - code - src/items/stackIcons.js
 - [[stackIconSig()]] - code - src/items/stackIcons.js
 - [[stackIconURL()]] - code - src/items/stackIcons.js
@@ -60,22 +63,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_getItem]]
-- 10 edges to [[_COMMUNITY_itemsicons.js]]
+- 12 edges to [[_COMMUNITY_itemsicons.js]]
+- 8 edges to [[_COMMUNITY_Player.js]]
 - 7 edges to [[_COMMUNITY_BannerCloth]]
+- 7 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_InventoryScreen]]
+- 5 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_main.js]]
 - 4 edges to [[_COMMUNITY_armorModel.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
+- 3 edges to [[_COMMUNITY_AchievementsView.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
 - 2 edges to [[_COMMUNITY_blockDecor.js]]
 - 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_Hud.js]]
+- 2 edges to [[_COMMUNITY_t]]
 
 ## Top bridge nodes
+- [[iconURL()]] - degree 20, connects to 7 communities
 - [[bannerCloth.js]] - degree 21, connects to 6 communities
 - [[stackIcons.js]] - degree 18, connects to 4 communities
-- [[iconCanvas()]] - degree 9, connects to 4 communities
 - [[drawIcon()]] - degree 10, connects to 3 communities
-- [[patternIcons.js]] - degree 21, connects to 2 communities
+- [[iconCanvas()]] - degree 9, connects to 3 communities

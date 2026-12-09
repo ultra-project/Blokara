@@ -12,8 +12,8 @@ tags:
 # cloudModel()
 
 ## Connections
-- [[grain()]] - `calls` [EXTRACTED]
-- [[mix()]] - `calls` [EXTRACTED]
+- [[grain()_1]] - `calls` [EXTRACTED]
+- [[mix()_2]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()_3]] - `calls` [EXTRACTED]
 - [[nuageon()]] - `calls` [EXTRACTED]

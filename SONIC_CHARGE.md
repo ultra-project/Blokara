@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Mob.js"
+community: "buildGoals"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/buildGoals
 ---
 
 # SONIC_CHARGE
@@ -16,4 +16,4 @@ tags:
 - [[ai-profondeurs.js]] - `contains` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

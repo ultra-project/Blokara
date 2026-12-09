@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/balise.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "balise.test.js"
-location: "L36"
+community: "mesher.js"
+location: "L799"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/mesherjs
 ---
 
 # WHITE
 
 ## Connections
-- [[balise.js]] - `contains` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

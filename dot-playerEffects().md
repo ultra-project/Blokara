@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-spawn()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_40]] - `calls` [EXTRACTED]
+- [[dot-update()_34]] - `calls` [EXTRACTED]
 - [[PotionFX]] - `method` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PotionFX

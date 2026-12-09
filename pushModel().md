@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[SAME_MODEL()]] - `calls` [EXTRACTED]
-- [[at()]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
 - [[boxStyleColor()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[connectionMask()]] - `calls` [EXTRACTED]
@@ -32,6 +32,7 @@ tags:
 - [[pushTorch()]] - `calls` [EXTRACTED]
 - [[pushWoodcraft()]] - `calls` [EXTRACTED]
 - [[pushWorkbench()]] - `calls` [EXTRACTED]
+- [[texRoleVariant()]] - `calls` [EXTRACTED]
 - [[wireColor()]] - `calls` [EXTRACTED]
 - [[wireMask()]] - `calls` [EXTRACTED]
 

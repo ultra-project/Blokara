@@ -21,7 +21,7 @@ tags:
 - [[bindWeaponFX()]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_4]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 - [[thrown]] - `imports` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 

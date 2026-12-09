@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[canvas32()]] - `calls` [EXTRACTED]
 - [[drawBannerIcon()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[iconCanvas()]] - `calls` [EXTRACTED]
 - [[overlayTrimIcon()]] - `calls` [EXTRACTED]
 - [[stackIconSig()]] - `calls` [EXTRACTED]

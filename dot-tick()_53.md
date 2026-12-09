@@ -12,7 +12,7 @@ tags:
 # .tick()
 
 ## Connections
-- [[dot-tick()_55]] - `calls` [INFERRED]
+- [[dot-tick()_31]] - `calls` [INFERRED]
 - [[dot-tickBoat()]] - `calls` [EXTRACTED]
 - [[dot-tickCart()]] - `calls` [EXTRACTED]
 - [[Vehicle]] - `method` [EXTRACTED]

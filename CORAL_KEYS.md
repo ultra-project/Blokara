@@ -2,7 +2,7 @@
 source_file: "src/world/blockTextures.js"
 type: "code"
 community: "blockTextures.js"
-location: "L581"
+location: "L594"
 tags:
   - graphify/code
   - graphify/EXTRACTED

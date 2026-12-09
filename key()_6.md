@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/epreuves.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "gameplay/epreuves.js"
-location: "L38"
+community: "at"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/epreuvesjs
+  - community/at
 ---
 
 # key()
 
 ## Connections
-- [[gameplayepreuves.js]] - `contains` [EXTRACTED]
-- [[setTrialState()]] - `calls` [EXTRACTED]
-- [[tickTrials()]] - `calls` [EXTRACTED]
-- [[tickVaults()]] - `calls` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs
+#graphify/code #graphify/EXTRACTED #community/at

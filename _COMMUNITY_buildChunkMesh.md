@@ -1,32 +1,36 @@
 ---
 type: community
-members: 19
+members: 23
 ---
 
 # buildChunkMesh
 
-**Members:** 19 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[TEXTURED_KEYS]] - code - src/world/blockTextures.js
-- [[TEX_DRAWS]] - code - src/world/blockTextures.js
-- [[TEX_FRONT]] - code - src/world/blockTextures.js
-- [[TEX_ROLE]] - code - src/world/blockTextures.js
-- [[TEX_ROLES]] - code - src/world/blockTextures.js
-- [[TEX_SET]] - code - src/world/blockTextures.js
-- [[TEX_VARIANT]] - code - src/world/blockTextures.js
+- [[LAVA_FALLING]] - code - src/world/features/water.js
+- [[WATER_FALLING]] - code - src/world/features/water.js
+- [[WATER_FALL_FLAG]] - code - src/world/mesher.js
+- [[WATER_FOAM_FLAG]] - code - src/world/mesher.js
+- [[blockAt()]] - code - tests/water.test.js
 - [[buildChunkMesh()]] - code - src/world/mesher.js
+- [[buildTreeMesh()]] - code - src/render/treeFall.js
+- [[cache_11]] - code - tests/water.test.js
+- [[chunk()_5]] - code - tests/water.test.js
 - [[faceVariants()]] - code - tests/textures.test.js
+- [[g_4]] - code - tests/water.test.js
 - [[makeBuffer()]] - code - src/world/mesher.js
 - [[mesh()]] - code - tests/postes.test.js
 - [[meshOf()]] - code - tests/blocks.test.js
 - [[meshOne()]] - code - src/render/chestAnimations.js
-- [[meshOne()_1]] - code - tests/coffres.test.js
+- [[meshOne()_1]] - code - src/render/stationAnimations.js
+- [[meshOne()_2]] - code - src/render/workbenchAnimations.js
+- [[meshOne()_3]] - code - tests/coffres.test.js
 - [[paddedIndex()]] - code - src/world/mesher.js
 - [[setChestOpenMeshing()]] - code - src/world/mesher.js
-- [[texVariant()]] - code - src/world/blockTextures.js
-- [[textures.test.js]] - code - tests/textures.test.js
+- [[terrainGeometry()]] - code - src/player/heldItem.js
 - [[toTyped()]] - code - src/world/mesher.js
+- [[water.test.js]] - code - tests/water.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,28 +40,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_blocks.js]]
-- 16 edges to [[_COMMUNITY_mesher.js]]
-- 9 edges to [[_COMMUNITY_blockTextures.js]]
-- 6 edges to [[_COMMUNITY_treeFall.js]]
+- 29 edges to [[_COMMUNITY_blocks.js]]
+- 17 edges to [[_COMMUNITY_mesher.js]]
+- 7 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 5 edges to [[_COMMUNITY_chestAnimations.js]]
-- 5 edges to [[_COMMUNITY_itemsicons.js]]
-- 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 4 edges to [[_COMMUNITY_stationAnimations.js]]
 - 4 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_water.test.js]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
-- 1 edge to [[_COMMUNITY_world.test.js]]
+- 4 edges to [[_COMMUNITY_heldItem.js]]
+- 4 edges to [[_COMMUNITY_stationAnimations.js]]
+- 4 edges to [[_COMMUNITY_treeFall.js]]
+- 3 edges to [[_COMMUNITY_TreeFalls]]
+- 2 edges to [[_COMMUNITY_particles.js]]
+- 2 edges to [[_COMMUNITY_rand]]
+- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator]]
+- 1 edge to [[_COMMUNITY_StationAnimations]]
 - 1 edge to [[_COMMUNITY_World]]
 - 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
-- 1 edge to [[_COMMUNITY_texTile]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_blockReader.js]]
 
 ## Top bridge nodes
-- [[buildChunkMesh()]] - degree 35, connects to 10 communities
-- [[paddedIndex()]] - degree 29, connects to 10 communities
-- [[textures.test.js]] - degree 29, connects to 8 communities
+- [[water.test.js]] - degree 31, connects to 9 communities
+- [[paddedIndex()]] - degree 29, connects to 9 communities
+- [[buildChunkMesh()]] - degree 35, connects to 8 communities
+- [[terrainGeometry()]] - degree 7, connects to 3 communities
 - [[setChestOpenMeshing()]] - degree 5, connects to 3 communities
-- [[TEX_SET]] - degree 4, connects to 3 communities

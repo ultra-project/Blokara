@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AROUND]] - `contains` [EXTRACTED]
-- [[B()_1]] - `contains` [EXTRACTED]
+- [[B()]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -84,7 +84,7 @@ tags:
 - [[networkDone]] - `contains` [EXTRACTED]
 - [[occludes()]] - `imports` [EXTRACTED]
 - [[onVoltiteFrame()]] - `contains` [EXTRACTED]
-- [[one()_3]] - `contains` [EXTRACTED]
+- [[one()_4]] - `contains` [EXTRACTED]
 - [[pistonTick()]] - `indirect_call` [INFERRED]
 - [[plateSeen]] - `contains` [EXTRACTED]
 - [[plateTick()]] - `indirect_call` [INFERRED]

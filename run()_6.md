@@ -1,18 +1,18 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "passage.test.js"
-location: "L44"
+community: "dynamite.test.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagetestjs
+  - community/dynamitetestjs
 ---
 
 # run()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
-- [[tickPassage()]] - `calls` [EXTRACTED]
+- [[dot-tick()_31]] - `calls` [INFERRED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagetestjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "portal.js"
+community: "portalOpening.js"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/portalOpeningjs
 ---
 
 # run()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

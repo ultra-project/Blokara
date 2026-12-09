@@ -1,26 +1,26 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "dynamite.test.js"
+community: "entity.test.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/entitytestjs
 ---
 
 # Body
 
 ## Connections
-- [[dot-collides()]] - `method` [EXTRACTED]
-- [[dot-constructor()_118]] - `calls` [EXTRACTED]
-- [[dot-constructor()_127]] - `calls` [EXTRACTED]
-- [[dot-constructor()_122]] - `calls` [EXTRACTED]
-- [[dot-constructor()_123]] - `calls` [EXTRACTED]
-- [[dot-constructor()_121]] - `method` [EXTRACTED]
-- [[dot-moveAxis()]] - `method` [EXTRACTED]
-- [[dot-scan()_5]] - `method` [EXTRACTED]
-- [[dot-step()_7]] - `method` [EXTRACTED]
+- [[dot-collides()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_94]] - `calls` [EXTRACTED]
+- [[dot-constructor()_149]] - `calls` [EXTRACTED]
+- [[dot-constructor()_78]] - `calls` [EXTRACTED]
+- [[dot-constructor()_95]] - `calls` [EXTRACTED]
+- [[dot-constructor()_93]] - `method` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `method` [EXTRACTED]
+- [[dot-scan()_3]] - `method` [EXTRACTED]
+- [[dot-step()_6]] - `method` [EXTRACTED]
 - [[Body.js]] - `contains` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[Vehicle.js]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

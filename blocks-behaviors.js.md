@@ -12,13 +12,13 @@ tags:
 # blocks-behaviors.js
 
 ## Connections
-- [[B()_3]] - `contains` [EXTRACTED]
+- [[B()_2]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CONN]] - `imports` [EXTRACTED]
 - [[CONNECTING]] - `contains` [EXTRACTED]
-- [[DIRS_2]] - `imports` [EXTRACTED]
+- [[DIRS_1]] - `imports` [EXTRACTED]
 - [[DIR_NAMES]] - `imports` [EXTRACTED]
 - [[FULL]] - `imports` [EXTRACTED]
 - [[HANGING]] - `contains` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentPlayer()]] - `contains` [EXTRACTED]
 - [[currentWorld()]] - `contains` [EXTRACTED]
-- [[def()_3]] - `contains` [EXTRACTED]
+- [[def()_5]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[faceName()]] - `contains` [EXTRACTED]
@@ -67,7 +67,7 @@ tags:
 - [[nether-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[nether.test.js]] - `imports_from` [EXTRACTED]
 - [[onBroken()]] - `indirect_call` [INFERRED]
-- [[one()_2]] - `contains` [EXTRACTED]
+- [[one()_3]] - `contains` [EXTRACTED]
 - [[partnerOf()]] - `contains` [EXTRACTED]
 - [[placeDirect()]] - `contains` [EXTRACTED]
 - [[placed()]] - `contains` [EXTRACTED]

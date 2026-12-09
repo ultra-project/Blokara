@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Player.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_3]] - `contains` [EXTRACTED]
+- [[addEventListener()_6]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `dynamic_import` [EXTRACTED]
 - [[enchanting.js]] - `dynamic_import` [EXTRACTED]
 - [[events.js]] - `dynamic_import` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[mob()]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[setup()_3]] - `contains` [EXTRACTED]
+- [[setup()_4]] - `contains` [EXTRACTED]
 - [[solid()]] - `contains` [EXTRACTED]
 - [[stations.js]] - `dynamic_import` [EXTRACTED]
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]

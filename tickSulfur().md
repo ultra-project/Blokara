@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "creatures-lot6d.test.js"
+community: "profondeurs.js"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6dtestjs
+  - community/profondeursjs
 ---
 
 # tickSulfur()
@@ -18,4 +18,4 @@ tags:
 - [[merveilles.js]] - `contains` [EXTRACTED]
 - [[tickMerveilles()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

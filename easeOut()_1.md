@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L37"
+community: "AchievementsView.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/AchievementsViewjs
 ---
 
 # easeOut()
 
 ## Connections
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[beaconBeams.js]] - `contains` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[AchievementsView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

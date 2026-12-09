@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "DayCycle.js"
-location: "L60"
+community: "WeatherState"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/WeatherState
 ---
 
 # .update()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[WeatherState]] - `method` [EXTRACTED]
+- [[approach()]] - `calls` [EXTRACTED]
+- [[clamp01()]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

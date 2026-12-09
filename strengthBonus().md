@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "balise.test.js"
+community: "potions-lot10.test.js"
 location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/potions-lot10testjs
 ---
 
 # strengthBonus()
@@ -20,4 +20,4 @@ tags:
 - [[potions-lot10.test.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

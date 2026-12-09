@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-boxesIn()]] - `calls` [EXTRACTED]
 - [[dot-placeBlock()]] - `calls` [EXTRACTED]
-- [[dot-scan()_5]] - `calls` [EXTRACTED]
+- [[dot-scan()_3]] - `calls` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
 - [[Body.js]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]

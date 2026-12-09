@@ -1,19 +1,21 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "introWater.js"
-location: "L233"
+community: "StationAnimations"
+location: "L1393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/StationAnimations
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-constructor()_85]] - `calls` [EXTRACTED]
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[dot-clear()_5]] - `calls` [EXTRACTED]
+- [[dot-dispose()_7]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

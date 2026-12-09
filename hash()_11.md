@@ -1,17 +1,17 @@
 ---
-source_file: "tests/world.test.js"
+source_file: "src/ui/Screamer.js"
 type: "code"
-community: "world.test.js"
-location: "L20"
+community: "frissons.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/frissonsjs
 ---
 
 # hash()
 
 ## Connections
-- [[world.test.js]] - `contains` [EXTRACTED]
+- [[Screamer.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

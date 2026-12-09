@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "TrialFX"
-location: "L177"
+community: "buildGoals"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/buildGoals
 ---
 
 # .stop()
 
 ## Connections
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/buildGoals

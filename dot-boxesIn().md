@@ -12,9 +12,9 @@ tags:
 # .boxesIn()
 
 ## Connections
-- [[dot-collides()_1]] - `calls` [EXTRACTED]
+- [[dot-collides()]] - `calls` [EXTRACTED]
 - [[dot-hasGroundBelow()]] - `calls` [EXTRACTED]
-- [[dot-sweep()_1]] - `calls` [EXTRACTED]
+- [[dot-sweep()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[collisionBoxes()]] - `calls` [EXTRACTED]
 

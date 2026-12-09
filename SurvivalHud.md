@@ -12,7 +12,7 @@ tags:
 # SurvivalHud
 
 ## Connections
-- [[dot-constructor()_109]] - `method` [EXTRACTED]
+- [[dot-constructor()_110]] - `method` [EXTRACTED]
 - [[dot-update()_35]] - `method` [EXTRACTED]
 - [[SurvivalHud.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

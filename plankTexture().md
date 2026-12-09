@@ -12,7 +12,7 @@ tags:
 # plankTexture()
 
 ## Connections
-- [[dot-constructor()_126]] - `calls` [EXTRACTED]
+- [[dot-constructor()_100]] - `calls` [EXTRACTED]
 - [[TradeScreen.js]] - `contains` [EXTRACTED]
 - [[rng()_5]] - `calls` [EXTRACTED]
 

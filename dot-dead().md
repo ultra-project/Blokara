@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "events.js"
+community: "potions-lot10.test.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/potions-lot10testjs
 ---
 
 # .dead()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
-location: "L48"
+community: "ramp"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/ramp
 ---
 
 # tileNoiseBase()
@@ -16,5 +16,6 @@ tags:
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[coral()]] - `calls` [EXTRACTED]
 - [[hashI()]] - `calls` [EXTRACTED]
+- [[tileNoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/ramp

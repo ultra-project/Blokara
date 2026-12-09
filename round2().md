@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "buildHeldItem"
+community: "entity.test.js"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/entitytestjs
 ---
 
 # round2()
@@ -15,4 +15,4 @@ tags:
 - [[dot-serialize()_7]] - `calls` [EXTRACTED]
 - [[ItemEntity.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: ".update"
-location: "L102"
+community: "weatherSounds.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/weatherSoundsjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[approach()]] - `calls` [EXTRACTED]
-- [[clamp01()_1]] - `calls` [EXTRACTED]
-- [[run()_4]] - `calls` [INFERRED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[smooth()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

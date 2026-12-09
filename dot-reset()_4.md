@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-advance()]] - `calls` [INFERRED]
-- [[dot-constructor()_113]] - `calls` [EXTRACTED]
+- [[dot-constructor()_97]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Blastjs

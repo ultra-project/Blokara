@@ -32,6 +32,7 @@ tags:
 - [[Premiers pas]] - `contains` [EXTRACTED]
 - [[README]] - `contains` [EXTRACTED]
 - [[Survie approfondie]] - `contains` [EXTRACTED]
+- [[Textures des blocs de construction]] - `contains` [EXTRACTED]
 - [[Transport et tir]] - `contains` [EXTRACTED]
 - [[Élise  des raisons d'y aller]] - `contains` [EXTRACTED]
 - [[Élise  la ville]] - `contains` [EXTRACTED]

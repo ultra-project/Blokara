@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Screamer.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "frissons.js"
-location: "L17"
+community: "balise.js"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/balisejs
 ---
 
 # easeOut()
 
 ## Connections
-- [[Screamer.js]] - `contains` [EXTRACTED]
-- [[showScreamer()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[beaconBeams.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

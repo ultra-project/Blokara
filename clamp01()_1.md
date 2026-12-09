@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: ".update"
-location: "L47"
+community: "texTile"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/texTile
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-restore()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_19]] - `calls` [EXTRACTED]
-- [[weather.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[ramp()]] - `calls` [EXTRACTED]
+- [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/texTile

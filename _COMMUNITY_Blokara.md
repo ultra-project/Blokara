@@ -1,21 +1,13 @@
 ---
 type: community
-members: 32
+members: 26
 ---
 
 # Blokara
 
-**Members:** 32 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[dot-canContinue()_29]] - code - src/entity/ai.js
-- [[dot-canStart()_35]] - code - src/entity/ai.js
-- [[dot-constructor()_129]] - code - src/entity/ai.js
-- [[dot-near()_7]] - code - src/entity/ai.js
-- [[dot-pick()_6]] - code - src/entity/ai.js
-- [[dot-start()_35]] - code - src/entity/ai.js
-- [[dot-stop()_34]] - code - src/entity/ai.js
-- [[dot-tick()_51]] - code - src/entity/ai.js
 - [[Architecture]] - document - README.md
 - [[Blocs génériques]] - document - README.md
 - [[Blocs inventés]] - document - README.md
@@ -25,7 +17,8 @@ members: 32
 - [[Contrôles (§7.1)]] - document - README.md
 - [[Créatures inventées]] - document - README.md
 - [[Dragons]] - document - README.md
-- [[FugitiveGoal]] - code - src/entity/ai.js
+- [[Faune marine]] - document - README.md
+- [[Faune réelle]] - document - README.md
 - [[Interfaces (style « Verre givré »)]] - document - README.md
 - [[Jouer en ligne]] - document - README.md
 - [[Lancer]] - document - README.md
@@ -37,6 +30,7 @@ members: 32
 - [[Premiers pas]] - document - README.md
 - [[README]] - document - README.md
 - [[Survie approfondie]] - document - README.md
+- [[Textures des blocs de construction]] - document - README.md
 - [[Transport et tir]] - document - README.md
 - [[Élise  la ville]] - document - README.md
 - [[État par rapport au cahier des charges]] - document - README.md
@@ -49,12 +43,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_AvoidPlayerGoal]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_rgb]]
+- 1 edge to [[_COMMUNITY_FugitiveGoal]]
 
 ## Top bridge nodes
-- [[Blokara]] - degree 24, connects to 1 community
-- [[FugitiveGoal]] - degree 13, connects to 1 community
-- [[dot-pick()_6]] - degree 4, connects to 1 community
+- [[Blokara]] - degree 25, connects to 1 community
+- [[Faune réelle]] - degree 3, connects to 1 community
 - [[Dragons]] - degree 2, connects to 1 community
+- [[Faune marine]] - degree 2, connects to 1 community

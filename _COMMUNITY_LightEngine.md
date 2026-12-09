@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 24
 ---
 
 # LightEngine
 
-**Members:** 23 nodes
+**Members:** 24 nodes
 
 ## Members
 - [[dot-_at()]] - code - src/world/light.js
@@ -15,8 +15,9 @@ members: 23
 - [[dot-_unflood()]] - code - src/world/light.js
 - [[dot-add()_6]] - code - tests/light.test.js
 - [[dot-block()]] - code - tests/light.test.js
-- [[dot-constructor()_146]] - code - src/world/light.js
-- [[dot-constructor()_147]] - code - tests/light.test.js
+- [[dot-constructor()_140]] - code - src/world/light.js
+- [[dot-constructor()_141]] - code - src/world/World.js
+- [[dot-constructor()_142]] - code - tests/light.test.js
 - [[dot-getBlock()_1]] - code - tests/light.test.js
 - [[dot-getBlockLight()]] - code - src/world/light.js
 - [[dot-getBlockLight()_1]] - code - src/world/World.js
@@ -40,14 +41,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_World]]
+- 7 edges to [[_COMMUNITY_World]]
 - 6 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 5 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 1 edge to [[_COMMUNITY_introWater.js]]
+- 1 edge to [[_COMMUNITY_Simulation]]
+- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[LightEngine]] - degree 16, connects to 2 communities
+- [[dot-constructor()_141]] - degree 9, connects to 7 communities
 - [[tunnelWorld()]] - degree 5, connects to 2 communities
+- [[LightEngine]] - degree 16, connects to 1 community
 - [[MiniWorld]] - degree 8, connects to 1 community
 - [[dot-onBlockChanged()_1]] - degree 7, connects to 1 community
-- [[dot-stitch()]] - degree 6, connects to 1 community

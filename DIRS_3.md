@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/citadelle.js"
+source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "noise.js"
-location: "L19"
+community: "blockReader.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noisejs
+  - community/blockReaderjs
 ---
 
 # DIRS
 
 ## Connections
-- [[citadelle.js]] - `contains` [EXTRACTED]
+- [[pathfinding.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noisejs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

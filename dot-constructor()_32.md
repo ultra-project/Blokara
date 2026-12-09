@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "ChunkWriter"
-location: "L189"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

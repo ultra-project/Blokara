@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-bookCell()]] - `indirect_call` [INFERRED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_75]] - `calls` [EXTRACTED]
+- [[dot-constructor()_25]] - `calls` [EXTRACTED]
 - [[dot-pickup()]] - `calls` [EXTRACTED]
 - [[dot-render()_3]] - `calls` [EXTRACTED]
 - [[dot-render()_8]] - `calls` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[TradeScreen.js]] - `imports` [EXTRACTED]
 - [[commands.js]] - `imports` [EXTRACTED]
 - [[findItem()]] - `indirect_call` [INFERRED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

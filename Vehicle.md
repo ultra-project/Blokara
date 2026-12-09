@@ -12,15 +12,15 @@ tags:
 # Vehicle
 
 ## Connections
-- [[dot-alive()]] - `method` [EXTRACTED]
+- [[dot-alive()_1]] - `method` [EXTRACTED]
 - [[dot-attach()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_123]] - `method` [EXTRACTED]
+- [[dot-constructor()_95]] - `method` [EXTRACTED]
 - [[dot-detach()_4]] - `method` [EXTRACTED]
 - [[dot-exitSpot()]] - `method` [EXTRACTED]
 - [[dot-hit()_1]] - `method` [EXTRACTED]
 - [[dot-input()]] - `method` [EXTRACTED]
 - [[dot-nextRail()]] - `method` [EXTRACTED]
-- [[dot-position()_2]] - `method` [EXTRACTED]
+- [[dot-position()_3]] - `method` [EXTRACTED]
 - [[dot-railAt()]] - `method` [EXTRACTED]
 - [[dot-render()_9]] - `method` [EXTRACTED]
 - [[dot-seat()_1]] - `method` [EXTRACTED]

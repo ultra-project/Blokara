@@ -12,7 +12,7 @@ tags:
 # rng()
 
 ## Connections
-- [[dot-constructor()_86]] - `calls` [EXTRACTED]
+- [[dot-constructor()_67]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

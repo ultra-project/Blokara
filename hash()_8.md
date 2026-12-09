@@ -1,8 +1,8 @@
 ---
-source_file: "src/items/bannerPatterns.js"
+source_file: "src/items/patternIcons.js"
 type: "code"
 community: "bannerPatterns.js"
-location: "L238"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # hash()
 
 ## Connections
-- [[bannerPatterns.js]] - `contains` [EXTRACTED]
+- [[patternIcons.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

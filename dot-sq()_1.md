@@ -12,7 +12,7 @@ tags:
 # .sq()
 
 ## Connections
-- [[dot-ambient()]] - `calls` [EXTRACTED]
+- [[dot-ambient()_1]] - `calls` [EXTRACTED]
 - [[dot-burstCage()]] - `calls` [EXTRACTED]
 - [[dot-onLocked()]] - `calls` [EXTRACTED]
 - [[dot-onTrialEject()]] - `calls` [EXTRACTED]

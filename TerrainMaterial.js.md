@@ -36,6 +36,7 @@ tags:
 - [[shaderLib.js]] - `imports_from` [EXTRACTED]
 - [[spritePixels()]] - `imports` [EXTRACTED]
 - [[texAtlasPixels()]] - `imports` [EXTRACTED]
+- [[texAtlasSize()]] - `imports` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[weatherUniforms()]] - `contains` [EXTRACTED]
 

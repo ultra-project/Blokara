@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "ai.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/aijs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-ring()]] - `calls` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[floorBelow()]] - `calls` [EXTRACTED]
+- [[offset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/aijs

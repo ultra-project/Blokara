@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
+community: "glow"
 location: "L2683"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/glow
 ---
 
 # rodeur()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[biped()]] - `calls` [EXTRACTED]
 - [[glow()]] - `calls` [EXTRACTED]
-- [[mix()]] - `calls` [EXTRACTED]
+- [[mix()_2]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/glow

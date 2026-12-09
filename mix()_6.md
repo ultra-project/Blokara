@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/SkyClock.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "Hud.js"
-location: "L7"
+community: "heldItem.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/heldItemjs
 ---
 
 # mix()
 
 ## Connections
-- [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[hex()_1]] - `calls` [EXTRACTED]
-- [[lerp()_1]] - `calls` [EXTRACTED]
-- [[skyState()]] - `calls` [EXTRACTED]
+- [[material()_1]] - `calls` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

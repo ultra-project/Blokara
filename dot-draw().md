@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "TrialFX"
-location: "L291"
+community: "AchievementsView.js"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/AchievementsViewjs
 ---
 
 # .draw()
 
 ## Connections
-- [[dot-cube()]] - `calls` [EXTRACTED]
-- [[dot-update()_8]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
-- [[popIn()]] - `calls` [EXTRACTED]
-- [[squarePath()]] - `calls` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
+- [[easeOut()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

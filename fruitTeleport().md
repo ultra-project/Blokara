@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/passage.js"
 type: "code"
-community: "passage.test.js"
+community: "passage.js"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagetestjs
+  - community/passagejs
 ---
 
 # fruitTeleport()
@@ -18,4 +18,4 @@ tags:
 - [[teleport()]] - `calls` [EXTRACTED]
 - [[tickPassage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagetestjs
+#graphify/code #graphify/EXTRACTED #community/passagejs
