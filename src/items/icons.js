@@ -1342,6 +1342,21 @@ export function stationPixel(kind, role, face, x, y) {
       default: return mul([0.6, 0.35, 0.88], (x + y) % 2 ? 0.8 : 1.25);
     }
   }
+  if (kind === 16) {
+    if (role === 0) return mul((x + y) % 5 === 0 ? [0.3, 0.62, 0.52] : brass, 0.62 * g);
+    if (role === 1) return mul([0.92, 0.88, 0.84], g);
+    const r = Math.hypot((x % 16) + 0.5 - 8, (y % 16) + 0.5 - 8);
+    return r < 1.6 ? (Math.abs((x % 16) + 0.5 - 8) < 0.6 ? [0.02, 0.05, 0.08] : [0.95, 0.75, 0.3]) : [0.15, 0.6, 0.7];
+  }
+  if (kind === 17) {
+    const cedar = [0.62, 0.42, 0.22];
+    if (role === 0) return mul([0.42, 0.34, 0.26], g);
+    if (role === 3) return mul([0.6, 0.62, 0.64], top ? 1.1 : 0.9);
+    if (!top && (y === 8 || y === 3)) return mul(cedar, 0.6);
+    if (role === 2 && y === 3 && x % 16 >= 4 && x % 16 <= 11) return [0.05, 0.035, 0.02];
+    if ((role === 1 || role === 4) && !top && x % 16 >= 5 && x % 16 <= 10 && (y === 5 || y === 10)) return mul(cedar, 0.35);
+    return mul(cedar, (top ? 0.8 : 1) * g);
+  }
   const oakL = [0.56, 0.39, 0.22], w0 = [0.72, 0.18, 0.16], w1 = [0.2, 0.38, 0.62], w2 = [0.92, 0.86, 0.66];
   switch (role) {
     case 0: return mul(oakL, g);
@@ -1991,7 +2006,7 @@ function drawBlockIcon(ctx, def) {
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
     case 'chest': drawChestIcon(ctx, def); return;
     case 'workbench': drawWorkbenchIcon(ctx, def); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': drawStationIcon(ctx, def); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': case 'beehive': drawStationIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }

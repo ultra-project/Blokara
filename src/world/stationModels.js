@@ -312,6 +312,20 @@ export const STATION_MODELS = {
       return out;
     })(),
   },
+  // Ruche : caisse de bois à deux hausses (poignées creusées, joint de cire et coulures de miel), toit
+  // couvert de tôle galvanisée qui déborde, plateau d'envol devant le trou de vol, sur quatre pieds.
+  beehive: {
+    kind: 17,
+    roles: { hleg: 0, hboard: 0, hbox: 1, hbox2: 1, hroof: 3, hridge: 3 },
+    front: { hbox: 2, hbox2: 4 },
+    skip: { hbox: 3, hbox2: 2, hleg: 1 },
+    boxes: [
+      [1, 0, 1, 3, 2, 3, 'hleg'], [13, 0, 1, 15, 2, 3, 'hleg'], [1, 0, 13, 3, 2, 15, 'hleg'], [13, 0, 13, 15, 2, 15, 'hleg'],
+      [0.5, 2, 0, 15.5, 3, 15.5, 'hboard'],
+      [1, 3, 1, 15, 8, 15, 'hbox'], [1, 8, 1, 15, 13, 15, 'hbox2'],
+      [0, 13, 0, 16, 14.5, 16, 'hroof'], [1, 14.5, 1, 15, 15, 15, 'hridge'],
+    ],
+  },
 };
 
 /** Sorte de poste (STATION_MODELS) d'un bloc, d'après son modèle. */

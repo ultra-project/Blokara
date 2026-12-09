@@ -266,6 +266,8 @@ export function boxStyleColor(def, style) {
     case 'body': return def.side;
     case 'pillow': return [0.94, 0.92, 0.84];
     case 'canvas': return [0.9, 0.86, 0.76];
+    case 'siron': case 'schain': return [0.27, 0.27, 0.3];
+    case 'fback': return [0.32, 0.1, 0.12];
     case 'leaf': return def.top;
     case 'tip': return [0.24, 0.34, 0.1];
     default: return null;
@@ -508,10 +510,17 @@ function computeBoxes(def, conn) {
       return [B(0, 0, 0, 16, 16, 16, 'bglass'), B(2, 0.01, 2, 14, 3, 14, 'bobs'), B(3, 3, 3, 13, 13, 13, 'bcore')];
     // Mobilier (lot 3b). Décrits pour `facing = n` : la face avant (texte, image, objets) regarde −Z.
     case 'sign':
-      return rotateAll(st.mur ? [B(0, 4, 14.5, 16, 12, 16)]
-        : [B(7.25, 0, 7.25, 8.75, 8, 8.75, 'handle'), B(0, 8, 7.25, 16, 16, 8.75)], st.facing);
+      // Pancarte : planche à deux lattes (le texte se pose sur sa face avant, render/blockDecor.js), poteau
+      // équarri fiché en terre ; au mur, deux taquets la tiennent.
+      return rotateAll((st.mur ? [[0, 4, 14.5, 16, 8, 16, 'sboard'], [0, 8, 14.5, 16, 12, 16, 'sboard']]
+        : [[7.25, 0, 7.25, 8.75, 8, 8.75, 'spost'], [0, 8, 7.25, 16, 12, 8.75, 'sboard'], [0, 12, 7.25, 16, 16, 8.75, 'sboard'],
+          [7, 6, 8.75, 9, 9, 9.75, 'siron']]).map((b) => B(...b)), st.facing);
     case 'hanging_sign':
-      return rotateAll([B(1, 0, 7.25, 15, 10, 8.75), B(3, 10, 7.5, 4, 16, 8.5, 'metal'), B(12, 10, 7.5, 13, 16, 8.5, 'metal')], st.facing);
+      // Pancarte suspendue : planche cerclée, pitons, chaînes à maillons alternés jusqu'au plafond.
+      return rotateAll([[1, 0, 7.25, 15, 10, 8.75, 'shang'],
+        [2.75, 10, 7.5, 4.25, 11, 8.5, 'siron'], [11.75, 10, 7.5, 13.25, 11, 8.5, 'siron'],
+        [3, 11, 7.75, 4, 13, 8.25, 'schain'], [3.25, 13, 7.25, 3.75, 15, 8.75, 'schain'], [3, 15, 7.75, 4, 16, 8.25, 'schain'],
+        [12, 11, 7.75, 13, 13, 8.25, 'schain'], [12.25, 13, 7.25, 12.75, 15, 8.75, 'schain'], [12, 15, 7.75, 13, 16, 8.25, 'schain']].map((b) => B(...b)), st.facing);
     case 'shelf':
       return rotateAll([B(0, 0, 13, 16, 16, 16), B(0, 14, 0, 16, 16, 13), B(0, 0, 0, 16, 2, 13), B(0, 2, 0, 1, 14, 13), B(15, 2, 0, 16, 14, 13)], st.facing);
     case 'banner':
@@ -526,7 +535,10 @@ function computeBoxes(def, conn) {
     case 'painting':
       return rotateAll([B(0, 0, 15, 16, 16, 16), B(1, 1, 14.9, 15, 15, 15, 'canvas')], st.facing);
     case 'frame':
-      return orientAll([B(2, 0, 2, 14, 1, 14), B(3, 1, 3, 13, 1.05, 13, 'canvas')], st.facing);
+      // Cadre : fond de feutre, moulure à quatre baguettes en relief (dorée pour le cadre luisant) ; l'objet
+      // se pose dans le creux (render/blockDecor.js).
+      return orientAll([[2, 0, 2, 14, 0.5, 14, 'fback'], [2, 0.5, 2, 14, 1.5, 3.5, 'fwood'], [2, 0.5, 12.5, 14, 1.5, 14, 'fwood'],
+        [2, 0.5, 3.5, 3.5, 1.5, 12.5, 'fwood'], [12.5, 0.5, 3.5, 14, 1.5, 12.5, 'fwood']].map((b) => B(...b)), st.facing);
     case 'scaffold':
       return [B(0, 14, 0, 16, 16, 16), B(0, 0, 0, 2, 14, 2), B(14, 0, 0, 16, 14, 2), B(0, 0, 14, 2, 14, 16), B(14, 0, 14, 16, 14, 16),
         B(2, 6, 0, 14, 8, 1), B(2, 6, 15, 14, 8, 16)];
@@ -862,9 +874,10 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': pushStation(t, def, x, y, z, tint); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': case 'beehive': pushStation(t, def, x, y, z, tint); return;
     case 'candle': case 'rod':
-    case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
+    case 'sign': case 'hanging_sign': case 'frame': pushWoodcraft(t, def, x, y, z, tint); return;
+    case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting':
     case 'scaffold': case 'straw_bed': case 'pickle': case 'big_leaf': case 'azalea': case 'howler': case 'mannequin':
       if (def.model === 'pot' && st.plante && st.plante !== 'vide') pushPotPlant(t, st.plante, x, y, z, tint, sky, blk);
       for (const b of modelBoxes(def)) pushStyledBox(t, def, x, y, z, b, tint);
@@ -1150,10 +1163,29 @@ function pushStyledBox(t, def, x, y, z, b, tint) {
   const lit = st.lit !== false;
   // Flammes orangées par défaut ; feu des âmes : lueur de la couleur du bloc (variante 7).
   const glow = style === 'flame' || style === 'lava' || style === 'glowrod' || style === 'tip' || (style === 'ember' && lit);
-  const variant = style === 'flame' && def.key !== 'feu_de_camp_ames' ? 0 : GLOW_VARIANT;
+  // Feu de camp : langues de flamme découpées et animées (variantes 12 et 13, TerrainMaterial.js).
+  const campfire = style === 'flame' && def.model === 'campfire';
+  const variant = campfire ? (def.key === 'feu_de_camp_ames' ? 13 : 12) : style === 'flame' && def.key !== 'feu_de_camp_ames' ? 0 : GLOW_VARIANT;
   const pattern = style === 'log' ? PATTERN.log ?? 0 : style === 'stone' ? PATTERN.stone : style === 'handle' ? PATTERN.planks
     : style === 'metal' ? PATTERN.metal ?? 0 : style === 'body' ? def.patternId : style === 'leaf' ? PATTERN.leaves ?? 0 : 0;
   pushBox(t, def, x, y, z, b, tint, { color, pattern, variant: glow ? variant : 0, type: glow ? FACE_FLAME : undefined });
+}
+
+/** Sorte du shader des postes pour les pancartes et les cadres (TerrainMaterial.js, stationTexel). */
+export const WOOD_KIND = 18;
+/** Rôles : latte de pancarte, poteau, fer (pitons, taquet), chaîne, planche suspendue, moulure, feutre, moulure dorée. */
+export const WOOD_ROLE = { sboard: 0, spost: 1, siron: 2, schain: 3, shang: 4, fwood: 5, fback: 6 };
+const WOOD_SKIP = { sboard: 0 };
+
+/** Pancartes et cadres : chaque pièce dessinée par le shader des postes, aux couleurs de l'essence. */
+function pushWoodcraft(t, def, x, y, z, tint) {
+  const base = STATION_VARIANT + 16 * WOOD_KIND;
+  const gilded = def.key === 'cadre_luisant';
+  for (const b of modelBoxes(def)) {
+    let role = WOOD_ROLE[b[6]] ?? 0;
+    if (gilded && role === WOOD_ROLE.fwood) role = 7;
+    pushBox(t, def, x, y, z, b, tint, { color: def.side, pattern: PATTERN.table, variant: base + role, skip: WOOD_SKIP[b[6]] ?? 0 });
+  }
 }
 
 function pushStation(t, def, x, y, z, tint) {

@@ -27490,7 +27490,7 @@
    "id": "blokara:ruche",
    "key": "ruche",
    "pattern": "planks",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 0.6,
    "resistance": 0.6,
    "tool": "hache",
@@ -27509,7 +27509,8 @@
      "s",
      "w"
     ]
-   }
+   },
+   "model": "beehive"
   },
   {
    "id": "blokara:nid_abeilles",
