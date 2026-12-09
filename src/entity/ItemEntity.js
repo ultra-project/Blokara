@@ -4,6 +4,7 @@ import { Body, TICK } from './Body.js';
 import { BLOCK_DEFS } from '../world/blocks.js';
 import { getItem, maxStack } from '../items/items.js';
 import { buildHeldItem, tintHeldItem, disposeHeldItem } from '../player/heldItem.js';
+import { addGlint, isEnchanted } from '../render/enchantGlint.js';
 
 export const ITEM_LIFETIME = 300;      // s : disparition après 5 minutes (§7.3)
 export const PICKUP_DELAY_DEFAULT = 0.5;
@@ -97,6 +98,7 @@ export class ItemEntity {
       if (block) g.position.set(i * 0.07 - (copies - 1) * 0.035, scale / 2 - 0.08 + i * 0.06, i === 1 ? 0.08 : i === 2 ? -0.07 : 0);
       else g.position.set(0, scale / 2 - 0.1 + i * 0.03, i * 0.05);
       g.traverse((o) => { if (o.isMesh) o.castShadow = true; });
+      if (isEnchanted(this.stack)) addGlint(model); // objet enchanté : lueur violette, même au sol
       this.group.add(g);
       this.models.push(model);
     }

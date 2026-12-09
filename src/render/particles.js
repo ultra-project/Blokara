@@ -7,8 +7,16 @@
 import * as THREE from 'three';
 import { BLOCK_DEFS } from '../world/blocks.js';
 
-/** Dessin du point : carré (éclat), rond flou (fumée), cœur, bulle, lueur (étincelle). */
-export const SHAPE = { SQUARE: 0, SOFT: 1, HEART: 2, BUBBLE: 3, GLOW: 4 };
+/**
+ * Dessin du point : carré (éclat), rond flou (fumée), cœur, bulle, lueur (étincelle), rune.
+ * Rune : glyphe pixelisé de 5×5 cases ; la partie décimale de la forme choisit le glyphe (voir rune()).
+ */
+export const SHAPE = { SQUARE: 0, SOFT: 1, HEART: 2, BUBBLE: 3, GLOW: 4, RUNE: 5 };
+
+/** Forme « rune » avec le glyphe n (0..63, tiré au hasard si absent). */
+export function rune(n = Math.floor(Math.random() * 64)) {
+  return SHAPE.RUNE + (n & 63) / 64 + 1 / 256;
+}
 /** Comportements : rebondit sur le sol, n'existe que dans l'eau, s'efface en fin de vie, rétrécit. */
 export const FLAG = { COLLIDE: 1, WATER_ONLY: 2, FADE: 4, SHRINK: 8 };
 
@@ -166,10 +174,28 @@ const FRAGMENT = /* glsl */ `
       float ring = smoothstep(1.0, 0.86, d) * (0.25 + 0.75 * smoothstep(0.5, 0.82, d));
       float shine = smoothstep(0.3, 0.0, length(p - vec2(-0.35, -0.35)));
       a *= max(ring, shine);
-    } else {
+    } else if (vShape < 4.5) {
       float d = max(0.0, 1.0 - length(p)); // lueur : cœur très clair qui déclenche le bloom
       a *= d;
       rgb *= 1.0 + 2.0 * d * d;
+    } else {
+      // Rune : glyphe de 5×5 cases, symétrique (moitié gauche miroir de la droite), toujours relié par
+      // un trait central ; halo pâle autour des cases allumées pour la lueur magique.
+      float g = floor(fract(vShape) * 64.0);
+      vec2 q = gl_PointCoord * 7.0 - 1.0;      // cases 0..4 au centre, marge d'une case
+      vec2 c = floor(q);
+      float on = 0.0;
+      if (c.x >= 0.0 && c.x <= 4.0 && c.y >= 0.0 && c.y <= 4.0) {
+        float mx = min(c.x, 4.0 - c.x);         // symétrie gauche / droite
+        float h = fract(sin(dot(vec2(mx, c.y) + g * vec2(3.17, 7.31), vec2(12.9898, 78.233))) * 43758.5453);
+        on = mx == 2.0 ? step(0.25, h) : step(0.55, h);
+        if (mx == 2.0 && (c.y == 0.0 || c.y == 4.0)) on = 1.0;
+      }
+      vec2 e = abs(fract(q) - 0.5);
+      float core = on * step(max(e.x, e.y), 0.46);
+      float halo = smoothstep(1.0, 0.1, length(p)) * 0.22;
+      a *= max(core, halo);
+      rgb *= mix(0.9, 1.0 + 1.6 * core, core);
     }
     if (a < 0.02) discard;
     gl_FragColor = vec4(rgb, a);

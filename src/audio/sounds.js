@@ -1,7 +1,7 @@
 // Branchement des bruitages sur le bus d'événements (src/events.js) : chaque événement du jeu
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
-import { sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
+import { sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
   clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
@@ -96,6 +96,9 @@ export function bindSoundEvents(events, engine, materials) {
     // Explosion : s'entend de loin.
     events.on('archeo:brush', (e) => engine.play('archeo:brush', brushSound, null, { category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.normal })),
     events.on('archeo:found', (e) => engine.play('archeo:found', treasureSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('player:enchant', (e) => engine.play('player:enchant', enchantSound, { power: Math.min(1, (e?.cost ?? 10) / 30) }, {
+      category: 'joueur', priority: P.high, burst: ONCE,
+    })),
     events.on('talisman:use', () => engine.play('talisman:use', talismanSound, null, { category: 'joueur', priority: P.vital, burst: ONCE })),
     events.on('potion:splash', (e) => engine.play('potion:splash', glassSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('firework:launch-sound', (e) => engine.play('firework:launch', rocketSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
