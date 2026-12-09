@@ -220,6 +220,9 @@ if (arrival) {
   player.velocity.set(0, 0, 0);
   player.frozen = true;
 }
+// Les chunks du point d'apparition sont demandés aux workers tout de suite : la génération avance
+// pendant que la page installe le reste (matériaux, créatures, interface) et compile les shaders.
+world.prefetch(player.position);
 
 function completeArrival() {
   const a = arrival;
@@ -495,7 +498,8 @@ prep.add('avatar', 4, screen.avatar.prepare());
 const iconKeys = Object.keys(ITEMS);
 const icons = { ready: 0, finished: false, ok: false, wake: null };
 prepareIcons(iconKeys, {
-  workers: Math.max(1, Math.min(2, (navigator.hardwareConcurrency || 4) - 4)),
+  // La génération du monde ne prend que peu de calcul : les icônes peuvent occuper les autres cœurs.
+  workers: Math.max(1, Math.min(4, (navigator.hardwareConcurrency || 4) - 2)),
   onProgress: (n) => { icons.ready = n; icons.wake?.(); },
 }).then((ok) => { icons.ok = ok; icons.finished = true; icons.wake?.(); });
 prep.add('icônes', iconKeys.length, (function* () {
@@ -875,6 +879,9 @@ let frameNo = 0;
 
 function frame() {
   const dt = clock.getDelta();
+  // Chargement : les workers reçoivent leurs travaux avant la préparation (qui peut bloquer la page
+  // le temps d'une compilation de shader) ; ils génèrent ainsi le monde pendant ce temps.
+  if (readyTime === null || arrival) { world.setEager(true); world.update(player.position); }
   // Préparation découpée : quelques millisecondes par image (plus pendant le chargement).
   // Pendant l'animation d'ouverture, on lui laisse de la marge pour rester fluide ; ensuite, sur
   // l'écran de chargement (animations CSS, hors fil principal), la préparation prend plus de temps.
@@ -974,7 +981,7 @@ function frame() {
     intro.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
     if (worldProgress >= 1 && prep.finished && treeFalls.primed && !player.frozen) {
       readyTime = (performance.now() - startTime) / 1000;
-      console.info(`Blokara : prêt en ${readyTime.toFixed(1)} s (monde ${((worldReadyAt ?? performance.now()) - startTime) / 1000 | 0} s, compilation ${parallelShaders ? 'en parallèle' : 'bloquante'})`);
+      console.info(`Blokara : prêt en ${readyTime.toFixed(1)} s (monde ${((worldReadyAt ?? performance.now()) - startTime) / 1000 | 0} s, compilation ${parallelShaders ? 'en parallèle' : 'bloquante'} ; ${prep.report} ; ${world.pool.size} workers)`);
       title.setReady(meta?.player ? 'Reprendre' : 'Jouer');
       if (!meta) save('create');
       events.emit('world:ready', {});

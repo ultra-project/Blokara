@@ -14,6 +14,21 @@ export const INTRO_TIMELINE = {
 };
 export const INTRO_DURATION = INTRO_TIMELINE.fly[1];
 
+/**
+ * L'ouverture couvre le chargement : tant que le monde n'est pas chargé à HOLD_AT (90 %), le scénario
+ * ne dépasse pas HOLD_T (eau presque en haut, houle encore vive, pluie qui tombe) et le niveau de l'eau
+ * suit la progression. Ensuite seulement viennent le reflet, la gerbe et l'envol vers l'écran titre.
+ */
+export const HOLD_AT = 0.9;
+export const HOLD_T = 3.25;
+
+/** Instant du scénario que l'ouverture ne doit pas dépasser pour une progression `p` (0..1). */
+export function introGate(p) {
+  if (p >= HOLD_AT) return Infinity;
+  const f0 = INTRO_TIMELINE.fill[0];
+  return f0 + (HOLD_T - f0) * clamp01(p / HOLD_AT);
+}
+
 export const CELL_EMPTY = 0;
 export const CELL_OUTLINE = 1;
 export const CELL_FILL = 2;
@@ -90,7 +105,9 @@ export class WaterSim {
     this.c = cells;
     this.rand = rng(seed);
     const { cols, rows, kind } = cells;
-    this.t = 0;
+    this.t = 0;      // temps du scénario (niveau de l'eau, reflet, gerbe) : peut attendre le chargement
+    this.clock = 0;  // temps réel : houle, reflets du fond, bulles ne s'arrêtent jamais
+    this.holding = false; // l'eau attend le chargement du monde : la pluie continue doucement
     // Vagues : une hauteur et une vitesse par colonne, propagées aux voisines.
     this.h = new Float32Array(cols);
     this.v = new Float32Array(cols);
@@ -122,13 +139,20 @@ export class WaterSim {
   /** Hauteur de la surface dans la colonne x : niveau + houle + vagues des gouttes. */
   surface(x, t) {
     const calm = 1 - smooth((t - 3.3) / 0.5); // la houle s'apaise quand le logo est plein
-    const swell = (Math.sin(x * 0.33 + t * 5.2) * 0.9 + Math.sin(x * 0.12 - t * 3.1) * 0.7) * calm;
+    const c = this.clock;
+    const swell = (Math.sin(x * 0.33 + c * 5.2) * 0.9 + Math.sin(x * 0.12 - c * 3.1) * 0.7) * calm;
     return this.level(t) + swell + this.h[x];
   }
 
-  step(dt) {
+  /**
+   * Avance la simulation de `dt` secondes réelles ; le scénario avance de `advance` (moins quand
+   * l'ouverture attend le chargement du monde, rien du tout quand elle est en pause).
+   */
+  step(dt, advance = dt) {
     dt = Math.min(dt, 1 / 20);
-    const t = (this.t += dt);
+    advance = Math.max(0, Math.min(advance, dt));
+    const t = (this.t += advance);
+    const clock = (this.clock += dt);
     const { cols, rows, kind, topFill } = this.c;
     const r = this.rand;
 
@@ -143,7 +167,7 @@ export class WaterSim {
     // Pluie de gouttes carrées pendant le remplissage, plus dense au milieu.
     const [f0, f1] = INTRO_TIMELINE.fill;
     if (t > f0 - 0.2 && t < f1 - 0.35 && this.fillCols.length) {
-      const rate = 70 * Math.sin(Math.PI * clamp01((t - f0 + 0.2) / (f1 - f0 - 0.15)));
+      const rate = Math.max(70 * Math.sin(Math.PI * clamp01((t - f0 + 0.2) / (f1 - f0 - 0.15))), this.holding ? 32 : 0);
       let count = rate * dt + r();
       while (count-- >= 1) {
         const x = this.fillCols[Math.floor(r() * this.fillCols.length)];
@@ -177,7 +201,7 @@ export class WaterSim {
       const b = this.bubbles[i];
       b.y -= b.vy * dt;
       b.vy += 6 * dt;
-      const bx = Math.round(b.x + Math.sin(t * 5 + b.wob) * 0.6);
+      const bx = Math.round(b.x + Math.sin(clock * 5 + b.wob) * 0.6);
       b.cx = Math.max(0, Math.min(cols - 1, bx));
       const cy = Math.floor(b.y);
       if (cy < 0 || cy <= this.surface(b.cx, t) || kind[cy * cols + b.cx] !== CELL_FILL) this.bubbles.splice(i, 1);
@@ -242,7 +266,8 @@ export class WaterSim {
             // Eau : couleurs du logo, plus claires près de la surface, reflets qui ondulent au fond.
             const top = Math.floor(s) === y ? 1 : 0;
             const shallow = top ? 0 : clamp01(1 - (depth - 1) / 2.5) * 0.45;
-            const caustic = Math.sin(x * 0.9 + t * 3.1) + Math.sin(y * 1.3 - t * 2.4 + x * 0.35);
+            const c = this.clock;
+            const caustic = Math.sin(x * 0.9 + c * 3.1) + Math.sin(y * 1.3 - c * 2.4 + x * 0.35);
             const glow = caustic > 1.35 ? 0.22 : caustic > 0.9 ? 0.09 : 0;
             const live = 1 - full;
             if (top) { r += (FOAM[0] - r) * 0.85 * live; g += (FOAM[1] - g) * 0.85 * live; b += (FOAM[2] - b) * 0.85 * live; }

@@ -13,7 +13,7 @@ export class Preparation {
 
   /** Ajoute une tâche de `units` étapes (une étape = un `yield`). */
   add(name, units, gen) {
-    this.jobs.push({ name, units, it: gen, waiting: false, finished: false, steps: 0 });
+    this.jobs.push({ name, units, it: gen, waiting: false, finished: false, steps: 0, start: performance.now(), end: 0 });
     this.total += units;
     return this;
   }
@@ -25,6 +25,11 @@ export class Preparation {
   get progress() {
     if (this.finished) return 1;
     return this.total ? Math.min(0.99, this.done / this.total) : 0;
+  }
+
+  /** Durée de chaque tâche terminée (journal de chargement) : « monde 1.2 s, icônes 3.4 s… ». */
+  get report() {
+    return this.jobs.filter((j) => j.finished).map((j) => `${j.name} ${((j.end - j.start) / 1000).toFixed(1)} s`).join(', ');
   }
 
   /** Avance les tâches pendant au plus `budgetMs` millisecondes. */
@@ -41,6 +46,7 @@ export class Preparation {
         }
         if (r.done) {
           job.finished = true;
+          job.end = performance.now();
           this.done += Math.max(0, job.units - job.steps);
           break;
         }
