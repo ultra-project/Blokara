@@ -1300,7 +1300,7 @@ function pushTorch(t, def, x, y, z, light) {
   // colorées, qui gardent la couleur du sommet) ; +1 au mur, où la flamme est plus haute de 3 pixels.
   const v = (GLOW_TORCHES.has(def.key) ? 10 : 8) + (d ? 1 : 0);
   const flame = def.patternId + VARIANT * v;
-  box(9 / 16, 11 / 16, T_HALF, def.top, flame, FACE_FLAME, false);
+  box(9 / 16, 11 / 16, T_HALF, def.top, flame, FACE_FLAME, true); // dessus : l'épaule autour de la pointe
   box(11 / 16, 12.5 / 16, T_HALF * 0.5, def.top, flame, FACE_FLAME, true);
 }
 
