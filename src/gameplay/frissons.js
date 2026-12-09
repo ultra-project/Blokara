@@ -8,7 +8,7 @@
 //    les bords de l'écran par carrés, avec un liseré rouge qui pulse au rythme du cœur.
 //  · Présences : la nuit et sous terre, des pas, un souffle, des griffes ou un hurlement lointain
 //    surgissent dans le dos du joueur.
-//  · Screamer : rarement, un monstre resté tapi derrière le joueur dans le noir lui saute au visage quand il
+//  · Screamer : souvent (au plus un toutes les 90 s), un monstre resté tapi derrière le joueur dans le noir lui saute au visage quand il
 //    se retourne (ui/Screamer.js). Désactivable : options, onglet Partie.
 import * as THREE from 'three';
 import { sampleFace } from '../entity/models.js';
@@ -18,14 +18,14 @@ import {
   screamSound, stingerSound, distantScreamSound, creepStepsSound, breathSound, scratchSound, fearHeartSound,
 } from '../audio/fearSounds.js';
 
-export const SCREAMER_COOLDOWN = 300;    // s entre deux screamers
-export const SCREAMER_WARMUP = 120;      // s de jeu avant le premier
-export const SCREAMER_CHANCE = 0.55;     // chance qu'un monstre tapi saute au visage quand on se retourne
+export const SCREAMER_COOLDOWN = 90;     // s entre deux screamers
+export const SCREAMER_WARMUP = 45;       // s de jeu avant le premier
+export const SCREAMER_CHANCE = 0.9;      // chance qu'un monstre tapi saute au visage quand on se retourne
 const STINGER_COOLDOWN = 25;             // s entre deux crissements de repérage
 const HUNT_RANGE = 16;                   // distance où la peur commence
 const VIG_W = 80, VIG_H = 45;            // grille de l'ombre des bords (carrés de 16 px en 1280 × 720)
 const BEHIND_COS = Math.cos(THREE.MathUtils.degToRad(110));
-const FACING_COS = Math.cos(THREE.MathUtils.degToRad(24));
+const FACING_COS = Math.cos(THREE.MathUtils.degToRad(30));
 
 const PITCH = { squelette: 1.25, squelette_givre: 1.2, squelette_marais: 1.15, squelette_sables: 1.2, squelette_fletri: 0.95, araignee: 1.35, araignee_venimeuse: 1.45, rampeur: 1.1, zombie: 0.85, noye: 0.8, momie: 0.9 };
 
@@ -54,7 +54,7 @@ export function threatLevel(dist, dark, hunting) {
 /** Le screamer peut-il partir ? Toutes les conditions de rareté et de mise en scène. */
 export function screamerAllowed({ enabled, survival, playTime, sinceLast, dark, dist, behindTime, facingCos }) {
   return !!enabled && !!survival && playTime >= SCREAMER_WARMUP && sinceLast >= SCREAMER_COOLDOWN
-    && dark >= 0.45 && dist <= 3.6 && behindTime >= 0.8 && facingCos >= FACING_COS;
+    && dark >= 0.35 && dist <= 5 && behindTime >= 0.5 && facingCos >= FACING_COS;
 }
 
 // --- Yeux luisants ------------------------------------------------------------------------------
@@ -273,7 +273,7 @@ export class Frissons {
 
       // Screamer : le monstre est resté tapi derrière le joueur, celui-ci se retourne et tombe nez à nez.
       const cos = dist > 0.01 ? (dx * this.forward.x + dy * this.forward.y + dz * this.forward.z) / dist : 1;
-      if (dist < 4 && cos < BEHIND_COS) st.behind = Math.min(3, st.behind + dt);
+      if (dist < 5.5 && cos < BEHIND_COS) st.behind = Math.min(3, st.behind + dt);
       else if (cos >= FACING_COS) { if (st.behind > 0 && !candidate) candidate = { m, st, dist, cos, dark: Math.max(dark, playerDark) }; st.behind = Math.max(0, st.behind - dt * 2); }
       else st.behind = Math.max(0, st.behind - dt * 0.5);
     }
@@ -284,7 +284,7 @@ export class Frissons {
         && this.entities.lineOfSight?.(m, pl) !== false) {
         st.behind = 0;
         if (Math.random() < SCREAMER_CHANCE) this.scream(m);
-        else this.lastScreamer = this.time - SCREAMER_COOLDOWN * 0.5; // raté : on attend un peu avant de retenter
+        else this.lastScreamer = this.time - SCREAMER_COOLDOWN * 0.8; // raté : on attend un peu avant de retenter
       }
     }
 

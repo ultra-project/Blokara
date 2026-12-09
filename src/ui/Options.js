@@ -215,7 +215,7 @@ export class Options {
         `<div class="opt"><span class="opt-label" style="text-transform:capitalize">${d}<small>${hint}</small></span><span></span>
           <button class="switch${d === diff ? ' on' : ''}" data-difficulty="${d}" role="radio" aria-checked="${d === diff}" aria-label="${d}"></button></div>`).join('');
       html += '<div class="opt-sep">Frissons</div>'
-        + this.toggle('screamers', 'Screamers', 'Rarement, un monstre tapi dans ton dos te saute au visage dans le noir');
+        + this.toggle('screamers', 'Screamers', 'Un monstre tapi dans ton dos te saute au visage quand tu te retournes dans le noir');
       if (this.tutorial) {
         html += `<div class="opt-sep">Premiers pas</div><div class="opt"><span class="opt-label">Tutoriel<small>${this.tutorial.active ? 'En cours' : 'Les bases : regarder, bouger, casser, poser, inventaire'}</small></span><span></span>
           <button class="btn btn-small" data-tutorial="${this.tutorial.active ? 'skip' : 'restart'}">${this.tutorial.active ? 'Passer' : 'Revoir'}</button></div>`;
