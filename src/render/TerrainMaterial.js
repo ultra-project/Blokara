@@ -178,6 +178,11 @@ const GLSL_FRAG_COMMON = /* glsl */ `
     if (face > 2.5) {
       // Flammes du feu de camp (variantes 12 et 13) : langues découpées.
       if (face > 3.5 || variant < 11.5 || variant > 13.5) return false;
+      // Ni dessus ni dessous (la bande du haut flotterait au-dessus des langues courtes), ni les bouts
+      // d'un pixel des deux nappes croisées (en x ou z = 4 et 12).
+      if (abs(n.y) > 0.5) return true;
+      float d = dot(fract(wpos - n * 0.01), abs(n)) * 16.0;
+      if (abs(d - 4.0) < 0.6 || abs(d - 12.0) < 0.6) return true;
       vec2 fp = floor(fract(facePlane(wpos - n * 0.01, n)) * 16.0);
       float c = fp.x - 4.0;
       return c < 0.0 || c > 7.0 || fp.y - 1.0 >= campFlameH(c);
@@ -2835,6 +2840,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               // 8 et 9 (orange), 10 et 11 (couleur du sommet : cuivre, âmes, voltite) ; 9 et 11 au mur (+3 px).
               float off = (bVar == 9.0 || bVar == 11.0) ? 3.0 : 0.0;
               float k = clamp((p.y - 9.5 - off) / 2.5, 0.0, 1.0);
+              if (abs(vFaceNormal.y) > 0.5) k = 0.5; // dessus : la couleur du milieu de la flamme
               float tw = hash21(p + cell * 3.7 + floor(uTime * 9.0));
               vec3 hot = vec3(1.0, 0.62, 0.16), mid = vec3(0.95, 0.36, 0.05), tip = vec3(0.75, 0.13, 0.02);
               vec3 fc = k < 0.34 ? hot : k < 0.67 ? mid : tip;
