@@ -1,25 +1,25 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "buildGoals"
+community: "Mob.js"
 location: "L706"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Mobjs
 ---
 
 # BarterGoal
 
 ## Connections
-- [[dot-canStart()_26]] - `method` [EXTRACTED]
-- [[dot-constructor()_77]] - `method` [EXTRACTED]
-- [[dot-start()_27]] - `method` [EXTRACTED]
-- [[dot-stop()_26]] - `method` [EXTRACTED]
-- [[dot-tick()_36]] - `method` [EXTRACTED]
+- [[dot-canStart()_8]] - `method` [EXTRACTED]
+- [[dot-constructor()_30]] - `method` [EXTRACTED]
+- [[dot-start()_9]] - `method` [EXTRACTED]
+- [[dot-stop()_8]] - `method` [EXTRACTED]
+- [[dot-tick()_10]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Mobjs

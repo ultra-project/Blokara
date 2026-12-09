@@ -2,7 +2,7 @@
 source_file: "src/entity/ai.js"
 type: "code"
 community: "Mob.js"
-location: "L443"
+location: "L567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[MeleeGoal]] - `method` [EXTRACTED]
+- [[SwimGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

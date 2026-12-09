@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "FlyGoal"
-location: "L670"
+community: "ai-merveilles.js"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FlyGoal
+  - community/ai-merveillesjs
 ---
 
 # .stop()
 
 ## Connections
-- [[FlyGoal]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FlyGoal
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

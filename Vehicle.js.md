@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "EntityManager.js"
+community: "Vehicle.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/Vehiclejs
 ---
 
 # Vehicle.js
@@ -24,7 +24,7 @@ tags:
 - [[LIQUID]] - `imports` [EXTRACTED]
 - [[RAIL_DIRS]] - `contains` [EXTRACTED]
 - [[SLOPE_ACCEL]] - `contains` [EXTRACTED]
-- [[SOLID]] - `imports` [EXTRACTED]
+- [[SOLID_1]] - `imports` [EXTRACTED]
 - [[SPECS]] - `contains` [EXTRACTED]
 - [[TICK]] - `imports` [EXTRACTED]
 - [[Vehicle]] - `contains` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[wrap()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

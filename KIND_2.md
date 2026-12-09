@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L68"
+community: "survie.test.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/survietestjs
 ---
 
 # KIND
 
 ## Connections
-- [[poleSlideFX.js]] - `contains` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/survietestjs

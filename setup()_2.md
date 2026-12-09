@@ -1,20 +1,20 @@
 ---
-source_file: "tests/blockAnimations.test.js"
+source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L44"
+community: "enchantFX.test.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/enchantFXtestjs
 ---
 
 # setup()
 
 ## Connections
-- [[BlockAnimations]] - `calls` [EXTRACTED]
-- [[bindBlockAnimations()]] - `calls` [EXTRACTED]
-- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_9]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `calls` [EXTRACTED]
+- [[enchantFX.test.js]] - `contains` [EXTRACTED]
+- [[fakeWorld()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs

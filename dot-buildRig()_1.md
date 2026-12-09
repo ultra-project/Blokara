@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-activate()]] - `calls` [EXTRACTED]
-- [[dot-update()_35]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_7]] - `calls` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_8]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
 - [[frameMaterial()]] - `calls` [EXTRACTED]
 

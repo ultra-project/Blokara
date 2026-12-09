@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "FletriGoal"
-location: "L376"
+community: "ai-merveilles.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FletriGoal
+  - community/ai-merveillesjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FletriGoal
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/biomes.test.js"
 type: "code"
-community: "trees.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treesjs
+  - community/blocksjs
 ---
 
 # biomes.test.js
@@ -19,7 +19,7 @@ tags:
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[LEAVES]] - `imports` [EXTRACTED]
 - [[LOGS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[STRUCTURE_CHESTS]] - `imports` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[trees.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treesjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

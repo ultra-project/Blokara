@@ -9,24 +9,24 @@ members: 40
 
 ## Members
 - [[dot-applySize()]] - code - src/ui/Minimap.js
-- [[dot-close()_4]] - code - src/ui/WorldMap.js
-- [[dot-constructor()_75]] - code - src/ui/Minimap.js
-- [[dot-constructor()_76]] - code - src/ui/WorldMap.js
+- [[dot-close()_6]] - code - src/ui/WorldMap.js
+- [[dot-constructor()_80]] - code - src/ui/Minimap.js
+- [[dot-constructor()_81]] - code - src/ui/WorldMap.js
 - [[dot-drawBase()]] - code - src/ui/WorldMap.js
 - [[dot-fillPreviews()]] - code - src/ui/WorldMap.js
 - [[dot-isOpen()_4]] - code - src/ui/WorldMap.js
 - [[dot-local()]] - code - src/ui/WorldMap.js
-- [[dot-open()_3]] - code - src/ui/WorldMap.js
+- [[dot-open()_5]] - code - src/ui/WorldMap.js
 - [[dot-prune()]] - code - src/ui/Minimap.js
 - [[dot-prunePreviews()]] - code - src/ui/WorldMap.js
 - [[dot-recenter()]] - code - src/ui/WorldMap.js
-- [[dot-resize()_1]] - code - src/ui/WorldMap.js
+- [[dot-resize()]] - code - src/ui/WorldMap.js
 - [[dot-setEnabled()]] - code - src/ui/Minimap.js
 - [[dot-startYFor()]] - code - src/ui/Minimap.js
 - [[dot-tile()]] - code - src/ui/Minimap.js
 - [[dot-toggleSize()]] - code - src/ui/Minimap.js
-- [[dot-update()_17]] - code - src/ui/Minimap.js
-- [[dot-update()_18]] - code - src/ui/WorldMap.js
+- [[dot-update()_19]] - code - src/ui/Minimap.js
+- [[dot-update()_20]] - code - src/ui/WorldMap.js
 - [[AIR_COLOR]] - code - src/ui/Minimap.js
 - [[CANOPY]] - code - src/ui/mapPreview.js
 - [[MAP_ZOOM]] - code - src/ui/WorldMap.js
@@ -57,18 +57,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 4 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 20 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_icon]]
+- 3 edges to [[_COMMUNITY_Menus.js]]
+- 2 edges to [[_COMMUNITY_pyramid.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_Hud.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 
 ## Top bridge nodes
-- [[minimap.test.js]] - degree 21, connects to 4 communities
-- [[mapPreview.js]] - degree 16, connects to 4 communities
-- [[WorldMap.js]] - degree 15, connects to 4 communities
-- [[Minimap.js]] - degree 18, connects to 3 communities
+- [[minimap.test.js]] - degree 21, connects to 5 communities
+- [[WorldMap.js]] - degree 15, connects to 3 communities
+- [[Minimap.js]] - degree 18, connects to 2 communities
+- [[mapPreview.js]] - degree 16, connects to 2 communities
 - [[WorldMap]] - degree 13, connects to 1 community

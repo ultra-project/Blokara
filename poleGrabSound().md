@@ -2,7 +2,7 @@
 source_file: "src/audio/synth.js"
 type: "code"
 community: "synth.js"
-location: "L1249"
+location: "L1316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[bindSoundEvents()]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[steelRing()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]

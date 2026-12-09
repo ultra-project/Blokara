@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L970"
+community: "stationAnimations.js"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/stationAnimationsjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-canContinue()_1]] - `calls` [EXTRACTED]
-- [[dot-canStart()_3]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

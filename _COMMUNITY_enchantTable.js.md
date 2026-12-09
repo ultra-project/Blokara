@@ -20,7 +20,7 @@ members: 20
 - [[coverTexture()]] - code - src/render/enchantTable.js
 - [[edgeTexture()]] - code - src/render/enchantTable.js
 - [[enchantTable.js]] - code - src/render/enchantTable.js
-- [[haloTexture()]] - code - src/render/enchantTable.js
+- [[haloTexture()_1]] - code - src/render/enchantTable.js
 - [[pageTexture()]] - code - src/render/enchantTable.js
 - [[px()]] - code - src/render/enchantTable.js
 - [[seeded()_9]] - code - src/render/enchantTable.js
@@ -41,12 +41,11 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_enchantFX.test.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[enchantTable.js]] - degree 37, connects to 7 communities
+- [[enchantTable.js]] - degree 37, connects to 6 communities
 - [[buildEnchantBook()]] - degree 6, connects to 2 communities
 - [[sharedResources()]] - degree 9, connects to 1 community
 - [[bindEnchantTables()]] - degree 2, connects to 1 community

@@ -1,19 +1,20 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "explosionFX.js"
-location: "L98"
+community: "Hud.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/Hudjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-renderHotbar()]] - `calls` [EXTRACTED]
+- [[dot-showItemName()]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[bar()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

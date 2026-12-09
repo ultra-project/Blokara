@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "hash2D"
+community: "blockIndex"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/blockIndex
 ---
 
 # SimplexNoise
 
 ## Connections
-- [[dot-constructor()_65]] - `calls` [EXTRACTED]
-- [[dot-constructor()_67]] - `calls` [EXTRACTED]
-- [[dot-constructor()_66]] - `method` [EXTRACTED]
+- [[dot-constructor()_93]] - `calls` [EXTRACTED]
+- [[dot-constructor()_95]] - `calls` [EXTRACTED]
+- [[dot-constructor()_94]] - `method` [EXTRACTED]
 - [[dot-fbm2D()]] - `method` [EXTRACTED]
 - [[dot-noise2D()]] - `method` [EXTRACTED]
 - [[dot-noise3D()]] - `method` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[noise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/blockIndex

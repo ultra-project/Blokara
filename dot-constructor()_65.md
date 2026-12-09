@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "hash2D"
-location: "L68"
+community: "chestAnimations.js"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/chestAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherGenerator]] - `method` [EXTRACTED]
-- [[NetherStructures]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

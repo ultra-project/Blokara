@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L196"
+community: "Atlas"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/Atlas
 ---
 
 # .set()
 
 ## Connections
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
+- [[paintedBox()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/Atlas

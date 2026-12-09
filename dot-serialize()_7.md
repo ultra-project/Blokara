@@ -1,18 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Experience"
-location: "L83"
+community: "Player.js"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Playerjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_8]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Playerjs

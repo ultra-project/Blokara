@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/quarries.js"
 type: "code"
-community: "withState"
+community: "structures/index.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/structures/indexjs
 ---
 
 # QUARRY_REGION
@@ -15,4 +15,4 @@ tags:
 - [[quarries.js]] - `contains` [EXTRACTED]
 - [[structuresindex.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

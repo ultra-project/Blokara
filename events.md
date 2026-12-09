@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "blocks.js"
+community: "events.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/eventsjs
 ---
 
 # events
@@ -69,6 +69,7 @@ tags:
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[objets.js]] - `imports` [EXTRACTED]
+- [[postes.test.js]] - `imports` [EXTRACTED]
 - [[profondeurs.js]] - `imports` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 - [[sacs.js]] - `imports` [EXTRACTED]
@@ -86,4 +87,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -12,9 +12,9 @@ tags:
 # .updatePose()
 
 ## Connections
-- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[drawCurve()]] - `calls` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
+- [[ease()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PlayerView

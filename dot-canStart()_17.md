@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "CounselGoal"
-location: "L872"
+community: "Mob.js"
+location: "L376"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CounselGoal
+  - community/Mobjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[CounselGoal]] - `method` [EXTRACTED]
+- [[SitGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CounselGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

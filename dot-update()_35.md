@@ -1,22 +1,20 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "BeaconBeams"
-location: "L312"
+community: "blockDecor.js"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BeaconBeams
+  - community/blockDecorjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
-- [[dot-setColors()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[dot-updateShards()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
-- [[litBeacons()]] - `calls` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-dispose()_10]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BeaconBeams
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

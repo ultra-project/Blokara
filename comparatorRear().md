@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "voltite.js"
+community: "emitPower"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/emitPower
 ---
 
 # comparatorRear()
@@ -18,4 +18,4 @@ tags:
 - [[readBlock()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/emitPower

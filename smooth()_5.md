@@ -12,7 +12,7 @@ tags:
 # smooth()
 
 ## Connections
-- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-update()_32]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[waterfallLevel()]] - `calls` [EXTRACTED]
 

@@ -1,20 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L224"
+community: "Goal"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/Goal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-save()_1]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[BreedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/Goal

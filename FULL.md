@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "EntityManager.js"
+community: "getItem"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/getItem
 ---
 
 # FULL
@@ -17,4 +17,4 @@ tags:
 - [[blockReader.js]] - `imports` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "ChestAnimations"
-location: "L240"
+community: "audio.test.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-applyVolume()]] - `calls` [EXTRACTED]
+- [[dot-onChange()_2]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

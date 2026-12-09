@@ -1,0 +1,22 @@
+---
+source_file: "src/audio/synth.js"
+type: "code"
+community: "synth.js"
+location: "L1051"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/synthjs
+---
+
+# featherSound()
+
+## Connections
+- [[bindSoundEvents()]] - `indirect_call` [INFERRED]
+- [[envASR()]] - `calls` [EXTRACTED]
+- [[noise()]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
+- [[sounds.js]] - `imports` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/synthjs

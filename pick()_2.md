@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/audio/synth.js"
 type: "code"
-community: "blocks.js"
-location: "L24"
+community: "offline.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/offlinejs
 ---
 
 # pick()
 
 ## Connections
-- [[fishing.js]] - `contains` [EXTRACTED]
-- [[rollCatch()]] - `calls` [EXTRACTED]
+- [[ambience.js]] - `imports` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

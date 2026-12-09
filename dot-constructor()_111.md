@@ -1,22 +1,24 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "audio.test.js"
-location: "L65"
+community: "Options.js"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Optionsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applyVolume()]] - `calls` [EXTRACTED]
-- [[dot-onChange()_2]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
-- [[RateLimiter]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-close()_11]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-onInput()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
+- [[loadOptions()]] - `calls` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

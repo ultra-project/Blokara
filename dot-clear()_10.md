@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "audio.test.js"
-location: "L66"
+community: "TreeFalls"
+location: "L729"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/TreeFalls
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-free()]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

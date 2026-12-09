@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # constants.js
@@ -66,11 +66,13 @@ tags:
 - [[nether.test.js]] - `imports_from` [EXTRACTED]
 - [[netherindex.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
+- [[postes.test.js]] - `imports_from` [EXTRACTED]
 - [[pyramid.js]] - `imports_from` [EXTRACTED]
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[quarries.js]] - `imports_from` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
+- [[stationAnimations.js]] - `imports_from` [EXTRACTED]
 - [[structurescommon.js]] - `imports_from` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
@@ -85,4 +87,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

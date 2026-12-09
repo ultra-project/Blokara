@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "getItem"
+community: "EntityManager"
 location: "L1908"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/EntityManager
 ---
 
 # directionText()
@@ -16,4 +16,4 @@ tags:
 - [[EntityManager.js]] - `contains` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/EntityManager

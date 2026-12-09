@@ -12,8 +12,8 @@ tags:
 # .recenter()
 
 ## Connections
-- [[dot-constructor()_76]] - `calls` [EXTRACTED]
-- [[dot-open()_3]] - `calls` [EXTRACTED]
+- [[dot-constructor()_81]] - `calls` [EXTRACTED]
+- [[dot-open()_5]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/minimaptestjs

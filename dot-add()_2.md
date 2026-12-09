@@ -1,18 +1,23 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L191"
+community: "isLiquid"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/isLiquid
 ---
 
 # .add()
 
 ## Connections
-- [[dot-constructor()_61]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-spawnDrop()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/isLiquid

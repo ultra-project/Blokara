@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "enchantFX.test.js"
+community: "AvatarPreview.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantFXtestjs
+  - community/AvatarPreviewjs
 ---
 
 # uniforms
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[enchantGlint.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

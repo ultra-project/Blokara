@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "three"
+community: "getItem"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/three
+  - community/getItem
 ---
 
 # three
@@ -71,6 +71,7 @@ tags:
 - [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
 - [[shellBoxes.js]] - `imports_from` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
+- [[stationAnimations.js]] - `imports_from` [EXTRACTED]
 - [[three@0.170.0]] - `declares` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
@@ -78,4 +79,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/three
+#graphify/concept #graphify/EXTRACTED #community/getItem

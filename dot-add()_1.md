@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Preparation"
-location: "L15"
+community: "Achievements"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Preparation
+  - community/Achievements
 ---
 
 # .add()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[dot-constructor()_5]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Preparation
+#graphify/code #graphify/EXTRACTED #community/Achievements

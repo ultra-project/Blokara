@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "ai-merveilles.js"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/ai-merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

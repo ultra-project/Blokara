@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "Goal"
-location: "L829"
+community: "workbenchAnimations.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/workbenchAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[StriderGoal]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

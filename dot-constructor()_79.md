@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "buildGoals"
-location: "L119"
+community: "mannequins.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/mannequinsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LaserGoal]] - `method` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

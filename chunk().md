@@ -12,7 +12,7 @@ tags:
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [INFERRED]
+- [[dot-fillChunk()_1]] - `calls` [INFERRED]
 - [[blockAt()]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `contains` [EXTRACTED]
 

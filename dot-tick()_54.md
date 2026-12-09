@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "enchantFX.test.js"
-location: "L69"
+community: "Fireball"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantFXtestjs
+  - community/Fireball
 ---
 
 # .tick()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-impact()_1]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs
+#graphify/code #graphify/EXTRACTED #community/Fireball

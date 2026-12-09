@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "blocks.js"
+community: "obtention.test.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/obtentiontestjs
 ---
 
 # MAX_LINE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fishing.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

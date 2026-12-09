@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
 - [[dot-onChunkReady()]] - `calls` [EXTRACTED]
-- [[dot-restore()_3]] - `calls` [EXTRACTED]
+- [[dot-restore()_6]] - `calls` [EXTRACTED]
 - [[dot-scheduleTick()_1]] - `calls` [INFERRED]
 - [[Simulation]] - `method` [EXTRACTED]
 - [[posKey()_2]] - `calls` [EXTRACTED]

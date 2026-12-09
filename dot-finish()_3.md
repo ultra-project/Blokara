@@ -1,21 +1,22 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L397"
+community: "Keybinds"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/Keybinds
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-clear()_5]] - `calls` [EXTRACTED]
-- [[dot-dispose()_4]] - `calls` [EXTRACTED]
-- [[dot-start()_33]] - `calls` [EXTRACTED]
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[dot-update()_16]] - `calls` [EXTRACTED]
+- [[dot-write()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

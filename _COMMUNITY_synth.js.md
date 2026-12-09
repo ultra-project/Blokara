@@ -1,11 +1,11 @@
 ---
 type: community
-members: 111
+members: 120
 ---
 
 # synth.js
 
-**Members:** 111 nodes
+**Members:** 120 nodes
 
 ## Members
 - [[ACTIONS_1]] - code - src/audio/synth.js
@@ -14,6 +14,7 @@ members: 111
 - [[ONCE]] - code - src/audio/sounds.js
 - [[P]] - code - src/audio/sounds.js
 - [[PICKUP_BURST]] - code - src/audio/sounds.js
+- [[arrowWhooshSound()]] - code - src/audio/synth.js
 - [[beaconActivateSound()]] - code - src/audio/synth.js
 - [[beaconDeactivateSound()]] - code - src/audio/synth.js
 - [[beaconPowerSound()]] - code - src/audio/synth.js
@@ -45,7 +46,11 @@ members: 111
 - [[envASR()]] - code - src/audio/synth.js
 - [[explosionSound()]] - code - src/audio/synth.js
 - [[fangSound()]] - code - src/audio/synth.js
+- [[featherSound()]] - code - src/audio/synth.js
 - [[fireworkSound()]] - code - src/audio/synth.js
+- [[forgeDunkSound()]] - code - src/audio/synth.js
+- [[forgeHitSound()]] - code - src/audio/synth.js
+- [[forgeQuenchSound()]] - code - src/audio/synth.js
 - [[fuseSound()]] - code - src/audio/synth.js
 - [[glassSound()]] - code - src/audio/synth.js
 - [[golemBuildSound()]] - code - src/audio/synth.js
@@ -63,7 +68,9 @@ members: 111
 - [[laserFireSound()]] - code - src/audio/synth.js
 - [[lepismeSound()]] - code - src/audio/synth.js
 - [[levelUpSound()]] - code - src/audio/synth.js
+- [[loomBeatSound()]] - code - src/audio/synth.js
 - [[mannequinSound()]] - code - src/audio/synth.js
+- [[mapMarkSound()]] - code - src/audio/synth.js
 - [[metamorphSound()]] - code - src/audio/synth.js
 - [[mountSound()]] - code - src/audio/synth.js
 - [[nameSound()]] - code - src/audio/synth.js
@@ -79,7 +86,8 @@ members: 111
 - [[poleLandSound()]] - code - src/audio/synth.js
 - [[poleRubSound()]] - code - src/audio/synth.js
 - [[puffSound()]] - code - src/audio/synth.js
-- [[rand()_1]] - code - src/audio/synth.js
+- [[quillSound()]] - code - src/audio/synth.js
+- [[rand()]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
 - [[roarSound()]] - code - src/audio/synth.js
 - [[rocketSound()]] - code - src/audio/synth.js
@@ -90,6 +98,7 @@ members: 111
 - [[shellPopSound()]] - code - src/audio/synth.js
 - [[shellShotSound()]] - code - src/audio/synth.js
 - [[shockSound()]] - code - src/audio/synth.js
+- [[shuttleSound()]] - code - src/audio/synth.js
 - [[signSound()]] - code - src/audio/synth.js
 - [[snapSound()]] - code - src/audio/synth.js
 - [[sniffSound()]] - code - src/audio/synth.js
@@ -134,8 +143,8 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 127, connects to 4 communities
-- [[noise()]] - degree 96, connects to 3 communities
-- [[envAD()]] - degree 89, connects to 3 communities
-- [[sweepOsc()]] - degree 84, connects to 3 communities
-- [[rand()_1]] - degree 74, connects to 3 communities
+- [[synth.js]] - degree 136, connects to 4 communities
+- [[noise()]] - degree 104, connects to 3 communities
+- [[envAD()]] - degree 94, connects to 3 communities
+- [[sweepOsc()]] - degree 89, connects to 3 communities
+- [[rand()]] - degree 79, connects to 3 communities

@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/structures/asie.js"
+source_file: "src/world/structures/village.js"
 type: "code"
-community: "withState"
-location: "L30"
+community: "village.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/villagejs
 ---
 
 # stairs()
 
 ## Connections
-- [[asie.js]] - `contains` [EXTRACTED]
+- [[village.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/villagejs

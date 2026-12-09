@@ -21,12 +21,12 @@ members: 21
 - [[drawSunflowerHead()]] - code - src/items/flowerSprites.js
 - [[flowerSprites.js]] - code - src/items/flowerSprites.js
 - [[grain()_2]] - code - src/items/flowerSprites.js
-- [[hex()_2]] - code - src/items/flowerSprites.js
+- [[hex()_1]] - code - src/items/flowerSprites.js
 - [[leafBlade()]] - code - src/items/flowerSprites.js
 - [[mix()_3]] - code - src/items/flowerSprites.js
 - [[petal()]] - code - src/items/flowerSprites.js
 - [[rosette()]] - code - src/items/flowerSprites.js
-- [[sh()_1]] - code - src/items/flowerSprites.js
+- [[sh()]] - code - src/items/flowerSprites.js
 - [[soften()]] - code - src/items/flowerSprites.js
 - [[stalk()]] - code - src/items/flowerSprites.js
 

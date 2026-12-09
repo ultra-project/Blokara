@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "particles.js"
+community: "beaconBeams.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/beaconBeamsjs
 ---
 
 # beaconBeams.js
@@ -27,10 +27,10 @@ tags:
 - [[balise.js]] - `imports_from` [EXTRACTED]
 - [[beamMaterial()]] - `contains` [EXTRACTED]
 - [[bindBeaconBeams()]] - `contains` [EXTRACTED]
-- [[clamp01()_6]] - `contains` [EXTRACTED]
+- [[clamp01()]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[easeIn()_1]] - `contains` [EXTRACTED]
-- [[easeOut()_2]] - `contains` [EXTRACTED]
+- [[easeOut()]] - `contains` [EXTRACTED]
 - [[frameMaterial()]] - `contains` [EXTRACTED]
 - [[litBeacons()]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[vivid()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

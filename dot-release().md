@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "buildGoals"
+community: "Mob.js"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Mobjs
 ---
 
 # .release()
 
 ## Connections
-- [[dot-tick()_37]] - `calls` [EXTRACTED]
+- [[dot-tick()_14]] - `calls` [EXTRACTED]
 - [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Mobjs

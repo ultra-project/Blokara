@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-dropMesh()]] - `calls` [EXTRACTED]
 - [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
 - [[dot-place()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_19]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

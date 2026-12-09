@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "items/icons.js"
-location: "L189"
+location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -21,6 +21,7 @@ tags:
 - [[fillFace()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[shellPixel()]] - `calls` [EXTRACTED]
+- [[stationPixel()]] - `calls` [EXTRACTED]
 - [[stylePixel()]] - `calls` [EXTRACTED]
 - [[workbenchPixel()]] - `calls` [EXTRACTED]
 

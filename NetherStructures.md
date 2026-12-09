@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-blocksTree()_1]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_65]] - `calls` [EXTRACTED]
-- [[dot-constructor()_107]] - `method` [EXTRACTED]
-- [[dot-find()_1]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_93]] - `calls` [EXTRACTED]
+- [[dot-constructor()_110]] - `method` [EXTRACTED]
+- [[dot-find()_2]] - `method` [EXTRACTED]
 - [[dot-namesAt()]] - `method` [EXTRACTED]
 - [[dot-overlapsKind()]] - `method` [EXTRACTED]
 - [[dot-place()_4]] - `method` [EXTRACTED]

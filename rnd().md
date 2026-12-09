@@ -1,24 +1,19 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "treeFall.js"
-location: "L41"
+community: "shellBoxes.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/shellBoxesjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
-- [[dot-impact()]] - `calls` [EXTRACTED]
-- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
-- [[dot-onFell()]] - `calls` [EXTRACTED]
-- [[dot-pose()]] - `calls` [EXTRACTED]
-- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
-- [[dot-startShatter()]] - `calls` [EXTRACTED]
-- [[treeFall.js]] - `contains` [EXTRACTED]
+- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
+- [[shellBoxes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "Body"
-location: "L21"
+community: "ParticlePool"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/ParticlePool
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "commands.js"
-location: "L30"
+community: "t"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/t
 ---
 
 # .open()
 
 ## Connections
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/t

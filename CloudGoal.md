@@ -1,27 +1,27 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "CloudGoal"
+community: "ai-merveilles.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CloudGoal
+  - community/ai-merveillesjs
 ---
 
 # CloudGoal
 
 ## Connections
-- [[dot-canContinue()_7]] - `method` [EXTRACTED]
-- [[dot-canStart()_9]] - `method` [EXTRACTED]
-- [[dot-constructor()_23]] - `method` [EXTRACTED]
+- [[dot-canContinue()_5]] - `method` [EXTRACTED]
+- [[dot-canStart()_5]] - `method` [EXTRACTED]
+- [[dot-constructor()_27]] - `method` [EXTRACTED]
 - [[dot-roam()]] - `method` [EXTRACTED]
-- [[dot-start()_8]] - `method` [EXTRACTED]
-- [[dot-stop()_8]] - `method` [EXTRACTED]
-- [[dot-tick()_12]] - `method` [EXTRACTED]
+- [[dot-start()_7]] - `method` [EXTRACTED]
+- [[dot-stop()_5]] - `method` [EXTRACTED]
+- [[dot-tick()_7]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CloudGoal
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

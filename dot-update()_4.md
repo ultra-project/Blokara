@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "blockDecor.js"
-location: "L131"
+community: "particles.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/particlesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-dispose()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

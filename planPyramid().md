@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "withState"
+community: "pyramid.js"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/pyramidjs
 ---
 
 # planPyramid()
@@ -23,4 +23,4 @@ tags:
 - [[regionSeed()]] - `calls` [EXTRACTED]
 - [[structuresindex.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/pyramidjs

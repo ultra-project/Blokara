@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "blocks-behaviors.js"
-location: "L139"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED

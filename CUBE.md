@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "particles.js"
+community: "beaconBeams.js"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/beaconBeamsjs
 ---
 
 # CUBE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[beaconBeams.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

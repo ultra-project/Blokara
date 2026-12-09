@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "EntityManager.js"
+community: "getItem"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/getItem
 ---
 
 # src_data_recipes_creatures
@@ -14,4 +14,4 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/concept #graphify/EXTRACTED #community/getItem

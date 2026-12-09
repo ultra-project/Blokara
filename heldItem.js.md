@@ -49,6 +49,7 @@ tags:
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
 - [[setTerrainMaterial()]] - `contains` [EXTRACTED]
+- [[stationAnimations.js]] - `imports_from` [EXTRACTED]
 - [[terrainGeometry()]] - `contains` [EXTRACTED]
 - [[terrainGeos]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]

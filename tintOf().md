@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.test.js"
+community: "balise.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/balisejs
 ---
 
 # tintOf()
@@ -15,4 +15,4 @@ tags:
 - [[balise.js]] - `contains` [EXTRACTED]
 - [[beamPath()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

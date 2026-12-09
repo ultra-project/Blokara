@@ -12,7 +12,7 @@ tags:
 # leatherTexture()
 
 ## Connections
-- [[dot-constructor()_6]] - `calls` [EXTRACTED]
+- [[dot-constructor()_3]] - `calls` [EXTRACTED]
 - [[BookScreen.js]] - `contains` [EXTRACTED]
 - [[rng()]] - `calls` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "main.js"
-location: "L818"
+location: "L821"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -16,16 +16,17 @@ tags:
 - [[dot-renderHand()]] - `calls` [INFERRED]
 - [[dot-setProgress()]] - `calls` [INFERRED]
 - [[dot-setReady()]] - `calls` [INFERRED]
-- [[dot-tick()_53]] - `calls` [INFERRED]
-- [[dot-update()_25]] - `calls` [INFERRED]
-- [[dot-update()_2]] - `calls` [INFERRED]
-- [[dot-update()_31]] - `calls` [INFERRED]
-- [[dot-update()_19]] - `calls` [INFERRED]
-- [[dot-update()_36]] - `calls` [INFERRED]
+- [[dot-tick()_55]] - `calls` [INFERRED]
+- [[dot-update()_28]] - `calls` [INFERRED]
+- [[dot-update()_40]] - `calls` [INFERRED]
+- [[dot-update()_34]] - `calls` [INFERRED]
+- [[dot-update()_21]] - `calls` [INFERRED]
+- [[dot-update()_12]] - `calls` [INFERRED]
 - [[dot-update()_29]] - `calls` [INFERRED]
-- [[dot-update()_20]] - `calls` [INFERRED]
-- [[dot-update()_37]] - `calls` [INFERRED]
-- [[dot-update()_15]] - `calls` [INFERRED]
+- [[dot-update()_22]] - `calls` [INFERRED]
+- [[dot-update()_13]] - `calls` [INFERRED]
+- [[dot-update()_2]] - `calls` [INFERRED]
+- [[dot-update()_17]] - `calls` [INFERRED]
 - [[applyQuality()]] - `calls` [EXTRACTED]
 - [[completeArrival()]] - `calls` [EXTRACTED]
 - [[debugLines()]] - `calls` [EXTRACTED]

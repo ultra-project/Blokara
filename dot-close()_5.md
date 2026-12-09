@@ -1,18 +1,23 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L195"
+community: "InventoryScreen"
+location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/InventoryScreen
 ---
 
 # .close()
 
 ## Connections
-- [[dot-start()_33]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-clickBeacon()]] - `calls` [EXTRACTED]
+- [[dot-clickStation()]] - `calls` [EXTRACTED]
+- [[dot-onClose()_2]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[dot-renderCursor()]] - `calls` [EXTRACTED]
+- [[dot-throwStack()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

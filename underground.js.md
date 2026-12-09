@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/underground.js"
 type: "code"
-community: "withState"
+community: "structures/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/structures/indexjs
 ---
 
 # underground.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[DEEP_ORE]] - `contains` [EXTRACTED]
-- [[DIRS_3]] - `contains` [EXTRACTED]
+- [[DIRS_1]] - `contains` [EXTRACTED]
 - [[DUNGEON_REGION]] - `contains` [EXTRACTED]
 - [[MINE_EXTENT]] - `contains` [EXTRACTED]
 - [[MINE_REGION]] - `contains` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

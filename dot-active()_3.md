@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L158"
+community: "Keybinds"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/Keybinds
 ---
 
 # .active()
 
 ## Connections
-- [[Achievements]] - `method` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

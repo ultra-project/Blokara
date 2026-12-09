@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "three"
+community: "obtention.test.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/three
+  - community/obtentiontestjs
 ---
 
 # ref_node_fs
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/three
+#graphify/concept #graphify/EXTRACTED #community/obtentiontestjs

@@ -1,20 +1,29 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "EnchantTables"
-location: "L580"
+community: "offline.js"
+location: "L231"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/EnchantTables
+  - graphify/INFERRED
+  - community/offlinejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-stepScan()]] - `calls` [EXTRACTED]
-- [[dot-syncRigs()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-around3D()]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[birdSong()]] - `indirect_call` [INFERRED]
+- [[bubblesSound()]] - `indirect_call` [INFERRED]
+- [[caveWhisper()]] - `indirect_call` [INFERRED]
+- [[cricketSound()]] - `indirect_call` [INFERRED]
+- [[dripSound()]] - `indirect_call` [INFERRED]
+- [[fireSound()]] - `indirect_call` [INFERRED]
+- [[lavaSound()]] - `indirect_call` [INFERRED]
+- [[rand()]] - `calls` [EXTRACTED]
+- [[rumbleSound()]] - `indirect_call` [INFERRED]
+- [[smooth()_5]] - `calls` [EXTRACTED]
+- [[waterfallLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/INFERRED #community/offlinejs

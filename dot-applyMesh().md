@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/Chunk.js"
 type: "code"
-community: "blockIndex"
+community: "World"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/World
 ---
 
 # .applyMesh()
@@ -17,4 +17,4 @@ tags:
 - [[Chunk]] - `method` [EXTRACTED]
 - [[makeMesh()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/World

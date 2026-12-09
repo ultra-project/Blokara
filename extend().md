@@ -12,7 +12,7 @@ tags:
 # extend()
 
 ## Connections
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[def()_4]] - `calls` [EXTRACTED]
 - [[moveBlocks()]] - `calls` [EXTRACTED]
 - [[pistonTick()]] - `calls` [EXTRACTED]
 - [[pushEntities()]] - `calls` [EXTRACTED]

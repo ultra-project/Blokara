@@ -1,8 +1,8 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/world/mesher.js"
 type: "code"
 community: "behaviors.js"
-location: "L91"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,11 @@ tags:
 # OPPOSITE
 
 ## Connections
-- [[simulation.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `imports` [EXTRACTED]
+- [[fire.js]] - `imports` [EXTRACTED]
+- [[fonctionnels.js]] - `imports` [EXTRACTED]
+- [[gameplayvegetation.js]] - `imports` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
+- [[mobilier.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n.js"
 type: "code"
-community: "t"
+community: "Options.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Optionsjs
 ---
 
 # LANGS
@@ -15,4 +15,4 @@ tags:
 - [[commands.js]] - `imports` [EXTRACTED]
 - [[i18n.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

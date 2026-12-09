@@ -13,9 +13,9 @@ members: 9
 - [[WATER_FALL_FLAG]] - code - src/world/mesher.js
 - [[WATER_FOAM_FLAG]] - code - src/world/mesher.js
 - [[blockAt()]] - code - tests/water.test.js
-- [[cache_2]] - code - tests/water.test.js
+- [[cache_4]] - code - tests/water.test.js
 - [[chunk()]] - code - tests/water.test.js
-- [[g]] - code - tests/water.test.js
+- [[g_3]] - code - tests/water.test.js
 - [[water.test.js]] - code - tests/water.test.js
 
 ## Live Query (requires Dataview plugin)
@@ -26,16 +26,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 7 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 3 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_buildChunkMesh]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_mesher.js]]
+- 5 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator]]
+- 2 edges to [[_COMMUNITY_particles.js]]
 - 2 edges to [[_COMMUNITY_blockIndex]]
 - 2 edges to [[_COMMUNITY_offline.js]]
-- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 1 edge to [[_COMMUNITY_WaterfallFX]]
-- 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_World]]
+- 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
 
 ## Top bridge nodes
 - [[water.test.js]] - degree 31, connects to 10 communities

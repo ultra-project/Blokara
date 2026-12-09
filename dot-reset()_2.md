@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Menus.js"
-location: "L43"
+community: "BlockReader"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/BlockReader
 ---
 
 # .reset()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-constructor()_67]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

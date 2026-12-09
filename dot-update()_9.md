@@ -1,23 +1,19 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "SleepController"
-location: "L112"
+community: "XpOrbs"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SleepController
+  - community/XpOrbs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-monsterNear()]] - `calls` [EXTRACTED]
-- [[dot-say()]] - `calls` [EXTRACTED]
-- [[dot-wake()]] - `calls` [EXTRACTED]
-- [[SleepController]] - `method` [EXTRACTED]
-- [[canSleepAt()]] - `calls` [EXTRACTED]
-- [[dayTicks()]] - `calls` [EXTRACTED]
-- [[nextMorning()]] - `calls` [EXTRACTED]
+- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SleepController
+#graphify/code #graphify/EXTRACTED #community/XpOrbs

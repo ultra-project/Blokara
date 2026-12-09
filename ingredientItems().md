@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/recipeBook.js"
 type: "code"
-community: "icon"
+community: "iconURL"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/icon
+  - community/iconURL
 ---
 
 # ingredientItems()
@@ -18,4 +18,4 @@ tags:
 - [[recipeBook.js]] - `contains` [EXTRACTED]
 - [[recipeBook.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/icon
+#graphify/code #graphify/EXTRACTED #community/iconURL

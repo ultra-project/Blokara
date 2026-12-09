@@ -12,7 +12,7 @@ tags:
 # easeIn()
 
 ## Connections
-- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[shellBoxes.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/shellBoxesjs

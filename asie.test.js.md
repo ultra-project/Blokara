@@ -1,12 +1,12 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "asie.test.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/blocksjs
 ---
 
 # asie.test.js
@@ -20,7 +20,7 @@ tags:
 - [[Chunk]] - `imports` [EXTRACTED]
 - [[Chunk.js]] - `imports_from` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[MAX_BAMBOO_HEIGHT]] - `imports` [EXTRACTED]
 - [[NEW_BLOCKS_1]] - `contains` [EXTRACTED]
 - [[PATTERNS]] - `imports` [EXTRACTED]
@@ -34,21 +34,21 @@ tags:
 - [[blockDrops()]] - `imports` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[cache_5]] - `contains` [EXTRACTED]
+- [[cache]] - `contains` [EXTRACTED]
 - [[census()]] - `contains` [EXTRACTED]
-- [[chunk()_3]] - `contains` [EXTRACTED]
+- [[chunk()_2]] - `contains` [EXTRACTED]
 - [[commands.js]] - `imports_from` [EXTRACTED]
 - [[computeChunkLight()]] - `imports` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[dropsOf()]] - `imports` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[g_1]] - `contains` [EXTRACTED]
-- [[hash()_3]] - `contains` [EXTRACTED]
+- [[g]] - `contains` [EXTRACTED]
+- [[hash()]] - `contains` [EXTRACTED]
 - [[iconMask()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
-- [[key()_4]] - `contains` [EXTRACTED]
+- [[key()]] - `contains` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
 - [[nearest()]] - `contains` [EXTRACTED]
 - [[randomTick()]] - `imports` [EXTRACTED]
@@ -65,4 +65,4 @@ tags:
 - [[temples]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

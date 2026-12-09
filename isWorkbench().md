@@ -12,7 +12,7 @@ tags:
 # isWorkbench()
 
 ## Connections
-- [[dot-open()_4]] - `calls` [EXTRACTED]
+- [[dot-open()_6]] - `calls` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

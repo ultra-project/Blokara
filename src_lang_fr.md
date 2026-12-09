@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "three"
+community: "getItem"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/three
+  - community/getItem
 ---
 
 # src_lang_fr
@@ -48,4 +48,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/three
+#graphify/concept #graphify/EXTRACTED #community/getItem

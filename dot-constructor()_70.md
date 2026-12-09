@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L14"
+community: "BlockReader"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

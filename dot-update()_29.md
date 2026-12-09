@@ -16,7 +16,7 @@ tags:
 - [[dot-sliding()]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
 - [[frame()_2]] - `calls` [INFERRED]
-- [[heatColor()]] - `calls` [EXTRACTED]
+- [[heatColor()_1]] - `calls` [EXTRACTED]
 - [[lerp()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

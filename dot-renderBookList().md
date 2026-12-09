@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "icon"
+community: "iconURL"
 location: "L601"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/icon
+  - community/iconURL
 ---
 
 # .renderBookList()
@@ -20,4 +20,4 @@ tags:
 - [[itemsInCategory()]] - `calls` [EXTRACTED]
 - [[normalize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/icon
+#graphify/code #graphify/EXTRACTED #community/iconURL

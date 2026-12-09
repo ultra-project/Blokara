@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "items/icons.js"
-location: "L863"
+location: "L864"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[drawBeaconIcon()]] - `calls` [EXTRACTED]
 - [[drawChestIcon()]] - `calls` [EXTRACTED]
+- [[drawDepthBoxes()]] - `calls` [EXTRACTED]
 - [[drawIsoBoxes()]] - `calls` [EXTRACTED]
 - [[drawShellIcon()]] - `calls` [EXTRACTED]
 - [[drawWorkbenchIcon()]] - `calls` [EXTRACTED]

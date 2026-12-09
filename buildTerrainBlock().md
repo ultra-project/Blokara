@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "treeFall.js"
+community: "heldItem.js"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/heldItemjs
 ---
 
 # buildTerrainBlock()
@@ -16,4 +16,4 @@ tags:
 - [[heldItem.js]] - `contains` [EXTRACTED]
 - [[terrainGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

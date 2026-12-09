@@ -12,7 +12,7 @@ tags:
 # cavernBoost()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
 - [[dot-isCaveAt()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[smooth()_1]] - `calls` [EXTRACTED]

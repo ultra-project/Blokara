@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "Mannequins"
+community: "mannequins.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/mannequinsjs
 ---
 
 # rnd()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-clank()]] - `calls` [EXTRACTED]
 - [[dot-dustRing()]] - `calls` [EXTRACTED]
-- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
 - [[dot-onUndress()]] - `calls` [EXTRACTED]
 - [[dot-sawdust()]] - `calls` [EXTRACTED]
 - [[dot-splinters()]] - `calls` [EXTRACTED]
 - [[dot-updateDebris()]] - `calls` [EXTRACTED]
 - [[mannequins.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "Quality.js"
-location: "L68"
+community: "BeaconBeams"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/BeaconBeams
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[levelIndex()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/BeaconBeams

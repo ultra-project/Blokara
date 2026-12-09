@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-armorRef()]] - `calls` [EXTRACTED]
-- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
 

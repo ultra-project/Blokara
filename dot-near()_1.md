@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "AvoidPlayerGoal"
-location: "L112"
+community: "chestAnimations.js"
+location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvoidPlayerGoal
+  - community/chestAnimationsjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-canContinue()]] - `calls` [EXTRACTED]
-- [[dot-canStart()]] - `calls` [EXTRACTED]
-- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-open()_3]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

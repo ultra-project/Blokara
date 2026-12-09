@@ -12,11 +12,11 @@ tags:
 # pathfinding.js
 
 ## Connections
-- [[DIRS]] - `contains` [EXTRACTED]
+- [[DIRS_3]] - `contains` [EXTRACTED]
 - [[IS_LAVA]] - `imports` [EXTRACTED]
 - [[LIQUID]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
-- [[SOLID]] - `imports` [EXTRACTED]
+- [[SOLID_1]] - `imports` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
 - [[blockTop()]] - `imports` [EXTRACTED]
 - [[classify()]] - `contains` [EXTRACTED]

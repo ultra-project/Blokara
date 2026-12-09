@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "transport.test.js"
+community: "events.js"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/eventsjs
 ---
 
 # fire()
@@ -17,4 +17,4 @@ tags:
 - [[tir.js]] - `contains` [EXTRACTED]
 - [[updateDrawing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

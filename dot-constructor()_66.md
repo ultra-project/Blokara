@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "hash2D"
-location: "L25"
+community: "stationAnimations.js"
+location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/stationAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

@@ -39,9 +39,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_three]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
+- 8 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
 - 2 edges to [[_COMMUNITY_faune.js]]
 
 ## Top bridge nodes

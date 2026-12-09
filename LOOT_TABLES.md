@@ -1,17 +1,24 @@
 ---
-source_file: "tests/obtention.test.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "three"
-location: "L22"
+community: "blocks.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/blocksjs
 ---
 
 # LOOT_TABLES
 
 ## Connections
-- [[obtention.test.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `imports` [EXTRACTED]
+- [[biomes.test.js]] - `imports` [EXTRACTED]
+- [[carrieres.test.js]] - `imports` [EXTRACTED]
+- [[disques.test.js]] - `imports` [EXTRACTED]
+- [[main.js]] - `imports` [EXTRACTED]
+- [[obtention.test.js]] - `imports` [EXTRACTED]
+- [[pyramides.test.js]] - `imports` [EXTRACTED]
+- [[structuresindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/blocksjs

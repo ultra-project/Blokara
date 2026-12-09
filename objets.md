@@ -1,12 +1,12 @@
 ---
 source_file: "tests/icones.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "getItem"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/getItem
 ---
 
 # objets
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[icones.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/getItem

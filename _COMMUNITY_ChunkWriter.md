@@ -10,14 +10,14 @@ members: 28
 ## Members
 - [[dot-blocksTree()]] - code - src/world/structures/index.js
 - [[dot-blocksTree()_1]] - code - src/world/structures/nether/index.js
-- [[dot-chestsInChunk()]] - code - src/world/structures/index.js
-- [[dot-chestsInChunk()_1]] - code - src/world/structures/nether/index.js
-- [[dot-constructor()_105]] - code - src/world/structures/common.js
-- [[dot-constructor()_106]] - code - src/world/structures/index.js
-- [[dot-constructor()_107]] - code - src/world/structures/nether/index.js
+- [[dot-chestsInChunk()_1]] - code - src/world/structures/index.js
+- [[dot-chestsInChunk()_2]] - code - src/world/structures/nether/index.js
+- [[dot-constructor()_108]] - code - src/world/structures/common.js
+- [[dot-constructor()_109]] - code - src/world/structures/index.js
+- [[dot-constructor()_110]] - code - src/world/structures/nether/index.js
 - [[dot-each()]] - code - src/world/structures/common.js
-- [[dot-find()]] - code - src/world/structures/index.js
-- [[dot-find()_1]] - code - src/world/structures/nether/index.js
+- [[dot-find()_1]] - code - src/world/structures/index.js
+- [[dot-find()_2]] - code - src/world/structures/nether/index.js
 - [[dot-foundation()]] - code - src/world/structures/common.js
 - [[dot-get()_5]] - code - src/world/structures/common.js
 - [[dot-height()]] - code - src/world/structures/common.js
@@ -45,15 +45,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_hash2D]]
-- 3 edges to [[_COMMUNITY_withState]]
+- 7 edges to [[_COMMUNITY_blockIndex]]
+- 3 edges to [[_COMMUNITY_structuresindex.js]]
 - 3 edges to [[_COMMUNITY_citadelle.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
+- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator]]
 
 ## Top bridge nodes
+- [[NetherStructures]] - degree 12, connects to 3 communities
 - [[Structures]] - degree 10, connects to 3 communities
 - [[ChunkWriter]] - degree 13, connects to 2 communities
-- [[NetherStructures]] - degree 12, connects to 2 communities
 - [[dot-place()_3]] - degree 6, connects to 1 community
 - [[dot-overlapsKind()]] - degree 5, connects to 1 community

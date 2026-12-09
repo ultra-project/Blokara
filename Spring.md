@@ -12,8 +12,8 @@ tags:
 # Spring
 
 ## Connections
-- [[dot-constructor()_101]] - `calls` [EXTRACTED]
-- [[dot-constructor()_124]] - `method` [EXTRACTED]
+- [[dot-constructor()_106]] - `calls` [EXTRACTED]
+- [[dot-constructor()_119]] - `method` [EXTRACTED]
 - [[dot-kick()_1]] - `method` [EXTRACTED]
 - [[dot-step()_7]] - `method` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]

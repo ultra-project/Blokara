@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseCity.js"
 type: "code"
-community: ".cityColumn"
+community: "EliseGenerator.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cityColumn
+  - community/EliseGeneratorjs
 ---
 
 # districtOf()
@@ -18,4 +18,4 @@ tags:
 - [[floorDiv()]] - `calls` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cityColumn
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs

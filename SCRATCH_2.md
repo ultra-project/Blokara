@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "hash2D"
-location: "L531"
+community: "trees.js"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/treesjs
 ---
 
 # SCRATCH
 
 ## Connections
-- [[NetherGenerator.js]] - `contains` [EXTRACTED]
+- [[treePlacement.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/treesjs

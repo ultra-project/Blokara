@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/village.js"
 type: "code"
-community: "withState"
+community: "village.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/villagejs
 ---
 
 # planVillage()
@@ -25,4 +25,4 @@ tags:
 - [[village.js]] - `contains` [EXTRACTED]
 - [[well()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/villagejs

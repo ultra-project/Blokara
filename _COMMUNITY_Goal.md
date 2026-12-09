@@ -1,49 +1,63 @@
 ---
 type: community
-members: 37
+members: 51
 ---
 
 # Goal
 
-**Members:** 37 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[dot-canContinue()_24]] - code - src/entity/ai.js
-- [[dot-canContinue()_25]] - code - src/entity/ai-merveilles.js
-- [[dot-canContinue()_26]] - code - src/entity/ai.js
-- [[dot-canContinue()_27]] - code - src/entity/ai.js
-- [[dot-canContinue()_28]] - code - src/entity/ai.js
-- [[dot-canStart()_29]] - code - src/entity/ai.js
-- [[dot-canStart()_30]] - code - src/entity/ai-merveilles.js
-- [[dot-canStart()_31]] - code - src/entity/ai.js
-- [[dot-canStart()_32]] - code - src/entity/ai.js
-- [[dot-canStart()_33]] - code - src/entity/ai.js
-- [[dot-canStart()_34]] - code - src/entity/ai.js
-- [[dot-constructor()_84]] - code - src/entity/ai.js
-- [[dot-constructor()_85]] - code - src/entity/ai-merveilles.js
-- [[dot-constructor()_86]] - code - src/entity/ai.js
-- [[dot-constructor()_87]] - code - src/entity/ai.js
-- [[dot-constructor()_88]] - code - src/entity/ai.js
-- [[dot-constructor()_89]] - code - src/entity/ai.js
-- [[dot-pick()_6]] - code - src/entity/ai.js
-- [[dot-start()_29]] - code - src/entity/ai.js
-- [[dot-start()_30]] - code - src/entity/ai.js
-- [[dot-start()_31]] - code - src/entity/ai.js
-- [[dot-start()_32]] - code - src/entity/ai.js
-- [[dot-stop()_28]] - code - src/entity/ai.js
-- [[dot-stop()_29]] - code - src/entity/ai.js
-- [[dot-stop()_30]] - code - src/entity/ai.js
-- [[dot-stop()_31]] - code - src/entity/ai.js
-- [[dot-tick()_43]] - code - src/entity/ai.js
-- [[dot-tick()_44]] - code - src/entity/ai-merveilles.js
-- [[dot-tick()_45]] - code - src/entity/ai.js
-- [[dot-tick()_46]] - code - src/entity/ai.js
-- [[dot-tick()_47]] - code - src/entity/ai.js
+- [[dot-canContinue()_16]] - code - src/entity/ai.js
+- [[dot-canContinue()_17]] - code - src/entity/ai.js
+- [[dot-canContinue()_18]] - code - src/entity/ai.js
+- [[dot-canContinue()_19]] - code - src/entity/ai.js
+- [[dot-canContinue()_20]] - code - src/entity/ai.js
+- [[dot-canContinue()_21]] - code - src/entity/ai.js
+- [[dot-canContinue()_22]] - code - src/entity/ai.js
+- [[dot-canStart()_20]] - code - src/entity/ai.js
+- [[dot-canStart()_21]] - code - src/entity/ai.js
+- [[dot-canStart()_22]] - code - src/entity/ai.js
+- [[dot-canStart()_23]] - code - src/entity/ai.js
+- [[dot-canStart()_24]] - code - src/entity/ai.js
+- [[dot-canStart()_25]] - code - src/entity/ai.js
+- [[dot-canStart()_26]] - code - src/entity/ai.js
+- [[dot-constructor()_54]] - code - src/entity/ai.js
+- [[dot-constructor()_55]] - code - src/entity/ai.js
+- [[dot-constructor()_56]] - code - src/entity/ai.js
+- [[dot-constructor()_57]] - code - src/entity/ai.js
+- [[dot-constructor()_58]] - code - src/entity/ai.js
+- [[dot-constructor()_59]] - code - src/entity/ai.js
+- [[dot-constructor()_60]] - code - src/entity/ai.js
+- [[dot-grassAt()]] - code - src/entity/ai.js
+- [[dot-near()]] - code - src/entity/ai.js
+- [[dot-pick()_2]] - code - src/entity/ai.js
+- [[dot-start()_18]] - code - src/entity/ai.js
+- [[dot-start()_19]] - code - src/entity/ai.js
+- [[dot-start()_20]] - code - src/entity/ai.js
+- [[dot-start()_21]] - code - src/entity/ai.js
+- [[dot-start()_22]] - code - src/entity/ai.js
+- [[dot-start()_23]] - code - src/entity/ai.js
+- [[dot-stop()_18]] - code - src/entity/ai.js
+- [[dot-stop()_19]] - code - src/entity/ai.js
+- [[dot-stop()_20]] - code - src/entity/ai.js
+- [[dot-stop()_21]] - code - src/entity/ai.js
+- [[dot-stop()_22]] - code - src/entity/ai.js
+- [[dot-stop()_23]] - code - src/entity/ai.js
+- [[dot-stop()_24]] - code - src/entity/ai.js
+- [[dot-tick()_31]] - code - src/entity/ai.js
+- [[dot-tick()_32]] - code - src/entity/ai.js
+- [[dot-tick()_33]] - code - src/entity/ai.js
+- [[dot-tick()_34]] - code - src/entity/ai.js
+- [[dot-tick()_35]] - code - src/entity/ai.js
+- [[dot-tick()_36]] - code - src/entity/ai.js
+- [[dot-tick()_37]] - code - src/entity/ai.js
+- [[BreedGoal]] - code - src/entity/ai.js
+- [[EatGrassGoal]] - code - src/entity/ai.js
 - [[Goal]] - code - src/entity/ai.js
-- [[SeekShadeGoal]] - code - src/entity/ai.js
-- [[SitGoal]] - code - src/entity/ai.js
+- [[IdleLookGoal]] - code - src/entity/ai.js
+- [[LookAtPlayerGoal]] - code - src/entity/ai.js
 - [[StriderGoal]] - code - src/entity/ai.js
-- [[SulfurGoal]] - code - src/entity/ai-merveilles.js
 - [[WanderGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
@@ -54,32 +68,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_ai.js]]
-- 7 edges to [[_COMMUNITY_buildGoals]]
-- 6 edges to [[_COMMUNITY_Mob.js]]
-- 3 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 2 edges to [[_COMMUNITY_AvoidPlayerGoal]]
-- 2 edges to [[_COMMUNITY_FugitiveGoal]]
-- 2 edges to [[_COMMUNITY_findGround]]
-- 1 edge to [[_COMMUNITY_LucineGoal]]
-- 1 edge to [[_COMMUNITY_FletriGoal]]
+- 29 edges to [[_COMMUNITY_Mob.js]]
+- 5 edges to [[_COMMUNITY_LucineGoal]]
+- 4 edges to [[_COMMUNITY_ai-merveilles.js]]
+- 4 edges to [[_COMMUNITY_FugitiveGoal]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
 - 1 edge to [[_COMMUNITY_GoHomeGoal]]
-- 1 edge to [[_COMMUNITY_SlimeGoal]]
-- 1 edge to [[_COMMUNITY_CloudGoal]]
-- 1 edge to [[_COMMUNITY_EatGrassGoal]]
 - 1 edge to [[_COMMUNITY_FollowOwnerGoal]]
 - 1 edge to [[_COMMUNITY_FollowPartnerGoal]]
-- 1 edge to [[_COMMUNITY_LookAtPlayerGoal]]
 - 1 edge to [[_COMMUNITY_TemptGoal]]
-- 1 edge to [[_COMMUNITY_BreedGoal]]
-- 1 edge to [[_COMMUNITY_IdleLookGoal]]
-- 1 edge to [[_COMMUNITY_CounselGoal]]
-- 1 edge to [[_COMMUNITY_FollowParentGoal]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
-- [[Goal]] - degree 41, connects to 21 communities
-- [[StriderGoal]] - degree 10, connects to 3 communities
-- [[WanderGoal]] - degree 10, connects to 3 communities
-- [[SeekShadeGoal]] - degree 9, connects to 3 communities
-- [[SulfurGoal]] - degree 8, connects to 3 communities
+- [[Goal]] - degree 41, connects to 9 communities
+- [[EatGrassGoal]] - degree 11, connects to 1 community
+- [[LookAtPlayerGoal]] - degree 11, connects to 1 community
+- [[BreedGoal]] - degree 10, connects to 1 community
+- [[IdleLookGoal]] - degree 10, connects to 1 community

@@ -1,26 +1,26 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "music.js"
+community: "audio.test.js"
 location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/audiotestjs
 ---
 
 # MusicDirector
 
 ## Connections
-- [[dot-constructor()_103]] - `method` [EXTRACTED]
+- [[dot-constructor()_126]] - `method` [EXTRACTED]
 - [[dot-ensureBus()]] - `method` [EXTRACTED]
 - [[dot-moodFor()]] - `method` [EXTRACTED]
-- [[dot-play()_1]] - `method` [EXTRACTED]
+- [[dot-play()_3]] - `method` [EXTRACTED]
 - [[dot-stop()_33]] - `method` [EXTRACTED]
-- [[dot-update()_26]] - `method` [EXTRACTED]
+- [[dot-update()_37]] - `method` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[music.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

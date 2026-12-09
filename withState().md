@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "withState"
+community: "blocks.js"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # withState()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-buildingColumn()]] - `calls` [EXTRACTED]
 - [[dot-open()]] - `calls` [EXTRACTED]
-- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]
@@ -47,6 +47,7 @@ tags:
 - [[door()]] - `calls` [EXTRACTED]
 - [[doorTick()]] - `calls` [EXTRACTED]
 - [[drawBlockIcon()]] - `calls` [EXTRACTED]
+- [[drawStationIcon()]] - `calls` [EXTRACTED]
 - [[drawWorkbenchIcon()]] - `calls` [EXTRACTED]
 - [[erable()]] - `calls` [EXTRACTED]
 - [[etabli.test.js]] - `imports` [EXTRACTED]
@@ -79,6 +80,7 @@ tags:
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
+- [[num()_1]] - `calls` [EXTRACTED]
 - [[num()_2]] - `calls` [EXTRACTED]
 - [[num()_3]] - `calls` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
@@ -89,6 +91,7 @@ tags:
 - [[plateTick()]] - `calls` [EXTRACTED]
 - [[porch()]] - `calls` [EXTRACTED]
 - [[portal.js]] - `imports` [EXTRACTED]
+- [[postes.test.js]] - `imports` [EXTRACTED]
 - [[pressPlate()]] - `calls` [EXTRACTED]
 - [[pyramid.js]] - `imports` [EXTRACTED]
 - [[quarries.js]] - `imports` [EXTRACTED]
@@ -101,8 +104,8 @@ tags:
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[slab()]] - `calls` [EXTRACTED]
-- [[stairs()]] - `calls` [EXTRACTED]
 - [[stairs()_1]] - `calls` [EXTRACTED]
+- [[stairs()]] - `calls` [EXTRACTED]
 - [[stateKeyOf()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[swapBase()]] - `calls` [EXTRACTED]
@@ -125,4 +128,4 @@ tags:
 - [[water.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[ambience.js]] - `imports` [EXTRACTED]
+- [[arrowWhooshSound()]] - `calls` [EXTRACTED]
 - [[beaconActivateSound()]] - `calls` [EXTRACTED]
 - [[beaconDeactivateSound()]] - `calls` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
@@ -43,6 +44,9 @@ tags:
 - [[explosionSound()]] - `calls` [EXTRACTED]
 - [[fangSound()]] - `calls` [EXTRACTED]
 - [[fireworkSound()]] - `calls` [EXTRACTED]
+- [[forgeDunkSound()]] - `calls` [EXTRACTED]
+- [[forgeHitSound()]] - `calls` [EXTRACTED]
+- [[forgeQuenchSound()]] - `calls` [EXTRACTED]
 - [[gavelSlamSound()]] - `calls` [EXTRACTED]
 - [[golemBuildSound()]] - `calls` [EXTRACTED]
 - [[grain()_1]] - `calls` [EXTRACTED]
@@ -56,6 +60,7 @@ tags:
 - [[laserFireSound()]] - `calls` [EXTRACTED]
 - [[lavaSound()]] - `calls` [EXTRACTED]
 - [[levelUpSound()]] - `calls` [EXTRACTED]
+- [[loomBeatSound()]] - `calls` [EXTRACTED]
 - [[mannequinSound()]] - `calls` [EXTRACTED]
 - [[metamorphSound()]] - `calls` [EXTRACTED]
 - [[mountSound()]] - `calls` [EXTRACTED]

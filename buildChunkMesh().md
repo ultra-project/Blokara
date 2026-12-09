@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "buildChunkMesh"
-location: "L651"
+community: "mesher.js"
+location: "L654"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/mesherjs
 ---
 
 # buildChunkMesh()
@@ -26,14 +26,18 @@ tags:
 - [[light.test.js]] - `imports` [EXTRACTED]
 - [[lightAt()]] - `calls` [EXTRACTED]
 - [[makeBuffer()]] - `calls` [EXTRACTED]
+- [[mesh()]] - `calls` [EXTRACTED]
 - [[meshOf()]] - `calls` [EXTRACTED]
 - [[meshOne()]] - `calls` [EXTRACTED]
 - [[meshOne()_1]] - `calls` [EXTRACTED]
 - [[meshOne()_2]] - `calls` [EXTRACTED]
+- [[meshOne()_3]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
+- [[postes.test.js]] - `imports` [EXTRACTED]
 - [[pushLiquid()]] - `calls` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
+- [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[terrainGeometry()]] - `calls` [EXTRACTED]
 - [[toTyped()]] - `calls` [EXTRACTED]
 - [[treeFall.js]] - `imports` [EXTRACTED]
@@ -41,4 +45,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/mesherjs

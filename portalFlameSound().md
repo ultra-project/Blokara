@@ -12,12 +12,12 @@ tags:
 # portalFlameSound()
 
 ## Connections
-- [[dot-start()_3]] - `indirect_call` [INFERRED]
+- [[dot-start()_6]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

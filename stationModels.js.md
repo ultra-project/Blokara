@@ -1,0 +1,24 @@
+---
+source_file: "src/world/stationModels.js"
+type: "code"
+community: "stationAnimations.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/stationAnimationsjs
+---
+
+# stationModels.js
+
+## Connections
+- [[STATION_MODELS]] - `contains` [EXTRACTED]
+- [[STATION_VARIANT]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `imports_from` [EXTRACTED]
+- [[mesher.js]] - `imports_from` [EXTRACTED]
+- [[postes.test.js]] - `imports_from` [EXTRACTED]
+- [[stationAnimations.js]] - `imports_from` [EXTRACTED]
+- [[stationModel()]] - `contains` [EXTRACTED]
+- [[stationRole()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

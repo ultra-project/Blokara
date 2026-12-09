@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "treeFall.js"
+community: "TreeFalls"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/TreeFalls
 ---
 
 # TreeFalls
@@ -15,33 +15,33 @@ tags:
 - [[dot-batch()]] - `method` [EXTRACTED]
 - [[dot-burst()]] - `method` [EXTRACTED]
 - [[dot-centerOf()]] - `method` [EXTRACTED]
-- [[dot-clear()]] - `method` [EXTRACTED]
-- [[dot-constructor()_1]] - `method` [EXTRACTED]
-- [[dot-count()]] - `method` [EXTRACTED]
+- [[dot-clear()_10]] - `method` [EXTRACTED]
+- [[dot-constructor()_92]] - `method` [EXTRACTED]
+- [[dot-count()_7]] - `method` [EXTRACTED]
 - [[dot-crush()]] - `method` [EXTRACTED]
-- [[dot-finish()]] - `method` [EXTRACTED]
+- [[dot-finish()_6]] - `method` [EXTRACTED]
 - [[dot-hard()]] - `method` [EXTRACTED]
 - [[dot-impact()]] - `method` [EXTRACTED]
 - [[dot-killFrag()]] - `method` [EXTRACTED]
 - [[dot-leafFlutter()]] - `method` [EXTRACTED]
-- [[dot-lightAt()]] - `method` [EXTRACTED]
-- [[dot-near()]] - `method` [EXTRACTED]
+- [[dot-lightAt()_2]] - `method` [EXTRACTED]
+- [[dot-near()_5]] - `method` [EXTRACTED]
 - [[dot-onFell()]] - `method` [EXTRACTED]
-- [[dot-pose()]] - `method` [EXTRACTED]
+- [[dot-pose()_3]] - `method` [EXTRACTED]
 - [[dot-prime()]] - `method` [EXTRACTED]
 - [[dot-scaleBlock()]] - `method` [EXTRACTED]
 - [[dot-spawnFrag()]] - `method` [EXTRACTED]
 - [[dot-startShatter()]] - `method` [EXTRACTED]
 - [[dot-touching()]] - `method` [EXTRACTED]
-- [[dot-update()_1]] - `method` [EXTRACTED]
+- [[dot-update()_23]] - `method` [EXTRACTED]
 - [[dot-updateFall()]] - `method` [EXTRACTED]
 - [[dot-updateFrags()]] - `method` [EXTRACTED]
 - [[dot-updateShatter()]] - `method` [EXTRACTED]
 - [[dot-updateShrink()]] - `method` [EXTRACTED]
-- [[dot-warmObjects()]] - `method` [EXTRACTED]
+- [[dot-warmObjects()_6]] - `method` [EXTRACTED]
 - [[dot-worldPos()]] - `method` [EXTRACTED]
 - [[abattage.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls
