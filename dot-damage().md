@@ -1,0 +1,20 @@
+---
+source_file: "src/entity/Mob.js"
+type: "code"
+community: "Mob"
+location: "L654"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Mob
+---
+
+# .damage()
+
+## Connections
+- [[dot-die()]] - `calls` [EXTRACTED]
+- [[dot-simulate()]] - `calls` [EXTRACTED]
+- [[dot-simulateSwim()]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Mob

@@ -1,0 +1,19 @@
+---
+source_file: "src/gameplay/blocs.js"
+type: "code"
+community: "BLOCK_DEFS"
+location: "L163"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/BLOCK_DEFS
+---
+
+# phareTick()
+
+## Connections
+- [[blocs.js]] - `contains` [EXTRACTED]
+- [[inventes.test.js]] - `imports` [EXTRACTED]
+- [[phareActive()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

@@ -1,0 +1,23 @@
+---
+source_file: "src/ui/ItemPreview.js"
+type: "code"
+community: "ItemPreview"
+location: "L46"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/ItemPreview
+---
+
+# .show()
+
+## Connections
+- [[dot-hide()]] - `calls` [EXTRACTED]
+- [[dot-init()]] - `calls` [EXTRACTED]
+- [[dot-loop()]] - `calls` [EXTRACTED]
+- [[dot-place()]] - `calls` [EXTRACTED]
+- [[dot-setObject()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

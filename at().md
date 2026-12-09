@@ -1,0 +1,24 @@
+---
+source_file: "src/world/mesher.js"
+type: "code"
+community: "mesher.js"
+location: "L519"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/mesherjs
+---
+
+# at()
+
+## Connections
+- [[buildChunkMesh()]] - `calls` [EXTRACTED]
+- [[cornerLight()]] - `calls` [EXTRACTED]
+- [[liquidCorner()]] - `calls` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
+- [[paddedIndex()]] - `calls` [EXTRACTED]
+- [[pushBox()]] - `calls` [EXTRACTED]
+- [[pushLiquid()]] - `calls` [EXTRACTED]
+- [[pushModel()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/mesherjs

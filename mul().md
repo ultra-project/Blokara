@@ -1,0 +1,56 @@
+---
+source_file: "src/entity/models.js"
+type: "code"
+community: "mul"
+location: "L9"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/mul
+---
+
+# mul()
+
+## Connections
+- [[agent_antiterroriste()]] - `calls` [EXTRACTED]
+- [[armPainter()]] - `calls` [EXTRACTED]
+- [[axolotl()]] - `calls` [EXTRACTED]
+- [[bateau()]] - `calls` [EXTRACTED]
+- [[biped()]] - `calls` [EXTRACTED]
+- [[boulette_papier()]] - `calls` [EXTRACTED]
+- [[canard()]] - `calls` [EXTRACTED]
+- [[cerf()]] - `calls` [EXTRACTED]
+- [[cheval()]] - `calls` [EXTRACTED]
+- [[chevre()]] - `calls` [EXTRACTED]
+- [[citoyen()]] - `calls` [EXTRACTED]
+- [[dragonModel()]] - `calls` [EXTRACTED]
+- [[dromadaire()]] - `calls` [EXTRACTED]
+- [[earOf()]] - `calls` [EXTRACTED]
+- [[fouisseur()]] - `calls` [EXTRACTED]
+- [[gendarme()]] - `calls` [EXTRACTED]
+- [[glow()]] - `calls` [EXTRACTED]
+- [[greffier()]] - `calls` [EXTRACTED]
+- [[headPainter()]] - `calls` [EXTRACTED]
+- [[herisson()]] - `calls` [EXTRACTED]
+- [[joueur()]] - `calls` [EXTRACTED]
+- [[lama()]] - `calls` [EXTRACTED]
+- [[lucine()]] - `calls` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
+- [[momie()]] - `calls` [EXTRACTED]
+- [[mouton()]] - `calls` [EXTRACTED]
+- [[noseOf()]] - `calls` [EXTRACTED]
+- [[ours_polaire()]] - `calls` [EXTRACTED]
+- [[paintedBox()]] - `calls` [EXTRACTED]
+- [[pile_de_dossiers()]] - `calls` [EXTRACTED]
+- [[poisson()]] - `calls` [EXTRACTED]
+- [[robeCloth()]] - `calls` [EXTRACTED]
+- [[sanglier_ardent()]] - `calls` [EXTRACTED]
+- [[sentinelle()]] - `calls` [EXTRACTED]
+- [[slime()]] - `calls` [EXTRACTED]
+- [[squelette()]] - `calls` [EXTRACTED]
+- [[squelette_fletri()]] - `calls` [EXTRACTED]
+- [[tortue()]] - `calls` [EXTRACTED]
+- [[vice_de_procedure()]] - `calls` [EXTRACTED]
+- [[villageois()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/mul

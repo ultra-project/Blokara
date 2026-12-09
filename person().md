@@ -1,0 +1,27 @@
+---
+source_file: "src/entity/models.js"
+type: "code"
+community: "headPainter"
+location: "L1286"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/headPainter
+---
+
+# person()
+
+## Connections
+- [[agent_antiterroriste()]] - `calls` [EXTRACTED]
+- [[avocat()]] - `calls` [EXTRACTED]
+- [[brigand()]] - `calls` [EXTRACTED]
+- [[citoyen()]] - `calls` [EXTRACTED]
+- [[earOf()]] - `calls` [EXTRACTED]
+- [[gendarme()]] - `calls` [EXTRACTED]
+- [[greffier()]] - `calls` [EXTRACTED]
+- [[herboriste()]] - `calls` [EXTRACTED]
+- [[juge()]] - `calls` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
+- [[noseOf()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/headPainter

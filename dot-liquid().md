@@ -1,0 +1,18 @@
+---
+source_file: "src/entity/blockReader.js"
+type: "code"
+community: "BlockReader"
+location: "L81"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/BlockReader
+---
+
+# .liquid()
+
+## Connections
+- [[dot-get()_1]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/BlockReader

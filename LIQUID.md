@@ -1,0 +1,21 @@
+---
+source_file: "src/entity/blockReader.js"
+type: "code"
+community: "Mob.js"
+location: "L8"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Mobjs
+---
+
+# LIQUID
+
+## Connections
+- [[Body.js]] - `imports` [EXTRACTED]
+- [[EntityManager.js]] - `imports` [EXTRACTED]
+- [[blockReader.js]] - `contains` [EXTRACTED]
+- [[pathfinding.js]] - `imports` [EXTRACTED]
+- [[spawning.js]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Mobjs

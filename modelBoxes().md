@@ -1,0 +1,38 @@
+---
+source_file: "src/world/mesher.js"
+type: "code"
+community: "fonctionnels.test.js"
+location: "L254"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/fonctionnelstestjs
+---
+
+# modelBoxes()
+
+## Connections
+- [[blocks-behaviors.js]] - `imports` [EXTRACTED]
+- [[boxes()]] - `calls` [EXTRACTED]
+- [[boxes()_1]] - `calls` [EXTRACTED]
+- [[boxesOf()_1]] - `calls` [EXTRACTED]
+- [[boxesOf()]] - `calls` [EXTRACTED]
+- [[computeBoxes()]] - `calls` [EXTRACTED]
+- [[deco.test.js]] - `imports` [EXTRACTED]
+- [[fonctionnels.js]] - `imports` [EXTRACTED]
+- [[fonctionnels.test.js]] - `imports` [EXTRACTED]
+- [[gameplayvegetation.js]] - `imports` [EXTRACTED]
+- [[iconBoxes()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `imports` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
+- [[mobilier.js]] - `imports` [EXTRACTED]
+- [[mobilier.test.js]] - `imports` [EXTRACTED]
+- [[pushModel()]] - `calls` [EXTRACTED]
+- [[solidBoxes()]] - `calls` [EXTRACTED]
+- [[vegetation.test.js]] - `imports` [EXTRACTED]
+- [[voltite-machines.js]] - `imports` [EXTRACTED]
+- [[voltite-machines.test.js]] - `imports` [EXTRACTED]
+- [[voltite.js]] - `imports` [EXTRACTED]
+- [[voltite.test.js]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

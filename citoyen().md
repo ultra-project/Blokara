@@ -1,0 +1,24 @@
+---
+source_file: "src/entity/models.js"
+type: "code"
+community: "headPainter"
+location: "L1504"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/headPainter
+---
+
+# citoyen()
+
+## Connections
+- [[armPainter()]] - `calls` [EXTRACTED]
+- [[headPainter()]] - `calls` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
+- [[mul()]] - `calls` [EXTRACTED]
+- [[person()]] - `calls` [EXTRACTED]
+- [[prevenu_en_fuite()]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
+- [[vnoise()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/headPainter

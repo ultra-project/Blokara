@@ -1,0 +1,27 @@
+---
+source_file: "src/entity/spawning.js"
+type: "code"
+community: "EntityManager.js"
+location: "L25"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/EntityManagerjs
+---
+
+# canStandAt()
+
+## Connections
+- [[ai.js]] - `imports` [EXTRACTED]
+- [[canSpawnEliseAt()]] - `calls` [EXTRACTED]
+- [[canSpawnHostileAt()]] - `calls` [EXTRACTED]
+- [[canSpawnNetherAt()]] - `calls` [EXTRACTED]
+- [[canSpawnPassiveAt()]] - `calls` [EXTRACTED]
+- [[entity.test.js]] - `imports` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
+- [[spawning.js]] - `contains` [EXTRACTED]
+- [[specials.js]] - `imports` [EXTRACTED]
+- [[supports()]] - `calls` [EXTRACTED]
+- [[teleportAway()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

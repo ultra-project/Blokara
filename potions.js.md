@@ -1,0 +1,44 @@
+---
+source_file: "src/gameplay/potions.js"
+type: "code"
+community: "potions.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/potionsjs
+---
+
+# potions.js
+
+## Connections
+- [[BREWING]] - `contains` [EXTRACTED]
+- [[BREW_SECONDS]] - `contains` [EXTRACTED]
+- [[BlockEntities.js]] - `imports_from` [EXTRACTED]
+- [[DRINK_TIME]] - `contains` [EXTRACTED]
+- [[EFFECT_INFO]] - `contains` [EXTRACTED]
+- [[FUEL_BREWS]] - `contains` [EXTRACTED]
+- [[INGREDIENTS]] - `contains` [EXTRACTED]
+- [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
+- [[Player.js]] - `imports_from` [EXTRACTED]
+- [[SurvivalHud.js]] - `imports_from` [EXTRACTED]
+- [[brewResult()]] - `contains` [EXTRACTED]
+- [[canBrew()]] - `contains` [EXTRACTED]
+- [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
+- [[drinkMessage()]] - `contains` [EXTRACTED]
+- [[drinkPotion()]] - `contains` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[isBottle()]] - `contains` [EXTRACTED]
+- [[items.js]] - `imports_from` [EXTRACTED]
+- [[jumpFactor()]] - `contains` [EXTRACTED]
+- [[newBrewingStand()]] - `contains` [EXTRACTED]
+- [[objets.test.js]] - `imports_from` [EXTRACTED]
+- [[obtention.test.js]] - `imports_from` [EXTRACTED]
+- [[speedFactor()]] - `contains` [EXTRACTED]
+- [[strengthBonus()]] - `contains` [EXTRACTED]
+- [[survie.test.js]] - `imports_from` [EXTRACTED]
+- [[survival.js]] - `imports_from` [EXTRACTED]
+- [[tickBrewingStand()]] - `contains` [EXTRACTED]
+- [[voltite-machines.js]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/potionsjs

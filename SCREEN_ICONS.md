@@ -1,0 +1,17 @@
+---
+source_file: "src/ui/InventoryScreen.js"
+type: "code"
+community: "InventoryScreen.js"
+location: "L37"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/InventoryScreenjs
+---
+
+# SCREEN_ICONS
+
+## Connections
+- [[InventoryScreen.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

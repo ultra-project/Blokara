@@ -1,0 +1,39 @@
+---
+source_file: "src/audio/index.js"
+type: "code"
+community: "audio.test.js"
+location: "L37"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/audiotestjs
+---
+
+# initAudioAndParticles()
+
+## Connections
+- [[dot-getVolume()]] - `calls` [INFERRED]
+- [[dot-play()]] - `calls` [INFERRED]
+- [[dot-play()_1]] - `calls` [INFERRED]
+- [[dot-resume()]] - `calls` [INFERRED]
+- [[dot-setVolume()]] - `calls` [INFERRED]
+- [[dot-start()_27]] - `calls` [INFERRED]
+- [[dot-stop()_26]] - `calls` [INFERRED]
+- [[dot-suspend()]] - `calls` [INFERRED]
+- [[Ambience]] - `calls` [EXTRACTED]
+- [[AudioEngine]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `calls` [EXTRACTED]
+- [[audioindex.js]] - `contains` [EXTRACTED]
+- [[bindParticleEvents()]] - `calls` [EXTRACTED]
+- [[bindSoundEvents()]] - `calls` [EXTRACTED]
+- [[buildMaterialTable()]] - `calls` [EXTRACTED]
+- [[clickSound()]] - `indirect_call` [INFERRED]
+- [[dispose()]] - `indirect_call` [INFERRED]
+- [[main.js]] - `imports` [EXTRACTED]
+- [[offline.js]] - `imports_from` [EXTRACTED]
+- [[safeLocalStorage()]] - `calls` [EXTRACTED]
+- [[update()]] - `indirect_call` [INFERRED]
+
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

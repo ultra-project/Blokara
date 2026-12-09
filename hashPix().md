@@ -1,0 +1,23 @@
+---
+source_file: "src/items/icons.js"
+type: "code"
+community: "items/icons.js"
+location: "L186"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/items/iconsjs
+---
+
+# hashPix()
+
+## Connections
+- [[blockFacePixels()]] - `calls` [EXTRACTED]
+- [[blockPixel()]] - `calls` [EXTRACTED]
+- [[drawBlock()]] - `calls` [EXTRACTED]
+- [[drawDoor()]] - `calls` [EXTRACTED]
+- [[fillFace()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[stylePixel()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

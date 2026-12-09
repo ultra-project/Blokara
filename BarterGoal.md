@@ -1,0 +1,25 @@
+---
+source_file: "src/entity/ai.js"
+type: "code"
+community: "ai.js"
+location: "L706"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/aijs
+---
+
+# BarterGoal
+
+## Connections
+- [[dot-canStart()]] - `method` [EXTRACTED]
+- [[dot-constructor()]] - `method` [EXTRACTED]
+- [[dot-start()]] - `method` [EXTRACTED]
+- [[dot-stop()]] - `method` [EXTRACTED]
+- [[dot-tick()]] - `method` [EXTRACTED]
+- [[Goal]] - `inherits` [EXTRACTED]
+- [[Mob.js]] - `imports` [EXTRACTED]
+- [[ai.js]] - `contains` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/aijs

@@ -1,0 +1,29 @@
+---
+source_file: "src/player/heldItem.js"
+type: "code"
+community: "heldItem.js"
+location: "L194"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/heldItemjs
+---
+
+# buildHeldItem()
+
+## Connections
+- [[dot-ensureArrow()]] - `calls` [EXTRACTED]
+- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
+- [[dot-setObject()]] - `calls` [EXTRACTED]
+- [[dot-startElise()]] - `calls` [EXTRACTED]
+- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[AvatarPreview.js]] - `imports` [EXTRACTED]
+- [[ItemPreview.js]] - `imports` [EXTRACTED]
+- [[PlayerView.js]] - `imports` [EXTRACTED]
+- [[buildBlockMesh()]] - `calls` [EXTRACTED]
+- [[flatGeometry()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[heldItem.js]] - `contains` [EXTRACTED]
+- [[portalOpening.js]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

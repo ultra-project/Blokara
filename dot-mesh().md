@@ -1,0 +1,20 @@
+---
+source_file: "src/render/blockAnimations.js"
+type: "code"
+community: "blockAnimations.js"
+location: "L88"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/blockAnimationsjs
+---
+
+# .mesh()
+
+## Connections
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-onFall()]] - `calls` [EXTRACTED]
+- [[dot-onPlace()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

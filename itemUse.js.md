@@ -1,0 +1,36 @@
+---
+source_file: "src/gameplay/itemUse.js"
+type: "code"
+community: "BLOCK_DEFS"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/BLOCK_DEFS
+---
+
+# itemUse.js
+
+## Connections
+- [[BLOCK]] - `imports` [EXTRACTED]
+- [[BLOCK_DEFS]] - `imports` [EXTRACTED]
+- [[Player.js]] - `imports_from` [EXTRACTED]
+- [[blocks.js]] - `imports_from` [EXTRACTED]
+- [[blocs.js]] - `imports_from` [EXTRACTED]
+- [[blocs.test.js]] - `imports_from` [EXTRACTED]
+- [[byKey]] - `contains` [EXTRACTED]
+- [[byKind]] - `contains` [EXTRACTED]
+- [[deco.test.js]] - `imports_from` [EXTRACTED]
+- [[elise-defis.test.js]] - `imports_from` [EXTRACTED]
+- [[elise.js]] - `imports_from` [EXTRACTED]
+- [[farming.js]] - `imports_from` [EXTRACTED]
+- [[fishing.js]] - `imports_from` [EXTRACTED]
+- [[isLiquid()]] - `imports` [EXTRACTED]
+- [[lookedAtLiquid()]] - `contains` [EXTRACTED]
+- [[registerItemUse()]] - `contains` [EXTRACTED]
+- [[tir.js]] - `imports_from` [EXTRACTED]
+- [[transport.test.js]] - `imports_from` [EXTRACTED]
+- [[useItem()]] - `contains` [EXTRACTED]
+- [[vehicules.js]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

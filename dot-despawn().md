@@ -1,0 +1,19 @@
+---
+source_file: "src/entity/EntityManager.js"
+type: "code"
+community: "EntityManager.js"
+location: "L1676"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/EntityManagerjs
+---
+
+# .despawn()
+
+## Connections
+- [[dot-updateSpawning()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[shouldDespawnHostile()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

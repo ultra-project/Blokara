@@ -1,0 +1,25 @@
+---
+source_file: "src/world/behaviors.js"
+type: "code"
+community: "behaviors.js"
+location: "L83"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/behaviorsjs
+---
+
+# blockBroken()
+
+## Connections
+- [[dot-breakTarget()]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[EntityManager.js]] - `imports` [EXTRACTED]
+- [[Player.js]] - `imports` [EXTRACTED]
+- [[behaviors.js]] - `contains` [EXTRACTED]
+- [[blocks.test.js]] - `imports` [EXTRACTED]
+- [[breakAt()]] - `calls` [EXTRACTED]
+- [[lookup()]] - `calls` [EXTRACTED]
+- [[simulation.test.js]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

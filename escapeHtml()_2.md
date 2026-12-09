@@ -1,0 +1,20 @@
+---
+source_file: "src/ui/InventoryScreen.js"
+type: "code"
+community: ".buildCreative"
+location: "L34"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/buildCreative
+---
+
+# escapeHtml()
+
+## Connections
+- [[dot-bookCell()]] - `calls` [EXTRACTED]
+- [[dot-buildCreative()]] - `calls` [EXTRACTED]
+- [[dot-renderBook()]] - `calls` [EXTRACTED]
+- [[InventoryScreen.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/buildCreative

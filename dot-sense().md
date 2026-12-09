@@ -1,0 +1,20 @@
+---
+source_file: "src/entity/Mob.js"
+type: "code"
+community: "Mob"
+location: "L236"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Mob
+---
+
+# .sense()
+
+## Connections
+- [[dot-think()]] - `calls` [EXTRACTED]
+- [[dot-updateTarget()]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[effectiveSkyLight()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Mob

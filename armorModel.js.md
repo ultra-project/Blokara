@@ -1,0 +1,28 @@
+---
+source_file: "src/player/armorModel.js"
+type: "code"
+community: "PlayerView.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/PlayerViewjs
+---
+
+# armorModel.js
+
+## Connections
+- [[ARMOR_SLOTS]] - `imports` [EXTRACTED]
+- [[AvatarPreview.js]] - `imports_from` [EXTRACTED]
+- [[PIECES]] - `contains` [EXTRACTED]
+- [[PlayerView.js]] - `imports_from` [EXTRACTED]
+- [[applyArmor()]] - `contains` [EXTRACTED]
+- [[armor.js]] - `imports_from` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[grainTexture()]] - `contains` [EXTRACTED]
+- [[items.js]] - `imports_from` [EXTRACTED]
+- [[player.test.js]] - `imports_from` [EXTRACTED]
+- [[three]] - `imports_from` [EXTRACTED]
+- [[tintArmor()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

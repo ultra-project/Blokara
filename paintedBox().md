@@ -1,0 +1,22 @@
+---
+source_file: "src/entity/models.js"
+type: "code"
+community: "Atlas"
+location: "L99"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Atlas
+---
+
+# paintedBox()
+
+## Connections
+- [[dot-alloc()]] - `calls` [INFERRED]
+- [[dot-set()]] - `calls` [INFERRED]
+- [[grain()_1]] - `calls` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
+- [[prepare()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Atlas

@@ -1,0 +1,17 @@
+---
+source_file: "src/main.js"
+type: "code"
+community: "main.js"
+location: "L154"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/mainjs
+---
+
+# view
+
+## Connections
+- [[main.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/mainjs

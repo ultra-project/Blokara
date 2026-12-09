@@ -1,0 +1,56 @@
+---
+source_file: "src/render/portalOpening.js"
+type: "code"
+community: "portalOpening.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/portalOpeningjs
+---
+
+# portalOpening.js
+
+## Connections
+- [[BLOCK_DEFS]] - `imports` [EXTRACTED]
+- [[ELISE_TIMES]] - `contains` [EXTRACTED]
+- [[FLAG]] - `imports` [EXTRACTED]
+- [[FOURNAISE_TIMES]] - `contains` [EXTRACTED]
+- [[HIT_STOP]] - `contains` [EXTRACTED]
+- [[PortalOpening]] - `contains` [EXTRACTED]
+- [[SHAPE]] - `imports` [EXTRACTED]
+- [[STYLES]] - `contains` [EXTRACTED]
+- [[animateModel()]] - `imports` [EXTRACTED]
+- [[blocks.js]] - `imports_from` [EXTRACTED]
+- [[buildHeldItem()]] - `imports` [EXTRACTED]
+- [[clamp01()]] - `contains` [EXTRACTED]
+- [[demonGrowlSound()]] - `imports` [EXTRACTED]
+- [[demonRoarSound()]] - `imports` [EXTRACTED]
+- [[disposeHeldItem()]] - `imports` [EXTRACTED]
+- [[easeOutBack()]] - `contains` [EXTRACTED]
+- [[frameBasis()]] - `contains` [EXTRACTED]
+- [[frameRing()]] - `contains` [EXTRACTED]
+- [[gavelSlamSound()]] - `imports` [EXTRACTED]
+- [[heartbeatSound()]] - `imports` [EXTRACTED]
+- [[heldItem.js]] - `imports_from` [EXTRACTED]
+- [[ignitionDistances()]] - `contains` [EXTRACTED]
+- [[isSolid()]] - `imports` [EXTRACTED]
+- [[main.js]] - `imports_from` [EXTRACTED]
+- [[models.js]] - `imports_from` [EXTRACTED]
+- [[openFrame()]] - `imports` [EXTRACTED]
+- [[particles.js]] - `imports_from` [EXTRACTED]
+- [[phase()]] - `contains` [EXTRACTED]
+- [[planeDistance()]] - `contains` [EXTRACTED]
+- [[portal.js]] - `imports_from` [EXTRACTED]
+- [[portalBlastSound()]] - `imports` [EXTRACTED]
+- [[portalDroneSound()]] - `imports` [EXTRACTED]
+- [[portalFlameSound()]] - `imports` [EXTRACTED]
+- [[portalOpenSound()]] - `imports` [EXTRACTED]
+- [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
+- [[rnd()]] - `contains` [EXTRACTED]
+- [[setPortalOpener()]] - `imports` [EXTRACTED]
+- [[smooth()_1]] - `contains` [EXTRACTED]
+- [[synth.js]] - `imports_from` [EXTRACTED]
+- [[three]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

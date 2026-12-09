@@ -1,0 +1,44 @@
+---
+source_file: "src/audio/synth.js"
+type: "code"
+community: "synth.js"
+location: "L78"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/synthjs
+---
+
+# sweepOsc()
+
+## Connections
+- [[ambience.js]] - `imports` [EXTRACTED]
+- [[birdSong()]] - `calls` [EXTRACTED]
+- [[blockSound()]] - `calls` [EXTRACTED]
+- [[bubble()]] - `calls` [EXTRACTED]
+- [[clickSound()]] - `calls` [EXTRACTED]
+- [[cricketSound()]] - `calls` [EXTRACTED]
+- [[deathSound()]] - `calls` [EXTRACTED]
+- [[demonGrowlSound()]] - `calls` [EXTRACTED]
+- [[demonRoarSound()]] - `calls` [EXTRACTED]
+- [[dripSound()]] - `calls` [EXTRACTED]
+- [[eatSound()]] - `calls` [EXTRACTED]
+- [[explosionSound()]] - `calls` [EXTRACTED]
+- [[gavelSlamSound()]] - `calls` [EXTRACTED]
+- [[grain()]] - `calls` [EXTRACTED]
+- [[heartbeatSound()]] - `calls` [EXTRACTED]
+- [[hurtSound()]] - `calls` [EXTRACTED]
+- [[lavaSound()]] - `calls` [EXTRACTED]
+- [[noteSound()]] - `calls` [EXTRACTED]
+- [[pickupSound()]] - `calls` [EXTRACTED]
+- [[pistonSound()]] - `calls` [EXTRACTED]
+- [[playerVoice()]] - `calls` [EXTRACTED]
+- [[portalBlastSound()]] - `calls` [EXTRACTED]
+- [[portalDroneSound()]] - `calls` [EXTRACTED]
+- [[portalOpenSound()]] - `calls` [EXTRACTED]
+- [[rumbleSound()]] - `calls` [EXTRACTED]
+- [[splashSound()]] - `calls` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
+- [[thwackSound()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/synthjs

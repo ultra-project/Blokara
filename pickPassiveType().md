@@ -1,0 +1,25 @@
+---
+source_file: "src/entity/spawning.js"
+type: "code"
+community: "EntityManager"
+location: "L173"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/EntityManager
+---
+
+# pickPassiveType()
+
+## Connections
+- [[dot-spawnHerd()]] - `calls` [EXTRACTED]
+- [[EntityManager.js]] - `imports` [EXTRACTED]
+- [[biomeSpawns()]] - `calls` [EXTRACTED]
+- [[dragons.test.js]] - `imports` [EXTRACTED]
+- [[elise-entities.test.js]] - `imports` [EXTRACTED]
+- [[entity.test.js]] - `imports` [EXTRACTED]
+- [[nether-entities.test.js]] - `imports` [EXTRACTED]
+- [[spawning.js]] - `contains` [EXTRACTED]
+- [[weighted()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/EntityManager

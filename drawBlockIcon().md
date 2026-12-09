@@ -1,0 +1,29 @@
+---
+source_file: "src/items/icons.js"
+type: "code"
+community: "items/icons.js"
+location: "L1347"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/items/iconsjs
+---
+
+# drawBlockIcon()
+
+## Connections
+- [[drawBlock()]] - `calls` [EXTRACTED]
+- [[drawDoor()]] - `calls` [EXTRACTED]
+- [[drawIsoBoxes()]] - `calls` [EXTRACTED]
+- [[drawLadder()]] - `calls` [EXTRACTED]
+- [[drawLantern()]] - `calls` [EXTRACTED]
+- [[drawPane()]] - `calls` [EXTRACTED]
+- [[drawSprite()]] - `calls` [EXTRACTED]
+- [[drawTorch()]] - `calls` [EXTRACTED]
+- [[iconBoxes()]] - `calls` [EXTRACTED]
+- [[iconCanvas()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[spritePixels()]] - `calls` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

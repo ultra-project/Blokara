@@ -1,0 +1,20 @@
+---
+source_file: "src/player/Player.js"
+type: "code"
+community: ".constructor"
+location: "L90"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/constructor
+---
+
+# .onHotbarChange()
+
+## Connections
+- [[dot-constructor()_98]] - `calls` [EXTRACTED]
+- [[dot-selectSlot()]] - `calls` [EXTRACTED]
+- [[dot-setMode()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/constructor

@@ -1,0 +1,40 @@
+---
+source_file: "src/audio/sounds.js"
+type: "code"
+community: "synth.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/synthjs
+---
+
+# sounds.js
+
+## Connections
+- [[BLOCK_BURST]] - `contains` [EXTRACTED]
+- [[EXPLOSION_BURST]] - `contains` [EXTRACTED]
+- [[ONCE]] - `contains` [EXTRACTED]
+- [[P]] - `contains` [EXTRACTED]
+- [[PICKUP_BURST]] - `contains` [EXTRACTED]
+- [[audioindex.js]] - `imports_from` [EXTRACTED]
+- [[bindSoundEvents()]] - `contains` [EXTRACTED]
+- [[blockSound()]] - `imports` [EXTRACTED]
+- [[clickSound()]] - `imports` [EXTRACTED]
+- [[deathSound()]] - `imports` [EXTRACTED]
+- [[eatSound()]] - `imports` [EXTRACTED]
+- [[explosionSound()]] - `imports` [EXTRACTED]
+- [[fuseSound()]] - `imports` [EXTRACTED]
+- [[hurtSound()]] - `imports` [EXTRACTED]
+- [[jumpSound()]] - `imports` [EXTRACTED]
+- [[mobVoice()]] - `imports` [EXTRACTED]
+- [[mobVoices.js]] - `imports_from` [EXTRACTED]
+- [[noteSound()]] - `imports` [EXTRACTED]
+- [[pickupSound()]] - `imports` [EXTRACTED]
+- [[pistonSound()]] - `imports` [EXTRACTED]
+- [[splashSound()]] - `imports` [EXTRACTED]
+- [[swingSound()]] - `imports` [EXTRACTED]
+- [[synth.js]] - `imports_from` [EXTRACTED]
+- [[thwackSound()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/synthjs

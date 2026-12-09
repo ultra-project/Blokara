@@ -1,0 +1,66 @@
+---
+type: community
+members: 33
+---
+
+# Keybinds
+
+**Members:** 33 nodes
+
+## Members
+- [[dot-codesFor()]] - code - src/input/keybinds.js
+- [[dot-constructor()_48]] - code - src/input/keybinds.js
+- [[dot-emit()]] - code - src/input/keybinds.js
+- [[dot-get()_2]] - code - src/input/keybinds.js
+- [[dot-isDefault()]] - code - src/input/keybinds.js
+- [[dot-isDown()]] - code - src/input/keybinds.js
+- [[dot-label()]] - code - src/input/keybinds.js
+- [[dot-labelFor()]] - code - src/input/keybinds.js
+- [[dot-matches()]] - code - src/input/keybinds.js
+- [[dot-onChange()]] - code - src/input/keybinds.js
+- [[dot-rebuild()]] - code - src/input/keybinds.js
+- [[dot-reset()_2]] - code - src/input/keybinds.js
+- [[dot-save()_1]] - code - src/input/keybinds.js
+- [[dot-set()_1]] - code - src/input/keybinds.js
+- [[ACTIONS_1]] - code - src/input/keybinds.js
+- [[BY_ID]] - code - src/input/keybinds.js
+- [[Keybinds]] - code - src/input/keybinds.js
+- [[NAMES]] - code - src/input/keybinds.js
+- [[RESERVED]] - code - src/input/keybinds.js
+- [[STEPS]] - code - src/ui/Tutorial.js
+- [[Tutorial.js]] - code - src/ui/Tutorial.js
+- [[createRoot()]] - code - src/ui/Tutorial.js
+- [[defaultBindings()]] - code - src/input/keybinds.js
+- [[esc()]] - code - src/ui/Tutorial.js
+- [[fakeEvents()]] - code - tests/keybinds.test.js
+- [[kbd()]] - code - src/ui/Tutorial.js
+- [[keybinds_1]] - code - src/input/keybinds.js
+- [[keybinds.js]] - code - src/input/keybinds.js
+- [[keybinds.test.js]] - code - tests/keybinds.test.js
+- [[load()]] - code - src/input/keybinds.js
+- [[ls()]] - code - src/input/keybinds.js
+- [[memoryStorage()]] - code - tests/keybinds.test.js
+- [[safeStorage()]] - code - src/ui/Tutorial.js
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Keybinds
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_Menus.js]]
+- 4 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_Tutorial]]
+- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_ref_node_assert]]
+- 1 edge to [[_COMMUNITY_Options]]
+
+## Top bridge nodes
+- [[Keybinds]] - degree 21, connects to 3 communities
+- [[keybinds.js]] - degree 15, connects to 3 communities
+- [[Tutorial.js]] - degree 13, connects to 3 communities
+- [[keybinds_1]] - degree 6, connects to 3 communities
+- [[keybinds.test.js]] - degree 11, connects to 2 communities

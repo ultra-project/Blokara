@@ -1,0 +1,37 @@
+---
+source_file: "src/audio/ambience.js"
+type: "code"
+community: "synth.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/synthjs
+---
+
+# ambience.js
+
+## Connections
+- [[Ambience]] - `contains` [EXTRACTED]
+- [[audioindex.js]] - `imports_from` [EXTRACTED]
+- [[birdSong()]] - `contains` [EXTRACTED]
+- [[bubble()]] - `imports` [EXTRACTED]
+- [[bubblesSound()]] - `contains` [EXTRACTED]
+- [[caveWhisper()]] - `contains` [EXTRACTED]
+- [[cricketSound()]] - `contains` [EXTRACTED]
+- [[dripSound()]] - `contains` [EXTRACTED]
+- [[envAD()]] - `imports` [EXTRACTED]
+- [[envASR()]] - `imports` [EXTRACTED]
+- [[filter()]] - `imports` [EXTRACTED]
+- [[lavaSound()]] - `contains` [EXTRACTED]
+- [[noise()]] - `imports` [EXTRACTED]
+- [[noiseBuffer()]] - `imports` [EXTRACTED]
+- [[offline.js]] - `imports_from` [EXTRACTED]
+- [[pick()]] - `imports` [EXTRACTED]
+- [[rand()]] - `imports` [EXTRACTED]
+- [[rumbleSound()]] - `contains` [EXTRACTED]
+- [[smooth()]] - `contains` [EXTRACTED]
+- [[sweepOsc()]] - `imports` [EXTRACTED]
+- [[synth.js]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/synthjs

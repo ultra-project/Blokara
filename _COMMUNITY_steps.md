@@ -1,0 +1,44 @@
+---
+type: community
+members: 27
+---
+
+# steps
+
+**Members:** 27 nodes
+
+## Members
+- [[REMOTE]] - code - .github/workflows/obsidian.yml
+- [[branches_1]] - code - .github/workflows/obsidian.yml
+- [[cancel-in-progress_1]] - code - .github/workflows/obsidian.yml
+- [[concurrency_1]] - code - .github/workflows/obsidian.yml
+- [[contents_1]] - code - .github/workflows/obsidian.yml
+- [[env]] - code - .github/workflows/obsidian.yml
+- [[graphify-obsidian.sh]] - code - scripts/graphify-obsidian.sh
+- [[graphify-obsidian.sh script]] - code - scripts/graphify-obsidian.sh
+- [[group_1]] - code - .github/workflows/obsidian.yml
+- [[include-hidden-files]] - code - .github/workflows/obsidian.yml
+- [[jobs_1]] - code - .github/workflows/obsidian.yml
+- [[name_2]] - code - .github/workflows/obsidian.yml
+- [[name_3]] - code - .github/workflows/obsidian.yml
+- [[name_4]] - code - .github/workflows/obsidian.yml
+- [[obsidian.yml]] - code - .github/workflows/obsidian.yml
+- [[on_1]] - code - .github/workflows/obsidian.yml
+- [[path_2]] - code - .github/workflows/obsidian.yml
+- [[permissions_1]] - code - .github/workflows/obsidian.yml
+- [[push_1]] - code - .github/workflows/obsidian.yml
+- [[run_1]] - code - .github/workflows/obsidian.yml
+- [[runs-on_2]] - code - .github/workflows/obsidian.yml
+- [[steps_4]] - code - .github/workflows/obsidian.yml
+- [[uses_2]] - code - .github/workflows/obsidian.yml
+- [[vault]] - code - .github/workflows/obsidian.yml
+- [[with_1]] - code - .github/workflows/obsidian.yml
+- [[workflow_dispatch_1]] - code - .github/workflows/obsidian.yml
+- [[working-directory]] - code - .github/workflows/obsidian.yml
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/steps
+SORT file.name ASC
+```

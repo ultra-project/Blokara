@@ -1,0 +1,54 @@
+---
+source_file: "src/player/heldItem.js"
+type: "code"
+community: "heldItem.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/heldItemjs
+---
+
+# heldItem.js
+
+## Connections
+- [[AvatarPreview.js]] - `imports_from` [EXTRACTED]
+- [[BLOCK_DEFS]] - `imports` [EXTRACTED]
+- [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
+- [[EntityManager.js]] - `imports_from` [EXTRACTED]
+- [[ItemPreview.js]] - `imports_from` [EXTRACTED]
+- [[PAD]] - `imports` [EXTRACTED]
+- [[PlayerView.js]] - `imports_from` [EXTRACTED]
+- [[blockAnimations.js]] - `imports_from` [EXTRACTED]
+- [[blockFacePixels()]] - `imports` [EXTRACTED]
+- [[blockGeometries()]] - `contains` [EXTRACTED]
+- [[blockGeos]] - `contains` [EXTRACTED]
+- [[blocks.js]] - `imports_from` [EXTRACTED]
+- [[boxGeometry()]] - `contains` [EXTRACTED]
+- [[buildBlockMesh()]] - `contains` [EXTRACTED]
+- [[buildChunkMesh()]] - `imports` [EXTRACTED]
+- [[buildHeldItem()]] - `contains` [EXTRACTED]
+- [[buildTerrainBlock()]] - `contains` [EXTRACTED]
+- [[constants.js]] - `imports_from` [EXTRACTED]
+- [[disposeHeldItem()]] - `contains` [EXTRACTED]
+- [[faceTexture()]] - `contains` [EXTRACTED]
+- [[faceTextures]] - `contains` [EXTRACTED]
+- [[flatGeometry()]] - `contains` [EXTRACTED]
+- [[flatGeos]] - `contains` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[iconBoxes()]] - `imports` [EXTRACTED]
+- [[iconCanvas()]] - `imports` [EXTRACTED]
+- [[isFlatBlockIcon()]] - `imports` [EXTRACTED]
+- [[items.js]] - `imports_from` [EXTRACTED]
+- [[itemsicons.js]] - `imports_from` [EXTRACTED]
+- [[main.js]] - `imports_from` [EXTRACTED]
+- [[mesher.js]] - `imports_from` [EXTRACTED]
+- [[paddedIndex()]] - `imports` [EXTRACTED]
+- [[portalOpening.js]] - `imports_from` [EXTRACTED]
+- [[setTerrainMaterial()]] - `contains` [EXTRACTED]
+- [[terrainGeometry()]] - `contains` [EXTRACTED]
+- [[terrainGeos]] - `contains` [EXTRACTED]
+- [[three]] - `imports_from` [EXTRACTED]
+- [[tintHeldItem()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

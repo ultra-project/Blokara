@@ -1,0 +1,86 @@
+---
+source_file: "src/ui/InventoryScreen.js"
+type: "code"
+community: "InventoryScreen.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/InventoryScreenjs
+---
+
+# InventoryScreen.js
+
+## Connections
+- [[ANVIL_WEAR]] - `imports` [EXTRACTED]
+- [[ARMOR_SLOTS]] - `imports` [EXTRACTED]
+- [[BLOCK_BY_KEY]] - `imports` [EXTRACTED]
+- [[BREW_SECONDS]] - `imports` [EXTRACTED]
+- [[BlockEntities.js]] - `imports_from` [EXTRACTED]
+- [[CATEGORIES]] - `imports` [EXTRACTED]
+- [[CONTAINER_TITLES]] - `contains` [EXTRACTED]
+- [[EFFECT_INFO]] - `imports` [EXTRACTED]
+- [[FUEL_BREWS]] - `imports` [EXTRACTED]
+- [[Hud.js]] - `imports_from` [EXTRACTED]
+- [[INGREDIENTS]] - `imports` [EXTRACTED]
+- [[ITEMS]] - `imports` [EXTRACTED]
+- [[InventoryScreen]] - `contains` [EXTRACTED]
+- [[ItemPreview]] - `imports` [EXTRACTED]
+- [[ItemPreview.js]] - `imports_from` [EXTRACTED]
+- [[SCREEN_ICONS]] - `contains` [EXTRACTED]
+- [[SLOT_LABELS]] - `imports` [EXTRACTED]
+- [[SMELT_SECONDS]] - `imports` [EXTRACTED]
+- [[STATIONS]] - `imports` [EXTRACTED]
+- [[applyBook()]] - `imports` [EXTRACTED]
+- [[applyOffer()]] - `imports` [EXTRACTED]
+- [[armor.js]] - `imports_from` [EXTRACTED]
+- [[blocks.js]] - `imports_from` [EXTRACTED]
+- [[bookCost()]] - `imports` [EXTRACTED]
+- [[canBrew()]] - `imports` [EXTRACTED]
+- [[categories.js]] - `imports_from` [EXTRACTED]
+- [[commands.js]] - `imports_from` [EXTRACTED]
+- [[countBookshelves()]] - `imports` [EXTRACTED]
+- [[crafting.js]] - `imports_from` [EXTRACTED]
+- [[craftingSteps()]] - `imports` [EXTRACTED]
+- [[describeEnchants()]] - `imports` [EXTRACTED]
+- [[droppedBy()]] - `imports` [EXTRACTED]
+- [[dropsItself()]] - `imports` [EXTRACTED]
+- [[enchantLabel()]] - `imports` [EXTRACTED]
+- [[enchantOffers()]] - `imports` [EXTRACTED]
+- [[enchanting.js]] - `imports_from` [EXTRACTED]
+- [[escapeHtml()_2]] - `contains` [EXTRACTED]
+- [[events]] - `imports` [EXTRACTED]
+- [[events.js]] - `imports_from` [EXTRACTED]
+- [[findRecipe()]] - `imports` [EXTRACTED]
+- [[fitsSlot()]] - `imports` [EXTRACTED]
+- [[fuelValue()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[i18n.js]] - `imports_from` [EXTRACTED]
+- [[icon()]] - `imports` [EXTRACTED]
+- [[iconURL()]] - `imports` [EXTRACTED]
+- [[ingredientItems()]] - `imports` [EXTRACTED]
+- [[isEnchantable()]] - `imports` [EXTRACTED]
+- [[itemCategory()]] - `imports` [EXTRACTED]
+- [[itemName()]] - `contains` [EXTRACTED]
+- [[items.js]] - `imports_from` [EXTRACTED]
+- [[itemsicons.js]] - `imports_from` [EXTRACTED]
+- [[itemsInCategory()]] - `imports` [EXTRACTED]
+- [[lang]] - `imports` [EXTRACTED]
+- [[loadList()]] - `contains` [EXTRACTED]
+- [[main.js]] - `imports_from` [EXTRACTED]
+- [[maxDurability()]] - `imports` [EXTRACTED]
+- [[maxStack()]] - `imports` [EXTRACTED]
+- [[normalize()]] - `imports` [EXTRACTED]
+- [[potions.js]] - `imports_from` [EXTRACTED]
+- [[recipeBook.js]] - `imports_from` [EXTRACTED]
+- [[recipesFor()]] - `imports` [EXTRACTED]
+- [[same()_1]] - `contains` [EXTRACTED]
+- [[saveList()]] - `contains` [EXTRACTED]
+- [[slotInner()]] - `contains` [EXTRACTED]
+- [[smeltResult()]] - `imports` [EXTRACTED]
+- [[stations.js]] - `imports_from` [EXTRACTED]
+- [[t()]] - `imports` [EXTRACTED]
+- [[takeFurnaceXp()]] - `imports` [EXTRACTED]
+- [[uiicons.js]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

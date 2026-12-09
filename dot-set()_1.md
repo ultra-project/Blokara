@@ -1,0 +1,20 @@
+---
+source_file: "src/input/keybinds.js"
+type: "code"
+community: "Keybinds"
+location: "L103"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Keybinds
+---
+
+# .set()
+
+## Connections
+- [[dot-emit()]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[dot-save()_1]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Keybinds

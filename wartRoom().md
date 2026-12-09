@@ -1,0 +1,26 @@
+---
+source_file: "src/world/structures/nether/citadelle.js"
+type: "code"
+community: "citadelle.js"
+location: "L197"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/citadellejs
+---
+
+# wartRoom()
+
+## Connections
+- [[boxOf()]] - `calls` [EXTRACTED]
+- [[cellHash()]] - `calls` [EXTRACTED]
+- [[citadelle.js]] - `contains` [EXTRACTED]
+- [[clear()]] - `calls` [EXTRACTED]
+- [[fenceAlong()]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
+- [[pillarDown()]] - `calls` [EXTRACTED]
+- [[planCitadelle()]] - `calls` [EXTRACTED]
+- [[put()]] - `calls` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/citadellejs

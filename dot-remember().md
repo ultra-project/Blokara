@@ -1,0 +1,21 @@
+---
+source_file: "src/ui/InventoryScreen.js"
+type: "code"
+community: "maxStack"
+location: "L374"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/maxStack
+---
+
+# .remember()
+
+## Connections
+- [[dot-onCreativeKey()]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[loadList()]] - `calls` [EXTRACTED]
+- [[saveList()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/maxStack

@@ -1,0 +1,20 @@
+---
+source_file: "src/world/EliseCity.js"
+type: "code"
+community: "EliseCity.js"
+location: "L219"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/EliseCityjs
+---
+
+# courtyard()
+
+## Connections
+- [[EliseCity.js]] - `contains` [EXTRACTED]
+- [[hash2D()]] - `calls` [EXTRACTED]
+- [[haussmann()]] - `calls` [EXTRACTED]
+- [[tree()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/EliseCityjs

@@ -1,0 +1,50 @@
+---
+source_file: "src/entity/Mob.js"
+type: "code"
+community: "ai.js"
+location: "L35"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/aijs
+---
+
+# buildGoals()
+
+## Connections
+- [[dot-constructor()_40]] - `calls` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `calls` [EXTRACTED]
+- [[BarterGoal]] - `calls` [EXTRACTED]
+- [[BossGoal]] - `calls` [EXTRACTED]
+- [[BreedGoal]] - `calls` [EXTRACTED]
+- [[CounselGoal]] - `calls` [EXTRACTED]
+- [[EatGrassGoal]] - `calls` [EXTRACTED]
+- [[ExplodeGoal]] - `calls` [EXTRACTED]
+- [[FlyGoal]] - `calls` [EXTRACTED]
+- [[FollowOwnerGoal]] - `calls` [EXTRACTED]
+- [[FollowParentGoal]] - `calls` [EXTRACTED]
+- [[FollowPartnerGoal]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `calls` [EXTRACTED]
+- [[GhastGoal]] - `calls` [EXTRACTED]
+- [[GoHomeGoal]] - `calls` [EXTRACTED]
+- [[HoverGoal]] - `calls` [EXTRACTED]
+- [[IdleLookGoal]] - `calls` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `calls` [EXTRACTED]
+- [[LurkGoal]] - `calls` [EXTRACTED]
+- [[MeleeGoal]] - `calls` [EXTRACTED]
+- [[Mob.js]] - `contains` [EXTRACTED]
+- [[PanicGoal]] - `calls` [EXTRACTED]
+- [[PaperGoal]] - `calls` [EXTRACTED]
+- [[RangedGoal]] - `calls` [EXTRACTED]
+- [[SeekShadeGoal]] - `calls` [EXTRACTED]
+- [[SitGoal]] - `calls` [EXTRACTED]
+- [[SlimeGoal]] - `calls` [EXTRACTED]
+- [[StingGoal]] - `calls` [EXTRACTED]
+- [[StriderGoal]] - `calls` [EXTRACTED]
+- [[SwimGoal]] - `calls` [EXTRACTED]
+- [[SwoopGoal]] - `calls` [EXTRACTED]
+- [[TemptGoal]] - `calls` [EXTRACTED]
+- [[WanderGoal]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/aijs

@@ -1,0 +1,34 @@
+---
+source_file: "src/ui/InventoryScreen.js"
+type: "code"
+community: "InventoryScreen"
+location: "L183"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/InventoryScreen
+---
+
+# .build()
+
+## Connections
+- [[dot-arrayRef()]] - `calls` [EXTRACTED]
+- [[dot-avatarHtml()]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-buildCreative()]] - `calls` [EXTRACTED]
+- [[dot-fit()]] - `calls` [EXTRACTED]
+- [[dot-invRef()]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[dot-paintOver()]] - `calls` [EXTRACTED]
+- [[dot-placeBook()]] - `calls` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [EXTRACTED]
+- [[dot-renderBook()]] - `calls` [EXTRACTED]
+- [[dot-stationOptions()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[findRecipe()]] - `calls` [EXTRACTED]
+- [[fuelValue()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

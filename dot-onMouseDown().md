@@ -1,0 +1,31 @@
+---
+source_file: "src/ui/InventoryScreen.js"
+type: "code"
+community: "maxStack"
+location: "L622"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/maxStack
+---
+
+# .onMouseDown()
+
+## Connections
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-clickBook()]] - `calls` [EXTRACTED]
+- [[dot-clickCreative()]] - `calls` [EXTRACTED]
+- [[dot-clickEnchant()]] - `calls` [EXTRACTED]
+- [[dot-clickOutput()]] - `calls` [EXTRACTED]
+- [[dot-clickSlot()]] - `calls` [EXTRACTED]
+- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[dot-constructor()_76]] - `calls` [EXTRACTED]
+- [[dot-quickMove()]] - `calls` [EXTRACTED]
+- [[dot-remember()]] - `calls` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [EXTRACTED]
+- [[dot-throwStack()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[loadList()]] - `calls` [EXTRACTED]
+- [[saveList()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/maxStack

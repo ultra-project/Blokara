@@ -1,0 +1,28 @@
+---
+source_file: "src/items/spawnEggs.js"
+type: "code"
+community: "elise-entities.test.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/elise-entitiestestjs
+---
+
+# spawnEggs.js
+
+## Connections
+- [[EGG_COLORS]] - `contains` [EXTRACTED]
+- [[EGG_PREFIX]] - `contains` [EXTRACTED]
+- [[SPECIES]] - `imports` [EXTRACTED]
+- [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
+- [[dragons.test.js]] - `imports_from` [EXTRACTED]
+- [[eggKey()]] - `contains` [EXTRACTED]
+- [[faune-marine.test.js]] - `imports_from` [EXTRACTED]
+- [[faune.test.js]] - `imports_from` [EXTRACTED]
+- [[items.js]] - `imports_from` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
+- [[spawnEggItems()]] - `contains` [EXTRACTED]
+- [[species.js]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

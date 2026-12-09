@@ -1,0 +1,18 @@
+---
+source_file: "src/entity/Mob.js"
+type: "code"
+community: "Mob"
+location: "L845"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Mob
+---
+
+# .renderFlames()
+
+## Connections
+- [[dot-render()_2]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Mob

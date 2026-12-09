@@ -1,0 +1,22 @@
+---
+source_file: "src/entity/spawning.js"
+type: "code"
+community: "EntityManager.js"
+location: "L163"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/EntityManagerjs
+---
+
+# weighted()
+
+## Connections
+- [[pickEliseType()]] - `calls` [EXTRACTED]
+- [[pickHostileType()]] - `calls` [EXTRACTED]
+- [[pickNetherType()]] - `calls` [EXTRACTED]
+- [[pickPassiveType()]] - `calls` [EXTRACTED]
+- [[pickWaterType()]] - `calls` [EXTRACTED]
+- [[spawning.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

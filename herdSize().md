@@ -1,0 +1,22 @@
+---
+source_file: "src/entity/spawning.js"
+type: "code"
+community: "EntityManager"
+location: "L194"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/EntityManager
+---
+
+# herdSize()
+
+## Connections
+- [[dot-spawnHerd()]] - `calls` [EXTRACTED]
+- [[dot-spawnHostiles()]] - `calls` [EXTRACTED]
+- [[dot-spawnShoal()]] - `calls` [EXTRACTED]
+- [[EntityManager.js]] - `imports` [EXTRACTED]
+- [[faune-marine.test.js]] - `imports` [EXTRACTED]
+- [[spawning.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/EntityManager

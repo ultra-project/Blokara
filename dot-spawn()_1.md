@@ -1,0 +1,26 @@
+---
+source_file: "src/render/particles.js"
+type: "code"
+community: "ParticleSystem"
+location: "L49"
+tags:
+  - graphify/code
+  - graphify/INFERRED
+  - community/ParticleSystem
+---
+
+# .spawn()
+
+## Connections
+- [[dot-bubble()]] - `calls` [INFERRED]
+- [[dot-chip()]] - `calls` [INFERRED]
+- [[dot-explosion()_1]] - `calls` [INFERRED]
+- [[dot-hearts()]] - `calls` [INFERRED]
+- [[dot-mobDeath()]] - `calls` [INFERRED]
+- [[dot-mobHurt()]] - `calls` [INFERRED]
+- [[dot-smoke()]] - `calls` [INFERRED]
+- [[dot-spark()]] - `calls` [INFERRED]
+- [[dot-splash()]] - `calls` [INFERRED]
+- [[ParticlePool]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/INFERRED #community/ParticleSystem

@@ -1,0 +1,32 @@
+---
+source_file: "src/entity/species.js"
+type: "code"
+community: "elise-entities.test.js"
+location: "L59"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/elise-entitiestestjs
+---
+
+# SPECIES
+
+## Connections
+- [[EntityManager.js]] - `imports` [EXTRACTED]
+- [[Mob.js]] - `imports` [EXTRACTED]
+- [[Player.js]] - `imports` [EXTRACTED]
+- [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
+- [[dragons.test.js]] - `imports` [EXTRACTED]
+- [[elise-defis.test.js]] - `imports` [EXTRACTED]
+- [[elise-entities.test.js]] - `imports` [EXTRACTED]
+- [[entity.test.js]] - `imports` [EXTRACTED]
+- [[faune-marine.test.js]] - `imports` [EXTRACTED]
+- [[faune.test.js]] - `imports` [EXTRACTED]
+- [[nature.test.js]] - `imports` [EXTRACTED]
+- [[nether-entities.test.js]] - `imports` [EXTRACTED]
+- [[obtention.test.js]] - `imports` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
+- [[spawnEggs.js]] - `imports` [EXTRACTED]
+- [[species.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

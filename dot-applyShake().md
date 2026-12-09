@@ -1,0 +1,20 @@
+---
+source_file: "src/render/portalOpening.js"
+type: "code"
+community: "portalOpening.js"
+location: "L375"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/portalOpeningjs
+---
+
+# .applyShake()
+
+## Connections
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

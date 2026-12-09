@@ -1,0 +1,20 @@
+---
+source_file: "src/entity/models.js"
+type: "code"
+community: "headPainter"
+location: "L1316"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/headPainter
+---
+
+# rabat()
+
+## Connections
+- [[avocat()]] - `calls` [EXTRACTED]
+- [[juge()]] - `calls` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/headPainter

@@ -1,0 +1,37 @@
+---
+source_file: "src/player/Vitals.js"
+type: "code"
+community: "Vitals"
+location: "L8"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Vitals
+---
+
+# Vitals
+
+## Connections
+- [[dot-addEffect()]] - `method` [EXTRACTED]
+- [[dot-addExhaustion()]] - `method` [EXTRACTED]
+- [[dot-canSprint()]] - `method` [EXTRACTED]
+- [[dot-constructor()_98]] - `calls` [EXTRACTED]
+- [[dot-constructor()_90]] - `method` [EXTRACTED]
+- [[dot-damage()_2]] - `method` [EXTRACTED]
+- [[dot-dead()]] - `method` [EXTRACTED]
+- [[dot-eat()]] - `method` [EXTRACTED]
+- [[dot-effect()]] - `method` [EXTRACTED]
+- [[dot-hasEffect()]] - `method` [EXTRACTED]
+- [[dot-heal()]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `method` [EXTRACTED]
+- [[dot-restore()_2]] - `method` [EXTRACTED]
+- [[dot-serialize()_9]] - `method` [EXTRACTED]
+- [[dot-tick()_42]] - `method` [EXTRACTED]
+- [[Player.js]] - `imports` [EXTRACTED]
+- [[Vitals.js]] - `contains` [EXTRACTED]
+- [[gameplay.test.js]] - `imports` [EXTRACTED]
+- [[inventes.test.js]] - `imports` [EXTRACTED]
+- [[objets.test.js]] - `imports` [EXTRACTED]
+- [[survie.test.js]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Vitals

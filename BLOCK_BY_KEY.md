@@ -1,0 +1,26 @@
+---
+source_file: "src/world/blocks.js"
+type: "code"
+community: "blocks.js"
+location: "L128"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/blocksjs
+---
+
+# BLOCK_BY_KEY
+
+## Connections
+- [[InventoryScreen.js]] - `imports` [EXTRACTED]
+- [[WorldStorage.js]] - `imports` [EXTRACTED]
+- [[blocks.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.test.js]] - `imports` [EXTRACTED]
+- [[gameplayvegetation.js]] - `imports` [EXTRACTED]
+- [[mobilier.test.js]] - `imports` [EXTRACTED]
+- [[spawning.js]] - `imports` [EXTRACTED]
+- [[specials.js]] - `imports` [EXTRACTED]
+- [[vegetation.test.js]] - `imports` [EXTRACTED]
+- [[world.test.js]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/blocksjs

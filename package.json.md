@@ -1,0 +1,25 @@
+---
+source_file: "package.json"
+type: "code"
+community: "package.json"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/packagejson
+---
+
+# package.json
+
+## Connections
+- [[dependencies]] - `contains` [EXTRACTED]
+- [[devDependencies]] - `contains` [EXTRACTED]
+- [[name_5]] - `contains` [EXTRACTED]
+- [[private]] - `contains` [EXTRACTED]
+- [[scripts]] - `contains` [EXTRACTED]
+- [[three]] - `imports` [EXTRACTED]
+- [[type]] - `contains` [EXTRACTED]
+- [[version]] - `contains` [EXTRACTED]
+- [[vite]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/packagejson

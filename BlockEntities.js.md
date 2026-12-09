@@ -1,0 +1,49 @@
+---
+source_file: "src/gameplay/BlockEntities.js"
+type: "code"
+community: "crafting.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/craftingjs
+---
+
+# BlockEntities.js
+
+## Connections
+- [[BLOCK_COUNT]] - `imports` [EXTRACTED]
+- [[BLOCK_DEFS]] - `imports` [EXTRACTED]
+- [[BlockEntities]] - `contains` [EXTRACTED]
+- [[CONTAINER_KEYS]] - `contains` [EXTRACTED]
+- [[CONTAINER_SIZE]] - `contains` [EXTRACTED]
+- [[CONTAINER_TYPES]] - `contains` [EXTRACTED]
+- [[FURNACE_KINDS]] - `contains` [EXTRACTED]
+- [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
+- [[Player.js]] - `imports_from` [EXTRACTED]
+- [[SHARED]] - `contains` [EXTRACTED]
+- [[SMELT_SECONDS]] - `imports` [EXTRACTED]
+- [[SMELT_XP]] - `imports` [EXTRACTED]
+- [[blocks.js]] - `imports_from` [EXTRACTED]
+- [[crafting.js]] - `imports_from` [EXTRACTED]
+- [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
+- [[fuelValue()]] - `imports` [EXTRACTED]
+- [[gameplay.test.js]] - `imports_from` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[inventes.test.js]] - `imports_from` [EXTRACTED]
+- [[items.js]] - `imports_from` [EXTRACTED]
+- [[main.js]] - `imports_from` [EXTRACTED]
+- [[maxStack()]] - `imports` [EXTRACTED]
+- [[mobilier.test.js]] - `imports_from` [EXTRACTED]
+- [[newBrewingStand()]] - `imports` [EXTRACTED]
+- [[potions.js]] - `imports_from` [EXTRACTED]
+- [[smeltResult()]] - `imports` [EXTRACTED]
+- [[survie.test.js]] - `imports_from` [EXTRACTED]
+- [[takeFurnaceXp()]] - `contains` [EXTRACTED]
+- [[tickBrewingStand()]] - `imports` [EXTRACTED]
+- [[tickFurnace()]] - `contains` [EXTRACTED]
+- [[voltite-machines.js]] - `imports_from` [EXTRACTED]
+- [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
+- [[xp.js]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/craftingjs

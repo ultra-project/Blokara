@@ -1,0 +1,22 @@
+---
+source_file: "src/render/particles.js"
+type: "code"
+community: "ParticleSystem"
+location: "L250"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/ParticleSystem
+---
+
+# .chip()
+
+## Connections
+- [[dot-blockBreak()]] - `calls` [EXTRACTED]
+- [[dot-blockHit()]] - `calls` [EXTRACTED]
+- [[dot-dust()]] - `calls` [EXTRACTED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

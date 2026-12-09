@@ -1,0 +1,49 @@
+---
+source_file: "src/gameplay/stations.js"
+type: "code"
+community: "stations.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/stationsjs
+---
+
+# stations.js
+
+## Connections
+- [[ANVIL_WEAR]] - `contains` [EXTRACTED]
+- [[BASES]] - `imports` [EXTRACTED]
+- [[BLOCK_DEFS]] - `imports` [EXTRACTED]
+- [[ENCHANTMENTS]] - `imports` [EXTRACTED]
+- [[ITEMS]] - `imports` [EXTRACTED]
+- [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
+- [[MATERIALS_1]] - `contains` [EXTRACTED]
+- [[Player.js]] - `imports_from` [EXTRACTED]
+- [[RECIPES_1]] - `imports` [EXTRACTED]
+- [[STATIONS]] - `contains` [EXTRACTED]
+- [[anvilResult()]] - `contains` [EXTRACTED]
+- [[applyBook()]] - `imports` [EXTRACTED]
+- [[blocks.js]] - `imports_from` [EXTRACTED]
+- [[bookCost()]] - `imports` [EXTRACTED]
+- [[crafting.js]] - `imports_from` [EXTRACTED]
+- [[cutCache]] - `contains` [EXTRACTED]
+- [[directCuts()]] - `contains` [EXTRACTED]
+- [[durability()]] - `contains` [EXTRACTED]
+- [[enchanting.js]] - `imports_from` [EXTRACTED]
+- [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[grindstoneResult()]] - `contains` [EXTRACTED]
+- [[isStone()]] - `contains` [EXTRACTED]
+- [[items.js]] - `imports_from` [EXTRACTED]
+- [[matches()]] - `imports` [EXTRACTED]
+- [[maxDurability()]] - `imports` [EXTRACTED]
+- [[mergeBooks()]] - `contains` [EXTRACTED]
+- [[repairMaterial()]] - `contains` [EXTRACTED]
+- [[smithingResult()]] - `contains` [EXTRACTED]
+- [[stationOf()]] - `contains` [EXTRACTED]
+- [[stonecutterOutputs()]] - `contains` [EXTRACTED]
+- [[takeFrom()]] - `contains` [EXTRACTED]
+- [[xpOf()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/stationsjs

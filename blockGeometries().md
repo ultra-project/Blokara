@@ -1,0 +1,20 @@
+---
+source_file: "src/player/heldItem.js"
+type: "code"
+community: "heldItem.js"
+location: "L111"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/heldItemjs
+---
+
+# blockGeometries()
+
+## Connections
+- [[boxGeometry()]] - `indirect_call` [INFERRED]
+- [[buildBlockMesh()]] - `calls` [EXTRACTED]
+- [[heldItem.js]] - `contains` [EXTRACTED]
+- [[iconBoxes()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

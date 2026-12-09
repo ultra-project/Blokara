@@ -1,0 +1,22 @@
+---
+source_file: "src/entity/ItemEntity.js"
+type: "code"
+community: "EntityManager.js"
+location: "L20"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/EntityManagerjs
+---
+
+# mergeStacks()
+
+## Connections
+- [[dot-updateItems()]] - `calls` [EXTRACTED]
+- [[EntityManager.js]] - `imports` [EXTRACTED]
+- [[ItemEntity.js]] - `contains` [EXTRACTED]
+- [[canMergeStacks()]] - `calls` [EXTRACTED]
+- [[entity.test.js]] - `imports` [EXTRACTED]
+- [[maxStack()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

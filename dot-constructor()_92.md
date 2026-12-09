@@ -1,0 +1,17 @@
+---
+source_file: "src/world/structures/index.js"
+type: "code"
+community: "ChunkWriter"
+location: "L140"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/ChunkWriter
+---
+
+# .constructor()
+
+## Connections
+- [[Structures]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

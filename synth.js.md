@@ -1,0 +1,64 @@
+---
+source_file: "src/audio/synth.js"
+type: "code"
+community: "synth.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/synthjs
+---
+
+# synth.js
+
+## Connections
+- [[ACTIONS]] - `contains` [EXTRACTED]
+- [[MATERIAL_SOUNDS]] - `contains` [EXTRACTED]
+- [[ambience.js]] - `imports_from` [EXTRACTED]
+- [[audio.test.js]] - `imports_from` [EXTRACTED]
+- [[audioindex.js]] - `imports_from` [EXTRACTED]
+- [[blockSound()]] - `contains` [EXTRACTED]
+- [[bubble()]] - `contains` [EXTRACTED]
+- [[clickSound()]] - `contains` [EXTRACTED]
+- [[deathSound()]] - `contains` [EXTRACTED]
+- [[demonGrowlSound()]] - `contains` [EXTRACTED]
+- [[demonRoarSound()]] - `contains` [EXTRACTED]
+- [[eatSound()]] - `contains` [EXTRACTED]
+- [[echo()]] - `contains` [EXTRACTED]
+- [[envAD()]] - `contains` [EXTRACTED]
+- [[envASR()]] - `contains` [EXTRACTED]
+- [[explosionSound()]] - `contains` [EXTRACTED]
+- [[filter()]] - `contains` [EXTRACTED]
+- [[fuseSound()]] - `contains` [EXTRACTED]
+- [[gavelSlamSound()]] - `contains` [EXTRACTED]
+- [[grain()]] - `contains` [EXTRACTED]
+- [[heartbeatSound()]] - `contains` [EXTRACTED]
+- [[hurtSound()]] - `contains` [EXTRACTED]
+- [[jumpSound()]] - `contains` [EXTRACTED]
+- [[mobVoices.js]] - `imports_from` [EXTRACTED]
+- [[music.js]] - `imports_from` [EXTRACTED]
+- [[noise()]] - `contains` [EXTRACTED]
+- [[noiseBuffer()]] - `contains` [EXTRACTED]
+- [[noteFrequency()]] - `contains` [EXTRACTED]
+- [[noteSound()]] - `contains` [EXTRACTED]
+- [[offline.js]] - `imports_from` [EXTRACTED]
+- [[pick()]] - `contains` [EXTRACTED]
+- [[pickupSound()]] - `contains` [EXTRACTED]
+- [[pistonSound()]] - `contains` [EXTRACTED]
+- [[playerVoice()]] - `contains` [EXTRACTED]
+- [[portalBlastSound()]] - `contains` [EXTRACTED]
+- [[portalDroneSound()]] - `contains` [EXTRACTED]
+- [[portalFlameSound()]] - `contains` [EXTRACTED]
+- [[portalOpenSound()]] - `contains` [EXTRACTED]
+- [[portalOpening.js]] - `imports_from` [EXTRACTED]
+- [[rand()]] - `contains` [EXTRACTED]
+- [[resources]] - `contains` [EXTRACTED]
+- [[shared()]] - `contains` [EXTRACTED]
+- [[sounds.js]] - `imports_from` [EXTRACTED]
+- [[splashSound()]] - `contains` [EXTRACTED]
+- [[sweepOsc()]] - `contains` [EXTRACTED]
+- [[swingSound()]] - `contains` [EXTRACTED]
+- [[thwackSound()]] - `contains` [EXTRACTED]
+- [[wave()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/synthjs

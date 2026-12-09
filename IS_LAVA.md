@@ -1,0 +1,22 @@
+---
+source_file: "src/entity/blockReader.js"
+type: "code"
+community: "Mob.js"
+location: "L10"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Mobjs
+---
+
+# IS_LAVA
+
+## Connections
+- [[Body.js]] - `imports` [EXTRACTED]
+- [[Mob.js]] - `imports` [EXTRACTED]
+- [[ai.js]] - `imports` [EXTRACTED]
+- [[blockReader.js]] - `contains` [EXTRACTED]
+- [[pathfinding.js]] - `imports` [EXTRACTED]
+- [[spawning.js]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Mobjs

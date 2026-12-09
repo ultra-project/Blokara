@@ -1,0 +1,21 @@
+---
+source_file: "src/entity/models.js"
+type: "code"
+community: "Atlas"
+location: "L2914"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Atlas
+---
+
+# prepare()
+
+## Connections
+- [[dot-texture()]] - `calls` [INFERRED]
+- [[Atlas]] - `calls` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
+- [[paintedBox()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Atlas

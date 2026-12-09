@@ -1,0 +1,31 @@
+---
+source_file: "src/items/items.js"
+type: "code"
+community: "stations.js"
+location: "L27"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/stationsjs
+---
+
+# maxDurability()
+
+## Connections
+- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-renderFooter()]] - `calls` [EXTRACTED]
+- [[dot-useDurability()]] - `calls` [EXTRACTED]
+- [[InventoryScreen.js]] - `imports` [EXTRACTED]
+- [[Player.js]] - `imports` [EXTRACTED]
+- [[anvilResult()]] - `calls` [EXTRACTED]
+- [[durability()]] - `calls` [EXTRACTED]
+- [[grindstoneResult()]] - `calls` [EXTRACTED]
+- [[items.js]] - `contains` [EXTRACTED]
+- [[objets.test.js]] - `imports` [EXTRACTED]
+- [[repairMaterial()]] - `calls` [EXTRACTED]
+- [[slotInner()]] - `calls` [EXTRACTED]
+- [[smithingResult()]] - `calls` [EXTRACTED]
+- [[stations.js]] - `imports` [EXTRACTED]
+- [[survie.test.js]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/stationsjs

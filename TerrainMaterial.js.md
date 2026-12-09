@@ -1,0 +1,33 @@
+---
+source_file: "src/render/TerrainMaterial.js"
+type: "code"
+community: "TerrainMaterial.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/TerrainMaterialjs
+---
+
+# TerrainMaterial.js
+
+## Connections
+- [[BLOCK_COUNT]] - `imports` [EXTRACTED]
+- [[GLSL_LIGHT]] - `imports` [EXTRACTED]
+- [[GLSL_NOISE]] - `imports` [EXTRACTED]
+- [[PATTERNS]] - `imports` [EXTRACTED]
+- [[PATTERN_DEFINES]] - `contains` [EXTRACTED]
+- [[SPRITE_COUNT]] - `imports` [EXTRACTED]
+- [[SPRITE_TILE]] - `imports` [EXTRACTED]
+- [[World.js]] - `imports_from` [EXTRACTED]
+- [[blocks.js]] - `imports_from` [EXTRACTED]
+- [[createSpriteAtlas()]] - `contains` [EXTRACTED]
+- [[createTerrainMaterial()]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `imports_from` [EXTRACTED]
+- [[main.js]] - `imports_from` [EXTRACTED]
+- [[mesher.js]] - `imports_from` [EXTRACTED]
+- [[shaderLib.js]] - `imports_from` [EXTRACTED]
+- [[spritePixels()]] - `imports` [EXTRACTED]
+- [[three]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

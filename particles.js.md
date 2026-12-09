@@ -1,0 +1,31 @@
+---
+source_file: "src/render/particles.js"
+type: "code"
+community: "portalOpening.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/portalOpeningjs
+---
+
+# particles.js
+
+## Connections
+- [[BLOCK_DEFS]] - `imports` [EXTRACTED]
+- [[DEFAULT_CAPACITY]] - `contains` [EXTRACTED]
+- [[FLAG]] - `contains` [EXTRACTED]
+- [[ParticlePool]] - `contains` [EXTRACTED]
+- [[ParticleSystem]] - `contains` [EXTRACTED]
+- [[SHAPE]] - `contains` [EXTRACTED]
+- [[audio.test.js]] - `imports_from` [EXTRACTED]
+- [[audioindex.js]] - `imports_from` [EXTRACTED]
+- [[bindParticleEvents()]] - `contains` [EXTRACTED]
+- [[blocks.js]] - `imports_from` [EXTRACTED]
+- [[mobMid()]] - `contains` [EXTRACTED]
+- [[portalOpening.js]] - `imports_from` [EXTRACTED]
+- [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
+- [[rnd()_2]] - `contains` [EXTRACTED]
+- [[three]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
