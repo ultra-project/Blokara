@@ -3,6 +3,9 @@
 // le joueur appelle `useItem` avant les actions par défaut (seau, nourriture, pose de bloc).
 import { isLiquid, BLOCK, BLOCK_DEFS } from '../world/blocks.js';
 
+/** Sauveurs de la mort : fn(player) → true si le joueur est sauvé (talisman de survie). */
+export const DEATH_SAVERS = [];
+
 const byKey = new Map();
 const byKind = new Map();
 

@@ -22,6 +22,7 @@ import { ELISE_LOOT_TABLES } from '../src/world/EliseGenerator.js';
 const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...ELISE_LOOT_TABLES };
 import { FISH, JUNK, TREASURE } from '../src/gameplay/fishing.js';
 import { BREWING } from '../src/gameplay/potions.js';
+import { ARCHEO } from '../src/gameplay/objets.js';
 import lootAgriculture from '../src/data/loot-agriculture.json' with { type: 'json' };
 
 const TIER_LEVEL = { bois: 0, pierre: 1, fer: 2, diamant: 3 };
@@ -56,7 +57,9 @@ const SPECIAL = [
   ['citrouille_sculptee', ['citrouille', 'cisailles']], // vegetation.js : cisailles sur une citrouille
   ['oeil_de_nuit_ferme', ['oeil_de_nuit_ouvert']],        // vegetation.js : l'œil-de-nuit se ferme le jour
   ['oeil_de_nuit_ouvert', ['oeil_de_nuit_ferme']],        // … et s'ouvre la nuit
-  ['obsidienne', ['seau_lave', 'seau_eau']], // simulation.js : source de lave touchée par l'eau
+  ['obsidienne', ['seau_lave', 'seau_eau']],
+  ['carte', ['carte_vierge']],                 // objets.js : une carte vierge dépliée devient une carte
+  ...Object.entries(ARCHEO).flatMap(([block, table]) => table.map(([id]) => [id, ['pinceau', block]])), // objets.js : brosser // simulation.js : source de lave touchée par l'eau
   ...SHEEP_COLORS.map(([c]) => [woolItem(c), ['cisailles']]), // EntityManager.js : tondre un mouton
 ];
 

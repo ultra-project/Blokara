@@ -332,6 +332,78 @@ export class ParticleSystem {
     }
   }
 
+  /** Coup de pinceau : la poussière du bloc s'envole de la face brossée, en petits carrés. */
+  brushDust(x, y, z, num, nx, ny, nz, count = 10) {
+    const light = this.lightAt(x + 0.5 + nx * 0.7, y + 0.5 + ny * 0.7, z + 0.5 + nz * 0.7);
+    for (let i = 0; i < count; i++) {
+      const jx = nx ? 0 : rnd(-0.45, 0.45), jy = ny ? 0 : rnd(-0.45, 0.45), jz = nz ? 0 : rnd(-0.45, 0.45);
+      this.chip(num, x + 0.5 + nx * 0.52 + jx, y + 0.5 + ny * 0.52 + jy, z + 0.5 + nz * 0.52 + jz,
+        nx * rnd(0.6, 1.8) + rnd(-0.8, 0.8), ny * rnd(0.6, 1.6) + rnd(0.4, 1.6), nz * rnd(0.6, 1.8) + rnd(-0.8, 0.8),
+        light, rnd(0.04, 0.08), rnd(0.35, 0.7));
+    }
+  }
+
+  /** Trésor dégagé : éclat doré en étoile, puis une pluie de paillettes carrées qui retombent. */
+  archeoFound(x, y, z) {
+    for (let i = 0; i < 28; i++) {
+      const a = (i / 28) * Math.PI * 2, s = rnd(1.4, 2.6);
+      this.pool.spawn(x, y, z, Math.cos(a) * s, rnd(-0.4, 0.6), Math.sin(a) * s, rnd(0.5, 0.8), rnd(0.06, 0.1),
+        1, rnd(0.78, 0.92), 0.3, 1, SHAPE.GLOW, 0, 2.2, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 24; i++) {
+      this.pool.spawn(x + rnd(-0.3, 0.3), y + rnd(0.2, 0.5), z + rnd(-0.3, 0.3), rnd(-1.2, 1.2), rnd(2.5, 4.5), rnd(-1.2, 1.2),
+        rnd(0.8, 1.4), rnd(0.05, 0.08), 1, rnd(0.82, 0.95), rnd(0.35, 0.6), 1, SHAPE.SQUARE, 9, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+  }
+
+  /**
+   * Talisman de survie : une gerbe d'émeraude et d'or jaillit du joueur, deux spirales de carrés
+   * lumineux montent autour de lui, puis une couronne d'éclats retombe lentement.
+   */
+  talisman(x, y, z) {
+    const mid = y + 1;
+    for (let i = 0; i < 90; i++) {
+      const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u), s = rnd(2, 7);
+      const gold = i % 3 === 0;
+      this.pool.spawn(x, mid, z, h * Math.cos(a) * s, u * s + 1.5, h * Math.sin(a) * s, rnd(0.9, 1.8), rnd(0.08, 0.16),
+        gold ? 1 : 0.25, gold ? 0.84 : 0.95, gold ? 0.25 : 0.4, 1, i % 4 === 0 ? SHAPE.GLOW : SHAPE.SQUARE, 3, 1.6, FLAG.FADE | FLAG.SHRINK);
+    }
+    const helix = (step) => {
+      for (let k = 0; k < 2; k++) {
+        const a = step * 0.55 + k * Math.PI, r = 1.1 - step * 0.02, yy = y + step * 0.11;
+        this.pool.spawn(x + Math.cos(a) * r, yy, z + Math.sin(a) * r, -Math.sin(a) * 0.6, 0.9, Math.cos(a) * 0.6, rnd(0.9, 1.3), 0.12,
+          k ? 1 : 0.3, k ? 0.86 : 1, k ? 0.3 : 0.45, 1, SHAPE.GLOW, 0, 0.5, FLAG.FADE | FLAG.SHRINK);
+      }
+    };
+    for (let step = 0; step < 32; step++) setTimeout(() => helix(step), step * 28);
+    setTimeout(() => {
+      for (let i = 0; i < 40; i++) {
+        const a = (i / 40) * Math.PI * 2;
+        this.pool.spawn(x + Math.cos(a) * 1.4, y + 3.6, z + Math.sin(a) * 1.4, Math.cos(a) * 0.4, rnd(-0.6, -0.2), Math.sin(a) * 0.4,
+          rnd(1.4, 2.2), rnd(0.07, 0.11), 1, rnd(0.8, 0.95), 0.35, 1, SHAPE.SQUARE, 0.8, 0.8, FLAG.FADE);
+      }
+    }, 900);
+  }
+
+  /** Corne d'appel : trois ondes de carrés pâles s'élargissent autour du joueur, au ras du sol. */
+  hornWave(x, y, z) {
+    for (let w = 0; w < 3; w++) {
+      setTimeout(() => {
+        for (let i = 0; i < 36; i++) {
+          const a = (i / 36) * Math.PI * 2, s = 6 + w * 1.5;
+          this.pool.spawn(x + Math.cos(a) * 0.6, y + 0.15 + w * 0.5, z + Math.sin(a) * 0.6, Math.cos(a) * s, 0.2, Math.sin(a) * s,
+            rnd(0.7, 0.9), 0.1, 0.95, 0.92, 0.8, 0.8, SHAPE.SQUARE, 0, 1.2, FLAG.FADE);
+        }
+      }, w * 220);
+    }
+  }
+
+  /** Mise à feu (briquet, charge ardente) : gerbe d'étincelles et petite bouffée de fumée. */
+  ignite(x, y, z) {
+    for (let i = 0; i < 14; i++) this.spark(x + 0.5, y + 1, z + 0.5, rnd(-2, 2), rnd(1, 3.5), rnd(-2, 2), rnd(0.3, 0.6), rnd(0.05, 0.09), 8);
+    for (let i = 0; i < 3; i++) this.smoke(x + 0.5 + rnd(-0.2, 0.2), y + 1.1, z + 0.5 + rnd(-0.2, 0.2), 0.35, 0.14, 0.9);
+  }
+
   /** Explosion : boule de fumée, éclair clair et gerbe d'étincelles. */
   explosion(x, y, z, power = 4) {
     const r = Math.min(4, 0.6 + power * 0.35);
@@ -467,6 +539,11 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('mob:hurt', (e) => particles.mobHurt(e.x, e.y + mobMid(e), e.z)),
     events.on('mob:death', (e) => particles.mobDeath(e.x, e.y + mobMid(e), e.z)),
     events.on('mob:breed', (e) => particles.hearts(e.x, e.y + mobMid(e) * 2 + 0.2, e.z)),
+    events.on('archeo:brush', (e) => particles.brushDust(e.x, e.y, e.z, e.num, e.nx, e.ny, e.nz)),
+    events.on('archeo:found', (e) => particles.archeoFound(e.x, e.y, e.z)),
+    events.on('talisman:use', (e) => particles.talisman(e.x, e.y, e.z)),
+    events.on('horn:blow', (e) => particles.hornWave(e.x, e.y, e.z)),
+    events.on('fire:charge', (e) => { if (Number.isFinite(e.x)) particles.ignite(e.x, e.y, e.z); }),
   ];
   return () => off.forEach((fn) => fn());
 }

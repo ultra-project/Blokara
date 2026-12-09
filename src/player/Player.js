@@ -12,7 +12,7 @@ import { collisionBoxes, selectionBoxes, placementFor, useBlock, blockBroken } f
 import { events } from '../events.js';
 import { Experience } from '../gameplay/xp.js';
 import { bedRespawnSpot } from '../gameplay/sleep.js';
-import { useItem } from '../gameplay/itemUse.js';
+import { useItem, DEATH_SAVERS } from '../gameplay/itemUse.js';
 import { updateDrawing } from '../gameplay/tir.js';
 import { drinkPotion, DRINK_TIME, speedFactor, jumpFactor, strengthBonus } from '../gameplay/potions.js';
 import { miningMultiplier, bonusDamage, ignoresWear, armorEnchantReduction, fortuneDrops, enchantLevel } from '../gameplay/enchanting.js';
@@ -1045,6 +1045,7 @@ export class Player {
   }
 
   die() {
+    if (DEATH_SAVERS.some((save) => save(this))) return; // talisman de survie
     if (this.vehicle) this.dismount();
     this.dead = true;
     this.sleeping = null;
