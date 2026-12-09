@@ -135,7 +135,7 @@ export function explosivePixel(v, face, px, py, g = 0.5) {
   if (v === 4) { // --- Bombe à sous-munitions
     if (side) {
       if (px === 7) return [[0.12, 0.13, 0.1], 1, 0];                                         // joint de la coquille
-      if ((px === 2 || px === 13 || px === 6 || px === 9) && py % 3 === 1) return [[0.5, 0.52, 0.42], 1, 0]; // rivets
+      if ((px === 1 || px === 14 || ((px === 6 || px === 9) && py >= 4 && py <= 10)) && py % 3 === 1 && py !== 13) return [[0.5, 0.52, 0.42], 1, 0]; // rivets
       if (py === 12 || py === 13) return [[0.82, 0.68, 0.12], 0.92 + 0.1 * g, 0];           // bande jaune
       if (py === 9 && ((px >= 2 && px <= 5) || (px >= 10 && px <= 13)) && px % 2 === 0) return [[0.08, 0.08, 0.07], 1, 0];
       if (h > 0.93) return [[0.44, 0.44, 0.43], 1, 0];                                       // peinture écaillée
@@ -309,7 +309,7 @@ export const EXPLOSIVE_GLSL = /* glsl */ `
     if (v == 4.0) {
       if (side) {
         if (px == 7.0) return vec4(0.12, 0.13, 0.1, 0.0);
-        if ((px == 2.0 || px == 13.0 || px == 6.0 || px == 9.0) && mod(py, 3.0) == 1.0) return vec4(0.5, 0.52, 0.42, 0.0);
+        if ((px == 1.0 || px == 14.0 || ((px == 6.0 || px == 9.0) && py >= 4.0 && py <= 10.0)) && mod(py, 3.0) == 1.0 && py != 13.0) return vec4(0.5, 0.52, 0.42, 0.0);
         if (py == 12.0 || py == 13.0) return vec4(vec3(0.82, 0.68, 0.12) * (0.92 + 0.1 * g), 0.0);
         if (py == 9.0 && ((px >= 2.0 && px <= 5.0) || (px >= 10.0 && px <= 13.0)) && mod(px, 2.0) == 0.0) return vec4(0.08, 0.08, 0.07, 0.0);
         if (h > 0.93) return vec4(0.44, 0.44, 0.43, 0.0);
