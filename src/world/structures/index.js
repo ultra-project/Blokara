@@ -1,11 +1,12 @@
 // Structures déterministes posées sur une grille de régions (cahier des charges §3.5) :
-// villages (surface), mines abandonnées et donjons (souterrain). Chaque structure peut chevaucher
+// villages, carrières et puits de mine (surface), mines abandonnées et donjons (souterrain). Chaque structure peut chevaucher
 // plusieurs chunks : son plan est calculé une fois par région (fonction pure de la seed, mis en
 // cache), et chaque chunk n'en écrit que la partie qui le concerne.
 import { CHUNK_SIZE as S } from '../constants.js';
 import { ChunkWriter } from './common.js';
 import { planVillage, VILLAGE_REGION } from './village.js';
 import { planMine, planDungeon, MINE_REGION, MINE_EXTENT, DUNGEON_REGION } from './underground.js';
+import { planQuarry, planShaft, QUARRY_REGION, QUARRY_EXTENT, SHAFT_REGION } from './quarries.js';
 
 /**
  * Butin souhaité des coffres de structure, par type (`loot` de chaque coffre). Ce module ne remplit
@@ -34,6 +35,16 @@ export const LOOT_TABLES = {
       { item: 'torche', count: [4, 12], weight: 10 },
     ],
   },
+  carriere: {
+    rolls: [3, 6],
+    entries: [
+      { item: 'pioche_pierre', count: [1, 1], weight: 10 }, { item: 'pioche_fer', count: [1, 1], weight: 3 },
+      { item: 'pelle_pierre', count: [1, 1], weight: 6 }, { item: 'torche', count: [4, 16], weight: 14 },
+      { item: 'charbon', count: [2, 8], weight: 12 }, { item: 'fer_brut', count: [1, 5], weight: 10 },
+      { item: 'cuivre_brut', count: [2, 7], weight: 8 }, { item: 'or_brut', count: [1, 3], weight: 3 },
+      { item: 'pain', count: [1, 3], weight: 12 }, { item: 'echelle', count: [2, 8], weight: 6 },
+    ],
+  },
   donjon: {
     rolls: [4, 8],
     entries: [
@@ -56,11 +67,17 @@ export const STRUCTURE_CHESTS = [];
 const recorded = new Set();
 
 const KINDS = [
-  // Ordre d'écriture : mines (creusées puis étayées), donjons, villages.
-  { name: 'mine', region: MINE_REGION, extent: MINE_EXTENT, plan: planMine },
+  // Ordre d'écriture : mines et puits de mine (creusés puis étayés), donjons, carrières, villages.
+  { name: 'mine', region: MINE_REGION, extent: MINE_EXTENT, plan: planMine, twoPass: true },
+  { name: 'puits', region: SHAFT_REGION, extent: MINE_EXTENT, plan: planShaft, twoPass: true },
   { name: 'donjon', region: DUNGEON_REGION, extent: 8, plan: planDungeon },
+  { name: 'carriere', region: QUARRY_REGION, extent: QUARRY_EXTENT, plan: planQuarry },
   { name: 'village', region: VILLAGE_REGION, extent: 64, plan: planVillage },
 ];
+
+// Structures de surface : leur zone `clear` (ou leur emprise) reste sans arbres. Leur emprise de
+// surface tient dans leur région, une seule région à consulter par point.
+const SURFACE_KINDS = KINDS.filter((k) => ['village', 'carriere', 'puits'].includes(k.name));
 
 export class Structures {
   constructor(gen) {
@@ -102,7 +119,7 @@ export class Structures {
       if (!plans.length) continue;
       const pieces = [];
       for (const p of plans) for (const piece of p.pieces) if (w.touches(piece.x0, piece.z0, piece.x1, piece.z1)) pieces.push(piece);
-      if (kind.name === 'mine') {
+      if (kind.twoPass) {
         // Toutes les galeries sont creusées avant d'être étayées : un croisement ne détruit pas un étai.
         for (const piece of pieces) piece.carve(w);
         for (const piece of pieces) piece.decorate(w);
@@ -133,11 +150,15 @@ export class Structures {
     return out;
   }
 
-  /** Les arbres évitent les villages (zone dégagée autour des bâtiments). */
+  /** Les arbres évitent les villages, les carrières et les chevalements (zones dégagées). */
   blocksTree(x, z, r) {
-    const kind = KINDS[2];
-    const p = this.plan(kind, Math.floor(x / kind.region), Math.floor(z / kind.region));
-    return !!p && x + r >= p.x0 && x - r <= p.x1 && z + r >= p.z0 && z - r <= p.z1;
+    for (const kind of SURFACE_KINDS) {
+      const p = this.plan(kind, Math.floor(x / kind.region), Math.floor(z / kind.region));
+      if (!p) continue;
+      const [x0, z0, x1, z1] = p.clear ?? [p.x0, p.z0, p.x1, p.z1];
+      if (x + r >= x0 && x - r <= x1 && z + r >= z0 && z - r <= z1) return true;
+    }
+    return false;
   }
 
   /** Structures dont l'emprise touche la boîte donnée (outils, tests) : { kind, cx, cz, ... }. */
