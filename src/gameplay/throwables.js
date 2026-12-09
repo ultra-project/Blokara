@@ -119,11 +119,13 @@ export class Throwables {
       const d2 = (q.x - p.x) ** 2 + (q.y + 0.9 - p.y) ** 2 + (q.z - p.z) ** 2;
       if (d2 < r2) {
         const k = 1 - Math.sqrt(d2) / SPLASH_RADIUS * 0.75;
-        pl.vitals.addEffect(e.type, Math.round((e.seconds ?? 0) * 0.75 * k), { amount: Math.max(1, Math.round((e.amount ?? 0) * k)) });
+        // Fiole sans effet (eau, bases) : elle mouille, et éteint le feu.
+        if (!e) pl.vitals.fire = 0;
+        else pl.vitals.addEffect(e.type, Math.round((e.seconds ?? 0) * 0.75 * k), { amount: Math.max(1, Math.round((e.amount ?? 0) * k)), level: e.level ?? 1 });
       }
     }
-    if (!p.lingering) for (const m of this.entities?.mobs ?? []) this.affectMob(m, p, r2);
-    if (p.lingering) {
+    if (!p.lingering && e) for (const m of this.entities?.mobs ?? []) this.affectMob(m, p, r2);
+    if (p.lingering && e) {
       this.clouds.push({ x: p.x, y: Math.floor(p.y) + 0.05, z: p.z, effect: e, color: p.color, age: 0, tick: 0, puff: 0 });
     }
     events.emit('potion:splash', { x: p.x, y: p.y, z: p.z, color: p.color, lingering: p.lingering });
@@ -135,8 +137,8 @@ export class Throwables {
     if (d2 >= r2) return;
     const t = p.effect.type;
     if (t === 'soin') m.hp = Math.min(m.maxHp, m.hp + (p.effect.amount ?? 4));
-    else if (t === 'poison') m.damage?.(Math.min(Math.max(0, m.hp - 1), 4));
-    // Les autres effets s'installent sur la créature (faiblesse du villageois zombie à guérir, rapidité…).
+    else if (t === 'poison') m.damage?.(Math.min(Math.max(0, m.hp - 1), 4 * (p.effect.level ?? 1)));
+    // Les autres effets s'installent sur la créature (faiblesse du villageois zombie à guérir, rapidité, blessure…).
     if (t !== 'soin' && t !== 'poison') m.applyEffect?.(p.effect, p.color ?? 0xffffff);
   }
 
@@ -183,7 +185,7 @@ export class Throwables {
         const pl = this.player, q = pl?.position;
         if (q && !pl.dead && pl.vitals && Math.hypot(q.x - c.x, q.z - c.z) < c.radius && Math.abs(q.y - c.y) < 2) {
           const e = c.effect;
-          pl.vitals.addEffect(e.type, Math.max(2, Math.round((e.seconds ?? 0) / 4)), { amount: Math.max(1, Math.round((e.amount ?? 0) / 4)) });
+          pl.vitals.addEffect(e.type, Math.max(2, Math.round((e.seconds ?? 0) / 4)), { amount: Math.max(1, Math.round((e.amount ?? 0) / 4)), level: e.level ?? 1 });
         }
         // Les créatures dans le nuage prennent aussi l'effet (faiblesse d'un villageois zombie à guérir…).
         if (c.effect.type !== 'soin' && c.effect.type !== 'poison') {

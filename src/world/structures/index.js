@@ -25,6 +25,8 @@ export const LOOT_TABLES = {
       { item: 'charge_vent', count: [2, 6], weight: 8 }, { item: 'lingot_cuivre', count: [2, 6], weight: 10 },
       { item: 'lingot_fer', count: [1, 3], weight: 6 }, { item: 'emeraude', count: [1, 4], weight: 6 },
       { item: 'cle_epreuves', count: [1, 1], weight: 3 }, { item: 'pomme_doree', count: [1, 1], weight: 2 },
+      { item: 'fiole_funeste_iv', count: [1, 1], weight: 1 }, { item: 'fiole_funeste_v', count: [1, 1], weight: 1 },
+      { item: 'potion_plume', count: [1, 1], weight: 2 }, { item: 'fleche_lenteur', count: [2, 6], weight: 3 },
       { item: 'motif_bourrasque', count: [1, 1], weight: 1 }, { item: 'ornement_vents', count: [1, 1], weight: 1 },
       { item: 'carte_epreuves', count: [1, 1], weight: 1 },
     ],

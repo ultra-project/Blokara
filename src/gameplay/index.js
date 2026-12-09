@@ -21,6 +21,7 @@ import './objets.js';
 import './attelage.js';
 import './commerce.js';                // échanges : villageois et marchand ambulant
 import './faune.js';                  // ocelot, têtard, poisson-globe, calmars
+import './potionEffects.js';           // potions du lot 10 : bourrasque, toile, gelée, vermine
 import './morts-vivants.js';          // sortie de terre, guérison, zombification, lépismes
 import './illageois.js';
 import './mannequin.js';            // mannequin d'armurier : armure exposée, poses

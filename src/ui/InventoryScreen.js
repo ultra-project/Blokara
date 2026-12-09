@@ -16,7 +16,7 @@ import { icon } from './icons.js';
 import { enchantBurstUI, offerRunes } from './enchantFX.js';
 import { enchantOffers, applyOffer, applyBook, bookCost, countBookshelves, describeEnchants, enchantLabel, isEnchantable } from '../gameplay/enchanting.js';
 import { INGREDIENTS, BREW_SECONDS, FUEL_BREWS, canBrew } from '../gameplay/potions.js';
-import { EFFECT_INFO } from '../gameplay/potions.js';
+import { EFFECT_INFO, ROMAN } from '../gameplay/potions.js';
 import { PAYMENTS as BEACON_PAYMENTS, POWERS as BEACON_POWERS, SECONDARY as BEACON_SECONDARY, MAX_LEVEL as BEACON_MAX, beaconRange, powersFor, chooseBeaconPowers } from '../gameplay/balise.js';
 import { takeFurnaceXp } from '../gameplay/BlockEntities.js';
 import { STATIONS, ANVIL_WEAR } from '../gameplay/stations.js';
@@ -684,10 +684,13 @@ export class InventoryScreen {
     name.textContent = itemName(s.id);
     const extra = [];
     if (s.ench) extra.push(describeEnchants(s, lang));
-    const effect = it?.potion?.effect;
+    const effect = it?.potion?.effect ?? it?.arrow?.effect;
     if (effect) {
-      const sec = effect.seconds ?? 0;
-      extra.push(effect.type === 'soin' ? 'Soin instantané' : `${EFFECT_INFO[effect.type]?.name ?? effect.type} ${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`);
+      // Flèche : un huitième de la durée de la potion (src/entity/EntityManager.js, arrowEffect).
+      const sec = it.arrow ? Math.max(3, Math.round((effect.seconds ?? 0) / 8)) : effect.seconds ?? 0;
+      const lv = ROMAN[effect.level ?? 1] ?? '';
+      const time = sec >= 3600 ? `${Math.floor(sec / 3600)}:${String(Math.floor(sec / 60) % 60).padStart(2, '0')}:00` : `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
+      extra.push(effect.type === 'soin' ? `Soin instantané${effect.amount > 8 ? ' II' : ''}` : effect.type === 'blessure' ? `Blessure instantanée${effect.amount > 6 ? ' II' : ''}` : `${EFFECT_INFO[effect.type]?.name ?? effect.type}${lv} ${time}`);
     }
     if (it?.capacity) extra.push(`eau ${it.capacity - (s.damage ?? 0)}/${it.capacity}`);
     if (it?.bundle) extra.push(`${Math.round(bundleWeight(s))}/${BUNDLE_CAPACITY}`);

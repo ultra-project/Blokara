@@ -27,12 +27,13 @@ export const TRIAL_MOBS = ['zombie', 'squelette', 'araignee', 'bourrasque', 'ara
 
 /** Récompenses du générateur des épreuves : [objet, min, max, poids]. */
 export const TRIAL_REWARDS = [['emeraude', 2, 4, 6], ['fleche', 4, 8, 5], ['pain', 1, 3, 4], ['pomme_doree', 1, 1, 1], ['lingot_fer', 1, 3, 4], ['charge_vent', 2, 4, 3]];
-export const TRIAL_REWARDS_FUNESTE = [['emeraude', 4, 8, 5], ['diamant', 1, 2, 3], ['pomme_doree', 1, 2, 2], ['lingot_or', 2, 4, 3], ['charge_vent', 4, 8, 3]];
+export const TRIAL_REWARDS_FUNESTE = [['emeraude', 4, 8, 5], ['diamant', 1, 2, 3], ['pomme_doree', 1, 2, 2], ['lingot_or', 2, 4, 3], ['charge_vent', 4, 8, 3], ['fiole_funeste', 1, 1, 1]];
 /** Butin des coffres-forts : [objet, min, max, poids]. */
 export const VAULT_LOOT = [['emeraude', 2, 6, 8], ['diamant', 1, 2, 3], ['lingot_or', 1, 4, 5], ['fleche', 6, 12, 5], ['bouclier', 1, 1, 2], ['arbalete', 1, 1, 2],
   ['coeur_pesant', 1, 1, 1], ['motif_bourrasque', 1, 1, 1], ['ornement_vents', 1, 1, 1], ['pomme_doree', 1, 1, 2], ['charge_vent', 3, 6, 4]];
 export const VAULT_LOOT_FUNESTE = [['diamant', 2, 4, 5], ['emeraude', 6, 12, 5], ['pomme_doree', 1, 2, 3], ['coeur_pesant', 1, 1, 2], ['bloc_emeraude', 1, 1, 1],
-  ['ornement_abimes', 1, 1, 2], ['tige_bourrasque', 2, 4, 3], ['masse', 1, 1, 1]];
+  ['ornement_abimes', 1, 1, 2], ['tige_bourrasque', 2, 4, 3], ['masse', 1, 1, 1],
+  ['fiole_funeste', 1, 1, 1], ['fiole_funeste_ii', 1, 1, 1], ['fiole_funeste_iii', 1, 1, 1]];
 
 const key = (num) => BLOCK_DEFS[num]?.key;
 const h = (x, y, z, s = 0) => (Math.imul(x, 73856093) ^ Math.imul(y, 19349663) ^ Math.imul(z, 83492791) ^ s) >>> 0;
@@ -156,8 +157,15 @@ function tickTrial(ctx, be, x, y, z, dt) {
     // Veille : l'épreuve commence dès qu'un joueur s'approche (en vue de survie).
     if (dist > TRIAL.range || player.creative) return;
     be.phase = 'actif';
-    be.funeste = !!night;
-    be.total = TRIAL.wave + (be.funeste ? TRIAL.waveFunesteBonus : 0);
+    // Présage funeste (fiole funeste bue) : l'épreuve est funeste même en plein jour, et plus longue à
+    // chaque niveau du présage ; le présage se dissipe en la déclenchant.
+    const omen = player.vitals?.effectLevel?.('presage') ?? 0;
+    be.funeste = !!night || omen > 0;
+    be.total = TRIAL.wave + (be.funeste ? TRIAL.waveFunesteBonus : 0) + Math.max(0, omen - 1);
+    if (omen) {
+      player.vitals.effects = player.vitals.effects.filter((e) => e.type !== 'presage');
+      events.emit('trial:omen', { x, y, z, level: omen });
+    }
     be.spawned = 0;
     be.timer = 1.2;
     setTrialState(world, x, y, z, 'actif', be.funeste);

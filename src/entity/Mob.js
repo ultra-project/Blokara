@@ -377,8 +377,15 @@ export class Mob {
   /** Effet d'une flèche (ou d'une fiole) sur la créature : soin immédiat, poison, régénération, rapidité, saut… */
   applyEffect(e, color = 0xffffff) {
     if (!e || this.dead) return;
-    if (e.type === 'soin') this.hp = Math.min(this.maxHp, this.hp + Math.max(1, Math.round((e.amount ?? 4) / 2)));
-    this.status = { type: e.type, ticks: Math.max(60, Math.round((e.seconds ?? 3) * 20 / 8)), color };
+    // Soin et blessure : les morts-vivants les vivent à l'envers (le soin les ronge, la blessure les répare).
+    const undead = !!(this.base.burns || this.base.undead);
+    let t = e.type;
+    if (undead && (t === 'soin' || t === 'blessure')) t = t === 'soin' ? 'blessure' : 'soin';
+    const amt = Math.max(1, Math.round((e.amount ?? (t === 'blessure' ? 6 : 4)) / 2));
+    if (t === 'soin') this.hp = Math.min(this.maxHp, this.hp + amt);
+    else if (t === 'blessure') { this.damage(amt * 2); events.emit('mob:blessure', { mob: this, x: this.position.x, y: this.position.y, z: this.position.z, h: this.spec.height }); }
+    if (t === 'soin' || t === 'blessure') { if (!this.status || this.status.ticks < 20) this.status = { type: t, ticks: 20, color, level: 1 }; return; }
+    this.status = { type: e.type, ticks: Math.max(60, Math.round((e.seconds ?? 3) * 20 / 8)), color, level: e.level ?? 1 };
   }
 
   /** Perception (toutes les 10 ticks) : lumière, soleil, cible. */
@@ -436,7 +443,8 @@ export class Mob {
     const valid = wants && pl && !pl.dead && pl.mode === 'survie';
     const dist = valid ? this.position.distanceTo(pl.position) : Infinity;
     const range = s.followRange ?? ctx.followRange;
-    if (!valid || dist > (t ? range + 5 : range)) {
+    const hidden = valid && !!pl.vitals?.hasEffect?.('invisibilite') && this.angryTicks <= 0;
+    if (!valid || dist > (t ? range + 5 : range) || (hidden && dist > 6)) {
       this.target = null;
       this.canSeeTarget = false;
       return;
@@ -450,7 +458,8 @@ export class Mob {
     if (s.neutral) { this.target = pl; return; }
     // L'araignée laisse le joueur tranquille en pleine lumière, sauf si on l'a frappée.
     if (s.dayNeutral && this.angryTicks <= 0 && this.brightness > 0.6) return;
-    if (dist < 12 || this.canSeeTarget) this.target = pl; // vu, ou flairé de près
+    // Joueur invisible (potion) : il faut presque le toucher pour le remarquer.
+    if (pl.vitals?.hasEffect?.('invisibilite') ? dist < 2.5 : (dist < 12 || this.canSeeTarget)) this.target = pl; // vu, ou flairé de près
   }
 
   /** La créature est provoquée : elle s'en prend à `attacker` pendant 30 s. */
@@ -670,7 +679,8 @@ export class Mob {
     const st = this.status;
     if (st) {
       st.ticks--;
-      if (st.type === 'poison' && st.ticks % 25 === 0 && this.hp > 1) this.damage(1);
+      if (st.type === 'poison' && st.ticks % Math.round(25 / (st.level ?? 1)) === 0 && this.hp > 1) this.damage(1);
+      if (st.type === 'deperissement' && st.ticks % 40 === 0) this.damage(1); // le dépérissement peut tuer
       if (st.type === 'regeneration' && st.ticks % 40 === 0) this.hp = Math.min(this.maxHp, this.hp + 1);
       if (st.ticks % 3 === 0) events.emit('mob:effect', { x: p.x, y: p.y, z: p.z, h: this.spec.height, w: this.spec.width, color: st.color, age: this.age });
       if (st.ticks <= 0) this.status = null;
@@ -706,7 +716,10 @@ export class Mob {
     b.gravityScale = 1;
     const stunned = this.hurtTime > INVULNERABLE - 0.25; // le recul prime juste après un coup
     let speed = m.speed;
-    if (this.status?.type === 'rapidite') speed *= 1.5;
+    const st = this.status;
+    if (st?.type === 'rapidite') speed *= 1 + 0.5 * (st.level ?? 1);
+    else if (st?.type === 'lenteur') speed *= Math.max(0.1, 1 - 0.15 * (st.level ?? 1));
+    else if (st?.type === 'carapace') speed *= 0.4;
     if (b.inLava && s.fireImmune && !s.lavaWalker) speed *= 0.5;
     else if (b.inWater) speed = s.amphibious ? Math.max(speed, speed > 0 ? s.swimSpeed : 0) : speed * 0.6;
 
@@ -875,6 +888,8 @@ export class Mob {
     }
     // Barde du cheval, cuirasse du loup (src/gameplay/bardes.js).
     if (this.barding || this.wolfArmor) amount = absorbMobArmor(this, amount);
+    // Carapace (potion du lot 10) : les coups ne portent plus qu'à 40 % (20 % renforcée).
+    if (this.status?.type === 'carapace') amount *= this.status.level > 1 ? 0.2 : 0.4;
     this.hp -= amount;
     this.hurtTime = INVULNERABLE;
     this.flash = critical ? 0.45 : 0.3;
@@ -965,7 +980,8 @@ export class Mob {
       model = this.model;
     }
     const g = model.group, b = this.body, s = this.base;
-    g.visible = !this.frozen;
+    // Invisibilité (potion) : seul le scintillement carré de l'effet trahit la créature.
+    g.visible = !this.frozen && this.status?.type !== 'invisibilite';
     if (this.frozen) return;
     g.position.lerpVectors(b.previous, b.position, alpha);
     g.rotation.set(0, this.yaw, 0);

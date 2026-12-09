@@ -28,6 +28,7 @@ import { keybinds } from '../input/keybinds.js';
 import { poleGrip, slideVelocity, hugPoint, POLE_REGRIP } from '../gameplay/rampes.js';
 
 // Valeurs du cahier des charges §7.5 (1 tick = 1/20 s).
+const PLUME_FALL = 2.4;            // vitesse de chute sous l'effet plume (blocs/s)
 const GRAVITY = 32;               // 0,08 bloc/tick²
 const AIR_DRAG_PER_TICK = 0.98;
 const JUMP_SPEED = 10.2;          // ≈ 1,25 bloc de saut avec cette intégration (voir tests/player.test.js)
@@ -516,6 +517,8 @@ export class Player {
       }
       // Lévitation (projectile du clapet) : on monte doucement, sans pouvoir redescendre.
       if (this.vitals.hasEffect('levitation')) this.velocity.y += (1.8 - this.velocity.y) * Math.min(1, dt * 6);
+      // Plume (lot 10) : on descend en planant, sans jamais se faire mal en tombant.
+      else if (this.vitals.hasEffect('plume') && !this.inLiquid && this.velocity.y < -PLUME_FALL) this.velocity.y = -PLUME_FALL;
     }
 
     const before = this.position.clone();
@@ -537,7 +540,7 @@ export class Player {
 
     // Dégâts de chute : 1 PV par bloc au-delà de 3 ; l'eau et le vol annulent.
     const dy = this.position.y - before.y;
-    if (this.flying || this.inLiquid || this.creative || this.pole) this.fallDistance = 0;
+    if (this.flying || this.inLiquid || this.creative || this.pole || this.vitals.hasEffect('plume')) this.fallDistance = 0;
     // Arrivée en bas de la rampe : le joueur lâche la barre et l'atterrissage a sa propre animation.
     if (this.pole && this.onGround) {
       const p = this.pole;

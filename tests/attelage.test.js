@@ -116,7 +116,7 @@ test('flèches à effets : sur le joueur, un huitième de la durée', () => {
   const { entities, player, effects } = makeManager();
   const arrow = { effect: { type: 'rapidite', seconds: 180 }, color: 0x7fd0ff };
   entities.arrowEffect(arrow, player, player.position);
-  assert.deepEqual(effects[0], { type: 'rapidite', seconds: 23, amount: undefined });
+  assert.deepEqual(effects[0], { type: 'rapidite', seconds: 23, amount: undefined, level: 1 });
 });
 
 test('étiquette : le nom est posé à la validation, la créature ne disparaît plus et le garde à la sauvegarde', () => {

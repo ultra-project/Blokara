@@ -4476,6 +4476,2448 @@
    }
   },
   {
+   "key": "potion_lenteur",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 90
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5a6a7e"
+   }
+  },
+  {
+   "key": "potion_lenteur_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 90
+    },
+    "thrown": "jetable",
+    "from": "potion_lenteur"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5a6a7e"
+   }
+  },
+  {
+   "key": "potion_lenteur_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 90
+    },
+    "thrown": "persistante",
+    "from": "potion_lenteur_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5a6a7e"
+   }
+  },
+  {
+   "key": "fleche_lenteur",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 90
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5a6a7e"
+   }
+  },
+  {
+   "key": "potion_lenteur_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 240
+    },
+    "variantOf": "potion_lenteur",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5a6a7e",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_lenteur_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 240
+    },
+    "thrown": "jetable",
+    "from": "potion_lenteur_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5a6a7e",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_lenteur_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 240
+    },
+    "thrown": "persistante",
+    "from": "potion_lenteur_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5a6a7e",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_lenteur_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 240
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5a6a7e",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_lenteur_iv",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 20,
+     "level": 4
+    },
+    "variantOf": "potion_lenteur",
+    "mod": "ii"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5a6a7e",
+    "badge": "IV"
+   }
+  },
+  {
+   "key": "potion_lenteur_iv_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 20,
+     "level": 4
+    },
+    "thrown": "jetable",
+    "from": "potion_lenteur_iv"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5a6a7e",
+    "badge": "IV"
+   }
+  },
+  {
+   "key": "potion_lenteur_iv_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 20,
+     "level": 4
+    },
+    "thrown": "persistante",
+    "from": "potion_lenteur_iv_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5a6a7e",
+    "badge": "IV"
+   }
+  },
+  {
+   "key": "fleche_lenteur_iv",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "lenteur",
+     "seconds": 20,
+     "level": 4
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5a6a7e",
+    "badge": "IV"
+   }
+  },
+  {
+   "key": "potion_blessure",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "blessure",
+     "amount": 6
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5e1418"
+   }
+  },
+  {
+   "key": "potion_blessure_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "blessure",
+     "amount": 6
+    },
+    "thrown": "jetable",
+    "from": "potion_blessure"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5e1418"
+   }
+  },
+  {
+   "key": "potion_blessure_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "blessure",
+     "amount": 6
+    },
+    "thrown": "persistante",
+    "from": "potion_blessure_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5e1418"
+   }
+  },
+  {
+   "key": "fleche_blessure",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "blessure",
+     "amount": 6
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5e1418"
+   }
+  },
+  {
+   "key": "potion_blessure_ii",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "blessure",
+     "amount": 12
+    },
+    "variantOf": "potion_blessure",
+    "mod": "ii"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5e1418",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_blessure_ii_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "blessure",
+     "amount": 12
+    },
+    "thrown": "jetable",
+    "from": "potion_blessure_ii"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5e1418",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_blessure_ii_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "blessure",
+     "amount": 12
+    },
+    "thrown": "persistante",
+    "from": "potion_blessure_ii_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5e1418",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "fleche_blessure_ii",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "blessure",
+     "amount": 12
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5e1418",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_invisibilite",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "invisibilite",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#c4cad8"
+   }
+  },
+  {
+   "key": "potion_invisibilite_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "invisibilite",
+     "seconds": 180
+    },
+    "thrown": "jetable",
+    "from": "potion_invisibilite"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#c4cad8"
+   }
+  },
+  {
+   "key": "potion_invisibilite_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "invisibilite",
+     "seconds": 180
+    },
+    "thrown": "persistante",
+    "from": "potion_invisibilite_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#c4cad8"
+   }
+  },
+  {
+   "key": "fleche_invisibilite",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "invisibilite",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#c4cad8"
+   }
+  },
+  {
+   "key": "potion_invisibilite_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "invisibilite",
+     "seconds": 480
+    },
+    "variantOf": "potion_invisibilite",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#c4cad8",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_invisibilite_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "invisibilite",
+     "seconds": 480
+    },
+    "thrown": "jetable",
+    "from": "potion_invisibilite_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#c4cad8",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_invisibilite_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "invisibilite",
+     "seconds": 480
+    },
+    "thrown": "persistante",
+    "from": "potion_invisibilite_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#c4cad8",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_invisibilite_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "invisibilite",
+     "seconds": 480
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#c4cad8",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_plume",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "plume",
+     "seconds": 90
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#efe6d2"
+   }
+  },
+  {
+   "key": "potion_plume_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "plume",
+     "seconds": 90
+    },
+    "thrown": "jetable",
+    "from": "potion_plume"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#efe6d2"
+   }
+  },
+  {
+   "key": "potion_plume_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "plume",
+     "seconds": 90
+    },
+    "thrown": "persistante",
+    "from": "potion_plume_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#efe6d2"
+   }
+  },
+  {
+   "key": "fleche_plume",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "plume",
+     "seconds": 90
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#efe6d2"
+   }
+  },
+  {
+   "key": "potion_plume_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "plume",
+     "seconds": 240
+    },
+    "variantOf": "potion_plume",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#efe6d2",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_plume_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "plume",
+     "seconds": 240
+    },
+    "thrown": "jetable",
+    "from": "potion_plume_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#efe6d2",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_plume_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "plume",
+     "seconds": 240
+    },
+    "thrown": "persistante",
+    "from": "potion_plume_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#efe6d2",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_plume_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "plume",
+     "seconds": 240
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#efe6d2",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_carapace",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 20
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#6e7a4a"
+   }
+  },
+  {
+   "key": "potion_carapace_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 20
+    },
+    "thrown": "jetable",
+    "from": "potion_carapace"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#6e7a4a"
+   }
+  },
+  {
+   "key": "potion_carapace_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 20
+    },
+    "thrown": "persistante",
+    "from": "potion_carapace_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#6e7a4a"
+   }
+  },
+  {
+   "key": "fleche_carapace",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 20
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#6e7a4a"
+   }
+  },
+  {
+   "key": "potion_carapace_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 40
+    },
+    "variantOf": "potion_carapace",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#6e7a4a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_carapace_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 40
+    },
+    "thrown": "jetable",
+    "from": "potion_carapace_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#6e7a4a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_carapace_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 40
+    },
+    "thrown": "persistante",
+    "from": "potion_carapace_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#6e7a4a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_carapace_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 40
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#6e7a4a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_carapace_ii",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 20,
+     "level": 2
+    },
+    "variantOf": "potion_carapace",
+    "mod": "ii"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#6e7a4a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_carapace_ii_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 20,
+     "level": 2
+    },
+    "thrown": "jetable",
+    "from": "potion_carapace_ii"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#6e7a4a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_carapace_ii_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 20,
+     "level": 2
+    },
+    "thrown": "persistante",
+    "from": "potion_carapace_ii_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#6e7a4a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "fleche_carapace_ii",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "carapace",
+     "seconds": 20,
+     "level": 2
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#6e7a4a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_deperissement",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "deperissement",
+     "seconds": 40
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#3e2c2a"
+   }
+  },
+  {
+   "key": "potion_deperissement_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "deperissement",
+     "seconds": 40
+    },
+    "thrown": "jetable",
+    "from": "potion_deperissement"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#3e2c2a"
+   }
+  },
+  {
+   "key": "potion_deperissement_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "deperissement",
+     "seconds": 40
+    },
+    "thrown": "persistante",
+    "from": "potion_deperissement_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#3e2c2a"
+   }
+  },
+  {
+   "key": "fleche_deperissement",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "deperissement",
+     "seconds": 40
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#3e2c2a"
+   }
+  },
+  {
+   "key": "potion_bourrasque",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "bourrasque",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#b4cce6"
+   }
+  },
+  {
+   "key": "potion_bourrasque_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "bourrasque",
+     "seconds": 180
+    },
+    "thrown": "jetable",
+    "from": "potion_bourrasque"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#b4cce6"
+   }
+  },
+  {
+   "key": "potion_bourrasque_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "bourrasque",
+     "seconds": 180
+    },
+    "thrown": "persistante",
+    "from": "potion_bourrasque_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#b4cce6"
+   }
+  },
+  {
+   "key": "fleche_bourrasque",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "bourrasque",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#b4cce6"
+   }
+  },
+  {
+   "key": "potion_toile",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "toile",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#cfcfc4"
+   }
+  },
+  {
+   "key": "potion_toile_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "toile",
+     "seconds": 180
+    },
+    "thrown": "jetable",
+    "from": "potion_toile"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#cfcfc4"
+   }
+  },
+  {
+   "key": "potion_toile_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "toile",
+     "seconds": 180
+    },
+    "thrown": "persistante",
+    "from": "potion_toile_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#cfcfc4"
+   }
+  },
+  {
+   "key": "fleche_toile",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "toile",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#cfcfc4"
+   }
+  },
+  {
+   "key": "potion_gelee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "gelee",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5aae46"
+   }
+  },
+  {
+   "key": "potion_gelee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "gelee",
+     "seconds": 180
+    },
+    "thrown": "jetable",
+    "from": "potion_gelee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5aae46"
+   }
+  },
+  {
+   "key": "potion_gelee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "gelee",
+     "seconds": 180
+    },
+    "thrown": "persistante",
+    "from": "potion_gelee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5aae46"
+   }
+  },
+  {
+   "key": "fleche_gelee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "gelee",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5aae46"
+   }
+  },
+  {
+   "key": "potion_vermine",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "vermine",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#8c8a78"
+   }
+  },
+  {
+   "key": "potion_vermine_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "vermine",
+     "seconds": 180
+    },
+    "thrown": "jetable",
+    "from": "potion_vermine"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#8c8a78"
+   }
+  },
+  {
+   "key": "potion_vermine_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "vermine",
+     "seconds": 180
+    },
+    "thrown": "persistante",
+    "from": "potion_vermine_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#8c8a78"
+   }
+  },
+  {
+   "key": "fleche_vermine",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "vermine",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#8c8a78"
+   }
+  },
+  {
+   "key": "potion_soin_ii",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "soin",
+     "amount": 16
+    },
+    "variantOf": "potion_soin",
+    "mod": "ii"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#f0455a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_soin_ii_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "soin",
+     "amount": 16
+    },
+    "thrown": "jetable",
+    "from": "potion_soin_ii"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#f0455a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_soin_ii_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "soin",
+     "amount": 16
+    },
+    "thrown": "persistante",
+    "from": "potion_soin_ii_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#f0455a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "fleche_soin_ii",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "soin",
+     "amount": 16
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#f0455a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_regeneration_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 120
+    },
+    "variantOf": "potion_regeneration",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#e07ab4",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_regeneration_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 120
+    },
+    "thrown": "jetable",
+    "from": "potion_regeneration_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#e07ab4",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_regeneration_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 120
+    },
+    "thrown": "persistante",
+    "from": "potion_regeneration_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#e07ab4",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_regeneration_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 120
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#e07ab4",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_regeneration_ii",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 22,
+     "level": 2
+    },
+    "variantOf": "potion_regeneration",
+    "mod": "ii"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#e07ab4",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_regeneration_ii_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 22,
+     "level": 2
+    },
+    "thrown": "jetable",
+    "from": "potion_regeneration_ii"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#e07ab4",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_regeneration_ii_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 22,
+     "level": 2
+    },
+    "thrown": "persistante",
+    "from": "potion_regeneration_ii_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#e07ab4",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "fleche_regeneration_ii",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 22,
+     "level": 2
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#e07ab4",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_rapidite_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 480
+    },
+    "variantOf": "potion_rapidite",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#7cc8f0",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_rapidite_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 480
+    },
+    "thrown": "jetable",
+    "from": "potion_rapidite_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#7cc8f0",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_rapidite_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 480
+    },
+    "thrown": "persistante",
+    "from": "potion_rapidite_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#7cc8f0",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_rapidite_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 480
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#7cc8f0",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_rapidite_ii",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 90,
+     "level": 2
+    },
+    "variantOf": "potion_rapidite",
+    "mod": "ii"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#7cc8f0",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_rapidite_ii_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 90,
+     "level": 2
+    },
+    "thrown": "jetable",
+    "from": "potion_rapidite_ii"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#7cc8f0",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_rapidite_ii_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 90,
+     "level": 2
+    },
+    "thrown": "persistante",
+    "from": "potion_rapidite_ii_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#7cc8f0",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "fleche_rapidite_ii",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 90,
+     "level": 2
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#7cc8f0",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_force_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "force",
+     "seconds": 480
+    },
+    "variantOf": "potion_force",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#a8323a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_force_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "force",
+     "seconds": 480
+    },
+    "thrown": "jetable",
+    "from": "potion_force_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#a8323a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_force_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "force",
+     "seconds": 480
+    },
+    "thrown": "persistante",
+    "from": "potion_force_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#a8323a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_force_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "force",
+     "seconds": 480
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#a8323a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_force_ii",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "force",
+     "seconds": 90,
+     "level": 2
+    },
+    "variantOf": "potion_force",
+    "mod": "ii"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#a8323a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_force_ii_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "force",
+     "seconds": 90,
+     "level": 2
+    },
+    "thrown": "jetable",
+    "from": "potion_force_ii"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#a8323a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_force_ii_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "force",
+     "seconds": 90,
+     "level": 2
+    },
+    "thrown": "persistante",
+    "from": "potion_force_ii_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#a8323a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "fleche_force_ii",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "force",
+     "seconds": 90,
+     "level": 2
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#a8323a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_saut_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "saut",
+     "seconds": 480
+    },
+    "variantOf": "potion_saut",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5ae07a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_saut_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "saut",
+     "seconds": 480
+    },
+    "thrown": "jetable",
+    "from": "potion_saut_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5ae07a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_saut_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "saut",
+     "seconds": 480
+    },
+    "thrown": "persistante",
+    "from": "potion_saut_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5ae07a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_saut_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "saut",
+     "seconds": 480
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5ae07a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_saut_ii",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "saut",
+     "seconds": 90,
+     "level": 2
+    },
+    "variantOf": "potion_saut",
+    "mod": "ii"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5ae07a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_saut_ii_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "saut",
+     "seconds": 90,
+     "level": 2
+    },
+    "thrown": "jetable",
+    "from": "potion_saut_ii"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5ae07a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_saut_ii_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "saut",
+     "seconds": 90,
+     "level": 2
+    },
+    "thrown": "persistante",
+    "from": "potion_saut_ii_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5ae07a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "fleche_saut_ii",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "saut",
+     "seconds": 90,
+     "level": 2
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5ae07a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_poison_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "poison",
+     "seconds": 120
+    },
+    "variantOf": "potion_poison",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5a8a2a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_poison_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "poison",
+     "seconds": 120
+    },
+    "thrown": "jetable",
+    "from": "potion_poison_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5a8a2a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_poison_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "poison",
+     "seconds": 120
+    },
+    "thrown": "persistante",
+    "from": "potion_poison_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5a8a2a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_poison_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "poison",
+     "seconds": 120
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5a8a2a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_poison_ii",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "poison",
+     "seconds": 21,
+     "level": 2
+    },
+    "variantOf": "potion_poison",
+    "mod": "ii"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5a8a2a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_poison_ii_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "poison",
+     "seconds": 21,
+     "level": 2
+    },
+    "thrown": "jetable",
+    "from": "potion_poison_ii"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5a8a2a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_poison_ii_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "poison",
+     "seconds": 21,
+     "level": 2
+    },
+    "thrown": "persistante",
+    "from": "potion_poison_ii_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5a8a2a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "fleche_poison_ii",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "poison",
+     "seconds": 21,
+     "level": 2
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5a8a2a",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "potion_faiblesse_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "faiblesse",
+     "seconds": 240
+    },
+    "variantOf": "potion_faiblesse",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#4a4e4a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_faiblesse_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "faiblesse",
+     "seconds": 240
+    },
+    "thrown": "jetable",
+    "from": "potion_faiblesse_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#4a4e4a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_faiblesse_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "faiblesse",
+     "seconds": 240
+    },
+    "thrown": "persistante",
+    "from": "potion_faiblesse_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#4a4e4a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_faiblesse_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "faiblesse",
+     "seconds": 240
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#4a4e4a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_resistance_feu_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "resistance_feu",
+     "seconds": 480
+    },
+    "variantOf": "potion_resistance_feu",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#f0a03a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_resistance_feu_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "resistance_feu",
+     "seconds": 480
+    },
+    "thrown": "jetable",
+    "from": "potion_resistance_feu_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#f0a03a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_resistance_feu_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "resistance_feu",
+     "seconds": 480
+    },
+    "thrown": "persistante",
+    "from": "potion_resistance_feu_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#f0a03a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_resistance_feu_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "resistance_feu",
+     "seconds": 480
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#f0a03a",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_respiration_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "respiration",
+     "seconds": 480
+    },
+    "variantOf": "potion_respiration",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#3a8ad8",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_respiration_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "respiration",
+     "seconds": 480
+    },
+    "thrown": "jetable",
+    "from": "potion_respiration_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#3a8ad8",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_respiration_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "respiration",
+     "seconds": 480
+    },
+    "thrown": "persistante",
+    "from": "potion_respiration_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#3a8ad8",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_respiration_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "respiration",
+     "seconds": 480
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#3a8ad8",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_vision_nocturne_prolongee",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "vision_nocturne",
+     "seconds": 480
+    },
+    "variantOf": "potion_vision_nocturne",
+    "mod": "prolongee"
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#2a3ab0",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_vision_nocturne_prolongee_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "vision_nocturne",
+     "seconds": 480
+    },
+    "thrown": "jetable",
+    "from": "potion_vision_nocturne_prolongee"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#2a3ab0",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_vision_nocturne_prolongee_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "vision_nocturne",
+     "seconds": 480
+    },
+    "thrown": "persistante",
+    "from": "potion_vision_nocturne_prolongee_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#2a3ab0",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "fleche_vision_nocturne_prolongee",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "vision_nocturne",
+     "seconds": 480
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#2a3ab0",
+    "badge": "prolongee"
+   }
+  },
+  {
+   "key": "potion_fade",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#5a74c8"
+   }
+  },
+  {
+   "key": "potion_trouble",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#6a6ab8"
+   }
+  },
+  {
+   "key": "fiole_eau_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true,
+    "thrown": "jetable",
+    "from": "fiole_eau"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#3a6ee8"
+   }
+  },
+  {
+   "key": "fiole_eau_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true,
+    "thrown": "persistante",
+    "from": "fiole_eau_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#3a6ee8"
+   }
+  },
+  {
+   "key": "potion_etrange_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true,
+    "thrown": "jetable",
+    "from": "potion_etrange"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#4a62c8"
+   }
+  },
+  {
+   "key": "potion_etrange_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true,
+    "thrown": "persistante",
+    "from": "potion_etrange_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#4a62c8"
+   }
+  },
+  {
+   "key": "potion_fade_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true,
+    "thrown": "jetable",
+    "from": "potion_fade"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#5a74c8"
+   }
+  },
+  {
+   "key": "potion_fade_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true,
+    "thrown": "persistante",
+    "from": "potion_fade_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#5a74c8"
+   }
+  },
+  {
+   "key": "potion_trouble_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true,
+    "thrown": "jetable",
+    "from": "potion_trouble"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#6a6ab8"
+   }
+  },
+  {
+   "key": "potion_trouble_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "base": true,
+    "thrown": "persistante",
+    "from": "potion_trouble_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#6a6ab8"
+   }
+  },
+  {
+   "key": "fiole_funeste",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "presage",
+     "seconds": 6000,
+     "level": 1
+    }
+   },
+   "icon": {
+    "shape": "fiole_funeste",
+    "color": "#2a3a3a",
+    "spots": "#5fd0b8"
+   }
+  },
+  {
+   "key": "fiole_funeste_ii",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "presage",
+     "seconds": 6000,
+     "level": 2
+    }
+   },
+   "icon": {
+    "shape": "fiole_funeste",
+    "color": "#2a3a3a",
+    "spots": "#5fd0b8",
+    "badge": "II"
+   }
+  },
+  {
+   "key": "fiole_funeste_iii",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "presage",
+     "seconds": 6000,
+     "level": 3
+    }
+   },
+   "icon": {
+    "shape": "fiole_funeste",
+    "color": "#2a3a3a",
+    "spots": "#5fd0b8",
+    "badge": "III"
+   }
+  },
+  {
+   "key": "fiole_funeste_iv",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "presage",
+     "seconds": 6000,
+     "level": 4
+    }
+   },
+   "icon": {
+    "shape": "fiole_funeste",
+    "color": "#2a3a3a",
+    "spots": "#5fd0b8",
+    "badge": "IV"
+   }
+  },
+  {
+   "key": "fiole_funeste_v",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "presage",
+     "seconds": 6000,
+     "level": 5
+    }
+   },
+   "icon": {
+    "shape": "fiole_funeste",
+    "color": "#2a3a3a",
+    "spots": "#5fd0b8",
+    "badge": "V"
+   }
+  },
+  {
+   "key": "poudre_lumineuse",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "powder",
+    "color": "#f2cf5a"
+   }
+  },
+  {
    "key": "coquille_nautile",
    "kind": "material",
    "stack": 64,

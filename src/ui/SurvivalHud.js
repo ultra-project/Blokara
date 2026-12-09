@@ -1,6 +1,6 @@
 // HUD de la survie approfondie : barre d'expérience et niveau (au-dessus de la barre des blocs),
 // effets actifs (potions, poison, repos) en haut à gauche, fondu au noir du sommeil.
-import { EFFECT_INFO } from '../gameplay/potions.js';
+import { EFFECT_INFO, ROMAN } from '../gameplay/potions.js';
 
 export class SurvivalHud {
   constructor(player, sleep) {
@@ -40,7 +40,8 @@ export class SurvivalHud {
       this.effectsEl.innerHTML = list.map((e) => {
         const info = EFFECT_INFO[e.type];
         const s = Math.ceil(e.seconds);
-        return `<div class="effect" style="--c:${info.color}"><i></i><span>${info.name}${(e.level ?? 1) > 1 ? ' II' : ''}</span><b>${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}</b></div>`;
+        const time = s >= 3600 ? `${Math.floor(s / 3600)}:${String(Math.floor(s / 60) % 60).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}` : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+        return `<div class="effect" style="--c:${info.color}"><i></i><span>${info.name}${ROMAN[e.level ?? 1] ?? ''}</span><b>${time}</b></div>`;
       }).join('');
     }
     const fade = this.sleep?.fade ?? 0;

@@ -3,7 +3,7 @@
 import { smeltResult, fuelValue, SMELT_SECONDS } from './crafting.js';
 import { maxStack, getItem } from '../items/items.js';
 import { BLOCK_DEFS, BLOCK_COUNT, withState } from '../world/blocks.js';
-import { newBrewingStand, tickBrewingStand } from './potions.js';
+import { newBrewingStand, tickBrewingStand, BREWED } from './potions.js';
 import { SMELT_XP } from './xp.js';
 import { events } from '../events.js';
 
@@ -134,7 +134,7 @@ export class BlockEntities {
         const done = tickBrewingStand(be, dt);
         if (done || be.brew > 0) {
           const [x, y, z] = k.split(',').map(Number);
-          if (done) events.emit('brew:done', { x, y, z });
+          if (done) events.emit('brew:done', { x, y, z, ...(BREWED.get(be) ?? {}) });
           else {
             const b = (BUBBLE.get(be) ?? 0) + dt;
             BUBBLE.set(be, b > 0.6 ? 0 : b);
