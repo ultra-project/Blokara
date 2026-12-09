@@ -1,21 +1,17 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L79"
+community: "world.test.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/worldtestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-release()_2]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[shadedCube()_1]] - `calls` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

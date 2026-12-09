@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "Mob.js"
-location: "L301"
+community: "surroundings.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/surroundingsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SulfurGoal]] - `method` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

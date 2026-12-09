@@ -8,7 +8,7 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[dot-constructor()_121]] - code - src/items/icons.js
+- [[dot-constructor()_126]] - code - src/items/icons.js
 - [[dot-disc()]] - code - src/items/icons.js
 - [[dot-has()]] - code - src/items/icons.js
 - [[dot-line()]] - code - src/items/icons.js
@@ -37,15 +37,13 @@ SORT file.name ASC
 ## Connections to other communities
 - 18 edges to [[_COMMUNITY_itemsicons.js]]
 - 3 edges to [[_COMMUNITY_flowerSprites.js]]
-- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_World.js]]
 - 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_blocs.test.js]]
-- 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_events.js]]
 
 ## Top bridge nodes
-- [[spritePixels()]] - degree 29, connects to 8 communities
+- [[spritePixels()]] - degree 29, connects to 6 communities
 - [[drawVegetation()]] - degree 14, connects to 2 communities
 - [[cropSprite()]] - degree 11, connects to 1 community
 - [[Px]] - degree 8, connects to 1 community

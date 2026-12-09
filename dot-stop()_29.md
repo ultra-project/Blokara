@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "merveilles.js"
-location: "L249"
+community: "findGround"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/findGround
 ---
 
 # .stop()
 
 ## Connections
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[WanderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/findGround

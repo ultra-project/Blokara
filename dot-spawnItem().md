@@ -22,6 +22,6 @@ tags:
 - [[dot-restore()_6]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[ItemEntity]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

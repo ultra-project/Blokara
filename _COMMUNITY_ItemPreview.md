@@ -8,12 +8,12 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-clear()_1]] - code - src/ui/ItemPreview.js
-- [[dot-constructor()_37]] - code - src/ui/ItemPreview.js
+- [[dot-clear()]] - code - src/ui/ItemPreview.js
+- [[dot-constructor()_22]] - code - src/ui/ItemPreview.js
 - [[dot-hide()]] - code - src/ui/ItemPreview.js
 - [[dot-init()]] - code - src/ui/ItemPreview.js
 - [[dot-loop()]] - code - src/ui/ItemPreview.js
-- [[dot-place()]] - code - src/ui/ItemPreview.js
+- [[dot-place()_1]] - code - src/ui/ItemPreview.js
 - [[dot-prepare()]] - code - src/ui/ItemPreview.js
 - [[dot-setObject()]] - code - src/ui/ItemPreview.js
 - [[dot-show()]] - code - src/ui/ItemPreview.js
@@ -27,16 +27,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 5 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_ItemEntity.js]]
+- 4 edges to [[_COMMUNITY_items.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_ChestAnimations]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[ItemPreview]] - degree 13, connects to 4 communities
 - [[dot-prepare()]] - degree 5, connects to 2 communities
 - [[dot-setObject()]] - degree 5, connects to 2 communities
-- [[dot-clear()_1]] - degree 4, connects to 2 communities
+- [[dot-clear()]] - degree 4, connects to 2 communities
 - [[dot-show()]] - degree 7, connects to 1 community

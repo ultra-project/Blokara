@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 23
 ---
 
 # .lightAt
 
-**Members:** 25 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[dot-blockBreak()]] - code - src/render/particles.js
@@ -23,11 +23,9 @@ members: 25
 - [[dot-fangRise()]] - code - src/render/particles.js
 - [[dot-gustHop()]] - code - src/render/particles.js
 - [[dot-hydrate()]] - code - src/render/particles.js
-- [[dot-itemArc()]] - code - src/render/particles.js
-- [[dot-itemColor()]] - code - src/render/particles.js
 - [[dot-jellyAbsorb()]] - code - src/render/particles.js
 - [[dot-lepismeOut()]] - code - src/render/particles.js
-- [[dot-lightAt()_2]] - code - src/render/particles.js
+- [[dot-lightAt()_3]] - code - src/render/particles.js
 - [[dot-mobDeath()]] - code - src/render/particles.js
 - [[dot-mobHurt()]] - code - src/render/particles.js
 - [[dot-oarSplash()]] - code - src/render/particles.js
@@ -42,14 +40,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 65 edges to [[_COMMUNITY_ParticleSystem]]
+- 61 edges to [[_COMMUNITY_ParticleSystem]]
 - 1 edge to [[_COMMUNITY_dot-emitAmbient]]
+- 1 edge to [[_COMMUNITY_dot-itemArc]]
 - 1 edge to [[_COMMUNITY_dot-jelly]]
-- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[dot-lightAt()_2]] - degree 23, connects to 3 communities
-- [[dot-itemColor()]] - degree 3, connects to 2 communities
+- [[dot-lightAt()_3]] - degree 23, connects to 4 communities
 - [[dot-chip()]] - degree 9, connects to 1 community
 - [[dot-blockBreak()]] - degree 6, connects to 1 community
 - [[dot-emerge()]] - degree 5, connects to 1 community
+- [[dot-emerging()]] - degree 5, connects to 1 community

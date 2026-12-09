@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "particles.js"
-location: "L31"
+community: "commands.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/commandsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[dot-close()_8]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/commandsjs

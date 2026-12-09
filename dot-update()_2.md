@@ -1,18 +1,22 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "obtention.test.js"
-location: "L135"
+community: "leashes.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/leashesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-put()]] - `calls` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[collarPoint()]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[holderPoint()]] - `calls` [EXTRACTED]
+- [[ropePoints()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/leashesjs

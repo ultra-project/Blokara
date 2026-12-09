@@ -1,23 +1,23 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "Menus.js"
+community: "Sheet"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/Sheet
 ---
 
 # Sheet
 
 ## Connections
-- [[dot-close()_4]] - `method` [EXTRACTED]
+- [[dot-close()_1]] - `method` [EXTRACTED]
 - [[dot-confirm()]] - `method` [EXTRACTED]
-- [[dot-constructor()_78]] - `method` [EXTRACTED]
-- [[dot-isOpen()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_36]] - `method` [EXTRACTED]
+- [[dot-isOpen()_1]] - `method` [EXTRACTED]
 - [[dot-show()_1]] - `method` [EXTRACTED]
 - [[Menus.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/Sheet

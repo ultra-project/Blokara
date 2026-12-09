@@ -8,7 +8,7 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[dot-constructor()_27]] - code - src/audio/surroundings.js
+- [[dot-constructor()_15]] - code - src/audio/surroundings.js
 - [[dot-scan()]] - code - src/audio/surroundings.js
 - [[dot-update()_1]] - code - src/audio/surroundings.js
 - [[dot-updateContext()]] - code - src/audio/surroundings.js
@@ -31,10 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_audio.test.js]]
-- 3 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_audioindex.js]]
+- 3 edges to [[_COMMUNITY_fire.test.js]]
+- 2 edges to [[_COMMUNITY_audio.test.js]]
 
 ## Top bridge nodes
-- [[surroundings.js]] - degree 12, connects to 2 communities
-- [[Surroundings]] - degree 9, connects to 2 communities
+- [[surroundings.js]] - degree 12, connects to 3 communities
+- [[Surroundings]] - degree 9, connects to 3 communities
 - [[buildKindTable()]] - degree 3, connects to 1 community

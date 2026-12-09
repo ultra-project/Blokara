@@ -1,17 +1,23 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "FollowPartnerGoal"
-location: "L892"
+community: "workbenchAnimations.js"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowPartnerGoal
+  - community/workbenchAnimationsjs
 ---
 
 # .start()
 
 ## Connections
-- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-near()_2]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[hammerFrame()]] - `calls` [EXTRACTED]
+- [[timeline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

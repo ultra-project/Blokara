@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "Mob.js"
-location: "L119"
+community: "ai.js"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LaserGoal]] - `method` [EXTRACTED]
+- [[LurkGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/aijs

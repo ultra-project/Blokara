@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "Mob.js"
-location: "L916"
+community: "leashes.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/leashesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PaperGoal]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/leashesjs

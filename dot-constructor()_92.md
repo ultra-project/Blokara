@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "blockIndex"
-location: "L102"
+community: "findGround"
+location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/findGround
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `calls` [EXTRACTED]
-- [[Structures]] - `calls` [EXTRACTED]
-- [[TerrainGenerator]] - `method` [EXTRACTED]
+- [[SeekShadeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/findGround

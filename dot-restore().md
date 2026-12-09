@@ -12,7 +12,7 @@ tags:
 # .restore()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[dot-reset()_1]] - `calls` [EXTRACTED]
 - [[dot-restore()_2]] - `calls` [INFERRED]
 - [[Experience]] - `method` [EXTRACTED]
 - [[pointsToNext()]] - `calls` [EXTRACTED]

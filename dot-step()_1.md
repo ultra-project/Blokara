@@ -1,17 +1,26 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Tutorial"
-location: "L113"
+community: ".step"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/step
 ---
 
 # .step()
 
 ## Connections
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-applyInput()]] - `calls` [EXTRACTED]
+- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
+- [[dot-ride()]] - `calls` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[dot-updateActions()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
+- [[dot-updateTarget()]] - `calls` [EXTRACTED]
+- [[dot-updateVitals()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/step

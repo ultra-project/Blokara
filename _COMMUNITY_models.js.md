@@ -17,7 +17,7 @@ members: 43
 - [[CHICKEN_PAL]] - code - src/entity/models.js
 - [[DEFS]] - code - src/entity/models.js
 - [[DUCK_PLUMES]] - code - src/entity/models.js
-- [[FACES_1]] - code - src/entity/models.js
+- [[FACES]] - code - src/entity/models.js
 - [[FROG_SKINS]] - code - src/entity/models.js
 - [[HORSE_COATS]] - code - src/entity/models.js
 - [[LLAMA_COATS]] - code - src/entity/models.js
@@ -44,7 +44,7 @@ members: 43
 - [[fishEye()]] - code - src/entity/models.js
 - [[fishModel()]] - code - src/entity/models.js
 - [[grand_veilleur()]] - code - src/entity/models.js
-- [[hash()_1]] - code - src/entity/models.js
+- [[hash()_2]] - code - src/entity/models.js
 - [[models.js]] - code - src/entity/models.js
 - [[poisson_globe()]] - code - src/entity/models.js
 - [[poisson_tropical()]] - code - src/entity/models.js
@@ -65,25 +65,24 @@ SORT file.name ASC
 - 26 edges to [[_COMMUNITY_mul]]
 - 19 edges to [[_COMMUNITY_headPainter]]
 - 18 edges to [[_COMMUNITY_mix]]
+- 16 edges to [[_COMMUNITY_items.js]]
 - 13 edges to [[_COMMUNITY_glow]]
-- 11 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_EntityManager.js]]
 - 3 edges to [[_COMMUNITY_Atlas]]
-- 3 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 2 edges to [[_COMMUNITY_Arrow.js]]
-- 2 edges to [[_COMMUNITY_merveilles.js]]
+- 3 edges to [[_COMMUNITY_ItemEntity.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_blockReader.js]]
 - 1 edge to [[_COMMUNITY_Blokara]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_Vehicle.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_portalOpening.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_offline.js]]
-- 1 edge to [[_COMMUNITY_creatures-lot6d.test.js]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_Vehicle.js]]
+- 1 edge to [[_COMMUNITY_merveilles.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 217, connects to 20 communities
+- [[models.js]] - degree 217, connects to 19 communities
 - [[dragonModel()]] - degree 11, connects to 5 communities
 - [[cochonLaineux()]] - degree 5, connects to 3 communities
 - [[poisson_globe()]] - degree 5, connects to 3 communities

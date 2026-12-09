@@ -12,11 +12,11 @@ tags:
 # Chat
 
 ## Connections
-- [[dot-close()_9]] - `method` [EXTRACTED]
-- [[dot-constructor()_109]] - `method` [EXTRACTED]
+- [[dot-close()_8]] - `method` [EXTRACTED]
+- [[dot-constructor()_117]] - `method` [EXTRACTED]
 - [[dot-isOpen()_8]] - `method` [EXTRACTED]
 - [[dot-onClose()_5]] - `method` [EXTRACTED]
-- [[dot-open()_9]] - `method` [EXTRACTED]
+- [[dot-open()_8]] - `method` [EXTRACTED]
 - [[dot-print()]] - `method` [EXTRACTED]
 - [[dot-submit()]] - `method` [EXTRACTED]
 - [[Chat.js]] - `contains` [EXTRACTED]

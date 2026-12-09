@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "WorkerPool"
-location: "L3"
+community: "audio/index.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkerPool
+  - community/audio/indexjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onResult()]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkerPool
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

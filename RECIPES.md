@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "EntityManager.js"
+community: "crafting.js"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/craftingjs
 ---
 
 # RECIPES
@@ -22,4 +22,4 @@ tags:
 - [[recipeBook.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

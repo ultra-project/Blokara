@@ -1,25 +1,44 @@
 ---
 type: community
-members: 41
+members: 63
 ---
 
 # crafting.js
 
-**Members:** 41 nodes
+**Members:** 63 nodes
 
 ## Members
-- [[BLOCK_STYLE]] - code - src/world/blocks.js
-- [[NEW]] - code - tests/deco.test.js
-- [[TIER_LEVEL_1]] - code - src/gameplay/crafting.js
+- [[dot-constructor()_37]] - code - src/gameplay/BlockEntities.js
+- [[dot-ensure()]] - code - src/gameplay/BlockEntities.js
+- [[dot-get()_2]] - code - src/gameplay/BlockEntities.js
+- [[dot-key()]] - code - src/gameplay/BlockEntities.js
+- [[dot-remove()]] - code - src/gameplay/BlockEntities.js
+- [[dot-restore()_1]] - code - src/gameplay/BlockEntities.js
+- [[dot-serialize()_4]] - code - src/gameplay/BlockEntities.js
+- [[dot-tick()_19]] - code - src/gameplay/BlockEntities.js
+- [[BlockEntities]] - code - src/gameplay/BlockEntities.js
+- [[BlockEntities.js]] - code - src/gameplay/BlockEntities.js
+- [[CONTAINER_KEYS]] - code - src/gameplay/BlockEntities.js
+- [[CONTAINER_SIZE]] - code - src/gameplay/BlockEntities.js
+- [[FURNACE_KINDS]] - code - src/gameplay/BlockEntities.js
+- [[RECIPES]] - code - src/gameplay/crafting.js
+- [[SHARED]] - code - src/gameplay/BlockEntities.js
+- [[SMELT_SECONDS]] - code - src/gameplay/crafting.js
+- [[SMELT_XP]] - code - src/gameplay/xp.js
+- [[TIER_LEVEL]] - code - src/gameplay/crafting.js
 - [[blockDrops()]] - code - src/gameplay/crafting.js
 - [[breakTime()]] - code - src/gameplay/crafting.js
 - [[canHarvest()]] - code - src/gameplay/crafting.js
 - [[crafting.js]] - code - src/gameplay/crafting.js
-- [[deco.test.js]] - code - tests/deco.test.js
-- [[findRecipe()]] - code - src/gameplay/crafting.js
-- [[loot]] - code - src/gameplay/crafting.js
-- [[matches()]] - code - src/gameplay/crafting.js
-- [[shapedMatch()]] - code - src/gameplay/crafting.js
+- [[fuelValue()]] - code - src/gameplay/crafting.js
+- [[g3()_1]] - code - tests/gameplay.test.js
+- [[gameplay.test.js]] - code - tests/gameplay.test.js
+- [[harvestDrops()]] - code - src/gameplay/crafting.js
+- [[insertSlots()]] - code - src/gameplay/voltite-machines.js
+- [[loot_1]] - code - src/gameplay/crafting.js
+- [[newBrewingStand()]] - code - src/gameplay/potions.js
+- [[set()]] - code - tests/gameplay.test.js
+- [[setMode()]] - code - tests/gameplay.test.js
 - [[src_data_loot]] - concept
 - [[src_data_loot_blocs]] - concept
 - [[src_data_loot_construction]] - concept
@@ -48,6 +67,9 @@ members: 41
 - [[src_data_recipes_transport]] - concept
 - [[src_data_recipes_vegetation]] - concept
 - [[src_data_recipes_voltite]] - concept
+- [[syncFurnaceLit()]] - code - src/gameplay/BlockEntities.js
+- [[tickFurnace()]] - code - src/gameplay/BlockEntities.js
+- [[ticks()]] - code - tests/gameplay.test.js
 - [[trim()]] - code - src/gameplay/crafting.js
 
 ## Live Query (requires Dataview plugin)
@@ -58,33 +80,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_BLOCK]]
-- 19 edges to [[_COMMUNITY_Player.js]]
-- 10 edges to [[_COMMUNITY_getItem]]
-- 10 edges to [[_COMMUNITY_EntityManager.js]]
-- 8 edges to [[_COMMUNITY_obtention.test.js]]
-- 8 edges to [[_COMMUNITY_withState]]
-- 8 edges to [[_COMMUNITY_blocs.test.js]]
-- 7 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 6 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 6 edges to [[_COMMUNITY_survie.test.js]]
-- 6 edges to [[_COMMUNITY_gameplayindex.js]]
+- 44 edges to [[_COMMUNITY_BLOCK]]
+- 18 edges to [[_COMMUNITY_items.js]]
+- 15 edges to [[_COMMUNITY_Player.js]]
+- 12 edges to [[_COMMUNITY_getItem]]
+- 12 edges to [[_COMMUNITY_survie.test.js]]
+- 7 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 6 edges to [[_COMMUNITY_voltite-machines.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_obtention.test.js]]
 - 4 edges to [[_COMMUNITY_treeFall.js]]
+- 4 edges to [[_COMMUNITY_events.js]]
 - 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 3 edges to [[_COMMUNITY_mesher.js]]
+- 3 edges to [[_COMMUNITY_blockIndex]]
+- 3 edges to [[_COMMUNITY_fire.test.js]]
 - 3 edges to [[_COMMUNITY_voltite.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_sacs-livres.test.js]]
-- 2 edges to [[_COMMUNITY_voltite-machines.js]]
+- 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 3 edges to [[_COMMUNITY_commands.js]]
+- 3 edges to [[_COMMUNITY_itemName]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_fonctionnels.js]]
+- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_stations.js]]
+- 1 edge to [[_COMMUNITY_Vitals]]
+- 1 edge to [[_COMMUNITY_mobilier.js]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_isLiquid]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_merveilles.js]]
+- 1 edge to [[_COMMUNITY_dot-damage]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_World.js]]
 
 ## Top bridge nodes
-- [[crafting.js]] - degree 90, connects to 18 communities
-- [[findRecipe()]] - degree 30, connects to 12 communities
-- [[blockDrops()]] - degree 23, connects to 12 communities
-- [[deco.test.js]] - degree 32, connects to 10 communities
-- [[BLOCK_STYLE]] - degree 5, connects to 4 communities
+- [[crafting.js]] - degree 90, connects to 17 communities
+- [[BlockEntities.js]] - degree 37, connects to 12 communities
+- [[blockDrops()]] - degree 23, connects to 10 communities
+- [[gameplay.test.js]] - degree 32, connects to 7 communities
+- [[BlockEntities]] - degree 20, connects to 7 communities

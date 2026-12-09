@@ -1,23 +1,22 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "Mob"
-location: "L949"
+community: "t"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/t
 ---
 
 # .render()
 
 ## Connections
-- [[dot-attach()_2]] - `calls` [EXTRACTED]
-- [[dot-detach()_4]] - `calls` [EXTRACTED]
-- [[dot-modelKey()]] - `calls` [EXTRACTED]
-- [[dot-renderFlames()]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[animateModel()]] - `calls` [EXTRACTED]
-- [[syncGear()]] - `calls` [EXTRACTED]
+- [[dot-open()_5]] - `calls` [EXTRACTED]
+- [[dot-trade()]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
+- [[iconURL()]] - `calls` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/t

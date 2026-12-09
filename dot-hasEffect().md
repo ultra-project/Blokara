@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-applyPhysics()]] - `calls` [INFERRED]
 - [[dot-effect()]] - `calls` [EXTRACTED]
-- [[dot-tick()_22]] - `calls` [EXTRACTED]
+- [[dot-tick()_10]] - `calls` [EXTRACTED]
 - [[dot-updateActions()]] - `calls` [INFERRED]
 - [[Vitals]] - `method` [EXTRACTED]
 

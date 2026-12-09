@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "buildChunkMesh"
+community: "mesher.js"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/mesherjs
 ---
 
 # meshOne()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/mesherjs

@@ -1,18 +1,18 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "obtention.test.js"
+community: "stations.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/stationsjs
 ---
 
 # maxDurability()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[dot-renderFooter()]] - `calls` [EXTRACTED]
 - [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[stations.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

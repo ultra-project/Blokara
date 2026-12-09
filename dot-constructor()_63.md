@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L96"
+community: "minimap.test.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/minimaptestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[GustGoal]] - `method` [EXTRACTED]
+- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[dot-local()]] - `calls` [EXTRACTED]
+- [[dot-recenter()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
+- [[zoomAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

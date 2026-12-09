@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "creatures-lot6d.test.js"
+community: "findGround"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6dtestjs
+  - community/findGround
 ---
 
 # specials.js
@@ -37,4 +37,4 @@ tags:
 - [[specialTick()]] - `contains` [EXTRACTED]
 - [[teleportAway()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs
+#graphify/code #graphify/EXTRACTED #community/findGround

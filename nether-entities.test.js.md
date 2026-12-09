@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "EntityManager.js"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/itemsjs
 ---
 
 # nether-entities.test.js
@@ -17,13 +17,13 @@ tags:
 - [[BIOME_SPAWNS]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[Body.js]] - `imports_from` [EXTRACTED]
-- [[DARK_2]] - `contains` [EXTRACTED]
+- [[DARK_1]] - `contains` [EXTRACTED]
 - [[EntityManager]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[Fireball]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports_from` [EXTRACTED]
 - [[GOLD_HELMET]] - `contains` [EXTRACTED]
-- [[LOOT_1]] - `imports` [EXTRACTED]
+- [[LOOT]] - `imports` [EXTRACTED]
 - [[MODEL_TYPES]] - `imports` [EXTRACTED]
 - [[NETHER_BIOME_IDS]] - `imports` [EXTRACTED]
 - [[NETHER_SPAWNS]] - `imports` [EXTRACTED]
@@ -40,12 +40,12 @@ tags:
 - [[disposeModel()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[listen()_3]] - `contains` [EXTRACTED]
+- [[listen()_2]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_4]] - `contains` [EXTRACTED]
-- [[makeWorld()_4]] - `contains` [EXTRACTED]
+- [[makeManager()_11]] - `contains` [EXTRACTED]
+- [[makeWorld()_5]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickHostileType()]] - `imports` [EXTRACTED]
 - [[pickNetherType()]] - `imports` [EXTRACTED]
@@ -54,7 +54,7 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollBarter()]] - `imports` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_11]] - `contains` [EXTRACTED]
+- [[run()_10]] - `contains` [EXTRACTED]
 - [[seeded()_4]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[wearsGold()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

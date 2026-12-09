@@ -12,7 +12,7 @@ tags:
 # .build()
 
 ## Connections
-- [[dot-update()_36]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [EXTRACTED]
 - [[BlockDecor]] - `method` [EXTRACTED]
 - [[frontOf()]] - `calls` [EXTRACTED]
 - [[iconCanvas()]] - `calls` [EXTRACTED]

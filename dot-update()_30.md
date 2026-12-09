@@ -1,17 +1,20 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "main.js"
-location: "L26"
+community: "music.js"
+location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/musicjs
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-moodFor()]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[scheduleEvent()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/musicjs

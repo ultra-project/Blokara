@@ -22,13 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_Player]]
+- 5 edges to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_Player]]
+- 1 edge to [[_COMMUNITY_dot-step]]
 - 1 edge to [[_COMMUNITY_dot-constructor]]
-- 1 edge to [[_COMMUNITY_isLiquid]]
 
 ## Top bridge nodes
-- [[dot-updateTarget()]] - degree 5, connects to 2 communities
+- [[dot-updateTarget()]] - degree 5, connects to 3 communities
 - [[createHighlight()]] - degree 3, connects to 2 communities
 - [[outlineGeometry()]] - degree 4, connects to 1 community
 - [[outlineBoxes()]] - degree 3, connects to 1 community

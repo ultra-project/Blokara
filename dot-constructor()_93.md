@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "findGround"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/findGround
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[WanderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/findGround

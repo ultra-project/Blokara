@@ -12,9 +12,9 @@ tags:
 # textures()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_4]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
-- [[pixelTexture()]] - `calls` [EXTRACTED]
+- [[pixelTexture()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

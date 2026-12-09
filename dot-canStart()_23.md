@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "GoHomeGoal"
-location: "L333"
+community: "Mob.js"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GoHomeGoal
+  - community/Mobjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[dot-sheltered()]] - `calls` [EXTRACTED]
-- [[GoHomeGoal]] - `method` [EXTRACTED]
-- [[findGround()]] - `calls` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GoHomeGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

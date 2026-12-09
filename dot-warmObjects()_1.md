@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "portal.js"
-location: "L189"
+community: "treeFall.js"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/treeFalljs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-addRing()]] - `calls` [EXTRACTED]
-- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[dot-prime()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[terrainGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

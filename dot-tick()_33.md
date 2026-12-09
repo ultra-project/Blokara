@@ -1,20 +1,19 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "Vehicle.js"
-location: "L121"
+community: "Mob.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-tick()_52]] - `calls` [INFERRED]
-- [[dot-tickBoat()]] - `calls` [EXTRACTED]
-- [[dot-tickCart()]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-begin()]] - `calls` [EXTRACTED]
+- [[dot-release()_1]] - `calls` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

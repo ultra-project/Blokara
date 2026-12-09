@@ -1,24 +1,24 @@
 ---
 source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "t"
+community: "BookScreen"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/BookScreen
 ---
 
 # BookScreen
 
 ## Connections
-- [[dot-close()_6]] - `method` [EXTRACTED]
-- [[dot-constructor()_86]] - `method` [EXTRACTED]
+- [[dot-close()]] - `method` [EXTRACTED]
+- [[dot-constructor()]] - `method` [EXTRACTED]
 - [[dot-done()]] - `method` [EXTRACTED]
-- [[dot-isOpen()_5]] - `method` [EXTRACTED]
-- [[dot-onClose()_2]] - `method` [EXTRACTED]
-- [[dot-open()_6]] - `method` [EXTRACTED]
-- [[dot-render()_8]] - `method` [EXTRACTED]
+- [[dot-isOpen()]] - `method` [EXTRACTED]
+- [[dot-onClose()]] - `method` [EXTRACTED]
+- [[dot-open()]] - `method` [EXTRACTED]
+- [[dot-render()]] - `method` [EXTRACTED]
 - [[dot-showSign()]] - `method` [EXTRACTED]
 - [[dot-startSign()]] - `method` [EXTRACTED]
 - [[dot-turn()]] - `method` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[BookScreen.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/BookScreen

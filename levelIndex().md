@@ -12,7 +12,7 @@ tags:
 # levelIndex()
 
 ## Connections
-- [[dot-constructor()_115]] - `calls` [EXTRACTED]
+- [[dot-constructor()_122]] - `calls` [EXTRACTED]
 - [[Quality.js]] - `contains` [EXTRACTED]
 - [[levelById()]] - `calls` [EXTRACTED]
 

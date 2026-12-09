@@ -1,18 +1,19 @@
 ---
-source_file: "tests/nether.test.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "blockIndex"
-location: "L18"
+community: "blocks.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/blocksjs
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [INFERRED]
-- [[nether.test.js]] - `contains` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/blocksjs

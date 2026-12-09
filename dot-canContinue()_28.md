@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "merveilles.js"
-location: "L377"
+community: "FugitiveGoal"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/FugitiveGoal
 ---
 
 # .canContinue()
 
 ## Connections
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[dot-near()_4]] - `calls` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

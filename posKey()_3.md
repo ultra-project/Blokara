@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.js"
+community: "fire.test.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/firetestjs
 ---
 
 # posKey()
@@ -17,4 +17,4 @@ tags:
 - [[putOut()]] - `calls` [EXTRACTED]
 - [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/firetestjs

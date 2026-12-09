@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/index.js"
 type: "code"
-community: "gameplay/index.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/indexjs
+  - community/BLOCK
 ---
 
 # gameplay/index.js
@@ -73,4 +73,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/indexjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

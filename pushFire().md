@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "mesher.js"
-location: "L809"
+location: "L810"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # pushFire()
 
 ## Connections
-- [[at()_3]] - `calls` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
 - [[pushQuad()]] - `calls` [EXTRACTED]

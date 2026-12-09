@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Vehiclejs

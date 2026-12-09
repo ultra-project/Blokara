@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "portal.js"
+community: "portalOpening.js"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/portalOpeningjs
 ---
 
 # PortalOpening
@@ -17,12 +17,12 @@ tags:
 - [[dot-buildVisuals()]] - `method` [EXTRACTED]
 - [[dot-burnFrame()]] - `method` [EXTRACTED]
 - [[dot-burnGold()]] - `method` [EXTRACTED]
-- [[dot-busy()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_52]] - `method` [EXTRACTED]
+- [[dot-busy()]] - `method` [EXTRACTED]
+- [[dot-constructor()_20]] - `method` [EXTRACTED]
 - [[dot-dispose()_2]] - `method` [EXTRACTED]
 - [[dot-dread()]] - `method` [EXTRACTED]
 - [[dot-eliseCamera()]] - `method` [EXTRACTED]
-- [[dot-finish()_2]] - `method` [EXTRACTED]
+- [[dot-finish()_1]] - `method` [EXTRACTED]
 - [[dot-flash()]] - `method` [EXTRACTED]
 - [[dot-geyser()]] - `method` [EXTRACTED]
 - [[dot-impactElise()]] - `method` [EXTRACTED]
@@ -32,16 +32,16 @@ tags:
 - [[dot-placeRing()]] - `method` [EXTRACTED]
 - [[dot-sound()]] - `method` [EXTRACTED]
 - [[dot-standY()]] - `method` [EXTRACTED]
-- [[dot-start()_24]] - `method` [EXTRACTED]
+- [[dot-start()_5]] - `method` [EXTRACTED]
 - [[dot-startElise()]] - `method` [EXTRACTED]
-- [[dot-update()_8]] - `method` [EXTRACTED]
+- [[dot-update()_6]] - `method` [EXTRACTED]
 - [[dot-updateElise()]] - `method` [EXTRACTED]
 - [[dot-updateFournaise()]] - `method` [EXTRACTED]
 - [[dot-updateRings()]] - `method` [EXTRACTED]
-- [[dot-warmObjects()_1]] - `method` [EXTRACTED]
+- [[dot-warmObjects()]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
-- [[setup()_1]] - `calls` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

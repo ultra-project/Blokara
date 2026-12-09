@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "LightEngine"
-location: "L137"
+community: "Simulation"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/Simulation
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/Simulation

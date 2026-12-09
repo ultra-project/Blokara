@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_flood()]] - `calls` [EXTRACTED]
 - [[dot-_unflood()]] - `calls` [EXTRACTED]
-- [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
 - [[LightEngine]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LightEngine

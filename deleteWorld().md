@@ -1,19 +1,19 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "WorldStorage"
+community: "world.test.js"
 location: "L495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStorage
+  - community/worldtestjs
 ---
 
 # deleteWorld()
 
 ## Connections
-- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-open()_7]] - `calls` [EXTRACTED]
 - [[main.js]] - `indirect_call` [INFERRED]
 - [[removeStats()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStorage
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

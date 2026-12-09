@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "particles.js"
+community: "enchantTable.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/enchantTablejs
 ---
 
 # particles.js
@@ -26,7 +26,7 @@ tags:
 - [[chestAnimations.js]] - `imports_from` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports_from` [EXTRACTED]
 - [[enchantTable.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[hexRgb()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[mobMid()]] - `contains` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[waterfalls.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

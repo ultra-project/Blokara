@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "LightEngine"
+community: "blockIndex"
 location: "L105"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/LightEngine
+  - community/blockIndex
 ---
 
 # .setBlock()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-flushLight()]] - `calls` [EXTRACTED]
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
-- [[dot-invalidateCache()_1]] - `calls` [INFERRED]
-- [[dot-onBlockChanged()_1]] - `calls` [INFERRED]
+- [[dot-invalidateCache()]] - `calls` [INFERRED]
 - [[dot-onBlockChanged()]] - `calls` [INFERRED]
+- [[dot-onBlockChanged()_1]] - `calls` [INFERRED]
 - [[dot-setLocal()]] - `calls` [INFERRED]
 - [[World]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[place()_1]] - `calls` [INFERRED]
 - [[place()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/LightEngine
+#graphify/code #graphify/INFERRED #community/blockIndex

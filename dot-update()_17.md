@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L425"
+community: "survie.test.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/survietestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

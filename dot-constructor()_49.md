@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "Preparation"
-location: "L7"
+community: "World.js"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Preparation
+  - community/Worldjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Preparation
+#graphify/code #graphify/EXTRACTED #community/Worldjs

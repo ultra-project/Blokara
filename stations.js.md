@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "obtention.test.js"
+community: "stations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/stationsjs
 ---
 
 # stations.js
@@ -32,7 +32,7 @@ tags:
 - [[durability()]] - `contains` [EXTRACTED]
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[grindstoneResult()]] - `contains` [EXTRACTED]
 - [[isStone()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[takeFrom()]] - `contains` [EXTRACTED]
 - [[xpOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

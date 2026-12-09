@@ -1,19 +1,19 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "offline.js"
+community: "rand"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/rand
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_85]] - `calls` [EXTRACTED]
+- [[dot-constructor()_108]] - `calls` [EXTRACTED]
 - [[Ambience]] - `method` [EXTRACTED]
 - [[noiseBuffer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/rand

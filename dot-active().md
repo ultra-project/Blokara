@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "obtention.test.js"
-location: "L81"
+community: "Tutorial"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/Tutorial
 ---
 
 # .active()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/Tutorial

@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "Tutorial"
-location: "L118"
+community: "audio/index.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/audio/indexjs
 ---
 
 # .active()
 
 ## Connections
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

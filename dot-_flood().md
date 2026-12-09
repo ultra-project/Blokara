@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_at()]] - `calls` [EXTRACTED]
 - [[dot-_touch()]] - `calls` [EXTRACTED]
-- [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
 - [[dot-stitch()]] - `calls` [EXTRACTED]
 - [[LightEngine]] - `method` [EXTRACTED]
 

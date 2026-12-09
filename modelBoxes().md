@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
-location: "L277"
+community: "workbenchAnimations.js"
+location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/workbenchAnimationsjs
 ---
 
 # modelBoxes()
 
 ## Connections
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
-- [[boxes()_1]] - `calls` [EXTRACTED]
 - [[boxes()]] - `calls` [EXTRACTED]
+- [[boxes()_1]] - `calls` [EXTRACTED]
 - [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[boxesOf()]] - `calls` [EXTRACTED]
 - [[chestBox()]] - `calls` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

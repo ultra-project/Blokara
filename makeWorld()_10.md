@@ -1,17 +1,25 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "getItem"
-location: "L27"
+community: "blockIndex"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blockIndex
 ---
 
 # makeWorld()
 
 ## Connections
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[BlockEntities]] - `calls` [EXTRACTED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
+- [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blockIndex

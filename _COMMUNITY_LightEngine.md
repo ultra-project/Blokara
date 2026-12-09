@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 17
 ---
 
 # LightEngine
 
-**Members:** 28 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[dot-_at()]] - code - src/world/light.js
@@ -13,29 +13,18 @@ members: 28
 - [[dot-_raw()]] - code - src/world/light.js
 - [[dot-_touch()]] - code - src/world/light.js
 - [[dot-_unflood()]] - code - src/world/light.js
-- [[dot-add()_3]] - code - tests/light.test.js
 - [[dot-block()]] - code - tests/light.test.js
-- [[dot-constructor()_100]] - code - src/world/light.js
-- [[dot-constructor()_101]] - code - tests/light.test.js
-- [[dot-getBlock()_1]] - code - tests/light.test.js
+- [[dot-constructor()_1]] - code - src/world/light.js
+- [[dot-constructor()_2]] - code - tests/light.test.js
 - [[dot-getBlockLight()]] - code - src/world/light.js
 - [[dot-getBlockLight()_1]] - code - src/world/World.js
 - [[dot-getSkyLight()]] - code - src/world/light.js
 - [[dot-getSkyLight()_1]] - code - src/world/World.js
-- [[dot-invalidateCache()_1]] - code - src/world/light.js
-- [[dot-onBlockChanged()_1]] - code - src/world/light.js
-- [[dot-setBlock()]] - code - src/world/World.js
-- [[dot-setBlock()_1]] - code - tests/light.test.js
-- [[dot-setLocal()]] - code - src/world/Chunk.js
+- [[dot-invalidateCache()]] - code - src/world/light.js
+- [[dot-onBlockChanged()]] - code - src/world/light.js
 - [[dot-sky()]] - code - tests/light.test.js
 - [[dot-stitch()]] - code - src/world/light.js
 - [[LightEngine]] - code - src/world/light.js
-- [[MiniWorld]] - code - tests/light.test.js
-- [[makeField()]] - code - tests/simulation.test.js
-- [[place()_1]] - code - tests/voltite-machines.test.js
-- [[place()_2]] - code - tests/voltite.test.js
-- [[stone()]] - code - tests/light.test.js
-- [[tunnelWorld()]] - code - tests/light.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,16 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_BLOCK]]
-- 7 edges to [[_COMMUNITY_World]]
-- 5 edges to [[_COMMUNITY_blockIndex]]
-- 3 edges to [[_COMMUNITY_Chunk]]
-- 1 edge to [[_COMMUNITY_Simulation]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 12 edges to [[_COMMUNITY_blockIndex]]
+- 3 edges to [[_COMMUNITY_World.js]]
 
 ## Top bridge nodes
-- [[dot-setBlock()]] - degree 11, connects to 3 communities
-- [[tunnelWorld()]] - degree 5, connects to 2 communities
-- [[dot-setLocal()]] - degree 3, connects to 2 communities
-- [[makeField()]] - degree 3, connects to 2 communities
-- [[LightEngine]] - degree 16, connects to 1 community
+- [[LightEngine]] - degree 16, connects to 2 communities
+- [[dot-onBlockChanged()]] - degree 7, connects to 1 community
+- [[dot-stitch()]] - degree 6, connects to 1 community
+- [[dot-invalidateCache()]] - degree 4, connects to 1 community
+- [[dot-getBlockLight()_1]] - degree 2, connects to 1 community

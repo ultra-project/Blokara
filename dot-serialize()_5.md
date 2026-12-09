@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Vehicle.js"
-location: "L1806"
+community: "ItemEntity.js"
+location: "L134"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Vehiclejs
+  - graphify/EXTRACTED
+  - community/ItemEntityjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_6]] - `calls` [INFERRED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[save()]] - `calls` [INFERRED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[round2()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

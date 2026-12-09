@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "World.js"
 location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/Worldjs
 ---
 
 # createTerrainMaterial()
 
 ## Connections
-- [[dot-constructor()_74]] - `calls` [EXTRACTED]
+- [[dot-constructor()_50]] - `calls` [EXTRACTED]
 - [[TerrainMaterial.js]] - `contains` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[createSpriteAtlas()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Worldjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "obtention.test.js"
+community: "enchanting.js"
 location: "L654"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/enchantingjs
 ---
 
 # .clickEnchant()
@@ -19,4 +19,4 @@ tags:
 - [[bookCost()]] - `calls` [EXTRACTED]
 - [[enchantBurstUI()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

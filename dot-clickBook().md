@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "icon"
+community: "InventoryScreen"
 location: "L552"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/icon
+  - community/InventoryScreen
 ---
 
 # .clickBook()
@@ -16,4 +16,4 @@ tags:
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/icon
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

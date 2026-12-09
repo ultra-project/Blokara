@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/TalismanFlash.js"
 type: "code"
-community: "icon"
+community: "itemName"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/icon
+  - community/itemName
 ---
 
 # showTalismanFlash()
@@ -16,4 +16,4 @@ tags:
 - [[iconURL()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/icon
+#graphify/code #graphify/EXTRACTED #community/itemName

@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "getItem"
+community: "items.js"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # three
@@ -75,4 +75,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/getItem
+#graphify/concept #graphify/EXTRACTED #community/itemsjs

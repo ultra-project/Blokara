@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Vehicle.js"
-location: "L105"
+community: "ItemEntity.js"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/ItemEntityjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_9]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
-- [[fuseLook()]] - `calls` [EXTRACTED]
+- [[dot-applyLight()]] - `calls` [EXTRACTED]
+- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

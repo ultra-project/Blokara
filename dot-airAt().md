@@ -12,7 +12,7 @@ tags:
 # .airAt()
 
 ## Connections
-- [[dot-pick()_4]] - `calls` [EXTRACTED]
+- [[dot-pick()_1]] - `calls` [EXTRACTED]
 - [[FlyGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FlyGoal

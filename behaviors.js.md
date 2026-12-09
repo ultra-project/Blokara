@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "withState"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK
 ---
 
 # behaviors.js
@@ -52,7 +52,7 @@ tags:
 - [[nature.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[neighborChanged()]] - `contains` [EXTRACTED]
-- [[neighbors_1]] - `contains` [EXTRACTED]
+- [[neighbors]] - `contains` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[nether.test.js]] - `imports_from` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
@@ -90,11 +90,11 @@ tags:
 - [[survival.js]] - `imports_from` [EXTRACTED]
 - [[tickOnSet()]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `contains` [EXTRACTED]
-- [[uses_1]] - `contains` [EXTRACTED]
+- [[uses]] - `contains` [EXTRACTED]
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK

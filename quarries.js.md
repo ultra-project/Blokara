@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/quarries.js"
 type: "code"
-community: "structures/index.js"
+community: "hash2D"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/hash2D
 ---
 
 # quarries.js
@@ -20,13 +20,13 @@ tags:
 - [[QUARRY_REGION]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[SHAFT_REGION]] - `contains` [EXTRACTED]
-- [[WET]] - `contains` [EXTRACTED]
+- [[WET_1]] - `contains` [EXTRACTED]
 - [[biomes.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[growGalleries()]] - `imports` [EXTRACTED]
 - [[hash2D()]] - `imports` [EXTRACTED]
-- [[int()]] - `imports` [EXTRACTED]
+- [[int()_1]] - `imports` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
 - [[nearVillage()]] - `contains` [EXTRACTED]
 - [[noise.js]] - `imports_from` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[underground.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

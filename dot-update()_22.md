@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "obtention.test.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/obtentiontestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_47]] - `calls` [EXTRACTED]
-- [[dot-update()_21]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

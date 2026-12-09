@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ChunkWriter"
-location: "L60"
+community: "explosionFX.js"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

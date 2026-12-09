@@ -1,22 +1,17 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "World"
-location: "L297"
+community: "PlayerView.js"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/PlayerViewjs
 ---
 
 # .kick()
 
 ## Connections
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-requestData()]] - `calls` [EXTRACTED]
-- [[dot-setEager()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-tryMesh()]] - `calls` [EXTRACTED]
-- [[World]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

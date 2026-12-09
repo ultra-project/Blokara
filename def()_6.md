@@ -1,24 +1,21 @@
 ---
-source_file: "src/gameplay/blocs.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "blocs.test.js"
-location: "L28"
+community: "fire.test.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/firetestjs
 ---
 
 # def()
 
 ## Connections
-- [[absorbWater()]] - `calls` [EXTRACTED]
-- [[axeResult()]] - `calls` [EXTRACTED]
-- [[blocs.js]] - `contains` [EXTRACTED]
-- [[chainBox()]] - `calls` [EXTRACTED]
-- [[isWater()_1]] - `calls` [EXTRACTED]
-- [[phareActive()]] - `calls` [EXTRACTED]
-- [[swapBase()]] - `calls` [EXTRACTED]
-- [[waxResult()]] - `calls` [EXTRACTED]
+- [[consume()_3]] - `calls` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
+- [[isWater()_2]] - `calls` [EXTRACTED]
+- [[lavaTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/firetestjs

@@ -33,7 +33,7 @@ tags:
 - [[dot-cloudFeed()]] - `method` [EXTRACTED]
 - [[dot-cloudGrow()]] - `method` [EXTRACTED]
 - [[dot-cloudTrail()]] - `method` [EXTRACTED]
-- [[dot-constructor()_118]] - `method` [EXTRACTED]
+- [[dot-constructor()_35]] - `method` [EXTRACTED]
 - [[dot-copper()]] - `method` [EXTRACTED]
 - [[dot-count()]] - `method` [EXTRACTED]
 - [[dot-curePulse()]] - `method` [EXTRACTED]
@@ -77,7 +77,7 @@ tags:
 - [[dot-leashKnot()]] - `method` [EXTRACTED]
 - [[dot-leashSnap()]] - `method` [EXTRACTED]
 - [[dot-lepismeOut()]] - `method` [EXTRACTED]
-- [[dot-lightAt()_2]] - `method` [EXTRACTED]
+- [[dot-lightAt()_3]] - `method` [EXTRACTED]
 - [[dot-metamorph()]] - `method` [EXTRACTED]
 - [[dot-mobDeath()]] - `method` [EXTRACTED]
 - [[dot-mobEffect()]] - `method` [EXTRACTED]
@@ -139,7 +139,7 @@ tags:
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
-- [[setup()_3]] - `calls` [EXTRACTED]
 - [[setup()_1]] - `calls` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

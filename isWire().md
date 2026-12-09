@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "emitPower"
-location: "L178"
+community: "voltite.js"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emitPower
+  - community/voltitejs
 ---
 
 # isWire()
@@ -22,4 +22,4 @@ tags:
 - [[wireInput()]] - `calls` [EXTRACTED]
 - [[wireLinks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/emitPower
+#graphify/code #graphify/EXTRACTED #community/voltitejs

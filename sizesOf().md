@@ -12,7 +12,7 @@ tags:
 # sizesOf()
 
 ## Connections
-- [[dot-constructor()_23]] - `calls` [EXTRACTED]
+- [[dot-constructor()_83]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 

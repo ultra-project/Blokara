@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "isLiquid"
-location: "L1254"
+community: "EntityManager.js"
+location: "L1890"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isLiquid
+  - community/EntityManagerjs
 ---
 
 # rayBox()
 
 ## Connections
-- [[Player.js]] - `contains` [EXTRACTED]
-- [[raycastVoxels()]] - `calls` [EXTRACTED]
+- [[dot-pickEntity()]] - `calls` [EXTRACTED]
+- [[EntityManager.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isLiquid
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

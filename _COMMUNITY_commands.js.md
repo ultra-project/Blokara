@@ -1,18 +1,18 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # commands.js
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[dot-close()_9]] - code - src/ui/Chat.js
-- [[dot-constructor()_109]] - code - src/ui/Chat.js
+- [[dot-close()_8]] - code - src/ui/Chat.js
+- [[dot-constructor()_117]] - code - src/ui/Chat.js
 - [[dot-isOpen()_8]] - code - src/ui/Chat.js
 - [[dot-onClose()_5]] - code - src/ui/Chat.js
-- [[dot-open()_9]] - code - src/ui/Chat.js
+- [[dot-open()_8]] - code - src/ui/Chat.js
 - [[dot-print()]] - code - src/ui/Chat.js
 - [[dot-submit()]] - code - src/ui/Chat.js
 - [[ALIASES_1]] - code - src/gameplay/commands.js
@@ -22,6 +22,7 @@ members: 25
 - [[CommandError]] - code - src/gameplay/commands.js
 - [[DIFFICULTIES]] - code - src/gameplay/commands.js
 - [[DIFF_ALIASES]] - code - src/gameplay/commands.js
+- [[LANGS]] - code - src/i18n.js
 - [[LOCATE]] - code - src/gameplay/commands.js
 - [[LOCATE_NAMES]] - code - src/gameplay/commands.js
 - [[MASC]] - code - src/gameplay/commands.js
@@ -42,16 +43,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Player.js]]
-- 6 edges to [[_COMMUNITY_BLOCK]]
-- 3 edges to [[_COMMUNITY_icon]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_itemName]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 2 edges to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[commands.js]] - degree 28, connects to 5 communities
-- [[normalize()]] - degree 7, connects to 3 communities
-- [[runCommand()]] - degree 8, connects to 2 communities
+- [[commands.js]] - degree 28, connects to 8 communities
+- [[runCommand()]] - degree 8, connects to 4 communities
+- [[normalize()]] - degree 7, connects to 4 communities
 - [[findItem()]] - degree 5, connects to 2 communities
 - [[Chat]] - degree 9, connects to 1 community

@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
+community: ".hurt"
 location: "L833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/hurt
 ---
 
 # .hurt()
 
 ## Connections
 - [[dot-arrowHitMob()]] - `calls` [INFERRED]
-- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-die()]] - `calls` [EXTRACTED]
 - [[dot-fireballHitMob()]] - `calls` [INFERRED]
 - [[dot-provoke()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/hurt

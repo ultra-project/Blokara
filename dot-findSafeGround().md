@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: "survie.test.js"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/survietestjs
 ---
 
 # .findSafeGround()
@@ -19,4 +19,4 @@ tags:
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/survietestjs

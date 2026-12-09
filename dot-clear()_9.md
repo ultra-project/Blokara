@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L429"
+community: ".tick"
+location: "L1871"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/tick
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-dispose()_7]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[dot-detach()_1]] - `calls` [INFERRED]
+- [[dot-detach()_2]] - `calls` [INFERRED]
+- [[dot-restore()_6]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/tick

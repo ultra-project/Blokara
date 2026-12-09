@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "portal.js"
+community: "portalOpening.js"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/portalOpeningjs
 ---
 
 # neighborChanged()
 
 ## Connections
-- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[fakeWorld()_1]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 - [[simulation.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

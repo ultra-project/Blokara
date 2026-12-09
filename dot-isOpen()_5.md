@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
 community: "t"
-location: "L95"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .isOpen()
 
 ## Connections
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

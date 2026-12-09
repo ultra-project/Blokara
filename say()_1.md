@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/elise.js"
+source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "getItem"
-location: "L9"
+community: "survie.test.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/survietestjs
 ---
 
 # say()
 
 ## Connections
-- [[elise.js]] - `contains` [EXTRACTED]
+- [[simulation-hooks.js]] - `contains` [EXTRACTED]
+- [[useBed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/survietestjs

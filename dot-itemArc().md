@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: ".lightAt"
+community: ".itemArc"
 location: "L1490"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lightAt
+  - community/itemArc
 ---
 
 # .itemArc()
 
 ## Connections
 - [[dot-itemColor()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
 - [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lightAt
+#graphify/code #graphify/EXTRACTED #community/itemArc

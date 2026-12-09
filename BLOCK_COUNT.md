@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "withState"
+community: "World.js"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/Worldjs
 ---
 
 # BLOCK_COUNT
@@ -24,4 +24,4 @@ tags:
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/Worldjs

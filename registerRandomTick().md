@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "withState"
+community: "nether-behaviors.js"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/nether-behaviorsjs
 ---
 
 # registerRandomTick()
@@ -25,4 +25,4 @@ tags:
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/nether-behaviorsjs

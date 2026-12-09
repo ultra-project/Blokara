@@ -9,7 +9,7 @@ members: 33
 
 ## Members
 - [[dot-codesFor()]] - code - src/input/keybinds.js
-- [[dot-constructor()_88]] - code - src/input/keybinds.js
+- [[dot-constructor()_98]] - code - src/input/keybinds.js
 - [[dot-emit()]] - code - src/input/keybinds.js
 - [[dot-get()_4]] - code - src/input/keybinds.js
 - [[dot-isDefault()]] - code - src/input/keybinds.js
@@ -20,7 +20,7 @@ members: 33
 - [[dot-onChange()_2]] - code - src/input/keybinds.js
 - [[dot-rebuild()]] - code - src/input/keybinds.js
 - [[dot-reset()_4]] - code - src/input/keybinds.js
-- [[dot-save()_3]] - code - src/input/keybinds.js
+- [[dot-save()_2]] - code - src/input/keybinds.js
 - [[dot-set()_3]] - code - src/input/keybinds.js
 - [[ACTIONS_1]] - code - src/input/keybinds.js
 - [[BY_ID]] - code - src/input/keybinds.js
@@ -55,7 +55,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Player.js]]
 - 3 edges to [[_COMMUNITY_Menus.js]]
 - 3 edges to [[_COMMUNITY_Tutorial]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_events.js]]
 - 2 edges to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes

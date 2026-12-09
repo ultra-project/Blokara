@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "emitPower"
+community: "voltite.js"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emitPower
+  - community/voltitejs
 ---
 
 # wireLinks()
@@ -17,4 +17,4 @@ tags:
 - [[updateNetwork()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/emitPower
+#graphify/code #graphify/EXTRACTED #community/voltitejs

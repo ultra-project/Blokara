@@ -1,20 +1,21 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "particles.js"
-location: "L63"
+community: ".tick"
+location: "L170"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/particlesjs
+  - graphify/INFERRED
+  - community/tick
 ---
 
 # .update()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[dot-refresh()]] - `calls` [EXTRACTED]
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_51]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/INFERRED #community/tick

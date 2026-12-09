@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "items/icons.js"
+community: "ItemEntity.js"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/ItemEntityjs
 ---
 
 # flatGeometry()
@@ -16,4 +16,4 @@ tags:
 - [[heldItem.js]] - `contains` [EXTRACTED]
 - [[iconCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

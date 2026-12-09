@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "gameplay/index.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/indexjs
+  - community/eventsjs
 ---
 
 # itemUse.js
@@ -46,4 +46,4 @@ tags:
 - [[useItem()]] - `contains` [EXTRACTED]
 - [[vehicules.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/indexjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

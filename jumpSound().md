@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "rand"
 location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/rand
 ---
 
 # jumpSound()
@@ -20,4 +20,4 @@ tags:
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/rand

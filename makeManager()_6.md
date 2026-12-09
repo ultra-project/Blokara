@@ -1,8 +1,8 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/creatures-lot6e.test.js"
 type: "code"
 community: "getItem"
-location: "L36"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,10 +12,11 @@ tags:
 # makeManager()
 
 ## Connections
+- [[BlockEntities]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[Inventory]] - `calls` [EXTRACTED]
-- [[attelage.test.js]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[makeWorld()_7]] - `calls` [EXTRACTED]
+- [[clearSkulls()]] - `calls` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

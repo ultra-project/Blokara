@@ -1,18 +1,18 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "TerrainGenerator"
-location: "L23"
+community: "fire.test.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/firetestjs
 ---
 
 # key()
 
 ## Connections
-- [[at()_2]] - `calls` [EXTRACTED]
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[count()_1]] - `calls` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/firetestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "emitPower"
-location: "L180"
+community: "voltite.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emitPower
+  - community/voltitejs
 ---
 
 # occludes()
@@ -17,4 +17,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[wireLinks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/emitPower
+#graphify/code #graphify/EXTRACTED #community/voltitejs

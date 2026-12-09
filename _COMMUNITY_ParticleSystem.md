@@ -93,16 +93,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 65 edges to [[_COMMUNITY_dot-lightAt]]
+- 61 edges to [[_COMMUNITY_dot-lightAt]]
 - 39 edges to [[_COMMUNITY_dot-emitAmbient]]
 - 15 edges to [[_COMMUNITY_hexRgb]]
-- 5 edges to [[_COMMUNITY_particles.js]]
 - 5 edges to [[_COMMUNITY_dot-jelly]]
-- 3 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_enchantTable.js]]
-- 2 edges to [[_COMMUNITY_portal.js]]
+- 4 edges to [[_COMMUNITY_enchantTable.js]]
+- 4 edges to [[_COMMUNITY_dot-itemArc]]
+- 3 edges to [[_COMMUNITY_audioindex.js]]
+- 2 edges to [[_COMMUNITY_ParticlePool]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 1 edge to [[_COMMUNITY_audio.test.js]]
 
 ## Top bridge nodes
-- [[ParticleSystem]] - degree 129, connects to 8 communities
-- [[rnd()]] - degree 111, connects to 5 communities
-- [[dot-spawn()]] - degree 105, connects to 5 communities
+- [[ParticleSystem]] - degree 129, connects to 10 communities
+- [[rnd()]] - degree 111, connects to 7 communities
+- [[dot-spawn()]] - degree 105, connects to 6 communities

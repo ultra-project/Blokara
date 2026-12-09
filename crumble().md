@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "creatures-lot6d.test.js"
+community: "profondeurs.js"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6dtestjs
+  - community/profondeursjs
 ---
 
 # crumble()
@@ -15,4 +15,4 @@ tags:
 - [[profondeurs.js]] - `contains` [EXTRACTED]
 - [[tickStumps()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: ".lightAt"
+community: ".itemArc"
 location: "L1342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lightAt
+  - community/itemArc
 ---
 
 # .itemColor()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-itemArc()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lightAt
+#graphify/code #graphify/EXTRACTED #community/itemArc

@@ -12,7 +12,7 @@ tags:
 # .gustHop()
 
 ## Connections
-- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
 - [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "WorkerPool"
+community: "World.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkerPool
+  - community/Worldjs
 ---
 
 # .pump()
@@ -16,4 +16,4 @@ tags:
 - [[dot-run()]] - `calls` [EXTRACTED]
 - [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkerPool
+#graphify/code #graphify/EXTRACTED #community/Worldjs

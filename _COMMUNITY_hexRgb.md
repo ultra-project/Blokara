@@ -24,7 +24,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_ParticleSystem]]
-- 1 edge to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_enchantTable.js]]
 
 ## Top bridge nodes
 - [[hexRgb()]] - degree 6, connects to 1 community

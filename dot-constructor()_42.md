@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "audio/index.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/audio/indexjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

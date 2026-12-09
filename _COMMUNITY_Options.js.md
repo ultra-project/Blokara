@@ -10,7 +10,7 @@ members: 21
 ## Members
 - [[dot-build()_4]] - code - src/ui/Options.js
 - [[dot-close()_10]] - code - src/ui/Options.js
-- [[dot-constructor()_116]] - code - src/ui/Options.js
+- [[dot-constructor()_124]] - code - src/ui/Options.js
 - [[dot-isOpen()_9]] - code - src/ui/Options.js
 - [[dot-keysHtml()]] - code - src/ui/Options.js
 - [[dot-onCaptureKey()]] - code - src/ui/Options.js
@@ -26,7 +26,7 @@ members: 21
 - [[Options.js]] - code - src/ui/Options.js
 - [[TABS]] - code - src/ui/Options.js
 - [[VOLUME_LABELS]] - code - src/ui/Options.js
-- [[escapeHtml()_2]] - code - src/ui/Options.js
+- [[escapeHtml()_1]] - code - src/ui/Options.js
 - [[loadOptions()]] - code - src/ui/Options.js
 - [[saveOptions()]] - code - src/ui/Options.js
 
@@ -39,14 +39,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Keybinds]]
-- 3 edges to [[_COMMUNITY_Menus.js]]
+- 5 edges to [[_COMMUNITY_Menus.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_icon]]
 - 2 edges to [[_COMMUNITY_t]]
 
 ## Top bridge nodes
-- [[Options.js]] - degree 20, connects to 5 communities
+- [[Options.js]] - degree 20, connects to 4 communities
 - [[Options]] - degree 13, connects to 1 community
 - [[dot-build()_4]] - degree 9, connects to 1 community
-- [[dot-constructor()_116]] - degree 8, connects to 1 community
+- [[dot-constructor()_124]] - degree 8, connects to 1 community
 - [[dot-onCaptureKey()]] - degree 4, connects to 1 community

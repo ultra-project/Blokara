@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "obtention.test.js"
+community: "enchanting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/enchantingjs
 ---
 
 # enchanting.js
@@ -36,7 +36,7 @@ tags:
 - [[enchantOffers()]] - `contains` [EXTRACTED]
 - [[fishing.js]] - `imports_from` [EXTRACTED]
 - [[fortuneDrops()]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[hashKey()]] - `contains` [EXTRACTED]
 - [[ignoresWear()]] - `contains` [EXTRACTED]
 - [[isEnchantable()]] - `contains` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[stations.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

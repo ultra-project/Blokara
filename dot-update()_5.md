@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "audio.test.js"
-location: "L213"
+community: ".step"
+location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/step
 ---
 
 # .update()
 
 ## Connections
-- [[dot-sweep()]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/step

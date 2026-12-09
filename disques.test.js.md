@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[DISCS]] - `contains` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[MOODS]] - `imports` [EXTRACTED]
 - [[categories.js]] - `imports_from` [EXTRACTED]
 - [[composePiece()]] - `imports` [EXTRACTED]
