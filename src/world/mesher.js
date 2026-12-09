@@ -749,8 +749,10 @@ const WHITE = [1, 1, 1];
 const SHEET = [0.93, 0.93, 0.9];
 const PILLOW = [0.98, 0.98, 0.96];
 // Plantes fixes : pas de décalage aléatoire ni de balancement.
-const RIGID = new Set(['canne_a_sucre', 'toile', 'buisson_mort', 'champignon_brun', 'champignon_rouge']);
-const NO_JITTER = new Set(['canne_a_sucre', 'toile', 'varech', 'feu', 'feu_ames']);
+// Les plantes qui pendent en chaîne restent immobiles et alignées : sinon les brins se décrochent d'un bloc à l'autre.
+const HANGING_CHAINS = ['lianes_pleureuses', 'racines_suspendues', 'mousse_pale_suspendue', 'lianes_tortueuses'];
+const RIGID = new Set(['canne_a_sucre', 'toile', 'buisson_mort', 'champignon_brun', 'champignon_rouge', ...HANGING_CHAINS]);
+const NO_JITTER = new Set(['canne_a_sucre', 'toile', 'varech', 'feu', 'feu_ames', ...HANGING_CHAINS]);
 
 /**
  * Feu : un brasier en volume plutôt qu'une simple croix. Au sol, deux grands plans en diagonale et
