@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "buildGoals"
-location: "L19"
+community: "Goal"
+location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Goal
 ---
 
 # .canStart()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Goal

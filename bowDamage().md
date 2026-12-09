@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "tir.js"
+community: "attelage.test.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tirjs
+  - community/attelagetestjs
 ---
 
 # bowDamage()
@@ -16,4 +16,4 @@ tags:
 - [[tir.js]] - `contains` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tirjs
+#graphify/code #graphify/EXTRACTED #community/attelagetestjs

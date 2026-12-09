@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "minimap.test.js"
-location: "L109"
+community: "i18n.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/i18njs
 ---
 
 # .open()
 
 ## Connections
-- [[dot-recenter()]] - `calls` [EXTRACTED]
-- [[dot-resize()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-showSign()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/i18njs

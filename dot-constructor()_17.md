@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: ".restore"
-location: "L9"
+community: "Atlas"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/Atlas
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/Atlas

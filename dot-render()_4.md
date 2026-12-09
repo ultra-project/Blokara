@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "i18n.js"
-location: "L112"
+community: "dynamite.test.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/dynamitetestjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-open()_2]] - `calls` [EXTRACTED]
-- [[dot-turn()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[fuseLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

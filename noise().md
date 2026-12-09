@@ -24,6 +24,7 @@ tags:
 - [[demonRoarSound()]] - `calls` [EXTRACTED]
 - [[eatSound()]] - `calls` [EXTRACTED]
 - [[explosionSound()]] - `calls` [EXTRACTED]
+- [[fireSound()]] - `calls` [EXTRACTED]
 - [[fireworkSound()]] - `calls` [EXTRACTED]
 - [[fuseSound()]] - `calls` [EXTRACTED]
 - [[gavelSlamSound()]] - `calls` [EXTRACTED]

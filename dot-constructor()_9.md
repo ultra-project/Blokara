@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "WorkerPool"
-location: "L3"
+community: "Minimap"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkerPool
+  - community/Minimap
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onResult()]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[dot-applySize()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkerPool
+#graphify/code #graphify/EXTRACTED #community/Minimap

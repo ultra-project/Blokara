@@ -1,12 +1,12 @@
 ---
 source_file: "tests/vegetation.test.js"
 type: "code"
-community: "getItem"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # vegetation.test.js
@@ -46,4 +46,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocksjs

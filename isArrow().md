@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "tir.js"
+community: "attelage.test.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tirjs
+  - community/attelagetestjs
 ---
 
 # isArrow()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[arrowSlot()]] - `calls` [EXTRACTED]
 - [[attelage.test.js]] - `imports` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tirjs
+#graphify/code #graphify/EXTRACTED #community/attelagetestjs

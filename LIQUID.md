@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "blockReader.js"
+community: "ai.js"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/aijs
 ---
 
 # LIQUID
@@ -18,4 +18,4 @@ tags:
 - [[pathfinding.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/aijs

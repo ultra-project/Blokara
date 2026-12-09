@@ -2,7 +2,7 @@
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
 community: "mesher.js"
-location: "L20"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED

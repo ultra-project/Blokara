@@ -1,24 +1,25 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "behaviors.js"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/behaviorsjs
 ---
 
 # stateOf()
 
 ## Connections
-- [[dot-start()]] - `calls` [EXTRACTED]
+- [[dot-start()_11]] - `calls` [EXTRACTED]
 - [[addCompost()]] - `calls` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
 - [[farming.js]] - `imports` [EXTRACTED]
+- [[fire.test.js]] - `imports` [EXTRACTED]
 - [[growCrop()]] - `calls` [EXTRACTED]
 - [[isMature()]] - `calls` [EXTRACTED]
 - [[levelAt()]] - `calls` [EXTRACTED]
@@ -35,4 +36,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

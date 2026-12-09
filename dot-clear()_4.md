@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "dynamite.test.js"
+community: "Vehicle.js"
 location: "L1796"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Vehiclejs
 ---
 
 # .clear()
@@ -17,4 +17,4 @@ tags:
 - [[dot-restore()_1]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

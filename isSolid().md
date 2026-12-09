@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "World"
+community: "isSolid"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/isSolid
 ---
 
 # isSolid()
@@ -18,7 +18,7 @@ tags:
 - [[dot-obstacleDistance()]] - `calls` [EXTRACTED]
 - [[dot-standY()]] - `calls` [EXTRACTED]
 - [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[standable()]] - `calls` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/isSolid

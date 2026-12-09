@@ -1,21 +1,21 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "ChunkWriter"
+community: "NetherGenerator.js"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/NetherGeneratorjs
 ---
 
 # NetherStructures
 
 ## Connections
 - [[dot-blocksTree()_1]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_59]] - `calls` [EXTRACTED]
-- [[dot-constructor()_75]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_74]] - `calls` [EXTRACTED]
+- [[dot-constructor()_78]] - `method` [EXTRACTED]
 - [[dot-find()_1]] - `method` [EXTRACTED]
 - [[dot-namesAt()]] - `method` [EXTRACTED]
 - [[dot-overlapsKind()]] - `method` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]
 - [[netherindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

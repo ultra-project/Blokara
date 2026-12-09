@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L62"
+community: "ItemEntity"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/ItemEntity
 ---
 
 # .constructor()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

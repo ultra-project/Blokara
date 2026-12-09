@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-dispatch()]] - `calls` [EXTRACTED]
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[dot-kick()_1]] - `calls` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[dot-kick()]] - `calls` [EXTRACTED]
 - [[dot-placeMesh()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]

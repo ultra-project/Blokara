@@ -12,7 +12,7 @@ tags:
 # .explode()
 
 ## Connections
-- [[dot-add()_2]] - `calls` [EXTRACTED]
+- [[dot-add()_1]] - `calls` [EXTRACTED]
 - [[dot-explosion()_1]] - `calls` [INFERRED]
 - [[dot-wave()]] - `calls` [EXTRACTED]
 - [[ExplosionFX]] - `method` [EXTRACTED]

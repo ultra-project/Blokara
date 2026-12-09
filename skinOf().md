@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "models.js"
+community: "headPainter"
 location: "L1484"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/modelsjs
+  - community/headPainter
 ---
 
 # skinOf()
@@ -16,4 +16,4 @@ tags:
 - [[models.js]] - `contains` [EXTRACTED]
 - [[noseOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/headPainter

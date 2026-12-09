@@ -12,14 +12,14 @@ tags:
 # ExplosionFX
 
 ## Connections
-- [[dot-add()_2]] - `method` [EXTRACTED]
+- [[dot-add()_1]] - `method` [EXTRACTED]
 - [[dot-clear()_6]] - `method` [EXTRACTED]
-- [[dot-constructor()_63]] - `calls` [EXTRACTED]
-- [[dot-constructor()_65]] - `method` [EXTRACTED]
+- [[dot-constructor()_55]] - `calls` [EXTRACTED]
+- [[dot-constructor()_57]] - `method` [EXTRACTED]
 - [[dot-explode()_1]] - `method` [EXTRACTED]
 - [[dot-fuseSparks()_1]] - `method` [EXTRACTED]
 - [[dot-move()]] - `method` [EXTRACTED]
-- [[dot-update()_16]] - `method` [EXTRACTED]
+- [[dot-update()_18]] - `method` [EXTRACTED]
 - [[dot-wave()]] - `method` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[effects.js]] - `imports` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Fireball"
+community: "Fireball.js"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/Fireballjs
 ---
 
 # .attach()
@@ -16,4 +16,4 @@ tags:
 - [[Fireball]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/Fireballjs

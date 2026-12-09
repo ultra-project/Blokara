@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".constructor"
+community: "Player"
 location: "L948"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/Player
 ---
 
 # .pickBlock()
@@ -19,4 +19,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[itemKeyForBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/Player

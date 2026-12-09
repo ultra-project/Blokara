@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "items/icons.js"
-location: "L1419"
+community: "asie.test.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/asietestjs
 ---
 
 # cache
 
 ## Connections
-- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

@@ -1,19 +1,19 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "offline.js"
-location: "L117"
+community: "synth.js"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/synthjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-update()_14]] - `calls` [EXTRACTED]
+- [[dot-update()_16]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[waterfallLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/synthjs

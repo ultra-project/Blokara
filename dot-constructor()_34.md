@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "audio.test.js"
-location: "L28"
+community: "Sheet"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Sheet
 ---
 
 # .constructor()
 
 ## Connections
-- [[Surroundings]] - `method` [EXTRACTED]
-- [[buildKindTable()]] - `calls` [EXTRACTED]
+- [[dot-close()]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Sheet

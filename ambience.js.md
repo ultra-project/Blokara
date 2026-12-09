@@ -1,18 +1,19 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "offline.js"
+community: "synth.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/synthjs
 ---
 
 # ambience.js
 
 ## Connections
 - [[Ambience]] - `contains` [EXTRACTED]
+- [[BIG_FIRE]] - `contains` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
 - [[birdSong()]] - `contains` [EXTRACTED]
 - [[bubble()]] - `imports` [EXTRACTED]
@@ -23,6 +24,7 @@ tags:
 - [[envAD()]] - `imports` [EXTRACTED]
 - [[envASR()]] - `imports` [EXTRACTED]
 - [[filter()]] - `imports` [EXTRACTED]
+- [[fireSound()]] - `contains` [EXTRACTED]
 - [[lavaSound()]] - `contains` [EXTRACTED]
 - [[noise()]] - `imports` [EXTRACTED]
 - [[noiseBuffer()]] - `imports` [EXTRACTED]
@@ -36,4 +38,4 @@ tags:
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[waterfallLevel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/synthjs

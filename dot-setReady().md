@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "Menus.js"
+community: "main.js"
 location: "L227"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Menusjs
+  - community/mainjs
 ---
 
 # .setReady()
@@ -16,4 +16,4 @@ tags:
 - [[frame()_1]] - `calls` [INFERRED]
 - [[quitToTitle()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Menusjs
+#graphify/code #graphify/INFERRED #community/mainjs

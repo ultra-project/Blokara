@@ -1,24 +1,22 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "InventoryScreen"
-location: "L687"
+community: "Throwables"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Throwables
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-render()_9]] - `calls` [EXTRACTED]
-- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
-- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
-- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
-- [[dot-updateLoader()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-hitsMob()]] - `calls` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[dot-splash()_1]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
+- [[run()_12]] - `calls` [INFERRED]
+- [[solidAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Throwables

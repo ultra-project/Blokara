@@ -1,50 +1,49 @@
 ---
 type: community
-members: 37
+members: 36
 ---
 
 # ai.js
 
-**Members:** 37 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[dot-canContinue()_13]] - code - src/entity/ai.js
-- [[dot-canContinue()_14]] - code - src/entity/ai.js
-- [[dot-canStart()_14]] - code - src/entity/ai.js
-- [[dot-canStart()_15]] - code - src/entity/ai.js
-- [[dot-canStart()_16]] - code - src/entity/ai.js
-- [[dot-chase()]] - code - src/entity/ai.js
-- [[dot-constructor()_40]] - code - src/entity/ai.js
-- [[dot-constructor()_41]] - code - src/entity/ai.js
-- [[dot-constructor()_42]] - code - src/entity/ai.js
-- [[dot-constructor()_43]] - code - src/entity/ai.js
-- [[dot-constructor()_44]] - code - src/entity/ai.js
-- [[dot-constructor()_45]] - code - src/entity/ai.js
-- [[dot-start()_15]] - code - src/entity/ai.js
-- [[dot-start()_16]] - code - src/entity/ai.js
-- [[dot-start()_17]] - code - src/entity/ai.js
-- [[dot-start()_18]] - code - src/entity/ai.js
-- [[dot-stop()_14]] - code - src/entity/ai.js
-- [[dot-stop()_15]] - code - src/entity/ai.js
-- [[dot-stop()_16]] - code - src/entity/ai.js
-- [[dot-stop()_17]] - code - src/entity/ai.js
-- [[dot-tick()_18]] - code - src/entity/ai.js
-- [[dot-tick()_19]] - code - src/entity/ai.js
-- [[dot-tick()_20]] - code - src/entity/ai.js
-- [[dot-tick()_21]] - code - src/entity/ai.js
-- [[dot-tick()_22]] - code - src/entity/ai.js
-- [[ChaseGoal]] - code - src/entity/ai.js
-- [[ExplodeGoal]] - code - src/entity/ai.js
+- [[dot-computePath()]] - code - src/entity/Mob.js
+- [[dot-top()]] - code - src/entity/blockReader.js
+- [[Body.js]] - code - src/entity/Body.js
+- [[DIG_CHANCE]] - code - src/entity/specials.js
+- [[DIRS_3]] - code - src/entity/pathfinding.js
+- [[DIRS4_1]] - code - src/entity/blockReader.js
 - [[FUGITIVE_REST]] - code - src/entity/ai.js
 - [[FUGITIVE_RUN]] - code - src/entity/ai.js
-- [[MeleeGoal]] - code - src/entity/ai.js
+- [[FULL]] - code - src/world/behaviors.js
+- [[IS_LAVA]] - code - src/entity/blockReader.js
+- [[IS_WATER]] - code - src/entity/blockReader.js
+- [[LAVA]] - code - src/entity/blockReader.js
+- [[LIQUID]] - code - src/entity/blockReader.js
+- [[MOVABLE]] - code - src/entity/specials.js
+- [[MOVABLE_KEYS]] - code - src/entity/specials.js
+- [[MOVE_CHANCE]] - code - src/entity/specials.js
 - [[OPAQUE]] - code - src/entity/blockReader.js
-- [[RangedGoal]] - code - src/entity/ai.js
-- [[SlimeGoal]] - code - src/entity/ai.js
-- [[WanderGoal]] - code - src/entity/ai.js
+- [[SOLID]] - code - src/entity/blockReader.js
+- [[WATER_1]] - code - src/entity/blockReader.js
 - [[ai.js]] - code - src/entity/ai.js
-- [[heightOf()]] - code - src/entity/ai.js
-- [[widthOf()]] - code - src/entity/ai.js
+- [[blockReader.js]] - code - src/entity/blockReader.js
+- [[blockTop()]] - code - src/entity/blockReader.js
+- [[canStandAt()]] - code - src/entity/spawning.js
+- [[classify()]] - code - src/entity/pathfinding.js
+- [[findGround()]] - code - src/entity/ai.js
+- [[findPath()]] - code - src/entity/pathfinding.js
+- [[fleeFrom()]] - code - src/entity/ai.js
+- [[floorOffset()]] - code - src/entity/pathfinding.js
+- [[hit]] - code - src/entity/Body.js
+- [[isMovable()]] - code - src/entity/specials.js
+- [[moveBlock()]] - code - src/entity/specials.js
+- [[pathfinding.js]] - code - src/entity/pathfinding.js
+- [[specialTick()]] - code - src/entity/specials.js
+- [[specials.js]] - code - src/entity/specials.js
+- [[supports()]] - code - src/entity/blockReader.js
+- [[teleportAway()]] - code - src/entity/specials.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,22 +53,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_buildGoals]]
-- 7 edges to [[_COMMUNITY_Mob.js]]
-- 7 edges to [[_COMMUNITY_Goal]]
-- 5 edges to [[_COMMUNITY_blockReader.js]]
-- 4 edges to [[_COMMUNITY_LucineGoal]]
-- 4 edges to [[_COMMUNITY_FugitiveGoal]]
-- 4 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_findGround]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_AvoidPlayerGoal]]
-- 1 edge to [[_COMMUNITY_FlyGoal]]
-- 1 edge to [[_COMMUNITY_GoHomeGoal]]
+- 25 edges to [[_COMMUNITY_EntityManager.js]]
+- 13 edges to [[_COMMUNITY_blocks.js]]
+- 9 edges to [[_COMMUNITY_Mob.js]]
+- 9 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 7 edges to [[_COMMUNITY_buildGoals]]
+- 6 edges to [[_COMMUNITY_entity.test.js]]
+- 5 edges to [[_COMMUNITY_Goal]]
+- 5 edges to [[_COMMUNITY_EntityManager]]
+- 5 edges to [[_COMMUNITY_constants.js]]
+- 4 edges to [[_COMMUNITY_Vehicle.js]]
+- 4 edges to [[_COMMUNITY_HoverGoal]]
+- 4 edges to [[_COMMUNITY_ai-inventees.js]]
+- 4 edges to [[_COMMUNITY_BlockReader]]
+- 4 edges to [[_COMMUNITY_dynamite.test.js]]
+- 4 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_Mob]]
+- 3 edges to [[_COMMUNITY_FugitiveGoal]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_Arrow.js]]
+- 3 edges to [[_COMMUNITY_Fireball.js]]
+- 2 edges to [[_COMMUNITY_AvoidPlayerGoal]]
+- 2 edges to [[_COMMUNITY_FlyGoal]]
+- 2 edges to [[_COMMUNITY_GoHomeGoal]]
+- 2 edges to [[_COMMUNITY_FollowOwnerGoal]]
+- 2 edges to [[_COMMUNITY_FollowPartnerGoal]]
+- 2 edges to [[_COMMUNITY_PanicGoal]]
+- 2 edges to [[_COMMUNITY_WanderGoal]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_EatGrassGoal]]
-- 1 edge to [[_COMMUNITY_FollowOwnerGoal]]
-- 1 edge to [[_COMMUNITY_FollowPartnerGoal]]
 - 1 edge to [[_COMMUNITY_GhastGoal]]
 - 1 edge to [[_COMMUNITY_LookAtPlayerGoal]]
 - 1 edge to [[_COMMUNITY_TemptGoal]]
@@ -78,12 +90,12 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_StriderGoal]]
 - 1 edge to [[_COMMUNITY_BarterGoal]]
 - 1 edge to [[_COMMUNITY_FollowParentGoal]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_specials.js]]
+- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 1 edge to [[_COMMUNITY_attelage.test.js]]
 
 ## Top bridge nodes
-- [[ai.js]] - degree 57, connects to 26 communities
-- [[WanderGoal]] - degree 10, connects to 3 communities
-- [[SlimeGoal]] - degree 9, connects to 3 communities
-- [[ExplodeGoal]] - degree 8, connects to 2 communities
-- [[RangedGoal]] - degree 7, connects to 2 communities
+- [[ai.js]] - degree 57, connects to 27 communities
+- [[Body.js]] - degree 27, connects to 11 communities
+- [[blockReader.js]] - degree 34, connects to 10 communities
+- [[findGround()]] - degree 19, connects to 9 communities
+- [[specials.js]] - degree 23, connects to 5 communities

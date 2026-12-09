@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "BlockAnimations"
-location: "L56"
+community: "DayCycle.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/DayCyclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

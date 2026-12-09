@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "mesher.js"
-location: "L700"
+location: "L707"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[mesher.js]] - `contains` [EXTRACTED]
+- [[pushFire()]] - `calls` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
 - [[pushPotPlant()]] - `calls` [EXTRACTED]
 

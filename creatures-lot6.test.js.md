@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "getItem"
+community: "elise-entities.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/elise-entitiestestjs
 ---
 
 # creatures-lot6.test.js
@@ -28,9 +28,9 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_1]] - `contains` [EXTRACTED]
+- [[makeManager()_9]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickPassiveType()]] - `imports` [EXTRACTED]
 - [[pickVariant()]] - `imports` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[validVariant()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

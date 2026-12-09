@@ -17,7 +17,7 @@ tags:
 - [[blockDrops()]] - `calls` [EXTRACTED]
 - [[canHarvest()]] - `calls` [EXTRACTED]
 - [[crafting.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[isShearable()]] - `calls` [EXTRACTED]
 - [[obtention.test.js]] - `calls` [EXTRACTED]
 

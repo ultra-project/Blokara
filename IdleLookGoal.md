@@ -12,11 +12,11 @@ tags:
 # IdleLookGoal
 
 ## Connections
-- [[dot-canContinue()_10]] - `method` [EXTRACTED]
-- [[dot-canStart()_10]] - `method` [EXTRACTED]
-- [[dot-constructor()_19]] - `method` [EXTRACTED]
-- [[dot-start()_11]] - `method` [EXTRACTED]
-- [[dot-stop()_10]] - `method` [EXTRACTED]
+- [[dot-canContinue()_11]] - `method` [EXTRACTED]
+- [[dot-canStart()_11]] - `method` [EXTRACTED]
+- [[dot-constructor()_22]] - `method` [EXTRACTED]
+- [[dot-start()_13]] - `method` [EXTRACTED]
+- [[dot-stop()_11]] - `method` [EXTRACTED]
 - [[dot-tick()_12]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]

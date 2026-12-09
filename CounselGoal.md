@@ -12,10 +12,10 @@ tags:
 # CounselGoal
 
 ## Connections
-- [[dot-canStart()_20]] - `method` [EXTRACTED]
-- [[dot-constructor()_79]] - `method` [EXTRACTED]
-- [[dot-start()_23]] - `method` [EXTRACTED]
-- [[dot-stop()_22]] - `method` [EXTRACTED]
+- [[dot-canStart()_22]] - `method` [EXTRACTED]
+- [[dot-constructor()_80]] - `method` [EXTRACTED]
+- [[dot-start()_25]] - `method` [EXTRACTED]
+- [[dot-stop()_24]] - `method` [EXTRACTED]
 - [[dot-tick()_31]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]

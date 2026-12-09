@@ -1,12 +1,12 @@
 ---
 source_file: "tests/gameplay.test.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # set()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gameplay.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,19 +1,25 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Throwables"
-location: "L42"
+community: ".step"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/step
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[dot-bindEvents()]] - `calls` [EXTRACTED]
+- [[dot-onChange()_2]] - `calls` [INFERRED]
+- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
+- [[Experience]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[createCrack()]] - `calls` [EXTRACTED]
+- [[createHighlight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/step

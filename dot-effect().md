@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: ".breakTarget"
+community: "Vitals"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/breakTarget
+  - community/Vitals
 ---
 
 # .effect()
@@ -16,4 +16,4 @@ tags:
 - [[dot-hasEffect()]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/breakTarget
+#graphify/code #graphify/EXTRACTED #community/Vitals

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-think()]] - `calls` [EXTRACTED]
-- [[dot-updateTarget()_1]] - `calls` [EXTRACTED]
+- [[dot-updateTarget()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 - [[effectiveSkyLight()]] - `calls` [EXTRACTED]
 

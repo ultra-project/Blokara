@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AROUND]] - `contains` [EXTRACTED]
-- [[B()_1]] - `contains` [EXTRACTED]
+- [[B()]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -46,7 +46,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
 - [[dayTicks()]] - `imports` [EXTRACTED]
-- [[def()_1]] - `contains` [EXTRACTED]
+- [[def()]] - `contains` [EXTRACTED]
 - [[detonate()]] - `contains` [EXTRACTED]
 - [[doorTick()]] - `indirect_call` [INFERRED]
 - [[dynamite.test.js]] - `imports_from` [EXTRACTED]
@@ -54,6 +54,7 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[extend()]] - `contains` [EXTRACTED]
+- [[fire.js]] - `imports_from` [EXTRACTED]
 - [[forceSchedule()]] - `contains` [EXTRACTED]
 - [[frameHandlers]] - `contains` [EXTRACTED]
 - [[fuseDue]] - `contains` [EXTRACTED]

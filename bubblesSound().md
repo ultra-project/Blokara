@@ -1,21 +1,21 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "offline.js"
-location: "L108"
+community: "synth.js"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/synthjs
 ---
 
 # bubblesSound()
 
 ## Connections
-- [[dot-update()_14]] - `indirect_call` [INFERRED]
+- [[dot-update()_16]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[bubble()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]
 - [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/synthjs

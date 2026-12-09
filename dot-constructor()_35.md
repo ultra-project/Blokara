@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "audio.test.js"
-location: "L23"
+community: "NameTagEditor"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/NameTagEditor
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-close()_1]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/NameTagEditor

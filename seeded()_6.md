@@ -1,18 +1,17 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "blocks.js"
-location: "L43"
+community: "constants.js"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/constantsjs
 ---
 
 # seeded()
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_9]] - `calls` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

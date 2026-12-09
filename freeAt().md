@@ -2,7 +2,7 @@
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
 community: "blocks-behaviors.js"
-location: "L56"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[isAir()]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 

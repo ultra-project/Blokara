@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "buildModel"
-location: "L28"
+community: "NetherGenerator.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

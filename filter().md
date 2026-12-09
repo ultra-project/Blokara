@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "offline.js"
+community: "synth.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/synthjs
 ---
 
 # filter()
@@ -16,6 +16,7 @@ tags:
 - [[caveWhisper()]] - `calls` [EXTRACTED]
 - [[clack()]] - `calls` [EXTRACTED]
 - [[dripSound()]] - `calls` [EXTRACTED]
+- [[fireSound()]] - `calls` [EXTRACTED]
 - [[hiss()]] - `calls` [EXTRACTED]
 - [[lavaSound()]] - `calls` [EXTRACTED]
 - [[mobVoices.js]] - `imports` [EXTRACTED]
@@ -23,4 +24,4 @@ tags:
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[vocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/synthjs

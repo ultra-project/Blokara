@@ -15,6 +15,7 @@ tags:
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 - [[blocs.js]] - `imports` [EXTRACTED]
+- [[fire.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.js]] - `imports` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
 - [[mobilier.js]] - `imports` [EXTRACTED]

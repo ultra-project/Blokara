@@ -2,7 +2,7 @@
 source_file: "src/world/simulation.js"
 type: "code"
 community: "Simulation"
-location: "L488"
+location: "L489"
 tags:
   - graphify/code
   - graphify/EXTRACTED

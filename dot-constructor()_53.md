@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L35"
+community: "i18n.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/i18njs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/i18njs

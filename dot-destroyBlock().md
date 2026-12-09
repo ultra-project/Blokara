@@ -2,7 +2,7 @@
 source_file: "src/world/simulation.js"
 type: "code"
 community: "Simulation"
-location: "L393"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .destroyBlock()
 
 ## Connections
-- [[dot-get()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[dot-replace()]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
 

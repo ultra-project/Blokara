@@ -12,12 +12,13 @@ tags:
 # .onBlockChanged()
 
 ## Connections
-- [[dot-get()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[dot-lavaRate()]] - `calls` [EXTRACTED]
 - [[dot-mixLava()]] - `calls` [EXTRACTED]
 - [[dot-scheduleTick()]] - `calls` [EXTRACTED]
 - [[dot-setBlock()]] - `calls` [INFERRED]
 - [[Simulation]] - `method` [EXTRACTED]
 - [[neighborChanged()]] - `calls` [EXTRACTED]
+- [[tickOnSet()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Simulation

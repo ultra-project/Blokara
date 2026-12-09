@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # BlockEntities.js
@@ -26,10 +26,11 @@ tags:
 - [[SMELT_XP]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
+- [[fire.test.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[fuelValue()]] - `imports` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -39,11 +40,13 @@ tags:
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
+- [[syncFurnaceLit()]] - `contains` [EXTRACTED]
 - [[takeFurnaceXp()]] - `contains` [EXTRACTED]
 - [[tickBrewingStand()]] - `imports` [EXTRACTED]
 - [[tickFurnace()]] - `contains` [EXTRACTED]
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
+- [[withState()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

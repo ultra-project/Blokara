@@ -1,19 +1,19 @@
 ---
 source_file: "src/audio/offline.js"
 type: "code"
-community: "offline.js"
+community: "synth.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/offlinejs
+  - community/synthjs
 ---
 
 # offline.js
 
 ## Connections
 - [[AudioEngine.js]] - `imports_from` [EXTRACTED]
-- [[RECIPES_1]] - `contains` [EXTRACTED]
+- [[RECIPES]] - `contains` [EXTRACTED]
 - [[VolumeSettings]] - `imports` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[thwackSound()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/offlinejs
+#graphify/code #graphify/INFERRED #community/synthjs

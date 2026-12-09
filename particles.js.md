@@ -26,7 +26,7 @@ tags:
 - [[mobMid()]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_1]] - `contains` [EXTRACTED]
+- [[rnd()_2]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[waterfalls.js]] - `imports_from` [EXTRACTED]
 

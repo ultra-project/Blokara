@@ -8,11 +8,11 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[dot-constructor()_98]] - code - src/render/Quality.js
+- [[dot-constructor()_90]] - code - src/render/Quality.js
 - [[dot-level()]] - code - src/render/Quality.js
 - [[dot-reset()_2]] - code - src/render/Quality.js
-- [[dot-step()_5]] - code - src/render/Quality.js
-- [[dot-tick()_43]] - code - src/render/Quality.js
+- [[dot-step()_4]] - code - src/render/Quality.js
+- [[dot-tick()_34]] - code - src/render/Quality.js
 - [[QUALITY_IDS]] - code - src/render/Quality.js
 - [[QUALITY_LEVELS]] - code - src/render/Quality.js
 - [[Quality.js]] - code - src/render/Quality.js
@@ -39,9 +39,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_i18n.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_PlayerView]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_PlayerView]]
 
 ## Top bridge nodes
 - [[options_1]] - degree 7, connects to 3 communities

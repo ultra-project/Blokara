@@ -1,22 +1,21 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "attelage.js"
-location: "L55"
+community: "dynamite.test.js"
+location: "L169"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/attelagejs
+  - graphify/INFERRED
+  - community/dynamitetestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-put()]] - `calls` [EXTRACTED]
-- [[LeashRenderer]] - `method` [EXTRACTED]
-- [[collarPoint()]] - `calls` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_20]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 - [[frame()_1]] - `calls` [INFERRED]
-- [[holderPoint()]] - `calls` [EXTRACTED]
-- [[ropePoints()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/INFERRED #community/dynamitetestjs

@@ -1,33 +1,33 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: ".tick"
+community: "Vehicle.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Vehiclejs
 ---
 
 # Vehicle
 
 ## Connections
 - [[dot-alive()_1]] - `method` [EXTRACTED]
-- [[dot-attach()]] - `method` [EXTRACTED]
-- [[dot-constructor()_53]] - `method` [EXTRACTED]
+- [[dot-attach()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_49]] - `method` [EXTRACTED]
 - [[dot-detach()_2]] - `method` [EXTRACTED]
 - [[dot-hit()]] - `method` [EXTRACTED]
 - [[dot-input()]] - `method` [EXTRACTED]
 - [[dot-position()_3]] - `method` [EXTRACTED]
 - [[dot-railAt()]] - `method` [EXTRACTED]
-- [[dot-render()_6]] - `method` [EXTRACTED]
-- [[dot-seat()_1]] - `method` [EXTRACTED]
+- [[dot-render()_5]] - `method` [EXTRACTED]
+- [[dot-seat()]] - `method` [EXTRACTED]
 - [[dot-serialize()_4]] - `method` [EXTRACTED]
 - [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
-- [[dot-tick()_30]] - `method` [EXTRACTED]
+- [[dot-tick()_22]] - `method` [EXTRACTED]
 - [[dot-tickBoat()]] - `method` [EXTRACTED]
 - [[dot-tickCart()]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Vehicle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

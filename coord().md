@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "blocks.js"
+community: "InventoryScreen"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/InventoryScreen
 ---
 
 # coord()
@@ -15,4 +15,4 @@ tags:
 - [[CommandError]] - `calls` [EXTRACTED]
 - [[commands.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

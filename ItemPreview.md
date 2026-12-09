@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-clear()]] - `method` [EXTRACTED]
-- [[dot-constructor()_106]] - `calls` [EXTRACTED]
-- [[dot-constructor()_8]] - `method` [EXTRACTED]
+- [[dot-constructor()_63]] - `calls` [EXTRACTED]
+- [[dot-constructor()_4]] - `method` [EXTRACTED]
 - [[dot-hide()]] - `method` [EXTRACTED]
 - [[dot-init()]] - `method` [EXTRACTED]
 - [[dot-loop()]] - `method` [EXTRACTED]
 - [[dot-place()]] - `method` [EXTRACTED]
-- [[dot-prepare()_1]] - `method` [EXTRACTED]
+- [[dot-prepare()]] - `method` [EXTRACTED]
 - [[dot-setObject()]] - `method` [EXTRACTED]
 - [[dot-show()]] - `method` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]

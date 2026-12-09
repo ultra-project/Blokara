@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-clear()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_21]] - `method` [EXTRACTED]
+- [[dot-constructor()_20]] - `method` [EXTRACTED]
 - [[dot-pending()]] - `method` [EXTRACTED]
-- [[dot-remove()]] - `method` [EXTRACTED]
-- [[dot-spawn()_1]] - `method` [EXTRACTED]
-- [[dot-update()_1]] - `method` [EXTRACTED]
+- [[dot-remove()_1]] - `method` [EXTRACTED]
+- [[dot-spawn()]] - `method` [EXTRACTED]
+- [[dot-update()_4]] - `method` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]

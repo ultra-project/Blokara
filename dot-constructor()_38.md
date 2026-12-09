@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "minimap.test.js"
-location: "L94"
+community: "audio.test.js"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

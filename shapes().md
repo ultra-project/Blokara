@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "buildModel"
+community: "elise-entities.test.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/elise-entitiestestjs
 ---
 
 # shapes()
@@ -17,4 +17,4 @@ tags:
 - [[creatures-lot6.test.js]] - `contains` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

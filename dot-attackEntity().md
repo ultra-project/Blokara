@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".breakTarget"
+community: ".damage"
 location: "L919"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/breakTarget
+  - community/damage
 ---
 
 # .attackEntity()
@@ -19,4 +19,4 @@ tags:
 - [[bonusDamage()]] - `calls` [EXTRACTED]
 - [[strengthBonus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/breakTarget
+#graphify/code #graphify/EXTRACTED #community/damage

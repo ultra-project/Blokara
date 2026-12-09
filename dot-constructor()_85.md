@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/light.js"
 type: "code"
-community: "buildGoals"
-location: "L567"
+community: "LightEngine"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[SwimGoal]] - `method` [EXTRACTED]
+- [[LightEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/LightEngine

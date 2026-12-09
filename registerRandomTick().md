@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[blocs.js]] - `imports` [EXTRACTED]
+- [[fire.js]] - `imports` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
 - [[nature.js]] - `imports` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]

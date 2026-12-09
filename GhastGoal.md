@@ -12,12 +12,12 @@ tags:
 # GhastGoal
 
 ## Connections
-- [[dot-canContinue()_6]] - `method` [EXTRACTED]
-- [[dot-canStart()_6]] - `method` [EXTRACTED]
-- [[dot-constructor()_13]] - `method` [EXTRACTED]
+- [[dot-canContinue()_7]] - `method` [EXTRACTED]
+- [[dot-canStart()_7]] - `method` [EXTRACTED]
+- [[dot-constructor()_14]] - `method` [EXTRACTED]
 - [[dot-pick()_2]] - `method` [EXTRACTED]
-- [[dot-start()_7]] - `method` [EXTRACTED]
-- [[dot-stop()_6]] - `method` [EXTRACTED]
+- [[dot-start()_8]] - `method` [EXTRACTED]
+- [[dot-stop()_7]] - `method` [EXTRACTED]
 - [[dot-tick()_8]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]

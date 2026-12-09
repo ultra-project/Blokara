@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
 community: "i18n.js"
-location: "L166"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,8 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-done()]] - `calls` [EXTRACTED]
-- [[dot-onClose()_1]] - `calls` [EXTRACTED]
-- [[dot-startSign()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[dot-constructor()_53]] - `calls` [EXTRACTED]
+- [[dot-onClose()_2]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/i18njs

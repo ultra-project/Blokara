@@ -8,11 +8,11 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[dot-canContinue()_12]] - code - src/entity/ai.js
-- [[dot-canStart()_13]] - code - src/entity/ai.js
-- [[dot-constructor()_24]] - code - src/entity/ai.js
-- [[dot-stop()_13]] - code - src/entity/ai.js
-- [[dot-tick()_15]] - code - src/entity/ai.js
+- [[dot-canContinue()_14]] - code - src/entity/ai.js
+- [[dot-canStart()_16]] - code - src/entity/ai.js
+- [[dot-constructor()_33]] - code - src/entity/ai.js
+- [[dot-stop()_17]] - code - src/entity/ai.js
+- [[dot-tick()_17]] - code - src/entity/ai.js
 - [[FollowParentGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)

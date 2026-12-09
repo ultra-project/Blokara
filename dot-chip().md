@@ -16,8 +16,8 @@ tags:
 - [[dot-blockHit()]] - `calls` [EXTRACTED]
 - [[dot-brushDust()]] - `calls` [EXTRACTED]
 - [[dot-dust()]] - `calls` [EXTRACTED]
-- [[dot-spawn()]] - `calls` [INFERRED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

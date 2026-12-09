@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/index.js"
 type: "code"
-community: "getItem"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # gameplay/index.js
@@ -24,6 +24,8 @@ tags:
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
 - [[dynamite.test.js]] - `imports_from` [EXTRACTED]
 - [[elise.js]] - `imports_from` [EXTRACTED]
+- [[fire.js]] - `imports_from` [EXTRACTED]
+- [[fire.test.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports_from` [EXTRACTED]
@@ -58,4 +60,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocksjs

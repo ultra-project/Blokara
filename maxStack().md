@@ -12,7 +12,7 @@ tags:
 # maxStack()
 
 ## Connections
-- [[dot-add()]] - `calls` [EXTRACTED]
+- [[dot-add()_3]] - `calls` [EXTRACTED]
 - [[dot-addToArray()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-clickCreative()]] - `calls` [EXTRACTED]

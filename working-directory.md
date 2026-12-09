@@ -12,6 +12,6 @@ tags:
 # working-directory
 
 ## Connections
-- [[steps_4]] - `contains` [EXTRACTED]
+- [[steps_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

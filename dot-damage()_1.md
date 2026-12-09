@@ -1,21 +1,30 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Mob"
-location: "L718"
+community: ".damage"
+location: "L988"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/damage
 ---
 
 # .damage()
 
 ## Connections
-- [[dot-die()]] - `calls` [EXTRACTED]
-- [[dot-lifeCycle()]] - `calls` [EXTRACTED]
-- [[dot-simulate()]] - `calls` [EXTRACTED]
-- [[dot-simulateSwim()]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
+- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
+- [[dot-changed()]] - `calls` [INFERRED]
+- [[dot-damage()_2]] - `calls` [INFERRED]
+- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_6]] - `calls` [INFERRED]
+- [[dot-onHurt()]] - `calls` [EXTRACTED]
+- [[dot-set()_6]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
+- [[armorEnchantReduction()]] - `calls` [EXTRACTED]
+- [[ignoresWear()]] - `calls` [EXTRACTED]
+- [[maxDurability()]] - `calls` [EXTRACTED]
+- [[reduceDamage()]] - `calls` [EXTRACTED]
+- [[shieldBlocks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/damage

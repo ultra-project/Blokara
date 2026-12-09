@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "ChunkWriter"
-location: "L60"
+community: "NetherGenerator.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

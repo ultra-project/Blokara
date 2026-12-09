@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-classify()]] - `calls` [EXTRACTED]
 - [[dot-fbm2D()]] - `calls` [INFERRED]
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[dot-getBiome()_2]] - `calls` [EXTRACTED]
 - [[dot-getBiome3D()_2]] - `calls` [EXTRACTED]
 - [[dot-getHeight()_2]] - `calls` [EXTRACTED]

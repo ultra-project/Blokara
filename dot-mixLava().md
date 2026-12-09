@@ -2,7 +2,7 @@
 source_file: "src/world/simulation.js"
 type: "code"
 community: "Simulation"
-location: "L415"
+location: "L416"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .mixLava()
 
 ## Connections
-- [[dot-get()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
 

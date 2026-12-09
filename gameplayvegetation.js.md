@@ -12,7 +12,7 @@ tags:
 # gameplay/vegetation.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[AMETHYST_STAGES]] - `contains` [EXTRACTED]
 - [[BLOCK_BY_KEY]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[box()_2]] - `contains` [EXTRACTED]
 - [[boxes()_1]] - `indirect_call` [INFERRED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
-- [[def()_5]] - `contains` [EXTRACTED]
+- [[def()_4]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]

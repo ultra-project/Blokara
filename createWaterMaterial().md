@@ -12,7 +12,7 @@ tags:
 # createWaterMaterial()
 
 ## Connections
-- [[dot-constructor()_88]] - `calls` [EXTRACTED]
+- [[dot-constructor()_46]] - `calls` [EXTRACTED]
 - [[WaterMaterial.js]] - `contains` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 

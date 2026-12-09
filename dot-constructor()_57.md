@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "attelage.js"
-location: "L28"
+community: "explosionFX.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

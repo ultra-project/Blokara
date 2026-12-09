@@ -1,21 +1,18 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Simulation"
-location: "L280"
+community: "buildGoals"
+location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/buildGoals
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-run()_1]] - `calls` [EXTRACTED]
-- [[dot-runRandom()]] - `calls` [EXTRACTED]
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-update()_18]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-chase()]] - `calls` [EXTRACTED]
+- [[ExplodeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/buildGoals

@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[dot-buildingColumn()]] - `calls` [EXTRACTED]
+- [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]
 - [[addCompost()]] - `calls` [EXTRACTED]
@@ -48,6 +49,8 @@ tags:
 - [[featuresvegetation.js]] - `imports` [EXTRACTED]
 - [[fenceAlong()]] - `calls` [EXTRACTED]
 - [[fillFrame()]] - `calls` [EXTRACTED]
+- [[fire.js]] - `imports` [EXTRACTED]
+- [[fire.test.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
@@ -91,6 +94,7 @@ tags:
 - [[stateKeyOf()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[swapBase()]] - `calls` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
 - [[toggle()]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[trees.js]] - `imports` [EXTRACTED]

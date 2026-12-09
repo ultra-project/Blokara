@@ -1,17 +1,18 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "WorldStorage"
-location: "L29"
+community: "surroundings.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStorage
+  - community/surroundingsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStorage
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

@@ -2,7 +2,7 @@
 source_file: "src/world/simulation.js"
 type: "code"
 community: "Simulation"
-location: "L496"
+location: "L497"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .flowCosts()
 
 ## Connections
-- [[dot-get()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[dot-liquidTick()]] - `calls` [EXTRACTED]
 - [[dot-passable()]] - `calls` [EXTRACTED]
 - [[dot-slope()]] - `calls` [EXTRACTED]

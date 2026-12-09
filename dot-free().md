@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-acquire()]] - `calls` [EXTRACTED]
-- [[dot-clear()_3]] - `calls` [EXTRACTED]
+- [[dot-clear()_2]] - `calls` [EXTRACTED]
 - [[dot-sweep()]] - `calls` [EXTRACTED]
 - [[VoicePool]] - `method` [EXTRACTED]
 

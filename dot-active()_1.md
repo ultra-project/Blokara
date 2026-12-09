@@ -1,17 +1,17 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "initAudioAndParticles"
-location: "L19"
+community: "Fishing"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/Fishing
 ---
 
 # .active()
 
 ## Connections
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/Fishing

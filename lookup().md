@@ -21,6 +21,7 @@ tags:
 - [[randomTick()]] - `calls` [EXTRACTED]
 - [[scheduledTick()]] - `calls` [EXTRACTED]
 - [[selectionBoxes()]] - `calls` [EXTRACTED]
+- [[tickOnSet()]] - `calls` [EXTRACTED]
 - [[useBlock()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,22 +1,18 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Throwables"
-location: "L157"
+community: ".step"
+location: "L274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/step
 ---
 
 # .update()
 
 ## Connections
-- [[dot-hitsMob()]] - `calls` [EXTRACTED]
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()_1]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
-- [[run()_12]] - `calls` [INFERRED]
-- [[solidAt()]] - `calls` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/step

@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/nether-behaviors.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "behaviors.js"
-location: "L34"
+community: "fire.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/firejs
 ---
 
 # ETERNAL
 
 ## Connections
-- [[nether-behaviors.js]] - `contains` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/firejs

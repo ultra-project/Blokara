@@ -8,11 +8,11 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-canContinue()_10]] - code - src/entity/ai.js
-- [[dot-canStart()_10]] - code - src/entity/ai.js
-- [[dot-constructor()_19]] - code - src/entity/ai.js
-- [[dot-start()_11]] - code - src/entity/ai.js
-- [[dot-stop()_10]] - code - src/entity/ai.js
+- [[dot-canContinue()_11]] - code - src/entity/ai.js
+- [[dot-canStart()_11]] - code - src/entity/ai.js
+- [[dot-constructor()_22]] - code - src/entity/ai.js
+- [[dot-start()_13]] - code - src/entity/ai.js
+- [[dot-stop()_11]] - code - src/entity/ai.js
 - [[dot-tick()_12]] - code - src/entity/ai.js
 - [[IdleLookGoal]] - code - src/entity/ai.js
 

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nature.test.js"
+source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "nature.test.js"
-location: "L25"
+community: "blockIndex"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/blockIndex
 ---
 
 # FLOWERS
 
 ## Connections
-- [[nature.test.js]] - `contains` [EXTRACTED]
+- [[featuresvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

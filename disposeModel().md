@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "buildModel"
+community: "elise-entities.test.js"
 location: "L3207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/elise-entitiestestjs
 ---
 
 # disposeModel()
@@ -36,4 +36,4 @@ tags:
 - [[shapes()]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

@@ -1,17 +1,20 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "main.js"
-location: "L26"
+community: "audio.test.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

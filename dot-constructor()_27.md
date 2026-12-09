@@ -1,17 +1,18 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "Spring"
-location: "L181"
+community: "initAudioAndParticles"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Spring
+  - community/initAudioAndParticles
 ---
 
 # .constructor()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Spring
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

@@ -12,7 +12,7 @@ tags:
 # .get()
 
 ## Connections
-- [[dot-damage()_2]] - `calls` [INFERRED]
+- [[dot-damage()_1]] - `calls` [INFERRED]
 - [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
 - [[dot-pickBlock()]] - `calls` [INFERRED]
 - [[dot-selectedStack()]] - `calls` [INFERRED]

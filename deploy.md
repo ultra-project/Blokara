@@ -16,6 +16,6 @@ tags:
 - [[jobs]] - `contains` [EXTRACTED]
 - [[needs]] - `contains` [EXTRACTED]
 - [[runs-on_1]] - `contains` [EXTRACTED]
-- [[steps_1]] - `contains` [EXTRACTED]
+- [[steps_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pagesyml

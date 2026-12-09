@@ -1,0 +1,23 @@
+---
+source_file: "src/world/flammability.js"
+type: "code"
+community: "fire.js"
+location: "L51"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/firejs
+---
+
+# neighbourCatch()
+
+## Connections
+- [[blocks-behaviors.js]] - `imports` [EXTRACTED]
+- [[canSurvive()]] - `calls` [EXTRACTED]
+- [[fire.js]] - `imports` [EXTRACTED]
+- [[fire.test.js]] - `imports` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
+- [[flammability.js]] - `contains` [EXTRACTED]
+- [[lavaTick()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/firejs

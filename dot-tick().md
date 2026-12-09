@@ -1,22 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: ".breakTarget"
-location: "L94"
+community: "ItemEntity"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/breakTarget
+  - community/ItemEntity
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
-- [[dot-damage()]] - `calls` [EXTRACTED]
-- [[dot-hasEffect()]] - `calls` [EXTRACTED]
-- [[dot-heal()]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/breakTarget
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

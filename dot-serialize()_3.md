@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".tick"
+community: "Vehicle.js"
 location: "L1746"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/tick
+  - community/Vehiclejs
 ---
 
 # .serialize()
@@ -16,4 +16,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[save()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/tick
+#graphify/code #graphify/INFERRED #community/Vehiclejs

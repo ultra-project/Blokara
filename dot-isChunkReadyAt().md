@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: "isSolid"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/isSolid
 ---
 
 # .isChunkReadyAt()
@@ -16,4 +16,4 @@ tags:
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/isSolid

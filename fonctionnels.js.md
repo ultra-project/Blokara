@@ -12,7 +12,7 @@ tags:
 # fonctionnels.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[BOOKSHELF_SLOTS]] - `contains` [EXTRACTED]
 - [[CAMPFIRE_COOK_TICKS]] - `contains` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[campfireResult()]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
 - [[cauldronUse()]] - `contains` [EXTRACTED]
-- [[consume()_2]] - `contains` [EXTRACTED]
+- [[consume()_3]] - `contains` [EXTRACTED]
 - [[containerAt()]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[face6()_1]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[held()_1]] - `contains` [EXTRACTED]
 - [[heldItem()]] - `contains` [EXTRACTED]
 - [[isBook()]] - `contains` [EXTRACTED]

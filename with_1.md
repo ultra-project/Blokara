@@ -15,6 +15,6 @@ tags:
 - [[include-hidden-files]] - `contains` [EXTRACTED]
 - [[name_4]] - `contains` [EXTRACTED]
 - [[path_2]] - `contains` [EXTRACTED]
-- [[steps_4]] - `contains` [EXTRACTED]
+- [[steps_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

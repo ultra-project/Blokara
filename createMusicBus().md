@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "music.js"
+community: "initAudioAndParticles"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/initAudioAndParticles
 ---
 
 # createMusicBus()
@@ -17,4 +17,4 @@ tags:
 - [[offline.js]] - `imports` [EXTRACTED]
 - [[renderWav()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 29
 ---
 
 # rgb
 
-**Members:** 30 nodes
+**Members:** 29 nodes
 
 ## Members
 - [[abeille()]] - code - src/entity/models.js
@@ -15,6 +15,7 @@ members: 30
 - [[chat()]] - code - src/entity/models.js
 - [[chauve_souris()]] - code - src/entity/models.js
 - [[cheval()]] - code - src/entity/models.js
+- [[chevre()]] - code - src/entity/models.js
 - [[dauphin()]] - code - src/entity/models.js
 - [[dromadaire()]] - code - src/entity/models.js
 - [[eyes()]] - code - src/entity/models.js
@@ -23,9 +24,7 @@ members: 30
 - [[grenouille()]] - code - src/entity/models.js
 - [[herisson()]] - code - src/entity/models.js
 - [[lama()]] - code - src/entity/models.js
-- [[lapin()]] - code - src/entity/models.js
 - [[loup()]] - code - src/entity/models.js
-- [[lucine()]] - code - src/entity/models.js
 - [[orque()]] - code - src/entity/models.js
 - [[ours_polaire()]] - code - src/entity/models.js
 - [[panda()]] - code - src/entity/models.js
@@ -47,8 +46,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_models.js]]
-- 32 edges to [[_COMMUNITY_vnoise]]
+- 33 edges to [[_COMMUNITY_models.js]]
+- 33 edges to [[_COMMUNITY_vnoise]]
 - 31 edges to [[_COMMUNITY_mul]]
 - 13 edges to [[_COMMUNITY_headPainter]]
 - 4 edges to [[_COMMUNITY_momie]]
@@ -56,7 +55,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[rgb()]] - degree 92, connects to 5 communities
+- [[eyes()]] - degree 14, connects to 3 communities
+- [[chevre()]] - degree 6, connects to 3 communities
 - [[cheval()]] - degree 5, connects to 3 communities
 - [[dromadaire()]] - degree 5, connects to 3 communities
-- [[fouisseur()]] - degree 5, connects to 3 communities
-- [[lapin()]] - degree 5, connects to 3 communities

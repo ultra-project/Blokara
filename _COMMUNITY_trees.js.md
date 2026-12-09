@@ -14,7 +14,7 @@ members: 37
 - [[POPLAR_LEAVES]] - code - src/world/features/trees.js
 - [[SOFT]] - code - src/world/features/trees.js
 - [[VINES]] - code - src/world/features/trees.js
-- [[WOOD_1]] - code - src/world/features/trees.js
+- [[WOOD]] - code - src/world/features/trees.js
 - [[acacia()]] - code - src/world/features/trees.js
 - [[acajou()]] - code - src/world/features/trees.js
 - [[acajouGeant()]] - code - src/world/features/trees.js
@@ -54,16 +54,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_nature.test.js]]
+- 5 edges to [[_COMMUNITY_behaviors.js]]
 - 5 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_mulberry32]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_asie.test.js]]
 - 2 edges to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
+- 1 edge to [[_COMMUNITY_citadelle.js]]
 
 ## Top bridge nodes
-- [[trees.js]] - degree 53, connects to 7 communities
+- [[trees.js]] - degree 53, connects to 8 communities
 - [[chenePale()]] - degree 6, connects to 1 community
 - [[erable()]] - degree 5, connects to 1 community
 - [[beeNest()]] - degree 4, connects to 1 community

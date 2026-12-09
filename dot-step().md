@@ -1,17 +1,17 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Spring"
-location: "L185"
+community: "Tutorial"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Spring
+  - community/Tutorial
 ---
 
 # .step()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Spring
+#graphify/code #graphify/EXTRACTED #community/Tutorial
