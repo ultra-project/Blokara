@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ChunkWriter"
-location: "L187"
+community: "CloudGoal"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/CloudGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Structures]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/CloudGoal

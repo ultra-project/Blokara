@@ -1,8 +1,8 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
 community: "withState"
-location: "L194"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # SOFT
 
 ## Connections
-- [[water.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/withState

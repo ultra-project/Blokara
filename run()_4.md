@@ -1,18 +1,17 @@
 ---
-source_file: "tests/throwables.test.js"
+source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "Throwables"
-location: "L20"
+community: "portalOpening.test.js"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/portalOpeningtestjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_13]] - `calls` [INFERRED]
-- [[throwables.test.js]] - `contains` [EXTRACTED]
+- [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/portalOpeningtestjs

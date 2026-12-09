@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "enchanting.js"
-location: "L759"
+community: "stations.js"
+location: "L762"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantingjs
+  - community/stationsjs
 ---
 
 # .renderEnchant()
 
 ## Connections
-- [[dot-render()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[applyBook()]] - `calls` [EXTRACTED]
 - [[bookCost()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[isEnchantable()]] - `calls` [EXTRACTED]
 - [[offerRunes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantingjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

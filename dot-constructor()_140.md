@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "EatGrassGoal"
-location: "L200"
+community: "blockTextures.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EatGrassGoal
+  - community/blockTexturesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[EatGrassGoal]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EatGrassGoal
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

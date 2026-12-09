@@ -12,7 +12,7 @@ tags:
 # .constructor()
 
 ## Connections
-- [[dot-close()_11]] - `calls` [EXTRACTED]
+- [[dot-close()_10]] - `calls` [EXTRACTED]
 - [[TradeScreen]] - `method` [EXTRACTED]
 - [[parchmentTexture()]] - `calls` [EXTRACTED]
 - [[plankTexture()]] - `calls` [EXTRACTED]

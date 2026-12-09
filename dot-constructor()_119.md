@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "AudioEngine"
-location: "L17"
+community: "introWater.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AudioEngine
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-start()_34]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AudioEngine
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

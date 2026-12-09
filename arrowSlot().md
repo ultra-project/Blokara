@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "attelage.test.js"
+community: "BLOCK_DEFS"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/BLOCK_DEFS
 ---
 
 # arrowSlot()
@@ -17,4 +17,4 @@ tags:
 - [[takeArrow()]] - `calls` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

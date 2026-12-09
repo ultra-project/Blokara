@@ -24,6 +24,7 @@ tags:
 - [[particles.js]] - `contains` [EXTRACTED]
 - [[passageFX.js]] - `imports` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
+- [[potionFX.js]] - `imports` [EXTRACTED]
 - [[shellBoxes.js]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `imports` [EXTRACTED]

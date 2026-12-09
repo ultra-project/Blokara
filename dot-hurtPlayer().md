@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "EntityManager"
-location: "L535"
+location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED

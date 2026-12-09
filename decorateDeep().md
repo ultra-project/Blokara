@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "withState"
+community: "BLOCK"
 location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK
 ---
 
 # decorateDeep()
@@ -19,4 +19,4 @@ tags:
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK

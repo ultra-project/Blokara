@@ -12,14 +12,14 @@ tags:
 # Arrow
 
 ## Connections
-- [[dot-attach()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_148]] - `method` [EXTRACTED]
-- [[dot-detach()_3]] - `method` [EXTRACTED]
+- [[dot-attach()]] - `method` [EXTRACTED]
+- [[dot-constructor()]] - `method` [EXTRACTED]
+- [[dot-detach()]] - `method` [EXTRACTED]
 - [[dot-dispenseArrow()]] - `calls` [EXTRACTED]
-- [[dot-render()_9]] - `method` [EXTRACTED]
+- [[dot-render()]] - `method` [EXTRACTED]
 - [[dot-shootArrow()]] - `calls` [EXTRACTED]
 - [[dot-shootPlayerArrow()]] - `calls` [EXTRACTED]
-- [[dot-tick()_56]] - `method` [EXTRACTED]
+- [[dot-tick()]] - `method` [EXTRACTED]
 - [[Arrow.js]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 

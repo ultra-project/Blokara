@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "blockTextures.js"
-location: "L110"
+community: "WeatherState"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/WeatherState
 ---
 
 # .update()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

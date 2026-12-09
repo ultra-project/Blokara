@@ -1,28 +1,28 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "balise.js"
+community: "beaconBeams.js"
 location: "L339"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/beaconBeamsjs
 ---
 
 # .updateRig()
 
 ## Connections
 - [[dot-ambient()]] - `calls` [EXTRACTED]
-- [[dot-burst()_1]] - `calls` [EXTRACTED]
+- [[dot-burst()_3]] - `calls` [EXTRACTED]
 - [[dot-launchRing()]] - `calls` [EXTRACTED]
 - [[dot-shard()]] - `calls` [EXTRACTED]
 - [[dot-suck()]] - `calls` [EXTRACTED]
 - [[dot-tierSparks()]] - `calls` [EXTRACTED]
-- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[dot-update()_38]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
+- [[clamp01()_6]] - `calls` [EXTRACTED]
 - [[easeIn()_1]] - `calls` [EXTRACTED]
-- [[easeOut()]] - `calls` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[easeOut()_2]] - `calls` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

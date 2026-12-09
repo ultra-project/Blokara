@@ -1,19 +1,20 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "crafting.js"
-location: "L54"
+community: "getItem"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/getItem
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[seeded()_2]] - `calls` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[makeWorld()_4]] - `calls` [EXTRACTED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/getItem

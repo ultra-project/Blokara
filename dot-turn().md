@@ -12,8 +12,8 @@ tags:
 # .turn()
 
 ## Connections
-- [[dot-constructor()_47]] - `calls` [EXTRACTED]
-- [[dot-render()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_16]] - `calls` [EXTRACTED]
+- [[dot-render()_2]] - `calls` [EXTRACTED]
 - [[BookScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BookScreen

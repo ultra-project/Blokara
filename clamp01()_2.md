@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "balise.js"
-location: "L34"
+community: "discFX.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/discFXjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[beaconBeams.js]] - `contains` [EXTRACTED]
-- [[vivid()]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

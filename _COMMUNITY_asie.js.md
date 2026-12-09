@@ -28,7 +28,7 @@ members: 34
 - [[pathAt()]] - code - src/world/structures/village.js
 - [[planTemple()]] - code - src/world/structures/asie.js
 - [[planVillage()]] - code - src/world/structures/village.js
-- [[platform()]] - code - src/world/structures/asie.js
+- [[platform()_1]] - code - src/world/structures/asie.js
 - [[plaza()]] - code - src/world/structures/village.js
 - [[pond()]] - code - src/world/structures/asie.js
 - [[road()]] - code - src/world/structures/village.js
@@ -51,17 +51,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_structuresindex.js]]
-- 13 edges to [[_COMMUNITY_withState]]
+- 21 edges to [[_COMMUNITY_structuresindex.js]]
+- 11 edges to [[_COMMUNITY_withState]]
+- 8 edges to [[_COMMUNITY_BLOCK]]
 - 5 edges to [[_COMMUNITY_hash2D]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_Weather.js]]
-- 2 edges to [[_COMMUNITY_nature.test.js]]
+- 4 edges to [[_COMMUNITY_citadelle.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_Weather.js]]
 
 ## Top bridge nodes
 - [[asie.js]] - degree 32, connects to 7 communities
 - [[village.js]] - degree 32, connects to 7 communities
+- [[planTemple()]] - degree 12, connects to 2 communities
+- [[planVillage()]] - degree 12, connects to 2 communities
 - [[house()]] - degree 5, connects to 2 communities
-- [[farm()]] - degree 4, connects to 2 communities
-- [[planTemple()]] - degree 12, connects to 1 community

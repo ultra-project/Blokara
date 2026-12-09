@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "ItemEntity"
-location: "L69"
+community: "getItem"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntity
+  - community/getItem
 ---
 
 # .tick()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntity
+#graphify/code #graphify/EXTRACTED #community/getItem

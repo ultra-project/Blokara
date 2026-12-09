@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[drawBannerIcon()]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `contains` [EXTRACTED]
-- [[px()_1]] - `calls` [EXTRACTED]
+- [[px()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "ItemEntity"
-location: "L134"
+community: "Experience"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntity
+  - community/Experience
 ---
 
 # .serialize()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[round2()]] - `calls` [EXTRACTED]
+- [[dot-serialize()_4]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntity
+#graphify/code #graphify/EXTRACTED #community/Experience

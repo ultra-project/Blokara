@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampes.js"
 type: "code"
-community: "behaviors.js"
+community: "mobilier.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/mobilierjs
 ---
 
 # isPole()
@@ -15,4 +15,4 @@ tags:
 - [[poleGrip()]] - `calls` [EXTRACTED]
 - [[rampes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "behaviors.js"
-location: "L20"
+community: "withState"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/withState
 ---
 
 # def()
 
 ## Connections
-- [[boxes()]] - `calls` [EXTRACTED]
-- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[cauldronUse()]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[isCampfire()]] - `calls` [EXTRACTED]
+- [[solidBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

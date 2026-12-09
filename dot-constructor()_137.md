@@ -1,21 +1,18 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/gameplay/trident.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L79"
+community: "trident.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/tridentjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-release()_1]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[shadedCube()_2]] - `calls` [EXTRACTED]
+- [[ThrownTrident]] - `method` [EXTRACTED]
+- [[enchantLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/tridentjs

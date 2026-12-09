@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L20"
+community: "hash2D"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/hash2D
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

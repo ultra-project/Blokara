@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "crafting.js"
+community: "getItem"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/getItem
 ---
 
 # .remove()
@@ -16,4 +16,4 @@ tags:
 - [[dot-key()]] - `calls` [EXTRACTED]
 - [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "withState"
+community: "BLOCK"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK
 ---
 
 # LICHEN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK

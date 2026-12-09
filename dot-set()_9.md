@@ -1,20 +1,19 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "AudioEngine"
-location: "L45"
+community: "blockTextures.js"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AudioEngine
+  - community/blockTexturesjs
 ---
 
 # .set()
 
 ## Connections
-- [[dot-save()_4]] - `calls` [EXTRACTED]
-- [[dot-setVolume()]] - `calls` [INFERRED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()_8]] - `calls` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[W()]] - `calls` [EXTRACTED]
+- [[texTile()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AudioEngine
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

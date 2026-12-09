@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "GoHomeGoal"
-location: "L328"
+community: "PlayerView.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GoHomeGoal
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[GoHomeGoal]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GoHomeGoal
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

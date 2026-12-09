@@ -1,27 +1,27 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "FollowOwnerGoal"
+community: "Goal"
 location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowOwnerGoal
+  - community/Goal
 ---
 
 # FollowOwnerGoal
 
 ## Connections
-- [[dot-canContinue()_20]] - `method` [EXTRACTED]
-- [[dot-canStart()_24]] - `method` [EXTRACTED]
-- [[dot-constructor()_72]] - `method` [EXTRACTED]
-- [[dot-far()]] - `method` [EXTRACTED]
+- [[dot-canContinue()_18]] - `method` [EXTRACTED]
+- [[dot-canStart()_23]] - `method` [EXTRACTED]
+- [[dot-constructor()_77]] - `method` [EXTRACTED]
+- [[dot-far()_1]] - `method` [EXTRACTED]
 - [[dot-start()_22]] - `method` [EXTRACTED]
 - [[dot-stop()_23]] - `method` [EXTRACTED]
-- [[dot-tick()_36]] - `method` [EXTRACTED]
+- [[dot-tick()_37]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal
+#graphify/code #graphify/EXTRACTED #community/Goal

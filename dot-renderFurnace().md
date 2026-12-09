@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "InventoryScreen"
-location: "L826"
+location: "L829"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,8 @@ tags:
 # .renderFurnace()
 
 ## Connections
-- [[dot-render()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[smeltResult()]] - `calls` [EXTRACTED]
 

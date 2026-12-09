@@ -1,18 +1,25 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L96"
+community: ".constructor"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/constructor
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[dot-bindEvents()]] - `calls` [EXTRACTED]
+- [[dot-onChange()_1]] - `calls` [INFERRED]
+- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
+- [[Experience]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[createCrack()]] - `calls` [EXTRACTED]
+- [[createHighlight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/constructor

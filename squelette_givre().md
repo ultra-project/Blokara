@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "retintAll"
+community: "vnoise"
 location: "L2614"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/retintAll
+  - community/vnoise
 ---
 
 # squelette_givre()
@@ -18,4 +18,4 @@ tags:
 - [[squelette()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/retintAll
+#graphify/code #graphify/EXTRACTED #community/vnoise

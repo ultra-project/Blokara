@@ -1,17 +1,17 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L27"
+community: "items.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/itemsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

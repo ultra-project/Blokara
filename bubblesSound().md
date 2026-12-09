@@ -12,10 +12,10 @@ tags:
 # bubblesSound()
 
 ## Connections
-- [[dot-update()_39]] - `indirect_call` [INFERRED]
+- [[dot-update()_37]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[bubble()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/rand

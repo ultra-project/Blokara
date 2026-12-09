@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "BLOCK"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/withState
 ---
 
 # postes.test.js
@@ -33,7 +33,7 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[heatColor()]] - `imports` [EXTRACTED]
+- [[heatColor()_1]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[lanternBoxes()]] - `calls` [EXTRACTED]
 - [[mesh()]] - `contains` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/withState

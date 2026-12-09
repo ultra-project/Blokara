@@ -1,17 +1,17 @@
 ---
-source_file: "tests/epreuves.test.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "items.js"
-location: "L37"
+community: "voltite-machines.test.js"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/voltite-machinestestjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[epreuves.test.js]] - `contains` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinestestjs

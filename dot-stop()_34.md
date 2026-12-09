@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "EatGrassGoal"
-location: "L861"
+community: "audio.test.js"
+location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EatGrassGoal
+  - community/audiotestjs
 ---
 
 # .stop()
 
 ## Connections
-- [[StriderGoal]] - `method` [EXTRACTED]
+- [[dot-endTrack()]] - `calls` [EXTRACTED]
+- [[dot-play()_4]] - `calls` [EXTRACTED]
+- [[dot-playTrack()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EatGrassGoal
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

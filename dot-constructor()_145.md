@@ -1,18 +1,17 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "LightEngine"
-location: "L16"
+community: "Chunk"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/Chunk
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `calls` [EXTRACTED]
-- [[MiniWorld]] - `method` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/Chunk

@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "NetherGenerator"
-location: "L102"
+community: "fishing.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/fishingjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `calls` [EXTRACTED]
-- [[Structures]] - `calls` [EXTRACTED]
-- [[TerrainGenerator]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/fishingjs

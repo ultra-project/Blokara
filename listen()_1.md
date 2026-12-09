@@ -1,17 +1,17 @@
 ---
-source_file: "tests/entity.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "EntityManager.js"
-location: "L534"
+community: "three"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/three
 ---
 
 # listen()
 
 ## Connections
-- [[entity.test.js]] - `contains` [EXTRACTED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/three

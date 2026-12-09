@@ -1,21 +1,17 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Tutorial"
-location: "L171"
+community: "Fireball"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/Fireball
 ---
 
 # .render()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_59]] - `calls` [EXTRACTED]
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[dot-start()_18]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/Fireball

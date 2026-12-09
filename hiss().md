@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "noise"
+community: "mobVoices.js"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/mobVoicesjs
 ---
 
 # hiss()
@@ -17,4 +17,4 @@ tags:
 - [[mobVoices.js]] - `contains` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/mobVoicesjs

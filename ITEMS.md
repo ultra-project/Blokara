@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "BLOCK"
+community: "BLOCK_DEFS"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/BLOCK_DEFS
 ---
 
 # ITEMS
@@ -31,6 +31,7 @@ tags:
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
+- [[potions-lot10.test.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `imports` [EXTRACTED]
 - [[pyramides.test.js]] - `imports` [EXTRACTED]
 - [[recipeBook.js]] - `imports` [EXTRACTED]
@@ -43,4 +44,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

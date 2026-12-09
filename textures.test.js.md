@@ -1,12 +1,12 @@
 ---
 source_file: "tests/textures.test.js"
 type: "code"
-community: "BLOCK"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/withState
 ---
 
 # textures.test.js
@@ -42,4 +42,4 @@ tags:
 - [[texTile()]] - `imports` [EXTRACTED]
 - [[texVariant()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/withState

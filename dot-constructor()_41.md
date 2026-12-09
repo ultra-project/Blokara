@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "trialFX.js"
-location: "L89"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trialFXjs
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
-- [[keyVoxels()]] - `calls` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trialFXjs
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

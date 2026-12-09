@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "items.js"
+community: "BLOCK"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK
 ---
 
 # ref_node_crypto
@@ -17,4 +17,4 @@ tags:
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/itemsjs
+#graphify/concept #graphify/EXTRACTED #community/BLOCK

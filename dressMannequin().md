@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "mannequin.test.js"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/mannequintestjs
 ---
 
 # dressMannequin()
@@ -16,4 +16,4 @@ tags:
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[slotFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

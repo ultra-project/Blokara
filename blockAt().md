@@ -1,12 +1,12 @@
 ---
 source_file: "tests/water.test.js"
 type: "code"
-community: "withState"
+community: "BLOCK"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK
 ---
 
 # blockAt()
@@ -16,4 +16,4 @@ tags:
 - [[chunk()_3]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK

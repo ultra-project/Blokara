@@ -19,7 +19,7 @@ tags:
 - [[dot-onPearlLand()]] - `calls` [EXTRACTED]
 - [[dot-onTeleport()]] - `calls` [EXTRACTED]
 - [[dot-onWilt()]] - `calls` [EXTRACTED]
-- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[passageFX.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PassageFX

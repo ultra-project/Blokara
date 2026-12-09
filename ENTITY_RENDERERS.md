@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "trident.js"
+community: "merveilles.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/merveillesjs
 ---
 
 # ENTITY_RENDERERS
@@ -17,4 +17,4 @@ tags:
 - [[merveilles.js]] - `imports` [EXTRACTED]
 - [[trident.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

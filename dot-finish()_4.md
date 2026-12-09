@@ -1,21 +1,21 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L503"
+community: "workbenchAnimations.js"
+location: "L397"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/workbenchAnimationsjs
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-clear()_5]] - `calls` [EXTRACTED]
-- [[dot-dispose()_6]] - `calls` [EXTRACTED]
-- [[dot-open()_6]] - `calls` [EXTRACTED]
-- [[dot-updateChest()]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-clear()_7]] - `calls` [EXTRACTED]
+- [[dot-dispose()_10]] - `calls` [EXTRACTED]
+- [[dot-start()_35]] - `calls` [EXTRACTED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

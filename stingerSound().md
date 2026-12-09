@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "noise"
+community: "rand"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/rand
 ---
 
 # stingerSound()
 
 ## Connections
-- [[dot-update()_37]] - `indirect_call` [INFERRED]
+- [[dot-update()_31]] - `indirect_call` [INFERRED]
 - [[distortion()]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
@@ -20,7 +20,7 @@ tags:
 - [[filter()]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `imports` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[rand()_2]] - `calls` [EXTRACTED]
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/rand

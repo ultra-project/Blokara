@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-hands()]] - `calls` [EXTRACTED]
-- [[dot-tick()_39]] - `calls` [EXTRACTED]
+- [[dot-tick()_51]] - `calls` [EXTRACTED]
 - [[CopperGolemGoal]] - `method` [EXTRACTED]
 - [[insertInto()]] - `calls` [EXTRACTED]
 

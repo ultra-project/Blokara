@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/armorTrims.js"
 type: "code"
-community: "stations.js"
+community: "armorModel.js"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/armorModeljs
 ---
 
 # trimPixels()
@@ -17,4 +17,4 @@ tags:
 - [[trimAt()]] - `calls` [EXTRACTED]
 - [[trimTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

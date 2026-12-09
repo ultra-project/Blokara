@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "crafting.js"
-location: "L126"
+community: "getItem"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/getItem
 ---
 
 # canHarvest()
@@ -20,4 +20,4 @@ tags:
 - [[harvestDrops()]] - `calls` [EXTRACTED]
 - [[objets.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/getItem

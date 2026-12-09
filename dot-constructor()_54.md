@@ -1,17 +1,17 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "VoicePool"
-location: "L10"
+community: "EatGrassGoal"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VoicePool
+  - community/EatGrassGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[EatGrassGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VoicePool
+#graphify/code #graphify/EXTRACTED #community/EatGrassGoal

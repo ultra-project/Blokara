@@ -1,18 +1,18 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L31"
+community: "BLOCK_DEFS"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/BLOCK_DEFS
 ---
 
 # seeded()
 
 ## Connections
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[setup()_5]] - `calls` [EXTRACTED]
+- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

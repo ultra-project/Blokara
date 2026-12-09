@@ -1,28 +1,25 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "TrialFX"
-location: "L32"
+community: "PortalOpening"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/PortalOpening
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-ambient()_1]] - `calls` [EXTRACTED]
-- [[dot-burstCage()]] - `calls` [EXTRACTED]
-- [[dot-onLocked()]] - `calls` [EXTRACTED]
-- [[dot-onTrialEject()]] - `calls` [EXTRACTED]
-- [[dot-onTrialRest()]] - `calls` [EXTRACTED]
-- [[dot-onTrialStart()]] - `calls` [EXTRACTED]
-- [[dot-onTrialWon()]] - `calls` [EXTRACTED]
-- [[dot-onVaultEject()]] - `calls` [EXTRACTED]
-- [[dot-stepComet()]] - `calls` [EXTRACTED]
-- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
-- [[dot-summon()]] - `calls` [EXTRACTED]
-- [[trialFX.js]] - `contains` [EXTRACTED]
+- [[dot-addRing()]] - `calls` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-burnFrame()]] - `calls` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-geyser()]] - `calls` [EXTRACTED]
+- [[dot-impactElise()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

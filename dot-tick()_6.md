@@ -1,17 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Mob.js"
-location: "L60"
+community: "FugitiveGoal"
+location: "L982"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/FugitiveGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[Goal]] - `method` [EXTRACTED]
+- [[dot-pick()_2]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

@@ -12,7 +12,7 @@ tags:
 # popIn()
 
 ## Connections
-- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[dot-draw()_1]] - `calls` [EXTRACTED]
 - [[discFX.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/discFXjs

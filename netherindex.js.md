@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BASTION_EXTENT]] - `imports` [EXTRACTED]
 - [[BASTION_REGION]] - `imports` [EXTRACTED]
-- [[BY_NAME_1]] - `contains` [EXTRACTED]
+- [[BY_NAME]] - `contains` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[CITADELLE_EXTENT]] - `imports` [EXTRACTED]
 - [[CITADELLE_REGION]] - `imports` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "tests/water.test.js"
 type: "code"
-community: "items.js"
+community: "BLOCK"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK
 ---
 
 # cache
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[water.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,19 +1,21 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "introWater.js"
-location: "L129"
+community: "fishing.js"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/fishingjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-surface()]] - `calls` [EXTRACTED]
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[clamp01()_7]] - `calls` [EXTRACTED]
+- [[dot-update()_43]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
+- [[biteDelay()]] - `calls` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
+- [[isWaterNum()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

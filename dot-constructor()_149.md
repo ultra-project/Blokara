@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Fireball"
-location: "L22"
+community: "ExplosionFX"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/ExplosionFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

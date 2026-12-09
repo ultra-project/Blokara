@@ -12,9 +12,9 @@ tags:
 # .sampleSwing()
 
 ## Connections
-- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[dot-update()_48]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
-- [[ease()_1]] - `calls` [EXTRACTED]
+- [[ease()_2]] - `calls` [EXTRACTED]
 - [[swingBody()]] - `calls` [EXTRACTED]
 - [[swingCamera()]] - `calls` [EXTRACTED]
 - [[swingHand()]] - `calls` [EXTRACTED]

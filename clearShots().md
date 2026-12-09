@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
-- [[makeManager()_4]] - `calls` [EXTRACTED]
+- [[makeManager()_9]] - `calls` [EXTRACTED]
 - [[profondeurs.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

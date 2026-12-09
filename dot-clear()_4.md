@@ -12,7 +12,7 @@ tags:
 # .clear()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

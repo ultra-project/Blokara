@@ -1,18 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Mob.js"
-location: "L58"
+community: "BreedGoal"
+location: "L292"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/BreedGoal
 ---
 
 # .canContinue()
 
 ## Connections
-- [[dot-canStart()_6]] - `calls` [EXTRACTED]
-- [[Goal]] - `method` [EXTRACTED]
+- [[FollowParentGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/BreedGoal

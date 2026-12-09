@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "survie.test.js"
+community: "simulation-hooks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/simulation-hooksjs
 ---
 
 # simulation.js
@@ -29,7 +29,7 @@ tags:
 - [[LEVEL]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
-- [[N6_1]] - `contains` [EXTRACTED]
+- [[N6]] - `contains` [EXTRACTED]
 - [[OPPOSITE]] - `contains` [EXTRACTED]
 - [[RANDOM_TICKS_PER_SECTION]] - `contains` [EXTRACTED]
 - [[SOURCE]] - `contains` [EXTRACTED]
@@ -50,10 +50,10 @@ tags:
 - [[hasRandomTick()]] - `imports` [EXTRACTED]
 - [[isLava()]] - `contains` [EXTRACTED]
 - [[isLiquidSource()]] - `contains` [EXTRACTED]
-- [[isWater()_1]] - `contains` [EXTRACTED]
+- [[isWater()]] - `contains` [EXTRACTED]
 - [[liquidBlock()]] - `contains` [EXTRACTED]
 - [[neighborChanged()]] - `imports` [EXTRACTED]
-- [[posKey()_2]] - `contains` [EXTRACTED]
+- [[posKey()_3]] - `contains` [EXTRACTED]
 - [[randomTick()]] - `imports` [EXTRACTED]
 - [[scheduledTick()]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[tickOnSet()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "crafting.js"
-location: "L43"
+community: "items.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/itemsjs
 ---
 
 # seeded()
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_2]] - `calls` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

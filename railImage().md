@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "spritePixels"
+community: "items/icons.js"
 location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/items/iconsjs
 ---
 
 # railImage()
@@ -15,4 +15,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[spritePixels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "Fireball"
-location: "L686"
+location: "L687"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .shootFireball()
 
 ## Connections
-- [[dot-attach()_4]] - `calls` [INFERRED]
+- [[dot-attach()_1]] - `calls` [INFERRED]
 - [[dot-shootArrow()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[Fireball]] - `calls` [EXTRACTED]

@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "Menus.js"
-location: "L105"
+community: "discFX.js"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/discFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[shadedCube()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

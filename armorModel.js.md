@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "stations.js"
+community: "armorModel.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/armorModeljs
 ---
 
 # armorModel.js
@@ -22,7 +22,7 @@ tags:
 - [[armor.js]] - `imports_from` [EXTRACTED]
 - [[armorTrims.js]] - `imports_from` [EXTRACTED]
 - [[buildWings()]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[grainTexture()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[mannequins.js]] - `imports_from` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[trimTextures]] - `contains` [EXTRACTED]
 - [[wingTexture()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

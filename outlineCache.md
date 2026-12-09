@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: "getItem"
-location: "L1297"
+location: "L1300"
 tags:
   - graphify/code
   - graphify/EXTRACTED

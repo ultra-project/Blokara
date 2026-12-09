@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "VoicePool"
-location: "L213"
+community: "WeaponFX"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VoicePool
+  - community/WeaponFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-sweep()]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[dot-light()]] - `calls` [EXTRACTED]
+- [[WeaponFX]] - `method` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VoicePool
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

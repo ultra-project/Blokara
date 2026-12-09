@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-setBar()]] - `calls` [EXTRACTED]
 - [[dot-showPlace()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[Hud]] - `method` [EXTRACTED]
 - [[clockText()]] - `calls` [EXTRACTED]
-- [[headingOf()]] - `calls` [EXTRACTED]
+- [[headingOf()_1]] - `calls` [EXTRACTED]
 - [[skyState()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Hudjs

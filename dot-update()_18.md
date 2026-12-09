@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "Fishing"
-location: "L135"
+community: ".update"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fishing
+  - community/update
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-update()_19]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fishing
+#graphify/code #graphify/EXTRACTED #community/update

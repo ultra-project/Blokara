@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "hash2D"
-location: "L241"
+community: "NetherGenerator"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

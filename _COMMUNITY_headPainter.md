@@ -39,8 +39,9 @@ SORT file.name ASC
 - 19 edges to [[_COMMUNITY_models.js]]
 - 17 edges to [[_COMMUNITY_rgb]]
 - 12 edges to [[_COMMUNITY_mul]]
-- 11 edges to [[_COMMUNITY_vnoise]]
+- 10 edges to [[_COMMUNITY_vnoise]]
 - 2 edges to [[_COMMUNITY_mix]]
+- 1 edge to [[_COMMUNITY_glow]]
 
 ## Top bridge nodes
 - [[headPainter()]] - degree 14, connects to 5 communities

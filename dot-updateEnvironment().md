@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
-location: "L329"
+community: ".step"
+location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/step
 ---
 
 # .updateEnvironment()
@@ -19,4 +19,4 @@ tags:
 - [[isSolid()]] - `calls` [EXTRACTED]
 - [[pointInBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/step

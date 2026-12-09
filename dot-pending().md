@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "initSurvival"
+community: "fishing.js"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initSurvival
+  - community/fishingjs
 ---
 
 # .pending()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initSurvival
+#graphify/code #graphify/EXTRACTED #community/fishingjs

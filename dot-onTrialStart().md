@@ -19,6 +19,6 @@ tags:
 - [[dot-squareWave()]] - `calls` [EXTRACTED]
 - [[dot-tint()]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
-- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[rnd()_12]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

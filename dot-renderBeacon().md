@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "InventoryScreen"
-location: "L707"
+location: "L710"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .renderBeacon()
 
 ## Connections
-- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[beaconRange()]] - `calls` [EXTRACTED]
 - [[powerButton()]] - `calls` [EXTRACTED]

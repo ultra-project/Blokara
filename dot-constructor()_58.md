@@ -1,25 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Player"
-location: "L58"
+community: "TemptGoal"
+location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/TemptGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-bindEvents()]] - `calls` [EXTRACTED]
-- [[dot-onChange()]] - `calls` [INFERRED]
-- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
-- [[Experience]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[createCrack()]] - `calls` [EXTRACTED]
-- [[createHighlight()]] - `calls` [EXTRACTED]
+- [[TemptGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/TemptGoal

@@ -1,21 +1,22 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "mannequins.js"
-location: "L421"
+community: "dynamite.test.js"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/dynamitetestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-render()_7]] - `calls` [INFERRED]
+- [[dot-render()_8]] - `calls` [INFERRED]
+- [[dot-tick()_53]] - `calls` [EXTRACTED]
+- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

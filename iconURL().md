@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "bannerPatterns.js"
-location: "L2118"
+location: "L2148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-bookCell()]] - `calls` [EXTRACTED]
-- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-build()_6]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-next()]] - `calls` [EXTRACTED]
 - [[dot-pickup()]] - `calls` [EXTRACTED]
-- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-render()_9]] - `calls` [EXTRACTED]
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[dot-renderFooter()]] - `calls` [EXTRACTED]
 - [[AchievementsView.js]] - `imports` [EXTRACTED]

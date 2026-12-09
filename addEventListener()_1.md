@@ -1,17 +1,17 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/bardes.test.js"
 type: "code"
-community: "BLOCK"
-location: "L14"
+community: "items.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/itemsjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[bardes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/itemsjs

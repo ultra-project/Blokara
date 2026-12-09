@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "stations.js"
+community: "armorModel.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/armorModeljs
 ---
 
 # trimMaterial()
@@ -16,4 +16,4 @@ tags:
 - [[armorModel.js]] - `contains` [EXTRACTED]
 - [[trimTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

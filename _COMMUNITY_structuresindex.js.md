@@ -1,11 +1,11 @@
 ---
 type: community
-members: 65
+members: 63
 ---
 
 # structures/index.js
 
-**Members:** 65 nodes
+**Members:** 63 nodes
 
 ## Members
 - [[CRYPT]] - code - src/world/structures/pyramid.js
@@ -50,7 +50,6 @@ members: 65
 - [[nearVillage()]] - code - src/world/structures/quarries.js
 - [[noise.js]] - code - src/world/noise.js
 - [[oreAt()]] - code - src/world/structures/underground.js
-- [[planBastion()]] - code - src/world/structures/nether/bastion.js
 - [[planDungeon()]] - code - src/world/structures/underground.js
 - [[planMine()]] - code - src/world/structures/underground.js
 - [[planPyramid()]] - code - src/world/structures/pyramid.js
@@ -62,7 +61,6 @@ members: 65
 - [[pyramid.js]] - code - src/world/structures/pyramid.js
 - [[quarries.js]] - code - src/world/structures/quarries.js
 - [[recorded]] - code - src/world/structures/index.js
-- [[regionSeed()]] - code - src/world/structures/common.js
 - [[room()]] - code - src/world/structures/underground.js
 - [[shaftPiece()]] - code - src/world/structures/quarries.js
 - [[siteOk()]] - code - src/world/structures/quarries.js
@@ -82,31 +80,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_citadelle.js]]
-- 25 edges to [[_COMMUNITY_asie.js]]
-- 21 edges to [[_COMMUNITY_withState]]
-- 16 edges to [[_COMMUNITY_BLOCK]]
-- 15 edges to [[_COMMUNITY_items.js]]
+- 34 edges to [[_COMMUNITY_BLOCK]]
+- 32 edges to [[_COMMUNITY_citadelle.js]]
+- 21 edges to [[_COMMUNITY_asie.js]]
+- 13 edges to [[_COMMUNITY_withState]]
 - 10 edges to [[_COMMUNITY_hash2D]]
-- 8 edges to [[_COMMUNITY_nature.test.js]]
+- 9 edges to [[_COMMUNITY_obtention.test.js]]
 - 6 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_items.js]]
 - 3 edges to [[_COMMUNITY_ChunkWriter]]
 - 3 edges to [[_COMMUNITY_NetherGenerator]]
-- 3 edges to [[_COMMUNITY_enchanting.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_stations.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 2 edges to [[_COMMUNITY_trees.js]]
 - 2 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 2 edges to [[_COMMUNITY_Weather.js]]
 - 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_mesher.js]]
+- 2 edges to [[_COMMUNITY_Weather.js]]
 - 1 edge to [[_COMMUNITY_trident-masse.test.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_discFX.js]]
-- 1 edge to [[_COMMUNITY_obtention.test.js]]
 
 ## Top bridge nodes
-- [[noise.js]] - degree 28, connects to 14 communities
+- [[noise.js]] - degree 28, connects to 13 communities
 - [[mulberry32()]] - degree 37, connects to 11 communities
-- [[structuresindex.js]] - degree 52, connects to 10 communities
-- [[structurescommon.js]] - degree 21, connects to 7 communities
+- [[structuresindex.js]] - degree 52, connects to 9 communities
+- [[underground.js]] - degree 29, connects to 6 communities
 - [[quarries.js]] - degree 28, connects to 6 communities

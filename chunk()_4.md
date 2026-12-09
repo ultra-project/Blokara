@@ -1,12 +1,12 @@
 ---
 source_file: "tests/world.test.js"
 type: "code"
-community: "withState"
+community: "BLOCK"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK
 ---
 
 # chunk()
@@ -15,4 +15,4 @@ tags:
 - [[TerrainGenerator]] - `calls` [EXTRACTED]
 - [[world.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK

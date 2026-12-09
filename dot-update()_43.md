@@ -1,23 +1,18 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "World"
-location: "L264"
+community: "fishing.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/fishingjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_44]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/fishingjs

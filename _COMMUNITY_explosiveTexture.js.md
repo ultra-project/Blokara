@@ -12,7 +12,7 @@ members: 13
 - [[CASE]] - code - src/items/explosiveTexture.js
 - [[EXPLOSIVE_GLSL]] - code - src/items/explosiveTexture.js
 - [[FILM]] - code - src/items/explosiveTexture.js
-- [[IRON_1]] - code - src/items/explosiveTexture.js
+- [[IRON]] - code - src/items/explosiveTexture.js
 - [[OAK]] - code - src/items/explosiveTexture.js
 - [[PINE]] - code - src/items/explosiveTexture.js
 - [[YEL]] - code - src/items/explosiveTexture.js
@@ -20,7 +20,7 @@ members: 13
 - [[explosiveTexture.js]] - code - src/items/explosiveTexture.js
 - [[fract()]] - code - src/items/explosiveTexture.js
 - [[hash2()]] - code - src/items/explosiveTexture.js
-- [[mul()_1]] - code - src/items/explosiveTexture.js
+- [[mul()]] - code - src/items/explosiveTexture.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +31,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_items.js]]
 - 2 edges to [[_COMMUNITY_blockTextures.js]]
 
 ## Top bridge nodes

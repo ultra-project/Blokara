@@ -1,107 +1,105 @@
 ---
 type: community
-members: 94
+members: 92
 ---
 
 # BLOCK_DEFS
 
-**Members:** 94 nodes
+**Members:** 92 nodes
 
 ## Members
-- [[dot-constructor()_136]] - code - src/items/Inventory.js
-- [[dot-count()_7]] - code - src/items/Inventory.js
 - [[ARCHEO]] - code - src/gameplay/objets.js
 - [[ARCHEO_ITEMS]] - code - src/gameplay/objets.js
 - [[BLOCK_DEFS]] - code - src/world/blocks.js
-- [[BLOCK_STYLE]] - code - src/world/blocks.js
 - [[BOOK_PAGES]] - code - src/gameplay/livres.js
-- [[BOOST_SECONDS]] - code - src/gameplay/elytres.js
+- [[BOW_MIN]] - code - src/gameplay/tir.js
+- [[BRIGHT_1]] - code - tests/elise-defis.test.js
 - [[BRUSH_STROKES]] - code - src/gameplay/objets.js
 - [[BURST_SHAPES]] - code - src/gameplay/throwables.js
 - [[CLOUD_RADIUS]] - code - src/gameplay/throwables.js
 - [[CLOUD_SECONDS]] - code - src/gameplay/throwables.js
-- [[COLORS_3]] - code - tests/sacs-livres.test.js
+- [[COLORS_1]] - code - tests/sacs-livres.test.js
 - [[DEATH_SAVERS]] - code - src/gameplay/itemUse.js
+- [[EFFECTS_1]] - code - tests/attelage.test.js
 - [[FIREWORK_PALETTES]] - code - src/gameplay/throwables.js
 - [[HORN_COOLDOWN]] - code - src/gameplay/objets.js
-- [[Inventory]] - code - src/items/Inventory.js
-- [[Inventory.js]] - code - src/items/Inventory.js
-- [[LOT6E]] - code - tests/creatures-lot6e.test.js
-- [[LOWER]] - code - tests/mannequin.test.js
+- [[ITEMS]] - code - src/items/items.js
+- [[LEASH_BREAK]] - code - src/gameplay/attelage.js
+- [[LEASH_SLACK]] - code - src/gameplay/attelage.js
+- [[PAGE_CHARS]] - code - src/gameplay/livres.js
 - [[POTION_GRAVITY]] - code - src/gameplay/throwables.js
 - [[POTION_SPEED]] - code - src/gameplay/throwables.js
-- [[RECIPES_1]] - code - src/gameplay/crafting.js
 - [[REVEALED]] - code - src/gameplay/objets.js
 - [[ROCKET_FLIGHT]] - code - src/gameplay/throwables.js
+- [[SEARCH_RADII]] - code - src/gameplay/cartes.js
+- [[SIZES]] - code - src/gameplay/xpOrbs.js
 - [[SPLASH_RADIUS]] - code - src/gameplay/throwables.js
-- [[UPPER]] - code - tests/mannequin.test.js
-- [[Vitals.js]] - code - src/player/Vitals.js
-- [[YAW_STEP]] - code - src/gameplay/mannequin.js
-- [[airCount()]] - code - tests/explosifs.test.js
+- [[VERDICT]] - code - src/entity/loot.js
 - [[alambic-events.test.js]] - code - tests/alambic-events.test.js
 - [[archeoPick()]] - code - src/gameplay/objets.js
+- [[arrowPayload()]] - code - src/gameplay/tir.js
+- [[arrowSlot()]] - code - src/gameplay/tir.js
+- [[attelage.js]] - code - src/gameplay/attelage.js
+- [[attelage.test.js]] - code - tests/attelage.test.js
+- [[bowDamage()]] - code - src/gameplay/tir.js
 - [[brush()]] - code - src/gameplay/objets.js
 - [[byKey]] - code - src/gameplay/itemUse.js
 - [[byKind]] - code - src/gameplay/itemUse.js
+- [[canLeash()]] - code - src/gameplay/attelage.js
+- [[canSaddle()]] - code - src/entity/harness.js
+- [[cartes.js]] - code - src/gameplay/cartes.js
 - [[cleanPages()]] - code - src/gameplay/livres.js
-- [[clearSkulls()]] - code - src/gameplay/merveilles.js
-- [[creatures-lot6e.test.js]] - code - tests/creatures-lot6e.test.js
-- [[def()_7]] - code - src/gameplay/objets.js
-- [[dressMannequin()]] - code - src/gameplay/mannequin.js
+- [[consume()_2]] - code - src/gameplay/attelage.js
+- [[creative()_2]] - code - src/gameplay/attelage.js
+- [[def()_3]] - code - src/gameplay/objets.js
+- [[elise-defis.test.js]] - code - tests/elise-defis.test.js
 - [[elise.js]] - code - src/gameplay/elise.js
 - [[events]] - code - src/events.js
 - [[events.js]] - code - src/events.js
-- [[explosifs.test.js]] - code - tests/explosifs.test.js
-- [[fakePlayer()_4]] - code - tests/objets-lot5.test.js
-- [[fakePlayer()_5]] - code - tests/passage.test.js
-- [[fakeWorld()_7]] - code - tests/passage.test.js
-- [[giveBack()]] - code - src/gameplay/mannequin.js
-- [[headingOf()_1]] - code - src/gameplay/vehicules.js
-- [[hold()_1]] - code - tests/creatures-lot6e.test.js
-- [[hydrateTick()]] - code - src/gameplay/merveilles.js
-- [[isMannequin()_1]] - code - src/gameplay/mannequin.js
+- [[fire()]] - code - src/gameplay/tir.js
+- [[gameplayindex.js]] - code - src/gameplay/index.js
+- [[hasArrow()]] - code - src/gameplay/tir.js
+- [[headingOf()]] - code - src/gameplay/vehicules.js
+- [[hold()_1]] - code - tests/attelage.test.js
+- [[isArrow()]] - code - src/gameplay/tir.js
 - [[itemUse.js]] - code - src/gameplay/itemUse.js
 - [[launchHeld()]] - code - src/gameplay/throwables.js
+- [[listen()_3]] - code - tests/elise-defis.test.js
 - [[listeners]] - code - src/events.js
 - [[livres.js]] - code - src/gameplay/livres.js
 - [[lookedAtLiquid()]] - code - src/gameplay/itemUse.js
-- [[lowerOf()]] - code - src/gameplay/mannequin.js
-- [[makeManager()_11]] - code - tests/creatures-lot6e.test.js
-- [[makePlayer()_2]] - code - tests/mannequin.test.js
-- [[makeWorld()_21]] - code - tests/explosifs.test.js
-- [[makeWorld()_22]] - code - tests/mannequin.test.js
-- [[mannequin.js]] - code - src/gameplay/mannequin.js
-- [[mannequin.test.js]] - code - tests/mannequin.test.js
-- [[metalOf()]] - code - src/gameplay/mannequin.js
-- [[nextPose()]] - code - src/gameplay/mannequin.js
-- [[num()_4]] - code - tests/creatures-lot6e.test.js
+- [[makeManager()_10]] - code - tests/attelage.test.js
+- [[makeManager()_11]] - code - tests/elise-defis.test.js
+- [[makeWorld()_14]] - code - tests/attelage.test.js
+- [[makeWorld()_15]] - code - tests/elise-defis.test.js
+- [[nearestPlace()]] - code - src/gameplay/cartes.js
 - [[objets-lot5.test.js]] - code - tests/objets-lot5.test.js
 - [[objets.js]] - code - src/gameplay/objets.js
 - [[openMap()]] - code - src/gameplay/objets.js
-- [[passage.test.js]] - code - tests/passage.test.js
+- [[reader()]] - code - tests/elise-defis.test.js
 - [[registerItemUse()]] - code - src/gameplay/itemUse.js
 - [[registerThrowableItems()]] - code - src/gameplay/throwables.js
 - [[sacs-livres.test.js]] - code - tests/sacs-livres.test.js
 - [[saveByTalisman()]] - code - src/gameplay/objets.js
 - [[saveDraft()]] - code - src/gameplay/livres.js
 - [[say()_1]] - code - src/gameplay/elise.js
-- [[seeded()_10]] - code - tests/explosifs.test.js
+- [[seeded()_8]] - code - tests/elise-defis.test.js
 - [[seen()]] - code - tests/objets-lot5.test.js
 - [[seen()_1]] - code - tests/throwables.test.js
-- [[setup()_6]] - code - tests/explosifs.test.js
 - [[signBook()]] - code - src/gameplay/livres.js
-- [[slotAtHeight()]] - code - src/gameplay/mannequin.js
-- [[slotFor()]] - code - src/gameplay/mannequin.js
-- [[snapYaw()]] - code - src/gameplay/mannequin.js
+- [[splitXp()]] - code - src/gameplay/xpOrbs.js
+- [[takeArrow()]] - code - src/gameplay/tir.js
 - [[throwHeld()]] - code - src/gameplay/throwables.js
 - [[throwables.js]] - code - src/gameplay/throwables.js
 - [[throwables.test.js]] - code - tests/throwables.test.js
 - [[tinyWorld()_2]] - code - tests/objets-lot5.test.js
-- [[undressMannequin()]] - code - src/gameplay/mannequin.js
+- [[tir.js]] - code - src/gameplay/tir.js
+- [[updateDrawing()]] - code - src/gameplay/tir.js
+- [[useExplorationMap()]] - code - src/gameplay/cartes.js
 - [[useItem()]] - code - src/gameplay/itemUse.js
-- [[vec()]] - code - tests/passage.test.js
 - [[vehicules.js]] - code - src/gameplay/vehicules.js
-- [[world_3]] - code - tests/throwables.test.js
+- [[world_4]] - code - tests/throwables.test.js
+- [[xpOrbs.js]] - code - src/gameplay/xpOrbs.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -111,95 +109,99 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 110 edges to [[_COMMUNITY_BLOCK]]
-- 34 edges to [[_COMMUNITY_crafting.js]]
-- 32 edges to [[_COMMUNITY_three]]
-- 26 edges to [[_COMMUNITY_survie.test.js]]
-- 24 edges to [[_COMMUNITY_getItem]]
-- 23 edges to [[_COMMUNITY_behaviors.js]]
-- 23 edges to [[_COMMUNITY_items.js]]
-- 18 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 17 edges to [[_COMMUNITY_blocks.js]]
-- 15 edges to [[_COMMUNITY_Player]]
-- 15 edges to [[_COMMUNITY_merveilles.js]]
-- 15 edges to [[_COMMUNITY_passage.js]]
-- 14 edges to [[_COMMUNITY_creatures-lot6d.test.js]]
-- 14 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 13 edges to [[_COMMUNITY_EntityManager.js]]
-- 12 edges to [[_COMMUNITY_withState]]
-- 11 edges to [[_COMMUNITY_attelage.test.js]]
-- 8 edges to [[_COMMUNITY_blocs.js]]
-- 8 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 8 edges to [[_COMMUNITY_Mob.js]]
-- 7 edges to [[_COMMUNITY_Blast.js]]
-- 6 edges to [[_COMMUNITY_Vitals]]
-- 6 edges to [[_COMMUNITY_trialFX.js]]
+- 85 edges to [[_COMMUNITY_getItem]]
+- 45 edges to [[_COMMUNITY_items.js]]
+- 38 edges to [[_COMMUNITY_withState]]
+- 37 edges to [[_COMMUNITY_BLOCK]]
+- 29 edges to [[_COMMUNITY_behaviors.js]]
+- 20 edges to [[_COMMUNITY_three]]
+- 17 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 15 edges to [[_COMMUNITY_obtention.test.js]]
+- 14 edges to [[_COMMUNITY_blocks.js]]
+- 13 edges to [[_COMMUNITY_creatures-lot6d.test.js]]
+- 12 edges to [[_COMMUNITY_voltite-machines.test.js]]
+- 12 edges to [[_COMMUNITY_merveilles.js]]
+- 11 edges to [[_COMMUNITY_crafting.js]]
+- 11 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 10 edges to [[_COMMUNITY_blocs.test.js]]
+- 10 edges to [[_COMMUNITY_mobilier.js]]
+- 9 edges to [[_COMMUNITY_leashes.js]]
+- 8 edges to [[_COMMUNITY_fishing.js]]
+- 8 edges to [[_COMMUNITY_EntityManager.js]]
+- 8 edges to [[_COMMUNITY_creatures-lot6c.test.js]]
+- 8 edges to [[_COMMUNITY_mannequin.test.js]]
+- 7 edges to [[_COMMUNITY_Mob.js]]
+- 6 edges to [[_COMMUNITY_EntityManager]]
 - 6 edges to [[_COMMUNITY_dynamite.test.js]]
-- 6 edges to [[_COMMUNITY_BookScreen]]
+- 6 edges to [[_COMMUNITY_passage.js]]
 - 6 edges to [[_COMMUNITY_treeFall.js]]
-- 5 edges to [[_COMMUNITY_EntityManager]]
-- 5 edges to [[_COMMUNITY_mesher.js]]
-- 5 edges to [[_COMMUNITY_voltite.js]]
-- 5 edges to [[_COMMUNITY_voltite-machines.js]]
-- 5 edges to [[_COMMUNITY_fishing.js]]
-- 5 edges to [[_COMMUNITY_nature.test.js]]
+- 6 edges to [[_COMMUNITY_PlayerView.js]]
+- 6 edges to [[_COMMUNITY_ai.js]]
+- 5 edges to [[_COMMUNITY_harness.js]]
+- 5 edges to [[_COMMUNITY_BookScreen]]
+- 5 edges to [[_COMMUNITY_main.js]]
+- 5 edges to [[_COMMUNITY_fire.js]]
 - 4 edges to [[_COMMUNITY_Throwables]]
 - 4 edges to [[_COMMUNITY_trident.js]]
-- 4 edges to [[_COMMUNITY_itemsicons.js]]
-- 4 edges to [[_COMMUNITY_mannequins.js]]
-- 4 edges to [[_COMMUNITY_Hud.js]]
-- 4 edges to [[_COMMUNITY_fire.js]]
-- 4 edges to [[_COMMUNITY_obtention.test.js]]
-- 3 edges to [[_COMMUNITY_explosionFX.js]]
-- 3 edges to [[_COMMUNITY_structuresindex.js]]
-- 3 edges to [[_COMMUNITY_gameplayepreuves.js]]
-- 3 edges to [[_COMMUNITY_morts-vivants.js]]
-- 3 edges to [[_COMMUNITY_blockAnimations.test.js]]
-- 3 edges to [[_COMMUNITY_balise.js]]
-- 3 edges to [[_COMMUNITY_PlayerView.js]]
-- 3 edges to [[_COMMUNITY_Keybinds]]
-- 3 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_morts-vivants.js]]
+- 4 edges to [[_COMMUNITY_trident-masse.test.js]]
+- 4 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 4 edges to [[_COMMUNITY_voltite.js]]
+- 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 4 edges to [[_COMMUNITY_balise.js]]
+- 4 edges to [[_COMMUNITY_voltite-machines.js]]
+- 3 edges to [[_COMMUNITY_ItemEntity.js]]
+- 3 edges to [[_COMMUNITY_isLiquid]]
+- 3 edges to [[_COMMUNITY_Blast.js]]
+- 3 edges to [[_COMMUNITY_bardes.js]]
+- 3 edges to [[_COMMUNITY_potionEffects.js]]
+- 3 edges to [[_COMMUNITY_itemsicons.js]]
+- 3 edges to [[_COMMUNITY_ai-merveilles.js]]
 - 3 edges to [[_COMMUNITY_stations.js]]
 - 3 edges to [[_COMMUNITY_Vehicle.js]]
-- 3 edges to [[_COMMUNITY_attelage.js]]
-- 3 edges to [[_COMMUNITY_fonctionnels.js]]
-- 3 edges to [[_COMMUNITY_illageois.js]]
-- 2 edges to [[_COMMUNITY_explosiveTexture.js]]
-- 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 2 edges to [[_COMMUNITY_bardes.js]]
-- 2 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_stationModels.js]]
+- 3 edges to [[_COMMUNITY_audio.test.js]]
+- 3 edges to [[_COMMUNITY_t]]
+- 3 edges to [[_COMMUNITY_commerce.js]]
+- 2 edges to [[_COMMUNITY_hash2D]]
+- 2 edges to [[_COMMUNITY_spritePixels]]
+- 2 edges to [[_COMMUNITY_trialFX.js]]
+- 2 edges to [[_COMMUNITY_portal.js]]
+- 2 edges to [[_COMMUNITY_itemName]]
+- 2 edges to [[_COMMUNITY_elytres.js]]
+- 2 edges to [[_COMMUNITY_buildGoals]]
+- 2 edges to [[_COMMUNITY_AchievementsView.js]]
 - 2 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_models.js]]
 - 2 edges to [[_COMMUNITY_minimap.test.js]]
-- 2 edges to [[_COMMUNITY_commerce.js]]
-- 1 edge to [[_COMMUNITY_ItemEntity]]
-- 1 edge to [[_COMMUNITY_spritePixels]]
-- 1 edge to [[_COMMUNITY_blockTextures.js]]
-- 1 edge to [[_COMMUNITY_Weather.js]]
-- 1 edge to [[_COMMUNITY_audio.test.js]]
+- 2 edges to [[_COMMUNITY_keybinds.js]]
+- 2 edges to [[_COMMUNITY_stationAnimations.js]]
+- 1 edge to [[_COMMUNITY_dot-damage]]
+- 1 edge to [[_COMMUNITY_Player]]
+- 1 edge to [[_COMMUNITY_World]]
 - 1 edge to [[_COMMUNITY_shellBoxes.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
-- 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_harness.js]]
+- 1 edge to [[_COMMUNITY_portalOpening.test.js]]
 - 1 edge to [[_COMMUNITY_blockDecor.js]]
-- 1 edge to [[_COMMUNITY_trident-masse.test.js]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
-- 1 edge to [[_COMMUNITY_citadelle.js]]
-- 1 edge to [[_COMMUNITY_trees.js]]
-- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
-- 1 edge to [[_COMMUNITY_rand]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_AchievementsView.js]]
-- 1 edge to [[_COMMUNITY_enchanting.js]]
-- 1 edge to [[_COMMUNITY_PoleSlideFX]]
-- 1 edge to [[_COMMUNITY_stationAnimations.js]]
+- 1 edge to [[_COMMUNITY_commands.js]]
 - 1 edge to [[_COMMUNITY_NetherGenerator.js]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_mannequins.js]]
+- 1 edge to [[_COMMUNITY_discFX.js]]
+- 1 edge to [[_COMMUNITY_citadelle.js]]
+- 1 edge to [[_COMMUNITY_offline.js]]
+- 1 edge to [[_COMMUNITY_trees.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_blockAnimations.js]]
+- 1 edge to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_PoleSlideFX]]
+- 1 edge to [[_COMMUNITY_Weather.js]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 1 edge to [[_COMMUNITY_blockTextures.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes
 - [[BLOCK_DEFS]] - degree 122, connects to 63 communities
-- [[events.js]] - degree 91, connects to 42 communities
-- [[events]] - degree 86, connects to 41 communities
-- [[itemUse.js]] - degree 39, connects to 16 communities
-- [[passage.test.js]] - degree 50, connects to 15 communities
+- [[events.js]] - degree 93, connects to 42 communities
+- [[events]] - degree 88, connects to 42 communities
+- [[gameplayindex.js]] - degree 78, connects to 30 communities
+- [[attelage.test.js]] - degree 46, connects to 16 communities

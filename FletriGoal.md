@@ -12,14 +12,14 @@ tags:
 # FletriGoal
 
 ## Connections
-- [[dot-canContinue()_24]] - `method` [EXTRACTED]
-- [[dot-canStart()_28]] - `method` [EXTRACTED]
-- [[dot-constructor()_89]] - `method` [EXTRACTED]
+- [[dot-canContinue()_29]] - `method` [EXTRACTED]
+- [[dot-canStart()_35]] - `method` [EXTRACTED]
+- [[dot-constructor()_94]] - `method` [EXTRACTED]
 - [[dot-shoot()]] - `method` [EXTRACTED]
 - [[dot-sideTarget()]] - `method` [EXTRACTED]
-- [[dot-start()_26]] - `method` [EXTRACTED]
-- [[dot-stop()_27]] - `method` [EXTRACTED]
-- [[dot-tick()_40]] - `method` [EXTRACTED]
+- [[dot-start()_31]] - `method` [EXTRACTED]
+- [[dot-stop()_32]] - `method` [EXTRACTED]
+- [[dot-tick()_52]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]

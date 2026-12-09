@@ -20,6 +20,6 @@ tags:
 - [[dot-onPose()]] - `calls` [EXTRACTED]
 - [[dot-onUndress()]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
-- [[isMannequin()]] - `calls` [EXTRACTED]
+- [[isMannequin()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

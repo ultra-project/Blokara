@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/simulation-hooks.js"
+source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "survie.test.js"
-location: "L104"
+community: "obtention.test.js"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/obtentiontestjs
 ---
 
 # rollTable()
 
 ## Connections
-- [[matureBonus()]] - `calls` [EXTRACTED]
-- [[simulation-hooks.js]] - `contains` [EXTRACTED]
+- [[gameplayepreuves.js]] - `contains` [EXTRACTED]
+- [[trialReward()]] - `calls` [EXTRACTED]
+- [[vaultLoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

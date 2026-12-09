@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Fireball"
-location: "L49"
+community: "Simulation"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/Simulation
 ---
 
 # .tick()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-run()_1]] - `calls` [EXTRACTED]
+- [[dot-runRandom()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-update()_42]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/Simulation

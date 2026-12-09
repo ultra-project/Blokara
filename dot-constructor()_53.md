@@ -1,17 +1,19 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "VoicePool"
-location: "L73"
+community: "Chat"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VoicePool
+  - community/Chat
 ---
 
 # .constructor()
 
 ## Connections
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VoicePool
+#graphify/code #graphify/EXTRACTED #community/Chat

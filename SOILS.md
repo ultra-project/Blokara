@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "nature.test.js"
+community: "behaviors.js"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/behaviorsjs
 ---
 
 # SOILS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

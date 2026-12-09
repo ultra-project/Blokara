@@ -1,21 +1,22 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: ".simulate"
-location: "L827"
+community: ".addExhaustion"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulate
+  - community/addExhaustion
 ---
 
 # .damage()
 
 ## Connections
-- [[dot-die()_1]] - `calls` [EXTRACTED]
-- [[dot-lifeCycle()]] - `calls` [EXTRACTED]
-- [[dot-simulate()]] - `calls` [EXTRACTED]
-- [[dot-simulateSwim()]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
+- [[dot-addEffect()]] - `calls` [EXTRACTED]
+- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [INFERRED]
+- [[dot-effectLevel()]] - `calls` [EXTRACTED]
+- [[dot-tick()_25]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulate
+#graphify/code #graphify/EXTRACTED #community/addExhaustion

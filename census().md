@@ -1,18 +1,18 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "items.js"
+community: "BLOCK"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK
 ---
 
 # census()
 
 ## Connections
 - [[asie.test.js]] - `contains` [EXTRACTED]
-- [[key()_4]] - `calls` [EXTRACTED]
+- [[key()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,20 +1,21 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "frissons.js"
-location: "L179"
+community: "audio.test.js"
+location: "L163"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/frissonsjs
+  - graphify/INFERRED
+  - community/audiotestjs
 ---
 
 # .play()
 
 ## Connections
-- [[dot-behind()]] - `calls` [EXTRACTED]
-- [[dot-scream()]] - `calls` [EXTRACTED]
-- [[dot-update()_37]] - `calls` [EXTRACTED]
-- [[Frissons]] - `method` [EXTRACTED]
+- [[dot-acquire()]] - `calls` [INFERRED]
+- [[dot-allow()]] - `calls` [INFERRED]
+- [[dot-bus()]] - `calls` [EXTRACTED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/INFERRED #community/audiotestjs

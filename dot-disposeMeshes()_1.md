@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-applyMesh()]] - `calls` [EXTRACTED]
-- [[dot-dispose()_10]] - `calls` [EXTRACTED]
+- [[dot-dispose()_14]] - `calls` [EXTRACTED]
 - [[Chunk]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Chunk

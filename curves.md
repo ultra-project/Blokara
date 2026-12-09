@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "noise"
+community: "rand"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/rand
 ---
 
 # curves
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fearSounds.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/rand

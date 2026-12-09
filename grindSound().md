@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "noise"
+community: "synth.js"
 location: "L1869"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/synthjs
 ---
 
 # grindSound()
@@ -18,4 +18,4 @@ tags:
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/synthjs

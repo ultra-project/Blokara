@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "ElytraFX"
-location: "L17"
+community: "Preparation"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/Preparation
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/Preparation

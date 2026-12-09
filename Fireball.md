@@ -12,15 +12,15 @@ tags:
 # Fireball
 
 ## Connections
-- [[dot-attach()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_149]] - `method` [EXTRACTED]
+- [[dot-attach()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_1]] - `method` [EXTRACTED]
 - [[dot-deflect()]] - `method` [EXTRACTED]
-- [[dot-detach()_4]] - `method` [EXTRACTED]
-- [[dot-impact()_1]] - `method` [EXTRACTED]
+- [[dot-detach()_1]] - `method` [EXTRACTED]
+- [[dot-impact()]] - `method` [EXTRACTED]
 - [[dot-radius()]] - `method` [EXTRACTED]
-- [[dot-render()_10]] - `method` [EXTRACTED]
+- [[dot-render()_1]] - `method` [EXTRACTED]
 - [[dot-shootFireball()]] - `calls` [EXTRACTED]
-- [[dot-tick()_57]] - `method` [EXTRACTED]
+- [[dot-tick()_1]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `contains` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]

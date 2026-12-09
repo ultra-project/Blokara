@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "buildChunkMesh"
+community: "heldItem.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/heldItemjs
 ---
 
 # terrainGeometry()
 
 ## Connections
-- [[dot-warmObjects()_2]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_3]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[buildTerrainBlock()]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `contains` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[treeFall.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

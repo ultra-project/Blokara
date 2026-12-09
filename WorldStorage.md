@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-chunkKey()]] - `method` [EXTRACTED]
-- [[dot-constructor()_55]] - `method` [EXTRACTED]
+- [[dot-constructor()_23]] - `method` [EXTRACTED]
 - [[dot-deleteWorld()]] - `method` [EXTRACTED]
 - [[dot-listChunks()]] - `method` [EXTRACTED]
 - [[dot-listWorlds()]] - `method` [EXTRACTED]
 - [[dot-loadChunk()]] - `method` [EXTRACTED]
 - [[dot-loadMeta()]] - `method` [EXTRACTED]
-- [[dot-open()_2]] - `method` [EXTRACTED]
+- [[dot-open()_3]] - `method` [EXTRACTED]
 - [[dot-range()]] - `method` [EXTRACTED]
 - [[dot-save()_1]] - `method` [EXTRACTED]
 - [[WorldStorage.js]] - `contains` [EXTRACTED]

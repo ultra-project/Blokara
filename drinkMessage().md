@@ -2,7 +2,7 @@
 source_file: "src/gameplay/potions.js"
 type: "code"
 community: "getItem"
-location: "L144"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,9 @@ tags:
 # drinkMessage()
 
 ## Connections
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]
+- [[potions-lot10.test.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
 

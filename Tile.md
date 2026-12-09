@@ -12,10 +12,10 @@ tags:
 # Tile
 
 ## Connections
-- [[dot-constructor()_32]] - `method` [EXTRACTED]
-- [[dot-each()]] - `method` [EXTRACTED]
-- [[dot-get()]] - `method` [EXTRACTED]
-- [[dot-set()]] - `method` [EXTRACTED]
+- [[dot-constructor()_142]] - `method` [EXTRACTED]
+- [[dot-each()_1]] - `method` [EXTRACTED]
+- [[dot-get()_7]] - `method` [EXTRACTED]
+- [[dot-set()_9]] - `method` [EXTRACTED]
 - [[dot-shade()]] - `method` [EXTRACTED]
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[texTile()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "items.js"
-location: "L257"
+community: "obtention.test.js"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/obtentiontestjs
 ---
 
 # openVault()
@@ -17,4 +17,4 @@ tags:
 - [[vaultLoot()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

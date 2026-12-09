@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "attelage.test.js"
+community: "BLOCK_DEFS"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/BLOCK_DEFS
 ---
 
 # arrowPayload()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[attelage.test.js]] - `imports` [EXTRACTED]
 - [[fire()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

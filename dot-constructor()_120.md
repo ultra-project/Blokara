@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "survie.test.js"
-location: "L62"
+community: "introWater.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[rng()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

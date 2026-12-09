@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/categories.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "BLOCK"
-location: "L22"
+community: "voltite-machines.test.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/voltite-machinestestjs
 ---
 
 # WOODS
 
 ## Connections
-- [[categories.js]] - `contains` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/voltite-machinestestjs

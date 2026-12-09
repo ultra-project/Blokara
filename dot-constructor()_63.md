@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "Fishing"
-location: "L62"
+community: "Atlas"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fishing
+  - community/Atlas
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fishing
+#graphify/code #graphify/EXTRACTED #community/Atlas

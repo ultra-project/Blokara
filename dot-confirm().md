@@ -12,7 +12,7 @@ tags:
 # .confirm()
 
 ## Connections
-- [[dot-show()]] - `calls` [EXTRACTED]
+- [[dot-show()_2]] - `calls` [EXTRACTED]
 - [[Sheet]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Menusjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: "getItem"
+community: "trident-masse.test.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/trident-massetestjs
 ---
 
 # SMASH_MIN_FALL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[masse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/trident-massetestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nether.test.js"
 type: "code"
-community: "BLOCK"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/itemsjs
 ---
 
 # nether.test.js
@@ -31,12 +31,12 @@ tags:
 - [[chunk()_5]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
-- [[fakeWorld()_1]] - `contains` [EXTRACTED]
+- [[fakeWorld()_5]] - `contains` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[g3()]] - `contains` [EXTRACTED]
+- [[g3()_1]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[gen]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[gen_1]] - `contains` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[netherindex.js]] - `imports_from` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[stateOf()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/itemsjs

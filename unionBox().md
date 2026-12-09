@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "getItem"
-location: "L1282"
+community: ".constructor"
+location: "L1285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/constructor
 ---
 
 # unionBox()
@@ -16,4 +16,4 @@ tags:
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[outlineBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/constructor

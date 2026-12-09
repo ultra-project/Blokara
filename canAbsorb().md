@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

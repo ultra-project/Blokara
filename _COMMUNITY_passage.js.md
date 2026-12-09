@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 29
 ---
 
 # passage.js
 
-**Members:** 28 nodes
+**Members:** 29 nodes
 
 ## Members
 - [[CRYSTAL_BASES]] - code - src/gameplay/passage.js
@@ -15,7 +15,7 @@ members: 28
 - [[FRUIT_RANGE]] - code - src/gameplay/passage.js
 - [[FULL()_1]] - code - src/gameplay/passage.js
 - [[PEARL]] - code - src/gameplay/passage.js
-- [[def()_5]] - code - src/gameplay/passage.js
+- [[def()_8]] - code - src/gameplay/passage.js
 - [[destroy()_1]] - code - src/gameplay/passage.js
 - [[eyeTarget()]] - code - src/gameplay/passage.js
 - [[freeAround()]] - code - src/gameplay/passage.js
@@ -27,7 +27,8 @@ members: 28
 - [[landingSpot()]] - code - src/gameplay/passage.js
 - [[lyretteHolds()]] - code - src/gameplay/passage.js
 - [[passage.js]] - code - src/gameplay/passage.js
-- [[run()_6]] - code - tests/passage.test.js
+- [[registerBreak()]] - code - src/world/behaviors.js
+- [[run()_15]] - code - tests/passage.test.js
 - [[solidAt()_2]] - code - src/gameplay/passage.js
 - [[stepEye()]] - code - src/gameplay/passage.js
 - [[stepPearl()]] - code - src/gameplay/passage.js
@@ -45,21 +46,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 13 edges to [[_COMMUNITY_withState]]
+- 6 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 4 edges to [[_COMMUNITY_behaviors.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_mobilier.js]]
 - 3 edges to [[_COMMUNITY_trialFX.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_portal.js]]
 - 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
 - 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[passage.js]] - degree 48, connects to 11 communities
+- [[passage.js]] - degree 48, connects to 10 communities
+- [[registerBreak()]] - degree 7, connects to 5 communities
 - [[tickPassage()]] - degree 9, connects to 2 communities
-- [[growLyrette()]] - degree 7, connects to 2 communities
 - [[ELISE_CRYSTALS]] - degree 3, connects to 2 communities
-- [[fruitTeleport()]] - degree 5, connects to 1 community
+- [[growLyrette()]] - degree 7, connects to 1 community

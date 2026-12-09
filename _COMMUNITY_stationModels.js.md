@@ -28,17 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_mesher.js]]
+- 13 edges to [[_COMMUNITY_mesher.js]]
 - 10 edges to [[_COMMUNITY_itemsicons.js]]
-- 6 edges to [[_COMMUNITY_BLOCK]]
+- 9 edges to [[_COMMUNITY_withState]]
 - 3 edges to [[_COMMUNITY_stationAnimations.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_buildChunkMesh]]
-- 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes
-- [[stationModels.js]] - degree 14, connects to 5 communities
-- [[drawStationIcon()]] - degree 10, connects to 4 communities
+- [[stationModels.js]] - degree 14, connects to 4 communities
 - [[STATION_MODELS]] - degree 5, connects to 4 communities
-- [[pushStation()]] - degree 8, connects to 3 communities
+- [[drawStationIcon()]] - degree 10, connects to 3 communities
+- [[pushStation()]] - degree 8, connects to 2 communities
 - [[stationEndsX()]] - degree 5, connects to 2 communities

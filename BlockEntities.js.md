@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "crafting.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/getItem
 ---
 
 # BlockEntities.js
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
+- [[BREWED]] - `imports` [EXTRACTED]
 - [[BUBBLE]] - `contains` [EXTRACTED]
 - [[BlockEntities]] - `contains` [EXTRACTED]
 - [[CONTAINER_KEYS]] - `contains` [EXTRACTED]
@@ -38,7 +39,7 @@ tags:
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[fuelValue()]] - `imports` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -48,6 +49,7 @@ tags:
 - [[motifs-ornements.test.js]] - `dynamic_import` [EXTRACTED]
 - [[newBrewingStand()]] - `imports` [EXTRACTED]
 - [[passage.test.js]] - `imports_from` [EXTRACTED]
+- [[potions-lot10.test.js]] - `imports_from` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
@@ -60,4 +62,4 @@ tags:
 - [[withState()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/getItem

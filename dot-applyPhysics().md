@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "getItem"
-location: "L506"
+community: "elytres.js"
+location: "L507"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/elytresjs
 ---
 
 # .applyPhysics()
@@ -16,7 +16,7 @@ tags:
 - [[dot-blockUnderFeet()]] - `calls` [EXTRACTED]
 - [[dot-damage()]] - `calls` [EXTRACTED]
 - [[dot-hasEffect()]] - `calls` [INFERRED]
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
 - [[dot-respawnPosition()]] - `calls` [EXTRACTED]
 - [[dot-step()_1]] - `calls` [EXTRACTED]
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[fallFromSpeed()]] - `calls` [EXTRACTED]
 - [[glideStep()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/elytresjs

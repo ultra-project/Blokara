@@ -12,10 +12,10 @@ tags:
 # .release()
 
 ## Connections
-- [[dot-constructor()_137]] - `calls` [EXTRACTED]
+- [[dot-constructor()_143]] - `calls` [EXTRACTED]
 - [[dot-groundBelow()]] - `calls` [EXTRACTED]
 - [[dot-spark()_2]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_14]] - `calls` [EXTRACTED]
+- [[rnd()_15]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

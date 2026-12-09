@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "attelage.test.js"
+community: "BLOCK_DEFS"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/BLOCK_DEFS
 ---
 
 # BOW_MIN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

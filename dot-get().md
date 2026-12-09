@@ -1,20 +1,28 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "blockTextures.js"
-location: "L91"
+community: "BlockReader"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/BlockReader
 ---
 
 # .get()
 
 ## Connections
-- [[dot-each()]] - `calls` [EXTRACTED]
-- [[dot-shade()]] - `calls` [EXTRACTED]
-- [[Tile]] - `method` [EXTRACTED]
-- [[W()]] - `calls` [EXTRACTED]
+- [[dot-_load()]] - `calls` [EXTRACTED]
+- [[dot-after()]] - `calls` [INFERRED]
+- [[dot-columnSky()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_13]] - `calls` [INFERRED]
+- [[dot-fallbackSkyLight()]] - `calls` [EXTRACTED]
+- [[dot-grassEaten()]] - `calls` [INFERRED]
+- [[dot-liquid()]] - `calls` [EXTRACTED]
+- [[dot-populateVillage()]] - `calls` [INFERRED]
+- [[dot-solid()]] - `calls` [EXTRACTED]
+- [[dot-top()]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
+- [[assertValidPath()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

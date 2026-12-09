@@ -12,7 +12,7 @@ tags:
 # ledOn()
 
 ## Connections
-- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-render()_7]] - `calls` [EXTRACTED]
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 - [[explosifs.test.js]] - `imports` [EXTRACTED]
 

@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-constructor()_64]] - code - src/render/elytraFX.js
+- [[dot-constructor()_43]] - code - src/render/elytraFX.js
 - [[dot-frame()]] - code - src/render/elytraFX.js
 - [[dot-light()_1]] - code - src/render/elytraFX.js
 - [[dot-onBoost()]] - code - src/render/elytraFX.js
 - [[dot-onClose()]] - code - src/render/elytraFX.js
 - [[dot-onCrash()]] - code - src/render/elytraFX.js
 - [[dot-onOpen()]] - code - src/render/elytraFX.js
-- [[dot-update()_19]] - code - src/render/elytraFX.js
+- [[dot-update()_15]] - code - src/render/elytraFX.js
 - [[ElytraFX]] - code - src/render/elytraFX.js
-- [[rnd()_4]] - code - src/render/elytraFX.js
+- [[rnd()_5]] - code - src/render/elytraFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,4 +32,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[ElytraFX]] - degree 10, connects to 2 communities
-- [[rnd()_4]] - degree 6, connects to 1 community
+- [[rnd()_5]] - degree 6, connects to 1 community

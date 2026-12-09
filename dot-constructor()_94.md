@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "mannequins.js"
-location: "L154"
+community: "ai-merveilles.js"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/ai-merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Mannequins]] - `method` [EXTRACTED]
-- [[woodMaterials()]] - `calls` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

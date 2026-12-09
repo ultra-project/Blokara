@@ -12,7 +12,7 @@ tags:
 # .findItem()
 
 ## Connections
-- [[dot-tick()_32]] - `calls` [EXTRACTED]
+- [[dot-tick()_19]] - `calls` [EXTRACTED]
 - [[LucineGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LucineGoal

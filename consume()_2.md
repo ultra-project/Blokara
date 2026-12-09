@@ -1,22 +1,18 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "fire.js"
-location: "L63"
+community: "BLOCK_DEFS"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/BLOCK_DEFS
 ---
 
 # consume()
 
 ## Connections
-- [[chainFuse()]] - `calls` [EXTRACTED]
-- [[explosiveKey()]] - `calls` [EXTRACTED]
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireTick()]] - `calls` [EXTRACTED]
-- [[ignite()]] - `calls` [EXTRACTED]
-- [[setAge()]] - `calls` [EXTRACTED]
+- [[attelage.js]] - `contains` [EXTRACTED]
+- [[creative()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

@@ -12,12 +12,13 @@ tags:
 # drawIcon()
 
 ## Connections
+- [[drawBadge()]] - `calls` [EXTRACTED]
 - [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
 - [[drawBlockIcon()]] - `calls` [EXTRACTED]
 - [[drawMask()]] - `calls` [EXTRACTED]
 - [[drawTemplateIcon()]] - `calls` [EXTRACTED]
 - [[encodeIcons()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[iconCanvas()]] - `calls` [EXTRACTED]
 - [[iconMask()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]

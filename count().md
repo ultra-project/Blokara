@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[fire.test.js]] - `contains` [EXTRACTED]
-- [[key()]] - `calls` [EXTRACTED]
+- [[key()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,25 +1,21 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L264"
+community: "InventoryScreen"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/InventoryScreen
 ---
 
 # .open()
 
 ## Connections
 - [[dot-build()_6]] - `calls` [EXTRACTED]
-- [[dot-find()_1]] - `calls` [EXTRACTED]
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[dot-layout()]] - `calls` [EXTRACTED]
-- [[dot-near()_3]] - `calls` [EXTRACTED]
-- [[dot-refreshItems()]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[animatedContainer()]] - `calls` [EXTRACTED]
-- [[chestStyle()]] - `calls` [EXTRACTED]
+- [[dot-placeBook()]] - `calls` [EXTRACTED]
+- [[dot-showLoader()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[countBookshelves()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

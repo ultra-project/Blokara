@@ -18,10 +18,10 @@ members: 16
 - [[dot-onRefused()]] - code - src/render/passageFX.js
 - [[dot-onTeleport()]] - code - src/render/passageFX.js
 - [[dot-onWilt()]] - code - src/render/passageFX.js
-- [[dot-scan()_1]] - code - src/render/passageFX.js
+- [[dot-scan()]] - code - src/render/passageFX.js
 - [[dot-sq()]] - code - src/render/passageFX.js
-- [[dot-update()_10]] - code - src/render/passageFX.js
-- [[dot-warmObjects()_1]] - code - src/render/passageFX.js
+- [[dot-update()_8]] - code - src/render/passageFX.js
+- [[dot-warmObjects()_2]] - code - src/render/passageFX.js
 - [[PassageFX]] - code - src/render/passageFX.js
 - [[rnd()_2]] - code - src/render/passageFX.js
 

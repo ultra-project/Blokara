@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "BlockReader"
-location: "L56"
+community: "MobArmorFX"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/MobArmorFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-get()_2]] - `calls` [INFERRED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[rayGrid()]] - `calls` [EXTRACTED]
+- [[MobArmorFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

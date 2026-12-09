@@ -9,13 +9,12 @@ members: 27
 
 ## Members
 - [[dot-canPickUp()]] - code - src/gameplay/trident.js
-- [[dot-constructor()_133]] - code - src/gameplay/trident.js
+- [[dot-constructor()_137]] - code - src/gameplay/trident.js
 - [[dot-giveBack()]] - code - src/gameplay/trident.js
-- [[dot-tick()_50]] - code - src/gameplay/trident.js
+- [[dot-tick()_57]] - code - src/gameplay/trident.js
 - [[dot-tryPickUp()]] - code - src/gameplay/trident.js
 - [[CHANNEL_DAMAGE]] - code - src/gameplay/trident.js
 - [[CHARGE_MIN]] - code - src/gameplay/trident.js
-- [[ENTITY_RENDERERS]] - code - src/entity/hooks.js
 - [[FORWARD_1]] - code - src/gameplay/trident.js
 - [[RIPTIDE_SECONDS]] - code - src/gameplay/trident.js
 - [[THROW_DAMAGE]] - code - src/gameplay/trident.js
@@ -25,6 +24,7 @@ members: 27
 - [[attachModel()]] - code - src/gameplay/trident.js
 - [[canChannel()]] - code - src/gameplay/trident.js
 - [[canRiptide()]] - code - src/gameplay/trident.js
+- [[enchantLevel()]] - code - src/gameplay/enchanting.js
 - [[isAquatic()]] - code - src/gameplay/trident.js
 - [[isRainingAt()]] - code - src/gameplay/weather.js
 - [[recallTridents()]] - code - src/gameplay/trident.js
@@ -44,25 +44,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_EntityManager.js]]
-- 4 edges to [[_COMMUNITY_Weather.js]]
+- 6 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_Weather.js]]
 - 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 3 edges to [[_COMMUNITY_attelage.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_trident-masse.test.js]]
+- 3 edges to [[_COMMUNITY_merveilles.js]]
+- 3 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_dot-damage]]
 - 2 edges to [[_COMMUNITY_fire.js]]
+- 2 edges to [[_COMMUNITY_fishing.js]]
+- 2 edges to [[_COMMUNITY_stations.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_three]]
 - 2 edges to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_Weather]]
-- 1 edge to [[_COMMUNITY_trident-masse.test.js]]
-- 1 edge to [[_COMMUNITY_merveilles.js]]
-- 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_enchanting.js]]
+- 1 edge to [[_COMMUNITY_isLiquid]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
 
 ## Top bridge nodes
 - [[trident.js]] - degree 43, connects to 11 communities
-- [[isRainingAt()]] - degree 8, connects to 3 communities
-- [[ENTITY_RENDERERS]] - degree 4, connects to 3 communities
+- [[enchantLevel()]] - degree 18, connects to 6 communities
 - [[updateTrident()]] - degree 8, connects to 2 communities
-- [[tridentDamage()]] - degree 5, connects to 1 community
+- [[isRainingAt()]] - degree 8, connects to 2 communities
+- [[setTridentModel()]] - degree 2, connects to 1 community

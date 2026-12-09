@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/index.js"
 type: "code"
-community: "BLOCK"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/BLOCK_DEFS
 ---
 
 # gameplay/index.js
@@ -69,6 +69,8 @@ tags:
 - [[passage.test.js]] - `imports_from` [EXTRACTED]
 - [[portal.js]] - `imports_from` [EXTRACTED]
 - [[postes.test.js]] - `imports_from` [EXTRACTED]
+- [[potionEffects.js]] - `imports_from` [EXTRACTED]
+- [[potions-lot10.test.js]] - `imports_from` [EXTRACTED]
 - [[profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[rampes.js]] - `imports_from` [EXTRACTED]
 - [[rampes.test.js]] - `dynamic_import` [EXTRACTED]
@@ -89,4 +91,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

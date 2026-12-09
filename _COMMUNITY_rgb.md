@@ -14,11 +14,8 @@ members: 36
 - [[cerf()]] - code - src/entity/models.js
 - [[chat()]] - code - src/entity/models.js
 - [[chauve_souris()]] - code - src/entity/models.js
-- [[cheval()]] - code - src/entity/models.js
-- [[cheval_squelette()]] - code - src/entity/models.js
 - [[chevre()]] - code - src/entity/models.js
 - [[dauphin()]] - code - src/entity/models.js
-- [[dromadaire()]] - code - src/entity/models.js
 - [[eyes()]] - code - src/entity/models.js
 - [[fleche()]] - code - src/entity/models.js
 - [[fouisseur()]] - code - src/entity/models.js
@@ -39,11 +36,14 @@ members: 36
 - [[panda()]] - code - src/entity/models.js
 - [[papillon()]] - code - src/entity/models.js
 - [[perroquet()]] - code - src/entity/models.js
+- [[poulet()]] - code - src/entity/models.js
 - [[quadAnimal()]] - code - src/entity/models.js
+- [[raie()]] - code - src/entity/models.js
 - [[renard()]] - code - src/entity/models.js
 - [[requin()]] - code - src/entity/models.js
 - [[rgb()_1]] - code - src/entity/models.js
 - [[tatou()]] - code - src/entity/models.js
+- [[tetard()]] - code - src/entity/models.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,17 +53,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_models.js]]
-- 40 edges to [[_COMMUNITY_vnoise]]
-- 31 edges to [[_COMMUNITY_mul]]
+- 45 edges to [[_COMMUNITY_vnoise]]
+- 44 edges to [[_COMMUNITY_models.js]]
+- 29 edges to [[_COMMUNITY_mul]]
 - 17 edges to [[_COMMUNITY_headPainter]]
-- 17 edges to [[_COMMUNITY_retintAll]]
 - 17 edges to [[_COMMUNITY_mix]]
+- 11 edges to [[_COMMUNITY_glow]]
 - 1 edge to [[_COMMUNITY_Blokara]]
 
 ## Top bridge nodes
 - [[rgb()_1]] - degree 129, connects to 6 communities
-- [[cheval()]] - degree 7, connects to 4 communities
 - [[cerf()]] - degree 6, connects to 4 communities
 - [[chevre()]] - degree 6, connects to 4 communities
-- [[dromadaire()]] - degree 6, connects to 4 communities
+- [[mule()]] - degree 6, connects to 4 communities
+- [[quadAnimal()]] - degree 16, connects to 3 communities

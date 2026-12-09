@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "Player"
+community: "items.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/itemsjs
 ---
 
 # itemKeyForBlock()
@@ -16,4 +16,4 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/itemsjs

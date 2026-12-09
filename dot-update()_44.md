@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "fishing.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/fishingjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_47]] - `calls` [EXTRACTED]
-- [[dot-update()_43]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/fishingjs

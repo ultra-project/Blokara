@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L435"
+community: "PortalOpening"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/PortalOpening
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-clear()_11]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[setPortalOpener()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

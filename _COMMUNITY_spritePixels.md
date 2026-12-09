@@ -1,30 +1,33 @@
 ---
 type: community
-members: 19
+members: 22
 ---
 
 # spritePixels
 
-**Members:** 19 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[dot-constructor()_38]] - code - src/items/icons.js
+- [[dot-constructor()_150]] - code - src/items/icons.js
 - [[dot-disc()]] - code - src/items/icons.js
-- [[dot-has()]] - code - src/items/icons.js
+- [[dot-has()_1]] - code - src/items/icons.js
 - [[dot-line()]] - code - src/items/icons.js
 - [[dot-rect()]] - code - src/items/icons.js
-- [[dot-set()_2]] - code - src/items/icons.js
+- [[dot-set()_10]] - code - src/items/icons.js
 - [[Px]] - code - src/items/icons.js
 - [[blades()]] - code - src/items/icons.js
 - [[cropSprite()]] - code - src/items/icons.js
 - [[drawRail()]] - code - src/items/icons.js
 - [[drawVegetation()]] - code - src/items/icons.js
-- [[hex()_1]] - code - src/items/icons.js
-- [[leaf()]] - code - src/items/icons.js
-- [[railImage()]] - code - src/items/icons.js
-- [[sh()]] - code - src/items/icons.js
+- [[hex()_3]] - code - src/items/icons.js
+- [[leaf()_1]] - code - src/items/icons.js
+- [[mixc()]] - code - src/items/icons.js
+- [[rng()_6]] - code - src/items/icons.js
+- [[sh()_1]] - code - src/items/icons.js
+- [[shapeIsCurve()]] - code - src/items/icons.js
 - [[spritePixels()]] - code - src/items/icons.js
 - [[stem()]] - code - src/items/icons.js
+- [[strHash()]] - code - src/items/icons.js
 - [[toByte()]] - code - src/items/icons.js
 - [[vineSway()]] - code - src/items/icons.js
 
@@ -39,15 +42,15 @@ SORT file.name ASC
 - 18 edges to [[_COMMUNITY_itemsicons.js]]
 - 3 edges to [[_COMMUNITY_flowerSprites.js]]
 - 2 edges to [[_COMMUNITY_blockTextures.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_attelage.test.js]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_blocs.test.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[spritePixels()]] - degree 29, connects to 8 communities
 - [[drawVegetation()]] - degree 14, connects to 2 communities
 - [[cropSprite()]] - degree 11, connects to 1 community
 - [[Px]] - degree 8, connects to 1 community
-- [[sh()]] - degree 8, connects to 1 community
+- [[sh()_1]] - degree 8, connects to 1 community

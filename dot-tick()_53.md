@@ -1,18 +1,40 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EatGrassGoal"
-location: "L852"
+community: "dynamite.test.js"
+location: "L200"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/EatGrassGoal
+  - graphify/INFERRED
+  - community/dynamitetestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_6]] - `calls` [EXTRACTED]
-- [[StriderGoal]] - `method` [EXTRACTED]
+- [[dot-computePaths()]] - `calls` [EXTRACTED]
+- [[dot-onDeath()]] - `calls` [EXTRACTED]
+- [[dot-separate()]] - `calls` [EXTRACTED]
+- [[dot-sweep()]] - `calls` [EXTRACTED]
+- [[dot-tick()_55]] - `calls` [INFERRED]
+- [[dot-tick()_54]] - `calls` [INFERRED]
+- [[dot-update()_30]] - `calls` [EXTRACTED]
+- [[dot-updateItems()]] - `calls` [EXTRACTED]
+- [[dot-updateSpawning()]] - `calls` [EXTRACTED]
+- [[dot-updateWither()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[carryItems()]] - `calls` [EXTRACTED]
+- [[run()_7]] - `calls` [INFERRED]
+- [[run()_6]] - `calls` [INFERRED]
+- [[run()_8]] - `calls` [INFERRED]
+- [[run()_9]] - `calls` [INFERRED]
+- [[run()_10]] - `calls` [INFERRED]
+- [[run()_11]] - `calls` [INFERRED]
+- [[run()_12]] - `calls` [INFERRED]
+- [[run()_13]] - `calls` [INFERRED]
+- [[run()_14]] - `calls` [INFERRED]
+- [[specialTick()]] - `calls` [EXTRACTED]
+- [[ticks()_1]] - `calls` [INFERRED]
+- [[ticks()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EatGrassGoal
+#graphify/code #graphify/INFERRED #community/dynamitetestjs

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 36
 ---
 
 # creatures-lot6d.test.js
 
-**Members:** 35 nodes
+**Members:** 36 nodes
 
 ## Members
 - [[ANGER_ATTACK]] - code - src/gameplay/profondeurs.js
@@ -19,6 +19,7 @@ members: 35
 - [[MOVABLE]] - code - src/entity/specials.js
 - [[MOVABLE_KEYS]] - code - src/entity/specials.js
 - [[MOVE_CHANCE]] - code - src/entity/specials.js
+- [[SEEDS]] - code - src/entity/specials.js
 - [[STUMP_RANGE]] - code - src/gameplay/profondeurs.js
 - [[VIBRATION_RANGE]] - code - src/gameplay/profondeurs.js
 - [[WIND_RADIUS]] - code - src/gameplay/profondeurs.js
@@ -27,7 +28,7 @@ members: 35
 - [[creatures-lot6d.test.js]] - code - tests/creatures-lot6d.test.js
 - [[crumble()]] - code - src/gameplay/profondeurs.js
 - [[isMovable()]] - code - src/entity/specials.js
-- [[makeManager()_4]] - code - tests/creatures-lot6d.test.js
+- [[makeManager()_9]] - code - tests/creatures-lot6d.test.js
 - [[moveBlock()]] - code - src/entity/specials.js
 - [[pendingShots()]] - code - src/gameplay/profondeurs.js
 - [[profondeurs.js]] - code - src/gameplay/profondeurs.js
@@ -52,24 +53,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_EntityManager.js]]
-- 14 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 13 edges to [[_COMMUNITY_EntityManager.js]]
+- 13 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 12 edges to [[_COMMUNITY_three]]
-- 10 edges to [[_COMMUNITY_BLOCK]]
-- 7 edges to [[_COMMUNITY_Mob.js]]
-- 6 edges to [[_COMMUNITY_EntityManager]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_attelage.js]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 7 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_EntityManager]]
+- 5 edges to [[_COMMUNITY_buildGoals]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_ai.js]]
+- 2 edges to [[_COMMUNITY_merveilles.js]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_dynamite.test.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_obtention.test.js]]
 
 ## Top bridge nodes
 - [[creatures-lot6d.test.js]] - degree 46, connects to 10 communities
-- [[profondeurs.js]] - degree 42, connects to 9 communities
-- [[specials.js]] - degree 24, connects to 8 communities
-- [[makeManager()_4]] - degree 5, connects to 3 communities
+- [[specials.js]] - degree 24, connects to 9 communities
+- [[profondeurs.js]] - degree 42, connects to 8 communities
 - [[teleportAway()]] - degree 6, connects to 2 communities
+- [[specialTick()]] - degree 5, connects to 2 communities

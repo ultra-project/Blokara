@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-buildingColumn()]] - `calls` [EXTRACTED]
-- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
 - [[dot-parkLyrette()]] - `calls` [EXTRACTED]
-- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[dot-update()_6]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]
@@ -84,8 +84,8 @@ tags:
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
+- [[num()]] - `calls` [EXTRACTED]
 - [[num()_2]] - `calls` [EXTRACTED]
-- [[num()_3]] - `calls` [EXTRACTED]
 - [[num()_1]] - `calls` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[objets.js]] - `imports` [EXTRACTED]

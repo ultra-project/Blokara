@@ -1,12 +1,12 @@
 ---
 source_file: "tests/explosifs.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/itemsjs
 ---
 
 # explosifs.test.js
@@ -22,8 +22,8 @@ tags:
 - [[ExplosionFX]] - `imports` [EXTRACTED]
 - [[MAX_VOXELS]] - `imports` [EXTRACTED]
 - [[PrimedDynamite.js]] - `imports_from` [EXTRACTED]
-- [[RECIPES_1]] - `imports` [EXTRACTED]
-- [[STYLES_2]] - `imports` [EXTRACTED]
+- [[RECIPES]] - `imports` [EXTRACTED]
+- [[STYLES]] - `imports` [EXTRACTED]
 - [[airCount()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[categories.js]] - `imports_from` [EXTRACTED]
@@ -38,14 +38,14 @@ tags:
 - [[ignite()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[ledOn()]] - `imports` [EXTRACTED]
-- [[makeWorld()_21]] - `contains` [EXTRACTED]
+- [[makeWorld()_6]] - `contains` [EXTRACTED]
 - [[rayGrid()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[seeded()_10]] - `contains` [EXTRACTED]
-- [[setup()_6]] - `contains` [EXTRACTED]
+- [[seeded()_2]] - `contains` [EXTRACTED]
+- [[setup()_3]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[ticks()_2]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/itemsjs

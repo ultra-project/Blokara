@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "TrialFX"
-location: "L547"
+community: "workbenchAnimations.js"
+location: "L441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/workbenchAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[haloMaterial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

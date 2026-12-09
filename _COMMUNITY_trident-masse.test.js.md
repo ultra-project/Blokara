@@ -1,19 +1,25 @@
 ---
 type: community
-members: 6
+members: 12
 ---
 
 # trident-masse.test.js
 
-**Members:** 6 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[addEventListener()_6]] - code - tests/trident-masse.test.js
+- [[SHOCK_RADIUS]] - code - src/gameplay/masse.js
+- [[SMASH_MIN_FALL]] - code - src/gameplay/masse.js
+- [[addEventListener()]] - code - tests/trident-masse.test.js
+- [[masse.js]] - code - src/gameplay/masse.js
 - [[mob()]] - code - tests/trident-masse.test.js
-- [[setup()_3]] - code - tests/trident-masse.test.js
+- [[setup()_1]] - code - tests/trident-masse.test.js
+- [[smash()]] - code - src/gameplay/masse.js
+- [[smashBonus()]] - code - src/gameplay/masse.js
 - [[solid()]] - code - tests/trident-masse.test.js
 - [[tick()]] - code - tests/trident-masse.test.js
 - [[trident-masse.test.js]] - code - tests/trident-masse.test.js
+- [[windBurstHeight()]] - code - src/gameplay/masse.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,17 +29,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_trident.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_stations.js]]
+- 3 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_Player]]
 - 2 edges to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_Weather.js]]
 - 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_enchanting.js]]
-- 1 edge to [[_COMMUNITY_stations.js]]
-- 1 edge to [[_COMMUNITY_trident.js]]
 - 1 edge to [[_COMMUNITY_structuresindex.js]]
 
 ## Top bridge nodes
-- [[trident-masse.test.js]] - degree 20, connects to 11 communities
+- [[trident-masse.test.js]] - degree 20, connects to 9 communities
+- [[masse.js]] - degree 12, connects to 5 communities
+- [[smash()]] - degree 6, connects to 3 communities

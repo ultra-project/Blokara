@@ -12,6 +12,7 @@ tags:
 # .applyEffect()
 
 ## Connections
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mob

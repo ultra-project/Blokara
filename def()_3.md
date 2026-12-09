@@ -1,31 +1,18 @@
 ---
-source_file: "src/gameplay/blocks-behaviors.js"
+source_file: "src/gameplay/objets.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L55"
+community: "BLOCK_DEFS"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/BLOCK_DEFS
 ---
 
 # def()
 
 ## Connections
-- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
-- [[boxesOf()_1]] - `calls` [EXTRACTED]
-- [[canSurvive()]] - `calls` [EXTRACTED]
-- [[chestBox()]] - `calls` [EXTRACTED]
-- [[connectedState()]] - `calls` [EXTRACTED]
-- [[freeAt()]] - `calls` [EXTRACTED]
-- [[onBroken()]] - `calls` [EXTRACTED]
-- [[partnerOf()]] - `calls` [EXTRACTED]
-- [[railShape()]] - `calls` [EXTRACTED]
-- [[removeBlock()]] - `calls` [EXTRACTED]
-- [[settleAround()]] - `calls` [EXTRACTED]
-- [[sturdy()]] - `calls` [EXTRACTED]
-- [[toggle()]] - `calls` [EXTRACTED]
-- [[topSupport()]] - `calls` [EXTRACTED]
-- [[updateConnectionsAround()]] - `calls` [EXTRACTED]
+- [[brush()]] - `calls` [EXTRACTED]
+- [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

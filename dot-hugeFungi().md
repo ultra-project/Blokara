@@ -12,7 +12,7 @@ tags:
 # .hugeFungi()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
 - [[dot-fungusAt()]] - `calls` [EXTRACTED]
 - [[dot-growFungus()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]

@@ -8,8 +8,8 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[dot-constructor()_40]] - code - src/render/passageFX.js
-- [[dot-constructor()_41]] - code - src/render/trialFX.js
+- [[dot-constructor()_7]] - code - src/render/passageFX.js
+- [[dot-constructor()_8]] - code - src/render/trialFX.js
 - [[CRYSTAL]] - code - src/gameplay/passage.js
 - [[FACING_N]] - code - src/render/trialFX.js
 - [[MASKS_OBJETS]] - code - src/items/iconMasks.js
@@ -35,22 +35,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 6 edges to [[_COMMUNITY_particles.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_withState]]
 - 3 edges to [[_COMMUNITY_PassageFX]]
 - 3 edges to [[_COMMUNITY_TrialFX]]
 - 3 edges to [[_COMMUNITY_three]]
 - 3 edges to [[_COMMUNITY_passage.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_itemsicons.js]]
 - 2 edges to [[_COMMUNITY_discFX.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
 - [[trialFX.js]] - degree 20, connects to 8 communities
-- [[passageFX.js]] - degree 18, connects to 7 communities
+- [[passageFX.js]] - degree 18, connects to 8 communities
 - [[iconMasks.js]] - degree 6, connects to 2 communities
 - [[MASKS_OBJETS]] - degree 5, connects to 2 communities
 - [[CRYSTAL]] - degree 3, connects to 2 communities

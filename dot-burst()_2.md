@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L152"
+community: "AchievementsView.js"
+location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/AchievementsViewjs
 ---
 
 # .burst()
 
 ## Connections
-- [[dot-update()_25]] - `calls` [EXTRACTED]
-- [[dot-worldDir()]] - `calls` [EXTRACTED]
-- [[dot-worldPoint()]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[dot-next()]] - `calls` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
+- [[pick()_1]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

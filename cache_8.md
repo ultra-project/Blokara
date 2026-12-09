@@ -1,17 +1,17 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "withState"
-location: "L16"
+community: "models.js"
+location: "L4732"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/modelsjs
 ---
 
 # cache
 
 ## Connections
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/modelsjs

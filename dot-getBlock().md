@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "BLOCK"
+community: "voltite-machines.test.js"
 location: "L78"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/BLOCK
+  - community/voltite-machinestestjs
 ---
 
 # .getBlock()
@@ -18,9 +18,9 @@ tags:
 - [[dot-key()_1]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[key()_1]] - `calls` [INFERRED]
-- [[key()_2]] - `calls` [INFERRED]
-- [[keyAt()]] - `calls` [INFERRED]
+- [[key()_4]] - `calls` [INFERRED]
+- [[key()_5]] - `calls` [INFERRED]
+- [[keyAt()_1]] - `calls` [INFERRED]
 - [[levelAt()]] - `calls` [INFERRED]
 - [[st()]] - `calls` [INFERRED]
 - [[st()_1]] - `calls` [INFERRED]
@@ -31,4 +31,4 @@ tags:
 - [[use()_2]] - `calls` [INFERRED]
 - [[use()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/BLOCK
+#graphify/code #graphify/INFERRED #community/voltite-machinestestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "withState"
+community: "NetherGenerator"
 location: "L418"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/NetherGenerator
 ---
 
 # .sampleCaveGrids()
@@ -16,4 +16,4 @@ tags:
 - [[dot-noise3D()]] - `calls` [INFERRED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

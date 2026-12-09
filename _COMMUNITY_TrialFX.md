@@ -26,7 +26,7 @@ members: 33
 - [[dot-onVaultEject()]] - code - src/render/trialFX.js
 - [[dot-onVaultEmpty()]] - code - src/render/trialFX.js
 - [[dot-onWake()]] - code - src/render/trialFX.js
-- [[dot-pool()]] - code - src/render/trialFX.js
+- [[dot-pool()_1]] - code - src/render/trialFX.js
 - [[dot-pop()_1]] - code - src/render/trialFX.js
 - [[dot-scan()_5]] - code - src/render/trialFX.js
 - [[dot-sq()_1]] - code - src/render/trialFX.js
@@ -38,9 +38,9 @@ members: 33
 - [[dot-syncMini()]] - code - src/render/trialFX.js
 - [[dot-tint()]] - code - src/render/trialFX.js
 - [[dot-update()_41]] - code - src/render/trialFX.js
-- [[dot-warmObjects()_8]] - code - src/render/trialFX.js
+- [[dot-warmObjects()_9]] - code - src/render/trialFX.js
 - [[TrialFX]] - code - src/render/trialFX.js
-- [[rnd()_13]] - code - src/render/trialFX.js
+- [[rnd()_12]] - code - src/render/trialFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,5 +56,5 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[TrialFX]] - degree 34, connects to 2 communities
-- [[rnd()_13]] - degree 12, connects to 1 community
+- [[rnd()_12]] - degree 12, connects to 1 community
 - [[dot-syncMini()]] - degree 3, connects to 1 community

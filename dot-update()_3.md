@@ -1,20 +1,17 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "WeatherState"
-location: "L102"
+community: "ParticleSystem"
+location: "L2135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[approach()]] - `calls` [EXTRACTED]
-- [[clamp01()_1]] - `calls` [EXTRACTED]
-- [[run()_3]] - `calls` [INFERRED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

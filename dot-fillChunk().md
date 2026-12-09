@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "withState"
+community: "BLOCK"
 location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK
 ---
 
 # .fillChunk()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-isCave()]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
-- [[dot-place()]] - `calls` [INFERRED]
+- [[dot-place()_3]] - `calls` [INFERRED]
 - [[dot-placeOre()]] - `calls` [EXTRACTED]
 - [[dot-placeRocks()]] - `calls` [EXTRACTED]
 - [[dot-prepareCaveColumn()]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[placeVegetation()]] - `calls` [EXTRACTED]
 - [[placeWaterfalls()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK

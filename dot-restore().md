@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-restore()_1]] - `calls` [INFERRED]
 - [[WeatherState]] - `method` [EXTRACTED]
-- [[clamp01()_1]] - `calls` [EXTRACTED]
+- [[clamp01()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeatherState

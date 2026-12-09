@@ -1,18 +1,18 @@
 ---
-source_file: "tests/passage.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "passage.js"
-location: "L44"
+community: "three"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/three
 ---
 
 # run()
 
 ## Connections
-- [[passage.test.js]] - `contains` [EXTRACTED]
-- [[tickPassage()]] - `calls` [EXTRACTED]
+- [[dot-tick()_53]] - `calls` [INFERRED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/three

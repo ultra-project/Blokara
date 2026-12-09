@@ -32,15 +32,15 @@ tags:
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[player()_1]] - `contains` [EXTRACTED]
+- [[player()]] - `contains` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_4]] - `contains` [EXTRACTED]
+- [[run()_5]] - `contains` [EXTRACTED]
 - [[seen()_1]] - `contains` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[throwables.js]] - `imports_from` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
-- [[world_3]] - `contains` [EXTRACTED]
+- [[world_4]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

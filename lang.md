@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n.js"
 type: "code"
-community: "Keybinds"
+community: "t"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/t
 ---
 
 # lang
@@ -16,4 +16,4 @@ tags:
 - [[Options.js]] - `imports` [EXTRACTED]
 - [[i18n.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/t

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Fishing"
+community: "fishing.js"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fishing
+  - community/fishingjs
 ---
 
 # .cast()
@@ -16,4 +16,4 @@ tags:
 - [[Fishing]] - `method` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fishing
+#graphify/code #graphify/EXTRACTED #community/fishingjs

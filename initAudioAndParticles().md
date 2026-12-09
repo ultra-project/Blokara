@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/index.js"
 type: "code"
-community: "initAudioAndParticles"
+community: "audio.test.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/audiotestjs
 ---
 
 # initAudioAndParticles()
@@ -14,13 +14,13 @@ tags:
 ## Connections
 - [[dot-getVolume()]] - `calls` [INFERRED]
 - [[dot-pauseTrack()]] - `calls` [INFERRED]
-- [[dot-play()]] - `calls` [INFERRED]
-- [[dot-play()_1]] - `calls` [INFERRED]
+- [[dot-play()_4]] - `calls` [INFERRED]
+- [[dot-play()_3]] - `calls` [INFERRED]
 - [[dot-playTrack()]] - `calls` [INFERRED]
 - [[dot-resume()]] - `calls` [INFERRED]
 - [[dot-setVolume()]] - `calls` [INFERRED]
-- [[dot-start()_30]] - `calls` [INFERRED]
-- [[dot-stop()_19]] - `calls` [INFERRED]
+- [[dot-start()_33]] - `calls` [INFERRED]
+- [[dot-stop()_34]] - `calls` [INFERRED]
 - [[dot-suspend()]] - `calls` [INFERRED]
 - [[Ambience]] - `calls` [EXTRACTED]
 - [[AudioEngine]] - `calls` [EXTRACTED]
@@ -38,6 +38,6 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
 - [[safeLocalStorage()]] - `calls` [EXTRACTED]
-- [[update()]] - `indirect_call` [INFERRED]
+- [[update()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

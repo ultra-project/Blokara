@@ -12,7 +12,7 @@ tags:
 # squarePath()
 
 ## Connections
-- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[dot-draw()_1]] - `calls` [EXTRACTED]
 - [[discFX.js]] - `contains` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]
 

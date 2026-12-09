@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "balise.js"
-location: "L148"
+community: "Goal"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[IdleLookGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/Goal

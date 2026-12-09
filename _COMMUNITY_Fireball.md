@@ -8,23 +8,23 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-attach()_3]] - code - src/entity/Arrow.js
-- [[dot-attach()_4]] - code - src/entity/Fireball.js
-- [[dot-constructor()_148]] - code - src/entity/Arrow.js
-- [[dot-constructor()_149]] - code - src/entity/Fireball.js
+- [[dot-attach()]] - code - src/entity/Arrow.js
+- [[dot-attach()_1]] - code - src/entity/Fireball.js
+- [[dot-constructor()]] - code - src/entity/Arrow.js
+- [[dot-constructor()_1]] - code - src/entity/Fireball.js
 - [[dot-deflect()]] - code - src/entity/Fireball.js
-- [[dot-detach()_3]] - code - src/entity/Arrow.js
-- [[dot-detach()_4]] - code - src/entity/Fireball.js
+- [[dot-detach()]] - code - src/entity/Arrow.js
+- [[dot-detach()_1]] - code - src/entity/Fireball.js
 - [[dot-dispenseArrow()]] - code - src/entity/EntityManager.js
-- [[dot-impact()_1]] - code - src/entity/Fireball.js
+- [[dot-impact()]] - code - src/entity/Fireball.js
 - [[dot-radius()]] - code - src/entity/Fireball.js
-- [[dot-render()_9]] - code - src/entity/Arrow.js
-- [[dot-render()_10]] - code - src/entity/Fireball.js
+- [[dot-render()]] - code - src/entity/Arrow.js
+- [[dot-render()_1]] - code - src/entity/Fireball.js
 - [[dot-shootArrow()]] - code - src/entity/EntityManager.js
 - [[dot-shootFireball()]] - code - src/entity/EntityManager.js
 - [[dot-shootPlayerArrow()]] - code - src/entity/EntityManager.js
-- [[dot-tick()_56]] - code - src/entity/Arrow.js
-- [[dot-tick()_57]] - code - src/entity/Fireball.js
+- [[dot-tick()]] - code - src/entity/Arrow.js
+- [[dot-tick()_1]] - code - src/entity/Fireball.js
 - [[Arrow]] - code - src/entity/Arrow.js
 - [[Fireball]] - code - src/entity/Fireball.js
 - [[aimArrow()]] - code - src/entity/Arrow.js
@@ -38,13 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_EntityManager.js]]
-- 6 edges to [[_COMMUNITY_three]]
+- 8 edges to [[_COMMUNITY_three]]
 - 4 edges to [[_COMMUNITY_EntityManager]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
 
 ## Top bridge nodes
 - [[Fireball]] - degree 13, connects to 2 communities
-- [[Arrow]] - degree 10, connects to 1 community
-- [[dot-attach()_3]] - degree 5, connects to 1 community
-- [[dot-shootArrow()]] - degree 5, connects to 1 community
-- [[dot-shootFireball()]] - degree 5, connects to 1 community
+- [[Arrow]] - degree 10, connects to 2 communities
+- [[aimArrow()]] - degree 3, connects to 2 communities
+- [[aimFireball()]] - degree 3, connects to 2 communities
+- [[dot-attach()]] - degree 5, connects to 1 community

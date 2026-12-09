@@ -8,14 +8,14 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-canContinue()_17]] - code - src/entity/ai-inventees.js
-- [[dot-canStart()_21]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_62]] - code - src/entity/ai-inventees.js
+- [[dot-canContinue()_7]] - code - src/entity/ai-inventees.js
+- [[dot-canStart()_11]] - code - src/entity/ai-inventees.js
+- [[dot-constructor()_42]] - code - src/entity/ai-inventees.js
 - [[dot-drop()_1]] - code - src/entity/ai-inventees.js
 - [[dot-findItem()]] - code - src/entity/ai-inventees.js
-- [[dot-start()_19]] - code - src/entity/ai-inventees.js
-- [[dot-stop()_20]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_32]] - code - src/entity/ai-inventees.js
+- [[dot-start()_11]] - code - src/entity/ai-inventees.js
+- [[dot-stop()_11]] - code - src/entity/ai-inventees.js
+- [[dot-tick()_19]] - code - src/entity/ai-inventees.js
 - [[dot-wander()]] - code - src/entity/ai-inventees.js
 - [[LucineGoal]] - code - src/entity/ai-inventees.js
 
@@ -27,8 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Mob.js]]
+- 3 edges to [[_COMMUNITY_ai.js]]
+- 1 edge to [[_COMMUNITY_buildGoals]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_Goal]]
 
 ## Top bridge nodes
-- [[LucineGoal]] - degree 13, connects to 1 community
+- [[LucineGoal]] - degree 13, connects to 4 communities
 - [[dot-wander()]] - degree 4, connects to 1 community
