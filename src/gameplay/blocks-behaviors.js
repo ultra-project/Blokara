@@ -92,6 +92,8 @@ registerShape('trapdoor', { collision: (n) => boxesOf(n) });
 registerShape('path', { collision: (n) => boxesOf(n) });
 registerShape('carpet', { collision: (n) => boxesOf(n) });
 registerShape('bed', { collision: () => [B(0, 0, 0, 16, 9, 16)] });
+// Coffres : caisse de 14 × 14 (le moraillon ne gêne pas), posés façade vers le joueur.
+registerShape('chest', { collision: () => [B(1, 0, 1, 15, 14, 15)], selection: () => [B(1, 0, 1, 15, 14, 15)] });
 registerShape('cactus', { collision: () => [B(1, 0, 1, 15, 15, 15)], selection: () => [B(1, 0, 1, 15, 16, 15)] });
 registerShape('bamboo', { collision: () => [B(5, 0, 5, 11, 16, 11)] });
 registerShape('lily', { collision: () => [B(1, 0, 1, 15, 1.5, 15)] });
@@ -418,6 +420,11 @@ registerPlacement('slab', (ctx) => {
     return placeDirect(ctx, [{ x: ctx.x, y: ctx.y, z: ctx.z, num: withState(here, { type: 'double' }) }]);
   }
   return one(ctx, withState(ctx.num, { type: upperHalf(ctx) ? 'top' : 'bottom' }));
+});
+
+registerPlacement('chest', (ctx) => {
+  remember(ctx);
+  return one(ctx, withState(ctx.num, { facing: OPPOSITE[lookFacing(ctx.yaw)] }));
 });
 
 registerPlacement('stairs', (ctx) => {

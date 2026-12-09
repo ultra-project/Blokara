@@ -180,8 +180,10 @@ export class InventoryScreen {
     this.craft = [];
     this.cursor = null;
     this.preview?.hide();
+    const be = this.be;
     this.kind = null;
     this.be = null;
+    events.emit('container:close', { be });
     this.root.className = 'modal hidden';
     this.renderCursor();
     this.onClose();
@@ -232,7 +234,16 @@ export class InventoryScreen {
   }
 
   arrayRef(group, arr, i, accepts = () => true) {
-    return { group, index: i, get: () => arr[i], set: (s) => { arr[i] = s && s.count > 0 ? s : null; }, accepts };
+    const set = (s) => { arr[i] = s && s.count > 0 ? s : null; };
+    // Coffre : chaque objet pris ou rangé est un geste de fouille (render/chestAnimations.js, PlayerView.js).
+    const rummage = group === 'chest' ? (s) => {
+      const before = arr[i];
+      set(s);
+      const after = arr[i];
+      if (before?.id === after?.id && before?.count === after?.count) return;
+      events.emit('chest:rummage', { taking: (after?.count ?? 0) < (before?.count ?? 0) || before?.id !== after?.id && !after, id: (after ?? before)?.id });
+    } : set;
+    return { group, index: i, get: () => arr[i], set: rummage, accepts };
   }
 
   build() {

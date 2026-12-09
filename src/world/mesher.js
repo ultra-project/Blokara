@@ -431,6 +431,11 @@ function computeBoxes(def, conn) {
       return rotateAll([B(2, 0, 6, 4, 12, 10, 'handle'), B(12, 0, 6, 14, 12, 10, 'handle'), B(4, 4, 2, 12, 16, 14, 'stone')], st.facing);
     case 'anvil':
       return rotateAll([B(2, 0, 2, 14, 4, 14), B(4, 4, 3, 12, 5, 13), B(6, 5, 4, 10, 10, 12), B(3, 10, 0, 13, 16, 16)], st.facing);
+    case 'chest': {
+      // Coffre (décrit pour `facing = n`, façade au nord) : caisse de 14 × 10 × 14, couvercle de 4 de
+      // haut par-dessus, moraillon qui pend du couvercle sur la façade. Rendu : chestBoxesOpen et pushModel.
+      return rotateAll([B(1, 0, 1, 15, 10, 15, 'cbody'), B(1, 10, 1, 15, 14, 15, 'clid'), B(7, 7, 0.2, 9, 11, 1, 'clatch')], st.facing);
+    }
     case 'lectern': {
       const out = [B(0, 0, 0, 16, 2, 16), B(4, 2, 4, 12, 13, 12), B(1, 13, 1, 15, 15, 15), B(1, 15, 12, 15, 16, 15)];
       if (st.livre) out.push(B(3, 15, 3, 13, 16, 12, 'book'));
@@ -790,6 +795,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
         pushBox(t, def, x, y, z, b, tint, color ? { color, pattern, variant: glow ? GLOW_VARIANT : 0, type: glow ? FACE_FLAME : undefined } : undefined);
       }
       return;
+    case 'chest': pushChest(t, def, x, y, z, tint); return;
     case 'stonecutter': case 'grindstone': case 'anvil': case 'lectern': case 'cauldron': case 'bell':
     case 'campfire': case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
@@ -942,6 +948,59 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     default:
       for (const b of modelBoxes(def)) pushBox(t, def, x, y, z, b, tint, undefined);
+  }
+}
+
+// --- Coffres -------------------------------------------------------------------------------------
+// Variante envoyée au shader (motif P_CHEST) : 8 × style + rôle de la face.
+//   style : 0 coffre en chêne cerclé de fer, 1 coffre piégé, 2 malle de voyage (cuir et laiton),
+//           3 coffre en cuivre (tôles rivetées), 4 coffre d'Élise (pierre sombre, gravures lumineuses)
+//   rôle  : 0 côté de la caisse, 1 façade de la caisse, 2 côté du couvercle, 3 façade du couvercle,
+//           4 moraillon, 5 intérieur (planches dans l'ombre), 6 tranche des parois (coffre ouvert)
+export const CHEST_ROLE = { body: 0, front: 1, lid: 2, lidFront: 3, latch: 4, inside: 5, rim: 6 };
+export function chestStyle(key) {
+  if (key === 'coffre_piege') return 1;
+  if (key === 'malle_voyage') return 2;
+  if (key.startsWith('coffre_cuivre')) return 3;
+  if (key === 'coffre_elise') return 4;
+  return 0;
+}
+/** Index de face (FACES) de la façade d'un bloc orienté. */
+export const FRONT_FACE = { n: 5, e: 2, s: 4, w: 3 };
+const INNER_FACE = [4, 5, 2, 3]; // parois nord, sud, ouest, est : face tournée vers l'intérieur
+let chestOpenMeshing = false;
+/**
+ * Maillage « ouvert » des coffres (animation d'ouverture, render/chestAnimations.js) : la caisse est
+ * creuse (quatre parois et un fond), le dessous du couvercle est visible. Seulement hors des chunks.
+ */
+export function setChestOpenMeshing(on) { chestOpenMeshing = !!on; }
+
+function pushChest(t, def, x, y, z, tint) {
+  const st = def.state;
+  const front = FRONT_FACE[st.facing] ?? 5;
+  const base = 8 * chestStyle(def.key);
+  for (const b of modelBoxes(def)) {
+    if (b[6] === 'clatch') { pushBox(t, def, x, y, z, b, tint, { variant: base + CHEST_ROLE.latch }); continue; }
+    if (b[6] === 'clid') {
+      // Dessous du couvercle : caché coffre fermé ; planches de l'intérieur coffre ouvert.
+      pushBox(t, def, x, y, z, b, tint, {
+        skip: chestOpenMeshing ? 0 : 2,
+        variant: (f) => base + (f === 1 ? CHEST_ROLE.inside : f === front ? CHEST_ROLE.lidFront : CHEST_ROLE.lid),
+      });
+      continue;
+    }
+    const sideRole = (f) => base + (f === front ? CHEST_ROLE.front : CHEST_ROLE.body);
+    if (!chestOpenMeshing) { pushBox(t, def, x, y, z, b, tint, { skip: 1, variant: sideRole }); continue; }
+    // Caisse ouverte : quatre parois d'un seizième, un fond, l'intérieur en planches sombres.
+    const [x0, y0, z0, x1, y1, z1] = b, w = 1 / 16;
+    const walls = [[x0, y0, z0, x1, y1, z0 + w], [x0, y0, z1 - w, x1, y1, z1],
+      [x0, y0, z0 + w, x0 + w, y1, z1 - w], [x1 - w, y0, z0 + w, x1, y1, z1 - w]];
+    walls.forEach((wb, i) => pushBox(t, def, x, y, z, wb, tint, {
+      variant: (f) => (f === INNER_FACE[i] ? base + CHEST_ROLE.inside : f === 0 ? base + CHEST_ROLE.rim : sideRole(f)),
+    }));
+    pushBox(t, def, x, y, z, [x0 + w, y0, z0 + w, x1 - w, y0 + w, z1 - w], tint, {
+      skip: 0b111100, variant: (f) => base + (f === 0 ? CHEST_ROLE.inside : CHEST_ROLE.body),
+    });
   }
 }
 
