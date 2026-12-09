@@ -143,6 +143,15 @@
   "ardoisombre_infestee": [],
   "generateur_creatures": [],
   "generateur_epreuves": [],
-  "coffre_fort": []
+  "coffre_fort": [],
+  "plante_lyrette": [
+   {
+    "id": "fruit_lyrette",
+    "chance": 0.5,
+    "min": 1,
+    "max": 1
+   }
+  ],
+  "cristal_elise": []
  }
 }

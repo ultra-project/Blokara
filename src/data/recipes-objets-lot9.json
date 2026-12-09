@@ -1,0 +1,40 @@
+{
+ "_comment": "Recettes du lot 9 : œil de Thémis, cristal d'Élise, fruit de lyrette éclaté.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "VVV",
+    "VOV",
+    "VLV"
+   ],
+   "key": {
+    "V": "verre",
+    "O": "oeil_themis",
+    "L": "larme_spectre"
+   },
+   "result": {
+    "id": "cristal_elise",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "perle_evasion",
+    "poudre_flambeur"
+   ],
+   "result": {
+    "id": "oeil_themis",
+    "count": 1
+   }
+  }
+ ],
+ "smelting": [
+  {
+   "input": "fruit_lyrette",
+   "result": "fruit_lyrette_eclate"
+  }
+ ]
+}

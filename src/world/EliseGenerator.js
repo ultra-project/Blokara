@@ -18,6 +18,8 @@ import { CELL, ROAD, WALK, districtOf, DISTRICT_BIOME, streetColumn, sidewalkCol
 
 export const GROUND = 64;            // dessus du sol de la ville
 const PARK = 120;                    // demi-côté du grand parc central
+/** Cristaux d'Élise sur leurs piliers d'obsidienne, aux quatre coins du bassin de la balance (src/gameplay/passage.js). */
+export const ELISE_CRYSTALS = [[-8, -8], [8, -8], [-8, 8], [8, 8]].map(([dx, dz]) => ({ x: dx, y: 64 + 5, z: -60 + dz }));
 export const ARCHIVE_FLOOR = GROUND - 12; // sol des archives souterraines des palais
 const ORE_CELL = 6;                  // grille des filons d'équitine
 
@@ -34,6 +36,7 @@ export const ELISE_LOOT_TABLES = {
       { item: 'livre', count: [1, 3], weight: 10 }, { item: 'code_penal', count: [1, 1], weight: 6 },
       { item: 'resolution_1373', count: [1, 1], weight: 5 }, { item: 'emeraude', count: [1, 3], weight: 6 },
       { item: 'pain', count: [1, 3], weight: 8 }, { item: 'eclat_equitine', count: [1, 2], weight: 4 },
+      { item: 'perle_evasion', count: [1, 2], weight: 4 }, { item: 'fruit_lyrette', count: [1, 4], weight: 5 },
     ],
   },
   archives_elise: {
@@ -213,6 +216,27 @@ const COURT_CHEST = { lx: 8, lz: 8 };
 const ARCHIVE_CHESTS = [{ lx: 9, lz: 12 }, { lx: 40, lz: 32 }, { lx: 12, lz: 36 }];
 const VAULT = { x0: 20, x1: 33, z0: 17, z1: 28, door: 26, chest: { lx: 26, lz: 19 } };
 
+/** Cases d'un massif de lyrette (dx, dy, dz depuis le pied ; `flower` : âge de la fleur), tiré de `r` (0..1). */
+export function lyretteBush(r) {
+  let s = Math.floor(r * 2147483647) || 1;
+  const rnd = () => ((s = (s * 48271) % 2147483647) / 2147483647);
+  const cells = [], taken = new Set();
+  const put = (dx, dy, dz, flower) => { const k = `${dx},${dy},${dz}`; if (taken.has(k)) return false; taken.add(k); cells.push({ dx, dy, dz, flower }); return true; };
+  const trunk = 2 + Math.floor(rnd() * 3);
+  for (let y = 0; y < trunk; y++) put(0, y, 0);
+  const dirs = [[1, 0], [-1, 0], [0, 1], [0, -1]].sort(() => rnd() - 0.5).slice(0, 2 + Math.floor(rnd() * 2));
+  for (const [dx, dz] of dirs) {
+    const at = 1 + Math.floor(rnd() * (trunk - 1));
+    const len = 1, up = 1 + Math.floor(rnd() * 3);
+    let x = 0, y = at, z = 0;
+    for (let i = 0; i < len; i++) { x += dx; z += dz; put(x, y, z); }
+    for (let i = 0; i < up; i++) { y++; put(x, y, z); }
+    put(x, y + 1, z, rnd() < 0.6 ? 5 : Math.floor(rnd() * 4));
+  }
+  put(0, trunk, 0, rnd() < 0.5 ? 5 : 1);
+  return cells;
+}
+
 export class EliseGenerator {
   constructor(seed = 1337) {
     this.seed = seed | 0;
@@ -324,7 +348,8 @@ export class EliseGenerator {
     }
     if (nearHouse) { this.houseColumn(x, z, col); return; }
 
-    // Arbres (bouleaux au feuillage clair) sur une grille irrégulière.
+    // Arbres (bouleaux au feuillage clair) sur une grille irrégulière, massifs de lyrette entre eux.
+    this.parkLyrette(x, z, col);
     this.parkTree(x, z, col);
   }
 
@@ -332,6 +357,26 @@ export class EliseGenerator {
     if (Math.abs(x) === 2 && Math.abs(z) % 12 === 0 || Math.abs(z) === 2 && Math.abs(x) % 12 === 0) {
       for (let y = GROUND + 1; y <= GROUND + 3; y++) col(y, BLOCK.BARREAUX_FER);
       col(GROUND + 4, BLOCK.LAMPADAIRE);
+    }
+  }
+
+  /** Massifs de lyrette : une tige qui monte, des bras qui partent et remontent, fleurs (souvent fanées) au bout. */
+  parkLyrette(x, z, col) {
+    const G = 13;
+    const gx = Math.floor(x / G), gz = Math.floor(z / G);
+    for (let ax = gx - 1; ax <= gx + 1; ax++) for (let az = gz - 1; az <= gz + 1; az++) {
+      if (hash2D(ax, az, this.seed + 31) > 0.3) continue;
+      const tx = ax * G + 3 + Math.floor(hash2D(ax, az, this.seed + 32) * 7), tz = az * G + 3 + Math.floor(hash2D(ax, az, this.seed + 33) * 7);
+      if (Math.max(Math.abs(tx), Math.abs(tz)) > PARK - 10 || Math.abs(tx) <= 4 || Math.abs(tz) <= 4 || Math.hypot(tx, tz + 60) < 16) continue;
+      const key = `${ax},${az}`;
+      let cells = this.bushes?.get(key);
+      if (!cells) {
+        this.bushes ??= new Map();
+        if (this.bushes.size > 512) this.bushes.clear();
+        cells = lyretteBush(hash2D(ax, az, this.seed + 34));
+        this.bushes.set(key, cells);
+      }
+      for (const c of cells) if (tx + c.dx === x && tz + c.dz === z) col(GROUND + 1 + c.dy, c.flower === undefined ? BLOCK.PLANTE_LYRETTE : withState(BLOCK.FLEUR_LYRETTE, { age: c.flower }));
     }
   }
 
@@ -361,6 +406,12 @@ export class EliseGenerator {
     const dx = x - mx, dz = z - mz, d = Math.hypot(dx, dz);
     if (d > 12.5) return false;
     if (d > 11.5) { col(GROUND, BLOCK.MARBRE_BLANC); col(GROUND + 1, BLOCK.MARBRE_BLANC); return true; }
+    if (Math.abs(dx) === 8 && Math.abs(dz) === 8) {
+      // Piliers d'obsidienne sortant du bassin, coiffés d'un cristal d'Élise (il soigne le Grand Contentieux).
+      for (let y = GROUND; y <= GROUND + 4; y++) col(y, BLOCK.OBSIDIENNE);
+      col(GROUND + 5, BLOCK.CRISTAL_ELISE);
+      return true;
+    }
     if (d > 5.5) { col(GROUND, BLOCK.EAU); return true; }
     col(GROUND, BLOCK.MARBRE_BLANC);
     if (d <= 3.5) col(GROUND + 1, BLOCK.MARBRE_VERT);

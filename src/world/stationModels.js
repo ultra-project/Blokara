@@ -26,6 +26,9 @@ export function pixelDisc(cx, cz, r, y0, y1, name) {
   return out.filter((b) => b[3] > b[0]);
 }
 
+/** Bits de connexion de la lyrette (voisines de lyrette, sol porteur dessous). */
+export const LYRETTE_CONN = { n: 1, e: 2, s: 4, w: 8, up: 16, down: 32 };
+
 export const STATION_MODELS = {
   // Table de forge : plateau de chêne noir bardé d'une plaque d'acier rivetée, quatre pieds chaussés de
   // fer, étagère basse avec un seau d'eau de trempe et des lingots ; tas d'acier (bloc à étamper) et
@@ -309,7 +312,37 @@ export const STATION_MODELS = {
       const k = st?.funeste ? { 1: 7, 5: 8, 6: 9 }[r] : r;
       return { vbody: k, vbodyF: k };
     },
+  },  // Lyrette (src/gameplay/lyrette.js) : tige charnue d'un violet grisé, piquetée de lenticelles pâles, qui
+  // pousse des bras vers ses voisines (connexions calculées par le mailleur, `conn` : LYRETTE_CONN) ; fleur
+  // en coupe de pétales nacrés autour d'un bouton, qui se fane (âge 5) en coupe brune et sèche.
+  lyrette: {
+    kind: 22,
+    roles: { lstem: 0, lflower: 2, lbud: 3, lflowerD: 4, lbudD: 5 },
+    top: { lstem: 1 },
+    boxesFor: (st, conn = LYRETTE_CONN.down | LYRETTE_CONN.up) => {
+      if (st?.age !== undefined) {
+        const dead = st.age >= 5, f = dead ? 'lflowerD' : 'lflower', b = dead ? 'lbudD' : 'lbud';
+        return [[2, 0, 2, 14, 12, 14, f], [4, 12, 4, 12, 15, 12, b], [6, 15, 6, 10, 16, 10, b]];
+      }
+      const out = [[4, 4, 4, 12, 12, 12, 'lstem']];
+      if (conn & LYRETTE_CONN.n) out.push([4, 4, 0, 12, 12, 4, 'lstem']);
+      if (conn & LYRETTE_CONN.s) out.push([4, 4, 12, 12, 12, 16, 'lstem']);
+      if (conn & LYRETTE_CONN.w) out.push([0, 4, 4, 4, 12, 12, 'lstem']);
+      if (conn & LYRETTE_CONN.e) out.push([12, 4, 4, 16, 12, 12, 'lstem']);
+      if (conn & LYRETTE_CONN.up) out.push([4, 12, 4, 12, 16, 12, 'lstem']);
+      if (conn & LYRETTE_CONN.down) out.push([4, 0, 4, 12, 4, 12, 'lstem']);
+      return out;
+    },
   },
+  // Cristal d'Élise : socle d'obsidienne polie cerclé d'or ; le cristal qui flotte et tourne au-dessus
+  // (cages de verre et cœur) est dessiné par src/render/passageFX.js.
+  cristal: {
+    kind: 23,
+    roles: { cbase: 0, crim: 1 },
+    top: { cbase: 2 },
+    boxes: [[1, 0, 1, 15, 2.5, 15, 'cbase'], [3, 2.5, 3, 13, 3.5, 13, 'crim']],
+  },
+
   // Tourne-disque : meuble de noyer ronceux verni sur pieds noirs, façade à toile de haut-parleur tressée
   // et filet de laiton, deux boutons moletés ; platine noire cerclée de laiton, plateau d'aluminium à
   // points stroboscopiques, tapis de caoutchouc ou disque (sillons, étiquette, axe), bras de lecture chromé
@@ -405,7 +438,7 @@ export function stationEndsX(model, name, b, facing) {
 }
 
 /** Boîtes d'un poste pour l'état st (repère `facing = n`). */
-export const stationBoxes = (model, st) => (model.boxesFor ? model.boxesFor(st) : model.boxes);
+export const stationBoxes = (model, st, conn) => (model.boxesFor ? model.boxesFor(st, conn || undefined) : model.boxes);
 
 /** Rôle d'une boîte pour la face f (FACES de mesher.js : 0 dessus, 1 dessous, 2..5 côtés). */
 export function stationRole(model, name, f, front, endAxisX, st = null) {

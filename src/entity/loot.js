@@ -133,6 +133,7 @@ export const LOOT = {
   ],
   prevenu_en_fuite: [
     { id: 'piece_conviction', min: 1, max: 1 }, { id: 'papier', min: 0, max: 2 }, { id: 'emeraude', min: 1, max: 2, chance: 0.3 },
+    { id: 'perle_evasion', min: 0, max: 2 },
   ],
   grand_contentieux: [
     { id: 'sceau_justice', min: 1, max: 1 }, { id: 'eclat_equitine', min: 4, max: 9 }, { id: 'emeraude', min: 3, max: 7 },
