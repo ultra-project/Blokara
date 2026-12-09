@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/voltite-machines.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L38"
+community: "events.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/eventsjs
 ---
 
 # B()
 
 ## Connections
-- [[voltite-machines.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

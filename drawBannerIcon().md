@@ -15,7 +15,7 @@ tags:
 - [[composeBanner()]] - `calls` [EXTRACTED]
 - [[mul()_1]] - `calls` [EXTRACTED]
 - [[patternIcons.js]] - `contains` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
 - [[stackIconCanvas()]] - `calls` [EXTRACTED]
 - [[stackIcons.js]] - `imports` [EXTRACTED]
 

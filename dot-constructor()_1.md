@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "survie.test.js"
-location: "L53"
+community: "Mob.js"
+location: "L1005"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[orbTexture()]] - `calls` [EXTRACTED]
+- [[BossGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

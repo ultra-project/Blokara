@@ -42,7 +42,7 @@ tags:
 - [[spritePixels()]] - `imports` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
-- [[tinyWorld()_1]] - `contains` [EXTRACTED]
+- [[tinyWorld()]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 

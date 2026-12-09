@@ -12,9 +12,9 @@ tags:
 # .chase()
 
 ## Connections
-- [[dot-tick()_19]] - `calls` [EXTRACTED]
-- [[dot-tick()_20]] - `calls` [EXTRACTED]
-- [[dot-tick()_22]] - `calls` [EXTRACTED]
+- [[dot-tick()_5]] - `calls` [EXTRACTED]
+- [[dot-tick()_15]] - `calls` [EXTRACTED]
+- [[dot-tick()_23]] - `calls` [EXTRACTED]
 - [[ChaseGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

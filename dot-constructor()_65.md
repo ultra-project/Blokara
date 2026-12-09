@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "buildGoals"
-location: "L707"
+community: "VolumeSettings"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/VolumeSettings
 ---
 
 # .constructor()
 
 ## Connections
-- [[BarterGoal]] - `method` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/VolumeSettings

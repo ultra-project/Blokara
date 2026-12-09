@@ -1,18 +1,17 @@
 ---
 type: community
-members: 28
+members: 30
 ---
 
 # EliseGenerator
 
-**Members:** 28 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[dot-archiveColumn()]] - code - src/world/EliseGenerator.js
 - [[dot-buildingColumn()]] - code - src/world/EliseGenerator.js
 - [[dot-chestsInChunk()]] - code - src/world/EliseGenerator.js
-- [[dot-cityColumn()]] - code - src/world/EliseGenerator.js
-- [[dot-constructor()_130]] - code - src/world/EliseGenerator.js
+- [[dot-constructor()_126]] - code - src/world/EliseGenerator.js
 - [[dot-courtroom()]] - code - src/world/EliseGenerator.js
 - [[dot-fillChunk()_2]] - code - src/world/EliseGenerator.js
 - [[dot-getBiome()_2]] - code - src/world/EliseGenerator.js
@@ -33,9 +32,12 @@ members: 28
 - [[dot-plotOf()]] - code - src/world/EliseGenerator.js
 - [[dot-stairColumn()]] - code - src/world/EliseGenerator.js
 - [[EliseGenerator]] - code - src/world/EliseGenerator.js
+- [[get()]] - code - tests/elise-ville.test.js
 - [[hash3()]] - code - src/world/EliseGenerator.js
+- [[plotsOf()]] - code - tests/elise-ville.test.js
 - [[textPixel()]] - code - src/world/EliseGenerator.js
 - [[textWidth()]] - code - src/world/EliseGenerator.js
+- [[topY()]] - code - tests/elise-ville.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,15 +47,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 14 edges to [[_COMMUNITY_EliseGenerator.js]]
 - 5 edges to [[_COMMUNITY_hash2D]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_elise-defis.test.js]]
+- 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes
 - [[EliseGenerator]] - degree 29, connects to 3 communities
 - [[dot-fillChunk()_2]] - degree 7, connects to 3 communities
 - [[dot-plotOf()]] - degree 7, connects to 2 communities
-- [[dot-cityColumn()]] - degree 7, connects to 1 community
+- [[get()]] - degree 4, connects to 2 communities
 - [[dot-parkColumn()]] - degree 7, connects to 1 community

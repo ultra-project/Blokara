@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/PostFX.js"
 type: "code"
-community: "buildGoals"
-location: "L157"
+community: "PostFX"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/PostFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
+- [[PostFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/PostFX

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L58"
+community: "crafting.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/craftingjs
 ---
 
 # CONTAINER_TYPES
@@ -16,6 +16,7 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
 - [[boite-clapet.test.js]] - `imports` [EXTRACTED]
+- [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
@@ -23,4 +24,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

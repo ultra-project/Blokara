@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "blockIndex"
+community: "nature.test.js"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/naturetestjs
 ---
 
 # sameBase()
@@ -16,4 +16,4 @@ tags:
 - [[findSquare()]] - `calls` [EXTRACTED]
 - [[saplings.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "GhastGoal"
-location: "L785"
+community: "Mob.js"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GhastGoal
+  - community/Mobjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[GhastGoal]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GhastGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

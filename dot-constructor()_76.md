@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L93"
+community: "sampleFace"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/sampleFace
 ---
 
 # .constructor()
 
 ## Connections
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/sampleFace

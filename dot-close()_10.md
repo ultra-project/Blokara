@@ -12,7 +12,7 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-start()_28]] - `calls` [EXTRACTED]
+- [[dot-start()_36]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

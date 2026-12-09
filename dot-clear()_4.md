@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "explosionFX.js"
-location: "L115"
+community: "StationAnimations"
+location: "L1436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/StationAnimations
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_5]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

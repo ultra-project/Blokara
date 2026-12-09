@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "crafting.js"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/craftingjs
 ---
 
 # findRecipe()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
 - [[dot-clickOutput()]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

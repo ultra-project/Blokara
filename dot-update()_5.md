@@ -1,21 +1,18 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "initAudioAndParticles"
-location: "L470"
+community: "Blast.js"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/Blastjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-endTrack()]] - `calls` [EXTRACTED]
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-advance()]] - `calls` [EXTRACTED]
+- [[Blast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/Blastjs

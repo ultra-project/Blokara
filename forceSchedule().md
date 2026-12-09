@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "voltite.js"
+community: "ignite"
 location: "L553"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/ignite
 ---
 
 # forceSchedule()
 
 ## Connections
 - [[ignite()]] - `calls` [EXTRACTED]
-- [[posKey()_1]] - `calls` [EXTRACTED]
+- [[posKey()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/ignite

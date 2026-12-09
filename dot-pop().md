@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L308"
+community: "TrialFX"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/TrialFX
 ---
 
 # .pop()
 
 ## Connections
-- [[dot-step()_5]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-onSpawn()]] - `calls` [EXTRACTED]
+- [[dot-onTrialSpawn()]] - `calls` [EXTRACTED]
+- [[dot-onTrialStart()]] - `calls` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

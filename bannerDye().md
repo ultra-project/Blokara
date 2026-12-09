@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "stations.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/stationsjs
 ---
 
 # bannerDye()
@@ -16,4 +16,4 @@ tags:
 - [[loomOptions()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

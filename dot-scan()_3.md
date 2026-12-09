@@ -1,22 +1,22 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "Mannequins"
+community: "mannequins.js"
 location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/mannequinsjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-build()_9]] - `calls` [EXTRACTED]
-- [[dot-dispose()_9]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_44]] - `calls` [EXTRACTED]
+- [[dot-build()_6]] - `calls` [EXTRACTED]
+- [[dot-dispose()_8]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_34]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 - [[isMannequin()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

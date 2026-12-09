@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Mob.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/three
 ---
 
 # Fireball.js
@@ -19,7 +19,7 @@ tags:
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[PAPER_BALL]] - `contains` [EXTRACTED]
 - [[SMALL_FIREBALL]] - `contains` [EXTRACTED]
-- [[SOLID_1]] - `imports` [EXTRACTED]
+- [[SOLID]] - `imports` [EXTRACTED]
 - [[TICK]] - `imports` [EXTRACTED]
 - [[aimFireball()]] - `contains` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/three

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/blocs.test.js"
+source_file: "tests/blocks.test.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L35"
+community: "blocks.js"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/blocksjs
 ---
 
 # g()
 
 ## Connections
-- [[blocs.test.js]] - `contains` [EXTRACTED]
+- [[blocks.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

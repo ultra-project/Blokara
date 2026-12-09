@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "three"
+community: "elise-entities.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/elise-entitiestestjs
 ---
 
 # creatures-inventees.test.js
@@ -38,7 +38,7 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_13]] - `contains` [EXTRACTED]
+- [[run()_12]] - `contains` [EXTRACTED]
 - [[seeded()_7]] - `contains` [EXTRACTED]
 - [[spawnEggs.js]] - `imports_from` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

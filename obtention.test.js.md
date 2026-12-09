@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "obtention.test.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/withState
 ---
 
 # obtention.test.js
@@ -25,8 +25,8 @@ tags:
 - [[ELISE_LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[ENCHANTMENTS]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports_from` [EXTRACTED]
-- [[FISH_1]] - `imports` [EXTRACTED]
-- [[HAVE_1]] - `contains` [EXTRACTED]
+- [[FISH]] - `imports` [EXTRACTED]
+- [[HAVE]] - `contains` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[JOB_TRADES]] - `imports` [EXTRACTED]
 - [[JUNK]] - `imports` [EXTRACTED]
@@ -40,10 +40,14 @@ tags:
 - [[SHEEP_COLORS]] - `imports` [EXTRACTED]
 - [[SPECIAL]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
-- [[TIER_LEVEL_1]] - `contains` [EXTRACTED]
+- [[TIER_LEVEL]] - `contains` [EXTRACTED]
 - [[TREASURE]] - `imports` [EXTRACTED]
+- [[TRIAL_REWARDS]] - `imports` [EXTRACTED]
+- [[TRIAL_REWARDS_FUNESTE]] - `imports` [EXTRACTED]
+- [[VAULT_LOOT]] - `imports` [EXTRACTED]
+- [[VAULT_LOOT_FUNESTE]] - `imports` [EXTRACTED]
 - [[VERDICT]] - `imports` [EXTRACTED]
-- [[WORLD_2]] - `contains` [EXTRACTED]
+- [[WORLD_1]] - `contains` [EXTRACTED]
 - [[applyBook()]] - `calls` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[commerce.js]] - `imports_from` [EXTRACTED]
@@ -54,6 +58,7 @@ tags:
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
 - [[explosives.js]] - `imports_from` [EXTRACTED]
 - [[fishing.js]] - `imports_from` [EXTRACTED]
+- [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[generatedBlocks()]] - `contains` [EXTRACTED]
 - [[harvestDrops()]] - `calls` [EXTRACTED]
 - [[isCreativeOnly()]] - `contains` [EXTRACTED]
@@ -73,4 +78,4 @@ tags:
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[woolItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/withState

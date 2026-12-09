@@ -1,24 +1,17 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "InventoryScreen"
-location: "L845"
+community: "EFFECT_INFO"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/EFFECT_INFO
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
-- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
-- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
-- [[dot-updateLoader()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/EFFECT_INFO

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "fonctionnels.test.js"
+community: "crafting.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/craftingjs
 ---
 
 # src_lang_en
@@ -46,4 +46,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/concept #graphify/EXTRACTED #community/craftingjs

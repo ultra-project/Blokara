@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L102"
+community: "TrialFX"
+location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/TrialFX
 ---
 
 # .onUnlock()
 
 ## Connections
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-doorFrame()]] - `calls` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

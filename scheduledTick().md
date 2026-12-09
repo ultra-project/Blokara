@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "survie.test.js"
+community: "behaviors.js"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/behaviorsjs
 ---
 
 # scheduledTick()
@@ -17,4 +17,4 @@ tags:
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[simulation.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

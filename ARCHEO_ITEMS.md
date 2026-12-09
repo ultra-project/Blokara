@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "getItem"
+community: "elise-defis.test.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/elise-defistestjs
 ---
 
 # ARCHEO_ITEMS
@@ -15,4 +15,4 @@ tags:
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/elise-defistestjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "surroundings.js"
-location: "L42"
+community: "Mob.js"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Surroundings]] - `method` [EXTRACTED]
-- [[buildKindTable()]] - `calls` [EXTRACTED]
+- [[PanicGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

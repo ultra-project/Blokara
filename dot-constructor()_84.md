@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "explosionFX.js"
-location: "L79"
+community: "bannerPatterns.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/bannerPatternsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[shadedCube()_1]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

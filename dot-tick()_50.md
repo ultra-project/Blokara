@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L97"
+community: "EntityManager"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/EntityManager
 ---
 
 # .tick()
 
 ## Connections
-- [[GustGoal]] - `method` [EXTRACTED]
+- [[dot-detonate()]] - `calls` [EXTRACTED]
+- [[dot-tick()_49]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

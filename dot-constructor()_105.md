@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "rand"
-location: "L146"
+community: "mannequins.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/mannequinsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()_2]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

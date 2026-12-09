@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
+community: "InventoryScreen"
 location: "L1105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/InventoryScreen
 ---
 
 # .spawnDrop()
 
 ## Connections
-- [[dot-add()]] - `calls` [INFERRED]
+- [[dot-add()_2]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[dot-die()]] - `calls` [EXTRACTED]
 - [[dot-dropSelected()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

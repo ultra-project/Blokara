@@ -1,19 +1,24 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "WaterfallFX"
-location: "L15"
+community: "treeFall.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterfallFX
+  - community/treeFalljs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[waterfalls.js]] - `contains` [EXTRACTED]
+- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-onFell()]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterfallFX
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

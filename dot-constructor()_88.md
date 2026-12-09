@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "t"
-location: "L7"
+community: "PlayerView.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_7]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

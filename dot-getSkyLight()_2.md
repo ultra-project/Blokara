@@ -12,6 +12,6 @@ tags:
 # .getSkyLight()
 
 ## Connections
-- [[world_4]] - `method` [EXTRACTED]
+- [[world_3]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "three"
+community: "elise-entities.test.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/elise-entitiestestjs
 ---
 
 # makeManager()
@@ -15,4 +15,4 @@ tags:
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

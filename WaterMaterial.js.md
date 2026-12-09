@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/WaterMaterial.js"
 type: "code"
-community: "blockTextures.js"
+community: "WaterMaterial.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/WaterMaterialjs
 ---
 
 # WaterMaterial.js
@@ -20,4 +20,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs

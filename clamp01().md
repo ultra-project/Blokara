@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-restore()]] - `calls` [EXTRACTED]
-- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
 - [[weather.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeatherState

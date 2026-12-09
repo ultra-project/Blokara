@@ -1,21 +1,17 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "initAudioAndParticles"
-location: "L445"
+community: "Mob.js"
+location: "L716"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/Mobjs
 ---
 
 # .stop()
 
 ## Connections
-- [[dot-endTrack()]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
-- [[dot-playTrack()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[initAudioAndParticles()]] - `calls` [INFERRED]
+- [[BarterGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/Mobjs

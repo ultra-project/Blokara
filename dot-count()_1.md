@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "BannerCloth"
-location: "L226"
+community: "treeFall.js"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/treeFalljs
 ---
 
 # .count()
 
 ## Connections
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

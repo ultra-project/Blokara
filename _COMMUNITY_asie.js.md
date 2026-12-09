@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 33
 ---
 
 # asie.js
 
-**Members:** 31 nodes
+**Members:** 33 nodes
 
 ## Members
 - [[HANGING_LANTERN]] - code - src/world/structures/asie.js
@@ -13,6 +13,8 @@ members: 31
 - [[STYLES_3]] - code - src/world/structures/village.js
 - [[STYLE_BY_BIOME]] - code - src/world/structures/village.js
 - [[TEMPLE_BIOMES]] - code - src/world/structures/asie.js
+- [[TEMPLE_EXTENT]] - code - src/world/structures/asie.js
+- [[TEMPLE_REGION]] - code - src/world/structures/asie.js
 - [[TILES]] - code - src/world/structures/asie.js
 - [[VILLAGE_REGION]] - code - src/world/structures/village.js
 - [[asie.js]] - code - src/world/structures/asie.js
@@ -49,9 +51,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 25 edges to [[_COMMUNITY_structuresindex.js]]
-- 16 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_withState]]
+- 10 edges to [[_COMMUNITY_blocks.js]]
 - 5 edges to [[_COMMUNITY_hash2D]]
-- 4 edges to [[_COMMUNITY_blockIndex]]
 - 2 edges to [[_COMMUNITY_Weather.js]]
 
 ## Top bridge nodes

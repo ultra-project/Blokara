@@ -12,9 +12,9 @@ tags:
 # .arrowEffect()
 
 ## Connections
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[hexRgb()]] - `calls` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/hexRgb

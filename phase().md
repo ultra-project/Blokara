@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-burnGold()]] - `calls` [EXTRACTED]
 - [[dot-eliseCamera()]] - `calls` [EXTRACTED]
-- [[dot-update()_22]] - `calls` [EXTRACTED]
+- [[dot-update()_30]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateFournaise()]] - `calls` [EXTRACTED]
 - [[clamp01()_3]] - `calls` [EXTRACTED]

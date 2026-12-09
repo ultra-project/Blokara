@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "Vehicle.js"
-location: "L65"
+community: "introWater.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[dot-start()_35]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

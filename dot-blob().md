@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "blockIndex"
+community: "hash2D"
 location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/hash2D
 ---
 
 # .blob()
@@ -16,4 +16,4 @@ tags:
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/hash2D

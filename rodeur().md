@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[biped()]] - `calls` [EXTRACTED]
 - [[glow()]] - `calls` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mix()_2]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/vnoise

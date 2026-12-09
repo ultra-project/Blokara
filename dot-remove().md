@@ -12,8 +12,8 @@ tags:
 # .remove()
 
 ## Connections
-- [[dot-clear()]] - `calls` [EXTRACTED]
-- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[dot-clear()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
 - [[XpOrbs]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/survietestjs

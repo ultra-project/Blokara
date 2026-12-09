@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "TradeScreen.js"
-location: "L91"
+community: "WorldMap"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TradeScreenjs
+  - community/WorldMap
 ---
 
 # .isOpen()
 
 ## Connections
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TradeScreenjs
+#graphify/code #graphify/EXTRACTED #community/WorldMap

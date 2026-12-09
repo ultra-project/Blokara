@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "blocs.test.js"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/blocstestjs
 ---
 
 # PHARE_BASE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blocs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "ParticlePool"
-location: "L31"
+community: "Tutorial"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticlePool
+  - community/Tutorial
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-read()]] - `calls` [EXTRACTED]
+- [[dot-render()_1]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
+- [[createRoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticlePool
+#graphify/code #graphify/EXTRACTED #community/Tutorial

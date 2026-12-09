@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "GoHomeGoal"
-location: "L328"
+community: "TrialFX"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GoHomeGoal
+  - community/TrialFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[GoHomeGoal]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GoHomeGoal
+#graphify/code #graphify/EXTRACTED #community/TrialFX

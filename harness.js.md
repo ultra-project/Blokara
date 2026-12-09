@@ -13,14 +13,14 @@ tags:
 
 ## Connections
 - [[BOX]] - `contains` [EXTRACTED]
-- [[IRON_1]] - `contains` [EXTRACTED]
-- [[LEATHER]] - `contains` [EXTRACTED]
+- [[IRON]] - `contains` [EXTRACTED]
+- [[LEATHER_1]] - `contains` [EXTRACTED]
 - [[LEATHER_DARK]] - `contains` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
 - [[RIDEABLE]] - `contains` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
-- [[box()_4]] - `contains` [EXTRACTED]
+- [[box()_2]] - `contains` [EXTRACTED]
 - [[buildLabel()]] - `contains` [EXTRACTED]
 - [[buildSaddle()]] - `contains` [EXTRACTED]
 - [[canSaddle()]] - `contains` [EXTRACTED]

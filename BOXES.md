@@ -1,12 +1,12 @@
 ---
 source_file: "tests/boite-clapet.test.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "crafting.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/craftingjs
 ---
 
 # BOXES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[boite-clapet.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

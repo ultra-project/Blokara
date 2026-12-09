@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: "Chunk"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/Chunk
 ---
 
 # .key()
@@ -23,13 +23,13 @@ tags:
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[flatWorld()]] - `calls` [INFERRED]
-- [[makeWorld()_4]] - `calls` [INFERRED]
-- [[makeWorld()_5]] - `calls` [INFERRED]
-- [[makeWorld()_6]] - `calls` [INFERRED]
-- [[makeWorld()_7]] - `calls` [INFERRED]
-- [[makeWorld()_8]] - `calls` [INFERRED]
-- [[makeWorld()_9]] - `calls` [INFERRED]
-- [[makeWorld()_10]] - `calls` [INFERRED]
 - [[makeWorld()_11]] - `calls` [INFERRED]
+- [[makeWorld()_12]] - `calls` [INFERRED]
+- [[makeWorld()_13]] - `calls` [INFERRED]
+- [[makeWorld()_14]] - `calls` [INFERRED]
+- [[makeWorld()_15]] - `calls` [INFERRED]
+- [[makeWorld()_16]] - `calls` [INFERRED]
+- [[makeWorld()_17]] - `calls` [INFERRED]
+- [[makeWorld()_18]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/Chunk

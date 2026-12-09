@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bois.test.js"
 type: "code"
-community: "blocks.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/craftingjs
 ---
 
 # bois.test.js
@@ -18,9 +18,9 @@ tags:
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
-- [[PARTS]] - `contains` [EXTRACTED]
+- [[PARTS_1]] - `contains` [EXTRACTED]
 - [[TREES]] - `imports` [EXTRACTED]
-- [[WOODS_1]] - `contains` [EXTRACTED]
+- [[WOODS_2]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[categories.js]] - `imports_from` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
@@ -39,8 +39,8 @@ tags:
 - [[smeltResult()]] - `imports` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
-- [[tinyWorld()]] - `contains` [EXTRACTED]
+- [[tinyWorld()_2]] - `contains` [EXTRACTED]
 - [[trees.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

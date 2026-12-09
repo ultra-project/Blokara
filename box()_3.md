@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/vegetation.js"
+source_file: "src/player/bowModel.js"
 type: "code"
-community: "behaviors.js"
-location: "L38"
+community: "PlayerView.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/PlayerViewjs
 ---
 
 # box()
 
 ## Connections
-- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
+- [[bowModel.js]] - `contains` [EXTRACTED]
+- [[buildBow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

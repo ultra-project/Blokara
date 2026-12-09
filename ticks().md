@@ -1,17 +1,18 @@
 ---
-source_file: "tests/gameplay.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "crafting.js"
-location: "L156"
+community: "three"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/three
 ---
 
 # ticks()
 
 ## Connections
-- [[gameplay.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_49]] - `calls` [INFERRED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/three

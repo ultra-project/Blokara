@@ -1,18 +1,22 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "Blast"
-location: "L111"
+community: "Throwables"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blast
+  - community/Throwables
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
+- [[dot-hitsMob()]] - `calls` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[dot-splash()_1]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
+- [[run()_2]] - `calls` [INFERRED]
+- [[solidAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blast
+#graphify/code #graphify/EXTRACTED #community/Throwables

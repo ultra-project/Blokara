@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".applyPhysics"
+community: ".step"
 location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/applyPhysics
+  - community/step
 ---
 
 # .step()
@@ -16,7 +16,7 @@ tags:
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
 - [[dot-ride()]] - `calls` [EXTRACTED]
 - [[dot-stopGliding()]] - `calls` [EXTRACTED]
-- [[dot-update()_14]] - `calls` [EXTRACTED]
+- [[dot-update()_19]] - `calls` [EXTRACTED]
 - [[dot-updateActions()]] - `calls` [EXTRACTED]
 - [[dot-updateCamera()]] - `calls` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[dot-updateVitals()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/applyPhysics
+#graphify/code #graphify/EXTRACTED #community/step

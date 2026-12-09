@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-sampleSwing()]] - `calls` [EXTRACTED]
-- [[dot-update()_43]] - `calls` [EXTRACTED]
+- [[dot-update()_42]] - `calls` [EXTRACTED]
 - [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
 - [[dot-updateHand()]] - `calls` [EXTRACTED]
 - [[dot-updatePose()]] - `calls` [EXTRACTED]

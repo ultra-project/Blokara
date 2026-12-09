@@ -1,17 +1,23 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "survie.test.js"
-location: "L91"
+community: "events.js"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/eventsjs
 ---
 
 # OPPOSITE
 
 ## Connections
-- [[simulation.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `imports` [EXTRACTED]
+- [[fire.js]] - `imports` [EXTRACTED]
+- [[fonctionnels.js]] - `imports` [EXTRACTED]
+- [[gameplayepreuves.js]] - `imports` [EXTRACTED]
+- [[gameplayvegetation.js]] - `imports` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
+- [[mobilier.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

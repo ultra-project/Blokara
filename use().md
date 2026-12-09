@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "voltite-machines.js"
+community: "fonctionnels.test.js"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/fonctionnelstestjs
 ---
 
 # use()
@@ -16,4 +16,4 @@ tags:
 - [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

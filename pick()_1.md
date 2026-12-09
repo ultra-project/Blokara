@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "explosionFX.js"
-location: "L468"
+community: "withState"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/withState
 ---
 
 # pick()
 
 ## Connections
-- [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[rubble()]] - `calls` [EXTRACTED]
+- [[fishing.js]] - `contains` [EXTRACTED]
+- [[rollCatch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/withState

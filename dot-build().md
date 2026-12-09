@@ -1,25 +1,17 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "Options.js"
-location: "L175"
+community: "WeatherState"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/WeatherState
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_3]] - `calls` [EXTRACTED]
-- [[dot-keysHtml()]] - `calls` [EXTRACTED]
-- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-open()]] - `calls` [EXTRACTED]
-- [[dot-slider()]] - `calls` [EXTRACTED]
-- [[dot-toggle()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
-- [[escapeHtml()]] - `calls` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

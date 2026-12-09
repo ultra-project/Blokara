@@ -12,7 +12,7 @@ tags:
 # tickBrewingStand()
 
 ## Connections
-- [[dot-tick()_4]] - `calls` [EXTRACTED]
+- [[dot-tick()_52]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[brewResult()]] - `calls` [EXTRACTED]
 - [[canBrew()]] - `calls` [EXTRACTED]

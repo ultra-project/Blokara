@@ -15,8 +15,8 @@ tags:
 - [[dot-impactElise()]] - `calls` [EXTRACTED]
 - [[dot-placeRing()]] - `calls` [EXTRACTED]
 - [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_2]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_3]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
-- [[rnd()_7]] - `calls` [EXTRACTED]
+- [[rnd()_9]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "getItem"
+community: "attelage.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/attelagejs
 ---
 
 # canLeash()
@@ -15,4 +15,4 @@ tags:
 - [[attelage.js]] - `contains` [EXTRACTED]
 - [[attelage.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/attelagejs

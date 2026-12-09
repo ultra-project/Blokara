@@ -9,7 +9,7 @@ members: 13
 
 ## Members
 - [[dot-affectMob()]] - code - src/gameplay/throwables.js
-- [[dot-constructor()_24]] - code - src/gameplay/throwables.js
+- [[dot-constructor()_54]] - code - src/gameplay/throwables.js
 - [[dot-dispose()_3]] - code - src/gameplay/throwables.js
 - [[dot-hitsMob()]] - code - src/gameplay/throwables.js
 - [[dot-launchRocket()]] - code - src/gameplay/throwables.js
@@ -17,7 +17,7 @@ members: 13
 - [[dot-removeMesh()]] - code - src/gameplay/throwables.js
 - [[dot-splash()_1]] - code - src/gameplay/throwables.js
 - [[dot-throwPotion()]] - code - src/gameplay/throwables.js
-- [[dot-update()_15]] - code - src/gameplay/throwables.js
+- [[dot-update()_13]] - code - src/gameplay/throwables.js
 - [[Throwables]] - code - src/gameplay/throwables.js
 - [[run()_2]] - code - tests/throwables.test.js
 - [[solidAt()]] - code - src/gameplay/throwables.js
@@ -30,8 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_elise-defis.test.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[Throwables]] - degree 13, connects to 2 communities

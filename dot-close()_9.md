@@ -12,7 +12,7 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-constructor()_90]] - `calls` [EXTRACTED]
+- [[dot-constructor()_119]] - `calls` [EXTRACTED]
 - [[Sheet]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Menusjs

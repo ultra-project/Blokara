@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
+community: "seeds"
 location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/seeds
 ---
 
 # fineRock()
@@ -17,4 +17,4 @@ tags:
 - [[mul()_2]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/seeds

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "airBox"
-location: "L961"
+community: "ai-merveilles.js"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/ai-merveillesjs
 ---
 
 # .stop()
 
 ## Connections
-- [[PaperGoal]] - `method` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

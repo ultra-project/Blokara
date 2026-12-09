@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".applyPhysics"
+community: ".step"
 location: "L468"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/applyPhysics
+  - community/step
 ---
 
 # .updatePole()
@@ -19,4 +19,4 @@ tags:
 - [[poleGrip()]] - `calls` [EXTRACTED]
 - [[slideVelocity()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/applyPhysics
+#graphify/code #graphify/EXTRACTED #community/step

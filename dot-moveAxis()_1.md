@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "dynamite.test.js"
+community: "Vehicle.js"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Vehiclejs
 ---
 
 # .moveAxis()
 
 ## Connections
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

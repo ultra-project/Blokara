@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "getItem"
+community: "stations.js"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/stationsjs
 ---
 
 # isSmithingTemplate()
@@ -15,4 +15,4 @@ tags:
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/stationsjs

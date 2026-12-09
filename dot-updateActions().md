@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
+community: "Player.js"
 location: "L835"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/Playerjs
 ---
 
 # .updateActions()
 
 ## Connections
-- [[dot-add()]] - `calls` [INFERRED]
+- [[dot-add()_2]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[dot-eat()]] - `calls` [INFERRED]
 - [[dot-hasEffect()]] - `calls` [INFERRED]
@@ -29,4 +29,4 @@ tags:
 - [[updateDrawing()]] - `calls` [EXTRACTED]
 - [[updateTrident()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/Playerjs

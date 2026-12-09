@@ -12,7 +12,6 @@ tags:
 # simulation-hooks.js
 
 ## Connections
-- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[BAMBOO_SOILS]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
@@ -42,7 +41,7 @@ tags:
 - [[caneCanStay()]] - `indirect_call` [INFERRED]
 - [[context]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
-- [[currentPlayer()]] - `contains` [EXTRACTED]
+- [[currentPlayer()_1]] - `contains` [EXTRACTED]
 - [[dayTicks()]] - `contains` [EXTRACTED]
 - [[destroy()]] - `contains` [EXTRACTED]
 - [[dropsOf()]] - `contains` [EXTRACTED]
@@ -71,8 +70,8 @@ tags:
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerUse()]] - `imports` [EXTRACTED]
-- [[rollTable()]] - `contains` [EXTRACTED]
-- [[say()]] - `contains` [EXTRACTED]
+- [[rollTable()_1]] - `contains` [EXTRACTED]
+- [[say()_1]] - `contains` [EXTRACTED]
 - [[setSimulationContext()]] - `contains` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]

@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "ElytraFX"
-location: "L17"
+community: "initAudioAndParticles"
+location: "L327"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/initAudioAndParticles
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

@@ -12,7 +12,7 @@ tags:
 # texTile()
 
 ## Connections
-- [[dot-set()_9]] - `calls` [INFERRED]
+- [[dot-set()_5]] - `calls` [INFERRED]
 - [[Tile]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[clamp01()_9]] - `calls` [EXTRACTED]

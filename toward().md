@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "behaviors.js"
+community: "lookFacing"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/lookFacing
 ---
 
 # toward()
@@ -15,4 +15,4 @@ tags:
 - [[lookFacing()]] - `calls` [EXTRACTED]
 - [[mobilier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/lookFacing

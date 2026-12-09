@@ -50,6 +50,7 @@ tags:
 - [[districtOf()]] - `imports` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-ville.test.js]] - `imports_from` [EXTRACTED]
+- [[h()]] - `indirect_call` [INFERRED]
 - [[hash2D()]] - `imports` [EXTRACTED]
 - [[hash3()]] - `contains` [EXTRACTED]
 - [[inPolygon()]] - `contains` [EXTRACTED]

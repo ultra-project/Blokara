@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "categories.js"
+community: "crafting.js"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/categoriesjs
+  - community/craftingjs
 ---
 
 # itemCategory()
@@ -32,4 +32,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/categoriesjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

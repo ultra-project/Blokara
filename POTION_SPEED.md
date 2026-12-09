@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "getItem"
+community: "elise-defis.test.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/elise-defistestjs
 ---
 
 # POTION_SPEED
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[throwables.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/elise-defistestjs

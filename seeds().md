@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
+community: "seeds"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/seeds
 ---
 
 # seeds()
@@ -21,4 +21,4 @@ tags:
 - [[reefStone()]] - `calls` [EXTRACTED]
 - [[torus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/seeds

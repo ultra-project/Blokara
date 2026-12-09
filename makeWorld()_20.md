@@ -1,12 +1,12 @@
 ---
 source_file: "tests/dragons.test.js"
 type: "code"
-community: "three"
+community: "elise-entities.test.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/elise-entitiestestjs
 ---
 
 # makeWorld()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

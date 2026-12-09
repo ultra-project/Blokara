@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "ParticleSystem"
-location: "L2139"
+community: "TrialFX"
+location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/TrialFX
 ---
 
 # .dispose()
 
 ## Connections
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/TrialFX

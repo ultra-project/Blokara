@@ -12,7 +12,7 @@ tags:
 # rowsAt()
 
 ## Connections
-- [[dot-update()_12]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
 - [[bannerCloth.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

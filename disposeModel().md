@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "three"
+community: "elise-entities.test.js"
 location: "L4874"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/elise-entitiestestjs
 ---
 
 # disposeModel()
 
 ## Connections
-- [[dot-clear()_10]] - `calls` [EXTRACTED]
+- [[dot-clear()_6]] - `calls` [EXTRACTED]
 - [[dot-detach()_3]] - `calls` [EXTRACTED]
 - [[dot-detach()_4]] - `calls` [EXTRACTED]
 - [[dot-detach()]] - `calls` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[tickSkulls()]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

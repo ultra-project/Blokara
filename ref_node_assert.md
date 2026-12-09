@@ -42,6 +42,7 @@ tags:
 - [[elytres.test.js]] - `imports_from` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports_from` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
+- [[epreuves.test.js]] - `imports_from` [EXTRACTED]
 - [[etabli.test.js]] - `imports_from` [EXTRACTED]
 - [[explosifs.test.js]] - `imports_from` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports_from` [EXTRACTED]

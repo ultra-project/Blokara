@@ -12,7 +12,7 @@ tags:
 # mulberry32()
 
 ## Connections
-- [[dot-constructor()_117]] - `calls` [EXTRACTED]
+- [[dot-constructor()_103]] - `calls` [EXTRACTED]
 - [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
 - [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]
@@ -22,6 +22,7 @@ tags:
 - [[citadelle.js]] - `imports` [EXTRACTED]
 - [[enchantOffers()]] - `calls` [EXTRACTED]
 - [[enchanting.js]] - `imports` [EXTRACTED]
+- [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[growGalleries()]] - `calls` [EXTRACTED]
 - [[growTree()]] - `calls` [EXTRACTED]
 - [[house()]] - `calls` [EXTRACTED]
@@ -37,10 +38,12 @@ tags:
 - [[planShaft()]] - `calls` [EXTRACTED]
 - [[planTemple()]] - `calls` [EXTRACTED]
 - [[planTreasure()]] - `calls` [EXTRACTED]
+- [[planTrialHall()]] - `calls` [EXTRACTED]
 - [[planVillage()]] - `calls` [EXTRACTED]
 - [[pyramid.js]] - `imports` [EXTRACTED]
 - [[quarries.js]] - `imports` [EXTRACTED]
 - [[ruines.js]] - `imports` [EXTRACTED]
+- [[structuresepreuves.js]] - `imports` [EXTRACTED]
 - [[trees.js]] - `imports` [EXTRACTED]
 - [[tresor.js]] - `imports` [EXTRACTED]
 - [[underground.js]] - `imports` [EXTRACTED]

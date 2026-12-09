@@ -18,7 +18,7 @@ tags:
 - [[fitsSlot()]] - `calls` [EXTRACTED]
 - [[fuelValue()]] - `calls` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
-- [[same()_1]] - `calls` [EXTRACTED]
+- [[same()]] - `calls` [EXTRACTED]
 - [[smeltResult()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

@@ -23,11 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_dot-attackEntity]]
 - 2 edges to [[_COMMUNITY_trident.js]]
-- 2 edges to [[_COMMUNITY_Player]]
 - 2 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_enchanting.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_stations.js]]
 - 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes

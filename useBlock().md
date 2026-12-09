@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "voltite-machines.js"
+community: "fonctionnels.test.js"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/fonctionnelstestjs
 ---
 
 # useBlock()
@@ -20,6 +20,7 @@ tags:
 - [[blocks.test.js]] - `imports` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
 - [[deco.test.js]] - `imports` [EXTRACTED]
+- [[epreuves.test.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
@@ -39,4 +40,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

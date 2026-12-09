@@ -12,7 +12,7 @@ tags:
 # .respawn()
 
 ## Connections
-- [[dot-reset()_4]] - `calls` [INFERRED]
+- [[dot-reset()_3]] - `calls` [INFERRED]
 - [[dot-respawnPosition()]] - `calls` [EXTRACTED]
 - [[dot-restore()_4]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]

@@ -1,8 +1,8 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/entity.test.js"
 type: "code"
 community: "EntityManager"
-location: "L77"
+location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-tick()_47]] - `calls` [INFERRED]
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_49]] - `calls` [INFERRED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

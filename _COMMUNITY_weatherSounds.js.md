@@ -8,10 +8,10 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[dot-build()_4]] - code - src/audio/weatherSounds.js
-- [[dot-constructor()_26]] - code - src/audio/weatherSounds.js
+- [[dot-build()_2]] - code - src/audio/weatherSounds.js
+- [[dot-constructor()_58]] - code - src/audio/weatherSounds.js
 - [[dot-thunder()]] - code - src/audio/weatherSounds.js
-- [[dot-update()_16]] - code - src/audio/weatherSounds.js
+- [[dot-update()_17]] - code - src/audio/weatherSounds.js
 - [[WeatherAudio]] - code - src/audio/weatherSounds.js
 - [[noiseBuffer()]] - code - src/audio/synth.js
 - [[patterBuffer()]] - code - src/audio/weatherSounds.js

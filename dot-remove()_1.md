@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L105"
+community: "Player.js"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/Playerjs
 ---
 
 # .remove()
@@ -16,4 +16,4 @@ tags:
 - [[dot-key()]] - `calls` [EXTRACTED]
 - [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

@@ -28,6 +28,7 @@ tags:
 - [[pyramid.js]] - `imports_from` [EXTRACTED]
 - [[quarries.js]] - `imports_from` [EXTRACTED]
 - [[regionSeed()]] - `contains` [EXTRACTED]
+- [[structuresepreuves.js]] - `imports_from` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[tresor.js]] - `imports_from` [EXTRACTED]
 - [[underground.js]] - `imports_from` [EXTRACTED]

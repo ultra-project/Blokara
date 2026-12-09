@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: "WorkerPool"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/WorkerPool
 ---
 
 # .constructor()
@@ -22,4 +22,4 @@ tags:
 - [[createWaterMaterial()]] - `calls` [EXTRACTED]
 - [[getDimension()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

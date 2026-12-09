@@ -1,19 +1,19 @@
 ---
-source_file: "tests/water.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "blockIndex"
-location: "L16"
+community: "blocks.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/blocksjs
 ---
 
 # chunk()
 
 ## Connections
 - [[dot-fillChunk()]] - `calls` [INFERRED]
-- [[blockAt()]] - `calls` [EXTRACTED]
-- [[water.test.js]] - `contains` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "behaviors.js"
+community: "lookFacing"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/lookFacing
 ---
 
 # toward()
@@ -15,4 +15,4 @@ tags:
 - [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/lookFacing

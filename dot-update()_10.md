@@ -12,7 +12,7 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-scan()]] - `calls` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
 - [[dot-updateContext()]] - `calls` [EXTRACTED]
 - [[Surroundings]] - `method` [EXTRACTED]
 

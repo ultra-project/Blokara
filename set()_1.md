@@ -1,17 +1,17 @@
 ---
-source_file: "tests/postes.test.js"
+source_file: "tests/gameplay.test.js"
 type: "code"
-community: "blocks.js"
-location: "L280"
+community: "Player.js"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/Playerjs
 ---
 
 # set()
 
 ## Connections
-- [[postes.test.js]] - `contains` [EXTRACTED]
+- [[gameplay.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

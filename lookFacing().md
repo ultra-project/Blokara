@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "behaviors.js"
+community: "lookFacing"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/lookFacing
 ---
 
 # lookFacing()
@@ -16,6 +16,7 @@ tags:
 - [[blocks.test.js]] - `imports` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.js]] - `imports` [EXTRACTED]
+- [[gameplayepreuves.js]] - `imports` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
 - [[lookFacing6()]] - `calls` [EXTRACTED]
 - [[mobilier.js]] - `imports` [EXTRACTED]
@@ -24,4 +25,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/lookFacing

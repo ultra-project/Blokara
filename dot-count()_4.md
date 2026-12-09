@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "StationAnimations"
-location: "L364"
+community: "crafting.js"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/craftingjs
 ---
 
 # .count()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/craftingjs

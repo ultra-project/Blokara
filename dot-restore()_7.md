@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Vehicle.js"
+community: "EntityManager"
 location: "L1895"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/EntityManager
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-clear()_7]] - `calls` [EXTRACTED]
+- [[dot-clear()_8]] - `calls` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
 - [[dot-spawnMob()]] - `calls` [EXTRACTED]
 - [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[setAbsorbed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

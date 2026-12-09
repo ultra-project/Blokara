@@ -1,21 +1,21 @@
 ---
 source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "ItemEntity.js"
+community: "buildHeldItem"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/buildHeldItem
 ---
 
 # .ensureRenderer()
 
 ## Connections
 - [[dot-prepare()]] - `calls` [EXTRACTED]
-- [[dot-update()_42]] - `calls` [EXTRACTED]
+- [[dot-update()_38]] - `calls` [EXTRACTED]
 - [[AvatarPreview]] - `method` [EXTRACTED]
 - [[W()]] - `indirect_call` [INFERRED]
 - [[guardShaders()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

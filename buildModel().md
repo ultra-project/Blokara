@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "three"
+community: "elise-entities.test.js"
 location: "L4838"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/elise-entitiestestjs
 ---
 
 # buildModel()
@@ -16,10 +16,11 @@ tags:
 - [[dot-attach()_4]] - `calls` [EXTRACTED]
 - [[dot-attach()]] - `calls` [EXTRACTED]
 - [[dot-attach()_1]] - `calls` [EXTRACTED]
-- [[dot-constructor()_129]] - `calls` [EXTRACTED]
-- [[dot-constructor()_128]] - `calls` [EXTRACTED]
+- [[dot-constructor()_124]] - `calls` [EXTRACTED]
+- [[dot-constructor()_117]] - `calls` [EXTRACTED]
 - [[dot-prepare()_1]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
+- [[dot-syncMini()]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports` [EXTRACTED]
@@ -50,6 +51,7 @@ tags:
 - [[sceneWarmObjects()]] - `calls` [EXTRACTED]
 - [[shapes()]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
+- [[trialFX.js]] - `imports` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

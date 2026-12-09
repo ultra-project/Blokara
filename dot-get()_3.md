@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L73"
+community: "VolumeSettings"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/VolumeSettings
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-getVolume()]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/VolumeSettings

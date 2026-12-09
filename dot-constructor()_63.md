@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "World"
-location: "L11"
+community: "WorkerPool"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/WorkerPool
 ---
 
 # .constructor()
 
 ## Connections
-- [[Chunk]] - `method` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

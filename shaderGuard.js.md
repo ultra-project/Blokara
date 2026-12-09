@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "ItemPreview.js"
+community: "buildHeldItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/buildHeldItem
 ---
 
 # shaderGuard.js
@@ -23,4 +23,4 @@ tags:
 - [[nextFrame()]] - `contains` [EXTRACTED]
 - [[warmUp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

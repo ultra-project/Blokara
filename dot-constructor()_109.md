@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "airBox"
-location: "L916"
+community: "blockAnimations.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/blockAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PaperGoal]] - `method` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

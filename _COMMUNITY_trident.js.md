@@ -9,9 +9,9 @@ members: 27
 
 ## Members
 - [[dot-canPickUp()]] - code - src/gameplay/trident.js
-- [[dot-constructor()_134]] - code - src/gameplay/trident.js
+- [[dot-constructor()_130]] - code - src/gameplay/trident.js
 - [[dot-giveBack()]] - code - src/gameplay/trident.js
-- [[dot-tick()_55]] - code - src/gameplay/trident.js
+- [[dot-tick()_51]] - code - src/gameplay/trident.js
 - [[dot-tryPickUp()]] - code - src/gameplay/trident.js
 - [[CHANNEL_DAMAGE]] - code - src/gameplay/trident.js
 - [[CHARGE_MIN]] - code - src/gameplay/trident.js
@@ -44,28 +44,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Player.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
+- 7 edges to [[_COMMUNITY_Player.js]]
+- 5 edges to [[_COMMUNITY_three]]
 - 4 edges to [[_COMMUNITY_Weather.js]]
-- 4 edges to [[_COMMUNITY_Mob.js]]
-- 3 edges to [[_COMMUNITY_survie.test.js]]
-- 3 edges to [[_COMMUNITY_bardes.js]]
+- 3 edges to [[_COMMUNITY_faune.js]]
 - 2 edges to [[_COMMUNITY_dot-damage]]
+- 2 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_masse.js]]
-- 2 edges to [[_COMMUNITY_obtention.test.js]]
-- 2 edges to [[_COMMUNITY_fire.js]]
-- 2 edges to [[_COMMUNITY_enchanting.js]]
+- 2 edges to [[_COMMUNITY_elise-defis.test.js]]
+- 2 edges to [[_COMMUNITY_stations.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_WeaponFX]]
+- 2 edges to [[_COMMUNITY_fire.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_particles.js]]
 - 1 edge to [[_COMMUNITY_treeFall.js]]
 - 1 edge to [[_COMMUNITY_Weather]]
 - 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[trident.js]] - degree 43, connects to 11 communities
-- [[enchantLevel()]] - degree 18, connects to 7 communities
+- [[enchantLevel()]] - degree 18, connects to 6 communities
 - [[isRainingAt()]] - degree 8, connects to 3 communities
-- [[updateTrident()]] - degree 8, connects to 2 communities
+- [[updateTrident()]] - degree 8, connects to 1 community
 - [[setTridentModel()]] - degree 2, connects to 1 community

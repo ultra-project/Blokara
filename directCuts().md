@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "stations.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/stationsjs
 ---
 
 # directCuts()
@@ -16,4 +16,4 @@ tags:
 - [[stations.js]] - `contains` [EXTRACTED]
 - [[stonecutterOutputs()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

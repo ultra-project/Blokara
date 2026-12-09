@@ -1,21 +1,21 @@
 ---
 source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "AudioEngine"
+community: "AudioEngine.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AudioEngine
+  - community/AudioEnginejs
 ---
 
 # buildOutputChain()
 
 ## Connections
-- [[dot-start()_33]] - `calls` [EXTRACTED]
+- [[dot-start()_20]] - `calls` [EXTRACTED]
 - [[AudioEngine.js]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports` [EXTRACTED]
 - [[renderWav()]] - `calls` [EXTRACTED]
 - [[softClipCurve()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AudioEngine
+#graphify/code #graphify/EXTRACTED #community/AudioEnginejs

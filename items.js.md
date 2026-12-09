@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "getItem"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/craftingjs
 ---
 
 # items.js
@@ -54,12 +54,14 @@ tags:
 - [[elytres.test.js]] - `dynamic_import` [EXTRACTED]
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
+- [[epreuves.test.js]] - `imports_from` [EXTRACTED]
 - [[farming.js]] - `imports_from` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports_from` [EXTRACTED]
 - [[faune.test.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
+- [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[getItem()]] - `contains` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
@@ -109,4 +111,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/craftingjs

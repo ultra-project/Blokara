@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "explosionFX.js"
+community: "ExplosionFX"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/ExplosionFX
 ---
 
 # effects.js
@@ -15,10 +15,10 @@ tags:
 - [[Effects]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[ExplosionFX]] - `imports` [EXTRACTED]
-- [[SHAPES]] - `contains` [EXTRACTED]
+- [[SHAPES_1]] - `contains` [EXTRACTED]
 - [[explosionFX.js]] - `imports_from` [EXTRACTED]
 - [[texture()_1]] - `contains` [EXTRACTED]
 - [[textures]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

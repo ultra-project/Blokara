@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".applyPhysics"
+community: "elytres.js"
 location: "L506"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/applyPhysics
+  - community/elytresjs
 ---
 
 # .applyPhysics()
@@ -24,4 +24,4 @@ tags:
 - [[fallFromSpeed()]] - `calls` [EXTRACTED]
 - [[glideStep()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/applyPhysics
+#graphify/code #graphify/EXTRACTED #community/elytresjs

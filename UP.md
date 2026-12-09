@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/discFX.js"
 type: "code"
-community: "discFX.js"
+community: "TrialFX"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/TrialFX
 ---
 
 # UP
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

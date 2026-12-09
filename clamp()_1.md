@@ -1,21 +1,20 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/ui/Screamer.js"
 type: "code"
-community: "frissons.js"
-location: "L32"
+community: "Screamer.js"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/Screamerjs
 ---
 
 # clamp()
 
 ## Connections
-- [[dot-drawVignette()]] - `calls` [EXTRACTED]
-- [[dot-update()_31]] - `calls` [EXTRACTED]
-- [[frissons.js]] - `contains` [EXTRACTED]
-- [[smooth()_4]] - `calls` [EXTRACTED]
-- [[threatLevel()]] - `calls` [EXTRACTED]
+- [[Screamer.js]] - `contains` [EXTRACTED]
+- [[buildScreamerFace()]] - `calls` [EXTRACTED]
+- [[composeScreamer()]] - `calls` [EXTRACTED]
+- [[showScreamer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/Screamerjs

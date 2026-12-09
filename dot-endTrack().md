@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-playTrack()]] - `calls` [EXTRACTED]
-- [[dot-stop()]] - `calls` [EXTRACTED]
-- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[dot-stop()_18]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

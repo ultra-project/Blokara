@@ -8,9 +8,9 @@ members: 25
 **Members:** 25 nodes
 
 ## Members
-- [[dot-add()_5]] - code - src/render/poleSlideFX.js
-- [[dot-clear()_11]] - code - src/render/poleSlideFX.js
-- [[dot-constructor()_136]] - code - src/render/poleSlideFX.js
+- [[dot-add()_3]] - code - src/render/poleSlideFX.js
+- [[dot-clear()_9]] - code - src/render/poleSlideFX.js
+- [[dot-constructor()_133]] - code - src/render/poleSlideFX.js
 - [[dot-contact()]] - code - src/render/poleSlideFX.js
 - [[dot-dispose()_10]] - code - src/render/poleSlideFX.js
 - [[dot-frame()_2]] - code - src/render/poleSlideFX.js
@@ -30,7 +30,7 @@ members: 25
 - [[heatColor()_1]] - code - src/render/poleSlideFX.js
 - [[lerp()_2]] - code - src/render/poleSlideFX.js
 - [[poleSlideFX.js]] - code - src/render/poleSlideFX.js
-- [[rnd()_12]] - code - src/render/poleSlideFX.js
+- [[rnd()_13]] - code - src/render/poleSlideFX.js
 - [[shadedCube()_2]] - code - src/render/poleSlideFX.js
 - [[sparkRate()]] - code - src/render/poleSlideFX.js
 
@@ -42,8 +42,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_frame]]
 - 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes

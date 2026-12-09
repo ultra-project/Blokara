@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "getItem"
+community: "elise-defis.test.js"
 location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/elise-defistestjs
 ---
 
 # throwHeld()
@@ -15,4 +15,4 @@ tags:
 - [[registerThrowableItems()]] - `indirect_call` [INFERRED]
 - [[throwables.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/elise-defistestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/motifs-ornements.test.js"
 type: "code"
-community: "voltite-machines.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/Playerjs
 ---
 
 # motifs-ornements.test.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BlockEntities.js]] - `dynamic_import` [EXTRACTED]
 - [[MOTIFS_1]] - `contains` [EXTRACTED]
-- [[addEventListener()_2]] - `contains` [EXTRACTED]
+- [[addEventListener()_7]] - `contains` [EXTRACTED]
 - [[armorModel.js]] - `dynamic_import` [EXTRACTED]
 - [[armorTrims.js]] - `dynamic_import` [EXTRACTED]
 - [[bannerCloth.js]] - `dynamic_import` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[stations.js]] - `dynamic_import` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "discFX.js"
+community: "withState"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/withState
 ---
 
 # ref_node_fs
@@ -14,4 +14,4 @@ tags:
 - [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/discFXjs
+#graphify/concept #graphify/EXTRACTED #community/withState

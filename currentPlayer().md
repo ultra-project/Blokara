@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/simulation-hooks.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L416"
+community: "events.js"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/eventsjs
 ---
 
 # currentPlayer()
 
 ## Connections
-- [[blocs.js]] - `imports` [EXTRACTED]
-- [[simulation-hooks.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
+- [[removeBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

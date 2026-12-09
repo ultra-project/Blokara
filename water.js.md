@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "blockIndex"
+community: "hash2D"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/hash2D
 ---
 
 # water.js
@@ -17,12 +17,12 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[DX]] - `contains` [EXTRACTED]
-- [[DZ]] - `contains` [EXTRACTED]
+- [[DX_1]] - `contains` [EXTRACTED]
+- [[DZ_1]] - `contains` [EXTRACTED]
 - [[LAVA_FALLING]] - `contains` [EXTRACTED]
 - [[LICHEN]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
-- [[ROCK]] - `contains` [EXTRACTED]
+- [[ROCK_1]] - `contains` [EXTRACTED]
 - [[SCRATCH_1]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[SOFT]] - `contains` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/hash2D

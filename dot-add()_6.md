@@ -1,20 +1,18 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "LightEngine"
-location: "L22"
+community: "Achievements"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/Achievements
 ---
 
 # .add()
 
 ## Connections
-- [[dot-stitch()]] - `calls` [INFERRED]
-- [[MiniWorld]] - `method` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[tunnelWorld()]] - `calls` [INFERRED]
+- [[dot-constructor()_143]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/Achievements

@@ -31,6 +31,7 @@ tags:
 - [[cartes-exploration.test.js]] - `dynamic_import` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[doTrade()]] - `contains` [EXTRACTED]
+- [[epreuves.test.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]

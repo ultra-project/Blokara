@@ -1,18 +1,21 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/creatures-lot6d.test.js"
 type: "code"
-community: "EntityManager"
-location: "L44"
+community: "creatures-lot6d.test.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/creatures-lot6dtestjs
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[clearShots()]] - `calls` [EXTRACTED]
+- [[creatures-lot6d.test.js]] - `contains` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

@@ -73,8 +73,8 @@ SORT file.name ASC
 - 15 edges to [[_COMMUNITY_portalOpening.js]]
 - 5 edges to [[_COMMUNITY_weatherSounds.js]]
 - 4 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_nature.test.js]]
 
 ## Top bridge nodes
 - [[mobVoices.js]] - degree 22, connects to 5 communities

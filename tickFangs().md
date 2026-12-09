@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/illageois.js"
 type: "code"
-community: "creatures-lot6c.test.js"
+community: "illageois.js"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6ctestjs
+  - community/illageoisjs
 ---
 
 # tickFangs()
@@ -15,4 +15,4 @@ tags:
 - [[illageois.js]] - `contains` [EXTRACTED]
 - [[tickIllageois()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6ctestjs
+#graphify/code #graphify/EXTRACTED #community/illageoisjs

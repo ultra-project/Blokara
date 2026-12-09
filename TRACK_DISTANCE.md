@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.js"
+community: "InventoryScreen.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/InventoryScreenjs
 ---
 
 # TRACK_DISTANCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[balise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "getItem"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/eventsjs
 ---
 
 # events.js
@@ -52,6 +52,7 @@ tags:
 - [[elise-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[elise.js]] - `imports_from` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
+- [[epreuves.test.js]] - `imports_from` [EXTRACTED]
 - [[etabli.test.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `contains` [EXTRACTED]
 - [[explosifs.test.js]] - `imports_from` [EXTRACTED]
@@ -62,6 +63,7 @@ tags:
 - [[fishing.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
+- [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports_from` [EXTRACTED]
 - [[illageois.js]] - `imports_from` [EXTRACTED]
 - [[listeners]] - `contains` [EXTRACTED]
@@ -100,4 +102,4 @@ tags:
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/eventsjs

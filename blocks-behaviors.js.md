@@ -1,32 +1,31 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/eventsjs
 ---
 
 # blocks-behaviors.js
 
 ## Connections
-- [[dot-key()]] - `indirect_call` [INFERRED]
-- [[B()_3]] - `contains` [EXTRACTED]
+- [[B()]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CONN]] - `imports` [EXTRACTED]
 - [[CONNECTING]] - `contains` [EXTRACTED]
-- [[DIRS_2]] - `imports` [EXTRACTED]
+- [[DIRS]] - `imports` [EXTRACTED]
 - [[DIR_NAMES]] - `imports` [EXTRACTED]
 - [[FULL]] - `imports` [EXTRACTED]
 - [[HANGING]] - `contains` [EXTRACTED]
 - [[NEIGHBORS]] - `contains` [EXTRACTED]
 - [[NETHER_SOIL]] - `contains` [EXTRACTED]
 - [[NONE]] - `contains` [EXTRACTED]
-- [[OPPOSITE_1]] - `imports` [EXTRACTED]
+- [[OPPOSITE]] - `imports` [EXTRACTED]
 - [[SAND]] - `contains` [EXTRACTED]
 - [[SOIL]] - `contains` [EXTRACTED]
 - [[SOUL]] - `contains` [EXTRACTED]
@@ -36,16 +35,16 @@ tags:
 - [[blocks.test.js]] - `imports_from` [EXTRACTED]
 - [[blocs.js]] - `imports_from` [EXTRACTED]
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
-- [[boxesOf()_2]] - `contains` [EXTRACTED]
+- [[boxesOf()]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `contains` [EXTRACTED]
 - [[chestBox()]] - `indirect_call` [INFERRED]
 - [[chestPartner()]] - `imports` [EXTRACTED]
 - [[connectedState()]] - `contains` [EXTRACTED]
 - [[connectionMask()]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
-- [[currentPlayer()_1]] - `contains` [EXTRACTED]
+- [[currentPlayer()]] - `contains` [EXTRACTED]
 - [[currentWorld()]] - `contains` [EXTRACTED]
-- [[def()_4]] - `contains` [EXTRACTED]
+- [[def()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[faceName()]] - `contains` [EXTRACTED]
@@ -54,6 +53,7 @@ tags:
 - [[flammability.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.js]] - `imports_from` [EXTRACTED]
 - [[freeAt()]] - `contains` [EXTRACTED]
+- [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports_from` [EXTRACTED]
 - [[isAir()]] - `contains` [EXTRACTED]
@@ -97,4 +97,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

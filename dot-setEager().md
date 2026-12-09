@@ -12,7 +12,7 @@ tags:
 # .setEager()
 
 ## Connections
-- [[dot-kick()]] - `calls` [EXTRACTED]
+- [[dot-kick()_1]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

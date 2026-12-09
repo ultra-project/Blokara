@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-applyLight()]] - `method` [EXTRACTED]
 - [[dot-buildMeshes()]] - `method` [EXTRACTED]
-- [[dot-constructor()_122]] - `method` [EXTRACTED]
+- [[dot-constructor()_89]] - `method` [EXTRACTED]
 - [[dot-disposeMeshes()_1]] - `method` [EXTRACTED]
 - [[dot-position()_3]] - `method` [EXTRACTED]
 - [[dot-render()_8]] - `method` [EXTRACTED]

@@ -15,6 +15,6 @@ tags:
 - [[EnchantTables]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `calls` [EXTRACTED]
 - [[enchantFX.test.js]] - `contains` [EXTRACTED]
-- [[fakeWorld()_4]] - `calls` [EXTRACTED]
+- [[fakeWorld()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

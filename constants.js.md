@@ -77,6 +77,7 @@ tags:
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
 - [[stationAnimations.js]] - `imports_from` [EXTRACTED]
 - [[structurescommon.js]] - `imports_from` [EXTRACTED]
+- [[structuresepreuves.js]] - `imports_from` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
 - [[textures.test.js]] - `imports_from` [EXTRACTED]

@@ -1,13 +1,14 @@
 ---
 type: community
-members: 58
+members: 56
 ---
 
 # EliseGenerator.js
 
-**Members:** 58 nodes
+**Members:** 56 nodes
 
 ## Members
+- [[dot-cityColumn()]] - code - src/world/EliseGenerator.js
 - [[ALL_CELLS]] - code - src/world/EliseGenerator.js
 - [[ARCHIVE_CHESTS]] - code - src/world/EliseGenerator.js
 - [[ARCHIVE_FLOOR]] - code - src/world/EliseGenerator.js
@@ -37,12 +38,12 @@ members: 58
 - [[ROAD]] - code - src/world/EliseCity.js
 - [[ROADS]] - code - src/world/EliseGenerator.js
 - [[STAIR]] - code - src/world/EliseGenerator.js
-- [[STYLES]] - code - src/world/EliseCity.js
+- [[STYLES_2]] - code - src/world/EliseCity.js
 - [[VAULT]] - code - src/world/EliseGenerator.js
 - [[WALK]] - code - src/world/EliseCity.js
 - [[blockColumn()]] - code - src/world/EliseCity.js
 - [[boxColumn()]] - code - src/world/EliseCity.js
-- [[cache_7]] - code - tests/elise-ville.test.js
+- [[cache_8]] - code - tests/elise-ville.test.js
 - [[centroid]] - code - src/world/EliseGenerator.js
 - [[courtyard()]] - code - src/world/EliseCity.js
 - [[distToLine()]] - code - src/world/EliseGenerator.js
@@ -50,12 +51,10 @@ members: 58
 - [[elise-ville.test.js]] - code - tests/elise-ville.test.js
 - [[floorDiv()]] - code - src/world/EliseCity.js
 - [[gen_1]] - code - tests/elise-ville.test.js
-- [[get()]] - code - tests/elise-ville.test.js
 - [[haussBuilding()]] - code - src/world/EliseCity.js
 - [[haussmann()]] - code - src/world/EliseCity.js
 - [[inPolygon()]] - code - src/world/EliseGenerator.js
 - [[isBoulevard()]] - code - src/world/EliseCity.js
-- [[plotsOf()]] - code - tests/elise-ville.test.js
 - [[ring()]] - code - src/world/EliseCity.js
 - [[rowHouses()]] - code - src/world/EliseCity.js
 - [[shaftColumn()]] - code - src/world/EliseCity.js
@@ -63,7 +62,6 @@ members: 58
 - [[square()]] - code - src/world/EliseCity.js
 - [[src_data_elise_osm]] - concept
 - [[streetColumn()]] - code - src/world/EliseCity.js
-- [[topY()]] - code - tests/elise-ville.test.js
 - [[towerPlot()]] - code - src/world/EliseCity.js
 - [[tree()]] - code - src/world/EliseCity.js
 
@@ -75,20 +73,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_blocks.js]]
-- 12 edges to [[_COMMUNITY_EliseGenerator]]
+- 17 edges to [[_COMMUNITY_blocks.js]]
+- 14 edges to [[_COMMUNITY_EliseGenerator]]
 - 8 edges to [[_COMMUNITY_hash2D]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_blockIndex]]
+- 4 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_elise-defis.test.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_structuresindex.js]]
-- 2 edges to [[_COMMUNITY_obtention.test.js]]
+- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
 - 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[EliseGenerator.js]] - degree 50, connects to 8 communities
-- [[elise-ville.test.js]] - degree 24, connects to 5 communities
+- [[EliseGenerator.js]] - degree 51, connects to 7 communities
+- [[elise-ville.test.js]] - degree 24, connects to 4 communities
 - [[EliseCity.js]] - degree 33, connects to 3 communities
 - [[ELISE_LOOT_TABLES]] - degree 4, connects to 3 communities
 - [[districtOf()]] - degree 5, connects to 2 communities

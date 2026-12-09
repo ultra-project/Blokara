@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "airBox"
-location: "L19"
+community: "LucineGoal"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/airBox
+  - community/LucineGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/airBox
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

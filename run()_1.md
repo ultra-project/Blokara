@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-update()_3]] - `calls` [INFERRED]
+- [[dot-update()_1]] - `calls` [INFERRED]
 - [[weather.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeatherState

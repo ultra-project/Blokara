@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "blockTextures.js"
-location: "L90"
+community: "ExplosionFX"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/ExplosionFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

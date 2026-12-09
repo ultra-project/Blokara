@@ -83,6 +83,7 @@ tags:
 - [[three@0.170.0]] - `declares` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
+- [[trialFX.js]] - `imports_from` [EXTRACTED]
 - [[trident-masse.test.js]] - `imports_from` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 - [[tridentModel.js]] - `imports_from` [EXTRACTED]

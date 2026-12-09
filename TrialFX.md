@@ -1,0 +1,50 @@
+---
+source_file: "src/render/trialFX.js"
+type: "code"
+community: "TrialFX"
+location: "L87"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/TrialFX
+---
+
+# TrialFX
+
+## Connections
+- [[dot-ambient()]] - `method` [EXTRACTED]
+- [[dot-burstCage()]] - `method` [EXTRACTED]
+- [[dot-cagePoint()]] - `method` [EXTRACTED]
+- [[dot-comet()]] - `method` [EXTRACTED]
+- [[dot-constructor()_37]] - `method` [EXTRACTED]
+- [[dot-doorFrame()]] - `method` [EXTRACTED]
+- [[dot-drop()]] - `method` [EXTRACTED]
+- [[dot-onEgg()]] - `method` [EXTRACTED]
+- [[dot-onLocked()]] - `method` [EXTRACTED]
+- [[dot-onSpawn()]] - `method` [EXTRACTED]
+- [[dot-onTrialEject()]] - `method` [EXTRACTED]
+- [[dot-onTrialRest()]] - `method` [EXTRACTED]
+- [[dot-onTrialSpawn()]] - `method` [EXTRACTED]
+- [[dot-onTrialStart()]] - `method` [EXTRACTED]
+- [[dot-onTrialWon()]] - `method` [EXTRACTED]
+- [[dot-onUnlock()]] - `method` [EXTRACTED]
+- [[dot-onVaultEject()]] - `method` [EXTRACTED]
+- [[dot-onVaultEmpty()]] - `method` [EXTRACTED]
+- [[dot-onWake()]] - `method` [EXTRACTED]
+- [[dot-pool()]] - `method` [EXTRACTED]
+- [[dot-pop()]] - `method` [EXTRACTED]
+- [[dot-scan()]] - `method` [EXTRACTED]
+- [[dot-sq()]] - `method` [EXTRACTED]
+- [[dot-squareWave()]] - `method` [EXTRACTED]
+- [[dot-stepComet()]] - `method` [EXTRACTED]
+- [[dot-stepUnlock()]] - `method` [EXTRACTED]
+- [[dot-summon()]] - `method` [EXTRACTED]
+- [[dot-syncGlow()]] - `method` [EXTRACTED]
+- [[dot-syncMini()]] - `method` [EXTRACTED]
+- [[dot-tint()]] - `method` [EXTRACTED]
+- [[dot-update()_4]] - `method` [EXTRACTED]
+- [[dot-warmObjects()]] - `method` [EXTRACTED]
+- [[main.js]] - `imports` [EXTRACTED]
+- [[trialFX.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/TrialFX

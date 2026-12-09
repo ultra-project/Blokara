@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/icons.js"
 type: "code"
-community: "Menus.js"
+community: "AchievementsView.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/AchievementsViewjs
 ---
 
 # UI_ICONS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[uiicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

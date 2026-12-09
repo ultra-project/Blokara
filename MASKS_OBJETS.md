@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/iconMasks.js"
 type: "code"
-community: "discFX.js"
+community: "TrialFX"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/TrialFX
 ---
 
 # MASKS_OBJETS
@@ -15,5 +15,6 @@ tags:
 - [[discFX.js]] - `imports` [EXTRACTED]
 - [[iconMasks.js]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
+- [[trialFX.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

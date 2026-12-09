@@ -1,18 +1,20 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "VolumeSettings"
-location: "L40"
+community: "Tile"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VolumeSettings
+  - community/Tile
 ---
 
 # .get()
 
 ## Connections
-- [[dot-getVolume()]] - `calls` [INFERRED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[dot-each()]] - `calls` [EXTRACTED]
+- [[dot-shade()]] - `calls` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[W()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VolumeSettings
+#graphify/code #graphify/EXTRACTED #community/Tile

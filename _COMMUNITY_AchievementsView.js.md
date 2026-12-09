@@ -1,61 +1,43 @@
 ---
 type: community
-members: 48
+members: 30
 ---
 
 # AchievementsView.js
 
-**Members:** 48 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[dot-active()_2]] - code - src/gameplay/achievements.js
-- [[dot-add()_3]] - code - src/gameplay/achievements.js
 - [[dot-assemble()]] - code - src/ui/AchievementsView.js
-- [[dot-burst()_2]] - code - src/ui/AchievementsView.js
-- [[dot-checkItem()]] - code - src/gameplay/achievements.js
-- [[dot-confetti()]] - code - src/ui/AchievementsView.js
-- [[dot-constructor()_75]] - code - src/gameplay/achievements.js
-- [[dot-constructor()_76]] - code - src/ui/AchievementsView.js
-- [[dot-count()_3]] - code - src/gameplay/achievements.js
+- [[dot-burst()_3]] - code - src/ui/AchievementsView.js
+- [[dot-confetti()_1]] - code - src/ui/AchievementsView.js
+- [[dot-constructor()_125]] - code - src/ui/AchievementsView.js
 - [[dot-dissolve()]] - code - src/ui/AchievementsView.js
-- [[dot-draw()]] - code - src/ui/AchievementsView.js
+- [[dot-draw()_1]] - code - src/ui/AchievementsView.js
 - [[dot-ensureDom()]] - code - src/ui/AchievementsView.js
-- [[dot-has()_1]] - code - src/gameplay/achievements.js
 - [[dot-next()]] - code - src/ui/AchievementsView.js
-- [[dot-onUnlock()]] - code - src/gameplay/achievements.js
-- [[dot-play()_1]] - code - src/ui/AchievementsView.js
-- [[dot-ratio()]] - code - src/gameplay/achievements.js
-- [[dot-resize()]] - code - src/ui/AchievementsView.js
-- [[dot-save()_3]] - code - src/gameplay/achievements.js
-- [[dot-set()_7]] - code - src/gameplay/achievements.js
-- [[dot-show()]] - code - src/ui/AchievementsView.js
-- [[dot-tick()_36]] - code - src/gameplay/achievements.js
-- [[dot-total()_1]] - code - src/gameplay/achievements.js
-- [[dot-unlock()]] - code - src/gameplay/achievements.js
-- [[dot-value()]] - code - src/gameplay/achievements.js
-- [[ACHIEVEMENTS_1]] - code - src/gameplay/achievements.js
-- [[ACH_BY_ID]] - code - src/gameplay/achievements.js
-- [[ACH_CATEGORIES]] - code - src/gameplay/achievements.js
+- [[dot-play()_3]] - code - src/ui/AchievementsView.js
+- [[dot-resize()_2]] - code - src/ui/AchievementsView.js
+- [[dot-show()_3]] - code - src/ui/AchievementsView.js
 - [[AchievementToast]] - code - src/ui/AchievementsView.js
-- [[Achievements]] - code - src/gameplay/achievements.js
 - [[AchievementsView.js]] - code - src/ui/AchievementsView.js
-- [[HAVE]] - code - src/gameplay/achievements.js
+- [[P()]] - code - src/ui/icons.js
 - [[PALETTES]] - code - src/ui/AchievementsView.js
 - [[SLATE]] - code - src/ui/AchievementsView.js
 - [[TIER_LABEL]] - code - src/ui/AchievementsView.js
 - [[TROPHY]] - code - src/ui/AchievementsView.js
-- [[achievements.js]] - code - src/gameplay/achievements.js
+- [[UI_ICONS]] - code - src/ui/icons.js
 - [[achievementsHtml()]] - code - src/ui/AchievementsView.js
-- [[blockKey()]] - code - src/gameplay/achievements.js
 - [[bricks()]] - code - src/ui/AchievementsView.js
 - [[cardHtml()]] - code - src/ui/AchievementsView.js
 - [[dateFmt()]] - code - src/ui/AchievementsView.js
-- [[easeOut()]] - code - src/ui/AchievementsView.js
+- [[easeOut()_2]] - code - src/ui/AchievementsView.js
 - [[escapeHtml()_2]] - code - src/ui/AchievementsView.js
 - [[fmt()]] - code - src/ui/AchievementsView.js
-- [[isHostile()]] - code - src/gameplay/achievements.js
-- [[pick()]] - code - src/ui/AchievementsView.js
-- [[rand()]] - code - src/ui/AchievementsView.js
+- [[icon()]] - code - src/ui/icons.js
+- [[pick()_3]] - code - src/ui/AchievementsView.js
+- [[rand()_2]] - code - src/ui/AchievementsView.js
+- [[uiicons.js]] - code - src/ui/icons.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,18 +47,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_main.js]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_iconURL]]
-- 3 edges to [[_COMMUNITY_Menus.js]]
-- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 7 edges to [[_COMMUNITY_Menus.js]]
+- 5 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 4 edges to [[_COMMUNITY_InventoryScreen]]
+- 4 edges to [[_COMMUNITY_Achievements]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 3 edges to [[_COMMUNITY_Hud.js]]
+- 3 edges to [[_COMMUNITY_Options.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_minimap.test.js]]
+- 1 edge to [[_COMMUNITY_WorldMap]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
 
 ## Top bridge nodes
+- [[icon()]] - degree 20, connects to 8 communities
+- [[uiicons.js]] - degree 11, connects to 6 communities
 - [[AchievementsView.js]] - degree 24, connects to 5 communities
-- [[achievements.js]] - degree 15, connects to 3 communities
-- [[achievementsHtml()]] - degree 7, connects to 3 communities
-- [[Achievements]] - degree 17, connects to 2 communities
-- [[ACHIEVEMENTS_1]] - degree 4, connects to 2 communities
+- [[achievementsHtml()]] - degree 7, connects to 2 communities
+- [[AchievementToast]] - degree 13, connects to 1 community

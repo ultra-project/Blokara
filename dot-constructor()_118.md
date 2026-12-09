@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "hash2D"
-location: "L102"
+community: "buildHeldItem"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/buildHeldItem
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `calls` [EXTRACTED]
-- [[Structures]] - `calls` [EXTRACTED]
-- [[TerrainGenerator]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

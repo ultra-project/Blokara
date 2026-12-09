@@ -1,23 +1,18 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "World"
-location: "L264"
+community: ".update"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/update
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_40]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/update

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-alloc()]] - `calls` [INFERRED]
 - [[dot-set()_6]] - `calls` [INFERRED]
-- [[grain()_1]] - `calls` [EXTRACTED]
+- [[grain()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()_3]] - `calls` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]

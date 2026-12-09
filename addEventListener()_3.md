@@ -1,17 +1,17 @@
 ---
-source_file: "tests/hitbox.test.js"
+source_file: "tests/elytres.test.js"
 type: "code"
-community: "blocks.js"
-location: "L5"
+community: "crafting.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/craftingjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[hitbox.test.js]] - `contains` [EXTRACTED]
+- [[elytres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

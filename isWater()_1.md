@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/blocs.js"
+source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L29"
+community: "merveilles.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/merveillesjs
 ---
 
 # isWater()
 
 ## Connections
-- [[blocs.js]] - `contains` [EXTRACTED]
-- [[def()_2]] - `calls` [EXTRACTED]
-- [[touchesWater()]] - `calls` [EXTRACTED]
+- [[hydrateTick()]] - `calls` [EXTRACTED]
+- [[keyOf()_2]] - `calls` [EXTRACTED]
+- [[merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

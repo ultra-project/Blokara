@@ -35,26 +35,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_getItem]]
+- 13 edges to [[_COMMUNITY_crafting.js]]
 - 9 edges to [[_COMMUNITY_InventoryScreen]]
 - 8 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 4 edges to [[_COMMUNITY_t]]
-- 3 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 6 edges to [[_COMMUNITY_elise-defis.test.js]]
+- 6 edges to [[_COMMUNITY_events.js]]
+- 4 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_BookScreen]]
 - 2 edges to [[_COMMUNITY_ItemEntity.js]]
 - 2 edges to [[_COMMUNITY_Hud.js]]
-- 2 edges to [[_COMMUNITY_categories.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_spritePixels]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_bannerPatterns.js]]
+- 1 edge to [[_COMMUNITY_stations.js]]
 - 1 edge to [[_COMMUNITY_dot-damage]]
-- 1 edge to [[_COMMUNITY_iconURL]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
 - 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
 - [[sacs-livres.test.js]] - degree 39, connects to 12 communities
+- [[sacs.js]] - degree 18, connects to 6 communities
 - [[slotInner()]] - degree 10, connects to 6 communities
-- [[sacs.js]] - degree 18, connects to 3 communities
+- [[livres.js]] - degree 13, connects to 4 communities
 - [[isBundle()]] - degree 9, connects to 3 communities
-- [[livres.js]] - degree 13, connects to 2 communities

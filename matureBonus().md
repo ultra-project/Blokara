@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dropsOf()]] - `calls` [EXTRACTED]
 - [[isMature()]] - `calls` [EXTRACTED]
-- [[rollTable()]] - `calls` [EXTRACTED]
+- [[rollTable()_1]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 

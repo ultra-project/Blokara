@@ -1,13 +1,16 @@
 ---
 type: community
-members: 23
+members: 42
 ---
 
 # InventoryScreen.js
 
-**Members:** 23 nodes
+**Members:** 42 nodes
 
 ## Members
+- [[dot-renderBeacon()]] - code - src/ui/InventoryScreen.js
+- [[ARMORED_SOURCES]] - code - src/player/armor.js
+- [[ARMOR_SLOTS]] - code - src/player/armor.js
 - [[CONTAINER_TITLES]] - code - src/ui/InventoryScreen.js
 - [[FUEL_BREWS]] - code - src/gameplay/potions.js
 - [[InventoryScreen.js]] - code - src/ui/InventoryScreen.js
@@ -15,22 +18,38 @@ members: 23
 - [[PAYMENTS]] - code - src/gameplay/balise.js
 - [[POWERS]] - code - src/gameplay/balise.js
 - [[POWER_PIX]] - code - src/ui/InventoryScreen.js
+- [[PULSE_SECONDS]] - code - src/gameplay/balise.js
+- [[PYRAMID_KEYS]] - code - src/gameplay/balise.js
+- [[SCAN_SECONDS]] - code - src/gameplay/balise.js
 - [[SCREEN_ICONS]] - code - src/ui/InventoryScreen.js
 - [[SECONDARY]] - code - src/gameplay/balise.js
 - [[SLOT_LABELS]] - code - src/player/armor.js
-- [[STATIONS]] - code - src/gameplay/stations.js
-- [[build()]] - code - src/ui/enchantFX.js
-- [[drawGlyph()]] - code - src/ui/enchantFX.js
-- [[enchantBurstUI()]] - code - src/ui/enchantFX.js
-- [[enchantFX.js]] - code - src/ui/enchantFX.js
-- [[offerRunes()]] - code - src/ui/enchantFX.js
+- [[TRACK_DISTANCE]] - code - src/gameplay/balise.js
+- [[WHITE_2]] - code - src/gameplay/balise.js
+- [[armor.js]] - code - src/player/armor.js
+- [[balise.js]] - code - src/gameplay/balise.js
+- [[beaconEffects()]] - code - src/gameplay/balise.js
+- [[beaconPyramid()]] - code - src/ui/InventoryScreen.js
+- [[beaconRange()]] - code - src/gameplay/balise.js
+- [[beamColor()]] - code - src/gameplay/balise.js
+- [[beamPath()]] - code - src/gameplay/balise.js
+- [[chooseBeaconPowers()]] - code - src/gameplay/balise.js
+- [[effectSeconds()]] - code - src/gameplay/balise.js
+- [[fitsSlot()]] - code - src/player/armor.js
+- [[inRange()]] - code - src/gameplay/balise.js
+- [[itemsInCategory()]] - code - src/items/categories.js
+- [[keyOf()_1]] - code - src/gameplay/balise.js
+- [[letsBeamThrough()]] - code - src/gameplay/balise.js
 - [[powerButton()]] - code - src/ui/InventoryScreen.js
 - [[powerSvg()]] - code - src/ui/InventoryScreen.js
-- [[rng()_5]] - code - src/ui/enchantFX.js
-- [[runeSheetURL()]] - code - src/ui/enchantFX.js
-- [[sameExtra()]] - code - src/items/items.js
-- [[stackExtra()]] - code - src/items/items.js
-- [[stackSig()]] - code - src/ui/InventoryScreen.js
+- [[powersFor()]] - code - src/gameplay/balise.js
+- [[pulseBeacon()]] - code - src/gameplay/balise.js
+- [[pyramidLevel()]] - code - src/gameplay/balise.js
+- [[refreshBeacon()]] - code - src/gameplay/balise.js
+- [[tickBeacons()]] - code - src/gameplay/balise.js
+- [[tintOf()]] - code - src/gameplay/balise.js
+- [[tracked]] - code - src/gameplay/balise.js
+- [[validChoice()]] - code - src/gameplay/balise.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,42 +59,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_InventoryScreen]]
-- 10 edges to [[_COMMUNITY_enchanting.js]]
-- 9 edges to [[_COMMUNITY_balise.js]]
+- 23 edges to [[_COMMUNITY_Player.js]]
+- 19 edges to [[_COMMUNITY_InventoryScreen]]
+- 15 edges to [[_COMMUNITY_stations.js]]
+- 13 edges to [[_COMMUNITY_crafting.js]]
+- 12 edges to [[_COMMUNITY_getItem]]
 - 8 edges to [[_COMMUNITY_sacs-livres.test.js]]
-- 8 edges to [[_COMMUNITY_itemName]]
-- 7 edges to [[_COMMUNITY_getItem]]
-- 6 edges to [[_COMMUNITY_Player.js]]
-- 5 edges to [[_COMMUNITY_voltite-machines.js]]
-- 5 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 4 edges to [[_COMMUNITY_categories.js]]
-- 3 edges to [[_COMMUNITY_iconURL]]
-- 3 edges to [[_COMMUNITY_AchievementsView.js]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 6 edges to [[_COMMUNITY_events.js]]
+- 5 edges to [[_COMMUNITY_AchievementsView.js]]
+- 4 edges to [[_COMMUNITY_armorModel.js]]
+- 3 edges to [[_COMMUNITY_enchantFX.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_t]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 2 edges to [[_COMMUNITY_ItemPreview.js]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_armorModel.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_Menus.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_dot-damage]]
-- 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_dynamite.test.js]]
-- 1 edge to [[_COMMUNITY_ItemEntity.js]]
+- 2 edges to [[_COMMUNITY_buildHeldItem]]
+- 2 edges to [[_COMMUNITY_commands.js]]
+- 2 edges to [[_COMMUNITY_beaconBeams.js]]
+- 1 edge to [[_COMMUNITY_frame]]
 - 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_commands.js]]
-- 1 edge to [[_COMMUNITY_TradeScreen.js]]
 - 1 edge to [[_COMMUNITY_EFFECT_INFO]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_Options.js]]
 - 1 edge to [[_COMMUNITY_Hud.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[InventoryScreen.js]] - degree 108, connects to 27 communities
-- [[stackExtra()]] - degree 13, connects to 8 communities
-- [[sameExtra()]] - degree 4, connects to 2 communities
-- [[powerButton()]] - degree 4, connects to 2 communities
-- [[enchantBurstUI()]] - degree 4, connects to 1 community
+- [[InventoryScreen.js]] - degree 108, connects to 20 communities
+- [[balise.js]] - degree 40, connects to 8 communities
+- [[armor.js]] - degree 14, connects to 6 communities
+- [[tickBeacons()]] - degree 8, connects to 3 communities
+- [[itemsInCategory()]] - degree 6, connects to 3 communities

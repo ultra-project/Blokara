@@ -8,7 +8,7 @@ members: 105
 **Members:** 105 nodes
 
 ## Members
-- [[ACTIONS]] - code - src/audio/synth.js
+- [[ACTIONS_1]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
@@ -32,6 +32,7 @@ members: 105
 - [[bundleSound()]] - code - src/audio/synth.js
 - [[chestOpenSound()]] - code - src/audio/synth.js
 - [[chestSlamSound()]] - code - src/audio/synth.js
+- [[clickSound()]] - code - src/audio/synth.js
 - [[cloudBirthSound()]] - code - src/audio/synth.js
 - [[cloudCooSound()]] - code - src/audio/synth.js
 - [[compostFillSound()]] - code - src/audio/synth.js
@@ -41,7 +42,6 @@ members: 105
 - [[cureBeatSound()]] - code - src/audio/synth.js
 - [[curedSound()]] - code - src/audio/synth.js
 - [[dashSound()]] - code - src/audio/synth.js
-- [[deathSound()]] - code - src/audio/synth.js
 - [[disenchantSound()]] - code - src/audio/synth.js
 - [[eatSound()]] - code - src/audio/synth.js
 - [[elytraSound()]] - code - src/audio/synth.js
@@ -56,7 +56,7 @@ members: 105
 - [[glassSound()]] - code - src/audio/synth.js
 - [[golemBuildSound()]] - code - src/audio/synth.js
 - [[golemClankSound()]] - code - src/audio/synth.js
-- [[grain()_2]] - code - src/audio/synth.js
+- [[grain()_1]] - code - src/audio/synth.js
 - [[gurgleSound()]] - code - src/audio/synth.js
 - [[harnessSound()]] - code - src/audio/synth.js
 - [[hornSound()]] - code - src/audio/synth.js
@@ -126,9 +126,9 @@ SORT file.name ASC
 - 132 edges to [[_COMMUNITY_rand]]
 - 21 edges to [[_COMMUNITY_portalOpening.js]]
 - 7 edges to [[_COMMUNITY_weatherSounds.js]]
+- 2 edges to [[_COMMUNITY_initAudioAndParticles]]
 - 2 edges to [[_COMMUNITY_music.js]]
 - 2 edges to [[_COMMUNITY_audio.test.js]]
-- 1 edge to [[_COMMUNITY_initAudioAndParticles]]
 
 ## Top bridge nodes
 - [[synth.js]] - degree 160, connects to 6 communities

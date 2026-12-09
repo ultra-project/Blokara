@@ -1,21 +1,26 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "Mannequins"
-location: "L101"
+community: "ramp"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/ramp
 ---
 
 # mix()
 
 ## Connections
-- [[dot-sawdust()]] - `calls` [EXTRACTED]
-- [[dot-splinters()]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[mannequins.js]] - `contains` [EXTRACTED]
-- [[woodCanvas()]] - `calls` [EXTRACTED]
+- [[baleSide()]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[comb()]] - `calls` [EXTRACTED]
+- [[deadCoral()]] - `calls` [EXTRACTED]
+- [[hiveTop()]] - `calls` [EXTRACTED]
+- [[jelly()]] - `calls` [EXTRACTED]
+- [[marble()]] - `calls` [EXTRACTED]
+- [[nestFront()]] - `calls` [EXTRACTED]
+- [[ramp()]] - `calls` [EXTRACTED]
+- [[sponge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/ramp

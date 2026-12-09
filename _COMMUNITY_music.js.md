@@ -1,22 +1,22 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # music.js
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[FIRST_DELAY]] - code - src/audio/music.js
 - [[LENGTHS]] - code - src/audio/music.js
 - [[PAD_HARMONICS]] - code - src/audio/music.js
 - [[PIANO_HARMONICS]] - code - src/audio/music.js
-- [[SILENCE]] - code - src/audio/music.js
 - [[STEPS_5]] - code - src/audio/music.js
 - [[TRACK_HEARING]] - code - src/audio/music.js
 - [[bell()]] - code - src/audio/music.js
 - [[composePiece()]] - code - src/audio/music.js
+- [[createMusicBus()]] - code - src/audio/music.js
 - [[drone()]] - code - src/audio/music.js
 - [[encodeWav()]] - code - src/audio/offline.js
 - [[midiToFreq()]] - code - src/audio/music.js
@@ -28,7 +28,6 @@ members: 22
 - [[scaleLadder()]] - code - src/audio/music.js
 - [[scheduleEvent()]] - code - src/audio/music.js
 - [[seededRandom()]] - code - src/audio/music.js
-- [[setPannerPosition()]] - code - src/audio/music.js
 - [[wave()]] - code - src/audio/synth.js
 
 ## Live Query (requires Dataview plugin)
@@ -39,18 +38,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_initAudioAndParticles]]
-- 6 edges to [[_COMMUNITY_rand]]
-- 4 edges to [[_COMMUNITY_audio.test.js]]
-- 3 edges to [[_COMMUNITY_discFX.js]]
+- 7 edges to [[_COMMUNITY_rand]]
+- 5 edges to [[_COMMUNITY_initAudioAndParticles]]
+- 5 edges to [[_COMMUNITY_audio.test.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
 - 2 edges to [[_COMMUNITY_synth.js]]
 - 1 edge to [[_COMMUNITY_VolumeSettings]]
 - 1 edge to [[_COMMUNITY_weatherSounds.js]]
-- 1 edge to [[_COMMUNITY_AudioEngine]]
+- 1 edge to [[_COMMUNITY_AudioEngine.js]]
 
 ## Top bridge nodes
 - [[music.js]] - degree 27, connects to 5 communities
 - [[composePiece()]] - degree 9, connects to 4 communities
-- [[renderWav()]] - degree 7, connects to 4 communities
+- [[renderWav()]] - degree 7, connects to 3 communities
 - [[scheduleEvent()]] - degree 8, connects to 2 communities
 - [[wave()]] - degree 5, connects to 2 communities

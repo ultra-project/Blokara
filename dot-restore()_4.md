@@ -12,9 +12,9 @@ tags:
 # .restore()
 
 ## Connections
-- [[dot-add()]] - `calls` [INFERRED]
+- [[dot-add()_2]] - `calls` [INFERRED]
 - [[dot-respawn()]] - `calls` [EXTRACTED]
-- [[dot-restore()_6]] - `calls` [INFERRED]
+- [[dot-restore()_3]] - `calls` [INFERRED]
 - [[dot-restore()_2]] - `calls` [INFERRED]
 - [[dot-restore()_5]] - `calls` [INFERRED]
 - [[dot-spawnAt()]] - `calls` [EXTRACTED]

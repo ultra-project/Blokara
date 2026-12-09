@@ -1,18 +1,18 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "categories.js"
-location: "L18"
+community: "attelage.test.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/categoriesjs
+  - community/attelagetestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_1]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/categoriesjs
+#graphify/code #graphify/EXTRACTED #community/attelagetestjs
