@@ -4,7 +4,9 @@
 // Styles : src/ui/intro.css, chargé dans index.html pour que le fond soit là avant le script.
 import { buildCells, WaterSim, INTRO_TIMELINE, INTRO_DURATION } from './introWater.js';
 
-const LOGO_SRC = '/brand/logo.webp';
+// Chemin relatif (le jeu est publié dans un sous-dossier) : on reprend de préférence l'adresse du logo
+// de l'écran titre, déjà résolue par le navigateur.
+const LOGO_SRC = 'brand/logo.webp';
 const CELL = 8;          // pixels du logo source par case
 const PAD = { x: 10, top: 24, bottom: 12 }; // marge en cases autour du logo (pluie au-dessus, gerbe autour)
 const BAR_SQUARES = 16;
@@ -47,7 +49,7 @@ export class Intro {
 
     const img = new Image();
     img.decoding = 'async';
-    img.src = LOGO_SRC;
+    img.src = opts.logoTarget?.()?.currentSrc || opts.logoTarget?.()?.src || LOGO_SRC;
     img.decode().then(() => this.start(img), () => this.finish());
   }
 
