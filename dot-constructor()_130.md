@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "commands.js"
-location: "L5"
+community: "audio.test.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_10]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

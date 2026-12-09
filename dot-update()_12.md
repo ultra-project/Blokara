@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "surroundings.js"
-location: "L163"
+community: "stationAnimations.js"
+location: "L1219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/stationAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

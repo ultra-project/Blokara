@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blocks-behaviors.js]] - `indirect_call` [INFERRED]
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

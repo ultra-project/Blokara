@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "spritePixels"
-location: "L253"
+community: "blockTextures.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/blockTexturesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

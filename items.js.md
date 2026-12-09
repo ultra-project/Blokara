@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/getItem
 ---
 
 # items.js
@@ -29,6 +29,8 @@ tags:
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
+- [[bardes.js]] - `imports_from` [EXTRACTED]
+- [[bardes.test.js]] - `dynamic_import` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
 - [[bois.test.js]] - `imports_from` [EXTRACTED]
@@ -57,7 +59,7 @@ tags:
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `contains` [EXTRACTED]
+- [[getItem()]] - `contains` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
 - [[icones.test.js]] - `imports_from` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
@@ -100,4 +102,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/getItem

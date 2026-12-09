@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "music.js"
-location: "L366"
+community: "Blokara"
+location: "L987"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/Blokara
 ---
 
 # .stop()
 
 ## Connections
-- [[dot-play()_3]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[initAudioAndParticles()]] - `calls` [INFERRED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/Blokara

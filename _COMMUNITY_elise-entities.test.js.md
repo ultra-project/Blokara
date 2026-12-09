@@ -1,11 +1,11 @@
 ---
 type: community
-members: 89
+members: 96
 ---
 
 # elise-entities.test.js
 
-**Members:** 89 nodes
+**Members:** 96 nodes
 
 ## Members
 - [[dot-findMate()]] - code - src/entity/EntityManager.js
@@ -32,9 +32,11 @@ members: 89
 - [[HOSTILE_TYPES]] - code - src/entity/species.js
 - [[HYBRIDS]] - code - src/entity/species.js
 - [[LAND]] - code - tests/faune.test.js
+- [[LASER_CHARGE]] - code - src/entity/ai-illageois.js
 - [[LEGAL]] - code - tests/elise-entities.test.js
 - [[LOOT_1]] - code - src/entity/loot.js
 - [[LOT6B]] - code - tests/creatures-lot6.test.js
+- [[LOT6C]] - code - tests/creatures-lot6c.test.js
 - [[LOVE_TICKS]] - code - src/entity/species.js
 - [[MAGMA_SIZES]] - code - src/entity/species.js
 - [[MODEL_TYPES]] - code - src/entity/models.js
@@ -53,13 +55,14 @@ members: 89
 - [[TYPES_1]] - code - tests/dragons.test.js
 - [[VARIANTS]] - code - src/entity/species.js
 - [[WATER_1]] - code - tests/faune.test.js
-- [[addEventListener()_4]] - code - tests/spawn-eggs.test.js
+- [[addEventListener()_6]] - code - tests/player.test.js
 - [[animateModel()]] - code - src/entity/models.js
 - [[buildModel()]] - code - src/entity/models.js
 - [[canMate()]] - code - src/entity/species.js
 - [[climateOf()]] - code - src/entity/species.js
 - [[creatures-inventees.test.js]] - code - tests/creatures-inventees.test.js
 - [[creatures-lot6.test.js]] - code - tests/creatures-lot6.test.js
+- [[creatures-lot6c.test.js]] - code - tests/creatures-lot6c.test.js
 - [[disposeModel()]] - code - src/entity/models.js
 - [[dragons.test.js]] - code - tests/dragons.test.js
 - [[eggKey()]] - code - src/items/spawnEggs.js
@@ -70,32 +73,36 @@ members: 89
 - [[listen()_2]] - code - tests/elise-entities.test.js
 - [[listen()_3]] - code - tests/nether-entities.test.js
 - [[loot.js]] - code - src/entity/loot.js
-- [[makeManager()_7]] - code - tests/creatures-inventees.test.js
-- [[makeManager()_8]] - code - tests/dragons.test.js
-- [[makeManager()_9]] - code - tests/elise-entities.test.js
-- [[makeManager()_10]] - code - tests/nether-entities.test.js
-- [[makeManager()_11]] - code - tests/spawn-eggs.test.js
-- [[makeWorld()_16]] - code - tests/creatures-inventees.test.js
-- [[makeWorld()_17]] - code - tests/dragons.test.js
-- [[makeWorld()_18]] - code - tests/elise-entities.test.js
-- [[makeWorld()_19]] - code - tests/nether-entities.test.js
-- [[makeWorld()_20]] - code - tests/spawn-eggs.test.js
+- [[makeManager()_9]] - code - tests/creatures-inventees.test.js
+- [[makeManager()_10]] - code - tests/dragons.test.js
+- [[makeManager()_11]] - code - tests/elise-entities.test.js
+- [[makeManager()_12]] - code - tests/nether-entities.test.js
+- [[makePlayer()_3]] - code - tests/player.test.js
+- [[makeWorld()_17]] - code - tests/creatures-inventees.test.js
+- [[makeWorld()_18]] - code - tests/dragons.test.js
+- [[makeWorld()_19]] - code - tests/elise-entities.test.js
+- [[makeWorld()_20]] - code - tests/nether-entities.test.js
 - [[nether-entities.test.js]] - code - tests/nether-entities.test.js
 - [[pairKey()]] - code - src/entity/species.js
 - [[parts()]] - code - tests/creatures-lot6c.test.js
 - [[pickVariant()]] - code - src/entity/species.js
+- [[platform()_1]] - code - tests/player.test.js
+- [[player.test.js]] - code - tests/player.test.js
+- [[renderSkulls()]] - code - src/gameplay/merveilles.js
+- [[rollBarter()]] - code - src/entity/loot.js
+- [[rollCounsel()]] - code - src/entity/loot.js
 - [[rollLoot()]] - code - src/entity/loot.js
+- [[rollVerdict()]] - code - src/entity/loot.js
 - [[run()_12]] - code - tests/creatures-inventees.test.js
-- [[seeded()_5]] - code - tests/creatures-inventees.test.js
-- [[seeded()_6]] - code - tests/dragons.test.js
-- [[seeded()_7]] - code - tests/elise-entities.test.js
-- [[seeded()_8]] - code - tests/nether-entities.test.js
+- [[seeded()_3]] - code - tests/creatures-inventees.test.js
+- [[seeded()_4]] - code - tests/dragons.test.js
+- [[seeded()_5]] - code - tests/elise-entities.test.js
+- [[seeded()_6]] - code - tests/nether-entities.test.js
 - [[shapes()]] - code - tests/creatures-lot6.test.js
-- [[spawn-eggs.test.js]] - code - tests/spawn-eggs.test.js
 - [[spawnEggItems()]] - code - src/items/spawnEggs.js
 - [[spawnEggs.js]] - code - src/items/spawnEggs.js
 - [[species.js]] - code - src/entity/species.js
-- [[wearsGold()]] - code - src/entity/species.js
+- [[speed()]] - code - tests/player.test.js
 - [[woolItem()]] - code - src/entity/species.js
 
 ## Live Query (requires Dataview plugin)
@@ -106,43 +113,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 64 edges to [[_COMMUNITY_EntityManager.js]]
-- 56 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 28 edges to [[_COMMUNITY_events.js]]
+- 62 edges to [[_COMMUNITY_EntityManager.js]]
+- 56 edges to [[_COMMUNITY_blocks.js]]
+- 31 edges to [[_COMMUNITY_crafting.js]]
 - 27 edges to [[_COMMUNITY_getItem]]
-- 27 edges to [[_COMMUNITY_EntityManager]]
-- 17 edges to [[_COMMUNITY_creatures-lot6c.test.js]]
-- 14 edges to [[_COMMUNITY_buildHeldItem]]
-- 11 edges to [[_COMMUNITY_Mob.js]]
-- 11 edges to [[_COMMUNITY_creatures-lot6d.test.js]]
-- 11 edges to [[_COMMUNITY_models.js]]
-- 11 edges to [[_COMMUNITY_crafting.js]]
-- 10 edges to [[_COMMUNITY_nature.test.js]]
+- 24 edges to [[_COMMUNITY_EntityManager]]
+- 21 edges to [[_COMMUNITY_three]]
+- 16 edges to [[_COMMUNITY_merveilles.js]]
+- 16 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 13 edges to [[_COMMUNITY_models.js]]
+- 10 edges to [[_COMMUNITY_events.js]]
+- 9 edges to [[_COMMUNITY_Mob]]
+- 9 edges to [[_COMMUNITY_morts-vivants.js]]
+- 9 edges to [[_COMMUNITY_creatures-lot6d.test.js]]
+- 8 edges to [[_COMMUNITY_illageois.js]]
+- 7 edges to [[_COMMUNITY_Mob.js]]
+- 7 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 6 edges to [[_COMMUNITY_Fireball]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_potions.js]]
-- 4 edges to [[_COMMUNITY_commerce.js]]
-- 3 edges to [[_COMMUNITY_Vehicle.js]]
-- 3 edges to [[_COMMUNITY_Mob]]
-- 3 edges to [[_COMMUNITY_armorModel.js]]
-- 3 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 4 edges to [[_COMMUNITY_Vehicle.js]]
 - 2 edges to [[_COMMUNITY_PlayerView]]
 - 2 edges to [[_COMMUNITY_PlayerView.js]]
+- 2 edges to [[_COMMUNITY_audio.test.js]]
+- 2 edges to [[_COMMUNITY_harness.js]]
 - 2 edges to [[_COMMUNITY_AchievementsView.js]]
 - 1 edge to [[_COMMUNITY_mix]]
 - 1 edge to [[_COMMUNITY_Atlas]]
-- 1 edge to [[_COMMUNITY_dot-think]]
+- 1 edge to [[_COMMUNITY_portal.js]]
 - 1 edge to [[_COMMUNITY_treeFall.js]]
-- 1 edge to [[_COMMUNITY_harness.js]]
+- 1 edge to [[_COMMUNITY_portalOpening.js]]
 - 1 edge to [[_COMMUNITY_elise-ville.test.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
-- 1 edge to [[_COMMUNITY_enchanting.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_commerce.js]]
 
 ## Top bridge nodes
-- [[buildModel()]] - degree 38, connects to 17 communities
-- [[disposeModel()]] - degree 30, connects to 15 communities
-- [[creatures-lot6.test.js]] - degree 50, connects to 14 communities
-- [[animateModel()]] - degree 27, connects to 14 communities
-- [[elise-entities.test.js]] - degree 56, connects to 10 communities
+- [[creatures-lot6.test.js]] - degree 50, connects to 15 communities
+- [[buildModel()]] - degree 38, connects to 15 communities
+- [[animateModel()]] - degree 27, connects to 13 communities
+- [[creatures-lot6c.test.js]] - degree 46, connects to 12 communities
+- [[disposeModel()]] - degree 30, connects to 12 communities

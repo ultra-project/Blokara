@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "Vehicle.js"
-location: "L65"
+community: "attelage.test.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/attelagetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/attelagetestjs

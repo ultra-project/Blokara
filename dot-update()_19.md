@@ -1,18 +1,21 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Player"
-location: "L284"
+community: "Vehicle.js"
+location: "L170"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Player
+  - graphify/INFERRED
+  - community/Vehiclejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_38]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/INFERRED #community/Vehiclejs

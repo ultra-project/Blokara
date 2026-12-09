@@ -2,7 +2,7 @@
 source_file: "src/entity/harness.js"
 type: "code"
 community: "harness.js"
-location: "L101"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # buildSaddle()
 
 ## Connections
-- [[box()]] - `calls` [EXTRACTED]
+- [[box()_1]] - `calls` [EXTRACTED]
 - [[harness.js]] - `contains` [EXTRACTED]
 - [[syncGear()]] - `calls` [EXTRACTED]
 

@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "Goal"
-location: "L606"
+community: "Throwables"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/Throwables
 ---
 
 # .constructor()
 
 ## Connections
-- [[FlyGoal]] - `method` [EXTRACTED]
+- [[dot-launchRocket()]] - `calls` [EXTRACTED]
+- [[dot-throwPotion()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/Throwables

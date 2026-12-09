@@ -1,17 +1,17 @@
 ---
-source_file: "tests/player.test.js"
+source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "armorModel.js"
+community: "survie.test.js"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/survietestjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[player.test.js]] - `contains` [EXTRACTED]
+- [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

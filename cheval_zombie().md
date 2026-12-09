@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[cheval()]] - `calls` [EXTRACTED]
-- [[lum()_1]] - `calls` [EXTRACTED]
+- [[lum()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[retintAll()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]

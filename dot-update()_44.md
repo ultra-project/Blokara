@@ -1,21 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "EntityManager"
-location: "L170"
+community: "blockTextures.js"
+location: "L110"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/EntityManager
+  - graphify/EXTRACTED
+  - community/blockTexturesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_8]] - `calls` [INFERRED]
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-tick()_52]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

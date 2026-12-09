@@ -1,38 +1,41 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # fire.js
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 ## Members
 - [[AGES]] - code - src/gameplay/fire.js
-- [[BURN]] - code - src/world/flammability.js
-- [[CATCH]] - code - src/world/flammability.js
+- [[AMETHYST_STAGES]] - code - src/gameplay/vegetation.js
+- [[BUD_CHANCE]] - code - src/gameplay/vegetation.js
 - [[ETERNAL]] - code - src/gameplay/fire.js
-- [[EXTRA]] - code - src/world/flammability.js
 - [[FIRE_MAX_AGE]] - code - src/gameplay/fire.js
 - [[FIRE_TICK]] - code - src/gameplay/fire.js
-- [[N6_3]] - code - src/gameplay/fire.js
+- [[N6_2]] - code - src/gameplay/fire.js
+- [[OPPOSITE_1]] - code - src/world/mesher.js
 - [[agesOf()]] - code - src/gameplay/fire.js
+- [[box()_2]] - code - src/gameplay/vegetation.js
+- [[boxes()]] - code - src/gameplay/vegetation.js
 - [[catchAt()]] - code - src/gameplay/fire.js
-- [[consume()_4]] - code - src/gameplay/fire.js
-- [[def()_8]] - code - src/gameplay/fire.js
+- [[consume()_2]] - code - src/gameplay/fire.js
+- [[def()_4]] - code - src/gameplay/fire.js
+- [[def()_5]] - code - src/gameplay/vegetation.js
 - [[fire.js]] - code - src/gameplay/fire.js
 - [[fireAge()]] - code - src/gameplay/fire.js
 - [[fireTick()]] - code - src/gameplay/fire.js
-- [[flammability.js]] - code - src/world/flammability.js
-- [[flammabilityOf()]] - code - src/world/flammability.js
-- [[ignite()]] - code - src/gameplay/voltite.js
-- [[isFlammable()]] - code - src/world/flammability.js
-- [[isWater()_3]] - code - src/gameplay/fire.js
+- [[gameplayvegetation.js]] - code - src/gameplay/vegetation.js
+- [[isNight()]] - code - src/gameplay/vegetation.js
+- [[isRainingAt()]] - code - src/gameplay/weather.js
+- [[isWater()_2]] - code - src/gameplay/fire.js
 - [[lavaTick()]] - code - src/gameplay/fire.js
 - [[neighbourCatch()]] - code - src/world/flammability.js
+- [[one()_2]] - code - src/gameplay/vegetation.js
 - [[posKey()_3]] - code - src/gameplay/fire.js
 - [[putOut()]] - code - src/gameplay/fire.js
-- [[registerTickOnSet()]] - code - src/world/behaviors.js
+- [[registerPlacement()]] - code - src/world/behaviors.js
 - [[setAge()]] - code - src/gameplay/fire.js
 
 ## Live Query (requires Dataview plugin)
@@ -43,24 +46,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_blocks.js]]
-- 7 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 19 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 7 edges to [[_COMMUNITY_mesher.js]]
+- 7 edges to [[_COMMUNITY_events.js]]
+- 6 edges to [[_COMMUNITY_mobilier.js]]
+- 4 edges to [[_COMMUNITY_behaviors.js]]
+- 4 edges to [[_COMMUNITY_Weather.js]]
 - 4 edges to [[_COMMUNITY_voltite.js]]
-- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 3 edges to [[_COMMUNITY_fonctionnels.js]]
-- 3 edges to [[_COMMUNITY_behaviors.js]]
-- 3 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_voltite-machines.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_trident.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_blocs.test.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_Weather]]
+- 3 edges to [[_COMMUNITY_trident.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_blocs.js]]
+- 2 edges to [[_COMMUNITY_fonctionnels.js]]
+- 1 edge to [[_COMMUNITY_rampes.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_voltite-machines.js]]
 
 ## Top bridge nodes
-- [[fire.js]] - degree 43, connects to 13 communities
-- [[flammability.js]] - degree 13, connects to 4 communities
-- [[ignite()]] - degree 8, connects to 4 communities
-- [[fireTick()]] - degree 12, connects to 3 communities
-- [[neighbourCatch()]] - degree 7, connects to 2 communities
+- [[fire.js]] - degree 43, connects to 10 communities
+- [[registerPlacement()]] - degree 11, connects to 9 communities
+- [[gameplayvegetation.js]] - degree 29, connects to 8 communities
+- [[OPPOSITE_1]] - degree 6, connects to 4 communities
+- [[neighbourCatch()]] - degree 7, connects to 3 communities

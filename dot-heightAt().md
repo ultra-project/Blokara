@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "Weather"
+community: "Weather.js"
 location: "L487"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/Weatherjs
 ---
 
 # .heightAt()
@@ -15,7 +15,7 @@ tags:
 - [[dot-measureOpen()]] - `calls` [EXTRACTED]
 - [[dot-splash()_2]] - `calls` [EXTRACTED]
 - [[dot-strike()]] - `calls` [EXTRACTED]
-- [[dot-update()_22]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
 - [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

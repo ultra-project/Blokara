@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "particles.js"
-location: "L216"
+community: "Mob.js"
+location: "L473"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[RangedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

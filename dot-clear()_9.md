@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "explosionFX.js"
-location: "L334"
+community: "fishing.js"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/fishingjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_8]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

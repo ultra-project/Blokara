@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "Mob.js"
-location: "L16"
+community: "Vehicle.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

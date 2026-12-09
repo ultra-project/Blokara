@@ -1,18 +1,17 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # WorkerPool
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
 - [[dot-averageGenMs()]] - code - src/world/WorkerPool.js
 - [[dot-averageLightMs()]] - code - src/world/WorkerPool.js
 - [[dot-busy()]] - code - src/world/WorkerPool.js
-- [[dot-constructor()_33]] - code - src/world/WorkerPool.js
-- [[dot-constructor()_34]] - code - src/world/World.js
+- [[dot-constructor()_59]] - code - src/world/WorkerPool.js
 - [[dot-onResult()]] - code - src/world/WorkerPool.js
 - [[dot-pump()]] - code - src/world/WorkerPool.js
 - [[dot-run()]] - code - src/world/WorkerPool.js
@@ -27,15 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_World]]
-- 1 edge to [[_COMMUNITY_LightEngine]]
-- 1 edge to [[_COMMUNITY_Simulation]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_blockTextures.js]]
-- 1 edge to [[_COMMUNITY_Chunk]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[dot-constructor()_34]] - degree 9, connects to 7 communities
 - [[WorkerPool]] - degree 10, connects to 1 community
 - [[WorkerPool.js]] - degree 2, connects to 1 community

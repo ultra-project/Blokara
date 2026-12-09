@@ -1,23 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "tests/carrieres.test.js"
 type: "code"
-community: "blockTextures.js"
-location: "L79"
+community: "TerrainGenerator.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/TerrainGeneratorjs
 ---
 
 # nearest()
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[crystalline()]] - `calls` [EXTRACTED]
-- [[facets()]] - `calls` [EXTRACTED]
-- [[nuggets()]] - `calls` [EXTRACTED]
-- [[reefStone()]] - `calls` [EXTRACTED]
-- [[torus()]] - `calls` [EXTRACTED]
-- [[wrapV()]] - `calls` [EXTRACTED]
+- [[carrieres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

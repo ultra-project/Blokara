@@ -1,22 +1,18 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "keybinds.js"
-location: "L81"
+community: "fishing.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/fishingjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-read()]] - `calls` [EXTRACTED]
-- [[dot-render()_7]] - `calls` [EXTRACTED]
-- [[dot-skip()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
-- [[createRoot()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

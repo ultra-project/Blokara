@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "blockIndex"
-location: "L68"
+community: "Mob.js"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherGenerator]] - `method` [EXTRACTED]
-- [[NetherStructures]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[BreedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Mobjs

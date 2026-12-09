@@ -1,12 +1,12 @@
 ---
 source_file: "tests/transport.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # ESSENCES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

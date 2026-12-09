@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 location: "L1778"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # iconBoxes()
@@ -20,4 +20,4 @@ tags:
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

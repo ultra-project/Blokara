@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "tests/carrieres.test.js"
 type: "code"
-community: "mannequins.js"
-location: "L39"
+community: "TerrainGenerator.js"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/TerrainGeneratorjs
 ---
 
 # hash()
 
 ## Connections
-- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[carrieres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

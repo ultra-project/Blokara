@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Goal"
+community: "Mob.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/Mobjs
 ---
 
 # Goal
 
 ## Connections
-- [[dot-canContinue()_10]] - `method` [EXTRACTED]
-- [[dot-canStart()_11]] - `method` [EXTRACTED]
-- [[dot-constructor()_50]] - `method` [EXTRACTED]
-- [[dot-start()_11]] - `method` [EXTRACTED]
-- [[dot-stop()_11]] - `method` [EXTRACTED]
-- [[dot-tick()_15]] - `method` [EXTRACTED]
+- [[dot-canContinue()_4]] - `method` [EXTRACTED]
+- [[dot-canStart()_7]] - `method` [EXTRACTED]
+- [[dot-constructor()_8]] - `method` [EXTRACTED]
+- [[dot-start()_7]] - `method` [EXTRACTED]
+- [[dot-stop()_8]] - `method` [EXTRACTED]
+- [[dot-tick()_7]] - `method` [EXTRACTED]
 - [[AvoidPlayerGoal]] - `inherits` [EXTRACTED]
 - [[BarterGoal]] - `inherits` [EXTRACTED]
 - [[BossGoal]] - `inherits` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

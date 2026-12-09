@@ -1,21 +1,25 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "WorldMap"
-location: "L215"
+community: "Weather.js"
+location: "L643"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldMap
+  - community/Weatherjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drawBase()]] - `calls` [EXTRACTED]
-- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
-- [[dot-resize()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[screenToWorld()]] - `calls` [EXTRACTED]
+- [[dot-applyAtmosphere()]] - `calls` [EXTRACTED]
+- [[dot-heightAt()]] - `calls` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[dot-measureOpen()]] - `calls` [EXTRACTED]
+- [[dot-precipAt()]] - `calls` [EXTRACTED]
+- [[dot-splash()_2]] - `calls` [EXTRACTED]
+- [[dot-updateHeights()]] - `calls` [EXTRACTED]
+- [[dot-updatePrecip()]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldMap
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

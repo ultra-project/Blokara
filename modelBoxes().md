@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # modelBoxes()
@@ -16,11 +16,11 @@ tags:
 - [[balise.test.js]] - `imports` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 - [[boite-clapet.test.js]] - `imports` [EXTRACTED]
-- [[boxes()]] - `calls` [EXTRACTED]
 - [[boxes()_1]] - `calls` [EXTRACTED]
+- [[boxes()]] - `calls` [EXTRACTED]
 - [[boxesOf()_2]] - `calls` [EXTRACTED]
-- [[boxesOf()]] - `calls` [EXTRACTED]
 - [[boxesOf()_1]] - `calls` [EXTRACTED]
+- [[boxesOf()]] - `calls` [EXTRACTED]
 - [[chestBox()]] - `calls` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

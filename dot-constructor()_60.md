@@ -1,22 +1,17 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Weather"
-location: "L329"
+community: "EatGrassGoal"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/EatGrassGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onStrike()]] - `calls` [INFERRED]
-- [[dot-strike()]] - `calls` [EXTRACTED]
-- [[Bolt]] - `calls` [EXTRACTED]
-- [[Weather]] - `method` [EXTRACTED]
-- [[WeatherState]] - `calls` [EXTRACTED]
-- [[createPrecipLayer()]] - `calls` [EXTRACTED]
+- [[EatGrassGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/EatGrassGoal

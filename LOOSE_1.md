@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/world/structures/nether/common.js"
 type: "code"
-community: "withState"
-location: "L12"
+community: "citadelle.js"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/citadellejs
 ---
 
 # LOOSE
 
 ## Connections
-- [[pyramid.js]] - `imports` [EXTRACTED]
-- [[structurescommon.js]] - `contains` [EXTRACTED]
+- [[nethercommon.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/citadellejs

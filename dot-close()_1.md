@@ -1,20 +1,20 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "TradeScreen.js"
-location: "L142"
+community: "BookScreen"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TradeScreenjs
+  - community/BookScreen
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_26]] - `calls` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
 - [[dot-onClose()_1]] - `calls` [EXTRACTED]
-- [[dot-trade()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TradeScreenjs
+#graphify/code #graphify/EXTRACTED #community/BookScreen

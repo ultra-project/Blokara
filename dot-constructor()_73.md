@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "portalOpening.js"
-location: "L177"
+community: "PlayerView.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

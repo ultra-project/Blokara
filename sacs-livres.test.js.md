@@ -1,12 +1,12 @@
 ---
 source_file: "tests/sacs-livres.test.js"
 type: "code"
-community: "sacs-livres.test.js"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sacs-livrestestjs
+  - community/InventoryScreenjs
 ---
 
 # sacs-livres.test.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BOOK_PAGES]] - `imports` [EXTRACTED]
 - [[BUNDLE_CAPACITY]] - `imports` [EXTRACTED]
-- [[COLORS]] - `contains` [EXTRACTED]
+- [[COLORS_3]] - `contains` [EXTRACTED]
 - [[Inventory]] - `imports` [EXTRACTED]
 - [[Inventory.js]] - `imports_from` [EXTRACTED]
 - [[ItemEntity]] - `imports` [EXTRACTED]
@@ -30,8 +30,8 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
-- [[insertInto()]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
+- [[insertInto()_1]] - `imports` [EXTRACTED]
 - [[isBundle()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
@@ -52,4 +52,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[weightOf()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

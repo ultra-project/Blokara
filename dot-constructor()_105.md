@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "introWater.js"
-location: "L89"
+community: "workbenchAnimations.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/workbenchAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[rng()_4]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

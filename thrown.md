@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/trident.js"
 type: "code"
-community: "FLAG"
+community: "particles.js"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/particlesjs
 ---
 
 # thrown
@@ -16,4 +16,4 @@ tags:
 - [[trident.js]] - `contains` [EXTRACTED]
 - [[weaponFX.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/particlesjs

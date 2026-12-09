@@ -1,18 +1,17 @@
 ---
-source_file: "tests/player.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "armorModel.js"
-location: "L10"
+community: "getItem"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/getItem
 ---
 
 # makePlayer()
 
 ## Connections
-- [[platform()]] - `calls` [EXTRACTED]
-- [[player.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/getItem

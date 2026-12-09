@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "blockIndex"
+community: "TerrainGenerator.js"
 location: "L504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/TerrainGeneratorjs
 ---
 
 # .placeRocks()
 
 ## Connections
 - [[dot-blob()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

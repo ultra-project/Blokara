@@ -33,6 +33,7 @@ tags:
 - [[attelage.test.js]] - `imports` [EXTRACTED]
 - [[balise.js]] - `imports` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
+- [[bardes.js]] - `imports` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]

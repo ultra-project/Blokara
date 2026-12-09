@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "Weather"
+community: "Weather.js"
 location: "L554"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/Weatherjs
 ---
 
 # .strike()
 
 ## Connections
 - [[dot-columnTop()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_60]] - `calls` [EXTRACTED]
+- [[dot-constructor()_72]] - `calls` [EXTRACTED]
 - [[dot-heightAt()]] - `calls` [EXTRACTED]
 - [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

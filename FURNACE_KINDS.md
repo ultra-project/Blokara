@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "InventoryScreen.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/InventoryScreenjs
 ---
 
 # FURNACE_KINDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

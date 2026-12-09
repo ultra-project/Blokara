@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mobilier.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "behaviors.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/behaviorsjs
 ---
 
 # use()
@@ -16,4 +16,4 @@ tags:
 - [[mobilier.test.js]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

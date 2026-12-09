@@ -1,20 +1,17 @@
 ---
-source_file: "tests/enchantFX.test.js"
+source_file: "tests/bardes.test.js"
 type: "code"
-community: "enchantFX.test.js"
-location: "L18"
+community: "survie.test.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantFXtestjs
+  - community/survietestjs
 ---
 
 # setup()
 
 ## Connections
-- [[EnchantTables]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `calls` [EXTRACTED]
-- [[enchantFX.test.js]] - `contains` [EXTRACTED]
-- [[fakeWorld()_1]] - `calls` [EXTRACTED]
+- [[bardes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

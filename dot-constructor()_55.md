@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "GoHomeGoal"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/GoHomeGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[GoHomeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/GoHomeGoal

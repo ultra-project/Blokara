@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".hurt"
+community: "Mob"
 location: "L661"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hurt
+  - community/Mob
 ---
 
 # .arrowHitMob()
@@ -15,4 +15,4 @@ tags:
 - [[dot-hurt()]] - `calls` [INFERRED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hurt
+#graphify/code #graphify/EXTRACTED #community/Mob

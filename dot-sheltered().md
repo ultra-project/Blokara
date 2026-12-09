@@ -12,7 +12,7 @@ tags:
 # .sheltered()
 
 ## Connections
-- [[dot-canStart()_1]] - `calls` [EXTRACTED]
+- [[dot-canStart()_30]] - `calls` [EXTRACTED]
 - [[GoHomeGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GoHomeGoal

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/biomes.js"
 type: "code"
-community: "withState"
+community: "Weather.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/Weatherjs
 ---
 
 # BIOME_NAMES_FR
@@ -16,4 +16,4 @@ tags:
 - [[biomes.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

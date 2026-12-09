@@ -1,19 +1,20 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "survival.js"
-location: "L90"
+community: "Minimap"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/Minimap
 ---
 
 # .update()
 
 ## Connections
-- [[dot-remove()]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
+- [[dot-prune()]] - `calls` [EXTRACTED]
+- [[dot-startYFor()]] - `calls` [EXTRACTED]
+- [[dot-tile()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/Minimap

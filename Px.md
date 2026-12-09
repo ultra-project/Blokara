@@ -12,12 +12,12 @@ tags:
 # Px
 
 ## Connections
-- [[dot-constructor()_138]] - `method` [EXTRACTED]
+- [[dot-constructor()_33]] - `method` [EXTRACTED]
 - [[dot-disc()]] - `method` [EXTRACTED]
-- [[dot-has()_1]] - `method` [EXTRACTED]
+- [[dot-has()]] - `method` [EXTRACTED]
 - [[dot-line()]] - `method` [EXTRACTED]
 - [[dot-rect()]] - `method` [EXTRACTED]
-- [[dot-set()_9]] - `method` [EXTRACTED]
+- [[dot-set()]] - `method` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[spritePixels()]] - `calls` [EXTRACTED]
 

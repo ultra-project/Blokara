@@ -1,21 +1,25 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "mannequins.js"
-location: "L177"
+community: "workbenchAnimations.js"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/workbenchAnimationsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-applyPose()]] - `calls` [EXTRACTED]
-- [[dot-geo()]] - `calls` [EXTRACTED]
-- [[dot-rigAt()]] - `calls` [EXTRACTED]
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-start()_34]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[geometryFrom()_1]] - `calls` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[haloMaterial()_1]] - `calls` [EXTRACTED]
+- [[meshOne()_2]] - `calls` [EXTRACTED]
+- [[splitWorkbench()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

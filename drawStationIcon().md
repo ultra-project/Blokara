@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "stationModels.js"
+community: "items/icons.js"
 location: "L1329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationModelsjs
+  - community/items/iconsjs
 ---
 
 # drawStationIcon()
@@ -22,4 +22,4 @@ tags:
 - [[stationRole()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationModelsjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

@@ -12,7 +12,7 @@ tags:
 # .impact()
 
 ## Connections
-- [[dot-tick()_55]] - `calls` [EXTRACTED]
+- [[dot-tick()_57]] - `calls` [EXTRACTED]
 - [[Fireball]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fireball

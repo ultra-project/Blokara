@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "LucineGoal"
-location: "L13"
+community: "portal.js"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/portaljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/portaljs

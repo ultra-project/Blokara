@@ -1,12 +1,12 @@
 ---
 source_file: "tests/gameplay.test.js"
 type: "code"
-community: "gameplay.test.js"
+community: "crafting.js"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplaytestjs
+  - community/craftingjs
 ---
 
 # setMode()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gameplay.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplaytestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

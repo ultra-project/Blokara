@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "WeaponFX"
-location: "L165"
+community: "Weather.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/Weatherjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
+- [[approach()]] - `calls` [EXTRACTED]
+- [[clamp01()_1]] - `calls` [EXTRACTED]
+- [[run()_11]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

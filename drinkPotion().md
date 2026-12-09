@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "InventoryScreen.js"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/InventoryScreenjs
 ---
 
 # drinkPotion()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-updateActions()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[objets.test.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

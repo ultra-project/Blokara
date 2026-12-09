@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "creatures-lot6c.test.js"
+community: "morts-vivants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6ctestjs
+  - community/morts-vivantsjs
 ---
 
 # hooks.js
@@ -17,6 +17,7 @@ tags:
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[MOB_INTERACTIONS]] - `contains` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
+- [[bardes.js]] - `imports_from` [EXTRACTED]
 - [[commerce.js]] - `imports_from` [EXTRACTED]
 - [[faune.js]] - `imports_from` [EXTRACTED]
 - [[illageois.js]] - `imports_from` [EXTRACTED]
@@ -25,4 +26,4 @@ tags:
 - [[profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6ctestjs
+#graphify/code #graphify/EXTRACTED #community/morts-vivantsjs

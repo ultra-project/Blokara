@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "Weather"
-location: "L60"
+community: "Minimap"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/Minimap
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[dot-applySize()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/Minimap

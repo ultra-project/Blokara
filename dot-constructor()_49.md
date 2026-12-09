@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "Goal"
-location: "L285"
+community: "WorldMap"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/WorldMap
 ---
 
 # .constructor()
 
 ## Connections
-- [[FollowParentGoal]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[dot-local()]] - `calls` [EXTRACTED]
+- [[dot-recenter()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
+- [[zoomAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/WorldMap

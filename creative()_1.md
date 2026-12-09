@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/merveilles.js"
+source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "getItem"
-location: "L34"
+community: "bardes.js"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/bardesjs
 ---
 
 # creative()
 
 ## Connections
-- [[consume()_1]] - `calls` [EXTRACTED]
-- [[merveilles.js]] - `contains` [EXTRACTED]
+- [[bardes.js]] - `contains` [EXTRACTED]
+- [[give()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/bardesjs

@@ -1,21 +1,24 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "treeFall.js"
-location: "L710"
+community: "portal.js"
+location: "L847"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/portaljs
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-clear()_3]] - `calls` [EXTRACTED]
-- [[dot-onFell()]] - `calls` [EXTRACTED]
-- [[dot-updateShatter()]] - `calls` [EXTRACTED]
-- [[dot-worldPos()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-dispose()_2]] - `calls` [EXTRACTED]
+- [[dot-dread()]] - `calls` [EXTRACTED]
+- [[dot-placePlayer()]] - `calls` [EXTRACTED]
+- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/portaljs

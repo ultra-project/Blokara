@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "buildHeldItem"
+community: "AvatarPreview.js"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/AvatarPreviewjs
 ---
 
 # .hide()
 
 ## Connections
-- [[dot-show()_2]] - `calls` [EXTRACTED]
+- [[dot-show()]] - `calls` [EXTRACTED]
 - [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

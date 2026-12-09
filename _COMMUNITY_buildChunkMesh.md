@@ -38,24 +38,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_mesher.js]]
-- 12 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 11 edges to [[_COMMUNITY_blocks.js]]
-- 7 edges to [[_COMMUNITY_treeFall.js]]
-- 5 edges to [[_COMMUNITY_chestAnimations.js]]
+- 19 edges to [[_COMMUNITY_mesher.js]]
+- 17 edges to [[_COMMUNITY_blocks.js]]
+- 9 edges to [[_COMMUNITY_chestAnimations.js]]
+- 5 edges to [[_COMMUNITY_stationAnimations.js]]
+- 5 edges to [[_COMMUNITY_blockTextures.js]]
 - 4 edges to [[_COMMUNITY_workbenchAnimations.js]]
 - 4 edges to [[_COMMUNITY_heldItem.js]]
-- 4 edges to [[_COMMUNITY_stationAnimations.js]]
-- 3 edges to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_stationModels.js]]
-- 1 edge to [[_COMMUNITY_StationAnimations]]
-- 1 edge to [[_COMMUNITY_World]]
-- 1 edge to [[_COMMUNITY_blockTextures.js]]
+- 4 edges to [[_COMMUNITY_treeFall.js]]
+- 3 edges to [[_COMMUNITY_TreeFalls]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_hash2D]]
 - 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
 
 ## Top bridge nodes
-- [[paddedIndex()]] - degree 29, connects to 11 communities
+- [[paddedIndex()]] - degree 29, connects to 10 communities
 - [[buildChunkMesh()]] - degree 35, connects to 9 communities
-- [[texVariant()]] - degree 5, connects to 3 communities
-- [[setChestOpenMeshing()]] - degree 5, connects to 3 communities
-- [[pushBox()]] - degree 9, connects to 2 communities
+- [[terrainGeometry()]] - degree 7, connects to 3 communities
+- [[texVariant()]] - degree 5, connects to 2 communities
+- [[setChestOpenMeshing()]] - degree 5, connects to 2 communities

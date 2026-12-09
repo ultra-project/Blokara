@@ -1,25 +1,17 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "WorkerPool"
-location: "L33"
+community: "DayCycle.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkerPool
+  - community/DayCyclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[LightEngine]] - `calls` [EXTRACTED]
-- [[Simulation]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `calls` [EXTRACTED]
-- [[World]] - `method` [EXTRACTED]
-- [[createGenerator()]] - `calls` [EXTRACTED]
-- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[createWaterMaterial()]] - `calls` [EXTRACTED]
-- [[getDimension()]] - `calls` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkerPool
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

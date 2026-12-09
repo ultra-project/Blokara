@@ -1,12 +1,12 @@
 ---
 source_file: "tests/deco.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # NEW
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[deco.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Quality.js"
 type: "code"
-community: "Weather"
+community: "Quality.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/Qualityjs
 ---
 
 # QUALITY_IDS
@@ -15,4 +15,4 @@ tags:
 - [[Quality.js]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

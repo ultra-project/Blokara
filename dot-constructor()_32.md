@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ElytraFX"
-location: "L17"
+community: "merveilles.js"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

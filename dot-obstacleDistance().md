@@ -12,7 +12,7 @@ tags:
 # .obstacleDistance()
 
 ## Connections
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 

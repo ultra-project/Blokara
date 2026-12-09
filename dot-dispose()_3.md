@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "Weather"
-location: "L828"
+community: "stationAnimations.js"
+location: "L1208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/stationAnimationsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

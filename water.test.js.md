@@ -1,12 +1,12 @@
 ---
 source_file: "tests/water.test.js"
 type: "code"
-community: "blockIndex"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/blocksjs
 ---
 
 # water.test.js
@@ -32,7 +32,7 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildChunkMesh()]] - `imports` [EXTRACTED]
 - [[cache]] - `contains` [EXTRACTED]
-- [[chunk()]] - `contains` [EXTRACTED]
+- [[chunk()_3]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[createWaterMaterial()]] - `calls` [EXTRACTED]
 - [[g]] - `contains` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[waterfallLevel()]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/blocksjs

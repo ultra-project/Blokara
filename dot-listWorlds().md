@@ -1,20 +1,20 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "WorldStorage"
+community: "WorldStorage.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStorage
+  - community/WorldStoragejs
 ---
 
 # .listWorlds()
 
 ## Connections
-- [[dot-open()_2]] - `calls` [EXTRACTED]
+- [[dot-open()_10]] - `calls` [EXTRACTED]
 - [[WorldStorage]] - `method` [EXTRACTED]
 - [[req()]] - `calls` [EXTRACTED]
 - [[title]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStorage
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

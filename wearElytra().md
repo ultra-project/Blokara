@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/elytres.js"
 type: "code"
-community: "elytres.js"
+community: "getItem"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elytresjs
+  - community/getItem
 ---
 
 # wearElytra()
@@ -15,8 +15,8 @@ tags:
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[elytres.js]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[ignoresWear()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elytresjs
+#graphify/code #graphify/EXTRACTED #community/getItem

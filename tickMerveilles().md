@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "getItem"
+community: "merveilles.js"
 location: "L403"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/merveillesjs
 ---
 
 # tickMerveilles()
@@ -19,4 +19,4 @@ tags:
 - [[tickSkulls()]] - `calls` [EXTRACTED]
 - [[tickSulfur()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

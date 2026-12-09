@@ -1,18 +1,18 @@
 ---
-source_file: "tests/weather.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "Weather"
-location: "L18"
+community: "EntityManager"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_20]] - `calls` [INFERRED]
-- [[weather.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_38]] - `calls` [INFERRED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/EntityManager

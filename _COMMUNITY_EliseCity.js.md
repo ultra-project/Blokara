@@ -40,16 +40,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_blockIndex]]
+- 7 edges to [[_COMMUNITY_hash2D]]
 - 6 edges to [[_COMMUNITY_EliseGenerator.js]]
 - 5 edges to [[_COMMUNITY_elise-ville.test.js]]
 - 4 edges to [[_COMMUNITY_EliseGenerator]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
 
 ## Top bridge nodes
-- [[EliseCity.js]] - degree 33, connects to 6 communities
+- [[EliseCity.js]] - degree 33, connects to 5 communities
 - [[districtOf()]] - degree 5, connects to 3 communities
 - [[blockColumn()]] - degree 7, connects to 2 communities
 - [[streetColumn()]] - degree 5, connects to 2 communities

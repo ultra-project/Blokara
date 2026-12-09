@@ -12,7 +12,7 @@ tags:
 # .shard()
 
 ## Connections
-- [[dot-burst()_2]] - `calls` [EXTRACTED]
+- [[dot-burst()]] - `calls` [EXTRACTED]
 - [[dot-deactivate()]] - `calls` [EXTRACTED]
 - [[dot-suck()]] - `calls` [EXTRACTED]
 - [[dot-tierSparks()]] - `calls` [EXTRACTED]

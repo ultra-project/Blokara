@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "keybinds.js"
+community: "Keybinds"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/Keybinds
 ---
 
 # .read()
 
 ## Connections
-- [[dot-constructor()_120]] - `calls` [EXTRACTED]
+- [[dot-constructor()_90]] - `calls` [EXTRACTED]
 - [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

@@ -1,23 +1,19 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "buildHeldItem"
-location: "L62"
+community: "Menus.js"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/Menusjs
 ---
 
 # .show()
 
 ## Connections
-- [[dot-hide()]] - `calls` [EXTRACTED]
-- [[dot-init()]] - `calls` [EXTRACTED]
-- [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-place()_3]] - `calls` [EXTRACTED]
-- [[dot-setObject()]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[dot-showMain()]] - `calls` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
+- [[quitToTitle()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/Menusjs

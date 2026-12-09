@@ -1,12 +1,12 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "citadelle.js"
-location: "L163"
+community: "NetherStructures"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/NetherStructures
 ---
 
 # .plansIn()
@@ -14,8 +14,9 @@ tags:
 ## Connections
 - [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
 - [[dot-find()_1]] - `calls` [EXTRACTED]
+- [[dot-overlapsKind()]] - `calls` [EXTRACTED]
 - [[dot-place()_1]] - `calls` [EXTRACTED]
-- [[dot-plan()_1]] - `calls` [EXTRACTED]
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-plan()_2]] - `calls` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/NetherStructures

@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "citadelle.js"
-location: "L47"
+community: "blockTextures.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/blockTexturesjs
 ---
 
 # .each()
 
 ## Connections
-- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[dot-get()_7]] - `calls` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

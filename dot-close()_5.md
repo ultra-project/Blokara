@@ -1,23 +1,18 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "InventoryScreen"
-location: "L214"
+community: "Menus.js"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Menusjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-clickBeacon()]] - `calls` [EXTRACTED]
-- [[dot-clickStation()]] - `calls` [EXTRACTED]
-- [[dot-onClose()_2]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-renderCursor()]] - `calls` [EXTRACTED]
-- [[dot-throwStack()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[dot-constructor()_94]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Menusjs

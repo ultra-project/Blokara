@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # ref_node_test
@@ -17,6 +17,7 @@ tags:
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
 - [[balise.test.js]] - `imports_from` [EXTRACTED]
+- [[bardes.test.js]] - `imports_from` [EXTRACTED]
 - [[biomes.test.js]] - `imports_from` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports_from` [EXTRACTED]
 - [[blocks.test.js]] - `imports_from` [EXTRACTED]
@@ -86,4 +87,4 @@ tags:
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/concept #graphify/EXTRACTED #community/blocksjs

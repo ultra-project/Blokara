@@ -16,6 +16,6 @@ tags:
 - [[dot-dustRing()]] - `calls` [EXTRACTED]
 - [[dot-splinters()]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
-- [[rnd()_7]] - `calls` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

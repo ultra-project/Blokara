@@ -1,20 +1,20 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/blockAnimations.test.js"
 type: "code"
-community: "EntityManager"
-location: "L42"
+community: "blockAnimations.test.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/blockAnimationstestjs
 ---
 
 # setup()
 
 ## Connections
-- [[EntityManager]] - `calls` [EXTRACTED]
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_7]] - `calls` [EXTRACTED]
-- [[seeded()_4]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `calls` [EXTRACTED]
+- [[bindBlockAnimations()]] - `calls` [EXTRACTED]
+- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
+- [[makeWorld()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

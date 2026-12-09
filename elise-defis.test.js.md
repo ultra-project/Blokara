@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "events.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/craftingjs
 ---
 
 # elise-defis.test.js
@@ -43,19 +43,19 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[listen()]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
 - [[makeManager()_3]] - `contains` [EXTRACTED]
-- [[makeWorld()_4]] - `contains` [EXTRACTED]
+- [[makeWorld()_3]] - `contains` [EXTRACTED]
 - [[reader()]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
 - [[rollVerdict()]] - `imports` [EXTRACTED]
-- [[run()_7]] - `contains` [EXTRACTED]
+- [[run()_4]] - `contains` [EXTRACTED]
 - [[seeded()_1]] - `contains` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

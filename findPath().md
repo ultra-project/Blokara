@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "events.js"
+community: "EntityManager.js"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/EntityManagerjs
 ---
 
 # findPath()
@@ -19,4 +19,4 @@ tags:
 - [[floorOffset()]] - `calls` [EXTRACTED]
 - [[pathfinding.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

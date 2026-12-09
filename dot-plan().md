@@ -1,18 +1,24 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "blockIndex"
-location: "L65"
+community: "merveilles.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/merveillesjs
 ---
 
 # .plan()
 
 ## Connections
-- [[dot-plansIn()]] - `calls` [EXTRACTED]
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[dot-go()]] - `calls` [EXTRACTED]
+- [[dot-skipped()]] - `calls` [EXTRACTED]
+- [[dot-tick()_30]] - `calls` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[chestsAround()]] - `calls` [EXTRACTED]
+- [[isCopperChest()]] - `indirect_call` [INFERRED]
+- [[isTargetChest()]] - `indirect_call` [INFERRED]
+- [[roomFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

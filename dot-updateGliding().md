@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "elytres.js"
+community: "getItem"
 location: "L602"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elytresjs
+  - community/getItem
 ---
 
 # .updateGliding()
@@ -19,4 +19,4 @@ tags:
 - [[wallDamage()]] - `calls` [EXTRACTED]
 - [[wearElytra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elytresjs
+#graphify/code #graphify/EXTRACTED #community/getItem

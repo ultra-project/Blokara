@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/elise.js"
 type: "code"
-community: "itemUse.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemUsejs
+  - community/eventsjs
 ---
 
 # elise.js
@@ -20,6 +20,6 @@ tags:
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[registerItemUse()]] - `imports` [EXTRACTED]
-- [[say()]] - `contains` [EXTRACTED]
+- [[say()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemUsejs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

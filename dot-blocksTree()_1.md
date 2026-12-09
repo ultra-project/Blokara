@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "citadelle.js"
-location: "L216"
+community: "NetherStructures"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/NetherStructures
 ---
 
 # .blocksTree()
 
 ## Connections
-- [[dot-plan()_1]] - `calls` [EXTRACTED]
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-fungusAt()]] - `calls` [INFERRED]
+- [[dot-overlapsKind()]] - `calls` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/NetherStructures

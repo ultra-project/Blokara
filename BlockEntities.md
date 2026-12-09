@@ -1,25 +1,25 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "InventoryScreen.js"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/InventoryScreenjs
 ---
 
 # BlockEntities
 
 ## Connections
-- [[dot-constructor()]] - `method` [EXTRACTED]
+- [[dot-constructor()_106]] - `method` [EXTRACTED]
 - [[dot-ensure()]] - `method` [EXTRACTED]
 - [[dot-get()_4]] - `method` [EXTRACTED]
-- [[dot-key()]] - `method` [EXTRACTED]
-- [[dot-remove()_1]] - `method` [EXTRACTED]
-- [[dot-restore()]] - `method` [EXTRACTED]
-- [[dot-serialize()]] - `method` [EXTRACTED]
-- [[dot-tick()]] - `method` [EXTRACTED]
+- [[dot-key()_1]] - `method` [EXTRACTED]
+- [[dot-remove()]] - `method` [EXTRACTED]
+- [[dot-restore()_3]] - `method` [EXTRACTED]
+- [[dot-serialize()_6]] - `method` [EXTRACTED]
+- [[dot-tick()_52]] - `method` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[alambic-events.test.js]] - `imports` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
@@ -28,13 +28,13 @@ tags:
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[makeManager()_2]] - `calls` [EXTRACTED]
+- [[makeManager()_1]] - `calls` [EXTRACTED]
+- [[makeWorld()_6]] - `calls` [EXTRACTED]
+- [[makeWorld()_7]] - `calls` [EXTRACTED]
 - [[makeWorld()_10]] - `calls` [EXTRACTED]
-- [[makeWorld()_11]] - `calls` [EXTRACTED]
-- [[makeWorld()_14]] - `calls` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

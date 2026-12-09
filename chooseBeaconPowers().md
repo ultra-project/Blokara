@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.test.js"
+community: "InventoryScreen.js"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/InventoryScreenjs
 ---
 
 # chooseBeaconPowers()
@@ -20,4 +20,4 @@ tags:
 - [[refreshBeacon()]] - `calls` [EXTRACTED]
 - [[validChoice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

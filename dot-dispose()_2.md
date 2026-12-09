@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "Throwables"
-location: "L59"
+community: "portal.js"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/portaljs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[setPortalOpener()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/portaljs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "events.js"
+community: "crafting.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/craftingjs
 ---
 
 # makeManager()
@@ -16,4 +16,4 @@ tags:
 - [[elise-defis.test.js]] - `contains` [EXTRACTED]
 - [[seeded()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

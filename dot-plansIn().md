@@ -1,12 +1,12 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "blockIndex"
-location: "L76"
+community: "ChunkWriter"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/ChunkWriter
 ---
 
 # .plansIn()
@@ -14,9 +14,8 @@ tags:
 ## Connections
 - [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
 - [[dot-find()]] - `calls` [EXTRACTED]
-- [[dot-overlapsKind()]] - `calls` [EXTRACTED]
 - [[dot-place()]] - `calls` [EXTRACTED]
-- [[dot-plan()]] - `calls` [EXTRACTED]
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[dot-plan()_1]] - `calls` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

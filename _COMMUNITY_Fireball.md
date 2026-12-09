@@ -10,8 +10,8 @@ members: 21
 ## Members
 - [[dot-attach()_3]] - code - src/entity/Arrow.js
 - [[dot-attach()_4]] - code - src/entity/Fireball.js
-- [[dot-constructor()_135]] - code - src/entity/Arrow.js
-- [[dot-constructor()_136]] - code - src/entity/Fireball.js
+- [[dot-constructor()_134]] - code - src/entity/Arrow.js
+- [[dot-constructor()_135]] - code - src/entity/Fireball.js
 - [[dot-deflect()]] - code - src/entity/Fireball.js
 - [[dot-detach()_3]] - code - src/entity/Arrow.js
 - [[dot-detach()_4]] - code - src/entity/Fireball.js
@@ -23,8 +23,8 @@ members: 21
 - [[dot-shootArrow()]] - code - src/entity/EntityManager.js
 - [[dot-shootFireball()]] - code - src/entity/EntityManager.js
 - [[dot-shootPlayerArrow()]] - code - src/entity/EntityManager.js
-- [[dot-tick()_54]] - code - src/entity/Arrow.js
-- [[dot-tick()_55]] - code - src/entity/Fireball.js
+- [[dot-tick()_56]] - code - src/entity/Arrow.js
+- [[dot-tick()_57]] - code - src/entity/Fireball.js
 - [[Arrow]] - code - src/entity/Arrow.js
 - [[Fireball]] - code - src/entity/Fireball.js
 - [[aimArrow()]] - code - src/entity/Arrow.js
@@ -41,7 +41,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_elise-entities.test.js]]
 - 4 edges to [[_COMMUNITY_EntityManager]]
 - 4 edges to [[_COMMUNITY_EntityManager.js]]
-- 4 edges to [[_COMMUNITY_events.js]]
+- 4 edges to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[Fireball]] - degree 13, connects to 3 communities

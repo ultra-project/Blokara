@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
+community: "itemUse.js"
 location: "L1267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/itemUsejs
 ---
 
 # pointInBoxes()
@@ -15,4 +15,4 @@ tags:
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/itemUsejs

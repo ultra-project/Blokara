@@ -21,6 +21,7 @@ tags:
 - [[anvilShatterSound()]] - `imports` [EXTRACTED]
 - [[arrowWhooshSound()]] - `imports` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
+- [[bardeSound()]] - `imports` [EXTRACTED]
 - [[beaconActivateSound()]] - `imports` [EXTRACTED]
 - [[beaconDeactivateSound()]] - `imports` [EXTRACTED]
 - [[beaconPowerSound()]] - `imports` [EXTRACTED]

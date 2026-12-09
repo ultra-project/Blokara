@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-tick()_52]] - `calls` [INFERRED]
+- [[dot-tick()_38]] - `calls` [INFERRED]
 - [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

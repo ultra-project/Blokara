@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "creatures-lot6c.test.js"
+community: "morts-vivants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6ctestjs
+  - community/morts-vivantsjs
 ---
 
 # faune.js
@@ -33,4 +33,4 @@ tags:
 - [[tickFaune()]] - `indirect_call` [INFERRED]
 - [[tickPuffer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6ctestjs
+#graphify/code #graphify/EXTRACTED #community/morts-vivantsjs

@@ -12,9 +12,9 @@ tags:
 # .respawn()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [INFERRED]
+- [[dot-reset()]] - `calls` [INFERRED]
 - [[dot-respawnPosition()]] - `calls` [EXTRACTED]
-- [[dot-restore()_4]] - `calls` [EXTRACTED]
+- [[dot-restore()_6]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Player

@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Mob.js"
-location: "L518"
+community: "merveilles.js"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/merveillesjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-chase()]] - `calls` [EXTRACTED]
-- [[ExplodeGoal]] - `method` [EXTRACTED]
+- [[dot-give()]] - `calls` [EXTRACTED]
+- [[dot-plan()]] - `calls` [EXTRACTED]
+- [[dot-speed()]] - `calls` [EXTRACTED]
+- [[dot-take()]] - `calls` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

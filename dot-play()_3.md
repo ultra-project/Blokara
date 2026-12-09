@@ -1,22 +1,22 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "music.js"
+community: "audio.test.js"
 location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/audiotestjs
 ---
 
 # .play()
 
 ## Connections
 - [[dot-ensureBus()]] - `calls` [EXTRACTED]
-- [[dot-stop()_32]] - `calls` [EXTRACTED]
-- [[dot-update()_39]] - `calls` [EXTRACTED]
+- [[dot-stop()_33]] - `calls` [EXTRACTED]
+- [[dot-update()_41]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 - [[composePiece()]] - `calls` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

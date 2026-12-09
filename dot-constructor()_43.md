@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "Preparation"
-location: "L7"
+community: "ChunkWriter"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Preparation
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Preparation
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

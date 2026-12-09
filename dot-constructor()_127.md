@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "trident.js"
-location: "L62"
+community: "audio.test.js"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[enchantLevel()]] - `calls` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

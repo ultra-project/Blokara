@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "Goal"
-location: "L52"
+community: "NetherStructures"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/NetherStructures
 ---
 
 # .constructor()
 
 ## Connections
-- [[Goal]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/NetherStructures

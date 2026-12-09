@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "Chunk"
-location: "L82"
+community: "blockDecor.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/blockDecorjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-disposeMeshes()_1]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [INFERRED]
-- [[Chunk]] - `method` [EXTRACTED]
+- [[dot-update()_46]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

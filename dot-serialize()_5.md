@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: ".serialize"
-location: "L196"
+community: "Vehicle.js"
+location: "L364"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serialize
+  - community/Vehiclejs
 ---
 
 # .serialize()
 
 ## Connections
 - [[dot-serialize()_4]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serialize
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

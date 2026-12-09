@@ -1,21 +1,21 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "PlayerView"
+community: "workbenchAnimations.js"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/workbenchAnimationsjs
 ---
 
 # tintHeldItem()
 
 ## Connections
 - [[dot-applyLight()]] - `calls` [EXTRACTED]
-- [[dot-light()_2]] - `calls` [EXTRACTED]
 - [[dot-light()_3]] - `calls` [EXTRACTED]
-- [[dot-pose()_1]] - `calls` [EXTRACTED]
+- [[dot-light()_4]] - `calls` [EXTRACTED]
+- [[dot-pose()_3]] - `calls` [EXTRACTED]
 - [[dot-updateHand()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

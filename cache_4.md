@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "items/icons.js"
-location: "L1922"
+community: "TerrainGenerator.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/TerrainGeneratorjs
 ---
 
 # cache
 
 ## Connections
-- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

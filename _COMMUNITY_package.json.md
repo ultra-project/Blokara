@@ -36,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[package.json]] - degree 9, connects to 1 community

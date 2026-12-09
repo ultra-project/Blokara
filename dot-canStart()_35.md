@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "CopperGolemGoal"
-location: "L142"
+community: "Blokara"
+location: "L975"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CopperGolemGoal
+  - community/Blokara
 ---
 
 # .canStart()
 
 ## Connections
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[dot-near()_4]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CopperGolemGoal
+#graphify/code #graphify/EXTRACTED #community/Blokara

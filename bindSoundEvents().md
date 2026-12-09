@@ -16,6 +16,7 @@ tags:
 - [[anvilShatterSound()]] - `indirect_call` [INFERRED]
 - [[arrowWhooshSound()]] - `indirect_call` [INFERRED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
+- [[bardeSound()]] - `indirect_call` [INFERRED]
 - [[beaconActivateSound()]] - `indirect_call` [INFERRED]
 - [[beaconDeactivateSound()]] - `indirect_call` [INFERRED]
 - [[beaconPowerSound()]] - `indirect_call` [INFERRED]

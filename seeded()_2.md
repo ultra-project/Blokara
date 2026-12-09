@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/commerce.js"
+source_file: "tests/entity.test.js"
 type: "code"
-community: "commerce.js"
-location: "L133"
+community: "EntityManager.js"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/EntityManagerjs
 ---
 
 # seeded()
 
 ## Connections
-- [[commerce.js]] - `contains` [EXTRACTED]
-- [[offersFor()]] - `calls` [EXTRACTED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

@@ -16,6 +16,7 @@ tags:
 - [[anvilClangSound()]] - `calls` [EXTRACTED]
 - [[anvilShatterSound()]] - `calls` [EXTRACTED]
 - [[arrowWhooshSound()]] - `calls` [EXTRACTED]
+- [[bardeSound()]] - `calls` [EXTRACTED]
 - [[beaconActivateSound()]] - `calls` [EXTRACTED]
 - [[beaconPowerSound()]] - `calls` [EXTRACTED]
 - [[brewPopSound()]] - `calls` [EXTRACTED]

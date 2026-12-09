@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "buildHeldItem"
+community: "AvatarPreview.js"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/AvatarPreviewjs
 ---
 
 # warmUp()
@@ -21,4 +21,4 @@ tags:
 - [[nextFrame()]] - `calls` [EXTRACTED]
 - [[shaderGuard.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

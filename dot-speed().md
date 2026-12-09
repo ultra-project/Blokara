@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "CopperGolemGoal"
+community: "merveilles.js"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CopperGolemGoal
+  - community/merveillesjs
 ---
 
 # .speed()
 
 ## Connections
-- [[dot-go()_1]] - `calls` [EXTRACTED]
-- [[dot-tick()_57]] - `calls` [EXTRACTED]
+- [[dot-go()]] - `calls` [EXTRACTED]
+- [[dot-tick()_30]] - `calls` [EXTRACTED]
 - [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CopperGolemGoal
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

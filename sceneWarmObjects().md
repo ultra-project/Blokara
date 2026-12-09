@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/warmObjects.js"
 type: "code"
-community: "buildHeldItem"
+community: "AvatarPreview.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/AvatarPreviewjs
 ---
 
 # sceneWarmObjects()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[buildModel()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[pixelTexture()_1]] - `calls` [EXTRACTED]
+- [[pixelTexture()]] - `calls` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 - [[warmModelTypes()]] - `calls` [EXTRACTED]
 - [[warmObjects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

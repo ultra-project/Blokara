@@ -16,7 +16,7 @@ tags:
 - [[dot-set()_3]] - `calls` [INFERRED]
 - [[grain()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Atlas

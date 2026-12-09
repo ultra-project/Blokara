@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "withState"
+community: "pyramid.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/pyramidjs
 ---
 
 # WET
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[pyramid.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/pyramidjs

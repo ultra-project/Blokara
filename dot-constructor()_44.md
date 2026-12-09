@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "Sheet"
-location: "L105"
+community: "ChunkWriter"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_3]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

@@ -17,11 +17,13 @@ members: 126
 - [[anvilClangSound()]] - code - src/audio/synth.js
 - [[anvilShatterSound()]] - code - src/audio/synth.js
 - [[arrowWhooshSound()]] - code - src/audio/synth.js
+- [[bardeSound()]] - code - src/audio/synth.js
 - [[beaconActivateSound()]] - code - src/audio/synth.js
 - [[beaconDeactivateSound()]] - code - src/audio/synth.js
 - [[beaconPowerSound()]] - code - src/audio/synth.js
 - [[beaconPulseSound()]] - code - src/audio/synth.js
 - [[bindSoundEvents()]] - code - src/audio/sounds.js
+- [[blockSound()]] - code - src/audio/synth.js
 - [[brewDripSound()]] - code - src/audio/synth.js
 - [[brewPopSound()]] - code - src/audio/synth.js
 - [[brewSparkleSound()]] - code - src/audio/synth.js
@@ -44,16 +46,12 @@ members: 126
 - [[curedSound()]] - code - src/audio/synth.js
 - [[curseSound()]] - code - src/audio/synth.js
 - [[dashSound()]] - code - src/audio/synth.js
-- [[deathSound()]] - code - src/audio/synth.js
-- [[demonGrowlSound()]] - code - src/audio/synth.js
 - [[disenchantSound()]] - code - src/audio/synth.js
-- [[eatSound()]] - code - src/audio/synth.js
 - [[elytraSound()]] - code - src/audio/synth.js
 - [[emergeSound()]] - code - src/audio/synth.js
 - [[enchantSound()]] - code - src/audio/synth.js
 - [[envAD()]] - code - src/audio/synth.js
 - [[envASR()]] - code - src/audio/synth.js
-- [[explosionSound()]] - code - src/audio/synth.js
 - [[fangSound()]] - code - src/audio/synth.js
 - [[featherSound()]] - code - src/audio/synth.js
 - [[fireworkSound()]] - code - src/audio/synth.js
@@ -61,9 +59,11 @@ members: 126
 - [[forgeHitSound()]] - code - src/audio/synth.js
 - [[forgeQuenchSound()]] - code - src/audio/synth.js
 - [[fuseSound()]] - code - src/audio/synth.js
+- [[gavelSlamSound()]] - code - src/audio/synth.js
 - [[glassSound()]] - code - src/audio/synth.js
 - [[golemBuildSound()]] - code - src/audio/synth.js
 - [[golemClankSound()]] - code - src/audio/synth.js
+- [[grain()_1]] - code - src/audio/synth.js
 - [[grindSound()]] - code - src/audio/synth.js
 - [[guetteurRoarSound()]] - code - src/audio/synth.js
 - [[gurgleSound()]] - code - src/audio/synth.js
@@ -90,8 +90,7 @@ members: 126
 - [[poleGrabSound()]] - code - src/audio/synth.js
 - [[poleLandSound()]] - code - src/audio/synth.js
 - [[poleRubSound()]] - code - src/audio/synth.js
-- [[portalDroneSound()]] - code - src/audio/synth.js
-- [[portalOpenSound()]] - code - src/audio/synth.js
+- [[portalBlastSound()]] - code - src/audio/synth.js
 - [[puffSound()]] - code - src/audio/synth.js
 - [[quillSound()]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
@@ -113,12 +112,13 @@ members: 126
 - [[sonicBoomSound()]] - code - src/audio/synth.js
 - [[sonicChargeSound()]] - code - src/audio/synth.js
 - [[sounds.js]] - code - src/audio/sounds.js
+- [[spawnLaidSound()]] - code - src/audio/synth.js
 - [[sporeSound()]] - code - src/audio/synth.js
 - [[steelRing()]] - code - src/audio/synth.js
 - [[sweepOsc()]] - code - src/audio/synth.js
+- [[swingSound()]] - code - src/audio/synth.js
 - [[synth.js]] - code - src/audio/synth.js
 - [[talismanSound()]] - code - src/audio/synth.js
-- [[thwackSound()]] - code - src/audio/synth.js
 - [[tippedHitSound()]] - code - src/audio/synth.js
 - [[tradeSound()]] - code - src/audio/synth.js
 - [[traderBellSound()]] - code - src/audio/synth.js
@@ -143,15 +143,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 161 edges to [[_COMMUNITY_rand]]
+- 164 edges to [[_COMMUNITY_rand]]
+- 27 edges to [[_COMMUNITY_portalOpening.js]]
 - 25 edges to [[_COMMUNITY_audio.test.js]]
-- 14 edges to [[_COMMUNITY_demonRoarSound]]
-- 10 edges to [[_COMMUNITY_portalOpening.js]]
+- 3 edges to [[_COMMUNITY_portal.js]]
 - 3 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 152, connects to 5 communities
-- [[noise()]] - degree 116, connects to 3 communities
-- [[envAD()]] - degree 106, connects to 3 communities
+- [[synth.js]] - degree 153, connects to 4 communities
+- [[noise()]] - degree 117, connects to 3 communities
+- [[envAD()]] - degree 107, connects to 3 communities
 - [[sweepOsc()]] - degree 102, connects to 3 communities
 - [[envASR()]] - degree 60, connects to 3 communities

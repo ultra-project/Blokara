@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "Fireball"
-location: "L44"
+community: "Quality.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/Qualityjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-impact()_2]] - `calls` [EXTRACTED]
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[run()_13]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

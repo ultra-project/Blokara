@@ -1,12 +1,12 @@
 ---
 source_file: "tests/throwables.test.js"
 type: "code"
-community: "itemUse.js"
+community: "InventoryScreen.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemUsejs
+  - community/InventoryScreenjs
 ---
 
 # world
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemUsejs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

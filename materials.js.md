@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[BY_KEY]] - `contains` [EXTRACTED]
-- [[BY_NAME]] - `contains` [EXTRACTED]
+- [[BY_NAME_1]] - `contains` [EXTRACTED]
 - [[BY_PATTERN]] - `contains` [EXTRACTED]
 - [[BY_TOOL]] - `contains` [EXTRACTED]
 - [[SOUND_MATERIALS]] - `contains` [EXTRACTED]

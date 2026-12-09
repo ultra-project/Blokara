@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Weather"
-location: "L158"
+community: "InventoryScreen.js"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/InventoryScreenjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_7]] - `calls` [INFERRED]
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

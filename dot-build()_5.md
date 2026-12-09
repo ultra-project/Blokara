@@ -1,41 +1,21 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "InventoryScreen"
-location: "L293"
+community: "mannequins.js"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/mannequinsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-arrayRef()]] - `calls` [EXTRACTED]
-- [[dot-avatarHtml()]] - `calls` [EXTRACTED]
-- [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[dot-buildAchievements()]] - `calls` [EXTRACTED]
-- [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-fit()]] - `calls` [EXTRACTED]
-- [[dot-invRef()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-open()_5]] - `calls` [EXTRACTED]
-- [[dot-paintOver()]] - `calls` [EXTRACTED]
-- [[dot-placeBook()]] - `calls` [EXTRACTED]
-- [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-renderBook()]] - `calls` [EXTRACTED]
-- [[dot-stationOptions()]] - `calls` [EXTRACTED]
-- [[dot-update()_27]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[beaconPyramid()]] - `calls` [EXTRACTED]
-- [[findRecipe()]] - `calls` [EXTRACTED]
-- [[fuelValue()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
-- [[iconURL()]] - `calls` [EXTRACTED]
-- [[keepContents()]] - `calls` [EXTRACTED]
-- [[powerButton()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-applyPose()]] - `calls` [EXTRACTED]
+- [[dot-geo()]] - `calls` [EXTRACTED]
+- [[dot-rigAt()]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

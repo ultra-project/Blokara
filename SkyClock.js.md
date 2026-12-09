@@ -19,8 +19,8 @@ tags:
 - [[TWILIGHT]] - `contains` [EXTRACTED]
 - [[applySky()]] - `contains` [EXTRACTED]
 - [[hex()_1]] - `contains` [EXTRACTED]
-- [[lerp()]] - `contains` [EXTRACTED]
-- [[mix()_4]] - `contains` [EXTRACTED]
+- [[lerp()_1]] - `contains` [EXTRACTED]
+- [[mix()_3]] - `contains` [EXTRACTED]
 - [[skyHtml()]] - `contains` [EXTRACTED]
 - [[skyState()]] - `contains` [EXTRACTED]
 

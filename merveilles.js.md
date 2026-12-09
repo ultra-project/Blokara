@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "getItem"
+community: "merveilles.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/merveillesjs
 ---
 
 # merveilles.js
@@ -40,8 +40,8 @@ tags:
 - [[canAbsorb()]] - `imports` [EXTRACTED]
 - [[canStandAt()]] - `imports` [EXTRACTED]
 - [[clearSkulls()]] - `contains` [EXTRACTED]
-- [[consume()_1]] - `contains` [EXTRACTED]
-- [[creative()_1]] - `contains` [EXTRACTED]
+- [[consume()]] - `contains` [EXTRACTED]
+- [[creative()]] - `contains` [EXTRACTED]
 - [[creatures-lot6e.test.js]] - `imports_from` [EXTRACTED]
 - [[disposeModel()]] - `imports` [EXTRACTED]
 - [[dropAt()]] - `contains` [EXTRACTED]
@@ -51,7 +51,7 @@ tags:
 - [[findWitherFrame()]] - `contains` [EXTRACTED]
 - [[freezeGolem()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[growCloud()]] - `contains` [EXTRACTED]
 - [[guardSpot()]] - `imports` [EXTRACTED]
 - [[hooks.js]] - `imports_from` [EXTRACTED]
@@ -79,4 +79,4 @@ tags:
 - [[tryBuildGolem()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

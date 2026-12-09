@@ -1,26 +1,23 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "WeaponFX"
-location: "L20"
+community: "MobArmorFX"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/MobArmorFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onCatch()]] - `calls` [EXTRACTED]
-- [[dot-onHit()]] - `calls` [EXTRACTED]
-- [[dot-onLoyalTrail()]] - `calls` [EXTRACTED]
-- [[dot-onReturn()]] - `calls` [EXTRACTED]
-- [[dot-onRiptide()]] - `calls` [EXTRACTED]
-- [[dot-onSmash()]] - `calls` [EXTRACTED]
-- [[dot-onStuck()]] - `calls` [EXTRACTED]
-- [[dot-onThrow()]] - `calls` [EXTRACTED]
-- [[dot-update()_13]] - `calls` [EXTRACTED]
-- [[weaponFX.js]] - `contains` [EXTRACTED]
+- [[dot-onBrush()]] - `calls` [EXTRACTED]
+- [[dot-onEquip()]] - `calls` [EXTRACTED]
+- [[dot-onRemove()]] - `calls` [EXTRACTED]
+- [[dot-onWolfBreak()]] - `calls` [EXTRACTED]
+- [[dot-onWolfHit()]] - `calls` [EXTRACTED]
+- [[dot-onWolfRepair()]] - `calls` [EXTRACTED]
+- [[mobArmorFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

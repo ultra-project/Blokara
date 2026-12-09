@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[mix()_4]] - `calls` [EXTRACTED]
+- [[mix()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Hudjs

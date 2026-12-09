@@ -12,7 +12,7 @@ tags:
 # paintTexture()
 
 ## Connections
-- [[material()]] - `calls` [EXTRACTED]
+- [[material()_1]] - `calls` [EXTRACTED]
 - [[tridentModel.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/heldItemjs

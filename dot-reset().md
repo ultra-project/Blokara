@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "BlockReader"
-location: "L54"
+community: "Vitals"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Vitals
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_13]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[dot-constructor()_42]] - `calls` [EXTRACTED]
+- [[dot-respawn()]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Vitals

@@ -1,18 +1,18 @@
 ---
 source_file: "tests/sacs-livres.test.js"
 type: "code"
-community: "elytres.js"
+community: ".constructor"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elytresjs
+  - community/constructor
 ---
 
 # selectedStack()
 
 ## Connections
-- [[dot-get()_7]] - `calls` [INFERRED]
+- [[dot-get()_1]] - `calls` [INFERRED]
 - [[sacs-livres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elytresjs
+#graphify/code #graphify/EXTRACTED #community/constructor

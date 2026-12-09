@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[anvilClangSound()]] - `calls` [EXTRACTED]
 - [[anvilShatterSound()]] - `calls` [EXTRACTED]
+- [[bardeSound()]] - `calls` [EXTRACTED]
 - [[beaconActivateSound()]] - `calls` [EXTRACTED]
 - [[beaconDeactivateSound()]] - `calls` [EXTRACTED]
 - [[beaconPowerSound()]] - `calls` [EXTRACTED]

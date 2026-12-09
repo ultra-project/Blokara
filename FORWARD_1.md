@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "trident.js"
-location: "L262"
+community: "three"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/three
 ---
 
 # FORWARD
 
 ## Connections
-- [[trident.js]] - `contains` [EXTRACTED]
+- [[Arrow.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/three

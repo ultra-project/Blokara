@@ -1,21 +1,24 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "audio.test.js"
-location: "L163"
+community: "stationAnimations.js"
+location: "L347"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/audiotestjs
+  - graphify/EXTRACTED
+  - community/stationAnimationsjs
 ---
 
 # .play()
 
 ## Connections
-- [[dot-acquire()]] - `calls` [INFERRED]
-- [[dot-allow()]] - `calls` [INFERRED]
-- [[dot-bus()]] - `calls` [EXTRACTED]
-- [[AudioEngine]] - `method` [EXTRACTED]
-- [[initAudioAndParticles()]] - `calls` [INFERRED]
+- [[dot-brewed()]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-closed()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-near()_2]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[animatedStation()]] - `calls` [EXTRACTED]
+- [[stationFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

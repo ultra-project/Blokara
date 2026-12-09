@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L166"
+community: "Experience"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/Experience
 ---
 
 # .total()
 
 ## Connections
-- [[Achievements]] - `method` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[totalForLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/Experience

@@ -16,7 +16,7 @@ members: 15
 - [[grain()]] - code - src/entity/models.js
 - [[hippocampe()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
-- [[mix()_1]] - code - src/entity/models.js
+- [[mix()]] - code - src/entity/models.js
 - [[nuageon()]] - code - src/entity/models.js
 - [[nuageonnet()]] - code - src/entity/models.js
 - [[pile_de_dossiers()]] - code - src/entity/models.js
@@ -42,7 +42,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_glow]]
 
 ## Top bridge nodes
-- [[mix()_1]] - degree 34, connects to 7 communities
+- [[mix()]] - degree 34, connects to 7 communities
 - [[cloudModel()]] - degree 8, connects to 4 communities
 - [[gelisoufre()]] - degree 6, connects to 4 communities
 - [[golem_cuivre()]] - degree 6, connects to 4 communities

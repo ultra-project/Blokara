@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "creatures-lot6c.test.js"
+community: "morts-vivants.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6ctestjs
+  - community/morts-vivantsjs
 ---
 
 # ENTITY_RENDERERS
@@ -17,4 +17,4 @@ tags:
 - [[merveilles.js]] - `imports` [EXTRACTED]
 - [[trident.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6ctestjs
+#graphify/code #graphify/EXTRACTED #community/morts-vivantsjs

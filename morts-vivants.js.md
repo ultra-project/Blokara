@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/morts-vivants.js"
 type: "code"
-community: "commerce.js"
+community: "morts-vivants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/morts-vivantsjs
 ---
 
 # morts-vivants.js
@@ -40,4 +40,4 @@ tags:
 - [[wakeSwarm()]] - `contains` [EXTRACTED]
 - [[zombify()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/morts-vivantsjs

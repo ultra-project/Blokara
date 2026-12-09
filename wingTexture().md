@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "armorModel.js"
+community: "AvatarPreview.js"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/AvatarPreviewjs
 ---
 
 # wingTexture()
@@ -15,4 +15,4 @@ tags:
 - [[armorModel.js]] - `contains` [EXTRACTED]
 - [[buildWings()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

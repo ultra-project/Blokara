@@ -2,7 +2,7 @@
 source_file: "src/entity/harness.js"
 type: "code"
 community: "harness.js"
-location: "L10"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
