@@ -144,10 +144,24 @@ génération et maillage dans des Web Workers.
 
 **Jalon 3 et au-delà** (déjà fusionné) : blocs non cubiques (escaliers, dalles, portes, barrières, fleurs), eau et
 lave qui coulent, gravité du sable, cultures, lit, armures, commandes (`/aide`), difficulté, 20 nouvelles créatures
-avec élevage et tonte, explosions, 25 biomes avec villages, mines et donjons, sons et musique synthétisés, particules,
+avec élevage et tonte, explosions, 25 biomes avec villages, mines, carrières, puits de mine et donjons, sons et musique synthétisés, particules,
 et deux autres dimensions reliées par des portails : la **Fournaise** et **Élise**.
 
 **Pas encore fait** : multijoueur, expérience et enchantements, potions, pêche, mise en ligne publique.
+
+## Carrières et puits de mine
+
+Pour aller miner sans chercher l'entrée d'une grotte, l'overworld a maintenant deux sortes de mines ouvertes depuis
+la surface, toujours au sec et à l'écart des villages.
+
+| Structure | Détail |
+| --- | --- |
+| **Carrière** | Fosse rectangulaire de 21 à 31 blocs de côté, creusée en 4 à 7 gradins de 3 blocs. Parois et paliers semés de filons visibles (charbon, fer et cuivre en haut ; or, lapis, voltite plus bas). Échelle d'un palier à l'autre côté nord, barrière et lanternes autour, torches sur les parois, déblais et **coffre du carrier** au fond (pioches, pelle, torches, charbon, minerais bruts, pain, échelles) |
+| **Puits de mine** | Chevalement en bois (poteaux, poutres, poulie et lanterne) au-dessus d'un puits de 3×3 équipé d'une échelle, qui descend entre Y = −20 et Y = 30 jusqu'à un réseau de galeries étayées : **rails** au milieu, filons dans les parois (diamant possible en profondeur), coffres. Un coffre de mineur attend à côté du chevalement |
+
+Il y a à peu près une carrière et un puits de mine tous les 500 blocs (selon le relief). **`/localiser carriere`**
+(ou `puits`, `mine`, `village`, `donjon`) donne les coordonnées de la plus proche. Code :
+`src/world/structures/quarries.js` ; tests : `tests/carrieres.test.js`.
 
 ## Contenu « nature »
 

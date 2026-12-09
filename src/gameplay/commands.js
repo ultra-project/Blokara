@@ -15,6 +15,15 @@ const TIMES = { jour: 1000, day: 1000, matin: 0, midi: 6000, noon: 6000, soir: 1
 
 class CommandError extends Error {}
 
+// Structures que /localiser sait trouver (noms acceptés → type de structure).
+const LOCATE = {
+  carriere: 'carriere', carrieres: 'carriere', quarry: 'carriere',
+  puits: 'puits', puits_de_mine: 'puits', shaft: 'puits', mineshaft: 'puits',
+  mine: 'mine', village: 'village', donjon: 'donjon', dungeon: 'donjon',
+};
+const LOCATE_NAMES = { carriere: 'Carrière', puits: 'Puits de mine', mine: 'Mine', village: 'Village', donjon: 'Donjon' };
+const MASC = new Set(['puits', 'village', 'donjon']);
+
 /** Retrouve un objet par clé, par nom affiché ou par début de nom (sans accents). */
 export function findItem(query) {
   const q = normalize(query).replace(/\s+/g, '_');
@@ -128,6 +137,26 @@ const COMMANDS = {
       return 'Inventaire vidé';
     },
   },
+  localiser: {
+    help: '/localiser <carriere|puits|mine|village|donjon> — position de la plus proche',
+    run: ([what], { player, world }) => {
+      const kind = LOCATE[normalize(what ?? '')];
+      if (!kind) throw new CommandError('Usage : /localiser carriere, puits, mine, village ou donjon');
+      const structures = world?.generator?.structures;
+      if (!structures?.find) throw new CommandError('Rien de tel dans cette dimension');
+      const p = player.position;
+      // Boîtes de plus en plus grandes autour du joueur : la première qui contient une structure.
+      for (const r of [256, 640, 1280, 2560]) {
+        const found = structures.find(kind, p.x - r, p.z - r, p.x + r, p.z + r);
+        if (!found.length) continue;
+        const d = (s) => Math.hypot(s.cx - p.x, s.cz - p.z);
+        const best = found.reduce((a, b) => (d(b) < d(a) ? b : a));
+        const y = best.top ?? best.cy;
+        return `${LOCATE_NAMES[kind]} ${MASC.has(kind) ? 'le' : 'la'} plus proche : ${best.cx} ${y} ${best.cz} (à ${Math.round(d(best))} blocs)`;
+      }
+      throw new CommandError(`Aucun${MASC.has(kind) ? '' : 'e'} ${LOCATE_NAMES[kind].toLowerCase()} à moins de 2 560 blocs`);
+    },
+  },
   spawnpoint: {
     help: '/spawnpoint — fixe le point de réapparition ici',
     run: (_, { player }) => {
@@ -137,7 +166,7 @@ const COMMANDS = {
     },
   },
 };
-const ALIASES = { help: 'aide', mode: 'gamemode', gm: 'gamemode', donner: 'give', heure: 'time', difficulte: 'difficulty', tuer: 'kill', vider: 'clear' };
+const ALIASES = { help: 'aide', mode: 'gamemode', gm: 'gamemode', donner: 'give', heure: 'time', difficulte: 'difficulty', tuer: 'kill', vider: 'clear', locate: 'localiser' };
 
 /** Exécute une ligne (« /give pain 5 »). Rend { ok, text }. */
 export function runCommand(line, ctx) {
