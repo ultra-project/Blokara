@@ -14,6 +14,7 @@
 // variante TEX_VARIANT + 5 × jeu + rôle ; rôles : dessus, dessous, côté, face avant, côté tourné
 // (bottes couchées : le brin suit l'axe).
 import { BLOCK_DEFS, BLOCK_COUNT } from './blocks.js';
+import { buildingTextures } from './buildingTextures.js';
 
 export const TEX_VARIANT = 512;
 export const TEX_ROLE = { top: 0, bottom: 1, side: 2, front: 3, sideRot: 4 };
@@ -57,7 +58,17 @@ function tileNoiseBase(seed, step) {
     return a + (b - a) * su + (c - a) * sv + (a - b - c + d) * su * sv;
   };
 }
-const tileNoise = tileNoiseBase;
+/** Même bruit, mémorisé aux pixels entiers (les peintres l'interrogent surtout là). */
+const tileNoise = (seed, step) => {
+  const f = tileNoiseBase(seed, step), memo = new Float64Array(256).fill(NaN);
+  return (x, y) => {
+    if ((x | 0) !== x || (y | 0) !== y) return f(x, y);
+    const k = W(y) * 16 + W(x);
+    let v = memo[k];
+    if (v !== v) v = memo[k] = f(x, y);
+    return v;
+  };
+};
 function fbm(seed) {
   const a = tileNoise(seed, 8), b = tileNoise(seed + 1, 4), c = tileNoise(seed + 2, 2);
   return (x, y) => a(x, y) * 0.55 + b(x, y) * 0.3 + c(x, y) * 0.15;
@@ -87,7 +98,9 @@ function nearest(list, x, y) {
 }
 
 class Tile {
-  constructor() { this.px = new Float32Array(16 * 16 * 3); }
+  constructor() { this.px = new Float32Array(16 * 16 * 3); this.a = new Float32Array(256).fill(1); }
+  getA(x, y) { return this.a[W(y) * 16 + W(x)]; }
+  setA(x, y, v) { this.a[W(y) * 16 + W(x)] = v; }
   get(x, y) { const o = (W(y) * 16 + W(x)) * 3; return [this.px[o], this.px[o + 1], this.px[o + 2]]; }
   set(x, y, c) { const o = (W(y) * 16 + W(x)) * 3; this.px[o] = c[0]; this.px[o + 1] = c[1]; this.px[o + 2] = c[2]; }
   shade(x, y, k) { this.set(x, y, mul(this.get(x, y), k)); }
@@ -621,11 +634,18 @@ for (const [kind, name] of Object.entries(CORAL_KEYS)) {
   DEFS[`bloc_corail_${name}_mort`] = ALL(coral(kind, deadCoral(hex('#8a8488'))));
 }
 
+// Blocs de construction (buildingTextures.js) : pierres polies, briques, béton, terre cuite, verre, cuivre…
+const BUILDING = buildingTextures({ hex, mix, mul, ramp, tileNoise, fbm, seeds, nearest, Tile, DEFS, marble, fineRock });
+Object.assign(DEFS, BUILDING.defs);
+const ALIAS = BUILDING.alias;
+
 /** Escaliers, dalles, murets, tapis : la texture du bloc de base. */
 function baseKey(key) {
   if (DEFS[key]) return key;
+  if (ALIAS[key]) return ALIAS[key];
   const m = /^(escaliers|dalle|muret|tapis)_(.+)$/.exec(key);
-  return m && DEFS[m[2]] ? m[2] : null;
+  if (!m) return null;
+  return DEFS[m[2]] ? m[2] : ALIAS[m[2]] ?? null;
 }
 
 const SET_KEYS = [];
@@ -640,7 +660,7 @@ for (let i = 0; i < BLOCK_COUNT; i++) {
   let s = SET_KEYS.indexOf(k);
   if (s < 0) { s = SET_KEYS.length; SET_KEYS.push(k); }
   TEX_SET[i] = s;
-  if (DEFS[k].front && d.state.facing) TEX_FRONT[i] = { n: 5, e: 2, s: 4, w: 3 }[d.state.facing] ?? 255;
+  if (DEFS[k].front && !DEFS[k].door && d.state.facing) TEX_FRONT[i] = { n: 5, e: 2, s: 4, w: 3 }[d.state.facing] ?? 255;
 }
 export const TEX_SET_COUNT = SET_KEYS.length;
 /** Couleurs de référence de chaque jeu (celles du bloc de base dans blocks.json). */
@@ -661,6 +681,7 @@ export function texVariant(num, f, rot = false, which = null) {
 }
 
 const cache = new Map();
+const rawCache = new Map();
 /**
  * Pixels d'une tuile : Float32Array 16×16×3 (0..1), ligne 0 = haut de l'image.
  * `role` : nom (TEX_ROLE) ; `draw` : tirage 0..3.
@@ -670,32 +691,56 @@ export function texTile(set, role, draw = 0) {
   let t = cache.get(id);
   if (t) return t;
   const def = DEFS[SET_KEYS[set]];
-  const rnd = rng(0x9e3779b1 ^ (set * 7919 + draw * 104729 + role * 1299709));
   const tile = new Tile();
+  const painterOf = (r) => (r === TEX_ROLE.front ? def.front ?? def.side : r === TEX_ROLE.bottom ? def.bottom ?? def.top : r === TEX_ROLE.top ? def.top : def.side);
+  // Deux rôles peints par la même fonction (dessus = côté…) partagent le tirage brut : seul l'éclairage
+  // de référence change. Le calcul de l'atlas reste court malgré ses centaines de jeux.
+  const canon = role === TEX_ROLE.sideRot ? role : [TEX_ROLE.top, TEX_ROLE.side, TEX_ROLE.bottom, TEX_ROLE.front].find((r) => painterOf(r) === painterOf(role));
+  const rawId = (set * TEX_ROLES + canon) * TEX_DRAWS + draw;
   if (role === TEX_ROLE.sideRot) {
-    const side = texTile(set, TEX_ROLE.side, draw);
+    const side = texTile(set, TEX_ROLE.side, draw), sa = texAlpha(set, TEX_ROLE.side, draw);
     for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) {
       const o = (x * 16 + y) * 3;
       tile.set(x, y, [side[o], side[o + 1], side[o + 2]]);
+      tile.setA(x, y, sa[x * 16 + y]);
     }
+  } else if (rawCache.has(rawId)) {
+    const raw = rawCache.get(rawId);
+    tile.px.set(raw.px); tile.a.set(raw.a);
   } else {
-    const painter = role === TEX_ROLE.front ? def.front ?? def.side
-      : role === TEX_ROLE.bottom ? def.bottom ?? def.top
-      : role === TEX_ROLE.top ? def.top : def.side;
-    painter(tile, rnd);
+    painterOf(role)(tile, rng(0x9e3779b1 ^ (set * 7919 + draw * 104729 + canon * 1299709)));
+    rawCache.set(rawId, { px: tile.px.slice(), a: tile.a.slice() });
   }
   // Même luminosité moyenne que la couleur du bloc (blocks.json) : les motifs du shader assombrissent
   // un peu leur couleur de base (grain ~0,92) et le rendu (ACES) délave les tons trop clairs.
-  const ref = REF[set][role === TEX_ROLE.top ? 'top' : role === TEX_ROLE.bottom ? 'bottom' : 'side'];
+  const ref = def.norm === false ? null : REF[set][def.norm ?? (role === TEX_ROLE.top ? 'top' : role === TEX_ROLE.bottom ? 'bottom' : 'side')];
   if (ref) {
-    let sum = 0;
-    for (let i = 0; i < 256; i++) sum += lum(tile.px[i * 3], tile.px[i * 3 + 1], tile.px[i * 3 + 2]);
-    const k = Math.max(0.55, Math.min(1.2, (lum(...ref) * 0.92) / Math.max(1e-3, sum / 256)));
+    // Moyenne sur les pixels visibles seulement (verre, grilles : le reste est ajouré).
+    let sum = 0, n = 0;
+    for (let i = 0; i < 256; i++) if (tile.a[i] >= 0.5) { sum += lum(tile.px[i * 3], tile.px[i * 3 + 1], tile.px[i * 3 + 2]); n++; }
+    const k = Math.max(0.55, Math.min(1.2, (lum(...ref) * 0.92) / Math.max(1e-3, sum / Math.max(1, n))));
     for (let i = 0; i < tile.px.length; i++) tile.px[i] *= k;
   }
   for (let i = 0; i < tile.px.length; i++) tile.px[i] = clamp01(tile.px[i]);
   cache.set(id, tile.px);
+  alphaCache.set(id, tile.a);
   return tile.px;
+}
+
+const alphaCache = new Map();
+/**
+ * Opacité d'une tuile : Float32Array 16×16 (ligne 0 = haut). < 0,5 : pixel ajouré ;
+ * de 0,5 à 0,98 : visible mais sans ombre portée (verre).
+ */
+export function texAlpha(set, role, draw = 0) {
+  const id = (set * TEX_ROLES + role) * TEX_DRAWS + draw;
+  if (!alphaCache.has(id)) texTile(set, role, draw);
+  return alphaCache.get(id);
+}
+
+/** Variante de shader d'un rôle donné (portes, trappes, vitres : le mailleur choisit le rôle). */
+export function texRoleVariant(num, role) {
+  return TEX_VARIANT + TEX_SET[num] * TEX_ROLES + role;
 }
 
 /** Couleur d'un pixel pour les icônes : (px, py) avec py = 15 en haut, comme dans le shader. */
@@ -705,21 +750,29 @@ export function texPixel(num, role, px, py, draw = 0) {
   return [t[o], t[o + 1], t[o + 2]];
 }
 
+/** Opacité d'un pixel pour les icônes, mêmes coordonnées que texPixel. */
+export function texPixelA(num, role, px, py, draw = 0) {
+  return texAlpha(TEX_SET[num], role, draw)[(15 - py) * 16 + px];
+}
+
 /**
  * Atlas pour le shader : 64 tuiles par ligne, tuile n° (5 × jeu + rôle) × 4 + tirage ;
  * dans chaque tuile, la ligne 0 est le bas (coordonnées du shader, y vers le haut).
  */
+export function texAtlasSize() {
+  return { width: 64 * 16, height: Math.max(1, Math.ceil(TEX_TILE_COUNT / 64)) * 16 };
+}
 export function texAtlasPixels() {
-  const perRow = 64, rows = Math.max(1, Math.ceil(TEX_TILE_COUNT / perRow));
-  const w = perRow * 16, h = rows * 16;
+  const perRow = 64;
+  const { width: w, height: h } = texAtlasSize();
   const data = new Uint8Array(w * h * 4);
   for (let s = 0; s < TEX_SET_COUNT; s++) for (let r = 0; r < TEX_ROLES; r++) for (let d = 0; d < TEX_DRAWS; d++) {
     const n = (s * TEX_ROLES + r) * TEX_DRAWS + d;
     const ox = (n % perRow) * 16, oy = Math.floor(n / perRow) * 16;
-    const t = texTile(s, r, d);
+    const t = texTile(s, r, d), a = texAlpha(s, r, d);
     for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) {
       const from = ((15 - y) * 16 + x) * 3, to = ((oy + y) * w + ox + x) * 4;
-      data[to] = t[from] * 255; data[to + 1] = t[from + 1] * 255; data[to + 2] = t[from + 2] * 255; data[to + 3] = 255;
+      data[to] = t[from] * 255; data[to + 1] = t[from + 1] * 255; data[to + 2] = t[from + 2] * 255; data[to + 3] = Math.round(a[(15 - y) * 16 + x] * 255);
     }
   }
   return { data, width: w, height: h };

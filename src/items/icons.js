@@ -7,7 +7,7 @@ import { explosivePixel } from './explosiveTexture.js';
 import { modelBoxes, CONN, POLE, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
 import { STATION_MODELS, stationRole, stationOffset, stationEndsX } from '../world/stationModels.js';
 import { MASKS_OBJETS } from './iconMasks.js';
-import { TEX_SET, TEX_FRONT, TEX_ROLE, texPixel } from '../world/blockTextures.js';
+import { TEX_SET, TEX_FRONT, TEX_ROLE, texPixel, texPixelA } from '../world/blockTextures.js';
 import { drawFlowerSprite, drawSunflowerHead, drawBlackRose } from './flowerSprites.js';
 
 // Légende : h = couleur du matériau, H = matériau clair, D = matériau sombre,
@@ -1526,6 +1526,11 @@ function drawSprite(ctx, pixels) {
 
 /** Porte vue de face : cadre, lattes et fenêtre (même forme que le motif du terrain, par essence). */
 function drawDoor(ctx, def) {
+  if (TEX_SET[def.num] >= 0) { // porte peinte (cuivre) : haut puis bas, 16 × 32
+    drawPaintedTile(ctx, def, TEX_ROLE.top, 8, 0, 1, 0);
+    drawPaintedTile(ctx, def, TEX_ROLE.bottom, 8, 16, 1, 0);
+    return;
+  }
   const ess = ESSENCES.indexOf(def.key.replace(/^porte_/, ''));
   const c = def.side;
   for (let y = 0; y < 32; y++) {
@@ -1561,7 +1566,20 @@ function drawLadder(ctx, def) {
   for (let y = 4; y < 32; y += 8) { ctx.fillStyle = rgbArr(def.side, 0.95); ctx.fillRect(8, y, 14, 2); ctx.fillStyle = rgbArr(def.side, 0.7); ctx.fillRect(8, y + 2, 14, 1); }
 }
 
+/** Tuile peinte (world/blockTextures.js) dessinée à plat, pixels de `scale` ; ajourés : voile léger ou vide. */
+function drawPaintedTile(ctx, def, role, x0, y0, scale, veil) {
+  for (let py = 0; py < 16; py++) for (let px = 0; px < 16; px++) {
+    const a = texPixelA(def.num, role, px, 15 - py);
+    if (a < 0.5 && !veil) continue;
+    ctx.globalAlpha = a < 0.5 ? veil : 1;
+    ctx.fillStyle = rgbArr(texPixel(def.num, role, px, 15 - py), a < 0.5 ? 1.1 : 1);
+    ctx.fillRect(x0 + px * scale, y0 + py * scale, scale, scale);
+  }
+  ctx.globalAlpha = 1;
+}
+
 function drawPane(ctx, def) {
+  if (TEX_SET[def.num] >= 0) { drawPaintedTile(ctx, def, TEX_ROLE.side, 0, 0, 2, def.pattern === 'glass' ? 0.3 : 0); return; }
   if (def.pattern === 'glass') {
     ctx.fillStyle = 'rgba(200,228,236,0.35)'; ctx.fillRect(2, 2, 28, 28);
     ctx.fillStyle = rgbArr(def.side, 1.05);
@@ -1887,8 +1905,10 @@ function drawBlock(ctx, def) {
       for (let x = 0; x < 32; x += 2) {
         const [col, k] = blockPixel(def, fi, x, y, f.color, f.k * (0.9 + hashPix(x, y, def.num * 3 + fi) * 0.2));
         if (glass) {
-          const edge = x < 4 || x > 27 || hashPix(x, y, 3) > 0.92;
-          ctx.fillStyle = edge ? rgbArr(col, 1.05) : rgbArr(col, k);
+          const painted = TEX_SET[def.num] >= 0;
+          const edge = painted ? texPixelA(def.num, fi === 0 ? TEX_ROLE.top : TEX_ROLE.side, ...facePx(fi, x, y, false)) >= 0.5
+            : x < 4 || x > 27 || hashPix(x, y, 3) > 0.92;
+          ctx.fillStyle = edge ? rgbArr(col, painted ? k * 1.1 : 1.05) : rgbArr(col, k);
           ctx.globalAlpha = edge ? 1 : 0.3;
         } else ctx.fillStyle = rgbArr(col, k);
         ctx.fillRect(x, y, 2, 2);
@@ -2290,9 +2310,10 @@ export function blockFacePixels(num, face) {
       if (face === 'side' && (def.pattern === 'grass' || def.pattern === 'nylium')) col = j < 3 + hashPix(x, 0, 4) * 3 ? def.top : def.side;
       let a = 255;
       if (glass) {
-        const edge = i === 0 || i === 15 || j === 0 || j === 15 || hashPix(x, y, 3) > 0.92;
+        const edge = TEX_SET[def.num] >= 0 ? texPixelA(def.num, face === 'top' ? TEX_ROLE.top : TEX_ROLE.side, i, 15 - j) >= 0.5
+          : i === 0 || i === 15 || j === 0 || j === 15 || hashPix(x, y, 3) > 0.92;
         if (edge) k = 1.05; else a = 70;
-      }
+      } else if (TEX_SET[def.num] >= 0 && texPixelA(def.num, face === 'top' ? TEX_ROLE.top : TEX_ROLE.side, i, 15 - j) < 0.5) a = 0; // grilles
       const o = (j * 16 + i) * 4;
       out[o] = col[0] * 255 * k; out[o + 1] = col[1] * 255 * k; out[o + 2] = col[2] * 255 * k; out[o + 3] = a;
     }
