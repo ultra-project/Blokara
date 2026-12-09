@@ -162,6 +162,9 @@ export class InventoryScreen {
     else this.build();
     this.root.classList.remove('hidden');
     this.root.classList.add('still'); // les reconstructions suivantes (onglets, recherche) ne rejouent pas l'animation d'ouverture
+    // Le livre a été posé pendant build(), quand l'animation d'ouverture rétrécissait encore le cadre :
+    // on le replace sur le cadre à sa vraie taille, sinon il se colle à l'inventaire.
+    if (!this.loading) this.placeBook();
     document.exitPointerLock();
   }
 
@@ -402,7 +405,13 @@ export class InventoryScreen {
     this.hovered = null;
     this.render();
     this.fit();
-    if (bookable && this.bookOpen) { this.renderBook(); this.placeBook(); }
+    if (bookable && this.bookOpen) {
+      this.renderBook(); this.placeBook();
+      // Le cadre peut encore changer de taille après coup (avatar 3D, polices, nom en bas) : le livre suit.
+      this.bookRO ??= new ResizeObserver(() => { if (this.isOpen && !this.loading) { this.fit(); this.placeBook(); } });
+      this.bookRO.disconnect();
+      this.bookRO.observe(this.root.querySelector('.frame'));
+    } else this.bookRO?.disconnect();
     const input = this.root.querySelector('.search');
     if (input) {
       input.addEventListener('input', () => { this.search = input.value; this.creativePage = 0; this.build(); });
