@@ -1,22 +1,34 @@
 // Ce qui entoure le joueur, vu par les sons d'ambiance, la musique et les particules :
-// est-il sous terre ? y a-t-il de la lave, des torches, des feuillages tout près ?
+// est-il sous terre ? y a-t-il de la lave, des torches, des feuillages, des feux, des fourneaux allumés tout près ?
 //
 // Le monde ne tient pas de liste des torches : on balaie donc un petit volume autour du joueur,
 // quelques blocs par image (un tour complet en moins d'une seconde), ce qui ne coûte presque rien.
 // Logique pure (le monde est injecté) : testée dans tests/audio.test.js.
 
-const KIND_TORCH = 1, KIND_LAVA = 2, KIND_LEAVES = 3;
+const KIND_TORCH = 1, KIND_LAVA = 2, KIND_LEAVES = 3, KIND_FIRE = 4, KIND_SOUL_FIRE = 5, KIND_FURNACE = 6;
 export const MAX_TORCHES = 24;
+export const MAX_FIRES = 40;
+export const MAX_LAVA_TOPS = 32;
+export const MAX_FURNACES = 12;
+const FURNACE_KIND = { fourneau: 0, haut_fourneau: 1, fumoir: 2 };
+const FACING_INDEX = { n: 0, e: 1, s: 2, w: 3 };
 
-/** Classe chaque numéro de bloc : torche, lave, feuillage ou rien. */
+/** Classe chaque numéro de bloc : torche, lave, feuillage, feu, fourneau allumé ou rien. */
 export function buildKindTable(blockDefs) {
   const kinds = new Uint8Array(blockDefs.length);
   blockDefs.forEach((def, i) => {
     if (def.model === 'torch') kinds[i] = KIND_TORCH;
     else if (def.layer === 'lava' || def.pattern === 'lava') kinds[i] = KIND_LAVA;
     else if (def.pattern === 'leaves') kinds[i] = KIND_LEAVES;
+    else if (def.pattern === 'fire') kinds[i] = def.key === 'feu_ames' ? KIND_SOUL_FIRE : KIND_FIRE;
+    else if (def.pattern === 'furnace' && def.state?.lit === true) kinds[i] = KIND_FURNACE;
   });
   return kinds;
+}
+
+/** Fourneau allumé `def` : (sorte 0 fourneau / 1 haut fourneau / 2 fumoir, direction de la bouche 0..3 = n e s w). */
+function furnaceInfo(def) {
+  return [FURNACE_KIND[def.key] ?? 0, FACING_INDEX[def.state.facing] ?? 0];
 }
 
 export class Surroundings {
@@ -41,6 +53,14 @@ export class Surroundings {
     this.lavaCount = 0;
     this.lava = { x: 0, y: 0, z: 0, distance: Infinity }; // lave la plus proche
     this.leaves = 0;
+    this.fires = new Float32Array(MAX_FIRES * 4);       // (x, y, z, âmes ? 1 : 0), centres des feux
+    this.fireCount = 0;
+    this.fire = { x: 0, y: 0, z: 0, distance: Infinity }; // feu le plus proche (crépitement)
+    this.lavaTops = new Float32Array(MAX_LAVA_TOPS * 3); // surfaces de lave à l'air libre (bulles)
+    this.lavaTopCount = 0;
+    this.furnaces = new Float32Array(MAX_FURNACES * 5);  // (x, y, z, sorte, bouche) des fourneaux allumés
+    this.furnaceCount = 0;
+    this.blockDefs = blockDefs;
     // État courant (mis à jour par updateContext).
     this.exposure = 1;       // lumière du ciel à la tête, 0..1
     this.underground = false;
@@ -50,7 +70,11 @@ export class Surroundings {
     // Tour en cours.
     this.cursor = 0;
     this.origin = { x: 0, y: 0, z: 0 };
-    this.pending = { torches: new Float32Array(MAX_TORCHES * 3), torchCount: 0, lavaCount: 0, lava: { x: 0, y: 0, z: 0, d2: Infinity }, leaves: 0 };
+    this.pending = {
+      torches: new Float32Array(MAX_TORCHES * 3), torchCount: 0, lavaCount: 0, lava: { x: 0, y: 0, z: 0, d2: Infinity }, leaves: 0,
+      fires: new Float32Array(MAX_FIRES * 4), fireCount: 0, fire: { x: 0, y: 0, z: 0, d2: Infinity },
+      lavaTops: new Float32Array(MAX_LAVA_TOPS * 3), lavaTopCount: 0, furnaces: new Float32Array(MAX_FURNACES * 5), furnaceCount: 0,
+    };
     this.contextTimer = 0;
     this.passes = 0;
   }
@@ -63,11 +87,13 @@ export class Surroundings {
       if (this.cursor === 0) {
         this.origin.x = Math.floor(p.x); this.origin.y = Math.floor(p.y); this.origin.z = Math.floor(p.z);
         pending.torchCount = 0; pending.lavaCount = 0; pending.leaves = 0; pending.lava.d2 = Infinity;
+        pending.fireCount = 0; pending.fire.d2 = Infinity; pending.lavaTopCount = 0; pending.furnaceCount = 0;
       }
       const i = this.cursor;
       const lx = i % side, lz = Math.floor(i / side) % side, ly = Math.floor(i / (side * side));
       const x = this.origin.x + lx - radius, y = this.origin.y + ly - halfHeight, z = this.origin.z + lz - radius;
-      const kind = kinds[world.getBlock(x, y, z)];
+      const num = world.getBlock(x, y, z);
+      const kind = kinds[num];
       if (kind === KIND_TORCH) {
         if (pending.torchCount < MAX_TORCHES) {
           const k = pending.torchCount++ * 3;
@@ -78,7 +104,25 @@ export class Surroundings {
         const dx = x + 0.5 - p.x, dy = y + 0.5 - p.y, dz = z + 0.5 - p.z;
         const d2 = dx * dx + dy * dy + dz * dz;
         if (d2 < pending.lava.d2) { pending.lava.d2 = d2; pending.lava.x = x + 0.5; pending.lava.y = y + 0.5; pending.lava.z = z + 0.5; }
+        // Surface à l'air libre : on y fait éclater des bulles (une case sur deux au hasard, pour varier).
+        if (pending.lavaTopCount < MAX_LAVA_TOPS && ((x * 7 + z * 13 + this.passes) & 1) === 0 && world.getBlock(x, y + 1, z) === 0) {
+          const k = pending.lavaTopCount++ * 3;
+          pending.lavaTops[k] = x + 0.5; pending.lavaTops[k + 1] = y + 0.9; pending.lavaTops[k + 2] = z + 0.5;
+        }
       } else if (kind === KIND_LEAVES) pending.leaves++;
+      else if (kind === KIND_FIRE || kind === KIND_SOUL_FIRE) {
+        if (pending.fireCount < MAX_FIRES) {
+          const k = pending.fireCount++ * 4;
+          pending.fires[k] = x + 0.5; pending.fires[k + 1] = y; pending.fires[k + 2] = z + 0.5; pending.fires[k + 3] = kind === KIND_SOUL_FIRE ? 1 : 0;
+        }
+        const dx = x + 0.5 - p.x, dy = y + 0.5 - p.y, dz = z + 0.5 - p.z;
+        const d2 = dx * dx + dy * dy + dz * dz;
+        if (d2 < pending.fire.d2) { pending.fire.d2 = d2; pending.fire.x = x + 0.5; pending.fire.y = y + 0.5; pending.fire.z = z + 0.5; }
+      } else if (kind === KIND_FURNACE && pending.furnaceCount < MAX_FURNACES) {
+        const [sort, face] = furnaceInfo(this.blockDefs[num]);
+        const k = pending.furnaceCount++ * 5;
+        pending.furnaces[k] = x + 0.5; pending.furnaces[k + 1] = y; pending.furnaces[k + 2] = z + 0.5; pending.furnaces[k + 3] = sort; pending.furnaces[k + 4] = face;
+      }
 
       if (++this.cursor >= this.total) { // tour terminé : on publie
         this.cursor = 0;
@@ -89,6 +133,12 @@ export class Surroundings {
         this.leaves = pending.leaves;
         this.lava.x = pending.lava.x; this.lava.y = pending.lava.y; this.lava.z = pending.lava.z;
         this.lava.distance = Math.sqrt(pending.lava.d2);
+        for (const [list, count] of [['fires', 'fireCount'], ['lavaTops', 'lavaTopCount'], ['furnaces', 'furnaceCount']]) {
+          const sw = this[list]; this[list] = pending[list]; pending[list] = sw;
+          this[count] = pending[count];
+        }
+        this.fire.x = pending.fire.x; this.fire.y = pending.fire.y; this.fire.z = pending.fire.z;
+        this.fire.distance = Math.sqrt(pending.fire.d2);
       }
     }
   }

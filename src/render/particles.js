@@ -229,8 +229,8 @@ export class ParticleSystem {
     };
     scene?.add(this.points);
 
-    // Accumulateurs des émetteurs continus (torches, bulles, lave).
-    this.acc = { bubbles: 0, lava: 0 };
+    // Accumulateurs des émetteurs continus (torches, bulles, lave, feux, fourneaux).
+    this.acc = { bubbles: 0, lava: 0, pops: 0 };
     this.frame = 0;
   }
 
@@ -402,6 +402,90 @@ export class ParticleSystem {
   ignite(x, y, z) {
     for (let i = 0; i < 14; i++) this.spark(x + 0.5, y + 1, z + 0.5, rnd(-2, 2), rnd(1, 3.5), rnd(-2, 2), rnd(0.3, 0.6), rnd(0.05, 0.09), 8);
     for (let i = 0; i < 3; i++) this.smoke(x + 0.5 + rnd(-0.2, 0.2), y + 1.1, z + 0.5 + rnd(-0.2, 0.2), 0.35, 0.14, 0.9);
+  }
+
+  /** Braise d'un feu : carré lumineux qui monte en tournoyant, refroidit et s'éteint. */
+  ember(x, y, z, soul = false, up = 1) {
+    const hot = Math.random();
+    const r = soul ? 0.35 + 0.3 * hot : 1, g = soul ? 0.85 + 0.15 * hot : 0.42 + 0.4 * hot, b = soul ? 1 : 0.08 + 0.2 * hot * hot;
+    this.pool.spawn(x, y, z, rnd(-0.5, 0.5), rnd(1.2, 2.8) * up, rnd(-0.5, 0.5), rnd(0.8, 1.8), rnd(0.035, 0.07),
+      r, g, b, 1, SHAPE.GLOW, -0.6, 0.9, FLAG.FADE | FLAG.SHRINK);
+  }
+
+  /** Fumée d'un feu : carrés gris sombre qui montent, s'élargissent et se dissipent. */
+  fireSmoke(x, y, z, shade = 0.16, size = 0.22, life = 2.2) {
+    const s = shade * rnd(0.75, 1.25);
+    this.pool.spawn(x, y, z, rnd(-0.12, 0.12), rnd(0.7, 1.3), rnd(-0.12, 0.12), life * rnd(0.75, 1.25), size * rnd(0.8, 1.2),
+      s, s * 0.97, s * 0.95, 0.62, SHAPE.SQUARE, -0.5, 0.7, FLAG.FADE, 2.4);
+  }
+
+  /** Bloc dévoré par les flammes : il s'effondre en braises, en cendres et en fumée noire. */
+  burnUp(x, y, z, num) {
+    const def = BLOCK_DEFS[num];
+    for (let i = 0; i < 22; i++) this.ember(x + rnd(0.1, 0.9), y + rnd(0.1, 0.9), z + rnd(0.1, 0.9), false, rnd(0.6, 1.6));
+    // Débris carbonisés : la couleur du bloc, noircie, qui retombe.
+    const c = def?.side ?? [0.4, 0.3, 0.2];
+    for (let i = 0; i < 12; i++) {
+      const k = rnd(0.12, 0.3);
+      this.pool.spawn(x + rnd(0.1, 0.9), y + rnd(0.2, 0.9), z + rnd(0.1, 0.9), rnd(-1.2, 1.2), rnd(0.5, 2.5), rnd(-1.2, 1.2),
+        rnd(0.6, 1.2), rnd(0.06, 0.12), c[0] * k + 0.04, c[1] * k + 0.02, c[2] * k, 1, SHAPE.SQUARE, GRAVITY, 0.5, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    // Cendres grises qui flottent.
+    for (let i = 0; i < 10; i++) {
+      const g = rnd(0.45, 0.7);
+      this.pool.spawn(x + rnd(0, 1), y + rnd(0.3, 1), z + rnd(0, 1), rnd(-0.4, 0.4), rnd(0.2, 0.9), rnd(-0.4, 0.4),
+        rnd(1.5, 3), rnd(0.03, 0.05), g, g, g * 0.97, 0.9, SHAPE.SQUARE, 0.6, 1.4, FLAG.FADE);
+    }
+    for (let i = 0; i < 6; i++) this.fireSmoke(x + rnd(0.2, 0.8), y + rnd(0.5, 1), z + rnd(0.2, 0.8), 0.09, 0.32, 2.8);
+  }
+
+  /** Un feu prend : petite gerbe d'étincelles ; un feu s'éteint : bouffée de fumée, ou de vapeur. */
+  fireSpread(x, y, z) {
+    for (let i = 0; i < 6; i++) this.spark(x + 0.5 + rnd(-0.3, 0.3), y + 0.3, z + 0.5 + rnd(-0.3, 0.3), rnd(-1.2, 1.2), rnd(1, 2.5), rnd(-1.2, 1.2), rnd(0.3, 0.6), rnd(0.05, 0.08), 6);
+  }
+  fireOut(x, y, z, steam = false) {
+    if (steam) {
+      for (let i = 0; i < 12; i++) {
+        const s = rnd(0.8, 0.95);
+        this.pool.spawn(x + rnd(0.2, 0.8), y + rnd(0.1, 0.5), z + rnd(0.2, 0.8), rnd(-0.3, 0.3), rnd(1, 2), rnd(-0.3, 0.3),
+          rnd(0.8, 1.4), rnd(0.18, 0.3), s, s, s, 0.6, SHAPE.SQUARE, -0.4, 1.2, FLAG.FADE, 1.8);
+      }
+      return;
+    }
+    for (let i = 0; i < 3; i++) this.fireSmoke(x + rnd(0.3, 0.7), y + 0.3, z + rnd(0.3, 0.7), 0.2, 0.16, 1.4);
+  }
+
+  /** Bulle de lave : un dôme de croûte gonfle, puis éclate en gouttes incandescentes. */
+  lavaPop(x, y, z) {
+    const big = Math.random() < 0.3;
+    this.pool.spawn(x, y + 0.02, z, 0, 0.12, 0, 0.32, big ? 0.16 : 0.1, 0.55, 0.12, 0.03, 1, SHAPE.SQUARE, 0, 0, FLAG.SHRINK, big ? 1.4 : 1);
+    setTimeout(() => {
+      const n = big ? 12 : 6;
+      for (let i = 0; i < n; i++) {
+        const a = Math.random() * Math.PI * 2, sp = rnd(0.4, big ? 1.8 : 1.1);
+        const hot = Math.random();
+        this.pool.spawn(x, y + 0.08, z, Math.cos(a) * sp, rnd(2.2, big ? 5 : 3.6), Math.sin(a) * sp, rnd(0.5, 1.1), rnd(0.05, 0.09),
+          1, 0.35 + 0.45 * hot, 0.04 + 0.15 * hot, 1, i % 3 === 0 ? SHAPE.GLOW : SHAPE.SQUARE, 14, 0.2, FLAG.COLLIDE | FLAG.SHRINK);
+      }
+      if (big) for (let i = 0; i < 2; i++) this.fireSmoke(x + rnd(-0.2, 0.2), y + 0.2, z + rnd(-0.2, 0.2), 0.14, 0.18, 1.6);
+    }, 300);
+  }
+
+  /** Fourneau allumé : fumée par le haut, braises qui s'échappent de la bouche, selon la sorte. */
+  furnaceTick(x, y, z, sort, face, dt) {
+    const fx = face === 1 ? 1 : face === 3 ? -1 : 0, fz = face === 0 ? -1 : face === 2 ? 1 : 0;
+    const smokeRate = sort === 2 ? 3.2 : sort === 1 ? 1.6 : 1.1;
+    if (Math.random() < dt * smokeRate) {
+      if (sort === 2) this.fireSmoke(x + rnd(-0.25, 0.25), y + 1.05, z + rnd(-0.25, 0.25), 0.42, 0.28, 3.2); // fumoir : épaisse fumée claire
+      else this.fireSmoke(x + rnd(-0.2, 0.2), y + 1.05, z + rnd(-0.2, 0.2), sort === 1 ? 0.3 : 0.2, 0.2, 2.2);
+    }
+    // Étincelles par la bouche (le haut fourneau en crache davantage, et par le haut aussi).
+    if (Math.random() < dt * (sort === 1 ? 2.4 : sort === 2 ? 0.5 : 1.0)) {
+      const out = rnd(0.6, 1.6);
+      this.spark(x + fx * 0.52 + (fz ? rnd(-0.2, 0.2) : 0), y + rnd(0.2, 0.4), z + fz * 0.52 + (fx ? rnd(-0.2, 0.2) : 0),
+        fx * out + rnd(-0.3, 0.3), rnd(0.6, 1.8), fz * out + rnd(-0.3, 0.3), rnd(0.4, 0.8), rnd(0.04, 0.07), 5);
+    }
+    if (sort === 1 && Math.random() < dt * 1.5) this.ember(x + rnd(-0.2, 0.2), y + 1.02, z + rnd(-0.2, 0.2), false, 1.3);
   }
 
   // --- Lot 6a : créatures --------------------------------------------------------------------------------
@@ -747,6 +831,28 @@ export class ParticleSystem {
           this.spark(l.x + rnd(-0.5, 0.5), l.y + 0.45, l.z + rnd(-0.5, 0.5), rnd(-0.6, 0.6), rnd(1.5, 4), rnd(-0.6, 0.6), rnd(0.5, 1.1), rnd(0.06, 0.11), 7);
         }
       }
+      // Bulles qui éclatent à la surface de la lave.
+      const tops = around.lavaTopCount ?? 0;
+      if (tops > 0) {
+        this.acc.pops += dt * Math.min(5, tops * 0.12);
+        while (this.acc.pops >= 1) {
+          this.acc.pops -= 1;
+          const k = Math.floor(Math.random() * tops) * 3, L = around.lavaTops;
+          this.lavaPop(L[k] + rnd(-0.4, 0.4), L[k + 1], L[k + 2] + rnd(-0.4, 0.4));
+        }
+      }
+      // Feux : braises qui montent, fumée sombre, étincelles qui crépitent.
+      const fires = around.fireCount ?? 0;
+      const F = around.fires;
+      const share = fires > 16 ? 16 / fires : 1; // un grand incendie ne sature pas le pool
+      for (let i = 0; i < fires; i++) {
+        const x = F[i * 4], y = F[i * 4 + 1], z = F[i * 4 + 2], soul = F[i * 4 + 3] > 0.5;
+        if (Math.random() < dt * 3 * share) this.ember(x + rnd(-0.4, 0.4), y + rnd(0.2, 0.9), z + rnd(-0.4, 0.4), soul);
+        if (!soul && Math.random() < dt * 1.4 * share) this.fireSmoke(x + rnd(-0.3, 0.3), y + rnd(1, 1.4), z + rnd(-0.3, 0.3));
+        if (Math.random() < dt * 0.35 * share) this.fireSpread(x - 0.5, y, z - 0.5);
+      }
+      const furn = around.furnaceCount ?? 0, U = around.furnaces;
+      for (let i = 0; i < furn; i++) this.furnaceTick(U[i * 5], U[i * 5 + 1], U[i * 5 + 2], U[i * 5 + 3], U[i * 5 + 4], dt);
     }
     if (headInWater) {
       this.acc.bubbles += dt * 7;
@@ -830,6 +936,9 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('firework:trail', (e) => particles.rocketTrail(e.x, e.y, e.z)),
     events.on('firework:burst', (e) => particles.fireworkBurst(e.x, e.y, e.z, e.palette, e.shape)),
     events.on('fire:charge', (e) => { if (Number.isFinite(e.x)) particles.ignite(e.x, e.y, e.z); }),
+    events.on('fire:burn', (e) => particles.burnUp(e.x, e.y, e.z, e.num)),
+    events.on('fire:spread', (e) => particles.fireSpread(e.x, e.y, e.z)),
+    events.on('fire:out', (e) => particles.fireOut(e.x, e.y, e.z, e.steam)),
     events.on('arrow:trail', (e) => particles.arrowTrail(e.x, e.y, e.z, e.vx, e.vy, e.vz, e.color)),
     events.on('arrow:effect', (e) => particles.arrowEffect(e.x, e.y, e.z, e.color)),
     events.on('mob:effect', (e) => particles.mobEffect(e.x, e.y, e.z, e.h, e.w, e.color, e.age)),

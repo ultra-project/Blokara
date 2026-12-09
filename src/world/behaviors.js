@@ -104,3 +104,17 @@ export function registerScheduledTick(key, fn) { scheduledTicks.set(key, fn); }
 export function hasRandomTick(num) { return lookup(randomTicks, num) !== null; }
 export function randomTick(ctx) { lookup(randomTicks, ctx.num)?.(ctx); }
 export function scheduledTick(ctx) { lookup(scheduledTicks, ctx.num)?.(ctx); }
+
+// Tick programmé dès qu'un bloc apparaît (feu : il vit, grandit et se propage par ses ticks).
+const setTicks = new Map();
+let setTickCache = null;
+/** Le bloc `key` reçoit un tick programmé `delay` ticks après chaque pose ou changement d'état. */
+export function registerTickOnSet(key, delay) { setTicks.set(key, delay); setTickCache = null; }
+/** Délai du tick programmé à la pose du bloc `num` (0 = aucun). */
+export function tickOnSet(num) {
+  if (!setTickCache) {
+    setTickCache = new Uint16Array(BLOCK_DEFS.length);
+    for (let n = 0; n < BLOCK_DEFS.length; n++) setTickCache[n] = lookup(setTicks, n) ?? 0;
+  }
+  return setTickCache[num] ?? 0;
+}

@@ -8,6 +8,7 @@
 // Orientation (`facing`, n = −Z, e = +X, s = +Z, w = −X), voir l'en-tête de mesher.js :
 //   escaliers, portes, portillons, lits : direction du regard du poseur ;
 //   torche murale, échelle, lianes, trappe posée sur un côté : direction opposée au support.
+import { neighbourCatch } from '../world/flammability.js';
 import {
   registerShape, registerPlacement, registerUse, registerBreak, resetShapeCache, FULL,
 } from '../world/behaviors.js';
@@ -235,8 +236,9 @@ export function canSurvive(world, num, x, y, z) {
       if (d.key === 'herbe_courte_seche' || d.key === 'hautes_herbes_seches') return SOIL.has(bd?.key) || SAND.has(bd?.key) || bd?.key === 'terre_cuite';
       if (d.key === 'canne_a_sucre') return bd?.key === 'canne_a_sucre' || SOIL.has(bd?.key) || SAND.has(bd?.key);
       if (d.waterlogged) return sturdy(below) || bd?.key === d.key; // algues, varech (empilable)
-      // Feu : sur un bloc plein ; feu des âmes : sur le sable ou la terre des âmes.
-      if (d.key === 'feu') return sturdy(below);
+      // Feu : sur un bloc plein, ou accroché à un bloc qui brûle (mur de planches, feuillage, plafond
+      // de bois) ; feu des âmes : sur le sable ou la terre des âmes.
+      if (d.key === 'feu') return sturdy(below) || neighbourCatch(world, x, y, z) > 0;
       if (d.key === 'feu_ames') return SOUL.has(bd?.key);
       // Champignons et racines de la Fournaise : sur champylium (ou terre des âmes, ou une terre).
       if (d.key === 'champignon_carmin' || d.key === 'champignon_biscornu' || d.key.startsWith('racines_')) {

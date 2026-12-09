@@ -104,6 +104,21 @@ export function lavaSound(ctx, out, t) {
   return time - t + 0.05;
 }
 
+const BIG_FIRE = { big: true };
+/** Feu : crépitements secs (bois qui éclate) sur un souffle sourd ; `big` : incendie, plus de souffle. */
+export function fireSound(ctx, out, t, p = null) {
+  const big = !!p?.big;
+  noise(ctx, t, 0.5).connect(filter(ctx, 'lowpass', big ? 520 : 380, 0.7)).connect(envAD(ctx, t, 0.12, 0.38, big ? 0.55 : 0.28)).connect(out);
+  const n = 3 + Math.floor(Math.random() * (big ? 9 : 5));
+  let time = t + rand(0, 0.05);
+  for (let i = 0; i < n; i++) {
+    noise(ctx, time, 0.025).connect(filter(ctx, 'bandpass', rand(1800, 5200), 3)).connect(envAD(ctx, time, 0.0008, rand(0.006, 0.018), rand(0.25, 0.75))).connect(out);
+    if (Math.random() < 0.18) noise(ctx, time, 0.05).connect(filter(ctx, 'bandpass', rand(500, 900), 2)).connect(envAD(ctx, time, 0.002, 0.04, 0.5)).connect(out);
+    time += rand(0.015, 0.09);
+  }
+  return Math.max(0.5, time - t + 0.05);
+}
+
 /** Quelques bulles (sous l'eau). */
 export function bubblesSound(ctx, out, t) {
   const n = 2 + Math.floor(Math.random() * 4);
@@ -137,7 +152,7 @@ export class Ambience {
     this.gust = 0.5;
     this.gustTimer = 0;
     // Délais avant le prochain événement de chaque famille (secondes).
-    this.next = { drip: rand(2, 6), deep: rand(25, 60), bird: rand(2, 6), cricket: rand(1, 3), lava: 1, bubbles: 1 };
+    this.next = { drip: rand(2, 6), deep: rand(25, 60), bird: rand(2, 6), cricket: rand(1, 3), lava: 1, bubbles: 1, fire: 0.5 };
     engine.onStart(() => this.build());
   }
 
@@ -275,6 +290,16 @@ export class Ambience {
           next.cricket = rand(1.2, 4.5);
           this.around3D('ambiance:grillon', cricketSound, 5, 16, 0.5, -1);
         }
+      }
+    }
+    if ((around.fireCount ?? 0) > 0 && around.fire.distance < 14) {
+      if ((next.fire -= dt) <= 0) {
+        const f = around.fire, big = around.fireCount > 6;
+        next.fire = rand(0.18, 0.6) * (1 + f.distance / 8) / (big ? 1.8 : 1);
+        engine.play('ambiance:feu', fireSound, big ? BIG_FIRE : null, {
+          category: 'ambiance', priority: 0, gain: big ? 0.8 : 0.6,
+          x: f.x + rand(-1, 1), y: f.y, z: f.z + rand(-1, 1),
+        });
       }
     }
     if (around.lavaCount > 0 && around.lava.distance < 12) {

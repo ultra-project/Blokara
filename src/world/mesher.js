@@ -24,6 +24,7 @@
 //   info.y = type de face + 8 × (u + 64 × v), u et v en seizièmes (sprites seulement)
 //   info.z = ombrage directionnel × teinte de colonne × occlusion ambiante
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS, BLOCK_STYLE } from './blocks.js';
+import { CATCH } from './flammability.js';
 const PATTERN_COUNT = PATTERNS.length;
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
@@ -65,6 +66,7 @@ const LIQ_H = new Float32Array(BLOCK_COUNT);    // hauteur de la surface du liqu
 const SOLIDISH = new Uint8Array(BLOCK_COUNT);   // retient le liquide (ne tire pas sa surface vers le bas)
 const FALLING = new Uint8Array(BLOCK_COUNT);    // liquide qui tombe (colonne pleine)
 const WOOD = new Uint8Array(BLOCK_COUNT);       // essence de bois (motifs planches et portes), 0 = chêne
+const FRONT = new Uint8Array(BLOCK_COUNT).fill(255); // face avant (bouche des fourneaux), 255 = aucune
 /** Essences de bois, dans l'ordre des variantes du shader (TerrainMaterial.js). */
 export const ESSENCES = ['chene', 'epicea', 'bouleau', 'acajou', 'acacia', 'chene_noir', 'cerisier'];
 const essenceOf = (key) => {
@@ -96,6 +98,11 @@ for (let i = 0; i < BLOCK_COUNT; i++) {
     LIQ_H[i] = 8 / 9;
   }
   if (SPRITE_MODELS.has(d.model)) SPRITE_TILE[i] = spriteCount++;
+  // Fourneaux : variante = 4 × sorte (fourneau, haut fourneau, fumoir) + 2 × allumé (+1 sur la face avant).
+  if (d.pattern === 'furnace') {
+    WOOD[i] = 4 * Math.max(0, ['fourneau', 'haut_fourneau', 'fumoir'].indexOf(d.key)) + (d.state.lit ? 2 : 0);
+    FRONT[i] = { n: 5, e: 2, s: 4, w: 3 }[d.state.facing] ?? 5;
+  }
 }
 export const SPRITE_COUNT = spriteCount;
 if (PATTERN_COUNT > 64) throw new Error('Trop de motifs : info.x = motif + 64 × variante');
@@ -620,7 +627,7 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
             type = end ? FACE_TOP : FACE_SIDE;
             if (!end && (axis === 1 || dx !== 0)) pat += VARIANT; // fil du bois tourné
           }
-          pat += VARIANT * WOOD[id];
+          pat += VARIANT * (WOOD[id] + (FRONT[id] === f ? 1 : 0));
           const base = def[which];
           const start = solid.pos.length / 3;
           const bx = x + dx, by = y + dy, bz = z + dz;
@@ -721,6 +728,44 @@ const PILLOW = [0.98, 0.98, 0.96];
 const RIGID = new Set(['canne_a_sucre', 'toile', 'buisson_mort', 'champignon_brun', 'champignon_rouge']);
 const NO_JITTER = new Set(['canne_a_sucre', 'toile', 'varech', 'feu', 'feu_ames']);
 
+/**
+ * Feu : un brasier en volume plutôt qu'une simple croix. Au sol, deux grands plans en diagonale et
+ * quatre plans en couronne, plus hauts que la case (les flammes lèchent l'air au-dessus) ; contre
+ * chaque bloc inflammable voisin, une nappe de flammes plaquée sur sa face (mur qui brûle). Les
+ * flammes elles-mêmes sont dessinées et animées par le shader (TerrainMaterial.js, motif P_FIRE) ;
+ * le décalage de U donne à chaque plan ses propres langues de feu.
+ */
+function pushFire(t, def, x, y, z, tint, sky, blk) {
+  const info = def.patternId + VARIANT * SPRITE_TILE[def.num];
+  const below = at(x, y - 1, z);
+  const floor = OCCLUDES[below] === 1 || SOLIDISH[below] === 1;
+  const capped = OCCLUDES[at(x, y + 1, z)] === 1;
+  const h = capped ? 1 : 1.4, v = Math.round(h * 16);
+  const uv = (k) => [k * 12, 0, k * 12 + 16, 0, k * 12 + 16, v, k * 12, v]; // U < 64 (encodage du mailleur)
+  const quad = (p, k) => pushQuad(t, p, 0, 1, 0, WHITE, info, FACE_SPRITE, uv(k), tint, sky, blk, true);
+  if (floor) {
+    quad([x, y, z, x + 1, y, z + 1, x + 1, y + h, z + 1, x, y + h, z], 0);
+    quad([x, y, z + 1, x + 1, y, z, x + 1, y + h, z, x, y + h, z + 1], 1);
+    const i = 0.22, hh = Math.min(h, 1.15), vv = Math.round(hh * 16);
+    const ring = (p, k) => pushQuad(t, p, 0, 1, 0, WHITE, info, FACE_SPRITE, [k * 12, 0, k * 12 + 16, 0, k * 12 + 16, vv, k * 12, vv], tint, sky, blk, true);
+    ring([x, y, z + i, x + 1, y, z + i, x + 1, y + hh, z + i, x, y + hh, z + i], 2);
+    ring([x, y, z + 1 - i, x + 1, y, z + 1 - i, x + 1, y + hh, z + 1 - i, x, y + hh, z + 1 - i], 3);
+    ring([x + i, y, z, x + i, y, z + 1, x + i, y + hh, z + 1, x + i, y + hh, z], 1);
+    ring([x + 1 - i, y, z, x + 1 - i, y, z + 1, x + 1 - i, y + hh, z + 1, x + 1 - i, y + hh, z], 0);
+  }
+  // Murs qui brûlent : nappe de flammes contre chaque face inflammable.
+  const e = 0.04;
+  if (CATCH[at(x + 1, y, z)] > 0) quad([x + 1 - e, y, z, x + 1 - e, y, z + 1, x + 1 - e, y + 1, z + 1, x + 1 - e, y + 1, z], 2);
+  if (CATCH[at(x - 1, y, z)] > 0) quad([x + e, y, z + 1, x + e, y, z, x + e, y + 1, z, x + e, y + 1, z + 1], 3);
+  if (CATCH[at(x, y, z + 1)] > 0) quad([x + 1, y, z + 1 - e, x, y, z + 1 - e, x, y + 1, z + 1 - e, x + 1, y + 1, z + 1 - e], 1);
+  if (CATCH[at(x, y, z - 1)] > 0) quad([x, y, z + e, x + 1, y, z + e, x + 1, y + 1, z + e, x, y + 1, z + e], 0);
+  // Plafond de bois qui brûle sans sol : des flammes pendent sous lui.
+  if (!floor && CATCH[at(x, y + 1, z)] > 0) {
+    quad([x, y + 0.3, z + 0.5, x + 1, y + 0.3, z + 0.5, x + 1, y + 1, z + 0.5, x, y + 1, z + 0.5], 2);
+    quad([x + 0.5, y + 0.3, z, x + 0.5, y + 0.3, z + 1, x + 0.5, y + 1, z + 1, x + 0.5, y + 1, z], 3);
+  }
+}
+
 function pushModel(t, def, x, y, z, wx, wz, tint, light) {
   const sky = (light >> 4) / 15, blk = (light & 15) / 15;
   const st = def.state;
@@ -783,6 +828,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'cross': {
+      if (def.pattern === 'fire') { pushFire(t, def, x, y, z, tint, sky, blk); return; }
       let jx = 0, jz = 0;
       if (!NO_JITTER.has(def.key) && !def.key.startsWith('pousse_')) {
         jx = (hash2D(wx, wz, 11) - 0.5) * 0.3;
@@ -990,7 +1036,15 @@ function pushLiquid(t, def, kind, x, y, z, tint, marks = false) {
   const h01 = full ? 1 : liquidCorner(kind, x, y, z + 1);
   const h11 = full ? 1 : liquidCorner(kind, x + 1, y, z + 1);
   const hAt = (cx, cz) => (cx ? (cz ? h11 : h10) : (cz ? h01 : h00));
-  const pat = def.patternId;
+  let pat = def.patternId;
+  if (kind === 2) {
+    // Lave : sens du courant pour le shader (variante 0 immobile, 1..8 direction, 9 chute).
+    const fx = (h00 + h01) - (h10 + h11), fz = (h00 + h10) - (h01 + h11);
+    let dir = 0;
+    if (FALLING[at(x, y, z)] === 1) dir = 9;
+    else if (fx * fx + fz * fz > 0.004) dir = 1 + (Math.round(Math.atan2(fz, fx) / (Math.PI / 4)) + 8) % 8;
+    pat += VARIANT * dir;
+  }
 
   for (let f = 0; f < 6; f++) {
     const face = FACES[f];

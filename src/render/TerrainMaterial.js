@@ -214,12 +214,12 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         {
           float dPat = floor(vBlockInfo.x + 0.5), dFace = floor(vBlockInfo.y + 0.5), dVar = floor(vVariant + 0.5);
           if (dFace > 3.5 && spriteTexel(dVar, vSprite).a < 0.5) discard;
-          if (dPat == P_GLASS) discard;
+          if (dPat == P_GLASS || dPat == P_FIRE) discard; // le verre et les flammes ne font pas d'ombre
           if (patternHole(dPat, dVar, dFace, vWorldPos, vFaceNormal)) discard;
         }
       `);
   };
-  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v2' + key;
+  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v3' + key;
   material.onBeforeRender = (renderer, scene, camera, geometry, object) => {
     if (object.customDepthMaterial !== depthMaterial) object.customDepthMaterial = depthMaterial;
   };
@@ -339,21 +339,39 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           // Sprites (plantes, cultures, lianes, nénuphar) : couleur de l'atlas, pixels vides rejetés.
           vec4 s = spriteTexel(bVar, vSprite);
           if (bPat == P_FIRE) {
-            // Feu : langues de flammes pixelisées qui montent, couleur du sprite (orange ou bleu des âmes).
-            vec2 sp = (floor(vSprite * 16.0) + 0.5) / 16.0;
-            vec2 cellF = floor(vWorldPos.xz + 0.5);
-            float n = valueNoise(vec2(sp.x * 5.0 + cellF.x * 3.1 + cellF.y * 1.7, sp.y * 3.5 - uTime * 2.6));
-            float n2 = valueNoise(vec2(sp.x * 9.0 - cellF.y, sp.y * 6.0 - uTime * 4.1));
-            float heat = n * 0.75 + n2 * 0.35 + (1.0 - sp.y) * 1.05 - 0.62 - abs(sp.x - 0.5) * 0.9;
-            if (heat < 0.1) discard;
+            // Feu : brasier pixelisé. Des langues de flammes montent en se tordant (deux bruits qui
+            // défilent vers le haut, colonne par colonne), se détachent en lambeaux au sommet et
+            // laissent filer des étincelles ; au pied, des braises qui palpitent. Couleurs en paliers
+            // nets (pixel art) : rouge sombre au bord, orange, jaune, cœur presque blanc.
+            vec2 px = floor(vSprite * 16.0);
+            vec2 cellF = floor(vWorldPos.xz + 0.001);
+            float seed = hash21(cellF + 0.37) * 61.0;
+            float t = uTime;
+            float fx = fract((px.x + 0.5) / 16.0);
+            float n1 = valueNoise(vec2(px.x * 0.26 + seed, px.y * 0.2 - t * 3.3));
+            float n2 = valueNoise(vec2(px.x * 0.83 - seed * 0.7, px.y * 0.43 - t * 5.6 + sin(t * 1.7 + px.x * 0.3) * 0.6));
+            float n3 = valueNoise(vec2(px.x * 0.18 + seed * 1.3 + t * 0.4, t * 1.3));          // poussée de tout un pan de flammes
+            float sides = pow(abs(fx - 0.5) * 2.0, 3.0) * 0.5;                                  // pointes moins hautes aux bords du plan
+            float body = mix(0.7, 1.15, smoothstep(0.0, 4.0, px.y)) * (1.0 - max(0.0, px.y - 4.0) / 17.0);
+            float heat = body + n1 * 0.78 + n2 * 0.34 + n3 * 0.22 - 0.62 - sides;
             vec3 tint = spriteTexel(bVar, vec2(0.5, 0.06)).rgb;
             bool soul = tint.b > tint.r;
-            vec3 c0 = soul ? vec3(0.05, 0.35, 0.55) : vec3(0.7, 0.12, 0.02);
-            vec3 c1 = soul ? vec3(0.25, 0.8, 0.95) : vec3(1.0, 0.5, 0.06);
-            vec3 c2 = soul ? vec3(0.8, 1.0, 1.0) : vec3(1.0, 0.92, 0.45);
-            vec3 fc = heat < 0.35 ? mix(c0, c1, (heat - 0.1) / 0.25) : mix(c1, c2, clamp((heat - 0.35) / 0.4, 0.0, 1.0));
-            diffuseColor.rgb = fc;
-            bEmit = 1.6;
+            float spark = step(0.985, hash21(vec2(px.x, floor(px.y * 0.5 - t * 9.0)) + seed)) * step(heat, 0.08) * step(-0.35, heat);
+            if (heat < 0.08 && spark < 0.5) discard;
+            // Braises au pied : pixels de charbon rouge qui palpitent.
+            float ember = px.y < 2.0 ? step(0.45, hash21(vec2(px.x, floor(t * 5.0 + hash21(px) * 3.0)) + seed)) : 0.0;
+            float lvl = spark > 0.5 ? 4.0 : heat < 0.2 ? 0.0 : heat < 0.4 ? 1.0 : heat < 0.62 ? 2.0 : heat < 0.86 ? 3.0 : heat < 1.08 ? 4.0 : 5.0;
+            vec3 r0 = soul ? vec3(0.02, 0.16, 0.32) : vec3(0.5, 0.06, 0.02);
+            vec3 r1 = soul ? vec3(0.05, 0.4, 0.62) : vec3(0.86, 0.17, 0.03);
+            vec3 r2 = soul ? vec3(0.14, 0.66, 0.86) : vec3(1.0, 0.4, 0.05);
+            vec3 r3 = soul ? vec3(0.34, 0.86, 0.96) : vec3(1.0, 0.64, 0.12);
+            vec3 r4 = soul ? vec3(0.68, 0.97, 1.0) : vec3(1.0, 0.86, 0.38);
+            vec3 r5 = soul ? vec3(0.93, 1.0, 1.0) : vec3(1.0, 0.97, 0.8);
+            vec3 fc = lvl < 0.5 ? r0 : lvl < 1.5 ? r1 : lvl < 2.5 ? r2 : lvl < 3.5 ? r3 : lvl < 4.5 ? r4 : r5;
+            if (ember > 0.5 && lvl < 3.5) fc = soul ? vec3(0.4, 0.9, 1.0) : vec3(1.0, 0.5 + 0.25 * hash21(px + floor(t * 3.0)), 0.1);
+            float flick = 0.9 + 0.1 * sin(t * 13.0 + seed) * sin(t * 7.3 + seed * 0.5);
+            diffuseColor.rgb = fc * flick;
+            bEmit = 0.45 + lvl * 0.17;
           } else {
           if (s.a < 0.5) discard;
           diffuseColor.rgb = mix(s.rgb, s.rgb * s.rgb, 0.4) * bLight; // un peu plus saturé : les sprites n'ont pas de grain
@@ -428,8 +446,56 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             detail = mix(0.72, 1.18, grain);
             if (grain > 0.92) detail *= 0.6;
           } else if (bPat == P_LAVA) {
-            float n = fbm(plane * 1.2 + vec2(uTime * 0.12, -uTime * 0.08));
-            col = mix(vec3(0.6, 0.06, 0.0), vec3(1.0, 0.55, 0.08), smoothstep(0.3, 0.72, n));
+            // Lave : roche en fusion pixelisée. Des plaques de croûte refroidie, presque noires, dérivent
+            // lentement sur la lave ; entre elles, des fissures incandescentes (rouge, orange, jaune au
+            // cœur). Les zones les plus chaudes fondent la croûte et forment des mares vives, striées
+            // dans le sens du courant. Lave qui coule (variante = direction 1..8) : plus vive, plus
+            // rapide ; lave qui tombe (variante 9) et faces latérales : la matière descend.
+            vec2 q = (floor(plane * 16.0) + 0.5) / 16.0;
+            float t = uTime;
+            float dirI = bVar;
+            vec2 flow = vec2(0.0);
+            float speed = 0.05;
+            if (bFace == 2.0) { flow = vec2(0.0, -1.0); speed = dirI > 8.5 ? 1.5 : 0.12; }
+            else if (dirI > 0.5 && dirI < 8.5) { float a = (dirI - 1.0) * 0.7853982; flow = vec2(cos(a), sin(a)); speed = 0.5; }
+            bool moving = speed > 0.3;
+            vec2 uv = q - flow * t * speed;
+            float heat = fbm(uv * 0.5 + vec2(t * 0.031, -t * 0.023));
+            // Plaques de croûte (Voronoï, à peu près une par bloc), qui se déplacent un peu sur place.
+            vec2 g = uv * 1.15;
+            vec2 gi = floor(g), gf = fract(g);
+            float d1 = 8.0, d2 = 8.0;
+            vec2 cid = gi;
+            for (int j = -1; j <= 1; j++) {
+              for (int i = -1; i <= 1; i++) {
+                vec2 o = vec2(float(i), float(j));
+                float ha = hash21(gi + o), hb = hash21(gi + o + 17.31);
+                vec2 pnt = o + 0.5 + 0.36 * vec2(sin(t * 0.33 + 6.2831 * ha), cos(t * 0.27 + 6.2831 * hb));
+                float d = length(pnt - gf);
+                if (d < d1) { d2 = d1; d1 = d; cid = gi + o; } else if (d < d2) d2 = d;
+              }
+            }
+            float edge = d2 - d1;
+            float plateT = heat + (hash21(cid) - 0.5) * 0.32 + 0.07 * sin(t * 0.7 + hash21(cid + 3.1) * 6.2831) + (moving ? 0.22 : 0.0);
+            float crackW = 0.05 + 0.16 * smoothstep(0.38, 0.72, heat) + (moving ? 0.08 : 0.0);
+            float m = edge < crackW ? 0.5 + 0.42 * (1.0 - edge / crackW) : plateT > 0.56 ? 0.22 + 0.6 * smoothstep(0.56, 0.86, plateT) : 0.0;
+            // Mares vives : rides le long du courant, reflets qui scintillent.
+            vec2 across = flow == vec2(0.0) ? vec2(0.7071, 0.7071) : vec2(-flow.y, flow.x);
+            float ripple = sin(dot(uv, across) * 22.0 + fbm(uv * 3.0) * 6.0 - t * 1.3) * 0.5 + 0.5;
+            if (m > 0.0 && edge >= crackW) m = clamp(m * (0.82 + 0.25 * ripple), 0.0, 1.0);
+            float shimmer = step(0.985, hash21(floor(plane * 16.0) + floor(t * 4.0) * 0.731));
+            if (m < 0.05) {
+              // Croûte : roche sombre granuleuse ; ses bords rougeoient près des fissures.
+              col = mix(vec3(0.11, 0.03, 0.02), vec3(0.24, 0.065, 0.03), hash21(floor(plane * 16.0) + 4.7));
+              if (edge < crackW * 1.9) col = vec3(0.42, 0.07, 0.02);
+              bEmit = 0.2;
+            } else {
+              float lv = floor(clamp(m, 0.0, 0.999) * 5.0);
+              col = lv < 0.5 ? vec3(0.66, 0.09, 0.01) : lv < 1.5 ? vec3(0.92, 0.26, 0.02) : lv < 2.5 ? vec3(1.0, 0.47, 0.05)
+                  : lv < 3.5 ? vec3(1.0, 0.7, 0.16) : vec3(1.0, 0.9, 0.5);
+              if (shimmer > 0.5 && lv >= 2.0) col = vec3(1.0, 0.97, 0.78);
+              bEmit = 0.8 + 0.32 * lv;
+            }
             detail = 1.0;
           } else if (bPat == P_TABLE && bVar == 1.0) {
             // Table d'enchantement : livre ouvert sur le dessus, coins de diamant ; runes lumineuses sur les côtés.
@@ -463,9 +529,100 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               if (inRect(f, vec2(0.58, 0.45), vec2(0.66, 0.85))) col = vec3(0.25, 0.15, 0.07); // manche
             }
           } else if (bPat == P_FURNACE) {
-            detail = cobble(plane, cell, grain);
-            if (bFace == 2.0 && inRect(f, vec2(0.25, 0.12), vec2(0.75, 0.5))) { col = vec3(0.02); detail = 1.0; }
-            if (bFace == 0.0) detail = mix(0.92, 1.05, grain);
+            // Fourneaux. Variante : 4 × sorte (0 fourneau, 1 haut fourneau, 2 fumoir) + 2 × allumé + face avant.
+            float kind = floor(bVar / 4.0 + 0.01);
+            float rest = bVar - kind * 4.0;
+            bool lit = rest >= 2.0;
+            bool front = mod(rest, 2.0) == 1.0;
+            vec3 fc;
+            float glow = 0.0;
+            if (kind == 1.0) {
+              // Haut fourneau : pierre lisse cerclée de bandes de fer rivetées.
+              detail = mix(0.9, 1.08, hash21(vec2(floor(p.x / 4.0), floor(p.y / 4.0)) + cell)) * mix(0.95, 1.05, grain);
+              if (p.y == 0.0 || p.y == 15.0 || p.y == 13.0) { col = vec3(0.24, 0.25, 0.28); detail = p.y == 13.0 ? 0.85 : 1.0; }
+              if ((p.y == 0.0 || p.y == 15.0) && mod(p.x, 5.0) == 2.0) { col = vec3(0.6, 0.6, 0.64); detail = 1.0; }
+              if (p.x == 0.0 || p.x == 15.0) detail *= 0.8;
+            } else if (kind == 2.0) {
+              // Fumoir : moellons sombres sous un cadre de bois brûlé.
+              detail = cobble(plane, cell, grain);
+              if (p.y >= 13.0 || p.x <= 1.0 || p.x >= 14.0) {
+                col = vec3(0.36, 0.24, 0.14);
+                detail = (p.y == 13.0 || p.x == 1.0 || p.x == 14.0 ? 0.7 : 1.0) * mix(0.85, 1.1, hash21(vec2(p.x, floor(p.y / 3.0)) + cell));
+              }
+            } else {
+              detail = cobble(plane, cell, grain);
+            }
+            if (bFace == 0.0) {
+              // Dessus : cheminée au centre ; elle rougeoie quand le fourneau est allumé.
+              if (inPx(p, vec2(6.0), vec2(9.0))) {
+                col = vec3(0.05); detail = 1.0;
+                if (lit) {
+                  float fl = 0.55 + 0.45 * valueNoise(vec2(p.x * 0.7 + uTime * 2.0, p.y * 0.7 - uTime * 3.0));
+                  col = kind == 2.0 ? vec3(0.35, 0.08, 0.02) * fl : vec3(0.9, 0.32, 0.04) * fl;
+                  bEmit = kind == 2.0 ? 0.6 : 1.1;
+                }
+              } else if (inPx(p, vec2(5.0), vec2(10.0))) { col = kind == 2.0 ? vec3(0.16, 0.12, 0.1) : vec3(0.3); detail = 1.0; }
+            }
+            if (front) {
+              // Bouche : ouverture voûtée (fourneau), grille de fer (haut fourneau), foyer bas (fumoir).
+              vec2 lo = kind == 2.0 ? vec2(5.0, 2.0) : kind == 1.0 ? vec2(3.0, 2.0) : vec2(4.0, 2.0);
+              vec2 hi = kind == 2.0 ? vec2(10.0, 6.0) : kind == 1.0 ? vec2(12.0, 8.0) : vec2(11.0, 7.0);
+              bool arch = kind == 0.0 && p.y == hi.y && (p.x == lo.x || p.x == hi.x);
+              bool mouth = inPx(p, lo, hi) && !arch;
+              bool rim = !mouth && inPx(p, lo - 1.0, hi + 1.0);
+              float t = uTime;
+              if (rim) {
+                col = kind == 1.0 ? vec3(0.2, 0.2, 0.23) : kind == 2.0 ? vec3(0.22, 0.15, 0.09) : vec3(0.4, 0.4, 0.42);
+                detail = p.y == lo.y - 1.0 ? 1.15 : 0.9;
+                if (lit) {
+                  // Pierres du pourtour chauffées au rouge, qui vacillent avec les flammes.
+                  float h = 0.55 + 0.45 * sin(t * 9.0 + p.x * 1.7) * sin(t * 5.3 + p.y);
+                  col = mix(col, vec3(0.75, 0.22, 0.05), (kind == 1.0 ? 0.55 : 0.35) * h);
+                  glow = 0.25 * h;
+                }
+              }
+              // Évent au-dessus de la bouche (fourneau et haut fourneau) ; suie au-dessus du foyer (fumoir).
+              if (kind != 2.0 && p.y == hi.y + 3.0 && p.x >= 5.0 && p.x <= 10.0 && mod(p.x, 2.0) == 1.0) {
+                col = lit ? vec3(0.85, 0.3, 0.05) * (0.7 + 0.3 * sin(t * 4.0 + p.x)) : vec3(0.05);
+                detail = 1.0; glow = lit ? 0.8 : 0.0;
+              }
+              if (kind == 2.0 && !mouth && !rim && p.y > hi.y + 1.0 && p.y < 13.0 && p.x > 2.0 && p.x < 13.0) detail *= mix(0.45, 1.0, (p.y - hi.y - 2.0) / 5.0);
+              if (mouth) {
+                detail = 1.0;
+                vec2 m = p - lo;                     // pixel dans la bouche, (0, 0) en bas à gauche
+                float mh = hi.y - lo.y + 1.0;
+                bool bar = kind == 1.0 && mod(m.x, 2.0) == 1.0;  // barreaux de la grille
+                if (!lit) {
+                  // Éteint : foyer noir, cendres grises au fond, grille de fer.
+                  col = vec3(0.035, 0.03, 0.03);
+                  if (m.y == 0.0 && hash21(vec2(p.x, 3.0) + cell) > 0.4) col = vec3(0.32, 0.3, 0.28);
+                  if (kind == 0.0 && m.y == 1.0) col = vec3(0.12);
+                  if (bar) col = vec3(0.16, 0.16, 0.18);
+                } else {
+                  // Allumé : braises qui palpitent au fond, langues de flammes qui montent et vacillent.
+                  float n1 = valueNoise(vec2(p.x * 0.7 + cell.x * 3.1, m.y * 0.55 - t * 4.2));
+                  float n2 = valueNoise(vec2(p.x * 1.3 - cell.y, m.y * 0.9 - t * 6.5));
+                  float power = kind == 1.0 ? 1.35 : kind == 2.0 ? 0.62 : 1.0;
+                  float heat = (1.0 - m.y / mh) * 1.1 * power + n1 * 0.55 + n2 * 0.25 - 0.48;
+                  vec3 back = vec3(0.22, 0.04, 0.02);
+                  fc = heat < 0.15 ? back : heat < 0.32 ? vec3(0.8, 0.16, 0.03) : heat < 0.5 ? vec3(1.0, 0.42, 0.05)
+                     : heat < 0.7 ? vec3(1.0, 0.66, 0.14) : heat < 0.9 ? vec3(1.0, 0.86, 0.4) : vec3(1.0, 0.97, 0.8);
+                  if (m.y == 0.0) {
+                    float c = hash21(vec2(p.x, floor(t * 3.0 + hash21(p + cell) * 4.0)) + cell);
+                    fc = c > 0.66 ? vec3(1.0, 0.62, 0.12) : c > 0.33 ? vec3(0.85, 0.22, 0.03) : vec3(0.42, 0.07, 0.02);
+                  }
+                  if (kind == 1.0) {
+                    // Haut fourneau : chaleur blanche derrière la grille, qui pulse.
+                    float pulse = 0.85 + 0.15 * sin(t * 2.4 + p.y * 0.8);
+                    fc = mix(fc, vec3(1.0, 0.9, 0.62), 0.35 * pulse * (1.0 - m.y / mh));
+                  }
+                  col = fc;
+                  glow = heat < 0.15 ? 0.35 : 0.9 + 0.5 * clamp(heat, 0.0, 1.0);
+                  if (bar) { col = mix(vec3(0.2, 0.18, 0.18), vec3(0.6, 0.18, 0.05), 0.5 + 0.3 * sin(t * 3.0)); glow = 0.3; }
+                }
+              }
+            }
+            if (glow > 0.0) bEmit = glow;
           } else if (bPat == P_CHEST) {
             float gap = step(fract(plane.y * 2.0), 0.05);
             detail = (0.9 + 0.2 * hash21(vec2(texel.x, floor(plane.y * 2.0)))) * (1.0 - gap * 0.4);
@@ -988,12 +1145,11 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             col = bVar == 7.0 ? col * (0.92 + 0.08 * flick) : mix(vec3(1.0, 0.45, 0.08), vec3(1.0, 0.86, 0.4), grain) * flick;
             detail = 1.0;
           }
-          diffuseColor.rgb = col * detail * (bPat == P_LAVA || bPat == P_PORTAL ? 1.0 : bLight);
+          diffuseColor.rgb = col * detail * (bPat == P_LAVA ? 0.5 : bPat == P_PORTAL ? 1.0 : bLight);
         }
       `)
       .replace('#include <emissivemap_fragment>', /* glsl */ `
         #include <emissivemap_fragment>
-        if (bPat == P_LAVA) totalEmissiveRadiance += diffuseColor.rgb * 1.6;
         if (bFace == 3.0) totalEmissiveRadiance += diffuseColor.rgb * 2.2;
         totalEmissiveRadiance += diffuseColor.rgb * bEmit;
       `)
@@ -1023,7 +1179,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
       `);
   };
 
-  material.customProgramCacheKey = () => 'blokara-terrain-v7' + key;
+  material.customProgramCacheKey = () => 'blokara-terrain-v8' + key;
   material.userData.uniforms = uniforms;
   return material;
 }
