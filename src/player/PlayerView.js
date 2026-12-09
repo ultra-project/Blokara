@@ -36,6 +36,7 @@ const GRIP_AT = { lance: 0.22, canne: 0.36 };
 const GRIP_ROT = { lance: [-1.3, -0.3, 0.55], default: [-0.78, -0.55, 0.3] };
 const BOW_ZOOM = 0.86;         // champ de vision à pleine tension de l'arc
 const smooth = (t) => t * t * (3 - 2 * t);
+const RUMMAGE_PAN = 0.36;      // rad : la vue glisse à droite pendant la fouille (écran du coffre à droite)
 /** Geste « prendre un objet » : la main plonge vite (0 → 1), puis ressort plus lentement. `t` va de 1 à 0. */
 export const rummageGrab = (t) => (t <= 0 ? 0 : t > 0.75 ? (1 - t) / 0.25 : Math.sin((t / 0.75) * Math.PI * 0.5));
 /** Blocs que l'on fouille en les ouvrant (coffres, malle, tonneau). */
@@ -434,8 +435,12 @@ export class PlayerView {
       cam.rotateX(k[0] + sh * 0.012 * Math.sin(this.clock * 90) + rel * 0.012);
       cam.rotateY(k[1] + sh * 0.008 * Math.sin(this.clock * 70 + 1));
       cam.rotateZ(k[2]);
-      // Penché sur le coffre fouillé : le regard plonge un peu, petit hochement à chaque objet pris.
-      if (this.rummage > 0.001) cam.rotateX(-0.06 * smooth(this.rummage) - 0.025 * rummageGrab(this.grab));
+      // Penché sur le coffre fouillé : le regard plonge un peu, petit hochement à chaque objet pris, et la
+      // vue glisse vers la droite pour que le coffre reste visible à gauche de l'écran du coffre.
+      if (this.rummage > 0.001) {
+        cam.rotateY(-RUMMAGE_PAN * smooth(this.rummage));
+        cam.rotateX(-0.06 * smooth(this.rummage) - 0.025 * rummageGrab(this.grab));
+      }
       this.applyBlastShake(cam);
       return;
     }
@@ -447,6 +452,7 @@ export class PlayerView {
     this.thirdDist = want < this.thirdDist ? want : ease(this.thirdDist, want, Math.min(1, dt * 6));
     cam.position.copy(p.eye).addScaledVector(ray, this.thirdDist);
     cam.lookAt(p.eye);
+    if (this.rummage > 0.001) cam.rotateY(-RUMMAGE_PAN * 0.8 * smooth(this.rummage));
     if (this.hurtShake > 0) cam.rotateZ(Math.sin(this.hurtShake * Math.PI) * 0.05);
     this.applyBlastShake(cam);
   }
@@ -613,10 +619,12 @@ export class PlayerView {
     if (R > 0.001) {
       const g = rummageGrab(this.grab);
       const dig = Math.sin(time * 7.5), dig2 = Math.sin(time * 3.7 + 1.1);
-      x = ease(x, 0.18 + dig2 * 0.07 - g * 0.06 * this.grabSide, R);
-      y = ease(y, -0.58 + Math.abs(dig) * 0.035 - g * 0.16, R);
-      z = ease(z, -0.78 - g * 0.08, R);
-      rx += R * (-0.55 + dig * 0.1 - g * 0.35);
+      // À gauche, vers le coffre (l'écran du coffre est à droite) ; l'avant-bras plonge dedans.
+      x = ease(x, -0.64 + dig2 * 0.06 - g * 0.05 * this.grabSide, R);
+      y = ease(y, -0.17 + Math.abs(dig) * 0.035 - g * 0.12, R);
+      z = ease(z, -0.95 - g * 0.1, R);
+      rx += R * (0.2 + dig * 0.1 - g * 0.3);
+      ry += R * 0.4;
       rz += R * (dig2 * 0.12 + g * 0.25 * this.grabSide);
     }
 
