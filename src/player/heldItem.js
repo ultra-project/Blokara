@@ -24,7 +24,8 @@ export function getTerrainMaterial() {
 }
 
 const terrainGeos = new Map();
-function terrainGeometry(num) {
+/** Géométrie du bloc `num` (cube de 0 à 1) tel que le dessine le terrain, partagée ; null hors cube. */
+export function terrainGeometry(num) {
   if (terrainGeos.has(num)) return terrainGeos.get(num);
   const padded = new Uint16Array(PAD * PAD * CHUNK_HEIGHT);
   padded[paddedIndex(0, 0, 0)] = num;
