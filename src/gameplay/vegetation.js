@@ -13,10 +13,12 @@ const toward = (ctx) => OPPOSITE[lookFacing(ctx.yaw)];
 // --- Pose ----------------------------------------------------------------------------------------
 
 // Pointe de concrétion : pendante quand on vise un dessous, dressée sinon.
-registerPlacement('pointe_concretion', (ctx) => {
-  const num = withState(ctx.num, { sens: ctx.face?.y < 0 ? 'bas' : 'haut' });
-  return canSurvive(ctx.world, num, ctx.x, ctx.y, ctx.z) ? one(ctx, num) : null;
-});
+for (const key of ['pointe_concretion', 'pointe_soufre']) {
+  registerPlacement(key, (ctx) => {
+    const num = withState(ctx.num, { sens: ctx.face?.y < 0 ? 'bas' : 'haut' });
+    return canSurvive(ctx.world, num, ctx.x, ctx.y, ctx.z) ? one(ctx, num) : null;
+  });
+}
 
 // Cornichons de mer : jusqu'à 4 dans une case.
 registerPlacement('pickle', (ctx) => {

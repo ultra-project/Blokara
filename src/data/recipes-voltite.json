@@ -14,7 +14,10 @@
    "planches_erable",
    "planches_saule",
    "planches_sylvelune",
-   "planches_bambou"
+   "planches_bambou",
+   "planches_paletuvier",
+   "planches_chene_pale",
+   "planches_peuplier"
   ],
   "#dalles_bois": [
    "dalle_chene",
@@ -27,7 +30,10 @@
    "dalle_erable",
    "dalle_saule",
    "dalle_sylvelune",
-   "dalle_bambou"
+   "dalle_bambou",
+   "dalle_paletuvier",
+   "dalle_chene_pale",
+   "dalle_peuplier"
   ]
  },
  "shaped": [
@@ -630,6 +636,42 @@
     "id": "plaque_pression_pierre_noire",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_paletuvier"
+   },
+   "result": {
+    "id": "plaque_pression_paletuvier",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_chene_pale"
+   },
+   "result": {
+    "id": "plaque_pression_chene_pale",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_peuplier"
+   },
+   "result": {
+    "id": "plaque_pression_peuplier",
+    "count": 1
+   }
   }
  ],
  "shapeless": [
@@ -784,6 +826,33 @@
    ],
    "result": {
     "id": "bouton_pierre_noire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_paletuvier"
+   ],
+   "result": {
+    "id": "bouton_paletuvier",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_chene_pale"
+   ],
+   "result": {
+    "id": "bouton_chene_pale",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_peuplier"
+   ],
+   "result": {
+    "id": "bouton_peuplier",
     "count": 1
    }
   }

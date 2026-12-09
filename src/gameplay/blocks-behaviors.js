@@ -224,7 +224,7 @@ export function canSurvive(world, num, x, y, z) {
       if (d.key === 'cristal_amethyste' || d.key.includes('cristal_') || d.key.startsWith('corail_') || d.key.startsWith('gorgone_')) return sturdy(below);
       // Végétation du lot 4a : plantes pendantes (sous un bloc plein ou une plante pareille), concrétions.
       if (HANGING.has(d.key)) { const a = world.getBlock(x, y + 1, z); return sturdy(a) || def(a)?.key === d.key; }
-      if (d.key === 'pointe_concretion') {
+      if (d.key === 'pointe_concretion' || d.key === 'pointe_soufre') {
         const n = world.getBlock(x, y + (st.sens === 'bas' ? 1 : -1), z);
         return sturdy(n) || def(n)?.key === d.key;
       }

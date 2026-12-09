@@ -3,7 +3,7 @@ import { BLOCK } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y, SEA_LEVEL, blockIndex } from './constants.js';
 import { BIOMES, B, BIOME_NAMES_FR } from './features/biomes.js';
 import { placeTrees } from './features/treePlacement.js';
-import { placeVegetation, decorateCaves, decorateDeep } from './features/vegetation.js';
+import { placeVegetation, decorateCaves, decorateDeep, decorateSulfur } from './features/vegetation.js';
 import { Structures } from './structures/index.js';
 
 /**
@@ -313,6 +313,7 @@ export class TerrainGenerator {
     const ctx = { gen: this, cx, cz, ox, oz, data, heights, biomes, temps, caveBiomes };
     if (anyCaveBiome) decorateCaves(ctx);
     decorateDeep(ctx);
+    decorateSulfur(ctx);
     this.structures.place(ctx);
     placeTrees(ctx);
     placeVegetation(ctx);

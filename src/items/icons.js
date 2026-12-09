@@ -565,7 +565,7 @@ function drawVegetation(p, def, key, st, c, r) {
       p.disc(8, 2, 5, (x, y) => sh(GREEN, 0.9 + (x % 2) * 0.15), 4);
       for (const [x, y] of [[5, 4], [11, 4], [8, 6], [3, 2], [13, 2]]) { p.set(x, y, c); p.set(x, y + 1, light); }
       return true;
-    case 'pointe_concretion': {
+    case 'pointe_concretion': case 'pointe_soufre': {
       const down = st.sens === 'bas';
       for (let k = 0; k < 16; k++) {
         const w = Math.max(0, Math.round((15 - k) / 4));
@@ -574,7 +574,7 @@ function drawVegetation(p, def, key, st, c, r) {
       }
       return true;
     }
-    case 'lichen_lumineux': case 'veine_echolithe':
+    case 'lichen_lumineux': case 'veine_echolithe': case 'amas_resine':
       for (let i = 0; i < 40; i++) {
         const x = Math.floor(r() * 16), y = Math.floor(r() * 16);
         p.set(x, y, sh(c, 0.8 + r() * 0.5));

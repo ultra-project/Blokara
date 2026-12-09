@@ -18,18 +18,18 @@ function table(biome, density, kinds) {
   let acc = 0;
   TABLE[biome] = { density, kinds: kinds.map(([kind, wgt]) => [kind, (acc += wgt / sum)]) };
 }
-table(B.PLAINES, 0.05, [['chene', 4], ['chene_grand', 1], ['saule', 0.5]]);
-table(B.RIVIERE, 0.06, [['saule', 1]]);
+table(B.PLAINES, 0.05, [['chene', 4], ['chene_grand', 1], ['saule', 0.5], ['peuplier', 0.8]]);
+table(B.RIVIERE, 0.06, [['saule', 1], ['peuplier', 0.5]]);
 table(B.PLAINES_FLEURIES, 0.035, [['chene', 3], ['bouleau', 2]]);
-table(B.FORET, 0.72, [['chene', 14], ['bouleau', 4], ['chene_grand', 1.5], ['erable', 3]]);
+table(B.FORET, 0.72, [['chene', 14], ['bouleau', 4], ['chene_grand', 1.5], ['erable', 3], ['peuplier', 2]]);
 table(B.FORET_BOULEAUX, 0.7, [['bouleau', 19], ['chene', 1], ['erable', 2]]);
-table(B.FORET_SOMBRE, 0.95, [['chene_noir', 16], ['chene', 2], ['bouleau', 0.6], ['champignon_rouge', 0.5], ['champignon_brun', 0.5], ['sylvelune', 0.9]]);
+table(B.FORET_SOMBRE, 0.95, [['chene_noir', 16], ['chene', 2], ['bouleau', 0.6], ['champignon_rouge', 0.5], ['champignon_brun', 0.5], ['sylvelune', 0.9], ['chene_pale', 3]]);
 table(B.BOSQUET_CERISIERS, 0.26, [['cerisier', 1]]);
 table(B.TAIGA, 0.68, [['epicea', 30], ['sylvelune', 0.4]]);
 table(B.TAIGA_ENNEIGEE, 0.75, [['epicea', 1]]);
 table(B.JUNGLE, 0.92, [['acajou', 10], ['acajou_geant', 2.2], ['buisson', 8]]);
 table(B.SAVANE, 0.11, [['acacia', 9], ['chene', 1]]);
-table(B.MARAIS, 0.3, [['chene_marais', 3], ['saule', 2]]);
+table(B.MARAIS, 0.3, [['chene_marais', 3], ['saule', 2], ['paletuvier', 2.5]]);
 table(B.CHAMPS_CHAMPIGNONS, 0.1, [['champignon_rouge', 1], ['champignon_brun', 1]]);
 table(B.PRAIRIE_ALPINE, 0.025, [['epicea', 1]]);
 table(B.MONTAGNES, 0.2, [['epicea', 1]]);
@@ -40,7 +40,7 @@ function isSoil(block, kind) {
     return block === BLOCK.MYCELIUM || block === BLOCK.PODZOL || block === BLOCK.BLOC_HERBE;
   }
   return block === BLOCK.BLOC_HERBE || block === BLOCK.PODZOL || block === BLOCK.HERBE_SECHE
-    || ((kind === 'chene_marais' || kind === 'saule') && (block === BLOCK.BOUE || block === BLOCK.ARGILE));
+    || ((kind === 'chene_marais' || kind === 'saule' || kind === 'paletuvier') && (block === BLOCK.BOUE || block === BLOCK.ARGILE));
 }
 
 /**
@@ -66,7 +66,7 @@ export function treeAt(gen, gx, gz, col) {
   let kind = entry.kinds[entry.kinds.length - 1][0];
   for (const [k, acc] of entry.kinds) if (pick < acc) { kind = k; break; }
   if (h > MAX_Y - 40) return null;
-  if (kind === 'chene_marais' || kind === 'saule' ? h < SEA_LEVEL - 1 : h <= SEA_LEVEL) return null;
+  if (kind === 'chene_marais' || kind === 'saule' || kind === 'paletuvier' ? h < SEA_LEVEL - 1 : h <= SEA_LEVEL) return null;
   if (!isSoil(gen.surfaceBlock(biome, x, z, h), kind)) return null;
   // Pas d'arbre au-dessus d'une bouche de grotte ni dans une structure.
   if (h > SEA_LEVEL + 1 && gen.isCaveAt(x, h, z, 0)) return null;

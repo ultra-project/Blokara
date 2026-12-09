@@ -1521,6 +1521,32 @@
     "id": "verre_teinte",
     "count": 2
    }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_soufre_poli"
+   },
+   "result": {
+    "id": "soufre_sculpte",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_cinabre_poli"
+   },
+   "result": {
+    "id": "cinabre_sculpte",
+    "count": 1
+   }
   }
  ],
  "shapeless": [

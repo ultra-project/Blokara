@@ -1134,6 +1134,138 @@
     "id": "lit_paille",
     "count": 2
    }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_paletuvier",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_paletuvier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_paletuvier"
+   },
+   "result": {
+    "id": "pancarte_suspendue_paletuvier",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_paletuvier"
+   },
+   "result": {
+    "id": "etagere_paletuvier",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_chene_pale",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_chene_pale",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_chene_pale"
+   },
+   "result": {
+    "id": "pancarte_suspendue_chene_pale",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_chene_pale"
+   },
+   "result": {
+    "id": "etagere_chene_pale",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_peuplier",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_peuplier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_peuplier"
+   },
+   "result": {
+    "id": "pancarte_suspendue_peuplier",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_peuplier"
+   },
+   "result": {
+    "id": "etagere_peuplier",
+    "count": 6
+   }
   }
  ],
  "shapeless": [
@@ -1208,6 +1340,15 @@
   "banniere_verte": 1,
   "banniere_rouge": 1,
   "banniere_noire": 1,
-  "echafaudage": 0.25
+  "echafaudage": 0.25,
+  "pancarte_paletuvier": 1,
+  "pancarte_suspendue_paletuvier": 1,
+  "etagere_paletuvier": 1,
+  "pancarte_chene_pale": 1,
+  "pancarte_suspendue_chene_pale": 1,
+  "etagere_chene_pale": 1,
+  "pancarte_peuplier": 1,
+  "pancarte_suspendue_peuplier": 1,
+  "etagere_peuplier": 1
  }
 }

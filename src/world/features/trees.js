@@ -27,9 +27,14 @@ export const WOOD = {
   erable: { log: BLOCK.BUCHE_ERABLE, leaves: BLOCK.FEUILLES_ERABLE },
   saule: { log: BLOCK.BUCHE_SAULE, leaves: BLOCK.FEUILLES_SAULE },
   sylvelune: { log: BLOCK.BUCHE_SYLVELUNE, leaves: BLOCK.FEUILLES_SYLVELUNE },
+  paletuvier: { log: BLOCK.BUCHE_PALETUVIER, leaves: BLOCK.FEUILLES_PALETUVIER },
+  chene_pale: { log: BLOCK.BUCHE_CHENE_PALE, leaves: BLOCK.FEUILLES_CHENE_PALE },
+  peuplier: { log: BLOCK.BUCHE_PEUPLIER, leaves: BLOCK.FEUILLES_PEUPLIER_JAUNES },
 };
+/** Feuillages d'automne du peuplier : chaque arbre tire sa teinte. */
+const POPLAR_LEAVES = [BLOCK.FEUILLES_PEUPLIER_JAUNES, BLOCK.FEUILLES_PEUPLIER_ORANGE, BLOCK.FEUILLES_PEUPLIER_ROUGES];
 export const LOGS = new Set(Object.values(WOOD).map((w) => w.log));
-export const LEAVES = new Set(Object.values(WOOD).map((w) => w.leaves));
+export const LEAVES = new Set([...Object.values(WOOD).map((w) => w.leaves), ...POPLAR_LEAVES]);
 
 // Champignons géants : pied en tige de champignon, chapeau en bloc de champignon rouge ou brun.
 const MUSHROOM_STEM = BLOCK.TIGE_CHAMPIGNON;
@@ -437,6 +442,94 @@ function champignonBrun(io, x, y, z, rng) {
 }
 
 /**
+ * Palétuvier : tronc hissé sur des racines arquées qui plongent dans l'eau ou la boue (la boue
+ * touchée devient boueuse), houppier large et plat. Chaque racine descend dans sa propre colonne.
+ */
+function paletuvier(io, x, y, z, rng) {
+  const { log: L, leaves: F } = WOOD.paletuvier;
+  const R = BLOCK.RACINES_PALETUVIER;
+  const lift = 2 + int(rng, 2), th = 4 + int(rng, 3);
+  const base = y + lift;
+  const rootDown = (rx, top, rz) => {
+    for (let k = 0; k < 8; k++) {
+      const o = io.get(rx, top - k, rz);
+      if (o < 0) return;
+      if (o === BLOCK.BOUE) { io.set(rx, top - k, rz, BLOCK.RACINES_PALETUVIER_BOUEUSES); return; }
+      if (!SOFT[o]) return;
+      io.set(rx, top - k, rz, R);
+    }
+  };
+  rootDown(x, base - 1, z);
+  for (let i = 0; i < th; i++) log(io, x, base + i, z, L);
+  const reach = [];
+  for (let k = 0; k < 8; k++) reach.push(1 + int(rng, 3));
+  DIRS8.forEach(([dx, dz], k) => {
+    if (k % 2 && reach[k] > 2) return; // diagonales plus rares
+    for (let s = 1; s <= reach[k]; s++) {
+      if (s < reach[k]) log(io, x + dx * s, base - s, z + dz * s, R);
+      else rootDown(x + dx * s, base - s, z + dz * s);
+    }
+  });
+  const tl = base + th - 1;
+  disc(io, x, tl - 1, z, 3.4, F, rng, 0.45);
+  disc(io, x, tl, z, 3.6, F, rng, 0.25);
+  disc(io, x, tl + 1, z, 2.4, F, rng, 0.3);
+  log(io, x, tl + 1, z, L);
+}
+
+/**
+ * Chêne pâle : tronc 2×2, couronne grise et dense d'où pend la mousse pâle. Parfois un cœur
+ * sylvestre au creux du tronc, et des amas de résine sur l'écorce.
+ */
+function chenePale(io, x, y, z, rng) {
+  const { log: L, leaves: F } = WOOD.chene_pale;
+  const th = 6 + int(rng, 3);
+  trunk2(io, x, y, z, th, L);
+  const heart = rng() < 0.35, hx = int(rng, 2), hz = int(rng, 2), hy = 2 + int(rng, 2);
+  if (heart) io.set(x + hx, y + hy, z + hz, withState(BLOCK.COEUR_SYLVESTRE, { axis: 'y' }));
+  // Résine : sur une face extérieure du tronc.
+  for (let k = 0; k < 3; k++) {
+    const side = int(rng, 4), off = int(rng, 2), ry = y + 1 + int(rng, 3), keep = rng() < 0.55;
+    if (!keep) continue;
+    const [dx, dz] = DIRS4[side];
+    const rx = dx ? (dx > 0 ? x + 2 : x - 1) : x + off;
+    const rz = dz ? (dz > 0 ? z + 2 : z - 1) : z + off;
+    leaf(io, rx, ry, rz, withState(BLOCK.AMAS_RESINE, { facing: facingOf(dx, dz) }));
+  }
+  const cx = x + 0.5, cz = z + 0.5, tl = y + th - 1;
+  disc(io, cx, tl - 1, cz, 4.2, F, rng, 0.5);
+  disc(io, cx, tl, cz, 4.4, F, rng, 0.15);
+  disc(io, cx, tl + 1, cz, 3.2, F, rng, 0.2);
+  disc(io, cx, tl + 2, cz, 1.8, F, rng, 0.2);
+  // Mousse pâle suspendue sous le houppier (dans le disque plein, rayon ≤ 3).
+  for (let dx = -3; dx <= 4; dx++) {
+    for (let dz = -3; dz <= 4; dz++) {
+      const len = 1 + int(rng, 3), keep = rng() < 0.22;
+      const ex = dx - 0.5, ez = dz - 0.5;
+      if (!keep || ex * ex + ez * ez > 9 || (dx >= 0 && dx <= 1 && dz >= 0 && dz <= 1)) continue;
+      for (let k = 0; k < len; k++) {
+        if (io.get(x + dx, tl - 1 - k - 1, z + dz) !== 0) break;
+        leaf(io, x + dx, tl - 2 - k, z + dz, BLOCK.MOUSSE_PALE_SUSPENDUE);
+      }
+    }
+  }
+}
+
+/** Peuplier : fût élancé et houppier étroit en colonne, jaune, orange ou rouge selon l'arbre. */
+function peuplier(io, x, y, z, rng) {
+  const { log: L } = WOOD.peuplier;
+  const F = POPLAR_LEAVES[int(rng, POPLAR_LEAVES.length)];
+  const th = 8 + int(rng, 4);
+  for (let i = 0; i < th; i++) log(io, x, y + i, z, L);
+  for (let k = 3; k <= th + 1; k++) {
+    const t = (k - 3) / (th - 2);
+    const r = t > 0.8 ? 1.0 : 1.5 + 0.6 * Math.sin(Math.PI * Math.min(1, t * 1.2));
+    disc(io, x, y + k, z, r, F, rng, 0.3);
+  }
+  leaf(io, x, y + th + 2, z, F);
+}
+
+/**
  * Catalogue. `radius` : distance horizontale maximale (Tchebychev) entre (x, z) et un bloc écrit ;
  * le générateur s'en sert pour savoir quels arbres des chunks voisins le touchent.
  * `wide` : tronc 2×2 occupant (x..x+1, z..z+1). `height` : hauteur maximale au-dessus de y.
@@ -455,6 +548,9 @@ export const TREES = {
   erable: { grow: erable, radius: 4, height: 12 },
   saule: { grow: saule, radius: 4, height: 9 },
   sylvelune: { grow: sylvelune, radius: 3, height: 12 },
+  paletuvier: { grow: paletuvier, radius: 4, height: 14 },
+  chene_pale: { grow: chenePale, radius: 5, height: 12, wide: true },
+  peuplier: { grow: peuplier, radius: 2, height: 14 },
   chene_marais: { grow: cheneMarais, radius: 4, height: 10 },
   champignon_rouge: { grow: champignonRouge, radius: 2, height: 8 },
   champignon_brun: { grow: champignonBrun, radius: 3, height: 8 },
