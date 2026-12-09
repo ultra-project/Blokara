@@ -92,6 +92,7 @@ registerShape('path', { collision: (n) => boxesOf(n) });
 registerShape('carpet', { collision: (n) => boxesOf(n) });
 registerShape('bed', { collision: () => [B(0, 0, 0, 16, 9, 16)] });
 registerShape('cactus', { collision: () => [B(1, 0, 1, 15, 15, 15)], selection: () => [B(1, 0, 1, 15, 16, 15)] });
+registerShape('bamboo', { collision: () => [B(5, 0, 5, 11, 16, 11)] });
 registerShape('lily', { collision: () => [B(1, 0, 1, 15, 1.5, 15)] });
 registerShape('lantern', {
   collision: (n) => (def(n).state.hanging ? [B(5, 1, 5, 11, 10, 11)] : [B(5, 0, 5, 11, 9, 11)]),
@@ -238,6 +239,7 @@ export function canSurvive(world, num, x, y, z) {
     // La verrue ardente pousse sur le sable des âmes, les autres cultures sur la terre labourée.
     case 'crop': return d.key === 'culture_verrue_ardente' ? bd?.key === 'sable_ames' : bd?.key === 'terre_labouree';
     case 'cactus': return bd?.key === 'cactus' || SAND.has(bd?.key);
+    case 'bamboo': return bd?.key === 'bambou' || SOIL.has(bd?.key) || SAND.has(bd?.key) || bd?.key === 'gravier';
     case 'lily': return isLiquid(below) && bd?.key === 'eau';
     case 'carpet': return !!bd && bd.key !== 'air' && !bd.liquid;
     case 'rail': return sturdy(below);
@@ -505,7 +507,7 @@ registerPlacement('cross', (ctx) => {
   if (d.waterlogged && !isLiquid(ctx.world.getBlock(ctx.x, ctx.y, ctx.z))) return null; // algues : sous l'eau
   return placed(ctx, ctx.num);
 });
-for (const model of ['crop', 'cactus']) registerPlacement(model, (ctx) => { remember(ctx); return placed(ctx, ctx.num); });
+for (const model of ['crop', 'cactus', 'bamboo']) registerPlacement(model, (ctx) => { remember(ctx); return placed(ctx, ctx.num); });
 
 registerPlacement('lily', (ctx) => {
   remember(ctx);

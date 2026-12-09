@@ -2636,6 +2636,403 @@
    }
   },
   {
+   "id": "blokara:bambou",
+   "key": "bambou",
+   "pattern": "cactus",
+   "layer": "cutout",
+   "hardness": 1,
+   "resistance": 1,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a9c95a",
+    "side": "#7fae3a",
+    "bottom": "#6d9a30"
+   },
+   "model": "bamboo",
+   "states": {
+    "age": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  {
+   "id": "blokara:planches_bambou",
+   "key": "planches_bambou",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0c76a",
+    "side": "#d4b85a",
+    "bottom": "#bfa24a"
+   }
+  },
+  {
+   "id": "blokara:escaliers_bambou",
+   "key": "escaliers_bambou",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0c76a",
+    "side": "#d4b85a",
+    "bottom": "#bfa24a"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_bambou",
+   "key": "dalle_bambou",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0c76a",
+    "side": "#d4b85a",
+    "bottom": "#bfa24a"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:tuiles_ardoise",
+   "key": "tuiles_ardoise",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 4,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a5866",
+    "side": "#4a5866",
+    "bottom": "#3e4a56"
+   }
+  },
+  {
+   "id": "blokara:escaliers_tuiles_ardoise",
+   "key": "escaliers_tuiles_ardoise",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 4,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a5866",
+    "side": "#4a5866",
+    "bottom": "#3e4a56"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_tuiles_ardoise",
+   "key": "dalle_tuiles_ardoise",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 4,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a5866",
+    "side": "#4a5866",
+    "bottom": "#3e4a56"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:tuiles_jade",
+   "key": "tuiles_jade",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 4,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3f9a78",
+    "side": "#3f9a78",
+    "bottom": "#33826a"
+   }
+  },
+  {
+   "id": "blokara:escaliers_tuiles_jade",
+   "key": "escaliers_tuiles_jade",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 4,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3f9a78",
+    "side": "#3f9a78",
+    "bottom": "#33826a"
+   },
+   "model": "stairs",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "half": [
+     "bottom",
+     "top"
+    ]
+   }
+  },
+  {
+   "id": "blokara:dalle_tuiles_jade",
+   "key": "dalle_tuiles_jade",
+   "pattern": "brick",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 4,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3f9a78",
+    "side": "#3f9a78",
+    "bottom": "#33826a"
+   },
+   "model": "slab",
+   "states": {
+    "type": [
+     "bottom",
+     "top",
+     "double"
+    ]
+   }
+  },
+  {
+   "id": "blokara:bois_laque",
+   "key": "bois_laque",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b3261e",
+    "side": "#b3261e",
+    "bottom": "#8f1e18"
+   }
+  },
+  {
+   "id": "blokara:barriere_laquee",
+   "key": "barriere_laquee",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 3,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b3261e",
+    "side": "#b3261e",
+    "bottom": "#8f1e18"
+   },
+   "model": "fence",
+   "states": {
+    "north": [
+     false,
+     true
+    ],
+    "east": [
+     false,
+     true
+    ],
+    "south": [
+     false,
+     true
+    ],
+    "west": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:paroi_papier",
+   "key": "paroi_papier",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 1,
+   "resistance": 1,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#efe6cf",
+    "side": "#efe6cf",
+    "bottom": "#d9cfb6"
+   }
+  },
+  {
+   "id": "blokara:tatami",
+   "key": "tatami",
+   "pattern": "wool",
+   "layer": "opaque",
+   "hardness": 0.8,
+   "resistance": 0.8,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c9bb72",
+    "side": "#b5a55c",
+    "bottom": "#a2934f"
+   }
+  },
+  {
+   "id": "blokara:lanterne_papier",
+   "key": "lanterne_papier",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 15,
+   "gravity": false,
+   "colors": {
+    "top": "#ff5a36",
+    "side": "#3a1c14",
+    "bottom": "#2e1610"
+   },
+   "model": "lantern",
+   "states": {
+    "hanging": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:culture_riz",
+   "key": "culture_riz",
+   "pattern": "crop",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d9c066",
+    "side": "#d9c066",
+    "bottom": "#bba54f"
+   },
+   "model": "crop",
+   "states": {
+    "age": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "collision": false,
+   "noItem": true
+  },
+  {
    "id": "blokara:pierre_moussue_taillee",
    "key": "pierre_moussue_taillee",
    "pattern": "cobble_mossy",

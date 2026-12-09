@@ -5,6 +5,7 @@
   "culture_carottes": [{ "id": "carotte" }],
   "culture_pommes_de_terre": [{ "id": "pomme_de_terre" }],
   "culture_betteraves": [{ "id": "graines_betterave" }],
+  "culture_riz": [{ "id": "grains_riz" }],
   "herbe_haute": [{ "id": "graines_ble", "chance": 0.125 }],
   "grande_herbe": [{ "id": "graines_ble", "chance": 0.125 }]
  },
@@ -13,6 +14,7 @@
   "culture_carottes": [{ "id": "carotte", "min": 1, "max": 4 }],
   "culture_pommes_de_terre": [{ "id": "pomme_de_terre", "min": 1, "max": 4 }, { "id": "pomme_de_terre_empoisonnee", "chance": 0.02 }],
   "culture_betteraves": [{ "id": "betterave" }, { "id": "graines_betterave", "min": 0, "max": 3 }],
+  "culture_riz": [{ "id": "riz", "min": 1, "max": 2 }, { "id": "grains_riz", "min": 0, "max": 3 }],
   "pied_citrouille": [{ "id": "graines_citrouille", "min": 0, "max": 2 }],
   "pied_pasteque": [{ "id": "graines_pasteque", "min": 0, "max": 2 }]
  }

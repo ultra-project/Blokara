@@ -29,6 +29,13 @@ export const BLOCK_STYLE = {
   ancre_retour: 1, // obsidienne : cœur lumineux
   alambic: 4, // métal : cuve rivetée à hublot
   bloc_os: 2, pilier_opaline: 2, composteur: 4, // foin : pilier cannelé, caisse de lattes
+  // Mise à jour Asie.
+  bambou: 1, // cactus : tige fine à nœuds
+  tuiles_ardoise: 1, escaliers_tuiles_ardoise: 1, dalle_tuiles_ardoise: 1, // briques : tuiles rondes en rangs
+  tuiles_jade: 1, escaliers_tuiles_jade: 1, dalle_tuiles_jade: 1,
+  paroi_papier: 2, // pierre polie : papier tendu sur un quadrillage de bois
+  bois_laque: 3, // pierre polie : laque brillante
+  tatami: 1, // laine : paille tressée bordée de tissu
 };
 
 function hexToRgb(hex) {

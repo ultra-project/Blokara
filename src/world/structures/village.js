@@ -1,12 +1,15 @@
 // Villages (cahier des charges §3.5) : un emplacement possible par région de 24×24 chunks.
 // Plan : un puits sur une place, 2 à 4 rues de chemin de terre, maisons (bois ou pierre) le long
 // des rues avec porte tournée vers la rue, vitres et toit en escaliers, champs de blé irrigués,
-// lanternes. Cinq styles selon le biome : plaines, taïga, savane, désert, neige.
+// lanternes. Six styles selon le biome : plaines, taïga, savane, désert, neige, et « asie » (bosquets
+// de cerisiers, prairies alpines, jungle) : murs de papier entre des poteaux laqués, tatamis, toits
+// de tuiles aux coins relevés, rizières, lanternes de papier et portiques à l'entrée des rues.
 import { BLOCK, withState } from '../blocks.js';
 import { mulberry32, hash2D } from '../noise.js';
 import { SEA_LEVEL } from '../constants.js';
 import { B } from '../features/biomes.js';
 import { int, regionSeed } from './common.js';
+import { torii, TILES } from './asie.js';
 
 export const VILLAGE_REGION = 384;      // 24 chunks
 const VILLAGE_CHANCE = 0.75;            // part des régions qui tentent un village
@@ -17,6 +20,7 @@ const STYLE_BY_BIOME = {
   [B.PLAINES]: 'plaines', [B.PLAINES_FLEURIES]: 'plaines', [B.FORET]: 'plaines',
   [B.SAVANE]: 'savane', [B.DESERT]: 'desert', [B.TAIGA]: 'taiga',
   [B.PLAINES_ENNEIGEES]: 'neige', [B.TAIGA_ENNEIGEE]: 'neige',
+  [B.BOSQUET_CERISIERS]: 'asie', [B.PRAIRIE_ALPINE]: 'asie', [B.JUNGLE]: 'asie',
 };
 
 const wood = (w) => ({
@@ -31,6 +35,11 @@ const STYLES = {
   desert: {
     log: K.GRES_LISSE, planks: K.GRES_TAILLE, stairs: K.ESCALIERS_GRES, door: K.PORTE_ACACIA,
     fence: K.BARRIERE_ACACIA, base: K.GRES, stoneWall: K.GRES_TAILLE, stoneChance: 0, flat: true,
+  },
+  asie: {
+    log: K.BOIS_LAQUE, planks: K.PLANCHES_BAMBOU, stairs: TILES.ardoise.stairs, door: K.PORTE_CERISIER,
+    fence: K.BARRIERE_LAQUEE, base: K.PIERRE_TAILLEE, stoneWall: K.PAROI_PAPIER, stoneChance: 0.75,
+    floor: K.TATAMI, tiles: TILES.ardoise, lantern: K.LANTERNE_PAPIER, crop: K.CULTURE_RIZ,
   },
 };
 
@@ -92,7 +101,7 @@ export function planVillage(gen, rx, rz) {
     // Lots de part et d'autre de la rue.
     let t = 6;
     while (t < len - 3) {
-      const big = rng() < 0.35, field = rng() < (style === 'desert' ? 0.12 : 0.24);
+      const big = rng() < 0.35, field = rng() < (style === 'desert' ? 0.12 : style === 'asie' ? 0.3 : 0.24);
       const along = field ? 9 : big ? 7 : 5;
       const depth = field ? 7 : 5 + (big && rng() < 0.4 ? 2 : 0);
       for (const side of [-1, 1]) {
@@ -111,8 +120,8 @@ export function planVillage(gen, rx, rz) {
         const fy = Math.round(hs.reduce((s, h) => s + h, 0) / hs.length);
         if (field) {
           const r = rng();
-          const crop = r < 0.7 ? K.CULTURE_BLE : r < 0.85 ? K.CULTURE_CAROTTES : K.CULTURE_POMMES_DE_TERRE;
-          pieces.push(farm(x0, z0, x1, z1, fy, crop, regionSeed(seed, 5, x0, z0)));
+          const crop = M.crop && r < 0.8 ? M.crop : r < 0.7 ? K.CULTURE_BLE : r < 0.85 ? K.CULTURE_CAROTTES : K.CULTURE_POMMES_DE_TERRE;
+          pieces.push(farm(x0, z0, x1, z1, fy, crop, regionSeed(seed, 5, x0, z0), crop === K.CULTURE_RIZ));
           continue;
         }
         // Porte au milieu du mur qui donne sur la rue ; elle « regarde » vers l'intérieur.
@@ -133,7 +142,13 @@ export function planVillage(gen, rx, rz) {
       const side = k % 2 ? 1 : -1;
       const x = dx !== 0 ? cx + dx * u : cx + side * 2, z = dx !== 0 ? cz + side * 2 : cz + dz * u;
       if (doorCells.has(`${x},${z}`) || !free(x, z, x, z)) continue;
-      pieces.push(lamp(x, z, M.fence));
+      pieces.push(lamp(x, z, M.fence, M.lantern));
+    }
+    // Village « asie » : un portique laqué au bout de chaque rue.
+    if (style === 'asie') {
+      const tx = cx + dx * (len - 1) + (dx > 0 ? 1 : 0), tz = cz + dz * (len - 1) + (dz > 0 ? 1 : 0);
+      const ends = [[tx - (dz ? 4 : 0), tz - (dx ? 4 : 0)], [tx + (dz ? 4 : 0), tz + (dx ? 4 : 0)]];
+      if (ends.every(([x, z]) => free(x, z, x, z) && heightAt(x, z) > SEA_LEVEL)) pieces.push(torii(tx, tz, dz ? 'x' : 'z', null));
     }
   }
 
@@ -195,7 +210,7 @@ function well(cx, cz, h) {
   };
 }
 
-function lamp(x, z, fence) {
+function lamp(x, z, fence, lantern = K.LANTERNE) {
   return {
     x0: x, z0: z, x1: x, z1: z,
     build(w) {
@@ -203,12 +218,12 @@ function lamp(x, z, fence) {
       const h = w.height(x, z);
       if (h < SEA_LEVEL) return;
       w.set(x, h + 1, z, fence); w.set(x, h + 2, z, fence);
-      w.set(x, h + 3, z, withState(K.LANTERNE, { hanging: false }));
+      w.set(x, h + 3, z, withState(lantern, { hanging: false }));
     },
   };
 }
 
-function farm(x0, z0, x1, z1, fy, crop, seed) {
+function farm(x0, z0, x1, z1, fy, crop, seed, paddy = false) {
   const alongX = x1 - x0 >= z1 - z0;
   const mid = alongX ? (z0 + z1) >> 1 : (x0 + x1) >> 1;
   return {
@@ -218,8 +233,10 @@ function farm(x0, z0, x1, z1, fy, crop, seed) {
         const edge = x === x0 || x === x1 || z === z0 || z === z1;
         for (let y = fy + 1; y <= fy + 4; y++) w.set(x, y, z, 0);
         w.foundation(x, fy - 1, z, K.TERRE);
-        if (edge) { w.set(x, fy, z, K.BUCHE_CHENE); return; }
-        if ((alongX ? z : x) === mid) { w.set(x, fy, z, K.EAU); w.set(x, fy - 1, z, K.TERRE); return; }
+        if (edge) { w.set(x, fy, z, paddy ? K.BOUE : K.BUCHE_CHENE); return; }
+        // Rizière : un canal d'eau tous les trois rangs (sinon un seul canal au milieu).
+        const canal = paddy ? (alongX ? z - z0 : x - x0) % 3 === 0 : (alongX ? z : x) === mid;
+        if (canal) { w.set(x, fy, z, K.EAU); w.set(x, fy - 1, z, K.TERRE); return; }
         w.set(x, fy, z, K.TERRE_LABOUREE);
         const age = Math.floor(hash2D(x, z, seed) * 8);
         w.set(x, fy + 1, z, withState(crop, { age }));
@@ -254,7 +271,7 @@ function house(x0, z0, x1, z1, fy, M, stone, entry, withChest, seed) {
       w.each(x0 - 1, z0 - 1, x1 + 1, z1 + 1, (x, z) => {
         const ring = x < x0 || x > x1 || z < z0 || z > z1;
         for (let y = fy + 1; y <= top + 1; y++) w.set(x, y, z, 0);
-        if (!ring) { w.set(x, fy, z, (x === x0 || x === x1 || z === z0 || z === z1) ? M.base : M.planks); w.foundation(x, fy - 1, z, M.base); }
+        if (!ring) { w.set(x, fy, z, (x === x0 || x === x1 || z === z0 || z === z1) ? M.base : M.floor ?? M.planks); w.foundation(x, fy - 1, z, M.base); }
       });
       // Seuil (entre la porte et la rue) : chemin au niveau du plancher.
       if (w.inside(entry.ox, entry.oz)) { w.set(entry.ox, fy, entry.oz, PATH); w.foundation(entry.ox, fy - 1, entry.oz, M.base); }
@@ -267,7 +284,7 @@ function house(x0, z0, x1, z1, fy, M, stone, entry, withChest, seed) {
         if (corner) return;
         // Fenêtres : une case sur deux au milieu des murs (hors porte et angles adjacents).
         const along = ez ? x - x0 : z - z0, n = ez ? x1 - x0 : z1 - z0;
-        if (along >= 2 && along <= n - 2 && (along - (n >> 1)) % 2 === 0) w.set(x, fy + 2, z, K.VITRE);
+        if (along >= 2 && along <= n - 2 && (along - (n >> 1)) % 2 === 0) w.set(x, fy + 2, z, wall === K.PAROI_PAPIER ? M.log : K.VITRE);
       });
       w.set(entry.x, fy + 1, entry.z, door(M.door, entry.facing, 'lower'));
       w.set(entry.x, fy + 2, entry.z, door(M.door, entry.facing, 'upper'));
@@ -282,28 +299,39 @@ function house(x0, z0, x1, z1, fy, M, stone, entry, withChest, seed) {
         for (let k = 0; z0 - 1 + k <= z1 + 1 - k; k++) {
           const y = fy + 3 + k, za = z0 - 1 + k, zb = z1 + 1 - k;
           for (let x = x0 - 1; x <= x1 + 1; x++) {
-            if (za === zb) { w.set(x, y, za, M.planks); continue; }
+            if (za === zb) { w.set(x, y, za, M.tiles?.block ?? M.planks); continue; }
             w.set(x, y, za, stairs(M.stairs, 's'));
             w.set(x, y, zb, stairs(M.stairs, 'n'));
           }
           if (k > 0) for (let z = za + 1; z < zb; z++) { w.set(x0, y, z, M.planks); w.set(x1, y, z, M.planks); }
         }
+        if (M.tiles) upturn(w, [[x0 - 1, z0 - 1], [x1 + 1, z0 - 1], [x0 - 1, z1 + 1], [x1 + 1, z1 + 1]], fy + 3, M.tiles);
       } else {
         for (let k = 0; x0 - 1 + k <= x1 + 1 - k; k++) {
           const y = fy + 3 + k, xa = x0 - 1 + k, xb = x1 + 1 - k;
           for (let z = z0 - 1; z <= z1 + 1; z++) {
-            if (xa === xb) { w.set(xa, y, z, M.planks); continue; }
+            if (xa === xb) { w.set(xa, y, z, M.tiles?.block ?? M.planks); continue; }
             w.set(xa, y, z, stairs(M.stairs, 'e'));
             w.set(xb, y, z, stairs(M.stairs, 'w'));
           }
           if (k > 0) for (let x = xa + 1; x < xb; x++) { w.set(x, y, z0, M.planks); w.set(x, y, z1, M.planks); }
         }
+        if (M.tiles) upturn(w, [[x0 - 1, z0 - 1], [x1 + 1, z0 - 1], [x0 - 1, z1 + 1], [x1 + 1, z1 + 1]], fy + 3, M.tiles);
       }
       // 4. Mobilier.
       if (chestAt) w.set(chestAt[0], fy + 1, chestAt[1], K.COFFRE);
       if (tableAt) w.set(tableAt[0], fy + 1, tableAt[1], K.ETABLI);
-      if (lightAt) w.set(lightAt[0], fy + 1, lightAt[1], withState(K.LANTERNE, { hanging: false }));
+      if (lightAt) w.set(lightAt[0], fy + 1, lightAt[1], withState(M.lantern ?? K.LANTERNE, { hanging: false }));
     },
   };
   return piece;
+}
+
+/** Toits de tuiles : coins d'avant-toit relevés (bloc de tuiles et demi-dalle au-dessus), lanterne dessous. */
+function upturn(w, corners, y, tiles) {
+  for (const [x, z] of corners) {
+    w.set(x, y, z, tiles.block);
+    w.set(x, y + 1, z, withState(tiles.slab, { type: 'bottom' }));
+    if (w.get(x, y - 1, z) === 0) w.set(x, y - 1, z, withState(K.LANTERNE_PAPIER, { hanging: true }));
+  }
 }

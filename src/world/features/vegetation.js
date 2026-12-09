@@ -142,6 +142,15 @@ export function placeVegetation(ctx) {
       // Rien de vert sur la neige, la pierre ou le sable.
       if (!GREEN_SOIL[ground] || ground === K.TERRE) continue;
 
+      // Bambouseraies (jungle, bosquets de cerisiers) : des plaques de hautes tiges serrées.
+      if ((biome === B.JUNGLE || biome === B.BOSQUET_CERISIERS)
+        && gen.surface.noise2D(wx * 0.03 + 900, wz * 0.03 - 450) > (biome === B.JUNGLE ? 0.3 : 0.45)
+        && hash2D(wx, wz, seed + 709) < 0.3) {
+        const len = 5 + Math.floor(hash2D(wx, wz, seed + 710) * 8);
+        for (let k = 1; k <= len && data[gi + k] === 0; k++) data[gi + k] = K.BAMBOU;
+        continue;
+      }
+
       // Citrouilles (climats tempérés et froids) et pastèques (jungle), rares.
       if (r > 0.9994 && (biome === B.PLAINES || biome === B.FORET || biome === B.TAIGA || biome === B.FORET_BOULEAUX)) {
         data[gi + 1] = K.CITROUILLE; continue;

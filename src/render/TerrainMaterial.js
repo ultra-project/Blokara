@@ -486,12 +486,27 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               detail *= mix(0.94, 1.0, f.y);
             }
             detail += step(0.988, hash21(texel + 3.0)) * 0.35 + step(0.996, hash21(texel + 9.0)) * 0.4;
+          } else if (bPat == P_BRICK && bVar == 1.0) {
+            // Tuiles de toit (ardoise, jade) : colonnes de tuiles rondes, recouvrement tous les 8 pixels, vernis.
+            float tx = mod(p.x, 4.0), ty = mod(p.y, 8.0);
+            detail = tx == 0.0 ? 0.62 : tx == 1.0 ? 1.18 : tx == 2.0 ? 1.06 : 0.86;
+            if (ty == 0.0) detail *= 0.7;
+            else if (ty == 1.0) detail *= 1.12;
+            detail *= mix(0.95, 1.05, grain);
           } else if (bPat == P_BRICK) {
             float row = floor(plane.y * 4.0);
             vec2 b = fract(vec2(plane.x * 2.0 + mod(row, 2.0) * 0.5, plane.y * 4.0));
             float mortar = clamp(step(b.x, 0.08) + step(b.y, 0.12), 0.0, 1.0);
             detail = mix(detail, 1.35, mortar);
             col *= mix(vec3(1.0), vec3(0.75, 0.72, 0.7), mortar);
+          } else if (bPat == P_WOOL && bVar == 1.0) {
+            // Tatami : paille tressée en rangs serrés, bordée de tissu vert sombre.
+            detail = (mod(p.y, 2.0) == 0.0 ? 0.9 : 1.06) * mix(0.95, 1.05, grain) * (mod(p.x + p.y * 3.0, 7.0) == 0.0 ? 0.9 : 1.0);
+            bool hem = bFace == 0.0 ? (p.x <= 1.0 || p.x >= 14.0) : p.y >= 13.0;
+            if (hem) {
+              col = vec3(0.16, 0.28, 0.2);
+              detail = (p.x == 1.0 || p.x == 14.0 || p.y == 13.0) ? 0.8 : mix(0.95, 1.05, grain);
+            }
           } else if (bPat == P_WOOL) {
             // Laine : mailles en chevrons, duvet léger.
             float knit = mod(p.x + abs(mod(p.y, 4.0) - 2.0), 4.0);
@@ -504,6 +519,19 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             else detail = 0.0;
             col = detail == 0.0 ? asph : col;
             detail = detail == 0.0 ? 1.0 : detail;
+          } else if (bPat == P_POLISHED && bVar == 2.0) {
+            // Paroi de papier : papier crème tendu sur un quadrillage de bois sombre.
+            bool bar = p.x == 0.0 || p.x == 15.0 || p.y == 0.0 || p.y == 15.0 || p.x == 5.0 || p.x == 10.0 || p.y == 5.0 || p.y == 10.0;
+            if (bar) {
+              col = vec3(0.4, 0.26, 0.15);
+              detail = (p.x == 0.0 || p.y == 15.0) ? 1.15 : mix(0.9, 1.05, grain);
+            } else detail = mix(0.97, 1.03, grain) * (0.97 + 0.06 * valueNoise(plane * 6.0));
+          } else if (bPat == P_POLISHED && bVar == 3.0) {
+            // Bois laqué : laque rouge brillante, un reflet vertical, arêtes plus sombres.
+            detail = mix(0.97, 1.03, grain);
+            if (p.x == 3.0 || p.x == 4.0) detail *= 1.2;
+            if (p.x == 0.0 || p.x == 15.0) detail *= 0.78;
+            if (bFace == 0.0 && (p.y == 0.0 || p.y == 15.0)) detail *= 0.78;
           } else if (bPat == P_POLISHED) {
             // Pierre polie : surface lisse, liseré clair en haut à gauche et sombre en bas à droite.
             detail = mix(0.97, 1.03, grain) * (0.98 + 0.04 * valueNoise(plane * 2.0));
@@ -665,6 +693,17 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             detail = mix(0.95, 1.04, grain);
             if (bFace == 0.0 && mod(p.y + p.x * 0.0, 8.0) == 0.0) detail *= 0.88;
             if (bFace == 2.0 && p.y == 9.0) detail *= 0.82;
+          } else if (bPat == P_CACTUS && bVar == 1.0) {
+            // Bambou : tige lisse, un nœud par bloc (anneau sombre puis bourrelet clair) ; dessus creux.
+            if (bFace == 2.0) {
+              detail = (p.x == 5.0 || p.x == 10.0) ? 0.82 : p.x == 7.0 ? 1.12 : 1.0;
+              if (p.y == 0.0) detail = 0.62;
+              else if (p.y == 1.0) { col = mix(col, vec3(0.8, 0.82, 0.48), 0.5); detail = 1.15; }
+            } else {
+              float d = max(abs(p.x - 7.5), abs(p.y - 7.5));
+              detail = d < 1.6 ? 0.5 : 1.12;
+            }
+            detail *= mix(0.95, 1.05, grain);
           } else if (bPat == P_CACTUS) {
             // Cactus : côtes verticales, épines claires ; dessus en étoile.
             if (bFace == 2.0) {
