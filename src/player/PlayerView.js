@@ -33,8 +33,10 @@ const RELEASE_HOLD = 0.4;      // s : l'archer garde la pose après la décoche
 // Objets tenus sans poing visible (posture propre) ; point de prise le long de la diagonale de l'icône.
 const NOT_WIELDED = new Set(['arc', 'arbalete', 'bouclier']);
 const GRIP_AT = { lance: 0.22, canne: 0.36 };
+// 3e personne : inclinaison de l'outil vers l'avant depuis l'axe du bras (bras ballant : presque vertical).
+const HOLD_TILT = 0.5;
 // Orientation du poing au repos (la lance pointe vers la cible, les autres lames vers le haut).
-const GRIP_ROT = { lance: [-1.3, -0.3, 0.55], default: [-0.78, -0.55, 0.3] };
+const GRIP_ROT = { lance: [-1.3, -0.3, 0.55], default: [-0.22, -0.5, 0.12] };
 const BOW_ZOOM = 0.86;         // champ de vision à pleine tension de l'arc
 const smooth = (t) => t * t * (3 - 2 * t);
 /** Geste « prendre un objet » : la main plonge vite (0 → 1), puis ressort plus lentement. `t` va de 1 à 0. */
@@ -52,7 +54,7 @@ const FLY_FOV = 1.05;
 const ease = (a, b, k) => a + (b - a) * k;
 const _v1 = new THREE.Vector3(), _v2 = new THREE.Vector3(), _v3 = new THREE.Vector3(), _v4 = new THREE.Vector3();
 const _a = new THREE.Vector3(), _b = new THREE.Vector3(), _c = new THREE.Vector3();
-const _m = new THREE.Matrix4(), _q = new THREE.Quaternion();
+const _m = new THREE.Matrix4(), _q = new THREE.Quaternion(), _q2 = new THREE.Quaternion();
 
 /** Pose d'un objet tenu dans la main du modèle (repère du bras : −Y le long du bras, +Z devant). */
 export function placeInHand(held) {
@@ -61,11 +63,23 @@ export function placeInHand(held) {
     g.scale.setScalar(0.3);
     g.position.set(0, -0.05, 0.14);
     g.rotation.set(0, Math.PI / 4, 0);
+  } else if (held.tool && !NOT_WIELDED.has(held.toolType)) {
+    // Outils et armes : le manche serré dans le poing, la tête (ou la lame) dressée vers le haut et un
+    // peu vers l'avant, à plat de profil. L'icône a son manche en bas à gauche : tournée d'un huitième
+    // de tour, la lame suit +Y ; on la décale pour que le point de prise tombe au centre du poing.
+    const sc = 0.7;
+    g.scale.setScalar(sc);
+    _q.setFromRotationMatrix(_m.makeBasis(
+      _a.set(0, Math.sin(HOLD_TILT), -Math.cos(HOLD_TILT)), // +X de l'icône tournée
+      _b.set(0, Math.cos(HOLD_TILT), Math.sin(HOLD_TILT)),  // sens de la lame
+      _c.set(1, 0, 0),                                       // face de l'icône : de profil
+    ));
+    g.quaternion.copy(_q).multiply(_q2.setFromAxisAngle(_c.set(0, 0, 1), Math.PI / 4));
+    g.position.set(0, 0, 0).addScaledVector(_b, (GRIP_AT[held.toolType] ?? 0.42) * sc);
   } else {
     g.scale.setScalar(0.7);
     g.position.set(0, 0.02, 0.24);
-    // Outils : le manche dans le poing, la pointe vers l'avant ; le reste tenu à plat.
-    g.rotation.set(held.tool ? -Math.PI / 2 - 0.3 : -Math.PI / 2, Math.PI / 2, held.tool ? Math.PI / 4 : 0);
+    g.rotation.set(-Math.PI / 2, Math.PI / 2, 0);
   }
 }
 
