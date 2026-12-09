@@ -300,6 +300,7 @@ export class EntityManager {
     for (let i = this.items.length - 1; i >= 0; i--) {
       if (!this.items[i].removed) continue;
       this.items[i].group.removeFromParent();
+      this.items[i].disposeMeshes();
       this.items.splice(i, 1);
     }
   }
@@ -1704,7 +1705,7 @@ export class EntityManager {
     for (const a of this.arrows) a.detach();
     for (const f of this.fireballs) f.detach();
     for (const v of this.vehicles) { if (v.rider) v.rider.dismount?.(); v.detach(); }
-    for (const it of this.items) it.group.removeFromParent();
+    for (const it of this.items) { it.group.removeFromParent(); it.disposeMeshes(); }
     this.effects?.clear();
     this.mobs.length = 0;
     this.arrows.length = 0;

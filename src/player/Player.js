@@ -108,6 +108,8 @@ export class Player {
     this.target = null; // { pos, normal, id, distance }
     this.highlight = createHighlight();
     this.crack = createCrack();
+    this.crackCenter = new THREE.Vector3();
+    this.targetBounds = null;
     this.inventory.onChange(() => this.onHotbarChange());
     this.armor.onChange(() => this.onHotbarChange());
     this.bindEvents();
@@ -336,7 +338,11 @@ export class Player {
     this.inLava = feet === BLOCK.LAVE || eyes === BLOCK.LAVE;
     this.headInWater = eyes === BLOCK.EAU;
     this.headInLava = eyes === BLOCK.LAVE;
-    this.headInSolid = isSolid(eyes) && BLOCK_DEFS[eyes].layer === 'opaque';
+    // Étouffement : seulement si l'œil est vraiment dans une boîte de collision du bloc (sous une
+    // dalle haute, dans l'encadrement d'une porte ouverte, contre une lanterne… on respire).
+    const ey = y + this.eyeHeight;
+    this.headInSolid = isSolid(eyes) && BLOCK_DEFS[eyes].layer === 'opaque'
+      && pointInBoxes(collisionBoxes(eyes), this.position.x - bx, ey - Math.floor(ey), this.position.z - bz);
     // Feu (et feu des âmes) : on prend feu en le traversant.
     this.inFire = !BLOCK_DEFS[feet]?.solid && BLOCK_DEFS[feet]?.damage > 0 && BLOCK_DEFS[feet].pattern === 'fire'
       || BLOCK_DEFS[eyes]?.pattern === 'fire'
@@ -635,11 +641,16 @@ export class Player {
   updateTarget() {
     this.target = raycastVoxels(this.world, this.eye, this.lookDir, this.reach);
     if (this.target) {
+      // Contour de toute la forme visée (escalier entier, barrière et ses traverses, enclume…), pas
+      // seulement de la boîte touchée par le rayon.
       const p = this.target.pos;
-      const b = this.target.box ?? [0, 0, 0, 1, 1, 1];
+      const boxes = this.target.boxes?.length ? this.target.boxes : [this.target.box ?? [0, 0, 0, 1, 1, 1]];
+      this.highlight.geometry = outlineGeometry(this.target.id, boxes);
       this.highlight.visible = true;
-      this.highlight.position.set(p.x + (b[0] + b[3]) / 2, p.y + (b[1] + b[4]) / 2, p.z + (b[2] + b[5]) / 2);
-      this.highlight.scale.set(b[3] - b[0], b[4] - b[1], b[5] - b[2]);
+      this.highlight.position.set(p.x, p.y, p.z);
+      const u = unionBox(boxes);
+      this.targetBounds = u;
+      this.crackCenter.set(p.x + (u[0] + u[3]) / 2, p.y + (u[1] + u[4]) / 2, p.z + (u[2] + u[5]) / 2);
     } else {
       this.highlight.visible = false;
     }
@@ -769,9 +780,11 @@ export class Player {
       events.emit('block:hit', { x: tp.x, y: tp.y, z: tp.z, num: this.target.id, progress: this.mining.progress });
     }
     this.crack.visible = true;
-    this.crack.position.copy(this.highlight.position);
+    // Le voile de casse épouse la forme visée (une dalle, un bambou…), pas un cube plein décalé.
+    const u = this.targetBounds ?? [0, 0, 0, 1, 1, 1];
+    this.crack.position.copy(this.crackCenter);
     this.crack.material.opacity = 0.15 + 0.5 * Math.min(1, this.mining.progress);
-    this.crack.scale.setScalar(1.004);
+    this.crack.scale.set((u[3] - u[0]) * 1.004, (u[4] - u[1]) * 1.004, (u[5] - u[2]) * 1.004);
     if (this.mining.progress >= 1) {
       this.breakTarget();
       this.mining = { key: null, progress: 0 };
@@ -1109,10 +1122,51 @@ export class Player {
 }
 
 function createHighlight() {
-  const edges = new THREE.EdgesGeometry(new THREE.BoxGeometry(1.004, 1.004, 1.004));
-  const lines = new THREE.LineSegments(edges, new THREE.LineBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.6 }));
+  const lines = new THREE.LineSegments(outlineGeometry(-1, FULL_BOX), new THREE.LineBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.6 }));
   lines.visible = false;
   return lines;
+}
+
+const FULL_BOX = [[0, 0, 0, 1, 1, 1]];
+
+/** Le point (coordonnées locales du bloc, 0..1) est-il dans l'une des boîtes ? */
+export function pointInBoxes(boxes, x, y, z) {
+  for (const b of boxes) if (x > b[0] && x < b[3] && y > b[1] && y < b[4] && z > b[2] && z < b[5]) return true;
+  return false;
+}
+
+/** Boîte englobante [minX, minY, minZ, maxX, maxY, maxZ] d'une liste de boîtes. */
+export function unionBox(boxes) {
+  const u = [Infinity, Infinity, Infinity, -Infinity, -Infinity, -Infinity];
+  for (const b of boxes) for (let k = 0; k < 3; k++) { u[k] = Math.min(u[k], b[k]); u[k + 3] = Math.max(u[k + 3], b[k + 3]); }
+  return u;
+}
+
+/**
+ * Boîtes à dessiner pour le contour d'un bloc : chaque boîte pour une forme simple (dalle, escalier :
+ * on voit la marche), la boîte englobante pour une forme faite de nombreuses petites pièces (enclume,
+ * lanterne, barrière et ses traverses), sinon le contour serait un fouillis de traits.
+ */
+export function outlineBoxes(boxes) {
+  return boxes.length <= 2 ? boxes : [unionBox(boxes)];
+}
+
+const outlineCache = new Map();
+/** Arêtes (LineSegments) du contour, en coordonnées locales du bloc, un peu gonflées pour ne pas scintiller. */
+function outlineGeometry(id, boxes) {
+  let geo = outlineCache.get(id);
+  if (geo && id >= 0) return geo;
+  const pos = [];
+  const e = 0.002;
+  for (const b of outlineBoxes(boxes)) {
+    const x0 = b[0] - e, y0 = b[1] - e, z0 = b[2] - e, x1 = b[3] + e, y1 = b[4] + e, z1 = b[5] + e;
+    const c = [[x0, y0, z0], [x1, y0, z0], [x1, y0, z1], [x0, y0, z1], [x0, y1, z0], [x1, y1, z0], [x1, y1, z1], [x0, y1, z1]];
+    for (const [a, d] of [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]]) pos.push(...c[a], ...c[d]);
+  }
+  geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  outlineCache.set(id, geo);
+  return geo;
 }
 
 function createCrack() {
@@ -1172,7 +1226,7 @@ function raycastVoxels(world, origin, dir, maxDist, liquids = false) {
       }
       if (best) {
         const hp = origin.clone().addScaledVector(dir, best.t);
-        return { pos: new THREE.Vector3(x, y, z), normal: best.normal, id, distance: best.t, box: best.box,
+        return { pos: new THREE.Vector3(x, y, z), normal: best.normal, id, distance: best.t, box: best.box, boxes,
           hit: { x: hp.x - x, y: hp.y - y, z: hp.z - z } };
       }
     }
