@@ -1643,3 +1643,56 @@ export function shellCloseSound(ctx, out, t) {
   sweepOsc(ctx, s, 'sine', 300, 140, 0.15).connect(envAD(ctx, s, 0.002, 0.14, 0.3)).connect(out);
   return 0.6;
 }
+
+// --- Mannequin d'armurier -------------------------------------------------------------------------
+
+/**
+ * Mannequin : `kind` = 'place' (le bois s'emboîte, pas lourd sur la pierre), 'hit' (toc creux), 'dress'
+ * (la pièce d'armure s'emboîte : clinquement), 'undress' (on la décroche), 'pose' (les articulations
+ * grincent), 'break' (le bois s'effondre et rebondit sur la pierre).
+ */
+export function mannequinSound(ctx, out, t, p = {}) {
+  const k = p.kind ?? 'hit';
+  const knock = (at, f, peak) => {
+    noise(ctx, at, 0.05, 'pink').connect(filter(ctx, 'bandpass', f * 2.2, 3)).connect(envAD(ctx, at, 0.001, 0.05, peak)).connect(out);
+    sweepOsc(ctx, at, 'triangle', f, f * 0.8, 0.09).connect(envAD(ctx, at, 0.001, 0.08, peak * 0.7)).connect(out);
+  };
+  if (k === 'hit') {
+    knock(t, rand(330, 380), 0.45);
+    noise(ctx, t + 0.03, 0.18, 'brown').connect(filter(ctx, 'lowpass', 700, 1)).connect(envAD(ctx, t + 0.03, 0.01, 0.16, 0.12)).connect(out);
+    return 0.3;
+  }
+  if (k === 'place') {
+    knock(t, 260, 0.4);
+    knock(t + 0.09, 380, 0.3);
+    knock(t + 0.17, 470, 0.26);
+    noise(ctx, t, 0.12, 'brown').connect(filter(ctx, 'lowpass', 400, 0.8)).connect(envAD(ctx, t, 0.003, 0.11, 0.35)).connect(out);
+    return 0.4;
+  }
+  if (k === 'dress' || k === 'undress') {
+    const metal = p.metal !== false;
+    const f = metal ? rand(1500, 1800) : rand(500, 600);
+    noise(ctx, t, 0.06).connect(filter(ctx, 'bandpass', metal ? 2600 : 1200, 2)).connect(envAD(ctx, t, 0.001, 0.05, 0.3)).connect(out);
+    if (metal) {
+      ping(ctx, out, t + 0.005, f, 0.22, 0.1, 'triangle');
+      ping(ctx, out, t + (k === 'dress' ? 0.08 : 0.04), f * (k === 'dress' ? 1.26 : 0.84), 0.16, 0.07, 'triangle');
+    } else {
+      noise(ctx, t + 0.02, 0.15, 'pink').connect(filter(ctx, 'lowpass', 1300, 1)).connect(envAD(ctx, t + 0.02, 0.01, 0.13, 0.2)).connect(out);
+    }
+    knock(t + (k === 'dress' ? 0.06 : 0), 420, 0.18);
+    return 0.4;
+  }
+  if (k === 'pose') {
+    for (let i = 0; i < 3; i++) {
+      const at = t + i * rand(0.05, 0.08);
+      sweepOsc(ctx, at, 'sawtooth', rand(600, 800), rand(380, 480), 0.07).connect(filter(ctx, 'bandpass', 900, 5)).connect(envAD(ctx, at, 0.005, 0.07, 0.07)).connect(out);
+    }
+    knock(t + 0.22, 400, 0.2);
+    return 0.4;
+  }
+  // Casse : craquement, puis les morceaux rebondissent.
+  noise(ctx, t, 0.12, 'white').connect(filter(ctx, 'bandpass', 1800, 1.4)).connect(envAD(ctx, t, 0.001, 0.1, 0.4)).connect(out);
+  knock(t, 300, 0.5);
+  for (let i = 0; i < 7; i++) knock(t + 0.18 + i * rand(0.06, 0.12), rand(320, 620), 0.32 / (1 + i * 0.4));
+  return 1.2;
+}

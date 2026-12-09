@@ -1537,6 +1537,17 @@ function drawTorch(ctx, def) {
   ctx.fillStyle = core; ctx.fillRect(14, 8, 2, 2);
 }
 
+const MANNEQUIN_ICON = [
+  [2, 0, 2, 14, 1, 14, 'stone'],
+  [5.5, 1, 7.25, 7, 7, 8.75, 'handle'], [9, 1, 7.25, 10.5, 7, 8.75, 'handle'],
+  [4.5, 7, 7, 11.5, 8, 9, 'handle'],
+  [7.25, 8, 7.25, 8.75, 11.5, 8.75, 'handle'],
+  [3.25, 11.5, 7, 12.75, 12.5, 9, 'handle'],
+  [3.25, 7, 7.4, 4.5, 11.5, 8.6, 'handle'], [11.5, 7, 7.4, 12.75, 11.5, 8.6, 'handle'],
+  [7.4, 12.5, 7.4, 8.6, 13, 8.6, 'handle'],
+  [6.25, 13, 6.25, 9.75, 16, 9.75, 'body'],
+].map(([a, b, c, d, e, f, s]) => [a / 16, b / 16, c / 16, d / 16, e / 16, f / 16, s]);
+
 /** Boîtes représentatives d'un modèle pour son icône (barrières raccordées, lit entier…). */
 function iconBoxes(def) {
   switch (def.model) {
@@ -1561,6 +1572,8 @@ function iconBoxes(def) {
       const s = (b, dx) => [(b[0] + dx) / 2, b[1], b[2], (b[3] + dx) / 2, b[4], b[5], b[6]];
       return [...foot.map((b) => s(b, 0)), ...head.map((b) => s(b, 1))].map((b) => [b[0], b[1] * 0.9, b[2], b[3], b[4] * 0.9 + 0.05, b[5], b[6]]);
     }
+    // Mannequin d'armurier : tout le support (deux blocs de haut) ramené à la hauteur d'un bloc.
+    case 'mannequin': return MANNEQUIN_ICON;
     // Rampe de fer : un simple tronçon de tube (la platine n'apparaît que posée sur un bloc).
     case 'pole': return modelBoxes(def, POLE.up | POLE.down);
     default: return modelBoxes(def);

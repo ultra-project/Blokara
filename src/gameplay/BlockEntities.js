@@ -25,6 +25,7 @@ const CONTAINER_KEYS = {
   feu_de_camp: 'coffre', feu_de_camp_ames: 'coffre', // quatre aliments qui cuisent (sans écran)
   tourne_disque: 'coffre', // le disque inséré (sans écran)
   balise: 'balise', // niveau de la pyramide et pouvoirs choisis (src/gameplay/balise.js)
+  mannequin: 'mannequin', // armure exposée (tête, torse, jambes, pieds), orientation et pose (src/gameplay/mannequin.js)
 };
 // Mobilier (src/gameplay/mobilier.js) : texte des pancartes, objet du cadre, trois objets de l'étagère,
 // tableaux (entité vide, pour que le décor les retrouve). Sans écran de coffre.
@@ -85,6 +86,7 @@ export class BlockEntities {
       be = type === 'coffre' ? { type, slots: new Array(size).fill(null) }
         : type === 'alambic' ? newBrewingStand()
         : type === 'balise' ? { type, slots: [], level: 0, primary: null, secondary: null }
+        : type === 'mannequin' ? { type, slots: [null, null, null, null], yaw: 0, pose: 0 }
         : { type, slots: [null, null, null], burn: 0, burnMax: 0, cook: 0 };
       this.map.set(k, be);
       if (!opts.placed) this.onCreate?.(be, x, y, z);

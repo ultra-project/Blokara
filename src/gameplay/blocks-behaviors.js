@@ -54,14 +54,14 @@ function faceName(face) {
 
 const def = (num) => BLOCK_DEFS[num];
 const isAir = (num) => num === BLOCK.AIR;
-const freeAt = (world, x, y, z) => {
+export const freeAt = (world, x, y, z) => {
   const n = world.getBlock(x, y, z);
   return isAir(n) || isLiquid(n) || !!def(n)?.replaceable;
 };
 /** Cube plein et solide (support d'une échelle, d'une torche murale…). */
 const sturdy = (num) => { const d = def(num); return !!d && d.solid && (d.fullCube || (d.model === 'slab' && d.state.type === 'double')); };
 /** Le dessus du bloc porte-t-il une torche, une porte, un lit… ? */
-function topSupport(num) {
+export function topSupport(num) {
   const d = def(num);
   if (!d || !d.solid) return false;
   if (sturdy(num)) return true;
@@ -298,7 +298,7 @@ export function canSurvive(world, num, x, y, z) {
     }
     case 'lantern':
       return st.hanging ? (def(world.getBlock(x, y + 1, z))?.solid ?? false) : topSupport(below) || bd?.model === 'lantern';
-    case 'door':
+    case 'door': case 'mannequin':
       if (st.half === 'upper') return bd?.key === d.key && bd.state.half === 'lower';
       return topSupport(below);
     default:
@@ -311,7 +311,7 @@ function partnerOf(num, x, y, z) {
   const d = def(num);
   const st = d?.state;
   if (!st) return null;
-  if (d.model === 'door') return st.half === 'lower' ? [x, y + 1, z] : [x, y - 1, z];
+  if (d.model === 'door' || d.model === 'mannequin') return st.half === 'lower' ? [x, y + 1, z] : [x, y - 1, z];
   if (d.model === 'cross' && st.half) return st.half === 'lower' ? [x, y + 1, z] : [x, y - 1, z];
   if (d.model === 'bed') {
     const [dx, , dz] = DIRS[st.facing];
@@ -320,7 +320,7 @@ function partnerOf(num, x, y, z) {
   return null;
 }
 /** Partie « secondaire » d'un bloc double : ne lâche rien (l'objet vient de l'autre moitié). */
-const secondary = (d) => (d.model === 'door' && d.state.half === 'upper') || (d.model === 'bed' && d.state.part === 'head')
+const secondary = (d) => ((d.model === 'door' || d.model === 'mannequin') && d.state.half === 'upper') || (d.model === 'bed' && d.state.part === 'head')
   || (d.model === 'cross' && d.state.half === 'upper');
 
 /** Retire un bloc (sans support, ou moitié d'un bloc double) ; lâche son butin si besoin. */

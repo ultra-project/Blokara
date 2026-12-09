@@ -360,6 +360,21 @@
     "id": "boite_clapet",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "BBB",
+    " B ",
+    "BDB"
+   ],
+   "key": {
+    "B": "baton",
+    "D": "dalle_pierre_lisse"
+   },
+   "result": {
+    "id": "mannequin",
+    "count": 1
+   }
   }
  ],
  "shapeless": [

@@ -23,6 +23,7 @@ import './commerce.js';                // échanges : villageois et marchand amb
 import './faune.js';                  // ocelot, têtard, poisson-globe, calmars
 import './morts-vivants.js';          // sortie de terre, guérison, zombification, lépismes
 import './illageois.js';
+import './mannequin.js';            // mannequin d'armurier : armure exposée, poses
 import './balise.js';               // balise : pyramide, faisceau, pouvoirs
 import './merveilles.js';            // nuageons, golem de cuivre, gélisoufre, flétrisseur
 import './profondeurs.js';           // guetteur, bourrasque, souche errante, mite d'ombre, clapet            // crocs, tourmentins, rugissement, malédiction du grand veilleur

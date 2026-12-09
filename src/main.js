@@ -52,6 +52,7 @@ import { PortalOpening } from './render/portalOpening.js';
 import { EnchantTables, bindEnchantTables } from './render/enchantTable.js';
 import { BeaconBeams, bindBeaconBeams } from './render/beaconBeams.js';
 import { ShellBoxes, bindShellBoxes } from './render/shellBoxes.js';
+import { Mannequins, bindMannequins } from './render/mannequins.js';
 import { tickBeacons } from './gameplay/balise.js';
 import { updateGlint } from './render/enchantGlint.js';
 import { t, blockName } from './i18n.js';
@@ -331,6 +332,9 @@ bindChestAnimations(events, chestAnims);
 const poleFX = new PoleSlideFX({ scene, events, player, world: () => player.world ?? world, firstPerson: () => view.firstPerson });
 const workbenchAnims = new WorkbenchAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindWorkbenchAnimations(events, workbenchAnims);
+// Mannequins d'armurier : support de bois articulé, armure, poses, vacillement, casse (render/mannequins.js).
+const mannequins = new Mannequins({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities, particles: fx.particles, player: () => player });
+bindMannequins(events, mannequins);
 // Texte des pancartes, objets des cadres et des étagères, tableaux (render/blockDecor.js).
 const blockDecor = new BlockDecor({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities });
 const signEditor = new SignEditor();
@@ -427,7 +431,7 @@ prep.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...treeFalls.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...treeFalls.warmObjects()]);
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -876,6 +880,7 @@ function frame() {
   enchantTables.update(dt);
   beaconBeams.update(dt);
   shellBoxes.update(dt);
+  mannequins.update(dt, player.position);
   updateGlint(elapsed);
   chestAnims.update(dt);
   poleFX.update(dt);
@@ -1025,4 +1030,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { intro, enchantTables, beaconBeams, shellBoxes, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { intro, enchantTables, beaconBeams, shellBoxes, mannequins, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

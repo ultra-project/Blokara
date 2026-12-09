@@ -533,6 +533,10 @@ function computeBoxes(def, conn) {
     // Boîte à clapet : cube plein, ou seulement la coque basse quand le couvercle est soulevé (render/shellBoxes.js).
     case 'shellbox':
       return [st.ouvert ? B(0, 0, 0, 16, 12, 16) : B(0, 0, 0, 16, 16, 16)];
+    // Mannequin d'armurier : le terrain ne dessine que le socle de pierre lisse ; le support de bois et son
+    // armure sont des objets à part (render/mannequins.js), qui bougent et prennent des poses.
+    case 'mannequin':
+      return st.half === 'lower' ? [B(1, 0, 1, 15, 1, 15, 'stone')] : [];
     // Balise : coque de verre, socle d'obsidienne, cœur d'étoile lumineux (styles lus par pushBeacon et les icônes).
     case 'beacon':
       return [B(0, 0, 0, 16, 16, 16, 'bglass'), B(2, 0.01, 2, 14, 3, 14, 'bobs'), B(3, 3, 3, 13, 13, 13, 'bcore')];
@@ -890,7 +894,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
     case 'stonecutter': case 'grindstone': case 'anvil': case 'lectern': case 'cauldron': case 'bell':
     case 'campfire': case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
-    case 'scaffold': case 'straw_bed': case 'pickle': case 'big_leaf': case 'azalea': case 'howler':
+    case 'scaffold': case 'straw_bed': case 'pickle': case 'big_leaf': case 'azalea': case 'howler': case 'mannequin':
       if (def.model === 'pot' && st.plante && st.plante !== 'vide') pushPotPlant(t, st.plante, x, y, z, tint, sky, blk);
       for (const b of modelBoxes(def)) {
         const style = b[6];

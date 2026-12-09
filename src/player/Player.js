@@ -749,7 +749,7 @@ export class Player {
       // Tailleur de pierre, meule, enclume, table de forge (src/gameplay/stations.js).
       const station = stationOf(tg.id);
       if (station) { this.onOpenScreen(station, { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z }); return; }
-      if (CONTAINER_TYPES[tg.id] && this.blockEntities) {
+      if (CONTAINER_TYPES[tg.id] && CONTAINER_TYPES[tg.id] !== 'mannequin' && this.blockEntities) {
         let be = this.blockEntities.ensure(tg.pos.x, tg.pos.y, tg.pos.z, tg.id);
         const halves = this.doubleChestHalves(tg.pos, tg.id, be);
         if (halves) be = doubleChest(halves, BLOCK_DEFS[tg.id].key);
