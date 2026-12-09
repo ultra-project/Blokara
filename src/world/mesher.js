@@ -145,13 +145,14 @@ export function connectsTo(def, n) {
 }
 
 /** Voisins d'une rampe de fer (modèle 'pole') : rampe au-dessus, en dessous, plafond plein. */
-export const POLE = { up: 1, down: 2, ceiling: 4 };
+export const POLE = { up: 1, down: 2, ceiling: 4, floor: 8 };
 /** Variante du motif « metal » de chaque pièce de la rampe (shader de terrain : 16 fût, 17 manchon, 18 platine, 19 boulon, 20 bouchon). */
 export const POLE_PART = { shaft: 16, collar: 17, plate: 18, bolt: 19, cap: 20 };
 export function poleMask(get) {
   const above = BLOCK_DEFS[get(0, 1, 0)], below = BLOCK_DEFS[get(0, -1, 0)];
   return (above?.model === 'pole' ? POLE.up : 0) | (below?.model === 'pole' ? POLE.down : 0)
-    | (above?.fullCube && above.layer === 'opaque' ? POLE.ceiling : 0);
+    | (above?.fullCube && above.layer === 'opaque' ? POLE.ceiling : 0)
+    | (below?.solid && below.model !== 'pole' ? POLE.floor : 0);
 }
 
 /** Masque de connexions d'un bloc à partir d'une fonction `get(dx, dy, dz) → numéro` de ses voisins. */
@@ -435,11 +436,11 @@ function computeBoxes(def, conn) {
     }
     case 'pole': {
       // Rampe de fer : tube d'acier de 4 pixels. `conn` : POLE.up / POLE.down (rampe au-dessus / en
-      // dessous), POLE.ceiling (plafond plein au-dessus). Manchon d'accouplement à chaque jointure,
+      // dessous), POLE.ceiling (plafond plein au-dessus), POLE.floor (posée sur un bloc : la platine). Manchon d'accouplement à chaque jointure,
       // platine boulonnée en tôle larmée au pied, platine de plafond ou bouchon poli en haut.
-      const up = conn & POLE.up, down = conn & POLE.down;
-      const out = [B(6, down ? 0 : 1, 6, 10, up || conn & POLE.ceiling ? 16 : 15, 10, 'shaft')];
-      if (down) out.push(B(5, 0, 5, 11, 2, 11, 'collar'));
+      const up = conn & POLE.up;
+      const out = [B(6, conn & POLE.floor ? 1 : 0, 6, 10, up || conn & POLE.ceiling ? 16 : 15, 10, 'shaft')];
+      if (!(conn & POLE.floor)) out.push(B(5, 0, 5, 11, 2, 11, 'collar'));
       else {
         out.push(B(2, 0, 2, 14, 1, 14, 'plate'), B(5, 1, 5, 11, 3, 11, 'collar'));
         for (const [bx, bz] of [[3, 3], [12, 3], [3, 12], [12, 12]]) out.push(B(bx, 1, bz, bx + 1, 1.5, bz + 1, 'bolt'));

@@ -282,6 +282,9 @@ export function canSurvive(world, num, x, y, z) {
       const [dx, , dz] = DIRS[st.facing];
       return sturdy(world.getBlock(x - dx, y, z - dz));
     }
+    // Rampe de fer : comme le bambou, elle tient sur une autre rampe ou sur un bloc qui la porte ;
+    // casser le bas fait tomber toute la colonne au-dessus (settleAround).
+    case 'pole': return bd?.model === 'pole' || topSupport(below);
     case 'ladder': {
       const [dx, , dz] = DIRS[st.facing];
       return sturdy(world.getBlock(x - dx, y, z - dz));
@@ -568,7 +571,7 @@ registerPlacement('cross', (ctx) => {
   if (d.waterlogged && !isLiquid(ctx.world.getBlock(ctx.x, ctx.y, ctx.z))) return null; // algues : sous l'eau
   return placed(ctx, ctx.num);
 });
-for (const model of ['crop', 'cactus', 'bamboo']) registerPlacement(model, (ctx) => { remember(ctx); return placed(ctx, ctx.num); });
+for (const model of ['crop', 'cactus', 'bamboo', 'pole']) registerPlacement(model, (ctx) => { remember(ctx); return placed(ctx, ctx.num); });
 
 registerPlacement('lily', (ctx) => {
   remember(ctx);
