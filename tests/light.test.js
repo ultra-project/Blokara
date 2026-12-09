@@ -232,9 +232,9 @@ test('maillage : la torche est un petit modèle, ne masque pas ses voisins et po
   padded[paddedIndex(5, 71, 5)] = BLOCK.TORCHE;
   light[paddedIndex(5, 71, 5)] = 0xfe;
   const mesh = buildChunkMesh(padded, 0, 0, light).solid;
-  // 6 faces de pierre (le dessus reste visible) + 4 côtés du bâton + bague et mèche (6 + 6) + flamme (4 + 5).
+  // 6 faces de pierre (le dessus reste visible) + 4 côtés du bâton + bague et mèche (6 + 6) + flamme (5 + 5).
   assert.equal(alone.solid.idx.length, 6 * 6);
-  assert.equal(mesh.idx.length, (6 + 4 + 12 + 9) * 6);
+  assert.equal(mesh.idx.length, (6 + 4 + 12 + 10) * 6);
   assert.equal(mesh.lit.length, (mesh.pos.length / 3) * 2);
   let maxY = -Infinity, minX = Infinity, maxX = -Infinity, flame = 0;
   for (let v = 24; v < mesh.pos.length / 3; v++) { // sommets de la torche (après la pierre)
@@ -246,7 +246,7 @@ test('maillage : la torche est un petit modèle, ne masque pas ses voisins et po
   }
   assert.ok(Math.abs(maxX - minX - 3 / 16) < 1e-6, 'mèche de 3/16 de large');
   assert.ok(Math.abs(maxY - (71 + 12.5 / 16)) < 1e-6, 'pointe de la flamme à 12,5/16');
-  assert.equal(flame, 9 * 4);
+  assert.equal(flame, 10 * 4);
   // Le dessus de la pierre reçoit la lumière de la torche (moyenne des cellules du coin).
   let lit = 0;
   for (let v = 0; v < 24; v++) if (mesh.pos[v * 3 + 1] === 71 && mesh.nor[v * 3 + 1] === 1) lit = Math.max(lit, mesh.lit[v * 2 + 1]);
