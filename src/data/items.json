@@ -529,7 +529,8 @@
    "icon": {
     "shape": "string",
     "color": "#e8e8e8"
-   }
+   },
+   "plants": "fil_detente"
   },
   {
    "key": "os",
@@ -1613,7 +1614,8 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "magma", "spots": "#f8d040", "spots": "#f8d040", "spots": "#f8d040", "spots": "#f8d040", "spots": "#f8d040",
+    "shape": "magma",
+    "spots": "#f8d040",
     "color": "#e2642a"
    }
   },

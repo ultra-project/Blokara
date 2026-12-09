@@ -2,16 +2,31 @@
 // (entrée, combustible, sortie ; 10 s par objet, §6.2). Indexés par position "x,y,z".
 import { smeltResult, fuelValue, SMELT_SECONDS } from './crafting.js';
 import { maxStack } from '../items/items.js';
-import { BLOCK } from '../world/blocks.js';
+import { BLOCK_DEFS, BLOCK_COUNT } from '../world/blocks.js';
 import { newBrewingStand, tickBrewingStand } from './potions.js';
 import { SMELT_XP } from './xp.js';
 
-export const CONTAINER_TYPES = {
-  [BLOCK.COFFRE]: 'coffre',
-  [BLOCK.FOURNEAU]: 'fourneau',
-  [BLOCK.ALAMBIC]: 'alambic',
-  [BLOCK.MALLE_VOYAGE]: 'coffre', // malle de voyage : un coffre qui garde son contenu une fois cassé
+/** Type d'entité de chaque bloc à contenu (par clé ; tous ses états comptent). */
+const CONTAINER_KEYS = {
+  coffre: 'coffre',
+  fourneau: 'fourneau',
+  alambic: 'alambic',
+  malle_voyage: 'coffre', // malle de voyage : un coffre qui garde son contenu une fois cassé
+  coffre_piege: 'coffre',
+  // Mécanismes de voltite (src/gameplay/voltite.js) : une grille de cases, comme un coffre.
+  entonnoir: 'coffre',
+  distributeur: 'coffre',
+  lanceur: 'coffre',
 };
+/** Nombre de cases des blocs de type « coffre » (27 par défaut). */
+export const CONTAINER_SIZE = { entonnoir: 5, distributeur: 9, lanceur: 9 };
+
+/** Numéro d'état → type d'entité ('coffre', 'fourneau', 'alambic'). */
+export const CONTAINER_TYPES = {};
+for (let n = 0; n < BLOCK_COUNT; n++) {
+  const type = CONTAINER_KEYS[BLOCK_DEFS[n].key];
+  if (type) CONTAINER_TYPES[n] = type;
+}
 
 export class BlockEntities {
   constructor() {
@@ -37,13 +52,16 @@ export class BlockEntities {
     if (!type) return null;
     const k = this.key(x, y, z);
     let be = this.map.get(k);
-    if (!be || be.type !== type) {
-      be = type === 'coffre' ? { type, slots: new Array(27).fill(null) }
+    const key = BLOCK_DEFS[blockNum].key;
+    const size = CONTAINER_SIZE[key] ?? 27;
+    if (!be || be.type !== type || (type === 'coffre' && be.slots.length !== size)) {
+      be = type === 'coffre' ? { type, slots: new Array(size).fill(null) }
         : type === 'alambic' ? newBrewingStand()
         : { type, slots: [null, null, null], burn: 0, burnMax: 0, cook: 0 };
       this.map.set(k, be);
       if (!opts.placed) this.onCreate?.(be, x, y, z);
     }
+    if (type === 'coffre') be.block = key; // titre de l'écran (Coffre, Entonnoir…)
     return be;
   }
 

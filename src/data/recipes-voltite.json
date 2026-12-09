@@ -13,7 +13,8 @@
    "planches_biscornues",
    "planches_erable",
    "planches_saule",
-   "planches_sylvelune"
+   "planches_sylvelune",
+   "planches_bambou"
   ],
   "#dalles_bois": [
    "dalle_chene",
@@ -25,7 +26,8 @@
    "dalle_cerisier",
    "dalle_erable",
    "dalle_saule",
-   "dalle_sylvelune"
+   "dalle_sylvelune",
+   "dalle_bambou"
   ]
  },
  "shaped": [
@@ -74,7 +76,7 @@
     "PP"
    ],
    "key": {
-    "P": "#planches_bois"
+    "P": "planches_chene"
    },
    "result": {
     "id": "plaque_pression_bois",
@@ -259,6 +261,375 @@
     "id": "bloc_slime",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    " T ",
+    "TQT",
+    "PPP"
+   ],
+   "key": {
+    "T": "torche_voltite",
+    "Q": "quartz_ardent",
+    "P": "pierre"
+   },
+   "result": {
+    "id": "comparateur_voltite",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "F F",
+    "FCF",
+    " F "
+   ],
+   "key": {
+    "F": "lingot_fer",
+    "C": "coffre"
+   },
+   "result": {
+    "id": "entonnoir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "TTT",
+    "TAT",
+    "TVT"
+   ],
+   "key": {
+    "T": "pierre_taillee",
+    "A": "arc",
+    "V": "poudre_voltite"
+   },
+   "result": {
+    "id": "distributeur",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "TTT",
+    "T T",
+    "TVT"
+   ],
+   "key": {
+    "T": "pierre_taillee",
+    "V": "poudre_voltite"
+   },
+   "result": {
+    "id": "lanceur",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "F F",
+    "FPF",
+    "FVF"
+   ],
+   "key": {
+    "F": "lingot_fer",
+    "P": "plaque_pression_pierre",
+    "V": "poudre_voltite"
+   },
+   "result": {
+    "id": "rail_detecteur",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "FBF",
+    "FTF",
+    "FBF"
+   ],
+   "key": {
+    "F": "lingot_fer",
+    "B": "baton",
+    "T": "torche_voltite"
+   },
+   "result": {
+    "id": "rail_declencheur",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "OO"
+   ],
+   "key": {
+    "O": "lingot_or"
+   },
+   "result": {
+    "id": "plaque_pression_or",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "FF"
+   ],
+   "key": {
+    "F": "lingot_fer"
+   },
+   "result": {
+    "id": "plaque_pression_fer",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " V ",
+    "VHV",
+    " V "
+   ],
+   "key": {
+    "V": "poudre_voltite",
+    "H": "botte_foin"
+   },
+   "result": {
+    "id": "cible",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " C ",
+    "CBC",
+    " V "
+   ],
+   "key": {
+    "C": "bloc_cuivre",
+    "B": "baton_flambeur",
+    "V": "poudre_voltite"
+   },
+   "result": {
+    "id": "ampoule_cuivre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    " C ",
+    "CBC",
+    " V "
+   ],
+   "key": {
+    "C": "cuivre_terni",
+    "B": "baton_flambeur",
+    "V": "poudre_voltite"
+   },
+   "result": {
+    "id": "ampoule_cuivre_ternie",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    " C ",
+    "CBC",
+    " V "
+   ],
+   "key": {
+    "C": "cuivre_vert_de_gris",
+    "B": "baton_flambeur",
+    "V": "poudre_voltite"
+   },
+   "result": {
+    "id": "ampoule_cuivre_vert_de_gris",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    " C ",
+    "CBC",
+    " V "
+   ],
+   "key": {
+    "C": "cuivre_patine",
+    "B": "baton_flambeur",
+    "V": "poudre_voltite"
+   },
+   "result": {
+    "id": "ampoule_cuivre_patinee",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "F",
+    "B",
+    "P"
+   ],
+   "key": {
+    "F": "lingot_fer",
+    "B": "baton",
+    "P": "#planches_bois"
+   },
+   "result": {
+    "id": "crochet",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_epicea"
+   },
+   "result": {
+    "id": "plaque_pression_epicea",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_bouleau"
+   },
+   "result": {
+    "id": "plaque_pression_bouleau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_acajou"
+   },
+   "result": {
+    "id": "plaque_pression_acajou",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_acacia"
+   },
+   "result": {
+    "id": "plaque_pression_acacia",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_chene_noir"
+   },
+   "result": {
+    "id": "plaque_pression_chene_noir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_cerisier"
+   },
+   "result": {
+    "id": "plaque_pression_cerisier",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_bambou"
+   },
+   "result": {
+    "id": "plaque_pression_bambou",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_carmin"
+   },
+   "result": {
+    "id": "plaque_pression_carmin",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_biscornues"
+   },
+   "result": {
+    "id": "plaque_pression_biscornu",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_erable"
+   },
+   "result": {
+    "id": "plaque_pression_erable",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_saule"
+   },
+   "result": {
+    "id": "plaque_pression_saule",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "planches_sylvelune"
+   },
+   "result": {
+    "id": "plaque_pression_sylvelune",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PP"
+   ],
+   "key": {
+    "P": "pierre_noire"
+   },
+   "result": {
+    "id": "plaque_pression_pierre_noire",
+    "count": 1
+   }
   }
  ],
  "shapeless": [
@@ -273,7 +644,7 @@
   },
   {
    "ingredients": [
-    "#planches_bois"
+    "planches_chene"
    ],
    "result": {
     "id": "bouton_bois",
@@ -287,6 +658,133 @@
    "result": {
     "id": "boule_slime",
     "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "coffre",
+    "crochet"
+   ],
+   "result": {
+    "id": "coffre_piege",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_epicea"
+   ],
+   "result": {
+    "id": "bouton_epicea",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_bouleau"
+   ],
+   "result": {
+    "id": "bouton_bouleau",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_acajou"
+   ],
+   "result": {
+    "id": "bouton_acajou",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_acacia"
+   ],
+   "result": {
+    "id": "bouton_acacia",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_chene_noir"
+   ],
+   "result": {
+    "id": "bouton_chene_noir",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_cerisier"
+   ],
+   "result": {
+    "id": "bouton_cerisier",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_bambou"
+   ],
+   "result": {
+    "id": "bouton_bambou",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_carmin"
+   ],
+   "result": {
+    "id": "bouton_carmin",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_biscornues"
+   ],
+   "result": {
+    "id": "bouton_biscornu",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_erable"
+   ],
+   "result": {
+    "id": "bouton_erable",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_saule"
+   ],
+   "result": {
+    "id": "bouton_saule",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "planches_sylvelune"
+   ],
+   "result": {
+    "id": "bouton_sylvelune",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_noire"
+   ],
+   "result": {
+    "id": "bouton_pierre_noire",
+    "count": 1
    }
   }
  ]

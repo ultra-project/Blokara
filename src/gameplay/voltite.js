@@ -41,14 +41,20 @@ const MAX_NETWORK = 4096;
 export const PUSH_LIMIT = 12;
 /** Mèche de la dynamite, en ticks (4 s). */
 export const FUSE_TICKS = 80;
-/** Durée d'appui d'un bouton, en ticks. */
+/** Durée d'appui d'un bouton, en ticks : 1 s pour la pierre, 1,5 s pour le bois. */
 export const BUTTON_TICKS = { bouton_pierre: 20, bouton_bois: 30 };
+export const buttonTicks = (d) => BUTTON_TICKS[d.key] ?? (d.tool === 'hache' ? 30 : 20);
 
 // --- Tables ----------------------------------------------------------------------------------------
 
-const BUTTONS = new Set(['bouton_pierre', 'bouton_bois']);
-const PLATES = new Set(['plaque_pression_pierre', 'plaque_pression_bois']);
-const SOURCE_KEYS = new Set(['bloc_voltite', 'levier', 'torche_voltite', 'repeteur_voltite', 'observateur', 'capteur_jour', ...BUTTONS, ...PLATES]);
+/** Boutons et plaques de chaque matière (pierre, pierre noire, chaque bois, or, fer). */
+const BUTTONS = new Set(), PLATES = new Set();
+for (let n = 0; n < BLOCK_COUNT; n++) {
+  if (def(n).model === 'button') BUTTONS.add(def(n).key);
+  if (def(n).model === 'plate') PLATES.add(def(n).key);
+}
+const SOURCE_KEYS = new Set(['bloc_voltite', 'levier', 'torche_voltite', 'repeteur_voltite', 'observateur', 'capteur_jour',
+  'comparateur_voltite', 'cible', 'coffre_piege', 'crochet', 'rail_detecteur', ...BUTTONS, ...PLATES]);
 const IS_SOURCE = new Uint8Array(BLOCK_COUNT);
 for (let n = 0; n < BLOCK_COUNT; n++) if (SOURCE_KEYS.has(def(n).key) || def(n).model === 'wire') IS_SOURCE[n] = 1;
 
@@ -59,9 +65,9 @@ export function isConductor(num) {
 }
 
 /** Côté du support d'un levier, d'un bouton ou d'une torche (posé au sol : dessous). */
-const attachSide = (facing) => (facing === 'floor' ? 'down' : OPPOSITE6[facing]);
+export const attachSide = (facing) => (facing === 'floor' ? 'down' : OPPOSITE6[facing]);
 
-function neighbor(world, x, y, z, k) {
+export function neighbor(world, x, y, z, k) {
   const d = DIRS6[k];
   return [x + d[0], y + d[1], z + d[2]];
 }
@@ -83,18 +89,23 @@ export function emitPower(world, x, y, z, num, k) {
     case 'torche_voltite': return st.lit && k !== attachSide(st.facing) ? 15 : 0;
     case 'repeteur_voltite': return st.powered && k === st.facing ? 15 : 0;
     case 'observateur': return st.powered && k === OPPOSITE6[st.facing] ? 15 : 0;
-    case 'capteur_jour': return st.power;
-    default: return st.powered ? 15 : 0; // levier, boutons, plaques
+    case 'capteur_jour': case 'cible': return st.power;
+    case 'comparateur_voltite': return k === st.facing ? st.power : 0;
+    // Levier, boutons, plaques (les plaques pondérées donnent un courant selon le poids), crochet,
+    // coffre piégé ouvert, rail détecteur sous un wagonnet.
+    default: return st.power ?? (st.powered ? 15 : 0);
   }
 }
 
 /** Courant « fort » que la source `num` envoie dans le bloc plein voisin du côté `k`. */
 function strongPower(num, k) {
   const d = def(num), st = d.state;
+  if (d.model === 'button' || d.model === 'lever' || d.model === 'hook') return st.powered && k === attachSide(st.facing) ? 15 : 0;
+  if (d.model === 'plate') return k === 'down' ? st.power ?? (st.powered ? 15 : 0) : 0;
   switch (d.key) {
-    case 'levier': case 'bouton_pierre': case 'bouton_bois': return st.powered && k === attachSide(st.facing) ? 15 : 0;
-    case 'plaque_pression_pierre': case 'plaque_pression_bois': return st.powered && k === 'down' ? 15 : 0;
     case 'torche_voltite': return st.lit && k === 'up' ? 15 : 0;
+    case 'comparateur_voltite': return k === st.facing ? st.power : 0;
+    case 'coffre_piege': case 'rail_detecteur': return st.powered && k === 'down' ? 15 : 0;
     case 'repeteur_voltite': return st.powered && k === st.facing ? 15 : 0;
     case 'observateur': return st.powered && k === OPPOSITE6[st.facing] ? 15 : 0;
     default: return 0;
@@ -233,7 +244,11 @@ function reactDelay(num) {
     case 'torche_voltite': return 2;
     case 'repeteur_voltite': return 2 * d.state.delay;
     case 'lampe_voltite': case 'piston': case 'piston_collant': case 'dynamite': case 'bloc_musique': return 1;
-    default: return d.model === 'door' || d.model === 'trapdoor' || d.model === 'fence_gate' ? 1 : 0;
+    case 'comparateur_voltite': return 2;
+    case 'entonnoir': case 'distributeur': case 'lanceur': case 'rail_declencheur': case 'crochet': return 1;
+    default:
+      if (d.key.startsWith('ampoule_cuivre')) return 1;
+      return d.model === 'door' || d.model === 'trapdoor' || d.model === 'fence_gate' ? 1 : 0;
   }
 }
 
@@ -257,12 +272,12 @@ export function wakeAround(world, x, y, z, skip = null) {
   }
 }
 
-function schedule(world, x, y, z, delay) {
+export function schedule(world, x, y, z, delay) {
   world.simulation?.scheduleTick(x, y, z, delay);
 }
 
 /** Écrit un nouvel état et réveille les mécanismes alentour. */
-function setPowerState(world, x, y, z, num) {
+export function setPowerState(world, x, y, z, num) {
   if (!world.setBlock(x, y, z, num)) return false;
   wakeAround(world, x, y, z);
   return true;
@@ -344,7 +359,7 @@ for (const key of BUTTONS) {
   registerUse(key, ({ world, x, y, z, num }) => {
     if (def(num).state.powered) return true;
     setPowerState(world, x, y, z, withState(num, { powered: true }));
-    schedule(world, x, y, z, BUTTON_TICKS[key]);
+    schedule(world, x, y, z, buttonTicks(def(num)));
     events.emit('voltite:click', { x, y, z });
     return true;
   });
@@ -357,44 +372,71 @@ for (const key of BUTTONS) {
 const plateSeen = new Map();
 const PLATE_HOLD = 10;
 
-/** Quelqu'un (ou quelque chose) se tient sur la plaque en (x, y, z) : elle s'enfonce. */
-export function pressPlate(world, x, y, z) {
+/** Courant d'une plaque pondérée selon le nombre de choses posées dessus (or : 1 par chose ; fer : 1 par 10). */
+export const weightedPower = (d, count) => Math.min(15, Math.ceil(count / (d.weighted ?? 1)));
+
+/**
+ * Quelqu'un (ou quelque chose) se tient sur la plaque en (x, y, z) : elle s'enfonce. `count` : nombre
+ * de choses dessus (plaques pondérées). Sert aussi aux rails détecteurs et aux fils de détente.
+ */
+export function pressPlate(world, x, y, z, count = 1) {
   const num = world.getBlock(x, y, z);
-  if (!PLATES.has(def(num)?.key)) return false;
+  const d = def(num);
+  if (!d || !(PLATES.has(d.key) || d.key === 'rail_detecteur' || d.key === 'fil_detente')) return false;
   plateSeen.set(posKey(x, y, z), world.simulation?.tickCount ?? 0);
-  if (def(num).state.powered) return false;
-  setPowerState(world, x, y, z, withState(num, { powered: true }));
+  if (d.weighted) {
+    const power = weightedPower(d, count);
+    if (power <= d.state.power) return false;
+    setPowerState(world, x, y, z, withState(num, { power }));
+  } else {
+    if (d.state.powered) return false;
+    setPowerState(world, x, y, z, withState(num, { powered: true }));
+  }
   schedule(world, x, y, z, PLATE_HOLD);
-  events.emit('voltite:click', { x, y, z });
+  if (d.model === 'plate') events.emit('voltite:click', { x, y, z });
+  events.emit('voltite:pressed', { world, x, y, z, num: world.getBlock(x, y, z) });
   return true;
 }
 
-for (const key of PLATES) {
-  registerScheduledTick(key, ({ world, x, y, z, num }) => {
-    if (!def(num).state.powered) return;
-    const tick = world.simulation?.tickCount ?? 0;
-    const seen = plateSeen.get(posKey(x, y, z)) ?? -Infinity;
-    if (tick - seen < PLATE_HOLD) { schedule(world, x, y, z, PLATE_HOLD - (tick - seen)); return; }
-    plateSeen.delete(posKey(x, y, z));
-    setPowerState(world, x, y, z, withState(num, { powered: false }));
-  });
+/** Relâche (ou allège) la plaque quand plus rien ne s'y tient depuis PLATE_HOLD ticks. */
+function plateTick({ world, x, y, z, num }) {
+  const d = def(num);
+  if (!(d.weighted ? d.state.power > 0 : d.state.powered)) return;
+  const tick = world.simulation?.tickCount ?? 0;
+  const seen = plateSeen.get(posKey(x, y, z)) ?? -Infinity;
+  if (tick - seen < PLATE_HOLD) { schedule(world, x, y, z, PLATE_HOLD - (tick - seen)); return; }
+  plateSeen.delete(posKey(x, y, z));
+  // Une plaque pondérée retombe à 0 ; elle remonte à l'image suivante si quelque chose y est encore.
+  setPowerState(world, x, y, z, withState(num, d.weighted ? { power: 0 } : { powered: false }));
+  events.emit('voltite:released', { world, x, y, z, num: world.getBlock(x, y, z) });
 }
+for (const key of [...PLATES, 'rail_detecteur', 'fil_detente']) registerScheduledTick(key, plateTick);
+
+/** Autres choses à faire à chaque image (rails, fils de détente : src/gameplay/voltite-machines.js). */
+const frameHandlers = [];
+export const onVoltiteFrame = (fn) => frameHandlers.push(fn);
 
 /**
- * À appeler à chaque image : enfonce les plaques sous le joueur et les créatures (la plaque en bois
- * sent aussi les objets au sol).
+ * À appeler à chaque image : enfonce les plaques sous le joueur et les créatures (les plaques en bois
+ * et pondérées sentent aussi les objets au sol).
  */
 export function voltiteFrame({ world, player = null, entities = null } = {}) {
   if (!world) return;
+  const weights = new Map();
   const check = (p, items = false) => {
     if (!p) return;
     const x = Math.floor(p.x), y = Math.floor(p.y + 0.05), z = Math.floor(p.z);
-    const key = def(world.getBlock(x, y, z))?.key;
-    if (key === 'plaque_pression_bois' || (key === 'plaque_pression_pierre' && !items)) pressPlate(world, x, y, z);
+    const d = def(world.getBlock(x, y, z));
+    if (d?.model !== 'plate') return;
+    if (d.weighted) { const k = posKey(x, y, z); weights.set(k, [x, y, z, (weights.get(k)?.[3] ?? 0) + 1]); return; }
+    // Plaques en bois : tout ; en pierre : seulement le joueur et les créatures.
+    if (!items || d.tool === 'hache') pressPlate(world, x, y, z);
   };
   if (player && !player.dead && !player.flying) check(player.position);
   for (const m of entities?.mobs ?? []) if (m.alive !== false) check(m.position);
   for (const it of entities?.items ?? []) check(it.position, true);
+  for (const [x, y, z, count] of weights.values()) pressPlate(world, x, y, z, count);
+  for (const fn of frameHandlers) fn({ world, player, entities });
 }
 
 // --- Capteur de jour ---------------------------------------------------------------------------------------
@@ -528,10 +570,10 @@ registerUse('dynamite', ({ world, x, y, z, player }) => {
 /** Blocs qu'aucun piston ne déplace. */
 const IMMOVABLE = new Set(['roche_mere', 'obsidienne', 'obsidienne_pleureuse', 'portail_fournaise', 'portail_elise',
   'coffre', 'fourneau', 'alambic', 'malle_voyage', 'table_enchantement', 'phare', 'ancre_retour', 'barre_tribunal',
-  'tete_piston']);
+  'tete_piston', 'coffre_piege', 'entonnoir', 'distributeur', 'lanceur']);
 /** Blocs détruits (et lâchés) par une poussée plutôt que déplacés. */
 const FRAGILE_MODELS = new Set(['door', 'bed', 'cross', 'crop', 'torch', 'wire', 'lever', 'button', 'plate', 'repeater',
-  'ladder', 'vine', 'lantern', 'lily', 'rail', 'cactus', 'portal', 'layer', 'carpet']);
+  'ladder', 'vine', 'lantern', 'lily', 'rail', 'cactus', 'portal', 'layer', 'carpet', 'comparator', 'hook', 'tripwire']);
 
 function movability(num) {
   if (num === AIR || isLiquid(num)) return 'empty';
@@ -719,8 +761,8 @@ export function lookFacing6(yaw, pitch = 0) {
   if (pitch < -Math.PI / 4) return 'down';
   return lookFacing(yaw);
 }
-const sideOf = (face) => (!face || face.y ? null : face.x > 0 ? 'e' : face.x < 0 ? 'w' : face.z > 0 ? 's' : 'n');
-const one = (ctx, num) => (canSurvive(ctx.world, num, ctx.x, ctx.y, ctx.z) ? [{ x: ctx.x, y: ctx.y, z: ctx.z, num }] : null);
+export const sideOf = (face) => (!face || face.y ? null : face.x > 0 ? 'e' : face.x < 0 ? 'w' : face.z > 0 ? 's' : 'n');
+export const one = (ctx, num) => (canSurvive(ctx.world, num, ctx.x, ctx.y, ctx.z) ? [{ x: ctx.x, y: ctx.y, z: ctx.z, num }] : null);
 
 registerPlacement('wire', (ctx) => one(ctx, ctx.num));
 registerPlacement('plate', (ctx) => one(ctx, ctx.num));

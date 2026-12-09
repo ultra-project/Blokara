@@ -79,7 +79,8 @@ for (const b of data.blocks) {
     const num = BLOCK_DEFS.length;
     // Blocs allumés ou alimentés (lampe, dynamite…) : autres couleurs (`colorsOn`),
     // autre motif (`patternOn`, un motif existant) et lumière (`lightWhenLit`).
-    const on = state.lit === true || state.powered === true;
+    // `onState` : seul cet état allume le bloc (ampoule en cuivre : alimentée mais éteinte).
+    const on = b.onState ? state[b.onState] === true : state.lit === true || state.powered === true;
     const colors = on && b.colorsOn ? b.colorsOn : b.colors;
     const def = {
       ...b,

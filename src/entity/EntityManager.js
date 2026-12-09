@@ -6,6 +6,7 @@
 //   spawnMob(type, x, y, z, opts)           fait apparaître une créature (opts : hp, yaw, variant, baby, size, tamed)
 //   spawnVillagers(x, y, z, n)              n villageois attachés au village centré en (x, z)
 //   spawnItem(x, y, z, stack, opts)         lâche un objet au sol
+//   dispenseArrow(from, dir, opts)          flèche tirée par un distributeur
 //   pickEntity(origin, dir, maxDist)        créature visée (clic gauche et clic droit)
 //   attack(entity, damage, dir, opts)       coup du joueur
 //   interact(entity, player) → bool         clic droit du joueur sur une créature (nourrir, tondre, apprivoiser,
@@ -617,6 +618,19 @@ export class EntityManager {
     const eye = player.eye ?? new THREE.Vector3(player.position.x, player.position.y + (player.eyeHeight ?? 1.62), player.position.z);
     const from = new THREE.Vector3(eye.x, eye.y - 0.1, eye.z).addScaledVector(dir, 0.5);
     const arrow = new Arrow(from, dir.multiplyScalar(ARROW_SPEED * speed), { shooter: player, damage });
+    if (this.scene) arrow.attach(this.group);
+    this.arrows.push(arrow);
+    return arrow;
+  }
+
+  /**
+   * Flèche tirée par un distributeur depuis `from` dans la direction `dir` (vecteurs { x, y, z }) :
+   * elle touche le joueur et les créatures.
+   */
+  dispenseArrow(from, dir, { speed = 0.9, damage = 3 } = {}) {
+    const d = new THREE.Vector3(dir.x, dir.y, dir.z).normalize();
+    const arrow = new Arrow(new THREE.Vector3(from.x, from.y, from.z), d.multiplyScalar(ARROW_SPEED * speed), { shooter: null, damage });
+    arrow.dispensed = true;
     if (this.scene) arrow.attach(this.group);
     this.arrows.push(arrow);
     return arrow;

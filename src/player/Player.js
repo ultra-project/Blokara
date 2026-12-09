@@ -671,6 +671,7 @@ export class Player {
       if (CONTAINER_TYPES[tg.id] && this.blockEntities) {
         const be = this.blockEntities.ensure(tg.pos.x, tg.pos.y, tg.pos.z, tg.id);
         this.onOpenScreen(be.type, be);
+        events.emit('container:open', { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id, be, world: this.world });
         return;
       }
     }
