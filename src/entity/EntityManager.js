@@ -52,6 +52,8 @@ import { carryItems } from './ai-inventees.js';
 import { Vehicle } from './Vehicle.js';
 import { specialTick, teleportAway } from './specials.js';
 import { Effects } from './effects.js';
+import { PrimedDynamite, CHAIN_FUSE, DYNAMITE_FUSE } from './PrimedDynamite.js';
+import { buildBlockMesh } from '../player/heldItem.js';
 import { events } from '../events.js';
 import { getItem, maxStack } from '../items/items.js';
 import { blockDrops } from '../gameplay/crafting.js';
@@ -103,6 +105,7 @@ export class EntityManager {
     this.items = [];
     this.arrows = [];
     this.fireballs = [];
+    this.dynamites = [];           // dynamites allumées (entités, plus des blocs)
     this.vehicles = [];            // bateaux et wagonnets
     this.wither = 0;               // s de flétrissement restantes (joueur)
     this.witherClock = 0;
@@ -126,7 +129,7 @@ export class EntityManager {
 
   /** Nombre d'entités (créatures + objets + projectiles), pour l'écran de débogage. */
   get count() {
-    return this.mobs.length + this.items.length + this.arrows.length + this.fireballs.length;
+    return this.mobs.length + this.items.length + this.arrows.length + this.fireballs.length + this.dynamites.length;
   }
 
   /** Le monde est-il la Fournaise ? */
@@ -177,6 +180,7 @@ export class EntityManager {
     for (const it of this.items) it.render(alpha, this.time);
     for (const a of this.arrows) a.render(alpha);
     for (const f of this.fireballs) f.render(alpha, this.time);
+    for (const d of this.dynamites) d.render(alpha, this);
     for (const v of this.vehicles) v.render(alpha);
     this.effects?.update(dt);
   }
@@ -208,6 +212,11 @@ export class EntityManager {
     for (const v of this.vehicles) if (!v.removed && reader.ready(v.position.x, v.position.z)) v.tick(this);
     for (const a of this.arrows) a.tick(this);
     for (let i = 0; i < this.fireballs.length; i++) if (!this.fireballs[i].removed) this.fireballs[i].tick(this);
+    // Les dynamites ajoutées pendant la boucle (réaction en chaîne) attendent le tick suivant.
+    for (let i = 0, n = this.dynamites.length; i < n; i++) {
+      const d = this.dynamites[i];
+      if (!d.removed && reader.ready(d.position.x, d.position.z)) d.tick(this);
+    }
     this.updateWither();
     for (const it of this.items) {
       if (reader.ready(it.position.x, it.position.z)) it.tick(reader);
@@ -290,7 +299,7 @@ export class EntityManager {
 
   sweep() {
     for (const v of this.vehicles) if (v.removed && v.rider) v.rider.dismount?.();
-    for (const list of [this.mobs, this.arrows, this.fireballs, this.vehicles]) {
+    for (const list of [this.mobs, this.arrows, this.fireballs, this.dynamites, this.vehicles]) {
       for (let i = list.length - 1; i >= 0; i--) {
         if (!list[i].removed) continue;
         list[i].detach();
@@ -680,6 +689,17 @@ export class EntityManager {
     const hit = mob.hurt(dmg, { x: v.x, z: v.z }, { attacker });
     if (hit && !ball.paper && !mob.base.fireImmune) mob.fireTime = Math.max(mob.fireTime, 5);
     return hit;
+  }
+
+  /**
+   * Dynamite allumée en entité, posée au centre de la case (x, y, z). `fuse` en ticks.
+   * @returns la PrimedDynamite créée
+   */
+  primeDynamite(x, y, z, fuse = DYNAMITE_FUSE, { velocity = null } = {}) {
+    const d = new PrimedDynamite(x + 0.5, y, z + 0.5, fuse, { velocity, rng: this.rng });
+    if (this.scene) d.attach(this.group, buildBlockMesh);
+    this.dynamites.push(d);
+    return d;
   }
 
   /**
@@ -1115,6 +1135,7 @@ export class EntityManager {
 
     // 1. Dégâts aux êtres vivants (avant de casser les blocs : un mur protège).
     let hurt = 0;
+    const attacker = source instanceof PrimedDynamite ? null : source; // une dynamite n'est l'ennemie de personne
     const blast = (pos, w, h) => {
       const cx = pos.x, cy = pos.y + h / 2, cz = pos.z;
       const dist = Math.hypot(cx - x, cy - y, cz - z);
@@ -1129,17 +1150,25 @@ export class EntityManager {
       const b = blast(m.position, m.spec.width, m.spec.height);
       if (!b) continue;
       m.hurtTime = 0;
-      if (m.hurt(b.damage, { x: b.dx, z: b.dz }, { attacker: source?.target === this.player ? null : source, knockback: 0.5 + b.impact })) hurt++;
+      if (m.hurt(b.damage, { x: b.dx, z: b.dz }, { attacker: attacker?.target === this.player ? null : attacker, knockback: 0.5 + b.impact })) hurt++;
     }
     const pl = this.player;
     if (pl && !pl.dead) {
       const b = blast(pl.position, pl.width ?? 0.6, pl.height ?? 1.8);
-      if (b && this.hurtPlayer(source, b.damage, 'explosion', b.dx, b.dz)) hurt++;
+      if (b && this.hurtPlayer(attacker, b.damage, 'explosion', b.dx, b.dz)) hurt++;
     }
     for (const it of this.items) {
       const dx = it.position.x - x, dy = it.position.y - y, dz = it.position.z - z;
       const d = Math.hypot(dx, dy, dz);
       if (d < radius && d > 0.01) it.body?.velocity.set(dx / d * 6, 4, dz / d * 6);
+    }
+    // Les dynamites déjà allumées sont soufflées (elles ne sont plus des blocs, rien ne les retient).
+    for (const dyn of this.dynamites) {
+      if (dyn === source || dyn.removed) continue;
+      const c = dyn.center;
+      const dx = c.x - x, dy = c.y - y, dz = c.z - z;
+      const d = Math.hypot(dx, dy, dz);
+      if (d < radius) dyn.push(dx, dy, dz, (1 - d / radius) * 10);
     }
 
     // 2. Blocs détruits selon leur résistance.
@@ -1169,12 +1198,21 @@ export class EntityManager {
         }
       }
     }
-    let broken = 0;
+    let broken = 0, chained = 0;
     const piles = new Map(); // objet -> piles déjà lâchées (on regroupe pour ne pas noyer le sol d'entités)
     for (const b of destroyed.values()) {
       if (!world.setBlock(b.x, b.y, b.z, BLOCK.AIR)) continue;
       broken++;
       events.emit('block:break', { x: b.x, y: b.y, z: b.z, num: b.id, by: 'explosion' });
+      // Dynamite soufflée : elle ne se ramasse pas, elle s'allume avec une mèche courte et part à son tour.
+      if (BLOCK_DEFS[b.id]?.key === 'dynamite') {
+        const fuse = CHAIN_FUSE[0] + Math.floor(rng() * (CHAIN_FUSE[1] - CHAIN_FUSE[0] + 1));
+        const dx = b.x + 0.5 - x, dz = b.z + 0.5 - z, d = Math.hypot(dx, dz) || 1;
+        const kick = 1.5 + rng() * 2;
+        this.primeDynamite(b.x, b.y, b.z, fuse, { velocity: { x: dx / d * kick, y: 3 + rng() * 3, z: dz / d * kick } });
+        chained++;
+        continue;
+      }
       try { blockBroken({ world, player: pl, x: b.x, y: b.y, z: b.z, num: b.id }); } catch (err) { console.error(err); }
       const def = BLOCK_DEFS[b.id];
       // L'explosion récolte comme le bon outil : la pierre donne de la pierre taillée, le minerai son butin.
@@ -1200,9 +1238,14 @@ export class EntityManager {
         for (let fy = Math.floor(y) + 1; fy >= Math.floor(y) - 2; fy--) if (this.ignite(fx, fy, fz)) break;
       }
     }
-    this.effects?.explosion(x, y, z, power);
+    if (this.effects) {
+      // Sol sous le centre (après les blocs soufflés) : les braises y rebondissent, l'onde de choc le rase.
+      let gy = Math.floor(y) - 1;
+      for (let k = 0; k < 8 && gy > MIN_Y && !SOLID[reader.get(Math.floor(x), gy, Math.floor(z))]; k++) gy--;
+      this.effects.explosion(x, y, z, power, gy);
+    }
     events.emit('explosion', { x, y, z, power });
-    return { blocks: broken, hurt };
+    return { blocks: broken, hurt, chained };
   }
 
   /** Part (0 à 1) du corps en `pos` (largeur w, hauteur h) visible depuis (x, y, z). */
@@ -1704,12 +1747,14 @@ export class EntityManager {
     for (const m of this.mobs) m.detach();
     for (const a of this.arrows) a.detach();
     for (const f of this.fireballs) f.detach();
+    for (const d of this.dynamites) d.detach();
     for (const v of this.vehicles) { if (v.rider) v.rider.dismount?.(); v.detach(); }
     for (const it of this.items) { it.group.removeFromParent(); it.disposeMeshes(); }
     this.effects?.clear();
     this.mobs.length = 0;
     this.arrows.length = 0;
     this.fireballs.length = 0;
+    this.dynamites.length = 0;
     this.vehicles.length = 0;
     this.items.length = 0;
     this.populated.clear();

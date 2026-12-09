@@ -1,0 +1,51 @@
+# Reconstruit la carte du code (Graphify) et le coffre Obsidian à chaque mise
+# à jour de la branche principale, puis l'ajoute comme nouveau commit sur la
+# branche `obsidian` (jamais de réécriture d'historique).
+# Dans Obsidian : clone cette branche (ou télécharge-la en zip) et ouvre le
+# dossier comme coffre. Avec le module « Obsidian Git », il se met à jour seul.
+name: Coffre Obsidian
+
+on:
+  push:
+    branches: [claude/keen-edison-6odm09]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: obsidian
+  cancel-in-progress: false
+
+jobs:
+  vault:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv tool install graphifyy==0.9.129
+      - run: bash scripts/graphify-obsidian.sh obsidian-vault
+      - run: cp graphify-out/graph.html obsidian-vault/carte-interactive.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coffre-obsidian
+          path: obsidian-vault
+          include-hidden-files: true
+      - name: Ajouter le coffre à la branche obsidian
+        working-directory: obsidian-vault
+        env:
+          REMOTE: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          git init -q -b obsidian
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          if git fetch -q --depth 1 "$REMOTE" obsidian; then
+            git reset -q --soft FETCH_HEAD
+          fi
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Coffre inchangé."
+            exit 0
+          fi
+          git commit -q -m "Coffre Obsidian généré depuis ${GITHUB_SHA::7}"
+          git push "$REMOTE" HEAD:obsidian
