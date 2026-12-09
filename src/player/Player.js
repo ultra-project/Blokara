@@ -16,6 +16,8 @@ import { Experience } from '../gameplay/xp.js';
 import { bedRespawnSpot } from '../gameplay/sleep.js';
 import { useItem, DEATH_SAVERS } from '../gameplay/itemUse.js';
 import { updateDrawing } from '../gameplay/tir.js';
+import { updateTrident, thrown as thrownTridents } from '../gameplay/trident.js';
+import { isSmash, smash } from '../gameplay/masse.js';
 import { fellTree } from '../gameplay/abattage.js';
 import { drinkPotion, DRINK_TIME, speedFactor, hasteFactor, jumpFactor, strengthBonus } from '../gameplay/potions.js';
 import { miningMultiplier, bonusDamage, ignoresWear, armorEnchantReduction, fortuneDrops, enchantLevel } from '../gameplay/enchanting.js';
@@ -397,8 +399,8 @@ export class Player {
     if (this.isAction('left')) move.sub(right);
     if (this.isAction('right')) move.add(right);
 
-    if (this.gliding) {
-      // En plané, on se dirige du regard (applyPhysics) : ni marche, ni sprint, ni accroupi.
+    if (this.gliding || this.riptide > 0) {
+      // En plané (ou en vrille du trident), on file selon l'élan : ni marche, ni sprint, ni accroupi.
       this.sneaking = false; this.sprinting = false; this.climbing = false;
       return;
     }
@@ -832,6 +834,7 @@ export class Player {
     this.actionCooldown -= dt;
     this.crack.visible = false;
     updateDrawing(this, dt);
+    updateTrident(this, dt);
 
     // Manger ou boire : maintenir le clic droit 1,6 s.
     if (this.eating > 0) {
@@ -1045,12 +1048,14 @@ export class Player {
     let damage = base * (0.2 + 0.8 * charge * charge);
     const critical = charge > 0.9 && this.velocity.y < 0 && !this.onGround && !this.inLiquid && !this.flying;
     if (critical) damage *= 1.5;
+    // Masse : coup écrasant après une chute (src/gameplay/masse.js).
+    if (isSmash(this) && entity.alive !== false && entity.position) damage += smash(this, entity, this.entities?.mobs ?? []);
     const dir = new THREE.Vector3(-Math.sin(this.yaw), 0, -Math.cos(this.yaw));
     if (this.sprinting && charge > 0.9) dir.multiplyScalar(1.6);
     this.entities.attack(entity, damage, dir, { critical });
     this.lastAttack = this.clock;
     this.vitals.addExhaustion(0.1);
-    if (held?.tool && !this.creative) this.useDurability(this.selected, held.tool.type === 'epee' ? 1 : 2);
+    if (held?.tool && !this.creative) this.useDurability(this.selected, ['epee', 'trident', 'masse'].includes(held.tool.type) ? 1 : 2);
   }
 
   /** Use l'outil de la case i ; il se brise à 0 de durabilité (§5.7). */
@@ -1223,6 +1228,8 @@ export class Player {
       mode: this.mode, flying: this.flying, selected: this.selected, dead: this.dead,
       spawnPoint: this.spawnPoint, inventory: this.inventory.serialize(), vitals: this.vitals.serialize(),
       armor: this.armor.serialize(), difficulty: this.difficulty, xp: this.xp.serialize(), bedSpawn: this.bedSpawn,
+      // Tridents lancés pas encore revenus : ils seront rendus au chargement.
+      tridents: thrownTridents.filter((t) => !t.removed && t.owner === this && !t.creative).map((t) => t.stack),
     };
   }
 
@@ -1240,6 +1247,10 @@ export class Player {
     this.xp.restore(s.xp);
     this.bedSpawn = s.bedSpawn ?? null;
     this.vitals.restore(s.vitals);
+    for (const st of s.tridents ?? []) {
+      const { id, count: _c, damage = 0, ench = null, ...extra } = st;
+      this.inventory.add(id, 1, damage, ench, Object.keys(extra).length ? extra : null);
+    }
     if (s.dead || this.vitals.dead) this.respawn();
   }
 }

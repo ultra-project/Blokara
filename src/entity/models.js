@@ -5076,6 +5076,9 @@ export function animateModel(model, s) {
       ry = ry * (1 - aim) + (0.3 + 0.75 * pull - 0.5 * rel) * aim; // vers l'intérieur
       rx = rx * (1 - block) - 1.05 * block; ry = ry * (1 - block) + 0.55 * block;
       rx = rx * (1 - load) - 0.75 * load; ry = ry * (1 - load) + 0.35 * load;
+      // Trident levé : bras armé au-dessus de la tête, un peu en arrière, prêt à lancer.
+      const spear = s.spear ?? 0;
+      rx = rx * (1 - spear) + (-2.85 - s.headPitch * 0.4) * spear; ry *= 1 - spear; rz = rz * (1 - spear) + 0.12 * spear;
       rx -= eat * 1.3 + drink * 1.6; ry += eat * 0.5 + drink * 0.45;
       P.armR.rotation.x = rx; P.armR.rotation.y = ry; P.armR.rotation.z = rz;
       // Bras gauche : il tient l'arc ou l'arbalète (le droit tire la corde) ou aide à charger.

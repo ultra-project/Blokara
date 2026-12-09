@@ -3,6 +3,7 @@
 // Géométries et textures sont mises en cache par objet ; chaque appel rend des matériaux neufs,
 // qu'on peut teinter selon la lumière (main à la 1re personne, modèle du joueur à la 3e personne).
 import * as THREE from 'three';
+import { buildTrident, disposeTrident } from '../render/tridentModel.js';
 import { getItem } from '../items/items.js';
 import { BLOCK_DEFS } from '../world/blocks.js';
 import { iconCanvas, blockFacePixels, iconBoxes, isFlatBlockIcon } from '../items/icons.js';
@@ -205,6 +206,15 @@ export function buildHeldItem(key) {
   if (num !== null && num !== undefined) {
     const block = buildBlockMesh(num);
     if (block) return block;
+  }
+  if (key === 'trident') {
+    // Trident : le vrai modèle 3D (render/tridentModel.js), couché sur la diagonale de l'icône, les dents
+    // en haut à droite et la traverse dans le plan de l'icône. Matériaux partagés : rien à libérer.
+    const t = buildTrident();
+    t.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(
+      new THREE.Vector3(-1, 1, 0).normalize(), new THREE.Vector3(0, 0, 1), new THREE.Vector3(1, 1, 0).normalize()));
+    group.add(t);
+    return { group, kind: 'flat', materials, tool: true, toolType: 'trident', dispose: () => disposeTrident(t) };
   }
   const m = new THREE.MeshLambertMaterial({ vertexColors: true });
   materials.push(m);

@@ -1858,3 +1858,60 @@ export function elytraSound(ctx, out, t, p = {}) {
   ping(ctx, out, t + 0.16, rand(1600, 1900), 0.05, 0.05, 'triangle');
   return 0.5;
 }
+
+/**
+ * Trident : `kind` = throw (sifflement d'air qui s'éloigne), hit (chair touchée, éclaboussure), stuck
+ * (acier planté qui vibre), return (appel aigu en glissando), catch (claquement dans la main), riptide
+ * (vague qui s'enroule et rugit).
+ */
+export function tridentSound(ctx, out, t, p = {}) {
+  const k = p.kind ?? 'throw';
+  if (k === 'throw') {
+    noise(ctx, t, 0.35).connect(filter(ctx, 'bandpass', 2400, 2)).connect(envAD(ctx, t, 0.005, 0.3, 0.35)).connect(out);
+    sweepOsc(ctx, t, 'triangle', 900, 420, 0.3).connect(envAD(ctx, t, 0.005, 0.28, 0.06)).connect(out);
+    return 0.4;
+  }
+  if (k === 'hit') {
+    noise(ctx, t, 0.12, 'brown').connect(filter(ctx, 'lowpass', 900, 1)).connect(envAD(ctx, t, 0.002, 0.1, 0.55)).connect(out);
+    noise(ctx, t + 0.02, 0.3, 'pink').connect(filter(ctx, 'bandpass', 1800, 1.2)).connect(envAD(ctx, t + 0.02, 0.005, 0.25, 0.25)).connect(out);
+    ping(ctx, out, t, rand(2600, 2900), 0.12, 0.05, 'triangle');
+    return 0.4;
+  }
+  if (k === 'stuck') {
+    noise(ctx, t, 0.06, 'brown').connect(filter(ctx, 'lowpass', 1200, 1)).connect(envAD(ctx, t, 0.001, 0.05, 0.6)).connect(out);
+    // L'acier vibre : deux partiels qui battent.
+    ping(ctx, out, t + 0.005, rand(1150, 1250), 0.5, 0.07, 'triangle');
+    ping(ctx, out, t + 0.005, rand(1170, 1280) * 2.01, 0.35, 0.03, 'sine');
+    return 0.6;
+  }
+  if (k === 'return') {
+    sweepOsc(ctx, t, 'sine', 600, 1500, 0.5).connect(envASR(ctx, t, 0.05, 0.3, 0.2, 0.08)).connect(out);
+    sweepOsc(ctx, t + 0.04, 'triangle', 900, 2200, 0.5).connect(envASR(ctx, t + 0.04, 0.05, 0.3, 0.2, 0.04)).connect(out);
+    noise(ctx, t, 0.5, 'pink').connect(filter(ctx, 'bandpass', 3000, 3)).connect(envASR(ctx, t, 0.1, 0.25, 0.2, 0.06)).connect(out);
+    return 0.6;
+  }
+  if (k === 'catch') {
+    noise(ctx, t, 0.05).connect(filter(ctx, 'bandpass', 1400, 1.5)).connect(envAD(ctx, t, 0.001, 0.04, 0.45)).connect(out);
+    ping(ctx, out, t + 0.01, rand(1700, 1900), 0.18, 0.05, 'triangle');
+    return 0.25;
+  }
+  // Impulsion : grondement de vague, puis l'eau siffle autour de soi.
+  const L = Math.max(1, p.level ?? 1);
+  noise(ctx, t, 1.1, 'brown').connect(filter(ctx, 'lowpass', 500 + L * 120, 0.9)).connect(envASR(ctx, t, 0.03, 0.6, 0.45, 0.5)).connect(out);
+  noise(ctx, t + 0.05, 1, 'pink').connect(filter(ctx, 'bandpass', 1200, 1)).connect(envASR(ctx, t + 0.05, 0.08, 0.5, 0.4, 0.28)).connect(out);
+  sweepOsc(ctx, t, 'sawtooth', 110, 220 + L * 40, 0.9).connect(filter(ctx, 'lowpass', 700, 1)).connect(envASR(ctx, t, 0.05, 0.5, 0.35, 0.07)).connect(out);
+  return 1.2;
+}
+
+/** Masse : coup écrasant (impact sourd, craquement du sol, souffle grave), plus fort avec la chute. */
+export function maceSound(ctx, out, t, p = {}) {
+  const k = Math.min(1, (p.fall ?? 3) / 12);
+  noise(ctx, t, 0.5, 'brown').connect(filter(ctx, 'lowpass', 300 + 400 * k, 1.2)).connect(envAD(ctx, t, 0.002, 0.45, 0.8)).connect(out);
+  sweepOsc(ctx, t, 'sine', 120, 38, 0.5 + 0.3 * k).connect(envAD(ctx, t, 0.002, 0.5 + 0.3 * k, 0.7)).connect(out);
+  noise(ctx, t, 0.12).connect(filter(ctx, 'bandpass', 2200, 1.5)).connect(envAD(ctx, t, 0.001, 0.1, 0.35)).connect(out);
+  ping(ctx, out, t + 0.004, rand(700, 800), 0.25, 0.08, 'triangle');
+  // Le sol craque autour.
+  for (let i = 0; i < 4; i++) noise(ctx, t + 0.05 + i * 0.05, 0.06, 'pink').connect(filter(ctx, 'bandpass', rand(600, 1400), 2)).connect(envAD(ctx, t + 0.05 + i * 0.05, 0.002, 0.05, 0.2)).connect(out);
+  if (p.burst) noise(ctx, t + 0.05, 0.9, 'pink').connect(filter(ctx, 'bandpass', 900, 0.8)).connect(envASR(ctx, t + 0.05, 0.05, 0.4, 0.4, 0.3)).connect(out);
+  return 1;
+}

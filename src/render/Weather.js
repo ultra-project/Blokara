@@ -568,6 +568,18 @@ export class Weather {
     this.flashDir.set(gx - p.x, Math.max(10, top - p.y) * 0.5, gz - p.z).normalize();
   }
 
+  /** Éclair dirigé sur (x, y, z) : trident de Canalisation. */
+  strikeAt(x, y, z) {
+    const bolt = this.bolts.find((b) => !b.active);
+    if (!bolt) return false;
+    const gx = Math.floor(x), gz = Math.floor(z);
+    const top = Math.max(Math.floor(y) + 70, 200);
+    bolt.build(gx + Math.round((Math.random() - 0.5) * 16), top, gz + Math.round((Math.random() - 0.5) * 16), x, y, z);
+    bolt.distance = Math.hypot(x - this.player.position.x, z - this.player.position.z);
+    this.flashDir.set(x - this.player.position.x, Math.max(10, top - this.player.position.y) * 0.5, z - this.player.position.z).normalize();
+    return true;
+  }
+
   /** Le coup de foudre touche le sol : tonnerre, gerbes, feu, secousse. */
   impact(bolt) {
     const g = bolt.ground;

@@ -4529,6 +4529,56 @@
    }
   },
   {
+   "key": "trident",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "trident",
+    "tier": "trident",
+    "level": 0,
+    "durability": 250,
+    "speed": 1,
+    "damage": 9,
+    "attackSpeed": 1.1
+   },
+   "repair": "eclat_recifite",
+   "icon": {
+    "shape": "trident",
+    "color": "#8fb8b0",
+    "spots": "#5a4632"
+   }
+  },
+  {
+   "key": "masse",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "masse",
+    "tier": "masse",
+    "level": 0,
+    "durability": 500,
+    "speed": 1,
+    "damage": 6,
+    "attackSpeed": 0.6
+   },
+   "repair": "tige_bourrasque",
+   "icon": {
+    "shape": "masse",
+    "color": "#6e7078",
+    "spots": "#c8d4f0"
+   }
+  },
+  {
+   "key": "coeur_pesant",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "coeur_pesant",
+    "color": "#55575f",
+    "spots": "#2a2c33"
+   }
+  },
+  {
    "key": "harnais",
    "kind": "material",
    "stack": 1,
