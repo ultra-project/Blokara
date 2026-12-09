@@ -10,6 +10,8 @@ import { Sky } from './render/Sky.js';
 import { Clouds } from './render/Clouds.js';
 import { DayCycle, DAY_LENGTH } from './render/DayCycle.js';
 import { PostFX } from './render/PostFX.js';
+import { Weather } from './render/Weather.js';
+import { WeatherAudio } from './audio/weatherSounds.js';
 import { QualityGovernor, QUALITY_LEVELS, detectLevel, levelById, pixelRatioFor, renderDistanceFor } from './render/Quality.js';
 import { WorldStorage } from './storage/WorldStorage.js';
 import { Minimap } from './ui/Minimap.js';
@@ -306,6 +308,13 @@ hud.setContext({
 const entities = new EntityManager({ scene, world, player, cycle });
 // Sons, musique et particules (branchement provisoire) : abonnés au bus d'événements.
 const fx = initAudioAndParticles({ events, scene, camera, player, cycle, world });
+// Météo (surface seulement) : pluie, neige ou sable selon le biome, orages, sol mouillé (render/Weather.js).
+const weatherFX = dimension.hasSky ? new Weather({
+  scene, camera, world, player, cycle, particles: fx.particles, sky, clouds, view, events,
+  weatherAudio: new WeatherAudio(fx.audio.engine), ambience: fx.audio.ambience, around: fx.audio.around,
+  materials: world.materials, quality: qualityLevel,
+}) : null;
+weatherFX?.restore(meta?.weather);
 // Animations de blocs : chute du sable et du gravier, casse et pose (render/blockAnimations.js).
 // Ouverture des portails en cinématique (flammes et souffle de la Fournaise, marteau de juge d'Élise).
 const portalOpening = new PortalOpening({ scene, camera, view, player, world, particles: fx.particles, audio: fx.audio.engine }).install();
@@ -430,7 +439,8 @@ prep.add('monde', 2, (function* () {
   const solid = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), world.materials.solid);
   solid.castShadow = solid.receiveShadow = true;
   const water = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), world.materials.water);
-  yield warmUp(renderer, scene, camera, [solid, water], { target: warmTarget });
+  // Pluie, neige, sable et éclairs : une partie peut s'ouvrir sous l'averse.
+  yield warmUp(renderer, scene, camera, [solid, water, ...(weatherFX?.warmObjects() ?? [])], { target: warmTarget });
   yield warmUp(renderer, view.handScene, view.handCamera, previewWarmObjects(), { target: warmTarget });
 })());
 // Tout ce qui peut apparaître ensuite : créatures, objets au sol, explosions, portails, coffres…
@@ -477,6 +487,7 @@ const DEATH_MESSAGES = {
   suffocation: ['Tu as suffoqué', () => 'Ta tête était coincée dans un bloc.'],
   mob: ['Une créature t\'a eu', () => 'Les monstres sortent la nuit et dans le noir.'],
   projectile: ['Abattu par une flèche', () => 'Les squelettes tirent de loin : abrite-toi.'],
+  foudre: ['Foudroyé', () => 'Pendant l\'orage, mieux vaut s\'abriter.'],
 };
 const deathEl = document.getElementById('death');
 const pauseEl = document.getElementById('pause');
@@ -636,7 +647,7 @@ function applyQuality() {
   world.meshBudgetMs = L.meshBudgetMs;
   applyRenderDistance();
 }
-const chat = new Chat(() => ({ player, world, cycle, entities, seed, DAY_LENGTH, setDifficulty }));
+const chat = new Chat(() => ({ player, world, cycle, entities, seed, DAY_LENGTH, setDifficulty, weather: weatherFX }));
 chat.onClose = () => { if (!player.dead && !screen.isOpen) player.lock(); };
 // Tutoriel du premier lancement : démarre à la première entrée en jeu.
 const tutorial = new Tutorial({ player, isScreenOpen: () => screen.isOpen });
@@ -793,6 +804,7 @@ async function save(reason) {
     const nextMeta = {
       seed, time: cycle.time, player: player.serialize(), dimension: pendingDimension ?? dimensionId, dims,
       arrival: pendingArrival, returnPoints: meta?.returnPoints, created: meta?.created ?? Date.now(), played: Date.now(),
+      weather: weatherFX?.serialize() ?? meta?.weather,
     };
     if (chunkStorage !== storage) {
       await chunkStorage.save({ of: worldName }, chunks);
@@ -874,6 +886,7 @@ function frame() {
     cycle.ambient.color.setRGB(1.0, 0.55, 0.42);
     cycle.ambient.groundColor.setRGB(0.45, 0.12, 0.08);
   }
+  weatherFX?.update(dt); // après le cycle : ciel couvert, lumière grise, éclairs
   if (readyTime !== null) { entities.update(dt); survival.update(dt); voltiteFrame({ world, player, entities }); }
   updateNightVision();
   if (player.difficulty === 'paisible') removeHostiles();
@@ -881,6 +894,7 @@ function frame() {
   clouds.update(camera, cycle, elapsed);
   world.updateShaders(elapsed, dimension.fixedDay ? fixedDayCycle : cycle);
   updateFog();
+  weatherFX?.postUpdate(scene.fog, player.headInWater || player.headInLava);
   fx.update(dt);
   blockAnims.update(dt);
   treeFalls.update(dt);
@@ -1002,6 +1016,7 @@ function debugLines() {
     `Génération ${world.pool.averageGenMs.toFixed(1)} ms/chunk · ${world.pool.size} workers`,
     `Entités ${entities.count} (${entities.passiveCount} passives, ${entities.hostileCount} hostiles) · IA ${entities.stats.aiMs.toFixed(2)} ms`,
     `Jour ${Math.floor(cycle.time / DAY_LENGTH)} · tick ${cycle.ticks} · lune ${cycle.moonPhase}/8`,
+    ...(weatherFX ? [weatherFX.debugLine()] : []),
     `Simulation tick ${world.simulation.tickCount} · ${world.simulation.pendingCount} en attente · ${world.simulation.stats.lastTickMs.toFixed(2)} ms/tick`,
     `Mémoire JS ${mem} · non sauvegardés ${world.unsaved.size}`,
     `GPU ${gpuName}${gpuSoftware ? ' ⚠ RENDU LOGICIEL : activer l\'accélération matérielle' : ''}`,
@@ -1039,4 +1054,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { intro, enchantTables, beaconBeams, shellBoxes, mannequins, elytraFX, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { weather: weatherFX, intro, enchantTables, beaconBeams, shellBoxes, mannequins, elytraFX, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

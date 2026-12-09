@@ -22,6 +22,7 @@ import { CATCH, BURN, neighbourCatch } from '../world/flammability.js';
 import { canSurvive, lookFacing } from './blocks-behaviors.js';
 import { ignite as igniteDynamite } from './voltite.js';
 import { events } from '../events.js';
+import { isRainingAt } from './weather.js';
 
 const AIR = BLOCK.AIR;
 /** Délai moyen entre deux ticks d'un feu (en ticks de 50 ms). */
@@ -85,6 +86,8 @@ export function fireTick({ world, x, y, z, num, rng = Math.random }) {
 
   if (!canSurvive(world, num, x, y, z)) { putOut(world, x, y, z); return; }
   for (const [dx, dy, dz] of N6) if (isWater(world.getBlock(x + dx, y + dy, z + dz))) { putOut(world, x, y, z, true); return; }
+  // Sous la pluie (ciel ouvert au-dessus des flammes), le feu finit noyé (gameplay/weather.js).
+  if (isRainingAt(world, x, y, z) && rng() < 0.45) { putOut(world, x, y, z, true); return; }
   const below = world.getBlock(x, y - 1, z);
   const eternal = ETERNAL.has(def(below)?.key);
   let age = fireAge(world, x, y, z);

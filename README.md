@@ -163,6 +163,28 @@ Il y a à peu près une carrière et un puits de mine tous les 500 blocs (selon 
 (ou `puits`, `mine`, `village`, `donjon`, `temple`) donne les coordonnées de la plus proche. Code :
 `src/world/structures/quarries.js` ; tests : `tests/carrieres.test.js`.
 
+## Météo
+
+Le temps change tout seul en surface (jamais dans la Fournaise ni à Élise) : de longues périodes de beau temps, puis
+des averses de 3 à 9 minutes, dont un tiers tournent à l'orage. Tout arrive progressivement : le ciel se couvre et
+la lumière baisse avant les premières gouttes, l'averse respire (rafales, accalmies), la pluie cesse avant que le
+ciel ne se dégage.
+
+| Effet | Détail |
+| --- | --- |
+| **Selon le biome** | Pluie en général ; **neige** dans les biomes enneigés, le grand froid et au-dessus de Y = 170 ; **sable soufflé** et brume ocre dans les déserts et les badlands. La transition se fait sur le terrain, case par case |
+| **Pluie** | Fines baguettes qui tombent en biais avec le vent et s'arrêtent sur le premier bloc (rien sous un toit ni sous les arbres). Gerbes de carrés au sol, anneaux carrés sur l'eau, brouillard plus dense |
+| **Sol mouillé** | Les blocs sous le ciel foncent et luisent, des **flaques** aux bords en pixels se forment (reflet du ciel, anneaux des gouttes), des filets d'eau descendent les murs. Le sol sèche en quelques minutes après la pluie |
+| **Neige** | Petits cubes qui tournoient ; la neige se dépose pixel par pixel sur le dessus des blocs, ourle le haut des côtés et poudre les plantes ; elle fond lentement |
+| **Orage** | Ciel noir, vent qui couche les feuillages, **éclairs** en marches d'escalier avec leurs ramifications, qui se rallument deux ou trois fois et illuminent ciel, nuages et paysage. Le **tonnerre** arrive avec le retard du son (1 bloc = 1 m). Un éclair proche fait trembler la vue, projette étincelles et éclats, peut allumer un feu et blesse ce qui se trouve à moins de 3 blocs |
+| **Sons** | Averse dehors, tambourinement étouffé sous un toit, presque rien sous terre ; sable qui siffle ; claquement, déchirure et roulement du tonnerre |
+| **Jeu** | La pluie éteint les feux à ciel ouvert et le joueur qui brûle ; sous un ciel couvert, les morts-vivants ne brûlent pas |
+
+**`/meteo clair`**, **`/meteo pluie`** ou **`/meteo orage`** (suivi d'une durée en secondes, facultative) change le
+temps ; F3 affiche l'état de la météo. Le nombre de gouttes suit la qualité graphique (1 200 en très basse, 10 000 en
+ultra) et tout est animé sur la carte graphique. Code : `src/gameplay/weather.js` (états), `src/render/Weather.js`
+(effets), `src/audio/weatherSounds.js` (sons) ; tests : `tests/weather.test.js`.
+
 ## Mise à jour Asie
 
 Villages, temples et matériaux d'inspiration chinoise et japonaise (noms et constructions originaux).
