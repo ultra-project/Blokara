@@ -2,7 +2,7 @@
 // sur l'écran titre. La grille est peinte en petit (une case = un pixel) puis agrandie sans lissage :
 // quelques milliers de cases par image, rien qui puisse ralentir la génération du monde derrière.
 // Styles : src/ui/intro.css, chargé dans index.html pour que le fond soit là avant le script.
-import { buildCells, WaterSim, INTRO_TIMELINE, INTRO_DURATION } from './introWater.js';
+import { buildCells, WaterSim, INTRO_TIMELINE, INTRO_DURATION, HOLD_AT, introGate } from './introWater.js';
 
 // Chemin relatif (le jeu est publié dans un sous-dossier) : on reprend de préférence l'adresse du logo
 // de l'écran titre, déjà résolue par le navigateur.
@@ -10,6 +10,7 @@ const LOGO_SRC = 'brand/logo.webp';
 const CELL = 8;          // pixels du logo source par case
 const PAD = { x: 10, top: 24, bottom: 12 }; // marge en cases autour du logo (pluie au-dessus, gerbe autour)
 const BAR_SQUARES = 16;
+const HOLD_MAX = 180; // s : garde-fou si le chargement ne donne plus de nouvelles
 
 const clamp01 = (x) => (x < 0 ? 0 : x > 1 ? 1 : x);
 const easeInOut = (x) => { x = clamp01(x); return x < 0.5 ? 4 * x * x * x : 1 - (-2 * x + 2) ** 3 / 2; };
@@ -21,9 +22,10 @@ export class Intro {
     this.root = document.getElementById('intro');
     this.done = false;
     this.t = 0;
+    this.wall = 0;     // s écoulées depuis le début de l'animation
+    this.progress = 0; // chargement du monde (0..1), donné par main.js
     if (!this.root) { this.done = true; return; }
-    if (document.documentElement.classList.contains('no-intro')) { this.finish(); return; }
-    try { sessionStorage.setItem('blokara-intro', '1'); } catch { /* navigation privée : tant pis */ }
+    // L'écran de chargement s'affiche à chaque ouverture (et après chaque voyage entre dimensions).
     document.body.classList.add('intro-on');
     this.root.classList.add('running');
     this.caption = this.root.querySelector('.intro-label');
@@ -32,12 +34,11 @@ export class Intro {
     this.squares = this.bar ? [...this.bar.children] : [];
     this.lastFilled = -1;
 
-    const reduce = matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    if (reduce) { this.finish(); return; }
-
     this.skip = (e) => {
       if (this.done) return;
       if (e.type === 'keydown') { if (e.key === 'Tab') return; e.stopImmediatePropagation(); e.preventDefault(); }
+      // On ne passe qu'une fois le monde chargé à 90 % : l'écran de chargement couvre le chargement.
+      if (!this.released) return;
       // Passer : on saute au logo net, puis il file à sa place.
       if (this.t < INTRO_TIMELINE.resolve[1]) {
         this.t = INTRO_TIMELINE.resolve[1];
@@ -124,12 +125,24 @@ export class Intro {
     this.canvas.style.transform = `translate(${this.x0}px, ${this.y0}px)`;
   }
 
+  /** Vrai quand l'ouverture peut aller au bout : monde chargé à 90 % (ou garde-fou écoulé). */
+  get released() {
+    return this.progress >= HOLD_AT || this.wall > HOLD_MAX;
+  }
+
   frame(dt) {
-    this.t += dt;
+    this.wall += dt;
+    // Le scénario avance au rythme réel, sans dépasser ce que permet le chargement du monde :
+    // l'eau monte avec la progression, et le logo ne file vers l'écran titre qu'à 90 %.
+    const gate = this.released ? Infinity : introGate(this.progress);
+    const next = Math.min(this.t + dt, Math.max(this.t, gate));
+    const advance = next - this.t;
+    this.t = next;
     const t = this.t, sim = this.sim, ctx = this.ctx, cpx = this.cpx;
+    sim.holding = !this.released;
     // Physique en sous-pas réguliers pour des vagues stables même à 30 images/s.
     const steps = Math.max(1, Math.ceil(dt / (1 / 60)));
-    for (let k = 0; k < steps; k++) sim.step(dt / steps);
+    for (let k = 0; k < steps; k++) sim.step(dt / steps, advance / steps);
     sim.t = t;
 
     ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
@@ -206,6 +219,8 @@ export class Intro {
   }
 
   setProgress(p, label) {
+    this.progress = Math.max(this.progress, p);
+    if (this.released) this.root?.classList.add('can-skip');
     if (this.done || !this.caption) return;
     this.caption.textContent = `${label}… ${Math.round(p * 100)} %`;
     const filled = Math.round(clamp01(p) * BAR_SQUARES);

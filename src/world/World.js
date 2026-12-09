@@ -293,7 +293,22 @@ export class World {
    */
   setEager(on) {
     this.eager = on;
+    // Au chargement, chaque worker garde plus de travaux d'avance : il continue de générer même
+    // quand le fil principal est pris (compilation des shaders, première image).
+    if (this.pool.depth !== undefined) this.pool.depth = on ? 4 : 2;
     if (on) this.kick();
+  }
+
+  /**
+   * Lance la génération autour de `playerPos` dès l'ouverture de la page, avant la première image et
+   * avant la préparation des shaders : les workers travaillent pendant que la page finit de s'installer.
+   */
+  prefetch(playerPos) {
+    const cx = Math.floor(playerPos.x / S), cz = Math.floor(playerPos.z / S);
+    this.center = { cx, cz };
+    this.rebuildWanted(cx, cz);
+    this.setEager(true);
+    this.dispatch();
   }
 
   kick() {
@@ -315,7 +330,7 @@ export class World {
     }
     // Puis du plus proche au plus loin : données (un anneau de plus que la distance de rendu,
     // pour les voisins) et maillage dès que les 8 voisins sont prêts.
-    const maxInFlight = this.pool.size * 3;
+    const maxInFlight = this.pool.size * ((this.pool.depth ?? 2) + 1);
     // Préparer un maillage (copie des voisins) prend un peu de temps sur le fil principal :
     // hors chargement, on s'arrête quand le budget de l'image est dépassé.
     const t0 = performance.now();

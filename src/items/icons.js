@@ -2154,21 +2154,90 @@ export function iconURL(key) {
   return e.url;
 }
 
+// Cache des icônes d'une visite à l'autre (Cache Storage du navigateur) : un seul fichier, les PNG mis
+// bout à bout derrière un petit index. La clé est le nom du fichier publié qui contient ce module
+// (index-XXXX.js) : son empreinte change à chaque version du jeu (code ou données), et les icônes sont
+// alors redessinées une fois. En développement (pas d'empreinte), pas de cache.
+const ICON_CACHE = 'blokara-icones';
+
+export function iconCacheKey(moduleUrl) {
+  const m = /-([\w-]{6,})\.js(?:$|\?)/.exec(String(moduleUrl));
+  if (!m || typeof caches === 'undefined') return null;
+  return new URL(`icones-${m[1]}.bin`, moduleUrl).href;
+}
+
+/** Assemble les icônes [clé, Blob PNG] en un seul Blob : longueur de l'index (4 octets), index JSON, PNG. */
+export function packIcons(entries) {
+  const index = new TextEncoder().encode(JSON.stringify({ keys: entries.map(([k]) => k), sizes: entries.map(([, b]) => b.size) }));
+  const head = new Uint8Array(4);
+  new DataView(head.buffer).setUint32(0, index.length, true);
+  return new Blob([head, index, ...entries.map(([, b]) => b)]);
+}
+
+/** Inverse de packIcons : [clé, Blob PNG] (des tranches du Blob d'origine, sans copie ni décodage). */
+export async function unpackIcons(blob) {
+  const len = new DataView(await blob.slice(0, 4).arrayBuffer()).getUint32(0, true);
+  const { keys, sizes } = JSON.parse(new TextDecoder().decode(await blob.slice(4, 4 + len).arrayBuffer()));
+  let at = 4 + len;
+  return keys.map((k, i) => {
+    const part = blob.slice(at, at + sizes[i], 'image/png');
+    at += sizes[i];
+    return [k, part];
+  });
+}
+
+async function readIconCache(key) {
+  try {
+    const res = await (await caches.open(ICON_CACHE)).match(key);
+    return res ? await unpackIcons(await res.blob()) : null;
+  } catch {
+    return null;
+  }
+}
+
+async function writeIconCache(key, entries) {
+  try {
+    const cache = await caches.open(ICON_CACHE);
+    // Les icônes d'une ancienne version du jeu ne servent plus.
+    for (const req of await cache.keys()) if (req.url !== key) await cache.delete(req);
+    await cache.put(key, new Response(packIcons(entries), { headers: { 'Content-Type': 'application/octet-stream' } }));
+  } catch { /* quota, navigation privée : tant pis, elles seront redessinées */ }
+}
+
 /**
  * Prépare les icônes de `keys` hors du fil principal : elles sont dessinées et encodées en PNG par des
  * workers (OffscreenCanvas), en parallèle de la génération du monde ; chacune devient une courte URL
  * blob:, légère à poser par centaines dans l'inventaire. `onProgress(n)` : icônes prêtes.
+ * Les icônes encodées sont gardées en cache : aux lancements suivants, elles sont prêtes tout de suite.
  * Sans OffscreenCanvas dans les workers, les icônes restent dessinées à la demande sur le fil principal.
  */
-export function prepareIcons(keys, { workers = 2, onProgress = () => {} } = {}) {
-  const todo = keys.filter((k) => !cache.get(k)?.url);
+export async function prepareIcons(keys, { workers = 2, onProgress = () => {} } = {}) {
+  let todo = keys.filter((k) => !cache.get(k)?.url);
   if (!todo.length || typeof Worker === 'undefined' || typeof OffscreenCanvas === 'undefined' || typeof URL?.createObjectURL !== 'function') {
-    return Promise.resolve(false);
+    return false;
   }
+  const cacheKey = iconCacheKey(import.meta.url);
   let done = 0;
+  const made = new Map(); // clé → Blob PNG (pour le cache)
+  const add = (key, blob) => {
+    made.set(key, blob);
+    const entry = cache.get(key);
+    const url = URL.createObjectURL(blob);
+    if (entry) { if (!entry.url) entry.url = url; } else cache.set(key, { canvas: null, url });
+  };
+  if (cacheKey) {
+    const saved = await readIconCache(cacheKey);
+    if (saved) {
+      const wanted = new Set(todo);
+      for (const [key, blob] of saved) if (wanted.has(key)) { add(key, blob); done++; }
+      onProgress(done);
+      todo = todo.filter((k) => !made.has(k));
+      if (!todo.length) return true;
+    }
+  }
   const n = Math.max(1, Math.min(workers, todo.length));
   const parts = Array.from({ length: n }, (_, i) => todo.filter((_, j) => j % n === i));
-  return Promise.all(parts.map((part) => new Promise((resolve) => {
+  const ok = (await Promise.all(parts.map((part) => new Promise((resolve) => {
     let w;
     try {
       w = new Worker(new URL('./iconWorker.js', import.meta.url), { type: 'module' });
@@ -2178,17 +2247,15 @@ export function prepareIcons(keys, { workers = 2, onProgress = () => {} } = {}) 
     }
     w.onmessage = (e) => {
       if (e.data.done) { w.terminate(); resolve(true); return; }
-      for (const [key, blob] of e.data.icons) {
-        const entry = cache.get(key);
-        const url = URL.createObjectURL(blob);
-        if (entry) { if (!entry.url) entry.url = url; } else cache.set(key, { canvas: null, url });
-      }
+      for (const [key, blob] of e.data.icons) add(key, blob);
       done += e.data.icons.length;
       onProgress(done);
     };
     w.onerror = () => { w.terminate(); resolve(false); };
     w.postMessage({ keys: part });
-  }))).then((r) => r.every(Boolean));
+  })))).every(Boolean);
+  if (ok && cacheKey) writeIconCache(cacheKey, [...made]); // en tâche de fond, sans attendre
+  return ok;
 }
 
 /** Dans le worker d'icônes : dessine et encode les icônes demandées, par paquets (encodages en parallèle). */
