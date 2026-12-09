@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/ui/SkyClock.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L19"
+community: "Menus.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Menusjs
 ---
 
 # lerp()
 
 ## Connections
-- [[dot-update()_8]] - `calls` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[fireColor()]] - `calls` [EXTRACTED]
+- [[SkyClock.js]] - `contains` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/preparation.js"
 type: "code"
-community: "main.js"
+community: "DayCycle.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/DayCyclejs
 ---
 
 # .finished()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "ParticleSystem"
-location: "L215"
+community: "NetherGenerator"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "main.js"
-location: "L26"
+community: "DayCycle.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/DayCyclejs
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

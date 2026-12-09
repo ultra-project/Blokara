@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Fireball"
-location: "L49"
+community: "ChaseGoal"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/ChaseGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

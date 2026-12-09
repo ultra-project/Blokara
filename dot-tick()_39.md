@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "ai.js"
-location: "L378"
+community: "buildGoals"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/buildGoals
 ---
 
 # .tick()
 
 ## Connections
-- [[SitGoal]] - `method` [EXTRACTED]
+- [[LaserGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

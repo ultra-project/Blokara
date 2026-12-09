@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "buildModel"
+community: "three"
 location: "L4371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/three
 ---
 
 # animateModel()
 
 ## Connections
 - [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-render()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[shapes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/three

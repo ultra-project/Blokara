@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/Chunk.js"
 type: "code"
-community: "World"
+community: "blockIndex"
 location: "L39"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/World
+  - community/blockIndex
 ---
 
 # .setData()
@@ -15,7 +15,6 @@ tags:
 - [[dot-requestData()]] - `calls` [INFERRED]
 - [[Chunk]] - `method` [EXTRACTED]
 - [[flatWorld()]] - `calls` [INFERRED]
-- [[makeWorld()_6]] - `calls` [INFERRED]
 - [[makeWorld()_7]] - `calls` [INFERRED]
 - [[makeWorld()_8]] - `calls` [INFERRED]
 - [[makeWorld()_9]] - `calls` [INFERRED]
@@ -23,5 +22,6 @@ tags:
 - [[makeWorld()_11]] - `calls` [INFERRED]
 - [[makeWorld()_12]] - `calls` [INFERRED]
 - [[makeWorld()_13]] - `calls` [INFERRED]
+- [[makeWorld()_14]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/World
+#graphify/code #graphify/INFERRED #community/blockIndex

@@ -12,7 +12,7 @@ tags:
 # fire.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[AGES]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[ETERNAL]] - `contains` [EXTRACTED]
 - [[FIRE_MAX_AGE]] - `contains` [EXTRACTED]
 - [[FIRE_TICK]] - `contains` [EXTRACTED]
-- [[N6_3]] - `contains` [EXTRACTED]
+- [[N6_2]] - `contains` [EXTRACTED]
 - [[OPPOSITE_1]] - `imports` [EXTRACTED]
 - [[agesOf()]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
@@ -29,8 +29,8 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
 - [[catchAt()]] - `contains` [EXTRACTED]
-- [[consume()_1]] - `contains` [EXTRACTED]
-- [[def()_6]] - `contains` [EXTRACTED]
+- [[consume()_2]] - `contains` [EXTRACTED]
+- [[def()_7]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[fire.test.js]] - `imports_from` [EXTRACTED]

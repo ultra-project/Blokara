@@ -1,12 +1,12 @@
 ---
 source_file: "tests/dynamite.test.js"
 type: "code"
-community: "dynamite.test.js"
+community: "three"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/three
 ---
 
 # setup()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_5]] - `calls` [EXTRACTED]
-- [[seeded()_5]] - `calls` [EXTRACTED]
+- [[makeWorld()_6]] - `calls` [EXTRACTED]
+- [[seeded()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/three

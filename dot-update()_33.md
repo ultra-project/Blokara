@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "blockDecor.js"
-location: "L131"
+community: "TerrainMaterial.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/TerrainMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[dot-dispose()_6]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_4]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

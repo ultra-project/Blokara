@@ -1,26 +1,26 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "IdleLookGoal"
 location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/IdleLookGoal
 ---
 
 # IdleLookGoal
 
 ## Connections
-- [[dot-canContinue()_16]] - `method` [EXTRACTED]
-- [[dot-canStart()_19]] - `method` [EXTRACTED]
-- [[dot-constructor()_49]] - `method` [EXTRACTED]
-- [[dot-start()_20]] - `method` [EXTRACTED]
-- [[dot-stop()_20]] - `method` [EXTRACTED]
-- [[dot-tick()_32]] - `method` [EXTRACTED]
+- [[dot-canContinue()_11]] - `method` [EXTRACTED]
+- [[dot-canStart()_12]] - `method` [EXTRACTED]
+- [[dot-constructor()_27]] - `method` [EXTRACTED]
+- [[dot-start()_12]] - `method` [EXTRACTED]
+- [[dot-stop()_11]] - `method` [EXTRACTED]
+- [[dot-tick()_15]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/IdleLookGoal

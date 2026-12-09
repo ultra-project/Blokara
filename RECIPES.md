@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "EntityManager.js"
+community: "elise-entities.test.js"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/elise-entitiestestjs
 ---
 
 # RECIPES
@@ -21,4 +21,4 @@ tags:
 - [[recipeBook.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

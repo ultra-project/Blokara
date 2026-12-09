@@ -1,26 +1,26 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "Mob.js"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Mobjs
 ---
 
 # WanderGoal
 
 ## Connections
-- [[dot-canContinue()_23]] - `method` [EXTRACTED]
-- [[dot-canStart()_27]] - `method` [EXTRACTED]
-- [[dot-constructor()_59]] - `method` [EXTRACTED]
-- [[dot-start()_27]] - `method` [EXTRACTED]
-- [[dot-stop()_26]] - `method` [EXTRACTED]
-- [[dot-tick()_42]] - `method` [EXTRACTED]
+- [[dot-canContinue()_16]] - `method` [EXTRACTED]
+- [[dot-canStart()_20]] - `method` [EXTRACTED]
+- [[dot-constructor()_45]] - `method` [EXTRACTED]
+- [[dot-start()_19]] - `method` [EXTRACTED]
+- [[dot-stop()_19]] - `method` [EXTRACTED]
+- [[dot-tick()_28]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

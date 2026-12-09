@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
+community: "buildChunkMesh"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/buildChunkMesh
 ---
 
 # paddedIndex()
@@ -25,7 +25,7 @@ tags:
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `imports` [EXTRACTED]
 - [[light.test.js]] - `imports` [EXTRACTED]
-- [[lightAt()]] - `calls` [EXTRACTED]
+- [[lightAt()_1]] - `calls` [EXTRACTED]
 - [[meshOf()]] - `calls` [EXTRACTED]
 - [[meshOne()]] - `calls` [EXTRACTED]
 - [[meshOne()_1]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[treeFall.js]] - `imports` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

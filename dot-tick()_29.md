@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "ai.js"
-location: "L800"
+community: "Menus.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Menusjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_2]] - `calls` [EXTRACTED]
-- [[GhastGoal]] - `method` [EXTRACTED]
+- [[dot-save()]] - `calls` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

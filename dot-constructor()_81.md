@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "ChunkWriter"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

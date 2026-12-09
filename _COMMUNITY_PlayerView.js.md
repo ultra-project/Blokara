@@ -1,34 +1,25 @@
 ---
 type: community
-members: 47
+members: 30
 ---
 
 # PlayerView.js
 
-**Members:** 47 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[dot-constructor()_65]] - code - src/player/weaponAnim.js
-- [[dot-kick()_1]] - code - src/player/weaponAnim.js
-- [[dot-sampleSwing()]] - code - src/player/PlayerView.js
-- [[dot-step()_1]] - code - src/player/weaponAnim.js
+- [[ARMOR_SLOTS]] - code - src/player/armor.js
 - [[BOW3_AIM_Q]] - code - src/player/PlayerView.js
 - [[BOW3_REST_Q]] - code - src/player/PlayerView.js
 - [[BOW_FULL]] - code - src/gameplay/tir.js
-- [[CAM]] - code - src/player/weaponAnim.js
 - [[COMBO_WINDOW]] - code - src/player/weaponAnim.js
 - [[CROSSBOW_LOAD]] - code - src/gameplay/tir.js
-- [[FP]] - code - src/player/weaponAnim.js
 - [[GRIP_AT]] - code - src/player/PlayerView.js
 - [[GRIP_ROT]] - code - src/player/PlayerView.js
-- [[IMPACT_T]] - code - src/player/weaponAnim.js
-- [[KINDS]] - code - tests/weaponAnim.test.js
 - [[NOT_WIELDED]] - code - src/player/PlayerView.js
+- [[PIECES]] - code - src/player/armorModel.js
 - [[PlayerView.js]] - code - src/player/PlayerView.js
 - [[SWING_KIND]] - code - src/player/weaponAnim.js
-- [[SWING_TIMES]] - code - src/player/weaponAnim.js
-- [[Spring]] - code - src/player/weaponAnim.js
-- [[TP]] - code - src/player/weaponAnim.js
 - [[VIEWS]] - code - src/player/PlayerView.js
 - [[VIEW_NAMES]] - code - src/player/PlayerView.js
 - [[_a]] - code - src/player/PlayerView.js
@@ -36,25 +27,17 @@ members: 47
 - [[_c]] - code - src/player/PlayerView.js
 - [[_m]] - code - src/player/PlayerView.js
 - [[_q]] - code - src/player/PlayerView.js
+- [[_q2]] - code - src/player/PlayerView.js
 - [[_v1]] - code - src/player/PlayerView.js
 - [[_v2]] - code - src/player/PlayerView.js
 - [[_v3]] - code - src/player/PlayerView.js
 - [[_v4]] - code - src/player/PlayerView.js
-- [[drawCurve()]] - code - src/player/weaponAnim.js
+- [[armorModel.js]] - code - src/player/armorModel.js
 - [[e1]] - code - src/player/PlayerView.js
-- [[holdTremble()]] - code - src/player/weaponAnim.js
-- [[impactTime()]] - code - src/player/weaponAnim.js
+- [[grainTexture()]] - code - src/player/armorModel.js
 - [[q1]] - code - src/player/PlayerView.js
 - [[q2]] - code - src/player/PlayerView.js
-- [[releaseFollow()]] - code - src/player/weaponAnim.js
-- [[sampleTrack()]] - code - src/player/weaponAnim.js
-- [[stringVibration()]] - code - src/player/weaponAnim.js
-- [[swingBody()]] - code - src/player/weaponAnim.js
-- [[swingCamera()]] - code - src/player/weaponAnim.js
-- [[swingHand()]] - code - src/player/weaponAnim.js
-- [[trackName()]] - code - src/player/weaponAnim.js
-- [[weaponAnim.js]] - code - src/player/weaponAnim.js
-- [[weaponAnim.test.js]] - code - tests/weaponAnim.test.js
+- [[tintArmor()]] - code - src/player/armorModel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,23 +47,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_PlayerView]]
-- 9 edges to [[_COMMUNITY_bowModel.js]]
-- 8 edges to [[_COMMUNITY_buildModel]]
-- 5 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_player.test.js]]
+- 13 edges to [[_COMMUNITY_weaponAnim.js]]
+- 11 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 7 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_PlayerView]]
+- 5 edges to [[_COMMUNITY_three]]
+- 3 edges to [[_COMMUNITY_bowModel.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_ChestAnimations]]
-- 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_models.js]]
+- 2 edges to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_ItemEntity.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[PlayerView.js]] - degree 68, connects to 13 communities
-- [[weaponAnim.test.js]] - degree 19, connects to 2 communities
-- [[weaponAnim.js]] - degree 22, connects to 1 community
-- [[Spring]] - degree 7, connects to 1 community
-- [[dot-sampleSwing()]] - degree 6, connects to 1 community
+- [[PlayerView.js]] - degree 69, connects to 14 communities
+- [[armorModel.js]] - degree 12, connects to 4 communities
+- [[ARMOR_SLOTS]] - degree 3, connects to 2 communities
+- [[tintArmor()]] - degree 3, connects to 1 community
+- [[grainTexture()]] - degree 2, connects to 1 community

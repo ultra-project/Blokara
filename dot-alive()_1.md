@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: ".tick"
-location: "L59"
+community: "Mob"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Mob
 ---
 
 # .alive()
 
 ## Connections
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Mob

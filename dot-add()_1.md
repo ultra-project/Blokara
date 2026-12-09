@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "dynamite.test.js"
+community: "explosionFX.js"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/explosionFXjs
 ---
 
 # .add()
@@ -17,4 +17,4 @@ tags:
 - [[ExplosionFX]] - `method` [EXTRACTED]
 - [[rnd()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

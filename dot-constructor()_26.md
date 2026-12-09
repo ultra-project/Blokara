@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "ItemPreview"
-location: "L15"
+community: "Atlas"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/Atlas
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/Atlas

@@ -12,8 +12,8 @@ tags:
 # .load()
 
 ## Connections
-- [[dot-constructor()_23]] - `calls` [EXTRACTED]
+- [[dot-constructor()_115]] - `calls` [EXTRACTED]
 - [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()]] - `calls` [EXTRACTED]
+- [[clamp01()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

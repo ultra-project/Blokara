@@ -2,7 +2,7 @@
 source_file: "src/player/PlayerView.js"
 type: "code"
 community: "PlayerView"
-location: "L382"
+location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .updatePose()
 
 ## Connections
-- [[dot-update()_22]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[drawCurve()]] - `calls` [EXTRACTED]
 - [[ease()]] - `calls` [EXTRACTED]

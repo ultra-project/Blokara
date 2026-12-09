@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "isLiquid"
+community: ".updateActions"
 location: "L722"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isLiquid
+  - community/updateActions
 ---
 
 # .updateActions()
@@ -27,4 +27,4 @@ tags:
 - [[miningMultiplier()]] - `calls` [EXTRACTED]
 - [[updateDrawing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isLiquid
+#graphify/code #graphify/EXTRACTED #community/updateActions

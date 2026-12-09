@@ -1,12 +1,12 @@
 ---
 source_file: "tests/player.test.js"
 type: "code"
-community: "player.test.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/playertestjs
+  - community/three
 ---
 
 # player.test.js
@@ -28,4 +28,4 @@ tags:
 - [[speed()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/playertestjs
+#graphify/code #graphify/EXTRACTED #community/three

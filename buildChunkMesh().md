@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
+community: "buildChunkMesh"
 location: "L610"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/buildChunkMesh
 ---
 
 # buildChunkMesh()
@@ -24,7 +24,7 @@ tags:
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `imports` [EXTRACTED]
 - [[light.test.js]] - `imports` [EXTRACTED]
-- [[lightAt()]] - `calls` [EXTRACTED]
+- [[lightAt()_1]] - `calls` [EXTRACTED]
 - [[makeBuffer()]] - `calls` [EXTRACTED]
 - [[meshOf()]] - `calls` [EXTRACTED]
 - [[meshOne()]] - `calls` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

@@ -12,7 +12,7 @@ tags:
 # gameplay/vegetation.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[AMETHYST_STAGES]] - `contains` [EXTRACTED]
 - [[BLOCK_BY_KEY]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -21,10 +21,10 @@ tags:
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[box()_4]] - `contains` [EXTRACTED]
+- [[box()_2]] - `contains` [EXTRACTED]
 - [[boxes()_1]] - `indirect_call` [INFERRED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
-- [[def()_8]] - `contains` [EXTRACTED]
+- [[def()_6]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[one()_4]] - `contains` [EXTRACTED]
+- [[one()_3]] - `contains` [EXTRACTED]
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerShape()]] - `imports` [EXTRACTED]

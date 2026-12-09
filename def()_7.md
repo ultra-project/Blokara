@@ -1,18 +1,21 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "mobilier.js"
-location: "L20"
+community: "fire.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/firejs
 ---
 
 # def()
 
 ## Connections
-- [[boxes()]] - `calls` [EXTRACTED]
-- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[consume()_2]] - `calls` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
+- [[isWater()_2]] - `calls` [EXTRACTED]
+- [[lavaTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/firejs

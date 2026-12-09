@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L54"
+community: "Keybinds"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Keybinds
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_60]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[dot-emit()]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[dot-save()_1]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
+- [[defaultBindings()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

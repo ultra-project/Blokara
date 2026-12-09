@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: ".tick"
+community: "buildGoals"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/buildGoals
 ---
 
 # carryItems()
@@ -16,4 +16,4 @@ tags:
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/buildGoals

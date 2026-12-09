@@ -12,8 +12,8 @@ tags:
 # .renderBrewing()
 
 ## Connections
-- [[dot-render()_6]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[dot-render()_9]] - `calls` [EXTRACTED]
+- [[dot-update()_11]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[canBrew()]] - `calls` [EXTRACTED]
 

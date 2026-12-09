@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L970"
+community: "Goal"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/Goal
 ---
 
 # .near()
 
 ## Connections
-- [[dot-canContinue()_25]] - `calls` [EXTRACTED]
-- [[dot-canStart()_30]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-canContinue()_22]] - `calls` [EXTRACTED]
+- [[dot-canStart()_26]] - `calls` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/Goal

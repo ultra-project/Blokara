@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Stats.js"
 type: "code"
-community: "Stats"
+community: "Menus.js"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/Menusjs
 ---
 
 # .reset()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/Menusjs

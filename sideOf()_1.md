@@ -12,7 +12,7 @@ tags:
 # sideOf()
 
 ## Connections
-- [[face6()_1]] - `calls` [EXTRACTED]
+- [[face6()]] - `calls` [EXTRACTED]
 - [[mobilier.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mobilierjs

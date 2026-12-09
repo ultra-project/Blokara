@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blockDrops()]] - `calls` [EXTRACTED]
 - [[blocks-behaviors.js]] - `indirect_call` [INFERRED]
-- [[def()_3]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[remember()]] - `calls` [EXTRACTED]
 - [[settleAround()]] - `calls` [EXTRACTED]
 

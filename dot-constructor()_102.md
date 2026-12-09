@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Fireball"
-location: "L32"
+community: "ChaseGoal"
+location: "L473"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/ChaseGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[RangedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

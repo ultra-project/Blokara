@@ -9,8 +9,8 @@ members: 35
 
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()]] - code - src/audio/ambience.js
-- [[dot-constructor()_80]] - code - src/audio/ambience.js
+- [[dot-build()_1]] - code - src/audio/ambience.js
+- [[dot-constructor()_59]] - code - src/audio/ambience.js
 - [[dot-update()_14]] - code - src/audio/ambience.js
 - [[ALIASES]] - code - src/audio/mobVoices.js
 - [[Ambience]] - code - src/audio/ambience.js
@@ -52,13 +52,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 70 edges to [[_COMMUNITY_synth.js]]
+- 69 edges to [[_COMMUNITY_synth.js]]
 - 14 edges to [[_COMMUNITY_audio.test.js]]
-- 7 edges to [[_COMMUNITY_portalOpening.js]]
+- 8 edges to [[_COMMUNITY_portalOpening.js]]
 - 7 edges to [[_COMMUNITY_music.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_nature.test.js]]
 
 ## Top bridge nodes
 - [[offline.js]] - degree 45, connects to 4 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "BlockAnimations"
-location: "L87"
+community: "EntityManager"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/EntityManager
 ---
 
 # .count()
 
 ## Connections
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/EntityManager

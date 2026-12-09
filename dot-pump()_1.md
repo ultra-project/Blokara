@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/preparation.js"
 type: "code"
-community: "main.js"
+community: "DayCycle.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/DayCyclejs
 ---
 
 # .pump()
@@ -15,4 +15,4 @@ tags:
 - [[Preparation]] - `method` [EXTRACTED]
 - [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

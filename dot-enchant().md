@@ -15,6 +15,6 @@ tags:
 - [[dot-note()]] - `calls` [EXTRACTED]
 - [[dot-syncRigs()]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
-- [[clamp01()_4]] - `calls` [EXTRACTED]
+- [[clamp01()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnchantTables

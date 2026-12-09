@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "profondeurs.js"
+community: "events.js"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/eventsjs
 ---
 
 # crumble()
@@ -15,4 +15,4 @@ tags:
 - [[profondeurs.js]] - `contains` [EXTRACTED]
 - [[tickStumps()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

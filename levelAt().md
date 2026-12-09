@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-getBlock()]] - `calls` [INFERRED]
-- [[isWater()_1]] - `calls` [EXTRACTED]
+- [[isWater()]] - `calls` [EXTRACTED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 - [[stateOf()]] - `calls` [EXTRACTED]
 

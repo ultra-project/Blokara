@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "ai.js"
-location: "L78"
+community: "Menus.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

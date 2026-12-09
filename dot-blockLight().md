@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "dynamite.test.js"
+community: "BlockReader"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/BlockReader
 ---
 
 # .blockLight()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

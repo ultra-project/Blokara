@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "BlockAnimations"
+community: "blockAnimations.js"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/blockAnimationsjs
 ---
 
 # animatable()
@@ -19,4 +19,4 @@ tags:
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 - [[isFlatBlockIcon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

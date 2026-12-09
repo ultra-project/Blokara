@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "surroundings.js"
-location: "L163"
+community: "TerrainMaterial.js"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/TerrainMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

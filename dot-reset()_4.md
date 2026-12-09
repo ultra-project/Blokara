@@ -12,9 +12,9 @@ tags:
 # .reset()
 
 ## Connections
-- [[dot-constructor()_117]] - `calls` [EXTRACTED]
+- [[dot-constructor()_120]] - `calls` [EXTRACTED]
 - [[dot-dropOnDeath()]] - `calls` [EXTRACTED]
-- [[dot-restore()_6]] - `calls` [EXTRACTED]
+- [[dot-restore()_4]] - `calls` [EXTRACTED]
 - [[Experience]] - `method` [EXTRACTED]
 - [[newSeed()]] - `calls` [EXTRACTED]
 

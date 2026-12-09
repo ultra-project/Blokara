@@ -12,7 +12,7 @@ tags:
 # .inCaveBiomeRange()
 
 ## Connections
-- [[dot-getBiome3D()_1]] - `calls` [EXTRACTED]
+- [[dot-getBiome3D()_2]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TerrainGenerator

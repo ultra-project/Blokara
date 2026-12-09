@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
 - [[dot-changed()]] - `calls` [INFERRED]
-- [[dot-damage()_1]] - `calls` [INFERRED]
+- [[dot-damage()_2]] - `calls` [INFERRED]
 - [[dot-die()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [INFERRED]
+- [[dot-get()_1]] - `calls` [INFERRED]
 - [[dot-onHurt()]] - `calls` [EXTRACTED]
 - [[dot-set()]] - `calls` [INFERRED]
 - [[dot-useDurability()]] - `calls` [EXTRACTED]

@@ -1,28 +1,28 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "NetherStructures"
+community: "ChunkWriter"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherStructures
+  - community/ChunkWriter
 ---
 
 # NetherStructures
 
 ## Connections
-- [[dot-blocksTree()]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()]] - `method` [EXTRACTED]
-- [[dot-constructor()_78]] - `calls` [EXTRACTED]
-- [[dot-constructor()_16]] - `method` [EXTRACTED]
-- [[dot-find()]] - `method` [EXTRACTED]
+- [[dot-blocksTree()_1]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_67]] - `calls` [EXTRACTED]
+- [[dot-constructor()_82]] - `method` [EXTRACTED]
+- [[dot-find()_1]] - `method` [EXTRACTED]
 - [[dot-namesAt()]] - `method` [EXTRACTED]
 - [[dot-overlapsKind()]] - `method` [EXTRACTED]
-- [[dot-place()]] - `method` [EXTRACTED]
-- [[dot-plan()]] - `method` [EXTRACTED]
-- [[dot-plansIn()]] - `method` [EXTRACTED]
+- [[dot-place()_4]] - `method` [EXTRACTED]
+- [[dot-plan()_1]] - `method` [EXTRACTED]
+- [[dot-plansIn()_1]] - `method` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]
 - [[netherindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherStructures
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

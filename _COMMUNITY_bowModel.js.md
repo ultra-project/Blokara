@@ -28,13 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_buildModel]]
+- 6 edges to [[_COMMUNITY_weaponAnim.js]]
+- 3 edges to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_AvatarPreview.js]]
 - 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[bowModel.js]] - degree 11, connects to 2 communities
-- [[buildBow()]] - degree 10, connects to 2 communities
+- [[bowModel.js]] - degree 11, connects to 3 communities
+- [[buildBow()]] - degree 10, connects to 3 communities
 - [[limbBend()]] - degree 5, connects to 1 community
 - [[limbPoints()]] - degree 3, connects to 1 community
 - [[DRAW_LENGTH]] - degree 2, connects to 1 community

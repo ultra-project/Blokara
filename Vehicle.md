@@ -12,16 +12,16 @@ tags:
 # Vehicle
 
 ## Connections
-- [[dot-alive()_1]] - `method` [EXTRACTED]
-- [[dot-attach()_2]] - `method` [EXTRACTED]
+- [[dot-alive()]] - `method` [EXTRACTED]
+- [[dot-attach()_1]] - `method` [EXTRACTED]
 - [[dot-constructor()_39]] - `method` [EXTRACTED]
-- [[dot-detach()_2]] - `method` [EXTRACTED]
+- [[dot-detach()_1]] - `method` [EXTRACTED]
 - [[dot-hit()]] - `method` [EXTRACTED]
 - [[dot-input()]] - `method` [EXTRACTED]
-- [[dot-position()_3]] - `method` [EXTRACTED]
+- [[dot-position()_2]] - `method` [EXTRACTED]
 - [[dot-railAt()]] - `method` [EXTRACTED]
-- [[dot-render()_4]] - `method` [EXTRACTED]
-- [[dot-seat()_1]] - `method` [EXTRACTED]
+- [[dot-render()_5]] - `method` [EXTRACTED]
+- [[dot-seat()]] - `method` [EXTRACTED]
 - [[dot-serialize()_3]] - `method` [EXTRACTED]
 - [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
 - [[dot-tick()_24]] - `method` [EXTRACTED]

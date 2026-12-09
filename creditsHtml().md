@@ -12,7 +12,7 @@ tags:
 # creditsHtml()
 
 ## Connections
-- [[dot-constructor()_75]] - `calls` [EXTRACTED]
+- [[dot-constructor()_50]] - `calls` [EXTRACTED]
 - [[Menus.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Menusjs

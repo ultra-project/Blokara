@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "World"
+community: "blockIndex"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/blockIndex
 ---
 
 # computeChunkLight()
 
 ## Connections
-- [[dot-add()_2]] - `calls` [EXTRACTED]
+- [[dot-add()_3]] - `calls` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
@@ -23,7 +23,6 @@ tags:
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[light.js]] - `contains` [EXTRACTED]
 - [[light.test.js]] - `imports` [EXTRACTED]
-- [[makeWorld()_6]] - `calls` [EXTRACTED]
 - [[makeWorld()_7]] - `calls` [EXTRACTED]
 - [[makeWorld()_8]] - `calls` [EXTRACTED]
 - [[makeWorld()_9]] - `calls` [EXTRACTED]
@@ -31,10 +30,11 @@ tags:
 - [[makeWorld()_11]] - `calls` [EXTRACTED]
 - [[makeWorld()_12]] - `calls` [EXTRACTED]
 - [[makeWorld()_13]] - `calls` [EXTRACTED]
+- [[makeWorld()_14]] - `calls` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -1,8 +1,8 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/spawn-eggs.test.js"
 type: "code"
 community: "getItem"
-location: "L24"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # makeWorld()
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_9]] - `calls` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

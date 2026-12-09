@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/SkyClock.js"
 type: "code"
-community: "Hud.js"
+community: "Menus.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/Menusjs
 ---
 
 # SkyClock.js
@@ -15,13 +15,13 @@ tags:
 - [[DAY]] - `contains` [EXTRACTED]
 - [[Hud.js]] - `imports_from` [EXTRACTED]
 - [[Menus.js]] - `imports_from` [EXTRACTED]
-- [[NIGHT_1]] - `contains` [EXTRACTED]
+- [[NIGHT]] - `contains` [EXTRACTED]
 - [[TWILIGHT]] - `contains` [EXTRACTED]
 - [[applySky()]] - `contains` [EXTRACTED]
 - [[hex()]] - `contains` [EXTRACTED]
-- [[lerp()_1]] - `contains` [EXTRACTED]
+- [[lerp()]] - `contains` [EXTRACTED]
 - [[mix()]] - `contains` [EXTRACTED]
 - [[skyHtml()]] - `contains` [EXTRACTED]
 - [[skyState()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

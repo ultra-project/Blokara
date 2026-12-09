@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/common.js"
 type: "code"
-community: "structures/index.js"
+community: "pyramid.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/pyramidjs
 ---
 
 # structures/common.js
@@ -15,7 +15,7 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[ChunkWriter]] - `contains` [EXTRACTED]
-- [[LOOSE_1]] - `contains` [EXTRACTED]
+- [[LOOSE]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[asie.js]] - `imports_from` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[underground.js]] - `imports_from` [EXTRACTED]
 - [[village.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/pyramidjs

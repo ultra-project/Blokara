@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "profondeurs.js"
+community: "events.js"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/eventsjs
 ---
 
 # windBurst()
@@ -16,4 +16,4 @@ tags:
 - [[tickShots()]] - `calls` [EXTRACTED]
 - [[vibrate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

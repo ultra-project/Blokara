@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: ".tick"
-location: "L81"
+community: "Tutorial"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Tutorial
 ---
 
 # .step()
 
 ## Connections
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Tutorial

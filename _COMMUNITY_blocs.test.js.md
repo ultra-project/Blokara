@@ -1,15 +1,14 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # blocs.test.js
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[COLORS_2]] - code - tests/blocs.test.js
-- [[CONTAINER_TYPES]] - code - src/gameplay/BlockEntities.js
+- [[COLORS_1]] - code - tests/blocs.test.js
 - [[COPPER_AGE_CHANCE]] - code - src/gameplay/blocs.js
 - [[FEM]] - code - tests/blocs.test.js
 - [[N6_1]] - code - src/gameplay/blocs.js
@@ -24,18 +23,17 @@ members: 31
 - [[blocs.test.js]] - code - tests/blocs.test.js
 - [[chainBox()]] - code - src/gameplay/blocs.js
 - [[currentPlayer()_1]] - code - src/gameplay/simulation-hooks.js
-- [[def()_5]] - code - src/gameplay/blocs.js
+- [[currentWorld()]] - code - src/gameplay/blocks-behaviors.js
+- [[def()_4]] - code - src/gameplay/blocs.js
 - [[fem()]] - code - tests/blocs.test.js
-- [[g()_2]] - code - tests/blocs.test.js
-- [[g()_3]] - code - tests/inventes.test.js
-- [[inventes.test.js]] - code - tests/inventes.test.js
-- [[isWater()]] - code - src/gameplay/blocs.js
-- [[memoryWorld()]] - code - tests/blocs.test.js
-- [[memoryWorld()_1]] - code - tests/inventes.test.js
+- [[g()_3]] - code - tests/blocs.test.js
+- [[isLiquid()]] - code - src/world/blocks.js
+- [[isWater()_1]] - code - src/gameplay/blocs.js
+- [[memoryWorld()_2]] - code - tests/blocs.test.js
 - [[phareActive()]] - code - src/gameplay/blocs.js
 - [[phareTick()]] - code - src/gameplay/blocs.js
 - [[registerScheduledTick()]] - code - src/world/behaviors.js
-- [[settle()]] - code - tests/blocs.test.js
+- [[settle()_1]] - code - tests/blocs.test.js
 - [[swapBase()]] - code - src/gameplay/blocs.js
 - [[touchesWater()]] - code - src/gameplay/blocs.js
 - [[waxResult()]] - code - src/gameplay/blocs.js
@@ -48,30 +46,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_blocks.js]]
-- 13 edges to [[_COMMUNITY_getItem]]
-- 8 edges to [[_COMMUNITY_events.js]]
-- 8 edges to [[_COMMUNITY_behaviors.js]]
-- 7 edges to [[_COMMUNITY_Player.js]]
-- 6 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 4 edges to [[_COMMUNITY_World]]
-- 4 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 3 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 2 edges to [[_COMMUNITY_isLiquid]]
-- 2 edges to [[_COMMUNITY_voltite-machines.js]]
+- 20 edges to [[_COMMUNITY_blocks.js]]
+- 16 edges to [[_COMMUNITY_getItem]]
+- 10 edges to [[_COMMUNITY_behaviors.js]]
+- 7 edges to [[_COMMUNITY_events.js]]
+- 7 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 5 edges to [[_COMMUNITY_blockIndex]]
+- 4 edges to [[_COMMUNITY_voltite.js]]
+- 4 edges to [[_COMMUNITY_voltite-machines.js]]
+- 3 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_dot-updateActions]]
+- 2 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_fonctionnels.js]]
 - 2 edges to [[_COMMUNITY_mobilier.js]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_Vitals]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_Player]]
 - 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_voltite.js]]
 - 1 edge to [[_COMMUNITY_portal.js]]
 - 1 edge to [[_COMMUNITY_spritePixels]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
 
 ## Top bridge nodes
-- [[blocs.test.js]] - degree 50, connects to 11 communities
-- [[blocs.js]] - degree 41, connects to 9 communities
-- [[inventes.test.js]] - degree 27, connects to 9 communities
+- [[blocs.test.js]] - degree 50, connects to 10 communities
+- [[isLiquid()]] - degree 19, connects to 9 communities
+- [[blocs.js]] - degree 41, connects to 8 communities
 - [[registerScheduledTick()]] - degree 7, connects to 5 communities
-- [[CONTAINER_TYPES]] - degree 7, connects to 5 communities
+- [[currentWorld()]] - degree 5, connects to 4 communities

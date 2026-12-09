@@ -8,12 +8,12 @@ members: 38
 **Members:** 38 nodes
 
 ## Members
-- [[DIRS4]] - code - src/world/features/trees.js
+- [[DIRS4_1]] - code - src/world/features/trees.js
 - [[DIRS8]] - code - src/world/features/trees.js
 - [[MAX_TREE_RADIUS]] - code - src/world/features/trees.js
 - [[NESTS]] - code - src/world/features/trees.js
 - [[POPLAR_LEAVES]] - code - src/world/features/trees.js
-- [[SOFT_2]] - code - src/world/features/trees.js
+- [[SOFT_1]] - code - src/world/features/trees.js
 - [[VINES]] - code - src/world/features/trees.js
 - [[WOOD_1]] - code - src/world/features/trees.js
 - [[acacia()]] - code - src/world/features/trees.js
@@ -55,10 +55,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_blocks.js]]
-- 7 edges to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
-- 1 edge to [[_COMMUNITY_citadelle.js]]
+- 11 edges to [[_COMMUNITY_nature.test.js]]
+- 5 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_mulberry32]]
 
 ## Top bridge nodes
 - [[trees.js]] - degree 53, connects to 4 communities

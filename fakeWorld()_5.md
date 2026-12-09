@@ -1,18 +1,17 @@
 ---
-source_file: "tests/portal.test.js"
+source_file: "tests/abattage.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L9"
+community: "abattage.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/abattagejs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[neighborChanged()]] - `calls` [EXTRACTED]
-- [[portal.test.js]] - `contains` [EXTRACTED]
+- [[abattage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/abattagejs

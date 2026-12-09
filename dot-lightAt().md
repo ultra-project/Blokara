@@ -1,19 +1,29 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "treeFall.js"
-location: "L193"
+community: "ParticleSystem"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/ParticleSystem
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
-- [[dot-onFell()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-blockBreak()]] - `calls` [EXTRACTED]
+- [[dot-blockHit()]] - `calls` [EXTRACTED]
+- [[dot-brushDust()]] - `calls` [EXTRACTED]
+- [[dot-dust()]] - `calls` [EXTRACTED]
+- [[dot-emerge()]] - `calls` [EXTRACTED]
+- [[dot-emerging()]] - `calls` [EXTRACTED]
+- [[dot-fangRise()]] - `calls` [EXTRACTED]
+- [[dot-gustHop()]] - `calls` [EXTRACTED]
+- [[dot-mobDeath()]] - `calls` [EXTRACTED]
+- [[dot-mobHurt()]] - `calls` [EXTRACTED]
+- [[dot-roarWave()]] - `calls` [EXTRACTED]
+- [[dot-splash()_1]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

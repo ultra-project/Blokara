@@ -12,7 +12,7 @@ tags:
 # disposeGear()
 
 ## Connections
-- [[dot-detach()]] - `calls` [EXTRACTED]
+- [[dot-detach()_4]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[harness.js]] - `contains` [EXTRACTED]
 

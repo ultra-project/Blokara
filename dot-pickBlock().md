@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-bindEvents()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [INFERRED]
+- [[dot-get()_1]] - `calls` [INFERRED]
 - [[dot-selectSlot()]] - `calls` [EXTRACTED]
 - [[dot-set()]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]

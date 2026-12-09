@@ -12,15 +12,15 @@ tags:
 # PrimedDynamite
 
 ## Connections
-- [[dot-attach()_1]] - `method` [EXTRACTED]
+- [[dot-attach()]] - `method` [EXTRACTED]
 - [[dot-center()]] - `method` [EXTRACTED]
 - [[dot-constructor()_38]] - `method` [EXTRACTED]
-- [[dot-detach()_1]] - `method` [EXTRACTED]
+- [[dot-detach()]] - `method` [EXTRACTED]
 - [[dot-detonate()]] - `method` [EXTRACTED]
-- [[dot-position()_2]] - `method` [EXTRACTED]
+- [[dot-position()_1]] - `method` [EXTRACTED]
 - [[dot-primeDynamite()]] - `calls` [EXTRACTED]
 - [[dot-push()]] - `method` [EXTRACTED]
-- [[dot-render()_3]] - `method` [EXTRACTED]
+- [[dot-render()_4]] - `method` [EXTRACTED]
 - [[dot-tick()_23]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]

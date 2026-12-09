@@ -8,12 +8,12 @@ members: 29
 **Members:** 29 nodes
 
 ## Members
-- [[dot-constructor()_91]] - code - src/audio/music.js
+- [[dot-constructor()_74]] - code - src/audio/music.js
 - [[dot-ensureBus()]] - code - src/audio/music.js
 - [[dot-moodFor()]] - code - src/audio/music.js
-- [[dot-play()_1]] - code - src/audio/music.js
-- [[dot-stop()_30]] - code - src/audio/music.js
-- [[dot-update()_21]] - code - src/audio/music.js
+- [[dot-play()]] - code - src/audio/music.js
+- [[dot-stop()_20]] - code - src/audio/music.js
+- [[dot-update()_22]] - code - src/audio/music.js
 - [[FIRST_DELAY]] - code - src/audio/music.js
 - [[LENGTHS]] - code - src/audio/music.js
 - [[MOODS]] - code - src/audio/music.js

@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "minimap.test.js"
-location: "L116"
+community: "Chat"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/Chat
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_69]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
+- [[dot-constructor()_18]] - `calls` [EXTRACTED]
+- [[dot-onClose()_1]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/Chat

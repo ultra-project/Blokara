@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "dynamite.test.js"
+community: "BlockReader"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/BlockReader
 ---
 
 # .liquid()
 
 ## Connections
-- [[dot-get()_2]] - `calls` [EXTRACTED]
+- [[dot-get()]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

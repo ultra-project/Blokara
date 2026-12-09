@@ -1,20 +1,17 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "LightEngine"
-location: "L22"
+community: "DayCycle.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/DayCyclejs
 ---
 
 # .add()
 
 ## Connections
-- [[dot-stitch()]] - `calls` [INFERRED]
-- [[MiniWorld]] - `method` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[tunnelWorld()]] - `calls` [INFERRED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

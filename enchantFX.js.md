@@ -17,7 +17,7 @@ tags:
 - [[drawGlyph()]] - `contains` [EXTRACTED]
 - [[enchantBurstUI()]] - `contains` [EXTRACTED]
 - [[offerRunes()]] - `contains` [EXTRACTED]
-- [[rng()]] - `contains` [EXTRACTED]
+- [[rng()_1]] - `contains` [EXTRACTED]
 - [[runeSheetURL()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantFXjs
