@@ -7,7 +7,7 @@ Les notes `_COMMUNITY_…` listent les membres de chaque ensemble ; `graph.canva
 # Graph Report - Blokara  (2026-12-09)
 
 ## Corpus Check
-- 281 files · ~573,803 words
+- 281 files · ~573,834 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
@@ -17,7 +17,7 @@ Les notes `_COMMUNITY_…` listent les membres de chaque ensemble ; `graph.canva
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `473f1957`
+- Built from commit: `2d1d4f3b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
