@@ -1196,6 +1196,29 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               }
               if (part == 0.0 && (p.x == 12.0 || p.x == 3.0) && p.y >= 11.0 && p.y <= 12.0) { col = vec3(0.3); detail = 1.0; }
             }
+          } else if (bPat == P_GLASS && bVar > 39.5) {
+            // Balise : cœur de cristal (10 pixels) où brûle l'étoile de la Fournaise. Liseré de facettes sarcelle
+            // au bord, dégradé cyan qui blanchit vers le centre, étoile à quatre branches blanche qui respire,
+            // reflets en diagonale et éclats qui scintillent au hasard.
+            float dx = p.x - 7.5, dy = p.y - 7.5;
+            float ring = max(abs(dx), abs(dy));                                   // 0,5 (centre) à 4,5 (bord)
+            float pulse = 0.82 + 0.18 * sin(uTime * 2.2 + cell.x * 0.7 + cell.y * 1.3);
+            vec3 rim = vec3(0.07, 0.36, 0.42), mid = vec3(0.18, 0.7, 0.78), hot = vec3(0.55, 0.95, 0.98);
+            col = ring > 4.0 ? rim : mix(hot, mid, clamp((ring - 0.5) / 3.5, 0.0, 1.0));
+            detail = ring > 4.0 ? (mod(p.x + p.y, 2.0) == 0.0 ? 0.85 : 1.0) : mix(0.94, 1.06, grain);
+            bEmit = ring > 4.0 ? 0.12 : 0.22 + 0.18 * (1.0 - ring / 4.5);
+            bool arm = (abs(dx) < 1.0 && abs(dy) < 3.6) || (abs(dy) < 1.0 && abs(dx) < 3.6);
+            bool diag = abs(abs(dx) - abs(dy)) < 0.1 && ring < 2.1;
+            if (arm || diag) {
+              float k = 1.0 - (ring - 0.5) / 4.0;
+              col = mix(vec3(0.62, 0.98, 1.0), vec3(1.0, 1.0, 0.92), k);
+              detail = 1.0;
+              bEmit = (0.55 + 0.5 * k) * pulse;
+            }
+            if (ring < 1.0) { col = vec3(1.0, 0.98, 0.88); bEmit = 1.2 * pulse; }
+            // Reflet : une diagonale claire sur le cristal, et quelques éclats qui s'allument tour à tour.
+            if (ring > 1.0 && ring < 4.0 && abs(dx + dy - 3.0) < 0.6) detail *= 1.12;
+            if (ring > 1.0 && ring < 4.0 && hash21(texel + floor(uTime * 2.0) * 0.17 + vec2(bFace)) > 0.93) { col = vec3(1.0); detail = 1.0; bEmit = 1.2; }
           } else if (bPat == P_GLASS) {
             // Pixels restants du verre : cadre et reflets ; chants des vitres pleins.
             col = mix(col, vec3(1.0), 0.35);

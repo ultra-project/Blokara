@@ -1576,3 +1576,50 @@ export function witherSound(ctx, out, t, p = {}) {
   if (p.blue) sweepOsc(ctx, t, 'sine', 1600, 900, 0.4).connect(envAD(ctx, t, 0.01, 0.38, 0.08)).connect(out);
   return 0.45;
 }
+
+// --- Balise ------------------------------------------------------------------------------------------------------
+
+/**
+ * Allumage de la balise : un bourdon grave qui gonfle pendant l'éveil, arpège cristallin qui monte étage par
+ * étage, puis le jaillissement (souffle qui file vers le ciel et grand accord lumineux qui résonne).
+ */
+export function beaconActivateSound(ctx, out, t, p = {}) {
+  const lvl = p.level ?? 1;
+  sweepOsc(ctx, t, 'sawtooth', 55, 110, 1.2).connect(filter(ctx, 'lowpass', 500, 6)).connect(envASR(ctx, t, 0.9, 0.2, 0.2, 0.22)).connect(out);
+  sweepOsc(ctx, t, 'sine', 110, 220, 1.2).connect(envASR(ctx, t, 0.9, 0.2, 0.2, 0.2)).connect(out);
+  const notes = [392, 494, 587, 784, 988, 1175];
+  for (let i = 0; i < 2 + lvl; i++) ping(ctx, out, t + 0.15 + i * (0.85 / (2 + lvl)), notes[i % notes.length], 0.5, 0.14, 'triangle');
+  const s = t + 1.1;
+  noise(ctx, s, 1.0, 'white').connect(filter(ctx, 'bandpass', 1800, 0.8)).connect(envAD(ctx, s, 0.01, 0.9, 0.3)).connect(out);
+  sweepOsc(ctx, s, 'sine', 300, 2400, 0.8).connect(envAD(ctx, s, 0.01, 0.75, 0.12)).connect(out);
+  noise(ctx, s, 0.6, 'brown').connect(filter(ctx, 'lowpass', 220, 0.8)).connect(envAD(ctx, s, 0.005, 0.55, 0.7)).connect(out);
+  [262, 392, 523, 659, 784].forEach((f, i) => sweepOsc(ctx, s + 0.05 + i * 0.02, 'triangle', f * 0.99, f, 2.2).connect(envASR(ctx, s + 0.05 + i * 0.02, 0.04, 0.6, 1.5, 0.09)).connect(out));
+  return 3.4;
+}
+
+/** Extinction : l'accord descend et s'étouffe, crépitement de cubes qui retombent. */
+export function beaconDeactivateSound(ctx, out, t) {
+  [523, 392, 330].forEach((f, i) => sweepOsc(ctx, t + i * 0.05, 'triangle', f, f * 0.5, 0.9).connect(envAD(ctx, t + i * 0.05, 0.01, 0.85, 0.12)).connect(out));
+  sweepOsc(ctx, t, 'sawtooth', 110, 40, 0.9).connect(filter(ctx, 'lowpass', 400, 3)).connect(envAD(ctx, t, 0.02, 0.85, 0.2)).connect(out);
+  for (let i = 0; i < 8; i++) {
+    const s = t + 0.3 + i * 0.07 + Math.random() * 0.04;
+    ping(ctx, out, s, 1800 + Math.random() * 1600, 0.08, 0.05, 'square');
+  }
+  return 1.2;
+}
+
+/** Onde de la balise (toutes les 4 s) : un tintement de verre doux ; plus clair quand le joueur reçoit les pouvoirs. */
+export function beaconPulseSound(ctx, out, t, p = {}) {
+  const f = p.hit ? 1319 : 988;
+  ping(ctx, out, t, f, 0.9, p.hit ? 0.06 : 0.035, 'sine');
+  ping(ctx, out, t + 0.04, f * 1.5, 0.6, p.hit ? 0.03 : 0.015, 'sine');
+  return 1;
+}
+
+/** Nouveau pouvoir choisi : deux accords qui montent, éclat de cristal. */
+export function beaconPowerSound(ctx, out, t) {
+  [523, 659, 784].forEach((f) => ping(ctx, out, t, f, 0.6, 0.08, 'triangle'));
+  [659, 784, 1047].forEach((f) => ping(ctx, out, t + 0.14, f, 0.9, 0.08, 'triangle'));
+  noise(ctx, t + 0.14, 0.3, 'white').connect(filter(ctx, 'highpass', 5000, 0.7)).connect(envAD(ctx, t + 0.14, 0.002, 0.25, 0.12)).connect(out);
+  return 1.1;
+}

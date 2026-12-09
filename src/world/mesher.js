@@ -55,6 +55,7 @@ export const FACE_SPRITE_SWAY = 5;  // idem, agitée par le vent (plantes d'un b
 export const FACE_SPRITE_LOW = 6;   // moitié basse d'une plante haute
 export const FACE_SPRITE_HIGH = 7;  // moitié haute d'une plante haute
 const VARIANT = 64;                 // info.x = motif + VARIANT × variante
+export const BEACON_CORE_VARIANT = 40; // motif du verre : cœur d'étoile de la balise (TerrainMaterial.js)
 const GLOW_VARIANT = 7;             // face FACE_FLAME qui garde la couleur du sommet (voltite, TerrainMaterial.js)
 
 // --- Tables précalculées pour la boucle chaude -------------------------------------------------
@@ -528,6 +529,9 @@ function computeBoxes(def, conn) {
         : [B(7.25, 0, 7.25, 8.75, 13, 8.75), B(6.5, 13, 6.5, 9.5, 16, 9.5)], st.facing);
     case 'conduit':
       return [B(5, 5, 5, 11, 11, 11)];
+    // Balise : coque de verre, socle d'obsidienne, cœur d'étoile lumineux (styles lus par pushBeacon et les icônes).
+    case 'beacon':
+      return [B(0, 0, 0, 16, 16, 16, 'bglass'), B(2, 0.01, 2, 14, 3, 14, 'bobs'), B(3, 3, 3, 13, 13, 13, 'bcore')];
     // Mobilier (lot 3b). Décrits pour `facing = n` : la face avant (texte, image, objets) regarde −Z.
     case 'sign':
       return rotateAll(st.mur ? [B(0, 4, 14.5, 16, 12, 16)]
@@ -862,6 +866,16 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       }
       return;
     case 'chest': pushChest(t, def, x, y, z, tint); return;
+    case 'beacon': {
+      // Balise : le cœur (motif du verre, variante 40, opaque et lumineux) et le socle d'obsidienne d'abord,
+      // puis la coque de verre transparente.
+      for (const b of modelBoxes(def)) {
+        if (b[6] === 'bobs') pushBox(t, def, x, y, z, b, tint, { color: [0.1, 0.07, 0.14], pattern: PATTERN.obsidian, variant: 0 });
+        else if (b[6] === 'bcore') pushBox(t, def, x, y, z, b, tint, { color: [0.62, 0.95, 0.98], pattern: PATTERN.glass, variant: BEACON_CORE_VARIANT });
+        else pushBox(t, def, x, y, z, b, tint, { pattern: PATTERN.glass, variant: 0 });
+      }
+      return;
+    }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
     case 'stonecutter': case 'grindstone': case 'anvil': case 'lectern': case 'cauldron': case 'bell':
     case 'campfire': case 'candle': case 'rod': case 'conduit':
