@@ -2100,6 +2100,16 @@ export class ParticleSystem {
       }
       const furn = around.furnaceCount ?? 0, U = around.furnaces;
       for (let i = 0; i < furn; i++) this.furnaceTick(U[i * 5], U[i * 5 + 1], U[i * 5 + 2], U[i * 5 + 3], U[i * 5 + 4], dt);
+      // Conduits : des lucioles carrées bleu-vert et dorées naissent autour et plongent dans le cœur.
+      const cn = around.conduitCount ?? 0, C = around.conduits;
+      for (let i = 0; i < cn; i++) {
+        if (Math.random() > dt * 6) continue;
+        const a = Math.random() * Math.PI * 2, b = rnd(-0.8, 0.8), d = rnd(0.9, 1.6);
+        const ox = Math.cos(a) * Math.cos(b) * d, oy = Math.sin(b) * d, oz = Math.sin(a) * Math.cos(b) * d;
+        const life = rnd(0.9, 1.4), gold = Math.random() < 0.3;
+        this.pool.spawn(C[i * 3] + ox, C[i * 3 + 1] + oy, C[i * 3 + 2] + oz, -ox / life, -oy / life, -oz / life, life, rnd(0.03, 0.055),
+          gold ? 1 : 0.35, gold ? 0.85 : 0.95, gold ? 0.4 : 0.9, 1, SHAPE.GLOW, 0, 0, FLAG.FADE | FLAG.SHRINK);
+      }
     }
     if (headInWater) {
       this.acc.bubbles += dt * 7;
