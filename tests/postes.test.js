@@ -1,4 +1,5 @@
 // Postes de travail en 3D (stationModels.js) et leurs animations (render/stationAnimations.js).
+import { stationOf } from '../src/gameplay/stations.js';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import '../src/gameplay/index.js';
@@ -36,12 +37,13 @@ test('les postes ne sont plus des blocs pleins : modèle orienté, boîtes dans 
   }
 });
 
-test('clic droit sur cartographie, archerie, métier : le poste s\'anime', () => {
+test('clic droit sur cartographie, archerie : le poste s\'anime (le métier à tisser a son écran)', () => {
   const seen = [];
   const off = events.on('station:play', (e) => seen.push(e.num));
-  for (const key of ['table_cartographie', 'table_archerie', 'metier_a_tisser']) assert.equal(useBlock({ x: 0, y: 0, z: 0, num: num(key), world: {} }), true);
+  for (const key of ['table_cartographie', 'table_archerie']) assert.equal(useBlock({ x: 0, y: 0, z: 0, num: num(key), world: {} }), true);
   off();
-  assert.equal(seen.length, 3);
+  assert.equal(seen.length, 2);
+  assert.equal(stationOf(num('metier_a_tisser')), 'metier_a_tisser');
 });
 
 function stationWorld(n) {

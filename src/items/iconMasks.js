@@ -1,6 +1,44 @@
 // Masques 16×16 d'objets précis (papier, marteau de juge, armures, nourriture…), même légende que icons.js.
 // k = encre, b = ligne bleue, W = ombre du papier, y/Y = or, l/L = feuillage.
 export const MASKS_OBJETS = {
+  // Motif de bannière (silhouette de secours ; l'icône réelle est dessinée par patternIcons.js).
+  motif_banniere: [
+    '................',
+    '..ooooooooooo...',
+    '..oShhhhhhhhho..',
+    '..oShpphhpphho..',
+    '..oShppppppho...',
+    '..oShhppppphho..',
+    '..oShpphhpphho..',
+    '..oShhhhhhhhho..',
+    '..oShhpppphhho..',
+    '..oShpphhpphho..',
+    '..oShhpppphhho..',
+    '..oShhhhhhhhho..',
+    '..oShhhhhhhhho..',
+    '..ooooooooooooo.',
+    '................',
+    '................',
+  ],
+  // Gabarit d'ornement (silhouette de secours ; l'icône réelle est dessinée par patternIcons.js).
+  gabarit: [
+    '................',
+    '...oooooooooo...',
+    '..oHHHHHHHHHHo..',
+    '..oHhhhhhhhhDo..',
+    '..oHhpphhpphDo..',
+    '..oHhhpppphhDo..',
+    '..oHhhhpphhhDo..',
+    '..oHhpphhpphDo..',
+    '..oHhhpppphhDo..',
+    '..oHhhhpphhhDo..',
+    '..oHhpphhpphDo..',
+    '..oHhhhhhhhhDo..',
+    '..oHhhhhhhhhDo..',
+    '..oDDDDDDDDDDo..',
+    '...oooooooooo...',
+    '................',
+  ],
   // Élytres : deux étuis d'ailes de coléoptère, vert métallique (h), reflets violets (p).
   elytres: [
     '................',

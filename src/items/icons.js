@@ -1,5 +1,6 @@
 // Icônes d'objets générées par code (cahier des charges §11.5 : style original, aucune texture reprise).
 // Blocs : petit cube isométrique, boîtes isométriques (escaliers, dalles…) ou sprite plat (plantes, portes…). Objets : silhouettes pixel-art 16×16 colorées selon le matériau.
+import { drawBannerPatternIcon, drawTemplateIcon } from './patternIcons.js';
 import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
 import { modelBoxes, CONN, POLE, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
@@ -1926,6 +1927,10 @@ function drawIcon(ctx, key) {
   const item = getItem(key);
   if (item?.kind === 'block') {
     drawBlockIcon(ctx, BLOCK_DEFS[item.block]);
+  } else if (item?.bannerPattern) {
+    drawBannerPatternIcon(ctx, item.bannerPattern, item.icon?.color, item.icon?.spots);
+  } else if (item?.trimTemplate || item?.upgradeTemplate) {
+    drawTemplateIcon(ctx, item.trimTemplate ?? 'amelioration', item.icon?.color ?? '#555', item.icon?.spots ?? '#5fe0d8');
   } else if (item) {
     const shape = SHAPE_BY_KEY[key] ?? item.icon?.shape;
     drawMask(ctx, iconMask(key) ?? MASKS.lump, item.icon?.color ?? '#888888', shape === 'bucket', item.icon?.spots);

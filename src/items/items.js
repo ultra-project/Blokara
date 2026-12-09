@@ -33,3 +33,22 @@ export function itemKeyForBlock(num) {
   const d = BLOCK_DEFS[num];
   return d && ITEMS[d.key] ? d.key : null;
 }
+
+/**
+ * Champs propres à une pile, hors id, nombre, usure et enchantements : contenu d'une malle, livre,
+ * motifs d'une bannière (`banner`), ornement d'une armure (`trim`), carte (`map`)… null s'il n'y en a pas.
+ * Ce qui transporte une pile (ramassage, lâcher, écrans) doit les garder.
+ */
+export function stackExtra(s) {
+  if (!s) return null;
+  const { id: _i, count: _c, damage: _d, ench: _e, ...rest } = s;
+  for (const k of Object.keys(rest)) if (rest[k] === undefined || rest[k] === null) delete rest[k];
+  return Object.keys(rest).length ? rest : null;
+}
+
+/** Deux piles portent-elles les mêmes champs propres (et peuvent donc s'empiler) ? */
+export function sameExtra(a, b) {
+  const x = stackExtra(a), y = stackExtra(b);
+  if (!x && !y) return true;
+  return !!x && !!y && JSON.stringify(x) === JSON.stringify(y);
+}

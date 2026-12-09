@@ -54,13 +54,12 @@ import { Vehicle } from './Vehicle.js';
 import { MOB_INTERACTIONS, ENTITY_TICKERS, ENTITY_RENDERERS } from './hooks.js';
 
 /** Données propres d'une pile ramassée (contenu d'une boîte ou d'un sac, texte d'un livre). */
-const extraOf = (s) => (s.contents || s.book ? { ...(s.contents ? { contents: s.contents } : {}), ...(s.book ? { book: s.book } : {}) } : null);
 import { specialTick, teleportAway } from './specials.js';
 import { Effects } from './effects.js';
 import { PrimedDynamite, CHAIN_FUSE, DYNAMITE_FUSE } from './PrimedDynamite.js';
 import { buildBlockMesh } from '../player/heldItem.js';
 import { events } from '../events.js';
-import { getItem, maxStack } from '../items/items.js';
+import { getItem, maxStack, stackExtra } from '../items/items.js';
 import { blockDrops } from '../gameplay/crafting.js';
 import { blockBroken } from '../world/behaviors.js';
 import { BLOCK, BLOCK_DEFS } from '../world/blocks.js';
@@ -1412,7 +1411,7 @@ export class EntityManager {
       if (Math.abs(p.x - q.x) > hw || Math.abs(p.z - q.z) > hw) continue;
       if (p.y < q.y - 0.5 || p.y > q.y + (pl.height ?? 1.8) + 0.5) continue;
       const had = it.stack.count;
-      const left = pl.inventory.add(it.stack.id, had, it.stack.damage ?? 0, it.stack.ench, extraOf(it.stack));
+      const left = pl.inventory.add(it.stack.id, had, it.stack.damage ?? 0, it.stack.ench, stackExtra(it.stack));
       if (left < had) events.emit('item:pickup', { id: it.stack.id, count: had - Math.max(0, left) });
       if (left <= 0) it.removed = true;
       else if (left < had) it.stack.count = left;

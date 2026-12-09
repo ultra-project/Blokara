@@ -107,7 +107,8 @@ test('meule, enclume, table de forge', () => {
   assert.ok(e && !e.stack.ench && e.xp > 0);
   const a = anvilResult([{ id: 'pioche_fer', count: 1, damage: 200 }, { id: 'lingot_fer', count: 5 }]);
   assert.ok(a && (a.stack.damage ?? 0) === 0 && a.use <= 5 && a.cost > 0);
-  assert.equal(smithingResult([{ id: 'pioche_diamant', count: 1 }, { id: 'eclat_equitine', count: 1 }])?.stack.id, 'pioche_equitine');
+  assert.equal(smithingResult([{ id: 'gabarit_equitine', count: 1 }, { id: 'pioche_diamant', count: 1 }, { id: 'eclat_equitine', count: 1 }])?.stack.id, 'pioche_equitine');
+  assert.equal(smithingResult([null, { id: 'pioche_diamant', count: 1 }, { id: 'eclat_equitine', count: 1 }]), null);
   assert.equal(stationOf(BLOCK_BY_KEY.meule), 'meule');
   assert.equal(stationOf(BLOCK_BY_KEY.enclume_ebrechee), 'enclume_ebrechee');
   assert.equal(ANVIL_WEAR.enclume, 'enclume_ebrechee');

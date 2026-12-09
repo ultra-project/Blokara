@@ -36,6 +36,7 @@ const CONTAINER_KEYS = {
 for (const d of BLOCK_DEFS) {
   if (['sign', 'hanging_sign', 'frame', 'shelf', 'painting'].includes(d?.model)) CONTAINER_KEYS[d.key] = 'coffre';
   if (d?.model === 'shellbox') CONTAINER_KEYS[d.key] = 'coffre'; // boîtes à clapet : 27 cases, gardées une fois cassées
+  if (d?.model === 'banner') CONTAINER_KEYS[d.key] = 'banniere'; // couches de motifs (src/render/bannerCloth.js), sans écran
 }
 for (const k of ['coffre_cuivre', 'coffre_cuivre_terni', 'coffre_cuivre_vert_de_gris', 'coffre_cuivre_patine']) CONTAINER_KEYS[k] = CONTAINER_KEYS[`${k}_cire`] = 'coffre';
 /** Nombre de cases des blocs de type « coffre » (27 par défaut). */
@@ -91,6 +92,7 @@ export class BlockEntities {
         : type === 'alambic' ? newBrewingStand()
         : type === 'balise' ? { type, slots: [], level: 0, primary: null, secondary: null }
         : type === 'mannequin' ? { type, slots: [null, null, null, null], yaw: 0, pose: 0 }
+        : type === 'banniere' ? { type, slots: [], banner: [] }
         : { type, slots: [null, null, null], burn: 0, burnMax: 0, cook: 0 };
       this.map.set(k, be);
       if (!opts.placed) this.onCreate?.(be, x, y, z);
