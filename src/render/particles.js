@@ -332,23 +332,172 @@ export class ParticleSystem {
     }
   }
 
-  /** Explosion : boule de fumée, éclair clair et gerbe d'étincelles. */
-  explosion(x, y, z, power = 4) {
-    const r = Math.min(4, 0.6 + power * 0.35);
-    const n = Math.min(90, Math.round(18 + power * 9));
+  /** Coup de pinceau : la poussière du bloc s'envole de la face brossée, en petits carrés. */
+  brushDust(x, y, z, num, nx, ny, nz, count = 10) {
+    const light = this.lightAt(x + 0.5 + nx * 0.7, y + 0.5 + ny * 0.7, z + 0.5 + nz * 0.7);
+    for (let i = 0; i < count; i++) {
+      const jx = nx ? 0 : rnd(-0.45, 0.45), jy = ny ? 0 : rnd(-0.45, 0.45), jz = nz ? 0 : rnd(-0.45, 0.45);
+      this.chip(num, x + 0.5 + nx * 0.52 + jx, y + 0.5 + ny * 0.52 + jy, z + 0.5 + nz * 0.52 + jz,
+        nx * rnd(0.6, 1.8) + rnd(-0.8, 0.8), ny * rnd(0.6, 1.6) + rnd(0.4, 1.6), nz * rnd(0.6, 1.8) + rnd(-0.8, 0.8),
+        light, rnd(0.04, 0.08), rnd(0.35, 0.7));
+    }
+  }
+
+  /** Trésor dégagé : éclat doré en étoile, puis une pluie de paillettes carrées qui retombent. */
+  archeoFound(x, y, z) {
+    for (let i = 0; i < 28; i++) {
+      const a = (i / 28) * Math.PI * 2, s = rnd(1.4, 2.6);
+      this.pool.spawn(x, y, z, Math.cos(a) * s, rnd(-0.4, 0.6), Math.sin(a) * s, rnd(0.5, 0.8), rnd(0.06, 0.1),
+        1, rnd(0.78, 0.92), 0.3, 1, SHAPE.GLOW, 0, 2.2, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 24; i++) {
+      this.pool.spawn(x + rnd(-0.3, 0.3), y + rnd(0.2, 0.5), z + rnd(-0.3, 0.3), rnd(-1.2, 1.2), rnd(2.5, 4.5), rnd(-1.2, 1.2),
+        rnd(0.8, 1.4), rnd(0.05, 0.08), 1, rnd(0.82, 0.95), rnd(0.35, 0.6), 1, SHAPE.SQUARE, 9, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+  }
+
+  /**
+   * Talisman de survie : une gerbe d'émeraude et d'or jaillit du joueur, deux spirales de carrés
+   * lumineux montent autour de lui, puis une couronne d'éclats retombe lentement.
+   */
+  talisman(x, y, z) {
+    const mid = y + 1;
+    for (let i = 0; i < 90; i++) {
+      const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u), s = rnd(2, 7);
+      const gold = i % 3 === 0;
+      this.pool.spawn(x, mid, z, h * Math.cos(a) * s, u * s + 1.5, h * Math.sin(a) * s, rnd(0.9, 1.8), rnd(0.08, 0.16),
+        gold ? 1 : 0.25, gold ? 0.84 : 0.95, gold ? 0.25 : 0.4, 1, i % 4 === 0 ? SHAPE.GLOW : SHAPE.SQUARE, 3, 1.6, FLAG.FADE | FLAG.SHRINK);
+    }
+    const helix = (step) => {
+      for (let k = 0; k < 2; k++) {
+        const a = step * 0.55 + k * Math.PI, r = 1.1 - step * 0.02, yy = y + step * 0.11;
+        this.pool.spawn(x + Math.cos(a) * r, yy, z + Math.sin(a) * r, -Math.sin(a) * 0.6, 0.9, Math.cos(a) * 0.6, rnd(0.9, 1.3), 0.12,
+          k ? 1 : 0.3, k ? 0.86 : 1, k ? 0.3 : 0.45, 1, SHAPE.GLOW, 0, 0.5, FLAG.FADE | FLAG.SHRINK);
+      }
+    };
+    for (let step = 0; step < 32; step++) setTimeout(() => helix(step), step * 28);
+    setTimeout(() => {
+      for (let i = 0; i < 40; i++) {
+        const a = (i / 40) * Math.PI * 2;
+        this.pool.spawn(x + Math.cos(a) * 1.4, y + 3.6, z + Math.sin(a) * 1.4, Math.cos(a) * 0.4, rnd(-0.6, -0.2), Math.sin(a) * 0.4,
+          rnd(1.4, 2.2), rnd(0.07, 0.11), 1, rnd(0.8, 0.95), 0.35, 1, SHAPE.SQUARE, 0.8, 0.8, FLAG.FADE);
+      }
+    }, 900);
+  }
+
+  /** Corne d'appel : trois ondes de carrés pâles s'élargissent autour du joueur, au ras du sol. */
+  hornWave(x, y, z) {
+    for (let w = 0; w < 3; w++) {
+      setTimeout(() => {
+        for (let i = 0; i < 36; i++) {
+          const a = (i / 36) * Math.PI * 2, s = 6 + w * 1.5;
+          this.pool.spawn(x + Math.cos(a) * 0.6, y + 0.15 + w * 0.5, z + Math.sin(a) * 0.6, Math.cos(a) * s, 0.2, Math.sin(a) * s,
+            rnd(0.7, 0.9), 0.1, 0.95, 0.92, 0.8, 0.8, SHAPE.SQUARE, 0, 1.2, FLAG.FADE);
+        }
+      }, w * 220);
+    }
+  }
+
+  /** Mise à feu (briquet, charge ardente) : gerbe d'étincelles et petite bouffée de fumée. */
+  ignite(x, y, z) {
+    for (let i = 0; i < 14; i++) this.spark(x + 0.5, y + 1, z + 0.5, rnd(-2, 2), rnd(1, 3.5), rnd(-2, 2), rnd(0.3, 0.6), rnd(0.05, 0.09), 8);
+    for (let i = 0; i < 3; i++) this.smoke(x + 0.5 + rnd(-0.2, 0.2), y + 1.1, z + 0.5 + rnd(-0.2, 0.2), 0.35, 0.14, 0.9);
+  }
+
+  /**
+   * Potion qui éclate : éclats de verre blanc, puis un dôme de carrés de la couleur de la potion qui
+   * s'ouvre en corolle et retombe ; une persistante laisse en plus une nappe au sol.
+   */
+  potionSplash(x, y, z, color, lingering = false) {
+    const r = ((color >> 16) & 255) / 255, g = ((color >> 8) & 255) / 255, b = (color & 255) / 255;
+    for (let i = 0; i < 14; i++) {
+      this.pool.spawn(x, y, z, rnd(-3, 3), rnd(1.5, 4.5), rnd(-3, 3), rnd(0.4, 0.8), rnd(0.03, 0.06),
+        0.92, 0.97, 1, 0.9, SHAPE.SQUARE, GRAVITY, 0.3, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 110; i++) {
+      const a = (i / 110) * Math.PI * 2 + rnd(-0.05, 0.05), up = rnd(0.25, 1);
+      const s = rnd(2.5, 4.5);
+      const k = rnd(0.85, 1.2);
+      this.pool.spawn(x, y + 0.1, z, Math.cos(a) * s * (1.1 - up * 0.5), up * 4.5, Math.sin(a) * s * (1.1 - up * 0.5),
+        rnd(0.8, 1.3), rnd(0.14, 0.24), Math.min(1, r * k), Math.min(1, g * k), Math.min(1, b * k), 0.95,
+        i % 5 === 0 ? SHAPE.GLOW : SHAPE.SQUARE, 6, 1.4, FLAG.FADE | FLAG.SHRINK);
+    }
+    if (lingering) for (let i = 0; i < 60; i++) this.potionCloud(x, Math.floor(y) + 0.05, z, 2.6, color, 1);
+  }
+
+  /** Nuage de potion persistante : carrés colorés qui montent doucement au-dessus du disque. */
+  potionCloud(x, y, z, radius, color, count = 3) {
+    const r = ((color >> 16) & 255) / 255, g = ((color >> 8) & 255) / 255, b = (color & 255) / 255;
+    for (let i = 0; i < count; i++) {
+      const a = Math.random() * Math.PI * 2, d = radius * Math.sqrt(Math.random());
+      const k = rnd(0.8, 1.15);
+      this.pool.spawn(x + Math.cos(a) * d, y + rnd(0, 0.2), z + Math.sin(a) * d, rnd(-0.1, 0.1), rnd(0.25, 0.7), rnd(-0.1, 0.1),
+        rnd(0.9, 1.6), rnd(0.14, 0.24), Math.min(1, r * k), Math.min(1, g * k), Math.min(1, b * k), 0.85,
+        Math.random() < 0.2 ? SHAPE.GLOW : SHAPE.SQUARE, -0.15, 0.6, FLAG.FADE, 0.4);
+    }
+  }
+
+  /** Traînée de la fusée : étincelles chaudes qui tombent et un peu de fumée claire. */
+  rocketTrail(x, y, z) {
+    for (let i = 0; i < 3; i++) this.spark(x + rnd(-0.05, 0.05), y, z + rnd(-0.05, 0.05), rnd(-0.6, 0.6), rnd(-2.5, -0.5), rnd(-0.6, 0.6), rnd(0.4, 0.8), rnd(0.1, 0.16), 6);
+    if (Math.random() < 0.35) this.smoke(x, y - 0.1, z, 0.75, 0.12, 0.9, 0.05);
+  }
+
+  /**
+   * Gerbe de feu d'artifice : des centaines de carrés lumineux partent selon la forme tirée (sphère,
+   * anneau, étoile à cinq branches, saule qui retombe), puis crépitent en petits éclairs blancs.
+   */
+  fireworkBurst(x, y, z, palette, shape = 'sphere') {
+    const n = 240;
+    const col = (i) => palette[i % palette.length];
     for (let i = 0; i < n; i++) {
-      // Direction uniforme sur la sphère.
+      let dx, dy, dz;
+      if (shape === 'anneau') {
+        const a = (i / n) * Math.PI * 2;
+        dx = Math.cos(a); dy = rnd(-0.08, 0.08); dz = Math.sin(a);
+      } else if (shape === 'etoile') {
+        const a = (i / n) * Math.PI * 2, arm = Math.abs(Math.cos(a * 2.5));
+        const len = 0.45 + 0.55 * arm ** 3;
+        dx = Math.cos(a) * len; dy = Math.sin(a) * len; dz = rnd(-0.1, 0.1);
+      } else {
+        const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u);
+        dx = h * Math.cos(a); dy = u; dz = h * Math.sin(a);
+      }
+      const willow = shape === 'saule';
+      const s = willow ? rnd(5, 7) : rnd(8.5, 10.5);
+      const [r, g, b] = col(i);
+      this.pool.spawn(x, y, z, dx * s, dy * s, dz * s, willow ? rnd(2.2, 3) : rnd(1.3, 2), rnd(0.3, 0.46),
+        r, g, b, 1, i % 4 === 0 ? SHAPE.SQUARE : SHAPE.GLOW, willow ? 3.5 : 1.6, willow ? 1.2 : 2.6, FLAG.FADE | FLAG.SHRINK);
+    }
+    // Éclair central.
+    for (let i = 0; i < 8; i++) this.pool.spawn(x, y, z, 0, 0, 0, 0.22, 3.2 - i * 0.3, 1, 1, 0.9, 0.55, SHAPE.GLOW, 0, 0, FLAG.FADE);
+    // Crépitement : petits éclairs blancs disséminés là où la gerbe est passée.
+    setTimeout(() => {
+      for (let i = 0; i < 46; i++) {
+        const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u), d = rnd(4, 9);
+        this.pool.spawn(x + h * Math.cos(a) * d, y + u * d - 1.2, z + h * Math.sin(a) * d, 0, -0.6, 0, rnd(0.12, 0.3), rnd(0.25, 0.4),
+          1, 1, 0.95, 1, SHAPE.GLOW, 0, 0, FLAG.FADE);
+      }
+    }, 650);
+  }
+
+  /**
+   * Explosion : poussière et gravats carrés qui retombent (le gros de l'effet, boule de feu en
+   * cubes, ondes de choc et champignon, est dans render/explosionFX.js).
+   */
+  explosion(x, y, z, power = 4) {
+    const n = Math.min(70, Math.round(12 + power * 7));
+    for (let i = 0; i < n; i++) {
       const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u);
-      const dx = h * Math.cos(a), dy = u, dz = h * Math.sin(a);
-      const d = r * Math.cbrt(Math.random()) * 0.6;
-      const shade = i % 5 === 0 ? rnd(0.75, 1) : rnd(0.12, 0.42); // quelques volutes claires dans la fumée sombre
-      this.pool.spawn(x + dx * d, y + dy * d, z + dz * d, dx * rnd(0.6, 2.4), dy * rnd(0.6, 2.4) + 0.5, dz * rnd(0.6, 2.4),
-        rnd(1.0, 2.2), rnd(0.5, 1.0) * (0.6 + r * 0.25), shade, shade, shade * 0.98, 0.6, SHAPE.SOFT, -0.5, 1.4, FLAG.FADE, 1.2);
+      const s = rnd(3, 9), shade = rnd(0.18, 0.4);
+      this.pool.spawn(x, y, z, h * Math.cos(a) * s, Math.abs(u) * s + 2, h * Math.sin(a) * s,
+        rnd(0.8, 1.6), rnd(0.07, 0.16), shade, shade * 0.95, shade * 0.9, 1, SHAPE.SQUARE, GRAVITY, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
     }
     for (let i = 0; i < n * 0.5; i++) {
       const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u);
-      const s = rnd(4, 11);
-      this.spark(x, y, z, h * Math.cos(a) * s, u * s + 2, h * Math.sin(a) * s, rnd(0.4, 0.9), rnd(0.1, 0.2), 12);
+      const s = rnd(5, 12);
+      this.pool.spawn(x, y, z, h * Math.cos(a) * s, u * s + 2, h * Math.sin(a) * s, rnd(0.4, 0.9), rnd(0.06, 0.12),
+        1.0, rnd(0.45, 0.75), 0.15, 1, SHAPE.SQUARE, 12, 0.5, FLAG.FADE | FLAG.SHRINK);
     }
   }
 
@@ -439,6 +588,7 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
   let burstFrame = -1;
   const off = [
     events.on('block:break', (e) => {
+      if (e.by === 'ignite') return; // dynamite qui devient entité : elle ne se brise pas
       if (e.by === 'player' || e.by === undefined) { particles.blockBreak(e.x, e.y, e.z, e.num); return; }
       // Explosion, physique… : beaucoup de blocs d'un coup, donc peu d'éclats chacun et un plafond par image.
       if (burstFrame !== particles.frame) { burstFrame = particles.frame; burst = 0; }
@@ -467,6 +617,15 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('mob:hurt', (e) => particles.mobHurt(e.x, e.y + mobMid(e), e.z)),
     events.on('mob:death', (e) => particles.mobDeath(e.x, e.y + mobMid(e), e.z)),
     events.on('mob:breed', (e) => particles.hearts(e.x, e.y + mobMid(e) * 2 + 0.2, e.z)),
+    events.on('archeo:brush', (e) => particles.brushDust(e.x, e.y, e.z, e.num, e.nx, e.ny, e.nz)),
+    events.on('archeo:found', (e) => particles.archeoFound(e.x, e.y, e.z)),
+    events.on('talisman:use', (e) => particles.talisman(e.x, e.y, e.z)),
+    events.on('horn:blow', (e) => particles.hornWave(e.x, e.y, e.z)),
+    events.on('potion:splash', (e) => particles.potionSplash(e.x, e.y, e.z, e.color, e.lingering)),
+    events.on('potion:cloud', (e) => particles.potionCloud(e.x, e.y, e.z, e.radius, e.color)),
+    events.on('firework:trail', (e) => particles.rocketTrail(e.x, e.y, e.z)),
+    events.on('firework:burst', (e) => particles.fireworkBurst(e.x, e.y, e.z, e.palette, e.shape)),
+    events.on('fire:charge', (e) => { if (Number.isFinite(e.x)) particles.ignite(e.x, e.y, e.z); }),
   ];
   return () => off.forEach((fn) => fn());
 }

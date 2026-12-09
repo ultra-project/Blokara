@@ -519,6 +519,16 @@ registerScheduledTick('bloc_musique', ({ world, x, y, z, num }) => {
 export function ignite(world, x, y, z, fuse = FUSE_TICKS) {
   const num = world.getBlock(x, y, z);
   if (def(num)?.key !== 'dynamite' || def(num).state.lit) return false;
+  // En jeu, la dynamite allumée quitte la grille : c'est une entité qui tombe, glisse et se fait souffler.
+  const entities = globalThis.blokara?.entities;
+  if (entities?.primeDynamite && entities.world === world) {
+    if (!world.setBlock(x, y, z, AIR)) return false;
+    events.emit('block:break', { x, y, z, num, by: 'ignite', world }); // ni éclats ni bruit de casse
+    entities.primeDynamite(x, y, z, fuse);
+    events.emit('mob:fuse', { x: x + 0.5, y, z: z + 0.5, duration: fuse / 20 });
+    return true;
+  }
+  // Sans gestionnaire d'entités (tests de la simulation seule) : bloc allumé à mèche programmée.
   world.setBlock(x, y, z, withState(num, { lit: true }));
   forceSchedule(world, x, y, z, fuse);
   events.emit('mob:fuse', { x: x + 0.5, y, z: z + 0.5, duration: fuse / 20 });
@@ -732,15 +742,7 @@ events.on('block:break', (e) => {
       if (p && !p.creative && typeof p.spawnDrop === 'function') p.spawnDrop(bx + 0.5, by + 0.5, bz + 0.5, { id: def(b).key, count: 1 });
     }
   }
-  // Dynamite prise dans une explosion : elle part à son tour, après une courte mèche.
-  if (d.key === 'dynamite' && e.by === 'explosion') {
-    queueMicrotask(() => {
-      if (world.getBlock(e.x, e.y, e.z) !== AIR) return;
-      world.setBlock(e.x, e.y, e.z, withState(BLOCK.DYNAMITE, { lit: true }));
-      forceSchedule(world, e.x, e.y, e.z, 10 + Math.floor(Math.random() * 20));
-    });
-    return;
-  }
+  // Dynamite prise dans une explosion : c'est l'explosion qui l'allume en entité (EntityManager.explode).
   if (e.cause !== 'piston') wakeAround(world, e.x, e.y, e.z);
 });
 

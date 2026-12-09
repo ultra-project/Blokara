@@ -219,9 +219,9 @@ export class TitleScreen {
     }, this.tipEl.textContent ? 300 : 0);
   }
 
-  setProgress(p) {
+  setProgress(p, label = 'Génération') {
     this.progressBar.style.width = `${Math.round(p * 100)}%`;
-    this.playLabel.textContent = `Génération… ${Math.round(p * 100)} %`;
+    this.playLabel.textContent = `${label}… ${Math.round(p * 100)} %`;
   }
 
   setReady(label = 'Jouer') {

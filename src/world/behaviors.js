@@ -52,7 +52,10 @@ export function selectionBoxes(num) {
   if (c) return c;
   const d = BLOCK_DEFS[num];
   const shape = lookup(shapes, num);
-  c = !d || num === 0 || d.liquid ? NONE : shape?.selection ? shape.selection(num) : shape?.collision && d.solid ? shape.collision(num) : FULL;
+  // Sans forme de sélection propre : celle de collision, même pour un bloc qu'on traverse (cornichon de
+  // mer…), sinon on viserait un cube plein invisible autour d'un petit objet.
+  const coll = !shape?.selection && shape?.collision ? shape.collision(num) : null;
+  c = !d || num === 0 || d.liquid ? NONE : shape?.selection ? shape.selection(num) : coll?.length ? coll : FULL;
   selectionCache[num] = c;
   return c;
 }

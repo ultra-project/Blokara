@@ -56,7 +56,7 @@ export function itemCategory(key) {
   }
   if (it.kind === 'spawn_egg') return 'creatures';
   if (it.kind === 'food') return 'nourriture';
-  if (it.kind === 'bucket') return 'fonctionnels';
+  if (it.kind === 'bucket' || it.kind === 'disc') return 'fonctionnels';
   if (it.kind === 'armor' || /^(casque|plastron|jambieres|bottes)_/.test(key)) return 'combat';
   if (it.kind === 'shield') return 'combat';
   if (it.kind === 'gadget' || it.kind === 'vehicle') return 'outils';
@@ -67,9 +67,22 @@ export function itemCategory(key) {
   return 'materiaux';
 }
 
+// Catégories calculées une fois pour toutes (recalculées si des objets s'ajoutent) : la palette
+// Créatif les demande toutes à chaque ouverture.
+let byCat = null, byCatSize = -1;
 export function itemsInCategory(cat) {
-  if (cat === 'tout') return Object.keys(ITEMS);
-  return Object.keys(ITEMS).filter((k) => itemCategory(k) === cat);
+  const keys = Object.keys(ITEMS);
+  if (cat === 'tout') return keys;
+  if (byCatSize !== keys.length) {
+    byCat = new Map();
+    byCatSize = keys.length;
+    for (const k of keys) {
+      const c = itemCategory(k);
+      if (!byCat.has(c)) byCat.set(c, []);
+      byCat.get(c).push(k);
+    }
+  }
+  return [...(byCat.get(cat) ?? [])];
 }
 
 /** Texte sans accents ni majuscules, pour une recherche tolérante. */

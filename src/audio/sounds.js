@@ -1,7 +1,7 @@
 // Branchement des bruitages sur le bus d'événements (src/events.js) : chaque événement du jeu
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
-import { blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
+import { glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
   clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
@@ -31,6 +31,7 @@ export function bindSoundEvents(events, engine, materials) {
   const off = [
     // Blocs.
     events.on('block:break', (e) => {
+      if (e.by === 'ignite') return; // dynamite allumée : la mèche a son propre son
       const byPlayer = e.by === 'player' || e.by === undefined;
       block('block:break', 'break', e, byPlayer ? P.high : P.low, byPlayer ? 1 : 0.7);
     }),
@@ -93,6 +94,13 @@ export function bindSoundEvents(events, engine, materials) {
     })),
 
     // Explosion : s'entend de loin.
+    events.on('archeo:brush', (e) => engine.play('archeo:brush', brushSound, null, { category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.normal })),
+    events.on('archeo:found', (e) => engine.play('archeo:found', treasureSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('talisman:use', () => engine.play('talisman:use', talismanSound, null, { category: 'joueur', priority: P.vital, burst: ONCE })),
+    events.on('potion:splash', (e) => engine.play('potion:splash', glassSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('firework:launch-sound', (e) => engine.play('firework:launch', rocketSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('firework:burst', (e) => engine.play('firework:burst', fireworkSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.high, maxDistance: 120 })),
+    events.on('horn:blow', (e) => engine.play('horn:blow', hornSound, null, { category: 'joueur', x: e.x, y: e.y + 1.5, z: e.z, priority: P.vital, maxDistance: 96 })),
     events.on('explosion', (e) => engine.play('explosion', explosionSound, { power: e.power ?? 4 }, {
       category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.vital, maxDistance: 16 + (e.power ?? 4) * 12, burst: EXPLOSION_BURST,
     })),

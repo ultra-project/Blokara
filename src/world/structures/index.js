@@ -19,6 +19,7 @@ export const LOOT_TABLES = {
   village: {
     rolls: [3, 7],
     entries: [
+      { item: 'disque_horizon', count: [1, 1], weight: 1 },
       { item: 'pain', count: [1, 4], weight: 15 }, { item: 'pomme', count: [1, 5], weight: 15 },
       { item: 'ble', count: [2, 8], weight: 10 }, { item: 'graines_ble', count: [2, 6], weight: 10 },
       { item: 'carotte', count: [1, 4], weight: 8 }, { item: 'pomme_de_terre', count: [1, 4], weight: 8 },
@@ -30,6 +31,8 @@ export const LOOT_TABLES = {
   mine: {
     rolls: [3, 6],
     entries: [
+      { item: 'disque_meandres', count: [1, 1], weight: 1 },
+      { item: 'fragment_disque', count: [1, 3], weight: 3 },
       { item: 'pain', count: [1, 3], weight: 15 }, { item: 'charbon', count: [3, 8], weight: 10 },
       { item: 'lingot_fer', count: [1, 5], weight: 10 }, { item: 'lingot_or', count: [1, 3], weight: 5 },
       { item: 'poudre_voltite', count: [4, 9], weight: 5 }, { item: 'lapis', count: [4, 9], weight: 5 },
@@ -40,6 +43,7 @@ export const LOOT_TABLES = {
   carriere: {
     rolls: [3, 6],
     entries: [
+      { item: 'disque_vertige', count: [1, 1], weight: 1 },
       { item: 'pioche_pierre', count: [1, 1], weight: 10 }, { item: 'pioche_fer', count: [1, 1], weight: 3 },
       { item: 'pelle_pierre', count: [1, 1], weight: 6 }, { item: 'torche', count: [4, 16], weight: 14 },
       { item: 'charbon', count: [2, 8], weight: 12 }, { item: 'fer_brut', count: [1, 5], weight: 10 },
@@ -50,6 +54,7 @@ export const LOOT_TABLES = {
   temple: {
     rolls: [4, 8],
     entries: [
+      { item: 'disque_pollen', count: [1, 1], weight: 1 },
       { item: 'riz', count: [2, 6], weight: 12 }, { item: 'grains_riz', count: [2, 6], weight: 12 },
       { item: 'bol_riz', count: [1, 2], weight: 8 }, { item: 'papier', count: [2, 8], weight: 10 },
       { item: 'lanterne_papier', count: [1, 3], weight: 8 }, { item: 'bambou', count: [2, 8], weight: 10 },
@@ -61,6 +66,7 @@ export const LOOT_TABLES = {
   pyramide: {
     rolls: [3, 6],
     entries: [
+      { item: 'disque_dune', count: [1, 1], weight: 1 },
       { item: 'os', count: [2, 7], weight: 15 }, { item: 'chair_putrefiee', count: [2, 7], weight: 15 },
       { item: 'pepite_or', count: [3, 12], weight: 14 }, { item: 'lingot_or', count: [1, 4], weight: 10 },
       { item: 'lingot_fer', count: [1, 4], weight: 8 }, { item: 'emeraude', count: [1, 3], weight: 6 },
@@ -71,6 +77,9 @@ export const LOOT_TABLES = {
   pyramide_crypte: {
     rolls: [4, 7],
     entries: [
+      { item: 'talisman_survie', count: [1, 1], weight: 2 },
+      { item: 'disque_eclipse', count: [1, 1], weight: 1 },
+      { item: 'disque_nebuleuse', count: [1, 1], weight: 1 },
       { item: 'lingot_or', count: [2, 6], weight: 15 }, { item: 'bloc_or', count: [1, 1], weight: 3 },
       { item: 'emeraude', count: [2, 5], weight: 10 }, { item: 'diamant', count: [1, 3], weight: 6 },
       { item: 'pomme_doree', count: [1, 1], weight: 5 }, { item: 'casque_or', count: [1, 1], weight: 3 },
@@ -81,6 +90,21 @@ export const LOOT_TABLES = {
   donjon: {
     rolls: [4, 8],
     entries: [
+      { item: 'talisman_survie', count: [1, 1], weight: 1 },
+      { item: 'disque_aube', count: [1, 1], weight: 1 },
+      { item: 'disque_braise', count: [1, 1], weight: 1 },
+      { item: 'disque_cascade', count: [1, 1], weight: 1 },
+      { item: 'disque_crepuscule', count: [1, 1], weight: 1 },
+      { item: 'disque_echo', count: [1, 1], weight: 1 },
+      { item: 'disque_ecume', count: [1, 1], weight: 1 },
+      { item: 'disque_givre', count: [1, 1], weight: 1 },
+      { item: 'disque_lucioles', count: [1, 1], weight: 1 },
+      { item: 'disque_marees', count: [1, 1], weight: 1 },
+      { item: 'disque_orage', count: [1, 1], weight: 1 },
+      { item: 'disque_rosee', count: [1, 1], weight: 1 },
+      { item: 'disque_sillage', count: [1, 1], weight: 1 },
+      { item: 'disque_zephyr', count: [1, 1], weight: 1 },
+      { item: 'fragment_disque', count: [1, 3], weight: 3 },
       { item: 'os', count: [1, 8], weight: 10 }, { item: 'chair_putrefiee', count: [1, 8], weight: 10 },
       { item: 'ficelle', count: [1, 8], weight: 10 }, { item: 'pain', count: [1, 1], weight: 15 },
       { item: 'ble', count: [1, 4], weight: 10 }, { item: 'lingot_fer', count: [1, 4], weight: 10 },

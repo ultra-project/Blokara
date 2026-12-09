@@ -45,6 +45,9 @@ export function itemName(id) {
 
 const same = (a, b) => a && b && a.id === b.id && !a.damage && !b.damage && !a.ench && !b.ench;
 
+/** Signature du contenu d'une case (sert à ne réécrire que les cases qui changent). */
+const stackSig = (s) => (s ? `${s.id}|${s.count}|${s.damage ?? 0}|${s.ench ? JSON.stringify(s.ench) : ''}` : '-');
+
 /** Contenu HTML d'une case (icône, quantité, barre d'usure). */
 export function slotInner(stack) {
   if (!stack) return '';
@@ -80,6 +83,7 @@ export class InventoryScreen {
     this.root.addEventListener('contextmenu', (e) => e.preventDefault());
     this.root.addEventListener('mouseleave', () => this.preview?.hide());
     this.root.addEventListener('mouseover', (e) => {
+      if (this.loading) return;
       const el = e.target.closest('[data-ref]');
       const ref = el ? this.refs[Number(el.dataset.ref)] : null;
       if (ref) this.paintOver(Number(el.dataset.ref), e);
@@ -91,7 +95,7 @@ export class InventoryScreen {
     });
     window.addEventListener('mouseup', (e) => { if (e.button === 2) this.paint = null; });
     window.addEventListener('blur', () => { this.paint = null; });
-    window.addEventListener('resize', () => { if (this.isOpen) { this.fit(); this.placeBook(); } });
+    window.addEventListener('resize', () => { if (this.isOpen && !this.loading) { this.fit(); this.placeBook(); } });
     document.addEventListener('mousemove', (e) => {
       this.cursorEl.style.left = `${e.clientX}px`;
       this.cursorEl.style.top = `${e.clientY}px`;
@@ -108,14 +112,59 @@ export class InventoryScreen {
     // Table d'enchantement : ses deux cases (objet, lapis ou livre) sont rendues à la fermeture comme la grille.
     this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : kind === 'enchantement' ? 2 : STATIONS[kind]?.slots ?? 0).fill(null);
     if (kind === 'enchantement' && be) this.shelves = countBookshelves(this.player.world, be.x, be.y, be.z);
-    this.build();
+    // Icônes et aperçu 3D pas encore prêts : écran de chargement plutôt qu'un gel du navigateur.
+    if (this.prep && !this.prep.finished) this.showLoader();
+    else this.build();
     this.root.classList.remove('hidden');
     this.root.classList.add('still'); // les reconstructions suivantes (onglets, recherche) ne rejouent pas l'animation d'ouverture
     document.exitPointerLock();
   }
 
+  /**
+   * Chargement : une mosaïque de 5×5 cubes qui se posent un à un en spirale à mesure que la
+   * préparation avance, avec un cube qui rebondit au-dessus. La préparation avance plus vite tant
+   * que cet écran est ouvert (update), puis l'inventaire s'affiche de lui-même.
+   */
+  showLoader() {
+    this.loading = true;
+    this.loaderShown = -1;
+    const N = 5, order = [];
+    // Spirale depuis le bord : ordre de pose des cubes.
+    let x0 = 0, y0 = 0, x1 = N - 1, y1 = N - 1;
+    while (x0 <= x1 && y0 <= y1) {
+      for (let x = x0; x <= x1; x++) order.push([x, y0]);
+      for (let y = y0 + 1; y <= y1; y++) order.push([x1, y]);
+      if (y0 < y1) for (let x = x1 - 1; x >= x0; x--) order.push([x, y1]);
+      if (x0 < x1) for (let y = y1 - 1; y > y0; y--) order.push([x0, y]);
+      x0++; y0++; x1--; y1--;
+    }
+    const hues = ['#1f5fd1', '#18a57b', '#f5a524', '#e5484d', '#7b5cf0'];
+    const cells = order.map(([x, y], i) => `<i class="lc" style="grid-area:${y + 1}/${x + 1};--c:${hues[(x + y) % hues.length]};--d:${(i % 5) * 0.06}s"></i>`).join('');
+    this.root.className = 'modal';
+    this.root.innerHTML = `<div class="frame panel inv-loader">
+      <header class="panel-head"><span class="panel-icon">${icon(SCREEN_ICONS[this.kind] ?? 'cube')}</span><h1>${this.kind === 'creatif' ? 'Créatif' : 'Inventaire'}</h1>
+        <button class="close-btn" data-close aria-label="Fermer">${icon('close')}</button></header>
+      <section class="panel-body"><div class="loader-stage">
+        <div class="loader-hop"><i></i></div>
+        <div class="loader-grid">${cells}</div>
+        <p class="loader-label">Préparation des objets… <b>0 %</b></p>
+      </div></section></div>`;
+    this.loaderCells = [...this.root.querySelectorAll('.loader-grid .lc')];
+    this.loaderLabel = this.root.querySelector('.loader-label b');
+    this.updateLoader();
+  }
+
+  updateLoader() {
+    const p = this.prep.progress;
+    const n = Math.round(p * this.loaderCells.length);
+    for (let i = Math.max(0, this.loaderShown); i < n; i++) this.loaderCells[i].classList.add('on');
+    this.loaderShown = n;
+    this.loaderLabel.textContent = `${Math.round(p * 100)} %`;
+  }
+
   close() {
     if (!this.isOpen) return;
+    this.loading = false;
     // Les objets de la grille de fabrication et la pile tenue reviennent dans l'inventaire.
     for (const s of [...this.craft, this.cursor]) {
       if (!s) continue;
@@ -181,6 +230,7 @@ export class InventoryScreen {
   }
 
   build() {
+    if (this.loading) return; // l'inventaire s'affichera à la fin du chargement
     const k = this.kind;
     this.refs = [];
     const add = (ref) => { this.refs.push(ref); return this.refs.length - 1; };
@@ -300,7 +350,12 @@ export class InventoryScreen {
     const match = (id) => !q || normalize(itemName(id)).includes(q) || id.includes(q.replace(/ /g, '_'));
     let keys = tab === 'favoris' ? favs.filter((id) => ITEMS[id]) : itemsInCategory(tab);
     if (q) keys = Object.keys(ITEMS).filter(match); // la recherche porte sur tous les objets
-    const pick = (id) => slot({ group: 'creative', id, get: () => ({ id, count: 1 }), set: () => {}, accepts: () => false }, id === this.creativeSel ? 'sel' : '');
+    // Cases de la palette : icône posée directement (chargée seulement quand elle devient visible).
+    const pick = (id) => {
+      const stack = { id, count: 1 };
+      const ref = add({ group: 'creative', id, get: () => stack, set: () => {}, accepts: () => false });
+      return `<div class="slot${id === this.creativeSel ? ' sel' : ''}" data-ref="${ref}" data-sig="${stackSig(stack)}"><img src="${iconURL(id)}" draggable="false" alt="" loading="lazy" decoding="async"></div>`;
+    };
     const cats = [{ id: 'tout', label: 'Tout' }, { id: 'favoris', label: 'Favoris' }, ...CATEGORIES];
     const count = (id) => (id === 'favoris' ? favs.length : itemsInCategory(id).length);
     const rail = cats.map((c) => `<button class="cat${!q && c.id === tab ? ' on' : ''}" data-tab="${c.id}">
@@ -311,7 +366,11 @@ export class InventoryScreen {
       const cells = ids.map(pick);
       const pad = (cols - (cells.length % cols)) % cols;
       for (let i = 0; i < pad; i++) cells.push('<div class="slot empty ghost-cell"></div>');
-      return grid(cells, cols);
+      if (cells.length <= cols * 6) return grid(cells, cols);
+      // Longue liste : par blocs de 6 lignes, que le navigateur ne met en page qu'une fois visibles.
+      const parts = [];
+      for (let i = 0; i < cells.length; i += cols * 6) parts.push(grid(cells.slice(i, i + cols * 6), cols, 'inv-grid chunk'));
+      return `<div class="chunks">${parts.join('')}</div>`;
     };
     let list = '';
     if (!q && recents.length && tab !== 'favoris') list += `<div class="sec">Récents</div>${filled(recents.slice(0, 10), 10)}`;
@@ -477,9 +536,14 @@ export class InventoryScreen {
   }
 
   render() {
+    if (this.loading) return;
     for (const el of this.root.querySelectorAll('[data-ref]')) {
       const ref = this.refs[Number(el.dataset.ref)];
       const s = ref.get();
+      // Case inchangée depuis le dernier rendu : rien à réécrire (la palette Créatif en compte des centaines).
+      const sig = stackSig(s);
+      if (el.dataset.sig === sig) continue;
+      el.dataset.sig = sig;
       const num = [...el.querySelectorAll('.num, .keep')].map((n) => n.outerHTML).join('');
       el.innerHTML = num + slotInner(s);
       el.classList.toggle('empty', !s && !ref.output);
@@ -602,6 +666,16 @@ export class InventoryScreen {
 
   /** Appelé chaque image : rafraîchit le fourneau (cuisson en cours). */
   update() {
+    if (this.loading) {
+      this.prep.pump(14);
+      if (!this.prep.finished) { this.updateLoader(); return; }
+      // Tout est prêt : dernier cube posé, puis l'inventaire.
+      this.updateLoader();
+      this.loading = false;
+      this.root.classList.add('still');
+      this.build();
+      return;
+    }
     // Aperçu 3D du personnage (inventaire de Survie et onglet Inventaire du Créatif).
     if (this.avatar && (this.kind === 'inventaire' || this.kind === 'creatif')) this.avatar.update(this.root);
     if (this.kind === 'enchantement') { this.renderEnchant(); return; }

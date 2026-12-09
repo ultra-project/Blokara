@@ -1,0 +1,153 @@
+{
+ "_comment": "Recettes du lot 5 : objets.",
+ "tags": {
+  "#tessons": [
+   "tesson_soleil",
+   "tesson_lune",
+   "tesson_vague",
+   "tesson_epi",
+   "tesson_poisson",
+   "tesson_oiseau",
+   "tesson_cerf",
+   "tesson_flamme",
+   "tesson_etoile",
+   "tesson_spirale",
+   "tesson_montagne",
+   "tesson_arbre",
+   "tesson_oeil",
+   "tesson_couronne",
+   "tesson_clef",
+   "tesson_cloche",
+   "tesson_serpent",
+   "tesson_fleur",
+   "tesson_main",
+   "tesson_pluie"
+  ],
+  "#colorants": [
+   "colorant_blanc",
+   "colorant_orange",
+   "colorant_magenta",
+   "colorant_bleu_clair",
+   "colorant_jaune",
+   "colorant_vert_clair",
+   "colorant_rose",
+   "colorant_gris",
+   "colorant_gris_clair",
+   "colorant_cyan",
+   "colorant_violet",
+   "colorant_bleu",
+   "colorant_marron",
+   "colorant_vert",
+   "colorant_rouge",
+   "colorant_noir"
+  ]
+ },
+ "shaped": [
+  {
+   "pattern": [
+    "FFF",
+    "FFF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fragment_disque"
+   },
+   "result": {
+    "id": "disque_eclats",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "P",
+    "C",
+    "B"
+   ],
+   "key": {
+    "P": "plume",
+    "C": "lingot_cuivre",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pinceau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " T ",
+    "T T",
+    " T "
+   ],
+   "key": {
+    "T": "#tessons"
+   },
+   "result": {
+    "id": "vase_decore",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PBP",
+    "PPP"
+   ],
+   "key": {
+    "P": "papier",
+    "B": "boussole"
+   },
+   "result": {
+    "id": "carte_vierge",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "poudre_flambeur",
+    "charbon",
+    "poudre_a_canon"
+   ],
+   "result": {
+    "id": "charge_ardente",
+    "count": 3
+   }
+  },
+  {
+   "ingredients": [
+    "poudre_flambeur",
+    "charbon_de_bois",
+    "poudre_a_canon"
+   ],
+   "result": {
+    "id": "charge_ardente",
+    "count": 3
+   }
+  },
+  {
+   "ingredients": [
+    "poudre_a_canon",
+    "#colorants"
+   ],
+   "result": {
+    "id": "etoile_artifice",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "papier",
+    "poudre_a_canon",
+    "etoile_artifice"
+   ],
+   "result": {
+    "id": "fusee_artifice",
+    "count": 3
+   }
+  }
+ ],
+ "smelting": [],
+ "fuels": {}
+}
