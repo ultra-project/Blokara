@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Player"
-location: "L71"
+community: "EntityManager"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/EntityManager
 ---
 
 # .count()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/EntityManager

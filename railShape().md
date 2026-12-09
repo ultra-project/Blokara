@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
-- [[def()]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[updateConnectionsAround()]] - `calls` [EXTRACTED]
 

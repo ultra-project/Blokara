@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "GoalSelector"
-location: "L13"
+community: "ChunkWriter"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GoalSelector
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GoalSelector
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "Mob.js"
-location: "L52"
+community: "blockIndex"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[Goal]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

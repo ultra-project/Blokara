@@ -14,7 +14,7 @@ members: 21
 - [[canard()]] - code - src/entity/models.js
 - [[hippocampe()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
-- [[mix()]] - code - src/entity/models.js
+- [[mix()_1]] - code - src/entity/models.js
 - [[mouton()]] - code - src/entity/models.js
 - [[mul()]] - code - src/entity/models.js
 - [[pile_de_dossiers()]] - code - src/entity/models.js
@@ -44,12 +44,12 @@ SORT file.name ASC
 - 13 edges to [[_COMMUNITY_retintAll]]
 - 11 edges to [[_COMMUNITY_headPainter]]
 - 3 edges to [[_COMMUNITY_momie]]
+- 1 edge to [[_COMMUNITY_ref_node_assert]]
 - 1 edge to [[_COMMUNITY_Atlas]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
 
 ## Top bridge nodes
 - [[mul()]] - degree 53, connects to 7 communities
-- [[mix()]] - degree 29, connects to 7 communities
+- [[mix()_1]] - degree 29, connects to 7 communities
 - [[villageois_zombie()]] - degree 7, connects to 4 communities
 - [[vacheFroide()]] - degree 6, connects to 3 communities
 - [[vacheTemperee()]] - degree 6, connects to 3 communities

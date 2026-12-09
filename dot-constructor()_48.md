@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L57"
+community: "BlockReader"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

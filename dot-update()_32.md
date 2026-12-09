@@ -1,22 +1,18 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "Throwables"
-location: "L159"
+community: "DayCycle.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/DayCyclejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-hitsMob()]] - `calls` [EXTRACTED]
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()_1]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
-- [[run()_12]] - `calls` [INFERRED]
-- [[solidAt()]] - `calls` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

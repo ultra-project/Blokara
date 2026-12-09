@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "InventoryScreen"
+community: "maxStack"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/maxStack
 ---
 
 # maxStack()
@@ -38,4 +38,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[weightOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/maxStack

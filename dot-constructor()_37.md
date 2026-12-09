@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "fishing.js"
-location: "L62"
+community: "portalOpening.js"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/portalOpeningjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

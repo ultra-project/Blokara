@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L93"
+community: "offline.js"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/offlinejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PanicGoal]] - `method` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/offlinejs

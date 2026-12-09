@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "GoalSelector"
-location: "L46"
+community: "sleep.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GoalSelector
+  - community/sleepjs
 ---
 
 # .active()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GoalSelector
+#graphify/code #graphify/EXTRACTED #community/sleepjs

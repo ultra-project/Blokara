@@ -1,20 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "fishing.js"
-location: "L75"
+community: "BlockEntities"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/BlockEntities
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[dot-restore()_5]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[pointsToNext()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/BlockEntities

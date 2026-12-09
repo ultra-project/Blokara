@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "LookAtPlayerGoal"
-location: "L163"
+community: "entity.test.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LookAtPlayerGoal
+  - community/entitytestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

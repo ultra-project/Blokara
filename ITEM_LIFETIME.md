@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "ItemEntity.js"
+community: "entity.test.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/entitytestjs
 ---
 
 # ITEM_LIFETIME
@@ -15,4 +15,4 @@ tags:
 - [[ItemEntity.js]] - `contains` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

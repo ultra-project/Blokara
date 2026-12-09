@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "Vitals"
-location: "L9"
+community: "ChestAnimations"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/ChestAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_5]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

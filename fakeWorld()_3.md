@@ -1,18 +1,18 @@
 ---
-source_file: "tests/portal.test.js"
+source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L9"
+community: "enchantTable.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/enchantTablejs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[neighborChanged()]] - `calls` [EXTRACTED]
-- [[portal.test.js]] - `contains` [EXTRACTED]
+- [[enchantFX.test.js]] - `contains` [EXTRACTED]
+- [[setup()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

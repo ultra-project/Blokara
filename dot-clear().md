@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "ParticleSystem"
-location: "L89"
+community: "ItemPreview"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/ItemPreview
 ---
 
 # .clear()
 
 ## Connections
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[dot-setObject()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

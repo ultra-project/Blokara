@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "audio.test.js"
+community: "particles.js"
 location: "L1236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/particlesjs
 ---
 
 # bindParticleEvents()
@@ -19,4 +19,4 @@ tags:
 - [[particles.js]] - `contains` [EXTRACTED]
 - [[rnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

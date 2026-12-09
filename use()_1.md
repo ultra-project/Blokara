@@ -1,19 +1,19 @@
 ---
-source_file: "tests/voltite-machines.test.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "ref_node_test"
-location: "L59"
+community: "items.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_test
+  - community/itemsjs
 ---
 
 # use()
 
 ## Connections
 - [[dot-getBlock()]] - `calls` [INFERRED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `calls` [EXTRACTED]
-- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_test
+#graphify/code #graphify/EXTRACTED #community/itemsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "ParticleSystem"
+community: ".emitAmbient"
 location: "L449"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/emitAmbient
 ---
 
 # .burnUp()
@@ -18,4 +18,4 @@ tags:
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/emitAmbient

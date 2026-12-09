@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L30"
+community: "survival.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/survivaljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

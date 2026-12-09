@@ -1,12 +1,12 @@
 ---
 source_file: "tests/world.test.js"
 type: "code"
-community: "blocks.js"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/constantsjs
 ---
 
 # world.test.js
@@ -32,7 +32,7 @@ tags:
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[decodeChunk()]] - `imports` [EXTRACTED]
 - [[encodeChunk()]] - `imports` [EXTRACTED]
-- [[hash()_4]] - `contains` [EXTRACTED]
+- [[hash()]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_crypto]] - `imports_from` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[stateOf()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "FollowPartnerGoal"
-location: "L886"
+community: "buildGoals"
+location: "L592"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowPartnerGoal
+  - community/buildGoals
 ---
 
 # .tick()
 
 ## Connections
-- [[FollowPartnerGoal]] - `method` [EXTRACTED]
-- [[findGround()]] - `calls` [EXTRACTED]
+- [[dot-pick()_4]] - `calls` [EXTRACTED]
+- [[SwimGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal
+#graphify/code #graphify/EXTRACTED #community/buildGoals

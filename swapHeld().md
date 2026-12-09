@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "fonctionnels.js"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/fonctionnelsjs
 ---
 
 # swapHeld()
@@ -16,4 +16,4 @@ tags:
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 - [[held()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

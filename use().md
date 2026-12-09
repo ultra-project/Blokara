@@ -1,19 +1,19 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "ref_node_test"
-location: "L60"
+community: "items.js"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_test
+  - community/itemsjs
 ---
 
 # use()
 
 ## Connections
 - [[dot-getBlock()]] - `calls` [INFERRED]
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_test
+#graphify/code #graphify/EXTRACTED #community/itemsjs

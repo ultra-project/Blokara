@@ -1,22 +1,21 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Player"
-location: "L1107"
+community: "Vehicle"
+location: "L1815"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/Vehicle
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-respawn()]] - `calls` [EXTRACTED]
-- [[dot-restore()_4]] - `calls` [INFERRED]
-- [[dot-restore()]] - `calls` [INFERRED]
-- [[dot-restore()_6]] - `calls` [INFERRED]
-- [[dot-spawnAt()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-clear()_6]] - `calls` [EXTRACTED]
+- [[dot-spawnItem()]] - `calls` [EXTRACTED]
+- [[dot-spawnMob()]] - `calls` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/Vehicle

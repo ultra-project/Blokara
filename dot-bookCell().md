@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen"
+community: "icon"
 location: "L540"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/icon
 ---
 
 # .bookCell()
@@ -21,4 +21,4 @@ tags:
 - [[ingredientItems()]] - `calls` [EXTRACTED]
 - [[itemName()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/icon

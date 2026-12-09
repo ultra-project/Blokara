@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/farming.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # COMPOST_READY
@@ -15,4 +15,4 @@ tags:
 - [[farming.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

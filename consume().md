@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "mobilier.js"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/mobilierjs
 ---
 
 # consume()
@@ -15,4 +15,4 @@ tags:
 - [[mobilier.js]] - `contains` [EXTRACTED]
 - [[showcase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

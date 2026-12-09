@@ -12,7 +12,7 @@ tags:
 # pistonTick()
 
 ## Connections
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[extend()]] - `calls` [EXTRACTED]
 - [[inputPower()]] - `calls` [EXTRACTED]
 - [[retract()]] - `calls` [EXTRACTED]

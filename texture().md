@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "BlockReader"
-location: "L16"
+community: "items/icons.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/items/iconsjs
 ---
 
 # texture()
 
 ## Connections
-- [[dot-spawn()_2]] - `calls` [EXTRACTED]
-- [[effects.js]] - `contains` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[blockDecor.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

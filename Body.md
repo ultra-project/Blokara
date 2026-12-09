@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: ".tick"
+community: "entity.test.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/entitytestjs
 ---
 
 # Body
 
 ## Connections
 - [[dot-collides()]] - `method` [EXTRACTED]
-- [[dot-constructor()_101]] - `calls` [EXTRACTED]
-- [[dot-constructor()_41]] - `calls` [EXTRACTED]
-- [[dot-constructor()_45]] - `calls` [EXTRACTED]
-- [[dot-constructor()_46]] - `calls` [EXTRACTED]
-- [[dot-constructor()_44]] - `method` [EXTRACTED]
+- [[dot-constructor()_28]] - `calls` [EXTRACTED]
+- [[dot-constructor()_86]] - `calls` [EXTRACTED]
+- [[dot-constructor()_70]] - `calls` [EXTRACTED]
+- [[dot-constructor()_98]] - `calls` [EXTRACTED]
+- [[dot-constructor()_27]] - `method` [EXTRACTED]
 - [[dot-moveAxis()]] - `method` [EXTRACTED]
 - [[dot-scan()]] - `method` [EXTRACTED]
 - [[dot-step()_1]] - `method` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[Vehicle.js]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

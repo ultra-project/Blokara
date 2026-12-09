@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "DayCycle.js"
-location: "L60"
+community: "particles.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/particlesjs
 ---
 
 # .update()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-kill()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

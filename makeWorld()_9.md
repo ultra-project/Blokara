@@ -1,17 +1,24 @@
 ---
-source_file: "tests/entity.test.js"
+source_file: "tests/simulation.test.js"
 type: "code"
-community: "EntityManager.js"
-location: "L25"
+community: "World"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/World
 ---
 
 # makeWorld()
 
 ## Connections
-- [[entity.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[makeField()]] - `calls` [EXTRACTED]
+- [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/World

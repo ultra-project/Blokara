@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "ParticleSystem"
-location: "L30"
+community: "SurvivalHud.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/SurvivalHudjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/SurvivalHudjs

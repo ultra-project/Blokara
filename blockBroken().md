@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "behaviors.js"
+community: "BLOCK_DEFS"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/BLOCK_DEFS
 ---
 
 # blockBroken()
@@ -22,4 +22,4 @@ tags:
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

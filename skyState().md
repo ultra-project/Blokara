@@ -17,7 +17,7 @@ tags:
 - [[Menus.js]] - `imports` [EXTRACTED]
 - [[SkyClock.js]] - `contains` [EXTRACTED]
 - [[applySky()]] - `calls` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[pauseInfoHtml()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SkyClockjs

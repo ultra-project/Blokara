@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
+community: ".damage"
 location: "L936"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/damage
 ---
 
 # .useDurability()
@@ -16,11 +16,11 @@ tags:
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[dot-changed()]] - `calls` [INFERRED]
 - [[dot-damage()_2]] - `calls` [EXTRACTED]
-- [[dot-get()_6]] - `calls` [INFERRED]
+- [[dot-get()_5]] - `calls` [INFERRED]
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
-- [[dot-set()_6]] - `calls` [INFERRED]
+- [[dot-set()_5]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 - [[ignoresWear()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/damage

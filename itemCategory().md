@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "ref_node_test"
+community: "items.js"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_test
+  - community/itemsjs
 ---
 
 # itemCategory()
@@ -31,4 +31,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_test
+#graphify/code #graphify/EXTRACTED #community/itemsjs

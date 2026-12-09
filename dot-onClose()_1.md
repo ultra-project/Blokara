@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "t"
-location: "L55"
+community: "SignEditor"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/SignEditor
 ---
 
 # .onClose()
 
 ## Connections
 - [[dot-close()_1]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/SignEditor

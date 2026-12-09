@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/flammability.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "fire.test.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/firetestjs
 ---
 
 # neighbourCatch()
@@ -20,4 +20,4 @@ tags:
 - [[flammability.js]] - `contains` [EXTRACTED]
 - [[lavaTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/firetestjs

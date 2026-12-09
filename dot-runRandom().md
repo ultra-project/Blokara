@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-refreshActive()]] - `calls` [EXTRACTED]
 - [[dot-refreshBehaviors()]] - `calls` [EXTRACTED]
-- [[dot-tick()_35]] - `calls` [EXTRACTED]
+- [[dot-tick()_20]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
 - [[randomTick()]] - `calls` [EXTRACTED]
 

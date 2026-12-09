@@ -1,20 +1,45 @@
 ---
-source_file: "src/ui/SkyClock.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "SkyClock.js"
-location: "L7"
+community: "mul"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SkyClockjs
+  - community/mul
 ---
 
 # mix()
 
 ## Connections
-- [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[hex()_1]] - `calls` [EXTRACTED]
-- [[lerp()_1]] - `calls` [EXTRACTED]
-- [[skyState()]] - `calls` [EXTRACTED]
+- [[ane()]] - `calls` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
+- [[araignee_venimeuse()]] - `calls` [EXTRACTED]
+- [[calmar_luisant()]] - `calls` [EXTRACTED]
+- [[cerf()]] - `calls` [EXTRACTED]
+- [[chevre()]] - `calls` [EXTRACTED]
+- [[dragonModel()]] - `calls` [EXTRACTED]
+- [[headPainter()]] - `calls` [EXTRACTED]
+- [[hippocampe()]] - `calls` [EXTRACTED]
+- [[joueur()]] - `calls` [EXTRACTED]
+- [[lapin()]] - `calls` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
+- [[mule()]] - `calls` [EXTRACTED]
+- [[noye()]] - `calls` [EXTRACTED]
+- [[ocelot()]] - `calls` [EXTRACTED]
+- [[pile_de_dossiers()]] - `calls` [EXTRACTED]
+- [[poisson_globe()]] - `calls` [EXTRACTED]
+- [[robeCloth()]] - `calls` [EXTRACTED]
+- [[rodeur()]] - `calls` [EXTRACTED]
+- [[sanglier_zombifie()]] - `calls` [EXTRACTED]
+- [[saumon()]] - `calls` [EXTRACTED]
+- [[slime()]] - `calls` [EXTRACTED]
+- [[squelette_givre()]] - `calls` [EXTRACTED]
+- [[squelette_marais()]] - `calls` [EXTRACTED]
+- [[squelette_sables()]] - `calls` [EXTRACTED]
+- [[vacheFroide()]] - `calls` [EXTRACTED]
+- [[vacheTemperee()]] - `calls` [EXTRACTED]
+- [[vice_de_procedure()]] - `calls` [EXTRACTED]
+- [[villageois_zombie()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkyClockjs
+#graphify/code #graphify/EXTRACTED #community/mul

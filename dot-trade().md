@@ -12,8 +12,8 @@ tags:
 # .trade()
 
 ## Connections
-- [[dot-close()_9]] - `calls` [EXTRACTED]
-- [[dot-render()_9]] - `calls` [EXTRACTED]
+- [[dot-close()]] - `calls` [EXTRACTED]
+- [[dot-render()]] - `calls` [EXTRACTED]
 - [[TradeScreen]] - `method` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 

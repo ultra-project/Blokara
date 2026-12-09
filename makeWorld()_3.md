@@ -1,17 +1,17 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "elise-entities.test.js"
-location: "L26"
+community: "ref_node_assert"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/ref_node_assert
 ---
 
 # makeWorld()
 
 ## Connections
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

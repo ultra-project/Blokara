@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "fire.test.js"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/firetestjs
 ---
 
 # lavaTick()
 
 ## Connections
 - [[catchAt()]] - `calls` [EXTRACTED]
-- [[def()_7]] - `calls` [EXTRACTED]
+- [[def()_5]] - `calls` [EXTRACTED]
 - [[fire.js]] - `contains` [EXTRACTED]
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[neighbourCatch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/firetestjs

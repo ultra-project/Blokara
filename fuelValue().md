@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "voltite-machines.js"
+community: "InventoryScreen"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/InventoryScreen
 ---
 
 # fuelValue()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[dot-quickMove()]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[tickFurnace()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

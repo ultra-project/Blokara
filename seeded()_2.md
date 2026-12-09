@@ -1,18 +1,17 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "items.js"
-location: "L43"
+community: "ref_node_assert"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/ref_node_assert
 ---
 
 # seeded()
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()]] - `calls` [EXTRACTED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

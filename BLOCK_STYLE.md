@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "ref_node_test"
+community: "items.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_test
+  - community/itemsjs
 ---
 
 # BLOCK_STYLE
@@ -18,4 +18,4 @@ tags:
 - [[itemsicons.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_test
+#graphify/code #graphify/EXTRACTED #community/itemsjs

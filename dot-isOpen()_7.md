@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "commands.js"
-location: "L26"
+community: "Menus.js"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/Menusjs
 ---
 
 # .isOpen()
 
 ## Connections
-- [[Chat]] - `method` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

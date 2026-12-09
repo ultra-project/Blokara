@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "t"
-location: "L112"
+community: ".tick"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/tick
 ---
 
 # .render()
 
 ## Connections
-- [[dot-open()_1]] - `calls` [EXTRACTED]
-- [[dot-turn()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[fuseLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/tick

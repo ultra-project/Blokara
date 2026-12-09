@@ -1,26 +1,35 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L61"
+community: "World"
+location: "L69"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/fonctionnelstestjs
+  - graphify/EXTRACTED
+  - community/World
 ---
 
 # .key()
 
 ## Connections
-- [[dot-ensure()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [EXTRACTED]
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
-- [[fire.js]] - `indirect_call` [INFERRED]
-- [[fonctionnels.js]] - `indirect_call` [INFERRED]
-- [[gameplayvegetation.js]] - `indirect_call` [INFERRED]
-- [[objets.js]] - `indirect_call` [INFERRED]
-- [[simulation-hooks.js]] - `indirect_call` [INFERRED]
-- [[voltite-machines.js]] - `indirect_call` [INFERRED]
+- [[dot-constructor()_36]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-getBlock()]] - `calls` [EXTRACTED]
+- [[dot-getChunk()]] - `calls` [EXTRACTED]
+- [[dot-placeMesh()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-requestData()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-tryMesh()]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
+- [[flatWorld()]] - `calls` [INFERRED]
+- [[makeWorld()_5]] - `calls` [INFERRED]
+- [[makeWorld()_6]] - `calls` [INFERRED]
+- [[makeWorld()_7]] - `calls` [INFERRED]
+- [[makeWorld()_8]] - `calls` [INFERRED]
+- [[makeWorld()_9]] - `calls` [INFERRED]
+- [[makeWorld()_10]] - `calls` [INFERRED]
+- [[makeWorld()_11]] - `calls` [INFERRED]
+- [[makeWorld()_12]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/World

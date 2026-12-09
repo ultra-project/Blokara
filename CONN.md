@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "ref_node_test"
+community: "items/icons.js"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_test
+  - community/items/iconsjs
 ---
 
 # CONN
@@ -18,4 +18,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_test
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

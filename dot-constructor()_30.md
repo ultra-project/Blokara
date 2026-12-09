@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Atlas"
-location: "L41"
+community: "IdleLookGoal"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Atlas
+  - community/IdleLookGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[IdleLookGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Atlas
+#graphify/code #graphify/EXTRACTED #community/IdleLookGoal

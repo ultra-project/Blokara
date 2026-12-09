@@ -12,7 +12,7 @@ tags:
 # rummageGrab()
 
 ## Connections
-- [[dot-updateCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
 - [[dot-updateHand()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[PlayerView.js]] - `contains` [EXTRACTED]

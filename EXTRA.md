@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/flammability.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "fire.test.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/firetestjs
 ---
 
 # EXTRA
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[flammability.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/firetestjs

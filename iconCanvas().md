@@ -12,12 +12,12 @@ tags:
 # iconCanvas()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[blockDecor.js]] - `imports` [EXTRACTED]
 - [[drawBlockIcon()]] - `calls` [EXTRACTED]
 - [[drawMask()]] - `calls` [EXTRACTED]
 - [[flatGeometry()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `imports` [EXTRACTED]
 - [[iconMask()]] - `calls` [EXTRACTED]
 - [[iconURL()]] - `calls` [EXTRACTED]

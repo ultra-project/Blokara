@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: ".tick"
+community: "entity.test.js"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/entitytestjs
 ---
 
 # .step()
@@ -15,4 +15,4 @@ tags:
 - [[dot-moveAxis()]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

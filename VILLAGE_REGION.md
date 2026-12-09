@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/village.js"
 type: "code"
-community: "asie.js"
+community: "village.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asiejs
+  - community/villagejs
 ---
 
 # VILLAGE_REGION
@@ -15,4 +15,4 @@ tags:
 - [[structuresindex.js]] - `imports` [EXTRACTED]
 - [[village.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asiejs
+#graphify/code #graphify/EXTRACTED #community/villagejs

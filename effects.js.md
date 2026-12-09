@@ -17,7 +17,7 @@ tags:
 - [[ExplosionFX]] - `imports` [EXTRACTED]
 - [[SHAPES_1]] - `contains` [EXTRACTED]
 - [[explosionFX.js]] - `imports_from` [EXTRACTED]
-- [[texture()]] - `contains` [EXTRACTED]
+- [[texture()_1]] - `contains` [EXTRACTED]
 - [[textures]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 

@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: ".tick"
-location: "L35"
+community: "BlockReader"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/BlockReader

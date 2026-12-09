@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "enchantTable.js"
-location: "L692"
+community: "chestAnimations.js"
+location: "L630"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/chestAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-buildRig()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[glowMaterial()]] - `calls` [EXTRACTED]
+- [[textures()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

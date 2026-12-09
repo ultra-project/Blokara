@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "ref_node_test"
+community: "items.js"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_test
+  - community/itemsjs
 ---
 
 # trim()
@@ -15,4 +15,4 @@ tags:
 - [[crafting.js]] - `contains` [EXTRACTED]
 - [[findRecipe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_test
+#graphify/code #graphify/EXTRACTED #community/itemsjs

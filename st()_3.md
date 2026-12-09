@@ -1,18 +1,18 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L53"
+community: "World"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/World
 ---
 
 # st()
 
 ## Connections
 - [[dot-getBlock()]] - `calls` [INFERRED]
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/World

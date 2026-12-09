@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "three"
+community: "Mob.js"
 location: "L465"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Mobjs
 ---
 
 # .computePath()
@@ -15,4 +15,4 @@ tags:
 - [[Mob]] - `method` [EXTRACTED]
 - [[findPath()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Mobjs

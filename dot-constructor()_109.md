@@ -1,25 +1,18 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "WorkerPool"
-location: "L33"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkerPool
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[LightEngine]] - `calls` [EXTRACTED]
-- [[Simulation]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `calls` [EXTRACTED]
-- [[World]] - `method` [EXTRACTED]
-- [[createGenerator()]] - `calls` [EXTRACTED]
-- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[createWaterMaterial()]] - `calls` [EXTRACTED]
-- [[getDimension()]] - `calls` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkerPool
+#graphify/code #graphify/EXTRACTED #community/Experience

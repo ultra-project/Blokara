@@ -10,13 +10,11 @@ members: 46
 ## Members
 - [[DIRS4_1]] - code - src/world/features/trees.js
 - [[DIRS8]] - code - src/world/features/trees.js
-- [[MAX_TREE_RADIUS]] - code - src/world/features/trees.js
 - [[NESTS]] - code - src/world/features/trees.js
 - [[POPLAR_LEAVES]] - code - src/world/features/trees.js
-- [[SCRATCH_1]] - code - src/world/features/treePlacement.js
-- [[SCRATCH2]] - code - src/world/features/treePlacement.js
-- [[SOFT_2]] - code - src/world/features/trees.js
-- [[TABLE]] - code - src/world/features/treePlacement.js
+- [[SAPLINGS]] - code - src/gameplay/saplings.js
+- [[SOFT_1]] - code - src/world/features/trees.js
+- [[SOILS]] - code - src/gameplay/saplings.js
 - [[VINES]] - code - src/world/features/trees.js
 - [[WOOD_1]] - code - src/world/features/trees.js
 - [[acacia()]] - code - src/world/features/trees.js
@@ -38,22 +36,24 @@ members: 46
 - [[epicea()]] - code - src/world/features/trees.js
 - [[erable()]] - code - src/world/features/trees.js
 - [[facingOf()]] - code - src/world/features/trees.js
-- [[int()_1]] - code - src/world/features/trees.js
-- [[isSoil()]] - code - src/world/features/treePlacement.js
+- [[findSquare()]] - code - src/gameplay/saplings.js
+- [[growSapling()]] - code - src/gameplay/saplings.js
+- [[hasRoom()]] - code - src/gameplay/saplings.js
+- [[int()]] - code - src/world/features/trees.js
 - [[leaf()_1]] - code - src/world/features/trees.js
+- [[lightAt()_2]] - code - src/gameplay/saplings.js
 - [[log()]] - code - src/world/features/trees.js
 - [[paletuvier()]] - code - src/world/features/trees.js
 - [[peuplier()]] - code - src/world/features/trees.js
-- [[placeTrees()]] - code - src/world/features/treePlacement.js
 - [[roundCanopy()]] - code - src/world/features/trees.js
+- [[sameBase()]] - code - src/world/blocks.js
+- [[saplings.js]] - code - src/gameplay/saplings.js
 - [[saule()]] - code - src/world/features/trees.js
 - [[sylvelune()]] - code - src/world/features/trees.js
-- [[table()]] - code - src/world/features/treePlacement.js
-- [[treeAt()]] - code - src/world/features/treePlacement.js
-- [[treePlacement.js]] - code - src/world/features/treePlacement.js
 - [[trees.js]] - code - src/world/features/trees.js
 - [[trunk2()]] - code - src/world/features/trees.js
 - [[vine()]] - code - src/world/features/trees.js
+- [[worldIO()]] - code - src/world/features/trees.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,18 +63,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_BLOCK]]
-- 10 edges to [[_COMMUNITY_nature.test.js]]
-- 7 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_mulberry32]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 9 edges to [[_COMMUNITY_biomes.test.js]]
+- 6 edges to [[_COMMUNITY_withState]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 5 edges to [[_COMMUNITY_ref_node_assert]]
+- 3 edges to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_asie.js]]
 
 ## Top bridge nodes
-- [[treePlacement.js]] - degree 25, connects to 7 communities
-- [[trees.js]] - degree 53, connects to 5 communities
-- [[placeTrees()]] - degree 6, connects to 3 communities
-- [[treeAt()]] - degree 5, connects to 2 communities
+- [[trees.js]] - degree 53, connects to 8 communities
+- [[saplings.js]] - degree 23, connects to 6 communities
+- [[growSapling()]] - degree 7, connects to 3 communities
 - [[chenePale()]] - degree 6, connects to 1 community
+- [[erable()]] - degree 5, connects to 1 community

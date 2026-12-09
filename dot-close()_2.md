@@ -1,19 +1,20 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "t"
-location: "L40"
+community: "asie.test.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/asietestjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_60]] - `calls` [EXTRACTED]
+- [[dot-constructor()_49]] - `calls` [EXTRACTED]
 - [[dot-onClose()_2]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/asietestjs

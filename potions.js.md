@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "getItem"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Playerjs
 ---
 
 # potions.js
@@ -30,7 +30,7 @@ tags:
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[drinkMessage()]] - `contains` [EXTRACTED]
 - [[drinkPotion()]] - `contains` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[isBottle()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[jumpFactor()]] - `contains` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[tickBrewingStand()]] - `contains` [EXTRACTED]
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Playerjs

@@ -1,21 +1,17 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L61"
+community: "fonctionnels.js"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/fonctionnelsjs
 ---
 
 # consume()
 
 ## Connections
-- [[def()_7]] - `calls` [EXTRACTED]
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireTick()]] - `calls` [EXTRACTED]
-- [[ignite()]] - `calls` [EXTRACTED]
-- [[setAge()]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

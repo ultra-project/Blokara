@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: ".tick"
-location: "L21"
+community: "audio.test.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

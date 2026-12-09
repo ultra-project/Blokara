@@ -1,20 +1,18 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "music.js"
-location: "L382"
+community: "survival.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/survivaljs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()_1]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

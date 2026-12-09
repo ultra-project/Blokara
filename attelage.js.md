@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "attelage.test.js"
+community: "attelage.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/attelagejs
 ---
 
 # attelage.js
@@ -39,4 +39,4 @@ tags:
 - [[snapLeash()]] - `contains` [EXTRACTED]
 - [[tickLeashes()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

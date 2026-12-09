@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "items/icons.js"
-location: "L116"
+community: "Menus.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-close()_6]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

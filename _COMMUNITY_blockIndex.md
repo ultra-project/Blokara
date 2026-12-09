@@ -1,38 +1,70 @@
 ---
 type: community
-members: 25
+members: 57
 ---
 
 # blockIndex
 
-**Members:** 25 nodes
+**Members:** 57 nodes
 
 ## Members
-- [[dot-applyMesh()]] - code - src/world/Chunk.js
-- [[dot-constructor()_91]] - code - src/world/Chunk.js
-- [[dot-dispose()_4]] - code - src/world/Chunk.js
-- [[dot-disposeMeshes()]] - code - src/world/Chunk.js
+- [[dot-basaltPillars()]] - code - src/world/NetherGenerator.js
+- [[dot-biomeCoords()]] - code - src/world/NetherGenerator.js
+- [[dot-biomeIndex()]] - code - src/world/NetherGenerator.js
+- [[dot-blocksTree()]] - code - src/world/structures/nether/index.js
+- [[dot-ceilingAt()]] - code - src/world/NetherGenerator.js
+- [[dot-chestsInChunk()]] - code - src/world/structures/nether/index.js
+- [[dot-columnDensity()]] - code - src/world/NetherGenerator.js
+- [[dot-constructor()_8]] - code - src/world/NetherGenerator.js
+- [[dot-constructor()_9]] - code - src/world/noise.js
+- [[dot-constructor()_10]] - code - src/world/structures/nether/index.js
+- [[dot-constructor()_11]] - code - src/world/TerrainGenerator.js
+- [[dot-decorateColumn()]] - code - src/world/NetherGenerator.js
+- [[dot-fbm2D()]] - code - src/world/noise.js
+- [[dot-fillChunk()_1]] - code - src/world/NetherGenerator.js
+- [[dot-find()]] - code - src/world/structures/nether/index.js
+- [[dot-floorAt()]] - code - src/world/NetherGenerator.js
+- [[dot-fungusAt()]] - code - src/world/NetherGenerator.js
+- [[dot-getBiome()_1]] - code - src/world/NetherGenerator.js
+- [[dot-getBiome3D()_1]] - code - src/world/NetherGenerator.js
+- [[dot-getHeight()_1]] - code - src/world/NetherGenerator.js
 - [[dot-getLocal()]] - code - src/world/Chunk.js
-- [[dot-key()_1]] - code - src/world/World.js
-- [[dot-needsMesh()]] - code - src/world/Chunk.js
-- [[dot-ready()_1]] - code - src/world/Chunk.js
-- [[dot-setData()]] - code - src/world/Chunk.js
-- [[dot-setLocal()]] - code - src/world/Chunk.js
-- [[Chunk]] - code - src/world/Chunk.js
+- [[dot-glowstone()]] - code - src/world/NetherGenerator.js
+- [[dot-gridColumn()]] - code - src/world/NetherGenerator.js
+- [[dot-growFungus()]] - code - src/world/NetherGenerator.js
+- [[dot-hugeFungi()]] - code - src/world/NetherGenerator.js
+- [[dot-lavaFall()]] - code - src/world/NetherGenerator.js
+- [[dot-lavaPools()]] - code - src/world/NetherGenerator.js
+- [[dot-namesAt()]] - code - src/world/structures/nether/index.js
+- [[dot-naturalSolid()]] - code - src/world/NetherGenerator.js
+- [[dot-noise2D()]] - code - src/world/noise.js
+- [[dot-noise3D()]] - code - src/world/noise.js
+- [[dot-overlapsKind()]] - code - src/world/structures/nether/index.js
+- [[dot-place()]] - code - src/world/structures/nether/index.js
+- [[dot-plan()]] - code - src/world/structures/nether/index.js
+- [[dot-plansIn()]] - code - src/world/structures/nether/index.js
+- [[dot-structuresAt()]] - code - src/world/NetherGenerator.js
+- [[dot-terrainParams()]] - code - src/world/NetherGenerator.js
+- [[dot-vein()]] - code - src/world/NetherGenerator.js
+- [[BIOME_POINTS]] - code - src/world/NetherGenerator.js
+- [[HOST]] - code - src/world/NetherGenerator.js
+- [[LAVA_FALL]] - code - src/world/NetherGenerator.js
+- [[LAVA_LEVEL]] - code - src/world/NetherGenerator.js
+- [[N4]] - code - src/world/NetherGenerator.js
+- [[NETHER_BIOMES]] - code - src/world/NetherGenerator.js
+- [[NETHER_BIOME_NAMES_FR]] - code - src/world/NetherGenerator.js
+- [[NETHER_CEILING]] - code - src/world/NetherGenerator.js
+- [[NETHER_FLOOR]] - code - src/world/NetherGenerator.js
+- [[NetherGenerator]] - code - src/world/NetherGenerator.js
+- [[NetherGenerator.js]] - code - src/world/NetherGenerator.js
+- [[NetherStructures]] - code - src/world/structures/nether/index.js
+- [[OPEN]] - code - src/world/NetherGenerator.js
+- [[SCRATCH_1]] - code - src/world/NetherGenerator.js
+- [[SOLID_1]] - code - src/world/NetherGenerator.js
+- [[SimplexNoise]] - code - src/world/noise.js
+- [[bilerp()]] - code - src/world/NetherGenerator.js
 - [[blockIndex()]] - code - src/world/constants.js
-- [[computeChunkLight()]] - code - src/world/light.js
-- [[flatWorld()]] - code - tests/blocs.test.js
-- [[floodLocal()]] - code - src/world/light.js
-- [[makeMesh()]] - code - src/world/Chunk.js
-- [[makeWorld()_11]] - code - tests/blockAnimations.test.js
-- [[makeWorld()_12]] - code - tests/fire.test.js
-- [[makeWorld()_13]] - code - tests/fonctionnels.test.js
-- [[makeWorld()_14]] - code - tests/mobilier.test.js
-- [[makeWorld()_15]] - code - tests/simulation.test.js
-- [[makeWorld()_16]] - code - tests/survie.test.js
-- [[makeWorld()_17]] - code - tests/voltite-machines.test.js
-- [[makeWorld()_18]] - code - tests/voltite.test.js
-- [[setMachineBlockEntities()]] - code - src/gameplay/voltite-machines.js
+- [[chunk()_2]] - code - tests/nether.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,31 +74,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_World]]
-- 20 edges to [[_COMMUNITY_BLOCK]]
-- 16 edges to [[_COMMUNITY_ref_node_test]]
-- 15 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 9 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 8 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 7 edges to [[_COMMUNITY_LightEngine]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_blockAnimations.test.js]]
-- 4 edges to [[_COMMUNITY_blocs.test.js]]
-- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 4 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 3 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 2 edges to [[_COMMUNITY_trees.js]]
+- 29 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 13 edges to [[_COMMUNITY_World]]
+- 10 edges to [[_COMMUNITY_constants.js]]
+- 8 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 6 edges to [[_COMMUNITY_asie.test.js]]
+- 5 edges to [[_COMMUNITY_ChunkWriter]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_items.js]]
+- 3 edges to [[_COMMUNITY_citadelle.js]]
+- 3 edges to [[_COMMUNITY_biomes.test.js]]
+- 3 edges to [[_COMMUNITY_LightEngine]]
+- 3 edges to [[_COMMUNITY_structuresindex.js]]
+- 2 edges to [[_COMMUNITY_asie.js]]
+- 2 edges to [[_COMMUNITY_elise-ville.test.js]]
 - 2 edges to [[_COMMUNITY_EliseGenerator]]
-- 2 edges to [[_COMMUNITY_ChunkWriter]]
-- 1 edge to [[_COMMUNITY_voltite-machines.js]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
+- 1 edge to [[_COMMUNITY_pyramid.js]]
+- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
+- 1 edge to [[_COMMUNITY_fire.test.js]]
 - 1 edge to [[_COMMUNITY_minimap.test.js]]
-- 1 edge to [[_COMMUNITY_WorkerPool]]
+- 1 edge to [[_COMMUNITY_simulation.test.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes
-- [[blockIndex()]] - degree 74, connects to 18 communities
-- [[Chunk]] - degree 31, connects to 9 communities
-- [[computeChunkLight()]] - degree 24, connects to 9 communities
-- [[dot-key()_1]] - degree 19, connects to 3 communities
-- [[makeWorld()_14]] - degree 9, connects to 3 communities
+- [[blockIndex()]] - degree 74, connects to 19 communities
+- [[NetherGenerator.js]] - degree 30, connects to 9 communities
+- [[NetherGenerator]] - degree 27, connects to 2 communities
+- [[dot-fillChunk()_1]] - degree 15, connects to 2 communities
+- [[SimplexNoise]] - degree 9, connects to 2 communities

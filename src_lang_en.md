@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "ref_node_test"
+community: "items.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ref_node_test
+  - community/itemsjs
 ---
 
 # src_lang_en
@@ -40,4 +40,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ref_node_test
+#graphify/concept #graphify/EXTRACTED #community/itemsjs

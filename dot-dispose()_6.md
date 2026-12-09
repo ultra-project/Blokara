@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "Throwables"
-location: "L58"
+community: "ChestAnimations"
+location: "L514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/ChestAnimations
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

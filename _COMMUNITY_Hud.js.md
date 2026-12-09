@@ -1,15 +1,15 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # Hud.js
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 ## Members
 - [[dot-applySettings()]] - code - src/ui/Hud.js
-- [[dot-constructor()_83]] - code - src/ui/Hud.js
+- [[dot-constructor()_80]] - code - src/ui/Hud.js
 - [[dot-flashHurt()]] - code - src/ui/Hud.js
 - [[dot-renderHotbar()]] - code - src/ui/Hud.js
 - [[dot-scheduleOut()]] - code - src/ui/Hud.js
@@ -31,7 +31,6 @@ members: 27
 - [[MAX_HUNGER]] - code - src/player/Vitals.js
 - [[P()]] - code - src/ui/icons.js
 - [[UI_ICONS]] - code - src/ui/icons.js
-- [[Vitals.js]] - code - src/player/Vitals.js
 - [[bar()]] - code - src/ui/Hud.js
 - [[headingOf()_1]] - code - src/ui/Hud.js
 - [[uiicons.js]] - code - src/ui/icons.js
@@ -44,23 +43,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_InventoryScreen]]
+- 7 edges to [[_COMMUNITY_icon]]
 - 5 edges to [[_COMMUNITY_Menus.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_Player.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_SkyClock.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 2 edges to [[_COMMUNITY_ref_node_test]]
-- 2 edges to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_Vitals]]
+- 2 edges to [[_COMMUNITY_maxStack]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
 - 1 edge to [[_COMMUNITY_minimap.test.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_Options.js]]
 
 ## Top bridge nodes
-- [[Hud.js]] - degree 21, connects to 6 communities
+- [[Hud.js]] - degree 21, connects to 8 communities
 - [[uiicons.js]] - degree 10, connects to 6 communities
-- [[Vitals.js]] - degree 12, connects to 5 communities
 - [[Hud]] - degree 17, connects to 2 communities
 - [[dot-update()_22]] - degree 7, connects to 2 communities
+- [[dot-renderHotbar()]] - degree 3, connects to 1 community

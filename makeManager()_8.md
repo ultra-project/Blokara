@@ -1,8 +1,8 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
 community: "EntityManager"
-location: "L44"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

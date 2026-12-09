@@ -1,19 +1,21 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "elise-entities.test.js"
-location: "L333"
+community: ".updateTarget"
+location: "L641"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/updateTarget
 ---
 
 # .updateTarget()
 
 ## Connections
-- [[dot-sense()]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[wearsGold()]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
+- [[outlineGeometry()]] - `calls` [EXTRACTED]
+- [[raycastVoxels()]] - `calls` [EXTRACTED]
+- [[unionBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/updateTarget

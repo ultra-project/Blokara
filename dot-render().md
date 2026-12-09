@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "PostFX"
-location: "L108"
+community: "TradeScreen.js"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/TradeScreenjs
 ---
 
 # .render()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[dot-trade()]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
+- [[iconURL()]] - `calls` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/TradeScreenjs

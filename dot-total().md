@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "fishing.js"
+community: "Experience"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/Experience
 ---
 
 # .total()
@@ -15,4 +15,4 @@ tags:
 - [[Experience]] - `method` [EXTRACTED]
 - [[totalForLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/Experience

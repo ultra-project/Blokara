@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "three"
-location: "L32"
+community: "constants.js"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/constantsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/constantsjs

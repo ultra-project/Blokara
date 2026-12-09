@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "WorkerPool"
+community: "constants.js"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkerPool
+  - community/constantsjs
 ---
 
 # .averageLightMs()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkerPool
+#graphify/code #graphify/EXTRACTED #community/constantsjs

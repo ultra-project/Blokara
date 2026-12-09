@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "ref_node_test"
-location: "L52"
+community: ".tick"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_test
+  - community/tick
 ---
 
 # run()
 
 ## Connections
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_27]] - `calls` [INFERRED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_test
+#graphify/code #graphify/EXTRACTED #community/tick

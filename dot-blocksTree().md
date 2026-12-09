@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "ChunkWriter"
-location: "L216"
+community: "blockIndex"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/blockIndex
 ---
 
 # .blocksTree()
 
 ## Connections
-- [[dot-plan()]] - `calls` [EXTRACTED]
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-fungusAt()]] - `calls` [INFERRED]
+- [[dot-overlapsKind()]] - `calls` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/blockIndex

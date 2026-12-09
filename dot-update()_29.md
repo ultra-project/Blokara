@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "Player"
-location: "L274"
+community: "TerrainMaterial.js"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/TerrainMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

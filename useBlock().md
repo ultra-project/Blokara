@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "ref_node_test"
+community: "items.js"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_test
+  - community/itemsjs
 ---
 
 # useBlock()
@@ -27,13 +27,13 @@ tags:
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
-- [[use()_3]] - `calls` [EXTRACTED]
 - [[use()]] - `calls` [EXTRACTED]
 - [[use()_1]] - `calls` [EXTRACTED]
 - [[use()_2]] - `calls` [EXTRACTED]
+- [[use()_3]] - `calls` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_test
+#graphify/code #graphify/EXTRACTED #community/itemsjs

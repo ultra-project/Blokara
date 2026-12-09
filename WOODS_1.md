@@ -1,17 +1,17 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/bois.test.js"
 type: "code"
-community: "ref_node_test"
-location: "L62"
+community: "items.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_test
+  - community/itemsjs
 ---
 
 # WOODS
 
 ## Connections
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
+- [[bois.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_test
+#graphify/code #graphify/EXTRACTED #community/itemsjs

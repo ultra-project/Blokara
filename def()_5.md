@@ -1,35 +1,21 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "voltite.js"
+community: "fire.test.js"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/firetestjs
 ---
 
 # def()
 
 ## Connections
-- [[boxesOf()_1]] - `calls` [EXTRACTED]
-- [[doorTick()]] - `calls` [EXTRACTED]
-- [[emitPower()]] - `calls` [EXTRACTED]
-- [[extend()]] - `calls` [EXTRACTED]
-- [[ignite()]] - `calls` [EXTRACTED]
-- [[instrumentOf()]] - `calls` [EXTRACTED]
-- [[isConductor()]] - `calls` [EXTRACTED]
-- [[movability()]] - `calls` [EXTRACTED]
-- [[pistonTick()]] - `calls` [EXTRACTED]
-- [[plateTick()]] - `calls` [EXTRACTED]
-- [[playNote()]] - `calls` [EXTRACTED]
-- [[pressPlate()]] - `calls` [EXTRACTED]
-- [[reactDelay()]] - `calls` [EXTRACTED]
-- [[resolvePush()]] - `calls` [EXTRACTED]
-- [[retract()]] - `calls` [EXTRACTED]
-- [[strongPower()]] - `calls` [EXTRACTED]
-- [[updateNetwork()]] - `calls` [EXTRACTED]
-- [[voltite.js]] - `contains` [EXTRACTED]
-- [[voltiteFrame()]] - `calls` [EXTRACTED]
+- [[consume()_1]] - `calls` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
+- [[isWater()]] - `calls` [EXTRACTED]
+- [[lavaTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/firetestjs

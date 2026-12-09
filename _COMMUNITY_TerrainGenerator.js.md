@@ -1,11 +1,11 @@
 ---
 type: community
-members: 95
+members: 91
 ---
 
 # TerrainGenerator.js
 
-**Members:** 95 nodes
+**Members:** 91 nodes
 
 ## Members
 - [[dot-blob()]] - code - src/world/TerrainGenerator.js
@@ -22,14 +22,12 @@ members: 95
 - [[dot-placeRocks()]] - code - src/world/TerrainGenerator.js
 - [[dot-prepareCaveColumn()]] - code - src/world/TerrainGenerator.js
 - [[dot-sample()]] - code - src/world/TerrainGenerator.js
+- [[dot-sampleCaveGrids()]] - code - src/world/TerrainGenerator.js
 - [[dot-subSurfaceBlock()]] - code - src/world/TerrainGenerator.js
 - [[dot-surfaceBlock()]] - code - src/world/TerrainGenerator.js
 - [[AMETHYST]] - code - src/world/features/vegetation.js
 - [[AQUIFER_CELL]] - code - src/world/features/water.js
-- [[B]] - code - src/world/features/biomes.js
 - [[BERRY_BIOMES]] - code - src/world/features/vegetation.js
-- [[BIOMES]] - code - src/world/features/biomes.js
-- [[BIOME_NAMES_FR]] - code - src/world/features/biomes.js
 - [[CAVE_ROCK]] - code - src/world/features/vegetation.js
 - [[CLOVER_BIOMES]] - code - src/world/features/vegetation.js
 - [[CONTINENT_SPLINE]] - code - src/world/TerrainGenerator.js
@@ -38,7 +36,7 @@ members: 95
 - [[DX]] - code - src/world/features/water.js
 - [[DZ]] - code - src/world/features/water.js
 - [[FANS]] - code - src/world/features/vegetation.js
-- [[FLOWERS]] - code - src/world/features/vegetation.js
+- [[FLOWERS_1]] - code - src/world/features/vegetation.js
 - [[GREEN_SOIL]] - code - src/world/features/vegetation.js
 - [[LAVA_FALLING]] - code - src/world/features/water.js
 - [[LICHEN]] - code - src/world/features/water.js
@@ -74,7 +72,6 @@ members: 95
 - [[WATER_FALL_FLAG]] - code - src/world/mesher.js
 - [[WATER_FOAM_FLAG]] - code - src/world/mesher.js
 - [[aquiferAt()]] - code - src/world/features/water.js
-- [[biomes.js]] - code - src/world/features/biomes.js
 - [[blockAt()]] - code - tests/water.test.js
 - [[blockIndexOffset]] - code - src/world/features/water.js
 - [[cache]] - code - tests/water.test.js
@@ -89,7 +86,6 @@ members: 95
 - [[featuresvegetation.js]] - code - src/world/features/vegetation.js
 - [[floodStructures()]] - code - src/world/features/water.js
 - [[g]] - code - tests/water.test.js
-- [[generator()]] - code - tests/biomes.test.js
 - [[hash2D()]] - code - src/world/noise.js
 - [[placeCaveFalls()]] - code - src/world/features/water.js
 - [[placeVegetation()]] - code - src/world/features/vegetation.js
@@ -112,32 +108,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 42 edges to [[_COMMUNITY_BLOCK]]
-- 15 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 15 edges to [[_COMMUNITY_blockIndex]]
-- 13 edges to [[_COMMUNITY_blocks.js]]
-- 11 edges to [[_COMMUNITY_structuresindex.js]]
-- 9 edges to [[_COMMUNITY_asie.js]]
-- 9 edges to [[_COMMUNITY_mulberry32]]
-- 8 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 7 edges to [[_COMMUNITY_trees.js]]
+- 29 edges to [[_COMMUNITY_blockIndex]]
+- 28 edges to [[_COMMUNITY_constants.js]]
+- 10 edges to [[_COMMUNITY_structuresindex.js]]
+- 9 edges to [[_COMMUNITY_biomes.test.js]]
+- 9 edges to [[_COMMUNITY_asie.test.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
+- 7 edges to [[_COMMUNITY_minimap.test.js]]
+- 7 edges to [[_COMMUNITY_EliseCity.js]]
+- 7 edges to [[_COMMUNITY_asie.js]]
+- 6 edges to [[_COMMUNITY_withState]]
 - 5 edges to [[_COMMUNITY_EliseGenerator]]
 - 5 edges to [[_COMMUNITY_mesher.js]]
-- 4 edges to [[_COMMUNITY_minimap.test.js]]
+- 4 edges to [[_COMMUNITY_ref_node_assert]]
 - 3 edges to [[_COMMUNITY_buildChunkMesh]]
 - 2 edges to [[_COMMUNITY_ChunkWriter]]
-- 2 edges to [[_COMMUNITY_nature.test.js]]
-- 2 edges to [[_COMMUNITY_audio.test.js]]
+- 2 edges to [[_COMMUNITY_particles.js]]
+- 2 edges to [[_COMMUNITY_citadelle.js]]
+- 2 edges to [[_COMMUNITY_village.js]]
 - 2 edges to [[_COMMUNITY_offline.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_ref_node_test]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[TerrainGenerator.js]] - degree 59, connects to 12 communities
-- [[water.test.js]] - degree 29, connects to 10 communities
-- [[hash2D()]] - degree 52, connects to 9 communities
-- [[featuresvegetation.js]] - degree 41, connects to 5 communities
-- [[water.js]] - degree 34, connects to 5 communities
+- [[TerrainGenerator.js]] - degree 59, connects to 11 communities
+- [[hash2D()]] - degree 52, connects to 11 communities
+- [[water.test.js]] - degree 29, connects to 8 communities
+- [[featuresvegetation.js]] - degree 41, connects to 7 communities
+- [[water.js]] - degree 34, connects to 6 communities

@@ -16,7 +16,7 @@ tags:
 - [[enchantTable.js]] - `contains` [EXTRACTED]
 - [[px()]] - `calls` [EXTRACTED]
 - [[seeded()_7]] - `calls` [EXTRACTED]
-- [[shade()]] - `calls` [EXTRACTED]
+- [[shade()_1]] - `calls` [EXTRACTED]
 - [[sharedResources()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

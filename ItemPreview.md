@@ -12,16 +12,16 @@ tags:
 # ItemPreview
 
 ## Connections
-- [[dot-clear()_8]] - `method` [EXTRACTED]
-- [[dot-constructor()_42]] - `calls` [EXTRACTED]
-- [[dot-constructor()_107]] - `method` [EXTRACTED]
-- [[dot-hide()_1]] - `method` [EXTRACTED]
+- [[dot-clear()]] - `method` [EXTRACTED]
+- [[dot-constructor()_50]] - `calls` [EXTRACTED]
+- [[dot-constructor()_13]] - `method` [EXTRACTED]
+- [[dot-hide()]] - `method` [EXTRACTED]
 - [[dot-init()]] - `method` [EXTRACTED]
 - [[dot-loop()]] - `method` [EXTRACTED]
-- [[dot-place()_3]] - `method` [EXTRACTED]
-- [[dot-prepare()_1]] - `method` [EXTRACTED]
+- [[dot-place()_1]] - `method` [EXTRACTED]
+- [[dot-prepare()]] - `method` [EXTRACTED]
 - [[dot-setObject()]] - `method` [EXTRACTED]
-- [[dot-show()_2]] - `method` [EXTRACTED]
+- [[dot-show()]] - `method` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

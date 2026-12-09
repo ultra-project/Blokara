@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "tir.js"
+community: "getItem"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tirjs
+  - community/getItem
 ---
 
 # CROSSBOW_DAMAGE
@@ -15,4 +15,4 @@ tags:
 - [[tir.js]] - `contains` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tirjs
+#graphify/code #graphify/EXTRACTED #community/getItem

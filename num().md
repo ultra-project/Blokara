@@ -1,18 +1,18 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "ref_node_test"
-location: "L48"
+community: "withState"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_test
+  - community/withState
 ---
 
 # num()
 
 ## Connections
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_test
+#graphify/code #graphify/EXTRACTED #community/withState

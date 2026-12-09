@@ -1,30 +1,35 @@
 ---
-source_file: "src/gameplay/blocks-behaviors.js"
+source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L55"
+community: "voltite.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/voltitejs
 ---
 
 # def()
 
 ## Connections
-- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[boxesOf()]] - `calls` [EXTRACTED]
-- [[canSurvive()]] - `calls` [EXTRACTED]
-- [[connectedState()]] - `calls` [EXTRACTED]
-- [[freeAt()]] - `calls` [EXTRACTED]
-- [[onBroken()]] - `calls` [EXTRACTED]
-- [[partnerOf()]] - `calls` [EXTRACTED]
-- [[railShape()]] - `calls` [EXTRACTED]
-- [[removeBlock()]] - `calls` [EXTRACTED]
-- [[settleAround()]] - `calls` [EXTRACTED]
-- [[sturdy()]] - `calls` [EXTRACTED]
-- [[toggle()]] - `calls` [EXTRACTED]
-- [[topSupport()]] - `calls` [EXTRACTED]
-- [[updateConnectionsAround()]] - `calls` [EXTRACTED]
+- [[doorTick()]] - `calls` [EXTRACTED]
+- [[emitPower()]] - `calls` [EXTRACTED]
+- [[extend()]] - `calls` [EXTRACTED]
+- [[ignite()]] - `calls` [EXTRACTED]
+- [[instrumentOf()]] - `calls` [EXTRACTED]
+- [[isConductor()]] - `calls` [EXTRACTED]
+- [[movability()]] - `calls` [EXTRACTED]
+- [[pistonTick()]] - `calls` [EXTRACTED]
+- [[plateTick()]] - `calls` [EXTRACTED]
+- [[playNote()]] - `calls` [EXTRACTED]
+- [[pressPlate()]] - `calls` [EXTRACTED]
+- [[reactDelay()]] - `calls` [EXTRACTED]
+- [[resolvePush()]] - `calls` [EXTRACTED]
+- [[retract()]] - `calls` [EXTRACTED]
+- [[strongPower()]] - `calls` [EXTRACTED]
+- [[updateNetwork()]] - `calls` [EXTRACTED]
+- [[voltite.js]] - `contains` [EXTRACTED]
+- [[voltiteFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/voltitejs

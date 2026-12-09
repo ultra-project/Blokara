@@ -1,19 +1,19 @@
 ---
 type: community
-members: 30
+members: 29
 ---
 
 # music.js
 
-**Members:** 30 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[dot-constructor()_76]] - code - src/audio/music.js
+- [[dot-constructor()_68]] - code - src/audio/music.js
 - [[dot-ensureBus()]] - code - src/audio/music.js
 - [[dot-moodFor()]] - code - src/audio/music.js
 - [[dot-play()_1]] - code - src/audio/music.js
-- [[dot-stop()_23]] - code - src/audio/music.js
-- [[dot-update()_19]] - code - src/audio/music.js
+- [[dot-stop()_18]] - code - src/audio/music.js
+- [[dot-update()_16]] - code - src/audio/music.js
 - [[FIRST_DELAY]] - code - src/audio/music.js
 - [[LENGTHS]] - code - src/audio/music.js
 - [[MOODS]] - code - src/audio/music.js
@@ -21,7 +21,7 @@ members: 30
 - [[PAD_HARMONICS]] - code - src/audio/music.js
 - [[PIANO_HARMONICS]] - code - src/audio/music.js
 - [[SILENCE]] - code - src/audio/music.js
-- [[STEPS_3]] - code - src/audio/music.js
+- [[STEPS_4]] - code - src/audio/music.js
 - [[bell()]] - code - src/audio/music.js
 - [[composePiece()]] - code - src/audio/music.js
 - [[createMusicBus()]] - code - src/audio/music.js
@@ -36,7 +36,6 @@ members: 30
 - [[scaleLadder()]] - code - src/audio/music.js
 - [[scheduleEvent()]] - code - src/audio/music.js
 - [[seededRandom()]] - code - src/audio/music.js
-- [[shared()]] - code - src/audio/synth.js
 - [[wave()]] - code - src/audio/synth.js
 
 ## Live Query (requires Dataview plugin)
@@ -47,14 +46,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_audio.test.js]]
+- 8 edges to [[_COMMUNITY_audio.test.js]]
 - 7 edges to [[_COMMUNITY_offline.js]]
-- 3 edges to [[_COMMUNITY_ref_node_test]]
-- 3 edges to [[_COMMUNITY_synth.js]]
+- 5 edges to [[_COMMUNITY_initAudioAndParticles]]
+- 3 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_synth.js]]
 
 ## Top bridge nodes
 - [[music.js]] - degree 25, connects to 4 communities
 - [[composePiece()]] - degree 9, connects to 3 communities
+- [[MusicDirector]] - degree 10, connects to 2 communities
 - [[renderWav()]] - degree 7, connects to 2 communities
-- [[encodeWav()]] - degree 3, connects to 2 communities
-- [[shared()]] - degree 3, connects to 2 communities
+- [[wave()]] - degree 5, connects to 2 communities
