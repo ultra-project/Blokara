@@ -488,6 +488,14 @@ document.getElementById('options-btn').addEventListener('click', () => {
 document.getElementById('quit-btn').addEventListener('click', () => quitToTitle());
 
 document.addEventListener('keydown', (e) => {
+  // Recherche du Créatif (qui prend le focus à l'ouverture) : la touche d'inventaire ne s'y écrit pas
+  // tant que la recherche est vide (ni quand elle se répète parce qu'on la tient enfoncée) : elle referme l'écran.
+  if (screen.isOpen && e.target instanceof HTMLInputElement && e.target.classList.contains('search')
+    && keybinds.matches('inventory', e.code) && (e.repeat || e.target.value === '')) {
+    e.preventDefault();
+    if (!e.repeat) screen.close();
+    return;
+  }
   if (e.target instanceof HTMLInputElement && e.code !== 'Escape') return; // saisie dans un champ (recherche, seed)
   if (keybinds.matches('hideHud', e.code)) { e.preventDefault(); document.body.classList.toggle('no-hud'); }
   if (keybinds.matches('debug', e.code)) { e.preventDefault(); hud.toggleDebug(); }
