@@ -15,6 +15,7 @@ import { EFFECT_INFO } from '../gameplay/potions.js';
 import { takeFurnaceXp } from '../gameplay/BlockEntities.js';
 import { events } from '../events.js';
 import { lang } from '../i18n.js';
+import { ItemPreview } from './ItemPreview.js';
 
 const FAV_KEY = 'blokara.creative.favoris';
 const RECENT_KEY = 'blokara.creative.recents';
@@ -70,10 +71,14 @@ export class InventoryScreen {
 
     this.root.addEventListener('mousedown', (e) => this.onMouseDown(e));
     this.root.addEventListener('contextmenu', (e) => e.preventDefault());
+    this.root.addEventListener('mouseleave', () => this.preview?.hide());
     this.root.addEventListener('mouseover', (e) => {
       const el = e.target.closest('[data-ref]');
       const ref = el ? this.refs[Number(el.dataset.ref)] : null;
       if (ref) this.paintOver(Number(el.dataset.ref), e);
+      // Créatif : aperçu 3D de l'objet survolé dans la palette (pas pendant qu'on tient une pile).
+      if (ref?.group === 'creative' && ref.id && !this.cursor) (this.preview ??= new ItemPreview()).show(ref.id, el, itemName(ref.id));
+      else this.preview?.hide();
       this.hovered = ref?.get() ?? null;
       this.renderFooter();
     });
@@ -98,6 +103,7 @@ export class InventoryScreen {
     if (kind === 'enchantement' && be) this.shelves = countBookshelves(this.player.world, be.x, be.y, be.z);
     this.build();
     this.root.classList.remove('hidden');
+    this.root.classList.add('still'); // les reconstructions suivantes (onglets, recherche) ne rejouent pas l'animation d'ouverture
     document.exitPointerLock();
   }
 
@@ -111,6 +117,7 @@ export class InventoryScreen {
     }
     this.craft = [];
     this.cursor = null;
+    this.preview?.hide();
     this.kind = null;
     this.be = null;
     this.root.className = 'modal hidden';
@@ -231,7 +238,7 @@ export class InventoryScreen {
     const bag = grid(Array.from({ length: 27 }, (_, i) => slot(this.invRef(9 + i))), 9);
     const hot = grid(Array.from({ length: 9 }, (_, i) => slot(this.invRef(i), '', `<span class="num">${i + 1}</span>`)), 9);
 
-    this.root.className = 'modal';
+    this.root.className = this.root.classList.contains('still') ? 'modal still' : 'modal';
     this.root.innerHTML = `<div class="frame panel">
       <header class="panel-head"><span class="panel-icon">${icon(SCREEN_ICONS[k] ?? 'cube')}</span><h1>${title}</h1>
         ${subtitle ? `<span class="panel-sub">${subtitle}</span>` : ''}
@@ -296,7 +303,7 @@ export class InventoryScreen {
       : `<div class="big-icon empty">${icon('cube')}</div><p class="dmeta">Clique sur un objet pour voir sa fiche.<br>Survole-le puis appuie sur 1–9 pour le ranger directement dans ta barre.</p>`;
     const hotCells = Array.from({ length: 9 }, (_, i) => slot(this.invRef(i), '', `<span class="num">${i + 1}</span>`));
     const TRASH = `<span class="keep">${icon('trash')}</span>`;
-    this.root.className = 'modal';
+    this.root.className = this.root.classList.contains('still') ? 'modal still' : 'modal';
     this.root.innerHTML = `<div class="frame panel creative-panel">
       <header class="panel-head"><span class="panel-icon">${icon('sparkle')}</span><h1>Créatif</h1>
         <label class="search-box">${icon('search')}<input class="search" type="text" placeholder="Tape pour chercher un bloc, une fleur, un outil…" value="${escapeHtml(this.search ?? '')}"></label>

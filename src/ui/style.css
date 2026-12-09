@@ -143,6 +143,7 @@ kbd { display: inline-flex; align-items: center; justify-content: center; min-wi
   background: rgba(214, 228, 245, 0.28); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); z-index: 5; animation: fade-in 0.2s ease-out; }
 .modal > .panel, .modal > .death-card, .modal > .pause-layout { animation: pop-in 0.25s cubic-bezier(0.2, 1.1, 0.3, 1); zoom: var(--ui-scale); }
 @keyframes fade-in { from { opacity: 0; } }
+.modal.still, .modal.still > .panel { animation: none; }
 @keyframes pop-in { from { transform: translateY(10px) scale(0.98); opacity: 0; } }
 
 /* --- Cases d'objets -------------------------------------------------------------------- */
@@ -643,3 +644,16 @@ body.no-hud #effects, body.in-title #effects { display: none; }
 .brewing .bottles { display: flex; gap: 10px; }
 .brewing .cook .fill { background: #8a4ad8; }
 .brewing .fuel-left { font: 500 12px var(--body); color: var(--ink-soft); }
+
+/* Aperçu 3D au survol d'un objet de la palette Créatif. */
+#item-preview { position: fixed; z-index: 40; pointer-events: none; width: 192px; box-sizing: border-box; padding: 12px 12px 14px; border-radius: 20px;
+  background: rgba(255, 255, 255, 0.78); border: 1px solid rgba(255, 255, 255, 0.9); box-shadow: var(--shadow);
+  backdrop-filter: blur(18px) saturate(1.3); -webkit-backdrop-filter: blur(18px) saturate(1.3); text-align: center; color: var(--ink); }
+#item-preview.hidden { display: none; }
+#item-preview .ip-view { width: 168px; height: 168px; border-radius: 14px;
+  background: radial-gradient(circle at 50% 38%, #ffffff 0%, #e6f0fb 60%, #d3e3f6 100%); }
+#item-preview.no-3d .ip-view { display: none; }
+#item-preview .ip-view canvas { display: block; width: 168px !important; height: 168px !important; }
+#item-preview .ip-name { margin: 10px 0 0; font: 700 15px var(--title); }
+#item-preview .ip-sub { margin: 2px 0 0; font: 500 12px var(--body); color: var(--ink-soft); }
+#item-preview .ip-sub:empty { display: none; }
