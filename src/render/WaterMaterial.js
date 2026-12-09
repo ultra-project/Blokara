@@ -21,8 +21,17 @@ export function createWaterMaterial() {
       uDaylight: { value: 1 },
       uAmbient: { value: new THREE.Color(0, 0, 0) },
       uFogFloor: { value: 0.02 },
+      // Météo (render/Weather.js) : la pluie crible la surface d'anneaux carrés.
+      uRainAmt: { value: 0 },
+      uPrecipMap: { value: null },
+      uPrecipOrigin: { value: new THREE.Vector2(0, 0) },
+      uPrecipSize: { value: 256 },
+      uPrecipEdge: { value: new THREE.Vector3(1, 0, 0) },
     },
   ]);
+  const empty = new THREE.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1, THREE.RGBAFormat);
+  empty.needsUpdate = true;
+  uniforms.uPrecipMap.value = empty;
 
   const material = new THREE.ShaderMaterial({
     uniforms,
@@ -74,6 +83,11 @@ export function createWaterMaterial() {
       uniform vec3 uSunColor;
       uniform vec3 uSkyColor;
       uniform float uDaylight;
+      uniform float uRainAmt;
+      uniform sampler2D uPrecipMap;
+      uniform vec2 uPrecipOrigin;
+      uniform float uPrecipSize;
+      uniform vec3 uPrecipEdge;
       varying vec3 vWorldPos;
       varying vec3 vColor;
       varying vec3 vNormal;
@@ -121,6 +135,28 @@ export function createWaterMaterial() {
         float alpha = 0.7 + fresnel * 0.25;
         vec3 lit = skyC * shade + glow;
 
+        // Pluie : chaque goutte ouvre un anneau carré d'un pixel qui s'élargit (deux couches décalées),
+        // et des points d'impact scintillent. Seulement sous le ciel ouvert et là où il pleut.
+        if (uRainAmt > 0.01 && vFall < 0.5 && vNormal.y > 0.5) {
+          vec2 pUv = (vWorldPos.xz - uPrecipOrigin) / uPrecipSize;
+          float pr = (pUv.x < 0.0 || pUv.y < 0.0 || pUv.x > 1.0 || pUv.y > 1.0) ? uPrecipEdge.r : texture2D(uPrecipMap, pUv).r;
+          float k = uRainAmt * pr * smoothstep(0.86, 0.985, vLight.x);
+          vec2 wPx = floor(vWorldPos.xz * 16.0);
+          float rings = 0.0;
+          for (int layer = 0; layer < 2; layer++) {
+            float off = float(layer) * 4.0;
+            vec2 cellR = floor((wPx + off) / 10.0);
+            vec2 lp = wPx + off - cellR * 10.0 - 4.5;
+            float d = max(abs(lp.x), abs(lp.y));
+            float ph = uTime * (1.5 + float(layer) * 0.4) + h12(cellR + off * 3.1) * 9.0;
+            float r = fract(ph);
+            float on = step(h12(cellR + floor(ph) * 1.37 + off), k * 0.85);
+            rings = max(rings, on * step(abs(d - r * 5.0), 0.5) * (1.0 - r));
+          }
+          float hit = step(0.992 - k * 0.012, h12(wPx + floor(uTime * 14.0) * vec2(3.1, 7.7)));
+          color = mix(color, vec3(0.82, 0.9, 1.0) * (skyC * shade + glow), min(1.0, rings * 0.6 + hit * 0.8));
+          alpha = min(1.0, alpha + rings * 0.12 + k * 0.05);
+        }
         if (vFall > 0.5) {
           // Ruissellement : une colonne de pixels (1/16 de bloc) = une traînée, chacune à sa vitesse ;
           // le défilement avance pixel par pixel, pour rester dans le style tout en carrés.

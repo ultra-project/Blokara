@@ -433,14 +433,14 @@ export class World {
     if (!chunk.group.parent) this.scene.add(chunk.group);
   }
 
-  /** Pose les maillages en attente, au moins un par image, dans la limite du budget. */
+  /** Pose les maillages en attente, au moins un par image, dans la limite du budget (plus large au chargement). */
   applyMeshes() {
     if (!this.meshQueue.length) return;
     const t0 = performance.now();
     do {
       const { chunk, mesh, version } = this.meshQueue.shift();
       this.placeMesh(chunk, mesh, version);
-    } while (this.meshQueue.length && performance.now() - t0 < this.meshBudgetMs);
+    } while (this.meshQueue.length && performance.now() - t0 < (this.eager ? Math.max(10, this.meshBudgetMs) : this.meshBudgetMs));
   }
 
   unloadFar(cx, cz) {

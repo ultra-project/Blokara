@@ -23,8 +23,10 @@
 //   info.x = motif + 64 × variante (variante : tuile de sprite, moitié de porte, fil du bois…)
 //   info.y = type de face + 8 × (u + 64 × v), u et v en seizièmes (sprites seulement)
 //   info.z = ombrage directionnel × teinte de colonne × occlusion ambiante
+import { STATION_MODELS, STATION_VARIANT, stationRole, stationOffset, stationEndsX } from './stationModels.js';
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS, BLOCK_STYLE } from './blocks.js';
 import { CATCH } from './flammability.js';
+import { TEX_SET, texVariant } from './blockTextures.js';
 const PATTERN_COUNT = PATTERNS.length;
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
@@ -55,6 +57,7 @@ export const FACE_SPRITE_SWAY = 5;  // idem, agitée par le vent (plantes d'un b
 export const FACE_SPRITE_LOW = 6;   // moitié basse d'une plante haute
 export const FACE_SPRITE_HIGH = 7;  // moitié haute d'une plante haute
 const VARIANT = 64;                 // info.x = motif + VARIANT × variante
+export const BEACON_CORE_VARIANT = 40; // motif du verre : cœur d'étoile de la balise (TerrainMaterial.js)
 const GLOW_VARIANT = 7;             // face FACE_FLAME qui garde la couleur du sommet (voltite, TerrainMaterial.js)
 
 // --- Tables précalculées pour la boucle chaude -------------------------------------------------
@@ -287,6 +290,8 @@ export function modelBoxes(def, conn = 0) {
 
 function computeBoxes(def, conn) {
   const st = def.state;
+  const station = STATION_MODELS[def.model];
+  if (station) return rotateAll(station.boxes.map((b) => B(...b)), st.facing ?? 'n');
   switch (def.model) {
     case 'slab':
       return st.type === 'double' ? [B(0, 0, 0, 16, 16, 16)] : st.type === 'top' ? [B(0, 8, 0, 16, 16, 16)] : [B(0, 0, 0, 16, 8, 16)];
@@ -461,12 +466,6 @@ function computeBoxes(def, conn) {
       const back = 6 + 2 * ((st.delay ?? 1) - 1);
       return rotateAll([B(0, 0, 0, 16, 2, 16, 'stone'), B(7, 2, 2, 9, 7, 4, 'pin'), B(7, 2, back, 9, 7, back + 2, 'pin')], st.facing);
     }
-    case 'stonecutter':
-      return rotateAll([B(0, 0, 0, 16, 9, 16), B(1, 9, 7.5, 15, 15, 8.5, 'metal')], st.facing);
-    case 'grindstone':
-      return rotateAll([B(2, 0, 6, 4, 12, 10, 'handle'), B(12, 0, 6, 14, 12, 10, 'handle'), B(4, 4, 2, 12, 16, 14, 'stone')], st.facing);
-    case 'anvil':
-      return rotateAll([B(2, 0, 2, 14, 4, 14), B(4, 4, 3, 12, 5, 13), B(6, 5, 4, 10, 10, 12), B(3, 10, 0, 13, 16, 16)], st.facing);
     case 'chest': {
       // Coffre (décrit pour `facing = n`, façade au nord) : caisse de 14 × 10 × 14, couvercle de 4 de
       // haut par-dessus, moraillon qui pend du couvercle sur la façade. Rendu : chestBoxesOpen et pushModel.
@@ -529,6 +528,16 @@ function computeBoxes(def, conn) {
         : [B(7.25, 0, 7.25, 8.75, 13, 8.75), B(6.5, 13, 6.5, 9.5, 16, 9.5)], st.facing);
     case 'conduit':
       return [B(5, 5, 5, 11, 11, 11)];
+    // Boîte à clapet : cube plein, ou seulement la coque basse quand le couvercle est soulevé (render/shellBoxes.js).
+    case 'shellbox':
+      return [st.ouvert ? B(0, 0, 0, 16, 12, 16) : B(0, 0, 0, 16, 16, 16)];
+    // Mannequin d'armurier : le terrain ne dessine que le socle de pierre lisse ; le support de bois et son
+    // armure sont des objets à part (render/mannequins.js), qui bougent et prennent des poses.
+    case 'mannequin':
+      return st.half === 'lower' ? [B(1, 0, 1, 15, 1, 15, 'stone')] : [];
+    // Balise : coque de verre, socle d'obsidienne, cœur d'étoile lumineux (styles lus par pushBeacon et les icônes).
+    case 'beacon':
+      return [B(0, 0, 0, 16, 16, 16, 'bglass'), B(2, 0.01, 2, 14, 3, 14, 'bobs'), B(3, 3, 3, 13, 13, 13, 'bcore')];
     // Mobilier (lot 3b). Décrits pour `facing = n` : la face avant (texte, image, objets) regarde −Z.
     case 'sign':
       return rotateAll(st.mur ? [B(0, 4, 14.5, 16, 12, 16)]
@@ -697,6 +706,10 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
             type = end ? FACE_TOP : FACE_SIDE;
             const rot = !end && (ba === 1 || (ba === 2 && dx !== 0));
             pat = def.patternId + VARIANT * (end ? (FRONT[id] === f ? 8 : 6) : 6 + (rot ? 1 : 0));
+          } else if (TEX_SET[id] >= 0) {
+            // Texture peinte (blockTextures.js) : motif 'none' et numéro de tuile ; bottes couchées comprises.
+            const rot = axis !== 0 && which === 'side' && (axis === 1 || dx !== 0);
+            pat = VARIANT * texVariant(id, f, rot, axis !== 0 ? which : null);
           } else pat += VARIANT * (WOOD[id] + (FRONT[id] === f ? 1 : 0));
           const base = def[which];
           const start = solid.pos.length / 3;
@@ -735,7 +748,8 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
  * (force le type de face), skip (masque de faces à ne pas dessiner).
  */
 function pushBox(t, def, x, y, z, b, tint, o) {
-  const pattern = o?.pattern ?? def.patternId;
+  const tex = o?.pattern === undefined && o?.variant === undefined && TEX_SET[def.num] >= 0; // escaliers, dalles, tapis…
+  const pattern = tex ? 0 : o?.pattern ?? def.patternId;
   const flame = o?.type === FACE_FLAME;
   for (let f = 0; f < 6; f++) {
     if (o?.skip && (o.skip >> f) & 1) continue;
@@ -751,7 +765,7 @@ function pushBox(t, def, x, y, z, b, tint, o) {
     }
     const front = lightAt(bx, by, bz);
     const color = o?.color ?? def[face.which];
-    const variant = o?.variant === undefined ? WOOD[def.num] : typeof o.variant === 'function' ? o.variant(f) : o.variant;
+    const variant = tex ? texVariant(def.num, f) : o?.variant === undefined ? WOOD[def.num] : typeof o.variant === 'function' ? o.variant(f) : o.variant;
     const infoX = pattern + VARIANT * variant;
     const type = o?.type ?? face.type;
     const start = t.pos.length / 3;
@@ -863,11 +877,28 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       }
       return;
     case 'chest': pushChest(t, def, x, y, z, tint); return;
+    case 'shellbox': {
+      // Motif poli, variante 9 (coque) ; dessus ouvert : variante 10 (cavité).
+      const open = !!st.ouvert;
+      for (const b of modelBoxes(def)) pushBox(t, def, x, y, z, b, tint, { variant: (f) => (open && FACES[f].dir[1] === 1 ? 10 : 9) });
+      return;
+    }
+    case 'beacon': {
+      // Balise : le cœur (motif du verre, variante 40, opaque et lumineux) et le socle d'obsidienne d'abord,
+      // puis la coque de verre transparente.
+      for (const b of modelBoxes(def)) {
+        if (b[6] === 'bobs') pushBox(t, def, x, y, z, b, tint, { color: [0.1, 0.07, 0.14], pattern: PATTERN.obsidian, variant: 0 });
+        else if (b[6] === 'bcore') pushBox(t, def, x, y, z, b, tint, { color: [0.62, 0.95, 0.98], pattern: PATTERN.glass, variant: BEACON_CORE_VARIANT });
+        else pushBox(t, def, x, y, z, b, tint, { pattern: PATTERN.glass, variant: 0 });
+      }
+      return;
+    }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
-    case 'stonecutter': case 'grindstone': case 'anvil': case 'lectern': case 'cauldron': case 'bell':
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': pushStation(t, def, x, y, z, tint); return;
+    case 'lectern': case 'cauldron': case 'bell':
     case 'campfire': case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
-    case 'scaffold': case 'straw_bed': case 'pickle': case 'big_leaf': case 'azalea': case 'howler':
+    case 'scaffold': case 'straw_bed': case 'pickle': case 'big_leaf': case 'azalea': case 'howler': case 'mannequin':
       if (def.model === 'pot' && st.plante && st.plante !== 'vide') pushPotPlant(t, st.plante, x, y, z, tint, sky, blk);
       for (const b of modelBoxes(def)) {
         const style = b[6];
@@ -1145,6 +1176,18 @@ function pushWorkbench(t, def, x, y, z, tint) {
     }
     const skip = name === 'whandle' && b[1] === 15 / 16 ? 2 : WB_SKIP[name] ?? 0;
     pushBox(t, def, x, y, z, b, tint, { skip, variant });
+  }
+}
+
+/** Postes de travail (stationModels.js) : chaque face reçoit STATION_VARIANT + 16 × sorte + rôle. */
+function pushStation(t, def, x, y, z, tint) {
+  const model = STATION_MODELS[def.model];
+  const front = FRONT_FACE[def.state.facing] ?? 5;
+  const base = STATION_VARIANT + 16 * model.kind + stationOffset(model, def);
+  for (const b of modelBoxes(def)) {
+    const name = b[6];
+    const alongX = stationEndsX(model, name, b, def.state.facing);
+    pushBox(t, def, x, y, z, b, tint, { skip: model.skip?.[name] ?? 0, variant: (f) => base + stationRole(model, name, f, front, alongX) });
   }
 }
 

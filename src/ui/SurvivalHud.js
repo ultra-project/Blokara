@@ -34,13 +34,13 @@ export class SurvivalHud {
       this.levelEl.classList.toggle('zero', p.xp.level === 0);
     }
     const list = p.vitals.effects.filter((e) => EFFECT_INFO[e.type]);
-    const sig = list.map((e) => `${e.type}:${Math.ceil(e.seconds)}`).join('|');
+    const sig = list.map((e) => `${e.type}${e.level ?? 1}:${Math.ceil(e.seconds)}`).join('|');
     if (sig !== this.lastEffects) {
       this.lastEffects = sig;
       this.effectsEl.innerHTML = list.map((e) => {
         const info = EFFECT_INFO[e.type];
         const s = Math.ceil(e.seconds);
-        return `<div class="effect" style="--c:${info.color}"><i></i><span>${info.name}</span><b>${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}</b></div>`;
+        return `<div class="effect" style="--c:${info.color}"><i></i><span>${info.name}${(e.level ?? 1) > 1 ? ' II' : ''}</span><b>${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}</b></div>`;
       }).join('');
     }
     const fade = this.sleep?.fade ?? 0;

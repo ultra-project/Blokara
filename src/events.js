@@ -25,6 +25,7 @@
 //   mob:shoot    { mob, x, y, z, type, kind } tir d'une boule de feu
 //   ui:click     {}
 //   world:ready  {}
+//   achievement:unlock { id, tier }        succès débloqué (gameplay/achievements.js)
 const listeners = new Map();
 
 export const events = {

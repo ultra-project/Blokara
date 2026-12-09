@@ -43,12 +43,19 @@ export class Vitals {
     return this.effect(type) !== null;
   }
 
+  /** Niveau de l'effet actif (0 s'il est absent ; 1 par défaut, 2 pour une balise au pouvoir renforcé). */
+  effectLevel(type) {
+    let lvl = 0;
+    for (const e of this.effects) if (e.type === type && e.seconds > 0) lvl = Math.max(lvl, e.level ?? 1);
+    return lvl;
+  }
+
   /** Ajoute (ou prolonge) un effet. Les effets instantanés (soin) s'appliquent tout de suite. */
-  addEffect(type, seconds, { amount = 0 } = {}) {
+  addEffect(type, seconds, { amount = 0, level = 1 } = {}) {
     if (type === 'soin') { this.heal(amount || 4); return; }
     const cur = this.effect(type);
-    if (cur) cur.seconds = Math.max(cur.seconds, seconds);
-    else this.effects.push({ type, seconds });
+    if (cur) { cur.seconds = Math.max(cur.seconds, seconds); if (level > 1 || cur.level) cur.level = Math.max(cur.level ?? 1, level); }
+    else this.effects.push(level > 1 ? { type, seconds, level } : { type, seconds });
   }
 
   addExhaustion(x) {
@@ -67,6 +74,9 @@ export class Vitals {
   damage(amount, source = 'inconnu', { bypass = false } = {}) {
     if (this.dead || amount <= 0) return false;
     if (!bypass && this.invulnerable > 0) return false;
+    // Résistance (balise) : -20 % des coups par niveau, jamais moins d'un demi-cœur.
+    const res = bypass ? 0 : this.effectLevel('resistance');
+    if (res) amount = Math.max(1, Math.round(amount * (1 - 0.2 * res)));
     this.health = Math.max(0, this.health - amount);
     if (!bypass) this.invulnerable = 0.5;
     this.addExhaustion(0.1);
@@ -117,7 +127,7 @@ export class Vitals {
     } else t.poison = 0;
     if (this.hasEffect('regeneration')) {
       t.potionRegen = (t.potionRegen ?? 0) + dt;
-      if (t.potionRegen >= 2.5) { t.potionRegen = 0; this.heal(1); }
+      if (t.potionRegen >= 2.5 / this.effectLevel('regeneration')) { t.potionRegen = 0; this.heal(1); }
     } else t.potionRegen = 0;
     const fireProof = this.hasEffect('resistance_feu');
     const breathes = this.hasEffect('respiration');
