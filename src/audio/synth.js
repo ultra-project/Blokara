@@ -807,3 +807,19 @@ export function signSound(ctx, out, t) {
   });
   return 1;
 }
+
+// --- Lot 6a : créatures ---------------------------------------------------------------------------------
+
+/** Champignons coupés : coups de ciseaux, petits « pops » mous, souffle de spores. */
+export function sporeSound(ctx, out, t) {
+  for (let i = 0; i < 2; i++) {
+    const s = t + i * 0.09;
+    noise(ctx, s, 0.04).connect(filter(ctx, 'highpass', 4000, 1)).connect(envAD(ctx, s, 0.001, 0.03, 0.5)).connect(out);
+  }
+  for (let i = 0; i < 5; i++) {
+    const s = t + 0.15 + i * rand(0.04, 0.08);
+    sweepOsc(ctx, s, 'sine', rand(500, 800), rand(180, 260), 0.06).connect(envAD(ctx, s, 0.002, 0.05, 0.3)).connect(out);
+  }
+  noise(ctx, t + 0.2, 0.7, 'pink').connect(filter(ctx, 'lowpass', 1200, 0.7)).connect(envASR(ctx, t + 0.2, 0.2, 0.2, 0.3, 0.25)).connect(out);
+  return 0.95;
+}

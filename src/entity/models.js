@@ -135,9 +135,20 @@ function paintedBox(atlas, size, origin, density, paint, seed, legacy = 0) {
 // Une pièce : { name, size [l, h, p], pivot (articulation, relative au parent), center (centre de la boîte
 // par rapport au pivot), rot (pose de repos), parent, geo (clé de géométrie partagée), paint }.
 
-function vache() {
-  const cream = rgb(0xece2c8), russet = rgb(0x96482a), hoof = rgb(0x3c3028), pink = rgb(0xe2a096);
-  const coat = (p) => (vnoise(p.mx * 2.3 + 5, p.my * 2.3, p.mz * 2.3, 11) > 0.5 ? russet : cream);
+/**
+ * Vache. Robes de climat : « froid » (race des hautes terres : longs poils roux en mèches, frange sur les yeux,
+ * franges du ventre, larges cornes claires à pointe sombre, mufle noir) ; « chaud » (race à bosse : robe
+ * gris perle, bosse au garrot, fanon sous le cou, longues oreilles tombantes, cornes courtes sombres).
+ */
+function vache(key = '') {
+  if (key === 'froid') return vacheFroide();
+  if (key === 'chaud') return vacheChaude();
+  return vacheTemperee();
+}
+
+function vacheTemperee(pal = {}) {
+  const cream = rgb(pal.cream ?? 0xece2c8), russet = rgb(pal.russet ?? 0x96482a), hoof = rgb(0x3c3028), pink = rgb(0xe2a096);
+  const coat = pal.coat ?? ((p) => (vnoise(p.mx * 2.3 + 5, p.my * 2.3, p.mz * 2.3, 11) > 0.5 ? russet : cream));
   const leg = (p) => (p.y < -0.2 ? hoof : coat(p));
   const legSpec = { size: [0.22, 0.62, 0.22], center: [0, -0.31, 0], paint: leg };
   return {
@@ -173,7 +184,116 @@ function vache() {
   };
 }
 
-function cochon() {
+/**
+ * Vache à champignons (champs de champignons) : robe rouge vif marbrée de mycélium blanc et chapeaux rouges
+ * à points blancs ; robe « brune » : brun chocolat et chapeaux bruns aplatis. Les chapeaux poussent sur le
+ * dos et sur la tête.
+ */
+function vache_champignon(key = 'rouge') {
+  const brown = key === 'brune';
+  const base = rgb(brown ? 0x6e4a32 : 0xa8241c), myc = rgb(brown ? 0xcab69a : 0xe8e0d4);
+  const coat = (p) => {
+    const n = vnoise(p.mx * 3 + 9, p.my * 3, p.mz * 3, 1141);
+    if (n > 0.62) return vnoise(p.mx * 18, p.my * 18, p.mz * 18, 1142) > 0.5 ? myc : mul(myc, 0.92); // mycélium
+    return hash(Math.round(p.mx * 30), Math.round(p.my * 30), Math.round(p.mz * 30), 1143) > 0.9 ? mul(base, 0.85) : base;
+  };
+  const def = vacheTemperee({ cream: brown ? 0xcab69a : 0xe8e0d4, russet: brown ? 0x6e4a32 : 0xa8241c, coat });
+  const capC = rgb(brown ? 0x9a6a44 : 0xd02a22), gill = rgb(0xe8dcc8), stipe = rgb(0xece4d6);
+  const cap = (p) => {
+    if (p.face === 'ny') return gill;
+    if (!brown && hash(p.i, p.j, p.face.length, 1144) > 0.72) return rgb(0xfaf6ee); // points blancs
+    return hash(p.i, p.j, 3, 1145) > 0.8 ? mul(capC, 0.86) : capC;
+  };
+  const shroom = (name, parent, x, y, z, s = 1, tilt = 0) => [
+    { name: `${name}S`, parent, geo: 'shroomStipe', size: [0.06, 0.14, 0.06], pivot: [x, y, z], center: [0, 0.07, 0], rot: [0, 0, tilt], paint: () => stipe },
+    { name: `${name}C`, parent: `${name}S`, geo: brown ? 'shroomCapFlat' : 'shroomCap', size: brown ? [0.24 * s, 0.05, 0.24 * s] : [0.18 * s, 0.1, 0.18 * s], pivot: [0, 0.15, 0], paint: cap },
+  ];
+  def.parts.push(
+    ...shroom('mA', 'body', 0.14, 0.35, 0.3, 1, 0.1), ...shroom('mB', 'body', -0.16, 0.35, -0.05, 1.2, -0.15),
+    ...shroom('mC', 'body', 0.1, 0.35, -0.38, 0.9, 0.2), ...shroom('mD', 'head', 0.02, 0.25, 0.05, 0.9, 0),
+  );
+  return def;
+}
+
+function vacheFroide() {
+  const ginger = rgb(0xb0602c), light = rgb(0xd08a48), dark = rgb(0x70361a), muzzle = rgb(0x2e2420), hoof = rgb(0x2a201a);
+  // Mèches : bruit étiré à la verticale, reflets clairs et creux sombres.
+  const shag = (p) => {
+    const n = vnoise(p.mx * 16, p.my * 3.5, p.mz * 16, 1101);
+    return n > 0.66 ? light : n < 0.3 ? dark : mix(ginger, light, (n - 0.3) * 0.6);
+  };
+  const legSpec = { size: [0.24, 0.6, 0.24], center: [0, -0.3, 0], paint: (p) => (p.y < -0.22 ? hoof : shag(p)) };
+  const horn = (p) => (Math.abs(p.x) > 0.11 ? rgb(0x3a3028) : Math.abs(p.x) > 0.05 ? rgb(0xc8b894) : rgb(0xeee2c4));
+  return {
+    kind: 'quad', density: 16, legSwing: 0.55,
+    parts: [
+      { name: 'body', size: [0.8, 0.74, 1.26], pivot: [0, 0.97, 0], paint: shag },
+      { name: 'skirt', parent: 'body', size: [0.86, 0.18, 1.2], pivot: [0, -0.36, 0], paint: (p) => mul(shag(p), 0.85) },
+      {
+        name: 'head', size: [0.52, 0.5, 0.44], pivot: [0, 1.18, 0.62], center: [0, 0, 0.2],
+        paint: (p) => (p.face === 'pz' && p.j === 3 && (p.i === 1 || p.i === p.W - 2) ? rgb(0x15110f) : shag(p)),
+      },
+      { name: 'fringe', parent: 'head', size: [0.56, 0.16, 0.1], pivot: [0, 0.14, 0.42], paint: (p) => mul(shag(p), 1.05) },
+      { name: 'muzzle', parent: 'head', size: [0.36, 0.24, 0.14], pivot: [0, -0.11, 0.47],
+        paint: (p) => (p.face === 'pz' && p.j === 1 && (p.i === 1 || p.i === p.W - 2) ? rgb(0x0e0a08) : muzzle) },
+      { name: 'hornL', parent: 'head', geo: 'hornLong', size: [0.34, 0.08, 0.08], pivot: [0.24, 0.2, 0.14], center: [0.17, 0, 0], rot: [0, 0, 0.3], paint: horn },
+      { name: 'hornR', parent: 'head', geo: 'hornLong', size: [0.34, 0.08, 0.08], pivot: [-0.24, 0.2, 0.14], center: [-0.17, 0, 0], rot: [0, 0, -0.3] },
+      { name: 'earL', parent: 'head', geo: 'ear', size: [0.16, 0.1, 0.06], pivot: [0.26, 0.04, 0.08], center: [0.08, 0, 0], rot: [0, 0, -0.3], paint: shag },
+      { name: 'earR', parent: 'head', geo: 'ear', size: [0.16, 0.1, 0.06], pivot: [-0.26, 0.04, 0.08], center: [-0.08, 0, 0], rot: [0, 0, 0.3] },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.25, 0.6, 0.46] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.25, 0.6, 0.46] },
+      { ...legSpec, name: 'legBL', geo: 'legB', pivot: [0.25, 0.6, -0.46] },
+      { ...legSpec, name: 'legBR', geo: 'legB', pivot: [-0.25, 0.6, -0.46] },
+      { name: 'tail', size: [0.08, 0.6, 0.08], pivot: [0, 1.26, -0.64], center: [0, -0.3, -0.02], rot: [0.12, 0, 0], paint: (p) => (p.y < -0.12 ? dark : ginger) },
+    ],
+  };
+}
+
+function vacheChaude() {
+  const pearl = rgb(0xdcd8d0), ash = rgb(0xa49e96), shade = rgb(0xbcb6ae), muzzle = rgb(0x4a4442), hoof = rgb(0x2e2a28);
+  // Robe courte : gris perle, garrot et bosse plus sombres, poil fin moucheté.
+  const coat = (p) => {
+    const k = vnoise(p.mx * 20, p.my * 20, p.mz * 20, 1111) > 0.7 ? 0.95 : 1;
+    return mul(p.mz > 0.25 && p.my > 0.55 ? ash : p.my < 0.3 ? shade : pearl, k);
+  };
+  const legSpec = { size: [0.2, 0.66, 0.2], center: [0, -0.33, 0], paint: (p) => (p.y < -0.24 ? hoof : coat(p)) };
+  const horn = (p) => (p.y > 0.05 ? rgb(0x2a2624) : rgb(0x5a524a));
+  return {
+    kind: 'quad', density: 16, legSwing: 0.6,
+    parts: [
+      { name: 'body', size: [0.68, 0.66, 1.24], pivot: [0, 0.99, 0], paint: coat },
+      { name: 'hump', parent: 'body', size: [0.36, 0.26, 0.32], pivot: [0, 0.42, 0.38], paint: (p) => mul(ash, vnoise(p.mx * 20, p.my * 20, p.mz * 20, 1112) > 0.6 ? 0.92 : 1) },
+      { name: 'dewlap', parent: 'body', size: [0.1, 0.3, 0.3], pivot: [0, -0.24, 0.58], paint: () => shade },
+      {
+        name: 'head', size: [0.44, 0.48, 0.46], pivot: [0, 1.24, 0.62], center: [0, 0, 0.2],
+        paint: (p) => (p.face === 'pz' && p.j === 3 && (p.i === 1 || p.i === p.W - 2) ? rgb(0x15110f) : coat(p)),
+      },
+      { name: 'muzzle', parent: 'head', size: [0.32, 0.22, 0.14], pivot: [0, -0.12, 0.47],
+        paint: (p) => (p.face === 'pz' && p.j === 1 && (p.i === 1 || p.i === p.W - 2) ? rgb(0x1a1414) : muzzle) },
+      { name: 'hornL', parent: 'head', geo: 'horn', size: [0.07, 0.16, 0.07], pivot: [0.16, 0.26, 0.1], center: [0, 0.08, 0], rot: [-0.2, 0, -0.25], paint: horn },
+      { name: 'hornR', parent: 'head', geo: 'horn', size: [0.07, 0.16, 0.07], pivot: [-0.16, 0.26, 0.1], center: [0, 0.08, 0], rot: [-0.2, 0, 0.25] },
+      { name: 'earL', parent: 'head', geo: 'earLong', size: [0.08, 0.28, 0.06], pivot: [0.24, 0.08, 0.14], center: [0, -0.14, 0], rot: [0, 0, 0.55], paint: (p) => (p.face === 'pz' ? rgb(0xc8a8a0) : coat(p)) },
+      { name: 'earR', parent: 'head', geo: 'earLong', size: [0.08, 0.28, 0.06], pivot: [-0.24, 0.08, 0.14], center: [0, -0.14, 0], rot: [0, 0, -0.55] },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.22, 0.66, 0.46] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.22, 0.66, 0.46] },
+      { ...legSpec, name: 'legBL', geo: 'legB', pivot: [0.22, 0.66, -0.46] },
+      { ...legSpec, name: 'legBR', geo: 'legB', pivot: [-0.22, 0.66, -0.46] },
+      { name: 'tail', size: [0.06, 0.66, 0.06], pivot: [0, 1.28, -0.62], center: [0, -0.33, -0.02], rot: [0.1, 0, 0], paint: (p) => (p.y < -0.2 ? rgb(0x2a2624) : ash) },
+    ],
+  };
+}
+
+/**
+ * Cochon. « froid » : cochon laineux (toison bouclée blond crème, groin et sabots ardoise) ; « chaud » : cochon
+ * de garrigue (peau gris-noir aux soies éparses, crête de soies le long du dos, groin allongé).
+ */
+function cochon(key = '') {
+  if (key === 'froid') return cochonLaineux();
+  if (key === 'chaud') return cochonGarrigue();
+  return cochonTempere();
+}
+
+function cochonTempere() {
   const peach = rgb(0xe8aa96), belly = rgb(0xf2c6b2), dark = rgb(0x4e3e3c), snout = rgb(0xd4827a), hoof = rgb(0x5a4640);
   const coat = (p) => {
     // Large selle sombre sur l'arrière-train, au bord irrégulier.
@@ -208,6 +328,65 @@ function cochon() {
       { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.22, 0.32, -0.36] },
       { name: 'tail', size: [0.06, 0.16, 0.06], pivot: [0, 0.72, -0.52], center: [0, 0.04, -0.03], rot: [-0.6, 0, 0], paint: () => peach },
       { name: 'tailTip', parent: 'tail', size: [0.06, 0.06, 0.12], pivot: [0.03, 0.13, -0.06], rot: [0, 0.5, 0], paint: () => peach },
+    ],
+  };
+}
+
+function cochonLaineux() {
+  const fleece = rgb(0xe6d2a4), curlL = rgb(0xf6e6c0), curlD = rgb(0xb89a68), skin = rgb(0x4a3e3c), hoof = rgb(0x2e2626);
+  // Boucles : petites spirales claires et creux sombres, irréguliers.
+  const wool = (p) => {
+    const n = vnoise(p.mx * 14, p.my * 14, p.mz * 14, 1121);
+    const c = hash(Math.round(p.mx * 30), Math.round(p.my * 30), Math.round(p.mz * 30), 1122);
+    return n > 0.62 ? curlL : n < 0.34 || c > 0.86 ? curlD : fleece;
+  };
+  const legSpec = { size: [0.2, 0.3, 0.2], center: [0, -0.15, 0], paint: (p) => (p.y < -0.08 ? hoof : wool(p)) };
+  return {
+    kind: 'quad', density: 16, legSwing: 0.7,
+    parts: [
+      { name: 'body', size: [0.8, 0.66, 1.1], pivot: [0, 0.6, 0], paint: wool },
+      {
+        name: 'head', size: [0.52, 0.48, 0.42], pivot: [0, 0.64, 0.52], center: [0, 0.02, 0.18],
+        paint: (p) => (p.face === 'pz' && p.j === 2 && (p.i === 1 || p.i === p.W - 2) ? rgb(0x100c0c) : p.face === 'pz' && p.j < 3 ? mul(wool(p), 0.9) : wool(p)),
+      },
+      { name: 'snout', parent: 'head', size: [0.26, 0.18, 0.1], pivot: [0, -0.08, 0.43],
+        paint: (p) => (p.face === 'pz' && p.j === 1 && (p.i === 0 || p.i === p.W - 1) ? rgb(0x161010) : skin) },
+      { name: 'earL', parent: 'head', geo: 'ear', size: [0.18, 0.18, 0.06], pivot: [0.17, 0.22, 0.26], center: [0, -0.05, 0.03], rot: [1.1, 0, -0.25], paint: wool },
+      { name: 'earR', parent: 'head', geo: 'ear', size: [0.18, 0.18, 0.06], pivot: [-0.17, 0.22, 0.26], center: [0, -0.05, 0.03], rot: [1.1, 0, 0.25] },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.24, 0.3, 0.38] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.24, 0.3, 0.38] },
+      { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.24, 0.3, -0.38] },
+      { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.24, 0.3, -0.38] },
+      { name: 'tail', size: [0.08, 0.14, 0.08], pivot: [0, 0.78, -0.56], center: [0, 0.04, -0.03], rot: [-0.6, 0, 0], paint: wool },
+    ],
+  };
+}
+
+function cochonGarrigue() {
+  const slate = rgb(0x46403e), slateL = rgb(0x5e5652), bristle = rgb(0x24201e), snoutC = rgb(0x6a5450), hoof = rgb(0x1e1a18);
+  const hide = (p) => {
+    const h = hash(Math.round(p.mx * 32), Math.round(p.my * 32), Math.round(p.mz * 32), 1131);
+    return h > 0.9 ? bristle : h > 0.8 ? slateL : vnoise(p.mx * 6, p.my * 6, p.mz * 6, 1132) > 0.6 ? slateL : slate;
+  };
+  const legSpec = { size: [0.16, 0.36, 0.16], center: [0, -0.18, 0], paint: (p) => (p.y < -0.12 ? hoof : hide(p)) };
+  return {
+    kind: 'quad', density: 16, legSwing: 0.75,
+    parts: [
+      { name: 'body', size: [0.62, 0.54, 1.06], pivot: [0, 0.62, 0], paint: hide },
+      { name: 'crest', parent: 'body', size: [0.08, 0.1, 0.9], pivot: [0, 0.31, 0.04], paint: (p) => (hash(p.i, p.j, p.k ?? 0, 1133) > 0.4 ? bristle : slateL) },
+      {
+        name: 'head', size: [0.44, 0.42, 0.42], pivot: [0, 0.66, 0.52], center: [0, 0.02, 0.18],
+        paint: (p) => (p.face === 'pz' && p.j === 2 && (p.i === 1 || p.i === p.W - 2) ? rgb(0xc89030) : hide(p)),
+      },
+      { name: 'snout', parent: 'head', size: [0.22, 0.16, 0.18], pivot: [0, -0.08, 0.46],
+        paint: (p) => (p.face === 'pz' && p.j === 1 && (p.i === 0 || p.i === p.W - 1) ? rgb(0x1a1212) : snoutC) },
+      { name: 'earL', parent: 'head', geo: 'ear', size: [0.12, 0.18, 0.05], pivot: [0.15, 0.24, 0.2], center: [0, 0.06, 0], rot: [-0.2, 0, -0.3], paint: hide },
+      { name: 'earR', parent: 'head', geo: 'ear', size: [0.12, 0.18, 0.05], pivot: [-0.15, 0.24, 0.2], center: [0, 0.06, 0], rot: [-0.2, 0, 0.3] },
+      { ...legSpec, name: 'legFL', geo: 'leg', pivot: [0.2, 0.36, 0.38] },
+      { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-0.2, 0.36, 0.38] },
+      { ...legSpec, name: 'legBL', geo: 'leg', pivot: [0.2, 0.36, -0.38] },
+      { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-0.2, 0.36, -0.38] },
+      { name: 'tail', size: [0.05, 0.24, 0.05], pivot: [0, 0.8, -0.54], center: [0, -0.12, 0], rot: [0.3, 0, 0], paint: (p) => (p.y < -0.08 ? bristle : slate) },
     ],
   };
 }
@@ -258,35 +437,50 @@ function mouton(key = '') {
   return { kind: 'quad', density: 16, legSwing: 0.65, parts };
 }
 
-function poulet() {
-  const rust = rgb(0xa8542c), dark = rgb(0x7a3a20), cream = rgb(0xe8cea0), red = rgb(0xc82c2c), yellow = rgb(0xf0be3c);
+/**
+ * Poule. « froid » : poule des neiges, grosse boule de plumes blanches, camail et queue liserés de noir,
+ * pattes emplumées ; « chaud » : coq de combat élancé, camail doré, poitrail noir aux reflets verts.
+ */
+const CHICKEN_PAL = {
+  '': { rust: 0xa8542c, dark: 0x7a3a20, cream: 0xe8cea0, head: 0xba6436, tailA: 0x3e6e58, tailB: 0x223a30, feet: 0xf0be3c, wing: 0x4a2a1c },
+  froid: { rust: 0xf4f0e8, dark: 0xd8d2c8, cream: 0xffffff, head: 0xece6dc, tailA: 0x2a2a30, tailB: 0x101014, feet: 0xf4f0e8, wing: 0xc8c2b8 },
+  chaud: { rust: 0xc8782a, dark: 0x1e2a24, cream: 0x2a3a30, head: 0xd89a3a, tailA: 0x2e6a48, tailB: 0x0e1a14, feet: 0xe0b030, wing: 0x8a3a1a },
+};
+
+function poulet(key = '') {
+  const P = CHICKEN_PAL[key] ?? CHICKEN_PAL[''];
+  const rust = rgb(P.rust), dark = rgb(P.dark), cream = rgb(P.cream), red = rgb(0xc82c2c), yellow = rgb(0xf0be3c);
+  const fluffy = key === 'froid', slim = key === 'chaud';
   const feathers = (p) => {
-    if (p.face === 'pz' || (p.mz > 0.1 && p.my < 0.36)) return cream; // plastron clair
+    // Poule des neiges : camail liseré de noir (petites écailles) ; coq de combat : camail doré sur le dos.
+    if (fluffy && p.my > 0.44 && hash(Math.round(p.mx * 24), Math.round(p.my * 24), Math.round(p.mz * 24), 47) < 0.4) return rgb(0x26262c);
+    if (slim && p.my > 0.42 && p.mz > -0.05) return rgb(0xe0a040);
+    if (p.face === 'pz' || (p.mz > 0.1 && p.my < 0.36)) return cream; // plastron
     return hash(Math.round(p.mx * 24), Math.round(p.my * 24), Math.round(p.mz * 24), 41) < 0.28 ? dark : rust;
   };
-  const tail = (p) => (vnoise(p.mx * 14, p.my * 14, p.mz * 14, 43) > 0.55 ? rgb(0x3e6e58) : rgb(0x223a30));
-  const legSpec = { size: [0.05, 0.2, 0.05], center: [0, -0.1, 0], paint: () => yellow };
+  const tail = (p) => (vnoise(p.mx * 14, p.my * 14, p.mz * 14, 43) > 0.55 ? rgb(P.tailA) : rgb(P.tailB));
+  const legSpec = { size: fluffy ? [0.08, 0.2, 0.08] : [0.05, slim ? 0.26 : 0.2, 0.05], center: [0, slim ? -0.13 : -0.1, 0], paint: (p) => (fluffy && p.y > -0.12 ? rgb(P.feet) : yellow) };
   return {
     kind: 'bird', density: 28, legSwing: 0.9,
     parts: [
-      { name: 'body', size: [0.34, 0.3, 0.44], pivot: [0, 0.35, 0], paint: feathers },
+      { name: 'body', size: fluffy ? [0.42, 0.38, 0.48] : slim ? [0.28, 0.3, 0.42] : [0.34, 0.3, 0.44], pivot: [0, slim ? 0.42 : 0.35, 0], paint: feathers },
       {
         name: 'head', size: [0.2, 0.26, 0.2], pivot: [0, 0.46, 0.17], center: [0, 0.1, 0.03],
         paint: (p) => {
           if ((p.face === 'px' || p.face === 'nx') && p.j === 2 && p.z > 0.02 && p.z < 0.07) return rgb(0x100c0a);
-          return rgb(0xba6436);
+          return rgb(P.head);
         },
       },
       { name: 'beak', parent: 'head', size: [0.1, 0.06, 0.1], pivot: [0, 0.1, 0.17], paint: () => yellow },
       { name: 'wattle', parent: 'head', size: [0.06, 0.09, 0.05], pivot: [0, 0.02, 0.15], paint: () => red },
       { name: 'comb', parent: 'head', size: [0.05, 0.08, 0.16], pivot: [0, 0.27, 0.03], paint: () => red },
-      { name: 'wingL', geo: 'wing', size: [0.05, 0.2, 0.32], pivot: [0.195, 0.47, 0], center: [0, -0.1, 0], paint: (p) => (p.z < -0.08 ? rgb(0x4a2a1c) : dark) },
+      { name: 'wingL', geo: 'wing', size: [0.05, 0.2, 0.32], pivot: [0.195, 0.47, 0], center: [0, -0.1, 0], paint: (p) => (p.z < -0.08 ? rgb(P.wing) : dark) },
       { name: 'wingR', geo: 'wing', size: [0.05, 0.2, 0.32], pivot: [-0.195, 0.47, 0], center: [0, -0.1, 0] },
       { name: 'tail', size: [0.22, 0.26, 0.06], pivot: [0, 0.42, -0.2], center: [0, 0.1, 0], rot: [-0.55, 0, 0], paint: tail },
-      { ...legSpec, name: 'legL', geo: 'leg', pivot: [0.08, 0.2, 0.02] },
-      { ...legSpec, name: 'legR', geo: 'leg', pivot: [-0.08, 0.2, 0.02] },
-      { name: 'footL', parent: 'legL', geo: 'foot', size: [0.1, 0.03, 0.13], pivot: [0, -0.185, 0.03], paint: () => yellow },
-      { name: 'footR', parent: 'legR', geo: 'foot', size: [0.1, 0.03, 0.13], pivot: [0, -0.185, 0.03] },
+      { ...legSpec, name: 'legL', geo: 'leg', pivot: [0.08, slim ? 0.27 : 0.2, 0.02] },
+      { ...legSpec, name: 'legR', geo: 'leg', pivot: [-0.08, slim ? 0.27 : 0.2, 0.02] },
+      { name: 'footL', parent: 'legL', geo: 'foot', size: [0.1, 0.03, 0.13], pivot: [0, slim ? -0.245 : -0.185, 0.03], paint: () => (fluffy ? rgb(P.feet) : yellow) },
+      { name: 'footR', parent: 'legR', geo: 'foot', size: [0.1, 0.03, 0.13], pivot: [0, slim ? -0.245 : -0.185, 0.03] },
     ],
   };
 }
@@ -612,10 +806,25 @@ function chauve_souris() {
   };
 }
 
+/**
+ * Tenues des métiers : robe, liseré, chapeau éventuel, et un détail propre (`apron` : tablier ; `mail` :
+ * tablier de mailles ; `stain` : taches de sang ; `stole` : étole dorée ; `dust` : poussière de pierre ;
+ * `wool` : laine écrue mouchetée ; `goggles`, `monocle`, `band` : lunettes, monocle, bandeau).
+ */
 const VILLAGER_ROBES = {
   fermier: { robe: 0x6a7a3a, trim: 0x8a6a3a, hat: 0xd8b85a },
-  forgeron: { robe: 0x4a4644, trim: 0x7a5230, hat: null },
+  forgeron: { robe: 0x4a4644, trim: 0x7a5230, hat: null, apron: true },
   erudit: { robe: 0x6a3e86, trim: 0xd8c47a, hat: null },
+  armurier: { robe: 0x3e4452, trim: 0x9a9ea6, hat: null, mail: true, goggles: true },
+  boucher: { robe: 0xd8d2c8, trim: 0x9a2a24, hat: null, stain: true, band: 0x9a2a24 },
+  cartographe: { robe: 0x2e4a7a, trim: 0xd8b040, hat: null, monocle: true },
+  pretre: { robe: 0x5e2450, trim: 0xe0b840, hat: null, stole: true },
+  pecheur: { robe: 0x4a6878, trim: 0xe0c040, hat: 0xe8c43a },
+  flechier: { robe: 0x58663a, trim: 0x6a4a2a, hat: 0x4e5a2e, feather: true },
+  tanneur: { robe: 0x7a5636, trim: 0x4a3020, hat: null, apron: true },
+  macon: { robe: 0x8a8478, trim: 0x5a5048, hat: null, dust: true },
+  berger: { robe: 0xb0a07a, trim: 0xf0ece0, hat: 0x6a4a2a, wool: true },
+  outilleur: { robe: 0x343638, trim: 0x8a5a2a, hat: null, apron: true, goggles: true },
 };
 
 function villageois(key = 'fermier') {
@@ -623,8 +832,16 @@ function villageois(key = 'fermier') {
   const skin = rgb(0xc89a78), skinDark = rgb(0xa87a5a), hair = rgb(0x4a3424);
   const robe = rgb(style.robe), trim = rgb(style.trim);
   const cloth = (p) => {
-    if (key === 'forgeron' && p.face === 'pz' && Math.abs(p.x) < 0.16 && p.my < 1.2) return trim; // tablier de cuir
+    const front = p.face === 'pz' && Math.abs(p.x) < 0.16 && p.my < 1.2;
+    const h = hash(Math.round(p.mx * 40), Math.round(p.my * 40), Math.round(p.mz * 40), 153);
+    if (style.apron && front) return h > 0.85 ? mul(trim, 0.8) : trim;                            // tablier de cuir
+    if (style.mail && front) return (Math.round(p.mx * 40) + Math.round(p.my * 40)) % 2 ? rgb(0xb8bcc4) : rgb(0x6a6e76); // mailles
+    if (style.stain && front) return h > 0.88 ? trim : rgb(0xf2eee6);                            // tablier taché
+    if (style.stole && p.face === 'pz' && Math.abs(p.x) < 0.06) return h > 0.8 ? rgb(0xfff0a0) : trim; // étole
     if (Math.abs(p.my - 0.62) < 0.03) return trim;                                            // ceinture
+    if (style.wool && p.my > 1.18) return h > 0.7 ? mul(trim, 0.9) : trim;                    // col de laine
+    if (style.wool) return h > 0.8 ? mul(robe, 0.86) : h < 0.15 ? rgb(0xd8ccb0) : robe;        // laine écrue
+    if (style.dust && h > 0.82) return rgb(0xc8c2b4);                                         // poussière de pierre
     return Math.round(p.my * 20) % 4 === 0 ? mul(robe, 0.88) : robe;
   };
   const parts = [
@@ -639,10 +856,13 @@ function villageois(key = 'fermier') {
         if (p.face === 'py' || (p.face !== 'pz' && p.j <= 1)) return hair;
         if (p.face === 'pz') {
           if (p.j === 0) return hair;
+          if (style.band && p.j === 1) return rgb(style.band);                                    // bandeau
+          if (style.goggles && p.j === 3 && p.i >= 1 && p.i <= p.W - 2) return p.i === 2 || p.i === p.W - 3 ? rgb(0x8ac0d0) : rgb(0x3a3028); // lunettes de protection
+          if (style.monocle && p.j >= 2 && p.j <= 4 && p.i >= p.W - 4 && p.i <= p.W - 2 && !(p.j === 3 && p.i === p.W - 3)) return rgb(0xd8b040); // monocle
           if (p.j === 2 && p.i >= 1 && p.i <= p.W - 2) return key === 'erudit' && (p.i === 2 || p.i === p.W - 3) ? rgb(0xd8c47a) : hair; // sourcils, lunettes
           const e = eyes(p, 3, 1, rgb(0x2e6a3a));
           if (e) return e;
-          if (key === 'forgeron' && p.j >= 5 && p.j <= 6 && p.i >= 1 && p.i <= p.W - 2) return hair; // moustache
+          if ((key === 'forgeron' || key === 'armurier' || key === 'pecheur') && p.j >= 5 && p.j <= 6 && p.i >= 1 && p.i <= p.W - 2) return key === 'pecheur' ? rgb(0x8a7a6a) : hair; // moustache, barbe grise
         }
         return skin;
       },
@@ -652,8 +872,9 @@ function villageois(key = 'fermier') {
   if (style.hat) {
     parts.push(
       { name: 'brim', parent: 'head', size: [0.62, 0.04, 0.62], pivot: [0, 0.47, 0], paint: (p) => (hash(p.i, p.j, 7, 151) > 0.7 ? mul(rgb(style.hat), 0.8) : rgb(style.hat)) },
-      { name: 'crown', parent: 'head', size: [0.42, 0.12, 0.42], pivot: [0, 0.54, 0], paint: (p) => (p.j === p.H - 1 ? rgb(0x9a3a2a) : rgb(style.hat)) },
+      { name: 'crown', parent: 'head', size: [0.42, 0.12, 0.42], pivot: [0, 0.54, 0], paint: (p) => (p.j === p.H - 1 ? rgb(key === 'fermier' ? 0x9a3a2a : style.trim) : rgb(style.hat)) },
     );
+    if (style.feather) parts.push({ name: 'feather', parent: 'head', size: [0.03, 0.26, 0.08], pivot: [0.2, 0.62, -0.06], center: [0, 0.1, 0], rot: [-0.4, 0, -0.3], paint: (p) => (p.y > 0.06 ? rgb(0xc83a2a) : rgb(0xf0e8d8)) });
   }
   return { kind: 'villager', density: 16, legSwing: 0.5, parts };
 }
@@ -2891,7 +3112,7 @@ function joueur() {
 
 const DEFS = {
   joueur,
-  vache, cochon, mouton, poulet, zombie, squelette, fleche,
+  vache, vache_champignon, cochon, mouton, poulet, zombie, squelette, fleche,
   lapin, chevre, renard, perroquet, tortue, poisson, calmar, chauve_souris, villageois, loup, ours_polaire,
   araignee, rampeur, slime,
   cerf, canard, herisson, papillon, moussard,

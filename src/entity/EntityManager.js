@@ -833,7 +833,7 @@ export class EntityManager {
       return true;
     }
 
-    if (held === 'seau' && entity.type === 'vache' && !entity.baby) {
+    if (held === 'seau' && (entity.type === 'vache' || entity.type === 'vache_champignon') && !entity.baby) {
       // Traite : le seau vide devient un seau de lait.
       if (!player.creative && player.mode !== 'creatif' && player.inventory) {
         const slot = player.selected ?? 0;
@@ -842,6 +842,29 @@ export class EntityManager {
       }
       events.emit('mob:ambient', { mob: entity, x: p.x, y: p.y, z: p.z, type: entity.type, milk: true });
       return true;
+    }
+
+    if (entity.type === 'vache_champignon' && !entity.baby) {
+      // Bol : un ragoût de champignons. Cisailles : la vache perd ses champignons et redevient une vache.
+      if (held === 'bol') {
+        this.consumeHeld(player);
+        if (player.inventory?.add?.('ragout_champignons', 1) > 0) this.spawnItem(p.x, p.y + 1, p.z, { id: 'ragout_champignons', count: 1 });
+        events.emit('mob:ambient', { mob: entity, x: p.x, y: p.y, z: p.z, type: entity.type, milk: true });
+        return true;
+      }
+      if (held === 'cisailles') {
+        const shroom = entity.variant === 'brune' ? 'champignon_brun' : 'champignon_rouge';
+        for (let i = 0; i < 5; i++) {
+          const a = (i / 5) * Math.PI * 2;
+          this.spawnItem(p.x, p.y + 1.3, p.z, { id: shroom, count: 1 }, { velocity: { x: Math.cos(a) * 2, y: 4, z: Math.sin(a) * 2 } });
+        }
+        player.useDurability?.(player.selected, 1);
+        const cow = this.spawnMob('vache', p.x, p.y, p.z, { yaw: entity.yaw, variant: 'tempere' });
+        if (entity.name) cow.name = entity.name;
+        entity.removed = true;
+        events.emit('mob:unshroom', { x: p.x, y: p.y, z: p.z, h: entity.spec.height, w: entity.spec.width, brown: entity.variant === 'brune' });
+        return true;
+      }
     }
 
     if (held === 'cisailles' && entity.type === 'mouton') {

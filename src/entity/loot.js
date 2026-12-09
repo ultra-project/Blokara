@@ -3,6 +3,7 @@ import { woolItem } from './species.js';
 
 export const LOOT = {
   vache: [{ id: 'cuir', min: 0, max: 2 }, { id: 'boeuf_cru', min: 1, max: 3 }],
+  vache_champignon: [{ id: 'cuir', min: 0, max: 2 }, { id: 'boeuf_cru', min: 1, max: 3 }],
   cochon: [{ id: 'porc_cru', min: 1, max: 3 }],
   mouton: [{ id: 'laine_blanche', min: 1, max: 1 }, { id: 'mouton_cru', min: 1, max: 2 }],
   poulet: [{ id: 'plume', min: 0, max: 2 }, { id: 'poulet_cru', min: 1, max: 1 }],

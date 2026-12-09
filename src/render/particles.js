@@ -404,6 +404,28 @@ export class ParticleSystem {
     for (let i = 0; i < 3; i++) this.smoke(x + 0.5 + rnd(-0.2, 0.2), y + 1.1, z + 0.5 + rnd(-0.2, 0.2), 0.35, 0.14, 0.9);
   }
 
+  // --- Lot 6a : créatures --------------------------------------------------------------------------------
+
+  /**
+   * Vache à champignons tondue : les chapeaux éclatent en fragments colorés, puis un nuage de spores pâles
+   * monte en tourbillon et retombe doucement.
+   */
+  sporeBurst(x, y, z, h = 1.4, w = 0.9, brown = false) {
+    const cap = brown ? [0.6, 0.41, 0.27] : [0.82, 0.16, 0.13];
+    for (let i = 0; i < 40; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(1.5, 4);
+      const white = !brown && i % 4 === 0;
+      this.pool.spawn(x + rnd(-w / 2, w / 2), y + h, z + rnd(-w / 2, w / 2), Math.cos(a) * s, rnd(2, 5), Math.sin(a) * s,
+        rnd(0.6, 1), rnd(0.07, 0.13), white ? 0.98 : cap[0], white ? 0.96 : cap[1], white ? 0.92 : cap[2], 1,
+        SHAPE.SQUARE, GRAVITY * 0.7, 0.6, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 70; i++) {
+      const a = (i / 70) * Math.PI * 6, r = 0.3 + (i / 70) * w;
+      this.pool.spawn(x + Math.cos(a) * r, y + h * 0.7 + (i / 70) * 0.8, z + Math.sin(a) * r, -Math.sin(a) * 1.2, rnd(0.6, 1.4), Math.cos(a) * 1.2,
+        rnd(1.2, 2), rnd(0.05, 0.09), 0.92, 0.9, 0.84, 0.85, i % 5 ? SHAPE.SQUARE : SHAPE.SOFT, -0.1, 1.2, FLAG.FADE);
+    }
+  }
+
   // --- Lot 5e : sacs et livres -----------------------------------------------------------------------------
 
   /** Sac vidé : bouffée de poussière de cuir, puis une gerbe de petits carrés qui suit les objets lancés. */
@@ -820,6 +842,7 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('leash:snap', (e) => particles.leashSnap(e.x, e.y, e.z, e.hx, e.hy, e.hz)),
     events.on('leash:knot', (e) => particles.leashKnot(e.x, e.y, e.z)),
     events.on('leash:untie', (e) => particles.leashKnot(e.x, e.y, e.z)),
+    events.on('mob:unshroom', (e) => particles.sporeBurst(e.x, e.y, e.z, e.h, e.w, e.brown)),
     events.on('bundle:empty', (e) => particles.bundleEmpty(e.x, e.y, e.z, e.dx, e.dz, e.color ? parseInt(String(e.color).slice(1), 16) : undefined)),
     events.on('book:signed', () => {
       const p = eyes();
