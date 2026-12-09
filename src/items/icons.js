@@ -2,7 +2,7 @@
 // Blocs : petit cube isométrique, boîtes isométriques (escaliers, dalles…) ou sprite plat (plantes, portes…). Objets : silhouettes pixel-art 16×16 colorées selon le matériau.
 import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
-import { modelBoxes, CONN, ESSENCES } from '../world/mesher.js';
+import { modelBoxes, CONN, ESSENCES, boxStyleColor } from '../world/mesher.js';
 import { MASKS_OBJETS } from './iconMasks.js';
 
 // Légende : h = couleur du matériau, H = matériau clair, D = matériau sombre,
@@ -811,8 +811,9 @@ function drawIsoBoxes(ctx, def, boxes) {
   const boards = def.pattern === 'planks' || def.pattern === 'door';
   for (const [bi, b] of sorted.entries()) {
     const [x0, y0, z0, x1, y1, z1] = b;
-    const top = b[6] === 'blanket' ? def.top : b[6] === 'sheet' || b[6] === 'pillow' ? [0.94, 0.94, 0.9] : def.top;
-    const side = b[6] === 'blanket' ? def.top : b[6] === 'sheet' || b[6] === 'pillow' ? [0.9, 0.9, 0.86] : def.side;
+    const styled = boxStyleColor(def, b[6]); // mécanismes de voltite : manche, plots, face de piston…
+    const top = styled ?? (b[6] === 'blanket' ? def.top : b[6] === 'sheet' || b[6] === 'pillow' ? [0.94, 0.94, 0.9] : def.top);
+    const side = styled ?? (b[6] === 'blanket' ? def.top : b[6] === 'sheet' || b[6] === 'pillow' ? [0.9, 0.9, 0.86] : def.side);
     const wood = b[6] === 'wood';
     const o = { boards: boards || wood };
     fillFace(ctx, [iso(x0, y1, z0), iso(x1, y1, z0), iso(x1, y1, z1), iso(x0, y1, z1)], wood ? def.side : top, 1.0, def.num + bi, o);
@@ -1084,12 +1085,14 @@ function drawBlock(ctx, def) {
   }
 }
 
-function drawTorch(ctx) {
+function drawTorch(ctx, def) {
+  // Torche de voltite : tête rouge braise au lieu de la flamme.
+  const volt = def?.key === 'torche_voltite';
   ctx.fillStyle = '#5a3e1e'; ctx.fillRect(14, 12, 4, 18);
   ctx.fillStyle = '#8a6232'; ctx.fillRect(14, 12, 2, 18);
-  ctx.fillStyle = '#ff8a1c'; ctx.fillRect(12, 6, 8, 8);
-  ctx.fillStyle = '#ffd36a'; ctx.fillRect(14, 4, 4, 8);
-  ctx.fillStyle = '#fff6c8'; ctx.fillRect(14, 8, 2, 2);
+  ctx.fillStyle = volt ? '#a01810' : '#ff8a1c'; ctx.fillRect(12, 6, 8, 8);
+  ctx.fillStyle = volt ? '#ff3a22' : '#ffd36a'; ctx.fillRect(14, 4, 4, 8);
+  ctx.fillStyle = volt ? '#ffb0a0' : '#fff6c8'; ctx.fillRect(14, 8, 2, 2);
 }
 
 /** Boîtes représentatives d'un modèle pour son icône (barrières raccordées, lit entier…). */
@@ -1099,6 +1102,9 @@ function iconBoxes(def) {
     case 'pane': return modelBoxes(def, CONN.n | CONN.s);
     case 'stairs': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'w' })]);
     case 'fence_gate': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
+    // Piston et observateur : la face (tête, œil) vers le haut ; levier et répéteur de profil.
+    case 'piston': case 'observer': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'up' })]);
+    case 'repeater': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
     case 'bed': {
       // Pied et tête à l'échelle d'un seul bloc.
       const foot = modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e', part: 'foot' })]);
@@ -1112,7 +1118,7 @@ function iconBoxes(def) {
 
 function drawBlockIcon(ctx, def) {
   switch (def.model) {
-    case 'torch': drawTorch(ctx); return;
+    case 'torch': drawTorch(ctx, def); return;
     case 'cross': case 'crop': case 'lily': case 'vine': case 'rail': {
       const n = def.base.states?.half ? withState(def.num, { half: def.key === 'grande_herbe' ? 'lower' : 'upper' }) : def.num;
       drawSprite(ctx, spritePixels(n));

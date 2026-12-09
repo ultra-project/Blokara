@@ -189,6 +189,33 @@ Données : `src/data/recipes-nature.json`, `src/data/loot-nature.json` ; cueille
 
 Code : `src/gameplay/` (`xp.js`, `xpOrbs.js`, `enchanting.js`, `potions.js`, `fishing.js`, `farming.js`, `sleep.js`, `survival.js`), HUD : `src/ui/SurvivalHud.js` ; données : `src/data/recipes-survie.json`, `src/data/loot-survie.json` ; tests : `tests/survie.test.js`.
 
+## Mécanismes de voltite
+
+La **poudre de voltite** (minerai de voltite) sert de câble : posée au sol, elle devient un **fil** qui transporte le
+courant (0 à 15, −1 par bloc, il grimpe et descend d'une marche). Tout se fabrique en Survie et se trouve dans
+l'onglet Créatif **Mécanismes**.
+
+| Bloc | Rôle | Recette |
+| --- | --- | --- |
+| **Torche de voltite** | Source de 15 ; s'éteint quand son support est alimenté (inverseur), alimente le bloc au-dessus | poudre sur bâton |
+| **Levier**, **boutons** (pierre 1 s, bois 1,5 s) | Clic droit : courant 15, et le bloc qui les porte est alimenté | bâton sur pierre taillée ; pierre ou planche seule |
+| **Plaques de pression** | S'enfoncent sous le joueur et les créatures (la plaque en bois sent aussi les objets) | 2 pierres ou 2 planches |
+| **Répéteur** | Redonne 15 dans un seul sens, retard de 1 à 4 crans (clic droit) | 2 torches, poudre, 3 pierres |
+| **Lampe** | S'allume au courant (lumière 15) | 4 poudres autour d'une pierre lumineuse |
+| **Observateur** | Impulsion quand le bloc qu'il regarde change ; l'œil regarde dans le sens du regard du poseur | pierres taillées, poudre, quartz ardent |
+| **Piston**, **piston collant** | Pousse jusqu'à 12 blocs (casse plantes, torches, fils…) ; le collant ramène le bloc. Tête vers le poseur | planches, pierres taillées, fer, poudre (+ boule de slime) |
+| **Bloc de slime** | Entraîne ses voisins quand un piston le pousse ; on rebondit dessus sans dégâts | 9 boules de slime |
+| **Capteur de jour** | Courant selon le soleil | verre, quartz ardent, dalles de bois |
+| **Dynamite** | S'allume au courant ou au briquet, explose 4 s après (et déclenche les dynamites voisines) | poudre à canon et sable |
+| **Porte et trappe en fer** | Ne s'ouvrent qu'au courant | 6 ou 4 lingots de fer |
+| **Bloc musical** | Clic droit : note suivante (2 octaves) ; joue au courant ; instrument selon le bloc dessous | planches et poudre |
+
+Les portes, trappes et portillons en bois s'ouvrent aussi au courant (et restent manœuvrables à la main).
+Règles : un bloc plein est « fortement » alimenté par un levier ou un bouton fixé dessus, une torche dessous, une
+plaque dessus, un répéteur ou un observateur qui pointe dedans ; il alimente alors tout ce qui l'entoure. Un fil qui
+pointe dans un bloc ne l'alimente que pour les mécanismes, pas pour d'autres fils. Code : `src/gameplay/voltite.js` ;
+données : `src/data/recipes-voltite.json` ; tests : `tests/voltite.test.js`.
+
 ## Blocs génériques
 
 276 blocs de plus, tous en données (`src/data/blocks.json`, `src/data/recipes-blocs.json`, `src/data/loot-blocs.json`) :

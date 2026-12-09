@@ -241,6 +241,13 @@ export function canSurvive(world, num, x, y, z) {
     case 'lily': return isLiquid(below) && bd?.key === 'eau';
     case 'carpet': return !!bd && bd.key !== 'air' && !bd.liquid;
     case 'rail': return sturdy(below);
+    // Voltite : fil, plaque et répéteur sur un dessus porteur ; levier et bouton comme la torche.
+    case 'wire': case 'plate': case 'repeater': return topSupport(below);
+    case 'lever': case 'button': {
+      if (st.facing === 'floor') return topSupport(below);
+      const [dx, , dz] = DIRS[st.facing];
+      return sturdy(world.getBlock(x - dx, y, z - dz));
+    }
     case 'layer': return sturdy(below) || bd?.pattern === 'leaves' || (bd?.model === 'layer' && bd.state.layers === 8);
     case 'torch': {
       if (st.facing === 'floor') return topSupport(below);
