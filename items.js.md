@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "getItem"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Playerjs
 ---
 
 # items.js
@@ -23,6 +23,7 @@ tags:
 - [[PLACEABLE]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[PlayerView.js]] - `imports_from` [EXTRACTED]
+- [[ai-merveilles.js]] - `imports_from` [EXTRACTED]
 - [[armor.js]] - `imports_from` [EXTRACTED]
 - [[armorModel.js]] - `imports_from` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
@@ -39,6 +40,7 @@ tags:
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports_from` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `imports_from` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
 - [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[dragons.test.js]] - `imports_from` [EXTRACTED]
@@ -62,6 +64,7 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[maxDurability()]] - `contains` [EXTRACTED]
 - [[maxStack()]] - `contains` [EXTRACTED]
+- [[merveilles.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
@@ -69,6 +72,7 @@ tags:
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
+- [[particles.js]] - `imports_from` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[rampes.test.js]] - `dynamic_import` [EXTRACTED]
@@ -90,4 +94,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Playerjs

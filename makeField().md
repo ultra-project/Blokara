@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-setBlock()]] - `calls` [INFERRED]
-- [[makeWorld()_12]] - `calls` [EXTRACTED]
+- [[makeWorld()_16]] - `calls` [EXTRACTED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LightEngine

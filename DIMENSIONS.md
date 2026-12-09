@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "obtention.test.js"
+community: "BLOCK"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/BLOCK
 ---
 
 # DIMENSIONS
@@ -15,4 +15,4 @@ tags:
 - [[dimensions.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

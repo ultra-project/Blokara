@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "BLOCK"
+community: "gameplay/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/gameplay/indexjs
 ---
 
 # itemUse.js
@@ -23,6 +23,7 @@ tags:
 - [[byKey]] - `contains` [EXTRACTED]
 - [[byKind]] - `contains` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports_from` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `imports_from` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports_from` [EXTRACTED]
 - [[elise.js]] - `imports_from` [EXTRACTED]
@@ -31,6 +32,7 @@ tags:
 - [[isLiquid()]] - `imports` [EXTRACTED]
 - [[livres.js]] - `imports_from` [EXTRACTED]
 - [[lookedAtLiquid()]] - `contains` [EXTRACTED]
+- [[merveilles.js]] - `imports_from` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.js]] - `imports_from` [EXTRACTED]
 - [[profondeurs.js]] - `imports_from` [EXTRACTED]
@@ -44,4 +46,4 @@ tags:
 - [[useItem()]] - `contains` [EXTRACTED]
 - [[vehicules.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/gameplay/indexjs

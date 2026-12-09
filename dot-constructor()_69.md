@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L25"
+community: "enchantTable.js"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/enchantTablejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

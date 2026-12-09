@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "mesher.js"
-location: "L1046"
+location: "L1053"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # chestStyle()
 
 ## Connections
-- [[dot-open()_8]] - `calls` [EXTRACTED]
+- [[dot-open()_2]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]

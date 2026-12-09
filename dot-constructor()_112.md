@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "particles.js"
+community: "EliseGenerator"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_2]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

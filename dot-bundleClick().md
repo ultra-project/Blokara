@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "sacs-livres.test.js"
 location: "L874"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/sacs-livrestestjs
 ---
 
 # .bundleClick()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-clickSlot()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
-- [[insertInto()]] - `calls` [EXTRACTED]
+- [[insertInto()_1]] - `calls` [EXTRACTED]
 - [[isBundle()]] - `calls` [EXTRACTED]
 - [[takeOut()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs

@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "surroundings.js"
-location: "L163"
+community: "obtention.test.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/obtentiontestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

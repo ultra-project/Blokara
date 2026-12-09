@@ -1,17 +1,17 @@
 ---
-source_file: "tests/sacs-livres.test.js"
+source_file: "src/player/bowModel.js"
 type: "code"
-community: "events.js"
-location: "L19"
+community: "weaponAnim.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/weaponAnimjs
 ---
 
 # COLORS
 
 ## Connections
-- [[sacs-livres.test.js]] - `contains` [EXTRACTED]
+- [[bowModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

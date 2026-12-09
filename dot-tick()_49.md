@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "AvoidPlayerGoal"
-location: "L125"
+community: "Arrow.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvoidPlayerGoal
+  - community/Arrowjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_5]] - `calls` [EXTRACTED]
-- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-impact()_1]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

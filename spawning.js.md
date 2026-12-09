@@ -95,6 +95,7 @@ tags:
 - [[herdSize()]] - `contains` [EXTRACTED]
 - [[keys()]] - `contains` [EXTRACTED]
 - [[lavaSurfaceY()]] - `contains` [EXTRACTED]
+- [[merveilles.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[netherGroupSize()]] - `contains` [EXTRACTED]

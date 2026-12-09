@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L425"
+community: "BlockReader"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/BlockReader
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_5]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-move()]] - `calls` [EXTRACTED]
+- [[dot-update()_12]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[fireColor()]] - `calls` [EXTRACTED]
+- [[lerp()_1]] - `calls` [EXTRACTED]
+- [[voxelScale()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

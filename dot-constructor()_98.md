@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "ChunkWriter"
-location: "L60"
+community: "attelage.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/attelagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/attelagejs

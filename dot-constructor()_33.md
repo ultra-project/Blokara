@@ -1,18 +1,22 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "WorkerPool"
-location: "L3"
+community: "audio.test.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkerPool
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onResult()]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[dot-applyVolume()]] - `calls` [EXTRACTED]
+- [[dot-onChange()_1]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkerPool
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

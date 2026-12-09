@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "explosionFX.js"
-location: "L97"
+community: "t"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-close()_7]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/t

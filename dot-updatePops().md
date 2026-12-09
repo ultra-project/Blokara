@@ -18,6 +18,6 @@ tags:
 - [[dot-place()_4]] - `calls` [EXTRACTED]
 - [[dot-update()_29]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
-- [[easeOutBack()_1]] - `calls` [EXTRACTED]
+- [[easeOutBack()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockAnimations

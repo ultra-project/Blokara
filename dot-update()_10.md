@@ -1,24 +1,19 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "InventoryScreen"
-location: "L710"
+community: "chestAnimations.js"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/chestAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
-- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
-- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
-- [[dot-updateLoader()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

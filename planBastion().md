@@ -1,22 +1,22 @@
 ---
 source_file: "src/world/structures/nether/bastion.js"
 type: "code"
-community: "citadelle.js"
+community: "mulberry32"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/mulberry32
 ---
 
 # planBastion()
 
 ## Connections
 - [[bastion.js]] - `contains` [EXTRACTED]
-- [[int()_1]] - `calls` [EXTRACTED]
+- [[int()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[netherindex.js]] - `indirect_call` [INFERRED]
 - [[put()]] - `calls` [EXTRACTED]
 - [[regionSeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

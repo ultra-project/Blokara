@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "ChestAnimations"
-location: "L616"
+community: "main.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/mainjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-updateChest()]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/mainjs

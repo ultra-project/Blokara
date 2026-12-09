@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Menus.js"
-location: "L105"
+community: "survie.test.js"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

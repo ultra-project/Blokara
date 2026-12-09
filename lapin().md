@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "rgb"
-location: "L602"
+location: "L603"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[eyes()]] - `calls` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]

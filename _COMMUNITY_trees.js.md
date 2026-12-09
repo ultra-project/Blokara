@@ -34,7 +34,7 @@ members: 37
 - [[epicea()]] - code - src/world/features/trees.js
 - [[erable()]] - code - src/world/features/trees.js
 - [[facingOf()]] - code - src/world/features/trees.js
-- [[int()]] - code - src/world/features/trees.js
+- [[int()_1]] - code - src/world/features/trees.js
 - [[leaf()]] - code - src/world/features/trees.js
 - [[log()]] - code - src/world/features/trees.js
 - [[paletuvier()]] - code - src/world/features/trees.js
@@ -54,15 +54,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_withState]]
-- 5 edges to [[_COMMUNITY_biomes.test.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
-- 1 edge to [[_COMMUNITY_citadelle.js]]
+- 12 edges to [[_COMMUNITY_withState]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_mulberry32]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[trees.js]] - degree 53, connects to 6 communities
+- [[trees.js]] - degree 53, connects to 5 communities
 - [[chenePale()]] - degree 6, connects to 1 community
 - [[erable()]] - degree 5, connects to 1 community
 - [[beeNest()]] - degree 4, connects to 1 community

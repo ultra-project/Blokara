@@ -12,7 +12,7 @@ tags:
 # .monsterNear()
 
 ## Connections
-- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[SleepController]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

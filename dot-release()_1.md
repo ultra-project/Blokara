@@ -1,21 +1,18 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L240"
+community: "enchantTable.js"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/enchantTablejs
 ---
 
 # .release()
 
 ## Connections
-- [[dot-constructor()_101]] - `calls` [EXTRACTED]
-- [[dot-groundBelow()]] - `calls` [EXTRACTED]
-- [[dot-spark()_1]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[dot-syncRigs()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

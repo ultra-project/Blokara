@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "getItem"
-location: "L4529"
+location: "L4822"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-render()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_14]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -25,12 +25,13 @@ tags:
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
 - [[dragons.test.js]] - `imports` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports` [EXTRACTED]
 - [[faune.test.js]] - `imports` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]

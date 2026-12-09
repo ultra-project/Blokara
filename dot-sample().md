@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "blockIndex"
+community: "TerrainGenerator"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/TerrainGenerator
 ---
 
 # .sample()
@@ -14,13 +14,13 @@ tags:
 ## Connections
 - [[dot-classify()]] - `calls` [EXTRACTED]
 - [[dot-fbm2D()]] - `calls` [INFERRED]
-- [[dot-fillChunk()]] - `calls` [EXTRACTED]
-- [[dot-getBiome()]] - `calls` [EXTRACTED]
-- [[dot-getBiome3D()]] - `calls` [EXTRACTED]
-- [[dot-getHeight()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_1]] - `calls` [EXTRACTED]
+- [[dot-getBiome3D()_1]] - `calls` [EXTRACTED]
+- [[dot-getHeight()_1]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[smooth()_4]] - `calls` [EXTRACTED]
 - [[spline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

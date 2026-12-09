@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # glow
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
 - [[baudroie()]] - code - src/entity/models.js
@@ -16,7 +16,6 @@ members: 13
 - [[flambeur()]] - code - src/entity/models.js
 - [[glow()]] - code - src/entity/models.js
 - [[groinard_zombifie()]] - code - src/entity/models.js
-- [[lucine()]] - code - src/entity/models.js
 - [[meduse()]] - code - src/entity/models.js
 - [[rodeur()]] - code - src/entity/models.js
 - [[sentinelle()]] - code - src/entity/models.js
@@ -30,11 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_models.js]]
-- 12 edges to [[_COMMUNITY_rgb]]
-- 9 edges to [[_COMMUNITY_vnoise]]
-- 6 edges to [[_COMMUNITY_mul]]
-- 1 edge to [[_COMMUNITY_retintAll]]
+- 13 edges to [[_COMMUNITY_models.js]]
+- 11 edges to [[_COMMUNITY_rgb]]
+- 10 edges to [[_COMMUNITY_vnoise]]
+- 4 edges to [[_COMMUNITY_mul]]
+- 1 edge to [[_COMMUNITY_mix]]
 - 1 edge to [[_COMMUNITY_headPainter]]
 
 ## Top bridge nodes

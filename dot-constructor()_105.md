@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "spritePixels"
-location: "L251"
+community: "ChunkWriter"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "EntityManager.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/EntityManagerjs
 ---
 
 # nether-entities.test.js
@@ -23,7 +23,7 @@ tags:
 - [[Fireball]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports_from` [EXTRACTED]
 - [[GOLD_HELMET]] - `contains` [EXTRACTED]
-- [[LOOT]] - `imports` [EXTRACTED]
+- [[LOOT_1]] - `imports` [EXTRACTED]
 - [[MODEL_TYPES]] - `imports` [EXTRACTED]
 - [[NETHER_BIOME_IDS]] - `imports` [EXTRACTED]
 - [[NETHER_SPAWNS]] - `imports` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[getItem()_1]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[listen()_2]] - `contains` [EXTRACTED]
+- [[listen()_3]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
 - [[makeManager()_4]] - `contains` [EXTRACTED]
 - [[makeWorld()_4]] - `contains` [EXTRACTED]
@@ -54,7 +54,7 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollBarter()]] - `imports` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_8]] - `contains` [EXTRACTED]
+- [[run()_11]] - `contains` [EXTRACTED]
 - [[seeded()_4]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[wearsGold()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

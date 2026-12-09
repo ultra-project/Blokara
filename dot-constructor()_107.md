@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "Fireball"
-location: "L32"
+community: "music.js"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/musicjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/musicjs

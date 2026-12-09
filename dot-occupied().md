@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager.js"
-location: "L1774"
+community: "EntityManager"
+location: "L1776"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/EntityManager
 ---
 
 # .occupied()
@@ -19,4 +19,4 @@ tags:
 - [[dot-spawnVillagers()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

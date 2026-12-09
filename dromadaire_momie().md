@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "retintAll"
-location: "L3902"
+community: "vnoise"
+location: "L3903"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/retintAll
+  - community/vnoise
 ---
 
 # dromadaire_momie()
@@ -20,4 +20,4 @@ tags:
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/retintAll
+#graphify/code #graphify/EXTRACTED #community/vnoise

@@ -2,7 +2,7 @@
 source_file: "src/render/particles.js"
 type: "code"
 community: ".emitAmbient"
-location: "L499"
+location: "L500"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,8 +17,8 @@ tags:
 - [[dot-fireOut()]] - `calls` [EXTRACTED]
 - [[dot-furnaceTick()]] - `calls` [EXTRACTED]
 - [[dot-lavaPop()]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/emitAmbient

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/village.js"
 type: "code"
-community: "withState"
+community: "asie.js"
 location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/asiejs
 ---
 
 # lamp()
@@ -16,4 +16,4 @@ tags:
 - [[village.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/asiejs

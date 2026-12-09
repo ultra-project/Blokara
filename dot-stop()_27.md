@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Blokara"
-location: "L987"
+community: "ai-profondeurs.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/ai-profondeursjs
 ---
 
 # .stop()
 
 ## Connections
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[GuetteurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blokara
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

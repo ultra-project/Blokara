@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "obtention.test.js"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/obtentiontestjs
 ---
 
 # grindstoneResult()
@@ -18,4 +18,4 @@ tags:
 - [[stations.js]] - `contains` [EXTRACTED]
 - [[xpOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

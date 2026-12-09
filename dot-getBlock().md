@@ -1,18 +1,34 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "LightEngine"
-location: "L31"
+community: "fonctionnels.test.js"
+location: "L77"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/LightEngine
+  - graphify/INFERRED
+  - community/fonctionnelstestjs
 ---
 
 # .getBlock()
 
 ## Connections
-- [[MiniWorld]] - `method` [EXTRACTED]
+- [[dot-findSafeGround()]] - `calls` [EXTRACTED]
+- [[dot-getSurfaceHeight()]] - `calls` [EXTRACTED]
+- [[dot-isSolidAt()]] - `calls` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
+- [[key()]] - `calls` [INFERRED]
+- [[key()_1]] - `calls` [INFERRED]
+- [[keyAt()]] - `calls` [INFERRED]
+- [[levelAt()]] - `calls` [INFERRED]
+- [[st()]] - `calls` [INFERRED]
+- [[st()_1]] - `calls` [INFERRED]
+- [[st()_2]] - `calls` [INFERRED]
+- [[st()_3]] - `calls` [INFERRED]
+- [[use()]] - `calls` [INFERRED]
+- [[use()_1]] - `calls` [INFERRED]
+- [[use()_2]] - `calls` [INFERRED]
+- [[use()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/INFERRED #community/fonctionnelstestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "three"
+community: "Mob.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Mobjs
 ---
 
 # DIRS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[pathfinding.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "behaviors.js"
+community: "isLiquid"
 location: "L916"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/isLiquid
 ---
 
 # .placeBlock()
@@ -21,4 +21,4 @@ tags:
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[placementFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/isLiquid

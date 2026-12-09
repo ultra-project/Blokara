@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "creatures-lot6d.test.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/creatures-lot6dtestjs
 ---
 
 # SEEDS
@@ -16,4 +16,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[specials.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

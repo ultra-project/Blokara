@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-active()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_85]] - `method` [EXTRACTED]
+- [[dot-constructor()_84]] - `method` [EXTRACTED]
 - [[dot-monsterNear()]] - `method` [EXTRACTED]
 - [[dot-say()]] - `method` [EXTRACTED]
-- [[dot-start()_31]] - `method` [EXTRACTED]
-- [[dot-update()_20]] - `method` [EXTRACTED]
+- [[dot-start()_32]] - `method` [EXTRACTED]
+- [[dot-update()_18]] - `method` [EXTRACTED]
 - [[dot-wake()]] - `method` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]
 - [[sleep.js]] - `contains` [EXTRACTED]

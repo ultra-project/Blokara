@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "models.js"
-location: "L2420"
+community: "rgb"
+location: "L2421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/modelsjs
+  - community/rgb
 ---
 
 # requin()
@@ -15,4 +15,4 @@ tags:
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[rgb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/rgb

@@ -1,22 +1,20 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: ".restore"
-location: "L1178"
+community: "Experience"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/Experience
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-respawn()]] - `calls` [EXTRACTED]
-- [[dot-restore()_5]] - `calls` [INFERRED]
-- [[dot-restore()_6]] - `calls` [INFERRED]
-- [[dot-restore()_1]] - `calls` [INFERRED]
-- [[dot-spawnAt()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[dot-restore()_2]] - `calls` [INFERRED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[pointsToNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/Experience

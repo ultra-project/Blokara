@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "events.js"
+community: "withState"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/withState
 ---
 
 # registerRandomTick()
@@ -16,6 +16,7 @@ tags:
 - [[blocs.js]] - `imports` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
+- [[merveilles.js]] - `imports` [EXTRACTED]
 - [[nature.js]] - `imports` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[profondeurs.js]] - `imports` [EXTRACTED]
@@ -24,4 +25,4 @@ tags:
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/withState

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/objets-lot5.test.js"
 type: "code"
-community: "objets-lot5.test.js"
+community: "gameplay/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/objets-lot5testjs
+  - community/gameplay/indexjs
 ---
 
 # objets-lot5.test.js
@@ -28,7 +28,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[fakePlayer()_1]] - `contains` [EXTRACTED]
+- [[fakePlayer()]] - `contains` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
@@ -39,9 +39,9 @@ tags:
 - [[saveByTalisman()]] - `indirect_call` [INFERRED]
 - [[seen()]] - `contains` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
-- [[tinyWorld()]] - `contains` [EXTRACTED]
+- [[tinyWorld()_2]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/objets-lot5testjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/indexjs

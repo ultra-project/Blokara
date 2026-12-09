@@ -12,7 +12,7 @@ tags:
 # platform()
 
 ## Connections
-- [[makePlayer()_1]] - `calls` [EXTRACTED]
+- [[makePlayer()]] - `calls` [EXTRACTED]
 - [[player.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

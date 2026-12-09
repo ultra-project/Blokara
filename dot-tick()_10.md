@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
 community: "Mob.js"
-location: "L181"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .tick()
 
 ## Connections
-- [[StingGoal]] - `method` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[LaserGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

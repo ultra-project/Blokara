@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "ChestAnimations"
-location: "L516"
+community: "PoleSlideFX"
+location: "L435"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/PoleSlideFX
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[dot-clear()_9]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

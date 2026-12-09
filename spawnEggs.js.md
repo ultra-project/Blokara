@@ -19,6 +19,7 @@ tags:
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports_from` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `imports_from` [EXTRACTED]
 - [[dragons.test.js]] - `imports_from` [EXTRACTED]
 - [[eggKey()]] - `contains` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports_from` [EXTRACTED]

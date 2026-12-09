@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "EliseGenerator"
-location: "L215"
+community: "weaponAnim.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/weaponAnimjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

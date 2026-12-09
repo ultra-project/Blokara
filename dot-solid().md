@@ -12,7 +12,7 @@ tags:
 # .solid()
 
 ## Connections
-- [[dot-get()_6]] - `calls` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 - [[assertValidPath()]] - `calls` [INFERRED]
 

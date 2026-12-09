@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Arrow.js"
 type: "code"
-community: "three"
+community: "Arrow.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Arrowjs
 ---
 
 # ARROW_GRAVITY
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Arrow.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

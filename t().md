@@ -12,12 +12,12 @@ tags:
 # t()
 
 ## Connections
-- [[dot-constructor()_121]] - `calls` [EXTRACTED]
-- [[dot-constructor()_103]] - `calls` [EXTRACTED]
-- [[dot-constructor()_40]] - `calls` [EXTRACTED]
-- [[dot-constructor()_104]] - `calls` [EXTRACTED]
-- [[dot-render()_10]] - `calls` [EXTRACTED]
-- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-constructor()_86]] - `calls` [EXTRACTED]
+- [[dot-constructor()_99]] - `calls` [EXTRACTED]
+- [[dot-constructor()_87]] - `calls` [EXTRACTED]
+- [[dot-constructor()_28]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-render()_1]] - `calls` [EXTRACTED]
 - [[dot-showSign()]] - `calls` [EXTRACTED]
 - [[dot-trade()]] - `calls` [EXTRACTED]
 - [[BookScreen.js]] - `imports` [EXTRACTED]

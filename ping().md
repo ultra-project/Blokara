@@ -14,8 +14,14 @@ tags:
 ## Connections
 - [[chestOpenSound()]] - `calls` [EXTRACTED]
 - [[chestSlamSound()]] - `calls` [EXTRACTED]
+- [[cloudBirthSound()]] - `calls` [EXTRACTED]
+- [[copperSound()]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
+- [[golemBuildSound()]] - `calls` [EXTRACTED]
+- [[golemClankSound()]] - `calls` [EXTRACTED]
+- [[harnessSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
+- [[witherSound()]] - `calls` [EXTRACTED]
 - [[workbenchCraftSound()]] - `calls` [EXTRACTED]
 - [[workbenchHitSound()]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "events.js"
+community: "gameplay/index.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/gameplay/indexjs
 ---
 
 # FIREWORK_PALETTES
@@ -15,4 +15,4 @@ tags:
 - [[throwables.js]] - `contains` [EXTRACTED]
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/indexjs

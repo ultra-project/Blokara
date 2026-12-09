@@ -1,17 +1,17 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: ".github/workflows/pages.yml"
 type: "code"
-community: "getItem"
-location: "L26"
+community: "pages.yml"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/pagesyml
 ---
 
 # cache
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[with_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/pagesyml

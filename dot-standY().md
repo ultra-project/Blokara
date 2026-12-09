@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "portalOpening.js"
+community: "portal.js"
 location: "L597"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/portaljs
 ---
 
 # .standY()
@@ -16,4 +16,4 @@ tags:
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

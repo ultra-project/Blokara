@@ -2,7 +2,7 @@
 source_file: "src/render/particles.js"
 type: "code"
 community: "particles.js"
-location: "L75"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .kill()
 
 ## Connections
-- [[dot-update()_32]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
 - [[ParticlePool]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/particlesjs

@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "AvoidPlayerGoal"
-location: "L100"
+community: "merveilles.js"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvoidPlayerGoal
+  - community/merveillesjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_6]] - `calls` [EXTRACTED]
-- [[PanicGoal]] - `method` [EXTRACTED]
+- [[dot-give()]] - `calls` [EXTRACTED]
+- [[dot-plan()]] - `calls` [EXTRACTED]
+- [[dot-speed()]] - `calls` [EXTRACTED]
+- [[dot-take()]] - `calls` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

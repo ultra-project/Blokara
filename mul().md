@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "mul"
-location: "L9"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -26,14 +26,18 @@ tags:
 - [[chevre()]] - `calls` [EXTRACTED]
 - [[citoyen()]] - `calls` [EXTRACTED]
 - [[clapet()]] - `calls` [EXTRACTED]
+- [[cloudModel()]] - `calls` [EXTRACTED]
 - [[cochonLaineux()]] - `calls` [EXTRACTED]
+- [[crane_fletrisseur()]] - `calls` [EXTRACTED]
 - [[dragonModel()]] - `calls` [EXTRACTED]
 - [[dromadaire()]] - `calls` [EXTRACTED]
 - [[dromadaire_momie()]] - `calls` [EXTRACTED]
 - [[earOf()]] - `calls` [EXTRACTED]
 - [[fouisseur()]] - `calls` [EXTRACTED]
+- [[gelisoufre()]] - `calls` [EXTRACTED]
 - [[gendarme()]] - `calls` [EXTRACTED]
 - [[glow()]] - `calls` [EXTRACTED]
+- [[golem_cuivre()]] - `calls` [EXTRACTED]
 - [[greffier()]] - `calls` [EXTRACTED]
 - [[groinard_barbare()]] - `calls` [EXTRACTED]
 - [[guetteur()]] - `calls` [EXTRACTED]

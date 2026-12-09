@@ -20,9 +20,9 @@ members: 15
 - [[sideInput()]] - code - src/gameplay/voltite-machines.js
 - [[strongPower()]] - code - src/gameplay/voltite.js
 - [[updateNetwork()]] - code - src/gameplay/voltite.js
+- [[wakeAround()]] - code - src/gameplay/voltite.js
 - [[wireInput()]] - code - src/gameplay/voltite.js
 - [[wireLinks()]] - code - src/gameplay/voltite.js
-- [[wirePointing()]] - code - src/world/mesher.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +32,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_voltite.js]]
+- 25 edges to [[_COMMUNITY_voltite.js]]
 - 11 edges to [[_COMMUNITY_voltite-machines.js]]
-- 5 edges to [[_COMMUNITY_mesher.js]]
+- 4 edges to [[_COMMUNITY_mesher.js]]
 - 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes

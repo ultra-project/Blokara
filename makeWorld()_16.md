@@ -1,18 +1,24 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/simulation.test.js"
 type: "code"
-community: "attelage.test.js"
-location: "L26"
+community: "Chunk"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/Chunk
 ---
 
 # makeWorld()
 
 ## Connections
-- [[attelage.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_6]] - `calls` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[makeField()]] - `calls` [EXTRACTED]
+- [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/Chunk

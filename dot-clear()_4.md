@@ -1,20 +1,20 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "buildModel"
-location: "L134"
+community: "Vehicle.js"
+location: "L1871"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/Vehiclejs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-setObject()]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeModel()]] - `calls` [EXTRACTED]
+- [[dot-detach()]] - `calls` [INFERRED]
+- [[dot-detach()_1]] - `calls` [INFERRED]
+- [[dot-restore()_6]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

@@ -1,25 +1,20 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "buildModel"
-location: "L93"
+community: "minimap.test.js"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/minimaptestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[addGlint()]] - `calls` [EXTRACTED]
-- [[animateModel()]] - `calls` [EXTRACTED]
-- [[applyArmor()]] - `calls` [EXTRACTED]
-- [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[isEnchanted()]] - `calls` [EXTRACTED]
-- [[placeInHand()]] - `calls` [EXTRACTED]
+- [[dot-prune()]] - `calls` [EXTRACTED]
+- [[dot-startYFor()]] - `calls` [EXTRACTED]
+- [[dot-tile()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

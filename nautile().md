@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
-location: "L4402"
+community: "rgb"
+location: "L4403"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/rgb
 ---
 
 # nautile()
@@ -16,4 +16,4 @@ tags:
 - [[nautileModel()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/rgb

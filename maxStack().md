@@ -1,18 +1,18 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "InventoryScreen"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/InventoryScreen
 ---
 
 # maxStack()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [EXTRACTED]
+- [[dot-add()_5]] - `calls` [EXTRACTED]
 - [[dot-addToArray()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-clickCreative()]] - `calls` [EXTRACTED]
@@ -26,16 +26,19 @@ tags:
 - [[Inventory.js]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
+- [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[canMergeStacks()]] - `calls` [EXTRACTED]
 - [[commands.js]] - `imports` [EXTRACTED]
 - [[fullness()]] - `calls` [EXTRACTED]
 - [[insertInto()]] - `calls` [EXTRACTED]
+- [[insertInto()_1]] - `calls` [EXTRACTED]
 - [[insertOne()]] - `calls` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
 - [[mergeStacks()]] - `calls` [EXTRACTED]
+- [[roomFor()]] - `calls` [EXTRACTED]
 - [[sacs.js]] - `imports` [EXTRACTED]
 - [[tickFurnace()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[weightOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

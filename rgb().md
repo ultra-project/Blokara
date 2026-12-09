@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "rgb"
-location: "L7"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -42,11 +42,13 @@ tags:
 - [[chevre()]] - `calls` [EXTRACTED]
 - [[citoyen()]] - `calls` [EXTRACTED]
 - [[clapet()]] - `calls` [EXTRACTED]
+- [[cloudModel()]] - `calls` [EXTRACTED]
 - [[cochonGarrigue()]] - `calls` [EXTRACTED]
 - [[cochonLaineux()]] - `calls` [EXTRACTED]
 - [[cochonTempere()]] - `calls` [EXTRACTED]
 - [[conjureur()]] - `calls` [EXTRACTED]
 - [[crabe()]] - `calls` [EXTRACTED]
+- [[crane_fletrisseur()]] - `calls` [EXTRACTED]
 - [[cube_magma()]] - `calls` [EXTRACTED]
 - [[dauphin()]] - `calls` [EXTRACTED]
 - [[dragonModel()]] - `calls` [EXTRACTED]
@@ -55,9 +57,12 @@ tags:
 - [[engoulevent()]] - `calls` [EXTRACTED]
 - [[flambeur()]] - `calls` [EXTRACTED]
 - [[fleche()]] - `calls` [EXTRACTED]
+- [[fletrisseur()]] - `calls` [EXTRACTED]
 - [[fouisseur()]] - `calls` [EXTRACTED]
+- [[gelisoufre()]] - `calls` [EXTRACTED]
 - [[gendarme()]] - `calls` [EXTRACTED]
 - [[glow()]] - `calls` [EXTRACTED]
+- [[golem_cuivre()]] - `calls` [EXTRACTED]
 - [[grand_veilleur()]] - `calls` [EXTRACTED]
 - [[greffier()]] - `calls` [EXTRACTED]
 - [[grenouille()]] - `calls` [EXTRACTED]

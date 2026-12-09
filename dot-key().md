@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "survie.test.js"
 location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/fonctionnelstestjs
+  - community/survietestjs
 ---
 
 # .key()
@@ -23,4 +23,4 @@ tags:
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 - [[voltite-machines.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/fonctionnelstestjs
+#graphify/code #graphify/INFERRED #community/survietestjs

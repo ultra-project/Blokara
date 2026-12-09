@@ -12,6 +12,7 @@ tags:
 # hooks.js
 
 ## Connections
+- [[ENTITY_RENDERERS]] - `contains` [EXTRACTED]
 - [[ENTITY_TICKERS]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[MOB_INTERACTIONS]] - `contains` [EXTRACTED]
@@ -19,6 +20,7 @@ tags:
 - [[commerce.js]] - `imports_from` [EXTRACTED]
 - [[faune.js]] - `imports_from` [EXTRACTED]
 - [[illageois.js]] - `imports_from` [EXTRACTED]
+- [[merveilles.js]] - `imports_from` [EXTRACTED]
 - [[morts-vivants.js]] - `imports_from` [EXTRACTED]
 - [[profondeurs.js]] - `imports_from` [EXTRACTED]
 

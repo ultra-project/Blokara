@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager.js"
-location: "L1729"
+community: "EntityManager"
+location: "L1731"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/EntityManager
 ---
 
 # .spawnElise()
@@ -22,4 +22,4 @@ tags:
 - [[findGround()]] - `calls` [EXTRACTED]
 - [[pickEliseType()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

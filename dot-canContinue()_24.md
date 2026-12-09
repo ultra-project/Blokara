@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "Blokara"
-location: "L976"
+community: "ai-profondeurs.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/ai-profondeursjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[dot-near()_2]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blokara
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

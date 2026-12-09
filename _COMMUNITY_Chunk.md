@@ -1,0 +1,54 @@
+---
+type: community
+members: 18
+---
+
+# Chunk
+
+**Members:** 18 nodes
+
+## Members
+- [[dot-constructor()_120]] - code - src/world/Chunk.js
+- [[dot-key()_1]] - code - src/world/World.js
+- [[dot-needsMesh()]] - code - src/world/Chunk.js
+- [[dot-ready()_1]] - code - src/world/Chunk.js
+- [[dot-setData()]] - code - src/world/Chunk.js
+- [[Chunk]] - code - src/world/Chunk.js
+- [[computeChunkLight()]] - code - src/world/light.js
+- [[flatWorld()]] - code - tests/blocs.test.js
+- [[floodLocal()]] - code - src/world/light.js
+- [[makeWorld()_12]] - code - tests/blockAnimations.test.js
+- [[makeWorld()_13]] - code - tests/fire.test.js
+- [[makeWorld()_14]] - code - tests/fonctionnels.test.js
+- [[makeWorld()_15]] - code - tests/mobilier.test.js
+- [[makeWorld()_16]] - code - tests/simulation.test.js
+- [[makeWorld()_17]] - code - tests/survie.test.js
+- [[makeWorld()_18]] - code - tests/voltite-machines.test.js
+- [[makeWorld()_19]] - code - tests/voltite.test.js
+- [[setMachineBlockEntities()]] - code - src/gameplay/voltite-machines.js
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Chunk
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 23 edges to [[_COMMUNITY_BLOCK]]
+- 22 edges to [[_COMMUNITY_World]]
+- 10 edges to [[_COMMUNITY_blockIndex]]
+- 6 edges to [[_COMMUNITY_survie.test.js]]
+- 5 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 4 edges to [[_COMMUNITY_blockAnimations.test.js]]
+- 3 edges to [[_COMMUNITY_blocs.test.js]]
+- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 3 edges to [[_COMMUNITY_LightEngine]]
+- 1 edge to [[_COMMUNITY_voltite-machines.js]]
+
+## Top bridge nodes
+- [[Chunk]] - degree 31, connects to 9 communities
+- [[computeChunkLight()]] - degree 24, connects to 7 communities
+- [[makeWorld()_14]] - degree 9, connects to 4 communities
+- [[makeWorld()_15]] - degree 9, connects to 4 communities
+- [[makeWorld()_18]] - degree 9, connects to 4 communities

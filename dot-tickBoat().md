@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-input()]] - `calls` [EXTRACTED]
-- [[dot-tick()_40]] - `calls` [EXTRACTED]
+- [[dot-tick()_33]] - `calls` [EXTRACTED]
 - [[Vehicle]] - `method` [EXTRACTED]
 - [[clamp()]] - `calls` [EXTRACTED]
 - [[wrap()]] - `calls` [EXTRACTED]

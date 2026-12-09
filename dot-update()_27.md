@@ -15,7 +15,7 @@ tags:
 - [[dot-move()_1]] - `calls` [EXTRACTED]
 - [[dot-sliding()]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[frame()_2]] - `calls` [INFERRED]
 - [[heatColor()]] - `calls` [EXTRACTED]
 - [[lerp()_2]] - `calls` [EXTRACTED]
 

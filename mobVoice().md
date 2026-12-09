@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "offline.js"
+community: "mobVoices.js"
 location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/mobVoicesjs
 ---
 
 # mobVoice()
@@ -20,4 +20,4 @@ tags:
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[voiceKeyFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/mobVoicesjs

@@ -1,13 +1,14 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # .emitAmbient
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
+- [[dot-bubble()]] - code - src/render/particles.js
 - [[dot-burnUp()]] - code - src/render/particles.js
 - [[dot-ember()]] - code - src/render/particles.js
 - [[dot-emitAmbient()]] - code - src/render/particles.js
@@ -20,6 +21,7 @@ members: 13
 - [[dot-rocketTrail()]] - code - src/render/particles.js
 - [[dot-smoke()]] - code - src/render/particles.js
 - [[dot-spark()]] - code - src/render/particles.js
+- [[dot-splash()]] - code - src/render/particles.js
 - [[dot-wheelSparks()]] - code - src/render/particles.js
 
 ## Live Query (requires Dataview plugin)
@@ -30,11 +32,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_ParticleSystem]]
+- 39 edges to [[_COMMUNITY_ParticleSystem]]
+- 1 edge to [[_COMMUNITY_dot-lightAt]]
 
 ## Top bridge nodes
+- [[dot-splash()]] - degree 5, connects to 2 communities
 - [[dot-emitAmbient()]] - degree 10, connects to 1 community
 - [[dot-spark()]] - degree 9, connects to 1 community
 - [[dot-fireSmoke()]] - degree 8, connects to 1 community
 - [[dot-ember()]] - degree 6, connects to 1 community
-- [[dot-furnaceTick()]] - degree 6, connects to 1 community

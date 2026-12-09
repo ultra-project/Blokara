@@ -12,7 +12,7 @@ tags:
 # canSleepAt()
 
 ## Connections
-- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[sleep.js]] - `imports` [EXTRACTED]
 - [[useBed()]] - `calls` [EXTRACTED]

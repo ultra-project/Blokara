@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "BLOCK"
+community: "simulation-hooks.js"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/simulation-hooksjs
 ---
 
 # growCrop()
@@ -18,4 +18,4 @@ tags:
 - [[waterArea()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

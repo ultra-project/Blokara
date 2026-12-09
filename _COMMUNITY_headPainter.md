@@ -38,13 +38,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 19 edges to [[_COMMUNITY_models.js]]
 - 17 edges to [[_COMMUNITY_rgb]]
-- 14 edges to [[_COMMUNITY_mul]]
+- 12 edges to [[_COMMUNITY_mul]]
 - 10 edges to [[_COMMUNITY_vnoise]]
+- 2 edges to [[_COMMUNITY_mix]]
 - 1 edge to [[_COMMUNITY_glow]]
 
 ## Top bridge nodes
-- [[headPainter()]] - degree 14, connects to 4 communities
+- [[headPainter()]] - degree 14, connects to 5 communities
+- [[robeCloth()]] - degree 7, connects to 5 communities
 - [[pourfendeur()]] - degree 9, connects to 4 communities
 - [[citoyen()]] - degree 8, connects to 4 communities
 - [[greffier()]] - degree 8, connects to 4 communities
-- [[herboriste()]] - degree 8, connects to 4 communities

@@ -1,17 +1,23 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "attelage.test.js"
-location: "L28"
+community: "Menus.js"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[dot-nextTip()]] - `calls` [EXTRACTED]
+- [[dot-showMain()]] - `calls` [EXTRACTED]
+- [[dot-showWorlds()]] - `calls` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
+- [[controlsHtml()]] - `calls` [EXTRACTED]
+- [[creditsHtml()]] - `calls` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

@@ -1,46 +1,47 @@
 ---
 type: community
-members: 34
+members: 35
 ---
 
 # offline.js
 
-**Members:** 34 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
 - [[dot-build()_3]] - code - src/audio/ambience.js
-- [[dot-constructor()_83]] - code - src/audio/ambience.js
-- [[dot-update()_18]] - code - src/audio/ambience.js
-- [[ALIASES]] - code - src/audio/mobVoices.js
+- [[dot-constructor()_85]] - code - src/audio/ambience.js
+- [[dot-update()_19]] - code - src/audio/ambience.js
 - [[Ambience]] - code - src/audio/ambience.js
 - [[BIG_FIRE]] - code - src/audio/ambience.js
+- [[HIT_STOP]] - code - src/render/portalOpening.js
 - [[RECIPES_1]] - code - src/audio/offline.js
-- [[VOICES]] - code - src/audio/mobVoices.js
+- [[STYLES_1]] - code - src/render/portalOpening.js
 - [[ambience.js]] - code - src/audio/ambience.js
 - [[birdSong()]] - code - src/audio/ambience.js
 - [[bubblesSound()]] - code - src/audio/ambience.js
 - [[caveWhisper()]] - code - src/audio/ambience.js
-- [[clack()]] - code - src/audio/mobVoices.js
 - [[cricketSound()]] - code - src/audio/ambience.js
-- [[defaultVoice()]] - code - src/audio/mobVoices.js
+- [[demonGrowlSound()]] - code - src/audio/synth.js
+- [[demonRoarSound()]] - code - src/audio/synth.js
 - [[dripSound()]] - code - src/audio/ambience.js
+- [[echo()]] - code - src/audio/synth.js
 - [[filter()]] - code - src/audio/synth.js
 - [[fireSound()]] - code - src/audio/ambience.js
-- [[hash01()]] - code - src/audio/mobVoices.js
-- [[hiss()]] - code - src/audio/mobVoices.js
+- [[gavelSlamSound()]] - code - src/audio/synth.js
+- [[heartbeatSound()]] - code - src/audio/synth.js
 - [[lavaSound()]] - code - src/audio/ambience.js
-- [[mobVoice()]] - code - src/audio/mobVoices.js
-- [[mobVoices.js]] - code - src/audio/mobVoices.js
 - [[noiseBuffer()]] - code - src/audio/synth.js
 - [[offline.js]] - code - src/audio/offline.js
 - [[pick()_1]] - code - src/audio/synth.js
+- [[portalBlastSound()]] - code - src/audio/synth.js
+- [[portalDroneSound()]] - code - src/audio/synth.js
+- [[portalFlameSound()]] - code - src/audio/synth.js
+- [[portalOpenSound()]] - code - src/audio/synth.js
+- [[portalOpening.js]] - code - src/render/portalOpening.js
 - [[rumbleSound()]] - code - src/audio/ambience.js
-- [[shape()]] - code - src/audio/mobVoices.js
 - [[shared()]] - code - src/audio/synth.js
-- [[smooth()_4]] - code - src/audio/ambience.js
-- [[vocal()]] - code - src/audio/mobVoices.js
-- [[voiceKeyFor()]] - code - src/audio/mobVoices.js
+- [[smooth()_3]] - code - src/audio/ambience.js
 - [[waterfallLevel()]] - code - src/audio/ambience.js
 
 ## Live Query (requires Dataview plugin)
@@ -51,17 +52,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 70 edges to [[_COMMUNITY_synth.js]]
-- 14 edges to [[_COMMUNITY_audio.test.js]]
-- 7 edges to [[_COMMUNITY_portalOpening.js]]
-- 7 edges to [[_COMMUNITY_music.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
+- 88 edges to [[_COMMUNITY_synth.js]]
+- 25 edges to [[_COMMUNITY_portal.js]]
+- 13 edges to [[_COMMUNITY_audio.test.js]]
+- 6 edges to [[_COMMUNITY_mobVoices.js]]
+- 5 edges to [[_COMMUNITY_music.js]]
+- 3 edges to [[_COMMUNITY_particles.js]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 1 edge to [[_COMMUNITY_World]]
+- 1 edge to [[_COMMUNITY_AvatarPreview.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
+- [[portalOpening.js]] - degree 40, connects to 12 communities
 - [[offline.js]] - degree 45, connects to 4 communities
-- [[mobVoices.js]] - degree 22, connects to 4 communities
 - [[ambience.js]] - degree 25, connects to 3 communities
-- [[voiceKeyFor()]] - degree 5, connects to 3 communities
-- [[shared()]] - degree 3, connects to 2 communities
+- [[filter()]] - degree 11, connects to 2 communities
+- [[demonRoarSound()]] - degree 9, connects to 2 communities

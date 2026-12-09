@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "blockIndex"
 location: "L467"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/blockIndex
 ---
 
 # .growFungus()
@@ -17,4 +17,4 @@ tags:
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

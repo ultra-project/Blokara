@@ -1,25 +1,25 @@
 ---
 source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "t"
+community: "TradeScreen.js"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/TradeScreenjs
 ---
 
 # TradeScreen
 
 ## Connections
-- [[dot-close()_8]] - `method` [EXTRACTED]
-- [[dot-constructor()_104]] - `method` [EXTRACTED]
-- [[dot-isOpen()_8]] - `method` [EXTRACTED]
-- [[dot-onClose()_4]] - `method` [EXTRACTED]
-- [[dot-open()_7]] - `method` [EXTRACTED]
-- [[dot-render()_6]] - `method` [EXTRACTED]
+- [[dot-close()]] - `method` [EXTRACTED]
+- [[dot-constructor()_28]] - `method` [EXTRACTED]
+- [[dot-isOpen()]] - `method` [EXTRACTED]
+- [[dot-onClose()]] - `method` [EXTRACTED]
+- [[dot-open()_1]] - `method` [EXTRACTED]
+- [[dot-render()_1]] - `method` [EXTRACTED]
 - [[dot-trade()]] - `method` [EXTRACTED]
 - [[TradeScreen.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/TradeScreenjs

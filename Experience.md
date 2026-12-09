@@ -12,15 +12,15 @@ tags:
 # Experience
 
 ## Connections
-- [[dot-add()_5]] - `method` [EXTRACTED]
-- [[dot-constructor()_37]] - `calls` [EXTRACTED]
-- [[dot-constructor()_122]] - `method` [EXTRACTED]
+- [[dot-add()]] - `method` [EXTRACTED]
+- [[dot-constructor()_30]] - `calls` [EXTRACTED]
+- [[dot-constructor()_24]] - `method` [EXTRACTED]
 - [[dot-dropOnDeath()]] - `method` [EXTRACTED]
-- [[dot-progress()_1]] - `method` [EXTRACTED]
+- [[dot-progress()]] - `method` [EXTRACTED]
 - [[dot-reseed()]] - `method` [EXTRACTED]
-- [[dot-reset()_5]] - `method` [EXTRACTED]
-- [[dot-restore()_6]] - `method` [EXTRACTED]
-- [[dot-serialize()_6]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `method` [EXTRACTED]
+- [[dot-restore()]] - `method` [EXTRACTED]
+- [[dot-serialize()]] - `method` [EXTRACTED]
 - [[dot-spend()]] - `method` [EXTRACTED]
 - [[dot-total()]] - `method` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]

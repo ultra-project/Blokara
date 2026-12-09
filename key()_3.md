@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "BlockAnimations"
-location: "L33"
+community: "BLOCK"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/BLOCK
 ---
 
 # key()
 
 ## Connections
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-onFall()]] - `calls` [EXTRACTED]
-- [[dot-onSettle()]] - `calls` [EXTRACTED]
-- [[blockAnimations.js]] - `contains` [EXTRACTED]
+- [[count()]] - `calls` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/BLOCK

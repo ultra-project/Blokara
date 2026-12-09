@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Arrow.js"
 type: "code"
-community: "three"
+community: "Arrow.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Arrowjs
 ---
 
 # ARROW_SPEED
@@ -15,4 +15,4 @@ tags:
 - [[Arrow.js]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "BLOCK"
+community: "obtention.test.js"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/obtentiontestjs
 ---
 
 # isWaterNum()
@@ -15,4 +15,4 @@ tags:
 - [[dot-step()]] - `calls` [EXTRACTED]
 - [[fishing.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

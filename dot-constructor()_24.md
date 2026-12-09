@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "BLOCK"
-location: "L62"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/Experience

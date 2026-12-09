@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "Simulation"
-location: "L118"
+community: "blockIndex"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/blockIndex

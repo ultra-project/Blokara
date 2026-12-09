@@ -12,7 +12,7 @@ tags:
 # .blocksTree()
 
 ## Connections
-- [[dot-plan()]] - `calls` [EXTRACTED]
+- [[dot-plan()_1]] - `calls` [EXTRACTED]
 - [[Structures]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ChunkWriter

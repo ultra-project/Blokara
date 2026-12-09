@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[containerAt()]] - `calls` [EXTRACTED]
-- [[def()_6]] - `calls` [EXTRACTED]
+- [[def()_4]] - `calls` [EXTRACTED]
 - [[getItem()_1]] - `calls` [EXTRACTED]
 - [[insertOne()]] - `calls` [EXTRACTED]
 - [[neighbor()]] - `calls` [EXTRACTED]

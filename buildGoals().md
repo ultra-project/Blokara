@@ -2,7 +2,7 @@
 source_file: "src/entity/Mob.js"
 type: "code"
 community: "Mob.js"
-location: "L41"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,15 +12,18 @@ tags:
 # buildGoals()
 
 ## Connections
-- [[dot-constructor()_48]] - `calls` [EXTRACTED]
+- [[dot-constructor()_23]] - `calls` [EXTRACTED]
 - [[AvoidPlayerGoal]] - `calls` [EXTRACTED]
 - [[BarterGoal]] - `calls` [EXTRACTED]
 - [[BossGoal]] - `calls` [EXTRACTED]
 - [[BreedGoal]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `calls` [EXTRACTED]
 - [[ConjureGoal]] - `calls` [EXTRACTED]
+- [[CopperGolemGoal]] - `calls` [EXTRACTED]
 - [[CounselGoal]] - `calls` [EXTRACTED]
 - [[EatGrassGoal]] - `calls` [EXTRACTED]
 - [[ExplodeGoal]] - `calls` [EXTRACTED]
+- [[FletriGoal]] - `calls` [EXTRACTED]
 - [[FlyGoal]] - `calls` [EXTRACTED]
 - [[FollowOwnerGoal]] - `calls` [EXTRACTED]
 - [[FollowParentGoal]] - `calls` [EXTRACTED]
@@ -49,6 +52,7 @@ tags:
 - [[StingGoal]] - `calls` [EXTRACTED]
 - [[StriderGoal]] - `calls` [EXTRACTED]
 - [[StumpGoal]] - `calls` [EXTRACTED]
+- [[SulfurGoal]] - `calls` [EXTRACTED]
 - [[SwimGoal]] - `calls` [EXTRACTED]
 - [[SwoopGoal]] - `calls` [EXTRACTED]
 - [[TemptGoal]] - `calls` [EXTRACTED]

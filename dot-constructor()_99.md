@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "frame"
-location: "L68"
+community: "attelage.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/attelagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[levelIndex()]] - `calls` [EXTRACTED]
+- [[dot-close()_8]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/attelagejs

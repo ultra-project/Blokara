@@ -2,7 +2,7 @@
 source_file: "src/items/spawnEggs.js"
 type: "code"
 community: "getItem"
-location: "L130"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED

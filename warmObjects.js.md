@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/warmObjects.js"
 type: "code"
-community: "buildModel"
+community: "AvatarPreview.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/AvatarPreviewjs
 ---
 
 # warmObjects.js
@@ -17,10 +17,10 @@ tags:
 - [[buildModel()]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
-- [[pixelTexture()]] - `contains` [EXTRACTED]
+- [[pixelTexture()_1]] - `contains` [EXTRACTED]
 - [[previewWarmObjects()]] - `imports` [EXTRACTED]
 - [[sceneWarmObjects()]] - `contains` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

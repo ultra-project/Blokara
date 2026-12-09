@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Keybinds"
-location: "L140"
+community: "InventoryScreen"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/InventoryScreen
 ---
 
 # .isOpen()
 
 ## Connections
-- [[Options]] - `method` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

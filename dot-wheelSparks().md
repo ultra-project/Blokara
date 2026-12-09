@@ -2,7 +2,7 @@
 source_file: "src/render/particles.js"
 type: "code"
 community: ".emitAmbient"
-location: "L365"
+location: "L366"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-spark()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/emitAmbient

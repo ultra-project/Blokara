@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "WorldMap"
-location: "L116"
+community: "TradeScreen.js"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldMap
+  - community/TradeScreenjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_32]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
+- [[dot-constructor()_28]] - `calls` [EXTRACTED]
+- [[dot-onClose()]] - `calls` [EXTRACTED]
+- [[dot-trade()]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldMap
+#graphify/code #graphify/EXTRACTED #community/TradeScreenjs

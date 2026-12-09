@@ -2,7 +2,7 @@
 source_file: "src/entity/species.js"
 type: "code"
 community: "EntityManager.js"
-location: "L570"
+location: "L600"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # wearsGold()
 
 ## Connections
-- [[dot-updateTarget()]] - `calls` [EXTRACTED]
+- [[dot-updateTarget()_1]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]

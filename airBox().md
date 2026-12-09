@@ -16,10 +16,12 @@ tags:
 - [[dot-pickIdle()]] - `calls` [EXTRACTED]
 - [[dot-pickIdle()_1]] - `calls` [EXTRACTED]
 - [[dot-ring()]] - `calls` [EXTRACTED]
-- [[dot-tick()_5]] - `calls` [EXTRACTED]
-- [[dot-tick()_13]] - `calls` [EXTRACTED]
+- [[dot-roam()]] - `calls` [EXTRACTED]
+- [[dot-tick()_8]] - `calls` [EXTRACTED]
+- [[dot-tick()_17]] - `calls` [EXTRACTED]
 - [[dot-wander()]] - `calls` [EXTRACTED]
 - [[ai-inventees.js]] - `imports` [EXTRACTED]
+- [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

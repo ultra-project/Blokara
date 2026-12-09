@@ -1,0 +1,20 @@
+---
+source_file: "src/entity/models.js"
+type: "code"
+community: "mix"
+location: "L4654"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/mix
+---
+
+# fletrisseur()
+
+## Connections
+- [[grain()]] - `calls` [EXTRACTED]
+- [[models.js]] - `indirect_call` [INFERRED]
+- [[rgb()]] - `calls` [EXTRACTED]
+- [[vnoise()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/mix

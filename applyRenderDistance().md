@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "frame"
+community: "Quality.js"
 location: "L555"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Qualityjs
 ---
 
 # applyRenderDistance()
@@ -18,4 +18,4 @@ tags:
 - [[qualityLevel()]] - `calls` [EXTRACTED]
 - [[renderDistanceFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "getItem"
+community: "BLOCK"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/getItem
+  - community/BLOCK
 ---
 
 # src_lang_fr
@@ -19,6 +19,7 @@ tags:
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports_from` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `imports_from` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
 - [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[dragons.test.js]] - `imports_from` [EXTRACTED]
@@ -44,4 +45,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/getItem
+#graphify/concept #graphify/EXTRACTED #community/BLOCK

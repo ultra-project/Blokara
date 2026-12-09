@@ -1,21 +1,20 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "three"
-location: "L169"
+community: "enchantTable.js"
+location: "L580"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/three
+  - graphify/EXTRACTED
+  - community/enchantTablejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-render()_4]] - `calls` [INFERRED]
-- [[dot-tick()_45]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-stepScan()]] - `calls` [EXTRACTED]
+- [[dot-syncRigs()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/three
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

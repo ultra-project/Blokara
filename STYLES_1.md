@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/EliseCity.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "EliseGenerator.js"
-location: "L239"
+community: "offline.js"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGeneratorjs
+  - community/offlinejs
 ---
 
 # STYLES
 
 ## Connections
-- [[EliseCity.js]] - `contains` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

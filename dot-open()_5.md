@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "commands.js"
-location: "L30"
+community: "workbenchAnimations.js"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/workbenchAnimationsjs
 ---
 
 # .open()
 
 ## Connections
-- [[Chat]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[isWorkbench()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

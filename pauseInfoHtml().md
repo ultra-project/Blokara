@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Menus.js]] - `contains` [EXTRACTED]
 - [[clockText()]] - `calls` [EXTRACTED]
-- [[escapeHtml()_2]] - `calls` [EXTRACTED]
+- [[escapeHtml()_1]] - `calls` [EXTRACTED]
 - [[formatDuration()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[showPause()]] - `calls` [EXTRACTED]

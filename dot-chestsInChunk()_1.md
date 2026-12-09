@@ -1,8 +1,8 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
 community: "ChunkWriter"
-location: "L204"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .chestsInChunk()
 
 ## Connections
-- [[dot-plansIn()]] - `calls` [EXTRACTED]
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-plansIn()_1]] - `calls` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ChunkWriter

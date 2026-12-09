@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "BLOCK"
+community: "obtention.test.js"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/obtentiontestjs
 ---
 
 # .cancel()
@@ -15,4 +15,4 @@ tags:
 - [[Fishing]] - `method` [EXTRACTED]
 - [[initSurvival()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

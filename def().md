@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/objets.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "objets-lot5.test.js"
-location: "L13"
+community: "withState"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/objets-lot5testjs
+  - community/withState
 ---
 
 # def()
 
 ## Connections
-- [[brush()]] - `calls` [EXTRACTED]
-- [[objets.js]] - `contains` [EXTRACTED]
+- [[boxes()]] - `calls` [EXTRACTED]
+- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/objets-lot5testjs
+#graphify/code #graphify/EXTRACTED #community/withState

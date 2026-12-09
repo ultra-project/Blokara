@@ -12,7 +12,7 @@ tags:
 # .emitLava()
 
 ## Connections
-- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-update()_32]] - `calls` [EXTRACTED]
 - [[WaterfallFX]] - `method` [EXTRACTED]
 - [[rnd()_6]] - `calls` [EXTRACTED]
 

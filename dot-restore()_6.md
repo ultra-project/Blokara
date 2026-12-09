@@ -1,20 +1,22 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Experience"
-location: "L75"
+community: "EntityManager"
+location: "L1820"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/EntityManager
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-reset()_5]] - `calls` [EXTRACTED]
-- [[dot-restore()]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[pointsToNext()]] - `calls` [EXTRACTED]
+- [[dot-clear()_4]] - `calls` [EXTRACTED]
+- [[dot-spawnItem()]] - `calls` [EXTRACTED]
+- [[dot-spawnMob()]] - `calls` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[setAbsorbed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/EntityManager

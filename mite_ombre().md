@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "retintAll"
-location: "L4213"
+community: "vnoise"
+location: "L4214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/retintAll
+  - community/vnoise
 ---
 
 # mite_ombre()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[lepisme()]] - `calls` [EXTRACTED]
 - [[lum()]] - `calls` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[retintAll()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/retintAll
+#graphify/code #graphify/EXTRACTED #community/vnoise

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/quality.test.js"
+source_file: "tests/entity.test.js"
 type: "code"
-community: "frame"
-location: "L35"
+community: "EntityManager"
+location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_46]] - `calls` [INFERRED]
-- [[quality.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_52]] - `calls` [INFERRED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/EntityManager

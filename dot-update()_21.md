@@ -1,18 +1,23 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "explosionFX.js"
-location: "L76"
+community: "World"
+location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/World
 ---
 
 # .update()
 
 ## Connections
+- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [EXTRACTED]
 - [[dot-update()_22]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/World

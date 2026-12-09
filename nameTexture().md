@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "Mob"
-location: "L124"
+community: "harness.js"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/harnessjs
 ---
 
 # nameTexture()
@@ -15,4 +15,4 @@ tags:
 - [[buildLabel()]] - `calls` [EXTRACTED]
 - [[harness.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/harnessjs

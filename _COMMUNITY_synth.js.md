@@ -1,14 +1,14 @@
 ---
 type: community
-members: 97
+members: 104
 ---
 
 # synth.js
 
-**Members:** 97 nodes
+**Members:** 104 nodes
 
 ## Members
-- [[ACTIONS_1]] - code - src/audio/synth.js
+- [[ACTIONS]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
@@ -23,7 +23,9 @@ members: 97
 - [[castSound()]] - code - src/audio/synth.js
 - [[chestOpenSound()]] - code - src/audio/synth.js
 - [[chestSlamSound()]] - code - src/audio/synth.js
-- [[clickSound()]] - code - src/audio/synth.js
+- [[cloudBirthSound()]] - code - src/audio/synth.js
+- [[cloudCooSound()]] - code - src/audio/synth.js
+- [[copperSound()]] - code - src/audio/synth.js
 - [[craftTakeSound()]] - code - src/audio/synth.js
 - [[creakSound()]] - code - src/audio/synth.js
 - [[crumbleSound()]] - code - src/audio/synth.js
@@ -42,12 +44,16 @@ members: 97
 - [[fireworkSound()]] - code - src/audio/synth.js
 - [[fuseSound()]] - code - src/audio/synth.js
 - [[glassSound()]] - code - src/audio/synth.js
+- [[golemBuildSound()]] - code - src/audio/synth.js
+- [[golemClankSound()]] - code - src/audio/synth.js
 - [[grain()_1]] - code - src/audio/synth.js
 - [[guetteurRoarSound()]] - code - src/audio/synth.js
-- [[heartbeatSound()]] - code - src/audio/synth.js
+- [[gurgleSound()]] - code - src/audio/synth.js
+- [[harnessSound()]] - code - src/audio/synth.js
 - [[hornSound()]] - code - src/audio/synth.js
 - [[hurtSound()]] - code - src/audio/synth.js
 - [[inkSound()]] - code - src/audio/synth.js
+- [[jellySound()]] - code - src/audio/synth.js
 - [[jumpSound()]] - code - src/audio/synth.js
 - [[laserChargeSound()]] - code - src/audio/synth.js
 - [[laserFireSound()]] - code - src/audio/synth.js
@@ -102,6 +108,7 @@ members: 97
 - [[vexSound()]] - code - src/audio/synth.js
 - [[vibrationSound()]] - code - src/audio/synth.js
 - [[windSound()]] - code - src/audio/synth.js
+- [[witherSound()]] - code - src/audio/synth.js
 - [[workbenchCraftSound()]] - code - src/audio/synth.js
 - [[workbenchHitSound()]] - code - src/audio/synth.js
 - [[zombifySound()]] - code - src/audio/synth.js
@@ -114,14 +121,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 70 edges to [[_COMMUNITY_offline.js]]
-- 33 edges to [[_COMMUNITY_portalOpening.js]]
-- 8 edges to [[_COMMUNITY_audio.test.js]]
+- 88 edges to [[_COMMUNITY_offline.js]]
+- 16 edges to [[_COMMUNITY_mobVoices.js]]
+- 12 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 111, connects to 4 communities
-- [[sounds.js]] - degree 85, connects to 2 communities
-- [[noise()]] - degree 82, connects to 2 communities
-- [[bindSoundEvents()]] - degree 79, connects to 2 communities
-- [[envAD()]] - degree 74, connects to 2 communities
+- [[synth.js]] - degree 120, connects to 4 communities
+- [[noise()]] - degree 91, connects to 3 communities
+- [[envAD()]] - degree 83, connects to 3 communities
+- [[sounds.js]] - degree 94, connects to 2 communities
+- [[bindSoundEvents()]] - degree 88, connects to 2 communities

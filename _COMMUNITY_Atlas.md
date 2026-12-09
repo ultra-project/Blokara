@@ -1,19 +1,18 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Atlas
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
 - [[dot-alloc()]] - code - src/entity/models.js
-- [[dot-constructor()_45]] - code - src/entity/models.js
-- [[dot-set()_1]] - code - src/entity/models.js
+- [[dot-constructor()_48]] - code - src/entity/models.js
+- [[dot-set()_2]] - code - src/entity/models.js
 - [[dot-texture()]] - code - src/entity/models.js
 - [[Atlas]] - code - src/entity/models.js
-- [[grain()]] - code - src/entity/models.js
 - [[paintedBox()]] - code - src/entity/models.js
 - [[prepare()]] - code - src/entity/models.js
 
@@ -25,12 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_models.js]]
+- 3 edges to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_mix]]
 - 1 edge to [[_COMMUNITY_mul]]
-- 1 edge to [[_COMMUNITY_buildModel]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[paintedBox()]] - degree 6, connects to 2 communities
+- [[paintedBox()]] - degree 6, connects to 3 communities
 - [[prepare()]] - degree 5, connects to 2 communities
 - [[Atlas]] - degree 6, connects to 1 community
-- [[grain()]] - degree 2, connects to 1 community

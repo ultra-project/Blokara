@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "events.js"
+community: "getItem"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/getItem
 ---
 
 # events
@@ -24,6 +24,7 @@ tags:
 - [[abattage.js]] - `imports` [EXTRACTED]
 - [[abattage.test.js]] - `imports` [EXTRACTED]
 - [[ai-illageois.js]] - `imports` [EXTRACTED]
+- [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[ai-profondeurs.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `imports` [EXTRACTED]
 - [[attelage.js]] - `imports` [EXTRACTED]
@@ -36,6 +37,7 @@ tags:
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
@@ -54,6 +56,7 @@ tags:
 - [[illageois.js]] - `imports` [EXTRACTED]
 - [[livres.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
+- [[merveilles.js]] - `imports` [EXTRACTED]
 - [[mobilier.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[morts-vivants.js]] - `imports` [EXTRACTED]
@@ -79,4 +82,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "glow"
-location: "L2811"
+community: "rgb"
+location: "L2812"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/glow
+  - community/rgb
 ---
 
 # lucine()
@@ -18,4 +18,4 @@ tags:
 - [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/glow
+#graphify/code #graphify/EXTRACTED #community/rgb

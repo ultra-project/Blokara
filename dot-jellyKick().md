@@ -1,0 +1,19 @@
+---
+source_file: "src/render/particles.js"
+type: "code"
+community: ".jelly"
+location: "L1564"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/jelly
+---
+
+# .jellyKick()
+
+## Connections
+- [[dot-jelly()]] - `calls` [EXTRACTED]
+- [[dot-spawn()]] - `calls` [INFERRED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/jelly

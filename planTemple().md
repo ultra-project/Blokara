@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/asie.js"
 type: "code"
-community: "withState"
+community: "asie.js"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/asiejs
 ---
 
 # planTemple()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[asie.js]] - `contains` [EXTRACTED]
 - [[bambooClump()]] - `calls` [EXTRACTED]
-- [[int()_1]] - `calls` [EXTRACTED]
+- [[int()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[pagoda()]] - `calls` [EXTRACTED]
 - [[platform()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[structuresindex.js]] - `indirect_call` [INFERRED]
 - [[torii()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/asiejs

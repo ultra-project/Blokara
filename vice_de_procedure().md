@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mul"
-location: "L1825"
+community: "mix"
+location: "L1826"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/mix
 ---
 
 # vice_de_procedure()
 
 ## Connections
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/mix

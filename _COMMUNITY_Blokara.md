@@ -1,35 +1,24 @@
 ---
 type: community
-members: 36
+members: 24
 ---
 
 # Blokara
 
-**Members:** 36 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-canContinue()_24]] - code - src/entity/ai.js
-- [[dot-canStart()_28]] - code - src/entity/ai.js
-- [[dot-canStart()_29]] - code - src/entity/ai.js
-- [[dot-constructor()_77]] - code - src/entity/ai.js
-- [[dot-constructor()_78]] - code - src/entity/ai.js
-- [[dot-near()_2]] - code - src/entity/ai.js
-- [[dot-pick()_4]] - code - src/entity/ai.js
-- [[dot-start()_30]] - code - src/entity/ai.js
-- [[dot-stop()_27]] - code - src/entity/ai.js
-- [[dot-tick()_42]] - code - src/entity/ai.js
-- [[dot-tick()_43]] - code - src/entity/ai.js
 - [[Architecture]] - document - README.md
 - [[Blocs génériques]] - document - README.md
 - [[Blocs inventés]] - document - README.md
 - [[Blokara]] - document - README.md
-- [[BossGoal]] - code - src/entity/ai.js
 - [[Carrières et puits de mine]] - document - README.md
 - [[Contenu « nature »]] - document - README.md
 - [[Contrôles (§7.1)]] - document - README.md
 - [[Créatures inventées]] - document - README.md
 - [[Dragons]] - document - README.md
-- [[FugitiveGoal]] - code - src/entity/ai.js
+- [[Faune marine]] - document - README.md
+- [[Faune réelle]] - document - README.md
 - [[Interfaces (style « Verre givré »)]] - document - README.md
 - [[Jouer en ligne]] - document - README.md
 - [[Lancer]] - document - README.md
@@ -41,7 +30,6 @@ members: 36
 - [[README]] - document - README.md
 - [[Survie approfondie]] - document - README.md
 - [[Transport et tir]] - document - README.md
-- [[Élise  des raisons d'y aller]] - document - README.md
 - [[Élise  la ville]] - document - README.md
 - [[État par rapport au cahier des charges]] - document - README.md
 
@@ -53,14 +41,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_Goal]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_AvoidPlayerGoal]]
+- 1 edge to [[_COMMUNITY_rgb]]
 
 ## Top bridge nodes
-- [[FugitiveGoal]] - degree 13, connects to 2 communities
-- [[BossGoal]] - degree 8, connects to 2 communities
 - [[Blokara]] - degree 23, connects to 1 community
-- [[dot-pick()_4]] - degree 4, connects to 1 community
+- [[Faune réelle]] - degree 3, connects to 1 community
 - [[Dragons]] - degree 2, connects to 1 community
+- [[Faune marine]] - degree 2, connects to 1 community

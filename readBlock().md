@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[comparatorRear()]] - `calls` [EXTRACTED]
 - [[containerAt()]] - `calls` [EXTRACTED]
-- [[def()_6]] - `calls` [EXTRACTED]
+- [[def()_4]] - `calls` [EXTRACTED]
 - [[fullness()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 

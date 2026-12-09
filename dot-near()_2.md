@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "Blokara"
-location: "L970"
+community: "treeFall.js"
+location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/treeFalljs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-canContinue()_24]] - `calls` [EXTRACTED]
-- [[dot-canStart()_29]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-onFell()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blokara
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

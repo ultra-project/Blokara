@@ -1,17 +1,24 @@
 ---
-source_file: "src/main.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "main.js"
-location: "L68"
+community: "BLOCK"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/BLOCK
 ---
 
 # LOOT_TABLES
 
 ## Connections
-- [[main.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `imports` [EXTRACTED]
+- [[biomes.test.js]] - `imports` [EXTRACTED]
+- [[carrieres.test.js]] - `imports` [EXTRACTED]
+- [[disques.test.js]] - `imports` [EXTRACTED]
+- [[main.js]] - `imports` [EXTRACTED]
+- [[obtention.test.js]] - `imports` [EXTRACTED]
+- [[pyramides.test.js]] - `imports` [EXTRACTED]
+- [[structuresindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "EntityManager"
-location: "L329"
+location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,12 +12,12 @@ tags:
 # .spawnMob()
 
 ## Connections
-- [[dot-attach()]] - `calls` [INFERRED]
+- [[dot-attach()_2]] - `calls` [INFERRED]
 - [[dot-breed()]] - `calls` [EXTRACTED]
 - [[dot-interact()]] - `calls` [EXTRACTED]
 - [[dot-onDeath()]] - `calls` [EXTRACTED]
 - [[dot-populateVillage()]] - `calls` [EXTRACTED]
-- [[dot-restore()_4]] - `calls` [EXTRACTED]
+- [[dot-restore()_6]] - `calls` [EXTRACTED]
 - [[dot-spawnFromEgg()]] - `calls` [EXTRACTED]
 - [[dot-spawnVillagers()]] - `calls` [EXTRACTED]
 - [[dot-trySpawn()]] - `calls` [EXTRACTED]

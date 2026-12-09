@@ -1,20 +1,20 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "frame"
-location: "L94"
+community: "survie.test.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/survietestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-step()_7]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
-- [[run()_10]] - `calls` [INFERRED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/survietestjs

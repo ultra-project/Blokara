@@ -1,17 +1,18 @@
 ---
-source_file: "tests/rampes.test.js"
+source_file: "tests/player.test.js"
 type: "code"
-community: "Player.js"
-location: "L33"
+community: "getItem"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # makePlayer()
 
 ## Connections
-- [[rampes.test.js]] - `contains` [EXTRACTED]
+- [[platform()_1]] - `calls` [EXTRACTED]
+- [[player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

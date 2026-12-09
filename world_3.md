@@ -1,17 +1,17 @@
 ---
-source_file: "src/main.js"
+source_file: "tests/throwables.test.js"
 type: "code"
-community: "main.js"
-location: "L175"
+community: "gameplay/index.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/gameplay/indexjs
 ---
 
 # world
 
 ## Connections
-- [[main.js]] - `contains` [EXTRACTED]
+- [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/indexjs

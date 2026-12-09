@@ -12,7 +12,7 @@ tags:
 # hammerAngle()
 
 ## Connections
-- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
 - [[etabli.test.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 

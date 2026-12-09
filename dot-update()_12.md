@@ -1,23 +1,18 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "World"
-location: "L262"
+community: "BlockReader"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/BlockReader
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_23]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/BlockReader

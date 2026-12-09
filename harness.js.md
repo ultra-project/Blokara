@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "Mob"
+community: "harness.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/harnessjs
 ---
 
 # harness.js
@@ -26,9 +26,10 @@ tags:
 - [[canSaddle()]] - `contains` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports_from` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `imports_from` [EXTRACTED]
 - [[disposeGear()]] - `contains` [EXTRACTED]
 - [[ironTexture()]] - `contains` [EXTRACTED]
-- [[leatherTexture()]] - `contains` [EXTRACTED]
+- [[leatherTexture()_1]] - `contains` [EXTRACTED]
 - [[nameTexture()]] - `contains` [EXTRACTED]
 - [[popScale()]] - `contains` [EXTRACTED]
 - [[saddleDropOffset()]] - `contains` [EXTRACTED]
@@ -36,4 +37,4 @@ tags:
 - [[syncGear()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/harnessjs

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L46"
+community: "TerrainGenerator"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/TerrainGenerator
 ---
 
 # key()
 
 ## Connections
-- [[dot-getBlock()_1]] - `calls` [INFERRED]
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

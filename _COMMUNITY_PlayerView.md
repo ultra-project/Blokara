@@ -1,28 +1,28 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # PlayerView
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[dot-applyBlastShake()]] - code - src/player/PlayerView.js
 - [[dot-applyPoleShake()]] - code - src/player/PlayerView.js
-- [[dot-constructor()_93]] - code - src/player/PlayerView.js
+- [[dot-constructor()_97]] - code - src/player/PlayerView.js
 - [[dot-copyWorldLights()]] - code - src/player/PlayerView.js
 - [[dot-cyclePerspective()]] - code - src/player/PlayerView.js
 - [[dot-ensureArrow()]] - code - src/player/PlayerView.js
 - [[dot-firstPerson()]] - code - src/player/PlayerView.js
 - [[dot-gripPole()]] - code - src/player/PlayerView.js
 - [[dot-makeArmHolder()]] - code - src/player/PlayerView.js
+- [[dot-obstacleDistance()]] - code - src/player/PlayerView.js
 - [[dot-placeArm()]] - code - src/player/PlayerView.js
 - [[dot-reachIntoChest()]] - code - src/player/PlayerView.js
-- [[dot-rebuildHeld()]] - code - src/player/PlayerView.js
 - [[dot-resize()_1]] - code - src/player/PlayerView.js
 - [[dot-startSwing()]] - code - src/player/PlayerView.js
-- [[dot-update()_25]] - code - src/player/PlayerView.js
+- [[dot-update()_23]] - code - src/player/PlayerView.js
 - [[dot-updateBow1()]] - code - src/player/PlayerView.js
 - [[dot-updateBow3()]] - code - src/player/PlayerView.js
 - [[dot-updateCamera()_1]] - code - src/player/PlayerView.js
@@ -31,6 +31,7 @@ members: 29
 - [[dot-updatePose()]] - code - src/player/PlayerView.js
 - [[PlayerView]] - code - src/player/PlayerView.js
 - [[ease()]] - code - src/player/PlayerView.js
+- [[impactTime()]] - code - src/player/weaponAnim.js
 - [[isRummaged()]] - code - src/player/PlayerView.js
 - [[releaseFollow()]] - code - src/player/weaponAnim.js
 - [[rummageGrab()]] - code - src/player/PlayerView.js
@@ -46,22 +47,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_PlayerView.js]]
-- 6 edges to [[_COMMUNITY_buildModel]]
-- 3 edges to [[_COMMUNITY_frame]]
-- 3 edges to [[_COMMUNITY_enchantGlint.js]]
-- 3 edges to [[_COMMUNITY_chestAnimations.js]]
-- 2 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 13 edges to [[_COMMUNITY_weaponAnim.js]]
+- 11 edges to [[_COMMUNITY_PlayerView.js]]
+- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 4 edges to [[_COMMUNITY_chestAnimations.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_ItemEntity.js]]
 - 2 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 2 edges to [[_COMMUNITY_ChestAnimations]]
 - 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_Quality.js]]
+- 1 edge to [[_COMMUNITY_World]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
-- [[tintHeldItem()]] - degree 10, connects to 7 communities
-- [[dot-rebuildHeld()]] - degree 8, connects to 5 communities
-- [[PlayerView]] - degree 27, connects to 4 communities
-- [[dot-update()_25]] - degree 12, connects to 3 communities
+- [[PlayerView]] - degree 27, connects to 5 communities
+- [[tintHeldItem()]] - degree 10, connects to 5 communities
+- [[dot-update()_23]] - degree 12, connects to 3 communities
 - [[dot-updateModel()]] - degree 10, connects to 2 communities
+- [[ease()]] - degree 6, connects to 2 communities

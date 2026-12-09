@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "vnoise"
-location: "L18"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -33,11 +33,13 @@ tags:
 - [[chevre()]] - `calls` [EXTRACTED]
 - [[citoyen()]] - `calls` [EXTRACTED]
 - [[clapet()]] - `calls` [EXTRACTED]
+- [[cloudModel()]] - `calls` [EXTRACTED]
 - [[cochonGarrigue()]] - `calls` [EXTRACTED]
 - [[cochonLaineux()]] - `calls` [EXTRACTED]
 - [[cochonTempere()]] - `calls` [EXTRACTED]
 - [[conjureur()]] - `calls` [EXTRACTED]
 - [[crabe()]] - `calls` [EXTRACTED]
+- [[crane_fletrisseur()]] - `calls` [EXTRACTED]
 - [[cube_magma()]] - `calls` [EXTRACTED]
 - [[dragon_braise()]] - `calls` [EXTRACTED]
 - [[dragon_jade()]] - `calls` [EXTRACTED]
@@ -46,8 +48,11 @@ tags:
 - [[dromadaire_momie()]] - `calls` [EXTRACTED]
 - [[engoulevent()]] - `calls` [EXTRACTED]
 - [[flambeur()]] - `calls` [EXTRACTED]
+- [[fletrisseur()]] - `calls` [EXTRACTED]
 - [[fouisseur()]] - `calls` [EXTRACTED]
+- [[gelisoufre()]] - `calls` [EXTRACTED]
 - [[gendarme()]] - `calls` [EXTRACTED]
+- [[golem_cuivre()]] - `calls` [EXTRACTED]
 - [[greffier()]] - `calls` [EXTRACTED]
 - [[groinard()]] - `calls` [EXTRACTED]
 - [[groinard_barbare()]] - `calls` [EXTRACTED]

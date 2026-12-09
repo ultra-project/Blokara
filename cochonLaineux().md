@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
-location: "L335"
+community: "models.js"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/modelsjs
 ---
 
 # cochonLaineux()
@@ -18,4 +18,4 @@ tags:
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/modelsjs

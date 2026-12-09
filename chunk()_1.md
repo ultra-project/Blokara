@@ -1,8 +1,8 @@
 ---
-source_file: "tests/water.test.js"
+source_file: "tests/nether.test.js"
 type: "code"
 community: "blockIndex"
-location: "L16"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,6 @@ tags:
 
 ## Connections
 - [[dot-fillChunk()]] - `calls` [INFERRED]
-- [[blockAt()]] - `calls` [EXTRACTED]
-- [[water.test.js]] - `contains` [EXTRACTED]
+- [[nether.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

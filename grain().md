@@ -1,18 +1,22 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "Atlas"
-location: "L32"
+community: "mix"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Atlas
+  - community/mix
 ---
 
 # grain()
 
 ## Connections
+- [[cloudModel()]] - `calls` [EXTRACTED]
+- [[fletrisseur()]] - `calls` [EXTRACTED]
+- [[gelisoufre()]] - `calls` [EXTRACTED]
+- [[golem_cuivre()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[paintedBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Atlas
+#graphify/code #graphify/EXTRACTED #community/mix

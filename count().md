@@ -1,18 +1,18 @@
 ---
 source_file: "tests/fire.test.js"
 type: "code"
-community: "constants.js"
+community: "BLOCK"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/BLOCK
 ---
 
 # count()
 
 ## Connections
 - [[fire.test.js]] - `contains` [EXTRACTED]
-- [[key()]] - `calls` [EXTRACTED]
+- [[key()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

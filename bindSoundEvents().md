@@ -2,7 +2,7 @@
 source_file: "src/audio/sounds.js"
 type: "code"
 community: "synth.js"
-location: "L17"
+location: "L18"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -21,6 +21,9 @@ tags:
 - [[chestOpenSound()]] - `indirect_call` [INFERRED]
 - [[chestSlamSound()]] - `indirect_call` [INFERRED]
 - [[clickSound()]] - `indirect_call` [INFERRED]
+- [[cloudBirthSound()]] - `indirect_call` [INFERRED]
+- [[cloudCooSound()]] - `indirect_call` [INFERRED]
+- [[copperSound()]] - `indirect_call` [INFERRED]
 - [[craftTakeSound()]] - `indirect_call` [INFERRED]
 - [[creakSound()]] - `indirect_call` [INFERRED]
 - [[crumbleSound()]] - `indirect_call` [INFERRED]
@@ -37,11 +40,16 @@ tags:
 - [[fireworkSound()]] - `indirect_call` [INFERRED]
 - [[fuseSound()]] - `indirect_call` [INFERRED]
 - [[glassSound()]] - `indirect_call` [INFERRED]
+- [[golemBuildSound()]] - `indirect_call` [INFERRED]
+- [[golemClankSound()]] - `indirect_call` [INFERRED]
 - [[guetteurRoarSound()]] - `indirect_call` [INFERRED]
+- [[gurgleSound()]] - `indirect_call` [INFERRED]
+- [[harnessSound()]] - `indirect_call` [INFERRED]
 - [[hornSound()]] - `indirect_call` [INFERRED]
 - [[hurtSound()]] - `indirect_call` [INFERRED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[inkSound()]] - `indirect_call` [INFERRED]
+- [[jellySound()]] - `indirect_call` [INFERRED]
 - [[jumpSound()]] - `indirect_call` [INFERRED]
 - [[laserChargeSound()]] - `indirect_call` [INFERRED]
 - [[laserFireSound()]] - `indirect_call` [INFERRED]
@@ -88,6 +96,7 @@ tags:
 - [[vexSound()]] - `indirect_call` [INFERRED]
 - [[vibrationSound()]] - `indirect_call` [INFERRED]
 - [[windSound()]] - `indirect_call` [INFERRED]
+- [[witherSound()]] - `indirect_call` [INFERRED]
 - [[workbenchCraftSound()]] - `indirect_call` [INFERRED]
 - [[workbenchHitSound()]] - `indirect_call` [INFERRED]
 - [[zombifySound()]] - `indirect_call` [INFERRED]

@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "buildModel"
+community: "PlayerView.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/PlayerViewjs
 ---
 
 # applyArmor()
 
 ## Connections
-- [[dot-update()_14]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[player.test.js]] - `calls` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

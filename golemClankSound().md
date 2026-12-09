@@ -1,0 +1,23 @@
+---
+source_file: "src/audio/synth.js"
+type: "code"
+community: "synth.js"
+location: "L1476"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/synthjs
+---
+
+# golemClankSound()
+
+## Connections
+- [[bindSoundEvents()]] - `indirect_call` [INFERRED]
+- [[envAD()]] - `calls` [EXTRACTED]
+- [[noise()]] - `calls` [EXTRACTED]
+- [[ping()]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
+- [[sounds.js]] - `imports` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/synthjs

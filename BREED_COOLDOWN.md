@@ -2,7 +2,7 @@
 source_file: "src/entity/species.js"
 type: "code"
 community: "EntityManager.js"
-location: "L554"
+location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED

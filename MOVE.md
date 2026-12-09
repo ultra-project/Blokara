@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[ai-illageois.js]] - `imports` [EXTRACTED]
 - [[ai-inventees.js]] - `imports` [EXTRACTED]
+- [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[ai-profondeurs.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 

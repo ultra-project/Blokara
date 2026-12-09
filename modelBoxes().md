@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
-- [[boxes()]] - `calls` [EXTRACTED]
 - [[boxes()_1]] - `calls` [EXTRACTED]
+- [[boxes()]] - `calls` [EXTRACTED]
 - [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[boxesOf()]] - `calls` [EXTRACTED]
 - [[chestBox()]] - `calls` [EXTRACTED]
