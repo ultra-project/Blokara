@@ -1,0 +1,184 @@
+{
+ "_comment": "Recettes du lot 4a (végétation) : perles lumineuses, ruche, citrouille-lanterne, algues séchées, mousse pâle.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "PPP",
+    "AAA",
+    "PPP"
+   ],
+   "key": {
+    "P": "#planches",
+    "A": "alveole_miel"
+   },
+   "result": {
+    "id": "ruche",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+   ],
+   "key": {
+    "A": "algue_sechee"
+   },
+   "result": {
+    "id": "bloc_algues_sechees",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "MM"
+   ],
+   "key": {
+    "M": "mousse_pale"
+   },
+   "result": {
+    "id": "tapis_mousse_pale",
+    "count": 3
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "citrouille_sculptee",
+    "torche"
+   ],
+   "result": {
+    "id": "citrouille_lanterne",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_algues_sechees"
+   ],
+   "result": {
+    "id": "algue_sechee",
+    "count": 9
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_lumineuse",
+    "colorant_blanc"
+   ],
+   "result": {
+    "id": "perle_lumineuse_nacree",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_lumineuse",
+    "colorant_vert_clair"
+   ],
+   "result": {
+    "id": "perle_lumineuse_verdoyante",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_lumineuse",
+    "colorant_jaune"
+   ],
+   "result": {
+    "id": "perle_lumineuse_ocree",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "tapis_mousse_pale",
+    "tapis_mousse_pale"
+   ],
+   "result": {
+    "id": "mousse_pale_suspendue",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "rose_noire"
+   ],
+   "result": {
+    "id": "colorant_noir",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "flammeche"
+   ],
+   "result": {
+    "id": "colorant_orange",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "nepenthes"
+   ],
+   "result": {
+    "id": "colorant_cyan",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "petales_roses"
+   ],
+   "result": {
+    "id": "colorant_rose",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "fleurs_sauvages"
+   ],
+   "result": {
+    "id": "colorant_jaune",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "fleur_cactus"
+   ],
+   "result": {
+    "id": "colorant_rose",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "oeil_de_nuit_ouvert"
+   ],
+   "result": {
+    "id": "colorant_orange",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "oeil_de_nuit_ferme"
+   ],
+   "result": {
+    "id": "colorant_gris",
+    "count": 1
+   }
+  }
+ ],
+ "smelting": [],
+ "fuels": {
+  "bloc_algues_sechees": 20
+ }
+}

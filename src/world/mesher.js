@@ -239,6 +239,8 @@ export function boxStyleColor(def, style) {
     case 'body': return def.side;
     case 'pillow': return [0.94, 0.92, 0.84];
     case 'canvas': return [0.9, 0.86, 0.76];
+    case 'leaf': return def.top;
+    case 'tip': return [0.24, 0.34, 0.1];
     default: return null;
   }
 }
@@ -483,6 +485,19 @@ function computeBoxes(def, conn) {
     case 'scaffold':
       return [B(0, 14, 0, 16, 16, 16), B(0, 0, 0, 2, 14, 2), B(14, 0, 0, 16, 14, 2), B(0, 0, 14, 2, 14, 16), B(14, 0, 14, 16, 14, 16),
         B(2, 6, 0, 14, 8, 1), B(2, 6, 15, 14, 8, 16)];
+    // Végétation (lot 4a).
+    case 'pickle': {
+      const spots = [[[6, 6]], [[3, 4], [9, 8]], [[3, 3], [10, 4], [6, 10]], [[2, 2], [10, 3], [3, 10], [10, 10]]][(st.count ?? 1) - 1];
+      const out = [];
+      for (const [px, pz] of spots) out.push(B(px, 0, pz, px + 4, 6, pz + 4), B(px + 1, 6, pz + 1, px + 3, 7.5, pz + 3, 'tip'));
+      return out;
+    }
+    case 'big_leaf':
+      return [B(7, 0, 7, 9, 15, 9, 'body'), B(0, 15, 0, 16, 16, 16, 'leaf')];
+    case 'azalea':
+      return [B(6.5, 0, 6.5, 9.5, 8, 9.5, 'handle'), B(0, 8, 0, 16, 16, 16)];
+    case 'howler':
+      return [B(0, 0, 0, 16, 8, 16), B(1, 8, 1, 15, 15, 15, 'canvas'), B(3, 15, 3, 13, 15.2, 13, 'hole')];
     case 'straw_bed':
       return [B(0, 0, 0, 16, 5, 16), B(3, 5, 1, 13, 7, 5, 'pillow')];
     case 'sensor':
@@ -724,7 +739,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
     case 'stonecutter': case 'grindstone': case 'anvil': case 'lectern': case 'cauldron': case 'bell':
     case 'campfire': case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
-    case 'scaffold': case 'straw_bed':
+    case 'scaffold': case 'straw_bed': case 'pickle': case 'big_leaf': case 'azalea': case 'howler':
       if (def.model === 'pot' && st.plante && st.plante !== 'vide') pushPotPlant(t, st.plante, x, y, z, tint, sky, blk);
       for (const b of modelBoxes(def)) {
         const style = b[6];
@@ -732,13 +747,21 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
         if (!color) { pushBox(t, def, x, y, z, b, tint, undefined); continue; }
         const lit = st.lit !== false;
         // Flammes orangées par défaut ; feu des âmes : lueur de la couleur du bloc (variante 7).
-        const glow = style === 'flame' || style === 'lava' || style === 'glowrod' || (style === 'ember' && lit);
+        const glow = style === 'flame' || style === 'lava' || style === 'glowrod' || style === 'tip' || (style === 'ember' && lit);
         const variant = style === 'flame' && def.key !== 'feu_de_camp_ames' ? 0 : GLOW_VARIANT;
         const pattern = style === 'log' ? PATTERN.log ?? 0 : style === 'stone' ? PATTERN.stone : style === 'handle' ? PATTERN.planks
-          : style === 'metal' ? PATTERN.metal ?? 0 : style === 'body' ? def.patternId : 0;
+          : style === 'metal' ? PATTERN.metal ?? 0 : style === 'body' ? def.patternId : style === 'leaf' ? PATTERN.leaves ?? 0 : 0;
         pushBox(t, def, x, y, z, b, tint, { color, pattern, variant: glow ? variant : 0, type: glow ? FACE_FLAME : undefined });
       }
       return;
+    case 'carved': {
+      // Citrouille sculptée (variante 1) ou citrouille-lanterne (variante 2, visage lumineux) : visage sur la face `facing`.
+      const d = DIRS[st.facing];
+      const front = FACES.findIndex((f) => f.dir[0] === d[0] && f.dir[1] === 0 && f.dir[2] === d[2]);
+      const v = def.light > 0 ? 2 : 1;
+      pushBox(t, def, x, y, z, [0, 0, 0, 1, 1, 1], tint, { variant: (f) => (f === front ? v : 0) });
+      return;
+    }
     case 'portal': {
       // Portail : un plan vertical au milieu de la case, visible des deux côtés, selon `axis`
       // (x : le portail s'étend en X). Il ne masque pas ses voisins (pas un cube plein).

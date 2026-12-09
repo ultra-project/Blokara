@@ -53,6 +53,9 @@ const SPECIAL = [
   ...SEEDS.map((id) => [id, []]),    // specials.js : le fouisseur déterre des graines
   ['enclume_ebrechee', ['enclume']],            // InventoryScreen.js : l'enclume s'use à chaque travail
   ['enclume_endommagee', ['enclume_ebrechee']],
+  ['citrouille_sculptee', ['citrouille', 'cisailles']], // vegetation.js : cisailles sur une citrouille
+  ['oeil_de_nuit_ferme', ['oeil_de_nuit_ouvert']],        // vegetation.js : l'œil-de-nuit se ferme le jour
+  ['oeil_de_nuit_ouvert', ['oeil_de_nuit_ferme']],        // … et s'ouvre la nuit
   ['obsidienne', ['seau_lave', 'seau_eau']], // simulation.js : source de lave touchée par l'eau
   ...SHEEP_COLORS.map(([c]) => [woolItem(c), ['cisailles']]), // EntityManager.js : tondre un mouton
 ];

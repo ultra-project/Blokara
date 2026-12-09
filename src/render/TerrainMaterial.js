@@ -738,6 +738,18 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               detail = (0.9 + 0.1 * sin(length(f - 0.5) * 30.0)) * mix(0.95, 1.05, grain);
               if (bFace == 0.0 && inPx(p, vec2(7.0), vec2(8.0))) col = vec3(0.35, 0.28, 0.12);
             }
+            // Citrouille sculptée (variante 1) et citrouille-lanterne (2) : yeux triangulaires et bouche dentée.
+            if (bFace == 2.0 && bVar > 0.5) {
+              bool eyeL = p.y >= 9.0 && p.y <= 11.0 && p.x >= 3.0 + (11.0 - p.y) && p.x <= 6.0 - (11.0 - p.y) + 1.0;
+              bool eyeR = p.y >= 9.0 && p.y <= 11.0 && p.x >= 9.0 + (11.0 - p.y) && p.x <= 12.0 - (11.0 - p.y) + 1.0;
+              bool mouth = p.y >= 4.0 && p.y <= 6.0 && p.x >= 3.0 && p.x <= 12.0
+                && !(p.y == 6.0 && (p.x == 5.0 || p.x == 10.0)) && !(p.y == 4.0 && (p.x == 7.0 || p.x == 8.0));
+              if (eyeL || eyeR || mouth) {
+                if (bVar > 1.5) { col = mix(vec3(1.0, 0.62, 0.12), vec3(1.0, 0.86, 0.4), grain); bEmit = 1.4; }
+                else col = vec3(0.13, 0.07, 0.02);
+                detail = 1.0;
+              }
+            }
           } else if (bPat == P_MELON) {
             // Pastèque : rayures vertes claires et foncées ; dessus en cercles.
             if (bFace == 2.0) {

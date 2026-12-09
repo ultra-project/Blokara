@@ -437,6 +437,155 @@ function drawRail(p, shape, metal, tie, boost, mark = null) {
   }
 }
 
+/** Végétation du lot 4a (gorgones, herbes sèches, lianes, cristaux…). Rend true si l'image est faite. */
+function drawVegetation(p, def, key, st, c, r) {
+  const dark = sh(c, 0.7), light = sh(c, 1.25);
+  if (key.startsWith('gorgone_')) {
+    // Éventail : rayons partant du pied, reliés par une fine membrane.
+    for (let a = 0; a < 9; a++) {
+      const t = (a / 8) * Math.PI;
+      const tx = 8 - Math.cos(t) * 7, ty = 14 - Math.sin(t) * 9;
+      p.line(8, 15, tx, ty, (u) => sh(c, 0.8 + u * 0.4));
+    }
+    for (let y = 6; y < 14; y++) for (let x = 1; x < 15; x++) if (!p.has(x, y) && Math.hypot(x - 8, (y - 15) * 1.1) < 8.5 && (x + y) % 2) p.set(x, y, sh(c, 0.9));
+    return true;
+  }
+  if (key.startsWith('corail_') && key.endsWith('_mort')) {
+    for (const [tx, ty] of [[3, 3], [7, 1], [11, 2], [14, 5], [5, 7]]) p.line(8, 15, tx, ty, (u) => sh(c, 0.75 + u * 0.4));
+    return true;
+  }
+  if (key.startsWith('petit_cristal') || key.startsWith('cristal_moyen') || key.startsWith('grand_cristal')) {
+    const h = key.startsWith('petit') ? 4 : key.startsWith('cristal_moyen') ? 7 : 10;
+    for (const [x, hh, w] of [[8, h, 2], [5, h - 2, 1], [11, h - 1, 1]]) {
+      if (hh <= 0) continue;
+      for (let y = 15; y > 15 - hh; y--) for (let dx = -w; dx <= w; dx++) p.set(x + dx, y, sh(c, dx < 0 ? 1.25 : dx > 0 ? 0.8 : 1));
+      p.set(x, 15 - hh, light);
+    }
+    return true;
+  }
+  switch (key) {
+    case 'herbe_aquatique':
+      blades(p, r, c, 12, 9, 16, 15, 1.2, true);
+      return true;
+    case 'herbe_courte_seche':
+      blades(p, r, c, 12, 3, 8, 15, 2.5);
+      return true;
+    case 'hautes_herbes_seches':
+      if (st.half === 'upper') blades(p, r, c, 9, 5, 13, 15, 3);
+      else blades(p, r, c, 16, 12, 16, 15, 1.5, true);
+      return true;
+    case 'grande_fougere': {
+      const fronds = st.half === 'upper' ? [[4, 2], [12, 3], [8, 0], [2, 8], [14, 7]] : [[3, 0], [13, 0], [8, 0], [1, 6], [15, 6]];
+      for (const [x1, top] of fronds) {
+        p.line(8, 15, x1, top, sh(c, 0.85));
+        for (let i = 1; i < 7; i++) {
+          const t = i / 7, fx = 8 + (x1 - 8) * t, fy = 15 + (top - 15) * t;
+          p.set(fx - 1, fy, sh(c, 1.1)); p.set(fx + 1, fy - 1, sh(c, 0.95));
+        }
+      }
+      return true;
+    }
+    case 'buisson': case 'buisson_lucioles':
+      p.disc(8, 10, 6.5, (x, y) => sh(c, 0.75 + r() * 0.45), 5.5);
+      for (let i = 0; i < 8; i++) p.set(2 + Math.floor(r() * 12), 4 + Math.floor(r() * 11), [0, 0, 0], 0);
+      if (key === 'buisson_lucioles') for (const [x, y] of [[4, 3], [12, 5], [9, 1], [2, 8], [14, 10]]) p.set(x, y, [250, 240, 120]);
+      return true;
+    case 'tas_feuilles':
+      for (let i = 0; i < 26; i++) {
+        const x = 1 + Math.floor(r() * 14), y = 11 + Math.floor(r() * 5);
+        const col = [c, sh(c, 0.8), hex('#c8902a'), hex('#9a5a22')][Math.floor(r() * 4)];
+        p.set(x, y, col); p.set(x + 1, y, sh(col, 0.9));
+      }
+      return true;
+    case 'petales_roses':
+      blades(p, r, GREEN, 4, 2, 4);
+      for (const [x, y] of [[3, 12], [6, 10], [10, 11], [13, 13], [8, 13], [4, 14], [11, 14]]) {
+        p.set(x, y, c); p.set(x + 1, y, light); p.set(x, y + 1, dark); p.set(x + 1, y + 1, c);
+      }
+      return true;
+    case 'fleurs_sauvages':
+      blades(p, r, GREEN, 7, 4, 9);
+      for (const [x, y, col] of [[3, 7, c], [7, 5, hex('#f4f4ee')], [11, 6, hex('#b080e0')], [5, 10, c], [13, 9, hex('#f4f4ee')], [9, 9, hex('#e07090')]]) {
+        p.set(x, y, col); p.set(x - 1, y, sh(col, 0.85)); p.set(x + 1, y, sh(col, 0.85)); p.set(x, y - 1, sh(col, 1.1));
+      }
+      return true;
+    case 'fleur_cactus':
+      p.rect(6, 11, 9, 15, hex('#5a9a3a'));
+      p.disc(7.5, 8, 3.6, (x, y) => ((x + y) % 2 ? c : light), 3);
+      p.set(7, 8, hex('#f8e070')); p.set(8, 8, hex('#f8e070'));
+      return true;
+    case 'rose_noire':
+      stem(p, 8, 7, 15, hex('#2a3a22')); leaf(p, 8, 12, -1, hex('#2a3a22')); leaf(p, 8, 11, 1, hex('#2a3a22'));
+      p.disc(8, 5, 3, (x, y) => ((x * 2 + y) % 3 ? c : sh(c, 1.6)), 2.6);
+      return true;
+    case 'flammeche':
+      stem(p, 8, 6, 15); leaf(p, 8, 13, -1); leaf(p, 8, 11, 1);
+      for (const [x, y, k] of [[8, 1, 1.3], [7, 2, 1.1], [9, 2, 1.1], [6, 3, 0.95], [8, 3, 1.2], [10, 3, 0.95], [7, 4, 1], [9, 4, 1], [8, 5, 0.9]]) p.set(x, y, sh(c, k));
+      p.set(8, 2, hex('#f8e070'));
+      return true;
+    case 'nepenthes':
+      if (st.half === 'upper') {
+        p.rect(5, 6, 11, 15, (x, y) => sh(c, x === 5 ? 1.2 : x === 11 ? 0.75 : 1));
+        p.rect(6, 6, 10, 7, hex('#2a3a30'));
+        p.line(4, 5, 12, 3, hex('#c04060')); p.line(4, 4, 7, 1, hex('#c04060'));
+      } else { blades(p, r, STEM, 8, 10, 16, 15, 1.5, true); p.rect(6, 0, 10, 4, sh(c, 0.85)); }
+      return true;
+    case 'oeil_de_nuit_ferme': case 'oeil_de_nuit_ouvert': {
+      stem(p, 8, 8, 15, hex('#4a5a50')); leaf(p, 8, 12, -1, hex('#4a5a50')); leaf(p, 8, 13, 1, hex('#4a5a50'));
+      const open = key.endsWith('ouvert');
+      p.disc(8, 5, open ? 4 : 2.6, (x, y) => (open ? sh(c, (x + y) % 2 ? 1 : 1.2) : sh(c, 0.9)), open ? 3 : 2);
+      if (open) { p.set(8, 5, hex('#2a1a10')); p.set(7, 5, hex('#f8f0d0')); p.set(9, 5, hex('#f8f0d0')); }
+      return true;
+    }
+    case 'lianes_pleureuses': case 'racines_suspendues': case 'mousse_pale_suspendue':
+      for (const x of [3, 6, 9, 12]) {
+        const len = 9 + Math.floor(r() * 7);
+        let xx = x;
+        for (let y = 0; y < len; y++) { if (r() < 0.2) xx += r() < 0.5 ? -1 : 1; p.set(xx, y, sh(c, 0.8 + r() * 0.4)); }
+        if (key === 'lianes_pleureuses') p.set(xx, len, light);
+      }
+      return true;
+    case 'lianes_tortueuses':
+      for (const x0 of [5, 10]) {
+        for (let y = 15; y >= 0; y--) {
+          const x = x0 + Math.round(Math.sin(y * 0.8 + x0) * 1.5);
+          p.set(x, y, sh(c, 0.85 + (y % 3) * 0.12));
+          if (y % 4 === 0) p.set(x + 1, y, light);
+        }
+      }
+      return true;
+    case 'pousses_biscornues':
+      blades(p, r, c, 10, 3, 7, 15, 2);
+      return true;
+    case 'feuille_pluie_petite':
+      if (st.half === 'upper') { p.rect(3, 4, 7, 7, c); p.rect(9, 5, 13, 8, sh(c, 0.85)); p.line(8, 15, 5, 7, STEM); p.line(8, 15, 11, 8, STEM); }
+      else { p.line(8, 15, 6, 0, STEM); p.line(8, 15, 10, 0, STEM); }
+      return true;
+    case 'fleur_sporifere':
+      p.disc(8, 2, 5, (x, y) => sh(GREEN, 0.9 + (x % 2) * 0.15), 4);
+      for (const [x, y] of [[5, 4], [11, 4], [8, 6], [3, 2], [13, 2]]) { p.set(x, y, c); p.set(x, y + 1, light); }
+      return true;
+    case 'pointe_concretion': {
+      const down = st.sens === 'bas';
+      for (let k = 0; k < 16; k++) {
+        const w = Math.max(0, Math.round((15 - k) / 4));
+        const y = down ? k : 15 - k;
+        for (let dx = -w; dx <= w; dx++) p.set(8 + dx, y, sh(c, dx < 0 ? 1.15 : dx > 0 ? 0.8 : 1));
+      }
+      return true;
+    }
+    case 'lichen_lumineux': case 'veine_echolithe':
+      for (let i = 0; i < 40; i++) {
+        const x = Math.floor(r() * 16), y = Math.floor(r() * 16);
+        p.set(x, y, sh(c, 0.8 + r() * 0.5));
+        if (key === 'lichen_lumineux' && r() < 0.2) p.set(x, y, hex('#d8f0c8'));
+      }
+      return true;
+    default:
+      return false;
+  }
+}
+
 const shapeIsCurve = (shape) => shape && shape !== 'ns' && shape !== 'ew';
 
 /** Image 16×16 d'un état de bloc (modèles cross, crop, lily, vine, rail). */
@@ -469,6 +618,7 @@ export function spritePixels(num) {
     }
     return p.d;
   }
+  if (drawVegetation(p, def, key, st, c, r)) return p.d;
   switch (key) {
     case 'canne_a_sucre':
       for (const x of [3, 8, 12]) {

@@ -61,7 +61,7 @@ export function stateKeyOf(key, state) {
 }
 
 /** Modèles qui remplissent entièrement le cube (pour le masquage des faces et l'occlusion). */
-const CUBE_MODELS = new Set([undefined, null, 'cube']);
+const CUBE_MODELS = new Set([undefined, null, 'cube', 'carved']); // carved : cube dont une face porte un visage
 
 export const BLOCK = {};        // BLOCK.PIERRE -> numéro de l'état par défaut
 export const BLOCK_DEFS = [];   // indexé par numéro d'état
@@ -105,6 +105,7 @@ for (const b of data.blocks) {
     if (b.lightWhenLit !== undefined) def.light = (b.onState ? state[b.onState] : state.lit) === false ? 0 : b.lightWhenLit;
     // Bougies : 3 de lumière par bougie allumée.
     if (b.lightPerCandle !== undefined) def.light = state.lit ? b.lightPerCandle * (state.count ?? 1) : 0;
+    if (b.lightPerCount !== undefined) def.light = 3 + b.lightPerCount * ((state.count ?? 1) - 1) + 3;
     // Atténuation de la lumière (0 = transparente, 15 = bloque tout).
     def.lightOpacity = layer === 'air' ? 0
       : layer === 'lava' ? 15

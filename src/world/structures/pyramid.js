@@ -166,7 +166,8 @@ function skirtColumn(w, x, z, base, out) {
   if (h < low) {
     for (let y = h + 1; y <= low; y++) {
       const o = w.get(x, y, z);
-      if (o === 0 || o === K.EAU || LOOSE[o]) w.set(x, y, z, K.SABLE);
+      // Sable suspect : de loin en loin dans la couche du dessus du talus (vestiges à fouiller).
+      if (o === 0 || o === K.EAU || LOOSE[o]) w.set(x, y, z, y === low && ((x * 31 + z * 17) & 63) === 5 ? K.SABLE_SUSPECT : K.SABLE);
     }
   } else if (h > high) {
     const ground = w.get(x, h, z);

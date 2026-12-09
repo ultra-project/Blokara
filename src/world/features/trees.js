@@ -113,6 +113,16 @@ function chene(io, x, y, z, rng) {
   const th = 4 + int(rng, 3);
   for (let i = 0; i < th; i++) log(io, x, y + i, z, L);
   roundCanopy(io, x, y + th - 1, z, F, rng);
+  beeNest(io, x, y + th - 2, z, rng);
+}
+
+/** Nid d'abeilles accroché au tronc, sous le houppier (un arbre sur vingt). */
+const NESTS = { n: [0, -1], s: [0, 1], e: [1, 0], w: [-1, 0] };
+function beeNest(io, x, y, z, rng) {
+  if (rng() > 0.05) return;
+  const facing = ['n', 's', 'e', 'w'][int(rng, 4)];
+  const [dx, dz] = NESTS[facing];
+  if (io.get(x + dx, y, z + dz) === 0) io.set(x + dx, y, z + dz, withState(BLOCK.NID_ABEILLES, { facing }));
 }
 
 /** Grand chêne : tronc haut, branches latérales portant chacune une boule de feuilles. */
@@ -146,6 +156,7 @@ function bouleau(io, x, y, z, rng) {
   disc(io, x, tl - 1, z, 2.3, F, rng, 0.35);
   disc(io, x, tl, z, 1.5, F, rng, 0.4);
   disc(io, x, tl + 1, z, 1, F, rng, 0);
+  beeNest(io, x, tl - 3, z, rng);
 }
 
 /** Épicéa : cône de couronnes alternées, pointe au sommet. */
