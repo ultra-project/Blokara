@@ -888,7 +888,7 @@ export class Player {
 
   /** Coup porté à une créature : dégâts selon l'arme et la recharge, critique en chute (§5.3). */
   attackEntity(entity) {
-    events.emit('player:swing', {});
+    events.emit('player:swing', { hit: true }); // l'arme marque l'impact (vues du joueur)
     const held = this.heldItem;
     const charge = this.attackCharge;
     const base = (held?.tool?.damage ?? HAND.damage) + bonusDamage(this.selectedStack) + strengthBonus(this.vitals);
