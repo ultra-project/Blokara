@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "citadelle.js"
+community: "nether/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/nether/indexjs
 ---
 
 # nether/index.js
@@ -38,4 +38,4 @@ tags:
 - [[ruines.js]] - `imports_from` [EXTRACTED]
 - [[structurescommon.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/nether/indexjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Minimap"
-location: "L94"
+community: "FlyGoal"
+location: "L606"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/FlyGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[FlyGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/FlyGoal

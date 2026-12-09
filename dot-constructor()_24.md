@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "commerce.js"
-location: "L28"
+community: "BlockEntities"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/BlockEntities
 ---
 
 # .constructor()
 
 ## Connections
-- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/BlockEntities

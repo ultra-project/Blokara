@@ -1,17 +1,23 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "ParticleSystem"
-location: "L1031"
+community: "ItemPreview.js"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/ItemPreviewjs
 ---
 
 # .update()
 
 ## Connections
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
+- [[applyArmor()]] - `calls` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

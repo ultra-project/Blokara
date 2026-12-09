@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L95"
+community: "BlockReader"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/BlockReader
 ---
 
 # .update()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

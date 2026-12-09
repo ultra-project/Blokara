@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "InventoryScreen.js"
-location: "L6"
+community: "Vehicle.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

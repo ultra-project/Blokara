@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "getItem"
-location: "L176"
+community: "EntityManager"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/EntityManager
 ---
 
 # rollBarter()
@@ -17,4 +17,4 @@ tags:
 - [[loot.js]] - `contains` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/EntityManager

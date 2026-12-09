@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "Quality.js"
-location: "L68"
+community: "ItemPreview.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/ItemPreviewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[levelIndex()]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

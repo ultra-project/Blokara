@@ -12,7 +12,7 @@ tags:
 # buildKindTable()
 
 ## Connections
-- [[dot-constructor()_107]] - `calls` [EXTRACTED]
+- [[dot-constructor()_109]] - `calls` [EXTRACTED]
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[surroundings.js]] - `contains` [EXTRACTED]
 

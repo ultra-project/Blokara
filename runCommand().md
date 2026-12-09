@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "ref_node_assert"
+community: "Player.js"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/Playerjs
 ---
 
 # runCommand()
@@ -21,4 +21,4 @@ tags:
 - [[normalize()]] - `calls` [EXTRACTED]
 - [[pyramides.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/Playerjs

@@ -12,7 +12,7 @@ tags:
 # voltite-machines.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[B()_3]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]

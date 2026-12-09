@@ -1,20 +1,18 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L161"
+community: "Simulation"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/Simulation
 ---
 
 # .invalidateCache()
 
 ## Connections
 - [[dot-invalidateChunkCache()]] - `calls` [INFERRED]
-- [[dot-setBlock()]] - `calls` [INFERRED]
-- [[dot-stitch()]] - `calls` [EXTRACTED]
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

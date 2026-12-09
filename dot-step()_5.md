@@ -1,21 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "fishing.js"
-location: "L163"
+community: "Keybinds"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/Keybinds
 ---
 
 # .step()
 
 ## Connections
-- [[dot-update()_22]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
-- [[biteDelay()]] - `calls` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
-- [[isWaterNum()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

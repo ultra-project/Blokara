@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/index.js"
 type: "code"
-community: "BLOCK"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/withState
 ---
 
 # gameplay/index.js
@@ -38,6 +38,7 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
+- [[morts-vivants.js]] - `imports_from` [EXTRACTED]
 - [[nature.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports_from` [EXTRACTED]
@@ -62,4 +63,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/withState

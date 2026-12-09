@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mul"
+community: "retintAll"
 location: "L1274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/retintAll
 ---
 
 # sanglier_ardent()
@@ -15,6 +15,7 @@ tags:
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
+- [[sanglier_zombifie()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/retintAll

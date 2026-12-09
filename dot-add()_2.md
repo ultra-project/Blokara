@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "BlockReader"
-location: "L116"
+community: "Preparation"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Preparation
 ---
 
 # .add()
 
 ## Connections
-- [[dot-explode()]] - `calls` [EXTRACTED]
-- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Preparation

@@ -1,21 +1,21 @@
 ---
 source_file: "src/player/bowModel.js"
 type: "code"
-community: "PlayerView.js"
+community: "bowModel.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/bowModeljs
 ---
 
 # bowModel.js
 
 ## Connections
-- [[COLORS_1]] - `contains` [EXTRACTED]
+- [[COLORS]] - `contains` [EXTRACTED]
 - [[DRAW_LENGTH]] - `contains` [EXTRACTED]
 - [[PlayerView.js]] - `imports_from` [EXTRACTED]
-- [[box()_3]] - `contains` [EXTRACTED]
+- [[box()]] - `contains` [EXTRACTED]
 - [[buildBow()]] - `contains` [EXTRACTED]
 - [[limbBend()]] - `imports` [EXTRACTED]
 - [[limbPoints()]] - `contains` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[weaponAnim.js]] - `imports_from` [EXTRACTED]
 - [[weaponAnim.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/bowModeljs

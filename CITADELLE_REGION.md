@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "citadelle.js"
+community: "nether/index.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/nether/indexjs
 ---
 
 # CITADELLE_REGION
@@ -15,4 +15,4 @@ tags:
 - [[citadelle.js]] - `contains` [EXTRACTED]
 - [[netherindex.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/nether/indexjs

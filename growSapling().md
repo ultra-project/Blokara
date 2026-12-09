@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "BLOCK"
+community: "nature.test.js"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/naturetestjs
 ---
 
 # growSapling()
@@ -20,4 +20,4 @@ tags:
 - [[saplings.js]] - `contains` [EXTRACTED]
 - [[worldIO()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

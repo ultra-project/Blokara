@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/simulation-hooks.js"
+source_file: "src/gameplay/elise.js"
 type: "code"
-community: "sleep.js"
-location: "L40"
+community: "objets-lot5.test.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sleepjs
+  - community/objets-lot5testjs
 ---
 
 # say()
 
 ## Connections
-- [[simulation-hooks.js]] - `contains` [EXTRACTED]
-- [[useBed()]] - `calls` [EXTRACTED]
+- [[elise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sleepjs
+#graphify/code #graphify/EXTRACTED #community/objets-lot5testjs

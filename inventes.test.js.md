@@ -1,12 +1,12 @@
 ---
 source_file: "tests/inventes.test.js"
 type: "code"
-community: "behaviors.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/withState
 ---
 
 # inventes.test.js
@@ -40,4 +40,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

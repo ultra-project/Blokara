@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "Player.js"
 location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/Playerjs
 ---
 
 # stepCampfire()
@@ -16,4 +16,4 @@ tags:
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

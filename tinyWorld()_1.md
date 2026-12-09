@@ -1,17 +1,17 @@
 ---
-source_file: "tests/vegetation.test.js"
+source_file: "tests/bois.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L27"
+community: "withState"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/withState
 ---
 
 # tinyWorld()
 
 ## Connections
-- [[vegetation.test.js]] - `contains` [EXTRACTED]
+- [[bois.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

@@ -31,6 +31,7 @@ tags:
 - [[bois.test.js]] - `imports_from` [EXTRACTED]
 - [[breakTime()]] - `contains` [EXTRACTED]
 - [[canHarvest()]] - `contains` [EXTRACTED]
+- [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
 - [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports_from` [EXTRACTED]

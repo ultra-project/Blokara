@@ -1,17 +1,18 @@
 ---
-source_file: "tests/gameplay.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L156"
+community: "dynamite.test.js"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/dynamitetestjs
 ---
 
 # ticks()
 
 ## Connections
-- [[gameplay.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_25]] - `calls` [INFERRED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

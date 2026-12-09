@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "withState"
+community: "blockIndex"
 location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blockIndex
 ---
 
 # VINE_W
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[featuresvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blockIndex

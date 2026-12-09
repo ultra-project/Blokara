@@ -2,7 +2,7 @@
 source_file: "src/gameplay/throwables.js"
 type: "code"
 community: "throwables.test.js"
-location: "L241"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED

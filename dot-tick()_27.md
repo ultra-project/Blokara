@@ -1,20 +1,21 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L106"
+community: "Simulation"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/Simulation
 ---
 
 # .tick()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
-- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
-- [[tickBrewingStand()]] - `calls` [EXTRACTED]
-- [[tickFurnace()]] - `calls` [EXTRACTED]
+- [[dot-run()_1]] - `calls` [EXTRACTED]
+- [[dot-runRandom()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-update()_16]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

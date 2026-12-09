@@ -35,21 +35,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 12 edges to [[_COMMUNITY_Player.js]]
 - 8 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 6 edges to [[_COMMUNITY_InventoryScreen]]
-- 6 edges to [[_COMMUNITY_Player.js]]
-- 6 edges to [[_COMMUNITY_survie.test.js]]
 - 5 edges to [[_COMMUNITY_stations.js]]
 - 4 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_obtention.test.js]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 3 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_mulberry32]]
 - 2 edges to [[_COMMUNITY_fishing.js]]
-- 1 edge to [[_COMMUNITY_itemName]]
-- 1 edge to [[_COMMUNITY_Inventory]]
+- 1 edge to [[_COMMUNITY_dot-damage]]
 - 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_netherindex.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[enchanting.js]] - degree 37, connects to 14 communities

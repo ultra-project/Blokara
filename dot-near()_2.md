@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "AvoidPlayerGoal"
-location: "L112"
+community: "blockAnimations.test.js"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvoidPlayerGoal
+  - community/blockAnimationstestjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-canContinue()_20]] - `calls` [EXTRACTED]
-- [[dot-canStart()_24]] - `calls` [EXTRACTED]
-- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-onPlace()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

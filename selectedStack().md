@@ -1,18 +1,18 @@
 ---
 source_file: "tests/sacs-livres.test.js"
 type: "code"
-community: "Inventory"
+community: ".damage"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/damage
 ---
 
 # selectedStack()
 
 ## Connections
-- [[dot-get()_3]] - `calls` [INFERRED]
+- [[dot-get()]] - `calls` [INFERRED]
 - [[sacs-livres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/damage

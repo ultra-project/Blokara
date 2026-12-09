@@ -1,8 +1,8 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/ui/Options.js"
 type: "code"
 community: "Keybinds"
-location: "L52"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,13 @@ tags:
 # .constructor()
 
 ## Connections
-- [[dot-emit()]] - `calls` [EXTRACTED]
-- [[dot-rebuild()]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
-- [[load()]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-close()_8]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-onInput()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
+- [[loadOptions()]] - `calls` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Keybinds

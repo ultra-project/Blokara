@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "SeekShadeGoal"
-location: "L306"
+community: "LookAtPlayerGoal"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SeekShadeGoal
+  - community/LookAtPlayerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SeekShadeGoal
+#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal

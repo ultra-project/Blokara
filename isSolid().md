@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "sleep.js"
+community: "World"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sleepjs
+  - community/World
 ---
 
 # isSolid()
@@ -17,8 +17,8 @@ tags:
 - [[dot-isSolidAt()]] - `calls` [EXTRACTED]
 - [[dot-obstacleDistance()]] - `calls` [EXTRACTED]
 - [[dot-standY()]] - `calls` [EXTRACTED]
-- [[dot-step()_5]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_2]] - `calls` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[standable()]] - `calls` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sleepjs
+#graphify/code #graphify/EXTRACTED #community/World

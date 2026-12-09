@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "Inventory"
-location: "L71"
+community: "blockAnimations.test.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/blockAnimationstestjs
 ---
 
 # .count()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

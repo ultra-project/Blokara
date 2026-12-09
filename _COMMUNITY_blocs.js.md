@@ -20,7 +20,7 @@ members: 19
 - [[blocs.js]] - code - src/gameplay/blocs.js
 - [[chainBox()]] - code - src/gameplay/blocs.js
 - [[currentPlayer()_1]] - code - src/gameplay/simulation-hooks.js
-- [[def()_7]] - code - src/gameplay/blocs.js
+- [[def()_8]] - code - src/gameplay/blocs.js
 - [[isWater()_2]] - code - src/gameplay/blocs.js
 - [[phareActive()]] - code - src/gameplay/blocs.js
 - [[phareTick()]] - code - src/gameplay/blocs.js
@@ -36,20 +36,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_behaviors.js]]
-- 3 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_Player.js]]
+- 14 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_isLiquid]]
 - 2 edges to [[_COMMUNITY_mobilier.js]]
+- 2 edges to [[_COMMUNITY_objets-lot5.test.js]]
 - 2 edges to [[_COMMUNITY_fonctionnels.js]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 2 edges to [[_COMMUNITY_simulation-hooks.js]]
 - 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_throwables.test.js]]
+- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_portal.js]]
 - 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_objets-lot5.test.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[blocs.js]] - degree 41, connects to 14 communities

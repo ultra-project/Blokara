@@ -1,21 +1,17 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "PlayerView.js"
-location: "L65"
+community: "attelage.test.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/attelagetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
-- [[Spring]] - `calls` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/attelagetestjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "NetherStructures"
-location: "L135"
+community: "NetherGenerator"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherStructures
+  - community/NetherGenerator
 ---
 
 # .find()
 
 ## Connections
 - [[dot-plansIn()]] - `calls` [EXTRACTED]
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherStructures
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

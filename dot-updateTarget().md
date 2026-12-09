@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
-location: "L327"
+community: "elise-entities.test.js"
+location: "L333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/elise-entitiestestjs
 ---
 
 # .updateTarget()
@@ -16,4 +16,4 @@ tags:
 - [[Mob]] - `method` [EXTRACTED]
 - [[wearsGold()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

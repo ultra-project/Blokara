@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[biped()]] - `calls` [EXTRACTED]
+- [[groinard_barbare()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]

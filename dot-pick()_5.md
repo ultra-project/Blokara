@@ -12,7 +12,7 @@ tags:
 # .pick()
 
 ## Connections
-- [[dot-tick()_40]] - `calls` [EXTRACTED]
+- [[dot-tick()_39]] - `calls` [EXTRACTED]
 - [[SwimGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/buildGoals

@@ -12,11 +12,11 @@ tags:
 # SeekShadeGoal
 
 ## Connections
-- [[dot-canContinue()_12]] - `method` [EXTRACTED]
-- [[dot-canStart()_13]] - `method` [EXTRACTED]
-- [[dot-constructor()_21]] - `method` [EXTRACTED]
-- [[dot-start()_13]] - `method` [EXTRACTED]
-- [[dot-stop()_13]] - `method` [EXTRACTED]
+- [[dot-canContinue()_17]] - `method` [EXTRACTED]
+- [[dot-canStart()_19]] - `method` [EXTRACTED]
+- [[dot-constructor()_39]] - `method` [EXTRACTED]
+- [[dot-start()_19]] - `method` [EXTRACTED]
+- [[dot-stop()_20]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

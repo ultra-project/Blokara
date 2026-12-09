@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "main.js"
+community: "Menus.js"
 location: "L718"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/Menusjs
 ---
 
 # .renderHand()
 
 ## Connections
 - [[PlayerView]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

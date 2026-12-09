@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "withState"
+community: "nature.test.js"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/naturetestjs
 ---
 
 # placeTrees()
@@ -19,4 +19,4 @@ tags:
 - [[treeAt()]] - `calls` [EXTRACTED]
 - [[treePlacement.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

@@ -1,23 +1,23 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".updateActions"
+community: "isLiquid"
 location: "L970"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/isLiquid
 ---
 
 # .spawnDrop()
 
 ## Connections
-- [[dot-add()]] - `calls` [INFERRED]
+- [[dot-add()_1]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
-- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-die()]] - `calls` [EXTRACTED]
 - [[dot-dropSelected()]] - `calls` [EXTRACTED]
 - [[dot-updateActions()]] - `calls` [EXTRACTED]
 - [[dot-useBucket()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/isLiquid

@@ -12,7 +12,7 @@ tags:
 # screenToWorld()
 
 ## Connections
-- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[WorldMap.js]] - `contains` [EXTRACTED]
 - [[minimap.test.js]] - `calls` [EXTRACTED]
 - [[zoomAt()]] - `calls` [EXTRACTED]

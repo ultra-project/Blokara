@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: ".tick"
-location: "L78"
+community: "Mob.js"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-tick()_15]] - `calls` [INFERRED]
-- [[dot-tickBoat()]] - `calls` [EXTRACTED]
-- [[dot-tickCart()]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-chase()]] - `calls` [EXTRACTED]
+- [[RangedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Mobjs

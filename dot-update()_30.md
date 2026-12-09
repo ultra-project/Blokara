@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "surroundings.js"
-location: "L163"
+community: "Keybinds"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/Keybinds
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

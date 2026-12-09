@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nature.test.js"
 type: "code"
-community: "BLOCK"
+community: "nature.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/naturetestjs
 ---
 
 # nature.test.js
@@ -23,7 +23,7 @@ tags:
 - [[LEAVES]] - `imports` [EXTRACTED]
 - [[LOGS]] - `imports` [EXTRACTED]
 - [[LOOT]] - `imports` [EXTRACTED]
-- [[NEW_BLOCKS_1]] - `contains` [EXTRACTED]
+- [[NEW_BLOCKS]] - `contains` [EXTRACTED]
 - [[NEW_MOBS]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[TREES]] - `imports` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[voiceKeyFor()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-close()]] - `method` [EXTRACTED]
-- [[dot-constructor()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_2]] - `method` [EXTRACTED]
 - [[dot-drawBase()]] - `method` [EXTRACTED]
 - [[dot-fillPreviews()]] - `method` [EXTRACTED]
 - [[dot-isOpen()]] - `method` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[dot-prunePreviews()]] - `method` [EXTRACTED]
 - [[dot-recenter()]] - `method` [EXTRACTED]
 - [[dot-resize()]] - `method` [EXTRACTED]
-- [[dot-update()_1]] - `method` [EXTRACTED]
+- [[dot-update()]] - `method` [EXTRACTED]
 - [[WorldMap.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

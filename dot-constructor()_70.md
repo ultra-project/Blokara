@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "sleep.js"
-location: "L62"
+community: "throwables.test.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sleepjs
+  - community/throwablestestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[dot-launchRocket()]] - `calls` [EXTRACTED]
+- [[dot-throwPotion()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sleepjs
+#graphify/code #graphify/EXTRACTED #community/throwablestestjs

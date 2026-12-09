@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "withState"
+community: "blockIndex"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blockIndex
 ---
 
 # upper()
@@ -17,4 +17,4 @@ tags:
 - [[placeVegetation()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blockIndex

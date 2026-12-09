@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "withState"
+community: "blockIndex"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blockIndex
 ---
 
 # TerrainGenerator.js
@@ -26,6 +26,7 @@ tags:
 - [[ORE_COPPER_DRIPSTONE]] - `contains` [EXTRACTED]
 - [[ORE_EMERALD]] - `contains` [EXTRACTED]
 - [[ORE_GOLD_BADLANDS]] - `contains` [EXTRACTED]
+- [[ORE_INFESTED]] - `contains` [EXTRACTED]
 - [[ROCK_BLOBS]] - `contains` [EXTRACTED]
 - [[SCRATCH_AQ]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
@@ -71,4 +72,4 @@ tags:
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockDecor.js"
 type: "code"
-community: "blockDecor.js"
+community: "items/icons.js"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/items/iconsjs
 ---
 
 # MOTIFS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blockDecor.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

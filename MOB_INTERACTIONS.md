@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "commerce.js"
+community: "faune.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/faunejs
 ---
 
 # MOB_INTERACTIONS
@@ -17,5 +17,6 @@ tags:
 - [[commerce.js]] - `imports` [EXTRACTED]
 - [[faune.js]] - `imports` [EXTRACTED]
 - [[hooks.js]] - `contains` [EXTRACTED]
+- [[morts-vivants.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/faunejs

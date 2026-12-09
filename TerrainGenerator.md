@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "withState"
-location: "L99"
+community: "blockIndex"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blockIndex
 ---
 
 # TerrainGenerator
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-blob()]] - `method` [EXTRACTED]
 - [[dot-classify()]] - `method` [EXTRACTED]
-- [[dot-constructor()_57]] - `method` [EXTRACTED]
+- [[dot-constructor()_47]] - `method` [EXTRACTED]
 - [[dot-fillChunk()]] - `method` [EXTRACTED]
 - [[dot-getBiome()]] - `method` [EXTRACTED]
 - [[dot-getBiome3D()]] - `method` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blockIndex

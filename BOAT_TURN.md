@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: ".tick"
+community: "Vehicle.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Vehiclejs
 ---
 
 # BOAT_TURN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Vehicle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

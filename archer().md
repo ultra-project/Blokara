@@ -1,20 +1,20 @@
 ---
 source_file: "tests/transport.test.js"
 type: "code"
-community: "Inventory"
+community: "transport.test.js"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/transporttestjs
 ---
 
 # archer()
 
 ## Connections
-- [[dot-set()_3]] - `calls` [INFERRED]
+- [[dot-set()]] - `calls` [INFERRED]
 - [[Inventory]] - `calls` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/transporttestjs

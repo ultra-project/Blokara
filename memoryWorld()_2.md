@@ -1,12 +1,12 @@
 ---
 source_file: "tests/inventes.test.js"
 type: "code"
-community: "behaviors.js"
+community: "withState"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/withState
 ---
 
 # memoryWorld()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[inventes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "blockDecor.js"
-location: "L44"
+community: "events.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/eventsjs
 ---
 
 # rng()
 
 ## Connections
-- [[blockDecor.js]] - `contains` [EXTRACTED]
-- [[paintingCanvas()]] - `calls` [EXTRACTED]
+- [[BookScreen.js]] - `contains` [EXTRACTED]
+- [[leatherTexture()]] - `calls` [EXTRACTED]
+- [[paperTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

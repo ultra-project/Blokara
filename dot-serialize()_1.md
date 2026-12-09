@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: ".tick"
-location: "L1782"
+community: "BlockEntities"
+location: "L115"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/tick
+  - graphify/EXTRACTED
+  - community/BlockEntities
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[save()]] - `calls` [INFERRED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/tick
+#graphify/code #graphify/EXTRACTED #community/BlockEntities

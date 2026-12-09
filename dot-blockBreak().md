@@ -13,7 +13,8 @@ tags:
 
 ## Connections
 - [[dot-chip()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
+- [[dot-lepismeOut()]] - `calls` [EXTRACTED]
+- [[dot-lightAt()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_2]] - `calls` [EXTRACTED]
 

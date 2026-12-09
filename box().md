@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/harness.js"
+source_file: "src/player/bowModel.js"
 type: "code"
-community: "Mob.js"
-location: "L85"
+community: "bowModel.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/bowModeljs
 ---
 
 # box()
 
 ## Connections
-- [[buildSaddle()]] - `calls` [EXTRACTED]
-- [[harness.js]] - `contains` [EXTRACTED]
+- [[bowModel.js]] - `contains` [EXTRACTED]
+- [[buildBow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/bowModeljs

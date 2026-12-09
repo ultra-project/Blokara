@@ -109,6 +109,7 @@ tags:
 - [[minimap.test.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
+- [[morts-vivants.js]] - `imports_from` [EXTRACTED]
 - [[nature.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports_from` [EXTRACTED]

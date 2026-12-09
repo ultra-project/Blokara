@@ -12,8 +12,8 @@ tags:
 # build
 
 ## Connections
-- [[jobs]] - `contains` [EXTRACTED]
-- [[runs-on]] - `contains` [EXTRACTED]
-- [[steps]] - `contains` [EXTRACTED]
+- [[jobs_1]] - `contains` [EXTRACTED]
+- [[runs-on_1]] - `contains` [EXTRACTED]
+- [[steps_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pagesyml

@@ -1,15 +1,15 @@
 ---
 type: community
-members: 79
+members: 87
 ---
 
 # ParticleSystem
 
-**Members:** 79 nodes
+**Members:** 87 nodes
 
 ## Members
 - [[dot-archeoFound()]] - code - src/render/particles.js
-- [[dot-arrowEffect()_1]] - code - src/render/particles.js
+- [[dot-arrowEffect()]] - code - src/render/particles.js
 - [[dot-arrowTrail()]] - code - src/render/particles.js
 - [[dot-blockBreak()]] - code - src/render/particles.js
 - [[dot-blockHit()]] - code - src/render/particles.js
@@ -19,14 +19,19 @@ members: 79
 - [[dot-bundleEmpty()]] - code - src/render/particles.js
 - [[dot-burnUp()]] - code - src/render/particles.js
 - [[dot-chip()]] - code - src/render/particles.js
-- [[dot-clear()_6]] - code - src/render/particles.js
-- [[dot-constructor()_86]] - code - src/render/particles.js
-- [[dot-constructor()_87]] - code - src/render/particles.js
-- [[dot-constructor()_88]] - code - src/render/waterfalls.js
-- [[dot-count()_3]] - code - src/render/particles.js
-- [[dot-dispose()_2]] - code - src/render/particles.js
+- [[dot-clear()_4]] - code - src/render/particles.js
+- [[dot-constructor()_54]] - code - src/render/particles.js
+- [[dot-constructor()_55]] - code - src/render/particles.js
+- [[dot-constructor()_56]] - code - src/render/waterfalls.js
+- [[dot-count()]] - code - src/render/particles.js
+- [[dot-curePulse()]] - code - src/render/particles.js
+- [[dot-cured()]] - code - src/render/particles.js
+- [[dot-curing()]] - code - src/render/particles.js
+- [[dot-dispose()_1]] - code - src/render/particles.js
 - [[dot-dust()]] - code - src/render/particles.js
 - [[dot-ember()]] - code - src/render/particles.js
+- [[dot-emerge()]] - code - src/render/particles.js
+- [[dot-emerging()]] - code - src/render/particles.js
 - [[dot-emitAmbient()]] - code - src/render/particles.js
 - [[dot-emitLava()]] - code - src/render/waterfalls.js
 - [[dot-emitWater()]] - code - src/render/waterfalls.js
@@ -39,19 +44,20 @@ members: 79
 - [[dot-glowMote()]] - code - src/render/particles.js
 - [[dot-hearts()]] - code - src/render/particles.js
 - [[dot-hornWave()]] - code - src/render/particles.js
-- [[dot-ignite()_1]] - code - src/render/particles.js
+- [[dot-ignite()]] - code - src/render/particles.js
 - [[dot-inkCloud()]] - code - src/render/particles.js
 - [[dot-kill()]] - code - src/render/particles.js
 - [[dot-lavaPop()]] - code - src/render/particles.js
 - [[dot-leashAttach()]] - code - src/render/particles.js
 - [[dot-leashKnot()]] - code - src/render/particles.js
 - [[dot-leashSnap()]] - code - src/render/particles.js
-- [[dot-lightAt()_1]] - code - src/render/particles.js
+- [[dot-lepismeOut()]] - code - src/render/particles.js
+- [[dot-lightAt()]] - code - src/render/particles.js
 - [[dot-metamorph()]] - code - src/render/particles.js
 - [[dot-mobDeath()]] - code - src/render/particles.js
 - [[dot-mobEffect()]] - code - src/render/particles.js
 - [[dot-mobHurt()]] - code - src/render/particles.js
-- [[dot-mount()_1]] - code - src/render/particles.js
+- [[dot-mount()]] - code - src/render/particles.js
 - [[dot-mountJump()]] - code - src/render/particles.js
 - [[dot-named()]] - code - src/render/particles.js
 - [[dot-potionCloud()]] - code - src/render/particles.js
@@ -71,9 +77,11 @@ members: 79
 - [[dot-tradeLevelUp()]] - code - src/render/particles.js
 - [[dot-traderArrive()]] - code - src/render/particles.js
 - [[dot-traderVanish()]] - code - src/render/particles.js
-- [[dot-update()_23]] - code - src/render/particles.js
-- [[dot-update()_24]] - code - src/render/particles.js
-- [[dot-update()_25]] - code - src/render/waterfalls.js
+- [[dot-update()_9]] - code - src/render/particles.js
+- [[dot-update()_10]] - code - src/render/particles.js
+- [[dot-update()_11]] - code - src/render/waterfalls.js
+- [[dot-zombified()]] - code - src/render/particles.js
+- [[dot-zombifying()]] - code - src/render/particles.js
 - [[DEFAULT_CAPACITY]] - code - src/render/particles.js
 - [[FLAG]] - code - src/render/particles.js
 - [[ParticlePool]] - code - src/render/particles.js
@@ -98,14 +106,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_audio.test.js]]
 - 6 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
 - 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_entity.test.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
 - [[particles.js]] - degree 17, connects to 5 communities
-- [[ParticleSystem]] - degree 62, connects to 2 communities
+- [[ParticleSystem]] - degree 70, connects to 2 communities
 - [[WaterfallFX]] - degree 9, connects to 2 communities
 - [[waterfalls.js]] - degree 7, connects to 2 communities
 - [[FLAG]] - degree 4, connects to 2 communities

@@ -1,18 +1,18 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "ref_node_assert"
+community: "simulation-hooks.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/simulation-hooksjs
 ---
 
 # census()
 
 ## Connections
 - [[asie.test.js]] - `contains` [EXTRACTED]
-- [[key()_1]] - `calls` [EXTRACTED]
+- [[key()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

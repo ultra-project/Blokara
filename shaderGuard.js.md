@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "three"
+community: "ItemPreview.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ItemPreviewjs
 ---
 
 # shaderGuard.js
@@ -20,4 +20,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[warmUp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

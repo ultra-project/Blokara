@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "t"
-location: "L7"
+community: "NetherGenerator"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_4]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

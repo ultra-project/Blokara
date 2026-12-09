@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[bindSoundEvents()]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
-- [[grain()]] - `calls` [EXTRACTED]
+- [[grain()_1]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]
 - [[rand()]] - `calls` [EXTRACTED]
 - [[sounds.js]] - `imports` [EXTRACTED]

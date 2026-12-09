@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # commands.js
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
 - [[ALIASES_1]] - code - src/gameplay/commands.js
@@ -13,6 +13,7 @@ members: 15
 - [[CommandError]] - code - src/gameplay/commands.js
 - [[DIFFICULTIES_1]] - code - src/gameplay/commands.js
 - [[DIFF_ALIASES]] - code - src/gameplay/commands.js
+- [[LANGS]] - code - src/i18n.js
 - [[LOCATE]] - code - src/gameplay/commands.js
 - [[LOCATE_NAMES]] - code - src/gameplay/commands.js
 - [[MASC]] - code - src/gameplay/commands.js
@@ -32,17 +33,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_ref_node_assert]]
-- 3 edges to [[_COMMUNITY_itemName]]
-- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_t]]
+- 6 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_Player.js]]
+- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_structuresindex.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
-- 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_Chat]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 
 ## Top bridge nodes
-- [[commands.js]] - degree 28, connects to 8 communities
+- [[commands.js]] - degree 28, connects to 7 communities
 - [[normalize()]] - degree 7, connects to 5 communities
 - [[findItem()]] - degree 5, connects to 2 communities
+- [[LANGS]] - degree 2, connects to 1 community

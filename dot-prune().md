@@ -12,7 +12,7 @@ tags:
 # .prune()
 
 ## Connections
-- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[Minimap]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Minimap

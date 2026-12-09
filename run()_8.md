@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite-machines.test.js"
+source_file: "tests/transport.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L58"
+community: "dynamite.test.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/dynamitetestjs
 ---
 
 # run()
 
 ## Connections
-- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_25]] - `calls` [INFERRED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

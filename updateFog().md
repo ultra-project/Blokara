@@ -1,18 +1,18 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "main.js"
+community: "Menus.js"
 location: "L863"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/Menusjs
 ---
 
 # updateFog()
 
 ## Connections
-- [[frame()_1]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

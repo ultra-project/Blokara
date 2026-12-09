@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "offline.js"
+community: "music.js"
 location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/musicjs
 ---
 
 # drone()
@@ -16,4 +16,4 @@ tags:
 - [[music.js]] - `contains` [EXTRACTED]
 - [[scheduleEvent()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/musicjs

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 64
+members: 72
 ---
 
 # synth.js
 
-**Members:** 64 nodes
+**Members:** 72 nodes
 
 ## Members
 - [[ACTIONS]] - code - src/audio/synth.js
@@ -17,14 +17,18 @@ members: 64
 - [[bindSoundEvents()]] - code - src/audio/sounds.js
 - [[blockSound()]] - code - src/audio/synth.js
 - [[brushSound()]] - code - src/audio/synth.js
+- [[bubble()]] - code - src/audio/synth.js
 - [[bundleEmptySound()]] - code - src/audio/synth.js
 - [[bundleSound()]] - code - src/audio/synth.js
 - [[clickSound()]] - code - src/audio/synth.js
+- [[cureBeatSound()]] - code - src/audio/synth.js
+- [[curedSound()]] - code - src/audio/synth.js
 - [[deathSound()]] - code - src/audio/synth.js
 - [[demonGrowlSound()]] - code - src/audio/synth.js
 - [[demonRoarSound()]] - code - src/audio/synth.js
 - [[eatSound()]] - code - src/audio/synth.js
 - [[echo()]] - code - src/audio/synth.js
+- [[emergeSound()]] - code - src/audio/synth.js
 - [[envAD()]] - code - src/audio/synth.js
 - [[envASR()]] - code - src/audio/synth.js
 - [[explosionSound()]] - code - src/audio/synth.js
@@ -32,12 +36,13 @@ members: 64
 - [[fuseSound()]] - code - src/audio/synth.js
 - [[gavelSlamSound()]] - code - src/audio/synth.js
 - [[glassSound()]] - code - src/audio/synth.js
-- [[grain()]] - code - src/audio/synth.js
+- [[grain()_1]] - code - src/audio/synth.js
 - [[heartbeatSound()]] - code - src/audio/synth.js
 - [[hornSound()]] - code - src/audio/synth.js
 - [[hurtSound()]] - code - src/audio/synth.js
 - [[inkSound()]] - code - src/audio/synth.js
 - [[jumpSound()]] - code - src/audio/synth.js
+- [[lepismeSound()]] - code - src/audio/synth.js
 - [[levelUpSound()]] - code - src/audio/synth.js
 - [[metamorphSound()]] - code - src/audio/synth.js
 - [[mountSound()]] - code - src/audio/synth.js
@@ -51,8 +56,9 @@ members: 64
 - [[playerVoice()]] - code - src/audio/synth.js
 - [[portalBlastSound()]] - code - src/audio/synth.js
 - [[portalDroneSound()]] - code - src/audio/synth.js
-- [[portalOpenSound()]] - code - src/audio/synth.js
+- [[portalFlameSound()]] - code - src/audio/synth.js
 - [[puffSound()]] - code - src/audio/synth.js
+- [[rand()]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
 - [[rocketSound()]] - code - src/audio/synth.js
 - [[ropeSound()]] - code - src/audio/synth.js
@@ -60,6 +66,7 @@ members: 64
 - [[signSound()]] - code - src/audio/synth.js
 - [[snapSound()]] - code - src/audio/synth.js
 - [[sounds.js]] - code - src/audio/sounds.js
+- [[spawnLaidSound()]] - code - src/audio/synth.js
 - [[splashSound()]] - code - src/audio/synth.js
 - [[sporeSound()]] - code - src/audio/synth.js
 - [[sweepOsc()]] - code - src/audio/synth.js
@@ -72,6 +79,7 @@ members: 64
 - [[traderBellSound()]] - code - src/audio/synth.js
 - [[treasureSound()]] - code - src/audio/synth.js
 - [[vanishSound()]] - code - src/audio/synth.js
+- [[zombifySound()]] - code - src/audio/synth.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,15 +89,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 65 edges to [[_COMMUNITY_rand]]
-- 26 edges to [[_COMMUNITY_offline.js]]
-- 16 edges to [[_COMMUNITY_portalOpening.js]]
-- 13 edges to [[_COMMUNITY_mobVoices.js]]
+- 76 edges to [[_COMMUNITY_offline.js]]
+- 19 edges to [[_COMMUNITY_portalOpening.js]]
 - 8 edges to [[_COMMUNITY_audio.test.js]]
+- 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 74, connects to 5 communities
-- [[noise()]] - degree 50, connects to 3 communities
-- [[sounds.js]] - degree 50, connects to 3 communities
-- [[envAD()]] - degree 47, connects to 3 communities
-- [[bindSoundEvents()]] - degree 44, connects to 3 communities
+- [[synth.js]] - degree 79, connects to 4 communities
+- [[sounds.js]] - degree 55, connects to 2 communities
+- [[noise()]] - degree 54, connects to 2 communities
+- [[bindSoundEvents()]] - degree 49, connects to 2 communities
+- [[sweepOsc()]] - degree 46, connects to 2 communities

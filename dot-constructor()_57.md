@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "hash2D"
-location: "L100"
+community: "Mob"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/Mob
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `calls` [EXTRACTED]
-- [[Structures]] - `calls` [EXTRACTED]
-- [[TerrainGenerator]] - `method` [EXTRACTED]
+- [[GoalSelector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/Mob

@@ -12,7 +12,6 @@ members: 21
 - [[boulette_papier()]] - code - src/entity/models.js
 - [[calmar_luisant()]] - code - src/entity/models.js
 - [[canard()]] - code - src/entity/models.js
-- [[chevre()]] - code - src/entity/models.js
 - [[hippocampe()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
 - [[mix()_1]] - code - src/entity/models.js
@@ -20,7 +19,6 @@ members: 21
 - [[mul()]] - code - src/entity/models.js
 - [[pile_de_dossiers()]] - code - src/entity/models.js
 - [[poisson()]] - code - src/entity/models.js
-- [[sanglier_ardent()]] - code - src/entity/models.js
 - [[slime()]] - code - src/entity/models.js
 - [[tortue()]] - code - src/entity/models.js
 - [[vache()]] - code - src/entity/models.js
@@ -29,6 +27,8 @@ members: 21
 - [[vacheTemperee()]] - code - src/entity/models.js
 - [[vache_champignon()]] - code - src/entity/models.js
 - [[vice_de_procedure()]] - code - src/entity/models.js
+- [[villageois()]] - code - src/entity/models.js
+- [[villageois_zombie()]] - code - src/entity/models.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +40,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 35 edges to [[_COMMUNITY_rgb]]
 - 27 edges to [[_COMMUNITY_models.js]]
-- 19 edges to [[_COMMUNITY_vnoise]]
+- 18 edges to [[_COMMUNITY_vnoise]]
+- 13 edges to [[_COMMUNITY_retintAll]]
 - 11 edges to [[_COMMUNITY_headPainter]]
-- 4 edges to [[_COMMUNITY_momie]]
+- 3 edges to [[_COMMUNITY_momie]]
 - 1 edge to [[_COMMUNITY_Atlas]]
 
 ## Top bridge nodes
-- [[mul()]] - degree 47, connects to 6 communities
-- [[mix()_1]] - degree 23, connects to 5 communities
-- [[chevre()]] - degree 6, connects to 3 communities
+- [[mul()]] - degree 53, connects to 7 communities
+- [[mix()_1]] - degree 28, connects to 6 communities
+- [[villageois_zombie()]] - degree 7, connects to 4 communities
 - [[vacheFroide()]] - degree 6, connects to 3 communities
 - [[vacheTemperee()]] - degree 6, connects to 3 communities

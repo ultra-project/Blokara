@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockDecor.js"
 type: "code"
-community: "blockDecor.js"
+community: "items/icons.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/items/iconsjs
 ---
 
 # blockDecor.js
@@ -24,10 +24,10 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[paintingCanvas()]] - `contains` [EXTRACTED]
 - [[plane()]] - `contains` [EXTRACTED]
-- [[rng()_3]] - `contains` [EXTRACTED]
+- [[rng()_1]] - `contains` [EXTRACTED]
 - [[signCanvas()]] - `contains` [EXTRACTED]
 - [[texCache]] - `contains` [EXTRACTED]
 - [[texture()_1]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

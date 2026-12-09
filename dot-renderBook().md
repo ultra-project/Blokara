@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "itemName"
+community: "getItem"
 location: "L476"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemName
+  - community/getItem
 ---
 
 # .renderBook()
@@ -21,11 +21,11 @@ tags:
 - [[craftingSteps()]] - `calls` [EXTRACTED]
 - [[droppedBy()]] - `calls` [EXTRACTED]
 - [[dropsItself()]] - `calls` [EXTRACTED]
-- [[escapeHtml()]] - `calls` [EXTRACTED]
+- [[escapeHtml()_1]] - `calls` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 - [[iconURL()]] - `calls` [EXTRACTED]
 - [[itemName()]] - `calls` [EXTRACTED]
 - [[recipesFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemName
+#graphify/code #graphify/EXTRACTED #community/getItem

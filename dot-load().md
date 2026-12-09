@@ -12,7 +12,7 @@ tags:
 # .load()
 
 ## Connections
-- [[dot-constructor()_100]] - `calls` [EXTRACTED]
+- [[dot-constructor()_96]] - `calls` [EXTRACTED]
 - [[VolumeSettings]] - `method` [EXTRACTED]
 - [[clamp01()_1]] - `calls` [EXTRACTED]
 

@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "t"
-location: "L40"
+community: "Sheet"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Sheet
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_45]] - `calls` [EXTRACTED]
-- [[dot-onClose()_2]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[dot-constructor()_40]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Sheet

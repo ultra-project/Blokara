@@ -1,0 +1,17 @@
+---
+source_file: "src/entity/Mob.js"
+type: "code"
+community: "Mob.js"
+location: "L36"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Mobjs
+---
+
+# ROT_TINT
+
+## Connections
+- [[Mob.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Mobjs

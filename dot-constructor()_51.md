@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "ai.js"
-location: "L473"
+community: "BlockReader"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[RangedGoal]] - `method` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

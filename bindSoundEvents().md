@@ -18,8 +18,11 @@ tags:
 - [[bundleEmptySound()]] - `indirect_call` [INFERRED]
 - [[bundleSound()]] - `indirect_call` [INFERRED]
 - [[clickSound()]] - `indirect_call` [INFERRED]
+- [[cureBeatSound()]] - `indirect_call` [INFERRED]
+- [[curedSound()]] - `indirect_call` [INFERRED]
 - [[deathSound()]] - `indirect_call` [INFERRED]
 - [[eatSound()]] - `indirect_call` [INFERRED]
+- [[emergeSound()]] - `indirect_call` [INFERRED]
 - [[explosionSound()]] - `indirect_call` [INFERRED]
 - [[fireworkSound()]] - `indirect_call` [INFERRED]
 - [[fuseSound()]] - `indirect_call` [INFERRED]
@@ -29,6 +32,7 @@ tags:
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[inkSound()]] - `indirect_call` [INFERRED]
 - [[jumpSound()]] - `indirect_call` [INFERRED]
+- [[lepismeSound()]] - `indirect_call` [INFERRED]
 - [[levelUpSound()]] - `indirect_call` [INFERRED]
 - [[metamorphSound()]] - `indirect_call` [INFERRED]
 - [[mobVoice()]] - `indirect_call` [INFERRED]
@@ -56,5 +60,6 @@ tags:
 - [[traderBellSound()]] - `indirect_call` [INFERRED]
 - [[treasureSound()]] - `indirect_call` [INFERRED]
 - [[vanishSound()]] - `indirect_call` [INFERRED]
+- [[zombifySound()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/synthjs

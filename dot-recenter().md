@@ -12,7 +12,7 @@ tags:
 # .recenter()
 
 ## Connections
-- [[dot-constructor()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_2]] - `calls` [EXTRACTED]
 - [[dot-open()]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 

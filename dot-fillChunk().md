@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "withState"
-location: "L260"
+community: "blockIndex"
+location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blockIndex
 ---
 
 # .fillChunk()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-isCave()]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
-- [[dot-place()_3]] - `calls` [INFERRED]
+- [[dot-place()_1]] - `calls` [INFERRED]
 - [[dot-placeOre()]] - `calls` [EXTRACTED]
 - [[dot-placeRocks()]] - `calls` [EXTRACTED]
 - [[dot-prepareCaveColumn()]] - `calls` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 - [[aquiferAt()]] - `calls` [EXTRACTED]
 - [[cavernBoost()]] - `calls` [EXTRACTED]
-- [[chunk()_2]] - `calls` [INFERRED]
+- [[chunk()_5]] - `calls` [INFERRED]
 - [[chunk()_3]] - `calls` [INFERRED]
 - [[chunk()_4]] - `calls` [INFERRED]
 - [[chunk()]] - `calls` [INFERRED]
@@ -41,4 +41,4 @@ tags:
 - [[placeVegetation()]] - `calls` [EXTRACTED]
 - [[placeWaterfalls()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blockIndex

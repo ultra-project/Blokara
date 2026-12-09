@@ -18,8 +18,11 @@ tags:
 - [[bundleEmptySound()]] - `calls` [EXTRACTED]
 - [[caveWhisper()]] - `calls` [EXTRACTED]
 - [[cricketSound()]] - `calls` [EXTRACTED]
+- [[cureBeatSound()]] - `calls` [EXTRACTED]
+- [[curedSound()]] - `calls` [EXTRACTED]
 - [[demonGrowlSound()]] - `calls` [EXTRACTED]
 - [[demonRoarSound()]] - `calls` [EXTRACTED]
+- [[emergeSound()]] - `calls` [EXTRACTED]
 - [[hiss()]] - `calls` [EXTRACTED]
 - [[hornSound()]] - `calls` [EXTRACTED]
 - [[mobVoices.js]] - `imports` [EXTRACTED]
@@ -36,5 +39,6 @@ tags:
 - [[talismanSound()]] - `calls` [EXTRACTED]
 - [[vanishSound()]] - `calls` [EXTRACTED]
 - [[vocal()]] - `calls` [EXTRACTED]
+- [[zombifySound()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

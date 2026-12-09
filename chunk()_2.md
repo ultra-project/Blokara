@@ -1,19 +1,18 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "tests/nether.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L27"
+community: "NetherGenerator"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/NetherGenerator
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [INFERRED]
-- [[asie.test.js]] - `contains` [EXTRACTED]
-- [[at()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [INFERRED]
+- [[nether.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

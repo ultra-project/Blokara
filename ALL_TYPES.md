@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "three"
-location: "L431"
+community: "ItemPreview.js"
+location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ItemPreviewjs
 ---
 
 # ALL_TYPES
@@ -17,4 +17,4 @@ tags:
 - [[species.js]] - `contains` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

@@ -12,6 +12,7 @@ tags:
 # dromadaire()
 
 ## Connections
+- [[dromadaire_momie()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[quadAnimal()]] - `calls` [EXTRACTED]

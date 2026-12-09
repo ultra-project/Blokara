@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "EntityManager"
-location: "L1077"
+location: "L1080"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,6 +15,7 @@ tags:
 - [[dot-consumeHeld()]] - `calls` [EXTRACTED]
 - [[dot-faceToward()]] - `calls` [INFERRED]
 - [[dot-interact()]] - `calls` [EXTRACTED]
+- [[dot-riseFromGround()]] - `calls` [EXTRACTED]
 - [[dot-spawnMob()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 

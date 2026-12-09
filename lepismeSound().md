@@ -1,0 +1,21 @@
+---
+source_file: "src/audio/synth.js"
+type: "code"
+community: "synth.js"
+location: "L1013"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/synthjs
+---
+
+# lepismeSound()
+
+## Connections
+- [[bindSoundEvents()]] - `indirect_call` [INFERRED]
+- [[envAD()]] - `calls` [EXTRACTED]
+- [[noise()]] - `calls` [EXTRACTED]
+- [[sounds.js]] - `imports` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/synthjs

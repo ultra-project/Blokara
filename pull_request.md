@@ -12,6 +12,6 @@ tags:
 # pull_request
 
 ## Connections
-- [[on_2]] - `contains` [EXTRACTED]
+- [[on]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

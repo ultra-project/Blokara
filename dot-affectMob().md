@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "Throwables"
+community: "throwables.test.js"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/throwablestestjs
 ---
 
 # .affectMob()
@@ -15,4 +15,4 @@ tags:
 - [[dot-splash()_1]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/throwablestestjs

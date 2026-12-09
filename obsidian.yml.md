@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[concurrency_1]] - `contains` [EXTRACTED]
 - [[graphify-obsidian.sh script]] - `calls` [EXTRACTED]
-- [[jobs_1]] - `contains` [EXTRACTED]
-- [[name_2]] - `contains` [EXTRACTED]
-- [[on_1]] - `contains` [EXTRACTED]
+- [[jobs_2]] - `contains` [EXTRACTED]
+- [[name_3]] - `contains` [EXTRACTED]
+- [[on_2]] - `contains` [EXTRACTED]
 - [[permissions_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

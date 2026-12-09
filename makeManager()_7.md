@@ -1,8 +1,8 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/transport.test.js"
 type: "code"
 community: "EntityManager"
-location: "L54"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

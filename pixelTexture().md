@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/warmObjects.js"
 type: "code"
-community: "three"
+community: "ItemPreview.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ItemPreviewjs
 ---
 
 # pixelTexture()
@@ -15,4 +15,4 @@ tags:
 - [[sceneWarmObjects()]] - `calls` [EXTRACTED]
 - [[warmObjects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

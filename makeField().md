@@ -1,19 +1,19 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "World"
+community: "LightEngine"
 location: "L322"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/LightEngine
 ---
 
 # makeField()
 
 ## Connections
 - [[dot-setBlock()]] - `calls` [INFERRED]
-- [[makeWorld()_10]] - `calls` [EXTRACTED]
+- [[makeWorld()_14]] - `calls` [EXTRACTED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/LightEngine

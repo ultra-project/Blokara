@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/leashes.js"
 type: "code"
-community: "commerce.js"
+community: "attelage.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/attelagetestjs
 ---
 
 # leashes.js
@@ -25,4 +25,4 @@ tags:
 - [[ropePoints()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/attelagetestjs

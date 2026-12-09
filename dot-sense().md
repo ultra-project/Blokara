@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
-location: "L296"
+community: "EntityManager.js"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/EntityManagerjs
 ---
 
 # .sense()
@@ -17,4 +17,4 @@ tags:
 - [[Mob]] - `method` [EXTRACTED]
 - [[effectiveSkyLight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

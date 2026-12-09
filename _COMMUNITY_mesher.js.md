@@ -1,11 +1,11 @@
 ---
 type: community
-members: 63
+members: 64
 ---
 
 # mesher.js
 
-**Members:** 63 nodes
+**Members:** 64 nodes
 
 ## Members
 - [[AO_LEVELS]] - code - src/world/mesher.js
@@ -47,6 +47,7 @@ members: 63
 - [[aoTmp]] - code - src/world/mesher.js
 - [[at()]] - code - src/world/mesher.js
 - [[boxCache]] - code - src/world/mesher.js
+- [[buildChunkMesh()]] - code - src/world/mesher.js
 - [[computeBoxes()]] - code - src/world/mesher.js
 - [[cornerLight()]] - code - src/world/mesher.js
 - [[essenceOf()]] - code - src/world/mesher.js
@@ -80,29 +81,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 18 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 9 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 9 edges to [[_COMMUNITY_behaviors.js]]
+- 8 edges to [[_COMMUNITY_blockIndex]]
 - 8 edges to [[_COMMUNITY_voltite.js]]
+- 7 edges to [[_COMMUNITY_withState]]
+- 6 edges to [[_COMMUNITY_mobilier.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_itemsicons.js]]
-- 4 edges to [[_COMMUNITY_withState]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_heldItem.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
 - 3 edges to [[_COMMUNITY_fire.js]]
-- 3 edges to [[_COMMUNITY_mobilier.js]]
 - 3 edges to [[_COMMUNITY_voltite-machines.js]]
 - 3 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 2 edges to [[_COMMUNITY_hash2D]]
 - 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_ref_node_assert]]
+- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 - 1 edge to [[_COMMUNITY_fonctionnels.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_fonctionnels.test.js]]
+- 1 edge to [[_COMMUNITY_netherindex.js]]
+- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
 
 ## Top bridge nodes
 - [[mesher.js]] - degree 118, connects to 19 communities
-- [[pushModel()]] - degree 15, connects to 5 communities
+- [[buildChunkMesh()]] - degree 19, connects to 5 communities
+- [[pushModel()]] - degree 15, connects to 4 communities
 - [[computeBoxes()]] - degree 7, connects to 2 communities
 - [[wireMask()]] - degree 6, connects to 2 communities
-- [[at()]] - degree 9, connects to 1 community

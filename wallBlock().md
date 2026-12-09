@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/bastion.js"
 type: "code"
-community: "citadelle.js"
+community: "nether/index.js"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/nether/indexjs
 ---
 
 # wallBlock()
@@ -16,4 +16,4 @@ tags:
 - [[cellHash()]] - `calls` [EXTRACTED]
 - [[column()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/nether/indexjs

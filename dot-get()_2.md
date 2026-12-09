@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L65"
+community: "NetherGenerator"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/NetherGenerator
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-foundation()]] - `calls` [EXTRACTED]
+- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "hash2D"
+community: "NetherGenerator"
 location: "L122"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/hash2D
+  - community/NetherGenerator
 ---
 
 # .fbm2D()
@@ -18,4 +18,4 @@ tags:
 - [[dot-sample()]] - `calls` [INFERRED]
 - [[SimplexNoise]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/hash2D
+#graphify/code #graphify/INFERRED #community/NetherGenerator

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "getItem"
-location: "L18"
+community: "dynamite.test.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/dynamitetestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_3]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

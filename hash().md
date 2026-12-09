@@ -1,17 +1,17 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "ref_node_assert"
-location: "L24"
+community: "models.js"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/modelsjs
 ---
 
 # hash()
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/modelsjs

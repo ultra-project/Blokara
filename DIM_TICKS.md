@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "commerce.js"
+community: "faune.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/faunejs
 ---
 
 # DIM_TICKS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[faune.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/faunejs

@@ -1,44 +1,29 @@
 ---
 type: community
-members: 31
+members: 16
 ---
 
 # asie.js
 
-**Members:** 31 nodes
+**Members:** 16 nodes
 
 ## Members
 - [[HANGING_LANTERN]] - code - src/world/structures/asie.js
 - [[STANDING_LANTERN]] - code - src/world/structures/asie.js
-- [[STYLES_1]] - code - src/world/structures/village.js
-- [[STYLE_BY_BIOME]] - code - src/world/structures/village.js
 - [[TEMPLE_BIOMES]] - code - src/world/structures/asie.js
-- [[TILES]] - code - src/world/structures/asie.js
+- [[TEMPLE_EXTENT]] - code - src/world/structures/asie.js
+- [[TEMPLE_REGION]] - code - src/world/structures/asie.js
 - [[asie.js]] - code - src/world/structures/asie.js
 - [[bambooClump()]] - code - src/world/structures/asie.js
-- [[door()]] - code - src/world/structures/village.js
-- [[farm()]] - code - src/world/structures/village.js
-- [[house()]] - code - src/world/structures/village.js
 - [[inward()]] - code - src/world/structures/asie.js
-- [[lamp()]] - code - src/world/structures/village.js
 - [[pagoda()]] - code - src/world/structures/asie.js
-- [[pathAt()]] - code - src/world/structures/village.js
 - [[planTemple()]] - code - src/world/structures/asie.js
-- [[planVillage()]] - code - src/world/structures/village.js
 - [[platform()_1]] - code - src/world/structures/asie.js
-- [[plaza()]] - code - src/world/structures/village.js
 - [[pond()]] - code - src/world/structures/asie.js
-- [[road()]] - code - src/world/structures/village.js
 - [[shrine()]] - code - src/world/structures/asie.js
 - [[slab()]] - code - src/world/structures/asie.js
-- [[stairs()]] - code - src/world/structures/asie.js
-- [[stairs()_1]] - code - src/world/structures/village.js
+- [[stairs()_1]] - code - src/world/structures/asie.js
 - [[stoneLantern()]] - code - src/world/structures/asie.js
-- [[torii()]] - code - src/world/structures/asie.js
-- [[upturn()]] - code - src/world/structures/village.js
-- [[village.js]] - code - src/world/structures/village.js
-- [[well()]] - code - src/world/structures/village.js
-- [[wood()]] - code - src/world/structures/village.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,17 +33,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_structuresindex.js]]
-- 17 edges to [[_COMMUNITY_withState]]
-- 5 edges to [[_COMMUNITY_hash2D]]
-- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_NetherGenerator.js]]
+- 6 edges to [[_COMMUNITY_mulberry32]]
+- 5 edges to [[_COMMUNITY_blockIndex]]
+- 5 edges to [[_COMMUNITY_structuresindex.js]]
+- 4 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_village.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_netherindex.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
-- [[asie.js]] - degree 32, connects to 7 communities
-- [[village.js]] - degree 32, connects to 7 communities
-- [[house()]] - degree 5, connects to 2 communities
-- [[farm()]] - degree 4, connects to 2 communities
-- [[planTemple()]] - degree 12, connects to 1 community
+- [[asie.js]] - degree 32, connects to 9 communities
+- [[planTemple()]] - degree 12, connects to 3 communities
+- [[bambooClump()]] - degree 3, connects to 1 community
+- [[pagoda()]] - degree 3, connects to 1 community
+- [[pond()]] - degree 3, connects to 1 community

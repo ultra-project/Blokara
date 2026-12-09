@@ -1,20 +1,21 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "BookScreen"
-location: "L112"
+community: "Keybinds"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/Keybinds
 ---
 
 # .render()
 
 ## Connections
-- [[dot-open()_7]] - `calls` [EXTRACTED]
-- [[dot-turn()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_105]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-start()_28]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/Keybinds

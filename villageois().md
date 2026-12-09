@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "rgb"
+community: "mul"
 location: "L832"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rgb
+  - community/mul
 ---
 
 # villageois()
@@ -16,5 +16,6 @@ tags:
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
+- [[villageois_zombie()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rgb
+#graphify/code #graphify/EXTRACTED #community/mul

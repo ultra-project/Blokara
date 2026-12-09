@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/harness.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "Mob.js"
-location: "L40"
+community: "events.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/eventsjs
 ---
 
 # leatherTexture()
 
 ## Connections
-- [[harness.js]] - `contains` [EXTRACTED]
+- [[dot-constructor()_3]] - `calls` [EXTRACTED]
+- [[BookScreen.js]] - `contains` [EXTRACTED]
+- [[rng()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

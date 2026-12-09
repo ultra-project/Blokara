@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 38
 ---
 
 # models.js
 
-**Members:** 41 nodes
+**Members:** 38 nodes
 
 ## Members
 - [[AXOLOTL_SKINS]] - code - src/entity/models.js
@@ -28,7 +28,7 @@ members: 41
 - [[SKINS]] - code - src/entity/models.js
 - [[VILLAGER_ROBES]] - code - src/entity/models.js
 - [[WOOL_COLORS]] - code - src/entity/models.js
-- [[cache_5]] - code - src/entity/models.js
+- [[cache_3]] - code - src/entity/models.js
 - [[cochon()]] - code - src/entity/models.js
 - [[cochonGarrigue()]] - code - src/entity/models.js
 - [[cochonLaineux()]] - code - src/entity/models.js
@@ -41,14 +41,11 @@ members: 41
 - [[dragon_tempete()]] - code - src/entity/models.js
 - [[fishEye()]] - code - src/entity/models.js
 - [[fishModel()]] - code - src/entity/models.js
-- [[fleche()]] - code - src/entity/models.js
-- [[hash()_4]] - code - src/entity/models.js
+- [[hash()]] - code - src/entity/models.js
 - [[models.js]] - code - src/entity/models.js
-- [[orque()]] - code - src/entity/models.js
 - [[poisson_globe()]] - code - src/entity/models.js
 - [[poisson_tropical()]] - code - src/entity/models.js
 - [[saumon()]] - code - src/entity/models.js
-- [[tetard()]] - code - src/entity/models.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,26 +55,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_rgb]]
-- 36 edges to [[_COMMUNITY_vnoise]]
+- 38 edges to [[_COMMUNITY_rgb]]
+- 37 edges to [[_COMMUNITY_vnoise]]
 - 27 edges to [[_COMMUNITY_mul]]
 - 18 edges to [[_COMMUNITY_headPainter]]
-- 9 edges to [[_COMMUNITY_getItem]]
-- 7 edges to [[_COMMUNITY_momie]]
-- 6 edges to [[_COMMUNITY_three]]
+- 14 edges to [[_COMMUNITY_retintAll]]
+- 11 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 5 edges to [[_COMMUNITY_momie]]
+- 5 edges to [[_COMMUNITY_entity.test.js]]
 - 4 edges to [[_COMMUNITY_Atlas]]
-- 2 edges to [[_COMMUNITY_Arrow.js]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 3 edges to [[_COMMUNITY_ItemPreview.js]]
 - 1 edge to [[_COMMUNITY_Blokara]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_dot-tick]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_portalOpening.js]]
+- 1 edge to [[_COMMUNITY_Vehicle.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_nature.test.js]]
 - 1 edge to [[_COMMUNITY_transport.test.js]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 174, connects to 16 communities
+- [[models.js]] - degree 185, connects to 16 communities
 - [[dragonModel()]] - degree 11, connects to 4 communities
 - [[cochonLaineux()]] - degree 5, connects to 3 communities
 - [[poisson_globe()]] - degree 5, connects to 3 communities

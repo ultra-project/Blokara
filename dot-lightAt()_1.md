@@ -1,24 +1,20 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "ParticleSystem"
-location: "L240"
+community: "blockAnimations.test.js"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/blockAnimationstestjs
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-blockBreak()]] - `calls` [EXTRACTED]
-- [[dot-blockHit()]] - `calls` [EXTRACTED]
-- [[dot-brushDust()]] - `calls` [EXTRACTED]
-- [[dot-dust()]] - `calls` [EXTRACTED]
-- [[dot-mobDeath()]] - `calls` [EXTRACTED]
-- [[dot-mobHurt()]] - `calls` [EXTRACTED]
-- [[dot-splash()]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

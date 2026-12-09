@@ -1,28 +1,28 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "Inventory"
+community: "transport.test.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/transporttestjs
 ---
 
 # Inventory
 
 ## Connections
-- [[dot-add()]] - `method` [EXTRACTED]
+- [[dot-add()_1]] - `method` [EXTRACTED]
 - [[dot-changed()]] - `method` [EXTRACTED]
-- [[dot-constructor()_2]] - `calls` [EXTRACTED]
-- [[dot-constructor()_84]] - `method` [EXTRACTED]
-- [[dot-count()_2]] - `method` [EXTRACTED]
-- [[dot-get()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_26]] - `calls` [EXTRACTED]
+- [[dot-constructor()_89]] - `method` [EXTRACTED]
+- [[dot-count()_3]] - `method` [EXTRACTED]
+- [[dot-get()]] - `method` [EXTRACTED]
 - [[dot-onChange()]] - `method` [EXTRACTED]
 - [[dot-removeFrom()]] - `method` [EXTRACTED]
-- [[dot-restore()_6]] - `method` [EXTRACTED]
+- [[dot-restore()_2]] - `method` [EXTRACTED]
 - [[dot-serialize()_7]] - `method` [EXTRACTED]
-- [[dot-set()_3]] - `method` [EXTRACTED]
+- [[dot-set()]] - `method` [EXTRACTED]
 - [[dot-takeAll()]] - `method` [EXTRACTED]
 - [[Inventory.js]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
@@ -32,12 +32,12 @@ tags:
 - [[fakePlayer()_2]] - `calls` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
-- [[makeManager()_5]] - `calls` [EXTRACTED]
-- [[makeManager()]] - `calls` [EXTRACTED]
+- [[makeManager()_9]] - `calls` [EXTRACTED]
+- [[makeManager()_1]] - `calls` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/transporttestjs

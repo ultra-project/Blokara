@@ -1,19 +1,20 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "blockAnimations.test.js"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/blockAnimationstestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_24]] - `calls` [EXTRACTED]
-- [[dot-update()_5]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

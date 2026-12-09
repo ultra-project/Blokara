@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "three"
-location: "L15"
+community: "NetherGenerator"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

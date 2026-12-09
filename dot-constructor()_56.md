@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "hash2D"
-location: "L25"
+community: "ParticleSystem"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/ParticleSystem
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

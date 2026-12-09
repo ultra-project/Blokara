@@ -1,18 +1,22 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "three"
-location: "L83"
+community: "NetherGenerator"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/NetherGenerator
 ---
 
 # .place()
 
 ## Connections
-- [[dot-show()_1]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [INFERRED]
+- [[dot-inside()]] - `calls` [INFERRED]
+- [[dot-plansIn()]] - `calls` [EXTRACTED]
+- [[dot-touches()]] - `calls` [INFERRED]
+- [[ChunkWriter]] - `calls` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

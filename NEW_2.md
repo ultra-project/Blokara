@@ -1,17 +1,17 @@
 ---
-source_file: "tests/vegetation.test.js"
+source_file: "tests/deco.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L18"
+community: "withState"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/withState
 ---
 
 # NEW
 
 ## Connections
-- [[vegetation.test.js]] - `contains` [EXTRACTED]
+- [[deco.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

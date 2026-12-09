@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "obtention.test.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/craftingjs
 ---
 
 # obtention.test.js
@@ -30,8 +30,8 @@ tags:
 - [[JUNK]] - `imports` [EXTRACTED]
 - [[LOOT]] - `imports` [EXTRACTED]
 - [[LOOT_BLOCKS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_2]] - `contains` [EXTRACTED]
+- [[LOOT_TABLES_2]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES_1]] - `contains` [EXTRACTED]
 - [[RECIPES]] - `imports` [EXTRACTED]
 - [[SEEDS]] - `imports` [EXTRACTED]
 - [[SHEEP_COLORS]] - `imports` [EXTRACTED]
@@ -67,4 +67,4 @@ tags:
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[woolItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

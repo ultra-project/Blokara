@@ -12,7 +12,7 @@ tags:
 # .flowCosts()
 
 ## Connections
-- [[dot-get()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_4]] - `calls` [EXTRACTED]
 - [[dot-liquidTick()]] - `calls` [EXTRACTED]
 - [[dot-passable()]] - `calls` [EXTRACTED]
 - [[dot-slope()]] - `calls` [EXTRACTED]

@@ -24,8 +24,11 @@ tags:
 - [[bundleEmptySound()]] - `imports` [EXTRACTED]
 - [[bundleSound()]] - `imports` [EXTRACTED]
 - [[clickSound()]] - `imports` [EXTRACTED]
+- [[cureBeatSound()]] - `imports` [EXTRACTED]
+- [[curedSound()]] - `imports` [EXTRACTED]
 - [[deathSound()]] - `imports` [EXTRACTED]
 - [[eatSound()]] - `imports` [EXTRACTED]
+- [[emergeSound()]] - `imports` [EXTRACTED]
 - [[explosionSound()]] - `imports` [EXTRACTED]
 - [[fireworkSound()]] - `imports` [EXTRACTED]
 - [[fuseSound()]] - `imports` [EXTRACTED]
@@ -34,6 +37,7 @@ tags:
 - [[hurtSound()]] - `imports` [EXTRACTED]
 - [[inkSound()]] - `imports` [EXTRACTED]
 - [[jumpSound()]] - `imports` [EXTRACTED]
+- [[lepismeSound()]] - `imports` [EXTRACTED]
 - [[levelUpSound()]] - `imports` [EXTRACTED]
 - [[metamorphSound()]] - `imports` [EXTRACTED]
 - [[mobVoice()]] - `imports` [EXTRACTED]
@@ -62,5 +66,6 @@ tags:
 - [[traderBellSound()]] - `imports` [EXTRACTED]
 - [[treasureSound()]] - `imports` [EXTRACTED]
 - [[vanishSound()]] - `imports` [EXTRACTED]
+- [[zombifySound()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs
