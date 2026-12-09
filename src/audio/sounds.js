@@ -1,7 +1,7 @@
 // Branchement des bruitages sur le bus d'événements (src/events.js) : chaque événement du jeu
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
-import { glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
+import { tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
   clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
@@ -100,6 +100,15 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('potion:splash', (e) => engine.play('potion:splash', glassSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('firework:launch-sound', (e) => engine.play('firework:launch', rocketSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('firework:burst', (e) => engine.play('firework:burst', fireworkSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.high, maxDistance: 120 })),
+    events.on('arrow:effect', (e) => engine.play('arrow:effect', tippedHitSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('mob:named', (e) => engine.play('mob:named', nameSound, null, { category: 'joueur', x: e.x, y: e.y + 1, z: e.z, priority: P.high })),
+    events.on('leash:attach', (e) => engine.play('leash:attach', ropeSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('leash:detach', (e) => engine.play('leash:detach', ropeSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('leash:knot', (e) => engine.play('leash:knot', ropeSound, null, { category: 'blocs', x: e.x + 0.5, y: e.y + 0.7, z: e.z + 0.5, priority: P.normal })),
+    events.on('leash:untie', (e) => engine.play('leash:untie', ropeSound, null, { category: 'blocs', x: e.x + 0.5, y: e.y + 0.7, z: e.z + 0.5, priority: P.normal })),
+    events.on('leash:snap', (e) => engine.play('leash:snap', snapSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('mob:saddle', (e) => engine.play('mob:saddle', saddleSound, null, { category: 'joueur', x: e.x, y: e.y + 1, z: e.z, priority: P.high })),
+    events.on('mount:ride', (e) => engine.play('mount:ride', mountSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('horn:blow', (e) => engine.play('horn:blow', hornSound, null, { category: 'joueur', x: e.x, y: e.y + 1.5, z: e.z, priority: P.vital, maxDistance: 96 })),
     events.on('explosion', (e) => engine.play('explosion', explosionSound, { power: e.power ?? 4 }, {
       category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.vital, maxDistance: 16 + (e.power ?? 4) * 12, burst: EXPLOSION_BURST,

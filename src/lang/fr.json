@@ -1612,5 +1612,17 @@
  "item.potion_poison_jetable": "Potion jetable de poison",
  "item.potion_poison_persistante": "Potion persistante de poison",
  "item.etoile_artifice": "Étoile de feu d'artifice",
- "item.fusee_artifice": "Fusée de feu d'artifice"
+ "item.fusee_artifice": "Fusée de feu d'artifice",
+ "item.fleche_soin": "Flèche de soin",
+ "item.fleche_regeneration": "Flèche de régénération",
+ "item.fleche_rapidite": "Flèche de rapidité",
+ "item.fleche_force": "Flèche de force",
+ "item.fleche_resistance_feu": "Flèche de résistance au feu",
+ "item.fleche_respiration": "Flèche de respiration aquatique",
+ "item.fleche_vision_nocturne": "Flèche de vision nocturne",
+ "item.fleche_saut": "Flèche de saut",
+ "item.fleche_poison": "Flèche de poison",
+ "item.etiquette": "Étiquette",
+ "item.laisse": "Laisse",
+ "item.selle": "Selle"
 }

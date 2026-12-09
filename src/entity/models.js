@@ -3170,6 +3170,12 @@ export function animateModel(model, s) {
       // Pieds : la pointe se relève quand la jambe passe devant.
       if (P.shoeL) { P.shoeL.rotation.x = Math.min(0, swing) * 0.5; P.shoeR.rotation.x = Math.min(0, -swing) * 0.5; }
       for (const l of [P.legL, P.legR]) l.position.z = l.userData.pos[2] - 0.12 * sneak;
+      // En selle : jambes écartées de part et d'autre de la monture, pieds vers l'avant.
+      const ride = s.ride ?? 0;
+      P.legL.rotation.x = P.legL.rotation.x * (1 - ride) - 1.05 * ride;
+      P.legR.rotation.x = P.legR.rotation.x * (1 - ride) - 1.05 * ride;
+      P.legL.rotation.z = 0.5 * ride;
+      P.legR.rotation.z = -0.5 * ride;
       break;
     }
     case 'zombie': {

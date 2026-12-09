@@ -1612,5 +1612,17 @@
  "item.potion_poison_jetable": "Splash Potion of Poison",
  "item.potion_poison_persistante": "Lingering Potion of Poison",
  "item.etoile_artifice": "Firework star",
- "item.fusee_artifice": "Firework rocket"
+ "item.fusee_artifice": "Firework rocket",
+ "item.fleche_soin": "Arrow of Healing",
+ "item.fleche_regeneration": "Arrow of Regeneration",
+ "item.fleche_rapidite": "Arrow of Swiftness",
+ "item.fleche_force": "Arrow of Strength",
+ "item.fleche_resistance_feu": "Arrow of Fire Resistance",
+ "item.fleche_respiration": "Arrow of Water Breathing",
+ "item.fleche_vision_nocturne": "Arrow of Night Vision",
+ "item.fleche_saut": "Arrow of Leaping",
+ "item.fleche_poison": "Arrow of Poison",
+ "item.etiquette": "Name tag",
+ "item.laisse": "Lead",
+ "item.selle": "Saddle"
 }

@@ -462,6 +462,7 @@ export class PlayerView {
     g.visible = !this.firstPerson && !p.dead;
     if (!g.visible) { this.bodyYaw = p.yaw; return; }
     // Le corps suit le regard avec retard (et tout de suite quand on marche).
+    if (p.vehicle?.saddled) this.bodyYaw = p.vehicle.yaw + Math.PI; // en selle : face à l'encolure
     let diff = Math.atan2(Math.sin(p.yaw - this.bodyYaw), Math.cos(p.yaw - this.bodyYaw));
     const limit = 0.9;
     if (Math.abs(diff) > limit) { this.bodyYaw += diff - Math.sign(diff) * limit; diff = Math.sign(diff) * limit; }
@@ -482,6 +483,7 @@ export class PlayerView {
       aim: Math.max(this.pose.aim, this.pose.loaded), bowString: this.bowDrawing ? this.draw : 0,
       bowRelease: releaseFollow(this.releaseT) * this.releasePower,
       load: this.pose.load * (1 + Math.sin(time * 30) * 0.04), block: this.pose.block,
+      ride: p.vehicle?.saddled ? 1 : 0,
     });
     const k = 0.22 + 0.9 * this.light;
     this.model.material.color.setScalar(k);
