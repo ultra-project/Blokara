@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # tickFurnace()
 
 ## Connections
-- [[dot-tick()_35]] - `calls` [EXTRACTED]
+- [[dot-tick()_14]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

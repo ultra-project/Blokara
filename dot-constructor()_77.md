@@ -1,17 +1,17 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "PlayerView.js"
-location: "L181"
+community: "chestAnimations.js"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/chestAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

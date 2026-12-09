@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "Player.js"
-location: "L143"
+community: "ParticlePool"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/ParticlePool
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

@@ -12,7 +12,7 @@ tags:
 # maxStack()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [EXTRACTED]
+- [[dot-add()_6]] - `calls` [EXTRACTED]
 - [[dot-addToArray()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-clickCreative()]] - `calls` [EXTRACTED]
@@ -20,7 +20,7 @@ tags:
 - [[dot-clickSlot()]] - `calls` [EXTRACTED]
 - [[dot-clickStation()]] - `calls` [EXTRACTED]
 - [[dot-onCreativeKey()]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Inventory.js]] - `imports` [EXTRACTED]
@@ -30,8 +30,8 @@ tags:
 - [[canMergeStacks()]] - `calls` [EXTRACTED]
 - [[commands.js]] - `imports` [EXTRACTED]
 - [[fullness()]] - `calls` [EXTRACTED]
-- [[insertInto()_1]] - `calls` [EXTRACTED]
 - [[insertInto()]] - `calls` [EXTRACTED]
+- [[insertInto()_1]] - `calls` [EXTRACTED]
 - [[insertOne()]] - `calls` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
 - [[mergeStacks()]] - `calls` [EXTRACTED]

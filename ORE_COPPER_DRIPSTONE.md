@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "constants.js"
+community: "TerrainGenerator.js"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/TerrainGeneratorjs
 ---
 
 # ORE_COPPER_DRIPSTONE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TerrainGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

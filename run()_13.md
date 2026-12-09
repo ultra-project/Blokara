@@ -1,18 +1,18 @@
 ---
 source_file: "tests/weather.test.js"
 type: "code"
-community: "WeatherState"
+community: "weather.test.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/weathertestjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_46]] - `calls` [INFERRED]
+- [[dot-update()_37]] - `calls` [INFERRED]
 - [[weather.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/weathertestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "crafting.js"
+community: "EntityManager.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/EntityManagerjs
 ---
 
 # BRIGHT
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

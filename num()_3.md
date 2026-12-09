@@ -1,18 +1,17 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/creatures-lot6e.test.js"
 type: "code"
-community: "withState"
-location: "L48"
+community: "creatures-lot6e.test.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/creatures-lot6etestjs
 ---
 
 # num()
 
 ## Connections
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
-- [[withState()]] - `calls` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs

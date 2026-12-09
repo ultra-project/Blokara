@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "particles.js"
-location: "L63"
+community: "keybinds.js"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/keybindsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[dot-refresh()]] - `calls` [EXTRACTED]
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

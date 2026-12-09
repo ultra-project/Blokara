@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/tridentModel.js"
 type: "code"
-community: "buildHeldItem"
+community: "tridentModel.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/tridentModeljs
 ---
 
 # LEATHER_L
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

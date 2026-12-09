@@ -1,22 +1,20 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "t"
-location: "L100"
+community: "explosifs.test.js"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/explosifstestjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-open()_10]] - `calls` [EXTRACTED]
-- [[dot-trade()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[iconURL()]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[fuseLook()]] - `calls` [EXTRACTED]
+- [[ledOn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

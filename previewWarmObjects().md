@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "ItemPreview.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/ItemPreviewjs
 ---
 
 # previewWarmObjects()
 
 ## Connections
-- [[dot-prepare()]] - `calls` [EXTRACTED]
 - [[dot-prepare()_1]] - `calls` [EXTRACTED]
+- [[dot-prepare()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `contains` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[applyArmor()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[sceneWarmObjects()]] - `calls` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

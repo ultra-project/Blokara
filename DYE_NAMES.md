@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "stations.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/stationsjs
 ---
 
 # DYE_NAMES
@@ -15,4 +15,4 @@ tags:
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[bannerPatterns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

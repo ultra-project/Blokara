@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L100"
+community: "ai-inventees.js"
+location: "L725"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/ai-inventeesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[HoverGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

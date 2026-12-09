@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "getItem"
-location: "L43"
+community: "workbenchAnimations.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/workbenchAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[stackExtra()]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

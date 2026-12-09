@@ -1,18 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "merveilles.js"
-location: "L890"
+community: "ai-inventees.js"
+location: "L726"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/ai-inventeesjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[dot-far()_1]] - `calls` [EXTRACTED]
-- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[HoverGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

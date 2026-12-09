@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/EliseCity.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "EliseGenerator.js"
-location: "L142"
+community: "introWater.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGeneratorjs
+  - community/introWaterjs
 ---
 
 # GLASS
 
 ## Connections
-- [[EliseCity.js]] - `contains` [EXTRACTED]
+- [[introWater.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

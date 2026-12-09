@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-applyLight()]] - `calls` [EXTRACTED]
 - [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
-- [[dot-render()]] - `calls` [EXTRACTED]
+- [[dot-render()_2]] - `calls` [EXTRACTED]
 - [[ItemEntity]] - `method` [EXTRACTED]
 - [[addGlint()]] - `calls` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]

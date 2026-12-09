@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Inventory"
+community: ".damage"
 location: "L1123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/damage
 ---
 
 # .damage()
@@ -15,18 +15,18 @@ tags:
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
 - [[dot-changed()]] - `calls` [INFERRED]
 - [[dot-damage()]] - `calls` [INFERRED]
-- [[dot-die()]] - `calls` [EXTRACTED]
-- [[dot-get()_6]] - `calls` [INFERRED]
+- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_7]] - `calls` [INFERRED]
 - [[dot-onHurt()]] - `calls` [EXTRACTED]
-- [[dot-set()_6]] - `calls` [INFERRED]
+- [[dot-set()_10]] - `calls` [INFERRED]
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
 - [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[armorEnchantReduction()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[ignoresWear()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 - [[reduceDamage()]] - `calls` [EXTRACTED]
 - [[shieldBlocks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/damage

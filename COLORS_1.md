@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/bowModel.js"
 type: "code"
-community: "PlayerView.js"
+community: "bowModel.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/bowModeljs
 ---
 
 # COLORS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[bowModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/bowModeljs

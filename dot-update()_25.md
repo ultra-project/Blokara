@@ -1,22 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "EntityManager"
-location: "L173"
+community: "workbenchAnimations.js"
+location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/workbenchAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-render()_6]] - `calls` [INFERRED]
-- [[dot-tick()_51]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "Player.js"
-location: "L143"
+community: "Player"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/Player
 ---
 
 # .restore()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-restore()_2]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/Player

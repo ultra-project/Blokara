@@ -15,9 +15,9 @@ tags:
 - [[dot-hide()]] - `calls` [EXTRACTED]
 - [[dot-init()]] - `calls` [EXTRACTED]
 - [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-place()]] - `calls` [EXTRACTED]
+- [[dot-place()_1]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[ItemPreview]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ItemPreview

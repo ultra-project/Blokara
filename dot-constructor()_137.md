@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/world/light.js"
 type: "code"
-community: "blockTextures.js"
-location: "L9"
+community: "LightEngine"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[LightEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/LightEngine

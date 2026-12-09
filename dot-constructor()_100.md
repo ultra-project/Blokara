@@ -1,17 +1,22 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "obtention.test.js"
-location: "L62"
+community: "audio.test.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-applyVolume()]] - `calls` [EXTRACTED]
+- [[dot-onChange()_2]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "Player.js"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/Playerjs
 ---
 
 # blockDef()
@@ -15,4 +15,4 @@ tags:
 - [[categories.js]] - `contains` [EXTRACTED]
 - [[itemCategory()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/Playerjs

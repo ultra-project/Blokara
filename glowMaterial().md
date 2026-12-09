@@ -12,7 +12,7 @@ tags:
 # glowMaterial()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
 - [[dot-warmObjects()_3]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
 

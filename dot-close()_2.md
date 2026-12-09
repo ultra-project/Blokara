@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "SignEditor"
-location: "L46"
+community: "NameTagEditor"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SignEditor
+  - community/NameTagEditor
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_57]] - `calls` [EXTRACTED]
+- [[dot-constructor()_67]] - `calls` [EXTRACTED]
 - [[dot-onClose()_2]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SignEditor
+#graphify/code #graphify/EXTRACTED #community/NameTagEditor

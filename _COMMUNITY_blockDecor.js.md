@@ -9,10 +9,10 @@ members: 17
 
 ## Members
 - [[dot-build()]] - code - src/render/blockDecor.js
-- [[dot-constructor()_37]] - code - src/render/blockDecor.js
-- [[dot-dispose()]] - code - src/render/blockDecor.js
+- [[dot-constructor()_20]] - code - src/render/blockDecor.js
+- [[dot-dispose()_1]] - code - src/render/blockDecor.js
 - [[dot-lightAt()]] - code - src/render/blockDecor.js
-- [[dot-update()_2]] - code - src/render/blockDecor.js
+- [[dot-update()_5]] - code - src/render/blockDecor.js
 - [[BlockDecor]] - code - src/render/blockDecor.js
 - [[DECOR_MODELS]] - code - src/render/blockDecor.js
 - [[MOTIFS]] - code - src/render/blockDecor.js
@@ -21,7 +21,7 @@ members: 17
 - [[frontOf()]] - code - src/render/blockDecor.js
 - [[paintingCanvas()]] - code - src/render/blockDecor.js
 - [[plane()]] - code - src/render/blockDecor.js
-- [[rng()]] - code - src/render/blockDecor.js
+- [[rng()_1]] - code - src/render/blockDecor.js
 - [[signCanvas()]] - code - src/render/blockDecor.js
 - [[texCache]] - code - src/render/blockDecor.js
 - [[texture()]] - code - src/render/blockDecor.js
@@ -35,10 +35,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 1 edge to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_patternIcons.js]]
 - 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes

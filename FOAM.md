@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "introWater.js"
-location: "L79"
+community: "WeaponFX"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/WeaponFX
 ---
 
 # FOAM
 
 ## Connections
-- [[introWater.js]] - `contains` [EXTRACTED]
+- [[weaponFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

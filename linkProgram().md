@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "ItemPreview.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/ItemPreviewjs
 ---
 
 # linkProgram()
 
 ## Connections
-- [[ready()_1]] - `calls` [EXTRACTED]
+- [[ready()]] - `calls` [EXTRACTED]
 - [[shaderGuard.js]] - `contains` [EXTRACTED]
 - [[warmUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

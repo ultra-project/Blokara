@@ -1,18 +1,21 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L509"
+community: "ramp"
+location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/ramp
 ---
 
 # mushroom()
 
 ## Connections
-- [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[fbm()]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
+- [[ramp()]] - `calls` [EXTRACTED]
+- [[seeds()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/ramp

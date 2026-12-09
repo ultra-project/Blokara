@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "merveilles.js"
-location: "L606"
+community: "Stats"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/Stats
 ---
 
 # .constructor()
 
 ## Connections
-- [[FlyGoal]] - `method` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/Stats

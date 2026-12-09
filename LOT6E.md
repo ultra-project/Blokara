@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6e.test.js"
 type: "code"
-community: "three"
+community: "creatures-lot6e.test.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/creatures-lot6etestjs
 ---
 
 # LOT6E
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs

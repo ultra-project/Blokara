@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "merveilles.js"
-location: "L647"
+community: "Stats"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/Stats
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_3]] - `calls` [EXTRACTED]
-- [[FlyGoal]] - `method` [EXTRACTED]
+- [[dot-save()_2]] - `calls` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/Stats

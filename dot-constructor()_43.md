@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "BannerCloth"
-location: "L31"
+community: "Tile"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/Tile
 ---
 
 # .constructor()
 
 ## Connections
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/Tile

@@ -1,19 +1,23 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "WeatherState"
-location: "L167"
+community: "Vehicle"
+location: "L1895"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/Vehicle
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_8]] - `calls` [INFERRED]
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[clamp01()_8]] - `calls` [EXTRACTED]
+- [[dot-clear()_10]] - `calls` [EXTRACTED]
+- [[dot-spawnItem()]] - `calls` [EXTRACTED]
+- [[dot-spawnMob()]] - `calls` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[setAbsorbed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/Vehicle

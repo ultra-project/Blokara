@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L50"
+community: "survie.test.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/survietestjs
 ---
 
 # .spawn()
 
 ## Connections
-- [[Effects]] - `method` [EXTRACTED]
-- [[texture()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[initSurvival()]] - `calls` [INFERRED]
+- [[splitXp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

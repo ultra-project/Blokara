@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "MobArmorFX"
-location: "L21"
+community: "ItemEntity"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MobArmorFX
+  - community/ItemEntity
 ---
 
 # .constructor()
 
 ## Connections
-- [[MobArmorFX]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MobArmorFX
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

@@ -12,9 +12,9 @@ tags:
 # .updateDebris()
 
 ## Connections
-- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[dot-update()_22]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[mix()_3]] - `calls` [EXTRACTED]
+- [[rnd()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

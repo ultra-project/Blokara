@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "dynamite.test.js"
+community: "explosionFX.js"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/explosionFXjs
 ---
 
 # .fuseSparks()
@@ -15,4 +15,4 @@ tags:
 - [[dot-fuseSparks()_1]] - `calls` [INFERRED]
 - [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

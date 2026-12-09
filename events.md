@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "behaviors.js"
+community: "events.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/eventsjs
 ---
 
 # events
@@ -39,6 +39,7 @@ tags:
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
 - [[blocs.js]] - `imports` [EXTRACTED]
+- [[cartes.js]] - `imports` [EXTRACTED]
 - [[commerce.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
@@ -94,4 +95,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

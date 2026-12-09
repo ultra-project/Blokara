@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Blast.js"
+community: "BlockReader"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/BlockReader
 ---
 
 # .liquid()
 
 ## Connections
-- [[dot-get()_3]] - `calls` [EXTRACTED]
+- [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

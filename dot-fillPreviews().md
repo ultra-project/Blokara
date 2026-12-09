@@ -2,7 +2,7 @@
 source_file: "src/ui/WorldMap.js"
 type: "code"
 community: "minimap.test.js"
-location: "L141"
+location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-prunePreviews()]] - `calls` [EXTRACTED]
-- [[dot-update()_28]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 - [[canPreview()]] - `calls` [EXTRACTED]
 - [[chunkKey()]] - `calls` [EXTRACTED]

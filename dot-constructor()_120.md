@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "EliseGenerator"
-location: "L217"
+community: "Mob.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/Mobjs

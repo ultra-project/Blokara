@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/entity/spawning.js"
 type: "code"
-community: "obtention.test.js"
-location: "L20"
+community: "EntityManager.js"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/EntityManagerjs
 ---
 
 # FISH
 
 ## Connections
-- [[fishing.js]] - `contains` [EXTRACTED]
-- [[obtention.test.js]] - `imports` [EXTRACTED]
+- [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

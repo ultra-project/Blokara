@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-hands()]] - `calls` [EXTRACTED]
-- [[dot-tick()_46]] - `calls` [EXTRACTED]
+- [[dot-tick()_45]] - `calls` [EXTRACTED]
 - [[CopperGolemGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

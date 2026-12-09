@@ -29,6 +29,7 @@ tags:
 - [[quarries.js]] - `imports_from` [EXTRACTED]
 - [[regionSeed()]] - `contains` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
+- [[tresor.js]] - `imports_from` [EXTRACTED]
 - [[underground.js]] - `imports_from` [EXTRACTED]
 - [[village.js]] - `imports_from` [EXTRACTED]
 

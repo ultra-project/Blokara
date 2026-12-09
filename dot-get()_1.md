@@ -1,18 +1,28 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Player.js"
-location: "L73"
+community: "BlockReader"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/BlockReader
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-_load()]] - `calls` [EXTRACTED]
+- [[dot-after()]] - `calls` [INFERRED]
+- [[dot-columnSky()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_5]] - `calls` [INFERRED]
+- [[dot-fallbackSkyLight()]] - `calls` [EXTRACTED]
+- [[dot-grassEaten()]] - `calls` [INFERRED]
+- [[dot-liquid()]] - `calls` [EXTRACTED]
+- [[dot-populateVillage()]] - `calls` [INFERRED]
+- [[dot-solid()]] - `calls` [EXTRACTED]
+- [[dot-top()]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
+- [[assertValidPath()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

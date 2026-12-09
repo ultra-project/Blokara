@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "blockReader.js"
-location: "L121"
+community: "keybinds.js"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/keybindsjs
 ---
 
 # .render()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_124]] - `calls` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-start()_33]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

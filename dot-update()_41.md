@@ -1,23 +1,18 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L112"
+community: "survie.test.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/survietestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-monsterNear()]] - `calls` [EXTRACTED]
-- [[dot-say()]] - `calls` [EXTRACTED]
-- [[dot-wake()]] - `calls` [EXTRACTED]
-- [[SleepController]] - `method` [EXTRACTED]
-- [[canSleepAt()]] - `calls` [EXTRACTED]
-- [[dayTicks()]] - `calls` [EXTRACTED]
-- [[nextMorning()]] - `calls` [EXTRACTED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

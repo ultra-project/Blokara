@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/spawnEggs.js"
 type: "code"
-community: "three"
+community: "creatures-lot6e.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/creatures-lot6etestjs
 ---
 
 # spawnEggs.js
@@ -29,4 +29,4 @@ tags:
 - [[spawnEggItems()]] - `contains` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs

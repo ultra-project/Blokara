@@ -9,7 +9,7 @@ members: 22
 
 ## Members
 - [[dot-clear()_12]] - code - src/render/blockAnimations.js
-- [[dot-constructor()_139]] - code - src/render/blockAnimations.js
+- [[dot-constructor()_142]] - code - src/render/blockAnimations.js
 - [[dot-count()_9]] - code - src/render/blockAnimations.js
 - [[dot-dropMesh()]] - code - src/render/blockAnimations.js
 - [[dot-finishPop()]] - code - src/render/blockAnimations.js
@@ -24,7 +24,7 @@ members: 22
 - [[dot-onSettle()]] - code - src/render/blockAnimations.js
 - [[dot-place()_4]] - code - src/render/blockAnimations.js
 - [[dot-pushPop()]] - code - src/render/blockAnimations.js
-- [[dot-update()_44]] - code - src/render/blockAnimations.js
+- [[dot-update()_46]] - code - src/render/blockAnimations.js
 - [[dot-updateFalling()]] - code - src/render/blockAnimations.js
 - [[dot-updatePops()]] - code - src/render/blockAnimations.js
 - [[BlockAnimations]] - code - src/render/blockAnimations.js
@@ -41,11 +41,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_blockAnimations.test.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_stationAnimations.js]]
 
 ## Top bridge nodes
 - [[BlockAnimations]] - degree 23, connects to 2 communities
 - [[animatable()]] - degree 6, connects to 2 communities
 - [[dot-updatePops()]] - degree 7, connects to 1 community
 - [[dot-place()_4]] - degree 4, connects to 1 community
-- [[dot-update()_44]] - degree 4, connects to 1 community
+- [[dot-update()_46]] - degree 4, connects to 1 community

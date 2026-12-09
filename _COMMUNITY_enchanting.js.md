@@ -30,7 +30,7 @@ members: 25
 - [[isEnchantable()]] - code - src/gameplay/enchanting.js
 - [[offerCosts()]] - code - src/gameplay/enchanting.js
 - [[offerRunes()]] - code - src/ui/enchantFX.js
-- [[rng()_4]] - code - src/ui/enchantFX.js
+- [[rng()_6]] - code - src/ui/enchantFX.js
 - [[rollEnchants()]] - code - src/gameplay/enchanting.js
 - [[runeSheetURL()]] - code - src/ui/enchantFX.js
 
@@ -42,24 +42,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 14 edges to [[_COMMUNITY_survie.test.js]]
 - 12 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 10 edges to [[_COMMUNITY_Player.js]]
-- 8 edges to [[_COMMUNITY_getItem]]
 - 6 edges to [[_COMMUNITY_InventoryScreen]]
-- 5 edges to [[_COMMUNITY_obtention.test.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
-- 2 edges to [[_COMMUNITY_treeFall.js]]
-- 2 edges to [[_COMMUNITY_trident.js]]
-- 2 edges to [[_COMMUNITY_trident-masse.test.js]]
-- 1 edge to [[_COMMUNITY_Inventory]]
+- 5 edges to [[_COMMUNITY_stations.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_structuresindex.js]]
+- 3 edges to [[_COMMUNITY_trident.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_abattage.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_dot-damage]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_elytres.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_citadelle.js]]
 
 ## Top bridge nodes
 - [[enchanting.js]] - degree 42, connects to 13 communities
-- [[applyBook()]] - degree 10, connects to 4 communities
+- [[applyBook()]] - degree 10, connects to 3 communities
 - [[enchantOffers()]] - degree 9, connects to 3 communities
-- [[describeEnchants()]] - degree 6, connects to 3 communities
 - [[applicableEnchants()]] - degree 6, connects to 2 communities
+- [[bookCost()]] - degree 6, connects to 2 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "constants.js"
-location: "L15"
+community: "tridentModel.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/tridentModeljs
 ---
 
 # cache
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

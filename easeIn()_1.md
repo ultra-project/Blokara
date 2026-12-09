@@ -12,7 +12,7 @@ tags:
 # easeIn()
 
 ## Connections
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
 - [[dot-updateShards()]] - `calls` [EXTRACTED]
 - [[beaconBeams.js]] - `contains` [EXTRACTED]
 

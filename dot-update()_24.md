@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "StationAnimations"
-location: "L1337"
+community: "minimap.test.js"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/minimaptestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-drawBase()]] - `calls` [EXTRACTED]
+- [[dot-drawTarget()]] - `calls` [EXTRACTED]
+- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
+- [[dot-resize()_1]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[screenToWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

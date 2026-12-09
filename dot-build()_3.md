@@ -1,25 +1,26 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "Keybinds"
-location: "L175"
+community: "stationAnimations.js"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/stationAnimationsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_72]] - `calls` [EXTRACTED]
-- [[dot-keysHtml()]] - `calls` [EXTRACTED]
-- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-open()_4]] - `calls` [EXTRACTED]
-- [[dot-slider()]] - `calls` [EXTRACTED]
-- [[dot-toggle()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
-- [[escapeHtml()]] - `calls` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[geometryFrom()]] - `calls` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[haloMaterial()]] - `calls` [EXTRACTED]
+- [[hotMaterial()]] - `calls` [EXTRACTED]
+- [[meshOne()]] - `calls` [EXTRACTED]
+- [[splitStation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

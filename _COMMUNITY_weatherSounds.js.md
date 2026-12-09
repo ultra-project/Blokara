@@ -9,14 +9,14 @@ members: 10
 
 ## Members
 - [[dot-build()_2]] - code - src/audio/weatherSounds.js
-- [[dot-constructor()_47]] - code - src/audio/weatherSounds.js
+- [[dot-constructor()_45]] - code - src/audio/weatherSounds.js
 - [[dot-thunder()]] - code - src/audio/weatherSounds.js
-- [[dot-update()_9]] - code - src/audio/weatherSounds.js
+- [[dot-update()_11]] - code - src/audio/weatherSounds.js
 - [[WeatherAudio]] - code - src/audio/weatherSounds.js
 - [[noiseBuffer()]] - code - src/audio/synth.js
 - [[patterBuffer()]] - code - src/audio/weatherSounds.js
 - [[shared()]] - code - src/audio/synth.js
-- [[smooth()_2]] - code - src/audio/weatherSounds.js
+- [[smooth()]] - code - src/audio/weatherSounds.js
 - [[weatherSounds.js]] - code - src/audio/weatherSounds.js
 
 ## Live Query (requires Dataview plugin)
@@ -30,7 +30,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_synth.js]]
 - 6 edges to [[_COMMUNITY_rand]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_Weather.js]]
+- 2 edges to [[_COMMUNITY_weather.test.js]]
 - 1 edge to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes

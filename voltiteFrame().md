@@ -12,10 +12,10 @@ tags:
 # voltiteFrame()
 
 ## Connections
-- [[def()_2]] - `calls` [EXTRACTED]
-- [[frame()_2]] - `calls` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[posKey()]] - `calls` [EXTRACTED]
+- [[posKey()_1]] - `calls` [EXTRACTED]
 - [[pressPlate()]] - `calls` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]

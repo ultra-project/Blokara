@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ParticlePool"
-location: "L31"
+community: "FollowPartnerGoal"
+location: "L885"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticlePool
+  - community/FollowPartnerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[FollowPartnerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticlePool
+#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal

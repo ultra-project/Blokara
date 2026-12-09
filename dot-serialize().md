@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Experience"
-location: "L71"
+community: "gameplay/vegetation.js"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/gameplay/vegetationjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/gameplay/vegetationjs

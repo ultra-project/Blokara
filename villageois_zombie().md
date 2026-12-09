@@ -12,11 +12,11 @@ tags:
 # villageois_zombie()
 
 ## Connections
-- [[mix()]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()_2]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
 - [[retintAll()]] - `calls` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
 - [[villageois()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 

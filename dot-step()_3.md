@@ -1,18 +1,31 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "Vehicle.js"
-location: "L81"
+community: "StationAnimations"
+location: "L1078"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/StationAnimations
 ---
 
 # .step()
 
 ## Connections
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-stepAlembic()]] - `calls` [EXTRACTED]
+- [[dot-stepAnvil()]] - `calls` [EXTRACTED]
+- [[dot-stepBell()]] - `calls` [EXTRACTED]
+- [[dot-stepCartography()]] - `calls` [EXTRACTED]
+- [[dot-stepFletching()]] - `calls` [EXTRACTED]
+- [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
+- [[dot-stepLoom()]] - `calls` [EXTRACTED]
+- [[dot-stepShatter()]] - `calls` [EXTRACTED]
+- [[dot-stepSmithing()]] - `calls` [EXTRACTED]
+- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
+- [[dot-stepToss()]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

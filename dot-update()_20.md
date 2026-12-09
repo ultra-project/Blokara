@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "enchantTable.js"
-location: "L580"
+community: "explosionFX.js"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/explosionFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-stepScan()]] - `calls` [EXTRACTED]
-- [[dot-syncRigs()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

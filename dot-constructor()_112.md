@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "hash2D"
-location: "L68"
+community: "events.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/eventsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherGenerator]] - `method` [EXTRACTED]
-- [[NetherStructures]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,19 +1,20 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "surroundings.js"
-location: "L163"
+community: "blockDecor.js"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/blockDecorjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-dispose()_1]] - `calls` [EXTRACTED]
+- [[dot-lightAt()]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

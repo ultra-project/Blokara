@@ -12,7 +12,7 @@ tags:
 # haloTexture()
 
 ## Connections
-- [[haloMaterial()_1]] - `calls` [EXTRACTED]
+- [[haloMaterial()]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

@@ -1,14 +1,14 @@
 ---
 type: community
-members: 131
+members: 135
 ---
 
 # synth.js
 
-**Members:** 131 nodes
+**Members:** 135 nodes
 
 ## Members
-- [[ACTIONS_1]] - code - src/audio/synth.js
+- [[ACTIONS]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
@@ -49,8 +49,10 @@ members: 131
 - [[dashSound()]] - code - src/audio/synth.js
 - [[deathSound()]] - code - src/audio/synth.js
 - [[demonGrowlSound()]] - code - src/audio/synth.js
+- [[demonRoarSound()]] - code - src/audio/synth.js
 - [[disenchantSound()]] - code - src/audio/synth.js
 - [[eatSound()]] - code - src/audio/synth.js
+- [[echo()]] - code - src/audio/synth.js
 - [[elytraSound()]] - code - src/audio/synth.js
 - [[emergeSound()]] - code - src/audio/synth.js
 - [[enchantSound()]] - code - src/audio/synth.js
@@ -65,6 +67,7 @@ members: 131
 - [[forgeHitSound()]] - code - src/audio/synth.js
 - [[forgeQuenchSound()]] - code - src/audio/synth.js
 - [[fuseSound()]] - code - src/audio/synth.js
+- [[gavelSlamSound()]] - code - src/audio/synth.js
 - [[glassSound()]] - code - src/audio/synth.js
 - [[golemBuildSound()]] - code - src/audio/synth.js
 - [[golemClankSound()]] - code - src/audio/synth.js
@@ -94,6 +97,7 @@ members: 131
 - [[poleGrabSound()]] - code - src/audio/synth.js
 - [[poleLandSound()]] - code - src/audio/synth.js
 - [[poleRubSound()]] - code - src/audio/synth.js
+- [[portalBlastSound()]] - code - src/audio/synth.js
 - [[portalDroneSound()]] - code - src/audio/synth.js
 - [[portalOpenSound()]] - code - src/audio/synth.js
 - [[puffSound()]] - code - src/audio/synth.js
@@ -148,16 +152,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 161 edges to [[_COMMUNITY_rand]]
+- 164 edges to [[_COMMUNITY_rand]]
 - 25 edges to [[_COMMUNITY_audio.test.js]]
-- 15 edges to [[_COMMUNITY_demonRoarSound]]
-- 10 edges to [[_COMMUNITY_portalOpening.js]]
+- 16 edges to [[_COMMUNITY_portalOpening.js]]
 - 7 edges to [[_COMMUNITY_weatherSounds.js]]
 - 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 158, connects to 6 communities
-- [[noise()]] - degree 120, connects to 4 communities
-- [[envAD()]] - degree 109, connects to 4 communities
-- [[sweepOsc()]] - degree 104, connects to 4 communities
-- [[envASR()]] - degree 65, connects to 3 communities
+- [[synth.js]] - degree 158, connects to 5 communities
+- [[noise()]] - degree 120, connects to 3 communities
+- [[envAD()]] - degree 109, connects to 3 communities
+- [[sweepOsc()]] - degree 104, connects to 3 communities
+- [[sounds.js]] - degree 131, connects to 2 communities

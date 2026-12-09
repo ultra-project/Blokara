@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "StationAnimations"
-location: "L329"
+community: "explosionFX.js"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

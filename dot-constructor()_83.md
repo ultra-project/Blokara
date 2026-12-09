@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L375"
+community: "AchievementsView.js"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/AchievementsViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[dot-add()_1]] - `calls` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
+- [[blockKey()]] - `calls` [EXTRACTED]
+- [[isHostile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

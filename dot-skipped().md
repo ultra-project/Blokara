@@ -12,7 +12,7 @@ tags:
 # .skipped()
 
 ## Connections
-- [[dot-plan()]] - `calls` [EXTRACTED]
+- [[dot-plan()_2]] - `calls` [EXTRACTED]
 - [[CopperGolemGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

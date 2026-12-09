@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[blocs.js]] - `imports` [EXTRACTED]
+- [[cartes.js]] - `imports` [EXTRACTED]
 - [[elise.js]] - `imports` [EXTRACTED]
 - [[farming.js]] - `imports` [EXTRACTED]
 - [[fishing.js]] - `imports` [EXTRACTED]

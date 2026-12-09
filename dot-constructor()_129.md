@@ -1,17 +1,17 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L29"
+community: "survie.test.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

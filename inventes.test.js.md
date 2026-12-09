@@ -1,12 +1,12 @@
 ---
 source_file: "tests/inventes.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # inventes.test.js
@@ -26,9 +26,9 @@ tags:
 - [[blocs.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[g()_2]] - `contains` [EXTRACTED]
+- [[g()_3]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[memoryWorld()_2]] - `contains` [EXTRACTED]
 - [[phareActive()]] - `imports` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

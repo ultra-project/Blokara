@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/mobArmorModel.js"
 type: "code"
-community: "mobArmorModel.js"
+community: "harness.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobArmorModeljs
+  - community/harnessjs
 ---
 
 # mobArmorModel.js
@@ -19,7 +19,7 @@ tags:
 - [[WOLF_PIECES]] - `contains` [EXTRACTED]
 - [[bardes.test.js]] - `dynamic_import` [EXTRACTED]
 - [[buildPieces()]] - `contains` [EXTRACTED]
-- [[clamp()_2]] - `contains` [EXTRACTED]
+- [[clamp()]] - `contains` [EXTRACTED]
 - [[crackedScale()]] - `contains` [EXTRACTED]
 - [[disposeArmor()]] - `contains` [EXTRACTED]
 - [[disposePieces()]] - `contains` [EXTRACTED]
@@ -30,9 +30,9 @@ tags:
 - [[materials_1]] - `contains` [EXTRACTED]
 - [[plate()]] - `contains` [EXTRACTED]
 - [[scale()]] - `contains` [EXTRACTED]
-- [[settle()_2]] - `contains` [EXTRACTED]
+- [[settle()_1]] - `contains` [EXTRACTED]
 - [[syncArmor()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tile()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobArmorModeljs
+#graphify/code #graphify/EXTRACTED #community/harnessjs

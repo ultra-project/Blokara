@@ -1,20 +1,20 @@
 ---
-source_file: "tests/explosifs.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L47"
+community: "explosifs.test.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/explosifstestjs
 ---
 
 # setup()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_4]] - `calls` [EXTRACTED]
-- [[seeded()_4]] - `calls` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[makeWorld()_17]] - `calls` [EXTRACTED]
+- [[seeded()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

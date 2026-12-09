@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "heldItem.js"
+community: "stationAnimations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/stationAnimationsjs
 ---
 
 # heldItem.js
@@ -39,7 +39,7 @@ tags:
 - [[faceTextures]] - `contains` [EXTRACTED]
 - [[flatGeometry()]] - `contains` [EXTRACTED]
 - [[flatGeos]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[getTerrainMaterial()]] - `contains` [EXTRACTED]
 - [[iconBoxes()]] - `imports` [EXTRACTED]
 - [[iconCanvas()]] - `imports` [EXTRACTED]
@@ -60,4 +60,4 @@ tags:
 - [[tridentModel.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

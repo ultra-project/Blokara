@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[behaviors.js]] - `contains` [EXTRACTED]

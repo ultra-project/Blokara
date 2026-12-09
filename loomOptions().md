@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "getItem"
+community: "stations.js"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/stationsjs
 ---
 
 # loomOptions()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[bannerDye()]] - `calls` [EXTRACTED]
 - [[dyeOf()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/stationsjs

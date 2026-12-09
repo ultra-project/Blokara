@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "behaviors.js"
-location: "L85"
+community: "merveilles.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/merveillesjs
 ---
 
 # consume()
 
 ## Connections
-- [[mobilier.js]] - `contains` [EXTRACTED]
-- [[showcase()]] - `calls` [EXTRACTED]
+- [[creative()_1]] - `calls` [EXTRACTED]
+- [[merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

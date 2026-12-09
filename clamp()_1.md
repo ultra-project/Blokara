@@ -1,21 +1,19 @@
 ---
-source_file: "src/items/flowerSprites.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "flowerSprites.js"
-location: "L6"
+community: "Vehicle"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/flowerSpritesjs
+  - community/Vehicle
 ---
 
 # clamp()
 
 ## Connections
-- [[dome()]] - `calls` [EXTRACTED]
-- [[flowerSprites.js]] - `contains` [EXTRACTED]
-- [[mix()_6]] - `calls` [EXTRACTED]
-- [[petal()]] - `calls` [EXTRACTED]
-- [[sh()_1]] - `calls` [EXTRACTED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs
+#graphify/code #graphify/EXTRACTED #community/Vehicle

@@ -2,7 +2,7 @@
 source_file: "src/world/structures/index.js"
 type: "code"
 community: "structures/index.js"
-location: "L152"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -12,7 +12,7 @@ tags:
 # .updatePose()
 
 ## Connections
-- [[dot-update()_35]] - `calls` [EXTRACTED]
+- [[dot-update()_40]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[drawCurve()]] - `calls` [EXTRACTED]
 - [[ease()_1]] - `calls` [EXTRACTED]

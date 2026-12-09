@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "getItem"
+community: "bardes.js"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/bardesjs
 ---
 
 # absorbMobArmor()
@@ -18,4 +18,4 @@ tags:
 - [[bardes.js]] - `contains` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/bardesjs

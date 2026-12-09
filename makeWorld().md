@@ -1,17 +1,17 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "three"
-location: "L26"
+community: "EntityManager.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/EntityManagerjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

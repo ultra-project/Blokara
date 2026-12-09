@@ -1,24 +1,25 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "InventoryScreen"
-location: "L113"
+community: "blockIndex"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-fit()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-paintOver()]] - `calls` [EXTRACTED]
-- [[dot-placeBook()]] - `calls` [EXTRACTED]
-- [[dot-renderFooter()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[ItemPreview]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[Simulation]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
+- [[createGenerator()]] - `calls` [EXTRACTED]
+- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[createWaterMaterial()]] - `calls` [EXTRACTED]
+- [[getDimension()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BlockEntities.js]] - `dynamic_import` [EXTRACTED]
 - [[MOTIFS_1]] - `contains` [EXTRACTED]
-- [[addEventListener()_2]] - `contains` [EXTRACTED]
+- [[addEventListener()_3]] - `contains` [EXTRACTED]
 - [[armorModel.js]] - `dynamic_import` [EXTRACTED]
 - [[armorTrims.js]] - `dynamic_import` [EXTRACTED]
 - [[bannerCloth.js]] - `dynamic_import` [EXTRACTED]

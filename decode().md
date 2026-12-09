@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/rle.js"
 type: "code"
-community: "WorldStorage.js"
+community: "BLOCK_DEFS"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/BLOCK_DEFS
 ---
 
 # decode()
@@ -16,4 +16,4 @@ tags:
 - [[rleDecode()]] - `calls` [EXTRACTED]
 - [[rleDecode8()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

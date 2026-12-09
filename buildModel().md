@@ -1,24 +1,24 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "three"
+community: "creatures-lot6e.test.js"
 location: "L4789"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/creatures-lot6etestjs
 ---
 
 # buildModel()
 
 ## Connections
-- [[dot-attach()_2]] - `calls` [EXTRACTED]
-- [[dot-attach()_3]] - `calls` [EXTRACTED]
-- [[dot-attach()]] - `calls` [EXTRACTED]
 - [[dot-attach()_1]] - `calls` [EXTRACTED]
-- [[dot-constructor()_116]] - `calls` [EXTRACTED]
-- [[dot-constructor()_119]] - `calls` [EXTRACTED]
-- [[dot-prepare()_1]] - `calls` [EXTRACTED]
+- [[dot-attach()]] - `calls` [EXTRACTED]
+- [[dot-attach()_3]] - `calls` [EXTRACTED]
+- [[dot-attach()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_68]] - `calls` [EXTRACTED]
+- [[dot-constructor()_144]] - `calls` [EXTRACTED]
+- [[dot-prepare()]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs

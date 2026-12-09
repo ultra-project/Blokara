@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "Mob"
+community: "harness.js"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/harnessjs
 ---
 
 # buildSaddle()
 
 ## Connections
-- [[box()]] - `calls` [EXTRACTED]
+- [[box()_3]] - `calls` [EXTRACTED]
 - [[harness.js]] - `contains` [EXTRACTED]
 - [[syncGear()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/harnessjs

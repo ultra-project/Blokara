@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L154"
+community: "WaterMaterial.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/WaterMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[smooth()_2]] - `calls` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs

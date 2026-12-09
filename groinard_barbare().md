@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[groinard()]] - `calls` [EXTRACTED]
-- [[lum()]] - `calls` [EXTRACTED]
+- [[lum()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()_2]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
 - [[retintAll()]] - `calls` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/vnoise

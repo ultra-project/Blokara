@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "enchantTable.js"
-location: "L59"
+community: "items/icons.js"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/items/iconsjs
 ---
 
 # shade()
 
 ## Connections
-- [[coverTexture()]] - `calls` [EXTRACTED]
-- [[edgeTexture()]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[pageTexture()]] - `calls` [EXTRACTED]
+- [[drawChestIcon()]] - `calls` [EXTRACTED]
+- [[drawMask()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

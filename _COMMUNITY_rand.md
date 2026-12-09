@@ -9,12 +9,12 @@ members: 37
 
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()_7]] - code - src/audio/ambience.js
-- [[dot-constructor()_101]] - code - src/audio/ambience.js
-- [[dot-update()_30]] - code - src/audio/ambience.js
+- [[dot-build()_8]] - code - src/audio/ambience.js
+- [[dot-constructor()_107]] - code - src/audio/ambience.js
+- [[dot-update()_31]] - code - src/audio/ambience.js
 - [[Ambience]] - code - src/audio/ambience.js
 - [[BIG_FIRE]] - code - src/audio/ambience.js
-- [[RECIPES_1]] - code - src/audio/offline.js
+- [[RECIPES]] - code - src/audio/offline.js
 - [[ambience.js]] - code - src/audio/ambience.js
 - [[birdSong()]] - code - src/audio/ambience.js
 - [[blockSound()]] - code - src/audio/synth.js
@@ -33,13 +33,13 @@ members: 37
 - [[lavaSound()]] - code - src/audio/ambience.js
 - [[metamorphSound()]] - code - src/audio/synth.js
 - [[offline.js]] - code - src/audio/offline.js
-- [[pick()_3]] - code - src/audio/synth.js
+- [[pick()_2]] - code - src/audio/synth.js
 - [[pickupSound()]] - code - src/audio/synth.js
 - [[playerVoice()]] - code - src/audio/synth.js
 - [[portalFlameSound()]] - code - src/audio/synth.js
 - [[rand()_1]] - code - src/audio/synth.js
 - [[rumbleSound()]] - code - src/audio/ambience.js
-- [[smooth()_4]] - code - src/audio/ambience.js
+- [[smooth()_2]] - code - src/audio/ambience.js
 - [[spawnLaidSound()]] - code - src/audio/synth.js
 - [[splashSound()]] - code - src/audio/synth.js
 - [[swingSound()]] - code - src/audio/synth.js
@@ -54,17 +54,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 161 edges to [[_COMMUNITY_synth.js]]
-- 20 edges to [[_COMMUNITY_audio.test.js]]
+- 164 edges to [[_COMMUNITY_synth.js]]
+- 21 edges to [[_COMMUNITY_audio.test.js]]
 - 6 edges to [[_COMMUNITY_weatherSounds.js]]
-- 6 edges to [[_COMMUNITY_music.js]]
-- 3 edges to [[_COMMUNITY_demonRoarSound]]
+- 5 edges to [[_COMMUNITY_music.js]]
 - 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_constants.js]]
+- 2 edges to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes
-- [[offline.js]] - degree 45, connects to 4 communities
 - [[ambience.js]] - degree 25, connects to 4 communities
 - [[rand()_1]] - degree 90, connects to 3 communities
+- [[offline.js]] - degree 45, connects to 3 communities
 - [[filter()]] - degree 13, connects to 3 communities
 - [[portalFlameSound()]] - degree 7, connects to 2 communities

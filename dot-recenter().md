@@ -2,7 +2,7 @@
 source_file: "src/ui/WorldMap.js"
 type: "code"
 community: "minimap.test.js"
-location: "L123"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-constructor()_98]] - `calls` [EXTRACTED]
-- [[dot-open()_7]] - `calls` [EXTRACTED]
+- [[dot-open()_6]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/minimaptestjs

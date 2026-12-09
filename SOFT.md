@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/world/features/trees.js"
 type: "code"
-community: "constants.js"
-location: "L194"
+community: "trees.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/treesjs
 ---
 
 # SOFT
 
 ## Connections
-- [[water.js]] - `contains` [EXTRACTED]
+- [[saplings.js]] - `imports` [EXTRACTED]
+- [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "items/icons.js"
+community: "drawStationIcon"
 location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/drawStationIcon
 ---
 
 # boxStyleColor()
@@ -19,4 +19,4 @@ tags:
 - [[pushModel()]] - `calls` [EXTRACTED]
 - [[pushStyledBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/drawStationIcon

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "creatures-lot6e.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/creatures-lot6etestjs
 ---
 
 # Inventory.js
@@ -20,7 +20,7 @@ tags:
 - [[creatures-lot6d.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6e.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[mannequin.test.js]] - `imports_from` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[throwables.test.js]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs

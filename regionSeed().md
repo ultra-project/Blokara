@@ -25,11 +25,13 @@ tags:
 - [[planRuines()]] - `calls` [EXTRACTED]
 - [[planShaft()]] - `calls` [EXTRACTED]
 - [[planTemple()]] - `calls` [EXTRACTED]
+- [[planTreasure()]] - `calls` [EXTRACTED]
 - [[planVillage()]] - `calls` [EXTRACTED]
 - [[pyramid.js]] - `imports` [EXTRACTED]
 - [[quarries.js]] - `imports` [EXTRACTED]
 - [[ruines.js]] - `imports` [EXTRACTED]
 - [[structurescommon.js]] - `contains` [EXTRACTED]
+- [[tresor.js]] - `imports` [EXTRACTED]
 - [[underground.js]] - `imports` [EXTRACTED]
 - [[village.js]] - `imports` [EXTRACTED]
 

@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Vitals"
-location: "L9"
+community: "ai-profondeurs.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[GustGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

@@ -12,7 +12,7 @@ tags:
 # stem()
 
 ## Connections
-- [[dot-set()_7]] - `calls` [INFERRED]
+- [[dot-set()]] - `calls` [INFERRED]
 - [[drawVegetation()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[sh()]] - `calls` [EXTRACTED]

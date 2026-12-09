@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "particles.js"
+community: "main.js"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/mainjs
 ---
 
 # bindMobArmorFX()
@@ -15,4 +15,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[mobArmorFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

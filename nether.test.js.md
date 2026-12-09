@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nether.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/getItem
 ---
 
 # nether.test.js
@@ -28,15 +28,15 @@ tags:
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
-- [[chunk()_5]] - `contains` [EXTRACTED]
+- [[chunk()]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
-- [[fakeWorld()_4]] - `contains` [EXTRACTED]
+- [[fakeWorld()]] - `contains` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[g3()_1]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[gen_1]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[gen]] - `contains` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[netherindex.js]] - `imports_from` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[stateOf()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/getItem

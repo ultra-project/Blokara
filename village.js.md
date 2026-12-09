@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/village.js"
 type: "code"
-community: "structures/index.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/withState
 ---
 
 # village.js
@@ -15,7 +15,7 @@ tags:
 - [[B]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
-- [[STYLES]] - `contains` [EXTRACTED]
+- [[STYLES_2]] - `contains` [EXTRACTED]
 - [[STYLE_BY_BIOME]] - `contains` [EXTRACTED]
 - [[TILES]] - `imports` [EXTRACTED]
 - [[VILLAGE_REGION]] - `contains` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[withState()]] - `imports` [EXTRACTED]
 - [[wood()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/withState

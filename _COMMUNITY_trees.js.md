@@ -1,19 +1,18 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # trees.js
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
 - [[DIRS4_1]] - code - src/world/features/trees.js
 - [[DIRS8]] - code - src/world/features/trees.js
-- [[MAX_TREE_RADIUS]] - code - src/world/features/trees.js
 - [[NESTS]] - code - src/world/features/trees.js
 - [[POPLAR_LEAVES]] - code - src/world/features/trees.js
-- [[SOFT_2]] - code - src/world/features/trees.js
+- [[SOFT]] - code - src/world/features/trees.js
 - [[VINES]] - code - src/world/features/trees.js
 - [[WOOD_1]] - code - src/world/features/trees.js
 - [[acacia()]] - code - src/world/features/trees.js
@@ -36,7 +35,7 @@ members: 38
 - [[erable()]] - code - src/world/features/trees.js
 - [[facingOf()]] - code - src/world/features/trees.js
 - [[int()_1]] - code - src/world/features/trees.js
-- [[leaf()]] - code - src/world/features/trees.js
+- [[leaf()_1]] - code - src/world/features/trees.js
 - [[log()]] - code - src/world/features/trees.js
 - [[paletuvier()]] - code - src/world/features/trees.js
 - [[peuplier()]] - code - src/world/features/trees.js
@@ -57,14 +56,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_nature.test.js]]
 - 5 edges to [[_COMMUNITY_withState]]
-- 5 edges to [[_COMMUNITY_constants.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_citadelle.js]]
+- 3 edges to [[_COMMUNITY_biomes.test.js]]
+- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
-- [[trees.js]] - degree 53, connects to 7 communities
+- [[trees.js]] - degree 53, connects to 8 communities
 - [[chenePale()]] - degree 6, connects to 1 community
 - [[erable()]] - degree 5, connects to 1 community
 - [[beeNest()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager"
+community: ".interact"
 location: "L785"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/interact
 ---
 
 # .interact()
@@ -23,8 +23,8 @@ tags:
 - [[dot-spawnMob()]] - `calls` [EXTRACTED]
 - [[dot-warrantInfo()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[rollVerdict()]] - `calls` [EXTRACTED]
 - [[woolItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/interact

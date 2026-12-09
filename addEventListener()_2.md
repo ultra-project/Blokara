@@ -1,5 +1,5 @@
 ---
-source_file: "tests/motifs-ornements.test.js"
+source_file: "tests/hitbox.test.js"
 type: "code"
 community: "Player.js"
 location: "L5"
@@ -12,6 +12,6 @@ tags:
 # addEventListener()
 
 ## Connections
-- [[motifs-ornements.test.js]] - `contains` [EXTRACTED]
+- [[hitbox.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Playerjs

@@ -12,10 +12,10 @@ tags:
 # SignEditor
 
 ## Connections
-- [[dot-close()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_57]] - `method` [EXTRACTED]
-- [[dot-isOpen()_1]] - `method` [EXTRACTED]
-- [[dot-onClose()_2]] - `method` [EXTRACTED]
+- [[dot-close()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_59]] - `method` [EXTRACTED]
+- [[dot-isOpen()]] - `method` [EXTRACTED]
+- [[dot-onClose()_1]] - `method` [EXTRACTED]
 - [[dot-open()_2]] - `method` [EXTRACTED]
 - [[SignEditor.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

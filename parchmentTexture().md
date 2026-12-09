@@ -12,8 +12,8 @@ tags:
 # parchmentTexture()
 
 ## Connections
-- [[dot-constructor()_110]] - `calls` [EXTRACTED]
+- [[dot-constructor()_116]] - `calls` [EXTRACTED]
 - [[TradeScreen.js]] - `contains` [EXTRACTED]
-- [[rng()_3]] - `calls` [EXTRACTED]
+- [[rng()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

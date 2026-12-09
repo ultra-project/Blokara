@@ -12,13 +12,13 @@ tags:
 # VolumeSettings
 
 ## Connections
-- [[dot-constructor()_38]] - `calls` [EXTRACTED]
-- [[dot-constructor()_41]] - `method` [EXTRACTED]
-- [[dot-get()]] - `method` [EXTRACTED]
+- [[dot-constructor()_100]] - `calls` [EXTRACTED]
+- [[dot-constructor()_104]] - `method` [EXTRACTED]
+- [[dot-get()_5]] - `method` [EXTRACTED]
 - [[dot-load()]] - `method` [EXTRACTED]
-- [[dot-onChange()]] - `method` [EXTRACTED]
-- [[dot-save()]] - `method` [EXTRACTED]
-- [[dot-set()]] - `method` [EXTRACTED]
+- [[dot-onChange()_2]] - `method` [EXTRACTED]
+- [[dot-save()_4]] - `method` [EXTRACTED]
+- [[dot-set()_6]] - `method` [EXTRACTED]
 - [[AudioEngine.js]] - `imports` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[offline.js]] - `imports` [EXTRACTED]

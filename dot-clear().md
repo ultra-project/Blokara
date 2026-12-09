@@ -1,18 +1,20 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "audio.test.js"
-location: "L66"
+community: "ItemPreview"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/ItemPreview
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-free()]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[dot-setObject()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "stationAnimations.js"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/stationAnimationsjs
 ---
 
 # stationWorld()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[postes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

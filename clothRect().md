@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "BannerCloth"
+community: "stations.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/stationsjs
 ---
 
 # clothRect()
@@ -15,4 +15,4 @@ tags:
 - [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[bannerCloth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/stationsjs

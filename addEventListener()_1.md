@@ -1,17 +1,17 @@
 ---
-source_file: "tests/trident-masse.test.js"
+source_file: "tests/elytres.test.js"
 type: "code"
-community: "trident-masse.test.js"
+community: "Player.js"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trident-massetestjs
+  - community/Playerjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[trident-masse.test.js]] - `contains` [EXTRACTED]
+- [[elytres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trident-massetestjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

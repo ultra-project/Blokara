@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Blast.js"
-location: "L56"
+community: "explosionFX.js"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-get()_3]] - `calls` [INFERRED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[rayGrid()]] - `calls` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

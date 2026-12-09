@@ -1,24 +1,25 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Inventory"
-location: "L22"
+community: "Simulation"
+location: "L155"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Inventory
+  - graphify/EXTRACTED
+  - community/Simulation
 ---
 
 # .get()
 
 ## Connections
-- [[dot-damage()_2]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-selectedStack()]] - `calls` [INFERRED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[selectedStack()]] - `calls` [INFERRED]
+- [[dot-destroyBlock()]] - `calls` [EXTRACTED]
+- [[dot-flowCosts()]] - `calls` [EXTRACTED]
+- [[dot-gravityTick()]] - `calls` [EXTRACTED]
+- [[dot-liquidTick()]] - `calls` [EXTRACTED]
+- [[dot-mixLava()]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-slope()]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/Simulation

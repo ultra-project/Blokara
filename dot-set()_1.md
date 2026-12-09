@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "Atlas"
-location: "L58"
+community: "ChunkWriter"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Atlas
+  - community/ChunkWriter
 ---
 
 # .set()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
-- [[paintedBox()]] - `calls` [INFERRED]
+- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Atlas
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

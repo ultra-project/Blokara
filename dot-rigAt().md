@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-build()_6]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_4]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
 - [[dot-onDress()]] - `calls` [EXTRACTED]
 - [[dot-onHit()_1]] - `calls` [EXTRACTED]
 - [[dot-onPlace()_1]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "particles.js"
+community: "treeFall.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/treeFalljs
 ---
 
 # particles.js
@@ -19,7 +19,7 @@ tags:
 - [[ParticlePool]] - `contains` [EXTRACTED]
 - [[ParticleSystem]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `contains` [EXTRACTED]
-- [[Weather.js_1]] - `imports_from` [EXTRACTED]
+- [[Weather.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
 - [[bannerCloth.js]] - `imports_from` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[elytraFX.js]] - `imports_from` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports_from` [EXTRACTED]
 - [[enchantTable.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[hexRgb()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[mannequins.js]] - `imports_from` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[mobMid()]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_4]] - `contains` [EXTRACTED]
+- [[rnd()_1]] - `contains` [EXTRACTED]
 - [[rune()]] - `contains` [EXTRACTED]
 - [[shellBoxes.js]] - `imports_from` [EXTRACTED]
 - [[stationAnimations.js]] - `imports_from` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[weaponFX.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "behaviors.js"
+community: "gameplay/vegetation.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/gameplay/vegetationjs
 ---
 
 # gameplay/vegetation.js
@@ -21,10 +21,10 @@ tags:
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[box()_4]] - `contains` [EXTRACTED]
+- [[box()_1]] - `contains` [EXTRACTED]
 - [[boxes()_1]] - `indirect_call` [INFERRED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
-- [[def()_7]] - `contains` [EXTRACTED]
+- [[def()_2]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[one()_4]] - `contains` [EXTRACTED]
+- [[one()_1]] - `contains` [EXTRACTED]
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerShape()]] - `imports` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/vegetationjs

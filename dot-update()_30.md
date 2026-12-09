@@ -1,29 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "rand"
-location: "L231"
+community: "Player"
+location: "L286"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/rand
+  - graphify/EXTRACTED
+  - community/Player
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[fireSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()_1]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_4]] - `calls` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/rand
+#graphify/code #graphify/EXTRACTED #community/Player

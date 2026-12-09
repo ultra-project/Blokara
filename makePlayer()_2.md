@@ -1,17 +1,18 @@
 ---
-source_file: "tests/rampes.test.js"
+source_file: "tests/mannequin.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L34"
+community: "creatures-lot6e.test.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/creatures-lot6etestjs
 ---
 
 # makePlayer()
 
 ## Connections
-- [[rampes.test.js]] - `contains` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[mannequin.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs

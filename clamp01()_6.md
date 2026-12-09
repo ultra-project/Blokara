@@ -12,7 +12,7 @@ tags:
 # clamp01()
 
 ## Connections
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
 - [[beaconBeams.js]] - `contains` [EXTRACTED]
 - [[vivid()]] - `calls` [EXTRACTED]
 

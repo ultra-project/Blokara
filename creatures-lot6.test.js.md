@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "three"
+community: "creatures-lot6e.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/creatures-lot6etestjs
 ---
 
 # creatures-lot6.test.js
@@ -35,7 +35,7 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[faune.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[harness.js]] - `imports_from` [EXTRACTED]
 - [[harvestDrops()]] - `calls` [EXTRACTED]
 - [[hybridOf()]] - `calls` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[tickMortsVivants()]] - `calls` [EXTRACTED]
 - [[validVariant()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs

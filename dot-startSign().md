@@ -12,8 +12,8 @@ tags:
 # .startSign()
 
 ## Connections
-- [[dot-close()_10]] - `calls` [EXTRACTED]
-- [[dot-constructor()_109]] - `calls` [EXTRACTED]
+- [[dot-close()_8]] - `calls` [EXTRACTED]
+- [[dot-constructor()_115]] - `calls` [EXTRACTED]
 - [[dot-showSign()]] - `calls` [EXTRACTED]
 - [[BookScreen]] - `method` [EXTRACTED]
 

@@ -1,18 +1,25 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "Keybinds"
-location: "L145"
+community: "chestAnimations.js"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/chestAnimationsjs
 ---
 
 # .open()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-find()_1]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-layout()]] - `calls` [EXTRACTED]
+- [[dot-near()_2]] - `calls` [EXTRACTED]
+- [[dot-refreshItems()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[animatedContainer()]] - `calls` [EXTRACTED]
+- [[chestStyle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

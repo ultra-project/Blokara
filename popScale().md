@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "Mob"
+community: "harness.js"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/harnessjs
 ---
 
 # popScale()
@@ -16,4 +16,4 @@ tags:
 - [[harness.js]] - `contains` [EXTRACTED]
 - [[syncGear()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/harnessjs

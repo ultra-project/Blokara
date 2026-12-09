@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/livres.js"
 type: "code"
-community: "sacs-livres.test.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sacs-livrestestjs
+  - community/Playerjs
 ---
 
 # livres.js
@@ -26,4 +26,4 @@ tags:
 - [[saveDraft()]] - `contains` [EXTRACTED]
 - [[signBook()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

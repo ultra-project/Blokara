@@ -1,12 +1,12 @@
 ---
 source_file: "tests/succes.test.js"
 type: "code"
-community: "AchievementsView.js"
+community: "workbenchAnimations.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/workbenchAnimationsjs
 ---
 
 # bus()
@@ -15,4 +15,4 @@ tags:
 - [[etabli.test.js]] - `indirect_call` [INFERRED]
 - [[succes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

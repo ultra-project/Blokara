@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "crafting.js"
+community: "EliseGenerator"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/EliseGenerator
 ---
 
 # reader()
@@ -16,4 +16,4 @@ tags:
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

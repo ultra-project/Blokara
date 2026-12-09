@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[dot-onPlace()]] - `calls` [EXTRACTED]
-- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [EXTRACTED]
 - [[BannerCloth]] - `method` [EXTRACTED]
 - [[composeBanner()]] - `calls` [EXTRACTED]
 

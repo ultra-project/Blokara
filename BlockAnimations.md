@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-clear()_12]] - `method` [EXTRACTED]
-- [[dot-constructor()_139]] - `method` [EXTRACTED]
+- [[dot-constructor()_142]] - `method` [EXTRACTED]
 - [[dot-count()_9]] - `method` [EXTRACTED]
 - [[dot-dropMesh()]] - `method` [EXTRACTED]
 - [[dot-finishPop()]] - `method` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[dot-onSettle()]] - `method` [EXTRACTED]
 - [[dot-place()_4]] - `method` [EXTRACTED]
 - [[dot-pushPop()]] - `method` [EXTRACTED]
-- [[dot-update()_44]] - `method` [EXTRACTED]
+- [[dot-update()_46]] - `method` [EXTRACTED]
 - [[dot-updateFalling()]] - `method` [EXTRACTED]
 - [[dot-updatePops()]] - `method` [EXTRACTED]
 - [[blockAnimations.js]] - `contains` [EXTRACTED]

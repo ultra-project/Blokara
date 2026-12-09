@@ -1,23 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "spritePixels"
-location: "L256"
+community: "weather.test.js"
+location: "L78"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/spritePixels
+  - graphify/EXTRACTED
+  - community/weathertestjs
 ---
 
 # .set()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
-- [[cropSprite()]] - `calls` [INFERRED]
-- [[drawRail()]] - `calls` [INFERRED]
-- [[drawVegetation()]] - `calls` [INFERRED]
-- [[leaf()_1]] - `calls` [INFERRED]
-- [[spritePixels()]] - `calls` [INFERRED]
-- [[stem()]] - `calls` [INFERRED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/weathertestjs

@@ -1,18 +1,18 @@
 ---
 source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "enchantTable.js"
+community: "AvatarPreview.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/AvatarPreviewjs
 ---
 
 # fakeWorld()
 
 ## Connections
 - [[enchantFX.test.js]] - `contains` [EXTRACTED]
-- [[setup()_5]] - `calls` [EXTRACTED]
+- [[setup()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

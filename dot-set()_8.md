@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "blockTextures.js"
-location: "L92"
+community: "Weather"
+location: "L416"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/Weather
 ---
 
 # .set()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
-- [[W()]] - `calls` [EXTRACTED]
-- [[texTile()]] - `calls` [INFERRED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/Weather

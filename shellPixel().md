@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "shellBoxes.js"
+community: "items/icons.js"
 location: "L1893"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/items/iconsjs
 ---
 
 # shellPixel()
@@ -19,4 +19,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[shellBoxes.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

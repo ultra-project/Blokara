@@ -12,10 +12,10 @@ tags:
 # Sheet
 
 ## Connections
-- [[dot-close()_8]] - `method` [EXTRACTED]
+- [[dot-close()_7]] - `method` [EXTRACTED]
 - [[dot-confirm()]] - `method` [EXTRACTED]
-- [[dot-constructor()_106]] - `method` [EXTRACTED]
-- [[dot-isOpen()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_108]] - `method` [EXTRACTED]
+- [[dot-isOpen()_4]] - `method` [EXTRACTED]
 - [[dot-show()_2]] - `method` [EXTRACTED]
 - [[Menus.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

@@ -1,21 +1,18 @@
 ---
-source_file: "src/items/patternIcons.js"
+source_file: "src/items/explosiveTexture.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L9"
+community: "explosiveTexture.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/explosiveTexturejs
 ---
 
 # mul()
 
 ## Connections
-- [[drawBannerIcon()]] - `calls` [EXTRACTED]
-- [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
-- [[drawTemplateIcon()]] - `calls` [EXTRACTED]
-- [[overlayTrimIcon()]] - `calls` [EXTRACTED]
-- [[patternIcons.js]] - `contains` [EXTRACTED]
+- [[explosivePixel()]] - `calls` [EXTRACTED]
+- [[explosiveTexture.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/explosiveTexturejs

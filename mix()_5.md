@@ -1,26 +1,19 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/items/patternIcons.js"
 type: "code"
-community: "blockTextures.js"
-location: "L26"
+community: "patternIcons.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/patternIconsjs
 ---
 
 # mix()
 
 ## Connections
-- [[baleSide()]] - `calls` [EXTRACTED]
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[comb()]] - `calls` [EXTRACTED]
-- [[deadCoral()]] - `calls` [EXTRACTED]
-- [[hiveTop()]] - `calls` [EXTRACTED]
-- [[jelly()]] - `calls` [EXTRACTED]
-- [[marble()]] - `calls` [EXTRACTED]
-- [[nestFront()]] - `calls` [EXTRACTED]
-- [[ramp()]] - `calls` [EXTRACTED]
-- [[sponge()]] - `calls` [EXTRACTED]
+- [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
+- [[drawTemplateIcon()]] - `calls` [EXTRACTED]
+- [[patternIcons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/patternIconsjs

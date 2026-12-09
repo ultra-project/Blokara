@@ -1,21 +1,20 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L145"
+community: "LightEngine"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/LightEngine
 ---
 
 # .add()
 
 ## Connections
-- [[dot-heatBand()]] - `calls` [EXTRACTED]
-- [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-spark()_2]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[dot-stitch()]] - `calls` [INFERRED]
+- [[MiniWorld]] - `method` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[tunnelWorld()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/LightEngine

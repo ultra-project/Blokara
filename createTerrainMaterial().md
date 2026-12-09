@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "blockTextures.js"
+community: "TerrainMaterial.js"
 location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/TerrainMaterialjs
 ---
 
 # createTerrainMaterial()
 
 ## Connections
-- [[dot-constructor()_52]] - `calls` [EXTRACTED]
+- [[dot-constructor()_76]] - `calls` [EXTRACTED]
 - [[TerrainMaterial.js]] - `contains` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[createBlockTexAtlas()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[weatherUniforms()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

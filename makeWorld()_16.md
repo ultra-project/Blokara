@@ -1,23 +1,17 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/mannequin.test.js"
 type: "code"
-community: "Chunk"
-location: "L23"
+community: "events.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/eventsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[mannequin.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/eventsjs

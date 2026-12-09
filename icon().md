@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/icons.js"
 type: "code"
-community: "InventoryScreen"
+community: "Menus.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Menusjs
 ---
 
 # icon()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-build()_10]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-buildNewWorld()]] - `calls` [EXTRACTED]
 - [[dot-constructor()_98]] - `calls` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[statsHtml()]] - `calls` [EXTRACTED]
 - [[uiicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Menusjs

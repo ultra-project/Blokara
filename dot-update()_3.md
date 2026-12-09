@@ -1,18 +1,22 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "audio.test.js"
-location: "L213"
+community: ".tick"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/tick
 ---
 
 # .update()
 
 ## Connections
-- [[dot-sweep()]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[dot-render()_10]] - `calls` [INFERRED]
+- [[dot-render()_9]] - `calls` [INFERRED]
+- [[dot-tick()_1]] - `calls` [EXTRACTED]
+- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/tick

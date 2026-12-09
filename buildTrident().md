@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/tridentModel.js"
 type: "code"
-community: "buildHeldItem"
+community: "stationAnimations.js"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/stationAnimationsjs
 ---
 
 # buildTrident()
@@ -18,4 +18,4 @@ tags:
 - [[material()]] - `calls` [EXTRACTED]
 - [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

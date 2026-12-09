@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "constants.js"
+community: "biomes.test.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/biomestestjs
 ---
 
 # ref_node_crypto
@@ -17,4 +17,4 @@ tags:
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/constantsjs
+#graphify/concept #graphify/EXTRACTED #community/biomestestjs

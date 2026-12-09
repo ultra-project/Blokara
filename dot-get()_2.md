@@ -1,17 +1,20 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "Keybinds"
-location: "L81"
+community: "ChunkWriter"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/ChunkWriter
 ---
 
 # .get()
 
 ## Connections
-- [[Keybinds]] - `method` [EXTRACTED]
+- [[dot-foundation()]] - `calls` [EXTRACTED]
+- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

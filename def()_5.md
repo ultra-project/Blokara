@@ -1,25 +1,31 @@
 ---
-source_file: "src/gameplay/voltite-machines.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L36"
+community: "blocks-behaviors.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/blocks-behaviorsjs
 ---
 
 # def()
 
 ## Connections
-- [[bulbTick()]] - `calls` [EXTRACTED]
-- [[dispense()]] - `calls` [EXTRACTED]
-- [[hookLine()]] - `calls` [EXTRACTED]
-- [[hopperStep()]] - `calls` [EXTRACTED]
-- [[placeLiquid()]] - `calls` [EXTRACTED]
-- [[readBlock()]] - `calls` [EXTRACTED]
-- [[sideInput()]] - `calls` [EXTRACTED]
-- [[voltite-machines.js]] - `contains` [EXTRACTED]
-- [[wakeHooks()]] - `calls` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
+- [[boxesOf()_2]] - `calls` [EXTRACTED]
+- [[canSurvive()]] - `calls` [EXTRACTED]
+- [[chestBox()]] - `calls` [EXTRACTED]
+- [[connectedState()]] - `calls` [EXTRACTED]
+- [[freeAt()]] - `calls` [EXTRACTED]
+- [[onBroken()]] - `calls` [EXTRACTED]
+- [[partnerOf()]] - `calls` [EXTRACTED]
+- [[railShape()]] - `calls` [EXTRACTED]
+- [[removeBlock()]] - `calls` [EXTRACTED]
+- [[settleAround()]] - `calls` [EXTRACTED]
+- [[sturdy()]] - `calls` [EXTRACTED]
+- [[toggle()]] - `calls` [EXTRACTED]
+- [[topSupport()]] - `calls` [EXTRACTED]
+- [[updateConnectionsAround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

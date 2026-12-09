@@ -1,24 +1,17 @@
 ---
-source_file: "tests/blockAnimations.test.js"
+source_file: "tests/transport.test.js"
 type: "code"
-community: "Chunk"
-location: "L22"
+community: "Player.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/Playerjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[setup()]] - `calls` [EXTRACTED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/Playerjs

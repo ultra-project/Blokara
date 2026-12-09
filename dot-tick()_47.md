@@ -1,19 +1,20 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L406"
+community: "ai-inventees.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/ai-inventeesjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-shoot()]] - `calls` [EXTRACTED]
-- [[dot-sideTarget()]] - `calls` [EXTRACTED]
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[dot-drop()_1]] - `calls` [EXTRACTED]
+- [[dot-findItem()]] - `calls` [EXTRACTED]
+- [[dot-wander()]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

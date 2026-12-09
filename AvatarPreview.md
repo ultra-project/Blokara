@@ -12,10 +12,10 @@ tags:
 # AvatarPreview
 
 ## Connections
-- [[dot-constructor()_119]] - `method` [EXTRACTED]
+- [[dot-constructor()_144]] - `method` [EXTRACTED]
 - [[dot-ensureRenderer()]] - `method` [EXTRACTED]
-- [[dot-prepare()]] - `method` [EXTRACTED]
-- [[dot-update()_38]] - `method` [EXTRACTED]
+- [[dot-prepare()_1]] - `method` [EXTRACTED]
+- [[dot-update()_48]] - `method` [EXTRACTED]
 - [[AvatarPreview.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

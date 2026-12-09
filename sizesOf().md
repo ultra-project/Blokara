@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "Mob"
+community: "Mob.js"
 location: "L506"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/Mobjs
 ---
 
 # sizesOf()
 
 ## Connections
-- [[dot-constructor()_68]] - `calls` [EXTRACTED]
+- [[dot-constructor()_121]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/Mobjs

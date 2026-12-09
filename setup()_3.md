@@ -1,17 +1,18 @@
 ---
-source_file: "tests/bardes.test.js"
+source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L19"
+community: "Player.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/Playerjs
 ---
 
 # setup()
 
 ## Connections
-- [[bardes.test.js]] - `contains` [EXTRACTED]
+- [[solid()]] - `indirect_call` [INFERRED]
+- [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/Playerjs

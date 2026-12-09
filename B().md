@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "src/gameplay/rampes.js"
 type: "code"
-community: "mesher.js"
-location: "L121"
+community: "rampes.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/rampesjs
 ---
 
 # B()
 
 ## Connections
-- [[computeBoxes()]] - `calls` [EXTRACTED]
-- [[mesher.js]] - `contains` [EXTRACTED]
+- [[rampes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/rampesjs

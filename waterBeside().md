@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[caneCanStay()]] - `calls` [EXTRACTED]
-- [[isWater()_3]] - `calls` [EXTRACTED]
+- [[isWater()_1]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -17,7 +17,7 @@ tags:
 - [[drawRail()]] - `calls` [EXTRACTED]
 - [[drawVegetation()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[leaf()_1]] - `calls` [EXTRACTED]
+- [[leaf()]] - `calls` [EXTRACTED]
 - [[spritePixels()]] - `calls` [EXTRACTED]
 - [[stem()]] - `calls` [EXTRACTED]
 

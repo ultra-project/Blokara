@@ -2,7 +2,7 @@
 source_file: "src/ui/WorldMap.js"
 type: "code"
 community: "minimap.test.js"
-location: "L176"
+location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED

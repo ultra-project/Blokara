@@ -8,10 +8,10 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-close()_3]] - code - src/ui/NameTagEditor.js
-- [[dot-constructor()_59]] - code - src/ui/NameTagEditor.js
-- [[dot-isOpen()_2]] - code - src/ui/NameTagEditor.js
-- [[dot-onClose()_3]] - code - src/ui/NameTagEditor.js
+- [[dot-close()_2]] - code - src/ui/NameTagEditor.js
+- [[dot-constructor()_67]] - code - src/ui/NameTagEditor.js
+- [[dot-isOpen()_1]] - code - src/ui/NameTagEditor.js
+- [[dot-onClose()_2]] - code - src/ui/NameTagEditor.js
 - [[dot-open()_3]] - code - src/ui/NameTagEditor.js
 - [[NAME_CHARS]] - code - src/gameplay/attelage.js
 - [[NameTagEditor]] - code - src/ui/NameTagEditor.js
@@ -28,10 +28,10 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_t]]
 - 2 edges to [[_COMMUNITY_attelage.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_Options.js]]
 
 ## Top bridge nodes
 - [[NameTagEditor.js]] - degree 6, connects to 4 communities
 - [[NameTagEditor]] - degree 7, connects to 1 community
-- [[dot-constructor()_59]] - degree 3, connects to 1 community
+- [[dot-constructor()_67]] - degree 3, connects to 1 community
 - [[NAME_CHARS]] - degree 2, connects to 1 community

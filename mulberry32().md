@@ -12,9 +12,9 @@ tags:
 # mulberry32()
 
 ## Connections
-- [[dot-constructor()_113]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_79]] - `calls` [EXTRACTED]
 - [[dot-fillChunk()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[asie.js]] - `imports` [EXTRACTED]
@@ -36,11 +36,13 @@ tags:
 - [[planRuines()]] - `calls` [EXTRACTED]
 - [[planShaft()]] - `calls` [EXTRACTED]
 - [[planTemple()]] - `calls` [EXTRACTED]
+- [[planTreasure()]] - `calls` [EXTRACTED]
 - [[planVillage()]] - `calls` [EXTRACTED]
 - [[pyramid.js]] - `imports` [EXTRACTED]
 - [[quarries.js]] - `imports` [EXTRACTED]
 - [[ruines.js]] - `imports` [EXTRACTED]
 - [[trees.js]] - `imports` [EXTRACTED]
+- [[tresor.js]] - `imports` [EXTRACTED]
 - [[underground.js]] - `imports` [EXTRACTED]
 - [[village.js]] - `imports` [EXTRACTED]
 

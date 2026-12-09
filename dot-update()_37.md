@@ -1,20 +1,20 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "music.js"
-location: "L382"
+community: "weather.test.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/weathertestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()_3]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
+- [[approach()]] - `calls` [EXTRACTED]
+- [[clamp01()_7]] - `calls` [EXTRACTED]
+- [[run()_13]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/weathertestjs

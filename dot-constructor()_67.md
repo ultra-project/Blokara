@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "Mob"
-location: "L13"
+community: "NameTagEditor"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/NameTagEditor
 ---
 
 # .constructor()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/NameTagEditor

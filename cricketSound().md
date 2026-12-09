@@ -12,7 +12,7 @@ tags:
 # cricketSound()
 
 ## Connections
-- [[dot-update()_30]] - `indirect_call` [INFERRED]
+- [[dot-update()_31]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]

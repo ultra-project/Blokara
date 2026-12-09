@@ -1,19 +1,21 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "Blast.js"
-location: "L28"
+community: "merveilles.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/merveillesjs
 ---
 
 # keyOf()
 
 ## Connections
-- [[dot-after()]] - `calls` [EXTRACTED]
-- [[dot-stepRays()]] - `calls` [EXTRACTED]
-- [[Blast.js]] - `contains` [EXTRACTED]
+- [[findWitherFrame()]] - `calls` [EXTRACTED]
+- [[isWater()_2]] - `calls` [EXTRACTED]
+- [[merveilles.js]] - `contains` [EXTRACTED]
+- [[tickSulfur()]] - `calls` [EXTRACTED]
+- [[tryBuildGolem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

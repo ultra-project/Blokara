@@ -1,21 +1,21 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "trident.js"
-location: "L85"
+community: "Simulation"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/Simulation
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-giveBack()]] - `calls` [EXTRACTED]
-- [[dot-tryPickUp()]] - `calls` [EXTRACTED]
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[canChannel()]] - `calls` [EXTRACTED]
-- [[tridentDamage()]] - `calls` [EXTRACTED]
+- [[dot-run()_1]] - `calls` [EXTRACTED]
+- [[dot-runRandom()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

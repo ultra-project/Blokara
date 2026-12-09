@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "Weather"
-location: "L828"
+community: "EnchantTables"
+location: "L703"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/EnchantTables
 ---
 
 # .dispose()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

@@ -12,7 +12,7 @@ tags:
 # mix()
 
 ## Connections
-- [[clamp()_1]] - `calls` [EXTRACTED]
+- [[clamp()_2]] - `calls` [EXTRACTED]
 - [[drawBlackRose()]] - `calls` [EXTRACTED]
 - [[drawFlowerSprite()]] - `calls` [EXTRACTED]
 - [[drawSunflowerHead()]] - `calls` [EXTRACTED]

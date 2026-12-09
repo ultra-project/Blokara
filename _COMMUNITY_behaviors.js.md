@@ -1,118 +1,70 @@
 ---
 type: community
-members: 105
+members: 57
 ---
 
 # behaviors.js
 
-**Members:** 105 nodes
+**Members:** 57 nodes
 
 ## Members
-- [[dot-constructor()_102]] - code - src/gameplay/xpOrbs.js
-- [[AMETHYST_STAGES]] - code - src/gameplay/vegetation.js
-- [[B()_4]] - code - src/gameplay/rampes.js
-- [[BLOCK_COUNT]] - code - src/world/blocks.js
-- [[BUD_CHANCE]] - code - src/gameplay/vegetation.js
-- [[LOWER]] - code - tests/mannequin.test.js
-- [[NONE_1]] - code - src/world/behaviors.js
-- [[OPPOSITE]] - code - src/world/mesher.js
-- [[POLE_ACCEL]] - code - src/gameplay/rampes.js
-- [[POLE_BRAKE_SPEED]] - code - src/gameplay/rampes.js
-- [[POLE_HUG]] - code - src/gameplay/rampes.js
-- [[POLE_MAX_SPEED]] - code - src/gameplay/rampes.js
-- [[POLE_MIN_STACK]] - code - src/gameplay/rampes.js
-- [[POLE_REGRIP]] - code - src/gameplay/rampes.js
-- [[POLE_SIDE]] - code - src/gameplay/rampes.js
-- [[PORTAL_TYPES]] - code - src/gameplay/portal.js
-- [[SIGNS]] - code - src/gameplay/mobilier.js
-- [[SIZES]] - code - src/gameplay/xpOrbs.js
-- [[UPPER]] - code - tests/mannequin.test.js
-- [[WART_GROWTH_CHANCE]] - code - src/gameplay/nether-behaviors.js
+- [[BLOCKED]] - code - src/world/simulation.js
+- [[DEFAULT_SIM_DISTANCE]] - code - src/world/simulation.js
+- [[DX_1]] - code - src/world/simulation.js
+- [[DZ_1]] - code - src/world/simulation.js
+- [[FLUID]] - code - src/world/simulation.js
+- [[HARDENS]] - code - src/world/simulation.js
+- [[KIND]] - code - src/world/simulation.js
+- [[LAVA_TICK_RATE]] - code - src/world/simulation.js
+- [[LEVEL]] - code - src/world/simulation.js
+- [[N6_1]] - code - src/world/simulation.js
+- [[NONE]] - code - src/world/behaviors.js
+- [[OPPOSITE_1]] - code - src/world/simulation.js
+- [[RANDOM_TICKS_PER_SECTION]] - code - src/world/simulation.js
+- [[SOURCE]] - code - src/world/simulation.js
+- [[TICKS_PER_SECOND]] - code - src/world/simulation.js
+- [[WATERPROOF]] - code - src/world/simulation.js
+- [[WATER_TICK_RATE]] - code - src/world/simulation.js
 - [[YAW_1]] - code - tests/blocks.test.js
-- [[YAW_STEP]] - code - src/gameplay/mannequin.js
-- [[addEventListener()_7]] - code - tests/rampes.test.js
-- [[alambic-events.test.js]] - code - tests/alambic-events.test.js
 - [[assertFinite()]] - code - tests/blocks.test.js
 - [[behaviors.js]] - code - src/world/behaviors.js
-- [[berryHarvest()]] - code - src/gameplay/nature.js
 - [[blockBroken()]] - code - src/world/behaviors.js
 - [[blocks.test.js]] - code - tests/blocks.test.js
-- [[box()_3]] - code - src/gameplay/mobilier.js
-- [[box()_4]] - code - src/gameplay/vegetation.js
-- [[boxes()]] - code - src/gameplay/mobilier.js
-- [[boxes()_1]] - code - src/gameplay/vegetation.js
 - [[breakAt()]] - code - tests/blocks.test.js
 - [[breaks]] - code - src/world/behaviors.js
+- [[collisionBoxes()]] - code - src/world/behaviors.js
 - [[collisionCache]] - code - src/world/behaviors.js
-- [[column()_1]] - code - tests/rampes.test.js
-- [[consume()_2]] - code - src/gameplay/mobilier.js
-- [[def()_6]] - code - src/gameplay/mobilier.js
-- [[def()_7]] - code - src/gameplay/vegetation.js
-- [[dressMannequin()]] - code - src/gameplay/mannequin.js
-- [[drop()_1]] - code - src/gameplay/mobilier.js
-- [[events]] - code - src/events.js
-- [[events.js]] - code - src/events.js
-- [[face6()_1]] - code - src/gameplay/mobilier.js
-- [[g()_3]] - code - tests/blocks.test.js
-- [[gameplayvegetation.js]] - code - src/gameplay/vegetation.js
-- [[giveBack()]] - code - src/gameplay/mannequin.js
-- [[held()_1]] - code - src/gameplay/mobilier.js
-- [[igniteAt()]] - code - src/gameplay/nether-behaviors.js
-- [[isMannequin()_1]] - code - src/gameplay/mannequin.js
-- [[isNight()]] - code - src/gameplay/vegetation.js
-- [[isPole()]] - code - src/gameplay/rampes.js
-- [[lightAt()_2]] - code - src/gameplay/nature.js
-- [[listeners]] - code - src/events.js
+- [[countBlocks()]] - code - tests/simulation.test.js
+- [[fakeWorld()_2]] - code - tests/portal.test.js
+- [[g()]] - code - tests/blocks.test.js
+- [[hasRandomTick()]] - code - src/world/behaviors.js
+- [[isLava()]] - code - src/world/simulation.js
+- [[isLiquidSource()]] - code - src/world/simulation.js
+- [[isMoist()]] - code - src/gameplay/simulation-hooks.js
+- [[isWater()_1]] - code - src/world/simulation.js
+- [[levelAt()]] - code - tests/simulation.test.js
+- [[liquidBlock()]] - code - src/world/simulation.js
 - [[lookup()]] - code - src/world/behaviors.js
-- [[lowerOf()]] - code - src/gameplay/mannequin.js
-- [[makePlayer()_2]] - code - tests/rampes.test.js
-- [[makeWorld()_9]] - code - tests/blocks.test.js
-- [[makeWorld()_10]] - code - tests/mannequin.test.js
-- [[makeWorld()_11]] - code - tests/rampes.test.js
-- [[mannequin.js]] - code - src/gameplay/mannequin.js
-- [[mannequin.test.js]] - code - tests/mannequin.test.js
+- [[makeWorld()_3]] - code - tests/blocks.test.js
 - [[maxY()]] - code - tests/blocks.test.js
-- [[metalOf()]] - code - src/gameplay/mannequin.js
-- [[mobilier.js]] - code - src/gameplay/mobilier.js
-- [[nature.js]] - code - src/gameplay/nature.js
-- [[neighbors_2]] - code - src/world/behaviors.js
-- [[nether-behaviors.js]] - code - src/gameplay/nether-behaviors.js
-- [[nextPose()]] - code - src/gameplay/mannequin.js
-- [[one()_3]] - code - src/gameplay/mobilier.js
-- [[one()_4]] - code - src/gameplay/vegetation.js
-- [[orbTexture()]] - code - src/gameplay/xpOrbs.js
-- [[paintingMotif()]] - code - src/gameplay/mobilier.js
+- [[neighborChanged()]] - code - src/world/behaviors.js
+- [[neighbors_1]] - code - src/world/behaviors.js
 - [[place()]] - code - tests/blocks.test.js
+- [[placementFor()]] - code - src/world/behaviors.js
 - [[placements]] - code - src/world/behaviors.js
-- [[poleGrip()]] - code - src/gameplay/rampes.js
-- [[rampes.js]] - code - src/gameplay/rampes.js
-- [[rampes.test.js]] - code - tests/rampes.test.js
 - [[randomTicks]] - code - src/world/behaviors.js
-- [[registerBreak()]] - code - src/world/behaviors.js
-- [[registerNeighborUpdate()]] - code - src/world/behaviors.js
-- [[registerPlacement()]] - code - src/world/behaviors.js
-- [[registerRandomTick()]] - code - src/world/behaviors.js
-- [[registerShape()]] - code - src/world/behaviors.js
-- [[registerUse()]] - code - src/world/behaviors.js
-- [[resetShapeCache()]] - code - src/world/behaviors.js
+- [[registerScheduledTick()]] - code - src/world/behaviors.js
 - [[scheduledTick()]] - code - src/world/behaviors.js
 - [[scheduledTicks]] - code - src/world/behaviors.js
 - [[selectionBoxes()]] - code - src/world/behaviors.js
 - [[selectionCache]] - code - src/world/behaviors.js
-- [[setBlock()]] - code - tests/rampes.test.js
 - [[setTicks]] - code - src/world/behaviors.js
-- [[shapes_1]] - code - src/world/behaviors.js
-- [[showcase()]] - code - src/gameplay/mobilier.js
-- [[sideOf()_1]] - code - src/gameplay/mobilier.js
-- [[slotAtHeight()]] - code - src/gameplay/mannequin.js
-- [[slotFor()]] - code - src/gameplay/mannequin.js
-- [[snapYaw()]] - code - src/gameplay/mannequin.js
+- [[settle()]] - code - tests/simulation.test.js
+- [[shapes]] - code - src/world/behaviors.js
+- [[simulation.js]] - code - src/world/simulation.js
+- [[simulation.test.js]] - code - tests/simulation.test.js
 - [[tickOnSet()]] - code - src/world/behaviors.js
-- [[undressMannequin()]] - code - src/gameplay/mannequin.js
-- [[useIgniter()]] - code - src/gameplay/nether-behaviors.js
 - [[uses_1]] - code - src/world/behaviors.js
-- [[wearIgniter()]] - code - src/gameplay/nether-behaviors.js
-- [[xpOrbs.js]] - code - src/gameplay/xpOrbs.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -122,64 +74,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 98 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 33 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 30 edges to [[_COMMUNITY_Player.js]]
-- 23 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 21 edges to [[_COMMUNITY_blocks.js]]
-- 19 edges to [[_COMMUNITY_fonctionnels.js]]
-- 17 edges to [[_COMMUNITY_voltite-machines.js]]
-- 13 edges to [[_COMMUNITY_EntityManager.js]]
-- 12 edges to [[_COMMUNITY_portalOpening.js]]
-- 12 edges to [[_COMMUNITY_constants.js]]
-- 10 edges to [[_COMMUNITY_voltite.js]]
-- 10 edges to [[_COMMUNITY_three]]
-- 8 edges to [[_COMMUNITY_fire.js]]
-- 8 edges to [[_COMMUNITY_Mob.js]]
-- 7 edges to [[_COMMUNITY_crafting.js]]
-- 7 edges to [[_COMMUNITY_withState]]
-- 7 edges to [[_COMMUNITY_mesher.js]]
-- 6 edges to [[_COMMUNITY_merveilles.js]]
-- 6 edges to [[_COMMUNITY_sacs-livres.test.js]]
-- 6 edges to [[_COMMUNITY_blockReader.js]]
-- 5 edges to [[_COMMUNITY_treeFall.js]]
-- 5 edges to [[_COMMUNITY_nature.test.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_profondeurs.js]]
-- 4 edges to [[_COMMUNITY_attelage.js]]
-- 4 edges to [[_COMMUNITY_balise.js]]
-- 4 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 3 edges to [[_COMMUNITY_buildChunkMesh]]
-- 3 edges to [[_COMMUNITY_dot-step]]
-- 3 edges to [[_COMMUNITY_trident-masse.test.js]]
-- 3 edges to [[_COMMUNITY_mannequins.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_Inventory]]
-- 2 edges to [[_COMMUNITY_Simulation]]
-- 2 edges to [[_COMMUNITY_morts-vivants.js]]
-- 2 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_blockAnimations.test.js]]
-- 2 edges to [[_COMMUNITY_tir.js]]
-- 2 edges to [[_COMMUNITY_Keybinds]]
-- 2 edges to [[_COMMUNITY_PlayerView.js]]
-- 2 edges to [[_COMMUNITY_Vehicle.js]]
-- 2 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 2 edges to [[_COMMUNITY_dynamite.test.js]]
-- 2 edges to [[_COMMUNITY_Blast.js]]
-- 2 edges to [[_COMMUNITY_obtention.test.js]]
-- 2 edges to [[_COMMUNITY_commerce.js]]
-- 2 edges to [[_COMMUNITY_illageois.js]]
-- 2 edges to [[_COMMUNITY_trident.js]]
-- 2 edges to [[_COMMUNITY_t]]
-- 2 edges to [[_COMMUNITY_blockTextures.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_isLiquid]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 44 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 22 edges to [[_COMMUNITY_Player.js]]
+- 16 edges to [[_COMMUNITY_survie.test.js]]
+- 14 edges to [[_COMMUNITY_blocks.js]]
+- 12 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 9 edges to [[_COMMUNITY_events.js]]
+- 8 edges to [[_COMMUNITY_getItem]]
+- 7 edges to [[_COMMUNITY_Simulation]]
+- 7 edges to [[_COMMUNITY_EntityManager.js]]
+- 7 edges to [[_COMMUNITY_nature.test.js]]
+- 6 edges to [[_COMMUNITY_blockIndex]]
+- 6 edges to [[_COMMUNITY_mesher.js]]
+- 5 edges to [[_COMMUNITY_portalOpening.js]]
+- 4 edges to [[_COMMUNITY_mobilier.js]]
+- 4 edges to [[_COMMUNITY_chestAnimations.js]]
+- 4 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 4 edges to [[_COMMUNITY_blockAnimations.test.js]]
+- 3 edges to [[_COMMUNITY_fire.js]]
+- 3 edges to [[_COMMUNITY_stationAnimations.js]]
+- 3 edges to [[_COMMUNITY_withState]]
+- 3 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 2 edges to [[_COMMUNITY_gameplayvegetation.js]]
+- 2 edges to [[_COMMUNITY_rampes.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_Player]]
+- 2 edges to [[_COMMUNITY_dot-damage]]
+- 2 edges to [[_COMMUNITY_fonctionnels.js]]
+- 2 edges to [[_COMMUNITY_voltite.js]]
+- 2 edges to [[_COMMUNITY_voltite-machines.js]]
+- 2 edges to [[_COMMUNITY_DayCycle.js]]
+- 1 edge to [[_COMMUNITY_PrimedDynamite]]
+- 1 edge to [[_COMMUNITY_abattage.js]]
+- 1 edge to [[_COMMUNITY_attelage.js]]
+- 1 edge to [[_COMMUNITY_balise.js]]
+- 1 edge to [[_COMMUNITY_merveilles.js]]
+- 1 edge to [[_COMMUNITY_creatures-lot6d.test.js]]
+- 1 edge to [[_COMMUNITY_balise.test.js]]
+- 1 edge to [[_COMMUNITY_biomes.test.js]]
 
 ## Top bridge nodes
-- [[events.js]] - degree 85, connects to 40 communities
-- [[events]] - degree 81, connects to 40 communities
-- [[behaviors.js]] - degree 89, connects to 18 communities
-- [[blocks.test.js]] - degree 40, connects to 11 communities
-- [[mannequin.test.js]] - degree 40, connects to 10 communities
+- [[behaviors.js]] - degree 89, connects to 27 communities
+- [[collisionBoxes()]] - degree 21, connects to 11 communities
+- [[simulation.test.js]] - degree 51, connects to 10 communities
+- [[blocks.test.js]] - degree 40, connects to 10 communities
+- [[simulation.js]] - degree 48, connects to 9 communities

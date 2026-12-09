@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "WeaponFX"
-location: "L27"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeaponFX]] - `method` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

@@ -12,7 +12,7 @@ tags:
 # .giveBack()
 
 ## Connections
-- [[dot-tick()_53]] - `calls` [EXTRACTED]
+- [[dot-tick()_52]] - `calls` [EXTRACTED]
 - [[dot-tryPickUp()]] - `calls` [EXTRACTED]
 - [[ThrownTrident]] - `method` [EXTRACTED]
 - [[recallTridents()]] - `calls` [INFERRED]

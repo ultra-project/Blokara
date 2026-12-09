@@ -12,7 +12,7 @@ tags:
 # .aabb()
 
 ## Connections
-- [[dot-collides()_1]] - `calls` [EXTRACTED]
+- [[dot-collides()]] - `calls` [EXTRACTED]
 - [[dot-hasGroundBelow()]] - `calls` [EXTRACTED]
 - [[dot-placeBlock()]] - `calls` [EXTRACTED]
 - [[dot-sweep()_2]] - `calls` [EXTRACTED]

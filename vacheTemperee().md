@@ -12,9 +12,9 @@ tags:
 # vacheTemperee()
 
 ## Connections
-- [[mix()]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
 - [[vache()]] - `calls` [EXTRACTED]
 - [[vache_champignon()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]

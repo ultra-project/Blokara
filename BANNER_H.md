@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "stations.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/stationsjs
 ---
 
 # BANNER_H
@@ -16,4 +16,4 @@ tags:
 - [[bannerPatterns.js]] - `contains` [EXTRACTED]
 - [[patternIcons.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

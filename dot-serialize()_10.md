@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "WeatherState"
-location: "L158"
+community: "Vehicle"
+location: "L1881"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/WeatherState
+  - graphify/INFERRED
+  - community/Vehicle
 ---
 
 # .serialize()
 
 ## Connections
 - [[dot-serialize()_11]] - `calls` [INFERRED]
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[save()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/INFERRED #community/Vehicle

@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Player.js"
+community: "gameplay/vegetation.js"
 location: "L69"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Playerjs
+  - community/gameplay/vegetationjs
 ---
 
 # .key()
 
 ## Connections
 - [[dot-ensure()]] - `calls` [EXTRACTED]
-- [[dot-get()_1]] - `calls` [EXTRACTED]
+- [[dot-get()]] - `calls` [EXTRACTED]
 - [[dot-remove()]] - `calls` [EXTRACTED]
 - [[BlockEntities]] - `method` [EXTRACTED]
 - [[blocks-behaviors.js]] - `indirect_call` [INFERRED]
@@ -24,4 +24,4 @@ tags:
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 - [[voltite-machines.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Playerjs
+#graphify/code #graphify/INFERRED #community/gameplay/vegetationjs

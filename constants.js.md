@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "constants.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/BLOCK_DEFS
 ---
 
 # constants.js
@@ -30,7 +30,7 @@ tags:
 - [[PrimedDynamite.js]] - `imports_from` [EXTRACTED]
 - [[SEA_LEVEL]] - `contains` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
-- [[Weather.js_1]] - `imports_from` [EXTRACTED]
+- [[Weather.js]] - `imports_from` [EXTRACTED]
 - [[World.js]] - `imports_from` [EXTRACTED]
 - [[WorldMap.js]] - `imports_from` [EXTRACTED]
 - [[WorldStorage.js]] - `imports_from` [EXTRACTED]
@@ -47,6 +47,7 @@ tags:
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
 - [[bois.test.js]] - `imports_from` [EXTRACTED]
 - [[carrieres.test.js]] - `imports_from` [EXTRACTED]
+- [[cartes-exploration.test.js]] - `dynamic_import` [EXTRACTED]
 - [[chestAnimations.js]] - `imports_from` [EXTRACTED]
 - [[chunkWorker.js]] - `imports_from` [EXTRACTED]
 - [[coffres.test.js]] - `imports_from` [EXTRACTED]
@@ -81,6 +82,7 @@ tags:
 - [[textures.test.js]] - `imports_from` [EXTRACTED]
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
 - [[treePlacement.js]] - `imports_from` [EXTRACTED]
+- [[tresor.js]] - `imports_from` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 - [[village.js]] - `imports_from` [EXTRACTED]
@@ -91,4 +93,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "behaviors.js"
-location: "L21"
+community: "blocks-behaviors.js"
+location: "L801"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/blocks-behaviorsjs
 ---
 
 # one()
 
 ## Connections
-- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[canSurvive()]] - `calls` [EXTRACTED]
+- [[voltite-machines.js]] - `imports` [EXTRACTED]
+- [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

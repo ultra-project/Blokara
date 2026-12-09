@@ -1,17 +1,17 @@
 ---
-source_file: "tests/bois.test.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L18"
+community: "tridentModel.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/tridentModeljs
 ---
 
 # PARTS
 
 ## Connections
-- [[bois.test.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

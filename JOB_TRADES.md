@@ -13,5 +13,6 @@ tags:
 
 ## Connections
 - [[commerce.js]] - `contains` [EXTRACTED]
+- [[obtention.test.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/commercejs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "demonRoarSound"
+community: "synth.js"
 location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/demonRoarSound
+  - community/synthjs
 ---
 
 # demonRoarSound()
@@ -22,4 +22,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/demonRoarSound
+#graphify/code #graphify/EXTRACTED #community/synthjs

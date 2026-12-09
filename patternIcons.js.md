@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/patternIcons.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "patternIcons.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/patternIconsjs
 ---
 
 # patternIcons.js
@@ -22,16 +22,16 @@ tags:
 - [[drawBannerIcon()]] - `contains` [EXTRACTED]
 - [[drawBannerPatternIcon()]] - `contains` [EXTRACTED]
 - [[drawTemplateIcon()]] - `contains` [EXTRACTED]
-- [[hash()_10]] - `contains` [EXTRACTED]
+- [[hash()_11]] - `contains` [EXTRACTED]
 - [[hexRGB()_1]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
-- [[mix()_2]] - `contains` [EXTRACTED]
-- [[mul()_1]] - `contains` [EXTRACTED]
+- [[mix()_5]] - `contains` [EXTRACTED]
+- [[mul()_2]] - `contains` [EXTRACTED]
 - [[overlayTrimIcon()]] - `contains` [EXTRACTED]
 - [[patternAt()]] - `imports` [EXTRACTED]
 - [[px()_1]] - `contains` [EXTRACTED]
-- [[rgb()]] - `contains` [EXTRACTED]
+- [[rgb()_1]] - `contains` [EXTRACTED]
 - [[stackIcons.js]] - `imports_from` [EXTRACTED]
 - [[trimAt()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/patternIconsjs

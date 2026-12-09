@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/bardes.js"
 type: "code"
-community: "getItem"
+community: "bardes.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/bardesjs
 ---
 
 # bardes.js
@@ -23,15 +23,15 @@ tags:
 - [[bardes.test.js]] - `dynamic_import` [EXTRACTED]
 - [[canArmorWolf()]] - `contains` [EXTRACTED]
 - [[canBard()]] - `contains` [EXTRACTED]
-- [[creative()_1]] - `contains` [EXTRACTED]
-- [[dropAt()_1]] - `contains` [EXTRACTED]
+- [[creative()]] - `contains` [EXTRACTED]
+- [[dropAt()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[give()]] - `contains` [EXTRACTED]
 - [[hooks.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[maxDurability()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/bardesjs
