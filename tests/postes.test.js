@@ -285,3 +285,61 @@ test('chaudron, feu de camp, pupitre : les gestes déclenchent leurs effets', ()
   offs.forEach((f) => f());
   assert.ok(seen.includes('cauldron:use') && seen.includes('lectern:book'));
 });
+
+// --- Lot 5 : tourne-disque et table d'enchantement ----------------------------------------------------
+
+test('pixelDisc : bandes sans recouvrement, rondes et symétriques', async () => {
+  const { pixelDisc } = await import('../src/world/stationModels.js');
+  const d = pixelDisc(8, 8, 6, 0, 1, 'p');
+  for (let i = 1; i < d.length; i++) assert.equal(d[i][2], d[i - 1][5], 'bandes jointives');
+  assert.equal(d[0][2], 2); assert.equal(d[d.length - 1][5], 14);
+  for (const b of d) assert.ok(b[0] >= 2 && b[3] <= 14 && Math.abs(8 - b[0] - (b[3] - 8)) < 1e-9);
+});
+
+test('tourne-disque : modèle orienté, disque posé ou tapis, plateau et bras animés', () => {
+  const k = BLOCK.TOURNE_DISQUE;
+  const on = withState(k, { facing: 'e', disque: true }), off = withState(k, { facing: 'e', disque: false });
+  assert.equal(BLOCK_DEFS[on].model, 'jukebox');
+  assert.equal(BLOCK_DEFS[on].fullCube, false);
+  assert.equal(BLOCK_DEFS[blockFromStateKey('tourne_disque[disque=true]')].state.disque, true, 'anciennes sauvegardes');
+  assert.ok(modelBoxes(BLOCK_DEFS[on]).some((b) => b[6] === 'jvinyl'));
+  assert.ok(!modelBoxes(BLOCK_DEFS[off]).some((b) => b[6] === 'jvinyl'));
+  assert.ok(modelBoxes(BLOCK_DEFS[off]).some((b) => b[6] === 'jmat'));
+  for (const f of ['n', 'e', 's', 'w']) {
+    const def = BLOCK_DEFS[withState(k, { facing: f, disque: true })];
+    const F = stationFrame(def);
+    // La tête du bras, pivotée, se pose sur les sillons (≈ 4,6 px du centre).
+    const pv = F.pivots.arm, rx = F.armTip[0] - pv[0], rz = F.armTip[2] - pv[2], a = F.armAngle;
+    const x = pv[0] + rx * Math.cos(a) + rz * Math.sin(a), z = pv[2] - rx * Math.sin(a) + rz * Math.cos(a);
+    assert.ok(Math.abs(Math.hypot(x - 0.5, z - 0.5) - 4.6 / 16) < 0.5 / 16, f);
+    const parts = splitStation(mesh(def.num), def, { platter: ['jplatter', 'jvinyl', 'jlabel', 'jspindle'], arm: ['jarm', 'jpivot', 'jweight', 'jhead'] });
+    assert.ok(parts.platter.idx.length > 0 && parts.arm.idx.length > 0 && parts[''].idx.length > 0, f);
+  }
+});
+
+test('tourne-disque : la lecture fait tourner le plateau tant que le disque est là', () => {
+  const k = withState(BLOCK.TOURNE_DISQUE, { facing: 'n', disque: true });
+  let block = k;
+  const world = { getBlock: () => block, setHidden: () => null };
+  const anims = new StationAnimations({ world });
+  const r = anims.play({ x: 0, y: 0, z: 0, num: k, disc: { color: '#f0b860' } });
+  assert.ok(r);
+  for (let i = 0; i < 300; i++) anims.update(0.05);
+  assert.equal(anims.count, 1, 'tourne encore après 15 s');
+  assert.ok(r.spin > 20, 'le plateau a pris sa vitesse');
+  assert.ok(Math.abs(r.pose.arm.angle - r.frame.armAngle) < 1e-6, 'tête sur le disque');
+  block = withState(BLOCK.TOURNE_DISQUE, { facing: 'n', disque: false });
+  anims.update(0.05);
+  assert.equal(anims.count, 0, 'disque retiré : arrêt');
+});
+
+test("table d'enchantement : modèle 3D (velours à 12/16), plus un bloc plein", async () => {
+  const { TABLE_TOP } = await import('../src/render/enchantTable.js');
+  const def = BLOCK_DEFS[BLOCK.TABLE_ENCHANTEMENT];
+  assert.equal(def.model, 'enchanting');
+  assert.equal(def.fullCube, false);
+  const top = Math.max(...modelBoxes(def).filter((b) => b[6] === 'ecloth').map((b) => b[4]));
+  assert.equal(top, TABLE_TOP);
+  const kind = STATION_MODELS.enchanting.kind;
+  for (let r = 0; r < 5; r++) assert.ok(Array.isArray(stationPixel(kind, r, 2, 5, 6)));
+});

@@ -873,7 +873,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': pushStation(t, def, x, y, z, tint); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': pushStation(t, def, x, y, z, tint); return;
     case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
     case 'scaffold': case 'straw_bed': case 'pickle': case 'big_leaf': case 'azalea': case 'howler': case 'mannequin':

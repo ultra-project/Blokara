@@ -29,6 +29,8 @@ export const OPEN_DISTANCE = 4.5;
 /** Durées de la transe d'enchantement (s). */
 export const CHARGE_TIME = 0.55;
 export const BURST_TIME = 2.6;
+/** Hauteur de la nappe de velours du modèle 3D (stationModels.js, enchanting) : le sceau s'y pose. */
+export const TABLE_TOP = 12 / 16;
 
 const rnd = (a, b) => a + Math.random() * (b - a);
 const clamp01 = (v) => Math.max(0, Math.min(1, v));
@@ -434,7 +436,7 @@ export class EnchantTables {
     // Sceau : deux couches qui tournent en sens contraire, juste au-dessus du plateau.
     const sigilA = add(R.sigilTex, 0x9a4dff, 1.7, 1.7, -Math.PI / 2);
     const sigilB = add(R.sigilTex, 0xff7ae8, 1.05, 1.05, -Math.PI / 2);
-    sigilA.position.y = 1.012; sigilB.position.y = 1.016;
+    sigilA.position.y = TABLE_TOP + 0.012; sigilB.position.y = TABLE_TOP + 0.016;
     // Halo derrière le livre (tourné vers le joueur avec lui).
     const halo = new THREE.Mesh(R.plane, R.additive(R.haloTex, 0x7a2cff));
     halo.renderOrder = 10;
@@ -470,7 +472,7 @@ export class EnchantTables {
 
   /** Point où plongent les runes : le cœur du livre. */
   bookPoint(rig) {
-    return { x: rig.x + 0.5, y: rig.y + 1.32 + Math.sin(this.time * 2) * 0.05, z: rig.z + 0.5 };
+    return { x: rig.x + 0.5, y: rig.y + 1.22 + Math.sin(this.time * 2) * 0.05, z: rig.z + 0.5 };
   }
 
   /** Rune qui part de (sx, sy, sz) et retombe dans le livre au bout de `life` secondes, en arc. */
@@ -505,7 +507,7 @@ export class EnchantTables {
     }
     // Poussière d'étoile violette qui monte du plateau.
     if (Math.random() < dt * (1 + rig.open * 3)) {
-      P.spawn(rig.x + rnd(0.1, 0.9), rig.y + 1.05, rig.z + rnd(0.1, 0.9), rnd(-0.05, 0.05), rnd(0.25, 0.5), rnd(-0.05, 0.05),
+      P.spawn(rig.x + rnd(0.1, 0.9), rig.y + TABLE_TOP + 0.05, rig.z + rnd(0.1, 0.9), rnd(-0.05, 0.05), rnd(0.25, 0.5), rnd(-0.05, 0.05),
         rnd(1.2, 2), rnd(0.035, 0.06), 0.7, 0.4, 1, 0.9, SHAPE.GLOW, -0.05, 0.3, FLAG.FADE | FLAG.SHRINK);
     }
   }
@@ -515,7 +517,7 @@ export class EnchantTables {
     const P = this.particles?.pool;
     B.t += dt;
     const k = 0.6 + B.power * 0.8; // intensité selon le coût
-    const cx = rig.x + 0.5, cz = rig.z + 0.5, top = rig.y + 1;
+    const cx = rig.x + 0.5, cz = rig.z + 0.5, top = rig.y + TABLE_TOP;
     if (B.t < CHARGE_TIME) {
       // 1. Appel : runes en masse depuis une sphère autour de la table.
       const want = Math.round(dt * 110 * k);
@@ -619,7 +621,7 @@ export class EnchantTables {
     const lift = (B ? 0.18 * (charge < 1 ? easeOut(charge) : after) : 0) + 0.04 * rig.open;
     const shake = B && charge < 1 ? Math.sin(t * 70) * 0.012 * charge : 0;
     const s = rig.appear;
-    rig.bookHolder.position.set(shake, 1.3 + bob + lift, -shake);
+    rig.bookHolder.position.set(shake, 1.2 + bob + lift, -shake);
     rig.bookHolder.rotation.set(0, rig.yaw, 0);
     rig.book.group.rotation.set(-0.38 + 0.12 * (1 - rig.open), 0, 0);
     rig.bookHolder.scale.setScalar(s * (1 + (B ? 0.12 * after : 0)));
@@ -665,7 +667,7 @@ export class EnchantTables {
       const h = 2 + 9 * easeOut(Math.min(1, since / 0.25));
       const w = (0.8 * (1 - u) + 0.05) * (0.75 + 0.35 * (B?.power ?? 0.5));
       rig.pillar.scale.set(w, h, w);
-      rig.pillar.position.set(0, 1 + h / 2, 0);
+      rig.pillar.position.set(0, TABLE_TOP + h / 2, 0);
       rig.pillar.rotation.y = rig.spin * 0.5;
       rig.pillar.material.opacity = 0.42 * (1 - u);
       rig.core.scale.set(w * 0.35, h * 1.02, w * 0.35);

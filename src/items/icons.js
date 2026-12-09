@@ -1297,6 +1297,51 @@ export function stationPixel(kind, role, face, x, y) {
     if (role === 2) return Math.hypot((x % 4) + 0.5 - 2, (y % 4) + 0.5 - 2) > 1.6 ? [0.24, 0.17, 0.1] : [0.66, 0.5, 0.31];
     return mul([0.3, 0.21, 0.13], (x + y) % 3 === 0 ? 0.7 : g);
   }
+  if (kind === 13) {
+    const walnut = [0.26, 0.14, 0.075], alu = [0.72, 0.74, 0.77];
+    const r = Math.hypot((x % 16) + 0.5 - 8, (y % 16) + 0.5 - 8);
+    switch (role) {
+      case 0: return mul(walnut, (0.8 + 0.4 * hashPix(x >> 1, y, 131)) * (top ? 0.75 : 1));
+      case 1: return mul(brass, g);
+      case 2: {
+        const lx = x % 16;
+        if (lx >= 2 && lx <= 13 && y >= 4 && y <= 8) {
+          if (lx === 2 || lx === 13 || y === 4 || y === 8) return mul(brass, 0.85);
+          return mul([0.4, 0.29, 0.17], (lx + (y >> 1)) % 2 ? 0.7 : 1);
+        }
+        return mul(walnut, 0.8 + 0.4 * hashPix(x >> 1, y, 131));
+      }
+      case 3: return mul([0.09, 0.075, 0.07], g);
+      case 4: return top ? alu : mul(alu, x % 2 ? 0.55 : 1.25);
+      case 5: return mul([0.1, 0.1, 0.11], Math.floor(r) % 2 ? 0.65 : 1);
+      case 6: return top ? mul([0.05, 0.05, 0.06], (Math.floor(r * 1.5) % 2 ? 1.3 : 0.8) + (Math.abs((x % 16) - (y % 16)) < 1 && r > 2.5 ? 2 : 0)) : [0.06, 0.06, 0.07];
+      case 7: return r > 1.45 ? [0.9, 0.75, 0.35] : [0.78, 0.16, 0.14];
+      case 8: return mul([0.78, 0.8, 0.84], top ? 1.15 : 0.9);
+      case 9: return mul(brass, g);
+      case 10: return [0.13, 0.13, 0.14];
+      case 11: return mul(brass, x % 2 ? 0.7 : 1.2);
+      default: return [0.07, 0.07, 0.08];
+    }
+  }
+  if (kind === 14) {
+    switch (role) {
+      case 0: {
+        const lx = x % 16;
+        if (!top && y >= 5 && y <= 7 && lx >= 4 && lx <= 11 && (lx - 4) % 3 < 2 && hashPix(x, y, 141) > 0.42) return [0.75, 0.5, 1];
+        return mul([0.075, 0.05, 0.11], 0.8 + 0.6 * hashPix(x, y, 142));
+      }
+      case 1: return mul([0.4, 0.86, 0.84], [1.3, 1.05, 0.85, 0.7][(x + y) % 4]);
+      case 2: {
+        const lx = x % 16, ly = y % 16;
+        if (top && (lx === 1 || lx === 14 || ly === 1 || ly === 14)) return [0.95, 0.74, 0.28];
+        if (top) { const q = Math.hypot(lx + 0.5 - 8, ly + 0.5 - 8); if (Math.abs(q - 4.8) < 0.5) return [0.76, 0.59, 0.22]; }
+        if (!top && y === 10) return x % 2 ? [0.28, 0.03, 0.05] : [0.95, 0.74, 0.28];
+        return mul([0.55, 0.06, 0.09], g);
+      }
+      case 3: return y === 6 ? (x % 2 ? [0.25, 0.03, 0.04] : [0.95, 0.74, 0.28]) : mul([0.55, 0.06, 0.09], g);
+      default: return mul([0.6, 0.35, 0.88], (x + y) % 2 ? 0.8 : 1.25);
+    }
+  }
   const oakL = [0.56, 0.39, 0.22], w0 = [0.72, 0.18, 0.16], w1 = [0.2, 0.38, 0.62], w2 = [0.92, 0.86, 0.66];
   switch (role) {
     case 0: return mul(oakL, g);
@@ -1359,7 +1404,7 @@ function drawDepthBoxes(ctx, boxes, pixel) {
 
 function drawStationIcon(ctx, def) {
   const model = STATION_MODELS[def.model];
-  const sdef = BLOCK_DEFS[withState(def.num, def.model === 'composter' ? { level: 6 } : { facing: 's' })];
+  const sdef = BLOCK_DEFS[withState(def.num, def.model === 'composter' ? { level: 6 } : { facing: 's', disque: true })];
   const boxes = modelBoxes(sdef).map((b) => [...b.slice(0, 6).map((v) => v * 16), b[6]]);
   drawDepthBoxes(ctx, boxes, (b, face, x, y, endX) => {
     const alongX = stationEndsX(model, b[6], b, 's');
@@ -1946,7 +1991,7 @@ function drawBlockIcon(ctx, def) {
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
     case 'chest': drawChestIcon(ctx, def); return;
     case 'workbench': drawWorkbenchIcon(ctx, def); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': drawStationIcon(ctx, def); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': drawStationIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }

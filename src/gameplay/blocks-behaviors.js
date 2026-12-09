@@ -437,7 +437,7 @@ registerPlacement('slab', (ctx) => {
 
 // Postes de travail (table de forge, de cartographie, d'archerie, métier à tisser) : façade vers le joueur ;
 // on bute sur l'enveloppe du modèle.
-for (const model of ['smithing', 'cartography', 'fletching', 'loom', 'alembic']) {
+for (const model of ['smithing', 'cartography', 'fletching', 'loom', 'alembic', 'jukebox']) {
   registerPlacement(model, (ctx) => {
     remember(ctx);
     return one(ctx, withState(ctx.num, { facing: OPPOSITE[lookFacing(ctx.yaw)] }));

@@ -23,7 +23,6 @@ export const PATTERN = Object.fromEntries(PATTERNS.map((p, i) => [p, i]));
  * 2 × style + axe tourné (0 foin, 1 pilier, 2 composteur).
  */
 export const BLOCK_STYLE = {
-  table_enchantement: 1, // table : livre ouvert et runes
   lampadaire: 1, phare: 1, // pierre lumineuse : lanterne à croisillons
   marquage_route: 1, // pierre polie : peinture au sol sur enrobé
   ancre_retour: 1, // obsidienne : cœur lumineux
