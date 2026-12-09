@@ -685,7 +685,11 @@ export class Player {
     // Blocs utilisables (sauf accroupi, pour pouvoir poser contre).
     if (tg && !this.sneaking) {
       if (useBlock({ world: this.world, player: this, x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id })) return;
-      if (BLOCK_DEFS[tg.id].key === 'etabli') { this.onOpenScreen('etabli'); return; }
+      if (BLOCK_DEFS[tg.id].key === 'etabli') {
+        this.onOpenScreen('etabli');
+        events.emit('workbench:open', { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id, world: this.world });
+        return;
+      }
       // Tailleur de pierre, meule, enclume, table de forge (src/gameplay/stations.js).
       const station = stationOf(tg.id);
       if (station) { this.onOpenScreen(station, { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z }); return; }
