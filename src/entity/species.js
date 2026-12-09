@@ -34,6 +34,12 @@
 //   blockLightMax               n'apparaît pas si la lumière de bloc dépasse cette valeur
 //   avoids                      clé du bloc qu'elle fuit (sanglier : champylium biscornu)
 //   followRange                 portée de repérage propre à l'espèce (spectre : 48 blocs)
+//   zombifiesTo                 hors de la Fournaise, se change au bout de 15 s en cette espèce zombifiée
+//   undead                      mort-vivant (chevaux, dromadaire momie…) : ni nourriture ni reproduction
+//   curable                     villageois zombie : espèce rendue par la guérison (faiblesse + pomme dorée)
+//   weakens                     squelette des sables : secondes de faiblesse infligées par flèche
+//   young                       hostile qui peut être petit (sanglier zombifié né d'un petit sanglier ardent)
+//   swarms                      lépisme : blessé, il réveille les lépismes cachés dans la roche infestée voisine
 //
 // Créatures d'Élise (dimension du droit : ville moderne, palais de justice, cour internationale) :
 //   elise                       n'apparaît que dans Élise (et ni les créatures de surface ni celles de la Fournaise là-bas)
@@ -214,6 +220,45 @@ export const SPECIES = {
     hp: 20, width: 0.6, height: 1.9, hostile: true, speed: 1.2, runSpeed: 3.2, eye: 1.65, burns: true,
     ranged: true, attackInterval: 1.8, chills: 4,
   },
+  // --- Lot 6b : morts-vivants et variantes ------------------------------------------------------------
+  // Chevaux morts-vivants : paisibles, ils sortent de terre la nuit dans les grandes étendues ; on peut les
+  // seller et les monter (`undead` : le soleil ne les brûle pas, mais ils ne se nourrissent ni ne se reproduisent).
+  cheval_zombie: {
+    hp: 15, width: 1.3, height: 1.6, speed: 1.5, runSpeed: 4.6, eye: 1.5, category: 'hostile', undead: true, safeFall: 4,
+  },
+  cheval_squelette: {
+    hp: 15, width: 1.3, height: 1.6, speed: 1.7, runSpeed: 5.2, eye: 1.5, category: 'hostile', undead: true, safeFall: 6,
+    amphibious: true, swimSpeed: 3.2,
+  },
+  // Villageois zombie : garde son métier ; affaibli (potion de faiblesse) puis nourri d'une pomme dorée, il guérit.
+  villageois_zombie: {
+    hp: 20, width: 0.6, height: 1.9, hostile: true, speed: 1.1, runSpeed: 3.2, eye: 1.62, burns: true, undead: true,
+    melee: 3, attackInterval: 1.0, curable: 'villageois',
+  },
+  // Araignée venimeuse : petite araignée bleu nuit des galeries de mines, sa morsure empoisonne.
+  araignee_venimeuse: {
+    hp: 12, width: 0.7, height: 0.5, hostile: true, dayNeutral: true, speed: 1.8, runSpeed: 4.6, eye: 0.35,
+    melee: 2, attackInterval: 1.0, climbs: true, leaps: true, safeFall: 12, poisons: 7, modelScale: 0.62,
+  },
+  // Lépisme : insecte argenté qui se cache dans la roche infestée ; blessé, il réveille ses voisins.
+  lepisme: {
+    hp: 8, width: 0.4, height: 0.3, hostile: true, speed: 1.6, runSpeed: 4.0, eye: 0.15, melee: 1, attackInterval: 0.8,
+    swarms: true,
+  },
+  // Squelettes de biome : celui des marais, couvert de mousse et de champignons, tire des flèches
+  // empoisonnées ; celui des sables, blanchi et craquelé par le soleil, tire des flèches qui affaiblissent.
+  squelette_marais: {
+    hp: 16, width: 0.6, height: 1.9, hostile: true, speed: 1.2, runSpeed: 3.2, eye: 1.65, burns: true,
+    ranged: true, attackInterval: 2.0, poisons: 4,
+  },
+  squelette_sables: {
+    hp: 16, width: 0.6, height: 1.9, hostile: true, speed: 1.2, runSpeed: 3.2, eye: 1.65,
+    ranged: true, attackInterval: 2.0, weakens: 8,
+  },
+  // Dromadaire momie : monture morte-vivante du désert, sortie des sables la nuit ; se selle et se monte.
+  dromadaire_momie: {
+    hp: 32, width: 1.6, height: 2.3, speed: 1.2, runSpeed: 3.4, eye: 2.1, category: 'hostile', undead: true, safeFall: 4,
+  },
   // Brigand : bandit des grands chemins, armé d'un arc.
   brigand: {
     hp: 24, width: 0.6, height: 1.9, hostile: true, speed: 1.3, runSpeed: 3.4, eye: 1.62, ranged: true,
@@ -232,7 +277,7 @@ export const SPECIES = {
   // --- Fournaise -------------------------------------------------------------------------------
   groinard: {
     hp: 16, width: 0.6, height: 1.95, speed: 1.2, runSpeed: 3.6, eye: 1.7, nether: true, category: 'hostile',
-    neutral: true, piglin: true, melee: 5, attackInterval: 1.0, pack: true, blockLightMax: 11,
+    neutral: true, piglin: true, melee: 5, attackInterval: 1.0, pack: true, blockLightMax: 11, zombifiesTo: 'groinard_zombifie',
   },
   groinard_zombifie: {
     hp: 20, width: 0.6, height: 1.95, speed: 1.0, runSpeed: 3.4, eye: 1.7, nether: true, fireImmune: true,
@@ -241,7 +286,7 @@ export const SPECIES = {
   sanglier_ardent: {
     hp: 40, width: 1.3, height: 1.4, hostile: true, speed: 1.2, runSpeed: 3.8, eye: 1.0, nether: true,
     melee: 6, attackInterval: 1.5, charges: true, food: 'champignon_carmin', babyChance: 0.2, avoids: 'champylium_biscornu',
-    blockLightMax: 11,
+    blockLightMax: 11, zombifiesTo: 'sanglier_zombifie',
   },
   flambeur: {
     hp: 20, width: 0.7, height: 1.8, hostile: true, speed: 1.0, runSpeed: 2.6, eye: 1.5, nether: true, fireImmune: true,
@@ -258,6 +303,16 @@ export const SPECIES = {
   spectre: {
     hp: 10, width: 3.6, height: 3.6, hostile: true, speed: 1.0, runSpeed: 2.0, eye: 2.0, nether: true, fireImmune: true,
     ghast: true, flySpeed: 1.6, attackInterval: 3.0, safeFall: Infinity, blockLightMax: 11, followRange: 48,
+  },
+  // Sanglier zombifié : sanglier ardent pourri hors de la Fournaise ; il charge tout ce qui bouge.
+  sanglier_zombifie: {
+    hp: 40, width: 1.3, height: 1.4, hostile: true, speed: 1.1, runSpeed: 3.6, eye: 1.0, fireImmune: true, undead: true,
+    melee: 6, attackInterval: 1.5, charges: true, blockLightMax: 11, young: true,
+  },
+  // Groinard barbare : garde des bastions, en cuir noir et or, hache dorée ; il n'accepte aucun troc.
+  groinard_barbare: {
+    hp: 50, width: 0.6, height: 1.95, hostile: true, speed: 1.2, runSpeed: 3.8, eye: 1.7, nether: true,
+    melee: 9, attackInterval: 1.2, blockLightMax: 11, knockbackResist: 0.3,
   },
   arpenteur: {
     hp: 20, width: 0.9, height: 1.7, speed: 1.3, runSpeed: 3.0, eye: 1.5, nether: true, fireImmune: true,
@@ -380,6 +435,8 @@ export const VARIANTS = {
   lama: [['creme', 0.35], ['brun', 0.3], ['blanc', 0.2], ['gris', 0.15]],
   lama_marchand: [['creme', 0.35], ['brun', 0.3], ['blanc', 0.2], ['gris', 0.15]],
   marchand_ambulant: [['marchand', 1]],
+  villageois_zombie: [['fermier', 0.2], ['forgeron', 0.07], ['erudit', 0.07], ['armurier', 0.07], ['boucher', 0.07], ['cartographe', 0.06],
+    ['pretre', 0.06], ['pecheur', 0.08], ['flechier', 0.07], ['tanneur', 0.07], ['macon', 0.06], ['berger', 0.06], ['outilleur', 0.06]],
   grenouille: [['vert', 0.5], ['brun', 0.3], ['gris', 0.2]],
   hippocampe: [['jaune', 0.4], ['orange', 0.35], ['corail', 0.25]],
   axolotl: [['rose', 0.4], ['sauvage', 0.3], ['or', 0.25], ['bleu', 0.05]],

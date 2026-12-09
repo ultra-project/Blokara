@@ -3501,6 +3501,325 @@ function tetard() {
   };
 }
 
+// --- Lot 6b : morts-vivants et variantes ---------------------------------------------------------------
+
+/** Repeint toutes les pièces, pixels lumineux compris : fn(couleur, pixel, nom de la pièce). */
+function retintAll(def, fn) {
+  for (const part of def.parts) {
+    if (!part.paint) continue;
+    const base = part.paint, name = part.name;
+    part.paint = (p) => fn(base(p), p, name);
+  }
+  return def;
+}
+
+/** Cheval zombie : robe verdâtre marbrée de pourriture, plaie au flanc qui laisse voir les côtes, mâchoire à nu. */
+function cheval_zombie() {
+  const hide = rgb(0x5f7a50), hideDark = rgb(0x405636), pale = rgb(0x8aa27a), raw = rgb(0x7e3a32);
+  const bone = rgb(0xdcd2b4), hollow = rgb(0x261e1a), mane = rgb(0x262c20);
+  const rot = (p) => {
+    const n = vnoise(p.mx * 5, p.my * 5, p.mz * 5, 1201);
+    if (n > 0.72) return hideDark;
+    if (n < 0.26) return pale;
+    return hash(Math.round(p.mx * 40), Math.round(p.my * 40), Math.round(p.mz * 40), 1202) > 0.9 ? mul(hide, 0.85) : hide;
+  };
+  return retintAll(cheval('bai'), (c, p, name) => {
+    if (name === 'body' && (p.face === 'px' || p.face === 'nx')) {
+      // Plaie au flanc : bord à vif, côtes blanches sur le creux sombre du ventre.
+      const w = vnoise(p.mx * 4, p.my * 4, p.mz * 4, 1203) + (0.22 - Math.abs(p.mz - 0.08)) * 0.9;
+      if (p.my > 0.98 && p.my < 1.3 && w > 0.62) {
+        if (w < 0.7) return raw;
+        return (Math.round(p.mz * 20) % 2 === 0) ? bone : hollow;
+      }
+    }
+    if (name === 'mane' || name === 'tail') return hash(p.i, p.j, p.face.charCodeAt(1), 1205) > 0.55 ? mul(mane, 0.6) : mane;
+    if (name === 'legFL') {
+      if (p.y < -0.74) return rgb(0x23201c);                                            // sabots
+      if (p.y < -0.42 && p.face === 'pz' && vnoise(p.mx * 9, p.my * 9, 1, 1207) > 0.55) return bone; // canon à nu
+    }
+    if (name === 'head') {
+      if (p.face === 'pz') {
+        if (p.j === p.H - 1) return p.i % 2 ? bone : hollow;                            // dents découvertes
+        if (lum(c) < 0.1) return [196, 224, 110, 1];                                     // yeux vitreux
+      }
+      if ((p.face === 'px' || p.face === 'nx') && p.y < -0.04 && p.z > 0.02 && vnoise(p.mx * 8, p.my * 8, p.mz * 8, 1209) > 0.5) return bone; // mâchoire
+    }
+    return rot(p);
+  });
+}
+
+/** Cheval squelette : échine, côtes et bassin d'os blanchis sur le creux du corps, crâne aux orbites bleutées. */
+function cheval_squelette() {
+  const bone = rgb(0xe8e0ca), boneDark = rgb(0xb4a88a), hollow = rgb(0x1e1a18), marrow = rgb(0x8e826a);
+  const ring = (v, n) => (Math.round(v * n) % 2 === 0 ? bone : boneDark);
+  return retintAll(cheval('blanc'), (c, p, name) => {
+    switch (name) {
+      case 'body': {
+        if (p.face === 'py') return Math.abs(p.mx) < 0.05 ? ring(p.mz, 22) : p.mz < -0.28 ? bone : hollow; // échine, bassin
+        if (p.face === 'ny') return Math.abs(p.mx) < 0.04 && p.mz > 0.2 ? bone : hollow;                    // sternum
+        if (p.face === 'pz') return Math.abs(p.mx) < 0.05 || p.my > 1.3 ? bone : hollow;                    // poitrail
+        if (p.face === 'nz') return p.my > 1.0 && Math.abs(p.mx) > 0.08 ? bone : Math.abs(p.mx) < 0.04 ? boneDark : hollow; // croupe
+        if (p.mz < -0.3) return p.my > 1.0 ? (vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1213) > 0.7 ? boneDark : bone) : hollow; // os de la hanche
+        if (p.my > 1.3) return boneDark;                                                                     // attache des côtes
+        return Math.round((p.mz + 0.3) * 17) % 2 === 0 && p.my > 0.9 - (p.mz + 0.3) * 0.1 ? bone : hollow; // côtes
+      }
+      case 'neck': return p.face === 'nz' || p.face === 'py' ? ring(p.my + p.mz, 18) : Math.round((p.my + p.mz) * 18) % 2 === 0 ? boneDark : hollow; // vertèbres
+      case 'mane': return p.j % 2 === 0 ? bone : hollow;                                    // apophyses
+      case 'tail': return ring(p.y, 22);
+      case 'legFL':
+        if (p.y < -0.78) return boneDark;                                                   // sabot d'os
+        if (Math.abs(p.y + 0.44) < 0.04 || p.y > -0.06) return boneDark;                     // genou, épaule
+        return p.face === 'px' && Math.abs(p.z) < 0.02 ? marrow : bone;
+      case 'head': {
+        if (p.face === 'pz') {
+          if (p.j >= p.H - 2) return (p.i + p.j) % 2 ? bone : hollow;                       // deux rangées de dents
+          if (p.j === 1 && (p.i === 1 || p.i === p.W - 2)) return hollow;                    // naseaux
+          return bone;
+        }
+        if (p.face === 'px' || p.face === 'nx') {
+          const sock = Math.hypot(p.z + 0.12, p.y - 0.04);
+          if (sock < 0.035) return [140, 220, 255, 1];                                       // lueur au fond de l'orbite
+          if (sock < 0.07) return hollow;
+          if (Math.abs(p.y + 0.06) < 0.015 && p.z > -0.05) return boneDark;                 // jointure de la mâchoire
+          if (p.z > 0.08 && p.y < -0.06) return (Math.round(p.z * 40) % 2) ? bone : hollow; // dents de côté
+        }
+        if (p.face === 'py' && Math.abs(p.x) < 0.015) return boneDark;                       // suture du crâne
+        return bone;
+      }
+      default: return bone;
+    }
+  });
+}
+
+/** Villageois zombie : peau verdie, robe du métier salie et déchirée, bras tendus en avant, yeux de braise. */
+function villageois_zombie(key = 'fermier') {
+  const def = villageois(key);
+  const style = VILLAGER_ROBES[key] ?? VILLAGER_ROBES.fermier;
+  const skin = rgb(0x6a8a48), skinDark = rgb(0x4c6834), skinPale = rgb(0x8aa868), grime = [62, 58, 44];
+  const SKIN = [rgb(0xc89a78), rgb(0xa87a5a)], HAIR = rgb(0x4a3424), EYE = rgb(0x2e6a3a);
+  const same = (a, b) => Math.abs(a[0] - b[0]) + Math.abs(a[1] - b[1]) + Math.abs(a[2] - b[2]) < 3;
+  const flesh = (p) => {
+    const n = vnoise(p.mx * 7, p.my * 7, p.mz * 7, 1211);
+    return n > 0.7 ? skinDark : n < 0.3 ? skinPale : skin;
+  };
+  const dirty = (c, p) => {
+    if (vnoise(p.mx * 8, p.my * 8, p.mz * 8, 1215) > 0.79) return flesh(p);                 // accrocs : la peau verte dessous
+    const h = hash(Math.round(p.mx * 40), Math.round(p.my * 40), Math.round(p.mz * 40), 1217);
+    if (h > 0.9) return mix(c, [40, 34, 26], 0.6);                                       // taches de terre
+    return mix(c, grime, 0.32 + vnoise(p.mx * 3, p.my * 3, p.mz * 3, 1219) * 0.2);
+  };
+  def.parts = def.parts.filter((q) => q.name !== 'arms');
+  retintAll(def, (c, p, name) => {
+    if (same(c, SKIN[0])) return flesh(p);
+    if (same(c, SKIN[1])) return skinDark;
+    if (name === 'head' && same(c, EYE)) return [255, 150, 40, 1];
+    if (name === 'head' && p.face === 'pz' && p.j === 5 && p.i >= 1 && p.i <= p.W - 2) return p.i % 2 ? rgb(0xd8d0b0) : rgb(0x1e1a16); // bouche édentée
+    if (same(c, HAIR)) return hash(p.i, p.j, p.face.charCodeAt(1), 1221) > 0.4 ? rgb(0x2c2a22) : flesh(p);          // cheveux clairsemés
+    return dirty(c, p);
+  });
+  const robe = rgb(style.robe);
+  const armPaint = (p) => {
+    if (p.y < -0.2) return p.y < -0.27 && p.face === 'ny' ? skinDark : flesh(p);           // mains
+    if (Math.abs(p.y + 0.18) < 0.02) return dirty(rgb(style.trim), p);                     // poignet
+    return dirty(Math.round(p.my * 20) % 4 === 0 ? mul(robe, 0.88) : robe, p);
+  };
+  const arm = { parent: 'torso', size: [0.16, 0.6, 0.16], center: [0, -0.26, 0], paint: armPaint };
+  def.parts.push(
+    { ...arm, name: 'armL', geo: 'zarm', pivot: [0.31, 0.64, 0.02], rot: [-1.45, 0, 0] },
+    { ...arm, name: 'armR', geo: 'zarm', pivot: [-0.31, 0.64, 0.02], rot: [-1.2, 0, 0] },
+  );
+  def.kind = 'zombie';
+  return def;
+}
+
+/** Araignée venimeuse : plus petite, chitine bleu nuit, chevrons turquoise, crochets luisants de venin. */
+function araignee_venimeuse() {
+  const deep = rgb(0x0c1420), navy = rgb(0x1c2c44), teal = rgb(0x2a9a9a), tealDark = rgb(0x1a6a70), hair = rgb(0x34486a);
+  return retintAll(araignee(), (c, p, name) => {
+    if (c[3]) return c;                                                                     // six yeux rouges
+    if ((name === 'fangL') && p.y < -0.02) return [120, 255, 150, 1];                       // goutte de venin
+    if (c[0] > 150 && c[1] > 100) return vnoise(p.mx * 20, p.my * 20, p.mz * 20, 1225) > 0.5 ? teal : tealDark; // chevrons
+    if (name === 'abdomen' && p.face === 'ny') return mix(deep, teal, 0.15);
+    const L = lum(c);
+    if (L > 0.3) return hair;
+    return mix(deep, navy, Math.min(1, L * 4.5));
+  });
+}
+
+/** Lépisme : petit insecte argenté en écailles, corps segmenté qui ondule, longues antennes et trois soies. */
+function lepisme() {
+  const silver = rgb(0x9aa2aa), sheen = rgb(0xdce2e8), dark = rgb(0x4e5660), blue = rgb(0x8496b0), belly = rgb(0xbcb4a2);
+  const scales = (d) => (p) => {
+    if (p.face === 'ny') return belly;
+    if (p.z < -d / 2 + 0.012 && p.face !== 'nz') return dark;                               // bord de l'anneau
+    if (p.face === 'py' && Math.abs(p.x) < 0.012) return sheen;                             // reflet de l'échine
+    const n = vnoise(p.mx * 40, p.my * 40, p.mz * 40, 1231);
+    return n > 0.7 ? sheen : n < 0.26 ? blue : silver;
+  };
+  const seg = (name, parent, size, pivot, center) => ({ name, parent, size, pivot, center, paint: scales(size[2]) });
+  return {
+    kind: 'silverfish', density: 64,
+    parts: [
+      seg('s0', undefined, [0.2, 0.12, 0.12], [0, 0.075, 0.1], [0, 0, -0.04]),
+      {
+        name: 'head', parent: 's0', size: [0.15, 0.1, 0.09], pivot: [0, -0.005, 0.02], center: [0, 0, 0.045],
+        paint: (p) => {
+          if ((p.face === 'px' || p.face === 'nx') && Math.abs(p.y - 0.015) < 0.016 && Math.abs(p.z - 0.01) < 0.016) return rgb(0x0c0c10); // yeux
+          if (p.face === 'pz' && p.y < -0.02) return rgb(0x6a6258);                         // pièces buccales
+          return scales(0.09)(p);
+        },
+      },
+      seg('s1', 's0', [0.22, 0.12, 0.12], [0, 0, -0.1], [0, 0, -0.055]),
+      seg('s2', 's1', [0.19, 0.105, 0.11], [0, 0, -0.11], [0, -0.005, -0.05]),
+      seg('s3', 's2', [0.14, 0.085, 0.095], [0, 0, -0.1], [0, -0.012, -0.045]),
+      seg('s4', 's3', [0.09, 0.065, 0.08], [0, 0, -0.09], [0, -0.018, -0.04]),
+      { name: 'antL', parent: 'head', geo: 'ant', size: [0.012, 0.012, 0.2], pivot: [0.04, 0.03, 0.08], center: [0, 0, 0.1], rot: [-0.35, 0.45, 0], paint: (p) => (p.z > 0.06 ? rgb(0xc8ccd2) : rgb(0x6a7078)) },
+      { name: 'antR', parent: 'head', geo: 'ant', size: [0.012, 0.012, 0.2], pivot: [-0.04, 0.03, 0.08], center: [0, 0, 0.1], rot: [-0.35, -0.45, 0] },
+      { name: 'cerA', parent: 's4', geo: 'cer', size: [0.012, 0.012, 0.16], pivot: [0, -0.015, -0.075], center: [0, 0, -0.08], rot: [0.12, 0, 0], paint: (p) => (p.z < -0.05 ? rgb(0xc8ccd2) : rgb(0x6a7078)) },
+      { name: 'cerB', parent: 's4', geo: 'cer', size: [0.012, 0.012, 0.16], pivot: [0.02, -0.015, -0.07], center: [0, 0, -0.08], rot: [0.12, 0.55, 0] },
+      { name: 'cerC', parent: 's4', geo: 'cer', size: [0.012, 0.012, 0.16], pivot: [-0.02, -0.015, -0.07], center: [0, 0, -0.08], rot: [0.12, -0.55, 0] },
+      { name: 'legs0', parent: 's0', geo: 'legs', size: [0.3, 0.014, 0.022], pivot: [0, -0.06, -0.02], paint: () => rgb(0x6a7078) },
+      { name: 'legs1', parent: 's1', geo: 'legs', size: [0.3, 0.014, 0.022], pivot: [0, -0.06, -0.04] },
+      { name: 'legs2', parent: 's1', geo: 'legs', size: [0.3, 0.014, 0.022], pivot: [0, -0.06, -0.09] },
+    ],
+  };
+}
+
+/** Squelette des marais : os verdis, mousse et boue séchée, champignons poussés sur le crâne et l'épaule. */
+function squelette_marais() {
+  const def = retintAll(squelette(), (c, p) => {
+    if (c[3]) return [176, 255, 110, 1];                                                    // lueur de feu follet
+    const L = lum(c);
+    if (L < 0.18) return mix(c, [18, 30, 14], 0.45);                                        // creux : vase
+    const m = vnoise(p.mx * 8, p.my * 8, p.mz * 8, 1235);
+    if (m > 0.66) return m > 0.8 ? rgb(0x3a5624) : rgb(0x5a7a32);                           // mousse
+    if (m < 0.22) return rgb(0x7a6a46);                                                     // boue séchée
+    return mix(c, [150, 162, 106], 0.38);                                                   // os verdis
+  });
+  const cap = (red) => (p) => {
+    if (p.face === 'ny') return red ? rgb(0xe0d4bc) : rgb(0x6a4a30);                         // lamelles
+    if (red && hash(p.i, p.j, p.face.charCodeAt(1), 1237) > 0.78) return rgb(0xf4f0e6);     // points blancs
+    const base = red ? rgb(0xc8302a) : rgb(0x9a6a46);
+    return p.face === 'py' && Math.abs(p.x) < 0.02 && Math.abs(p.z) < 0.02 ? mul(base, 1.15) : base;
+  };
+  const stem = () => rgb(0xe6dcc6);
+  def.parts.push(
+    { name: 'mushStemA', parent: 'head', size: [0.05, 0.09, 0.05], pivot: [0.1, 0.44, 0.06], center: [0, 0.045, 0], paint: stem },
+    { name: 'mushCapA', parent: 'head', size: [0.15, 0.06, 0.15], pivot: [0.1, 0.55, 0.06], rot: [0, 0.3, 0.1], paint: cap(true) },
+    { name: 'mushStemB', parent: 'head', size: [0.04, 0.06, 0.04], pivot: [-0.12, 0.44, -0.08], center: [0, 0.03, 0], paint: stem },
+    { name: 'mushCapB', parent: 'head', size: [0.17, 0.04, 0.17], pivot: [-0.12, 0.51, -0.08], rot: [0.12, 0, -0.08], paint: cap(false) },
+    { name: 'mushStemC', parent: 'torso', size: [0.035, 0.05, 0.035], pivot: [0.15, 0.56, 0.02], center: [0, 0.025, 0], paint: stem },
+    { name: 'mushCapC', parent: 'torso', size: [0.11, 0.035, 0.11], pivot: [0.15, 0.6, 0.02], paint: cap(false) },
+    { name: 'vine', parent: 'armR', size: [0.03, 0.34, 0.03], pivot: [0.055, -0.12, 0.02], center: [0, -0.17, 0], paint: (p) => (Math.round(p.y * 30) % 3 === 0 ? rgb(0x3a6a2a) : rgb(0x2a5020)) },
+  );
+  return def;
+}
+
+/** Squelette des sables : os blanchis et craquelés par le soleil, chèche de toile rayée, braises ambrées dans les orbites. */
+function squelette_sables() {
+  const cloth = rgb(0xd6b884), clothDark = rgb(0xa88a5a), stripe = rgb(0x8e3a28);
+  const weave = (p) => {
+    const r = Math.round(p.my * 34 + p.mx * 4);
+    if (r % 6 === 0) return stripe;
+    return vnoise(p.mx * 12, p.my * 12, p.mz * 12, 1241) > 0.62 ? clothDark : cloth;
+  };
+  const def = retintAll(squelette(), (c, p, name) => {
+    if (c[3]) return [255, 192, 86, 1];
+    if (name === 'scarf' || name === 'scarfEnd') return weave(p);
+    const L = lum(c);
+    if (L < 0.18) return mix(c, [62, 44, 26], 0.45);                                        // creux : sable tassé
+    const k = vnoise(p.mx * 16, p.my * 16, p.mz * 16, 1243);
+    if (k > 0.47 && k < 0.51) return rgb(0x8e7a58);                                         // craquelures
+    if (hash(Math.round(p.mx * 48), Math.round(p.my * 48), Math.round(p.mz * 48), 1245) > 0.93) return rgb(0xd8c49a); // grains de sable
+    return mix(c, [252, 244, 226], 0.45);                                                   // os blanchis
+  });
+  def.parts.push(
+    { name: 'wrap', parent: 'head', size: [0.48, 0.13, 0.48], pivot: [0, 0.43, 0], paint: weave },
+    { name: 'wrapTail', parent: 'head', size: [0.14, 0.34, 0.04], pivot: [0.1, 0.42, -0.25], center: [0, -0.17, 0], rot: [0.25, 0, 0.12], paint: (p) => (p.y < -0.13 && hash(p.i, p.j, 0, 1247) > 0.5 ? clothDark : weave(p)) },
+  );
+  return def;
+}
+
+/** Dromadaire momie : emmailloté de bandelettes jaunies dont les trous laissent voir un cuir desséché, yeux de braise. */
+function dromadaire_momie() {
+  const linen = rgb(0xd8c69c), linenDark = rgb(0xb49e6c), hide = rgb(0x6a4a30), hideDark = rgb(0x46301e), gap = rgb(0x8a7650);
+  const wrap = (p) => {
+    const torn = vnoise(p.mx * 6, p.my * 6, p.mz * 6, 1251);
+    if (torn > 0.64) return torn > 0.76 ? hideDark : hide;
+    const band = ((Math.round(p.my * 24 + p.mz * 5 + p.mx * 3) % 6) + 6) % 6;
+    if (band === 0) return gap;
+    if (band === 1) return linenDark;
+    return vnoise(p.mx * 12, p.my * 12, p.mz * 12, 1253) > 0.7 ? mul(linen, 0.9) : linen;
+  };
+  const def = retintAll(dromadaire(), (c, p, name) => {
+    if (name === 'head' && p.face === 'pz' && lum(c) < 0.12) return [255, 180, 64, 1];
+    if (name === 'legFL' && p.y < -1.1) return rgb(0x2a2018);
+    return wrap(p);
+  });
+  const strip = (p) => (p.y < -0.12 && hash(p.i, p.j, 0, 1255) > 0.45 ? linenDark : linen);
+  def.parts.push(
+    { name: 'stripA', parent: 'body', geo: 'strip', size: [0.02, 0.42, 0.09], pivot: [0.31, -0.12, 0.22], center: [0, -0.2, 0], rot: [0.06, 0, 0.05], paint: strip },
+    { name: 'stripB', parent: 'body', geo: 'strip', size: [0.02, 0.42, 0.09], pivot: [-0.31, -0.08, -0.3], center: [0, -0.2, 0], rot: [-0.05, 0, -0.06] },
+    { name: 'stripC', parent: 'neck', size: [0.02, 0.3, 0.07], pivot: [0.11, 0.1, 0.0], center: [0, -0.15, 0], rot: [0.1, 0, 0.1], paint: strip },
+  );
+  return def;
+}
+
+/** Sanglier zombifié : chair rose pourrie marbrée de vert, côtes et crâne à nu, crinière éteinte. */
+function sanglier_zombifie() {
+  const flesh = rgb(0xc4948a), fleshDark = rgb(0x9a6a62), rot = rgb(0x7a8c5a), rotDark = rgb(0x55663e);
+  const bone = rgb(0xe8e0c8), hollow = rgb(0x2a1e1c), mane = rgb(0x8a8c78);
+  const skin = (p) => {
+    const n = vnoise(p.mx * 5, p.my * 5, p.mz * 5, 1261);
+    return n > 0.68 ? rot : n > 0.6 ? rotDark : n < 0.24 ? fleshDark : flesh;
+  };
+  return retintAll(sanglier_ardent(), (c, p, name) => {
+    if (name === 'head' && c[3]) return [214, 255, 150, 1];                                  // yeux blafards
+    if (name === 'mane' || name === 'tail') return hash(p.i, p.j, p.face.charCodeAt(1), 1263) > 0.5 ? mane : mul(mane, 0.66);
+    if (name === 'tuskL') return p.y > 0.08 ? rgb(0xf6f0de) : bone;
+    if (name === 'snout') return p.face === 'pz' && lum(c) < 0.15 ? hollow : mix(flesh, rot, 0.25);
+    if (name === 'legFL' && p.y < -0.19) return rgb(0x2a2420);
+    if (name === 'body' && (p.face === 'px' || p.face === 'nx') && p.my > 0.72 && p.my < 1.16 && Math.abs(p.mz + 0.06) < 0.36
+      && vnoise(p.mx * 3, p.my * 3, p.mz * 3, 1265) > 0.42) return Math.round(p.mz * 14) % 2 === 0 ? bone : hollow; // côtes
+    if (name === 'head' && (p.face === 'py' || p.face === 'px') && vnoise(p.mx * 6, p.my * 6, p.mz * 6, 1267) > 0.58) return bone; // crâne à nu
+    return skin(p);
+  });
+}
+
+/** Groinard barbare : cuir noir clouté d'or, épaulière, balafre, grande hache d'or. */
+function groinard_barbare() {
+  const def = groinard();
+  def.parts = def.parts.filter((q) => !['ingot', 'grip', 'guard', 'blade'].includes(q.name));
+  const black = rgb(0x221e1c), blackHi = rgb(0x3a3430), gold = rgb(0xe8be3c), goldDark = rgb(0xa8801e), scar = rgb(0xa8604c);
+  const leather = (p) => {
+    const h = hash(Math.round(p.mx * 32), Math.round(p.my * 32), Math.round(p.mz * 32), 1271);
+    if (h > 0.94) return gold;                                                              // clous d'or
+    return vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1273) > 0.6 ? blackHi : black;
+  };
+  retintAll(def, (c, p, name) => {
+    if (c[3]) return [255, 90, 40, 1];                                                      // regard rouge
+    const isGold = c[0] > 200 && c[1] > 160 && c[2] < 110;
+    if (isGold) return c;
+    if (name === 'head' && p.face === 'px' && Math.abs(p.y - p.z * 0.9) < 0.025 && p.y > -0.1) return scar; // balafre
+    if ((name === 'torso' || name === 'legL') && lum(c) < 0.36) return leather(p);
+    return c;
+  });
+  const haft = (p) => (Math.abs(p.z + 0.18) < 0.03 || Math.abs(p.z - 0.1) < 0.025 ? goldDark : Math.round(p.z * 40) % 5 === 0 ? rgb(0x3a2414) : rgb(0x5a3a22));
+  def.parts.push(
+    { name: 'pauldron', parent: 'torso', size: [0.26, 0.12, 0.36], pivot: [0.27, 0.6, 0], rot: [0, 0, -0.25], paint: (p) => (p.face === 'py' && (p.i + p.j) % 4 === 0 ? gold : p.j === p.H - 1 ? goldDark : leather(p)) },
+    { name: 'haft', parent: 'armR', size: [0.05, 0.05, 0.78], pivot: [0, -0.52, 0.22], paint: haft },
+    {
+      name: 'axeHead', parent: 'haft', size: [0.045, 0.32, 0.2], pivot: [0, 0.08, 0.3],
+      paint: (p) => {
+        if (p.z > 0.075) return rgb(0xfff0a8);                                             // fil de la lame
+        if (Math.abs(p.y) < 0.03 && p.z < -0.04) return goldDark;                          // douille
+        return vnoise(p.mx * 20, p.my * 20, p.mz * 20, 1275) > 0.6 ? mul(gold, 1.08) : gold;
+      },
+    },
+  );
+  return def;
+}
+
 const DEFS = {
   joueur,
   vache, vache_champignon, cochon, mouton, poulet, zombie, squelette, fleche,
@@ -3512,6 +3831,8 @@ const DEFS = {
   beluga, orque, baleine, requin, raie, meduse, pieuvre, hippocampe, crabe, phoque,
   momie, noye, squelette_givre, sentinelle, bonhomme_givre, rodeur, herboriste, brigand, engoulevent, baudroie,
   lucine, fouisseur,
+  cheval_zombie, cheval_squelette, villageois_zombie, araignee_venimeuse, lepisme, squelette_marais, squelette_sables,
+  dromadaire_momie, sanglier_zombifie, groinard_barbare,
   dragon_braise, dragon_givre, dragon_tempete, dragon_obsidienne, dragon_jade,
   bateau, wagonnet,
   groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
@@ -3707,6 +4028,17 @@ export function animateModel(model, s) {
         P.tipL.rotation.y = 0; P.tipR.rotation.y = 0;
         P.tipL.rotation.z = f * 0.5; P.tipR.rotation.z = -f * 0.5;
       }
+      break;
+    }
+    case 'silverfish': {
+      // Lépisme : le corps ondule d'un anneau à l'autre, plus vite et plus fort quand il court ; les antennes palpent.
+      const sp = 9 + s.amount * 16, amp = 0.1 + s.amount * 0.32;
+      P.s0.rotation.y = Math.sin(s.time * sp) * amp * 0.4;
+      ['s1', 's2', 's3', 's4'].forEach((n, k) => { P[n].rotation.y = Math.sin(s.time * sp - (k + 1) * 1.1) * amp; });
+      P.antL.rotation.x = P.antL.userData.rest[0] + Math.sin(s.time * 7) * 0.2;
+      P.antR.rotation.x = P.antR.userData.rest[0] + Math.sin(s.time * 7 + 1.3) * 0.2;
+      P.antL.rotation.y = P.antL.userData.rest[1] + Math.sin(s.time * 5) * 0.15;
+      P.antR.rotation.y = P.antR.userData.rest[1] - Math.sin(s.time * 5 + 0.7) * 0.15;
       break;
     }
     case 'villager': {

@@ -12,6 +12,9 @@ export const RIDEABLE = {
   ane: { speed: 6, jump: 11 },
   mule: { speed: 7.5, jump: 12, part: 'body' },
   dromadaire: { speed: 5.5, jump: 10.5, part: 'hump' },
+  cheval_zombie: { speed: 7.5, jump: 12.5, part: 'body' },
+  cheval_squelette: { speed: 9, jump: 13, part: 'body' },
+  dromadaire_momie: { speed: 5.2, jump: 10.5, part: 'hump' },
   cochon: { speed: 3.6, jump: 9.6 },
   arpenteur: { speed: 3.8, jump: 9.6 },
 };

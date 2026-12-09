@@ -532,12 +532,14 @@ export class EntityManager {
     const knockback = new THREE.Vector3(dx, 0, dz);
     if (knockback.lengthSq() > 0) knockback.normalize();
     const hit = pl.damage(amount, { source, knockback, attacker });
-    // Créatures inventées : poison (herboriste), faim (momie), lenteur (squelette givré), coups et projectiles.
+    // Créatures inventées : poison (herboriste, squelette des marais, araignée venimeuse), faim (momie), lenteur
+    // (squelette givré), faiblesse (squelette des sables), coups et projectiles.
     const fx = attacker?.base;
     if (hit && fx && pl.vitals?.addEffect && pl.mode !== 'creatif') {
       if (fx.poisons) pl.vitals.addEffect('poison', fx.poisons);
       if (fx.hungers) pl.vitals.addEffect('faim', fx.hungers);
       if (fx.chills) pl.vitals.addEffect('lenteur', fx.chills);
+      if (fx.weakens) pl.vitals.addEffect('faiblesse', fx.weakens);
     }
     if (hit && attacker instanceof Mob && attacker.alive) {
       // Les loups apprivoisés défendent leur maître.
@@ -555,6 +557,7 @@ export class EntityManager {
    */
   hurtTarget(attacker, target, amount, dx, dz) {
     const s = attacker?.base;
+    if (attacker?.status?.type === 'faiblesse') amount = Math.max(0.5, amount - 2); // créature affaiblie
     if (target === this.player) {
       const hit = this.hurtPlayer(attacker, amount, 'mob', dx, dz);
       if (hit && s?.charges && target.velocity) {
@@ -1080,7 +1083,22 @@ export class EntityManager {
     if (player?.position) mob.faceToward(player.position.x - x, player.position.z - z);
     if (player) this.consumeHeld(player);
     events.emit('mob:ambient', { mob, x, y, z, type });
+    this.riseFromGround(mob);
     return mob;
+  }
+
+  /**
+   * Mort-vivant qui sort de terre (chevaux, dromadaire, villageois zombie) : il surgit par à-coups dans un
+   * soulèvement de terre (src/gameplay/morts-vivants.js fait avancer `emerge` et les gerbes).
+   */
+  riseFromGround(mob) {
+    if (!mob?.base.undead || mob.base.nether || this.inNether) return;
+    const p = mob.position;
+    const num = this.world?.getBlock?.(Math.floor(p.x), Math.floor(p.y) - 1, Math.floor(p.z)) ?? 0;
+    if (!SOLID[num]) return;
+    mob.emerge = 1;
+    mob.emergeNum = num;
+    events.emit('mob:emerge', { mob, x: p.x, y: p.y, z: p.z, w: mob.spec.width, h: mob.spec.height, num });
   }
 
   consumeHeld(player) {
@@ -1615,6 +1633,7 @@ export class EntityManager {
           const want = [4, 2, 1][Math.floor(rng() * 3)];
           for (let size = want; size >= 1 && !mob; size /= 2) mob = this.trySpawn(type, mx + 0.5, my, mz + 0.5, { size });
         } else mob = this.trySpawn(type, mx + 0.5, my, mz + 0.5);
+        if (mob && !underground) this.riseFromGround(mob);
         if (mob) spawned++;
       }
       if (spawned > 0) return;
@@ -1783,7 +1802,7 @@ export class EntityManager {
     const p = this.player?.position;
     const near = (e) => !p || e.position.distanceToSquared(p) < SAVE_RADIUS * SAVE_RADIUS;
     const d2 = (e) => (p ? e.position.distanceToSquared(p) : 0) - (e.tamed || e.name || e.saddled ? 1e9 : 0);
-    const kept = (m) => m.category === 'passive' || m.category === 'villager' || !!m.name || !!m.base.metamorph;
+    const kept = (m) => m.category === 'passive' || m.category === 'villager' || !!m.name || !!m.base.metamorph || m.saddled || m.cureTicks > 0;
     const mobs = this.mobs.filter((m) => m.alive && kept(m) && near(m))
       .sort((a, b) => d2(a) - d2(b)).slice(0, SAVE_MAX_MOBS).map((m) => m.serialize());
     const items = this.items.filter((it) => !it.removed && near(it))
@@ -1819,6 +1838,7 @@ export class EntityManager {
       }
       if (Number.isFinite(m.tl)) mob.traderLife = m.tl;
       if (mob.base.metamorph && Number.isFinite(m.mt)) mob.metaTicks = Math.max(1, Math.min(GROW_TICKS, Math.floor(m.mt)));
+      if (mob.base.curable && Number.isFinite(m.cu)) mob.cureTicks = Math.max(1, Math.min(400, Math.floor(m.cu)));
       if (Array.isArray(m.lf) && m.lf.length === 3 && m.lf.every(Number.isInteger)) mob.leash = { x: m.lf[0], y: m.lf[1], z: m.lf[2] };
       else if (m.lp === 1) mob.leash = { player: true };
     }

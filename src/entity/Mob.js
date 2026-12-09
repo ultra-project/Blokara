@@ -32,6 +32,8 @@ const COLD_TINT = new THREE.Color(0.78, 0.72, 1.0); // arpenteur transi, hors de
 const NETHER_MIN_LIGHT = 0.72; // la Fournaise baigne dans une lueur rouge : pas de créature noire
 const NETHER_GLOW = 2.3;       // ni soleil ni lune : la lueur propre des créatures y est renforcée
 const FIRE_TINT = new THREE.Color(1, 0.62, 0.35);
+const CURE_TINT = new THREE.Color(0xffc860);
+const ROT_TINT = new THREE.Color(0x9ad070);
 const SEAT = new THREE.Vector3();
 
 function buildGoals(m) {
@@ -101,7 +103,7 @@ export class Mob {
     this.category = base.category;
 
     this.variant = validVariant(type, opts.variant) ? opts.variant : pickVariant(type, opts.rng ?? Math.random, opts.biome);
-    this.baby = !!opts.baby && (!base.hostile || !!base.food) && !base.swims && !base.flies && type !== 'villageois';
+    this.baby = !!opts.baby && (!base.hostile || !!base.food || !!base.young) && !base.swims && !base.flies && type !== 'villageois';
     this.growTicks = this.baby ? opts.growTicks ?? GROW_TICKS : 0;
     this.sizes = sizesOf(type);   // slime, cube de magma : tailles 4, 2, 1
     this.size = this.sizes ? (this.sizes[opts.size] ? opts.size : 4) : 1;
@@ -140,6 +142,10 @@ export class Mob {
     this.dimTicks = 0;            // calmar luisant éteint après un coup
     this.trusting = false;        // ocelot apprivoisé par le poisson : ne fuit plus
     this.metaTicks = base.metamorph ? GROW_TICKS : 0; // têtard : temps avant la métamorphose
+    this.emerge = 0;              // mort-vivant qui sort de terre (1 → 0, src/gameplay/morts-vivants.js)
+    this.shudder = 0;             // tremblement (guérison, zombification) : 0 à 1
+    this.cureTicks = 0;           // villageois zombie : temps restant avant la guérison
+    this.zombTicks = 0;           // groinard, sanglier ardent hors de la Fournaise : temps avant la zombification
 
     this.body = new Body(base.width, base.height);
     this.body.position.set(x, y, z);
@@ -886,6 +892,22 @@ export class Mob {
       const k = this.vanishTicks / 24;
       sx *= k * k; sy *= 1 + (1 - k) * 0.7;
     }
+    if (this.emerge > 0) {
+      // Mort-vivant qui sort de terre : il monte par à-coups, en se secouant, puis se redresse d'un coup.
+      const k = this.emerge, steps = Math.floor((1 - k) * 6) / 6;
+      const rise = 1 - (steps * 0.6 + (1 - k) * 0.4);
+      g.position.y -= this.spec.height * 1.05 * rise;
+      g.rotation.z += Math.sin(time * 31 + this.id) * 0.09 * k;
+      g.rotation.x += Math.sin(time * 23 + this.id) * 0.06 * k - 0.25 * k;
+    }
+    if (this.shudder > 0 && !this.dead) {
+      // Tremblement de plus en plus violent (guérison du villageois zombie, zombification).
+      const a = this.shudder;
+      g.position.x += Math.sin(time * 57 + this.id) * 0.06 * a;
+      g.position.z += Math.cos(time * 49 + this.id * 3) * 0.06 * a;
+      g.rotation.z += Math.sin(time * 41) * 0.08 * a;
+      sy *= 1 + Math.sin(time * 18) * 0.04 * a;
+    }
     g.scale.set(sx, sy, sx);
 
     if (this.shownClimb > 0.01) g.rotation.x = -this.shownClimb * 1.35;      // l'araignée se plaque au mur
@@ -907,6 +929,8 @@ export class Mob {
     c.setScalar(0.22 + 0.9 * this.shownLight);
     if (this.flash > 0 || this.dead) c.multiply(HURT_TINT).multiplyScalar(1.25);
     else if (this.fireTime > 0) c.lerp(FIRE_TINT, 0.5 + Math.sin(time * 20 + this.id) * 0.15);
+    else if (this.cureTicks > 0) c.lerp(CURE_TINT, 0.4 + Math.sin(time * (6 + this.shudder * 10)) * 0.25);
+    else if (this.zombTicks > 0) c.lerp(ROT_TINT, Math.min(0.6, this.zombTicks / 500) * (0.7 + Math.sin(time * 9) * 0.3));
     let glow = this.ctx?.inNether ? NETHER_GLOW : 1;
     if (s.explodes) {
       const f = this.fuse / (s.fuse * 20);
@@ -918,6 +942,7 @@ export class Mob {
       const k = Math.min(1, this.chargeTicks / 20);
       glow *= 1 + k * (s.hovers ? 1.5 : 0.8) + (s.hovers ? Math.sin(time * 9 + this.id) * 0.15 : 0);
     }
+    if (this.cureTicks > 0) glow *= 1.6 + Math.sin(time * (6 + this.shudder * 10)) * 0.6; // lueur dorée qui bat
     if (s.glows) {
       // Calmar luisant : lueur qui respire lentement ; touché, il s'éteint puis se rallume peu à peu.
       const dim = Math.min(1, this.dimTicks / 40);
@@ -975,6 +1000,7 @@ export class Mob {
     if (this.saddled) out.se = 1;
     if (this.trusting) out.tr = 1;
     if (this.base.metamorph) out.mt = this.metaTicks;
+    if (this.cureTicks > 0) out.cu = this.cureTicks;
     if (this.trade) out.td = { s: this.trade.seed, x: this.trade.xp, u: this.trade.uses };
     if (this.traderLife !== undefined) out.tl = this.traderLife;
     if (this.leash?.player) out.lp = 1;

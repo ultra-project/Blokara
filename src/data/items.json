@@ -4385,6 +4385,80 @@
     "color": "#1f8c92",
     "spots": "#9ffff0"
    }
+  },
+  {
+   "key": "oeil_araignee_fermente",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "fermented_eye",
+    "color": "#8a2a3a",
+    "spots": "#8a5a3a"
+   }
+  },
+  {
+   "key": "potion_faiblesse",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "faiblesse",
+     "seconds": 90
+    }
+   },
+   "icon": {
+    "shape": "potion",
+    "color": "#4a4e4a"
+   }
+  },
+  {
+   "key": "potion_faiblesse_jetable",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "faiblesse",
+     "seconds": 90
+    },
+    "thrown": "jetable",
+    "from": "potion_faiblesse"
+   },
+   "icon": {
+    "shape": "potion_splash",
+    "color": "#4a4e4a"
+   }
+  },
+  {
+   "key": "potion_faiblesse_persistante",
+   "kind": "potion",
+   "stack": 1,
+   "potion": {
+    "effect": {
+     "type": "faiblesse",
+     "seconds": 90
+    },
+    "thrown": "persistante",
+    "from": "potion_faiblesse_jetable"
+   },
+   "icon": {
+    "shape": "potion_lingering",
+    "color": "#4a4e4a"
+   }
+  },
+  {
+   "key": "fleche_faiblesse",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "faiblesse",
+     "seconds": 90
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#4a4e4a"
+   }
   }
  ]
 }
