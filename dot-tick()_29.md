@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "TemptGoal"
-location: "L237"
+community: "buildGoals"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TemptGoal
+  - community/buildGoals
 ---
 
 # .tick()
 
 ## Connections
-- [[TemptGoal]] - `method` [EXTRACTED]
+- [[LaserGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TemptGoal
+#graphify/code #graphify/EXTRACTED #community/buildGoals

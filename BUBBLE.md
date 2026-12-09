@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Player.js"
+community: "voltite-machines.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/voltite-machinesjs
 ---
 
 # BUBBLE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

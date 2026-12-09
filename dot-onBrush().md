@@ -12,7 +12,7 @@ tags:
 # .onBrush()
 
 ## Connections
-- [[dot-light()_3]] - `calls` [EXTRACTED]
+- [[dot-light()_2]] - `calls` [EXTRACTED]
 - [[MobArmorFX]] - `method` [EXTRACTED]
 - [[rnd()_4]] - `calls` [EXTRACTED]
 

@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[bee()]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
-- [[hex()_1]] - `calls` [EXTRACTED]
-- [[mix()_3]] - `calls` [EXTRACTED]
+- [[hex()_3]] - `calls` [EXTRACTED]
+- [[mix()_7]] - `calls` [EXTRACTED]
 - [[mul()_2]] - `calls` [EXTRACTED]
 - [[nestPaper()]] - `calls` [EXTRACTED]
 

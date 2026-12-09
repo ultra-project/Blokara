@@ -1,20 +1,17 @@
 ---
-source_file: "tests/objets-lot5.test.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "Player.js"
-location: "L20"
+community: "blocks.js"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/blocksjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[dot-set()_4]] - `calls` [INFERRED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[objets-lot5.test.js]] - `contains` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "WeaponFX"
-location: "L165"
+community: "leashes.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/leashesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-light()_2]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[dot-put()]] - `calls` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[collarPoint()]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
+- [[holderPoint()]] - `calls` [EXTRACTED]
+- [[ropePoints()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/leashesjs

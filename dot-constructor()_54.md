@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Chat"
-location: "L5"
+community: "Mob.js"
+location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_3]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[MeleeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-foundation()]] - `calls` [EXTRACTED]
-- [[dot-get()_2]] - `calls` [EXTRACTED]
+- [[dot-get()_6]] - `calls` [EXTRACTED]
 - [[dot-height()]] - `calls` [EXTRACTED]
-- [[dot-place()]] - `calls` [INFERRED]
-- [[dot-set()_2]] - `calls` [EXTRACTED]
+- [[dot-place()_2]] - `calls` [INFERRED]
+- [[dot-set()_8]] - `calls` [EXTRACTED]
 - [[ChunkWriter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ChunkWriter

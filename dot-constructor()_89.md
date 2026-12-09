@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "Vehicle"
-location: "L21"
+community: "t"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[dot-close()_8]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/t

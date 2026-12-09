@@ -12,7 +12,7 @@ tags:
 # ignitionDistances()
 
 ## Connections
-- [[dot-start()_18]] - `calls` [EXTRACTED]
+- [[dot-start()_17]] - `calls` [EXTRACTED]
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 

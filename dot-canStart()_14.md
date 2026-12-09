@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "LucineGoal"
-location: "L79"
+community: "PanicGoal"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/PanicGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[PanicGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/PanicGoal

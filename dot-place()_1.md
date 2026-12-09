@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "ItemPreview"
-location: "L78"
+community: "blockAnimations.js"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/blockAnimationsjs
 ---
 
 # .place()
 
 ## Connections
-- [[dot-show()]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[cubeLight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

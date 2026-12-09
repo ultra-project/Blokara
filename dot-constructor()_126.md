@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "trident.js"
-location: "L62"
+community: "ai-profondeurs.js"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[enchantLevel()]] - `calls` [EXTRACTED]
+- [[ShellGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

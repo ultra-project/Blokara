@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "WeatherState"
-location: "L60"
+community: "LightEngine"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/LightEngine

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "behaviors.js"
+community: "blockIndex"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/blockIndex
 ---
 
 # hasRoom()
@@ -15,4 +15,4 @@ tags:
 - [[growSapling()]] - `calls` [EXTRACTED]
 - [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

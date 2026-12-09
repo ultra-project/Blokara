@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "particles.js"
-location: "L2303"
+community: "hexRgb"
+location: "L2313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/hexRgb
 ---
 
 # hexRgb()
@@ -19,4 +19,4 @@ tags:
 - [[dot-mobEffect()]] - `calls` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/hexRgb

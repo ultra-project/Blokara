@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "blockReader.js"
+community: "Mob.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/Mobjs
 ---
 
 # PAPER_BALL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Fireball.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

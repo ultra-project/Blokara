@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "blockIndex"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/blockIndex
 ---
 
 # water.js
@@ -17,13 +17,13 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[DX_1]] - `contains` [EXTRACTED]
-- [[DZ_1]] - `contains` [EXTRACTED]
+- [[DX]] - `contains` [EXTRACTED]
+- [[DZ]] - `contains` [EXTRACTED]
 - [[LAVA_FALLING]] - `contains` [EXTRACTED]
 - [[LICHEN]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[ROCK]] - `contains` [EXTRACTED]
-- [[SCRATCH]] - `contains` [EXTRACTED]
+- [[SCRATCH_1]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[SOFT]] - `contains` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

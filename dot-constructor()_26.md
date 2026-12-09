@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "DayCycle.js"
-location: "L21"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

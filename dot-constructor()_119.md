@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "buildHeldItem"
-location: "L30"
+community: "Simulation"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/Simulation
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/Simulation

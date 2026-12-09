@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "getItem"
+community: "blocks.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # ref_node_assert
@@ -91,4 +91,4 @@ tags:
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/getItem
+#graphify/concept #graphify/EXTRACTED #community/blocksjs

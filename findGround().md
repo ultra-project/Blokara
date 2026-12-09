@@ -1,30 +1,30 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "EntityManager"
+community: "creatures-lot6d.test.js"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/creatures-lot6dtestjs
 ---
 
 # findGround()
 
 ## Connections
-- [[dot-canStart()_16]] - `calls` [EXTRACTED]
-- [[dot-canStart()_10]] - `calls` [EXTRACTED]
-- [[dot-canStart()_27]] - `calls` [EXTRACTED]
+- [[dot-canStart()_6]] - `calls` [EXTRACTED]
+- [[dot-canStart()_25]] - `calls` [EXTRACTED]
+- [[dot-canStart()_21]] - `calls` [EXTRACTED]
 - [[dot-issueWarrant()]] - `calls` [EXTRACTED]
-- [[dot-pick()_1]] - `calls` [EXTRACTED]
+- [[dot-pick()_2]] - `calls` [EXTRACTED]
 - [[dot-spawnElise()]] - `calls` [EXTRACTED]
 - [[dot-spawnHostiles()]] - `calls` [EXTRACTED]
 - [[dot-spawnNether()]] - `calls` [EXTRACTED]
 - [[dot-spawnVillagers()]] - `calls` [EXTRACTED]
 - [[dot-summonBoss()]] - `calls` [EXTRACTED]
 - [[dot-summonMinions()]] - `calls` [EXTRACTED]
-- [[dot-tick()_28]] - `calls` [EXTRACTED]
-- [[dot-tick()_35]] - `calls` [EXTRACTED]
+- [[dot-tick()_11]] - `calls` [EXTRACTED]
+- [[dot-tick()_12]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[teleportAway()]] - `calls` [EXTRACTED]
 - [[tickSulfur()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

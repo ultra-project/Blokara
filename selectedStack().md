@@ -12,7 +12,7 @@ tags:
 # selectedStack()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [INFERRED]
+- [[dot-get()]] - `calls` [INFERRED]
 - [[sacs-livres.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/damage

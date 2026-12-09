@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "keybinds.js"
-location: "L123"
+community: "ai-profondeurs.js"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/ai-profondeursjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-render()_7]] - `calls` [EXTRACTED]
-- [[dot-restart()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[ShellGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

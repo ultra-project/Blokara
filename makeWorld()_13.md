@@ -1,5 +1,5 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
 community: "getItem"
 location: "L26"
@@ -12,6 +12,7 @@ tags:
 # makeWorld()
 
 ## Connections
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

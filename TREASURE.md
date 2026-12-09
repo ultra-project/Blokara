@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "crafting.js"
+community: "obtention.test.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/obtentiontestjs
 ---
 
 # TREASURE
@@ -15,4 +15,4 @@ tags:
 - [[fishing.js]] - `contains` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

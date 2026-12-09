@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L969"
+community: "hash2D"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/hash2D
 ---
 
 # .constructor()
 
 ## Connections
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/hash2D

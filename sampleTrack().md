@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "PlayerView.js"
+community: "weaponAnim.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/weaponAnimjs
 ---
 
 # sampleTrack()
@@ -18,4 +18,4 @@ tags:
 - [[weaponAnim.js]] - `contains` [EXTRACTED]
 - [[weaponAnim.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

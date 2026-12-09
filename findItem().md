@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "iconURL"
+community: "crafting.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/craftingjs
 ---
 
 # findItem()
@@ -18,4 +18,4 @@ tags:
 - [[itemName()]] - `indirect_call` [INFERRED]
 - [[normalize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L66"
+community: "Simulation"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/Simulation
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-tick()_48]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [INFERRED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

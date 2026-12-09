@@ -1,19 +1,19 @@
 ---
 source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "audio.test.js"
+community: "VolumeSettings"
 location: "L88"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/audiotestjs
+  - community/VolumeSettings
 ---
 
 # .getVolume()
 
 ## Connections
-- [[dot-get()_6]] - `calls` [INFERRED]
+- [[dot-get()_4]] - `calls` [INFERRED]
 - [[AudioEngine]] - `method` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/audiotestjs
+#graphify/code #graphify/INFERRED #community/VolumeSettings

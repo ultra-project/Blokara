@@ -1,21 +1,19 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: ".constructor"
-location: "L754"
+community: "Mob"
+location: "L418"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/Mob
 ---
 
 # .updateTarget()
 
 ## Connections
-- [[dot-step()_2]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
-- [[outlineGeometry()]] - `calls` [EXTRACTED]
-- [[raycastVoxels()]] - `calls` [EXTRACTED]
-- [[unionBox()]] - `calls` [EXTRACTED]
+- [[dot-sense()]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[wearsGold()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/Mob

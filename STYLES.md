@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/world/EliseCity.js"
 type: "code"
-community: "explosionFX.js"
-location: "L520"
+community: "EliseGenerator.js"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/EliseGeneratorjs
 ---
 
 # STYLES
 
 ## Connections
-- [[explosifs.test.js]] - `imports` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[EliseCity.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs

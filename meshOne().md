@@ -1,20 +1,21 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L122"
+community: "blocks.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/blocksjs
 ---
 
 # meshOne()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-build()_8]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
+- [[chestAnimations.js]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
-- [[workbenchAnimations.js]] - `contains` [EXTRACTED]
+- [[setChestOpenMeshing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

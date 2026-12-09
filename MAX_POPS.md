@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "heldItem.js"
+community: "blockAnimations.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/blockAnimationsjs
 ---
 
 # MAX_POPS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

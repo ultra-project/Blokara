@@ -1,18 +1,18 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "blockReader.js"
-location: "L54"
+community: "EntityManager"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/EntityManager
 ---
 
 # ticks()
 
 ## Connections
-- [[dot-tick()_55]] - `calls` [INFERRED]
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_47]] - `calls` [INFERRED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vehicules.js"
 type: "code"
-community: "blocs.test.js"
+community: "getItem"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/getItem
 ---
 
 # headingOf()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[vehicules.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "behaviors.js"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/behaviorsjs
 ---
 
 # COMPARATOR_READERS
@@ -15,4 +15,4 @@ tags:
 - [[fonctionnels.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -8,26 +8,26 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[dot-build()_10]] - code - src/render/Weather.js
-- [[dot-constructor()_145]] - code - src/gameplay/weather.js
-- [[dot-constructor()_146]] - code - src/render/Weather.js
-- [[dot-constructor()_147]] - code - src/render/Weather.js
+- [[dot-build()_1]] - code - src/render/Weather.js
+- [[dot-constructor()_5]] - code - src/gameplay/weather.js
+- [[dot-constructor()_6]] - code - src/render/Weather.js
+- [[dot-constructor()_7]] - code - src/render/Weather.js
 - [[dot-onStrike()]] - code - src/gameplay/weather.js
 - [[dot-raining()]] - code - src/gameplay/weather.js
-- [[dot-restore()_7]] - code - src/gameplay/weather.js
-- [[dot-restore()_8]] - code - src/render/Weather.js
-- [[dot-serialize()_10]] - code - src/gameplay/weather.js
-- [[dot-serialize()_11]] - code - src/render/Weather.js
-- [[dot-set()_10]] - code - src/gameplay/weather.js
+- [[dot-restore()]] - code - src/gameplay/weather.js
+- [[dot-restore()_1]] - code - src/render/Weather.js
+- [[dot-serialize()]] - code - src/gameplay/weather.js
+- [[dot-serialize()_1]] - code - src/render/Weather.js
+- [[dot-set()_1]] - code - src/gameplay/weather.js
 - [[dot-targets()]] - code - src/gameplay/weather.js
-- [[dot-update()_49]] - code - src/gameplay/weather.js
-- [[dot-update()_50]] - code - src/render/Weather.js
+- [[dot-update()_3]] - code - src/gameplay/weather.js
+- [[dot-update()_4]] - code - src/render/Weather.js
 - [[Bolt]] - code - src/render/Weather.js
 - [[WeatherState]] - code - src/gameplay/weather.js
 - [[approach()]] - code - src/gameplay/weather.js
-- [[clamp01()_9]] - code - src/gameplay/weather.js
+- [[clamp01()]] - code - src/gameplay/weather.js
 - [[createPrecipLayer()]] - code - src/render/Weather.js
-- [[run()_13]] - code - tests/weather.test.js
+- [[run()_1]] - code - tests/weather.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,7 +42,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[WeatherState]] - degree 12, connects to 1 community
-- [[dot-constructor()_147]] - degree 6, connects to 1 community
+- [[dot-constructor()_7]] - degree 6, connects to 1 community
 - [[Bolt]] - degree 5, connects to 1 community
-- [[clamp01()_9]] - degree 3, connects to 1 community
+- [[clamp01()]] - degree 3, connects to 1 community
 - [[approach()]] - degree 2, connects to 1 community

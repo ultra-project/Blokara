@@ -1,20 +1,17 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Hud.js"
-location: "L39"
+community: "airBox"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/airBox
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-renderHotbar()]] - `calls` [EXTRACTED]
-- [[dot-showItemName()]] - `calls` [EXTRACTED]
-- [[Hud]] - `method` [EXTRACTED]
-- [[bar()]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/airBox

@@ -17,7 +17,7 @@ tags:
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()_3]] - `calls` [EXTRACTED]
 - [[person()]] - `calls` [EXTRACTED]
-- [[rgb()_1]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/headPainter

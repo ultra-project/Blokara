@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "blockIndex"
-location: "L11"
+community: "FlyGoal"
+location: "L606"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/FlyGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Chunk]] - `method` [EXTRACTED]
+- [[FlyGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/FlyGoal

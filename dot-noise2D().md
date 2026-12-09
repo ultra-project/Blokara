@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "NetherGenerator"
+community: "hash2D"
 location: "L42"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/NetherGenerator
+  - community/hash2D
 ---
 
 # .noise2D()
@@ -22,4 +22,4 @@ tags:
 - [[dot-surfaceBlock()]] - `calls` [INFERRED]
 - [[SimplexNoise]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/NetherGenerator
+#graphify/code #graphify/INFERRED #community/hash2D

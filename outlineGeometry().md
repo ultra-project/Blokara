@@ -12,7 +12,7 @@ tags:
 # outlineGeometry()
 
 ## Connections
-- [[dot-updateTarget()_1]] - `calls` [EXTRACTED]
+- [[dot-updateTarget()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[createHighlight()]] - `calls` [EXTRACTED]
 - [[outlineBoxes()]] - `calls` [EXTRACTED]

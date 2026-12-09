@@ -1,24 +1,18 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "InventoryScreen"
-location: "L113"
+community: "minimap.test.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/minimaptestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-fit()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-paintOver()]] - `calls` [EXTRACTED]
-- [[dot-placeBook()]] - `calls` [EXTRACTED]
-- [[dot-renderFooter()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[ItemPreview]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
+- [[dot-applySize()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

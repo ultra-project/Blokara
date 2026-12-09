@@ -1,17 +1,17 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L22"
+community: "three"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/three
 ---
 
 # makeWorld()
 
 ## Connections
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/three

@@ -12,7 +12,7 @@ tags:
 # .updateBlasts()
 
 ## Connections
-- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

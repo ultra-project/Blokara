@@ -1,17 +1,20 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Simulation"
-location: "L118"
+community: "dynamite.test.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

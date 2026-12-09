@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
-- [[hex()_1]] - `calls` [EXTRACTED]
+- [[hex()_3]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockTexturesjs

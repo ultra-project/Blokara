@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "mannequins.js"
+community: "Mannequins"
 location: "L405"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/Mannequins
 ---
 
 # .capture()
@@ -16,4 +16,4 @@ tags:
 - [[dot-onPose()]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/Mannequins

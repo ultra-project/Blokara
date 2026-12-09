@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-update()_34]] - `calls` [EXTRACTED]
+- [[dot-update()_42]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]

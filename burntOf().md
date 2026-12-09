@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "Blast.js"
+community: "Blast"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/Blast
 ---
 
 # burntOf()
@@ -15,4 +15,4 @@ tags:
 - [[dot-burnColumn()]] - `calls` [EXTRACTED]
 - [[Blast.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/Blast

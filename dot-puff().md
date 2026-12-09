@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-open()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [EXTRACTED]
 - [[ShellBoxes]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/shellBoxesjs

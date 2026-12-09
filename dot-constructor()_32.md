@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "water.test.js"
-location: "L23"
+community: "VolumeSettings"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watertestjs
+  - community/VolumeSettings
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watertestjs
+#graphify/code #graphify/EXTRACTED #community/VolumeSettings

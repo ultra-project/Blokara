@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "portalOpening.js"
+community: "portal.js"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/portaljs
 ---
 
 # findNearbyPortal()
@@ -17,4 +17,4 @@ tags:
 - [[portal.js]] - `contains` [EXTRACTED]
 - [[portal.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

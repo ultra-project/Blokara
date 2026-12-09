@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L162"
+community: "World"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/World
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-update()_17]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [INFERRED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/World

@@ -1,27 +1,25 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L417"
+community: "chestAnimations.js"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/chestAnimationsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-play()]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[geometryFrom()_2]] - `calls` [EXTRACTED]
+- [[dot-open()_11]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[geometryFrom()_1]] - `calls` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[haloMaterial()_1]] - `calls` [EXTRACTED]
-- [[hotMaterial()]] - `calls` [EXTRACTED]
-- [[meshOne()_3]] - `calls` [EXTRACTED]
-- [[pixelDisc()]] - `calls` [EXTRACTED]
-- [[splitStation()]] - `calls` [EXTRACTED]
+- [[glowMaterial()]] - `calls` [EXTRACTED]
+- [[meshOne()]] - `calls` [EXTRACTED]
+- [[splitBarrel()]] - `calls` [EXTRACTED]
+- [[splitChest()]] - `calls` [EXTRACTED]
+- [[textures()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

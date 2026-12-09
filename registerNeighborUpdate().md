@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "behaviors.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/behaviorsjs
 ---
 
 # registerNeighborUpdate()
@@ -18,4 +18,4 @@ tags:
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

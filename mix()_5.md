@@ -1,21 +1,18 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "mannequins.js"
-location: "L101"
+community: "heldItem.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/heldItemjs
 ---
 
 # mix()
 
 ## Connections
-- [[dot-sawdust()]] - `calls` [EXTRACTED]
-- [[dot-splinters()]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[mannequins.js]] - `contains` [EXTRACTED]
-- [[woodCanvas()]] - `calls` [EXTRACTED]
+- [[material()_1]] - `calls` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

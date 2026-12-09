@@ -1,8 +1,8 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
 community: "blockIndex"
-location: "L46"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # key()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [INFERRED]
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

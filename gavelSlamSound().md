@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: ".updateFournaise"
+community: "portalOpening.js"
 location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateFournaise
+  - community/portalOpeningjs
 ---
 
 # gavelSlamSound()
@@ -21,4 +21,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateFournaise
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-die()]] - `calls` [EXTRACTED]
-- [[dot-get()_4]] - `calls` [INFERRED]
+- [[dot-get()]] - `calls` [INFERRED]
 - [[dot-heal()]] - `calls` [INFERRED]
 - [[dot-onHurt()]] - `calls` [EXTRACTED]
-- [[dot-step()_2]] - `calls` [EXTRACTED]
-- [[dot-tick()_27]] - `calls` [INFERRED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[dot-tick()_3]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "faune.js"
+community: "bardes.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/faunejs
+  - community/bardesjs
 ---
 
 # frogVariantFor()
@@ -16,4 +16,4 @@ tags:
 - [[faune.js]] - `contains` [EXTRACTED]
 - [[metamorphose()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/faunejs
+#graphify/code #graphify/EXTRACTED #community/bardesjs

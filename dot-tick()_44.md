@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
 community: "airBox"
-location: "L31"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,7 @@ tags:
 # .tick()
 
 ## Connections
-- [[dot-ring()]] - `calls` [EXTRACTED]
-- [[SwoopGoal]] - `method` [EXTRACTED]
-- [[floorBelow()]] - `calls` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[dot-roam()]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/airBox

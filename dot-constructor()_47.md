@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Throwables"
-location: "L43"
+community: "BreedGoal"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/BreedGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[BreedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/BreedGoal

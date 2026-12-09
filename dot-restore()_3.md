@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: ".restore"
-location: "L201"
+community: "voltite-machines.js"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/voltite-machinesjs
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_2]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

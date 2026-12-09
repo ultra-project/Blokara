@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "crafting.js"
-location: "L81"
+community: "discFX.js"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/discFXjs
 ---
 
 # .active()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

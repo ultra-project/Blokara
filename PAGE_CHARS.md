@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/livres.js"
 type: "code"
-community: "getItem"
+community: "t"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/t
 ---
 
 # PAGE_CHARS
@@ -16,4 +16,4 @@ tags:
 - [[livres.js]] - `contains` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/t

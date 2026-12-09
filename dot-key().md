@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "blockIndex"
+community: "voltite-machines.js"
 location: "L69"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/blockIndex
+  - community/voltite-machinesjs
 ---
 
 # .key()
 
 ## Connections
 - [[dot-ensure()]] - `calls` [EXTRACTED]
-- [[dot-get()_1]] - `calls` [EXTRACTED]
-- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
 - [[BlockEntities]] - `method` [EXTRACTED]
 - [[blocks-behaviors.js]] - `indirect_call` [INFERRED]
 - [[fire.js]] - `indirect_call` [INFERRED]
@@ -24,4 +24,4 @@ tags:
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 - [[voltite-machines.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/blockIndex
+#graphify/code #graphify/INFERRED #community/voltite-machinesjs

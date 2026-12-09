@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Vehicle"
-location: "L1948"
+community: "explosionFX.js"
+location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/explosionFXjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-detach()]] - `calls` [INFERRED]
-- [[dot-detach()_1]] - `calls` [INFERRED]
-- [[dot-restore()_6]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-clear()_4]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

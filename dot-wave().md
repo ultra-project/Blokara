@@ -12,8 +12,8 @@ tags:
 # .wave()
 
 ## Connections
-- [[dot-start()_21]] - `calls` [EXTRACTED]
-- [[dot-update()_22]] - `calls` [EXTRACTED]
+- [[dot-start()_22]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
 - [[DiscFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/discFXjs

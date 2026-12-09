@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L162"
+community: "treeFall.js"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/treeFalljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

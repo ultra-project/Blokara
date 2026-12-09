@@ -12,9 +12,9 @@ tags:
 # stem()
 
 ## Connections
-- [[dot-set()]] - `calls` [INFERRED]
+- [[dot-set()_2]] - `calls` [INFERRED]
 - [[drawVegetation()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[sh()]] - `calls` [EXTRACTED]
+- [[sh()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/spritePixels

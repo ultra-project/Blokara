@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "survie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/survietestjs
 ---
 
 # simulation-hooks.js
@@ -42,7 +42,7 @@ tags:
 - [[caneCanStay()]] - `indirect_call` [INFERRED]
 - [[context]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
-- [[currentPlayer()_1]] - `contains` [EXTRACTED]
+- [[currentPlayer()]] - `contains` [EXTRACTED]
 - [[dayTicks()]] - `contains` [EXTRACTED]
 - [[destroy()]] - `contains` [EXTRACTED]
 - [[dropsOf()]] - `contains` [EXTRACTED]
@@ -89,4 +89,4 @@ tags:
 - [[waterBeside()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

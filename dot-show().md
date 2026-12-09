@@ -1,23 +1,17 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "ItemPreview"
-location: "L62"
+community: "AchievementsView.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/AchievementsViewjs
 ---
 
 # .show()
 
 ## Connections
-- [[dot-hide()]] - `calls` [EXTRACTED]
-- [[dot-init()]] - `calls` [EXTRACTED]
-- [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-place()_1]] - `calls` [EXTRACTED]
-- [[dot-setObject()]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

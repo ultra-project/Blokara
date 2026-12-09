@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blockAnimations.test.js"
 type: "code"
-community: "blockIndex"
+community: "World"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/World
 ---
 
 # makeWorld()
@@ -19,6 +19,6 @@ tags:
 - [[blockAnimations.test.js]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[setup()_5]] - `calls` [EXTRACTED]
+- [[setup()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/World

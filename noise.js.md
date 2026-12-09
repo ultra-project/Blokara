@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "citadelle.js"
+community: "structures/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/structures/indexjs
 ---
 
 # noise.js
@@ -38,4 +38,4 @@ tags:
 - [[village.js]] - `imports_from` [EXTRACTED]
 - [[water.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

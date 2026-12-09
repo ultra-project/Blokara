@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "buildHeldItem"
+community: "ItemEntity.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/ItemEntityjs
 ---
 
 # AvatarPreview.js
@@ -36,4 +36,4 @@ tags:
 - [[warmObjects.js]] - `imports_from` [EXTRACTED]
 - [[warmUp()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

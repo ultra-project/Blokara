@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/patternIcons.js"
+source_file: "src/items/armorTrims.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L11"
+community: "armorModel.js"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/armorModeljs
 ---
 
 # hash()
 
 ## Connections
-- [[patternIcons.js]] - `contains` [EXTRACTED]
+- [[armorTrims.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

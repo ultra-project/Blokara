@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "mannequins.js"
-location: "L39"
+community: "heldItem.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/heldItemjs
 ---
 
 # hash()
 
 ## Connections
-- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

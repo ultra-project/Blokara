@@ -12,7 +12,7 @@ tags:
 # .tile()
 
 ## Connections
-- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
 - [[Minimap]] - `method` [EXTRACTED]
 - [[chunkPixels()]] - `calls` [EXTRACTED]
 

@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "tests/transport.test.js"
 type: "code"
-community: "items/icons.js"
-location: "L75"
+community: "getItem"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/getItem
 ---
 
 # ESSENCES
 
 ## Connections
-- [[itemsicons.js]] - `imports` [EXTRACTED]
-- [[mesher.js]] - `contains` [EXTRACTED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

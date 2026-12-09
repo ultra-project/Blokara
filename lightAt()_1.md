@@ -1,17 +1,22 @@
 ---
-source_file: "src/gameplay/nature.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "behaviors.js"
-location: "L15"
+community: "mesher.js"
+location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/mesherjs
 ---
 
 # lightAt()
 
 ## Connections
-- [[nature.js]] - `contains` [EXTRACTED]
+- [[buildChunkMesh()]] - `calls` [EXTRACTED]
+- [[cornerLight()]] - `calls` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
+- [[paddedIndex()]] - `calls` [EXTRACTED]
+- [[pushBox()]] - `calls` [EXTRACTED]
+- [[pushLiquid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

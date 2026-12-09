@@ -41,7 +41,7 @@ tags:
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[setup()_5]] - `contains` [EXTRACTED]
+- [[setup()_2]] - `contains` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 

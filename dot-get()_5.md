@@ -1,20 +1,25 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Tile"
-location: "L91"
+community: "Simulation"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tile
+  - community/Simulation
 ---
 
 # .get()
 
 ## Connections
-- [[dot-each()_1]] - `calls` [EXTRACTED]
-- [[dot-shade()]] - `calls` [EXTRACTED]
-- [[Tile]] - `method` [EXTRACTED]
-- [[W()]] - `calls` [EXTRACTED]
+- [[dot-destroyBlock()]] - `calls` [EXTRACTED]
+- [[dot-flowCosts()]] - `calls` [EXTRACTED]
+- [[dot-gravityTick()]] - `calls` [EXTRACTED]
+- [[dot-liquidTick()]] - `calls` [EXTRACTED]
+- [[dot-mixLava()]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-slope()]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tile
+#graphify/code #graphify/EXTRACTED #community/Simulation

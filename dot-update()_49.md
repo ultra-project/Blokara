@@ -1,20 +1,17 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "WeatherState"
-location: "L102"
+community: "blockTextures.js"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/blockTexturesjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[approach()]] - `calls` [EXTRACTED]
-- [[clamp01()_9]] - `calls` [EXTRACTED]
-- [[run()_13]] - `calls` [INFERRED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

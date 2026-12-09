@@ -1,19 +1,20 @@
 ---
-source_file: "tests/portalOpening.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "portalOpening.js"
-location: "L86"
+community: "crafting.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/craftingjs
 ---
 
 # setup()
 
 ## Connections
-- [[ParticleSystem]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `calls` [EXTRACTED]
-- [[portalOpening.test.js]] - `contains` [EXTRACTED]
+- [[EntityManager]] - `calls` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[makeWorld()_1]] - `calls` [EXTRACTED]
+- [[seeded()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

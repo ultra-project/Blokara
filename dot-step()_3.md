@@ -1,17 +1,19 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "PlayerView.js"
-location: "L185"
+community: "introWater.js"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/introWaterjs
 ---
 
 # .step()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[dot-surface()]] - `calls` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[clamp01()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

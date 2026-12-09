@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "WeatherState"
-location: "L158"
+community: "Simulation"
+location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/Simulation
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_11]] - `calls` [INFERRED]
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/Simulation

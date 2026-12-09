@@ -13,7 +13,7 @@ members: 15
 - [[fletrisseur()]] - code - src/entity/models.js
 - [[gelisoufre()]] - code - src/entity/models.js
 - [[golem_cuivre()]] - code - src/entity/models.js
-- [[grain()]] - code - src/entity/models.js
+- [[grain()_1]] - code - src/entity/models.js
 - [[hippocampe()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
 - [[mix()_1]] - code - src/entity/models.js
@@ -39,7 +39,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_retintAll]]
 - 2 edges to [[_COMMUNITY_headPainter]]
 - 2 edges to [[_COMMUNITY_sampleFace]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[mix()_1]] - degree 34, connects to 7 communities

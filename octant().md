@@ -12,7 +12,7 @@ tags:
 # octant()
 
 ## Connections
-- [[dot-burst()_3]] - `calls` [EXTRACTED]
+- [[dot-burst()_1]] - `calls` [EXTRACTED]
 - [[dot-updateFrags()]] - `calls` [EXTRACTED]
 - [[octantGeometry()]] - `calls` [EXTRACTED]
 - [[treeFall.js]] - `contains` [EXTRACTED]

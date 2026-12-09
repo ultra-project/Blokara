@@ -20,7 +20,7 @@ tags:
 - [[applySky()]] - `contains` [EXTRACTED]
 - [[hex()_2]] - `contains` [EXTRACTED]
 - [[lerp()_1]] - `contains` [EXTRACTED]
-- [[mix()_6]] - `contains` [EXTRACTED]
+- [[mix()_4]] - `contains` [EXTRACTED]
 - [[skyHtml()]] - `contains` [EXTRACTED]
 - [[skyState()]] - `contains` [EXTRACTED]
 

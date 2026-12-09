@@ -1,17 +1,17 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "blocks.js"
-location: "L16"
+community: "heldItem.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/heldItemjs
 ---
 
 # cache
 
 ## Connections
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

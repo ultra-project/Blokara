@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "heldItem.js"
+community: "blockAnimations.js"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/blockAnimationsjs
 ---
 
 # cubeLight()
 
 ## Connections
-- [[dot-place()_4]] - `calls` [EXTRACTED]
+- [[dot-place()_1]] - `calls` [EXTRACTED]
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

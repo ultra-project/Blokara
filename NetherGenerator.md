@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator"
+community: "hash2D"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/hash2D
 ---
 
 # NetherGenerator
@@ -17,7 +17,7 @@ tags:
 - [[dot-biomeIndex()]] - `method` [EXTRACTED]
 - [[dot-ceilingAt()]] - `method` [EXTRACTED]
 - [[dot-columnDensity()]] - `method` [EXTRACTED]
-- [[dot-constructor()_112]] - `method` [EXTRACTED]
+- [[dot-constructor()_116]] - `method` [EXTRACTED]
 - [[dot-decorateColumn()]] - `method` [EXTRACTED]
 - [[dot-fillChunk()_1]] - `method` [EXTRACTED]
 - [[dot-floorAt()]] - `method` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[dot-lavaFall()]] - `method` [EXTRACTED]
 - [[dot-lavaPools()]] - `method` [EXTRACTED]
 - [[dot-naturalSolid()]] - `method` [EXTRACTED]
-- [[dot-structuresAt()]] - `method` [EXTRACTED]
+- [[dot-structuresAt()_1]] - `method` [EXTRACTED]
 - [[dot-terrainParams()]] - `method` [EXTRACTED]
 - [[dot-vein()]] - `method` [EXTRACTED]
 - [[NetherGenerator.js]] - `contains` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[dimensions.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/hash2D

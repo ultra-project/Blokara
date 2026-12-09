@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: ".restore"
-location: "L9"
+community: "World"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/World
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/World

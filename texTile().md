@@ -12,12 +12,12 @@ tags:
 # texTile()
 
 ## Connections
-- [[dot-set()_6]] - `calls` [INFERRED]
+- [[dot-set()_9]] - `calls` [INFERRED]
 - [[Tile]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[clamp01()_1]] - `calls` [EXTRACTED]
+- [[clamp01()_9]] - `calls` [EXTRACTED]
 - [[lum()_1]] - `calls` [EXTRACTED]
-- [[rng()_3]] - `calls` [EXTRACTED]
+- [[rng()_6]] - `calls` [EXTRACTED]
 - [[texAtlasPixels()]] - `calls` [EXTRACTED]
 - [[texPixel()]] - `calls` [EXTRACTED]
 - [[texTile()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "heldItem.js"
+community: "blockAnimations.js"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/blockAnimationsjs
 ---
 
 # GRAVITY_DELAY
@@ -15,4 +15,4 @@ tags:
 - [[blockAnimations.js]] - `imports` [EXTRACTED]
 - [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

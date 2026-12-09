@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "discFX.js"
-location: "L23"
+community: "VolumeSettings"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/VolumeSettings
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-update()_22]] - `calls` [EXTRACTED]
-- [[bandLevels()]] - `calls` [EXTRACTED]
-- [[discFX.js]] - `contains` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[dot-set()_5]] - `calls` [EXTRACTED]
+- [[settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/VolumeSettings

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "FLAG"
-location: "L17"
+community: "sampleFace"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/sampleFace
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/sampleFace

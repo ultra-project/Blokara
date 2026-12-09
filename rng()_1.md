@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockDecor.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "blockDecor.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/blockDecorjs
 ---
 
 # rng()
@@ -15,4 +15,4 @@ tags:
 - [[blockDecor.js]] - `contains` [EXTRACTED]
 - [[paintingCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

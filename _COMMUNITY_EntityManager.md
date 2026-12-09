@@ -1,11 +1,11 @@
 ---
 type: community
-members: 96
+members: 97
 ---
 
 # EntityManager
 
-**Members:** 96 nodes
+**Members:** 97 nodes
 
 ## Members
 - [[dot-alertGuards()]] - code - src/entity/EntityManager.js
@@ -30,6 +30,7 @@ members: 96
 - [[dot-explodeKind()]] - code - src/entity/EntityManager.js
 - [[dot-explodeMob()]] - code - src/entity/EntityManager.js
 - [[dot-exposure()]] - code - src/entity/EntityManager.js
+- [[dot-faceToward()]] - code - src/entity/Mob.js
 - [[dot-findThreat()]] - code - src/entity/EntityManager.js
 - [[dot-finishBarter()]] - code - src/entity/EntityManager.js
 - [[dot-finishBlasts()]] - code - src/entity/EntityManager.js
@@ -59,7 +60,6 @@ members: 96
 - [[dot-populateVillage()]] - code - src/entity/EntityManager.js
 - [[dot-primeDynamite()]] - code - src/entity/EntityManager.js
 - [[dot-respawnPassives()]] - code - src/entity/EntityManager.js
-- [[dot-restore()_6]] - code - src/entity/EntityManager.js
 - [[dot-riseFromGround()]] - code - src/entity/EntityManager.js
 - [[dot-separate()]] - code - src/entity/EntityManager.js
 - [[dot-shatter()_1]] - code - src/entity/EntityManager.js
@@ -70,40 +70,41 @@ members: 96
 - [[dot-spawnHostiles()]] - code - src/entity/EntityManager.js
 - [[dot-spawnItem()]] - code - src/entity/EntityManager.js
 - [[dot-spawnMob()]] - code - src/entity/EntityManager.js
-- [[dot-spawnNether()]] - code - src/entity/EntityManager.js
 - [[dot-spawnShoal()]] - code - src/entity/EntityManager.js
 - [[dot-spawnVillagers()]] - code - src/entity/EntityManager.js
 - [[dot-spawnWater()]] - code - src/entity/EntityManager.js
-- [[dot-structuresAt()_1]] - code - src/entity/EntityManager.js
 - [[dot-summonBoss()]] - code - src/entity/EntityManager.js
 - [[dot-summonMinions()]] - code - src/entity/EntityManager.js
 - [[dot-surfaceY()]] - code - src/entity/EntityManager.js
-- [[dot-sweep()_2]] - code - src/entity/EntityManager.js
+- [[dot-sweep()_1]] - code - src/entity/EntityManager.js
 - [[dot-syncWitherEffect()]] - code - src/entity/EntityManager.js
 - [[dot-teleportAway()]] - code - src/entity/EntityManager.js
-- [[dot-tick()_55]] - code - src/entity/EntityManager.js
+- [[dot-tick()_47]] - code - src/entity/EntityManager.js
 - [[dot-trySpawn()]] - code - src/entity/EntityManager.js
-- [[dot-update()_45]] - code - src/entity/EntityManager.js
+- [[dot-update()_39]] - code - src/entity/EntityManager.js
 - [[dot-updateBlasts()]] - code - src/entity/EntityManager.js
 - [[dot-updateSpawning()]] - code - src/entity/EntityManager.js
 - [[dot-updateWither()]] - code - src/entity/EntityManager.js
 - [[dot-warrantInfo()]] - code - src/entity/EntityManager.js
 - [[dot-waterNear()]] - code - src/entity/EntityManager.js
 - [[EntityManager]] - code - src/entity/EntityManager.js
-- [[carryItems()]] - code - src/entity/ai-inventees.js
-- [[findGround()]] - code - src/entity/ai.js
+- [[canSpawnBatAt()]] - code - src/entity/spawning.js
+- [[canSpawnInWaterAt()]] - code - src/entity/spawning.js
+- [[chunkRoll()]] - code - src/entity/spawning.js
+- [[directionText()]] - code - src/entity/EntityManager.js
+- [[eliseGroupSize()]] - code - src/entity/spawning.js
 - [[herdSize()]] - code - src/entity/spawning.js
-- [[makeManager()_11]] - code - tests/creatures-inventees.test.js
-- [[makeManager()_12]] - code - tests/transport.test.js
-- [[run()_5]] - code - tests/attelage.test.js
-- [[run()_6]] - code - tests/creatures-inventees.test.js
+- [[makeManager()_6]] - code - tests/transport.test.js
+- [[rollCounsel()]] - code - src/entity/loot.js
+- [[rollVerdict()]] - code - src/entity/loot.js
+- [[run()_6]] - code - tests/attelage.test.js
 - [[run()_7]] - code - tests/dragons.test.js
 - [[run()_8]] - code - tests/elise-defis.test.js
 - [[run()_9]] - code - tests/elise-entities.test.js
 - [[run()_10]] - code - tests/entity.test.js
 - [[run()_11]] - code - tests/nether-entities.test.js
 - [[run()_12]] - code - tests/transport.test.js
-- [[ticks()_2]] - code - tests/explosifs.test.js
+- [[ticks()_1]] - code - tests/explosifs.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -113,36 +114,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 53 edges to [[_COMMUNITY_EntityManager.js]]
-- 29 edges to [[_COMMUNITY_getItem]]
-- 10 edges to [[_COMMUNITY_Vehicle]]
-- 4 edges to [[_COMMUNITY_Mob]]
-- 4 edges to [[_COMMUNITY_blockReader.js]]
+- 36 edges to [[_COMMUNITY_EntityManager.js]]
+- 25 edges to [[_COMMUNITY_three]]
+- 15 edges to [[_COMMUNITY_getItem]]
+- 9 edges to [[_COMMUNITY_creatures-lot6d.test.js]]
+- 8 edges to [[_COMMUNITY_Vehicle.js]]
+- 7 edges to [[_COMMUNITY_dynamite.test.js]]
+- 6 edges to [[_COMMUNITY_Mob]]
+- 4 edges to [[_COMMUNITY_crafting.js]]
 - 4 edges to [[_COMMUNITY_Fireball]]
 - 3 edges to [[_COMMUNITY_BlockReader]]
-- 3 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_creatures-lot6c.test.js]]
+- 2 edges to [[_COMMUNITY_categories.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_dot-hurt]]
-- 2 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 2 edges to [[_COMMUNITY_Goal]]
-- 2 edges to [[_COMMUNITY_merveilles.js]]
 - 1 edge to [[_COMMUNITY_ItemEntity.js]]
-- 1 edge to [[_COMMUNITY_Blast.js]]
-- 1 edge to [[_COMMUNITY_ExplosionFX]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_FlyGoal]]
-- 1 edge to [[_COMMUNITY_GoHomeGoal]]
-- 1 edge to [[_COMMUNITY_FollowOwnerGoal]]
+- 1 edge to [[_COMMUNITY_Blast]]
+- 1 edge to [[_COMMUNITY_explosionFX.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_buildGoals]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_FugitiveGoal]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
-- 1 edge to [[_COMMUNITY_profondeurs.js]]
 
 ## Top bridge nodes
-- [[findGround()]] - degree 25, connects to 10 communities
-- [[EntityManager]] - degree 127, connects to 9 communities
+- [[EntityManager]] - degree 127, connects to 14 communities
+- [[dot-tick()_47]] - degree 23, connects to 6 communities
 - [[dot-shatter()_1]] - degree 8, connects to 4 communities
-- [[dot-tick()_55]] - degree 23, connects to 3 communities
-- [[dot-restore()_6]] - degree 7, connects to 3 communities
+- [[dot-spawnMob()]] - degree 13, connects to 3 communities
+- [[dot-spawnItem()]] - degree 11, connects to 3 communities

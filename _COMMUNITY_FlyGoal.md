@@ -9,13 +9,13 @@ members: 9
 
 ## Members
 - [[dot-airAt()]] - code - src/entity/ai.js
-- [[dot-canContinue()_11]] - code - src/entity/ai.js
-- [[dot-canStart()_15]] - code - src/entity/ai.js
-- [[dot-constructor()_51]] - code - src/entity/ai.js
-- [[dot-pick()_1]] - code - src/entity/ai.js
-- [[dot-start()_14]] - code - src/entity/ai.js
-- [[dot-stop()_13]] - code - src/entity/ai.js
-- [[dot-tick()_25]] - code - src/entity/ai.js
+- [[dot-canContinue()_4]] - code - src/entity/ai.js
+- [[dot-canStart()_5]] - code - src/entity/ai.js
+- [[dot-constructor()_35]] - code - src/entity/ai.js
+- [[dot-pick()_2]] - code - src/entity/ai.js
+- [[dot-start()_5]] - code - src/entity/ai.js
+- [[dot-stop()_5]] - code - src/entity/ai.js
+- [[dot-tick()_8]] - code - src/entity/ai.js
 - [[FlyGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
@@ -26,10 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_buildGoals]]
 - 1 edge to [[_COMMUNITY_Goal]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_creatures-lot6d.test.js]]
 
 ## Top bridge nodes
-- [[FlyGoal]] - degree 12, connects to 2 communities
-- [[dot-pick()_1]] - degree 4, connects to 1 community
+- [[FlyGoal]] - degree 12, connects to 3 communities
+- [[dot-pick()_2]] - degree 4, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "src/audio/surroundings.js"
 type: "code"
 community: "surroundings.js"
-location: "L147"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .updateContext()
 
 ## Connections
-- [[dot-update()_8]] - `calls` [EXTRACTED]
+- [[dot-update()_10]] - `calls` [EXTRACTED]
 - [[Surroundings]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/surroundingsjs

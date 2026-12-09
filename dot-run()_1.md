@@ -12,7 +12,7 @@ tags:
 # .run()
 
 ## Connections
-- [[dot-tick()_50]] - `calls` [EXTRACTED]
+- [[dot-tick()_48]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Simulation

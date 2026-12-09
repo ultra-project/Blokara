@@ -32,12 +32,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_ParticleSystem]]
+- 40 edges to [[_COMMUNITY_ParticleSystem]]
 - 1 edge to [[_COMMUNITY_dot-lightAt]]
 
 ## Top bridge nodes
 - [[dot-splash()]] - degree 5, connects to 2 communities
-- [[dot-emitAmbient()]] - degree 10, connects to 1 community
+- [[dot-emitAmbient()]] - degree 11, connects to 1 community
 - [[dot-spark()]] - degree 9, connects to 1 community
 - [[dot-fireSmoke()]] - degree 8, connects to 1 community
 - [[dot-ember()]] - degree 6, connects to 1 community

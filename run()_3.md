@@ -1,17 +1,17 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "blocks.js"
-location: "L52"
+community: "voltite-machines.js"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/voltite-machinesjs
 ---
 
 # run()
 
 ## Connections
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

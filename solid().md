@@ -1,18 +1,18 @@
 ---
 source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "crafting.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/craftingjs
 ---
 
 # solid()
 
 ## Connections
-- [[setup()_3]] - `indirect_call` [INFERRED]
+- [[setup()_1]] - `indirect_call` [INFERRED]
 - [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

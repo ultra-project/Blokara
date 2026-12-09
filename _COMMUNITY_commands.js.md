@@ -11,7 +11,7 @@ members: 15
 - [[ALIASES]] - code - src/gameplay/commands.js
 - [[COMMANDS]] - code - src/gameplay/commands.js
 - [[CommandError]] - code - src/gameplay/commands.js
-- [[DIFFICULTIES]] - code - src/gameplay/commands.js
+- [[DIFFICULTIES_1]] - code - src/gameplay/commands.js
 - [[DIFF_ALIASES]] - code - src/gameplay/commands.js
 - [[LANGS]] - code - src/i18n.js
 - [[LOCATE]] - code - src/gameplay/commands.js
@@ -32,16 +32,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_iconURL]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_Options.js]]
+- 6 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_itemName]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_Weather.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_categories.js]]
 - 1 edge to [[_COMMUNITY_Chat]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[commands.js]] - degree 30, connects to 8 communities
+- [[commands.js]] - degree 30, connects to 10 communities
 - [[CommandError]] - degree 3, connects to 1 community
 - [[LANGS]] - degree 2, connects to 1 community

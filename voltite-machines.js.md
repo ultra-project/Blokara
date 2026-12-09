@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-key()]] - `indirect_call` [INFERRED]
-- [[B()_2]] - `contains` [EXTRACTED]
+- [[B()]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[containerAt()]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
-- [[def()_3]] - `contains` [EXTRACTED]
+- [[def()_1]] - `contains` [EXTRACTED]
 - [[dispense()]] - `contains` [EXTRACTED]
 - [[emitPower()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
@@ -78,7 +78,7 @@ tags:
 - [[one()_1]] - `imports` [EXTRACTED]
 - [[openTrapped]] - `contains` [EXTRACTED]
 - [[placeLiquid()]] - `contains` [EXTRACTED]
-- [[posKey()_1]] - `contains` [EXTRACTED]
+- [[posKey()]] - `contains` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[powerFrom()]] - `imports` [EXTRACTED]
 - [[pressPlate()]] - `imports` [EXTRACTED]

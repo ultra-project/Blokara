@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "blockIndex"
+community: "World"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/World
 ---
 
 # World
 
 ## Connections
 - [[dot-applyMeshes()]] - `method` [EXTRACTED]
-- [[dot-constructor()_83]] - `method` [EXTRACTED]
+- [[dot-constructor()_64]] - `method` [EXTRACTED]
 - [[dot-dispatch()]] - `method` [EXTRACTED]
 - [[dot-findSafeGround()]] - `method` [EXTRACTED]
 - [[dot-flushLight()]] - `method` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[dot-takeUnsaved()]] - `method` [EXTRACTED]
 - [[dot-tryMesh()]] - `method` [EXTRACTED]
 - [[dot-unloadFar()]] - `method` [EXTRACTED]
-- [[dot-update()_6]] - `method` [EXTRACTED]
+- [[dot-update()_23]] - `method` [EXTRACTED]
 - [[dot-updateShaders()]] - `method` [EXTRACTED]
 - [[World.js]] - `contains` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]
@@ -65,4 +65,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/World

@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "EnchantTables"
-location: "L705"
+community: "ChestAnimations"
+location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/ChestAnimations
 ---
 
 # .dispose()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

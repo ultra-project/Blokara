@@ -12,7 +12,7 @@ tags:
 # buildEyes()
 
 ## Connections
-- [[dot-update()_28]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
 - [[eyeClusters()]] - `calls` [EXTRACTED]
 - [[faceOf()]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]

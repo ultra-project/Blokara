@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Vehicle"
-location: "L1881"
+community: "voltite-machines.js"
+location: "L139"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Vehicle
+  - graphify/EXTRACTED
+  - community/voltite-machinesjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_7]] - `calls` [INFERRED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[save()]] - `calls` [INFERRED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

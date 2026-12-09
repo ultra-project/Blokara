@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-archiveColumn()]] - `method` [EXTRACTED]
 - [[dot-buildingColumn()]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()_1]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `method` [EXTRACTED]
 - [[dot-cityColumn()]] - `method` [EXTRACTED]
-- [[dot-constructor()_125]] - `method` [EXTRACTED]
+- [[dot-constructor()_130]] - `method` [EXTRACTED]
 - [[dot-courtroom()]] - `method` [EXTRACTED]
 - [[dot-fillChunk()_2]] - `method` [EXTRACTED]
 - [[dot-getBiome()_2]] - `method` [EXTRACTED]

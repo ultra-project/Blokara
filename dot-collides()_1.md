@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "Vehicle"
+community: "dynamite.test.js"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/dynamitetestjs
 ---
 
 # .collides()
 
 ## Connections
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

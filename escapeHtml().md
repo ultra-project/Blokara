@@ -1,21 +1,19 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "Menus.js"
-location: "L147"
+community: "Options.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/Optionsjs
 ---
 
 # escapeHtml()
 
 ## Connections
-- [[dot-buildNewWorld()]] - `calls` [EXTRACTED]
-- [[dot-showWorlds()]] - `calls` [EXTRACTED]
-- [[Menus.js]] - `contains` [EXTRACTED]
-- [[controlsHtml()]] - `calls` [EXTRACTED]
-- [[pauseInfoHtml()]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-keysHtml()]] - `calls` [EXTRACTED]
+- [[Options.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

@@ -1,31 +1,48 @@
 ---
 type: community
-members: 19
+members: 36
 ---
 
 # workbenchAnimations.js
 
-**Members:** 19 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[dot-build()]] - code - src/render/workbenchAnimations.js
-- [[dot-open()]] - code - src/render/workbenchAnimations.js
-- [[dot-warmObjects()]] - code - src/render/workbenchAnimations.js
+- [[dot-build()_6]] - code - src/render/workbenchAnimations.js
+- [[dot-clear()_6]] - code - src/render/workbenchAnimations.js
+- [[dot-close()_10]] - code - src/render/workbenchAnimations.js
+- [[dot-constructor()_104]] - code - src/render/workbenchAnimations.js
+- [[dot-count()_6]] - code - src/render/workbenchAnimations.js
+- [[dot-craft()]] - code - src/render/workbenchAnimations.js
+- [[dot-dispose()_8]] - code - src/render/workbenchAnimations.js
+- [[dot-finish()_4]] - code - src/render/workbenchAnimations.js
+- [[dot-hit()]] - code - src/render/workbenchAnimations.js
+- [[dot-light()_4]] - code - src/render/workbenchAnimations.js
+- [[dot-near()_5]] - code - src/render/workbenchAnimations.js
+- [[dot-open()_9]] - code - src/render/workbenchAnimations.js
+- [[dot-pop()]] - code - src/render/workbenchAnimations.js
+- [[dot-pose()_2]] - code - src/render/workbenchAnimations.js
+- [[dot-start()_28]] - code - src/render/workbenchAnimations.js
+- [[dot-step()_5]] - code - src/render/workbenchAnimations.js
+- [[dot-update()_34]] - code - src/render/workbenchAnimations.js
+- [[dot-warmObjects()_4]] - code - src/render/workbenchAnimations.js
 - [[HIT_AT]] - code - src/render/workbenchAnimations.js
 - [[MAX_SHOWN]] - code - src/render/workbenchAnimations.js
 - [[MAX_STRIKES]] - code - src/render/workbenchAnimations.js
 - [[STRIKE_TIME]] - code - src/render/workbenchAnimations.js
+- [[WorkbenchAnimations]] - code - src/render/workbenchAnimations.js
 - [[_axis]] - code - src/render/workbenchAnimations.js
 - [[bindWorkbenchAnimations()]] - code - src/render/workbenchAnimations.js
 - [[buffer()]] - code - src/render/workbenchAnimations.js
+- [[disposeHeldItem()]] - code - src/player/heldItem.js
 - [[geometryFrom()]] - code - src/render/workbenchAnimations.js
 - [[halo()]] - code - src/render/workbenchAnimations.js
 - [[haloMaterial()]] - code - src/render/workbenchAnimations.js
 - [[hammerBoxes()]] - code - src/render/workbenchAnimations.js
 - [[hammerFrame()]] - code - src/render/workbenchAnimations.js
 - [[isWorkbench()]] - code - src/render/workbenchAnimations.js
-- [[meshOne()]] - code - src/render/workbenchAnimations.js
 - [[splitWorkbench()]] - code - src/render/workbenchAnimations.js
+- [[timeline()]] - code - src/render/workbenchAnimations.js
 - [[workbenchAnimations.js]] - code - src/render/workbenchAnimations.js
 
 ## Live Query (requires Dataview plugin)
@@ -36,25 +53,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_blocks.js]]
-- 7 edges to [[_COMMUNITY_WorkbenchAnimations]]
-- 3 edges to [[_COMMUNITY_mesher.js]]
-- 3 edges to [[_COMMUNITY_ItemEntity.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_treeFall.js]]
-- 2 edges to [[_COMMUNITY_buildHeldItem]]
-- 1 edge to [[_COMMUNITY_StationAnimations]]
-- 1 edge to [[_COMMUNITY_FLAG]]
-- 1 edge to [[_COMMUNITY_enchantTable.js]]
-- 1 edge to [[_COMMUNITY_stationAnimations.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_particles.js]]
+- 18 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_ItemEntity.js]]
+- 4 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_StationAnimations]]
+- 4 edges to [[_COMMUNITY_ChestAnimations]]
+- 4 edges to [[_COMMUNITY_heldItem.js]]
+- 3 edges to [[_COMMUNITY_stationAnimations.js]]
+- 3 edges to [[_COMMUNITY_chestAnimations.js]]
+- 3 edges to [[_COMMUNITY_particles.js]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_ItemPreview.js]]
+- 1 edge to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[workbenchAnimations.js]] - degree 39, connects to 15 communities
-- [[dot-build()]] - degree 9, connects to 4 communities
-- [[hammerFrame()]] - degree 4, connects to 2 communities
-- [[meshOne()]] - degree 4, connects to 2 communities
-- [[splitWorkbench()]] - degree 5, connects to 1 community
+- [[workbenchAnimations.js]] - degree 39, connects to 10 communities
+- [[disposeHeldItem()]] - degree 21, connects to 9 communities
+- [[dot-build()_6]] - degree 9, connects to 3 communities
+- [[WorkbenchAnimations]] - degree 21, connects to 2 communities
+- [[dot-step()_5]] - degree 7, connects to 1 community

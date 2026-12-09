@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/biomes.js"
 type: "code"
-community: "treePlacement.js"
+community: "blockIndex"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treePlacementjs
+  - community/blockIndex
 ---
 
 # B
@@ -23,4 +23,4 @@ tags:
 - [[treePlacement.js]] - `imports` [EXTRACTED]
 - [[village.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treePlacementjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

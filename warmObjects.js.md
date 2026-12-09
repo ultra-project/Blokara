@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/warmObjects.js"
 type: "code"
-community: "buildHeldItem"
+community: "ItemPreview.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/ItemPreviewjs
 ---
 
 # warmObjects.js
@@ -22,4 +22,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[warmModelTypes()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: ".update"
+community: "explosionFX.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/explosionFXjs
 ---
 
 # lerp()
 
 ## Connections
-- [[dot-update()_19]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
 - [[fireColor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

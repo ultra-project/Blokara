@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[bardes.js]] - `contains` [EXTRACTED]
-- [[creative()]] - `calls` [EXTRACTED]
-- [[dropAt()]] - `calls` [EXTRACTED]
+- [[creative()_2]] - `calls` [EXTRACTED]
+- [[dropAt()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/bardesjs

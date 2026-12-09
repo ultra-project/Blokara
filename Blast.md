@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "Blast.js"
+community: "Blast"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/Blast
 ---
 
 # Blast
@@ -15,13 +15,13 @@ tags:
 - [[dot-advance()]] - `method` [EXTRACTED]
 - [[dot-after()]] - `method` [EXTRACTED]
 - [[dot-burnColumn()]] - `method` [EXTRACTED]
-- [[dot-constructor()_28]] - `method` [EXTRACTED]
+- [[dot-constructor()_12]] - `method` [EXTRACTED]
 - [[dot-drain()]] - `method` [EXTRACTED]
 - [[dot-explodeKind()]] - `calls` [EXTRACTED]
 - [[dot-hurtRing()]] - `method` [EXTRACTED]
 - [[dot-stepRays()]] - `method` [EXTRACTED]
-- [[dot-update()_3]] - `method` [EXTRACTED]
+- [[dot-update()_13]] - `method` [EXTRACTED]
 - [[Blast.js]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/Blast

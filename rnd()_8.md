@@ -12,7 +12,7 @@ tags:
 # rnd()
 
 ## Connections
-- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-confetti()_1]] - `calls` [EXTRACTED]
 - [[dot-glyph()]] - `calls` [EXTRACTED]
 - [[discFX.js]] - `contains` [EXTRACTED]
 

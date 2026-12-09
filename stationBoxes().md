@@ -2,7 +2,7 @@
 source_file: "src/world/stationModels.js"
 type: "code"
 community: "mesher.js"
-location: "L315"
+location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED

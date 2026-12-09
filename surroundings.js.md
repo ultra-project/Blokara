@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[FACING_INDEX]] - `contains` [EXTRACTED]
 - [[FURNACE_KIND]] - `contains` [EXTRACTED]
+- [[MAX_CONDUITS]] - `contains` [EXTRACTED]
 - [[MAX_FIRES]] - `contains` [EXTRACTED]
 - [[MAX_FURNACES]] - `contains` [EXTRACTED]
 - [[MAX_LAVA_TOPS]] - `contains` [EXTRACTED]

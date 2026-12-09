@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockDecor.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "blockDecor.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/blockDecorjs
 ---
 
 # blockDecor.js
@@ -15,7 +15,7 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[BlockDecor]] - `contains` [EXTRACTED]
 - [[DECOR_MODELS]] - `contains` [EXTRACTED]
-- [[MOTIFS_1]] - `contains` [EXTRACTED]
+- [[MOTIFS]] - `contains` [EXTRACTED]
 - [[YAW]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[frontOf()]] - `contains` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[texture()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

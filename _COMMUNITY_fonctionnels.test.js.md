@@ -1,70 +1,74 @@
 ---
 type: community
-members: 58
+members: 62
 ---
 
 # fonctionnels.test.js
 
-**Members:** 58 nodes
+**Members:** 62 nodes
 
 ## Members
 - [[ANVIL_WEAR]] - code - src/gameplay/stations.js
-- [[BOOKSHELF_SLOTS]] - code - src/gameplay/fonctionnels.js
-- [[CAMPFIRE_COOK_TICKS]] - code - src/gameplay/fonctionnels.js
-- [[COMPARATOR_READERS]] - code - src/gameplay/voltite-machines.js
-- [[MATERIALS_1]] - code - src/gameplay/stations.js
+- [[BASES]] - code - src/world/blocks.js
+- [[BOXES]] - code - tests/boite-clapet.test.js
+- [[COLORS_3]] - code - tests/blocs.test.js
+- [[CONTAINER_TYPES]] - code - src/gameplay/BlockEntities.js
+- [[COPPER_AGE_CHANCE]] - code - src/gameplay/blocs.js
+- [[FEM]] - code - tests/blocs.test.js
+- [[MATERIALS]] - code - src/gameplay/stations.js
+- [[N6_2]] - code - src/gameplay/blocs.js
 - [[NEW_KEYS]] - code - tests/fonctionnels.test.js
-- [[SOFT_1]] - code - src/gameplay/fonctionnels.js
-- [[addEventListener()_7]] - code - tests/trident-masse.test.js
-- [[addToCampfire()]] - code - src/gameplay/fonctionnels.js
+- [[PHARE_BASE]] - code - src/gameplay/blocs.js
+- [[PHARE_PERIOD]] - code - src/gameplay/blocs.js
+- [[PHARE_RANGE]] - code - src/gameplay/blocs.js
+- [[SPONGE_MAX]] - code - src/gameplay/blocs.js
+- [[SPONGE_RADIUS]] - code - src/gameplay/blocs.js
+- [[absorbWater()]] - code - src/gameplay/blocs.js
 - [[anvilResult()]] - code - src/gameplay/stations.js
+- [[axeResult()]] - code - src/gameplay/blocs.js
 - [[bannerDye()]] - code - src/items/bannerPatterns.js
-- [[box()_2]] - code - src/gameplay/fonctionnels.js
-- [[campfireResult()]] - code - src/gameplay/fonctionnels.js
-- [[cauldronUse()]] - code - src/gameplay/fonctionnels.js
-- [[consume()]] - code - src/gameplay/fonctionnels.js
+- [[blocs.js]] - code - src/gameplay/blocs.js
+- [[blocs.test.js]] - code - tests/blocs.test.js
+- [[boite-clapet.test.js]] - code - tests/boite-clapet.test.js
+- [[chainBox()]] - code - src/gameplay/blocs.js
+- [[currentPlayer()]] - code - src/gameplay/simulation-hooks.js
+- [[currentWorld()]] - code - src/gameplay/blocks-behaviors.js
 - [[cutCache]] - code - src/gameplay/stations.js
-- [[def()_2]] - code - src/gameplay/fonctionnels.js
+- [[def()_2]] - code - src/gameplay/blocs.js
 - [[directCuts()]] - code - src/gameplay/stations.js
-- [[drop()]] - code - src/gameplay/fonctionnels.js
 - [[durability()]] - code - src/gameplay/stations.js
 - [[dyeOf()]] - code - src/gameplay/stations.js
-- [[face6()]] - code - src/gameplay/fonctionnels.js
 - [[fakePlayer()_1]] - code - tests/fonctionnels.test.js
-- [[fonctionnels.js]] - code - src/gameplay/fonctionnels.js
+- [[fem()]] - code - tests/blocs.test.js
+- [[findRecipe()]] - code - src/gameplay/crafting.js
 - [[fonctionnels.test.js]] - code - tests/fonctionnels.test.js
+- [[g()]] - code - tests/blocs.test.js
+- [[g()_1]] - code - tests/inventes.test.js
 - [[grindstoneResult()]] - code - src/gameplay/stations.js
-- [[held()]] - code - src/gameplay/fonctionnels.js
-- [[heldItem()]] - code - src/gameplay/fonctionnels.js
-- [[isBook()]] - code - src/gameplay/fonctionnels.js
-- [[isCampfire()]] - code - src/gameplay/fonctionnels.js
-- [[isDisc()]] - code - src/gameplay/fonctionnels.js
-- [[isShovel()]] - code - src/gameplay/fonctionnels.js
-- [[isSmithingTemplate()]] - code - src/gameplay/stations.js
+- [[inventes.test.js]] - code - tests/inventes.test.js
 - [[isStone()]] - code - src/gameplay/stations.js
+- [[isWater()_1]] - code - src/gameplay/blocs.js
 - [[loomOptions()]] - code - src/gameplay/stations.js
 - [[matches()]] - code - src/gameplay/crafting.js
 - [[maxDurability()]] - code - src/items/items.js
+- [[memoryWorld()_1]] - code - tests/blocs.test.js
+- [[memoryWorld()_2]] - code - tests/inventes.test.js
 - [[mergeBooks()]] - code - src/gameplay/stations.js
-- [[mob()]] - code - tests/trident-masse.test.js
-- [[num()_1]] - code - tests/fonctionnels.test.js
-- [[one()]] - code - src/gameplay/fonctionnels.js
+- [[phareActive()]] - code - src/gameplay/blocs.js
+- [[phareTick()]] - code - src/gameplay/blocs.js
+- [[registerScheduledTick()]] - code - src/world/behaviors.js
 - [[repairMaterial()]] - code - src/gameplay/stations.js
-- [[ringBell()]] - code - src/gameplay/fonctionnels.js
-- [[setup()_3]] - code - tests/trident-masse.test.js
+- [[settle()_1]] - code - tests/blocs.test.js
 - [[shapedMatch()]] - code - src/gameplay/crafting.js
-- [[smeltResult()]] - code - src/gameplay/crafting.js
 - [[smithingResult()]] - code - src/gameplay/stations.js
-- [[solid()]] - code - tests/trident-masse.test.js
-- [[solidBoxes()]] - code - src/gameplay/fonctionnels.js
+- [[src_lang_en]] - concept
 - [[stationOf()]] - code - src/gameplay/stations.js
 - [[stations.js]] - code - src/gameplay/stations.js
-- [[stepCampfire()]] - code - src/gameplay/fonctionnels.js
 - [[stonecutterOutputs()]] - code - src/gameplay/stations.js
-- [[swapHeld()]] - code - src/gameplay/fonctionnels.js
+- [[swapBase()]] - code - src/gameplay/blocs.js
 - [[takeFrom()]] - code - src/gameplay/stations.js
-- [[tick()]] - code - tests/trident-masse.test.js
-- [[trident-masse.test.js]] - code - tests/trident-masse.test.js
+- [[touchesWater()]] - code - src/gameplay/blocs.js
+- [[waxResult()]] - code - src/gameplay/blocs.js
 - [[xpOf()]] - code - src/gameplay/stations.js
 
 ## Live Query (requires Dataview plugin)
@@ -75,36 +79,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_getItem]]
-- 24 edges to [[_COMMUNITY_blocks.js]]
+- 65 edges to [[_COMMUNITY_blocks.js]]
+- 55 edges to [[_COMMUNITY_getItem]]
+- 24 edges to [[_COMMUNITY_behaviors.js]]
+- 22 edges to [[_COMMUNITY_voltite-machines.js]]
+- 16 edges to [[_COMMUNITY_crafting.js]]
+- 15 edges to [[_COMMUNITY_survie.test.js]]
 - 14 edges to [[_COMMUNITY_Player.js]]
-- 12 edges to [[_COMMUNITY_blockIndex]]
-- 12 edges to [[_COMMUNITY_crafting.js]]
-- 11 edges to [[_COMMUNITY_behaviors.js]]
-- 8 edges to [[_COMMUNITY_voltite-machines.js]]
-- 6 edges to [[_COMMUNITY_enchanting.js]]
-- 6 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 9 edges to [[_COMMUNITY_World]]
+- 7 edges to [[_COMMUNITY_three]]
 - 6 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 5 edges to [[_COMMUNITY_events.js]]
-- 3 edges to [[_COMMUNITY_blocs.test.js]]
+- 5 edges to [[_COMMUNITY_blockIndex]]
+- 5 edges to [[_COMMUNITY_enchanting.js]]
+- 5 edges to [[_COMMUNITY_categories.js]]
+- 5 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 3 edges to [[_COMMUNITY_sacs-livres.test.js]]
+- 3 edges to [[_COMMUNITY_InventoryScreen]]
+- 3 edges to [[_COMMUNITY_itemsicons.js]]
 - 3 edges to [[_COMMUNITY_armorModel.js]]
 - 2 edges to [[_COMMUNITY_dot-damage]]
+- 2 edges to [[_COMMUNITY_voltite.js]]
+- 2 edges to [[_COMMUNITY_discFX.js]]
 - 2 edges to [[_COMMUNITY_bardes.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen]]
 - 2 edges to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
+- 1 edge to [[_COMMUNITY_Vitals]]
+- 1 edge to [[_COMMUNITY_spritePixels]]
 - 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_iconURL]]
 - 1 edge to [[_COMMUNITY_fire.js]]
 - 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_Weather.js]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
-- 1 edge to [[_COMMUNITY_trident.js]]
+- 1 edge to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_merveilles.js]]
+- 1 edge to [[_COMMUNITY_creatures-lot6d.test.js]]
+- 1 edge to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_creatures-lot6c.test.js]]
 
 ## Top bridge nodes
-- [[fonctionnels.js]] - degree 51, connects to 11 communities
-- [[fonctionnels.test.js]] - degree 60, connects to 9 communities
-- [[smeltResult()]] - degree 21, connects to 9 communities
-- [[trident-masse.test.js]] - degree 20, connects to 9 communities
-- [[stations.js]] - degree 52, connects to 8 communities
+- [[src_lang_en]] - degree 34, connects to 16 communities
+- [[blocs.test.js]] - degree 50, connects to 12 communities
+- [[stations.js]] - degree 52, connects to 11 communities
+- [[findRecipe()]] - degree 31, connects to 11 communities
+- [[BASES]] - degree 28, connects to 10 communities

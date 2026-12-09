@@ -1,8 +1,8 @@
 ---
-source_file: "tests/coffres.test.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
 community: "blocks.js"
-location: "L19"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,9 @@ tags:
 # meshOne()
 
 ## Connections
+- [[dot-build()_6]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
-- [[coffres.test.js]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
-- [[setChestOpenMeshing()]] - `calls` [EXTRACTED]
+- [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

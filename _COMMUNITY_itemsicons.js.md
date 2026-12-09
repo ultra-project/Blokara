@@ -1,16 +1,16 @@
 ---
 type: community
-members: 59
+members: 62
 ---
 
 # items/icons.js
 
-**Members:** 59 nodes
+**Members:** 62 nodes
 
 ## Members
 - [[BARK]] - code - src/items/icons.js
 - [[CHEST_KINDS()]] - code - src/items/icons.js
-- [[ESSENCES_2]] - code - src/world/mesher.js
+- [[ESSENCES_1]] - code - src/world/mesher.js
 - [[GREEN]] - code - src/items/icons.js
 - [[GREEN_D]] - code - src/items/icons.js
 - [[GREEN_L]] - code - src/items/icons.js
@@ -20,7 +20,10 @@ members: 59
 - [[MASK_PALETTE]] - code - src/items/icons.js
 - [[POLE]] - code - src/world/mesher.js
 - [[SHAPE_BY_KEY]] - code - src/items/icons.js
-- [[STEM]] - code - src/items/icons.js
+- [[STEM_1]] - code - src/items/icons.js
+- [[TEX_FRONT]] - code - src/world/blockTextures.js
+- [[TEX_ROLE]] - code - src/world/blockTextures.js
+- [[TEX_SET]] - code - src/world/blockTextures.js
 - [[TORCH_FLAMES]] - code - src/items/icons.js
 - [[WHITE_P]] - code - src/items/icons.js
 - [[WORKBENCH_ROLE]] - code - src/world/mesher.js
@@ -52,18 +55,18 @@ members: 59
 - [[fillFace()]] - code - src/items/icons.js
 - [[fillParallelogram()]] - code - src/items/icons.js
 - [[hashPix()]] - code - src/items/icons.js
+- [[iconMask()]] - code - src/items/icons.js
 - [[iconWorker.js]] - code - src/items/iconWorker.js
+- [[icones.test.js]] - code - tests/icones.test.js
 - [[iso()]] - code - src/items/icons.js
 - [[itemsicons.js]] - code - src/items/icons.js
 - [[mixc()]] - code - src/items/icons.js
+- [[objets]] - code - tests/icones.test.js
 - [[prepareIcons()]] - code - src/items/icons.js
-- [[railImage()]] - code - src/items/icons.js
 - [[rgbArr()]] - code - src/items/icons.js
-- [[rng()_4]] - code - src/items/icons.js
 - [[shade()]] - code - src/items/icons.js
 - [[shapeIsCurve()]] - code - src/items/icons.js
 - [[shellPixel()]] - code - src/items/icons.js
-- [[stationPixel()]] - code - src/items/icons.js
 - [[strHash()]] - code - src/items/icons.js
 - [[stylePixel()]] - code - src/items/icons.js
 - [[workbenchPixel()]] - code - src/items/icons.js
@@ -76,31 +79,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 23 edges to [[_COMMUNITY_blocks.js]]
+- 19 edges to [[_COMMUNITY_mesher.js]]
 - 18 edges to [[_COMMUNITY_spritePixels]]
-- 17 edges to [[_COMMUNITY_mesher.js]]
-- 17 edges to [[_COMMUNITY_blocks.js]]
-- 11 edges to [[_COMMUNITY_getItem]]
-- 10 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 6 edges to [[_COMMUNITY_blockTextures.js]]
-- 5 edges to [[_COMMUNITY_heldItem.js]]
-- 5 edges to [[_COMMUNITY_behaviors.js]]
+- 8 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 7 edges to [[_COMMUNITY_blockTextures.js]]
+- 7 edges to [[_COMMUNITY_getItem]]
 - 4 edges to [[_COMMUNITY_flowerSprites.js]]
+- 4 edges to [[_COMMUNITY_iconURL]]
+- 4 edges to [[_COMMUNITY_heldItem.js]]
+- 4 edges to [[_COMMUNITY_discFX.js]]
 - 3 edges to [[_COMMUNITY_shellBoxes.js]]
 - 3 edges to [[_COMMUNITY_explosiveTexture.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_discFX.js]]
-- 1 edge to [[_COMMUNITY_iconURL]]
+- 3 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
+- 1 edge to [[_COMMUNITY_blockDecor.js]]
+- 1 edge to [[_COMMUNITY_TradeScreen.js]]
 - 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
-- 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
+- 1 edge to [[_COMMUNITY_blockAnimations.js]]
 - 1 edge to [[_COMMUNITY_AchievementsView.js]]
 - 1 edge to [[_COMMUNITY_Hud.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
-- 1 edge to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_blocs.test.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
-- [[itemsicons.js]] - degree 136, connects to 21 communities
-- [[drawBlockIcon()]] - degree 18, connects to 5 communities
-- [[drawWorkbenchIcon()]] - degree 8, connects to 3 communities
+- [[itemsicons.js]] - degree 136, connects to 25 communities
+- [[drawBlockIcon()]] - degree 18, connects to 4 communities
+- [[iconMask()]] - degree 6, connects to 4 communities
+- [[TEX_SET]] - degree 4, connects to 3 communities
 - [[blockPixel()]] - degree 9, connects to 2 communities
-- [[blockFacePixels()]] - degree 6, connects to 2 communities

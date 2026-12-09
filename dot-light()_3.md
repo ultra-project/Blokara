@@ -1,23 +1,21 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "MobArmorFX"
-location: "L25"
+community: "StationAnimations"
+location: "L1374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MobArmorFX
+  - community/StationAnimations
 ---
 
 # .light()
 
 ## Connections
-- [[dot-onBrush()]] - `calls` [EXTRACTED]
-- [[dot-onEquip()]] - `calls` [EXTRACTED]
-- [[dot-onRemove()]] - `calls` [EXTRACTED]
-- [[dot-onWolfBreak()]] - `calls` [EXTRACTED]
-- [[dot-onWolfHit()]] - `calls` [EXTRACTED]
-- [[dot-onWolfRepair()]] - `calls` [EXTRACTED]
-- [[MobArmorFX]] - `method` [EXTRACTED]
+- [[dot-pose()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
+- [[dot-toss()]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[tintHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MobArmorFX
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

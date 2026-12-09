@@ -1,29 +1,19 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "blockTextures.js"
-location: "L25"
+community: "spritePixels"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/spritePixels
 ---
 
 # hex()
 
 ## Connections
-- [[bee()]] - `calls` [EXTRACTED]
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[comb()]] - `calls` [EXTRACTED]
-- [[hiveBody()]] - `calls` [EXTRACTED]
-- [[hiveBottom()]] - `calls` [EXTRACTED]
-- [[hiveTop()]] - `calls` [EXTRACTED]
-- [[kelpEnd()]] - `calls` [EXTRACTED]
-- [[kelpSide()]] - `calls` [EXTRACTED]
-- [[nestBottom()]] - `calls` [EXTRACTED]
-- [[nestFront()]] - `calls` [EXTRACTED]
-- [[nestPaper()]] - `calls` [EXTRACTED]
-- [[nestTop()]] - `calls` [EXTRACTED]
-- [[reefStone()]] - `calls` [EXTRACTED]
+- [[cropSprite()]] - `calls` [EXTRACTED]
+- [[drawVegetation()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

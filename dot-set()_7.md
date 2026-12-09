@@ -1,20 +1,18 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "audio.test.js"
-location: "L45"
+community: "AchievementsView.js"
+location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/AchievementsViewjs
 ---
 
 # .set()
 
 ## Connections
-- [[dot-save()_3]] - `calls` [EXTRACTED]
-- [[dot-setVolume()]] - `calls` [INFERRED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()_7]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

@@ -1,70 +1,50 @@
 ---
 type: community
-members: 87
+members: 70
 ---
 
 # crafting.js
 
-**Members:** 87 nodes
+**Members:** 70 nodes
 
 ## Members
-- [[dot-active()_3]] - code - src/gameplay/fishing.js
-- [[dot-cancel()]] - code - src/gameplay/fishing.js
-- [[dot-cast()]] - code - src/gameplay/fishing.js
-- [[dot-constructor()_44]] - code - src/gameplay/fishing.js
-- [[dot-reel()]] - code - src/gameplay/fishing.js
-- [[dot-step()_1]] - code - src/gameplay/fishing.js
-- [[dot-update()_9]] - code - src/gameplay/fishing.js
-- [[dot-use()]] - code - src/gameplay/fishing.js
-- [[ARMORED_SOURCES]] - code - src/player/armor.js
-- [[ARMOR_SLOTS]] - code - src/player/armor.js
-- [[BITE_WINDOW]] - code - src/gameplay/fishing.js
-- [[CREATIVE_ONLY]] - code - tests/obtention.test.js
-- [[ENCHANTMENTS]] - code - src/gameplay/enchanting.js
-- [[FISH_1]] - code - src/gameplay/fishing.js
-- [[Fishing]] - code - src/gameplay/fishing.js
-- [[HAVE]] - code - tests/obtention.test.js
-- [[JUNK]] - code - src/gameplay/fishing.js
-- [[LOOT_BLOCKS]] - code - src/gameplay/crafting.js
-- [[LOOT_TABLES]] - code - tests/obtention.test.js
-- [[MAX_LINE]] - code - src/gameplay/fishing.js
-- [[MOTIFS]] - code - tests/motifs-ornements.test.js
-- [[SEEDS]] - code - src/entity/specials.js
-- [[SPECIAL]] - code - tests/obtention.test.js
+- [[BLOCK_STYLE]] - code - src/world/blocks.js
+- [[MAX_BAMBOO_HEIGHT]] - code - src/gameplay/simulation-hooks.js
+- [[NEW_BLOCKS_1]] - code - tests/asie.test.js
+- [[PATTERNS]] - code - src/world/blocks.js
+- [[RECIPES]] - code - src/gameplay/crafting.js
 - [[TIER_LEVEL]] - code - src/gameplay/crafting.js
-- [[TIER_LEVEL_1]] - code - tests/obtention.test.js
-- [[TREASURE]] - code - src/gameplay/fishing.js
-- [[VERDICT]] - code - src/entity/loot.js
-- [[WORLD_1]] - code - tests/obtention.test.js
-- [[addEventListener()]] - code - tests/motifs-ornements.test.js
-- [[armor.js]] - code - src/player/armor.js
-- [[armorStats()]] - code - src/player/armor.js
-- [[biteDelay()]] - code - src/gameplay/fishing.js
+- [[addEventListener()]] - code - tests/trident-masse.test.js
+- [[airCount()]] - code - tests/explosifs.test.js
+- [[asie.test.js]] - code - tests/asie.test.js
+- [[at()_3]] - code - tests/asie.test.js
 - [[blockDrops()]] - code - src/gameplay/crafting.js
 - [[breakTime()]] - code - src/gameplay/crafting.js
+- [[cache_3]] - code - tests/asie.test.js
 - [[canHarvest()]] - code - src/gameplay/crafting.js
-- [[catchCategory()]] - code - src/gameplay/fishing.js
+- [[census()]] - code - tests/asie.test.js
+- [[chunk()_4]] - code - tests/asie.test.js
 - [[crafting.js]] - code - src/gameplay/crafting.js
-- [[fishing.js]] - code - src/gameplay/fishing.js
+- [[explosifs.test.js]] - code - tests/explosifs.test.js
+- [[findItem()]] - code - src/gameplay/commands.js
+- [[g_3]] - code - tests/asie.test.js
 - [[g3()]] - code - tests/gameplay.test.js
 - [[gameplay.test.js]] - code - tests/gameplay.test.js
-- [[generatedBlocks()]] - code - tests/obtention.test.js
-- [[harvestDrops()]] - code - src/gameplay/crafting.js
-- [[isCreativeOnly()]] - code - tests/obtention.test.js
-- [[isShearable()]] - code - src/gameplay/crafting.js
-- [[isWaterNum()]] - code - src/gameplay/fishing.js
+- [[hash()_5]] - code - tests/asie.test.js
+- [[key()_2]] - code - tests/asie.test.js
 - [[loot]] - code - src/gameplay/crafting.js
-- [[motifs-ornements.test.js]] - code - tests/motifs-ornements.test.js
-- [[obtainable()]] - code - tests/obtention.test.js
-- [[obtention.test.js]] - code - tests/obtention.test.js
-- [[pick()]] - code - src/gameplay/fishing.js
-- [[randomBook()]] - code - src/gameplay/enchanting.js
-- [[reduceDamage()]] - code - src/player/armor.js
-- [[rollCatch()]] - code - src/gameplay/fishing.js
+- [[makeWorld()_1]] - code - tests/explosifs.test.js
+- [[mob()]] - code - tests/trident-masse.test.js
+- [[nearest()_2]] - code - tests/asie.test.js
+- [[normalize()]] - code - src/items/categories.js
+- [[runCommand()]] - code - src/gameplay/commands.js
+- [[seeded()_1]] - code - tests/explosifs.test.js
 - [[set()]] - code - tests/gameplay.test.js
 - [[setMode()]] - code - tests/gameplay.test.js
+- [[setup()]] - code - tests/explosifs.test.js
+- [[setup()_1]] - code - tests/trident-masse.test.js
+- [[solid()]] - code - tests/trident-masse.test.js
 - [[src_data_loot]] - concept
-- [[src_data_loot_agriculture]] - concept
 - [[src_data_loot_blocs]] - concept
 - [[src_data_loot_construction]] - concept
 - [[src_data_loot_elise]] - concept
@@ -93,7 +73,10 @@ members: 87
 - [[src_data_recipes_transport]] - concept
 - [[src_data_recipes_vegetation]] - concept
 - [[src_data_recipes_voltite]] - concept
+- [[temples]] - code - tests/asie.test.js
+- [[tick()]] - code - tests/trident-masse.test.js
 - [[ticks()]] - code - tests/gameplay.test.js
+- [[trident-masse.test.js]] - code - tests/trident-masse.test.js
 - [[trim()]] - code - src/gameplay/crafting.js
 
 ## Live Query (requires Dataview plugin)
@@ -104,41 +87,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 55 edges to [[_COMMUNITY_getItem]]
-- 30 edges to [[_COMMUNITY_Player.js]]
-- 24 edges to [[_COMMUNITY_blocks.js]]
-- 14 edges to [[_COMMUNITY_EntityManager.js]]
-- 12 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 7 edges to [[_COMMUNITY_events.js]]
-- 6 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 5 edges to [[_COMMUNITY_enchanting.js]]
-- 4 edges to [[_COMMUNITY_blockIndex]]
+- 36 edges to [[_COMMUNITY_blocks.js]]
+- 32 edges to [[_COMMUNITY_getItem]]
+- 16 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 13 edges to [[_COMMUNITY_survie.test.js]]
+- 12 edges to [[_COMMUNITY_blockIndex]]
+- 11 edges to [[_COMMUNITY_Player.js]]
+- 9 edges to [[_COMMUNITY_voltite-machines.js]]
+- 8 edges to [[_COMMUNITY_three]]
+- 7 edges to [[_COMMUNITY_behaviors.js]]
+- 6 edges to [[_COMMUNITY_commands.js]]
+- 5 edges to [[_COMMUNITY_itemName]]
+- 4 edges to [[_COMMUNITY_EntityManager]]
 - 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 4 edges to [[_COMMUNITY_armorModel.js]]
-- 4 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 4 edges to [[_COMMUNITY_behaviors.js]]
-- 3 edges to [[_COMMUNITY_voltite.js]]
-- 3 edges to [[_COMMUNITY_abattage.js]]
-- 3 edges to [[_COMMUNITY_voltite-machines.js]]
-- 3 edges to [[_COMMUNITY_iconURL]]
-- 2 edges to [[_COMMUNITY_blocs.test.js]]
-- 2 edges to [[_COMMUNITY_dot-updateActions]]
+- 4 edges to [[_COMMUNITY_treeFall.js]]
+- 4 edges to [[_COMMUNITY_voltite.js]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
+- 4 edges to [[_COMMUNITY_obtention.test.js]]
+- 4 edges to [[_COMMUNITY_fire.js]]
+- 3 edges to [[_COMMUNITY_explosionFX.js]]
+- 3 edges to [[_COMMUNITY_World]]
+- 3 edges to [[_COMMUNITY_categories.js]]
+- 3 edges to [[_COMMUNITY_itemsicons.js]]
+- 3 edges to [[_COMMUNITY_dynamite.test.js]]
+- 2 edges to [[_COMMUNITY_Chat]]
+- 2 edges to [[_COMMUNITY_Weather.js]]
 - 2 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_discFX.js]]
-- 2 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 2 edges to [[_COMMUNITY_citadelle.js]]
-- 2 edges to [[_COMMUNITY_commerce.js]]
-- 2 edges to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_explosiveTexture.js]]
+- 2 edges to [[_COMMUNITY_mesher.js]]
+- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_Vitals]]
 - 1 edge to [[_COMMUNITY_dot-damage]]
-- 1 edge to [[_COMMUNITY_commands.js]]
-- 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_enchanting.js]]
+- 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
+- 1 edge to [[_COMMUNITY_discFX.js]]
+- 1 edge to [[_COMMUNITY_blockTextures.js]]
+- 1 edge to [[_COMMUNITY_masse.js]]
+- 1 edge to [[_COMMUNITY_trident.js]]
 
 ## Top bridge nodes
-- [[crafting.js]] - degree 98, connects to 17 communities
-- [[obtention.test.js]] - degree 60, connects to 12 communities
-- [[blockDrops()]] - degree 23, connects to 9 communities
-- [[gameplay.test.js]] - degree 32, connects to 8 communities
-- [[armor.js]] - degree 14, connects to 7 communities
+- [[crafting.js]] - degree 98, connects to 18 communities
+- [[explosifs.test.js]] - degree 35, connects to 11 communities
+- [[blockDrops()]] - degree 23, connects to 11 communities
+- [[asie.test.js]] - degree 52, connects to 10 communities
+- [[trident-masse.test.js]] - degree 20, connects to 10 communities

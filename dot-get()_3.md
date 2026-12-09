@@ -1,17 +1,18 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Keybinds"
-location: "L81"
+community: "voltite-machines.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/voltite-machinesjs
 ---
 
 # .get()
 
 ## Connections
-- [[Keybinds]] - `method` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

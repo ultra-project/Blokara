@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "rand"
-location: "L146"
+community: "frissons.js"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/frissonsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
 - [[rand()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

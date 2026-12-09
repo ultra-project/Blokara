@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "getItem"
+community: "categories.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/categoriesjs
 ---
 
 # MECHANISMS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[categories.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/categoriesjs

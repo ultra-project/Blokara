@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "FLAG"
-location: "L82"
+community: "surroundings.js"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/surroundingsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-frame()]] - `calls` [EXTRACTED]
-- [[dot-light()_1]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
+- [[dot-updateContext()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

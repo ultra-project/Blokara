@@ -1,25 +1,22 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # MobArmorFX
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-constructor()_48]] - code - src/render/mobArmorFX.js
-- [[dot-light()_3]] - code - src/render/mobArmorFX.js
+- [[dot-constructor()_31]] - code - src/render/mobArmorFX.js
+- [[dot-light()_2]] - code - src/render/mobArmorFX.js
 - [[dot-onBrush()]] - code - src/render/mobArmorFX.js
 - [[dot-onEquip()]] - code - src/render/mobArmorFX.js
 - [[dot-onRemove()]] - code - src/render/mobArmorFX.js
 - [[dot-onWolfBreak()]] - code - src/render/mobArmorFX.js
 - [[dot-onWolfHit()]] - code - src/render/mobArmorFX.js
 - [[dot-onWolfRepair()]] - code - src/render/mobArmorFX.js
-- [[COLORS]] - code - src/render/mobArmorFX.js
 - [[MobArmorFX]] - code - src/render/mobArmorFX.js
-- [[bindMobArmorFX()]] - code - src/render/mobArmorFX.js
-- [[mobArmorFX.js]] - code - src/render/mobArmorFX.js
 - [[rnd()_4]] - code - src/render/mobArmorFX.js
 
 ## Live Query (requires Dataview plugin)
@@ -30,12 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_FLAG]]
-- 1 edge to [[_COMMUNITY_enchantTable.js]]
+- 2 edges to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[mobArmorFX.js]] - degree 8, connects to 4 communities
-- [[MobArmorFX]] - degree 10, connects to 1 community
-- [[bindMobArmorFX()]] - degree 2, connects to 1 community
+- [[MobArmorFX]] - degree 10, connects to 2 communities
+- [[rnd()_4]] - degree 7, connects to 1 community

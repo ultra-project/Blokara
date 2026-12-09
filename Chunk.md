@@ -1,21 +1,21 @@
 ---
 source_file: "src/world/Chunk.js"
 type: "code"
-community: "blockIndex"
+community: "World"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/World
 ---
 
 # Chunk
 
 ## Connections
 - [[dot-applyMesh()]] - `method` [EXTRACTED]
-- [[dot-constructor()_35]] - `method` [EXTRACTED]
-- [[dot-dispose()_1]] - `method` [EXTRACTED]
-- [[dot-disposeMeshes()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_63]] - `method` [EXTRACTED]
+- [[dot-dispose()_5]] - `method` [EXTRACTED]
+- [[dot-disposeMeshes()]] - `method` [EXTRACTED]
 - [[dot-getLocal()]] - `method` [EXTRACTED]
 - [[dot-needsMesh()]] - `method` [EXTRACTED]
 - [[dot-ready()_1]] - `method` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/World

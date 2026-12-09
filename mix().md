@@ -1,18 +1,21 @@
 ---
-source_file: "src/render/tridentModel.js"
+source_file: "src/items/flowerSprites.js"
 type: "code"
-community: "tridentModel.js"
-location: "L14"
+community: "flowerSprites.js"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentModeljs
+  - community/flowerSpritesjs
 ---
 
 # mix()
 
 ## Connections
-- [[material()_1]] - `calls` [EXTRACTED]
-- [[tridentModel.js]] - `contains` [EXTRACTED]
+- [[clamp()]] - `calls` [EXTRACTED]
+- [[drawBlackRose()]] - `calls` [EXTRACTED]
+- [[drawFlowerSprite()]] - `calls` [EXTRACTED]
+- [[drawSunflowerHead()]] - `calls` [EXTRACTED]
+- [[flowerSprites.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentModeljs
+#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs
