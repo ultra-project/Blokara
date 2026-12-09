@@ -227,6 +227,16 @@ export function boxStyleColor(def, style) {
     case 'ring': return [0.78, 0.16, 0.14];
     case 'metal': return [0.7, 0.7, 0.74];
     case 'string': return st.powered ? [0.62, 0.6, 0.58] : [0.86, 0.86, 0.84];
+    // Blocs fonctionnels (feu de camp, bougies, chaudron, pupitre, baguette).
+    case 'log': return def.side;
+    case 'ember': return st.lit !== false ? [0.42, 0.14, 0.03] : [0.16, 0.14, 0.13];
+    case 'flame': return def.top;
+    case 'wick': return [0.16, 0.13, 0.11];
+    case 'water': return [0.16, 0.32, 0.78];
+    case 'lava': return [0.4, 0.13, 0.02];
+    case 'book': return [0.46, 0.2, 0.13];
+    case 'glowrod': return [0.38, 0.36, 0.44];
+    case 'body': return def.side;
     default: return null;
   }
 }
@@ -404,6 +414,49 @@ function computeBoxes(def, conn) {
       const back = 6 + 2 * ((st.delay ?? 1) - 1);
       return rotateAll([B(0, 0, 0, 16, 2, 16, 'stone'), B(7, 2, 2, 9, 7, 4, 'pin'), B(7, 2, back, 9, 7, back + 2, 'pin')], st.facing);
     }
+    case 'stonecutter':
+      return rotateAll([B(0, 0, 0, 16, 9, 16), B(1, 9, 7.5, 15, 15, 8.5, 'metal')], st.facing);
+    case 'grindstone':
+      return rotateAll([B(2, 0, 6, 4, 12, 10, 'handle'), B(12, 0, 6, 14, 12, 10, 'handle'), B(4, 4, 2, 12, 16, 14, 'stone')], st.facing);
+    case 'anvil':
+      return rotateAll([B(2, 0, 2, 14, 4, 14), B(4, 4, 3, 12, 5, 13), B(6, 5, 4, 10, 10, 12), B(3, 10, 0, 13, 16, 16)], st.facing);
+    case 'lectern': {
+      const out = [B(0, 0, 0, 16, 2, 16), B(4, 2, 4, 12, 13, 12), B(1, 13, 1, 15, 15, 15), B(1, 15, 12, 15, 16, 15)];
+      if (st.livre) out.push(B(3, 15, 3, 13, 16, 12, 'book'));
+      return rotateAll(out, st.facing);
+    }
+    case 'cauldron': {
+      const out = [B(0, 3, 0, 16, 16, 2), B(0, 3, 14, 16, 16, 16), B(0, 3, 2, 2, 16, 14), B(14, 3, 2, 16, 16, 14), B(2, 3, 2, 14, 4, 14),
+        B(0, 0, 0, 4, 3, 4), B(12, 0, 0, 16, 3, 4), B(0, 0, 12, 4, 3, 16), B(12, 0, 12, 16, 3, 16)];
+      if (st.lave) out.push(B(2, 4, 2, 14, 15, 14, 'lava'));
+      else if (st.level > 0) out.push(B(2, 4, 2, 14, 4 + 3.5 * st.level, 14, 'water'));
+      return out;
+    }
+    case 'bell':
+      return rotateAll([B(0, 0, 6, 2, 16, 10, 'stone'), B(14, 0, 6, 16, 16, 10, 'stone'), B(2, 13, 7, 14, 15, 9, 'metal'),
+        B(5, 6, 5, 11, 13, 11), B(4, 4, 4, 12, 6, 12)], st.facing);
+    case 'campfire': {
+      const out = [B(1, 0, 0, 5, 4, 16, 'log'), B(11, 0, 0, 15, 4, 16, 'log'), B(0, 3, 1, 16, 7, 5, 'log'), B(0, 3, 11, 16, 7, 15, 'log'),
+        B(5, 0, 5, 11, 1, 11, 'ember')];
+      if (st.lit !== false) out.push(B(4, 1, 7.5, 12, 13, 8.5, 'flame'), B(7.5, 1, 4, 8.5, 13, 12, 'flame'));
+      return out;
+    }
+    case 'candle': {
+      const spots = [[[7, 7, 7]], [[5, 7, 7], [9, 8, 5]], [[5, 8, 5], [8, 5, 7], [9, 9, 4]], [[4, 5, 6], [9, 4, 7], [5, 9, 5], [10, 9, 4]]][(st.count ?? 1) - 1];
+      const out = [];
+      for (const [cx, cz, h] of spots) {
+        out.push(B(cx, 0, cz, cx + 2, h, cz + 2, 'body'), B(cx + 0.75, h, cz + 0.75, cx + 1.25, h + 1, cz + 1.25, 'wick'));
+        if (st.lit) out.push(B(cx + 0.5, h + 1, cz + 0.5, cx + 1.5, h + 2.5, cz + 1.5, 'flame'));
+      }
+      return out;
+    }
+    case 'rod':
+      // Décrit pour `facing = up` : paratonnerre (tige et pointe) ou baguette lumineuse (socle et tige).
+      return orientAll(def.key === 'baguette_lumineuse'
+        ? [B(6, 0, 6, 10, 1, 10, 'body'), B(7, 1, 7, 9, 16, 9, 'glowrod')]
+        : [B(7.25, 0, 7.25, 8.75, 13, 8.75), B(6.5, 13, 6.5, 9.5, 16, 9.5)], st.facing);
+    case 'conduit':
+      return [B(5, 5, 5, 11, 11, 11)];
     case 'sensor':
       return [B(0, 0, 0, 16, 6, 16, 'sensor')];
     case 'observer':
@@ -640,6 +693,21 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
         pushBox(t, def, x, y, z, b, tint, color ? { color, pattern, variant: glow ? GLOW_VARIANT : 0, type: glow ? FACE_FLAME : undefined } : undefined);
       }
       return;
+    case 'stonecutter': case 'grindstone': case 'anvil': case 'lectern': case 'cauldron': case 'bell':
+    case 'campfire': case 'candle': case 'rod': case 'conduit':
+      for (const b of modelBoxes(def)) {
+        const style = b[6];
+        const color = boxStyleColor(def, style);
+        if (!color) { pushBox(t, def, x, y, z, b, tint, undefined); continue; }
+        const lit = st.lit !== false;
+        // Flammes orangées par défaut ; feu des âmes : lueur de la couleur du bloc (variante 7).
+        const glow = style === 'flame' || style === 'lava' || style === 'glowrod' || (style === 'ember' && lit);
+        const variant = style === 'flame' && def.key !== 'feu_de_camp_ames' ? 0 : GLOW_VARIANT;
+        const pattern = style === 'log' ? PATTERN.log ?? 0 : style === 'stone' ? PATTERN.stone : style === 'handle' ? PATTERN.planks
+          : style === 'metal' ? PATTERN.metal ?? 0 : style === 'body' ? def.patternId : 0;
+        pushBox(t, def, x, y, z, b, tint, { color, pattern, variant: glow ? variant : 0, type: glow ? FACE_FLAME : undefined });
+      }
+      return;
     case 'portal': {
       // Portail : un plan vertical au milieu de la case, visible des deux côtés, selon `axis`
       // (x : le portail s'étend en X). Il ne masque pas ses voisins (pas un cube plein).
@@ -770,6 +838,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
 
 // Torche : bâton de 2/16 de large et 10/16 de haut dont les 2/16 du haut sont la flamme.
 // Au sol : centrée et droite. Au mur : le pied contre le support, penchée vers `facing`.
+const GLOW_TORCHES = new Set(['torche_voltite', 'torche_cuivre', 'torche_ames']);
 const T_HALF = 1 / 16, T_STICK = 8 / 16, T_TOP = 10 / 16, T_TILT = 0.45, T_WALL_Y = 3 / 16;
 
 function pushTorch(t, def, x, y, z, light) {
@@ -788,7 +857,7 @@ function pushTorch(t, def, x, y, z, light) {
         t.pos.push(x + cx + (c[0] ? T_HALF : -T_HALF) + sx * yy, y + y00 + yy, z + cz + (c[2] ? T_HALF : -T_HALF) + sz * yy);
         t.nor.push(face.dir[0], face.dir[1], face.dir[2]);
         t.col.push(color[0], color[1], color[2]);
-        t.info.push(def.patternId + (type === FACE_FLAME && def.key === 'torche_voltite' ? VARIANT * GLOW_VARIANT : 0), type, type === FACE_FLAME ? 1 : face.shade);
+        t.info.push(def.patternId + (type === FACE_FLAME && GLOW_TORCHES.has(def.key) ? VARIANT * GLOW_VARIANT : 0), type, type === FACE_FLAME ? 1 : face.shade);
         t.lit.push(sky, blk);
       }
       t.idx.push(start, start + 1, start + 2, start, start + 2, start + 3);

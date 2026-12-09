@@ -7,6 +7,7 @@ import { Vitals } from './Vitals.js';
 import { armorStats, reduceDamage, ARMORED_SOURCES } from './armor.js';
 import { breakTime, harvestDrops } from '../gameplay/crafting.js';
 import { CONTAINER_TYPES } from '../gameplay/BlockEntities.js';
+import { stationOf } from '../gameplay/stations.js';
 import { collisionBoxes, selectionBoxes, placementFor, useBlock, blockBroken } from '../world/behaviors.js';
 import { events } from '../events.js';
 import { Experience } from '../gameplay/xp.js';
@@ -338,7 +339,9 @@ export class Player {
     this.headInSolid = isSolid(eyes) && BLOCK_DEFS[eyes].layer === 'opaque';
     // Feu (et feu des âmes) : on prend feu en le traversant.
     this.inFire = !BLOCK_DEFS[feet]?.solid && BLOCK_DEFS[feet]?.damage > 0 && BLOCK_DEFS[feet].pattern === 'fire'
-      || BLOCK_DEFS[eyes]?.pattern === 'fire';
+      || BLOCK_DEFS[eyes]?.pattern === 'fire'
+      // Feu de camp allumé : il brûle qui marche dessus.
+      || (BLOCK_DEFS[feet]?.model === 'campfire' && BLOCK_DEFS[feet].state.lit !== false);
   }
 
   /** En véhicule : le joueur suit son siège ; s'accroupir le fait descendre. */
@@ -668,6 +671,9 @@ export class Player {
     if (tg && !this.sneaking) {
       if (useBlock({ world: this.world, player: this, x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id })) return;
       if (tg.id === BLOCK.ETABLI) { this.onOpenScreen('etabli'); return; }
+      // Tailleur de pierre, meule, enclume, table de forge (src/gameplay/stations.js).
+      const station = stationOf(tg.id);
+      if (station) { this.onOpenScreen(station, { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z }); return; }
       if (CONTAINER_TYPES[tg.id] && this.blockEntities) {
         const be = this.blockEntities.ensure(tg.pos.x, tg.pos.y, tg.pos.z, tg.id);
         this.onOpenScreen(be.type, be);

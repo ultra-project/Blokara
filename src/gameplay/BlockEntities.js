@@ -1,7 +1,7 @@
 // Blocs à contenu (cahier des charges §1.5 « block entity ») : coffre (27 cases) et fourneau
 // (entrée, combustible, sortie ; 10 s par objet, §6.2). Indexés par position "x,y,z".
 import { smeltResult, fuelValue, SMELT_SECONDS } from './crafting.js';
-import { maxStack } from '../items/items.js';
+import { maxStack, getItem } from '../items/items.js';
 import { BLOCK_DEFS, BLOCK_COUNT } from '../world/blocks.js';
 import { newBrewingStand, tickBrewingStand } from './potions.js';
 import { SMELT_XP } from './xp.js';
@@ -17,9 +17,25 @@ const CONTAINER_KEYS = {
   entonnoir: 'coffre',
   distributeur: 'coffre',
   lanceur: 'coffre',
+  // Blocs fonctionnels (src/gameplay/fonctionnels.js).
+  haut_fourneau: 'fourneau', // deux fois plus vite, minerais et métaux seulement
+  fumoir: 'fourneau', // deux fois plus vite, nourriture seulement
+  tonneau: 'coffre',
+  coffre_elise: 'coffre', // contenu partagé entre tous les coffres d'Élise
+  feu_de_camp: 'coffre', feu_de_camp_ames: 'coffre', // quatre aliments qui cuisent (sans écran)
+  tourne_disque: 'coffre', // le disque inséré (sans écran)
 };
+for (const k of ['coffre_cuivre', 'coffre_cuivre_terni', 'coffre_cuivre_vert_de_gris', 'coffre_cuivre_patine']) CONTAINER_KEYS[k] = CONTAINER_KEYS[`${k}_cire`] = 'coffre';
 /** Nombre de cases des blocs de type « coffre » (27 par défaut). */
-export const CONTAINER_SIZE = { entonnoir: 5, distributeur: 9, lanceur: 9 };
+export const CONTAINER_SIZE = { entonnoir: 5, distributeur: 9, lanceur: 9, feu_de_camp: 4, feu_de_camp_ames: 4, tourne_disque: 1 };
+/** Blocs dont le contenu est partagé (une seule entité pour tous). */
+const SHARED = { coffre_elise: 'partage:elise' };
+
+/** Vitesse et objets acceptés des fourneaux spécialisés. */
+export const FURNACE_KINDS = {
+  haut_fourneau: { speed: 2, accepts: (result) => /^(lingot_|pepite_)/.test(result) || ['diamant', 'emeraude', 'lapis', 'quartz_ardent', 'charbon', 'poudre_voltite', 'eclat_equitine', 'scories_anciennes'].includes(result) },
+  fumoir: { speed: 2, accepts: (result) => getItem(result)?.kind === 'food' },
+};
 
 /** Numéro d'état → type d'entité ('coffre', 'fourneau', 'alambic'). */
 export const CONTAINER_TYPES = {};
@@ -50,9 +66,9 @@ export class BlockEntities {
   ensure(x, y, z, blockNum, opts = {}) {
     const type = CONTAINER_TYPES[blockNum];
     if (!type) return null;
-    const k = this.key(x, y, z);
-    let be = this.map.get(k);
     const key = BLOCK_DEFS[blockNum].key;
+    const k = SHARED[key] ?? this.key(x, y, z);
+    let be = this.map.get(k);
     const size = CONTAINER_SIZE[key] ?? 27;
     if (!be || be.type !== type || (type === 'coffre' && be.slots.length !== size)) {
       be = type === 'coffre' ? { type, slots: new Array(size).fill(null) }
@@ -61,12 +77,14 @@ export class BlockEntities {
       this.map.set(k, be);
       if (!opts.placed) this.onCreate?.(be, x, y, z);
     }
-    if (type === 'coffre') be.block = key; // titre de l'écran (Coffre, Entonnoir…)
+    be.block = key; // titre de l'écran (Coffre, Entonnoir…) et réglages (haut fourneau, fumoir)
     return be;
   }
 
   /** Supprime l'entité et retourne son contenu (à lâcher au sol quand le bloc est cassé). */
   remove(x, y, z, blockNum) {
+    // Coffre d'Élise : le contenu partagé reste (il n'est pas dans ce bloc).
+    if (blockNum !== undefined && SHARED[BLOCK_DEFS[blockNum]?.key]) return [];
     const k = this.key(x, y, z);
     // Coffre de structure jamais ouvert : on le remplit avant de le casser pour lâcher son butin.
     if (!this.map.has(k) && blockNum !== undefined) this.ensure(x, y, z, blockNum);
@@ -96,7 +114,10 @@ export class BlockEntities {
 /** Un pas de simulation d'un fourneau. Exporté pour les tests. */
 export function tickFurnace(f, dt) {
   const [input, fuel, output] = f.slots;
-  const result = input ? smeltResult(input.id) : null;
+  const kind = FURNACE_KINDS[f.block];
+  let result = input ? smeltResult(input.id) : null;
+  if (result && kind && !kind.accepts(result)) result = null;
+  dt *= kind?.speed ?? 1;
   const canOutput = !!result && (!output || (output.id === result && output.count < maxStack(result)));
 
   if (f.burn <= 0 && canOutput && fuel && fuelValue(fuel.id) > 0) {
