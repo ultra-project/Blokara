@@ -613,6 +613,15 @@
     "id": "pierre_sculptee_infestee",
     "count": 1
    }
+  },
+  {
+   "ingredients": [
+    "tige_bourrasque"
+   ],
+   "result": {
+    "id": "charge_vent",
+    "count": 4
+   }
   }
  ],
  "smelting": [],
