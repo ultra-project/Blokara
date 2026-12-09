@@ -49,8 +49,9 @@ import {
 } from './spawning.js';
 import { findGround } from './ai.js';
 import { carryItems } from './ai-inventees.js';
+import { setAbsorbed } from './ai-merveilles.js';
 import { Vehicle } from './Vehicle.js';
-import { MOB_INTERACTIONS, ENTITY_TICKERS } from './hooks.js';
+import { MOB_INTERACTIONS, ENTITY_TICKERS, ENTITY_RENDERERS } from './hooks.js';
 
 /** Données propres d'une pile ramassée (contenu d'une boîte ou d'un sac, texte d'un livre). */
 const extraOf = (s) => (s.contents || s.book ? { ...(s.contents ? { contents: s.contents } : {}), ...(s.book ? { book: s.book } : {}) } : null);
@@ -186,6 +187,7 @@ export class EntityManager {
     for (const f of this.fireballs) f.render(alpha, this.time);
     for (const d of this.dynamites) d.render(alpha, this);
     for (const v of this.vehicles) v.render(alpha);
+    for (const fn of ENTITY_RENDERERS) fn(this, alpha, this.time);
     this.effects?.update(dt);
   }
 
@@ -658,7 +660,7 @@ export class EntityManager {
   /** Une flèche du joueur touche une créature. */
   arrowHitMob(arrow, mob) {
     const v = arrow.velocity;
-    return mob.hurt(arrow.damage, { x: v.x, z: v.z }, { attacker: arrow.shooter, knockback: 0.5 });
+    return mob.hurt(arrow.damage, { x: v.x, z: v.z }, { attacker: arrow.shooter, knockback: 0.5, projectile: true });
   }
 
   /**
@@ -1805,7 +1807,7 @@ export class EntityManager {
     const p = this.player?.position;
     const near = (e) => !p || e.position.distanceToSquared(p) < SAVE_RADIUS * SAVE_RADIUS;
     const d2 = (e) => (p ? e.position.distanceToSquared(p) : 0) - (e.tamed || e.name || e.saddled ? 1e9 : 0);
-    const kept = (m) => m.category === 'passive' || m.category === 'villager' || !!m.name || !!m.base.metamorph || m.saddled || m.cureTicks > 0;
+    const kept = (m) => m.category === 'passive' || m.category === 'villager' || !!m.name || !!m.base.metamorph || m.saddled || m.cureTicks > 0 || !!m.base.wither;
     const mobs = this.mobs.filter((m) => m.alive && kept(m) && near(m))
       .sort((a, b) => d2(a) - d2(b)).slice(0, SAVE_MAX_MOBS).map((m) => m.serialize());
     const items = this.items.filter((it) => !it.removed && near(it))
@@ -1844,6 +1846,12 @@ export class EntityManager {
       if (mob.base.curable && Number.isFinite(m.cu)) mob.cureTicks = Math.max(1, Math.min(400, Math.floor(m.cu)));
       if (Array.isArray(m.lf) && m.lf.length === 3 && m.lf.every(Number.isInteger)) mob.leash = { x: m.lf[0], y: m.lf[1], z: m.lf[2] };
       else if (m.lp === 1) mob.leash = { player: true };
+      if (Array.isArray(m.cl) && mob.base.cloud) { mob.growth = Math.max(0, Math.floor(m.cl[0]) || 0); mob.friend = m.cl[1] === 1; }
+      if (Array.isArray(m.cg) && mob.base.copperGolem) {
+        mob.ox = Math.max(0, Math.min(3, Math.floor(m.cg[0]) || 0)); mob.waxed = m.cg[1] === 1; mob.statue = m.cg[2] === 1;
+      }
+      if (typeof m.ab === 'string' && mob.base.sulfur) setAbsorbed(mob, m.ab);
+      if (mob.base.wither) mob.spawnTicks = Number.isFinite(m.sp) ? Math.max(0, Math.floor(m.sp)) : 0;
     }
     for (const it of Array.isArray(data.items) ? data.items.slice(0, SAVE_MAX_ITEMS) : []) {
       if (![it.x, it.y, it.z].every(Number.isFinite)) continue;

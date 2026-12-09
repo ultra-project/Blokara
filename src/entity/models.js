@@ -2,6 +2,7 @@
 // Designs originaux ; les « textures » sont peintes pixel par pixel par des fonctions (aucun fichier externe).
 // Repère d'un modèle : origine aux pieds, +Y vers le haut, +Z vers l'avant.
 import * as THREE from 'three';
+import { BLOCK_DEFS } from '../world/blocks.js';
 
 // --- Outils de peinture --------------------------------------------------------
 const rgb = (hex) => [(hex >> 16) & 255, (hex >> 8) & 255, hex & 255];
@@ -4415,8 +4416,300 @@ const nautile_zombie = () => nautileModel({
   },
 });
 
+// --- Lot 6e : nuageons, automate de cuivre, gélisoufre, flétrisseur ----------------------------------------------
+
+/**
+ * Nuageon et nuageonnet : nuage vivant d'un blanc cotonneux (bouffées plus claires en haut, ombre bleutée en
+ * bas), grand visage doux (yeux noirs brillants, joues roses, petit sourire), neuf filaments courts. Les yeux
+ * « heureux » (arcs fermés) remplacent les yeux ouverts quand on lui tend une boule de neige. Harnaché (clé
+ * 'harnais') : plateforme de cuir sanglée sur le dos, garde-corps, et lunettes de vol sur le front.
+ */
+function cloudModel(small, key) {
+  const S = small ? 0.9 : 3.2, H = small ? 0.86 : 3.0, bodyY = small ? 0.62 : 2.1;
+  const snow = rgb(0xfbfbfd), puff = rgb(0xffffff), shade = rgb(0xd6dcea), deep = rgb(0xb4bed6), ink = rgb(0x1c1e2a);
+  const blush = rgb(0xf4b6c2), smile = rgb(0x4a3a4a);
+  const body = (p) => {
+    // Bouffées de nuage : bruit à deux échelles, ombre bleutée vers le bas.
+    const n = vnoise(p.mx * (small ? 9 : 2.4), p.my * (small ? 9 : 2.4), p.mz * (small ? 9 : 2.4), 1901);
+    const n2 = vnoise(p.mx * (small ? 22 : 6), p.my * (small ? 22 : 6), p.mz * (small ? 22 : 6), 1903);
+    const low = Math.max(0, Math.min(1, (bodyY - p.my) / (H * 0.5)));
+    // Peu de contraste : un nuage reste blanc ; les creux des bouffées à peine bleutés.
+    let c = n > 0.6 ? puff : n < 0.28 ? mix(snow, shade, 0.28) : snow;
+    if (n2 > 0.8) c = mix(c, shade, 0.22);
+    c = mix(c, p.face === 'ny' ? deep : shade, low * 0.45);
+    if (p.face === 'ny') c = mix(c, deep, 0.4);
+    if (p.face === 'pz') {
+      // Joues : deux taches rosées, de part et d'autre de la bouche.
+      const cy = small ? 0.0 : 0.0, k = S / 3.2;
+      for (const cx of [-0.95 * k, 0.95 * k]) {
+        const dx = (p.x - cx) / (0.32 * k), dy = (p.y - (cy - 0.35 * k * 3.2 / 3.2)) / (0.16 * k);
+        if (dx * dx + dy * dy < 1) c = mix(c, blush, 0.65);
+      }
+      // Petit sourire : un arc de pixels sombres.
+      const sx = p.x / k, sy = p.y / k;
+      if (Math.abs(sx) < 0.42 && Math.abs(sy - (-0.55 + sx * sx * 0.9)) < 0.07) c = smile;
+    }
+    return c;
+  };
+  const k = S / 3.2, fz = S / 2 + 0.01;
+  const eyeY = bodyY + 0.3 * k * (small ? 1.3 : 1);
+  const eyePaint = (p) => {
+    // Grand œil noir à deux reflets (un gros en haut à gauche, un petit en bas).
+    const u = p.i / Math.max(1, p.W - 1), v = p.j / Math.max(1, p.H - 1);
+    if (u < 0.45 && v < 0.45) return [255, 255, 255, 1];
+    if (u > 0.7 && v > 0.7) return [200, 220, 255, 1];
+    return ink;
+  };
+  const arcPaint = (p) => (p.j === 0 || (p.j === 1 && (p.i === 0 || p.i === p.W - 1)) ? ink : snow);
+  const parts = [
+    { name: 'body', size: [S, H, S], pivot: [0, bodyY, 0], paint: body },
+    { name: 'eyeL', geo: 'ceye', parent: 'body', size: [0.36 * k * (small ? 1.4 : 1), 0.42 * k * (small ? 1.4 : 1), 0.04], pivot: [0.62 * k, eyeY - bodyY, fz], paint: eyePaint },
+    { name: 'eyeR', geo: 'ceye', parent: 'body', size: [0.36 * k * (small ? 1.4 : 1), 0.42 * k * (small ? 1.4 : 1), 0.04], pivot: [-0.62 * k, eyeY - bodyY, fz] },
+    { name: 'happyL', geo: 'carc', parent: 'body', size: [0.4 * k * (small ? 1.4 : 1), 0.14 * k * (small ? 1.4 : 1), 0.04], pivot: [0.62 * k, eyeY - bodyY, fz + 0.005], paint: arcPaint },
+    { name: 'happyR', geo: 'carc', parent: 'body', size: [0.4 * k * (small ? 1.4 : 1), 0.14 * k * (small ? 1.4 : 1), 0.04], pivot: [-0.62 * k, eyeY - bodyY, fz + 0.005] },
+  ];
+  // Neuf filaments courts et dodus, au bout bleuté.
+  const lens = small ? [0.22, 0.18, 0.26, 0.2, 0.28, 0.2, 0.24, 0.18, 0.22] : [0.7, 0.55, 0.8, 0.6, 0.9, 0.62, 0.75, 0.55, 0.68];
+  let n = 0;
+  for (const x of [-1, 0, 1]) {
+    for (const z of [-1, 0, 1]) {
+      const len = lens[n], tw = small ? 0.1 : 0.32;
+      parts.push({
+        name: `t${n}`, geo: `ct${len}`, size: [tw, len, tw], pivot: [x * S * 0.32, bodyY - H / 2 + 0.02, z * S * 0.32], center: [0, -len / 2, 0],
+        paint: (p) => (p.y < -len / 2 + len * 0.3 ? mix(shade, rgb(0xa8c4f0), 0.5) : p.y > len * 0.2 ? snow : shade),
+      });
+      n++;
+    }
+  }
+  if (key === 'harnais' && !small) {
+    const leather = rgb(0x8a5a32), leatherDark = rgb(0x5e3a1e), leatherLight = rgb(0xa8743e), brass = rgb(0xd8b04a), stitch = rgb(0xe8cf9a);
+    const deck = (p) => {
+      // Plateforme : cuir épais, coutures claires, sangles croisées, rivets de laiton aux coins.
+      const ax = Math.abs(p.x), az = Math.abs(p.z), edge = Math.max(ax, az);
+      if (p.face === 'py') {
+        if (edge > 1.5) return leatherDark;
+        if (ax > 1.38 && az > 1.38) return brass;
+        if (Math.abs(edge - 1.42) < 0.03 && (p.i + p.j) % 2 === 0) return stitch;
+        if (Math.abs(p.x) < 0.14 || Math.abs(p.z) < 0.14) return leatherDark;                 // sangles
+        return vnoise(p.mx * 9, 0, p.mz * 9, 1911) > 0.66 ? leatherLight : grain(p, 1913) > 0.9 ? mul(leather, 0.85) : leather;
+      }
+      return p.j === 0 ? leatherLight : leatherDark;
+    };
+    const rail = (p) => (hash(p.i, p.j, 0, 1917) > 0.85 ? brass : grain(p, 1915) > 0.5 ? leatherDark : mul(leatherDark, 0.85));
+    const band = (p) => (p.j === 0 || p.j === p.H - 1 ? leatherDark : (p.i % 6 === 0 ? brass : leather));
+    const lens = (p) => {
+      const u = (p.i + 0.5) / p.W - 0.5, v = (p.j + 0.5) / p.H - 0.5, r = Math.hypot(u, v);
+      if (r > 0.42) return brass;
+      if (u < -0.05 && v < -0.05 && r < 0.3) return [230, 250, 255, 1];
+      return mix(rgb(0x5ab0e0), rgb(0x9ad8f8), (0.5 - v) * 0.8);
+    };
+    const top = H / 2;
+    parts.push(
+      { name: 'harness', parent: 'body', size: [3.3, 0.16, 3.3], pivot: [0, top + 0.06, 0], paint: deck },
+      { name: 'railF', geo: 'crailx', parent: 'body', size: [3.3, 0.12, 0.12], pivot: [0, top + 0.5, 1.6], paint: rail },
+      { name: 'railB', geo: 'crailx', parent: 'body', size: [3.3, 0.12, 0.12], pivot: [0, top + 0.5, -1.6] },
+      { name: 'railL', geo: 'crailz', parent: 'body', size: [0.12, 0.12, 3.3], pivot: [1.6, top + 0.5, 0], paint: rail },
+      { name: 'railR', geo: 'crailz', parent: 'body', size: [0.12, 0.12, 3.3], pivot: [-1.6, top + 0.5, 0] },
+    );
+    for (const [i, x, z] of [[0, 1.6, 1.6], [1, -1.6, 1.6], [2, 1.6, -1.6], [3, -1.6, -1.6]]) {
+      parts.push({ name: `post${i}`, geo: 'cpost', parent: 'body', size: [0.14, 0.5, 0.14], pivot: [x, top + 0.3, z], paint: rail });
+    }
+    parts.push(
+      // Sangle du front et lunettes de vol, au-dessus des yeux.
+      { name: 'band', parent: 'body', size: [S + 0.04, 0.24, 0.06], pivot: [0, eyeY - bodyY + 0.62, fz + 0.01], paint: band },
+      { name: 'lensL', geo: 'clens', parent: 'body', size: [0.62, 0.5, 0.1], pivot: [0.62, eyeY - bodyY + 0.62, fz + 0.05], paint: lens },
+      { name: 'lensR', geo: 'clens', parent: 'body', size: [0.62, 0.5, 0.1], pivot: [-0.62, eyeY - bodyY + 0.62, fz + 0.05] },
+    );
+  }
+  return { kind: 'nuage', density: small ? 26 : 6, parts };
+}
+const nuageon = (key) => cloudModel(false, key);
+const nuageonnet = (key) => cloudModel(true, key);
+
+/**
+ * Automate de cuivre : petit robot de tôle rivetée. Grosse tête au nez en tige, paratonnerre sur le crâne,
+ * visière à deux yeux, bras qui pendent. La patine gagne par plaques selon le stade (clé : neuf, terni,
+ * vert_de_gris, patine ; « +statue » : figé, yeux éteints).
+ */
+const OX_PAL = {
+  neuf: { base: 0xc8703a, light: 0xeaa070, dark: 0x8a4422, patina: 0x5fb89a, amount: 0 },
+  terni: { base: 0xa8704e, light: 0xc88e68, dark: 0x6e4430, patina: 0x5fa88a, amount: 0.18 },
+  vert_de_gris: { base: 0x7e8a62, light: 0xa09a72, dark: 0x4e5a3e, patina: 0x54a888, amount: 0.55 },
+  patine: { base: 0x4fa48c, light: 0x7ac8ae, dark: 0x2e6e5c, patina: 0x5ec4a4, amount: 0.92 },
+};
+function golem_cuivre(key = 'neuf') {
+  const [stage, statue] = (key || 'neuf').split('+');
+  const pal = OX_PAL[stage] ?? OX_PAL.neuf;
+  const base = rgb(pal.base), light = rgb(pal.light), dark = rgb(pal.dark), patina = rgb(pal.patina), raw = rgb(0xc8703a);
+  const metal = (seed) => (p) => {
+    // Tôle : reflets doux, plaques de patine qui gagnent du terrain, coulures vert-de-gris sous les rivets.
+    const n = vnoise(p.mx * 14, p.my * 14, p.mz * 14, seed);
+    const blot = vnoise(p.mx * 6, p.my * 6, p.mz * 6, seed + 1);
+    let c = n > 0.66 ? light : n < 0.26 ? dark : base;
+    if (pal.amount > 0 && blot < pal.amount * 0.9) c = mix(c, patina, 0.55 + (pal.amount - blot) * 0.4);
+    if (pal.amount > 0.5 && blot > 0.85) c = mix(raw, light, 0.3);                                  // cuivre qui perce
+    if (grain(p, seed + 2) > 0.94) c = mul(c, 0.86);
+    if (p.face === 'py') c = mix(c, light, 0.15);
+    if (p.face === 'ny') c = mul(c, 0.82);
+    return c;
+  };
+  const dead = statue === 'statue';
+  const eye = dead ? [40, 46, 44] : [255, 214, 120, 1];
+  const head = (p) => {
+    if (p.face === 'pz') {
+      const u = p.x, v = p.y;
+      if (Math.abs(v - 0.03) < 0.055 && Math.abs(Math.abs(u) - 0.15) < 0.06) return Math.abs(u) > 0.17 && v > 0.04 && !dead ? [255, 250, 220, 1] : eye; // yeux
+      if (Math.abs(v - 0.03) < 0.09 && Math.abs(u) < 0.27) return mix(dark, rgb(0x2a1a12), 0.6);                    // visière
+      if (Math.abs(v + 0.11) < 0.02 && Math.abs(u) < 0.14) return dark;                                             // bouche-grille
+    }
+    if ((p.face === 'px' || p.face === 'nx') && Math.abs(p.y) < 0.05 && Math.abs(p.z) < 0.05) return light;          // boulons
+    if (Math.abs(p.y + 0.17) < 0.012) return dark;                                                                   // jointure du crâne
+    return metal(1951)(p);
+  };
+  const body = (p) => {
+    if (p.face === 'pz' && Math.abs(p.x) < 0.11 && Math.abs(p.y) < 0.09) {
+      // Plaque frontale : un petit cadran.
+      return Math.hypot(p.x, p.y) < 0.05 ? (dead ? dark : [255, 190, 90, 1]) : mix(light, base, 0.4);
+    }
+    if (Math.abs(Math.abs(p.x) - 0.2) < 0.02 && Math.abs(Math.abs(p.y) - 0.15) < 0.02) return light;                 // rivets
+    if (Math.abs(p.y - 0.12) < 0.01) return dark;                                                                    // soudure
+    return metal(1961)(p);
+  };
+  const rod = (p) => (p.y > 0.06 ? mix(light, rgb(0xffe0c0), 0.3) : metal(1971)(p));
+  const crate = (p) => {
+    // Ballot porté : toile écrue serrée d'une ficelle.
+    if (Math.abs(p.x) < 0.02 || Math.abs(p.y) < 0.02) return rgb(0x8a6a3a);
+    return vnoise(p.mx * 40, p.my * 40, p.mz * 40, 1981) > 0.6 ? rgb(0xe8dcc0) : rgb(0xd4c6a4);
+  };
+  return {
+    kind: 'golem_cuivre', density: 40, legSwing: 0.7,
+    parts: [
+      { name: 'legL', geo: 'gleg', size: [0.15, 0.3, 0.16], pivot: [0.12, 0.3, 0], center: [0, -0.15, 0], paint: metal(1941) },
+      { name: 'legR', geo: 'gleg', size: [0.15, 0.3, 0.16], pivot: [-0.12, 0.3, 0], center: [0, -0.15, 0] },
+      { name: 'body', size: [0.46, 0.4, 0.32], pivot: [0, 0.5, 0], paint: body },
+      { name: 'head', parent: 'body', size: [0.6, 0.36, 0.46], pivot: [0, 0.2, 0], center: [0, 0.18, 0], paint: head },
+      { name: 'nose', parent: 'head', size: [0.08, 0.14, 0.1], pivot: [0, 0.14, 0.23], center: [0, 0, 0.05], paint: metal(1945) },
+      { name: 'rod', parent: 'head', size: [0.06, 0.26, 0.06], pivot: [0, 0.36, 0], center: [0, 0.13, 0], paint: rod },
+      { name: 'rodTip', parent: 'rod', size: [0.12, 0.08, 0.12], pivot: [0, 0.26, 0], center: [0, 0.04, 0], paint: (p) => (dead ? dark : grain(p, 1977) > 0.5 ? light : rgb(0xffd8a8)) },
+      { name: 'armL', geo: 'garm', parent: 'body', size: [0.11, 0.38, 0.12], pivot: [0.29, 0.14, 0], center: [0, -0.17, 0], paint: metal(1947) },
+      { name: 'armR', geo: 'garm', parent: 'body', size: [0.11, 0.38, 0.12], pivot: [-0.29, 0.14, 0], center: [0, -0.17, 0] },
+      { name: 'cargo', parent: 'body', size: [0.3, 0.26, 0.26], pivot: [0, -0.02, 0.32], paint: crate },
+    ],
+  };
+}
+
+/**
+ * Gélisoufre : cube de gelée jaune soufre translucide (reflets, bulles, liseré plus dense aux arêtes) avec un
+ * visage ; au centre, le bloc avalé (ses couleurs et un grain de texture) ou, à vide, une pépite de soufre.
+ */
+function gelisoufre(key) {
+  const jelly = rgb(0xf0dc4a), jellyDeep = rgb(0xc8a820), jellyPale = rgb(0xfff4a0), ink = rgb(0x3a2a08);
+  const shell = (p) => {
+    const ax = Math.abs(p.x), ay = Math.abs(p.y), az = Math.abs(p.z);
+    const edge = [ax, ay, az].sort((a, b) => b - a)[1] > 0.43;
+    if (p.face === 'pz') {
+      for (const ex of [-0.18, 0.18]) {
+        const dx = (p.x - ex) / 0.07, dy = (p.y - 0.1) / 0.1;
+        if (dx * dx + dy * dy < 1) return (p.x - ex) < -0.02 && p.y > 0.13 ? [255, 255, 230, 1] : ink;
+      }
+      if (Math.abs(p.y + 0.12) < 0.025 && Math.abs(p.x) < 0.12) return ink;
+    }
+    if (edge) return jellyDeep;
+    if (p.face === 'py' && p.x < -0.15 && p.z < -0.15 && p.x > -0.35 && p.z > -0.35) return jellyPale;                  // reflet
+    if (hash(Math.round(p.mx * 30), Math.round(p.my * 30), Math.round(p.mz * 30), 1991) > 0.95) return jellyPale;      // bulles
+    return vnoise(p.mx * 8, p.my * 8, p.mz * 8, 1993) > 0.6 ? mix(jelly, jellyPale, 0.3) : jelly;
+  };
+  let core;
+  const def = key ? BLOCK_DEFS.find((b) => b?.key === key) : null;
+  if (def) {
+    const hex = (h) => rgb(parseInt(String(h).slice(1), 16));
+    const side = hex(def.colors?.side ?? '#888888'), top = hex(def.colors?.top ?? def.colors?.side ?? '#888888');
+    core = (p) => {
+      const c = p.face === 'py' ? top : p.face === 'ny' ? hex(def.colors?.bottom ?? def.colors?.side ?? '#888888') : side;
+      const n = vnoise(p.mx * 26, p.my * 26, p.mz * 26, 1997), g = grain(p, 1999);
+      return mul(c, (n > 0.6 ? 1.12 : n < 0.3 ? 0.84 : 1) * (0.94 + g * 0.1));
+    };
+  } else {
+    core = (p) => (grain(p, 2001) > 0.6 ? [255, 236, 120, 1] : mix(jellyDeep, rgb(0xb08a10), vnoise(p.mx * 30, p.my * 30, p.mz * 30, 2003)));
+  }
+  const cs = def ? 0.5 : 0.22;
+  return {
+    kind: 'gelisoufre', density: 32,
+    parts: [
+      { name: 'core', size: [cs, cs, cs], pivot: [0, 0.44, 0], rot: def ? [0, 0.4, 0] : [0.5, 0.7, 0.3], paint: core },
+      { name: 'body', size: [0.95, 0.95, 0.95], pivot: [0, 0.475, 0], paint: shell, shell: true },
+      // Bulles qui montent lentement dans la gelée.
+      { name: 'bubble0', geo: 'gbub', size: [0.07, 0.07, 0.07], pivot: [0.26, 0.2, 0.18], paint: () => [255, 250, 200, 1] },
+      { name: 'bubble1', geo: 'gbub', size: [0.07, 0.07, 0.07], pivot: [-0.22, 0.3, -0.2] },
+      { name: 'bubble2', geo: 'gbub', size: [0.07, 0.07, 0.07], pivot: [0.1, 0.1, -0.28] },
+    ],
+  };
+}
+
+/**
+ * Flétrisseur : squelette noir charbon à trois crânes posés sur une barre d'épaules, colonne vertébrale et
+ * côtes, queue osseuse. Os poreux veinés de gris, orbites où brûle une lueur blanche. Une carapace d'énergie
+ * bleue (translucide) l'enveloppe pendant sa charge et quand son armure se lève.
+ */
+function fletrisseur() {
+  const bone = rgb(0x1e1e22), boneLight = rgb(0x3a3a42), boneDark = rgb(0x101012), crack = rgb(0x4a4a56);
+  const osPaint = (seed) => (p) => {
+    const n = vnoise(p.mx * 18, p.my * 18, p.mz * 18, seed);
+    if (n > 0.74) return boneLight;
+    if (n < 0.2) return boneDark;
+    return grain(p, seed + 1) > 0.93 ? crack : bone;
+  };
+  const skull = (big) => (p) => {
+    if (p.face === 'pz') {
+      const u = p.x / (big ? 1 : 0.78), v = p.y / (big ? 1 : 0.78);
+      for (const ex of [-0.13, 0.13]) {
+        if (Math.abs(u - ex) < 0.075 && Math.abs(v - 0.06) < 0.07) return Math.abs(u - ex) < 0.035 && Math.abs(v - 0.06) < 0.035 ? [235, 238, 250, 1] : [10, 10, 12];
+      }
+      if (Math.abs(v + 0.08) < 0.03 && Math.abs(u) < 0.03) return boneDark;                                          // nez
+      if (v < -0.16 && v > -0.27 && Math.abs(u) < 0.2) return (Math.round(u * 40) % 2 === 0) ? rgb(0x8a8a92) : boneDark; // dents
+    }
+    return osPaint(2011)(p);
+  };
+  const aura = (p) => {
+    const n = vnoise(p.mx * 6, p.my * 6, p.mz * 6, 2021);
+    return n > 0.6 ? [150, 200, 255, 1] : n > 0.35 ? [70, 120, 240, 1] : [40, 70, 190, 1];
+  };
+  const parts = [
+    { name: 'shoulders', size: [2.2, 0.3, 0.34], pivot: [0, 2.62, 0], paint: osPaint(2031) },
+    { name: 'head', parent: 'shoulders', size: [0.62, 0.62, 0.62], pivot: [0, 0.15, 0], center: [0, 0.31, 0], paint: skull(true) },
+    { name: 'headL', geo: 'wsk', parent: 'shoulders', size: [0.48, 0.48, 0.48], pivot: [0.98, 0.1, 0], center: [0, 0.24, 0], paint: skull(false) },
+    { name: 'headR', geo: 'wsk', parent: 'shoulders', size: [0.48, 0.48, 0.48], pivot: [-0.98, 0.1, 0] , center: [0, 0.24, 0] },
+    { name: 'spine', parent: 'shoulders', size: [0.2, 1.05, 0.2], pivot: [0, -0.1, 0], center: [0, -0.52, 0], rot: [0.18, 0, 0], paint: osPaint(2041) },
+    { name: 'tail', parent: 'spine', size: [0.16, 0.95, 0.16], pivot: [0, -1.02, 0], center: [0, -0.47, 0], rot: [0.35, 0, 0], paint: osPaint(2051) },
+  ];
+  for (let i = 0; i < 3; i++) {
+    parts.push({ name: `rib${i}`, geo: `wrib${i}`, parent: 'spine', size: [0.8 - i * 0.14, 0.1, 0.36], pivot: [0, -0.22 - i * 0.26, 0.1], paint: osPaint(2061 + i) });
+  }
+  // Armure : des plaques d'énergie bleue posées sur les os (visibles pendant la charge et à mi-vie).
+  parts.push(
+    { name: 'armor', parent: 'shoulders', size: [2.3, 0.4, 0.44], pivot: [0, 0, 0], paint: aura, shell: true },
+    { name: 'armorChest', parent: 'spine', size: [0.9, 0.85, 0.46], pivot: [0, -0.5, 0.08], paint: aura, shell: true },
+  );
+  return { kind: 'fletrisseur', density: 16, parts };
+}
+
+/** Crâne tiré par le flétrisseur (clé 'bleu' : crâne bleu, plus lent et plus fort). */
+function crane_fletrisseur(key) {
+  const blue = key === 'bleu';
+  const bone = blue ? rgb(0x3a6ad8) : rgb(0x1e1e22), light = blue ? rgb(0x7aa8ff) : rgb(0x3a3a42);
+  const paint = (p) => {
+    if (p.face === 'pz') {
+      for (const ex of [-0.07, 0.07]) if (Math.abs(p.x - ex) < 0.04 && Math.abs(p.y - 0.03) < 0.04) return blue ? [200, 240, 255, 1] : [235, 238, 250, 1];
+      if (p.y < -0.08 && Math.abs(p.x) < 0.1) return (Math.round(p.x * 50) % 2 === 0) ? rgb(0x8a8a92) : mul(bone, 0.6);
+    }
+    return vnoise(p.mx * 20, p.my * 20, p.mz * 20, 2071) > 0.62 ? light : bone;
+  };
+  return { kind: 'crane', density: 32, parts: [{ name: 'skull', size: [0.36, 0.36, 0.36], pivot: [0, 0.18, 0], paint }] };
+}
+
 const DEFS = {
   joueur,
+  nuageon, nuageonnet, golem_cuivre, gelisoufre, fletrisseur, crane_fletrisseur,
   vache, vache_champignon, cochon, mouton, poulet, zombie, squelette, fleche,
   lapin, chevre, renard, perroquet, tortue, poisson, calmar, chauve_souris, villageois, loup, ours_polaire,
   araignee, rampeur, slime,
@@ -4937,6 +5230,81 @@ export function animateModel(model, s) {
       P.core.position.y = P.core.userData.pos[1] + spread * 1.5;
       break;
     }
+    case 'nuage': {
+      // Nuageon : respiration lente, filaments qui ondulent (et filent vers l'arrière en vol rapide),
+      // yeux ouverts ou plissés de joie.
+      const happy = (s.happy ?? 0) > 0.5;
+      for (const e of ['eyeL', 'eyeR']) P[e].scale.set(1, happy ? 0.001 : 1 - Math.max(0, Math.sin(s.time * 0.7) ** 60) * 0.9, 1);
+      for (const e of ['happyL', 'happyR']) P[e].scale.set(happy ? 1 : 0.001, happy ? 1 : 0.001, 1);
+      const trail = Math.min(0.9, (s.speed ?? 0) * 0.18);
+      for (let k = 0; k < 9; k++) {
+        const t = P[`t${k}`];
+        t.rotation.x = Math.sin(s.time * 2.1 + k * 0.8) * 0.28 + trail;
+        t.rotation.z = Math.cos(s.time * 1.7 + k * 1.3) * 0.22;
+      }
+      const breathe = 1 + Math.sin(s.time * 1.4) * 0.025;
+      P.body.scale.set(breathe, 2 - breathe, breathe);
+      P.body.position.y = P.body.userData.pos[1] + Math.sin(s.time * 1.1) * 0.05 + (happy ? Math.abs(Math.sin(s.time * 6)) * 0.08 : 0);
+      if (P.lensL) {
+        const glint = Math.max(0, Math.sin(s.time * 0.9)) ** 30;
+        P.lensL.scale.setScalar(1 + glint * 0.06); P.lensR.scale.setScalar(1 + glint * 0.06);
+      }
+      break;
+    }
+    case 'golem_cuivre': {
+      // Automate : pas raides, bras qui balancent ; il porte son ballot à bout de bras, plonge les mains
+      // dans le coffre (act), le paratonnerre oscille. Statue : figé dans sa dernière pose.
+      const frozen = (s.statue ?? 0) > 0;
+      const w = frozen ? 0 : swing;
+      P.legL.rotation.x = w; P.legR.rotation.x = -w;
+      const carry = s.carrying > 0, act = s.act ?? 0;
+      const reach = act > 0 ? Math.sin(act * Math.PI) : 0;
+      const armX = frozen ? -0.35 : carry ? -1.25 - reach * 0.4 : -w * 0.8 - reach * 1.6;
+      P.armL.rotation.x = armX; P.armR.rotation.x = frozen ? 0.2 : carry ? armX : w * 0.8 - reach * 1.6;
+      P.armL.rotation.z = carry ? -0.12 : 0.06; P.armR.rotation.z = carry ? 0.12 : -0.06;
+      P.cargo.scale.setScalar(carry ? 1 : 0.001);
+      P.cargo.position.y = P.cargo.userData.pos[1] + (carry ? Math.abs(Math.sin(s.walk)) * 0.03 : 0);
+      P.body.rotation.z = frozen ? 0.08 : Math.sin(s.walk) * 0.06 * s.amount;
+      P.body.position.y = P.body.userData.pos[1] + (frozen ? 0 : Math.abs(Math.sin(s.walk)) * 0.03 * s.amount);
+      P.rod.rotation.z = frozen ? 0.1 : Math.sin(s.time * 3) * 0.08 + Math.sin(s.walk) * 0.15 * s.amount;
+      if (frozen) { P.head.rotation.set(0.15, 0.3, 0); }
+      break;
+    }
+    case 'gelisoufre': {
+      // Gélisoufre : la gelée tremble, le bloc avalé tourne lentement en son centre.
+      P.core.rotation.y = P.core.userData.rest[1] + s.time * 0.4;
+      P.core.position.y = P.core.userData.pos[1] + Math.sin(s.time * 2.2) * 0.03;
+      const wob = 1 + Math.sin(s.time * 7) * 0.015;
+      P.body.scale.set(wob, 2 - wob, wob);
+      for (let i = 0; i < 3; i++) {
+        const b = P[`bubble${i}`], t = (s.time * 0.22 + i * 0.37) % 1;
+        b.position.y = 0.1 + t * 0.75;
+        b.position.x = b.userData.pos[0] + Math.sin(s.time * 2 + i * 2) * 0.03;
+        b.scale.setScalar(t > 0.92 ? 0.001 : 0.6 + t * 0.6);
+      }
+      break;
+    }
+    case 'fletrisseur': {
+      // Flétrisseur : les crânes latéraux cherchent leurs proies, chaque tir rejette la tête en arrière ;
+      // la queue ondule, les côtes respirent ; la carapace bleue palpite pendant la charge et l'armure.
+      const rc = s.recoil ?? [0, 0, 0];
+      P.head.position.z = P.head.userData.pos[2] - (rc[0] ?? 0) * 0.18;
+      P.headL.rotation.y = Math.sin(s.time * 1.3) * 0.5; P.headL.rotation.x = Math.sin(s.time * 0.9 + 1) * 0.2 - (rc[1] ?? 0) * 0.4;
+      P.headR.rotation.y = Math.sin(s.time * 1.1 + 2) * 0.5; P.headR.rotation.x = Math.sin(s.time * 0.8 + 3) * 0.2 - (rc[2] ?? 0) * 0.4;
+      P.spine.rotation.x = P.spine.userData.rest[0] + Math.sin(s.time * 1.6) * 0.06 + (s.dash ? 0.5 : 0);
+      P.tail.rotation.x = P.tail.userData.rest[0] + Math.sin(s.time * 2.2) * 0.25;
+      P.tail.rotation.z = Math.sin(s.time * 1.5) * 0.2;
+      for (let i = 0; i < 3; i++) P[`rib${i}`].scale.x = 1 + Math.sin(s.time * 2 + i) * 0.04;
+      P.shoulders.position.y = P.shoulders.userData.pos[1] + Math.sin(s.time * 1.2) * 0.08;
+      const charging = (s.spawn ?? 1) < 1;
+      const shown = charging || s.enraged > 0;
+      const pulse = 1 + Math.sin(s.time * (charging ? 14 : 4)) * 0.04;
+      for (const n of ['armor', 'armorChest']) P[n].scale.setScalar(shown ? pulse : 0.001);
+      if (charging) P.shoulders.rotation.y = s.time * (1 + (s.spawn ?? 0) * 3);
+      else P.shoulders.rotation.y = 0;
+      break;
+    }
+    case 'crane': break;
     case 'spectre': {
       const open = Math.min(1, (s.charge ?? 0) * 1.6);
       P.eyeL.scale.set(1, Math.max(0.001, open), 1);

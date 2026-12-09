@@ -1727,5 +1727,13 @@
  "mob.bourrasque": "Gust",
  "mob.souche_errante": "Wandering stump",
  "mob.mite_ombre": "Shadow mite",
- "mob.clapet": "Lidshell"
+ "mob.clapet": "Lidshell",
+ "item.harnais": "Nimbus harness",
+ "item.etoile_fournaise": "Furnace star",
+ "mob.nuageonnet": "Little nimbus",
+ "mob.nuageon": "Nimbus",
+ "mob.golem_cuivre": "Copper automaton",
+ "mob.gelisoufre": "Sulfur jelly",
+ "mob.fletrisseur": "Blightlord",
+ "block.spectre_desseche": "Dried specter"
 }

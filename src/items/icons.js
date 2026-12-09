@@ -1399,6 +1399,24 @@ export function dynamitePixel(face, px, py, paper, grain = 0.5) {
 }
 
 function blockPixel(def, fi, x, y, color, k, flat = false) {
+  if (def.key === 'spectre_desseche') {
+    // Spectre desséché : mêmes plis, craquelures et visage endormi que le shader de terrain (stade 0).
+    const [px, py] = facePx(fi, x, y, flat);
+    const g = hashPix(px, py, 71);
+    let kk = ((py + Math.floor(1.6 * Math.sin(px * 0.75 + py * 0.35))) % 3 + 3) % 3;
+    kk = (kk === 0 ? 0.72 : kk === 1 ? 1.1 : 0.95) * (0.9 + g * 0.17);
+    if (hashPix(px >> 1, py >> 1, 73 + fi) > 0.84 && g > 0.35) kk *= 0.68;
+    let col = color;
+    if (fi === 1 || flat) {
+      const lid = py === 9 && ((px >= 3 && px <= 6) || (px >= 9 && px <= 12));
+      const lash = py === 8 && [3, 5, 10, 12].includes(px);
+      const mouth = (py === 4 && px >= 6 && px <= 9) || (py === 3 && (px === 5 || px === 10));
+      const tear = (px === 4 || px === 11) && py >= 5 && py <= 7;
+      if (lid || lash || mouth) { col = [0.17, 0.14, 0.15]; kk = 1; }
+      else if (tear) { col = [0.93, 0.92, 0.88]; kk = 1; }
+    }
+    return [col, kk * (flat ? 1 : [1, 0.8, 0.62][fi])];
+  }
   if (def.pattern === 'dynamite') {
     const [px, py] = facePx(fi, x, y, flat);
     const face = fi === 0 ? 0 : 2;

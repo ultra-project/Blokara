@@ -8,3 +8,6 @@ export const MOB_INTERACTIONS = [];
 
 /** Appelés à chaque tick de simulation avec le gestionnaire (laisses…). */
 export const ENTITY_TICKERS = [];
+
+/** Appelés à chaque image avec le gestionnaire et l'interpolation (projectiles propres aux modules). */
+export const ENTITY_RENDERERS = [];

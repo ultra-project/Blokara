@@ -885,6 +885,13 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       // Citrouille sculptée (variante 1) ou citrouille-lanterne (variante 2, visage lumineux) : visage sur la face `facing`.
       const d = DIRS[st.facing];
       const front = FACES.findIndex((f) => f.dir[0] === d[0] && f.dir[1] === 0 && f.dir[2] === d[2]);
+      if (def.key === 'spectre_desseche') {
+        // Spectre desséché (motif du sable des âmes, variantes 20 et plus) : 20 + stade d'hydratation (0 à 2),
+        // + 10 sur la face qui porte le visage.
+        const stage = Number(st.eau ?? 0);
+        pushBox(t, def, x, y, z, [0, 0, 0, 1, 1, 1], tint, { variant: (f) => (f === front ? 30 + stage : 20 + stage) });
+        return;
+      }
       const v = def.light > 0 ? 2 : 1;
       pushBox(t, def, x, y, z, [0, 0, 0, 1, 1, 1], tint, { variant: (f) => (f === front ? v : 0) });
       return;

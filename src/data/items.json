@@ -4499,6 +4499,27 @@
     "color": "#8a8ea8",
     "spots": "#9aa86a"
    }
+  },
+  {
+   "key": "harnais",
+   "kind": "material",
+   "stack": 1,
+   "icon": {
+    "shape": "harnais",
+    "color": "#8a5a32",
+    "spots": "#8fd0f0"
+   }
+  },
+  {
+   "key": "etoile_fournaise",
+   "kind": "material",
+   "stack": 64,
+   "glint": true,
+   "icon": {
+    "shape": "etoile_fournaise",
+    "color": "#f4eedc",
+    "spots": "#e0462a"
+   }
   }
  ]
 }
