@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "items.js"
+community: "EntityManager.js"
 location: "L490"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/EntityManagerjs
 ---
 
 # climateOf()
@@ -18,4 +18,4 @@ tags:
 - [[pickVariant()]] - `calls` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

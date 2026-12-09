@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "PostFX"
-location: "L108"
+community: ".tick"
+location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/tick
 ---
 
 # .render()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/tick

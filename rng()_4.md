@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "t"
+community: "BookScreen"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/BookScreen
 ---
 
 # rng()
@@ -16,4 +16,4 @@ tags:
 - [[leatherTexture()_1]] - `calls` [EXTRACTED]
 - [[paperTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/BookScreen

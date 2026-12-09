@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "BlockReader"
+community: "dynamite.test.js"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/dynamitetestjs
 ---
 
 # .fuseSparks()
@@ -15,6 +15,6 @@ tags:
 - [[dot-add()_1]] - `calls` [EXTRACTED]
 - [[dot-fuseSparks()]] - `calls` [INFERRED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

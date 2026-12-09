@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "ItemEntity"
-location: "L125"
+community: ".tick"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntity
+  - community/tick
 ---
 
 # .render()
 
 ## Connections
-- [[dot-applyLight()]] - `calls` [EXTRACTED]
-- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[fuseLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntity
+#graphify/code #graphify/EXTRACTED #community/tick

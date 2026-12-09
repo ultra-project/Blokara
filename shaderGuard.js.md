@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "buildModel"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/buildModel
 ---
 
 # shaderGuard.js
@@ -20,4 +20,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[warmUp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/buildModel

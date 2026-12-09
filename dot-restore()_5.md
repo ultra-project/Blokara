@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: ".step"
-location: "L191"
+community: "survie.test.js"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/survietestjs
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_4]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/survietestjs

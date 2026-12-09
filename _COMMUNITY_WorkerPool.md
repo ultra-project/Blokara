@@ -11,7 +11,7 @@ members: 9
 - [[dot-averageGenMs()]] - code - src/world/WorkerPool.js
 - [[dot-averageLightMs()]] - code - src/world/WorkerPool.js
 - [[dot-busy()]] - code - src/world/WorkerPool.js
-- [[dot-constructor()_26]] - code - src/world/WorkerPool.js
+- [[dot-constructor()_27]] - code - src/world/WorkerPool.js
 - [[dot-onResult()]] - code - src/world/WorkerPool.js
 - [[dot-pump()]] - code - src/world/WorkerPool.js
 - [[dot-run()]] - code - src/world/WorkerPool.js
@@ -26,8 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_constants.js]]
-- 1 edge to [[_COMMUNITY_World]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_LightEngine]]
 
 ## Top bridge nodes
 - [[WorkerPool]] - degree 10, connects to 2 communities

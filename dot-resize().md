@@ -12,8 +12,8 @@ tags:
 # .resize()
 
 ## Connections
-- [[dot-open()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_14]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/minimaptestjs

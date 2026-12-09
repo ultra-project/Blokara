@@ -1,25 +1,25 @@
 ---
 source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "ChaseGoal"
+community: "Mob.js"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/Mobjs
 ---
 
 # ShellGoal
 
 ## Connections
-- [[dot-canContinue()_17]] - `method` [EXTRACTED]
-- [[dot-canStart()_21]] - `method` [EXTRACTED]
-- [[dot-constructor()_60]] - `method` [EXTRACTED]
-- [[dot-start()_22]] - `method` [EXTRACTED]
-- [[dot-tick()_28]] - `method` [EXTRACTED]
+- [[dot-canContinue()_1]] - `method` [EXTRACTED]
+- [[dot-canStart()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_13]] - `method` [EXTRACTED]
+- [[dot-start()_3]] - `method` [EXTRACTED]
+- [[dot-tick()_7]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-profondeurs.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

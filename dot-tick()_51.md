@@ -1,22 +1,20 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Vitals"
-location: "L94"
+community: "survie.test.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/survietestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
-- [[dot-damage()_2]] - `calls` [EXTRACTED]
-- [[dot-hasEffect()]] - `calls` [EXTRACTED]
-- [[dot-heal()]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/survietestjs

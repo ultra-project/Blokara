@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "ParticleSystem"
+community: "particles.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/particlesjs
 ---
 
 # particles.js
@@ -35,4 +35,4 @@ tags:
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
 - [[waterfalls.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/particlesjs

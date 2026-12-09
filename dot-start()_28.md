@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "Goal"
-location: "L873"
+community: "introWater.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/introWaterjs
 ---
 
 # .start()
 
 ## Connections
-- [[CounselGoal]] - `method` [EXTRACTED]
+- [[dot-constructor()_75]] - `calls` [EXTRACTED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[dot-place()_1]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
+- [[WaterSim]] - `calls` [EXTRACTED]
+- [[buildCells()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

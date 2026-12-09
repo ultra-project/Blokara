@@ -1,17 +1,17 @@
 ---
-source_file: "tests/vegetation.test.js"
+source_file: "tests/objets-lot5.test.js"
 type: "code"
-community: "constants.js"
-location: "L27"
+community: "events.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/eventsjs
 ---
 
 # tinyWorld()
 
 ## Connections
-- [[vegetation.test.js]] - `contains` [EXTRACTED]
+- [[objets-lot5.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ChaseGoal"
-location: "L473"
+community: "dynamite.test.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[RangedGoal]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

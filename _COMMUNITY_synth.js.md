@@ -1,11 +1,11 @@
 ---
 type: community
-members: 89
+members: 90
 ---
 
 # synth.js
 
-**Members:** 89 nodes
+**Members:** 90 nodes
 
 ## Members
 - [[ACTIONS_1]] - code - src/audio/synth.js
@@ -43,6 +43,7 @@ members: 89
 - [[glassSound()]] - code - src/audio/synth.js
 - [[grain()_1]] - code - src/audio/synth.js
 - [[guetteurRoarSound()]] - code - src/audio/synth.js
+- [[heartbeatSound()]] - code - src/audio/synth.js
 - [[hornSound()]] - code - src/audio/synth.js
 - [[hurtSound()]] - code - src/audio/synth.js
 - [[inkSound()]] - code - src/audio/synth.js
@@ -106,8 +107,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 69 edges to [[_COMMUNITY_offline.js]]
-- 36 edges to [[_COMMUNITY_portalOpening.js]]
+- 70 edges to [[_COMMUNITY_offline.js]]
+- 33 edges to [[_COMMUNITY_portalOpening.js]]
 - 8 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_music.js]]
 

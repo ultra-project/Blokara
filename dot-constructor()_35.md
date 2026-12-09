@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "BreedGoal"
-location: "L254"
+community: "treeFall.js"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BreedGoal
+  - community/treeFalljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BreedGoal]] - `method` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BreedGoal
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

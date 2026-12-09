@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L38"
+community: ".tick"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/tick
 ---
 
 # .position()
 
 ## Connections
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/tick

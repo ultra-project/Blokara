@@ -1,22 +1,20 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "BlockReader"
-location: "L249"
+community: "minimap.test.js"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/minimaptestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-move()]] - `calls` [EXTRACTED]
-- [[dot-update()_12]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[fireColor()]] - `calls` [EXTRACTED]
-- [[lerp()]] - `calls` [EXTRACTED]
-- [[voxelScale()]] - `calls` [EXTRACTED]
+- [[dot-prune()]] - `calls` [EXTRACTED]
+- [[dot-startYFor()]] - `calls` [EXTRACTED]
+- [[dot-tile()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

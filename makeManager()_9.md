@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[getItem()_1]] - `calls` [EXTRACTED]
-- [[makeWorld()_14]] - `calls` [EXTRACTED]
+- [[makeWorld()_17]] - `calls` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "blockIndex"
+community: "TerrainGenerator"
 location: "L458"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/TerrainGenerator
 ---
 
 # .isCave()
@@ -15,4 +15,4 @@ tags:
 - [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

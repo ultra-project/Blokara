@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `calls` [EXTRACTED]
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
 - [[sturdy()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

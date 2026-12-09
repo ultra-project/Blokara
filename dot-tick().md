@@ -1,20 +1,22 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "Vehicle"
-location: "L78"
+community: "Vitals"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/Vitals
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-tick()_31]] - `calls` [INFERRED]
-- [[dot-tickBoat()]] - `calls` [EXTRACTED]
-- [[dot-tickCart()]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-hasEffect()]] - `calls` [EXTRACTED]
+- [[dot-heal()]] - `calls` [EXTRACTED]
+- [[dot-updateVitals()]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/Vitals

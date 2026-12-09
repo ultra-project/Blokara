@@ -18,7 +18,7 @@ tags:
 - [[dot-burnFrame()]] - `method` [EXTRACTED]
 - [[dot-burnGold()]] - `method` [EXTRACTED]
 - [[dot-busy()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_32]] - `method` [EXTRACTED]
+- [[dot-constructor()_40]] - `method` [EXTRACTED]
 - [[dot-dispose()_1]] - `method` [EXTRACTED]
 - [[dot-dread()]] - `method` [EXTRACTED]
 - [[dot-eliseCamera()]] - `method` [EXTRACTED]
@@ -42,6 +42,6 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
-- [[setup()]] - `calls` [EXTRACTED]
+- [[setup()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

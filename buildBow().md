@@ -20,7 +20,7 @@ tags:
 - [[lookQuat()]] - `contains` [EXTRACTED]
 - [[mat()]] - `calls` [EXTRACTED]
 - [[placeStrand()]] - `contains` [EXTRACTED]
-- [[update()_1]] - `contains` [EXTRACTED]
+- [[update()]] - `contains` [EXTRACTED]
 - [[weaponAnim.test.js]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/bowModeljs

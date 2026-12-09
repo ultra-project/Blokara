@@ -1,17 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "WanderGoal"
-location: "L152"
+community: "ai.js"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WanderGoal
+  - community/aijs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
+- [[dot-canStart()_17]] - `calls` [EXTRACTED]
+- [[Goal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WanderGoal
+#graphify/code #graphify/EXTRACTED #community/aijs

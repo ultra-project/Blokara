@@ -12,8 +12,8 @@ tags:
 # .showMain()
 
 ## Connections
-- [[dot-constructor()_64]] - `calls` [EXTRACTED]
-- [[dot-show()_2]] - `calls` [EXTRACTED]
+- [[dot-constructor()_74]] - `calls` [EXTRACTED]
+- [[dot-show()_1]] - `calls` [EXTRACTED]
 - [[dot-showWorlds()]] - `calls` [EXTRACTED]
 - [[TitleScreen]] - `method` [EXTRACTED]
 

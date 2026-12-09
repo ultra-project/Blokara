@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L30"
+community: "Menus.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[dot-close()_5]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

@@ -1,18 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ChaseGoal"
-location: "L478"
+community: "ai.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/aijs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-chase()]] - `calls` [EXTRACTED]
-- [[RangedGoal]] - `method` [EXTRACTED]
+- [[Goal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/aijs

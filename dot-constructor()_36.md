@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "PanicGoal"
-location: "L93"
+community: ".tick"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PanicGoal
+  - community/tick
 ---
 
 # .constructor()
 
 ## Connections
-- [[PanicGoal]] - `method` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PanicGoal
+#graphify/code #graphify/EXTRACTED #community/tick

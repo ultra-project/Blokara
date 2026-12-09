@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "constants.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/blocksjs
 ---
 
 # constants.js
@@ -48,6 +48,7 @@ tags:
 - [[coffres.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-ville.test.js]] - `imports_from` [EXTRACTED]
+- [[etabli.test.js]] - `imports_from` [EXTRACTED]
 - [[featuresvegetation.js]] - `imports_from` [EXTRACTED]
 - [[fire.test.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
@@ -81,4 +82,4 @@ tags:
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

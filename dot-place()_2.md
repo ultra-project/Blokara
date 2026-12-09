@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockAnimations.test.js"
+community: "BlockAnimations"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/BlockAnimations
 ---
 
 # .place()
@@ -17,4 +17,4 @@ tags:
 - [[BlockAnimations]] - `method` [EXTRACTED]
 - [[cubeLight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

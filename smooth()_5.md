@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-updateBow3()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
 - [[dot-updateHand()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[PlayerView.js]] - `contains` [EXTRACTED]

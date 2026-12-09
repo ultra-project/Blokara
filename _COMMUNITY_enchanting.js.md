@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # enchanting.js
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
 - [[dot-clickEnchant()]] - code - src/ui/InventoryScreen.js
@@ -18,7 +18,6 @@ members: 19
 - [[applyOffer()]] - code - src/gameplay/enchanting.js
 - [[bookCost()]] - code - src/gameplay/enchanting.js
 - [[compatible()]] - code - src/gameplay/enchanting.js
-- [[countBookshelves()]] - code - src/gameplay/enchanting.js
 - [[describeEnchants()]] - code - src/gameplay/enchanting.js
 - [[enchantLabel()]] - code - src/gameplay/enchanting.js
 - [[enchantOffers()]] - code - src/gameplay/enchanting.js
@@ -36,26 +35,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 11 edges to [[_COMMUNITY_survie.test.js]]
 - 9 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 7 edges to [[_COMMUNITY_Player.js]]
-- 7 edges to [[_COMMUNITY_survie.test.js]]
-- 6 edges to [[_COMMUNITY_InventoryScreen]]
+- 5 edges to [[_COMMUNITY_InventoryScreen]]
+- 5 edges to [[_COMMUNITY_Player.js]]
 - 5 edges to [[_COMMUNITY_stations.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_obtention.test.js]]
+- 4 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_enchantFX.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_fishing.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_treeFall.js]]
+- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_dot-damage]]
 - 1 edge to [[_COMMUNITY_itemName]]
-- 1 edge to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_treeFall.js]]
 - 1 edge to [[_COMMUNITY_citadelle.js]]
 
 ## Top bridge nodes
-- [[enchanting.js]] - degree 38, connects to 13 communities
-- [[applyBook()]] - degree 10, connects to 4 communities
+- [[enchanting.js]] - degree 38, connects to 10 communities
+- [[applyBook()]] - degree 10, connects to 3 communities
 - [[enchantOffers()]] - degree 9, connects to 3 communities
 - [[describeEnchants()]] - degree 6, connects to 3 communities
-- [[countBookshelves()]] - degree 4, connects to 3 communities
+- [[dot-renderEnchant()]] - degree 10, connects to 2 communities

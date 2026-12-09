@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L969"
+community: "Mob.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

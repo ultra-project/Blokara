@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "ChaseGoal"
-location: "L48"
+community: "EnchantTables"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/EnchantTables
 ---
 
 # .release()
 
 ## Connections
-- [[dot-tick()_25]] - `calls` [EXTRACTED]
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[dot-syncRigs()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

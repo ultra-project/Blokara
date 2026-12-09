@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "buildGoals"
-location: "L157"
+community: "BlockAnimations"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/BlockAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

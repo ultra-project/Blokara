@@ -1,20 +1,19 @@
 ---
 type: community
-members: 48
+members: 38
 ---
 
 # trees.js
 
-**Members:** 48 nodes
+**Members:** 38 nodes
 
 ## Members
 - [[DIRS4]] - code - src/world/features/trees.js
 - [[DIRS8]] - code - src/world/features/trees.js
+- [[MAX_TREE_RADIUS]] - code - src/world/features/trees.js
 - [[NESTS]] - code - src/world/features/trees.js
 - [[POPLAR_LEAVES]] - code - src/world/features/trees.js
-- [[SAPLINGS]] - code - src/gameplay/saplings.js
-- [[SOFT]] - code - src/world/features/trees.js
-- [[SOILS]] - code - src/gameplay/saplings.js
+- [[SOFT_1]] - code - src/world/features/trees.js
 - [[VINES]] - code - src/world/features/trees.js
 - [[WOOD_1]] - code - src/world/features/trees.js
 - [[acacia()]] - code - src/world/features/trees.js
@@ -36,26 +35,17 @@ members: 48
 - [[epicea()]] - code - src/world/features/trees.js
 - [[erable()]] - code - src/world/features/trees.js
 - [[facingOf()]] - code - src/world/features/trees.js
-- [[findSquare()]] - code - src/gameplay/saplings.js
-- [[growSapling()]] - code - src/gameplay/saplings.js
-- [[growTree()]] - code - src/world/features/trees.js
-- [[hasRoom()]] - code - src/gameplay/saplings.js
-- [[int()]] - code - src/world/features/trees.js
+- [[int()_1]] - code - src/world/features/trees.js
 - [[leaf()]] - code - src/world/features/trees.js
-- [[lightAt()_2]] - code - src/gameplay/saplings.js
 - [[log()]] - code - src/world/features/trees.js
 - [[paletuvier()]] - code - src/world/features/trees.js
 - [[peuplier()]] - code - src/world/features/trees.js
-- [[registerRandomTick()]] - code - src/world/behaviors.js
 - [[roundCanopy()]] - code - src/world/features/trees.js
-- [[sameBase()]] - code - src/world/blocks.js
-- [[saplings.js]] - code - src/gameplay/saplings.js
 - [[saule()]] - code - src/world/features/trees.js
 - [[sylvelune()]] - code - src/world/features/trees.js
 - [[trees.js]] - code - src/world/features/trees.js
 - [[trunk2()]] - code - src/world/features/trees.js
 - [[vine()]] - code - src/world/features/trees.js
-- [[worldIO()]] - code - src/world/features/trees.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,26 +55,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_constants.js]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
-- 8 edges to [[_COMMUNITY_withState]]
-- 4 edges to [[_COMMUNITY_items.js]]
-- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_blocs.js]]
-- 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
-- 1 edge to [[_COMMUNITY_profondeurs.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_mobilier.js]]
-- 1 edge to [[_COMMUNITY_voltite.js]]
-- 1 edge to [[_COMMUNITY_simulation.test.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
+- 13 edges to [[_COMMUNITY_blocks.js]]
+- 7 edges to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
 - 1 edge to [[_COMMUNITY_citadelle.js]]
 
 ## Top bridge nodes
-- [[registerRandomTick()]] - degree 11, connects to 10 communities
-- [[trees.js]] - degree 53, connects to 6 communities
-- [[saplings.js]] - degree 23, connects to 6 communities
-- [[growTree()]] - degree 8, connects to 5 communities
-- [[growSapling()]] - degree 7, connects to 2 communities
+- [[trees.js]] - degree 53, connects to 4 communities
+- [[chenePale()]] - degree 6, connects to 1 community
+- [[erable()]] - degree 5, connects to 1 community
+- [[beeNest()]] - degree 4, connects to 1 community
+- [[saule()]] - degree 4, connects to 1 community

@@ -1,27 +1,27 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "GhastGoal"
+community: "ai.js"
 location: "L783"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GhastGoal
+  - community/aijs
 ---
 
 # GhastGoal
 
 ## Connections
-- [[dot-canContinue()_9]] - `method` [EXTRACTED]
-- [[dot-canStart()_10]] - `method` [EXTRACTED]
-- [[dot-constructor()_30]] - `method` [EXTRACTED]
-- [[dot-pick()_3]] - `method` [EXTRACTED]
-- [[dot-start()_10]] - `method` [EXTRACTED]
-- [[dot-stop()_9]] - `method` [EXTRACTED]
-- [[dot-tick()_15]] - `method` [EXTRACTED]
+- [[dot-canContinue()_13]] - `method` [EXTRACTED]
+- [[dot-canStart()_16]] - `method` [EXTRACTED]
+- [[dot-constructor()_46]] - `method` [EXTRACTED]
+- [[dot-pick()_2]] - `method` [EXTRACTED]
+- [[dot-start()_17]] - `method` [EXTRACTED]
+- [[dot-stop()_17]] - `method` [EXTRACTED]
+- [[dot-tick()_29]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GhastGoal
+#graphify/code #graphify/EXTRACTED #community/aijs

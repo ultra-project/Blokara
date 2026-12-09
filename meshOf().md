@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blocks.test.js"
 type: "code"
-community: "chestAnimations.js"
+community: "mesher.js"
 location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/mesherjs
 ---
 
 # meshOf()
@@ -16,4 +16,4 @@ tags:
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

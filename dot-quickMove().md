@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "maxStack"
+community: "Player.js"
 location: "L998"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/maxStack
+  - community/Playerjs
 ---
 
 # .quickMove()
@@ -21,4 +21,4 @@ tags:
 - [[same()_1]] - `calls` [EXTRACTED]
 - [[smeltResult()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/maxStack
+#graphify/code #graphify/EXTRACTED #community/Playerjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "blocks.js"
+community: "survie.test.js"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/survietestjs
 ---
 
 # SMELT_SECONDS
@@ -16,4 +16,4 @@ tags:
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

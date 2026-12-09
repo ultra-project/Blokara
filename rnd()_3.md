@@ -1,19 +1,21 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "enchantTable.js"
-location: "L33"
+community: "dynamite.test.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/dynamitetestjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
-- [[dot-updateBurst()]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[dot-add()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[cubeDir()]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

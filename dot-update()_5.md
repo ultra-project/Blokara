@@ -1,20 +1,21 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Minimap"
-location: "L171"
+community: ".tick"
+location: "L169"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Minimap
+  - graphify/INFERRED
+  - community/tick
 ---
 
 # .update()
 
 ## Connections
-- [[dot-prune()]] - `calls` [EXTRACTED]
-- [[dot-startYFor()]] - `calls` [EXTRACTED]
-- [[dot-tile()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [INFERRED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-tick()_22]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/INFERRED #community/tick

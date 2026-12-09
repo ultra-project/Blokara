@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vehicules.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "events.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/eventsjs
 ---
 
 # headingOf()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[vehicules.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/eventsjs

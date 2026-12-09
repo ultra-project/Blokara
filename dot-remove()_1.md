@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-clear()_8]] - `calls` [EXTRACTED]
-- [[dot-update()_21]] - `calls` [EXTRACTED]
+- [[dot-update()_32]] - `calls` [EXTRACTED]
 - [[XpOrbs]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/survietestjs

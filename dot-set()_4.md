@@ -1,18 +1,23 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "Options.js"
-location: "L157"
+community: "spritePixels"
+location: "L250"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Optionsjs
+  - graphify/INFERRED
+  - community/spritePixels
 ---
 
 # .set()
 
 ## Connections
-- [[Options]] - `method` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
+- [[cropSprite()]] - `calls` [INFERRED]
+- [[drawRail()]] - `calls` [INFERRED]
+- [[drawVegetation()]] - `calls` [INFERRED]
+- [[leaf()_1]] - `calls` [INFERRED]
+- [[spritePixels()]] - `calls` [INFERRED]
+- [[stem()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/INFERRED #community/spritePixels

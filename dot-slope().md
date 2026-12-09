@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-flowCosts()]] - `calls` [EXTRACTED]
-- [[dot-get()_5]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[dot-passable()]] - `calls` [EXTRACTED]
 - [[dot-slope()]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]

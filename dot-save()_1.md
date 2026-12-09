@@ -1,20 +1,18 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "WorldStorage"
-location: "L101"
+community: "Stats"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStorage
+  - community/Stats
 ---
 
 # .save()
 
 ## Connections
-- [[dot-chunkKey()]] - `calls` [EXTRACTED]
-- [[WorldStorage]] - `method` [EXTRACTED]
-- [[done()]] - `calls` [EXTRACTED]
-- [[encodeChunk()]] - `calls` [EXTRACTED]
+- [[dot-tick()_20]] - `calls` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStorage
+#graphify/code #graphify/EXTRACTED #community/Stats

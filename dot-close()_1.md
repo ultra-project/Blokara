@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "SignEditor"
-location: "L46"
+community: "minimap.test.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SignEditor
+  - community/minimaptestjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_25]] - `calls` [EXTRACTED]
-- [[dot-onClose()_1]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
+- [[dot-constructor()_69]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SignEditor
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

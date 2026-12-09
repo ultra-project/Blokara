@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "LightEngine"
-location: "L137"
+community: "attelage.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/attelagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/attelagejs

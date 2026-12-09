@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "BlockReader"
+community: "dynamite.test.js"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/dynamitetestjs
 ---
 
 # .fuseSparks()
@@ -15,4 +15,4 @@ tags:
 - [[dot-fuseSparks()_1]] - `calls` [INFERRED]
 - [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

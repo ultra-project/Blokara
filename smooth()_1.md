@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-paint()]] - `calls` [EXTRACTED]
 - [[dot-surface()]] - `calls` [EXTRACTED]
-- [[clamp01()_4]] - `calls` [EXTRACTED]
+- [[clamp01()_3]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

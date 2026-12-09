@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "BlockReader"
-location: "L334"
+community: "ParticleSystem"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/ParticleSystem
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_4]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -1,18 +1,26 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "BlockEntities"
-location: "L65"
+community: "dynamite.test.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockEntities
+  - community/dynamitetestjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-_load()]] - `calls` [EXTRACTED]
+- [[dot-columnSky()]] - `calls` [EXTRACTED]
+- [[dot-fallbackSkyLight()]] - `calls` [EXTRACTED]
+- [[dot-grassEaten()]] - `calls` [INFERRED]
+- [[dot-liquid()]] - `calls` [EXTRACTED]
+- [[dot-populateVillage()]] - `calls` [INFERRED]
+- [[dot-solid()]] - `calls` [EXTRACTED]
+- [[dot-top()]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
+- [[assertValidPath()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockEntities
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

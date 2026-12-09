@@ -1,12 +1,12 @@
 ---
 source_file: "tests/throwables.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/eventsjs
 ---
 
 # throwables.test.js
@@ -43,4 +43,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[world_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/eventsjs

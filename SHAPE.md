@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "WaterfallFX"
+community: "particles.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterfallFX
+  - community/particlesjs
 ---
 
 # SHAPE
@@ -20,4 +20,4 @@ tags:
 - [[treeFall.js]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterfallFX
+#graphify/code #graphify/EXTRACTED #community/particlesjs

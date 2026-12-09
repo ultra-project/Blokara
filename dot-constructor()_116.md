@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "frame"
-location: "L7"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Experience

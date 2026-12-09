@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "frame"
+community: "main.js"
 location: "L764"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/frame
+  - community/mainjs
 ---
 
 # frame()
@@ -14,16 +14,16 @@ tags:
 ## Connections
 - [[dot-pump()_1]] - `calls` [INFERRED]
 - [[dot-renderHand()]] - `calls` [INFERRED]
-- [[dot-setProgress()]] - `calls` [INFERRED]
+- [[dot-setProgress()_1]] - `calls` [INFERRED]
 - [[dot-setReady()]] - `calls` [INFERRED]
-- [[dot-tick()_46]] - `calls` [INFERRED]
-- [[dot-update()_24]] - `calls` [INFERRED]
-- [[dot-update()_32]] - `calls` [INFERRED]
-- [[dot-update()_14]] - `calls` [INFERRED]
-- [[dot-update()_15]] - `calls` [INFERRED]
-- [[dot-update()_30]] - `calls` [INFERRED]
-- [[dot-update()_29]] - `calls` [INFERRED]
-- [[dot-update()_18]] - `calls` [INFERRED]
+- [[dot-tick()_50]] - `calls` [INFERRED]
+- [[dot-update()_23]] - `calls` [INFERRED]
+- [[dot-update()_33]] - `calls` [INFERRED]
+- [[dot-update()_5]] - `calls` [INFERRED]
+- [[dot-update()_28]] - `calls` [INFERRED]
+- [[dot-update()_26]] - `calls` [INFERRED]
+- [[dot-update()_25]] - `calls` [INFERRED]
+- [[dot-update()_17]] - `calls` [INFERRED]
 - [[applyQuality()]] - `calls` [EXTRACTED]
 - [[completeArrival()]] - `calls` [EXTRACTED]
 - [[debugLines()]] - `calls` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[updateNightVision()]] - `calls` [EXTRACTED]
 - [[voltiteFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/frame
+#graphify/code #graphify/INFERRED #community/mainjs

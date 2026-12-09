@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "armorModel.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/armorModeljs
 ---
 
 # armorModel.js
@@ -25,4 +25,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintArmor()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

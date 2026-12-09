@@ -12,9 +12,9 @@ tags:
 # .lavaPop()
 
 ## Connections
-- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
+- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
 - [[dot-fireSmoke()]] - `calls` [EXTRACTED]
-- [[dot-spawn()]] - `calls` [INFERRED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_4]] - `calls` [EXTRACTED]
 

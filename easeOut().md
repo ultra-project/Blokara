@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantTable.js"
 type: "code"
-community: "enchantTable.js"
+community: "EnchantTables"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/EnchantTables
 ---
 
 # easeOut()
@@ -15,4 +15,4 @@ tags:
 - [[dot-updateRig()]] - `calls` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

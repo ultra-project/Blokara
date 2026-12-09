@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "BlockReader"
+community: "dynamite.test.js"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/dynamitetestjs
 ---
 
 # BlockReader
@@ -15,14 +15,14 @@ tags:
 - [[dot-_load()]] - `method` [EXTRACTED]
 - [[dot-blockLight()]] - `method` [EXTRACTED]
 - [[dot-columnSky()]] - `method` [EXTRACTED]
-- [[dot-constructor()_50]] - `calls` [EXTRACTED]
-- [[dot-constructor()_48]] - `method` [EXTRACTED]
+- [[dot-constructor()_62]] - `calls` [EXTRACTED]
+- [[dot-constructor()_60]] - `method` [EXTRACTED]
 - [[dot-exposedToSky()]] - `method` [EXTRACTED]
 - [[dot-fallbackSkyLight()]] - `method` [EXTRACTED]
-- [[dot-get()_3]] - `method` [EXTRACTED]
+- [[dot-get()_2]] - `method` [EXTRACTED]
 - [[dot-liquid()]] - `method` [EXTRACTED]
-- [[dot-ready()_1]] - `method` [EXTRACTED]
-- [[dot-reset()_1]] - `method` [EXTRACTED]
+- [[dot-ready()]] - `method` [EXTRACTED]
+- [[dot-reset()_2]] - `method` [EXTRACTED]
 - [[dot-skyLight()]] - `method` [EXTRACTED]
 - [[dot-solid()]] - `method` [EXTRACTED]
 - [[dot-top()]] - `method` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[blockReader.js]] - `contains` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

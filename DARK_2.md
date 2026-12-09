@@ -1,8 +1,8 @@
 ---
-source_file: "tests/entity.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
 community: "EntityManager.js"
-location: "L353"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # DARK
 
 ## Connections
-- [[entity.test.js]] - `contains` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManagerjs

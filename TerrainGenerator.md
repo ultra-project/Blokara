@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "blockIndex"
+community: "TerrainGenerator"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/TerrainGenerator
 ---
 
 # TerrainGenerator
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-blob()]] - `method` [EXTRACTED]
 - [[dot-classify()]] - `method` [EXTRACTED]
-- [[dot-constructor()_54]] - `method` [EXTRACTED]
+- [[dot-constructor()_89]] - `method` [EXTRACTED]
 - [[dot-fillChunk()_1]] - `method` [EXTRACTED]
 - [[dot-getBiome()_1]] - `method` [EXTRACTED]
 - [[dot-getBiome3D()_1]] - `method` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[asie.test.js]] - `imports` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[carrieres.test.js]] - `imports` [EXTRACTED]
-- [[chunk()]] - `calls` [EXTRACTED]
+- [[chunk()_4]] - `calls` [EXTRACTED]
 - [[createGenerator()]] - `calls` [EXTRACTED]
 - [[dimensions.js]] - `imports` [EXTRACTED]
 - [[generator()]] - `calls` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

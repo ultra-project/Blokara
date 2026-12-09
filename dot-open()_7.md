@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "commands.js"
-location: "L30"
+community: "Options.js"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/Optionsjs
 ---
 
 # .open()
 
 ## Connections
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

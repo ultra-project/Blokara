@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "Tutorial"
-location: "L123"
+community: "Mob.js"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/Mobjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-render()_1]] - `calls` [EXTRACTED]
-- [[dot-restart()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/Mobjs

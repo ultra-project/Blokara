@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "introWater.js"
-location: "L121"
+community: "animateModel"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/animateModel
 ---
 
 # .place()
 
 ## Connections
-- [[dot-animateStage()]] - `calls` [EXTRACTED]
-- [[dot-start()_24]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[dot-show()_2]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/animateModel

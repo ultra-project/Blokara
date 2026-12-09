@@ -1,8 +1,8 @@
 ---
-source_file: "tests/blocs.test.js"
+source_file: "tests/blocks.test.js"
 type: "code"
 community: "blocks.js"
-location: "L35"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # g()
 
 ## Connections
-- [[blocs.test.js]] - `contains` [EXTRACTED]
+- [[blocks.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

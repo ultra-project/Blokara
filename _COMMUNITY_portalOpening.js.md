@@ -14,7 +14,7 @@ members: 58
 - [[dot-burnFrame()]] - code - src/render/portalOpening.js
 - [[dot-burnGold()]] - code - src/render/portalOpening.js
 - [[dot-busy()_1]] - code - src/render/portalOpening.js
-- [[dot-constructor()_32]] - code - src/render/portalOpening.js
+- [[dot-constructor()_40]] - code - src/render/portalOpening.js
 - [[dot-dispose()_1]] - code - src/render/portalOpening.js
 - [[dot-dread()]] - code - src/render/portalOpening.js
 - [[dot-eliseCamera()]] - code - src/render/portalOpening.js
@@ -39,6 +39,7 @@ members: 58
 - [[F]] - code - tests/portalOpening.test.js
 - [[FOURNAISE_TIMES]] - code - src/render/portalOpening.js
 - [[HIT_STOP]] - code - src/render/portalOpening.js
+- [[PORTAL_TYPES]] - code - src/gameplay/portal.js
 - [[PortalOpening]] - code - src/render/portalOpening.js
 - [[STYLES]] - code - src/render/portalOpening.js
 - [[clamp01()_1]] - code - src/render/portalOpening.js
@@ -46,11 +47,10 @@ members: 58
 - [[demonRoarSound()]] - code - src/audio/synth.js
 - [[easeOutBack()]] - code - src/render/portalOpening.js
 - [[echo()]] - code - src/audio/synth.js
-- [[fakeWorld()_1]] - code - tests/portalOpening.test.js
+- [[fakeWorld()_4]] - code - tests/portalOpening.test.js
 - [[frameBasis()]] - code - src/render/portalOpening.js
 - [[frameRing()]] - code - src/render/portalOpening.js
 - [[gavelSlamSound()]] - code - src/audio/synth.js
-- [[heartbeatSound()]] - code - src/audio/synth.js
 - [[ignitionDistances()]] - code - src/render/portalOpening.js
 - [[phase()]] - code - src/render/portalOpening.js
 - [[planeDistance()]] - code - src/render/portalOpening.js
@@ -60,11 +60,11 @@ members: 58
 - [[portalOpenSound()]] - code - src/audio/synth.js
 - [[portalOpening.js]] - code - src/render/portalOpening.js
 - [[portalOpening.test.js]] - code - tests/portalOpening.test.js
-- [[rnd()_1]] - code - src/render/portalOpening.js
-- [[run()_3]] - code - tests/portalOpening.test.js
+- [[rnd()_2]] - code - src/render/portalOpening.js
+- [[run()_11]] - code - tests/portalOpening.test.js
 - [[scene()]] - code - tests/portalOpening.test.js
 - [[setPortalOpener()]] - code - src/gameplay/portal.js
-- [[setup()]] - code - tests/portalOpening.test.js
+- [[setup()_1]] - code - tests/portalOpening.test.js
 - [[smooth()]] - code - src/render/portalOpening.js
 
 ## Live Query (requires Dataview plugin)
@@ -75,24 +75,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_synth.js]]
-- 11 edges to [[_COMMUNITY_portal.js]]
-- 8 edges to [[_COMMUNITY_offline.js]]
-- 6 edges to [[_COMMUNITY_items.js]]
-- 4 edges to [[_COMMUNITY_ParticleSystem]]
-- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_isSolid]]
-- 2 edges to [[_COMMUNITY_WaterfallFX]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 33 edges to [[_COMMUNITY_synth.js]]
+- 9 edges to [[_COMMUNITY_portal.js]]
+- 7 edges to [[_COMMUNITY_offline.js]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_buildModel]]
+- 4 edges to [[_COMMUNITY_behaviors.js]]
+- 4 edges to [[_COMMUNITY_particles.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_ParticleSystem]]
+- 2 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 2 edges to [[_COMMUNITY_animateModel]]
+- 2 edges to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_models.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
-- [[portalOpening.js]] - degree 40, connects to 12 communities
+- [[portalOpening.js]] - degree 40, connects to 11 communities
 - [[portalOpening.test.js]] - degree 29, connects to 6 communities
+- [[PORTAL_TYPES]] - degree 4, connects to 3 communities
 - [[demonRoarSound()]] - degree 9, connects to 2 communities
 - [[gavelSlamSound()]] - degree 8, connects to 2 communities
-- [[heartbeatSound()]] - degree 8, connects to 2 communities

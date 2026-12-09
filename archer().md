@@ -12,7 +12,7 @@ tags:
 # archer()
 
 ## Connections
-- [[dot-set()_1]] - `calls` [INFERRED]
+- [[dot-set()]] - `calls` [INFERRED]
 - [[Inventory]] - `calls` [EXTRACTED]
 - [[getItem()_1]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `contains` [EXTRACTED]

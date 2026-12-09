@@ -1,26 +1,21 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: ".step"
-location: "L284"
+community: "survie.test.js"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/survietestjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-applyInput()]] - `calls` [EXTRACTED]
-- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-ride()]] - `calls` [EXTRACTED]
 - [[dot-update()_31]] - `calls` [EXTRACTED]
-- [[dot-updateActions()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
-- [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
-- [[dot-updateTarget()_1]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
+- [[biteDelay()]] - `calls` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
+- [[isWaterNum()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/survietestjs

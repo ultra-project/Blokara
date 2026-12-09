@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "BreedGoal"
+community: "ai.js"
 location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BreedGoal
+  - community/aijs
 ---
 
 # .canStart()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BreedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BreedGoal
+#graphify/code #graphify/EXTRACTED #community/aijs

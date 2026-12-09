@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "blockIndex"
+community: "water.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/waterjs
 ---
 
 # AQUIFER_CELL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/waterjs

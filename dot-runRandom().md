@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "behaviors.js"
+community: "Simulation"
 location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/Simulation
 ---
 
 # .runRandom()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-refreshActive()]] - `calls` [EXTRACTED]
 - [[dot-refreshBehaviors()]] - `calls` [EXTRACTED]
-- [[dot-tick()_33]] - `calls` [EXTRACTED]
+- [[dot-tick()_43]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
 - [[randomTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

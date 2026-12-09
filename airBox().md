@@ -1,25 +1,25 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "HoverGoal"
+community: "ai.js"
 location: "L681"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HoverGoal
+  - community/aijs
 ---
 
 # airBox()
 
 ## Connections
-- [[dot-pick()_3]] - `calls` [EXTRACTED]
+- [[dot-pick()_2]] - `calls` [EXTRACTED]
 - [[dot-pickIdle()]] - `calls` [EXTRACTED]
 - [[dot-pickIdle()_1]] - `calls` [EXTRACTED]
 - [[dot-ring()]] - `calls` [EXTRACTED]
-- [[dot-tick()_34]] - `calls` [EXTRACTED]
-- [[dot-tick()_36]] - `calls` [EXTRACTED]
+- [[dot-tick()_31]] - `calls` [EXTRACTED]
+- [[dot-tick()_38]] - `calls` [EXTRACTED]
 - [[dot-wander()]] - `calls` [EXTRACTED]
 - [[ai-inventees.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HoverGoal
+#graphify/code #graphify/EXTRACTED #community/aijs

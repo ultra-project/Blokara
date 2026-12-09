@@ -12,7 +12,7 @@ tags:
 # .modelKey()
 
 ## Connections
-- [[dot-attach()_1]] - `calls` [EXTRACTED]
+- [[dot-attach()]] - `calls` [EXTRACTED]
 - [[dot-render()_2]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 

@@ -11,10 +11,10 @@ members: 9
 - [[dot-applyLight()]] - code - src/entity/ItemEntity.js
 - [[dot-buildMeshes()]] - code - src/entity/ItemEntity.js
 - [[dot-disposeMeshes()]] - code - src/entity/ItemEntity.js
-- [[dot-position()_2]] - code - src/entity/ItemEntity.js
-- [[dot-render()_3]] - code - src/entity/ItemEntity.js
-- [[dot-serialize()_4]] - code - src/entity/ItemEntity.js
-- [[dot-tick()_11]] - code - src/entity/ItemEntity.js
+- [[dot-position()]] - code - src/entity/ItemEntity.js
+- [[dot-render()]] - code - src/entity/ItemEntity.js
+- [[dot-serialize()]] - code - src/entity/ItemEntity.js
+- [[dot-tick()_14]] - code - src/entity/ItemEntity.js
 - [[ItemEntity]] - code - src/entity/ItemEntity.js
 - [[round2()]] - code - src/entity/ItemEntity.js
 
@@ -26,11 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 4 edges to [[_COMMUNITY_buildModel]]
 - 3 edges to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_dynamite.test.js]]
+- 1 edge to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_dot-tick]]
 - 1 edge to [[_COMMUNITY_ChestAnimations]]
 
 ## Top bridge nodes

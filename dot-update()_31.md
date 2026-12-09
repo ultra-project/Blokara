@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: ".step"
-location: "L276"
+community: "survie.test.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/survietestjs
 ---
 
 # .update()
 
 ## Connections
 - [[dot-step()_6]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/survietestjs

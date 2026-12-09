@@ -10,18 +10,18 @@ members: 17
 ## Members
 - [[dot-blocksTree()_1]] - code - src/world/structures/index.js
 - [[dot-chestsInChunk()_2]] - code - src/world/structures/index.js
-- [[dot-constructor()_120]] - code - src/world/structures/common.js
-- [[dot-constructor()_121]] - code - src/world/structures/index.js
+- [[dot-constructor()_118]] - code - src/world/structures/common.js
+- [[dot-constructor()_119]] - code - src/world/structures/index.js
 - [[dot-each()]] - code - src/world/structures/common.js
 - [[dot-find()_2]] - code - src/world/structures/index.js
 - [[dot-foundation()]] - code - src/world/structures/common.js
-- [[dot-get()_6]] - code - src/world/structures/common.js
+- [[dot-get()_5]] - code - src/world/structures/common.js
 - [[dot-height()]] - code - src/world/structures/common.js
 - [[dot-inside()]] - code - src/world/structures/common.js
 - [[dot-place()_4]] - code - src/world/structures/index.js
 - [[dot-plan()_1]] - code - src/world/structures/index.js
 - [[dot-plansIn()_1]] - code - src/world/structures/index.js
-- [[dot-set()_6]] - code - src/world/structures/common.js
+- [[dot-set()_5]] - code - src/world/structures/common.js
 - [[dot-touches()]] - code - src/world/structures/common.js
 - [[ChunkWriter]] - code - src/world/structures/common.js
 - [[Structures]] - code - src/world/structures/index.js
@@ -34,16 +34,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_blockIndex]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 3 edges to [[_COMMUNITY_blockIndex]]
+- 3 edges to [[_COMMUNITY_structuresindex.js]]
 - 2 edges to [[_COMMUNITY_NetherStructures]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
+- 1 edge to [[_COMMUNITY_NetherGenerator]]
 - 1 edge to [[_COMMUNITY_citadelle.js]]
-- 1 edge to [[_COMMUNITY_constants.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator]]
 
 ## Top bridge nodes
-- [[ChunkWriter]] - degree 13, connects to 4 communities
+- [[ChunkWriter]] - degree 13, connects to 3 communities
 - [[Structures]] - degree 10, connects to 3 communities
 - [[dot-place()_4]] - degree 6, connects to 1 community
-- [[dot-get()_6]] - degree 4, connects to 1 community
-- [[dot-set()_6]] - degree 3, connects to 1 community
+- [[dot-get()_5]] - degree 4, connects to 1 community
+- [[dot-set()_5]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "simulation.test.js"
+community: "behaviors.js"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationtestjs
+  - community/behaviorsjs
 ---
 
 # settle()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationtestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

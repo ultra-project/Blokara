@@ -1,23 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "Menus.js"
-location: "L169"
+community: "World"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/World
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-nextTip()]] - `calls` [EXTRACTED]
-- [[dot-showMain()]] - `calls` [EXTRACTED]
-- [[dot-showWorlds()]] - `calls` [EXTRACTED]
-- [[TitleScreen]] - `method` [EXTRACTED]
-- [[controlsHtml()]] - `calls` [EXTRACTED]
-- [[creditsHtml()]] - `calls` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/World

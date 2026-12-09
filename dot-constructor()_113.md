@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "Vitals"
-location: "L9"
+community: "spritePixels"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/spritePixels

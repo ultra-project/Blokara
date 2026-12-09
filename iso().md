@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[drawChestIcon()]] - `calls` [EXTRACTED]
 - [[drawIsoBoxes()]] - `calls` [EXTRACTED]
+- [[drawWorkbenchIcon()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/items/iconsjs

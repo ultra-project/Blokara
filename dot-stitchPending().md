@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-flushLight()]] - `calls` [EXTRACTED]
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
-- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
 - [[dot-kick()]] - `calls` [EXTRACTED]
 - [[dot-stitch()]] - `calls` [INFERRED]
-- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[dot-update()_10]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

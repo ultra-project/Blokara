@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "ParticleSystem"
+community: "particles.js"
 location: "L1641"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/particlesjs
 ---
 
 # bindParticleEvents()
@@ -19,4 +19,4 @@ tags:
 - [[particles.js]] - `contains` [EXTRACTED]
 - [[rnd()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/particlesjs

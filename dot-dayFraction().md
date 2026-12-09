@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/DayCycle.js"
 type: "code"
-community: "frame"
+community: "DayCycle.js"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/DayCyclejs
 ---
 
 # .dayFraction()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DayCycle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

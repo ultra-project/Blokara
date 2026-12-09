@@ -1,17 +1,21 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "constants.js"
-location: "L48"
+community: "enchantTable.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/enchantTablejs
 ---
 
 # seeded()
 
 ## Connections
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[coverTexture()]] - `calls` [EXTRACTED]
+- [[edgeTexture()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[pageTexture()]] - `calls` [EXTRACTED]
+- [[sigilTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

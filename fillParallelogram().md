@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[drawChestIcon()]] - `calls` [EXTRACTED]
+- [[drawWorkbenchIcon()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[rgbArr()]] - `calls` [EXTRACTED]
 

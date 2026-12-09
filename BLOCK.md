@@ -56,6 +56,7 @@ tags:
 - [[enchantTable.js]] - `imports` [EXTRACTED]
 - [[enchanting.js]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
+- [[etabli.test.js]] - `imports` [EXTRACTED]
 - [[farming.js]] - `imports` [EXTRACTED]
 - [[featuresvegetation.js]] - `imports` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]

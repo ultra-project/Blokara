@@ -15,7 +15,7 @@ tags:
 - [[consume()_1]] - `calls` [EXTRACTED]
 - [[fire.js]] - `contains` [EXTRACTED]
 - [[fireTick()]] - `calls` [EXTRACTED]
-- [[isWater()_1]] - `calls` [EXTRACTED]
+- [[isWater()_2]] - `calls` [EXTRACTED]
 - [[lavaTick()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/firejs

@@ -87,6 +87,7 @@ tags:
 - [[enchantTable.js]] - `imports_from` [EXTRACTED]
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
+- [[etabli.test.js]] - `imports_from` [EXTRACTED]
 - [[expandStates()]] - `contains` [EXTRACTED]
 - [[farming.js]] - `imports_from` [EXTRACTED]
 - [[featuresvegetation.js]] - `imports_from` [EXTRACTED]

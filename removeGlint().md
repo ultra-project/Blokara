@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "enchantFX.test.js"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/enchantFXtestjs
 ---
 
 # removeGlint()
@@ -15,4 +15,4 @@ tags:
 - [[enchantFX.test.js]] - `imports` [EXTRACTED]
 - [[enchantGlint.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs

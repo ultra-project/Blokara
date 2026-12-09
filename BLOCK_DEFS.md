@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # BLOCK_DEFS
@@ -47,6 +47,7 @@ tags:
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 - [[enchanting.js]] - `imports` [EXTRACTED]
+- [[etabli.test.js]] - `imports` [EXTRACTED]
 - [[farming.js]] - `imports` [EXTRACTED]
 - [[featuresvegetation.js]] - `imports` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
@@ -103,4 +104,4 @@ tags:
 - [[water.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

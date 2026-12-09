@@ -9,7 +9,7 @@ members: 8
 
 ## Members
 - [[dot-alloc()]] - code - src/entity/models.js
-- [[dot-constructor()_34]] - code - src/entity/models.js
+- [[dot-constructor()_32]] - code - src/entity/models.js
 - [[dot-set()_2]] - code - src/entity/models.js
 - [[dot-texture()]] - code - src/entity/models.js
 - [[Atlas]] - code - src/entity/models.js
@@ -26,8 +26,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
 - 1 edge to [[_COMMUNITY_mul]]
+- 1 edge to [[_COMMUNITY_buildModel]]
 
 ## Top bridge nodes
 - [[paintedBox()]] - degree 6, connects to 2 communities

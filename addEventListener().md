@@ -1,12 +1,12 @@
 ---
 source_file: "tests/hitbox.test.js"
 type: "code"
-community: "items.js"
+community: "Player.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/Playerjs
 ---
 
 # addEventListener()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[hitbox.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

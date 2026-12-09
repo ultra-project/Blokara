@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armor.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/Playerjs
 ---
 
 # armor.js
@@ -25,4 +25,4 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[reduceDamage()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

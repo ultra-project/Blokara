@@ -36,24 +36,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_blocks.js]]
+- 8 edges to [[_COMMUNITY_Player.js]]
+- 8 edges to [[_COMMUNITY_fonctionnels.test.js]]
 - 5 edges to [[_COMMUNITY_enchanting.js]]
+- 4 edges to [[_COMMUNITY_getItem]]
 - 4 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_isLiquid]]
-- 1 edge to [[_COMMUNITY_dot-damage]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_dot-damage]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_itemName]]
-- 1 edge to [[_COMMUNITY_dot-onRightPress]]
 - 1 edge to [[_COMMUNITY_maxStack]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_obtention.test.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_events.js]]
 
 ## Top bridge nodes
 - [[stations.js]] - degree 33, connects to 9 communities
-- [[maxDurability()]] - degree 15, connects to 9 communities
+- [[maxDurability()]] - degree 15, connects to 7 communities
 - [[anvilResult()]] - degree 9, connects to 2 communities
+- [[matches()]] - degree 7, connects to 2 communities
 - [[ANVIL_WEAR]] - degree 3, connects to 2 communities
-- [[matches()]] - degree 7, connects to 1 community

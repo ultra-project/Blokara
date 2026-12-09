@@ -20,5 +20,6 @@ tags:
 - [[fillFace()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[stylePixel()]] - `calls` [EXTRACTED]
+- [[workbenchPixel()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/items/iconsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "withState"
+community: "blocks.js"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # withState()
@@ -43,7 +43,9 @@ tags:
 - [[door()]] - `calls` [EXTRACTED]
 - [[doorTick()]] - `calls` [EXTRACTED]
 - [[drawBlockIcon()]] - `calls` [EXTRACTED]
+- [[drawWorkbenchIcon()]] - `calls` [EXTRACTED]
 - [[erable()]] - `calls` [EXTRACTED]
+- [[etabli.test.js]] - `imports` [EXTRACTED]
 - [[extend()]] - `calls` [EXTRACTED]
 - [[farm()]] - `calls` [EXTRACTED]
 - [[farming.js]] - `imports` [EXTRACTED]
@@ -69,8 +71,8 @@ tags:
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
-- [[num()]] - `calls` [EXTRACTED]
 - [[num()_1]] - `calls` [EXTRACTED]
+- [[num()]] - `calls` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[objets.js]] - `imports` [EXTRACTED]
 - [[pagoda()]] - `calls` [EXTRACTED]
@@ -90,8 +92,8 @@ tags:
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[slab()]] - `calls` [EXTRACTED]
-- [[stairs()]] - `calls` [EXTRACTED]
 - [[stairs()_1]] - `calls` [EXTRACTED]
+- [[stairs()]] - `calls` [EXTRACTED]
 - [[stateKeyOf()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[swapBase()]] - `calls` [EXTRACTED]
@@ -114,4 +116,4 @@ tags:
 - [[water.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

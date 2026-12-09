@@ -12,8 +12,8 @@ tags:
 # .bubble()
 
 ## Connections
-- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
-- [[dot-spawn()]] - `calls` [INFERRED]
+- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
 - [[dot-splash()_1]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_4]] - `calls` [EXTRACTED]

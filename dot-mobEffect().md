@@ -12,7 +12,7 @@ tags:
 # .mobEffect()
 
 ## Connections
-- [[dot-spawn()]] - `calls` [INFERRED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[hexRgb()]] - `calls` [EXTRACTED]
 - [[rnd()_4]] - `calls` [EXTRACTED]

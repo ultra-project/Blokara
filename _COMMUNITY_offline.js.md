@@ -9,9 +9,9 @@ members: 35
 
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()_1]] - code - src/audio/ambience.js
-- [[dot-constructor()_68]] - code - src/audio/ambience.js
-- [[dot-update()_16]] - code - src/audio/ambience.js
+- [[dot-build()]] - code - src/audio/ambience.js
+- [[dot-constructor()_77]] - code - src/audio/ambience.js
+- [[dot-update()_15]] - code - src/audio/ambience.js
 - [[ALIASES]] - code - src/audio/mobVoices.js
 - [[Ambience]] - code - src/audio/ambience.js
 - [[BIG_FIRE]] - code - src/audio/ambience.js
@@ -52,16 +52,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 69 edges to [[_COMMUNITY_synth.js]]
+- 70 edges to [[_COMMUNITY_synth.js]]
 - 14 edges to [[_COMMUNITY_audio.test.js]]
-- 8 edges to [[_COMMUNITY_portalOpening.js]]
+- 7 edges to [[_COMMUNITY_portalOpening.js]]
 - 7 edges to [[_COMMUNITY_music.js]]
-- 4 edges to [[_COMMUNITY_items.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_water.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
 - [[offline.js]] - degree 45, connects to 4 communities
+- [[mobVoices.js]] - degree 22, connects to 4 communities
 - [[ambience.js]] - degree 25, connects to 3 communities
-- [[mobVoices.js]] - degree 22, connects to 3 communities
-- [[voiceKeyFor()]] - degree 5, connects to 2 communities
+- [[voiceKeyFor()]] - degree 5, connects to 3 communities
 - [[shared()]] - degree 3, connects to 2 communities

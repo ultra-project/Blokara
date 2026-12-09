@@ -1,15 +1,15 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Hud.js
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 ## Members
 - [[dot-applySettings()]] - code - src/ui/Hud.js
-- [[dot-constructor()_70]] - code - src/ui/Hud.js
+- [[dot-constructor()_79]] - code - src/ui/Hud.js
 - [[dot-flashHurt()]] - code - src/ui/Hud.js
 - [[dot-renderHotbar()]] - code - src/ui/Hud.js
 - [[dot-scheduleOut()]] - code - src/ui/Hud.js
@@ -19,7 +19,7 @@ members: 34
 - [[dot-showPlace()]] - code - src/ui/Hud.js
 - [[dot-toast()]] - code - src/ui/Hud.js
 - [[dot-toggleDebug()]] - code - src/ui/Hud.js
-- [[dot-update()_17]] - code - src/ui/Hud.js
+- [[dot-update()_16]] - code - src/ui/Hud.js
 - [[dot-updateDebug()]] - code - src/ui/Hud.js
 - [[dot-updateElise()_1]] - code - src/ui/Hud.js
 - [[CARDINALS]] - code - src/ui/Hud.js
@@ -30,10 +30,9 @@ members: 34
 - [[MAX_AIR]] - code - src/player/Vitals.js
 - [[MAX_HEALTH]] - code - src/player/Vitals.js
 - [[MAX_HUNGER]] - code - src/player/Vitals.js
-- [[NIGHT]] - code - src/ui/SkyClock.js
+- [[NIGHT_1]] - code - src/ui/SkyClock.js
 - [[SkyClock.js]] - code - src/ui/SkyClock.js
 - [[TWILIGHT]] - code - src/ui/SkyClock.js
-- [[Vitals.js]] - code - src/player/Vitals.js
 - [[applySky()]] - code - src/ui/SkyClock.js
 - [[bar()]] - code - src/ui/Hud.js
 - [[headingOf()_1]] - code - src/ui/Hud.js
@@ -51,22 +50,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Menus.js]]
+- 9 edges to [[_COMMUNITY_Menus.js]]
 - 4 edges to [[_COMMUNITY_itemName]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_maxStack]]
-- 2 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_Vitals]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
 
 ## Top bridge nodes
 - [[Hud.js]] - degree 21, connects to 7 communities
-- [[Vitals.js]] - degree 12, connects to 5 communities
 - [[Hud]] - degree 17, connects to 2 communities
 - [[SkyClock.js]] - degree 11, connects to 1 community
-- [[dot-update()_17]] - degree 7, connects to 1 community
+- [[dot-update()_16]] - degree 7, connects to 1 community
+- [[skyState()]] - degree 7, connects to 1 community

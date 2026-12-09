@@ -12,7 +12,7 @@ tags:
 # .fireSpread()
 
 ## Connections
-- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
+- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
 - [[dot-spark()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_4]] - `calls` [EXTRACTED]

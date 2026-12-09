@@ -1,17 +1,17 @@
 ---
-source_file: "tests/water.test.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "blockIndex"
-location: "L15"
+community: "items/icons.js"
+location: "L1566"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/items/iconsjs
 ---
 
 # cache
 
 ## Connections
-- [[water.test.js]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

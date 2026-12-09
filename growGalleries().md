@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[corridor()]] - `calls` [EXTRACTED]
-- [[int()_1]] - `calls` [EXTRACTED]
+- [[int()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[planMine()]] - `calls` [EXTRACTED]
 - [[planShaft()]] - `calls` [EXTRACTED]

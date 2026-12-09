@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Mob"
-location: "L328"
+community: ".tick"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/tick
 ---
 
 # .seat()
 
 ## Connections
-- [[Mob]] - `method` [EXTRACTED]
-- [[saddleTop()]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/tick

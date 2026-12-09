@@ -1,0 +1,54 @@
+---
+type: community
+members: 24
+---
+
+# EnchantTables
+
+**Members:** 24 nodes
+
+## Members
+- [[dot-acquire()_1]] - code - src/render/enchantTable.js
+- [[dot-bookPoint()]] - code - src/render/enchantTable.js
+- [[dot-buildRig()]] - code - src/render/enchantTable.js
+- [[dot-constructor()_93]] - code - src/render/enchantTable.js
+- [[dot-dispose()_4]] - code - src/render/enchantTable.js
+- [[dot-emitAmbient()_1]] - code - src/render/enchantTable.js
+- [[dot-enchant()]] - code - src/render/enchantTable.js
+- [[dot-lightAt()_2]] - code - src/render/enchantTable.js
+- [[dot-note()]] - code - src/render/enchantTable.js
+- [[dot-release()_1]] - code - src/render/enchantTable.js
+- [[dot-runeTo()]] - code - src/render/enchantTable.js
+- [[dot-stepScan()]] - code - src/render/enchantTable.js
+- [[dot-syncRigs()]] - code - src/render/enchantTable.js
+- [[dot-update()_24]] - code - src/render/enchantTable.js
+- [[dot-updateBurst()]] - code - src/render/enchantTable.js
+- [[dot-updateRig()]] - code - src/render/enchantTable.js
+- [[dot-warmObjects()_2]] - code - src/render/enchantTable.js
+- [[EnchantTables]] - code - src/render/enchantTable.js
+- [[clamp01()_4]] - code - src/render/enchantTable.js
+- [[easeOut()]] - code - src/render/enchantTable.js
+- [[poseEnchantBook()]] - code - src/render/enchantTable.js
+- [[rnd()_5]] - code - src/render/enchantTable.js
+- [[rune()]] - code - src/render/particles.js
+- [[shelfPositions()]] - code - src/render/enchantTable.js
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/EnchantTables
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 9 edges to [[_COMMUNITY_enchantTable.js]]
+- 4 edges to [[_COMMUNITY_enchantFX.test.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_particles.js]]
+
+## Top bridge nodes
+- [[EnchantTables]] - degree 21, connects to 3 communities
+- [[rune()]] - degree 5, connects to 3 communities
+- [[poseEnchantBook()]] - degree 3, connects to 2 communities
+- [[dot-buildRig()]] - degree 5, connects to 1 community
+- [[clamp01()_4]] - degree 3, connects to 1 community

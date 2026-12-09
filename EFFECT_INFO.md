@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "main.js"
+community: "survie.test.js"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/survietestjs
 ---
 
 # EFFECT_INFO
@@ -17,4 +17,4 @@ tags:
 - [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

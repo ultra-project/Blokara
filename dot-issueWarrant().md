@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-interact()]] - `calls` [EXTRACTED]
-- [[dot-ready()_1]] - `calls` [INFERRED]
+- [[dot-ready()]] - `calls` [INFERRED]
 - [[dot-trySpawn()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[findGround()]] - `calls` [EXTRACTED]

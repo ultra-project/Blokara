@@ -1,8 +1,8 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/creatures-lot6.test.js"
 type: "code"
 community: "getItem"
-location: "L36"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,8 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[Inventory]] - `calls` [EXTRACTED]
-- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[creatures-lot6.test.js]] - `contains` [EXTRACTED]
 - [[getItem()_1]] - `calls` [EXTRACTED]
-- [[makeWorld()_13]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem
