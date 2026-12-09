@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "WeaponFX"
-location: "L165"
+community: "ParticleSystem"
+location: "L2135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

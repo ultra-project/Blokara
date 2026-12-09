@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/surroundings.js"
 type: "code"
-community: "audio.test.js"
+community: "surroundings.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/surroundingsjs
 ---
 
 # FACING_INDEX
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[surroundings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

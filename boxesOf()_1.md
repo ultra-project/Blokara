@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L134"
+community: "blocks-behaviors.js"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/blocks-behaviorsjs
 ---
 
 # boxesOf()
 
 ## Connections
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
-- [[stationAnimations.js]] - `contains` [EXTRACTED]
-- [[stationFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

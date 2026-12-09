@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "events.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/BLOCK_DEFS
 ---
 
 # events.js
@@ -81,6 +81,8 @@ tags:
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.js]] - `imports_from` [EXTRACTED]
+- [[passage.js]] - `imports_from` [EXTRACTED]
+- [[passage.test.js]] - `imports_from` [EXTRACTED]
 - [[postes.test.js]] - `imports_from` [EXTRACTED]
 - [[profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[rampes.test.js]] - `dynamic_import` [EXTRACTED]
@@ -102,4 +104,4 @@ tags:
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

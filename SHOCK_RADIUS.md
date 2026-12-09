@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: "enchantLevel"
+community: "getItem"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantLevel
+  - community/getItem
 ---
 
 # SHOCK_RADIUS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[masse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantLevel
+#graphify/code #graphify/EXTRACTED #community/getItem

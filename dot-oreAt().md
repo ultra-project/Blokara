@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "EliseGenerator"
-location: "L296"
+community: "hash2D"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/hash2D
 ---
 
 # .oreAt()
@@ -16,4 +16,4 @@ tags:
 - [[EliseGenerator]] - `method` [EXTRACTED]
 - [[hash3()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/hash2D

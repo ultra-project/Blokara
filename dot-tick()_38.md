@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L125"
+community: "ai-merveilles.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/ai-merveillesjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_3]] - `calls` [EXTRACTED]
-- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-roam()]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "tests/weaponAnim.test.js"
 type: "code"
-community: "constants.js"
-location: "L169"
+community: "PlayerView.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/PlayerViewjs
 ---
 
 # KINDS
 
 ## Connections
-- [[structuresindex.js]] - `contains` [EXTRACTED]
+- [[weaponAnim.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

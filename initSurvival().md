@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/survival.js"
 type: "code"
-community: "getItem"
+community: "initSurvival"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/initSurvival
 ---
 
 # initSurvival()
@@ -25,4 +25,4 @@ tags:
 - [[setSimulationContext()]] - `calls` [EXTRACTED]
 - [[survival.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/initSurvival

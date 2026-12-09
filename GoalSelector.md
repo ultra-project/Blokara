@@ -12,11 +12,11 @@ tags:
 # GoalSelector
 
 ## Connections
-- [[dot-active()_5]] - `method` [EXTRACTED]
-- [[dot-constructor()_87]] - `calls` [EXTRACTED]
-- [[dot-constructor()_75]] - `method` [EXTRACTED]
+- [[dot-active()]] - `method` [EXTRACTED]
+- [[dot-constructor()_131]] - `calls` [EXTRACTED]
+- [[dot-constructor()_8]] - `method` [EXTRACTED]
 - [[dot-stopAll()]] - `method` [EXTRACTED]
-- [[dot-tick()_7]] - `method` [EXTRACTED]
+- [[dot-tick()_48]] - `method` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 

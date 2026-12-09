@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L1378"
+community: "buildChunkMesh"
+location: "L1390"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/buildChunkMesh
 ---
 
 # toTyped()
@@ -15,4 +15,4 @@ tags:
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

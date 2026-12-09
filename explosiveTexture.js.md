@@ -17,7 +17,7 @@ tags:
 - [[EXPLOSIVE_GLSL]] - `contains` [EXTRACTED]
 - [[FILM]] - `contains` [EXTRACTED]
 - [[IRON_1]] - `contains` [EXTRACTED]
-- [[OAK_1]] - `contains` [EXTRACTED]
+- [[OAK]] - `contains` [EXTRACTED]
 - [[PINE]] - `contains` [EXTRACTED]
 - [[TerrainMaterial.js]] - `imports_from` [EXTRACTED]
 - [[YEL]] - `contains` [EXTRACTED]
@@ -26,6 +26,6 @@ tags:
 - [[fract()]] - `contains` [EXTRACTED]
 - [[hash2()]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
-- [[mul()]] - `contains` [EXTRACTED]
+- [[mul()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosiveTexturejs

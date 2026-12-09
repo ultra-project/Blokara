@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "Mob.js"
-location: "L96"
+community: "bannerPatterns.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/bannerPatternsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[GustGoal]] - `method` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

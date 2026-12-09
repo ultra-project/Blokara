@@ -1,24 +1,24 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "filter"
+community: "noise"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/filter
+  - community/noise
 ---
 
 # creepStepsSound()
 
 ## Connections
-- [[dot-update()_43]] - `indirect_call` [INFERRED]
+- [[dot-update()_37]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `contains` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `imports` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/filter
+#graphify/code #graphify/EXTRACTED #community/noise

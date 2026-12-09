@@ -1,17 +1,18 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/render/passageFX.js"
 type: "code"
-community: "items/icons.js"
-location: "L255"
+community: "trialFX.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/trialFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+- [[orbGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/trialFXjs

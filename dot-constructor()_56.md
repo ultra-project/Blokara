@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "LucineGoal"
-location: "L24"
+community: "WeaponFX"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/WeaponFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[WeaponFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

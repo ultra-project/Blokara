@@ -1,21 +1,21 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "blockReader.js"
-location: "L108"
+community: "Mob"
+location: "L942"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/blockReaderjs
+  - graphify/EXTRACTED
+  - community/Mob
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-dispenseArrow()]] - `calls` [INFERRED]
-- [[dot-shootArrow()]] - `calls` [INFERRED]
-- [[dot-shootPlayerArrow()]] - `calls` [INFERRED]
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-modelKey()]] - `calls` [EXTRACTED]
+- [[dot-render()_7]] - `calls` [EXTRACTED]
+- [[dot-spawnMob()]] - `calls` [INFERRED]
+- [[Mob]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/Mob

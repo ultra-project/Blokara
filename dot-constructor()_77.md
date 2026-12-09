@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "Mob.js"
-location: "L119"
+community: "ParticlePool"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/ParticlePool
 ---
 
 # .constructor()
 
 ## Connections
-- [[LaserGoal]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vehicules.js"
 type: "code"
-community: "events.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/BLOCK_DEFS
 ---
 
 # vehicules.js
@@ -15,9 +15,9 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[headingOf()]] - `contains` [EXTRACTED]
+- [[headingOf()_1]] - `contains` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[lookedAtLiquid()]] - `imports` [EXTRACTED]
 - [[registerItemUse()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

@@ -1,19 +1,24 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "discFX.js"
-location: "L22"
+community: "treeFall.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/treeFalljs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-confetti()_1]] - `calls` [EXTRACTED]
-- [[dot-glyph()]] - `calls` [EXTRACTED]
-- [[discFX.js]] - `contains` [EXTRACTED]
+- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-onFell()]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

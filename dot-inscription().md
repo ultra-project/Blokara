@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "EliseGenerator"
-location: "L638"
+community: "hash2D"
+location: "L689"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/hash2D
 ---
 
 # .inscription()
@@ -17,4 +17,4 @@ tags:
 - [[textPixel()]] - `calls` [EXTRACTED]
 - [[textWidth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/hash2D

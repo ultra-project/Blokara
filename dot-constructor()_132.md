@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "ai.js"
-location: "L306"
+community: "dynamite.test.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

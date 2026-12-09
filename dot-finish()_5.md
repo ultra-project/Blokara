@@ -1,21 +1,19 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L397"
+community: "introWater.js"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/introWaterjs
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-clear()_9]] - `calls` [EXTRACTED]
-- [[dot-dispose()_8]] - `calls` [EXTRACTED]
-- [[dot-start()_20]] - `calls` [EXTRACTED]
-- [[dot-step()_5]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-constructor()_110]] - `calls` [EXTRACTED]
+- [[dot-frame()_1]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "enchantLevel"
+community: "Player"
 location: "L774"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantLevel
+  - community/Player
 ---
 
 # .onLeftPress()
@@ -17,4 +17,4 @@ tags:
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantLevel
+#graphify/code #graphify/EXTRACTED #community/Player

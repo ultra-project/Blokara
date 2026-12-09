@@ -12,7 +12,7 @@ tags:
 # screamerAllowed()
 
 ## Connections
-- [[dot-update()_43]] - `calls` [EXTRACTED]
+- [[dot-update()_37]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `contains` [EXTRACTED]
 - [[frissons.test.js]] - `imports` [EXTRACTED]
 

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/blocks.test.js"
+source_file: "tests/balise.test.js"
 type: "code"
-community: "blocks.js"
-location: "L15"
+community: "BLOCK"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # makeWorld()
 
 ## Connections
-- [[blocks.test.js]] - `contains` [EXTRACTED]
+- [[balise.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

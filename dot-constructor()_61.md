@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "blockReader.js"
-location: "L32"
+community: "initSurvival"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/initSurvival
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/initSurvival

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "bardes.js"
+community: ".hurt"
 location: "L716"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bardesjs
+  - community/hurt
 ---
 
 # .fireballHitMob()
@@ -15,4 +15,4 @@ tags:
 - [[dot-hurt()]] - `calls` [INFERRED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bardesjs
+#graphify/code #graphify/EXTRACTED #community/hurt

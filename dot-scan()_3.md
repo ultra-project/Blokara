@@ -1,20 +1,22 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "PrimedDynamite.js"
-location: "L42"
+community: "mannequins.js"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrimedDynamitejs
+  - community/mannequinsjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-collides()_1]] - `calls` [EXTRACTED]
-- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
-- [[collisionBoxes()]] - `calls` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-dispose()_7]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_30]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[isMannequin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

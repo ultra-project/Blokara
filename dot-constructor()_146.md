@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "EnchantTables"
-location: "L320"
+community: "Vitals"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/Vitals
 ---
 
 # .constructor()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/Vitals

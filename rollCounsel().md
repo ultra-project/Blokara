@@ -2,7 +2,7 @@
 source_file: "src/entity/loot.js"
 type: "code"
 community: "three"
-location: "L178"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED

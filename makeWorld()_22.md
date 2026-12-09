@@ -1,23 +1,17 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/mannequin.test.js"
 type: "code"
-community: "blockIndex"
-location: "L24"
+community: "BLOCK_DEFS"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/BLOCK_DEFS
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[mannequin.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

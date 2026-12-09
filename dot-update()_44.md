@@ -1,21 +1,19 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "TrialFX"
-location: "L443"
+community: "Simulation"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/Simulation
 ---
 
 # .update()
 
 ## Connections
-- [[dot-ambient()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[dot-stepComet()]] - `calls` [EXTRACTED]
-- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-tick()_47]] - `calls` [EXTRACTED]
+- [[dot-update()_43]] - `calls` [INFERRED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/Simulation

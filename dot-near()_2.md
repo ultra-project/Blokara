@@ -17,8 +17,8 @@ tags:
 - [[dot-cauldronFx()]] - `calls` [EXTRACTED]
 - [[dot-emptied()]] - `calls` [EXTRACTED]
 - [[dot-lecternFx()]] - `calls` [EXTRACTED]
-- [[dot-play()_3]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[dot-toss()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 

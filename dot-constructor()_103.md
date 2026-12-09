@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L30"
+community: "discFX.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/discFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[BeatDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

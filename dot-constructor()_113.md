@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "Simulation"
-location: "L118"
+community: "rand"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/rand
 ---
 
 # .constructor()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-build()_9]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/rand

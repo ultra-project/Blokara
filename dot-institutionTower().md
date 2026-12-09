@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "EliseGenerator"
-location: "L609"
+community: "hash2D"
+location: "L660"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/hash2D
 ---
 
 # .institutionTower()
@@ -18,4 +18,4 @@ tags:
 - [[textPixel()]] - `calls` [EXTRACTED]
 - [[textWidth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/hash2D

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "behaviors.js"
+community: "mannequins.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/mannequinsjs
 ---
 
 # POSES
@@ -16,4 +16,4 @@ tags:
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[mannequins.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

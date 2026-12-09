@@ -1,20 +1,22 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "minimap.test.js"
-location: "L171"
+community: "balise.js"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/balisejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-prune()]] - `calls` [EXTRACTED]
-- [[dot-startYFor()]] - `calls` [EXTRACTED]
-- [[dot-tile()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[dot-updateShards()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[litBeacons()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

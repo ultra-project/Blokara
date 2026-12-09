@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-render()_7]] - `calls` [EXTRACTED]
 - [[dot-update()_36]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]

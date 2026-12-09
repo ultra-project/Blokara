@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "ParticlePool"
-location: "L216"
+community: "crafting.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticlePool
+  - community/craftingjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticlePool
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -12,8 +12,8 @@ tags:
 # LurkGoal
 
 ## Connections
-- [[dot-constructor()_79]] - `method` [EXTRACTED]
-- [[dot-tick()_27]] - `method` [EXTRACTED]
+- [[dot-constructor()_14]] - `method` [EXTRACTED]
+- [[dot-tick()_12]] - `method` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[SwimGoal]] - `inherits` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "commands.js"
+community: "items.js"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/itemsjs
 ---
 
 # runCommand()
@@ -22,4 +22,4 @@ tags:
 - [[pyramides.test.js]] - `imports` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

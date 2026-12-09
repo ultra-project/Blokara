@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blocs.test.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # blocs.test.js
@@ -41,7 +41,7 @@ tags:
 - [[fem()]] - `contains` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[flatWorld()]] - `contains` [EXTRACTED]
-- [[g()_1]] - `contains` [EXTRACTED]
+- [[g()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[getItem()_1]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

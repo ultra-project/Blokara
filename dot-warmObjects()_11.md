@@ -1,0 +1,17 @@
+---
+source_file: "src/render/Weather.js"
+type: "code"
+community: "Weather"
+location: "L387"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Weather
+---
+
+# .warmObjects()
+
+## Connections
+- [[Weather]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Weather

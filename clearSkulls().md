@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "three"
+community: "BLOCK_DEFS"
 location: "L309"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/BLOCK_DEFS
 ---
 
 # clearSkulls()
@@ -17,4 +17,4 @@ tags:
 - [[makeManager()_11]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

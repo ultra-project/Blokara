@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "minimap.test.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/minimaptestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[dot-applySize()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

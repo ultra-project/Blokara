@@ -21,6 +21,7 @@ tags:
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
 - [[mannequin.js]] - `imports` [EXTRACTED]
 - [[mobilier.js]] - `imports` [EXTRACTED]
+- [[passage.js]] - `imports` [EXTRACTED]
 - [[portal.js]] - `imports` [EXTRACTED]
 - [[rampes.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]

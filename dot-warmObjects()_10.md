@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "Weather"
-location: "L387"
+community: "stationAnimations.js"
+location: "L1443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/stationAnimationsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[haloMaterial()_1]] - `calls` [EXTRACTED]
+- [[hotMaterial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

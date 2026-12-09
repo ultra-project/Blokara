@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "Weather.js"
-location: "L78"
+community: "Keybinds"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/Keybinds
 ---
 
 # .set()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

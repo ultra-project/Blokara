@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "getItem"
-location: "L112"
+community: "crafting.js"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/craftingjs
 ---
 
 # smeltResult()
@@ -29,9 +29,10 @@ tags:
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
 - [[objets.test.js]] - `imports` [EXTRACTED]
+- [[passage.test.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[tickFurnace()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "events.js"
+community: "faune.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/faunejs
 ---
 
 # faune.js
@@ -33,4 +33,4 @@ tags:
 - [[tickFaune()]] - `indirect_call` [INFERRED]
 - [[tickPuffer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/faunejs

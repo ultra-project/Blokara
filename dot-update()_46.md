@@ -1,20 +1,22 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "particles.js"
-location: "L63"
+community: "PoleSlideFX"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/PoleSlideFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[dot-refresh()]] - `calls` [EXTRACTED]
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-move()_1]] - `calls` [EXTRACTED]
+- [[dot-sliding()]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
+- [[heatColor()_1]] - `calls` [EXTRACTED]
+- [[lerp()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

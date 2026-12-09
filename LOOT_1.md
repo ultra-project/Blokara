@@ -26,5 +26,6 @@ tags:
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
+- [[passage.test.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/three

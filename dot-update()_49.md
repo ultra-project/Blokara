@@ -1,23 +1,22 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L112"
+community: "attelage.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/attelagejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-monsterNear()]] - `calls` [EXTRACTED]
-- [[dot-say()]] - `calls` [EXTRACTED]
-- [[dot-wake()]] - `calls` [EXTRACTED]
-- [[SleepController]] - `method` [EXTRACTED]
-- [[canSleepAt()]] - `calls` [EXTRACTED]
-- [[dayTicks()]] - `calls` [EXTRACTED]
-- [[nextMorning()]] - `calls` [EXTRACTED]
+- [[dot-put()]] - `calls` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[collarPoint()]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
+- [[holderPoint()]] - `calls` [EXTRACTED]
+- [[ropePoints()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

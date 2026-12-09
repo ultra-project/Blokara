@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cartes-exploration.test.js"
 type: "code"
-community: "constants.js"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/itemsjs
 ---
 
 # cartes-exploration.test.js
@@ -20,13 +20,13 @@ tags:
 - [[constants.js]] - `dynamic_import` [EXTRACTED]
 - [[events.js]] - `dynamic_import` [EXTRACTED]
 - [[find()]] - `contains` [EXTRACTED]
-- [[g_4]] - `contains` [EXTRACTED]
+- [[g_2]] - `contains` [EXTRACTED]
 - [[itemUse.js]] - `dynamic_import` [EXTRACTED]
 - [[items.js]] - `dynamic_import` [EXTRACTED]
-- [[player()_1]] - `contains` [EXTRACTED]
+- [[player()]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 - [[tresor.js]] - `dynamic_import` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

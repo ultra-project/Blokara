@@ -1,31 +1,23 @@
 ---
-source_file: "src/gameplay/blocks-behaviors.js"
+source_file: "src/gameplay/passage.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L55"
+community: "passage.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/passagejs
 ---
 
 # def()
 
 ## Connections
-- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
-- [[boxesOf()]] - `calls` [EXTRACTED]
-- [[canSurvive()]] - `calls` [EXTRACTED]
-- [[chestBox()]] - `calls` [EXTRACTED]
-- [[connectedState()]] - `calls` [EXTRACTED]
-- [[freeAt()]] - `calls` [EXTRACTED]
-- [[onBroken()]] - `calls` [EXTRACTED]
-- [[partnerOf()]] - `calls` [EXTRACTED]
-- [[railShape()]] - `calls` [EXTRACTED]
-- [[removeBlock()]] - `calls` [EXTRACTED]
-- [[settleAround()]] - `calls` [EXTRACTED]
-- [[sturdy()]] - `calls` [EXTRACTED]
-- [[toggle()]] - `calls` [EXTRACTED]
-- [[topSupport()]] - `calls` [EXTRACTED]
-- [[updateConnectionsAround()]] - `calls` [EXTRACTED]
+- [[ground()]] - `calls` [EXTRACTED]
+- [[growLyrette()]] - `calls` [EXTRACTED]
+- [[isLyrette()]] - `calls` [EXTRACTED]
+- [[isStem()]] - `calls` [EXTRACTED]
+- [[passage.js]] - `contains` [EXTRACTED]
+- [[solidAt()_2]] - `calls` [EXTRACTED]
+- [[tickCrystals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/passagejs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".aabb"
+community: "Player"
 location: "L619"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aabb
+  - community/Player
 ---
 
 # .aabb()
@@ -18,4 +18,4 @@ tags:
 - [[dot-sweep()_1]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aabb
+#graphify/code #graphify/EXTRACTED #community/Player

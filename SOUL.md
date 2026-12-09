@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/merveilles.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "merveilles.js"
-location: "L36"
+community: "blocks-behaviors.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/blocks-behaviorsjs
 ---
 
 # SOUL
 
 ## Connections
-- [[merveilles.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

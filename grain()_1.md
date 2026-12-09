@@ -1,20 +1,22 @@
 ---
-source_file: "src/items/flowerSprites.js"
+source_file: "src/audio/synth.js"
 type: "code"
-community: "flowerSprites.js"
-location: "L14"
+community: "synth.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/flowerSpritesjs
+  - community/synthjs
 ---
 
 # grain()
 
 ## Connections
-- [[dome()]] - `calls` [EXTRACTED]
-- [[drawFlowerSprite()]] - `calls` [EXTRACTED]
-- [[flowerSprites.js]] - `contains` [EXTRACTED]
-- [[petal()]] - `calls` [EXTRACTED]
+- [[blockSound()]] - `calls` [EXTRACTED]
+- [[envAD()]] - `calls` [EXTRACTED]
+- [[noise()]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
+- [[sweepOsc()]] - `calls` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs
+#graphify/code #graphify/EXTRACTED #community/synthjs

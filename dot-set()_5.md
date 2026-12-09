@@ -1,19 +1,19 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "getItem"
+community: "Player"
 location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/getItem
+  - community/Player
 ---
 
 # .set()
 
 ## Connections
 - [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-damage()_2]] - `calls` [INFERRED]
+- [[dot-damage()]] - `calls` [INFERRED]
 - [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
 - [[dot-pickBlock()]] - `calls` [INFERRED]
 - [[dot-updateActions()]] - `calls` [INFERRED]
@@ -21,6 +21,6 @@ tags:
 - [[dot-useDurability()]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 - [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()_3]] - `calls` [INFERRED]
+- [[fakePlayer()_4]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/getItem
+#graphify/code #graphify/INFERRED #community/Player

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-die()]] - `calls` [EXTRACTED]
-- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 

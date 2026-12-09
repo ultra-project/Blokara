@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: ".render"
+community: "Mob.js"
 location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/render
+  - community/Mobjs
 ---
 
 # disposeGear()
@@ -16,4 +16,4 @@ tags:
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[harness.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/render
+#graphify/code #graphify/EXTRACTED #community/Mobjs

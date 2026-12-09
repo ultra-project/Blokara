@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/pools.js"
 type: "code"
-community: "audio.test.js"
+community: "VoicePool"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/VoicePool
 ---
 
 # pools.js
@@ -17,4 +17,4 @@ tags:
 - [[VoicePool]] - `contains` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/VoicePool

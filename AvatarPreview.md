@@ -12,7 +12,7 @@ tags:
 # AvatarPreview
 
 ## Connections
-- [[dot-constructor()_103]] - `method` [EXTRACTED]
+- [[dot-constructor()_105]] - `method` [EXTRACTED]
 - [[dot-ensureRenderer()]] - `method` [EXTRACTED]
 - [[dot-prepare()]] - `method` [EXTRACTED]
 - [[dot-update()_36]] - `method` [EXTRACTED]

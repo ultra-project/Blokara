@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[mix()_2]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockTexturesjs

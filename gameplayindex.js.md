@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/index.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # gameplay/index.js
@@ -65,6 +65,8 @@ tags:
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.js]] - `imports_from` [EXTRACTED]
 - [[objets.test.js]] - `imports_from` [EXTRACTED]
+- [[passage.js]] - `imports_from` [EXTRACTED]
+- [[passage.test.js]] - `imports_from` [EXTRACTED]
 - [[portal.js]] - `imports_from` [EXTRACTED]
 - [[postes.test.js]] - `imports_from` [EXTRACTED]
 - [[profondeurs.js]] - `imports_from` [EXTRACTED]
@@ -87,4 +89,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "getItem"
-location: "L112"
+community: "initSurvival"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/initSurvival
 ---
 
 # .remove()
 
 ## Connections
-- [[dot-ensure()]] - `calls` [EXTRACTED]
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-clear()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/initSurvival

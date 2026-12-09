@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-batch()]] - `calls` [EXTRACTED]
-- [[dot-burst()_1]] - `calls` [EXTRACTED]
+- [[dot-burst()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[rnd()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/treeFalljs

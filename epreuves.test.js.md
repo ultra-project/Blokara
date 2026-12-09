@@ -1,12 +1,12 @@
 ---
 source_file: "tests/epreuves.test.js"
 type: "code"
-community: "withState"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/itemsjs
 ---
 
 # epreuves.test.js
@@ -20,7 +20,7 @@ tags:
 - [[CONTAINER_TYPES]] - `imports` [EXTRACTED]
 - [[EXPLORE_NAMES]] - `imports` [EXTRACTED]
 - [[JOB_TRADES]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_2]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[SPAWNER]] - `imports` [EXTRACTED]
 - [[TRIAL]] - `imports` [EXTRACTED]
 - [[TRIAL_REGION]] - `imports` [EXTRACTED]
@@ -31,8 +31,8 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[fakeEntities()_1]] - `contains` [EXTRACTED]
-- [[fakePlayer()_4]] - `contains` [EXTRACTED]
-- [[fakeWorld()_5]] - `contains` [EXTRACTED]
+- [[fakePlayer()_2]] - `contains` [EXTRACTED]
+- [[fakeWorld()_2]] - `contains` [EXTRACTED]
 - [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[getItem()_1]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[vaultLoot()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/itemsjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "PrimedDynamite.js"
-location: "L65"
+community: "frissons.js"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrimedDynamitejs
+  - community/frissonsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

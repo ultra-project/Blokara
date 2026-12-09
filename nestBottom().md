@@ -15,6 +15,6 @@ tags:
 - [[bee()]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
 - [[comb()]] - `calls` [EXTRACTED]
-- [[hex()_2]] - `calls` [EXTRACTED]
+- [[hex()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockTexturesjs

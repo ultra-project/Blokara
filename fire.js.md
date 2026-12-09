@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "fire.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/firejs
 ---
 
 # fire.js
@@ -21,7 +21,7 @@ tags:
 - [[FIRE_MAX_AGE]] - `contains` [EXTRACTED]
 - [[FIRE_TICK]] - `contains` [EXTRACTED]
 - [[N6_2]] - `contains` [EXTRACTED]
-- [[OPPOSITE]] - `imports` [EXTRACTED]
+- [[OPPOSITE_1]] - `imports` [EXTRACTED]
 - [[agesOf()]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[canSurvive()]] - `imports` [EXTRACTED]
 - [[catchAt()]] - `contains` [EXTRACTED]
 - [[chainFuse()]] - `imports` [EXTRACTED]
-- [[consume()_3]] - `contains` [EXTRACTED]
+- [[consume()_2]] - `contains` [EXTRACTED]
 - [[def()_6]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
@@ -47,7 +47,7 @@ tags:
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[neighbourCatch()]] - `imports` [EXTRACTED]
-- [[posKey()_2]] - `contains` [EXTRACTED]
+- [[posKey()_3]] - `contains` [EXTRACTED]
 - [[putOut()]] - `contains` [EXTRACTED]
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[weather.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/firejs

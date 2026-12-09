@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "events.js"
+community: "attelage.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/attelagejs
 ---
 
 # ENTITY_TICKERS
@@ -23,4 +23,4 @@ tags:
 - [[profondeurs.js]] - `imports` [EXTRACTED]
 - [[trident.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

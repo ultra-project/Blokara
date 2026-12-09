@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/pools.js"
 type: "code"
-community: "audio.test.js"
+community: "VoicePool"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/VoicePool
 ---
 
 # .allow()
 
 ## Connections
-- [[dot-play()]] - `calls` [INFERRED]
+- [[dot-play()_1]] - `calls` [INFERRED]
 - [[RateLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/VoicePool

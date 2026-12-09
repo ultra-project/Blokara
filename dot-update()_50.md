@@ -1,23 +1,22 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "World"
-location: "L264"
+community: "EntityManager"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/EntityManager
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_41]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_54]] - `calls` [EXTRACTED]
+- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/EntityManager

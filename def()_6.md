@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "fire.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/firejs
 ---
 
 # def()
@@ -17,4 +17,4 @@ tags:
 - [[isWater()_2]] - `calls` [EXTRACTED]
 - [[lavaTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/firejs

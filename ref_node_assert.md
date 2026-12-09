@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "blocks.js"
+community: "BLOCK"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # ref_node_assert
@@ -67,6 +67,7 @@ tags:
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
+- [[passage.test.js]] - `imports_from` [EXTRACTED]
 - [[player.test.js]] - `imports_from` [EXTRACTED]
 - [[portal.test.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
@@ -92,4 +93,4 @@ tags:
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/blocksjs
+#graphify/concept #graphify/EXTRACTED #community/BLOCK

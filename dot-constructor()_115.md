@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L1005"
+community: "t"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[BossGoal]] - `method` [EXTRACTED]
+- [[dot-close()_10]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/t

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # voltite-machines.test.js
@@ -33,7 +33,7 @@ tags:
 - [[comparatorOutput()]] - `imports` [EXTRACTED]
 - [[computeChunkLight()]] - `imports` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
-- [[count()]] - `contains` [EXTRACTED]
+- [[count()_1]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[dispense()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[key()_1]] - `contains` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_21]] - `contains` [EXTRACTED]
+- [[makeWorld()_19]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
 - [[place()_1]] - `contains` [EXTRACTED]
@@ -69,4 +69,4 @@ tags:
 - [[weightedPower()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

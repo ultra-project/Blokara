@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "PrimedDynamite.js"
-location: "L1948"
+community: "PoleSlideFX"
+location: "L429"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrimedDynamitejs
+  - community/PoleSlideFX
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-detach()_3]] - `calls` [INFERRED]
-- [[dot-detach()_4]] - `calls` [INFERRED]
-- [[dot-restore()_5]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-dispose()_11]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

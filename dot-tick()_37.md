@@ -1,21 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Simulation"
-location: "L280"
+community: "TemptGoal"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/TemptGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-run()_1]] - `calls` [EXTRACTED]
-- [[dot-runRandom()]] - `calls` [EXTRACTED]
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-update()_41]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[TemptGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/TemptGoal

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L176"
+community: "BlockAnimations"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/BlockAnimations
 ---
 
 # .count()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

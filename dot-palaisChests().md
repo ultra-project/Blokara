@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "EliseGenerator"
-location: "L236"
+community: "hash2D"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/hash2D
 ---
 
 # .palaisChests()
 
 ## Connections
-- [[dot-chestsInChunk()_2]] - `calls` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
 - [[dot-plotOf()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/hash2D

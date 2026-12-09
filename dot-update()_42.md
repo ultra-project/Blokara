@@ -1,28 +1,23 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "PlayerView"
-location: "L324"
+community: "survie.test.js"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/survietestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
-- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
-- [[dot-updateHand()]] - `calls` [EXTRACTED]
-- [[dot-updateModel()]] - `calls` [EXTRACTED]
-- [[dot-updatePose()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
-- [[ease()_1]] - `calls` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
-- [[impactTime()]] - `calls` [EXTRACTED]
-- [[isEnchanted()]] - `calls` [EXTRACTED]
+- [[dot-monsterNear()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[dot-wake()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[canSleepAt()]] - `calls` [EXTRACTED]
+- [[dayTicks()]] - `calls` [EXTRACTED]
+- [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/survietestjs

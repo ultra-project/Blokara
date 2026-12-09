@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L14"
+community: "discFX.js"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/discFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[shadedCube()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

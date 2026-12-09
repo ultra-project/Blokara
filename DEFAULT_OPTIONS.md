@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Options.js"
+community: "Keybinds"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/Keybinds
 ---
 
 # DEFAULT_OPTIONS
@@ -15,4 +15,4 @@ tags:
 - [[Options.js]] - `contains` [EXTRACTED]
 - [[frissons.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

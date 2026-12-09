@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "ignite"
+community: "voltite.js"
 location: "L564"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ignite
+  - community/voltitejs
 ---
 
 # detonate()
@@ -16,4 +16,4 @@ tags:
 - [[explosiveTick()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ignite
+#graphify/code #graphify/EXTRACTED #community/voltitejs

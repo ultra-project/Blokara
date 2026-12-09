@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "WeatherState"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/WeatherState
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/WeatherState

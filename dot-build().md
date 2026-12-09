@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "offline.js"
-location: "L160"
+community: "WeatherState"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/WeatherState
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_3]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[noiseBuffer()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

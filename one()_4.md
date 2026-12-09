@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/vegetation.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L10"
+community: "fonctionnels.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/fonctionnelsjs
 ---
 
 # one()
 
 ## Connections
-- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

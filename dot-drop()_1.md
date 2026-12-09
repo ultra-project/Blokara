@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: ".scan"
-location: "L178"
+community: "LucineGoal"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scan
+  - community/LucineGoal
 ---
 
 # .drop()
 
 ## Connections
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-stop()_20]] - `calls` [EXTRACTED]
+- [[dot-tick()_32]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scan
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

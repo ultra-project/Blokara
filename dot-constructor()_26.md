@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L96"
+community: "Mob.js"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[SitGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

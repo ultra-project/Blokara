@@ -12,8 +12,8 @@ tags:
 # .onResult()
 
 ## Connections
-- [[dot-constructor()_32]] - `calls` [EXTRACTED]
-- [[dot-pump()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_66]] - `calls` [EXTRACTED]
+- [[dot-pump()]] - `calls` [EXTRACTED]
 - [[WorkerPool]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WorkerPool

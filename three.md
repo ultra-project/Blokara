@@ -71,6 +71,7 @@ tags:
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[package.json]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
+- [[passageFX.js]] - `imports_from` [EXTRACTED]
 - [[player.test.js]] - `imports_from` [EXTRACTED]
 - [[poleSlideFX.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]

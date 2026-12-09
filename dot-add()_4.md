@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-beep()_1]] - `calls` [EXTRACTED]
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosionFXjs

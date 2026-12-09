@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "ai.js"
-location: "L192"
+community: "discFX.js"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/discFXjs
 ---
 
 # .stop()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

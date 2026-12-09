@@ -31,6 +31,7 @@ tags:
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
+- [[passage.test.js]] - `imports_from` [EXTRACTED]
 - [[rollBarter()]] - `contains` [EXTRACTED]
 - [[rollCounsel()]] - `contains` [EXTRACTED]
 - [[rollLoot()]] - `contains` [EXTRACTED]

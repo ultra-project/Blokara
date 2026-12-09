@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "mesher.js"
-location: "L123"
+community: "citadelle.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/citadellejs
 ---
 
 # DIRS
 
 ## Connections
-- [[blocks-behaviors.js]] - `imports` [EXTRACTED]
-- [[mesher.js]] - `contains` [EXTRACTED]
+- [[citadelle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite.test.js"
 type: "code"
-community: "light.test.js"
+community: "World"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lighttestjs
+  - community/World
 ---
 
 # place()
@@ -15,4 +15,4 @@ tags:
 - [[dot-setBlock()]] - `calls` [INFERRED]
 - [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lighttestjs
+#graphify/code #graphify/EXTRACTED #community/World

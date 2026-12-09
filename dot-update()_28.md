@@ -12,8 +12,8 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[frame()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

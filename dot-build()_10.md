@@ -1,25 +1,27 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "Options.js"
-location: "L175"
+community: "stationAnimations.js"
+location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/stationAnimationsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_148]] - `calls` [EXTRACTED]
-- [[dot-keysHtml()]] - `calls` [EXTRACTED]
-- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-open()_11]] - `calls` [EXTRACTED]
-- [[dot-slider()]] - `calls` [EXTRACTED]
-- [[dot-toggle()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
-- [[escapeHtml()_3]] - `calls` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[geometryFrom()_2]] - `calls` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[haloMaterial()_1]] - `calls` [EXTRACTED]
+- [[hotMaterial()]] - `calls` [EXTRACTED]
+- [[meshOne()_1]] - `calls` [EXTRACTED]
+- [[pixelDisc()]] - `calls` [EXTRACTED]
+- [[splitStation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

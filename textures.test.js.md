@@ -1,12 +1,12 @@
 ---
 source_file: "tests/textures.test.js"
 type: "code"
-community: "textures.test.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/BLOCK
 ---
 
 # textures.test.js
@@ -19,7 +19,7 @@ tags:
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[PAD]] - `imports` [EXTRACTED]
-- [[PATTERNS_1]] - `imports` [EXTRACTED]
+- [[PATTERNS]] - `imports` [EXTRACTED]
 - [[TEXTURED_KEYS]] - `imports` [EXTRACTED]
 - [[TEX_DRAWS]] - `imports` [EXTRACTED]
 - [[TEX_FRONT]] - `imports` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[texTile()]] - `imports` [EXTRACTED]
 - [[texVariant()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

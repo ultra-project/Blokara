@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/withState
 ---
 
 # water.js
@@ -22,10 +22,10 @@ tags:
 - [[LAVA_FALLING]] - `contains` [EXTRACTED]
 - [[LICHEN]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
-- [[ROCK]] - `contains` [EXTRACTED]
-- [[SCRATCH]] - `contains` [EXTRACTED]
+- [[ROCK_1]] - `contains` [EXTRACTED]
+- [[SCRATCH_1]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
-- [[SOFT]] - `contains` [EXTRACTED]
+- [[SOFT_1]] - `contains` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
 - [[WATERFALL_CHANCE]] - `contains` [EXTRACTED]
 - [[WATERFALL_MIN_DROP]] - `contains` [EXTRACTED]
@@ -43,8 +43,8 @@ tags:
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[placeCaveFalls()]] - `contains` [EXTRACTED]
 - [[placeWaterfalls()]] - `contains` [EXTRACTED]
-- [[smooth()]] - `contains` [EXTRACTED]
+- [[smooth()_4]] - `contains` [EXTRACTED]
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/withState

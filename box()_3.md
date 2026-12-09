@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/player/bowModel.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L72"
+community: "PlayerView.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/PlayerViewjs
 ---
 
 # box()
 
 ## Connections
-- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[bowModel.js]] - `contains` [EXTRACTED]
+- [[buildBow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

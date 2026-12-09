@@ -22,6 +22,7 @@ tags:
 - [[mannequins.js]] - `imports` [EXTRACTED]
 - [[mobArmorFX.js]] - `imports` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
+- [[passageFX.js]] - `imports` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[shellBoxes.js]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `imports` [EXTRACTED]

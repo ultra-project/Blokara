@@ -15,7 +15,7 @@ tags:
 - [[dot-input()]] - `calls` [EXTRACTED]
 - [[dot-tick()_42]] - `calls` [EXTRACTED]
 - [[Vehicle]] - `method` [EXTRACTED]
-- [[clamp()_4]] - `calls` [EXTRACTED]
+- [[clamp()_1]] - `calls` [EXTRACTED]
 - [[wrap()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Vehiclejs

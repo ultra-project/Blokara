@@ -1,17 +1,17 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "pyramides.test.js"
-location: "L14"
+community: "bannerPatterns.js"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pyramidestestjs
+  - community/bannerPatternsjs
 ---
 
 # hash()
 
 ## Connections
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[bannerPatterns.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pyramidestestjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

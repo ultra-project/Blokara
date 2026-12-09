@@ -1,21 +1,21 @@
 ---
 type: community
-members: 30
+members: 37
 ---
 
 # frissons.js
 
-**Members:** 30 nodes
+**Members:** 37 nodes
 
 ## Members
 - [[dot-behind()]] - code - src/gameplay/frissons.js
-- [[dot-constructor()_119]] - code - src/gameplay/frissons.js
+- [[dot-constructor()_109]] - code - src/gameplay/frissons.js
 - [[dot-darkAt()]] - code - src/gameplay/frissons.js
 - [[dot-drawVignette()]] - code - src/gameplay/frissons.js
-- [[dot-play()_4]] - code - src/gameplay/frissons.js
+- [[dot-play()_3]] - code - src/gameplay/frissons.js
 - [[dot-scream()]] - code - src/gameplay/frissons.js
 - [[dot-setOptions()]] - code - src/gameplay/frissons.js
-- [[dot-update()_43]] - code - src/gameplay/frissons.js
+- [[dot-update()_37]] - code - src/gameplay/frissons.js
 - [[BEHIND_COS]] - code - src/gameplay/frissons.js
 - [[FACING_COS]] - code - src/gameplay/frissons.js
 - [[Frissons]] - code - src/gameplay/frissons.js
@@ -23,20 +23,27 @@ members: 30
 - [[SCREAMER_CHANCE]] - code - src/gameplay/frissons.js
 - [[SCREAMER_COOLDOWN]] - code - src/gameplay/frissons.js
 - [[SCREAMER_WARMUP]] - code - src/gameplay/frissons.js
+- [[Screamer.js]] - code - src/ui/Screamer.js
 - [[buildEyes()]] - code - src/gameplay/frissons.js
+- [[buildScreamerFace()]] - code - src/ui/Screamer.js
 - [[cellNoise()]] - code - src/gameplay/frissons.js
-- [[clamp()_3]] - code - src/gameplay/frissons.js
+- [[clamp()_2]] - code - src/gameplay/frissons.js
+- [[clamp()_3]] - code - src/ui/Screamer.js
+- [[composeScreamer()]] - code - src/ui/Screamer.js
+- [[easeOut()_1]] - code - src/ui/Screamer.js
 - [[eyeClusters()]] - code - src/gameplay/frissons.js
 - [[faceCache]] - code - src/gameplay/frissons.js
 - [[faceOf()]] - code - src/gameplay/frissons.js
 - [[frissons.js]] - code - src/gameplay/frissons.js
 - [[frissons.test.js]] - code - tests/frissons.test.js
 - [[haloTexture()_1]] - code - src/gameplay/frissons.js
+- [[hash()_8]] - code - src/ui/Screamer.js
 - [[isScary()]] - code - src/gameplay/frissons.js
 - [[plane]] - code - src/gameplay/frissons.js
-- [[rand()_2]] - code - src/gameplay/frissons.js
+- [[rand()]] - code - src/gameplay/frissons.js
 - [[screamerAllowed()]] - code - src/gameplay/frissons.js
-- [[smooth()_7]] - code - src/gameplay/frissons.js
+- [[showScreamer()]] - code - src/ui/Screamer.js
+- [[smooth()_2]] - code - src/gameplay/frissons.js
 - [[threatLevel()]] - code - src/gameplay/frissons.js
 
 ## Live Query (requires Dataview plugin)
@@ -47,20 +54,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_filter]]
-- 6 edges to [[_COMMUNITY_Screamer.js]]
-- 4 edges to [[_COMMUNITY_three]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 16 edges to [[_COMMUNITY_noise]]
+- 5 edges to [[_COMMUNITY_three]]
 - 3 edges to [[_COMMUNITY_sampleFace]]
+- 3 edges to [[_COMMUNITY_EntityManager.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_Keybinds]]
 - 2 edges to [[_COMMUNITY_models.js]]
-- 2 edges to [[_COMMUNITY_Options.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
-- [[frissons.test.js]] - degree 23, connects to 8 communities
-- [[frissons.js]] - degree 37, connects to 7 communities
-- [[dot-scream()]] - degree 6, connects to 2 communities
-- [[dot-update()_43]] - degree 19, connects to 1 community
+- [[frissons.js]] - degree 37, connects to 6 communities
+- [[frissons.test.js]] - degree 23, connects to 6 communities
+- [[dot-update()_37]] - degree 19, connects to 1 community
 - [[Frissons]] - degree 11, connects to 1 community
+- [[dot-scream()]] - degree 6, connects to 1 community

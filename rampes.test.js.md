@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Player.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_3]] - `contains` [EXTRACTED]
+- [[addEventListener()_7]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `dynamic_import` [EXTRACTED]
 - [[blocks-behaviors.js]] - `dynamic_import` [EXTRACTED]
 - [[blocks.js]] - `dynamic_import` [EXTRACTED]
@@ -23,8 +23,8 @@ tags:
 - [[events.js]] - `dynamic_import` [EXTRACTED]
 - [[gameplayindex.js]] - `dynamic_import` [EXTRACTED]
 - [[items.js]] - `dynamic_import` [EXTRACTED]
-- [[makePlayer()_1]] - `contains` [EXTRACTED]
-- [[makeWorld()_7]] - `contains` [EXTRACTED]
+- [[makePlayer()]] - `contains` [EXTRACTED]
+- [[makeWorld()_5]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `dynamic_import` [EXTRACTED]
 - [[rampes.js]] - `dynamic_import` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]

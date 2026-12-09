@@ -12,7 +12,7 @@ tags:
 # voxelScale()
 
 ## Connections
-- [[dot-update()_27]] - `calls` [EXTRACTED]
+- [[dot-update()_32]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
 

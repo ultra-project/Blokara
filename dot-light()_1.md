@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-onClose()]] - `calls` [EXTRACTED]
 - [[dot-onOpen()]] - `calls` [EXTRACTED]
-- [[dot-update()_14]] - `calls` [EXTRACTED]
+- [[dot-update()_19]] - `calls` [EXTRACTED]
 - [[ElytraFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ElytraFX

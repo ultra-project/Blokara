@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "WeaponFX"
-location: "L27"
+community: "Mob.js"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeaponFX]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/Mobjs

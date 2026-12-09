@@ -31,16 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_voltite.js]]
+- 21 edges to [[_COMMUNITY_voltite.js]]
 - 11 edges to [[_COMMUNITY_voltite-machines.js]]
-- 8 edges to [[_COMMUNITY_def]]
 - 4 edges to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_ignite]]
 - 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes
-- [[emitPower()]] - degree 10, connects to 4 communities
-- [[isWire()]] - degree 9, connects to 4 communities
-- [[neighbor()]] - degree 10, connects to 3 communities
-- [[powerFrom()]] - degree 8, connects to 3 communities
-- [[updateNetwork()]] - degree 8, connects to 3 communities
+- [[emitPower()]] - degree 10, connects to 3 communities
+- [[isWire()]] - degree 9, connects to 3 communities
+- [[neighbor()]] - degree 10, connects to 2 communities
+- [[powerFrom()]] - degree 8, connects to 2 communities
+- [[updateNetwork()]] - degree 8, connects to 2 communities

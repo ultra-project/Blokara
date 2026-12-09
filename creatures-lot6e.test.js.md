@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6e.test.js"
 type: "code"
-community: "three"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/BLOCK_DEFS
 ---
 
 # creatures-lot6e.test.js
@@ -68,4 +68,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

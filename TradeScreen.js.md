@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "TradeScreen.js"
+community: "t"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TradeScreenjs
+  - community/t
 ---
 
 # TradeScreen.js
@@ -24,7 +24,7 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[parchmentTexture()]] - `contains` [EXTRACTED]
 - [[plankTexture()]] - `contains` [EXTRACTED]
-- [[rng()_1]] - `contains` [EXTRACTED]
+- [[rng()_5]] - `contains` [EXTRACTED]
 - [[t()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TradeScreenjs
+#graphify/code #graphify/EXTRACTED #community/t

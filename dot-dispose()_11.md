@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "blockIndex"
-location: "L82"
+community: "PoleSlideFX"
+location: "L435"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/PoleSlideFX
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-disposeMeshes()_1]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [INFERRED]
-- [[Chunk]] - `method` [EXTRACTED]
+- [[dot-clear()_11]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

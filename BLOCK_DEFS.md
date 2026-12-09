@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # BLOCK_DEFS
@@ -96,6 +96,9 @@ tags:
 - [[objets.js]] - `imports` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports` [EXTRACTED]
+- [[passage.js]] - `imports` [EXTRACTED]
+- [[passage.test.js]] - `imports` [EXTRACTED]
+- [[passageFX.js]] - `imports` [EXTRACTED]
 - [[poleSlideFX.js]] - `imports` [EXTRACTED]
 - [[portal.js]] - `imports` [EXTRACTED]
 - [[portal.test.js]] - `imports` [EXTRACTED]
@@ -132,4 +135,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

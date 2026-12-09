@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L93"
+community: "ElytraFX"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/ElytraFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

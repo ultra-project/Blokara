@@ -1,0 +1,23 @@
+---
+source_file: "src/gameplay/passage.js"
+type: "code"
+community: "passage.js"
+location: "L251"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/passagejs
+---
+
+# growLyrette()
+
+## Connections
+- [[def()_5]] - `calls` [EXTRACTED]
+- [[freeAround()]] - `calls` [EXTRACTED]
+- [[ground()]] - `calls` [EXTRACTED]
+- [[isStem()]] - `calls` [EXTRACTED]
+- [[passage.js]] - `contains` [EXTRACTED]
+- [[passage.test.js]] - `imports` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/passagejs

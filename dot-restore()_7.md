@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Weather.js"
-location: "L413"
+community: "Simulation"
+location: "L560"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/Simulation
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_6]] - `calls` [INFERRED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-park()]] - `calls` [EXTRACTED]
+- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

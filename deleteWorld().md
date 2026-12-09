@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "main.js"
-location: "L584"
+location: "L591"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # deleteWorld()
 
 ## Connections
-- [[dot-open()_9]] - `calls` [EXTRACTED]
+- [[dot-open()_2]] - `calls` [EXTRACTED]
 - [[main.js]] - `indirect_call` [INFERRED]
 - [[removeAchievements()]] - `calls` [EXTRACTED]
 - [[removeStats()]] - `calls` [EXTRACTED]

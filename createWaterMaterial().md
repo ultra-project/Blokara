@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/WaterMaterial.js"
 type: "code"
-community: "textures.test.js"
+community: "withState"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/withState
 ---
 
 # createWaterMaterial()
 
 ## Connections
-- [[dot-constructor()_33]] - `calls` [EXTRACTED]
+- [[dot-constructor()_67]] - `calls` [EXTRACTED]
 - [[WaterMaterial.js]] - `contains` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[water.test.js]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/withState

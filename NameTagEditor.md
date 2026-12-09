@@ -12,11 +12,11 @@ tags:
 # NameTagEditor
 
 ## Connections
-- [[dot-close()_7]] - `method` [EXTRACTED]
-- [[dot-constructor()_94]] - `method` [EXTRACTED]
-- [[dot-isOpen()_5]] - `method` [EXTRACTED]
+- [[dot-close()_9]] - `method` [EXTRACTED]
+- [[dot-constructor()_114]] - `method` [EXTRACTED]
+- [[dot-isOpen()_7]] - `method` [EXTRACTED]
 - [[dot-onClose()_4]] - `method` [EXTRACTED]
-- [[dot-open()_6]] - `method` [EXTRACTED]
+- [[dot-open()_9]] - `method` [EXTRACTED]
 - [[NameTagEditor.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

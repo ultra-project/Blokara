@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mannequin.test.js"
 type: "code"
-community: "behaviors.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/BLOCK_DEFS
 ---
 
 # mannequin.test.js
@@ -35,7 +35,7 @@ tags:
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[lowerOf()]] - `imports` [EXTRACTED]
 - [[makePlayer()_2]] - `contains` [EXTRACTED]
-- [[makeWorld()_6]] - `contains` [EXTRACTED]
+- [[makeWorld()_22]] - `contains` [EXTRACTED]
 - [[mannequin.js]] - `imports_from` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

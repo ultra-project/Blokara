@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "hash2D"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/hash2D
 ---
 
 # hash2D()
@@ -22,6 +22,7 @@ tags:
 - [[dot-growFungus()]] - `calls` [EXTRACTED]
 - [[dot-houseColumn()]] - `calls` [EXTRACTED]
 - [[dot-institutionTower()]] - `calls` [EXTRACTED]
+- [[dot-parkLyrette()]] - `calls` [EXTRACTED]
 - [[dot-parkTree()]] - `calls` [EXTRACTED]
 - [[dot-plotOf()]] - `calls` [EXTRACTED]
 - [[EliseCity.js]] - `imports` [EXTRACTED]
@@ -67,4 +68,4 @@ tags:
 - [[village.js]] - `imports` [EXTRACTED]
 - [[water.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

@@ -1,19 +1,20 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "offline.js"
-location: "L132"
+community: "frissons.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/frissonsjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-update()]] - `calls` [EXTRACTED]
-- [[ambience.js]] - `contains` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-darkAt()]] - `calls` [EXTRACTED]
+- [[dot-update()_37]] - `calls` [EXTRACTED]
+- [[clamp()_2]] - `calls` [EXTRACTED]
+- [[frissons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

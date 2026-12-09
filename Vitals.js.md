@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "getItem"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/BLOCK_DEFS
 ---
 
 # Vitals.js
@@ -26,4 +26,4 @@ tags:
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
 - [[throwables.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

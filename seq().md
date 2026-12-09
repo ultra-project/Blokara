@@ -1,17 +1,17 @@
 ---
-source_file: "tests/survie.test.js"
+source_file: "tests/weather.test.js"
 type: "code"
-community: "getItem"
-location: "L48"
+community: "Weather.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Weatherjs
 ---
 
 # seq()
 
 ## Connections
-- [[survie.test.js]] - `contains` [EXTRACTED]
+- [[weather.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

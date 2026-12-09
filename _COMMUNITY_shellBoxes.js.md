@@ -1,20 +1,20 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # shellBoxes.js
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[dot-close()]] - code - src/render/shellBoxes.js
-- [[dot-constructor()_6]] - code - src/render/shellBoxes.js
+- [[dot-constructor()_39]] - code - src/render/shellBoxes.js
 - [[dot-drop()]] - code - src/render/shellBoxes.js
 - [[dot-lidMaterials()]] - code - src/render/shellBoxes.js
 - [[dot-open()]] - code - src/render/shellBoxes.js
 - [[dot-puff()]] - code - src/render/shellBoxes.js
-- [[dot-update()_3]] - code - src/render/shellBoxes.js
+- [[dot-update()_5]] - code - src/render/shellBoxes.js
 - [[dot-warmObjects()]] - code - src/render/shellBoxes.js
 - [[CLOSE_TIME]] - code - src/render/shellBoxes.js
 - [[OPEN_TIME]] - code - src/render/shellBoxes.js
@@ -25,6 +25,7 @@ members: 18
 - [[isBox()]] - code - src/render/shellBoxes.js
 - [[rnd()]] - code - src/render/shellBoxes.js
 - [[shellBoxes.js]] - code - src/render/shellBoxes.js
+- [[shellPixel()]] - code - src/items/icons.js
 - [[tex()]] - code - src/render/shellBoxes.js
 
 ## Live Query (requires Dataview plugin)
@@ -35,16 +36,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_itemsicons.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_itemsicons.js]]
 - 3 edges to [[_COMMUNITY_withState]]
 - 3 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[shellBoxes.js]] - degree 19, connects to 6 communities
+- [[shellBoxes.js]] - degree 19, connects to 7 communities
+- [[shellPixel()]] - degree 6, connects to 2 communities
 - [[ShellBoxes]] - degree 10, connects to 1 community
-- [[dot-update()_3]] - degree 8, connects to 1 community
-- [[dot-lidMaterials()]] - degree 5, connects to 1 community
+- [[dot-update()_5]] - degree 8, connects to 1 community
 - [[dot-open()]] - degree 5, connects to 1 community

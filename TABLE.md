@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "treePlacement.js"
+community: "nature.test.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treePlacementjs
+  - community/naturetestjs
 ---
 
 # TABLE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[treePlacement.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treePlacementjs
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

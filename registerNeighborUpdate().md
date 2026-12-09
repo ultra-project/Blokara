@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "behaviors.js"
+community: "portal.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/portaljs
 ---
 
 # registerNeighborUpdate()
@@ -14,8 +14,9 @@ tags:
 ## Connections
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
+- [[passage.js]] - `imports` [EXTRACTED]
 - [[portal.js]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

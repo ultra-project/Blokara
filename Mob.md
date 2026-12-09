@@ -12,13 +12,13 @@ tags:
 # Mob
 
 ## Connections
-- [[dot-alive()]] - `method` [EXTRACTED]
+- [[dot-alive()_1]] - `method` [EXTRACTED]
 - [[dot-applyEffect()]] - `method` [EXTRACTED]
 - [[dot-applyShape()]] - `method` [EXTRACTED]
-- [[dot-attach()]] - `method` [EXTRACTED]
+- [[dot-attach()_1]] - `method` [EXTRACTED]
 - [[dot-canHop()]] - `method` [EXTRACTED]
 - [[dot-computePath()]] - `method` [EXTRACTED]
-- [[dot-constructor()_87]] - `method` [EXTRACTED]
+- [[dot-constructor()_131]] - `method` [EXTRACTED]
 - [[dot-damage()_1]] - `method` [EXTRACTED]
 - [[dot-dash()]] - `method` [EXTRACTED]
 - [[dot-detach()]] - `method` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[dot-navigateTo()]] - `method` [EXTRACTED]
 - [[dot-position()_2]] - `method` [EXTRACTED]
 - [[dot-provoke()]] - `method` [EXTRACTED]
-- [[dot-render()_4]] - `method` [EXTRACTED]
+- [[dot-render()_7]] - `method` [EXTRACTED]
 - [[dot-renderFlames()]] - `method` [EXTRACTED]
 - [[dot-safeStep()]] - `method` [EXTRACTED]
 - [[dot-scale()]] - `method` [EXTRACTED]

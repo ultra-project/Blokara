@@ -16,7 +16,7 @@ tags:
 - [[achievementsHtml()]] - `calls` [EXTRACTED]
 - [[bricks()]] - `calls` [EXTRACTED]
 - [[dateFmt()]] - `calls` [EXTRACTED]
-- [[escapeHtml()_1]] - `calls` [EXTRACTED]
+- [[escapeHtml()_3]] - `calls` [EXTRACTED]
 - [[fmt()]] - `calls` [EXTRACTED]
 - [[iconURL()]] - `calls` [EXTRACTED]
 

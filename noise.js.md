@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "citadelle.js"
+community: "structures/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/structures/indexjs
 ---
 
 # noise.js
@@ -29,6 +29,7 @@ tags:
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[mulberry32()]] - `contains` [EXTRACTED]
 - [[nethercommon.js]] - `imports_from` [EXTRACTED]
+- [[passage.test.js]] - `imports_from` [EXTRACTED]
 - [[pyramid.js]] - `imports_from` [EXTRACTED]
 - [[quarries.js]] - `imports_from` [EXTRACTED]
 - [[ruines.js]] - `imports_from` [EXTRACTED]
@@ -40,4 +41,4 @@ tags:
 - [[village.js]] - `imports_from` [EXTRACTED]
 - [[water.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

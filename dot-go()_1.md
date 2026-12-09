@@ -12,7 +12,7 @@ tags:
 # .go()
 
 ## Connections
-- [[dot-plan()_2]] - `calls` [EXTRACTED]
+- [[dot-plan()_1]] - `calls` [EXTRACTED]
 - [[dot-speed()]] - `calls` [EXTRACTED]
 - [[CopperGolemGoal]] - `method` [EXTRACTED]
 

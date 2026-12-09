@@ -1,75 +1,117 @@
 ---
 type: community
-members: 63
+members: 105
 ---
 
 # withState
 
-**Members:** 63 nodes
+**Members:** 105 nodes
 
 ## Members
-- [[BITE_WINDOW]] - code - src/gameplay/fishing.js
-- [[BREWING]] - code - src/gameplay/potions.js
-- [[CREATIVE_ONLY]] - code - tests/obtention.test.js
-- [[DUNGEON_MOBS]] - code - src/gameplay/epreuves.js
-- [[EXPLORE_NAMES]] - code - src/gameplay/cartes.js
-- [[FISH_1]] - code - src/gameplay/fishing.js
-- [[FULL()]] - code - src/gameplay/epreuves.js
-- [[HAVE]] - code - tests/obtention.test.js
-- [[JUNK]] - code - src/gameplay/fishing.js
-- [[LIVE]] - code - src/gameplay/epreuves.js
-- [[LOOT_TABLES_1]] - code - tests/obtention.test.js
-- [[MAX_LINE]] - code - src/gameplay/fishing.js
-- [[SEARCH_RADII]] - code - src/gameplay/cartes.js
-- [[SPAWNER]] - code - src/gameplay/epreuves.js
-- [[SPECIAL]] - code - tests/obtention.test.js
-- [[SPECIES]] - code - src/entity/species.js
-- [[TIER_LEVEL]] - code - tests/obtention.test.js
-- [[TREASURE]] - code - src/gameplay/fishing.js
-- [[TRIAL]] - code - src/gameplay/epreuves.js
-- [[TRIAL_MOBS]] - code - src/gameplay/epreuves.js
-- [[TRIAL_REWARDS]] - code - src/gameplay/epreuves.js
-- [[TRIAL_REWARDS_FUNESTE]] - code - src/gameplay/epreuves.js
-- [[VAULT_LOOT]] - code - src/gameplay/epreuves.js
-- [[VAULT_LOOT_FUNESTE]] - code - src/gameplay/epreuves.js
-- [[WORLD_4]] - code - tests/obtention.test.js
-- [[cartes.js]] - code - src/gameplay/cartes.js
-- [[catchCategory()]] - code - src/gameplay/fishing.js
-- [[defaultMob()]] - code - src/gameplay/epreuves.js
-- [[epreuves.test.js]] - code - tests/epreuves.test.js
-- [[fakeEntities()_1]] - code - tests/epreuves.test.js
-- [[fakePlayer()_4]] - code - tests/epreuves.test.js
-- [[fakeWorld()_5]] - code - tests/epreuves.test.js
-- [[fishing.js]] - code - src/gameplay/fishing.js
-- [[freeSpot()]] - code - src/gameplay/epreuves.js
-- [[gameplayepreuves.js]] - code - src/gameplay/epreuves.js
-- [[generatedBlocks()]] - code - tests/obtention.test.js
-- [[h()]] - code - src/gameplay/epreuves.js
+- [[dot-blob()]] - code - src/world/TerrainGenerator.js
+- [[dot-classify()]] - code - src/world/TerrainGenerator.js
+- [[dot-fillChunk()]] - code - src/world/TerrainGenerator.js
+- [[dot-getBiome()]] - code - src/world/TerrainGenerator.js
+- [[dot-getBiome3D()]] - code - src/world/TerrainGenerator.js
+- [[dot-getHeight()]] - code - src/world/TerrainGenerator.js
+- [[dot-inCaveBiomeRange()]] - code - src/world/TerrainGenerator.js
+- [[dot-isCave()]] - code - src/world/TerrainGenerator.js
+- [[dot-isCaveAt()]] - code - src/world/TerrainGenerator.js
+- [[dot-isSnowyColumn()]] - code - src/world/TerrainGenerator.js
+- [[dot-placeOre()]] - code - src/world/TerrainGenerator.js
+- [[dot-placeRocks()]] - code - src/world/TerrainGenerator.js
+- [[dot-prepareCaveColumn()]] - code - src/world/TerrainGenerator.js
+- [[dot-sample()]] - code - src/world/TerrainGenerator.js
+- [[dot-sampleCaveGrids()]] - code - src/world/TerrainGenerator.js
+- [[dot-subSurfaceBlock()]] - code - src/world/TerrainGenerator.js
+- [[dot-surfaceBlock()]] - code - src/world/TerrainGenerator.js
+- [[AMETHYST]] - code - src/world/features/vegetation.js
+- [[AQUIFER_CELL]] - code - src/world/features/water.js
+- [[B]] - code - src/world/features/biomes.js
+- [[BERRY_BIOMES]] - code - src/world/features/vegetation.js
+- [[CAVE_ROCK]] - code - src/world/features/vegetation.js
+- [[CLOVER_BIOMES]] - code - src/world/features/vegetation.js
+- [[CONTINENT_SPLINE]] - code - src/world/TerrainGenerator.js
+- [[CORALS]] - code - src/world/features/vegetation.js
+- [[DEAD_PLANTS]] - code - src/world/features/vegetation.js
+- [[DX_1]] - code - src/world/features/water.js
+- [[DZ_1]] - code - src/world/features/water.js
+- [[FANS]] - code - src/world/features/vegetation.js
+- [[FLOWERS_2]] - code - src/world/features/vegetation.js
+- [[GREEN_SOIL]] - code - src/world/features/vegetation.js
+- [[LAVA_FALLING]] - code - src/world/features/water.js
+- [[LICHEN]] - code - src/world/features/water.js
+- [[LUSH_FLOWERS]] - code - src/world/features/vegetation.js
+- [[ORES]] - code - src/world/TerrainGenerator.js
+- [[ORE_COAL_MOUNTAIN]] - code - src/world/TerrainGenerator.js
+- [[ORE_COPPER_DRIPSTONE]] - code - src/world/TerrainGenerator.js
+- [[ORE_EMERALD]] - code - src/world/TerrainGenerator.js
+- [[ORE_GOLD_BADLANDS]] - code - src/world/TerrainGenerator.js
+- [[ORE_INFESTED]] - code - src/world/TerrainGenerator.js
+- [[ROCK_1]] - code - src/world/features/water.js
+- [[ROCK_BLOBS]] - code - src/world/TerrainGenerator.js
+- [[SCRATCH_1]] - code - src/world/features/water.js
+- [[SCRATCH_AQ]] - code - src/world/TerrainGenerator.js
+- [[SEABED]] - code - src/world/features/vegetation.js
+- [[SOFT_1]] - code - src/world/features/water.js
+- [[STRATA]] - code - src/world/TerrainGenerator.js
+- [[SULFUR_TIP_DOWN]] - code - src/world/features/vegetation.js
+- [[SULFUR_TIP_UP]] - code - src/world/features/vegetation.js
+- [[TALL_FLOWERS]] - code - src/world/features/vegetation.js
+- [[TIP_DOWN]] - code - src/world/features/vegetation.js
+- [[TIP_UP]] - code - src/world/features/vegetation.js
+- [[TerrainGenerator]] - code - src/world/TerrainGenerator.js
+- [[TerrainGenerator.js]] - code - src/world/TerrainGenerator.js
+- [[VEG]] - code - src/world/features/vegetation.js
+- [[VINE_E]] - code - src/world/features/vegetation.js
+- [[VINE_N]] - code - src/world/features/vegetation.js
+- [[VINE_S]] - code - src/world/features/vegetation.js
+- [[VINE_W]] - code - src/world/features/vegetation.js
+- [[WATERFALL_CHANCE]] - code - src/world/features/water.js
+- [[WATERFALL_MIN_DROP]] - code - src/world/features/water.js
+- [[WATER_FALLING]] - code - src/world/features/water.js
+- [[all]] - code - tests/pyramides.test.js
+- [[aquiferAt()]] - code - src/world/features/water.js
+- [[at()_3]] - code - tests/pyramides.test.js
+- [[blockAt()]] - code - tests/water.test.js
+- [[blockIndex()]] - code - src/world/constants.js
+- [[blockIndexOffset]] - code - src/world/features/water.js
+- [[cache_8]] - code - tests/pyramides.test.js
+- [[cache_9]] - code - tests/water.test.js
+- [[cavernBoost()]] - code - src/world/features/water.js
+- [[cellLevel()]] - code - src/world/features/water.js
+- [[chunk()_2]] - code - tests/pyramides.test.js
+- [[chunk()_3]] - code - tests/water.test.js
+- [[chunk()_4]] - code - tests/world.test.js
+- [[createWaterMaterial()]] - code - src/render/WaterMaterial.js
+- [[decorateCaves()]] - code - src/world/features/vegetation.js
+- [[decorateDeep()]] - code - src/world/features/vegetation.js
+- [[decorateLakes()]] - code - src/world/features/water.js
+- [[decorateSulfur()]] - code - src/world/features/vegetation.js
+- [[featuresvegetation.js]] - code - src/world/features/vegetation.js
+- [[floodStructures()]] - code - src/world/features/water.js
+- [[g_3]] - code - tests/pyramides.test.js
+- [[g_4]] - code - tests/water.test.js
+- [[hash()_10]] - code - tests/pyramides.test.js
 - [[iconBoxes()]] - code - src/items/icons.js
-- [[isCreativeOnly()]] - code - tests/obtention.test.js
-- [[isShearable()]] - code - src/gameplay/crafting.js
-- [[key()_5]] - code - src/gameplay/epreuves.js
-- [[nearestPlace()]] - code - src/gameplay/cartes.js
+- [[key()_6]] - code - tests/pyramides.test.js
+- [[nearest()_3]] - code - tests/pyramides.test.js
 - [[num()_2]] - code - tests/fonctionnels.test.js
 - [[num()_3]] - code - tests/mobilier.test.js
-- [[obtainable()]] - code - tests/obtention.test.js
-- [[obtention.test.js]] - code - tests/obtention.test.js
-- [[openVault()]] - code - src/gameplay/epreuves.js
-- [[pick()_1]] - code - src/gameplay/fishing.js
-- [[randomBook()]] - code - src/gameplay/enchanting.js
-- [[recorder()]] - code - tests/epreuves.test.js
-- [[rollCatch()]] - code - src/gameplay/fishing.js
-- [[rollTable()]] - code - src/gameplay/epreuves.js
-- [[setTrialState()]] - code - src/gameplay/epreuves.js
-- [[spawnSpots()]] - code - src/gameplay/epreuves.js
+- [[placeCaveFalls()]] - code - src/world/features/water.js
+- [[placeVegetation()]] - code - src/world/features/vegetation.js
+- [[placeWaterfalls()]] - code - src/world/features/water.js
+- [[pyramides.test.js]] - code - tests/pyramides.test.js
+- [[smooth()_4]] - code - src/world/features/water.js
+- [[smooth()_5]] - code - src/world/TerrainGenerator.js
+- [[spline()]] - code - src/world/TerrainGenerator.js
 - [[stateKeyOf()]] - code - src/world/blocks.js
-- [[tickSpawner()]] - code - src/gameplay/epreuves.js
-- [[tickTrial()]] - code - src/gameplay/epreuves.js
-- [[tickTrials()]] - code - src/gameplay/epreuves.js
-- [[tickVaults()]] - code - src/gameplay/epreuves.js
-- [[trialReward()]] - code - src/gameplay/epreuves.js
-- [[useExplorationMap()]] - code - src/gameplay/cartes.js
-- [[vaultLoot()]] - code - src/gameplay/epreuves.js
+- [[touchesAir()]] - code - src/world/TerrainGenerator.js
+- [[triangular()]] - code - src/world/TerrainGenerator.js
+- [[upper()]] - code - src/world/features/vegetation.js
+- [[veg()]] - code - src/world/features/vegetation.js
+- [[water.js]] - code - src/world/features/water.js
+- [[water.test.js]] - code - tests/water.test.js
 - [[withState()]] - code - src/world/blocks.js
 
 ## Live Query (requires Dataview plugin)
@@ -80,56 +122,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_blocks.js]]
-- 25 edges to [[_COMMUNITY_three]]
-- 23 edges to [[_COMMUNITY_getItem]]
-- 22 edges to [[_COMMUNITY_constants.js]]
-- 17 edges to [[_COMMUNITY_events.js]]
-- 17 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 10 edges to [[_COMMUNITY_asie.js]]
-- 9 edges to [[_COMMUNITY_behaviors.js]]
-- 7 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 7 edges to [[_COMMUNITY_trees.js]]
-- 6 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 6 edges to [[_COMMUNITY_citadelle.js]]
+- 66 edges to [[_COMMUNITY_BLOCK]]
+- 21 edges to [[_COMMUNITY_structuresindex.js]]
+- 19 edges to [[_COMMUNITY_nature.test.js]]
+- 19 edges to [[_COMMUNITY_items.js]]
+- 15 edges to [[_COMMUNITY_NetherGenerator]]
+- 15 edges to [[_COMMUNITY_hash2D]]
+- 13 edges to [[_COMMUNITY_blocks.js]]
+- 13 edges to [[_COMMUNITY_asie.js]]
+- 12 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 10 edges to [[_COMMUNITY_Chunk]]
+- 9 edges to [[_COMMUNITY_survie.test.js]]
+- 8 edges to [[_COMMUNITY_Weather.js]]
+- 8 edges to [[_COMMUNITY_voltite.js]]
+- 7 edges to [[_COMMUNITY_blocks-behaviors.js]]
 - 5 edges to [[_COMMUNITY_itemsicons.js]]
-- 4 edges to [[_COMMUNITY_Fishing]]
-- 4 edges to [[_COMMUNITY_def]]
-- 4 edges to [[_COMMUNITY_enchanting.js]]
+- 5 edges to [[_COMMUNITY_trees.js]]
+- 4 edges to [[_COMMUNITY_ChunkWriter]]
+- 4 edges to [[_COMMUNITY_minimap.test.js]]
+- 4 edges to [[_COMMUNITY_crafting.js]]
 - 4 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 4 edges to [[_COMMUNITY_fonctionnels.js]]
-- 4 edges to [[_COMMUNITY_commerce.js]]
+- 3 edges to [[_COMMUNITY_gameplayepreuves.js]]
 - 3 edges to [[_COMMUNITY_shellBoxes.js]]
-- 3 edges to [[_COMMUNITY_ignite]]
-- 3 edges to [[_COMMUNITY_crafting.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_merveilles.js]]
-- 3 edges to [[_COMMUNITY_discFX.js]]
-- 2 edges to [[_COMMUNITY_frame]]
-- 2 edges to [[_COMMUNITY_trialFX.js]]
+- 3 edges to [[_COMMUNITY_citadelle.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_LightEngine]]
+- 3 edges to [[_COMMUNITY_mesher.js]]
+- 2 edges to [[_COMMUNITY_WaterfallFX]]
+- 2 edges to [[_COMMUNITY_buildChunkMesh]]
+- 2 edges to [[_COMMUNITY_portal.js]]
 - 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_stationAnimations.js]]
-- 2 edges to [[_COMMUNITY_world.test.js]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_PrimedDynamite.js]]
-- 1 edge to [[_COMMUNITY_isSolid]]
+- 2 edges to [[_COMMUNITY_blockTextures.js]]
+- 2 edges to [[_COMMUNITY_blocs.js]]
+- 2 edges to [[_COMMUNITY_fonctionnels.js]]
+- 2 edges to [[_COMMUNITY_passage.js]]
+- 2 edges to [[_COMMUNITY_NetherGenerator.js]]
+- 2 edges to [[_COMMUNITY_World]]
+- 2 edges to [[_COMMUNITY_rand]]
 - 1 edge to [[_COMMUNITY_emitPower]]
-- 1 edge to [[_COMMUNITY_EliseGenerator]]
-- 1 edge to [[_COMMUNITY_voltite.js]]
+- 1 edge to [[_COMMUNITY_stationModels.js]]
+- 1 edge to [[_COMMUNITY_WorkerPool]]
+- 1 edge to [[_COMMUNITY_StationAnimations]]
+- 1 edge to [[_COMMUNITY_fire.js]]
+- 1 edge to [[_COMMUNITY_merveilles.js]]
 - 1 edge to [[_COMMUNITY_voltite-machines.js]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_enchantLevel]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_AchievementsView.js]]
-- 1 edge to [[_COMMUNITY_frissons.js]]
-- 1 edge to [[_COMMUNITY_stations.js]]
+- 1 edge to [[_COMMUNITY_stationAnimations.js]]
+- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[withState()]] - degree 124, connects to 28 communities
-- [[obtention.test.js]] - degree 65, connects to 16 communities
-- [[epreuves.test.js]] - degree 45, connects to 9 communities
-- [[gameplayepreuves.js]] - degree 46, connects to 8 communities
-- [[fishing.js]] - degree 26, connects to 8 communities
+- [[withState()]] - degree 128, connects to 31 communities
+- [[blockIndex()]] - degree 74, connects to 17 communities
+- [[TerrainGenerator.js]] - degree 61, connects to 11 communities
+- [[featuresvegetation.js]] - degree 41, connects to 7 communities
+- [[TerrainGenerator]] - degree 33, connects to 7 communities

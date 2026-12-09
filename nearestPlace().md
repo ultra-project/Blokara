@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/cartes.js"
 type: "code"
-community: "withState"
+community: "items.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/itemsjs
 ---
 
 # nearestPlace()
@@ -15,4 +15,4 @@ tags:
 - [[cartes.js]] - `contains` [EXTRACTED]
 - [[useExplorationMap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/itemsjs

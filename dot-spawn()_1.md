@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "getItem"
+community: "initSurvival"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/initSurvival
 ---
 
 # .spawn()
@@ -16,4 +16,4 @@ tags:
 - [[initSurvival()]] - `calls` [INFERRED]
 - [[splitXp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/initSurvival

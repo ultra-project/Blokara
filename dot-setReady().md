@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "frame"
+community: "main.js"
 location: "L227"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/frame
+  - community/mainjs
 ---
 
 # .setReady()
 
 ## Connections
 - [[TitleScreen]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[frame()_1]] - `calls` [INFERRED]
 - [[quitToTitle()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/frame
+#graphify/code #graphify/INFERRED #community/mainjs

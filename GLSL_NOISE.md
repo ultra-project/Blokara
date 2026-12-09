@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderLib.js"
 type: "code"
-community: "textures.test.js"
+community: "blockTextures.js"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texturestestjs
+  - community/blockTexturesjs
 ---
 
 # GLSL_NOISE
@@ -18,4 +18,4 @@ tags:
 - [[WaterMaterial.js]] - `imports` [EXTRACTED]
 - [[shaderLib.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texturestestjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

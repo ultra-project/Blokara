@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[EntityManager]] - `method` [EXTRACTED]
-- [[rayBox()]] - `calls` [EXTRACTED]
+- [[rayBox()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManagerjs

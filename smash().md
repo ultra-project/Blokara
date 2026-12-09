@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: "enchantLevel"
+community: "getItem"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantLevel
+  - community/getItem
 ---
 
 # smash()
@@ -19,4 +19,4 @@ tags:
 - [[smashBonus()]] - `calls` [EXTRACTED]
 - [[windBurstHeight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantLevel
+#graphify/code #graphify/EXTRACTED #community/getItem

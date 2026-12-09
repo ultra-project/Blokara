@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "Mannequins"
+community: "mannequins.js"
 location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/mannequinsjs
 ---
 
 # .animate()
@@ -16,12 +16,12 @@ tags:
 - [[dot-capture()]] - `calls` [EXTRACTED]
 - [[dot-clank()]] - `calls` [EXTRACTED]
 - [[dot-sawdust()]] - `calls` [EXTRACTED]
-- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[dot-update()_30]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 - [[applyArmor()]] - `calls` [EXTRACTED]
-- [[clamp01()]] - `calls` [EXTRACTED]
-- [[easeOutBack()_1]] - `calls` [EXTRACTED]
+- [[clamp01()_4]] - `calls` [EXTRACTED]
+- [[easeOutBack()_3]] - `calls` [EXTRACTED]
 - [[easeOutCubic()]] - `calls` [EXTRACTED]
 - [[tintArmor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

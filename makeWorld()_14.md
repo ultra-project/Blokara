@@ -1,17 +1,23 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "three"
-location: "L25"
+community: "Chunk"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Chunk
 ---
 
 # makeWorld()
 
 ## Connections
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Chunk

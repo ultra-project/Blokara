@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: "enchantLevel"
+community: "getItem"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantLevel
+  - community/getItem
 ---
 
 # smashBonus()
@@ -15,4 +15,4 @@ tags:
 - [[masse.js]] - `contains` [EXTRACTED]
 - [[smash()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantLevel
+#graphify/code #graphify/EXTRACTED #community/getItem

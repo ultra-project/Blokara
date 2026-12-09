@@ -11,11 +11,11 @@ members: 24
 - [[dot-acquire()_1]] - code - src/render/enchantTable.js
 - [[dot-bookPoint()]] - code - src/render/enchantTable.js
 - [[dot-buildRig()_1]] - code - src/render/enchantTable.js
-- [[dot-constructor()_146]] - code - src/render/enchantTable.js
+- [[dot-constructor()_138]] - code - src/render/enchantTable.js
 - [[dot-dispose()_12]] - code - src/render/enchantTable.js
 - [[dot-emitAmbient()_1]] - code - src/render/enchantTable.js
 - [[dot-enchant()]] - code - src/render/enchantTable.js
-- [[dot-lightAt()_5]] - code - src/render/enchantTable.js
+- [[dot-lightAt()_4]] - code - src/render/enchantTable.js
 - [[dot-note()_1]] - code - src/render/enchantTable.js
 - [[dot-release()_2]] - code - src/render/enchantTable.js
 - [[dot-runeTo()]] - code - src/render/enchantTable.js
@@ -29,7 +29,7 @@ members: 24
 - [[clamp01()_9]] - code - src/render/enchantTable.js
 - [[easeOut()_3]] - code - src/render/enchantTable.js
 - [[poseEnchantBook()]] - code - src/render/enchantTable.js
-- [[rnd()_14]] - code - src/render/enchantTable.js
+- [[rnd()_15]] - code - src/render/enchantTable.js
 - [[rune()]] - code - src/render/particles.js
 - [[shelfPositions()]] - code - src/render/enchantTable.js
 
@@ -41,13 +41,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_enchantTable.js]]
+- 9 edges to [[_COMMUNITY_enchantTable.js]]
+- 4 edges to [[_COMMUNITY_enchantFX.test.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_particles.js]]
 
 ## Top bridge nodes
-- [[EnchantTables]] - degree 21, connects to 2 communities
-- [[rune()]] - degree 5, connects to 2 communities
+- [[EnchantTables]] - degree 21, connects to 3 communities
+- [[rune()]] - degree 5, connects to 3 communities
+- [[poseEnchantBook()]] - degree 3, connects to 2 communities
 - [[dot-buildRig()_1]] - degree 5, connects to 1 community
 - [[clamp01()_9]] - degree 3, connects to 1 community
-- [[poseEnchantBook()]] - degree 3, connects to 1 community

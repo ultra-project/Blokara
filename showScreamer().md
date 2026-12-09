@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Screamer.js"
 type: "code"
-community: "Screamer.js"
+community: "frissons.js"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Screamerjs
+  - community/frissonsjs
 ---
 
 # showScreamer()
@@ -15,9 +15,9 @@ tags:
 - [[dot-scream()]] - `calls` [EXTRACTED]
 - [[Screamer.js]] - `contains` [EXTRACTED]
 - [[buildScreamerFace()]] - `calls` [EXTRACTED]
-- [[clamp()_2]] - `calls` [EXTRACTED]
+- [[clamp()_3]] - `calls` [EXTRACTED]
 - [[composeScreamer()]] - `calls` [EXTRACTED]
-- [[easeOut()]] - `calls` [EXTRACTED]
+- [[easeOut()_1]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Screamerjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

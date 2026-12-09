@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "isSolid"
+community: "BLOCK"
 location: "L78"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/isSolid
+  - community/BLOCK
 ---
 
 # .getBlock()
@@ -31,4 +31,4 @@ tags:
 - [[use()_2]] - `calls` [INFERRED]
 - [[use()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/isSolid
+#graphify/code #graphify/INFERRED #community/BLOCK

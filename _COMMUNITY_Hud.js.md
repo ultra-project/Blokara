@@ -9,7 +9,7 @@ members: 34
 
 ## Members
 - [[dot-applySettings()]] - code - src/ui/Hud.js
-- [[dot-constructor()_105]] - code - src/ui/Hud.js
+- [[dot-constructor()_117]] - code - src/ui/Hud.js
 - [[dot-flashHurt()]] - code - src/ui/Hud.js
 - [[dot-pickup()]] - code - src/ui/Hud.js
 - [[dot-renderHotbar()]] - code - src/ui/Hud.js
@@ -20,7 +20,7 @@ members: 34
 - [[dot-showPlace()]] - code - src/ui/Hud.js
 - [[dot-toast()]] - code - src/ui/Hud.js
 - [[dot-toggleDebug()]] - code - src/ui/Hud.js
-- [[dot-update()_37]] - code - src/ui/Hud.js
+- [[dot-update()_40]] - code - src/ui/Hud.js
 - [[dot-updateDebug()]] - code - src/ui/Hud.js
 - [[dot-updateElise()_1]] - code - src/ui/Hud.js
 - [[CARDINALS]] - code - src/ui/Hud.js
@@ -36,8 +36,8 @@ members: 34
 - [[TWILIGHT]] - code - src/ui/SkyClock.js
 - [[applySky()]] - code - src/ui/SkyClock.js
 - [[bar()]] - code - src/ui/Hud.js
-- [[headingOf()_1]] - code - src/ui/Hud.js
-- [[hex()_3]] - code - src/ui/SkyClock.js
+- [[headingOf()]] - code - src/ui/Hud.js
+- [[hex()_2]] - code - src/ui/SkyClock.js
 - [[lerp()_1]] - code - src/ui/SkyClock.js
 - [[mix()_6]] - code - src/ui/SkyClock.js
 - [[skyHtml()]] - code - src/ui/SkyClock.js
@@ -52,8 +52,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Menus.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_itemName]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_InventoryScreen]]
 - 3 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_bannerPatterns.js]]
@@ -64,4 +64,4 @@ SORT file.name ASC
 - [[dot-pickup()]] - degree 3, connects to 2 communities
 - [[Hud]] - degree 17, connects to 1 community
 - [[SkyClock.js]] - degree 11, connects to 1 community
-- [[dot-update()_37]] - degree 7, connects to 1 community
+- [[dot-update()_40]] - degree 7, connects to 1 community

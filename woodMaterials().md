@@ -12,8 +12,8 @@ tags:
 # woodMaterials()
 
 ## Connections
-- [[dot-constructor()_14]] - `calls` [EXTRACTED]
-- [[canvasTexture()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_94]] - `calls` [EXTRACTED]
+- [[canvasTexture()_1]] - `calls` [EXTRACTED]
 - [[mannequins.js]] - `contains` [EXTRACTED]
 - [[woodCanvas()]] - `calls` [EXTRACTED]
 

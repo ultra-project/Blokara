@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "events.js"
+community: "faune.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/faunejs
 ---
 
 # TRUST_CHANCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[faune.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/faunejs

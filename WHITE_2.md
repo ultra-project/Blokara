@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "mesher.js"
-location: "L788"
+community: "discFX.js"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/discFXjs
 ---
 
 # WHITE
 
 ## Connections
-- [[mesher.js]] - `contains` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

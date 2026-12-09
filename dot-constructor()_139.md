@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "light.test.js"
-location: "L137"
+community: "NetherGenerator.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lighttestjs
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lighttestjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

@@ -1,17 +1,20 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "BlockReader"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [INFERRED]
+- [[Blast]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[rayGrid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/BlockReader

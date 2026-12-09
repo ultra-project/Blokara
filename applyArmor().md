@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "armorModel.js"
+community: "stations.js"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/stationsjs
 ---
 
 # applyArmor()
@@ -26,4 +26,4 @@ tags:
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 - [[trimMaterial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

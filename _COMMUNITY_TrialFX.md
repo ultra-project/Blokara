@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 33
 ---
 
 # TrialFX
 
-**Members:** 29 nodes
+**Members:** 33 nodes
 
 ## Members
 - [[dot-ambient()_1]] - code - src/render/trialFX.js
@@ -13,6 +13,7 @@ members: 29
 - [[dot-cagePoint()]] - code - src/render/trialFX.js
 - [[dot-comet()]] - code - src/render/trialFX.js
 - [[dot-doorFrame()]] - code - src/render/trialFX.js
+- [[dot-drop()_2]] - code - src/render/trialFX.js
 - [[dot-onEgg()]] - code - src/render/trialFX.js
 - [[dot-onLocked()]] - code - src/render/trialFX.js
 - [[dot-onSpawn()]] - code - src/render/trialFX.js
@@ -27,16 +28,19 @@ members: 29
 - [[dot-onWake()]] - code - src/render/trialFX.js
 - [[dot-pool()]] - code - src/render/trialFX.js
 - [[dot-pop()_1]] - code - src/render/trialFX.js
-- [[dot-sq()]] - code - src/render/trialFX.js
+- [[dot-scan()_5]] - code - src/render/trialFX.js
+- [[dot-sq()_1]] - code - src/render/trialFX.js
 - [[dot-squareWave()]] - code - src/render/trialFX.js
 - [[dot-stepComet()]] - code - src/render/trialFX.js
 - [[dot-stepUnlock()]] - code - src/render/trialFX.js
 - [[dot-summon()]] - code - src/render/trialFX.js
+- [[dot-syncGlow()]] - code - src/render/trialFX.js
+- [[dot-syncMini()]] - code - src/render/trialFX.js
 - [[dot-tint()]] - code - src/render/trialFX.js
-- [[dot-update()_44]] - code - src/render/trialFX.js
-- [[dot-warmObjects()_7]] - code - src/render/trialFX.js
+- [[dot-update()_41]] - code - src/render/trialFX.js
+- [[dot-warmObjects()_8]] - code - src/render/trialFX.js
 - [[TrialFX]] - code - src/render/trialFX.js
-- [[rnd()_10]] - code - src/render/trialFX.js
+- [[rnd()_13]] - code - src/render/trialFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,11 +50,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_dot-scan]]
 - 3 edges to [[_COMMUNITY_trialFX.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[TrialFX]] - degree 34, connects to 3 communities
-- [[rnd()_10]] - degree 12, connects to 1 community
-- [[dot-update()_44]] - degree 5, connects to 1 community
+- [[TrialFX]] - degree 34, connects to 2 communities
+- [[rnd()_13]] - degree 12, connects to 1 community
+- [[dot-syncMini()]] - degree 3, connects to 1 community

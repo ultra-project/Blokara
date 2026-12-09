@@ -2,7 +2,7 @@
 source_file: "src/gameplay/crafting.js"
 type: "code"
 community: "crafting.js"
-location: "L122"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED

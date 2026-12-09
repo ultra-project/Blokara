@@ -1,17 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Experience

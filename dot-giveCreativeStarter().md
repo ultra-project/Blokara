@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "enchantLevel"
+community: "Player"
 location: "L169"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/enchantLevel
+  - community/Player
 ---
 
 # .giveCreativeStarter()
 
 ## Connections
-- [[dot-get()_7]] - `calls` [INFERRED]
+- [[dot-get()_4]] - `calls` [INFERRED]
 - [[dot-set()_5]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/enchantLevel
+#graphify/code #graphify/INFERRED #community/Player

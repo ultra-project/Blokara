@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager"
+community: "Vehicle.js"
 location: "L499"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/Vehiclejs
 ---
 
 # .spawnVehicle()
 
 ## Connections
-- [[dot-attach()_4]] - `calls` [INFERRED]
-- [[dot-restore()_5]] - `calls` [EXTRACTED]
+- [[dot-attach()]] - `calls` [INFERRED]
+- [[dot-restore()_8]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[Vehicle]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

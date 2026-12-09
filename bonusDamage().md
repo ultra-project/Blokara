@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "enchantLevel"
+community: "getItem"
 location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantLevel
+  - community/getItem
 ---
 
 # bonusDamage()
@@ -18,4 +18,4 @@ tags:
 - [[enchanting.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantLevel
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -9,23 +9,23 @@ members: 37
 
 ## Members
 - [[dot-animateStage()]] - code - src/ui/Intro.js
-- [[dot-constructor()_97]] - code - src/ui/Intro.js
-- [[dot-constructor()_98]] - code - src/ui/introWater.js
-- [[dot-finish()_6]] - code - src/ui/Intro.js
+- [[dot-constructor()_110]] - code - src/ui/Intro.js
+- [[dot-constructor()_111]] - code - src/ui/introWater.js
+- [[dot-finish()_5]] - code - src/ui/Intro.js
 - [[dot-frame()_1]] - code - src/ui/Intro.js
 - [[dot-level()_1]] - code - src/ui/introWater.js
 - [[dot-paint()_1]] - code - src/ui/introWater.js
-- [[dot-place()_3]] - code - src/ui/Intro.js
-- [[dot-setProgress()]] - code - src/ui/Intro.js
+- [[dot-place()_2]] - code - src/ui/Intro.js
+- [[dot-setProgress()_1]] - code - src/ui/Intro.js
 - [[dot-skip()_1]] - code - src/ui/Intro.js
-- [[dot-start()_21]] - code - src/ui/Intro.js
-- [[dot-step()_6]] - code - src/ui/introWater.js
+- [[dot-start()_28]] - code - src/ui/Intro.js
+- [[dot-step()_7]] - code - src/ui/introWater.js
 - [[dot-surface()]] - code - src/ui/introWater.js
 - [[CELL_EMPTY]] - code - src/ui/introWater.js
 - [[CELL_FILL]] - code - src/ui/introWater.js
 - [[CELL_OUTLINE]] - code - src/ui/introWater.js
-- [[FOAM]] - code - src/ui/introWater.js
-- [[GLASS]] - code - src/ui/introWater.js
+- [[FOAM_1]] - code - src/ui/introWater.js
+- [[GLASS_1]] - code - src/ui/introWater.js
 - [[INTRO_DURATION]] - code - src/ui/introWater.js
 - [[INTRO_TIMELINE]] - code - src/ui/introWater.js
 - [[Intro]] - code - src/ui/Intro.js
@@ -43,8 +43,8 @@ members: 37
 - [[intro.test.js]] - code - tests/intro.test.js
 - [[introWater.js]] - code - src/ui/introWater.js
 - [[phase()_1]] - code - src/ui/introWater.js
-- [[rng()_5]] - code - src/ui/introWater.js
-- [[smooth()_5]] - code - src/ui/introWater.js
+- [[rng()_4]] - code - src/ui/introWater.js
+- [[smooth()_3]] - code - src/ui/introWater.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,7 +55,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[intro.test.js]] - degree 11, connects to 1 community

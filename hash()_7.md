@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/items/armorTrims.js"
 type: "code"
-community: "models.js"
-location: "L12"
+community: "stations.js"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/modelsjs
+  - community/stationsjs
 ---
 
 # hash()
 
 ## Connections
-- [[models.js]] - `contains` [EXTRACTED]
+- [[armorTrims.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

@@ -12,8 +12,8 @@ tags:
 # buildHeldItem()
 
 ## Connections
+- [[dot-build()_10]] - `calls` [EXTRACTED]
 - [[dot-build()_8]] - `calls` [EXTRACTED]
-- [[dot-build()_7]] - `calls` [EXTRACTED]
 - [[dot-buildMeshes()]] - `calls` [EXTRACTED]
 - [[dot-ensureArrow()]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]

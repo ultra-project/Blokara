@@ -13,15 +13,15 @@ tags:
 
 ## Connections
 - [[FLAG]] - `imports` [EXTRACTED]
-- [[FOAM_1]] - `contains` [EXTRACTED]
+- [[FOAM]] - `contains` [EXTRACTED]
 - [[LOYAL]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
-- [[STEEL_1]] - `contains` [EXTRACTED]
+- [[STEEL]] - `contains` [EXTRACTED]
 - [[WeaponFX]] - `contains` [EXTRACTED]
 - [[bindWeaponFX()]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_1]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 - [[thrown]] - `imports` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 

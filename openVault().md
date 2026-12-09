@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "withState"
+community: "items.js"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/itemsjs
 ---
 
 # openVault()
@@ -17,4 +17,4 @@ tags:
 - [[vaultLoot()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/itemsjs

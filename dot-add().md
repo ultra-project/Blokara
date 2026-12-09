@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Experience"
-location: "L46"
+community: "Achievements"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Achievements
 ---
 
 # .add()
 
 ## Connections
-- [[Experience]] - `method` [EXTRACTED]
-- [[pointsToNext()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_46]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Achievements

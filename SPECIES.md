@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "withState"
+community: "three"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/three
 ---
 
 # SPECIES
@@ -36,4 +36,4 @@ tags:
 - [[spawnEggs.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/three

@@ -15,6 +15,7 @@ tags:
 - [[discFX.js]] - `imports` [EXTRACTED]
 - [[iconMasks.js]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
+- [[passageFX.js]] - `imports` [EXTRACTED]
 - [[trialFX.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/trialFXjs

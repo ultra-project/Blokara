@@ -12,7 +12,7 @@ tags:
 # .onBlockChanged()
 
 ## Connections
-- [[dot-get()_6]] - `calls` [EXTRACTED]
+- [[dot-get()_7]] - `calls` [EXTRACTED]
 - [[dot-lavaRate()]] - `calls` [EXTRACTED]
 - [[dot-mixLava()]] - `calls` [EXTRACTED]
 - [[dot-scheduleTick()]] - `calls` [EXTRACTED]

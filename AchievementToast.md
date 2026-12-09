@@ -13,16 +13,16 @@ tags:
 
 ## Connections
 - [[dot-assemble()]] - `method` [EXTRACTED]
-- [[dot-burst()_2]] - `method` [EXTRACTED]
-- [[dot-confetti()]] - `method` [EXTRACTED]
-- [[dot-constructor()_64]] - `method` [EXTRACTED]
+- [[dot-burst()_3]] - `method` [EXTRACTED]
+- [[dot-confetti()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_125]] - `method` [EXTRACTED]
 - [[dot-dissolve()]] - `method` [EXTRACTED]
-- [[dot-draw()]] - `method` [EXTRACTED]
+- [[dot-draw()_1]] - `method` [EXTRACTED]
 - [[dot-ensureDom()]] - `method` [EXTRACTED]
 - [[dot-next()]] - `method` [EXTRACTED]
-- [[dot-play()_1]] - `method` [EXTRACTED]
-- [[dot-resize()]] - `method` [EXTRACTED]
-- [[dot-show()_1]] - `method` [EXTRACTED]
+- [[dot-play()_4]] - `method` [EXTRACTED]
+- [[dot-resize()_1]] - `method` [EXTRACTED]
+- [[dot-show()_3]] - `method` [EXTRACTED]
 - [[AchievementsView.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

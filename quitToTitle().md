@@ -1,21 +1,21 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "frame"
-location: "L620"
+community: "main.js"
+location: "L627"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/mainjs
 ---
 
 # quitToTitle()
 
 ## Connections
 - [[dot-setReady()]] - `calls` [INFERRED]
-- [[dot-show()_3]] - `calls` [INFERRED]
+- [[dot-show()_1]] - `calls` [INFERRED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[save()]] - `calls` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/mainjs

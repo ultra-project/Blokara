@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "isSolid"
-location: "L90"
+community: "blockTextures.js"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/blockTexturesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-remove()]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

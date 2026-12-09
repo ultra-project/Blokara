@@ -1,0 +1,18 @@
+---
+source_file: "src/render/passageFX.js"
+type: "code"
+community: "PassageFX"
+location: "L204"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/PassageFX
+---
+
+# .onRefused()
+
+## Connections
+- [[dot-sq()]] - `calls` [EXTRACTED]
+- [[PassageFX]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/PassageFX

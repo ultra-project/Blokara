@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "ignite"
+community: "voltite.js"
 location: "L587"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ignite
+  - community/voltitejs
 ---
 
 # explosiveUse()
@@ -15,4 +15,4 @@ tags:
 - [[ignite()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ignite
+#graphify/code #graphify/EXTRACTED #community/voltitejs
