@@ -3987,6 +3987,171 @@
     "shape": "rocket",
     "color": "#c83a2a"
    }
+  },
+  {
+   "key": "fleche_soin",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "soin",
+     "amount": 8
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#f0455a"
+   }
+  },
+  {
+   "key": "fleche_regeneration",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "regeneration",
+     "seconds": 45
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#e07ab4"
+   }
+  },
+  {
+   "key": "fleche_rapidite",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "rapidite",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#7cc8f0"
+   }
+  },
+  {
+   "key": "fleche_force",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "force",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#a8323a"
+   }
+  },
+  {
+   "key": "fleche_resistance_feu",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "resistance_feu",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#f0a03a"
+   }
+  },
+  {
+   "key": "fleche_respiration",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "respiration",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#3a8ad8"
+   }
+  },
+  {
+   "key": "fleche_vision_nocturne",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "vision_nocturne",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#2a3ab0"
+   }
+  },
+  {
+   "key": "fleche_saut",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "saut",
+     "seconds": 180
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5ae07a"
+   }
+  },
+  {
+   "key": "fleche_poison",
+   "kind": "material",
+   "stack": 64,
+   "arrow": {
+    "effect": {
+     "type": "poison",
+     "seconds": 45
+    }
+   },
+   "icon": {
+    "shape": "arrow_tipped",
+    "color": "#5a8a2a"
+   }
+  },
+  {
+   "key": "etiquette",
+   "kind": "gadget",
+   "stack": 64,
+   "icon": {
+    "shape": "name_tag",
+    "color": "#e8dcc0",
+    "spots": "#8a8a8a"
+   }
+  },
+  {
+   "key": "laisse",
+   "kind": "gadget",
+   "stack": 64,
+   "icon": {
+    "shape": "lead",
+    "color": "#c8a878",
+    "spots": "#6ac85a"
+   }
+  },
+  {
+   "key": "selle",
+   "kind": "gadget",
+   "stack": 1,
+   "icon": {
+    "shape": "saddle",
+    "color": "#8b5a2b",
+    "spots": "#c8c8c8"
+   }
   }
  ]
 }

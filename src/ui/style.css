@@ -791,3 +791,8 @@ body.cinematic::before, body.cinematic::after { height: 11vh; }
 @media (prefers-reduced-motion: reduce) { .loader-grid .lc, .loader-hop i { animation: none; } }
 .creative-list .chunks { display: flex; flex-direction: column; gap: 6px; }
 .creative-list .inv-grid.chunk { content-visibility: auto; contain-intrinsic-size: auto 290px; }
+
+/* --- Étiquette (src/ui/NameTagEditor.js) ------------------------------------------------- */
+.nametag-board { background: linear-gradient(#efe4c8, #d8c8a0); box-shadow: inset 0 0 0 3px rgba(90, 80, 60, 0.35); }
+.nametag-input { font-family: monospace; letter-spacing: 1px; }
+.sign-actions .btn + .btn { margin-left: 10px; }

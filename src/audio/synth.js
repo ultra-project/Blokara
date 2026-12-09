@@ -681,3 +681,83 @@ export function fireworkSound(ctx, out, t) {
   }
   return 1.8;
 }
+
+// --- Lot 5d : flèches à effets, étiquette, laisse, selle --------------------------------------------------
+
+/** Flèche à effet qui touche : petit choc mat et grappe de tintements cristallins. */
+export function tippedHitSound(ctx, out, t) {
+  noise(ctx, t, 0.12, 'pink').connect(filter(ctx, 'lowpass', 1400, 0.8)).connect(envAD(ctx, t, 0.002, 0.1, 0.4)).connect(out);
+  for (let i = 0; i < 6; i++) {
+    const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = rand(1800, 4200);
+    const s = t + 0.02 + i * rand(0.02, 0.05);
+    o.connect(envAD(ctx, s, 0.002, 0.3, 0.06)).connect(out); o.start(s); o.stop(s + 0.34);
+  }
+  return 0.6;
+}
+
+/** Créature nommée : arpège qui monte, scintillement par-dessus. */
+export function nameSound(ctx, out, t) {
+  [0, 4, 7, 12, 16].forEach((m, i) => {
+    const f = 660 * 2 ** (m / 12), s = t + i * 0.07;
+    const o = ctx.createOscillator(); o.type = 'triangle'; o.frequency.value = f;
+    o.connect(envAD(ctx, s, 0.004, 0.45, 0.12)).connect(out); o.start(s); o.stop(s + 0.5);
+  });
+  for (let i = 0; i < 7; i++) {
+    const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = rand(3000, 5200);
+    const s = t + 0.38 + rand(0, 0.25);
+    o.connect(envAD(ctx, s, 0.002, 0.2, 0.05)).connect(out); o.start(s); o.stop(s + 0.24);
+  }
+  return 0.9;
+}
+
+/** Corde qu'on noue ou qu'on tend : deux frottements grinçants. */
+export function ropeSound(ctx, out, t) {
+  for (let i = 0; i < 2; i++) {
+    const s = t + i * 0.12;
+    const f = filter(ctx, 'bandpass', rand(500, 800), 4);
+    f.frequency.setValueAtTime(rand(450, 650), s);
+    f.frequency.linearRampToValueAtTime(rand(900, 1300), s + 0.1);
+    noise(ctx, s, 0.14).connect(f).connect(envAD(ctx, s, 0.01, 0.12, 0.5)).connect(out);
+  }
+  return 0.35;
+}
+
+/** Laisse qui casse : claquement sec et corde qui vibre en retombant. */
+export function snapSound(ctx, out, t) {
+  noise(ctx, t, 0.06).connect(filter(ctx, 'highpass', 1800, 0.7)).connect(envAD(ctx, t, 0.001, 0.05, 0.6)).connect(out);
+  const o = sweepOsc(ctx, t, 'sawtooth', rand(380, 440), 110, 0.35);
+  o.connect(filter(ctx, 'lowpass', 1600, 2)).connect(envAD(ctx, t, 0.002, 0.32, 0.22)).connect(out);
+  return 0.45;
+}
+
+/** Selle posée : cuir qui claque sur le dos, puis grince. */
+export function saddleSound(ctx, out, t) {
+  noise(ctx, t, 0.18, 'pink').connect(filter(ctx, 'lowpass', 700, 1)).connect(envAD(ctx, t, 0.003, 0.15, 0.8)).connect(out);
+  sweepOsc(ctx, t, 'sine', 140, 70, 0.18).connect(envAD(ctx, t, 0.002, 0.16, 0.5)).connect(out);
+  const s = t + 0.22;
+  const f = filter(ctx, 'bandpass', 600, 6);
+  f.frequency.setValueAtTime(420, s);
+  f.frequency.linearRampToValueAtTime(760, s + 0.2);
+  noise(ctx, s, 0.22).connect(f).connect(envAD(ctx, s, 0.02, 0.18, 0.4)).connect(out);
+  // Boucles d'acier qui tintent.
+  for (let i = 0; i < 2; i++) {
+    const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = rand(2200, 2800);
+    const b = t + 0.08 + i * 0.09;
+    o.connect(envAD(ctx, b, 0.002, 0.15, 0.08)).connect(out); o.start(b); o.stop(b + 0.18);
+  }
+  return 0.6;
+}
+
+/** En selle : grincement du cuir et deux coups de sabot. */
+export function mountSound(ctx, out, t) {
+  const f = filter(ctx, 'bandpass', 520, 5);
+  f.frequency.setValueAtTime(380, t);
+  f.frequency.linearRampToValueAtTime(700, t + 0.25);
+  noise(ctx, t, 0.28).connect(f).connect(envAD(ctx, t, 0.03, 0.22, 0.4)).connect(out);
+  for (let i = 0; i < 2; i++) {
+    const s = t + 0.15 + i * 0.13;
+    sweepOsc(ctx, s, 'sine', 200, 80, 0.1).connect(envAD(ctx, s, 0.001, 0.09, 0.5)).connect(out);
+    noise(ctx, s, 0.05).connect(filter(ctx, 'bandpass', 1200, 1.5)).connect(envAD(ctx, s, 0.001, 0.04, 0.3)).connect(out);
+  }
+  return 0.5;
+}
