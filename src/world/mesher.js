@@ -144,6 +144,17 @@ export function connectsTo(def, n) {
   return false;
 }
 
+/** Voisins d'une rampe de fer (modèle 'pole') : rampe au-dessus, en dessous, plafond plein. */
+export const POLE = { up: 1, down: 2, ceiling: 4, floor: 8 };
+/** Variante du motif « metal » de chaque pièce de la rampe (shader de terrain : 16 fût, 17 manchon, 18 platine, 19 boulon, 20 bouchon). */
+export const POLE_PART = { shaft: 16, collar: 17, plate: 18, bolt: 19, cap: 20 };
+export function poleMask(get) {
+  const above = BLOCK_DEFS[get(0, 1, 0)], below = BLOCK_DEFS[get(0, -1, 0)];
+  return (above?.model === 'pole' ? POLE.up : 0) | (below?.model === 'pole' ? POLE.down : 0)
+    | (above?.fullCube && above.layer === 'opaque' ? POLE.ceiling : 0)
+    | (below?.solid && below.model !== 'pole' ? POLE.floor : 0);
+}
+
 /** Masque de connexions d'un bloc à partir d'une fonction `get(dx, dy, dz) → numéro` de ses voisins. */
 export function connectionMask(def, get) {
   let m = 0;
@@ -422,6 +433,25 @@ function computeBoxes(def, conn) {
       if (st.axis === 'x') return links.map((b) => [b[1], b[0], b[2], b[4], b[3], b[5]]);
       if (st.axis === 'z') return links.map((b) => [b[0], b[2], b[1], b[3], b[5], b[4]]);
       return links;
+    }
+    case 'pole': {
+      // Rampe de fer : tube d'acier de 4 pixels. `conn` : POLE.up / POLE.down (rampe au-dessus / en
+      // dessous), POLE.ceiling (plafond plein au-dessus), POLE.floor (posée sur un bloc : la platine). Manchon d'accouplement à chaque jointure,
+      // platine boulonnée en tôle larmée au pied, platine de plafond ou bouchon poli en haut.
+      const up = conn & POLE.up;
+      const out = [B(6, conn & POLE.floor ? 1 : 0, 6, 10, up || conn & POLE.ceiling ? 16 : 15, 10, 'shaft')];
+      if (!(conn & POLE.floor)) out.push(B(5, 0, 5, 11, 2, 11, 'collar'));
+      else {
+        out.push(B(2, 0, 2, 14, 1, 14, 'plate'), B(5, 1, 5, 11, 3, 11, 'collar'));
+        for (const [bx, bz] of [[3, 3], [12, 3], [3, 12], [12, 12]]) out.push(B(bx, 1, bz, bx + 1, 1.5, bz + 1, 'bolt'));
+      }
+      if (!up) {
+        if (conn & POLE.ceiling) {
+          out.push(B(3, 15, 3, 13, 16, 13, 'plate'), B(5, 13, 5, 11, 15, 11, 'collar'));
+          for (const [bx, bz] of [[4, 4], [11, 4], [4, 11], [11, 11]]) out.push(B(bx, 14.5, bz, bx + 1, 15, bz + 1, 'bolt'));
+        } else out.push(B(5, 14, 5, 11, 15, 11, 'collar'), B(6.5, 15, 6.5, 9.5, 16, 9.5, 'cap'));
+      }
+      return out;
     }
     case 'tripwire': {
       const y = st.powered ? 1 : 1.5;
@@ -856,6 +886,13 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       // Citrouille sculptée (variante 1) ou citrouille-lanterne (variante 2, visage lumineux) : visage sur la face `facing`.
       const d = DIRS[st.facing];
       const front = FACES.findIndex((f) => f.dir[0] === d[0] && f.dir[1] === 0 && f.dir[2] === d[2]);
+      if (def.key === 'spectre_desseche') {
+        // Spectre desséché (motif du sable des âmes, variantes 20 et plus) : 20 + stade d'hydratation (0 à 2),
+        // + 10 sur la face qui porte le visage.
+        const stage = Number(st.eau ?? 0);
+        pushBox(t, def, x, y, z, [0, 0, 0, 1, 1, 1], tint, { variant: (f) => (f === front ? 30 + stage : 20 + stage) });
+        return;
+      }
       const v = def.light > 0 ? 2 : 1;
       pushBox(t, def, x, y, z, [0, 0, 0, 1, 1, 1], tint, { variant: (f) => (f === front ? v : 0) });
       return;
@@ -897,8 +934,10 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
     }
     case 'rail': {
       // À plat, juste au-dessus du sol ; l'image de chaque état (droit ou virage) est déjà orientée.
-      const yy = y + 0.02;
-      pushQuad(t, [x, yy, z + 1, x + 1, yy, z + 1, x + 1, yy, z, x, yy, z], 0, 1, 0, WHITE, def.patternId + VARIANT * SPRITE_TILE[def.num], FACE_SPRITE, UV_FULL, tint, sky, blk, true);
+      // Pente (an, ae, as, aw) : le bord du côté montant est un bloc plus haut.
+      const yy = y + 0.02, up = st.shape?.[0] === 'a' ? st.shape[1] : null;
+      const h = (cx, cz) => yy + (up === 'n' ? 1 - cz : up === 's' ? cz : up === 'e' ? cx : up === 'w' ? 1 - cx : 0);
+      pushQuad(t, [x, h(0, 1), z + 1, x + 1, h(1, 1), z + 1, x + 1, h(1, 0), z, x, h(0, 0), z], 0, 1, 0, WHITE, def.patternId + VARIANT * SPRITE_TILE[def.num], FACE_SPRITE, UV_FULL, tint, sky, blk, true);
       return;
     }
     case 'lily': {
@@ -959,6 +998,13 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
           variant: (f) => (f === big || f === big + 1 ? (bars ? 1 : 0) : (bars ? 2 : 1)),
           cull: SAME_MODEL(def),
         });
+      }
+      return;
+    }
+    case 'pole': {
+      const conn = poleMask((dx, dy, dz) => at(x + dx, y + dy, z + dz));
+      for (const b of modelBoxes(def, conn)) {
+        pushBox(t, def, x, y, z, b, tint, { variant: POLE_PART[b[6]] ?? 16, color: b[6] === 'plate' || b[6] === 'collar' ? def.bottom : undefined });
       }
       return;
     }

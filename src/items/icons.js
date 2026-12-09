@@ -2,7 +2,7 @@
 // Blocs : petit cube isométrique, boîtes isométriques (escaliers, dalles…) ou sprite plat (plantes, portes…). Objets : silhouettes pixel-art 16×16 colorées selon le matériau.
 import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
-import { modelBoxes, CONN, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
+import { modelBoxes, CONN, POLE, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
 import { MASKS_OBJETS } from './iconMasks.js';
 import { drawFlowerSprite, drawSunflowerHead, drawBlackRose } from './flowerSprites.js';
 
@@ -161,10 +161,12 @@ const MASKS = {
     '................', '................', '...........ooo..', '..........oHHHo.', '.........oHhhwo.', '........oHhhDo..', '.......oHhhDo...', '......oSShDo....', '.....oSSSDo.....', '....oHhhDo......', '...oHhhDo.......', '..oHhhDo........', '..ohhDo.........', '..oDDo..........', '...oo...........', '................'],
   crossbow: [
     '................', '..ooo.......ooo.', '.oSSSo.....oSSo.', '.oSssSo...oSsSo.', '..oSssSo.oSsSo..', '...oSsSSoSsSo...', '....oSSHhSSo....', '.....oSHhSo.....', '....oSoHhoSo....', '...oSo.oswo.....', '..oSo...oswo....', '..oo.....oswo...', '..........osSo..', '...........osSo.', '............oSo.', '.............o..'],
+  // Wagonnet de mine : caisse de planches (couleur de l'objet), rebord et feuillards de fer, roues, lanterne.
   minecart: [
-    '................', '................', '................', '.oooooooooooooo.', '.oHHHHHHHHHHHHo.', '.oHggggggggggDo.', '.oHggggggggggDo.', '.ohhhhhhhhhhhDo.', '.ohhhhhhhhhhhDo.', '..oDhhhhhhhhDo..', '..oDDDDDDDDDDo..', '...oooooooooo...', '...oGgo..oGgo...', '...oggo..oggo...', '....oo....oo....', '................'],
+    '................', '.............oo.', '.GGGGGGGGGGGoyo.', '.oggggggggggoyo.', '.gHhhhhhhhhhhDg.', '.ghhhhhhhhhhhDg.', '.gSSSSSSSSSSSSg.', '.gGggGggGggGggg.', '..ghhhhhhhhhDg..', '..gSSSSSSSSSSg..', '..ghhhhhhhhhDg..', '..gggggggggggg..', '..oGgo....oGgo..', '..ogGo....ogGo..', '...oo......oo...', '................'],
+  // Barque à clin vue de côté : étrave relevée, virures, œuvres vives goudronnées, un aviron.
   boat: [
-    '................', '................', '................', '................', '.oo..........oo.', '.oHo........oHo.', '.ohHooooooooHho.', '.ohhSSSSSSSShho.', '.oDhhhhhhhhhhDo.', '..oDhhhhhhhhDo..', '...oDDhhhhDDo...', '....oooooooo....', '................', '................', '................', '................'],
+    '................', '................', '................', '..oo............', '..oso...........', '...oso.......oo.', '....oso.....oHo.', 'oo...osoooooHho.', 'oHooooooHHHHhho.', 'ohHHHHHHhhhhhDo.', '.ohhhhhhhhhhhDo.', '.oDDDDDDDDDDDDo.', '..ohhhhhhhhhDo..', '...okkkkkkkko...', '....oooooooo....', '................'],
   shield: [
     '................', '..oooooooooooo..', '..oHHHHsHHHHHo..', '..oHhhhsShhhDo..', '..oHhhhsShhhDo..', '..oHhhhsShhhDo..', '..ossssssSSSSo..', '..oSSSSsSSSSSo..', '..oHhhhsShhhDo..', '...oHhhsShhDo...', '...oHhhsShhDo...', '....oHhsShDo....', '.....oHsSDo.....', '......oSSo......', '.......oo.......', '................'],
 };
@@ -296,9 +298,17 @@ function drawRail(p, shape, metal, tie, boost, mark = null) {
   const hi = sh(metal, 1.25), lo = sh(metal, 0.7), dark = sh(tie, 0.7);
   if (shape === 'ns' || shape === 'ew') {
     const put = (a, b, col) => (shape === 'ns' ? p.set(a, b, col) : p.set(b, a, col));
-    for (const y of [1, 5, 9, 13]) for (let x = 1; x <= 14; x++) { put(x, y, tie); put(x, y + 1, dark); }
+    // Traverses de bois : veinage, bouts plus sombres, une fente ; selles d'acier et crampons sous les rails.
+    const plate = sh(metal, 0.5), spike = sh(metal, 0.85);
+    for (const y of [1, 5, 9, 13]) for (let x = 1; x <= 14; x++) {
+      const grain = ((x * 7 + y * 3) % 5 === 0 ? 0.86 : 1) * (x === 1 || x === 14 ? 0.8 : 1);
+      put(x, y, sh(tie, grain * 1.06)); put(x, y + 1, sh(dark, grain));
+      if (x >= 2 && x <= 5 && y === 9) put(x + 6, y, sh(tie, 0.72)); // fente du bois
+    }
+    for (const y of [1, 5, 9, 13]) for (const x of [2, 5, 11, 14]) { put(x, y, plate); put(x, y + 1, plate); }
+    for (const y of [1, 5, 9, 13]) for (const x of [2, 14]) put(x, y, spike);
     for (let y = 0; y < 16; y++) {
-      for (const x of [3, 12]) { put(x, y, hi); put(x + 1, y, lo); }
+      for (const x of [3, 12]) { put(x, y, (y + x) % 7 === 0 ? sh(hi, 0.92) : hi); put(x + 1, y, lo); }
       if (boost && y % 4 === 2) for (let x = 6; x <= 9; x++) put(x, y, [220, 60, 40]); // repères rouges
     }
     // Rail détecteur : une plaque au milieu ; rail déclencheur : une barre de voltite (vive si alimenté).
@@ -477,7 +487,9 @@ function drawVegetation(p, def, key, st, c, r) {
 /** Décalage horizontal d'une tige de liane à la rangée y, périodique sur 16 px (raccord exact entre blocs empilés). */
 const vineSway = (y, phase, amp) => Math.round(Math.sin((y / 16) * Math.PI * 2 + phase) * amp);
 
-const shapeIsCurve = (shape) => shape && shape !== 'ns' && shape !== 'ew';
+const shapeIsCurve = (shape) => shape && shape !== 'ns' && shape !== 'ew' && shape[0] !== 'a';
+/** Pente (an, as, ae, aw) : la même image que le rail droit dans son axe. */
+const railImage = (shape) => (shape?.[0] === 'a' ? (shape[1] === 'n' || shape[1] === 's' ? 'ns' : 'ew') : shape ?? 'ns');
 
 /** Image 16×16 d'un état de bloc (modèles cross, crop, lily, vine, rail). */
 export function spritePixels(num) {
@@ -492,7 +504,7 @@ export function spritePixels(num) {
     const lit = [230, 40, 30], dim = [110, 30, 24];
     const mark = def.detector ? { color: st.powered ? [200, 70, 60] : [150, 150, 156], edge: lit.map((v, i) => (st.powered ? v : dim[i])) }
       : def.activator ? { color: st.powered ? lit : dim } : null;
-    drawRail(p, st.shape ?? 'ns', c, toByte(def.side), !!def.boost, mark);
+    drawRail(p, railImage(st.shape), c, toByte(def.side), !!def.boost, mark);
     if (mark && shapeIsCurve(st.shape)) for (let a = 6; a <= 9; a++) for (let b = 6; b <= 9; b++) p.set(a, b, mark.color);
     return p.d;
   }
@@ -1387,6 +1399,24 @@ export function dynamitePixel(face, px, py, paper, grain = 0.5) {
 }
 
 function blockPixel(def, fi, x, y, color, k, flat = false) {
+  if (def.key === 'spectre_desseche') {
+    // Spectre desséché : mêmes plis, craquelures et visage endormi que le shader de terrain (stade 0).
+    const [px, py] = facePx(fi, x, y, flat);
+    const g = hashPix(px, py, 71);
+    let kk = ((py + Math.floor(1.6 * Math.sin(px * 0.75 + py * 0.35))) % 3 + 3) % 3;
+    kk = (kk === 0 ? 0.72 : kk === 1 ? 1.1 : 0.95) * (0.9 + g * 0.17);
+    if (hashPix(px >> 1, py >> 1, 73 + fi) > 0.84 && g > 0.35) kk *= 0.68;
+    let col = color;
+    if (fi === 1 || flat) {
+      const lid = py === 9 && ((px >= 3 && px <= 6) || (px >= 9 && px <= 12));
+      const lash = py === 8 && [3, 5, 10, 12].includes(px);
+      const mouth = (py === 4 && px >= 6 && px <= 9) || (py === 3 && (px === 5 || px === 10));
+      const tear = (px === 4 || px === 11) && py >= 5 && py <= 7;
+      if (lid || lash || mouth) { col = [0.17, 0.14, 0.15]; kk = 1; }
+      else if (tear) { col = [0.93, 0.92, 0.88]; kk = 1; }
+    }
+    return [col, kk * (flat ? 1 : [1, 0.8, 0.62][fi])];
+  }
   if (def.pattern === 'dynamite') {
     const [px, py] = facePx(fi, x, y, flat);
     const face = fi === 0 ? 0 : 2;
@@ -1531,6 +1561,8 @@ function iconBoxes(def) {
       const s = (b, dx) => [(b[0] + dx) / 2, b[1], b[2], (b[3] + dx) / 2, b[4], b[5], b[6]];
       return [...foot.map((b) => s(b, 0)), ...head.map((b) => s(b, 1))].map((b) => [b[0], b[1] * 0.9, b[2], b[3], b[4] * 0.9 + 0.05, b[5], b[6]]);
     }
+    // Rampe de fer : un simple tronçon de tube (la platine n'apparaît que posée sur un bloc).
+    case 'pole': return modelBoxes(def, POLE.up | POLE.down);
     default: return modelBoxes(def);
   }
 }

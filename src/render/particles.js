@@ -5,7 +5,8 @@
 // fixe : des tableaux typés alloués une fois, les particules vivantes tassées au début, aucune
 // allocation par image. Quand le pool est plein, les plus anciennes sont recyclées.
 import * as THREE from 'three';
-import { BLOCK_DEFS } from '../world/blocks.js';
+import { BLOCK_DEFS, BASES } from '../world/blocks.js';
+import { getItem } from '../items/items.js';
 
 /**
  * Dessin du point : carré (éclat), rond flou (fumée), cœur, bulle, lueur (étincelle), rune.
@@ -318,6 +319,63 @@ export class ParticleSystem {
       this.chip(num, x + Math.cos(a) * 0.25, y + 0.05, z + Math.sin(a) * 0.25,
         Math.cos(a) * s, rnd(0.6, 1.8), Math.sin(a) * s, light, rnd(0.05, 0.09), rnd(0.25, 0.5));
     }
+  }
+
+  /**
+   * Sillage d'une barque : écume qui s'ouvre en V à l'étrave et s'étale derrière le tableau, gouttes
+   * projetées par la proue quand elle va vite. `yaw` : cap (avant vers +Z à 0).
+   */
+  boatWake(x, y, z, yaw, speed) {
+    const fx = Math.sin(yaw), fz = Math.cos(yaw), k = Math.min(1, speed / 7);
+    const light = this.lightAt(x, y + 0.5, z);
+    const foam = (px, pz, vx, vz, life, size) => {
+      const w = light * rnd(0.88, 1.02);
+      this.pool.spawn(px, y + 0.02, pz, vx, 0, vz, life, size, 0.9 * w, 0.95 * w, 1.0 * w, 0.75, SHAPE.SQUARE, 0, 1.6, FLAG.FADE, 0.9);
+    };
+    for (const side of [1, -1]) {
+      // Moustaches d'étrave : l'eau s'écarte des deux côtés de la proue.
+      const bx = x + fx * 1.3 + fz * side * 0.25, bz = z + fz * 1.3 - fx * side * 0.25;
+      if (Math.random() < 0.5 + k * 0.5) foam(bx, bz, fz * side * speed * 0.35 - fx * speed * 0.2, -fx * side * speed * 0.35 - fz * speed * 0.2, rnd(0.6, 1.1), rnd(0.07, 0.12));
+      // Remous derrière le tableau.
+      const sx = x - fx * 1.25 + fz * side * rnd(0, 0.45), sz = z - fz * 1.25 - fx * side * rnd(0, 0.45);
+      foam(sx, sz, fz * side * 0.3 - fx * 0.4, -fx * side * 0.3 - fz * 0.4, rnd(1.0, 1.8), rnd(0.08, 0.15));
+    }
+    if (speed > 4.5 && Math.random() < k) {
+      const s = rnd(0.4, 1.2) * (Math.random() < 0.5 ? 1 : -1);
+      this.pool.spawn(x + fx * 1.35, y + 0.1, z + fz * 1.35, fz * s + fx * speed * 0.6, rnd(1.4, 2.6), -fx * s + fz * speed * 0.6,
+        rnd(0.35, 0.6), rnd(0.04, 0.07), 0.7 * light, 0.85 * light, 1.0 * light, 0.85, SHAPE.SQUARE, GRAVITY, 0.3, FLAG.SHRINK);
+    }
+  }
+
+  /** Coup de rame : la pelle entre dans l'eau, petite gerbe et cercle d'écume. */
+  oarSplash(x, y, z) {
+    const light = this.lightAt(x, y + 0.5, z);
+    for (let i = 0; i < 7; i++) {
+      const a = Math.random() * Math.PI * 2, s = rnd(0.3, 1.1);
+      this.pool.spawn(x, y + 0.05, z, Math.cos(a) * s, rnd(1.2, 2.6), Math.sin(a) * s, rnd(0.3, 0.55), rnd(0.035, 0.06),
+        0.7 * light, 0.86 * light, 1.0 * light, 0.85, SHAPE.SQUARE, GRAVITY, 0.3, FLAG.SHRINK);
+    }
+    for (let i = 0; i < 6; i++) {
+      const a = (i / 6) * Math.PI * 2;
+      this.pool.spawn(x + Math.cos(a) * 0.12, y + 0.02, z + Math.sin(a) * 0.12, Math.cos(a) * 0.5, 0, Math.sin(a) * 0.5,
+        rnd(0.7, 1.1), rnd(0.06, 0.09), 0.9 * light, 0.95 * light, light, 0.7, SHAPE.SQUARE, 0, 1.5, FLAG.FADE, 0.8);
+    }
+  }
+
+  /** Étincelles de roues (freinage, virage serré à grande vitesse, butée). */
+  wheelSparks(x, y, z, n = 3) {
+    for (let i = 0; i < n * 3; i++) {
+      const a = Math.random() * Math.PI * 2, s = rnd(1, 3.5);
+      this.spark(x + rnd(-0.35, 0.35), y, z + rnd(-0.35, 0.35), Math.cos(a) * s, rnd(0.8, 3), Math.sin(a) * s, rnd(0.2, 0.45), rnd(0.03, 0.06), 14);
+    }
+  }
+
+  /** Véhicule cassé : éclats de planches (et de fer pour le wagonnet). */
+  vehicleBreak(x, y, z, type, wood = 'chene') {
+    const planks = BASES[`planches_${wood}`]?.first ?? BASES.planches_chene?.first;
+    const iron = BASES.bloc_fer?.first;
+    for (const [dx, dz] of [[0, -0.6], [0, 0.6], [0, 0]]) if (planks !== undefined) this.blockBreak(x - 0.5 + dx, y, z - 0.5 + dz, planks, 14);
+    if (type === 'wagonnet' && iron !== undefined) this.blockBreak(x - 0.5, y, z - 0.5, iron, 14);
   }
 
   /** Éclaboussure : gouttes projetées en couronne et quelques bulles. */
@@ -1278,6 +1336,447 @@ export class ParticleSystem {
     }
   }
 
+  // --- Lot 6e : nuageons, automate de cuivre, gélisoufre, flétrisseur -------------------------------------------
+
+  /** Couleur [r, g, b] (0 à 1) d'un objet : celle du bloc, ou celle de son icône. */
+  itemColor(id) {
+    const it = getItem(id);
+    if (it && typeof it.block === 'number' && BLOCK_DEFS[it.block]) return BLOCK_DEFS[it.block].side;
+    const hex = it?.icon?.color;
+    if (typeof hex === 'string' && hex[0] === '#') {
+      const n = parseInt(hex.slice(1), 16);
+      return [((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255];
+    }
+    return [0.85, 0.78, 0.6];
+  }
+
+  /** Spectre desséché qui boit : gouttelettes bleues aspirées de tous côtés, bulles qui remontent sa peau. */
+  hydrate(x, y, z, stage = 1) {
+    const light = this.lightAt(x, y, z);
+    for (let i = 0; i < 14 + stage * 6; i++) {
+      const a = rnd(0, Math.PI * 2), r = rnd(0.9, 1.6), h = rnd(-0.5, 0.5);
+      this.pool.spawn(x + Math.cos(a) * r, y + h, z + Math.sin(a) * r, -Math.cos(a) * r * 2.4, -h * 2.4, -Math.sin(a) * r * 2.4,
+        0.42, rnd(0.05, 0.08), 0.45 * light, 0.7 * light, 1.0 * light, 0.95, i % 4 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 0, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 6 + stage * 3; i++) {
+      this.pool.spawn(x + rnd(-0.45, 0.45), y + rnd(-0.5, 0.2), z + rnd(-0.45, 0.45), 0, rnd(0.6, 1.4), 0,
+        rnd(0.6, 1.1), rnd(0.04, 0.07), 0.85, 0.95, 1, 0.9, SHAPE.BUBBLE, -0.5, 0.5, FLAG.FADE);
+    }
+  }
+
+  /**
+   * Éclosion du nuageonnet : la peau sèche éclate en écailles grises qui retombent, une gerbe d'eau gicle,
+   * un nuage de bouffées blanches s'arrondit, une couronne d'étincelles tourne et s'élève.
+   */
+  cloudBirth(x, y, z) {
+    const density = this.pool.density;
+    this.pool.density = 1;
+    const light = this.lightAt(x, y, z);
+    for (let i = 0; i < 28; i++) {
+      const g = rnd(0.48, 0.62);
+      this.pool.spawn(x + rnd(-0.4, 0.4), y + rnd(-0.4, 0.4), z + rnd(-0.4, 0.4), rnd(-3.5, 3.5), rnd(2, 6), rnd(-3.5, 3.5),
+        rnd(0.9, 1.5), rnd(0.07, 0.12), g * light, g * 0.93 * light, g * 0.86 * light, 1, SHAPE.SQUARE, GRAVITY, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 24; i++) {
+      const a = (i / 24) * Math.PI * 2;
+      this.pool.spawn(x, y - 0.3, z, Math.cos(a) * 4, rnd(3, 5), Math.sin(a) * 4, rnd(0.6, 0.9), rnd(0.05, 0.08),
+        0.55 * light, 0.78 * light, 1 * light, 0.9, SHAPE.SQUARE, GRAVITY, 0.8, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 26; i++) {
+      const a = rnd(0, Math.PI * 2), e = rnd(-0.6, 1), c = Math.sqrt(1 - e * e), sp = rnd(1, 2.4), w = rnd(0.9, 1);
+      this.pool.spawn(x, y, z, Math.cos(a) * c * sp, e * sp + 0.5, Math.sin(a) * c * sp, rnd(1.2, 2), rnd(0.3, 0.55),
+        w * light, w * light, light, 0.75, SHAPE.SOFT, -0.2, 1.8, FLAG.FADE, 1.6);
+    }
+    for (let i = 0; i < 30; i++) {
+      const a = (i / 30) * Math.PI * 2, r = 0.9;
+      this.pool.spawn(x + Math.cos(a) * r, y + i * 0.03, z + Math.sin(a) * r, -Math.sin(a) * 2.2, 1.8, Math.cos(a) * 2.2,
+        rnd(0.8, 1.2), rnd(0.06, 0.1), 1, 1, 0.85, 1, i % 3 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 1, FLAG.FADE | FLAG.SHRINK);
+    }
+    this.pool.density = density;
+  }
+
+  /** Le nuageonnet devient grand : une explosion de bouffées blanches en anneau, puis une pluie d'étincelles. */
+  cloudGrow(x, y, z) {
+    const density = this.pool.density;
+    this.pool.density = 1;
+    const light = this.lightAt(x, y, z);
+    for (let i = 0; i < 48; i++) {
+      const a = (i / 48) * Math.PI * 2;
+      this.pool.spawn(x, y, z, Math.cos(a) * 6, rnd(-0.5, 0.5), Math.sin(a) * 6, rnd(0.8, 1.2), rnd(0.12, 0.2),
+        light, light, light, 1, i % 4 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 3, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 36; i++) {
+      const a = rnd(0, Math.PI * 2), e = rnd(-1, 1), c = Math.sqrt(1 - e * e), sp = rnd(1.5, 3.5);
+      this.pool.spawn(x + Math.cos(a) * c, y + e, z + Math.sin(a) * c, Math.cos(a) * c * sp, e * sp, Math.sin(a) * c * sp,
+        rnd(1.4, 2.2), rnd(0.5, 0.9), 0.97 * light, 0.98 * light, light, 0.7, SHAPE.SOFT, -0.1, 1.6, FLAG.FADE, 1.7);
+    }
+    for (let i = 0; i < 26; i++) {
+      this.pool.spawn(x + rnd(-2, 2), y + rnd(1, 2.5), z + rnd(-2, 2), rnd(-0.4, 0.4), rnd(-1.2, -0.4), rnd(-0.4, 0.4),
+        rnd(1, 1.8), rnd(0.06, 0.1), 1, 0.95, 0.7, 1, SHAPE.GLOW, 0.5, 0.6, FLAG.FADE | FLAG.SHRINK);
+    }
+    this.pool.density = density;
+  }
+
+  /** Boule de neige donnée : flocons qui jaillissent et petits cœurs. */
+  cloudFeed(x, y, z, w = 1) {
+    for (let i = 0; i < 18; i++) {
+      this.pool.spawn(x + rnd(-0.3, 0.3) * w, y + rnd(-0.2, 0.3) * w, z + rnd(-0.3, 0.3) * w, rnd(-2, 2), rnd(1, 3.5), rnd(-2, 2),
+        rnd(0.7, 1.2), rnd(0.05, 0.09), 0.96, 0.98, 1, 1, SHAPE.SQUARE, GRAVITY * 0.4, 0.6, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 3; i++) {
+      this.pool.spawn(x + rnd(-0.4, 0.4) * w, y + w * 0.4, z + rnd(-0.4, 0.4) * w, 0, 1.2, 0,
+        rnd(0.9, 1.4), rnd(0.2, 0.26), 0.95, 0.4, 0.55, 1, SHAPE.HEART, 0, 0.6, FLAG.FADE);
+    }
+  }
+
+  /** Harnais posé (ou ôté) : lanières de cuir et éclats de laiton qui tombent autour du dos. */
+  harness(x, y, z, w = 3.6, off = false) {
+    for (let i = 0; i < 26; i++) {
+      const a = rnd(0, Math.PI * 2), r = w * 0.5 * rnd(0.6, 1);
+      const brass = i % 4 === 0;
+      this.pool.spawn(x + Math.cos(a) * r, y + rnd(0, 0.4), z + Math.sin(a) * r, Math.cos(a) * (off ? 2 : -0.5), off ? 2.5 : -0.4, Math.sin(a) * (off ? 2 : -0.5),
+        rnd(0.6, 1), rnd(0.06, 0.1), brass ? 0.95 : 0.55, brass ? 0.78 : 0.36, brass ? 0.3 : 0.2, 1, brass ? SHAPE.GLOW : SHAPE.SQUARE,
+        off ? GRAVITY : 2, 0.6, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Nuageon en vol sous son cavalier : traînée de bouffées sous le ventre. */
+  cloudTrail(x, y, z, w = 3.6) {
+    const light = this.lightAt(x, y + 1, z);
+    for (let i = 0; i < 2; i++) {
+      this.pool.spawn(x + rnd(-0.5, 0.5) * w, y + rnd(0, 0.4), z + rnd(-0.5, 0.5) * w, rnd(-0.3, 0.3), -0.4, rnd(-0.3, 0.3),
+        rnd(0.8, 1.3), rnd(0.25, 0.45), 0.95 * light, 0.96 * light, light, 0.5, SHAPE.SOFT, 0, 1.4, FLAG.FADE, 1.5);
+    }
+  }
+
+  /**
+   * Naissance de l'automate : éclats de citrouille, gerbe d'étincelles de cuivre qui monte en spirale,
+   * arcs électriques en zigzag jusqu'au paratonnerre, éclair blanc.
+   */
+  golemBuild(x, y, z) {
+    const density = this.pool.density;
+    this.pool.density = 1;
+    for (let i = 0; i < 20; i++) {
+      this.pool.spawn(x + rnd(-0.4, 0.4), y + 1.4 + rnd(-0.3, 0.3), z + rnd(-0.4, 0.4), rnd(-3, 3), rnd(1, 4), rnd(-3, 3),
+        rnd(0.8, 1.3), rnd(0.06, 0.11), 0.9, 0.52, 0.12, 1, SHAPE.SQUARE, GRAVITY, 0.5, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 40; i++) {
+      const a = i * 0.5, r = 0.7 - i * 0.012;
+      this.pool.spawn(x + Math.cos(a) * r, y + i * 0.04, z + Math.sin(a) * r, -Math.sin(a) * 3, 2.5, Math.cos(a) * 3,
+        rnd(0.5, 0.9), rnd(0.05, 0.09), 1, rnd(0.55, 0.75), 0.3, 1, i % 3 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 1.4, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let arc = 0; arc < 3; arc++) {
+      let px = x + rnd(-1.5, 1.5), py = y + 3.2, pz = z + rnd(-1.5, 1.5);
+      const tx = x, ty = y + 1.25, tz = z;
+      for (let s = 0; s < 10; s++) {
+        const k = (s + 1) / 10;
+        const nx = px + (tx - px) * 0.3 + rnd(-0.2, 0.2), ny = py + (ty - py) * 0.3, nz = pz + (tz - pz) * 0.3 + rnd(-0.2, 0.2);
+        for (let j = 0; j < 3; j++) {
+          const f = j / 3;
+          this.pool.spawn(px + (nx - px) * f, py + (ny - py) * f, pz + (nz - pz) * f, 0, 0, 0, 0.18 + arc * 0.06, 0.07, 0.75, 0.92, 1, 1, SHAPE.GLOW, 0, 0, FLAG.FADE);
+        }
+        px = nx; py = ny; pz = nz;
+        if (k > 1) break;
+      }
+    }
+    for (let i = 0; i < 16; i++) {
+      const a = (i / 16) * Math.PI * 2;
+      this.pool.spawn(x, y + 1.25, z, Math.cos(a) * 5, rnd(-1, 1), Math.sin(a) * 5, 0.3, 0.1, 1, 1, 0.95, 1, SHAPE.GLOW, 0, 3, FLAG.FADE | FLAG.SHRINK);
+    }
+    this.pool.density = density;
+  }
+
+  /** Objets qui volent en arc d'un coffre aux mains de l'automate (ou l'inverse) : carrés à leurs couleurs. */
+  itemArc(fx, fy, fz, tx, ty, tz, id) {
+    const c = this.itemColor(id), light = this.lightAt(fx, fy, fz);
+    const dx = tx - fx, dz = tz - fz, life = 0.45;
+    for (let i = 0; i < 12; i++) {
+      const delay = i * 0.02, t = life - delay;
+      const vx = dx / t, vz = dz / t, vy = (ty - fy) / t + GRAVITY * 0.5 * 0.4 * t;
+      const k = light * rnd(0.85, 1.1);
+      this.pool.spawn(fx + rnd(-0.12, 0.12), fy + rnd(-0.1, 0.1), fz + rnd(-0.12, 0.12), vx, vy, vz, t, rnd(0.07, 0.11),
+        c[0] * k, c[1] * k, c[2] * k, 1, SHAPE.SQUARE, GRAVITY * 0.4, 0, FLAG.SHRINK);
+    }
+    for (let i = 0; i < 6; i++) {
+      this.pool.spawn(fx + rnd(-0.3, 0.3), fy, fz + rnd(-0.3, 0.3), rnd(-0.4, 0.4), rnd(0.4, 1), rnd(-0.4, 0.4), rnd(0.5, 0.9), rnd(0.12, 0.2),
+        0.8 * light, 0.78 * light, 0.72 * light, 0.5, SHAPE.SOFT, 0, 1, FLAG.FADE);
+    }
+  }
+
+  /** Cuivre : la patine s'étend (flocons vert-de-gris), statue (poussière grise et anneau qui descend),
+   * décapage (copeaux orange en vrille), cire (gouttes de miel et reflets dorés). */
+  copper(x, y, z, kind) {
+    const light = this.lightAt(x, y + 0.5, z);
+    if (kind === 'oxidize') {
+      for (let i = 0; i < 16; i++) {
+        const a = rnd(0, Math.PI * 2);
+        this.pool.spawn(x + Math.cos(a) * 0.4, y + rnd(0.1, 1), z + Math.sin(a) * 0.4, -Math.sin(a) * 1.2, rnd(0.2, 0.8), Math.cos(a) * 1.2,
+          rnd(0.8, 1.3), rnd(0.04, 0.07), 0.36 * light, 0.72 * light, 0.58 * light, 1, SHAPE.SQUARE, -0.4, 1, FLAG.FADE | FLAG.SHRINK);
+      }
+      return;
+    }
+    if (kind === 'statue') {
+      for (let i = 0; i < 24; i++) {
+        const a = (i / 24) * Math.PI * 2;
+        this.pool.spawn(x + Math.cos(a) * 0.5, y + 1.3, z + Math.sin(a) * 0.5, 0, -1.4, 0, 0.9, 0.08, 0.5 * light, 0.62 * light, 0.56 * light, 1, SHAPE.SQUARE, 0, 0, FLAG.FADE);
+      }
+      for (let i = 0; i < 14; i++) {
+        this.pool.spawn(x + rnd(-0.4, 0.4), y + rnd(0, 1), z + rnd(-0.4, 0.4), rnd(-0.5, 0.5), rnd(0, 0.5), rnd(-0.5, 0.5),
+          rnd(1, 1.6), rnd(0.15, 0.25), 0.55 * light, 0.6 * light, 0.56 * light, 0.5, SHAPE.SOFT, 0.5, 1, FLAG.FADE);
+      }
+      return;
+    }
+    if (kind === 'wax') {
+      for (let i = 0; i < 14; i++) {
+        this.pool.spawn(x + rnd(-0.35, 0.35), y + rnd(0.2, 1), z + rnd(-0.35, 0.35), 0, rnd(-0.5, 0), 0,
+          rnd(0.8, 1.3), rnd(0.05, 0.08), 1, 0.72, 0.18, 1, SHAPE.SQUARE, GRAVITY * 0.3, 1.5, FLAG.COLLIDE | FLAG.SHRINK);
+      }
+      for (let i = 0; i < 10; i++) {
+        this.pool.spawn(x + rnd(-0.4, 0.4), y + rnd(0.1, 1.1), z + rnd(-0.4, 0.4), 0, 0.3, 0, rnd(0.4, 0.8), rnd(0.06, 0.1), 1, 0.95, 0.6, 1, SHAPE.GLOW, 0, 1, FLAG.FADE | FLAG.SHRINK);
+      }
+      return;
+    }
+    for (let i = 0; i < 22; i++) {
+      const a = rnd(0, Math.PI * 2), sp = rnd(1.5, 3.5);
+      this.pool.spawn(x, y + rnd(0.3, 0.9), z, Math.cos(a) * sp, rnd(1, 3), Math.sin(a) * sp, rnd(0.6, 1.1), rnd(0.04, 0.08),
+        i % 3 ? 0.92 : 0.4, i % 3 ? 0.55 : 0.72, i % 3 ? 0.3 : 0.6, 1, SHAPE.SQUARE, GRAVITY, 0.5, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+  }
+
+  /** Gélisoufre : gouttes de gelée au bond, éclaboussure en couronne à l'atterrissage (plus large s'il est lourd). */
+  jelly(x, y, z, kind = 'hop', heavy = false) {
+    const light = this.lightAt(x, y + 0.5, z);
+    const n = kind === 'land' ? (heavy ? 22 : 14) : 6;
+    for (let i = 0; i < n; i++) {
+      const a = (i / n) * Math.PI * 2 + rnd(0, 0.3), sp = kind === 'land' ? (heavy ? 3.5 : 2.5) : 1.2;
+      this.pool.spawn(x + Math.cos(a) * 0.4, y + 0.05, z + Math.sin(a) * 0.4, Math.cos(a) * sp, rnd(1, 2.5), Math.sin(a) * sp,
+        rnd(0.4, 0.7), rnd(0.05, 0.09), 0.95 * light, 0.85 * light, 0.3 * light, 0.9, SHAPE.SQUARE, GRAVITY, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    if (heavy && kind === 'land') {
+      for (let i = 0; i < 8; i++) {
+        this.pool.spawn(x + rnd(-0.6, 0.6), y + 0.1, z + rnd(-0.6, 0.6), rnd(-1, 1), rnd(0.2, 0.8), rnd(-1, 1), rnd(0.6, 1), rnd(0.2, 0.3),
+          0.55 * light, 0.5 * light, 0.42 * light, 0.5, SHAPE.SOFT, 0, 1.5, FLAG.FADE);
+      }
+    }
+  }
+
+  /** Coup de pied dans le gélisoufre « ballon » : étoile d'impact et traînée de gelée. */
+  jellyKick(x, y, z) {
+    const density = this.pool.density;
+    this.pool.density = 1;
+    for (let i = 0; i < 16; i++) {
+      const a = (i / 16) * Math.PI * 2;
+      this.pool.spawn(x, y, z, Math.cos(a) * 5, Math.sin(a) * 5, Math.cos(a + 1) * 2, 0.22, 0.09, 1, 0.95, 0.6, 1, i % 2 ? SHAPE.GLOW : SHAPE.SQUARE, 0, 4, FLAG.FADE | FLAG.SHRINK);
+    }
+    this.pool.density = density;
+    this.jelly(x, y - 0.5, z, 'land');
+  }
+
+  /** Le gélisoufre avale un bloc : des éclats aux couleurs du bloc s'engouffrent dans la gelée, qui frémit. */
+  jellyAbsorb(x, y, z, num) {
+    const density = this.pool.density;
+    this.pool.density = 1;
+    const light = this.lightAt(x, y, z);
+    for (let i = 0; i < 30; i++) {
+      const a = rnd(0, Math.PI * 2), e = rnd(-1, 1), c = Math.sqrt(1 - e * e), r = rnd(0.9, 1.4);
+      const sx = Math.cos(a) * c * r, sy = e * r, sz = Math.sin(a) * c * r;
+      if (num !== undefined && BLOCK_DEFS[num]) {
+        const col = Math.random() < 0.35 ? BLOCK_DEFS[num].top : BLOCK_DEFS[num].side, k = light * rnd(0.8, 1.05);
+        this.pool.spawn(x + sx, y + sy, z + sz, -sx * 2.4, -sy * 2.4, -sz * 2.4, 0.4, rnd(0.06, 0.1), col[0] * k, col[1] * k, col[2] * k, 1, SHAPE.SQUARE, 0, 0, FLAG.SHRINK);
+      }
+    }
+    for (let i = 0; i < 20; i++) {
+      const a = (i / 20) * Math.PI * 2;
+      this.pool.spawn(x + Math.cos(a) * 0.55, y, z + Math.sin(a) * 0.55, Math.cos(a) * 1.5, 0, Math.sin(a) * 1.5, 0.35, 0.07, 1, 0.92, 0.4, 1, SHAPE.GLOW, 0, 2, FLAG.FADE | FLAG.SHRINK);
+    }
+    this.pool.density = density;
+  }
+
+  /** Le gélisoufre rend son bloc : gros éclats projetés et bouffée jaune. */
+  jellyEject(x, y, z) {
+    for (let i = 0; i < 14; i++) {
+      this.pool.spawn(x, y, z, rnd(-2.5, 2.5), rnd(2, 4), rnd(-2.5, 2.5), rnd(0.5, 0.9), rnd(0.06, 0.1), 0.98, 0.88, 0.35, 1, SHAPE.SQUARE, GRAVITY, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+  }
+
+  /** Éveil du flétrisseur : le T des âmes s'effondre en sable, des âmes bleues s'en échappent en spirale. */
+  witherSummon(x, y, z, ax, az) {
+    const density = this.pool.density;
+    this.pool.density = 1;
+    for (let k = -1; k <= 1; k++) {
+      for (let i = 0; i < 14; i++) {
+        this.pool.spawn(x + k * ax + rnd(-0.5, 0.5), y + rnd(0, 1), z + k * az + rnd(-0.5, 0.5), rnd(-1, 1), rnd(-0.5, 1), rnd(-1, 1),
+          rnd(0.8, 1.4), rnd(0.07, 0.12), 0.33, 0.25, 0.18, 1, SHAPE.SQUARE, GRAVITY, 0.5, FLAG.COLLIDE | FLAG.SHRINK);
+      }
+    }
+    for (let i = 0; i < 40; i++) {
+      const a = i * 0.45, r = 1.6 - i * 0.03;
+      this.pool.spawn(x + Math.cos(a) * r, y - 0.5 + i * 0.06, z + Math.sin(a) * r, -Math.sin(a) * 2, 1.5, Math.cos(a) * 2,
+        rnd(1, 1.6), rnd(0.07, 0.12), 0.35, 0.7, 1, 1, i % 2 ? SHAPE.GLOW : SHAPE.SQUARE, -0.5, 1, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 18; i++) {
+      this.pool.spawn(x + rnd(-1, 1), y + rnd(-0.5, 1.5), z + rnd(-1, 1), rnd(-0.3, 0.3), rnd(0.5, 1.2), rnd(-0.3, 0.3),
+        rnd(1.5, 2.5), rnd(0.35, 0.6), 0.08, 0.08, 0.1, 0.65, SHAPE.SOFT, -0.2, 0.8, FLAG.FADE, 1.6);
+    }
+    this.pool.density = density;
+  }
+
+  /** Charge du flétrisseur (`t` 0 → 1) : spirales de carrés bleus aspirés, éclairs, fumée noire au sol. */
+  witherCharge(x, y, z, t = 0) {
+    const density = this.pool.density;
+    this.pool.density = 1;
+    for (let i = 0; i < 6 + Math.floor(t * 12); i++) {
+      const a = rnd(0, Math.PI * 2), r = rnd(2.5, 4.5) * (1.1 - t * 0.4), up = rnd(-1.5, 1.5);
+      this.pool.spawn(x + Math.cos(a) * r, y + up, z + Math.sin(a) * r, (-Math.cos(a) - Math.sin(a)) * r * 2, -up * 2, (-Math.sin(a) + Math.cos(a)) * r * 2,
+        0.45, rnd(0.07, 0.13), 0.25 + t * 0.5, 0.5 + t * 0.4, 1, 1, i % 3 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 0, FLAG.FADE | FLAG.SHRINK);
+    }
+    if (Math.random() < 0.25 + t * 0.5) {
+      // Éclair : un zigzag de lueurs entre le corps et un point au hasard.
+      let px = x, py = y, pz = z;
+      const a = rnd(0, Math.PI * 2), len = rnd(1.5, 3);
+      for (let s = 0; s < 8; s++) {
+        px += Math.cos(a) * len / 8 + rnd(-0.15, 0.15); py += rnd(-0.25, 0.25); pz += Math.sin(a) * len / 8 + rnd(-0.15, 0.15);
+        this.pool.spawn(px, py, pz, 0, 0, 0, 0.15, 0.09, 0.8, 0.9, 1, 1, SHAPE.GLOW, 0, 0, FLAG.FADE);
+      }
+    }
+    this.pool.density = density;
+    this.pool.spawn(x + rnd(-1, 1), y - 1.8, z + rnd(-1, 1), rnd(-0.3, 0.3), rnd(0.3, 0.8), rnd(-0.3, 0.3), rnd(1.2, 2), rnd(0.35, 0.55), 0.06, 0.06, 0.08, 0.6, SHAPE.SOFT, -0.1, 0.8, FLAG.FADE, 1.5);
+  }
+
+  /** Naissance du flétrisseur : sphère de carrés bleus et blancs qui s'ouvre, onde au ras du sol, âmes, fumée noire. */
+  witherBirth(x, y, z) {
+    const density = this.pool.density;
+    this.pool.density = 1;
+    for (let i = 0; i < 120; i++) {
+      const a = rnd(0, Math.PI * 2), e = rnd(-1, 1), c = Math.sqrt(1 - e * e), sp = rnd(9, 13);
+      const w = i % 4 === 0;
+      this.pool.spawn(x, y, z, Math.cos(a) * c * sp, e * sp, Math.sin(a) * c * sp, rnd(0.6, 0.9), rnd(0.12, 0.2),
+        w ? 0.9 : 0.3, w ? 0.95 : 0.55, 1, 1, w ? SHAPE.GLOW : SHAPE.SQUARE, 0, 2.5, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 64; i++) {
+      const a = (i / 64) * Math.PI * 2;
+      this.pool.spawn(x, y - 1.5, z, Math.cos(a) * 14, 0.5, Math.sin(a) * 14, 0.8, 0.18, 0.4, 0.65, 1, 1, i % 2 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 3, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 40; i++) {
+      const a = rnd(0, Math.PI * 2), sp = rnd(1, 4);
+      this.pool.spawn(x + Math.cos(a) * 1.5, y + rnd(-1, 1), z + Math.sin(a) * 1.5, Math.cos(a) * sp, rnd(1, 4), Math.sin(a) * sp,
+        rnd(2, 3.5), rnd(0.5, 0.9), 0.05, 0.05, 0.07, 0.75, SHAPE.SOFT, -0.3, 1.2, FLAG.FADE, 1.8);
+    }
+    for (let i = 0; i < 30; i++) {
+      this.pool.spawn(x + rnd(-3, 3), y + rnd(-1, 1), z + rnd(-3, 3), rnd(-0.3, 0.3), rnd(1.5, 3), rnd(-0.3, 0.3),
+        rnd(1.5, 2.5), rnd(0.08, 0.13), 0.4, 0.8, 1, 1, SHAPE.GLOW, -0.6, 0.6, FLAG.FADE | FLAG.SHRINK);
+    }
+    this.pool.density = density;
+  }
+
+  /** Crâne en vol : fumée noire (bleue pour le crâne bleu) qui s'effiloche derrière lui. */
+  skullTrail(x, y, z, blue = false) {
+    this.pool.spawn(x + rnd(-0.08, 0.08), y + rnd(-0.08, 0.08), z + rnd(-0.08, 0.08), rnd(-0.2, 0.2), rnd(0.1, 0.4), rnd(-0.2, 0.2),
+      rnd(0.5, 0.8), rnd(0.18, 0.28), blue ? 0.25 : 0.08, blue ? 0.4 : 0.08, blue ? 0.9 : 0.1, 0.7, SHAPE.SOFT, -0.2, 1.2, FLAG.FADE, 1.6);
+    this.pool.spawn(x, y, z, rnd(-0.5, 0.5), rnd(-0.5, 0.5), rnd(-0.5, 0.5), 0.3, rnd(0.05, 0.08),
+      blue ? 0.5 : 0.25, blue ? 0.7 : 0.25, blue ? 1 : 0.3, 1, SHAPE.SQUARE, 0, 1, FLAG.FADE | FLAG.SHRINK);
+  }
+
+  /** Tir d'un crâne : bouffée noire en anneau devant la bouche, deux étincelles pâles. */
+  skullShot(x, y, z, blue = false) {
+    for (let i = 0; i < 10; i++) {
+      const a = (i / 10) * Math.PI * 2;
+      this.pool.spawn(x, y, z, Math.cos(a) * 1.6, Math.sin(a) * 1.6, Math.cos(a + 1.3) * 1.6, 0.4, rnd(0.12, 0.18),
+        blue ? 0.3 : 0.1, blue ? 0.45 : 0.1, blue ? 0.9 : 0.12, 0.8, SHAPE.SOFT, 0, 2.5, FLAG.FADE, 1.4);
+    }
+    for (let i = 0; i < 4; i++) this.pool.spawn(x, y, z, rnd(-1, 1), rnd(-1, 1), rnd(-1, 1), 0.25, 0.06, 0.9, 0.92, 1, 1, SHAPE.GLOW, 0, 2, FLAG.FADE | FLAG.SHRINK);
+  }
+
+  /** Impact d'un crâne : éclats d'os noirs et volutes de flétrissement grises. */
+  skullHit(x, y, z, blue = false) {
+    for (let i = 0; i < 18; i++) {
+      this.pool.spawn(x, y, z, rnd(-4, 4), rnd(1, 5), rnd(-4, 4), rnd(0.6, 1), rnd(0.06, 0.1), blue ? 0.3 : 0.12, blue ? 0.45 : 0.12, blue ? 0.85 : 0.14, 1,
+        SHAPE.SQUARE, GRAVITY, 0.5, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 10; i++) {
+      this.pool.spawn(x + rnd(-0.6, 0.6), y + rnd(-0.3, 0.6), z + rnd(-0.6, 0.6), rnd(-0.4, 0.4), rnd(0.3, 1), rnd(-0.4, 0.4), rnd(1.2, 2), rnd(0.3, 0.5),
+        0.2, 0.2, 0.22, 0.6, SHAPE.SOFT, -0.2, 1, FLAG.FADE, 1.5);
+    }
+  }
+
+  /** Armure du flétrisseur : une coque de carrés bleus se referme sur lui, puis un anneau éclate. */
+  witherArmor(x, y, z) {
+    const density = this.pool.density;
+    this.pool.density = 1;
+    for (let i = 0; i < 80; i++) {
+      const a = rnd(0, Math.PI * 2), e = rnd(-1, 1), c = Math.sqrt(1 - e * e), r = 3;
+      const sx = Math.cos(a) * c * r, sy = e * r * 0.9, sz = Math.sin(a) * c * r;
+      this.pool.spawn(x + sx, y + sy, z + sz, -sx * 1.6, -sy * 1.6, -sz * 1.6, 0.42, rnd(0.1, 0.15), 0.4, 0.7, 1, 1, i % 3 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 0, FLAG.FADE);
+    }
+    for (let i = 0; i < 24; i++) {
+      const a = (i / 24) * Math.PI * 2;
+      this.pool.spawn(x, y, z, Math.cos(a) * 8, rnd(-1, 1), Math.sin(a) * 8, 0.5, 0.14, 0.7, 0.85, 1, 1, SHAPE.GLOW, 0, 3, FLAG.FADE | FLAG.SHRINK);
+    }
+    this.pool.density = density;
+  }
+
+  /** Coup qui ricoche sur l'armure (ou pendant la charge) : gerbe d'étincelles bleues. */
+  witherDeflect(x, y, z, charging = false) {
+    for (let i = 0; i < 14; i++) {
+      this.pool.spawn(x, y, z, rnd(-3, 3), rnd(0, 4), rnd(-3, 3), rnd(0.3, 0.6), rnd(0.05, 0.08),
+        charging ? 0.5 : 0.45, charging ? 0.75 : 0.7, 1, 1, i % 2 ? SHAPE.GLOW : SHAPE.SQUARE, GRAVITY * 0.5, 0.5, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Ruée : cône d'air déchiré au départ, puis traînée noire et bleue derrière lui. */
+  witherDash(x, y, z, start = false) {
+    if (start) {
+      for (let i = 0; i < 30; i++) {
+        const a = (i / 30) * Math.PI * 2;
+        this.pool.spawn(x, y, z, Math.cos(a) * 6, rnd(-1, 1), Math.sin(a) * 6, 0.35, 0.12, 0.6, 0.75, 1, 1, i % 3 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 3, FLAG.FADE | FLAG.SHRINK);
+      }
+      return;
+    }
+    for (let i = 0; i < 4; i++) {
+      this.pool.spawn(x + rnd(-0.5, 0.5), y + rnd(-1, 1), z + rnd(-0.5, 0.5), 0, 0, 0, rnd(0.4, 0.7), rnd(0.15, 0.3),
+        i % 2 ? 0.08 : 0.3, i % 2 ? 0.08 : 0.5, i % 2 ? 0.1 : 1, 0.8, i % 2 ? SHAPE.SOFT : SHAPE.SQUARE, 0, 0.5, FLAG.FADE);
+    }
+  }
+
+  /** Renfort : colonne de feu des âmes et fumée noire là où surgit un squelette flétri. */
+  witherGuard(x, y, z) {
+    for (let i = 0; i < 24; i++) {
+      this.pool.spawn(x + rnd(-0.4, 0.4), y + rnd(0, 0.3), z + rnd(-0.4, 0.4), rnd(-0.2, 0.2), rnd(2, 4), rnd(-0.2, 0.2),
+        rnd(0.5, 0.9), rnd(0.07, 0.12), 0.3, 0.75, 1, 1, i % 2 ? SHAPE.GLOW : SHAPE.SQUARE, -0.5, 0.8, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 8; i++) {
+      this.pool.spawn(x + rnd(-0.5, 0.5), y + rnd(0, 1.5), z + rnd(-0.5, 0.5), 0, rnd(0.5, 1), 0, rnd(1, 1.6), rnd(0.3, 0.5), 0.06, 0.06, 0.08, 0.7, SHAPE.SOFT, 0, 1, FLAG.FADE, 1.5);
+    }
+  }
+
+  /**
+   * Mort du flétrisseur : ses os éclatent en une gerbe de carrés noirs, trois colonnes d'âmes jaillissent des
+   * crânes, un anneau blanc s'élargit et une étoile pâle reste un instant suspendue.
+   */
+  witherDeath(x, y, z) {
+    const density = this.pool.density;
+    this.pool.density = 1;
+    for (let i = 0; i < 70; i++) {
+      this.pool.spawn(x + rnd(-0.6, 0.6), y + rnd(-1.2, 1.2), z + rnd(-0.6, 0.6), rnd(-5, 5), rnd(2, 7), rnd(-5, 5), rnd(1, 1.8), rnd(0.08, 0.16),
+        0.12, 0.12, 0.14, 1, SHAPE.SQUARE, GRAVITY, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (const ox of [-1, 0, 1]) {
+      for (let i = 0; i < 26; i++) {
+        this.pool.spawn(x + ox + rnd(-0.2, 0.2), y + 1.2, z + rnd(-0.2, 0.2), rnd(-0.4, 0.4), rnd(4, 9), rnd(-0.4, 0.4), rnd(0.8, 1.5), rnd(0.08, 0.14),
+          0.55, 0.85, 1, 1, i % 2 ? SHAPE.GLOW : SHAPE.SQUARE, -1, 1, FLAG.FADE | FLAG.SHRINK);
+      }
+    }
+    for (let i = 0; i < 60; i++) {
+      const a = (i / 60) * Math.PI * 2;
+      this.pool.spawn(x, y, z, Math.cos(a) * 10, 0.2, Math.sin(a) * 10, 0.9, 0.14, 1, 1, 1, 1, i % 2 ? SHAPE.GLOW : SHAPE.SQUARE, 0, 2.5, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 16; i++) {
+      const a = (i / 16) * Math.PI * 2, r = i % 2 ? 0.25 : 0.6;
+      this.pool.spawn(x + Math.cos(a) * r, y + Math.sin(a) * r, z, 0, 0, 0, 1.8, 0.12, 1, 0.96, 0.85, 1, SHAPE.GLOW, 0, 0, FLAG.FADE);
+    }
+    this.pool.density = density;
+  }
+
   /** Bond de la bourrasque : bouffée de poussière et tourbillon d'air au sol. */
   gustHop(x, y, z) {
     const light = this.lightAt(x, y + 0.5, z);
@@ -1662,6 +2161,15 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('player:step', (e) => { if (e.sprint && e.num) particles.dust(e.x, e.y, e.z, e.num, 3, 0.8); }),
     events.on('player:land', (e) => { if (e.fall > 1.5 && e.num) particles.dust(e.x, e.y, e.z, e.num, Math.min(22, Math.round(e.fall * 3)), 1.8); }),
     events.on('player:splash', (e) => particles.splash(e.x, Math.floor(e.y) + 0.9, e.z)),
+    events.on('vehicle:wake', (e) => particles.boatWake(e.x, e.y, e.z, e.yaw, e.speed)),
+    events.on('vehicle:oar', (e) => particles.oarSplash(e.x, e.y, e.z)),
+    events.on('vehicle:sparks', (e) => particles.wheelSparks(e.x, e.y, e.z, e.n)),
+    events.on('vehicle:bump', (e) => {
+      if (e.type === 'wagonnet') particles.wheelSparks(e.x, e.y + 0.2, e.z, 5);
+      else particles.splash(e.x, e.y + 0.1, e.z, 14);
+    }),
+    events.on('vehicle:break', (e) => particles.vehicleBreak(e.x, e.y, e.z, e.type, e.wood)),
+    events.on('vehicle:place', (e) => { if (e.type === 'bateau') particles.splash(e.x, e.y + 0.3, e.z, 18); }),
     events.on('player:eat', () => {
       if (!camera && !player) return;
       if (player) dir.copy(player.lookDir); else camera.getWorldDirection(dir);
@@ -1724,6 +2232,38 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('guetteur:sniff', (e) => particles.sniff(e.x, e.y, e.z)),
     events.on('guetteur:roar', (e) => particles.guetteurRoar(e.x, e.y, e.z)),
     events.on('sonic:charge', (e) => particles.sonicCharge(e.x, e.y, e.z, e.t)),
+    events.on('spectre:hydrate', (e) => particles.hydrate(e.x, e.y, e.z, e.stage)),
+    events.on('nuageonnet:birth', (e) => particles.cloudBirth(e.x, e.y, e.z)),
+    events.on('nuageon:grow', (e) => particles.cloudGrow(e.x, e.y + 1.5, e.z)),
+    events.on('nuageon:feed', (e) => particles.cloudFeed(e.x, e.y, e.z, e.w)),
+    events.on('nuageon:harness', (e) => particles.harness(e.x, e.y, e.z, e.w)),
+    events.on('nuageon:unharness', (e) => particles.harness(e.x, e.y, e.z, e.w, true)),
+    events.on('nuageon:fly', (e) => particles.cloudTrail(e.x, e.y, e.z, e.w)),
+    events.on('golem:build', (e) => particles.golemBuild(e.x, e.y, e.z)),
+    events.on('golem:take', (e) => particles.itemArc(e.x, e.y, e.z, e.to.x, e.to.y, e.to.z, e.id)),
+    events.on('golem:give', (e) => particles.itemArc(e.from.x, e.from.y, e.from.z, e.x, e.y, e.z, e.id)),
+    events.on('golem:oxidize', (e) => particles.copper(e.x, e.y, e.z, 'oxidize')),
+    events.on('golem:statue', (e) => particles.copper(e.x, e.y, e.z, 'statue')),
+    events.on('golem:scrape', (e) => particles.copper(e.x, e.y - 0.5, e.z, 'scrape')),
+    events.on('golem:wax', (e) => particles.copper(e.x, e.y - 0.5, e.z, 'wax')),
+    events.on('gelisoufre:hop', (e) => particles.jelly(e.x, e.y, e.z, 'hop', e.kind === 'lourd')),
+    events.on('gelisoufre:land', (e) => particles.jelly(e.x, e.y, e.z, 'land', e.kind === 'lourd')),
+    events.on('gelisoufre:kick', (e) => particles.jellyKick(e.x, e.y, e.z)),
+    events.on('gelisoufre:absorb', (e) => particles.jellyAbsorb(e.x, e.y, e.z, e.num)),
+    events.on('gelisoufre:eject', (e) => particles.jellyEject(e.x, e.y, e.z)),
+    events.on('gelisoufre:spawn', (e) => particles.jelly(e.x, e.y, e.z, 'land')),
+    events.on('fletri:summon', (e) => particles.witherSummon(e.x, e.y, e.z, e.ax, e.az)),
+    events.on('fletri:charge', (e) => particles.witherCharge(e.x, e.y, e.z, e.t)),
+    events.on('fletri:birth', (e) => particles.witherBirth(e.x, e.y, e.z)),
+    events.on('fletri:shoot', (e) => particles.skullShot(e.x, e.y, e.z, e.blue)),
+    events.on('fletri:skull-trail', (e) => particles.skullTrail(e.x, e.y, e.z, e.blue)),
+    events.on('fletri:skull-hit', (e) => particles.skullHit(e.x, e.y, e.z, e.blue)),
+    events.on('fletri:armor', (e) => particles.witherArmor(e.x, e.y, e.z)),
+    events.on('fletri:deflect', (e) => particles.witherDeflect(e.x, e.y, e.z, e.charging)),
+    events.on('fletri:dash', (e) => particles.witherDash(e.x, e.y, e.z, true)),
+    events.on('fletri:dashing', (e) => particles.witherDash(e.x, e.y, e.z)),
+    events.on('fletri:guard', (e) => particles.witherGuard(e.x, e.y, e.z)),
+    events.on('fletri:death', (e) => particles.witherDeath(e.x, e.y, e.z)),
     events.on('sonic:boom', (e) => particles.sonicBoom(e.x, e.y, e.z, e.tx, e.ty, e.tz)),
     events.on('bourrasque:hop', (e) => particles.gustHop(e.x, e.y, e.z)),
     events.on('wind:trail', (e) => particles.windTrail(e.x, e.y, e.z, e.t)),

@@ -1200,6 +1200,64 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             // Pixels restants du verre : cadre et reflets ; chants des vitres pleins.
             col = mix(col, vec3(1.0), 0.35);
             detail = bVar > 0.5 ? 0.9 : (p.x == 0.0 || p.y == 15.0 ? 1.1 : 1.0);
+          } else if (bPat == P_METAL && bVar > 15.5) {
+            // Rampe de fer (16 fût, 17 manchon, 18 platine, 19 boulon, 20 bouchon). Le fût est un tube
+            // d'acier poli de 4 pixels : chaque colonne de pixels prend la normale d'un cylindre virtuel,
+            // d'où un reflet net qui suit le regard (il glisse d'une face à l'autre quand on tourne
+            // autour) et des bords assombris ; stries de brossage verticales, rayures fines, poli plus
+            // clair là où les mains frottent. Dessus et dessous : la tranche du tube creux.
+            vec3 vd = normalize(cameraPosition - vWorldPos);
+            vec3 nn = vFaceNormal;
+            vec3 tg = abs(nn.x) > 0.5 ? vec3(0.0, 0.0, 1.0) : vec3(1.0, 0.0, 0.0);
+            float part = bVar - 16.0;
+            if (part < 0.5 || part > 3.5) {
+              if (bFace == 2.0) {
+                float w = part < 0.5 ? 4.0 : 3.0;
+                float lo = part < 0.5 ? 6.0 : 6.5;
+                float u = clamp((f.x * 16.0 - lo) / w, 0.0, 1.0);
+                u = (floor(u * w) + 0.5) / w;                        // un pixel = une facette
+                float a = (u - 0.5) * 2.6;
+                vec3 cn = normalize(nn * cos(a) + tg * sin(a));
+                vec3 vh = normalize(vec3(vd.x, 0.0, vd.z) + 1e-4);
+                float facing = max(dot(cn, vh), 0.0);
+                float spec = pow(facing, 18.0);
+                // Reflets de l'environnement : bandes claires et sombres selon l'azimut du rayon réfléchi
+                // (fixes dans le monde, elles glissent sur le tube quand on se déplace).
+                vec3 rr = reflect(-vh, cn);
+                float az = atan(rr.z, rr.x);
+                float env = 0.55 + 0.28 * sin(az * 2.0 + 0.7) + 0.17 * sin(az * 5.0 + 2.0);
+                float edge = pow(facing, 0.7);
+                float brush = hash21(vec2(p.x + cell.x * 16.0, floor(plane.y * 16.0 / 5.0) + p.x * 3.0));
+                float scratch = step(0.975, hash21(texel + 3.1)) * 0.2;
+                detail = (0.38 + 0.62 * env) * (0.42 + 0.58 * edge) * mix(0.94, 1.06, brush) * 1.25 - scratch;
+                col = mix(col, vec3(0.72, 0.8, 0.95), 0.3 * (1.0 - edge));            // le ciel au bord (Fresnel)
+                col = mix(col, vec3(1.0, 0.99, 0.96), spec * 0.9);
+                detail += spec * 0.75;
+                // Poli des mains : à mi-hauteur de chaque segment, l'acier est plus clair.
+                detail *= 1.0 + 0.08 * (1.0 - abs(f.y - 0.55) * 2.0);
+              } else {
+                float r = max(abs(p.x - 7.5), abs(p.y - 7.5));
+                detail = r < 1.0 ? 0.25 : mix(1.05, 1.2, grain); // tube creux
+              }
+            } else if (part < 1.5) {
+              // Manchon d'accouplement : acier plus sombre, deux gorges usinées, un boulon six pans.
+              bool groove = mod(p.y, 2.0) == 0.0;
+              detail = mix(0.86, 0.96, grain) * (groove ? 0.74 : 1.0);
+              if (bFace == 2.0 && (p.x == 7.0 || p.x == 8.0) && !groove) detail = p.x == 7.0 ? 1.3 : 1.0;
+              if (bFace != 2.0) detail = mix(0.9, 1.05, grain);
+            } else if (part < 2.5) {
+              // Platine en tôle larmée : losanges en relief, alternés d'un carreau à l'autre.
+              if (bFace == 0.0 || bFace == 1.0) {
+                vec2 q = mod(p, 4.0);
+                bool alt = mod(floor(p.x / 4.0) + floor(p.y / 4.0), 2.0) < 0.5;
+                bool bump = alt ? (q.x == q.y && q.x >= 1.0) : (q.x + q.y == 3.0 && q.x >= 1.0 && q.x <= 2.0);
+                detail = bump ? 1.22 : mix(0.78, 0.88, grain);
+                if (p.x <= 2.0 || p.y <= 2.0 || p.x >= 13.0 || p.y >= 13.0) detail *= 0.92;
+              } else detail = mix(0.62, 0.72, grain);
+            } else {
+              // Boulon : tête claire, fente sombre.
+              detail = bFace == 0.0 ? 1.3 : 0.85;
+            }
           } else if (bPat == P_METAL) {
             if (bVar == 4.0) {
               // Alambic : cuve de cuivre rivetée, hublot de verre sur les côtés, couvercle rond dessus.
@@ -1400,6 +1458,43 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             float vein = abs(fract((p.y + floor(3.0 * sin(p.x * 0.55 + hash21(cell) * 6.0))) / 7.0) - 0.5);
             if (vein < 0.05 && hash21(vec2(p.x, cell.x + cell.y)) > 0.3) detail *= 0.62;
             if (hash21(texel + 3.7) > 0.95) col = col * vec3(1.3, 0.95, 0.85);
+          } else if (bPat == P_SOUL_SAND && bVar > 19.5) {
+            // Spectre desséché : peau grise racornie en plis ondulés, craquelée, sel blanc des larmes séchées ;
+            // la face avant porte un visage endormi (yeux clos, bouche pincée). Variante : stade d'hydratation
+            // (0 à 2, la peau pâlit, s'assouplit et luit d'humidité) + 20, ou + 30 sur la face du visage (motif du
+            // sable des âmes, dont les variantes 20 et plus sont réservées au spectre desséché).
+            float front = step(29.5, bVar);
+            float stage = bVar - 20.0 - front * 10.0;
+            float wav = p.y + floor(1.6 * sin(p.x * 0.75 + cell.x * 3.1 + cell.y * 1.7 + p.y * 0.35));
+            float fold = mod(wav, 3.0 + stage);
+            detail = (fold == 0.0 ? 0.68 : fold == 1.0 ? 1.1 : 0.98) * mix(0.96, 1.03, grain) * (0.98 + 0.04 * coarse);
+            if (stage < 0.5 && fold == 0.0 && hash21(vec2(floor(p.x / 3.0), floor(wav / 3.0)) + cell * 1.3 + vec2(bFace)) > 0.7) detail *= 0.8; // craquelures dans les plis
+            col = mix(col, vec3(0.88, 0.89, 0.93), stage * 0.36);
+            if (bFace == 1.0) {
+              // Dessous : neuf moignons de filaments ratatinés.
+              vec2 g = mod(p - 1.0, 5.0);
+              if (g.x < 2.0 && g.y < 2.0) { col *= 0.62; detail = g.x + g.y < 1.0 ? 0.75 : 1.0; }
+            } else if (bFace == 0.0) {
+              // Dessus : peau tirée vers une fronce centrale.
+              float r = length(p - 7.5);
+              detail *= (mod(floor(r + atan(p.y - 7.5, p.x - 7.5) * 1.3), 4.0) == 0.0 ? 0.8 : 1.0);
+            }
+            if (front > 0.5) {
+              bool lid = p.y == 9.0 && ((p.x >= 3.0 && p.x <= 6.0) || (p.x >= 9.0 && p.x <= 12.0));
+              bool lash = p.y == 8.0 && (p.x == 3.0 || p.x == 5.0 || p.x == 10.0 || p.x == 12.0);
+              bool brow = p.y == 10.0 && (p.x == 4.0 || p.x == 5.0 || p.x == 10.0 || p.x == 11.0);
+              bool mouth = (p.y == 4.0 && p.x >= 6.0 && p.x <= 9.0) || (p.y == 3.0 && (p.x == 5.0 || p.x == 10.0));
+              bool tear = (p.x == 4.0 || p.x == 11.0) && p.y >= 5.0 && p.y <= 7.0;
+              if (lid || lash || mouth) { col = vec3(0.17, 0.14, 0.15); detail = 1.0; }
+              else if (brow) detail = 1.18;
+              else if (tear) {
+                // Sec : traînée de sel ; mouillé : vraie larme bleutée qui brille.
+                col = stage < 0.5 ? vec3(0.93, 0.92, 0.88) : vec3(0.62, 0.8, 1.0);
+                detail = 1.0;
+                if (stage > 0.5) bEmit = 0.25 + 0.2 * sin(uTime * 3.0 + p.y);
+              }
+            }
+            if (stage > 0.5 && hash21(texel + floor(uTime * 1.5) * 0.13) > 0.985) { col = vec3(0.85, 0.95, 1.0); detail = 1.15; }
           } else if (bPat == P_SOUL_SAND) {
             // Sable des âmes : grain sombre et, çà et là, des visages discrets (yeux, bouche).
             vec2 qd = floor(p / 8.0);

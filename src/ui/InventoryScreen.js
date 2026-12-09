@@ -964,13 +964,21 @@ export class InventoryScreen {
     };
     let r = recipe();
     if (!r) return;
+    const made = (stack, times = 1) => {
+      events.emit('craft:make', { id: stack.id, count: stack.count, kind: this.kind, times });
+      this.craftBurst();
+    };
     if (shift) {
       // Fabriquer le maximum possible vers l'inventaire.
+      const first = r;
+      let times = 0;
       for (let guard = 0; r && guard < 64; guard++) {
         if (this.player.inventory.add(r.id, r.count) > 0) break;
         consume();
+        times++;
         r = recipe();
       }
+      if (times) made(first, times);
       return;
     }
     // Sac teint : il garde son contenu.
@@ -979,12 +987,41 @@ export class InventoryScreen {
       if (this.cursor) return;
       this.cursor = { ...r, contents: structuredClone(carried) };
       consume();
+      made(r);
       return;
     }
     if (!this.cursor) this.cursor = { ...r };
     else if (same(this.cursor, r) && this.cursor.count + r.count <= maxStack(r.id)) this.cursor.count += r.count;
     else return;
     consume();
+    made(r);
+  }
+
+  /**
+   * Objet fabriqué : la case du résultat bondit et lâche une gerbe de pixels carrés (copeaux et
+   * étincelles dorées) ; l'établi, lui, frappera dans le monde à la fermeture (render/workbenchAnimations.js).
+   */
+  craftBurst() {
+    const out = this.root.querySelector('.result .slot');
+    if (!out) return;
+    out.classList.remove('crafted');
+    void out.offsetWidth; // rejouer l'animation à chaque fabrication
+    out.classList.add('crafted');
+    const box = out.getBoundingClientRect();
+    const colors = ['#f3c35b', '#ffe9a8', '#b07a3e', '#8a5a2b', '#ffffff'];
+    for (let i = 0; i < 14; i++) {
+      const px = document.createElement('i');
+      px.className = 'craft-pixel';
+      const a = (i / 14) * Math.PI * 2 + Math.random() * 0.4, d = 26 + Math.random() * 34;
+      px.style.left = `${box.left + box.width / 2}px`;
+      px.style.top = `${box.top + box.height / 2}px`;
+      px.style.setProperty('--dx', `${Math.cos(a) * d}px`);
+      px.style.setProperty('--dy', `${Math.sin(a) * d - 12}px`);
+      px.style.setProperty('--s', `${3 + Math.floor(Math.random() * 3) * 2}px`);
+      px.style.background = colors[i % colors.length];
+      document.body.appendChild(px);
+      setTimeout(() => px.remove(), 650);
+    }
   }
 
   clickCreative(ref, e) {

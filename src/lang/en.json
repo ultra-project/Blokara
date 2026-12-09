@@ -1177,6 +1177,7 @@
  "block.lanterne_cuivre_patine": "Oxidized copper lantern",
  "block.barreaux_cuivre_patine": "Oxidized copper bars",
  "block.chaine": "Chain",
+ "block.rampe_fer": "Iron slide pole",
  "block.bloc_cuivre_cire": "Waxed block of copper",
  "block.cuivre_taille_cire": "Waxed cut copper",
  "block.escaliers_cuivre_taille_cire": "Waxed cut copper stairs",
@@ -1726,5 +1727,13 @@
  "mob.bourrasque": "Gust",
  "mob.souche_errante": "Wandering stump",
  "mob.mite_ombre": "Shadow mite",
- "mob.clapet": "Lidshell"
+ "mob.clapet": "Lidshell",
+ "item.harnais": "Nimbus harness",
+ "item.etoile_fournaise": "Furnace star",
+ "mob.nuageonnet": "Little nimbus",
+ "mob.nuageon": "Nimbus",
+ "mob.golem_cuivre": "Copper automaton",
+ "mob.gelisoufre": "Sulfur jelly",
+ "mob.fletrisseur": "Blightlord",
+ "block.spectre_desseche": "Dried specter"
 }

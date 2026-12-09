@@ -24,7 +24,8 @@ export function getTerrainMaterial() {
 }
 
 const terrainGeos = new Map();
-function terrainGeometry(num) {
+/** Géométrie du bloc `num` (cube de 0 à 1) tel que le dessine le terrain, partagée ; null hors cube. */
+export function terrainGeometry(num) {
   if (terrainGeos.has(num)) return terrainGeos.get(num);
   const padded = new Uint16Array(PAD * PAD * CHUNK_HEIGHT);
   padded[paddedIndex(0, 0, 0)] = num;
@@ -210,7 +211,7 @@ export function buildHeldItem(key) {
   const mesh = new THREE.Mesh(flatGeometry(key), m);
   mesh.castShadow = true;
   group.add(mesh);
-  return { group, kind: 'flat', materials, tool: !!item.tool };
+  return { group, kind: 'flat', materials, tool: !!item.tool, toolType: item.tool?.type };
 }
 
 /** Teinte (0..1+) de tous les matériaux d'un objet tenu. */

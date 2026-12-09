@@ -315,6 +315,36 @@
     "id": "fleche_faiblesse",
     "count": 8
    }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "GWG"
+   ],
+   "key": {
+    "L": "cuir",
+    "G": "verre",
+    "W": "laine_blanche"
+   },
+   "result": {
+    "id": "harnais",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "TTT",
+    "TST",
+    "TTT"
+   ],
+   "key": {
+    "T": "larme_spectre",
+    "S": "sable_ames"
+   },
+   "result": {
+    "id": "spectre_desseche",
+    "count": 1
+   }
   }
  ],
  "shapeless": [

@@ -1177,6 +1177,7 @@
  "block.lanterne_cuivre_patine": "Lanterne en cuivre patiné",
  "block.barreaux_cuivre_patine": "Barreaux en cuivre patiné",
  "block.chaine": "Chaîne",
+ "block.rampe_fer": "Rampe de fer",
  "block.bloc_cuivre_cire": "Bloc de cuivre ciré",
  "block.cuivre_taille_cire": "Cuivre taillé ciré",
  "block.escaliers_cuivre_taille_cire": "Escaliers en cuivre taillé ciré",
@@ -1726,5 +1727,13 @@
  "mob.bourrasque": "Bourrasque",
  "mob.souche_errante": "Souche errante",
  "mob.mite_ombre": "Mite d'ombre",
- "mob.clapet": "Clapet"
+ "mob.clapet": "Clapet",
+ "item.harnais": "Harnais de nuageon",
+ "item.etoile_fournaise": "Étoile de la Fournaise",
+ "mob.nuageonnet": "Nuageonnet",
+ "mob.nuageon": "Nuageon",
+ "mob.golem_cuivre": "Automate de cuivre",
+ "mob.gelisoufre": "Gélisoufre",
+ "mob.fletrisseur": "Flétrisseur",
+ "block.spectre_desseche": "Spectre desséché"
 }

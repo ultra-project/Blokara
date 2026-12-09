@@ -185,11 +185,12 @@ export function connectedState(world, num, x, y, z) {
 /** Recalcule les connexions des 4 voisins horizontaux de (x, y, z). */
 export function updateConnectionsAround(world, x, y, z) {
   // Rails : la case elle-même et ses quatre voisines reprennent la forme que dictent leurs voisins.
-  for (const [dx, dz] of [[0, 0], [0, -1], [1, 0], [0, 1], [-1, 0]]) {
-    const n = world.getBlock(x + dx, y, z + dz);
+  // Les rails un bloc plus haut ou plus bas aussi : ils peuvent devenir (ou cesser d'être) des pentes.
+  for (const dy of [0, -1, 1]) for (const [dx, dz] of [[0, 0], [0, -1], [1, 0], [0, 1], [-1, 0]]) {
+    const n = world.getBlock(x + dx, y + dy, z + dz);
     if (!def(n)?.rail) continue;
-    const shape = railShape(world, x + dx, y, z + dz, def(n).state.shape);
-    if (shape !== def(n).state.shape) world.setBlock(x + dx, y, z + dz, withState(n, { shape }));
+    const shape = railShape(world, x + dx, y + dy, z + dz, def(n).state.shape);
+    if (shape !== def(n).state.shape) world.setBlock(x + dx, y + dy, z + dz, withState(n, { shape }));
   }
   for (const k of DIR_NAMES) {
     const [dx, , dz] = DIRS[k];
@@ -201,17 +202,22 @@ export function updateConnectionsAround(world, x, y, z) {
 }
 
 /**
- * Forme d'un rail selon les rails voisins à la même hauteur : droit (ns, ew), ou virage (ne, nw, se, sw)
- * quand il relie deux côtés perpendiculaires. Sans voisin, `fallback`.
+ * Forme d'un rail selon les rails voisins : droit (ns, ew), virage (ne, nw, se, sw) quand il relie deux
+ * côtés perpendiculaires, ou pente (an, ae, as, aw : monte vers le nord, l'est, le sud, l'ouest) quand un
+ * rail l'attend un bloc plus haut d'un côté. Un rail un bloc plus bas compte comme un voisin (c'est lui qui
+ * monte). Sans voisin, `fallback` (une pente seule redevient droite).
  */
 export function railShape(world, x, y, z, fallback = 'ns') {
-  const has = (k) => { const [dx, , dz] = DIRS[k]; return !!def(world.getBlock(x + dx, y, z + dz))?.rail; };
+  const rail = (k, dy) => { const [dx, , dz] = DIRS[k]; return !!def(world.getBlock(x + dx, y + dy, z + dz))?.rail; };
+  const has = (k) => rail(k, 0) || rail(k, 1) || rail(k, -1);
+  for (const k of ['n', 's', 'e', 'w']) if (rail(k, 1) && !rail(OPPOSITE[k], 1)) return 'a' + k;
   const n = has('n'), s = has('s'), e = has('e'), w = has('w');
   if (n && s) return 'ns';
   if (e && w) return 'ew';
   if ((n || s) && (e || w)) return (n ? 'n' : 's') + (e ? 'e' : 'w');
   if (n || s) return 'ns';
   if (e || w) return 'ew';
+  if (fallback[0] === 'a') return fallback[1] === 'n' || fallback[1] === 's' ? 'ns' : 'ew';
   return fallback;
 }
 
@@ -276,6 +282,9 @@ export function canSurvive(world, num, x, y, z) {
       const [dx, , dz] = DIRS[st.facing];
       return sturdy(world.getBlock(x - dx, y, z - dz));
     }
+    // Rampe de fer : comme le bambou, elle tient sur une autre rampe ou sur un bloc qui la porte ;
+    // casser le bas fait tomber toute la colonne au-dessus (settleAround).
+    case 'pole': return bd?.model === 'pole' || topSupport(below);
     case 'ladder': {
       const [dx, , dz] = DIRS[st.facing];
       return sturdy(world.getBlock(x - dx, y, z - dz));
@@ -562,7 +571,7 @@ registerPlacement('cross', (ctx) => {
   if (d.waterlogged && !isLiquid(ctx.world.getBlock(ctx.x, ctx.y, ctx.z))) return null; // algues : sous l'eau
   return placed(ctx, ctx.num);
 });
-for (const model of ['crop', 'cactus', 'bamboo']) registerPlacement(model, (ctx) => { remember(ctx); return placed(ctx, ctx.num); });
+for (const model of ['crop', 'cactus', 'bamboo', 'pole']) registerPlacement(model, (ctx) => { remember(ctx); return placed(ctx, ctx.num); });
 
 registerPlacement('lily', (ctx) => {
   remember(ctx);
@@ -582,7 +591,7 @@ registerPlacement('rail', (ctx) => {
   const num = withState(ctx.num, { shape: railShape(ctx.world, ctx.x, ctx.y, ctx.z, fallback) });
   return canSurvive(ctx.world, num, ctx.x, ctx.y, ctx.z) ? one(ctx, num) : null;
 });
-registerShape('rail', { selection: () => [[0, 0, 0, 1, 0.125, 1]] });
+registerShape('rail', { selection: (n) => [[0, 0, 0, 1, def(n)?.state.shape?.[0] === 'a' ? 0.5 : 0.125, 1]] });
 
 registerPlacement('lantern', (ctx) => {
   remember(ctx);

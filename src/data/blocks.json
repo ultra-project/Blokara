@@ -5679,6 +5679,37 @@
    }
   },
   {
+   "id": "blokara:spectre_desseche",
+   "key": "spectre_desseche",
+   "pattern": "soul_sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a8d7f",
+    "side": "#8f8173",
+    "bottom": "#73685d"
+   },
+   "model": "carved",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "eau": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
    "id": "blokara:minerai_quartz_ardent",
    "key": "minerai_quartz_ardent",
    "pattern": "ore_nether",
@@ -14474,7 +14505,11 @@
      "ne",
      "nw",
      "se",
-     "sw"
+     "sw",
+     "an",
+     "ae",
+     "as",
+     "aw"
     ]
    },
    "collision": false,
@@ -14504,7 +14539,11 @@
      "ne",
      "nw",
      "se",
-     "sw"
+     "sw",
+     "an",
+     "ae",
+     "as",
+     "aw"
     ]
    },
    "collision": false,
@@ -15397,7 +15436,11 @@
      "ne",
      "nw",
      "se",
-     "sw"
+     "sw",
+     "an",
+     "ae",
+     "as",
+     "aw"
     ],
     "powered": [
      false,
@@ -15432,7 +15475,11 @@
      "ne",
      "nw",
      "se",
-     "sw"
+     "sw",
+     "an",
+     "ae",
+     "as",
+     "aw"
     ],
     "powered": [
      false,
@@ -20114,6 +20161,26 @@
      "z"
     ]
    }
+  },
+  {
+   "id": "blokara:rampe_fer",
+   "key": "rampe_fer",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c9ced4",
+    "side": "#b4bac2",
+    "bottom": "#8f959c"
+   },
+   "model": "pole",
+   "collision": false,
+   "slidePole": true
   },
   {
    "id": "blokara:bloc_cuivre_cire",

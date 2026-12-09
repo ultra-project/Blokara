@@ -979,6 +979,36 @@ export function chestSlamSound(ctx, out, t, { style = 0, force = 4 } = {}) {
   return 0.9;
 }
 
+// --- Établi ----------------------------------------------------------------------------------------------
+
+/** Coup de marteau sur l'établi : choc sourd du plateau, claquement de l'acier, petit tintement. */
+export function workbenchHitSound(ctx, out, t, { force = 1 } = {}) {
+  const k = Math.min(1.3, 0.4 + force * 0.7);
+  sweepOsc(ctx, t, 'sine', rand(190, 220), 70, 0.14).connect(envAD(ctx, t, 0.001, 0.13, 0.55 * k)).connect(out);
+  noise(ctx, t, 0.06, 'pink').connect(filter(ctx, 'bandpass', rand(700, 900), 1.2)).connect(envAD(ctx, t, 0.001, 0.05, 0.45 * k)).connect(out);
+  noise(ctx, t, 0.025).connect(filter(ctx, 'highpass', 3000, 0.8)).connect(envAD(ctx, t, 0.0005, 0.02, 0.28 * k)).connect(out);
+  ping(ctx, out, t + 0.002, rand(2900, 3300), 0.12, 0.05 * k);
+  if (force > 1) ping(ctx, out, t + 0.002, rand(1900, 2100), 0.25, 0.05, 'triangle');
+  return 0.35;
+}
+
+/** Objets fabriqués qui jaillissent de l'établi : souffle qui monte, arpège clair. */
+export function workbenchCraftSound(ctx, out, t) {
+  const air = filter(ctx, 'bandpass', 600, 0.9);
+  air.frequency.setValueAtTime(600, t);
+  air.frequency.exponentialRampToValueAtTime(3200, t + 0.35);
+  noise(ctx, t, 0.4, 'pink').connect(air).connect(envASR(ctx, t, 0.08, 0.1, 0.22, 0.12)).connect(out);
+  [72, 76, 79, 84].forEach((m, i) => ping(ctx, out, t + 0.04 + i * 0.055, 440 * 2 ** ((m - 69) / 12), 0.5, 0.06, 'triangle'));
+  return 0.8;
+}
+
+/** Résultat pris dans la grille de fabrication : petit « toc » de bois. */
+export function craftTakeSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'sine', rand(330, 380), 160, 0.06).connect(envAD(ctx, t, 0.001, 0.06, 0.25)).connect(out);
+  noise(ctx, t, 0.03, 'pink').connect(filter(ctx, 'bandpass', 1400, 1.5)).connect(envAD(ctx, t, 0.001, 0.025, 0.18)).connect(out);
+  return 0.15;
+}
+
 // --- Commerce ---------------------------------------------------------------------------------------------
 
 /** Échange conclu : « hmm » satisfait du villageois, tintement d'émeraudes qui s'entrechoquent. */
@@ -1202,6 +1232,55 @@ export function curseSound(ctx, out, t) {
   return 2.3;
 }
 
+// --- Rampes de fer (render/poleSlideFX.js) --------------------------------------------------------
+
+/** Partiels inharmoniques d'un tube d'acier frappé (rapport des modes d'une barre libre). */
+function steelRing(ctx, out, t, f0, dur, peak) {
+  for (const [r, g] of [[1, 1], [2.76, 0.55], [5.4, 0.3], [8.93, 0.16]]) {
+    const o = ctx.createOscillator();
+    o.type = 'sine';
+    o.frequency.value = f0 * r * rand(0.995, 1.005);
+    o.connect(envAD(ctx, t, 0.002, dur / Math.sqrt(r), peak * g)).connect(out);
+    o.start(t); o.stop(t + dur + 0.05);
+  }
+}
+
+/** On attrape la barre : « clang » métallique bref et sonnant. */
+export function poleGrabSound(ctx, out, t) {
+  const f0 = rand(420, 520);
+  noise(ctx, t, 0.04).connect(filter(ctx, 'highpass', 2500, 0.7)).connect(envAD(ctx, t, 0.001, 0.035, 0.5)).connect(out);
+  steelRing(ctx, out, t, f0, 0.9, 0.18);
+  return 0.95;
+}
+
+/** Frottement des mains sur l'acier : grain de chuintement qui monte avec la vitesse (crissement au freinage). */
+export function poleRubSound(ctx, out, t, p = {}) {
+  const s = Math.min(1, (p.speed ?? 6) / 14);
+  const dur = rand(0.09, 0.13);
+  const bp = filter(ctx, 'bandpass', (p.braking ? 5200 : 2400 + 3400 * s) * rand(0.92, 1.08), p.braking ? 9 : 2.5);
+  noise(ctx, t, dur + 0.02).connect(bp).connect(envASR(ctx, t, 0.02, dur - 0.05, 0.04, (p.braking ? 0.24 : 0.1) + 0.12 * s)).connect(out);
+  if (p.braking) {
+    // Crissement : une note aiguë qui grince un peu.
+    sweepOsc(ctx, t, 'sawtooth', rand(1900, 2300), rand(1800, 2200), dur).connect(filter(ctx, 'bandpass', 2100, 6))
+      .connect(envASR(ctx, t, 0.02, dur - 0.05, 0.03, 0.05)).connect(out);
+  }
+  return dur + 0.05;
+}
+
+/** Arrivée en bas : choc sourd des pieds, le tube qui résonne, petite pluie d'étincelles. */
+export function poleLandSound(ctx, out, t, p = {}) {
+  const s = Math.min(1, (p.speed ?? 10) / 14);
+  const lp = filter(ctx, 'lowpass', 600, 0.8);
+  noise(ctx, t, 0.3, 'brown').connect(lp).connect(envAD(ctx, t, 0.003, 0.25, 0.9 * (0.4 + s))).connect(out);
+  sweepOsc(ctx, t, 'sine', 120, 45, 0.3).connect(envAD(ctx, t, 0.003, 0.28, 0.6 * s)).connect(out);
+  steelRing(ctx, out, t + 0.005, rand(300, 360), 1.4, 0.14 * (0.5 + s));
+  for (let i = 0; i < 6; i++) {
+    const tt = t + 0.05 + Math.random() * 0.35;
+    noise(ctx, tt, 0.02).connect(filter(ctx, 'bandpass', rand(5000, 8000), 4)).connect(envAD(ctx, tt, 0.001, 0.02, 0.12)).connect(out);
+  }
+  return 1.5;
+}
+
 // --- Lot 6d : profondeurs ----------------------------------------------------------------------------
 
 /** Vibration perçue : claquement sec et humide, comme une langue qui claque dans la roche. */
@@ -1334,4 +1413,166 @@ export function treeCrashSound(ctx, out, t, p = {}) {
   // Feuillage : souffle aigu qui retombe.
   noise(ctx, t, 0.9, 'pink').connect(filter(ctx, 'highpass', 2500, 0.6)).connect(envAD(ctx, t, 0.02, 0.8, 0.18 * k)).connect(out);
   return 1;
+}
+
+// --- Lot 6e : nuageons, automate de cuivre, gélisoufre, flétrisseur ------------------------------------------------
+
+/** Spectre desséché qui boit : glouglous de bulles qui montent, de plus en plus aigus avec le stade. */
+export function gurgleSound(ctx, out, t, p = {}) {
+  const st = p.stage ?? 1;
+  for (let i = 0; i < 5 + st * 2; i++) {
+    const s = t + i * rand(0.04, 0.09), f = rand(300, 520) * (1 + st * 0.2);
+    sweepOsc(ctx, s, 'sine', f, f * 1.8, 0.07).connect(envAD(ctx, s, 0.004, 0.06, 0.12)).connect(out);
+  }
+  noise(ctx, t, 0.5, 'pink').connect(filter(ctx, 'bandpass', 700, 2)).connect(envASR(ctx, t, 0.05, 0.25, 0.2, 0.06)).connect(out);
+  return 0.7;
+}
+
+/** Naissance du nuageonnet : craquement de peau sèche, « pouf » cotonneux et petite mélodie qui monte. */
+export function cloudBirthSound(ctx, out, t) {
+  noise(ctx, t, 0.12).connect(filter(ctx, 'bandpass', 2200, 1.5)).connect(envAD(ctx, t, 0.002, 0.1, 0.35)).connect(out);
+  noise(ctx, t + 0.08, 0.5, 'pink').connect(filter(ctx, 'lowpass', 900, 0.7)).connect(envAD(ctx, t + 0.08, 0.02, 0.45, 0.5)).connect(out);
+  [523, 659, 784, 1047].forEach((f, i) => ping(ctx, out, t + 0.2 + i * 0.09, f, 0.45, 0.13, 'triangle'));
+  sweepOsc(ctx, t + 0.55, 'sine', 600, 1100, 0.25).connect(envAD(ctx, t + 0.55, 0.02, 0.22, 0.12)).connect(out);
+  return 1.2;
+}
+
+/** Nuageon content : roucoulement doux qui monte (nourri), ou grand souffle en accord (il grandit). */
+export function cloudCooSound(ctx, out, t, p = {}) {
+  if (p.grow) {
+    noise(ctx, t, 1.0, 'pink').connect(filter(ctx, 'lowpass', 600, 0.7)).connect(envASR(ctx, t, 0.2, 0.4, 0.4, 0.45)).connect(out);
+    [262, 330, 392, 523].forEach((f) => sweepOsc(ctx, t + 0.1, 'triangle', f * 0.98, f, 1.1).connect(envASR(ctx, t + 0.1, 0.15, 0.6, 0.35, 0.06)).connect(out));
+    return 1.3;
+  }
+  const f = rand(380, 460);
+  sweepOsc(ctx, t, 'sine', f, f * 1.5, 0.25).connect(envAD(ctx, t, 0.03, 0.22, 0.22)).connect(out);
+  sweepOsc(ctx, t + 0.22, 'sine', f * 1.2, f * 1.9, 0.22).connect(envAD(ctx, t + 0.22, 0.03, 0.2, 0.18)).connect(out);
+  noise(ctx, t, 0.12, 'white').connect(filter(ctx, 'highpass', 3500, 0.7)).connect(envAD(ctx, t, 0.002, 0.1, 0.1)).connect(out); // neige qui crisse
+  return 0.5;
+}
+
+/** Harnais : le cuir craque, deux boucles de laiton cliquettent (à l'envers quand on l'ôte). */
+export function harnessSound(ctx, out, t, p = {}) {
+  const off = !!p.off;
+  noise(ctx, t, 0.25, 'pink').connect(filter(ctx, 'bandpass', 900, 3)).connect(envAD(ctx, t, 0.02, 0.22, 0.25)).connect(out);
+  for (let i = 0; i < 2; i++) ping(ctx, out, t + (off ? 0.02 : 0.15) + i * 0.08, rand(2600, 3100), 0.12, 0.12, 'square');
+  return 0.45;
+}
+
+/** Automate qui s'éveille : arc électrique, claquement de tôle, bip de démarrage montant. */
+export function golemBuildSound(ctx, out, t) {
+  for (let i = 0; i < 6; i++) {
+    const s = t + rand(0, 0.25);
+    noise(ctx, s, 0.05).connect(filter(ctx, 'highpass', 4000, 1)).connect(envAD(ctx, s, 0.001, 0.04, 0.35)).connect(out);
+  }
+  sweepOsc(ctx, t, 'sawtooth', 60, 120, 0.4).connect(filter(ctx, 'lowpass', 1200, 4)).connect(envAD(ctx, t, 0.01, 0.38, 0.25)).connect(out);
+  noise(ctx, t + 0.35, 0.12, 'brown').connect(filter(ctx, 'bandpass', 500, 2)).connect(envAD(ctx, t + 0.35, 0.002, 0.1, 0.6)).connect(out);
+  ping(ctx, out, t + 0.36, 880, 0.3, 0.2, 'triangle');
+  [660, 880, 1320].forEach((f, i) => ping(ctx, out, t + 0.6 + i * 0.12, f, 0.12, 0.12, 'square'));
+  return 1.0;
+}
+
+/** Automate qui prend ou pose : petit claquement de tôle et cliquetis de ses doigts. */
+export function golemClankSound(ctx, out, t, p = {}) {
+  const f = p.give ? rand(900, 1100) : rand(1200, 1400);
+  noise(ctx, t, 0.05).connect(filter(ctx, 'bandpass', 1800, 2)).connect(envAD(ctx, t, 0.001, 0.045, 0.3)).connect(out);
+  ping(ctx, out, t + 0.01, f, 0.18, 0.12, 'triangle');
+  ping(ctx, out, t + 0.09, f * 1.33, 0.12, 0.08, 'triangle');
+  return 0.3;
+}
+
+/** Cuivre : patine (léger sifflement), statue (raclement de pierre), décapage (crissement), cire (écrasement collant). */
+export function copperSound(ctx, out, t, p = {}) {
+  const k = p.kind ?? 'scrape';
+  if (k === 'oxidize') {
+    noise(ctx, t, 0.6, 'pink').connect(filter(ctx, 'highpass', 5000, 0.7)).connect(envASR(ctx, t, 0.1, 0.3, 0.2, 0.08)).connect(out);
+    return 0.7;
+  }
+  if (k === 'statue') {
+    noise(ctx, t, 0.9, 'brown').connect(filter(ctx, 'bandpass', 300, 1.5)).connect(envASR(ctx, t, 0.05, 0.6, 0.25, 0.4)).connect(out);
+    sweepOsc(ctx, t, 'sawtooth', 160, 70, 0.9).connect(filter(ctx, 'lowpass', 400, 2)).connect(envAD(ctx, t, 0.05, 0.85, 0.15)).connect(out);
+    return 1.0;
+  }
+  if (k === 'wax') {
+    noise(ctx, t, 0.25, 'pink').connect(filter(ctx, 'lowpass', 700, 3)).connect(envAD(ctx, t, 0.01, 0.22, 0.4)).connect(out);
+    ping(ctx, out, t + 0.12, 1760, 0.3, 0.08);
+    return 0.45;
+  }
+  const bp = filter(ctx, 'bandpass', 3000, 6);
+  bp.frequency.setValueAtTime(2200, t);
+  bp.frequency.linearRampToValueAtTime(4200, t + 0.35);
+  noise(ctx, t, 0.4).connect(bp).connect(envASR(ctx, t, 0.02, 0.25, 0.1, 0.35)).connect(out);
+  return 0.45;
+}
+
+/** Gélisoufre : bond (squish), atterrissage (splat), coup de pied (« boing »), avaler (glou), rendre (plop). */
+export function jellySound(ctx, out, t, p = {}) {
+  const k = p.kind ?? 'hop', heavy = !!p.heavy;
+  if (k === 'gulp') {
+    sweepOsc(ctx, t, 'sine', 420, 90, 0.35).connect(envAD(ctx, t, 0.01, 0.32, 0.5)).connect(out);
+    noise(ctx, t, 0.3, 'pink').connect(filter(ctx, 'lowpass', 600, 4)).connect(envAD(ctx, t, 0.02, 0.28, 0.3)).connect(out);
+    return 0.4;
+  }
+  if (k === 'plop') {
+    sweepOsc(ctx, t, 'sine', 140, 520, 0.12).connect(envAD(ctx, t, 0.003, 0.1, 0.45)).connect(out);
+    return 0.2;
+  }
+  if (k === 'kick') {
+    sweepOsc(ctx, t, 'sine', 180, 520, 0.25).connect(envAD(ctx, t, 0.002, 0.24, 0.6)).connect(out);
+    noise(ctx, t, 0.06, 'pink').connect(filter(ctx, 'lowpass', 1500, 1)).connect(envAD(ctx, t, 0.001, 0.05, 0.5)).connect(out);
+    return 0.3;
+  }
+  const f = heavy ? rand(70, 90) : k === 'land' ? rand(120, 160) : rand(200, 260);
+  sweepOsc(ctx, t, 'sine', f * 1.5, f, 0.15).connect(envAD(ctx, t, 0.004, 0.14, heavy ? 0.6 : 0.35)).connect(out);
+  noise(ctx, t, 0.12, 'pink').connect(filter(ctx, 'lowpass', heavy ? 400 : 1100, 3)).connect(envAD(ctx, t, 0.003, 0.1, k === 'land' ? 0.4 : 0.2)).connect(out);
+  return 0.2;
+}
+
+/**
+ * Flétrisseur : éveil (grondement des âmes), charge (bourdon qui monte, `t` 0 → 1), naissance (détonation
+ * et cri), tir (souffle creux), armure (accord métallique), ruée (rugissement), mort (long gémissement).
+ */
+export function witherSound(ctx, out, t, p = {}) {
+  const k = p.kind ?? 'shoot';
+  if (k === 'summon') {
+    noise(ctx, t, 2.0, 'brown').connect(filter(ctx, 'lowpass', 250, 1)).connect(envASR(ctx, t, 0.3, 1.2, 0.5, 0.7)).connect(out);
+    for (let i = 0; i < 4; i++) sweepOsc(ctx, t + i * 0.3, 'sine', rand(200, 300), rand(500, 700), 0.6).connect(envAD(ctx, t + i * 0.3, 0.2, 0.4, 0.06)).connect(out);
+    return 2.1;
+  }
+  if (k === 'charge') {
+    const f = 60 + (p.t ?? 0) * 140;
+    sweepOsc(ctx, t, 'sawtooth', f, f * 1.08, 0.5).connect(filter(ctx, 'lowpass', 500 + (p.t ?? 0) * 1500, 3)).connect(envASR(ctx, t, 0.08, 0.3, 0.12, 0.18)).connect(out);
+    return 0.55;
+  }
+  if (k === 'birth') {
+    sweepOsc(ctx, t, 'sine', 90, 25, 1.6).connect(envAD(ctx, t, 0.005, 1.5, 1)).connect(out);
+    noise(ctx, t, 1.8, 'brown').connect(filter(ctx, 'lowpass', 700, 0.8)).connect(envAD(ctx, t, 0.005, 1.7, 0.9)).connect(out);
+    for (const d of [1, 1.26, 1.5]) sweepOsc(ctx, t + 0.15, 'sawtooth', 700 * d, 180 * d, 1.4).connect(filter(ctx, 'bandpass', 1200, 3)).connect(envAD(ctx, t + 0.15, 0.05, 1.3, 0.12)).connect(out);
+    return 2.0;
+  }
+  if (k === 'armor') {
+    [392, 494, 587, 784].forEach((f, i) => ping(ctx, out, t + i * 0.04, f, 1.2, 0.09, 'triangle'));
+    noise(ctx, t, 0.8, 'white').connect(filter(ctx, 'highpass', 6000, 0.7)).connect(envASR(ctx, t, 0.1, 0.4, 0.3, 0.06)).connect(out);
+    return 1.3;
+  }
+  if (k === 'dash') {
+    noise(ctx, t, 0.7, 'pink').connect(filter(ctx, 'bandpass', 600, 1.2)).connect(envAD(ctx, t, 0.02, 0.65, 0.6)).connect(out);
+    sweepOsc(ctx, t, 'sawtooth', 220, 90, 0.6).connect(filter(ctx, 'lowpass', 900, 2)).connect(envAD(ctx, t, 0.02, 0.55, 0.3)).connect(out);
+    return 0.75;
+  }
+  if (k === 'death') {
+    for (const d of [1, 1.19, 1.5]) sweepOsc(ctx, t, 'sawtooth', 520 * d, 70 * d, 3).connect(filter(ctx, 'bandpass', 900, 2)).connect(envASR(ctx, t, 0.1, 2, 0.9, 0.1)).connect(out);
+    noise(ctx, t + 0.5, 2.5, 'brown').connect(filter(ctx, 'lowpass', 500, 0.8)).connect(envASR(ctx, t + 0.5, 0.2, 1.5, 0.8, 0.5)).connect(out);
+    return 3.2;
+  }
+  if (k === 'deflect') {
+    ping(ctx, out, t, rand(1800, 2400), 0.25, 0.15, 'triangle');
+    noise(ctx, t, 0.08).connect(filter(ctx, 'highpass', 3000, 1)).connect(envAD(ctx, t, 0.001, 0.07, 0.2)).connect(out);
+    return 0.3;
+  }
+  // Tir : souffle creux et claquement de mâchoire ; le crâne bleu siffle plus aigu.
+  noise(ctx, t, 0.3, 'pink').connect(filter(ctx, 'bandpass', p.blue ? 1400 : 500, 2)).connect(envAD(ctx, t, 0.005, 0.28, 0.5)).connect(out);
+  noise(ctx, t, 0.04).connect(filter(ctx, 'bandpass', 2500, 3)).connect(envAD(ctx, t, 0.001, 0.035, 0.3)).connect(out);
+  if (p.blue) sweepOsc(ctx, t, 'sine', 1600, 900, 0.4).connect(envAD(ctx, t, 0.01, 0.38, 0.08)).connect(out);
+  return 0.45;
 }

@@ -33,8 +33,10 @@ const RELEASE_HOLD = 0.4;      // s : l'archer garde la pose après la décoche
 // Objets tenus sans poing visible (posture propre) ; point de prise le long de la diagonale de l'icône.
 const NOT_WIELDED = new Set(['arc', 'arbalete', 'bouclier']);
 const GRIP_AT = { lance: 0.22, canne: 0.36 };
+// 3e personne : inclinaison de l'outil vers l'avant depuis l'axe du bras (bras ballant : presque vertical).
+const HOLD_TILT = 0.5;
 // Orientation du poing au repos (la lance pointe vers la cible, les autres lames vers le haut).
-const GRIP_ROT = { lance: [-1.3, -0.3, 0.55], default: [-0.78, -0.55, 0.3] };
+const GRIP_ROT = { lance: [-1.3, -0.3, 0.55], default: [-0.22, -0.5, 0.12] };
 const BOW_ZOOM = 0.86;         // champ de vision à pleine tension de l'arc
 const smooth = (t) => t * t * (3 - 2 * t);
 /** Geste « prendre un objet » : la main plonge vite (0 → 1), puis ressort plus lentement. `t` va de 1 à 0. */
@@ -52,7 +54,7 @@ const FLY_FOV = 1.05;
 const ease = (a, b, k) => a + (b - a) * k;
 const _v1 = new THREE.Vector3(), _v2 = new THREE.Vector3(), _v3 = new THREE.Vector3(), _v4 = new THREE.Vector3();
 const _a = new THREE.Vector3(), _b = new THREE.Vector3(), _c = new THREE.Vector3();
-const _m = new THREE.Matrix4(), _q = new THREE.Quaternion();
+const _m = new THREE.Matrix4(), _q = new THREE.Quaternion(), _q2 = new THREE.Quaternion();
 
 /** Pose d'un objet tenu dans la main du modèle (repère du bras : −Y le long du bras, +Z devant). */
 export function placeInHand(held) {
@@ -61,11 +63,23 @@ export function placeInHand(held) {
     g.scale.setScalar(0.3);
     g.position.set(0, -0.05, 0.14);
     g.rotation.set(0, Math.PI / 4, 0);
+  } else if (held.tool && !NOT_WIELDED.has(held.toolType)) {
+    // Outils et armes : le manche serré dans le poing, la tête (ou la lame) dressée vers le haut et un
+    // peu vers l'avant, à plat de profil. L'icône a son manche en bas à gauche : tournée d'un huitième
+    // de tour, la lame suit +Y ; on la décale pour que le point de prise tombe au centre du poing.
+    const sc = 0.7;
+    g.scale.setScalar(sc);
+    _q.setFromRotationMatrix(_m.makeBasis(
+      _a.set(0, Math.sin(HOLD_TILT), -Math.cos(HOLD_TILT)), // +X de l'icône tournée
+      _b.set(0, Math.cos(HOLD_TILT), Math.sin(HOLD_TILT)),  // sens de la lame
+      _c.set(1, 0, 0),                                       // face de l'icône : de profil
+    ));
+    g.quaternion.copy(_q).multiply(_q2.setFromAxisAngle(_c.set(0, 0, 1), Math.PI / 4));
+    g.position.set(0, 0, 0).addScaledVector(_b, (GRIP_AT[held.toolType] ?? 0.42) * sc);
   } else {
     g.scale.setScalar(0.7);
     g.position.set(0, 0.02, 0.24);
-    // Outils : le manche dans le poing, la pointe vers l'avant ; le reste tenu à plat.
-    g.rotation.set(held.tool ? -Math.PI / 2 - 0.3 : -Math.PI / 2, Math.PI / 2, held.tool ? Math.PI / 4 : 0);
+    g.rotation.set(-Math.PI / 2, Math.PI / 2, 0);
   }
 }
 
@@ -214,6 +228,16 @@ export class PlayerView {
     });
     events.on('player:land', (e) => this.springs.fall.kick(-Math.min(3, 0.6 + (e.fall ?? 0) * 0.35)));
     events.on('player:jump', () => this.springs.fall.kick(0.9));
+    // Rampe de fer : la prise secoue un peu, l'arrivée en bas écrase la vue (genoux qui encaissent).
+    this.poleAmt = 0;          // 0..1, lissé : on enlace une rampe
+    this.poleSpeed = 0;        // vitesse de glissade lissée (blocs/s)
+    events.on('pole:grab', () => { this.springs.shake.kick(1.6); this.springs.fall.kick(-0.6); });
+    events.on('pole:land', (e) => {
+      const k = Math.min(1, (e.speed ?? 0) / 14);
+      this.springs.fall.kick(-1.2 - 2.6 * k);
+      this.blastShake = Math.min(1.4, this.blastShake + 0.5 * k);
+      this.landDip = 0.12 + 0.28 * k;
+    });
   }
 
   /** Bras d'un modèle du joueur, prêt à être posé de l'épaule au poing (voir placeArm). */
@@ -347,12 +371,16 @@ export class PlayerView {
     this.equip = Math.max(0, this.equip - dt / EQUIP_TIME);
 
     this.hurtShake = Math.max(0, this.hurtShake - dt * 2.5);
+    this.poleAmt = ease(this.poleAmt, p.pole ? 1 : 0, Math.min(1, dt * (p.pole ? 12 : 6)));
+    this.poleSpeed = ease(this.poleSpeed, p.pole?.speed ?? 0, Math.min(1, dt * 6));
+    this.landDip = Math.max(0, (this.landDip ?? 0) - dt * 1.4);
     this.blastShake = Math.max(0, this.blastShake - dt * 1.4);
 
     // Champ de vision : plus large en sprint et en vol.
     const zoom = p.mouse?.right && p.heldItem?.zoom ? p.heldItem.zoom : 1; // longue-vue
     const bowZoom = 1 - (1 - BOW_ZOOM) * this.draw * this.draw;        // on vise en bandant l'arc
-    const fovTarget = (p.sprinting && horiz > 1 ? SPRINT_FOV : 1) * (p.flying ? FLY_FOV : 1) * zoom * bowZoom;
+    const poleRush = 1 + 0.2 * Math.min(1, this.poleSpeed / 14) * this.poleAmt; // la vue s'élargit avec la vitesse
+    const fovTarget = (p.sprinting && horiz > 1 ? SPRINT_FOV : 1) * (p.flying ? FLY_FOV : 1) * zoom * bowZoom * poleRush;
     this.fovScale = ease(this.fovScale, fovTarget, Math.min(1, dt * 10));
     const fov = this.baseFov * this.fovScale;
     if (Math.abs(this.camera.fov - fov) > 0.01) {
@@ -458,6 +486,7 @@ export class PlayerView {
       if (this.rummage > 0.001) {
         cam.rotateX(-0.06 * smooth(this.rummage) - 0.025 * rummageGrab(this.grab));
       }
+      this.applyPoleShake(cam);
       this.applyBlastShake(cam);
       return;
     }
@@ -471,6 +500,21 @@ export class PlayerView {
     cam.lookAt(p.eye);
     if (this.hurtShake > 0) cam.rotateZ(Math.sin(this.hurtShake * Math.PI) * 0.05);
     this.applyBlastShake(cam);
+  }
+
+  /**
+   * Glissade : vibration du métal qui grandit avec la vitesse, la tête qui penche un peu contre la barre
+   * et un léger roulis ; à l'arrivée, la vue plonge (genoux) puis remonte.
+   */
+  applyPoleShake(cam) {
+    const A = this.poleAmt, dip = this.landDip ?? 0;
+    if (A < 0.001 && dip <= 0) return;
+    const t = this.clock, v = Math.min(1, this.poleSpeed / 14) * A;
+    const buzz = 0.0035 + 0.011 * v * v;
+    cam.position.y -= dip * Math.sin(Math.min(1, dip / 0.4) * Math.PI) * 0.9;
+    cam.rotateX((Math.sin(t * 61) + Math.sin(t * 103 + 0.4) * 0.5) * buzz * A - 0.05 * A);
+    cam.rotateY(Math.sin(t * 73 + 1.2) * buzz * 0.6 * A);
+    cam.rotateZ(Math.sin(t * 1.7) * 0.025 * v + 0.03 * A + Math.sin(t * 89) * buzz * 0.8 * A);
   }
 
   /** Tremblement d'explosion : secousses rapides et irrégulières qui s'amortissent. */
@@ -510,18 +554,28 @@ export class PlayerView {
     if (!g.visible) { this.bodyYaw = p.yaw; return; }
     // Le corps suit le regard avec retard (et tout de suite quand on marche).
     if (p.vehicle?.saddled) this.bodyYaw = p.vehicle.yaw + Math.PI; // en selle : face à l'encolure
+    // Dans une barque, face à l'étrave ; dans un wagonnet, le corps suit le regard (on s'y tourne).
+    else if (p.vehicle?.type === 'bateau') this.bodyYaw = (p.vehicle.shown?.yaw ?? p.vehicle.yaw) + Math.PI;
     // En fouillant, le corps se tourne vers le coffre (la tête suit toujours le regard).
     if (this.rummage > 0.01 && this.chestAt) {
       const want = Math.atan2(-(this.chestAt.x - p.position.x), -(this.chestAt.z - p.position.z));
       const d = Math.atan2(Math.sin(want - this.bodyYaw), Math.cos(want - this.bodyYaw));
       this.bodyYaw += d * Math.min(1, dt * 8) * this.rummage;
     }
+    // Sur la rampe : le corps fait face à la barre qu'il enlace.
+    if (p.pole) {
+      const want = Math.atan2(-(p.pole.x - p.position.x), -(p.pole.z - p.position.z));
+      this.bodyYaw = want;
+    }
     let diff = Math.atan2(Math.sin(p.yaw - this.bodyYaw), Math.cos(p.yaw - this.bodyYaw));
     const limit = 0.9;
-    if (Math.abs(diff) > limit && this.rummage < 0.5) { this.bodyYaw += diff - Math.sign(diff) * limit; diff = Math.sign(diff) * limit; }
-    const turn = Math.min(1, dt * (this.walkAmount > 0.1 ? 10 : 2));
+    const boat = p.vehicle?.type === 'bateau';
+    if (boat) diff = Math.max(-1.3, Math.min(1.3, diff)); // assis dans la barque : seule la tête tourne
+    else if (Math.abs(diff) > limit && this.rummage < 0.5) { this.bodyYaw += diff - Math.sign(diff) * limit; diff = Math.sign(diff) * limit; }
+    const turn = boat ? 0 : Math.min(1, dt * (this.walkAmount > 0.1 ? 10 : 2));
     this.bodyYaw += diff * turn;
     diff = Math.atan2(Math.sin(p.yaw - this.bodyYaw), Math.cos(p.yaw - this.bodyYaw));
+    if (boat) diff = Math.max(-1.3, Math.min(1.3, diff));
     g.position.copy(p.position);
     if (p.sneaking) g.position.y -= 0.12;
     g.position.y -= 0.1 * smooth(this.rummage); // genoux un peu fléchis au-dessus du coffre
@@ -538,7 +592,11 @@ export class PlayerView {
       bowRelease: releaseFollow(this.releaseT) * this.releasePower,
       load: this.pose.load * (1 + Math.sin(time * 30) * 0.04), block: this.pose.block,
       ride: p.vehicle?.saddled ? 1 : 0,
+      seat: p.vehicle && !p.vehicle.saddled ? 1 : 0,
+      row: p.vehicle?.type === 'bateau' ? Math.min(1, Math.max(Math.abs(p.vehicle.oars.pl), Math.abs(p.vehicle.oars.pr)) * 1.5) : 0,
+      rowPhase: p.vehicle?.type === 'bateau' ? (p.vehicle.oars.l + p.vehicle.oars.r) / 2 : 0,
       rummage: smooth(this.rummage), grab: rummageGrab(this.grab), grabSide: this.grabSide,
+      pole: smooth(this.poleAmt), poleSpeed: this.poleSpeed,
     });
     const k = 0.22 + 0.9 * this.light;
     this.model.material.color.setScalar(k);
@@ -666,6 +724,7 @@ export class PlayerView {
     this.armR1.visible = false;
     this.armL1.visible = false;
     if (this.reachIntoChest(R, time)) return;
+    if (this.gripPole(time)) return;
     if (held && bow) this.updateBow1(held, rel);
     else if (held) {
       const g = held.group;
@@ -751,6 +810,52 @@ export class PlayerView {
     this.armR1.scale.setScalar(0.38);
     this.placeArm(this.armR1, hand.clone(), shoulder.clone(), _v1.set(-0.3, 0, -1).normalize());
     this.armR1.rotateY(dig * 0.15); // le poignet tourne en fouillant
+    this.copyWorldLights();
+    const k = 0.22 + 0.9 * this.light;
+    this.armMaterial.color.setScalar(k);
+    this.weaponArmMaterial.color.setScalar(k);
+    return true;
+  }
+
+  /**
+   * Rampe à la 1re personne : l'objet tenu disparaît, les deux poings serrent la barre devant soi — la
+   * main droite au-dessus, la gauche plus bas — et tremblent avec la vitesse. Rend vrai si les bras sont posés.
+   */
+  gripPole(time) {
+    const p = this.player;
+    const A = smooth(this.poleAmt);
+    const pole = p.pole ?? this.lastPole;
+    if (A < 0.02 || !pole) return false;
+    if (p.pole) this.lastPole = p.pole;
+    this.camera.updateMatrixWorld();
+    const ty = Math.tan((this.handCamera.fov * Math.PI) / 360);
+    const depth = 0.3;
+    const v = Math.min(1, this.poleSpeed / 14);
+    const shake = (f, ph) => Math.sin(time * f + ph) * 0.006 * (0.3 + v);
+    const toHand = (wy, out) => {
+      // Point de la barre côté joueur, projeté à l'écran puis reporté à faible profondeur.
+      let dx = p.position.x - pole.x, dz = p.position.z - pole.z;
+      const d = Math.hypot(dx, dz) || 1;
+      _v4.set(pole.x + (dx / d) * 0.14, wy, pole.z + (dz / d) * 0.14).project(this.camera);
+      if (_v4.z > 1) return null;
+      return out.set(_v4.x * ty * this.handCamera.aspect * depth, _v4.y * ty * depth, -depth);
+    };
+    const eyeY = p.eye?.y ?? p.position.y + 1.62;
+    const hi = toHand(eyeY - 0.32, this._gripHi ??= new THREE.Vector3());
+    const lo = toHand(eyeY - 0.67, this._gripLo ??= new THREE.Vector3());
+    if (!hi || !lo) return false;
+    // Prise : les mains montent du bas de l'écran.
+    hi.y += (1 - A) * -0.25 + shake(83, 0); hi.x += shake(71, 1) + 0.012;
+    lo.y += (1 - A) * -0.3 + shake(97, 2); lo.x += shake(67, 3) - 0.012;
+    lo.y = Math.max(lo.y, -0.17);
+    this.rig.visible = false;
+    this.armHolder.visible = false;
+    this.armR1.visible = true;
+    this.armL1.visible = true;
+    this.armR1.scale.setScalar(0.36);
+    this.armL1.scale.setScalar(0.36);
+    this.placeArm(this.armR1, hi.clone(), _v2.set(0.3, -0.36, 0.28), _v1.set(-1, 0, -0.4).normalize());
+    this.placeArm(this.armL1, lo.clone(), _v2.set(-0.3, -0.42, 0.28), _v1.set(1, 0, -0.4).normalize());
     this.copyWorldLights();
     const k = 0.22 + 0.9 * this.light;
     this.armMaterial.color.setScalar(k);

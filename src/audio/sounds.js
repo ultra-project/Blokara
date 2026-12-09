@@ -2,7 +2,8 @@
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
 import { vibrationSound, sniffSound, guetteurRoarSound, sonicChargeSound, sonicBoomSound, windSound, creakSound, crumbleSound, shellShotSound, shellPopSound, fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
-  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, treeCreakSound, treeCrashSound } from './synth.js';
+  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
+  gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
 /** Priorités : en cas de polyphonie pleine, les sons les moins importants cèdent leur voix. */
@@ -117,6 +118,32 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('guetteur:sniff', (e) => engine.play('guetteur:sniff', sniffSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('guetteur:roar', (e) => engine.play('guetteur:roar', guetteurRoarSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
     events.on('sonic:start', (e) => engine.play('sonic:start', sonicChargeSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('spectre:hydrate', (e) => engine.play('spectre:hydrate', gurgleSound, { stage: e.stage }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('nuageonnet:birth', (e) => engine.play('nuageonnet:birth', cloudBirthSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('nuageon:grow', (e) => engine.play('nuageon:grow', cloudCooSound, { grow: true }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('nuageon:feed', (e) => engine.play('nuageon:feed', cloudCooSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('nuageon:harness', (e) => engine.play('nuageon:harness', harnessSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('nuageon:unharness', (e) => engine.play('nuageon:unharness', harnessSound, { off: true }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('golem:build', (e) => engine.play('golem:build', golemBuildSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('golem:take', (e) => engine.play('golem:take', golemClankSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.low })),
+    events.on('golem:give', (e) => engine.play('golem:give', golemClankSound, { give: true }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.low })),
+    events.on('golem:oxidize', (e) => engine.play('golem:oxidize', copperSound, { kind: 'oxidize' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.low })),
+    events.on('golem:statue', (e) => engine.play('golem:statue', copperSound, { kind: 'statue' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('golem:scrape', (e) => engine.play('golem:scrape', copperSound, { kind: 'scrape' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('golem:wax', (e) => engine.play('golem:wax', copperSound, { kind: 'wax' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('gelisoufre:hop', (e) => engine.play('gelisoufre:hop', jellySound, { kind: 'hop', heavy: e.kind === 'lourd' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.low })),
+    events.on('gelisoufre:land', (e) => engine.play('gelisoufre:land', jellySound, { kind: 'land', heavy: e.kind === 'lourd' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.low })),
+    events.on('gelisoufre:kick', (e) => engine.play('gelisoufre:kick', jellySound, { kind: 'kick' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('gelisoufre:absorb', (e) => engine.play('gelisoufre:absorb', jellySound, { kind: 'gulp' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('gelisoufre:eject', (e) => engine.play('gelisoufre:eject', jellySound, { kind: 'plop' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('fletri:summon', (e) => engine.play('fletri:summon', witherSound, { kind: 'summon' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('fletri:birth', (e) => engine.play('fletri:birth', witherSound, { kind: 'birth' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('fletri:shoot', (e) => engine.play('fletri:shoot', witherSound, { blue: e.blue }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('fletri:armor', (e) => engine.play('fletri:armor', witherSound, { kind: 'armor' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('fletri:dash', (e) => engine.play('fletri:dash', witherSound, { kind: 'dash' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('fletri:deflect', (e) => engine.play('fletri:deflect', witherSound, { kind: 'deflect' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('fletri:death', (e) => engine.play('fletri:death', witherSound, { kind: 'death' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('fletri:charge', (e) => { if (e.mob.spawnTicks % 10 === 0) engine.play('fletri:charge', witherSound, { kind: 'charge', t: e.t }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high }); }),
     events.on('sonic:boom', (e) => engine.play('sonic:boom', sonicBoomSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
     events.on('wind:shoot', (e) => engine.play('wind:shoot', windSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('wind:throw', (e) => engine.play('wind:throw', windSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
@@ -151,6 +178,9 @@ export function bindSoundEvents(events, engine, materials) {
     // Coffres (render/chestAnimations.js) : ouverture, couvercle qui claque, objets pris ou rangés.
     events.on('chest:open', (e) => engine.play('chest:open', chestOpenSound, { style: e.style }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('chest:slam', (e) => engine.play('chest:slam', chestSlamSound, { style: e.style, force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('workbench:hit', (e) => engine.play('workbench:hit', workbenchHitSound, { force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('workbench:craft', (e) => engine.play('workbench:craft', workbenchCraftSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('craft:make', () => engine.play('craft:make', craftTakeSound, null, { category: 'joueur', priority: P.normal })),
     events.on('chest:rummage', (e) => engine.play('chest:rummage', bundleSound, { out: !!e.taking }, { category: 'joueur', priority: P.low, gain: 0.7 })),
     events.on('book:page', () => engine.play('book:page', pageSound, null, { category: 'joueur', priority: P.normal })),
     events.on('book:signed', () => engine.play('book:signed', signSound, null, { category: 'joueur', priority: P.high })),
@@ -164,6 +194,10 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('mob:saddle', (e) => engine.play('mob:saddle', saddleSound, null, { category: 'joueur', x: e.x, y: e.y + 1, z: e.z, priority: P.high })),
     events.on('mount:ride', (e) => engine.play('mount:ride', mountSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('horn:blow', (e) => engine.play('horn:blow', hornSound, null, { category: 'joueur', x: e.x, y: e.y + 1.5, z: e.z, priority: P.vital, maxDistance: 96 })),
+    // Rampes de fer : prise, frottement (grains émis par render/poleSlideFX.js), arrivée.
+    events.on('pole:grab', () => engine.play('pole:grab', poleGrabSound, null, { category: 'joueur', priority: P.high })),
+    events.on('pole:rub', (e) => engine.play('pole:rub', poleRubSound, { speed: e.speed, braking: e.braking }, { category: 'joueur', priority: P.low, burst: [2, 0.05] })),
+    events.on('pole:land', (e) => engine.play('pole:land', poleLandSound, { speed: e.speed }, { category: 'joueur', priority: P.high })),
     events.on('explosion', (e) => engine.play('explosion', explosionSound, { power: e.power ?? 4 }, {
       category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.vital, maxDistance: 16 + (e.power ?? 4) * 12, burst: EXPLOSION_BURST,
     })),
