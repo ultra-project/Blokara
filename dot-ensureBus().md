@@ -12,8 +12,8 @@ tags:
 # .ensureBus()
 
 ## Connections
-- [[dot-constructor()_127]] - `calls` [EXTRACTED]
-- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[dot-constructor()_21]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 - [[createMusicBus()]] - `calls` [EXTRACTED]
 

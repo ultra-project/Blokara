@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "blockTextures.js"
-location: "L6"
+community: "ChestAnimations"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/ChestAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

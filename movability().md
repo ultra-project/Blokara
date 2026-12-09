@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "voltite.js"
-location: "L589"
+community: "def"
+location: "L622"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/def
 ---
 
 # movability()
 
 ## Connections
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[resolvePush()]] - `calls` [EXTRACTED]
 - [[retract()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/def

@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "NetherStructures"
-location: "L60"
+community: "ItemPreview"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherStructures
+  - community/ItemPreview
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherStructures
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

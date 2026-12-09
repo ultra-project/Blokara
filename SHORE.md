@@ -1,12 +1,12 @@
 ---
 source_file: "tests/faune-marine.test.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "three"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/three
 ---
 
 # SHORE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[faune-marine.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/three

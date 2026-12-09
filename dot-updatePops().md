@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-finishPop()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
 - [[dot-meshed()]] - `calls` [EXTRACTED]
-- [[dot-place()_3]] - `calls` [EXTRACTED]
+- [[dot-place()_1]] - `calls` [EXTRACTED]
 - [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 - [[easeOutBack()_3]] - `calls` [EXTRACTED]

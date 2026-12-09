@@ -2,7 +2,7 @@
 source_file: "src/gameplay/voltite.js"
 type: "code"
 community: "emitPower"
-location: "L62"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[comparatorRear()]] - `calls` [EXTRACTED]
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[occludes()]] - `calls` [EXTRACTED]
 - [[powerFrom()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]

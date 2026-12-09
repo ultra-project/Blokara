@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "survie.test.js"
+community: "stations.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/stationsjs
 ---
 
 # matches()
@@ -20,4 +20,4 @@ tags:
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

@@ -12,7 +12,7 @@ tags:
 # .kill()
 
 ## Connections
-- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[ParticlePool]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticlePool

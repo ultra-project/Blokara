@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "asie.test.js"
+community: "blocks.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/blocksjs
 ---
 
 # BLOCK_STYLE
@@ -15,7 +15,8 @@ tags:
 - [[asie.test.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]
 - [[deco.test.js]] - `imports` [EXTRACTED]
+- [[explosifs.test.js]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

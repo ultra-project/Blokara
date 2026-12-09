@@ -12,8 +12,8 @@ tags:
 # LaserGoal
 
 ## Connections
-- [[dot-constructor()_12]] - `method` [EXTRACTED]
-- [[dot-tick()_11]] - `method` [EXTRACTED]
+- [[dot-constructor()_7]] - `method` [EXTRACTED]
+- [[dot-tick()_5]] - `method` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[SwimGoal]] - `inherits` [EXTRACTED]
 - [[ai-illageois.js]] - `contains` [EXTRACTED]

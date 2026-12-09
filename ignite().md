@@ -2,7 +2,7 @@
 source_file: "src/gameplay/voltite.js"
 type: "code"
 community: "voltite.js"
-location: "L519"
+location: "L527"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,13 @@ tags:
 # ignite()
 
 ## Connections
-- [[consume()_2]] - `calls` [EXTRACTED]
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[consume()]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
+- [[explosifs.test.js]] - `imports` [EXTRACTED]
+- [[explosiveKey()]] - `calls` [EXTRACTED]
+- [[explosiveTick()]] - `calls` [EXTRACTED]
+- [[explosiveUse()]] - `calls` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 - [[forceSchedule()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]

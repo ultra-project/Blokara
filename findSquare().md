@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "nature.test.js"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/naturetestjs
 ---
 
 # findSquare()
@@ -16,4 +16,4 @@ tags:
 - [[sameBase()]] - `calls` [EXTRACTED]
 - [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "BlockReader"
-location: "L219"
+community: "dynamite.test.js"
+location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/dynamitetestjs
 ---
 
 # .wave()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

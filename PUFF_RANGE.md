@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "morts-vivants.js"
+community: "faune.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/morts-vivantsjs
+  - community/faunejs
 ---
 
 # PUFF_RANGE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[faune.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/morts-vivantsjs
+#graphify/code #graphify/EXTRACTED #community/faunejs

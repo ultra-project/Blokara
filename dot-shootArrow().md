@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "Fireball"
-location: "L619"
+location: "L624"
 tags:
   - graphify/code
   - graphify/EXTRACTED

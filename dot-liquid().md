@@ -12,7 +12,7 @@ tags:
 # .liquid()
 
 ## Connections
-- [[dot-get()_2]] - `calls` [EXTRACTED]
+- [[dot-get()_5]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockReader

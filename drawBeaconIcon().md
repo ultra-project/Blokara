@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "items/icons.js"
-location: "L1822"
+community: "drawBlockIcon"
+location: "L1829"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/drawBlockIcon
 ---
 
 # drawBeaconIcon()
@@ -19,4 +19,4 @@ tags:
 - [[iso()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/drawBlockIcon

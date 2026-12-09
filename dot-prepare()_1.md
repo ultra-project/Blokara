@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "buildHeldItem"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/buildHeldItem
 ---
 
 # .prepare()
@@ -19,4 +19,4 @@ tags:
 - [[warmModelTypes()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

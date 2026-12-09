@@ -1,24 +1,17 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "Mob"
-location: "L117"
+community: "Vehicle.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applyShape()]] - `calls` [EXTRACTED]
-- [[Body]] - `calls` [EXTRACTED]
-- [[GoalSelector]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[buildGoals()]] - `calls` [EXTRACTED]
-- [[pickVariant()]] - `calls` [EXTRACTED]
-- [[sizesOf()]] - `calls` [EXTRACTED]
-- [[validVariant()]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

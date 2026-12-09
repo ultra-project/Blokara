@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "BlockReader"
-location: "L99"
+community: "dynamite.test.js"
+location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/dynamitetestjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_5]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-clear()_3]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

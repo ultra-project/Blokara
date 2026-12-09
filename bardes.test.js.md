@@ -1,19 +1,19 @@
 ---
 source_file: "tests/bardes.test.js"
 type: "code"
-community: "survie.test.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/BLOCK_DEFS
 ---
 
 # bardes.test.js
 
 ## Connections
 - [[EntityManager.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_2]] - `contains` [EXTRACTED]
+- [[addEventListener()_1]] - `contains` [EXTRACTED]
 - [[bardes.js]] - `dynamic_import` [EXTRACTED]
 - [[crafting.js]] - `dynamic_import` [EXTRACTED]
 - [[events.js]] - `dynamic_import` [EXTRACTED]
@@ -22,8 +22,8 @@ tags:
 - [[mobArmorModel.js]] - `dynamic_import` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[setup()_1]] - `contains` [EXTRACTED]
+- [[setup()_3]] - `contains` [EXTRACTED]
 - [[stations.js]] - `dynamic_import` [EXTRACTED]
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

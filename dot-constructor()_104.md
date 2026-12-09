@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "ai.js"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/aijs

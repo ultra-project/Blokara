@@ -12,15 +12,15 @@ tags:
 # maxStack()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [EXTRACTED]
+- [[dot-add()_1]] - `calls` [EXTRACTED]
 - [[dot-addToArray()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-clickCreative()]] - `calls` [EXTRACTED]
 - [[dot-clickOutput()]] - `calls` [EXTRACTED]
 - [[dot-clickSlot()]] - `calls` [EXTRACTED]
 - [[dot-clickStation()]] - `calls` [EXTRACTED]
-- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[dot-onCreativeKey()]] - `calls` [EXTRACTED]
+- [[dot-shatter()_1]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Inventory.js]] - `imports` [EXTRACTED]

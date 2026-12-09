@@ -1,17 +1,17 @@
 ---
-source_file: "tests/coffres.test.js"
+source_file: "tests/abattage.test.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L97"
+community: "treeFall.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/treeFalljs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[coffres.test.js]] - `contains` [EXTRACTED]
+- [[abattage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

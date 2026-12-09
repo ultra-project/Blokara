@@ -12,8 +12,8 @@ tags:
 # .onClose()
 
 ## Connections
-- [[dot-light()_1]] - `calls` [EXTRACTED]
+- [[dot-light()]] - `calls` [EXTRACTED]
 - [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ElytraFX

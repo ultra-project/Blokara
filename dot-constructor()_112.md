@@ -1,17 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "offline.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/offlinejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/offlinejs

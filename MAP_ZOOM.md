@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "asie.test.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/asietestjs
 ---
 
 # MAP_ZOOM
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[WorldMap.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

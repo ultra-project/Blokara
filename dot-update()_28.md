@@ -1,17 +1,22 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "main.js"
-location: "L26"
+community: "beaconBeams.js"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/beaconBeamsjs
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[dot-updateShards()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[litBeacons()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

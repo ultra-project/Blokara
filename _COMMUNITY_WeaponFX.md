@@ -1,27 +1,33 @@
 ---
 type: community
-members: 14
+members: 20
 ---
 
 # WeaponFX
 
-**Members:** 14 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-constructor()_47]] - code - src/render/weaponFX.js
+- [[dot-constructor()_142]] - code - src/render/weaponFX.js
 - [[dot-groundAt()]] - code - src/render/weaponFX.js
-- [[dot-light()]] - code - src/render/weaponFX.js
+- [[dot-light()_4]] - code - src/render/weaponFX.js
 - [[dot-onCatch()]] - code - src/render/weaponFX.js
-- [[dot-onHit()]] - code - src/render/weaponFX.js
+- [[dot-onHit()_1]] - code - src/render/weaponFX.js
 - [[dot-onLoyalTrail()]] - code - src/render/weaponFX.js
 - [[dot-onReturn()]] - code - src/render/weaponFX.js
 - [[dot-onRiptide()]] - code - src/render/weaponFX.js
 - [[dot-onSmash()]] - code - src/render/weaponFX.js
 - [[dot-onStuck()]] - code - src/render/weaponFX.js
 - [[dot-onThrow()]] - code - src/render/weaponFX.js
-- [[dot-update()_3]] - code - src/render/weaponFX.js
+- [[dot-update()_47]] - code - src/render/weaponFX.js
+- [[FOAM_1]] - code - src/render/weaponFX.js
+- [[LOYAL]] - code - src/render/weaponFX.js
+- [[STEEL_1]] - code - src/render/weaponFX.js
 - [[WeaponFX]] - code - src/render/weaponFX.js
-- [[rnd()_1]] - code - src/render/weaponFX.js
+- [[bindWeaponFX()]] - code - src/render/weaponFX.js
+- [[rnd()_12]] - code - src/render/weaponFX.js
+- [[thrown]] - code - src/gameplay/trident.js
+- [[weaponFX.js]] - code - src/render/weaponFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +37,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_particles.js]]
+- 2 edges to [[_COMMUNITY_trident.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
-- [[WeaponFX]] - degree 14, connects to 2 communities
-- [[rnd()_1]] - degree 10, connects to 1 community
+- [[weaponFX.js]] - degree 12, connects to 3 communities
+- [[thrown]] - degree 3, connects to 2 communities
+- [[WeaponFX]] - degree 14, connects to 1 community
+- [[bindWeaponFX()]] - degree 2, connects to 1 community

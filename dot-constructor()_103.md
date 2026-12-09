@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "attelage.test.js"
-location: "L28"
+community: "ai.js"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/aijs

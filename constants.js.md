@@ -1,18 +1,19 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # constants.js
 
 ## Connections
 - [[Arrow.js]] - `imports_from` [EXTRACTED]
+- [[Blast.js]] - `imports_from` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `contains` [EXTRACTED]
 - [[CHUNK_SIZE]] - `contains` [EXTRACTED]
 - [[Chunk.js]] - `imports_from` [EXTRACTED]
@@ -29,7 +30,7 @@ tags:
 - [[PrimedDynamite.js]] - `imports_from` [EXTRACTED]
 - [[SEA_LEVEL]] - `contains` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
-- [[Weather.js_1]] - `imports_from` [EXTRACTED]
+- [[Weather.js]] - `imports_from` [EXTRACTED]
 - [[World.js]] - `imports_from` [EXTRACTED]
 - [[WorldMap.js]] - `imports_from` [EXTRACTED]
 - [[WorldStorage.js]] - `imports_from` [EXTRACTED]
@@ -90,4 +91,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

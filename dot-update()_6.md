@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "ElytraFX"
-location: "L82"
+community: "DayCycle.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/DayCyclejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-frame()]] - `calls` [EXTRACTED]
-- [[dot-light()_1]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

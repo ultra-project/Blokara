@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/commerce.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "commerce.js"
-location: "L133"
+community: "three"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/three
 ---
 
 # seeded()
 
 ## Connections
-- [[commerce.js]] - `contains` [EXTRACTED]
-- [[offersFor()]] - `calls` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/three

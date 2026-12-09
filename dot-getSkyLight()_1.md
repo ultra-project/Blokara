@@ -2,7 +2,7 @@
 source_file: "src/world/World.js"
 type: "code"
 community: "LightEngine"
-location: "L147"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED

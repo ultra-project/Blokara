@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "Weather.js"
-location: "L329"
+community: "NetherGenerator.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onStrike()]] - `calls` [INFERRED]
-- [[dot-strike()]] - `calls` [EXTRACTED]
-- [[Bolt]] - `calls` [EXTRACTED]
-- [[Weather]] - `method` [EXTRACTED]
-- [[WeatherState]] - `calls` [EXTRACTED]
-- [[createPrecipLayer()]] - `calls` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L16"
+community: "asie.test.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/asietestjs
 ---
 
 # cache
 
 ## Connections
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

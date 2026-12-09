@@ -17,6 +17,7 @@ members: 22
 - [[STEPS_5]] - code - src/audio/music.js
 - [[bell()]] - code - src/audio/music.js
 - [[composePiece()]] - code - src/audio/music.js
+- [[createMusicBus()]] - code - src/audio/music.js
 - [[drone()]] - code - src/audio/music.js
 - [[encodeWav()]] - code - src/audio/offline.js
 - [[midiToFreq()]] - code - src/audio/music.js
@@ -28,7 +29,6 @@ members: 22
 - [[scaleLadder()]] - code - src/audio/music.js
 - [[scheduleEvent()]] - code - src/audio/music.js
 - [[seededRandom()]] - code - src/audio/music.js
-- [[shared()]] - code - src/audio/synth.js
 - [[wave()]] - code - src/audio/synth.js
 
 ## Live Query (requires Dataview plugin)
@@ -39,14 +39,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_audio.test.js]]
-- 6 edges to [[_COMMUNITY_rand]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_synth.js]]
+- 12 edges to [[_COMMUNITY_audio.test.js]]
+- 7 edges to [[_COMMUNITY_offline.js]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_synth.js]]
 
 ## Top bridge nodes
 - [[music.js]] - degree 25, connects to 4 communities
 - [[composePiece()]] - degree 9, connects to 3 communities
 - [[scheduleEvent()]] - degree 8, connects to 2 communities
 - [[renderWav()]] - degree 7, connects to 2 communities
-- [[encodeWav()]] - degree 3, connects to 2 communities
+- [[wave()]] - degree 5, connects to 2 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "ChunkWriter"
-location: "L148"
+community: "ElytraFX"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/ElytraFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Structures]] - `method` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

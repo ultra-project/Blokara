@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L378"
+community: "WeaponFX"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/WeaponFX
 ---
 
 # .light()
 
 ## Connections
-- [[dot-pose()_1]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[tintHeldItem()]] - `calls` [EXTRACTED]
+- [[dot-onHit()_1]] - `calls` [EXTRACTED]
+- [[dot-onRiptide()]] - `calls` [EXTRACTED]
+- [[dot-onSmash()]] - `calls` [EXTRACTED]
+- [[dot-onThrow()]] - `calls` [EXTRACTED]
+- [[dot-update()_47]] - `calls` [EXTRACTED]
+- [[WeaponFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

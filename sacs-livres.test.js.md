@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BOOK_PAGES]] - `imports` [EXTRACTED]
 - [[BUNDLE_CAPACITY]] - `imports` [EXTRACTED]
-- [[COLORS_3]] - `contains` [EXTRACTED]
+- [[COLORS_2]] - `contains` [EXTRACTED]
 - [[Inventory]] - `imports` [EXTRACTED]
 - [[Inventory.js]] - `imports_from` [EXTRACTED]
 - [[ItemEntity]] - `imports` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[insertInto()_1]] - `imports` [EXTRACTED]
 - [[isBundle()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]

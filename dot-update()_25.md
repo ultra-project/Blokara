@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "rand"
-location: "L154"
+community: "StationAnimations"
+location: "L1219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/StationAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[smooth()_4]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

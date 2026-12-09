@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/vegetation.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "fire.js"
-location: "L37"
+community: "fonctionnels.js"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/fonctionnelsjs
 ---
 
 # boxes()
 
 ## Connections
 - [[def()_5]] - `calls` [EXTRACTED]
-- [[gameplayvegetation.js]] - `indirect_call` [INFERRED]
+- [[mobilier.js]] - `indirect_call` [INFERRED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

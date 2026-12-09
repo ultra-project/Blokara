@@ -2,7 +2,7 @@
 source_file: "src/audio/synth.js"
 type: "code"
 community: "portalOpening.js"
-location: "L399"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # portalFlameSound()
 
 ## Connections
-- [[dot-start()_29]] - `indirect_call` [INFERRED]
+- [[dot-start()_14]] - `indirect_call` [INFERRED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]

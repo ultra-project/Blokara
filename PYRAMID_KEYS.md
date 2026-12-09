@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "balise.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/balisejs
 ---
 
 # PYRAMID_KEYS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[balise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

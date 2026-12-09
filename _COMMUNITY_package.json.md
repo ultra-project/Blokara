@@ -8,14 +8,14 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[build_1]] - code - package.json
+- [[build]] - code - package.json
 - [[dependencies]] - code - package.json
 - [[dev]] - code - package.json
 - [[devDependencies]] - code - package.json
 - [[graph]] - code - package.json
 - [[manualChunks()]] - code - vite.config.js
-- [[name_6]] - code - package.json
-- [[obsidian_1]] - code - package.json
+- [[name]] - code - package.json
+- [[obsidian]] - code - package.json
 - [[package.json]] - code - package.json
 - [[preview]] - code - package.json
 - [[private]] - code - package.json

@@ -12,7 +12,7 @@ tags:
 # .release()
 
 ## Connections
-- [[dot-tick()_10]] - `calls` [EXTRACTED]
+- [[dot-tick()_4]] - `calls` [EXTRACTED]
 - [[ConjureGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

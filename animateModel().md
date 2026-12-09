@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "three"
 location: "L4837"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/three
 ---
 
 # animateModel()
 
 ## Connections
 - [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-render()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-update()_32]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[entity.test.js]] - `imports` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports` [EXTRACTED]
 - [[faune.test.js]] - `imports` [EXTRACTED]
-- [[mix()]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[shapes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/three

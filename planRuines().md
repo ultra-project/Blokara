@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/ruines.js"
 type: "code"
-community: "citadelle.js"
+community: "structures/index.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/structures/indexjs
 ---
 
 # planRuines()
@@ -23,4 +23,4 @@ tags:
 - [[regionSeed()]] - `calls` [EXTRACTED]
 - [[ruines.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

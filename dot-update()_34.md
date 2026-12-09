@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "offline.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/offlinejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_53]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[smooth()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/offlinejs

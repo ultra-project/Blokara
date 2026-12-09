@@ -2,7 +2,7 @@
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
 community: "Vehicle.js"
-location: "L68"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED

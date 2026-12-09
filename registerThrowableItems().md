@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "itemUse.js"
+community: "events.js"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemUsejs
+  - community/eventsjs
 ---
 
 # registerThrowableItems()
@@ -18,4 +18,4 @@ tags:
 - [[throwHeld()]] - `indirect_call` [INFERRED]
 - [[throwables.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemUsejs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

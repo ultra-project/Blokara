@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "survie.test.js"
+community: "stations.js"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/stationsjs
 ---
 
 # anvilResult()
@@ -22,4 +22,4 @@ tags:
 - [[repairMaterial()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

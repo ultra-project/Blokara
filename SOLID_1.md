@@ -1,18 +1,19 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "three"
+community: "EntityManager.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/EntityManagerjs
 ---
 
 # SOLID
 
 ## Connections
 - [[Arrow.js]] - `imports` [EXTRACTED]
+- [[Blast.js]] - `imports` [EXTRACTED]
 - [[Body.js]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports` [EXTRACTED]
@@ -25,4 +26,4 @@ tags:
 - [[specials.js]] - `imports` [EXTRACTED]
 - [[trident.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

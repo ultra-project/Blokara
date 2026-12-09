@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: ".sample"
+community: "NetherGenerator.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sample
+  - community/NetherGeneratorjs
 ---
 
 # spline()
@@ -15,4 +15,4 @@ tags:
 - [[dot-sample()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sample
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

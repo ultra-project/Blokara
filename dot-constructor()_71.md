@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Weather.js"
-location: "L211"
+community: "ai-merveilles.js"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/ai-merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

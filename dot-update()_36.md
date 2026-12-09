@@ -1,19 +1,22 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "fishing.js"
-location: "L90"
+community: "EntityManager"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/EntityManager
 ---
 
 # .update()
 
 ## Connections
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_50]] - `calls` [EXTRACTED]
+- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "drawIcon"
-location: "L181"
+community: "items/icons.js"
+location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drawIcon
+  - community/items/iconsjs
 ---
 
 # shade()
@@ -16,4 +16,4 @@ tags:
 - [[drawMask()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drawIcon
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

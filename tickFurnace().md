@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "Player.js"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/Playerjs
 ---
 
 # tickFurnace()
 
 ## Connections
-- [[dot-tick()_52]] - `calls` [EXTRACTED]
+- [[dot-tick()_53]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

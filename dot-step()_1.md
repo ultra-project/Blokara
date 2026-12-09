@@ -1,17 +1,21 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "PlayerView.js"
-location: "L185"
+community: "Fishing"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/Fishing
 ---
 
 # .step()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
+- [[biteDelay()]] - `calls` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
+- [[isWaterNum()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/Fishing

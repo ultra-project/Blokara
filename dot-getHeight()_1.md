@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "NetherGenerator"
-location: "L197"
+community: "NetherGenerator.js"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/NetherGeneratorjs
 ---
 
 # .getHeight()
 
 ## Connections
-- [[dot-floorAt()]] - `calls` [EXTRACTED]
-- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[dot-sample()]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

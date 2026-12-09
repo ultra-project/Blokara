@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "WaterfallFX"
-location: "L23"
+community: "dynamite.test.js"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterfallFX
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterfallFX
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "getItem"
+community: "withState"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/withState
 ---
 
 # slotAtHeight()
@@ -16,4 +16,4 @@ tags:
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[undressMannequin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/withState

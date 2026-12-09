@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
+community: "Tile"
 location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/Tile
 ---
 
 # coral()
@@ -17,4 +17,4 @@ tags:
 - [[seeds()]] - `calls` [EXTRACTED]
 - [[tileNoiseBase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/Tile

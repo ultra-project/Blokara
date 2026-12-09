@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # ref_node_test
@@ -42,6 +42,7 @@ tags:
 - [[enchantFX.test.js]] - `imports_from` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
 - [[etabli.test.js]] - `imports_from` [EXTRACTED]
+- [[explosifs.test.js]] - `imports_from` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports_from` [EXTRACTED]
 - [[faune.test.js]] - `imports_from` [EXTRACTED]
 - [[fire.test.js]] - `imports_from` [EXTRACTED]
@@ -87,4 +88,4 @@ tags:
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/blocksjs
+#graphify/concept #graphify/EXTRACTED #community/BLOCK_DEFS

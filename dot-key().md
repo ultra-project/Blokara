@@ -2,7 +2,7 @@
 source_file: "src/world/World.js"
 type: "code"
 community: "blockIndex"
-location: "L69"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .key()
 
 ## Connections
-- [[dot-constructor()_30]] - `calls` [EXTRACTED]
+- [[dot-constructor()_131]] - `calls` [EXTRACTED]
 - [[dot-dispatch()]] - `calls` [EXTRACTED]
 - [[dot-getBlock()]] - `calls` [EXTRACTED]
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
@@ -23,13 +23,13 @@ tags:
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[flatWorld()]] - `calls` [INFERRED]
+- [[makeWorld()_2]] - `calls` [INFERRED]
+- [[makeWorld()_3]] - `calls` [INFERRED]
 - [[makeWorld()_4]] - `calls` [INFERRED]
 - [[makeWorld()_5]] - `calls` [INFERRED]
 - [[makeWorld()_6]] - `calls` [INFERRED]
 - [[makeWorld()_7]] - `calls` [INFERRED]
 - [[makeWorld()_8]] - `calls` [INFERRED]
 - [[makeWorld()_9]] - `calls` [INFERRED]
-- [[makeWorld()_10]] - `calls` [INFERRED]
-- [[makeWorld()_11]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

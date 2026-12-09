@@ -1,17 +1,24 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "blockTextures.js"
-location: "L90"
+community: "Options.js"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/Optionsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
+- [[dot-build()_9]] - `calls` [EXTRACTED]
+- [[dot-close()_11]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-onInput()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
+- [[loadOptions()]] - `calls` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-onHit()_1]] - `calls` [EXTRACTED]
+- [[dot-onHit()]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
-- [[rnd()_8]] - `calls` [EXTRACTED]
+- [[mix()_4]] - `calls` [EXTRACTED]
+- [[rnd()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

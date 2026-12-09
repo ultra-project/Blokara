@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "InventoryScreen.js"
-location: "L137"
+community: "ItemEntity"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/ItemEntity
 ---
 
 # .serialize()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[round2()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.js"
-location: "L39"
+community: "blocks-behaviors.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/blocks-behaviorsjs
 ---
 
 # AGES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fire.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

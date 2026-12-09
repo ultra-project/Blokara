@@ -1,17 +1,18 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "elise-entities.test.js"
-location: "L43"
+community: "blocks.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/blocksjs
 ---
 
 # seeded()
 
 ## Connections
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

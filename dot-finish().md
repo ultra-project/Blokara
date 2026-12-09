@@ -1,24 +1,22 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "portal.js"
-location: "L847"
+community: "Tutorial"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/Tutorial
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-dispose()_2]] - `calls` [EXTRACTED]
-- [[dot-dread()]] - `calls` [EXTRACTED]
-- [[dot-placePlayer()]] - `calls` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-render()_1]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
 - [[dot-update()_11]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
+- [[dot-write()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/Tutorial

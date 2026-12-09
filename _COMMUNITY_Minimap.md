@@ -9,13 +9,13 @@ members: 9
 
 ## Members
 - [[dot-applySize()]] - code - src/ui/Minimap.js
-- [[dot-constructor()_58]] - code - src/ui/Minimap.js
+- [[dot-constructor()_51]] - code - src/ui/Minimap.js
 - [[dot-prune()]] - code - src/ui/Minimap.js
 - [[dot-setEnabled()]] - code - src/ui/Minimap.js
 - [[dot-startYFor()]] - code - src/ui/Minimap.js
 - [[dot-tile()]] - code - src/ui/Minimap.js
 - [[dot-toggleSize()]] - code - src/ui/Minimap.js
-- [[dot-update()_7]] - code - src/ui/Minimap.js
+- [[dot-update()_17]] - code - src/ui/Minimap.js
 - [[Minimap]] - code - src/ui/Minimap.js
 
 ## Live Query (requires Dataview plugin)
@@ -26,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_asie.test.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes

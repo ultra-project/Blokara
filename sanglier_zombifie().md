@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[lum()]] - `calls` [EXTRACTED]
-- [[mix()]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[mul()_2]] - `calls` [EXTRACTED]
 - [[retintAll()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[sanglier_ardent()]] - `calls` [EXTRACTED]

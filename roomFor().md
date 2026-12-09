@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "merveilles.js"
+community: "ai-merveilles.js"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/ai-merveillesjs
 ---
 
 # roomFor()
@@ -16,4 +16,4 @@ tags:
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

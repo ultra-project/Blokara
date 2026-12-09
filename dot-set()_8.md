@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "Options.js"
-location: "L157"
+community: "Keybinds"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/Keybinds
 ---
 
 # .set()
 
 ## Connections
-- [[Options]] - `method` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[dot-emit()_1]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[dot-save()_4]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

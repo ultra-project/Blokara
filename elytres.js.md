@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/elytres.js"
 type: "code"
-community: "getItem"
+community: "stations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/stationsjs
 ---
 
 # elytres.js
@@ -20,7 +20,7 @@ tags:
 - [[elytres.test.js]] - `dynamic_import` [EXTRACTED]
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
 - [[fallFromSpeed()]] - `contains` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[glideStep()]] - `contains` [EXTRACTED]
 - [[ignoresWear()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[wearElytra()]] - `contains` [EXTRACTED]
 - [[wearsElytra()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/stationsjs

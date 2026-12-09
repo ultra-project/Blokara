@@ -1,19 +1,21 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L1219"
+community: "WorldMap"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/WorldMap
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-drawBase()]] - `calls` [EXTRACTED]
+- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[screenToWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/WorldMap

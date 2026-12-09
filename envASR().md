@@ -13,8 +13,10 @@ tags:
 
 ## Connections
 - [[ambience.js]] - `imports` [EXTRACTED]
+- [[armedSound()]] - `calls` [EXTRACTED]
 - [[arrowWhooshSound()]] - `calls` [EXTRACTED]
 - [[beaconActivateSound()]] - `calls` [EXTRACTED]
+- [[bigExplosionSound()]] - `calls` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
 - [[brewPopSound()]] - `calls` [EXTRACTED]
 - [[brushSound()]] - `calls` [EXTRACTED]
@@ -60,6 +62,7 @@ tags:
 - [[sawSpinSound()]] - `calls` [EXTRACTED]
 - [[shellOpenSound()]] - `calls` [EXTRACTED]
 - [[shuttleSound()]] - `calls` [EXTRACTED]
+- [[sirenSound()]] - `calls` [EXTRACTED]
 - [[sonicChargeSound()]] - `calls` [EXTRACTED]
 - [[sporeSound()]] - `calls` [EXTRACTED]
 - [[swingSound()]] - `calls` [EXTRACTED]

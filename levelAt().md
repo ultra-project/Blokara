@@ -1,12 +1,12 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "behaviors.js"
+community: "survie.test.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/survietestjs
 ---
 
 # levelAt()
@@ -17,4 +17,4 @@ tags:
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 - [[stateOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

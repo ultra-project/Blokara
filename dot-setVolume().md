@@ -12,7 +12,7 @@ tags:
 # .setVolume()
 
 ## Connections
-- [[dot-set()_9]] - `calls` [INFERRED]
+- [[dot-set()]] - `calls` [INFERRED]
 - [[AudioEngine]] - `method` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 

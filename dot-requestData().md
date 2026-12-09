@@ -2,7 +2,7 @@
 source_file: "src/world/World.js"
 type: "code"
 community: "blockIndex"
-location: "L342"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[dot-dispatch()]] - `calls` [EXTRACTED]
 - [[dot-invalidateChunkCache()]] - `calls` [EXTRACTED]
 - [[dot-key()]] - `calls` [EXTRACTED]
-- [[dot-kick()_1]] - `calls` [EXTRACTED]
+- [[dot-kick()]] - `calls` [EXTRACTED]
 - [[dot-onChunkReady()]] - `calls` [INFERRED]
 - [[dot-setData()]] - `calls` [INFERRED]
 - [[Chunk]] - `calls` [EXTRACTED]

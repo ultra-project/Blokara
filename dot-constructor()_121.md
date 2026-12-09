@@ -1,22 +1,17 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "PlayerView"
-location: "L89"
+community: "ChunkWriter"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
-- [[Spring]] - `calls` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
-- [[isRummaged()]] - `calls` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

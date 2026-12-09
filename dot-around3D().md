@@ -1,19 +1,19 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "rand"
+community: "offline.js"
 location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/offlinejs
 ---
 
 # .around3D()
 
 ## Connections
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [EXTRACTED]
 - [[Ambience]] - `method` [EXTRACTED]
 - [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/offlinejs

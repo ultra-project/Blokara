@@ -12,7 +12,7 @@ tags:
 # .chestsInChunk()
 
 ## Connections
-- [[dot-constructor()_123]] - `calls` [EXTRACTED]
+- [[dot-constructor()_129]] - `calls` [EXTRACTED]
 - [[dot-palaisChests()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]
 

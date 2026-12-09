@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blockTextures.js"
+community: "hex"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/hex
 ---
 
 # bee()
@@ -18,4 +18,4 @@ tags:
 - [[nestBottom()]] - `calls` [EXTRACTED]
 - [[nestFront()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/hex

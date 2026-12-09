@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "morts-vivants.js"
+community: "faune.js"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/morts-vivantsjs
+  - community/faunejs
 ---
 
 # biomeUnder()
@@ -15,4 +15,4 @@ tags:
 - [[faune.js]] - `contains` [EXTRACTED]
 - [[metamorphose()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/morts-vivantsjs
+#graphify/code #graphify/EXTRACTED #community/faunejs

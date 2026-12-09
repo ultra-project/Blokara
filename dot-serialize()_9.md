@@ -1,18 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Experience"
-location: "L83"
+community: "Simulation"
+location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Simulation
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_10]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Simulation

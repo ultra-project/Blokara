@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[held()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

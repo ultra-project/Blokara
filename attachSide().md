@@ -2,7 +2,7 @@
 source_file: "src/gameplay/voltite.js"
 type: "code"
 community: "emitPower"
-location: "L68"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED

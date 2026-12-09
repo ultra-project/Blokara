@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "buildHeldItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/buildHeldItem
 ---
 
 # enchantGlint.js
@@ -26,4 +26,4 @@ tags:
 - [[uniforms]] - `contains` [EXTRACTED]
 - [[updateGlint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

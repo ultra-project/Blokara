@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "TerrainGenerator.js"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/TerrainGeneratorjs
 ---
 
 # GRAD3
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[noise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

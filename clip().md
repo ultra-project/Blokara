@@ -2,7 +2,7 @@
 source_file: "src/gameplay/voltite.js"
 type: "code"
 community: "voltite.js"
-location: "L787"
+location: "L820"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # clip()
 
 ## Connections
-- [[boxesOf()_1]] - `calls` [EXTRACTED]
+- [[boxesOf()_2]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/voltitejs

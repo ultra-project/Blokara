@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/recipeBook.js"
 type: "code"
-community: "InventoryScreen"
+community: "iconURL"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/iconURL
 ---
 
 # recipeBook.js
@@ -21,10 +21,10 @@ tags:
 - [[craftingSteps()]] - `contains` [EXTRACTED]
 - [[droppedBy()]] - `contains` [EXTRACTED]
 - [[dropsItself()]] - `contains` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[ingredientItems()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[recipeBook.test.js]] - `imports_from` [EXTRACTED]
 - [[recipesFor()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/iconURL

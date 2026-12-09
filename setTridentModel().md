@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/trident.js"
 type: "code"
-community: "main.js"
+community: "trident.js"
 location: "L270"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/tridentjs
 ---
 
 # setTridentModel()
@@ -15,4 +15,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[trident.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/tridentjs

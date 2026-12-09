@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "Weather.js"
+community: "Weather"
 location: "L493"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/Weather
 ---
 
 # .precipCell()
@@ -17,4 +17,4 @@ tags:
 - [[Weather]] - `method` [EXTRACTED]
 - [[precipitationFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/Weather

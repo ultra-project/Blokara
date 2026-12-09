@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: ".sample"
+community: "asie.test.js"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sample
+  - community/asietestjs
 ---
 
 # .inCaveBiomeRange()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBiome3D()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sample
+#graphify/code #graphify/EXTRACTED #community/asietestjs

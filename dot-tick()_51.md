@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Blokara"
-location: "L982"
+community: "Mob"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/Mob
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_6]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-think()]] - `calls` [INFERRED]
+- [[GoalSelector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blokara
+#graphify/code #graphify/EXTRACTED #community/Mob

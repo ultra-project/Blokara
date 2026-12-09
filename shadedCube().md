@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "BlockReader"
-location: "L57"
+community: "dynamite.test.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/dynamitetestjs
 ---
 
 # shadedCube()
 
 ## Connections
-- [[dot-constructor()_88]] - `calls` [EXTRACTED]
+- [[dot-constructor()_65]] - `calls` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

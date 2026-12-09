@@ -1,20 +1,19 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L101"
+community: "AchievementsView.js"
+location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/AchievementsViewjs
 ---
 
 # .save()
 
 ## Connections
-- [[dot-chunkKey()]] - `calls` [EXTRACTED]
-- [[WorldStorage]] - `method` [EXTRACTED]
-- [[done()]] - `calls` [EXTRACTED]
-- [[encodeChunk()]] - `calls` [EXTRACTED]
+- [[dot-tick()_27]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

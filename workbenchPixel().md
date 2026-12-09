@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "items/icons.js"
-location: "L1018"
+community: "drawBlockIcon"
+location: "L1019"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/drawBlockIcon
 ---
 
 # workbenchPixel()
@@ -18,4 +18,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[workbenchPixel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/drawBlockIcon

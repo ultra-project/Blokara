@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "audio.test.js"
-location: "L9"
+community: "EnchantTables"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/EnchantTables
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[dot-set()_9]] - `calls` [EXTRACTED]
-- [[settings.js]] - `contains` [EXTRACTED]
+- [[dot-enchant()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

@@ -1,19 +1,18 @@
 ---
-source_file: "tests/portalOpening.test.js"
+source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "portal.js"
-location: "L86"
+community: "trident-masse.test.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/trident-massetestjs
 ---
 
 # setup()
 
 ## Connections
-- [[ParticleSystem]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `calls` [EXTRACTED]
-- [[portalOpening.test.js]] - `contains` [EXTRACTED]
+- [[solid()]] - `indirect_call` [INFERRED]
+- [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/trident-massetestjs

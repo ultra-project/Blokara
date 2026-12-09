@@ -1,19 +1,25 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "WeaponFX"
-location: "L165"
+community: "Weather"
+location: "L643"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/Weather
 ---
 
 # .update()
 
 ## Connections
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[dot-applyAtmosphere()]] - `calls` [EXTRACTED]
+- [[dot-heightAt()]] - `calls` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[dot-measureOpen()]] - `calls` [EXTRACTED]
+- [[dot-precipAt()]] - `calls` [EXTRACTED]
+- [[dot-splash()]] - `calls` [EXTRACTED]
+- [[dot-updateHeights()]] - `calls` [EXTRACTED]
+- [[dot-updatePrecip()]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/Weather

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.js"
+community: "blocks-behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/blocks-behaviorsjs
 ---
 
 # fire.js
@@ -21,18 +21,21 @@ tags:
 - [[ETERNAL]] - `contains` [EXTRACTED]
 - [[FIRE_MAX_AGE]] - `contains` [EXTRACTED]
 - [[FIRE_TICK]] - `contains` [EXTRACTED]
-- [[N6_2]] - `contains` [EXTRACTED]
-- [[OPPOSITE_1]] - `imports` [EXTRACTED]
+- [[N6]] - `contains` [EXTRACTED]
+- [[OPPOSITE]] - `imports` [EXTRACTED]
 - [[agesOf()]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
 - [[catchAt()]] - `contains` [EXTRACTED]
-- [[consume()_2]] - `contains` [EXTRACTED]
-- [[def()_4]] - `contains` [EXTRACTED]
+- [[chainFuse()]] - `imports` [EXTRACTED]
+- [[consume()]] - `contains` [EXTRACTED]
+- [[def()_2]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
+- [[explosiveKey()]] - `imports` [EXTRACTED]
+- [[explosives.js]] - `imports_from` [EXTRACTED]
 - [[fire.test.js]] - `imports_from` [EXTRACTED]
 - [[fireAge()]] - `contains` [EXTRACTED]
 - [[fireTick()]] - `indirect_call` [INFERRED]
@@ -40,12 +43,12 @@ tags:
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[ignite()]] - `imports` [EXTRACTED]
 - [[isRainingAt()]] - `imports` [EXTRACTED]
-- [[isWater()_2]] - `contains` [EXTRACTED]
+- [[isWater()]] - `contains` [EXTRACTED]
 - [[lavaTick()]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[neighbourCatch()]] - `imports` [EXTRACTED]
-- [[posKey()_3]] - `contains` [EXTRACTED]
+- [[posKey()]] - `contains` [EXTRACTED]
 - [[putOut()]] - `contains` [EXTRACTED]
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
@@ -53,7 +56,7 @@ tags:
 - [[registerTickOnSet()]] - `imports` [EXTRACTED]
 - [[setAge()]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
-- [[weather.js]] - `imports_from` [EXTRACTED]
+- [[weather.js_1]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

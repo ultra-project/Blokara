@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "morts-vivants.js"
+community: "faune.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/morts-vivantsjs
+  - community/faunejs
 ---
 
 # FROG_OF_CLIMATE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[faune.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/morts-vivantsjs
+#graphify/code #graphify/EXTRACTED #community/faunejs

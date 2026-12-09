@@ -58,8 +58,8 @@ SORT file.name ASC
 - 45 edges to [[_COMMUNITY_rgb]]
 - 24 edges to [[_COMMUNITY_mul]]
 - 16 edges to [[_COMMUNITY_mix]]
-- 10 edges to [[_COMMUNITY_glow]]
 - 10 edges to [[_COMMUNITY_headPainter]]
+- 10 edges to [[_COMMUNITY_glow]]
 
 ## Top bridge nodes
 - [[vnoise()]] - degree 93, connects to 6 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/flammability.js"
 type: "code"
-community: "mesher.js"
-location: "L40"
+community: "blocks-behaviors.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/blocks-behaviorsjs
 ---
 
 # CATCH
@@ -17,4 +17,4 @@ tags:
 - [[flammability.js]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

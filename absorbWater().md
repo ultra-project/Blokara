@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "itemUse.js"
+community: "blocs.test.js"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemUsejs
+  - community/blocstestjs
 ---
 
 # absorbWater()
@@ -17,4 +17,4 @@ tags:
 - [[def()_8]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemUsejs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fire.test.js"
 type: "code"
-community: "blocks.js"
+community: "blocks-behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blocks-behaviorsjs
 ---
 
 # fire.test.js
@@ -46,7 +46,7 @@ tags:
 - [[key()]] - `contains` [EXTRACTED]
 - [[lavaTick()]] - `imports` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_5]] - `contains` [EXTRACTED]
+- [[makeWorld()_3]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[neighbourCatch()]] - `imports` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[surroundings.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

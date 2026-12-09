@@ -17,7 +17,7 @@ tags:
 - [[CHARGE_MIN]] - `contains` [EXTRACTED]
 - [[ENTITY_RENDERERS]] - `imports` [EXTRACTED]
 - [[ENTITY_TICKERS]] - `imports` [EXTRACTED]
-- [[FORWARD]] - `contains` [EXTRACTED]
+- [[FORWARD_1]] - `contains` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[RIPTIDE_SECONDS]] - `contains` [EXTRACTED]
@@ -53,7 +53,7 @@ tags:
 - [[tridentDamage()]] - `contains` [EXTRACTED]
 - [[updateTrident()]] - `contains` [EXTRACTED]
 - [[weaponFX.js]] - `imports_from` [EXTRACTED]
-- [[weather.js]] - `imports_from` [EXTRACTED]
+- [[weather.js_1]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/tridentjs

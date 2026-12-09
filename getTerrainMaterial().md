@@ -1,21 +1,21 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "stationAnimations.js"
+community: "TreeFalls"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/TreeFalls
 ---
 
 # getTerrainMaterial()
 
 ## Connections
 - [[dot-batch()]] - `calls` [EXTRACTED]
-- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-build()_8]] - `calls` [EXTRACTED]
 - [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-build()_6]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
 - [[dot-onFell()]] - `calls` [EXTRACTED]
 - [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[dot-warmObjects()_7]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[treeFall.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

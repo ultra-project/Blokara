@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Blokara"
-location: "L970"
+community: "ai.js"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/aijs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-canContinue()_29]] - `calls` [EXTRACTED]
-- [[dot-canStart()_35]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-canContinue()_23]] - `calls` [EXTRACTED]
+- [[dot-canStart()_27]] - `calls` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blokara
+#graphify/code #graphify/EXTRACTED #community/aijs

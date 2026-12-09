@@ -12,7 +12,7 @@ tags:
 # splitBarrel()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-build()_8]] - `calls` [EXTRACTED]
 - [[barrelFrame()]] - `calls` [EXTRACTED]
 - [[buffer()_2]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]

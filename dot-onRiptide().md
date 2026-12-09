@@ -12,8 +12,8 @@ tags:
 # .onRiptide()
 
 ## Connections
-- [[dot-light()]] - `calls` [EXTRACTED]
+- [[dot-light()_4]] - `calls` [EXTRACTED]
 - [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[rnd()_12]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeaponFX

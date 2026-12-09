@@ -1,19 +1,18 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "three"
-location: "L13"
+community: "dynamite.test.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/dynamitetestjs
 ---
 
 # CHAIN_FUSE
 
 ## Connections
-- [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

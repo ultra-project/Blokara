@@ -1,22 +1,22 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Achievements"
-location: "L95"
+community: "Tutorial"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/Tutorial
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-add()]] - `calls` [EXTRACTED]
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
-- [[blockKey()]] - `calls` [EXTRACTED]
-- [[isHostile()]] - `calls` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-read()]] - `calls` [EXTRACTED]
+- [[dot-render()_1]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
+- [[createRoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/Tutorial

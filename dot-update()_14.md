@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Weather.js"
-location: "L294"
+community: ".step"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/step
 ---
 
 # .update()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/step

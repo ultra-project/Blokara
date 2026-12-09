@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "survie.test.js"
+community: "stations.js"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/stationsjs
 ---
 
 # grindstoneResult()
@@ -18,4 +18,4 @@ tags:
 - [[stations.js]] - `contains` [EXTRACTED]
 - [[xpOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

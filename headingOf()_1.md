@@ -12,7 +12,7 @@ tags:
 # headingOf()
 
 ## Connections
-- [[dot-update()_32]] - `calls` [EXTRACTED]
+- [[dot-update()_42]] - `calls` [EXTRACTED]
 - [[Hud.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Hudjs

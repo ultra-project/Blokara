@@ -1,97 +1,95 @@
 ---
 type: community
-members: 84
+members: 82
 ---
 
 # TerrainGenerator.js
 
-**Members:** 84 nodes
+**Members:** 82 nodes
 
 ## Members
-- [[dot-blob()]] - code - src/world/TerrainGenerator.js
+- [[dot-fillChunk()]] - code - src/world/TerrainGenerator.js
+- [[dot-isCave()]] - code - src/world/TerrainGenerator.js
+- [[dot-isCaveAt()]] - code - src/world/TerrainGenerator.js
 - [[dot-placeOre()]] - code - src/world/TerrainGenerator.js
-- [[dot-placeRocks()]] - code - src/world/TerrainGenerator.js
-- [[AIR_COLOR]] - code - src/ui/Minimap.js
+- [[dot-prepareCaveColumn()]] - code - src/world/TerrainGenerator.js
+- [[dot-subSurfaceBlock()]] - code - src/world/TerrainGenerator.js
+- [[AMETHYST]] - code - src/world/features/vegetation.js
+- [[AQUIFER_CELL]] - code - src/world/features/water.js
 - [[B]] - code - src/world/features/biomes.js
-- [[CANOPY]] - code - src/ui/mapPreview.js
+- [[BERRY_BIOMES]] - code - src/world/features/vegetation.js
+- [[BIOMES]] - code - src/world/features/biomes.js
+- [[BIOME_NAMES_FR]] - code - src/world/features/biomes.js
+- [[CAVE_ROCK]] - code - src/world/features/vegetation.js
+- [[CLOVER_BIOMES]] - code - src/world/features/vegetation.js
 - [[CONTINENT_SPLINE]] - code - src/world/TerrainGenerator.js
-- [[LEAVES]] - code - src/world/features/trees.js
-- [[LOGS]] - code - src/world/features/trees.js
-- [[LOOT_TABLES]] - code - src/world/structures/index.js
-- [[MAP_ZOOM]] - code - src/ui/WorldMap.js
-- [[MINIMAP_SIZES]] - code - src/ui/Minimap.js
-- [[Minimap.js]] - code - src/ui/Minimap.js
+- [[CORALS]] - code - src/world/features/vegetation.js
+- [[DEAD_PLANTS]] - code - src/world/features/vegetation.js
+- [[DX]] - code - src/world/features/water.js
+- [[DZ]] - code - src/world/features/water.js
+- [[FANS]] - code - src/world/features/vegetation.js
+- [[FLOWERS]] - code - src/world/features/vegetation.js
+- [[GRAD3]] - code - src/world/noise.js
+- [[GREEN_SOIL]] - code - src/world/features/vegetation.js
+- [[LICHEN]] - code - src/world/features/water.js
+- [[LUSH_FLOWERS]] - code - src/world/features/vegetation.js
+- [[MAX_TREE_RADIUS]] - code - src/world/features/trees.js
 - [[ORES]] - code - src/world/TerrainGenerator.js
 - [[ORE_COAL_MOUNTAIN]] - code - src/world/TerrainGenerator.js
 - [[ORE_COPPER_DRIPSTONE]] - code - src/world/TerrainGenerator.js
 - [[ORE_EMERALD]] - code - src/world/TerrainGenerator.js
 - [[ORE_GOLD_BADLANDS]] - code - src/world/TerrainGenerator.js
 - [[ORE_INFESTED]] - code - src/world/TerrainGenerator.js
-- [[PREVIEW_BLOCKS]] - code - src/ui/mapPreview.js
+- [[ROCK]] - code - src/world/features/water.js
 - [[ROCK_BLOBS]] - code - src/world/TerrainGenerator.js
-- [[SAPLINGS]] - code - src/gameplay/saplings.js
-- [[SCRATCH_1]] - code - src/world/features/treePlacement.js
+- [[SCRATCH]] - code - src/world/features/treePlacement.js
+- [[SCRATCH_1]] - code - src/world/features/water.js
 - [[SCRATCH2]] - code - src/world/features/treePlacement.js
 - [[SCRATCH_AQ]] - code - src/world/TerrainGenerator.js
-- [[SEA_LEVEL]] - code - src/world/constants.js
-- [[SOFT]] - code - src/world/features/trees.js
-- [[SOILS]] - code - src/gameplay/saplings.js
+- [[SEABED]] - code - src/world/features/vegetation.js
+- [[SOFT]] - code - src/world/features/water.js
 - [[STRATA]] - code - src/world/TerrainGenerator.js
+- [[SULFUR_TIP_DOWN]] - code - src/world/features/vegetation.js
+- [[SULFUR_TIP_UP]] - code - src/world/features/vegetation.js
 - [[TABLE]] - code - src/world/features/treePlacement.js
-- [[TREES]] - code - src/world/features/trees.js
-- [[TerrainGenerator]] - code - src/world/TerrainGenerator.js
+- [[TALL_FLOWERS]] - code - src/world/features/vegetation.js
+- [[TIP_DOWN]] - code - src/world/features/vegetation.js
+- [[TIP_UP]] - code - src/world/features/vegetation.js
 - [[TerrainGenerator.js]] - code - src/world/TerrainGenerator.js
-- [[WorldMap.js]] - code - src/ui/WorldMap.js
-- [[all]] - code - tests/pyramides.test.js
-- [[at()]] - code - tests/carrieres.test.js
-- [[at()_1]] - code - tests/pyramides.test.js
-- [[biomes.test.js]] - code - tests/biomes.test.js
-- [[cache_3]] - code - tests/carrieres.test.js
-- [[cache_4]] - code - tests/pyramides.test.js
-- [[canPreview()]] - code - src/ui/mapPreview.js
-- [[carrieres.test.js]] - code - tests/carrieres.test.js
-- [[chunk()]] - code - tests/carrieres.test.js
-- [[chunk()_1]] - code - tests/pyramides.test.js
-- [[chunk()_2]] - code - tests/world.test.js
-- [[chunkPixels()]] - code - src/ui/Minimap.js
-- [[chunkWith()]] - code - tests/minimap.test.js
-- [[columnColor()]] - code - src/ui/Minimap.js
-- [[findSquare()]] - code - src/gameplay/saplings.js
-- [[g_1]] - code - tests/carrieres.test.js
-- [[g_2]] - code - tests/pyramides.test.js
-- [[gen()]] - code - tests/biomes.test.js
-- [[generator()]] - code - tests/biomes.test.js
-- [[gens]] - code - tests/biomes.test.js
-- [[growSapling()]] - code - src/gameplay/saplings.js
-- [[growTree()]] - code - src/world/features/trees.js
-- [[hasRoom()]] - code - src/gameplay/saplings.js
-- [[hash()_1]] - code - tests/biomes.test.js
-- [[hash()_2]] - code - tests/carrieres.test.js
-- [[hash()_3]] - code - tests/pyramides.test.js
+- [[VEG]] - code - src/world/features/vegetation.js
+- [[VINE_E]] - code - src/world/features/vegetation.js
+- [[VINE_N]] - code - src/world/features/vegetation.js
+- [[VINE_S]] - code - src/world/features/vegetation.js
+- [[VINE_W]] - code - src/world/features/vegetation.js
+- [[WATERFALL_CHANCE]] - code - src/world/features/water.js
+- [[WATERFALL_MIN_DROP]] - code - src/world/features/water.js
+- [[aquiferAt()]] - code - src/world/features/water.js
+- [[biomes.js]] - code - src/world/features/biomes.js
+- [[blockIndexOffset]] - code - src/world/features/water.js
+- [[cavernBoost()]] - code - src/world/features/water.js
+- [[cellLevel()]] - code - src/world/features/water.js
+- [[decorateCaves()]] - code - src/world/features/vegetation.js
+- [[decorateDeep()]] - code - src/world/features/vegetation.js
+- [[decorateLakes()]] - code - src/world/features/water.js
+- [[decorateSulfur()]] - code - src/world/features/vegetation.js
+- [[featuresvegetation.js]] - code - src/world/features/vegetation.js
+- [[floodStructures()]] - code - src/world/features/water.js
+- [[hash2D()]] - code - src/world/noise.js
 - [[isSoil()]] - code - src/world/features/treePlacement.js
-- [[key()_1]] - code - tests/carrieres.test.js
-- [[key()_2]] - code - tests/pyramides.test.js
-- [[lightAt()]] - code - src/gameplay/saplings.js
-- [[mapPreview.js]] - code - src/ui/mapPreview.js
-- [[minimap.test.js]] - code - tests/minimap.test.js
-- [[nearest()]] - code - tests/carrieres.test.js
-- [[nearest()_1]] - code - tests/pyramides.test.js
+- [[noise.js]] - code - src/world/noise.js
+- [[placeCaveFalls()]] - code - src/world/features/water.js
 - [[placeTrees()]] - code - src/world/features/treePlacement.js
-- [[previewPixels()]] - code - src/ui/mapPreview.js
-- [[pyramides.test.js]] - code - tests/pyramides.test.js
-- [[ref_node_crypto]] - concept
-- [[sameBase()]] - code - src/world/blocks.js
-- [[saplings.js]] - code - src/gameplay/saplings.js
-- [[scanColumns()]] - code - src/ui/Minimap.js
-- [[screenToWorld()]] - code - src/ui/WorldMap.js
+- [[placeVegetation()]] - code - src/world/features/vegetation.js
+- [[placeWaterfalls()]] - code - src/world/features/water.js
+- [[smooth()]] - code - src/world/features/water.js
 - [[table()]] - code - src/world/features/treePlacement.js
 - [[touchesAir()]] - code - src/world/TerrainGenerator.js
 - [[treeAt()]] - code - src/world/features/treePlacement.js
 - [[treePlacement.js]] - code - src/world/features/treePlacement.js
 - [[triangular()]] - code - src/world/TerrainGenerator.js
-- [[visible()]] - code - src/ui/Minimap.js
-- [[worldIO()]] - code - src/world/features/trees.js
-- [[zoomAt()]] - code - src/ui/WorldMap.js
+- [[upper()]] - code - src/world/features/vegetation.js
+- [[veg()]] - code - src/world/features/vegetation.js
+- [[water.js]] - code - src/world/features/water.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -101,31 +99,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 86 edges to [[_COMMUNITY_blocks.js]]
-- 28 edges to [[_COMMUNITY_hash2D]]
-- 12 edges to [[_COMMUNITY_blockIndex]]
-- 10 edges to [[_COMMUNITY_Weather.js]]
-- 10 edges to [[_COMMUNITY_structuresindex.js]]
-- 10 edges to [[_COMMUNITY_trees.js]]
-- 9 edges to [[_COMMUNITY_asie.test.js]]
-- 9 edges to [[_COMMUNITY_crafting.js]]
-- 8 edges to [[_COMMUNITY_dot-sample]]
-- 6 edges to [[_COMMUNITY_WorldMap]]
-- 5 edges to [[_COMMUNITY_NetherGenerator]]
-- 5 edges to [[_COMMUNITY_behaviors.js]]
-- 5 edges to [[_COMMUNITY_main.js]]
-- 4 edges to [[_COMMUNITY_asie.js]]
-- 2 edges to [[_COMMUNITY_Minimap]]
-- 2 edges to [[_COMMUNITY_Menus.js]]
-- 2 edges to [[_COMMUNITY_pyramid.js]]
-- 2 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_ChunkWriter]]
-- 1 edge to [[_COMMUNITY_events.js]]
+- 26 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 23 edges to [[_COMMUNITY_asie.test.js]]
+- 19 edges to [[_COMMUNITY_structuresindex.js]]
+- 16 edges to [[_COMMUNITY_NetherGenerator.js]]
+- 14 edges to [[_COMMUNITY_blockIndex]]
+- 11 edges to [[_COMMUNITY_asie.js]]
+- 8 edges to [[_COMMUNITY_nature.test.js]]
+- 8 edges to [[_COMMUNITY_EliseCity.js]]
+- 6 edges to [[_COMMUNITY_withState]]
+- 6 edges to [[_COMMUNITY_water.test.js]]
+- 5 edges to [[_COMMUNITY_citadelle.js]]
+- 5 edges to [[_COMMUNITY_weather.test.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_EliseGenerator]]
+- 3 edges to [[_COMMUNITY_mesher.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_trees.js]]
+- 2 edges to [[_COMMUNITY_ChunkWriter]]
+- 2 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 1 edge to [[_COMMUNITY_dot-landmarkColumn]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_enchanting.js]]
 
 ## Top bridge nodes
-- [[TerrainGenerator.js]] - degree 60, connects to 12 communities
-- [[TerrainGenerator]] - degree 33, connects to 7 communities
-- [[SEA_LEVEL]] - degree 15, connects to 7 communities
-- [[biomes.test.js]] - degree 33, connects to 6 communities
-- [[pyramides.test.js]] - degree 28, connects to 6 communities
+- [[TerrainGenerator.js]] - degree 60, connects to 11 communities
+- [[hash2D()]] - degree 52, connects to 10 communities
+- [[noise.js]] - degree 24, connects to 10 communities
+- [[water.js]] - degree 34, connects to 6 communities
+- [[treePlacement.js]] - degree 25, connects to 6 communities

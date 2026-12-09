@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "crafting.js"
+community: "events.js"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/eventsjs
 ---
 
 # RECIPES
@@ -18,6 +18,7 @@ tags:
 - [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
+- [[explosifs.test.js]] - `imports` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
@@ -25,4 +26,4 @@ tags:
 - [[recipeBook.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "fire.js"
+community: "fonctionnels.js"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/fonctionnelsjs
 ---
 
 # isNight()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

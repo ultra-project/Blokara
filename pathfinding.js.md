@@ -12,7 +12,7 @@ tags:
 # pathfinding.js
 
 ## Connections
-- [[DIRS]] - `contains` [EXTRACTED]
+- [[DIRS_2]] - `contains` [EXTRACTED]
 - [[IS_LAVA]] - `imports` [EXTRACTED]
 - [[LIQUID]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]

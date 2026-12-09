@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "getItem"
+community: "withState"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/withState
 ---
 
 # giveBack()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mannequin.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/withState

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/gameplay.test.js"
 type: "code"
-community: "crafting.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Playerjs
 ---
 
 # gameplay.test.js
@@ -33,7 +33,7 @@ tags:
 - [[fitsSlot()]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `imports` [EXTRACTED]
 - [[g3()_1]] - `contains` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[reduceDamage()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
@@ -43,6 +43,6 @@ tags:
 - [[setMode()]] - `contains` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
 - [[tickFurnace()]] - `imports` [EXTRACTED]
-- [[ticks()]] - `contains` [EXTRACTED]
+- [[ticks()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

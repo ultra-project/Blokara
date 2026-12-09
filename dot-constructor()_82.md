@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "Vehicle.js"
-location: "L65"
+community: "survie.test.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

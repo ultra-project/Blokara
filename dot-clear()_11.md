@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "audio.test.js"
-location: "L66"
+community: "PoleSlideFX"
+location: "L429"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/PoleSlideFX
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-free()]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[dot-dispose()_9]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

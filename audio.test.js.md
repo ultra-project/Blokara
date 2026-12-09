@@ -16,7 +16,7 @@ tags:
 - [[AudioEngine.js]] - `imports_from` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[CATEGORIES_1]] - `imports` [EXTRACTED]
+- [[CATEGORIES]] - `imports` [EXTRACTED]
 - [[FLAG]] - `imports` [EXTRACTED]
 - [[KNOWN_VOICES]] - `imports` [EXTRACTED]
 - [[MATERIAL_SOUNDS]] - `imports` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[emit()]] - `contains` [EXTRACTED]
 - [[encodeWav()]] - `imports` [EXTRACTED]
 - [[fakeStorage()]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `contains` [EXTRACTED]
+- [[getItem()]] - `contains` [EXTRACTED]
 - [[hash01()]] - `imports` [EXTRACTED]
 - [[materials.js]] - `imports_from` [EXTRACTED]
 - [[mobVoices.js]] - `imports_from` [EXTRACTED]
@@ -55,6 +55,6 @@ tags:
 - [[surroundings.js]] - `imports_from` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[voiceKeyFor()]] - `imports` [EXTRACTED]
-- [[world_4]] - `contains` [EXTRACTED]
+- [[world_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

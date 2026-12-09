@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "getItem"
+community: "withState"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/withState
 ---
 
 # snapYaw()
@@ -15,4 +15,4 @@ tags:
 - [[mannequin.js]] - `contains` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/withState

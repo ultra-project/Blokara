@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/mobArmorModel.js"
 type: "code"
-community: "harness.js"
+community: "mobArmorModel.js"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/mobArmorModeljs
 ---
 
 # plate()
@@ -15,4 +15,4 @@ tags:
 - [[buildPieces()]] - `calls` [EXTRACTED]
 - [[mobArmorModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/mobArmorModeljs

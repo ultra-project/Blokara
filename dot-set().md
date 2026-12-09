@@ -1,23 +1,20 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "spritePixels"
-location: "L254"
+community: "audio.test.js"
+location: "L45"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/spritePixels
+  - graphify/EXTRACTED
+  - community/audiotestjs
 ---
 
 # .set()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
-- [[cropSprite()]] - `calls` [INFERRED]
-- [[drawRail()]] - `calls` [INFERRED]
-- [[drawVegetation()]] - `calls` [INFERRED]
-- [[leaf()]] - `calls` [INFERRED]
-- [[spritePixels()]] - `calls` [INFERRED]
-- [[stem()]] - `calls` [INFERRED]
+- [[dot-save()]] - `calls` [EXTRACTED]
+- [[dot-setVolume()]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[clamp01()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

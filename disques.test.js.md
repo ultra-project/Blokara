@@ -1,12 +1,12 @@
 ---
 source_file: "tests/disques.test.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # disques.test.js
@@ -29,4 +29,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

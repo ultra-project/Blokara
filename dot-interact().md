@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "EntityManager"
-location: "L781"
+location: "L786"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,14 +16,14 @@ tags:
 - [[dot-giveTo()]] - `calls` [EXTRACTED]
 - [[dot-issueWarrant()]] - `calls` [EXTRACTED]
 - [[dot-message()]] - `calls` [EXTRACTED]
-- [[dot-mount()]] - `calls` [EXTRACTED]
+- [[dot-mount()_1]] - `calls` [EXTRACTED]
 - [[dot-particles()]] - `calls` [EXTRACTED]
 - [[dot-spawnFromEgg()]] - `calls` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
 - [[dot-spawnMob()]] - `calls` [EXTRACTED]
 - [[dot-warrantInfo()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[rollVerdict()]] - `calls` [EXTRACTED]
 - [[woolItem()]] - `calls` [EXTRACTED]
 

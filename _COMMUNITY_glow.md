@@ -33,8 +33,8 @@ SORT file.name ASC
 - 11 edges to [[_COMMUNITY_rgb]]
 - 10 edges to [[_COMMUNITY_vnoise]]
 - 4 edges to [[_COMMUNITY_mul]]
-- 1 edge to [[_COMMUNITY_mix]]
 - 1 edge to [[_COMMUNITY_headPainter]]
+- 1 edge to [[_COMMUNITY_mix]]
 
 ## Top bridge nodes
 - [[glow()]] - degree 14, connects to 4 communities

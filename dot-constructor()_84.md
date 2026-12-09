@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L14"
+community: "mannequins.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/mannequinsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

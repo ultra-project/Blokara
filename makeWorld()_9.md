@@ -1,8 +1,8 @@
 ---
-source_file: "tests/survie.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
 community: "blockIndex"
-location: "L32"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -18,6 +18,6 @@ tags:
 - [[World]] - `calls` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[survie.test.js]] - `contains` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockIndex

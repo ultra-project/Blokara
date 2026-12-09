@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "blocks.js"
-location: "L41"
+community: "BLOCK_DEFS"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # itemCategory()
@@ -20,6 +20,7 @@ tags:
 - [[categories.js]] - `contains` [EXTRACTED]
 - [[deco.test.js]] - `imports` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]
+- [[explosifs.test.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[itemsInCategory()]] - `calls` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
@@ -31,4 +32,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

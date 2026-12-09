@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[Arrow.js]] - `imports_from` [EXTRACTED]
+- [[Blast.js]] - `imports_from` [EXTRACTED]
 - [[BlockEntities.js]] - `imports_from` [EXTRACTED]
 - [[BookScreen.js]] - `imports_from` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
@@ -51,6 +52,7 @@ tags:
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
 - [[etabli.test.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `imports_from` [EXTRACTED]
 - [[farming.js]] - `imports_from` [EXTRACTED]
 - [[faune.js]] - `imports_from` [EXTRACTED]
 - [[fire.js]] - `imports_from` [EXTRACTED]

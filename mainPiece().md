@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "pyramid.js"
+community: "structures/index.js"
 location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pyramidjs
+  - community/structures/indexjs
 ---
 
 # mainPiece()
@@ -18,4 +18,4 @@ tags:
 - [[pyramid.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pyramidjs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

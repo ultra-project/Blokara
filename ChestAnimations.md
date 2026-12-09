@@ -12,18 +12,18 @@ tags:
 # ChestAnimations
 
 ## Connections
-- [[dot-build()_7]] - `method` [EXTRACTED]
+- [[dot-build()_8]] - `method` [EXTRACTED]
 - [[dot-burstOpen()]] - `method` [EXTRACTED]
 - [[dot-clear()_12]] - `method` [EXTRACTED]
-- [[dot-close()_11]] - `method` [EXTRACTED]
-- [[dot-constructor()_139]] - `method` [EXTRACTED]
+- [[dot-close()_10]] - `method` [EXTRACTED]
+- [[dot-constructor()_136]] - `method` [EXTRACTED]
 - [[dot-count()_8]] - `method` [EXTRACTED]
-- [[dot-dispose()_10]] - `method` [EXTRACTED]
+- [[dot-dispose()_11]] - `method` [EXTRACTED]
 - [[dot-find()_2]] - `method` [EXTRACTED]
 - [[dot-finish()_6]] - `method` [EXTRACTED]
 - [[dot-layout()]] - `method` [EXTRACTED]
 - [[dot-near()_7]] - `method` [EXTRACTED]
-- [[dot-open()_11]] - `method` [EXTRACTED]
+- [[dot-open()_10]] - `method` [EXTRACTED]
 - [[dot-pose()_3]] - `method` [EXTRACTED]
 - [[dot-refreshItems()]] - `method` [EXTRACTED]
 - [[dot-rummage()]] - `method` [EXTRACTED]

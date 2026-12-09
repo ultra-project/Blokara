@@ -12,7 +12,7 @@ tags:
 # .powerUp()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-burst()_1]] - `calls` [EXTRACTED]
 - [[dot-launchRing()]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
 

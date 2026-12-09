@@ -16,7 +16,7 @@ members: 22
 - [[earOf()]] - code - src/entity/models.js
 - [[guetteur()]] - code - src/entity/models.js
 - [[mouton()]] - code - src/entity/models.js
-- [[mul()]] - code - src/entity/models.js
+- [[mul()_2]] - code - src/entity/models.js
 - [[noseOf()]] - code - src/entity/models.js
 - [[poisson()]] - code - src/entity/models.js
 - [[saccageur()]] - code - src/entity/models.js
@@ -48,7 +48,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Atlas]]
 
 ## Top bridge nodes
-- [[mul()]] - degree 67, connects to 7 communities
+- [[mul()_2]] - degree 67, connects to 7 communities
 - [[villageois_zombie()]] - degree 7, connects to 4 communities
 - [[vacheFroide()]] - degree 6, connects to 4 communities
 - [[vacheTemperee()]] - degree 6, connects to 4 communities

@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/mobArmorModel.js"
 type: "code"
-community: "harness.js"
+community: "mobArmorModel.js"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/mobArmorModeljs
 ---
 
 # crackedScale()
 
 ## Connections
 - [[hashN()]] - `calls` [EXTRACTED]
-- [[material()]] - `calls` [EXTRACTED]
+- [[material()_1]] - `calls` [EXTRACTED]
 - [[mobArmorModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/mobArmorModeljs

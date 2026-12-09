@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "Player.js"
 location: "L68"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/InventoryScreenjs
+  - community/Playerjs
 ---
 
 # .key()
 
 ## Connections
 - [[dot-ensure()]] - `calls` [EXTRACTED]
-- [[dot-get()_4]] - `calls` [EXTRACTED]
-- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[dot-get()_7]] - `calls` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
 - [[BlockEntities]] - `method` [EXTRACTED]
 - [[blocks-behaviors.js]] - `indirect_call` [INFERRED]
 - [[fire.js]] - `indirect_call` [INFERRED]
@@ -24,4 +24,4 @@ tags:
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 - [[voltite-machines.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/InventoryScreenjs
+#graphify/code #graphify/INFERRED #community/Playerjs

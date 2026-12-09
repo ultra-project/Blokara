@@ -1,28 +1,34 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "BlockReader"
-location: "L69"
+community: "dynamite.test.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/dynamitetestjs
 ---
 
 # ExplosionFX
 
 ## Connections
-- [[dot-add()_2]] - `method` [EXTRACTED]
-- [[dot-clear()_5]] - `method` [EXTRACTED]
-- [[dot-constructor()_86]] - `calls` [EXTRACTED]
-- [[dot-constructor()_88]] - `method` [EXTRACTED]
-- [[dot-explode()_1]] - `method` [EXTRACTED]
+- [[dot-add()_3]] - `method` [EXTRACTED]
+- [[dot-beep()_1]] - `method` [EXTRACTED]
+- [[dot-clear()_4]] - `method` [EXTRACTED]
+- [[dot-constructor()_63]] - `calls` [EXTRACTED]
+- [[dot-constructor()_65]] - `method` [EXTRACTED]
+- [[dot-core()]] - `method` [EXTRACTED]
+- [[dot-emit()]] - `method` [EXTRACTED]
+- [[dot-explode()]] - `method` [EXTRACTED]
+- [[dot-flashScreen()]] - `method` [EXTRACTED]
 - [[dot-fuseSparks()_1]] - `method` [EXTRACTED]
 - [[dot-move()]] - `method` [EXTRACTED]
+- [[dot-quake()]] - `method` [EXTRACTED]
 - [[dot-update()_22]] - `method` [EXTRACTED]
 - [[dot-wave()]] - `method` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[effects.js]] - `imports` [EXTRACTED]
+- [[explosifs.test.js]] - `imports` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

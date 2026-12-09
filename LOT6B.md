@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "three"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/three
 ---
 
 # LOT6B
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[creatures-lot6.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/three

@@ -8,21 +8,21 @@ members: 38
 **Members:** 38 nodes
 
 ## Members
-- [[dot-clear()_6]] - code - src/render/blockAnimations.js
-- [[dot-constructor()_96]] - code - src/render/blockAnimations.js
+- [[dot-clear()_8]] - code - src/render/blockAnimations.js
+- [[dot-constructor()_87]] - code - src/render/blockAnimations.js
 - [[dot-count()_4]] - code - src/render/blockAnimations.js
 - [[dot-dropMesh()]] - code - src/render/blockAnimations.js
 - [[dot-finishPop()]] - code - src/render/blockAnimations.js
 - [[dot-land()]] - code - src/render/blockAnimations.js
-- [[dot-lightAt()_1]] - code - src/render/blockAnimations.js
+- [[dot-lightAt()_2]] - code - src/render/blockAnimations.js
 - [[dot-mesh()_1]] - code - src/render/blockAnimations.js
 - [[dot-meshed()]] - code - src/render/blockAnimations.js
-- [[dot-near()_3]] - code - src/render/blockAnimations.js
+- [[dot-near()_1]] - code - src/render/blockAnimations.js
 - [[dot-onBreak()_1]] - code - src/render/blockAnimations.js
 - [[dot-onFall()]] - code - src/render/blockAnimations.js
 - [[dot-onPlace()_1]] - code - src/render/blockAnimations.js
 - [[dot-onSettle()]] - code - src/render/blockAnimations.js
-- [[dot-place()_3]] - code - src/render/blockAnimations.js
+- [[dot-place()_1]] - code - src/render/blockAnimations.js
 - [[dot-pushPop()]] - code - src/render/blockAnimations.js
 - [[dot-update()_27]] - code - src/render/blockAnimations.js
 - [[dot-updateFalling()]] - code - src/render/blockAnimations.js
@@ -43,9 +43,9 @@ members: 38
 - [[blockAnimations.test.js]] - code - tests/blockAnimations.test.js
 - [[cubeLight()]] - code - src/render/blockAnimations.js
 - [[easeOutBack()_3]] - code - src/render/blockAnimations.js
-- [[key()_5]] - code - src/render/blockAnimations.js
+- [[key()_6]] - code - src/render/blockAnimations.js
 - [[meshAll()]] - code - tests/blockAnimations.test.js
-- [[setup()_3]] - code - tests/blockAnimations.test.js
+- [[setup()_5]] - code - tests/blockAnimations.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,20 +55,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 6 edges to [[_COMMUNITY_blockIndex]]
+- 5 edges to [[_COMMUNITY_heldItem.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
-- 4 edges to [[_COMMUNITY_heldItem.js]]
-- 4 edges to [[_COMMUNITY_behaviors.js]]
+- 4 edges to [[_COMMUNITY_survie.test.js]]
 - 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_buildChunkMesh]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
 - 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[blockAnimations.test.js]] - degree 32, connects to 7 communities
-- [[blockAnimations.js]] - degree 25, connects to 5 communities
+- [[blockAnimations.test.js]] - degree 32, connects to 8 communities
+- [[blockAnimations.js]] - degree 25, connects to 6 communities
 - [[BlockAnimations]] - degree 23, connects to 1 community
 - [[animatable()]] - degree 6, connects to 1 community
 - [[bindBlockAnimations()]] - degree 4, connects to 1 community

@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L1228"
+community: "ItemPreview"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/ItemPreview
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-setObject()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

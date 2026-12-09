@@ -2,7 +2,7 @@
 source_file: "tests/obtention.test.js"
 type: "code"
 community: "crafting.js"
-location: "L43"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED

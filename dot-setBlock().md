@@ -2,7 +2,7 @@
 source_file: "src/world/World.js"
 type: "code"
 community: "blockIndex"
-location: "L105"
+location: "L106"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -21,7 +21,7 @@ tags:
 - [[World]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[makeField()]] - `calls` [INFERRED]
+- [[place()]] - `calls` [INFERRED]
 - [[place()_1]] - `calls` [INFERRED]
-- [[place()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/blockIndex

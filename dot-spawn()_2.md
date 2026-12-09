@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "fishing.js"
+community: "survie.test.js"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/survietestjs
 ---
 
 # .spawn()
@@ -16,4 +16,4 @@ tags:
 - [[initSurvival()]] - `calls` [INFERRED]
 - [[splitXp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,16 +1,16 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # asie.js
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 ## Members
 - [[HANGING_LANTERN]] - code - src/world/structures/asie.js
 - [[STANDING_LANTERN]] - code - src/world/structures/asie.js
-- [[STYLES_1]] - code - src/world/structures/village.js
+- [[STYLES_2]] - code - src/world/structures/village.js
 - [[STYLE_BY_BIOME]] - code - src/world/structures/village.js
 - [[TEMPLE_BIOMES]] - code - src/world/structures/asie.js
 - [[TEMPLE_EXTENT]] - code - src/world/structures/asie.js
@@ -21,7 +21,6 @@ members: 34
 - [[bambooClump()]] - code - src/world/structures/asie.js
 - [[door()]] - code - src/world/structures/village.js
 - [[farm()]] - code - src/world/structures/village.js
-- [[house()]] - code - src/world/structures/village.js
 - [[inward()]] - code - src/world/structures/asie.js
 - [[lamp()]] - code - src/world/structures/village.js
 - [[pagoda()]] - code - src/world/structures/asie.js
@@ -51,17 +50,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_blocks.js]]
-- 12 edges to [[_COMMUNITY_structuresindex.js]]
-- 9 edges to [[_COMMUNITY_citadelle.js]]
-- 5 edges to [[_COMMUNITY_hash2D]]
-- 4 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 2 edges to [[_COMMUNITY_Weather.js]]
+- 23 edges to [[_COMMUNITY_structuresindex.js]]
+- 11 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 10 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_asie.test.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[asie.js]] - degree 32, connects to 7 communities
-- [[village.js]] - degree 32, connects to 7 communities
-- [[house()]] - degree 5, connects to 3 communities
-- [[planTemple()]] - degree 12, connects to 2 communities
-- [[planVillage()]] - degree 12, connects to 2 communities
+- [[asie.js]] - degree 32, connects to 6 communities
+- [[village.js]] - degree 32, connects to 6 communities
+- [[farm()]] - degree 4, connects to 2 communities
+- [[planTemple()]] - degree 12, connects to 1 community
+- [[planVillage()]] - degree 12, connects to 1 community

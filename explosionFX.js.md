@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "BlockReader"
+community: "dynamite.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/dynamitetestjs
 ---
 
 # explosionFX.js
@@ -14,16 +14,24 @@ tags:
 ## Connections
 - [[ExplosionFX]] - `contains` [EXTRACTED]
 - [[FIRE_RAMP]] - `contains` [EXTRACTED]
-- [[KIND_1]] - `contains` [EXTRACTED]
+- [[KIND]] - `contains` [EXTRACTED]
 - [[MAX_VOXELS]] - `contains` [EXTRACTED]
+- [[ROCK_1]] - `contains` [EXTRACTED]
+- [[STYLES_1]] - `contains` [EXTRACTED]
 - [[cubeDir()]] - `contains` [EXTRACTED]
+- [[dustRing()]] - `contains` [EXTRACTED]
 - [[dynamite.test.js]] - `imports_from` [EXTRACTED]
 - [[effects.js]] - `imports_from` [EXTRACTED]
+- [[explosifs.test.js]] - `imports_from` [EXTRACTED]
 - [[fireColor()]] - `contains` [EXTRACTED]
-- [[lerp()]] - `contains` [EXTRACTED]
-- [[rnd()_7]] - `contains` [EXTRACTED]
+- [[fireball()]] - `contains` [EXTRACTED]
+- [[lerp()_1]] - `contains` [EXTRACTED]
+- [[mushroom()_1]] - `contains` [EXTRACTED]
+- [[pick()]] - `contains` [EXTRACTED]
+- [[rnd()_6]] - `contains` [EXTRACTED]
+- [[rubble()]] - `contains` [EXTRACTED]
 - [[shadedCube()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[voxelScale()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

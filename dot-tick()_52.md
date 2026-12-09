@@ -1,20 +1,21 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/gameplay/trident.js"
 type: "code"
-community: "InventoryScreen.js"
-location: "L115"
+community: "trident.js"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/tridentjs
 ---
 
 # .tick()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
-- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
-- [[tickBrewingStand()]] - `calls` [EXTRACTED]
-- [[tickFurnace()]] - `calls` [EXTRACTED]
+- [[dot-giveBack()]] - `calls` [EXTRACTED]
+- [[dot-tryPickUp()]] - `calls` [EXTRACTED]
+- [[ThrownTrident]] - `method` [EXTRACTED]
+- [[canChannel()]] - `calls` [EXTRACTED]
+- [[tridentDamage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/tridentjs

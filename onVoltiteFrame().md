@@ -2,7 +2,7 @@
 source_file: "src/gameplay/voltite.js"
 type: "code"
 community: "voltite-machines.js"
-location: "L417"
+location: "L419"
 tags:
   - graphify/code
   - graphify/EXTRACTED

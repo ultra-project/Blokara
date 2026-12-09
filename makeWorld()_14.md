@@ -1,17 +1,18 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "blocks.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/blocksjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

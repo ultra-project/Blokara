@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "asie.test.js"
+community: "commands.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/commandsjs
 ---
 
 # commands.js
 
 ## Connections
-- [[ALIASES]] - `contains` [EXTRACTED]
+- [[ALIASES_1]] - `contains` [EXTRACTED]
 - [[COMMANDS]] - `contains` [EXTRACTED]
 - [[Chat.js]] - `imports_from` [EXTRACTED]
 - [[CommandError]] - `contains` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[runCommand()]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/commandsjs

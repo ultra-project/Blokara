@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 24
 ---
 
 # LightEngine
 
-**Members:** 20 nodes
+**Members:** 24 nodes
 
 ## Members
 - [[dot-_at()]] - code - src/world/light.js
@@ -13,9 +13,11 @@ members: 20
 - [[dot-_raw()]] - code - src/world/light.js
 - [[dot-_touch()]] - code - src/world/light.js
 - [[dot-_unflood()]] - code - src/world/light.js
+- [[dot-add()_6]] - code - tests/light.test.js
 - [[dot-block()]] - code - tests/light.test.js
-- [[dot-constructor()_140]] - code - src/world/light.js
-- [[dot-constructor()_141]] - code - tests/light.test.js
+- [[dot-constructor()_130]] - code - src/world/light.js
+- [[dot-constructor()_131]] - code - src/world/World.js
+- [[dot-constructor()_132]] - code - tests/light.test.js
 - [[dot-getBlock()_1]] - code - tests/light.test.js
 - [[dot-getBlockLight()]] - code - src/world/light.js
 - [[dot-getBlockLight()_1]] - code - src/world/World.js
@@ -28,6 +30,8 @@ members: 20
 - [[dot-stitch()]] - code - src/world/light.js
 - [[LightEngine]] - code - src/world/light.js
 - [[MiniWorld]] - code - tests/light.test.js
+- [[stone()]] - code - tests/light.test.js
+- [[tunnelWorld()]] - code - tests/light.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,12 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_blockIndex]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 12 edges to [[_COMMUNITY_blockIndex]]
+- 8 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 1 edge to [[_COMMUNITY_Simulation]]
+- 1 edge to [[_COMMUNITY_WorkerPool]]
 
 ## Top bridge nodes
-- [[MiniWorld]] - degree 8, connects to 2 communities
+- [[dot-constructor()_131]] - degree 9, connects to 5 communities
+- [[tunnelWorld()]] - degree 5, connects to 2 communities
 - [[LightEngine]] - degree 16, connects to 1 community
+- [[MiniWorld]] - degree 8, connects to 1 community
 - [[dot-onBlockChanged()_1]] - degree 7, connects to 1 community
-- [[dot-stitch()]] - degree 6, connects to 1 community
-- [[dot-invalidateCache()_1]] - degree 4, connects to 1 community

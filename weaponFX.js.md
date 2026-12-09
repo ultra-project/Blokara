@@ -1,28 +1,28 @@
 ---
 source_file: "src/render/weaponFX.js"
 type: "code"
-community: "particles.js"
+community: "WeaponFX"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/WeaponFX
 ---
 
 # weaponFX.js
 
 ## Connections
 - [[FLAG]] - `imports` [EXTRACTED]
-- [[FOAM]] - `contains` [EXTRACTED]
+- [[FOAM_1]] - `contains` [EXTRACTED]
 - [[LOYAL]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
-- [[STEEL]] - `contains` [EXTRACTED]
+- [[STEEL_1]] - `contains` [EXTRACTED]
 - [[WeaponFX]] - `contains` [EXTRACTED]
 - [[bindWeaponFX()]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_1]] - `contains` [EXTRACTED]
+- [[rnd()_12]] - `contains` [EXTRACTED]
 - [[thrown]] - `imports` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

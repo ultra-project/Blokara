@@ -1,18 +1,21 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "fishing.js"
-location: "L24"
+community: "AchievementsView.js"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/AchievementsViewjs
 ---
 
 # pick()
 
 ## Connections
-- [[fishing.js]] - `contains` [EXTRACTED]
-- [[rollCatch()]] - `calls` [EXTRACTED]
+- [[dot-assemble()]] - `calls` [EXTRACTED]
+- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-dissolve()]] - `calls` [EXTRACTED]
+- [[AchievementsView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

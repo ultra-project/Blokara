@@ -1,12 +1,12 @@
 ---
 source_file: "tests/balise.test.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/Playerjs
 ---
 
 # balise.test.js
@@ -36,8 +36,8 @@ tags:
 - [[hasteFactor()]] - `imports` [EXTRACTED]
 - [[jumpFactor()]] - `imports` [EXTRACTED]
 - [[litBeacons()]] - `imports` [EXTRACTED]
-- [[makePlayer()]] - `contains` [EXTRACTED]
-- [[makeWorld()_14]] - `contains` [EXTRACTED]
+- [[makePlayer()_3]] - `contains` [EXTRACTED]
+- [[makeWorld()_21]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
 - [[num()_4]] - `contains` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[validChoice()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

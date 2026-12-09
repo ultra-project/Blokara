@@ -12,6 +12,7 @@ tags:
 # LIQUID
 
 ## Connections
+- [[Blast.js]] - `imports` [EXTRACTED]
 - [[Body.js]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Vehicle.js]] - `imports` [EXTRACTED]

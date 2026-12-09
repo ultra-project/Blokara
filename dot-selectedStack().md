@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".constructor"
+community: ".damage"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/damage
 ---
 
 # .selectedStack()
@@ -15,4 +15,4 @@ tags:
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/damage

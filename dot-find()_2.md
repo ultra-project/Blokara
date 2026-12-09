@@ -12,7 +12,7 @@ tags:
 # .find()
 
 ## Connections
-- [[dot-open()_11]] - `calls` [EXTRACTED]
+- [[dot-open()_10]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ChestAnimations

@@ -1,17 +1,17 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Fireball
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
 - [[dot-attach()_3]] - code - src/entity/Arrow.js
 - [[dot-attach()_4]] - code - src/entity/Fireball.js
-- [[dot-constructor()_134]] - code - src/entity/Arrow.js
-- [[dot-constructor()_135]] - code - src/entity/Fireball.js
+- [[dot-constructor()_139]] - code - src/entity/Arrow.js
+- [[dot-constructor()_140]] - code - src/entity/Fireball.js
 - [[dot-deflect()]] - code - src/entity/Fireball.js
 - [[dot-detach()_3]] - code - src/entity/Arrow.js
 - [[dot-detach()_4]] - code - src/entity/Fireball.js
@@ -23,11 +23,10 @@ members: 21
 - [[dot-shootArrow()]] - code - src/entity/EntityManager.js
 - [[dot-shootFireball()]] - code - src/entity/EntityManager.js
 - [[dot-shootPlayerArrow()]] - code - src/entity/EntityManager.js
-- [[dot-tick()_56]] - code - src/entity/Arrow.js
-- [[dot-tick()_57]] - code - src/entity/Fireball.js
+- [[dot-tick()_55]] - code - src/entity/Arrow.js
+- [[dot-tick()_56]] - code - src/entity/Fireball.js
 - [[Arrow]] - code - src/entity/Arrow.js
 - [[Fireball]] - code - src/entity/Fireball.js
-- [[aimArrow()]] - code - src/entity/Arrow.js
 - [[aimFireball()]] - code - src/entity/Fireball.js
 
 ## Live Query (requires Dataview plugin)
@@ -38,14 +37,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 7 edges to [[_COMMUNITY_EntityManager.js]]
+- 6 edges to [[_COMMUNITY_three]]
 - 4 edges to [[_COMMUNITY_EntityManager]]
-- 4 edges to [[_COMMUNITY_EntityManager.js]]
-- 4 edges to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[Fireball]] - degree 13, connects to 3 communities
-- [[Arrow]] - degree 10, connects to 2 communities
-- [[aimArrow()]] - degree 3, connects to 2 communities
-- [[aimFireball()]] - degree 3, connects to 2 communities
+- [[Fireball]] - degree 13, connects to 2 communities
+- [[dot-shootArrow()]] - degree 5, connects to 2 communities
+- [[Arrow]] - degree 10, connects to 1 community
 - [[dot-attach()_3]] - degree 5, connects to 1 community
+- [[dot-shootFireball()]] - degree 5, connects to 1 community

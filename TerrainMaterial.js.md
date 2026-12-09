@@ -1,18 +1,19 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "blockTextures.js"
+community: "TerrainMaterial.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/TerrainMaterialjs
 ---
 
 # TerrainMaterial.js
 
 ## Connections
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
+- [[EXPLOSIVE_GLSL]] - `imports` [EXTRACTED]
 - [[GLSL_LIGHT]] - `imports` [EXTRACTED]
 - [[GLSL_NOISE]] - `imports` [EXTRACTED]
 - [[PATTERNS]] - `imports` [EXTRACTED]
@@ -28,6 +29,7 @@ tags:
 - [[createBlockTexAtlas()]] - `contains` [EXTRACTED]
 - [[createSpriteAtlas()]] - `contains` [EXTRACTED]
 - [[createTerrainMaterial()]] - `contains` [EXTRACTED]
+- [[explosiveTexture.js]] - `imports_from` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
@@ -37,4 +39,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[weatherUniforms()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

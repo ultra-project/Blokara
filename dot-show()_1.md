@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "Menus.js"
-location: "L118"
+community: "AchievementsView.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/AchievementsViewjs
 ---
 
 # .show()
 
 ## Connections
-- [[dot-confirm()]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

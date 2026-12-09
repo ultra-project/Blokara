@@ -12,7 +12,7 @@ tags:
 # swapHeld()
 
 ## Connections
-- [[drop()_1]] - `calls` [EXTRACTED]
+- [[drop()]] - `calls` [EXTRACTED]
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 - [[held()]] - `calls` [EXTRACTED]
 

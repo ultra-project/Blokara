@@ -1,33 +1,33 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "merveilles.js"
+community: "ai-merveilles.js"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/ai-merveillesjs
 ---
 
 # CopperGolemGoal
 
 ## Connections
 - [[dot-bes()]] - `method` [EXTRACTED]
-- [[dot-canContinue()_20]] - `method` [EXTRACTED]
-- [[dot-canStart()_24]] - `method` [EXTRACTED]
-- [[dot-constructor()_31]] - `method` [EXTRACTED]
+- [[dot-canContinue()_14]] - `method` [EXTRACTED]
+- [[dot-canStart()_18]] - `method` [EXTRACTED]
+- [[dot-constructor()_70]] - `method` [EXTRACTED]
 - [[dot-give()]] - `method` [EXTRACTED]
-- [[dot-go()]] - `method` [EXTRACTED]
+- [[dot-go()_1]] - `method` [EXTRACTED]
 - [[dot-hands()]] - `method` [EXTRACTED]
 - [[dot-plan()]] - `method` [EXTRACTED]
 - [[dot-skipped()]] - `method` [EXTRACTED]
 - [[dot-speed()]] - `method` [EXTRACTED]
-- [[dot-stop()_20]] - `method` [EXTRACTED]
+- [[dot-stop()_17]] - `method` [EXTRACTED]
 - [[dot-take()]] - `method` [EXTRACTED]
-- [[dot-tick()_30]] - `method` [EXTRACTED]
+- [[dot-tick()_25]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

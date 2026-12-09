@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "GoHomeGoal"
+community: "profondeurs.js"
 location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GoHomeGoal
+  - community/profondeursjs
 ---
 
 # .sheltered()
 
 ## Connections
-- [[dot-canStart()_30]] - `calls` [EXTRACTED]
+- [[dot-canStart()_14]] - `calls` [EXTRACTED]
 - [[GoHomeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GoHomeGoal
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

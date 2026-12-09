@@ -1,60 +1,43 @@
 ---
 type: community
-members: 47
+members: 30
 ---
 
 # BlockReader
 
-**Members:** 47 nodes
+**Members:** 30 nodes
 
 ## Members
 - [[dot-_load()]] - code - src/entity/blockReader.js
-- [[dot-add()_2]] - code - src/render/explosionFX.js
+- [[dot-advance()]] - code - src/entity/Blast.js
+- [[dot-after()]] - code - src/entity/Blast.js
 - [[dot-blockLight()]] - code - src/entity/blockReader.js
-- [[dot-clear()_4]] - code - src/entity/effects.js
-- [[dot-clear()_5]] - code - src/render/explosionFX.js
+- [[dot-burnColumn()]] - code - src/entity/Blast.js
 - [[dot-columnSky()]] - code - src/entity/blockReader.js
-- [[dot-constructor()_85]] - code - src/entity/blockReader.js
-- [[dot-constructor()_86]] - code - src/entity/effects.js
-- [[dot-constructor()_87]] - code - src/entity/EntityManager.js
-- [[dot-constructor()_88]] - code - src/render/explosionFX.js
-- [[dot-explode()_1]] - code - src/render/explosionFX.js
-- [[dot-explosion()_1]] - code - src/entity/effects.js
+- [[dot-constructor()_118]] - code - src/entity/Blast.js
+- [[dot-constructor()_119]] - code - src/entity/blockReader.js
+- [[dot-drain()]] - code - src/entity/Blast.js
 - [[dot-exposedToSky()]] - code - src/entity/blockReader.js
 - [[dot-fallbackSkyLight()]] - code - src/entity/blockReader.js
-- [[dot-fuseSparks()]] - code - src/entity/effects.js
-- [[dot-fuseSparks()_1]] - code - src/render/explosionFX.js
-- [[dot-get()_2]] - code - src/entity/blockReader.js
+- [[dot-get()_5]] - code - src/entity/blockReader.js
 - [[dot-grassEaten()]] - code - src/entity/EntityManager.js
+- [[dot-hurtRing()]] - code - src/entity/Blast.js
 - [[dot-liquid()]] - code - src/entity/blockReader.js
-- [[dot-move()]] - code - src/render/explosionFX.js
 - [[dot-ready()_1]] - code - src/entity/blockReader.js
-- [[dot-reset()_2]] - code - src/entity/blockReader.js
+- [[dot-reset()_3]] - code - src/entity/blockReader.js
 - [[dot-skyLight()]] - code - src/entity/blockReader.js
 - [[dot-solid()]] - code - src/entity/blockReader.js
-- [[dot-spawn()_1]] - code - src/entity/effects.js
+- [[dot-stepRays()]] - code - src/entity/Blast.js
 - [[dot-top()]] - code - src/entity/blockReader.js
-- [[dot-update()_21]] - code - src/entity/effects.js
-- [[dot-update()_22]] - code - src/render/explosionFX.js
-- [[dot-wave()]] - code - src/render/explosionFX.js
+- [[dot-update()_37]] - code - src/entity/Blast.js
+- [[Blast]] - code - src/entity/Blast.js
 - [[BlockReader]] - code - src/entity/blockReader.js
-- [[Effects]] - code - src/entity/effects.js
-- [[ExplosionFX]] - code - src/render/explosionFX.js
-- [[FIRE_RAMP]] - code - src/render/explosionFX.js
-- [[KIND_1]] - code - src/render/explosionFX.js
-- [[MAX_VOXELS]] - code - src/render/explosionFX.js
-- [[SHAPES_1]] - code - src/entity/effects.js
 - [[assertValidPath()]] - code - tests/entity.test.js
-- [[cubeDir()]] - code - src/render/explosionFX.js
-- [[effects.js]] - code - src/entity/effects.js
-- [[explosionFX.js]] - code - src/render/explosionFX.js
-- [[fireColor()]] - code - src/render/explosionFX.js
-- [[lerp()]] - code - src/render/explosionFX.js
-- [[rnd()_7]] - code - src/render/explosionFX.js
-- [[shadedCube()]] - code - src/render/explosionFX.js
-- [[texture()]] - code - src/entity/effects.js
-- [[textures]] - code - src/entity/effects.js
-- [[voxelScale()]] - code - src/render/explosionFX.js
+- [[burntOf()]] - code - src/entity/Blast.js
+- [[keyOf()_1]] - code - src/entity/Blast.js
+- [[now()_1]] - code - src/entity/Blast.js
+- [[ringColumns()]] - code - src/entity/Blast.js
+- [[vitrified()]] - code - src/entity/Blast.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,13 +47,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_three]]
-- 7 edges to [[_COMMUNITY_EntityManager.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_EntityManager.js]]
 - 4 edges to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_dynamite.test.js]]
 
 ## Top bridge nodes
-- [[effects.js]] - degree 8, connects to 2 communities
-- [[BlockReader]] - degree 17, connects to 1 community
-- [[explosionFX.js]] - degree 13, connects to 1 community
-- [[ExplosionFX]] - degree 12, connects to 1 community
-- [[dot-get()_2]] - degree 10, connects to 1 community
+- [[BlockReader]] - degree 19, connects to 3 communities
+- [[Blast]] - degree 11, connects to 3 communities
+- [[dot-get()_5]] - degree 12, connects to 1 community
+- [[dot-constructor()_118]] - degree 4, connects to 1 community
+- [[now()_1]] - degree 4, connects to 1 community

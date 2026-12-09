@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: ".sample"
+community: "asie.test.js"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sample
+  - community/asietestjs
 ---
 
 # .getBiome3D()
@@ -16,4 +16,4 @@ tags:
 - [[dot-sample()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sample
+#graphify/code #graphify/EXTRACTED #community/asietestjs

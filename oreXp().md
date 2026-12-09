@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Experience"
+community: "survie.test.js"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/survietestjs
 ---
 
 # oreXp()
@@ -17,4 +17,4 @@ tags:
 - [[survival.js]] - `imports` [EXTRACTED]
 - [[xp.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/survietestjs

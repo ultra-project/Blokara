@@ -16,12 +16,12 @@ members: 15
 - [[dot-fireSmoke()]] - code - src/render/particles.js
 - [[dot-fireSpread()]] - code - src/render/particles.js
 - [[dot-furnaceTick()]] - code - src/render/particles.js
-- [[dot-ignite()_1]] - code - src/render/particles.js
+- [[dot-ignite()]] - code - src/render/particles.js
 - [[dot-lavaPop()]] - code - src/render/particles.js
 - [[dot-rocketTrail()]] - code - src/render/particles.js
 - [[dot-smoke()]] - code - src/render/particles.js
 - [[dot-spark()]] - code - src/render/particles.js
-- [[dot-splash()]] - code - src/render/particles.js
+- [[dot-splash()_1]] - code - src/render/particles.js
 - [[dot-wheelSparks()]] - code - src/render/particles.js
 
 ## Live Query (requires Dataview plugin)
@@ -36,7 +36,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_dot-lightAt]]
 
 ## Top bridge nodes
-- [[dot-splash()]] - degree 5, connects to 2 communities
+- [[dot-splash()_1]] - degree 5, connects to 2 communities
 - [[dot-emitAmbient()]] - degree 10, connects to 1 community
 - [[dot-spark()]] - degree 9, connects to 1 community
 - [[dot-fireSmoke()]] - degree 8, connects to 1 community

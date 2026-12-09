@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "fishing.js"
+community: "crafting.js"
 location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/craftingjs
 ---
 
 # randomBook()
@@ -16,4 +16,4 @@ tags:
 - [[fishing.js]] - `imports` [EXTRACTED]
 - [[rollCatch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

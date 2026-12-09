@@ -1,28 +1,28 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "getItem"
+community: "Inventory"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Inventory
 ---
 
 # Inventory
 
 ## Connections
-- [[dot-add()_4]] - `method` [EXTRACTED]
+- [[dot-add()_1]] - `method` [EXTRACTED]
 - [[dot-changed()]] - `method` [EXTRACTED]
-- [[dot-constructor()_45]] - `calls` [EXTRACTED]
-- [[dot-constructor()_112]] - `method` [EXTRACTED]
-- [[dot-count()_7]] - `method` [EXTRACTED]
+- [[dot-constructor()_35]] - `calls` [EXTRACTED]
+- [[dot-constructor()_34]] - `method` [EXTRACTED]
+- [[dot-count()]] - `method` [EXTRACTED]
 - [[dot-get()_1]] - `method` [EXTRACTED]
-- [[dot-onChange()]] - `method` [EXTRACTED]
+- [[dot-onChange()_1]] - `method` [EXTRACTED]
 - [[dot-removeFrom()]] - `method` [EXTRACTED]
-- [[dot-restore()_4]] - `method` [EXTRACTED]
-- [[dot-serialize()_9]] - `method` [EXTRACTED]
-- [[dot-set()_7]] - `method` [EXTRACTED]
+- [[dot-restore()_6]] - `method` [EXTRACTED]
+- [[dot-serialize()_1]] - `method` [EXTRACTED]
+- [[dot-set()_3]] - `method` [EXTRACTED]
 - [[dot-takeAll()]] - `method` [EXTRACTED]
 - [[Inventory.js]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
@@ -32,15 +32,15 @@ tags:
 - [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
-- [[fakePlayer()_3]] - `calls` [EXTRACTED]
+- [[fakePlayer()]] - `calls` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
-- [[makeManager()_5]] - `calls` [EXTRACTED]
-- [[makeManager()_6]] - `calls` [EXTRACTED]
+- [[makeManager()]] - `calls` [EXTRACTED]
+- [[makeManager()_2]] - `calls` [EXTRACTED]
+- [[makeManager()_3]] - `calls` [EXTRACTED]
+- [[makeManager()_4]] - `calls` [EXTRACTED]
 - [[makeManager()_7]] - `calls` [EXTRACTED]
-- [[makeManager()_8]] - `calls` [EXTRACTED]
-- [[makeManager()_1]] - `calls` [EXTRACTED]
-- [[makePlayer()_1]] - `calls` [EXTRACTED]
+- [[makePlayer()]] - `calls` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Inventory

@@ -12,7 +12,7 @@ tags:
 # main.js
 
 ## Connections
-- [[ACHIEVEMENTS_2]] - `imports` [EXTRACTED]
+- [[ACHIEVEMENTS_1]] - `imports` [EXTRACTED]
 - [[AchievementToast]] - `imports` [EXTRACTED]
 - [[Achievements]] - `imports` [EXTRACTED]
 - [[AchievementsView.js]] - `imports_from` [EXTRACTED]
@@ -112,7 +112,7 @@ tags:
 - [[Tutorial.js]] - `imports_from` [EXTRACTED]
 - [[WeaponFX]] - `imports` [EXTRACTED]
 - [[Weather]] - `imports` [EXTRACTED]
-- [[Weather.js_1]] - `imports_from` [EXTRACTED]
+- [[Weather.js]] - `imports_from` [EXTRACTED]
 - [[WeatherAudio]] - `imports` [EXTRACTED]
 - [[WorkbenchAnimations]] - `imports` [EXTRACTED]
 - [[World]] - `imports` [EXTRACTED]
@@ -122,7 +122,7 @@ tags:
 - [[WorldStorage]] - `imports` [EXTRACTED]
 - [[WorldStorage.js]] - `imports_from` [EXTRACTED]
 - [[achToast]] - `contains` [EXTRACTED]
-- [[achievements_1]] - `contains` [EXTRACTED]
+- [[achievements_2]] - `contains` [EXTRACTED]
 - [[achievements.js]] - `imports_from` [EXTRACTED]
 - [[applyQuality()]] - `contains` [EXTRACTED]
 - [[applyRenderDistance()]] - `contains` [EXTRACTED]
@@ -305,7 +305,7 @@ tags:
 - [[weatherSounds.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnims]] - `contains` [EXTRACTED]
-- [[world_2]] - `contains` [EXTRACTED]
+- [[world_4]] - `contains` [EXTRACTED]
 - [[worldMap_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainjs

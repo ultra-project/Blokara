@@ -1,14 +1,13 @@
 ---
 type: community
-members: 34
+members: 32
 ---
 
 # treeFall.js
 
-**Members:** 34 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[dot-breakTarget()]] - code - src/player/Player.js
 - [[CREAK_TIME]] - code - src/render/treeFall.js
 - [[FELL_DISTANCE]] - code - src/render/treeFall.js
 - [[LEAF_DISTANCE]] - code - src/gameplay/abattage.js
@@ -19,7 +18,7 @@ members: 34
 - [[MAX_LOGS]] - code - src/gameplay/abattage.js
 - [[MAX_REACH]] - code - src/gameplay/abattage.js
 - [[MIN_LEAVES]] - code - src/gameplay/abattage.js
-- [[N6_1]] - code - src/gameplay/abattage.js
+- [[N6_2]] - code - src/gameplay/abattage.js
 - [[NLOG]] - code - src/gameplay/abattage.js
 - [[REST_TIME]] - code - src/render/treeFall.js
 - [[SHATTER_SPREAD]] - code - src/render/treeFall.js
@@ -30,12 +29,11 @@ members: 34
 - [[abattage.test.js]] - code - tests/abattage.test.js
 - [[bindTreeFalls()]] - code - src/render/treeFall.js
 - [[chop()]] - code - tests/abattage.test.js
-- [[fakePlayer()_2]] - code - tests/abattage.test.js
-- [[fakeWorld()_3]] - code - tests/abattage.test.js
+- [[fakePlayer()_3]] - code - tests/abattage.test.js
+- [[fakeWorld()_4]] - code - tests/abattage.test.js
 - [[fellTree()]] - code - src/gameplay/abattage.js
 - [[findTree()]] - code - src/gameplay/abattage.js
 - [[fortuneDrops()]] - code - src/gameplay/enchanting.js
-- [[harvestDrops()]] - code - src/gameplay/crafting.js
 - [[holdsAxe()]] - code - src/gameplay/abattage.js
 - [[isTreeLeaf()]] - code - src/gameplay/abattage.js
 - [[isTreeLog()]] - code - src/gameplay/abattage.js
@@ -51,30 +49,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_blocks.js]]
-- 9 edges to [[_COMMUNITY_TreeFalls]]
-- 8 edges to [[_COMMUNITY_getItem]]
-- 6 edges to [[_COMMUNITY_crafting.js]]
-- 4 edges to [[_COMMUNITY_buildChunkMesh]]
+- 13 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 10 edges to [[_COMMUNITY_TreeFalls]]
+- 5 edges to [[_COMMUNITY_heldItem.js]]
 - 4 edges to [[_COMMUNITY_events.js]]
-- 3 edges to [[_COMMUNITY_survie.test.js]]
+- 3 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_dot-updateActions]]
+- 2 edges to [[_COMMUNITY_enchanting.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_Vitals]]
-- 1 edge to [[_COMMUNITY_dot-attackEntity]]
-- 1 edge to [[_COMMUNITY_stationAnimations.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
 - 1 edge to [[_COMMUNITY_trident.js]]
-- 1 edge to [[_COMMUNITY_itemUse.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
 - 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
-- [[treeFall.js]] - degree 40, connects to 10 communities
-- [[abattage.js]] - degree 26, connects to 5 communities
-- [[dot-breakTarget()]] - degree 10, connects to 5 communities
-- [[abattage.test.js]] - degree 20, connects to 3 communities
-- [[harvestDrops()]] - degree 11, connects to 3 communities
+- [[treeFall.js]] - degree 40, connects to 9 communities
+- [[abattage.js]] - degree 26, connects to 6 communities
+- [[fortuneDrops()]] - degree 7, connects to 5 communities
+- [[abattage.test.js]] - degree 20, connects to 4 communities
+- [[fellTree()]] - degree 9, connects to 3 communities

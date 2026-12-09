@@ -1,20 +1,17 @@
 ---
-source_file: "tests/objets-lot5.test.js"
+source_file: "tests/abattage.test.js"
 type: "code"
-community: "getItem"
-location: "L20"
+community: "treeFall.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/treeFalljs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[dot-set()_7]] - `calls` [INFERRED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[objets-lot5.test.js]] - `contains` [EXTRACTED]
+- [[abattage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

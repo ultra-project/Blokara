@@ -2,7 +2,7 @@
 source_file: "src/audio/sounds.js"
 type: "code"
 community: "synth.js"
-location: "L18"
+location: "L19"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[anvilClangSound()]] - `indirect_call` [INFERRED]
 - [[anvilShatterSound()]] - `indirect_call` [INFERRED]
+- [[armedSound()]] - `indirect_call` [INFERRED]
 - [[arrowWhooshSound()]] - `indirect_call` [INFERRED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[bardeSound()]] - `indirect_call` [INFERRED]
@@ -51,7 +52,6 @@ tags:
 - [[elytraSound()]] - `indirect_call` [INFERRED]
 - [[emergeSound()]] - `indirect_call` [INFERRED]
 - [[enchantSound()]] - `indirect_call` [INFERRED]
-- [[explosionSound()]] - `indirect_call` [INFERRED]
 - [[fangSound()]] - `indirect_call` [INFERRED]
 - [[featherSound()]] - `indirect_call` [INFERRED]
 - [[fireworkSound()]] - `indirect_call` [INFERRED]
@@ -106,6 +106,7 @@ tags:
 - [[shockSound()]] - `indirect_call` [INFERRED]
 - [[shuttleSound()]] - `indirect_call` [INFERRED]
 - [[signSound()]] - `indirect_call` [INFERRED]
+- [[sirenSound()]] - `indirect_call` [INFERRED]
 - [[snapSound()]] - `indirect_call` [INFERRED]
 - [[sniffSound()]] - `indirect_call` [INFERRED]
 - [[sonicBoomSound()]] - `indirect_call` [INFERRED]

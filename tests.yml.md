@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[jobs]] - `contains` [EXTRACTED]
-- [[name]] - `contains` [EXTRACTED]
+- [[name_1]] - `contains` [EXTRACTED]
 - [[on]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

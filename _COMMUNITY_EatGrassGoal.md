@@ -8,13 +8,13 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-canContinue()_26]] - code - src/entity/ai.js
-- [[dot-canStart()_31]] - code - src/entity/ai.js
-- [[dot-constructor()_60]] - code - src/entity/ai.js
+- [[dot-canContinue()_7]] - code - src/entity/ai.js
+- [[dot-canStart()_11]] - code - src/entity/ai.js
+- [[dot-constructor()_53]] - code - src/entity/ai.js
 - [[dot-grassAt()]] - code - src/entity/ai.js
-- [[dot-start()_26]] - code - src/entity/ai.js
-- [[dot-stop()_29]] - code - src/entity/ai.js
-- [[dot-tick()_43]] - code - src/entity/ai.js
+- [[dot-start()_11]] - code - src/entity/ai.js
+- [[dot-stop()_10]] - code - src/entity/ai.js
+- [[dot-tick()_18]] - code - src/entity/ai.js
 - [[EatGrassGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
@@ -25,7 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes
-- [[EatGrassGoal]] - degree 11, connects to 1 community
+- [[EatGrassGoal]] - degree 11, connects to 2 communities

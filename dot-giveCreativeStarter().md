@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".constructor"
+community: ".damage"
 location: "L167"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/constructor
+  - community/damage
 ---
 
 # .giveCreativeStarter()
 
 ## Connections
 - [[dot-get()_1]] - `calls` [INFERRED]
-- [[dot-set()_7]] - `calls` [INFERRED]
+- [[dot-set()_3]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/constructor
+#graphify/code #graphify/INFERRED #community/damage

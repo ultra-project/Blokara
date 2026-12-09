@@ -2,7 +2,7 @@
 source_file: "src/audio/synth.js"
 type: "code"
 community: "portalOpening.js"
-location: "L505"
+location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED

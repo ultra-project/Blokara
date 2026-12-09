@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "fishing.js"
+community: "Fishing"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/Fishing
 ---
 
 # .use()
@@ -16,4 +16,4 @@ tags:
 - [[dot-reel()]] - `calls` [EXTRACTED]
 - [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/Fishing

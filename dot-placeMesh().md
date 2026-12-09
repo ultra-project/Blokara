@@ -2,7 +2,7 @@
 source_file: "src/world/World.js"
 type: "code"
 community: "blockIndex"
-location: "L426"
+location: "L428"
 tags:
   - graphify/code
   - graphify/EXTRACTED

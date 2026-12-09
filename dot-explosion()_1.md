@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "BlockReader"
-location: "L67"
+community: "dynamite.test.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/dynamitetestjs
 ---
 
 # .explosion()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [INFERRED]
+- [[dot-explode()]] - `calls` [INFERRED]
 - [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

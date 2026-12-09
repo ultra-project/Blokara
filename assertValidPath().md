@@ -12,7 +12,7 @@ tags:
 # assertValidPath()
 
 ## Connections
-- [[dot-get()_2]] - `calls` [INFERRED]
+- [[dot-get()_5]] - `calls` [INFERRED]
 - [[dot-solid()]] - `calls` [INFERRED]
 - [[entity.test.js]] - `contains` [EXTRACTED]
 

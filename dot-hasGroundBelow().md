@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".aabb"
+community: ".applyPhysics"
 location: "L727"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aabb
+  - community/applyPhysics
 ---
 
 # .hasGroundBelow()
@@ -17,4 +17,4 @@ tags:
 - [[dot-moveAxis()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aabb
+#graphify/code #graphify/EXTRACTED #community/applyPhysics
