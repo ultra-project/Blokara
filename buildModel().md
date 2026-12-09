@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "species.js"
-location: "L3501"
+community: "three"
+location: "L3563"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/three
 ---
 
 # buildModel()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-attach()_3]] - `calls` [EXTRACTED]
 - [[dot-attach()_4]] - `calls` [EXTRACTED]
+- [[dot-attach()_2]] - `calls` [EXTRACTED]
 - [[dot-attach()_1]] - `calls` [EXTRACTED]
-- [[dot-attach()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_65]] - `calls` [EXTRACTED]
-- [[dot-constructor()_85]] - `calls` [EXTRACTED]
-- [[dot-prepare()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_76]] - `calls` [EXTRACTED]
+- [[dot-constructor()_42]] - `calls` [EXTRACTED]
+- [[dot-prepare()_1]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/three

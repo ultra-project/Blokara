@@ -12,8 +12,8 @@ tags:
 # .launchRocket()
 
 ## Connections
-- [[dot-constructor()_1]] - `calls` [EXTRACTED]
-- [[dot-mesh()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_109]] - `calls` [EXTRACTED]
+- [[dot-mesh()_1]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Throwables

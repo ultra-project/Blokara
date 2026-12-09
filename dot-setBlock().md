@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-flushLight()]] - `calls` [EXTRACTED]
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
-- [[dot-invalidateCache()_1]] - `calls` [INFERRED]
-- [[dot-onBlockChanged()_1]] - `calls` [INFERRED]
+- [[dot-invalidateCache()]] - `calls` [INFERRED]
 - [[dot-onBlockChanged()]] - `calls` [INFERRED]
+- [[dot-onBlockChanged()_1]] - `calls` [INFERRED]
 - [[dot-setLocal()]] - `calls` [INFERRED]
 - [[World]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]

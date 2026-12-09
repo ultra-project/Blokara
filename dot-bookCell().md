@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "getItem"
+community: "itemName"
 location: "L520"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemName
 ---
 
 # .bookCell()
@@ -16,9 +16,9 @@ tags:
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[dot-renderBookList()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
-- [[escapeHtml()_2]] - `calls` [EXTRACTED]
+- [[escapeHtml()]] - `calls` [EXTRACTED]
 - [[iconURL()]] - `calls` [EXTRACTED]
 - [[ingredientItems()]] - `calls` [EXTRACTED]
 - [[itemName()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemName

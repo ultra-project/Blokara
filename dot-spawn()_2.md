@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-archeoFound()]] - `calls` [INFERRED]
-- [[dot-arrowEffect()]] - `calls` [INFERRED]
+- [[dot-arrowEffect()_1]] - `calls` [INFERRED]
 - [[dot-arrowTrail()]] - `calls` [INFERRED]
 - [[dot-bookSigned()]] - `calls` [INFERRED]
 - [[dot-bubble()]] - `calls` [INFERRED]
@@ -37,7 +37,7 @@ tags:
 - [[dot-mobDeath()]] - `calls` [INFERRED]
 - [[dot-mobEffect()]] - `calls` [INFERRED]
 - [[dot-mobHurt()]] - `calls` [INFERRED]
-- [[dot-mount()]] - `calls` [INFERRED]
+- [[dot-mount()_1]] - `calls` [INFERRED]
 - [[dot-mountJump()]] - `calls` [INFERRED]
 - [[dot-named()]] - `calls` [INFERRED]
 - [[dot-potionCloud()]] - `calls` [INFERRED]
@@ -47,9 +47,13 @@ tags:
 - [[dot-smoke()]] - `calls` [INFERRED]
 - [[dot-spark()]] - `calls` [INFERRED]
 - [[dot-spawnLaid()]] - `calls` [INFERRED]
-- [[dot-splash()_1]] - `calls` [INFERRED]
+- [[dot-splash()]] - `calls` [INFERRED]
 - [[dot-sporeBurst()]] - `calls` [INFERRED]
 - [[dot-talisman()]] - `calls` [INFERRED]
+- [[dot-tradeDone()]] - `calls` [INFERRED]
+- [[dot-tradeLevelUp()]] - `calls` [INFERRED]
+- [[dot-traderArrive()]] - `calls` [INFERRED]
+- [[dot-traderVanish()]] - `calls` [INFERRED]
 - [[ParticlePool]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/ParticleSystem

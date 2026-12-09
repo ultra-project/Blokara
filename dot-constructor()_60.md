@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Inventory"
-location: "L8"
+community: "Arrow.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/Arrowjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

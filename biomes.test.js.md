@@ -1,12 +1,12 @@
 ---
 source_file: "tests/biomes.test.js"
 type: "code"
-community: "nature.test.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/BLOCK
 ---
 
 # biomes.test.js
@@ -33,7 +33,7 @@ tags:
 - [[gen()]] - `contains` [EXTRACTED]
 - [[generator()]] - `contains` [EXTRACTED]
 - [[gens]] - `contains` [EXTRACTED]
-- [[hash()_2]] - `contains` [EXTRACTED]
+- [[hash()_3]] - `contains` [EXTRACTED]
 - [[randomTick()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_crypto]] - `imports_from` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[trees.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

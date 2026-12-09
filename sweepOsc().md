@@ -32,6 +32,7 @@ tags:
 - [[hornSound()]] - `calls` [EXTRACTED]
 - [[hurtSound()]] - `calls` [EXTRACTED]
 - [[lavaSound()]] - `calls` [EXTRACTED]
+- [[levelUpSound()]] - `calls` [EXTRACTED]
 - [[metamorphSound()]] - `calls` [EXTRACTED]
 - [[mountSound()]] - `calls` [EXTRACTED]
 - [[noteSound()]] - `calls` [EXTRACTED]
@@ -50,5 +51,8 @@ tags:
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[talismanSound()]] - `calls` [EXTRACTED]
 - [[thwackSound()]] - `calls` [EXTRACTED]
+- [[tradeSound()]] - `calls` [EXTRACTED]
+- [[traderBellSound()]] - `calls` [EXTRACTED]
+- [[vanishSound()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

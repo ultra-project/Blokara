@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "survie.test.js"
-location: "L90"
+community: "withState"
+location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/withState
 ---
 
 # DX
 
 ## Connections
-- [[simulation.js]] - `contains` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/withState

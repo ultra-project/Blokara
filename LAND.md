@@ -1,12 +1,12 @@
 ---
 source_file: "tests/faune.test.js"
 type: "code"
-community: "species.js"
+community: "getItem"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/getItem
 ---
 
 # LAND
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[faune.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

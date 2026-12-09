@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "events.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/eventsjs
 ---
 
 # listeners
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[events.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

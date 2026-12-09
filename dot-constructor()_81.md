@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "offline.js"
-location: "L146"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/Experience

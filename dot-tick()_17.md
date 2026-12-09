@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "StriderGoal"
-location: "L845"
+community: ".tick"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StriderGoal
+  - community/tick
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_4]] - `calls` [EXTRACTED]
-- [[StriderGoal]] - `method` [EXTRACTED]
+- [[dot-tick()_15]] - `calls` [INFERRED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StriderGoal
+#graphify/code #graphify/EXTRACTED #community/tick

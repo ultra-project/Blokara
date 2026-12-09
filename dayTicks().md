@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "survie.test.js"
+community: "sleep.js"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/sleepjs
 ---
 
 # dayTicks()
 
 ## Connections
-- [[dot-update()]] - `calls` [EXTRACTED]
+- [[dot-update()_17]] - `calls` [EXTRACTED]
 - [[plantLight()]] - `calls` [EXTRACTED]
 - [[sensorPower()]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[useBed()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/sleepjs

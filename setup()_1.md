@@ -1,20 +1,20 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/blockAnimations.test.js"
 type: "code"
-community: "three"
-location: "L42"
+community: "survie.test.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/survietestjs
 ---
 
 # setup()
 
 ## Connections
-- [[EntityManager]] - `calls` [EXTRACTED]
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_9]] - `calls` [EXTRACTED]
-- [[seeded()_6]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `calls` [EXTRACTED]
+- [[bindBlockAnimations()]] - `calls` [EXTRACTED]
+- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
+- [[makeWorld()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/survietestjs

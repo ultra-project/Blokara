@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "elise-entities.test.js"
-location: "L148"
+community: "getItem"
+location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/getItem
 ---
 
 # rollCounsel()
@@ -17,4 +17,4 @@ tags:
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[loot.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

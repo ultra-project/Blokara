@@ -34,6 +34,7 @@ tags:
 - [[hurtSound()]] - `imports` [EXTRACTED]
 - [[inkSound()]] - `imports` [EXTRACTED]
 - [[jumpSound()]] - `imports` [EXTRACTED]
+- [[levelUpSound()]] - `imports` [EXTRACTED]
 - [[metamorphSound()]] - `imports` [EXTRACTED]
 - [[mobVoice()]] - `imports` [EXTRACTED]
 - [[mobVoices.js]] - `imports_from` [EXTRACTED]
@@ -57,6 +58,9 @@ tags:
 - [[talismanSound()]] - `imports` [EXTRACTED]
 - [[thwackSound()]] - `imports` [EXTRACTED]
 - [[tippedHitSound()]] - `imports` [EXTRACTED]
+- [[tradeSound()]] - `imports` [EXTRACTED]
+- [[traderBellSound()]] - `imports` [EXTRACTED]
 - [[treasureSound()]] - `imports` [EXTRACTED]
+- [[vanishSound()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "audio/index.js"
-location: "L73"
+community: "World"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/World
 ---
 
 # .constructor()
 
 ## Connections
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/World

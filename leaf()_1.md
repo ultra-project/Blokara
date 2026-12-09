@@ -12,7 +12,7 @@ tags:
 # leaf()
 
 ## Connections
-- [[dot-set()_6]] - `calls` [INFERRED]
+- [[dot-set()_1]] - `calls` [INFERRED]
 - [[drawFlower()]] - `calls` [EXTRACTED]
 - [[drawVegetation()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]

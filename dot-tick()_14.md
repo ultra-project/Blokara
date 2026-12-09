@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "BreedGoal"
-location: "L266"
+community: "Stats"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BreedGoal
+  - community/Stats
 ---
 
 # .tick()
 
 ## Connections
-- [[BreedGoal]] - `method` [EXTRACTED]
+- [[dot-save()]] - `calls` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BreedGoal
+#graphify/code #graphify/EXTRACTED #community/Stats

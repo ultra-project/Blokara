@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "useBlock"
+community: "World"
 location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useBlock
+  - community/World
 ---
 
 # .getSurfaceHeight()
@@ -17,4 +17,4 @@ tags:
 - [[World]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useBlock
+#graphify/code #graphify/EXTRACTED #community/World

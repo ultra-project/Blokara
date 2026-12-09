@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "mul"
-location: "L3385"
+location: "L3446"
 tags:
   - graphify/code
   - graphify/EXTRACTED

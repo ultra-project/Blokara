@@ -12,15 +12,19 @@ tags:
 # t()
 
 ## Connections
-- [[dot-constructor()_94]] - `calls` [EXTRACTED]
-- [[dot-constructor()_35]] - `calls` [EXTRACTED]
-- [[dot-constructor()_16]] - `calls` [EXTRACTED]
-- [[dot-render()_7]] - `calls` [EXTRACTED]
+- [[dot-constructor()_92]] - `calls` [EXTRACTED]
+- [[dot-constructor()_45]] - `calls` [EXTRACTED]
+- [[dot-constructor()_46]] - `calls` [EXTRACTED]
+- [[dot-constructor()_47]] - `calls` [EXTRACTED]
+- [[dot-render()_10]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[dot-showSign()]] - `calls` [EXTRACTED]
+- [[dot-trade()]] - `calls` [EXTRACTED]
 - [[BookScreen.js]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[NameTagEditor.js]] - `imports` [EXTRACTED]
 - [[SignEditor.js]] - `imports` [EXTRACTED]
+- [[TradeScreen.js]] - `imports` [EXTRACTED]
 - [[blockName()]] - `calls` [EXTRACTED]
 - [[debugLines()]] - `calls` [EXTRACTED]
 - [[i18n.js]] - `contains` [EXTRACTED]

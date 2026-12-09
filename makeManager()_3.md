@@ -1,19 +1,20 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "elise-entities.test.js"
-location: "L54"
+community: "getItem"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/getItem
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[seeded()_3]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[makeWorld()_5]] - `calls` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

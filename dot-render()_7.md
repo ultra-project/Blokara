@@ -1,20 +1,17 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "t"
-location: "L112"
+community: "Arrow.js"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Arrowjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-open()_7]] - `calls` [EXTRACTED]
-- [[dot-turn()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

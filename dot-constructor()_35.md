@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "NameTagEditor"
-location: "L7"
+community: "TerrainMaterial.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NameTagEditor
+  - community/TerrainMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NameTagEditor
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

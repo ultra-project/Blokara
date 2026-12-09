@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/shaderGuard.js"
+source_file: "src/main.js"
 type: "code"
-community: "ItemPreview.js"
-location: "L40"
+community: "main.js"
+location: "L849"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/mainjs
 ---
 
 # ready()
 
 ## Connections
-- [[guardShaders()]] - `contains` [EXTRACTED]
+- [[main.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "features/vegetation.js"
+community: "withState"
 location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/features/vegetationjs
+  - community/withState
 ---
 
 # TIP_UP
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[featuresvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/features/vegetationjs
+#graphify/code #graphify/EXTRACTED #community/withState

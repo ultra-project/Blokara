@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: ".die"
+community: "Mob"
 location: "L40"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/die
+  - community/Mob
 ---
 
 # .stopAll()
@@ -16,4 +16,4 @@ tags:
 - [[dot-driveByRider()]] - `calls` [INFERRED]
 - [[GoalSelector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/die
+#graphify/code #graphify/INFERRED #community/Mob

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "species.js"
+community: "getItem"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/getItem
 ---
 
 # TYPES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

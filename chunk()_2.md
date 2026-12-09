@@ -1,19 +1,19 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "asie.test.js"
-location: "L17"
+community: "ref_node_assert"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/ref_node_assert
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [INFERRED]
-- [[at()_2]] - `calls` [EXTRACTED]
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [INFERRED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

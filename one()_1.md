@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "voltite-machines.js"
+community: "blocks-behaviors.js"
 location: "L768"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/blocks-behaviorsjs
 ---
 
 # one()
@@ -16,4 +16,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "specials.js"
-location: "L35"
+community: "ai.js"
+location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/specialsjs
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[ExplodeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/specialsjs
+#graphify/code #graphify/EXTRACTED #community/aijs

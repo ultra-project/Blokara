@@ -1,12 +1,12 @@
 ---
 source_file: "tests/carrieres.test.js"
 type: "code"
-community: "asie.test.js"
+community: "ref_node_assert"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/ref_node_assert
 ---
 
 # carrieres.test.js
@@ -21,15 +21,15 @@ tags:
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[TerrainGenerator]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
-- [[at()_1]] - `contains` [EXTRACTED]
+- [[at()_2]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[cache_4]] - `contains` [EXTRACTED]
-- [[chunk()_1]] - `contains` [EXTRACTED]
+- [[cache_3]] - `contains` [EXTRACTED]
+- [[chunk()_3]] - `contains` [EXTRACTED]
 - [[commands.js]] - `imports_from` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
-- [[g_1]] - `contains` [EXTRACTED]
-- [[hash()_4]] - `contains` [EXTRACTED]
+- [[g_2]] - `contains` [EXTRACTED]
+- [[hash()_1]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[key()_2]] - `contains` [EXTRACTED]
 - [[nearest()_1]] - `contains` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[runCommand()]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

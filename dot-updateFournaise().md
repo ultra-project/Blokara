@@ -19,7 +19,7 @@ tags:
 - [[dot-geyser()]] - `calls` [EXTRACTED]
 - [[dot-once()]] - `calls` [EXTRACTED]
 - [[dot-sound()]] - `calls` [EXTRACTED]
-- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[demonGrowlSound()]] - `indirect_call` [INFERRED]
 - [[demonRoarSound()]] - `indirect_call` [INFERRED]
@@ -30,6 +30,6 @@ tags:
 - [[portalDroneSound()]] - `indirect_call` [INFERRED]
 - [[portalOpenSound()]] - `indirect_call` [INFERRED]
 - [[rnd()]] - `calls` [EXTRACTED]
-- [[smooth()]] - `calls` [EXTRACTED]
+- [[smooth()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

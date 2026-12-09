@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "crafting.js"
+community: "Player.js"
 location: "L1183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Playerjs
 ---
 
 # rayBox()
@@ -15,4 +15,4 @@ tags:
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[raycastVoxels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

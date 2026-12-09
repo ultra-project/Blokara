@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "ItemPreview.js"
+community: "three"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/three
 ---
 
 # placeInHand()
 
 ## Connections
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-update()_10]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/three

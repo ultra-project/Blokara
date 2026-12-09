@@ -1,21 +1,22 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "Keybinds"
-location: "L171"
+community: "t"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/t
 ---
 
 # .render()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_89]] - `calls` [EXTRACTED]
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_25]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-open()_5]] - `calls` [EXTRACTED]
+- [[dot-trade()]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
+- [[iconURL()]] - `calls` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/t

@@ -1,19 +1,27 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "PlayerView.js"
+location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/PlayerViewjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_23]] - `calls` [EXTRACTED]
-- [[dot-update()_15]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
+- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[dot-updateModel()]] - `calls` [EXTRACTED]
+- [[dot-updatePose()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[ease()]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
+- [[impactTime()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

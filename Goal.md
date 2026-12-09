@@ -12,12 +12,12 @@ tags:
 # Goal
 
 ## Connections
-- [[dot-canContinue()_20]] - `method` [EXTRACTED]
-- [[dot-canStart()_23]] - `method` [EXTRACTED]
-- [[dot-constructor()_77]] - `method` [EXTRACTED]
-- [[dot-start()_22]] - `method` [EXTRACTED]
+- [[dot-canContinue()_19]] - `method` [EXTRACTED]
+- [[dot-canStart()_22]] - `method` [EXTRACTED]
+- [[dot-constructor()_73]] - `method` [EXTRACTED]
+- [[dot-start()_24]] - `method` [EXTRACTED]
 - [[dot-stop()_23]] - `method` [EXTRACTED]
-- [[dot-tick()_34]] - `method` [EXTRACTED]
+- [[dot-tick()_33]] - `method` [EXTRACTED]
 - [[AvoidPlayerGoal]] - `inherits` [EXTRACTED]
 - [[BarterGoal]] - `inherits` [EXTRACTED]
 - [[BossGoal]] - `inherits` [EXTRACTED]

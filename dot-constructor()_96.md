@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "Fireball"
-location: "L22"
+community: "audio.test.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-applyVolume()]] - `calls` [EXTRACTED]
+- [[dot-onChange()_1]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

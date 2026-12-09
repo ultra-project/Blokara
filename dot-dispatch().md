@@ -12,11 +12,11 @@ tags:
 # .dispatch()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
 - [[dot-kick()]] - `calls` [EXTRACTED]
 - [[dot-requestData()]] - `calls` [EXTRACTED]
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
-- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

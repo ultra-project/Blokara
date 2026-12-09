@@ -12,8 +12,8 @@ tags:
 # voltite-machines.js
 
 ## Connections
-- [[dot-key()]] - `indirect_call` [INFERRED]
-- [[B()_2]] - `contains` [EXTRACTED]
+- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[B()_3]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -52,7 +52,7 @@ tags:
 - [[fuelValue()]] - `imports` [EXTRACTED]
 - [[fullness()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[hookLine()]] - `contains` [EXTRACTED]
 - [[hopperStep()]] - `contains` [EXTRACTED]
 - [[ignite()]] - `imports` [EXTRACTED]

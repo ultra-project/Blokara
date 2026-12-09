@@ -12,9 +12,9 @@ tags:
 # .rebuild()
 
 ## Connections
-- [[dot-constructor()_87]] - `calls` [EXTRACTED]
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[dot-set()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_104]] - `calls` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[dot-set()_6]] - `calls` [EXTRACTED]
 - [[Keybinds]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Keybinds

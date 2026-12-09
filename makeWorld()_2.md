@@ -1,17 +1,17 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "species.js"
-location: "L21"
+community: "getItem"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "survie.test.js"
+community: "sleep.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/sleepjs
 ---
 
 # say()
@@ -15,4 +15,4 @@ tags:
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[useBed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/sleepjs

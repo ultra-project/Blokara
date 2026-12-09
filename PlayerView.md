@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "PlayerView"
+community: "PlayerView.js"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/PlayerViewjs
 ---
 
 # PlayerView
 
 ## Connections
 - [[dot-applyBlastShake()]] - `method` [EXTRACTED]
-- [[dot-constructor()_65]] - `method` [EXTRACTED]
+- [[dot-constructor()_76]] - `method` [EXTRACTED]
 - [[dot-copyWorldLights()]] - `method` [EXTRACTED]
 - [[dot-cyclePerspective()]] - `method` [EXTRACTED]
 - [[dot-ensureArrow()]] - `method` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[dot-sampleSwing()]] - `method` [EXTRACTED]
 - [[dot-setBaseFov()]] - `method` [EXTRACTED]
 - [[dot-startSwing()]] - `method` [EXTRACTED]
-- [[dot-update()_21]] - `method` [EXTRACTED]
+- [[dot-update()_19]] - `method` [EXTRACTED]
 - [[dot-updateBow1()]] - `method` [EXTRACTED]
 - [[dot-updateBow3()]] - `method` [EXTRACTED]
 - [[dot-updateCamera()_1]] - `method` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[PlayerView.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

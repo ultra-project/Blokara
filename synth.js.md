@@ -42,6 +42,7 @@ tags:
 - [[hurtSound()]] - `contains` [EXTRACTED]
 - [[inkSound()]] - `contains` [EXTRACTED]
 - [[jumpSound()]] - `contains` [EXTRACTED]
+- [[levelUpSound()]] - `contains` [EXTRACTED]
 - [[metamorphSound()]] - `contains` [EXTRACTED]
 - [[mobVoices.js]] - `imports_from` [EXTRACTED]
 - [[mountSound()]] - `contains` [EXTRACTED]
@@ -53,7 +54,7 @@ tags:
 - [[noteSound()]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
 - [[pageSound()]] - `contains` [EXTRACTED]
-- [[pick()_1]] - `contains` [EXTRACTED]
+- [[pick()]] - `contains` [EXTRACTED]
 - [[pickupSound()]] - `contains` [EXTRACTED]
 - [[pistonSound()]] - `contains` [EXTRACTED]
 - [[playerVoice()]] - `contains` [EXTRACTED]
@@ -80,7 +81,10 @@ tags:
 - [[talismanSound()]] - `contains` [EXTRACTED]
 - [[thwackSound()]] - `contains` [EXTRACTED]
 - [[tippedHitSound()]] - `contains` [EXTRACTED]
+- [[tradeSound()]] - `contains` [EXTRACTED]
+- [[traderBellSound()]] - `contains` [EXTRACTED]
 - [[treasureSound()]] - `contains` [EXTRACTED]
+- [[vanishSound()]] - `contains` [EXTRACTED]
 - [[wave()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

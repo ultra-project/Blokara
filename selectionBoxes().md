@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "crafting.js"
+community: "behaviors.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/behaviorsjs
 ---
 
 # selectionBoxes()
@@ -19,4 +19,4 @@ tags:
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[raycastVoxels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

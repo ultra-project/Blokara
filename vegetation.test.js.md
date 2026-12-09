@@ -1,12 +1,12 @@
 ---
 source_file: "tests/vegetation.test.js"
 type: "code"
-community: "BLOCK"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/behaviorsjs
 ---
 
 # vegetation.test.js
@@ -19,7 +19,7 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[NEW_1]] - `contains` [EXTRACTED]
+- [[NEW_2]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "minimap.test.js"
-location: "L99"
+community: "InventoryScreen"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/InventoryScreen
 ---
 
 # .isOpen()
 
 ## Connections
-- [[WorldMap]] - `method` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

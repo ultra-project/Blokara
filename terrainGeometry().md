@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "mesher.js"
+community: "heldItem.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/heldItemjs
 ---
 
 # terrainGeometry()
@@ -17,4 +17,4 @@ tags:
 - [[heldItem.js]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

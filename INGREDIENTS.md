@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "potions.js"
+community: "throwables.test.js"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potionsjs
+  - community/throwablestestjs
 ---
 
 # INGREDIENTS
@@ -17,4 +17,4 @@ tags:
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potionsjs
+#graphify/code #graphify/EXTRACTED #community/throwablestestjs

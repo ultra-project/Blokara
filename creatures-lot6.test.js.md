@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "species.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/getItem
 ---
 
 # creatures-lot6.test.js
@@ -25,18 +25,19 @@ tags:
 - [[canMate()]] - `calls` [EXTRACTED]
 - [[canSaddle()]] - `calls` [EXTRACTED]
 - [[climateOf()]] - `imports` [EXTRACTED]
+- [[commerce.js]] - `imports_from` [EXTRACTED]
 - [[disposeModel()]] - `imports` [EXTRACTED]
 - [[eggKey()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[faune.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[harness.js]] - `imports_from` [EXTRACTED]
 - [[hybridOf()]] - `calls` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_7]] - `contains` [EXTRACTED]
+- [[makeManager()]] - `contains` [EXTRACTED]
 - [[metamorphose()]] - `calls` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickPassiveType()]] - `imports` [EXTRACTED]
@@ -53,4 +54,4 @@ tags:
 - [[tickFaune()]] - `calls` [EXTRACTED]
 - [[validVariant()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

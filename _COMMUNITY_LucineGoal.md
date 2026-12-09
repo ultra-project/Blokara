@@ -10,7 +10,7 @@ members: 10
 ## Members
 - [[dot-canContinue()]] - code - src/entity/ai-inventees.js
 - [[dot-canStart()]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_3]] - code - src/entity/ai-inventees.js
+- [[dot-constructor()_4]] - code - src/entity/ai-inventees.js
 - [[dot-drop()]] - code - src/entity/ai-inventees.js
 - [[dot-findItem()]] - code - src/entity/ai-inventees.js
 - [[dot-start()_1]] - code - src/entity/ai-inventees.js
@@ -27,9 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_buildGoals]]
 - 2 edges to [[_COMMUNITY_HoverGoal]]
-- 1 edge to [[_COMMUNITY_buildGoals]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_Goal]]
 
 ## Top bridge nodes

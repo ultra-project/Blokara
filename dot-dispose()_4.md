@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "blockDecor.js"
-location: "L162"
+community: "Throwables"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/Throwables
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-update()_30]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/Throwables

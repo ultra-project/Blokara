@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-finishPop()]] - `calls` [EXTRACTED]
-- [[dot-mesh()_1]] - `calls` [EXTRACTED]
+- [[dot-mesh()]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 - [[animatable()]] - `calls` [EXTRACTED]
-- [[key()_4]] - `calls` [EXTRACTED]
+- [[key()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockAnimations

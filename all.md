@@ -1,12 +1,12 @@
 ---
 source_file: "tests/pyramides.test.js"
 type: "code"
-community: "asie.test.js"
+community: "ref_node_assert"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/ref_node_assert
 ---
 
 # all
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

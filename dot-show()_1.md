@@ -1,19 +1,23 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "Menus.js"
-location: "L118"
+community: "three"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/three
 ---
 
 # .show()
 
 ## Connections
-- [[dot-confirm()]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
+- [[dot-hide()]] - `calls` [EXTRACTED]
+- [[dot-init()]] - `calls` [EXTRACTED]
+- [[dot-loop()]] - `calls` [EXTRACTED]
+- [[dot-place()_1]] - `calls` [EXTRACTED]
+- [[dot-setObject()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/three

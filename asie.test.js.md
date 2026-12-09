@@ -1,12 +1,12 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "asie.test.js"
+community: "ref_node_assert"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/ref_node_assert
 ---
 
 # asie.test.js
@@ -22,29 +22,29 @@ tags:
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[MAX_BAMBOO_HEIGHT]] - `imports` [EXTRACTED]
-- [[NEW_BLOCKS_1]] - `contains` [EXTRACTED]
+- [[NEW_BLOCKS]] - `contains` [EXTRACTED]
 - [[PATTERNS]] - `imports` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[TerrainGenerator]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
 - [[World]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports_from` [EXTRACTED]
-- [[at()]] - `contains` [EXTRACTED]
+- [[at()_1]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blockDrops()]] - `imports` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[cache_3]] - `contains` [EXTRACTED]
+- [[cache_2]] - `contains` [EXTRACTED]
 - [[census()]] - `contains` [EXTRACTED]
-- [[chunk()]] - `contains` [EXTRACTED]
+- [[chunk()_2]] - `contains` [EXTRACTED]
 - [[commands.js]] - `imports_from` [EXTRACTED]
 - [[computeChunkLight()]] - `imports` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[dropsOf()]] - `imports` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[g]] - `contains` [EXTRACTED]
-- [[hash()_3]] - `contains` [EXTRACTED]
+- [[g_1]] - `contains` [EXTRACTED]
+- [[hash()]] - `contains` [EXTRACTED]
 - [[iconMask()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
@@ -65,4 +65,4 @@ tags:
 - [[temples]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/ref_node_assert

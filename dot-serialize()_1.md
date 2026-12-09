@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ItemEntity"
-location: "L132"
+community: ".tick"
+location: "L1782"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ItemEntity
+  - graphify/INFERRED
+  - community/tick
 ---
 
 # .serialize()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[round2()]] - `calls` [EXTRACTED]
+- [[dot-serialize()_2]] - `calls` [INFERRED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[save()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntity
+#graphify/code #graphify/INFERRED #community/tick

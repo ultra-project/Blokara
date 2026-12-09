@@ -1,19 +1,22 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "Throwables"
+community: "WorldMap"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/WorldMap
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[dot-close()]] - `calls` [EXTRACTED]
+- [[dot-local()]] - `calls` [EXTRACTED]
+- [[dot-recenter()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
+- [[zoomAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/WorldMap

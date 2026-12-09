@@ -1,20 +1,18 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "LightEngine"
-location: "L161"
+community: "Simulation"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/Simulation
 ---
 
 # .invalidateCache()
 
 ## Connections
 - [[dot-invalidateChunkCache()]] - `calls` [INFERRED]
-- [[dot-setBlock()]] - `calls` [INFERRED]
-- [[dot-stitch()]] - `calls` [EXTRACTED]
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/Simulation

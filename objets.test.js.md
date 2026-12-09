@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[BLOCK]] - `imports` [EXTRACTED]
-- [[NEW_2]] - `contains` [EXTRACTED]
+- [[NEW]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[Vitals]] - `imports` [EXTRACTED]
 - [[Vitals.js]] - `imports_from` [EXTRACTED]
@@ -24,9 +24,9 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[drinkPotion()]] - `imports` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[g()_1]] - `contains` [EXTRACTED]
+- [[g()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[maxDurability()]] - `imports` [EXTRACTED]

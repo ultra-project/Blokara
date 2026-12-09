@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: ".constructor"
+community: "Player.js"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/Playerjs
 ---
 
 # strengthBonus()
@@ -16,4 +16,4 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/Playerjs

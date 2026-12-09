@@ -12,7 +12,7 @@ tags:
 # neighborChanged()
 
 ## Connections
-- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
+- [[dot-onBlockChanged()_1]] - `calls` [EXTRACTED]
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[fakeWorld()_2]] - `calls` [EXTRACTED]
 - [[fakeWorld()]] - `calls` [EXTRACTED]

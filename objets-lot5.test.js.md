@@ -1,12 +1,12 @@
 ---
 source_file: "tests/objets-lot5.test.js"
 type: "code"
-community: "blocks.js"
+community: "objets-lot5.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/objets-lot5testjs
 ---
 
 # objets-lot5.test.js
@@ -44,4 +44,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/objets-lot5testjs

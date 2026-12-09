@@ -1,21 +1,19 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: ".render"
-location: "L799"
+community: ".tick"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/render
+  - community/tick
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-modelKey()]] - `calls` [EXTRACTED]
-- [[dot-render()_2]] - `calls` [EXTRACTED]
-- [[dot-spawnMob()]] - `calls` [INFERRED]
-- [[Mob]] - `method` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/render
+#graphify/code #graphify/EXTRACTED #community/tick

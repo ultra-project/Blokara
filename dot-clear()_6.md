@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "three"
-location: "L1834"
+community: "ParticleSystem"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/ParticleSystem
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-detach()_3]] - `calls` [INFERRED]
-- [[dot-detach()_4]] - `calls` [INFERRED]
-- [[dot-restore()_5]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

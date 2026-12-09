@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "rgb"
-location: "L1069"
+community: "models.js"
+location: "L1101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rgb
+  - community/modelsjs
 ---
 
 # fleche()
@@ -15,4 +15,4 @@ tags:
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[rgb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rgb
+#graphify/code #graphify/EXTRACTED #community/modelsjs

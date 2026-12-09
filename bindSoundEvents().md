@@ -29,6 +29,7 @@ tags:
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[inkSound()]] - `indirect_call` [INFERRED]
 - [[jumpSound()]] - `indirect_call` [INFERRED]
+- [[levelUpSound()]] - `indirect_call` [INFERRED]
 - [[metamorphSound()]] - `indirect_call` [INFERRED]
 - [[mobVoice()]] - `indirect_call` [INFERRED]
 - [[mountSound()]] - `indirect_call` [INFERRED]
@@ -51,6 +52,9 @@ tags:
 - [[talismanSound()]] - `indirect_call` [INFERRED]
 - [[thwackSound()]] - `indirect_call` [INFERRED]
 - [[tippedHitSound()]] - `indirect_call` [INFERRED]
+- [[tradeSound()]] - `indirect_call` [INFERRED]
+- [[traderBellSound()]] - `indirect_call` [INFERRED]
 - [[treasureSound()]] - `indirect_call` [INFERRED]
+- [[vanishSound()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/synthjs

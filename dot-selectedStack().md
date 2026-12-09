@@ -12,7 +12,7 @@ tags:
 # .selectedStack()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [INFERRED]
+- [[dot-get()_3]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Inventory

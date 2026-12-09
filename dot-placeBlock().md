@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Inventory"
+community: ".updateActions"
 location: "L847"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/updateActions
 ---
 
 # .placeBlock()
@@ -21,4 +21,4 @@ tags:
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[placementFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/updateActions

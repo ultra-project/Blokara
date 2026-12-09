@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "BlockReader"
-location: "L50"
+community: "events.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/eventsjs
 ---
 
 # .spawn()
 
 ## Connections
-- [[Effects]] - `method` [EXTRACTED]
-- [[texture()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[initSurvival()]] - `calls` [INFERRED]
+- [[splitXp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/eventsjs

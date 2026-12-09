@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "music.js"
+community: "offline.js"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/offlinejs
 ---
 
 # piano()
@@ -17,4 +17,4 @@ tags:
 - [[scheduleEvent()]] - `calls` [EXTRACTED]
 - [[wave()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

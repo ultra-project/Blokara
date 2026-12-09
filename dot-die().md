@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: ".die"
+community: "Mob"
 location: "L775"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/die
+  - community/Mob
 ---
 
 # .die()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [EXTRACTED]
 - [[dot-hurt()]] - `calls` [EXTRACTED]
 - [[dot-stopAll()]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/die
+#graphify/code #graphify/EXTRACTED #community/Mob

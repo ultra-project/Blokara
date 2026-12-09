@@ -1,17 +1,25 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "Preparation"
-location: "L7"
+community: "TerrainMaterial.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Preparation
+  - community/TerrainMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[Simulation]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
+- [[createGenerator()]] - `calls` [EXTRACTED]
+- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[createWaterMaterial()]] - `calls` [EXTRACTED]
+- [[getDimension()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Preparation
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

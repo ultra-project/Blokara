@@ -12,8 +12,8 @@ tags:
 # .invalidateChunkCache()
 
 ## Connections
-- [[dot-invalidateCache()_1]] - `calls` [INFERRED]
 - [[dot-invalidateCache()]] - `calls` [INFERRED]
+- [[dot-invalidateCache()_1]] - `calls` [INFERRED]
 - [[dot-requestData()]] - `calls` [EXTRACTED]
 - [[dot-unloadFar()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]

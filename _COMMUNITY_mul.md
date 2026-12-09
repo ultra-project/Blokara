@@ -38,15 +38,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_rgb]]
-- 29 edges to [[_COMMUNITY_models.js]]
+- 35 edges to [[_COMMUNITY_rgb]]
+- 27 edges to [[_COMMUNITY_models.js]]
 - 19 edges to [[_COMMUNITY_vnoise]]
-- 9 edges to [[_COMMUNITY_headPainter]]
+- 11 edges to [[_COMMUNITY_headPainter]]
 - 4 edges to [[_COMMUNITY_momie]]
 - 1 edge to [[_COMMUNITY_Atlas]]
 
 ## Top bridge nodes
-- [[mul()]] - degree 46, connects to 6 communities
+- [[mul()]] - degree 47, connects to 6 communities
 - [[mix()_1]] - degree 23, connects to 5 communities
 - [[chevre()]] - degree 6, connects to 3 communities
 - [[vacheFroide()]] - degree 6, connects to 3 communities

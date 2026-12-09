@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "minimap.test.js"
+community: "BLOCK_DEFS"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/BLOCK_DEFS
 ---
 
 # chunkPixels()
@@ -18,4 +18,4 @@ tags:
 - [[minimap.test.js]] - `imports` [EXTRACTED]
 - [[scanColumns()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

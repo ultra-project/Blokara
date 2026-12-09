@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/bowModel.js"
 type: "code"
-community: "bowModel.js"
+community: "PlayerView.js"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bowModeljs
+  - community/PlayerViewjs
 ---
 
 # placeStrand()
@@ -15,4 +15,4 @@ tags:
 - [[buildBow()]] - `contains` [EXTRACTED]
 - [[update()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bowModeljs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "audio/index.js"
-location: "L320"
+community: ".tick"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/tick
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-ensureBus()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/tick

@@ -2,7 +2,7 @@
 source_file: "src/render/particles.js"
 type: "code"
 community: "ParticleSystem"
-location: "L917"
+location: "L982"
 tags:
   - graphify/code
   - graphify/EXTRACTED

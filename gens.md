@@ -1,12 +1,12 @@
 ---
 source_file: "tests/biomes.test.js"
 type: "code"
-community: "nature.test.js"
+community: "BLOCK"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/BLOCK
 ---
 
 # gens
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[biomes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

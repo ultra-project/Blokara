@@ -13,9 +13,9 @@ members: 65
 - [[dot-buildVisuals()]] - code - src/render/portalOpening.js
 - [[dot-burnFrame()]] - code - src/render/portalOpening.js
 - [[dot-burnGold()]] - code - src/render/portalOpening.js
-- [[dot-busy()_1]] - code - src/render/portalOpening.js
-- [[dot-constructor()_8]] - code - src/render/portalOpening.js
-- [[dot-dispose()_1]] - code - src/render/portalOpening.js
+- [[dot-busy()]] - code - src/render/portalOpening.js
+- [[dot-constructor()]] - code - src/render/portalOpening.js
+- [[dot-dispose()]] - code - src/render/portalOpening.js
 - [[dot-dread()]] - code - src/render/portalOpening.js
 - [[dot-eliseCamera()]] - code - src/render/portalOpening.js
 - [[dot-finish()]] - code - src/render/portalOpening.js
@@ -28,9 +28,9 @@ members: 65
 - [[dot-placeRing()]] - code - src/render/portalOpening.js
 - [[dot-sound()]] - code - src/render/portalOpening.js
 - [[dot-standY()]] - code - src/render/portalOpening.js
-- [[dot-start()_2]] - code - src/render/portalOpening.js
+- [[dot-start()]] - code - src/render/portalOpening.js
 - [[dot-startElise()]] - code - src/render/portalOpening.js
-- [[dot-update()_2]] - code - src/render/portalOpening.js
+- [[dot-update()]] - code - src/render/portalOpening.js
 - [[dot-updateElise()]] - code - src/render/portalOpening.js
 - [[dot-updateFournaise()]] - code - src/render/portalOpening.js
 - [[dot-updateRings()]] - code - src/render/portalOpening.js
@@ -67,11 +67,11 @@ members: 65
 - [[registerNeighborUpdate()]] - code - src/world/behaviors.js
 - [[registerShape()]] - code - src/world/behaviors.js
 - [[rnd()]] - code - src/render/portalOpening.js
-- [[run()_3]] - code - tests/portalOpening.test.js
+- [[run()_1]] - code - tests/portalOpening.test.js
 - [[scene()]] - code - tests/portalOpening.test.js
 - [[setPortalOpener()]] - code - src/gameplay/portal.js
 - [[setup()]] - code - tests/portalOpening.test.js
-- [[smooth()]] - code - src/render/portalOpening.js
+- [[smooth()_2]] - code - src/render/portalOpening.js
 - [[tryLight()]] - code - src/gameplay/portal.js
 
 ## Live Query (requires Dataview plugin)
@@ -82,31 +82,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_synth.js]]
+- 16 edges to [[_COMMUNITY_synth.js]]
 - 10 edges to [[_COMMUNITY_behaviors.js]]
 - 9 edges to [[_COMMUNITY_main.js]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
 - 6 edges to [[_COMMUNITY_ParticleSystem]]
-- 6 edges to [[_COMMUNITY_mobilier.js]]
-- 4 edges to [[_COMMUNITY_ItemPreview.js]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 6 edges to [[_COMMUNITY_three]]
+- 5 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_useBlock]]
-- 2 edges to [[_COMMUNITY_species.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_sleep.js]]
+- 2 edges to [[_COMMUNITY_offline.js]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
 - 2 edges to [[_COMMUNITY_voltite.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 2 edges to [[_COMMUNITY_mobilier.js]]
+- 2 edges to [[_COMMUNITY_ref_node_assert]]
 - 1 edge to [[_COMMUNITY_blocs.js]]
 - 1 edge to [[_COMMUNITY_fonctionnels.js]]
 - 1 edge to [[_COMMUNITY_voltite-machines.js]]
-- 1 edge to [[_COMMUNITY_entity.test.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
-- [[portalOpening.js]] - degree 40, connects to 10 communities
+- [[portalOpening.js]] - degree 40, connects to 11 communities
+- [[portal.js]] - degree 32, connects to 8 communities
 - [[registerShape()]] - degree 10, connects to 8 communities
-- [[portal.js]] - degree 32, connects to 7 communities
-- [[portalOpening.test.js]] - degree 29, connects to 5 communities
+- [[portalOpening.test.js]] - degree 29, connects to 7 communities
 - [[registerNeighborUpdate()]] - degree 4, connects to 3 communities

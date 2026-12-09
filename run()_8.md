@@ -1,18 +1,17 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "specials.js"
-location: "L77"
+community: "behaviors.js"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/specialsjs
+  - community/behaviorsjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_21]] - `calls` [INFERRED]
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/specialsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,0 +1,20 @@
+---
+source_file: "src/ui/TradeScreen.js"
+type: "code"
+community: "t"
+location: "L124"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/t
+---
+
+# .trade()
+
+## Connections
+- [[dot-close()_6]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/t

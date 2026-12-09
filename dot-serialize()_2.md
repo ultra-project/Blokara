@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "specials.js"
-location: "L1782"
+community: ".tick"
+location: "L192"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/specialsjs
+  - graphify/EXTRACTED
+  - community/tick
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_3]] - `calls` [INFERRED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[save()]] - `calls` [INFERRED]
+- [[dot-serialize()_1]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/specialsjs
+#graphify/code #graphify/EXTRACTED #community/tick

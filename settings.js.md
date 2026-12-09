@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/settings.js"
 type: "code"
-community: "audio/index.js"
+community: "audio.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/audiotestjs
 ---
 
 # settings.js
@@ -22,4 +22,4 @@ tags:
 - [[clamp01()_1]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

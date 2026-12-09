@@ -2,7 +2,7 @@
 source_file: "src/render/particles.js"
 type: "code"
 community: "ParticleSystem"
-location: "L1071"
+location: "L1140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # hexRgb()
 
 ## Connections
-- [[dot-arrowEffect()]] - `calls` [EXTRACTED]
+- [[dot-arrowEffect()_1]] - `calls` [EXTRACTED]
 - [[dot-arrowTrail()]] - `calls` [EXTRACTED]
 - [[dot-bundleEmpty()]] - `calls` [EXTRACTED]
 - [[dot-metamorph()]] - `calls` [EXTRACTED]

@@ -35,6 +35,7 @@ tags:
 - [[herisson()]] - `calls` [EXTRACTED]
 - [[joueur()]] - `calls` [EXTRACTED]
 - [[lama()]] - `calls` [EXTRACTED]
+- [[lama_marchand()]] - `calls` [EXTRACTED]
 - [[lucine()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[momie()]] - `calls` [EXTRACTED]

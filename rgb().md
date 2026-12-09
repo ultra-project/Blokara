@@ -61,6 +61,7 @@ tags:
 - [[joueur()]] - `calls` [EXTRACTED]
 - [[juge()]] - `calls` [EXTRACTED]
 - [[lama()]] - `calls` [EXTRACTED]
+- [[lama_marchand()]] - `calls` [EXTRACTED]
 - [[lapin()]] - `calls` [EXTRACTED]
 - [[legPainter()]] - `calls` [EXTRACTED]
 - [[loup()]] - `calls` [EXTRACTED]

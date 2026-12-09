@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: ".restore"
-location: "L191"
+community: "fonctionnels.test.js"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/fonctionnelstestjs
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_2]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

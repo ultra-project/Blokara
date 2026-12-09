@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/mapPreview.js"
 type: "code"
-community: "minimap.test.js"
+community: "BLOCK_DEFS"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/BLOCK_DEFS
 ---
 
 # PREVIEW_BLOCKS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mapPreview.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

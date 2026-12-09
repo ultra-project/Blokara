@@ -1,19 +1,19 @@
 ---
 source_file: "tests/light.test.js"
 type: "code"
-community: "LightEngine"
+community: "TerrainMaterial.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/TerrainMaterialjs
 ---
 
 # .setBlock()
 
 ## Connections
-- [[dot-onBlockChanged()_1]] - `calls` [INFERRED]
+- [[dot-onBlockChanged()]] - `calls` [INFERRED]
 - [[MiniWorld]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

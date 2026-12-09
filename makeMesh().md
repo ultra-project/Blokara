@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/Chunk.js"
 type: "code"
-community: "World"
+community: "BLOCK_DEFS"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/BLOCK_DEFS
 ---
 
 # makeMesh()
@@ -15,4 +15,4 @@ tags:
 - [[dot-applyMesh()]] - `calls` [EXTRACTED]
 - [[Chunk.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

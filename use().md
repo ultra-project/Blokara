@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "useBlock"
+community: "behaviors.js"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useBlock
+  - community/behaviorsjs
 ---
 
 # use()
@@ -16,4 +16,4 @@ tags:
 - [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useBlock
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "attelage.js"
-location: "L142"
+community: "commerce.js"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/commercejs
 ---
 
 # tickLeashes()
@@ -16,4 +16,4 @@ tags:
 - [[holderPoint()]] - `calls` [EXTRACTED]
 - [[snapLeash()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/commercejs

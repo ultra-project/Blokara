@@ -13,8 +13,8 @@ members: 9
 - [[dot-disposeMeshes()]] - code - src/entity/ItemEntity.js
 - [[dot-position()]] - code - src/entity/ItemEntity.js
 - [[dot-render()]] - code - src/entity/ItemEntity.js
-- [[dot-serialize()_1]] - code - src/entity/ItemEntity.js
-- [[dot-tick()_7]] - code - src/entity/ItemEntity.js
+- [[dot-serialize()]] - code - src/entity/ItemEntity.js
+- [[dot-tick()_3]] - code - src/entity/ItemEntity.js
 - [[ItemEntity]] - code - src/entity/ItemEntity.js
 - [[round2()]] - code - src/entity/ItemEntity.js
 
@@ -26,12 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_entity.test.js]]
-- 2 edges to [[_COMMUNITY_ItemPreview.js]]
+- 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
-- 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_dot-tick]]
+- 1 edge to [[_COMMUNITY_PlayerView.js]]
 
 ## Top bridge nodes
 - [[ItemEntity]] - degree 12, connects to 4 communities

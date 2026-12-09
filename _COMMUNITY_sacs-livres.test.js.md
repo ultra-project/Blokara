@@ -1,15 +1,14 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # sacs-livres.test.js
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
 - [[dot-bundleClick()]] - code - src/ui/InventoryScreen.js
-- [[dot-clickOutput()]] - code - src/ui/InventoryScreen.js
 - [[dot-clickSlot()]] - code - src/ui/InventoryScreen.js
 - [[BOOK_PAGES]] - code - src/gameplay/livres.js
 - [[BUNDLE_CAPACITY]] - code - src/gameplay/sacs.js
@@ -38,31 +37,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_InventoryScreen]]
-- 14 edges to [[_COMMUNITY_blocks.js]]
+- 15 edges to [[_COMMUNITY_InventoryScreen]]
+- 11 edges to [[_COMMUNITY_getItem]]
 - 9 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 6 edges to [[_COMMUNITY_BLOCK]]
-- 6 edges to [[_COMMUNITY_crafting.js]]
-- 6 edges to [[_COMMUNITY_getItem]]
-- 6 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 5 edges to [[_COMMUNITY_entity.test.js]]
-- 4 edges to [[_COMMUNITY_t]]
-- 3 edges to [[_COMMUNITY_Inventory]]
-- 3 edges to [[_COMMUNITY_fuelValue]]
+- 6 edges to [[_COMMUNITY_EntityManager.js]]
+- 6 edges to [[_COMMUNITY_events.js]]
+- 4 edges to [[_COMMUNITY_BookScreen]]
 - 3 edges to [[_COMMUNITY_voltite-machines.js]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_objets-lot5.test.js]]
+- 2 edges to [[_COMMUNITY_Inventory]]
+- 2 edges to [[_COMMUNITY_itemName]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
 - 2 edges to [[_COMMUNITY_Hud.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 2 edges to [[_COMMUNITY_throwables.test.js]]
+- 2 edges to [[_COMMUNITY_ref_node_assert]]
 - 1 edge to [[_COMMUNITY_ItemEntity]]
+- 1 edge to [[_COMMUNITY_dot-updateActions]]
+- 1 edge to [[_COMMUNITY_transport.test.js]]
+- 1 edge to [[_COMMUNITY_spritePixels]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_commands.js]]
 - 1 edge to [[_COMMUNITY_stations.js]]
-- 1 edge to [[_COMMUNITY_spritePixels]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
 - 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
 
 ## Top bridge nodes
-- [[sacs-livres.test.js]] - degree 39, connects to 12 communities
-- [[maxStack()]] - degree 25, connects to 11 communities
-- [[slotInner()]] - degree 10, connects to 5 communities
-- [[sacs.js]] - degree 18, connects to 4 communities
-- [[livres.js]] - degree 13, connects to 3 communities
+- [[sacs-livres.test.js]] - degree 39, connects to 15 communities
+- [[maxStack()]] - degree 25, connects to 9 communities
+- [[sacs.js]] - degree 18, connects to 6 communities
+- [[slotInner()]] - degree 10, connects to 6 communities
+- [[livres.js]] - degree 13, connects to 5 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "three"
+community: ".tick"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/tick
 ---
 
 # .center()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/tick

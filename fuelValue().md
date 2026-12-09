@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "fuelValue"
+community: "InventoryScreen"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fuelValue
+  - community/InventoryScreen
 ---
 
 # fuelValue()
@@ -22,4 +22,4 @@ tags:
 - [[tickFurnace()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fuelValue
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen
