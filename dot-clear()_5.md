@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "stationAnimations.js"
+community: "StationAnimations"
 location: "L1037"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/StationAnimations
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

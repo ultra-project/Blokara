@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-render()_6]] - `calls` [EXTRACTED]
-- [[dot-update()_19]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[applyBook()]] - `calls` [EXTRACTED]
 - [[bookCost()]] - `calls` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Mob.js"
-location: "L776"
+community: "FletriGoal"
+location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/FletriGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[HoverGoal]] - `method` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/FletriGoal

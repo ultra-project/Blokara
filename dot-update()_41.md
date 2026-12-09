@@ -1,24 +1,22 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L115"
+community: "attelage.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/attelagejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drop()_1]] - `calls` [EXTRACTED]
-- [[dot-puff()]] - `calls` [EXTRACTED]
-- [[ShellBoxes]] - `method` [EXTRACTED]
-- [[easeIn()_1]] - `calls` [EXTRACTED]
-- [[easeOutBack()_3]] - `calls` [EXTRACTED]
-- [[isBox()]] - `calls` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
-- [[withState()]] - `calls` [EXTRACTED]
+- [[dot-put()]] - `calls` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[collarPoint()]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[holderPoint()]] - `calls` [EXTRACTED]
+- [[ropePoints()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

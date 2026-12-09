@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "mannequin.js"
+community: "mannequins.js"
 location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinjs
+  - community/mannequinsjs
 ---
 
 # .onPlace()
@@ -16,4 +16,4 @@ tags:
 - [[dot-sawdust()]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

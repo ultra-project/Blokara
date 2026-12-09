@@ -1,8 +1,8 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
 community: "audio.test.js"
-location: "L382"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,8 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()_2]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[dot-updateContext()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

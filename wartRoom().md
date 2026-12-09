@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/citadelle.js"
 type: "code"
-community: "mulberry32"
+community: "citadelle.js"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/citadellejs
 ---
 
 # wartRoom()
@@ -17,10 +17,10 @@ tags:
 - [[citadelle.js]] - `contains` [EXTRACTED]
 - [[clear()]] - `calls` [EXTRACTED]
 - [[fenceAlong()]] - `calls` [EXTRACTED]
-- [[frame()]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[pillarDown()]] - `calls` [EXTRACTED]
 - [[planCitadelle()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/citadellejs

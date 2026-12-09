@@ -1,21 +1,20 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "Vehicle.js"
-location: "L170"
+community: "ElytraFX"
+location: "L82"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Vehiclejs
+  - graphify/EXTRACTED
+  - community/ElytraFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_4]] - `calls` [INFERRED]
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-tick()_32]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[dot-light()]] - `calls` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

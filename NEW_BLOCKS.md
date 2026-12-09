@@ -1,17 +1,17 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "tests/nature.test.js"
 type: "code"
-community: "blocks.js"
-location: "L44"
+community: "getItem"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/getItem
 ---
 
 # NEW_BLOCKS
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[nature.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/getItem

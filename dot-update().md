@@ -1,20 +1,23 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "blockDecor.js"
-location: "L131"
+community: "behaviors.js"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/behaviorsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[dot-dispose()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-monsterNear()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[dot-wake()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[canSleepAt()]] - `calls` [EXTRACTED]
+- [[dayTicks()]] - `calls` [EXTRACTED]
+- [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "mulberry32"
+community: "structures/index.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/structures/indexjs
 ---
 
 # mulberry32()
 
 ## Connections
-- [[dot-constructor()_94]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_71]] - `calls` [EXTRACTED]
 - [[dot-fillChunk()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[asie.js]] - `imports` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[underground.js]] - `imports` [EXTRACTED]
 - [[village.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

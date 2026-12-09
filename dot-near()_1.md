@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L202"
+community: "FugitiveGoal"
+location: "L970"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/FugitiveGoal
 ---
 
 # .near()
 
 ## Connections
-- [[dot-start()_10]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-canContinue()_1]] - `calls` [EXTRACTED]
+- [[dot-canStart()_3]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

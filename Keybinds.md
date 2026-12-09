@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-codesFor()]] - `method` [EXTRACTED]
-- [[dot-constructor()_26]] - `method` [EXTRACTED]
+- [[dot-constructor()_10]] - `method` [EXTRACTED]
 - [[dot-emit()]] - `method` [EXTRACTED]
-- [[dot-get()]] - `method` [EXTRACTED]
+- [[dot-get()_2]] - `method` [EXTRACTED]
 - [[dot-isDefault()]] - `method` [EXTRACTED]
 - [[dot-isDown()]] - `method` [EXTRACTED]
 - [[dot-label()]] - `method` [EXTRACTED]
@@ -23,8 +23,8 @@ tags:
 - [[dot-matches()]] - `method` [EXTRACTED]
 - [[dot-onChange()]] - `method` [EXTRACTED]
 - [[dot-rebuild()]] - `method` [EXTRACTED]
-- [[dot-reset()]] - `method` [EXTRACTED]
-- [[dot-save()_1]] - `method` [EXTRACTED]
+- [[dot-reset()_2]] - `method` [EXTRACTED]
+- [[dot-save()]] - `method` [EXTRACTED]
 - [[dot-set()_1]] - `method` [EXTRACTED]
 - [[Menus.js]] - `imports` [EXTRACTED]
 - [[Options.js]] - `imports` [EXTRACTED]

@@ -1,26 +1,26 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "ItemEntity.js"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/ItemEntityjs
 ---
 
 # buildHeldItem()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-build()_8]] - `calls` [EXTRACTED]
+- [[dot-build()_6]] - `calls` [EXTRACTED]
 - [[dot-buildMeshes()]] - `calls` [EXTRACTED]
 - [[dot-ensureArrow()]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
 - [[dot-refreshItems()]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[dot-startElise()]] - `calls` [EXTRACTED]
-- [[dot-update()_28]] - `calls` [EXTRACTED]
+- [[dot-update()_17]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

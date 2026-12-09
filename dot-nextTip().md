@@ -12,7 +12,7 @@ tags:
 # .nextTip()
 
 ## Connections
-- [[dot-constructor()_82]] - `calls` [EXTRACTED]
+- [[dot-constructor()_77]] - `calls` [EXTRACTED]
 - [[TitleScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Menusjs

@@ -39,11 +39,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_three]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 8 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_attelage.js]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
 - [[illageois.js]] - degree 30, connects to 5 communities

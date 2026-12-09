@@ -9,7 +9,7 @@ members: 9
 
 ## Members
 - [[dot-close()_2]] - code - src/ui/Chat.js
-- [[dot-constructor()_36]] - code - src/ui/Chat.js
+- [[dot-constructor()_26]] - code - src/ui/Chat.js
 - [[dot-isOpen()_1]] - code - src/ui/Chat.js
 - [[dot-onClose()_2]] - code - src/ui/Chat.js
 - [[dot-open()_2]] - code - src/ui/Chat.js

@@ -12,7 +12,7 @@ tags:
 # .dispose()
 
 ## Connections
-- [[dot-update()]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
 - [[BlockDecor]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockDecorjs

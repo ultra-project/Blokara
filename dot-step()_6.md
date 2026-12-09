@@ -1,19 +1,28 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "introWater.js"
-location: "L129"
+community: "StationAnimations"
+location: "L777"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/StationAnimations
 ---
 
 # .step()
 
 ## Connections
-- [[dot-surface()]] - `calls` [EXTRACTED]
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[clamp01()_4]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-stepAnvil()]] - `calls` [EXTRACTED]
+- [[dot-stepCartography()]] - `calls` [EXTRACTED]
+- [[dot-stepFletching()]] - `calls` [EXTRACTED]
+- [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
+- [[dot-stepLoom()]] - `calls` [EXTRACTED]
+- [[dot-stepShatter()]] - `calls` [EXTRACTED]
+- [[dot-stepSmithing()]] - `calls` [EXTRACTED]
+- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
+- [[dot-update()_30]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "withState"
+community: "mobilier.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/mobilierjs
 ---
 
 # face6()
@@ -15,4 +15,4 @@ tags:
 - [[mobilier.js]] - `contains` [EXTRACTED]
 - [[sideOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

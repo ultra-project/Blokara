@@ -12,7 +12,7 @@ tags:
 # .build()
 
 ## Connections
-- [[dot-constructor()_72]] - `calls` [EXTRACTED]
+- [[dot-constructor()_69]] - `calls` [EXTRACTED]
 - [[Ambience]] - `method` [EXTRACTED]
 - [[noiseBuffer()]] - `calls` [EXTRACTED]
 

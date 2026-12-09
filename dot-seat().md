@@ -2,7 +2,7 @@
 source_file: "src/entity/Mob.js"
 type: "code"
 community: "harness.js"
-location: "L362"
+location: "L363"
 tags:
   - graphify/code
   - graphify/EXTRACTED

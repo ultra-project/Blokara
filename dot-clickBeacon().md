@@ -12,7 +12,7 @@ tags:
 # .clickBeacon()
 
 ## Connections
-- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[dot-close()_10]] - `calls` [EXTRACTED]
 - [[dot-onMouseDown()]] - `calls` [EXTRACTED]
 - [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]

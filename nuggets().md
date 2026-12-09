@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[mul()_1]] - `calls` [EXTRACTED]
-- [[nearest()_3]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
+- [[nearest()]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[seeds()]] - `calls` [EXTRACTED]
 

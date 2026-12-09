@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/world/light.js"
 type: "code"
-community: "Vitals"
-location: "L9"
+community: "LightEngine"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_5]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[LightEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/LightEngine

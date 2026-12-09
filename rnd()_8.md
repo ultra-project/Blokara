@@ -1,19 +1,24 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "EnchantTables"
-location: "L33"
+community: "TreeFalls"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/TreeFalls
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
-- [[dot-updateBurst()]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[dot-burst()_2]] - `calls` [EXTRACTED]
+- [[dot-impact()_1]] - `calls` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-onFell()]] - `calls` [EXTRACTED]
+- [[dot-pose()_3]] - `calls` [EXTRACTED]
+- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

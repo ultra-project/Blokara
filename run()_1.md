@@ -1,18 +1,17 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "Vehicle.js"
-location: "L59"
+community: "portal.js"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/portaljs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_32]] - `calls` [INFERRED]
-- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/portaljs

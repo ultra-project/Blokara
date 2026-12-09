@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Achievements"
-location: "L224"
+community: "ai-profondeurs.js"
+location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-save()]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-chase()]] - `calls` [EXTRACTED]
+- [[ExplodeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

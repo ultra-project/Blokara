@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "three"
+community: "EntityManager.js"
 location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/EntityManagerjs
 ---
 
 # weighted()
@@ -19,4 +19,4 @@ tags:
 - [[pickWaterType()]] - `calls` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "Vehicle.js"
-location: "L73"
+community: ".tick"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/tick
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_32]] - `calls` [INFERRED]
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_52]] - `calls` [INFERRED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/tick

@@ -1,17 +1,26 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "Mob.js"
-location: "L82"
+community: "portal.js"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/portaljs
 ---
 
 # .start()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
+- [[dot-install()]] - `calls` [EXTRACTED]
+- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-startElise()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[frameBasis()]] - `calls` [EXTRACTED]
+- [[frameRing()]] - `calls` [EXTRACTED]
+- [[ignitionDistances()]] - `calls` [EXTRACTED]
+- [[planeDistance()]] - `calls` [EXTRACTED]
+- [[portalFlameSound()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

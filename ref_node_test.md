@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "behaviors.js"
+community: "items.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/itemsjs
 ---
 
 # ref_node_test
@@ -81,6 +81,7 @@ tags:
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[weaponAnim.test.js]] - `imports_from` [EXTRACTED]
+- [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/behaviorsjs
+#graphify/concept #graphify/EXTRACTED #community/itemsjs

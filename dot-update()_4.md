@@ -1,22 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "Throwables"
-location: "L160"
+community: "ParticleSystem"
+location: "L2114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-hitsMob()]] - `calls` [EXTRACTED]
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()_1]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
-- [[run()]] - `calls` [INFERRED]
-- [[solidAt()]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -1,20 +1,19 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "getItem"
-location: "L111"
+community: "ai-profondeurs.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
-- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
-- [[tickBrewingStand()]] - `calls` [EXTRACTED]
-- [[tickFurnace()]] - `calls` [EXTRACTED]
+- [[dot-begin()]] - `calls` [EXTRACTED]
+- [[dot-release()]] - `calls` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

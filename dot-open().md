@@ -1,18 +1,21 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L179"
+community: "shellBoxes.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/shellBoxesjs
 ---
 
 # .open()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[isWorkbench()]] - `calls` [EXTRACTED]
+- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
+- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[isBox()]] - `calls` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

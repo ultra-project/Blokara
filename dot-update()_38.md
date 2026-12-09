@@ -1,17 +1,21 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "blockTextures.js"
-location: "L53"
+community: ".tick"
+location: "L170"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - graphify/INFERRED
+  - community/tick
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [INFERRED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-tick()_52]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/INFERRED #community/tick

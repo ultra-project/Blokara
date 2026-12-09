@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "Goal"
-location: "L180"
+community: "AchievementsView.js"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/AchievementsViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "portalOpening.js"
+community: "portal.js"
 location: "L658"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/portaljs
 ---
 
 # .updateElise()
@@ -15,15 +15,15 @@ tags:
 - [[dot-burnGold()]] - `calls` [EXTRACTED]
 - [[dot-eliseCamera()]] - `calls` [EXTRACTED]
 - [[dot-impactElise()]] - `calls` [EXTRACTED]
-- [[dot-once()_1]] - `calls` [EXTRACTED]
+- [[dot-once()]] - `calls` [EXTRACTED]
 - [[dot-sound()]] - `calls` [EXTRACTED]
-- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[animateModel()]] - `calls` [EXTRACTED]
-- [[easeOutBack()_1]] - `calls` [EXTRACTED]
+- [[easeOutBack()_2]] - `calls` [EXTRACTED]
 - [[phase()]] - `calls` [EXTRACTED]
 - [[portalOpenSound()]] - `indirect_call` [INFERRED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
-- [[smooth()_2]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[smooth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

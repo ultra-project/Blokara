@@ -1,21 +1,25 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "mannequin.js"
-location: "L421"
+community: "Weather.js"
+location: "L631"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinjs
+  - community/Weatherjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-applyAtmosphere()]] - `calls` [EXTRACTED]
+- [[dot-heightAt()]] - `calls` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[dot-measureOpen()]] - `calls` [EXTRACTED]
+- [[dot-precipAt()]] - `calls` [EXTRACTED]
+- [[dot-splash()_2]] - `calls` [EXTRACTED]
+- [[dot-updateHeights()]] - `calls` [EXTRACTED]
+- [[dot-updatePrecip()]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

@@ -1,27 +1,27 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "Mob.js"
+community: "ai.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/aijs
 ---
 
 # SwoopGoal
 
 ## Connections
-- [[dot-canContinue()_3]] - `method` [EXTRACTED]
-- [[dot-canStart()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_9]] - `method` [EXTRACTED]
+- [[dot-canContinue()_19]] - `method` [EXTRACTED]
+- [[dot-canStart()_23]] - `method` [EXTRACTED]
+- [[dot-constructor()_66]] - `method` [EXTRACTED]
 - [[dot-ring()]] - `method` [EXTRACTED]
-- [[dot-start()_5]] - `method` [EXTRACTED]
-- [[dot-stop()_5]] - `method` [EXTRACTED]
-- [[dot-tick()_8]] - `method` [EXTRACTED]
+- [[dot-start()_22]] - `method` [EXTRACTED]
+- [[dot-stop()_23]] - `method` [EXTRACTED]
+- [[dot-tick()_33]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/aijs

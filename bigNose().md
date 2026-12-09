@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[conjureur()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[pourfendeur()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 

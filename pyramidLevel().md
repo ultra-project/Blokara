@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "balise.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/balisejs
 ---
 
 # pyramidLevel()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[balise.js]] - `contains` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
-- [[keyOf()]] - `calls` [EXTRACTED]
+- [[keyOf()_1]] - `calls` [EXTRACTED]
 - [[refreshBeacon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/balisejs

@@ -20,6 +20,7 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[PrimedDynamite.js]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
+- [[Weather.js_1]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[abattage.js]] - `imports` [EXTRACTED]
 - [[abattage.test.js]] - `imports` [EXTRACTED]

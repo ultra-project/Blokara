@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "trees.js"
+community: "TerrainGenerator.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treesjs
+  - community/TerrainGeneratorjs
 ---
 
 # table()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[treePlacement.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treesjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "survie.test.js"
-location: "L90"
+community: "Weather.js"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/Weatherjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-remove()]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

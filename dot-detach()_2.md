@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Vehicle.js"
+community: ".tick"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/tick
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_3]] - `calls` [INFERRED]
+- [[dot-clear()_9]] - `calls` [INFERRED]
 - [[Vehicle]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/tick

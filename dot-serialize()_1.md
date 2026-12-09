@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "Vehicle.js"
-location: "L1806"
+community: "Experience"
+location: "L83"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Vehiclejs
+  - graphify/EXTRACTED
+  - community/Experience
 ---
 
 # .serialize()
 
 ## Connections
 - [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[save()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/Experience

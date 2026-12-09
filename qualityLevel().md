@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "Quality.js"
-location: "L163"
+community: "frame"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/frame
 ---
 
 # qualityLevel()
@@ -16,7 +16,7 @@ tags:
 - [[applyRenderDistance()]] - `calls` [EXTRACTED]
 - [[debugLines()]] - `calls` [EXTRACTED]
 - [[levelById()]] - `calls` [EXTRACTED]
-- [[main.js]] - `contains` [EXTRACTED]
+- [[main.js]] - `indirect_call` [INFERRED]
 - [[options_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/frame

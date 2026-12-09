@@ -1,25 +1,24 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L225"
+community: "blockDecor.js"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/blockDecorjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-start()_10]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[geometryFrom()]] - `calls` [EXTRACTED]
-- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[haloMaterial()]] - `calls` [EXTRACTED]
-- [[meshOne()_3]] - `calls` [EXTRACTED]
-- [[splitWorkbench()]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
+- [[frontOf()]] - `calls` [EXTRACTED]
+- [[iconCanvas()]] - `calls` [EXTRACTED]
+- [[paintingCanvas()]] - `calls` [EXTRACTED]
+- [[plane()]] - `calls` [EXTRACTED]
+- [[signCanvas()]] - `calls` [EXTRACTED]
+- [[texture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

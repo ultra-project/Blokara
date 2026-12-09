@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "Fireball"
-location: "L22"
+community: "EnchantTables"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/EnchantTables
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

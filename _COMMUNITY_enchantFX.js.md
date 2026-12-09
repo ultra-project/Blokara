@@ -13,7 +13,7 @@ members: 7
 - [[enchantBurstUI()]] - code - src/ui/enchantFX.js
 - [[enchantFX.js]] - code - src/ui/enchantFX.js
 - [[offerRunes()]] - code - src/ui/enchantFX.js
-- [[rng()_2]] - code - src/ui/enchantFX.js
+- [[rng()_3]] - code - src/ui/enchantFX.js
 - [[runeSheetURL()]] - code - src/ui/enchantFX.js
 
 ## Live Query (requires Dataview plugin)

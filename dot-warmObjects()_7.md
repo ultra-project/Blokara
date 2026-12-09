@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "BeaconBeams"
+community: "beaconBeams.js"
 location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BeaconBeams
+  - community/beaconBeamsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
 - [[dot-setColors()]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BeaconBeams
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

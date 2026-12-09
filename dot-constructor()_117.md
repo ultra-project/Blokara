@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "EnchantTables"
-location: "L318"
+community: "ChunkWriter"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

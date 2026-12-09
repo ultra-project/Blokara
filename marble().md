@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[fbm()]] - `calls` [EXTRACTED]
-- [[mix()_4]] - `calls` [EXTRACTED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockTexturesjs

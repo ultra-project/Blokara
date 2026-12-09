@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "Mob.js"
-location: "L71"
+community: "portal.js"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/portaljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SniffGoal]] - `method` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

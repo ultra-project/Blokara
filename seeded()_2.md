@@ -1,17 +1,17 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "three"
-location: "L32"
+community: "getItem"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/getItem
 ---
 
 # seeded()
 
 ## Connections
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/getItem

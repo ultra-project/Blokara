@@ -1,25 +1,25 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Goal"
+community: "CounselGoal"
 location: "L870"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/CounselGoal
 ---
 
 # CounselGoal
 
 ## Connections
-- [[dot-canStart()_20]] - `method` [EXTRACTED]
-- [[dot-constructor()_57]] - `method` [EXTRACTED]
-- [[dot-start()_20]] - `method` [EXTRACTED]
-- [[dot-stop()_19]] - `method` [EXTRACTED]
-- [[dot-tick()_37]] - `method` [EXTRACTED]
+- [[dot-canStart()_15]] - `method` [EXTRACTED]
+- [[dot-constructor()_41]] - `method` [EXTRACTED]
+- [[dot-start()_14]] - `method` [EXTRACTED]
+- [[dot-stop()_14]] - `method` [EXTRACTED]
+- [[dot-tick()_16]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/CounselGoal

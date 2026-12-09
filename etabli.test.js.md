@@ -1,12 +1,12 @@
 ---
 source_file: "tests/etabli.test.js"
 type: "code"
-community: "behaviors.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/blocksjs
 ---
 
 # etabli.test.js
@@ -16,7 +16,7 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[HIT_AT]] - `imports` [EXTRACTED]
-- [[PAD_1]] - `imports` [EXTRACTED]
+- [[PAD]] - `imports` [EXTRACTED]
 - [[STRIKE_TIME]] - `imports` [EXTRACTED]
 - [[WORKBENCH_ROLE]] - `imports` [EXTRACTED]
 - [[WORKBENCH_VARIANT]] - `imports` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[workbenchPixel()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

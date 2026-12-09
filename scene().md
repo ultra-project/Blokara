@@ -1,18 +1,18 @@
 ---
 source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "portalOpening.js"
+community: "portal.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/portaljs
 ---
 
 # scene()
 
 ## Connections
-- [[fakeWorld()]] - `calls` [EXTRACTED]
+- [[fakeWorld()_1]] - `calls` [EXTRACTED]
 - [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

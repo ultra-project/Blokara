@@ -1,18 +1,17 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "events.js"
-location: "L26"
+community: "getItem"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[attelage.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_6]] - `calls` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

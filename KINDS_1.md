@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "mulberry32"
+community: "citadelle.js"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/citadellejs
 ---
 
 # KINDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[netherindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/citadellejs

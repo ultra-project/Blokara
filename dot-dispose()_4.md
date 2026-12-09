@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "mannequin.js"
-location: "L239"
+community: "Weather.js"
+location: "L816"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinjs
+  - community/Weatherjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

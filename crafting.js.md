@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "getItem"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/craftingjs
 ---
 
 # crafting.js
@@ -20,7 +20,7 @@ tags:
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[RECIPES_1]] - `contains` [EXTRACTED]
 - [[SMELT_SECONDS]] - `contains` [EXTRACTED]
-- [[TIER_LEVEL]] - `contains` [EXTRACTED]
+- [[TIER_LEVEL_1]] - `contains` [EXTRACTED]
 - [[abattage.js]] - `imports_from` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
@@ -50,7 +50,7 @@ tags:
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[isShearable()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[loot]] - `contains` [EXTRACTED]
+- [[loot_1]] - `contains` [EXTRACTED]
 - [[mannequin.test.js]] - `imports_from` [EXTRACTED]
 - [[matches()]] - `contains` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
@@ -106,4 +106,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/craftingjs

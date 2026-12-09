@@ -1,19 +1,22 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "beaconBeams.js"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/beaconBeamsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_48]] - `calls` [EXTRACTED]
-- [[dot-update()_33]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[dot-updateShards()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[litBeacons()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

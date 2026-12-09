@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "survie.test.js"
-location: "L135"
+community: "Weather.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/Weatherjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_2]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
+- [[approach()]] - `calls` [EXTRACTED]
+- [[clamp01()_1]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

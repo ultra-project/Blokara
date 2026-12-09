@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "TreeFalls"
-location: "L163"
+community: "PlayerView"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/PlayerView
 ---
 
 # .constructor()
 
 ## Connections
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[Spring]] - `calls` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
+- [[isRummaged()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/PlayerView

@@ -1,22 +1,22 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Mob.js"
+community: "ai-profondeurs.js"
 location: "L414"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/ai-profondeursjs
 ---
 
 # ChaseGoal
 
 ## Connections
-- [[dot-canStart()]] - `method` [EXTRACTED]
+- [[dot-canStart()_17]] - `method` [EXTRACTED]
 - [[dot-chase()]] - `method` [EXTRACTED]
-- [[dot-constructor()]] - `method` [EXTRACTED]
-- [[dot-start()]] - `method` [EXTRACTED]
-- [[dot-stop()]] - `method` [EXTRACTED]
+- [[dot-constructor()_46]] - `method` [EXTRACTED]
+- [[dot-start()_15]] - `method` [EXTRACTED]
+- [[dot-stop()_16]] - `method` [EXTRACTED]
 - [[ConjureGoal]] - `inherits` [EXTRACTED]
 - [[ExplodeGoal]] - `inherits` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[ai-profondeurs.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ElytraFX

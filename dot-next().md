@@ -17,9 +17,9 @@ tags:
 - [[dot-confetti()]] - `calls` [EXTRACTED]
 - [[dot-dissolve()]] - `calls` [EXTRACTED]
 - [[dot-ensureDom()]] - `calls` [EXTRACTED]
-- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
-- [[escapeHtml()_1]] - `calls` [EXTRACTED]
+- [[escapeHtml()]] - `calls` [EXTRACTED]
 - [[iconURL()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

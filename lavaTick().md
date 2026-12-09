@@ -2,7 +2,7 @@
 source_file: "src/gameplay/fire.js"
 type: "code"
 community: "fire.js"
-location: "L132"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[catchAt()]] - `calls` [EXTRACTED]
-- [[def()_7]] - `calls` [EXTRACTED]
+- [[def()_8]] - `calls` [EXTRACTED]
 - [[fire.js]] - `contains` [EXTRACTED]
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[neighbourCatch()]] - `calls` [EXTRACTED]

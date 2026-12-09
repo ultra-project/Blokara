@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".updateActions"
+community: ".damage"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/damage
 ---
 
 # .selectedStack()
 
 ## Connections
-- [[dot-get()_6]] - `calls` [INFERRED]
+- [[dot-get()]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/damage

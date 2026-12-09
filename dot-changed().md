@@ -1,24 +1,24 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: ".updateActions"
+community: ".damage"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/damage
 ---
 
 # .changed()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [EXTRACTED]
-- [[dot-damage()_1]] - `calls` [INFERRED]
+- [[dot-add()]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [INFERRED]
 - [[dot-removeFrom()]] - `calls` [EXTRACTED]
 - [[dot-restore()]] - `calls` [EXTRACTED]
-- [[dot-set()_5]] - `calls` [EXTRACTED]
+- [[dot-set()]] - `calls` [EXTRACTED]
 - [[dot-takeAll()]] - `calls` [EXTRACTED]
 - [[dot-useDurability()]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/damage

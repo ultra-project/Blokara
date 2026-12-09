@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[lepisme()]] - `calls` [EXTRACTED]
-- [[lum()]] - `calls` [EXTRACTED]
+- [[lum()_1]] - `calls` [EXTRACTED]
 - [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[retintAll()]] - `calls` [EXTRACTED]

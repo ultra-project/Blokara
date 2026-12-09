@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/world/light.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L90"
+community: "blocks.js"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/blocksjs
 ---
 
 # DX
 
 ## Connections
-- [[simulation.js]] - `contains` [EXTRACTED]
+- [[light.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "ai-profondeurs.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

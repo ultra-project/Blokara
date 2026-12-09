@@ -1,24 +1,17 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "icon"
-location: "L110"
+community: "buildGoals"
+location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/icon
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-fit()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-paintOver()]] - `calls` [EXTRACTED]
-- [[dot-placeBook()]] - `calls` [EXTRACTED]
-- [[dot-renderFooter()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[ItemPreview]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
+- [[SulfurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/icon
+#graphify/code #graphify/EXTRACTED #community/buildGoals

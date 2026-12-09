@@ -9,13 +9,13 @@ members: 24
 
 ## Members
 - [[dot-chunkKey()]] - code - src/storage/WorldStorage.js
-- [[dot-constructor()_116]] - code - src/storage/WorldStorage.js
+- [[dot-constructor()_130]] - code - src/storage/WorldStorage.js
 - [[dot-deleteWorld()]] - code - src/storage/WorldStorage.js
 - [[dot-listChunks()]] - code - src/storage/WorldStorage.js
 - [[dot-listWorlds()]] - code - src/storage/WorldStorage.js
 - [[dot-loadChunk()]] - code - src/storage/WorldStorage.js
 - [[dot-loadMeta()]] - code - src/storage/WorldStorage.js
-- [[dot-open()_8]] - code - src/storage/WorldStorage.js
+- [[dot-open()_10]] - code - src/storage/WorldStorage.js
 - [[dot-range()]] - code - src/storage/WorldStorage.js
 - [[dot-save()_4]] - code - src/storage/WorldStorage.js
 - [[DATA_VERSION]] - code - src/world/blocks.js
@@ -41,13 +41,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_blocks.js]]
+- 15 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
 - [[WorldStorage.js]] - degree 20, connects to 3 communities
-- [[decodeChunk()]] - degree 6, connects to 2 communities
 - [[WorldStorage]] - degree 12, connects to 1 community
+- [[decodeChunk()]] - degree 6, connects to 1 community
 - [[rle.js]] - degree 6, connects to 1 community
 - [[rleDecode()]] - degree 5, connects to 1 community

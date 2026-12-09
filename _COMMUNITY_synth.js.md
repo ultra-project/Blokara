@@ -1,11 +1,11 @@
 ---
 type: community
-members: 118
+members: 114
 ---
 
 # synth.js
 
-**Members:** 118 nodes
+**Members:** 114 nodes
 
 ## Members
 - [[ACTIONS]] - code - src/audio/synth.js
@@ -39,7 +39,6 @@ members: 118
 - [[curseSound()]] - code - src/audio/synth.js
 - [[dashSound()]] - code - src/audio/synth.js
 - [[deathSound()]] - code - src/audio/synth.js
-- [[demonGrowlSound()]] - code - src/audio/synth.js
 - [[disenchantSound()]] - code - src/audio/synth.js
 - [[eatSound()]] - code - src/audio/synth.js
 - [[elytraSound()]] - code - src/audio/synth.js
@@ -62,7 +61,6 @@ members: 118
 - [[guetteurRoarSound()]] - code - src/audio/synth.js
 - [[gurgleSound()]] - code - src/audio/synth.js
 - [[harnessSound()]] - code - src/audio/synth.js
-- [[heartbeatSound()]] - code - src/audio/synth.js
 - [[hornSound()]] - code - src/audio/synth.js
 - [[jellySound()]] - code - src/audio/synth.js
 - [[laserChargeSound()]] - code - src/audio/synth.js
@@ -83,8 +81,6 @@ members: 118
 - [[poleGrabSound()]] - code - src/audio/synth.js
 - [[poleLandSound()]] - code - src/audio/synth.js
 - [[poleRubSound()]] - code - src/audio/synth.js
-- [[portalDroneSound()]] - code - src/audio/synth.js
-- [[portalOpenSound()]] - code - src/audio/synth.js
 - [[puffSound()]] - code - src/audio/synth.js
 - [[quillSound()]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
@@ -135,14 +131,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 164 edges to [[_COMMUNITY_rand]]
-- 15 edges to [[_COMMUNITY_audio.test.js]]
-- 14 edges to [[_COMMUNITY_demonRoarSound]]
-- 10 edges to [[_COMMUNITY_portalOpening.js]]
+- 158 edges to [[_COMMUNITY_rand]]
+- 32 edges to [[_COMMUNITY_portalOpening.js]]
+- 12 edges to [[_COMMUNITY_audio.test.js]]
+- 9 edges to [[_COMMUNITY_weatherSounds.js]]
+- 3 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 143, connects to 4 communities
-- [[noise()]] - degree 109, connects to 3 communities
-- [[envAD()]] - degree 98, connects to 3 communities
-- [[sweepOsc()]] - degree 94, connects to 3 communities
+- [[synth.js]] - degree 144, connects to 5 communities
+- [[noise()]] - degree 111, connects to 4 communities
+- [[envAD()]] - degree 100, connects to 4 communities
+- [[sweepOsc()]] - degree 96, connects to 4 communities
 - [[sounds.js]] - degree 117, connects to 2 communities

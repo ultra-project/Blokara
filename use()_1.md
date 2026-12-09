@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mobilier.test.js"
 type: "code"
-community: "isSolid"
+community: "items.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/itemsjs
 ---
 
 # use()
@@ -16,4 +16,4 @@ tags:
 - [[mobilier.test.js]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/itemsjs

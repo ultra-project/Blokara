@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "mannequin.js"
+community: "mannequins.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinjs
+  - community/mannequinsjs
 ---
 
 # mannequins.js
@@ -27,21 +27,21 @@ tags:
 - [[bindMannequins()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[canvasTexture()]] - `contains` [EXTRACTED]
-- [[clamp01()]] - `contains` [EXTRACTED]
-- [[easeOutBack()]] - `contains` [EXTRACTED]
+- [[clamp01()_3]] - `contains` [EXTRACTED]
+- [[easeOutBack()_3]] - `contains` [EXTRACTED]
 - [[easeOutCubic()]] - `contains` [EXTRACTED]
 - [[getItem()]] - `imports` [EXTRACTED]
-- [[hash()]] - `contains` [EXTRACTED]
-- [[isMannequin()_1]] - `contains` [EXTRACTED]
+- [[hash()_7]] - `contains` [EXTRACTED]
+- [[isMannequin()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mannequin.js]] - `imports_from` [EXTRACTED]
-- [[mix()_1]] - `contains` [EXTRACTED]
+- [[mix()_2]] - `contains` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_3]] - `contains` [EXTRACTED]
+- [[rnd()_5]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintArmor()]] - `imports` [EXTRACTED]
 - [[woodCanvas()]] - `contains` [EXTRACTED]
 - [[woodMaterials()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

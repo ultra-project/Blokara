@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: ".tick"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/tick
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/tick

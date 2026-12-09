@@ -1,19 +1,19 @@
 ---
 source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "behaviors.js"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/itemsjs
 ---
 
 # spawn-eggs.test.js
 
 ## Connections
 - [[BLOCK]] - `imports` [EXTRACTED]
-- [[CATEGORIES]] - `imports` [EXTRACTED]
+- [[CATEGORIES_1]] - `imports` [EXTRACTED]
 - [[EGG_COLORS]] - `imports` [EXTRACTED]
 - [[EntityManager]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
@@ -28,8 +28,8 @@ tags:
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsInCategory()]] - `imports` [EXTRACTED]
-- [[makeManager()_3]] - `contains` [EXTRACTED]
-- [[makeWorld()]] - `contains` [EXTRACTED]
+- [[makeManager()_12]] - `contains` [EXTRACTED]
+- [[makeWorld()_19]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[spawnEggs.js]] - `imports_from` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

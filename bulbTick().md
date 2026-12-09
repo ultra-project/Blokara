@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "inputPower"
+community: "voltite.js"
 location: "L411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/inputPower
+  - community/voltitejs
 ---
 
 # bulbTick()
@@ -17,4 +17,4 @@ tags:
 - [[voltite-machines.js]] - `indirect_call` [INFERRED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/inputPower
+#graphify/code #graphify/EXTRACTED #community/voltitejs

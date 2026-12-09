@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-drawBase()]] - `calls` [EXTRACTED]
 - [[dot-fillPreviews()]] - `calls` [EXTRACTED]
-- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[dot-resize()_1]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 - [[screenToWorld()]] - `calls` [EXTRACTED]
 

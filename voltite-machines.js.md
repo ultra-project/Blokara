@@ -12,8 +12,8 @@ tags:
 # voltite-machines.js
 
 ## Connections
-- [[dot-key()]] - `indirect_call` [INFERRED]
-- [[B()_2]] - `contains` [EXTRACTED]
+- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[B()_3]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -74,7 +74,7 @@ tags:
 - [[neighbor()]] - `imports` [EXTRACTED]
 - [[now()]] - `contains` [EXTRACTED]
 - [[onVoltiteFrame()]] - `imports` [EXTRACTED]
-- [[one()_3]] - `imports` [EXTRACTED]
+- [[one()_2]] - `imports` [EXTRACTED]
 - [[openTrapped]] - `contains` [EXTRACTED]
 - [[placeLiquid()]] - `contains` [EXTRACTED]
 - [[posKey()_1]] - `contains` [EXTRACTED]

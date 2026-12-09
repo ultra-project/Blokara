@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/vegetation.js"
+source_file: "tests/nature.test.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L13"
+community: "getItem"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/getItem
 ---
 
 # FLOWERS
 
 ## Connections
-- [[featuresvegetation.js]] - `contains` [EXTRACTED]
+- [[nature.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/getItem

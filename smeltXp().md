@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Experience"
+community: "Player.js"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Playerjs
 ---
 
 # smeltXp()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[xp.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Playerjs

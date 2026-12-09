@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: ".updateActions"
+community: "treeFall.js"
 location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/treeFalljs
 ---
 
 # fortuneDrops()
@@ -20,4 +20,4 @@ tags:
 - [[fellTree()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

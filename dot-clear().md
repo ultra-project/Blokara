@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L434"
+community: "ItemPreview"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/ItemPreview
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-setObject()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

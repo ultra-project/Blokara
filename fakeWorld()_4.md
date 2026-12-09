@@ -1,12 +1,12 @@
 ---
 source_file: "tests/abattage.test.js"
 type: "code"
-community: "abattage.js"
+community: "treeFall.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/abattagejs
+  - community/treeFalljs
 ---
 
 # fakeWorld()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[abattage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/abattagejs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

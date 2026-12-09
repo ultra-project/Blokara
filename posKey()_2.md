@@ -1,20 +1,19 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "fire.js"
-location: "L39"
+community: "Simulation"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/Simulation
 ---
 
 # posKey()
 
 ## Connections
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireAge()]] - `calls` [EXTRACTED]
-- [[putOut()]] - `calls` [EXTRACTED]
-- [[setAge()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/Simulation

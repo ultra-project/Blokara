@@ -1,12 +1,12 @@
 ---
 source_file: "tests/dynamite.test.js"
 type: "code"
-community: "fire.js"
+community: "dynamite.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/dynamitetestjs
 ---
 
 # dynamite.test.js
@@ -32,14 +32,14 @@ tags:
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[ignite()]] - `imports` [EXTRACTED]
 - [[isDynamiteItem()]] - `indirect_call` [INFERRED]
-- [[makeWorld()_13]] - `contains` [EXTRACTED]
+- [[makeWorld()_6]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[seeded()_6]] - `contains` [EXTRACTED]
+- [[seeded()_5]] - `contains` [EXTRACTED]
 - [[setup()_2]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[ticks()_1]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voxelScale()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

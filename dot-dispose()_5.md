@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L1017"
+community: "blockIndex"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/blockIndex
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [INFERRED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

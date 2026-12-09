@@ -1,20 +1,17 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "audio.test.js"
-location: "L45"
+community: "Weather.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Weatherjs
 ---
 
 # .set()
 
 ## Connections
-- [[dot-save()_3]] - `calls` [EXTRACTED]
-- [[dot-setVolume()]] - `calls` [INFERRED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()_2]] - `calls` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

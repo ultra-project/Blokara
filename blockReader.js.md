@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "EntityManager.js"
+community: "Mob.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/Mobjs
 ---
 
 # blockReader.js
@@ -25,7 +25,7 @@ tags:
 - [[FULL]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports_from` [EXTRACTED]
 - [[IS_LAVA]] - `contains` [EXTRACTED]
-- [[IS_WATER]] - `contains` [EXTRACTED]
+- [[IS_WATER_1]] - `contains` [EXTRACTED]
 - [[LAVA]] - `contains` [EXTRACTED]
 - [[LIQUID]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[specials.js]] - `imports_from` [EXTRACTED]
 - [[supports()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

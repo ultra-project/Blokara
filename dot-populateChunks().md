@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager"
+community: ".spawnNether"
 location: "L1481"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/spawnNether
 ---
 
 # .populateChunks()
@@ -20,4 +20,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[chunkRoll()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/spawnNether

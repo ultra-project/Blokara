@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "withState"
+community: "mannequin.test.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/mannequintestjs
 ---
 
 # boxes()
@@ -16,4 +16,4 @@ tags:
 - [[gameplayvegetation.js]] - `indirect_call` [INFERRED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "rampes.js"
+community: ".step"
 location: "L389"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rampesjs
+  - community/step
 ---
 
 # .applyInput()
@@ -15,10 +15,10 @@ tags:
 - [[dot-addExhaustion()]] - `calls` [INFERRED]
 - [[dot-blockUnderFeet()]] - `calls` [EXTRACTED]
 - [[dot-isAction()]] - `calls` [EXTRACTED]
-- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
 - [[dot-updatePole()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[jumpFactor()]] - `calls` [EXTRACTED]
 - [[speedFactor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rampesjs
+#graphify/code #graphify/EXTRACTED #community/step

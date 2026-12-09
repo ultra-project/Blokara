@@ -1,30 +1,29 @@
 ---
 type: community
-members: 31
+members: 30
 ---
 
 # keybinds.js
 
-**Members:** 31 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[dot-active()_4]] - code - src/ui/Tutorial.js
+- [[dot-active()_5]] - code - src/ui/Tutorial.js
 - [[dot-advanceIfDone()]] - code - src/ui/Tutorial.js
-- [[dot-constructor()_103]] - code - src/ui/Tutorial.js
-- [[dot-finish()_4]] - code - src/ui/Tutorial.js
+- [[dot-constructor()_112]] - code - src/ui/Tutorial.js
+- [[dot-finish()_6]] - code - src/ui/Tutorial.js
 - [[dot-read()]] - code - src/ui/Tutorial.js
 - [[dot-render()_7]] - code - src/ui/Tutorial.js
 - [[dot-restart()]] - code - src/ui/Tutorial.js
 - [[dot-skip()]] - code - src/ui/Tutorial.js
 - [[dot-start()_34]] - code - src/ui/Tutorial.js
 - [[dot-step()_7]] - code - src/ui/Tutorial.js
-- [[dot-update()_29]] - code - src/ui/Tutorial.js
+- [[dot-update()_35]] - code - src/ui/Tutorial.js
 - [[dot-write()]] - code - src/ui/Tutorial.js
 - [[ACTIONS_1]] - code - src/input/keybinds.js
 - [[BY_ID]] - code - src/input/keybinds.js
 - [[NAMES]] - code - src/input/keybinds.js
-- [[RESERVED]] - code - src/input/keybinds.js
-- [[STEPS_4]] - code - src/ui/Tutorial.js
+- [[STEPS_3]] - code - src/ui/Tutorial.js
 - [[Tutorial]] - code - src/ui/Tutorial.js
 - [[Tutorial.js]] - code - src/ui/Tutorial.js
 - [[createRoot()]] - code - src/ui/Tutorial.js
@@ -53,8 +52,8 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Options.js]]
 - 2 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_Menus.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
 - [[keybinds.js]] - degree 15, connects to 5 communities

@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "events.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/BLOCK_DEFS
 ---
 
 # objets.js
 
 ## Connections
-- [[dot-key()]] - `indirect_call` [INFERRED]
+- [[dot-key()_1]] - `indirect_call` [INFERRED]
 - [[ARCHEO]] - `contains` [EXTRACTED]
 - [[ARCHEO_ITEMS]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[saveByTalisman()]] - `indirect_call` [INFERRED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

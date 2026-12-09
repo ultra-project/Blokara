@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "getItem"
-location: "L71"
+community: "AchievementsView.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/AchievementsViewjs
 ---
 
 # .count()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

@@ -1,19 +1,19 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "Vitals"
-location: "L13"
+community: "frame"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/frame
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_132]] - `calls` [EXTRACTED]
-- [[dot-respawn()]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-constructor()_125]] - `calls` [EXTRACTED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/frame

@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "ElytraFX"
-location: "L12"
+community: "shellBoxes.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/shellBoxesjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onBoost()]] - `calls` [EXTRACTED]
-- [[dot-onClose()]] - `calls` [EXTRACTED]
-- [[dot-onCrash()]] - `calls` [EXTRACTED]
-- [[dot-onOpen()]] - `calls` [EXTRACTED]
-- [[dot-update()_5]] - `calls` [EXTRACTED]
-- [[elytraFX.js]] - `contains` [EXTRACTED]
+- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[shellBoxes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

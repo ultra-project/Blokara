@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "Quality.js"
+community: "frame"
 location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/frame
 ---
 
 # .setBaseFov()
@@ -15,4 +15,4 @@ tags:
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[options_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/frame

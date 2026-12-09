@@ -1,32 +1,21 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "Player.js"
-location: "L1109"
+community: ".addExhaustion"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/addExhaustion
 ---
 
 # .damage()
 
 ## Connections
-- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-changed()]] - `calls` [INFERRED]
-- [[dot-damage()_2]] - `calls` [INFERRED]
-- [[dot-die()_1]] - `calls` [EXTRACTED]
-- [[dot-get()_6]] - `calls` [INFERRED]
-- [[dot-onHurt()]] - `calls` [EXTRACTED]
-- [[dot-set()_5]] - `calls` [INFERRED]
-- [[dot-updateGliding()]] - `calls` [EXTRACTED]
-- [[dot-useDurability()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
-- [[armorEnchantReduction()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[ignoresWear()]] - `calls` [EXTRACTED]
-- [[maxDurability()]] - `calls` [EXTRACTED]
-- [[reduceDamage()]] - `calls` [EXTRACTED]
-- [[shieldBlocks()]] - `calls` [EXTRACTED]
+- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [INFERRED]
+- [[dot-effectLevel()]] - `calls` [EXTRACTED]
+- [[dot-tick()_18]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/addExhaustion

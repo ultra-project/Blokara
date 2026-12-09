@@ -1,25 +1,22 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "portalOpening.js"
-location: "L46"
+community: "ElytraFX"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/ElytraFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-addRing()]] - `calls` [EXTRACTED]
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-burnFrame()]] - `calls` [EXTRACTED]
-- [[dot-burnGold()]] - `calls` [EXTRACTED]
-- [[dot-geyser()]] - `calls` [EXTRACTED]
-- [[dot-impactElise()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[dot-onBoost()]] - `calls` [EXTRACTED]
+- [[dot-onClose()]] - `calls` [EXTRACTED]
+- [[dot-onCrash()]] - `calls` [EXTRACTED]
+- [[dot-onOpen()]] - `calls` [EXTRACTED]
+- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[elytraFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

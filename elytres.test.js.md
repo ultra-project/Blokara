@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elytres.test.js"
 type: "code"
-community: "behaviors.js"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/itemsjs
 ---
 
 # elytres.test.js
@@ -25,4 +25,4 @@ tags:
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

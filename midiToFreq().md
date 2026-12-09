@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "audio.test.js"
+community: "music.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/musicjs
 ---
 
 # midiToFreq()
@@ -18,4 +18,4 @@ tags:
 - [[pad()]] - `calls` [EXTRACTED]
 - [[piano()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/musicjs

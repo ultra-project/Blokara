@@ -1,8 +1,8 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/player.test.js"
 type: "code"
 community: "getItem"
-location: "L32"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # makePlayer()
 
 ## Connections
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[platform()]] - `calls` [EXTRACTED]
+- [[player.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

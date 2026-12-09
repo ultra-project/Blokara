@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Quality.js"
-location: "L94"
+community: ".tick"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/tick
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-step()_8]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
-- [[run()_12]] - `calls` [INFERRED]
+- [[dot-detonate()]] - `calls` [EXTRACTED]
+- [[dot-tick()_52]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/tick

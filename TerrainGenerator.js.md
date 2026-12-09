@@ -62,7 +62,7 @@ tags:
 - [[placeVegetation()]] - `imports` [EXTRACTED]
 - [[placeWaterfalls()]] - `imports` [EXTRACTED]
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
-- [[smooth()]] - `contains` [EXTRACTED]
+- [[smooth()_5]] - `contains` [EXTRACTED]
 - [[spline()]] - `contains` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[touchesAir()]] - `contains` [EXTRACTED]
@@ -70,6 +70,7 @@ tags:
 - [[triangular()]] - `contains` [EXTRACTED]
 - [[water.js]] - `imports_from` [EXTRACTED]
 - [[water.test.js]] - `imports_from` [EXTRACTED]
+- [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

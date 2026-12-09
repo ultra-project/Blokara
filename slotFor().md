@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "mannequin.js"
+community: "mannequin.test.js"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinjs
+  - community/mannequintestjs
 ---
 
 # slotFor()
@@ -17,4 +17,4 @@ tags:
 - [[mannequin.js]] - `contains` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinjs
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

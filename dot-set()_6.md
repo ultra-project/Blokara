@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Options.js"
-location: "L157"
+community: "AchievementsView.js"
+location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/AchievementsViewjs
 ---
 
 # .set()
 
 ## Connections
-- [[Options]] - `method` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

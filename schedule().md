@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "posKey"
+community: "voltite-machines.js"
 location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/posKey
+  - community/voltite-machinesjs
 ---
 
 # schedule()
@@ -18,4 +18,4 @@ tags:
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[wakeHooks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/posKey
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

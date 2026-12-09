@@ -1,17 +1,17 @@
 ---
 type: community
-members: 48
+members: 47
 ---
 
 # rand
 
-**Members:** 48 nodes
+**Members:** 47 nodes
 
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
 - [[dot-build()_4]] - code - src/audio/ambience.js
-- [[dot-constructor()_72]] - code - src/audio/ambience.js
-- [[dot-update()_16]] - code - src/audio/ambience.js
+- [[dot-constructor()_69]] - code - src/audio/ambience.js
+- [[dot-update()_18]] - code - src/audio/ambience.js
 - [[ALIASES_1]] - code - src/audio/mobVoices.js
 - [[Ambience]] - code - src/audio/ambience.js
 - [[BIG_FIRE]] - code - src/audio/ambience.js
@@ -40,13 +40,12 @@ members: 48
 - [[metamorphSound()]] - code - src/audio/synth.js
 - [[mobVoice()]] - code - src/audio/mobVoices.js
 - [[mobVoices.js]] - code - src/audio/mobVoices.js
-- [[noiseBuffer()]] - code - src/audio/synth.js
 - [[offline.js]] - code - src/audio/offline.js
 - [[pick()_1]] - code - src/audio/synth.js
 - [[pickupSound()]] - code - src/audio/synth.js
 - [[playerVoice()]] - code - src/audio/synth.js
 - [[portalFlameSound()]] - code - src/audio/synth.js
-- [[rand()]] - code - src/audio/synth.js
+- [[rand()_1]] - code - src/audio/synth.js
 - [[rumbleSound()]] - code - src/audio/ambience.js
 - [[shape()]] - code - src/audio/mobVoices.js
 - [[smooth()_3]] - code - src/audio/ambience.js
@@ -65,17 +64,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 164 edges to [[_COMMUNITY_synth.js]]
-- 22 edges to [[_COMMUNITY_audio.test.js]]
-- 3 edges to [[_COMMUNITY_demonRoarSound]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 158 edges to [[_COMMUNITY_synth.js]]
+- 16 edges to [[_COMMUNITY_audio.test.js]]
+- 8 edges to [[_COMMUNITY_portalOpening.js]]
+- 6 edges to [[_COMMUNITY_weatherSounds.js]]
+- 5 edges to [[_COMMUNITY_music.js]]
+- 4 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_portal.js]]
 
 ## Top bridge nodes
-- [[mobVoices.js]] - degree 22, connects to 4 communities
-- [[offline.js]] - degree 45, connects to 3 communities
-- [[ambience.js]] - degree 25, connects to 3 communities
-- [[voiceKeyFor()]] - degree 5, connects to 3 communities
-- [[portalFlameSound()]] - degree 7, connects to 2 communities
+- [[offline.js]] - degree 45, connects to 4 communities
+- [[ambience.js]] - degree 25, connects to 4 communities
+- [[mobVoices.js]] - degree 22, connects to 3 communities
+- [[portalFlameSound()]] - degree 7, connects to 3 communities
+- [[rand()_1]] - degree 84, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # Blokara
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 ## Members
 - [[Architecture]] - document - README.md
@@ -24,6 +24,7 @@ members: 24
 - [[Lancer]] - document - README.md
 - [[Mise à jour Asie]] - document - README.md
 - [[Mécanismes de voltite]] - document - README.md
+- [[Météo]] - document - README.md
 - [[Objets génériques]] - document - README.md
 - [[Petits PC  qualité qui s'adapte]] - document - README.md
 - [[Premiers pas]] - document - README.md
@@ -41,13 +42,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_buildGoals]]
 - 1 edge to [[_COMMUNITY_models.js]]
 - 1 edge to [[_COMMUNITY_rgb]]
 - 1 edge to [[_COMMUNITY_FugitiveGoal]]
 
 ## Top bridge nodes
-- [[Blokara]] - degree 23, connects to 1 community
+- [[Blokara]] - degree 24, connects to 1 community
 - [[Faune réelle]] - degree 3, connects to 1 community
 - [[Dragons]] - degree 2, connects to 1 community
 - [[Faune marine]] - degree 2, connects to 1 community

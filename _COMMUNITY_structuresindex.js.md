@@ -1,15 +1,15 @@
 ---
 type: community
-members: 31
+members: 37
 ---
 
 # structures/index.js
 
-**Members:** 31 nodes
+**Members:** 37 nodes
 
 ## Members
 - [[DEEP_ORE]] - code - src/world/structures/underground.js
-- [[DIRS_3]] - code - src/world/structures/underground.js
+- [[DIRS_2]] - code - src/world/structures/underground.js
 - [[DUNGEON_REGION]] - code - src/world/structures/underground.js
 - [[KINDS_2]] - code - src/world/structures/index.js
 - [[MINE_EXTENT]] - code - src/world/structures/underground.js
@@ -27,13 +27,19 @@ members: 31
 - [[corridor()]] - code - src/world/structures/underground.js
 - [[deepEnough()]] - code - src/world/structures/underground.js
 - [[growGalleries()]] - code - src/world/structures/underground.js
+- [[house()]] - code - src/world/structures/village.js
+- [[int()_1]] - code - src/world/structures/common.js
+- [[mulberry32()]] - code - src/world/noise.js
 - [[nearVillage()]] - code - src/world/structures/quarries.js
 - [[oreAt()]] - code - src/world/structures/underground.js
+- [[planBastion()]] - code - src/world/structures/nether/bastion.js
+- [[planDungeon()]] - code - src/world/structures/underground.js
 - [[planMine()]] - code - src/world/structures/underground.js
 - [[planQuarry()]] - code - src/world/structures/quarries.js
 - [[planShaft()]] - code - src/world/structures/quarries.js
 - [[quarries.js]] - code - src/world/structures/quarries.js
 - [[recorded]] - code - src/world/structures/index.js
+- [[regionSeed()]] - code - src/world/structures/common.js
 - [[room()]] - code - src/world/structures/underground.js
 - [[shaftPiece()]] - code - src/world/structures/quarries.js
 - [[siteOk()]] - code - src/world/structures/quarries.js
@@ -48,21 +54,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_mulberry32]]
-- 14 edges to [[_COMMUNITY_blocks.js]]
-- 9 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 7 edges to [[_COMMUNITY_pyramid.js]]
-- 7 edges to [[_COMMUNITY_asie.js]]
-- 5 edges to [[_COMMUNITY_withState]]
+- 23 edges to [[_COMMUNITY_citadelle.js]]
+- 21 edges to [[_COMMUNITY_blocks.js]]
+- 16 edges to [[_COMMUNITY_pyramid.js]]
+- 11 edges to [[_COMMUNITY_village.js]]
+- 10 edges to [[_COMMUNITY_asie.js]]
+- 10 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 3 edges to [[_COMMUNITY_NetherGenerator.js]]
 - 2 edges to [[_COMMUNITY_ChunkWriter]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_enchanting.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_saplings.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator]]
+- 1 edge to [[_COMMUNITY_trees.js]]
+- 1 edge to [[_COMMUNITY_Weather.js]]
+- 1 edge to [[_COMMUNITY_obtention.test.js]]
 
 ## Top bridge nodes
+- [[mulberry32()]] - degree 31, connects to 11 communities
 - [[structuresindex.js]] - degree 42, connects to 9 communities
-- [[quarries.js]] - degree 28, connects to 6 communities
-- [[underground.js]] - degree 27, connects to 5 communities
-- [[planQuarry()]] - degree 10, connects to 3 communities
-- [[corridor()]] - degree 6, connects to 3 communities
+- [[quarries.js]] - degree 28, connects to 5 communities
+- [[underground.js]] - degree 27, connects to 4 communities
+- [[int()_1]] - degree 24, connects to 4 communities

@@ -22,6 +22,8 @@ tags:
 - [[mobVoices.js]] - `imports` [EXTRACTED]
 - [[rumbleSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
+- [[thunderSound()]] - `calls` [EXTRACTED]
 - [[vocal()]] - `calls` [EXTRACTED]
+- [[weatherSounds.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/rand

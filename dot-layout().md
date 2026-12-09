@@ -12,7 +12,7 @@ tags:
 # .layout()
 
 ## Connections
-- [[dot-open()_10]] - `calls` [EXTRACTED]
+- [[dot-open()_3]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
 - [[barrelFrame()]] - `calls` [EXTRACTED]
 

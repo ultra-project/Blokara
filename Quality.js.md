@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Quality.js"
 type: "code"
-community: "Quality.js"
+community: "frame"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/frame
 ---
 
 # Quality.js
@@ -22,5 +22,6 @@ tags:
 - [[pixelRatioFor()]] - `contains` [EXTRACTED]
 - [[quality.test.js]] - `imports_from` [EXTRACTED]
 - [[renderDistanceFor()]] - `contains` [EXTRACTED]
+- [[weather.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/frame

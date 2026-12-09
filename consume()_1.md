@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L86"
+community: "merveilles.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/merveillesjs
 ---
 
 # consume()
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[creative()]] - `calls` [EXTRACTED]
+- [[merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

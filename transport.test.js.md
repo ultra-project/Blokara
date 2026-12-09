@@ -1,12 +1,12 @@
 ---
 source_file: "tests/transport.test.js"
 type: "code"
-community: "withState"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/itemsjs
 ---
 
 # transport.test.js
@@ -17,7 +17,7 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[CROSSBOW_DAMAGE]] - `imports` [EXTRACTED]
-- [[ESSENCES]] - `contains` [EXTRACTED]
+- [[ESSENCES_2]] - `contains` [EXTRACTED]
 - [[EntityManager]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[Inventory]] - `imports` [EXTRACTED]
@@ -41,14 +41,14 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[layRails()]] - `contains` [EXTRACTED]
-- [[makeManager()_4]] - `contains` [EXTRACTED]
-- [[makeWorld()_3]] - `contains` [EXTRACTED]
+- [[makeManager()_11]] - `contains` [EXTRACTED]
+- [[makeWorld()_20]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[railExits()]] - `imports` [EXTRACTED]
 - [[railShape()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_8]] - `contains` [EXTRACTED]
+- [[run()_12]] - `contains` [EXTRACTED]
 - [[spritePixels()]] - `imports` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
@@ -60,4 +60,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/itemsjs

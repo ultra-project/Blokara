@@ -1,20 +1,20 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "blockTextures.js"
-location: "L91"
+community: "ChunkWriter"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/ChunkWriter
 ---
 
 # .get()
 
 ## Connections
-- [[dot-each()_1]] - `calls` [EXTRACTED]
-- [[dot-shade()]] - `calls` [EXTRACTED]
-- [[Tile]] - `method` [EXTRACTED]
-- [[W()]] - `calls` [EXTRACTED]
+- [[dot-foundation()]] - `calls` [EXTRACTED]
+- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

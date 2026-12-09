@@ -1,20 +1,20 @@
 ---
-source_file: "tests/coffres.test.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "mesher.js"
-location: "L19"
+community: "workbenchAnimations.js"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/workbenchAnimationsjs
 ---
 
 # meshOne()
 
 ## Connections
+- [[dot-build()_6]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
-- [[coffres.test.js]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
-- [[setChestOpenMeshing()]] - `calls` [EXTRACTED]
+- [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

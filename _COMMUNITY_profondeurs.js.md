@@ -1,18 +1,13 @@
 ---
 type: community
-members: 43
+members: 35
 ---
 
 # profondeurs.js
 
-**Members:** 43 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[dot-canContinue()_27]] - code - src/entity/ai.js
-- [[dot-canStart()_31]] - code - src/entity/ai.js
-- [[dot-constructor()_78]] - code - src/entity/ai.js
-- [[dot-start()_28]] - code - src/entity/ai.js
-- [[dot-stop()_29]] - code - src/entity/ai.js
 - [[ANGER_ATTACK]] - code - src/gameplay/profondeurs.js
 - [[ANGER_MAX]] - code - src/gameplay/profondeurs.js
 - [[BULLET_SPEED]] - code - src/gameplay/profondeurs.js
@@ -25,11 +20,9 @@ members: 43
 - [[MOVE_CHANCE]] - code - src/entity/specials.js
 - [[SEEDS]] - code - src/entity/specials.js
 - [[STUMP_RANGE]] - code - src/gameplay/profondeurs.js
-- [[SeekShadeGoal]] - code - src/entity/ai.js
 - [[VIBRATION_RANGE]] - code - src/gameplay/profondeurs.js
 - [[WIND_RADIUS]] - code - src/gameplay/profondeurs.js
 - [[WIND_SPEED]] - code - src/gameplay/profondeurs.js
-- [[canSpawnNetherAt()]] - code - src/entity/spawning.js
 - [[canStandAt()]] - code - src/entity/spawning.js
 - [[crumble()]] - code - src/gameplay/profondeurs.js
 - [[findGround()]] - code - src/entity/ai.js
@@ -47,7 +40,6 @@ members: 43
 - [[tickProfondeurs()]] - code - src/gameplay/profondeurs.js
 - [[tickShots()]] - code - src/gameplay/profondeurs.js
 - [[tickStumps()]] - code - src/gameplay/profondeurs.js
-- [[tickSulfur()]] - code - src/gameplay/merveilles.js
 - [[tickVibrations()]] - code - src/gameplay/profondeurs.js
 - [[vibrate()]] - code - src/gameplay/profondeurs.js
 - [[windBurst()]] - code - src/gameplay/profondeurs.js
@@ -60,29 +52,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_EntityManager.js]]
-- 12 edges to [[_COMMUNITY_three]]
-- 8 edges to [[_COMMUNITY_EntityManager]]
-- 7 edges to [[_COMMUNITY_Mob.js]]
-- 6 edges to [[_COMMUNITY_events.js]]
-- 6 edges to [[_COMMUNITY_merveilles.js]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_Goal]]
-- 2 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 11 edges to [[_COMMUNITY_getItem]]
+- 11 edges to [[_COMMUNITY_EntityManager.js]]
+- 7 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 5 edges to [[_COMMUNITY_merveilles.js]]
+- 5 edges to [[_COMMUNITY_dot-spawnNether]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_ai.js]]
+- 3 edges to [[_COMMUNITY_EntityManager]]
+- 3 edges to [[_COMMUNITY_Mob.js]]
 - 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_Goal]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
+- 2 edges to [[_COMMUNITY_attelage.js]]
+- 1 edge to [[_COMMUNITY_AvoidPlayerGoal]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
 - 1 edge to [[_COMMUNITY_GoHomeGoal]]
 - 1 edge to [[_COMMUNITY_FollowOwnerGoal]]
 - 1 edge to [[_COMMUNITY_FollowPartnerGoal]]
-- 1 edge to [[_COMMUNITY_Vehicle.js]]
-- 1 edge to [[_COMMUNITY_FugitiveGoal]]
 - 1 edge to [[_COMMUNITY_ai-merveilles.js]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_dot-tick]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[findGround()]] - degree 25, connects to 11 communities
+- [[findGround()]] - degree 25, connects to 12 communities
 - [[profondeurs.js]] - degree 42, connects to 8 communities
-- [[specials.js]] - degree 24, connects to 6 communities
-- [[canStandAt()]] - degree 15, connects to 4 communities
-- [[SeekShadeGoal]] - degree 9, connects to 2 communities
+- [[specials.js]] - degree 24, connects to 7 communities
+- [[canStandAt()]] - degree 15, connects to 5 communities
+- [[specialTick()]] - degree 5, connects to 2 communities

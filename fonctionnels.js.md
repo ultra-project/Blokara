@@ -1,23 +1,23 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/craftingjs
 ---
 
 # fonctionnels.js
 
 ## Connections
-- [[dot-key()]] - `indirect_call` [INFERRED]
+- [[dot-key()_1]] - `indirect_call` [INFERRED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[BOOKSHELF_SLOTS]] - `contains` [EXTRACTED]
 - [[CAMPFIRE_COOK_TICKS]] - `contains` [EXTRACTED]
 - [[COMPARATOR_READERS]] - `imports` [EXTRACTED]
-- [[OPPOSITE]] - `imports` [EXTRACTED]
+- [[OPPOSITE_1]] - `imports` [EXTRACTED]
 - [[SOFT_2]] - `contains` [EXTRACTED]
 - [[addToCampfire()]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[campfireResult()]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
 - [[cauldronUse()]] - `contains` [EXTRACTED]
-- [[consume()_1]] - `contains` [EXTRACTED]
+- [[consume()_2]] - `contains` [EXTRACTED]
 - [[containerAt()]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
@@ -64,4 +64,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

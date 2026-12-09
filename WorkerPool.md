@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-averageGenMs()]] - `method` [EXTRACTED]
 - [[dot-averageLightMs()]] - `method` [EXTRACTED]
-- [[dot-busy()]] - `method` [EXTRACTED]
-- [[dot-constructor()_109]] - `calls` [EXTRACTED]
-- [[dot-constructor()_37]] - `method` [EXTRACTED]
+- [[dot-busy()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_62]] - `calls` [EXTRACTED]
+- [[dot-constructor()_27]] - `method` [EXTRACTED]
 - [[dot-onResult()]] - `method` [EXTRACTED]
 - [[dot-pump()]] - `method` [EXTRACTED]
 - [[dot-run()]] - `method` [EXTRACTED]

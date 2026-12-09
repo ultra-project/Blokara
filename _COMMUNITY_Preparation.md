@@ -8,10 +8,10 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-add()_1]] - code - src/render/preparation.js
-- [[dot-constructor()_43]] - code - src/render/preparation.js
+- [[dot-add()_2]] - code - src/render/preparation.js
+- [[dot-constructor()_40]] - code - src/render/preparation.js
 - [[dot-finished()]] - code - src/render/preparation.js
-- [[dot-progress()]] - code - src/render/preparation.js
+- [[dot-progress()_1]] - code - src/render/preparation.js
 - [[dot-pump()_1]] - code - src/render/preparation.js
 - [[Preparation]] - code - src/render/preparation.js
 - [[preparation.js]] - code - src/render/preparation.js
@@ -24,7 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_frame]]
 
 ## Top bridge nodes
 - [[Preparation]] - degree 7, connects to 1 community

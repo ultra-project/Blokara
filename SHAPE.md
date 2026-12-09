@@ -12,6 +12,7 @@ tags:
 # SHAPE
 
 ## Connections
+- [[Weather.js_1]] - `imports` [EXTRACTED]
 - [[beaconBeams.js]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[elytraFX.js]] - `imports` [EXTRACTED]

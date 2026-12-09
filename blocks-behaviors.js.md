@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "withState"
+community: "blocks-behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocks-behaviorsjs
 ---
 
 # blocks-behaviors.js
 
 ## Connections
-- [[dot-key()]] - `indirect_call` [INFERRED]
+- [[dot-key()_1]] - `indirect_call` [INFERRED]
 - [[B()_1]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
@@ -23,10 +23,10 @@ tags:
 - [[DIR_NAMES]] - `imports` [EXTRACTED]
 - [[FULL]] - `imports` [EXTRACTED]
 - [[HANGING]] - `contains` [EXTRACTED]
-- [[NEIGHBORS]] - `contains` [EXTRACTED]
+- [[NEIGHBORS_2]] - `contains` [EXTRACTED]
 - [[NETHER_SOIL]] - `contains` [EXTRACTED]
-- [[NONE]] - `contains` [EXTRACTED]
-- [[OPPOSITE]] - `imports` [EXTRACTED]
+- [[NONE_1]] - `contains` [EXTRACTED]
+- [[OPPOSITE_1]] - `imports` [EXTRACTED]
 - [[SAND]] - `contains` [EXTRACTED]
 - [[SOIL]] - `contains` [EXTRACTED]
 - [[SOUL]] - `contains` [EXTRACTED]
@@ -36,16 +36,16 @@ tags:
 - [[blocks.test.js]] - `imports_from` [EXTRACTED]
 - [[blocs.js]] - `imports_from` [EXTRACTED]
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
-- [[boxesOf()]] - `contains` [EXTRACTED]
+- [[boxesOf()_1]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `contains` [EXTRACTED]
 - [[chestBox()]] - `indirect_call` [INFERRED]
 - [[chestPartner()]] - `imports` [EXTRACTED]
 - [[connectedState()]] - `contains` [EXTRACTED]
 - [[connectionMask()]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
-- [[currentPlayer()]] - `contains` [EXTRACTED]
+- [[currentPlayer()_1]] - `contains` [EXTRACTED]
 - [[currentWorld()]] - `contains` [EXTRACTED]
-- [[def()_2]] - `contains` [EXTRACTED]
+- [[def()_3]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[faceName()]] - `contains` [EXTRACTED]
@@ -67,7 +67,7 @@ tags:
 - [[nether-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[nether.test.js]] - `imports_from` [EXTRACTED]
 - [[onBroken()]] - `indirect_call` [INFERRED]
-- [[one()]] - `contains` [EXTRACTED]
+- [[one()_1]] - `contains` [EXTRACTED]
 - [[partnerOf()]] - `contains` [EXTRACTED]
 - [[placeDirect()]] - `contains` [EXTRACTED]
 - [[placed()]] - `contains` [EXTRACTED]
@@ -97,4 +97,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

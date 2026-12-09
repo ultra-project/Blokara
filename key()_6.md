@@ -1,18 +1,20 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blocks.js"
-location: "L23"
+community: "BlockAnimations"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BlockAnimations
 ---
 
 # key()
 
 ## Connections
-- [[at()_3]] - `calls` [EXTRACTED]
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-onFall()]] - `calls` [EXTRACTED]
+- [[dot-onSettle()]] - `calls` [EXTRACTED]
+- [[blockAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "blockTextures.js"
-location: "L31"
+community: "spritePixels"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/spritePixels
 ---
 
 # rng()
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[texTile()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[spritePixels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

@@ -1,21 +1,17 @@
 ---
-source_file: "src/world/structures/nether/citadelle.js"
+source_file: "tests/portal.test.js"
 type: "code"
-community: "mulberry32"
-location: "L29"
+community: "portal.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/portaljs
 ---
 
 # frame()
 
 ## Connections
-- [[balcony()]] - `calls` [EXTRACTED]
-- [[boxOf()]] - `calls` [EXTRACTED]
-- [[bridge()]] - `calls` [EXTRACTED]
-- [[citadelle.js]] - `contains` [EXTRACTED]
-- [[wartRoom()]] - `calls` [EXTRACTED]
+- [[portal.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/portaljs

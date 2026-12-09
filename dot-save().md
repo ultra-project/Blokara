@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "Achievements"
-location: "L243"
+community: "Keybinds"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/Keybinds
 ---
 
 # .save()
 
 ## Connections
-- [[dot-tick()_20]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[dot-set()_1]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/Keybinds

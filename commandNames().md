@@ -2,7 +2,7 @@
 source_file: "src/gameplay/commands.js"
 type: "code"
 community: "commands.js"
-location: "L188"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED

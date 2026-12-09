@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nether.test.js"
+source_file: "tests/coffres.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L167"
+community: "blocks.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/blocksjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[nether.test.js]] - `contains` [EXTRACTED]
+- [[coffres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

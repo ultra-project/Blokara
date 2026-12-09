@@ -9,18 +9,18 @@ members: 40
 
 ## Members
 - [[dot-applySize()]] - code - src/ui/Minimap.js
-- [[dot-close()_4]] - code - src/ui/WorldMap.js
-- [[dot-constructor()_79]] - code - src/ui/Minimap.js
-- [[dot-constructor()_80]] - code - src/ui/WorldMap.js
+- [[dot-close()_5]] - code - src/ui/WorldMap.js
+- [[dot-constructor()_78]] - code - src/ui/Minimap.js
+- [[dot-constructor()_79]] - code - src/ui/WorldMap.js
 - [[dot-drawBase()]] - code - src/ui/WorldMap.js
 - [[dot-fillPreviews()]] - code - src/ui/WorldMap.js
-- [[dot-isOpen()_3]] - code - src/ui/WorldMap.js
+- [[dot-isOpen()_4]] - code - src/ui/WorldMap.js
 - [[dot-local()]] - code - src/ui/WorldMap.js
 - [[dot-open()_4]] - code - src/ui/WorldMap.js
 - [[dot-prune()]] - code - src/ui/Minimap.js
 - [[dot-prunePreviews()]] - code - src/ui/WorldMap.js
 - [[dot-recenter()]] - code - src/ui/WorldMap.js
-- [[dot-resize()]] - code - src/ui/WorldMap.js
+- [[dot-resize()_1]] - code - src/ui/WorldMap.js
 - [[dot-setEnabled()]] - code - src/ui/Minimap.js
 - [[dot-startYFor()]] - code - src/ui/Minimap.js
 - [[dot-tile()]] - code - src/ui/Minimap.js
@@ -57,19 +57,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_blocks.js]]
+- 18 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_icon]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_Menus.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_items.js]]
 - 1 edge to [[_COMMUNITY_TerrainGenerator]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_Menus.js]]
+- 1 edge to [[_COMMUNITY_Weather.js]]
 
 ## Top bridge nodes
 - [[minimap.test.js]] - degree 21, connects to 5 communities
-- [[WorldMap.js]] - degree 15, connects to 4 communities
+- [[mapPreview.js]] - degree 16, connects to 4 communities
 - [[Minimap.js]] - degree 18, connects to 3 communities
-- [[mapPreview.js]] - degree 16, connects to 2 communities
+- [[WorldMap.js]] - degree 15, connects to 3 communities
 - [[WorldMap]] - degree 13, connects to 1 community

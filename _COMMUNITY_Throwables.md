@@ -9,7 +9,7 @@ members: 13
 
 ## Members
 - [[dot-affectMob()]] - code - src/gameplay/throwables.js
-- [[dot-constructor()_29]] - code - src/gameplay/throwables.js
+- [[dot-constructor()_14]] - code - src/gameplay/throwables.js
 - [[dot-dispose()_2]] - code - src/gameplay/throwables.js
 - [[dot-hitsMob()]] - code - src/gameplay/throwables.js
 - [[dot-launchRocket()]] - code - src/gameplay/throwables.js
@@ -17,7 +17,7 @@ members: 13
 - [[dot-removeMesh()]] - code - src/gameplay/throwables.js
 - [[dot-splash()_1]] - code - src/gameplay/throwables.js
 - [[dot-throwPotion()]] - code - src/gameplay/throwables.js
-- [[dot-update()_4]] - code - src/gameplay/throwables.js
+- [[dot-update()_6]] - code - src/gameplay/throwables.js
 - [[Throwables]] - code - src/gameplay/throwables.js
 - [[run()]] - code - tests/throwables.test.js
 - [[solidAt()]] - code - src/gameplay/throwables.js
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_events.js]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_getItem]]
 

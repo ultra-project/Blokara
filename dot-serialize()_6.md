@@ -1,18 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Experience"
-location: "L83"
+community: "Mob"
+location: "L1148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Mob
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_7]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Mob

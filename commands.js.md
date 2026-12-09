@@ -26,6 +26,7 @@ tags:
 - [[MASC]] - `contains` [EXTRACTED]
 - [[MODES]] - `contains` [EXTRACTED]
 - [[TIMES]] - `contains` [EXTRACTED]
+- [[WEATHER_ALIASES]] - `contains` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[carrieres.test.js]] - `imports_from` [EXTRACTED]
 - [[categories.js]] - `imports_from` [EXTRACTED]
@@ -40,5 +41,6 @@ tags:
 - [[normalize()]] - `imports` [EXTRACTED]
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[runCommand()]] - `contains` [EXTRACTED]
+- [[weather.test.js]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/commandsjs
