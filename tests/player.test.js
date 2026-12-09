@@ -165,3 +165,17 @@ test('modèle du joueur : gestes d\'arme (taille, coup de hache, estoc, arc, arb
   assert.ok(armX({ drink: 1 }) < rest - 1, 'boire : la fiole à la bouche');
   disposeModel(m);
 });
+
+test('armure dessinée sur le modèle du joueur : pièces ajoutées, retirées, inchangées sans modification', async () => {
+  const { buildModel } = await import('../src/entity/models.js');
+  const { applyArmor } = await import('../src/player/armorModel.js');
+  const m = buildModel('joueur');
+  assert.equal(applyArmor(m, [null, null, null, null]), true);
+  assert.equal(m.armorMeshes.length, 0);
+  applyArmor(m, [{ id: 'casque_fer', count: 1 }, { id: 'plastron_diamant', count: 1 }, null, { id: 'bottes_cuir', count: 1 }]);
+  assert.equal(m.armorMaterials.length, 3);
+  assert.ok(m.armorMeshes.length >= 10);
+  assert.equal(applyArmor(m, [{ id: 'casque_fer', count: 1 }, { id: 'plastron_diamant', count: 1 }, null, { id: 'bottes_cuir', count: 1 }]), false);
+  applyArmor(m, [null, null, null, null]);
+  assert.equal(m.armorMeshes.length, 0);
+});

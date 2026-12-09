@@ -158,14 +158,15 @@ export class InventoryScreen {
     };
     const slots = ARMOR_SLOTS.map((name, i) => slot(this.armorRef(i), 'armor-slot',
       `<svg class="keep ghost" viewBox="0 0 24 24" width="22" height="22" fill="#a9b4d6">${ARMOR_ICONS[name]}</svg>`)).join('');
-    return `<div class="box avatar" aria-label="Aperçu du personnage">
+    // Le canevas 3D (ui/AvatarPreview.js) remplace cette silhouette dès qu'il est prêt.
+    return `<div class="box avatar" aria-label="Aperçu du personnage"><div class="avatar-figure">
         <div class="head" style="${head ? `box-shadow: inset 0 12px 0 ${head}` : ''}"></div>
         <div class="torso"><div class="arm" style="${chest ? `box-shadow: inset 0 16px 0 ${chest}` : ''}"></div>
           <div class="chest" style="${chest ? `background:${chest}` : ''}"></div>
           <div class="arm" style="${chest ? `box-shadow: inset 0 16px 0 ${chest}` : ''}"></div></div>
         <div class="legs"><div style="${legs ? `background:${legs}` : ''}${feet ? `;box-shadow: inset 0 -10px 0 ${feet}` : ''}"></div>
           <div style="${legs ? `background:${legs}` : ''}${feet ? `;box-shadow: inset 0 -10px 0 ${feet}` : ''}"></div></div>
-      </div><div class="armor-col">${slots}</div>`;
+      </div></div><div class="armor-col">${slots}</div>`;
   }
 
   arrayRef(group, arr, i, accepts = () => true) {
@@ -487,6 +488,8 @@ export class InventoryScreen {
 
   /** Appelé chaque image : rafraîchit le fourneau (cuisson en cours). */
   update() {
+    // Aperçu 3D du personnage (inventaire de Survie et onglet Inventaire du Créatif).
+    if (this.avatar && (this.kind === 'inventaire' || this.kind === 'creatif')) this.avatar.update(this.root);
     if (this.kind === 'enchantement') { this.renderEnchant(); return; }
     if (this.kind === 'alambic') {
       this.renderBrewing();
