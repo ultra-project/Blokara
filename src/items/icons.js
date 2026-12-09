@@ -2,7 +2,7 @@
 // Blocs : petit cube isométrique, boîtes isométriques (escaliers, dalles…) ou sprite plat (plantes, portes…). Objets : silhouettes pixel-art 16×16 colorées selon le matériau.
 import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
-import { modelBoxes, CONN, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
+import { modelBoxes, CONN, POLE, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
 import { MASKS_OBJETS } from './iconMasks.js';
 import { drawFlowerSprite, drawSunflowerHead, drawBlackRose } from './flowerSprites.js';
 
@@ -1561,6 +1561,8 @@ function iconBoxes(def) {
       const s = (b, dx) => [(b[0] + dx) / 2, b[1], b[2], (b[3] + dx) / 2, b[4], b[5], b[6]];
       return [...foot.map((b) => s(b, 0)), ...head.map((b) => s(b, 1))].map((b) => [b[0], b[1] * 0.9, b[2], b[3], b[4] * 0.9 + 0.05, b[5], b[6]]);
     }
+    // Rampe de fer : un simple tronçon de tube (la platine n'apparaît que posée sur un bloc).
+    case 'pole': return modelBoxes(def, POLE.up | POLE.down);
     default: return modelBoxes(def);
   }
 }

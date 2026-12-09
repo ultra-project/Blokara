@@ -12,7 +12,8 @@ const { findRecipe } = await import('../src/gameplay/crafting.js');
 const { getItem } = await import('../src/items/items.js');
 const { itemCategory } = await import('../src/items/categories.js');
 const { modelBoxes, POLE, poleMask } = await import('../src/world/mesher.js');
-const { collisionBoxes, selectionBoxes } = await import('../src/world/behaviors.js');
+const { collisionBoxes, selectionBoxes, placementFor } = await import('../src/world/behaviors.js');
+const { canSurvive, settleAround } = await import('../src/gameplay/blocks-behaviors.js');
 const { poleGrip, slideVelocity, POLE_MAX_SPEED, POLE_BRAKE_SPEED } = await import('../src/gameplay/rampes.js');
 const { events } = await import('../src/events.js');
 const fr = (await import('../src/lang/fr.json', { with: { type: 'json' } })).default;
@@ -61,13 +62,14 @@ test('rampe de fer : on la traverse, on la vise, modèle selon les voisins', () 
   assert.equal(collisionBoxes(RAMPE).length, 0);
   assert.ok(selectionBoxes(RAMPE).length > 0);
   const def = BLOCK_DEFS[RAMPE];
-  const alone = modelBoxes(def, 0).map((b) => b[6]);
+  const alone = modelBoxes(def, POLE.floor).map((b) => b[6]);
   assert.ok(alone.includes('plate') && alone.includes('cap') && alone.includes('shaft'));
+  assert.ok(!modelBoxes(def, POLE.up | POLE.down).some((b) => b[6] === 'plate'), 'pas de platine au milieu');
   const middle = modelBoxes(def, POLE.up | POLE.down).map((b) => b[6]);
   assert.deepEqual(middle.sort(), ['collar', 'shaft']);
   const w = makeWorld(column(3));
   const mask = (y) => poleMask((dx, dy, dz) => w.getBlock(dx, y + dy, dz));
-  assert.equal(mask(1), POLE.up);
+  assert.equal(mask(1), POLE.up | POLE.floor, 'posée sur la pierre : la platine');
   assert.equal(mask(2), POLE.up | POLE.down);
   assert.equal(mask(3), POLE.down);
 });
@@ -128,4 +130,21 @@ test('joueur : le corps enlace la barre (derrière elle selon le regard)', () =>
   for (let i = 0; i < 8; i++) p.step(0.05);
   assert.ok(Math.abs(p.position.x - 0.6) < 0.05, `${p.position.x}`);
   assert.ok(p.position.z > 0.85 && p.position.z < 1.0, `${p.position.z}`);
+});
+
+test('rampe de fer : posée sur un bloc ou une rampe ; casser le bas fait tomber la colonne (comme le bambou)', () => {
+  const set = new Map();
+  const world = {
+    getBlock: (x, y, z) => set.get(`${x},${y},${z}`) ?? (y <= 0 ? PIERRE : AIR),
+    setBlock(x, y, z, n) { set.set(`${x},${y},${z}`, n); return true; },
+    isChunkReadyAt: () => true,
+  };
+  assert.ok(canSurvive(world, RAMPE, 0, 1, 0), 'sur la pierre');
+  assert.ok(!canSurvive(world, RAMPE, 0, 5, 0), 'pas dans le vide');
+  for (let y = 1; y <= 6; y++) world.setBlock(0, y, 0, RAMPE);
+  assert.ok(canSurvive(world, RAMPE, 0, 6, 0), 'sur une autre rampe');
+  world.setBlock(0, 2, 0, AIR);
+  settleAround(world, 0, 2, 0, RAMPE, false);
+  assert.equal(world.getBlock(0, 1, 0), RAMPE, 'le pied reste');
+  for (let y = 3; y <= 6; y++) assert.equal(world.getBlock(0, y, 0), AIR, `rampe ${y} tombée`);
 });
