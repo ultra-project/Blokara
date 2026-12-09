@@ -5057,6 +5057,51 @@
     "color": "#e2d2a8",
     "spots": "#c06a2e"
    }
+  },
+  {
+   "key": "perle_evasion",
+   "kind": "gadget",
+   "stack": 16,
+   "icon": {
+    "shape": "perle_evasion",
+    "color": "#1f6f6a",
+    "spots": "#9ff2e0"
+   }
+  },
+  {
+   "key": "oeil_themis",
+   "kind": "gadget",
+   "stack": 64,
+   "icon": {
+    "shape": "oeil_themis",
+    "color": "#1f6f6a",
+    "spots": "#e8c040"
+   }
+  },
+  {
+   "key": "fruit_lyrette",
+   "kind": "food",
+   "stack": 64,
+   "food": {
+    "hunger": 4,
+    "saturation": 2.4,
+    "alwaysEdible": true
+   },
+   "icon": {
+    "shape": "fruit_lyrette",
+    "color": "#8a5a96",
+    "spots": "#e2c8ec"
+   }
+  },
+  {
+   "key": "fruit_lyrette_eclate",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "fruit_lyrette_eclate",
+    "color": "#b98ac6",
+    "spots": "#f2e2f6"
+   }
   }
  ]
 }

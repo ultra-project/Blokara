@@ -1807,5 +1807,12 @@
  "block.coffre_fort": "Strongbox",
  "item.cle_epreuves": "Trial Key",
  "item.cle_epreuves_funeste": "Dire Trial Key",
- "item.carte_epreuves": "Trial Hall Map"
+ "item.carte_epreuves": "Trial Hall Map",
+ "block.plante_lyrette": "Lyrette Stem",
+ "block.fleur_lyrette": "Lyrette Flower",
+ "block.cristal_elise": "Élise Crystal",
+ "item.perle_evasion": "Escape Pearl",
+ "item.oeil_themis": "Eye of Themis",
+ "item.fruit_lyrette": "Lyrette Fruit",
+ "item.fruit_lyrette_eclate": "Popped Lyrette Fruit"
 }

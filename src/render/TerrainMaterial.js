@@ -1270,6 +1270,55 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             return c;
           }
 
+          if (kind == 22.0) {
+            // Lyrette : tige charnue violet grisé à fibres verticales et lenticelles pâles ; coupe en anneaux ;
+            // fleur en coupe de pétales nacrés veinés, calice sombre ; bouton crème ; fleur fanée brune.
+            float n = valueNoise(p * 0.5 + cell * 3.1 + role);
+            vec2 q = mod(p, 16.0);
+            if (role == 0.0) {
+              vec3 bark = vec3(0.42, 0.3, 0.45) * (0.8 + 0.35 * n) * mix(0.9, 1.1, hash21(vec2(floor(x), cell.x + cell.y)));
+              if (hash21(p + cell * 7.3) > 0.94) bark = vec3(0.78, 0.68, 0.82);
+              if (mod(x + floor(y / 5.0), 3.0) == 0.0) bark *= 0.86;
+              return bark;
+            }
+            if (role == 1.0) {
+              float d = length(q + 0.5 - 8.0);
+              if (d < 1.6) return vec3(0.86, 0.76, 0.84);
+              if (d < 2.6) return vec3(0.66, 0.52, 0.66) * (0.9 + 0.2 * n);
+              if (d < 3.4) return vec3(0.52, 0.4, 0.55);
+              return vec3(0.4, 0.28, 0.43) * (0.85 + 0.3 * n);
+            }
+            bool dead = role >= 4.0;
+            if (role == 2.0 || role == 4.0) {
+              if (top) {
+                float a = atan(q.y + 0.5 - 8.0, q.x + 0.5 - 8.0);
+                float seg = abs(sin(a * 3.0));
+                vec3 c = dead ? vec3(0.4, 0.3, 0.27) : mix(vec3(0.62, 0.45, 0.7), vec3(0.93, 0.84, 0.96), seg);
+                return c * (0.9 + 0.2 * n);
+              }
+              if (y < 3.0) return (dead ? vec3(0.26, 0.19, 0.17) : vec3(0.36, 0.26, 0.4)) * (0.85 + 0.3 * n);
+              float k = mod(x, 4.0);
+              vec3 c = dead ? vec3(0.42, 0.31, 0.27) : mix(vec3(0.62, 0.44, 0.7), vec3(0.95, 0.88, 0.97), (y - 3.0) / 9.0);
+              if (k == 0.0) c *= 0.7;                               // jointure de deux pétales
+              else if (k == 2.0 && mod(y, 3.0) != 0.0) c *= 0.9;    // nervure
+              if (dead && hash21(p + cell) > 0.8) c *= 0.7;         // craquelures
+              return c * (0.92 + 0.16 * n);
+            }
+            vec3 bud = dead ? vec3(0.3, 0.22, 0.2) : vec3(0.95, 0.86, 0.94);
+            if (top && length(q + 0.5 - 8.0) < 1.5) bud = dead ? vec3(0.18, 0.12, 0.1) : vec3(0.46, 0.2, 0.52);
+            return bud * (0.92 + 0.16 * n);
+          }
+          if (kind == 23.0) {
+            // Socle du cristal d'Élise : obsidienne polie aux reflets violets, filet d'or carré sur le dessus.
+            vec2 q = mod(p, 16.0);
+            if (role == 1.0) return vec3(0.86, 0.66, 0.26) * (mod(x + y, 3.0) == 0.0 ? 1.25 : 0.95);
+            vec3 c = vec3(0.08, 0.06, 0.11) * (0.8 + 0.5 * valueNoise(p * 0.7 + cell * 2.0));
+            if (hash21(p + cell * 3.3) > 0.93) c = vec3(0.36, 0.22, 0.5);
+            if (role == 2.0 && (q.x == 2.0 || q.x == 13.0 || q.y == 2.0 || q.y == 13.0) && q.x >= 2.0 && q.x <= 13.0 && q.y >= 2.0 && q.y <= 13.0) c = vec3(0.86, 0.66, 0.26);
+            if (!top && !bottom && y == 2.0) c *= 1.6;
+            return c;
+          }
+
           if (kind >= 17.0 && kind <= 19.0) {
             bool sd = !top && !bottom;
             float n = valueNoise(p * 0.5 + cell * 2.3 + role);

@@ -1297,6 +1297,34 @@ export function stationPixel(kind, role, face, x, y) {
     if (role === 2) return Math.hypot((x % 4) + 0.5 - 2, (y % 4) + 0.5 - 2) > 1.6 ? [0.24, 0.17, 0.1] : [0.66, 0.5, 0.31];
     return mul([0.3, 0.21, 0.13], (x + y) % 3 === 0 ? 0.7 : g);
   }
+  if (kind === 22) {
+    const q = { x: x % 16, y: y % 16 };
+    const dead = role >= 4;
+    if (role === 0) return hashPix(x, y, 221) > 0.94 ? [0.78, 0.68, 0.82] : mul([0.42, 0.3, 0.45], g * ((x + (y / 5 | 0)) % 3 === 0 ? 0.86 : 1));
+    if (role === 1) {
+      const d = Math.hypot(q.x + 0.5 - 8, q.y + 0.5 - 8);
+      return d < 1.6 ? [0.86, 0.76, 0.84] : d < 2.6 ? [0.66, 0.52, 0.66] : d < 3.4 ? [0.52, 0.4, 0.55] : mul([0.4, 0.28, 0.43], g);
+    }
+    if (role === 2 || role === 4) {
+      if (top) {
+        const seg = Math.abs(Math.sin(Math.atan2(q.y + 0.5 - 8, q.x + 0.5 - 8) * 3));
+        return dead ? mul([0.4, 0.3, 0.27], g) : mul([0.62 + 0.31 * seg, 0.45 + 0.39 * seg, 0.7 + 0.26 * seg], g);
+      }
+      if (q.y > 12) return mul(dead ? [0.26, 0.19, 0.17] : [0.36, 0.26, 0.4], g);
+      const t = (12 - q.y) / 9;
+      let c = dead ? [0.42, 0.31, 0.27] : [0.62 + 0.33 * t, 0.44 + 0.44 * t, 0.7 + 0.27 * t];
+      if (q.x % 4 === 0) c = mul(c, 0.7);
+      return mul(c, g);
+    }
+    if (top && Math.hypot(q.x + 0.5 - 8, q.y + 0.5 - 8) < 1.5) return dead ? [0.18, 0.12, 0.1] : [0.46, 0.2, 0.52];
+    return mul(dead ? [0.3, 0.22, 0.2] : [0.95, 0.86, 0.94], g);
+  }
+  if (kind === 23) {
+    const q = { x: x % 16, y: y % 16 };
+    if (role === 1) return mul([0.86, 0.66, 0.26], (x + y) % 3 === 0 ? 1.25 : 0.95);
+    if (role === 2 && (q.x === 2 || q.x === 13 || q.y === 2 || q.y === 13) && q.x >= 2 && q.x <= 13 && q.y >= 2 && q.y <= 13) return [0.86, 0.66, 0.26];
+    return hashPix(x, y, 231) > 0.93 ? [0.36, 0.22, 0.5] : mul([0.08, 0.06, 0.11], 0.9 + 0.4 * hashPix(x >> 1, y >> 1, 232));
+  }
   if (kind >= 17 && kind <= 19) {
     const n = 0.85 + 0.3 * hashPix(x >> 1, y >> 1, 131 + kind);
     const q = { x: x % 16, y: y % 16 };
@@ -2040,7 +2068,7 @@ function drawBlockIcon(ctx, def) {
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
     case 'chest': drawChestIcon(ctx, def); return;
     case 'workbench': drawWorkbenchIcon(ctx, def); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': case 'beehive': case 'spawner': case 'trial_spawner': case 'vault': drawStationIcon(ctx, def); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': case 'beehive': case 'spawner': case 'trial_spawner': case 'vault': case 'lyrette': case 'cristal': drawStationIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }

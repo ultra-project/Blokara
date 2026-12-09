@@ -32,7 +32,8 @@ const CONTAINER_KEYS = {
   // Générateurs et coffres-forts (src/gameplay/epreuves.js), sans écran.
   generateur_creatures: 'generateur', // espèce et délai avant la prochaine apparition
   generateur_epreuves: 'epreuve', // phase de l'épreuve (veille, actif, récompense, repos)
-  coffre_fort: 'coffre_fort', // ouvert une fois avec une clé des épreuves, butin éjecté objet par objet
+  coffre_fort: 'coffre_fort',
+  cristal_elise: 'cristal', // cristal d'Élise (src/gameplay/passage.js) : position, pour le rendu et le soin // ouvert une fois avec une clé des épreuves, butin éjecté objet par objet
   mannequin: 'mannequin', // armure exposée (tête, torse, jambes, pieds), orientation et pose (src/gameplay/mannequin.js)
 };
 // Mobilier (src/gameplay/mobilier.js) : texte des pancartes, objet du cadre, trois objets de l'étagère,
@@ -100,6 +101,7 @@ export class BlockEntities {
         : type === 'generateur' ? { type, slots: [], mob: null }
         : type === 'epreuve' ? { type, slots: [], mob: null, phase: 'veille' }
         : type === 'coffre_fort' ? { type, slots: [], opened: false }
+        : type === 'cristal' ? { type, slots: [] }
         : { type, slots: [null, null, null], burn: 0, burnMax: 0, cook: 0 };
       this.map.set(k, be);
       if (!opts.placed) this.onCreate?.(be, x, y, z);

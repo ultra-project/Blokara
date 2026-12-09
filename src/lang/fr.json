@@ -1807,5 +1807,12 @@
  "block.coffre_fort": "Coffre-fort",
  "item.cle_epreuves": "Clé des épreuves",
  "item.cle_epreuves_funeste": "Clé funeste des épreuves",
- "item.carte_epreuves": "Carte des salles des épreuves"
+ "item.carte_epreuves": "Carte des salles des épreuves",
+ "block.plante_lyrette": "Tige de lyrette",
+ "block.fleur_lyrette": "Fleur de lyrette",
+ "block.cristal_elise": "Cristal d'Élise",
+ "item.perle_evasion": "Perle d'évasion",
+ "item.oeil_themis": "Œil de Thémis",
+ "item.fruit_lyrette": "Fruit de lyrette",
+ "item.fruit_lyrette_eclate": "Fruit de lyrette éclaté"
 }

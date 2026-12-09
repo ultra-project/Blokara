@@ -62,6 +62,8 @@ import { WeaponFX, bindWeaponFX } from './render/weaponFX.js';
 import { MobArmorFX, bindMobArmorFX } from './render/mobArmorFX.js';
 import { BannerCloth, bindBannerCloth } from './render/bannerCloth.js';
 import { TrialFX, bindTrialFX } from './render/trialFX.js';
+import { PassageFX, bindPassageFX } from './render/passageFX.js';
+import { tickPassage } from './gameplay/passage.js';
 import { buildTrident, disposeTrident, tintTridents } from './render/tridentModel.js';
 import { setTridentModel } from './gameplay/trident.js';
 import { tickBeacons } from './gameplay/balise.js';
@@ -371,6 +373,9 @@ bindBannerCloth(events, bannerCloth);
 // Générateurs et coffres-forts : miniature dans la cage, flammes, comètes d'apparition, clé en voxels (render/trialFX.js).
 const trialFX = new TrialFX({ scene, world: () => player.world ?? world, blockEntities: () => player.blockEntities ?? blockEntities, particles: fx.particles });
 bindTrialFX(events, trialFX);
+// Perle d'évasion, œil de Thémis, lyrette, cristal d'Élise (render/passageFX.js).
+const passageFX = new PassageFX({ scene, world: () => player.world ?? world, blockEntities: () => player.blockEntities ?? blockEntities, entities: () => entities, particles: fx.particles });
+bindPassageFX(events, passageFX);
 // Mannequins d'armurier : support de bois articulé, armure, poses, vacillement, casse (render/mannequins.js).
 const mannequins = new Mannequins({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities, particles: fx.particles, player: () => player });
 bindMannequins(events, mannequins);
@@ -386,6 +391,8 @@ const throwables = new Throwables({ world, player, entities, scene, THREE });
 events.on('map:open', () => { if (!worldMap.isOpen) worldMap.open(); });
 // Cartes d'exploration (gameplay/cartes.js) : chemin tracé et croix tamponnée sur la carte du monde.
 events.on('map:explore', (e) => { if (!worldMap.isOpen) worldMap.open(); worldMap.showTarget(e); });
+events.on('eye:nothing', () => hud.toast('L’œil de Thémis reste inerte : aucun prétoire à chercher par ici', 'warn'));
+events.on('crystal:refused', () => hud.toast('Le cristal d’Élise ne tient que sur de l’obsidienne', 'warn'));
 events.on('map:nothing', (e) => hud.toast(`Aucun lieu « ${e.name} » assez proche pour cette carte`, 'warn'));
 // Étiquette (gameplay/attelage.js) : on écrit le nom de la créature ; laisses dessinées en cubes tressés.
 const nameTagEditor = new NameTagEditor();
@@ -474,7 +481,7 @@ prep.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), trialFX.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), trialFX.warmObjects(), passageFX.warmObjects()]);
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -896,6 +903,7 @@ function frame() {
     const bes = player.blockEntities ?? blockEntities, w = player.world ?? world;
     tickTrials({ bes, world: w, player, entities, dt, night: dimension.hasSky && !dimension.fixedDay && cycle.daylight < 0.35 });
     tickVaults({ bes, world: w, entities, dt });
+    tickPassage({ world: w, player, entities, dt, bes });
   }
   // Pendant un chargement (écran titre ou arrivée dans une dimension), les workers sont relancés
   // dès qu'ils rendent un résultat, sans attendre l'image suivante.
@@ -938,6 +946,7 @@ function frame() {
   mannequins.update(dt, player.position);
   bannerCloth.update(dt, player.position);
   trialFX.update(dt, player.position);
+  passageFX.update(dt, player.position);
   elytraFX.update(dt);
   weaponFX.update(dt);
   updateGlint(elapsed);
@@ -1000,7 +1009,7 @@ function frame() {
   requestAnimationFrame(frame);
 }
 frame();
-if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, title, bannerCloth, frissons, trialFX, blockEntities, cycle, get ready() { return readyTime !== null; } };
+if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, title, bannerCloth, frissons, trialFX, passageFX, blockEntities, cycle, get ready() { return readyTime !== null; } };
 
 // Vision nocturne (potion) : le terrain reçoit une lumière ambiante forte.
 function updateNightVision() {

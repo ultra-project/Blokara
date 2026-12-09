@@ -23,7 +23,7 @@
 //   info.x = motif + 64 × variante (variante : tuile de sprite, moitié de porte, fil du bois…)
 //   info.y = type de face + 8 × (u + 64 × v), u et v en seizièmes (sprites seulement)
 //   info.z = ombrage directionnel × teinte de colonne × occlusion ambiante
-import { STATION_MODELS, STATION_VARIANT, stationRole, stationOffset, stationEndsX, stationBoxes } from './stationModels.js';
+import { STATION_MODELS, LYRETTE_CONN, STATION_VARIANT, stationRole, stationOffset, stationEndsX, stationBoxes } from './stationModels.js';
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS, BLOCK_STYLE } from './blocks.js';
 import { CATCH } from './flammability.js';
 import { TEX_SET, texVariant } from './blockTextures.js';
@@ -156,6 +156,17 @@ export function poleMask(get) {
   return (above?.model === 'pole' ? POLE.up : 0) | (below?.model === 'pole' ? POLE.down : 0)
     | (above?.fullCube && above.layer === 'opaque' ? POLE.ceiling : 0)
     | (below?.solid && below.model !== 'pole' ? POLE.floor : 0);
+}
+
+/** Connexions d'une tige de lyrette : lyrettes voisines (6 directions), sol porteur dessous. Fleur : aucune. */
+export function lyretteMask(def, get) {
+  if (def.state?.age !== undefined) return 0;
+  let m = 0;
+  for (const [k, d] of Object.entries({ n: [0, 0, -1], e: [1, 0, 0], s: [0, 0, 1], w: [-1, 0, 0], up: [0, 1, 0], down: [0, -1, 0] })) {
+    const o = BLOCK_DEFS[get(d[0], d[1], d[2])];
+    if (o?.model === 'lyrette' || (k === 'down' && o?.fullCube && o.solid && o.layer !== 'liquid')) m |= LYRETTE_CONN[k];
+  }
+  return m || LYRETTE_CONN.down;
 }
 
 /** Masque de connexions d'un bloc à partir d'une fonction `get(dx, dy, dz) → numéro` de ses voisins. */
@@ -293,7 +304,7 @@ export function modelBoxes(def, conn = 0) {
 function computeBoxes(def, conn) {
   const st = def.state;
   const station = STATION_MODELS[def.model];
-  if (station) return rotateAll(stationBoxes(station, st).map((b) => B(...b)), st.facing ?? 'n');
+  if (station) return rotateAll(stationBoxes(station, st, conn).map((b) => B(...b)), st.facing ?? 'n');
   switch (def.model) {
     case 'slab':
       return st.type === 'double' ? [B(0, 0, 0, 16, 16, 16)] : st.type === 'top' ? [B(0, 8, 0, 16, 16, 16)] : [B(0, 0, 0, 16, 8, 16)];
@@ -874,7 +885,8 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': case 'beehive': case 'spawner': case 'trial_spawner': case 'vault': pushStation(t, def, x, y, z, tint); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': case 'beehive': case 'spawner': case 'trial_spawner': case 'vault': case 'cristal': pushStation(t, def, x, y, z, tint); return;
+    case 'lyrette': pushStation(t, def, x, y, z, tint, lyretteMask(def, (dx, dy, dz) => at(x + dx, y + dy, z + dz))); return;
     case 'candle': case 'rod':
     case 'sign': case 'hanging_sign': case 'frame': pushWoodcraft(t, def, x, y, z, tint); return;
     case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting':
@@ -1188,11 +1200,11 @@ function pushWoodcraft(t, def, x, y, z, tint) {
   }
 }
 
-function pushStation(t, def, x, y, z, tint) {
+function pushStation(t, def, x, y, z, tint, conn = 0) {
   const model = STATION_MODELS[def.model];
   const front = FRONT_FACE[def.state.facing] ?? 5;
   const base = STATION_VARIANT + 16 * model.kind + stationOffset(model, def);
-  for (const b of modelBoxes(def)) {
+  for (const b of modelBoxes(def, conn)) {
     const name = b[6];
     // Pièces hors du poste (flammes, braises, eau, lave) : leur style habituel.
     if (model.roles[name] === undefined) { pushStyledBox(t, def, x, y, z, b, tint); continue; }

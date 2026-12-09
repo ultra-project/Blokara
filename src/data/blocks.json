@@ -30324,6 +30324,70 @@
      true
     ]
    }
+  },
+  {
+   "id": "blokara:plante_lyrette",
+   "key": "plante_lyrette",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 0.4,
+   "resistance": 0.4,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6a4d70",
+    "side": "#6a4d70",
+    "bottom": "#5a4060"
+   },
+   "model": "lyrette"
+  },
+  {
+   "id": "blokara:fleur_lyrette",
+   "key": "fleur_lyrette",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 0.4,
+   "resistance": 0.4,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8b8e2",
+    "side": "#b48cc4",
+    "bottom": "#6a4d70"
+   },
+   "model": "lyrette",
+   "states": {
+    "age": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "id": "blokara:cristal_elise",
+   "key": "cristal_elise",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 10,
+   "gravity": false,
+   "colors": {
+    "top": "#8ef0b0",
+    "side": "#2a2430",
+    "bottom": "#17121f"
+   },
+   "model": "cristal"
   }
  ]
 }
