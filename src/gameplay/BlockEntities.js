@@ -30,6 +30,7 @@ const CONTAINER_KEYS = {
 // tableaux (entité vide, pour que le décor les retrouve). Sans écran de coffre.
 for (const d of BLOCK_DEFS) {
   if (['sign', 'hanging_sign', 'frame', 'shelf', 'painting'].includes(d?.model)) CONTAINER_KEYS[d.key] = 'coffre';
+  if (d?.model === 'shellbox') CONTAINER_KEYS[d.key] = 'coffre'; // boîtes à clapet : 27 cases, gardées une fois cassées
 }
 for (const k of ['coffre_cuivre', 'coffre_cuivre_terni', 'coffre_cuivre_vert_de_gris', 'coffre_cuivre_patine']) CONTAINER_KEYS[k] = CONTAINER_KEYS[`${k}_cire`] = 'coffre';
 /** Nombre de cases des blocs de type « coffre » (27 par défaut). */

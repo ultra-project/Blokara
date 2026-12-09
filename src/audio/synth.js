@@ -1623,3 +1623,23 @@ export function beaconPowerSound(ctx, out, t) {
   noise(ctx, t + 0.14, 0.3, 'white').connect(filter(ctx, 'highpass', 5000, 0.7)).connect(envAD(ctx, t + 0.14, 0.002, 0.25, 0.12)).connect(out);
   return 1.1;
 }
+
+// --- Boîte à clapet ----------------------------------------------------------------------------------------------
+
+/** Ouverture : la coquille se dévisse (frottement qui monte), petit souffle creux et tintement de nacre. */
+export function shellOpenSound(ctx, out, t) {
+  noise(ctx, t, 0.35, 'pink').connect(filter(ctx, 'bandpass', 1400, 4)).connect(envASR(ctx, t, 0.04, 0.2, 0.1, 0.22)).connect(out);
+  sweepOsc(ctx, t, 'triangle', 220, 330, 0.35).connect(filter(ctx, 'lowpass', 900, 2)).connect(envAD(ctx, t, 0.03, 0.3, 0.12)).connect(out);
+  noise(ctx, t + 0.25, 0.3, 'brown').connect(filter(ctx, 'lowpass', 500, 0.8)).connect(envAD(ctx, t + 0.25, 0.02, 0.25, 0.25)).connect(out);
+  ping(ctx, out, t + 0.42, 1760, 0.35, 0.05, 'sine');
+  return 0.8;
+}
+
+/** Fermeture : le couvercle se revisse puis claque, coque creuse. */
+export function shellCloseSound(ctx, out, t) {
+  noise(ctx, t, 0.25, 'pink').connect(filter(ctx, 'bandpass', 1100, 4)).connect(envAD(ctx, t, 0.02, 0.22, 0.16)).connect(out);
+  const s = t + 0.3;
+  noise(ctx, s, 0.08, 'white').connect(filter(ctx, 'bandpass', 2400, 2)).connect(envAD(ctx, s, 0.001, 0.06, 0.4)).connect(out);
+  sweepOsc(ctx, s, 'sine', 300, 140, 0.15).connect(envAD(ctx, s, 0.002, 0.14, 0.3)).connect(out);
+  return 0.6;
+}

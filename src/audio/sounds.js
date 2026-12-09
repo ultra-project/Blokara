@@ -3,7 +3,7 @@
 // 3D quand l'événement a une position dans le monde.
 import { vibrationSound, sniffSound, guetteurRoarSound, sonicChargeSound, sonicBoomSound, windSound, creakSound, crumbleSound, shellShotSound, shellPopSound, fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
   clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
-  beaconActivateSound, beaconDeactivateSound, beaconPulseSound, beaconPowerSound, gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
+  shellOpenSound, shellCloseSound, beaconActivateSound, beaconDeactivateSound, beaconPulseSound, beaconPowerSound, gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
 /** Priorités : en cas de polyphonie pleine, les sons les moins importants cèdent leur voix. */
@@ -140,6 +140,8 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('fletri:birth', (e) => engine.play('fletri:birth', witherSound, { kind: 'birth' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
     events.on('fletri:shoot', (e) => engine.play('fletri:shoot', witherSound, { blue: e.blue }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('fletri:armor', (e) => engine.play('fletri:armor', witherSound, { kind: 'armor' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('clapet:open', (e) => engine.play('clapet:open', shellOpenSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('clapet:close', (e) => engine.play('clapet:close', shellCloseSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('beacon:activate', (e) => engine.play('beacon:activate', beaconActivateSound, { level: e.level }, { category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.vital })),
     events.on('beacon:deactivate', (e) => engine.play('beacon:deactivate', beaconDeactivateSound, null, { category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.high })),
     events.on('beacon:pulse', (e) => engine.play('beacon:pulse', beaconPulseSound, { hit: e.hit }, { category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.low })),

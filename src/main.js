@@ -49,6 +49,7 @@ import { Throwables } from './gameplay/throwables.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { EnchantTables, bindEnchantTables } from './render/enchantTable.js';
 import { BeaconBeams, bindBeaconBeams } from './render/beaconBeams.js';
+import { ShellBoxes, bindShellBoxes } from './render/shellBoxes.js';
 import { tickBeacons } from './gameplay/balise.js';
 import { updateGlint } from './render/enchantGlint.js';
 import { t, blockName } from './i18n.js';
@@ -318,6 +319,9 @@ bindEnchantTables(events, enchantTables);
 // Balises : faisceau carré jusqu'au ciel, allumage en cinématique, ondes des pouvoirs (render/beaconBeams.js).
 const beaconBeams = new BeaconBeams({ scene, particles: fx.particles, eye: () => player.eye ?? camera.position });
 bindBeaconBeams(events, beaconBeams);
+// Boîtes à clapet : le couvercle se dévisse et se soulève, nacre, claquement (render/shellBoxes.js).
+const shellBoxes = new ShellBoxes({ scene, world: () => player.world ?? world, particles: fx.particles, events });
+bindShellBoxes(events, shellBoxes);
 // Coffres qui s'ouvrent vus de l'extérieur (render/chestAnimations.js) ; la fouille du joueur est dans PlayerView.js.
 const chestAnims = new ChestAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindChestAnimations(events, chestAnims);
@@ -412,7 +416,7 @@ prep.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...treeFalls.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...treeFalls.warmObjects()]);
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -857,6 +861,7 @@ function frame() {
   treeFalls.update(dt);
   enchantTables.update(dt);
   beaconBeams.update(dt);
+  shellBoxes.update(dt);
   updateGlint(elapsed);
   chestAnims.update(dt);
   poleFX.update(dt);
@@ -1005,4 +1010,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { intro, enchantTables, beaconBeams, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { intro, enchantTables, beaconBeams, shellBoxes, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
