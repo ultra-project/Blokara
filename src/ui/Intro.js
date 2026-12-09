@@ -2,7 +2,7 @@
 // sur l'écran titre. La grille est peinte en petit (une case = un pixel) puis agrandie sans lissage :
 // quelques milliers de cases par image, rien qui puisse ralentir la génération du monde derrière.
 // Styles : src/ui/intro.css, chargé dans index.html pour que le fond soit là avant le script.
-import { buildCells, WaterSim, INTRO_TIMELINE, INTRO_DURATION, HOLD_AT, introGate } from './introWater.js';
+import { buildCells, WaterSim, INTRO_TIMELINE, INTRO_DURATION, INTRO_FULL, HOLD_AT, introGate } from './introWater.js';
 
 // Chemin relatif (le jeu est publié dans un sous-dossier) : on reprend de préférence l'adresse du logo
 // de l'écran titre, déjà résolue par le navigateur.
@@ -192,7 +192,7 @@ export class Intro {
   /** Mise en scène autour du logo : petit rebond au moment où il est plein, puis envol vers l'écran titre. */
   animateStage(t) {
     const [f0, f1] = INTRO_TIMELINE.fly;
-    const bump = t > 3.7 && t < 4.2 ? Math.sin(((t - 3.7) / 0.5) * Math.PI) * 0.035 : 0;
+    const bump = t > INTRO_FULL && t < INTRO_FULL + 0.5 ? Math.sin(((t - INTRO_FULL) / 0.5) * Math.PI) * 0.035 : 0;
     if (t < f0) {
       if (bump) {
         const cx = this.x0 + this.cssW / 2, cy = this.y0 + this.cssH / 2, s = 1 + bump;
@@ -218,11 +218,15 @@ export class Intro {
     this.canvas.style.transform = `translate(${x}px, ${y}px) scale(${s})`;
   }
 
-  setProgress(p, label) {
+  /**
+   * Avancement de ce que couvre l'ouverture (`p`, 0..1 : l'eau monte avec) ; `shown` : la part du
+   * chargement complet affichée en pourcentage (l'ouverture n'en couvre que le début).
+   */
+  setProgress(p, label, shown = p) {
     this.progress = Math.max(this.progress, p);
     if (this.released) this.root?.classList.add('can-skip');
     if (this.done || !this.caption) return;
-    this.caption.textContent = `${label}… ${Math.round(p * 100)} %`;
+    this.caption.textContent = `${label}… ${Math.round(shown * 100)} %`;
     const filled = Math.round(clamp01(p) * BAR_SQUARES);
     if (filled !== this.lastFilled) {
       this.lastFilled = filled;

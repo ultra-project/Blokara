@@ -4,14 +4,18 @@
 // sans lissage, ce qui donne des cases bien nettes.
 
 /** Déroulé de l'animation, en secondes. */
+// FULL : instant où l'eau atteint le haut des lettres ; tout ce qui suit est calé dessus. Le
+// remplissage dure plus de 6 s : c'est l'écran du premier chargement (30 % du jeu).
+const FULL = 7.2;
 export const INTRO_TIMELINE = {
-  build: [0.0, 0.75],   // le contour du logo se pose case par case, de gauche à droite
-  fill: [0.6, 3.7],     // l'eau tombe en pluie de cases et monte dans les lettres
-  shine: [3.65, 4.25],  // reflet qui balaie le logo plein
-  burst: 3.72,          // gerbe de gouttes carrées quand l'eau atteint le haut
-  resolve: [3.95, 4.5], // les cases se fondent dans le logo net
-  fly: [4.6, 5.45],     // le logo file à sa place sur l'écran titre
+  build: [0.0, 0.75],                // le contour du logo se pose case par case, de gauche à droite
+  fill: [0.6, FULL],                 // l'eau tombe en pluie de cases et monte dans les lettres
+  shine: [FULL - 0.05, FULL + 0.55], // reflet qui balaie le logo plein
+  burst: FULL + 0.02,                // gerbe de gouttes carrées quand l'eau atteint le haut
+  resolve: [FULL + 0.25, FULL + 0.8], // les cases se fondent dans le logo net
+  fly: [FULL + 0.9, FULL + 1.75],    // le logo file à sa place sur l'écran titre
 };
+export const INTRO_FULL = FULL;
 export const INTRO_DURATION = INTRO_TIMELINE.fly[1];
 
 /**
@@ -20,7 +24,7 @@ export const INTRO_DURATION = INTRO_TIMELINE.fly[1];
  * suit la progression. Ensuite seulement viennent le reflet, la gerbe et l'envol vers l'écran titre.
  */
 export const HOLD_AT = 0.9;
-export const HOLD_T = 3.25;
+export const HOLD_T = FULL - 0.45;
 
 /** Instant du scénario que l'ouverture ne doit pas dépasser pour une progression `p` (0..1). */
 export function introGate(p) {
@@ -138,7 +142,7 @@ export class WaterSim {
 
   /** Hauteur de la surface dans la colonne x : niveau + houle + vagues des gouttes. */
   surface(x, t) {
-    const calm = 1 - smooth((t - 3.3) / 0.5); // la houle s'apaise quand le logo est plein
+    const calm = 1 - smooth((t - (FULL - 0.4)) / 0.5); // la houle s'apaise quand le logo est plein
     const c = this.clock;
     const swell = (Math.sin(x * 0.33 + c * 5.2) * 0.9 + Math.sin(x * 0.12 - c * 3.1) * 0.7) * calm;
     return this.level(t) + swell + this.h[x];
@@ -238,7 +242,7 @@ export class WaterSim {
     const { cols, rows, kind, color } = this.c;
     const [s0, s1] = INTRO_TIMELINE.shine;
     const shine = s0 <= t && t <= s1 ? -6 + phase(INTRO_TIMELINE.shine, t) * (cols + rows + 12) : -1e9;
-    const full = smooth((t - 3.55) / 0.4); // à la fin, l'eau prend exactement les couleurs du logo
+    const full = smooth((t - (FULL - 0.15)) / 0.4); // à la fin, l'eau prend exactement les couleurs du logo
     const surf = new Float32Array(cols);
     for (let x = 0; x < cols; x++) surf[x] = this.surface(x, t);
 

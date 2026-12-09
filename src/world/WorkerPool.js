@@ -4,7 +4,9 @@
  * moins de workers, chacun garde son générateur et ses caches en mémoire.
  */
 export function workerCount({ cores = 4, memory } = {}) {
-  let n = Math.max(1, Math.min(8, cores - (cores >= 6 ? 2 : 1)));
+  // Générer un chunk ne prend que quelques millisecondes : au-delà de 4 workers, on ne gagne rien
+  // et on charge la machine (mémoire, démarrage de chaque worker).
+  let n = Math.max(1, Math.min(4, cores - (cores >= 6 ? 2 : 1)));
   if (memory !== undefined && memory <= 2) n = Math.min(n, 1);
   else if (memory !== undefined && memory <= 4) n = Math.min(n, 2);
   return n;

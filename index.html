@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
     <link rel="stylesheet" href="/src/ui/style.css" />
     <link rel="stylesheet" href="/src/ui/intro.css" />
+    <link rel="stylesheet" href="/src/ui/loading.css" />
     <link rel="stylesheet" href="/src/ui/achievements.css" />
   </head>
   <body>
@@ -138,6 +139,22 @@
         </aside>
       </div>
       <footer class="title-foot"><span>Blokara <b id="version"></b></span><span>Clique sur « Jouer » ou appuie sur Entrée</span></footer>
+    </div>
+
+    <!-- Chargement du monde (src/ui/LoadingScreen.js) : une île de cubes se construit pendant la génération. -->
+    <div id="loading" class="hidden" aria-live="polite">
+      <img class="loading-logo" src="/brand/logo.webp" alt="Blokara" width="960" height="420" draggable="false" />
+      <canvas class="loading-island" aria-hidden="true"></canvas>
+      <div class="loading-status">
+        <div class="loading-line"><span class="loading-label">Chargement du monde</span><span class="loading-percent">30 %</span></div>
+        <span class="loading-bar"></span>
+        <button class="btn btn-primary btn-big loading-enter" data-icon="play">Entrer dans le monde</button>
+        <span class="loading-hint">ou appuie sur Entrée</span>
+      </div>
+      <div class="loading-foot">
+        <div class="loading-world"><b></b><small></small></div>
+        <div class="loading-tip"><span>ASTUCE</span><p></p></div>
+      </div>
     </div>
 
     <!-- Animation d'ouverture (src/ui/Intro.js) : le logo se remplit d'eau, puis file sur l'écran titre. -->

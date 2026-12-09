@@ -91,8 +91,17 @@ import { Intro } from './ui/Intro.js';
 import { DIMENSIONS, getDimension } from './world/dimensions.js';
 import { BLOCK } from './world/blocks.js';
 import { findNearbyPortal, findPortalSite, buildPortal, portalTypeOf, PORTAL_TYPES } from './gameplay/portal.js';
-// Animation d'ouverture : le logo se remplit d'eau pendant que le monde se prépare derrière.
-const intro = new Intro({ logoTarget: () => document.querySelector('#overlay .logo-img') });
+import { LoadingScreen } from './ui/LoadingScreen.js';
+// Chargement en deux temps :
+//  1. l'ouverture (le logo se remplit d'eau) couvre les 30 premiers % : la page, l'interface, les
+//     icônes et les shaders du terrain ; puis l'écran titre ;
+//  2. au clic sur « Jouer », « Reprendre » ou un monde, l'écran de chargement (île de cubes) couvre
+//     les 70 % restants : la génération du monde et le reste de la préparation.
+// Après un voyage entre dimensions ou le choix d'un monde dans la liste, le 2e temps suit directement.
+const BOOT_SHARE = 0.3;
+let introTarget = '#overlay .logo-img'; // où le logo de l'ouverture va se poser
+const intro = new Intro({ logoTarget: () => document.querySelector(introTarget) });
+const loadingScreen = new LoadingScreen();
 const OLD_BIOME_NAMES = {
   ocean: 'Océan', plage: 'Plage', plaines: 'Plaines', foret: 'Forêt', desert: 'Désert',
   plaines_enneigees: 'Plaines enneigées', montagnes: 'Montagnes',
@@ -102,6 +111,14 @@ const EDIT_SAVE_DELAY = 3;        // s : les blocs modifiés sont écrits peu ap
 
 const params = new URLSearchParams(location.search);
 const worldName = params.get('world') || 'monde';
+// ?jouer=1 : monde choisi dans la liste (ou créé) depuis l'écran titre : on entre directement.
+const playAsked = params.get('jouer') === '1';
+if (playAsked) {
+  params.delete('jouer');
+  const clean = new URL(location.href);
+  clean.searchParams.delete('jouer');
+  history.replaceState(null, '', clean); // un rechargement de la page revient à l'écran titre
+}
 const renderDistance = Math.max(2, Math.min(32, Number(params.get('rd')) || DEFAULT_RENDER_DISTANCE));
 
 // --- Sauvegarde : lecture du monde existant ---------------------------------
@@ -220,9 +237,8 @@ if (arrival) {
   player.velocity.set(0, 0, 0);
   player.frozen = true;
 }
-// Les chunks du point d'apparition sont demandés aux workers tout de suite : la génération avance
-// pendant que la page installe le reste (matériaux, créatures, interface) et compile les shaders.
-world.prefetch(player.position);
+// La génération ne démarre qu'au lancement de la partie (startWorld) : l'écran titre arrive vite, sans
+// que la machine soit déjà occupée à générer un monde que le joueur n'a peut-être pas choisi.
 
 function completeArrival() {
   const a = arrival;
@@ -468,14 +484,15 @@ achievements.onUnlock = (a) => {
 // seconde de jeu (`prep`) ; le reste (`later`) se fait ensuite en tâche de fond quand le navigateur sait
 // compiler les shaders en parallèle (aucun gel possible). Sans cette capacité, tout est fait pendant
 // le chargement, car une compilation en cours de partie gèlerait le jeu.
-const prep = new Preparation();
+const boot = new Preparation();  // 1er temps (ouverture) : ce qu'il faut avant l'écran titre
+const prep = new Preparation();  // 2e temps (écran de chargement) : après « Jouer »
 const later = new Preparation(); // lancé une fois le monde prêt
 const parallelShaders = renderer.extensions.has('KHR_parallel_shader_compile');
 const deferred = parallelShaders ? later : prep;
 screen.prep = prep;
 const warmTarget = postfx.composer.readBuffer; // le monde et la main sont dessinés dans le post-traitement
 // Essentiel : shaders du monde visible (terrain, eau, ciel…) et des objets tenus en main.
-prep.add('monde', 2, (function* () {
+boot.add('monde', 2, (function* () {
   // Le terrain et l'eau n'ont pas encore de chunk dans la scène au démarrage : un représentant de chacun.
   const solid = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), world.materials.solid);
   solid.castShadow = solid.receiveShadow = true;
@@ -499,10 +516,10 @@ const iconKeys = Object.keys(ITEMS);
 const icons = { ready: 0, finished: false, ok: false, wake: null };
 prepareIcons(iconKeys, {
   // La génération du monde ne prend que peu de calcul : les icônes peuvent occuper les autres cœurs.
-  workers: Math.max(1, Math.min(4, (navigator.hardwareConcurrency || 4) - 2)),
+  workers: Math.max(1, Math.min(2, (navigator.hardwareConcurrency || 4) - 2)),
   onProgress: (n) => { icons.ready = n; icons.wake?.(); },
 }).then((ok) => { icons.ok = ok; icons.finished = true; icons.wake?.(); });
-prep.add('icônes', iconKeys.length, (function* () {
+boot.add('icônes', iconKeys.length, (function* () {
   let counted = 0;
   for (;;) {
     while (counted < icons.ready) { counted++; yield; }
@@ -583,6 +600,30 @@ document.getElementById('overlay-status').textContent =
 const startTime = performance.now();
 let readyTime = null;
 let worldReadyAt = null; // fin de la génération du point d'apparition (journal de chargement)
+let booted = false;      // 1er temps fini : écran titre utilisable
+let bootTime = 0;
+let started = false;     // 2e temps lancé (« Jouer ») : le monde se génère
+let playTime = 0;
+// Voyage entre dimensions (arrivée en attente) ou monde choisi dans la liste : pas d'écran titre.
+const autoStart = playAsked || !!meta?.arrival;
+document.body.classList.add('no-world');
+const showLoading = () => loadingScreen.show({
+  world: worldName,
+  detail: `${dimension.name} · ${meta ? 'seed' : 'nouveau monde · seed'} ${seed}`,
+});
+// Entrée directe : l'écran de chargement est déjà là sous l'ouverture, le logo vient s'y poser.
+if (autoStart) { introTarget = '#loading .loading-logo'; showLoading(); }
+
+/** Lance le 2e temps : écran de chargement, génération du monde autour du joueur. */
+function startWorld() {
+  if (started) return;
+  started = true;
+  playTime = performance.now();
+  title.hide();
+  showLoading();
+  loadingScreen.setProgress(BOOT_SHARE, 'Génération du terrain');
+  world.prefetch(player.position);
+}
 let titleYaw = null; // panorama : orientation à rendre au joueur en reprenant la partie
 
 /** Ouvre (ou crée) un autre monde : la page est rechargée avec ses paramètres. */
@@ -592,6 +633,7 @@ async function openWorld(name, opts = {}) {
   const url = new URL(location.href);
   for (const k of ['seed', 'mode', 'difficulty', 'world']) url.searchParams.delete(k);
   url.searchParams.set('world', name);
+  url.searchParams.set('jouer', '1'); // le joueur a choisi ce monde : il se charge aussitôt
   if (opts.seed) url.searchParams.set('seed', opts.seed);
   if (opts.mode) url.searchParams.set('mode', opts.mode);
   if (opts.difficulty) url.searchParams.set('difficulty', opts.difficulty);
@@ -608,7 +650,7 @@ const title = new TitleScreen({
   worldName, sheet, dayLength: DAY_LENGTH,
   listWorlds: () => WorldStorage.listWorlds(),
   deleteWorld, openWorld,
-  onPlay: () => player.lock(),
+  onPlay: () => (started ? player.lock() : startWorld()),
   onOptions: () => options.open(() => {}),
 });
 
@@ -881,11 +923,11 @@ function frame() {
   const dt = clock.getDelta();
   // Chargement : les workers reçoivent leurs travaux avant la préparation (qui peut bloquer la page
   // le temps d'une compilation de shader) ; ils génèrent ainsi le monde pendant ce temps.
-  if (readyTime === null || arrival) { world.setEager(true); world.update(player.position); }
+  if (started && (readyTime === null || arrival)) { world.setEager(true); world.update(player.position); }
   // Préparation découpée : quelques millisecondes par image (plus pendant le chargement).
-  // Pendant l'animation d'ouverture, on lui laisse de la marge pour rester fluide ; ensuite, sur
-  // l'écran de chargement (animations CSS, hors fil principal), la préparation prend plus de temps.
-  if (!prep.finished) prep.pump(readyTime !== null ? 4 : intro.done ? 24 : 12);
+  // Pendant les animations (ouverture, île), on leur laisse de la marge pour rester fluides.
+  if (!boot.finished) boot.pump(intro.done ? 16 : 10);
+  else if (started && !prep.finished) prep.pump(readyTime !== null ? 4 : 12);
   else if (readyTime !== null && !later.finished) later.pump(3);
   elapsed += dt;
   frames++; fpsTimer += dt;
@@ -919,8 +961,10 @@ function frame() {
   }
   // Pendant un chargement (écran titre ou arrivée dans une dimension), les workers sont relancés
   // dès qu'ils rendent un résultat, sans attendre l'image suivante.
-  world.setEager(readyTime === null || !!arrival);
-  world.update(player.position);
+  if (started) {
+    world.setEager(readyTime === null || !!arrival);
+    world.update(player.position);
+  }
   cycle.update(dt, player.position);
   if (dimension.fixedDay) {
     // Élise : soleil fixe, ciel vert clair, lumière douce.
@@ -971,23 +1015,39 @@ function frame() {
   leashes.update();
   blockDecor.update(dt, player.position);
 
-  if (readyTime === null) {
+  if (!booted) {
+    // 1er temps : l'ouverture couvre les 30 premiers % (interface, icônes, shaders du terrain).
+    const a = boot.progress;
+    intro.setProgress(a, 'Chargement', a * BOOT_SHARE);
+    title.setProgress(a * BOOT_SHARE, 'Chargement');
+    if (boot.finished) {
+      booted = true;
+      bootTime = (performance.now() - startTime) / 1000;
+      title.setReady(meta?.player ? 'Reprendre' : 'Jouer');
+      if (autoStart) startWorld();
+    }
+  } else if (started && readyTime === null) {
     treeFalls.prime(camera); // arbre abattu et éclats dessinés une fois : pas de gel au premier abattage
-    // Génération du monde et préparation (shaders, icônes, aperçus) avancent ensemble.
+    // 2e temps : génération du monde et fin de la préparation, sur l'écran de chargement.
     const worldProgress = world.spawnProgress(player.position);
     if (worldProgress >= 1) worldReadyAt ??= performance.now();
-    const progress = worldProgress * 0.8 + prep.progress * 0.2;
-    title.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
-    intro.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
+    const b = worldProgress * 0.8 + prep.progress * 0.2;
+    const stage = worldProgress < 0.35 ? 'Génération du terrain' : worldProgress < 1 ? 'Lumière et maillage des chunks' : 'Préparation des créatures et des effets';
+    loadingScreen.setProgress(BOOT_SHARE + (1 - BOOT_SHARE) * b, stage);
+    intro.setProgress(1, 'Chargement', BOOT_SHARE);
     if (worldProgress >= 1 && prep.finished && treeFalls.primed && !player.frozen) {
       readyTime = (performance.now() - startTime) / 1000;
-      console.info(`Blokara : prêt en ${readyTime.toFixed(1)} s (monde ${((worldReadyAt ?? performance.now()) - startTime) / 1000 | 0} s, compilation ${parallelShaders ? 'en parallèle' : 'bloquante'} ; ${prep.report} ; ${world.pool.size} workers)`);
-      title.setReady(meta?.player ? 'Reprendre' : 'Jouer');
+      console.info(`Blokara : prêt en ${readyTime.toFixed(1)} s (écran titre ${bootTime.toFixed(1)} s, monde ${(((worldReadyAt ?? performance.now()) - playTime) / 1000).toFixed(1)} s après « Jouer », compilation ${parallelShaders ? 'en parallèle' : 'bloquante'} ; ${boot.report}, ${prep.report} ; ${world.pool.size} workers)`);
+      document.body.classList.remove('no-world');
       if (!meta) save('create');
       events.emit('world:ready', {});
       if (gpuSoftware) hud.toast('Accélération matérielle désactivée dans le navigateur : le jeu sera lent', 'warn');
+      loadingScreen.setReady(() => {
+        loadingScreen.hide();
+        player.lock();
+      });
     }
-  } else {
+  } else if (readyTime !== null) {
     // Écran titre : la caméra tourne lentement pour faire un panorama du monde.
     if (title.isOpen && !player.locked) {
       if (titleYaw === null) titleYaw = player.yaw;
@@ -1012,7 +1072,8 @@ function frame() {
   // Pendant la génération du point d'apparition, l'image de fond est rendue au plus 2 fois par
   // seconde : le temps ainsi libéré va au chargement des chunks (gros gain sur les petites machines).
   const loading = readyTime === null || !!arrival;
-  if (!loading || elapsed - lastLoadingRender >= 0.5) {
+  // Avant « Jouer », il n'y a pas encore de monde à dessiner (l'écran titre a son propre fond).
+  if (started && (!loading || elapsed - lastLoadingRender >= 0.5)) {
     lastLoadingRender = elapsed;
     if (frameNo % shadowEvery === 0 || loading) renderer.shadowMap.needsUpdate = true;
     view.renderHand(readyTime !== null && !title.isOpen && !document.body.classList.contains('no-hud'));

@@ -50,11 +50,11 @@ test('l\'eau monte : bocal vide au début, plein aux couleurs du logo à la fin'
   assert.ok(sim.burstDone, 'la gerbe finale a jailli');
 });
 
-test('la simulation reste bornée (pas de fuite de particules) et l\'ouverture dure moins de 6 s', () => {
+test('la simulation reste bornée (pas de fuite de particules) et l\'ouverture dure moins de 10 s', () => {
   const { px, w, h } = fakeLogo();
   const sim = new WaterSim(buildCells(px, w, h, 4));
   while (sim.t < INTRO_DURATION) sim.step(1 / 30);
-  assert.ok(INTRO_DURATION < 6);
+  assert.ok(INTRO_DURATION > 6 && INTRO_DURATION < 10, 'remplissage long, envol avant 10 s');
   assert.equal(sim.drops.length, 0);
   assert.ok(sim.splash.length < 50);
   for (const v of sim.h) assert.ok(Number.isFinite(v) && Math.abs(v) < 5);
