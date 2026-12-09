@@ -261,7 +261,9 @@ export class ChestAnimations {
   }
 
   /** Le joueur ouvre le conteneur (x, y, z) : `be` donne le contenu affiché au fond. */
-  open({ x, y, z, num, be = null }) {
+  open({ x, y, z, num, be = null, halves = null }) {
+    // Grand coffre : les deux moitiés s'ouvrent ensemble, chacune avec son contenu.
+    if (halves) return halves.map((h) => this.open({ x: h.x, y: h.y, z: h.z, num: h.num, be: h.be }))[0];
     const kind = animatedContainer(num);
     if (!this.enabled || !kind || !this.near(x, y, z)) return null;
     let c = this.find(x, y, z);

@@ -344,9 +344,13 @@ const openTrapped = new Map();
 events.on('container:open', (e) => {
   const world = e.world ?? currentWorld();
   if (!world || def(e.num)?.key !== 'coffre_piege') return;
-  openTrapped.set(posKey(e.x, e.y, e.z), e.be);
-  if (!def(e.num).state.powered) setPowerState(world, e.x, e.y, e.z, withState(e.num, { powered: true }));
-  schedule(world, e.x, e.y, e.z, 10);
+  // Grand coffre piégé : les deux moitiés émettent tant que l'écran est ouvert.
+  for (const h of e.halves ?? [e]) {
+    openTrapped.set(posKey(h.x, h.y, h.z), e.be);
+    const num = world.getBlock(h.x, h.y, h.z);
+    if (!def(num).state.powered) setPowerState(world, h.x, h.y, h.z, withState(num, { powered: true }));
+    schedule(world, h.x, h.y, h.z, 10);
+  }
 });
 registerScheduledTick('coffre_piege', ({ world, x, y, z, num }) => {
   const k = posKey(x, y, z);

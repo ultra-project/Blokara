@@ -1293,6 +1293,32 @@ function stylePixel(def, fi, x, y, col, k, flat) {
     if ((px === 1 || px === 14) && py % 4 === 2) return [col, 1.3];
     return [col, g * (rim ? 0.7 : 1) * (top && d >= 5 && d < 6 ? 0.7 : 1)];
   }
+  if (P === 'hay' && st === 6) {
+    // Tonneau debout : douelles bombées cerclées de fer ; dessus, le fond avec sa bonde (TerrainMaterial.js).
+    if (top) {
+      const qx = px + 0.5 - 8, qy = py + 0.5 - 8, d = Math.hypot(qx, qy);
+      if (d > 6.2) {
+        const a = (Math.atan2(qy, qx) + Math.PI) / (2 * Math.PI) * 18;
+        return [col, (0.74 + 0.22 * hashPix(Math.floor(a), 0, 3)) * (a % 1 < 0.12 ? 0.55 : 1) * (d > 8.2 ? 0.8 : 1)];
+      }
+      if (d > 5.3) return [col, 0.46];
+      const b = Math.hypot(px + 0.5 - 8, py + 0.5 - 11.5);
+      if (b < 1.6) return [[0.42, 0.28, 0.15], 1];
+      if (b < 2.3) return [col, 0.5];
+      const bx = px - 1;
+      return [col, (0.92 + 0.18 * hashPix(Math.floor(bx / 4), 1, 5)) * ((bx % 4 + 4) % 4 === 0 ? 0.6 : 1) * g];
+    }
+    const ls = px % 4, curve = 0.8 + 0.28 * Math.sin(Math.PI * (px + 0.5) / 16);
+    const hv = 15 - py;
+    if ([1, 2, 13, 14, 5, 10].includes(hv)) {
+      if ((hv === 2 || hv === 14) && ls === 2) return [[0.62, 0.62, 0.66], curve];
+      return [[0.4, 0.4, 0.43], curve * (hv === 1 || hv === 13 || hv === 5 ? 1.28 : hv === 10 ? 0.95 : 0.82)];
+    }
+    let d = curve * (0.86 + 0.22 * hashPix(px >> 2, 2, 7)) * g;
+    if (ls === 0) d *= 0.55; else if (ls === 1) d *= 1.08;
+    if (hv === 0 || hv === 15) d *= 0.72;
+    return [col, d];
+  }
   if (P === 'hay' && st === 4) {
     if (top) {
       if (px <= 1 || py <= 1 || px >= 14 || py >= 14) return [def.side, rim ? 0.6 : g];

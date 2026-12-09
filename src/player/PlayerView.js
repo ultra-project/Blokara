@@ -182,7 +182,9 @@ export class PlayerView {
     events.on('container:open', (e) => {
       if (!isRummaged(e.num)) return;
       this.rummageOn = true;
-      this.chestAt = { x: e.x + 0.5, y: e.y + 0.6, z: e.z + 0.5 };
+      const hs = e.halves ?? [e];
+      const mx = hs.reduce((a, h) => a + h.x, 0) / hs.length, mz = hs.reduce((a, h) => a + h.z, 0) / hs.length;
+      this.chestAt = { x: mx + 0.5, y: e.y + 0.6, z: mz + 0.5 };
     });
     events.on('container:close', () => { this.rummageOn = false; });
     events.on('chest:rummage', () => { this.grab = 1; this.grabSide = -this.grabSide; });
@@ -623,20 +625,8 @@ export class PlayerView {
     x = ease(x, 0.16, P.drink); y = ease(y, -0.2 + Math.abs(shake(0.03, 9)), P.drink); z = ease(z, -0.55, P.drink);
     rx += 0.95 * P.drink;
 
-    // Fouille : la main descend devant soi, plonge dans le coffre et remue ; un objet pris ou rangé
-    // la fait plonger plus bas puis ressortir d'un coup sec.
+    // Fouille : voir reachIntoChest (le bras part de l'épaule et plonge dans le coffre).
     const R = smooth(this.rummage);
-    if (R > 0.001) {
-      const g = rummageGrab(this.grab);
-      const dig = Math.sin(time * 7.5), dig2 = Math.sin(time * 3.7 + 1.1);
-      // À gauche, vers le coffre (l'écran du coffre est à droite) ; l'avant-bras plonge dedans.
-      x = ease(x, -0.64 + dig2 * 0.06 - g * 0.05 * this.grabSide, R);
-      y = ease(y, -0.17 + Math.abs(dig) * 0.035 - g * 0.12, R);
-      z = ease(z, -0.95 - g * 0.1, R);
-      rx += R * (0.2 + dig * 0.1 - g * 0.3);
-      ry += R * 0.4;
-      rz += R * (dig2 * 0.12 + g * 0.25 * this.grabSide);
-    }
 
     // Arc : de la hanche à la ligne de visée ; la main d'arc pousse pendant que l'autre tire ; à pleine
     // tension le bras fatigue et tremble ; à la décoche l'arc part en avant et bascule.
@@ -671,6 +661,7 @@ export class PlayerView {
     this.armHolder.visible = !held;
     this.armR1.visible = false;
     this.armL1.visible = false;
+    if (this.reachIntoChest(R, time)) return;
     if (held && bow) this.updateBow1(held, rel);
     else if (held) {
       const g = held.group;
@@ -727,6 +718,40 @@ export class PlayerView {
     else if (held) tintHeldItem(held, k);
     this.armMaterial.color.setScalar(k);
     this.weaponArmMaterial.color.setScalar(k);
+  }
+
+  /**
+   * Fouille à la 1re personne : l'objet tenu disparaît, le bras droit part de l'épaule (hors de l'écran,
+   * en bas à droite) et la main plonge dans l'ouverture du coffre, là où on la voit à l'écran ; elle
+   * remue, et chaque objet pris la fait plonger plus bas puis ressortir. Rend vrai si le bras est posé.
+   */
+  reachIntoChest(R, time) {
+    if (R < 0.02 || !this.chestAt) return false;
+    // Ouverture du coffre à l'écran (caméra du monde), reportée à faible profondeur dans la scène de la
+    // main : le bras, plus long que la moitié de l'écran à cette distance, sort toujours par le bas.
+    this.camera.updateMatrixWorld();
+    _v4.set(this.chestAt.x, this.chestAt.y, this.chestAt.z).project(this.camera);
+    if (_v4.z > 1 || Math.abs(_v4.x) > 1.3 || Math.abs(_v4.y) > 1.3) return false;
+    const depth = 0.32;
+    const ty = Math.tan((this.handCamera.fov * Math.PI) / 360);
+    const g = rummageGrab(this.grab);
+    const dig = Math.sin(time * 7.5), dig2 = Math.sin(time * 3.7 + 1.1);
+    const hand = _v3.set(_v4.x * ty * this.handCamera.aspect * depth, _v4.y * ty * depth, -depth);
+    // Repos : la main sort de l'écran par le bas ; fouille : elle monte jusqu'à l'ouverture et remue.
+    hand.y += (1 - R) * -0.3 + Math.abs(dig) * 0.012 - g * 0.03;
+    hand.x += dig2 * 0.02 - g * 0.012 * this.grabSide;
+    hand.z -= g * 0.03;
+    const shoulder = _v2.set(0.26, -0.38, 0.3);
+    this.rig.visible = false;
+    this.armR1.visible = true;
+    this.armR1.scale.setScalar(0.38);
+    this.placeArm(this.armR1, hand.clone(), shoulder.clone(), _v1.set(-0.3, 0, -1).normalize());
+    this.armR1.rotateY(dig * 0.15); // le poignet tourne en fouillant
+    this.copyWorldLights();
+    const k = 0.22 + 0.9 * this.light;
+    this.armMaterial.color.setScalar(k);
+    this.weaponArmMaterial.color.setScalar(k);
+    return true;
   }
 
   /** Arc à la 1re personne : branches, corde tirée par la main droite, flèche encochée, décoche. */

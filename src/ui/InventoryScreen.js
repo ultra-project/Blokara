@@ -325,6 +325,7 @@ export class InventoryScreen {
     } else if (k === 'coffre') {
       // Coffre (27 cases), coffre piégé, malle, entonnoir (5), distributeur et lanceur (3×3).
       title = CONTAINER_TITLES[this.be.block] ?? 'Coffre';
+      if (this.be.double) title = this.be.block === 'malle_voyage' ? 'Grande malle' : `Grand ${title.charAt(0).toLowerCase()}${title.slice(1)}`;
       const n = this.be.slots.length;
       const cols = n === 9 ? 3 : n < 9 ? n : 9;
       const cells = grid(this.be.slots.map((_, i) => slot(this.arrayRef('chest', this.be.slots, i))), cols);
