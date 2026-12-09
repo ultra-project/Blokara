@@ -17,7 +17,7 @@
 // carrés. Les éclats sont dessinés avec le shader du terrain : un maillage instancié par bloc et par
 // coin (huitième de cube), soit quelques appels de dessin pour des centaines de morceaux.
 import * as THREE from 'three';
-import { BLOCK_DEFS, isSolid } from '../world/blocks.js';
+import { BLOCK, BLOCK_DEFS, isSolid } from '../world/blocks.js';
 import { CHUNK_HEIGHT, MIN_Y } from '../world/constants.js';
 import { buildChunkMesh, PAD, paddedIndex } from '../world/mesher.js';
 import { getTerrainMaterial, terrainGeometry } from '../player/heldItem.js';
@@ -188,6 +188,54 @@ export class TreeFalls {
     this._s = new THREE.Vector3();
     this._t = new THREE.Matrix4();
     this._q2 = new THREE.Quaternion();
+  }
+
+  /**
+   * Objets à préchauffer pendant le chargement (render/warmObjects.js) : l'arbre qui tombe (shader du
+   * terrain, ombres portées et reçues) et ses éclats (même shader, en version instanciée, qui est un
+   * autre programme). Sans cela, leur première compilation gelait le jeu au premier arbre abattu.
+   */
+  warmObjects() {
+    const material = getTerrainMaterial();
+    const geo = material && terrainGeometry(BLOCK.FEUILLES_CHENE);
+    if (!geo) return [];
+    const tree = new THREE.Mesh(geo, material);
+    tree.castShadow = true;
+    tree.receiveShadow = true;
+    tree.frustumCulled = false;
+    const frags = new THREE.InstancedMesh(geo, material, 1);
+    frags.castShadow = true;
+    frags.frustumCulled = false;
+    frags.setMatrixAt(0, new THREE.Matrix4());
+    return [tree, frags];
+  }
+
+  /**
+   * Amorce, à appeler à chaque image pendant le chargement : l'arbre et ses éclats sont vraiment
+   * dessinés quelques images (minuscules, devant la caméra, ombres comprises). Compiler un shader ne
+   * suffit pas : certains pilotes (ANGLE sur Direct3D, rendu logiciel) préparent encore le programme
+   * au premier dessin d'une nouvelle disposition de sommets (version instanciée), ce qui gelait le jeu
+   * plus d'une seconde au premier arbre abattu puis au premier éclat.
+   */
+  prime(camera) {
+    if (this.primed || !this.scene) return;
+    if (!this.primer) {
+      this.primer = this.warmObjects();
+      if (!this.primer.length) { this.primed = true; return; }
+      this.primeFrames = 0;
+      for (const o of this.primer) this.scene.add(o);
+    }
+    const dir = camera.getWorldDirection(this._v);
+    for (const o of this.primer) {
+      o.position.copy(camera.position).addScaledVector(dir, 2);
+      o.scale.setScalar(0.002);
+      if (o.isInstancedMesh) { o.setMatrixAt(0, this._m.makeScale(0.002, 0.002, 0.002).setPosition(o.position)); o.position.set(0, 0, 0); o.scale.setScalar(1); o.instanceMatrix.needsUpdate = true; }
+    }
+    if (++this.primeFrames > 4) {
+      for (const o of this.primer) o.removeFromParent();
+      this.primer = null;
+      this.primed = true;
+    }
   }
 
   get count() { return this.falls.length; }
