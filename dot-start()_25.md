@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "buildGoals"
-location: "L153"
+community: "ChaseGoal"
+location: "L517"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/ChaseGoal
 ---
 
 # .start()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
+- [[ExplodeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

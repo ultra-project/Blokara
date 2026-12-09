@@ -1,22 +1,18 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "PlayerView.js"
-location: "L73"
+community: "ParticleSystem"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/ParticleSystem
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
-- [[Spring]] - `calls` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
-- [[isRummaged()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

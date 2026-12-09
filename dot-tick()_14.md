@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "IdleLookGoal"
-location: "L191"
+community: "Stats"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IdleLookGoal
+  - community/Stats
 ---
 
 # .tick()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[dot-save()]] - `calls` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IdleLookGoal
+#graphify/code #graphify/EXTRACTED #community/Stats

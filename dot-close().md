@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "Chat"
-location: "L38"
+community: "Sheet"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/Sheet
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_13]] - `calls` [EXTRACTED]
-- [[dot-onClose()]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-constructor()_20]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/Sheet

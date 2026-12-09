@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "three"
-location: "L69"
+community: "buildGoals"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/buildGoals
 ---
 
 # .tick()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-begin()]] - `calls` [EXTRACTED]
+- [[dot-release()_1]] - `calls` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/buildGoals

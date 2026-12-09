@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "Player.js"
-location: "L130"
+community: "events.js"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/eventsjs
 ---
 
 # drinkMessage()
@@ -17,4 +17,4 @@ tags:
 - [[potions.js]] - `contains` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/vegetation.test.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # vegetation.test.js
@@ -42,8 +42,8 @@ tags:
 - [[spritePixels()]] - `imports` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
-- [[tinyWorld()_2]] - `contains` [EXTRACTED]
+- [[tinyWorld()_1]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

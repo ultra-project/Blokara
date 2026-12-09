@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "elise-entities.test.js"
-location: "L3884"
+location: "L4152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,12 +12,12 @@ tags:
 # buildModel()
 
 ## Connections
-- [[dot-attach()_3]] - `calls` [EXTRACTED]
-- [[dot-attach()_4]] - `calls` [EXTRACTED]
 - [[dot-attach()_2]] - `calls` [EXTRACTED]
-- [[dot-attach()_1]] - `calls` [EXTRACTED]
-- [[dot-constructor()_54]] - `calls` [EXTRACTED]
-- [[dot-constructor()_40]] - `calls` [EXTRACTED]
+- [[dot-attach()_3]] - `calls` [EXTRACTED]
+- [[dot-attach()]] - `calls` [EXTRACTED]
+- [[dot-attach()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_81]] - `calls` [EXTRACTED]
+- [[dot-constructor()_44]] - `calls` [EXTRACTED]
 - [[dot-prepare()_1]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
@@ -29,6 +29,7 @@ tags:
 - [[Vehicle.js]] - `imports` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
+- [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[dragons.test.js]] - `imports` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
@@ -37,6 +38,7 @@ tags:
 - [[models.js]] - `contains` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
+- [[parts()]] - `calls` [EXTRACTED]
 - [[player.test.js]] - `calls` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]

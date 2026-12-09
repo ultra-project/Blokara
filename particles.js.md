@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "particles.js"
+community: "enchantTable.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/enchantTablejs
 ---
 
 # particles.js
@@ -29,9 +29,9 @@ tags:
 - [[mobMid()]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_1]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 - [[rune()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[waterfalls.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

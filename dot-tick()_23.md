@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "Mob"
-location: "L18"
+community: "buildGoals"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/buildGoals
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-think()]] - `calls` [INFERRED]
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[StingGoal]] - `method` [EXTRACTED]
+- [[offset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/buildGoals

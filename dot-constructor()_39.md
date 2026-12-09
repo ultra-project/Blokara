@@ -1,17 +1,24 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Mob.js"
-location: "L306"
+community: "InventoryScreen"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/InventoryScreen
 ---
 
 # .constructor()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[dot-fit()]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[dot-paintOver()]] - `calls` [EXTRACTED]
+- [[dot-placeBook()]] - `calls` [EXTRACTED]
+- [[dot-renderFooter()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `calls` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

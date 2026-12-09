@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "EnchantTables"
-location: "L572"
+community: "blockAnimations.test.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/blockAnimationstestjs
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "ChaseGoal"
-location: "L518"
+community: "Fireball"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/Fireball
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-chase()]] - `calls` [EXTRACTED]
-- [[ExplodeGoal]] - `method` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/Fireball

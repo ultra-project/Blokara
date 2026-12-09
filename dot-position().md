@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "three"
-location: "L65"
+community: "Mob"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Mob
 ---
 
 # .position()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Mob

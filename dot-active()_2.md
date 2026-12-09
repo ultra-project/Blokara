@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Mob"
-location: "L46"
+community: "events.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/eventsjs
 ---
 
 # .active()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -12,7 +12,7 @@ tags:
 # stateOf()
 
 ## Connections
-- [[dot-start()_18]] - `calls` [EXTRACTED]
+- [[dot-start()_27]] - `calls` [EXTRACTED]
 - [[addCompost()]] - `calls` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]

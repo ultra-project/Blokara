@@ -23,6 +23,7 @@ tags:
 - [[coffres.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
+- [[creatures-lot6c.test.js]] - `imports_from` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
 - [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[dragons.test.js]] - `imports_from` [EXTRACTED]

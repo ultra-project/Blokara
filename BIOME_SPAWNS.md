@@ -2,7 +2,7 @@
 source_file: "src/entity/spawning.js"
 type: "code"
 community: "elise-entities.test.js"
-location: "L128"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
+- [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[dragons.test.js]] - `imports` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports` [EXTRACTED]

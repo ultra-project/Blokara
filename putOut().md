@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.js"
+community: "fire.test.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/firetestjs
 ---
 
 # putOut()
@@ -17,4 +17,4 @@ tags:
 - [[fireTick()]] - `calls` [EXTRACTED]
 - [[posKey()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/firetestjs

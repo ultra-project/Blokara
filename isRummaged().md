@@ -12,7 +12,7 @@ tags:
 # isRummaged()
 
 ## Connections
-- [[dot-constructor()_54]] - `calls` [EXTRACTED]
+- [[dot-constructor()_81]] - `calls` [EXTRACTED]
 - [[PlayerView.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 

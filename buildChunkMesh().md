@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "BLOCK"
+community: "mesher.js"
 location: "L594"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/mesherjs
 ---
 
 # buildChunkMesh()
 
 ## Connections
-- [[at()_1]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[chunkWorker.js]] - `imports` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/mesherjs

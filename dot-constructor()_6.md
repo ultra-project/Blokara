@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "particles.js"
-location: "L23"
+community: "EatGrassGoal"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/EatGrassGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[EatGrassGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/EatGrassGoal

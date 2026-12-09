@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "IdleLookGoal"
-location: "L182"
+community: "FollowParentGoal"
+location: "L292"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IdleLookGoal
+  - community/FollowParentGoal
 ---
 
 # .canContinue()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[FollowParentGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IdleLookGoal
+#graphify/code #graphify/EXTRACTED #community/FollowParentGoal

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "three"
+community: "EntityManager.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/EntityManagerjs
 ---
 
 # PICKUP_DELAY_PLAYER
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ItemEntity.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

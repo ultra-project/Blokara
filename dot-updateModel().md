@@ -12,14 +12,14 @@ tags:
 # .updateModel()
 
 ## Connections
-- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
 - [[dot-updateBow3()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[animateModel()]] - `calls` [EXTRACTED]
 - [[applyArmor()]] - `calls` [EXTRACTED]
 - [[releaseFollow()]] - `calls` [EXTRACTED]
 - [[rummageGrab()]] - `calls` [EXTRACTED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
 - [[tintArmor()]] - `calls` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "src/items/spawnEggs.js"
 type: "code"
 community: "elise-entities.test.js"
-location: "L114"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
+- [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
 - [[spawnEggItems()]] - `calls` [EXTRACTED]
 - [[spawnEggs.js]] - `contains` [EXTRACTED]

@@ -1,0 +1,21 @@
+---
+source_file: "src/entity/models.js"
+type: "code"
+community: "headPainter"
+location: "L3836"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/headPainter
+---
+
+# bigNose()
+
+## Connections
+- [[conjureur()]] - `calls` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
+- [[pourfendeur()]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/headPainter

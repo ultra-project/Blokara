@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # faune.js
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
 - [[DIM_TICKS]] - code - src/gameplay/faune.js
@@ -17,6 +17,7 @@ members: 15
 - [[PUFF_RANGE]] - code - src/gameplay/faune.js
 - [[TRUST_CHANCE]] - code - src/gameplay/faune.js
 - [[biomeUnder()]] - code - src/gameplay/faune.js
+- [[climateOf()]] - code - src/entity/species.js
 - [[faune.js]] - code - src/gameplay/faune.js
 - [[frogVariantFor()]] - code - src/gameplay/faune.js
 - [[hooks.js]] - code - src/entity/hooks.js
@@ -32,17 +33,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 3 edges to [[_COMMUNITY_commerce.js]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_attelage.js]]
+- 3 edges to [[_COMMUNITY_commerce.js]]
 - 3 edges to [[_COMMUNITY_morts-vivants.js]]
 - 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_illageois.js]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
 
 ## Top bridge nodes
-- [[hooks.js]] - degree 7, connects to 4 communities
-- [[ENTITY_TICKERS]] - degree 6, connects to 4 communities
+- [[hooks.js]] - degree 8, connects to 5 communities
+- [[ENTITY_TICKERS]] - degree 7, connects to 5 communities
 - [[MOB_INTERACTIONS]] - degree 6, connects to 4 communities
 - [[faune.js]] - degree 20, connects to 3 communities
-- [[metamorphose()]] - degree 5, connects to 1 community
+- [[climateOf()]] - degree 5, connects to 3 communities

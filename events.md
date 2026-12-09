@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "blocks.js"
+community: "events.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/eventsjs
 ---
 
 # events
@@ -20,6 +20,7 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[Tutorial.js]] - `imports` [EXTRACTED]
+- [[ai-illageois.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `imports` [EXTRACTED]
 - [[attelage.js]] - `imports` [EXTRACTED]
 - [[attelage.test.js]] - `imports` [EXTRACTED]
@@ -29,6 +30,7 @@ tags:
 - [[blocs.js]] - `imports` [EXTRACTED]
 - [[commerce.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
+- [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
@@ -43,6 +45,7 @@ tags:
 - [[fonctionnels.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
+- [[illageois.js]] - `imports` [EXTRACTED]
 - [[livres.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[mobilier.js]] - `imports` [EXTRACTED]
@@ -69,4 +72,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

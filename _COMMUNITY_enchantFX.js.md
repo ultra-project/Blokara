@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_enchanting.js]]
 
 ## Top bridge nodes

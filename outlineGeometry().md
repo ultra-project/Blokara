@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".constructor"
-location: "L1162"
+community: ".updateTarget"
+location: "L1163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/updateTarget
 ---
 
 # outlineGeometry()
 
 ## Connections
-- [[dot-updateTarget()_1]] - `calls` [EXTRACTED]
+- [[dot-updateTarget()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[createHighlight()]] - `calls` [EXTRACTED]
 - [[outlineBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/updateTarget

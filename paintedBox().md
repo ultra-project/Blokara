@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-alloc()]] - `calls` [INFERRED]
-- [[dot-set()_1]] - `calls` [INFERRED]
+- [[dot-set()]] - `calls` [INFERRED]
 - [[grain()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]

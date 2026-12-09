@@ -2,7 +2,7 @@
 source_file: "src/entity/ai.js"
 type: "code"
 community: "Goal"
-location: "L708"
+location: "L872"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .canStart()
 
 ## Connections
-- [[BarterGoal]] - `method` [EXTRACTED]
+- [[CounselGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Goal

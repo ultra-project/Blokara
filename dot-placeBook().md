@@ -12,8 +12,8 @@ tags:
 # .placeBook()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_56]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_39]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

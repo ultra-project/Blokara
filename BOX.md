@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "harness.js"
-location: "L86"
+community: "Mob.js"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/Mobjs
 ---
 
 # BOX
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[harness.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,19 +1,22 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "t"
-location: "L7"
+community: "PlayerView.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[Spring]] - `calls` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
+- [[isRummaged()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

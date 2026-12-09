@@ -1,20 +1,23 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "BlockReader"
-location: "L116"
+community: "Player.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Playerjs
 ---
 
 # .add()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
-- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-spawnDrop()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Playerjs

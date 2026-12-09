@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "LucineGoal"
-location: "L105"
+community: "FollowPartnerGoal"
+location: "L893"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/FollowPartnerGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-drop()]] - `calls` [EXTRACTED]
-- [[dot-findItem()]] - `calls` [EXTRACTED]
-- [[dot-wander()]] - `calls` [EXTRACTED]
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal

@@ -1,28 +1,39 @@
 ---
 type: community
-members: 15
+members: 26
 ---
 
 # ChaseGoal
 
-**Members:** 15 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[dot-canStart()_26]] - code - src/entity/ai.js
+- [[dot-canContinue()_21]] - code - src/entity/ai.js
+- [[dot-canStart()_24]] - code - src/entity/ai.js
+- [[dot-canStart()_25]] - code - src/entity/ai.js
 - [[dot-chase()]] - code - src/entity/ai.js
-- [[dot-constructor()_103]] - code - src/entity/ai.js
-- [[dot-constructor()_104]] - code - src/entity/ai.js
-- [[dot-constructor()_105]] - code - src/entity/ai.js
+- [[dot-constructor()_83]] - code - src/entity/ai.js
+- [[dot-constructor()_84]] - code - src/entity/ai.js
+- [[dot-constructor()_85]] - code - src/entity/ai.js
+- [[dot-constructor()_86]] - code - src/entity/ai.js
+- [[dot-constructor()_87]] - code - src/entity/ai.js
+- [[dot-start()_24]] - code - src/entity/ai.js
+- [[dot-start()_25]] - code - src/entity/ai.js
 - [[dot-start()_26]] - code - src/entity/ai.js
-- [[dot-start()_27]] - code - src/entity/ai.js
-- [[dot-start()_28]] - code - src/entity/ai.js
+- [[dot-stop()_23]] - code - src/entity/ai.js
+- [[dot-stop()_24]] - code - src/entity/ai.js
 - [[dot-stop()_25]] - code - src/entity/ai.js
-- [[dot-stop()_26]] - code - src/entity/ai.js
-- [[dot-tick()_39]] - code - src/entity/ai.js
-- [[dot-tick()_40]] - code - src/entity/ai.js
+- [[dot-tick()_34]] - code - src/entity/ai.js
+- [[dot-tick()_35]] - code - src/entity/ai.js
+- [[dot-tick()_36]] - code - src/entity/ai.js
+- [[dot-tick()_37]] - code - src/entity/ai.js
 - [[ChaseGoal]] - code - src/entity/ai.js
 - [[ExplodeGoal]] - code - src/entity/ai.js
+- [[MeleeGoal]] - code - src/entity/ai.js
 - [[RangedGoal]] - code - src/entity/ai.js
+- [[SlimeGoal]] - code - src/entity/ai.js
+- [[heightOf()]] - code - src/entity/ai.js
+- [[widthOf()]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_buildGoals]]
-- 1 edge to [[_COMMUNITY_Goal]]
-- 1 edge to [[_COMMUNITY_SlimeGoal]]
+- 7 edges to [[_COMMUNITY_buildGoals]]
+- 7 edges to [[_COMMUNITY_ai.js]]
+- 4 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_Goal]]
 
 ## Top bridge nodes
-- [[ChaseGoal]] - degree 10, connects to 2 communities
-- [[ExplodeGoal]] - degree 8, connects to 2 communities
-- [[RangedGoal]] - degree 7, connects to 2 communities
-- [[dot-chase()]] - degree 4, connects to 1 community
+- [[SlimeGoal]] - degree 9, connects to 4 communities
+- [[ChaseGoal]] - degree 13, connects to 3 communities
+- [[ExplodeGoal]] - degree 8, connects to 3 communities
+- [[RangedGoal]] - degree 7, connects to 3 communities
+- [[MeleeGoal]] - degree 6, connects to 3 communities

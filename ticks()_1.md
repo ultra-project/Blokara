@@ -12,7 +12,7 @@ tags:
 # ticks()
 
 ## Connections
-- [[dot-tick()_20]] - `calls` [INFERRED]
+- [[dot-tick()_17]] - `calls` [INFERRED]
 - [[dynamite.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/dynamitetestjs

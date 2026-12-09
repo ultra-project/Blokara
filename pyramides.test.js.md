@@ -1,12 +1,12 @@
 ---
 source_file: "tests/pyramides.test.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/constantsjs
 ---
 
 # pyramides.test.js
@@ -18,7 +18,7 @@ tags:
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_2]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[TerrainGenerator]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
 - [[all]] - `contains` [EXTRACTED]
@@ -26,14 +26,14 @@ tags:
 - [[biomes.js]] - `imports_from` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[cache_8]] - `contains` [EXTRACTED]
-- [[chunk()_4]] - `contains` [EXTRACTED]
+- [[cache_4]] - `contains` [EXTRACTED]
+- [[chunk()_3]] - `contains` [EXTRACTED]
 - [[commands.js]] - `imports_from` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[g_3]] - `contains` [EXTRACTED]
-- [[hash()_6]] - `contains` [EXTRACTED]
+- [[hash()_3]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[key()_6]] - `contains` [EXTRACTED]
+- [[key()_4]] - `contains` [EXTRACTED]
 - [[nearest()_2]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_crypto]] - `imports_from` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[runCommand()]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

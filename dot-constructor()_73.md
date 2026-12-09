@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "HoverGoal"
-location: "L13"
+community: "t"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HoverGoal
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[dot-close()_4]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HoverGoal
+#graphify/code #graphify/EXTRACTED #community/t

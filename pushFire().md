@@ -12,7 +12,7 @@ tags:
 # pushFire()
 
 ## Connections
-- [[at()_1]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
 - [[pushQuad()]] - `calls` [EXTRACTED]

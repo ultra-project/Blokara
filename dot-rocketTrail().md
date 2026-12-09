@@ -2,7 +2,7 @@
 source_file: "src/render/particles.js"
 type: "code"
 community: "ParticleSystem"
-location: "L1072"
+location: "L1307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,6 +15,6 @@ tags:
 - [[dot-smoke()]] - `calls` [EXTRACTED]
 - [[dot-spark()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

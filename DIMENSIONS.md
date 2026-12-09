@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "main.js"
+community: "constants.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/constantsjs
 ---
 
 # DIMENSIONS
@@ -15,4 +15,4 @@ tags:
 - [[dimensions.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

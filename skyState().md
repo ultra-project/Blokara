@@ -12,7 +12,7 @@ tags:
 # skyState()
 
 ## Connections
-- [[dot-update()_18]] - `calls` [EXTRACTED]
+- [[dot-update()_17]] - `calls` [EXTRACTED]
 - [[Hud.js]] - `imports` [EXTRACTED]
 - [[Menus.js]] - `imports` [EXTRACTED]
 - [[SkyClock.js]] - `contains` [EXTRACTED]

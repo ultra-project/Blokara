@@ -1,25 +1,20 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "mesher.js"
-location: "L541"
+community: "at"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/at
 ---
 
 # at()
 
 ## Connections
-- [[buildChunkMesh()]] - `calls` [EXTRACTED]
-- [[cornerLight()]] - `calls` [EXTRACTED]
-- [[liquidCorner()]] - `calls` [EXTRACTED]
-- [[mesher.js]] - `contains` [EXTRACTED]
-- [[paddedIndex()]] - `calls` [EXTRACTED]
-- [[pushBox()]] - `calls` [EXTRACTED]
-- [[pushFire()]] - `calls` [EXTRACTED]
-- [[pushLiquid()]] - `calls` [EXTRACTED]
-- [[pushModel()]] - `calls` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[chunk()_1]] - `calls` [EXTRACTED]
+- [[key()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/at

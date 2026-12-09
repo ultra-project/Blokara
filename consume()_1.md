@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.js"
+community: "fire.test.js"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/firetestjs
 ---
 
 # consume()
@@ -18,4 +18,4 @@ tags:
 - [[ignite()]] - `calls` [EXTRACTED]
 - [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/firetestjs

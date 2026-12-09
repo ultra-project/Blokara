@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "SignEditor"
-location: "L46"
+community: "Keybinds"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SignEditor
+  - community/Keybinds
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_14]] - `calls` [EXTRACTED]
-- [[dot-onClose()_1]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
+- [[dot-constructor()_28]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SignEditor
+#graphify/code #graphify/EXTRACTED #community/Keybinds

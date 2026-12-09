@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "music.js"
-location: "L366"
+community: "ai.js"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/aijs
 ---
 
 # .stop()
 
 ## Connections
-- [[dot-play()_1]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[initAudioAndParticles()]] - `calls` [INFERRED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/aijs

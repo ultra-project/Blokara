@@ -1,21 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L169"
+community: "main.js"
+location: "L26"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/dynamitetestjs
+  - graphify/EXTRACTED
+  - community/mainjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_3]] - `calls` [INFERRED]
-- [[dot-render()_4]] - `calls` [INFERRED]
-- [[dot-tick()_20]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

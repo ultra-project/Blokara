@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "chestAnimations.js"
+community: "ChestAnimations"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/ChestAnimations
 ---
 
 # pixelTexture()
@@ -15,4 +15,4 @@ tags:
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
 - [[textures()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

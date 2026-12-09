@@ -2,7 +2,7 @@
 source_file: "src/entity/Mob.js"
 type: "code"
 community: "Mob"
-location: "L243"
+location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[dot-driveByRider()]] - `calls` [EXTRACTED]
 - [[dot-followPath()]] - `calls` [EXTRACTED]
 - [[dot-sense()]] - `calls` [EXTRACTED]
-- [[dot-tick()_23]] - `calls` [INFERRED]
+- [[dot-tick()_16]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mob

@@ -12,7 +12,7 @@ tags:
 # .go()
 
 ## Connections
-- [[dot-start()_3]] - `calls` [EXTRACTED]
+- [[dot-start()_2]] - `calls` [EXTRACTED]
 - [[dot-tick()_3]] - `calls` [EXTRACTED]
 - [[GoHomeGoal]] - `method` [EXTRACTED]
 

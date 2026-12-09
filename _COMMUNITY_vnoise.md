@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # vnoise
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[arpenteur()]] - code - src/entity/models.js
@@ -24,7 +24,6 @@ members: 29
 - [[groinard()]] - code - src/entity/models.js
 - [[groinard_zombifie()]] - code - src/entity/models.js
 - [[lepisme()]] - code - src/entity/models.js
-- [[lucine()]] - code - src/entity/models.js
 - [[meduse()]] - code - src/entity/models.js
 - [[moussard()]] - code - src/entity/models.js
 - [[phoque()]] - code - src/entity/models.js
@@ -46,15 +45,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 39 edges to [[_COMMUNITY_rgb]]
 - 37 edges to [[_COMMUNITY_models.js]]
-- 37 edges to [[_COMMUNITY_rgb]]
-- 18 edges to [[_COMMUNITY_mul]]
-- 11 edges to [[_COMMUNITY_retintAll]]
-- 9 edges to [[_COMMUNITY_headPainter]]
+- 25 edges to [[_COMMUNITY_mul]]
+- 11 edges to [[_COMMUNITY_headPainter]]
 - 4 edges to [[_COMMUNITY_momie]]
+- 4 edges to [[_COMMUNITY_vacheFroide]]
 
 ## Top bridge nodes
-- [[vnoise()]] - degree 76, connects to 6 communities
+- [[vnoise()]] - degree 83, connects to 6 communities
 - [[glow()]] - degree 14, connects to 4 communities
 - [[rodeur()]] - degree 6, connects to 3 communities
 - [[sentinelle()]] - degree 6, connects to 3 communities

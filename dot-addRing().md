@@ -17,6 +17,6 @@ tags:
 - [[dot-updateFournaise()]] - `calls` [EXTRACTED]
 - [[dot-warmObjects()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

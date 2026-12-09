@@ -1,0 +1,19 @@
+---
+source_file: "src/ui/CurseFlash.js"
+type: "code"
+community: "main.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/mainjs
+---
+
+# CurseFlash.js
+
+## Connections
+- [[drawCurseFace()]] - `contains` [EXTRACTED]
+- [[main.js]] - `imports_from` [EXTRACTED]
+- [[showCurseFlash()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/mainjs

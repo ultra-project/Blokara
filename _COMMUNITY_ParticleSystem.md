@@ -1,11 +1,11 @@
 ---
 type: community
-members: 73
+members: 86
 ---
 
 # ParticleSystem
 
-**Members:** 73 nodes
+**Members:** 86 nodes
 
 ## Members
 - [[dot-archeoFound()]] - code - src/render/particles.js
@@ -18,21 +18,26 @@ members: 73
 - [[dot-bubble()]] - code - src/render/particles.js
 - [[dot-bundleEmpty()]] - code - src/render/particles.js
 - [[dot-burnUp()]] - code - src/render/particles.js
+- [[dot-castStart()]] - code - src/render/particles.js
+- [[dot-casting()]] - code - src/render/particles.js
 - [[dot-chip()]] - code - src/render/particles.js
-- [[dot-clear()_2]] - code - src/render/particles.js
-- [[dot-constructor()_31]] - code - src/render/particles.js
-- [[dot-constructor()_32]] - code - src/render/particles.js
-- [[dot-count()_1]] - code - src/render/particles.js
+- [[dot-clear()_4]] - code - src/render/particles.js
+- [[dot-constructor()_53]] - code - src/render/particles.js
+- [[dot-constructor()_54]] - code - src/render/particles.js
+- [[dot-count()_2]] - code - src/render/particles.js
 - [[dot-curePulse()]] - code - src/render/particles.js
 - [[dot-cured()]] - code - src/render/particles.js
 - [[dot-curing()]] - code - src/render/particles.js
-- [[dot-dispose()_1]] - code - src/render/particles.js
+- [[dot-curse()]] - code - src/render/particles.js
+- [[dot-dispose()_2]] - code - src/render/particles.js
 - [[dot-dust()]] - code - src/render/particles.js
 - [[dot-ember()]] - code - src/render/particles.js
 - [[dot-emerge()]] - code - src/render/particles.js
 - [[dot-emerging()]] - code - src/render/particles.js
-- [[dot-emitAmbient()]] - code - src/render/particles.js
+- [[dot-emitAmbient()_1]] - code - src/render/particles.js
 - [[dot-explosion()]] - code - src/render/particles.js
+- [[dot-fangRise()]] - code - src/render/particles.js
+- [[dot-fangSnap()]] - code - src/render/particles.js
 - [[dot-fireOut()]] - code - src/render/particles.js
 - [[dot-fireSmoke()]] - code - src/render/particles.js
 - [[dot-fireSpread()]] - code - src/render/particles.js
@@ -44,12 +49,14 @@ members: 73
 - [[dot-ignite()]] - code - src/render/particles.js
 - [[dot-inkCloud()]] - code - src/render/particles.js
 - [[dot-kill()]] - code - src/render/particles.js
+- [[dot-laserCharge()]] - code - src/render/particles.js
+- [[dot-laserFire()]] - code - src/render/particles.js
 - [[dot-lavaPop()]] - code - src/render/particles.js
 - [[dot-leashAttach()]] - code - src/render/particles.js
 - [[dot-leashKnot()]] - code - src/render/particles.js
 - [[dot-leashSnap()]] - code - src/render/particles.js
 - [[dot-lepismeOut()]] - code - src/render/particles.js
-- [[dot-lightAt()]] - code - src/render/particles.js
+- [[dot-lightAt()_2]] - code - src/render/particles.js
 - [[dot-metamorph()]] - code - src/render/particles.js
 - [[dot-mobDeath()]] - code - src/render/particles.js
 - [[dot-mobEffect()]] - code - src/render/particles.js
@@ -57,30 +64,36 @@ members: 73
 - [[dot-mount()]] - code - src/render/particles.js
 - [[dot-mountJump()]] - code - src/render/particles.js
 - [[dot-named()]] - code - src/render/particles.js
+- [[dot-nautileDash()]] - code - src/render/particles.js
 - [[dot-potionCloud()]] - code - src/render/particles.js
 - [[dot-potionSplash()]] - code - src/render/particles.js
 - [[dot-puffBurst()]] - code - src/render/particles.js
+- [[dot-roarWave()]] - code - src/render/particles.js
+- [[dot-roaring()]] - code - src/render/particles.js
 - [[dot-rocketTrail()]] - code - src/render/particles.js
 - [[dot-saddle()]] - code - src/render/particles.js
 - [[dot-smoke()]] - code - src/render/particles.js
 - [[dot-spark()]] - code - src/render/particles.js
 - [[dot-spawn()_1]] - code - src/render/particles.js
 - [[dot-spawnLaid()]] - code - src/render/particles.js
-- [[dot-splash()_1]] - code - src/render/particles.js
+- [[dot-splash()]] - code - src/render/particles.js
 - [[dot-sporeBurst()]] - code - src/render/particles.js
 - [[dot-talisman()]] - code - src/render/particles.js
 - [[dot-tradeDone()]] - code - src/render/particles.js
 - [[dot-tradeLevelUp()]] - code - src/render/particles.js
 - [[dot-traderArrive()]] - code - src/render/particles.js
 - [[dot-traderVanish()]] - code - src/render/particles.js
-- [[dot-update()_5]] - code - src/render/particles.js
-- [[dot-update()_6]] - code - src/render/particles.js
+- [[dot-update()_15]] - code - src/render/particles.js
+- [[dot-update()_16]] - code - src/render/particles.js
+- [[dot-vexFade()]] - code - src/render/particles.js
+- [[dot-vexSummoned()]] - code - src/render/particles.js
+- [[dot-vexTrail()]] - code - src/render/particles.js
 - [[dot-zombified()]] - code - src/render/particles.js
 - [[dot-zombifying()]] - code - src/render/particles.js
 - [[ParticlePool]] - code - src/render/particles.js
 - [[ParticleSystem]] - code - src/render/particles.js
 - [[hexRgb()]] - code - src/render/particles.js
-- [[rnd()_1]] - code - src/render/particles.js
+- [[rnd()_3]] - code - src/render/particles.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -90,13 +103,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_audio.test.js]]
-- 4 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_enchantFX.test.js]]
+- 7 edges to [[_COMMUNITY_enchantTable.js]]
+- 4 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_portalOpening.js]]
 
 ## Top bridge nodes
-- [[ParticleSystem]] - degree 72, connects to 4 communities
-- [[rnd()_1]] - degree 60, connects to 2 communities
+- [[ParticleSystem]] - degree 85, connects to 3 communities
 - [[ParticlePool]] - degree 8, connects to 2 communities
+- [[rnd()_3]] - degree 72, connects to 1 community
 - [[hexRgb()]] - degree 6, connects to 1 community

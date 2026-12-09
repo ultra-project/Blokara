@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "Mob.js"
+community: "blockReader.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/blockReaderjs
 ---
 
 # pathfinding.js
 
 ## Connections
-- [[DIRS]] - `contains` [EXTRACTED]
+- [[DIRS_3]] - `contains` [EXTRACTED]
 - [[IS_LAVA]] - `imports` [EXTRACTED]
 - [[LIQUID]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[findPath()]] - `contains` [EXTRACTED]
 - [[floorOffset()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

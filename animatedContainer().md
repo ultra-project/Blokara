@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "ChestAnimations"
+community: "chestAnimations.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/chestAnimationsjs
 ---
 
 # animatedContainer()
@@ -16,4 +16,4 @@ tags:
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

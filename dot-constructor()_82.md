@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "EnchantTables"
-location: "L318"
+community: "PlayerView.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

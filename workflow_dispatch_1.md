@@ -12,6 +12,6 @@ tags:
 # workflow_dispatch
 
 ## Connections
-- [[on_2]] - `contains` [EXTRACTED]
+- [[on_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

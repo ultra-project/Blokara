@@ -1,18 +1,20 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # headPainter
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 ## Members
 - [[agent_antiterroriste()]] - code - src/entity/models.js
 - [[armPainter()]] - code - src/entity/models.js
 - [[avocat()]] - code - src/entity/models.js
+- [[bigNose()]] - code - src/entity/models.js
 - [[brigand()]] - code - src/entity/models.js
 - [[citoyen()]] - code - src/entity/models.js
+- [[conjureur()]] - code - src/entity/models.js
 - [[earOf()]] - code - src/entity/models.js
 - [[gendarme()]] - code - src/entity/models.js
 - [[greffier()]] - code - src/entity/models.js
@@ -22,6 +24,8 @@ members: 18
 - [[legPainter()]] - code - src/entity/models.js
 - [[noseOf()]] - code - src/entity/models.js
 - [[person()]] - code - src/entity/models.js
+- [[pillardHead()]] - code - src/entity/models.js
+- [[pourfendeur()]] - code - src/entity/models.js
 - [[prevenu_en_fuite()]] - code - src/entity/models.js
 - [[rabat()]] - code - src/entity/models.js
 - [[robeCloth()]] - code - src/entity/models.js
@@ -35,14 +39,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_models.js]]
-- 13 edges to [[_COMMUNITY_rgb]]
-- 11 edges to [[_COMMUNITY_mul]]
-- 9 edges to [[_COMMUNITY_vnoise]]
+- 22 edges to [[_COMMUNITY_models.js]]
+- 17 edges to [[_COMMUNITY_rgb]]
+- 14 edges to [[_COMMUNITY_mul]]
+- 11 edges to [[_COMMUNITY_vnoise]]
 
 ## Top bridge nodes
-- [[headPainter()]] - degree 13, connects to 4 communities
+- [[headPainter()]] - degree 14, connects to 4 communities
+- [[pourfendeur()]] - degree 9, connects to 4 communities
 - [[citoyen()]] - degree 8, connects to 4 communities
 - [[greffier()]] - degree 8, connects to 4 communities
 - [[agent_antiterroriste()]] - degree 7, connects to 4 communities
-- [[gendarme()]] - degree 7, connects to 4 communities

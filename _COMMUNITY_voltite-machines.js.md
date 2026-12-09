@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 36
 ---
 
 # voltite-machines.js
 
-**Members:** 37 nodes
+**Members:** 36 nodes
 
 ## Members
 - [[B()_3]] - code - src/gameplay/voltite-machines.js
@@ -31,7 +31,6 @@ members: 37
 - [[insertOne()]] - code - src/gameplay/voltite-machines.js
 - [[now()]] - code - src/gameplay/voltite-machines.js
 - [[onVoltiteFrame()]] - code - src/gameplay/voltite.js
-- [[one()_1]] - code - src/gameplay/voltite.js
 - [[openTrapped]] - code - src/gameplay/voltite-machines.js
 - [[placeLiquid()]] - code - src/gameplay/voltite-machines.js
 - [[posKey()_1]] - code - src/gameplay/voltite-machines.js
@@ -54,25 +53,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_voltite.js]]
-- 11 edges to [[_COMMUNITY_blockIndex]]
-- 9 edges to [[_COMMUNITY_getItem]]
-- 8 edges to [[_COMMUNITY_mobilier.js]]
-- 8 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_Player.js]]
-- 4 edges to [[_COMMUNITY_fonctionnels.js]]
+- 24 edges to [[_COMMUNITY_voltite.js]]
+- 16 edges to [[_COMMUNITY_BLOCK]]
+- 11 edges to [[_COMMUNITY_getItem]]
+- 9 edges to [[_COMMUNITY_mobilier.js]]
+- 6 edges to [[_COMMUNITY_fonctionnels.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_blocs.js]]
+- 2 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_BlockEntities]]
 - 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_fire.test.js]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[voltite-machines.js]] - degree 90, connects to 15 communities
+- [[voltite-machines.js]] - degree 90, connects to 16 communities
 - [[dispense()]] - degree 9, connects to 3 communities
 - [[containerAt()]] - degree 9, connects to 2 communities
 - [[hopperStep()]] - degree 8, connects to 2 communities
-- [[insertOne()]] - degree 6, connects to 2 communities
+- [[fullness()]] - degree 4, connects to 2 communities

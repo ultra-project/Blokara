@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "elise-entities.test.js"
-location: "L3920"
+location: "L4188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-clear()_3]] - `calls` [EXTRACTED]
-- [[dot-detach()_3]] - `calls` [EXTRACTED]
-- [[dot-detach()_4]] - `calls` [EXTRACTED]
-- [[dot-detach()]] - `calls` [EXTRACTED]
+- [[dot-detach()_1]] - `calls` [EXTRACTED]
 - [[dot-detach()_2]] - `calls` [EXTRACTED]
+- [[dot-detach()]] - `calls` [EXTRACTED]
+- [[dot-detach()_4]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
@@ -24,6 +24,7 @@ tags:
 - [[Vehicle.js]] - `imports` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
+- [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[dragons.test.js]] - `imports` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
@@ -32,6 +33,7 @@ tags:
 - [[models.js]] - `contains` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
+- [[parts()]] - `calls` [EXTRACTED]
 - [[player.test.js]] - `calls` [EXTRACTED]
 - [[shapes()]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]

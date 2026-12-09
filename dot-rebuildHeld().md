@@ -12,7 +12,7 @@ tags:
 # .rebuildHeld()
 
 ## Connections
-- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[addGlint()]] - `calls` [EXTRACTED]
 - [[buildBow()]] - `calls` [EXTRACTED]

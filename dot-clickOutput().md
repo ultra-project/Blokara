@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen"
+community: "getItem"
 location: "L939"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/getItem
 ---
 
 # .clickOutput()
@@ -21,4 +21,4 @@ tags:
 - [[same()]] - `calls` [EXTRACTED]
 - [[takeFurnaceXp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/getItem

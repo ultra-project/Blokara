@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-ville.test.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "elise-ville.test.js"
-location: "L11"
+community: "constants.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-villetestjs
+  - community/constantsjs
 ---
 
 # cache
 
 ## Connections
-- [[elise-ville.test.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-villetestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

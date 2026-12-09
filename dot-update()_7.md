@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "SurvivalHud.js"
-location: "L26"
+community: "events.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SurvivalHudjs
+  - community/eventsjs
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SurvivalHudjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

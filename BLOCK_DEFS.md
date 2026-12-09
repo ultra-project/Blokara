@@ -57,6 +57,7 @@ tags:
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `imports` [EXTRACTED]
 - [[i18n.js]] - `imports` [EXTRACTED]
+- [[illageois.js]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]

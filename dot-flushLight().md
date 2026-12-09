@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "blockIndex"
+community: "World"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/World
 ---
 
 # .flushLight()
 
 ## Connections
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
-- [[dot-setBlock()_1]] - `calls` [EXTRACTED]
+- [[dot-setBlock()]] - `calls` [EXTRACTED]
 - [[dot-stitchPending()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/World

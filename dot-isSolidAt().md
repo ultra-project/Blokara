@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "blockIndex"
+community: "simulation-hooks.js"
 location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/simulation-hooksjs
 ---
 
 # .isSolidAt()
 
 ## Connections
-- [[dot-getBlock()_1]] - `calls` [EXTRACTED]
+- [[dot-getBlock()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

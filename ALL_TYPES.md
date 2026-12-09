@@ -2,7 +2,7 @@
 source_file: "src/entity/species.js"
 type: "code"
 community: "three"
-location: "L488"
+location: "L530"
 tags:
   - graphify/code
   - graphify/EXTRACTED

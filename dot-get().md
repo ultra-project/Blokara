@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Player.js"
+community: "BlockEntities"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/BlockEntities
 ---
 
 # .get()
@@ -15,4 +15,4 @@ tags:
 - [[dot-key()]] - `calls` [EXTRACTED]
 - [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/BlockEntities

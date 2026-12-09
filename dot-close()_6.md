@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "t"
+community: "attelage.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/attelagejs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_81]] - `calls` [EXTRACTED]
-- [[dot-onClose()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_76]] - `calls` [EXTRACTED]
+- [[dot-onClose()_3]] - `calls` [EXTRACTED]
 - [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/attelagejs

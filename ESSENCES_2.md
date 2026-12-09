@@ -1,17 +1,18 @@
 ---
-source_file: "tests/nature.test.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L24"
+community: "items/icons.js"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/items/iconsjs
 ---
 
 # ESSENCES
 
 ## Connections
-- [[nature.test.js]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `imports` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

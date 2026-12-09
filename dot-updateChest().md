@@ -18,7 +18,7 @@ tags:
 - [[dot-refreshItems()]] - `calls` [EXTRACTED]
 - [[dot-sparkle()]] - `calls` [EXTRACTED]
 - [[dot-stepLid()]] - `calls` [EXTRACTED]
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ChestAnimations

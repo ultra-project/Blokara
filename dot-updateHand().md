@@ -16,13 +16,13 @@ tags:
 - [[dot-ensureArrow()]] - `calls` [EXTRACTED]
 - [[dot-placeArm()]] - `calls` [EXTRACTED]
 - [[dot-reachIntoChest()]] - `calls` [EXTRACTED]
-- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
 - [[dot-updateBow1()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[ease()]] - `calls` [EXTRACTED]
 - [[holdTremble()]] - `calls` [EXTRACTED]
 - [[releaseFollow()]] - `calls` [EXTRACTED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PlayerViewjs

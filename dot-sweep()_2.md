@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-aabb()]] - `calls` [EXTRACTED]
 - [[dot-boxesIn()]] - `calls` [EXTRACTED]
-- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Player

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Player.js"
+community: "events.js"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/eventsjs
 ---
 
 # .cancel()
@@ -15,4 +15,4 @@ tags:
 - [[Fishing]] - `method` [EXTRACTED]
 - [[initSurvival()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

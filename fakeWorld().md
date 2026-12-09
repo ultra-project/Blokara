@@ -1,18 +1,17 @@
 ---
-source_file: "tests/enchantFX.test.js"
+source_file: "tests/nether.test.js"
 type: "code"
-community: "enchantFX.test.js"
-location: "L10"
+community: "BLOCK"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantFXtestjs
+  - community/BLOCK
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[enchantFX.test.js]] - `contains` [EXTRACTED]
-- [[setup()]] - `calls` [EXTRACTED]
+- [[nether.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

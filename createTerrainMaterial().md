@@ -12,7 +12,7 @@ tags:
 # createTerrainMaterial()
 
 ## Connections
-- [[dot-constructor()_37]] - `calls` [EXTRACTED]
+- [[dot-constructor()_33]] - `calls` [EXTRACTED]
 - [[TerrainMaterial.js]] - `contains` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[createSpriteAtlas()]] - `calls` [EXTRACTED]

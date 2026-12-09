@@ -16,6 +16,7 @@ tags:
 - [[avocat()]] - `calls` [EXTRACTED]
 - [[brigand()]] - `calls` [EXTRACTED]
 - [[citoyen()]] - `calls` [EXTRACTED]
+- [[conjureur()]] - `calls` [EXTRACTED]
 - [[earOf()]] - `calls` [EXTRACTED]
 - [[gendarme()]] - `calls` [EXTRACTED]
 - [[greffier()]] - `calls` [EXTRACTED]
@@ -23,5 +24,6 @@ tags:
 - [[juge()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[noseOf()]] - `calls` [EXTRACTED]
+- [[pourfendeur()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/headPainter

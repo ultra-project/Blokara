@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "blockIndex"
-location: "L72"
+community: "Body"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Body
 ---
 
 # .disposeMeshes()
 
 ## Connections
-- [[dot-applyMesh()]] - `calls` [EXTRACTED]
-- [[dot-dispose()_5]] - `calls` [EXTRACTED]
-- [[Chunk]] - `method` [EXTRACTED]
+- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Body

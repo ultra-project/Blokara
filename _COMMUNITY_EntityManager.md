@@ -18,7 +18,7 @@ members: 84
 - [[dot-breed()]] - code - src/entity/EntityManager.js
 - [[dot-clearLine()]] - code - src/entity/EntityManager.js
 - [[dot-consumeHeld()]] - code - src/entity/EntityManager.js
-- [[dot-count()_2]] - code - src/entity/EntityManager.js
+- [[dot-count()_3]] - code - src/entity/EntityManager.js
 - [[dot-countCategory()]] - code - src/entity/EntityManager.js
 - [[dot-cubThreatened()]] - code - src/entity/EntityManager.js
 - [[dot-daylight()]] - code - src/entity/EntityManager.js
@@ -79,14 +79,14 @@ members: 84
 - [[EntityManager]] - code - src/entity/EntityManager.js
 - [[canSpawnBatAt()]] - code - src/entity/spawning.js
 - [[canSpawnInWaterAt()]] - code - src/entity/spawning.js
+- [[canSpawnNetherAt()]] - code - src/entity/spawning.js
 - [[chunkRoll()]] - code - src/entity/spawning.js
 - [[directionText()]] - code - src/entity/EntityManager.js
 - [[eliseGroupSize()]] - code - src/entity/spawning.js
 - [[findGround()]] - code - src/entity/ai.js
 - [[herdSize()]] - code - src/entity/spawning.js
 - [[lavaSurfaceY()]] - code - src/entity/spawning.js
-- [[makeManager()_6]] - code - tests/creatures-inventees.test.js
-- [[makeManager()_7]] - code - tests/creatures-lot6.test.js
+- [[makeManager()_7]] - code - tests/creatures-inventees.test.js
 - [[makeManager()_8]] - code - tests/transport.test.js
 - [[netherGroupSize()]] - code - src/entity/spawning.js
 - [[rollBarter()]] - code - src/entity/loot.js
@@ -101,28 +101,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_EntityManager.js]]
-- 22 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 18 edges to [[_COMMUNITY_dynamite.test.js]]
-- 15 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_Mob]]
-- 4 edges to [[_COMMUNITY_BlockReader]]
+- 38 edges to [[_COMMUNITY_EntityManager.js]]
+- 21 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 12 edges to [[_COMMUNITY_dynamite.test.js]]
+- 6 edges to [[_COMMUNITY_Mob]]
+- 6 edges to [[_COMMUNITY_Vehicle]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_events.js]]
 - 4 edges to [[_COMMUNITY_Fireball]]
-- 4 edges to [[_COMMUNITY_Mob.js]]
+- 4 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_BlockReader]]
+- 2 edges to [[_COMMUNITY_attelage.test.js]]
+- 2 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_specials.js]]
-- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_Body]]
 - 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_explosionFX.js]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
 - 1 edge to [[_COMMUNITY_GoHomeGoal]]
 - 1 edge to [[_COMMUNITY_FollowOwnerGoal]]
 - 1 edge to [[_COMMUNITY_FollowPartnerGoal]]
-- 1 edge to [[_COMMUNITY_buildGoals]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_SeekShadeGoal]]
+- 1 edge to [[_COMMUNITY_Goal]]
+- 1 edge to [[_COMMUNITY_AvoidPlayerGoal]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes
-- [[EntityManager]] - degree 114, connects to 8 communities
-- [[findGround()]] - degree 19, connects to 8 communities
-- [[dot-explode()]] - degree 10, connects to 4 communities
+- [[EntityManager]] - degree 116, connects to 13 communities
+- [[findGround()]] - degree 19, connects to 10 communities
 - [[dot-spawnMob()]] - degree 13, connects to 3 communities
 - [[dot-spawnItem()]] - degree 11, connects to 3 communities
+- [[dot-explode()]] - degree 10, connects to 3 communities

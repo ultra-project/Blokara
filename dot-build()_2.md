@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "chestAnimations.js"
+community: "ChestAnimations"
 location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/ChestAnimations
 ---
 
 # .build()
@@ -22,4 +22,4 @@ tags:
 - [[splitChest()]] - `calls` [EXTRACTED]
 - [[textures()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

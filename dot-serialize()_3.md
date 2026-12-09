@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L192"
+community: ".serialize"
+location: "L1104"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - graphify/INFERRED
+  - community/serialize
 ---
 
 # .serialize()
 
 ## Connections
 - [[dot-serialize()_2]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-serialize()_4]] - `calls` [INFERRED]
+- [[dot-serialize()_1]] - `calls` [INFERRED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/INFERRED #community/serialize

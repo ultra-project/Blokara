@@ -1,17 +1,20 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "SignEditor"
-location: "L37"
+community: "InventoryScreen"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SignEditor
+  - community/InventoryScreen
 ---
 
 # .open()
 
 ## Connections
-- [[SignEditor]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-showLoader()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[countBookshelves()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SignEditor
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

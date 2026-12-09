@@ -15,8 +15,8 @@ tags:
 - [[dot-foundation()]] - `calls` [EXTRACTED]
 - [[dot-get()_5]] - `calls` [EXTRACTED]
 - [[dot-height()]] - `calls` [EXTRACTED]
-- [[dot-place()_1]] - `calls` [INFERRED]
-- [[dot-set()_3]] - `calls` [EXTRACTED]
+- [[dot-place()_2]] - `calls` [INFERRED]
+- [[dot-set()_5]] - `calls` [EXTRACTED]
 - [[ChunkWriter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ChunkWriter

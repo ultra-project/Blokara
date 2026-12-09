@@ -14,10 +14,12 @@ tags:
 ## Connections
 - [[avocat()]] - `calls` [EXTRACTED]
 - [[brigand()]] - `calls` [EXTRACTED]
+- [[conjureur()]] - `calls` [EXTRACTED]
 - [[greffier()]] - `calls` [EXTRACTED]
 - [[herboriste()]] - `calls` [EXTRACTED]
 - [[juge()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
+- [[pourfendeur()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/headPainter

@@ -1,46 +1,34 @@
 ---
 type: community
-members: 34
+members: 22
 ---
 
 # offline.js
 
-**Members:** 34 nodes
+**Members:** 22 nodes
 
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()_1]] - code - src/audio/ambience.js
-- [[dot-constructor()_57]] - code - src/audio/ambience.js
-- [[dot-update()_17]] - code - src/audio/ambience.js
-- [[ALIASES]] - code - src/audio/mobVoices.js
+- [[dot-build()_3]] - code - src/audio/ambience.js
+- [[dot-constructor()_94]] - code - src/audio/ambience.js
+- [[dot-update()_27]] - code - src/audio/ambience.js
 - [[Ambience]] - code - src/audio/ambience.js
 - [[BIG_FIRE]] - code - src/audio/ambience.js
 - [[RECIPES_1]] - code - src/audio/offline.js
-- [[VOICES]] - code - src/audio/mobVoices.js
 - [[ambience.js]] - code - src/audio/ambience.js
 - [[birdSong()]] - code - src/audio/ambience.js
 - [[bubblesSound()]] - code - src/audio/ambience.js
 - [[caveWhisper()]] - code - src/audio/ambience.js
-- [[clack()]] - code - src/audio/mobVoices.js
 - [[cricketSound()]] - code - src/audio/ambience.js
-- [[defaultVoice()]] - code - src/audio/mobVoices.js
 - [[dripSound()]] - code - src/audio/ambience.js
 - [[filter()]] - code - src/audio/synth.js
 - [[fireSound()]] - code - src/audio/ambience.js
-- [[hash01()]] - code - src/audio/mobVoices.js
-- [[hiss()]] - code - src/audio/mobVoices.js
 - [[lavaSound()]] - code - src/audio/ambience.js
-- [[mobVoice()]] - code - src/audio/mobVoices.js
-- [[mobVoices.js]] - code - src/audio/mobVoices.js
 - [[noiseBuffer()]] - code - src/audio/synth.js
 - [[offline.js]] - code - src/audio/offline.js
-- [[pick()]] - code - src/audio/synth.js
+- [[pick()_1]] - code - src/audio/synth.js
 - [[rumbleSound()]] - code - src/audio/ambience.js
-- [[shape()]] - code - src/audio/mobVoices.js
-- [[shared()]] - code - src/audio/synth.js
-- [[smooth()_4]] - code - src/audio/ambience.js
-- [[vocal()]] - code - src/audio/mobVoices.js
-- [[voiceKeyFor()]] - code - src/audio/mobVoices.js
+- [[smooth()_2]] - code - src/audio/ambience.js
 - [[waterfallLevel()]] - code - src/audio/ambience.js
 
 ## Live Query (requires Dataview plugin)
@@ -51,17 +39,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 74 edges to [[_COMMUNITY_synth.js]]
-- 14 edges to [[_COMMUNITY_audio.test.js]]
+- 60 edges to [[_COMMUNITY_synth.js]]
+- 10 edges to [[_COMMUNITY_audio.test.js]]
 - 7 edges to [[_COMMUNITY_music.js]]
-- 3 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 6 edges to [[_COMMUNITY_mobVoices.js]]
+- 2 edges to [[_COMMUNITY_water.test.js]]
 
 ## Top bridge nodes
 - [[offline.js]] - degree 45, connects to 4 communities
-- [[mobVoices.js]] - degree 22, connects to 4 communities
 - [[ambience.js]] - degree 25, connects to 3 communities
-- [[voiceKeyFor()]] - degree 5, connects to 3 communities
-- [[shared()]] - degree 3, connects to 2 communities
+- [[filter()]] - degree 11, connects to 2 communities
+- [[noiseBuffer()]] - degree 5, connects to 2 communities
+- [[dot-update()_27]] - degree 13, connects to 1 community

@@ -17,6 +17,7 @@ tags:
 - [[commerce.js]] - `imports` [EXTRACTED]
 - [[faune.js]] - `imports` [EXTRACTED]
 - [[hooks.js]] - `contains` [EXTRACTED]
+- [[illageois.js]] - `imports` [EXTRACTED]
 - [[morts-vivants.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/faunejs

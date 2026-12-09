@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[enchantGlint.js]] - `contains` [EXTRACTED]
-- [[frame()_1]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainjs

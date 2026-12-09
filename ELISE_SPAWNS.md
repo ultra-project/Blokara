@@ -2,7 +2,7 @@
 source_file: "src/entity/spawning.js"
 type: "code"
 community: "elise-entities.test.js"
-location: "L327"
+location: "L332"
 tags:
   - graphify/code
   - graphify/EXTRACTED

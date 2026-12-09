@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "fire.js"
+community: "fire.test.js"
 location: "L519"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/firetestjs
 ---
 
 # ignite()
@@ -21,4 +21,4 @@ tags:
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/firetestjs

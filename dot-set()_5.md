@@ -1,24 +1,19 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "spritePixels"
-location: "L249"
+community: "ChunkWriter"
+location: "L33"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/spritePixels
+  - graphify/EXTRACTED
+  - community/ChunkWriter
 ---
 
 # .set()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
-- [[cropSprite()]] - `calls` [INFERRED]
-- [[drawFlower()]] - `calls` [INFERRED]
-- [[drawRail()]] - `calls` [INFERRED]
-- [[drawVegetation()]] - `calls` [INFERRED]
-- [[leaf()_1]] - `calls` [INFERRED]
-- [[spritePixels()]] - `calls` [INFERRED]
-- [[stem()]] - `calls` [INFERRED]
+- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

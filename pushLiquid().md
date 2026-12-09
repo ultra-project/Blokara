@@ -12,7 +12,7 @@ tags:
 # pushLiquid()
 
 ## Connections
-- [[at()_1]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[cornerLight()]] - `calls` [EXTRACTED]
 - [[lightAt()]] - `calls` [EXTRACTED]

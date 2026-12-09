@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_57]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[dot-constructor()_94]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
 - [[blockSound()]] - `calls` [EXTRACTED]
@@ -26,12 +26,14 @@ tags:
 - [[chestOpenSound()]] - `calls` [EXTRACTED]
 - [[chestSlamSound()]] - `calls` [EXTRACTED]
 - [[cricketSound()]] - `calls` [EXTRACTED]
+- [[dashSound()]] - `calls` [EXTRACTED]
 - [[defaultVoice()]] - `calls` [EXTRACTED]
 - [[dripSound()]] - `calls` [EXTRACTED]
 - [[eatSound()]] - `calls` [EXTRACTED]
 - [[emergeSound()]] - `calls` [EXTRACTED]
 - [[enchantSound()]] - `calls` [EXTRACTED]
 - [[explosionSound()]] - `calls` [EXTRACTED]
+- [[fangSound()]] - `calls` [EXTRACTED]
 - [[fireSound()]] - `calls` [EXTRACTED]
 - [[fireworkSound()]] - `calls` [EXTRACTED]
 - [[glassSound()]] - `calls` [EXTRACTED]
@@ -63,6 +65,7 @@ tags:
 - [[tippedHitSound()]] - `calls` [EXTRACTED]
 - [[tradeSound()]] - `calls` [EXTRACTED]
 - [[vanishSound()]] - `calls` [EXTRACTED]
+- [[vexSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

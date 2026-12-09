@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L81"
+community: "Keybinds"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Keybinds
 ---
 
 # .step()
 
 ## Connections
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

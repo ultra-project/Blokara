@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "rgb"
+community: "mul"
 location: "L1944"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rgb
+  - community/mul
 ---
 
 # cerf()
@@ -19,4 +19,4 @@ tags:
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rgb
+#graphify/code #graphify/EXTRACTED #community/mul

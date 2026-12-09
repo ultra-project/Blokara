@@ -12,7 +12,7 @@ tags:
 # .applyMesh()
 
 ## Connections
-- [[dot-disposeMeshes()_1]] - `calls` [EXTRACTED]
+- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
 - [[dot-placeMesh()]] - `calls` [INFERRED]
 - [[Chunk]] - `method` [EXTRACTED]
 - [[makeMesh()]] - `calls` [EXTRACTED]

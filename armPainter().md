@@ -16,12 +16,14 @@ tags:
 - [[avocat()]] - `calls` [EXTRACTED]
 - [[brigand()]] - `calls` [EXTRACTED]
 - [[citoyen()]] - `calls` [EXTRACTED]
+- [[conjureur()]] - `calls` [EXTRACTED]
 - [[gendarme()]] - `calls` [EXTRACTED]
 - [[greffier()]] - `calls` [EXTRACTED]
 - [[herboriste()]] - `calls` [EXTRACTED]
 - [[juge()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
+- [[pourfendeur()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/headPainter

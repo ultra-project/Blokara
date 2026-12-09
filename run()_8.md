@@ -1,8 +1,8 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/entity.test.js"
 type: "code"
 community: "dynamite.test.js"
-location: "L59"
+location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-tick()_20]] - `calls` [INFERRED]
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_17]] - `calls` [INFERRED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/dynamitetestjs

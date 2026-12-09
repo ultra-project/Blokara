@@ -1,19 +1,18 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "tests/nether.test.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L17"
+community: "NetherGenerator.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/NetherGeneratorjs
 ---
 
 # chunk()
 
 ## Connections
 - [[dot-fillChunk()]] - `calls` [INFERRED]
-- [[at()_3]] - `calls` [EXTRACTED]
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[nether.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

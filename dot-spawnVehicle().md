@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "dynamite.test.js"
+community: "Vehicle"
 location: "L493"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Vehicle
 ---
 
 # .spawnVehicle()
 
 ## Connections
-- [[dot-attach()_1]] - `calls` [INFERRED]
-- [[dot-restore()_2]] - `calls` [EXTRACTED]
+- [[dot-attach()_4]] - `calls` [INFERRED]
+- [[dot-restore()_5]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[Vehicle]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Vehicle

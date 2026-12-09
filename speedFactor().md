@@ -2,7 +2,7 @@
 source_file: "src/gameplay/potions.js"
 type: "code"
 community: "Player.js"
-location: "L121"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED

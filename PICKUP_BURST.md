@@ -2,7 +2,7 @@
 source_file: "src/audio/sounds.js"
 type: "code"
 community: "synth.js"
-location: "L147"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,21 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "fishing.js"
-location: "L163"
+community: "Body"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/Body
 ---
 
 # .step()
 
 ## Connections
-- [[dot-update()_28]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
-- [[biteDelay()]] - `calls` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
-- [[isWaterNum()]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/Body

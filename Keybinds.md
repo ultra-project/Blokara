@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-codesFor()]] - `method` [EXTRACTED]
-- [[dot-constructor()_62]] - `method` [EXTRACTED]
+- [[dot-constructor()_27]] - `method` [EXTRACTED]
 - [[dot-emit()]] - `method` [EXTRACTED]
 - [[dot-get()_3]] - `method` [EXTRACTED]
 - [[dot-isDefault()]] - `method` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[dot-label()]] - `method` [EXTRACTED]
 - [[dot-labelFor()]] - `method` [EXTRACTED]
 - [[dot-matches()]] - `method` [EXTRACTED]
-- [[dot-onChange()_1]] - `method` [EXTRACTED]
+- [[dot-onChange()_2]] - `method` [EXTRACTED]
 - [[dot-rebuild()]] - `method` [EXTRACTED]
 - [[dot-reset()_2]] - `method` [EXTRACTED]
 - [[dot-save()_2]] - `method` [EXTRACTED]

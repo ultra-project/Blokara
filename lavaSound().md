@@ -12,7 +12,7 @@ tags:
 # lavaSound()
 
 ## Connections
-- [[dot-update()_17]] - `indirect_call` [INFERRED]
+- [[dot-update()_27]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]
