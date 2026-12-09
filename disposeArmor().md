@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/mobArmorModel.js"
 type: "code"
-community: "Mob"
+community: "mobArmorModel.js"
 location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/mobArmorModeljs
 ---
 
 # disposeArmor()
@@ -17,4 +17,4 @@ tags:
 - [[disposePieces()]] - `calls` [EXTRACTED]
 - [[mobArmorModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/mobArmorModeljs

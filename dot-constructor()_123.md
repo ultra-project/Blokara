@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "frissons.js"
-location: "L149"
+community: "NetherGenerator"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[Frissons]] - `method` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

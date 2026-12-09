@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "WeatherState"
-location: "L47"
+community: "mannequins.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/mannequinsjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-restore()]] - `calls` [EXTRACTED]
-- [[dot-update()_1]] - `calls` [EXTRACTED]
-- [[weather.js]] - `contains` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[woodCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -1,17 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "LookAtPlayerGoal"
-location: "L171"
+community: "Mob.js"
+location: "L592"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LookAtPlayerGoal
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-pick()_2]] - `calls` [EXTRACTED]
+- [[SwimGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

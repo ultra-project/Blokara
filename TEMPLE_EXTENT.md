@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/asie.js"
 type: "code"
-community: "asie.js"
+community: "constants.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asiejs
+  - community/constantsjs
 ---
 
 # TEMPLE_EXTENT
@@ -15,4 +15,4 @@ tags:
 - [[asie.js]] - `contains` [EXTRACTED]
 - [[structuresindex.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asiejs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

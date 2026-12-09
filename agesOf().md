@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.js"
+community: "blocks-behaviors.js"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/blocks-behaviorsjs
 ---
 
 # agesOf()
@@ -17,4 +17,4 @@ tags:
 - [[putOut()]] - `calls` [EXTRACTED]
 - [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

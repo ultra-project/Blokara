@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "WaterMaterial.js"
-location: "L66"
+community: "ElytraFX"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterMaterialjs
+  - community/ElytraFX
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[dot-light()_1]] - `calls` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterMaterialjs
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

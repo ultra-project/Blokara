@@ -8,49 +8,49 @@ members: 53
 **Members:** 53 nodes
 
 ## Members
-- [[dot-canContinue()_22]] - code - src/entity/ai.js
-- [[dot-canContinue()_23]] - code - src/entity/ai.js
-- [[dot-canContinue()_24]] - code - src/entity/ai-inventees.js
-- [[dot-canContinue()_25]] - code - src/entity/ai-inventees.js
-- [[dot-canContinue()_26]] - code - src/entity/ai-merveilles.js
-- [[dot-canContinue()_27]] - code - src/entity/ai.js
-- [[dot-canStart()_28]] - code - src/entity/ai.js
-- [[dot-canStart()_29]] - code - src/entity/ai.js
-- [[dot-canStart()_30]] - code - src/entity/ai-inventees.js
-- [[dot-canStart()_31]] - code - src/entity/ai-inventees.js
-- [[dot-canStart()_32]] - code - src/entity/ai-merveilles.js
-- [[dot-canStart()_33]] - code - src/entity/ai.js
-- [[dot-constructor()_91]] - code - src/entity/ai.js
-- [[dot-constructor()_92]] - code - src/entity/ai.js
-- [[dot-constructor()_93]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_94]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_95]] - code - src/entity/ai-merveilles.js
-- [[dot-constructor()_96]] - code - src/entity/ai.js
+- [[dot-canContinue()_4]] - code - src/entity/ai.js
+- [[dot-canContinue()_5]] - code - src/entity/ai.js
+- [[dot-canContinue()_6]] - code - src/entity/ai-inventees.js
+- [[dot-canContinue()_7]] - code - src/entity/ai-inventees.js
+- [[dot-canContinue()_8]] - code - src/entity/ai-merveilles.js
+- [[dot-canContinue()_9]] - code - src/entity/ai.js
+- [[dot-canStart()_4]] - code - src/entity/ai.js
+- [[dot-canStart()_5]] - code - src/entity/ai.js
+- [[dot-canStart()_6]] - code - src/entity/ai-inventees.js
+- [[dot-canStart()_7]] - code - src/entity/ai-inventees.js
+- [[dot-canStart()_8]] - code - src/entity/ai-merveilles.js
+- [[dot-canStart()_9]] - code - src/entity/ai.js
+- [[dot-constructor()_52]] - code - src/entity/ai.js
+- [[dot-constructor()_53]] - code - src/entity/ai.js
+- [[dot-constructor()_54]] - code - src/entity/ai-inventees.js
+- [[dot-constructor()_55]] - code - src/entity/ai-inventees.js
+- [[dot-constructor()_56]] - code - src/entity/ai-merveilles.js
+- [[dot-constructor()_57]] - code - src/entity/ai.js
 - [[dot-drop()_2]] - code - src/entity/ai-inventees.js
 - [[dot-findItem()]] - code - src/entity/ai-inventees.js
-- [[dot-pick()_6]] - code - src/entity/ai.js
+- [[dot-pick()_1]] - code - src/entity/ai.js
 - [[dot-pickIdle()]] - code - src/entity/ai.js
 - [[dot-pickIdle()_1]] - code - src/entity/ai.js
 - [[dot-ring()]] - code - src/entity/ai-inventees.js
 - [[dot-roam()]] - code - src/entity/ai-merveilles.js
-- [[dot-start()_28]] - code - src/entity/ai.js
-- [[dot-start()_29]] - code - src/entity/ai.js
-- [[dot-start()_30]] - code - src/entity/ai-inventees.js
-- [[dot-start()_31]] - code - src/entity/ai-inventees.js
-- [[dot-start()_32]] - code - src/entity/ai-merveilles.js
-- [[dot-start()_33]] - code - src/entity/ai.js
-- [[dot-stop()_27]] - code - src/entity/ai.js
-- [[dot-stop()_28]] - code - src/entity/ai.js
-- [[dot-stop()_29]] - code - src/entity/ai-inventees.js
-- [[dot-stop()_30]] - code - src/entity/ai-inventees.js
-- [[dot-stop()_31]] - code - src/entity/ai-merveilles.js
-- [[dot-stop()_32]] - code - src/entity/ai.js
-- [[dot-tick()_39]] - code - src/entity/ai.js
-- [[dot-tick()_40]] - code - src/entity/ai.js
-- [[dot-tick()_41]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_42]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_43]] - code - src/entity/ai-merveilles.js
-- [[dot-tick()_44]] - code - src/entity/ai.js
+- [[dot-start()_7]] - code - src/entity/ai.js
+- [[dot-start()_8]] - code - src/entity/ai.js
+- [[dot-start()_9]] - code - src/entity/ai-inventees.js
+- [[dot-start()_10]] - code - src/entity/ai-inventees.js
+- [[dot-start()_11]] - code - src/entity/ai-merveilles.js
+- [[dot-start()_12]] - code - src/entity/ai.js
+- [[dot-stop()_4]] - code - src/entity/ai.js
+- [[dot-stop()_5]] - code - src/entity/ai.js
+- [[dot-stop()_6]] - code - src/entity/ai-inventees.js
+- [[dot-stop()_7]] - code - src/entity/ai-inventees.js
+- [[dot-stop()_8]] - code - src/entity/ai-merveilles.js
+- [[dot-stop()_9]] - code - src/entity/ai.js
+- [[dot-tick()_10]] - code - src/entity/ai.js
+- [[dot-tick()_11]] - code - src/entity/ai.js
+- [[dot-tick()_12]] - code - src/entity/ai-inventees.js
+- [[dot-tick()_13]] - code - src/entity/ai-inventees.js
+- [[dot-tick()_14]] - code - src/entity/ai-merveilles.js
+- [[dot-tick()_15]] - code - src/entity/ai.js
 - [[dot-wander()]] - code - src/entity/ai-inventees.js
 - [[CloudGoal]] - code - src/entity/ai-merveilles.js
 - [[GhastGoal]] - code - src/entity/ai.js
@@ -70,12 +70,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Mob.js]]
+- 17 edges to [[_COMMUNITY_Mob.js]]
+- 11 edges to [[_COMMUNITY_ai.js]]
 - 4 edges to [[_COMMUNITY_ai-merveilles.js]]
 
 ## Top bridge nodes
-- [[CloudGoal]] - degree 11, connects to 2 communities
-- [[airBox()]] - degree 11, connects to 2 communities
-- [[floorBelow()]] - degree 8, connects to 2 communities
-- [[LucineGoal]] - degree 13, connects to 1 community
-- [[GhastGoal]] - degree 11, connects to 1 community
+- [[CloudGoal]] - degree 11, connects to 3 communities
+- [[airBox()]] - degree 11, connects to 3 communities
+- [[floorBelow()]] - degree 8, connects to 3 communities
+- [[LucineGoal]] - degree 13, connects to 2 communities
+- [[GhastGoal]] - degree 11, connects to 2 communities

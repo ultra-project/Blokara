@@ -20,6 +20,6 @@ tags:
 - [[ease()_1]] - `calls` [EXTRACTED]
 - [[releaseFollow()]] - `calls` [EXTRACTED]
 - [[rummageGrab()]] - `calls` [EXTRACTED]
-- [[smooth()_7]] - `calls` [EXTRACTED]
+- [[smooth()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PlayerView

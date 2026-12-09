@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "treeFall.js"
-location: "L250"
+community: "BannerCloth"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/BannerCloth
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-onFell()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

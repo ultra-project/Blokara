@@ -1,93 +1,25 @@
 ---
 type: community
-members: 117
+members: 44
 ---
 
 # crafting.js
 
-**Members:** 117 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[dot-constructor()_100]] - code - src/items/Inventory.js
-- [[dot-count()_4]] - code - src/items/Inventory.js
-- [[ALL_DISCS]] - code - tests/disques.test.js
-- [[BLOCK_STYLE]] - code - src/world/blocks.js
-- [[BOXES]] - code - tests/boite-clapet.test.js
-- [[CATEGORIES]] - code - src/items/categories.js
-- [[CONTAINER_TYPES]] - code - src/gameplay/BlockEntities.js
-- [[DISCS]] - code - tests/disques.test.js
-- [[ESSENCES_2]] - code - tests/transport.test.js
-- [[FUNCTIONAL]] - code - src/items/categories.js
-- [[ITEMS]] - code - src/items/items.js
-- [[Inventory]] - code - src/items/Inventory.js
-- [[Inventory.js]] - code - src/items/Inventory.js
-- [[LOT6E]] - code - tests/creatures-lot6e.test.js
-- [[MECHANISMS]] - code - src/items/categories.js
-- [[MECHANISM_MODELS]] - code - src/items/categories.js
-- [[MINERAL]] - code - src/items/categories.js
-- [[NEW_1]] - code - tests/deco.test.js
-- [[NEW_2]] - code - tests/objets.test.js
-- [[PARTS_1]] - code - tests/bois.test.js
-- [[RECIPES]] - code - src/gameplay/crafting.js
+- [[LOOT_BLOCKS]] - code - src/gameplay/crafting.js
+- [[MOTIFS_1]] - code - tests/motifs-ornements.test.js
+- [[SMELT_SECONDS]] - code - src/gameplay/crafting.js
 - [[TIER_LEVEL_1]] - code - src/gameplay/crafting.js
-- [[WOODS_1]] - code - src/items/categories.js
-- [[WOODS_2]] - code - tests/bois.test.js
-- [[addEventListener()_2]] - code - tests/bardes.test.js
-- [[addEventListener()_3]] - code - tests/elytres.test.js
-- [[addEventListener()_4]] - code - tests/rampes.test.js
-- [[addEventListener()_5]] - code - tests/spawn-eggs.test.js
-- [[addEventListener()_6]] - code - tests/trident-masse.test.js
-- [[airCount()]] - code - tests/explosifs.test.js
-- [[archer()]] - code - tests/transport.test.js
-- [[bardes.test.js]] - code - tests/bardes.test.js
-- [[blockDef()]] - code - src/items/categories.js
-- [[bois.test.js]] - code - tests/bois.test.js
-- [[boite-clapet.test.js]] - code - tests/boite-clapet.test.js
-- [[categories.js]] - code - src/items/categories.js
-- [[clearSkulls()]] - code - src/gameplay/merveilles.js
-- [[column()]] - code - tests/rampes.test.js
-- [[count()_1]] - code - tests/voltite-machines.test.js
+- [[addEventListener()_6]] - code - tests/motifs-ornements.test.js
+- [[addEventListener()_7]] - code - tests/trident-masse.test.js
 - [[crafting.js]] - code - src/gameplay/crafting.js
-- [[creatures-lot6e.test.js]] - code - tests/creatures-lot6e.test.js
-- [[deco.test.js]] - code - tests/deco.test.js
-- [[disques.test.js]] - code - tests/disques.test.js
-- [[elytres.test.js]] - code - tests/elytres.test.js
-- [[explosifs.test.js]] - code - tests/explosifs.test.js
-- [[fakeEntities()_1]] - code - tests/voltite-machines.test.js
-- [[findRecipe()]] - code - src/gameplay/crafting.js
-- [[g()_1]] - code - tests/objets.test.js
-- [[gameplayindex.js]] - code - src/gameplay/index.js
-- [[hold()_1]] - code - tests/creatures-lot6e.test.js
-- [[hydrateTick()]] - code - src/gameplay/merveilles.js
-- [[iconMask()]] - code - src/items/icons.js
-- [[icones.test.js]] - code - tests/icones.test.js
-- [[itemCategory()]] - code - src/items/categories.js
-- [[items.js]] - code - src/items/items.js
 - [[loot]] - code - src/gameplay/crafting.js
-- [[makeManager()_3]] - code - tests/creatures-lot6e.test.js
-- [[makePlayer()]] - code - tests/mannequin.test.js
-- [[makePlayer()_1]] - code - tests/rampes.test.js
-- [[makeWorld()_5]] - code - tests/explosifs.test.js
-- [[makeWorld()_6]] - code - tests/rampes.test.js
-- [[makeWorld()_7]] - code - tests/transport.test.js
-- [[matches()]] - code - src/gameplay/crafting.js
 - [[mob()]] - code - tests/trident-masse.test.js
-- [[num()_2]] - code - tests/creatures-lot6e.test.js
-- [[objets]] - code - tests/icones.test.js
-- [[objets.test.js]] - code - tests/objets.test.js
-- [[rampes.test.js]] - code - tests/rampes.test.js
-- [[run()_4]] - code - tests/voltite-machines.test.js
-- [[seeded()_2]] - code - tests/explosifs.test.js
-- [[setBlock()]] - code - tests/rampes.test.js
-- [[setup()_1]] - code - tests/bardes.test.js
-- [[setup()_2]] - code - tests/explosifs.test.js
-- [[setup()_3]] - code - tests/trident-masse.test.js
-- [[shapedMatch()]] - code - src/gameplay/crafting.js
-- [[sky()]] - code - tests/elytres.test.js
-- [[smeltResult()]] - code - src/gameplay/crafting.js
+- [[motifs-ornements.test.js]] - code - tests/motifs-ornements.test.js
+- [[setup()_4]] - code - tests/trident-masse.test.js
 - [[solid()]] - code - tests/trident-masse.test.js
-- [[spawn-eggs.test.js]] - code - tests/spawn-eggs.test.js
-- [[src_data_items]] - concept
 - [[src_data_loot]] - concept
 - [[src_data_loot_blocs]] - concept
 - [[src_data_loot_construction]] - concept
@@ -117,14 +49,9 @@ members: 117
 - [[src_data_recipes_transport]] - concept
 - [[src_data_recipes_vegetation]] - concept
 - [[src_data_recipes_voltite]] - concept
-- [[src_lang_en]] - concept
-- [[src_lang_fr]] - concept
 - [[tick()]] - code - tests/trident-masse.test.js
-- [[tinyWorld()_2]] - code - tests/bois.test.js
-- [[transport.test.js]] - code - tests/transport.test.js
 - [[trident-masse.test.js]] - code - tests/trident-masse.test.js
 - [[trim()]] - code - src/gameplay/crafting.js
-- [[voltite-machines.test.js]] - code - tests/voltite-machines.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -134,84 +61,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 132 edges to [[_COMMUNITY_blocks.js]]
-- 57 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 54 edges to [[_COMMUNITY_Player.js]]
-- 39 edges to [[_COMMUNITY_elise-defis.test.js]]
-- 33 edges to [[_COMMUNITY_events.js]]
-- 24 edges to [[_COMMUNITY_survie.test.js]]
-- 22 edges to [[_COMMUNITY_blocs.test.js]]
+- 25 edges to [[_COMMUNITY_blocks.js]]
 - 20 edges to [[_COMMUNITY_getItem]]
-- 20 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 19 edges to [[_COMMUNITY_withState]]
-- 15 edges to [[_COMMUNITY_attelage.test.js]]
-- 14 edges to [[_COMMUNITY_stations.js]]
-- 13 edges to [[_COMMUNITY_sacs-livres.test.js]]
-- 13 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 13 edges to [[_COMMUNITY_voltite-machines.js]]
-- 13 edges to [[_COMMUNITY_three]]
-- 12 edges to [[_COMMUNITY_merveilles.js]]
-- 11 edges to [[_COMMUNITY_InventoryScreen]]
-- 11 edges to [[_COMMUNITY_nature.test.js]]
-- 11 edges to [[_COMMUNITY_EntityManager.js]]
-- 10 edges to [[_COMMUNITY_itemsicons.js]]
-- 9 edges to [[_COMMUNITY_EntityManager]]
-- 8 edges to [[_COMMUNITY_TrialFX]]
-- 8 edges to [[_COMMUNITY_creatures-lot6d.test.js]]
-- 8 edges to [[_COMMUNITY_voltite.js]]
-- 6 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 5 edges to [[_COMMUNITY_dot-damage]]
-- 5 edges to [[_COMMUNITY_mesher.js]]
-- 5 edges to [[_COMMUNITY_behaviors.js]]
-- 4 edges to [[_COMMUNITY_Chunk]]
-- 4 edges to [[_COMMUNITY_commands.js]]
-- 4 edges to [[_COMMUNITY_structuresindex.js]]
-- 3 edges to [[_COMMUNITY_ignite]]
-- 3 edges to [[_COMMUNITY_bardes.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_dot-constructor]]
-- 2 edges to [[_COMMUNITY_explosiveTexture.js]]
-- 2 edges to [[_COMMUNITY_treeFall.js]]
-- 2 edges to [[_COMMUNITY_Vehicle.js]]
-- 2 edges to [[_COMMUNITY_music.js]]
-- 2 edges to [[_COMMUNITY_attelage.js]]
-- 2 edges to [[_COMMUNITY_elytres.js]]
-- 2 edges to [[_COMMUNITY_explosionFX.js]]
-- 2 edges to [[_COMMUNITY_rand]]
-- 2 edges to [[_COMMUNITY_stationAnimations.js]]
-- 2 edges to [[_COMMUNITY_models.js]]
-- 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_ExplosionFX]]
-- 1 edge to [[_COMMUNITY_World]]
-- 1 edge to [[_COMMUNITY_Experience]]
-- 1 edge to [[_COMMUNITY_dot-restore]]
-- 1 edge to [[_COMMUNITY_spritePixels]]
-- 1 edge to [[_COMMUNITY_Blast.js]]
-- 1 edge to [[_COMMUNITY_dot-setBlock]]
-- 1 edge to [[_COMMUNITY_mobArmorModel.js]]
-- 1 edge to [[_COMMUNITY_morts-vivants.js]]
-- 1 edge to [[_COMMUNITY_faune.js]]
-- 1 edge to [[_COMMUNITY_harness.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_masse.js]]
-- 1 edge to [[_COMMUNITY_bannerPatterns.js]]
-- 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_commerce.js]]
-- 1 edge to [[_COMMUNITY_illageois.js]]
-- 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_ItemEntity.js]]
+- 7 edges to [[_COMMUNITY_three]]
+- 6 edges to [[_COMMUNITY_stations.js]]
+- 5 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_withState]]
+- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 2 edges to [[_COMMUNITY_voltite-machines.js]]
+- 2 edges to [[_COMMUNITY_itemName]]
+- 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_bannerPatterns.js]]
+- 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_armorModel.js]]
-- 1 edge to [[_COMMUNITY_mannequins.js]]
-- 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_buildHeldItem]]
-- 1 edge to [[_COMMUNITY_trees.js]]
-- 1 edge to [[_COMMUNITY_audio.test.js]]
+- 1 edge to [[_COMMUNITY_constants.js]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
+- 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_fonctionnels.js]]
+- 1 edge to [[_COMMUNITY_voltite.js]]
+- 1 edge to [[_COMMUNITY_discFX.js]]
 - 1 edge to [[_COMMUNITY_Weather.js]]
+- 1 edge to [[_COMMUNITY_enchanting.js]]
+- 1 edge to [[_COMMUNITY_enchantLevel]]
 - 1 edge to [[_COMMUNITY_trident.js]]
 
 ## Top bridge nodes
-- [[items.js]] - degree 98, connects to 36 communities
-- [[gameplayindex.js]] - degree 74, connects to 27 communities
-- [[crafting.js]] - degree 98, connects to 20 communities
-- [[creatures-lot6e.test.js]] - degree 55, connects to 16 communities
-- [[transport.test.js]] - degree 47, connects to 15 communities
+- [[crafting.js]] - degree 98, connects to 17 communities
+- [[trident-masse.test.js]] - degree 20, connects to 10 communities
+- [[motifs-ornements.test.js]] - degree 14, connects to 6 communities
+- [[LOOT_BLOCKS]] - degree 3, connects to 2 communities
+- [[SMELT_SECONDS]] - degree 3, connects to 2 communities

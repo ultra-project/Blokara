@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Mob.js"
-location: "L831"
+community: "ai-merveilles.js"
+location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/ai-merveillesjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[StriderGoal]] - `method` [EXTRACTED]
+- [[SulfurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

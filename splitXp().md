@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "survie.test.js"
+community: "getItem"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/getItem
 ---
 
 # splitXp()
@@ -16,4 +16,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

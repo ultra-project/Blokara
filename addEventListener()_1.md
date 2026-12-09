@@ -1,17 +1,17 @@
 ---
-source_file: "tests/cartes-exploration.test.js"
+source_file: "tests/hitbox.test.js"
 type: "code"
-community: "elise-defis.test.js"
+community: "blocks.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-defistestjs
+  - community/blocksjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[cartes-exploration.test.js]] - `contains` [EXTRACTED]
+- [[hitbox.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-defistestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

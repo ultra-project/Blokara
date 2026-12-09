@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: "masse.js"
+community: "enchantLevel"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/massejs
+  - community/enchantLevel
 ---
 
 # SMASH_MIN_FALL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[masse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/massejs
+#graphify/code #graphify/EXTRACTED #community/enchantLevel

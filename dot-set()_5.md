@@ -1,19 +1,26 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "Tile"
-location: "L92"
+community: "getItem"
+location: "L26"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Tile
+  - graphify/INFERRED
+  - community/getItem
 ---
 
 # .set()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
-- [[W()]] - `calls` [EXTRACTED]
-- [[texTile()]] - `calls` [INFERRED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[archer()]] - `calls` [INFERRED]
+- [[fakePlayer()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Tile
+#graphify/code #graphify/INFERRED #community/getItem

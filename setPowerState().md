@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "ignite"
+community: "def"
 location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ignite
+  - community/def
 ---
 
 # setPowerState()
@@ -18,4 +18,4 @@ tags:
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[wakeAround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ignite
+#graphify/code #graphify/EXTRACTED #community/def

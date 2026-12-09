@@ -1,18 +1,18 @@
 ---
 source_file: "tests/weaponAnim.test.js"
 type: "code"
-community: "PlayerView.js"
+community: "weaponAnim.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/weaponAnimjs
 ---
 
 # weaponAnim.test.js
 
 ## Connections
-- [[KINDS_1]] - `contains` [EXTRACTED]
+- [[KINDS]] - `contains` [EXTRACTED]
 - [[SWING_TIMES]] - `imports` [EXTRACTED]
 - [[Spring]] - `imports` [EXTRACTED]
 - [[bowModel.js]] - `imports_from` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[swingHand()]] - `imports` [EXTRACTED]
 - [[weaponAnim.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

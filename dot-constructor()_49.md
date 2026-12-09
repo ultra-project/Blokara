@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "surroundings.js"
-location: "L42"
+community: "chestAnimations.js"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/chestAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Surroundings]] - `method` [EXTRACTED]
-- [[buildKindTable()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

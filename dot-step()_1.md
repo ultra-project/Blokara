@@ -1,27 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: ".step"
-location: "L294"
+community: "weaponAnim.js"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/weaponAnimjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-applyInput()]] - `calls` [EXTRACTED]
-- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-ride()]] - `calls` [EXTRACTED]
-- [[dot-stopGliding()]] - `calls` [EXTRACTED]
-- [[dot-update()_19]] - `calls` [EXTRACTED]
-- [[dot-updateActions()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()]] - `calls` [EXTRACTED]
-- [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
-- [[dot-updateTarget()]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

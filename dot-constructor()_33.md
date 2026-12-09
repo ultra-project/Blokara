@@ -1,22 +1,25 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "WeatherState"
-location: "L329"
+community: "WorkerPool"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/WorkerPool
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-onStrike()]] - `calls` [INFERRED]
-- [[dot-strike()]] - `calls` [EXTRACTED]
-- [[Bolt]] - `calls` [EXTRACTED]
-- [[Weather]] - `method` [EXTRACTED]
-- [[WeatherState]] - `calls` [EXTRACTED]
-- [[createPrecipLayer()]] - `calls` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[Simulation]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
+- [[createGenerator()]] - `calls` [EXTRACTED]
+- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[createWaterMaterial()]] - `calls` [EXTRACTED]
+- [[getDimension()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

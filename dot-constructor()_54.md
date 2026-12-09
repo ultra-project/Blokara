@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "Throwables"
-location: "L43"
+community: "LucineGoal"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

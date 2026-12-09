@@ -1,22 +1,23 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "attelage.js"
-location: "L55"
+community: "World"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/World
 ---
 
 # .update()
 
 ## Connections
-- [[dot-put()]] - `calls` [EXTRACTED]
-- [[LeashRenderer]] - `method` [EXTRACTED]
-- [[collarPoint()]] - `calls` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
-- [[holderPoint()]] - `calls` [EXTRACTED]
-- [[ropePoints()]] - `calls` [EXTRACTED]
+- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [EXTRACTED]
+- [[dot-update()_41]] - `calls` [INFERRED]
+- [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/World

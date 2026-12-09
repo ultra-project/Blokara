@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ExplosionFX"
-location: "L115"
+community: "PrimedDynamite.js"
+location: "L1948"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ExplosionFX
+  - community/PrimedDynamitejs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_12]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-detach()_3]] - `calls` [INFERRED]
+- [[dot-detach()_4]] - `calls` [INFERRED]
+- [[dot-restore()_5]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ExplosionFX
+#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs

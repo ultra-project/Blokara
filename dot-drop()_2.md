@@ -12,8 +12,8 @@ tags:
 # .drop()
 
 ## Connections
-- [[dot-stop()_29]] - `calls` [EXTRACTED]
-- [[dot-tick()_41]] - `calls` [EXTRACTED]
+- [[dot-stop()_6]] - `calls` [EXTRACTED]
+- [[dot-tick()_12]] - `calls` [EXTRACTED]
 - [[LucineGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LucineGoal

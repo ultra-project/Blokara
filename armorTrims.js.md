@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/armorTrims.js"
 type: "code"
-community: "armorModel.js"
+community: "stations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/stationsjs
 ---
 
 # armorTrims.js
@@ -18,7 +18,7 @@ tags:
 - [[TRIM_MATERIALS]] - `contains` [EXTRACTED]
 - [[armorModel.js]] - `imports_from` [EXTRACTED]
 - [[border()]] - `contains` [EXTRACTED]
-- [[hash()_12]] - `contains` [EXTRACTED]
+- [[hash()_11]] - `contains` [EXTRACTED]
 - [[motifs-ornements.test.js]] - `dynamic_import` [EXTRACTED]
 - [[patternIcons.js]] - `imports_from` [EXTRACTED]
 - [[stations.js]] - `imports_from` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[trimLabel()]] - `contains` [EXTRACTED]
 - [[trimPixels()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

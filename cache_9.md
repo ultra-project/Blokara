@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/items/stackIcons.js"
 type: "code"
-community: "models.js"
-location: "L4732"
+community: "bannerPatterns.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/modelsjs
+  - community/bannerPatternsjs
 ---
 
 # cache
 
 ## Connections
-- [[models.js]] - `contains` [EXTRACTED]
+- [[stackIcons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/modelsjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

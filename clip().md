@@ -12,7 +12,7 @@ tags:
 # clip()
 
 ## Connections
-- [[boxesOf()_1]] - `calls` [EXTRACTED]
+- [[boxesOf()_2]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/voltitejs

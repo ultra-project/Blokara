@@ -1,23 +1,19 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: ".attackEntity"
-location: "L104"
+community: "PrimedDynamite.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attackEntity
+  - community/PrimedDynamitejs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
-- [[dot-damage()_1]] - `calls` [EXTRACTED]
-- [[dot-effectLevel()]] - `calls` [EXTRACTED]
-- [[dot-hasEffect()]] - `calls` [EXTRACTED]
-- [[dot-heal()]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-detonate()]] - `calls` [EXTRACTED]
+- [[dot-tick()_22]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attackEntity
+#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs

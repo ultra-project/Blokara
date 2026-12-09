@@ -1,19 +1,18 @@
 ---
-source_file: "src/items/patternIcons.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L10"
+community: "discFX.js"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/discFXjs
 ---
 
 # mix()
 
 ## Connections
-- [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
-- [[drawTemplateIcon()]] - `calls` [EXTRACTED]
-- [[patternIcons.js]] - `contains` [EXTRACTED]
+- [[dot-draw()_1]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

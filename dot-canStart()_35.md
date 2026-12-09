@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L376"
+community: "ai.js"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/aijs
 ---
 
 # .canStart()
 
 ## Connections
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[WanderGoal]] - `method` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/aijs

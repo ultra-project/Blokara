@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "spritePixels"
+community: "items/icons.js"
 location: "L267"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/spritePixels
+  - community/items/iconsjs
 ---
 
 # .disc()
@@ -17,4 +17,4 @@ tags:
 - [[drawVegetation()]] - `calls` [INFERRED]
 - [[spritePixels()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/spritePixels
+#graphify/code #graphify/INFERRED #community/items/iconsjs

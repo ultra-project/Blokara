@@ -12,7 +12,7 @@ tags:
 # isBottle()
 
 ## Connections
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

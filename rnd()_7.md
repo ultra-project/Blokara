@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "ElytraFX"
-location: "L12"
+community: "discFX.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/discFXjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-onBoost()]] - `calls` [EXTRACTED]
-- [[dot-onClose()]] - `calls` [EXTRACTED]
-- [[dot-onCrash()]] - `calls` [EXTRACTED]
-- [[dot-onOpen()]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [EXTRACTED]
-- [[elytraFX.js]] - `contains` [EXTRACTED]
+- [[dot-confetti()_1]] - `calls` [EXTRACTED]
+- [[dot-glyph()]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/discFXjs

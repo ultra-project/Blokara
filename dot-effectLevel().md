@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: ".attackEntity"
+community: "Vitals"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attackEntity
+  - community/Vitals
 ---
 
 # .effectLevel()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [EXTRACTED]
-- [[dot-tick()_36]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-tick()_2]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attackEntity
+#graphify/code #graphify/EXTRACTED #community/Vitals

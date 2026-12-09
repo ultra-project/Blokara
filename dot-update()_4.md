@@ -1,21 +1,20 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "TrialFX"
-location: "L443"
+community: "blockDecor.js"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/blockDecorjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-ambient()]] - `calls` [EXTRACTED]
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[dot-stepComet()]] - `calls` [EXTRACTED]
-- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-dispose()]] - `calls` [EXTRACTED]
+- [[dot-lightAt()]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

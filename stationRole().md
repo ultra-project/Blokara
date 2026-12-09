@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/stationModels.js"
 type: "code"
-community: "stationModels.js"
-location: "L397"
+community: "mesher.js"
+location: "L411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationModelsjs
+  - community/mesherjs
 ---
 
 # stationRole()
@@ -18,4 +18,4 @@ tags:
 - [[pushStation()]] - `calls` [EXTRACTED]
 - [[stationModels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationModelsjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

@@ -1,18 +1,21 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "Simulation"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/Simulation
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()_3]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-run()_1]] - `calls` [EXTRACTED]
+- [[dot-runRandom()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-update()_41]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/Simulation

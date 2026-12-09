@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/SkyClock.js"
+source_file: "src/items/patternIcons.js"
 type: "code"
-community: "SkyClock.js"
-location: "L7"
+community: "bannerPatterns.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SkyClockjs
+  - community/bannerPatternsjs
 ---
 
 # mix()
 
 ## Connections
-- [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[hex()_1]] - `calls` [EXTRACTED]
-- [[lerp()]] - `calls` [EXTRACTED]
-- [[skyState()]] - `calls` [EXTRACTED]
+- [[drawBannerPatternIcon()]] - `calls` [EXTRACTED]
+- [[drawTemplateIcon()]] - `calls` [EXTRACTED]
+- [[patternIcons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SkyClockjs
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "survie.test.js"
-location: "L73"
+community: "ai.js"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/aijs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-say()]] - `calls` [EXTRACTED]
-- [[SleepController]] - `method` [EXTRACTED]
-- [[stateOf()]] - `calls` [EXTRACTED]
+- [[BreedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/aijs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/surroundings.js"
 type: "code"
-community: "surroundings.js"
+community: "audio.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/audiotestjs
 ---
 
 # surroundings.js
@@ -17,6 +17,7 @@ tags:
 - [[MAX_CONDUITS]] - `contains` [EXTRACTED]
 - [[MAX_FIRES]] - `contains` [EXTRACTED]
 - [[MAX_FURNACES]] - `contains` [EXTRACTED]
+- [[MAX_HIVES]] - `contains` [EXTRACTED]
 - [[MAX_LAVA_TOPS]] - `contains` [EXTRACTED]
 - [[MAX_TORCHES]] - `contains` [EXTRACTED]
 - [[Surroundings]] - `contains` [EXTRACTED]
@@ -26,4 +27,4 @@ tags:
 - [[fire.test.js]] - `imports_from` [EXTRACTED]
 - [[furnaceInfo()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "elise-defis.test.js"
+community: "events.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-defistestjs
+  - community/eventsjs
 ---
 
 # archeoPick()
@@ -15,4 +15,4 @@ tags:
 - [[brush()]] - `calls` [EXTRACTED]
 - [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-defistestjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseCity.js"
 type: "code"
-community: "EliseGenerator.js"
+community: "EliseCity.js"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGeneratorjs
+  - community/EliseCityjs
 ---
 
 # sidewalkColumn()
@@ -17,4 +17,4 @@ tags:
 - [[EliseGenerator.js]] - `imports` [EXTRACTED]
 - [[haussBuilding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/EliseCityjs

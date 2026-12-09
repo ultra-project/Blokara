@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "mannequins.js"
-location: "L32"
+community: "discFX.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/discFXjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-animate()]] - `calls` [EXTRACTED]
-- [[mannequins.js]] - `contains` [EXTRACTED]
-- [[woodCanvas()]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

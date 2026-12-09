@@ -1,22 +1,22 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "ExplosionFX"
+community: "explosionFX.js"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ExplosionFX
+  - community/explosionFXjs
 ---
 
 # ExplosionFX
 
 ## Connections
-- [[dot-add()_5]] - `method` [EXTRACTED]
+- [[dot-add()_4]] - `method` [EXTRACTED]
 - [[dot-beep()_1]] - `method` [EXTRACTED]
-- [[dot-clear()_12]] - `method` [EXTRACTED]
-- [[dot-constructor()_141]] - `calls` [EXTRACTED]
-- [[dot-constructor()_51]] - `method` [EXTRACTED]
+- [[dot-clear()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_70]] - `calls` [EXTRACTED]
+- [[dot-constructor()_72]] - `method` [EXTRACTED]
 - [[dot-core()]] - `method` [EXTRACTED]
 - [[dot-emit()_1]] - `method` [EXTRACTED]
 - [[dot-explode()_1]] - `method` [EXTRACTED]
@@ -24,11 +24,11 @@ tags:
 - [[dot-fuseSparks()_1]] - `method` [EXTRACTED]
 - [[dot-move()]] - `method` [EXTRACTED]
 - [[dot-quake()]] - `method` [EXTRACTED]
-- [[dot-update()_24]] - `method` [EXTRACTED]
+- [[dot-update()_27]] - `method` [EXTRACTED]
 - [[dot-wave()_1]] - `method` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[effects.js]] - `imports` [EXTRACTED]
 - [[explosifs.test.js]] - `imports` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ExplosionFX
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

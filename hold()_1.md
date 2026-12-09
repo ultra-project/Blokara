@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6e.test.js"
 type: "code"
-community: "crafting.js"
+community: "three"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/three
 ---
 
 # hold()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/three

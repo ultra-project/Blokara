@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "mannequins.js"
-location: "L559"
+community: "beaconBeams.js"
+location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/beaconBeamsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-geo()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

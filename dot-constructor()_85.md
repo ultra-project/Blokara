@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "portalOpening.js"
-location: "L177"
+community: "Mob.js"
+location: "L473"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[RangedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

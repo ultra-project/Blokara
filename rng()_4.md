@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "introWater.js"
-location: "L27"
+community: "t"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/t
 ---
 
 # rng()
 
 ## Connections
-- [[dot-constructor()_111]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
+- [[BookScreen.js]] - `contains` [EXTRACTED]
+- [[leatherTexture()_1]] - `calls` [EXTRACTED]
+- [[paperTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/t

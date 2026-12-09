@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "ExplosionFX"
+community: "explosionFX.js"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ExplosionFX
+  - community/explosionFXjs
 ---
 
 # .emit()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ExplosionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ExplosionFX
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

@@ -12,7 +12,7 @@ tags:
 # clothRect()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[bannerCloth.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

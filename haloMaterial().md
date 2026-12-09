@@ -12,8 +12,8 @@ tags:
 # haloMaterial()
 
 ## Connections
-- [[dot-build()_8]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_7]] - `calls` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_4]] - `calls` [EXTRACTED]
 - [[halo()]] - `calls` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 

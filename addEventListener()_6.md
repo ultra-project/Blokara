@@ -1,8 +1,8 @@
 ---
-source_file: "tests/trident-masse.test.js"
+source_file: "tests/motifs-ornements.test.js"
 type: "code"
 community: "crafting.js"
-location: "L6"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # addEventListener()
 
 ## Connections
-- [[trident-masse.test.js]] - `contains` [EXTRACTED]
+- [[motifs-ornements.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/craftingjs

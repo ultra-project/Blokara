@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # enchantTable.js
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[BURST_TIME]] - code - src/render/enchantTable.js
@@ -26,12 +26,10 @@ members: 29
 - [[enchantFX.test.js]] - code - tests/enchantFX.test.js
 - [[enchantTable.js]] - code - src/render/enchantTable.js
 - [[fakeWorld()_6]] - code - tests/enchantFX.test.js
-- [[haloTexture()_1]] - code - src/render/enchantTable.js
+- [[haloTexture()_2]] - code - src/render/enchantTable.js
 - [[pageTexture()]] - code - src/render/enchantTable.js
-- [[poseEnchantBook()]] - code - src/render/enchantTable.js
 - [[px()_1]] - code - src/render/enchantTable.js
-- [[removeGlint()]] - code - src/render/enchantGlint.js
-- [[seeded()_5]] - code - src/render/enchantTable.js
+- [[seeded()_9]] - code - src/render/enchantTable.js
 - [[setup()_6]] - code - tests/enchantFX.test.js
 - [[shade()_1]] - code - src/render/enchantTable.js
 - [[sharedResources()]] - code - src/render/enchantTable.js
@@ -46,7 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_EnchantTables]]
+- 13 edges to [[_COMMUNITY_EnchantTables]]
 - 7 edges to [[_COMMUNITY_blocks.js]]
 - 5 edges to [[_COMMUNITY_particles.js]]
 - 4 edges to [[_COMMUNITY_ItemEntity.js]]

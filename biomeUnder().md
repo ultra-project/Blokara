@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "faune.js"
+community: "events.js"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/faunejs
+  - community/eventsjs
 ---
 
 # biomeUnder()
@@ -15,4 +15,4 @@ tags:
 - [[faune.js]] - `contains` [EXTRACTED]
 - [[metamorphose()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/faunejs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

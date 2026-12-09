@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "initAudioAndParticles"
+community: "music.js"
 location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/musicjs
 ---
 
 # .playTrack()
@@ -19,4 +19,4 @@ tags:
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 - [[setPannerPosition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/musicjs

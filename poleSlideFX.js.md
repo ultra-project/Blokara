@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[HEAT_RAMP]] - `contains` [EXTRACTED]
-- [[KIND_2]] - `contains` [EXTRACTED]
+- [[KIND_1]] - `contains` [EXTRACTED]
 - [[MAX_POLE_VOXELS]] - `contains` [EXTRACTED]
 - [[PoleSlideFX]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]

@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "TrialFX"
-location: "L89"
+community: "FollowOwnerGoal"
+location: "L383"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/FollowOwnerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
-- [[keyVoxels()]] - `calls` [EXTRACTED]
+- [[FollowOwnerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal

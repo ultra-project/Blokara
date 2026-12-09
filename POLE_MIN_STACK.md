@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampes.js"
 type: "code"
-community: "Player.js"
+community: "behaviors.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/behaviorsjs
 ---
 
 # POLE_MIN_STACK
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[rampes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

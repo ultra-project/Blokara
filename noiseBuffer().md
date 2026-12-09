@@ -12,8 +12,8 @@ tags:
 # noiseBuffer()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 - [[shared()]] - `calls` [EXTRACTED]

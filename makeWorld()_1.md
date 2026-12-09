@@ -1,17 +1,18 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "events.js"
-location: "L22"
+community: "blocks.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/blocksjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

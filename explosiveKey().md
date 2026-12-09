@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[consume()_3]] - `calls` [EXTRACTED]
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[detonate()]] - `calls` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 - [[ignite()]] - `calls` [EXTRACTED]

@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "crafting.js"
+community: "three"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/three
 ---
 
 # hydrateTick()
 
 ## Connections
 - [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
-- [[isWater()_1]] - `calls` [EXTRACTED]
+- [[isWater()]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/three

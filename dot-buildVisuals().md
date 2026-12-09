@@ -12,7 +12,7 @@ tags:
 # .buildVisuals()
 
 ## Connections
-- [[dot-start()_27]] - `calls` [EXTRACTED]
+- [[dot-start()_6]] - `calls` [EXTRACTED]
 - [[dot-warmObjects()_3]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 

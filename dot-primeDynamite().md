@@ -12,9 +12,9 @@ tags:
 # .primeDynamite()
 
 ## Connections
-- [[dot-attach()_2]] - `calls` [INFERRED]
+- [[dot-attach()_3]] - `calls` [INFERRED]
 - [[dot-explodeKind()]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[PrimedDynamite]] - `calls` [EXTRACTED]
 - [[buildBlockMesh()]] - `indirect_call` [INFERRED]

@@ -1,20 +1,21 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "particles.js"
-location: "L63"
+community: "TrialFX"
+location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/TrialFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[dot-refresh()]] - `calls` [EXTRACTED]
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-ambient()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[dot-stepComet()]] - `calls` [EXTRACTED]
+- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

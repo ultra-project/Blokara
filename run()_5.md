@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-tick()_49]] - `calls` [INFERRED]
+- [[dot-tick()_22]] - `calls` [INFERRED]
 - [[attelage.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

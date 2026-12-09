@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armor.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "InventoryScreen"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/InventoryScreen
 ---
 
 # fitsSlot()
@@ -17,6 +17,6 @@ tags:
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[armor.js]] - `contains` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

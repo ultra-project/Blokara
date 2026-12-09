@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/cartes.js"
 type: "code"
-community: "elise-defis.test.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-defistestjs
+  - community/withState
 ---
 
 # cartes.js
@@ -26,4 +26,4 @@ tags:
 - [[registerItemUse()]] - `imports` [EXTRACTED]
 - [[useExplorationMap()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-defistestjs
+#graphify/code #graphify/EXTRACTED #community/withState

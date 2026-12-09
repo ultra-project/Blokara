@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "treeFall.js"
+community: "getItem"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/getItem
 ---
 
 # harvestDrops()
@@ -20,8 +20,8 @@ tags:
 - [[crafting.js]] - `contains` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `calls` [EXTRACTED]
 - [[fellTree()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[isShearable()]] - `calls` [EXTRACTED]
 - [[obtention.test.js]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/getItem

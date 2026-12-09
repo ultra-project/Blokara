@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "hash2D"
+community: "TerrainGenerator.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/TerrainGeneratorjs
 ---
 
 # water.js
@@ -22,8 +22,8 @@ tags:
 - [[LAVA_FALLING]] - `contains` [EXTRACTED]
 - [[LICHEN]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
-- [[ROCK_1]] - `contains` [EXTRACTED]
-- [[SCRATCH_1]] - `contains` [EXTRACTED]
+- [[ROCK]] - `contains` [EXTRACTED]
+- [[SCRATCH]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[SOFT]] - `contains` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

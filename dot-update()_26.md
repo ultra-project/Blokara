@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "EFFECT_INFO"
-location: "L26"
+community: "explosionFX.js"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EFFECT_INFO
+  - community/explosionFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EFFECT_INFO
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "blocks.js"
-location: "L14"
+community: "mannequins.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/mannequinsjs
 ---
 
 # hash()
 
 ## Connections
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -1,21 +1,18 @@
 ---
 type: community
-members: 43
+members: 25
 ---
 
 # voltite.js
 
-**Members:** 43 nodes
+**Members:** 25 nodes
 
 ## Members
 - [[AROUND]] - code - src/gameplay/voltite.js
-- [[B()_2]] - code - src/gameplay/voltite.js
+- [[B()_4]] - code - src/gameplay/voltite.js
 - [[BUTTONS]] - code - src/gameplay/voltite.js
 - [[BUTTON_TICKS]] - code - src/gameplay/voltite.js
 - [[CONN]] - code - src/world/mesher.js
-- [[CREATIVE_EXPLOSIVES]] - code - src/entity/explosives.js
-- [[EXPLOSIVES]] - code - src/entity/explosives.js
-- [[EXPLOSIVE_BLOCKS]] - code - src/entity/explosives.js
 - [[FRAGILE_MODELS]] - code - src/gameplay/voltite.js
 - [[FUSE_TICKS]] - code - src/gameplay/voltite.js
 - [[IMMOVABLE]] - code - src/gameplay/voltite.js
@@ -25,31 +22,16 @@ members: 43
 - [[PUSH_LIMIT]] - code - src/gameplay/voltite.js
 - [[SIDES]] - code - src/gameplay/voltite.js
 - [[SOURCE_KEYS]] - code - src/gameplay/voltite.js
-- [[boxesOf()_1]] - code - src/gameplay/voltite.js
-- [[breakWithDrops()]] - code - src/gameplay/voltite.js
+- [[boxesOf()_2]] - code - src/gameplay/voltite.js
 - [[buttonTicks()]] - code - src/gameplay/voltite.js
 - [[clip()]] - code - src/gameplay/voltite.js
-- [[def()_4]] - code - src/gameplay/voltite.js
-- [[doorTick()]] - code - src/gameplay/voltite.js
-- [[explosiveOf()]] - code - src/entity/explosives.js
-- [[explosives.js]] - code - src/entity/explosives.js
-- [[extend()]] - code - src/gameplay/voltite.js
 - [[frameHandlers]] - code - src/gameplay/voltite.js
 - [[fuseDue]] - code - src/gameplay/voltite.js
-- [[inputPower()]] - code - src/gameplay/voltite.js
 - [[instrumentOf()]] - code - src/gameplay/voltite.js
 - [[lampOff]] - code - src/gameplay/voltite.js
-- [[movability()]] - code - src/gameplay/voltite.js
-- [[moveBlocks()]] - code - src/gameplay/voltite.js
 - [[networkDone]] - code - src/gameplay/voltite.js
-- [[pistonTick()]] - code - src/gameplay/voltite.js
 - [[plateSeen]] - code - src/gameplay/voltite.js
 - [[playNote()]] - code - src/gameplay/voltite.js
-- [[pushEntities()]] - code - src/gameplay/voltite.js
-- [[reactDelay()]] - code - src/gameplay/voltite.js
-- [[resolvePush()]] - code - src/gameplay/voltite.js
-- [[retract()]] - code - src/gameplay/voltite.js
-- [[sensorPower()]] - code - src/gameplay/voltite.js
 - [[voltite.js]] - code - src/gameplay/voltite.js
 
 ## Live Query (requires Dataview plugin)
@@ -60,30 +42,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_emitPower]]
-- 22 edges to [[_COMMUNITY_ignite]]
-- 10 edges to [[_COMMUNITY_blocks.js]]
+- 20 edges to [[_COMMUNITY_def]]
+- 16 edges to [[_COMMUNITY_blocks.js]]
+- 12 edges to [[_COMMUNITY_emitPower]]
 - 9 edges to [[_COMMUNITY_voltite-machines.js]]
-- 8 edges to [[_COMMUNITY_events.js]]
-- 8 edges to [[_COMMUNITY_crafting.js]]
-- 7 edges to [[_COMMUNITY_survie.test.js]]
-- 6 edges to [[_COMMUNITY_withState]]
+- 8 edges to [[_COMMUNITY_ignite]]
+- 8 edges to [[_COMMUNITY_blocks-behaviors.js]]
 - 5 edges to [[_COMMUNITY_mesher.js]]
-- 3 edges to [[_COMMUNITY_Blast.js]]
-- 3 edges to [[_COMMUNITY_behaviors.js]]
-- 3 edges to [[_COMMUNITY_fire.js]]
-- 3 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_elise-defis.test.js]]
-- 2 edges to [[_COMMUNITY_lookFacing]]
-- 2 edges to [[_COMMUNITY_blocs.test.js]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 4 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_fonctionnels.js]]
+- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 3 edges to [[_COMMUNITY_PrimedDynamite.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_withState]]
 - 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[voltite.js]] - degree 109, connects to 17 communities
-- [[explosives.js]] - degree 13, connects to 6 communities
-- [[EXPLOSIVES]] - degree 6, connects to 4 communities
+- [[voltite.js]] - degree 109, connects to 16 communities
 - [[CONN]] - degree 5, connects to 4 communities
-- [[resolvePush()]] - degree 8, connects to 3 communities
+- [[boxesOf()_2]] - degree 4, connects to 2 communities
+- [[instrumentOf()]] - degree 4, connects to 2 communities
+- [[playNote()]] - degree 3, connects to 1 community

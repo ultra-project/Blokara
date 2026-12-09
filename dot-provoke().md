@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
+community: "bardes.js"
 location: "L457"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/bardesjs
 ---
 
 # .provoke()
@@ -15,4 +15,4 @@ tags:
 - [[dot-hurt()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/bardesjs

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite-machines.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "crafting.js"
-location: "L60"
+community: "blocks-behaviors.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/blocks-behaviorsjs
 ---
 
 # count()
 
 ## Connections
-- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[key()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

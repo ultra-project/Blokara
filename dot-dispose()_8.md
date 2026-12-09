@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "mannequins.js"
-location: "L239"
+community: "workbenchAnimations.js"
+location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/workbenchAnimationsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

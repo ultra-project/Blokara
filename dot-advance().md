@@ -15,10 +15,10 @@ tags:
 - [[dot-after()]] - `calls` [EXTRACTED]
 - [[dot-drain()]] - `calls` [EXTRACTED]
 - [[dot-hurtRing()]] - `calls` [EXTRACTED]
-- [[dot-reset()]] - `calls` [INFERRED]
+- [[dot-reset()_5]] - `calls` [INFERRED]
 - [[dot-stepRays()]] - `calls` [EXTRACTED]
-- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [EXTRACTED]
 - [[Blast]] - `method` [EXTRACTED]
-- [[now()]] - `calls` [EXTRACTED]
+- [[now()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Blastjs

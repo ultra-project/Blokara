@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "Achievements"
-location: "L162"
+community: "workbenchAnimations.js"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/workbenchAnimationsjs
 ---
 
 # .count()
 
 ## Connections
-- [[Achievements]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

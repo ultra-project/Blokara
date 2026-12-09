@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "withState"
+community: "Fishing"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/Fishing
 ---
 
 # isWaterNum()
 
 ## Connections
-- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
 - [[fishing.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/Fishing

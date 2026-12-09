@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "WeatherState"
-location: "L60"
+community: "MobArmorFX"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/MobArmorFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[MobArmorFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "noise"
+community: "filter"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/filter
 ---
 
 # fearSounds.js
@@ -33,4 +33,4 @@ tags:
 - [[sweepOsc()]] - `imports` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/filter

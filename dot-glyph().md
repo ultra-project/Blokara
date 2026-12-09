@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/discFX.js"
 type: "code"
-community: "TrialFX"
+community: "discFX.js"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/discFXjs
 ---
 
 # .glyph()
 
 ## Connections
-- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
 - [[DiscFX]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/discFXjs

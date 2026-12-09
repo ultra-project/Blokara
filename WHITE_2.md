@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/balise.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "InventoryScreen.js"
-location: "L36"
+community: "mesher.js"
+location: "L788"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/mesherjs
 ---
 
 # WHITE
 
 ## Connections
-- [[balise.js]] - `contains` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

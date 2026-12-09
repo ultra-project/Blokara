@@ -12,7 +12,7 @@ tags:
 # .dispose()
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[setPortalOpener()]] - `calls` [EXTRACTED]
 

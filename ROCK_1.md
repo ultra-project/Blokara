@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "hash2D"
-location: "L66"
+community: "explosionFX.js"
+location: "L467"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/explosionFXjs
 ---
 
 # ROCK
 
 ## Connections
-- [[water.js]] - `contains` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

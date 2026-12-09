@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "Mob.js"
-location: "L301"
+community: "audio.test.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SulfurGoal]] - `method` [EXTRACTED]
+- [[dot-applyVolume()]] - `calls` [EXTRACTED]
+- [[dot-onChange()_2]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

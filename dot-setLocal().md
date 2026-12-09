@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/Chunk.js"
 type: "code"
-community: ".setBlock"
+community: "blockIndex"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/setBlock
+  - community/blockIndex
 ---
 
 # .setLocal()
@@ -16,4 +16,4 @@ tags:
 - [[Chunk]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/setBlock
+#graphify/code #graphify/EXTRACTED #community/blockIndex

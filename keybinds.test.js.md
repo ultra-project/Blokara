@@ -12,7 +12,7 @@ tags:
 # keybinds.test.js
 
 ## Connections
-- [[ACTIONS]] - `imports` [EXTRACTED]
+- [[ACTIONS_1]] - `imports` [EXTRACTED]
 - [[Keybinds]] - `imports` [EXTRACTED]
 - [[STEPS]] - `imports` [EXTRACTED]
 - [[Tutorial]] - `imports` [EXTRACTED]

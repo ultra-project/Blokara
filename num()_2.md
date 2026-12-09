@@ -1,17 +1,18 @@
 ---
-source_file: "tests/creatures-lot6e.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "crafting.js"
-location: "L27"
+community: "withState"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/withState
 ---
 
 # num()
 
 ## Connections
-- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/withState

@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "mesher.js"
-location: "L823"
+location: "L835"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -29,6 +29,7 @@ tags:
 - [[pushStation()]] - `calls` [EXTRACTED]
 - [[pushStyledBox()]] - `calls` [EXTRACTED]
 - [[pushTorch()]] - `calls` [EXTRACTED]
+- [[pushWoodcraft()]] - `calls` [EXTRACTED]
 - [[pushWorkbench()]] - `calls` [EXTRACTED]
 - [[wireColor()]] - `calls` [EXTRACTED]
 - [[wireMask()]] - `calls` [EXTRACTED]

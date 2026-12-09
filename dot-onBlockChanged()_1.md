@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "LightEngine"
+community: "light.test.js"
 location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/lighttestjs
 ---
 
 # .onBlockChanged()
@@ -20,4 +20,4 @@ tags:
 - [[dot-setBlock()_1]] - `calls` [INFERRED]
 - [[LightEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/lighttestjs

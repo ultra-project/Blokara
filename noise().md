@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "noise"
+community: "synth.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/noise
+  - community/synthjs
 ---
 
 # noise()
@@ -67,7 +67,7 @@ tags:
 - [[glassSound()]] - `calls` [EXTRACTED]
 - [[golemBuildSound()]] - `calls` [EXTRACTED]
 - [[golemClankSound()]] - `calls` [EXTRACTED]
-- [[grain()_1]] - `calls` [EXTRACTED]
+- [[grain()]] - `calls` [EXTRACTED]
 - [[grindSound()]] - `calls` [EXTRACTED]
 - [[guetteurRoarSound()]] - `calls` [EXTRACTED]
 - [[gurgleSound()]] - `calls` [EXTRACTED]
@@ -141,4 +141,4 @@ tags:
 - [[workbenchHitSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/noise
+#graphify/code #graphify/EXTRACTED #community/synthjs

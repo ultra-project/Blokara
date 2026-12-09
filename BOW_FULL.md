@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "attelage.test.js"
+community: "PlayerView.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/PlayerViewjs
 ---
 
 # BOW_FULL
@@ -15,4 +15,4 @@ tags:
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Chat"
-location: "L5"
+community: "explosionFX.js"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_3]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

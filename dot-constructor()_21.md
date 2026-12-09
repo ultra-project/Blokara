@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "Mob.js"
-location: "L71"
+community: "TradeScreen.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/TradeScreenjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SniffGoal]] - `method` [EXTRACTED]
+- [[dot-close()_1]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
+- [[parchmentTexture()]] - `calls` [EXTRACTED]
+- [[plankTexture()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/TradeScreenjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "hash2D"
+community: "TerrainGenerator.js"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/TerrainGeneratorjs
 ---
 
 # TerrainGenerator
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-blob()]] - `method` [EXTRACTED]
 - [[dot-classify()]] - `method` [EXTRACTED]
-- [[dot-constructor()_104]] - `method` [EXTRACTED]
+- [[dot-constructor()_123]] - `method` [EXTRACTED]
 - [[dot-fillChunk()]] - `method` [EXTRACTED]
 - [[dot-getBiome()]] - `method` [EXTRACTED]
 - [[dot-getBiome3D()]] - `method` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[asie.test.js]] - `imports` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[carrieres.test.js]] - `imports` [EXTRACTED]
-- [[chunk()_3]] - `calls` [EXTRACTED]
+- [[chunk()_2]] - `calls` [EXTRACTED]
 - [[createGenerator()]] - `calls` [EXTRACTED]
 - [[dimensions.js]] - `imports` [EXTRACTED]
 - [[generator()]] - `calls` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[weather.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

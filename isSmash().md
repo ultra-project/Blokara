@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: ".attackEntity"
+community: "enchantLevel"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attackEntity
+  - community/enchantLevel
 ---
 
 # isSmash()
@@ -16,4 +16,4 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[masse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attackEntity
+#graphify/code #graphify/EXTRACTED #community/enchantLevel

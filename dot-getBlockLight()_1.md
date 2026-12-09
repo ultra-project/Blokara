@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "LightEngine"
+community: "light.test.js"
 location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/lighttestjs
 ---
 
 # .getBlockLight()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBlockLight()]] - `calls` [INFERRED]
 - [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/lighttestjs

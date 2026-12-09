@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.js"
+community: "blocks-behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/blocks-behaviorsjs
 ---
 
 # fire.js
@@ -20,7 +20,7 @@ tags:
 - [[ETERNAL]] - `contains` [EXTRACTED]
 - [[FIRE_MAX_AGE]] - `contains` [EXTRACTED]
 - [[FIRE_TICK]] - `contains` [EXTRACTED]
-- [[N6_3]] - `contains` [EXTRACTED]
+- [[N6_2]] - `contains` [EXTRACTED]
 - [[OPPOSITE]] - `imports` [EXTRACTED]
 - [[agesOf()]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[catchAt()]] - `contains` [EXTRACTED]
 - [[chainFuse()]] - `imports` [EXTRACTED]
 - [[consume()_3]] - `contains` [EXTRACTED]
-- [[def()_8]] - `contains` [EXTRACTED]
+- [[def()_6]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[explosiveKey()]] - `imports` [EXTRACTED]
@@ -42,12 +42,12 @@ tags:
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[ignite()]] - `imports` [EXTRACTED]
 - [[isRainingAt()]] - `imports` [EXTRACTED]
-- [[isWater()_3]] - `contains` [EXTRACTED]
+- [[isWater()_2]] - `contains` [EXTRACTED]
 - [[lavaTick()]] - `contains` [EXTRACTED]
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[neighbourCatch()]] - `imports` [EXTRACTED]
-- [[posKey()_3]] - `contains` [EXTRACTED]
+- [[posKey()_2]] - `contains` [EXTRACTED]
 - [[putOut()]] - `contains` [EXTRACTED]
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[weather.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

@@ -2,7 +2,7 @@
 source_file: "src/render/particles.js"
 type: "code"
 community: "particles.js"
-location: "L2150"
+location: "L2161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,6 +17,6 @@ tags:
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[mobMid()]] - `calls` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/particlesjs

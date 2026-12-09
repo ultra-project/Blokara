@@ -12,9 +12,9 @@ tags:
 # PoleSlideFX
 
 ## Connections
-- [[dot-add()_3]] - `method` [EXTRACTED]
-- [[dot-clear()_9]] - `method` [EXTRACTED]
-- [[dot-constructor()_133]] - `method` [EXTRACTED]
+- [[dot-add()_6]] - `method` [EXTRACTED]
+- [[dot-clear()_12]] - `method` [EXTRACTED]
+- [[dot-constructor()_144]] - `method` [EXTRACTED]
 - [[dot-contact()]] - `method` [EXTRACTED]
 - [[dot-dispose()_10]] - `method` [EXTRACTED]
 - [[dot-frame()_2]] - `method` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[dot-release()_1]] - `method` [EXTRACTED]
 - [[dot-sliding()]] - `method` [EXTRACTED]
 - [[dot-spark()_2]] - `method` [EXTRACTED]
-- [[dot-update()_45]] - `method` [EXTRACTED]
+- [[dot-update()_47]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[poleSlideFX.js]] - `contains` [EXTRACTED]
 

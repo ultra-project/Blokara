@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "frame"
-location: "L7"
+community: "Sheet"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Sheet
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Sheet

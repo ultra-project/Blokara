@@ -1,20 +1,20 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "rand"
+community: "synth.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/synthjs
 ---
 
 # rand()
 
 ## Connections
 - [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_116]] - `calls` [EXTRACTED]
-- [[dot-update()_37]] - `calls` [EXTRACTED]
+- [[dot-constructor()_3]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[anvilClangSound()]] - `calls` [EXTRACTED]
 - [[anvilShatterSound()]] - `calls` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[glassSound()]] - `calls` [EXTRACTED]
 - [[golemBuildSound()]] - `calls` [EXTRACTED]
 - [[golemClankSound()]] - `calls` [EXTRACTED]
-- [[grain()_1]] - `calls` [EXTRACTED]
+- [[grain()]] - `calls` [EXTRACTED]
 - [[gurgleSound()]] - `calls` [EXTRACTED]
 - [[harnessSound()]] - `calls` [EXTRACTED]
 - [[hornSound()]] - `calls` [EXTRACTED]
@@ -112,4 +112,4 @@ tags:
 - [[workbenchHitSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/synthjs

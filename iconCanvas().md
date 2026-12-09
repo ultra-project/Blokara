@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "bannerPatterns.js"
-location: "L2060"
+location: "L2075"
 tags:
   - graphify/code
   - graphify/EXTRACTED

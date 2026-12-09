@@ -1,19 +1,20 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "rand"
-location: "L132"
+community: "introWater.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/introWaterjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-update()_37]] - `calls` [EXTRACTED]
-- [[ambience.js]] - `contains` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-paint()_1]] - `calls` [EXTRACTED]
+- [[dot-surface()]] - `calls` [EXTRACTED]
+- [[clamp01()_7]] - `calls` [EXTRACTED]
+- [[introWater.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "AudioEngine.js"
-location: "L73"
+community: "ai-merveilles.js"
+location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AudioEnginejs
+  - community/ai-merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[SulfurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AudioEnginejs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

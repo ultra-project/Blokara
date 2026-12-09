@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "three"
+community: "blockReader.js"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/blockReaderjs
 ---
 
 # aimFireball()
@@ -16,4 +16,4 @@ tags:
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

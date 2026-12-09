@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "LightEngine"
+community: "light.test.js"
 location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/lighttestjs
 ---
 
 # .invalidateCache()
@@ -17,4 +17,4 @@ tags:
 - [[dot-stitch()]] - `calls` [EXTRACTED]
 - [[LightEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/lighttestjs

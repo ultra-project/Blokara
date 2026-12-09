@@ -1,17 +1,18 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "elise-defis.test.js"
-location: "L24"
+community: "events.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-defistestjs
+  - community/eventsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-defistestjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

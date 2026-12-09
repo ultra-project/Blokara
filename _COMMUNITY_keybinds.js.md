@@ -8,7 +8,7 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[ACTIONS]] - code - src/input/keybinds.js
+- [[ACTIONS_1]] - code - src/input/keybinds.js
 - [[BY_ID]] - code - src/input/keybinds.js
 - [[NAMES]] - code - src/input/keybinds.js
 - [[RESERVED]] - code - src/input/keybinds.js
@@ -39,7 +39,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Options.js]]
 - 3 edges to [[_COMMUNITY_Tutorial]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_Menus.js]]
 - 2 edges to [[_COMMUNITY_events.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]

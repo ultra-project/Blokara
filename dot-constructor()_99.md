@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/Blast.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L375"
+community: "Blast.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/Blastjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[dot-get()_5]] - `calls` [INFERRED]
+- [[Blast]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[rayGrid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/Blastjs

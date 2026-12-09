@@ -12,15 +12,15 @@ tags:
 # ChunkWriter
 
 ## Connections
-- [[dot-constructor()_127]] - `method` [EXTRACTED]
-- [[dot-each()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_8]] - `method` [EXTRACTED]
+- [[dot-each()]] - `method` [EXTRACTED]
 - [[dot-foundation()]] - `method` [EXTRACTED]
-- [[dot-get()_6]] - `method` [EXTRACTED]
+- [[dot-get()]] - `method` [EXTRACTED]
 - [[dot-height()]] - `method` [EXTRACTED]
 - [[dot-inside()]] - `method` [EXTRACTED]
-- [[dot-place()_3]] - `calls` [EXTRACTED]
-- [[dot-place()_4]] - `calls` [EXTRACTED]
-- [[dot-set()_7]] - `method` [EXTRACTED]
+- [[dot-place()]] - `calls` [EXTRACTED]
+- [[dot-place()_1]] - `calls` [EXTRACTED]
+- [[dot-set()]] - `method` [EXTRACTED]
 - [[dot-touches()]] - `method` [EXTRACTED]
 - [[netherindex.js]] - `imports` [EXTRACTED]
 - [[structurescommon.js]] - `contains` [EXTRACTED]

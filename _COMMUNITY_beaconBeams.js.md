@@ -9,10 +9,10 @@ members: 36
 
 ## Members
 - [[dot-activate()]] - code - src/render/beaconBeams.js
-- [[dot-ambient()_1]] - code - src/render/beaconBeams.js
+- [[dot-ambient()]] - code - src/render/beaconBeams.js
 - [[dot-buildRig()]] - code - src/render/beaconBeams.js
-- [[dot-burst()_2]] - code - src/render/beaconBeams.js
-- [[dot-constructor()_115]] - code - src/render/beaconBeams.js
+- [[dot-burst()_3]] - code - src/render/beaconBeams.js
+- [[dot-constructor()_101]] - code - src/render/beaconBeams.js
 - [[dot-deactivate()]] - code - src/render/beaconBeams.js
 - [[dot-launchRing()]] - code - src/render/beaconBeams.js
 - [[dot-powerUp()]] - code - src/render/beaconBeams.js
@@ -21,10 +21,10 @@ members: 36
 - [[dot-shard()]] - code - src/render/beaconBeams.js
 - [[dot-suck()]] - code - src/render/beaconBeams.js
 - [[dot-tierSparks()]] - code - src/render/beaconBeams.js
-- [[dot-update()_36]] - code - src/render/beaconBeams.js
+- [[dot-update()_34]] - code - src/render/beaconBeams.js
 - [[dot-updateRig()]] - code - src/render/beaconBeams.js
 - [[dot-updateShards()]] - code - src/render/beaconBeams.js
-- [[dot-warmObjects()_6]] - code - src/render/beaconBeams.js
+- [[dot-warmObjects()_5]] - code - src/render/beaconBeams.js
 - [[BeaconBeams]] - code - src/render/beaconBeams.js
 - [[COLLAPSE_TIME]] - code - src/render/beaconBeams.js
 - [[COLUMN]] - code - src/render/beaconBeams.js
@@ -37,12 +37,12 @@ members: 36
 - [[beaconBeams.js]] - code - src/render/beaconBeams.js
 - [[beamMaterial()]] - code - src/render/beaconBeams.js
 - [[bindBeaconBeams()]] - code - src/render/beaconBeams.js
-- [[clamp01()_7]] - code - src/render/beaconBeams.js
+- [[clamp01()_8]] - code - src/render/beaconBeams.js
 - [[easeIn()_1]] - code - src/render/beaconBeams.js
-- [[easeOut()_1]] - code - src/render/beaconBeams.js
+- [[easeOut()_2]] - code - src/render/beaconBeams.js
 - [[frameMaterial()]] - code - src/render/beaconBeams.js
 - [[litBeacons()]] - code - src/gameplay/balise.js
-- [[rnd()_11]] - code - src/render/beaconBeams.js
+- [[rnd()_9]] - code - src/render/beaconBeams.js
 - [[vivid()]] - code - src/render/beaconBeams.js
 
 ## Live Query (requires Dataview plugin)
@@ -55,9 +55,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_balise.js]]
+- 2 edges to [[_COMMUNITY_constants.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes

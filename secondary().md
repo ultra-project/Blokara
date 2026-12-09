@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "events.js"
+community: "blocks-behaviors.js"
 location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/blocks-behaviorsjs
 ---
 
 # secondary()
@@ -15,4 +15,4 @@ tags:
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[removeBlock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

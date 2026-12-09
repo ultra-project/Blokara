@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "explosionFX.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

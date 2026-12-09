@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Screamer.js"
+source_file: "tests/biomes.test.js"
 type: "code"
-community: "Screamer.js"
-location: "L12"
+community: "trees.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Screamerjs
+  - community/treesjs
 ---
 
 # hash()
 
 ## Connections
-- [[Screamer.js]] - `contains` [EXTRACTED]
+- [[biomes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Screamerjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

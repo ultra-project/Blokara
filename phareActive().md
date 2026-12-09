@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocs.test.js"
+community: "fonctionnels.js"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/fonctionnelsjs
 ---
 
 # phareActive()
 
 ## Connections
 - [[blocs.js]] - `contains` [EXTRACTED]
-- [[def()_7]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
 - [[phareTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

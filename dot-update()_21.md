@@ -1,18 +1,22 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "withState"
-location: "L135"
+community: "EntityManager"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/EntityManager
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_2]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-render()_9]] - `calls` [INFERRED]
+- [[dot-render()_10]] - `calls` [INFERRED]
+- [[dot-tick()_22]] - `calls` [EXTRACTED]
+- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/EntityManager

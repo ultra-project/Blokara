@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "ignite"
+community: "def"
 location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ignite
+  - community/def
 ---
 
 # pressPlate()
 
 ## Connections
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[posKey()]] - `calls` [EXTRACTED]
 - [[schedule()]] - `calls` [EXTRACTED]
 - [[setPowerState()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[weightedPower()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ignite
+#graphify/code #graphify/EXTRACTED #community/def

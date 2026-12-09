@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "withState"
+community: "Fishing"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/Fishing
 ---
 
 # Fishing
@@ -15,13 +15,13 @@ tags:
 - [[dot-active()_2]] - `method` [EXTRACTED]
 - [[dot-cancel()]] - `method` [EXTRACTED]
 - [[dot-cast()]] - `method` [EXTRACTED]
-- [[dot-constructor()_69]] - `method` [EXTRACTED]
+- [[dot-constructor()_27]] - `method` [EXTRACTED]
 - [[dot-reel()]] - `method` [EXTRACTED]
-- [[dot-step()_2]] - `method` [EXTRACTED]
-- [[dot-update()_21]] - `method` [EXTRACTED]
+- [[dot-step()_3]] - `method` [EXTRACTED]
+- [[dot-update()_13]] - `method` [EXTRACTED]
 - [[dot-use()]] - `method` [EXTRACTED]
 - [[fishing.js]] - `contains` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/Fishing

@@ -8,7 +8,7 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-constructor()_62]] - code - src/render/mobArmorFX.js
+- [[dot-constructor()_31]] - code - src/render/mobArmorFX.js
 - [[dot-light()_2]] - code - src/render/mobArmorFX.js
 - [[dot-onBrush()]] - code - src/render/mobArmorFX.js
 - [[dot-onEquip()]] - code - src/render/mobArmorFX.js
@@ -17,7 +17,7 @@ members: 10
 - [[dot-onWolfHit()]] - code - src/render/mobArmorFX.js
 - [[dot-onWolfRepair()]] - code - src/render/mobArmorFX.js
 - [[MobArmorFX]] - code - src/render/mobArmorFX.js
-- [[rnd()_8]] - code - src/render/mobArmorFX.js
+- [[rnd()_3]] - code - src/render/mobArmorFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,4 +32,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[MobArmorFX]] - degree 10, connects to 2 communities
-- [[rnd()_8]] - degree 7, connects to 1 community
+- [[rnd()_3]] - degree 7, connects to 1 community

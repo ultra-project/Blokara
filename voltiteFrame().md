@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "ignite"
+community: "def"
 location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ignite
+  - community/def
 ---
 
 # voltiteFrame()
 
 ## Connections
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[frame()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[posKey()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ignite
+#graphify/code #graphify/EXTRACTED #community/def

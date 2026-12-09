@@ -12,7 +12,7 @@ tags:
 # .simulate()
 
 ## Connections
-- [[dot-damage()_2]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [EXTRACTED]
 - [[dot-lifeCycle()]] - `calls` [EXTRACTED]
 - [[dot-simulateFly()]] - `calls` [EXTRACTED]
 - [[dot-simulateSwim()]] - `calls` [EXTRACTED]

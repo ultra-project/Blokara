@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
 community: "t"
-location: "L40"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,9 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-constructor()_112]] - `calls` [EXTRACTED]
-- [[dot-onClose()_4]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
+- [[dot-onClose()_3]] - `calls` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

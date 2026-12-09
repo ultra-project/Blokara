@@ -9,10 +9,10 @@ members: 17
 
 ## Members
 - [[dot-build()_1]] - code - src/render/blockDecor.js
-- [[dot-constructor()_44]] - code - src/render/blockDecor.js
-- [[dot-dispose()_2]] - code - src/render/blockDecor.js
+- [[dot-constructor()_7]] - code - src/render/blockDecor.js
+- [[dot-dispose()]] - code - src/render/blockDecor.js
 - [[dot-lightAt()]] - code - src/render/blockDecor.js
-- [[dot-update()_8]] - code - src/render/blockDecor.js
+- [[dot-update()_4]] - code - src/render/blockDecor.js
 - [[BlockDecor]] - code - src/render/blockDecor.js
 - [[DECOR_MODELS]] - code - src/render/blockDecor.js
 - [[MOTIFS]] - code - src/render/blockDecor.js
@@ -21,7 +21,7 @@ members: 17
 - [[frontOf()]] - code - src/render/blockDecor.js
 - [[paintingCanvas()]] - code - src/render/blockDecor.js
 - [[plane()]] - code - src/render/blockDecor.js
-- [[rng()_1]] - code - src/render/blockDecor.js
+- [[rng()]] - code - src/render/blockDecor.js
 - [[signCanvas()]] - code - src/render/blockDecor.js
 - [[texCache]] - code - src/render/blockDecor.js
 - [[texture()]] - code - src/render/blockDecor.js

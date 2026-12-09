@@ -12,7 +12,7 @@ tags:
 # patterBuffer()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[weatherSounds.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

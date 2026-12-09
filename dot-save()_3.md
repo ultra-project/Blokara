@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Stats"
-location: "L38"
+community: "AchievementsView.js"
+location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/AchievementsViewjs
 ---
 
 # .save()
 
 ## Connections
-- [[dot-tick()_37]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-tick()_21]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

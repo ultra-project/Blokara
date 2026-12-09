@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "crafting.js"
+community: "three"
 location: "L309"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/three
 ---
 
 # clearSkulls()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
-- [[makeManager()_3]] - `calls` [EXTRACTED]
+- [[makeManager()_11]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/three

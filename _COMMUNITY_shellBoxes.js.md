@@ -9,13 +9,13 @@ members: 18
 
 ## Members
 - [[dot-close()]] - code - src/render/shellBoxes.js
-- [[dot-constructor()_38]] - code - src/render/shellBoxes.js
-- [[dot-drop()_1]] - code - src/render/shellBoxes.js
+- [[dot-constructor()_6]] - code - src/render/shellBoxes.js
+- [[dot-drop()]] - code - src/render/shellBoxes.js
 - [[dot-lidMaterials()]] - code - src/render/shellBoxes.js
 - [[dot-open()]] - code - src/render/shellBoxes.js
 - [[dot-puff()]] - code - src/render/shellBoxes.js
-- [[dot-update()_6]] - code - src/render/shellBoxes.js
-- [[dot-warmObjects()_1]] - code - src/render/shellBoxes.js
+- [[dot-update()_3]] - code - src/render/shellBoxes.js
+- [[dot-warmObjects()]] - code - src/render/shellBoxes.js
 - [[CLOSE_TIME]] - code - src/render/shellBoxes.js
 - [[OPEN_TIME]] - code - src/render/shellBoxes.js
 - [[ShellBoxes]] - code - src/render/shellBoxes.js
@@ -23,7 +23,7 @@ members: 18
 - [[easeIn()]] - code - src/render/shellBoxes.js
 - [[easeOutBack()]] - code - src/render/shellBoxes.js
 - [[isBox()]] - code - src/render/shellBoxes.js
-- [[rnd()_2]] - code - src/render/shellBoxes.js
+- [[rnd()]] - code - src/render/shellBoxes.js
 - [[shellBoxes.js]] - code - src/render/shellBoxes.js
 - [[tex()]] - code - src/render/shellBoxes.js
 
@@ -45,6 +45,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[shellBoxes.js]] - degree 19, connects to 6 communities
 - [[ShellBoxes]] - degree 10, connects to 1 community
-- [[dot-update()_6]] - degree 8, connects to 1 community
+- [[dot-update()_3]] - degree 8, connects to 1 community
 - [[dot-lidMaterials()]] - degree 5, connects to 1 community
 - [[dot-open()]] - degree 5, connects to 1 community

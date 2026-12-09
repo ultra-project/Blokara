@@ -1,22 +1,21 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L326"
+community: "Mannequins"
+location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/Mannequins
 ---
 
 # .update()
 
 ## Connections
-- [[dot-move()_1]] - `calls` [EXTRACTED]
-- [[dot-sliding()]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
-- [[heatColor()_1]] - `calls` [EXTRACTED]
-- [[lerp()_2]] - `calls` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/Mannequins

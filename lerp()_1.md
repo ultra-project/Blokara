@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/ui/SkyClock.js"
 type: "code"
-community: ".update"
-location: "L28"
+community: "Hud.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/update
+  - community/Hudjs
 ---
 
 # lerp()
 
 ## Connections
-- [[dot-update()_24]] - `calls` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[fireColor()]] - `calls` [EXTRACTED]
+- [[SkyClock.js]] - `contains` [EXTRACTED]
+- [[mix()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/update
+#graphify/code #graphify/EXTRACTED #community/Hudjs

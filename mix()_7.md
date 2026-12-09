@@ -1,21 +1,21 @@
 ---
-source_file: "src/items/flowerSprites.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "flowerSprites.js"
-location: "L8"
+community: "Mannequins"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/flowerSpritesjs
+  - community/Mannequins
 ---
 
 # mix()
 
 ## Connections
-- [[clamp()_4]] - `calls` [EXTRACTED]
-- [[drawBlackRose()]] - `calls` [EXTRACTED]
-- [[drawFlowerSprite()]] - `calls` [EXTRACTED]
-- [[drawSunflowerHead()]] - `calls` [EXTRACTED]
-- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[dot-sawdust()]] - `calls` [EXTRACTED]
+- [[dot-splinters()]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[woodCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs
+#graphify/code #graphify/EXTRACTED #community/Mannequins

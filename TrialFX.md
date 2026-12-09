@@ -12,13 +12,13 @@ tags:
 # TrialFX
 
 ## Connections
-- [[dot-ambient()]] - `method` [EXTRACTED]
+- [[dot-ambient()_1]] - `method` [EXTRACTED]
 - [[dot-burstCage()]] - `method` [EXTRACTED]
 - [[dot-cagePoint()]] - `method` [EXTRACTED]
 - [[dot-comet()]] - `method` [EXTRACTED]
-- [[dot-constructor()_37]] - `method` [EXTRACTED]
+- [[dot-constructor()_28]] - `method` [EXTRACTED]
 - [[dot-doorFrame()]] - `method` [EXTRACTED]
-- [[dot-drop()]] - `method` [EXTRACTED]
+- [[dot-drop()_1]] - `method` [EXTRACTED]
 - [[dot-onEgg()]] - `method` [EXTRACTED]
 - [[dot-onLocked()]] - `method` [EXTRACTED]
 - [[dot-onSpawn()]] - `method` [EXTRACTED]
@@ -32,8 +32,8 @@ tags:
 - [[dot-onVaultEmpty()]] - `method` [EXTRACTED]
 - [[dot-onWake()]] - `method` [EXTRACTED]
 - [[dot-pool()]] - `method` [EXTRACTED]
-- [[dot-pop()]] - `method` [EXTRACTED]
-- [[dot-scan()]] - `method` [EXTRACTED]
+- [[dot-pop()_1]] - `method` [EXTRACTED]
+- [[dot-scan()_2]] - `method` [EXTRACTED]
 - [[dot-sq()]] - `method` [EXTRACTED]
 - [[dot-squareWave()]] - `method` [EXTRACTED]
 - [[dot-stepComet()]] - `method` [EXTRACTED]
@@ -42,8 +42,8 @@ tags:
 - [[dot-syncGlow()]] - `method` [EXTRACTED]
 - [[dot-syncMini()]] - `method` [EXTRACTED]
 - [[dot-tint()]] - `method` [EXTRACTED]
-- [[dot-update()_4]] - `method` [EXTRACTED]
-- [[dot-warmObjects()]] - `method` [EXTRACTED]
+- [[dot-update()_44]] - `method` [EXTRACTED]
+- [[dot-warmObjects()_7]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[trialFX.js]] - `contains` [EXTRACTED]
 

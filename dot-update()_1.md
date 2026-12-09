@@ -1,20 +1,19 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "WeatherState"
-location: "L102"
+community: "isSolid"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/isSolid
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[approach()]] - `calls` [EXTRACTED]
-- [[clamp01()]] - `calls` [EXTRACTED]
-- [[run()_1]] - `calls` [INFERRED]
+- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/isSolid

@@ -1,21 +1,19 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "TrialFX"
-location: "L113"
+community: "audio.test.js"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/audiotestjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-drop()]] - `calls` [EXTRACTED]
-- [[dot-syncGlow()]] - `calls` [EXTRACTED]
-- [[dot-syncMini()]] - `calls` [EXTRACTED]
-- [[dot-update()_4]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[furnaceInfo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -16,6 +16,6 @@ tags:
 - [[dot-onVaultEmpty()]] - `calls` [EXTRACTED]
 - [[dot-sq()]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[rnd()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

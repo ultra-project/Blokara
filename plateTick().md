@@ -1,22 +1,22 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "ignite"
+community: "def"
 location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ignite
+  - community/def
 ---
 
 # plateTick()
 
 ## Connections
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[posKey()]] - `calls` [EXTRACTED]
 - [[schedule()]] - `calls` [EXTRACTED]
 - [[setPowerState()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `indirect_call` [INFERRED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ignite
+#graphify/code #graphify/EXTRACTED #community/def

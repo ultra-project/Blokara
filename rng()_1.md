@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "blockDecor.js"
-location: "L44"
+community: "TradeScreen.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/TradeScreenjs
 ---
 
 # rng()
 
 ## Connections
-- [[blockDecor.js]] - `contains` [EXTRACTED]
-- [[paintingCanvas()]] - `calls` [EXTRACTED]
+- [[TradeScreen.js]] - `contains` [EXTRACTED]
+- [[parchmentTexture()]] - `calls` [EXTRACTED]
+- [[plankTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/TradeScreenjs

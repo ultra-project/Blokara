@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Minimap"
-location: "L94"
+community: "explosionFX.js"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

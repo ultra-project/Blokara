@@ -1,21 +1,17 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "mannequins.js"
-location: "L177"
+community: "Weather.js"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/Weatherjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-applyPose()]] - `calls` [EXTRACTED]
-- [[dot-geo()]] - `calls` [EXTRACTED]
-- [[dot-rigAt()]] - `calls` [EXTRACTED]
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[dot-stopGliding()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[wallDamage()]] - `calls` [EXTRACTED]

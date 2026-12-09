@@ -1,12 +1,12 @@
 ---
 source_file: "tests/icones.test.js"
 type: "code"
-community: "crafting.js"
+community: "items/icons.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/items/iconsjs
 ---
 
 # icones.test.js
@@ -21,4 +21,4 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

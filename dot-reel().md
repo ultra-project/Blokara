@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "withState"
+community: "Fishing"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/Fishing
 ---
 
 # .reel()
@@ -16,4 +16,4 @@ tags:
 - [[Fishing]] - `method` [EXTRACTED]
 - [[rollCatch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/Fishing

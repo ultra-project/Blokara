@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-applyAtmosphere()]] - `calls` [EXTRACTED]
 - [[dot-heightAt()]] - `calls` [EXTRACTED]
-- [[dot-impact()_1]] - `calls` [EXTRACTED]
+- [[dot-impact()_2]] - `calls` [EXTRACTED]
 - [[dot-measureOpen()]] - `calls` [EXTRACTED]
 - [[dot-precipAt()]] - `calls` [EXTRACTED]
 - [[dot-splash()_2]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "initAudioAndParticles"
+community: "music.js"
 location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/musicjs
 ---
 
 # .endTrack()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-playTrack()]] - `calls` [EXTRACTED]
 - [[dot-stop()_18]] - `calls` [EXTRACTED]
-- [[dot-update()]] - `calls` [EXTRACTED]
+- [[dot-update()_35]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/musicjs

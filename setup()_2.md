@@ -1,12 +1,12 @@
 ---
 source_file: "tests/explosifs.test.js"
 type: "code"
-community: "crafting.js"
+community: "blocks.js"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/blocksjs
 ---
 
 # setup()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_5]] - `calls` [EXTRACTED]
-- [[seeded()_2]] - `calls` [EXTRACTED]
+- [[makeWorld()_2]] - `calls` [EXTRACTED]
+- [[seeded()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

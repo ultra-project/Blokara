@@ -8,10 +8,10 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[dot-constructor()_82]] - code - src/ui/Stats.js
+- [[dot-constructor()_44]] - code - src/ui/Stats.js
 - [[dot-reset()_4]] - code - src/ui/Stats.js
-- [[dot-save()_3]] - code - src/ui/Stats.js
-- [[dot-tick()_37]] - code - src/ui/Stats.js
+- [[dot-save()_2]] - code - src/ui/Stats.js
+- [[dot-tick()_8]] - code - src/ui/Stats.js
 - [[Stats]] - code - src/ui/Stats.js
 
 ## Live Query (requires Dataview plugin)

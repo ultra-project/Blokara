@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/EliseCity.js"
+source_file: "src/world/structures/village.js"
 type: "code"
-community: "EliseGenerator.js"
-location: "L239"
+community: "asie.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGeneratorjs
+  - community/asiejs
 ---
 
 # STYLES
 
 ## Connections
-- [[EliseCity.js]] - `contains` [EXTRACTED]
+- [[village.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/asiejs

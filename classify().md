@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "three"
+community: "blockReader.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/blockReaderjs
 ---
 
 # classify()
@@ -16,4 +16,4 @@ tags:
 - [[findPath()]] - `calls` [EXTRACTED]
 - [[pathfinding.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

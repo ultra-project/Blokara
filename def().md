@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/blocks-behaviors.js"
+source_file: "src/gameplay/objets.js"
 type: "code"
 community: "events.js"
-location: "L55"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,20 +12,7 @@ tags:
 # def()
 
 ## Connections
-- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
-- [[boxesOf()]] - `calls` [EXTRACTED]
-- [[canSurvive()]] - `calls` [EXTRACTED]
-- [[chestBox()]] - `calls` [EXTRACTED]
-- [[connectedState()]] - `calls` [EXTRACTED]
-- [[freeAt()]] - `calls` [EXTRACTED]
-- [[onBroken()]] - `calls` [EXTRACTED]
-- [[partnerOf()]] - `calls` [EXTRACTED]
-- [[railShape()]] - `calls` [EXTRACTED]
-- [[removeBlock()]] - `calls` [EXTRACTED]
-- [[settleAround()]] - `calls` [EXTRACTED]
-- [[sturdy()]] - `calls` [EXTRACTED]
-- [[toggle()]] - `calls` [EXTRACTED]
-- [[topSupport()]] - `calls` [EXTRACTED]
-- [[updateConnectionsAround()]] - `calls` [EXTRACTED]
+- [[brush()]] - `calls` [EXTRACTED]
+- [[objets.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/eventsjs

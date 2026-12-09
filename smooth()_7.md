@@ -1,23 +1,20 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "PlayerView"
-location: "L43"
+community: "frissons.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/frissonsjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-glideTilt()]] - `calls` [EXTRACTED]
-- [[dot-gripPole()]] - `calls` [EXTRACTED]
-- [[dot-updateBow3()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
-- [[dot-updateHand()]] - `calls` [EXTRACTED]
-- [[dot-updateModel()]] - `calls` [EXTRACTED]
-- [[PlayerView.js]] - `contains` [EXTRACTED]
+- [[dot-darkAt()]] - `calls` [EXTRACTED]
+- [[dot-update()_43]] - `calls` [EXTRACTED]
+- [[clamp()_3]] - `calls` [EXTRACTED]
+- [[frissons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

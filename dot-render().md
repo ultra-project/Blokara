@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "BookScreen"
-location: "L112"
+community: "ItemEntity.js"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/ItemEntityjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-open()_2]] - `calls` [EXTRACTED]
-- [[dot-turn()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-applyLight()]] - `calls` [EXTRACTED]
+- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

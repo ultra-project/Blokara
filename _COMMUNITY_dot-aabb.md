@@ -14,7 +14,7 @@ members: 7
 - [[dot-collidesAt()]] - code - src/player/Player.js
 - [[dot-hasGroundBelow()]] - code - src/player/Player.js
 - [[dot-moveAxis()]] - code - src/player/Player.js
-- [[dot-sweep()]] - code - src/player/Player.js
+- [[dot-sweep()_1]] - code - src/player/Player.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +27,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_Player]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_elytres.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[dot-aabb()]] - degree 5, connects to 2 communities

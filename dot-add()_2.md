@@ -1,24 +1,24 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "InventoryScreen"
+community: "getItem"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/getItem
 ---
 
 # .add()
 
 ## Connections
 - [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-restore()_4]] - `calls` [INFERRED]
+- [[dot-restore()]] - `calls` [INFERRED]
 - [[dot-spawnDrop()]] - `calls` [INFERRED]
 - [[dot-updateActions()]] - `calls` [INFERRED]
 - [[dot-useBucket()]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/getItem

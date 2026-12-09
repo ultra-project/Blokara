@@ -39,14 +39,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_faune.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 8 edges to [[_COMMUNITY_three]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_events.js]]
 
 ## Top bridge nodes
-- [[illageois.js]] - degree 30, connects to 5 communities
+- [[illageois.js]] - degree 30, connects to 3 communities
 - [[tickIllageois()]] - degree 7, connects to 1 community
 - [[trample()_1]] - degree 3, connects to 1 community
 - [[clearFangs()]] - degree 2, connects to 1 community

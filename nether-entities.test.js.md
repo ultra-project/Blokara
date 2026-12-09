@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/three
 ---
 
 # nether-entities.test.js
@@ -28,7 +28,7 @@ tags:
 - [[NETHER_BIOME_IDS]] - `imports` [EXTRACTED]
 - [[NETHER_SPAWNS]] - `imports` [EXTRACTED]
 - [[NETHER_TYPES]] - `imports` [EXTRACTED]
-- [[RECIPES]] - `imports` [EXTRACTED]
+- [[RECIPES_1]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[STRUCTURE_SPAWNS]] - `imports` [EXTRACTED]
 - [[SURFACE_TYPES]] - `imports` [EXTRACTED]
@@ -40,12 +40,12 @@ tags:
 - [[disposeModel()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[listen()_3]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_12]] - `contains` [EXTRACTED]
-- [[makeWorld()_22]] - `contains` [EXTRACTED]
+- [[makeManager()_8]] - `contains` [EXTRACTED]
+- [[makeWorld()_14]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickHostileType()]] - `imports` [EXTRACTED]
 - [[pickNetherType()]] - `imports` [EXTRACTED]
@@ -54,8 +54,8 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollBarter()]] - `imports` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_10]] - `contains` [EXTRACTED]
-- [[seeded()_10]] - `contains` [EXTRACTED]
+- [[run()_11]] - `contains` [EXTRACTED]
+- [[seeded()_8]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[wearsGold()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/three

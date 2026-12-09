@@ -1,17 +1,17 @@
 ---
-source_file: "tests/bois.test.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "crafting.js"
-location: "L18"
+community: "heldItem.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/heldItemjs
 ---
 
 # PARTS
 
 ## Connections
-- [[bois.test.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

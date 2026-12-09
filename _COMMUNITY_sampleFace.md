@@ -9,8 +9,8 @@ members: 8
 
 ## Members
 - [[dot-alloc()]] - code - src/entity/models.js
-- [[dot-constructor()_76]] - code - src/entity/models.js
-- [[dot-set()_6]] - code - src/entity/models.js
+- [[dot-constructor()_39]] - code - src/entity/models.js
+- [[dot-set()_3]] - code - src/entity/models.js
 - [[dot-texture()]] - code - src/entity/models.js
 - [[Atlas]] - code - src/entity/models.js
 - [[paintedBox()]] - code - src/entity/models.js
@@ -29,7 +29,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_frissons.js]]
 - 2 edges to [[_COMMUNITY_mix]]
 - 2 edges to [[_COMMUNITY_mul]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[sampleFace()]] - degree 7, connects to 4 communities

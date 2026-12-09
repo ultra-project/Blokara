@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "withState"
+community: "Fishing"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/Fishing
 ---
 
 # .active()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/Fishing

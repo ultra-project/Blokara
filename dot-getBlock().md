@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "isSolid"
 location: "L78"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/fonctionnelstestjs
+  - community/isSolid
 ---
 
 # .getBlock()
@@ -18,9 +18,9 @@ tags:
 - [[dot-key()_1]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[key()_5]] - `calls` [INFERRED]
-- [[key()_6]] - `calls` [INFERRED]
-- [[keyAt()_1]] - `calls` [INFERRED]
+- [[key()_1]] - `calls` [INFERRED]
+- [[key()_2]] - `calls` [INFERRED]
+- [[keyAt()]] - `calls` [INFERRED]
 - [[levelAt()]] - `calls` [INFERRED]
 - [[st()]] - `calls` [INFERRED]
 - [[st()_1]] - `calls` [INFERRED]
@@ -31,4 +31,4 @@ tags:
 - [[use()_2]] - `calls` [INFERRED]
 - [[use()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/fonctionnelstestjs
+#graphify/code #graphify/INFERRED #community/isSolid

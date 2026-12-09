@@ -1,17 +1,17 @@
 ---
-source_file: "tests/throwables.test.js"
+source_file: "src/main.js"
 type: "code"
-community: "elise-defis.test.js"
-location: "L17"
+community: "main.js"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-defistestjs
+  - community/mainjs
 ---
 
 # world
 
 ## Connections
-- [[throwables.test.js]] - `contains` [EXTRACTED]
+- [[main.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-defistestjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

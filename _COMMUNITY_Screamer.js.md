@@ -10,10 +10,10 @@ members: 7
 ## Members
 - [[Screamer.js]] - code - src/ui/Screamer.js
 - [[buildScreamerFace()]] - code - src/ui/Screamer.js
-- [[clamp()_1]] - code - src/ui/Screamer.js
+- [[clamp()_2]] - code - src/ui/Screamer.js
 - [[composeScreamer()]] - code - src/ui/Screamer.js
 - [[easeOut()]] - code - src/ui/Screamer.js
-- [[hash()_6]] - code - src/ui/Screamer.js
+- [[hash()_4]] - code - src/ui/Screamer.js
 - [[showScreamer()]] - code - src/ui/Screamer.js
 
 ## Live Query (requires Dataview plugin)

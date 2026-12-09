@@ -1,18 +1,19 @@
 ---
-source_file: "tests/world.test.js"
+source_file: "tests/carrieres.test.js"
 type: "code"
-community: "hash2D"
-location: "L15"
+community: "pyramides.test.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/pyramidestestjs
 ---
 
 # chunk()
 
 ## Connections
-- [[TerrainGenerator]] - `calls` [EXTRACTED]
-- [[world.test.js]] - `contains` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [INFERRED]
+- [[at()_1]] - `calls` [EXTRACTED]
+- [[carrieres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/pyramidestestjs

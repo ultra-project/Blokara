@@ -1,28 +1,26 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "TrialFX"
-location: "L32"
+community: "WeaponFX"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/WeaponFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-ambient()]] - `calls` [EXTRACTED]
-- [[dot-burstCage()]] - `calls` [EXTRACTED]
-- [[dot-onLocked()]] - `calls` [EXTRACTED]
-- [[dot-onTrialEject()]] - `calls` [EXTRACTED]
-- [[dot-onTrialRest()]] - `calls` [EXTRACTED]
-- [[dot-onTrialStart()]] - `calls` [EXTRACTED]
-- [[dot-onTrialWon()]] - `calls` [EXTRACTED]
-- [[dot-onVaultEject()]] - `calls` [EXTRACTED]
-- [[dot-stepComet()]] - `calls` [EXTRACTED]
-- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
-- [[dot-summon()]] - `calls` [EXTRACTED]
-- [[trialFX.js]] - `contains` [EXTRACTED]
+- [[dot-onCatch()]] - `calls` [EXTRACTED]
+- [[dot-onHit()]] - `calls` [EXTRACTED]
+- [[dot-onLoyalTrail()]] - `calls` [EXTRACTED]
+- [[dot-onReturn()]] - `calls` [EXTRACTED]
+- [[dot-onRiptide()]] - `calls` [EXTRACTED]
+- [[dot-onSmash()]] - `calls` [EXTRACTED]
+- [[dot-onStuck()]] - `calls` [EXTRACTED]
+- [[dot-onThrow()]] - `calls` [EXTRACTED]
+- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[weaponFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

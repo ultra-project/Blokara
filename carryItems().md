@@ -12,7 +12,7 @@ tags:
 # carryItems()
 
 ## Connections
-- [[dot-tick()_49]] - `calls` [EXTRACTED]
+- [[dot-tick()_22]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]
 

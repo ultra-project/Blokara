@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "three"
-location: "L129"
+community: "blockReader.js"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/blockReaderjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_43]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
-- [[fuseLook()]] - `calls` [EXTRACTED]
-- [[ledOn()]] - `calls` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs
