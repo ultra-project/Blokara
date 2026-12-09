@@ -2,7 +2,7 @@
 // Blocs : petit cube isométrique, boîtes isométriques (escaliers, dalles…) ou sprite plat (plantes, portes…). Objets : silhouettes pixel-art 16×16 colorées selon le matériau.
 import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
-import { modelBoxes, CONN, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
+import { modelBoxes, CONN, POLE, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
 import { MASKS_OBJETS } from './iconMasks.js';
 import { drawFlowerSprite, drawSunflowerHead, drawBlackRose } from './flowerSprites.js';
 
@@ -1561,6 +1561,8 @@ function iconBoxes(def) {
       const s = (b, dx) => [(b[0] + dx) / 2, b[1], b[2], (b[3] + dx) / 2, b[4], b[5], b[6]];
       return [...foot.map((b) => s(b, 0)), ...head.map((b) => s(b, 1))].map((b) => [b[0], b[1] * 0.9, b[2], b[3], b[4] * 0.9 + 0.05, b[5], b[6]]);
     }
+    // Rampe de fer : un simple tronçon de tube (la platine n'apparaît que posée sur un bloc).
+    case 'pole': return modelBoxes(def, POLE.up | POLE.down);
     default: return modelBoxes(def);
   }
 }
@@ -1633,14 +1635,10 @@ export function iconMask(key) {
 /** Lettres comprises par drawMask. */
 export const MASK_PALETTE = '.pPhHDoSswrgGkbWyYlL';
 
-const cache = new Map();
+const cache = new Map(); // clé → { canvas, url }
 
-/** Canvas 32×32 de l'icône (mis en cache). */
-export function iconCanvas(key) {
-  if (cache.has(key)) return cache.get(key).canvas;
-  const canvas = document.createElement('canvas');
-  canvas.width = canvas.height = 32;
-  const ctx = canvas.getContext('2d');
+/** Dessine l'icône `key` dans un contexte 2D de 32×32. */
+function drawIcon(ctx, key) {
   const item = getItem(key);
   if (item?.kind === 'block') {
     drawBlockIcon(ctx, BLOCK_DEFS[item.block]);
@@ -1648,37 +1646,81 @@ export function iconCanvas(key) {
     const shape = SHAPE_BY_KEY[key] ?? item.icon?.shape;
     drawMask(ctx, iconMask(key) ?? MASKS.lump, item.icon?.color ?? '#888888', shape === 'bucket', item.icon?.spots);
   }
-  cache.set(key, { canvas, url: null });
+}
+
+/** Canvas 32×32 de l'icône (mis en cache). Dans un worker, c'est un OffscreenCanvas. */
+export function iconCanvas(key) {
+  const entry = cache.get(key);
+  if (entry?.canvas) return entry.canvas;
+  const canvas = typeof document !== 'undefined' ? document.createElement('canvas') : new OffscreenCanvas(32, 32);
+  canvas.width = canvas.height = 32;
+  drawIcon(canvas.getContext('2d'), key);
+  if (entry) entry.canvas = canvas;
+  else cache.set(key, { canvas, url: null });
   return canvas;
 }
 
 /**
- * URL de l'icône, pour les <img> / background CSS. Une fois l'icône préparée (`prepareIcon`), c'est une
+ * URL de l'icône, pour les <img> / background CSS. Une fois l'icône préparée (`prepareIcons`), c'est une
  * courte URL blob: ; sinon une URL data: calculée sur le moment.
  */
 export function iconURL(key) {
-  iconCanvas(key);
   const entry = cache.get(key);
-  if (!entry.url) entry.url = entry.canvas.toDataURL();
-  return entry.url;
+  if (entry?.url) return entry.url;
+  const canvas = iconCanvas(key);
+  const e = cache.get(key);
+  e.url = canvas.toDataURL();
+  return e.url;
 }
 
 /**
- * Dessine l'icône et l'encode en PNG hors du fil principal (canvas.toBlob) : l'URL obtenue est une
- * courte URL blob:, bien plus légère à poser par centaines dans l'inventaire qu'une URL data:.
- * Renvoie une promesse (ou null si l'icône est déjà prête).
+ * Prépare les icônes de `keys` hors du fil principal : elles sont dessinées et encodées en PNG par des
+ * workers (OffscreenCanvas), en parallèle de la génération du monde ; chacune devient une courte URL
+ * blob:, légère à poser par centaines dans l'inventaire. `onProgress(n)` : icônes prêtes.
+ * Sans OffscreenCanvas dans les workers, les icônes restent dessinées à la demande sur le fil principal.
  */
-export function prepareIcon(key) {
-  iconCanvas(key);
-  const entry = cache.get(key);
-  if (entry.url || entry.encoding || typeof entry.canvas.toBlob !== 'function' || typeof URL?.createObjectURL !== 'function') return null;
-  entry.encoding = new Promise((resolve) => {
-    entry.canvas.toBlob((blob) => {
-      if (blob && !entry.url) entry.url = URL.createObjectURL(blob);
-      resolve();
-    });
-  });
-  return entry.encoding;
+export function prepareIcons(keys, { workers = 2, onProgress = () => {} } = {}) {
+  const todo = keys.filter((k) => !cache.get(k)?.url);
+  if (!todo.length || typeof Worker === 'undefined' || typeof OffscreenCanvas === 'undefined' || typeof URL?.createObjectURL !== 'function') {
+    return Promise.resolve(false);
+  }
+  let done = 0;
+  const n = Math.max(1, Math.min(workers, todo.length));
+  const parts = Array.from({ length: n }, (_, i) => todo.filter((_, j) => j % n === i));
+  return Promise.all(parts.map((part) => new Promise((resolve) => {
+    let w;
+    try {
+      w = new Worker(new URL('./iconWorker.js', import.meta.url), { type: 'module' });
+    } catch {
+      resolve(false);
+      return;
+    }
+    w.onmessage = (e) => {
+      if (e.data.done) { w.terminate(); resolve(true); return; }
+      for (const [key, blob] of e.data.icons) {
+        const entry = cache.get(key);
+        const url = URL.createObjectURL(blob);
+        if (entry) { if (!entry.url) entry.url = url; } else cache.set(key, { canvas: null, url });
+      }
+      done += e.data.icons.length;
+      onProgress(done);
+    };
+    w.onerror = () => { w.terminate(); resolve(false); };
+    w.postMessage({ keys: part });
+  }))).then((r) => r.every(Boolean));
+}
+
+/** Dans le worker d'icônes : dessine et encode les icônes demandées, par paquets (encodages en parallèle). */
+export async function encodeIcons(keys, post) {
+  for (let i = 0; i < keys.length; i += 128) {
+    const part = keys.slice(i, i + 128);
+    const blobs = await Promise.all(part.map((key) => {
+      const canvas = new OffscreenCanvas(32, 32);
+      drawIcon(canvas.getContext('2d'), key);
+      return canvas.convertToBlob({ type: 'image/png' });
+    }));
+    post(part.map((key, j) => [key, blobs[j]]));
+  }
 }
 
 /**

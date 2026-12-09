@@ -86,7 +86,7 @@ export class AvatarPreview {
     const objs = previewWarmObjects();
     yield;
     yield warmUp(this.renderer, this.scene, this.camera, objs);
-    yield this.renderer.compileAsync?.(this.scene, this.camera);
+    yield warmUp(this.renderer, this.scene, this.camera, []);
   }
 
   /** À chaque image, écran d'inventaire ouvert : place le canevas dans son cadre et dessine. */
