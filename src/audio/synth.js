@@ -1859,6 +1859,49 @@ export function elytraSound(ctx, out, t, p = {}) {
   return 0.5;
 }
 
+// --- Alambic, composteur ------------------------------------------------------------------------------
+
+/** Bouillonnement : petites bulles qui éclatent (sinus qui montent très vite). */
+export function bubblingSound(ctx, out, t, { n = 5, dur = 0.6 } = {}) {
+  for (let i = 0; i < n; i++) {
+    const d = t + Math.random() * dur, f = rand(300, 700);
+    sweepOsc(ctx, d, 'sine', f, f * rand(1.6, 2.4), 0.05).connect(envAD(ctx, d, 0.004, 0.045, rand(0.03, 0.07))).connect(out);
+  }
+  return dur + 0.1;
+}
+/** Chapiteau qui saute : « pop » creux puis jet de vapeur. */
+export function brewPopSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'sine', 240, 620, 0.06).connect(envAD(ctx, t, 0.002, 0.07, 0.35)).connect(out);
+  ping(ctx, out, t + 0.01, 1320, 0.25, 0.05, 'triangle');
+  const hiss = filter(ctx, 'highpass', 2500, 0.7);
+  noise(ctx, t + 0.02, 0.7).connect(hiss).connect(envASR(ctx, t + 0.02, 0.02, 0.2, 0.45, 0.2)).connect(out);
+  return 0.8;
+}
+/** Goutte de potion dans le ballon : « plic » cristallin. */
+export function brewDripSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'sine', 900, 2200, 0.04).connect(envAD(ctx, t, 0.002, 0.05, 0.16)).connect(out);
+  ping(ctx, out, t + 0.05, 1760, 0.5, 0.05, 'triangle');
+  ping(ctx, out, t + 0.1, 2637, 0.5, 0.035);
+  return 0.7;
+}
+/** Fioles prêtes : arpège montant scintillant. */
+export function brewSparkleSound(ctx, out, t) {
+  [76, 81, 84, 88, 93].forEach((m, i) => ping(ctx, out, t + i * 0.055, 440 * 2 ** ((m - 69) / 12), 0.55, 0.04, 'triangle'));
+  return 0.9;
+}
+/** Objet qui tombe dans le compost : « floc » mou et froissement de feuilles. */
+export function compostFillSound(ctx, out, t, { result = 'added' } = {}) {
+  noise(ctx, t, 0.16, 'brown').connect(filter(ctx, 'lowpass', 700, 1)).connect(envAD(ctx, t, 0.004, 0.14, 0.45)).connect(out);
+  sweepOsc(ctx, t, 'sine', 180, 90, 0.1).connect(envAD(ctx, t, 0.003, 0.09, 0.25)).connect(out);
+  if (result !== 'missed') noise(ctx, t + 0.04, 0.2, 'pink').connect(filter(ctx, 'bandpass', 2400, 1.2)).connect(envASR(ctx, t + 0.04, 0.02, 0.06, 0.1, 0.1)).connect(out);
+  return 0.35;
+}
+/** Compost mûr / vidé : bruissement sec et petit carillon. */
+export function compostReadySound(ctx, out, t) {
+  noise(ctx, t, 0.3, 'pink').connect(filter(ctx, 'bandpass', 3000, 1)).connect(envASR(ctx, t, 0.02, 0.1, 0.18, 0.12)).connect(out);
+  [84, 88, 91].forEach((m, i) => ping(ctx, out, t + 0.05 + i * 0.06, 440 * 2 ** ((m - 69) / 12), 0.4, 0.035, 'triangle'));
+  return 0.6;
+}
 /**
  * Trident : `kind` = throw (sifflement d'air qui s'éloigne), hit (chair touchée, éclaboussure), stuck
  * (acier planté qui vibre), return (appel aigu en glissando), catch (claquement dans la main), riptide

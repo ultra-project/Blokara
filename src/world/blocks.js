@@ -27,8 +27,7 @@ export const BLOCK_STYLE = {
   lampadaire: 1, phare: 1, // pierre lumineuse : lanterne à croisillons
   marquage_route: 1, // pierre polie : peinture au sol sur enrobé
   ancre_retour: 1, // obsidienne : cœur lumineux
-  alambic: 4, // métal : cuve rivetée à hublot
-  bloc_os: 2, pilier_opaline: 2, composteur: 4, // foin : pilier cannelé, caisse de lattes
+  bloc_os: 2, pilier_opaline: 2, // foin : pilier cannelé
   // Mise à jour Asie.
   bambou: 1, // cactus : tige fine à nœuds
   tuiles_ardoise: 1, escaliers_tuiles_ardoise: 1, dalle_tuiles_ardoise: 1, // briques : tuiles rondes en rangs

@@ -181,3 +181,53 @@ test('enclume brisée : elle éclate en morceaux qui retombent, puis tout dispar
 test('icônes : enclume, meule, tailleur', () => {
   for (const k of [4, 5, 6]) for (let role = 0; role < 7; role++) assert.ok(stationPixel(k, role, 0, 7, 7), `${k}/${role}`);
 });
+
+// --- Lot 3 : alambic, composteur ---------------------------------------------------------------------
+
+test('alambic et composteur en 3D : variantes de leur sorte, le compost monte avec le niveau', () => {
+  for (const [n, model] of [[num('alambic', 'e'), 'alembic'], [withState(BLOCK.COMPOSTEUR, { level: 3 }), 'composter']]) {
+    const def = BLOCK_DEFS[n];
+    assert.equal(def.model, model);
+    const kind = STATION_MODELS[model].kind;
+    const m = mesh(n);
+    for (let i = 0; i < m.info.length; i += 3) {
+      const v = Math.floor(m.info[i] / 64);
+      assert.ok(v >= STATION_VARIANT + 16 * kind && v < STATION_VARIANT + 16 * (kind + 1), `${model} variante ${v}`);
+    }
+  }
+  const top = (lv) => Math.max(0, ...modelBoxes(BLOCK_DEFS[withState(BLOCK.COMPOSTEUR, { level: lv })]).filter((b) => b[6] === 'cfill' || b[6] === 'cready').map((b) => b[4]));
+  assert.equal(top(0), 0);
+  assert.ok(top(2) < top(5) && top(5) < top(8));
+  assert.ok(modelBoxes(BLOCK_DEFS[withState(BLOCK.COMPOSTEUR, { level: 8 })]).some((b) => b[6] === 'cready'));
+  assert.deepEqual(collisionBoxes(BLOCK.COMPOSTEUR), [[0, 0, 0, 1, 1, 1]]);
+});
+
+test('alambic : la potion prête lance l\'animation (chapiteau, goutte, fioles), puis la case réapparaît', () => {
+  for (const f of ['n', 'e', 's', 'w']) {
+    const n = num('alambic', f);
+    const world = stationWorld(n);
+    const got = [];
+    const a = new StationAnimations({ world, events: { emit: (k) => got.push(k) } });
+    assert.ok(a.brewed({ x: 0, y: 0, z: 0 }));
+    assert.ok(world.hidden.has('0,0,0'));
+    for (let t = 0; t < 3; t += 1 / 30) a.update(1 / 30);
+    for (const k of ['brew:pop', 'brew:drip', 'brew:sparkle']) assert.ok(got.includes(k), `${f} ${k}`);
+    assert.equal(a.count, 0);
+    assert.equal(world.hidden.size, 0);
+    const F = stationFrame(BLOCK_DEFS[n]);
+    assert.equal(F.vials.length, 3);
+    assert.ok(F.neck.every((p) => p.every((v) => v >= 0 && v <= 1)));
+  }
+});
+
+test('composteur : l\'objet jeté tombe dans le bac, le compost mûr scintille', () => {
+  const n = withState(BLOCK.COMPOSTEUR, { level: 8 });
+  const got = [];
+  const a = new StationAnimations({ world: { getBlock: () => n }, events: { emit: (k) => got.push(k) } });
+  assert.ok(a.toss({ id: 'pomme', x: 0, y: 0, z: 0, compost: 'full' }));
+  for (let t = 0; t < 1.2; t += 1 / 30) a.update(1 / 30);
+  assert.ok(got.includes('compost:fill') && got.includes('compost:ready'));
+  assert.equal(a.count, 0);
+  const b = new StationAnimations({ world: { getBlock: () => num('alambic') } });
+  assert.equal(b.toss({ id: 'pomme', x: 0, y: 0, z: 0, compost: 'added' }), null);
+});
