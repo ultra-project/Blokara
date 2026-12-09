@@ -46,3 +46,15 @@ test('minicarte : plafond de la Fournaise ignoré quand on part de la hauteur du
   assert.equal(scanColumns(data).ids[0], BLOCK.ROCHE_MERE);
   assert.equal(scanColumns(data, 40).ids[0], BLOCK.SABLE);
 });
+
+test('carte du monde : le zoom garde le bloc sous le curseur et reste borné', async () => {
+  const { zoomAt, screenToWorld, MAP_ZOOM } = await import('../src/ui/WorldMap.js');
+  const view = { x: 100, z: -40, zoom: 3 };
+  const before = screenToWorld(view, 120, -60);
+  const after = zoomAt(view, 120, -60, 2);
+  assert.equal(after.zoom, 6);
+  const same = screenToWorld(after, 120, -60);
+  assert.ok(Math.abs(same.x - before.x) < 1e-9 && Math.abs(same.z - before.z) < 1e-9);
+  assert.equal(zoomAt(view, 0, 0, 1000).zoom, MAP_ZOOM.max);
+  assert.equal(zoomAt(view, 0, 0, 0.001).zoom, MAP_ZOOM.min);
+});

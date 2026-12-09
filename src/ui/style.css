@@ -198,6 +198,25 @@ body.no-compass #compass { display: none; }
 #minimap canvas { border-radius: 11px; box-shadow: inset 0 0 0 1px rgba(15, 36, 64, 0.25); }
 .minimap-n { position: absolute; left: 50%; top: 50%; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%;
   background: var(--rose); color: #fff; font: 700 11px/20px var(--title); text-align: center; box-shadow: 0 1px 4px rgba(15, 36, 64, 0.35); }
+/* Carte du monde (plein écran, touche M). */
+#worldmap { position: fixed; inset: 0; z-index: 9; background: #121826; }
+#worldmap canvas { width: 100%; height: 100%; cursor: grab; touch-action: none; }
+#worldmap canvas.grabbing { cursor: grabbing; }
+#worldmap .wm-head { position: absolute; top: 16px; left: 16px; height: 44px; padding: 0 18px 0 8px; border-radius: 22px; zoom: var(--ui-scale); }
+#worldmap .wm-head strong { font: 700 18px var(--title); }
+#worldmap .wm-dim { color: var(--ink-soft); font-weight: 600; }
+#worldmap .wm-badge { width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--blue); color: #fff; }
+#worldmap .wm-badge .ico { width: 18px; height: 18px; }
+#worldmap .wm-close { position: absolute; top: 16px; right: 16px; zoom: var(--ui-scale); }
+#worldmap .wm-zoom { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 8px; zoom: var(--ui-scale); }
+.wm-btn { width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; cursor: pointer; border-radius: 12px;
+  background: var(--glass-strong); border: 1px solid var(--edge); box-shadow: var(--shadow-s); color: var(--ink); font: 700 22px/1 var(--title); }
+.wm-btn:hover { background: #fff; }
+.wm-btn .ico { width: 18px; height: 18px; }
+#worldmap .wm-foot { position: absolute; left: 16px; right: 16px; bottom: 16px; display: flex; align-items: center; gap: 10px; pointer-events: none; zoom: var(--ui-scale); }
+#worldmap .wm-foot > * { pointer-events: auto; }
+#worldmap .wm-hint { margin-left: auto; color: var(--ink-soft); font-weight: 500; }
+body:has(#worldmap:not(.hidden)) #minimap, body:has(#worldmap:not(.hidden)) #tutorial { display: none; }
 body.has-minimap #toasts { top: calc(14px + var(--minimap-top, 192px)); }
 body.has-minimap.minimap-large #toasts { --minimap-top: 284px; }
 

@@ -193,7 +193,7 @@ export class Options {
     } else if (this.tab === 'interface') {
       html = this.slider('uiScale', 'Taille de l\'interface', 0.75, 1.3, 0.05, o.uiScale, FORMATS.uiScale)
         + this.toggle('showCompass', 'Boussole', 'En haut de l\'écran')
-        + this.toggle('showMinimap', 'Minicarte', 'En haut à droite · M pour l\'agrandir')
+        + this.toggle('showMinimap', 'Minicarte', 'En haut à droite · Maj + M pour l\'agrandir, M pour la carte')
         + this.toggle('showCoords', 'Coordonnées', 'Position X Y Z à côté de l\'horloge')
         + this.toggle('showFps', 'Images par seconde', 'Compteur de FPS')
         + `<div class="opt"><span class="opt-label">Langue<small>Recharge la page</small></span><div class="opt-choices">

@@ -56,7 +56,8 @@ function groups() {
       ['Pause', [['Échap']]],
       ['Masquer l\'interface', [k('hideHud')]],
       ['Débogage', [k('debug')]],
-      ['Agrandir la minicarte', [k('minimap')]],
+      ['Carte du monde', [k('minimap')]],
+      ['Agrandir la minicarte', [['Maj'], '+', k('minimap')]],
     ]],
     ['Monde', [
       ['Survie / Créatif', [k('gamemode')]],

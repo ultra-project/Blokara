@@ -13,6 +13,7 @@ import { PostFX } from './render/PostFX.js';
 import { QualityGovernor, QUALITY_LEVELS, detectLevel, levelById, pixelRatioFor, renderDistanceFor } from './render/Quality.js';
 import { WorldStorage } from './storage/WorldStorage.js';
 import { Minimap } from './ui/Minimap.js';
+import { WorldMap } from './ui/WorldMap.js';
 import { Hud } from './ui/Hud.js';
 import { InventoryScreen } from './ui/InventoryScreen.js';
 import { AvatarPreview } from './ui/AvatarPreview.js';
@@ -279,6 +280,18 @@ const minimap = new Minimap({
   getMobs: () => entities.mobs ?? [],
   ceiling: dimensionId === 'fournaise',
 });
+// Carte du monde en plein écran (M) : réutilise les images de chunks de la minicarte.
+const worldMap = new WorldMap({
+  root: document.getElementById('worldmap'), minimap, world, player,
+  getMobs: () => entities.mobs ?? [],
+  title: dimension.name,
+  placeAt: (x, z) => {
+    const g = world.generator;
+    const id = g.getBiome3D?.(x, Math.floor(player.position.y), z) ?? g.getBiome?.(x, z);
+    return BIOME_NAMES[id] ?? OLD_BIOME_NAMES[id] ?? null;
+  },
+});
+worldMap.onClose = () => { if (!player.dead) player.lock(); };
 // Simulation du monde : le lit a besoin de l'heure et de l'écran, les blocs détruits par l'eau ou
 // le sable lâchent leur butin, les écoulements en cours reprennent après un chargement.
 setSimulationContext({ world, cycle, hud, entities, player, t });
@@ -386,7 +399,7 @@ const title = new TitleScreen({
 
 document.addEventListener('pointerlockchange', () => {
   const locked = document.pointerLockElement === renderer.domElement;
-  const busy = screen.isOpen || chat.isOpen || options.isOpen || sheet.isOpen || !deathEl.classList.contains('hidden') || title.isOpen;
+  const busy = worldMap.isOpen || screen.isOpen || chat.isOpen || options.isOpen || sheet.isOpen || !deathEl.classList.contains('hidden') || title.isOpen;
   if (locked) {
     if (title.isOpen && titleYaw !== null) { player.yaw = titleYaw; titleYaw = null; }
     title.hide(); pauseEl.classList.add('hidden'); sheet.close();
@@ -508,6 +521,10 @@ document.addEventListener('keydown', (e) => {
     return;
   }
   if (e.target instanceof HTMLInputElement && e.code !== 'Escape') return; // saisie dans un champ (recherche, seed)
+  if (worldMap.isOpen) {
+    if (e.code === 'Escape' || keybinds.matches('minimap', e.code)) { e.preventDefault(); worldMap.close(); }
+    return;
+  }
   if (keybinds.matches('hideHud', e.code)) { e.preventDefault(); document.body.classList.toggle('no-hud'); }
   if (keybinds.matches('debug', e.code)) { e.preventDefault(); hud.toggleDebug(); }
   if (keybinds.matches('perspective', e.code) && player.locked && !player.dead) {
@@ -534,8 +551,12 @@ document.addEventListener('keydown', (e) => {
   else if (e.code === 'Escape' && !pauseEl.classList.contains('hidden')) player.lock();
   if (!player.locked) return;
   if (keybinds.matches('fastTime', e.code)) cycle.speed = cycle.speed === 1 ? 60 : 1;
-  if (keybinds.matches('minimap', e.code) && minimap.enabled) {
+  if (keybinds.matches('minimap', e.code) && e.shiftKey && minimap.enabled) {
     hud.toast(minimap.toggleSize() === 'large' ? 'Minicarte agrandie' : 'Minicarte normale', 'info', 'eye');
+  } else if (keybinds.matches('minimap', e.code) && !player.dead) {
+    e.preventDefault();
+    worldMap.open();
+    return;
   }
   if (keybinds.matches('gamemode', e.code)) {
     player.setMode(player.mode === 'creatif' ? 'survie' : 'creatif');
@@ -716,6 +737,7 @@ function frame() {
   tutorial.update(dt);
   hud.update();
   if (readyTime !== null && !title.isOpen && frameNo % minimapEvery === 0) minimap.update();
+  worldMap.update();
   survivalHud.update();
   screen.update();
   // Pendant la génération du point d'apparition, l'image de fond est rendue au plus 2 fois par
@@ -820,4 +842,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { view, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, dimension, BLOCK, travel, survival };
+window.blokara = { view, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
