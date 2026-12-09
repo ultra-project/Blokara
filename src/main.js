@@ -44,6 +44,8 @@ import { LeashRenderer } from './render/leashes.js';
 import { showTalismanFlash } from './ui/TalismanFlash.js';
 import { Throwables } from './gameplay/throwables.js';
 import { PortalOpening } from './render/portalOpening.js';
+import { EnchantTables, bindEnchantTables } from './render/enchantTable.js';
+import { updateGlint } from './render/enchantGlint.js';
 import { t, blockName } from './i18n.js';
 import { guardShaders, warmUp } from './render/shaderGuard.js';
 import { Preparation } from './render/preparation.js';
@@ -295,6 +297,13 @@ const fx = initAudioAndParticles({ events, scene, camera, player, cycle, world }
 const portalOpening = new PortalOpening({ scene, camera, view, player, world, particles: fx.particles, audio: fx.audio.engine }).install();
 const blockAnims = new BlockAnimations({ scene, world, cycle, particles: fx.particles, eye: () => player.eye ?? camera.position });
 bindBlockAnimations(events, blockAnims);
+// Tables d'enchantement : livre flottant, sceau de runes, transe quand on enchante (render/enchantTable.js).
+const enchantTables = new EnchantTables({
+  scene, world: () => player.world ?? world, particles: fx.particles, cycle,
+  eye: () => player.eye ?? camera.position,
+  activeTable: () => (screen?.kind === 'enchantement' ? screen.be : null),
+});
+bindEnchantTables(events, enchantTables);
 // Coffres qui s'ouvrent vus de l'extérieur (render/chestAnimations.js) ; la fouille du joueur est dans PlayerView.js.
 const chestAnims = new ChestAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindChestAnimations(events, chestAnims);
@@ -365,7 +374,7 @@ const prep = new Preparation();
 screen.prep = prep;
 prep.add('shaders', ALL_TYPES.length + 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), ...chestAnims.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), ...chestAnims.warmObjects()]);
   // Qualité automatique : les ombres peuvent être coupées ou rallumées en jeu ; les deux variantes
   // des shaders sont préparées.
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
@@ -800,6 +809,8 @@ function frame() {
   updateFog();
   fx.update(dt);
   blockAnims.update(dt);
+  enchantTables.update(dt);
+  updateGlint(elapsed);
   chestAnims.update(dt);
   throwables.update(dt);
   leashes.update();
@@ -941,4 +952,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chestAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chestAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

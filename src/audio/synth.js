@@ -634,6 +634,42 @@ export function talismanSound(ctx, out, t) {
   return 2.2;
 }
 
+/**
+ * Enchantement : souffle qui aspire (0,55 s, comme les runes qui affluent), puis accord mystérieux
+ * (lydien) en verre chantant, grave sourd et pluie de clochettes qui s'éteignent en écho.
+ * `power` 0..1 : plus l'offre est chère, plus l'accord est riche.
+ */
+export function enchantSound(ctx, out, t, p = {}) {
+  const power = p.power ?? 0.5;
+  const charge = 0.55;
+  // Aspiration : bruit rose dont le filtre monte.
+  const n = noise(ctx, t, charge + 0.15, 'pink');
+  const f = filter(ctx, 'bandpass', 400, 2.2);
+  f.frequency.setValueAtTime(300, t);
+  f.frequency.exponentialRampToValueAtTime(3800, t + charge);
+  n.connect(f).connect(envASR(ctx, t, charge * 0.8, 0.05, 0.1, 0.32)).connect(out);
+  const r = t + charge;
+  // Coup sourd de la libération.
+  sweepOsc(ctx, r, 'sine', 140, 48, 0.9).connect(envAD(ctx, r, 0.005, 0.8, 0.55)).connect(out);
+  // Accord lydien (do, mi, fa#, sol, si, ré) en sinus doublés légèrement désaccordés : verre chantant.
+  const notes = [60, 64, 66, 67, 71, 74, 78].slice(0, 4 + Math.round(power * 3));
+  notes.forEach((m, i) => {
+    const fr = 440 * 2 ** ((m - 69) / 12);
+    for (const det of [0.997, 1.004]) {
+      const o = ctx.createOscillator(); o.type = i % 2 ? 'triangle' : 'sine'; o.frequency.value = fr * det;
+      o.connect(envASR(ctx, r + i * 0.025, 0.02, 0.5, 1.5, 0.07)).connect(out);
+      o.start(r); o.stop(r + 2.2);
+    }
+  });
+  // Clochettes qui tombent en pluie.
+  for (let i = 0; i < 10 + Math.round(power * 8); i++) {
+    const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = rand(1600, 4200);
+    const s = r + 0.05 + i * rand(0.05, 0.1);
+    o.connect(envAD(ctx, s, 0.002, 0.35, 0.05)).connect(out); o.start(s); o.stop(s + 0.4);
+  }
+  return charge + 2.3;
+}
+
 /** Corne d'appel : note grave et longue, un peu rauque, qui monte légèrement puis retombe. */
 export function hornSound(ctx, out, t) {
   const base = rand(150, 175);

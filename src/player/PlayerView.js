@@ -6,6 +6,7 @@ import { buildModel, animateModel } from '../entity/models.js';
 import { BLOCK_DEFS, isSolid } from '../world/blocks.js';
 import { getItem } from '../items/items.js';
 import { buildHeldItem, tintHeldItem, disposeHeldItem } from './heldItem.js';
+import { addGlint, isEnchanted } from '../render/enchantGlint.js';
 import { applyArmor, tintArmor } from './armorModel.js';
 import { events } from '../events.js';
 import { BOW_FULL, CROSSBOW_LOAD } from '../gameplay/tir.js';
@@ -325,9 +326,15 @@ export class PlayerView {
     // Changement d'objet tenu.
     const stack = p.selectedStack;
     const key = stack?.id ?? null;
+    const ench = isEnchanted(stack);
     if (key !== this.heldKey) {
       if (this.heldKey !== undefined && this.equip < 0.5) this.equip = Math.max(this.equip, 0.999);
       this.heldKey = key;
+      this.heldEnch = ench;
+      this.rebuildHeld();
+    } else if (ench !== !!this.heldEnch) {
+      // Même objet qui vient d'être enchanté (ou désenchanté à la meule) : on refait la lueur.
+      this.heldEnch = ench;
       this.rebuildHeld();
     }
     this.equip = Math.max(0, this.equip - dt / EQUIP_TIME);
@@ -410,11 +417,14 @@ export class PlayerView {
       this.rig.add(this.held1.group);
       this.handSocketL.add(this.held3.group);
       this.held3.group.scale.setScalar(0.78);
+      if (this.heldEnch) { addGlint(this.held1); addGlint(this.held3); }
       return;
     }
     this.held1 = buildHeldItem(this.heldKey);
     this.held3 = buildHeldItem(this.heldKey);
     if (this.held1.kind === 'none') { this.held1 = this.held3 = null; return; }
+    // Objet enchanté : lueur violette qui balaie l'objet (render/enchantGlint.js).
+    if (this.heldEnch) { addGlint(this.held1); addGlint(this.held3); }
     const tool = getItem(this.heldKey)?.tool;
     // Armes et outils : tenus au poing, bras visible ; le reste flotte devant soi comme avant.
     this.held1.wield = !!tool && !NOT_WIELDED.has(tool.type);
