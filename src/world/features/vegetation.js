@@ -336,3 +336,35 @@ export function decorateDeep(ctx) {
     }
   }
 }
+
+// --- Poches de soufre et de cinabre -------------------------------------------------------------------
+
+const SULFUR_TIP_UP = withState(K.POINTE_SOUFRE, { sens: 'haut' }), SULFUR_TIP_DOWN = withState(K.POINTE_SOUFRE, { sens: 'bas' });
+/**
+ * Grottes soufrées, entre y = −30 et y = 20 : sols et plafonds de soufre veinés de cinabre, amas de
+ * soufre concentré, pointes de soufre dressées ou pendantes. Colonne par colonne.
+ */
+export function decorateSulfur(ctx) {
+  const { gen, ox, oz, data } = ctx;
+  const seed = gen.seed;
+  for (let lx = 0; lx < S; lx++) {
+    for (let lz = 0; lz < S; lz++) {
+      const wx = ox + lx, wz = oz + lz;
+      if (gen.surface.noise2D(wx * 0.03 - 2100, wz * 0.03 + 1700) < 0.45) continue;
+      const cinnabar = gen.surface.noise2D(wx * 0.11 + 400, wz * 0.11 - 250) > 0.25;
+      const base = blockIndex(lx, 0, lz);
+      for (let y = -30; y <= 20; y++) {
+        const i = base + y;
+        if (data[i] !== 0) continue;
+        const r = hash2D(wx * 13 + y, wz, seed + 950);
+        if (CAVE_ROCK[data[i - 1]]) {
+          data[i - 1] = r > 0.96 ? K.SOUFRE_CONCENTRE : cinnabar ? K.CINABRE : K.SOUFRE;
+          if (r < 0.07) data[i] = SULFUR_TIP_UP;
+        } else if (CAVE_ROCK[data[i + 1]]) {
+          data[i + 1] = cinnabar && r > 0.5 ? K.CINABRE : K.SOUFRE;
+          if (r < 0.09 && data[i - 1] === 0) data[i] = SULFUR_TIP_DOWN;
+        }
+      }
+    }
+  }
+}

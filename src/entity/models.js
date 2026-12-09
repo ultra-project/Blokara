@@ -2693,6 +2693,7 @@ function dragon_jade() {
 export const BOAT_WOODS = {
   chene: 0xa8834e, epicea: 0x6e5131, bouleau: 0xc8b47a, acajou: 0x9a5a3a, acacia: 0xb8643a,
   chene_noir: 0x4a3220, cerisier: 0xe0a8a0, erable: 0xc87a4a, saule: 0x9a9a6a, sylvelune: 0x7a8ab8,
+  paletuvier: 0x8a3a30, chene_pale: 0xe6dcd4, peuplier: 0xe0cc96,
 };
 
 function bateau(key = 'chene') {

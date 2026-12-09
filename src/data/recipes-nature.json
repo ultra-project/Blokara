@@ -4,12 +4,18 @@
   "#planches": [
    "planches_erable",
    "planches_saule",
-   "planches_sylvelune"
+   "planches_sylvelune",
+   "planches_paletuvier",
+   "planches_chene_pale",
+   "planches_peuplier"
   ],
   "#buches_toutes": [
    "buche_erable",
    "buche_saule",
-   "buche_sylvelune"
+   "buche_sylvelune",
+   "buche_paletuvier",
+   "buche_chene_pale",
+   "buche_peuplier"
   ]
  },
  "shaped": [
@@ -161,6 +167,126 @@
     "id": "tarte_baies",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_paletuvier"
+   },
+   "result": {
+    "id": "escaliers_paletuvier",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_paletuvier"
+   },
+   "result": {
+    "id": "dalle_paletuvier",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#B#",
+    "#B#"
+   ],
+   "key": {
+    "#": "planches_paletuvier",
+    "B": "baton"
+   },
+   "result": {
+    "id": "barriere_paletuvier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_chene_pale"
+   },
+   "result": {
+    "id": "escaliers_chene_pale",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_chene_pale"
+   },
+   "result": {
+    "id": "dalle_chene_pale",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#B#",
+    "#B#"
+   ],
+   "key": {
+    "#": "planches_chene_pale",
+    "B": "baton"
+   },
+   "result": {
+    "id": "barriere_chene_pale",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_peuplier"
+   },
+   "result": {
+    "id": "escaliers_peuplier",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_peuplier"
+   },
+   "result": {
+    "id": "dalle_peuplier",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#B#",
+    "#B#"
+   ],
+   "key": {
+    "#": "planches_peuplier",
+    "B": "baton"
+   },
+   "result": {
+    "id": "barriere_peuplier",
+    "count": 3
+   }
   }
  ],
  "shapeless": [
@@ -282,6 +408,33 @@
     "id": "pierre_moussue_taillee",
     "count": 1
    }
+  },
+  {
+   "ingredients": [
+    "buche_paletuvier"
+   ],
+   "result": {
+    "id": "planches_paletuvier",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_chene_pale"
+   ],
+   "result": {
+    "id": "planches_chene_pale",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_peuplier"
+   ],
+   "result": {
+    "id": "planches_peuplier",
+    "count": 4
+   }
   }
  ],
  "smelting": [
@@ -304,6 +457,18 @@
   {
    "input": "canard_cru",
    "result": "canard_cuit"
+  },
+  {
+   "input": "buche_paletuvier",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_chene_pale",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_peuplier",
+   "result": "charbon_de_bois"
   }
  ],
  "fuels": {
@@ -321,6 +486,21 @@
   "planches_sylvelune": 1.5,
   "escaliers_sylvelune": 1.5,
   "barriere_sylvelune": 1.5,
-  "dalle_sylvelune": 0.75
+  "dalle_sylvelune": 0.75,
+  "buche_paletuvier": 1.5,
+  "planches_paletuvier": 1.5,
+  "escaliers_paletuvier": 1.5,
+  "barriere_paletuvier": 1.5,
+  "dalle_paletuvier": 0.75,
+  "buche_chene_pale": 1.5,
+  "planches_chene_pale": 1.5,
+  "escaliers_chene_pale": 1.5,
+  "barriere_chene_pale": 1.5,
+  "dalle_chene_pale": 0.75,
+  "buche_peuplier": 1.5,
+  "planches_peuplier": 1.5,
+  "escaliers_peuplier": 1.5,
+  "barriere_peuplier": 1.5,
+  "dalle_peuplier": 0.75
  }
 }

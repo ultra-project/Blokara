@@ -61,7 +61,7 @@ const LEVEL = new Uint8Array(BLOCK_COUNT);    // 0..7 ; 8 = colonne qui tombe
 const SOURCE = new Uint8Array(BLOCK_COUNT);   // liquide source
 const BLOCKED = new Uint8Array(BLOCK_COUNT);  // arrête les liquides et le sable
 /** Plantes que l'eau contourne au lieu de les arracher. */
-const WATERPROOF = new Set(['canne_a_sucre', 'varech', 'cornichon_mer', 'pointe_concretion', 'lichen_lumineux',
+const WATERPROOF = new Set(['canne_a_sucre', 'varech', 'cornichon_mer', 'pointe_concretion', 'lichen_lumineux', 'pointe_soufre', 'amas_resine', 'racines_paletuvier',
   'petit_cristal_amethyste', 'cristal_moyen_amethyste', 'grand_cristal_amethyste', 'cristal_amethyste']);
 // Coraux morts : ils restent posés au fond de l'eau.
 for (const d of BLOCK_DEFS) if (/^(corail|gorgone)_.*_morte?$/.test(d.key)) WATERPROOF.add(d.key);

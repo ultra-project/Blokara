@@ -19,7 +19,7 @@ export const CATEGORIES = [
   { id: 'creatures', label: 'Créatures', icon: 'oeuf_apparition_vache' },
 ];
 
-const WOODS = ['chene_noir', 'chene', 'bambou', 'epicea', 'bouleau', 'acajou', 'acacia', 'cerisier', 'erable', 'saule', 'sylvelune', 'carmin', 'biscornu'];
+const WOODS = ['chene_noir', 'chene', 'bambou', 'epicea', 'bouleau', 'acajou', 'acacia', 'cerisier', 'erable', 'saule', 'sylvelune', 'carmin', 'biscornu', 'paletuvier', 'chene_pale', 'peuplier'];
 const WOOD_PARTS = /^(buche|bois|planches|feuilles|pousse|escaliers|dalle|porte|trappe|barriere|portillon|tige|champylium|racines)_/;
 const BUILD = /(^|_)(planches|escaliers|dalle|muret|briques|taillee?|polie?|lisse|beton|marbre|crepi|tuiles|verre|vitre|terre_cuite|asphalte|trottoir|marquage|quartz|gres|cuivre|carreaux|sculptee?s?|renforcee|pilier|mosaique|porte|trappe|grille|barriere|portillon)(_|$)/;
 const DECOR = /^(laine_|tapis_|lit_|lanterne|lampadaire|bibliotheque|echelle|lit$|pierre_lumineuse|toile|lettre_|barreaux_|chaine|dalle_laine_|escaliers_laine_|terre_cuite_emaillee_|bougie|torche_(cuivre|ames)|baguette_lumineuse|paratonnerre|banniere_|coussin_|pot_fleurs|vase_decore|tableau|botte_paille|perle_lumineuse_|citrouille_lanterne)/;

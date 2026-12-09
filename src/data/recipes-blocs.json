@@ -2720,6 +2720,493 @@
     "id": "lanterne_ames",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "buche_paletuvier"
+   },
+   "result": {
+    "id": "bois_paletuvier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "buche_ecorcee_paletuvier"
+   },
+   "result": {
+    "id": "bois_ecorce_paletuvier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_paletuvier"
+   },
+   "result": {
+    "id": "porte_paletuvier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_paletuvier"
+   },
+   "result": {
+    "id": "trappe_paletuvier",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "B#B",
+    "B#B"
+   ],
+   "key": {
+    "#": "planches_paletuvier",
+    "B": "baton"
+   },
+   "result": {
+    "id": "portillon_paletuvier",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "buche_chene_pale"
+   },
+   "result": {
+    "id": "bois_chene_pale",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "buche_ecorcee_chene_pale"
+   },
+   "result": {
+    "id": "bois_ecorce_chene_pale",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_chene_pale"
+   },
+   "result": {
+    "id": "porte_chene_pale",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_chene_pale"
+   },
+   "result": {
+    "id": "trappe_chene_pale",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "B#B",
+    "B#B"
+   ],
+   "key": {
+    "#": "planches_chene_pale",
+    "B": "baton"
+   },
+   "result": {
+    "id": "portillon_chene_pale",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "buche_peuplier"
+   },
+   "result": {
+    "id": "bois_peuplier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "buche_ecorcee_peuplier"
+   },
+   "result": {
+    "id": "bois_ecorce_peuplier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_peuplier"
+   },
+   "result": {
+    "id": "porte_peuplier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_peuplier"
+   },
+   "result": {
+    "id": "trappe_peuplier",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "B#B",
+    "B#B"
+   ],
+   "key": {
+    "#": "planches_peuplier",
+    "B": "baton"
+   },
+   "result": {
+    "id": "portillon_peuplier",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "soufre"
+   },
+   "result": {
+    "id": "soufre_poli",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "soufre_poli"
+   },
+   "result": {
+    "id": "soufre_taille",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "soufre"
+   },
+   "result": {
+    "id": "escaliers_soufre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "soufre"
+   },
+   "result": {
+    "id": "dalle_soufre",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "soufre"
+   },
+   "result": {
+    "id": "muret_soufre",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "soufre_poli"
+   },
+   "result": {
+    "id": "escaliers_soufre_poli",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "soufre_poli"
+   },
+   "result": {
+    "id": "dalle_soufre_poli",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "soufre_poli"
+   },
+   "result": {
+    "id": "muret_soufre_poli",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "soufre_taille"
+   },
+   "result": {
+    "id": "escaliers_soufre_taille",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "soufre_taille"
+   },
+   "result": {
+    "id": "dalle_soufre_taille",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "soufre_taille"
+   },
+   "result": {
+    "id": "muret_soufre_taille",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "cinabre"
+   },
+   "result": {
+    "id": "cinabre_poli",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "cinabre_poli"
+   },
+   "result": {
+    "id": "cinabre_taille",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "cinabre"
+   },
+   "result": {
+    "id": "escaliers_cinabre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "cinabre"
+   },
+   "result": {
+    "id": "dalle_cinabre",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "cinabre"
+   },
+   "result": {
+    "id": "muret_cinabre",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "cinabre_poli"
+   },
+   "result": {
+    "id": "escaliers_cinabre_poli",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "cinabre_poli"
+   },
+   "result": {
+    "id": "dalle_cinabre_poli",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "cinabre_poli"
+   },
+   "result": {
+    "id": "muret_cinabre_poli",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "cinabre_taille"
+   },
+   "result": {
+    "id": "escaliers_cinabre_taille",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "cinabre_taille"
+   },
+   "result": {
+    "id": "dalle_cinabre_taille",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "cinabre_taille"
+   },
+   "result": {
+    "id": "muret_cinabre_taille",
+    "count": 6
+   }
   }
  ],
  "shapeless": [
@@ -3433,6 +3920,87 @@
     "id": "poudre_os",
     "count": 9
    }
+  },
+  {
+   "ingredients": [
+    "bois_paletuvier"
+   ],
+   "result": {
+    "id": "planches_paletuvier",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_ecorcee_paletuvier"
+   ],
+   "result": {
+    "id": "planches_paletuvier",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "bois_ecorce_paletuvier"
+   ],
+   "result": {
+    "id": "planches_paletuvier",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "bois_chene_pale"
+   ],
+   "result": {
+    "id": "planches_chene_pale",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_ecorcee_chene_pale"
+   ],
+   "result": {
+    "id": "planches_chene_pale",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "bois_ecorce_chene_pale"
+   ],
+   "result": {
+    "id": "planches_chene_pale",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "bois_peuplier"
+   ],
+   "result": {
+    "id": "planches_peuplier",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "buche_ecorcee_peuplier"
+   ],
+   "result": {
+    "id": "planches_peuplier",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "bois_ecorce_peuplier"
+   ],
+   "result": {
+    "id": "planches_peuplier",
+    "count": 4
+   }
   }
  ],
  "smelting": [
@@ -3579,6 +4147,42 @@
   {
    "input": "eponge_mouillee",
    "result": "eponge"
+  },
+  {
+   "input": "bois_paletuvier",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_ecorcee_paletuvier",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "bois_ecorce_paletuvier",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "bois_chene_pale",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_ecorcee_chene_pale",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "bois_ecorce_chene_pale",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "bois_peuplier",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "buche_ecorcee_peuplier",
+   "result": "charbon_de_bois"
+  },
+  {
+   "input": "bois_ecorce_peuplier",
+   "result": "charbon_de_bois"
   }
  ],
  "fuels": {
@@ -3636,6 +4240,24 @@
   "bois_ecorce_sylvelune": 1.5,
   "porte_sylvelune": 1,
   "trappe_sylvelune": 1.5,
-  "portillon_sylvelune": 1.5
+  "portillon_sylvelune": 1.5,
+  "bois_paletuvier": 1.5,
+  "buche_ecorcee_paletuvier": 1.5,
+  "bois_ecorce_paletuvier": 1.5,
+  "porte_paletuvier": 1,
+  "trappe_paletuvier": 1.5,
+  "portillon_paletuvier": 1.5,
+  "bois_chene_pale": 1.5,
+  "buche_ecorcee_chene_pale": 1.5,
+  "bois_ecorce_chene_pale": 1.5,
+  "porte_chene_pale": 1,
+  "trappe_chene_pale": 1.5,
+  "portillon_chene_pale": 1.5,
+  "bois_peuplier": 1.5,
+  "buche_ecorcee_peuplier": 1.5,
+  "bois_ecorce_peuplier": 1.5,
+  "porte_peuplier": 1,
+  "trappe_peuplier": 1.5,
+  "portillon_peuplier": 1.5
  }
 }

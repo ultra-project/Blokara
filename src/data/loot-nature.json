@@ -51,6 +51,86 @@
    {
     "id": "baies_sauvages"
    }
+  ],
+  "feuilles_paletuvier": [
+   {
+    "id": "pousse_paletuvier",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "id": "pomme",
+    "chance": 0.005
+   }
+  ],
+  "feuilles_chene_pale": [
+   {
+    "id": "pousse_chene_pale",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "id": "pomme",
+    "chance": 0.005
+   }
+  ],
+  "feuilles_peuplier_jaunes": [
+   {
+    "id": "pousse_peuplier",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "id": "pomme",
+    "chance": 0.005
+   }
+  ],
+  "feuilles_peuplier_orange": [
+   {
+    "id": "pousse_peuplier",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "id": "pomme",
+    "chance": 0.005
+   }
+  ],
+  "feuilles_peuplier_rouges": [
+   {
+    "id": "pousse_peuplier",
+    "chance": 0.05
+   },
+   {
+    "id": "baton",
+    "chance": 0.02,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "id": "pomme",
+    "chance": 0.005
+   }
   ]
  }
 }

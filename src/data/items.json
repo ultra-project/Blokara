@@ -3055,6 +3055,48 @@
     "shape": "sword",
     "color": "#e8d060"
    }
+  },
+  {
+   "key": "bateau_paletuvier",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "paletuvier",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#8a3a30"
+   }
+  },
+  {
+   "key": "bateau_chene_pale",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "chene_pale",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#e6dcd4"
+   }
+  },
+  {
+   "key": "bateau_peuplier",
+   "kind": "vehicle",
+   "vehicle": "bateau",
+   "wood": "peuplier",
+   "stack": 1,
+   "icon": {
+    "shape": "boat",
+    "color": "#e0cc96"
+   }
+  },
+  {
+   "key": "brique_resine",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "ingot",
+    "color": "#d86a28"
+   }
   }
  ]
 }

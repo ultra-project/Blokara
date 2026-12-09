@@ -191,6 +191,45 @@
     "id": "bateau_sylvelune",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_paletuvier"
+   },
+   "result": {
+    "id": "bateau_paletuvier",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_chene_pale"
+   },
+   "result": {
+    "id": "bateau_chene_pale",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "X X",
+    "XXX"
+   ],
+   "key": {
+    "X": "planches_peuplier"
+   },
+   "result": {
+    "id": "bateau_peuplier",
+    "count": 1
+   }
   }
  ],
  "shapeless": []
