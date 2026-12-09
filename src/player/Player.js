@@ -448,6 +448,8 @@ export class Player {
         this.velocity.y -= GRAVITY * dt;
         this.velocity.y *= Math.pow(AIR_DRAG_PER_TICK, dt * 20);
       }
+      // Lévitation (projectile du clapet) : on monte doucement, sans pouvoir redescendre.
+      if (this.vitals.hasEffect('levitation')) this.velocity.y += (1.8 - this.velocity.y) * Math.min(1, dt * 6);
     }
 
     const before = this.position.clone();

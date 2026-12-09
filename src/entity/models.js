@@ -3925,6 +3925,176 @@ function tourmentin() {
   };
 }
 
+// ─── Lot 6d : créatures des profondeurs ──────────────────────────────────────────────────────────
+
+/**
+ * Guetteur des abîmes : colosse aveugle à la peau bleu-noir craquelée, sans yeux ; deux longues
+ * antennes-oreilles sur le crâne, une cage thoracique entrouverte où battent des âmes cyan luisantes.
+ */
+function guetteur() {
+  const skin = rgb(0x12303a), skinDark = rgb(0x0a1c24), skinPale = rgb(0x1e4a54), crack = rgb(0x2a6a70);
+  const soul = [90, 240, 228, 1], soulDim = [40, 160, 160, 1], bone = rgb(0xb8c4b4), boneDark = rgb(0x7a887c);
+  const hide = (p) => {
+    const n = vnoise(p.mx * 5, p.my * 5, p.mz * 5, 1601), c = vnoise(p.mx * 16, p.my * 16, p.mz * 16, 1603);
+    if (c > 0.74 && c < 0.79) return crack;                                                          // craquelures
+    if (n > 0.68) return skinDark;
+    if (n < 0.25) return skinPale;
+    return hash(Math.round(p.mx * 24), Math.round(p.my * 24), Math.round(p.mz * 24), 1605) > 0.9 ? mul(skin, 1.25) : skin;
+  };
+  const torsoPaint = (p) => {
+    if (p.face === 'pz' && Math.abs(p.x) < 0.36 && p.y > -0.3 && p.y < 0.42) {
+      // Cage thoracique : côtes d'os en arcs, âmes qui luisent entre elles.
+      const rib = Math.abs(((p.y + 0.3) * 9) % 1 - 0.5) < 0.17 && Math.abs(p.x) > 0.05;
+      if (Math.abs(p.x) < 0.05) return p.y > 0.3 ? boneDark : bone;                                // sternum
+      if (rib) return Math.abs(p.x) > 0.3 ? boneDark : bone;
+      const s = vnoise(p.mx * 30, p.my * 30, 0, 1607);
+      return s > 0.62 ? soul : s > 0.45 ? soulDim : skinDark;
+    }
+    return hide(p);
+  };
+  const headPaint = (p) => {
+    if (p.face === 'pz') {
+      if (p.y < -0.14 && Math.abs(p.x) < 0.3) return p.y < -0.2 ? skinDark : [30, 90, 96];          // gueule sombre
+      if (Math.abs(p.y - 0.05) < 0.05 && Math.abs(Math.abs(p.x) - 0.2) < 0.08) return skinDark;      // orbites vides
+    }
+    if (p.face === 'py' && vnoise(p.mx * 18, 0, p.mz * 18, 1609) > 0.7) return soulDim;              // âmes sous le crâne
+    return hide(p);
+  };
+  const ear = (p) => {
+    if (p.face === 'pz' || p.face === 'nz') return Math.abs(p.y) < 0.12 ? [70, 200, 196] : crack;   // membrane intérieure
+    return hide(p);
+  };
+  const limb = (p) => (p.y < -0.5 ? skinDark : hide(p));
+  return {
+    kind: 'guetteur', density: 14, atlas: 256,
+    parts: [
+      { name: 'torso', size: [1.1, 1.05, 0.62], pivot: [0, 1.45, 0], center: [0, 0.2, 0], paint: torsoPaint },
+      { name: 'head', parent: 'torso', size: [0.9, 0.72, 0.68], pivot: [0, 0.72, 0.02], center: [0, 0.36, 0.04], paint: headPaint },
+      { name: 'earL', parent: 'head', geo: 'gear', size: [0.08, 0.62, 0.36], pivot: [0.45, 0.52, 0], center: [0.04, 0.22, 0], rot: [0, 0, -0.5], paint: ear },
+      { name: 'earR', parent: 'head', geo: 'gear', size: [0.08, 0.62, 0.36], pivot: [-0.45, 0.52, 0], center: [-0.04, 0.22, 0], rot: [0, 0, 0.5] },
+      { name: 'armL', geo: 'garm', size: [0.36, 1.35, 0.36], pivot: [0.73, 2.1, 0], center: [0, -0.6, 0], paint: limb },
+      { name: 'armR', geo: 'garm', size: [0.36, 1.35, 0.36], pivot: [-0.73, 2.1, 0], center: [0, -0.6, 0] },
+      { name: 'legL', geo: 'gleg', size: [0.4, 0.95, 0.4], pivot: [0.3, 0.95, 0], center: [0, -0.47, 0], paint: limb },
+      { name: 'legR', geo: 'gleg', size: [0.4, 0.95, 0.4], pivot: [-0.3, 0.95, 0], center: [0, -0.47, 0] },
+    ],
+  };
+}
+
+/**
+ * Bourrasque : tête pâle bleu-lavande striée, yeux-fentes qui luisent ; dessous, une colonne de vent en
+ * trois anneaux qui tournent, et trois tiges claires qui gravitent autour.
+ */
+function bourrasque() {
+  const pale = rgb(0xb4c2e4), mid = rgb(0x8496c8), deep = rgb(0x5a6aa0), glowEye = [210, 250, 255, 1];
+  const headPaint = (p) => {
+    if (p.face === 'pz' && Math.abs(p.y + 0.01) < 0.03 && Math.abs(Math.abs(p.x) - 0.1) < 0.07) return glowEye;  // fentes luisantes
+    if (p.face === 'pz' && p.y < -0.12 && Math.abs(p.x) < 0.12) return deep;                                     // bouche-évent
+    const stripe = Math.abs(((p.my * 12 + Math.sin(p.mx * 9) * 0.4) % 1) - 0.5) < 0.12;
+    return stripe ? mid : vnoise(p.mx * 20, p.my * 20, p.mz * 20, 1611) > 0.7 ? rgb(0xd4def4) : pale;
+  };
+  const wind = (seed) => (p) => {
+    const a = Math.atan2(p.mz, p.mx), band = Math.sin(a * 3 + p.my * 22 + seed);
+    return band > 0.55 ? [226, 240, 252, 1] : band > 0 ? rgb(0xc4d6ec) : rgb(0x9ab0d4);
+  };
+  const rod = (p) => (Math.abs(p.y) > 0.13 ? rgb(0xf0f4ff) : Math.round(p.y * 30) % 2 ? rgb(0xb8c8e8) : rgb(0xd8e2f6));
+  return {
+    kind: 'bourrasque', density: 28,
+    parts: [
+      { name: 'head', size: [0.5, 0.44, 0.5], pivot: [0, 1.42, 0], center: [0, 0.1, 0], paint: headPaint },
+      { name: 'w1', shell: true, size: [0.5, 0.26, 0.5], pivot: [0, 1.16, 0], paint: wind(0) },
+      { name: 'w2', shell: true, size: [0.38, 0.28, 0.38], pivot: [0, 0.88, 0], paint: wind(1.7) },
+      { name: 'w3', shell: true, size: [0.24, 0.3, 0.24], pivot: [0, 0.6, 0], paint: wind(3.1) },
+      { name: 'w4', shell: true, size: [0.12, 0.26, 0.12], pivot: [0, 0.34, 0], paint: wind(4.4) },
+      { name: 'orbit', size: [0.02, 0.02, 0.02], pivot: [0, 1.05, 0], paint: () => pale },
+      { name: 'rod0', parent: 'orbit', geo: 'brod', size: [0.07, 0.36, 0.07], pivot: [0.42, 0, 0], rot: [0, 0, 0.2], paint: rod },
+      { name: 'rod1', parent: 'orbit', geo: 'brod', size: [0.07, 0.36, 0.07], pivot: [-0.21, 0, 0.36], rot: [0.2, 0, -0.1] },
+      { name: 'rod2', parent: 'orbit', geo: 'brod', size: [0.07, 0.36, 0.07], pivot: [-0.21, 0, -0.36], rot: [-0.2, 0, -0.1] },
+    ],
+  };
+}
+
+/**
+ * Souche errante : grand corps sec d'écorce de chêne pâle, fendu de fissures sombres ; deux yeux de
+ * résine orange qui luisent, des rameaux secs qui lui sortent du crâne et des épaules.
+ */
+function souche_errante() {
+  const bark = rgb(0x8c8678), barkDark = rgb(0x5a554c), barkPale = rgb(0xb0aa9a), heartwood = rgb(0xc8b088), resin = [255, 150, 40, 1];
+  const barkPaint = (p) => {
+    const f = vnoise(p.mx * 3, p.my * 14, p.mz * 3, 1621);                                                     // fissures verticales
+    if (f > 0.72) return barkDark;
+    if (f < 0.2) return barkPale;
+    return hash(Math.round(p.mx * 30), Math.round(p.my * 30), Math.round(p.mz * 30), 1623) > 0.9 ? heartwood : bark;
+  };
+  const headPaint = (p) => {
+    if (p.face === 'pz') {
+      if (Math.abs(p.y - 0.02) < 0.04 && Math.abs(Math.abs(p.x) - 0.1) < 0.045) return Math.abs(p.x) < 0.07 ? [255, 210, 120, 1] : resin; // yeux de résine
+      if (p.y < -0.12 && Math.abs(p.x) < 0.1) return barkDark;                                                // bouche-fente
+    }
+    return barkPaint(p);
+  };
+  const twig = (p) => (p.y > 0.1 ? rgb(0x6a6458) : barkDark);
+  return {
+    kind: 'souche', density: 24,
+    parts: [
+      { name: 'torso', size: [0.62, 0.95, 0.36], pivot: [0, 1.35, 0], center: [0, 0.47, 0], paint: (p) => (p.face === 'pz' && Math.abs(p.x) < 0.08 && p.y > 0 && p.y < 0.2 ? [255, 140, 40, 1] : barkPaint(p)) },
+      { name: 'head', parent: 'torso', size: [0.44, 0.48, 0.4], pivot: [0, 0.95, 0], center: [0, 0.24, 0], paint: headPaint },
+      { name: 'twigA', parent: 'head', geo: 'twig', size: [0.05, 0.5, 0.05], pivot: [0.12, 0.46, 0], center: [0, 0.22, 0], rot: [0.1, 0, -0.35], paint: twig },
+      { name: 'twigB', parent: 'head', geo: 'twig', size: [0.05, 0.5, 0.05], pivot: [-0.14, 0.46, 0.04], center: [0, 0.22, 0], rot: [-0.15, 0, 0.5] },
+      { name: 'twigC', parent: 'torso', geo: 'twig', size: [0.05, 0.5, 0.05], pivot: [0.3, 0.9, 0], center: [0, 0.22, 0], rot: [0, 0, -0.9] },
+      { name: 'armL', geo: 'sarm', size: [0.17, 1.2, 0.17], pivot: [0.4, 2.25, 0], center: [0, -0.58, 0], paint: (p) => (p.y < -0.52 ? barkDark : barkPaint(p)) },
+      { name: 'armR', geo: 'sarm', size: [0.17, 1.2, 0.17], pivot: [-0.4, 2.25, 0], center: [0, -0.58, 0] },
+      { name: 'fingL', parent: 'armL', geo: 'fing', size: [0.03, 0.26, 0.03], pivot: [0.04, -1.18, 0.03], center: [0, -0.12, 0], rot: [0.2, 0, -0.2], paint: twig },
+      { name: 'fingR', parent: 'armR', geo: 'fing', size: [0.03, 0.26, 0.03], pivot: [-0.04, -1.18, 0.03], center: [0, -0.12, 0], rot: [0.2, 0, 0.2] },
+      { name: 'legL', geo: 'sleg', size: [0.2, 1.35, 0.2], pivot: [0.17, 1.35, 0], center: [0, -0.67, 0], paint: (p) => (p.y < -0.62 ? barkDark : barkPaint(p)) },
+      { name: 'legR', geo: 'sleg', size: [0.2, 1.35, 0.2], pivot: [-0.17, 1.35, 0], center: [0, -0.67, 0] },
+    ],
+  };
+}
+
+/** Mite d'ombre : la vermine des rôdeurs, violet profond moucheté de pourpre, yeux magenta luisants. */
+function mite_ombre() {
+  return retintAll(lepisme(), (c, p, name) => {
+    if (name === 'head' && (p.face === 'px' || p.face === 'nx') && Math.abs(p.y - 0.015) < 0.016 && Math.abs(p.z - 0.01) < 0.016) return [255, 90, 230, 1];
+    const L = lum(c), n = vnoise(p.mx * 50, p.my * 50, p.mz * 50, 1631);
+    if (n > 0.74) return [150, 80, 200, 1];                                                                     // paillettes luisantes
+    return mix([30, 14, 42], [96, 56, 130], Math.min(1, L * 1.1));
+  });
+}
+
+/**
+ * Clapet : coquillage des cimes en deux valves d'ardoise bleu-gris, côtelées en éventail, tachées de
+ * lichen ; dedans, une nacre rosée et une petite tête jaune-vert aux yeux noirs qui guette.
+ */
+function clapet() {
+  const slate = rgb(0x8a8ea8), slateDark = rgb(0x5a5e7a), slatePale = rgb(0xaeb2c6), lichen = rgb(0x9aa86a), lichenDark = rgb(0x6e7a46);
+  const nacre = rgb(0xead0d4), nacreDeep = rgb(0xc89aa8);
+  const valve = (top) => (p) => {
+    if ((top && p.face === 'ny') || (!top && p.face === 'py')) {
+      const r = Math.hypot(p.x, p.z);
+      return r < 0.18 ? nacreDeep : vnoise(p.mx * 30, 0, p.mz * 30, 1641) > 0.6 ? rgb(0xf6e6ea) : nacre;       // nacre
+    }
+    const l = vnoise(p.mx * 7, p.my * 7, p.mz * 7, 1643);
+    if (l > 0.72) return l > 0.82 ? lichenDark : lichen;                                                        // lichen
+    const a = Math.atan2(p.x, -p.z), rib = Math.abs(((a * 8 / Math.PI) % 1 + 1) % 1 - 0.5) < 0.12;           // côtes en éventail
+    if (rib) return slateDark;
+    const growth = Math.abs((Math.hypot(p.x, p.z) * 11) % 1 - 0.5) < 0.08;                                     // stries de croissance
+    return growth ? mul(slate, 0.9) : vnoise(p.mx * 25, p.my * 25, p.mz * 25, 1645) > 0.7 ? slatePale : slate;
+  };
+  const headPaint = (p) => {
+    if (p.face === 'pz' && Math.abs(p.y - 0.03) < 0.04 && Math.abs(Math.abs(p.x) - 0.09) < 0.035) return rgb(0x14141a);
+    if (p.face === 'pz' && Math.abs(p.y + 0.08) < 0.015 && Math.abs(p.x) < 0.06) return rgb(0x6a7a3a);
+    return vnoise(p.mx * 30, p.my * 30, p.mz * 30, 1647) > 0.7 ? rgb(0xdce8a0) : rgb(0xc4d48a);
+  };
+  return {
+    kind: 'clapet', density: 24,
+    parts: [
+      { name: 'base', size: [1.0, 0.46, 1.0], pivot: [0, 0.23, 0], paint: valve(false) },
+      { name: 'headc', parent: 'base', size: [0.42, 0.42, 0.42], pivot: [0, 0.05, 0.05], center: [0, 0.1, 0], paint: headPaint },
+      { name: 'lid', parent: 'base', size: [1.0, 0.5, 1.0], pivot: [0, 0.23, -0.5], center: [0, 0.25, 0.5], paint: valve(true) },
+    ],
+  };
+}
+
 /** Saccageur : énorme bête de guerre gris-brun, crinière sombre, sangles de cuir, cornes recourbées, mâchoire lourde. */
 function saccageur() {
   const hide = rgb(0x5c5650), hideDark = rgb(0x3e3a36), hidePale = rgb(0x7a746c), mane = rgb(0x2a2624), leather = rgb(0x6a4628);
@@ -4101,6 +4271,7 @@ const DEFS = {
   cheval_zombie, cheval_squelette, villageois_zombie, araignee_venimeuse, lepisme, squelette_marais, squelette_sables,
   dromadaire_momie, sanglier_zombifie, groinard_barbare,
   pourfendeur, conjureur, tourmentin, saccageur, veilleur, grand_veilleur, nautile, nautile_zombie,
+  guetteur, bourrasque, souche_errante, mite_ombre, clapet,
   dragon_braise, dragon_givre, dragon_tempete, dragon_obsidienne, dragon_jade,
   bateau, wagonnet,
   groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
@@ -4296,6 +4467,51 @@ export function animateModel(model, s) {
         P.tipL.rotation.y = 0; P.tipR.rotation.y = 0;
         P.tipL.rotation.z = f * 0.5; P.tipR.rotation.z = -f * 0.5;
       }
+      break;
+    }
+    case 'guetteur': {
+      // Guetteur : pas lourds, longs bras ballants ; il renifle tête levée, oreilles qui frémissent ; avant
+      // l'onde sonore il gonfle la poitrine et rejette la tête en arrière.
+      const ch = Math.min(1, s.charge ?? 0), sniff = s.sniff ?? 0, anger = s.anger ?? 0;
+      P.legL.rotation.x = swing * 0.8; P.legR.rotation.x = -swing * 0.8;
+      P.armL.rotation.x = -swing * 0.7 - hit * 1.9 - ch * 0.5; P.armR.rotation.x = swing * 0.7 - hit * 1.9 - ch * 0.5;
+      P.armL.rotation.z = -0.08 - ch * 0.5; P.armR.rotation.z = 0.08 + ch * 0.5;
+      P.torso.rotation.x = 0.12 * s.amount - ch * 0.25 + hit * 0.3;
+      P.torso.scale.set(1 + ch * 0.12, 1, 1 + ch * 0.35);
+      P.head.rotation.x = -sniff * 0.45 - ch * 0.55 + Math.sin(s.time * 1.3) * 0.04;
+      P.head.rotation.y = sniff * Math.sin(s.time * 3) * 0.35;
+      const quiver = Math.sin(s.time * (6 + anger * 30)) * (0.08 + anger * 0.2 + sniff * 0.15);
+      P.earL.rotation.z = P.earL.userData.rest[2] + quiver; P.earR.rotation.z = P.earR.userData.rest[2] - quiver;
+      break;
+    }
+    case 'bourrasque': {
+      // Bourrasque : les anneaux de vent tournent à des vitesses différentes, les tiges gravitent, la tête flotte.
+      const t = s.time;
+      P.w1.rotation.y = t * 4; P.w2.rotation.y = -t * 5.5; P.w3.rotation.y = t * 7; P.w4.rotation.y = -t * 9;
+      for (const [k, n] of [['w2', 1], ['w3', 2], ['w4', 3]]) P[k].position.x = P[k].userData.pos[0] + Math.sin(t * 3 + n) * 0.04 * n;
+      P.orbit.rotation.y = t * 2.4;
+      for (const k of ['rod0', 'rod1', 'rod2']) P[k].rotation.y = t * 3;
+      P.head.position.y = P.head.userData.pos[1] + Math.sin(t * 2.2) * 0.05;
+      P.head.rotation.x = -hit * 0.5;
+      break;
+    }
+    case 'souche': {
+      // Souche errante : démarche raide et saccadée (pose par crans), bras longs ; figée, elle ne bouge plus d'un poil.
+      if (s.frozen) break;
+      const step = Math.round(s.walk * 2) / 2, sw = Math.sin(step) * 0.55 * s.amount;
+      P.legL.rotation.x = sw; P.legR.rotation.x = -sw;
+      P.armL.rotation.x = -sw * 0.8 - hit * 1.6; P.armR.rotation.x = sw * 0.8 - hit * 1.6;
+      P.torso.rotation.z = Math.sin(step) * 0.06 * s.amount;
+      const twitch = Math.sin(s.time * 0.7) > 0.96 ? Math.sin(s.time * 40) * 0.25 : 0;              // tic de la tête
+      P.head.rotation.z = twitch; P.head.rotation.y = Math.sin(s.time * 0.4) * 0.3;
+      break;
+    }
+    case 'clapet': {
+      // Clapet : le couvercle s'entrouvre, la tête monte guetter ; il tressaute quand il tire.
+      const o = Math.max(0, Math.min(1, s.open ?? 0));
+      P.lid.rotation.x = -o * 1.05 - hit * 0.15;
+      P.headc.position.y = P.headc.userData.pos[1] + o * 0.18;
+      P.headc.rotation.y = (s.headYaw ?? 0) * o;
       break;
     }
     case 'vex': {
