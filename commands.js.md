@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "commands.js"
+community: "gameplay.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/gameplaytestjs
 ---
 
 # commands.js
@@ -16,7 +16,7 @@ tags:
 - [[COMMANDS]] - `contains` [EXTRACTED]
 - [[Chat.js]] - `imports_from` [EXTRACTED]
 - [[CommandError]] - `contains` [EXTRACTED]
-- [[DIFFICULTIES]] - `contains` [EXTRACTED]
+- [[DIFFICULTIES_1]] - `contains` [EXTRACTED]
 - [[DIFF_ALIASES]] - `contains` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[runCommand()]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/gameplaytestjs

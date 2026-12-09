@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L66"
+community: "PoleSlideFX"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/PoleSlideFX
 ---
 
 # shadedCube()
 
 ## Connections
-- [[dot-constructor()_65]] - `calls` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[dot-constructor()_133]] - `calls` [EXTRACTED]
+- [[poleSlideFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "StationAnimations"
-location: "L339"
+community: "Mob.js"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/Mobjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-brewBubble()]] - `calls` [EXTRACTED]
-- [[dot-emptied()]] - `calls` [EXTRACTED]
-- [[dot-play()_3]] - `calls` [EXTRACTED]
-- [[dot-shatter()]] - `calls` [EXTRACTED]
-- [[dot-toss()]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-canContinue()_5]] - `calls` [EXTRACTED]
+- [[dot-canStart()_9]] - `calls` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/Mobjs

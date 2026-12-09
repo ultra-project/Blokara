@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager"
+community: "obtention.test.js"
 location: "L1987"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/obtentiontestjs
 ---
 
 # directionText()
@@ -16,4 +16,4 @@ tags:
 - [[EntityManager.js]] - `contains` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

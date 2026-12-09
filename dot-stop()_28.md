@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "ai.js"
-location: "L562"
+community: "MusicDirector"
+location: "L366"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/MusicDirector
 ---
 
 # .stop()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/MusicDirector

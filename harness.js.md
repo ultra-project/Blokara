@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BOX]] - `contains` [EXTRACTED]
 - [[IRON]] - `contains` [EXTRACTED]
-- [[LEATHER_1]] - `contains` [EXTRACTED]
+- [[LEATHER]] - `contains` [EXTRACTED]
 - [[LEATHER_DARK]] - `contains` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
 - [[RIDEABLE]] - `contains` [EXTRACTED]

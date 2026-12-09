@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "profondeurs.js"
-location: "L153"
+community: "AudioEngine.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/AudioEnginejs
 ---
 
 # .start()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[buildOutputChain()]] - `calls` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/AudioEnginejs

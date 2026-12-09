@@ -1,17 +1,25 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "WeatherState"
-location: "L241"
+community: "Keybinds"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/Keybinds
 ---
 
 # .build()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[dot-constructor()_46]] - `calls` [EXTRACTED]
+- [[dot-keysHtml()]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-open()_2]] - `calls` [EXTRACTED]
+- [[dot-slider()]] - `calls` [EXTRACTED]
+- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[escapeHtml()]] - `calls` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/Keybinds

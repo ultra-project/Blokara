@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Player.js"
-location: "L137"
+community: "Simulation"
+location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/Simulation
 ---
 
 # .serialize()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

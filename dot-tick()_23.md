@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "profondeurs.js"
-location: "L157"
+community: "EntityManager.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/EntityManagerjs
 ---
 
 # .tick()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

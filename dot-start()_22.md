@@ -1,23 +1,17 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L209"
+community: "ai-inventees.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/ai-inventeesjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[dot-close()_9]] - `calls` [EXTRACTED]
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[dot-near()_2]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[hammerFrame()]] - `calls` [EXTRACTED]
-- [[timeline()]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

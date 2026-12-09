@@ -1,17 +1,18 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "drawBlockIcon"
-location: "L1330"
+community: "items/icons.js"
+location: "L1359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drawBlockIcon
+  - community/items/iconsjs
 ---
 
 # drawStationIcon()
 
 ## Connections
+- [[boxStyleColor()]] - `calls` [EXTRACTED]
 - [[drawBlockIcon()]] - `calls` [EXTRACTED]
 - [[drawDepthBoxes()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
@@ -22,4 +23,4 @@ tags:
 - [[stationRole()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drawBlockIcon
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

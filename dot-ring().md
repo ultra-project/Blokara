@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ai.js"
+community: "ai-inventees.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/ai-inventeesjs
 ---
 
 # .ring()
 
 ## Connections
-- [[dot-tick()_38]] - `calls` [EXTRACTED]
+- [[dot-tick()_31]] - `calls` [EXTRACTED]
 - [[SwoopGoal]] - `method` [EXTRACTED]
 - [[airBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

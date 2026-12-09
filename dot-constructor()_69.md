@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L24"
+community: "WorkerPool"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/WorkerPool
 ---
 
 # .constructor()
 
 ## Connections
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

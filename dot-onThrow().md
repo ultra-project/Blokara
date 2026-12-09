@@ -12,8 +12,8 @@ tags:
 # .onThrow()
 
 ## Connections
-- [[dot-light()_4]] - `calls` [EXTRACTED]
+- [[dot-light()]] - `calls` [EXTRACTED]
 - [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeaponFX

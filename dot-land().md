@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockAnimations.test.js"
+community: "blockAnimations.js"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/blockAnimationsjs
 ---
 
 # .land()
@@ -16,4 +16,4 @@ tags:
 - [[BlockAnimations]] - `method` [EXTRACTED]
 - [[animatable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

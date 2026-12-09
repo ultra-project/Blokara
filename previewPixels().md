@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/mapPreview.js"
 type: "code"
-community: "asie.test.js"
+community: "constants.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/constantsjs
 ---
 
 # previewPixels()
@@ -18,4 +18,4 @@ tags:
 - [[mapPreview.js]] - `contains` [EXTRACTED]
 - [[minimap.test.js]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

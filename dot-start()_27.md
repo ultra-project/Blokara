@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
-location: "L183"
+community: "FollowPartnerGoal"
+location: "L892"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/FollowPartnerGoal
 ---
 
 # .start()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[FollowPartnerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal

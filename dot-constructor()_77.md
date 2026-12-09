@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "Vehicle.js"
-location: "L21"
+community: "Atlas"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/Atlas
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/Atlas

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "buildHeldItem"
+community: "ItemEntity.js"
 location: "L461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/ItemEntityjs
 ---
 
 # .rebuildHeld()
@@ -18,7 +18,7 @@ tags:
 - [[buildBow()]] - `calls` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

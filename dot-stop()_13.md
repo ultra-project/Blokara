@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "profondeurs.js"
-location: "L370"
+community: "Mob.js"
+location: "L562"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/Mobjs
 ---
 
 # .stop()
 
 ## Connections
-- [[GoHomeGoal]] - `method` [EXTRACTED]
+- [[SlimeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "audio.test.js"
-location: "L366"
+community: "Mob.js"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Mobjs
 ---
 
 # .stop()
 
 ## Connections
-- [[dot-play()_1]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[initAudioAndParticles()]] - `calls` [INFERRED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

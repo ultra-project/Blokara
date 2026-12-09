@@ -16,7 +16,7 @@ tags:
 - [[dot-useBucket()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
-- [[rayBox()_1]] - `calls` [EXTRACTED]
+- [[rayBox()]] - `calls` [EXTRACTED]
 - [[selectionBoxes()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Playerjs

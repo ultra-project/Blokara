@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "events.js"
+community: "throwables.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/throwablesjs
 ---
 
 # brush()
 
 ## Connections
 - [[archeoPick()]] - `calls` [EXTRACTED]
-- [[def()_3]] - `calls` [EXTRACTED]
+- [[def()_5]] - `calls` [EXTRACTED]
 - [[objets.js]] - `indirect_call` [INFERRED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/throwablesjs

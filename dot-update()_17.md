@@ -1,20 +1,20 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "Minimap"
-location: "L171"
+community: "WaterfallFX"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/WaterfallFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-prune()]] - `calls` [EXTRACTED]
-- [[dot-startYFor()]] - `calls` [EXTRACTED]
-- [[dot-tile()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/WaterfallFX

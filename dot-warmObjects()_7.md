@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "TreeFalls"
-location: "L198"
+community: "Mannequins"
+location: "L559"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/Mannequins
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-prime()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
-- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[terrainGeometry()]] - `calls` [EXTRACTED]
+- [[dot-geo()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/Mannequins

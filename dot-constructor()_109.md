@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "buildHeldItem"
-location: "L30"
+community: "dynamite.test.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

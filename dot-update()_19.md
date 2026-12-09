@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "EFFECT_INFO"
-location: "L26"
+community: "ParticlePool"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EFFECT_INFO
+  - community/ParticlePool
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-kill()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EFFECT_INFO
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

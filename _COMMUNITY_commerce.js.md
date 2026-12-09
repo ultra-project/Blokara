@@ -1,14 +1,15 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # commerce.js
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[JOB_TRADES]] - code - src/gameplay/commerce.js
+- [[LEVEL_KEYS]] - code - src/gameplay/commerce.js
 - [[LEVEL_XP]] - code - src/gameplay/commerce.js
 - [[RESTOCK_TICKS]] - code - src/gameplay/commerce.js
 - [[TRADER_GOODS]] - code - src/gameplay/commerce.js
@@ -26,7 +27,7 @@ members: 26
 - [[offersFor()]] - code - src/gameplay/commerce.js
 - [[pickN()]] - code - src/gameplay/commerce.js
 - [[removeItems()]] - code - src/gameplay/commerce.js
-- [[seeded()_6]] - code - src/gameplay/commerce.js
+- [[seeded()_9]] - code - src/gameplay/commerce.js
 - [[sell()]] - code - src/gameplay/commerce.js
 - [[spawnTrader()]] - code - src/gameplay/commerce.js
 - [[tickCommerce()]] - code - src/gameplay/commerce.js
@@ -43,11 +44,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_faune.js]]
+- 3 edges to [[_COMMUNITY_merveilles.js]]
 - 2 edges to [[_COMMUNITY_events.js]]
 - 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_obtention.test.js]]
 
 ## Top bridge nodes
 - [[commerce.js]] - degree 34, connects to 5 communities
+- [[LEVEL_KEYS]] - degree 2, connects to 1 community

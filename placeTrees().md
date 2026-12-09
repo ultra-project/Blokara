@@ -12,7 +12,7 @@ tags:
 # placeTrees()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[growTree()]] - `calls` [EXTRACTED]

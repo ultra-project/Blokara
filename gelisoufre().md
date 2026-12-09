@@ -12,8 +12,8 @@ tags:
 # gelisoufre()
 
 ## Connections
-- [[grain()_1]] - `calls` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[grain()]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()_2]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]

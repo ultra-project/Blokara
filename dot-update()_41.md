@@ -12,11 +12,11 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-move()_1]] - `calls` [EXTRACTED]
+- [[dot-move()]] - `calls` [EXTRACTED]
 - [[dot-sliding()]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
 - [[frame()_2]] - `calls` [INFERRED]
 - [[heatColor()_1]] - `calls` [EXTRACTED]
-- [[lerp()_2]] - `calls` [EXTRACTED]
+- [[lerp()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

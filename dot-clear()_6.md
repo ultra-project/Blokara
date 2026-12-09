@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "survie.test.js"
-location: "L143"
+community: "blockAnimations.js"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/blockAnimationsjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-remove()]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
+- [[dot-dropMesh()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

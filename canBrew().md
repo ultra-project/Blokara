@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "survie.test.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/survietestjs
 ---
 
 # canBrew()
@@ -18,4 +18,4 @@ tags:
 - [[potions.js]] - `contains` [EXTRACTED]
 - [[tickBrewingStand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "events.js"
+community: "throwables.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/throwablesjs
 ---
 
 # registerItemUse()
@@ -28,4 +28,4 @@ tags:
 - [[trident.js]] - `imports` [EXTRACTED]
 - [[vehicules.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/throwablesjs

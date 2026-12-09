@@ -1,19 +1,23 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "ai.js"
-location: "L933"
+community: "Inventory"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Inventory
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pickIdle()_1]] - `calls` [EXTRACTED]
-- [[PaperGoal]] - `method` [EXTRACTED]
-- [[airBox()]] - `calls` [EXTRACTED]
+- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-effectLevel()]] - `calls` [EXTRACTED]
+- [[dot-hasEffect()]] - `calls` [EXTRACTED]
+- [[dot-heal()]] - `calls` [EXTRACTED]
+- [[dot-updateVitals()]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Inventory

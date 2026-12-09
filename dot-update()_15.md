@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "ElytraFX"
-location: "L82"
+community: "VoicePool"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/VoicePool
 ---
 
 # .update()
 
 ## Connections
-- [[dot-frame()]] - `calls` [EXTRACTED]
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[dot-sweep()]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/VoicePool

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/common.js"
 type: "code"
-community: "structures/index.js"
+community: "mulberry32"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/mulberry32
 ---
 
 # isLoose()
@@ -18,4 +18,4 @@ tags:
 - [[planRuines()]] - `calls` [EXTRACTED]
 - [[ruines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

@@ -1,18 +1,23 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "offline.js"
-location: "L154"
+community: "Hud.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/Hudjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[smooth()_5]] - `calls` [EXTRACTED]
+- [[dot-setBar()]] - `calls` [EXTRACTED]
+- [[dot-showPlace()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[clockText()]] - `calls` [EXTRACTED]
+- [[headingOf()]] - `calls` [EXTRACTED]
+- [[skyState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

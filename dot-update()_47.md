@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "WeaponFX"
-location: "L165"
+community: "explosionFX.js"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/explosionFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-light()_4]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[dot-move()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_46]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[fireColor()]] - `calls` [EXTRACTED]
+- [[lerp()_2]] - `calls` [EXTRACTED]
+- [[voxelScale()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

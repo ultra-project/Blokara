@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L62"
+community: "chestAnimations.js"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/chestAnimationsjs
 ---
 
 # geometryFrom()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-shatter()]] - `calls` [EXTRACTED]
-- [[stationAnimations.js]] - `contains` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[chestAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

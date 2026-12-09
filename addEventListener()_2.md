@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elytres.test.js"
+source_file: "tests/bardes.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L6"
+community: "BLOCK"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/BLOCK
 ---
 
 # addEventListener()
 
 ## Connections
-- [[elytres.test.js]] - `contains` [EXTRACTED]
+- [[bardes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/BLOCK

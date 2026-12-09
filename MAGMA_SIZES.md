@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "three"
+community: "obtention.test.js"
 location: "L499"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/obtentiontestjs
 ---
 
 # MAGMA_SIZES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "ItemPreview"
+community: "ItemEntity.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/ItemEntityjs
 ---
 
 # .init()
@@ -17,4 +17,4 @@ tags:
 - [[ItemPreview]] - `method` [EXTRACTED]
 - [[guardShaders()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

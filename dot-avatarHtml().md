@@ -15,6 +15,6 @@ tags:
 - [[dot-armorRef()]] - `calls` [EXTRACTED]
 - [[dot-build()_4]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

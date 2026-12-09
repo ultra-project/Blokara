@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "survie.test.js"
+community: "sleep.js"
 location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/sleepjs
 ---
 
 # MONSTER_RANGE
@@ -15,4 +15,4 @@ tags:
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[sleep.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/sleepjs

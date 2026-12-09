@@ -1,21 +1,29 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "mannequins.js"
-location: "L421"
+community: "rand"
+location: "L231"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/mannequinsjs
+  - graphify/INFERRED
+  - community/rand
 ---
 
 # .update()
 
 ## Connections
-- [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-around3D()]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[birdSong()]] - `indirect_call` [INFERRED]
+- [[bubblesSound()]] - `indirect_call` [INFERRED]
+- [[caveWhisper()]] - `indirect_call` [INFERRED]
+- [[cricketSound()]] - `indirect_call` [INFERRED]
+- [[dripSound()]] - `indirect_call` [INFERRED]
+- [[fireSound()]] - `indirect_call` [INFERRED]
+- [[lavaSound()]] - `indirect_call` [INFERRED]
+- [[rand()]] - `calls` [EXTRACTED]
+- [[rumbleSound()]] - `indirect_call` [INFERRED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[waterfallLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/INFERRED #community/rand

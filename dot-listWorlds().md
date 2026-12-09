@@ -12,7 +12,7 @@ tags:
 # .listWorlds()
 
 ## Connections
-- [[dot-open()_2]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
 - [[WorldStorage]] - `method` [EXTRACTED]
 - [[req()]] - `calls` [EXTRACTED]
 - [[title]] - `calls` [EXTRACTED]

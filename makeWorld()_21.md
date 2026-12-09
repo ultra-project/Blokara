@@ -1,17 +1,17 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "Player.js"
-location: "L21"
+community: "obtention.test.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/obtentiontestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

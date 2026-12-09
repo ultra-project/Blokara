@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Player.js"
+community: "crafting.js"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/craftingjs
 ---
 
 # .ensure()
@@ -17,4 +17,4 @@ tags:
 - [[BlockEntities]] - `method` [EXTRACTED]
 - [[newBrewingStand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

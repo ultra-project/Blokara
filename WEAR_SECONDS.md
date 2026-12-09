@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/elytres.js"
 type: "code"
-community: "stations.js"
+community: "getItem"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/getItem
 ---
 
 # WEAR_SECONDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[elytres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

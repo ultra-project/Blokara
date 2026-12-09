@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "asie.test.js"
+community: "constants.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/constantsjs
 ---
 
 # AIR_COLOR
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Minimap.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

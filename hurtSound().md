@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "rand"
 location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/rand
 ---
 
 # hurtSound()
@@ -22,4 +22,4 @@ tags:
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/rand

@@ -1,18 +1,22 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L85"
+community: "fire.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/firejs
 ---
 
 # consume()
 
 ## Connections
-- [[mobilier.js]] - `contains` [EXTRACTED]
-- [[showcase()]] - `calls` [EXTRACTED]
+- [[chainFuse()]] - `calls` [EXTRACTED]
+- [[explosiveKey()]] - `calls` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
+- [[ignite()]] - `calls` [EXTRACTED]
+- [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/firejs

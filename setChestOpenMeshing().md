@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "heldItem.js"
-location: "L1100"
+community: "buildChunkMesh"
+location: "L1067"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/buildChunkMesh
 ---
 
 # setChestOpenMeshing()
@@ -15,7 +15,7 @@ tags:
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[meshOne()]] - `calls` [EXTRACTED]
-- [[meshOne()_3]] - `calls` [EXTRACTED]
+- [[meshOne()_2]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

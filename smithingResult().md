@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "stations.js"
+community: "getItem"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/getItem
 ---
 
 # smithingResult()
@@ -16,4 +16,4 @@ tags:
 - [[maxDurability()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

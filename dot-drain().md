@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "BlockReader"
+community: "Blast"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Blast
 ---
 
 # .drain()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-advance()]] - `calls` [EXTRACTED]
 - [[Blast]] - `method` [EXTRACTED]
-- [[now()_1]] - `calls` [EXTRACTED]
+- [[now()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Blast

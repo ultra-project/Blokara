@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "buildHeldItem"
+community: "ItemEntity.js"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/ItemEntityjs
 ---
 
 # updateGlint()
@@ -16,4 +16,4 @@ tags:
 - [[frame()_2]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

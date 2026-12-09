@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "EFFECT_INFO"
-location: "L6"
+community: "ai-inventees.js"
+location: "L916"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EFFECT_INFO
+  - community/ai-inventeesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[PaperGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EFFECT_INFO
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "three"
-location: "L32"
+community: "blocks.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/blocksjs
 ---
 
 # seeded()
 
 ## Connections
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/blocksjs

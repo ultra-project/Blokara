@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/synth.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "offline.js"
-location: "L10"
+community: "explosionFX.js"
+location: "L468"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/explosionFXjs
 ---
 
 # pick()
 
 ## Connections
-- [[ambience.js]] - `imports` [EXTRACTED]
-- [[synth.js]] - `contains` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[rubble()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

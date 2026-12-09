@@ -1,20 +1,19 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L224"
+community: "ai-inventees.js"
+location: "L742"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/ai-inventeesjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-save()_3]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-pickIdle()]] - `calls` [EXTRACTED]
+- [[HoverGoal]] - `method` [EXTRACTED]
+- [[airBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

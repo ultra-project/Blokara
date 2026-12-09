@@ -1,20 +1,20 @@
 ---
-source_file: "tests/blockAnimations.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L44"
+community: "blocks.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/blocksjs
 ---
 
 # setup()
 
 ## Connections
-- [[BlockAnimations]] - `calls` [EXTRACTED]
-- [[bindBlockAnimations()]] - `calls` [EXTRACTED]
-- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_2]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `calls` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[makeWorld()_22]] - `calls` [EXTRACTED]
+- [[seeded()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

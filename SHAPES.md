@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "dynamite.test.js"
+community: "EntityManager.js"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/EntityManagerjs
 ---
 
 # SHAPES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[effects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

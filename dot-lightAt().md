@@ -12,7 +12,7 @@ tags:
 # .lightAt()
 
 ## Connections
-- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[dot-update()_2]] - `calls` [EXTRACTED]
 - [[BlockDecor]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockDecorjs

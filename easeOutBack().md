@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L21"
+community: "mannequins.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/mannequinsjs
 ---
 
 # easeOutBack()
 
 ## Connections
-- [[dot-update()_5]] - `calls` [EXTRACTED]
-- [[shellBoxes.js]] - `contains` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[asie.js]] - `contains` [EXTRACTED]
 - [[bambooClump()]] - `calls` [EXTRACTED]
-- [[int()]] - `calls` [EXTRACTED]
+- [[int()_1]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[pagoda()]] - `calls` [EXTRACTED]
-- [[platform()]] - `calls` [EXTRACTED]
+- [[platform()_1]] - `calls` [EXTRACTED]
 - [[pond()]] - `calls` [EXTRACTED]
 - [[regionSeed()]] - `calls` [EXTRACTED]
 - [[shrine()]] - `calls` [EXTRACTED]

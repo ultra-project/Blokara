@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/explosives.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "fire.js"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/firejs
 ---
 
 # chainFuse()
 
 ## Connections
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
-- [[consume()]] - `calls` [EXTRACTED]
+- [[consume()_2]] - `calls` [EXTRACTED]
 - [[explosives.js]] - `contains` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/firejs

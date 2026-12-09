@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "EntityManager.js"
+community: "Mob.js"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/Mobjs
 ---
 
 # floorOffset()
@@ -16,4 +16,4 @@ tags:
 - [[findPath()]] - `calls` [EXTRACTED]
 - [[pathfinding.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

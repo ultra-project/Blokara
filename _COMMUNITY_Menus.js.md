@@ -1,23 +1,24 @@
 ---
 type: community
-members: 38
+members: 39
 ---
 
 # Menus.js
 
-**Members:** 38 nodes
+**Members:** 39 nodes
 
 ## Members
 - [[dot-buildNewWorld()]] - code - src/ui/Menus.js
-- [[dot-close()_4]] - code - src/ui/Menus.js
+- [[dot-close()_7]] - code - src/ui/Menus.js
 - [[dot-confirm()]] - code - src/ui/Menus.js
-- [[dot-constructor()_85]] - code - src/ui/Menus.js
-- [[dot-constructor()_86]] - code - src/ui/Menus.js
+- [[dot-constructor()_100]] - code - src/ui/Menus.js
+- [[dot-constructor()_101]] - code - src/ui/Menus.js
 - [[dot-hide()_1]] - code - src/ui/Menus.js
-- [[dot-isOpen()_3]] - code - src/ui/Menus.js
-- [[dot-isOpen()_4]] - code - src/ui/Menus.js
+- [[dot-isOpen()_5]] - code - src/ui/Menus.js
+- [[dot-isOpen()_6]] - code - src/ui/Menus.js
 - [[dot-nextTip()]] - code - src/ui/Menus.js
 - [[dot-setProgress()]] - code - src/ui/Menus.js
+- [[dot-setReady()]] - code - src/ui/Menus.js
 - [[dot-show()_2]] - code - src/ui/Menus.js
 - [[dot-show()_3]] - code - src/ui/Menus.js
 - [[dot-showMain()]] - code - src/ui/Menus.js
@@ -36,12 +37,12 @@ members: 38
 - [[controlsHtml()]] - code - src/ui/Menus.js
 - [[creditsHtml()]] - code - src/ui/Menus.js
 - [[decorate()]] - code - src/ui/icons.js
-- [[escapeHtml()_2]] - code - src/ui/Menus.js
+- [[escapeHtml()_3]] - code - src/ui/Menus.js
 - [[formatDistance()]] - code - src/ui/Stats.js
 - [[formatDuration()]] - code - src/ui/Stats.js
 - [[groups()]] - code - src/ui/Menus.js
 - [[pauseInfoHtml()]] - code - src/ui/Menus.js
-- [[removeStats()]] - code - src/ui/Stats.js
+- [[quitToTitle()]] - code - src/main.js
 - [[showPause()]] - code - src/main.js
 - [[statsHtml()]] - code - src/ui/Menus.js
 - [[uiicons.js]] - code - src/ui/icons.js
@@ -55,21 +56,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_main.js]]
+- 14 edges to [[_COMMUNITY_main.js]]
+- 7 edges to [[_COMMUNITY_Hud.js]]
+- 6 edges to [[_COMMUNITY_Keybinds]]
 - 6 edges to [[_COMMUNITY_InventoryScreen]]
-- 4 edges to [[_COMMUNITY_Hud.js]]
-- 3 edges to [[_COMMUNITY_Keybinds]]
-- 3 edges to [[_COMMUNITY_SkyClock.js]]
-- 3 edges to [[_COMMUNITY_Options.js]]
+- 2 edges to [[_COMMUNITY_frame]]
 - 1 edge to [[_COMMUNITY_Stats]]
-- 1 edge to [[_COMMUNITY_WorldStorage]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
+- 1 edge to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_constants.js]]
 - 1 edge to [[_COMMUNITY_AchievementsView.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 
 ## Top bridge nodes
 - [[uiicons.js]] - degree 11, connects to 7 communities
-- [[Menus.js]] - degree 26, connects to 5 communities
+- [[Menus.js]] - degree 26, connects to 4 communities
 - [[decorate()]] - degree 10, connects to 3 communities
 - [[pauseInfoHtml()]] - degree 7, connects to 2 communities
 - [[Stats.js]] - degree 7, connects to 2 communities

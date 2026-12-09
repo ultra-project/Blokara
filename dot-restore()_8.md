@@ -1,18 +1,19 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "Vitals"
-location: "L201"
+community: "Simulation"
+location: "L560"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/Simulation
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_7]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-park()]] - `calls` [EXTRACTED]
+- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/Simulation

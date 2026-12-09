@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "StationAnimations"
-location: "L258"
+community: "ease"
+location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/ease
 ---
 
 # heatColor()
@@ -16,4 +16,4 @@ tags:
 - [[postes.test.js]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/ease

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "three"
+community: "obtention.test.js"
 location: "L1120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/obtentiontestjs
 ---
 
 # .findMate()
@@ -15,4 +15,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[canMate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

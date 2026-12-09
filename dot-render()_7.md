@@ -1,34 +1,19 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "InventoryScreen"
-location: "L637"
+community: "Vehicle.js"
+location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Vehiclejs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-clickBeacon()]] - `calls` [EXTRACTED]
-- [[dot-onCreativeKey()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-paintOver()]] - `calls` [EXTRACTED]
-- [[dot-renderBeacon()]] - `calls` [EXTRACTED]
-- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
-- [[dot-renderCursor()]] - `calls` [EXTRACTED]
-- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
-- [[dot-renderFooter()]] - `calls` [EXTRACTED]
-- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
-- [[dot-stationOptions()]] - `calls` [EXTRACTED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
-- [[slotInner()]] - `calls` [EXTRACTED]
-- [[stackSig()]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
+- [[wrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

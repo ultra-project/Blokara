@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "Inventory"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/Inventory
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/Inventory

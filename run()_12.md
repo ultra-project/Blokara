@@ -1,18 +1,18 @@
 ---
-source_file: "tests/weather.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "weather.test.js"
-location: "L18"
+community: "obtention.test.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weathertestjs
+  - community/obtentiontestjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_44]] - `calls` [INFERRED]
-- [[weather.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_47]] - `calls` [INFERRED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weathertestjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

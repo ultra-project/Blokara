@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "LightEngine"
-location: "L137"
+community: "FugitiveGoal"
+location: "L969"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/FugitiveGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

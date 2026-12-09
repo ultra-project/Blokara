@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Vehicle.js"
-location: "L1882"
+community: "crafting.js"
+location: "L137"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Vehiclejs
+  - graphify/EXTRACTED
+  - community/craftingjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_8]] - `calls` [INFERRED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[save()]] - `calls` [INFERRED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

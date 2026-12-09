@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "DayCycle.js"
-location: "L21"
+community: "mannequins.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/mannequinsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

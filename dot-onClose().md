@@ -12,7 +12,7 @@ tags:
 # .onClose()
 
 ## Connections
-- [[dot-light()]] - `calls` [EXTRACTED]
+- [[dot-light()_1]] - `calls` [EXTRACTED]
 - [[ElytraFX]] - `method` [EXTRACTED]
 - [[rnd()_3]] - `calls` [EXTRACTED]
 

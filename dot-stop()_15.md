@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "profondeurs.js"
+community: "Mob.js"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/Mobjs
 ---
 
 # .stop()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[WanderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

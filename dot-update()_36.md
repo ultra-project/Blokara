@@ -1,22 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "EntityManager"
-location: "L174"
+community: "main.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/mainjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_4]] - `calls` [INFERRED]
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-tick()_50]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/mainjs

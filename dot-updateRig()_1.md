@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
 - [[dot-lightAt()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_43]] - `calls` [EXTRACTED]
+- [[dot-update()_42]] - `calls` [EXTRACTED]
 - [[dot-updateBurst()]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
-- [[clamp01()_6]] - `calls` [EXTRACTED]
+- [[clamp01()_8]] - `calls` [EXTRACTED]
 - [[easeOut()_2]] - `calls` [EXTRACTED]
 - [[poseEnchantBook()]] - `calls` [EXTRACTED]
 

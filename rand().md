@@ -1,20 +1,20 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "rand"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/rand
 ---
 
 # rand()
 
 ## Connections
 - [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_111]] - `calls` [EXTRACTED]
-- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-constructor()_89]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[anvilClangSound()]] - `calls` [EXTRACTED]
 - [[anvilShatterSound()]] - `calls` [EXTRACTED]
@@ -46,13 +46,14 @@ tags:
 - [[fangSound()]] - `calls` [EXTRACTED]
 - [[featherSound()]] - `calls` [EXTRACTED]
 - [[fireSound()]] - `calls` [EXTRACTED]
+- [[fireWhooshSound()]] - `calls` [EXTRACTED]
 - [[fireworkSound()]] - `calls` [EXTRACTED]
 - [[forgeHitSound()]] - `calls` [EXTRACTED]
 - [[forgeQuenchSound()]] - `calls` [EXTRACTED]
 - [[glassSound()]] - `calls` [EXTRACTED]
 - [[golemBuildSound()]] - `calls` [EXTRACTED]
 - [[golemClankSound()]] - `calls` [EXTRACTED]
-- [[grain()]] - `calls` [EXTRACTED]
+- [[grain()_1]] - `calls` [EXTRACTED]
 - [[gurgleSound()]] - `calls` [EXTRACTED]
 - [[harnessSound()]] - `calls` [EXTRACTED]
 - [[hornSound()]] - `calls` [EXTRACTED]
@@ -102,4 +103,4 @@ tags:
 - [[workbenchHitSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/rand

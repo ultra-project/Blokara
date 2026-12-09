@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "ai-inventees.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/ai-inventeesjs
 ---
 
 # MOVE
@@ -18,4 +18,4 @@ tags:
 - [[ai-profondeurs.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs

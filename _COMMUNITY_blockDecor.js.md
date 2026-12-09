@@ -9,10 +9,10 @@ members: 19
 
 ## Members
 - [[dot-build()_1]] - code - src/render/blockDecor.js
-- [[dot-constructor()_26]] - code - src/render/blockDecor.js
-- [[dot-dispose()_1]] - code - src/render/blockDecor.js
+- [[dot-constructor()_31]] - code - src/render/blockDecor.js
+- [[dot-dispose()]] - code - src/render/blockDecor.js
 - [[dot-lightAt()]] - code - src/render/blockDecor.js
-- [[dot-update()_4]] - code - src/render/blockDecor.js
+- [[dot-update()_2]] - code - src/render/blockDecor.js
 - [[BlockDecor]] - code - src/render/blockDecor.js
 - [[DECOR_MODELS]] - code - src/render/blockDecor.js
 - [[MOTIFS]] - code - src/render/blockDecor.js
@@ -39,10 +39,10 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_itemsicons.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_iconURL]]
-- 1 edge to [[_COMMUNITY_buildHeldItem]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_ItemEntity.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes

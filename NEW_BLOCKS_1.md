@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nature.test.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "nature.test.js"
-location: "L26"
+community: "survie.test.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/survietestjs
 ---
 
 # NEW_BLOCKS
 
 ## Connections
-- [[nature.test.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

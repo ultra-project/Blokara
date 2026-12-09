@@ -15,7 +15,7 @@ members: 43
 - [[BUTTERFLY_WINGS]] - code - src/entity/models.js
 - [[CAT_COATS]] - code - src/entity/models.js
 - [[CHICKEN_PAL]] - code - src/entity/models.js
-- [[DEFS]] - code - src/entity/models.js
+- [[DEFS_1]] - code - src/entity/models.js
 - [[DUCK_PLUMES]] - code - src/entity/models.js
 - [[FACES_1]] - code - src/entity/models.js
 - [[FROG_SKINS]] - code - src/entity/models.js
@@ -30,7 +30,7 @@ members: 43
 - [[SKINS]] - code - src/entity/models.js
 - [[VILLAGER_ROBES]] - code - src/entity/models.js
 - [[WOOL_COLORS]] - code - src/entity/models.js
-- [[cache_7]] - code - src/entity/models.js
+- [[cache_5]] - code - src/entity/models.js
 - [[cochon()]] - code - src/entity/models.js
 - [[cochonGarrigue()]] - code - src/entity/models.js
 - [[cochonLaineux()]] - code - src/entity/models.js
@@ -44,7 +44,7 @@ members: 43
 - [[fishEye()]] - code - src/entity/models.js
 - [[fishModel()]] - code - src/entity/models.js
 - [[grand_veilleur()]] - code - src/entity/models.js
-- [[hash()_4]] - code - src/entity/models.js
+- [[hash()_2]] - code - src/entity/models.js
 - [[models.js]] - code - src/entity/models.js
 - [[poisson_globe()]] - code - src/entity/models.js
 - [[poisson_tropical()]] - code - src/entity/models.js
@@ -65,24 +65,26 @@ SORT file.name ASC
 - 26 edges to [[_COMMUNITY_mul]]
 - 19 edges to [[_COMMUNITY_headPainter]]
 - 18 edges to [[_COMMUNITY_mix]]
-- 14 edges to [[_COMMUNITY_three]]
 - 13 edges to [[_COMMUNITY_glow]]
-- 4 edges to [[_COMMUNITY_buildHeldItem]]
-- 4 edges to [[_COMMUNITY_EntityManager.js]]
+- 7 edges to [[_COMMUNITY_obtention.test.js]]
+- 7 edges to [[_COMMUNITY_EntityManager.js]]
+- 4 edges to [[_COMMUNITY_ItemEntity.js]]
 - 3 edges to [[_COMMUNITY_Atlas]]
+- 2 edges to [[_COMMUNITY_events.js]]
 - 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_merveilles.js]]
 - 1 edge to [[_COMMUNITY_Blokara]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_armorModel.js]]
 - 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_Vehicle.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_merveilles.js]]
+- 1 edge to [[_COMMUNITY_Vehicle.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_creatures-lot6d.test.js]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 218, connects to 19 communities
+- [[models.js]] - degree 218, connects to 21 communities
 - [[dragonModel()]] - degree 11, connects to 5 communities
 - [[cochonLaineux()]] - degree 5, connects to 3 communities
 - [[poisson_globe()]] - degree 5, connects to 3 communities

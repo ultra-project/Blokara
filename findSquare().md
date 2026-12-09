@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "nature.test.js"
+community: "BLOCK_DEFS"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/BLOCK_DEFS
 ---
 
 # findSquare()
@@ -16,4 +16,4 @@ tags:
 - [[sameBase()]] - `calls` [EXTRACTED]
 - [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

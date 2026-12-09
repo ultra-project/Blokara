@@ -1,18 +1,24 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "offline.js"
-location: "L96"
+community: "obtention.test.js"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/obtentiontestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

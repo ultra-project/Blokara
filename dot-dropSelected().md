@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".updateActions"
+community: "Inventory"
 location: "L1082"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/Inventory
 ---
 
 # .dropSelected()
@@ -17,4 +17,4 @@ tags:
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/Inventory

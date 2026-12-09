@@ -18,7 +18,7 @@ members: 11
 - [[lookQuat()]] - code - src/player/bowModel.js
 - [[mat()]] - code - src/player/bowModel.js
 - [[placeStrand()]] - code - src/player/bowModel.js
-- [[update()_1]] - code - src/player/bowModel.js
+- [[update()]] - code - src/player/bowModel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,8 +30,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_weaponAnim.js]]
 - 3 edges to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_buildHeldItem]]
-- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_ItemEntity.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
 - [[bowModel.js]] - degree 11, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "asie.test.js"
+community: "TerrainGenerator.js"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/TerrainGeneratorjs
 ---
 
 # TerrainGenerator
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-blob()]] - `method` [EXTRACTED]
 - [[dot-classify()]] - `method` [EXTRACTED]
-- [[dot-constructor()_74]] - `method` [EXTRACTED]
-- [[dot-fillChunk()]] - `method` [EXTRACTED]
-- [[dot-getBiome()_1]] - `method` [EXTRACTED]
-- [[dot-getBiome3D()]] - `method` [EXTRACTED]
-- [[dot-getHeight()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_121]] - `method` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `method` [EXTRACTED]
+- [[dot-getBiome()_2]] - `method` [EXTRACTED]
+- [[dot-getBiome3D()_2]] - `method` [EXTRACTED]
+- [[dot-getHeight()_2]] - `method` [EXTRACTED]
 - [[dot-inCaveBiomeRange()]] - `method` [EXTRACTED]
 - [[dot-isCave()]] - `method` [EXTRACTED]
 - [[dot-isCaveAt()]] - `method` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[weather.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "audio.test.js"
+community: "VolumeSettings"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/VolumeSettings
 ---
 
 # .applyVolume()
 
 ## Connections
-- [[dot-constructor()_20]] - `calls` [EXTRACTED]
+- [[dot-constructor()_53]] - `calls` [EXTRACTED]
 - [[AudioEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/VolumeSettings

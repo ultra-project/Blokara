@@ -1,19 +1,22 @@
 ---
-source_file: "src/gameplay/blocs.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "blocs.test.js"
-location: "L29"
+community: "survie.test.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/survietestjs
 ---
 
 # isWater()
 
 ## Connections
-- [[blocs.js]] - `contains` [EXTRACTED]
-- [[def()_8]] - `calls` [EXTRACTED]
-- [[touchesWater()]] - `calls` [EXTRACTED]
+- [[isMoist()]] - `calls` [EXTRACTED]
+- [[levelAt()]] - `calls` [EXTRACTED]
+- [[simulation-hooks.js]] - `imports` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
+- [[simulation.test.js]] - `indirect_call` [INFERRED]
+- [[waterBeside()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-applyBlastShake()]] - `method` [EXTRACTED]
 - [[dot-applyPoleShake()]] - `method` [EXTRACTED]
-- [[dot-constructor()_125]] - `method` [EXTRACTED]
+- [[dot-constructor()_124]] - `method` [EXTRACTED]
 - [[dot-copyWorldLights()]] - `method` [EXTRACTED]
 - [[dot-cyclePerspective()]] - `method` [EXTRACTED]
 - [[dot-ensureArrow()]] - `method` [EXTRACTED]

@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "Player.js"
-location: "L72"
+community: "initAudioAndParticles"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/initAudioAndParticles
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-getVolume()]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

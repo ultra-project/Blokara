@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "rand"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/rand
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/rand

@@ -1,23 +1,21 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/gameplay/trident.js"
 type: "code"
-community: "Vitals"
-location: "L104"
+community: "trident.js"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/tridentjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
-- [[dot-damage()_2]] - `calls` [EXTRACTED]
-- [[dot-effectLevel()]] - `calls` [EXTRACTED]
-- [[dot-hasEffect()]] - `calls` [EXTRACTED]
-- [[dot-heal()]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-giveBack()]] - `calls` [EXTRACTED]
+- [[dot-tryPickUp()]] - `calls` [EXTRACTED]
+- [[ThrownTrident]] - `method` [EXTRACTED]
+- [[canChannel()]] - `calls` [EXTRACTED]
+- [[tridentDamage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/tridentjs

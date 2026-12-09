@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-deleteWorld()]] - `calls` [EXTRACTED]
-- [[dot-save()_1]] - `calls` [EXTRACTED]
+- [[dot-save()]] - `calls` [EXTRACTED]
 - [[WorldStorage.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WorldStorage

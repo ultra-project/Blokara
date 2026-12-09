@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/commerce.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "commerce.js"
-location: "L133"
+community: "obtention.test.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/obtentiontestjs
 ---
 
 # seeded()
 
 ## Connections
-- [[commerce.js]] - `contains` [EXTRACTED]
-- [[offersFor()]] - `calls` [EXTRACTED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

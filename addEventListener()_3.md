@@ -1,12 +1,12 @@
 ---
 source_file: "tests/hitbox.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "BLOCK"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/BLOCK
 ---
 
 # addEventListener()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[hitbox.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L76"
+community: "PoleSlideFX"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/PoleSlideFX
 ---
 
 # KIND
 
 ## Connections
-- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[poleSlideFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "BookScreen"
-location: "L9"
+community: "blockTextures.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/blockTexturesjs
 ---
 
 # rng()
 
 ## Connections
-- [[BookScreen.js]] - `contains` [EXTRACTED]
-- [[leatherTexture()_1]] - `calls` [EXTRACTED]
-- [[paperTexture()]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

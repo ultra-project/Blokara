@@ -1,21 +1,18 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L132"
+community: "AchievementsView.js"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/AchievementsViewjs
 ---
 
 # .add()
 
 ## Connections
-- [[dot-beep()_1]] - `calls` [EXTRACTED]
-- [[dot-explode()]] - `calls` [EXTRACTED]
-- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()_6]] - `calls` [EXTRACTED]
+- [[dot-constructor()_97]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

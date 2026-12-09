@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "events.js"
-location: "L22"
+community: "EntityManager.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/EntityManagerjs
 ---
 
 # BRIGHT
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

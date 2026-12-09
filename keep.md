@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "buildHeldItem"
+community: "ItemEntity.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/ItemEntityjs
 ---
 
 # keep
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[shaderGuard.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

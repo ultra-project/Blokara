@@ -1,18 +1,18 @@
 ---
 source_file: "tests/quality.test.js"
 type: "code"
-community: "Quality.js"
+community: "frame"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/frame
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_54]] - `calls` [INFERRED]
+- [[dot-tick()_53]] - `calls` [INFERRED]
 - [[quality.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/frame

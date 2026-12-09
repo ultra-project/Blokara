@@ -1,17 +1,17 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "blocks-behaviors.js"
-location: "L48"
+community: "EntityManager.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/EntityManagerjs
 ---
 
 # seeded()
 
 ## Connections
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

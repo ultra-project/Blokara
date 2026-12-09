@@ -1,12 +1,12 @@
 ---
 source_file: "tests/objets-lot5.test.js"
 type: "code"
-community: "events.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/BLOCK
 ---
 
 # objets-lot5.test.js
@@ -39,9 +39,9 @@ tags:
 - [[saveByTalisman()]] - `indirect_call` [INFERRED]
 - [[seen()]] - `contains` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
-- [[tinyWorld()_2]] - `contains` [EXTRACTED]
+- [[tinyWorld()]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

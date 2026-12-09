@@ -12,7 +12,7 @@ tags:
 # explosiveKey()
 
 ## Connections
-- [[consume()]] - `calls` [EXTRACTED]
+- [[consume()_2]] - `calls` [EXTRACTED]
 - [[def()]] - `calls` [EXTRACTED]
 - [[detonate()]] - `calls` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]

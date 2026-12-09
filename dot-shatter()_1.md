@@ -1,24 +1,28 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "EntityManager"
-location: "L1357"
+community: "stationAnimations.js"
+location: "L759"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/stationAnimationsjs
 ---
 
 # .shatter()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
-- [[dot-primeDynamite()]] - `calls` [EXTRACTED]
-- [[dot-spawnItem()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[blockBroken()]] - `calls` [EXTRACTED]
-- [[blockDrops()]] - `calls` [EXTRACTED]
-- [[chainFuse()]] - `calls` [EXTRACTED]
-- [[maxStack()]] - `calls` [EXTRACTED]
+- [[dot-light()_4]] - `calls` [EXTRACTED]
+- [[dot-near()_3]] - `calls` [EXTRACTED]
+- [[dot-spark()_1]] - `calls` [EXTRACTED]
+- [[dot-squareRing()]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[boxesOf()_2]] - `calls` [EXTRACTED]
+- [[center()]] - `calls` [EXTRACTED]
+- [[geometryFrom()_2]] - `calls` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[meshOne()_3]] - `calls` [EXTRACTED]
+- [[modelBoxes()]] - `calls` [EXTRACTED]
+- [[splitStation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

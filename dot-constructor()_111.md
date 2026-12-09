@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "offline.js"
-location: "L146"
+community: "StationAnimations"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/StationAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

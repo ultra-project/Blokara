@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "def"
+community: "voltite.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/def
+  - community/voltitejs
 ---
 
 # def()
 
 ## Connections
-- [[boxesOf()_2]] - `calls` [EXTRACTED]
+- [[boxesOf()]] - `calls` [EXTRACTED]
 - [[doorTick()]] - `calls` [EXTRACTED]
 - [[emitPower()]] - `calls` [EXTRACTED]
 - [[explosiveKey()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[voltiteFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/def
+#graphify/code #graphify/EXTRACTED #community/voltitejs

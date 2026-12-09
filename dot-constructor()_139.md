@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "Fireball"
-location: "L32"
+community: "weaponAnim.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/weaponAnimjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

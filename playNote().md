@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "def"
+community: "voltite.js"
 location: "L501"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/def
+  - community/voltitejs
 ---
 
 # playNote()
@@ -16,4 +16,4 @@ tags:
 - [[instrumentOf()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/def
+#graphify/code #graphify/EXTRACTED #community/voltitejs

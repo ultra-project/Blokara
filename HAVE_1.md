@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "tests/obtention.test.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L76"
+community: "obtention.test.js"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/obtentiontestjs
 ---
 
 # HAVE
 
 ## Connections
-- [[achievements.js]] - `contains` [EXTRACTED]
+- [[obtention.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

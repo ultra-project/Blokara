@@ -1,21 +1,21 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "ChestAnimations"
-location: "L503"
+community: "TreeFalls"
+location: "L710"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/TreeFalls
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-clear()_12]] - `calls` [EXTRACTED]
-- [[dot-dispose()_11]] - `calls` [EXTRACTED]
-- [[dot-open()_10]] - `calls` [EXTRACTED]
-- [[dot-updateChest()]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-clear()_9]] - `calls` [EXTRACTED]
+- [[dot-onFell()]] - `calls` [EXTRACTED]
+- [[dot-updateShatter()]] - `calls` [EXTRACTED]
+- [[dot-worldPos()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

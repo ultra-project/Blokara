@@ -1,17 +1,18 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "three"
-location: "L28"
+community: "dynamite.test.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/dynamitetestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

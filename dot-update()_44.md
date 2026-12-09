@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "weather.test.js"
-location: "L102"
+community: "fishing.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weathertestjs
+  - community/fishingjs
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[approach()]] - `calls` [EXTRACTED]
-- [[clamp01()_7]] - `calls` [EXTRACTED]
-- [[run()_12]] - `calls` [INFERRED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weathertestjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

@@ -41,22 +41,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_weaponAnim.js]]
-- 7 edges to [[_COMMUNITY_buildHeldItem]]
-- 6 edges to [[_COMMUNITY_PlayerView]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_bowModel.js]]
+- 10 edges to [[_COMMUNITY_weaponAnim.js]]
+- 8 edges to [[_COMMUNITY_PlayerView]]
+- 8 edges to [[_COMMUNITY_ItemEntity.js]]
 - 3 edges to [[_COMMUNITY_armorModel.js]]
-- 3 edges to [[_COMMUNITY_three]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
+- 3 edges to [[_COMMUNITY_bowModel.js]]
+- 3 edges to [[_COMMUNITY_attelage.test.js]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
 - 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_mannequins.js]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[PlayerView.js]] - degree 71, connects to 14 communities
+- [[PlayerView.js]] - degree 71, connects to 18 communities
 - [[BOW_FULL]] - degree 2, connects to 1 community
 - [[CROSSBOW_LOAD]] - degree 2, connects to 1 community

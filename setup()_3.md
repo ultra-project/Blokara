@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bardes.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "BLOCK"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/BLOCK
 ---
 
 # setup()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[bardes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/BLOCK

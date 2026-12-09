@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/ruines.js"
 type: "code"
-community: "structures/index.js"
+community: "mulberry32"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/mulberry32
 ---
 
 # findTop()
@@ -15,4 +15,4 @@ tags:
 - [[isLoose()]] - `calls` [EXTRACTED]
 - [[ruines.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

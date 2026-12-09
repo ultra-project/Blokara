@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commerce.js"
 type: "code"
-community: "t"
+community: "commerce.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/commercejs
 ---
 
 # LEVEL_KEYS
@@ -15,4 +15,4 @@ tags:
 - [[TradeScreen.js]] - `imports` [EXTRACTED]
 - [[commerce.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/commercejs

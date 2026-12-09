@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "def"
+community: "voltite.js"
 location: "L731"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/def
+  - community/voltitejs
 ---
 
 # retract()
@@ -21,4 +21,4 @@ tags:
 - [[wakeAround()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/def
+#graphify/code #graphify/EXTRACTED #community/voltitejs

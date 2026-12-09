@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "Throwables"
-location: "L59"
+community: "blockIndex"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/blockIndex
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [INFERRED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/blockIndex

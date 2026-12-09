@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "def"
+community: "voltite.js"
 location: "L693"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/def
+  - community/voltitejs
 ---
 
 # moveBlocks()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[breakWithDrops()]] - `calls` [EXTRACTED]
 - [[extend()]] - `calls` [EXTRACTED]
-- [[posKey()_1]] - `calls` [EXTRACTED]
+- [[posKey()]] - `calls` [EXTRACTED]
 - [[pushEntities()]] - `calls` [EXTRACTED]
 - [[retract()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/def
+#graphify/code #graphify/EXTRACTED #community/voltitejs

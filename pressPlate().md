@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "posKey"
+community: "voltite.js"
 location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/posKey
+  - community/voltitejs
 ---
 
 # pressPlate()
 
 ## Connections
 - [[def()]] - `calls` [EXTRACTED]
-- [[posKey()_1]] - `calls` [EXTRACTED]
+- [[posKey()]] - `calls` [EXTRACTED]
 - [[schedule()]] - `calls` [EXTRACTED]
 - [[setPowerState()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[weightedPower()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/posKey
+#graphify/code #graphify/EXTRACTED #community/voltitejs

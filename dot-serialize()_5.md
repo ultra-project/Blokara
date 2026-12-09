@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "WeatherState"
-location: "L412"
+community: "Inventory"
+location: "L1225"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/WeatherState
+  - graphify/INFERRED
+  - community/Inventory
 ---
 
 # .serialize()
 
 ## Connections
 - [[dot-serialize()_4]] - `calls` [INFERRED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-serialize()_6]] - `calls` [INFERRED]
+- [[dot-serialize()_3]] - `calls` [INFERRED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/INFERRED #community/Inventory

@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "Mob.js"
+community: "obtention.test.js"
 location: "L576"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/obtentiontestjs
 ---
 
 # validVariant()
 
 ## Connections
-- [[dot-constructor()_19]] - `calls` [EXTRACTED]
+- [[dot-constructor()_112]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

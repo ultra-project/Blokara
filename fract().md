@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/explosiveTexture.js"
 type: "code"
-community: "explosiveTexture.js"
+community: "TerrainMaterial.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosiveTexturejs
+  - community/TerrainMaterialjs
 ---
 
 # fract()
@@ -16,4 +16,4 @@ tags:
 - [[explosiveTexture.js]] - `contains` [EXTRACTED]
 - [[hash2()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosiveTexturejs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6c.test.js"
 type: "code"
-community: "three"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/eventsjs
 ---
 
 # creatures-lot6c.test.js
@@ -38,12 +38,12 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[harness.js]] - `imports_from` [EXTRACTED]
 - [[illageois.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_3]] - `contains` [EXTRACTED]
+- [[makeManager()_6]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[parts()]] - `contains` [EXTRACTED]
 - [[pendingFangs()]] - `imports` [EXTRACTED]
@@ -57,6 +57,6 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tickIllageois()]] - `imports` [EXTRACTED]
-- [[trample()_1]] - `imports` [EXTRACTED]
+- [[trample()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "weaponAnim.js"
+community: "PlayerView"
 location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weaponAnimjs
+  - community/PlayerView
 ---
 
 # .updatePose()
@@ -17,4 +17,4 @@ tags:
 - [[drawCurve()]] - `calls` [EXTRACTED]
 - [[ease()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weaponAnimjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

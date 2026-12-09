@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "asie.test.js"
+community: "constants.js"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/constantsjs
 ---
 
 # columnColor()
@@ -18,4 +18,4 @@ tags:
 - [[minimap.test.js]] - `imports` [EXTRACTED]
 - [[previewPixels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

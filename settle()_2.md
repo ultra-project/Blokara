@@ -1,17 +1,17 @@
 ---
-source_file: "tests/blocs.test.js"
+source_file: "tests/simulation.test.js"
 type: "code"
-community: "blocs.test.js"
-location: "L53"
+community: "survie.test.js"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/survietestjs
 ---
 
 # settle()
 
 ## Connections
-- [[blocs.test.js]] - `contains` [EXTRACTED]
+- [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

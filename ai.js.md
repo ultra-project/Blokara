@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "Mob.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Mobjs
 ---
 
 # ai.js
@@ -35,7 +35,7 @@ tags:
 - [[GoalSelector]] - `contains` [EXTRACTED]
 - [[HoverGoal]] - `contains` [EXTRACTED]
 - [[IS_LAVA]] - `imports` [EXTRACTED]
-- [[IS_WATER_1]] - `imports` [EXTRACTED]
+- [[IS_WATER]] - `imports` [EXTRACTED]
 - [[IdleLookGoal]] - `contains` [EXTRACTED]
 - [[LOOK]] - `contains` [EXTRACTED]
 - [[LookAtPlayerGoal]] - `contains` [EXTRACTED]
@@ -46,7 +46,7 @@ tags:
 - [[PanicGoal]] - `contains` [EXTRACTED]
 - [[PaperGoal]] - `contains` [EXTRACTED]
 - [[RangedGoal]] - `contains` [EXTRACTED]
-- [[SOLID_1]] - `imports` [EXTRACTED]
+- [[SOLID]] - `imports` [EXTRACTED]
 - [[SeekShadeGoal]] - `contains` [EXTRACTED]
 - [[SitGoal]] - `contains` [EXTRACTED]
 - [[SlimeGoal]] - `contains` [EXTRACTED]
@@ -75,4 +75,4 @@ tags:
 - [[specials.js]] - `imports_from` [EXTRACTED]
 - [[widthOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

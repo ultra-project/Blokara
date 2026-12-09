@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 26
 ---
 
 # enchantTable.js
 
-**Members:** 28 nodes
+**Members:** 26 nodes
 
 ## Members
 - [[BURST_TIME]] - code - src/render/enchantTable.js
@@ -27,10 +27,8 @@ members: 28
 - [[fakeWorld()_5]] - code - tests/enchantFX.test.js
 - [[haloTexture()_1]] - code - src/render/enchantTable.js
 - [[pageTexture()]] - code - src/render/enchantTable.js
-- [[poseEnchantBook()]] - code - src/render/enchantTable.js
 - [[px()]] - code - src/render/enchantTable.js
-- [[removeGlint()]] - code - src/render/enchantGlint.js
-- [[seeded()_5]] - code - src/render/enchantTable.js
+- [[seeded()_10]] - code - src/render/enchantTable.js
 - [[setup()_6]] - code - tests/enchantFX.test.js
 - [[shade()_1]] - code - src/render/enchantTable.js
 - [[sharedResources()]] - code - src/render/enchantTable.js
@@ -45,14 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_EnchantTables]]
+- 13 edges to [[_COMMUNITY_EnchantTables]]
 - 5 edges to [[_COMMUNITY_particles.js]]
-- 4 edges to [[_COMMUNITY_buildHeldItem]]
-- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 4 edges to [[_COMMUNITY_ItemEntity.js]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
 - 2 edges to [[_COMMUNITY_ParticleSystem]]
 - 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_EntityManager.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[enchantFX.test.js]] - degree 22, connects to 7 communities

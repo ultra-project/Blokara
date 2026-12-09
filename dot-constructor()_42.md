@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "Tile"
-location: "L90"
+community: "surroundings.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tile
+  - community/surroundingsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tile
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "iconURL"
+community: "InventoryScreen.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/InventoryScreenjs
 ---
 
 # LOOT_BLOCKS
@@ -16,4 +16,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[recipeBook.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

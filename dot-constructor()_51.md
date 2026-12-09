@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "Minimap"
-location: "L94"
+community: "NetherStructures"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/NetherStructures
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/NetherStructures

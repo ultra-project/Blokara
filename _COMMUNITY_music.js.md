@@ -39,14 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_audio.test.js]]
-- 7 edges to [[_COMMUNITY_offline.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 8 edges to [[_COMMUNITY_rand]]
+- 5 edges to [[_COMMUNITY_audio.test.js]]
+- 4 edges to [[_COMMUNITY_MusicDirector]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
 - 2 edges to [[_COMMUNITY_synth.js]]
+- 1 edge to [[_COMMUNITY_VolumeSettings]]
+- 1 edge to [[_COMMUNITY_AudioEngine.js]]
 
 ## Top bridge nodes
-- [[music.js]] - degree 25, connects to 4 communities
-- [[composePiece()]] - degree 9, connects to 3 communities
+- [[music.js]] - degree 25, connects to 5 communities
+- [[composePiece()]] - degree 9, connects to 4 communities
+- [[renderWav()]] - degree 7, connects to 3 communities
 - [[scheduleEvent()]] - degree 8, connects to 2 communities
-- [[renderWav()]] - degree 7, connects to 2 communities
 - [[wave()]] - degree 5, connects to 2 communities

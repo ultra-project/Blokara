@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "ChunkWriter"
-location: "L148"
+community: "hash2D"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/hash2D
 ---
 
 # .constructor()
 
 ## Connections
-- [[Structures]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/hash2D

@@ -12,7 +12,7 @@ tags:
 # createRoot()
 
 ## Connections
-- [[dot-constructor()_40]] - `calls` [EXTRACTED]
+- [[dot-constructor()_47]] - `calls` [EXTRACTED]
 - [[Tutorial.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Keybinds

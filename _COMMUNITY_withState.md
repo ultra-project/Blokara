@@ -1,43 +1,51 @@
 ---
 type: community
-members: 31
+members: 39
 ---
 
 # withState
 
-**Members:** 31 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[LOT6E]] - code - tests/creatures-lot6e.test.js
-- [[LOWER]] - code - tests/mannequin.test.js
-- [[POSES]] - code - src/gameplay/mannequin.js
-- [[UPPER]] - code - tests/mannequin.test.js
-- [[YAW_STEP]] - code - src/gameplay/mannequin.js
-- [[clearSkulls()]] - code - src/gameplay/merveilles.js
-- [[creatures-lot6e.test.js]] - code - tests/creatures-lot6e.test.js
-- [[dressMannequin()]] - code - src/gameplay/mannequin.js
-- [[giveBack()]] - code - src/gameplay/mannequin.js
-- [[hold()_1]] - code - tests/creatures-lot6e.test.js
-- [[hydrateTick()]] - code - src/gameplay/merveilles.js
-- [[iconBoxes()]] - code - src/items/icons.js
-- [[isMannequin()_1]] - code - src/gameplay/mannequin.js
-- [[lowerOf()]] - code - src/gameplay/mannequin.js
-- [[makeManager()_7]] - code - tests/creatures-lot6e.test.js
-- [[makeWorld()_16]] - code - tests/mannequin.test.js
-- [[mannequin.js]] - code - src/gameplay/mannequin.js
-- [[mannequin.test.js]] - code - tests/mannequin.test.js
-- [[metalOf()]] - code - src/gameplay/mannequin.js
-- [[nextPose()]] - code - src/gameplay/mannequin.js
-- [[num()]] - code - tests/creatures-lot6e.test.js
+- [[AMETHYST]] - code - src/world/features/vegetation.js
+- [[BERRY_BIOMES]] - code - src/world/features/vegetation.js
+- [[CAVE_ROCK]] - code - src/world/features/vegetation.js
+- [[CLOVER_BIOMES]] - code - src/world/features/vegetation.js
+- [[CORALS]] - code - src/world/features/vegetation.js
+- [[DEAD_PLANTS]] - code - src/world/features/vegetation.js
+- [[FANS]] - code - src/world/features/vegetation.js
+- [[FLOWERS_1]] - code - src/world/features/vegetation.js
+- [[GREEN_SOIL]] - code - src/world/features/vegetation.js
+- [[KEYS]] - code - tests/postes.test.js
+- [[KEYS2]] - code - tests/postes.test.js
+- [[LUSH_FLOWERS]] - code - src/world/features/vegetation.js
+- [[SEABED]] - code - src/world/features/vegetation.js
+- [[SULFUR_TIP_DOWN]] - code - src/world/features/vegetation.js
+- [[SULFUR_TIP_UP]] - code - src/world/features/vegetation.js
+- [[TALL_FLOWERS]] - code - src/world/features/vegetation.js
+- [[TIP_DOWN]] - code - src/world/features/vegetation.js
+- [[TIP_UP]] - code - src/world/features/vegetation.js
+- [[VEG]] - code - src/world/features/vegetation.js
+- [[VINE_E]] - code - src/world/features/vegetation.js
+- [[VINE_N]] - code - src/world/features/vegetation.js
+- [[VINE_S]] - code - src/world/features/vegetation.js
+- [[VINE_W]] - code - src/world/features/vegetation.js
+- [[cauldronUse()]] - code - src/gameplay/fonctionnels.js
+- [[decorateCaves()]] - code - src/world/features/vegetation.js
+- [[decorateDeep()]] - code - src/world/features/vegetation.js
+- [[featuresvegetation.js]] - code - src/world/features/vegetation.js
 - [[num()_1]] - code - tests/fonctionnels.test.js
 - [[num()_2]] - code - tests/mobilier.test.js
 - [[num()_3]] - code - tests/postes.test.js
-- [[registerPlacement()]] - code - src/world/behaviors.js
-- [[slotAtHeight()]] - code - src/gameplay/mannequin.js
-- [[slotFor()]] - code - src/gameplay/mannequin.js
-- [[snapYaw()]] - code - src/gameplay/mannequin.js
+- [[placeVegetation()]] - code - src/world/features/vegetation.js
+- [[postes.test.js]] - code - tests/postes.test.js
+- [[removeFrom()]] - code - tests/postes.test.js
+- [[set()]] - code - tests/postes.test.js
 - [[stateKeyOf()]] - code - src/world/blocks.js
-- [[undressMannequin()]] - code - src/gameplay/mannequin.js
+- [[stationWorld()]] - code - tests/postes.test.js
+- [[upper()]] - code - src/world/features/vegetation.js
+- [[veg()]] - code - src/world/features/vegetation.js
 - [[withState()]] - code - src/world/blocks.js
 
 ## Live Query (requires Dataview plugin)
@@ -48,52 +56,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 43 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 13 edges to [[_COMMUNITY_events.js]]
-- 12 edges to [[_COMMUNITY_Player.js]]
-- 12 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 12 edges to [[_COMMUNITY_three]]
-- 11 edges to [[_COMMUNITY_merveilles.js]]
-- 10 edges to [[_COMMUNITY_structuresindex.js]]
-- 10 edges to [[_COMMUNITY_asie.js]]
-- 8 edges to [[_COMMUNITY_fonctionnels.js]]
-- 8 edges to [[_COMMUNITY_behaviors.js]]
+- 23 edges to [[_COMMUNITY_BLOCK]]
+- 12 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 11 edges to [[_COMMUNITY_asie.js]]
 - 8 edges to [[_COMMUNITY_survie.test.js]]
+- 8 edges to [[_COMMUNITY_constants.js]]
+- 7 edges to [[_COMMUNITY_voltite.js]]
 - 7 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 5 edges to [[_COMMUNITY_ai-merveilles.js]]
+- 7 edges to [[_COMMUNITY_stationAnimations.js]]
+- 6 edges to [[_COMMUNITY_itemsicons.js]]
+- 6 edges to [[_COMMUNITY_behaviors.js]]
+- 6 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 5 edges to [[_COMMUNITY_blocks-behaviors.js]]
 - 5 edges to [[_COMMUNITY_trees.js]]
-- 5 edges to [[_COMMUNITY_voltite.js]]
-- 4 edges to [[_COMMUNITY_Inventory]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_voltite-machines.js]]
-- 4 edges to [[_COMMUNITY_drawBlockIcon]]
-- 4 edges to [[_COMMUNITY_blocs.test.js]]
+- 5 edges to [[_COMMUNITY_structuresindex.js]]
+- 4 edges to [[_COMMUNITY_pyramid.js]]
+- 4 edges to [[_COMMUNITY_blockIndex]]
+- 4 edges to [[_COMMUNITY_mulberry32]]
+- 4 edges to [[_COMMUNITY_hash2D]]
+- 4 edges to [[_COMMUNITY_mesher.js]]
 - 3 edges to [[_COMMUNITY_shellBoxes.js]]
-- 3 edges to [[_COMMUNITY_citadelle.js]]
-- 3 edges to [[_COMMUNITY_itemsicons.js]]
-- 3 edges to [[_COMMUNITY_nature.test.js]]
-- 2 edges to [[_COMMUNITY_EntityManager]]
-- 2 edges to [[_COMMUNITY_def]]
-- 2 edges to [[_COMMUNITY_posKey]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
+- 3 edges to [[_COMMUNITY_buildChunkMesh]]
+- 3 edges to [[_COMMUNITY_voltite-machines.js]]
+- 3 edges to [[_COMMUNITY_fonctionnels.js]]
+- 3 edges to [[_COMMUNITY_blocs.test.js]]
+- 3 edges to [[_COMMUNITY_merveilles.js]]
+- 2 edges to [[_COMMUNITY_portal.js]]
 - 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_mannequins.js]]
-- 1 edge to [[_COMMUNITY_emitPower]]
+- 2 edges to [[_COMMUNITY_throwables.js]]
+- 2 edges to [[_COMMUNITY_mobilier.js]]
+- 2 edges to [[_COMMUNITY_nether.test.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
 - 1 edge to [[_COMMUNITY_StationAnimations]]
+- 1 edge to [[_COMMUNITY_ease]]
 - 1 edge to [[_COMMUNITY_EliseGenerator]]
-- 1 edge to [[_COMMUNITY_stationAnimations.js]]
+- 1 edge to [[_COMMUNITY_fire.js]]
 - 1 edge to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_harness.js]]
-- 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
-- [[withState()]] - degree 117, connects to 30 communities
-- [[creatures-lot6e.test.js]] - degree 55, connects to 14 communities
-- [[mannequin.js]] - degree 34, connects to 10 communities
-- [[mannequin.test.js]] - degree 40, connects to 9 communities
-- [[registerPlacement()]] - degree 11, connects to 7 communities
+- [[withState()]] - degree 117, connects to 29 communities
+- [[postes.test.js]] - degree 40, connects to 12 communities
+- [[featuresvegetation.js]] - degree 41, connects to 8 communities
+- [[decorateCaves()]] - degree 7, connects to 3 communities
+- [[placeVegetation()]] - degree 7, connects to 3 communities

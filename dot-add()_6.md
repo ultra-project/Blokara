@@ -1,20 +1,21 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "LightEngine"
-location: "L22"
+community: "ExplosionFX"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/ExplosionFX
 ---
 
 # .add()
 
 ## Connections
-- [[dot-stitch()]] - `calls` [INFERRED]
-- [[MiniWorld]] - `method` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[tunnelWorld()]] - `calls` [INFERRED]
+- [[dot-beep()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[rnd()_12]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

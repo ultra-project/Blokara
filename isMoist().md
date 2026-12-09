@@ -12,7 +12,7 @@ tags:
 # isMoist()
 
 ## Connections
-- [[isWater()_1]] - `calls` [EXTRACTED]
+- [[isWater()_3]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 

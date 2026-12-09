@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/withState
 ---
 
 # postes.test.js
@@ -23,6 +23,7 @@ tags:
 - [[STATION_VARIANT]] - `imports` [EXTRACTED]
 - [[StationAnimations]] - `imports` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
+- [[bellAngle()]] - `imports` [EXTRACTED]
 - [[blockFromStateKey()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildChunkMesh()]] - `imports` [EXTRACTED]
@@ -41,6 +42,8 @@ tags:
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
+- [[removeFrom()]] - `contains` [EXTRACTED]
+- [[set()]] - `contains` [EXTRACTED]
 - [[splitStation()]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `imports_from` [EXTRACTED]
 - [[stationFrame()]] - `imports` [EXTRACTED]
@@ -50,4 +53,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/withState

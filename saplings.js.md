@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "nature.test.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/BLOCK_DEFS
 ---
 
 # saplings.js
@@ -15,7 +15,7 @@ tags:
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[SAPLINGS]] - `contains` [EXTRACTED]
-- [[SOFT_2]] - `imports` [EXTRACTED]
+- [[SOFT]] - `imports` [EXTRACTED]
 - [[SOILS]] - `contains` [EXTRACTED]
 - [[TREES]] - `imports` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[withState()]] - `imports` [EXTRACTED]
 - [[worldIO()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

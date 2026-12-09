@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L252"
+community: "Keybinds"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Keybinds
 ---
 
 # .emit()
 
 ## Connections
-- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[dot-constructor()_45]] - `calls` [EXTRACTED]
+- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[dot-set()_2]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

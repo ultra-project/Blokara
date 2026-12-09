@@ -1,22 +1,22 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "three"
+community: "obtention.test.js"
 location: "L4825"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/obtentiontestjs
 ---
 
 # disposeModel()
 
 ## Connections
-- [[dot-clear()_1]] - `calls` [EXTRACTED]
-- [[dot-detach()_3]] - `calls` [EXTRACTED]
-- [[dot-detach()_4]] - `calls` [EXTRACTED]
+- [[dot-clear()_3]] - `calls` [EXTRACTED]
+- [[dot-detach()_1]] - `calls` [EXTRACTED]
 - [[dot-detach()]] - `calls` [EXTRACTED]
-- [[dot-detach()_2]] - `calls` [EXTRACTED]
+- [[dot-detach()_4]] - `calls` [EXTRACTED]
+- [[dot-detach()_3]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[tickSkulls()]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

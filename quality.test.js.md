@@ -1,12 +1,12 @@
 ---
 source_file: "tests/quality.test.js"
 type: "code"
-community: "Quality.js"
+community: "frame"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/frame
 ---
 
 # quality.test.js
@@ -23,4 +23,4 @@ tags:
 - [[renderDistanceFor()]] - `imports` [EXTRACTED]
 - [[run()_13]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/frame

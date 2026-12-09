@@ -1,23 +1,20 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "MobArmorFX"
-location: "L25"
+community: "ElytraFX"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MobArmorFX
+  - community/ElytraFX
 ---
 
 # .light()
 
 ## Connections
-- [[dot-onBrush()]] - `calls` [EXTRACTED]
-- [[dot-onEquip()]] - `calls` [EXTRACTED]
-- [[dot-onRemove()]] - `calls` [EXTRACTED]
-- [[dot-onWolfBreak()]] - `calls` [EXTRACTED]
-- [[dot-onWolfHit()]] - `calls` [EXTRACTED]
-- [[dot-onWolfRepair()]] - `calls` [EXTRACTED]
-- [[MobArmorFX]] - `method` [EXTRACTED]
+- [[dot-onClose()]] - `calls` [EXTRACTED]
+- [[dot-onOpen()]] - `calls` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MobArmorFX
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

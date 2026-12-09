@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[blocs.js]] - `contains` [EXTRACTED]
-- [[isWater()_3]] - `calls` [EXTRACTED]
+- [[isWater()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocstestjs

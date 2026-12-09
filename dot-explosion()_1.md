@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "dynamite.test.js"
+community: "ExplosionFX"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/ExplosionFX
 ---
 
 # .explosion()
 
 ## Connections
-- [[dot-explode()]] - `calls` [INFERRED]
+- [[dot-explode()_1]] - `calls` [INFERRED]
 - [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

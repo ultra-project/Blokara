@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "asie.test.js"
+community: "TerrainGenerator.js"
 location: "L504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/TerrainGeneratorjs
 ---
 
 # .placeRocks()
 
 ## Connections
 - [[dot-blob()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

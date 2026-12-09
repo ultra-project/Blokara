@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ChestAnimations"
-location: "L256"
+community: "FugitiveGoal"
+location: "L970"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/FugitiveGoal
 ---
 
 # .near()
 
 ## Connections
-- [[dot-open()_10]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-canContinue()_29]] - `calls` [EXTRACTED]
+- [[dot-canStart()_34]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "t"
+community: "NameTagEditor"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/NameTagEditor
 ---
 
 # .open()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/NameTagEditor

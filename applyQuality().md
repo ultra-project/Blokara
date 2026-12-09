@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "Quality.js"
+community: "frame"
 location: "L640"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/frame
 ---
 
 # applyQuality()
@@ -19,4 +19,4 @@ tags:
 - [[pixelRatioFor()]] - `calls` [EXTRACTED]
 - [[qualityLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/frame

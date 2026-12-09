@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "faune.js"
+community: "obtention.test.js"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/faunejs
+  - community/obtentiontestjs
 ---
 
 # metamorphose()
@@ -18,4 +18,4 @@ tags:
 - [[frogVariantFor()]] - `calls` [EXTRACTED]
 - [[tickFaune()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/faunejs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

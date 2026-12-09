@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "asie.test.js"
+community: "constants.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/constantsjs
 ---
 
 # visible()
@@ -15,4 +15,4 @@ tags:
 - [[Minimap.js]] - `contains` [EXTRACTED]
 - [[scanColumns()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

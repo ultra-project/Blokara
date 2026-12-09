@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "WeaponFX"
-location: "L63"
+community: "Mannequins"
+location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/Mannequins
 ---
 
 # .onHit()
 
 ## Connections
-- [[dot-light()_4]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[dot-rigAt()]] - `calls` [EXTRACTED]
+- [[dot-splinters()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/Mannequins

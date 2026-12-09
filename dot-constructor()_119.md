@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "BlockReader"
-location: "L47"
+community: "hash2D"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/hash2D
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/hash2D

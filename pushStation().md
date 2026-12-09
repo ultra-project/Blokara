@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "mesher.js"
-location: "L1183"
+location: "L1165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,6 +16,7 @@ tags:
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[pushBox()]] - `calls` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
+- [[pushStyledBox()]] - `calls` [EXTRACTED]
 - [[stationEndsX()]] - `calls` [EXTRACTED]
 - [[stationOffset()]] - `calls` [EXTRACTED]
 - [[stationRole()]] - `calls` [EXTRACTED]

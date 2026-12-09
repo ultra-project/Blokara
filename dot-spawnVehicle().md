@@ -12,8 +12,8 @@ tags:
 # .spawnVehicle()
 
 ## Connections
-- [[dot-attach()]] - `calls` [INFERRED]
-- [[dot-restore()_1]] - `calls` [EXTRACTED]
+- [[dot-attach()_4]] - `calls` [INFERRED]
+- [[dot-restore()_7]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[Vehicle]] - `calls` [EXTRACTED]
 

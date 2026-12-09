@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L22"
+community: "blocks-behaviors.js"
+location: "L801"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/blocks-behaviorsjs
 ---
 
 # one()
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[canSurvive()]] - `calls` [EXTRACTED]
+- [[voltite-machines.js]] - `imports` [EXTRACTED]
+- [[voltite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

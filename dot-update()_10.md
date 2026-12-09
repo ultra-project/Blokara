@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-hitsMob()]] - `calls` [EXTRACTED]
 - [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()_2]] - `calls` [EXTRACTED]
+- [[dot-splash()_1]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
-- [[run()]] - `calls` [INFERRED]
+- [[run()_1]] - `calls` [INFERRED]
 - [[solidAt()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Throwables

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/mannequin.test.js"
+source_file: "tests/player.test.js"
 type: "code"
-community: "Inventory"
-location: "L32"
+community: "armorModel.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/armorModeljs
 ---
 
 # makePlayer()
 
 ## Connections
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[mannequin.test.js]] - `contains` [EXTRACTED]
+- [[platform()]] - `calls` [EXTRACTED]
+- [[player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

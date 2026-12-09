@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L93"
+community: "MusicDirector"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/MusicDirector
 ---
 
 # .constructor()
 
 ## Connections
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/MusicDirector

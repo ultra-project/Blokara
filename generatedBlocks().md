@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "obtention.test.js"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/obtentiontestjs
 ---
 
 # generatedBlocks()
@@ -15,4 +15,4 @@ tags:
 - [[createGenerator()]] - `calls` [EXTRACTED]
 - [[obtention.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

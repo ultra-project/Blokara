@@ -1,21 +1,20 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Simulation"
-location: "L280"
+community: "AchievementsView.js"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/AchievementsViewjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-run()_1]] - `calls` [EXTRACTED]
-- [[dot-runRandom()]] - `calls` [EXTRACTED]
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-update()_35]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-save()_4]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

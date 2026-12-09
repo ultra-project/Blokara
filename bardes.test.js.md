@@ -1,19 +1,19 @@
 ---
 source_file: "tests/bardes.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/BLOCK
 ---
 
 # bardes.test.js
 
 ## Connections
 - [[EntityManager.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_1]] - `contains` [EXTRACTED]
+- [[addEventListener()_2]] - `contains` [EXTRACTED]
 - [[bardes.js]] - `dynamic_import` [EXTRACTED]
 - [[crafting.js]] - `dynamic_import` [EXTRACTED]
 - [[events.js]] - `dynamic_import` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[stations.js]] - `dynamic_import` [EXTRACTED]
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/BLOCK

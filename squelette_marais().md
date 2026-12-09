@@ -12,8 +12,8 @@ tags:
 # squelette_marais()
 
 ## Connections
-- [[lum()]] - `calls` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[lum()_1]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()_2]] - `calls` [EXTRACTED]
 - [[retintAll()]] - `calls` [EXTRACTED]

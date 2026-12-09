@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "commands.js"
+community: "gameplay.test.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/gameplaytestjs
 ---
 
 # CommandError
@@ -16,4 +16,4 @@ tags:
 - [[coord()]] - `calls` [EXTRACTED]
 - [[findItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/gameplaytestjs

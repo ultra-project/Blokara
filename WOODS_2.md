@@ -1,8 +1,8 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/bois.test.js"
 type: "code"
 community: "BLOCK_DEFS"
-location: "L62"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # WOODS
 
 ## Connections
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
+- [[bois.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

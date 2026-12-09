@@ -1,18 +1,23 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "weather.test.js"
-location: "L413"
+community: "Inventory"
+location: "L1236"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/weathertestjs
+  - graphify/INFERRED
+  - community/Inventory
 ---
 
 # .restore()
 
 ## Connections
+- [[dot-add()_2]] - `calls` [INFERRED]
+- [[dot-respawn()]] - `calls` [EXTRACTED]
 - [[dot-restore()_3]] - `calls` [INFERRED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-restore()_2]] - `calls` [INFERRED]
+- [[dot-restore()_5]] - `calls` [INFERRED]
+- [[dot-spawnAt()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weathertestjs
+#graphify/code #graphify/INFERRED #community/Inventory

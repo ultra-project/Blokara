@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "hash2D"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/hash2D
 ---
 
 # .getBiome()
 
 ## Connections
 - [[dot-biomeIndex()]] - `calls` [EXTRACTED]
-- [[dot-getBiome3D()_1]] - `calls` [EXTRACTED]
+- [[dot-getBiome3D()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

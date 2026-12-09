@@ -14,15 +14,15 @@ tags:
 ## Connections
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[HEAT_RAMP]] - `contains` [EXTRACTED]
-- [[KIND_2]] - `contains` [EXTRACTED]
+- [[KIND]] - `contains` [EXTRACTED]
 - [[MAX_POLE_VOXELS]] - `contains` [EXTRACTED]
 - [[PoleSlideFX]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[heatColor()_1]] - `contains` [EXTRACTED]
-- [[lerp()_2]] - `contains` [EXTRACTED]
+- [[lerp()_1]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[rnd()_10]] - `contains` [EXTRACTED]
-- [[shadedCube()_1]] - `contains` [EXTRACTED]
+- [[shadedCube()]] - `contains` [EXTRACTED]
 - [[sparkRate()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 

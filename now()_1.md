@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "BlockReader"
-location: "L25"
+community: "voltite-machines.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/voltite-machinesjs
 ---
 
 # now()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[dot-after()]] - `calls` [EXTRACTED]
-- [[dot-drain()]] - `calls` [EXTRACTED]
-- [[Blast.js]] - `contains` [EXTRACTED]
+- [[voltite-machines.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

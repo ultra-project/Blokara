@@ -12,8 +12,8 @@ tags:
 # MobArmorFX
 
 ## Connections
-- [[dot-constructor()_45]] - `method` [EXTRACTED]
-- [[dot-light()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_64]] - `method` [EXTRACTED]
+- [[dot-light()_2]] - `method` [EXTRACTED]
 - [[dot-onBrush()]] - `method` [EXTRACTED]
 - [[dot-onEquip()]] - `method` [EXTRACTED]
 - [[dot-onRemove()]] - `method` [EXTRACTED]

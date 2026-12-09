@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-modelKey()]] - `calls` [EXTRACTED]
-- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[dot-spawnMob()]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
