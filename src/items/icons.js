@@ -987,6 +987,123 @@ const ICON_GLOW = {
   flame: (def) => (def.key === 'feu_de_camp_ames' ? [0.35, 0.85, 0.95] : [1, 0.72, 0.25]),
 };
 
+// --- Coffres : même dessin que le shader du terrain (TerrainMaterial.js, chestTexel), en plus simple ---
+const CHEST_KINDS = (key) => (key === 'coffre_piege' ? 1 : key === 'malle_voyage' ? 2 : key.startsWith('coffre_cuivre') ? 3 : key === 'coffre_elise' ? 4 : 0);
+
+/**
+ * Couleur d'un pixel (x, y en seizièmes) d'une face de coffre. face : 0 dessus, 2 côté ;
+ * role : 0 caisse, 1 façade, 2 couvercle, 3 façade du couvercle, 4 moraillon.
+ */
+export function chestPixel(style, role, face, x, y, base, seed = 0) {
+  const g = hashPix(x, y, 31 + seed);
+  const side = face === 2, lid = role === 2 || role === 3, front = role === 1 || role === 3;
+  const ex = Math.min(x - 1, 14 - x), ey = side ? 99 : Math.min(y - 1, 14 - y);
+  const mul = (c, k) => [c[0] * k, c[1] * k, c[2] * k];
+  const iron = [0.3, 0.3, 0.33], ironHi = [0.62, 0.62, 0.66], ironDk = [0.14, 0.14, 0.16];
+  const brass = [0.86, 0.66, 0.26], rune = [0.32, 0.98, 0.86];
+  const lock = front && !lid && x >= 6 && x <= 9 && y >= 4 && y <= 7;
+  if (role === 4) {
+    if (style === 4) return rune;
+    const m = style === 2 ? brass : style === 3 ? mul(base, 0.72) : style === 1 ? [0.46, 0.13, 0.11] : iron;
+    return mul(m, side && y >= 10 ? 1.45 : side && y <= 7 ? 0.7 : 1.1);
+  }
+  if (style <= 1) {
+    const seam = side ? (lid ? (y === 10 ? 0.72 : 1) : ((y + 1) % 3 === 0 ? 0.68 : 1)) : (y % 3 === 1 ? 0.7 : 1);
+    const board = Math.floor((y + 1) / 3);
+    let c = mul(base, seam * (0.86 + 0.24 * hashPix(x >> 2, board, 7 + seed)) * (0.92 + 0.16 * g));
+    if (ex === 0 || ey === 0) c = mul(c, 0.75);
+    if (side && !lid && y === 9) c = mul(c, 0.55);
+    const fe = style === 1 ? [0.27, 0.25, 0.26] : iron;
+    const rivet = style === 1 ? [0.85, 0.2, 0.14] : ironHi;
+    const cx = x <= 3 || x >= 12;
+    const bracket = side ? cx && (y <= 2 || (y >= 7 && y <= 8) || y >= 11) : cx && (y <= 3 || y >= 12);
+    if (side && lid && y === 10) c = x % 4 === 2 ? rivet : mul(fe, 0.9 + 0.25 * g);
+    else if (bracket) {
+      c = mul(fe, 0.88 + 0.24 * g);
+      const inner = side ? (x === 3 || x === 12 || y === 2 || y === 7 || y === 11) : (x === 3 || x === 12 || y === 3 || y === 12);
+      if (inner) c = ironDk;
+      if ((x === 2 || x === 13) && (side ? (y === 1 || y === 8 || y === 12) : (y === 2 || y === 13))) c = rivet;
+    }
+    if (lock) { c = style === 1 ? [0.42, 0.11, 0.09] : mul(fe, 1.15); if (x === 6 || x === 9 || y === 4) c = mul(c, 0.6); if ((x === 7 || x === 8) && y === 5) c = [0.03, 0.03, 0.03]; }
+    return c;
+  }
+  if (style === 2) {
+    const mott = hashPix(x >> 2, y >> 2, 5 + seed) * 0.6 + g * 0.4;
+    let c = mul(base, 0.82 + 0.3 * mott);
+    if (side && ex === 0) c = mul(c, 0.8);
+    if (side && !lid && y === 9) c = mul(c, 0.55);
+    if (side && lid && y === 10) c = mul(c, 0.7);
+    const stitch = side ? ((x === 2 || x === 13) && y % 2 === 0) || ((y === 1 || y === 12) && x % 2 === 0) : ((ex === 1 || ey === 1) && (x + y) % 2 === 0);
+    if (stitch) c = c.map((v, i) => v * 0.35 + [0.86, 0.8, 0.66][i] * 0.65);
+    if ((x === 4 || x === 5 || x === 10 || x === 11) && !front) {
+      c = mul([0.36, 0.22, 0.12], (0.88 + 0.22 * g) * (x === 4 || x === 10 ? 0.85 : 1.05));
+      if (side && (y === 9 || y === 10)) c = x === 5 || x === 11 ? [0.52, 0.36, 0.12] : mul(brass, y === 10 ? 1.1 : 0.85);
+    }
+    if (side ? ex <= 1 && (y <= 1 || y >= 12) : ex <= 1 && ey <= 1) c = mul(brass, (0.85 + 0.3 * g) * (ex === 1 ? 0.85 : 1));
+    if (lock) { c = mul(brass, x === 6 || y === 4 ? 0.75 : 1.05); if ((x === 7 || x === 8) && y === 5) c = [0.05, 0.05, 0.05]; }
+    return c;
+  }
+  if (style === 3) {
+    let c = mul(base, ((x + y) % 11 < 2 ? 1.14 : 1) * (0.93 + 0.14 * g));
+    const green = Math.max(0, Math.min(1, (base[1] - base[0] * 0.75) * 3));
+    if (hashPix(x >> 2, y >> 2, 9 + seed) > 0.7) c = c.map((v, i) => v + ([0.36, 0.66, 0.55][i] - v) * (0.25 + 0.5 * green));
+    if (side ? ex === 0 : ex === 0 || ey === 0) c = mul(c, 0.72);
+    if (side && !lid && y === 9) c = mul(c, 0.55);
+    if (side && lid && y === 10) c = mul(c, 0.8);
+    const rv = side ? (ex === 1 && y % 3 === 1) || ((y === 1 || y === 8 || y === 12) && x % 3 === 1 && ex > 0)
+      : (ex === 1 || ey === 1) && (x + y) % 3 === 0 && ex >= 1 && ey >= 1;
+    if (rv) c = base.map((v) => v * 1.42 + 0.04);
+    if (lock) { c = mul(base, x === 6 || y === 4 ? 0.55 : 0.8); if ((x === 7 || x === 8) && y === 5) c = [0.04, 0.04, 0.04]; }
+    return c;
+  }
+  let c = mul(base, 0.86 + 0.24 * hashPix(x >> 2, y >> 2, 3 + seed));
+  if (side ? ex === 0 : ex === 0 || ey === 0) c = mul(c, 0.7);
+  if (side && !lid && y === 9) c = mul(c, 0.5);
+  let line = side ? (ex === 1 && ((!lid && y >= 1 && y <= 8) || (lid && y >= 11))) || (!lid && (y === 1 || y === 8) && ex >= 1) || (lid && y === 11 && ex >= 1)
+    : ((ex === 2 && ey >= 2) || (ey === 2 && ex >= 2)) || Math.abs(x - 7.5) + Math.abs(y - 7.5) === 3;
+  if (front && !lid) line = line || Math.abs(x - 7.5) + Math.abs(y - 4.5) === 2;
+  return line ? rune : c;
+}
+
+/** Remplit le parallélogramme (o, o + a, o + b) pixel par pixel : fn(u, v) avec u, v dans 0..1. */
+function fillParallelogram(ctx, o, a, b, fn) {
+  const det = a[0] * b[1] - a[1] * b[0];
+  if (Math.abs(det) < 1e-6) return;
+  const xs = [o[0], o[0] + a[0], o[0] + b[0], o[0] + a[0] + b[0]], ys = [o[1], o[1] + a[1], o[1] + b[1], o[1] + a[1] + b[1]];
+  for (let y = Math.max(0, Math.floor(Math.min(...ys))); y < Math.min(32, Math.ceil(Math.max(...ys))); y++) {
+    for (let x = Math.max(0, Math.floor(Math.min(...xs))); x < Math.min(32, Math.ceil(Math.max(...xs))); x++) {
+      const px = x + 0.5 - o[0], py = y + 0.5 - o[1];
+      const u = (px * b[1] - py * b[0]) / det, v = (a[0] * py - a[1] * px) / det;
+      if (u < -0.001 || u > 1.001 || v < -0.001 || v > 1.001) continue;
+      const c = fn(Math.min(0.999, Math.max(0, u)), Math.min(0.999, Math.max(0, v)));
+      if (!c) continue;
+      ctx.fillStyle = rgbArr(c, 1);
+      ctx.fillRect(x, y, 1, 1);
+    }
+  }
+}
+
+/** Coffre en perspective isométrique, façade à gauche (+z) : caisse, couvercle, moraillon. */
+function drawChestIcon(ctx, def) {
+  const style = CHEST_KINDS(def.key);
+  const sub = (p, q) => [p[0] - q[0], p[1] - q[1]];
+  // Boîtes en seizièmes : [x0, y0, z0, x1, y1, z1, rôle de côté, rôle de façade]. La façade est en +z.
+  const boxes = [[1, 0, 1, 15, 10, 15, 0, 1], [1, 10, 1, 15, 14, 15, 2, 3], [7, 7, 15, 9, 11, 15.8, 4, 4]];
+  for (const [x0, y0, z0, x1, y1, z1, sideRole, frontRole] of boxes) {
+    const P = (x, y, z) => iso(x / 16, y / 16, z / 16);
+    const shade = (c, k) => [c[0] * k, c[1] * k, c[2] * k];
+    // Dessus (y = y1) : u le long de x, v le long de z.
+    if (sideRole !== 0) fillParallelogram(ctx, P(x0, y1, z0), sub(P(x1, y1, z0), P(x0, y1, z0)), sub(P(x0, y1, z1), P(x0, y1, z0)),
+      (u, v) => shade(sideRole === 4 ? chestPixel(style, 4, 0, 8, 8, def.top) : chestPixel(style, 2, 0, Math.floor(x0 + u * (x1 - x0)), Math.floor(z0 + v * (z1 - z0)), def.top, def.num), 1.0));
+    // Façade (+z) : u le long de x, v du haut vers le bas.
+    fillParallelogram(ctx, P(x0, y1, z1), sub(P(x1, y1, z1), P(x0, y1, z1)), sub(P(x0, y0, z1), P(x0, y1, z1)),
+      (u, v) => shade(chestPixel(style, frontRole, 2, Math.floor(x0 + u * (x1 - x0)), Math.floor(y1 - v * (y1 - y0) - 0.001), def.side, def.num), 0.82));
+    // Côté (+x) : u le long de z (de l'arrière vers l'avant), v du haut vers le bas.
+    fillParallelogram(ctx, P(x1, y1, z0), sub(P(x1, y1, z1), P(x1, y1, z0)), sub(P(x1, y0, z0), P(x1, y1, z0)),
+      (u, v) => shade(chestPixel(style, sideRole, 2, Math.floor(z0 + u * (z1 - z0)), Math.floor(y1 - v * (y1 - y0) - 0.001), def.side, def.num), 0.64));
+  }
+}
+
 /** Icône en boîtes isométriques (escaliers, dalles, barrières, murets, lits…). */
 function drawIsoBoxes(ctx, def, boxes) {
   const sorted = [...boxes].sort((a, b) => (a[0] + a[2] + a[1] * 0.01) - (b[0] + b[2] + b[1] * 0.01));
@@ -1403,6 +1520,7 @@ function drawBlockIcon(ctx, def) {
     case 'pane': drawPane(ctx, def); return;
     case 'lantern': drawLantern(ctx, def); return;
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
+    case 'chest': drawChestIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }

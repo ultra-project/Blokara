@@ -261,6 +261,154 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         bool inRect(vec2 f, vec2 lo, vec2 hi) {
           return f.x > lo.x && f.x < hi.x && f.y > lo.y && f.y < hi.y;
         }
+        // Coffres (motif P_CHEST, voir mesher.js pushChest) : couleur finale (rgb) et émission (a) d'un
+        // pixel. style : chêne cerclé de fer, piégé, malle de cuir, cuivre riveté, Élise. role : face de
+        // la caisse, du couvercle, moraillon, intérieur, tranche. Caisse : pixels 1..14 de large, 0..9
+        // de haut ; couvercle : 10..13.
+        vec4 chestTexel(float style, float role, float face, vec2 p, vec2 cell, vec3 base) {
+          float g = hash21(p + cell * 7.13);
+          bool side = face == 2.0, top = face == 0.0;
+          bool lid = role == 2.0 || role == 3.0, front = role == 1.0 || role == 3.0;
+          float x = p.x, y = p.y;
+          float ex = min(x - 1.0, 14.0 - x);              // 0 sur les colonnes du bord
+          float ey = top || face == 1.0 ? min(y - 1.0, 14.0 - y) : 99.0;
+          vec3 iron = vec3(0.3, 0.3, 0.33), ironHi = vec3(0.62, 0.62, 0.66), ironDk = vec3(0.14, 0.14, 0.16);
+          vec3 brass = vec3(0.86, 0.66, 0.26), brassDk = vec3(0.52, 0.36, 0.12);
+          float pulse = 0.75 + 0.25 * sin(uTime * 2.2 + cell.x * 0.7 + cell.y * 1.3);
+          vec3 rune = vec3(0.32, 0.98, 0.86);
+          vec3 c = base;
+          float emit = 0.0;
+
+          // --- Moraillon ---------------------------------------------------------------------------
+          if (role == 4.0) {
+            if (style == 4.0) return vec4(rune * (0.75 + 0.35 * pulse), 1.1 * pulse);
+            vec3 m = style == 2.0 ? brass : style == 3.0 ? base * 0.72 : iron;
+            if (style == 1.0) m = vec3(0.46, 0.13, 0.11);
+            float hi = side && y >= 10.0 ? 1.45 : side && y <= 7.0 ? 0.7 : top ? 1.3 : 1.0;
+            if (side && y == 8.0 && style != 2.0) return vec4(ironDk, 0.0); // fente de la serrure
+            return vec4(m * hi * mix(0.94, 1.06, g), 0.0);
+          }
+
+          // --- Intérieur ---------------------------------------------------------------------------
+          if (role == 5.0) {
+            float depth = side ? 0.55 + 0.45 * clamp(y / 9.0, 0.0, 1.0) : face == 1.0 ? 0.8 : 0.5;
+            if (style == 2.0) {
+              // Malle : doublure de velours bordeaux capitonnée en losanges, boutons dorés.
+              vec3 vel = vec3(0.34, 0.07, 0.12);
+              vec2 q = vec2(x + y, x - y);
+              float seam = (mod(q.x, 6.0) == 0.0 || mod(q.y, 6.0) == 0.0) ? 0.62 : 1.0;
+              if (mod(q.x, 6.0) == 0.0 && mod(q.y, 6.0) == 0.0) return vec4(brass * depth, 0.0);
+              return vec4(vel * seam * depth * mix(0.9, 1.1, g), 0.0);
+            }
+            if (style == 3.0) return vec4(base * 0.4 * depth * (mod(x + y, 7.0) < 1.0 ? 1.25 : 1.0), 0.0);
+            if (style == 4.0) {
+              float spark = step(0.965, hash21(p + cell * 3.1 + floor(uTime * 1.5)));
+              return vec4(mix(base * 0.5 * depth, rune, spark * 0.8), spark * 1.2);
+            }
+            // Bois : planches verticales dans l'ombre, joints sombres.
+            float boardIn = side ? x : y;
+            float seamIn = mod(boardIn, 3.0) == 0.0 ? 0.62 : 1.0;
+            float streak = 0.88 + 0.2 * hash21(vec2(floor(boardIn / 3.0), floor((side ? y : x) / 4.0)) + cell);
+            return vec4(base * 0.5 * depth * seamIn * streak * mix(0.93, 1.07, g), 0.0);
+          }
+          // --- Tranche des parois (coffre ouvert) -------------------------------------------------
+          if (role == 6.0) {
+            if (style == 4.0) return vec4(rune * pulse, 0.9 * pulse);
+            if (style == 3.0) return vec4(base * 1.15, 0.0);
+            if (style == 2.0) return vec4(brass * mix(0.9, 1.05, g), 0.0);
+            return vec4(base * 1.12 * mix(0.9, 1.06, g) * (mod(x + y, 3.0) == 0.0 ? 0.85 : 1.0), 0.0);
+          }
+
+          // --- Faces extérieures ---------------------------------------------------------------------
+          if (style <= 1.0) {
+            // Chêne : lattes horizontales de 3 pixels, veinage, montants d'angle plus sombres.
+            float along = side ? x : x, across = side ? y : y;
+            float seamW = side ? (lid ? (y == 10.0 ? 0.72 : 1.0) : (mod(y + 1.0, 3.0) == 0.0 ? 0.68 : 1.0)) : (mod(y, 3.0) == 1.0 ? 0.7 : 1.0);
+            float board = floor((across + 1.0) / 3.0);
+            float streak = 0.86 + 0.24 * hash21(vec2(floor((along + hash21(vec2(board, 3.0) + cell) * 5.0) / 4.0), board) + cell);
+            c = base * seamW * streak * mix(0.92, 1.08, g);
+            if (side && (ex == 0.0)) c *= 0.74;
+            if (!side && (ex == 0.0 || ey == 0.0)) c *= 0.76;
+            if (side && !lid && y == 9.0) c *= 0.55;               // ombre sous le couvercle
+            if (side && lid && y == 13.0) c *= 1.1;
+            if (hash21(vec2(along, across) + cell * 2.7) > 0.985) c *= 0.6; // nœuds du bois
+            // Fer : cerclage au bas du couvercle et équerres rivetées aux coins.
+            vec3 fe = style == 1.0 ? vec3(0.27, 0.25, 0.26) : iron;
+            vec3 rivet = style == 1.0 ? vec3(0.85, 0.2, 0.14) : ironHi;
+            bool cx = x <= 3.0 || x >= 12.0;
+            bool bracket = side ? (cx && (y <= 2.0 || (y >= 7.0 && y <= 8.0) || y >= 11.0)) : (cx && (y <= 3.0 || y >= 12.0));
+            if (side && lid && y == 10.0) { c = fe * mix(0.9, 1.15, g); if (mod(x, 4.0) == 2.0) c = rivet; }
+            else if (bracket) {
+              c = fe * mix(0.88, 1.12, g);
+              bool inner = side ? (x == 3.0 || x == 12.0 || y == 2.0 || y == 7.0 || y == 11.0) : (x == 3.0 || x == 12.0 || y == 3.0 || y == 12.0);
+              if (inner) c = ironDk;
+              if ((x == 2.0 || x == 13.0) && (side ? (y == 1.0 || y == 8.0 || y == 12.0) : (y == 2.0 || y == 13.0))) c = rivet;
+              if (style == 1.0 && (x == 2.0 || x == 13.0) && (side ? (y == 1.0 || y == 12.0) : (y == 2.0 || y == 13.0))) emit = 0.35;
+            }
+            // Serrure sous le moraillon.
+            if (front && !lid && x >= 6.0 && x <= 9.0 && y >= 4.0 && y <= 7.0) {
+              c = style == 1.0 ? vec3(0.42, 0.11, 0.09) : fe * 1.15;
+              if (x == 6.0 || x == 9.0 || y == 4.0) c *= 0.6;
+              if ((x == 7.0 || x == 8.0) && y == 5.0) c = vec3(0.03);
+            }
+            if (face == 1.0) c = base * 0.62 * mix(0.9, 1.1, g);
+            return vec4(c, emit);
+          }
+          if (style == 2.0) {
+            // Malle : cuir marbré, coutures claires, deux sangles brunes à boucles de laiton, coins de laiton.
+            float mott = valueNoise(p * 0.45 + cell * 3.7) * 0.6 + valueNoise(p * 1.3 + cell) * 0.4;
+            c = base * (0.82 + 0.3 * mott) * mix(0.95, 1.05, g);
+            if (side && ex == 0.0) c *= 0.8;
+            if (side && !lid && y == 9.0) c *= 0.55;
+            if (side && lid && y == 10.0) c *= 0.7;
+            bool stitch = side ? ((x == 2.0 || x == 13.0) && mod(y, 2.0) == 0.0) || ((y == 1.0 || y == 12.0) && mod(x, 2.0) == 0.0)
+                               : ((ex == 1.0 || ey == 1.0) && mod(x + y, 2.0) == 0.0);
+            if (stitch) c = mix(c, vec3(0.86, 0.8, 0.66), 0.65);
+            bool strap = x == 4.0 || x == 5.0 || x == 10.0 || x == 11.0;
+            if (strap && !front) {
+              c = vec3(0.36, 0.22, 0.12) * mix(0.88, 1.1, g) * (x == 4.0 || x == 10.0 ? 0.85 : 1.05);
+              if (side && (y == 9.0 || y == 10.0)) { c = brass * (y == 10.0 ? 1.1 : 0.85); if (x == 5.0 || x == 11.0) c = brassDk; }
+            }
+            bool corner = side ? (ex <= 1.0 && (y <= 1.0 || y >= 12.0)) : (ex <= 1.0 && ey <= 1.0);
+            if (corner) c = brass * mix(0.85, 1.15, g) * (ex == 1.0 ? 0.85 : 1.0);
+            if (front && !lid && x >= 6.0 && x <= 9.0 && y >= 4.0 && y <= 7.0) {
+              c = brass * (x == 6.0 || y == 4.0 ? 0.75 : 1.05);
+              if ((x == 7.0 || x == 8.0) && y == 5.0) c = vec3(0.05);
+            }
+            if (face == 1.0) c = base * 0.6;
+            return vec4(c, 0.0);
+          }
+          if (style == 3.0) {
+            // Cuivre : tôles rivetées, reflet en biais, vert-de-gris qui gagne les creux.
+            float sheen = mod(x + y + floor(cell.x + cell.y) * 3.0, 11.0) < 2.0 ? 1.14 : 1.0;
+            c = base * sheen * mix(0.93, 1.07, g);
+            float green = clamp((base.g - base.r * 0.75) * 3.0, 0.0, 1.0);
+            float pat = smoothstep(0.55, 0.7, valueNoise(p * 0.35 + cell * 5.1));
+            c = mix(c, vec3(0.36, 0.66, 0.55), pat * (0.25 + 0.5 * green));
+            if (side ? ex == 0.0 : (ex == 0.0 || ey == 0.0)) c *= 0.72;
+            if (side && !lid && y == 9.0) c *= 0.55;
+            if (side && lid && y == 10.0) c *= 0.8;
+            bool rv = side ? ((ex == 1.0 && mod(y, 3.0) == 1.0) || ((y == 1.0 || y == 8.0 || y == 12.0) && mod(x, 3.0) == 1.0 && ex > 0.0))
+                           : ((ex == 1.0 || ey == 1.0) && mod(x + y, 3.0) == 0.0 && ex >= 1.0 && ey >= 1.0);
+            if (rv) c = base * 1.42 + 0.04;
+            if (front && !lid && x >= 6.0 && x <= 9.0 && y >= 4.0 && y <= 7.0) {
+              c = base * (x == 6.0 || y == 4.0 ? 0.55 : 0.8);
+              if ((x == 7.0 || x == 8.0) && y == 5.0) c = vec3(0.04);
+            }
+            if (face == 1.0) c = base * 0.6;
+            return vec4(c, 0.0);
+          }
+          // Élise : pierre sombre polie, gravures lumineuses qui respirent.
+          c = base * (0.86 + 0.24 * valueNoise(p * 0.3 + cell * 2.3)) * mix(0.94, 1.06, g);
+          if (side ? ex == 0.0 : (ex == 0.0 || ey == 0.0)) c *= 0.7;
+          if (side && !lid && y == 9.0) c *= 0.5;
+          bool line = side ? ((ex == 1.0 && ((!lid && y >= 1.0 && y <= 8.0) || (lid && y >= 11.0))) || (!lid && (y == 1.0 || y == 8.0) && ex >= 1.0) || (lid && y == 11.0 && ex >= 1.0))
+                           : (((ex == 2.0 && ey >= 2.0) || (ey == 2.0 && ex >= 2.0)) || abs(x - 7.5) + abs(y - 7.5) == 3.0);
+          if (front && !lid) line = line || abs(x - 7.5) + abs(y - 4.5) == 2.0;
+          if (line) { c = rune * pulse; emit = 0.9 * pulse; }
+          if (face == 1.0) { c = base * 0.6; emit = 0.0; }
+          return vec4(c, emit);
+        }
         float cobble(vec2 plane, vec2 cell, float grain) {
           vec2 q = plane * 4.0;
           q.x += mod(floor(q.y), 2.0) * 0.5;
@@ -624,12 +772,11 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             }
             if (glow > 0.0) bEmit = glow;
           } else if (bPat == P_CHEST) {
-            float gap = step(fract(plane.y * 2.0), 0.05);
-            detail = (0.9 + 0.2 * hash21(vec2(texel.x, floor(plane.y * 2.0)))) * (1.0 - gap * 0.4);
-            if (bFace == 2.0) {
-              if (f.y > 0.56 && f.y < 0.63) detail *= 0.55;
-              if (inRect(f, vec2(0.44, 0.45), vec2(0.56, 0.68))) { col = vec3(0.6, 0.6, 0.65); detail = 1.0; }
-            }
+            float cStyle = floor(bVar / 8.0 + 0.01);
+            vec4 ct = chestTexel(cStyle, bVar - 8.0 * cStyle, bFace, p, cell, col);
+            col = ct.rgb;
+            detail = 1.0;
+            if (ct.a > 0.0) bEmit = ct.a;
           } else if (bPat == P_SNOW) {
             // Neige : congères douces, creux légèrement bleutés, grains fins et quelques cristaux brillants.
             float drift = valueNoise(plane * 1.7 + cell * 0.31);

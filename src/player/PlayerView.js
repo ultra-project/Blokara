@@ -36,6 +36,14 @@ const GRIP_AT = { lance: 0.22, canne: 0.36 };
 const GRIP_ROT = { lance: [-1.3, -0.3, 0.55], default: [-0.78, -0.55, 0.3] };
 const BOW_ZOOM = 0.86;         // champ de vision à pleine tension de l'arc
 const smooth = (t) => t * t * (3 - 2 * t);
+const RUMMAGE_PAN = 0.36;      // rad : la vue glisse à droite pendant la fouille (écran du coffre à droite)
+/** Geste « prendre un objet » : la main plonge vite (0 → 1), puis ressort plus lentement. `t` va de 1 à 0. */
+export const rummageGrab = (t) => (t <= 0 ? 0 : t > 0.75 ? (1 - t) / 0.25 : Math.sin((t / 0.75) * Math.PI * 0.5));
+/** Blocs que l'on fouille en les ouvrant (coffres, malle, tonneau). */
+export function isRummaged(num) {
+  const d = BLOCK_DEFS[num];
+  return !!d && (d.model === 'chest' || d.key === 'tonneau');
+}
 const q1 = new THREE.Quaternion(), q2 = new THREE.Quaternion(), e1 = new THREE.Euler();
 const EQUIP_TIME = 0.22;       // s : l'objet descend puis remonte quand on change d'objet
 const SPRINT_FOV = 1.13;       // champ de vision élargi en sprint
@@ -163,6 +171,20 @@ export class PlayerView {
     this.heldFull = 0;
     this.drawShown = 0;
 
+    // Fouille d'un coffre (render/chestAnimations.js) : le joueur se penche et plonge les mains dedans
+    // tant que l'écran du coffre est ouvert ; chaque objet pris ou rangé est un geste de la main.
+    this.rummage = 0;          // 0..1, lissé
+    this.rummageOn = false;
+    this.chestAt = null;       // centre du coffre fouillé
+    this.grab = 0;             // 1 → 0 : la main plonge puis ressort
+    this.grabSide = 1;
+    events.on('container:open', (e) => {
+      if (!isRummaged(e.num)) return;
+      this.rummageOn = true;
+      this.chestAt = { x: e.x + 0.5, y: e.y + 0.6, z: e.z + 0.5 };
+    });
+    events.on('container:close', () => { this.rummageOn = false; });
+    events.on('chest:rummage', () => { this.grab = 1; this.grabSide = -this.grabSide; });
     events.on('player:swing', (e) => this.startSwing(false, !!e?.hit));
     events.on('player:shoot', (e) => {
       this.kick = 1;
@@ -295,6 +317,8 @@ export class PlayerView {
     this.kick = Math.max(0, this.kick - dt * 5);
     this.releaseT += dt;
     this.updatePose(dt);
+    this.rummage = ease(this.rummage, this.rummageOn ? 1 : 0, Math.min(1, dt * (this.rummageOn ? 5 : 7)));
+    this.grab = Math.max(0, this.grab - dt * 2.6);
 
     // Changement d'objet tenu.
     const stack = p.selectedStack;
@@ -411,6 +435,12 @@ export class PlayerView {
       cam.rotateX(k[0] + sh * 0.012 * Math.sin(this.clock * 90) + rel * 0.012);
       cam.rotateY(k[1] + sh * 0.008 * Math.sin(this.clock * 70 + 1));
       cam.rotateZ(k[2]);
+      // Penché sur le coffre fouillé : le regard plonge un peu, petit hochement à chaque objet pris, et la
+      // vue glisse vers la droite pour que le coffre reste visible à gauche de l'écran du coffre.
+      if (this.rummage > 0.001) {
+        cam.rotateY(-RUMMAGE_PAN * smooth(this.rummage));
+        cam.rotateX(-0.06 * smooth(this.rummage) - 0.025 * rummageGrab(this.grab));
+      }
       this.applyBlastShake(cam);
       return;
     }
@@ -422,6 +452,7 @@ export class PlayerView {
     this.thirdDist = want < this.thirdDist ? want : ease(this.thirdDist, want, Math.min(1, dt * 6));
     cam.position.copy(p.eye).addScaledVector(ray, this.thirdDist);
     cam.lookAt(p.eye);
+    if (this.rummage > 0.001) cam.rotateY(-RUMMAGE_PAN * 0.8 * smooth(this.rummage));
     if (this.hurtShake > 0) cam.rotateZ(Math.sin(this.hurtShake * Math.PI) * 0.05);
     this.applyBlastShake(cam);
   }
@@ -463,14 +494,21 @@ export class PlayerView {
     if (!g.visible) { this.bodyYaw = p.yaw; return; }
     // Le corps suit le regard avec retard (et tout de suite quand on marche).
     if (p.vehicle?.saddled) this.bodyYaw = p.vehicle.yaw + Math.PI; // en selle : face à l'encolure
+    // En fouillant, le corps se tourne vers le coffre (la tête suit toujours le regard).
+    if (this.rummage > 0.01 && this.chestAt) {
+      const want = Math.atan2(-(this.chestAt.x - p.position.x), -(this.chestAt.z - p.position.z));
+      const d = Math.atan2(Math.sin(want - this.bodyYaw), Math.cos(want - this.bodyYaw));
+      this.bodyYaw += d * Math.min(1, dt * 8) * this.rummage;
+    }
     let diff = Math.atan2(Math.sin(p.yaw - this.bodyYaw), Math.cos(p.yaw - this.bodyYaw));
     const limit = 0.9;
-    if (Math.abs(diff) > limit) { this.bodyYaw += diff - Math.sign(diff) * limit; diff = Math.sign(diff) * limit; }
+    if (Math.abs(diff) > limit && this.rummage < 0.5) { this.bodyYaw += diff - Math.sign(diff) * limit; diff = Math.sign(diff) * limit; }
     const turn = Math.min(1, dt * (this.walkAmount > 0.1 ? 10 : 2));
     this.bodyYaw += diff * turn;
     diff = Math.atan2(Math.sin(p.yaw - this.bodyYaw), Math.cos(p.yaw - this.bodyYaw));
     g.position.copy(p.position);
     if (p.sneaking) g.position.y -= 0.12;
+    g.position.y -= 0.1 * smooth(this.rummage); // genoux un peu fléchis au-dessus du coffre
     g.rotation.set(0, this.bodyYaw + Math.PI, 0);
     animateModel(this.model, {
       walk: this.walkDist * 2.4, amount: this.walkAmount * (p.sprinting ? 1.3 : 1),
@@ -484,6 +522,7 @@ export class PlayerView {
       bowRelease: releaseFollow(this.releaseT) * this.releasePower,
       load: this.pose.load * (1 + Math.sin(time * 30) * 0.04), block: this.pose.block,
       ride: p.vehicle?.saddled ? 1 : 0,
+      rummage: smooth(this.rummage), grab: rummageGrab(this.grab), grabSide: this.grabSide,
     });
     const k = 0.22 + 0.9 * this.light;
     this.model.material.color.setScalar(k);
@@ -573,6 +612,21 @@ export class PlayerView {
     // Boire : la fiole monte à la bouche et s'incline.
     x = ease(x, 0.16, P.drink); y = ease(y, -0.2 + Math.abs(shake(0.03, 9)), P.drink); z = ease(z, -0.55, P.drink);
     rx += 0.95 * P.drink;
+
+    // Fouille : la main descend devant soi, plonge dans le coffre et remue ; un objet pris ou rangé
+    // la fait plonger plus bas puis ressortir d'un coup sec.
+    const R = smooth(this.rummage);
+    if (R > 0.001) {
+      const g = rummageGrab(this.grab);
+      const dig = Math.sin(time * 7.5), dig2 = Math.sin(time * 3.7 + 1.1);
+      // À gauche, vers le coffre (l'écran du coffre est à droite) ; l'avant-bras plonge dedans.
+      x = ease(x, -0.64 + dig2 * 0.06 - g * 0.05 * this.grabSide, R);
+      y = ease(y, -0.17 + Math.abs(dig) * 0.035 - g * 0.12, R);
+      z = ease(z, -0.95 - g * 0.1, R);
+      rx += R * (0.2 + dig * 0.1 - g * 0.3);
+      ry += R * 0.4;
+      rz += R * (dig2 * 0.12 + g * 0.25 * this.grabSide);
+    }
 
     // Arc : de la hanche à la ligne de visée ; la main d'arc pousse pendant que l'autre tire ; à pleine
     // tension le bras fatigue et tremble ; à la décoche l'arc part en avant et bascule.

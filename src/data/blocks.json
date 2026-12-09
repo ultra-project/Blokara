@@ -592,7 +592,7 @@
    "id": "blokara:coffre",
    "key": "coffre",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 2.5,
    "resistance": 2.5,
    "tool": "hache",
@@ -603,6 +603,15 @@
     "top": "#a0702f",
     "side": "#98692b",
     "bottom": "#a0702f"
+   },
+   "model": "chest",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
    }
   },
   {
@@ -14362,7 +14371,7 @@
    "id": "blokara:malle_voyage",
    "key": "malle_voyage",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 2,
    "resistance": 2,
    "tool": "hache",
@@ -14375,7 +14384,16 @@
     "bottom": "#523a70"
    },
    "keepsContents": true,
-   "stack": 1
+   "stack": 1,
+   "model": "chest",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
   },
   {
    "id": "blokara:phare",
@@ -15302,7 +15320,7 @@
    "id": "blokara:coffre_piege",
    "key": "coffre_piege",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 2.5,
    "resistance": 2.5,
    "tool": "hache",
@@ -15315,11 +15333,18 @@
     "bottom": "#a8662f"
    },
    "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
     "powered": [
      false,
      true
     ]
-   }
+   },
+   "model": "chest"
   },
   {
    "id": "blokara:rail_detecteur",
@@ -22064,7 +22089,7 @@
    "id": "blokara:coffre_cuivre",
    "key": "coffre_cuivre",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 3,
    "resistance": 3,
    "tool": "pioche",
@@ -22076,13 +22101,22 @@
     "side": "#c8714a",
     "bottom": "#b06341"
    },
-   "agesTo": "coffre_cuivre_terni"
+   "agesTo": "coffre_cuivre_terni",
+   "model": "chest",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
   },
   {
    "id": "blokara:coffre_cuivre_cire",
    "key": "coffre_cuivre_cire",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 3,
    "resistance": 3,
    "tool": "pioche",
@@ -22094,13 +22128,22 @@
     "side": "#c8714a",
     "bottom": "#b06341"
    },
-   "scrapesTo": "coffre_cuivre"
+   "scrapesTo": "coffre_cuivre",
+   "model": "chest",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
   },
   {
    "id": "blokara:coffre_cuivre_terni",
    "key": "coffre_cuivre_terni",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 3,
    "resistance": 3,
    "tool": "pioche",
@@ -22113,13 +22156,22 @@
     "bottom": "#94715d"
    },
    "agesTo": "coffre_cuivre_vert_de_gris",
-   "scrapesTo": "coffre_cuivre"
+   "scrapesTo": "coffre_cuivre",
+   "model": "chest",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
   },
   {
    "id": "blokara:coffre_cuivre_terni_cire",
    "key": "coffre_cuivre_terni_cire",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 3,
    "resistance": 3,
    "tool": "pioche",
@@ -22131,13 +22183,22 @@
     "side": "#a8806a",
     "bottom": "#94715d"
    },
-   "scrapesTo": "coffre_cuivre_terni"
+   "scrapesTo": "coffre_cuivre_terni",
+   "model": "chest",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
   },
   {
    "id": "blokara:coffre_cuivre_vert_de_gris",
    "key": "coffre_cuivre_vert_de_gris",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 3,
    "resistance": 3,
    "tool": "pioche",
@@ -22150,13 +22211,22 @@
     "bottom": "#62886b"
    },
    "agesTo": "coffre_cuivre_patine",
-   "scrapesTo": "coffre_cuivre_terni"
+   "scrapesTo": "coffre_cuivre_terni",
+   "model": "chest",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
   },
   {
    "id": "blokara:coffre_cuivre_vert_de_gris_cire",
    "key": "coffre_cuivre_vert_de_gris_cire",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 3,
    "resistance": 3,
    "tool": "pioche",
@@ -22168,13 +22238,22 @@
     "side": "#6f9a7a",
     "bottom": "#62886b"
    },
-   "scrapesTo": "coffre_cuivre_vert_de_gris"
+   "scrapesTo": "coffre_cuivre_vert_de_gris",
+   "model": "chest",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
   },
   {
    "id": "blokara:coffre_cuivre_patine",
    "key": "coffre_cuivre_patine",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 3,
    "resistance": 3,
    "tool": "pioche",
@@ -22186,13 +22265,22 @@
     "side": "#4fa58f",
     "bottom": "#46917e"
    },
-   "scrapesTo": "coffre_cuivre_vert_de_gris"
+   "scrapesTo": "coffre_cuivre_vert_de_gris",
+   "model": "chest",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
   },
   {
    "id": "blokara:coffre_cuivre_patine_cire",
    "key": "coffre_cuivre_patine_cire",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 3,
    "resistance": 3,
    "tool": "pioche",
@@ -22204,13 +22292,22 @@
     "side": "#4fa58f",
     "bottom": "#46917e"
    },
-   "scrapesTo": "coffre_cuivre_patine"
+   "scrapesTo": "coffre_cuivre_patine",
+   "model": "chest",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
+   }
   },
   {
    "id": "blokara:coffre_elise",
    "key": "coffre_elise",
    "pattern": "chest",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 22.5,
    "resistance": 600,
    "tool": "pioche",
@@ -22221,6 +22318,15 @@
     "top": "#1f3a3c",
     "side": "#18302f",
     "bottom": "#142826"
+   },
+   "model": "chest",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
    }
   },
   {
