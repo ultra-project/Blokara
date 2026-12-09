@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "LucineGoal"
-location: "L961"
+community: "ai-merveilles.js"
+location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/ai-merveillesjs
 ---
 
 # .stop()
 
 ## Connections
-- [[PaperGoal]] - `method` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

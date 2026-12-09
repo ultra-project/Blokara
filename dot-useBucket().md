@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "isLiquid"
+community: ".updateActions"
 location: "L1006"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isLiquid
+  - community/updateActions
 ---
 
 # .useBucket()
 
 ## Connections
-- [[dot-add()_2]] - `calls` [INFERRED]
+- [[dot-add()_3]] - `calls` [INFERRED]
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
 - [[dot-removeFrom()]] - `calls` [INFERRED]
 - [[dot-set()_5]] - `calls` [INFERRED]
@@ -21,4 +21,4 @@ tags:
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[raycastVoxels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isLiquid
+#graphify/code #graphify/EXTRACTED #community/updateActions

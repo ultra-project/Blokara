@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.test.js"
+community: "InventoryScreen.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/InventoryScreenjs
 ---
 
 # effectSeconds()
@@ -15,4 +15,4 @@ tags:
 - [[balise.js]] - `contains` [EXTRACTED]
 - [[pulseBeacon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

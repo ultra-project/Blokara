@@ -1,12 +1,12 @@
 ---
 source_file: "tests/player.test.js"
 type: "code"
-community: "species.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/three
 ---
 
 # player.test.js
@@ -20,7 +20,7 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
-- [[makePlayer()]] - `contains` [EXTRACTED]
+- [[makePlayer()_1]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[platform()]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[speed()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/three

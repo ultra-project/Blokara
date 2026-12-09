@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L249"
+community: "profondeurs.js"
+location: "L323"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/profondeursjs
 ---
 
 # .stop()
 
 ## Connections
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[SeekShadeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

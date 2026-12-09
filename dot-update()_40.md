@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "blockDecor.js"
-location: "L131"
+community: "ChestAnimations"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/ChestAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[dot-dispose()_10]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

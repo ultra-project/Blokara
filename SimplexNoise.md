@@ -12,9 +12,9 @@ tags:
 # SimplexNoise
 
 ## Connections
-- [[dot-constructor()_106]] - `calls` [EXTRACTED]
-- [[dot-constructor()_108]] - `calls` [EXTRACTED]
-- [[dot-constructor()_107]] - `method` [EXTRACTED]
+- [[dot-constructor()_93]] - `calls` [EXTRACTED]
+- [[dot-constructor()_95]] - `calls` [EXTRACTED]
+- [[dot-constructor()_94]] - `method` [EXTRACTED]
 - [[dot-fbm2D()]] - `method` [EXTRACTED]
 - [[dot-noise2D()]] - `method` [EXTRACTED]
 - [[dot-noise3D()]] - `method` [EXTRACTED]

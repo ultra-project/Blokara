@@ -1,22 +1,22 @@
 ---
 source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "trees.js"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/treesjs
 ---
 
 # placeTrees()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[growTree()]] - `calls` [EXTRACTED]
 - [[treeAt()]] - `calls` [EXTRACTED]
 - [[treePlacement.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

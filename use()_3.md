@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite.test.js"
 type: "code"
-community: "simulation.test.js"
+community: "behaviors.js"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationtestjs
+  - community/behaviorsjs
 ---
 
 # use()
@@ -16,4 +16,4 @@ tags:
 - [[useBlock()]] - `calls` [EXTRACTED]
 - [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationtestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

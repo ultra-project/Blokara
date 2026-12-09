@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "species.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/three
 ---
 
 # loot.js
@@ -15,7 +15,7 @@ tags:
 - [[BARTER]] - `contains` [EXTRACTED]
 - [[COUNSEL]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
-- [[LOOT]] - `contains` [EXTRACTED]
+- [[LOOT_1]] - `contains` [EXTRACTED]
 - [[VERDICT]] - `contains` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[woolItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/three

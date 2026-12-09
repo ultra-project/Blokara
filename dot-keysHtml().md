@@ -12,8 +12,8 @@ tags:
 # .keysHtml()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
-- [[escapeHtml()_1]] - `calls` [EXTRACTED]
+- [[escapeHtml()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Optionsjs

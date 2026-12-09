@@ -1,17 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "LucineGoal"
-location: "L917"
+community: "profondeurs.js"
+location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/profondeursjs
 ---
 
 # .canStart()
 
 ## Connections
-- [[PaperGoal]] - `method` [EXTRACTED]
+- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

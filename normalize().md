@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "categories.js"
+community: "icon"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/categoriesjs
+  - community/icon
 ---
 
 # normalize()
@@ -20,4 +20,4 @@ tags:
 - [[findItem()]] - `calls` [EXTRACTED]
 - [[runCommand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/categoriesjs
+#graphify/code #graphify/EXTRACTED #community/icon

@@ -1,19 +1,19 @@
 ---
 type: community
-members: 88
+members: 90
 ---
 
 # blockTextures.js
 
-**Members:** 88 nodes
+**Members:** 90 nodes
 
 ## Members
-- [[dot-constructor()_131]] - code - src/render/Clouds.js
-- [[dot-constructor()_132]] - code - src/render/Sky.js
-- [[dot-constructor()_133]] - code - src/world/blockTextures.js
+- [[dot-constructor()_127]] - code - src/render/Clouds.js
+- [[dot-constructor()_128]] - code - src/render/Sky.js
+- [[dot-constructor()_129]] - code - src/world/blockTextures.js
 - [[dot-each()_1]] - code - src/world/blockTextures.js
 - [[dot-get()_7]] - code - src/world/blockTextures.js
-- [[dot-set()_8]] - code - src/world/blockTextures.js
+- [[dot-set()_7]] - code - src/world/blockTextures.js
 - [[dot-shade()]] - code - src/world/blockTextures.js
 - [[dot-update()_38]] - code - src/render/Clouds.js
 - [[dot-update()_39]] - code - src/render/Sky.js
@@ -35,7 +35,10 @@ members: 88
 - [[Sky.js]] - code - src/render/Sky.js
 - [[TEXTURED_KEYS]] - code - src/world/blockTextures.js
 - [[TEX_DRAWS]] - code - src/world/blockTextures.js
+- [[TEX_FRONT]] - code - src/world/blockTextures.js
+- [[TEX_ROLE]] - code - src/world/blockTextures.js
 - [[TEX_ROLES]] - code - src/world/blockTextures.js
+- [[TEX_SET]] - code - src/world/blockTextures.js
 - [[TEX_SET_COUNT]] - code - src/world/blockTextures.js
 - [[TEX_TILE_COUNT]] - code - src/world/blockTextures.js
 - [[TEX_VARIANT]] - code - src/world/blockTextures.js
@@ -56,14 +59,13 @@ members: 88
 - [[createBlockTexAtlas()]] - code - src/render/TerrainMaterial.js
 - [[createSpriteAtlas()]] - code - src/render/TerrainMaterial.js
 - [[createTerrainMaterial()]] - code - src/render/TerrainMaterial.js
-- [[createWaterMaterial()]] - code - src/render/WaterMaterial.js
 - [[crystalline()]] - code - src/world/blockTextures.js
 - [[deadCoral()]] - code - src/world/blockTextures.js
 - [[facets()]] - code - src/world/blockTextures.js
 - [[fbm()]] - code - src/world/blockTextures.js
 - [[fineRock()]] - code - src/world/blockTextures.js
 - [[hashI()]] - code - src/world/blockTextures.js
-- [[hex()_3]] - code - src/world/blockTextures.js
+- [[hex()_2]] - code - src/world/blockTextures.js
 - [[hiveBody()]] - code - src/world/blockTextures.js
 - [[hiveBottom()]] - code - src/world/blockTextures.js
 - [[hiveTop()]] - code - src/world/blockTextures.js
@@ -85,7 +87,7 @@ members: 88
 - [[nuggets()]] - code - src/world/blockTextures.js
 - [[ramp()]] - code - src/world/blockTextures.js
 - [[reefStone()]] - code - src/world/blockTextures.js
-- [[rng()_5]] - code - src/world/blockTextures.js
+- [[rng()_6]] - code - src/world/blockTextures.js
 - [[seeds()]] - code - src/world/blockTextures.js
 - [[shaderLib.js]] - code - src/render/shaderLib.js
 - [[sponge()]] - code - src/world/blockTextures.js
@@ -105,20 +107,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_blocks.js]]
+- 19 edges to [[_COMMUNITY_blocks.js]]
 - 7 edges to [[_COMMUNITY_itemsicons.js]]
 - 6 edges to [[_COMMUNITY_main.js]]
-- 4 edges to [[_COMMUNITY_EntityManager.js]]
-- 4 edges to [[_COMMUNITY_mesher.js]]
+- 6 edges to [[_COMMUNITY_mesher.js]]
+- 4 edges to [[_COMMUNITY_three]]
 - 2 edges to [[_COMMUNITY_spritePixels]]
-- 2 edges to [[_COMMUNITY_WorkerPool]]
-- 2 edges to [[_COMMUNITY_water.test.js]]
+- 2 edges to [[_COMMUNITY_fire.js]]
 - 1 edge to [[_COMMUNITY_AvatarPreview.js]]
-- 1 edge to [[_COMMUNITY_buildChunkMesh]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 
 ## Top bridge nodes
-- [[TerrainMaterial.js]] - degree 23, connects to 6 communities
+- [[TerrainMaterial.js]] - degree 23, connects to 7 communities
 - [[blockTextures.js]] - degree 73, connects to 4 communities
 - [[WaterMaterial.js]] - degree 7, connects to 3 communities
-- [[createTerrainMaterial()]] - degree 6, connects to 3 communities
-- [[createWaterMaterial()]] - degree 4, connects to 3 communities
+- [[TEX_SET]] - degree 4, connects to 3 communities
+- [[createTerrainMaterial()]] - degree 6, connects to 2 communities

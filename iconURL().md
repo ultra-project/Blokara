@@ -1,23 +1,23 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "iconURL"
-location: "L1868"
+community: "icon"
+location: "L1920"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/iconURL
+  - community/icon
 ---
 
 # iconURL()
 
 ## Connections
 - [[dot-bookCell()]] - `calls` [EXTRACTED]
-- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-next()]] - `calls` [EXTRACTED]
 - [[dot-pickup()]] - `calls` [EXTRACTED]
-- [[dot-render()_5]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[dot-renderFooter()]] - `calls` [EXTRACTED]
 - [[AchievementsView.js]] - `imports` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[showTalismanFlash()]] - `calls` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/iconURL
+#graphify/code #graphify/EXTRACTED #community/icon

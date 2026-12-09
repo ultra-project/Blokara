@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-jellyKick()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
 - [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_2]] - `calls` [EXTRACTED]

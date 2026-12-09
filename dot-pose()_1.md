@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L584"
+community: "stationAnimations.js"
+location: "L800"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/stationAnimationsjs
 ---
 
 # .pose()
 
 ## Connections
-- [[dot-updateChest()]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[tintHeldItem()]] - `calls` [EXTRACTED]
+- [[dot-light()_2]] - `calls` [EXTRACTED]
+- [[dot-poseItems()]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[ease()]] - `calls` [EXTRACTED]
+- [[heatColor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

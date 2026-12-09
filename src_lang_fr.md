@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "crafting.js"
+community: "behaviors.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/behaviorsjs
 ---
 
 # src_lang_fr
@@ -48,4 +48,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/craftingjs
+#graphify/concept #graphify/EXTRACTED #community/behaviorsjs

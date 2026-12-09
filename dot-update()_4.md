@@ -1,20 +1,22 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "FLAG"
-location: "L82"
+community: "Throwables"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FLAG
+  - community/Throwables
 ---
 
 # .update()
 
 ## Connections
-- [[dot-frame()]] - `calls` [EXTRACTED]
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[dot-hitsMob()]] - `calls` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[dot-splash()_1]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
+- [[run()]] - `calls` [INFERRED]
+- [[solidAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FLAG
+#graphify/code #graphify/EXTRACTED #community/Throwables

@@ -13,6 +13,8 @@ tags:
 
 ## Connections
 - [[ambience.js]] - `imports` [EXTRACTED]
+- [[anvilClangSound()]] - `calls` [EXTRACTED]
+- [[anvilShatterSound()]] - `calls` [EXTRACTED]
 - [[arrowWhooshSound()]] - `calls` [EXTRACTED]
 - [[beaconActivateSound()]] - `calls` [EXTRACTED]
 - [[beaconDeactivateSound()]] - `calls` [EXTRACTED]
@@ -78,6 +80,8 @@ tags:
 - [[roarSound()]] - `calls` [EXTRACTED]
 - [[rumbleSound()]] - `calls` [EXTRACTED]
 - [[saddleSound()]] - `calls` [EXTRACTED]
+- [[sawCutSound()]] - `calls` [EXTRACTED]
+- [[sawSpinSound()]] - `calls` [EXTRACTED]
 - [[shellCloseSound()]] - `calls` [EXTRACTED]
 - [[shellOpenSound()]] - `calls` [EXTRACTED]
 - [[shellPopSound()]] - `calls` [EXTRACTED]

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "LucineGoal"
-location: "L78"
+community: "minimap.test.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/minimaptestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-applySize()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

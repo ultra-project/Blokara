@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".restore"
+community: "Player"
 location: "L363"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/Player
 ---
 
 # .ride()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-dismount()]] - `calls` [EXTRACTED]
 - [[dot-isAction()]] - `calls` [EXTRACTED]
-- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/Player

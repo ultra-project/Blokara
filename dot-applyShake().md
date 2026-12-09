@@ -12,8 +12,8 @@ tags:
 # .applyShake()
 
 ## Connections
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_13]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[rnd()_4]] - `calls` [EXTRACTED]
 

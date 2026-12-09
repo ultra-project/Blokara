@@ -1,24 +1,29 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "InventoryScreen"
-location: "L839"
+community: "rand"
+location: "L231"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/InventoryScreen
+  - graphify/INFERRED
+  - community/rand
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-render()_4]] - `calls` [EXTRACTED]
-- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
-- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
-- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
-- [[dot-updateLoader()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-around3D()]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[birdSong()]] - `indirect_call` [INFERRED]
+- [[bubblesSound()]] - `indirect_call` [INFERRED]
+- [[caveWhisper()]] - `indirect_call` [INFERRED]
+- [[cricketSound()]] - `indirect_call` [INFERRED]
+- [[dripSound()]] - `indirect_call` [INFERRED]
+- [[fireSound()]] - `indirect_call` [INFERRED]
+- [[lavaSound()]] - `indirect_call` [INFERRED]
+- [[rand()]] - `calls` [EXTRACTED]
+- [[rumbleSound()]] - `indirect_call` [INFERRED]
+- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[waterfallLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/INFERRED #community/rand

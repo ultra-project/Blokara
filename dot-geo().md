@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "mannequins.js"
+community: "mannequin.js"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/mannequinjs
 ---
 
 # .geo()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_3]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_2]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/mannequinjs

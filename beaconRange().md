@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.test.js"
+community: "InventoryScreen.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/InventoryScreenjs
 ---
 
 # beaconRange()
@@ -18,4 +18,4 @@ tags:
 - [[balise.test.js]] - `imports` [EXTRACTED]
 - [[inRange()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

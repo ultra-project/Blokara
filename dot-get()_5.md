@@ -1,24 +1,20 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "Player"
-location: "L22"
+community: "ChunkWriter"
+location: "L29"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Player
+  - graphify/EXTRACTED
+  - community/ChunkWriter
 ---
 
 # .get()
 
 ## Connections
-- [[dot-damage()_2]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-selectedStack()]] - `calls` [INFERRED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[selectedStack()]] - `calls` [INFERRED]
+- [[dot-foundation()]] - `calls` [EXTRACTED]
+- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Player
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

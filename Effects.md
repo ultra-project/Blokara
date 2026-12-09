@@ -1,25 +1,25 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "explosionFX.js"
+community: "BlockReader"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/BlockReader
 ---
 
 # Effects
 
 ## Connections
-- [[dot-clear()_8]] - `method` [EXTRACTED]
-- [[dot-constructor()_102]] - `calls` [EXTRACTED]
-- [[dot-constructor()_101]] - `method` [EXTRACTED]
+- [[dot-clear()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_75]] - `calls` [EXTRACTED]
+- [[dot-constructor()_74]] - `method` [EXTRACTED]
 - [[dot-explosion()_1]] - `method` [EXTRACTED]
 - [[dot-fuseSparks()]] - `method` [EXTRACTED]
 - [[dot-spawn()_2]] - `method` [EXTRACTED]
-- [[dot-update()_28]] - `method` [EXTRACTED]
+- [[dot-update()_17]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[effects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

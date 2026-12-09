@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "blocks.js"
-location: "L11"
+community: "portalOpening.js"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/portalOpeningjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Chunk]] - `method` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

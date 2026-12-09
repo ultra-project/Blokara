@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "species.js"
+community: "three"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/three
 ---
 
 # makeWorld()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/three

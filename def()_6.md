@@ -1,21 +1,20 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "fire.js"
-location: "L35"
+community: "fonctionnels.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/fonctionnelstestjs
 ---
 
 # def()
 
 ## Connections
-- [[consume()_3]] - `calls` [EXTRACTED]
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireTick()]] - `calls` [EXTRACTED]
-- [[isWater()_2]] - `calls` [EXTRACTED]
-- [[lavaTick()]] - `calls` [EXTRACTED]
+- [[cauldronUse()]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[isCampfire()]] - `calls` [EXTRACTED]
+- [[solidBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

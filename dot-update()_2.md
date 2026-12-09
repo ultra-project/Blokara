@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "particles.js"
-location: "L98"
+community: "WorkbenchAnimations"
+location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/WorkbenchAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-kill()]] - `calls` [EXTRACTED]
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

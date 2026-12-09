@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "audio.test.js"
+community: "rand"
 location: "L322"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/rand
 ---
 
 # hash01()
@@ -16,4 +16,4 @@ tags:
 - [[defaultVoice()]] - `calls` [EXTRACTED]
 - [[mobVoices.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/rand

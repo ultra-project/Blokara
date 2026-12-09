@@ -1,21 +1,23 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "AchievementToast"
-location: "L226"
+community: "stationAnimations.js"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementToast
+  - community/stationAnimationsjs
 ---
 
 # .play()
 
 ## Connections
-- [[dot-assemble()]] - `calls` [EXTRACTED]
-- [[dot-dissolve()]] - `calls` [EXTRACTED]
-- [[dot-draw()]] - `calls` [EXTRACTED]
-- [[dot-next()]] - `calls` [EXTRACTED]
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-closed()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-near()_3]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[animatedStation()]] - `calls` [EXTRACTED]
+- [[stationFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementToast
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

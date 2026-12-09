@@ -1,18 +1,22 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "explosionFX.js"
-location: "L70"
+community: "keybinds.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/keybindsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[shadedCube()]] - `calls` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-read()]] - `calls` [EXTRACTED]
+- [[dot-render()_7]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
+- [[createRoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "FletriGoal"
-location: "L406"
+community: ".think"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FletriGoal
+  - community/think
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-shoot()]] - `calls` [EXTRACTED]
-- [[dot-sideTarget()]] - `calls` [EXTRACTED]
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[dot-think()]] - `calls` [INFERRED]
+- [[GoalSelector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FletriGoal
+#graphify/code #graphify/EXTRACTED #community/think

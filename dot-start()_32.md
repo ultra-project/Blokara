@@ -2,7 +2,7 @@
 source_file: "src/entity/ai.js"
 type: "code"
 community: "FugitiveGoal"
-location: "L120"
+location: "L977"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .start()
 
 ## Connections
-- [[dot-pick()_4]] - `calls` [EXTRACTED]
-- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-pick()_5]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FugitiveGoal

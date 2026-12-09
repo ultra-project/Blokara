@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "blocks.js"
-location: "L1246"
+community: "stationModels.js"
+location: "L1298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/stationModelsjs
 ---
 
 # drawStationIcon()
@@ -16,8 +16,10 @@ tags:
 - [[drawDepthBoxes()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
+- [[stationEndsX()]] - `calls` [EXTRACTED]
+- [[stationOffset()]] - `calls` [EXTRACTED]
 - [[stationPixel()]] - `calls` [EXTRACTED]
 - [[stationRole()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/stationModelsjs

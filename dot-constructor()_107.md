@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "NetherGenerator"
-location: "L25"
+community: "attelage.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/attelagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[dot-close()_8]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/attelagejs

@@ -1,21 +1,21 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L329"
+community: "portalOpening.js"
+location: "L365"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/portalOpeningjs
 ---
 
 # .once()
 
 ## Connections
-- [[dot-stepCartography()]] - `calls` [EXTRACTED]
-- [[dot-stepFletching()]] - `calls` [EXTRACTED]
-- [[dot-stepLoom()]] - `calls` [EXTRACTED]
-- [[dot-stepSmithing()]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

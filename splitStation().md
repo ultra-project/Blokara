@@ -2,7 +2,7 @@
 source_file: "src/render/stationAnimations.js"
 type: "code"
 community: "stationAnimations.js"
-location: "L64"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,8 @@ tags:
 # splitStation()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[buffer()_1]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[postes.test.js]] - `imports` [EXTRACTED]

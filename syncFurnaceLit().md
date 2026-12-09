@@ -12,7 +12,7 @@ tags:
 # syncFurnaceLit()
 
 ## Connections
-- [[dot-tick()_48]] - `calls` [EXTRACTED]
+- [[dot-tick()_21]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "particles.js"
+community: "hexRgb"
 location: "L944"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/hexRgb
 ---
 
 # .arrowTrail()
@@ -17,4 +17,4 @@ tags:
 - [[hexRgb()]] - `calls` [EXTRACTED]
 - [[rnd()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/hexRgb

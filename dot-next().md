@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "AchievementToast"
+community: "AchievementsView.js"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementToast
+  - community/AchievementsViewjs
 ---
 
 # .next()
@@ -17,9 +17,9 @@ tags:
 - [[dot-confetti()]] - `calls` [EXTRACTED]
 - [[dot-dissolve()]] - `calls` [EXTRACTED]
 - [[dot-ensureDom()]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
-- [[escapeHtml()_2]] - `calls` [EXTRACTED]
+- [[escapeHtml()_1]] - `calls` [EXTRACTED]
 - [[iconURL()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementToast
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

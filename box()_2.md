@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "behaviors.js"
-location: "L72"
+community: "withState"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/withState
 ---
 
 # box()
 
 ## Connections
-- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

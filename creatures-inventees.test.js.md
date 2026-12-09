@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "species.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/three
 ---
 
 # creatures-inventees.test.js
@@ -18,7 +18,7 @@ tags:
 - [[EGG_COLORS]] - `imports` [EXTRACTED]
 - [[EntityManager]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
-- [[LOOT]] - `imports` [EXTRACTED]
+- [[LOOT_1]] - `imports` [EXTRACTED]
 - [[SEEDS]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[TICK]] - `imports` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_2]] - `contains` [EXTRACTED]
+- [[makeManager()]] - `contains` [EXTRACTED]
 - [[makeWorld()_4]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickHostileType()]] - `imports` [EXTRACTED]
@@ -38,8 +38,8 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()]] - `contains` [EXTRACTED]
-- [[seeded()_4]] - `contains` [EXTRACTED]
+- [[run()_2]] - `contains` [EXTRACTED]
+- [[seeded()_1]] - `contains` [EXTRACTED]
 - [[spawnEggs.js]] - `imports_from` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[specials.js]] - `imports_from` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/three

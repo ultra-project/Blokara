@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L30"
+community: "BlockReader"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

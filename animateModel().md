@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "species.js"
+community: "three"
 location: "L4837"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/three
 ---
 
 # animateModel()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-loop()]] - `calls` [EXTRACTED]
 - [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[shapes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/three

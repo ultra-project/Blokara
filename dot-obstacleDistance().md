@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "PlayerView"
+community: "isSolid"
 location: "L535"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/isSolid
 ---
 
 # .obstacleDistance()
@@ -16,4 +16,4 @@ tags:
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/isSolid

@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "NetherGenerator"
-location: "L109"
+community: "TerrainGenerator"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/TerrainGenerator
 ---
 
 # .getBiome3D()
 
 ## Connections
-- [[dot-getBiome()]] - `calls` [EXTRACTED]
-- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[dot-inCaveBiomeRange()]] - `calls` [EXTRACTED]
+- [[dot-sample()]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

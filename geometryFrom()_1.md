@@ -2,7 +2,7 @@
 source_file: "src/render/stationAnimations.js"
 type: "code"
 community: "stationAnimations.js"
-location: "L43"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,8 @@ tags:
 # geometryFrom()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

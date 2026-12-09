@@ -1,18 +1,18 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "species.js"
-location: "L43"
+community: "fire.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/firejs
 ---
 
 # seeded()
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_6]] - `calls` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/firejs

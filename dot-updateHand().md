@@ -23,7 +23,7 @@ tags:
 - [[ease()_1]] - `calls` [EXTRACTED]
 - [[holdTremble()]] - `calls` [EXTRACTED]
 - [[releaseFollow()]] - `calls` [EXTRACTED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[smooth()_5]] - `calls` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PlayerView

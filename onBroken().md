@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "withState"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/withState
 ---
 
 # onBroken()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[blockDrops()]] - `calls` [EXTRACTED]
 - [[blocks-behaviors.js]] - `indirect_call` [INFERRED]
-- [[def()_3]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[remember()]] - `calls` [EXTRACTED]
 - [[settleAround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

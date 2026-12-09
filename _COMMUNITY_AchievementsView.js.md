@@ -1,16 +1,28 @@
 ---
 type: community
-members: 19
+members: 31
 ---
 
 # AchievementsView.js
 
-**Members:** 19 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[ACHIEVEMENTS_2]] - code - src/gameplay/achievements.js
+- [[dot-assemble()]] - code - src/ui/AchievementsView.js
+- [[dot-burst()]] - code - src/ui/AchievementsView.js
+- [[dot-confetti()]] - code - src/ui/AchievementsView.js
+- [[dot-constructor()_102]] - code - src/ui/AchievementsView.js
+- [[dot-dissolve()]] - code - src/ui/AchievementsView.js
+- [[dot-draw()]] - code - src/ui/AchievementsView.js
+- [[dot-ensureDom()]] - code - src/ui/AchievementsView.js
+- [[dot-next()]] - code - src/ui/AchievementsView.js
+- [[dot-play()_3]] - code - src/ui/AchievementsView.js
+- [[dot-resize()_1]] - code - src/ui/AchievementsView.js
+- [[dot-show()_3]] - code - src/ui/AchievementsView.js
+- [[ACHIEVEMENTS_1]] - code - src/gameplay/achievements.js
 - [[ACH_BY_ID]] - code - src/gameplay/achievements.js
 - [[ACH_CATEGORIES]] - code - src/gameplay/achievements.js
+- [[AchievementToast]] - code - src/ui/AchievementsView.js
 - [[AchievementsView.js]] - code - src/ui/AchievementsView.js
 - [[HAVE_1]] - code - src/gameplay/achievements.js
 - [[PALETTES]] - code - src/ui/AchievementsView.js
@@ -19,14 +31,14 @@ members: 19
 - [[TROPHY]] - code - src/ui/AchievementsView.js
 - [[achievements.js]] - code - src/gameplay/achievements.js
 - [[achievementsHtml()]] - code - src/ui/AchievementsView.js
-- [[blockKey()]] - code - src/gameplay/achievements.js
 - [[bricks()]] - code - src/ui/AchievementsView.js
 - [[cardHtml()]] - code - src/ui/AchievementsView.js
 - [[dateFmt()]] - code - src/ui/AchievementsView.js
-- [[easeOut()_2]] - code - src/ui/AchievementsView.js
-- [[escapeHtml()_2]] - code - src/ui/AchievementsView.js
+- [[easeOut()]] - code - src/ui/AchievementsView.js
+- [[escapeHtml()_1]] - code - src/ui/AchievementsView.js
 - [[fmt()]] - code - src/ui/AchievementsView.js
-- [[isHostile()]] - code - src/gameplay/achievements.js
+- [[pick()_2]] - code - src/ui/AchievementsView.js
+- [[rand()_1]] - code - src/ui/AchievementsView.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,20 +48,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_AchievementToast]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_main.js]]
+- 5 edges to [[_COMMUNITY_main.js]]
+- 5 edges to [[_COMMUNITY_icon]]
 - 3 edges to [[_COMMUNITY_Achievements]]
-- 3 edges to [[_COMMUNITY_Menus.js]]
 - 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_iconURL]]
-- 2 edges to [[_COMMUNITY_species.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_Menus.js]]
 
 ## Top bridge nodes
-- [[AchievementsView.js]] - degree 24, connects to 6 communities
-- [[achievements.js]] - degree 15, connects to 4 communities
+- [[AchievementsView.js]] - degree 24, connects to 5 communities
+- [[achievements.js]] - degree 15, connects to 5 communities
 - [[achievementsHtml()]] - degree 7, connects to 3 communities
-- [[ACHIEVEMENTS_2]] - degree 4, connects to 2 communities
-- [[cardHtml()]] - degree 7, connects to 1 community
+- [[ACHIEVEMENTS_1]] - degree 4, connects to 2 communities
+- [[AchievementToast]] - degree 13, connects to 1 community

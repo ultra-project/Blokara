@@ -43,7 +43,7 @@ tags:
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[placeCaveFalls()]] - `contains` [EXTRACTED]
 - [[placeWaterfalls()]] - `contains` [EXTRACTED]
-- [[smooth()]] - `contains` [EXTRACTED]
+- [[smooth()_1]] - `contains` [EXTRACTED]
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 

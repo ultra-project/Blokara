@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
 - [[fbm()]] - `calls` [EXTRACTED]
-- [[hex()_3]] - `calls` [EXTRACTED]
+- [[hex()_2]] - `calls` [EXTRACTED]
 - [[nearest()_3]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 - [[seeds()]] - `calls` [EXTRACTED]

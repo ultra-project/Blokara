@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "mannequins.js"
+community: "mannequin.js"
 location: "L358"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/mannequinjs
 ---
 
 # .splinters()
@@ -16,6 +16,6 @@ tags:
 - [[dot-onHit()]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 - [[mix()_1]] - `calls` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/mannequinjs

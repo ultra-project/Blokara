@@ -1,17 +1,18 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "PlayerView.js"
-location: "L181"
+community: "BlockReader"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

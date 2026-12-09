@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "shellBoxes.js"
-location: "L1769"
+location: "L1821"
 tags:
   - graphify/code
   - graphify/EXTRACTED

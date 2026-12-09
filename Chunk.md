@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/Chunk.js"
 type: "code"
-community: "blocks.js"
+community: "blockIndex"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blockIndex
 ---
 
 # Chunk
 
 ## Connections
 - [[dot-applyMesh()]] - `method` [EXTRACTED]
-- [[dot-constructor()_71]] - `method` [EXTRACTED]
-- [[dot-dispose()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_115]] - `method` [EXTRACTED]
+- [[dot-dispose()_8]] - `method` [EXTRACTED]
 - [[dot-disposeMeshes()_1]] - `method` [EXTRACTED]
 - [[dot-getLocal()]] - `method` [EXTRACTED]
 - [[dot-needsMesh()]] - `method` [EXTRACTED]
@@ -30,18 +30,18 @@ tags:
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[flatWorld()]] - `calls` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
-- [[makeWorld()_7]] - `calls` [EXTRACTED]
 - [[makeWorld()_14]] - `calls` [EXTRACTED]
-- [[makeWorld()_10]] - `calls` [EXTRACTED]
-- [[makeWorld()_11]] - `calls` [EXTRACTED]
 - [[makeWorld()_15]] - `calls` [EXTRACTED]
 - [[makeWorld()_16]] - `calls` [EXTRACTED]
-- [[makeWorld()_12]] - `calls` [EXTRACTED]
 - [[makeWorld()_17]] - `calls` [EXTRACTED]
+- [[makeWorld()_18]] - `calls` [EXTRACTED]
+- [[makeWorld()_19]] - `calls` [EXTRACTED]
+- [[makeWorld()_20]] - `calls` [EXTRACTED]
+- [[makeWorld()_21]] - `calls` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

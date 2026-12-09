@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "blockTextures.js"
+community: "Vitals"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/Vitals
 ---
 
 # .constructor()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/Vitals

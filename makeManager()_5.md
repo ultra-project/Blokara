@@ -1,18 +1,22 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/creatures-lot6e.test.js"
 type: "code"
-community: "species.js"
-location: "L43"
+community: "getItem"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/getItem
 ---
 
 # makeManager()
 
 ## Connections
+- [[BlockEntities]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[clearSkulls()]] - `calls` [EXTRACTED]
+- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "beaconBeams.js"
+community: "particles.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/particlesjs
 ---
 
 # RING_EVERY
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[beaconBeams.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

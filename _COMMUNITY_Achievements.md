@@ -1,28 +1,30 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # Achievements
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[dot-active()_1]] - code - src/gameplay/achievements.js
-- [[dot-add()_1]] - code - src/gameplay/achievements.js
+- [[dot-add()]] - code - src/gameplay/achievements.js
 - [[dot-checkItem()]] - code - src/gameplay/achievements.js
-- [[dot-constructor()_42]] - code - src/gameplay/achievements.js
+- [[dot-constructor()_21]] - code - src/gameplay/achievements.js
 - [[dot-count()]] - code - src/gameplay/achievements.js
-- [[dot-has()_1]] - code - src/gameplay/achievements.js
+- [[dot-has()]] - code - src/gameplay/achievements.js
 - [[dot-onUnlock()]] - code - src/gameplay/achievements.js
 - [[dot-ratio()]] - code - src/gameplay/achievements.js
 - [[dot-save()]] - code - src/gameplay/achievements.js
-- [[dot-set()_2]] - code - src/gameplay/achievements.js
-- [[dot-tick()_29]] - code - src/gameplay/achievements.js
-- [[dot-total()_1]] - code - src/gameplay/achievements.js
+- [[dot-set()]] - code - src/gameplay/achievements.js
+- [[dot-tick()_20]] - code - src/gameplay/achievements.js
+- [[dot-total()]] - code - src/gameplay/achievements.js
 - [[dot-unlock()]] - code - src/gameplay/achievements.js
 - [[dot-value()]] - code - src/gameplay/achievements.js
 - [[Achievements]] - code - src/gameplay/achievements.js
+- [[blockKey()]] - code - src/gameplay/achievements.js
+- [[isHostile()]] - code - src/gameplay/achievements.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,8 +36,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_AchievementsView.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
 - [[Achievements]] - degree 17, connects to 3 communities
-- [[dot-constructor()_42]] - degree 6, connects to 1 community
+- [[blockKey()]] - degree 2, connects to 1 community
+- [[isHostile()]] - degree 2, connects to 1 community

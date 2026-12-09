@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "mannequins.js"
+community: "mannequin.js"
 location: "L411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/mannequinjs
 ---
 
 # .applyPose()
 
 ## Connections
 - [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/mannequinjs

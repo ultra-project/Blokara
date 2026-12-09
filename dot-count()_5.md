@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "EntityManager"
-location: "L136"
+community: "stationAnimations.js"
+location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/stationAnimationsjs
 ---
 
 # .count()
 
 ## Connections
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

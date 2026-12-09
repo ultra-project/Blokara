@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "audio.test.js"
-location: "L106"
+community: "simulation-hooks.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/simulation-hooksjs
 ---
 
 # .start()
 
 ## Connections
-- [[AudioEngine]] - `method` [EXTRACTED]
-- [[buildOutputChain()]] - `calls` [EXTRACTED]
-- [[initAudioAndParticles()]] - `calls` [INFERRED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[stateOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

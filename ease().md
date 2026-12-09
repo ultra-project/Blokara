@@ -2,7 +2,7 @@
 source_file: "src/render/stationAnimations.js"
 type: "code"
 community: "stationAnimations.js"
-location: "L183"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,12 @@ tags:
 # ease()
 
 ## Connections
-- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-pose()_1]] - `calls` [EXTRACTED]
 - [[dot-poseItems()]] - `calls` [EXTRACTED]
+- [[dot-poseWorkItem()]] - `calls` [EXTRACTED]
+- [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
 - [[dot-stepLoom()]] - `calls` [EXTRACTED]
+- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

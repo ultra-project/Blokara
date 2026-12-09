@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "behaviors.js"
+community: "portal.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/portaljs
 ---
 
 # isFillable()
@@ -16,4 +16,4 @@ tags:
 - [[isAnyPortal()]] - `calls` [EXTRACTED]
 - [[portal.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

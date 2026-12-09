@@ -1,22 +1,24 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L326"
+community: "TreeFalls"
+location: "L687"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/TreeFalls
 ---
 
 # .update()
 
 ## Connections
-- [[dot-move()_1]] - `calls` [EXTRACTED]
-- [[dot-sliding()]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
-- [[heatColor()_1]] - `calls` [EXTRACTED]
-- [[lerp()_2]] - `calls` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[dot-updateFall()]] - `calls` [EXTRACTED]
+- [[dot-updateFrags()]] - `calls` [EXTRACTED]
+- [[dot-updateShatter()]] - `calls` [EXTRACTED]
+- [[dot-updateShrink()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

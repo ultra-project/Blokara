@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "main.js"
+community: "posKey"
 location: "L423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/posKey
 ---
 
 # voltiteFrame()
 
 ## Connections
-- [[def()_1]] - `calls` [EXTRACTED]
-- [[frame()_2]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[posKey()]] - `calls` [EXTRACTED]
 - [[pressPlate()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/posKey

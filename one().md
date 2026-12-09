@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L768"
+community: "withState"
+location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/withState
 ---
 
 # one()
 
 ## Connections
-- [[canSurvive()]] - `calls` [EXTRACTED]
-- [[voltite-machines.js]] - `imports` [EXTRACTED]
-- [[voltite.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
+- [[placed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/withState

@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "survie.test.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/survietestjs
 ---
 
 # orbTexture()
 
 ## Connections
-- [[dot-constructor()_66]] - `calls` [EXTRACTED]
+- [[dot-constructor()_54]] - `calls` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,22 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: ".restore"
-location: "L1229"
+community: "fonctionnels.test.js"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/fonctionnelstestjs
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-respawn()]] - `calls` [EXTRACTED]
-- [[dot-restore()_5]] - `calls` [INFERRED]
-- [[dot-restore()]] - `calls` [INFERRED]
-- [[dot-restore()_3]] - `calls` [INFERRED]
-- [[dot-spawnAt()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

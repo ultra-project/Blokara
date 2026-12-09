@@ -12,6 +12,8 @@ tags:
 # bindSoundEvents()
 
 ## Connections
+- [[anvilClangSound()]] - `indirect_call` [INFERRED]
+- [[anvilShatterSound()]] - `indirect_call` [INFERRED]
 - [[arrowWhooshSound()]] - `indirect_call` [INFERRED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[beaconActivateSound()]] - `indirect_call` [INFERRED]
@@ -37,6 +39,7 @@ tags:
 - [[curseSound()]] - `indirect_call` [INFERRED]
 - [[dashSound()]] - `indirect_call` [INFERRED]
 - [[deathSound()]] - `indirect_call` [INFERRED]
+- [[disenchantSound()]] - `indirect_call` [INFERRED]
 - [[eatSound()]] - `indirect_call` [INFERRED]
 - [[elytraSound()]] - `indirect_call` [INFERRED]
 - [[emergeSound()]] - `indirect_call` [INFERRED]
@@ -52,6 +55,7 @@ tags:
 - [[glassSound()]] - `indirect_call` [INFERRED]
 - [[golemBuildSound()]] - `indirect_call` [INFERRED]
 - [[golemClankSound()]] - `indirect_call` [INFERRED]
+- [[grindSound()]] - `indirect_call` [INFERRED]
 - [[guetteurRoarSound()]] - `indirect_call` [INFERRED]
 - [[gurgleSound()]] - `indirect_call` [INFERRED]
 - [[harnessSound()]] - `indirect_call` [INFERRED]
@@ -85,6 +89,8 @@ tags:
 - [[rocketSound()]] - `indirect_call` [INFERRED]
 - [[ropeSound()]] - `indirect_call` [INFERRED]
 - [[saddleSound()]] - `indirect_call` [INFERRED]
+- [[sawCutSound()]] - `indirect_call` [INFERRED]
+- [[sawSpinSound()]] - `indirect_call` [INFERRED]
 - [[shellCloseSound()]] - `indirect_call` [INFERRED]
 - [[shellOpenSound()]] - `indirect_call` [INFERRED]
 - [[shellPopSound()]] - `indirect_call` [INFERRED]

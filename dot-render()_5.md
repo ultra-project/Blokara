@@ -1,22 +1,19 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "t"
-location: "L100"
+community: "Vehicle.js"
+location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Vehiclejs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-open()_7]] - `calls` [EXTRACTED]
-- [[dot-trade()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[iconURL()]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-update()_10]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
+- [[wrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

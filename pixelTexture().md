@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/warmObjects.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L191"
+community: "AvatarPreview.js"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/AvatarPreviewjs
 ---
 
 # pixelTexture()
 
 ## Connections
-- [[chestAnimations.js]] - `contains` [EXTRACTED]
-- [[textures()]] - `calls` [EXTRACTED]
+- [[sceneWarmObjects()]] - `calls` [EXTRACTED]
+- [[warmObjects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

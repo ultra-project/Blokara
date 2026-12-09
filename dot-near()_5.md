@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-canContinue()_28]] - `calls` [EXTRACTED]
-- [[dot-canStart()_33]] - `calls` [EXTRACTED]
+- [[dot-canStart()_32]] - `calls` [EXTRACTED]
 - [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FugitiveGoal

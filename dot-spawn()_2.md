@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "explosionFX.js"
+community: "BlockReader"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/BlockReader
 ---
 
 # .spawn()
 
 ## Connections
 - [[Effects]] - `method` [EXTRACTED]
-- [[texture()]] - `calls` [EXTRACTED]
+- [[texture()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "introWater.js"
-location: "L19"
+community: "fonctionnels.test.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/fonctionnelstestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[dot-start()_29]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

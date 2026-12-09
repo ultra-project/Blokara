@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "getItem"
-location: "L1084"
+community: ".updateActions"
+location: "L1078"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/updateActions
 ---
 
 # chestPartner()
@@ -19,4 +19,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushChest()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/updateActions

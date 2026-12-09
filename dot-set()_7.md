@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "Options.js"
-location: "L157"
+community: "blockTextures.js"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/blockTexturesjs
 ---
 
 # .set()
 
 ## Connections
-- [[Options]] - `method` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[W()]] - `calls` [EXTRACTED]
+- [[texTile()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

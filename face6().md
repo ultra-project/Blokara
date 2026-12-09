@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "behaviors.js"
+community: "withState"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/withState
 ---
 
 # face6()
 
 ## Connections
 - [[mobilier.js]] - `contains` [EXTRACTED]
-- [[sideOf()_1]] - `calls` [EXTRACTED]
+- [[sideOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

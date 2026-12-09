@@ -8,8 +8,8 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[dot-constructor()_68]] - code - src/ui/SurvivalHud.js
-- [[dot-update()_11]] - code - src/ui/SurvivalHud.js
+- [[dot-constructor()_47]] - code - src/ui/SurvivalHud.js
+- [[dot-update()_8]] - code - src/ui/SurvivalHud.js
 - [[EFFECT_INFO]] - code - src/gameplay/potions.js
 - [[SurvivalHud]] - code - src/ui/SurvivalHud.js
 - [[SurvivalHud.js]] - code - src/ui/SurvivalHud.js
@@ -23,9 +23,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_species.js]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[EFFECT_INFO]] - degree 4, connects to 3 communities

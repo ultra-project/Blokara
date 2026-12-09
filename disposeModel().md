@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "species.js"
+community: "three"
 location: "L4825"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/speciesjs
+  - community/three
 ---
 
 # disposeModel()
 
 ## Connections
-- [[dot-clear()_4]] - `calls` [EXTRACTED]
+- [[dot-clear()_1]] - `calls` [EXTRACTED]
 - [[dot-detach()_3]] - `calls` [EXTRACTED]
 - [[dot-detach()_4]] - `calls` [EXTRACTED]
 - [[dot-detach()]] - `calls` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[tickSkulls()]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/speciesjs
+#graphify/code #graphify/EXTRACTED #community/three

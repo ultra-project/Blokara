@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Mob.js"
-location: "L130"
+community: "getItem"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/getItem
 ---
 
 # .tick()
 
 ## Connections
-- [[StumpGoal]] - `method` [EXTRACTED]
-- [[isWatched()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/getItem

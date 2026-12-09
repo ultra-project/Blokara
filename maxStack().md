@@ -1,18 +1,18 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "maxStack"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/maxStack
 ---
 
 # maxStack()
 
 ## Connections
-- [[dot-add()_2]] - `calls` [EXTRACTED]
+- [[dot-add()_3]] - `calls` [EXTRACTED]
 - [[dot-addToArray()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-clickCreative()]] - `calls` [EXTRACTED]
@@ -30,8 +30,8 @@ tags:
 - [[canMergeStacks()]] - `calls` [EXTRACTED]
 - [[commands.js]] - `imports` [EXTRACTED]
 - [[fullness()]] - `calls` [EXTRACTED]
-- [[insertInto()]] - `calls` [EXTRACTED]
 - [[insertInto()_1]] - `calls` [EXTRACTED]
+- [[insertInto()]] - `calls` [EXTRACTED]
 - [[insertOne()]] - `calls` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
 - [[mergeStacks()]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[weightOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/maxStack

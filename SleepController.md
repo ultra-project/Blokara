@@ -12,12 +12,12 @@ tags:
 # SleepController
 
 ## Connections
-- [[dot-active()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_65]] - `method` [EXTRACTED]
+- [[dot-active()_5]] - `method` [EXTRACTED]
+- [[dot-constructor()_121]] - `method` [EXTRACTED]
 - [[dot-monsterNear()]] - `method` [EXTRACTED]
 - [[dot-say()]] - `method` [EXTRACTED]
-- [[dot-start()_22]] - `method` [EXTRACTED]
-- [[dot-update()_9]] - `method` [EXTRACTED]
+- [[dot-start()_35]] - `method` [EXTRACTED]
+- [[dot-update()_36]] - `method` [EXTRACTED]
 - [[dot-wake()]] - `method` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]
 - [[sleep.js]] - `contains` [EXTRACTED]

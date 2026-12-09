@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dome()]] - `calls` [EXTRACTED]
 - [[flowerSprites.js]] - `contains` [EXTRACTED]
-- [[hex()_2]] - `calls` [EXTRACTED]
+- [[hex()_1]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
 - [[mix()_3]] - `calls` [EXTRACTED]
 - [[petal()]] - `calls` [EXTRACTED]
-- [[sh()_1]] - `calls` [EXTRACTED]
+- [[sh()]] - `calls` [EXTRACTED]
 - [[soften()]] - `calls` [EXTRACTED]
 - [[spritePixels()]] - `calls` [EXTRACTED]
 - [[stalk()]] - `calls` [EXTRACTED]

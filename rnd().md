@@ -1,19 +1,22 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "water.test.js"
-location: "L15"
+community: "ElytraFX"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watertestjs
+  - community/ElytraFX
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[waterfalls.js]] - `contains` [EXTRACTED]
+- [[dot-onBoost()]] - `calls` [EXTRACTED]
+- [[dot-onClose()]] - `calls` [EXTRACTED]
+- [[dot-onCrash()]] - `calls` [EXTRACTED]
+- [[dot-onOpen()]] - `calls` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[elytraFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watertestjs
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

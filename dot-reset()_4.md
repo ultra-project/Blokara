@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "Stats"
-location: "L43"
+community: "Quality.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/Qualityjs
 ---
 
 # .reset()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-constructor()_125]] - `calls` [EXTRACTED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

@@ -20,6 +20,7 @@ tags:
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 - [[specials.js]] - `imports` [EXTRACTED]
+- [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]

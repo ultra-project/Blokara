@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "EntityManager"
+community: "Vehicle.js"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/Vehiclejs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_6]] - `calls` [INFERRED]
+- [[dot-clear()_3]] - `calls` [INFERRED]
 - [[Vehicle]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

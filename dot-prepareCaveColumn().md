@@ -12,7 +12,7 @@ tags:
 # .prepareCaveColumn()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TerrainGenerator

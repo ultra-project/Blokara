@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "getItem"
-location: "L1831"
+community: "behaviors.js"
+location: "L1883"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/behaviorsjs
 ---
 
 # iconMask()
@@ -18,4 +18,4 @@ tags:
 - [[icones.test.js]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

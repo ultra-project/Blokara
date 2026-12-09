@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.test.js"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisetestjs
+  - community/InventoryScreenjs
 ---
 
 # balise.js
@@ -39,7 +39,7 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[inRange()]] - `contains` [EXTRACTED]
-- [[keyOf()_1]] - `contains` [EXTRACTED]
+- [[keyOf()]] - `contains` [EXTRACTED]
 - [[letsBeamThrough()]] - `contains` [EXTRACTED]
 - [[litBeacons()]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[tracked]] - `contains` [EXTRACTED]
 - [[validChoice()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisetestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

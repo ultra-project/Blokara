@@ -1,18 +1,23 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "EntityManager.js"
-location: "L81"
+community: "WorkbenchAnimations"
+location: "L322"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/WorkbenchAnimations
 ---
 
 # .step()
 
 ## Connections
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-hit()]] - `calls` [EXTRACTED]
+- [[dot-pop()]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[hammerAngle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

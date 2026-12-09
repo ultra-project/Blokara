@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "audio.test.js"
+community: "rand"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/rand
 ---
 
 # vocal()
@@ -18,4 +18,4 @@ tags:
 - [[mobVoices.js]] - `contains` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/rand

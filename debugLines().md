@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blockName()]] - `calls` [EXTRACTED]
-- [[frame()_2]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[levelById()]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[qualityLevel()]] - `calls` [EXTRACTED]

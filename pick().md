@@ -1,21 +1,18 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "AchievementToast"
-location: "L88"
+community: "survie.test.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementToast
+  - community/survietestjs
 ---
 
 # pick()
 
 ## Connections
-- [[dot-assemble()]] - `calls` [EXTRACTED]
-- [[dot-burst()]] - `calls` [EXTRACTED]
-- [[dot-confetti()]] - `calls` [EXTRACTED]
-- [[dot-dissolve()]] - `calls` [EXTRACTED]
-- [[AchievementsView.js]] - `contains` [EXTRACTED]
+- [[fishing.js]] - `contains` [EXTRACTED]
+- [[rollCatch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementToast
+#graphify/code #graphify/EXTRACTED #community/survietestjs

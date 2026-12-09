@@ -12,7 +12,7 @@ tags:
 # consume()
 
 ## Connections
-- [[def()_6]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
 - [[fire.js]] - `contains` [EXTRACTED]
 - [[fireTick()]] - `calls` [EXTRACTED]
 - [[ignite()]] - `calls` [EXTRACTED]

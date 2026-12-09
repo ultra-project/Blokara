@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "nature.test.js"
+community: "simulation-hooks.js"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/simulation-hooksjs
 ---
 
 # hasRandomTick()
@@ -20,4 +20,4 @@ tags:
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[waterArea()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

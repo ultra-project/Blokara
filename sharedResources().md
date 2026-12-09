@@ -12,7 +12,7 @@ tags:
 # sharedResources()
 
 ## Connections
-- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
 - [[buildEnchantBook()]] - `calls` [EXTRACTED]
 - [[coverTexture()]] - `indirect_call` [INFERRED]
 - [[edgeTexture()]] - `indirect_call` [INFERRED]

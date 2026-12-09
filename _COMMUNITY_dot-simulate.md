@@ -8,7 +8,7 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-damage()_1]] - code - src/entity/Mob.js
+- [[dot-damage()]] - code - src/entity/Mob.js
 - [[dot-lifeCycle()]] - code - src/entity/Mob.js
 - [[dot-simulate()]] - code - src/entity/Mob.js
 - [[dot-simulateFly()]] - code - src/entity/Mob.js
@@ -31,7 +31,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_dot-hurt]]
 
 ## Top bridge nodes
-- [[dot-damage()_1]] - degree 5, connects to 2 communities
+- [[dot-damage()]] - degree 5, connects to 2 communities
 - [[sulfurAfterStep()]] - degree 3, connects to 2 communities
 - [[sulfurPhysics()]] - degree 3, connects to 2 communities
 - [[dot-simulate()]] - degree 9, connects to 1 community

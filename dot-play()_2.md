@@ -1,21 +1,22 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/audio/music.js"
 type: "code"
 community: "audio.test.js"
-location: "L163"
+location: "L349"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/audiotestjs
 ---
 
 # .play()
 
 ## Connections
-- [[dot-acquire()_1]] - `calls` [INFERRED]
-- [[dot-allow()]] - `calls` [INFERRED]
-- [[dot-bus()]] - `calls` [EXTRACTED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[dot-stop()_30]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[composePiece()]] - `calls` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

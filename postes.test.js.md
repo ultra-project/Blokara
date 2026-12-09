@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "blocks.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/behaviorsjs
 ---
 
 # postes.test.js
@@ -17,7 +17,8 @@ tags:
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[FORGE]] - `imports` [EXTRACTED]
 - [[KEYS]] - `contains` [EXTRACTED]
-- [[PAD]] - `imports` [EXTRACTED]
+- [[KEYS2]] - `contains` [EXTRACTED]
+- [[PAD_1]] - `imports` [EXTRACTED]
 - [[STATION_MODELS]] - `imports` [EXTRACTED]
 - [[STATION_VARIANT]] - `imports` [EXTRACTED]
 - [[StationAnimations]] - `imports` [EXTRACTED]
@@ -35,7 +36,7 @@ tags:
 - [[mesh()]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[num()_3]] - `contains` [EXTRACTED]
+- [[num()_2]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
@@ -49,4 +50,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

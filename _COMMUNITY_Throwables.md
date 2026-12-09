@@ -9,17 +9,17 @@ members: 13
 
 ## Members
 - [[dot-affectMob()]] - code - src/gameplay/throwables.js
-- [[dot-constructor()_49]] - code - src/gameplay/throwables.js
-- [[dot-dispose()_1]] - code - src/gameplay/throwables.js
+- [[dot-constructor()_29]] - code - src/gameplay/throwables.js
+- [[dot-dispose()_2]] - code - src/gameplay/throwables.js
 - [[dot-hitsMob()]] - code - src/gameplay/throwables.js
 - [[dot-launchRocket()]] - code - src/gameplay/throwables.js
 - [[dot-mesh()]] - code - src/gameplay/throwables.js
 - [[dot-removeMesh()]] - code - src/gameplay/throwables.js
 - [[dot-splash()_1]] - code - src/gameplay/throwables.js
 - [[dot-throwPotion()]] - code - src/gameplay/throwables.js
-- [[dot-update()_7]] - code - src/gameplay/throwables.js
+- [[dot-update()_4]] - code - src/gameplay/throwables.js
 - [[Throwables]] - code - src/gameplay/throwables.js
-- [[run()_2]] - code - tests/throwables.test.js
+- [[run()]] - code - tests/throwables.test.js
 - [[solidAt()]] - code - src/gameplay/throwables.js
 
 ## Live Query (requires Dataview plugin)
@@ -38,4 +38,4 @@ SORT file.name ASC
 - [[Throwables]] - degree 13, connects to 2 communities
 - [[dot-throwPotion()]] - degree 4, connects to 1 community
 - [[solidAt()]] - degree 2, connects to 1 community
-- [[run()_2]] - degree 2, connects to 1 community
+- [[run()]] - degree 2, connects to 1 community

@@ -22,12 +22,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Mob]]
-- 3 edges to [[_COMMUNITY_species.js]]
+- 2 edges to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_harness.js]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
 
 ## Top bridge nodes
-- [[dot-render()_3]] - degree 7, connects to 3 communities
+- [[dot-render()_3]] - degree 7, connects to 4 communities
 - [[dot-attach()]] - degree 5, connects to 3 communities
 - [[dot-modelKey()]] - degree 3, connects to 1 community
 - [[dot-renderFlames()]] - degree 2, connects to 1 community

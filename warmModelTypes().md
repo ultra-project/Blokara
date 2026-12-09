@@ -12,7 +12,7 @@ tags:
 # warmModelTypes()
 
 ## Connections
-- [[dot-prepare()_1]] - `calls` [EXTRACTED]
+- [[dot-prepare()]] - `calls` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[sceneWarmObjects()]] - `calls` [EXTRACTED]

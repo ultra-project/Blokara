@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "blocks.js"
+community: "withState"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/withState
 ---
 
 # withState()
@@ -80,9 +80,9 @@ tags:
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
+- [[num()_4]] - `calls` [EXTRACTED]
 - [[num()_1]] - `calls` [EXTRACTED]
 - [[num()_2]] - `calls` [EXTRACTED]
-- [[num()_3]] - `calls` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[objets.js]] - `imports` [EXTRACTED]
 - [[pagoda()]] - `calls` [EXTRACTED]
@@ -107,6 +107,8 @@ tags:
 - [[stairs()]] - `calls` [EXTRACTED]
 - [[stairs()_1]] - `calls` [EXTRACTED]
 - [[stateKeyOf()]] - `calls` [EXTRACTED]
+- [[stationAnimations.js]] - `imports` [EXTRACTED]
+- [[stationFrame()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[swapBase()]] - `calls` [EXTRACTED]
 - [[syncFurnaceLit()]] - `calls` [EXTRACTED]
@@ -128,4 +130,4 @@ tags:
 - [[water.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/withState

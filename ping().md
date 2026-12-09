@@ -12,6 +12,8 @@ tags:
 # ping()
 
 ## Connections
+- [[anvilClangSound()]] - `calls` [EXTRACTED]
+- [[anvilShatterSound()]] - `calls` [EXTRACTED]
 - [[beaconActivateSound()]] - `calls` [EXTRACTED]
 - [[beaconDeactivateSound()]] - `calls` [EXTRACTED]
 - [[beaconPowerSound()]] - `calls` [EXTRACTED]
@@ -20,6 +22,7 @@ tags:
 - [[chestSlamSound()]] - `calls` [EXTRACTED]
 - [[cloudBirthSound()]] - `calls` [EXTRACTED]
 - [[copperSound()]] - `calls` [EXTRACTED]
+- [[disenchantSound()]] - `calls` [EXTRACTED]
 - [[elytraSound()]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[forgeHitSound()]] - `calls` [EXTRACTED]

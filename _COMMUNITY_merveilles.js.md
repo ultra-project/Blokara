@@ -20,15 +20,15 @@ members: 33
 - [[SOUL_1]] - code - src/gameplay/merveilles.js
 - [[STATUE_CHANCE]] - code - src/gameplay/merveilles.js
 - [[SULFUR_CAP]] - code - src/gameplay/merveilles.js
-- [[consume()_1]] - code - src/gameplay/merveilles.js
-- [[creative()_1]] - code - src/gameplay/merveilles.js
+- [[consume()_2]] - code - src/gameplay/merveilles.js
+- [[creative()]] - code - src/gameplay/merveilles.js
 - [[dropAt()]] - code - src/gameplay/merveilles.js
 - [[findWitherFrame()]] - code - src/gameplay/merveilles.js
 - [[freezeGolem()]] - code - src/gameplay/merveilles.js
 - [[growCloud()]] - code - src/gameplay/merveilles.js
 - [[guardSpot()]] - code - src/entity/ai-merveilles.js
-- [[isWater()_1]] - code - src/gameplay/merveilles.js
-- [[keyOf()]] - code - src/gameplay/merveilles.js
+- [[isWater()]] - code - src/gameplay/merveilles.js
+- [[keyOf()_1]] - code - src/gameplay/merveilles.js
 - [[merveilles.js]] - code - src/gameplay/merveilles.js
 - [[pendingSkulls()]] - code - src/gameplay/merveilles.js
 - [[renderSkulls()]] - code - src/gameplay/merveilles.js
@@ -50,23 +50,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_crafting.js]]
-- 6 edges to [[_COMMUNITY_creatures-lot6d.test.js]]
+- 12 edges to [[_COMMUNITY_getItem]]
 - 6 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 5 edges to [[_COMMUNITY_events.js]]
-- 4 edges to [[_COMMUNITY_species.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_profondeurs.js]]
+- 4 edges to [[_COMMUNITY_events.js]]
+- 4 edges to [[_COMMUNITY_three]]
 - 4 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_withState]]
 - 1 edge to [[_COMMUNITY_nature.test.js]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
 - [[merveilles.js]] - degree 66, connects to 13 communities
 - [[tickMerveilles()]] - degree 6, connects to 2 communities
 - [[guardSpot()]] - degree 4, connects to 2 communities
-- [[keyOf()]] - degree 5, connects to 1 community
+- [[keyOf()_1]] - degree 5, connects to 1 community
 - [[tickSkulls()]] - degree 5, connects to 1 community

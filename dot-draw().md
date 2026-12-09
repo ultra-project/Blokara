@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "AchievementToast"
+community: "AchievementsView.js"
 location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementToast
+  - community/AchievementsViewjs
 ---
 
 # .draw()
 
 ## Connections
-- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
-- [[easeOut()_2]] - `calls` [EXTRACTED]
+- [[easeOut()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementToast
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

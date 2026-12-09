@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L47"
+community: "withState"
+location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/withState
 ---
 
 # NEIGHBORS
 
 ## Connections
-- [[blockAnimations.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/withState

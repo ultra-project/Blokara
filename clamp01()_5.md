@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-enchant()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnchantTables

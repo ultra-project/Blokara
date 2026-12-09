@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/mannequin.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "behaviors.js"
-location: "L39"
+community: "mannequin.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/mannequinjs
 ---
 
 # isMannequin()
 
 ## Connections
-- [[mannequin.js]] - `contains` [EXTRACTED]
+- [[dot-rigAt()]] - `calls` [EXTRACTED]
+- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/mannequinjs

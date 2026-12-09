@@ -12,11 +12,11 @@ tags:
 # BlockDecor
 
 ## Connections
-- [[dot-build()_7]] - `method` [EXTRACTED]
-- [[dot-constructor()_134]] - `method` [EXTRACTED]
-- [[dot-dispose()_10]] - `method` [EXTRACTED]
-- [[dot-lightAt()_5]] - `method` [EXTRACTED]
-- [[dot-update()_40]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_23]] - `method` [EXTRACTED]
+- [[dot-dispose()]] - `method` [EXTRACTED]
+- [[dot-lightAt()_1]] - `method` [EXTRACTED]
+- [[dot-update()]] - `method` [EXTRACTED]
 - [[blockDecor.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

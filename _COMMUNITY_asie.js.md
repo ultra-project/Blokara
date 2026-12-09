@@ -16,11 +16,11 @@ members: 33
 - [[TEMPLE_EXTENT]] - code - src/world/structures/asie.js
 - [[TEMPLE_REGION]] - code - src/world/structures/asie.js
 - [[TILES]] - code - src/world/structures/asie.js
+- [[VILLAGE_REGION]] - code - src/world/structures/village.js
 - [[asie.js]] - code - src/world/structures/asie.js
 - [[bambooClump()]] - code - src/world/structures/asie.js
 - [[door()]] - code - src/world/structures/village.js
 - [[farm()]] - code - src/world/structures/village.js
-- [[house()]] - code - src/world/structures/village.js
 - [[inward()]] - code - src/world/structures/asie.js
 - [[lamp()]] - code - src/world/structures/village.js
 - [[pagoda()]] - code - src/world/structures/asie.js
@@ -50,15 +50,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_blocks.js]]
-- 14 edges to [[_COMMUNITY_structuresindex.js]]
+- 16 edges to [[_COMMUNITY_mulberry32]]
+- 10 edges to [[_COMMUNITY_withState]]
 - 9 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 9 edges to [[_COMMUNITY_citadelle.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
+- 7 edges to [[_COMMUNITY_structuresindex.js]]
 - 2 edges to [[_COMMUNITY_pyramid.js]]
 
 ## Top bridge nodes
-- [[asie.js]] - degree 32, connects to 5 communities
-- [[village.js]] - degree 32, connects to 5 communities
-- [[house()]] - degree 5, connects to 3 communities
+- [[asie.js]] - degree 32, connects to 6 communities
+- [[village.js]] - degree 32, connects to 6 communities
 - [[planTemple()]] - degree 12, connects to 2 communities
 - [[planVillage()]] - degree 12, connects to 2 communities
+- [[farm()]] - degree 4, connects to 2 communities

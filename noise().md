@@ -13,6 +13,8 @@ tags:
 
 ## Connections
 - [[ambience.js]] - `imports` [EXTRACTED]
+- [[anvilClangSound()]] - `calls` [EXTRACTED]
+- [[anvilShatterSound()]] - `calls` [EXTRACTED]
 - [[arrowWhooshSound()]] - `calls` [EXTRACTED]
 - [[beaconActivateSound()]] - `calls` [EXTRACTED]
 - [[beaconPowerSound()]] - `calls` [EXTRACTED]
@@ -55,6 +57,7 @@ tags:
 - [[golemBuildSound()]] - `calls` [EXTRACTED]
 - [[golemClankSound()]] - `calls` [EXTRACTED]
 - [[grain()_1]] - `calls` [EXTRACTED]
+- [[grindSound()]] - `calls` [EXTRACTED]
 - [[guetteurRoarSound()]] - `calls` [EXTRACTED]
 - [[gurgleSound()]] - `calls` [EXTRACTED]
 - [[harnessSound()]] - `calls` [EXTRACTED]
@@ -89,6 +92,7 @@ tags:
 - [[ropeSound()]] - `calls` [EXTRACTED]
 - [[rumbleSound()]] - `calls` [EXTRACTED]
 - [[saddleSound()]] - `calls` [EXTRACTED]
+- [[sawCutSound()]] - `calls` [EXTRACTED]
 - [[shellCloseSound()]] - `calls` [EXTRACTED]
 - [[shellOpenSound()]] - `calls` [EXTRACTED]
 - [[shellPopSound()]] - `calls` [EXTRACTED]

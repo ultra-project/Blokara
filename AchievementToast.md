@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "AchievementToast"
+community: "AchievementsView.js"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementToast
+  - community/AchievementsViewjs
 ---
 
 # AchievementToast
@@ -15,15 +15,15 @@ tags:
 - [[dot-assemble()]] - `method` [EXTRACTED]
 - [[dot-burst()]] - `method` [EXTRACTED]
 - [[dot-confetti()]] - `method` [EXTRACTED]
-- [[dot-constructor()_47]] - `method` [EXTRACTED]
+- [[dot-constructor()_102]] - `method` [EXTRACTED]
 - [[dot-dissolve()]] - `method` [EXTRACTED]
 - [[dot-draw()]] - `method` [EXTRACTED]
 - [[dot-ensureDom()]] - `method` [EXTRACTED]
 - [[dot-next()]] - `method` [EXTRACTED]
-- [[dot-play()]] - `method` [EXTRACTED]
-- [[dot-resize()]] - `method` [EXTRACTED]
-- [[dot-show()]] - `method` [EXTRACTED]
+- [[dot-play()_3]] - `method` [EXTRACTED]
+- [[dot-resize()_1]] - `method` [EXTRACTED]
+- [[dot-show()_3]] - `method` [EXTRACTED]
 - [[AchievementsView.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementToast
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

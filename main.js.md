@@ -12,7 +12,7 @@ tags:
 # main.js
 
 ## Connections
-- [[ACHIEVEMENTS_2]] - `imports` [EXTRACTED]
+- [[ACHIEVEMENTS_1]] - `imports` [EXTRACTED]
 - [[AchievementToast]] - `imports` [EXTRACTED]
 - [[Achievements]] - `imports` [EXTRACTED]
 - [[AchievementsView.js]] - `imports_from` [EXTRACTED]
@@ -59,7 +59,7 @@ tags:
 - [[ItemPreview]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports_from` [EXTRACTED]
 - [[Keybinds]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
 - [[LOOT_TABLES_2]] - `contains` [EXTRACTED]
 - [[LeashRenderer]] - `imports` [EXTRACTED]
 - [[Mannequins]] - `imports` [EXTRACTED]
@@ -117,7 +117,7 @@ tags:
 - [[WorldStorage]] - `imports` [EXTRACTED]
 - [[WorldStorage.js]] - `imports_from` [EXTRACTED]
 - [[achToast]] - `contains` [EXTRACTED]
-- [[achievements_1]] - `contains` [EXTRACTED]
+- [[achievements_2]] - `contains` [EXTRACTED]
 - [[achievements.js]] - `imports_from` [EXTRACTED]
 - [[applyQuality()]] - `contains` [EXTRACTED]
 - [[applyRenderDistance()]] - `contains` [EXTRACTED]
@@ -175,7 +175,7 @@ tags:
 - [[findSpawn()]] - `contains` [EXTRACTED]
 - [[fixedDayCycle]] - `contains` [EXTRACTED]
 - [[formatDuration()]] - `imports` [EXTRACTED]
-- [[frame()_2]] - `contains` [EXTRACTED]
+- [[frame()_1]] - `contains` [EXTRACTED]
 - [[fx]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[getDimension()]] - `imports` [EXTRACTED]
@@ -288,7 +288,7 @@ tags:
 - [[warmUp()]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnims]] - `contains` [EXTRACTED]
-- [[world_3]] - `contains` [EXTRACTED]
+- [[world_4]] - `contains` [EXTRACTED]
 - [[worldMap_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainjs

@@ -34,13 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_species.js]]
-- 4 edges to [[_COMMUNITY_events.js]]
-- 4 edges to [[_COMMUNITY_Mob.js]]
+- 5 edges to [[_COMMUNITY_Mob.js]]
+- 4 edges to [[_COMMUNITY_three]]
+- 3 edges to [[_COMMUNITY_events.js]]
 - 1 edge to [[_COMMUNITY_Mob]]
 - 1 edge to [[_COMMUNITY_dot-render]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_attelage.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[harness.js]] - degree 24, connects to 5 communities
