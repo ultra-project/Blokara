@@ -9,6 +9,7 @@
 // Le système est indépendant du rendu : sans scène (tests), il calcule tout mais ne dessine rien.
 // Il écoute les événements 'potion:throw' et 'firework:launch' et publie 'potion:splash',
 // 'potion:cloud', 'firework:trail', 'firework:burst'.
+import { BOOST_SECONDS } from './elytres.js';
 import { BLOCK_DEFS } from '../world/blocks.js';
 import { getItem } from '../items/items.js';
 import { registerItemUse } from './itemUse.js';
@@ -238,6 +239,13 @@ function throwHeld({ player, item }) {
 
 /** Fusée : posée sur la face visée d'un bloc, elle décolle. */
 function launchHeld({ player, target }) {
+  // En plané avec des élytres : la fusée pousse le joueur vers où il regarde (src/gameplay/elytres.js).
+  if (player.gliding) {
+    player.boostTime = BOOST_SECONDS;
+    events.emit('elytres:boost', { x: player.position.x, y: player.position.y, z: player.position.z });
+    if (!player.creative) player.inventory.removeFrom(player.selected, 1);
+    return true;
+  }
   const t = target ?? player.target;
   if (!t?.pos) return false;
   const n = t.normal ?? { x: 0, y: 1, z: 0 };

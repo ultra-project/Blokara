@@ -1696,3 +1696,43 @@ export function mannequinSound(ctx, out, t, p = {}) {
   for (let i = 0; i < 7; i++) knock(t + 0.18 + i * rand(0.06, 0.12), rand(320, 620), 0.32 / (1 + i * 0.4));
   return 1.2;
 }
+
+// --- Élytres -----------------------------------------------------------------------------------------
+
+/**
+ * Élytres : 'open' (les étuis claquent et s'ouvrent, souffle), 'wind' (vent du vol plané, selon `speed`),
+ * 'boost' (la fusée part dans le dos), 'land' (on se pose en glissant), 'crash' (choc).
+ */
+export function elytraSound(ctx, out, t, p = {}) {
+  const k = p.kind ?? 'wind';
+  if (k === 'open') {
+    noise(ctx, t, 0.05).connect(filter(ctx, 'bandpass', 3200, 3)).connect(envAD(ctx, t, 0.001, 0.04, 0.4)).connect(out);
+    ping(ctx, out, t + 0.005, rand(1900, 2200), 0.06, 0.08, 'triangle');
+    noise(ctx, t + 0.03, 0.08).connect(filter(ctx, 'bandpass', 2600, 3)).connect(envAD(ctx, t + 0.03, 0.001, 0.05, 0.3)).connect(out);
+    noise(ctx, t + 0.05, 0.5, 'pink').connect(filter(ctx, 'bandpass', 700, 0.8)).connect(envASR(ctx, t + 0.05, 0.08, 0.15, 0.25, 0.3)).connect(out);
+    return 0.6;
+  }
+  if (k === 'wind') {
+    const s = Math.min(1, (p.speed ?? 10) / 35);
+    const f = filter(ctx, 'bandpass', 300 + s * 900, 0.6 + s);
+    noise(ctx, t, 0.7, 'pink').connect(f).connect(envASR(ctx, t, 0.2, 0.25, 0.25, 0.05 + 0.2 * s)).connect(out);
+    if (s > 0.5) noise(ctx, t, 0.6, 'white').connect(filter(ctx, 'highpass', 3500, 0.7)).connect(envASR(ctx, t, 0.2, 0.2, 0.2, (s - 0.5) * 0.12)).connect(out);
+    return 0.7;
+  }
+  if (k === 'boost') {
+    noise(ctx, t, 0.08).connect(filter(ctx, 'highpass', 1500, 0.7)).connect(envAD(ctx, t, 0.002, 0.07, 0.4)).connect(out);
+    noise(ctx, t + 0.02, 1.2, 'pink').connect(filter(ctx, 'bandpass', 1100, 0.9)).connect(envASR(ctx, t + 0.02, 0.05, 0.9, 0.3, 0.32)).connect(out);
+    sweepOsc(ctx, t, 'sawtooth', 180, 90, 1.2).connect(filter(ctx, 'lowpass', 600, 1)).connect(envASR(ctx, t, 0.05, 0.8, 0.35, 0.08)).connect(out);
+    return 1.3;
+  }
+  if (k === 'crash') {
+    noise(ctx, t, 0.25, 'brown').connect(filter(ctx, 'lowpass', 600, 1)).connect(envAD(ctx, t, 0.002, 0.22, 0.6)).connect(out);
+    sweepOsc(ctx, t, 'sine', 160, 60, 0.25).connect(envAD(ctx, t, 0.002, 0.22, 0.4)).connect(out);
+    return 0.4;
+  }
+  // Atterrissage : les étuis se referment (deux petits clics) et on glisse.
+  noise(ctx, t, 0.35, 'pink').connect(filter(ctx, 'lowpass', 900, 0.8)).connect(envAD(ctx, t, 0.01, 0.3, 0.25)).connect(out);
+  ping(ctx, out, t + 0.12, rand(1800, 2100), 0.05, 0.06, 'triangle');
+  ping(ctx, out, t + 0.16, rand(1600, 1900), 0.05, 0.05, 'triangle');
+  return 0.5;
+}

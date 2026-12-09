@@ -59,6 +59,7 @@ const MATERIALS = { bois: '#planches', pierre: 'pierre_taillee', fer: 'lingot_fe
 export function repairMaterial(id) {
   const it = getItem(id);
   if (!it || !maxDurability(id)) return null;
+  if (it.repair) return it.repair; // élytres : membrane d'engoulevent
   const tier = it.tool?.tier ?? id.split('_').pop();
   return MATERIALS[tier] ?? null;
 }

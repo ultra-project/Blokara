@@ -53,6 +53,7 @@ import { EnchantTables, bindEnchantTables } from './render/enchantTable.js';
 import { BeaconBeams, bindBeaconBeams } from './render/beaconBeams.js';
 import { ShellBoxes, bindShellBoxes } from './render/shellBoxes.js';
 import { Mannequins, bindMannequins } from './render/mannequins.js';
+import { ElytraFX, bindElytraFX } from './render/elytraFX.js';
 import { tickBeacons } from './gameplay/balise.js';
 import { updateGlint } from './render/enchantGlint.js';
 import { t, blockName } from './i18n.js';
@@ -332,6 +333,9 @@ bindChestAnimations(events, chestAnims);
 const poleFX = new PoleSlideFX({ scene, events, player, world: () => player.world ?? world, firstPerson: () => view.firstPerson });
 const workbenchAnims = new WorkbenchAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindWorkbenchAnimations(events, workbenchAnims);
+// Élytres : éclats du déploiement, sillages des ailes, poussée de fusée, atterrissage (render/elytraFX.js).
+const elytraFX = new ElytraFX({ particles: fx.particles, player: () => player });
+bindElytraFX(events, elytraFX);
 // Mannequins d'armurier : support de bois articulé, armure, poses, vacillement, casse (render/mannequins.js).
 const mannequins = new Mannequins({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities, particles: fx.particles, player: () => player });
 bindMannequins(events, mannequins);
@@ -881,6 +885,7 @@ function frame() {
   beaconBeams.update(dt);
   shellBoxes.update(dt);
   mannequins.update(dt, player.position);
+  elytraFX.update(dt);
   updateGlint(elapsed);
   chestAnims.update(dt);
   poleFX.update(dt);
@@ -1030,4 +1035,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { intro, enchantTables, beaconBeams, shellBoxes, mannequins, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { intro, enchantTables, beaconBeams, shellBoxes, mannequins, elytraFX, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
