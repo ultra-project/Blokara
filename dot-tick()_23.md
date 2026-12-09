@@ -1,20 +1,20 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "LucineGoal"
-location: "L105"
+community: "Achievements"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/Achievements
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-drop()_1]] - `calls` [EXTRACTED]
-- [[dot-findItem()]] - `calls` [EXTRACTED]
-- [[dot-wander()]] - `calls` [EXTRACTED]
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-save()]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/Achievements

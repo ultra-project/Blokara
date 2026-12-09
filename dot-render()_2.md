@@ -1,23 +1,20 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: ".render"
-location: "L958"
+community: "BookScreen"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/render
+  - community/BookScreen
 ---
 
 # .render()
 
 ## Connections
-- [[dot-attach()]] - `calls` [EXTRACTED]
-- [[dot-detach()]] - `calls` [EXTRACTED]
-- [[dot-modelKey()]] - `calls` [EXTRACTED]
-- [[dot-renderFlames()]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[animateModel()]] - `calls` [EXTRACTED]
-- [[syncGear()]] - `calls` [EXTRACTED]
+- [[dot-open()_2]] - `calls` [EXTRACTED]
+- [[dot-turn()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/render
+#graphify/code #graphify/EXTRACTED #community/BookScreen

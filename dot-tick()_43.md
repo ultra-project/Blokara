@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "PrimedDynamite.js"
-location: "L56"
+community: "LucineGoal"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrimedDynamitejs
+  - community/LucineGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-detonate()]] - `calls` [EXTRACTED]
-- [[dot-tick()_52]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[dot-roam()]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

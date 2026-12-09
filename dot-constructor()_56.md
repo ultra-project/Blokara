@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "portalOpening.js"
-location: "L177"
+community: "sampleFace"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/sampleFace
 ---
 
 # .constructor()
 
 ## Connections
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/sampleFace

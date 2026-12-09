@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "FlyGoal"
-location: "L606"
+community: "BannerCloth"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FlyGoal
+  - community/BannerCloth
 ---
 
 # .constructor()
 
 ## Connections
-- [[FlyGoal]] - `method` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FlyGoal
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

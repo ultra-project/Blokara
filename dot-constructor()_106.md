@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Blast.js"
-location: "L47"
+community: "Vehicle.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

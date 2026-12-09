@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "getItem"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/three
 ---
 
 # loot.js
@@ -39,4 +39,4 @@ tags:
 - [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
 - [[woolItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/three

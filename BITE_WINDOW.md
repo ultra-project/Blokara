@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "withState"
+community: "survie.test.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/survietestjs
 ---
 
 # BITE_WINDOW
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fishing.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/survietestjs

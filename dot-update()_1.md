@@ -1,24 +1,17 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L115"
+community: "potions.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/potionsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drop()]] - `calls` [EXTRACTED]
-- [[dot-puff()]] - `calls` [EXTRACTED]
-- [[ShellBoxes]] - `method` [EXTRACTED]
-- [[easeIn()]] - `calls` [EXTRACTED]
-- [[easeOutBack()]] - `calls` [EXTRACTED]
-- [[isBox()]] - `calls` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
-- [[withState()]] - `calls` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/potionsjs

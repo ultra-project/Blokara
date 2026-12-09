@@ -1,12 +1,12 @@
 ---
 source_file: "tests/portal.test.js"
 type: "code"
-community: "items.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # portal.test.js
@@ -27,4 +27,4 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[tryLight()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

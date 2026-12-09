@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "ItemPreview.js"
+community: "heldItem.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/heldItemjs
 ---
 
 # ItemPreview.js
@@ -32,4 +32,4 @@ tags:
 - [[warmModelTypes()]] - `imports` [EXTRACTED]
 - [[warmUp()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

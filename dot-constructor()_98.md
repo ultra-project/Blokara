@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "PrimedDynamite.js"
-location: "L20"
+community: "ai-merveilles.js"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrimedDynamitejs
+  - community/ai-merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

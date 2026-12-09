@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-advance()]] - `calls` [EXTRACTED]
 - [[Blast]] - `method` [EXTRACTED]
-- [[keyOf()]] - `calls` [EXTRACTED]
+- [[keyOf()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Blastjs

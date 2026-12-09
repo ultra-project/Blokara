@@ -1,22 +1,22 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L175"
+community: "WorldMap"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/WorldMap
 ---
 
 # .update()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
-- [[dot-fibers()]] - `calls` [EXTRACTED]
-- [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
-- [[rowsAt()]] - `calls` [EXTRACTED]
+- [[dot-drawBase()]] - `calls` [EXTRACTED]
+- [[dot-drawTarget()]] - `calls` [EXTRACTED]
+- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[screenToWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/WorldMap

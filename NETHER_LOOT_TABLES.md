@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "constants.js"
+community: "getItem"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/getItem
 ---
 
 # NETHER_LOOT_TABLES
@@ -17,4 +17,4 @@ tags:
 - [[netherindex.js]] - `contains` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

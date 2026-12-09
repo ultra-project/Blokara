@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "getItem"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/three
 ---
 
 # species.js
@@ -51,6 +51,7 @@ tags:
 - [[faune-marine.test.js]] - `imports_from` [EXTRACTED]
 - [[faune.js]] - `imports_from` [EXTRACTED]
 - [[faune.test.js]] - `imports_from` [EXTRACTED]
+- [[frissons.test.js]] - `imports_from` [EXTRACTED]
 - [[hybridOf()]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
@@ -65,4 +66,4 @@ tags:
 - [[wearsGold()]] - `contains` [EXTRACTED]
 - [[woolItem()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/three

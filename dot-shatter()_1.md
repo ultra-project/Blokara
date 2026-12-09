@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "PrimedDynamite.js"
+community: "EntityManager"
 location: "L1356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrimedDynamitejs
+  - community/EntityManager
 ---
 
 # .shatter()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[dot-primeDynamite()]] - `calls` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[chainFuse()]] - `calls` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

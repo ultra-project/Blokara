@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "EnchantTables"
-location: "L318"
+community: "commands.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/commandsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-close()_11]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/commandsjs

@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "explosionFX.js"
-location: "L100"
+community: "LucineGoal"
+location: "L784"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[GhastGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

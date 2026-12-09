@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "explosionFX.js"
-location: "L40"
+community: "NetherGenerator.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Effects]] - `method` [EXTRACTED]
-- [[ExplosionFX]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

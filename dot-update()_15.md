@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L425"
+community: "ElytraFX"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/ElytraFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[dot-light()_1]] - `calls` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

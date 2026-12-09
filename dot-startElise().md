@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-standY()]] - `calls` [EXTRACTED]
-- [[dot-start()_15]] - `calls` [EXTRACTED]
+- [[dot-start()_9]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 

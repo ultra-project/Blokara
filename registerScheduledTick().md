@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "withState"
+community: "voltite-machines.js"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/voltite-machinesjs
 ---
 
 # registerScheduledTick()
@@ -20,4 +20,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

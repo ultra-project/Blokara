@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "getItem"
+community: "three"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/three
 ---
 
 # SPECIES
@@ -27,6 +27,7 @@ tags:
 - [[entity.test.js]] - `imports` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports` [EXTRACTED]
 - [[faune.test.js]] - `imports` [EXTRACTED]
+- [[frissons.test.js]] - `imports` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
@@ -34,4 +35,4 @@ tags:
 - [[spawnEggs.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/three

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/motifs-ornements.test.js"
+source_file: "tests/hitbox.test.js"
 type: "code"
-community: "items.js"
+community: "BLOCK_DEFS"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # addEventListener()
 
 ## Connections
-- [[motifs-ornements.test.js]] - `contains` [EXTRACTED]
+- [[hitbox.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

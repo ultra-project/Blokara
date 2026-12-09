@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/nature.js"
 type: "code"
-community: "mannequin.test.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/three
 ---
 
 # nature.js
@@ -25,4 +25,4 @@ tags:
 - [[stateOf()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/three

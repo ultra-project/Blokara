@@ -1,21 +1,22 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "StationAnimations"
-location: "L1304"
+community: "Keybinds"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/Keybinds
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-clear()_6]] - `calls` [EXTRACTED]
-- [[dot-dispose()_8]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[dot-write()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/Keybinds

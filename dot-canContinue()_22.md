@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L26"
+community: "LucineGoal"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/LucineGoal
 ---
 
 # .canContinue()
 
 ## Connections
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

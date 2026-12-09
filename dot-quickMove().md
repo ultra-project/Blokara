@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "crafting.js"
+community: "InventoryScreen.js"
 location: "L1178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/InventoryScreenjs
 ---
 
 # .quickMove()
@@ -18,7 +18,7 @@ tags:
 - [[fitsSlot()]] - `calls` [EXTRACTED]
 - [[fuelValue()]] - `calls` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
-- [[same()]] - `calls` [EXTRACTED]
+- [[same()_1]] - `calls` [EXTRACTED]
 - [[smeltResult()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

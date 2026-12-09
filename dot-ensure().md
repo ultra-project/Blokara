@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "crafting.js"
+community: "fonctionnels.test.js"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/fonctionnelstestjs
 ---
 
 # .ensure()
 
 ## Connections
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
 - [[BlockEntities]] - `method` [EXTRACTED]
 - [[newBrewingStand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

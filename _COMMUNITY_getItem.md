@@ -1,132 +1,83 @@
 ---
 type: community
-members: 119
+members: 70
 ---
 
 # getItem
 
-**Members:** 119 nodes
+**Members:** 70 nodes
 
 ## Members
-- [[dot-constructor()_95]] - code - src/items/Inventory.js
-- [[dot-count()_5]] - code - src/items/Inventory.js
-- [[dot-restore()_5]] - code - src/items/Inventory.js
-- [[ALL_TYPES]] - code - src/entity/species.js
-- [[BARTER]] - code - src/entity/loot.js
-- [[BIOME_SPAWNS]] - code - src/entity/spawning.js
-- [[BLOCK]] - code - src/world/blocks.js
-- [[BRIGHT]] - code - tests/elise-defis.test.js
-- [[BRIGHT_1]] - code - tests/elise-entities.test.js
-- [[CLIMATE]] - code - src/entity/species.js
-- [[CLIMATE_TYPES]] - code - src/entity/species.js
-- [[COUNSEL]] - code - src/entity/loot.js
-- [[DARK_1]] - code - tests/elise-entities.test.js
-- [[DARK_2]] - code - tests/nether-entities.test.js
-- [[DRAGON_TYPES]] - code - src/entity/species.js
-- [[EGG_COLORS]] - code - src/items/spawnEggs.js
-- [[EGG_PREFIX]] - code - src/items/spawnEggs.js
-- [[ELISE_TYPES]] - code - src/entity/species.js
-- [[ESSENCES_1]] - code - tests/nature.test.js
-- [[FLOWERS_1]] - code - tests/nature.test.js
-- [[FOLLOW_RANGE]] - code - src/entity/species.js
-- [[GOLD_ARMOR]] - code - src/entity/species.js
-- [[GOLD_HELMET]] - code - tests/nether-entities.test.js
-- [[HOSTILE_TYPES]] - code - src/entity/species.js
-- [[HYBRIDS]] - code - src/entity/species.js
-- [[Inventory]] - code - src/items/Inventory.js
-- [[Inventory.js]] - code - src/items/Inventory.js
-- [[LAND]] - code - tests/faune.test.js
-- [[LEGAL]] - code - tests/elise-entities.test.js
-- [[LOOT_1]] - code - src/entity/loot.js
-- [[LOT6B]] - code - tests/creatures-lot6.test.js
-- [[LOT6C]] - code - tests/creatures-lot6c.test.js
-- [[LOT6D]] - code - tests/creatures-lot6d.test.js
-- [[LOT6E]] - code - tests/creatures-lot6e.test.js
-- [[LOVE_TICKS]] - code - src/entity/species.js
-- [[MAGMA_SIZES]] - code - src/entity/species.js
-- [[MODEL_TYPES]] - code - src/entity/models.js
-- [[NETHER_SPAWNS]] - code - src/entity/spawning.js
-- [[NETHER_TYPES]] - code - src/entity/species.js
-- [[NEUTRAL_TYPES]] - code - src/entity/species.js
-- [[NEW_BLOCKS]] - code - tests/nature.test.js
-- [[NEW_MOBS]] - code - tests/nature.test.js
-- [[PASSIVE_TYPES]] - code - src/entity/species.js
-- [[RECIPES]] - code - src/gameplay/crafting.js
-- [[SEA]] - code - tests/faune-marine.test.js
-- [[SHEEP_COLORS]] - code - src/entity/species.js
-- [[SHORE]] - code - tests/faune-marine.test.js
-- [[SLIME_SIZES]] - code - src/entity/species.js
-- [[SPECIES]] - code - src/entity/species.js
-- [[STRUCTURE_SPAWNS]] - code - src/entity/spawning.js
-- [[SURFACE_TYPES]] - code - src/entity/species.js
-- [[TICK]] - code - src/entity/Body.js
-- [[TYPES]] - code - tests/creatures-inventees.test.js
-- [[TYPES_1]] - code - tests/dragons.test.js
-- [[VARIANTS]] - code - src/entity/species.js
-- [[VERDICT]] - code - src/entity/loot.js
-- [[WATER_1]] - code - tests/faune.test.js
-- [[addEventListener()_6]] - code - tests/player.test.js
-- [[addEventListener()_7]] - code - tests/spawn-eggs.test.js
-- [[animateModel()]] - code - src/entity/models.js
-- [[archer()]] - code - tests/transport.test.js
-- [[buildModel()]] - code - src/entity/models.js
-- [[canSaddle()]] - code - src/entity/harness.js
-- [[clearShots()]] - code - src/gameplay/profondeurs.js
-- [[clearSkulls()]] - code - src/gameplay/merveilles.js
-- [[creatures-inventees.test.js]] - code - tests/creatures-inventees.test.js
-- [[creatures-lot6.test.js]] - code - tests/creatures-lot6.test.js
-- [[creatures-lot6c.test.js]] - code - tests/creatures-lot6c.test.js
-- [[creatures-lot6d.test.js]] - code - tests/creatures-lot6d.test.js
-- [[creatures-lot6e.test.js]] - code - tests/creatures-lot6e.test.js
-- [[disposeModel()]] - code - src/entity/models.js
-- [[dragons.test.js]] - code - tests/dragons.test.js
-- [[eggKey()]] - code - src/items/spawnEggs.js
-- [[elise-defis.test.js]] - code - tests/elise-defis.test.js
-- [[elise-entities.test.js]] - code - tests/elise-entities.test.js
-- [[faune-marine.test.js]] - code - tests/faune-marine.test.js
-- [[faune.test.js]] - code - tests/faune.test.js
+- [[dot-restore()]] - code - src/items/Inventory.js
+- [[dot-tick()_22]] - code - src/gameplay/BlockEntities.js
+- [[BUBBLE]] - code - src/gameplay/BlockEntities.js
+- [[BlockEntities.js]] - code - src/gameplay/BlockEntities.js
+- [[CONTAINER_KEYS]] - code - src/gameplay/BlockEntities.js
+- [[CONTAINER_SIZE]] - code - src/gameplay/BlockEntities.js
+- [[FURNACE_KINDS]] - code - src/gameplay/BlockEntities.js
+- [[MOTIFS]] - code - tests/motifs-ornements.test.js
+- [[NETHER_LOOT_TABLES]] - code - src/world/structures/nether/index.js
+- [[NEW]] - code - tests/objets.test.js
+- [[SHARED]] - code - src/gameplay/BlockEntities.js
+- [[SMELT_SECONDS]] - code - src/gameplay/crafting.js
+- [[TIER_LEVEL]] - code - src/gameplay/crafting.js
+- [[addEventListener()_1]] - code - tests/motifs-ornements.test.js
+- [[armorStats()]] - code - src/player/armor.js
+- [[blockDrops()]] - code - src/gameplay/crafting.js
+- [[breakTime()]] - code - src/gameplay/crafting.js
+- [[canHarvest()]] - code - src/gameplay/crafting.js
+- [[crafting.js]] - code - src/gameplay/crafting.js
+- [[fakeWorld()]] - code - tests/nether.test.js
+- [[findRecipe()]] - code - src/gameplay/crafting.js
+- [[fuelValue()]] - code - src/gameplay/crafting.js
+- [[g()]] - code - tests/objets.test.js
+- [[g3()]] - code - tests/gameplay.test.js
+- [[g3()_1]] - code - tests/nether.test.js
+- [[gameplay.test.js]] - code - tests/gameplay.test.js
+- [[gen]] - code - tests/nether.test.js
 - [[getItem()]] - code - src/items/items.js
-- [[hold()]] - code - tests/creatures-lot6e.test.js
-- [[listen()_1]] - code - tests/elise-defis.test.js
-- [[listen()_2]] - code - tests/elise-entities.test.js
-- [[listen()_3]] - code - tests/nether-entities.test.js
-- [[loot.js]] - code - src/entity/loot.js
-- [[makeManager()_1]] - code - tests/creatures-lot6.test.js
-- [[makeManager()_2]] - code - tests/creatures-lot6c.test.js
-- [[makeManager()_3]] - code - tests/creatures-lot6d.test.js
-- [[makeManager()_4]] - code - tests/creatures-lot6e.test.js
-- [[makeManager()_5]] - code - tests/elise-defis.test.js
-- [[makeManager()_6]] - code - tests/spawn-eggs.test.js
-- [[makePlayer()_2]] - code - tests/player.test.js
-- [[makeWorld()_15]] - code - tests/creatures-inventees.test.js
-- [[makeWorld()_16]] - code - tests/dragons.test.js
-- [[makeWorld()_17]] - code - tests/elise-defis.test.js
-- [[makeWorld()_18]] - code - tests/elise-entities.test.js
-- [[makeWorld()_19]] - code - tests/nether-entities.test.js
-- [[makeWorld()_20]] - code - tests/spawn-eggs.test.js
-- [[memoryWorld()_1]] - code - tests/nature.test.js
-- [[nature.test.js]] - code - tests/nature.test.js
-- [[nether-entities.test.js]] - code - tests/nether-entities.test.js
-- [[num()_4]] - code - tests/creatures-lot6e.test.js
-- [[pairKey()]] - code - src/entity/species.js
-- [[parts()]] - code - tests/creatures-lot6c.test.js
-- [[platform()]] - code - tests/player.test.js
-- [[player.test.js]] - code - tests/player.test.js
-- [[rollLoot()]] - code - src/entity/loot.js
-- [[seeded()_4]] - code - tests/creatures-inventees.test.js
-- [[seeded()_5]] - code - tests/dragons.test.js
-- [[seeded()_6]] - code - tests/elise-defis.test.js
-- [[seeded()_7]] - code - tests/elise-entities.test.js
-- [[seeded()_8]] - code - tests/nether-entities.test.js
-- [[shapes()]] - code - tests/creatures-lot6.test.js
-- [[spawn-eggs.test.js]] - code - tests/spawn-eggs.test.js
-- [[spawnEggItems()]] - code - src/items/spawnEggs.js
-- [[spawnEggs.js]] - code - src/items/spawnEggs.js
-- [[species.js]] - code - src/entity/species.js
-- [[speed()]] - code - tests/player.test.js
-- [[src_lang_en]] - concept
-- [[src_lang_fr]] - concept
-- [[three]] - concept - package.json
+- [[insertSlots()]] - code - src/gameplay/voltite-machines.js
+- [[loot]] - code - src/gameplay/crafting.js
+- [[matches()]] - code - src/gameplay/crafting.js
+- [[motifs-ornements.test.js]] - code - tests/motifs-ornements.test.js
+- [[nether.test.js]] - code - tests/nether.test.js
+- [[objets.test.js]] - code - tests/objets.test.js
+- [[set()]] - code - tests/gameplay.test.js
+- [[setMode()]] - code - tests/gameplay.test.js
+- [[shapedMatch()]] - code - src/gameplay/crafting.js
+- [[smeltResult()]] - code - src/gameplay/crafting.js
+- [[src_data_loot]] - concept
+- [[src_data_loot_blocs]] - concept
+- [[src_data_loot_construction]] - concept
+- [[src_data_loot_elise]] - concept
+- [[src_data_loot_equipement]] - concept
+- [[src_data_loot_nature]] - concept
+- [[src_data_loot_survie]] - concept
+- [[src_data_loot_voltite]] - concept
+- [[src_data_recipes]] - concept
+- [[src_data_recipes_agriculture]] - concept
+- [[src_data_recipes_asie]] - concept
+- [[src_data_recipes_blocs]] - concept
+- [[src_data_recipes_bois]] - concept
+- [[src_data_recipes_construction]] - concept
+- [[src_data_recipes_deco]] - concept
+- [[src_data_recipes_elise]] - concept
+- [[src_data_recipes_equipement]] - concept
+- [[src_data_recipes_fonctionnels]] - concept
+- [[src_data_recipes_inventes]] - concept
+- [[src_data_recipes_mobilier]] - concept
+- [[src_data_recipes_nature]] - concept
+- [[src_data_recipes_objets]] - concept
+- [[src_data_recipes_objets_lot5]] - concept
+- [[src_data_recipes_objets_lot6]] - concept
+- [[src_data_recipes_survie]] - concept
+- [[src_data_recipes_transport]] - concept
+- [[src_data_recipes_vegetation]] - concept
+- [[src_data_recipes_voltite]] - concept
+- [[syncFurnaceLit()]] - code - src/gameplay/BlockEntities.js
+- [[tickFurnace()]] - code - src/gameplay/BlockEntities.js
+- [[ticks()]] - code - tests/gameplay.test.js
+- [[trim()]] - code - src/gameplay/crafting.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -136,105 +87,63 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 104 edges to [[_COMMUNITY_items.js]]
-- 74 edges to [[_COMMUNITY_EntityManager.js]]
-- 60 edges to [[_COMMUNITY_blocks.js]]
-- 41 edges to [[_COMMUNITY_EntityManager]]
-- 40 edges to [[_COMMUNITY_Player.js]]
-- 31 edges to [[_COMMUNITY_crafting.js]]
-- 26 edges to [[_COMMUNITY_transport.test.js]]
-- 25 edges to [[_COMMUNITY_constants.js]]
-- 24 edges to [[_COMMUNITY_Mob.js]]
-- 24 edges to [[_COMMUNITY_blockReader.js]]
-- 18 edges to [[_COMMUNITY_withState]]
-- 17 edges to [[_COMMUNITY_models.js]]
-- 16 edges to [[_COMMUNITY_mannequin.test.js]]
-- 14 edges to [[_COMMUNITY_ItemPreview.js]]
-- 14 edges to [[_COMMUNITY_merveilles.js]]
-- 10 edges to [[_COMMUNITY_ItemEntity.js]]
-- 9 edges to [[_COMMUNITY_profondeurs.js]]
-- 9 edges to [[_COMMUNITY_illageois.js]]
-- 8 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 8 edges to [[_COMMUNITY_stations.js]]
-- 6 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 6 edges to [[_COMMUNITY_iconURL]]
-- 6 edges to [[_COMMUNITY_faune.js]]
-- 6 edges to [[_COMMUNITY_portalOpening.js]]
-- 6 edges to [[_COMMUNITY_audio.test.js]]
-- 6 edges to [[_COMMUNITY_structuresindex.js]]
-- 5 edges to [[_COMMUNITY_armorModel.js]]
+- 41 edges to [[_COMMUNITY_items.js]]
+- 41 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 26 edges to [[_COMMUNITY_three]]
+- 19 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 15 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 14 edges to [[_COMMUNITY_stations.js]]
+- 11 edges to [[_COMMUNITY_transport.test.js]]
+- 10 edges to [[_COMMUNITY_survie.test.js]]
+- 10 edges to [[_COMMUNITY_Player.js]]
+- 9 edges to [[_COMMUNITY_Player]]
+- 9 edges to [[_COMMUNITY_blocs.test.js]]
+- 8 edges to [[_COMMUNITY_voltite-machines.js]]
+- 7 edges to [[_COMMUNITY_src_lang_en]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_NetherGenerator.js]]
+- 6 edges to [[_COMMUNITY_potions.js]]
+- 6 edges to [[_COMMUNITY_InventoryScreen]]
+- 6 edges to [[_COMMUNITY_itemName]]
+- 5 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 5 edges to [[_COMMUNITY_abattage.js]]
+- 5 edges to [[_COMMUNITY_asie.test.js]]
 - 5 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 5 edges to [[_COMMUNITY_harness.js]]
-- 5 edges to [[_COMMUNITY_PlayerView.js]]
-- 5 edges to [[_COMMUNITY_PrimedDynamite.js]]
-- 5 edges to [[_COMMUNITY_blocs.test.js]]
-- 4 edges to [[_COMMUNITY_enchanting.js]]
-- 4 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 4 edges to [[_COMMUNITY_morts-vivants.js]]
-- 4 edges to [[_COMMUNITY_discFX.js]]
-- 4 edges to [[_COMMUNITY_InventoryScreen]]
-- 4 edges to [[_COMMUNITY_Vehicle.js]]
-- 4 edges to [[_COMMUNITY_heldItem.js]]
-- 4 edges to [[_COMMUNITY_findGround]]
-- 4 edges to [[_COMMUNITY_treeFall.js]]
-- 4 edges to [[_COMMUNITY_trees.js]]
-- 4 edges to [[_COMMUNITY_enchantTable.js]]
-- 4 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 3 edges to [[_COMMUNITY_dot-constructor]]
-- 3 edges to [[_COMMUNITY_dot-render]]
-- 3 edges to [[_COMMUNITY_mannequins.js]]
-- 3 edges to [[_COMMUNITY_voltite-machines.js]]
-- 3 edges to [[_COMMUNITY_elise-ville.test.js]]
-- 3 edges to [[_COMMUNITY_Achievements]]
-- 3 edges to [[_COMMUNITY_citadelle.js]]
-- 2 edges to [[_COMMUNITY_EliseGenerator]]
+- 5 edges to [[_COMMUNITY_heldItem.js]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
+- 5 edges to [[_COMMUNITY_obtention.test.js]]
+- 4 edges to [[_COMMUNITY_EntityManager]]
+- 4 edges to [[_COMMUNITY_simulation.test.js]]
+- 4 edges to [[_COMMUNITY_armorModel.js]]
+- 3 edges to [[_COMMUNITY_Vitals]]
+- 3 edges to [[_COMMUNITY_withState]]
+- 3 edges to [[_COMMUNITY_voltite.js]]
+- 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 3 edges to [[_COMMUNITY_commands.js]]
+- 3 edges to [[_COMMUNITY_constants.js]]
+- 2 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 2 edges to [[_COMMUNITY_ai-merveilles.js]]
+- 2 edges to [[_COMMUNITY_ItemEntity.js]]
 - 2 edges to [[_COMMUNITY_bardes.js]]
-- 2 edges to [[_COMMUNITY_dot-think]]
-- 2 edges to [[_COMMUNITY_PlayerView]]
-- 2 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_package.json]]
-- 2 edges to [[_COMMUNITY_blockAnimations.test.js]]
-- 2 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 2 edges to [[_COMMUNITY_explosionFX.js]]
-- 2 edges to [[_COMMUNITY_stationAnimations.js]]
-- 2 edges to [[_COMMUNITY_trident.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_Weather.js]]
-- 2 edges to [[_COMMUNITY_minimap.test.js]]
-- 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_dot-serialize]]
-- 1 edge to [[_COMMUNITY_spritePixels]]
-- 1 edge to [[_COMMUNITY_mix]]
+- 2 edges to [[_COMMUNITY_citadelle.js]]
 - 1 edge to [[_COMMUNITY_Throwables]]
-- 1 edge to [[_COMMUNITY_Atlas]]
+- 1 edge to [[_COMMUNITY_Mannequins]]
 - 1 edge to [[_COMMUNITY_dot-itemArc]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_Vitals]]
-- 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_simulation.js]]
-- 1 edge to [[_COMMUNITY_mobArmorModel.js]]
-- 1 edge to [[_COMMUNITY_DayCycle.js]]
-- 1 edge to [[_COMMUNITY_shellBoxes.js]]
-- 1 edge to [[_COMMUNITY_leashes.js]]
-- 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_PostFX]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
-- 1 edge to [[_COMMUNITY_voltite.js]]
-- 1 edge to [[_COMMUNITY_Blast.js]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 1 edge to [[_COMMUNITY_merveilles.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_mannequins.js]]
+- 1 edge to [[_COMMUNITY_particles.js]]
 - 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_EliseCity.js]]
-- 1 edge to [[_COMMUNITY_blockTextures.js]]
-- 1 edge to [[_COMMUNITY_commerce.js]]
-- 1 edge to [[_COMMUNITY_beaconBeams.js]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
-- 1 edge to [[_COMMUNITY_PoleSlideFX]]
+- 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
+- 1 edge to [[_COMMUNITY_trident.js]]
+- 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
-- [[BLOCK]] - degree 108, connects to 46 communities
-- [[three]] - degree 75, connects to 42 communities
-- [[getItem()]] - degree 116, connects to 33 communities
-- [[nature.test.js]] - degree 55, connects to 13 communities
-- [[elise-defis.test.js]] - degree 50, connects to 13 communities
+- [[getItem()]] - degree 116, connects to 35 communities
+- [[crafting.js]] - degree 98, connects to 23 communities
+- [[BlockEntities.js]] - degree 45, connects to 14 communities
+- [[nether.test.js]] - degree 34, connects to 12 communities
+- [[findRecipe()]] - degree 31, connects to 12 communities

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/portalOpening.test.js"
+source_file: "tests/weather.test.js"
 type: "code"
-community: "portalOpening.js"
-location: "L99"
+community: "Weather"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/Weather
 ---
 
 # run()
 
 ## Connections
-- [[portalOpening.test.js]] - `contains` [EXTRACTED]
+- [[dot-update()_20]] - `calls` [INFERRED]
+- [[weather.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/Weather

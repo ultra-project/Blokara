@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L91"
+community: "Throwables"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/Throwables
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/Throwables

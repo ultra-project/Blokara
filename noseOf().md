@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()_3]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[person()]] - `calls` [EXTRACTED]
 - [[skinOf()]] - `calls` [EXTRACTED]
 

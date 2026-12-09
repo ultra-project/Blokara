@@ -1,12 +1,12 @@
 ---
 source_file: "tests/coffres.test.js"
 type: "code"
-community: "items.js"
+community: "chestAnimations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/chestAnimationsjs
 ---
 
 # coffres.test.js
@@ -36,11 +36,11 @@ tags:
 - [[collisionBoxes()]] - `imports` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[doubleChest()]] - `imports` [EXTRACTED]
-- [[fakeWorld()_1]] - `contains` [EXTRACTED]
+- [[fakeWorld()_2]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[isRummaged()]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
-- [[meshOne()_2]] - `contains` [EXTRACTED]
+- [[meshOne()_3]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
 - [[neighborChanged()]] - `imports` [EXTRACTED]
@@ -55,4 +55,4 @@ tags:
 - [[splitChest()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

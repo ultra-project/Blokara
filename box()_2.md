@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "mannequin.test.js"
-location: "L72"
+community: "BLOCK_DEFS"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/BLOCK_DEFS
 ---
 
 # box()
 
 ## Connections
-- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

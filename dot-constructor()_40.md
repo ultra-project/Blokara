@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "ElytraFX"
-location: "L17"
+community: "heldItem.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/heldItemjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

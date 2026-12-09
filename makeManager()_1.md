@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "getItem"
+community: "three"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/three
 ---
 
 # makeManager()
@@ -17,4 +17,4 @@ tags:
 - [[creatures-lot6.test.js]] - `contains` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/three

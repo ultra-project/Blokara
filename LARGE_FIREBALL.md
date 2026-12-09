@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "blockReader.js"
+community: "three"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/three
 ---
 
 # LARGE_FIREBALL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Fireball.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/three

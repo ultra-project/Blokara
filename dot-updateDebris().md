@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/mannequins.js"
 type: "code"
-community: "mannequins.js"
+community: "Mannequins"
 location: "L500"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/Mannequins
 ---
 
 # .updateDebris()
 
 ## Connections
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-update()_45]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
-- [[mix()_4]] - `calls` [EXTRACTED]
+- [[mix()_7]] - `calls` [EXTRACTED]
 - [[rnd()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/Mannequins

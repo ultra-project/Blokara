@@ -12,7 +12,7 @@ tags:
 # heatColor()
 
 ## Connections
-- [[dot-update()_44]] - `calls` [EXTRACTED]
+- [[dot-update()_47]] - `calls` [EXTRACTED]
 - [[lerp()_2]] - `calls` [EXTRACTED]
 - [[poleSlideFX.js]] - `contains` [EXTRACTED]
 

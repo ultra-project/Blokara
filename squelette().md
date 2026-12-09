@@ -1,22 +1,22 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
+community: "retintAll"
 location: "L540"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/retintAll
 ---
 
 # squelette()
 
 ## Connections
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()_3]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]
 - [[squelette_givre()]] - `calls` [EXTRACTED]
 - [[squelette_marais()]] - `calls` [EXTRACTED]
 - [[squelette_sables()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/retintAll

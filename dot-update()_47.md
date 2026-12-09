@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L66"
+community: "PoleSlideFX"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/PoleSlideFX
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-move()_1]] - `calls` [EXTRACTED]
+- [[dot-sliding()]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[heatColor()_1]] - `calls` [EXTRACTED]
+- [[lerp()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

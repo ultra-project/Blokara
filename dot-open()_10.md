@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "Options.js"
-location: "L145"
+community: "world.test.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/worldtestjs
 ---
 
 # .open()
 
 ## Connections
-- [[dot-build()_10]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[dot-listWorlds()]] - `calls` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
+- [[deleteWorld()]] - `calls` [EXTRACTED]
+- [[req()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

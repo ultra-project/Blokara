@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "ParticlePool"
-location: "L216"
+community: "Minimap"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticlePool
+  - community/Minimap
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-applySize()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticlePool
+#graphify/code #graphify/EXTRACTED #community/Minimap

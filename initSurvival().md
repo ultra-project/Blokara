@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/survival.js"
 type: "code"
-community: "withState"
+community: "survie.test.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/survietestjs
 ---
 
 # initSurvival()
 
 ## Connections
 - [[dot-cancel()]] - `calls` [INFERRED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[Fishing]] - `calls` [EXTRACTED]
 - [[SleepController]] - `calls` [EXTRACTED]
 - [[XpOrbs]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[setSimulationContext()]] - `calls` [EXTRACTED]
 - [[survival.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/survietestjs

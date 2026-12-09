@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "buildChunkMesh"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/buildChunkMesh
 ---
 
 # mesh()
@@ -16,4 +16,4 @@ tags:
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[postes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

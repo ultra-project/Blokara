@@ -1,25 +1,21 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L225"
+community: "BannerCloth"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/BannerCloth
 ---
 
 # .build()
 
 ## Connections
-- [[dot-start()_25]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[geometryFrom()]] - `calls` [EXTRACTED]
-- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[haloMaterial()]] - `calls` [EXTRACTED]
-- [[meshOne()_1]] - `calls` [EXTRACTED]
-- [[splitWorkbench()]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
+- [[bannerSig()]] - `calls` [EXTRACTED]
+- [[clothRect()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

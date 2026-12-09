@@ -22,7 +22,7 @@ tags:
 - [[herboriste()]] - `calls` [EXTRACTED]
 - [[juge()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()_3]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[pourfendeur()]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]
 

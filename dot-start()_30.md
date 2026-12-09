@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "findGround"
-location: "L322"
+community: "discFX.js"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/discFXjs
 ---
 
 # .start()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-wave()]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/discFXjs

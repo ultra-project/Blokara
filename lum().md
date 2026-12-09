@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
+community: "retintAll"
 location: "L2591"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/retintAll
 ---
 
 # lum()
@@ -23,4 +23,4 @@ tags:
 - [[squelette_marais()]] - `calls` [EXTRACTED]
 - [[squelette_sables()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/retintAll

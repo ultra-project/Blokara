@@ -1,17 +1,17 @@
 ---
-source_file: "tests/water.test.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L15"
+community: "tridentModel.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/tridentModeljs
 ---
 
 # cache
 
 ## Connections
-- [[water.test.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

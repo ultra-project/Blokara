@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Goal"
-location: "L163"
+community: "survie.test.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,21 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/gameplay/commerce.js"
 type: "code"
-community: "enchantTable.js"
-location: "L53"
+community: "commerce.js"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/commercejs
 ---
 
 # seeded()
 
 ## Connections
-- [[coverTexture()]] - `calls` [EXTRACTED]
-- [[edgeTexture()]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[pageTexture()]] - `calls` [EXTRACTED]
-- [[sigilTexture()]] - `calls` [EXTRACTED]
+- [[commerce.js]] - `contains` [EXTRACTED]
+- [[offersFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/commercejs

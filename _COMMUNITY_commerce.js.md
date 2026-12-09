@@ -26,7 +26,7 @@ members: 26
 - [[offersFor()]] - code - src/gameplay/commerce.js
 - [[pickN()]] - code - src/gameplay/commerce.js
 - [[removeItems()]] - code - src/gameplay/commerce.js
-- [[seeded()_10]] - code - src/gameplay/commerce.js
+- [[seeded()_9]] - code - src/gameplay/commerce.js
 - [[sell()]] - code - src/gameplay/commerce.js
 - [[spawnTrader()]] - code - src/gameplay/commerce.js
 - [[tickCommerce()]] - code - src/gameplay/commerce.js
@@ -43,14 +43,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_bardes.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
+- 2 edges to [[_COMMUNITY_merveilles.js]]
 - 2 edges to [[_COMMUNITY_t]]
-- 2 edges to [[_COMMUNITY_constants.js]]
-- 1 edge to [[_COMMUNITY_cartes-exploration.test.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_bardes.js]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[commerce.js]] - degree 36, connects to 7 communities
+- [[commerce.js]] - degree 36, connects to 6 communities
 - [[JOB_TRADES]] - degree 2, connects to 1 community

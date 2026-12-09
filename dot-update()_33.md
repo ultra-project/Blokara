@@ -1,23 +1,20 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "Hud.js"
-location: "L114"
+community: "blockAnimations.test.js"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/blockAnimationstestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-setBar()]] - `calls` [EXTRACTED]
-- [[dot-showPlace()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
-- [[Hud]] - `method` [EXTRACTED]
-- [[clockText()]] - `calls` [EXTRACTED]
-- [[headingOf()_1]] - `calls` [EXTRACTED]
-- [[skyState()]] - `calls` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

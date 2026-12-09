@@ -1,18 +1,18 @@
 ---
 source_file: "tests/balise.test.js"
 type: "code"
-community: "Player.js"
+community: "BLOCK_DEFS"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/BLOCK_DEFS
 ---
 
 # buildPyramid()
 
 ## Connections
 - [[balise.test.js]] - `contains` [EXTRACTED]
-- [[num()]] - `calls` [EXTRACTED]
+- [[num()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

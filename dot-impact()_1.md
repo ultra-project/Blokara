@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "blockReader.js"
-location: "L88"
+community: "Weather"
+location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/Weather
 ---
 
 # .impact()
 
 ## Connections
-- [[dot-tick()_41]] - `calls` [EXTRACTED]
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-update()_22]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/Weather

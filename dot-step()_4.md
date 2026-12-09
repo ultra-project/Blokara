@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "PrimedDynamite.js"
-location: "L81"
+community: "survie.test.js"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrimedDynamitejs
+  - community/survietestjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
+- [[biteDelay()]] - `calls` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
+- [[isWaterNum()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

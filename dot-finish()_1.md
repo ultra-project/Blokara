@@ -1,24 +1,21 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "portalOpening.js"
-location: "L847"
+community: "chestAnimations.js"
+location: "L503"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/chestAnimationsjs
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-dispose()_4]] - `calls` [EXTRACTED]
-- [[dot-dread()]] - `calls` [EXTRACTED]
-- [[dot-placePlayer()]] - `calls` [EXTRACTED]
-- [[dot-update()_13]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
+- [[dot-clear()_3]] - `calls` [EXTRACTED]
+- [[dot-dispose()_6]] - `calls` [EXTRACTED]
+- [[dot-open()_4]] - `calls` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

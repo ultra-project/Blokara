@@ -1,17 +1,20 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "crafting.js"
-location: "L143"
+community: "getItem"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/getItem
 ---
 
 # .restore()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-restore()_7]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/getItem

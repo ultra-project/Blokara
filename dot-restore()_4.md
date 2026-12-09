@@ -1,18 +1,23 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Weather"
-location: "L413"
+community: "EntityManager"
+location: "L1895"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/EntityManager
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()_3]] - `calls` [INFERRED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-clear()_5]] - `calls` [EXTRACTED]
+- [[dot-spawnItem()]] - `calls` [EXTRACTED]
+- [[dot-spawnMob()]] - `calls` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[setAbsorbed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/EntityManager

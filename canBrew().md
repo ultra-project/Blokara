@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "Player.js"
+community: "potions.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/potionsjs
 ---
 
 # canBrew()
@@ -18,4 +18,4 @@ tags:
 - [[potions.js]] - `contains` [EXTRACTED]
 - [[tickBrewingStand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/potionsjs

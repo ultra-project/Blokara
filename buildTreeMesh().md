@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "buildChunkMesh"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/buildChunkMesh
 ---
 
 # buildTreeMesh()
@@ -17,4 +17,4 @@ tags:
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

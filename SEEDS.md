@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "findGround"
+community: "three"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/three
 ---
 
 # SEEDS
@@ -16,4 +16,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[specials.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/three

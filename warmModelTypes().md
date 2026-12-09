@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "ItemPreview.js"
-location: "L4778"
+community: "heldItem.js"
+location: "L4827"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/heldItemjs
 ---
 
 # warmModelTypes()
@@ -18,4 +18,4 @@ tags:
 - [[sceneWarmObjects()]] - `calls` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

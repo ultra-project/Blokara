@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "StationAnimations"
-location: "L1104"
+community: "workbenchAnimations.js"
+location: "L342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/workbenchAnimationsjs
 ---
 
 # .pose()
 
 ## Connections
 - [[dot-light()_4]] - `calls` [EXTRACTED]
-- [[dot-poseItems()]] - `calls` [EXTRACTED]
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
-- [[heatColor()]] - `calls` [EXTRACTED]
+- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

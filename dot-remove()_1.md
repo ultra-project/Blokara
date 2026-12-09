@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "withState"
-location: "L132"
+community: "fonctionnels.test.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/fonctionnelstestjs
 ---
 
 # .remove()
 
 ## Connections
-- [[dot-clear()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_18]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
+- [[dot-ensure()]] - `calls` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/nether-behaviors.js"
 type: "code"
-community: "mannequin.test.js"
+community: "nether-behaviors.js"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/nether-behaviorsjs
 ---
 
 # useIgniter()
@@ -16,4 +16,4 @@ tags:
 - [[nether-behaviors.js]] - `contains` [EXTRACTED]
 - [[wearIgniter()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/nether-behaviorsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/bannerPatterns.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "stations.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/stationsjs
 ---
 
 # MAX_LAYERS
@@ -15,4 +15,4 @@ tags:
 - [[bannerPatterns.js]] - `contains` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

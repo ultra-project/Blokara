@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "enchanting.js"
+community: "stations.js"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantingjs
+  - community/stationsjs
 ---
 
 # compatible()
@@ -16,4 +16,4 @@ tags:
 - [[enchanting.js]] - `contains` [EXTRACTED]
 - [[rollEnchants()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantingjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

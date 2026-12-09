@@ -1,0 +1,17 @@
+---
+source_file: "tests/throwables.test.js"
+type: "code"
+community: "items.js"
+location: "L17"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/itemsjs
+---
+
+# world
+
+## Connections
+- [[throwables.test.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/itemsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "items.js"
+community: "BLOCK_DEFS"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # neighborChanged()
@@ -16,10 +16,10 @@ tags:
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[fakeWorld()_3]] - `calls` [EXTRACTED]
-- [[fakeWorld()_4]] - `calls` [EXTRACTED]
+- [[fakeWorld()_1]] - `calls` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[portal.test.js]] - `imports` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 - [[simulation.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

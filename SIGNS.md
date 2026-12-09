@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "mannequin.test.js"
+community: "mobilier.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/mobilierjs
 ---
 
 # SIGNS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mobilier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

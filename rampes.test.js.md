@@ -1,12 +1,12 @@
 ---
 source_file: "tests/rampes.test.js"
 type: "code"
-community: "items.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # rampes.test.js
@@ -23,8 +23,8 @@ tags:
 - [[events.js]] - `dynamic_import` [EXTRACTED]
 - [[gameplayindex.js]] - `dynamic_import` [EXTRACTED]
 - [[items.js]] - `dynamic_import` [EXTRACTED]
-- [[makePlayer()_1]] - `contains` [EXTRACTED]
-- [[makeWorld()_6]] - `contains` [EXTRACTED]
+- [[makePlayer()_2]] - `contains` [EXTRACTED]
+- [[makeWorld()_20]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `dynamic_import` [EXTRACTED]
 - [[rampes.js]] - `dynamic_import` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[setBlock()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

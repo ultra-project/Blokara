@@ -1,19 +1,27 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L20"
+community: "explosionFX.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/explosionFXjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-puff()]] - `calls` [EXTRACTED]
-- [[dot-update()_1]] - `calls` [EXTRACTED]
-- [[shellBoxes.js]] - `contains` [EXTRACTED]
+- [[dot-add()_5]] - `calls` [EXTRACTED]
+- [[dot-beep()_1]] - `calls` [EXTRACTED]
+- [[dot-core()]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[cubeDir()]] - `calls` [EXTRACTED]
+- [[dustRing()]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[fireball()]] - `calls` [EXTRACTED]
+- [[mushroom()]] - `calls` [EXTRACTED]
+- [[rubble()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

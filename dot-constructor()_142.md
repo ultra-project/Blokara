@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L6"
+community: "ExplosionFX"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/ExplosionFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "mannequin.test.js"
-location: "L30"
+community: "fonctionnels.test.js"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/fonctionnelstestjs
 ---
 
 # face6()
 
 ## Connections
-- [[mobilier.js]] - `contains` [EXTRACTED]
-- [[sideOf()]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

@@ -1,24 +1,25 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # AchievementsView.js
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[dot-assemble()]] - code - src/ui/AchievementsView.js
 - [[dot-burst()_3]] - code - src/ui/AchievementsView.js
 - [[dot-confetti()_1]] - code - src/ui/AchievementsView.js
-- [[dot-constructor()_128]] - code - src/ui/AchievementsView.js
+- [[dot-constructor()_137]] - code - src/ui/AchievementsView.js
 - [[dot-dissolve()]] - code - src/ui/AchievementsView.js
 - [[dot-draw()_1]] - code - src/ui/AchievementsView.js
 - [[dot-ensureDom()]] - code - src/ui/AchievementsView.js
 - [[dot-next()]] - code - src/ui/AchievementsView.js
-- [[dot-play()_1]] - code - src/ui/AchievementsView.js
+- [[dot-play()_4]] - code - src/ui/AchievementsView.js
 - [[dot-resize()_2]] - code - src/ui/AchievementsView.js
-- [[dot-show()_2]] - code - src/ui/AchievementsView.js
+- [[dot-show()_3]] - code - src/ui/AchievementsView.js
+- [[ACH_BY_ID]] - code - src/gameplay/achievements.js
 - [[AchievementToast]] - code - src/ui/AchievementsView.js
 - [[AchievementsView.js]] - code - src/ui/AchievementsView.js
 - [[PALETTES]] - code - src/ui/AchievementsView.js
@@ -29,11 +30,11 @@ members: 26
 - [[bricks()]] - code - src/ui/AchievementsView.js
 - [[cardHtml()]] - code - src/ui/AchievementsView.js
 - [[dateFmt()]] - code - src/ui/AchievementsView.js
-- [[easeOut()_1]] - code - src/ui/AchievementsView.js
-- [[escapeHtml()_2]] - code - src/ui/AchievementsView.js
+- [[easeOut()_2]] - code - src/ui/AchievementsView.js
+- [[escapeHtml()_3]] - code - src/ui/AchievementsView.js
 - [[fmt()]] - code - src/ui/AchievementsView.js
 - [[pick()_3]] - code - src/ui/AchievementsView.js
-- [[rand()_1]] - code - src/ui/AchievementsView.js
+- [[rand()_2]] - code - src/ui/AchievementsView.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,8 +44,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Achievements]]
-- 3 edges to [[_COMMUNITY_iconURL]]
+- 4 edges to [[_COMMUNITY_three]]
+- 3 edges to [[_COMMUNITY_bannerPatterns.js]]
 - 3 edges to [[_COMMUNITY_Menus.js]]
 - 3 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 2 edges to [[_COMMUNITY_main.js]]

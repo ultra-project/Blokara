@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/bowModel.js"
 type: "code"
-community: "PlayerView.js"
+community: "weaponAnim.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/weaponAnimjs
 ---
 
 # buildBow()
@@ -20,7 +20,7 @@ tags:
 - [[lookQuat()]] - `contains` [EXTRACTED]
 - [[mat()]] - `calls` [EXTRACTED]
 - [[placeStrand()]] - `contains` [EXTRACTED]
-- [[update()]] - `contains` [EXTRACTED]
+- [[update()_1]] - `contains` [EXTRACTED]
 - [[weaponAnim.test.js]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "items.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # behaviors.js
@@ -56,7 +56,7 @@ tags:
 - [[nature.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[neighborChanged()]] - `contains` [EXTRACTED]
-- [[neighbors_1]] - `contains` [EXTRACTED]
+- [[neighbors]] - `contains` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[nether.test.js]] - `imports_from` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
@@ -102,4 +102,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

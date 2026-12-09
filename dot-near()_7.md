@@ -1,18 +1,25 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "ChestAnimations"
-location: "L256"
+community: "StationAnimations"
+location: "L364"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/StationAnimations
 ---
 
 # .near()
 
 ## Connections
-- [[dot-open()_11]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-brewBubble()]] - `calls` [EXTRACTED]
+- [[dot-campfireFx()]] - `calls` [EXTRACTED]
+- [[dot-cauldronFx()]] - `calls` [EXTRACTED]
+- [[dot-emptied()]] - `calls` [EXTRACTED]
+- [[dot-lecternFx()]] - `calls` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
+- [[dot-toss()]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

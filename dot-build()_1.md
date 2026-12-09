@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/blockDecor.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "blockDecor.js"
 location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/blockDecorjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[BlockDecor]] - `method` [EXTRACTED]
 - [[frontOf()]] - `calls` [EXTRACTED]
 - [[iconCanvas()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[signCanvas()]] - `calls` [EXTRACTED]
 - [[texture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

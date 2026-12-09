@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "items.js"
+community: "BLOCK_DEFS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # ref_node_test
@@ -48,6 +48,7 @@ tags:
 - [[faune.test.js]] - `imports_from` [EXTRACTED]
 - [[fire.test.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
+- [[frissons.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
 - [[hitbox.test.js]] - `imports_from` [EXTRACTED]
 - [[icones.test.js]] - `imports_from` [EXTRACTED]
@@ -90,4 +91,4 @@ tags:
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/itemsjs
+#graphify/concept #graphify/EXTRACTED #community/BLOCK_DEFS

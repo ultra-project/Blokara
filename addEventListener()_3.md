@@ -1,17 +1,17 @@
 ---
-source_file: "tests/hitbox.test.js"
+source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "items.js"
-location: "L5"
+community: "trident.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/tridentjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[hitbox.test.js]] - `contains` [EXTRACTED]
+- [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/tridentjs

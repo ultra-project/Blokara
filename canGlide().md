@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/elytres.js"
 type: "code"
-community: "Player.js"
+community: "stations.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/stationsjs
 ---
 
 # canGlide()
@@ -17,4 +17,4 @@ tags:
 - [[elytres.js]] - `contains` [EXTRACTED]
 - [[wearsElytra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

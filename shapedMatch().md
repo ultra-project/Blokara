@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "stations.js"
+community: "getItem"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/getItem
 ---
 
 # shapedMatch()
@@ -16,4 +16,4 @@ tags:
 - [[findRecipe()]] - `calls` [EXTRACTED]
 - [[matches()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

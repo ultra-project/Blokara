@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "blockReader.js"
-location: "L44"
+community: "LucineGoal"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/LucineGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-impact()_1]] - `calls` [EXTRACTED]
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-drop()_1]] - `calls` [EXTRACTED]
+- [[dot-findItem()]] - `calls` [EXTRACTED]
+- [[dot-wander()]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

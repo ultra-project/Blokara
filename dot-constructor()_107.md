@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "fonctionnels.test.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/fonctionnelstestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

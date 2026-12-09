@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "mannequin.test.js"
+community: "mobilier.js"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/mobilierjs
 ---
 
 # boxes()
 
 ## Connections
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[mobilier.js]] - `indirect_call` [INFERRED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

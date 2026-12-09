@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Blast.js"
+community: "EntityManager"
 location: "L996"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/EntityManager
 ---
 
 # .issueWarrant()
 
 ## Connections
 - [[dot-interact()]] - `calls` [EXTRACTED]
-- [[dot-ready()_1]] - `calls` [INFERRED]
+- [[dot-ready()]] - `calls` [INFERRED]
 - [[dot-trySpawn()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

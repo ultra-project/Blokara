@@ -13,7 +13,7 @@ members: 19
 - [[PAINTERS]] - code - src/entity/mobArmorModel.js
 - [[WOLF_PIECES]] - code - src/entity/mobArmorModel.js
 - [[buildPieces()]] - code - src/entity/mobArmorModel.js
-- [[clamp()]] - code - src/entity/mobArmorModel.js
+- [[clamp()_1]] - code - src/entity/mobArmorModel.js
 - [[crackedScale()]] - code - src/entity/mobArmorModel.js
 - [[disposeArmor()]] - code - src/entity/mobArmorModel.js
 - [[disposePieces()]] - code - src/entity/mobArmorModel.js
@@ -36,10 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_harness.js]]
+- 3 edges to [[_COMMUNITY_transport.test.js]]
 - 2 edges to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_dot-render]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_Mob]]
+- 1 edge to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L279"
+community: "workbenchAnimations.js"
+location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/workbenchAnimationsjs
 ---
 
 # _axis
 
 ## Connections
-- [[stationAnimations.js]] - `contains` [EXTRACTED]
+- [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

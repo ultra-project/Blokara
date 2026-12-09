@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "offline.js"
-location: "L132"
+community: "rand"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/rand
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-update()_31]] - `calls` [EXTRACTED]
-- [[ambience.js]] - `contains` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-thunder()]] - `calls` [EXTRACTED]
+- [[dot-update()_30]] - `calls` [EXTRACTED]
+- [[weatherSounds.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/rand

@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/leashes.js"
 type: "code"
-community: "leashes.js"
+community: "transport.test.js"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/leashesjs
+  - community/transporttestjs
 ---
 
 # .put()
 
 ## Connections
-- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
 - [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/leashesjs
+#graphify/code #graphify/EXTRACTED #community/transporttestjs

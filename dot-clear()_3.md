@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "withState"
-location: "L143"
+community: "chestAnimations.js"
+location: "L626"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/chestAnimationsjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

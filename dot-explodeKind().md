@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "PrimedDynamite.js"
+community: "EntityManager"
 location: "L1394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrimedDynamitejs
+  - community/EntityManager
 ---
 
 # .explodeKind()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[dot-primeDynamite()]] - `calls` [EXTRACTED]
 - [[Blast]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

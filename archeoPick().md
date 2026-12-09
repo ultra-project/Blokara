@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "blocks.js"
+community: "items.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/itemsjs
 ---
 
 # archeoPick()
@@ -15,4 +15,4 @@ tags:
 - [[brush()]] - `calls` [EXTRACTED]
 - [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

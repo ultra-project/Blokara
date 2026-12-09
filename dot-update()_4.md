@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "WeaponFX"
-location: "L165"
+community: "explosionFX.js"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/explosionFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-light()]] - `calls` [EXTRACTED]
-- [[WeaponFX]] - `method` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

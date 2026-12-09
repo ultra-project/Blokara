@@ -1,18 +1,24 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Player"
-location: "L286"
+community: "InventoryScreen"
+location: "L845"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/InventoryScreen
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_7]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-build()_8]] - `calls` [EXTRACTED]
+- [[dot-render()_9]] - `calls` [EXTRACTED]
+- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
+- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
+- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
+- [[dot-updateLoader()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

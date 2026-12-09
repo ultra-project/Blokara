@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "EnchantTables"
-location: "L703"
+community: "ParticleSystem"
+location: "L2129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/ParticleSystem
 ---
 
 # .dispose()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

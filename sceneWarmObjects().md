@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/warmObjects.js"
 type: "code"
-community: "ItemPreview.js"
+community: "heldItem.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/heldItemjs
 ---
 
 # sceneWarmObjects()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[buildModel()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[pixelTexture()_1]] - `calls` [EXTRACTED]
+- [[pixelTexture()]] - `calls` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 - [[warmModelTypes()]] - `calls` [EXTRACTED]
 - [[warmObjects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

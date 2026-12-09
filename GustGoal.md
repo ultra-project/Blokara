@@ -12,8 +12,8 @@ tags:
 # GustGoal
 
 ## Connections
-- [[dot-constructor()_15]] - `method` [EXTRACTED]
-- [[dot-tick()_14]] - `method` [EXTRACTED]
+- [[dot-constructor()_11]] - `method` [EXTRACTED]
+- [[dot-tick()_11]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-profondeurs.js]] - `contains` [EXTRACTED]

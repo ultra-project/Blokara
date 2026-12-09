@@ -1,22 +1,25 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "explosionFX.js"
-location: "L328"
+community: "Weather"
+location: "L643"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/Weather
 ---
 
 # .update()
 
 ## Connections
-- [[dot-move()]] - `calls` [EXTRACTED]
-- [[dot-update()_21]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[fireColor()]] - `calls` [EXTRACTED]
-- [[lerp()]] - `calls` [EXTRACTED]
-- [[voxelScale()]] - `calls` [EXTRACTED]
+- [[dot-applyAtmosphere()]] - `calls` [EXTRACTED]
+- [[dot-heightAt()]] - `calls` [EXTRACTED]
+- [[dot-impact()_1]] - `calls` [EXTRACTED]
+- [[dot-measureOpen()]] - `calls` [EXTRACTED]
+- [[dot-precipAt()]] - `calls` [EXTRACTED]
+- [[dot-splash()_2]] - `calls` [EXTRACTED]
+- [[dot-updateHeights()]] - `calls` [EXTRACTED]
+- [[dot-updatePrecip()]] - `calls` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/Weather

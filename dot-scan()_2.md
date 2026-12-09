@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "mannequins.js"
-location: "L220"
+community: "audio.test.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/audiotestjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[dot-dispose()_9]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_24]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
-- [[isMannequin()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_44]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[furnaceInfo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

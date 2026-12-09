@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "withState"
+community: "blocs.test.js"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocstestjs
 ---
 
 # randomTick()
@@ -28,4 +28,4 @@ tags:
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 - [[waterArea()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

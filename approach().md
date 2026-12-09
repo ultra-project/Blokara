@@ -12,7 +12,7 @@ tags:
 # approach()
 
 ## Connections
-- [[dot-update()_25]] - `calls` [EXTRACTED]
-- [[weather.js]] - `contains` [EXTRACTED]
+- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[weather.js_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Weather

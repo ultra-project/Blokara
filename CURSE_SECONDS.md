@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/illageois.js"
 type: "code"
-community: "illageois.js"
+community: "BLOCK"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/illageoisjs
+  - community/BLOCK
 ---
 
 # CURSE_SECONDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[illageois.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/illageoisjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

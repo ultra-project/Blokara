@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "main.js"
-location: "L15"
+community: "survie.test.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/survietestjs
 ---
 
 # .add()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[pointsToNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

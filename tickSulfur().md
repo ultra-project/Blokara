@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "findGround"
+community: "merveilles.js"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/merveillesjs
 ---
 
 # tickSulfur()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[canStandAt()]] - `calls` [EXTRACTED]
 - [[findGround()]] - `calls` [EXTRACTED]
-- [[keyOf()_1]] - `calls` [EXTRACTED]
+- [[keyOf()]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `contains` [EXTRACTED]
 - [[tickMerveilles()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

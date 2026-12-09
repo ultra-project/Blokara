@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "Simulation"
-location: "L118"
+community: "introWater.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[rng()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

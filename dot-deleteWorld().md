@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "WorldStorage"
+community: "world.test.js"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStorage
+  - community/worldtestjs
 ---
 
 # .deleteWorld()
@@ -15,4 +15,4 @@ tags:
 - [[WorldStorage]] - `method` [EXTRACTED]
 - [[done()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStorage
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

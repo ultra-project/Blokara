@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "mannequin.test.js"
+community: "biomes.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/biomestestjs
 ---
 
 # saplings.js
@@ -36,4 +36,4 @@ tags:
 - [[withState()]] - `imports` [EXTRACTED]
 - [[worldIO()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/biomestestjs

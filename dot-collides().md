@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".aabb"
+community: "Player"
 location: "L720"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aabb
+  - community/Player
 ---
 
 # .collides()
@@ -17,4 +17,4 @@ tags:
 - [[dot-collidesAt()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aabb
+#graphify/code #graphify/EXTRACTED #community/Player

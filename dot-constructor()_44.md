@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "Throwables"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/Throwables
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[dot-launchRocket()]] - `calls` [EXTRACTED]
+- [[dot-throwPotion()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/Throwables

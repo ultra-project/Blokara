@@ -1,18 +1,21 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "Achievements"
-location: "L191"
+community: "PoleSlideFX"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/PoleSlideFX
 ---
 
 # .add()
 
 ## Connections
-- [[dot-constructor()_130]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-heatBand()]] - `calls` [EXTRACTED]
+- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-spark()_2]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

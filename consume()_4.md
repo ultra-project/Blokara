@@ -1,18 +1,22 @@
 ---
-source_file: "src/gameplay/attelage.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "transport.test.js"
-location: "L52"
+community: "fire.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/firejs
 ---
 
 # consume()
 
 ## Connections
-- [[attelage.js]] - `contains` [EXTRACTED]
-- [[creative()_2]] - `calls` [EXTRACTED]
+- [[chainFuse()]] - `calls` [EXTRACTED]
+- [[explosiveKey()]] - `calls` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
+- [[ignite()]] - `calls` [EXTRACTED]
+- [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/firejs

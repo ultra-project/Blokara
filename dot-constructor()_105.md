@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Blast.js"
-location: "L56"
+community: "Vehicle.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [INFERRED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[rayGrid()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

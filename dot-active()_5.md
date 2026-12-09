@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "Achievements"
-location: "L158"
+community: "discFX.js"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/discFXjs
 ---
 
 # .active()
 
 ## Connections
-- [[Achievements]] - `method` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/discFXjs

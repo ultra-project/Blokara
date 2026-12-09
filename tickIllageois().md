@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/illageois.js"
 type: "code"
-community: "illageois.js"
+community: "BLOCK"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/illageoisjs
+  - community/BLOCK
 ---
 
 # tickIllageois()
@@ -20,4 +20,4 @@ tags:
 - [[tickRoar()]] - `calls` [EXTRACTED]
 - [[trample()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/illageoisjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

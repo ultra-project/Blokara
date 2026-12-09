@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[bastion.js]] - `contains` [EXTRACTED]
-- [[int()_1]] - `calls` [EXTRACTED]
+- [[int()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[netherindex.js]] - `indirect_call` [INFERRED]
 - [[put()]] - `calls` [EXTRACTED]

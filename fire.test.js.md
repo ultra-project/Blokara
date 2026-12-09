@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fire.test.js"
 type: "code"
-community: "crafting.js"
+community: "blockIndex"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/blockIndex
 ---
 
 # fire.test.js
@@ -46,16 +46,16 @@ tags:
 - [[key()]] - `contains` [EXTRACTED]
 - [[lavaTick()]] - `imports` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_8]] - `contains` [EXTRACTED]
+- [[makeWorld()_10]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[neighbourCatch()]] - `imports` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[seeded()]] - `contains` [EXTRACTED]
+- [[seeded()_6]] - `contains` [EXTRACTED]
 - [[stateOf()]] - `imports` [EXTRACTED]
 - [[surroundings.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

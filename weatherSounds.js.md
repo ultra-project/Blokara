@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "offline.js"
+community: "rand"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/rand
 ---
 
 # weatherSounds.js
@@ -21,10 +21,10 @@ tags:
 - [[noiseBuffer()]] - `imports` [EXTRACTED]
 - [[patterBuffer()]] - `contains` [EXTRACTED]
 - [[rand()]] - `imports` [EXTRACTED]
-- [[smooth()_5]] - `contains` [EXTRACTED]
+- [[smooth()_4]] - `contains` [EXTRACTED]
 - [[sweepOsc()]] - `imports` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[thunderSound()]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/rand

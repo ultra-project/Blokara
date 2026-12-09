@@ -1,18 +1,18 @@
 ---
 source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "stations.js"
+community: "trident.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/tridentjs
 ---
 
 # solid()
 
 ## Connections
-- [[setup()_5]] - `indirect_call` [INFERRED]
+- [[setup()_1]] - `indirect_call` [INFERRED]
 - [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/tridentjs

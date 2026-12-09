@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # faune.js
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
 - [[DIM_TICKS]] - code - src/gameplay/faune.js
@@ -15,7 +15,6 @@ members: 13
 - [[PUFF_RANGE]] - code - src/gameplay/faune.js
 - [[TRUST_CHANCE]] - code - src/gameplay/faune.js
 - [[biomeUnder()]] - code - src/gameplay/faune.js
-- [[climateOf()]] - code - src/entity/species.js
 - [[faune.js]] - code - src/gameplay/faune.js
 - [[frogVariantFor()]] - code - src/gameplay/faune.js
 - [[metamorphose()]] - code - src/gameplay/faune.js
@@ -30,14 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_bardes.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 6 edges to [[_COMMUNITY_three]]
+- 3 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_merveilles.js]]
+- 1 edge to [[_COMMUNITY_bardes.js]]
 
 ## Top bridge nodes
 - [[faune.js]] - degree 20, connects to 4 communities
-- [[climateOf()]] - degree 5, connects to 2 communities
 - [[metamorphose()]] - degree 5, connects to 1 community
 - [[tickFaune()]] - degree 4, connects to 1 community
+- [[frogVariantFor()]] - degree 3, connects to 1 community

@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "Minimap"
-location: "L94"
+community: "texTile"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/texTile
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/texTile

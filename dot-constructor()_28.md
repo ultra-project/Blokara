@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "spritePixels"
+location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/spritePixels

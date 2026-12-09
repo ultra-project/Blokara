@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L44"
+community: "texTile"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/texTile
 ---
 
 # rng()
 
 ## Connections
-- [[blockDecor.js]] - `contains` [EXTRACTED]
-- [[paintingCanvas()]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/texTile

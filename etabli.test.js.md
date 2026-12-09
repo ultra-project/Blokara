@@ -1,12 +1,12 @@
 ---
 source_file: "tests/etabli.test.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/BLOCK_DEFS
 ---
 
 # etabli.test.js
@@ -49,4 +49,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[workbenchPixel()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

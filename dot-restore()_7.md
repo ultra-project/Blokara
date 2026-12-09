@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-add()]] - `calls` [INFERRED]
 - [[dot-respawn()]] - `calls` [EXTRACTED]
-- [[dot-restore()_5]] - `calls` [INFERRED]
+- [[dot-restore()]] - `calls` [INFERRED]
 - [[dot-restore()_1]] - `calls` [INFERRED]
 - [[dot-restore()_8]] - `calls` [INFERRED]
 - [[dot-spawnAt()]] - `calls` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # uses
 
 ## Connections
-- [[steps_1]] - `contains` [EXTRACTED]
-- [[steps_2]] - `contains` [EXTRACTED]
+- [[steps_3]] - `contains` [EXTRACTED]
+- [[steps_4]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pagesyml

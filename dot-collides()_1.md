@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "PrimedDynamite.js"
+community: "ItemEntity.js"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrimedDynamitejs
+  - community/ItemEntityjs
 ---
 
 # .collides()
 
 ## Connections
-- [[dot-scan()_3]] - `calls` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrimedDynamitejs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

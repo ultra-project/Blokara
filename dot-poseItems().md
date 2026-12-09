@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "StationAnimations"
+community: "ease"
 location: "L1181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/ease
 ---
 
 # .poseItems()
 
 ## Connections
-- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
 - [[dot-poseWorkItem()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[ease()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/ease

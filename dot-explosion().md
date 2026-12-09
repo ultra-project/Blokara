@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "ParticleSystem"
-location: "L2023"
+community: "ExplosionFX"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/ExplosionFX
 ---
 
 # .explosion()
 
 ## Connections
-- [[dot-spawn()]] - `calls` [INFERRED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

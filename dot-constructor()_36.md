@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "WeaponFX"
-location: "L27"
+community: "ChunkWriter"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeaponFX]] - `method` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

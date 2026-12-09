@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "constants.js"
+community: "biomes.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/biomestestjs
 ---
 
 # treePlacement.js
@@ -38,4 +38,4 @@ tags:
 - [[treeAt()]] - `contains` [EXTRACTED]
 - [[trees.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/biomestestjs

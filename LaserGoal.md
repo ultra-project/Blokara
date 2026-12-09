@@ -12,7 +12,7 @@ tags:
 # LaserGoal
 
 ## Connections
-- [[dot-constructor()_7]] - `method` [EXTRACTED]
+- [[dot-constructor()_6]] - `method` [EXTRACTED]
 - [[dot-tick()_5]] - `method` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[SwimGoal]] - `inherits` [EXTRACTED]

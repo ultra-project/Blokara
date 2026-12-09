@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "findGround"
-location: "L158"
+community: "discFX.js"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/discFXjs
 ---
 
 # .stop()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/discFXjs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-overlapsKind()]] - `calls` [EXTRACTED]
-- [[dot-structuresAt()_1]] - `calls` [INFERRED]
+- [[dot-structuresAt()]] - `calls` [INFERRED]
 - [[NetherStructures]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

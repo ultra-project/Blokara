@@ -18,5 +18,6 @@ tags:
 - [[golem_cuivre()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[paintedBox()]] - `calls` [EXTRACTED]
+- [[sampleFace()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mix

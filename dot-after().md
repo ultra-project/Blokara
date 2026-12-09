@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-advance()]] - `calls` [EXTRACTED]
 - [[dot-burnColumn()]] - `calls` [EXTRACTED]
-- [[dot-get()_5]] - `calls` [INFERRED]
+- [[dot-get()_1]] - `calls` [INFERRED]
 - [[Blast]] - `method` [EXTRACTED]
-- [[keyOf()]] - `calls` [EXTRACTED]
+- [[keyOf()_2]] - `calls` [EXTRACTED]
 - [[now()_1]] - `calls` [EXTRACTED]
 - [[ringColumns()]] - `calls` [EXTRACTED]
 - [[vitrified()]] - `calls` [EXTRACTED]

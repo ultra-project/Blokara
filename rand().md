@@ -1,20 +1,20 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "rand"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/rand
 ---
 
 # rand()
 
 ## Connections
 - [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_113]] - `calls` [EXTRACTED]
-- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[dot-constructor()_95]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[anvilClangSound()]] - `calls` [EXTRACTED]
 - [[anvilShatterSound()]] - `calls` [EXTRACTED]
@@ -22,6 +22,7 @@ tags:
 - [[bigExplosionSound()]] - `calls` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
 - [[blockSound()]] - `calls` [EXTRACTED]
+- [[breathSound()]] - `calls` [EXTRACTED]
 - [[brushSound()]] - `calls` [EXTRACTED]
 - [[bubble()]] - `calls` [EXTRACTED]
 - [[bubblesSound()]] - `calls` [EXTRACTED]
@@ -33,10 +34,12 @@ tags:
 - [[cloudCooSound()]] - `calls` [EXTRACTED]
 - [[craftTakeSound()]] - `calls` [EXTRACTED]
 - [[creakSound()]] - `calls` [EXTRACTED]
+- [[creepStepsSound()]] - `calls` [EXTRACTED]
 - [[cricketSound()]] - `calls` [EXTRACTED]
 - [[crumbleSound()]] - `calls` [EXTRACTED]
 - [[dashSound()]] - `calls` [EXTRACTED]
 - [[defaultVoice()]] - `calls` [EXTRACTED]
+- [[distantScreamSound()]] - `calls` [EXTRACTED]
 - [[dripSound()]] - `calls` [EXTRACTED]
 - [[eatSound()]] - `calls` [EXTRACTED]
 - [[elytraSound()]] - `calls` [EXTRACTED]
@@ -44,6 +47,7 @@ tags:
 - [[enchantSound()]] - `calls` [EXTRACTED]
 - [[explosionSound()]] - `calls` [EXTRACTED]
 - [[fangSound()]] - `calls` [EXTRACTED]
+- [[fearSounds.js]] - `imports` [EXTRACTED]
 - [[featherSound()]] - `calls` [EXTRACTED]
 - [[fireSound()]] - `calls` [EXTRACTED]
 - [[fireWhooshSound()]] - `calls` [EXTRACTED]
@@ -53,7 +57,7 @@ tags:
 - [[glassSound()]] - `calls` [EXTRACTED]
 - [[golemBuildSound()]] - `calls` [EXTRACTED]
 - [[golemClankSound()]] - `calls` [EXTRACTED]
-- [[grain()]] - `calls` [EXTRACTED]
+- [[grain()_2]] - `calls` [EXTRACTED]
 - [[gurgleSound()]] - `calls` [EXTRACTED]
 - [[harnessSound()]] - `calls` [EXTRACTED]
 - [[hornSound()]] - `calls` [EXTRACTED]
@@ -80,11 +84,15 @@ tags:
 - [[ropeSound()]] - `calls` [EXTRACTED]
 - [[rumbleSound()]] - `calls` [EXTRACTED]
 - [[saddleSound()]] - `calls` [EXTRACTED]
+- [[scratchSound()]] - `calls` [EXTRACTED]
+- [[screamSound()]] - `calls` [EXTRACTED]
+- [[screamVoice()]] - `calls` [EXTRACTED]
 - [[snapSound()]] - `calls` [EXTRACTED]
 - [[spawnLaidSound()]] - `calls` [EXTRACTED]
 - [[splashSound()]] - `calls` [EXTRACTED]
 - [[sporeSound()]] - `calls` [EXTRACTED]
 - [[steelRing()]] - `calls` [EXTRACTED]
+- [[stingerSound()]] - `calls` [EXTRACTED]
 - [[swingSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[talismanSound()]] - `calls` [EXTRACTED]
@@ -103,4 +111,4 @@ tags:
 - [[workbenchHitSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/rand

@@ -1,47 +1,37 @@
 ---
 type: community
-members: 34
+members: 24
 ---
 
 # offline.js
 
-**Members:** 34 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()_7]] - code - src/audio/ambience.js
-- [[dot-build()_8]] - code - src/audio/weatherSounds.js
-- [[dot-constructor()_113]] - code - src/audio/ambience.js
-- [[dot-constructor()_114]] - code - src/audio/weatherSounds.js
-- [[dot-thunder()]] - code - src/audio/weatherSounds.js
-- [[dot-update()_31]] - code - src/audio/ambience.js
-- [[dot-update()_32]] - code - src/audio/weatherSounds.js
-- [[Ambience]] - code - src/audio/ambience.js
-- [[BIG_FIRE]] - code - src/audio/ambience.js
+- [[ALIASES_1]] - code - src/audio/mobVoices.js
+- [[KNOWN_VOICES]] - code - src/audio/mobVoices.js
 - [[RECIPES_1]] - code - src/audio/offline.js
-- [[WeatherAudio]] - code - src/audio/weatherSounds.js
-- [[ambience.js]] - code - src/audio/ambience.js
-- [[birdSong()]] - code - src/audio/ambience.js
-- [[bubblesSound()]] - code - src/audio/ambience.js
-- [[caveWhisper()]] - code - src/audio/ambience.js
-- [[cricketSound()]] - code - src/audio/ambience.js
-- [[dripSound()]] - code - src/audio/ambience.js
-- [[filter()]] - code - src/audio/synth.js
-- [[fireSound()]] - code - src/audio/ambience.js
-- [[fuseSound()]] - code - src/audio/synth.js
-- [[lavaSound()]] - code - src/audio/ambience.js
-- [[noiseBuffer()]] - code - src/audio/synth.js
+- [[VOICES]] - code - src/audio/mobVoices.js
+- [[blockSound()]] - code - src/audio/synth.js
+- [[clack()]] - code - src/audio/mobVoices.js
+- [[deathSound()]] - code - src/audio/synth.js
+- [[defaultVoice()]] - code - src/audio/mobVoices.js
+- [[demonRoarSound()]] - code - src/audio/synth.js
+- [[echo()_1]] - code - src/audio/synth.js
+- [[gavelSlamSound()]] - code - src/audio/synth.js
+- [[grain()_2]] - code - src/audio/synth.js
+- [[hash01()]] - code - src/audio/mobVoices.js
+- [[hiss()]] - code - src/audio/mobVoices.js
+- [[hurtSound()]] - code - src/audio/synth.js
+- [[mobVoice()]] - code - src/audio/mobVoices.js
+- [[mobVoices.js]] - code - src/audio/mobVoices.js
 - [[offline.js]] - code - src/audio/offline.js
-- [[patterBuffer()]] - code - src/audio/weatherSounds.js
-- [[pick()_2]] - code - src/audio/synth.js
+- [[playerVoice()]] - code - src/audio/synth.js
+- [[portalBlastSound()]] - code - src/audio/synth.js
 - [[portalFlameSound()]] - code - src/audio/synth.js
-- [[rumbleSound()]] - code - src/audio/ambience.js
-- [[shared()]] - code - src/audio/synth.js
-- [[smooth()_4]] - code - src/audio/ambience.js
-- [[smooth()_5]] - code - src/audio/weatherSounds.js
-- [[thunderSound()]] - code - src/audio/weatherSounds.js
-- [[waterfallLevel()]] - code - src/audio/ambience.js
-- [[weatherSounds.js]] - code - src/audio/weatherSounds.js
+- [[shape()]] - code - src/audio/mobVoices.js
+- [[vocal()]] - code - src/audio/mobVoices.js
+- [[voiceKeyFor()]] - code - src/audio/mobVoices.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,17 +41,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 76 edges to [[_COMMUNITY_synth.js]]
-- 17 edges to [[_COMMUNITY_audio.test.js]]
+- 67 edges to [[_COMMUNITY_synth.js]]
+- 21 edges to [[_COMMUNITY_rand]]
+- 12 edges to [[_COMMUNITY_audio.test.js]]
+- 8 edges to [[_COMMUNITY_portalOpening.js]]
 - 6 edges to [[_COMMUNITY_music.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_Weather.js]]
+- 4 edges to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[offline.js]] - degree 45, connects to 3 communities
-- [[ambience.js]] - degree 25, connects to 3 communities
-- [[weatherSounds.js]] - degree 14, connects to 3 communities
-- [[filter()]] - degree 13, connects to 2 communities
-- [[portalFlameSound()]] - degree 7, connects to 2 communities
+- [[offline.js]] - degree 45, connects to 4 communities
+- [[mobVoices.js]] - degree 22, connects to 4 communities
+- [[portalFlameSound()]] - degree 7, connects to 3 communities
+- [[demonRoarSound()]] - degree 9, connects to 2 communities
+- [[hurtSound()]] - degree 9, connects to 2 communities

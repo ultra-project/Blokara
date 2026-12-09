@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/render/Weather.js"
 type: "code"
 community: "Weather"
-location: "L167"
+location: "L413"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,7 @@ tags:
 # .restore()
 
 ## Connections
-- [[dot-restore()_4]] - `calls` [INFERRED]
-- [[WeatherState]] - `method` [EXTRACTED]
-- [[clamp01()_3]] - `calls` [EXTRACTED]
+- [[dot-restore()_2]] - `calls` [INFERRED]
+- [[Weather]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Weather

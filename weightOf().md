@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[bundleWeight()]] - `calls` [EXTRACTED]
-- [[insertInto()]] - `calls` [EXTRACTED]
+- [[insertInto()_1]] - `calls` [EXTRACTED]
 - [[isBundle()]] - `calls` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]

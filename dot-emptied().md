@@ -12,7 +12,7 @@ tags:
 # .emptied()
 
 ## Connections
-- [[dot-near()_3]] - `calls` [EXTRACTED]
+- [[dot-near()_7]] - `calls` [EXTRACTED]
 - [[dot-squareRing()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 

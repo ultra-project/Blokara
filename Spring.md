@@ -1,23 +1,23 @@
 ---
 source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "PlayerView.js"
+community: "Spring"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/Spring
 ---
 
 # Spring
 
 ## Connections
-- [[dot-constructor()_125]] - `calls` [EXTRACTED]
-- [[dot-constructor()_57]] - `method` [EXTRACTED]
+- [[dot-constructor()_123]] - `calls` [EXTRACTED]
+- [[dot-constructor()_62]] - `method` [EXTRACTED]
 - [[dot-kick()]] - `method` [EXTRACTED]
-- [[dot-step()]] - `method` [EXTRACTED]
+- [[dot-step()_3]] - `method` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[weaponAnim.js]] - `contains` [EXTRACTED]
 - [[weaponAnim.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/Spring

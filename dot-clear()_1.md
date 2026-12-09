@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "treeFall.js"
-location: "L729"
+community: "ParticlePool"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/ParticlePool
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

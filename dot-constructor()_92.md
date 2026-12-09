@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Weather"
-location: "L60"
+community: "EntityManager"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/EntityManager
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[WanderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/EntityManager

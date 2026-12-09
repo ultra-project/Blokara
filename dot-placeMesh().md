@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-applyMesh()]] - `calls` [INFERRED]
 - [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 

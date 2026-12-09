@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "main.js"
-location: "L26"
+community: "rand"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/rand
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[smooth()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/rand

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "InventoryScreen"
+community: "ItemEntity.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/ItemEntityjs
 ---
 
 # sameExtra()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
-- [[same()]] - `calls` [EXTRACTED]
+- [[same()_1]] - `calls` [EXTRACTED]
 - [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "Tile"
-location: "L90"
+community: "mannequins.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tile
+  - community/mannequinsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tile
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player.js"
+community: "Player"
 location: "L1123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/Player
 ---
 
 # .damage()
@@ -15,8 +15,8 @@ tags:
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
 - [[dot-changed()]] - `calls` [INFERRED]
 - [[dot-damage()_2]] - `calls` [INFERRED]
-- [[dot-die()_1]] - `calls` [EXTRACTED]
-- [[dot-get()_3]] - `calls` [INFERRED]
+- [[dot-die()]] - `calls` [EXTRACTED]
+- [[dot-get()]] - `calls` [INFERRED]
 - [[dot-onHurt()]] - `calls` [EXTRACTED]
 - [[dot-set()]] - `calls` [INFERRED]
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[reduceDamage()]] - `calls` [EXTRACTED]
 - [[shieldBlocks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/Player

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/tridentModel.js"
 type: "code"
-community: "heldItem.js"
+community: "tridentModel.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/tridentModeljs
 ---
 
 # tridentModel.js
@@ -14,25 +14,25 @@ tags:
 ## Connections
 - [[BRONZE]] - `contains` [EXTRACTED]
 - [[BRONZE_L]] - `contains` [EXTRACTED]
-- [[LEATHER_1]] - `contains` [EXTRACTED]
+- [[LEATHER]] - `contains` [EXTRACTED]
 - [[LEATHER_L]] - `contains` [EXTRACTED]
-- [[PARTS_2]] - `contains` [EXTRACTED]
+- [[PARTS]] - `contains` [EXTRACTED]
 - [[PATINA]] - `contains` [EXTRACTED]
 - [[STEEL]] - `contains` [EXTRACTED]
 - [[STEEL_D]] - `contains` [EXTRACTED]
 - [[STEEL_L]] - `contains` [EXTRACTED]
-- [[WOOD_2]] - `contains` [EXTRACTED]
+- [[WOOD_1]] - `contains` [EXTRACTED]
 - [[WOOD_D]] - `contains` [EXTRACTED]
 - [[buildTrident()]] - `contains` [EXTRACTED]
-- [[cache_6]] - `contains` [EXTRACTED]
+- [[cache]] - `contains` [EXTRACTED]
 - [[disposeTrident()]] - `contains` [EXTRACTED]
-- [[hash()_5]] - `contains` [EXTRACTED]
+- [[hash()_1]] - `contains` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[material()_1]] - `contains` [EXTRACTED]
-- [[mix()_5]] - `contains` [EXTRACTED]
+- [[mix()_1]] - `contains` [EXTRACTED]
 - [[paintTexture()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintTridents()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

@@ -1,8 +1,8 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
 community: "audio.test.js"
-location: "L10"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .constructor()
 
 ## Connections
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "Tile"
+community: "blockTextures.js"
 location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tile
+  - community/blockTexturesjs
 ---
 
 # kelpSide()
@@ -15,8 +15,8 @@ tags:
 - [[W()]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
 - [[hashI()]] - `calls` [EXTRACTED]
-- [[hex()]] - `calls` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[hex()_2]] - `calls` [EXTRACTED]
+- [[mul()_2]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tile
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,21 +1,20 @@
 ---
-source_file: "src/audio/synth.js"
+source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "synth.js"
-location: "L465"
+community: "rand"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/rand
 ---
 
 # echo()
 
 ## Connections
-- [[bigExplosionSound()]] - `calls` [EXTRACTED]
-- [[demonRoarSound()]] - `calls` [EXTRACTED]
-- [[gavelSlamSound()]] - `calls` [EXTRACTED]
-- [[portalBlastSound()]] - `calls` [EXTRACTED]
-- [[synth.js]] - `contains` [EXTRACTED]
+- [[distantScreamSound()]] - `calls` [EXTRACTED]
+- [[fearSounds.js]] - `contains` [EXTRACTED]
+- [[filter()]] - `calls` [EXTRACTED]
+- [[screamSound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/rand

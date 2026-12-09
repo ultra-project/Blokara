@@ -12,7 +12,7 @@ tags:
 # voltite-machines.js
 
 ## Connections
-- [[dot-key()]] - `indirect_call` [INFERRED]
+- [[dot-key()_1]] - `indirect_call` [INFERRED]
 - [[B()_4]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
@@ -20,7 +20,7 @@ tags:
 - [[BlockEntities.js]] - `imports_from` [EXTRACTED]
 - [[COMPARATOR_READERS]] - `contains` [EXTRACTED]
 - [[CONTAINER_TYPES]] - `imports` [EXTRACTED]
-- [[DIRS6]] - `imports` [EXTRACTED]
+- [[DIRS6_1]] - `imports` [EXTRACTED]
 - [[DIR_NAMES]] - `imports` [EXTRACTED]
 - [[DISPENSE_ACTIONS]] - `contains` [EXTRACTED]
 - [[GROWABLE]] - `contains` [EXTRACTED]
@@ -89,7 +89,7 @@ tags:
 - [[registerShape()]] - `imports` [EXTRACTED]
 - [[registerUse()]] - `imports` [EXTRACTED]
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
-- [[same()_1]] - `contains` [EXTRACTED]
+- [[same()]] - `contains` [EXTRACTED]
 - [[schedule()]] - `imports` [EXTRACTED]
 - [[setMachineBlockEntities()]] - `contains` [EXTRACTED]
 - [[setPowerState()]] - `imports` [EXTRACTED]

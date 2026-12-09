@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "explosionFX.js"
-location: "L84"
+community: "Weather"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/Weather
 ---
 
 # .update()
 
 ## Connections
-- [[dot-update()_22]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/Weather

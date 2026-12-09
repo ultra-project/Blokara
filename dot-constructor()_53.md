@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "bannerPatterns.js"
-location: "L31"
+community: "WorkerPool"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/WorkerPool
 ---
 
 # .constructor()
 
 ## Connections
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

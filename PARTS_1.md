@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "tests/bois.test.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L43"
+community: "BLOCK_DEFS"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/BLOCK_DEFS
 ---
 
 # PARTS
 
 ## Connections
-- [[stationAnimations.js]] - `contains` [EXTRACTED]
+- [[bois.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

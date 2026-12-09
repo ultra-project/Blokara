@@ -1,18 +1,20 @@
 ---
 type: community
-members: 39
+members: 40
 ---
 
 # blocks-behaviors.js
 
-**Members:** 39 nodes
+**Members:** 40 nodes
 
 ## Members
 - [[B()_3]] - code - src/gameplay/blocks-behaviors.js
+- [[CONN]] - code - src/world/mesher.js
 - [[CONNECTING]] - code - src/gameplay/blocks-behaviors.js
-- [[DIRS_1]] - code - src/world/mesher.js
+- [[DIRS_2]] - code - src/world/mesher.js
+- [[DIR_NAMES]] - code - src/world/mesher.js
 - [[HANGING]] - code - src/gameplay/blocks-behaviors.js
-- [[NEIGHBORS_2]] - code - src/gameplay/blocks-behaviors.js
+- [[NEIGHBORS_1]] - code - src/gameplay/blocks-behaviors.js
 - [[NETHER_SOIL]] - code - src/gameplay/blocks-behaviors.js
 - [[NONE_1]] - code - src/gameplay/blocks-behaviors.js
 - [[SAND]] - code - src/gameplay/blocks-behaviors.js
@@ -20,19 +22,18 @@ members: 39
 - [[SOUL]] - code - src/gameplay/blocks-behaviors.js
 - [[blocks-behaviors.js]] - code - src/gameplay/blocks-behaviors.js
 - [[boxesOf()_2]] - code - src/gameplay/blocks-behaviors.js
-- [[canSurvive()]] - code - src/gameplay/blocks-behaviors.js
 - [[chestBox()]] - code - src/gameplay/blocks-behaviors.js
 - [[connectedState()]] - code - src/gameplay/blocks-behaviors.js
 - [[connectionMask()]] - code - src/world/mesher.js
 - [[connectsTo()]] - code - src/world/mesher.js
 - [[currentPlayer()]] - code - src/gameplay/blocks-behaviors.js
-- [[def()_5]] - code - src/gameplay/blocks-behaviors.js
+- [[def()_3]] - code - src/gameplay/blocks-behaviors.js
 - [[faceName()]] - code - src/gameplay/blocks-behaviors.js
 - [[freeAt()]] - code - src/gameplay/blocks-behaviors.js
 - [[isAir()]] - code - src/gameplay/blocks-behaviors.js
 - [[layRails()]] - code - tests/transport.test.js
 - [[onBroken()]] - code - src/gameplay/blocks-behaviors.js
-- [[one()_3]] - code - src/gameplay/blocks-behaviors.js
+- [[one()_2]] - code - src/gameplay/blocks-behaviors.js
 - [[partnerOf()]] - code - src/gameplay/blocks-behaviors.js
 - [[placeDirect()]] - code - src/gameplay/blocks-behaviors.js
 - [[placed()]] - code - src/gameplay/blocks-behaviors.js
@@ -56,26 +57,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_mannequin.test.js]]
-- 12 edges to [[_COMMUNITY_items.js]]
-- 9 edges to [[_COMMUNITY_crafting.js]]
-- 8 edges to [[_COMMUNITY_fire.js]]
-- 7 edges to [[_COMMUNITY_mesher.js]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_withState]]
-- 5 edges to [[_COMMUNITY_transport.test.js]]
-- 4 edges to [[_COMMUNITY_blocs.test.js]]
-- 3 edges to [[_COMMUNITY_voltite-machines.js]]
+- 15 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 9 edges to [[_COMMUNITY_mesher.js]]
+- 9 edges to [[_COMMUNITY_fire.js]]
+- 5 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_transport.test.js]]
+- 3 edges to [[_COMMUNITY_mobilier.js]]
+- 3 edges to [[_COMMUNITY_nether-behaviors.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
+- 3 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 3 edges to [[_COMMUNITY_blocs.test.js]]
 - 3 edges to [[_COMMUNITY_voltite.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_lookFacing]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_blockReader.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_voltite-machines.js]]
+- 1 edge to [[_COMMUNITY_Player]]
+- 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[blocks-behaviors.js]] - degree 84, connects to 16 communities
-- [[canSurvive()]] - degree 23, connects to 10 communities
+- [[blocks-behaviors.js]] - degree 84, connects to 20 communities
+- [[CONN]] - degree 5, connects to 4 communities
+- [[DIR_NAMES]] - degree 4, connects to 3 communities
+- [[settleAround()]] - degree 9, connects to 2 communities
 - [[updateConnectionsAround()]] - degree 8, connects to 2 communities
-- [[freeAt()]] - degree 5, connects to 2 communities
-- [[settleAround()]] - degree 9, connects to 1 community

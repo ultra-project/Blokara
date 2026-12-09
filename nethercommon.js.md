@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[LOOSE]] - `contains` [EXTRACTED]
+- [[LOOSE_1]] - `contains` [EXTRACTED]
 - [[Y_MAX]] - `contains` [EXTRACTED]
 - [[Y_MIN]] - `contains` [EXTRACTED]
 - [[bastion.js]] - `re_exports` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[citadelle.js]] - `imports_from` [EXTRACTED]
 - [[clear()]] - `contains` [EXTRACTED]
 - [[hash2D()]] - `imports` [EXTRACTED]
-- [[int()_1]] - `re_exports` [EXTRACTED]
+- [[int()]] - `re_exports` [EXTRACTED]
 - [[isLoose()]] - `contains` [EXTRACTED]
 - [[netherindex.js]] - `imports_from` [EXTRACTED]
 - [[noise.js]] - `imports_from` [EXTRACTED]

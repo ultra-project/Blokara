@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "crafting.js"
-location: "L101"
+community: "mobilier.js"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/mobilierjs
 ---
 
 # drop()
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
-- [[swapHeld()]] - `calls` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[showcase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

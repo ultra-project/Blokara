@@ -1,19 +1,20 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "Options.js"
-location: "L20"
+community: "AchievementsView.js"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/AchievementsViewjs
 ---
 
 # escapeHtml()
 
 ## Connections
-- [[dot-build()_10]] - `calls` [EXTRACTED]
-- [[dot-keysHtml()]] - `calls` [EXTRACTED]
-- [[Options.js]] - `contains` [EXTRACTED]
+- [[dot-next()]] - `calls` [EXTRACTED]
+- [[AchievementsView.js]] - `contains` [EXTRACTED]
+- [[achievementsHtml()]] - `calls` [EXTRACTED]
+- [[cardHtml()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

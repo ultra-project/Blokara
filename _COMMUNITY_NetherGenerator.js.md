@@ -1,11 +1,11 @@
 ---
 type: community
-members: 56
+members: 54
 ---
 
 # NetherGenerator.js
 
-**Members:** 56 nodes
+**Members:** 54 nodes
 
 ## Members
 - [[dot-basaltPillars()]] - code - src/world/NetherGenerator.js
@@ -15,10 +15,10 @@ members: 56
 - [[dot-ceilingAt()]] - code - src/world/NetherGenerator.js
 - [[dot-chestsInChunk()_1]] - code - src/world/structures/nether/index.js
 - [[dot-columnDensity()]] - code - src/world/NetherGenerator.js
-- [[dot-constructor()_69]] - code - src/world/NetherGenerator.js
-- [[dot-constructor()_70]] - code - src/world/noise.js
-- [[dot-constructor()_71]] - code - src/world/structures/nether/index.js
-- [[dot-constructor()_72]] - code - src/world/TerrainGenerator.js
+- [[dot-constructor()_81]] - code - src/world/NetherGenerator.js
+- [[dot-constructor()_82]] - code - src/world/noise.js
+- [[dot-constructor()_83]] - code - src/world/structures/nether/index.js
+- [[dot-constructor()_84]] - code - src/world/TerrainGenerator.js
 - [[dot-decorateColumn()]] - code - src/world/NetherGenerator.js
 - [[dot-fbm2D()]] - code - src/world/noise.js
 - [[dot-fillChunk()_1]] - code - src/world/NetherGenerator.js
@@ -37,13 +37,11 @@ members: 56
 - [[dot-namesAt()]] - code - src/world/structures/nether/index.js
 - [[dot-naturalSolid()]] - code - src/world/NetherGenerator.js
 - [[dot-noise2D()]] - code - src/world/noise.js
-- [[dot-noise3D()]] - code - src/world/noise.js
 - [[dot-overlapsKind()]] - code - src/world/structures/nether/index.js
-- [[dot-place()_1]] - code - src/world/structures/nether/index.js
-- [[dot-plan()_2]] - code - src/world/structures/nether/index.js
+- [[dot-place()_2]] - code - src/world/structures/nether/index.js
+- [[dot-plan()_1]] - code - src/world/structures/nether/index.js
 - [[dot-plansIn()_1]] - code - src/world/structures/nether/index.js
-- [[dot-sampleCaveGrids()]] - code - src/world/TerrainGenerator.js
-- [[dot-structuresAt()_1]] - code - src/world/NetherGenerator.js
+- [[dot-structuresAt()]] - code - src/world/NetherGenerator.js
 - [[dot-terrainParams()]] - code - src/world/NetherGenerator.js
 - [[dot-vein()]] - code - src/world/NetherGenerator.js
 - [[BIOME_POINTS]] - code - src/world/NetherGenerator.js
@@ -60,7 +58,7 @@ members: 56
 - [[NetherStructures]] - code - src/world/structures/nether/index.js
 - [[OPEN]] - code - src/world/NetherGenerator.js
 - [[SCRATCH_1]] - code - src/world/NetherGenerator.js
-- [[SOLID]] - code - src/world/NetherGenerator.js
+- [[SOLID_1]] - code - src/world/NetherGenerator.js
 - [[SimplexNoise]] - code - src/world/noise.js
 - [[bilerp()]] - code - src/world/NetherGenerator.js
 - [[chunk()_2]] - code - tests/nether.test.js
@@ -75,18 +73,19 @@ SORT file.name ASC
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 9 edges to [[_COMMUNITY_blockIndex]]
-- 6 edges to [[_COMMUNITY_items.js]]
+- 6 edges to [[_COMMUNITY_getItem]]
 - 5 edges to [[_COMMUNITY_constants.js]]
-- 5 edges to [[_COMMUNITY_structuresindex.js]]
+- 5 edges to [[_COMMUNITY_citadelle.js]]
 - 3 edges to [[_COMMUNITY_ChunkWriter]]
-- 3 edges to [[_COMMUNITY_citadelle.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_structuresindex.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[NetherGenerator.js]] - degree 30, connects to 10 communities
+- [[NetherGenerator.js]] - degree 30, connects to 11 communities
 - [[dot-fillChunk()_1]] - degree 15, connects to 3 communities
 - [[NetherGenerator]] - degree 27, connects to 2 communities
 - [[SimplexNoise]] - degree 9, connects to 2 communities

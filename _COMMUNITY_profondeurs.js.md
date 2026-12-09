@@ -23,7 +23,7 @@ members: 22
 - [[profondeurs.js]] - code - src/gameplay/profondeurs.js
 - [[shoot()]] - code - src/gameplay/profondeurs.js
 - [[shots]] - code - src/gameplay/profondeurs.js
-- [[solidAt()_1]] - code - src/gameplay/profondeurs.js
+- [[solidAt()]] - code - src/gameplay/profondeurs.js
 - [[tickProfondeurs()]] - code - src/gameplay/profondeurs.js
 - [[tickShots()]] - code - src/gameplay/profondeurs.js
 - [[tickStumps()]] - code - src/gameplay/profondeurs.js
@@ -39,17 +39,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_getItem]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_findGround]]
-- 2 edges to [[_COMMUNITY_bardes.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_mannequin.test.js]]
+- 13 edges to [[_COMMUNITY_items.js]]
+- 5 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_merveilles.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_nether-behaviors.js]]
+- 1 edge to [[_COMMUNITY_EntityManager]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[profondeurs.js]] - degree 42, connects to 8 communities
+- [[profondeurs.js]] - degree 42, connects to 9 communities
 - [[tickProfondeurs()]] - degree 5, connects to 1 community
 - [[vibrate()]] - degree 4, connects to 1 community
 - [[pendingShots()]] - degree 2, connects to 1 community
