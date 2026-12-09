@@ -181,7 +181,9 @@ export class PlayerView {
     events.on('container:open', (e) => {
       if (!isRummaged(e.num)) return;
       this.rummageOn = true;
-      this.chestAt = { x: e.x + 0.5, y: e.y + 0.6, z: e.z + 0.5 };
+      const hs = e.halves ?? [e];
+      const mx = hs.reduce((a, h) => a + h.x, 0) / hs.length, mz = hs.reduce((a, h) => a + h.z, 0) / hs.length;
+      this.chestAt = { x: mx + 0.5, y: e.y + 0.6, z: mz + 0.5 };
     });
     events.on('container:close', () => { this.rummageOn = false; });
     events.on('chest:rummage', () => { this.grab = 1; this.grabSide = -this.grabSide; });

@@ -265,13 +265,24 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         // pixel. style : chêne cerclé de fer, piégé, malle de cuir, cuivre riveté, Élise. role : face de
         // la caisse, du couvercle, moraillon, intérieur, tranche. Caisse : pixels 1..14 de large, 0..9
         // de haut ; couvercle : 10..13.
-        vec4 chestTexel(float style, float role, float face, vec2 p, vec2 cell, vec3 base) {
+        vec4 chestTexel(float style, float role, float join, float face, vec2 p, vec2 cell, vec3 base) {
           float g = hash21(p + cell * 7.13);
           bool side = face == 2.0, top = face == 0.0;
           bool lid = role == 2.0 || role == 3.0, front = role == 1.0 || role == 3.0;
           float x = p.x, y = p.y;
-          float ex = min(x - 1.0, 14.0 - x);              // 0 sur les colonnes du bord
-          float ey = top || face == 1.0 ? min(y - 1.0, 14.0 - y) : 99.0;
+          // Double coffre (join : moitié jumelle en +x, −x, +z, −z) : coordonnées sur les deux moitiés,
+          // de 1 à 30, pour que coins, sangles et serrure se placent sur le grand coffre entier.
+          float Wx = 14.0, Wy = 14.0;
+          if (join > 0.0) {
+            bool alongX = join < 2.5;
+            float shift = (join == 2.0 || join == 4.0) ? 16.0 : 0.0;
+            bool nx = abs(vFaceNormal.x) > 0.5;
+            if (top || face == 1.0) { if (alongX) { x += shift; Wx = 30.0; } else { y += shift; Wy = 30.0; } }
+            else if (alongX != nx) { x += shift; Wx = 30.0; }
+          }
+          float ex = min(x - 1.0, Wx - x);                // 0 sur les colonnes du bord
+          float ey = top || face == 1.0 ? min(y - 1.0, Wy - y) : 99.0;
+          float cx = x - (Wx + 1.0) * 0.5;                // 0 au milieu (serrure)
           vec3 iron = vec3(0.3, 0.3, 0.33), ironHi = vec3(0.62, 0.62, 0.66), ironDk = vec3(0.14, 0.14, 0.16);
           vec3 brass = vec3(0.86, 0.66, 0.26), brassDk = vec3(0.52, 0.36, 0.12);
           float pulse = 0.75 + 0.25 * sin(uTime * 2.2 + cell.x * 0.7 + cell.y * 1.3);
@@ -335,21 +346,21 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             // Fer : cerclage au bas du couvercle et équerres rivetées aux coins.
             vec3 fe = style == 1.0 ? vec3(0.27, 0.25, 0.26) : iron;
             vec3 rivet = style == 1.0 ? vec3(0.85, 0.2, 0.14) : ironHi;
-            bool cx = x <= 3.0 || x >= 12.0;
-            bool bracket = side ? (cx && (y <= 2.0 || (y >= 7.0 && y <= 8.0) || y >= 11.0)) : (cx && (y <= 3.0 || y >= 12.0));
+            bool cxEdge = ex <= 2.0;
+            bool bracket = side ? (cxEdge && (y <= 2.0 || (y >= 7.0 && y <= 8.0) || y >= 11.0)) : (cxEdge && ey <= 2.0);
             if (side && lid && y == 10.0) { c = fe * mix(0.9, 1.15, g); if (mod(x, 4.0) == 2.0) c = rivet; }
             else if (bracket) {
               c = fe * mix(0.88, 1.12, g);
-              bool inner = side ? (x == 3.0 || x == 12.0 || y == 2.0 || y == 7.0 || y == 11.0) : (x == 3.0 || x == 12.0 || y == 3.0 || y == 12.0);
+              bool inner = side ? (ex == 2.0 || y == 2.0 || y == 7.0 || y == 11.0) : (ex == 2.0 || ey == 2.0);
               if (inner) c = ironDk;
-              if ((x == 2.0 || x == 13.0) && (side ? (y == 1.0 || y == 8.0 || y == 12.0) : (y == 2.0 || y == 13.0))) c = rivet;
-              if (style == 1.0 && (x == 2.0 || x == 13.0) && (side ? (y == 1.0 || y == 12.0) : (y == 2.0 || y == 13.0))) emit = 0.35;
+              if (ex == 1.0 && (side ? (y == 1.0 || y == 8.0 || y == 12.0) : ey == 1.0)) c = rivet;
+              if (style == 1.0 && ex == 1.0 && (side ? (y == 1.0 || y == 12.0) : ey == 1.0)) emit = 0.35;
             }
             // Serrure sous le moraillon.
-            if (front && !lid && x >= 6.0 && x <= 9.0 && y >= 4.0 && y <= 7.0) {
+            if (front && !lid && abs(cx) <= 1.5 && y >= 4.0 && y <= 7.0) {
               c = style == 1.0 ? vec3(0.42, 0.11, 0.09) : fe * 1.15;
-              if (x == 6.0 || x == 9.0 || y == 4.0) c *= 0.6;
-              if ((x == 7.0 || x == 8.0) && y == 5.0) c = vec3(0.03);
+              if (abs(cx) == 1.5 || y == 4.0) c *= 0.6;
+              if (abs(cx) == 0.5 && y == 5.0) c = vec3(0.03);
             }
             if (face == 1.0) c = base * 0.62 * mix(0.9, 1.1, g);
             return vec4(c, emit);
@@ -361,19 +372,19 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             if (side && ex == 0.0) c *= 0.8;
             if (side && !lid && y == 9.0) c *= 0.55;
             if (side && lid && y == 10.0) c *= 0.7;
-            bool stitch = side ? ((x == 2.0 || x == 13.0) && mod(y, 2.0) == 0.0) || ((y == 1.0 || y == 12.0) && mod(x, 2.0) == 0.0)
+            bool stitch = side ? (ex == 1.0 && mod(y, 2.0) == 0.0) || ((y == 1.0 || y == 12.0) && mod(x, 2.0) == 0.0)
                                : ((ex == 1.0 || ey == 1.0) && mod(x + y, 2.0) == 0.0);
             if (stitch) c = mix(c, vec3(0.86, 0.8, 0.66), 0.65);
-            bool strap = x == 4.0 || x == 5.0 || x == 10.0 || x == 11.0;
+            bool strap = ex == 3.0 || ex == 4.0;
             if (strap && !front) {
-              c = vec3(0.36, 0.22, 0.12) * mix(0.88, 1.1, g) * (x == 4.0 || x == 10.0 ? 0.85 : 1.05);
-              if (side && (y == 9.0 || y == 10.0)) { c = brass * (y == 10.0 ? 1.1 : 0.85); if (x == 5.0 || x == 11.0) c = brassDk; }
+              c = vec3(0.36, 0.22, 0.12) * mix(0.88, 1.1, g) * ((cx < 0.0 ? ex == 3.0 : ex == 4.0) ? 0.85 : 1.05);
+              if (side && (y == 9.0 || y == 10.0)) { c = brass * (y == 10.0 ? 1.1 : 0.85); if (cx < 0.0 ? ex == 4.0 : ex == 3.0) c = brassDk; }
             }
             bool corner = side ? (ex <= 1.0 && (y <= 1.0 || y >= 12.0)) : (ex <= 1.0 && ey <= 1.0);
             if (corner) c = brass * mix(0.85, 1.15, g) * (ex == 1.0 ? 0.85 : 1.0);
-            if (front && !lid && x >= 6.0 && x <= 9.0 && y >= 4.0 && y <= 7.0) {
-              c = brass * (x == 6.0 || y == 4.0 ? 0.75 : 1.05);
-              if ((x == 7.0 || x == 8.0) && y == 5.0) c = vec3(0.05);
+            if (front && !lid && abs(cx) <= 1.5 && y >= 4.0 && y <= 7.0) {
+              c = brass * (cx == -1.5 || y == 4.0 ? 0.75 : 1.05);
+              if (abs(cx) == 0.5 && y == 5.0) c = vec3(0.05);
             }
             if (face == 1.0) c = base * 0.6;
             return vec4(c, 0.0);
@@ -391,9 +402,9 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             bool rv = side ? ((ex == 1.0 && mod(y, 3.0) == 1.0) || ((y == 1.0 || y == 8.0 || y == 12.0) && mod(x, 3.0) == 1.0 && ex > 0.0))
                            : ((ex == 1.0 || ey == 1.0) && mod(x + y, 3.0) == 0.0 && ex >= 1.0 && ey >= 1.0);
             if (rv) c = base * 1.42 + 0.04;
-            if (front && !lid && x >= 6.0 && x <= 9.0 && y >= 4.0 && y <= 7.0) {
-              c = base * (x == 6.0 || y == 4.0 ? 0.55 : 0.8);
-              if ((x == 7.0 || x == 8.0) && y == 5.0) c = vec3(0.04);
+            if (front && !lid && abs(cx) <= 1.5 && y >= 4.0 && y <= 7.0) {
+              c = base * (cx == -1.5 || y == 4.0 ? 0.55 : 0.8);
+              if (abs(cx) == 0.5 && y == 5.0) c = vec3(0.04);
             }
             if (face == 1.0) c = base * 0.6;
             return vec4(c, 0.0);
@@ -772,8 +783,10 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             }
             if (glow > 0.0) bEmit = glow;
           } else if (bPat == P_CHEST) {
-            float cStyle = floor(bVar / 8.0 + 0.01);
-            vec4 ct = chestTexel(cStyle, bVar - 8.0 * cStyle, bFace, p, cell, col);
+            float cJoin = floor(bVar / 40.0 + 0.01);
+            float cRest = bVar - 40.0 * cJoin;
+            float cStyle = floor(cRest / 8.0 + 0.01);
+            vec4 ct = chestTexel(cStyle, cRest - 8.0 * cStyle, cJoin, bFace, p, cell, col);
             col = ct.rgb;
             detail = 1.0;
             if (ct.a > 0.0) bEmit = ct.a;

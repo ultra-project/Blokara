@@ -185,3 +185,91 @@ test('tonneau : fonds dans l\'axe du tonneau (bonde devant), douelles le long de
   assert.equal(variantOf(north, 1, 0, 0), 7);
   assert.equal(variantOf(north, 0, 1, 0), 6);
 });
+
+// --- Grands coffres ----------------------------------------------------------------------------------------
+import { chestPartner } from '../src/world/mesher.js';
+import { neighborChanged } from '../src/world/behaviors.js';
+import { doubleChest } from '../src/player/Player.js';
+
+function blockWorld(blocks = {}) {
+  return {
+    blocks,
+    getBlock(x, y, z) { return this.blocks[`${x},${y},${z}`] ?? 0; },
+    setBlock(x, y, z, n) { this.blocks[`${x},${y},${z}`] = n; return true; },
+  };
+}
+
+test('deux coffres côte à côte, même façade, forment un grand coffre', () => {
+  // Façade au sud (joueur qui regarde le nord) : la moitié « right » est à gauche du joueur (−x).
+  const single = withState(BLOCK.COFFRE, { facing: 's' });
+  const world = blockWorld({ '1,0,0': single });
+  const writes = placementFor({ num: BLOCK.COFFRE, x: 0, y: 0, z: 0, yaw: 0, world });
+  assert.equal(writes.length, 2);
+  const [mine, other] = writes;
+  assert.equal(BLOCK_DEFS[mine.num].state.type, 'right');
+  assert.equal(BLOCK_DEFS[other.num].state.type, 'left');
+  assert.ok(other.restate);
+  assert.deepEqual([other.x, other.z], [1, 0]);
+  // Chaque moitié pointe vers l'autre.
+  assert.deepEqual(chestPartner(BLOCK_DEFS[mine.num]), [1, 0]);
+  assert.deepEqual(chestPartner(BLOCK_DEFS[other.num]), [-1, 0]);
+  // Moitiés : caisse et couvercle prolongés jusqu'au joint, sans paroi au milieu.
+  const [body] = modelBoxes(BLOCK_DEFS[mine.num]);
+  assert.ok(body[3] === 1 || body[0] === 0, 'la caisse touche le bord du bloc côté jumelle');
+});
+
+test('pas de grand coffre : coffre d\'Élise, autre bloc, autre façade, accroupi, déjà jumelé', () => {
+  const cases = [
+    [BLOCK.COFFRE_ELISE, withState(BLOCK.COFFRE_ELISE, { facing: 's' }), {}],
+    [BLOCK.COFFRE, withState(BLOCK.COFFRE_PIEGE, { facing: 's' }), {}],
+    [BLOCK.COFFRE, withState(BLOCK.COFFRE, { facing: 'n' }), {}],
+    [BLOCK.COFFRE, withState(BLOCK.COFFRE, { facing: 's' }), { player: { sneaking: true } }],
+    [BLOCK.COFFRE, withState(BLOCK.COFFRE, { facing: 's', type: 'left' }), {}],
+  ];
+  for (const [num, neighbor, extra] of cases) {
+    const world = blockWorld({ '1,0,0': neighbor, '-1,0,0': neighbor });
+    const writes = placementFor({ num, x: 0, y: 0, z: 0, yaw: 0, world, ...extra });
+    assert.equal(writes.length, 1, BLOCK_DEFS[neighbor].name);
+    assert.equal(BLOCK_DEFS[writes[0].num].state.type ?? 'single', 'single');
+  }
+  assert.equal(BLOCK_DEFS[BLOCK.COFFRE_ELISE].base.states.type, undefined);
+  // Les coffres en cuivre et la malle se jumellent aussi.
+  for (const key of ['COFFRE_CUIVRE', 'COFFRE_CUIVRE_PATINE_CIRE', 'MALLE_VOYAGE', 'COFFRE_PIEGE']) {
+    const world = blockWorld({ '1,0,0': withState(BLOCK[key], { facing: 's' }) });
+    assert.equal(placementFor({ num: BLOCK[key], x: 0, y: 0, z: 0, yaw: 0, world }).length, 2, key);
+  }
+});
+
+test('une moitié dont la jumelle disparaît redevient un coffre seul', () => {
+  const left = withState(BLOCK.COFFRE, { facing: 's', type: 'left' });
+  const right = withState(BLOCK.COFFRE, { facing: 's', type: 'right' });
+  const world = blockWorld({ '0,0,0': right, '1,0,0': left });
+  neighborChanged({ world, x: 0, y: 0, z: 0, num: right });
+  assert.equal(world.getBlock(0, 0, 0), right); // jumelle toujours là
+  world.blocks['1,0,0'] = 0;
+  neighborChanged({ world, x: 0, y: 0, z: 0, num: right });
+  assert.equal(BLOCK_DEFS[world.getBlock(0, 0, 0)].state.type, 'single');
+});
+
+test('grand coffre : 54 cases qui écrivent dans les deux moitiés', () => {
+  const a = { slots: new Array(27).fill(null) }, b = { slots: new Array(27).fill(null) };
+  const be = doubleChest([{ be: a }, { be: b }], 'coffre');
+  assert.equal(be.slots.length, 54);
+  assert.ok(be.double);
+  be.slots[3] = { id: 'pomme', count: 2 };
+  be.slots[30] = { id: 'pain', count: 1 };
+  assert.equal(a.slots[3].id, 'pomme');
+  assert.equal(b.slots[3].id, 'pain');
+  assert.equal(be.slots.map((s) => s?.id ?? null).filter(Boolean).length, 2);
+  assert.ok(JSON.stringify(be.slots).includes('pain'));
+});
+
+test('le shader reçoit le côté de la jumelle (joint) en plus du style et du rôle', () => {
+  const right = withState(BLOCK.COFFRE_PIEGE, { facing: 's', type: 'right' });
+  const mesh = meshOne(right, false);
+  const vars = new Set();
+  for (let i = 0; i < mesh.info.length; i += 3) vars.add(Math.floor(mesh.info[i] / 64));
+  const joins = [...vars].map((v) => Math.floor(v / 40));
+  assert.ok(joins.every((j) => j === 1), `joint +x attendu : ${joins}`);
+  assert.ok([...vars].every((v) => Math.floor((v % 40) / 8) === 1), 'style piégé conservé');
+});
