@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L969"
+community: "BlockReader"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/BlockReader

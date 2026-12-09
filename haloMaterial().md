@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_5]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_6]] - `calls` [EXTRACTED]
 - [[halo()]] - `calls` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 

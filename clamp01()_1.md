@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "portal.js"
-location: "L41"
+community: "audio.test.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/audiotestjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
-- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[dot-set()_1]] - `calls` [EXTRACTED]
+- [[settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-itemColor()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
-- [[dot-spawn()]] - `calls` [INFERRED]
+- [[dot-lightAt()_4]] - `calls` [EXTRACTED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/itemArc

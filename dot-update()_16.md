@@ -1,24 +1,20 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "InventoryScreen"
-location: "L839"
+community: "ElytraFX"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/ElytraFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-render()_5]] - `calls` [EXTRACTED]
-- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
-- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
-- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
-- [[dot-updateLoader()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[dot-light()_1]] - `calls` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

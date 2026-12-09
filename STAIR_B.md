@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "structures/index.js"
+community: "withState"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/withState
 ---
 
 # STAIR_B
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[pyramid.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/withState

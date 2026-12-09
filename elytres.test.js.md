@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elytres.test.js"
 type: "code"
-community: "items.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # elytres.test.js
@@ -25,4 +25,4 @@ tags:
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

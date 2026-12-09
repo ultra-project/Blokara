@@ -1,18 +1,22 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "DayCycle.js"
-location: "L60"
+community: "PoleSlideFX"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/PoleSlideFX
 ---
 
 # .update()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-move()_1]] - `calls` [EXTRACTED]
+- [[dot-sliding()]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[heatColor()]] - `calls` [EXTRACTED]
+- [[lerp()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

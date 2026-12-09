@@ -12,11 +12,11 @@ tags:
 # FollowParentGoal
 
 ## Connections
-- [[dot-canContinue()_17]] - `method` [EXTRACTED]
-- [[dot-canStart()_22]] - `method` [EXTRACTED]
-- [[dot-constructor()_75]] - `method` [EXTRACTED]
-- [[dot-stop()_22]] - `method` [EXTRACTED]
-- [[dot-tick()_34]] - `method` [EXTRACTED]
+- [[dot-canContinue()_9]] - `method` [EXTRACTED]
+- [[dot-canStart()_10]] - `method` [EXTRACTED]
+- [[dot-constructor()_49]] - `method` [EXTRACTED]
+- [[dot-stop()_10]] - `method` [EXTRACTED]
+- [[dot-tick()_14]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

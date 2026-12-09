@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "items.js"
+community: "BLOCK_DEFS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # src_data_items
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[items.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/itemsjs
+#graphify/concept #graphify/EXTRACTED #community/BLOCK_DEFS

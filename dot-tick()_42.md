@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "buildGoals"
-location: "L592"
+community: "Mob.js"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_6]] - `calls` [EXTRACTED]
-- [[SwimGoal]] - `method` [EXTRACTED]
+- [[dot-chase()]] - `calls` [EXTRACTED]
+- [[RangedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Mobjs

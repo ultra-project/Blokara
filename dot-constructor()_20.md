@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "Throwables"
-location: "L43"
+community: "blockDecor.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/blockDecorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

@@ -2,7 +2,7 @@
 source_file: "src/world/blocks.js"
 type: "code"
 community: "Player"
-location: "L188"
+location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED

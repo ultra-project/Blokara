@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "audio.test.js"
-location: "L213"
+community: "rand"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/rand
 ---
 
 # .update()
 
 ## Connections
-- [[dot-sweep()_1]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[smooth()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/rand

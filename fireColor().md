@@ -12,7 +12,7 @@ tags:
 # fireColor()
 
 ## Connections
-- [[dot-update()_34]] - `calls` [EXTRACTED]
+- [[dot-update()_36]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
 - [[lerp()_1]] - `calls` [EXTRACTED]

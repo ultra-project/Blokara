@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ai-merveilles.js"
+community: "getItem"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/getItem
 ---
 
 # OX_STAGES
@@ -16,4 +16,4 @@ tags:
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

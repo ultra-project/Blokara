@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # modelBoxes()
@@ -18,9 +18,9 @@ tags:
 - [[boite-clapet.test.js]] - `imports` [EXTRACTED]
 - [[boxes()]] - `calls` [EXTRACTED]
 - [[boxes()_1]] - `calls` [EXTRACTED]
-- [[boxesOf()_1]] - `calls` [EXTRACTED]
-- [[boxesOf()]] - `calls` [EXTRACTED]
 - [[boxesOf()_2]] - `calls` [EXTRACTED]
+- [[boxesOf()]] - `calls` [EXTRACTED]
+- [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[chestBox()]] - `calls` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
@@ -46,6 +46,7 @@ tags:
 - [[solidBoxes()]] - `calls` [EXTRACTED]
 - [[splitStation()]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
+- [[stationFrame()]] - `calls` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
@@ -53,4 +54,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

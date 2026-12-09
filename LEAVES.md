@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/trees.js"
 type: "code"
-community: "asie.test.js"
+community: "nature.test.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/naturetestjs
 ---
 
 # LEAVES
@@ -16,4 +16,4 @@ tags:
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

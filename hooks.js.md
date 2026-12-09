@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "faune.js"
+community: "creatures-lot6c.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/faunejs
+  - community/creatures-lot6ctestjs
 ---
 
 # hooks.js
@@ -25,4 +25,4 @@ tags:
 - [[profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/faunejs
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6ctestjs

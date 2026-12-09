@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "BlockEntities.js"
+community: "Experience"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockEntitiesjs
+  - community/Experience
 ---
 
 # SMELT_XP
@@ -15,4 +15,4 @@ tags:
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[xp.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockEntitiesjs
+#graphify/code #graphify/EXTRACTED #community/Experience

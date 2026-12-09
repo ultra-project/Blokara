@@ -1,39 +1,33 @@
 ---
 type: community
-members: 26
+members: 20
 ---
 
 # enchanting.js
 
-**Members:** 26 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-attackEntity()]] - code - src/player/Player.js
-- [[ENCHANTMENTS]] - code - src/gameplay/enchanting.js
 - [[EXCLUSIVE]] - code - src/gameplay/enchanting.js
 - [[ROMAN]] - code - src/gameplay/enchanting.js
-- [[SHOCK_RADIUS]] - code - src/gameplay/masse.js
-- [[SMASH_MIN_FALL]] - code - src/gameplay/masse.js
 - [[TOOLS]] - code - src/gameplay/enchanting.js
+- [[addEventListener()_5]] - code - tests/trident-masse.test.js
 - [[applicableEnchants()]] - code - src/gameplay/enchanting.js
 - [[applyBook()]] - code - src/gameplay/enchanting.js
 - [[applyOffer()]] - code - src/gameplay/enchanting.js
-- [[armorEnchantReduction()]] - code - src/gameplay/enchanting.js
-- [[bonusDamage()]] - code - src/gameplay/enchanting.js
 - [[compatible()]] - code - src/gameplay/enchanting.js
 - [[countBookshelves()]] - code - src/gameplay/enchanting.js
-- [[enchantLevel()]] - code - src/gameplay/enchanting.js
 - [[enchantOffers()]] - code - src/gameplay/enchanting.js
 - [[enchanting.js]] - code - src/gameplay/enchanting.js
 - [[hashKey()]] - code - src/gameplay/enchanting.js
 - [[isEnchantable()]] - code - src/gameplay/enchanting.js
-- [[isSmash()]] - code - src/gameplay/masse.js
-- [[masse.js]] - code - src/gameplay/masse.js
+- [[mob()]] - code - tests/trident-masse.test.js
 - [[offerCosts()]] - code - src/gameplay/enchanting.js
 - [[rollEnchants()]] - code - src/gameplay/enchanting.js
-- [[smash()]] - code - src/gameplay/masse.js
-- [[smashBonus()]] - code - src/gameplay/masse.js
-- [[windBurstHeight()]] - code - src/gameplay/masse.js
+- [[setup()_4]] - code - tests/trident-masse.test.js
+- [[solid()]] - code - tests/trident-masse.test.js
+- [[tick()]] - code - tests/trident-masse.test.js
+- [[trident-masse.test.js]] - code - tests/trident-masse.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,27 +37,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Player.js]]
-- 12 edges to [[_COMMUNITY_survie.test.js]]
-- 9 edges to [[_COMMUNITY_InventoryScreen]]
-- 8 edges to [[_COMMUNITY_Player]]
-- 6 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 6 edges to [[_COMMUNITY_trident.js]]
-- 4 edges to [[_COMMUNITY_stations.js]]
-- 4 edges to [[_COMMUNITY_events.js]]
-- 3 edges to [[_COMMUNITY_obtention.test.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
-- 2 edges to [[_COMMUNITY_Vitals]]
-- 1 edge to [[_COMMUNITY_BlockEntities.js]]
-- 1 edge to [[_COMMUNITY_weather.test.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_citadelle.js]]
-- 1 edge to [[_COMMUNITY_treeFall.js]]
+- 13 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 12 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 8 edges to [[_COMMUNITY_Player.js]]
+- 5 edges to [[_COMMUNITY_stations.js]]
+- 4 edges to [[_COMMUNITY_withState]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_InventoryScreen]]
+- 3 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_treeFall.js]]
+- 2 edges to [[_COMMUNITY_elytres.js]]
+- 2 edges to [[_COMMUNITY_fishing.js]]
+- 2 edges to [[_COMMUNITY_trident.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_Weather]]
+- 1 edge to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
 
 ## Top bridge nodes
-- [[enchanting.js]] - degree 42, connects to 14 communities
-- [[enchantLevel()]] - degree 18, connects to 6 communities
+- [[enchanting.js]] - degree 42, connects to 12 communities
+- [[trident-masse.test.js]] - degree 20, connects to 10 communities
 - [[applyBook()]] - degree 10, connects to 5 communities
-- [[enchantOffers()]] - degree 9, connects to 4 communities
-- [[dot-attackEntity()]] - degree 8, connects to 3 communities
+- [[enchantOffers()]] - degree 9, connects to 3 communities
+- [[applyOffer()]] - degree 5, connects to 3 communities

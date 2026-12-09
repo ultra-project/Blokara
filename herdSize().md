@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "EntityManager"
+community: "EntityManager.js"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/EntityManagerjs
 ---
 
 # herdSize()
@@ -19,4 +19,4 @@ tags:
 - [[faune-marine.test.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

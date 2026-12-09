@@ -1,17 +1,17 @@
 ---
-source_file: "tests/coffres.test.js"
+source_file: "tests/nether.test.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L97"
+community: "crafting.js"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/craftingjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[coffres.test.js]] - `contains` [EXTRACTED]
+- [[nether.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

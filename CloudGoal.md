@@ -12,13 +12,13 @@ tags:
 # CloudGoal
 
 ## Connections
-- [[dot-canContinue()_27]] - `method` [EXTRACTED]
-- [[dot-canStart()_33]] - `method` [EXTRACTED]
-- [[dot-constructor()_97]] - `method` [EXTRACTED]
+- [[dot-canContinue()_20]] - `method` [EXTRACTED]
+- [[dot-canStart()_21]] - `method` [EXTRACTED]
+- [[dot-constructor()_69]] - `method` [EXTRACTED]
 - [[dot-roam()]] - `method` [EXTRACTED]
-- [[dot-start()_30]] - `method` [EXTRACTED]
-- [[dot-stop()_30]] - `method` [EXTRACTED]
-- [[dot-tick()_47]] - `method` [EXTRACTED]
+- [[dot-start()_19]] - `method` [EXTRACTED]
+- [[dot-stop()_21]] - `method` [EXTRACTED]
+- [[dot-tick()_26]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]

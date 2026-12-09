@@ -1,23 +1,17 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "World"
-location: "L262"
+community: "Weather"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/Weather
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_36]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/Weather

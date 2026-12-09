@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.js"
+community: "InventoryScreen.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/InventoryScreenjs
 ---
 
 # PAYMENTS
@@ -15,4 +15,4 @@ tags:
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[balise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

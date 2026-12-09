@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L162"
+community: "buildHeldItem"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/buildHeldItem
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

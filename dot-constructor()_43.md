@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "Atlas"
-location: "L42"
+community: "Preparation"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Atlas
+  - community/Preparation
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Atlas
+#graphify/code #graphify/EXTRACTED #community/Preparation

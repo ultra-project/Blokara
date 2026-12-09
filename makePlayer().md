@@ -1,18 +1,17 @@
 ---
-source_file: "tests/player.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "items.js"
-location: "L10"
+community: "BLOCK_DEFS"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # makePlayer()
 
 ## Connections
-- [[platform()]] - `calls` [EXTRACTED]
-- [[player.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

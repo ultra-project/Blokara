@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "merveilles.js"
+community: "getItem"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/getItem
 ---
 
 # SKULL_SPEED
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

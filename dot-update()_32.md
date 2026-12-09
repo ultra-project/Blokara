@@ -1,17 +1,25 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "blockTextures.js"
-location: "L110"
+community: "buildHeldItem"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/buildHeldItem
 ---
 
 # .update()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[addGlint()]] - `calls` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
+- [[applyArmor()]] - `calls` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[isEnchanted()]] - `calls` [EXTRACTED]
+- [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/trees.js"
 type: "code"
-community: "asie.test.js"
+community: "nature.test.js"
 location: "L563"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/naturetestjs
 ---
 
 # growTree()
@@ -21,4 +21,4 @@ tags:
 - [[treePlacement.js]] - `imports` [EXTRACTED]
 - [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

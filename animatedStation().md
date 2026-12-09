@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L45"
+community: "StationAnimations"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/StationAnimations
 ---
 
 # animatedStation()
 
 ## Connections
-- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "merveilles.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/getItem
 ---
 
 # merveilles.js
@@ -18,7 +18,7 @@ tags:
 - [[BLUE_SKULL_SPEED]] - `contains` [EXTRACTED]
 - [[CLOUD_GROW_TICKS]] - `imports` [EXTRACTED]
 - [[COPPER_BASE]] - `contains` [EXTRACTED]
-- [[DIRS6_1]] - `contains` [EXTRACTED]
+- [[DIRS6]] - `contains` [EXTRACTED]
 - [[ENTITY_RENDERERS]] - `imports` [EXTRACTED]
 - [[ENTITY_TICKERS]] - `imports` [EXTRACTED]
 - [[MOB_INTERACTIONS]] - `imports` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[SKULL_WITHER]] - `contains` [EXTRACTED]
 - [[SNOWBALL_GROWTH]] - `contains` [EXTRACTED]
 - [[SOLID_AT()]] - `contains` [EXTRACTED]
-- [[SOUL_1]] - `contains` [EXTRACTED]
+- [[SOUL]] - `contains` [EXTRACTED]
 - [[STATUE_CHANCE]] - `contains` [EXTRACTED]
 - [[SULFUR_CAP]] - `contains` [EXTRACTED]
 - [[ai-merveilles.js]] - `re_exports` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[canStandAt()]] - `imports` [EXTRACTED]
 - [[clearSkulls()]] - `contains` [EXTRACTED]
 - [[consume()_1]] - `contains` [EXTRACTED]
-- [[creative()]] - `contains` [EXTRACTED]
+- [[creative()_1]] - `contains` [EXTRACTED]
 - [[creatures-lot6e.test.js]] - `imports_from` [EXTRACTED]
 - [[disposeModel()]] - `imports` [EXTRACTED]
 - [[dropAt()]] - `contains` [EXTRACTED]
@@ -51,15 +51,15 @@ tags:
 - [[findWitherFrame()]] - `contains` [EXTRACTED]
 - [[freezeGolem()]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[growCloud()]] - `contains` [EXTRACTED]
 - [[guardSpot()]] - `imports` [EXTRACTED]
 - [[hooks.js]] - `imports_from` [EXTRACTED]
 - [[hydrateTick()]] - `contains` [EXTRACTED]
-- [[isWater()_2]] - `contains` [EXTRACTED]
+- [[isWater()]] - `contains` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[keyOf()_1]] - `contains` [EXTRACTED]
+- [[keyOf()]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pendingSkulls()]] - `contains` [EXTRACTED]
 - [[registerItemUse()]] - `imports` [EXTRACTED]
@@ -79,4 +79,4 @@ tags:
 - [[tryBuildGolem()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

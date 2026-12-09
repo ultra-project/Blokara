@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[dot-getVolume()]] - `calls` [INFERRED]
-- [[dot-play()_2]] - `calls` [INFERRED]
-- [[dot-play()_1]] - `calls` [INFERRED]
+- [[dot-play()_3]] - `calls` [INFERRED]
+- [[dot-play()]] - `calls` [INFERRED]
 - [[dot-resume()]] - `calls` [INFERRED]
 - [[dot-setVolume()]] - `calls` [INFERRED]
-- [[dot-start()_33]] - `calls` [INFERRED]
-- [[dot-stop()_33]] - `calls` [INFERRED]
+- [[dot-start()]] - `calls` [INFERRED]
+- [[dot-stop()_32]] - `calls` [INFERRED]
 - [[dot-suspend()]] - `calls` [INFERRED]
 - [[Ambience]] - `calls` [EXTRACTED]
 - [[AudioEngine]] - `calls` [EXTRACTED]
@@ -35,6 +35,6 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
 - [[safeLocalStorage()]] - `calls` [EXTRACTED]
-- [[update()_1]] - `indirect_call` [INFERRED]
+- [[update()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

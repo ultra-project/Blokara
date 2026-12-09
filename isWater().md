@@ -1,22 +1,19 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/gameplay/merveilles.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L94"
+community: "getItem"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/getItem
 ---
 
 # isWater()
 
 ## Connections
-- [[isMoist()]] - `calls` [EXTRACTED]
-- [[levelAt()]] - `calls` [EXTRACTED]
-- [[simulation-hooks.js]] - `imports` [EXTRACTED]
-- [[simulation.js]] - `contains` [EXTRACTED]
-- [[simulation.test.js]] - `indirect_call` [INFERRED]
-- [[waterBeside()]] - `calls` [EXTRACTED]
+- [[hydrateTick()]] - `calls` [EXTRACTED]
+- [[keyOf()]] - `calls` [EXTRACTED]
+- [[merveilles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/getItem

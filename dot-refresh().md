@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/waterfalls.js"
 type: "code"
-community: "WaterfallFX"
+community: "FLAG"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterfallFX
+  - community/FLAG
 ---
 
 # .refresh()
 
 ## Connections
-- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterfallFX
+#graphify/code #graphify/EXTRACTED #community/FLAG

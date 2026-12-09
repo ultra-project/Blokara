@@ -1,19 +1,22 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "LookAtPlayerGoal"
-location: "L164"
+community: "StationAnimations"
+location: "L339"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LookAtPlayerGoal
+  - community/StationAnimations
 ---
 
 # .near()
 
 ## Connections
-- [[dot-canContinue()_8]] - `calls` [EXTRACTED]
-- [[dot-canStart()_10]] - `calls` [EXTRACTED]
-- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-brewBubble()]] - `calls` [EXTRACTED]
+- [[dot-emptied()]] - `calls` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
+- [[dot-toss()]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

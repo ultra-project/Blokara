@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "music.js"
-location: "L366"
+community: "CopperGolemGoal"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/CopperGolemGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[dot-play()_2]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[initAudioAndParticles()]] - `calls` [INFERRED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/CopperGolemGoal

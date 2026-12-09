@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "BlockEntities.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockEntitiesjs
+  - community/BLOCK_DEFS
 ---
 
 # BlockEntities.js
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
+- [[BUBBLE]] - `contains` [EXTRACTED]
 - [[BlockEntities]] - `contains` [EXTRACTED]
 - [[CONTAINER_KEYS]] - `contains` [EXTRACTED]
 - [[CONTAINER_SIZE]] - `contains` [EXTRACTED]
@@ -24,16 +25,19 @@ tags:
 - [[SHARED]] - `contains` [EXTRACTED]
 - [[SMELT_SECONDS]] - `imports` [EXTRACTED]
 - [[SMELT_XP]] - `imports` [EXTRACTED]
+- [[alambic-events.test.js]] - `imports_from` [EXTRACTED]
 - [[balise.test.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[boite-clapet.test.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6e.test.js]] - `imports_from` [EXTRACTED]
+- [[events]] - `imports` [EXTRACTED]
+- [[events.js]] - `imports_from` [EXTRACTED]
 - [[fire.test.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[fuelValue()]] - `imports` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -53,4 +57,4 @@ tags:
 - [[withState()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockEntitiesjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

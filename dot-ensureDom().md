@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-next()]] - `calls` [EXTRACTED]
-- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[dot-resize()_1]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L92"
+community: "WorldMap"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/WorldMap
 ---
 
 # .close()
 
 ## Connections
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[dot-constructor()_30]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/WorldMap

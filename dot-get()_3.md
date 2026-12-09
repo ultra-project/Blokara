@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "BlockEntities"
-location: "L68"
+community: "Keybinds"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockEntities
+  - community/Keybinds
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockEntities
+#graphify/code #graphify/EXTRACTED #community/Keybinds

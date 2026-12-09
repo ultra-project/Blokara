@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/weaponFX.js"
 type: "code"
-community: "particles.js"
+community: "FLAG"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/FLAG
 ---
 
 # LOYAL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[weaponFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/FLAG

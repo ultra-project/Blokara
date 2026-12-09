@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: "enchanting.js"
+community: "Player.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantingjs
+  - community/Playerjs
 ---
 
 # SHOCK_RADIUS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[masse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

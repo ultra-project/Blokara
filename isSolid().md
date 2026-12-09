@@ -2,7 +2,7 @@
 source_file: "src/world/blocks.js"
 type: "code"
 community: "World"
-location: "L180"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -18,8 +18,8 @@ tags:
 - [[dot-isSolidAt()]] - `calls` [EXTRACTED]
 - [[dot-obstacleDistance()]] - `calls` [EXTRACTED]
 - [[dot-standY()]] - `calls` [EXTRACTED]
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_18]] - `calls` [EXTRACTED]
+- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]

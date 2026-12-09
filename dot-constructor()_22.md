@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "FletriGoal"
-location: "L375"
+community: "particles.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FletriGoal
+  - community/particlesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FletriGoal
+#graphify/code #graphify/EXTRACTED #community/particlesjs

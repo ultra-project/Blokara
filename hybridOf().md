@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "EntityManager.js"
+community: "elise-entities.test.js"
 location: "L571"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/elise-entitiestestjs
 ---
 
 # hybridOf()
@@ -19,4 +19,4 @@ tags:
 - [[pairKey()]] - `calls` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

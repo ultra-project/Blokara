@@ -2,7 +2,7 @@
 source_file: "src/render/stationAnimations.js"
 type: "code"
 community: "stationAnimations.js"
-location: "L225"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-build()_8]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_7]] - `calls` [EXTRACTED]
-- [[haloTexture()_1]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_9]] - `calls` [EXTRACTED]
+- [[haloTexture()]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

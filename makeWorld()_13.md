@@ -1,17 +1,23 @@
 ---
-source_file: "tests/entity.test.js"
+source_file: "tests/survie.test.js"
 type: "code"
-community: "entity.test.js"
-location: "L25"
+community: "Chunk"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/Chunk
 ---
 
 # makeWorld()
 
 ## Connections
-- [[entity.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[survie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/Chunk

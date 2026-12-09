@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-allow()]] - `method` [EXTRACTED]
-- [[dot-constructor()_104]] - `calls` [EXTRACTED]
-- [[dot-constructor()_105]] - `method` [EXTRACTED]
+- [[dot-constructor()_15]] - `calls` [EXTRACTED]
+- [[dot-constructor()_16]] - `method` [EXTRACTED]
 - [[AudioEngine.js]] - `imports` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[pools.js]] - `contains` [EXTRACTED]

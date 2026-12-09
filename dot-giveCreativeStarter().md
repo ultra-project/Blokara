@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
+community: "elytres.js"
 location: "L167"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Player
+  - community/elytresjs
 ---
 
 # .giveCreativeStarter()
 
 ## Connections
-- [[dot-get()_2]] - `calls` [INFERRED]
-- [[dot-set()_5]] - `calls` [INFERRED]
+- [[dot-get()_7]] - `calls` [INFERRED]
+- [[dot-set()_8]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Player
+#graphify/code #graphify/INFERRED #community/elytresjs

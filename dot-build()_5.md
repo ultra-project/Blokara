@@ -1,19 +1,41 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "rand"
-location: "L160"
+community: "InventoryScreen"
+location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/InventoryScreen
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_92]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[noiseBuffer()]] - `calls` [EXTRACTED]
+- [[dot-arrayRef()]] - `calls` [EXTRACTED]
+- [[dot-avatarHtml()]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
+- [[dot-buildAchievements()]] - `calls` [EXTRACTED]
+- [[dot-buildCreative()]] - `calls` [EXTRACTED]
+- [[dot-fit()]] - `calls` [EXTRACTED]
+- [[dot-invRef()]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[dot-open()_5]] - `calls` [EXTRACTED]
+- [[dot-paintOver()]] - `calls` [EXTRACTED]
+- [[dot-placeBook()]] - `calls` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [EXTRACTED]
+- [[dot-renderBook()]] - `calls` [EXTRACTED]
+- [[dot-stationOptions()]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[beaconPyramid()]] - `calls` [EXTRACTED]
+- [[findRecipe()]] - `calls` [EXTRACTED]
+- [[fuelValue()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
+- [[iconURL()]] - `calls` [EXTRACTED]
+- [[keepContents()]] - `calls` [EXTRACTED]
+- [[powerButton()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

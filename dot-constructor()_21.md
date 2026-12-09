@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "Fireball"
-location: "L22"
+community: "Vitals"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/Vitals
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/Vitals

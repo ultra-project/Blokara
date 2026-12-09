@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
+community: "elytres.js"
 location: "L1062"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/elytresjs
 ---
 
 # .useDurability()
@@ -15,12 +15,12 @@ tags:
 - [[dot-attackEntity()]] - `calls` [EXTRACTED]
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[dot-changed()]] - `calls` [INFERRED]
-- [[dot-damage()]] - `calls` [EXTRACTED]
-- [[dot-get()_2]] - `calls` [INFERRED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
+- [[dot-get()_7]] - `calls` [INFERRED]
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
-- [[dot-set()_5]] - `calls` [INFERRED]
+- [[dot-set()_8]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 - [[ignoresWear()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/elytresjs

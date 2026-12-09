@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "mannequin.test.js"
+community: "fonctionnels.js"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/fonctionnelsjs
 ---
 
 # lowerOf()
@@ -15,4 +15,4 @@ tags:
 - [[mannequin.js]] - `contains` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

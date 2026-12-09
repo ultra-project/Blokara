@@ -1,24 +1,17 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "blockDecor.js"
-location: "L169"
+community: "Weather"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/Weather
 ---
 
 # .build()
 
 ## Connections
-- [[dot-update()_4]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
-- [[frontOf()]] - `calls` [EXTRACTED]
-- [[iconCanvas()]] - `calls` [EXTRACTED]
-- [[paintingCanvas()]] - `calls` [EXTRACTED]
-- [[plane()]] - `calls` [EXTRACTED]
-- [[signCanvas()]] - `calls` [EXTRACTED]
-- [[texture()]] - `calls` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/Weather

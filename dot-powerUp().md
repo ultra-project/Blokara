@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "balise.js"
+community: "beaconBeams.js"
 location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/beaconBeamsjs
 ---
 
 # .powerUp()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
+- [[dot-burst()_2]] - `calls` [EXTRACTED]
 - [[dot-launchRing()]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

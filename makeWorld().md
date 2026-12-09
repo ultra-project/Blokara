@@ -1,17 +1,17 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/blocks.test.js"
 type: "code"
-community: "items.js"
-location: "L26"
+community: "BLOCK_DEFS"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # makeWorld()
 
 ## Connections
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[blocks.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

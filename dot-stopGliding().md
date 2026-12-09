@@ -12,8 +12,8 @@ tags:
 # .stopGliding()
 
 ## Connections
-- [[dot-die()]] - `calls` [EXTRACTED]
-- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 

@@ -1,20 +1,23 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "music.js"
-location: "L382"
+community: "World"
+location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/World
 ---
 
 # .update()
 
 ## Connections
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()_2]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [EXTRACTED]
+- [[dot-update()_34]] - `calls` [INFERRED]
+- [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/World

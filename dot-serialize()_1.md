@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "WeatherState"
-location: "L412"
+community: "enchantGlint.js"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/enchantGlintjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()]] - `calls` [INFERRED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[round2()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/enchantGlintjs

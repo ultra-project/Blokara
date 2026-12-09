@@ -1,25 +1,25 @@
 ---
 source_file: "src/render/waterfalls.js"
 type: "code"
-community: "WaterfallFX"
+community: "FLAG"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WaterfallFX
+  - community/FLAG
 ---
 
 # WaterfallFX
 
 ## Connections
-- [[dot-constructor()_44]] - `method` [EXTRACTED]
+- [[dot-constructor()_9]] - `method` [EXTRACTED]
 - [[dot-emitLava()]] - `method` [EXTRACTED]
 - [[dot-emitWater()]] - `method` [EXTRACTED]
 - [[dot-refresh()]] - `method` [EXTRACTED]
-- [[dot-update()_11]] - `method` [EXTRACTED]
+- [[dot-update()_3]] - `method` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WaterfallFX
+#graphify/code #graphify/EXTRACTED #community/FLAG

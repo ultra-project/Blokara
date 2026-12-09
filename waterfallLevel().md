@@ -12,7 +12,7 @@ tags:
 # waterfallLevel()
 
 ## Connections
-- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[smooth()_3]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]

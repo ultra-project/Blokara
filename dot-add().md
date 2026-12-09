@@ -1,24 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Player"
-location: "L35"
+community: "Experience"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/Experience
 ---
 
 # .add()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-restore()_1]] - `calls` [INFERRED]
-- [[dot-spawnDrop()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[maxStack()]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[pointsToNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/Experience

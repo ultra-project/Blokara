@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/render/weaponFX.js"
 type: "code"
-community: "SurvivalHud"
-location: "L26"
+community: "WeaponFX"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SurvivalHud
+  - community/WeaponFX
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-light()]] - `calls` [EXTRACTED]
+- [[WeaponFX]] - `method` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SurvivalHud
+#graphify/code #graphify/EXTRACTED #community/WeaponFX

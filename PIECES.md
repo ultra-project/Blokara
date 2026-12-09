@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "mannequins.js"
+community: "armorModel.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/armorModeljs
 ---
 
 # PIECES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[armorModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

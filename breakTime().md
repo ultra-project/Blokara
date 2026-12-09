@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "crafting.js"
+community: "gameplay.test.js"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/gameplaytestjs
 ---
 
 # breakTime()
@@ -18,4 +18,4 @@ tags:
 - [[crafting.js]] - `contains` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/gameplaytestjs

@@ -1,23 +1,23 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockAnimations.test.js"
+community: "BlockAnimations"
 location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/BlockAnimations
 ---
 
 # .updatePops()
 
 ## Connections
 - [[dot-finishPop()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
 - [[dot-meshed()]] - `calls` [EXTRACTED]
-- [[dot-place()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[dot-place()_4]] - `calls` [EXTRACTED]
+- [[dot-update()_45]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
-- [[easeOutBack()_2]] - `calls` [EXTRACTED]
+- [[easeOutBack()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

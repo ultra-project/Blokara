@@ -12,14 +12,14 @@ tags:
 # FugitiveGoal
 
 ## Connections
-- [[dot-canContinue()_1]] - `method` [EXTRACTED]
-- [[dot-canStart()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_13]] - `method` [EXTRACTED]
-- [[dot-near()_2]] - `method` [EXTRACTED]
-- [[dot-pick()_2]] - `method` [EXTRACTED]
-- [[dot-start()_2]] - `method` [EXTRACTED]
-- [[dot-stop()_2]] - `method` [EXTRACTED]
-- [[dot-tick()_5]] - `method` [EXTRACTED]
+- [[dot-canContinue()_28]] - `method` [EXTRACTED]
+- [[dot-canStart()_33]] - `method` [EXTRACTED]
+- [[dot-constructor()_115]] - `method` [EXTRACTED]
+- [[dot-near()_6]] - `method` [EXTRACTED]
+- [[dot-pick()_5]] - `method` [EXTRACTED]
+- [[dot-start()_32]] - `method` [EXTRACTED]
+- [[dot-stop()_30]] - `method` [EXTRACTED]
+- [[dot-tick()_49]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

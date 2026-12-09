@@ -12,7 +12,7 @@ tags:
 # .updateTarget()
 
 ## Connections
-- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[outlineGeometry()]] - `calls` [EXTRACTED]
 - [[raycastVoxels()]] - `calls` [EXTRACTED]

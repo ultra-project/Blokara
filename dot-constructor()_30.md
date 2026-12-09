@@ -1,17 +1,22 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "ItemPreview"
-location: "L14"
+community: "WorldMap"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/WorldMap
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[dot-local()]] - `calls` [EXTRACTED]
+- [[dot-recenter()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
+- [[zoomAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/WorldMap

@@ -1,20 +1,21 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "rand"
-location: "L104"
+community: "mannequins.js"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/mannequinsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_93]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[noiseBuffer()]] - `calls` [EXTRACTED]
-- [[patterBuffer()]] - `calls` [EXTRACTED]
+- [[dot-applyPose()]] - `calls` [EXTRACTED]
+- [[dot-geo()]] - `calls` [EXTRACTED]
+- [[dot-rigAt()]] - `calls` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

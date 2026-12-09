@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "BlockEntities.js"
-location: "L132"
+community: "BLOCK_DEFS"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockEntitiesjs
+  - community/BLOCK_DEFS
 ---
 
 # syncFurnaceLit()
 
 ## Connections
-- [[dot-tick()_51]] - `calls` [EXTRACTED]
+- [[dot-tick()]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockEntitiesjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

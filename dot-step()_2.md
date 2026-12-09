@@ -1,18 +1,30 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "Body"
-location: "L81"
+community: "StationAnimations"
+location: "L961"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/StationAnimations
 ---
 
 # .step()
 
 ## Connections
-- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-stepAlembic()]] - `calls` [EXTRACTED]
+- [[dot-stepAnvil()]] - `calls` [EXTRACTED]
+- [[dot-stepCartography()]] - `calls` [EXTRACTED]
+- [[dot-stepFletching()]] - `calls` [EXTRACTED]
+- [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
+- [[dot-stepLoom()]] - `calls` [EXTRACTED]
+- [[dot-stepShatter()]] - `calls` [EXTRACTED]
+- [[dot-stepSmithing()]] - `calls` [EXTRACTED]
+- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
+- [[dot-stepToss()]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

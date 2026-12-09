@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blocs.js]] - `contains` [EXTRACTED]
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
 - [[phareTick()]] - `calls` [EXTRACTED]
 

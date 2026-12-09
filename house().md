@@ -12,7 +12,7 @@ tags:
 # house()
 
 ## Connections
-- [[int()]] - `calls` [EXTRACTED]
+- [[int()_1]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[planVillage()]] - `calls` [EXTRACTED]
 - [[village.js]] - `contains` [EXTRACTED]

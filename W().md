@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-ensureRenderer()]] - `indirect_call` [INFERRED]
-- [[dot-get()_5]] - `calls` [EXTRACTED]
-- [[dot-set()_9]] - `calls` [EXTRACTED]
+- [[dot-get()]] - `calls` [EXTRACTED]
+- [[dot-set()]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[kelpSide()]] - `calls` [EXTRACTED]
 - [[tileNoiseBase()]] - `calls` [EXTRACTED]

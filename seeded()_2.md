@@ -1,18 +1,18 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "src/gameplay/commerce.js"
 type: "code"
-community: "items.js"
-location: "L43"
+community: "commerce.js"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/commercejs
 ---
 
 # seeded()
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()_1]] - `calls` [EXTRACTED]
+- [[commerce.js]] - `contains` [EXTRACTED]
+- [[offersFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/commercejs

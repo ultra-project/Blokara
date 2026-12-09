@@ -12,9 +12,9 @@ tags:
 # drawRail()
 
 ## Connections
-- [[dot-set()_2]] - `calls` [INFERRED]
+- [[dot-set()_9]] - `calls` [INFERRED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[sh()]] - `calls` [EXTRACTED]
+- [[sh()_1]] - `calls` [EXTRACTED]
 - [[spritePixels()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/spritePixels

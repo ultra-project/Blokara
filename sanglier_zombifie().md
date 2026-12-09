@@ -12,8 +12,8 @@ tags:
 # sanglier_zombifie()
 
 ## Connections
-- [[lum()]] - `calls` [EXTRACTED]
-- [[mix()]] - `calls` [EXTRACTED]
+- [[lum()_1]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()_1]] - `calls` [EXTRACTED]
 - [[retintAll()]] - `calls` [EXTRACTED]

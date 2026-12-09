@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Player.js"
+community: "InventoryScreen"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/InventoryScreen
 ---
 
 # .armorRef()
@@ -16,4 +16,4 @@ tags:
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[fitsSlot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "EntityManager.js"
+community: "elise-entities.test.js"
 location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/elise-entitiestestjs
 ---
 
 # ELISE_CIVIL_CAP
@@ -16,4 +16,4 @@ tags:
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/rampes.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L25"
+community: "EntityManager"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/EntityManager
 ---
 
 # makeWorld()
 
 ## Connections
-- [[rampes.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

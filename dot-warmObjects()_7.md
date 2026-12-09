@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L1044"
+community: "beaconBeams.js"
+location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/beaconBeamsjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[haloMaterial()_1]] - `calls` [EXTRACTED]
-- [[hotMaterial()]] - `calls` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

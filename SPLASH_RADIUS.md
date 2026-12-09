@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "events.js"
+community: "itemUse.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/itemUsejs
 ---
 
 # SPLASH_RADIUS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[throwables.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/itemUsejs

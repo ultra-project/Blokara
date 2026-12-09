@@ -1,22 +1,20 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "Mannequins"
-location: "L220"
+community: "Vehicle.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/Vehiclejs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-build()_9]] - `calls` [EXTRACTED]
-- [[dot-dispose()_9]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_43]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
-- [[isMannequin()_1]] - `calls` [EXTRACTED]
+- [[dot-collides()_1]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
+- [[collisionBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

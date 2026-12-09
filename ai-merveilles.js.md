@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ai-merveilles.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/getItem
 ---
 
 # ai-merveilles.js
@@ -45,11 +45,11 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findGround()]] - `imports` [EXTRACTED]
 - [[floorBelow()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[guardSpot()]] - `contains` [EXTRACTED]
 - [[headPos()]] - `contains` [EXTRACTED]
 - [[hoverHeight()]] - `contains` [EXTRACTED]
-- [[insertInto()]] - `contains` [EXTRACTED]
+- [[insertInto()_1]] - `contains` [EXTRACTED]
 - [[isCopperChest()]] - `contains` [EXTRACTED]
 - [[isTargetChest()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[sulfurKind()]] - `contains` [EXTRACTED]
 - [[sulfurPhysics()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

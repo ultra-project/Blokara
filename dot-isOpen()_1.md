@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "BookScreen"
-location: "L95"
+community: "WorldMap"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/WorldMap
 ---
 
 # .isOpen()
 
 ## Connections
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/WorldMap

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/workflows/pages.yml"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "pages.yml"
-location: "L27"
+community: "heldItem.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pagesyml
+  - community/heldItemjs
 ---
 
 # cache
 
 ## Connections
-- [[with_1]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pagesyml
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

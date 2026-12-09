@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "Player"
+community: "elytres.js"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/elytresjs
 ---
 
 # ignoresWear()
 
 ## Connections
-- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[elytres.js]] - `imports` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[wearElytra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/elytresjs

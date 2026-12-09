@@ -1,8 +1,8 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/audio/ambience.js"
 type: "code"
 community: "rand"
-location: "L96"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,8 @@ tags:
 # .constructor()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/rand

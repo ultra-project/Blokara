@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "blockDecor.js"
-location: "L162"
+community: "Weather"
+location: "L828"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/Weather
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-update()_4]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/Weather

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "ai.js"
+community: "events.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/eventsjs
 ---
 
 # IS_WATER
@@ -19,4 +19,4 @@ tags:
 - [[blockReader.js]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,22 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L95"
+community: "LucineGoal"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-add()_2]] - `calls` [EXTRACTED]
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
-- [[blockKey()]] - `calls` [EXTRACTED]
-- [[isHostile()]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

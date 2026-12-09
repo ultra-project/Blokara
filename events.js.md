@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[Arrow.js]] - `imports_from` [EXTRACTED]
+- [[BlockEntities.js]] - `imports_from` [EXTRACTED]
 - [[BookScreen.js]] - `imports_from` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
@@ -27,6 +28,7 @@ tags:
 - [[ai-merveilles.js]] - `imports_from` [EXTRACTED]
 - [[ai-profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[ai.js]] - `imports_from` [EXTRACTED]
+- [[alambic-events.test.js]] - `imports_from` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[balise.js]] - `imports_from` [EXTRACTED]

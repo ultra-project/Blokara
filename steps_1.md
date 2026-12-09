@@ -12,7 +12,7 @@ tags:
 # steps
 
 ## Connections
-- [[build_1]] - `contains` [EXTRACTED]
+- [[build]] - `contains` [EXTRACTED]
 - [[run_1]] - `contains` [EXTRACTED]
 - [[uses_2]] - `contains` [EXTRACTED]
 - [[with_1]] - `contains` [EXTRACTED]

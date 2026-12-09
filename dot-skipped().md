@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ai-merveilles.js"
+community: "CopperGolemGoal"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/CopperGolemGoal
 ---
 
 # .skipped()
 
 ## Connections
-- [[dot-plan()]] - `calls` [EXTRACTED]
+- [[dot-plan()_2]] - `calls` [EXTRACTED]
 - [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/CopperGolemGoal

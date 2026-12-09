@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "survie.test.js"
+community: "Experience"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/Experience
 ---
 
 # .dropOnDeath()
 
 ## Connections
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[dot-reset()_1]] - `calls` [EXTRACTED]
 - [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/Experience

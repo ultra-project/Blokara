@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[applyBook()]] - `calls` [EXTRACTED]
 - [[enchanting.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[isEnchantable()]] - `calls` [EXTRACTED]
 - [[rollEnchants()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]

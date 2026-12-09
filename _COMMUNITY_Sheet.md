@@ -8,11 +8,11 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[dot-close()_5]] - code - src/ui/Menus.js
+- [[dot-close()_3]] - code - src/ui/Menus.js
 - [[dot-confirm()]] - code - src/ui/Menus.js
-- [[dot-constructor()_48]] - code - src/ui/Menus.js
-- [[dot-isOpen()_3]] - code - src/ui/Menus.js
-- [[dot-show()_1]] - code - src/ui/Menus.js
+- [[dot-constructor()_44]] - code - src/ui/Menus.js
+- [[dot-isOpen()_2]] - code - src/ui/Menus.js
+- [[dot-show()]] - code - src/ui/Menus.js
 - [[Sheet]] - code - src/ui/Menus.js
 
 ## Live Query (requires Dataview plugin)
@@ -28,4 +28,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Sheet]] - degree 7, connects to 2 communities
-- [[dot-show()_1]] - degree 3, connects to 1 community
+- [[dot-show()]] - degree 3, connects to 1 community

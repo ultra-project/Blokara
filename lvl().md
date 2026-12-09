@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "BlockEntities.js"
+community: "potions.js"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockEntitiesjs
+  - community/potionsjs
 ---
 
 # lvl()
@@ -18,4 +18,4 @@ tags:
 - [[speedFactor()]] - `calls` [EXTRACTED]
 - [[strengthBonus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockEntitiesjs
+#graphify/code #graphify/EXTRACTED #community/potionsjs

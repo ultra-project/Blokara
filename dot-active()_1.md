@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Mob"
-location: "L46"
+community: "AchievementsView.js"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/AchievementsViewjs
 ---
 
 # .active()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

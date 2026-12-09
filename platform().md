@@ -1,18 +1,18 @@
 ---
 source_file: "tests/player.test.js"
 type: "code"
-community: "items.js"
+community: "armorModel.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/armorModeljs
 ---
 
 # platform()
 
 ## Connections
-- [[makePlayer()]] - `calls` [EXTRACTED]
+- [[makePlayer()_2]] - `calls` [EXTRACTED]
 - [[player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-add()_6]] - `calls` [EXTRACTED]
 - [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-land()]] - `calls` [EXTRACTED]
 - [[dot-release()_1]] - `calls` [EXTRACTED]
 - [[dot-sliding()]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]

@@ -1,18 +1,19 @@
 ---
-source_file: "tests/voltite-machines.test.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "World"
-location: "L53"
+community: "asie.test.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/asietestjs
 ---
 
 # key()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [INFERRED]
-- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
+- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
+- [[census()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/asietestjs

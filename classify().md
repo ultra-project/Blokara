@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "ai.js"
+community: "events.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/eventsjs
 ---
 
 # classify()
@@ -16,4 +16,4 @@ tags:
 - [[findPath()]] - `calls` [EXTRACTED]
 - [[pathfinding.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

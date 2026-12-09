@@ -50,6 +50,7 @@ tags:
 - [[achievements.js]] - `imports_from` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports_from` [EXTRACTED]
 - [[ai.js]] - `imports_from` [EXTRACTED]
+- [[alambic-events.test.js]] - `imports_from` [EXTRACTED]
 - [[asie.js]] - `imports_from` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]

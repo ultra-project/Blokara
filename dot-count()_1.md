@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "ChestAnimations"
-location: "L252"
+community: "getItem"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/getItem
 ---
 
 # .count()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/getItem

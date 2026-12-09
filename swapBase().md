@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[axeResult()]] - `calls` [EXTRACTED]
 - [[blocs.js]] - `contains` [EXTRACTED]
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
 - [[waxResult()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

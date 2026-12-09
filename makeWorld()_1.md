@@ -1,17 +1,17 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/mannequin.test.js"
 type: "code"
-community: "items.js"
-location: "L21"
+community: "BLOCK_DEFS"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[mannequin.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

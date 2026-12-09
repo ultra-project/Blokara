@@ -1,12 +1,12 @@
 ---
 source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "events.js"
+community: "enchanting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/enchantingjs
 ---
 
 # trident-masse.test.js
@@ -33,4 +33,4 @@ tags:
 - [[trident.js]] - `dynamic_import` [EXTRACTED]
 - [[weather.js_1]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

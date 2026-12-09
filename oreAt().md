@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/underground.js"
 type: "code"
-community: "structures/index.js"
+community: "withState"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/withState
 ---
 
 # oreAt()
@@ -17,4 +17,4 @@ tags:
 - [[quarries.js]] - `imports` [EXTRACTED]
 - [[underground.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/withState

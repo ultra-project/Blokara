@@ -1,23 +1,23 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L704"
+community: "StationAnimations"
+location: "L733"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/StationAnimations
 ---
 
 # .shatter()
 
 ## Connections
-- [[dot-light()_3]] - `calls` [EXTRACTED]
-- [[dot-near()_7]] - `calls` [EXTRACTED]
+- [[dot-light()_2]] - `calls` [EXTRACTED]
+- [[dot-near()_3]] - `calls` [EXTRACTED]
 - [[dot-spark()_1]] - `calls` [EXTRACTED]
 - [[dot-squareRing()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
-- [[boxesOf()_2]] - `calls` [EXTRACTED]
+- [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[center()]] - `calls` [EXTRACTED]
 - [[geometryFrom()_2]] - `calls` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[splitStation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

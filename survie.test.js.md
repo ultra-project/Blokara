@@ -1,12 +1,12 @@
 ---
 source_file: "tests/survie.test.js"
 type: "code"
-community: "survie.test.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/BLOCK_DEFS
 ---
 
 # survie.test.js
@@ -57,12 +57,12 @@ tags:
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[fishing.js]] - `imports_from` [EXTRACTED]
 - [[fortuneDrops()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[growFruit()]] - `imports` [EXTRACTED]
 - [[ignoresWear()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_19]] - `contains` [EXTRACTED]
+- [[makeWorld()_13]] - `contains` [EXTRACTED]
 - [[maxDurability()]] - `imports` [EXTRACTED]
 - [[miningMultiplier()]] - `imports` [EXTRACTED]
 - [[mobXp()]] - `imports` [EXTRACTED]
@@ -94,4 +94,4 @@ tags:
 - [[xp.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

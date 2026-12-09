@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/synth.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "rand"
-location: "L10"
+community: "fishing.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/fishingjs
 ---
 
 # pick()
 
 ## Connections
-- [[ambience.js]] - `imports` [EXTRACTED]
-- [[synth.js]] - `contains` [EXTRACTED]
+- [[fishing.js]] - `contains` [EXTRACTED]
+- [[rollCatch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/fishingjs

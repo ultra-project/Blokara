@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "rand"
+community: "synth.js"
 location: "L1316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/synthjs
 ---
 
 # poleGrabSound()
@@ -20,4 +20,4 @@ tags:
 - [[steelRing()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/synthjs

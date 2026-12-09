@@ -1,18 +1,18 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "LightEngine"
-location: "L16"
+community: "EntityManager"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/EntityManager
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `calls` [EXTRACTED]
-- [[MiniWorld]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -8,17 +8,17 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[dot-active()_5]] - code - src/ui/Tutorial.js
+- [[dot-active()_3]] - code - src/ui/Tutorial.js
 - [[dot-advanceIfDone()]] - code - src/ui/Tutorial.js
 - [[dot-constructor()_120]] - code - src/ui/Tutorial.js
-- [[dot-finish()_5]] - code - src/ui/Tutorial.js
+- [[dot-finish()_6]] - code - src/ui/Tutorial.js
 - [[dot-read()]] - code - src/ui/Tutorial.js
-- [[dot-render()_8]] - code - src/ui/Tutorial.js
+- [[dot-render()_7]] - code - src/ui/Tutorial.js
 - [[dot-restart()]] - code - src/ui/Tutorial.js
 - [[dot-skip()]] - code - src/ui/Tutorial.js
-- [[dot-start()_35]] - code - src/ui/Tutorial.js
-- [[dot-step()_7]] - code - src/ui/Tutorial.js
-- [[dot-update()_35]] - code - src/ui/Tutorial.js
+- [[dot-start()_34]] - code - src/ui/Tutorial.js
+- [[dot-step()_6]] - code - src/ui/Tutorial.js
+- [[dot-update()_37]] - code - src/ui/Tutorial.js
 - [[dot-write()]] - code - src/ui/Tutorial.js
 - [[ACTIONS_1]] - code - src/input/keybinds.js
 - [[BY_ID]] - code - src/input/keybinds.js
@@ -54,7 +54,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_Menus.js]]
 - 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
 - [[keybinds.js]] - degree 15, connects to 5 communities

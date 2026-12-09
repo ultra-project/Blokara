@@ -1,22 +1,22 @@
 ---
-source_file: "src/audio/synth.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "synth.js"
-location: "L181"
+community: "mix"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/mix
 ---
 
 # grain()
 
 ## Connections
-- [[blockSound()]] - `calls` [EXTRACTED]
-- [[envAD()]] - `calls` [EXTRACTED]
-- [[noise()]] - `calls` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
-- [[sweepOsc()]] - `calls` [EXTRACTED]
-- [[synth.js]] - `contains` [EXTRACTED]
+- [[cloudModel()]] - `calls` [EXTRACTED]
+- [[fletrisseur()]] - `calls` [EXTRACTED]
+- [[gelisoufre()]] - `calls` [EXTRACTED]
+- [[golem_cuivre()]] - `calls` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
+- [[paintedBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/mix

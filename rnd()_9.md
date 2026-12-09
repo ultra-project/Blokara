@@ -1,24 +1,21 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Mannequins"
-location: "L31"
+community: "explosionFX.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/explosionFXjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-clank()]] - `calls` [EXTRACTED]
-- [[dot-dustRing()]] - `calls` [EXTRACTED]
-- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
-- [[dot-onUndress()]] - `calls` [EXTRACTED]
-- [[dot-sawdust()]] - `calls` [EXTRACTED]
-- [[dot-splinters()]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[dot-add()_4]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[cubeDir()]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

@@ -12,7 +12,7 @@ tags:
 # cauldronUse()
 
 ## Connections
-- [[def()_8]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]

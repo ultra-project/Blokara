@@ -1,12 +1,12 @@
 ---
 source_file: "tests/weather.test.js"
 type: "code"
-community: "weather.test.js"
+community: "Weather"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weathertestjs
+  - community/Weather
 ---
 
 # weather.test.js
@@ -30,11 +30,11 @@ tags:
 - [[precipitationFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_13]] - `contains` [EXTRACTED]
+- [[run()_3]] - `contains` [EXTRACTED]
 - [[runCommand()]] - `imports` [EXTRACTED]
 - [[seq()_1]] - `contains` [EXTRACTED]
 - [[weather.js_1]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 - [[weatherSounds.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weathertestjs
+#graphify/code #graphify/EXTRACTED #community/Weather

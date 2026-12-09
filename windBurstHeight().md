@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: "enchanting.js"
+community: "Player.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantingjs
+  - community/Playerjs
 ---
 
 # windBurstHeight()
@@ -15,4 +15,4 @@ tags:
 - [[masse.js]] - `contains` [EXTRACTED]
 - [[smash()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

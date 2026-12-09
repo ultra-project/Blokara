@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Arrow.js"
+community: "events.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Arrowjs
+  - community/eventsjs
 ---
 
 # FORWARD
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Arrow.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Arrowjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

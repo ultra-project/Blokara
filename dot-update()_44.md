@@ -1,22 +1,21 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L326"
+community: "EntityManager"
+location: "L170"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - graphify/INFERRED
+  - community/EntityManager
 ---
 
 # .update()
 
 ## Connections
-- [[dot-move()_1]] - `calls` [EXTRACTED]
-- [[dot-sliding()]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
-- [[heatColor()_1]] - `calls` [EXTRACTED]
-- [[lerp()_2]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_52]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/INFERRED #community/EntityManager

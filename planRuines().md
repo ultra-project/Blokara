@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[cellHash()]] - `calls` [EXTRACTED]
 - [[clear()]] - `calls` [EXTRACTED]
-- [[int()]] - `calls` [EXTRACTED]
+- [[int()_1]] - `calls` [EXTRACTED]
 - [[isLoose()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[netherindex.js]] - `indirect_call` [INFERRED]

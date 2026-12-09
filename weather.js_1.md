@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/weather.js"
 type: "code"
-community: "weather.test.js"
+community: "Weather"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weathertestjs
+  - community/Weather
 ---
 
 # weather.js
@@ -25,7 +25,7 @@ tags:
 - [[WeatherState]] - `contains` [EXTRACTED]
 - [[approach()]] - `contains` [EXTRACTED]
 - [[biomes.js]] - `imports_from` [EXTRACTED]
-- [[clamp01()_7]] - `contains` [EXTRACTED]
+- [[clamp01()_2]] - `contains` [EXTRACTED]
 - [[fire.js]] - `imports_from` [EXTRACTED]
 - [[isRainingAt()]] - `contains` [EXTRACTED]
 - [[precipitationFor()]] - `contains` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weathertestjs
+#graphify/code #graphify/EXTRACTED #community/Weather

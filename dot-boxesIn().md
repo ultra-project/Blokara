@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-collides()]] - `calls` [EXTRACTED]
 - [[dot-hasGroundBelow()]] - `calls` [EXTRACTED]
-- [[dot-sweep()]] - `calls` [EXTRACTED]
+- [[dot-sweep()_1]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[collisionBoxes()]] - `calls` [EXTRACTED]
 

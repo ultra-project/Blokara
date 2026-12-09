@@ -12,7 +12,7 @@ tags:
 # scheduleEvent()
 
 ## Connections
-- [[dot-update()_40]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
 - [[bell()]] - `calls` [EXTRACTED]
 - [[drone()]] - `calls` [EXTRACTED]
 - [[music.js]] - `contains` [EXTRACTED]

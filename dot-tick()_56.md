@@ -1,21 +1,20 @@
 ---
-source_file: "src/gameplay/trident.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "trident.js"
-location: "L85"
+community: "Quality.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/Qualityjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-giveBack()]] - `calls` [EXTRACTED]
-- [[dot-tryPickUp()]] - `calls` [EXTRACTED]
-- [[ThrownTrident]] - `method` [EXTRACTED]
-- [[canChannel()]] - `calls` [EXTRACTED]
-- [[tridentDamage()]] - `calls` [EXTRACTED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[run()_13]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

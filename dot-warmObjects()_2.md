@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "balise.js"
-location: "L568"
+community: "Weather"
+location: "L387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/Weather
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-buildRig()]] - `calls` [EXTRACTED]
-- [[dot-setColors()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/Weather

@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/trident.js"
 type: "code"
-community: "weather.test.js"
+community: "trident.js"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weathertestjs
+  - community/tridentjs
 ---
 
 # canChannel()
 
 ## Connections
-- [[dot-tick()_56]] - `calls` [EXTRACTED]
+- [[dot-tick()_51]] - `calls` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 - [[isRainingAt()]] - `calls` [EXTRACTED]
 - [[trident.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weathertestjs
+#graphify/code #graphify/EXTRACTED #community/tridentjs

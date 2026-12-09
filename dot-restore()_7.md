@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "weather.test.js"
+community: "Weather"
 location: "L413"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weathertestjs
+  - community/Weather
 ---
 
 # .restore()
@@ -15,4 +15,4 @@ tags:
 - [[dot-restore()_6]] - `calls` [INFERRED]
 - [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weathertestjs
+#graphify/code #graphify/EXTRACTED #community/Weather

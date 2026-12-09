@@ -1,24 +1,31 @@
 ---
-source_file: "src/gameplay/blocs.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blocs.test.js"
-location: "L28"
+community: "blocks-behaviors.js"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/blocks-behaviorsjs
 ---
 
 # def()
 
 ## Connections
-- [[absorbWater()]] - `calls` [EXTRACTED]
-- [[axeResult()]] - `calls` [EXTRACTED]
-- [[blocs.js]] - `contains` [EXTRACTED]
-- [[chainBox()]] - `calls` [EXTRACTED]
-- [[isWater()_1]] - `calls` [EXTRACTED]
-- [[phareActive()]] - `calls` [EXTRACTED]
-- [[swapBase()]] - `calls` [EXTRACTED]
-- [[waxResult()]] - `calls` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
+- [[boxesOf()_2]] - `calls` [EXTRACTED]
+- [[canSurvive()]] - `calls` [EXTRACTED]
+- [[chestBox()]] - `calls` [EXTRACTED]
+- [[connectedState()]] - `calls` [EXTRACTED]
+- [[freeAt()]] - `calls` [EXTRACTED]
+- [[onBroken()]] - `calls` [EXTRACTED]
+- [[partnerOf()]] - `calls` [EXTRACTED]
+- [[railShape()]] - `calls` [EXTRACTED]
+- [[removeBlock()]] - `calls` [EXTRACTED]
+- [[settleAround()]] - `calls` [EXTRACTED]
+- [[sturdy()]] - `calls` [EXTRACTED]
+- [[toggle()]] - `calls` [EXTRACTED]
+- [[topSupport()]] - `calls` [EXTRACTED]
+- [[updateConnectionsAround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

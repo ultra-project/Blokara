@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "events.js"
+community: "itemUse.js"
 location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/eventsjs
+  - community/itemUsejs
 ---
 
 # saveByTalisman()
@@ -15,4 +15,4 @@ tags:
 - [[objets-lot5.test.js]] - `indirect_call` [INFERRED]
 - [[objets.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/eventsjs
+#graphify/code #graphify/INFERRED #community/itemUsejs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/attelage.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "events.js"
-location: "L52"
+community: "fonctionnels.js"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/fonctionnelsjs
 ---
 
 # consume()
 
 ## Connections
-- [[attelage.js]] - `contains` [EXTRACTED]
-- [[creative()_1]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

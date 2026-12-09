@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # particles.js
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
+- [[dot-arrowEffect()]] - code - src/render/particles.js
+- [[dot-arrowTrail()]] - code - src/render/particles.js
+- [[dot-bundleEmpty()]] - code - src/render/particles.js
+- [[dot-clear()_2]] - code - src/render/particles.js
+- [[dot-constructor()_22]] - code - src/render/particles.js
+- [[dot-constructor()_23]] - code - src/render/particles.js
+- [[dot-kill()]] - code - src/render/particles.js
+- [[dot-metamorph()]] - code - src/render/particles.js
+- [[dot-mobEffect()]] - code - src/render/particles.js
+- [[dot-update()_10]] - code - src/render/particles.js
 - [[DEFAULT_CAPACITY]] - code - src/render/particles.js
-- [[FLAG]] - code - src/render/particles.js
-- [[FOAM]] - code - src/render/weaponFX.js
-- [[LOYAL]] - code - src/render/weaponFX.js
-- [[SHAPE]] - code - src/render/particles.js
-- [[SHELL]] - code - src/render/elytraFX.js
-- [[STEEL]] - code - src/render/weaponFX.js
-- [[bindElytraFX()]] - code - src/render/elytraFX.js
-- [[bindWeaponFX()]] - code - src/render/weaponFX.js
-- [[elytraFX.js]] - code - src/render/elytraFX.js
+- [[ParticlePool]] - code - src/render/particles.js
+- [[bindParticleEvents()]] - code - src/render/particles.js
+- [[hexRgb()]] - code - src/render/particles.js
+- [[mobMid()]] - code - src/render/particles.js
 - [[particles.js]] - code - src/render/particles.js
-- [[thrown]] - code - src/gameplay/trident.js
-- [[waterfalls.js]] - code - src/render/waterfalls.js
-- [[weaponFX.js]] - code - src/render/weaponFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,35 +33,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 20 edges to [[_COMMUNITY_ParticleSystem]]
 - 6 edges to [[_COMMUNITY_audio.test.js]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_enchantTable.js]]
-- 3 edges to [[_COMMUNITY_shellBoxes.js]]
-- 3 edges to [[_COMMUNITY_offline.js]]
-- 3 edges to [[_COMMUNITY_balise.js]]
-- 3 edges to [[_COMMUNITY_chestAnimations.js]]
-- 3 edges to [[_COMMUNITY_mannequins.js]]
-- 3 edges to [[_COMMUNITY_stationAnimations.js]]
-- 3 edges to [[_COMMUNITY_treeFall.js]]
-- 3 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 2 edges to [[_COMMUNITY_ParticleSystem]]
-- 2 edges to [[_COMMUNITY_WeaponFX]]
-- 2 edges to [[_COMMUNITY_ElytraFX]]
-- 2 edges to [[_COMMUNITY_WaterfallFX]]
-- 2 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 2 edges to [[_COMMUNITY_trident.js]]
-- 2 edges to [[_COMMUNITY_enchantFX.test.js]]
-- 1 edge to [[_COMMUNITY_ParticlePool]]
-- 1 edge to [[_COMMUNITY_hexRgb]]
+- 5 edges to [[_COMMUNITY_FLAG]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_EnchantTables]]
-- 1 edge to [[_COMMUNITY_portal.js]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
+- 1 edge to [[_COMMUNITY_shellBoxes.js]]
+- 1 edge to [[_COMMUNITY_beaconBeams.js]]
+- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_enchantTable.js]]
+- 1 edge to [[_COMMUNITY_mannequins.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_stationAnimations.js]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 1 edge to [[_COMMUNITY_enchantFX.test.js]]
 
 ## Top bridge nodes
-- [[particles.js]] - degree 33, connects to 19 communities
-- [[FLAG]] - degree 15, connects to 11 communities
-- [[SHAPE]] - degree 15, connects to 11 communities
-- [[weaponFX.js]] - degree 12, connects to 3 communities
-- [[waterfalls.js]] - degree 7, connects to 3 communities
+- [[particles.js]] - degree 33, connects to 18 communities
+- [[ParticlePool]] - degree 8, connects to 2 communities
+- [[bindParticleEvents()]] - degree 6, connects to 2 communities
+- [[dot-arrowEffect()]] - degree 4, connects to 1 community
+- [[dot-arrowTrail()]] - degree 4, connects to 1 community

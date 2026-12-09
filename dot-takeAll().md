@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-die()]] - `calls` [INFERRED]
+- [[dot-die()_1]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Player

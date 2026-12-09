@@ -1,21 +1,23 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: ".tick"
-location: "L170"
+community: "sleep.js"
+location: "L112"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/tick
+  - graphify/EXTRACTED
+  - community/sleepjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_10]] - `calls` [INFERRED]
-- [[dot-render()_9]] - `calls` [INFERRED]
-- [[dot-tick()_54]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-monsterNear()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[dot-wake()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[canSleepAt()]] - `calls` [EXTRACTED]
+- [[dayTicks()]] - `calls` [EXTRACTED]
+- [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/tick
+#graphify/code #graphify/EXTRACTED #community/sleepjs

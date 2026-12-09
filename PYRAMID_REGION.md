@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/pyramid.js"
 type: "code"
-community: "structures/index.js"
+community: "withState"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/withState
 ---
 
 # PYRAMID_REGION
@@ -15,4 +15,4 @@ tags:
 - [[pyramid.js]] - `contains` [EXTRACTED]
 - [[structuresindex.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/withState

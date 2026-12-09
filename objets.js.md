@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "events.js"
+community: "itemUse.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/itemUsejs
 ---
 
 # objets.js
@@ -38,4 +38,4 @@ tags:
 - [[saveByTalisman()]] - `indirect_call` [INFERRED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/itemUsejs

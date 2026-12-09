@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # LightEngine
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[dot-_at()]] - code - src/world/light.js
@@ -13,10 +13,10 @@ members: 27
 - [[dot-_raw()]] - code - src/world/light.js
 - [[dot-_touch()]] - code - src/world/light.js
 - [[dot-_unflood()]] - code - src/world/light.js
-- [[dot-add()_4]] - code - tests/light.test.js
+- [[dot-add()_5]] - code - tests/light.test.js
 - [[dot-block()]] - code - tests/light.test.js
-- [[dot-constructor()_131]] - code - src/world/light.js
-- [[dot-constructor()_132]] - code - tests/light.test.js
+- [[dot-constructor()_125]] - code - src/world/light.js
+- [[dot-constructor()_126]] - code - tests/light.test.js
 - [[dot-getBlock()_1]] - code - tests/light.test.js
 - [[dot-getBlockLight()]] - code - src/world/light.js
 - [[dot-getBlockLight()_1]] - code - src/world/World.js
@@ -26,6 +26,7 @@ members: 27
 - [[dot-onBlockChanged()_1]] - code - src/world/light.js
 - [[dot-setBlock()]] - code - src/world/World.js
 - [[dot-setBlock()_1]] - code - tests/light.test.js
+- [[dot-setLocal()]] - code - src/world/Chunk.js
 - [[dot-sky()]] - code - tests/light.test.js
 - [[dot-stitch()]] - code - src/world/light.js
 - [[LightEngine]] - code - src/world/light.js
@@ -44,16 +45,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_blocks.js]]
 - 7 edges to [[_COMMUNITY_World]]
-- 7 edges to [[_COMMUNITY_blockIndex]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_blockIndex]]
+- 3 edges to [[_COMMUNITY_Chunk]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_WorkerPool]]
 - 1 edge to [[_COMMUNITY_Simulation]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
 - [[dot-setBlock()]] - degree 11, connects to 3 communities
 - [[LightEngine]] - degree 16, connects to 2 communities
 - [[tunnelWorld()]] - degree 5, connects to 2 communities
+- [[dot-setLocal()]] - degree 3, connects to 2 communities
 - [[makeField()]] - degree 3, connects to 2 communities
-- [[MiniWorld]] - degree 8, connects to 1 community

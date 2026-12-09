@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "events.js"
+community: "attelage.test.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/attelagetestjs
 ---
 
 # LEASH_BREAK
@@ -15,4 +15,4 @@ tags:
 - [[attelage.js]] - `contains` [EXTRACTED]
 - [[attelage.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/attelagetestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "events.js"
 location: "L996"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/eventsjs
 ---
 
 # FUGITIVE_RUN
@@ -15,4 +15,4 @@ tags:
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

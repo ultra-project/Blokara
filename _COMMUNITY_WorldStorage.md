@@ -9,15 +9,15 @@ members: 14
 
 ## Members
 - [[dot-chunkKey()]] - code - src/storage/WorldStorage.js
-- [[dot-constructor()_18]] - code - src/storage/WorldStorage.js
+- [[dot-constructor()_27]] - code - src/storage/WorldStorage.js
 - [[dot-deleteWorld()]] - code - src/storage/WorldStorage.js
 - [[dot-listChunks()]] - code - src/storage/WorldStorage.js
 - [[dot-listWorlds()]] - code - src/storage/WorldStorage.js
 - [[dot-loadChunk()]] - code - src/storage/WorldStorage.js
 - [[dot-loadMeta()]] - code - src/storage/WorldStorage.js
-- [[dot-open()_4]] - code - src/storage/WorldStorage.js
+- [[dot-open()_2]] - code - src/storage/WorldStorage.js
 - [[dot-range()]] - code - src/storage/WorldStorage.js
-- [[dot-save()_1]] - code - src/storage/WorldStorage.js
+- [[dot-save()_2]] - code - src/storage/WorldStorage.js
 - [[WorldStorage]] - code - src/storage/WorldStorage.js
 - [[done()]] - code - src/storage/WorldStorage.js
 - [[req()]] - code - src/storage/WorldStorage.js
@@ -38,5 +38,5 @@ SORT file.name ASC
 - [[WorldStorage]] - degree 12, connects to 2 communities
 - [[req()]] - degree 6, connects to 1 community
 - [[dot-loadChunk()]] - degree 4, connects to 1 community
-- [[dot-open()_4]] - degree 4, connects to 1 community
-- [[dot-save()_1]] - degree 4, connects to 1 community
+- [[dot-open()_2]] - degree 4, connects to 1 community
+- [[dot-save()_2]] - degree 4, connects to 1 community

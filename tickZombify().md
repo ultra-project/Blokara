@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/morts-vivants.js"
 type: "code"
-community: "morts-vivants.js"
+community: "commerce.js"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/morts-vivantsjs
+  - community/commercejs
 ---
 
 # tickZombify()
@@ -16,4 +16,4 @@ tags:
 - [[tickMortsVivants()]] - `calls` [EXTRACTED]
 - [[zombify()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/morts-vivantsjs
+#graphify/code #graphify/EXTRACTED #community/commercejs

@@ -12,7 +12,7 @@ tags:
 # key()
 
 ## Connections
-- [[count()]] - `calls` [EXTRACTED]
+- [[count()_1]] - `calls` [EXTRACTED]
 - [[fire.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

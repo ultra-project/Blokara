@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "items.js"
+community: "EntityManager.js"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/EntityManagerjs
 ---
 
 # three
@@ -84,4 +84,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/itemsjs
+#graphify/concept #graphify/EXTRACTED #community/EntityManagerjs

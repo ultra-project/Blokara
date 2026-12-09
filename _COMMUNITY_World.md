@@ -1,24 +1,19 @@
 ---
 type: community
-members: 40
+members: 27
 ---
 
 # World
 
-**Members:** 40 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[dot-applyMesh()]] - code - src/world/Chunk.js
 - [[dot-applyMeshes()]] - code - src/world/World.js
 - [[dot-dispatch()]] - code - src/world/World.js
-- [[dot-dispose()_6]] - code - src/world/Chunk.js
-- [[dot-disposeMeshes()_1]] - code - src/world/Chunk.js
 - [[dot-findSafeGround()]] - code - src/world/World.js
 - [[dot-flushLight()]] - code - src/world/World.js
-- [[dot-getBlock()]] - code - src/world/World.js
 - [[dot-getChunk()]] - code - src/world/World.js
 - [[dot-getSurfaceHeight()]] - code - src/world/World.js
-- [[dot-invalidateCache()]] - code - src/world/simulation.js
 - [[dot-invalidateChunkCache()]] - code - src/world/World.js
 - [[dot-isChunkReadyAt()]] - code - src/world/World.js
 - [[dot-isSolidAt()]] - code - src/world/World.js
@@ -35,19 +30,11 @@ members: 40
 - [[dot-takeUnsaved()]] - code - src/world/World.js
 - [[dot-tryMesh()]] - code - src/world/World.js
 - [[dot-unloadFar()]] - code - src/world/World.js
-- [[dot-update()_21]] - code - src/world/World.js
+- [[dot-update()_40]] - code - src/world/World.js
 - [[dot-updateShaders()]] - code - src/world/World.js
 - [[World]] - code - src/world/World.js
 - [[equalBytes()]] - code - src/world/World.js
 - [[isSolid()]] - code - src/world/blocks.js
-- [[key()_3]] - code - tests/voltite-machines.test.js
-- [[key()_4]] - code - tests/voltite.test.js
-- [[keyAt()]] - code - tests/simulation.test.js
-- [[makeMesh()]] - code - src/world/Chunk.js
-- [[st()]] - code - tests/fonctionnels.test.js
-- [[st()_1]] - code - tests/mobilier.test.js
-- [[st()_2]] - code - tests/voltite-machines.test.js
-- [[st()_3]] - code - tests/voltite.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,31 +44,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_blockIndex]]
-- 20 edges to [[_COMMUNITY_blocks.js]]
-- 7 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 21 edges to [[_COMMUNITY_Chunk]]
+- 9 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 7 edges to [[_COMMUNITY_LightEngine]]
-- 4 edges to [[_COMMUNITY_survie.test.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_Simulation]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_survival.js]]
+- 2 edges to [[_COMMUNITY_treeFall.js]]
 - 2 edges to [[_COMMUNITY_Player]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_fishing.js]]
+- 2 edges to [[_COMMUNITY_sleep.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_asie.test.js]]
 - 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
 - 1 edge to [[_COMMUNITY_blocs.test.js]]
 - 1 edge to [[_COMMUNITY_WorkerPool]]
-- 1 edge to [[_COMMUNITY_portal.js]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
 - 1 edge to [[_COMMUNITY_PlayerView]]
-- 1 edge to [[_COMMUNITY_TreeFalls]]
-- 1 edge to [[_COMMUNITY_events.js]]
 - 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_offline.js]]
-- 1 edge to [[_COMMUNITY_treeFall.js]]
+- 1 edge to [[_COMMUNITY_buildChunkMesh]]
 
 ## Top bridge nodes
-- [[isSolid()]] - degree 21, connects to 12 communities
 - [[World]] - degree 52, connects to 11 communities
-- [[dot-getBlock()]] - degree 18, connects to 3 communities
+- [[isSolid()]] - degree 21, connects to 11 communities
 - [[dot-getChunk()]] - degree 9, connects to 2 communities
 - [[dot-requestData()]] - degree 8, connects to 2 communities
+- [[dot-stitchPending()]] - degree 7, connects to 2 communities

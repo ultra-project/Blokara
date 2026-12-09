@@ -12,12 +12,13 @@ tags:
 # computeBoxes()
 
 ## Connections
-- [[B()_4]] - `calls` [EXTRACTED]
+- [[B()_1]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[orientAll()]] - `calls` [EXTRACTED]
 - [[rotateAll()]] - `calls` [EXTRACTED]
 - [[rotateBox()]] - `calls` [EXTRACTED]
+- [[stationBoxes()]] - `calls` [EXTRACTED]
 - [[wirePointing()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mesherjs

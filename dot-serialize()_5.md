@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "Simulation"
-location: "L548"
+community: ".serialize"
+location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/serialize
 ---
 
 # .serialize()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-serialize()_4]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/serialize

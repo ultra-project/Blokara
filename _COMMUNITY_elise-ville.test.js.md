@@ -15,7 +15,7 @@ members: 12
 - [[ELISE_SPAWNS]] - code - src/entity/spawning.js
 - [[GROUND]] - code - src/world/EliseGenerator.js
 - [[ROAD]] - code - src/world/EliseCity.js
-- [[cache_1]] - code - tests/elise-ville.test.js
+- [[cache_3]] - code - tests/elise-ville.test.js
 - [[elise-ville.test.js]] - code - tests/elise-ville.test.js
 - [[gen]] - code - tests/elise-ville.test.js
 - [[get()]] - code - tests/elise-ville.test.js
@@ -31,12 +31,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_EliseGenerator.js]]
 - 5 edges to [[_COMMUNITY_EliseCity.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_items.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_EliseGenerator]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 2 edges to [[_COMMUNITY_blockIndex]]
 - 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_events.js]]
 
 ## Top bridge nodes
 - [[elise-ville.test.js]] - degree 24, connects to 7 communities

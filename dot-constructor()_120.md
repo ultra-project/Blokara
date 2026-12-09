@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
 - [[dot-read()]] - `calls` [EXTRACTED]
-- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-render()_7]] - `calls` [EXTRACTED]
 - [[dot-skip()]] - `calls` [EXTRACTED]
 - [[Tutorial]] - `method` [EXTRACTED]
 - [[createRoot()]] - `calls` [EXTRACTED]

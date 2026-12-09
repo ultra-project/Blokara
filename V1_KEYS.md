@@ -2,7 +2,7 @@
 source_file: "src/world/blocks.js"
 type: "code"
 community: "blocks.js"
-location: "L193"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED

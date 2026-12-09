@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[deploy]] - `contains` [EXTRACTED]
-- [[name_2]] - `contains` [EXTRACTED]
+- [[name_1]] - `contains` [EXTRACTED]
 - [[url]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pagesyml

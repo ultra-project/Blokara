@@ -1,19 +1,27 @@
 ---
 type: community
-members: 15
+members: 24
 ---
 
 # commands.js
 
-**Members:** 15 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[ALIASES]] - code - src/gameplay/commands.js
+- [[dot-close()_10]] - code - src/ui/Chat.js
+- [[dot-constructor()_130]] - code - src/ui/Chat.js
+- [[dot-isOpen()_8]] - code - src/ui/Chat.js
+- [[dot-onClose()_6]] - code - src/ui/Chat.js
+- [[dot-open()_10]] - code - src/ui/Chat.js
+- [[dot-print()]] - code - src/ui/Chat.js
+- [[dot-submit()]] - code - src/ui/Chat.js
+- [[ALIASES_1]] - code - src/gameplay/commands.js
 - [[COMMANDS]] - code - src/gameplay/commands.js
+- [[Chat]] - code - src/ui/Chat.js
+- [[Chat.js]] - code - src/ui/Chat.js
 - [[CommandError]] - code - src/gameplay/commands.js
-- [[DIFFICULTIES_1]] - code - src/gameplay/commands.js
+- [[DIFFICULTIES]] - code - src/gameplay/commands.js
 - [[DIFF_ALIASES]] - code - src/gameplay/commands.js
-- [[LANGS]] - code - src/i18n.js
 - [[LOCATE]] - code - src/gameplay/commands.js
 - [[LOCATE_NAMES]] - code - src/gameplay/commands.js
 - [[MASC]] - code - src/gameplay/commands.js
@@ -23,6 +31,7 @@ members: 15
 - [[commandNames()]] - code - src/gameplay/commands.js
 - [[commands.js]] - code - src/gameplay/commands.js
 - [[coord()]] - code - src/gameplay/commands.js
+- [[runCommand()]] - code - src/gameplay/commands.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,17 +41,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_InventoryScreen]]
-- 4 edges to [[_COMMUNITY_asie.test.js]]
-- 2 edges to [[_COMMUNITY_runCommand]]
+- 6 edges to [[_COMMUNITY_asie.test.js]]
+- 5 edges to [[_COMMUNITY_iconURL]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_gameplay.test.js]]
+- 2 edges to [[_COMMUNITY_Weather]]
 - 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_pyramides.test.js]]
-- 1 edge to [[_COMMUNITY_weather.test.js]]
 
 ## Top bridge nodes
-- [[commands.js]] - degree 30, connects to 9 communities
+- [[commands.js]] - degree 30, connects to 8 communities
+- [[runCommand()]] - degree 9, connects to 4 communities
+- [[Chat]] - degree 9, connects to 1 community
+- [[Chat.js]] - degree 4, connects to 1 community
 - [[CommandError]] - degree 3, connects to 1 community
-- [[LANGS]] - degree 2, connects to 1 community

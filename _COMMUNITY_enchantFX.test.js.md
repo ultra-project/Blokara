@@ -25,14 +25,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_enchantTable.js]]
 - 4 edges to [[_COMMUNITY_EnchantTables]]
-- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
-- 3 edges to [[_COMMUNITY_items.js]]
+- 4 edges to [[_COMMUNITY_enchantGlint.js]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 2 edges to [[_COMMUNITY_ParticleSystem]]
-- 2 edges to [[_COMMUNITY_particles.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_FLAG]]
+- 1 edge to [[_COMMUNITY_particles.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
-- [[enchantFX.test.js]] - degree 22, connects to 7 communities
+- [[enchantFX.test.js]] - degree 22, connects to 9 communities
 - [[setup()_1]] - degree 4, connects to 2 communities
 - [[BURST_TIME]] - degree 2, connects to 1 community
 - [[CHARGE_TIME]] - degree 2, connects to 1 community
