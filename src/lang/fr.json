@@ -1709,5 +1709,14 @@
  "mob.squelette_sables": "Squelette des sables",
  "mob.dromadaire_momie": "Dromadaire momie",
  "mob.sanglier_zombifie": "Sanglier zombifié",
- "mob.groinard_barbare": "Groinard barbare"
+ "mob.groinard_barbare": "Groinard barbare",
+ "item.coquille_nautile": "Coquille de nautile",
+ "mob.pourfendeur": "Pourfendeur",
+ "mob.conjureur": "Conjureur",
+ "mob.tourmentin": "Tourmentin",
+ "mob.saccageur": "Saccageur",
+ "mob.veilleur": "Veilleur des abysses",
+ "mob.grand_veilleur": "Grand veilleur",
+ "mob.nautile": "Nautile",
+ "mob.nautile_zombie": "Nautile zombie"
 }

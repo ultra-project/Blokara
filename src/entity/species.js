@@ -39,6 +39,10 @@
 //   curable                     villageois zombie : espèce rendue par la guérison (faiblesse + pomme dorée)
 //   weakens                     squelette des sables : secondes de faiblesse infligées par flèche
 //   young                       hostile qui peut être petit (sanglier zombifié né d'un petit sanglier ardent)
+//   conjures / vex              conjureur (crocs, tourmentins) / tourmentin (charges en vol, vie limitée : lifespan)
+//   roars / tramples            saccageur : rugissement qui repousse, piétine feuillages et cultures
+//   laser / laserRange          veilleurs : dégâts et portée du rayon ; anchored : ne nage guère ; curses : fatigue
+//   tameFirst / givesAir        nautiles : à apprivoiser avant la selle ; le cavalier respire sous l'eau
 //   swarms                      lépisme : blessé, il réveille les lépismes cachés dans la roche infestée voisine
 //
 // Créatures d'Élise (dimension du droit : ville moderne, palais de justice, cour internationale) :
@@ -258,6 +262,44 @@ export const SPECIES = {
   // Dromadaire momie : monture morte-vivante du désert, sortie des sables la nuit ; se selle et se monte.
   dromadaire_momie: {
     hp: 32, width: 1.6, height: 2.3, speed: 1.2, runSpeed: 3.4, eye: 2.1, category: 'hostile', undead: true, safeFall: 4,
+  },
+  // --- Lot 6c : bandes de pillards, esprits, monstres marins ----------------------------------------------
+  // Pourfendeur : bandit à la hache, rapide et brutal. Conjureur : sorcier des forêts sombres, il fait
+  // surgir des crocs du sol et invoque des tourmentins (petits esprits ailés qui s'éteignent au bout d'un
+  // moment). Saccageur : énorme bête de guerre qui charge, rugit et piétine les feuillages et les cultures.
+  pourfendeur: {
+    hp: 24, width: 0.6, height: 1.95, hostile: true, speed: 1.3, runSpeed: 4.0, eye: 1.62, melee: 7, attackInterval: 1.0,
+  },
+  conjureur: {
+    hp: 24, width: 0.6, height: 1.95, hostile: true, speed: 1.1, runSpeed: 3.2, eye: 1.62, conjures: true, followRange: 20,
+  },
+  tourmentin: {
+    hp: 14, width: 0.4, height: 0.8, hostile: true, speed: 2, runSpeed: 5, eye: 0.6, flies: true, vex: true, flySpeed: 7,
+    melee: 4, attackInterval: 1.0, safeFall: Infinity, lifespan: [600, 1200], silent: true,
+  },
+  saccageur: {
+    hp: 100, width: 1.9, height: 2.2, hostile: true, speed: 1.2, runSpeed: 3.6, eye: 1.8, melee: 12, attackInterval: 2.0,
+    charges: true, roars: true, tramples: true, knockbackResist: 0.75, safeFall: 6,
+  },
+  // Veilleurs des abysses : poissons-forteresses hérissés d'épines, un seul grand œil ; ils fixent le
+  // nageur et le frappent d'un rayon. Le grand veilleur, très rare, maudit les mineurs (fatigue).
+  veilleur: {
+    hp: 30, width: 0.85, height: 0.85, hostile: true, speed: 1.2, runSpeed: 3.2, eye: 0.45, swims: true, category: 'water',
+    laser: 6, laserRange: 15,
+  },
+  grand_veilleur: {
+    hp: 80, width: 2.0, height: 2.0, hostile: true, speed: 0.6, runSpeed: 1.2, eye: 1.0, swims: true, category: 'water',
+    laser: 8, laserRange: 16, anchored: true, curses: true, modelScale: 2.35, persists: true, knockbackResist: 1,
+  },
+  // Nautiles : coquillage spiralé des mers chaudes ; nourri de poisson il se laisse apprivoiser, puis seller,
+  // et sert de monture sous l'eau (le cavalier y respire ; ruée en courant). Le nautile zombie vit au fond.
+  nautile: {
+    hp: 15, width: 0.9, height: 0.9, speed: 1.2, runSpeed: 3.4, eye: 0.45, swims: true, category: 'water', shy: 4,
+    trusts: ['morue_crue', 'saumon_cru', 'poisson_globe'], tameFirst: true, givesAir: true,
+  },
+  nautile_zombie: {
+    hp: 15, width: 0.9, height: 0.9, speed: 1.1, runSpeed: 3.2, eye: 0.45, swims: true, category: 'water', undead: true,
+    trusts: ['chair_putrefiee'], tameFirst: true, givesAir: true,
   },
   // Brigand : bandit des grands chemins, armé d'un arc.
   brigand: {

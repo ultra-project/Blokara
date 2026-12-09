@@ -3820,6 +3820,273 @@ function groinard_barbare() {
   return def;
 }
 
+// --- Lot 6c : pillards, esprits et monstres marins ---------------------------------------------------------
+
+/** Tête de pillard : peau grise, sourcil unique, gros nez. */
+function pillardHead(skin, extra = null) {
+  const face = headPainter({ skin, hair: 0x18181c, style: 'court', eye: 0x2e5a3a, brows: null, mouth: 0x3e3036 });
+  return (p) => {
+    const e = extra?.(p);
+    if (e) return e;
+    if (p.face === 'pz' && Math.abs(p.x) < 0.18 && p.y > 0.048 && p.y < 0.082) return rgb(0x141416);   // sourcil d'un seul tenant
+    if (p.face === 'pz' && p.y < -0.17 && Math.abs(p.x) < 0.17 && hash(Math.round(p.x * 60), Math.round(p.y * 60), 0, 1301) > 0.6) return mul(rgb(skin), 0.8); // barbe de trois jours
+    return face(p);
+  };
+}
+const bigNose = (skin) => ({ name: 'bigNose', parent: 'head', size: [0.09, 0.17, 0.09], pivot: [0, 0.11, 0.25], paint: (p) => (p.face === 'ny' ? mul(rgb(skin), 0.75) : p.face === 'pz' && p.y < -0.06 ? mul(rgb(skin), 0.88) : rgb(skin)) });
+
+/** Pourfendeur : pillard en manteau d'ardoise, ceinturon de cuir, hache de fer. */
+function pourfendeur() {
+  const skin = 0x9aa2a4;
+  const coat = rgb(0x2e3440), coatDark = rgb(0x1e222a), trim = rgb(0x5a4a38), belt = rgb(0x3a2a1c), buckle = rgb(0xa8a8a0);
+  const cloth = (p) => (vnoise(p.mx * 10, p.my * 10, p.mz * 10, 1303) > 0.66 ? coatDark : Math.round(p.my * 30) % 6 === 0 ? mul(coat, 0.9) : coat);
+  const parts = person({
+    legPaint: legPainter(0x24262c, 0x1a1410),
+    torsoPaint: (p) => {
+      if (Math.abs(p.y + 0.18) < 0.035) return p.face === 'pz' && Math.abs(p.x) < 0.04 ? buckle : belt;     // ceinturon
+      if (p.face === 'pz' && Math.abs(p.x) < 0.015) return trim;                                             // fermeture
+      if (p.face === 'pz' && Math.abs(p.x - 0.05) < 0.012 && Math.round(p.y * 12) % 2 === 0 && p.y > -0.14) return buckle; // boutons
+      if (p.y > 0.27) return trim;                                                                           // col
+      return cloth(p);
+    },
+    armPaint: armPainter(cloth, skin, { cuff: 0x5a4a38, sleeveLen: 0.22 }),
+    headPaint: pillardHead(skin),
+    extras: [
+      bigNose(skin),
+      { name: 'haft', parent: 'armR', size: [0.05, 0.05, 0.66], pivot: [0, -0.5, 0.18], paint: (p) => (Math.round(p.z * 30) % 4 === 0 ? rgb(0x4a3018) : rgb(0x6a4a2a)) },
+      {
+        name: 'axeHead', parent: 'haft', size: [0.04, 0.26, 0.17], pivot: [0, 0.07, 0.26],
+        paint: (p) => {
+          if (p.z > 0.06) return rgb(0xe8eef2);                                                              // fil affûté
+          if (Math.abs(p.y) < 0.03 && p.z < -0.03) return rgb(0x4a4c50);                                    // œil de la hache
+          return vnoise(p.mx * 30, p.my * 30, p.mz * 30, 1305) > 0.65 ? rgb(0x8a8e94) : rgb(0xa8acb2);
+        },
+      },
+    ],
+  });
+  return { kind: 'human', density: 32, legacy: 16, atlas: 256, legSwing: 0.6, parts };
+}
+
+/** Conjureur : longue robe noire brodée d'or, col montant ; il lève les bras pour ses sorts. */
+function conjureur() {
+  const skin = 0xa0a6a8;
+  const robe = rgb(0x1c1a22), robeHi = rgb(0x2c2834), gold = rgb(0xd8aa3a), goldDark = rgb(0x9a7420);
+  const cloth = (p) => (vnoise(p.mx * 8, p.my * 12, p.mz * 8, 1311) > 0.62 ? robeHi : robe);
+  const embroider = (p) => {
+    if (p.face === 'pz' && Math.abs(p.x) < 0.035) return Math.round(p.my * 24) % 3 === 0 ? goldDark : gold; // bande d'or
+    if (p.face === 'pz' && Math.abs(Math.abs(p.x) - 0.09) < 0.012 && Math.round(p.my * 16) % 2 === 0) return goldDark; // points brodés
+    return null;
+  };
+  const parts = person({
+    legPaint: legPainter(0x1c1a22, 0x140f0c),
+    torsoPaint: (p) => embroider(p) ?? (p.y > 0.26 ? gold : cloth(p)),
+    armPaint: armPainter((p) => (p.y < -0.18 ? gold : cloth(p)), skin, { sleeveLen: 0.26 }),
+    headPaint: pillardHead(skin),
+    gown: (p) => {
+      if (p.y < -0.27) return p.y < -0.3 ? goldDark : gold;                                                  // ourlet doré
+      return embroider(p) ?? cloth(p);
+    },
+    gownLen: 0.62,
+    extras: [
+      bigNose(skin),
+      { name: 'collar', parent: 'torso', size: [0.56, 0.12, 0.34], pivot: [0, 0.66, 0], paint: (p) => (p.face === 'py' ? robe : p.j === 0 ? gold : goldDark) },
+    ],
+  });
+  return { kind: 'human', density: 32, legacy: 16, atlas: 256, legSwing: 0.4, caster: true, parts };
+}
+
+/** Tourmentin : petit esprit gris-bleu à la queue de fumée, ailes translucides veinées, yeux blancs, lame de fer. */
+function tourmentin() {
+  const pale = rgb(0xa8b8cc), paleDark = rgb(0x7a8aa4), robe = rgb(0x5a6a88);
+  const ghost = (p) => (vnoise(p.mx * 20, p.my * 20, p.mz * 20, 1321) > 0.68 ? [196, 214, 236, 1] : pale);
+  return {
+    kind: 'vex', density: 32,
+    parts: [
+      { name: 'body', size: [0.22, 0.26, 0.14], pivot: [0, 0.42, 0], paint: (p) => (Math.abs(p.x) < 0.03 && p.face === 'pz' ? paleDark : Math.round(p.my * 40) % 3 === 0 ? mul(robe, 0.9) : robe) },
+      { name: 'tail', parent: 'body', size: [0.14, 0.2, 0.1], pivot: [0, -0.13, 0], center: [0, -0.1, -0.01], rot: [0.3, 0, 0], paint: (p) => (p.y < -0.06 ? [150, 170, 210, 1] : robe) },
+      {
+        name: 'head', size: [0.26, 0.26, 0.26], pivot: [0, 0.55, 0], center: [0, 0.13, 0],
+        paint: (p) => {
+          if (p.face === 'pz') {
+            if (Math.abs(Math.abs(p.x) - 0.06) < 0.025 && Math.abs(p.y - 0.01) < 0.02) return [240, 250, 255, 1];          // yeux blancs luisants
+            if (Math.abs(p.x) < 0.05 && p.y < -0.06 && p.y > -0.1) return rgb(0x1a1c2a);                                  // bouche
+          }
+          if (p.face === 'py' || p.y > 0.09) return Math.round(p.x * 50) % 2 ? rgb(0xd8e0ea) : rgb(0xbcc8d8);               // mèches pâles
+          return ghost(p);
+        },
+      },
+      { name: 'armL', geo: 'varm', size: [0.07, 0.22, 0.07], pivot: [0.15, 0.53, 0], center: [0, -0.1, 0], paint: (p) => (p.y < -0.06 ? pale : robe) },
+      { name: 'armR', geo: 'varm', size: [0.07, 0.22, 0.07], pivot: [-0.15, 0.53, 0], center: [0, -0.1, 0] },
+      { name: 'blade', parent: 'armR', size: [0.03, 0.035, 0.34], pivot: [0, -0.19, 0.17], paint: (p) => (p.face === 'py' ? rgb(0xf0f4f8) : p.z < -0.12 ? rgb(0x5a3a20) : rgb(0xb8c0c8)) },
+      { name: 'guard', parent: 'blade', size: [0.12, 0.03, 0.03], pivot: [0, 0, -0.1], paint: () => rgb(0x8a8e94) },
+      { name: 'wingL', geo: 'vwing', shell: true, size: [0.02, 0.34, 0.36], pivot: [0.05, 0.52, -0.08], center: [0.01, 0.05, -0.17], rot: [0, 0.5, 0], paint: (p) => (Math.abs(p.y - p.z * 0.6) < 0.02 || Math.abs(p.y + p.z * 0.3 + 0.08) < 0.015 ? [220, 236, 255, 1] : [180, 200, 236]) },
+      { name: 'wingR', geo: 'vwing', shell: true, size: [0.02, 0.34, 0.36], pivot: [-0.05, 0.52, -0.08], center: [-0.01, 0.05, -0.17], rot: [0, -0.5, 0] },
+    ],
+  };
+}
+
+/** Saccageur : énorme bête de guerre gris-brun, crinière sombre, sangles de cuir, cornes recourbées, mâchoire lourde. */
+function saccageur() {
+  const hide = rgb(0x5c5650), hideDark = rgb(0x3e3a36), hidePale = rgb(0x7a746c), mane = rgb(0x2a2624), leather = rgb(0x6a4628);
+  const horn = rgb(0xd8ccb0), hornDark = rgb(0xa89a7a), hoof = rgb(0x1e1a18);
+  const skin = (p) => {
+    const n = vnoise(p.mx * 4, p.my * 4, p.mz * 4, 1331);
+    if (n > 0.7) return hideDark;
+    if (n < 0.24) return hidePale;
+    return hash(Math.round(p.mx * 20), Math.round(p.my * 20), Math.round(p.mz * 20), 1333) > 0.88 ? mul(hide, 0.88) : hide;
+  };
+  const leg = (p) => (p.y < -0.42 ? hoof : p.y < -0.36 ? hideDark : skin(p));
+  const hornPaint = (p) => (Math.round((p.z + p.y) * 30) % 3 === 0 ? hornDark : horn);
+  return {
+    kind: 'saccageur', density: 10, atlas: 256,
+    parts: [
+      {
+        name: 'body', size: [1.2, 1.1, 1.9], pivot: [0, 1.38, -0.1],
+        paint: (p) => {
+          if (p.face === 'py' && Math.abs(p.mx) < 0.24) return hash(p.i, p.j, 0, 1335) > 0.4 ? mane : mul(mane, 1.4);      // crinière
+          if (Math.abs(p.mz - 0.35) < 0.08 && p.face !== 'ny') return Math.abs(p.my - 1.6) < 0.06 && p.face === 'px' ? rgb(0xa8a8a0) : leather; // sangle et boucle
+          return skin(p);
+        },
+      },
+      { name: 'neck', parent: 'body', size: [0.74, 0.74, 0.6], pivot: [0, 0.14, 0.95], center: [0, 0, 0.2], paint: (p) => (p.face === 'py' ? mane : skin(p)) },
+      {
+        name: 'head', parent: 'neck', size: [0.82, 0.9, 0.84], pivot: [0, -0.05, 0.5], center: [0, 0, 0.36],
+        paint: (p) => {
+          if (p.face === 'pz') {
+            if (Math.abs(Math.abs(p.x) - 0.26) < 0.05 && Math.abs(p.y - 0.2) < 0.04) return [255, 170, 60, 1];                 // petits yeux ambrés
+            if (Math.abs(Math.abs(p.x) - 0.12) < 0.04 && Math.abs(p.y + 0.18) < 0.04) return rgb(0x1a1412);                    // naseaux
+            if (p.y < -0.32) return hideDark;
+          }
+          if (p.face === 'py') return mane;
+          return skin(p);
+        },
+      },
+      {
+        name: 'jaw', parent: 'head', size: [0.7, 0.22, 0.66], pivot: [0, -0.45, 0.1], center: [0, -0.08, 0.3],
+        paint: (p) => (p.face === 'py' ? rgb(0x6a2a26) : p.face === 'pz' && p.y > 0.06 ? (p.i % 2 ? horn : rgb(0x3a1e1a)) : hideDark),
+      },
+      { name: 'hornL', parent: 'head', geo: 'horn', size: [0.16, 0.16, 0.5], pivot: [0.4, 0.3, 0.2], center: [0, 0, -0.22], rot: [-0.5, 0.35, 0], paint: hornPaint },
+      { name: 'hornR', parent: 'head', geo: 'horn', size: [0.16, 0.16, 0.5], pivot: [-0.4, 0.3, 0.2], center: [0, 0, -0.22], rot: [-0.5, -0.35, 0] },
+      { name: 'hornTipL', parent: 'hornL', geo: 'hornTip', size: [0.12, 0.12, 0.34], pivot: [0, 0, -0.45], center: [0, 0, -0.15], rot: [-0.9, 0, 0], paint: (p) => (p.z < -0.1 ? rgb(0xf0e8d4) : hornPaint(p)) },
+      { name: 'hornTipR', parent: 'hornR', geo: 'hornTip', size: [0.12, 0.12, 0.34], pivot: [0, 0, -0.45], center: [0, 0, -0.15], rot: [-0.9, 0, 0] },
+      { name: 'legFL', geo: 'leg', size: [0.42, 1.0, 0.42], pivot: [0.38, 1.0, 0.55], center: [0, -0.5, 0], paint: leg },
+      { name: 'legFR', geo: 'leg', size: [0.42, 1.0, 0.42], pivot: [-0.38, 1.0, 0.55], center: [0, -0.5, 0] },
+      { name: 'legBL', geo: 'leg', size: [0.42, 1.0, 0.42], pivot: [0.38, 1.0, -0.75], center: [0, -0.5, 0] },
+      { name: 'legBR', geo: 'leg', size: [0.42, 1.0, 0.42], pivot: [-0.38, 1.0, -0.75], center: [0, -0.5, 0] },
+      { name: 'tail', parent: 'body', size: [0.16, 0.5, 0.16], pivot: [0, 0.4, -0.95], center: [0, -0.24, 0], rot: [0.3, 0, 0], paint: (p) => (p.y < -0.12 ? mane : skin(p)) },
+    ],
+  };
+}
+
+/** Veilleur des abysses : cube cuirassé de plaques, épines aux arêtes, grand œil unique, queue en trois tronçons. */
+function veilleurModel({ plate, plateDark, belly, spike, spikeTip, sclera, iris, moss = null }) {
+  const plates = (p) => {
+    const gx = Math.abs(((p.mx + 0.4) * 5) % 1 - 0.5) < 0.08, gy = Math.abs(((p.my) * 5) % 1 - 0.5) < 0.08, gz = Math.abs(((p.mz + 0.4) * 5) % 1 - 0.5) < 0.08;
+    if (moss && vnoise(p.mx * 6, p.my * 6, p.mz * 6, 1343) > 0.68) return moss;
+    if (p.face === 'ny') return belly;
+    const seam = (p.face === 'px' || p.face === 'nx') ? gy || gz : (p.face === 'py') ? gx || gz : gx || gy;
+    if (seam) return plateDark;
+    return vnoise(p.mx * 14, p.my * 14, p.mz * 14, 1341) > 0.64 ? mul(plate, 1.1) : plate;
+  };
+  const parts = [
+    {
+      name: 'body', size: [0.8, 0.8, 0.8], pivot: [0, 0.42, 0],
+      paint: (p) => {
+        if (p.face === 'pz' && Math.abs(p.x) < 0.25 && Math.abs(p.y) < 0.17) {
+          return Math.abs(p.x) > 0.22 || Math.abs(p.y) > 0.14 ? plateDark : sclera;                        // blanc de l'œil, paupière
+        }
+        return plates(p);
+      },
+    },
+    {
+      name: 'pupil', parent: 'body', size: [0.14, 0.14, 0.04], pivot: [0, 0, 0.41],
+      paint: (p) => (Math.abs(p.x) < 0.03 && Math.abs(p.y) < 0.03 ? [20, 10, 24, 1] : iris),
+    },
+    { name: 't1', parent: 'body', size: [0.38, 0.38, 0.5], pivot: [0, 0, -0.4], center: [0, 0, -0.25], paint: plates },
+    { name: 't2', parent: 't1', size: [0.26, 0.26, 0.46], pivot: [0, 0, -0.5], center: [0, 0, -0.22], paint: plates },
+    { name: 't3', parent: 't2', size: [0.06, 0.44, 0.36], pivot: [0, 0, -0.45], center: [0, 0, -0.17], paint: (p) => (Math.abs(p.y) > 0.16 ? spikeTip : spike) },
+  ];
+  // Douze épines, une au milieu de chaque arête, pointées vers l'extérieur.
+  const spikePaint = (p) => (p.z > 0.06 ? spikeTip : spike);
+  let k = 0;
+  for (const [a, b, c] of [[0, 1, 1], [0, 1, -1], [0, -1, 1], [0, -1, -1], [1, 0, 1], [1, 0, -1], [-1, 0, 1], [-1, 0, -1], [1, 1, 0], [1, -1, 0], [-1, 1, 0], [-1, -1, 0]]) {
+    const n = Math.hypot(a, b, c), dx = a / n, dy = b / n, dz = c / n;
+    parts.push({
+      name: `spike${k}`, parent: 'body', geo: 'spike', size: [0.07, 0.07, 0.34], pivot: [a * 0.4, b * 0.4, c * 0.4], center: [0, 0, 0.14],
+      rot: [-Math.asin(dy), Math.atan2(dx, dz), 0], paint: k === 0 ? spikePaint : undefined,
+    });
+    k++;
+  }
+  return { kind: 'veilleur', density: 20, parts };
+}
+const veilleur = () => veilleurModel({
+  plate: rgb(0x4e8a7e), plateDark: rgb(0x2e5a54), belly: rgb(0xd89a5a), spike: rgb(0xd8a050), spikeTip: rgb(0xf4e4c0),
+  sclera: rgb(0xe8eedc), iris: [200, 120, 220, 1],
+});
+const grand_veilleur = () => veilleurModel({
+  plate: rgb(0xb4b2a4), plateDark: rgb(0x7a786c), belly: rgb(0xc8a886), spike: rgb(0xb8a07a), spikeTip: rgb(0xece2cc),
+  sclera: rgb(0xe4e2d4), iris: [150, 90, 200, 1], moss: rgb(0x6a7a4a),
+});
+
+/** Nautile : coquille spiralée crème zébrée de flammes brun-orangé, nacre à l'ombilic, capuchon, yeux et bouquet de tentacules. */
+function nautileModel({ cream, flame, flameDark, nacre, hood, hoodDark, tentacle, eye, rot = null }) {
+  const cz = -0.08, cy = 0.45;
+  const shellPaint = (p) => {
+    if (rot) { const r = rot(p); if (r) return r; }
+    const dz = p.mz - cz, dy = p.my - cy, r = Math.hypot(dz, dy), th = Math.atan2(dy, -dz);
+    if (p.face === 'px' || p.face === 'nx') {
+      if (r < 0.07) return r < 0.035 ? mul(nacre, 0.7) : nacre;                                                     // ombilic nacré
+      const turn = ((Math.log(r / 0.07) / 0.28 - th) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
+      if (turn < 0.22) return mul(cream, 0.72);                                                                     // suture de la spirale
+    }
+    if (p.face === 'pz' && p.my < 0.55 && Math.abs(p.mx) < 0.18) return rgb(0x2a1e1a);                             // ouverture sombre
+    // Flammes : rayures ondulées sur l'arrière et le dessus (la partie jeune, devant, reste crème).
+    const along = th + (p.face === 'py' ? 0 : 0) + Math.sin(r * 18) * 0.25;
+    const stripe = Math.sin(along * 7 + (p.face === 'py' ? p.mz * 14 : 0));
+    const old = p.mz < 0.22 || p.face === 'py' && p.mz < 0.3;
+    if (old && stripe > 0.35) return stripe > 0.75 ? flameDark : flame;
+    return hash(Math.round(p.mx * 50), Math.round(p.my * 50), Math.round(p.mz * 50), 1351) > 0.9 ? mul(cream, 0.94) : cream;
+  };
+  const parts = [
+    { name: 'shell', size: [0.5, 0.84, 0.8], pivot: [0, cy, cz], paint: shellPaint },
+    { name: 'shellTop', parent: 'shell', size: [0.42, 0.06, 0.6], pivot: [0, 0.44, -0.04], paint: shellPaint },
+    { name: 'shellBack', parent: 'shell', size: [0.42, 0.6, 0.06], pivot: [0, 0.02, -0.42], paint: shellPaint },
+    {
+      name: 'head', size: [0.36, 0.3, 0.2], pivot: [0, 0.4, 0.38], center: [0, 0, 0.06],
+      paint: (p) => {
+        if ((p.face === 'px' || p.face === 'nx') && Math.hypot(p.z - 0.02, p.y - 0.03) < 0.06) {
+          return Math.hypot(p.z - 0.02, p.y - 0.03) < 0.03 ? eye : rgb(0xb8b4a8);                                 // œil cerclé d'argent
+        }
+        return vnoise(p.mx * 30, p.my * 30, p.mz * 30, 1353) > 0.6 ? hoodDark : hood;
+      },
+    },
+    { name: 'hood', parent: 'head', size: [0.4, 0.1, 0.26], pivot: [0, 0.17, 0.04], paint: (p) => (Math.round(p.mz * 60) % 3 === 0 ? hoodDark : hood) },
+  ];
+  for (let i = 0; i < 8; i++) {
+    const a = (i / 8) * Math.PI * 2, x = Math.cos(a) * 0.1, y = Math.sin(a) * 0.08;
+    parts.push({
+      name: `tent${i}`, parent: 'head', geo: 'tent', size: [0.045, 0.045, 0.34], pivot: [x, y - 0.04, 0.14], center: [0, 0, 0.16],
+      rot: [0.25 - y * 2, x * 2.5, 0], paint: i === 0 ? (p) => (p.z > 0.1 ? mul(tentacle, 1.12) : Math.round(p.z * 40) % 3 === 0 ? mul(tentacle, 0.85) : tentacle) : undefined,
+    });
+  }
+  return { kind: 'nautile', density: 24, parts };
+}
+const nautile = () => nautileModel({
+  cream: rgb(0xf0e6d4), flame: rgb(0xc0643a), flameDark: rgb(0x8a3e24), nacre: rgb(0xd8d4e4),
+  hood: rgb(0x9a5a3a), hoodDark: rgb(0x6a3a24), tentacle: rgb(0xd8b0a0), eye: rgb(0x141010),
+});
+const nautile_zombie = () => nautileModel({
+  cream: rgb(0xb4b8a4), flame: rgb(0x6a7a5a), flameDark: rgb(0x4a5a3e), nacre: rgb(0x8a9a8a),
+  hood: rgb(0x5a6a4a), hoodDark: rgb(0x3a4a30), tentacle: rgb(0x7a9a6a), eye: [190, 255, 150, 1],
+  rot: (p) => {
+    const n = vnoise(p.mx * 7, p.my * 7, p.mz * 7, 1355);
+    if (n > 0.76) return hash(Math.round(p.mx * 40), Math.round(p.my * 40), 0, 1357) > 0.5 ? rgb(0xd86a7a) : rgb(0xe8945a); // corail accroché
+    if (n < 0.16) return rgb(0x1e2420);                                                                                       // coquille percée
+    if (n > 0.62) return rgb(0x3e6a3a);                                                                                       // algues
+    return null;
+  },
+});
+
 const DEFS = {
   joueur,
   vache, vache_champignon, cochon, mouton, poulet, zombie, squelette, fleche,
@@ -3833,6 +4100,7 @@ const DEFS = {
   lucine, fouisseur,
   cheval_zombie, cheval_squelette, villageois_zombie, araignee_venimeuse, lepisme, squelette_marais, squelette_sables,
   dromadaire_momie, sanglier_zombifie, groinard_barbare,
+  pourfendeur, conjureur, tourmentin, saccageur, veilleur, grand_veilleur, nautile, nautile_zombie,
   dragon_braise, dragon_givre, dragon_tempete, dragon_obsidienne, dragon_jade,
   bateau, wagonnet,
   groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
@@ -4028,6 +4296,48 @@ export function animateModel(model, s) {
         P.tipL.rotation.y = 0; P.tipR.rotation.y = 0;
         P.tipL.rotation.z = f * 0.5; P.tipR.rotation.z = -f * 0.5;
       }
+      break;
+    }
+    case 'vex': {
+      // Tourmentin : ailes qui vibrent, corps qui flotte ; en charge, la lame pointe vers l'avant.
+      const flap = Math.sin(s.time * 34) * 0.55, ch = s.charge ?? 0;
+      P.wingL.rotation.y = P.wingL.userData.rest[1] + flap; P.wingR.rotation.y = P.wingR.userData.rest[1] - flap;
+      P.body.position.y = P.body.userData.pos[1] + Math.sin(s.time * 3) * 0.03;
+      P.head.position.y = P.head.userData.pos[1] + Math.sin(s.time * 3) * 0.03;
+      P.armR.rotation.x = -0.4 - ch * 1.2 - hit * 0.8 + Math.sin(s.time * 2) * 0.1;
+      P.armL.rotation.x = -0.2 - ch * 0.4 + Math.sin(s.time * 2 + 1) * 0.1;
+      P.tail.rotation.x = P.tail.userData.rest[0] + Math.sin(s.time * 5) * 0.15 + ch * 0.4;
+      P.body.rotation.x = ch * 0.35;
+      break;
+    }
+    case 'saccageur': {
+      // Saccageur : pas lourds, tête qui dodeline ; rugissement : tête levée, gueule grande ouverte.
+      P.legFL.rotation.x = swing; P.legBR.rotation.x = swing; P.legFR.rotation.x = -swing; P.legBL.rotation.x = -swing;
+      const roar = s.roar ?? 0;
+      P.neck.rotation.x = Math.sin(s.walk * 2) * 0.05 * s.amount - roar * 0.55 + hit * 0.35;
+      P.jaw.rotation.x = Math.max(hit * 0.5, roar * 0.75) + Math.sin(s.time * 1.3) * 0.03;
+      P.head.rotation.z = roar * Math.sin(s.time * 30) * 0.06;
+      P.tail.rotation.z = Math.sin(s.time * 2) * 0.2;
+      break;
+    }
+    case 'veilleur': {
+      // Veilleur : la queue ondule ; les épines rentrent quand il nage vite et sortent quand il charge son rayon.
+      const beat = Math.sin(s.time * (s.inWater ? 5 : 14));
+      P.t1.rotation.y = beat * 0.25; P.t2.rotation.y = beat * 0.35; P.t3.rotation.y = beat * 0.45;
+      const out = Math.min(1, Math.max(0.35, 1 - (s.speed ?? 0) * 0.4 + (s.charge ?? 0)));
+      for (let k = 0; k < 12; k++) P[`spike${k}`].scale.z = out;
+      P.pupil.position.x = Math.max(-0.12, Math.min(0.12, s.headYaw * 0.12));
+      P.pupil.position.y = Math.max(-0.1, Math.min(0.1, s.headPitch * 0.12));
+      break;
+    }
+    case 'nautile': {
+      // Nautile : les tentacules ondulent ; il tangue doucement dans l'eau.
+      for (let k = 0; k < 8; k++) {
+        const t = P[`tent${k}`];
+        t.rotation.x = t.userData.rest[0] + Math.sin(s.time * 4 + k * 0.8) * 0.18;
+        t.rotation.y = t.userData.rest[1] + Math.cos(s.time * 3 + k) * 0.1;
+      }
+      P.shell.rotation.x = Math.sin(s.time * 1.2) * 0.05 - (s.speed ?? 0) * 0.04;
       break;
     }
     case 'silverfish': {
@@ -4241,6 +4551,12 @@ export function animateModel(model, s) {
         P.briefcase.scale.setScalar(counsel > 0 ? 0.001 : 1);
       }
       if (counsel > 0 && P.head) P.head.rotation.x += 0.3 + Math.sin(s.time * 2.5) * 0.05; // penché sur sa feuille
+      if (s.cast) {
+        // Conjureur : bras levés au ciel, mains qui tremblent pendant l'incantation.
+        const q = Math.sin(s.time * 22) * 0.06;
+        P.armL.rotation.x = -2.6 + q; P.armR.rotation.x = -2.6 - q;
+        P.armL.rotation.z = -0.45; P.armR.rotation.z = 0.45;
+      }
       P.torso.rotation.z = Math.sin(s.walk) * 0.03 * s.amount;
       if (P.gown) P.gown.rotation.x = Math.abs(swing) * 0.15; // la robe s'évase en marchant
       break;
