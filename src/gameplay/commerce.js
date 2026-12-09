@@ -70,7 +70,7 @@ export const JOB_TRADES = {
     [buy('verre', 11), sell('boussole', 1, 5), sell('carte_carrieres', 1, 13)],
     [buy('boussole', 1), sell('longue_vue', 1, 6), sell('carte_pyramides', 1, 14)],
     [sell('tableau', 1, 7), sell('banniere_blanche', 1, 3), sell('carte_sanctuaires', 1, 16)],
-    [sell('lanterne', 1, 6), sell('motif_rose_vents', 1, 8)],
+    [sell('lanterne', 1, 6), sell('motif_rose_vents', 1, 8), sell('carte_epreuves', 1, 12)],
   ],
   erudit: [
     [buy('papier', 24), sell('bibliotheque', 1, 9)],

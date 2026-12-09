@@ -140,6 +140,9 @@
   "briques_pierre_moussues_infestees": [],
   "briques_pierre_fissurees_infestees": [],
   "pierre_sculptee_infestee": [],
-  "ardoisombre_infestee": []
+  "ardoisombre_infestee": [],
+  "generateur_creatures": [],
+  "generateur_epreuves": [],
+  "coffre_fort": []
  }
 }

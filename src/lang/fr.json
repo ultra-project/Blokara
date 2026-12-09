@@ -1800,5 +1800,11 @@
  "block.boite_clapet_vert": "Boîte à clapet verte",
  "block.boite_clapet_rouge": "Boîte à clapet rouge",
  "block.boite_clapet_noir": "Boîte à clapet noire",
- "block.mannequin": "Mannequin d'armurier"
+ "block.mannequin": "Mannequin d'armurier",
+ "block.generateur_creatures": "Générateur de créatures",
+ "block.generateur_epreuves": "Générateur des épreuves",
+ "block.coffre_fort": "Coffre-fort",
+ "item.cle_epreuves": "Clé des épreuves",
+ "item.cle_epreuves_funeste": "Clé funeste des épreuves",
+ "item.carte_epreuves": "Carte des salles des épreuves"
 }

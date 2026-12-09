@@ -179,6 +179,9 @@ export const DUNGEON_REGION = 96;   // 6 chunks
 const DUNGEON_CHANCE = 0.45;
 
 /** Donjon de la région (rx, rz), ou null : salle en pierre taillée moussue, 1 ou 2 coffres. */
+/** Espèces des générateurs de créatures des donjons. */
+export const DUNGEON_SPAWNS = ['zombie', 'zombie', 'squelette', 'araignee'];
+
 export function planDungeon(gen, rx, rz) {
   const rng = mulberry32(regionSeed(gen.seed, 3, rx, rz));
   if (rng() >= DUNGEON_CHANCE) return null;
@@ -218,7 +221,10 @@ export function planDungeon(gen, rx, rz) {
         }
       });
       for (const c of chests) if (w.inside(c.x, c.z)) w.set(c.x, c.y, c.z, K.COFFRE);
+      // Le générateur de créatures, au milieu de la salle (src/gameplay/epreuves.js).
+      if (w.inside(cx, cz)) w.set(cx, y, cz, K.GENERATEUR_CREATURES);
     },
   };
-  return { kind: 'donjon', cx, cy: y, cz, x0: piece.x0, z0: piece.z0, x1: piece.x1, z1: piece.z1, pieces: [piece], chests };
+  const spawners = [{ x: cx, y, z: cz, block: 'generateur_creatures', mob: DUNGEON_SPAWNS[seed % DUNGEON_SPAWNS.length] }];
+  return { kind: 'donjon', cx, cy: y, cz, x0: piece.x0, z0: piece.z0, x1: piece.x1, z1: piece.z1, pieces: [piece], chests, spawners };
 }

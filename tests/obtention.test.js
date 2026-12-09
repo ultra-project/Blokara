@@ -20,6 +20,7 @@ import { LOOT_TABLES as SURFACE_LOOT_TABLES } from '../src/world/structures/inde
 import { ELISE_LOOT_TABLES } from '../src/world/EliseGenerator.js';
 import { NETHER_LOOT_TABLES } from '../src/world/structures/nether/index.js';
 import { JOB_TRADES } from '../src/gameplay/commerce.js';
+import { TRIAL_REWARDS, TRIAL_REWARDS_FUNESTE, VAULT_LOOT, VAULT_LOOT_FUNESTE } from '../src/gameplay/epreuves.js';
 
 const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...ELISE_LOOT_TABLES, ...NETHER_LOOT_TABLES };
 import { FISH, JUNK, TREASURE } from '../src/gameplay/fishing.js';
@@ -121,6 +122,9 @@ function obtainable(world) {
   for (const t of Object.values(LOOT_TABLES)) for (const e of t.entries) add(e.item);
   // Échanges des villageois (un cartographe vend ses cartes d'exploration).
   for (const levels of Object.values(JOB_TRADES)) for (const lv of levels) for (const tr of lv) add(tr.get.id);
+  // Générateurs des épreuves (la clé, funeste la nuit) et coffres-forts.
+  add('cle_epreuves'); add('cle_epreuves_funeste');
+  for (const t of [TRIAL_REWARDS, TRIAL_REWARDS_FUNESTE, VAULT_LOOT, VAULT_LOOT_FUNESTE]) for (const [id] of t) add(id);
   let changed = true;
   while (changed) {
     changed = false;

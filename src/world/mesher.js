@@ -873,7 +873,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': pushStation(t, def, x, y, z, tint); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'spawner': case 'trial_spawner': case 'vault': pushStation(t, def, x, y, z, tint); return;
     case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
     case 'scaffold': case 'straw_bed': case 'pickle': case 'big_leaf': case 'azalea': case 'howler': case 'mannequin':
@@ -1171,7 +1171,7 @@ function pushStation(t, def, x, y, z, tint) {
     // Pièces hors du poste (flammes, braises, eau, lave) : leur style habituel.
     if (model.roles[name] === undefined) { pushStyledBox(t, def, x, y, z, b, tint); continue; }
     const alongX = stationEndsX(model, name, b, def.state.facing);
-    pushBox(t, def, x, y, z, b, tint, { skip: model.skip?.[name] ?? 0, pattern: PATTERN.table, variant: (f) => base + stationRole(model, name, f, front, alongX) });
+    pushBox(t, def, x, y, z, b, tint, { skip: model.skip?.[name] ?? 0, pattern: PATTERN.table, variant: (f) => base + stationRole(model, name, f, front, alongX, def.state) });
   }
 }
 

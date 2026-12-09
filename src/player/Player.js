@@ -4,7 +4,7 @@ import { MIN_Y, MAX_Y } from '../world/constants.js';
 import { Inventory } from '../items/Inventory.js';
 import { getItem, itemKeyForBlock, maxDurability, stackExtra } from '../items/items.js';
 /** Entités de bloc sans écran : le clic droit ne les ouvre pas. */
-const NO_SCREEN = new Set(['mannequin', 'banniere']);
+const NO_SCREEN = new Set(['mannequin', 'banniere', 'generateur', 'epreuve', 'coffre_fort']);
 import { Vitals } from './Vitals.js';
 import { armorStats, reduceDamage, ARMORED_SOURCES } from './armor.js';
 import { canGlide, glideStep, fallFromSpeed, wallDamage, wearElytra } from '../gameplay/elytres.js';

@@ -1259,6 +1259,82 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             return c;
           }
 
+          if (kind >= 13.0 && kind <= 15.0) {
+            bool sd = !top && !bottom;
+            float n = valueNoise(p * 0.5 + cell * 2.3 + role);
+            vec2 q = mod(p, 16.0);
+            if (kind == 13.0) {
+              // Générateur de créatures : fer forgé noirci, martelé, piqué de rouille, suie au fond.
+              vec3 iron = vec3(0.13, 0.13, 0.15);
+              vec3 c = iron * (0.72 + 0.55 * n) * mix(0.9, 1.1, g);
+              if (hash21(p + cell * 5.1) > 0.97) c = vec3(0.3, 0.15, 0.07);
+              if (role == 0.0 || role == 6.0) {
+                if (sd && y == 1.0) c *= 1.4;
+                if (sd && y == 1.0 && mod(x, 4.0) == 1.0) c = vec3(0.46, 0.46, 0.5);
+                if (top) c *= (q.x < 2.0 || q.x > 13.0 || q.y < 2.0 || q.y > 13.0) ? 1.2 : 0.45;
+                return c;
+              }
+              if (role == 5.0) {
+                bool hole = mod(q.x, 3.0) != 0.0 && mod(q.y, 3.0) != 0.0 && q.x > 1.0 && q.x < 14.0 && q.y > 1.0 && q.y < 14.0;
+                return hole ? vec3(0.02, 0.015, 0.02) : c * 1.2;
+              }
+              if (role == 1.0) { if (sd && y == 14.0) c *= 0.6; if (sd && y == 15.0) c *= 1.35; return c; }
+              if (role == 2.0) return c * 1.2 * (mod(y, 3.0) == 0.0 ? 0.8 : 1.0);
+              if (role == 3.0) return c * (mod(y + x, 2.0) == 0.0 ? 0.95 : 1.25);
+              return c * 1.3;
+            }
+            vec3 tuff = vec3(0.36, 0.37, 0.33), copper = vec3(0.74, 0.43, 0.27), patina = vec3(0.3, 0.6, 0.5);
+            vec3 cu = mix(copper, patina, smoothstep(0.55, 0.8, valueNoise(p * 0.35 + cell * 4.1))) * (0.85 + 0.3 * n) * mix(0.92, 1.08, g);
+            bool fun = kind == 14.0 ? role >= 8.0 : (role >= 7.0);
+            vec3 cold = vec3(0.24, 0.42, 0.62);
+            // Briques de tuf (socle du générateur, caisson du coffre-fort ; bleuies si funeste).
+            if ((kind == 14.0 && role == 0.0) || (kind == 15.0 && (role == 0.0 || role == 10.0))) {
+              float row = floor(y / 4.0), sx = x + mod(row, 2.0) * 4.0;
+              vec3 t = (kind == 15.0 && role == 10.0) ? mix(tuff, cold, 0.35) : tuff;
+              vec3 c = t * (0.78 + 0.35 * hash21(vec2(floor(sx / 8.0), row) + cell)) * (0.9 + 0.2 * n);
+              if (top || bottom) { row = floor(q.y / 4.0); sx = q.x + mod(row, 2.0) * 4.0; }
+              if (mod(top || bottom ? q.y : y, 4.0) == 0.0 || mod(sx, 8.0) == 0.0) c = t * 0.55;
+              if (hash21(p + cell * 3.3) > 0.93) c *= 0.7;
+              return c;
+            }
+            if (kind == 14.0) {
+              if (role == 1.0 || role == 10.0) { vec3 c = role == 10.0 ? mix(cu, cold, 0.55) : cu; if (sd && mod(x, 4.0) == 2.0) c *= 1.35; return c; }
+              if (role == 2.0) return cu * (mod(x, 16.0) == 0.0 ? 0.8 : 1.1);
+              if (role == 3.0) return cu * (mod(y, 2.0) == 0.0 ? 0.95 : 1.15);
+              if (role == 9.0) return mix(cu, cold, 0.6) * (mod(y, 2.0) == 0.0 ? 0.95 : 1.15);
+              if (role == 4.0) { vec3 c = cu; if (sd && y == 14.0) c *= 0.6; return c; }
+              // Dessus : l'œil (endormi, ouvert, éteint ; orangé, ou bleu glacé si funeste).
+              vec2 e = q - 7.5;
+              float d = length(e * vec2(1.0, 1.6));
+              vec3 glow = fun ? vec3(0.4, 0.8, 1.15) : vec3(1.25, 0.7, 0.2);
+              vec3 c = cu * ((abs(e.x) > 6.0 || abs(e.y) > 6.0) ? 1.2 : 1.0);
+              if (d < 6.2) c = vec3(0.12, 0.1, 0.09);
+              if (role == 5.0 || role == 8.0) { if (d < 6.2 && abs(e.y) < 0.8) c = glow * 0.55; }
+              else if (role == 6.0 || role == 11.0) { if (d < 5.2) c = glow * (1.25 - d * 0.12); if (d < 1.6) c = vec3(0.05); }
+              return c;
+            }
+            // Coffre-fort.
+            if (role == 2.0) { vec3 c = cu; if (abs(q.x - 7.5) + abs(q.y - 7.5) < 5.0 && abs(q.x - 7.5) + abs(q.y - 7.5) > 3.5) c *= 1.35; return c; }
+            if (role == 3.0 || role == 11.0) return (role == 11.0 ? mix(cu, cold, 0.5) : cu) * (mod(y, 4.0) == 0.0 ? 0.75 : 1.1);
+            if (role == 4.0) return cu * 0.75;
+            // Porte blindée : cadre de cuivre, grille en haut (fond éclairé quand le coffre s'ouvre), serrure.
+            bool open = role == 5.0 || role == 8.0, empty = role == 6.0 || role == 9.0;
+            vec3 glow = fun ? vec3(0.45, 0.85, 1.2) : vec3(1.3, 0.85, 0.35);
+            vec3 c = mix(cu, cold, fun ? 0.4 : 0.0);
+            if (q.x < 2.0 || q.x > 13.0 || y < 2.0 || y > 13.0) return c * 1.15;
+            if (y >= 8.0 && y <= 12.0) {
+              bool bar = mod(q.x, 3.0) == 1.0 || y == 8.0 || y == 12.0;
+              if (bar) return c * 1.25;
+              return open ? glow * (0.85 + 0.3 * hash21(p + cell)) : empty ? vec3(0.06) : vec3(0.1, 0.09, 0.08);
+            }
+            vec3 plate = c * (0.85 + 0.2 * n);
+            vec2 k = vec2(q.x - 7.5, y - 4.5);
+            bool hole = (length(k - vec2(0.0, 0.8)) < 1.3) || (abs(k.x) < 0.6 && k.y < 0.5 && k.y > -2.6);
+            if (length(k) < 3.0 && !hole) return fun ? vec3(0.86, 0.84, 0.76) : vec3(0.8, 0.62, 0.3) * 1.1;
+            if (hole) return open ? glow : vec3(0.03);
+            return plate;
+          }
+
           // Métier à tisser.
           vec3 oakL = vec3(0.56, 0.39, 0.22);
           vec3 wool0 = vec3(0.72, 0.18, 0.16), wool1 = vec3(0.2, 0.38, 0.62), wool2 = vec3(0.92, 0.86, 0.66);

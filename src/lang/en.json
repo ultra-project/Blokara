@@ -1800,5 +1800,11 @@
  "block.boite_clapet_vert": "Green clam box",
  "block.boite_clapet_rouge": "Red clam box",
  "block.boite_clapet_noir": "Black clam box",
- "block.mannequin": "Armorer's dummy"
+ "block.mannequin": "Armorer's dummy",
+ "block.generateur_creatures": "Creature Generator",
+ "block.generateur_epreuves": "Trial Generator",
+ "block.coffre_fort": "Strongbox",
+ "item.cle_epreuves": "Trial Key",
+ "item.cle_epreuves_funeste": "Dire Trial Key",
+ "item.carte_epreuves": "Trial Hall Map"
 }
