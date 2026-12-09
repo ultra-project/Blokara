@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "itemName"
-location: "L529"
+location: "L530"
 tags:
   - graphify/code
   - graphify/EXTRACTED

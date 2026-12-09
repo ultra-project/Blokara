@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "sacs-livres.test.js"
-location: "L816"
+location: "L817"
 tags:
   - graphify/code
   - graphify/EXTRACTED
