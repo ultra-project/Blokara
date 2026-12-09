@@ -1763,3 +1763,58 @@ export function mannequinSound(ctx, out, t, p = {}) {
   for (let i = 0; i < 7; i++) knock(t + 0.18 + i * rand(0.06, 0.12), rand(320, 620), 0.32 / (1 + i * 0.4));
   return 1.2;
 }
+
+// --- Enclume, meule, tailleur de pierre ---------------------------------------------------------------
+
+/** Coup de marteau sur l'enclume : frappe sèche et longue résonance d'acier (partiels inharmoniques). */
+export function anvilClangSound(ctx, out, t, { force = 1 } = {}) {
+  const k = Math.min(1.3, 0.55 + force * 0.55);
+  noise(ctx, t, 0.03).connect(filter(ctx, 'bandpass', 3800, 1.2)).connect(envAD(ctx, t, 0.0005, 0.025, 0.45 * k)).connect(out);
+  sweepOsc(ctx, t, 'sine', 210, 90, 0.08).connect(envAD(ctx, t, 0.001, 0.07, 0.3 * k)).connect(out);
+  const f = rand(1480, 1560) * (0.97 + force * 0.05);
+  [[1, 1.4, 0.1], [2.41, 1.0, 0.05], [3.93, 0.7, 0.035], [5.6, 0.45, 0.02], [8.1, 0.25, 0.012]]
+    .forEach(([m, d, a]) => ping(ctx, out, t + 0.002, f * m, d * (0.8 + force * 0.3), a * k, m === 1 ? 'triangle' : 'sine'));
+  return 1.6;
+}
+/** Enclume qui éclate : fracas métallique, débris qui retombent en tintant. */
+export function anvilShatterSound(ctx, out, t) {
+  noise(ctx, t, 0.5, 'pink').connect(filter(ctx, 'lowpass', 1400, 0.8)).connect(envAD(ctx, t, 0.002, 0.45, 0.6)).connect(out);
+  sweepOsc(ctx, t, 'sine', 120, 40, 0.35).connect(envAD(ctx, t, 0.002, 0.3, 0.5)).connect(out);
+  for (let i = 0; i < 7; i++) {
+    const d = 0.05 + i * rand(0.07, 0.13);
+    ping(ctx, out, t + d, rand(900, 2600), rand(0.2, 0.5), rand(0.03, 0.07), 'triangle');
+  }
+  return 1.4;
+}
+/** Meule qui tourne : frottement de grès qui monte en régime puis ralentit, crissement du métal. */
+export function grindSound(ctx, out, t, { dur = 1.8 } = {}) {
+  const bp = filter(ctx, 'bandpass', 600, 1.4);
+  bp.frequency.setValueAtTime(400, t);
+  bp.frequency.exponentialRampToValueAtTime(1500, t + 0.5);
+  bp.frequency.setValueAtTime(1500, t + dur - 0.5);
+  bp.frequency.exponentialRampToValueAtTime(350, t + dur);
+  noise(ctx, t, dur, 'pink').connect(bp).connect(envASR(ctx, t, 0.15, dur - 0.55, 0.4, 0.3)).connect(out);
+  const hi = filter(ctx, 'bandpass', 5200, 4);
+  noise(ctx, t + 0.4, dur - 0.7).connect(hi).connect(envASR(ctx, t + 0.4, 0.1, dur - 1.1, 0.3, 0.12)).connect(out);
+  return dur + 0.1;
+}
+/** Enchantements arrachés par la meule : arpège descendant cristallin, puis tintement d'expérience. */
+export function disenchantSound(ctx, out, t) {
+  [88, 84, 81, 76, 72].forEach((m, i) => ping(ctx, out, t + i * 0.06, 440 * 2 ** ((m - 69) / 12), 0.5, 0.045, 'triangle'));
+  ping(ctx, out, t + 0.36, 1760, 0.4, 0.05);
+  ping(ctx, out, t + 0.42, 2637, 0.4, 0.04);
+  return 0.9;
+}
+/** Lame du tailleur qui démarre : sifflement qui monte. */
+export function sawSpinSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'sawtooth', 90, 420, 0.5).connect(filter(ctx, 'lowpass', 1600, 0.9)).connect(envASR(ctx, t, 0.05, 0.3, 0.3, 0.06)).connect(out);
+  return 0.7;
+}
+/** Lame qui mord la pierre : crissement aigu et grain de la pierre qui s'effrite. */
+export function sawCutSound(ctx, out, t, { dur = 0.9 } = {}) {
+  const o = sweepOsc(ctx, t, 'sawtooth', 1250, 980, dur);
+  o.connect(filter(ctx, 'bandpass', 2400, 2)).connect(envASR(ctx, t, 0.04, dur - 0.2, 0.16, 0.07)).connect(out);
+  noise(ctx, t, dur).connect(filter(ctx, 'bandpass', 3200, 0.9)).connect(envASR(ctx, t, 0.03, dur - 0.2, 0.17, 0.16)).connect(out);
+  for (let i = 0; i < 6; i++) noise(ctx, t + i * dur / 6, 0.03).connect(filter(ctx, 'highpass', 2000)).connect(envAD(ctx, t + i * dur / 6, 0.001, 0.03, 0.1)).connect(out);
+  return dur + 0.2;
+}

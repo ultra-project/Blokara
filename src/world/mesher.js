@@ -23,7 +23,7 @@
 //   info.x = motif + 64 × variante (variante : tuile de sprite, moitié de porte, fil du bois…)
 //   info.y = type de face + 8 × (u + 64 × v), u et v en seizièmes (sprites seulement)
 //   info.z = ombrage directionnel × teinte de colonne × occlusion ambiante
-import { STATION_MODELS, STATION_VARIANT, stationRole } from './stationModels.js';
+import { STATION_MODELS, STATION_VARIANT, stationRole, stationOffset, stationEndsX } from './stationModels.js';
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS, BLOCK_STYLE } from './blocks.js';
 import { CATCH } from './flammability.js';
 const PATTERN_COUNT = PATTERNS.length;
@@ -465,12 +465,6 @@ function computeBoxes(def, conn) {
       const back = 6 + 2 * ((st.delay ?? 1) - 1);
       return rotateAll([B(0, 0, 0, 16, 2, 16, 'stone'), B(7, 2, 2, 9, 7, 4, 'pin'), B(7, 2, back, 9, 7, back + 2, 'pin')], st.facing);
     }
-    case 'stonecutter':
-      return rotateAll([B(0, 0, 0, 16, 9, 16), B(1, 9, 7.5, 15, 15, 8.5, 'metal')], st.facing);
-    case 'grindstone':
-      return rotateAll([B(2, 0, 6, 4, 12, 10, 'handle'), B(12, 0, 6, 14, 12, 10, 'handle'), B(4, 4, 2, 12, 16, 14, 'stone')], st.facing);
-    case 'anvil':
-      return rotateAll([B(2, 0, 2, 14, 4, 14), B(4, 4, 3, 12, 5, 13), B(6, 5, 4, 10, 10, 12), B(3, 10, 0, 13, 16, 16)], st.facing);
     case 'chest': {
       // Coffre (décrit pour `facing = n`, façade au nord) : caisse de 14 × 10 × 14, couvercle de 4 de
       // haut par-dessus, moraillon qui pend du couvercle sur la façade. Rendu : chestBoxesOpen et pushModel.
@@ -894,8 +888,8 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': pushStation(t, def, x, y, z, tint); return;
-    case 'stonecutter': case 'grindstone': case 'anvil': case 'lectern': case 'cauldron': case 'bell':
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': pushStation(t, def, x, y, z, tint); return;
+    case 'lectern': case 'cauldron': case 'bell':
     case 'campfire': case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
     case 'scaffold': case 'straw_bed': case 'pickle': case 'big_leaf': case 'azalea': case 'howler': case 'mannequin':
@@ -1183,10 +1177,10 @@ function pushWorkbench(t, def, x, y, z, tint) {
 function pushStation(t, def, x, y, z, tint) {
   const model = STATION_MODELS[def.model];
   const front = FRONT_FACE[def.state.facing] ?? 5;
-  const base = STATION_VARIANT + 16 * model.kind;
+  const base = STATION_VARIANT + 16 * model.kind + stationOffset(model, def);
   for (const b of modelBoxes(def)) {
     const name = b[6];
-    const alongX = b[3] - b[0] > b[5] - b[2];
+    const alongX = stationEndsX(model, name, b, def.state.facing);
     pushBox(t, def, x, y, z, b, tint, { skip: model.skip?.[name] ?? 0, variant: (f) => base + stationRole(model, name, f, front, alongX) });
   }
 }
