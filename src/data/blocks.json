@@ -14968,7 +14968,7 @@
   {
    "id": "blokara:dynamite",
    "key": "dynamite",
-   "pattern": "wool",
+   "pattern": "dynamite",
    "layer": "opaque",
    "hardness": 0,
    "resistance": 0,
@@ -14977,9 +14977,9 @@
    "light": 0,
    "gravity": false,
    "colors": {
-    "top": "#d9d2bf",
-    "side": "#c8372d",
-    "bottom": "#d9d2bf"
+    "top": "#b42a1e",
+    "side": "#b42a1e",
+    "bottom": "#b42a1e"
    },
    "colorsOn": {
     "top": "#ffffff",
