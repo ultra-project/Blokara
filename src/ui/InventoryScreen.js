@@ -1050,7 +1050,7 @@ export class InventoryScreen {
     else this.cursor = { ...s };
     o.take(this.craft);
     if (o.xp) events.emit('furnace:take', { xp: o.xp });
-    events.emit('station:use', { kind: this.kind });
+    events.emit('station:use', { kind: this.kind, id: s.id, x: this.be?.x, y: this.be?.y, z: this.be?.z });
     // L'enclume s'abîme à l'usage (12 %), jusqu'à casser.
     if (this.kind.startsWith('enclume') && this.be && Math.random() < 0.12) {
       const next = ANVIL_WEAR[this.kind];

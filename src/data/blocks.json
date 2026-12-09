@@ -22084,7 +22084,7 @@
    "id": "blokara:table_forge",
    "key": "table_forge",
    "pattern": "table",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 2.5,
    "resistance": 2.5,
    "tool": "hache",
@@ -22095,13 +22095,22 @@
     "top": "#3a3a44",
     "side": "#4a3020",
     "bottom": "#3a2618"
+   },
+   "model": "smithing",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
    }
   },
   {
    "id": "blokara:table_cartographie",
    "key": "table_cartographie",
    "pattern": "table",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 2.5,
    "resistance": 2.5,
    "tool": "hache",
@@ -22112,13 +22121,22 @@
     "top": "#d8c8a0",
     "side": "#6a4a2a",
     "bottom": "#5a3e22"
+   },
+   "model": "cartography",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
    }
   },
   {
    "id": "blokara:table_archerie",
    "key": "table_archerie",
    "pattern": "table",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 2.5,
    "resistance": 2.5,
    "tool": "hache",
@@ -22129,13 +22147,22 @@
     "top": "#d8c890",
     "side": "#c8b070",
     "bottom": "#9a7a4a"
+   },
+   "model": "fletching",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
    }
   },
   {
    "id": "blokara:metier_a_tisser",
    "key": "metier_a_tisser",
    "pattern": "table",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 2.5,
    "resistance": 2.5,
    "tool": "hache",
@@ -22146,6 +22173,15 @@
     "top": "#c8a878",
     "side": "#8a6a42",
     "bottom": "#6a4a2a"
+   },
+   "model": "loom",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
    }
   },
   {
