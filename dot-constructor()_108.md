@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "Inventory"
-location: "L8"
+community: "leashes.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/leashesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/leashesjs

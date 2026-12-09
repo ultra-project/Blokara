@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "sacs-livres.test.js"
-location: "L69"
+community: ".tick"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sacs-livrestestjs
+  - community/tick
 ---
 
 # .tick()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-tick()_32]] - `calls` [INFERRED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs
+#graphify/code #graphify/EXTRACTED #community/tick

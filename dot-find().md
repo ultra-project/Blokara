@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "NetherStructures"
-location: "L135"
+community: "ChestAnimations"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherStructures
+  - community/ChestAnimations
 ---
 
 # .find()
 
 ## Connections
-- [[dot-plansIn()]] - `calls` [EXTRACTED]
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[dot-open()_8]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherStructures
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

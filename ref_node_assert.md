@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "constants.js"
+community: "BLOCK"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/BLOCK
 ---
 
 # ref_node_assert
@@ -69,4 +69,4 @@ tags:
 - [[weaponAnim.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/constantsjs
+#graphify/concept #graphify/EXTRACTED #community/BLOCK

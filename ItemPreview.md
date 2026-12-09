@@ -1,29 +1,29 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "getItem"
+community: "ItemPreview"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/ItemPreview
 ---
 
 # ItemPreview
 
 ## Connections
-- [[dot-clear()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_49]] - `calls` [EXTRACTED]
-- [[dot-constructor()_41]] - `method` [EXTRACTED]
+- [[dot-clear()]] - `method` [EXTRACTED]
+- [[dot-constructor()_75]] - `calls` [EXTRACTED]
+- [[dot-constructor()_24]] - `method` [EXTRACTED]
 - [[dot-hide()]] - `method` [EXTRACTED]
 - [[dot-init()]] - `method` [EXTRACTED]
 - [[dot-loop()]] - `method` [EXTRACTED]
-- [[dot-place()_1]] - `method` [EXTRACTED]
-- [[dot-prepare()_1]] - `method` [EXTRACTED]
+- [[dot-place()]] - `method` [EXTRACTED]
+- [[dot-prepare()]] - `method` [EXTRACTED]
 - [[dot-setObject()]] - `method` [EXTRACTED]
-- [[dot-show()_1]] - `method` [EXTRACTED]
+- [[dot-show()]] - `method` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

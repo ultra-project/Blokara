@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "items.js"
+community: "elise-entities.test.js"
 location: "L3920"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/elise-entitiestestjs
 ---
 
 # disposeModel()
 
 ## Connections
-- [[dot-clear()_2]] - `calls` [EXTRACTED]
+- [[dot-clear()]] - `calls` [EXTRACTED]
+- [[dot-detach()_2]] - `calls` [EXTRACTED]
 - [[dot-detach()_3]] - `calls` [EXTRACTED]
 - [[dot-detach()_4]] - `calls` [EXTRACTED]
-- [[dot-detach()_2]] - `calls` [EXTRACTED]
 - [[dot-detach()_1]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
 - [[Fireball.js]] - `imports` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[shapes()]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

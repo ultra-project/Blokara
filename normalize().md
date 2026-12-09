@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "commands.js"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/commandsjs
 ---
 
 # normalize()
@@ -20,4 +20,4 @@ tags:
 - [[findItem()]] - `calls` [EXTRACTED]
 - [[runCommand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/commandsjs

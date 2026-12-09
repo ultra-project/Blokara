@@ -12,7 +12,7 @@ tags:
 # pressPlate()
 
 ## Connections
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[def()_2]] - `calls` [EXTRACTED]
 - [[posKey()]] - `calls` [EXTRACTED]
 - [[schedule()]] - `calls` [EXTRACTED]
 - [[setPowerState()]] - `calls` [EXTRACTED]

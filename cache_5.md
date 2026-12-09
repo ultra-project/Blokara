@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "items/icons.js"
-location: "L1563"
+community: "models.js"
+location: "L3842"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/modelsjs
 ---
 
 # cache
 
 ## Connections
-- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/modelsjs

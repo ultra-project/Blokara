@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "HoverGoal"
-location: "L772"
+community: "EatGrassGoal"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HoverGoal
+  - community/EatGrassGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[HoverGoal]] - `method` [EXTRACTED]
+- [[EatGrassGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HoverGoal
+#graphify/code #graphify/EXTRACTED #community/EatGrassGoal

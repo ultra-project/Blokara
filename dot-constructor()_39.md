@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "fishing.js"
-location: "L53"
+community: "ParticleSystem"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/ParticleSystem
 ---
 
 # .constructor()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[orbTexture()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

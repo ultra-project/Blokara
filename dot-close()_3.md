@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "Sheet"
-location: "L137"
+community: "t"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/t
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_33]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[dot-constructor()_65]] - `calls` [EXTRACTED]
+- [[dot-onClose()_2]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/t

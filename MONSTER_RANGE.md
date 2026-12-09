@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "fishing.js"
+community: "simulation-hooks.js"
 location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/simulation-hooksjs
 ---
 
 # MONSTER_RANGE
@@ -15,4 +15,4 @@ tags:
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[sleep.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

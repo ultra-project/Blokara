@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "chestAnimations.js"
+community: "mesher.js"
 location: "L1004"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/mesherjs
 ---
 
 # setChestOpenMeshing()
@@ -18,4 +18,4 @@ tags:
 - [[meshOne()_1]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "BlockReader"
-location: "L99"
+community: ".tick"
+location: "L1860"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/tick
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_4]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-detach()]] - `calls` [INFERRED]
+- [[dot-detach()_1]] - `calls` [INFERRED]
+- [[dot-restore()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/tick

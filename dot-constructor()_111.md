@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "surroundings.js"
-location: "L40"
+community: "LucineGoal"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Surroundings]] - `method` [EXTRACTED]
-- [[buildKindTable()]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

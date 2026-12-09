@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "blocks.js"
+community: "blocs.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blocsjs
 ---
 
 # src_data_recipes_deco
@@ -14,4 +14,4 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/blocksjs
+#graphify/concept #graphify/EXTRACTED #community/blocsjs

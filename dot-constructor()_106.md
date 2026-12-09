@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "buildGoals"
-location: "L157"
+community: "Keybinds"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Keybinds
 ---
 
 # .constructor()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
+- [[dot-emit()]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Keybinds

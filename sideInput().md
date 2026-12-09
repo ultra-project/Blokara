@@ -12,7 +12,7 @@ tags:
 # sideInput()
 
 ## Connections
-- [[def()_3]] - `calls` [EXTRACTED]
+- [[def()_5]] - `calls` [EXTRACTED]
 - [[emitPower()]] - `calls` [EXTRACTED]
 - [[isWire()]] - `calls` [EXTRACTED]
 - [[neighbor()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "SeekShadeGoal"
+community: "Mob.js"
 location: "L323"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SeekShadeGoal
+  - community/Mobjs
 ---
 
 # .stop()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SeekShadeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SeekShadeGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

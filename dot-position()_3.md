@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "sacs-livres.test.js"
-location: "L65"
+community: ".tick"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sacs-livrestestjs
+  - community/tick
 ---
 
 # .position()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs
+#graphify/code #graphify/EXTRACTED #community/tick

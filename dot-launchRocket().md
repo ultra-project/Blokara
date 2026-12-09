@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "throwables.test.js"
+community: "Throwables"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/throwablestestjs
+  - community/Throwables
 ---
 
 # .launchRocket()
 
 ## Connections
-- [[dot-constructor()_71]] - `calls` [EXTRACTED]
-- [[dot-mesh()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_109]] - `calls` [EXTRACTED]
+- [[dot-mesh()_1]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/throwablestestjs
+#graphify/code #graphify/EXTRACTED #community/Throwables

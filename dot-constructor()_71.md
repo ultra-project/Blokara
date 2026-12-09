@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "throwables.test.js"
-location: "L42"
+community: "audio.test.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/throwablestestjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/throwablestestjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

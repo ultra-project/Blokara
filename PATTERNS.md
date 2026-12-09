@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "survie.test.js"
+community: "BLOCK"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/BLOCK
 ---
 
 # PATTERNS
@@ -17,4 +17,4 @@ tags:
 - [[blocks.js]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

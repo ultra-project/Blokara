@@ -1,15 +1,15 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # TerrainMaterial.js
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-constructor()_97]] - code - src/render/Clouds.js
-- [[dot-constructor()_98]] - code - src/render/Sky.js
+- [[dot-constructor()_98]] - code - src/render/Clouds.js
+- [[dot-constructor()_99]] - code - src/render/Sky.js
 - [[dot-update()_28]] - code - src/render/Clouds.js
 - [[dot-update()_29]] - code - src/render/Sky.js
 - [[Clouds]] - code - src/render/Clouds.js
@@ -25,6 +25,7 @@ members: 18
 - [[WaterMaterial.js]] - code - src/render/WaterMaterial.js
 - [[createSpriteAtlas()]] - code - src/render/TerrainMaterial.js
 - [[createTerrainMaterial()]] - code - src/render/TerrainMaterial.js
+- [[createWaterMaterial()]] - code - src/render/WaterMaterial.js
 - [[shaderLib.js]] - code - src/render/shaderLib.js
 
 ## Live Query (requires Dataview plugin)
@@ -36,18 +37,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_main.js]]
-- 5 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 4 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_three]]
+- 3 edges to [[_COMMUNITY_itemsicons.js]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_spritePixels]]
+- 2 edges to [[_COMMUNITY_World]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[TerrainMaterial.js]] - degree 17, connects to 9 communities
+- [[TerrainMaterial.js]] - degree 17, connects to 7 communities
+- [[createTerrainMaterial()]] - degree 5, connects to 3 communities
 - [[WaterMaterial.js]] - degree 6, connects to 2 communities
-- [[createTerrainMaterial()]] - degree 5, connects to 2 communities
 - [[Clouds.js]] - degree 5, connects to 2 communities
 - [[Sky.js]] - degree 5, connects to 2 communities

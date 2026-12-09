@@ -1,20 +1,25 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "Minimap"
-location: "L171"
+community: "portalOpening.js"
+location: "L374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/portalOpeningjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-prune()]] - `calls` [EXTRACTED]
-- [[dot-startYFor()]] - `calls` [EXTRACTED]
-- [[dot-tile()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-once()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

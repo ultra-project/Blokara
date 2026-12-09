@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "NameTagEditor"
-location: "L7"
+community: "Atlas"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NameTagEditor
+  - community/Atlas
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_4]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NameTagEditor
+#graphify/code #graphify/EXTRACTED #community/Atlas

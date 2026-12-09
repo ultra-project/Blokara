@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "World"
 location: "L464"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/World
 ---
 
 # .markSaved()
@@ -15,4 +15,4 @@ tags:
 - [[World]] - `method` [EXTRACTED]
 - [[equalBytes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/World

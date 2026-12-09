@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "BreedGoal"
-location: "L266"
+community: "Mob.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BreedGoal
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[BreedGoal]] - `method` [EXTRACTED]
+- [[StingGoal]] - `method` [EXTRACTED]
+- [[offset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BreedGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

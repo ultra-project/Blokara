@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Preparation"
-location: "L7"
+community: "FlyGoal"
+location: "L606"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Preparation
+  - community/FlyGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[FlyGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Preparation
+#graphify/code #graphify/EXTRACTED #community/FlyGoal

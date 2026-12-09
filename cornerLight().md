@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "buildChunkMesh"
+community: "mesher.js"
 location: "L565"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/mesherjs
 ---
 
 # cornerLight()
@@ -19,4 +19,4 @@ tags:
 - [[pushBox()]] - `calls` [EXTRACTED]
 - [[pushLiquid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/mesherjs

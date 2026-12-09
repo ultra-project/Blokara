@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "audio/index.js"
-location: "L213"
+community: "survie.test.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/survietestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-sweep()]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

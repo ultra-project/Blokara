@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: ".onRightPress"
+community: "fonctionnels.test.js"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/onRightPress
+  - community/fonctionnelstestjs
 ---
 
 # stationOf()
@@ -17,4 +17,4 @@ tags:
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/onRightPress
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

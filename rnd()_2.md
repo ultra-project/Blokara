@@ -12,7 +12,7 @@ tags:
 # rnd()
 
 ## Connections
-- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
+- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
 - [[dot-updateBurst()]] - `calls` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
 

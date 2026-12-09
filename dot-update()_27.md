@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-updateChest()]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[frame()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/ChestAnimations

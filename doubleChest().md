@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".onRightPress"
+community: "BLOCK"
 location: "L1250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/onRightPress
+  - community/BLOCK
 ---
 
 # doubleChest()
@@ -16,4 +16,4 @@ tags:
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/onRightPress
+#graphify/code #graphify/EXTRACTED #community/BLOCK

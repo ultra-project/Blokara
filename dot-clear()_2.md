@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "getItem"
-location: "L134"
+community: "survie.test.js"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/survietestjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-setObject()]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeModel()]] - `calls` [EXTRACTED]
+- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/survietestjs

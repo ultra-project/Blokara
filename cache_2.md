@@ -1,17 +1,17 @@
 ---
-source_file: "tests/water.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "constants.js"
-location: "L15"
+community: "BLOCK"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/BLOCK
 ---
 
 # cache
 
 ## Connections
-- [[water.test.js]] - `contains` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

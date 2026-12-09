@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # commands.js
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[ALIASES_1]] - code - src/gameplay/commands.js
@@ -22,6 +22,7 @@ members: 14
 - [[commands.js]] - code - src/gameplay/commands.js
 - [[coord()]] - code - src/gameplay/commands.js
 - [[findItem()]] - code - src/gameplay/commands.js
+- [[normalize()]] - code - src/items/categories.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +32,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_constants.js]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
+- 6 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_itemName]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_Chat]]
-- 1 edge to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
 
 ## Top bridge nodes
-- [[commands.js]] - degree 28, connects to 9 communities
-- [[findItem()]] - degree 5, connects to 3 communities
+- [[commands.js]] - degree 28, connects to 7 communities
+- [[normalize()]] - degree 7, connects to 5 communities
+- [[findItem()]] - degree 5, connects to 2 communities

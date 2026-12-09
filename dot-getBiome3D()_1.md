@@ -12,7 +12,7 @@ tags:
 # .getBiome3D()
 
 ## Connections
-- [[dot-getBiome()]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_1]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/NetherGenerator

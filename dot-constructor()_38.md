@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "fishing.js"
-location: "L62"
+community: "ParticleSystem"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/ParticleSystem
 ---
 
 # .constructor()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

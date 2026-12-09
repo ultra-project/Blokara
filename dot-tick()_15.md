@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "Mob.js"
+location: "L926"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()_2]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-pickIdle()_1]] - `calls` [EXTRACTED]
+- [[PaperGoal]] - `method` [EXTRACTED]
+- [[airBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,25 +1,18 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L33"
+community: "EliseGenerator"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[LightEngine]] - `calls` [EXTRACTED]
-- [[Simulation]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `calls` [EXTRACTED]
-- [[World]] - `method` [EXTRACTED]
-- [[createGenerator()]] - `calls` [EXTRACTED]
-- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[createWaterMaterial()]] - `calls` [EXTRACTED]
-- [[getDimension()]] - `calls` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

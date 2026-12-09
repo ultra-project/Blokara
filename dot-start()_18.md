@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
-location: "L517"
+community: "EatGrassGoal"
+location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/EatGrassGoal
 ---
 
 # .start()
 
 ## Connections
-- [[ExplodeGoal]] - `method` [EXTRACTED]
+- [[EatGrassGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/EatGrassGoal

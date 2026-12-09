@@ -1,17 +1,25 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "SurvivalHud.js"
-location: "L6"
+community: ".constructor"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SurvivalHudjs
+  - community/constructor
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-bindEvents()]] - `calls` [EXTRACTED]
+- [[dot-onChange()]] - `calls` [INFERRED]
+- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
+- [[Experience]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[createCrack()]] - `calls` [EXTRACTED]
+- [[createHighlight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SurvivalHudjs
+#graphify/code #graphify/EXTRACTED #community/constructor

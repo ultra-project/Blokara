@@ -1,25 +1,17 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "Player.js"
-location: "L51"
+community: "blockAnimations.test.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/blockAnimationstestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-bindEvents()]] - `calls` [EXTRACTED]
-- [[dot-onChange()_2]] - `calls` [INFERRED]
-- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
-- [[Experience]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[createCrack()]] - `calls` [EXTRACTED]
-- [[createHighlight()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

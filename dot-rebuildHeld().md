@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "getItem"
-location: "L408"
+community: "buildModel"
+location: "L407"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/buildModel
 ---
 
 # .rebuildHeld()
 
 ## Connections
-- [[dot-update()_18]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[addGlint()]] - `calls` [EXTRACTED]
 - [[buildBow()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/buildModel

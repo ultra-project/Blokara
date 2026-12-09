@@ -12,6 +12,6 @@ tags:
 # include-hidden-files
 
 ## Connections
-- [[with_2]] - `contains` [EXTRACTED]
+- [[with_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

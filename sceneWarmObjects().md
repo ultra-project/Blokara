@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/warmObjects.js"
 type: "code"
-community: "getItem"
+community: "buildModel"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/buildModel
 ---
 
 # sceneWarmObjects()
@@ -18,4 +18,4 @@ tags:
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 - [[warmObjects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/buildModel

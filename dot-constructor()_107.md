@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "buildGoals"
-location: "L567"
+community: "surroundings.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/surroundingsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SwimGoal]] - `method` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "Chat"
-location: "L30"
+community: "minimap.test.js"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/minimaptestjs
 ---
 
 # .open()
 
 ## Connections
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-recenter()]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

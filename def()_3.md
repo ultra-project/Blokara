@@ -1,25 +1,20 @@
 ---
-source_file: "src/gameplay/voltite-machines.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L36"
+community: "fonctionnels.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/fonctionnelstestjs
 ---
 
 # def()
 
 ## Connections
-- [[bulbTick()]] - `calls` [EXTRACTED]
-- [[dispense()]] - `calls` [EXTRACTED]
-- [[hookLine()]] - `calls` [EXTRACTED]
-- [[hopperStep()]] - `calls` [EXTRACTED]
-- [[placeLiquid()]] - `calls` [EXTRACTED]
-- [[readBlock()]] - `calls` [EXTRACTED]
-- [[sideInput()]] - `calls` [EXTRACTED]
-- [[voltite-machines.js]] - `contains` [EXTRACTED]
-- [[wakeHooks()]] - `calls` [EXTRACTED]
+- [[cauldronUse()]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[isCampfire()]] - `calls` [EXTRACTED]
+- [[solidBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

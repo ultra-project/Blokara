@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "music.js"
-location: "L320"
+community: "audio.test.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-ensureBus()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

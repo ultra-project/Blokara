@@ -1,17 +1,38 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Fireball"
-location: "L49"
+community: ".tick"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/tick
 ---
 
 # .tick()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-computePaths()]] - `calls` [EXTRACTED]
+- [[dot-onDeath()]] - `calls` [EXTRACTED]
+- [[dot-separate()]] - `calls` [EXTRACTED]
+- [[dot-sweep()]] - `calls` [EXTRACTED]
+- [[dot-tick()_34]] - `calls` [INFERRED]
+- [[dot-tick()_33]] - `calls` [INFERRED]
+- [[dot-update()_6]] - `calls` [EXTRACTED]
+- [[dot-updateItems()]] - `calls` [EXTRACTED]
+- [[dot-updateSpawning()]] - `calls` [EXTRACTED]
+- [[dot-updateWither()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[carryItems()]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [INFERRED]
+- [[run()_10]] - `calls` [INFERRED]
+- [[run()_4]] - `calls` [INFERRED]
+- [[run()_5]] - `calls` [INFERRED]
+- [[run()_6]] - `calls` [INFERRED]
+- [[run()_7]] - `calls` [INFERRED]
+- [[run()_8]] - `calls` [INFERRED]
+- [[run()_9]] - `calls` [INFERRED]
+- [[specialTick()]] - `calls` [EXTRACTED]
+- [[ticks()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/tick

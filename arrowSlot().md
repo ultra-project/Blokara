@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "tir.js"
+community: "getItem"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tirjs
+  - community/getItem
 ---
 
 # arrowSlot()
@@ -17,4 +17,4 @@ tags:
 - [[takeArrow()]] - `calls` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tirjs
+#graphify/code #graphify/EXTRACTED #community/getItem

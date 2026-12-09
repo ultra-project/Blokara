@@ -12,9 +12,9 @@ tags:
 # .overlapsKind()
 
 ## Connections
-- [[dot-blocksTree()]] - `calls` [EXTRACTED]
+- [[dot-blocksTree()_1]] - `calls` [EXTRACTED]
 - [[dot-namesAt()]] - `calls` [EXTRACTED]
-- [[dot-plansIn()]] - `calls` [EXTRACTED]
+- [[dot-plansIn()_1]] - `calls` [EXTRACTED]
 - [[NetherStructures]] - `method` [EXTRACTED]
 - [[overlaps()]] - `calls` [EXTRACTED]
 

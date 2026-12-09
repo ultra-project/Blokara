@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "spritePixels"
+community: "items/icons.js"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/items/iconsjs
 ---
 
 # .outline()
@@ -16,4 +16,4 @@ tags:
 - [[Px]] - `method` [EXTRACTED]
 - [[spritePixels()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

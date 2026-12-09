@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "throwables.test.js"
+community: "Throwables"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/throwablestestjs
+  - community/Throwables
 ---
 
 # .removeMesh()
 
 ## Connections
-- [[dot-dispose()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_22]] - `calls` [EXTRACTED]
+- [[dot-dispose()_6]] - `calls` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/throwablestestjs
+#graphify/code #graphify/EXTRACTED #community/Throwables

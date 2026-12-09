@@ -1,21 +1,29 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L169"
+community: "offline.js"
+location: "L231"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/dynamitetestjs
+  - community/offlinejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_3]] - `calls` [INFERRED]
-- [[dot-render()_4]] - `calls` [INFERRED]
-- [[dot-tick()_16]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-around3D()]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[birdSong()]] - `indirect_call` [INFERRED]
+- [[bubblesSound()]] - `indirect_call` [INFERRED]
+- [[caveWhisper()]] - `indirect_call` [INFERRED]
+- [[cricketSound()]] - `indirect_call` [INFERRED]
+- [[dripSound()]] - `indirect_call` [INFERRED]
+- [[fireSound()]] - `indirect_call` [INFERRED]
+- [[lavaSound()]] - `indirect_call` [INFERRED]
+- [[rand()]] - `calls` [EXTRACTED]
+- [[rumbleSound()]] - `indirect_call` [INFERRED]
+- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[waterfallLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/dynamitetestjs
+#graphify/code #graphify/INFERRED #community/offlinejs

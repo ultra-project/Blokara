@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "Inventory"
+community: ".updateActions"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/updateActions
 ---
 
 # .add()
@@ -20,4 +20,4 @@ tags:
 - [[getItem()]] - `calls` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/updateActions

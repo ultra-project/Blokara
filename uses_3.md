@@ -1,8 +1,8 @@
 ---
-source_file: ".github/workflows/obsidian.yml"
+source_file: ".github/workflows/tests.yml"
 type: "code"
 community: "steps"
-location: "L24"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED

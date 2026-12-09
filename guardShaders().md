@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "getItem"
+community: "buildModel"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/buildModel
 ---
 
 # guardShaders()
@@ -18,7 +18,7 @@ tags:
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[lightStamp()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[ready()]] - `contains` [EXTRACTED]
+- [[ready()_1]] - `contains` [EXTRACTED]
 - [[shaderGuard.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/buildModel

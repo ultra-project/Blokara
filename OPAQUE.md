@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "ai.js"
+community: "three"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/three
 ---
 
 # OPAQUE
@@ -16,4 +16,4 @@ tags:
 - [[blockReader.js]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/three

@@ -15,7 +15,7 @@ tags:
 - [[canvasTexture()]] - `calls` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
 - [[px()]] - `calls` [EXTRACTED]
-- [[seeded()_3]] - `calls` [EXTRACTED]
+- [[seeded()_4]] - `calls` [EXTRACTED]
 - [[shade()]] - `calls` [EXTRACTED]
 - [[sharedResources()]] - `indirect_call` [INFERRED]
 

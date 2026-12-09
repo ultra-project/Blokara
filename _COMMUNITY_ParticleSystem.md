@@ -19,20 +19,20 @@ members: 73
 - [[dot-bundleEmpty()]] - code - src/render/particles.js
 - [[dot-burnUp()]] - code - src/render/particles.js
 - [[dot-chip()]] - code - src/render/particles.js
-- [[dot-clear()_8]] - code - src/render/particles.js
-- [[dot-constructor()_102]] - code - src/render/particles.js
-- [[dot-constructor()_103]] - code - src/render/particles.js
-- [[dot-count()_3]] - code - src/render/particles.js
+- [[dot-clear()_1]] - code - src/render/particles.js
+- [[dot-constructor()_38]] - code - src/render/particles.js
+- [[dot-constructor()_39]] - code - src/render/particles.js
+- [[dot-count()_1]] - code - src/render/particles.js
 - [[dot-curePulse()]] - code - src/render/particles.js
 - [[dot-cured()]] - code - src/render/particles.js
 - [[dot-curing()]] - code - src/render/particles.js
-- [[dot-dispose()_6]] - code - src/render/particles.js
+- [[dot-dispose()]] - code - src/render/particles.js
 - [[dot-dust()]] - code - src/render/particles.js
 - [[dot-ember()]] - code - src/render/particles.js
 - [[dot-emerge()]] - code - src/render/particles.js
 - [[dot-emerging()]] - code - src/render/particles.js
-- [[dot-emitAmbient()_1]] - code - src/render/particles.js
-- [[dot-explosion()_1]] - code - src/render/particles.js
+- [[dot-emitAmbient()]] - code - src/render/particles.js
+- [[dot-explosion()]] - code - src/render/particles.js
 - [[dot-fireOut()]] - code - src/render/particles.js
 - [[dot-fireSmoke()]] - code - src/render/particles.js
 - [[dot-fireSpread()]] - code - src/render/particles.js
@@ -49,7 +49,7 @@ members: 73
 - [[dot-leashKnot()]] - code - src/render/particles.js
 - [[dot-leashSnap()]] - code - src/render/particles.js
 - [[dot-lepismeOut()]] - code - src/render/particles.js
-- [[dot-lightAt()_3]] - code - src/render/particles.js
+- [[dot-lightAt()]] - code - src/render/particles.js
 - [[dot-metamorph()]] - code - src/render/particles.js
 - [[dot-mobDeath()]] - code - src/render/particles.js
 - [[dot-mobEffect()]] - code - src/render/particles.js
@@ -64,23 +64,23 @@ members: 73
 - [[dot-saddle()]] - code - src/render/particles.js
 - [[dot-smoke()]] - code - src/render/particles.js
 - [[dot-spark()]] - code - src/render/particles.js
-- [[dot-spawn()_2]] - code - src/render/particles.js
+- [[dot-spawn()]] - code - src/render/particles.js
 - [[dot-spawnLaid()]] - code - src/render/particles.js
-- [[dot-splash()_1]] - code - src/render/particles.js
+- [[dot-splash()]] - code - src/render/particles.js
 - [[dot-sporeBurst()]] - code - src/render/particles.js
 - [[dot-talisman()]] - code - src/render/particles.js
 - [[dot-tradeDone()]] - code - src/render/particles.js
 - [[dot-tradeLevelUp()]] - code - src/render/particles.js
 - [[dot-traderArrive()]] - code - src/render/particles.js
 - [[dot-traderVanish()]] - code - src/render/particles.js
-- [[dot-update()_31]] - code - src/render/particles.js
-- [[dot-update()_32]] - code - src/render/particles.js
+- [[dot-update()]] - code - src/render/particles.js
+- [[dot-update()_1]] - code - src/render/particles.js
 - [[dot-zombified()]] - code - src/render/particles.js
 - [[dot-zombifying()]] - code - src/render/particles.js
 - [[ParticlePool]] - code - src/render/particles.js
 - [[ParticleSystem]] - code - src/render/particles.js
 - [[hexRgb()]] - code - src/render/particles.js
-- [[rnd()_4]] - code - src/render/particles.js
+- [[rnd()]] - code - src/render/particles.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -90,13 +90,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_audioindex.js]]
-- 2 edges to [[_COMMUNITY_audio.test.js]]
+- 9 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_enchantTable.js]]
-- 2 edges to [[_COMMUNITY_portal.js]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
 
 ## Top bridge nodes
-- [[ParticleSystem]] - degree 72, connects to 4 communities
-- [[ParticlePool]] - degree 8, connects to 2 communities
-- [[rnd()_4]] - degree 60, connects to 1 community
+- [[ParticleSystem]] - degree 72, connects to 3 communities
+- [[rnd()]] - degree 60, connects to 1 community
+- [[ParticlePool]] - degree 8, connects to 1 community
 - [[hexRgb()]] - degree 6, connects to 1 community

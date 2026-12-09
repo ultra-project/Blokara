@@ -1,17 +1,17 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "survie.test.js"
-location: "L24"
+community: "chestAnimations.js"
+location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/chestAnimationsjs
 ---
 
 # hash()
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[chestAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

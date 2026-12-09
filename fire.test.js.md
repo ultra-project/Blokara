@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fire.test.js"
 type: "code"
-community: "constants.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/BLOCK
 ---
 
 # fire.test.js
@@ -43,10 +43,10 @@ tags:
 - [[fireTick()]] - `imports` [EXTRACTED]
 - [[flammability.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[key()_1]] - `contains` [EXTRACTED]
+- [[key()_2]] - `contains` [EXTRACTED]
 - [[lavaTick()]] - `imports` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_3]] - `contains` [EXTRACTED]
+- [[makeWorld()_8]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[neighbourCatch()]] - `imports` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[surroundings.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

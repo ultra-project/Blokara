@@ -12,9 +12,9 @@ tags:
 # .mobDeath()
 
 ## Connections
-- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
-- [[dot-spawn()_2]] - `calls` [INFERRED]
+- [[dot-lightAt()]] - `calls` [EXTRACTED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

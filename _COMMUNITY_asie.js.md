@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 33
 ---
 
 # asie.js
 
-**Members:** 31 nodes
+**Members:** 33 nodes
 
 ## Members
 - [[HANGING_LANTERN]] - code - src/world/structures/asie.js
@@ -13,19 +13,21 @@ members: 31
 - [[STYLES_1]] - code - src/world/structures/village.js
 - [[STYLE_BY_BIOME]] - code - src/world/structures/village.js
 - [[TEMPLE_BIOMES]] - code - src/world/structures/asie.js
+- [[TEMPLE_EXTENT]] - code - src/world/structures/asie.js
+- [[TEMPLE_REGION]] - code - src/world/structures/asie.js
 - [[TILES]] - code - src/world/structures/asie.js
+- [[VILLAGE_REGION]] - code - src/world/structures/village.js
 - [[asie.js]] - code - src/world/structures/asie.js
 - [[bambooClump()]] - code - src/world/structures/asie.js
 - [[door()]] - code - src/world/structures/village.js
 - [[farm()]] - code - src/world/structures/village.js
-- [[house()]] - code - src/world/structures/village.js
 - [[inward()]] - code - src/world/structures/asie.js
 - [[lamp()]] - code - src/world/structures/village.js
 - [[pagoda()]] - code - src/world/structures/asie.js
 - [[pathAt()]] - code - src/world/structures/village.js
 - [[planTemple()]] - code - src/world/structures/asie.js
 - [[planVillage()]] - code - src/world/structures/village.js
-- [[platform()_1]] - code - src/world/structures/asie.js
+- [[platform()]] - code - src/world/structures/asie.js
 - [[plaza()]] - code - src/world/structures/village.js
 - [[pond()]] - code - src/world/structures/asie.js
 - [[road()]] - code - src/world/structures/village.js
@@ -48,17 +50,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_mulberry32]]
-- 11 edges to [[_COMMUNITY_withState]]
-- 8 edges to [[_COMMUNITY_constants.js]]
-- 7 edges to [[_COMMUNITY_structuresindex.js]]
-- 5 edges to [[_COMMUNITY_hash2D]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_pyramid.js]]
+- 25 edges to [[_COMMUNITY_structuresindex.js]]
+- 12 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_BLOCK]]
+- 5 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 4 edges to [[_COMMUNITY_treePlacement.js]]
 
 ## Top bridge nodes
-- [[asie.js]] - degree 32, connects to 7 communities
-- [[village.js]] - degree 32, connects to 7 communities
-- [[planTemple()]] - degree 12, connects to 2 communities
-- [[planVillage()]] - degree 12, connects to 2 communities
-- [[house()]] - degree 5, connects to 2 communities
+- [[asie.js]] - degree 32, connects to 5 communities
+- [[village.js]] - degree 32, connects to 5 communities
+- [[farm()]] - degree 4, connects to 2 communities
+- [[planTemple()]] - degree 12, connects to 1 community
+- [[planVillage()]] - degree 12, connects to 1 community

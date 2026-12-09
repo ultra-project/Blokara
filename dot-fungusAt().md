@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-biomeIndex()]] - `calls` [EXTRACTED]
-- [[dot-blocksTree()]] - `calls` [INFERRED]
+- [[dot-blocksTree()_1]] - `calls` [INFERRED]
 - [[dot-floorAt()]] - `calls` [EXTRACTED]
 - [[dot-hugeFungi()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]

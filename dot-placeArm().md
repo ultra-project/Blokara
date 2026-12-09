@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "PlayerView.js"
-location: "L228"
+community: "PlayerView"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/PlayerView
 ---
 
 # .placeArm()
@@ -17,4 +17,4 @@ tags:
 - [[dot-updateHand()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

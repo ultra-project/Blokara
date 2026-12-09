@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Keybinds"
+community: "keybinds.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/keybindsjs
 ---
 
 # kbd()
@@ -15,4 +15,4 @@ tags:
 - [[Tutorial.js]] - `contains` [EXTRACTED]
 - [[esc()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

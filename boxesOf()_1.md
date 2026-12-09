@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "withState"
+community: "blocks-behaviors.js"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocks-behaviorsjs
 ---
 
 # boxesOf()
 
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()_4]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

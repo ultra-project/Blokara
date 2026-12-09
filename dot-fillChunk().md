@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "hash2D"
+community: "TerrainGenerator.js"
 location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/TerrainGeneratorjs
 ---
 
 # .fillChunk()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-isCave()]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
-- [[dot-place()_3]] - `calls` [INFERRED]
+- [[dot-place()_2]] - `calls` [INFERRED]
 - [[dot-placeOre()]] - `calls` [EXTRACTED]
 - [[dot-placeRocks()]] - `calls` [EXTRACTED]
 - [[dot-prepareCaveColumn()]] - `calls` [EXTRACTED]
@@ -25,10 +25,10 @@ tags:
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 - [[aquiferAt()]] - `calls` [EXTRACTED]
 - [[cavernBoost()]] - `calls` [EXTRACTED]
-- [[chunk()_5]] - `calls` [INFERRED]
 - [[chunk()]] - `calls` [INFERRED]
 - [[chunk()_1]] - `calls` [INFERRED]
 - [[chunk()_2]] - `calls` [INFERRED]
+- [[chunk()_3]] - `calls` [INFERRED]
 - [[decorateCaves()]] - `calls` [EXTRACTED]
 - [[decorateDeep()]] - `calls` [EXTRACTED]
 - [[decorateLakes()]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[placeVegetation()]] - `calls` [EXTRACTED]
 - [[placeWaterfalls()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

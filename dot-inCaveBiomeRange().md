@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "constants.js"
+community: "TerrainGenerator.js"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/TerrainGeneratorjs
 ---
 
 # .inCaveBiomeRange()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBiome3D()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

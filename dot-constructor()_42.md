@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "blockIndex"
-location: "L11"
+community: "survie.test.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Chunk]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/survietestjs

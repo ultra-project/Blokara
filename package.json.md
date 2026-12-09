@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dependencies]] - `contains` [EXTRACTED]
 - [[devDependencies]] - `contains` [EXTRACTED]
-- [[name_6]] - `contains` [EXTRACTED]
+- [[name_5]] - `contains` [EXTRACTED]
 - [[private]] - `contains` [EXTRACTED]
 - [[scripts]] - `contains` [EXTRACTED]
 - [[three]] - `imports` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "pushChest"
+community: "mesher.js"
 location: "L988"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pushChest
+  - community/mesherjs
 ---
 
 # JOIN_CODE()
@@ -15,4 +15,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushChest()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pushChest
+#graphify/code #graphify/EXTRACTED #community/mesherjs

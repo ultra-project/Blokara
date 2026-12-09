@@ -19,8 +19,8 @@ members: 13
 - [[NETHER_FLOOR]] - code - src/world/NetherGenerator.js
 - [[NetherGenerator.js]] - code - src/world/NetherGenerator.js
 - [[OPEN]] - code - src/world/NetherGenerator.js
-- [[SCRATCH_1]] - code - src/world/NetherGenerator.js
-- [[SOLID]] - code - src/world/NetherGenerator.js
+- [[SCRATCH_2]] - code - src/world/NetherGenerator.js
+- [[SOLID_1]] - code - src/world/NetherGenerator.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,20 +30,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_crafting.js]]
+- 8 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_NetherGenerator]]
-- 3 edges to [[_COMMUNITY_mulberry32]]
-- 2 edges to [[_COMMUNITY_constants.js]]
+- 2 edges to [[_COMMUNITY_structuresindex.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_NetherStructures]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_hash2D]]
+- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_citadelle.js]]
 
 ## Top bridge nodes
-- [[NetherGenerator.js]] - degree 30, connects to 11 communities
+- [[NetherGenerator.js]] - degree 30, connects to 10 communities
 - [[NETHER_BIOME_NAMES_FR]] - degree 3, connects to 2 communities
 - [[LAVA_LEVEL]] - degree 2, connects to 1 community
 - [[NETHER_BIOMES]] - degree 2, connects to 1 community

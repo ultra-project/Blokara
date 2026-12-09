@@ -20,11 +20,11 @@ tags:
 - [[dot-hugeFungi()]] - `calls` [EXTRACTED]
 - [[dot-lavaFall()]] - `calls` [EXTRACTED]
 - [[dot-lavaPools()]] - `calls` [EXTRACTED]
-- [[dot-place()]] - `calls` [INFERRED]
+- [[dot-place()_3]] - `calls` [INFERRED]
 - [[dot-vein()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_4]] - `calls` [INFERRED]
+- [[chunk()_5]] - `calls` [INFERRED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 

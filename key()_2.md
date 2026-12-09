@@ -1,18 +1,18 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "constants.js"
-location: "L23"
+community: "BLOCK"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/BLOCK
 ---
 
 # key()
 
 ## Connections
-- [[at()_1]] - `calls` [EXTRACTED]
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[count()]] - `calls` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

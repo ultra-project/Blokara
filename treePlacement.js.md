@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "nature.test.js"
+community: "treePlacement.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/treePlacementjs
 ---
 
 # treePlacement.js
@@ -18,7 +18,7 @@ tags:
 - [[MAX_TREE_RADIUS]] - `imports` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
-- [[SCRATCH_2]] - `contains` [EXTRACTED]
+- [[SCRATCH_1]] - `contains` [EXTRACTED]
 - [[SCRATCH2]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[TABLE]] - `contains` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[treeAt()]] - `contains` [EXTRACTED]
 - [[trees.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/treePlacementjs

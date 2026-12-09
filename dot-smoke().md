@@ -12,11 +12,11 @@ tags:
 # .smoke()
 
 ## Connections
-- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
+- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
 - [[dot-ignite()_1]] - `calls` [EXTRACTED]
 - [[dot-rocketTrail()]] - `calls` [EXTRACTED]
-- [[dot-spawn()_2]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

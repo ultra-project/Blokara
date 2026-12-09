@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "withState"
+community: "heldItem.js"
 location: "L1509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/heldItemjs
 ---
 
 # iconBoxes()
@@ -19,4 +19,4 @@ tags:
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

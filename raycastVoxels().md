@@ -12,11 +12,11 @@ tags:
 # raycastVoxels()
 
 ## Connections
-- [[dot-updateTarget()_1]] - `calls` [EXTRACTED]
+- [[dot-updateTarget()]] - `calls` [EXTRACTED]
 - [[dot-useBucket()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
-- [[rayBox()]] - `calls` [EXTRACTED]
+- [[rayBox()_1]] - `calls` [EXTRACTED]
 - [[selectionBoxes()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Playerjs

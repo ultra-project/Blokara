@@ -1,14 +1,14 @@
 ---
 type: community
-members: 36
+members: 40
 ---
 
 # voltite-machines.js
 
-**Members:** 36 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[B()_3]] - code - src/gameplay/voltite-machines.js
+- [[B()_2]] - code - src/gameplay/voltite-machines.js
 - [[DIRS6]] - code - src/world/mesher.js
 - [[DISPENSE_ACTIONS]] - code - src/gameplay/voltite-machines.js
 - [[GROWABLE]] - code - src/gameplay/voltite-machines.js
@@ -22,28 +22,32 @@ members: 36
 - [[blockEntities()]] - code - src/gameplay/voltite-machines.js
 - [[comparatorOutput()]] - code - src/gameplay/voltite-machines.js
 - [[containerAt()]] - code - src/gameplay/voltite-machines.js
-- [[def()_3]] - code - src/gameplay/voltite-machines.js
+- [[def()_5]] - code - src/gameplay/voltite-machines.js
 - [[dispense()]] - code - src/gameplay/voltite-machines.js
 - [[extractSlots()]] - code - src/gameplay/voltite-machines.js
 - [[fullness()]] - code - src/gameplay/voltite-machines.js
 - [[hookLine()]] - code - src/gameplay/voltite-machines.js
 - [[hopperStep()]] - code - src/gameplay/voltite-machines.js
 - [[insertOne()]] - code - src/gameplay/voltite-machines.js
-- [[insertSlots()]] - code - src/gameplay/voltite-machines.js
+- [[lookFacing()]] - code - src/gameplay/blocks-behaviors.js
+- [[lookFacing6()]] - code - src/gameplay/voltite.js
 - [[now()]] - code - src/gameplay/voltite-machines.js
 - [[onVoltiteFrame()]] - code - src/gameplay/voltite.js
-- [[one()_1]] - code - src/gameplay/voltite.js
 - [[openTrapped]] - code - src/gameplay/voltite-machines.js
 - [[placeLiquid()]] - code - src/gameplay/voltite-machines.js
 - [[posKey()_1]] - code - src/gameplay/voltite-machines.js
 - [[readBlock()]] - code - src/gameplay/voltite-machines.js
 - [[registerDispense()]] - code - src/gameplay/voltite-machines.js
-- [[same()_1]] - code - src/gameplay/voltite-machines.js
-- [[sideOf()]] - code - src/gameplay/voltite.js
+- [[same()]] - code - src/gameplay/voltite-machines.js
+- [[schedule()]] - code - src/gameplay/voltite.js
+- [[sideOf()_1]] - code - src/gameplay/voltite.js
 - [[spitItem()]] - code - src/gameplay/voltite-machines.js
 - [[takeOne()]] - code - src/gameplay/voltite-machines.js
 - [[targetPower()]] - code - src/gameplay/voltite-machines.js
+- [[toward()]] - code - src/gameplay/mobilier.js
+- [[toward()_1]] - code - src/gameplay/vegetation.js
 - [[voltite-machines.js]] - code - src/gameplay/voltite-machines.js
+- [[wakeHooks()]] - code - src/gameplay/voltite-machines.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,27 +57,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_voltite.js]]
-- 8 edges to [[_COMMUNITY_voltite-machines.test.js]]
-- 8 edges to [[_COMMUNITY_crafting.js]]
-- 8 edges to [[_COMMUNITY_mobilier.js]]
-- 5 edges to [[_COMMUNITY_InventoryScreen]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_withState]]
-- 4 edges to [[_COMMUNITY_fonctionnels.js]]
-- 4 edges to [[_COMMUNITY_blocs.js]]
-- 4 edges to [[_COMMUNITY_behaviors.js]]
+- 26 edges to [[_COMMUNITY_voltite.js]]
+- 14 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 12 edges to [[_COMMUNITY_events.js]]
+- 12 edges to [[_COMMUNITY_behaviors.js]]
+- 5 edges to [[_COMMUNITY_blocs.js]]
+- 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
 - 3 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
 - 2 edges to [[_COMMUNITY_fire.js]]
-- 2 edges to [[_COMMUNITY_potions.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_portalOpening.js]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_nature.test.js]]
 
 ## Top bridge nodes
-- [[voltite-machines.js]] - degree 90, connects to 17 communities
+- [[voltite-machines.js]] - degree 90, connects to 16 communities
+- [[lookFacing()]] - degree 11, connects to 5 communities
 - [[dispense()]] - degree 9, connects to 3 communities
-- [[insertSlots()]] - degree 5, connects to 3 communities
 - [[containerAt()]] - degree 9, connects to 2 communities
 - [[hopperStep()]] - degree 8, connects to 2 communities

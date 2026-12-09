@@ -49,7 +49,7 @@ members: 59
 - [[pickN()]] - code - src/gameplay/commerce.js
 - [[releaseLepisme()]] - code - src/gameplay/morts-vivants.js
 - [[removeItems()]] - code - src/gameplay/commerce.js
-- [[seeded()_2]] - code - src/gameplay/commerce.js
+- [[seeded()_3]] - code - src/gameplay/commerce.js
 - [[sell()]] - code - src/gameplay/commerce.js
 - [[spawnTrader()]] - code - src/gameplay/commerce.js
 - [[startCure()]] - code - src/gameplay/morts-vivants.js
@@ -76,17 +76,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_items.js]]
-- 6 edges to [[_COMMUNITY_behaviors.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_getItem]]
+- 9 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_elise-entities.test.js]]
 - 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_attelage.test.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 - 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[commerce.js]] - degree 34, connects to 4 communities
 - [[morts-vivants.js]] - degree 27, connects to 4 communities
+- [[commerce.js]] - degree 34, connects to 3 communities
 - [[faune.js]] - degree 20, connects to 3 communities
 - [[hooks.js]] - degree 7, connects to 2 communities
 - [[ENTITY_TICKERS]] - degree 6, connects to 2 communities

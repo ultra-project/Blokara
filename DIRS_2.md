@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/pathfinding.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "Mob.js"
-location: "L17"
+community: "blocks-behaviors.js"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/blocks-behaviorsjs
 ---
 
 # DIRS
 
 ## Connections
-- [[pathfinding.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `imports` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

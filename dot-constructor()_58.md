@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "ai.js"
-location: "L443"
+community: "items/icons.js"
+location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/items/iconsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[MeleeGoal]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

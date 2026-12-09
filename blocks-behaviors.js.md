@@ -1,31 +1,31 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "withState"
+community: "blocks-behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocks-behaviorsjs
 ---
 
 # blocks-behaviors.js
 
 ## Connections
-- [[B()_2]] - `contains` [EXTRACTED]
+- [[B()_1]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CONN]] - `imports` [EXTRACTED]
 - [[CONNECTING]] - `contains` [EXTRACTED]
-- [[DIRS]] - `imports` [EXTRACTED]
+- [[DIRS_2]] - `imports` [EXTRACTED]
 - [[DIR_NAMES]] - `imports` [EXTRACTED]
 - [[FULL]] - `imports` [EXTRACTED]
 - [[HANGING]] - `contains` [EXTRACTED]
-- [[NEIGHBORS]] - `contains` [EXTRACTED]
+- [[NEIGHBORS_1]] - `contains` [EXTRACTED]
 - [[NETHER_SOIL]] - `contains` [EXTRACTED]
-- [[NONE]] - `contains` [EXTRACTED]
-- [[OPPOSITE_1]] - `imports` [EXTRACTED]
+- [[NONE_1]] - `contains` [EXTRACTED]
+- [[OPPOSITE]] - `imports` [EXTRACTED]
 - [[SAND]] - `contains` [EXTRACTED]
 - [[SOIL]] - `contains` [EXTRACTED]
 - [[SOUL]] - `contains` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentPlayer()]] - `contains` [EXTRACTED]
 - [[currentWorld()]] - `contains` [EXTRACTED]
-- [[def()_2]] - `contains` [EXTRACTED]
+- [[def()_4]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[faceName()]] - `contains` [EXTRACTED]
@@ -65,7 +65,7 @@ tags:
 - [[nether-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[nether.test.js]] - `imports_from` [EXTRACTED]
 - [[onBroken()]] - `indirect_call` [INFERRED]
-- [[one()]] - `contains` [EXTRACTED]
+- [[one()_3]] - `contains` [EXTRACTED]
 - [[partnerOf()]] - `contains` [EXTRACTED]
 - [[placeDirect()]] - `contains` [EXTRACTED]
 - [[placed()]] - `contains` [EXTRACTED]
@@ -94,4 +94,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

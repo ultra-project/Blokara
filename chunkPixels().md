@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "constants.js"
+community: "minimap.test.js"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/minimaptestjs
 ---
 
 # chunkPixels()
@@ -18,4 +18,4 @@ tags:
 - [[minimap.test.js]] - `imports` [EXTRACTED]
 - [[scanColumns()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

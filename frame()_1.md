@@ -1,21 +1,38 @@
 ---
-source_file: "src/world/structures/nether/citadelle.js"
+source_file: "src/main.js"
 type: "code"
-community: "mulberry32"
-location: "L29"
+community: "main.js"
+location: "L755"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/mulberry32
+  - graphify/INFERRED
+  - community/mainjs
 ---
 
 # frame()
 
 ## Connections
-- [[balcony()]] - `calls` [EXTRACTED]
-- [[boxOf()]] - `calls` [EXTRACTED]
-- [[bridge()]] - `calls` [EXTRACTED]
-- [[citadelle.js]] - `contains` [EXTRACTED]
-- [[wartRoom()]] - `calls` [EXTRACTED]
+- [[dot-pump()_1]] - `calls` [INFERRED]
+- [[dot-renderHand()]] - `calls` [INFERRED]
+- [[dot-setProgress()]] - `calls` [INFERRED]
+- [[dot-setReady()]] - `calls` [INFERRED]
+- [[dot-tick()_42]] - `calls` [INFERRED]
+- [[dot-update()_26]] - `calls` [INFERRED]
+- [[dot-update()_30]] - `calls` [INFERRED]
+- [[dot-update()_6]] - `calls` [INFERRED]
+- [[dot-update()_14]] - `calls` [INFERRED]
+- [[dot-update()_27]] - `calls` [INFERRED]
+- [[dot-update()_32]] - `calls` [INFERRED]
+- [[dot-update()_18]] - `calls` [INFERRED]
+- [[applyQuality()]] - `calls` [EXTRACTED]
+- [[completeArrival()]] - `calls` [EXTRACTED]
+- [[debugLines()]] - `calls` [EXTRACTED]
+- [[main.js]] - `contains` [EXTRACTED]
+- [[removeHostiles()]] - `calls` [EXTRACTED]
+- [[save()]] - `calls` [EXTRACTED]
+- [[updateFog()]] - `calls` [EXTRACTED]
+- [[updateGlint()]] - `calls` [EXTRACTED]
+- [[updateNightVision()]] - `calls` [EXTRACTED]
+- [[voltiteFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/INFERRED #community/mainjs

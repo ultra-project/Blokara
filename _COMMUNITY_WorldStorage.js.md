@@ -1,28 +1,27 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # WorldStorage.js
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 ## Members
 - [[dot-chunkKey()]] - code - src/storage/WorldStorage.js
-- [[dot-constructor()_72]] - code - src/storage/WorldStorage.js
+- [[dot-constructor()_89]] - code - src/storage/WorldStorage.js
 - [[dot-deleteWorld()]] - code - src/storage/WorldStorage.js
 - [[dot-listChunks()]] - code - src/storage/WorldStorage.js
 - [[dot-listWorlds()]] - code - src/storage/WorldStorage.js
 - [[dot-loadChunk()]] - code - src/storage/WorldStorage.js
 - [[dot-loadMeta()]] - code - src/storage/WorldStorage.js
-- [[dot-open()_7]] - code - src/storage/WorldStorage.js
+- [[dot-open()_6]] - code - src/storage/WorldStorage.js
 - [[dot-range()]] - code - src/storage/WorldStorage.js
-- [[dot-save()_3]] - code - src/storage/WorldStorage.js
+- [[dot-save()_2]] - code - src/storage/WorldStorage.js
 - [[DATA_VERSION]] - code - src/world/blocks.js
 - [[V1_KEYS]] - code - src/world/blocks.js
 - [[WorldStorage]] - code - src/storage/WorldStorage.js
 - [[WorldStorage.js]] - code - src/storage/WorldStorage.js
-- [[blockFromStateKey()]] - code - src/world/blocks.js
 - [[decode()]] - code - src/storage/rle.js
 - [[decodeChunk()]] - code - src/storage/WorldStorage.js
 - [[deleteWorld()]] - code - src/main.js
@@ -44,16 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_constants.js]]
+- 10 edges to [[_COMMUNITY_BLOCK]]
 - 5 edges to [[_COMMUNITY_main.js]]
 - 5 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_withState]]
 - 1 edge to [[_COMMUNITY_Menus.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
 - [[WorldStorage.js]] - degree 20, connects to 4 communities
-- [[blockFromStateKey()]] - degree 5, connects to 3 communities
+- [[decodeChunk()]] - degree 6, connects to 2 communities
 - [[removeStats()]] - degree 3, connects to 2 communities
 - [[WorldStorage]] - degree 12, connects to 1 community
-- [[decodeChunk()]] - degree 6, connects to 1 community
+- [[rle.js]] - degree 6, connects to 1 community

@@ -1,26 +1,23 @@
 ---
 type: community
-members: 83
+members: 80
 ---
 
 # EntityManager.js
 
-**Members:** 83 nodes
+**Members:** 80 nodes
 
 ## Members
+- [[dot-pickEntity()]] - code - src/entity/EntityManager.js
 - [[dot-updateItems()]] - code - src/entity/EntityManager.js
 - [[AMBIENT_CAP]] - code - src/entity/spawning.js
 - [[BAT_MAX_Y]] - code - src/entity/spawning.js
 - [[BIOME_IDS]] - code - src/entity/spawning.js
-- [[BREED_COOLDOWN]] - code - src/entity/species.js
 - [[COLD_HOSTILES]] - code - src/entity/spawning.js
-- [[DARK_2]] - code - tests/entity.test.js
+- [[DARK]] - code - tests/entity.test.js
 - [[DESERT_HOSTILES]] - code - src/entity/spawning.js
 - [[ELISE_AGENT_CAP]] - code - src/entity/spawning.js
 - [[ELISE_ANCHOR_RADIUS]] - code - src/entity/spawning.js
-- [[ELISE_BIOME_IDS]] - code - src/entity/spawning.js
-- [[ELISE_CIVIL_CAP]] - code - src/entity/spawning.js
-- [[ELISE_HOSTILE_CAP]] - code - src/entity/spawning.js
 - [[ELISE_HOSTILE_MIN_DIST]] - code - src/entity/spawning.js
 - [[ELISE_MAX_DIST]] - code - src/entity/spawning.js
 - [[ELISE_MIN_DIST]] - code - src/entity/spawning.js
@@ -37,9 +34,7 @@ members: 83
 - [[HOSTILE_MAX_DIST]] - code - src/entity/spawning.js
 - [[HOSTILE_MAX_SKY]] - code - src/entity/spawning.js
 - [[HOSTILE_MIN_DIST]] - code - src/entity/spawning.js
-- [[IS_WATER]] - code - src/entity/blockReader.js
-- [[ITEM_LIFETIME]] - code - src/entity/ItemEntity.js
-- [[NETHER_BIOME_IDS]] - code - src/entity/spawning.js
+- [[MODEL_TYPES]] - code - src/entity/models.js
 - [[NETHER_CAP]] - code - src/entity/spawning.js
 - [[NETHER_MAX_DIST]] - code - src/entity/spawning.js
 - [[NETHER_MIN_DIST]] - code - src/entity/spawning.js
@@ -67,6 +62,7 @@ members: 83
 - [[canSpawnPassiveAt()]] - code - src/entity/spawning.js
 - [[canStandAt()]] - code - src/entity/spawning.js
 - [[chunkRoll()]] - code - src/entity/spawning.js
+- [[directionText()]] - code - src/entity/EntityManager.js
 - [[effectiveSkyLight()]] - code - src/entity/spawning.js
 - [[eliseGroupSize()]] - code - src/entity/spawning.js
 - [[eliseSpawns()]] - code - src/entity/spawning.js
@@ -74,9 +70,9 @@ members: 83
 - [[extraOf()]] - code - src/entity/EntityManager.js
 - [[keys()]] - code - src/entity/spawning.js
 - [[lavaSurfaceY()]] - code - src/entity/spawning.js
-- [[listen()_3]] - code - tests/entity.test.js
-- [[makeManager()_3]] - code - tests/entity.test.js
-- [[makeWorld()_17]] - code - tests/entity.test.js
+- [[listen()_1]] - code - tests/entity.test.js
+- [[makeManager()_5]] - code - tests/entity.test.js
+- [[makeWorld()_6]] - code - tests/entity.test.js
 - [[mergeStacks()]] - code - src/entity/ItemEntity.js
 - [[netherGroupSize()]] - code - src/entity/spawning.js
 - [[netherSpawns()]] - code - src/entity/spawning.js
@@ -85,7 +81,8 @@ members: 83
 - [[pickNetherType()]] - code - src/entity/spawning.js
 - [[pickPassiveType()]] - code - src/entity/spawning.js
 - [[pickWaterType()]] - code - src/entity/spawning.js
-- [[seeded()_9]] - code - tests/entity.test.js
+- [[rayBox()]] - code - src/entity/EntityManager.js
+- [[seeded()_5]] - code - tests/entity.test.js
 - [[shouldDespawnHostile()]] - code - src/entity/spawning.js
 - [[spawnGround()]] - code - src/entity/spawning.js
 - [[spawning.js]] - code - src/entity/spawning.js
@@ -100,38 +97,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 58 edges to [[_COMMUNITY_items.js]]
-- 27 edges to [[_COMMUNITY_EntityManager]]
-- 24 edges to [[_COMMUNITY_Mob.js]]
+- 55 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 29 edges to [[_COMMUNITY_three]]
+- 26 edges to [[_COMMUNITY_EntityManager]]
 - 12 edges to [[_COMMUNITY_getItem]]
-- 10 edges to [[_COMMUNITY_blocks.js]]
-- 8 edges to [[_COMMUNITY_dynamite.test.js]]
-- 6 edges to [[_COMMUNITY_obtention.test.js]]
-- 6 edges to [[_COMMUNITY_constants.js]]
-- 6 edges to [[_COMMUNITY_behaviors.js]]
+- 10 edges to [[_COMMUNITY_events.js]]
+- 9 edges to [[_COMMUNITY_dot-tick]]
+- 9 edges to [[_COMMUNITY_buildModel]]
+- 9 edges to [[_COMMUNITY_BLOCK]]
+- 7 edges to [[_COMMUNITY_Mob.js]]
+- 6 edges to [[_COMMUNITY_specials.js]]
 - 5 edges to [[_COMMUNITY_BlockReader]]
-- 5 edges to [[_COMMUNITY_ai.js]]
-- 4 edges to [[_COMMUNITY_Vehicle.js]]
-- 4 edges to [[_COMMUNITY_Fireball]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
-- 3 edges to [[_COMMUNITY_crafting.js]]
+- 5 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
 - 3 edges to [[_COMMUNITY_commerce.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_Mob]]
-- 2 edges to [[_COMMUNITY_sacs-livres.test.js]]
-- 2 edges to [[_COMMUNITY_mobilier.js]]
 - 2 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_elise-ville.test.js]]
-- 1 edge to [[_COMMUNITY_voltite-machines.test.js]]
-- 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_buildGoals]]
+- 2 edges to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_ItemEntity]]
+- 1 edge to [[_COMMUNITY_portalOpening.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_attelage.test.js]]
 - 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_elise-ville.test.js]]
 
 ## Top bridge nodes
-- [[EntityManager.js]] - degree 126, connects to 24 communities
-- [[entity.test.js]] - degree 60, connects to 13 communities
-- [[spawning.js]] - degree 94, connects to 8 communities
+- [[EntityManager.js]] - degree 126, connects to 20 communities
+- [[entity.test.js]] - degree 60, connects to 14 communities
+- [[spawning.js]] - degree 94, connects to 11 communities
 - [[canStandAt()]] - degree 11, connects to 4 communities
-- [[canMergeStacks()]] - degree 7, connects to 3 communities
+- [[pickPassiveType()]] - degree 10, connects to 3 communities

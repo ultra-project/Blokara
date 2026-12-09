@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/structures/nether/common.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "mulberry32"
-location: "L11"
+community: "structures/index.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/structures/indexjs
 ---
 
 # LOOSE
 
 ## Connections
-- [[nethercommon.js]] - `contains` [EXTRACTED]
+- [[pyramid.js]] - `imports` [EXTRACTED]
+- [[structurescommon.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

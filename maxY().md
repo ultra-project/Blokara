@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blocks.test.js"
 type: "code"
-community: "voltite-machines.test.js"
+community: "behaviors.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinestestjs
+  - community/behaviorsjs
 ---
 
 # maxY()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blocks.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinestestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

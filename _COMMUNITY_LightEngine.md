@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 23
 ---
 
 # LightEngine
 
-**Members:** 20 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[dot-_at()]] - code - src/world/light.js
@@ -13,9 +13,10 @@ members: 20
 - [[dot-_raw()]] - code - src/world/light.js
 - [[dot-_touch()]] - code - src/world/light.js
 - [[dot-_unflood()]] - code - src/world/light.js
+- [[dot-add()_2]] - code - tests/light.test.js
 - [[dot-block()]] - code - tests/light.test.js
-- [[dot-constructor()_94]] - code - src/world/light.js
-- [[dot-constructor()_95]] - code - tests/light.test.js
+- [[dot-constructor()_92]] - code - src/world/light.js
+- [[dot-constructor()_93]] - code - tests/light.test.js
 - [[dot-getBlock()_1]] - code - tests/light.test.js
 - [[dot-getBlockLight()]] - code - src/world/light.js
 - [[dot-getBlockLight()_1]] - code - src/world/World.js
@@ -28,6 +29,8 @@ members: 20
 - [[dot-stitch()]] - code - src/world/light.js
 - [[LightEngine]] - code - src/world/light.js
 - [[MiniWorld]] - code - tests/light.test.js
+- [[stone()]] - code - tests/light.test.js
+- [[tunnelWorld()]] - code - tests/light.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,13 +40,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_blockIndex]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_constants.js]]
+- 7 edges to [[_COMMUNITY_World]]
+- 6 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
 - [[LightEngine]] - degree 16, connects to 2 communities
-- [[MiniWorld]] - degree 8, connects to 2 communities
+- [[tunnelWorld()]] - degree 5, connects to 2 communities
+- [[MiniWorld]] - degree 8, connects to 1 community
 - [[dot-onBlockChanged()_1]] - degree 7, connects to 1 community
 - [[dot-stitch()]] - degree 6, connects to 1 community
-- [[dot-invalidateCache()_1]] - degree 4, connects to 1 community

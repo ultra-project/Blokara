@@ -12,7 +12,7 @@ tags:
 # .destroyBlock()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[dot-replace()]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
 
