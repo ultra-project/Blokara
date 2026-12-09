@@ -2,7 +2,7 @@
 source_file: "src/player/PlayerView.js"
 type: "code"
 community: "PlayerView"
-location: "L43"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # isRummaged()
 
 ## Connections
-- [[dot-constructor()_75]] - `calls` [EXTRACTED]
+- [[dot-constructor()_93]] - `calls` [EXTRACTED]
 - [[PlayerView.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 

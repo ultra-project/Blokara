@@ -12,7 +12,7 @@ tags:
 # .reset()
 
 ## Connections
-- [[dot-constructor()_44]] - `calls` [EXTRACTED]
+- [[dot-constructor()_49]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockReader

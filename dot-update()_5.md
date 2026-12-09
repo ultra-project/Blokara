@@ -1,25 +1,24 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "portalOpening.js"
-location: "L374"
+community: "InventoryScreen"
+location: "L713"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/InventoryScreen
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[dot-once()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
+- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
+- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
+- [[dot-updateLoader()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

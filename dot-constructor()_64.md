@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "getItem"
-location: "L6"
+community: "blockAnimations.test.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blockAnimationstestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

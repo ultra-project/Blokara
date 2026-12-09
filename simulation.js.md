@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "simulation.test.js"
+community: "simulation-hooks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationtestjs
+  - community/simulation-hooksjs
 ---
 
 # simulation.js
@@ -19,17 +19,17 @@ tags:
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[DEFAULT_SIM_DISTANCE]] - `contains` [EXTRACTED]
-- [[DX]] - `contains` [EXTRACTED]
-- [[DZ]] - `contains` [EXTRACTED]
+- [[DX_1]] - `contains` [EXTRACTED]
+- [[DZ_1]] - `contains` [EXTRACTED]
 - [[FLUID]] - `contains` [EXTRACTED]
 - [[GRAVITY_DELAY]] - `contains` [EXTRACTED]
 - [[HARDENS]] - `contains` [EXTRACTED]
-- [[KIND_1]] - `contains` [EXTRACTED]
+- [[KIND]] - `contains` [EXTRACTED]
 - [[LAVA_TICK_RATE]] - `contains` [EXTRACTED]
 - [[LEVEL]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
-- [[N6_1]] - `contains` [EXTRACTED]
+- [[N6]] - `contains` [EXTRACTED]
 - [[OPPOSITE_1]] - `contains` [EXTRACTED]
 - [[RANDOM_TICKS_PER_SECTION]] - `contains` [EXTRACTED]
 - [[SOURCE]] - `contains` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[tickOnSet()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationtestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

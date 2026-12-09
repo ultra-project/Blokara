@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Blokara"
-location: "L1000"
+community: ".tick"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/tick
 ---
 
 # .tick()
 
 ## Connections
-- [[BossGoal]] - `method` [EXTRACTED]
+- [[dot-detonate()]] - `calls` [EXTRACTED]
+- [[dot-tick()_31]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blokara
+#graphify/code #graphify/EXTRACTED #community/tick

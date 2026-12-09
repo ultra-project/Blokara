@@ -12,13 +12,13 @@ tags:
 # SwoopGoal
 
 ## Connections
-- [[dot-canContinue()_7]] - `method` [EXTRACTED]
-- [[dot-canStart()_9]] - `method` [EXTRACTED]
-- [[dot-constructor()_10]] - `method` [EXTRACTED]
+- [[dot-canContinue()_8]] - `method` [EXTRACTED]
+- [[dot-canStart()_12]] - `method` [EXTRACTED]
+- [[dot-constructor()_14]] - `method` [EXTRACTED]
 - [[dot-ring()]] - `method` [EXTRACTED]
-- [[dot-start()_8]] - `method` [EXTRACTED]
-- [[dot-stop()_9]] - `method` [EXTRACTED]
-- [[dot-tick()_11]] - `method` [EXTRACTED]
+- [[dot-start()_11]] - `method` [EXTRACTED]
+- [[dot-stop()_12]] - `method` [EXTRACTED]
+- [[dot-tick()_14]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]

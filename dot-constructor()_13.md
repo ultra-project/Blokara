@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
 community: "Mob.js"
-location: "L306"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[LurkGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

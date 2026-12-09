@@ -1,22 +1,22 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "useBlock"
+community: "Player"
 location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useBlock
+  - community/Player
 ---
 
 # .updateEnvironment()
 
 ## Connections
-- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[collisionBoxes()]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 - [[pointInBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useBlock
+#graphify/code #graphify/EXTRACTED #community/Player

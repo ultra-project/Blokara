@@ -31,6 +31,7 @@ tags:
 - [[deathSound()]] - `imports` [EXTRACTED]
 - [[eatSound()]] - `imports` [EXTRACTED]
 - [[emergeSound()]] - `imports` [EXTRACTED]
+- [[enchantSound()]] - `imports` [EXTRACTED]
 - [[explosionSound()]] - `imports` [EXTRACTED]
 - [[fireworkSound()]] - `imports` [EXTRACTED]
 - [[fuseSound()]] - `imports` [EXTRACTED]

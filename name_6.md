@@ -1,17 +1,17 @@
 ---
-source_file: "package.json"
+source_file: ".github/workflows/tests.yml"
 type: "code"
-community: "package.json"
+community: "steps"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packagejson
+  - community/steps
 ---
 
 # name
 
 ## Connections
-- [[package.json]] - `contains` [EXTRACTED]
+- [[tests.yml]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packagejson
+#graphify/code #graphify/EXTRACTED #community/steps

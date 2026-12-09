@@ -1,21 +1,21 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "PlayerView"
-location: "L38"
+community: "portalOpening.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/portalOpeningjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-updateBow3()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
-- [[dot-updateHand()]] - `calls` [EXTRACTED]
-- [[dot-updateModel()]] - `calls` [EXTRACTED]
-- [[PlayerView.js]] - `contains` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

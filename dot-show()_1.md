@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "Sheet"
-location: "L118"
+community: "Menus.js"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/Menusjs
 ---
 
 # .show()
 
 ## Connections
-- [[dot-confirm()]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
+- [[dot-showMain()]] - `calls` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
+- [[quitToTitle()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/Menusjs

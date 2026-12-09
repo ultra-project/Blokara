@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/village.js"
 type: "code"
-community: "village.js"
+community: "asie.js"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/villagejs
+  - community/asiejs
 ---
 
 # stairs()
@@ -15,4 +15,4 @@ tags:
 - [[village.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/villagejs
+#graphify/code #graphify/EXTRACTED #community/asiejs

@@ -1,20 +1,20 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "WorldStorage"
-location: "L35"
+community: "InventoryScreen"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStorage
+  - community/InventoryScreen
 ---
 
 # .open()
 
 ## Connections
-- [[dot-listWorlds()]] - `calls` [EXTRACTED]
-- [[WorldStorage]] - `method` [EXTRACTED]
-- [[deleteWorld()]] - `calls` [EXTRACTED]
-- [[req()]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-showLoader()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[countBookshelves()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStorage
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

@@ -2,7 +2,7 @@
 source_file: "src/entity/ai-inventees.js"
 type: "code"
 community: "Mob.js"
-location: "L31"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,9 @@ tags:
 # .tick()
 
 ## Connections
-- [[dot-ring()]] - `calls` [EXTRACTED]
-- [[SwoopGoal]] - `method` [EXTRACTED]
-- [[floorBelow()]] - `calls` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[dot-drop()]] - `calls` [EXTRACTED]
+- [[dot-findItem()]] - `calls` [EXTRACTED]
+- [[dot-wander()]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

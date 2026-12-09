@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "blockIndex"
-location: "L57"
+community: "Preparation"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Preparation
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Preparation

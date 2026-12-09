@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "Player.js"
+community: "behaviors.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/behaviorsjs
 ---
 
 # selectionCache
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

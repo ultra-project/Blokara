@@ -1,21 +1,22 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "ChestAnimations"
-location: "L501"
+community: "Tutorial"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/Tutorial
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-clear()_6]] - `calls` [EXTRACTED]
-- [[dot-dispose()_4]] - `calls` [EXTRACTED]
-- [[dot-open()_7]] - `calls` [EXTRACTED]
-- [[dot-updateChest()]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-render()_10]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-write()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/Tutorial

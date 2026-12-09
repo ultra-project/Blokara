@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Blokara"
-location: "L975"
+community: ".tick"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/tick
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_4]] - `calls` [EXTRACTED]
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[dot-tick()_31]] - `calls` [INFERRED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blokara
+#graphify/code #graphify/EXTRACTED #community/tick

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/livres.js"
 type: "code"
-community: "sacs-livres.test.js"
+community: "getItem"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sacs-livrestestjs
+  - community/getItem
 ---
 
 # cleanPages()
@@ -17,4 +17,4 @@ tags:
 - [[saveDraft()]] - `calls` [EXTRACTED]
 - [[signBook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

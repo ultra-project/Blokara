@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.js"
+community: "BLOCK_DEFS"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/BLOCK_DEFS
 ---
 
 # catchAt()
@@ -18,4 +18,4 @@ tags:
 - [[lavaTick()]] - `calls` [EXTRACTED]
 - [[setAge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

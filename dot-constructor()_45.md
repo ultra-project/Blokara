@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "BlockReader"
-location: "L40"
+community: ".tick"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/tick
 ---
 
 # .constructor()
 
 ## Connections
-- [[Effects]] - `method` [EXTRACTED]
-- [[ExplosionFX]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/tick

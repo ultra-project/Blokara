@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "enchanting.js"
-location: "L654"
+location: "L657"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,5 +17,6 @@ tags:
 - [[applyBook()]] - `calls` [EXTRACTED]
 - [[applyOffer()]] - `calls` [EXTRACTED]
 - [[bookCost()]] - `calls` [EXTRACTED]
+- [[enchantBurstUI()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantingjs

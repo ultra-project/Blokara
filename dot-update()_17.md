@@ -1,20 +1,20 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "music.js"
-location: "L382"
+community: "audio.test.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

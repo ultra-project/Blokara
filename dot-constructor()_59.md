@@ -1,20 +1,24 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "Hud.js"
-location: "L39"
+community: "t"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-renderHotbar()]] - `calls` [EXTRACTED]
-- [[dot-showItemName()]] - `calls` [EXTRACTED]
-- [[Hud]] - `method` [EXTRACTED]
-- [[bar()]] - `calls` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
+- [[dot-showSign()]] - `calls` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[dot-turn()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
+- [[leatherTexture()]] - `calls` [EXTRACTED]
+- [[paperTexture()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/t

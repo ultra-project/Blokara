@@ -8,9 +8,9 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[dot-constructor()_41]] - code - src/ui/Stats.js
-- [[dot-reset()_1]] - code - src/ui/Stats.js
-- [[dot-save()_2]] - code - src/ui/Stats.js
+- [[dot-constructor()_32]] - code - src/ui/Stats.js
+- [[dot-reset()]] - code - src/ui/Stats.js
+- [[dot-save()]] - code - src/ui/Stats.js
 - [[dot-tick()_28]] - code - src/ui/Stats.js
 - [[Stats]] - code - src/ui/Stats.js
 

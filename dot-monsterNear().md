@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "SleepController"
+community: "fishing.js"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SleepController
+  - community/fishingjs
 ---
 
 # .monsterNear()
 
 ## Connections
-- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SleepController
+#graphify/code #graphify/EXTRACTED #community/fishingjs

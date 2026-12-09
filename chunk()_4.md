@@ -1,18 +1,19 @@
 ---
-source_file: "tests/world.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "TerrainGenerator"
-location: "L15"
+community: "BLOCK"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/BLOCK
 ---
 
 # chunk()
 
 ## Connections
-- [[TerrainGenerator]] - `calls` [EXTRACTED]
-- [[world.test.js]] - `contains` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [INFERRED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/BLOCK

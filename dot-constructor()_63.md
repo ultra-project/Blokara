@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "ParticleSystem"
-location: "L23"
+community: "minimap.test.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/minimaptestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-close()_4]] - `calls` [EXTRACTED]
+- [[dot-local()]] - `calls` [EXTRACTED]
+- [[dot-recenter()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
+- [[zoomAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

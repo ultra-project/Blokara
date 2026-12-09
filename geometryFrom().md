@@ -12,7 +12,7 @@ tags:
 # geometryFrom()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

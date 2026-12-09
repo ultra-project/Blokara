@@ -12,8 +12,8 @@ tags:
 # .setObject()
 
 ## Connections
-- [[dot-clear()]] - `calls` [EXTRACTED]
-- [[dot-show()]] - `calls` [EXTRACTED]
+- [[dot-clear()_8]] - `calls` [EXTRACTED]
+- [[dot-show()_2]] - `calls` [EXTRACTED]
 - [[ItemPreview]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]

@@ -1,17 +1,22 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "spritePixels"
-location: "L248"
+community: "PlayerView"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/PlayerView
 ---
 
 # .constructor()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
+- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[Spring]] - `calls` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
+- [[isRummaged()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/PlayerView

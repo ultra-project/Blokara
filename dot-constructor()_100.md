@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "AvoidPlayerGoal"
-location: "L93"
+community: "Player"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvoidPlayerGoal
+  - community/Player
 ---
 
 # .constructor()
 
 ## Connections
-- [[PanicGoal]] - `method` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/Player

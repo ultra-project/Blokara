@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-get()_1]] - `calls` [EXTRACTED]
-- [[dot-ready()_1]] - `calls` [EXTRACTED]
+- [[dot-ready()]] - `calls` [EXTRACTED]
 - [[BlockReader]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockReader

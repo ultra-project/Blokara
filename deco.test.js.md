@@ -1,12 +1,12 @@
 ---
 source_file: "tests/deco.test.js"
 type: "code"
-community: "BLOCK"
+community: "ref_node_test"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/ref_node_test
 ---
 
 # deco.test.js
@@ -45,4 +45,4 @@ tags:
 - [[waxResult()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/ref_node_test

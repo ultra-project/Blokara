@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager.js"
+community: "EntityManager"
 location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/EntityManager
 ---
 
 # .trySpawn()
 
 ## Connections
-- [[dot-detach()]] - `calls` [INFERRED]
+- [[dot-detach()_2]] - `calls` [INFERRED]
 - [[dot-issueWarrant()]] - `calls` [EXTRACTED]
 - [[dot-spawnBats()]] - `calls` [EXTRACTED]
 - [[dot-spawnElise()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[dot-summonMinions()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

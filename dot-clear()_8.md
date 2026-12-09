@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "survival.js"
-location: "L143"
+community: "ItemPreview"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/ItemPreview
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
+- [[dot-setObject()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

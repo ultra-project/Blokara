@@ -19,7 +19,7 @@ tags:
 - [[TitleScreen]] - `method` [EXTRACTED]
 - [[ago()]] - `calls` [EXTRACTED]
 - [[decorate()]] - `calls` [EXTRACTED]
-- [[escapeHtml()]] - `calls` [EXTRACTED]
+- [[escapeHtml()_1]] - `calls` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 - [[worldColor()]] - `calls` [EXTRACTED]
 

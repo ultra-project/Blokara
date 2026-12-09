@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[isAir()]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 

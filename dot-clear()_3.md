@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "Vehicle.js"
-location: "L1860"
+community: "BlockReader"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/BlockReader
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-detach()_1]] - `calls` [INFERRED]
-- [[dot-detach()_2]] - `calls` [INFERRED]
-- [[dot-restore()_5]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-clear()_4]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

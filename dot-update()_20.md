@@ -1,18 +1,25 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "Player"
-location: "L274"
+community: "AvatarPreview.js"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/AvatarPreviewjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_2]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[addGlint()]] - `calls` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
+- [[applyArmor()]] - `calls` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[isEnchanted()]] - `calls` [EXTRACTED]
+- [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

@@ -12,8 +12,8 @@ tags:
 # .free()
 
 ## Connections
-- [[dot-acquire()]] - `calls` [EXTRACTED]
-- [[dot-clear()_5]] - `calls` [EXTRACTED]
+- [[dot-acquire()_1]] - `calls` [EXTRACTED]
+- [[dot-clear()_6]] - `calls` [EXTRACTED]
 - [[dot-sweep()_1]] - `calls` [EXTRACTED]
 - [[VoicePool]] - `method` [EXTRACTED]
 

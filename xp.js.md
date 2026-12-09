@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Experience"
+community: "fishing.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/fishingjs
 ---
 
 # xp.js
@@ -26,4 +26,4 @@ tags:
 - [[survival.js]] - `imports_from` [EXTRACTED]
 - [[totalForLevel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/fishingjs

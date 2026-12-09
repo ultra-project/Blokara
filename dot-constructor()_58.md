@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "offline.js"
-location: "L146"
+community: "NetherGenerator.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

@@ -1,15 +1,14 @@
 ---
 type: community
-members: 39
+members: 41
 ---
 
 # enchanting.js
 
-**Members:** 39 nodes
+**Members:** 41 nodes
 
 ## Members
 - [[dot-clickEnchant()]] - code - src/ui/InventoryScreen.js
-- [[dot-renderEnchant()]] - code - src/ui/InventoryScreen.js
 - [[ANVIL_WEAR]] - code - src/gameplay/stations.js
 - [[ENCHANTMENTS]] - code - src/gameplay/enchanting.js
 - [[EXCLUSIVE]] - code - src/gameplay/enchanting.js
@@ -21,16 +20,18 @@ members: 39
 - [[applicableEnchants()]] - code - src/gameplay/enchanting.js
 - [[applyBook()]] - code - src/gameplay/enchanting.js
 - [[applyOffer()]] - code - src/gameplay/enchanting.js
+- [[armorEnchantReduction()]] - code - src/gameplay/enchanting.js
+- [[bonusDamage()]] - code - src/gameplay/enchanting.js
 - [[bookCost()]] - code - src/gameplay/enchanting.js
 - [[compatible()]] - code - src/gameplay/enchanting.js
 - [[countBookshelves()]] - code - src/gameplay/enchanting.js
 - [[cutCache]] - code - src/gameplay/stations.js
-- [[describeEnchants()]] - code - src/gameplay/enchanting.js
 - [[directCuts()]] - code - src/gameplay/stations.js
 - [[durability()]] - code - src/gameplay/stations.js
-- [[enchantLabel()]] - code - src/gameplay/enchanting.js
+- [[enchantLevel()]] - code - src/gameplay/enchanting.js
 - [[enchantOffers()]] - code - src/gameplay/enchanting.js
 - [[enchanting.js]] - code - src/gameplay/enchanting.js
+- [[fortuneDrops()]] - code - src/gameplay/enchanting.js
 - [[grindstoneResult()]] - code - src/gameplay/stations.js
 - [[hashKey()]] - code - src/gameplay/enchanting.js
 - [[isEnchantable()]] - code - src/gameplay/enchanting.js
@@ -38,6 +39,7 @@ members: 39
 - [[matches()]] - code - src/gameplay/crafting.js
 - [[maxDurability()]] - code - src/items/items.js
 - [[mergeBooks()]] - code - src/gameplay/stations.js
+- [[miningMultiplier()]] - code - src/gameplay/enchanting.js
 - [[offerCosts()]] - code - src/gameplay/enchanting.js
 - [[repairMaterial()]] - code - src/gameplay/stations.js
 - [[rollEnchants()]] - code - src/gameplay/enchanting.js
@@ -56,22 +58,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_getItem]]
-- 17 edges to [[_COMMUNITY_BLOCK]]
-- 17 edges to [[_COMMUNITY_Player.js]]
-- 8 edges to [[_COMMUNITY_InventoryScreen]]
-- 4 edges to [[_COMMUNITY_crafting.js]]
-- 4 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 3 edges to [[_COMMUNITY_Inventory]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
-- 2 edges to [[_COMMUNITY_fishing.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
-- 1 edge to [[_COMMUNITY_noise.js]]
+- 17 edges to [[_COMMUNITY_getItem]]
+- 14 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_InventoryScreen]]
+- 10 edges to [[_COMMUNITY_Player]]
+- 9 edges to [[_COMMUNITY_Player.js]]
+- 7 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 6 edges to [[_COMMUNITY_crafting.js]]
+- 4 edges to [[_COMMUNITY_fishing.js]]
+- 4 edges to [[_COMMUNITY_items.js]]
+- 3 edges to [[_COMMUNITY_ref_node_test]]
+- 3 edges to [[_COMMUNITY_mulberry32]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_enchantFX.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
-- [[enchanting.js]] - degree 37, connects to 9 communities
-- [[stations.js]] - degree 33, connects to 6 communities
-- [[maxDurability()]] - degree 15, connects to 6 communities
-- [[applyBook()]] - degree 10, connects to 3 communities
-- [[enchantOffers()]] - degree 9, connects to 3 communities
+- [[enchanting.js]] - degree 37, connects to 11 communities
+- [[stations.js]] - degree 33, connects to 8 communities
+- [[maxDurability()]] - degree 15, connects to 7 communities
+- [[applyBook()]] - degree 10, connects to 4 communities
+- [[enchantOffers()]] - degree 9, connects to 4 communities

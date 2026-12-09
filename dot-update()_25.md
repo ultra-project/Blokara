@@ -1,21 +1,28 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "EntityManager"
-location: "L169"
+community: "PlayerView"
+location: "L279"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/EntityManager
+  - graphify/EXTRACTED
+  - community/PlayerView
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_2]] - `calls` [INFERRED]
-- [[dot-render()_7]] - `calls` [INFERRED]
-- [[dot-tick()_35]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
+- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[dot-updateModel()]] - `calls` [EXTRACTED]
+- [[dot-updatePose()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[ease()]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[impactTime()]] - `calls` [EXTRACTED]
+- [[isEnchanted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/PlayerView

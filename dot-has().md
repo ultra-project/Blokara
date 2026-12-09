@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "spritePixels"
+community: "items/icons.js"
 location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/items/iconsjs
 ---
 
 # .has()
@@ -17,4 +17,4 @@ tags:
 - [[drawVegetation()]] - `calls` [INFERRED]
 - [[spritePixels()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

@@ -12,8 +12,8 @@ tags:
 # tests.yml
 
 ## Connections
-- [[jobs]] - `contains` [EXTRACTED]
-- [[name]] - `contains` [EXTRACTED]
-- [[on]] - `contains` [EXTRACTED]
+- [[jobs_2]] - `contains` [EXTRACTED]
+- [[name_6]] - `contains` [EXTRACTED]
+- [[on_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

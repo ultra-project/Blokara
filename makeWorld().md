@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/transport.test.js"
 type: "code"
-community: "BLOCK"
-location: "L24"
+community: "blocks-behaviors.js"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/blocks-behaviorsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

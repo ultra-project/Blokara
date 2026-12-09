@@ -1,22 +1,17 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "PlayerView"
-location: "L73"
+community: "Simulation"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/Simulation
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
-- [[Spring]] - `calls` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
-- [[isRummaged()]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/Simulation

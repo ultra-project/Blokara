@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Vehicle.js"
-location: "L21"
+community: "fonctionnels.test.js"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/fonctionnelstestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

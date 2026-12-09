@@ -12,7 +12,7 @@ tags:
 # synth.js
 
 ## Connections
-- [[ACTIONS]] - `contains` [EXTRACTED]
+- [[ACTIONS_1]] - `contains` [EXTRACTED]
 - [[MATERIAL_SOUNDS]] - `contains` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
@@ -33,6 +33,7 @@ tags:
 - [[eatSound()]] - `contains` [EXTRACTED]
 - [[echo()]] - `contains` [EXTRACTED]
 - [[emergeSound()]] - `contains` [EXTRACTED]
+- [[enchantSound()]] - `contains` [EXTRACTED]
 - [[envAD()]] - `contains` [EXTRACTED]
 - [[envASR()]] - `contains` [EXTRACTED]
 - [[explosionSound()]] - `contains` [EXTRACTED]
@@ -41,7 +42,7 @@ tags:
 - [[fuseSound()]] - `contains` [EXTRACTED]
 - [[gavelSlamSound()]] - `contains` [EXTRACTED]
 - [[glassSound()]] - `contains` [EXTRACTED]
-- [[grain()]] - `contains` [EXTRACTED]
+- [[grain()_1]] - `contains` [EXTRACTED]
 - [[heartbeatSound()]] - `contains` [EXTRACTED]
 - [[hornSound()]] - `contains` [EXTRACTED]
 - [[hurtSound()]] - `contains` [EXTRACTED]
@@ -60,7 +61,7 @@ tags:
 - [[noteSound()]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
 - [[pageSound()]] - `contains` [EXTRACTED]
-- [[pick()]] - `contains` [EXTRACTED]
+- [[pick()_1]] - `contains` [EXTRACTED]
 - [[pickupSound()]] - `contains` [EXTRACTED]
 - [[ping()]] - `contains` [EXTRACTED]
 - [[pistonSound()]] - `contains` [EXTRACTED]

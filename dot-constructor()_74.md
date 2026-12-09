@@ -1,8 +1,8 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
 community: "audio.test.js"
-location: "L40"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[Surroundings]] - `method` [EXTRACTED]
-- [[buildKindTable()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

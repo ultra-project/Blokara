@@ -1,12 +1,12 @@
 ---
 source_file: "tests/objets.test.js"
 type: "code"
-community: "BLOCK"
+community: "ref_node_test"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/ref_node_test
 ---
 
 # objets.test.js
@@ -38,4 +38,4 @@ tags:
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/ref_node_test

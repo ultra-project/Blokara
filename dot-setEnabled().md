@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "Minimap"
+community: "minimap.test.js"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/minimaptestjs
 ---
 
 # .setEnabled()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

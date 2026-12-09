@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai.js"
 type: "code"
 community: "Mob.js"
-location: "L79"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .canStart()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-canContinue()_4]] - `calls` [EXTRACTED]
+- [[Goal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

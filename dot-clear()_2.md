@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "BlockReader"
-location: "L334"
+community: ".tick"
+location: "L1860"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/tick
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_1]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[dot-detach()_3]] - `calls` [INFERRED]
+- [[dot-detach()_4]] - `calls` [INFERRED]
+- [[dot-restore()_1]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/tick

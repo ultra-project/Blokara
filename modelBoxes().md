@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "BLOCK"
+community: "blocks-behaviors.js"
 location: "L261"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/blocks-behaviorsjs
 ---
 
 # modelBoxes()
@@ -15,8 +15,8 @@ tags:
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 - [[boxes()]] - `calls` [EXTRACTED]
 - [[boxes()_1]] - `calls` [EXTRACTED]
-- [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[boxesOf()]] - `calls` [EXTRACTED]
+- [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[computeBoxes()]] - `calls` [EXTRACTED]
 - [[deco.test.js]] - `imports` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

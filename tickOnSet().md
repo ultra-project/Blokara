@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "Player.js"
+community: "behaviors.js"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/behaviorsjs
 ---
 
 # tickOnSet()
@@ -17,4 +17,4 @@ tags:
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[simulation.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "blockIndex"
+community: "LightEngine"
 location: "L105"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/blockIndex
+  - community/LightEngine
 ---
 
 # .setBlock()
@@ -21,7 +21,7 @@ tags:
 - [[World]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[makeField()]] - `calls` [INFERRED]
-- [[place()]] - `calls` [INFERRED]
 - [[place()_1]] - `calls` [INFERRED]
+- [[place()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/blockIndex
+#graphify/code #graphify/INFERRED #community/LightEngine

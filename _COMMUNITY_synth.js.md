@@ -1,14 +1,14 @@
 ---
 type: community
-members: 74
+members: 75
 ---
 
 # synth.js
 
-**Members:** 74 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[ACTIONS]] - code - src/audio/synth.js
+- [[ACTIONS_1]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
@@ -31,6 +31,7 @@ members: 74
 - [[eatSound()]] - code - src/audio/synth.js
 - [[echo()]] - code - src/audio/synth.js
 - [[emergeSound()]] - code - src/audio/synth.js
+- [[enchantSound()]] - code - src/audio/synth.js
 - [[envAD()]] - code - src/audio/synth.js
 - [[envASR()]] - code - src/audio/synth.js
 - [[explosionSound()]] - code - src/audio/synth.js
@@ -38,7 +39,7 @@ members: 74
 - [[fuseSound()]] - code - src/audio/synth.js
 - [[gavelSlamSound()]] - code - src/audio/synth.js
 - [[glassSound()]] - code - src/audio/synth.js
-- [[grain()]] - code - src/audio/synth.js
+- [[grain()_1]] - code - src/audio/synth.js
 - [[heartbeatSound()]] - code - src/audio/synth.js
 - [[hornSound()]] - code - src/audio/synth.js
 - [[hurtSound()]] - code - src/audio/synth.js
@@ -91,14 +92,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 75 edges to [[_COMMUNITY_offline.js]]
+- 74 edges to [[_COMMUNITY_offline.js]]
 - 21 edges to [[_COMMUNITY_portalOpening.js]]
 - 8 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_music.js]]
+- 3 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 82, connects to 4 communities
-- [[sounds.js]] - degree 57, connects to 2 communities
-- [[noise()]] - degree 56, connects to 2 communities
-- [[envAD()]] - degree 54, connects to 2 communities
-- [[bindSoundEvents()]] - degree 51, connects to 2 communities
+- [[synth.js]] - degree 83, connects to 4 communities
+- [[sounds.js]] - degree 58, connects to 2 communities
+- [[noise()]] - degree 57, connects to 2 communities
+- [[envAD()]] - degree 55, connects to 2 communities
+- [[bindSoundEvents()]] - degree 52, connects to 2 communities

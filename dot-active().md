@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "SleepController"
-location: "L69"
+community: "fishing.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SleepController
+  - community/fishingjs
 ---
 
 # .active()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SleepController
+#graphify/code #graphify/EXTRACTED #community/fishingjs

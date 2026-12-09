@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "main.js"
-location: "L7"
+community: "EliseGenerator"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

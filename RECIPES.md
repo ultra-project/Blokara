@@ -1,24 +1,17 @@
 ---
-source_file: "src/gameplay/crafting.js"
+source_file: "src/audio/offline.js"
 type: "code"
-community: "elise-entities.test.js"
-location: "L43"
+community: "offline.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/offlinejs
 ---
 
 # RECIPES
 
 ## Connections
-- [[crafting.js]] - `contains` [EXTRACTED]
-- [[elise-defis.test.js]] - `imports` [EXTRACTED]
-- [[elise-entities.test.js]] - `imports` [EXTRACTED]
-- [[gameplay.test.js]] - `imports` [EXTRACTED]
-- [[nether-entities.test.js]] - `imports` [EXTRACTED]
-- [[obtention.test.js]] - `imports` [EXTRACTED]
-- [[recipeBook.js]] - `imports` [EXTRACTED]
-- [[stations.js]] - `imports` [EXTRACTED]
+- [[offline.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

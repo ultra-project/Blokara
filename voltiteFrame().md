@@ -12,8 +12,8 @@ tags:
 # voltiteFrame()
 
 ## Connections
-- [[def()_1]] - `calls` [EXTRACTED]
-- [[frame()_1]] - `calls` [EXTRACTED]
+- [[def()_5]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[posKey()]] - `calls` [EXTRACTED]
 - [[pressPlate()]] - `calls` [EXTRACTED]

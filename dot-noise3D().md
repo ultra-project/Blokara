@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "TerrainGenerator"
+community: "NetherGenerator.js"
 location: "L82"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TerrainGenerator
+  - community/NetherGeneratorjs
 ---
 
 # .noise3D()
@@ -16,4 +16,4 @@ tags:
 - [[dot-sampleCaveGrids()]] - `calls` [INFERRED]
 - [[SimplexNoise]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TerrainGenerator
+#graphify/code #graphify/INFERRED #community/NetherGeneratorjs

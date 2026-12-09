@@ -1,24 +1,25 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "blockDecor.js"
-location: "L169"
+community: "Options.js"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/Optionsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-update()_31]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
-- [[frontOf()]] - `calls` [EXTRACTED]
-- [[iconCanvas()]] - `calls` [EXTRACTED]
-- [[paintingCanvas()]] - `calls` [EXTRACTED]
-- [[plane()]] - `calls` [EXTRACTED]
-- [[signCanvas()]] - `calls` [EXTRACTED]
-- [[texture()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_95]] - `calls` [EXTRACTED]
+- [[dot-keysHtml()]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-open()_8]] - `calls` [EXTRACTED]
+- [[dot-slider()]] - `calls` [EXTRACTED]
+- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[escapeHtml()_2]] - `calls` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

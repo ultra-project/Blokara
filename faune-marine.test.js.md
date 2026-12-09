@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BIOME_SPAWNS]] - `imports` [EXTRACTED]
 - [[EGG_COLORS]] - `imports` [EXTRACTED]
-- [[LOOT_1]] - `imports` [EXTRACTED]
+- [[LOOT]] - `imports` [EXTRACTED]
 - [[SEA]] - `contains` [EXTRACTED]
 - [[SHORE]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]

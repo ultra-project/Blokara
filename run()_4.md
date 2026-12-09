@@ -1,18 +1,18 @@
 ---
 source_file: "tests/attelage.test.js"
 type: "code"
-community: "EntityManager"
+community: ".tick"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/tick
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_35]] - `calls` [INFERRED]
+- [[dot-tick()_31]] - `calls` [INFERRED]
 - [[attelage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/tick

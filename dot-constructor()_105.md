@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "ChunkWriter"
-location: "L19"
+community: "Throwables"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/Throwables
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[dot-launchRocket()]] - `calls` [EXTRACTED]
+- [[dot-throwPotion()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/Throwables

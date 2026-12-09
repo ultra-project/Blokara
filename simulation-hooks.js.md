@@ -12,7 +12,7 @@ tags:
 # simulation-hooks.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[BAMBOO_SOILS]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
@@ -72,7 +72,7 @@ tags:
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[registerUse()]] - `imports` [EXTRACTED]
 - [[rollTable()]] - `contains` [EXTRACTED]
-- [[say()_1]] - `contains` [EXTRACTED]
+- [[say()]] - `contains` [EXTRACTED]
 - [[setSimulationContext()]] - `contains` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]

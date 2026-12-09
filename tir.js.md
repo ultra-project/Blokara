@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "attelage.test.js"
+community: "tir.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/tirjs
 ---
 
 # tir.js
@@ -36,4 +36,4 @@ tags:
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[updateDrawing()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/tirjs

@@ -1,21 +1,20 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Menus.js"
-location: "L147"
+community: "InventoryScreen"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/InventoryScreen
 ---
 
 # escapeHtml()
 
 ## Connections
-- [[dot-buildNewWorld()]] - `calls` [EXTRACTED]
-- [[dot-showWorlds()]] - `calls` [EXTRACTED]
-- [[Menus.js]] - `contains` [EXTRACTED]
-- [[controlsHtml()]] - `calls` [EXTRACTED]
-- [[pauseInfoHtml()]] - `calls` [EXTRACTED]
+- [[dot-bookCell()]] - `calls` [EXTRACTED]
+- [[dot-buildCreative()]] - `calls` [EXTRACTED]
+- [[dot-renderBook()]] - `calls` [EXTRACTED]
+- [[InventoryScreen.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

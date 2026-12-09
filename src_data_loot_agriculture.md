@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "elise-entities.test.js"
+community: "crafting.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/craftingjs
 ---
 
 # src_data_loot_agriculture
@@ -15,4 +15,4 @@ tags:
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/concept #graphify/EXTRACTED #community/craftingjs

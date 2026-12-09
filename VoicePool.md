@@ -12,9 +12,9 @@ tags:
 # VoicePool
 
 ## Connections
-- [[dot-acquire()]] - `method` [EXTRACTED]
-- [[dot-active()_3]] - `method` [EXTRACTED]
-- [[dot-clear()_5]] - `method` [EXTRACTED]
+- [[dot-acquire()_1]] - `method` [EXTRACTED]
+- [[dot-active()_2]] - `method` [EXTRACTED]
+- [[dot-clear()_6]] - `method` [EXTRACTED]
 - [[dot-constructor()_70]] - `calls` [EXTRACTED]
 - [[dot-constructor()_72]] - `method` [EXTRACTED]
 - [[dot-free()]] - `method` [EXTRACTED]

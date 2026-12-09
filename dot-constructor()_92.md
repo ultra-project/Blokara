@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "Fireball"
-location: "L22"
+community: "WorldStorage.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/WorldStoragejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

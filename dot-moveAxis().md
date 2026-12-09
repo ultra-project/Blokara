@@ -1,20 +1,19 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: ".aabb"
-location: "L552"
+community: ".tick"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aabb
+  - community/tick
 ---
 
 # .moveAxis()
 
 ## Connections
-- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-hasGroundBelow()]] - `calls` [EXTRACTED]
-- [[dot-sweep()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aabb
+#graphify/code #graphify/EXTRACTED #community/tick

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "BLOCK"
+community: "behaviors.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/behaviorsjs
 ---
 
 # ref_node_assert
@@ -30,6 +30,7 @@ tags:
 - [[elise-defis.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-ville.test.js]] - `imports_from` [EXTRACTED]
+- [[enchantFX.test.js]] - `imports_from` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports_from` [EXTRACTED]
 - [[faune.test.js]] - `imports_from` [EXTRACTED]
@@ -68,4 +69,4 @@ tags:
 - [[weaponAnim.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/BLOCK
+#graphify/concept #graphify/EXTRACTED #community/behaviorsjs

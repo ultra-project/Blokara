@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "t"
-location: "L884"
+location: "L895"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blockName()]] - `calls` [EXTRACTED]
-- [[frame()_1]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [EXTRACTED]
 - [[levelById()]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[qualityLevel()]] - `calls` [EXTRACTED]

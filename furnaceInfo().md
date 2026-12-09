@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/surroundings.js"
 type: "code"
-community: "audio.test.js"
+community: "surroundings.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/surroundingsjs
 ---
 
 # furnaceInfo()
@@ -15,4 +15,4 @@ tags:
 - [[dot-scan()_1]] - `calls` [EXTRACTED]
 - [[surroundings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

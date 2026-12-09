@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "main.js"
-location: "L31"
+community: "WorkerPool"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/WorkerPool
 ---
 
 # .pump()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[dot-run()_1]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

@@ -1,17 +1,21 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "blockDecor.js"
-location: "L116"
+community: "TradeScreen.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/TradeScreenjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-close()_9]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
+- [[parchmentTexture()]] - `calls` [EXTRACTED]
+- [[plankTexture()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/TradeScreenjs

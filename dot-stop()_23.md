@@ -12,7 +12,7 @@ tags:
 # .stop()
 
 ## Connections
-- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 

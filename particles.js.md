@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "ParticleSystem"
+community: "audio.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/audiotestjs
 ---
 
 # particles.js
@@ -23,12 +23,15 @@ tags:
 - [[bindParticleEvents()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[chestAnimations.js]] - `imports_from` [EXTRACTED]
+- [[enchantFX.test.js]] - `imports_from` [EXTRACTED]
+- [[enchantTable.js]] - `imports_from` [EXTRACTED]
 - [[hexRgb()]] - `contains` [EXTRACTED]
 - [[mobMid()]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_2]] - `contains` [EXTRACTED]
+- [[rnd()]] - `contains` [EXTRACTED]
+- [[rune()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[waterfalls.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

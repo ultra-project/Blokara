@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fire.js"
 type: "code"
-community: "fire.js"
+community: "BLOCK_DEFS"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/BLOCK_DEFS
 ---
 
 # FIRE_MAX_AGE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fire.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

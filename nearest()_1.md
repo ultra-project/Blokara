@@ -1,12 +1,12 @@
 ---
 source_file: "tests/carrieres.test.js"
 type: "code"
-community: "asie.test.js"
+community: "BLOCK"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/BLOCK
 ---
 
 # nearest()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[carrieres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

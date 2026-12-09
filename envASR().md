@@ -24,6 +24,7 @@ tags:
 - [[demonGrowlSound()]] - `calls` [EXTRACTED]
 - [[demonRoarSound()]] - `calls` [EXTRACTED]
 - [[emergeSound()]] - `calls` [EXTRACTED]
+- [[enchantSound()]] - `calls` [EXTRACTED]
 - [[hiss()]] - `calls` [EXTRACTED]
 - [[hornSound()]] - `calls` [EXTRACTED]
 - [[mobVoices.js]] - `imports` [EXTRACTED]

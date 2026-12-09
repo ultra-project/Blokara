@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "ItemPreview.js"
+community: "AvatarPreview.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/AvatarPreviewjs
 ---
 
 # keep
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[shaderGuard.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

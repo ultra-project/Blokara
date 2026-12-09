@@ -12,8 +12,8 @@ tags:
 # widthOf()
 
 ## Connections
-- [[dot-tick()_12]] - `calls` [EXTRACTED]
 - [[dot-tick()_15]] - `calls` [EXTRACTED]
+- [[dot-tick()_19]] - `calls` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

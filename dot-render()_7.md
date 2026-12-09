@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "EntityManager"
-location: "L208"
+community: "t"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/t
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_25]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[dot-turn()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/t

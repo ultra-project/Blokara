@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fire.test.js"
 type: "code"
-community: "constants.js"
+community: "BLOCK_DEFS"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/BLOCK_DEFS
 ---
 
 # count()
@@ -15,4 +15,4 @@ tags:
 - [[fire.test.js]] - `contains` [EXTRACTED]
 - [[key()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

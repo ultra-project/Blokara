@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/vegetation.js"
+source_file: "src/world/EliseCity.js"
 type: "code"
-community: "hash2D"
-location: "L13"
+community: "EliseGenerator.js"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/EliseGeneratorjs
 ---
 
 # FLOWERS
 
 ## Connections
-- [[featuresvegetation.js]] - `contains` [EXTRACTED]
+- [[EliseCity.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs

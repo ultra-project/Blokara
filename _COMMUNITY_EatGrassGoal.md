@@ -8,12 +8,12 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-canContinue()_16]] - code - src/entity/ai.js
-- [[dot-canStart()_19]] - code - src/entity/ai.js
-- [[dot-constructor()_33]] - code - src/entity/ai.js
+- [[dot-canContinue()_15]] - code - src/entity/ai.js
+- [[dot-canStart()_20]] - code - src/entity/ai.js
+- [[dot-constructor()_25]] - code - src/entity/ai.js
 - [[dot-grassAt()]] - code - src/entity/ai.js
-- [[dot-start()_15]] - code - src/entity/ai.js
-- [[dot-stop()_17]] - code - src/entity/ai.js
+- [[dot-start()_17]] - code - src/entity/ai.js
+- [[dot-stop()_18]] - code - src/entity/ai.js
 - [[dot-tick()_23]] - code - src/entity/ai.js
 - [[EatGrassGoal]] - code - src/entity/ai.js
 

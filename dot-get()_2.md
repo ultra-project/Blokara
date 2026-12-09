@@ -1,25 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "Simulation"
-location: "L155"
+community: "Keybinds"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/Keybinds
 ---
 
 # .get()
 
 ## Connections
-- [[dot-destroyBlock()]] - `calls` [EXTRACTED]
-- [[dot-flowCosts()]] - `calls` [EXTRACTED]
-- [[dot-gravityTick()]] - `calls` [EXTRACTED]
-- [[dot-liquidTick()]] - `calls` [EXTRACTED]
-- [[dot-mixLava()]] - `calls` [EXTRACTED]
-- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-slope()]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/Keybinds

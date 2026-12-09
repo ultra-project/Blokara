@@ -1,17 +1,20 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "getItem"
-location: "L26"
+community: "blockAnimations.test.js"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blockAnimationstestjs
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

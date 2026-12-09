@@ -2,7 +2,7 @@
 source_file: "src/render/particles.js"
 type: "code"
 community: "ParticleSystem"
-location: "L183"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -23,18 +23,18 @@ tags:
 - [[dot-bundleEmpty()]] - `method` [EXTRACTED]
 - [[dot-burnUp()]] - `method` [EXTRACTED]
 - [[dot-chip()]] - `method` [EXTRACTED]
-- [[dot-constructor()_62]] - `method` [EXTRACTED]
+- [[dot-constructor()_34]] - `method` [EXTRACTED]
 - [[dot-count()]] - `method` [EXTRACTED]
 - [[dot-curePulse()]] - `method` [EXTRACTED]
 - [[dot-cured()]] - `method` [EXTRACTED]
 - [[dot-curing()]] - `method` [EXTRACTED]
-- [[dot-dispose()_3]] - `method` [EXTRACTED]
+- [[dot-dispose()]] - `method` [EXTRACTED]
 - [[dot-dust()]] - `method` [EXTRACTED]
 - [[dot-ember()]] - `method` [EXTRACTED]
 - [[dot-emerge()]] - `method` [EXTRACTED]
 - [[dot-emerging()]] - `method` [EXTRACTED]
 - [[dot-emitAmbient()]] - `method` [EXTRACTED]
-- [[dot-explosion()_1]] - `method` [EXTRACTED]
+- [[dot-explosion()]] - `method` [EXTRACTED]
 - [[dot-fireOut()]] - `method` [EXTRACTED]
 - [[dot-fireSmoke()]] - `method` [EXTRACTED]
 - [[dot-fireSpread()]] - `method` [EXTRACTED]
@@ -66,21 +66,23 @@ tags:
 - [[dot-smoke()]] - `method` [EXTRACTED]
 - [[dot-spark()]] - `method` [EXTRACTED]
 - [[dot-spawnLaid()]] - `method` [EXTRACTED]
-- [[dot-splash()_1]] - `method` [EXTRACTED]
+- [[dot-splash()]] - `method` [EXTRACTED]
 - [[dot-sporeBurst()]] - `method` [EXTRACTED]
 - [[dot-talisman()]] - `method` [EXTRACTED]
 - [[dot-tradeDone()]] - `method` [EXTRACTED]
 - [[dot-tradeLevelUp()]] - `method` [EXTRACTED]
 - [[dot-traderArrive()]] - `method` [EXTRACTED]
 - [[dot-traderVanish()]] - `method` [EXTRACTED]
-- [[dot-update()_12]] - `method` [EXTRACTED]
+- [[dot-update()_1]] - `method` [EXTRACTED]
 - [[dot-zombified()]] - `method` [EXTRACTED]
 - [[dot-zombifying()]] - `method` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
+- [[enchantFX.test.js]] - `imports` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
+- [[setup()_2]] - `calls` [EXTRACTED]
 - [[setup()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

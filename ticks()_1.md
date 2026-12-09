@@ -1,18 +1,17 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/gameplay.test.js"
 type: "code"
-community: "entity.test.js"
-location: "L54"
+community: "Player.js"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/Playerjs
 ---
 
 # ticks()
 
 ## Connections
-- [[dot-tick()_35]] - `calls` [INFERRED]
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[gameplay.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

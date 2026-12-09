@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "survival.js"
-location: "L65"
+community: "BlockReader"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/BlockReader
 ---
 
 # .spawn()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[initSurvival()]] - `calls` [INFERRED]
-- [[splitXp()]] - `calls` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[texture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

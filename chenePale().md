@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[disc()]] - `calls` [EXTRACTED]
 - [[facingOf()]] - `calls` [EXTRACTED]
-- [[leaf()]] - `calls` [EXTRACTED]
+- [[leaf()_1]] - `calls` [EXTRACTED]
 - [[trees.js]] - `indirect_call` [INFERRED]
 - [[trunk2()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]

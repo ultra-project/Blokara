@@ -1,19 +1,20 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "Throwables"
-location: "L66"
+community: "blockAnimations.test.js"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/blockAnimationstestjs
 ---
 
 # .mesh()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-onFall()]] - `calls` [EXTRACTED]
+- [[dot-onPlace()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

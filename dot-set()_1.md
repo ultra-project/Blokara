@@ -1,18 +1,24 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "Atlas"
-location: "L57"
+community: "items/icons.js"
+location: "L249"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Atlas
+  - graphify/INFERRED
+  - community/items/iconsjs
 ---
 
 # .set()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
-- [[paintedBox()]] - `calls` [INFERRED]
+- [[Px]] - `method` [EXTRACTED]
+- [[cropSprite()]] - `calls` [INFERRED]
+- [[drawFlower()]] - `calls` [INFERRED]
+- [[drawRail()]] - `calls` [INFERRED]
+- [[drawVegetation()]] - `calls` [INFERRED]
+- [[leaf()]] - `calls` [INFERRED]
+- [[spritePixels()]] - `calls` [INFERRED]
+- [[stem()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Atlas
+#graphify/code #graphify/INFERRED #community/items/iconsjs

@@ -1,38 +1,21 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "EntityManager"
-location: "L193"
+community: "Simulation"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/Simulation
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-computePaths()]] - `calls` [EXTRACTED]
-- [[dot-onDeath()]] - `calls` [EXTRACTED]
-- [[dot-separate()]] - `calls` [EXTRACTED]
-- [[dot-sweep()_2]] - `calls` [EXTRACTED]
-- [[dot-tick()_31]] - `calls` [INFERRED]
-- [[dot-tick()_30]] - `calls` [INFERRED]
-- [[dot-update()_25]] - `calls` [EXTRACTED]
-- [[dot-updateItems()]] - `calls` [EXTRACTED]
-- [[dot-updateSpawning()]] - `calls` [EXTRACTED]
-- [[dot-updateWither()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[carryItems()]] - `calls` [EXTRACTED]
-- [[run()_4]] - `calls` [INFERRED]
-- [[run()_5]] - `calls` [INFERRED]
-- [[run()_6]] - `calls` [INFERRED]
-- [[run()_7]] - `calls` [INFERRED]
-- [[run()_8]] - `calls` [INFERRED]
-- [[run()_9]] - `calls` [INFERRED]
-- [[run()_10]] - `calls` [INFERRED]
-- [[run()_11]] - `calls` [INFERRED]
-- [[specialTick()]] - `calls` [EXTRACTED]
-- [[ticks()_1]] - `calls` [INFERRED]
+- [[dot-run()]] - `calls` [EXTRACTED]
+- [[dot-runRandom()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/Simulation
