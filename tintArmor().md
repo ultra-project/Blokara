@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "mannequins.js"
-location: "L84"
+community: "armorModel.js"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/armorModeljs
 ---
 
 # tintArmor()
@@ -18,4 +18,4 @@ tags:
 - [[armorModel.js]] - `contains` [EXTRACTED]
 - [[mannequins.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

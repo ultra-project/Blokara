@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ai.js"
+community: "LucineGoal"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/LucineGoal
 ---
 
 # .canContinue()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

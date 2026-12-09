@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L60"
+community: "Mob.js"
+location: "L707"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[BarterGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

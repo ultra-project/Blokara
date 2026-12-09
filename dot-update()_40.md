@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "fishing.js"
-location: "L135"
+community: "blockDecor.js"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/blockDecorjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_8]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-dispose()_10]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

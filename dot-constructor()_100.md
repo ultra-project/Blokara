@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "ChaseGoal"
-location: "L415"
+community: "Simulation"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/Simulation
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChaseGoal]] - `method` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/Simulation

@@ -1,0 +1,20 @@
+---
+source_file: "src/render/elytraFX.js"
+type: "code"
+community: "FLAG"
+location: "L34"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/FLAG
+---
+
+# .onOpen()
+
+## Connections
+- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[dot-light()]] - `calls` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/FLAG

@@ -1,21 +1,20 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "introWater.js"
-location: "L127"
+community: "FLAG"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/FLAG
 ---
 
 # .frame()
 
 ## Connections
-- [[dot-animateStage()]] - `calls` [EXTRACTED]
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[dot-start()_18]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
-- [[easeInOut()]] - `calls` [EXTRACTED]
+- [[dot-onBoost()]] - `calls` [EXTRACTED]
+- [[dot-onOpen()]] - `calls` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/FLAG

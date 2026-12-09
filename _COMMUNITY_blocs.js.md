@@ -1,15 +1,16 @@
 ---
 type: community
-members: 20
+members: 24
 ---
 
 # blocs.js
 
-**Members:** 20 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[COPPER_AGE_CHANCE]] - code - src/gameplay/blocs.js
-- [[N6]] - code - src/gameplay/blocs.js
+- [[BLOCK_STYLE]] - code - src/world/blocks.js
+- [[N6_3]] - code - src/gameplay/blocs.js
+- [[NEW_2]] - code - tests/deco.test.js
 - [[PHARE_BASE]] - code - src/gameplay/blocs.js
 - [[PHARE_PERIOD]] - code - src/gameplay/blocs.js
 - [[PHARE_RANGE]] - code - src/gameplay/blocs.js
@@ -19,12 +20,15 @@ members: 20
 - [[axeResult()]] - code - src/gameplay/blocs.js
 - [[blocs.js]] - code - src/gameplay/blocs.js
 - [[chainBox()]] - code - src/gameplay/blocs.js
-- [[currentPlayer()]] - code - src/gameplay/simulation-hooks.js
+- [[currentPlayer()_1]] - code - src/gameplay/simulation-hooks.js
 - [[currentWorld()]] - code - src/gameplay/blocks-behaviors.js
-- [[def()_3]] - code - src/gameplay/blocs.js
-- [[isWater()]] - code - src/gameplay/blocs.js
+- [[deco.test.js]] - code - tests/deco.test.js
+- [[def()_7]] - code - src/gameplay/blocs.js
+- [[isWater()_3]] - code - src/gameplay/blocs.js
 - [[phareActive()]] - code - src/gameplay/blocs.js
 - [[phareTick()]] - code - src/gameplay/blocs.js
+- [[registerScheduledTick()]] - code - src/world/behaviors.js
+- [[src_data_recipes_deco]] - concept
 - [[swapBase()]] - code - src/gameplay/blocs.js
 - [[touchesWater()]] - code - src/gameplay/blocs.js
 - [[waxResult()]] - code - src/gameplay/blocs.js
@@ -37,24 +41,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 20 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_crafting.js]]
+- 8 edges to [[_COMMUNITY_events.js]]
+- 6 edges to [[_COMMUNITY_behaviors.js]]
 - 4 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_events.js]]
-- 3 edges to [[_COMMUNITY_fonctionnels.js]]
+- 2 edges to [[_COMMUNITY_isLiquid]]
+- 2 edges to [[_COMMUNITY_simulation.test.js]]
+- 2 edges to [[_COMMUNITY_categories.js]]
 - 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 2 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_fonctionnels.js]]
+- 2 edges to [[_COMMUNITY_voltite.js]]
+- 2 edges to [[_COMMUNITY_voltite-machines.js]]
 - 2 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_voltite.js]]
-- 1 edge to [[_COMMUNITY_voltite-machines.js]]
-- 1 edge to [[_COMMUNITY_nether-behaviors.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_fire.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
 
 ## Top bridge nodes
-- [[blocs.js]] - degree 41, connects to 12 communities
+- [[blocs.js]] - degree 41, connects to 8 communities
+- [[deco.test.js]] - degree 32, connects to 8 communities
+- [[registerScheduledTick()]] - degree 7, connects to 6 communities
 - [[currentWorld()]] - degree 5, connects to 4 communities
-- [[absorbWater()]] - degree 4, connects to 2 communities
-- [[axeResult()]] - degree 5, connects to 1 community
-- [[swapBase()]] - degree 5, connects to 1 community
+- [[BLOCK_STYLE]] - degree 5, connects to 3 communities

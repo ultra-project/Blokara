@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "ChestAnimations"
-location: "L516"
+community: "blockDecor.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/blockDecorjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_6]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[dot-update()_40]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

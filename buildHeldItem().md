@@ -12,15 +12,15 @@ tags:
 # buildHeldItem()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[dot-buildMeshes()]] - `calls` [EXTRACTED]
 - [[dot-ensureArrow()]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
 - [[dot-refreshItems()]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[dot-startElise()]] - `calls` [EXTRACTED]
-- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
@@ -28,7 +28,7 @@ tags:
 - [[buildBlockMesh()]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[flatGeometry()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]

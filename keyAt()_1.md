@@ -1,12 +1,12 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "simulation.test.js"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/simulationtestjs
 ---
 
 # keyAt()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBlock()]] - `calls` [INFERRED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/simulationtestjs

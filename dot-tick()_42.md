@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ChaseGoal"
-location: "L83"
+community: "LucineGoal"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/LucineGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[dot-drop()]] - `calls` [EXTRACTED]
+- [[dot-findItem()]] - `calls` [EXTRACTED]
+- [[dot-wander()]] - `calls` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

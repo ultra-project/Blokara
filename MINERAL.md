@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "categories.js"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/categoriesjs
 ---
 
 # MINERAL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[categories.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/categoriesjs

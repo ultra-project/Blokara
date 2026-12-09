@@ -15,7 +15,7 @@ tags:
 - [[biped()]] - `calls` [EXTRACTED]
 - [[glow()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 

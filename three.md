@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "three"
+community: "EntityManager.js"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/three
+  - community/EntityManagerjs
 ---
 
 # three
@@ -48,6 +48,7 @@ tags:
 - [[effects.js]] - `imports_from` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports_from` [EXTRACTED]
+- [[elytres.test.js]] - `imports_from` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports_from` [EXTRACTED]
 - [[enchantGlint.js]] - `imports_from` [EXTRACTED]
 - [[enchantTable.js]] - `imports_from` [EXTRACTED]
@@ -79,4 +80,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/three
+#graphify/concept #graphify/EXTRACTED #community/EntityManagerjs

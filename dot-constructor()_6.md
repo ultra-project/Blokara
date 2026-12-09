@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "survival.js"
-location: "L53"
+community: "Mob.js"
+location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[orbTexture()]] - `calls` [EXTRACTED]
+- [[FollowParentGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

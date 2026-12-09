@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "enchantGlint.js"
+community: "ItemEntity"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantGlintjs
+  - community/ItemEntity
 ---
 
 # ItemEntity
@@ -14,15 +14,15 @@ tags:
 ## Connections
 - [[dot-applyLight()]] - `method` [EXTRACTED]
 - [[dot-buildMeshes()]] - `method` [EXTRACTED]
-- [[dot-constructor()_78]] - `method` [EXTRACTED]
+- [[dot-constructor()_51]] - `method` [EXTRACTED]
 - [[dot-disposeMeshes()]] - `method` [EXTRACTED]
 - [[dot-position()]] - `method` [EXTRACTED]
 - [[dot-render()_1]] - `method` [EXTRACTED]
-- [[dot-serialize()_1]] - `method` [EXTRACTED]
+- [[dot-serialize()_5]] - `method` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
-- [[dot-tick()_2]] - `method` [EXTRACTED]
+- [[dot-tick()_31]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `contains` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantGlintjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

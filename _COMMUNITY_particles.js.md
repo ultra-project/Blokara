@@ -1,0 +1,61 @@
+---
+type: community
+members: 16
+---
+
+# particles.js
+
+**Members:** 16 nodes
+
+## Members
+- [[dot-arrowEffect()]] - code - src/render/particles.js
+- [[dot-arrowTrail()]] - code - src/render/particles.js
+- [[dot-bundleEmpty()]] - code - src/render/particles.js
+- [[dot-clear()]] - code - src/render/particles.js
+- [[dot-constructor()_38]] - code - src/render/particles.js
+- [[dot-constructor()_39]] - code - src/render/particles.js
+- [[dot-kill()]] - code - src/render/particles.js
+- [[dot-metamorph()]] - code - src/render/particles.js
+- [[dot-mobEffect()]] - code - src/render/particles.js
+- [[dot-update()_2]] - code - src/render/particles.js
+- [[DEFAULT_CAPACITY]] - code - src/render/particles.js
+- [[ParticlePool]] - code - src/render/particles.js
+- [[bindParticleEvents()]] - code - src/render/particles.js
+- [[hexRgb()]] - code - src/render/particles.js
+- [[mobMid()]] - code - src/render/particles.js
+- [[particles.js]] - code - src/render/particles.js
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/particlesjs
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 20 edges to [[_COMMUNITY_ParticleSystem]]
+- 6 edges to [[_COMMUNITY_audio.test.js]]
+- 3 edges to [[_COMMUNITY_FLAG]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 1 edge to [[_COMMUNITY_EnchantTables]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_water.test.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_beaconBeams.js]]
+- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_enchantTable.js]]
+- 1 edge to [[_COMMUNITY_mannequins.js]]
+- 1 edge to [[_COMMUNITY_shellBoxes.js]]
+- 1 edge to [[_COMMUNITY_stationAnimations.js]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 1 edge to [[_COMMUNITY_enchantFX.test.js]]
+
+## Top bridge nodes
+- [[particles.js]] - degree 31, connects to 19 communities
+- [[ParticlePool]] - degree 8, connects to 2 communities
+- [[bindParticleEvents()]] - degree 6, connects to 2 communities
+- [[dot-arrowEffect()]] - degree 4, connects to 1 community
+- [[dot-arrowTrail()]] - degree 4, connects to 1 community

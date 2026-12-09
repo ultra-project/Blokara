@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Vehicle.js"
-location: "L364"
+community: "BlockEntities"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/BlockEntities
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_3]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/BlockEntities

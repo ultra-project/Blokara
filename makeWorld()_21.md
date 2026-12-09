@@ -1,12 +1,12 @@
 ---
 source_file: "tests/balise.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "balise.test.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/balisetestjs
 ---
 
 # makeWorld()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[balise.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/balisetestjs

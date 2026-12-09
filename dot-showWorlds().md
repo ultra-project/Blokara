@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-buildNewWorld()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_99]] - `calls` [EXTRACTED]
+- [[dot-constructor()_97]] - `calls` [EXTRACTED]
 - [[dot-showMain()]] - `calls` [EXTRACTED]
 - [[dot-showWorlds()]] - `calls` [EXTRACTED]
 - [[TitleScreen]] - `method` [EXTRACTED]
 - [[ago()]] - `calls` [EXTRACTED]
 - [[decorate()]] - `calls` [EXTRACTED]
-- [[escapeHtml()_2]] - `calls` [EXTRACTED]
+- [[escapeHtml()]] - `calls` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 - [[worldColor()]] - `calls` [EXTRACTED]
 

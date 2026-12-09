@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "stationAnimations.js"
+community: "treeFall.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/treeFalljs
 ---
 
 # SINK_GRAVITY
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

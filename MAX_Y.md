@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "World.js"
+community: "blocks.js"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/blocksjs
 ---
 
 # MAX_Y
@@ -30,4 +30,4 @@ tags:
 - [[water.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

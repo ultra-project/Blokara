@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Vitals"
-location: "L493"
+community: "getItem"
+location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/getItem
 ---
 
 # .applyPhysics()
@@ -14,11 +14,14 @@ tags:
 ## Connections
 - [[dot-addExhaustion()]] - `calls` [INFERRED]
 - [[dot-blockUnderFeet()]] - `calls` [EXTRACTED]
-- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[dot-hasEffect()]] - `calls` [INFERRED]
 - [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
 - [[dot-respawnPosition()]] - `calls` [EXTRACTED]
 - [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[dot-updateGliding()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
+- [[fallFromSpeed()]] - `calls` [EXTRACTED]
+- [[glideStep()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/getItem

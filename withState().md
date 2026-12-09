@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "withState"
+community: "blocks.js"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # withState()
 
 ## Connections
 - [[dot-buildingColumn()]] - `calls` [EXTRACTED]
-- [[dot-open()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[dot-open()_11]] - `calls` [EXTRACTED]
+- [[dot-update()_41]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]
@@ -128,4 +128,4 @@ tags:
 - [[water.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

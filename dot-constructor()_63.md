@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L25"
+community: "Atlas"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/Atlas
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/Atlas

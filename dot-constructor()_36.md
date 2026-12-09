@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "WanderGoal"
-location: "L135"
+community: "water.test.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WanderGoal
+  - community/watertestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WanderGoal
+#graphify/code #graphify/EXTRACTED #community/watertestjs

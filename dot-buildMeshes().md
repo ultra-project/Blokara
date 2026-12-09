@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "enchantGlint.js"
+community: "ItemEntity"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantGlintjs
+  - community/ItemEntity
 ---
 
 # .buildMeshes()
@@ -20,4 +20,4 @@ tags:
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[isEnchanted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantGlintjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

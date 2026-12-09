@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "offline.js"
-location: "L146"
+community: "ai-merveilles.js"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/ai-merveillesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

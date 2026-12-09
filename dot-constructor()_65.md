@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "main.js"
-location: "L9"
+community: "simulation-hooks.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/simulation-hooksjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

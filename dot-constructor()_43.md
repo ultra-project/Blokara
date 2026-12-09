@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "SurvivalHud"
-location: "L6"
+community: "leashes.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SurvivalHud
+  - community/leashesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SurvivalHud
+#graphify/code #graphify/EXTRACTED #community/leashesjs

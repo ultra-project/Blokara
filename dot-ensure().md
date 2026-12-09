@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "fonctionnels.js"
+community: "BlockEntities"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/BlockEntities
 ---
 
 # .ensure()
@@ -17,4 +17,4 @@ tags:
 - [[BlockEntities]] - `method` [EXTRACTED]
 - [[newBrewingStand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/BlockEntities

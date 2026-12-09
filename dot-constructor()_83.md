@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "mannequins.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/mannequinsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
+- [[woodMaterials()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

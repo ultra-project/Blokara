@@ -12,11 +12,11 @@ tags:
 # fireSound()
 
 ## Connections
-- [[dot-update()_28]] - `indirect_call` [INFERRED]
+- [[dot-update()_34]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/offlinejs

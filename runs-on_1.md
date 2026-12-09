@@ -12,6 +12,6 @@ tags:
 # runs-on
 
 ## Connections
-- [[build_1]] - `contains` [EXTRACTED]
+- [[build]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pagesyml

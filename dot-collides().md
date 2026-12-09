@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "Vehicle.js"
+community: "EntityManager.js"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/EntityManagerjs
 ---
 
 # .collides()
 
 ## Connections
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

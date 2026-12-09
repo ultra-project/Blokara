@@ -12,7 +12,7 @@ tags:
 # .hurtPlayer()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[dot-fireballHitPlayer()]] - `calls` [EXTRACTED]
 - [[dot-hurtTarget()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "fonctionnels.js"
+community: "behaviors.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/behaviorsjs
 ---
 
 # SIGNS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mobilier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

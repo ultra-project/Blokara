@@ -12,9 +12,9 @@ tags:
 # woodCanvas()
 
 ## Connections
-- [[clamp01()_4]] - `calls` [EXTRACTED]
+- [[clamp01()_1]] - `calls` [EXTRACTED]
 - [[mannequins.js]] - `contains` [EXTRACTED]
-- [[mix()_3]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[woodMaterials()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

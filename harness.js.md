@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "three"
+community: "harness.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/harnessjs
 ---
 
 # harness.js
@@ -20,7 +20,7 @@ tags:
 - [[RIDEABLE]] - `contains` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
-- [[box()_4]] - `contains` [EXTRACTED]
+- [[box()]] - `contains` [EXTRACTED]
 - [[buildLabel()]] - `contains` [EXTRACTED]
 - [[buildSaddle()]] - `contains` [EXTRACTED]
 - [[canSaddle()]] - `contains` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[creatures-lot6e.test.js]] - `imports_from` [EXTRACTED]
 - [[disposeGear()]] - `contains` [EXTRACTED]
 - [[ironTexture()]] - `contains` [EXTRACTED]
-- [[leatherTexture()_1]] - `contains` [EXTRACTED]
+- [[leatherTexture()]] - `contains` [EXTRACTED]
 - [[nameTexture()]] - `contains` [EXTRACTED]
 - [[popScale()]] - `contains` [EXTRACTED]
 - [[saddleDropOffset()]] - `contains` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[syncGear()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/harnessjs

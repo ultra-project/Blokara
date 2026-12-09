@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "enchantGlint.js"
+community: "ItemEntity"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantGlintjs
+  - community/ItemEntity
 ---
 
 # .applyLight()
@@ -17,4 +17,4 @@ tags:
 - [[ItemEntity]] - `method` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantGlintjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

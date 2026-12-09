@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L141"
+community: "chestAnimations.js"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/chestAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

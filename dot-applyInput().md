@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".step"
-location: "L385"
+community: "getItem"
+location: "L389"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/getItem
 ---
 
 # .applyInput()
@@ -21,4 +21,4 @@ tags:
 - [[jumpFactor()]] - `calls` [EXTRACTED]
 - [[speedFactor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/getItem

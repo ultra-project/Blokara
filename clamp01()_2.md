@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "audio.test.js"
-location: "L9"
+community: "introWater.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/introWaterjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[dot-set()_6]] - `calls` [EXTRACTED]
-- [[settings.js]] - `contains` [EXTRACTED]
+- [[dot-setProgress()]] - `calls` [EXTRACTED]
+- [[Intro.js]] - `contains` [EXTRACTED]
+- [[easeInOut()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

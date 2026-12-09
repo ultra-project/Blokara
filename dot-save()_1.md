@@ -1,20 +1,19 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "WorldStorage"
-location: "L101"
+community: "Keybinds"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStorage
+  - community/Keybinds
 ---
 
 # .save()
 
 ## Connections
-- [[dot-chunkKey()]] - `calls` [EXTRACTED]
-- [[WorldStorage]] - `method` [EXTRACTED]
-- [[done()]] - `calls` [EXTRACTED]
-- [[encodeChunk()]] - `calls` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[dot-set()_3]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStorage
+#graphify/code #graphify/EXTRACTED #community/Keybinds

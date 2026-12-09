@@ -12,8 +12,8 @@ tags:
 # stationFrame()
 
 ## Connections
-- [[dot-play()_3]] - `calls` [EXTRACTED]
-- [[boxesOf()]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
+- [[boxesOf()_1]] - `calls` [EXTRACTED]
 - [[center()]] - `calls` [EXTRACTED]
 - [[postes.test.js]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]

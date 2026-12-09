@@ -1,17 +1,17 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Fireball
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
 - [[dot-attach()_3]] - code - src/entity/Arrow.js
 - [[dot-attach()_4]] - code - src/entity/Fireball.js
-- [[dot-constructor()_131]] - code - src/entity/Arrow.js
-- [[dot-constructor()_132]] - code - src/entity/Fireball.js
+- [[dot-constructor()_128]] - code - src/entity/Arrow.js
+- [[dot-constructor()_129]] - code - src/entity/Fireball.js
 - [[dot-deflect()]] - code - src/entity/Fireball.js
 - [[dot-detach()_3]] - code - src/entity/Arrow.js
 - [[dot-detach()_4]] - code - src/entity/Fireball.js
@@ -28,7 +28,6 @@ members: 21
 - [[Arrow]] - code - src/entity/Arrow.js
 - [[Fireball]] - code - src/entity/Fireball.js
 - [[aimArrow()]] - code - src/entity/Arrow.js
-- [[aimFireball()]] - code - src/entity/Fireball.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +37,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_EntityManager.js]]
+- 9 edges to [[_COMMUNITY_EntityManager.js]]
 - 4 edges to [[_COMMUNITY_EntityManager]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 4 edges to [[_COMMUNITY_species.js]]
 
 ## Top bridge nodes
-- [[Fireball]] - degree 13, connects to 2 communities
+- [[dot-shootFireball()]] - degree 5, connects to 2 communities
+- [[Fireball]] - degree 13, connects to 1 community
 - [[Arrow]] - degree 10, connects to 1 community
 - [[dot-attach()_3]] - degree 5, connects to 1 community
 - [[dot-shootArrow()]] - degree 5, connects to 1 community
-- [[dot-shootFireball()]] - degree 5, connects to 1 community

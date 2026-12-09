@@ -1,22 +1,17 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "audio.test.js"
-location: "L65"
+community: "AchievementToast"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/AchievementToast
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applyVolume()]] - `calls` [EXTRACTED]
-- [[dot-onChange()_2]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
-- [[RateLimiter]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `calls` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/AchievementToast

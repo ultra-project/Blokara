@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "introWater.js"
-location: "L19"
+community: "minimap.test.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/minimaptestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[dot-start()_18]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[dot-applySize()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

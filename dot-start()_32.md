@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "buildGoals"
-location: "L21"
+community: "FugitiveGoal"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/FugitiveGoal
 ---
 
 # .start()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[dot-pick()_4]] - `calls` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

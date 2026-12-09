@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "StationAnimations"
-location: "L206"
+community: "WorldStorage.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/WorldStoragejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

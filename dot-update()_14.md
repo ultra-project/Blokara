@@ -1,20 +1,19 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "audio.test.js"
-location: "L382"
+community: "chestAnimations.js"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/chestAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()_1]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

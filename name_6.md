@@ -1,17 +1,17 @@
 ---
-source_file: ".github/workflows/obsidian.yml"
+source_file: "package.json"
 type: "code"
-community: "steps"
-location: "L31"
+community: "package.json"
+location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/steps
+  - community/packagejson
 ---
 
 # name
 
 ## Connections
-- [[with_2]] - `contains` [EXTRACTED]
+- [[package.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/steps
+#graphify/code #graphify/EXTRACTED #community/packagejson

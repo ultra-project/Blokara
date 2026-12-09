@@ -20,8 +20,8 @@ tags:
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[dot-updatePose()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[ease()_1]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 - [[impactTime()]] - `calls` [EXTRACTED]
 - [[isEnchanted()]] - `calls` [EXTRACTED]
 

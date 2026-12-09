@@ -1,22 +1,19 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "PlayerView"
-location: "L87"
+community: "NetherGenerator"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
-- [[Spring]] - `calls` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
-- [[isRummaged()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

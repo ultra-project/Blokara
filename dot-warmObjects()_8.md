@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L441"
+community: "shellBoxes.js"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/shellBoxesjs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[haloMaterial()_1]] - `calls` [EXTRACTED]
+- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

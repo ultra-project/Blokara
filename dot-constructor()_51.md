@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "audio.test.js"
-location: "L17"
+community: "ItemEntity"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/ItemEntity
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

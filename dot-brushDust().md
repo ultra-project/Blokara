@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-chip()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_4]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_3]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lightAt

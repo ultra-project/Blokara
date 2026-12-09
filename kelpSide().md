@@ -15,8 +15,8 @@ tags:
 - [[W()]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
 - [[hashI()]] - `calls` [EXTRACTED]
-- [[hex()]] - `calls` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[hex()_3]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[ramp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockTexturesjs

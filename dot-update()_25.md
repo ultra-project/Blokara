@@ -1,21 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L170"
+community: "workbenchAnimations.js"
+location: "L425"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/dynamitetestjs
+  - graphify/EXTRACTED
+  - community/workbenchAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-render()_6]] - `calls` [INFERRED]
-- [[dot-tick()_29]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

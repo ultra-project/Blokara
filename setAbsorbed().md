@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "EntityManager"
+community: "ai-merveilles.js"
 location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/ai-merveillesjs
 ---
 
 # setAbsorbed()
@@ -18,4 +18,4 @@ tags:
 - [[merveilles.js]] - `imports` [EXTRACTED]
 - [[sulfurKind()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

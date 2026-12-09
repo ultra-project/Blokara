@@ -1,20 +1,20 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L11"
+community: "iconURL"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/iconURL
 ---
 
 # escapeHtml()
 
 ## Connections
-- [[dot-next()]] - `calls` [EXTRACTED]
-- [[AchievementsView.js]] - `contains` [EXTRACTED]
-- [[achievementsHtml()]] - `calls` [EXTRACTED]
-- [[cardHtml()]] - `calls` [EXTRACTED]
+- [[dot-bookCell()]] - `calls` [EXTRACTED]
+- [[dot-buildCreative()]] - `calls` [EXTRACTED]
+- [[dot-renderBook()]] - `calls` [EXTRACTED]
+- [[InventoryScreen.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/iconURL

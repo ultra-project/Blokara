@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-damage()]] - `calls` [EXTRACTED]
-- [[dot-tick()_1]] - `calls` [EXTRACTED]
+- [[dot-tick()_28]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Vitals

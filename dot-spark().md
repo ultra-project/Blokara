@@ -17,9 +17,9 @@ tags:
 - [[dot-furnaceTick()]] - `calls` [EXTRACTED]
 - [[dot-ignite()]] - `calls` [EXTRACTED]
 - [[dot-rocketTrail()]] - `calls` [EXTRACTED]
-- [[dot-spawn()_2]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[dot-wheelSparks()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_9]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/emitAmbient

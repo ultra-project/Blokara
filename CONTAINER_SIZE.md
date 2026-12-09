@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "BlockEntities.js"
+community: "getItem"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockEntitiesjs
+  - community/getItem
 ---
 
 # CONTAINER_SIZE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockEntitiesjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,26 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L270"
+community: "offline.js"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/offlinejs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-play()_3]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[geometryFrom()_2]] - `calls` [EXTRACTED]
-- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[haloMaterial()]] - `calls` [EXTRACTED]
-- [[hotMaterial()]] - `calls` [EXTRACTED]
-- [[meshOne()_1]] - `calls` [EXTRACTED]
-- [[splitStation()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_117]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[noiseBuffer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

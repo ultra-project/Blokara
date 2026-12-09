@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Achievements"
+community: "AchievementsView.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/AchievementsViewjs
 ---
 
 # ACHIEVEMENTS
@@ -17,4 +17,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[succes.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

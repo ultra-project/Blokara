@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "fire.js"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/firejs
 ---
 
 # canSurvive()
@@ -15,7 +15,7 @@ tags:
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
 - [[catchAt()]] - `calls` [EXTRACTED]
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[fireTick()]] - `calls` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[neighbourCatch()]] - `calls` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
-- [[one()_4]] - `calls` [EXTRACTED]
+- [[one()]] - `calls` [EXTRACTED]
 - [[placed()]] - `calls` [EXTRACTED]
 - [[settleAround()]] - `calls` [EXTRACTED]
 - [[sturdy()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/firejs

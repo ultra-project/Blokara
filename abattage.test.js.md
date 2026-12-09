@@ -1,12 +1,12 @@
 ---
 source_file: "tests/abattage.test.js"
 type: "code"
-community: "TreeFalls"
+community: "treeFall.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/treeFalljs
 ---
 
 # abattage.test.js
@@ -33,4 +33,4 @@ tags:
 - [[tipModel()]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

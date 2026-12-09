@@ -25,7 +25,7 @@ members: 37
 - [[groinard()]] - code - src/entity/models.js
 - [[groinard_barbare()]] - code - src/entity/models.js
 - [[lepisme()]] - code - src/entity/models.js
-- [[lum()_1]] - code - src/entity/models.js
+- [[lum()]] - code - src/entity/models.js
 - [[mite_ombre()]] - code - src/entity/models.js
 - [[momie()]] - code - src/entity/models.js
 - [[moussard()]] - code - src/entity/models.js
@@ -58,8 +58,8 @@ SORT file.name ASC
 - 45 edges to [[_COMMUNITY_rgb]]
 - 24 edges to [[_COMMUNITY_mul]]
 - 16 edges to [[_COMMUNITY_mix]]
-- 10 edges to [[_COMMUNITY_headPainter]]
 - 10 edges to [[_COMMUNITY_glow]]
+- 10 edges to [[_COMMUNITY_headPainter]]
 
 ## Top bridge nodes
 - [[vnoise()]] - degree 93, connects to 6 communities

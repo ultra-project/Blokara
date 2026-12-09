@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mannequin.test.js"
 type: "code"
-community: "fonctionnels.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/behaviorsjs
 ---
 
 # mannequin.test.js
@@ -34,8 +34,8 @@ tags:
 - [[iconBoxes()]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[lowerOf()]] - `imports` [EXTRACTED]
-- [[makePlayer()]] - `contains` [EXTRACTED]
-- [[makeWorld()_1]] - `contains` [EXTRACTED]
+- [[makePlayer()_2]] - `contains` [EXTRACTED]
+- [[makeWorld()_20]] - `contains` [EXTRACTED]
 - [[mannequin.js]] - `imports_from` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

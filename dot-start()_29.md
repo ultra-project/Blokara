@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "ChaseGoal"
-location: "L82"
+community: "introWater.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/introWaterjs
 ---
 
 # .start()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[dot-constructor()_91]] - `calls` [EXTRACTED]
+- [[dot-frame()_1]] - `calls` [EXTRACTED]
+- [[dot-place()_2]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
+- [[WaterSim]] - `calls` [EXTRACTED]
+- [[buildCells()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

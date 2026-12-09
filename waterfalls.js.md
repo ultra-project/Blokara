@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/waterfalls.js"
 type: "code"
-community: "stationAnimations.js"
+community: "water.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/watertestjs
 ---
 
 # waterfalls.js
@@ -17,7 +17,7 @@ tags:
 - [[WaterfallFX]] - `contains` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_2]] - `contains` [EXTRACTED]
+- [[rnd()]] - `contains` [EXTRACTED]
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/watertestjs

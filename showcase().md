@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "fonctionnels.js"
+community: "behaviors.js"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/behaviorsjs
 ---
 
 # showcase()
 
 ## Connections
-- [[consume()_1]] - `calls` [EXTRACTED]
+- [[consume()_2]] - `calls` [EXTRACTED]
 - [[containerAt()]] - `calls` [EXTRACTED]
 - [[drop()_1]] - `calls` [EXTRACTED]
-- [[held()_1]] - `calls` [EXTRACTED]
+- [[held()]] - `calls` [EXTRACTED]
 - [[mobilier.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

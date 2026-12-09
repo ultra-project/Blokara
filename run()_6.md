@@ -1,18 +1,18 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L70"
+community: "EntityManager"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_29]] - `calls` [INFERRED]
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_45]] - `calls` [INFERRED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

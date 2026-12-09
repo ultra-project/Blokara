@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "World.js"
+community: "blockTextures.js"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/blockTexturesjs
 ---
 
 # createBlockTexAtlas()
@@ -16,4 +16,4 @@ tags:
 - [[createTerrainMaterial()]] - `calls` [EXTRACTED]
 - [[texAtlasPixels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

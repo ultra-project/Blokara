@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "dynamite.test.js"
+community: "EntityManager"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/EntityManager
 ---
 
 # carryItems()
 
 ## Connections
-- [[dot-tick()_29]] - `calls` [EXTRACTED]
+- [[dot-tick()_45]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

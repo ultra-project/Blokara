@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "ChestAnimations"
+community: "chestAnimations.js"
 location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/chestAnimationsjs
 ---
 
 # .layout()
 
 ## Connections
-- [[dot-open()_11]] - `calls` [EXTRACTED]
+- [[dot-open()_2]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
 - [[barrelFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

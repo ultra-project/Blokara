@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "throwables.js"
-location: "L33"
+community: "events.js"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/throwablesjs
+  - community/eventsjs
 ---
 
 # BURST_SHAPES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[throwables.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/throwablesjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

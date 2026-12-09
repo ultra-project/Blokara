@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/farming.js"
 type: "code"
-community: "farming.js"
+community: "nature.test.js"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/farmingjs
+  - community/naturetestjs
 ---
 
 # waterArea()
@@ -18,4 +18,4 @@ tags:
 - [[randomTick()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/farmingjs
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

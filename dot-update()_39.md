@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "ChestAnimations"
-location: "L616"
+community: "blockTextures.js"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/blockTexturesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-updateChest()]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

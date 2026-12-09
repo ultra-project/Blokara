@@ -1,22 +1,20 @@
 ---
-source_file: "tests/creatures-lot6e.test.js"
+source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "merveilles.js"
-location: "L29"
+community: "species.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/speciesjs
 ---
 
 # makeManager()
 
 ## Connections
-- [[BlockEntities]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[Inventory]] - `calls` [EXTRACTED]
-- [[clearSkulls()]] - `calls` [EXTRACTED]
-- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[creatures-lot6.test.js]] - `contains` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/speciesjs

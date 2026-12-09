@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/farming.js"
 type: "code"
-community: "farming.js"
+community: "nature.test.js"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/farmingjs
+  - community/naturetestjs
 ---
 
 # canWater()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[farming.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/farmingjs
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

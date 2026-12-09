@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # Player.js
@@ -45,6 +45,7 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[bonusDamage()]] - `imports` [EXTRACTED]
 - [[breakTime()]] - `imports` [EXTRACTED]
+- [[canGlide()]] - `imports` [EXTRACTED]
 - [[chestPartner()]] - `imports` [EXTRACTED]
 - [[coffres.test.js]] - `imports_from` [EXTRACTED]
 - [[collisionBoxes()]] - `imports` [EXTRACTED]
@@ -54,13 +55,17 @@ tags:
 - [[createHighlight()]] - `contains` [EXTRACTED]
 - [[doubleChest()]] - `contains` [EXTRACTED]
 - [[drinkPotion()]] - `imports` [EXTRACTED]
+- [[elytres.js]] - `imports_from` [EXTRACTED]
+- [[elytres.test.js]] - `dynamic_import` [EXTRACTED]
 - [[enchantLevel()]] - `imports` [EXTRACTED]
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
+- [[fallFromSpeed()]] - `imports` [EXTRACTED]
 - [[fellTree()]] - `imports` [EXTRACTED]
 - [[fortuneDrops()]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
+- [[glideStep()]] - `imports` [EXTRACTED]
 - [[harvestDrops()]] - `imports` [EXTRACTED]
 - [[hasteFactor()]] - `imports` [EXTRACTED]
 - [[hitbox.test.js]] - `dynamic_import` [EXTRACTED]
@@ -89,7 +94,7 @@ tags:
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[rampes.js]] - `imports_from` [EXTRACTED]
 - [[rampes.test.js]] - `dynamic_import` [EXTRACTED]
-- [[rayBox()_1]] - `contains` [EXTRACTED]
+- [[rayBox()]] - `contains` [EXTRACTED]
 - [[raycastVoxels()]] - `contains` [EXTRACTED]
 - [[reduceDamage()]] - `imports` [EXTRACTED]
 - [[selectionBoxes()]] - `imports` [EXTRACTED]
@@ -108,6 +113,8 @@ tags:
 - [[updateDrawing()]] - `imports` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
+- [[wallDamage()]] - `imports` [EXTRACTED]
+- [[wearElytra()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

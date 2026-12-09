@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L162"
+community: "audio.test.js"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

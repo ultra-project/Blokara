@@ -12,9 +12,9 @@ tags:
 # with
 
 ## Connections
-- [[cache_9]] - `contains` [EXTRACTED]
+- [[cache_8]] - `contains` [EXTRACTED]
 - [[node-version_1]] - `contains` [EXTRACTED]
 - [[path_1]] - `contains` [EXTRACTED]
-- [[steps_2]] - `contains` [EXTRACTED]
+- [[steps_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pagesyml

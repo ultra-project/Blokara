@@ -12,11 +12,11 @@ tags:
 # rnd()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [EXTRACTED]
+- [[dot-add()_5]] - `calls` [EXTRACTED]
 - [[dot-grab()]] - `calls` [EXTRACTED]
 - [[dot-heatBand()]] - `calls` [EXTRACTED]
 - [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-release()_2]] - `calls` [EXTRACTED]
+- [[dot-release()_1]] - `calls` [EXTRACTED]
 - [[dot-sliding()]] - `calls` [EXTRACTED]
 - [[dot-spark()_2]] - `calls` [EXTRACTED]
 - [[poleSlideFX.js]] - `contains` [EXTRACTED]

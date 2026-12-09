@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "survival.js"
+community: "simulation-hooks.js"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/simulation-hooksjs
 ---
 
 # .pending()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

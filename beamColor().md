@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/balise.js"
 type: "code"
-community: "balise.js"
+community: "balise.test.js"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/balisetestjs
 ---
 
 # beamColor()
@@ -17,4 +17,4 @@ tags:
 - [[refreshBeacon()]] - `calls` [EXTRACTED]
 - [[tickBeacons()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/balisetestjs

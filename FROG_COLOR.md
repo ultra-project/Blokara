@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/faune.js"
 type: "code"
-community: "merveilles.js"
+community: "faune.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/faunejs
 ---
 
 # FROG_COLOR
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[faune.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/faunejs

@@ -1,8 +1,8 @@
 ---
-source_file: "tests/entity.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
 community: "EntityManager.js"
-location: "L25"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # makeWorld()
 
 ## Connections
-- [[entity.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManagerjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "AvatarPreview.js"
-location: "L43"
+community: "workbenchAnimations.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/workbenchAnimationsjs
 ---
 
 # geometryFrom()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[stationAnimations.js]] - `contains` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

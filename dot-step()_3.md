@@ -1,18 +1,24 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "Vehicle.js"
-location: "L81"
+community: "stationAnimations.js"
+location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/stationAnimationsjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
+- [[dot-stepCartography()]] - `calls` [EXTRACTED]
+- [[dot-stepFletching()]] - `calls` [EXTRACTED]
+- [[dot-stepLoom()]] - `calls` [EXTRACTED]
+- [[dot-stepSmithing()]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

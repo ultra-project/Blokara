@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "stationAnimations.js"
+community: "FLAG"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/FLAG
 ---
 
 # SHAPE
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[beaconBeams.js]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
+- [[elytraFX.js]] - `imports` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports` [EXTRACTED]
 - [[enchantTable.js]] - `imports` [EXTRACTED]
 - [[mannequins.js]] - `imports` [EXTRACTED]
@@ -25,4 +26,4 @@ tags:
 - [[waterfalls.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/FLAG

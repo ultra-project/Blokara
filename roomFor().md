@@ -12,7 +12,7 @@ tags:
 # roomFor()
 
 ## Connections
-- [[dot-plan()]] - `calls` [EXTRACTED]
+- [[dot-plan()_1]] - `calls` [EXTRACTED]
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 

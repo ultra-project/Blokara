@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "stationAnimations.js"
+community: "FLAG"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/FLAG
 ---
 
 # FLAG
@@ -15,6 +15,7 @@ tags:
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[beaconBeams.js]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
+- [[elytraFX.js]] - `imports` [EXTRACTED]
 - [[enchantTable.js]] - `imports` [EXTRACTED]
 - [[mannequins.js]] - `imports` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
@@ -25,4 +26,4 @@ tags:
 - [[waterfalls.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/FLAG

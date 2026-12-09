@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "getItem"
+community: "species.js"
 location: "L4789"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/speciesjs
 ---
 
 # buildModel()
@@ -16,8 +16,8 @@ tags:
 - [[dot-attach()_4]] - `calls` [EXTRACTED]
 - [[dot-attach()]] - `calls` [EXTRACTED]
 - [[dot-attach()_2]] - `calls` [EXTRACTED]
-- [[dot-constructor()_108]] - `calls` [EXTRACTED]
-- [[dot-constructor()_80]] - `calls` [EXTRACTED]
+- [[dot-constructor()_105]] - `calls` [EXTRACTED]
+- [[dot-constructor()_75]] - `calls` [EXTRACTED]
 - [[dot-prepare()_1]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/speciesjs

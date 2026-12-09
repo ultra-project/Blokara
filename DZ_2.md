@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "TerrainGenerator.js"
-location: "L190"
+community: "simulation.test.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/simulationtestjs
 ---
 
 # DZ
 
 ## Connections
-- [[water.js]] - `contains` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/simulationtestjs

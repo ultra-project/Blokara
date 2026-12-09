@@ -12,7 +12,7 @@ tags:
 # wrap()
 
 ## Connections
-- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
 - [[dot-tickBoat()]] - `calls` [EXTRACTED]
 - [[Vehicle.js]] - `contains` [EXTRACTED]
 

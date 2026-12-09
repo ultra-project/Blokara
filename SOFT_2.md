@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/features/trees.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "biomes.test.js"
-location: "L12"
+community: "fonctionnels.js"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/biomestestjs
+  - community/fonctionnelsjs
 ---
 
 # SOFT
 
 ## Connections
-- [[saplings.js]] - `imports` [EXTRACTED]
-- [[trees.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/biomestestjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

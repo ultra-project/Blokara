@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "keybinds.js"
-location: "L118"
+community: "obtention.test.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/obtentiontestjs
 ---
 
 # .active()
 
 ## Connections
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

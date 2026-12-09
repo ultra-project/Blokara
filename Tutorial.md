@@ -12,16 +12,16 @@ tags:
 # Tutorial
 
 ## Connections
-- [[dot-active()_3]] - `method` [EXTRACTED]
+- [[dot-active()_4]] - `method` [EXTRACTED]
 - [[dot-advanceIfDone()]] - `method` [EXTRACTED]
-- [[dot-constructor()_106]] - `method` [EXTRACTED]
-- [[dot-finish()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_104]] - `method` [EXTRACTED]
+- [[dot-finish()_6]] - `method` [EXTRACTED]
 - [[dot-read()]] - `method` [EXTRACTED]
-- [[dot-render()_8]] - `method` [EXTRACTED]
+- [[dot-render()_7]] - `method` [EXTRACTED]
 - [[dot-restart()]] - `method` [EXTRACTED]
 - [[dot-skip()]] - `method` [EXTRACTED]
 - [[dot-start()_31]] - `method` [EXTRACTED]
-- [[dot-step()_5]] - `method` [EXTRACTED]
+- [[dot-step()_7]] - `method` [EXTRACTED]
 - [[dot-update()_30]] - `method` [EXTRACTED]
 - [[dot-write()]] - `method` [EXTRACTED]
 - [[Tutorial.js]] - `contains` [EXTRACTED]

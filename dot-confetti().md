@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "AchievementsView.js"
+community: "AchievementToast"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/AchievementToast
 ---
 
 # .confetti()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-next()]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
-- [[pick()_1]] - `calls` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[pick()]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/AchievementToast

@@ -1,17 +1,24 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "GhastGoal"
-location: "L784"
+community: "species.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GhastGoal
+  - community/speciesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[GhastGoal]] - `method` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GhastGoal
+#graphify/code #graphify/EXTRACTED #community/speciesjs

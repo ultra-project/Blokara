@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[araignee()]] - `calls` [EXTRACTED]
-- [[lum()_1]] - `calls` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
+- [[lum()]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[retintAll()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]

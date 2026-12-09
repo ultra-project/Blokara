@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "throwables.js"
-location: "L35"
+community: "creatures-lot6d.test.js"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/throwablesjs
+  - community/creatures-lot6dtestjs
 ---
 
 # solidAt()
 
 ## Connections
-- [[dot-update()_32]] - `calls` [EXTRACTED]
-- [[throwables.js]] - `contains` [EXTRACTED]
+- [[profondeurs.js]] - `contains` [EXTRACTED]
+- [[tickShots()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/throwablesjs
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

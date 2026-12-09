@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/index.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/eventsjs
 ---
 
 # gameplay/index.js
@@ -32,6 +32,7 @@ tags:
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
 - [[dynamite.test.js]] - `imports_from` [EXTRACTED]
 - [[elise.js]] - `imports_from` [EXTRACTED]
+- [[elytres.test.js]] - `dynamic_import` [EXTRACTED]
 - [[etabli.test.js]] - `imports_from` [EXTRACTED]
 - [[faune.js]] - `imports_from` [EXTRACTED]
 - [[fire.js]] - `imports_from` [EXTRACTED]
@@ -79,4 +80,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/eventsjs

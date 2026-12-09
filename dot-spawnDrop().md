@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Inventory"
-location: "L1042"
+community: "isLiquid"
+location: "L1091"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/isLiquid
 ---
 
 # .spawnDrop()
 
 ## Connections
-- [[dot-add()]] - `calls` [INFERRED]
+- [[dot-add()_2]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[dot-die()]] - `calls` [EXTRACTED]
 - [[dot-dropSelected()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[dot-useBucket()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/isLiquid

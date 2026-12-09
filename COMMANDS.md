@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "commands.js"
+community: "categories.js"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/categoriesjs
 ---
 
 # COMMANDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[commands.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/categoriesjs

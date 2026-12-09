@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "biomes.test.js"
+community: "nature.test.js"
 location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/biomestestjs
+  - community/naturetestjs
 ---
 
 # sameBase()
@@ -16,4 +16,4 @@ tags:
 - [[findSquare()]] - `calls` [EXTRACTED]
 - [[saplings.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/biomestestjs
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

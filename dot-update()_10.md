@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "Clouds"
-location: "L53"
+community: "simulation-hooks.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Clouds
+  - community/simulation-hooksjs
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Clouds
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

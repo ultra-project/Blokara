@@ -1,12 +1,12 @@
 ---
 source_file: "tests/attelage.test.js"
 type: "code"
-community: "three"
+community: "events.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/eventsjs
 ---
 
 # makeManager()
@@ -15,7 +15,7 @@ tags:
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[Inventory]] - `calls` [EXTRACTED]
 - [[attelage.test.js]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[makeWorld()_16]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[makeWorld()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/eventsjs

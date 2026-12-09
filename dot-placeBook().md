@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-constructor()_71]] - `calls` [EXTRACTED]
-- [[dot-open()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_82]] - `calls` [EXTRACTED]
+- [[dot-open()_3]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

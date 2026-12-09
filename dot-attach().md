@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
+community: ".render"
 location: "L933"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/render
 ---
 
 # .attach()
@@ -18,4 +18,4 @@ tags:
 - [[Mob]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/render

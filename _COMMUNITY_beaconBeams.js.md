@@ -10,9 +10,9 @@ members: 36
 ## Members
 - [[dot-activate()]] - code - src/render/beaconBeams.js
 - [[dot-ambient()]] - code - src/render/beaconBeams.js
-- [[dot-buildRig()_1]] - code - src/render/beaconBeams.js
-- [[dot-burst()_1]] - code - src/render/beaconBeams.js
-- [[dot-constructor()_93]] - code - src/render/beaconBeams.js
+- [[dot-buildRig()]] - code - src/render/beaconBeams.js
+- [[dot-burst()_2]] - code - src/render/beaconBeams.js
+- [[dot-constructor()_95]] - code - src/render/beaconBeams.js
 - [[dot-deactivate()]] - code - src/render/beaconBeams.js
 - [[dot-launchRing()]] - code - src/render/beaconBeams.js
 - [[dot-powerUp()]] - code - src/render/beaconBeams.js
@@ -21,10 +21,10 @@ members: 36
 - [[dot-shard()]] - code - src/render/beaconBeams.js
 - [[dot-suck()]] - code - src/render/beaconBeams.js
 - [[dot-tierSparks()]] - code - src/render/beaconBeams.js
-- [[dot-update()_27]] - code - src/render/beaconBeams.js
-- [[dot-updateRig()_1]] - code - src/render/beaconBeams.js
+- [[dot-update()_23]] - code - src/render/beaconBeams.js
+- [[dot-updateRig()]] - code - src/render/beaconBeams.js
 - [[dot-updateShards()]] - code - src/render/beaconBeams.js
-- [[dot-warmObjects()_7]] - code - src/render/beaconBeams.js
+- [[dot-warmObjects()_5]] - code - src/render/beaconBeams.js
 - [[BeaconBeams]] - code - src/render/beaconBeams.js
 - [[COLLAPSE_TIME]] - code - src/render/beaconBeams.js
 - [[COLUMN]] - code - src/render/beaconBeams.js
@@ -37,12 +37,12 @@ members: 36
 - [[beaconBeams.js]] - code - src/render/beaconBeams.js
 - [[beamMaterial()]] - code - src/render/beaconBeams.js
 - [[bindBeaconBeams()]] - code - src/render/beaconBeams.js
-- [[clamp01()_7]] - code - src/render/beaconBeams.js
-- [[easeIn()_1]] - code - src/render/beaconBeams.js
-- [[easeOut()_1]] - code - src/render/beaconBeams.js
+- [[clamp01()_4]] - code - src/render/beaconBeams.js
+- [[easeIn()]] - code - src/render/beaconBeams.js
+- [[easeOut()]] - code - src/render/beaconBeams.js
 - [[frameMaterial()]] - code - src/render/beaconBeams.js
 - [[litBeacons()]] - code - src/gameplay/balise.js
-- [[rnd()_7]] - code - src/render/beaconBeams.js
+- [[rnd()_6]] - code - src/render/beaconBeams.js
 - [[vivid()]] - code - src/render/beaconBeams.js
 
 ## Live Query (requires Dataview plugin)
@@ -54,14 +54,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_stationAnimations.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_balise.js]]
-- 1 edge to [[_COMMUNITY_World.js]]
-- 1 edge to [[_COMMUNITY_three]]
+- 3 edges to [[_COMMUNITY_balise.test.js]]
+- 2 edges to [[_COMMUNITY_FLAG]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_particles.js]]
 
 ## Top bridge nodes
 - [[beaconBeams.js]] - degree 26, connects to 6 communities
-- [[litBeacons()]] - degree 4, connects to 2 communities
 - [[BeaconBeams]] - degree 19, connects to 1 community
+- [[litBeacons()]] - degree 4, connects to 1 community
 - [[bindBeaconBeams()]] - degree 2, connects to 1 community

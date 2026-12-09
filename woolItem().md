@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "crafting.js"
+community: "EntityManager.js"
 location: "L581"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/EntityManagerjs
 ---
 
 # woolItem()
@@ -19,4 +19,4 @@ tags:
 - [[rollLoot()]] - `calls` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

@@ -12,11 +12,11 @@ tags:
 # cricketSound()
 
 ## Connections
-- [[dot-update()_28]] - `indirect_call` [INFERRED]
+- [[dot-update()_34]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[offline.js]] - `indirect_call` [INFERRED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/offlinejs

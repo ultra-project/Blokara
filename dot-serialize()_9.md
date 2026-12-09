@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Experience"
-location: "L196"
+community: "Mob"
+location: "L1145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Mob
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_8]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Mob

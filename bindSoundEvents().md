@@ -38,6 +38,7 @@ tags:
 - [[dashSound()]] - `indirect_call` [INFERRED]
 - [[deathSound()]] - `indirect_call` [INFERRED]
 - [[eatSound()]] - `indirect_call` [INFERRED]
+- [[elytraSound()]] - `indirect_call` [INFERRED]
 - [[emergeSound()]] - `indirect_call` [INFERRED]
 - [[enchantSound()]] - `indirect_call` [INFERRED]
 - [[explosionSound()]] - `indirect_call` [INFERRED]

@@ -1,50 +1,21 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "mix"
-location: "L9"
+community: "mannequins.js"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mix
+  - community/mannequinsjs
 ---
 
 # mix()
 
 ## Connections
-- [[ane()]] - `calls` [EXTRACTED]
-- [[animateModel()]] - `calls` [EXTRACTED]
-- [[araignee_venimeuse()]] - `calls` [EXTRACTED]
-- [[calmar_luisant()]] - `calls` [EXTRACTED]
-- [[cerf()]] - `calls` [EXTRACTED]
-- [[chevre()]] - `calls` [EXTRACTED]
-- [[cloudModel()]] - `calls` [EXTRACTED]
-- [[dragonModel()]] - `calls` [EXTRACTED]
-- [[gelisoufre()]] - `calls` [EXTRACTED]
-- [[golem_cuivre()]] - `calls` [EXTRACTED]
-- [[headPainter()]] - `calls` [EXTRACTED]
-- [[hippocampe()]] - `calls` [EXTRACTED]
-- [[joueur()]] - `calls` [EXTRACTED]
-- [[lapin()]] - `calls` [EXTRACTED]
-- [[mite_ombre()]] - `calls` [EXTRACTED]
-- [[models.js]] - `contains` [EXTRACTED]
-- [[mule()]] - `calls` [EXTRACTED]
-- [[noye()]] - `calls` [EXTRACTED]
-- [[ocelot()]] - `calls` [EXTRACTED]
-- [[pile_de_dossiers()]] - `calls` [EXTRACTED]
-- [[poisson_globe()]] - `calls` [EXTRACTED]
-- [[robeCloth()]] - `calls` [EXTRACTED]
-- [[rodeur()]] - `calls` [EXTRACTED]
-- [[sanglier_zombifie()]] - `calls` [EXTRACTED]
-- [[saumon()]] - `calls` [EXTRACTED]
-- [[slime()]] - `calls` [EXTRACTED]
-- [[squelette_givre()]] - `calls` [EXTRACTED]
-- [[squelette_marais()]] - `calls` [EXTRACTED]
-- [[squelette_sables()]] - `calls` [EXTRACTED]
-- [[vacheFroide()]] - `calls` [EXTRACTED]
-- [[vacheTemperee()]] - `calls` [EXTRACTED]
-- [[vice_de_procedure()]] - `calls` [EXTRACTED]
-- [[villageois_zombie()]] - `calls` [EXTRACTED]
-- [[wagonnet()]] - `calls` [EXTRACTED]
+- [[dot-sawdust()]] - `calls` [EXTRACTED]
+- [[dot-splinters()]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[woodCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mix
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

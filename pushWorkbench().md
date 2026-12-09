@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
+community: "items/icons.js"
 location: "L1168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/items/iconsjs
 ---
 
 # pushWorkbench()
@@ -18,4 +18,4 @@ tags:
 - [[pushModel()]] - `calls` [EXTRACTED]
 - [[sawRole()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/player.test.js"
 type: "code"
-community: "getItem"
+community: "species.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/speciesjs
 ---
 
 # speed()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/speciesjs

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[bastion.js]] - `imports` [EXTRACTED]
 - [[citadelle.js]] - `imports` [EXTRACTED]
-- [[column()_1]] - `calls` [EXTRACTED]
+- [[column()]] - `calls` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[nethercommon.js]] - `contains` [EXTRACTED]
 - [[planRuines()]] - `calls` [EXTRACTED]

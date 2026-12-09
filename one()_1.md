@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/mobilier.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L21"
+community: "blocks-behaviors.js"
+location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/blocks-behaviorsjs
 ---
 
 # one()
 
 ## Connections
-- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
+- [[placed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "stationAnimations.js"
+community: "treeFall.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/treeFalljs
 ---
 
 # treeFall.js
@@ -53,4 +53,4 @@ tags:
 - [[tipAcceleration()]] - `contains` [EXTRACTED]
 - [[tipModel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/spawnEggs.js"
 type: "code"
-community: "getItem"
+community: "species.js"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/speciesjs
 ---
 
 # eggKey()
@@ -20,4 +20,4 @@ tags:
 - [[spawnEggItems()]] - `calls` [EXTRACTED]
 - [[spawnEggs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/speciesjs

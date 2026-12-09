@@ -1,0 +1,19 @@
+---
+source_file: "src/player/PlayerView.js"
+type: "code"
+community: "PlayerView"
+location: "L554"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/PlayerView
+---
+
+# .glideTilt()
+
+## Connections
+- [[dot-updateModel()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[smooth()_3]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/PlayerView

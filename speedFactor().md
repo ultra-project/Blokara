@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: ".step"
+community: "getItem"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/getItem
 ---
 
 # speedFactor()
@@ -19,4 +19,4 @@ tags:
 - [[lvl()]] - `calls` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/getItem

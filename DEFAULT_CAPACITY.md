@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "stationAnimations.js"
+community: "particles.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/particlesjs
 ---
 
 # DEFAULT_CAPACITY
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[particles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

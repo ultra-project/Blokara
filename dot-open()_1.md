@@ -1,21 +1,17 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L69"
+community: "Chat"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/Chat
 ---
 
 # .open()
 
 ## Connections
-- [[dot-lidMaterials()]] - `calls` [EXTRACTED]
-- [[dot-puff()]] - `calls` [EXTRACTED]
-- [[ShellBoxes]] - `method` [EXTRACTED]
-- [[isBox()]] - `calls` [EXTRACTED]
-- [[withState()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/Chat

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "three"
+community: "species.js"
 location: "L942"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/speciesjs
 ---
 
 # .detach()
@@ -18,4 +18,4 @@ tags:
 - [[disposeGear()]] - `calls` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/speciesjs

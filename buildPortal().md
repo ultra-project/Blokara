@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "portal.js"
+community: "behaviors.js"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/behaviorsjs
 ---
 
 # buildPortal()
@@ -18,4 +18,4 @@ tags:
 - [[portal.js]] - `contains` [EXTRACTED]
 - [[portal.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

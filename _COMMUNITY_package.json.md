@@ -8,14 +8,14 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[build]] - code - package.json
+- [[build_1]] - code - package.json
 - [[dependencies]] - code - package.json
 - [[dev]] - code - package.json
 - [[devDependencies]] - code - package.json
 - [[graph]] - code - package.json
 - [[manualChunks()]] - code - vite.config.js
-- [[name]] - code - package.json
-- [[obsidian]] - code - package.json
+- [[name_6]] - code - package.json
+- [[obsidian_1]] - code - package.json
 - [[package.json]] - code - package.json
 - [[preview]] - code - package.json
 - [[private]] - code - package.json
@@ -36,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
 - [[package.json]] - degree 9, connects to 1 community

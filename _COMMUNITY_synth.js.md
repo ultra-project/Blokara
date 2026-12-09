@@ -1,11 +1,11 @@
 ---
 type: community
-members: 120
+members: 121
 ---
 
 # synth.js
 
-**Members:** 120 nodes
+**Members:** 121 nodes
 
 ## Members
 - [[ACTIONS]] - code - src/audio/synth.js
@@ -40,6 +40,7 @@ members: 120
 - [[dashSound()]] - code - src/audio/synth.js
 - [[deathSound()]] - code - src/audio/synth.js
 - [[eatSound()]] - code - src/audio/synth.js
+- [[elytraSound()]] - code - src/audio/synth.js
 - [[emergeSound()]] - code - src/audio/synth.js
 - [[enchantSound()]] - code - src/audio/synth.js
 - [[envAD()]] - code - src/audio/synth.js
@@ -55,7 +56,7 @@ members: 120
 - [[glassSound()]] - code - src/audio/synth.js
 - [[golemBuildSound()]] - code - src/audio/synth.js
 - [[golemClankSound()]] - code - src/audio/synth.js
-- [[grain()]] - code - src/audio/synth.js
+- [[grain()_1]] - code - src/audio/synth.js
 - [[guetteurRoarSound()]] - code - src/audio/synth.js
 - [[gurgleSound()]] - code - src/audio/synth.js
 - [[harnessSound()]] - code - src/audio/synth.js
@@ -87,7 +88,7 @@ members: 120
 - [[poleRubSound()]] - code - src/audio/synth.js
 - [[puffSound()]] - code - src/audio/synth.js
 - [[quillSound()]] - code - src/audio/synth.js
-- [[rand()]] - code - src/audio/synth.js
+- [[rand()_1]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
 - [[roarSound()]] - code - src/audio/synth.js
 - [[rocketSound()]] - code - src/audio/synth.js
@@ -137,13 +138,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 68 edges to [[_COMMUNITY_offline.js]]
+- 52 edges to [[_COMMUNITY_offline.js]]
 - 36 edges to [[_COMMUNITY_portalOpening.js]]
-- 14 edges to [[_COMMUNITY_audio.test.js]]
+- 28 edges to [[_COMMUNITY_audio.test.js]]
+- 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 136, connects to 3 communities
-- [[noise()]] - degree 104, connects to 3 communities
-- [[envAD()]] - degree 94, connects to 3 communities
-- [[sweepOsc()]] - degree 89, connects to 3 communities
-- [[sounds.js]] - degree 110, connects to 2 communities
+- [[synth.js]] - degree 137, connects to 4 communities
+- [[noise()]] - degree 105, connects to 3 communities
+- [[envAD()]] - degree 95, connects to 3 communities
+- [[sweepOsc()]] - degree 90, connects to 3 communities
+- [[rand()_1]] - degree 80, connects to 3 communities

@@ -44,6 +44,7 @@ tags:
 - [[dashSound()]] - `imports` [EXTRACTED]
 - [[deathSound()]] - `imports` [EXTRACTED]
 - [[eatSound()]] - `imports` [EXTRACTED]
+- [[elytraSound()]] - `imports` [EXTRACTED]
 - [[emergeSound()]] - `imports` [EXTRACTED]
 - [[enchantSound()]] - `imports` [EXTRACTED]
 - [[explosionSound()]] - `imports` [EXTRACTED]

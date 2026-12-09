@@ -1,12 +1,12 @@
 ---
 source_file: "tests/disques.test.js"
 type: "code"
-community: "getItem"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/craftingjs
 ---
 
 # disques.test.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[DISCS]] - `contains` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_2]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES]] - `imports` [EXTRACTED]
 - [[MOODS]] - `imports` [EXTRACTED]
 - [[categories.js]] - `imports_from` [EXTRACTED]
 - [[composePiece()]] - `imports` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/craftingjs

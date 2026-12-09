@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
+community: ".hurt"
 location: "L833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/hurt
 ---
 
 # .hurt()
@@ -18,4 +18,4 @@ tags:
 - [[dot-provoke()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/hurt

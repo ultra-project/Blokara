@@ -2,7 +2,7 @@
 source_file: "src/player/PlayerView.js"
 type: "code"
 community: "PlayerView.js"
-location: "L398"
+location: "L402"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-update()_31]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
+- [[ease()_1]] - `calls` [EXTRACTED]
 - [[swingBody()]] - `calls` [EXTRACTED]
 - [[swingCamera()]] - `calls` [EXTRACTED]
 - [[swingHand()]] - `calls` [EXTRACTED]

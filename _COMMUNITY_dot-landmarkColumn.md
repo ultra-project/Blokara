@@ -1,16 +1,18 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # .landmarkColumn
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
+- [[dot-courtroom()]] - code - src/world/EliseGenerator.js
 - [[dot-inscription()]] - code - src/world/EliseGenerator.js
 - [[dot-institutionTower()]] - code - src/world/EliseGenerator.js
 - [[dot-landmarkColumn()]] - code - src/world/EliseGenerator.js
+- [[dot-stairColumn()]] - code - src/world/EliseGenerator.js
 - [[textPixel()]] - code - src/world/EliseGenerator.js
 - [[textWidth()]] - code - src/world/EliseGenerator.js
 
@@ -22,14 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_EliseGenerator]]
+- 6 edges to [[_COMMUNITY_EliseGenerator]]
 - 2 edges to [[_COMMUNITY_EliseGenerator.js]]
 - 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
-- 1 edge to [[_COMMUNITY_EliseCity.js]]
+- 1 edge to [[_COMMUNITY_dot-cityColumn]]
 
 ## Top bridge nodes
 - [[dot-landmarkColumn()]] - degree 6, connects to 2 communities
 - [[dot-institutionTower()]] - degree 5, connects to 2 communities
 - [[dot-inscription()]] - degree 4, connects to 1 community
+- [[dot-courtroom()]] - degree 3, connects to 1 community
 - [[textPixel()]] - degree 3, connects to 1 community
-- [[textWidth()]] - degree 3, connects to 1 community

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/throwables.test.js"
 type: "code"
-community: "three"
-location: "L59"
+community: "Throwables"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Throwables
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_29]] - `calls` [INFERRED]
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [INFERRED]
+- [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Throwables

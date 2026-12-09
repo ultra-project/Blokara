@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "enchantTable.js"
-location: "L396"
+community: "audio.test.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/audiotestjs
 ---
 
 # .acquire()
 
 ## Connections
-- [[dot-buildRig()]] - `calls` [EXTRACTED]
-- [[dot-syncRigs()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
-- [[shelfPositions()]] - `calls` [EXTRACTED]
+- [[dot-free()]] - `calls` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [INFERRED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: "Player"
-location: "L52"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -25,9 +25,9 @@ tags:
 - [[dot-breakTarget()]] - `method` [EXTRACTED]
 - [[dot-collides()_1]] - `method` [EXTRACTED]
 - [[dot-collidesAt()]] - `method` [EXTRACTED]
-- [[dot-constructor()_17]] - `method` [EXTRACTED]
+- [[dot-constructor()_62]] - `method` [EXTRACTED]
 - [[dot-creative()]] - `method` [EXTRACTED]
-- [[dot-damage()_1]] - `method` [EXTRACTED]
+- [[dot-damage()_2]] - `method` [EXTRACTED]
 - [[dot-die()]] - `method` [EXTRACTED]
 - [[dot-dismount()]] - `method` [EXTRACTED]
 - [[dot-doubleChestHalves()]] - `method` [EXTRACTED]
@@ -57,16 +57,19 @@ tags:
 - [[dot-selectSlot()]] - `method` [EXTRACTED]
 - [[dot-selectedBlock()]] - `method` [EXTRACTED]
 - [[dot-selectedStack()]] - `method` [EXTRACTED]
-- [[dot-serialize()_8]] - `method` [EXTRACTED]
+- [[dot-serialize()_2]] - `method` [EXTRACTED]
 - [[dot-setMode()]] - `method` [EXTRACTED]
 - [[dot-spawnAt()]] - `method` [EXTRACTED]
 - [[dot-spawnDrop()]] - `method` [EXTRACTED]
+- [[dot-startGliding()]] - `method` [EXTRACTED]
 - [[dot-step()_1]] - `method` [EXTRACTED]
-- [[dot-sweep()_2]] - `method` [EXTRACTED]
-- [[dot-update()_7]] - `method` [EXTRACTED]
+- [[dot-stopGliding()]] - `method` [EXTRACTED]
+- [[dot-sweep()]] - `method` [EXTRACTED]
+- [[dot-update()_8]] - `method` [EXTRACTED]
 - [[dot-updateActions()]] - `method` [EXTRACTED]
 - [[dot-updateCamera()]] - `method` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `method` [EXTRACTED]
+- [[dot-updateGliding()]] - `method` [EXTRACTED]
 - [[dot-updatePole()]] - `method` [EXTRACTED]
 - [[dot-updateTarget()]] - `method` [EXTRACTED]
 - [[dot-updateVitals()]] - `method` [EXTRACTED]

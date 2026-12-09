@@ -30,6 +30,7 @@ tags:
 - [[curseSound()]] - `calls` [EXTRACTED]
 - [[demonGrowlSound()]] - `calls` [EXTRACTED]
 - [[demonRoarSound()]] - `calls` [EXTRACTED]
+- [[elytraSound()]] - `calls` [EXTRACTED]
 - [[emergeSound()]] - `calls` [EXTRACTED]
 - [[enchantSound()]] - `calls` [EXTRACTED]
 - [[featherSound()]] - `calls` [EXTRACTED]

@@ -1,30 +1,30 @@
 ---
 source_file: "tests/rampes.test.js"
 type: "code"
-community: "rampes.js"
+community: "categories.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rampesjs
+  - community/categoriesjs
 ---
 
 # rampes.test.js
 
 ## Connections
 - [[Player.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()]] - `contains` [EXTRACTED]
+- [[addEventListener()_4]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `dynamic_import` [EXTRACTED]
 - [[blocks-behaviors.js]] - `dynamic_import` [EXTRACTED]
 - [[blocks.js]] - `dynamic_import` [EXTRACTED]
 - [[categories.js]] - `dynamic_import` [EXTRACTED]
-- [[column()]] - `contains` [EXTRACTED]
+- [[column()_1]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `dynamic_import` [EXTRACTED]
 - [[events.js]] - `dynamic_import` [EXTRACTED]
 - [[gameplayindex.js]] - `dynamic_import` [EXTRACTED]
 - [[items.js]] - `dynamic_import` [EXTRACTED]
-- [[makePlayer()_1]] - `contains` [EXTRACTED]
-- [[makeWorld()_2]] - `contains` [EXTRACTED]
+- [[makePlayer()_3]] - `contains` [EXTRACTED]
+- [[makeWorld()_19]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `dynamic_import` [EXTRACTED]
 - [[rampes.js]] - `dynamic_import` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[setBlock()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rampesjs
+#graphify/code #graphify/EXTRACTED #community/categoriesjs

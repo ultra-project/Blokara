@@ -27,14 +27,14 @@ tags:
 - [[cardHtml()]] - `contains` [EXTRACTED]
 - [[dateFmt()]] - `contains` [EXTRACTED]
 - [[easeOut()_2]] - `contains` [EXTRACTED]
-- [[escapeHtml()_3]] - `contains` [EXTRACTED]
+- [[escapeHtml()_2]] - `contains` [EXTRACTED]
 - [[fmt()]] - `contains` [EXTRACTED]
 - [[icon()]] - `imports` [EXTRACTED]
 - [[iconURL()]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
-- [[pick()_1]] - `contains` [EXTRACTED]
-- [[rand()_1]] - `contains` [EXTRACTED]
+- [[pick()]] - `contains` [EXTRACTED]
+- [[rand()]] - `contains` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

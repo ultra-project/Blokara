@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Clouds"
-location: "L6"
+community: "Achievements"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Clouds
+  - community/Achievements
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-add()_1]] - `calls` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
+- [[blockKey()]] - `calls` [EXTRACTED]
+- [[isHostile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Clouds
+#graphify/code #graphify/EXTRACTED #community/Achievements

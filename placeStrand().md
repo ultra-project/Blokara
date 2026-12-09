@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[buildBow()]] - `contains` [EXTRACTED]
-- [[update()_1]] - `calls` [EXTRACTED]
+- [[update()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PlayerViewjs

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "World.js"
-location: "L48"
+community: "species.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/speciesjs
 ---
 
 # seeded()
 
 ## Connections
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/speciesjs

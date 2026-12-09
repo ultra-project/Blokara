@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "main.js"
+community: "items/icons.js"
 location: "L1883"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/items/iconsjs
 ---
 
 # prepareIcons()
@@ -15,4 +15,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

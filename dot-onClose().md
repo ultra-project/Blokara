@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "BookScreen"
-location: "L55"
+community: "FLAG"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/FLAG
 ---
 
 # .onClose()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[dot-light()]] - `calls` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/FLAG

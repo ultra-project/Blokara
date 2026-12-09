@@ -1,21 +1,21 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/ui/AchievementsView.js"
 type: "code"
-community: "audio.test.js"
-location: "L163"
+community: "AchievementToast"
+location: "L226"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/audiotestjs
+  - graphify/EXTRACTED
+  - community/AchievementToast
 ---
 
 # .play()
 
 ## Connections
-- [[dot-acquire()]] - `calls` [INFERRED]
-- [[dot-allow()]] - `calls` [INFERRED]
-- [[dot-bus()]] - `calls` [EXTRACTED]
-- [[AudioEngine]] - `method` [EXTRACTED]
-- [[initAudioAndParticles()]] - `calls` [INFERRED]
+- [[dot-assemble()]] - `calls` [EXTRACTED]
+- [[dot-dissolve()]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[dot-next()]] - `calls` [EXTRACTED]
+- [[AchievementToast]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/AchievementToast

@@ -20,6 +20,7 @@ tags:
 - [[chestSlamSound()]] - `calls` [EXTRACTED]
 - [[cloudBirthSound()]] - `calls` [EXTRACTED]
 - [[copperSound()]] - `calls` [EXTRACTED]
+- [[elytraSound()]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[forgeHitSound()]] - `calls` [EXTRACTED]
 - [[golemBuildSound()]] - `calls` [EXTRACTED]
