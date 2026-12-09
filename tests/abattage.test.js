@@ -75,11 +75,41 @@ test('casser le pied du tronc : tout l\'arbre est trouvé (bûches et feuillage)
   assert.ok(tree.leaves.length > 30);
 });
 
-test('casser une bûche au milieu du tronc ne fait rien tomber', () => {
+test('couper au milieu du tronc : le haut tombe, la souche reste', () => {
+  const w = fakeWorld();
+  oak(w, 0, 0, 7);
+  const p = fakePlayer(w, { creative: true });
+  const tree = chop(p, 0, GROUND + 3, 0);
+  assert.ok(tree, 'le haut de l\'arbre tombe');
+  assert.equal(tree.logs.length, 4);
+  assert.ok(tree.logs.every((b) => b.y > GROUND + 3));
+  for (let y = GROUND + 1; y <= GROUND + 2; y++) assert.equal(w.getBlock(0, y, 0), BLOCK.BUCHE_CHENE, 'souche intacte');
+  for (let y = GROUND + 3; y <= GROUND + 9; y++) assert.equal(w.getBlock(0, y, 0), BLOCK.AIR, 'plus rien ne flotte');
+});
+
+test('couper tout en haut (rien au-dessus) ne fait rien tomber', () => {
   const w = fakeWorld();
   oak(w, 0, 0, 5);
-  w.setBlock(0, GROUND + 3, 0, BLOCK.AIR);
-  assert.equal(findTree(w, 0, GROUND + 3, 0, BLOCK.BUCHE_CHENE), null);
+  w.setBlock(0, GROUND + 5, 0, BLOCK.AIR);
+  assert.equal(findTree(w, 0, GROUND + 5, 0, BLOCK.BUCHE_CHENE), null);
+});
+
+test('tronc 2 × 2 enfoncé de façon inégale dans le sol : un seul coup fait tomber l\'arbre', () => {
+  const w = fakeWorld();
+  const H = 10;
+  for (const [dx, dz] of [[0, 0], [1, 0], [0, 1], [1, 1]]) {
+    for (let y = GROUND + 1; y <= GROUND + H; y++) w.setBlock(dx, y, dz, BLOCK.BUCHE_ACAJOU);
+  }
+  // Racines : deux colonnes descendent dans le sol meuble.
+  w.setBlock(1, GROUND, 0, BLOCK.BUCHE_ACAJOU); w.setBlock(1, GROUND - 1, 0, BLOCK.BUCHE_ACAJOU);
+  w.setBlock(0, GROUND, 1, BLOCK.BUCHE_ACAJOU);
+  for (let dx = -3; dx <= 4; dx++) for (let dz = -3; dz <= 4; dz++) w.setBlock(dx, GROUND + H + 1, dz, BLOCK.FEUILLES_ACAJOU);
+  const p = fakePlayer(w);
+  const tree = chop(p, 0, GROUND + 1, 0);
+  assert.ok(tree);
+  assert.equal(tree.logs.length, 4 * H - 1, 'les quatre colonnes partent');
+  for (const [dx, dz] of [[0, 0], [1, 0], [0, 1], [1, 1]]) assert.equal(w.getBlock(dx, GROUND + 1, dz), BLOCK.AIR);
+  assert.equal(w.getBlock(1, GROUND, 0), BLOCK.BUCHE_ACAJOU, 'les racines sous terre restent');
 });
 
 test('un pilier de bûches sans feuilles (construction) ne tombe pas', () => {
