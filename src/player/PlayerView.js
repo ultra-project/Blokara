@@ -83,6 +83,7 @@ export class PlayerView {
     this.heldKey = undefined;
     this.bodyYaw = player.yaw;
     this.hurtShake = 0;
+    this.blastShake = 0; // secousse d'une explosion proche (0..1)
     this.thirdDist = THIRD_DISTANCE;
     this.lastYaw = player.yaw;
     this.lastPitch = player.pitch;
@@ -171,6 +172,14 @@ export class PlayerView {
     events.on('fishing:reel', () => this.startSwing(true));
     events.on('block:place', (e) => { if (e.by === 'player') this.startSwing(); });
     events.on('player:hurt', (e) => { if ((e.amount ?? 1) > 0) this.hurtShake = 1; });
+    // Explosion : la caméra tremble d'autant plus qu'on est près (jusqu'à 6 × la puissance).
+    events.on('explosion', (e) => {
+      const eye = this.player?.eye ?? this.player?.position;
+      if (!eye) return;
+      const reach = 6 * (e.power ?? 4);
+      const d = Math.hypot(e.x - eye.x, e.y - eye.y, e.z - eye.z);
+      if (d < reach) this.blastShake = Math.min(1.4, this.blastShake + (1 - d / reach) * 1.1);
+    });
     events.on('player:land', (e) => this.springs.fall.kick(-Math.min(3, 0.6 + (e.fall ?? 0) * 0.35)));
     events.on('player:jump', () => this.springs.fall.kick(0.9));
   }
@@ -298,6 +307,7 @@ export class PlayerView {
     this.equip = Math.max(0, this.equip - dt / EQUIP_TIME);
 
     this.hurtShake = Math.max(0, this.hurtShake - dt * 2.5);
+    this.blastShake = Math.max(0, this.blastShake - dt * 1.4);
 
     // Champ de vision : plus large en sprint et en vol.
     const zoom = p.mouse?.right && p.heldItem?.zoom ? p.heldItem.zoom : 1; // longue-vue
@@ -401,6 +411,7 @@ export class PlayerView {
       cam.rotateX(k[0] + sh * 0.012 * Math.sin(this.clock * 90) + rel * 0.012);
       cam.rotateY(k[1] + sh * 0.008 * Math.sin(this.clock * 70 + 1));
       cam.rotateZ(k[2]);
+      this.applyBlastShake(cam);
       return;
     }
     const dir = p.lookDir;
@@ -412,6 +423,17 @@ export class PlayerView {
     cam.position.copy(p.eye).addScaledVector(ray, this.thirdDist);
     cam.lookAt(p.eye);
     if (this.hurtShake > 0) cam.rotateZ(Math.sin(this.hurtShake * Math.PI) * 0.05);
+    this.applyBlastShake(cam);
+  }
+
+  /** Tremblement d'explosion : secousses rapides et irrégulières qui s'amortissent. */
+  applyBlastShake(cam) {
+    const k = this.blastShake * this.blastShake;
+    if (k <= 0.0001) return;
+    const t = this.clock;
+    cam.rotateX((Math.sin(t * 47) + Math.sin(t * 83 + 1.7) * 0.6) * 0.022 * k);
+    cam.rotateY((Math.sin(t * 59 + 0.6) + Math.sin(t * 97 + 2.4) * 0.5) * 0.016 * k);
+    cam.rotateZ(Math.sin(t * 38 + 3.1) * 0.03 * k);
   }
 
   /** Distance libre depuis `from` dans la direction `dir` (blocs pleins opaques), marge comprise. */
