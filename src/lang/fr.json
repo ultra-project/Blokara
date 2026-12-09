@@ -1719,5 +1719,13 @@
  "mob.veilleur": "Veilleur des abysses",
  "mob.grand_veilleur": "Grand veilleur",
  "mob.nautile": "Nautile",
- "mob.nautile_zombie": "Nautile zombie"
+ "mob.nautile_zombie": "Nautile zombie",
+ "item.tige_bourrasque": "Tige de bourrasque",
+ "item.charge_vent": "Charge de vent",
+ "item.coquille_clapet": "Coquille de clapet",
+ "mob.guetteur": "Guetteur des abîmes",
+ "mob.bourrasque": "Bourrasque",
+ "mob.souche_errante": "Souche errante",
+ "mob.mite_ombre": "Mite d'ombre",
+ "mob.clapet": "Clapet"
 }

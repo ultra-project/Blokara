@@ -163,3 +163,11 @@ test('embruns : particules au pied des chutes proches, dans la limite du budget'
   assert.ok(waterfallLevel(around.fall) > 0.2);
   assert.equal(waterfallLevel({ distance: 60, height: 20 }), 0);
 });
+
+test('eau : l\'ondulation ne dépend que de la position (pas de fente entre faces voisines)', async () => {
+  const { createWaterMaterial } = await import('../src/render/WaterMaterial.js');
+  const line = createWaterMaterial().vertexShader.split('\n').find((l) => /float h =/.test(l));
+  assert.ok(line, 'déplacement de la surface introuvable');
+  // Ni l'écume, ni la chute, ni l'orientation de la face : deux faces qui partagent un coin bougent ensemble.
+  for (const word of ['vFoam', 'vFall', 'normal', 'blockInfo']) assert.ok(!line.includes(word), `${word} dans « ${line.trim()} »`);
+});

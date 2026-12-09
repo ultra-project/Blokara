@@ -15,6 +15,7 @@ import { Experience } from '../gameplay/xp.js';
 import { bedRespawnSpot } from '../gameplay/sleep.js';
 import { useItem, DEATH_SAVERS } from '../gameplay/itemUse.js';
 import { updateDrawing } from '../gameplay/tir.js';
+import { fellTree } from '../gameplay/abattage.js';
 import { drinkPotion, DRINK_TIME, speedFactor, jumpFactor, strengthBonus } from '../gameplay/potions.js';
 import { miningMultiplier, bonusDamage, ignoresWear, armorEnchantReduction, fortuneDrops, enchantLevel } from '../gameplay/enchanting.js';
 import { SPECIES } from '../entity/species.js';
@@ -367,13 +368,15 @@ export class Player {
     this.sneaking = false;
   }
 
-  /** Descend du véhicule, posé juste au-dessus. */
+  /** Descend du véhicule : sur la berge ou à côté de la voie si possible, sinon juste au-dessus. */
   dismount() {
     const v = this.vehicle;
     if (!v) return;
     this.vehicle = null;
     if (v.rider === this) v.rider = null;
-    this.position.set(v.position.x, v.position.y + v.spec.height + 0.05, v.position.z);
+    const spot = v.exitSpot && this.world?.getBlock ? v.exitSpot((x, y, z) => this.world.getBlock(x, y, z)) : null;
+    if (spot) this.position.set(spot.x, spot.y, spot.z);
+    else this.position.set(v.position.x, v.position.y + v.spec.height + 0.05, v.position.z);
     this.velocity.set(0, 0, 0);
     this.fallDistance = 0;
     events.emit('vehicle:dismount', { type: v.type });
@@ -495,6 +498,8 @@ export class Player {
         this.velocity.y -= GRAVITY * dt;
         this.velocity.y *= Math.pow(AIR_DRAG_PER_TICK, dt * 20);
       }
+      // Lévitation (projectile du clapet) : on monte doucement, sans pouvoir redescendre.
+      if (this.vitals.hasEffect('levitation')) this.velocity.y += (1.8 - this.velocity.y) * Math.min(1, dt * 6);
     }
 
     const before = this.position.clone();
@@ -736,7 +741,11 @@ export class Player {
     // Blocs utilisables (sauf accroupi, pour pouvoir poser contre).
     if (tg && !this.sneaking) {
       if (useBlock({ world: this.world, player: this, x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id })) return;
-      if (tg.id === BLOCK.ETABLI) { this.onOpenScreen('etabli'); return; }
+      if (BLOCK_DEFS[tg.id].key === 'etabli') {
+        this.onOpenScreen('etabli');
+        events.emit('workbench:open', { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id, world: this.world });
+        return;
+      }
       // Tailleur de pierre, meule, enclume, table de forge (src/gameplay/stations.js).
       const station = stationOf(tg.id);
       if (station) { this.onOpenScreen(station, { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z }); return; }
@@ -861,6 +870,8 @@ export class Player {
     this.actionCooldown = CREATIVE_REPEAT;
     events.emit('block:break', { x: p.x, y: p.y, z: p.z, num: id, by: 'player', world: this.world });
     blockBroken({ world: this.world, player: this, x: p.x, y: p.y, z: p.z, num: id });
+    // Bûche d'un tronc cassée à la hache : tout ce qui est au-dessus tombe (gameplay/abattage.js, render/treeFall.js).
+    fellTree(this, p.x, p.y, p.z, id);
 
     // Malle de voyage : elle part avec tout son contenu, dans un seul objet.
     if (BLOCK_DEFS[id]?.keepsContents) {

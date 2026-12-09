@@ -34,8 +34,10 @@ import { SurvivalHud } from './ui/SurvivalHud.js';
 import { events } from './events.js';
 import { initAudioAndParticles } from './audio/index.js';
 import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.js';
+import { TreeFalls, bindTreeFalls } from './render/treeFall.js';
 import { ChestAnimations, bindChestAnimations } from './render/chestAnimations.js';
 import { PoleSlideFX } from './render/poleSlideFX.js';
+import { WorkbenchAnimations, bindWorkbenchAnimations } from './render/workbenchAnimations.js';
 import { BlockDecor } from './render/blockDecor.js';
 import { SignEditor } from './ui/SignEditor.js';
 import { NameTagEditor } from './ui/NameTagEditor.js';
@@ -65,9 +67,12 @@ import { NETHER_LOOT_TABLES } from './world/structures/nether/index.js';
 const BIOME_NAMES = { ...SURFACE_BIOME_NAMES, ...NETHER_BIOME_NAMES_FR, ...ELISE_BIOME_NAMES_FR };
 const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...NETHER_LOOT_TABLES, ...ELISE_LOOT_TABLES };
 import { mulberry32 } from './world/noise.js';
+import { Intro } from './ui/Intro.js';
 import { DIMENSIONS, getDimension } from './world/dimensions.js';
 import { BLOCK } from './world/blocks.js';
 import { findNearbyPortal, findPortalSite, buildPortal, portalTypeOf, PORTAL_TYPES } from './gameplay/portal.js';
+// Animation d'ouverture : le logo se remplit d'eau pendant que le monde se prépare derrière.
+const intro = new Intro({ logoTarget: () => document.querySelector('#overlay .logo-img') });
 const OLD_BIOME_NAMES = {
   ocean: 'Océan', plage: 'Plage', plaines: 'Plaines', foret: 'Forêt', desert: 'Désert',
   plaines_enneigees: 'Plaines enneigées', montagnes: 'Montagnes',
@@ -299,6 +304,9 @@ const fx = initAudioAndParticles({ events, scene, camera, player, cycle, world }
 const portalOpening = new PortalOpening({ scene, camera, view, player, world, particles: fx.particles, audio: fx.audio.engine }).install();
 const blockAnims = new BlockAnimations({ scene, world, cycle, particles: fx.particles, eye: () => player.eye ?? camera.position });
 bindBlockAnimations(events, blockAnims);
+// Arbres abattus à la hache : bascule, impact, éclatement en cubes (render/treeFall.js).
+const treeFalls = new TreeFalls({ scene, world, particles: fx.particles, cycle, events, eye: () => player.eye ?? camera.position });
+bindTreeFalls(events, treeFalls);
 // Tables d'enchantement : livre flottant, sceau de runes, transe quand on enchante (render/enchantTable.js).
 const enchantTables = new EnchantTables({
   scene, world: () => player.world ?? world, particles: fx.particles, cycle,
@@ -311,6 +319,8 @@ const chestAnims = new ChestAnimations({ scene, world, particles: fx.particles, 
 bindChestAnimations(events, chestAnims);
 // Rampes de fer : étincelles, acier chauffé, souffle et onde de choc à l'arrivée (render/poleSlideFX.js).
 const poleFX = new PoleSlideFX({ scene, events, player, world: () => player.world ?? world, firstPerson: () => view.firstPerson });
+const workbenchAnims = new WorkbenchAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
+bindWorkbenchAnimations(events, workbenchAnims);
 // Texte des pancartes, objets des cadres et des étagères, tableaux (render/blockDecor.js).
 const blockDecor = new BlockDecor({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities });
 const signEditor = new SignEditor();
@@ -379,7 +389,7 @@ const prep = new Preparation();
 screen.prep = prep;
 prep.add('shaders', ALL_TYPES.length + 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), ...chestAnims.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects()]);
   // Qualité automatique : les ombres peuvent être coupées ou rallumées en jeu ; les deux variantes
   // des shaders sont préparées.
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
@@ -814,10 +824,12 @@ function frame() {
   updateFog();
   fx.update(dt);
   blockAnims.update(dt);
+  treeFalls.update(dt);
   enchantTables.update(dt);
   updateGlint(elapsed);
   chestAnims.update(dt);
   poleFX.update(dt);
+  workbenchAnims.update(dt);
   throwables.update(dt);
   leashes.update();
   blockDecor.update(dt, player.position);
@@ -827,6 +839,7 @@ function frame() {
     const worldProgress = world.spawnProgress(player.position);
     const progress = worldProgress * 0.8 + prep.progress * 0.2;
     title.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
+    intro.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
     if (worldProgress >= 1 && prep.finished && !player.frozen) {
       readyTime = (performance.now() - startTime) / 1000;
       title.setReady(meta?.player ? 'Reprendre' : 'Jouer');
@@ -958,4 +971,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chestAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { intro, enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

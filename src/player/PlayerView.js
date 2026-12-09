@@ -33,8 +33,10 @@ const RELEASE_HOLD = 0.4;      // s : l'archer garde la pose après la décoche
 // Objets tenus sans poing visible (posture propre) ; point de prise le long de la diagonale de l'icône.
 const NOT_WIELDED = new Set(['arc', 'arbalete', 'bouclier']);
 const GRIP_AT = { lance: 0.22, canne: 0.36 };
+// 3e personne : inclinaison de l'outil vers l'avant depuis l'axe du bras (bras ballant : presque vertical).
+const HOLD_TILT = 0.5;
 // Orientation du poing au repos (la lance pointe vers la cible, les autres lames vers le haut).
-const GRIP_ROT = { lance: [-1.3, -0.3, 0.55], default: [-0.78, -0.55, 0.3] };
+const GRIP_ROT = { lance: [-1.3, -0.3, 0.55], default: [-0.22, -0.5, 0.12] };
 const BOW_ZOOM = 0.86;         // champ de vision à pleine tension de l'arc
 const smooth = (t) => t * t * (3 - 2 * t);
 /** Geste « prendre un objet » : la main plonge vite (0 → 1), puis ressort plus lentement. `t` va de 1 à 0. */
@@ -52,7 +54,7 @@ const FLY_FOV = 1.05;
 const ease = (a, b, k) => a + (b - a) * k;
 const _v1 = new THREE.Vector3(), _v2 = new THREE.Vector3(), _v3 = new THREE.Vector3(), _v4 = new THREE.Vector3();
 const _a = new THREE.Vector3(), _b = new THREE.Vector3(), _c = new THREE.Vector3();
-const _m = new THREE.Matrix4(), _q = new THREE.Quaternion();
+const _m = new THREE.Matrix4(), _q = new THREE.Quaternion(), _q2 = new THREE.Quaternion();
 
 /** Pose d'un objet tenu dans la main du modèle (repère du bras : −Y le long du bras, +Z devant). */
 export function placeInHand(held) {
@@ -61,11 +63,23 @@ export function placeInHand(held) {
     g.scale.setScalar(0.3);
     g.position.set(0, -0.05, 0.14);
     g.rotation.set(0, Math.PI / 4, 0);
+  } else if (held.tool && !NOT_WIELDED.has(held.toolType)) {
+    // Outils et armes : le manche serré dans le poing, la tête (ou la lame) dressée vers le haut et un
+    // peu vers l'avant, à plat de profil. L'icône a son manche en bas à gauche : tournée d'un huitième
+    // de tour, la lame suit +Y ; on la décale pour que le point de prise tombe au centre du poing.
+    const sc = 0.7;
+    g.scale.setScalar(sc);
+    _q.setFromRotationMatrix(_m.makeBasis(
+      _a.set(0, Math.sin(HOLD_TILT), -Math.cos(HOLD_TILT)), // +X de l'icône tournée
+      _b.set(0, Math.cos(HOLD_TILT), Math.sin(HOLD_TILT)),  // sens de la lame
+      _c.set(1, 0, 0),                                       // face de l'icône : de profil
+    ));
+    g.quaternion.copy(_q).multiply(_q2.setFromAxisAngle(_c.set(0, 0, 1), Math.PI / 4));
+    g.position.set(0, 0, 0).addScaledVector(_b, (GRIP_AT[held.toolType] ?? 0.42) * sc);
   } else {
     g.scale.setScalar(0.7);
     g.position.set(0, 0.02, 0.24);
-    // Outils : le manche dans le poing, la pointe vers l'avant ; le reste tenu à plat.
-    g.rotation.set(held.tool ? -Math.PI / 2 - 0.3 : -Math.PI / 2, Math.PI / 2, held.tool ? Math.PI / 4 : 0);
+    g.rotation.set(-Math.PI / 2, Math.PI / 2, 0);
   }
 }
 
@@ -203,6 +217,14 @@ export class PlayerView {
       const reach = 6 * (e.power ?? 4);
       const d = Math.hypot(e.x - eye.x, e.y - eye.y, e.z - eye.z);
       if (d < reach) this.blastShake = Math.min(1.4, this.blastShake + (1 - d / reach) * 1.1);
+    });
+    // Arbre abattu qui s'écrase : le sol tremble un peu (render/treeFall.js).
+    events.on('tree:crash', (e) => {
+      const eye = this.player?.eye ?? this.player?.position;
+      if (!eye) return;
+      const reach = 10 + 8 * (e.size ?? 1);
+      const d = Math.hypot(e.x - eye.x, e.y - eye.y, e.z - eye.z);
+      if (d < reach) this.blastShake = Math.min(0.9, this.blastShake + (1 - d / reach) * 0.55 * Math.min(1.5, e.size ?? 1));
     });
     events.on('player:land', (e) => this.springs.fall.kick(-Math.min(3, 0.6 + (e.fall ?? 0) * 0.35)));
     events.on('player:jump', () => this.springs.fall.kick(0.9));
@@ -532,6 +554,8 @@ export class PlayerView {
     if (!g.visible) { this.bodyYaw = p.yaw; return; }
     // Le corps suit le regard avec retard (et tout de suite quand on marche).
     if (p.vehicle?.saddled) this.bodyYaw = p.vehicle.yaw + Math.PI; // en selle : face à l'encolure
+    // Dans une barque, face à l'étrave ; dans un wagonnet, le corps suit le regard (on s'y tourne).
+    else if (p.vehicle?.type === 'bateau') this.bodyYaw = (p.vehicle.shown?.yaw ?? p.vehicle.yaw) + Math.PI;
     // En fouillant, le corps se tourne vers le coffre (la tête suit toujours le regard).
     if (this.rummage > 0.01 && this.chestAt) {
       const want = Math.atan2(-(this.chestAt.x - p.position.x), -(this.chestAt.z - p.position.z));
@@ -545,10 +569,13 @@ export class PlayerView {
     }
     let diff = Math.atan2(Math.sin(p.yaw - this.bodyYaw), Math.cos(p.yaw - this.bodyYaw));
     const limit = 0.9;
-    if (Math.abs(diff) > limit && this.rummage < 0.5) { this.bodyYaw += diff - Math.sign(diff) * limit; diff = Math.sign(diff) * limit; }
-    const turn = Math.min(1, dt * (this.walkAmount > 0.1 ? 10 : 2));
+    const boat = p.vehicle?.type === 'bateau';
+    if (boat) diff = Math.max(-1.3, Math.min(1.3, diff)); // assis dans la barque : seule la tête tourne
+    else if (Math.abs(diff) > limit && this.rummage < 0.5) { this.bodyYaw += diff - Math.sign(diff) * limit; diff = Math.sign(diff) * limit; }
+    const turn = boat ? 0 : Math.min(1, dt * (this.walkAmount > 0.1 ? 10 : 2));
     this.bodyYaw += diff * turn;
     diff = Math.atan2(Math.sin(p.yaw - this.bodyYaw), Math.cos(p.yaw - this.bodyYaw));
+    if (boat) diff = Math.max(-1.3, Math.min(1.3, diff));
     g.position.copy(p.position);
     if (p.sneaking) g.position.y -= 0.12;
     g.position.y -= 0.1 * smooth(this.rummage); // genoux un peu fléchis au-dessus du coffre
@@ -565,6 +592,9 @@ export class PlayerView {
       bowRelease: releaseFollow(this.releaseT) * this.releasePower,
       load: this.pose.load * (1 + Math.sin(time * 30) * 0.04), block: this.pose.block,
       ride: p.vehicle?.saddled ? 1 : 0,
+      seat: p.vehicle && !p.vehicle.saddled ? 1 : 0,
+      row: p.vehicle?.type === 'bateau' ? Math.min(1, Math.max(Math.abs(p.vehicle.oars.pl), Math.abs(p.vehicle.oars.pr)) * 1.5) : 0,
+      rowPhase: p.vehicle?.type === 'bateau' ? (p.vehicle.oars.l + p.vehicle.oars.r) / 2 : 0,
       rummage: smooth(this.rummage), grab: rummageGrab(this.grab), grabSide: this.grabSide,
       pole: smooth(this.poleAmt), poleSpeed: this.poleSpeed,
     });

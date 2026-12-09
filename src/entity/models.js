@@ -2978,43 +2978,201 @@ export const BOAT_WOODS = {
   paletuvier: 0x8a3a30, chene_pale: 0xe6dcd4, peuplier: 0xe0cc96,
 };
 
+/**
+ * Barque à rames, bordée à clin : trois virures de planches qui se chevauchent et s'évasent vers le haut,
+ * étrave inclinée montée en gradins, tableau arrière plat et gouvernail, quille, couples cloués de cuivre,
+ * plancher à lattes, trois bancs, plat-bord, dames de nage en fer et deux avirons à pelle. Les œuvres vives
+ * (sous la flottaison) sont goudronnées. Longueur 2,8 blocs, largeur 1,3.
+ */
+const BOAT_RIBS = [-0.62, -0.2, 0.22, 0.64];
 function bateau(key = 'chene') {
-  const wood = rgb(BOAT_WOODS[key] ?? BOAT_WOODS.chene), dark = mul(wood, 0.72), seam = mul(wood, 0.55);
-  const plank = (p) => (Math.abs(Math.round(p.my * 10) - p.my * 10) < 0.12 ? seam : vnoise(p.mx * 3, p.my * 12, p.mz * 3, 1201) > 0.7 ? dark : wood);
-  const oar = rgb(0x6a4a2a);
-  return {
-    kind: 'vehicle', density: 12,
-    parts: [
-      { name: 'hull', size: [1.2, 0.12, 1.8], pivot: [0, 0.06, 0], paint: plank },
-      { name: 'sideL', geo: 'side', size: [0.1, 0.42, 1.8], pivot: [0.55, 0.33, 0], paint: plank },
-      { name: 'sideR', geo: 'side', size: [0.1, 0.42, 1.8], pivot: [-0.55, 0.33, 0] },
-      { name: 'bow', size: [1.0, 0.42, 0.1], pivot: [0, 0.33, 0.85], paint: plank },
-      { name: 'stern', size: [1.0, 0.42, 0.1], pivot: [0, 0.33, -0.85], paint: plank },
-      { name: 'prow', size: [0.5, 0.3, 0.3], pivot: [0, 0.38, 0.98], paint: (p) => mul(plank(p), 0.9) },
-      { name: 'seat', size: [1.0, 0.06, 0.3], pivot: [0, 0.3, -0.15], paint: () => dark },
-      { name: 'oarL', geo: 'oar', size: [0.06, 0.06, 1.1], pivot: [0.62, 0.5, -0.1], center: [0, 0, 0], rot: [0.25, 0.5, 0], paint: (p) => (p.z < -0.35 ? dark : oar) },
-      { name: 'oarR', geo: 'oar', size: [0.06, 0.06, 1.1], pivot: [-0.62, 0.5, -0.1], center: [0, 0, 0], rot: [0.25, -0.5, 0] },
-    ],
+  const base = rgb(BOAT_WOODS[key] ?? BOAT_WOODS.chene);
+  const light = mul(base, 1.14), dark = mul(base, 0.76), seam = mul(base, 0.46), inner = mul(base, 0.84);
+  const tar = rgb(0x2c2219), tarHi = rgb(0x463628), copper = rgb(0xc08048), copperDk = rgb(0x7a4a2a);
+  const iron = rgb(0x4a4b52), ironHi = rgb(0x8a8c96);
+  // Bois : veinage étiré dans le sens de la planche, nœuds, chaque planche un peu différente.
+  const grainZ = (p, row) => {
+    const g = vnoise(p.mx * 5 + row * 3.1, p.my * 34 + row * 7, p.mz * 1.3, 1201);
+    let c = g > 0.7 ? dark : g < 0.24 ? light : base;
+    if (vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1207) > 0.9) c = seam; // nœud
+    return mul(c, 0.9 + 0.18 * hash(row, 5, 9, 1203));
   };
+  // Bordé : planches de 7 cm, joints calfatés, abouts décalés, clous de cuivre sur les couples ; goudron
+  // sous la flottaison (y < 0,16).
+  const strake = (p) => {
+    const row = Math.floor(p.my / 0.075), f = p.my / 0.075 - row;
+    if (p.my < 0.16 && p.face !== 'py') return f < 0.14 ? tar : mul(vnoise(p.mx * 6, p.my * 20, p.mz * 3, 1211) > 0.6 ? tarHi : tar, 1);
+    if (f < 0.14) return seam;
+    const off = hash(row, 3, 7, 1205) * 1.3;
+    const zz = (((p.mz + off) % 1.3) + 1.3) % 1.3;
+    if (zz < 0.022) return seam; // about de planche
+    if (f > 0.35 && f < 0.7 && BOAT_RIBS.some((rz) => Math.abs(p.mz - rz) < 0.022)) return p.face === 'px' || p.face === 'nx' ? copper : copperDk;
+    let c = grainZ(p, row);
+    // Virure de tonture (la plus haute) et liston : bois huilé plus sombre, qui dessine la ligne de la coque.
+    if (p.my > 0.43) c = mul(c, 0.78);
+    // Faces intérieures un peu plus sombres (ombre de la coque).
+    return (p.face === 'px' || p.face === 'nx') && Math.sign(p.mx) !== (p.face === 'px' ? 1 : -1) ? mul(c, 0.82) : c;
+  };
+  // Pièces transversales (étrave, tableau) : planches horizontales le long de x.
+  const crossPlank = (p) => {
+    if (p.my < 0.16) return tar;
+    const row = Math.floor(p.my / 0.075), f = p.my / 0.075 - row;
+    if (f < 0.14) return seam;
+    const g = vnoise(p.mx * 1.3, p.my * 34 + row * 7, p.mz * 5, 1213);
+    return mul(g > 0.7 ? dark : g < 0.24 ? light : base, 0.9 + 0.18 * hash(row, 11, 3, 1215));
+  };
+  const solid = (c) => (p) => mul(vnoise(p.mx * 4, p.my * 18, p.mz * 4, 1217) > 0.68 ? dark : c, 1);
+  const slats = (p) => (Math.abs(((p.mx + 0.3) % 0.1 + 0.1) % 0.1 - 0.05) > 0.042 ? seam : mul(inner, 0.9 + 0.2 * vnoise(p.mx * 3, 0, p.mz * 12, 1219)));
+  const thwart = (p) => {
+    if (p.face === 'py') return Math.abs(p.mz % 0.15) < 0.01 ? seam : mul(light, 0.92 + 0.12 * vnoise(p.mx * 14, 0, p.mz * 2, 1221));
+    return dark;
+  };
+  const gunwale = (p) => (p.face === 'py' ? mul(light, 0.95 + 0.1 * vnoise(0, 0, p.mz * 16, 1223)) : mul(dark, 0.75));
+  const ironPaint = (p) => (p.face === 'py' || p.y > 0.03 ? ironHi : iron);
+  const loom = (p) => {
+    const lx = Math.abs(p.mx) - 0.62; // distance à la dame de nage
+    if (lx < -0.18) return mul(rgb(0x5a3a22), 0.85 + 0.15 * vnoise(p.mx * 30, 0, 0, 1225)); // poignée polie par les mains
+    if (Math.abs(lx) < 0.05) return rgb(0x3a2a1a); // garniture de cuir
+    return mul(rgb(0xb89060), 0.9 + 0.12 * vnoise(p.mx * 6, p.my * 40, p.mz * 40, 1227));
+  };
+  const blade = (p) => (Math.abs(p.x) > 0.18 || Math.abs(p.y) > 0.07 ? rgb(0x7a5432) : mul(rgb(0xc8a070), 0.9 + 0.12 * vnoise(p.mx * 6, p.my * 22, 0, 1229)));
+  const rudder = (p) => (p.my < 0.16 ? tar : Math.abs(p.my - 0.4) < 0.02 ? iron : solid(dark)(p));
+  const parts = [
+    // Quille et fond.
+    { name: 'keel', size: [0.14, 0.08, 2.4], pivot: [0, 0.04, 0.02], paint: () => tar },
+    { name: 'bottom', size: [0.74, 0.1, 2.0], pivot: [0, 0.11, -0.02], paint: strake },
+    // Bordé à clin : chaque virure déborde à l'extérieur de celle du dessous.
+    { name: 'strake1L', size: [0.1, 0.16, 2.0], pivot: [0.41, 0.22, -0.02], paint: strake },
+    { name: 'strake1R', size: [0.1, 0.16, 2.0], pivot: [-0.41, 0.22, -0.02], paint: strake },
+    { name: 'strake2L', size: [0.1, 0.16, 2.12], pivot: [0.5, 0.36, 0.0], paint: strake },
+    { name: 'strake2R', size: [0.1, 0.16, 2.12], pivot: [-0.5, 0.36, 0.0], paint: strake },
+    { name: 'strake3L', size: [0.1, 0.15, 2.2], pivot: [0.59, 0.5, 0.02], paint: strake },
+    { name: 'strake3R', size: [0.1, 0.15, 2.2], pivot: [-0.59, 0.5, 0.02], paint: strake },
+    { name: 'gunwaleL', geo: 'gunwale', size: [0.16, 0.05, 2.2], pivot: [0.6, 0.6, 0.02], paint: gunwale },
+    { name: 'gunwaleR', geo: 'gunwale', size: [0.16, 0.05, 2.2], pivot: [-0.6, 0.6, 0.02] },
+    // Étrave en gradins (elle s'avance en montant) et étrave.
+    { name: 'bow1a', size: [0.72, 0.16, 0.14], pivot: [0, 0.22, 1.05], paint: crossPlank },
+    { name: 'bow1b', size: [0.4, 0.16, 0.12], pivot: [0, 0.22, 1.18], paint: crossPlank },
+    { name: 'bow2a', size: [0.9, 0.16, 0.14], pivot: [0, 0.36, 1.13], paint: crossPlank },
+    { name: 'bow2b', size: [0.5, 0.16, 0.12], pivot: [0, 0.36, 1.26], paint: crossPlank },
+    { name: 'bow3a', size: [1.08, 0.15, 0.14], pivot: [0, 0.5, 1.19], paint: crossPlank },
+    { name: 'bow3b', size: [0.64, 0.15, 0.12], pivot: [0, 0.5, 1.32], paint: crossPlank },
+    { name: 'bow3c', size: [0.26, 0.15, 0.1], pivot: [0, 0.5, 1.42], paint: crossPlank },
+    { name: 'bowDeck', size: [0.9, 0.04, 0.36], pivot: [0, 0.6, 1.22], paint: thwart },
+    { name: 'stem', size: [0.13, 0.72, 0.12], pivot: [0, 0.03, 1.24], center: [0, 0.34, 0], rot: [0.32, 0, 0], paint: (p) => (p.my < 0.16 ? tar : solid(dark)(p)) },
+    // Tableau arrière, gouvernail et sa barre.
+    { name: 'transom1', size: [0.74, 0.16, 0.1], pivot: [0, 0.22, -1.06], paint: crossPlank },
+    { name: 'transom2', size: [0.92, 0.16, 0.1], pivot: [0, 0.36, -1.1], paint: crossPlank },
+    { name: 'transom3', size: [1.1, 0.15, 0.1], pivot: [0, 0.5, -1.13], paint: crossPlank },
+    { name: 'rudder', size: [0.05, 0.56, 0.26], pivot: [0, 0.3, -1.3], paint: rudder },
+    { name: 'tiller', size: [0.05, 0.05, 0.4], pivot: [0, 0.6, -1.12], center: [0, 0, 0.16], rot: [-0.15, 0, 0], paint: (p) => mul(rgb(0x5a3a22), 0.9 + 0.2 * vnoise(0, 0, p.mz * 20, 1231)) },
+    // Intérieur : couples, plancher à lattes, bancs.
+    ...BOAT_RIBS.flatMap((z, i) => [
+      { name: `ribL${i}`, geo: 'rib', size: [0.05, 0.42, 0.06], pivot: [0.43, 0.37, z], paint: solid(inner) },
+      { name: `ribR${i}`, geo: 'rib', size: [0.05, 0.42, 0.06], pivot: [-0.43, 0.37, z] },
+    ]),
+    { name: 'floor', size: [0.6, 0.03, 1.7], pivot: [0, 0.175, 0], paint: slats },
+    { name: 'thwart', size: [1.02, 0.06, 0.3], pivot: [0, 0.42, -0.08], paint: thwart },
+    { name: 'sternSeat', size: [0.96, 0.06, 0.34], pivot: [0, 0.42, -0.84], paint: thwart },
+    { name: 'bowSeat', size: [0.86, 0.06, 0.2], pivot: [0, 0.44, 0.86], paint: thwart },
+    // Dames de nage et avirons (la rame tourne autour de sa dame : voir Vehicle.render).
+    { name: 'lockL', geo: 'lock', size: [0.06, 0.12, 0.06], pivot: [0.62, 0.68, 0.06], paint: ironPaint },
+    { name: 'lockR', geo: 'lock', size: [0.06, 0.12, 0.06], pivot: [-0.62, 0.68, 0.06] },
+    { name: 'oarL', geo: 'loomL', size: [1.75, 0.055, 0.055], pivot: [0.62, 0.68, 0.06], center: [0.45, 0, 0], rot: [0, 0.42, -0.36], paint: loom },
+    { name: 'oarR', geo: 'loomR', size: [1.75, 0.055, 0.055], pivot: [-0.62, 0.68, 0.06], center: [-0.45, 0, 0], rot: [0, -0.42, 0.36], paint: loom },
+    { name: 'bladeL', parent: 'oarL', geo: 'blade', size: [0.46, 0.18, 0.035], pivot: [1.3, 0, 0], center: [0.22, 0, 0], paint: blade },
+    { name: 'bladeR', parent: 'oarR', geo: 'blade', size: [0.46, 0.18, 0.035], pivot: [-1.3, 0, 0], center: [-0.22, 0, 0] },
+  ];
+  return { kind: 'vehicle', density: 16, atlas: 256, parts };
 }
 
+/**
+ * Wagonnet de mine : caisse de planches de chêne évasée vers le haut, cerclée de feuillards rivetés,
+ * cornières et rebord en fer, châssis sur deux essieux, quatre roues à rayons et boudin (elles tournent),
+ * tampons et maillons d'attelage, lanterne de mineur accrochée à l'avant.
+ */
 function wagonnet() {
-  const metal = rgb(0x8e9098), dark = rgb(0x5a5c62), rust = rgb(0x8a5a3a), wheel = rgb(0x2a2a2e);
-  const plate = (p) => (Math.abs(p.my * 10 - Math.round(p.my * 10)) < 0.1 ? dark : vnoise(p.mx * 6, p.my * 6, p.mz * 6, 1211) > 0.78 ? rust : metal);
-  return {
-    kind: 'vehicle', density: 16,
-    parts: [
-      { name: 'floor', size: [0.9, 0.08, 1.1], pivot: [0, 0.18, 0], paint: () => dark },
-      { name: 'sideL', geo: 'side', size: [0.06, 0.5, 1.1], pivot: [0.42, 0.45, 0], paint: plate },
-      { name: 'sideR', geo: 'side', size: [0.06, 0.5, 1.1], pivot: [-0.42, 0.45, 0] },
-      { name: 'front', geo: 'end', size: [0.78, 0.5, 0.06], pivot: [0, 0.45, 0.52], paint: plate },
-      { name: 'back', geo: 'end', size: [0.78, 0.5, 0.06], pivot: [0, 0.45, -0.52] },
-      { name: 'wheelFL', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [0.43, 0.1, 0.35], paint: () => wheel },
-      { name: 'wheelFR', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [-0.43, 0.1, 0.35] },
-      { name: 'wheelBL', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [0.43, 0.1, -0.35] },
-      { name: 'wheelBR', geo: 'wheel', size: [0.08, 0.2, 0.2], pivot: [-0.43, 0.1, -0.35] },
-    ],
+  const oak = rgb(0x8a6a42), oakDk = rgb(0x5e4428), oakLt = rgb(0xa8845a), seam = rgb(0x3a2816);
+  const iron = rgb(0x4e5158), ironDk = rgb(0x2e3036), ironHi = rgb(0x9a9ea8), rust = rgb(0x7a4a2a), rustLt = rgb(0x9a6034);
+  const rusty = (p, c) => {
+    const r = vnoise(p.mx * 9, p.my * 9, p.mz * 9, 1241);
+    return r > 0.8 ? rustLt : r > 0.7 ? rust : c;
   };
+  // Planches horizontales (8 cm), joints sombres, veinage ; feuillards de fer rivetés à deux hauteurs.
+  const BANDS = [0.47, 0.8];
+  const wall = (p) => {
+    const band = BANDS.find((y) => Math.abs(p.my - y) < 0.032);
+    if (band !== undefined) {
+      const along = p.face === 'px' || p.face === 'nx' ? p.mz : p.mx;
+      const rivet = Math.abs(p.my - band) < 0.014 && Math.abs(((along + 1) % 0.16) - 0.08) < 0.016;
+      return rivet ? ironHi : rusty(p, Math.abs(p.my - band) > 0.024 ? ironDk : iron);
+    }
+    const row = Math.floor(p.my / 0.08), f = p.my / 0.08 - row;
+    if (f < 0.12) return seam;
+    const along = p.face === 'px' || p.face === 'nx' ? p.mz : p.mx;
+    const g = vnoise(along * 1.5 + row * 3, p.my * 30, row * 2.3, 1243);
+    let c = g > 0.7 ? oakDk : g < 0.24 ? oakLt : oak;
+    if (vnoise(along * 10, p.my * 10, row, 1245) > 0.9) c = seam; // nœud
+    c = mul(c, 0.88 + 0.2 * hash(row, Math.floor((along + 2) / 0.7), 1, 1247));
+    // Intérieur noirci par le minerai et la poussière.
+    const inside = (p.face === 'px' && p.mx < 0) || (p.face === 'nx' && p.mx > 0) || (p.face === 'pz' && p.mz < 0) || (p.face === 'nz' && p.mz > 0);
+    return inside ? mul(c, 0.62) : c;
+  };
+  const floor = (p) => (Math.abs(((p.mx + 1) % 0.14) - 0.07) > 0.062 ? seam : mul(oakDk, 0.75 + 0.2 * vnoise(p.mx * 4, 0, p.mz * 20, 1249)));
+  const ironPaint = (p) => rusty(p, p.face === 'py' ? ironHi : p.face === 'ny' ? ironDk : iron);
+  const rim = (p) => (p.face === 'py' ? (Math.abs(((p.mz + p.mx + 2) % 0.2) - 0.1) < 0.012 ? ironHi : mix(iron, ironHi, 0.4)) : rusty(p, iron));
+  // Roue : bandage d'acier luisant, boudin, rayons, moyeu ; entre les rayons, l'ombre du châssis.
+  const wheel = (p) => {
+    if (p.face !== 'px' && p.face !== 'nx') return mix(ironHi, iron, 0.3 + 0.4 * vnoise(p.my * 30, p.mz * 30, 0, 1251));
+    const r = Math.hypot(p.y, p.z), a = Math.atan2(p.y, p.z);
+    if (r > 0.15) return ironHi;           // bandage
+    if (r > 0.125) return iron;            // jante
+    if (r < 0.035) return r < 0.018 ? ironHi : iron; // moyeu et écrou
+    const spoke = Math.abs(((a / (Math.PI / 3)) % 1 + 1) % 1 - 0.5) > 0.36;
+    return spoke ? rusty(p, mix(iron, ironHi, 0.25)) : ironDk;
+  };
+  const beam = (p) => rusty(p, p.face === 'py' ? mix(oak, oakDk, 0.4) : oakDk);
+  const lantern = (p) => {
+    if (Math.abs(p.y) > 0.055) return ironDk;           // chapeau et socle
+    if (Math.abs(p.x) > 0.04 && Math.abs(p.z) > 0.04) return iron; // montants
+    return [255, 196, 96, 1];                           // flamme derrière le verre
+  };
+  const parts = [
+    // Châssis, essieux, roues.
+    { name: 'beamL', geo: 'beam', size: [0.1, 0.1, 1.26], pivot: [0.3, 0.3, 0], paint: beam },
+    { name: 'beamR', geo: 'beam', size: [0.1, 0.1, 1.26], pivot: [-0.3, 0.3, 0] },
+    { name: 'axleF', geo: 'axle', size: [0.74, 0.05, 0.05], pivot: [0, 0.17, 0.37], paint: ironPaint },
+    { name: 'axleB', geo: 'axle', size: [0.74, 0.05, 0.05], pivot: [0, 0.17, -0.37] },
+    ...[['FL', 0.33, 0.37], ['FR', -0.33, 0.37], ['BL', 0.33, -0.37], ['BR', -0.33, -0.37]].flatMap(([k, x, z]) => [
+      { name: `wheel${k}`, geo: 'wheel', size: [0.07, 0.34, 0.34], pivot: [x, 0.17, z], paint: wheel },
+      { name: `wheel${k}2`, parent: `wheel${k}`, geo: 'wheel2', size: [0.07, 0.34, 0.34], pivot: [0, 0, 0], rot: [Math.PI / 4, 0, 0], paint: wheel },
+    ]),
+    // Caisse évasée : parois basses, puis parois hautes un peu plus larges.
+    { name: 'floor', size: [0.84, 0.06, 1.12], pivot: [0, 0.38, 0], paint: floor },
+    { name: 'sideL', geo: 'sideLow', size: [0.06, 0.3, 1.12], pivot: [0.42, 0.56, 0], paint: wall },
+    { name: 'sideR', geo: 'sideLowR', size: [0.06, 0.3, 1.12], pivot: [-0.42, 0.56, 0], paint: wall },
+    { name: 'front', geo: 'endLow', size: [0.78, 0.3, 0.06], pivot: [0, 0.56, 0.53], paint: wall },
+    { name: 'back', geo: 'endLowB', size: [0.78, 0.3, 0.06], pivot: [0, 0.56, -0.53], paint: wall },
+    { name: 'sideL2', geo: 'sideHigh', size: [0.06, 0.26, 1.26], pivot: [0.48, 0.84, 0], paint: wall },
+    { name: 'sideR2', geo: 'sideHighR', size: [0.06, 0.26, 1.26], pivot: [-0.48, 0.84, 0], paint: wall },
+    { name: 'front2', geo: 'endHigh', size: [0.9, 0.26, 0.06], pivot: [0, 0.84, 0.6], paint: wall },
+    { name: 'back2', geo: 'endHighB', size: [0.9, 0.26, 0.06], pivot: [0, 0.84, -0.6], paint: wall },
+    // Rebord et cornières de fer.
+    { name: 'rimL', geo: 'rimS', size: [0.1, 0.05, 1.32], pivot: [0.48, 0.99, 0], paint: rim },
+    { name: 'rimR', geo: 'rimS', size: [0.1, 0.05, 1.32], pivot: [-0.48, 0.99, 0] },
+    { name: 'rimF', geo: 'rimE', size: [1.06, 0.05, 0.1], pivot: [0, 0.99, 0.6], paint: rim },
+    { name: 'rimB', geo: 'rimE', size: [1.06, 0.05, 0.1], pivot: [0, 0.99, -0.6] },
+    ...[[1, 1], [1, -1], [-1, 1], [-1, -1]].map(([sx, sz], i) => (
+      { name: `corner${i}`, geo: 'corner', size: [0.07, 0.6, 0.07], pivot: [sx * 0.49, 0.69, sz * 0.61], paint: ironPaint })),
+    // Tampons, attelage, lanterne.
+    { name: 'bufferF', geo: 'buffer', size: [0.72, 0.1, 0.08], pivot: [0, 0.3, 0.67], paint: beam },
+    { name: 'bufferB', geo: 'buffer', size: [0.72, 0.1, 0.08], pivot: [0, 0.3, -0.67] },
+    { name: 'linkF', geo: 'link', size: [0.06, 0.05, 0.14], pivot: [0, 0.3, 0.76], paint: ironPaint },
+    { name: 'linkB', geo: 'link', size: [0.06, 0.05, 0.14], pivot: [0, 0.3, -0.76] },
+    { name: 'hook', size: [0.03, 0.12, 0.03], pivot: [0.3, 1.04, 0.66], paint: () => ironDk },
+    { name: 'lantern', size: [0.12, 0.16, 0.12], pivot: [0.3, 0.92, 0.7], paint: lantern },
+  ];
+  return { kind: 'vehicle', density: 16, atlas: 256, parts };
 }
 
 /**
@@ -3925,6 +4083,176 @@ function tourmentin() {
   };
 }
 
+// ─── Lot 6d : créatures des profondeurs ──────────────────────────────────────────────────────────
+
+/**
+ * Guetteur des abîmes : colosse aveugle à la peau bleu-noir craquelée, sans yeux ; deux longues
+ * antennes-oreilles sur le crâne, une cage thoracique entrouverte où battent des âmes cyan luisantes.
+ */
+function guetteur() {
+  const skin = rgb(0x12303a), skinDark = rgb(0x0a1c24), skinPale = rgb(0x1e4a54), crack = rgb(0x2a6a70);
+  const soul = [90, 240, 228, 1], soulDim = [40, 160, 160, 1], bone = rgb(0xb8c4b4), boneDark = rgb(0x7a887c);
+  const hide = (p) => {
+    const n = vnoise(p.mx * 5, p.my * 5, p.mz * 5, 1601), c = vnoise(p.mx * 16, p.my * 16, p.mz * 16, 1603);
+    if (c > 0.74 && c < 0.79) return crack;                                                          // craquelures
+    if (n > 0.68) return skinDark;
+    if (n < 0.25) return skinPale;
+    return hash(Math.round(p.mx * 24), Math.round(p.my * 24), Math.round(p.mz * 24), 1605) > 0.9 ? mul(skin, 1.25) : skin;
+  };
+  const torsoPaint = (p) => {
+    if (p.face === 'pz' && Math.abs(p.x) < 0.36 && p.y > -0.3 && p.y < 0.42) {
+      // Cage thoracique : côtes d'os en arcs, âmes qui luisent entre elles.
+      const rib = Math.abs(((p.y + 0.3) * 9) % 1 - 0.5) < 0.17 && Math.abs(p.x) > 0.05;
+      if (Math.abs(p.x) < 0.05) return p.y > 0.3 ? boneDark : bone;                                // sternum
+      if (rib) return Math.abs(p.x) > 0.3 ? boneDark : bone;
+      const s = vnoise(p.mx * 30, p.my * 30, 0, 1607);
+      return s > 0.62 ? soul : s > 0.45 ? soulDim : skinDark;
+    }
+    return hide(p);
+  };
+  const headPaint = (p) => {
+    if (p.face === 'pz') {
+      if (p.y < -0.14 && Math.abs(p.x) < 0.3) return p.y < -0.2 ? skinDark : [30, 90, 96];          // gueule sombre
+      if (Math.abs(p.y - 0.05) < 0.05 && Math.abs(Math.abs(p.x) - 0.2) < 0.08) return skinDark;      // orbites vides
+    }
+    if (p.face === 'py' && vnoise(p.mx * 18, 0, p.mz * 18, 1609) > 0.7) return soulDim;              // âmes sous le crâne
+    return hide(p);
+  };
+  const ear = (p) => {
+    if (p.face === 'pz' || p.face === 'nz') return Math.abs(p.y) < 0.12 ? [70, 200, 196] : crack;   // membrane intérieure
+    return hide(p);
+  };
+  const limb = (p) => (p.y < -0.5 ? skinDark : hide(p));
+  return {
+    kind: 'guetteur', density: 14, atlas: 256,
+    parts: [
+      { name: 'torso', size: [1.1, 1.05, 0.62], pivot: [0, 1.45, 0], center: [0, 0.2, 0], paint: torsoPaint },
+      { name: 'head', parent: 'torso', size: [0.9, 0.72, 0.68], pivot: [0, 0.72, 0.02], center: [0, 0.36, 0.04], paint: headPaint },
+      { name: 'earL', parent: 'head', geo: 'gear', size: [0.08, 0.62, 0.36], pivot: [0.45, 0.52, 0], center: [0.04, 0.22, 0], rot: [0, 0, -0.5], paint: ear },
+      { name: 'earR', parent: 'head', geo: 'gear', size: [0.08, 0.62, 0.36], pivot: [-0.45, 0.52, 0], center: [-0.04, 0.22, 0], rot: [0, 0, 0.5] },
+      { name: 'armL', geo: 'garm', size: [0.36, 1.35, 0.36], pivot: [0.73, 2.1, 0], center: [0, -0.6, 0], paint: limb },
+      { name: 'armR', geo: 'garm', size: [0.36, 1.35, 0.36], pivot: [-0.73, 2.1, 0], center: [0, -0.6, 0] },
+      { name: 'legL', geo: 'gleg', size: [0.4, 0.95, 0.4], pivot: [0.3, 0.95, 0], center: [0, -0.47, 0], paint: limb },
+      { name: 'legR', geo: 'gleg', size: [0.4, 0.95, 0.4], pivot: [-0.3, 0.95, 0], center: [0, -0.47, 0] },
+    ],
+  };
+}
+
+/**
+ * Bourrasque : tête pâle bleu-lavande striée, yeux-fentes qui luisent ; dessous, une colonne de vent en
+ * trois anneaux qui tournent, et trois tiges claires qui gravitent autour.
+ */
+function bourrasque() {
+  const pale = rgb(0xb4c2e4), mid = rgb(0x8496c8), deep = rgb(0x5a6aa0), glowEye = [210, 250, 255, 1];
+  const headPaint = (p) => {
+    if (p.face === 'pz' && Math.abs(p.y + 0.01) < 0.03 && Math.abs(Math.abs(p.x) - 0.1) < 0.07) return glowEye;  // fentes luisantes
+    if (p.face === 'pz' && p.y < -0.12 && Math.abs(p.x) < 0.12) return deep;                                     // bouche-évent
+    const stripe = Math.abs(((p.my * 12 + Math.sin(p.mx * 9) * 0.4) % 1) - 0.5) < 0.12;
+    return stripe ? mid : vnoise(p.mx * 20, p.my * 20, p.mz * 20, 1611) > 0.7 ? rgb(0xd4def4) : pale;
+  };
+  const wind = (seed) => (p) => {
+    const a = Math.atan2(p.mz, p.mx), band = Math.sin(a * 3 + p.my * 22 + seed);
+    return band > 0.55 ? [226, 240, 252, 1] : band > 0 ? rgb(0xc4d6ec) : rgb(0x9ab0d4);
+  };
+  const rod = (p) => (Math.abs(p.y) > 0.13 ? rgb(0xf0f4ff) : Math.round(p.y * 30) % 2 ? rgb(0xb8c8e8) : rgb(0xd8e2f6));
+  return {
+    kind: 'bourrasque', density: 28,
+    parts: [
+      { name: 'head', size: [0.5, 0.44, 0.5], pivot: [0, 1.42, 0], center: [0, 0.1, 0], paint: headPaint },
+      { name: 'w1', shell: true, size: [0.5, 0.26, 0.5], pivot: [0, 1.16, 0], paint: wind(0) },
+      { name: 'w2', shell: true, size: [0.38, 0.28, 0.38], pivot: [0, 0.88, 0], paint: wind(1.7) },
+      { name: 'w3', shell: true, size: [0.24, 0.3, 0.24], pivot: [0, 0.6, 0], paint: wind(3.1) },
+      { name: 'w4', shell: true, size: [0.12, 0.26, 0.12], pivot: [0, 0.34, 0], paint: wind(4.4) },
+      { name: 'orbit', size: [0.02, 0.02, 0.02], pivot: [0, 1.05, 0], paint: () => pale },
+      { name: 'rod0', parent: 'orbit', geo: 'brod', size: [0.07, 0.36, 0.07], pivot: [0.42, 0, 0], rot: [0, 0, 0.2], paint: rod },
+      { name: 'rod1', parent: 'orbit', geo: 'brod', size: [0.07, 0.36, 0.07], pivot: [-0.21, 0, 0.36], rot: [0.2, 0, -0.1] },
+      { name: 'rod2', parent: 'orbit', geo: 'brod', size: [0.07, 0.36, 0.07], pivot: [-0.21, 0, -0.36], rot: [-0.2, 0, -0.1] },
+    ],
+  };
+}
+
+/**
+ * Souche errante : grand corps sec d'écorce de chêne pâle, fendu de fissures sombres ; deux yeux de
+ * résine orange qui luisent, des rameaux secs qui lui sortent du crâne et des épaules.
+ */
+function souche_errante() {
+  const bark = rgb(0x8c8678), barkDark = rgb(0x5a554c), barkPale = rgb(0xb0aa9a), heartwood = rgb(0xc8b088), resin = [255, 150, 40, 1];
+  const barkPaint = (p) => {
+    const f = vnoise(p.mx * 3, p.my * 14, p.mz * 3, 1621);                                                     // fissures verticales
+    if (f > 0.72) return barkDark;
+    if (f < 0.2) return barkPale;
+    return hash(Math.round(p.mx * 30), Math.round(p.my * 30), Math.round(p.mz * 30), 1623) > 0.9 ? heartwood : bark;
+  };
+  const headPaint = (p) => {
+    if (p.face === 'pz') {
+      if (Math.abs(p.y - 0.02) < 0.04 && Math.abs(Math.abs(p.x) - 0.1) < 0.045) return Math.abs(p.x) < 0.07 ? [255, 210, 120, 1] : resin; // yeux de résine
+      if (p.y < -0.12 && Math.abs(p.x) < 0.1) return barkDark;                                                // bouche-fente
+    }
+    return barkPaint(p);
+  };
+  const twig = (p) => (p.y > 0.1 ? rgb(0x6a6458) : barkDark);
+  return {
+    kind: 'souche', density: 24,
+    parts: [
+      { name: 'torso', size: [0.62, 0.95, 0.36], pivot: [0, 1.35, 0], center: [0, 0.47, 0], paint: (p) => (p.face === 'pz' && Math.abs(p.x) < 0.08 && p.y > 0 && p.y < 0.2 ? [255, 140, 40, 1] : barkPaint(p)) },
+      { name: 'head', parent: 'torso', size: [0.44, 0.48, 0.4], pivot: [0, 0.95, 0], center: [0, 0.24, 0], paint: headPaint },
+      { name: 'twigA', parent: 'head', geo: 'twig', size: [0.05, 0.5, 0.05], pivot: [0.12, 0.46, 0], center: [0, 0.22, 0], rot: [0.1, 0, -0.35], paint: twig },
+      { name: 'twigB', parent: 'head', geo: 'twig', size: [0.05, 0.5, 0.05], pivot: [-0.14, 0.46, 0.04], center: [0, 0.22, 0], rot: [-0.15, 0, 0.5] },
+      { name: 'twigC', parent: 'torso', geo: 'twig', size: [0.05, 0.5, 0.05], pivot: [0.3, 0.9, 0], center: [0, 0.22, 0], rot: [0, 0, -0.9] },
+      { name: 'armL', geo: 'sarm', size: [0.17, 1.2, 0.17], pivot: [0.4, 2.25, 0], center: [0, -0.58, 0], paint: (p) => (p.y < -0.52 ? barkDark : barkPaint(p)) },
+      { name: 'armR', geo: 'sarm', size: [0.17, 1.2, 0.17], pivot: [-0.4, 2.25, 0], center: [0, -0.58, 0] },
+      { name: 'fingL', parent: 'armL', geo: 'fing', size: [0.03, 0.26, 0.03], pivot: [0.04, -1.18, 0.03], center: [0, -0.12, 0], rot: [0.2, 0, -0.2], paint: twig },
+      { name: 'fingR', parent: 'armR', geo: 'fing', size: [0.03, 0.26, 0.03], pivot: [-0.04, -1.18, 0.03], center: [0, -0.12, 0], rot: [0.2, 0, 0.2] },
+      { name: 'legL', geo: 'sleg', size: [0.2, 1.35, 0.2], pivot: [0.17, 1.35, 0], center: [0, -0.67, 0], paint: (p) => (p.y < -0.62 ? barkDark : barkPaint(p)) },
+      { name: 'legR', geo: 'sleg', size: [0.2, 1.35, 0.2], pivot: [-0.17, 1.35, 0], center: [0, -0.67, 0] },
+    ],
+  };
+}
+
+/** Mite d'ombre : la vermine des rôdeurs, violet profond moucheté de pourpre, yeux magenta luisants. */
+function mite_ombre() {
+  return retintAll(lepisme(), (c, p, name) => {
+    if (name === 'head' && (p.face === 'px' || p.face === 'nx') && Math.abs(p.y - 0.015) < 0.016 && Math.abs(p.z - 0.01) < 0.016) return [255, 90, 230, 1];
+    const L = lum(c), n = vnoise(p.mx * 50, p.my * 50, p.mz * 50, 1631);
+    if (n > 0.74) return [150, 80, 200, 1];                                                                     // paillettes luisantes
+    return mix([30, 14, 42], [96, 56, 130], Math.min(1, L * 1.1));
+  });
+}
+
+/**
+ * Clapet : coquillage des cimes en deux valves d'ardoise bleu-gris, côtelées en éventail, tachées de
+ * lichen ; dedans, une nacre rosée et une petite tête jaune-vert aux yeux noirs qui guette.
+ */
+function clapet() {
+  const slate = rgb(0x8a8ea8), slateDark = rgb(0x5a5e7a), slatePale = rgb(0xaeb2c6), lichen = rgb(0x9aa86a), lichenDark = rgb(0x6e7a46);
+  const nacre = rgb(0xead0d4), nacreDeep = rgb(0xc89aa8);
+  const valve = (top) => (p) => {
+    if ((top && p.face === 'ny') || (!top && p.face === 'py')) {
+      const r = Math.hypot(p.x, p.z);
+      return r < 0.18 ? nacreDeep : vnoise(p.mx * 30, 0, p.mz * 30, 1641) > 0.6 ? rgb(0xf6e6ea) : nacre;       // nacre
+    }
+    const l = vnoise(p.mx * 7, p.my * 7, p.mz * 7, 1643);
+    if (l > 0.72) return l > 0.82 ? lichenDark : lichen;                                                        // lichen
+    const a = Math.atan2(p.x, -p.z), rib = Math.abs(((a * 8 / Math.PI) % 1 + 1) % 1 - 0.5) < 0.12;           // côtes en éventail
+    if (rib) return slateDark;
+    const growth = Math.abs((Math.hypot(p.x, p.z) * 11) % 1 - 0.5) < 0.08;                                     // stries de croissance
+    return growth ? mul(slate, 0.9) : vnoise(p.mx * 25, p.my * 25, p.mz * 25, 1645) > 0.7 ? slatePale : slate;
+  };
+  const headPaint = (p) => {
+    if (p.face === 'pz' && Math.abs(p.y - 0.03) < 0.04 && Math.abs(Math.abs(p.x) - 0.09) < 0.035) return rgb(0x14141a);
+    if (p.face === 'pz' && Math.abs(p.y + 0.08) < 0.015 && Math.abs(p.x) < 0.06) return rgb(0x6a7a3a);
+    return vnoise(p.mx * 30, p.my * 30, p.mz * 30, 1647) > 0.7 ? rgb(0xdce8a0) : rgb(0xc4d48a);
+  };
+  return {
+    kind: 'clapet', density: 24,
+    parts: [
+      { name: 'base', size: [1.0, 0.46, 1.0], pivot: [0, 0.23, 0], paint: valve(false) },
+      { name: 'headc', parent: 'base', size: [0.42, 0.42, 0.42], pivot: [0, 0.05, 0.05], center: [0, 0.1, 0], paint: headPaint },
+      { name: 'lid', parent: 'base', size: [1.0, 0.5, 1.0], pivot: [0, 0.23, -0.5], center: [0, 0.25, 0.5], paint: valve(true) },
+    ],
+  };
+}
+
 /** Saccageur : énorme bête de guerre gris-brun, crinière sombre, sangles de cuir, cornes recourbées, mâchoire lourde. */
 function saccageur() {
   const hide = rgb(0x5c5650), hideDark = rgb(0x3e3a36), hidePale = rgb(0x7a746c), mane = rgb(0x2a2624), leather = rgb(0x6a4628);
@@ -4101,6 +4429,7 @@ const DEFS = {
   cheval_zombie, cheval_squelette, villageois_zombie, araignee_venimeuse, lepisme, squelette_marais, squelette_sables,
   dromadaire_momie, sanglier_zombifie, groinard_barbare,
   pourfendeur, conjureur, tourmentin, saccageur, veilleur, grand_veilleur, nautile, nautile_zombie,
+  guetteur, bourrasque, souche_errante, mite_ombre, clapet,
   dragon_braise, dragon_givre, dragon_tempete, dragon_obsidienne, dragon_jade,
   bateau, wagonnet,
   groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
@@ -4298,6 +4627,51 @@ export function animateModel(model, s) {
       }
       break;
     }
+    case 'guetteur': {
+      // Guetteur : pas lourds, longs bras ballants ; il renifle tête levée, oreilles qui frémissent ; avant
+      // l'onde sonore il gonfle la poitrine et rejette la tête en arrière.
+      const ch = Math.min(1, s.charge ?? 0), sniff = s.sniff ?? 0, anger = s.anger ?? 0;
+      P.legL.rotation.x = swing * 0.8; P.legR.rotation.x = -swing * 0.8;
+      P.armL.rotation.x = -swing * 0.7 - hit * 1.9 - ch * 0.5; P.armR.rotation.x = swing * 0.7 - hit * 1.9 - ch * 0.5;
+      P.armL.rotation.z = -0.08 - ch * 0.5; P.armR.rotation.z = 0.08 + ch * 0.5;
+      P.torso.rotation.x = 0.12 * s.amount - ch * 0.25 + hit * 0.3;
+      P.torso.scale.set(1 + ch * 0.12, 1, 1 + ch * 0.35);
+      P.head.rotation.x = -sniff * 0.45 - ch * 0.55 + Math.sin(s.time * 1.3) * 0.04;
+      P.head.rotation.y = sniff * Math.sin(s.time * 3) * 0.35;
+      const quiver = Math.sin(s.time * (6 + anger * 30)) * (0.08 + anger * 0.2 + sniff * 0.15);
+      P.earL.rotation.z = P.earL.userData.rest[2] + quiver; P.earR.rotation.z = P.earR.userData.rest[2] - quiver;
+      break;
+    }
+    case 'bourrasque': {
+      // Bourrasque : les anneaux de vent tournent à des vitesses différentes, les tiges gravitent, la tête flotte.
+      const t = s.time;
+      P.w1.rotation.y = t * 4; P.w2.rotation.y = -t * 5.5; P.w3.rotation.y = t * 7; P.w4.rotation.y = -t * 9;
+      for (const [k, n] of [['w2', 1], ['w3', 2], ['w4', 3]]) P[k].position.x = P[k].userData.pos[0] + Math.sin(t * 3 + n) * 0.04 * n;
+      P.orbit.rotation.y = t * 2.4;
+      for (const k of ['rod0', 'rod1', 'rod2']) P[k].rotation.y = t * 3;
+      P.head.position.y = P.head.userData.pos[1] + Math.sin(t * 2.2) * 0.05;
+      P.head.rotation.x = -hit * 0.5;
+      break;
+    }
+    case 'souche': {
+      // Souche errante : démarche raide et saccadée (pose par crans), bras longs ; figée, elle ne bouge plus d'un poil.
+      if (s.frozen) break;
+      const step = Math.round(s.walk * 2) / 2, sw = Math.sin(step) * 0.55 * s.amount;
+      P.legL.rotation.x = sw; P.legR.rotation.x = -sw;
+      P.armL.rotation.x = -sw * 0.8 - hit * 1.6; P.armR.rotation.x = sw * 0.8 - hit * 1.6;
+      P.torso.rotation.z = Math.sin(step) * 0.06 * s.amount;
+      const twitch = Math.sin(s.time * 0.7) > 0.96 ? Math.sin(s.time * 40) * 0.25 : 0;              // tic de la tête
+      P.head.rotation.z = twitch; P.head.rotation.y = Math.sin(s.time * 0.4) * 0.3;
+      break;
+    }
+    case 'clapet': {
+      // Clapet : le couvercle s'entrouvre, la tête monte guetter ; il tressaute quand il tire.
+      const o = Math.max(0, Math.min(1, s.open ?? 0));
+      P.lid.rotation.x = -o * 1.05 - hit * 0.15;
+      P.headc.position.y = P.headc.userData.pos[1] + o * 0.18;
+      P.headc.rotation.y = (s.headYaw ?? 0) * o;
+      break;
+    }
     case 'vex': {
       // Tourmentin : ailes qui vibrent, corps qui flotte ; en charge, la lame pointe vers l'avant.
       const flap = Math.sin(s.time * 34) * 0.55, ch = s.charge ?? 0;
@@ -4471,6 +4845,24 @@ export function animateModel(model, s) {
         P.legR.rotation.z = mix(P.legR.rotation.z, 0.1);
         P.torso.rotation.x += pole * 0.1;
         P.head.rotation.x -= pole * 0.12;
+      }
+      // Assis dans une barque ou un wagonnet : jambes allongées vers l'avant, genoux un peu écartés ;
+      // en ramant, les bras tirent les avirons d'avant en arrière.
+      const seat = s.seat ?? 0;
+      if (seat > 0) {
+        P.legL.rotation.x = P.legL.rotation.x * (1 - seat) - 1.45 * seat;
+        P.legR.rotation.x = P.legR.rotation.x * (1 - seat) - 1.45 * seat;
+        P.legL.rotation.z = 0.1 * seat;
+        P.legR.rotation.z = -0.1 * seat;
+        const row = s.row ?? 0;
+        if (row > 0.01) {
+          const ph = s.rowPhase ?? 0;
+          for (const [arm, side] of [[P.armL, 1], [P.armR, -1]]) {
+            arm.rotation.x = arm.rotation.x * (1 - row) + (-1.25 + Math.sin(ph) * 0.45) * row;
+            arm.rotation.z = arm.rotation.z * (1 - row) + side * 0.18 * row;
+          }
+          P.torso.rotation.x += Math.sin(ph) * 0.12 * row;
+        }
       }
       break;
     }

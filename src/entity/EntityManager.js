@@ -516,7 +516,7 @@ export class EntityManager {
     if (vehicle.rider) vehicle.rider.dismount?.();
     const p = vehicle.position;
     if (!creative) this.spawnItem(p.x, p.y + 0.4, p.z, { id: vehicle.item, count: 1 });
-    events.emit('vehicle:break', { type: vehicle.type, x: p.x, y: p.y, z: p.z });
+    events.emit('vehicle:break', { type: vehicle.type, wood: vehicle.wood, x: p.x, y: p.y, z: p.z });
     return true;
   }
 

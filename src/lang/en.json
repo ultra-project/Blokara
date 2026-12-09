@@ -1719,5 +1719,13 @@
  "mob.veilleur": "Abyss watcher",
  "mob.grand_veilleur": "Elder watcher",
  "mob.nautile": "Nautilus",
- "mob.nautile_zombie": "Zombie nautilus"
+ "mob.nautile_zombie": "Zombie nautilus",
+ "item.tige_bourrasque": "Gust rod",
+ "item.charge_vent": "Wind charge",
+ "item.coquille_clapet": "Lidshell shell",
+ "mob.guetteur": "Deep lurker",
+ "mob.bourrasque": "Gust",
+ "mob.souche_errante": "Wandering stump",
+ "mob.mite_ombre": "Shadow mite",
+ "mob.clapet": "Lidshell"
 }

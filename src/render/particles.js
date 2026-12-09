@@ -5,7 +5,7 @@
 // fixe : des tableaux typés alloués une fois, les particules vivantes tassées au début, aucune
 // allocation par image. Quand le pool est plein, les plus anciennes sont recyclées.
 import * as THREE from 'three';
-import { BLOCK_DEFS } from '../world/blocks.js';
+import { BLOCK_DEFS, BASES } from '../world/blocks.js';
 
 /**
  * Dessin du point : carré (éclat), rond flou (fumée), cœur, bulle, lueur (étincelle), rune.
@@ -318,6 +318,63 @@ export class ParticleSystem {
       this.chip(num, x + Math.cos(a) * 0.25, y + 0.05, z + Math.sin(a) * 0.25,
         Math.cos(a) * s, rnd(0.6, 1.8), Math.sin(a) * s, light, rnd(0.05, 0.09), rnd(0.25, 0.5));
     }
+  }
+
+  /**
+   * Sillage d'une barque : écume qui s'ouvre en V à l'étrave et s'étale derrière le tableau, gouttes
+   * projetées par la proue quand elle va vite. `yaw` : cap (avant vers +Z à 0).
+   */
+  boatWake(x, y, z, yaw, speed) {
+    const fx = Math.sin(yaw), fz = Math.cos(yaw), k = Math.min(1, speed / 7);
+    const light = this.lightAt(x, y + 0.5, z);
+    const foam = (px, pz, vx, vz, life, size) => {
+      const w = light * rnd(0.88, 1.02);
+      this.pool.spawn(px, y + 0.02, pz, vx, 0, vz, life, size, 0.9 * w, 0.95 * w, 1.0 * w, 0.75, SHAPE.SQUARE, 0, 1.6, FLAG.FADE, 0.9);
+    };
+    for (const side of [1, -1]) {
+      // Moustaches d'étrave : l'eau s'écarte des deux côtés de la proue.
+      const bx = x + fx * 1.3 + fz * side * 0.25, bz = z + fz * 1.3 - fx * side * 0.25;
+      if (Math.random() < 0.5 + k * 0.5) foam(bx, bz, fz * side * speed * 0.35 - fx * speed * 0.2, -fx * side * speed * 0.35 - fz * speed * 0.2, rnd(0.6, 1.1), rnd(0.07, 0.12));
+      // Remous derrière le tableau.
+      const sx = x - fx * 1.25 + fz * side * rnd(0, 0.45), sz = z - fz * 1.25 - fx * side * rnd(0, 0.45);
+      foam(sx, sz, fz * side * 0.3 - fx * 0.4, -fx * side * 0.3 - fz * 0.4, rnd(1.0, 1.8), rnd(0.08, 0.15));
+    }
+    if (speed > 4.5 && Math.random() < k) {
+      const s = rnd(0.4, 1.2) * (Math.random() < 0.5 ? 1 : -1);
+      this.pool.spawn(x + fx * 1.35, y + 0.1, z + fz * 1.35, fz * s + fx * speed * 0.6, rnd(1.4, 2.6), -fx * s + fz * speed * 0.6,
+        rnd(0.35, 0.6), rnd(0.04, 0.07), 0.7 * light, 0.85 * light, 1.0 * light, 0.85, SHAPE.SQUARE, GRAVITY, 0.3, FLAG.SHRINK);
+    }
+  }
+
+  /** Coup de rame : la pelle entre dans l'eau, petite gerbe et cercle d'écume. */
+  oarSplash(x, y, z) {
+    const light = this.lightAt(x, y + 0.5, z);
+    for (let i = 0; i < 7; i++) {
+      const a = Math.random() * Math.PI * 2, s = rnd(0.3, 1.1);
+      this.pool.spawn(x, y + 0.05, z, Math.cos(a) * s, rnd(1.2, 2.6), Math.sin(a) * s, rnd(0.3, 0.55), rnd(0.035, 0.06),
+        0.7 * light, 0.86 * light, 1.0 * light, 0.85, SHAPE.SQUARE, GRAVITY, 0.3, FLAG.SHRINK);
+    }
+    for (let i = 0; i < 6; i++) {
+      const a = (i / 6) * Math.PI * 2;
+      this.pool.spawn(x + Math.cos(a) * 0.12, y + 0.02, z + Math.sin(a) * 0.12, Math.cos(a) * 0.5, 0, Math.sin(a) * 0.5,
+        rnd(0.7, 1.1), rnd(0.06, 0.09), 0.9 * light, 0.95 * light, light, 0.7, SHAPE.SQUARE, 0, 1.5, FLAG.FADE, 0.8);
+    }
+  }
+
+  /** Étincelles de roues (freinage, virage serré à grande vitesse, butée). */
+  wheelSparks(x, y, z, n = 3) {
+    for (let i = 0; i < n * 3; i++) {
+      const a = Math.random() * Math.PI * 2, s = rnd(1, 3.5);
+      this.spark(x + rnd(-0.35, 0.35), y, z + rnd(-0.35, 0.35), Math.cos(a) * s, rnd(0.8, 3), Math.sin(a) * s, rnd(0.2, 0.45), rnd(0.03, 0.06), 14);
+    }
+  }
+
+  /** Véhicule cassé : éclats de planches (et de fer pour le wagonnet). */
+  vehicleBreak(x, y, z, type, wood = 'chene') {
+    const planks = BASES[`planches_${wood}`]?.first ?? BASES.planches_chene?.first;
+    const iron = BASES.bloc_fer?.first;
+    for (const [dx, dz] of [[0, -0.6], [0, 0.6], [0, 0]]) if (planks !== undefined) this.blockBreak(x - 0.5 + dx, y, z - 0.5 + dz, planks, 14);
+    if (type === 'wagonnet' && iron !== undefined) this.blockBreak(x - 0.5, y, z - 0.5, iron, 14);
   }
 
   /** Éclaboussure : gouttes projetées en couronne et quelques bulles. */
@@ -1210,6 +1267,176 @@ export class ParticleSystem {
     }
   }
 
+  // ─── Lot 6d : profondeurs ───────────────────────────────────────────────────────────────────────
+
+  /** Vibration perçue par le guetteur : un carré cyan file de la source vers ses oreilles, en laissant une traînée. */
+  vibration(x, y, z, tx, ty, tz) {
+    const dx = tx - x, dy = ty - y, dz = tz - z, len = Math.hypot(dx, dy, dz) || 1, sp = 14, life = len / sp;
+    this.pool.spawn(x, y, z, dx / len * sp, dy / len * sp, dz / len * sp, life, 0.16, 0.35, 0.95, 0.9, 1, SHAPE.GLOW, 0, 0, FLAG.FADE);
+    this.pool.spawn(x, y, z, dx / len * sp, dy / len * sp, dz / len * sp, life, 0.09, 0.8, 1, 1, 1, SHAPE.SQUARE, 0, 0, 0);
+    for (let i = 0; i < 8; i++) {
+      const a = (i / 8) * Math.PI * 2;
+      this.pool.spawn(x, y, z, Math.cos(a) * 1.6, 0, Math.sin(a) * 1.6, 0.5, 0.07, 0.3, 0.85, 0.85, 1, SHAPE.SQUARE, 0, 2.5, FLAG.FADE);
+    }
+  }
+
+  /** Le guetteur renifle : des volutes cyan sont aspirées vers sa tête. */
+  sniff(x, y, z) {
+    for (let i = 0; i < 10; i++) {
+      const a = rnd(0, Math.PI * 2), r = rnd(0.8, 1.4);
+      this.pool.spawn(x + Math.cos(a) * r, y + rnd(-0.3, 0.3), z + Math.sin(a) * r, -Math.cos(a) * r * 1.6, 0, -Math.sin(a) * r * 1.6,
+        0.6, rnd(0.05, 0.08), 0.4, 0.9, 0.88, 0.8, SHAPE.SQUARE, 0, 0, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Le guetteur se met en colère : souffle sombre et étincelles d'âmes. */
+  guetteurRoar(x, y, z) {
+    for (let i = 0; i < 40; i++) {
+      const a = rnd(0, Math.PI * 2), e = rnd(-0.4, 0.8), s = rnd(2, 5);
+      this.pool.spawn(x, y, z, Math.cos(a) * s, e * s, Math.sin(a) * s, rnd(0.4, 0.9), rnd(0.06, 0.12),
+        i % 3 ? 0.08 : 0.35, i % 3 ? 0.18 : 0.95, i % 3 ? 0.22 : 0.9, 1, i % 3 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 2, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Charge de l'onde sonore : des carrés cyan convergent en spirale vers la poitrine. `t` : 0 → 1. */
+  sonicCharge(x, y, z, t = 0) {
+    for (let i = 0; i < 6 + Math.floor(t * 8); i++) {
+      const a = rnd(0, Math.PI * 2), r = rnd(1, 2) * (1.2 - t * 0.5), up = rnd(-0.8, 0.8);
+      this.pool.spawn(x + Math.cos(a) * r, y + up, z + Math.sin(a) * r, (-Math.cos(a) - Math.sin(a) * 0.8) * r * 2.6, -up * 2.6, (-Math.sin(a) + Math.cos(a) * 0.8) * r * 2.6,
+        0.38, rnd(0.06, 0.11), 0.3 + t * 0.6, 0.95, 0.92, 1, i % 2 ? SHAPE.GLOW : SHAPE.SQUARE, 0, 0, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /**
+   * Onde sonore : une rafale d'anneaux de carrés, perpendiculaires au trait, qui partent de la poitrine
+   * du guetteur et vont s'élargissant jusqu'à la cible, puis un éclat à l'impact.
+   */
+  sonicBoom(x, y, z, tx, ty, tz) {
+    const dx = tx - x, dy = ty - y, dz = tz - z, len = Math.hypot(dx, dy, dz) || 1;
+    const fx = dx / len, fy = dy / len, fz = dz / len;
+    // Base orthonormée autour du trait.
+    let ux = -fz, uy = 0, uz = fx; const ul = Math.hypot(ux, uz) || 1; ux /= ul; uz /= ul;
+    const vx = fy * uz - fz * uy, vy = fz * ux - fx * uz, vz = fx * uy - fy * ux;
+    const density = this.pool.density;
+    this.pool.density = 1; // l'onde est une forme : jamais trouée
+    for (let s = 0.8, k = 0; s < len; s += 0.7, k++) {
+      const r = 0.25 + s * 0.05, n = 10;
+      for (let i = 0; i < n; i++) {
+        const a = (i / n) * Math.PI * 2 + k * 0.3, c = Math.cos(a) * r, sn = Math.sin(a) * r;
+        const px = x + fx * s + ux * c + vx * sn, py = y + fy * s + uy * c + vy * sn, pz = z + fz * s + uz * c + vz * sn;
+        this.pool.spawn(px, py, pz, (ux * c + vx * sn) * 1.5, (uy * c + vy * sn) * 1.5, (uz * c + vz * sn) * 1.5,
+          0.45 + s * 0.02, 0.11, 0.42, 0.98, 0.94, 1, (i + k) % 3 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 1.5, FLAG.FADE | FLAG.SHRINK);
+      }
+    }
+    this.pool.density = density;
+    for (let i = 0; i < 24; i++) {
+      const a = rnd(0, Math.PI * 2), e = rnd(-1, 1), sp = rnd(2, 5), c = Math.sqrt(1 - e * e);
+      this.pool.spawn(tx, ty, tz, Math.cos(a) * c * sp, e * sp, Math.sin(a) * c * sp, rnd(0.3, 0.6), rnd(0.06, 0.12), 0.5, 1, 0.95, 1, SHAPE.GLOW, 0, 2, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Bond de la bourrasque : bouffée de poussière et tourbillon d'air au sol. */
+  gustHop(x, y, z) {
+    const light = this.lightAt(x, y + 0.5, z);
+    for (let i = 0; i < 16; i++) {
+      const a = (i / 16) * Math.PI * 2;
+      this.pool.spawn(x + Math.cos(a) * 0.3, y + 0.05, z + Math.sin(a) * 0.3, Math.cos(a) * 3 - Math.sin(a), 0.4, Math.sin(a) * 3 + Math.cos(a),
+        rnd(0.4, 0.7), rnd(0.12, 0.2), 0.85 * light, 0.88 * light, 0.92 * light, 0.6, SHAPE.SOFT, 0, 2.5, FLAG.FADE);
+    }
+  }
+
+  /** Charge de vent en vol : une boule de carrés blancs qui tourbillonnent autour de sa course. */
+  windTrail(x, y, z, t = 0) {
+    for (let i = 0; i < 3; i++) {
+      const a = t * 1.3 + (i / 3) * Math.PI * 2, r = 0.22;
+      this.pool.spawn(x + Math.cos(a) * r, y + Math.sin(a) * r, z + Math.sin(a + 1) * r, -Math.sin(a) * 2, Math.cos(a) * 2, 0,
+        0.25, rnd(0.06, 0.1), 0.88, 0.95, 1, 1, i ? SHAPE.SQUARE : SHAPE.GLOW, 0, 1, FLAG.FADE | FLAG.SHRINK);
+    }
+    this.pool.spawn(x, y, z, 0, 0, 0, 0.12, 0.28, 0.82, 0.92, 1, 0.55, SHAPE.SOFT, 0, 0, FLAG.FADE);
+  }
+
+  /** Éclatement de la charge de vent : anneau horizontal de carrés, spirale qui monte, poussière soufflée. */
+  windBurst(x, y, z) {
+    const density = this.pool.density;
+    this.pool.density = 1;
+    for (let i = 0; i < 40; i++) {
+      const a = (i / 40) * Math.PI * 2;
+      this.pool.spawn(x, y, z, Math.cos(a) * 9, 0.4, Math.sin(a) * 9, 0.4, 0.12, 0.9, 0.96, 1, 1, i % 4 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 4, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 30; i++) {
+      const a = i * 0.55, r = 0.3 + i * 0.03;
+      this.pool.spawn(x + Math.cos(a) * r, y + i * 0.04, z + Math.sin(a) * r, -Math.sin(a) * 4, 3, Math.cos(a) * 4,
+        0.6, rnd(0.07, 0.11), 0.8, 0.9, 1, 1, SHAPE.SQUARE, 0, 2.5, FLAG.FADE | FLAG.SHRINK);
+    }
+    this.pool.density = density;
+    for (let i = 0; i < 12; i++) {
+      const a = rnd(0, Math.PI * 2);
+      this.pool.spawn(x, y, z, Math.cos(a) * 4, rnd(0.5, 1.5), Math.sin(a) * 4, rnd(0.6, 1), rnd(0.25, 0.4), 0.9, 0.93, 0.98, 0.45, SHAPE.SOFT, 0, 2, FLAG.FADE);
+    }
+  }
+
+  /** Souche errante : éclats d'écorce (elle se fige ou se remet en marche). */
+  barkChips(x, y, z, n = 6, h = 2.7) {
+    for (let i = 0; i < n; i++) {
+      const g = rnd(0.42, 0.6);
+      this.pool.spawn(x + rnd(-0.3, 0.3), y + rnd(0.2, h), z + rnd(-0.3, 0.3), rnd(-1, 1), rnd(0, 2), rnd(-1, 1),
+        rnd(0.5, 1), rnd(0.05, 0.09), g, g * 0.95, g * 0.85, 1, SHAPE.SQUARE, GRAVITY, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+  }
+
+  /** Un coup qui ne lui fait rien : gerbe d'étincelles de résine orange. */
+  resinSpark(x, y, z) {
+    for (let i = 0; i < 14; i++) {
+      const a = rnd(0, Math.PI * 2), e = rnd(-0.2, 1), s = rnd(1.5, 3.5);
+      this.pool.spawn(x, y, z, Math.cos(a) * s, e * s, Math.sin(a) * s, rnd(0.4, 0.8), rnd(0.05, 0.09), 1, rnd(0.5, 0.7), 0.15, 1, i % 3 ? SHAPE.SQUARE : SHAPE.GLOW, 9, 0.5, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Fil de résine du cœur vers sa souche : des carrés orange qui courent le long du trait. */
+  resinLine(x, y, z, tx, ty, tz) {
+    const dx = tx - x, dy = ty - y, dz = tz - z, len = Math.hypot(dx, dy, dz) || 1, sp = 10;
+    for (let i = 0; i < 4; i++) {
+      this.pool.spawn(x, y, z, dx / len * sp, dy / len * sp, dz / len * sp, len / sp, 0.1, 1, 0.6 + i * 0.05, 0.15, 1, i ? SHAPE.SQUARE : SHAPE.GLOW, 0, 0, FLAG.FADE);
+      x += dx / len * 0.3; y += dy / len * 0.3; z += dz / len * 0.3;
+    }
+  }
+
+  /** La souche tombe en miettes : écorce qui s'effondre, braises de résine, poussière. */
+  stumpCrumble(x, y, z, h = 2.7) {
+    this.barkChips(x, y, z, 60, h);
+    for (let i = 0; i < 16; i++) {
+      this.pool.spawn(x + rnd(-0.3, 0.3), y + rnd(0.5, h), z + rnd(-0.3, 0.3), rnd(-0.6, 0.6), rnd(0.5, 1.5), rnd(-0.6, 0.6),
+        rnd(0.8, 1.4), rnd(0.05, 0.08), 1, 0.55, 0.12, 1, SHAPE.GLOW, -0.4, 1, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 12; i++) {
+      this.pool.spawn(x + rnd(-0.5, 0.5), y + rnd(0, h * 0.6), z + rnd(-0.5, 0.5), rnd(-0.4, 0.4), rnd(0.1, 0.5), rnd(-0.4, 0.4),
+        rnd(1, 1.8), rnd(0.25, 0.4), 0.55, 0.52, 0.46, 0.5, SHAPE.SOFT, -0.05, 1.2, FLAG.FADE);
+    }
+  }
+
+  /** Projectile du clapet : petite étoile blanc-jaune qui pulse, traînée de carrés. */
+  bulletTrail(x, y, z, t = 0) {
+    const k = 0.5 + 0.5 * Math.sin(t * 0.8);
+    this.pool.spawn(x, y, z, 0, 0, 0, 0.1, 0.22 + k * 0.08, 1, 0.96, 0.75, 1, SHAPE.GLOW, 0, 0, FLAG.FADE);
+    this.pool.spawn(x + rnd(-0.08, 0.08), y + rnd(-0.08, 0.08), z + rnd(-0.08, 0.08), 0, 0, 0, 0.5, 0.07, 1, 1, 0.9, 1, SHAPE.SQUARE, 0, 0, FLAG.FADE | FLAG.SHRINK);
+  }
+
+  bulletPop(x, y, z) {
+    for (let i = 0; i < 18; i++) {
+      const a = rnd(0, Math.PI * 2), e = rnd(-1, 1), s = rnd(1.5, 3), c = Math.sqrt(1 - e * e);
+      this.pool.spawn(x, y, z, Math.cos(a) * c * s, e * s, Math.sin(a) * c * s, rnd(0.3, 0.6), rnd(0.05, 0.09), 1, 0.95, 0.8, 1, i % 2 ? SHAPE.GLOW : SHAPE.SQUARE, 0, 2, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Téléportation du clapet ou apparition de la mite : nuage de carrés violet-gris. */
+  shellBlink(x, y, z, purple = false) {
+    for (let i = 0; i < 22; i++) {
+      const g = rnd(0.5, 0.75);
+      this.pool.spawn(x + rnd(-0.5, 0.5), y + rnd(0, 1), z + rnd(-0.5, 0.5), rnd(-0.6, 0.6), rnd(0.2, 1.2), rnd(-0.6, 0.6),
+        rnd(0.5, 0.9), rnd(0.06, 0.1), purple ? 0.6 : g, purple ? 0.3 : g, purple ? 0.8 : g * 1.15, 1, i % 4 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 1.5, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
   mount(x, y, z, w = 1) {
     for (let i = 0; i < 36; i++) {
       const a = (i / 36) * Math.PI * 2;
@@ -1492,6 +1719,15 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('player:step', (e) => { if (e.sprint && e.num) particles.dust(e.x, e.y, e.z, e.num, 3, 0.8); }),
     events.on('player:land', (e) => { if (e.fall > 1.5 && e.num) particles.dust(e.x, e.y, e.z, e.num, Math.min(22, Math.round(e.fall * 3)), 1.8); }),
     events.on('player:splash', (e) => particles.splash(e.x, Math.floor(e.y) + 0.9, e.z)),
+    events.on('vehicle:wake', (e) => particles.boatWake(e.x, e.y, e.z, e.yaw, e.speed)),
+    events.on('vehicle:oar', (e) => particles.oarSplash(e.x, e.y, e.z)),
+    events.on('vehicle:sparks', (e) => particles.wheelSparks(e.x, e.y, e.z, e.n)),
+    events.on('vehicle:bump', (e) => {
+      if (e.type === 'wagonnet') particles.wheelSparks(e.x, e.y + 0.2, e.z, 5);
+      else particles.splash(e.x, e.y + 0.1, e.z, 14);
+    }),
+    events.on('vehicle:break', (e) => particles.vehicleBreak(e.x, e.y, e.z, e.type, e.wood)),
+    events.on('vehicle:place', (e) => { if (e.type === 'bateau') particles.splash(e.x, e.y + 0.3, e.z, 18); }),
     events.on('player:eat', () => {
       if (!camera && !player) return;
       if (player) dir.copy(player.lookDir); else camera.getWorldDirection(dir);
@@ -1550,6 +1786,24 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('mob:roar', (e) => particles.roarWave(e.x, e.y, e.z, e.range)),
     events.on('mount:dash', (e) => particles.nautileDash(e.x, e.y, e.z, e.yaw, e.pitch)),
     events.on('veilleur:curse', (e) => particles.curse(e.x, e.y, e.z)),
+    events.on('guetteur:sense', (e) => particles.vibration(e.x, e.y, e.z, e.tx, e.ty, e.tz)),
+    events.on('guetteur:sniff', (e) => particles.sniff(e.x, e.y, e.z)),
+    events.on('guetteur:roar', (e) => particles.guetteurRoar(e.x, e.y, e.z)),
+    events.on('sonic:charge', (e) => particles.sonicCharge(e.x, e.y, e.z, e.t)),
+    events.on('sonic:boom', (e) => particles.sonicBoom(e.x, e.y, e.z, e.tx, e.ty, e.tz)),
+    events.on('bourrasque:hop', (e) => particles.gustHop(e.x, e.y, e.z)),
+    events.on('wind:trail', (e) => particles.windTrail(e.x, e.y, e.z, e.t)),
+    events.on('wind:burst', (e) => particles.windBurst(e.x, e.y, e.z)),
+    events.on('souche:freeze', (e) => particles.barkChips(e.x, e.y, e.z, 4)),
+    events.on('souche:creak', (e) => particles.barkChips(e.x, e.y, e.z, 1)),
+    events.on('souche:shrug', (e) => particles.resinSpark(e.x, e.y, e.z)),
+    events.on('souche:resin', (e) => particles.resinLine(e.x, e.y, e.z, e.tx, e.ty, e.tz)),
+    events.on('souche:rise', (e) => particles.stumpCrumble(e.x, e.y, e.z, 0.6)),
+    events.on('souche:crumble', (e) => particles.stumpCrumble(e.x, e.y, e.z, e.h)),
+    events.on('bullet:trail', (e) => particles.bulletTrail(e.x, e.y, e.z, e.t)),
+    events.on('bullet:pop', (e) => particles.bulletPop(e.x, e.y, e.z)),
+    events.on('clapet:teleport', (e) => { particles.shellBlink(e.from.x, e.from.y, e.from.z); particles.shellBlink(e.x, e.y, e.z); }),
+    events.on('mite:spawn', (e) => particles.shellBlink(e.x, e.y, e.z, true)),
     events.on('lepisme:out', (e) => particles.lepismeOut(e.x, e.y, e.z, e.num)),
     events.on('mob:metamorph', (e) => particles.metamorph(e.x, e.y, e.z, e.color)),
     events.on('mob:spawnlaid', (e) => particles.spawnLaid(e.x, e.y, e.z, e.n)),
