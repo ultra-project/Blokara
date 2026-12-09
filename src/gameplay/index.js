@@ -22,7 +22,8 @@ import './attelage.js';
 import './commerce.js';                // échanges : villageois et marchand ambulant
 import './faune.js';                  // ocelot, têtard, poisson-globe, calmars
 import './morts-vivants.js';          // sortie de terre, guérison, zombification, lépismes
-import './illageois.js';            // crocs, tourmentins, rugissement, malédiction du grand veilleur
+import './illageois.js';
+import './profondeurs.js';           // guetteur, bourrasque, souche errante, mite d'ombre, clapet            // crocs, tourmentins, rugissement, malédiction du grand veilleur
 import './sacs.js';                   // sacs : plusieurs sortes d'objets dans une case
 import './livres.js';                 // livre et plume, livre écrit               // étiquette, laisse, selle et montures
 import { registerThrowableItems } from './throwables.js'; // potions jetables et persistantes, fusées

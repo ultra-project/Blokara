@@ -2,8 +2,9 @@
 // Blocs : petit cube isométrique, boîtes isométriques (escaliers, dalles…) ou sprite plat (plantes, portes…). Objets : silhouettes pixel-art 16×16 colorées selon le matériau.
 import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
-import { modelBoxes, CONN, ESSENCES, boxStyleColor } from '../world/mesher.js';
+import { modelBoxes, CONN, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
 import { MASKS_OBJETS } from './iconMasks.js';
+import { drawFlowerSprite, drawSunflowerHead, drawBlackRose } from './flowerSprites.js';
 
 // Légende : h = couleur du matériau, H = matériau clair, D = matériau sombre,
 // s = bois du manche, S = manche sombre, o = contour, w = blanc, r = rouge.
@@ -265,20 +266,6 @@ class Px {
   rect(x0, y0, x1, y1, c) {
     for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) this.set(x, y, typeof c === 'function' ? c(x, y) : c);
   }
-  /** Contour sombre d'un pixel autour de la forme (lisibilité des fleurs). */
-  outline(c, only = null) {
-    const add = [];
-    for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) {
-      if (this.has(x, y)) continue;
-      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
-        if (!this.has(x + dx, y + dy)) continue;
-        const i = ((y + dy) * 16 + x + dx) * 4;
-        if (only && !only(this.d[i], this.d[i + 1], this.d[i + 2])) continue;
-        add.push([x, y]); break;
-      }
-    }
-    for (const [x, y] of add) this.set(x, y, c);
-  }
 }
 
 /** Touffe de brins : `n` brins de hauteur `h0..h1` partant du bas (ou de `base`). */
@@ -299,110 +286,6 @@ function stem(p, x, y0, y1, c = STEM) {
 
 function leaf(p, x, y, dir, c = GREEN) {
   p.set(x + dir, y, c); p.set(x + 2 * dir, y - 1, sh(c, 1.1)); p.set(x + dir, y - 1, sh(c, 0.85));
-}
-
-/** Fleurs d'un bloc (forme selon la clé), couleur principale `c`. */
-function drawFlower(p, key, c, r) {
-  const dark = sh(c, 0.7), light = sh(c, 1.2);
-  switch (key) {
-    case 'pissenlit': // pompon jaune sur tige courte
-      stem(p, 8, 9, 15); leaf(p, 8, 13, -1); leaf(p, 8, 12, 1);
-      p.disc(8, 7, 2.6, (x, y) => ((x + y) % 2 ? c : light));
-      p.set(8, 7, dark);
-      break;
-    case 'coquelicot': // quatre pétales rouges, cœur noir
-      stem(p, 8, 8, 15); leaf(p, 8, 12, 1);
-      p.disc(8, 6, 3.2, c, 2.6); p.disc(6, 5, 1.4, light); p.disc(10, 5, 1.2, dark);
-      p.set(8, 6, [30, 24, 20]); p.set(8, 7, [30, 24, 20]);
-      break;
-    case 'orchidee_bleue': // plusieurs petites fleurs étoilées
-      p.line(8, 15, 8, 6, STEM); p.line(8, 10, 5, 6, STEM); p.line(8, 9, 11, 5, STEM);
-      for (const [x, y] of [[8, 4], [5, 5], [11, 4]]) {
-        p.set(x, y, c); p.set(x - 1, y, light); p.set(x + 1, y, c); p.set(x, y - 1, light); p.set(x, y + 1, dark);
-      }
-      break;
-    case 'allium': // boule violette au bout d'une longue tige
-      stem(p, 8, 7, 15); leaf(p, 8, 14, -1);
-      p.disc(8, 4, 3.2, (x, y) => (((x * 3 + y * 5) % 4) ? c : light));
-      break;
-    case 'houstonie': // touffe de minuscules fleurs blanches
-      blades(p, r, GREEN, 5, 3, 6);
-      for (const [x, y] of [[4, 9], [8, 7], [11, 9], [6, 11], [10, 11], [13, 8]]) {
-        p.set(x, y, c); p.set(x + 1, y, c); p.set(x, y + 1, c); p.set(x + 1, y + 1, YELLOW_P);
-      }
-      break;
-    case 'tulipe_rouge': case 'tulipe_orange': case 'tulipe_blanche': case 'tulipe_rose': // coupe
-      stem(p, 8, 8, 15); leaf(p, 8, 13, -1); leaf(p, 8, 11, 1);
-      p.rect(6, 4, 10, 7, (x) => (x === 6 ? dark : x === 10 ? sh(c, 0.85) : c));
-      p.set(6, 3, c); p.set(8, 3, light); p.set(10, 3, c); p.set(7, 4, light);
-      break;
-    case 'marguerite': // pétales blancs, cœur jaune
-      stem(p, 8, 9, 15); leaf(p, 8, 13, 1);
-      for (const [dx, dy] of [[0, -3], [0, 3], [-3, 0], [3, 0], [-2, -2], [2, -2], [-2, 2], [2, 2]]) p.line(8, 6, 8 + dx, 6 + dy, c);
-      p.disc(8, 6, 1.1, YELLOW_P);
-      break;
-    case 'bleuet': // fleur bleue hérissée
-      stem(p, 8, 8, 15); leaf(p, 8, 12, -1);
-      for (const [dx, dy] of [[0, -3], [-3, -1], [3, -1], [-2, 1], [2, 1], [-1, -3], [1, -3]]) p.line(8, 5, 8 + dx, 5 + dy, (t) => (t > 0.6 ? light : c));
-      p.set(8, 5, dark);
-      break;
-    case 'muguet': // tige courbée et clochettes
-      p.line(7, 15, 7, 5, STEM); p.line(7, 5, 11, 4, STEM); leaf(p, 7, 14, -1); leaf(p, 7, 12, -1);
-      for (const [x, y] of [[8, 6], [10, 6], [12, 5], [11, 8]]) { p.set(x, y, c); p.set(x, y + 1, c); p.set(x - 1, y + 1, sh(c, 0.85)); }
-      break;
-    case 'lavande': // épis violets serrés sur trois tiges
-      for (const [x, top] of [[5, 4], [8, 2], [11, 5]]) {
-        p.line(x, 15, x, top + 4, STEM);
-        for (let y = top; y < top + 5; y++) { p.set(x, y, (y % 2 ? c : light)); if (y > top) p.set(x + (y % 2 ? 1 : -1), y, dark); }
-      }
-      leaf(p, 8, 13, -1); leaf(p, 8, 12, 1);
-      break;
-    case 'edelweiss': // étoile laineuse blanche à cœur jaune pâle
-      stem(p, 8, 9, 15, GREEN_L); leaf(p, 8, 14, -1, GREEN_L); leaf(p, 8, 13, 1, GREEN_L);
-      for (const [dx, dy] of [[0, -3], [0, 3], [-3, 0], [3, 0], [-2, -2], [2, -2], [-2, 2], [2, 2]]) {
-        p.line(8, 6, 8 + dx, 6 + dy, (t) => (t > 0.5 ? sh(c, 0.9) : c));
-      }
-      p.disc(8, 6, 1.2, [226, 214, 140]); p.set(8, 6, [200, 180, 90]);
-      break;
-    case 'myosotis': // bouquet de minuscules fleurs bleues à œil jaune
-      blades(p, r, GREEN, 4, 4, 7);
-      p.line(8, 15, 8, 8, STEM); p.line(8, 11, 5, 8, STEM); p.line(8, 10, 11, 7, STEM);
-      for (const [x, y] of [[8, 6], [5, 7], [11, 6], [6, 10], [10, 9], [3, 9], [12, 9]]) {
-        p.set(x - 1, y, c); p.set(x + 1, y, c); p.set(x, y - 1, light); p.set(x, y + 1, dark); p.set(x, y, YELLOW_P);
-      }
-      break;
-    case 'campanule': // tige arquée portant des cloches bleues pendantes
-      p.line(6, 15, 6, 4, STEM); p.line(6, 4, 11, 3, STEM); leaf(p, 6, 13, -1); leaf(p, 6, 11, 1);
-      for (const [x, y] of [[8, 5], [11, 4], [7, 8]]) {
-        p.rect(x - 1, y, x + 1, y + 2, (xx) => (xx === x - 1 ? dark : xx === x + 1 ? c : light));
-        p.set(x - 2, y + 3, c); p.set(x + 2, y + 3, c); p.set(x, y + 3, dark);
-      }
-      break;
-    case 'chardon': // feuilles piquantes, pompon violet sur un calice vert
-      stem(p, 8, 8, 15);
-      for (const y of [14, 11]) { p.line(8, y, 3, y - 2, GREEN_D); p.line(8, y, 13, y - 2, GREEN_D); p.set(4, y - 3, GREEN_L); p.set(12, y - 3, GREEN_L); }
-      p.rect(6, 6, 10, 8, (x, y) => ((x + y) % 2 ? GREEN : GREEN_D));
-      for (let x = 6; x <= 10; x++) p.line(x, 5, 8 + (x - 8) * 1.6, 1, (t) => (t > 0.5 ? light : c));
-      break;
-    case 'iris': // trois pétales retombants et deux dressés, longues feuilles en lame
-      p.line(5, 15, 3, 6, GREEN_D); p.line(11, 15, 13, 7, GREEN_D); p.line(9, 15, 10, 8, GREEN);
-      stem(p, 8, 8, 15);
-      p.rect(7, 2, 9, 5, (x) => (x === 7 ? dark : light));
-      p.line(7, 5, 4, 8, c); p.line(9, 5, 12, 8, c); p.line(8, 6, 8, 8, c);
-      p.set(5, 7, YELLOW_P); p.set(11, 7, YELLOW_P);
-      break;
-    case 'rose_des_sables': // rosette charnue rose posée à même le sable
-      for (const [x, y, rr] of [[8, 11, 4.2], [8, 9, 3], [8, 7.5, 1.8]]) p.disc(x, y, rr, (xx, yy) => sh(c, 0.75 + ((xx * 5 + yy * 3) % 4) * 0.12), rr * 0.7);
-      p.line(3, 14, 13, 14, [120, 140, 70]); p.set(8, 7, light);
-      break;
-    case 'fleur_de_lune': // corolle pâle et lumineuse, étamines argentées
-      stem(p, 8, 8, 15, [70, 110, 120]); leaf(p, 8, 13, -1, [90, 140, 150]); leaf(p, 8, 11, 1, [90, 140, 150]);
-      for (const [dx, dy] of [[-3, -1], [3, -1], [-2, -3], [2, -3], [0, -4], [-3, 1], [3, 1]]) p.line(8, 6, 8 + dx, 6 + dy, (t) => (t > 0.6 ? [240, 252, 255] : c));
-      p.disc(8, 6, 1.2, [255, 255, 236]); p.set(7, 3, [255, 255, 255]); p.set(10, 2, [255, 255, 255]);
-      break;
-    default:
-      stem(p, 8, 8, 15); p.disc(8, 6, 2.5, c);
-  }
 }
 
 /**
@@ -515,8 +398,7 @@ function drawVegetation(p, def, key, st, c, r) {
       p.set(7, 8, hex('#f8e070')); p.set(8, 8, hex('#f8e070'));
       return true;
     case 'rose_noire':
-      stem(p, 8, 7, 15, hex('#2a3a22')); leaf(p, 8, 12, -1, hex('#2a3a22')); leaf(p, 8, 11, 1, hex('#2a3a22'));
-      p.disc(8, 5, 3, (x, y) => ((x * 2 + y) % 3 ? c : sh(c, 1.6)), 2.6);
+      drawBlackRose(p, c);
       return true;
     case 'flammeche':
       stem(p, 8, 6, 15); leaf(p, 8, 13, -1); leaf(p, 8, 11, 1);
@@ -538,17 +420,23 @@ function drawVegetation(p, def, key, st, c, r) {
       return true;
     }
     case 'lianes_pleureuses': case 'racines_suspendues': case 'mousse_pale_suspendue':
-      for (const x of [3, 6, 9, 12]) {
-        const len = 9 + Math.floor(r() * 7);
-        let xx = x;
-        for (let y = 0; y < len; y++) { if (r() < 0.2) xx += r() < 0.5 ? -1 : 1; p.set(xx, y, sh(c, 0.8 + r() * 0.4)); }
-        if (key === 'lianes_pleureuses') p.set(xx, len, light);
+      // Brins continus : chacun entre en haut et ressort en bas dans la même colonne, pour se raccorder
+      // au bloc du dessous quand la plante pend sur plusieurs blocs.
+      for (const [x0, ph] of [[3, 0.4], [6, 2.2], [9, 4.1], [12, 1.3]]) {
+        for (let y = 0; y < 16; y++) {
+          const x = x0 + vineSway(y, ph, 1);
+          p.set(x, y, sh(c, 0.8 + 0.35 * ((y * 7 + x0 * 3) % 5) / 4));
+          if (key === 'mousse_pale_suspendue' && (y + x0) % 3 === 0) p.set(x + ((y >> 2) % 2 ? 1 : -1), y, sh(c, 1.1)); // touffes
+          if (key === 'lianes_pleureuses' && (y + x0 * 5) % 7 === 0) { p.set(x + 1, y, sh(c, 1.15)); p.set(x - 1, y + 1, sh(c, 1.0)); }
+          if (key === 'racines_suspendues' && (y + x0 * 3) % 6 === 0) p.set(x + ((y + x0) % 2 ? 1 : -1), y + 1, sh(c, 0.75)); // radicelles
+        }
       }
+      if (key === 'lianes_pleureuses') for (const [x, y] of [[4, 6], [10, 12]]) p.set(x, y, light); // baies luisantes
       return true;
     case 'lianes_tortueuses':
       for (const x0 of [5, 10]) {
         for (let y = 15; y >= 0; y--) {
-          const x = x0 + Math.round(Math.sin(y * 0.8 + x0) * 1.5);
+          const x = x0 + vineSway(y, x0, 1.5); // période de 16 px : la tige se raccorde au bloc du dessus
           p.set(x, y, sh(c, 0.85 + (y % 3) * 0.12));
           if (y % 4 === 0) p.set(x + 1, y, light);
         }
@@ -585,6 +473,9 @@ function drawVegetation(p, def, key, st, c, r) {
       return false;
   }
 }
+
+/** Décalage horizontal d'une tige de liane à la rangée y, périodique sur 16 px (raccord exact entre blocs empilés). */
+const vineSway = (y, phase, amp) => Math.round(Math.sin((y / 16) * Math.PI * 2 + phase) * amp);
 
 const shapeIsCurve = (shape) => shape && shape !== 'ns' && shape !== 'ew';
 
@@ -682,10 +573,7 @@ export function spritePixels(num) {
         p.rect(7, 0, 8, 15, (x) => (x === 7 ? sh(STEM, 1.1) : STEM));
         for (const y of [4, 10]) { p.line(8, y, 13, y - 3, GREEN); p.line(9, y, 13, y - 2, GREEN_D); p.line(7, y + 3, 2, y, GREEN); }
       } else {
-        p.rect(7, 9, 8, 15, (x) => (x === 7 ? sh(STEM, 1.1) : STEM));
-        leaf(p, 8, 13, 1);
-        p.disc(8, 5, 5, (x, y) => sh(c, 0.85 + r() * 0.3), 4.5);
-        p.disc(8, 5, 2.4, (x, y) => ((x + y) % 2 ? [92, 58, 24] : [70, 42, 16]), 2.2);
+        drawSunflowerHead(p, c);
       }
       return p.d;
     case 'lilas': case 'rosier': case 'pivoine': {
@@ -718,14 +606,18 @@ export function spritePixels(num) {
       return p.d;
     }
     case 'lianes': {
-      // Tiges pendantes avec feuilles, ajourées.
-      for (const x0 of [1, 5, 9, 13]) {
-        let x = x0 + Math.floor(r() * 2);
-        const len = 9 + Math.floor(r() * 7);
-        for (let y = 0; y < len; y++) {
-          p.set(x, y, sh(c, 0.75));
-          if (r() > 0.55) { p.set(x + 1, y, sh(c, 1.1)); p.set(x - 1, y + 1, sh(c, 1.0)); }
-          if (r() > 0.8) x += r() > 0.5 ? 1 : -1;
+      // Lianes plaquées au mur : chaque tige traverse tout le bloc et ressort en bas dans la même colonne qu'en
+      // haut, si bien que les blocs empilés forment des brins continus. Feuilles en cœur alternées le long des tiges.
+      const vineStem = sh(c, 0.6), leafHi = sh(c, 1.18), leafMid = sh(c, 1.0), leafLo = sh(c, 0.8);
+      for (const [x0, ph, amp, off] of [[2, 0.3, 1, 0], [6, 2.1, 0.8, 2], [10, 3.7, 1, 1], [13, 5.2, 0.7, 3]]) {
+        const xs = (y) => x0 + vineSway(y, ph, amp);
+        for (let y = 0; y < 16; y++) p.set(xs(y), y, sh(vineStem, 0.9 + ((y + x0) % 3) * 0.08));
+        for (let y = off; y < 16; y += 4) {
+          const side = ((y - off) / 4) % 2 ? 1 : -1, x = xs(y);
+          // Feuille : deux lobes en haut, pointe en bas, éclairée d'en haut à gauche.
+          p.set(x + side, y, side < 0 ? leafHi : leafMid); p.set(x + 2 * side, y, side < 0 ? leafMid : leafLo);
+          p.set(x + side, y + 1, leafMid); p.set(x + 2 * side, y + 1, leafLo);
+          p.set(x + side, y + 2, leafLo);
         }
       }
       return p.d;
@@ -852,8 +744,7 @@ export function spritePixels(num) {
     return p.d;
   }
   if (def.model === 'crop') return cropSprite(p, def, r);
-  drawFlower(p, key, c, r);
-  p.outline([34, 60, 24], (rr, gg, bb) => !(gg > rr + 10 && gg > bb + 10)); // contour discret autour des pétales
+  drawFlowerSprite(p, key, c, r); // pétales modelés un à un, sans contour (flowerSprites.js)
   return p.d;
 }
 
@@ -1101,6 +992,117 @@ function drawChestIcon(ctx, def) {
     // Côté (+x) : u le long de z (de l'arrière vers l'avant), v du haut vers le bas.
     fillParallelogram(ctx, P(x1, y1, z0), sub(P(x1, y1, z1), P(x1, y1, z0)), sub(P(x1, y0, z0), P(x1, y1, z0)),
       (u, v) => shade(chestPixel(style, sideRole, 2, Math.floor(z0 + u * (z1 - z0)), Math.floor(y1 - v * (y1 - y0) - 0.001), def.side, def.num), 0.64));
+  }
+}
+
+// --- Établi : mêmes pièces et même dessin que le shader du terrain (TerrainMaterial.js, workbenchTexel) ---
+/**
+ * Couleur d'un pixel (x, y en seizièmes) d'une pièce d'établi. face : 0 dessus, 2 côté ; endX : face
+ * tournée vers ±x (bois de bout du plateau). Rôles : voir mesher.js WORKBENCH_ROLE.
+ */
+const R_SAW_TIP = 13;
+export function workbenchPixel(role, face, x, y, base, endX = false) {
+  const mul = (c, k) => [c[0] * k, c[1] * k, c[2] * k];
+  const top = face === 0;
+  const wood = (tone, u, v, seed) => mul(tone, (0.84 + 0.22 * hashPix(u >> 2, v, seed)) * (0.95 + 0.1 * hashPix(u, v, seed + 1)));
+  const oakDk = [base[0] * 0.74, base[1] * 0.69, base[2] * 0.64];
+  const steel = [0.47, 0.49, 0.53], brass = [0.86, 0.66, 0.26], walnut = [0.34, 0.21, 0.12];
+  switch (role) {
+    case 0: {
+      if (top) {
+        const b = y >> 2, ly = y % 4;
+        let c = wood(mul(base, 0.88 + 0.22 * hashPix(b, 7, 3)), x, y, b + 10);
+        if (ly === 0) c = mul(c, 0.58);
+        const wear = 1 - Math.min(1, Math.max(0, (Math.hypot(x - 7.5, y - 7.5) - 1.5) / 5.5));
+        c = c.map((v) => v * (1 + 0.16 * wear * 0.55) + 0.014 * wear);
+        const inGrid = x >= 3 && x <= 12 && y >= 3 && y <= 12;
+        if (inGrid && (x % 3 === 0 || y % 3 === 0)) c = mul(c, 0.7);
+        if ((x === 1 || x === 14) && ly === 2) c = mul(oakDk, 0.62);
+        if ((x <= 1 || x >= 14 || y <= 1 || y >= 14) && hashPix(x, y, 44) > 0.93) c = [0.86, 0.72, 0.48];
+        return c;
+      }
+      const ly = y - 11;
+      let c = endX ? mul(base, (Math.hypot((x % 4) - 1.5, ly + 1.5) | 0) % 2 ? 0.8 : 1) : wood(mul(base, 0.94), x, ly, 9);
+      if (endX && x % 4 === 0) c = mul(c, 0.6);
+      if (ly >= 3) c = c.map((v) => v * 1.14 + 0.02);
+      if (ly < 1) c = mul(c, 0.7);
+      return c;
+    }
+    case 1: {
+      if (top) return mul(oakDk, (x + y) % 2 ? 0.85 : 1);
+      let c = wood(oakDk, y, x, 21);
+      const lx = x - (x >= 8 ? 12 : 1);
+      if (lx === 0) c = c.map((v) => v * 1.15 + 0.02);
+      if (lx === 2) c = mul(c, 0.8);
+      if (y < 1) c = mul(c, 0.55);
+      if (lx === 1 && (y === 9 || y === 3)) c = mul(walnut, 0.7);
+      return c;
+    }
+    case 2: case 10: return mul(wood(role === 10 ? mul(oakDk, 0.86) : mul(base, 0.84), x, y, 31), !top && role === 2 && y < 9 ? 0.78 : 1);
+    case 3: {
+      const frame = x === 4 || x === 11 || y <= 7 || y === 10;
+      let c = wood(mul(base, frame ? 0.7 : 0.92), x, y, 51);
+      if (y === 10) c = mul(c, 0.7);
+      if ((x === 7 || x === 8) && y === 9) c = mul(brass, x === 7 ? 1.15 : 0.9);
+      if ((x === 7 || x === 8) && y === 8) c = mul(c, 0.55);
+      return c;
+    }
+    case 11: {
+      let c = wood(mul(oakDk, 0.86), x, y, 41);
+      const jx = x % 4;
+      if ((jx === 1 || jx === 2) && (y === 9 || y === 10)) c = mul(steel, jx === 1 && y === 10 ? 1.35 : 0.95);
+      if (jx === 2 && y === 9) c = [0.12, 0.12, 0.14];
+      return c;
+    }
+    case 4: {
+      let c = wood(mul(base, 0.7), x, y, 61);
+      if (top && hashPix(x, y, 62) > 0.9) c = [0.9, 0.77, 0.5];
+      return c;
+    }
+    case 5: return mul(wood([0.8, 0.64, 0.42], x, y, 72), !top && y === 4 ? 0.75 : 1);
+    case 12: return mul([0.8, 0.64, 0.42], (x + y) % 3 === 0 ? 0.72 : 0.94);
+    case 6: return mul(steel, top ? 1.3 : 0.85);
+    case 7: return mul(walnut, top ? 1.25 : 0.95);
+    case 8: return y === 5 ? (x % 2 ? null : [0.5, 0.52, 0.56]) : mul([0.68, 0.7, 0.74], (x + y) % 7 < 1 ? 1.1 : 0.9);
+    default:
+      if (role >= R_SAW_TIP) {
+        // Lame effilée vers la pointe (même découpe que le shader).
+        const tip = role - R_SAW_TIP, d = tip < 8 ? x - tip : tip - x;
+        if (face === 2 && ((y === 5 && x % 2) || y > 6 + d * 0.6)) return null;
+        return workbenchPixel(8, face, x, y, base);
+      }
+      return base;
+    case 9: return mul(brass, top ? ((x + y) % 2 ? 1 : 0.72) : 0.75);
+  }
+}
+
+/** Établi en 3D vu de trois quarts : tiroir et presse face au spectateur (+z). */
+function drawWorkbenchIcon(ctx, def) {
+  const sub = (p, q) => [p[0] - q[0], p[1] - q[1]];
+  const R = WORKBENCH_ROLE;
+  const boxes = modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 's' })]).map((b) => b.map((v, i) => (i < 6 ? v * 16 : v)));
+  // Ordre du peintre : dessous et arrière d'abord, plateau, puis les objets posés dessus.
+  const rank = (b) => {
+    const n = b[6];
+    if (n === 'wleg') return b[2] < 8 ? 0 : 5;
+    return { wshelf: 1, wstock: 2, wapron: 3, wdrawer: 4, wjaw: 6, wsaw: 7, wtop: 9, wsquare: 10, wiron: 12 }[n]
+      ?? (n === 'whandle' ? (b[1] >= 15 ? 11 : 8) : 3);
+  };
+  boxes.sort((a, b) => rank(a) - rank(b) || (a[0] + a[2]) - (b[0] + b[2]));
+  const P = (x, y, z) => iso(x / 16, y / 16, z / 16);
+  const saw = sawRole(boxes.map((b) => b.map((v, i) => (i < 6 ? v / 16 : v))));
+  for (const [x0, y0, z0, x1, y1, z1, name] of boxes) {
+    const role = name === 'wsaw' ? saw : R[name];
+    const draw = (fn, k) => (u, v) => { const c = fn(u, v); return c && [c[0] * k, c[1] * k, c[2] * k]; };
+    const onlyFront = name === 'wdrawer';
+    const sideRole = name === 'wstock' ? (x1 - x0 > z1 - z0 ? R.stockEnd : role) : role;
+    const frontRole = name === 'wdrawer' ? R.drawerFront : name === 'wjaw' ? R.jawFront : name === 'wstock' ? (x1 - x0 > z1 - z0 ? role : R.stockEnd) : role;
+    if (!onlyFront) fillParallelogram(ctx, P(x0, y1, z0), sub(P(x1, y1, z0), P(x0, y1, z0)), sub(P(x0, y1, z1), P(x0, y1, z0)),
+      draw((u, v) => workbenchPixel(role, 0, Math.floor(x0 + u * (x1 - x0)), Math.floor(z0 + v * (z1 - z0)), def.top), 1.0));
+    fillParallelogram(ctx, P(x0, y1, z1), sub(P(x1, y1, z1), P(x0, y1, z1)), sub(P(x0, y0, z1), P(x0, y1, z1)),
+      draw((u, v) => workbenchPixel(frontRole, 2, Math.floor(x0 + u * (x1 - x0)), Math.floor(y1 - v * (y1 - y0) - 0.001), def.side), 0.82));
+    if (!onlyFront) fillParallelogram(ctx, P(x1, y1, z0), sub(P(x1, y1, z1), P(x1, y1, z0)), sub(P(x1, y0, z0), P(x1, y1, z0)),
+      draw((u, v) => workbenchPixel(sideRole, 2, Math.floor(z0 + u * (z1 - z0)), Math.floor(y1 - v * (y1 - y0) - 0.001), def.side, true), 0.64));
   }
 }
 
@@ -1547,6 +1549,7 @@ function drawBlockIcon(ctx, def) {
     case 'lantern': drawLantern(ctx, def); return;
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
     case 'chest': drawChestIcon(ctx, def); return;
+    case 'workbench': drawWorkbenchIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }

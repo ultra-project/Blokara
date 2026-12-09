@@ -1,5 +1,7 @@
-// Abattage : quand le joueur casse, à la hache, la bûche la plus basse d'un tronc, tout l'arbre
-// (bûches reliées et feuillage qui en dépend) se détache, bascule et se brise tout seul.
+// Abattage : quand le joueur casse, à la hache, une bûche d'un tronc, tout ce qui est au-dessus de la
+// coupe (bûches reliées et feuillage qui en dépend) se détache, bascule et se brise tout seul. Au pied,
+// tout l'arbre tombe ; au milieu, la souche reste. Un seul coup suffit pour un tronc 2 × 2 : les trois
+// autres colonnes partent avec, à partir du niveau de la coupe.
 //
 // Ce module ne fait que la partie « monde » : trouver l'arbre, le retirer de la grille, et rendre
 // les objets récoltés. L'animation (chute, impact, éclatement bloc par bloc) est dans
@@ -23,7 +25,7 @@ export function isTreeLog(num) {
 export function isTreeLeaf(num) {
   const def = BLOCK_DEFS[num];
   if (!def || num === 0) return false;
-  return def.pattern === 'leaves' || def.key.startsWith('feuilles_') || def.key === 'bloc_verrue_ardente' || def.key === 'bloc_verrue_biscornue' || def.key === 'lumichampi';
+  return def.pattern === 'leaves' || def.key.startsWith('feuilles_') || def.key === 'lianes' || def.key === 'bloc_verrue_ardente' || def.key === 'bloc_verrue_biscornue' || def.key === 'lumichampi';
 }
 
 /** Écart horizontal maximal d'une bûche au pied de l'arbre. */
@@ -45,40 +47,37 @@ for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) for (let dz = 
 }
 
 /**
- * L'arbre dont on vient de casser la bûche (x, y, z), ou null si ce n'était pas son pied.
+ * La partie de l'arbre au-dessus de la bûche (x, y, z) qu'on vient de casser, ou null s'il n'y a rien
+ * à faire tomber (pas de bûche au-dessus, pas de feuillage : construction).
  * `world` : { getBlock }. La case (x, y, z) est déjà vide ; `num` est la bûche qui y était.
- * Retourne { logs: [{x,y,z,num}], leaves: [{x,y,z,num}] }.
+ * Retourne { logs: [{x,y,z,num}], leaves: [{x,y,z,num}] }. Tout est au niveau y ou plus haut.
  */
 export function findTree(world, x, y, z, num) {
   if (!isTreeLog(num)) return null;
-  // La partie la plus basse : rien de ligneux dessous, une bûche juste au-dessus.
-  if (isTreeLog(world.getBlock(x, y - 1, z))) return null;
   const k = (a, b, c) => `${a},${b},${c}`;
   const logs = new Map();
   const queue = [];
-  const seed = (a, b, c) => {
+  const add = (a, b, c) => {
+    const key = k(a, b, c);
+    if (logs.has(key)) return;
     const id = world.getBlock(a, b, c);
-    if (!isTreeLog(id) || logs.has(k(a, b, c))) return;
-    logs.set(k(a, b, c), { x: a, y: b, z: c, num: id });
-    queue.push(logs.get(k(a, b, c)));
+    if (!isTreeLog(id)) return;
+    const log = { x: a, y: b, z: c, num: id };
+    logs.set(key, log);
+    queue.push(log);
   };
-  seed(x, y + 1, z);
+  // Au-dessus de la coupe : la bûche juste dessus, ou une branche qui part en biais vers le haut.
+  for (const [dx, dy, dz] of NLOG) if (dy === 1) add(x + dx, y + 1, z + dz);
   if (!logs.size) return null;
-  // Tronc 2 × 2 : les autres bûches du pied, au même niveau.
-  for (const [dx, , dz] of NLOG.filter((d) => d[1] === 0)) seed(x + dx, y, z + dz);
+  // Tronc 2 × 2 (ou plus) : les autres colonnes, coupées au même niveau.
+  for (const [dx, dy, dz] of NLOG) if (dy === 0) add(x + dx, y, z + dz);
   for (let i = 0; i < queue.length; i++) {
     const b = queue[i];
     for (const [dx, dy, dz] of NLOG) {
       const a = b.x + dx, c = b.y + dy, e = b.z + dz;
       if (c < y || Math.max(Math.abs(a - x), Math.abs(e - z)) > MAX_REACH) continue;
-      if (logs.has(k(a, c, e))) continue;
-      const id = world.getBlock(a, c, e);
-      if (!isTreeLog(id)) continue;
-      // Une bûche qui descend sous le pied appartient à autre chose (arbre voisin, construction).
-      if (c === y && isTreeLog(world.getBlock(a, c - 1, e))) return null;
-      logs.set(k(a, c, e), { x: a, y: c, z: e, num: id });
+      add(a, c, e);
       if (logs.size > MAX_LOGS) return null;
-      queue.push(logs.get(k(a, c, e)));
     }
   }
 
@@ -95,7 +94,7 @@ export function findTree(world, x, y, z, num) {
     for (const [dx, dy, dz] of N6) {
       const a = b.x + dx, c = b.y + dy, e = b.z + dz;
       const key = k(a, c, e);
-      if (c < MIN_Y || own.has(key) || logs.has(key) || key === k(x, y, z)) continue;
+      if (c < Math.max(MIN_Y, y - LEAF_DISTANCE) || own.has(key) || logs.has(key) || key === k(x, y, z)) continue;
       const id = world.getBlock(a, c, e);
       if (isTreeLog(id)) { foreign.set(key, { x: a, y: c, z: e }); continue; }
       if (!isTreeLeaf(id)) continue;

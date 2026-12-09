@@ -449,6 +449,8 @@ export class Player {
         this.velocity.y -= GRAVITY * dt;
         this.velocity.y *= Math.pow(AIR_DRAG_PER_TICK, dt * 20);
       }
+      // Lévitation (projectile du clapet) : on monte doucement, sans pouvoir redescendre.
+      if (this.vitals.hasEffect('levitation')) this.velocity.y += (1.8 - this.velocity.y) * Math.min(1, dt * 6);
     }
 
     const before = this.position.clone();
@@ -683,7 +685,7 @@ export class Player {
     // Blocs utilisables (sauf accroupi, pour pouvoir poser contre).
     if (tg && !this.sneaking) {
       if (useBlock({ world: this.world, player: this, x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id })) return;
-      if (tg.id === BLOCK.ETABLI) { this.onOpenScreen('etabli'); return; }
+      if (BLOCK_DEFS[tg.id].key === 'etabli') { this.onOpenScreen('etabli'); return; }
       // Tailleur de pierre, meule, enclume, table de forge (src/gameplay/stations.js).
       const station = stationOf(tg.id);
       if (station) { this.onOpenScreen(station, { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z }); return; }
@@ -808,7 +810,7 @@ export class Player {
     this.actionCooldown = CREATIVE_REPEAT;
     events.emit('block:break', { x: p.x, y: p.y, z: p.z, num: id, by: 'player', world: this.world });
     blockBroken({ world: this.world, player: this, x: p.x, y: p.y, z: p.z, num: id });
-    // Pied d'un tronc cassé à la hache : tout l'arbre tombe (gameplay/abattage.js, render/treeFall.js).
+    // Bûche d'un tronc cassée à la hache : tout ce qui est au-dessus tombe (gameplay/abattage.js, render/treeFall.js).
     fellTree(this, p.x, p.y, p.z, id);
 
     // Malle de voyage : elle part avec tout son contenu, dans un seul objet.

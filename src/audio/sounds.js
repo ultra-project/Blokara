@@ -1,7 +1,7 @@
 // Branchement des bruitages sur le bus d'événements (src/events.js) : chaque événement du jeu
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
-import { fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
+import { vibrationSound, sniffSound, guetteurRoarSound, sonicChargeSound, sonicBoomSound, windSound, creakSound, crumbleSound, shellShotSound, shellPopSound, fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
   clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, treeCreakSound, treeCrashSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
@@ -113,6 +113,21 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('trader:arrive', (e) => engine.play('trader:arrive', traderBellSound, null, { category: 'creatures', x: e.x, y: e.y + 1, z: e.z, priority: P.high, maxDistance: 64 })),
     events.on('mob:puff', (e) => engine.play('mob:puff', puffSound, { inflate: e.inflate }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('mob:metamorph', (e) => engine.play('mob:metamorph', metamorphSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('guetteur:sense', (e) => engine.play('guetteur:sense', vibrationSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('guetteur:sniff', (e) => engine.play('guetteur:sniff', sniffSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('guetteur:roar', (e) => engine.play('guetteur:roar', guetteurRoarSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('sonic:start', (e) => engine.play('sonic:start', sonicChargeSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('sonic:boom', (e) => engine.play('sonic:boom', sonicBoomSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('wind:shoot', (e) => engine.play('wind:shoot', windSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('wind:throw', (e) => engine.play('wind:throw', windSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('wind:burst', (e) => engine.play('wind:burst', windSound, { burst: true }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('souche:creak', (e) => engine.play('souche:creak', creakSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.low })),
+    events.on('souche:freeze', (e) => engine.play('souche:freeze', creakSound, { long: true }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('souche:shrug', (e) => engine.play('souche:shrug', creakSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('souche:crumble', (e) => engine.play('souche:crumble', crumbleSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('clapet:fire', (e) => engine.play('clapet:fire', shellShotSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('bullet:pop', (e) => engine.play('bullet:pop', shellPopSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('clapet:teleport', (e) => engine.play('clapet:teleport', shellPopSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('fang:rise', (e) => engine.play('fang:rise', fangSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('mob:cast', (e) => engine.play('mob:cast', castSound, { spell: e.spell }, { category: 'creatures', x: e.x, y: e.y + 1.5, z: e.z, priority: P.high })),
     events.on('vex:summoned', (e) => engine.play('vex:summoned', vexSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),

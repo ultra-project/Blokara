@@ -15,6 +15,7 @@ import {
 } from './ai.js';
 import { SwoopGoal, LucineGoal, LurkGoal, StingGoal } from './ai-inventees.js';
 import { ConjureGoal, VexGoal, LaserGoal } from './ai-illageois.js';
+import { GuetteurGoal, SniffGoal, GustGoal, StumpGoal, ShellGoal, SONIC_CHARGE } from './ai-profondeurs.js';
 import { BLOCK } from '../world/blocks.js';
 import { events } from '../events.js';
 import { MIN_Y } from '../world/constants.js';
@@ -56,6 +57,11 @@ function buildGoals(m) {
   if (s.conjures) return [new ConjureGoal(m), new WanderGoal(m), ...look()];
   if (s.vex) return [new VexGoal(m)];
   if (s.laser) return [new LaserGoal(m)];
+  // Lot 6d : guetteur des abîmes, bourrasque, souche errante, clapet.
+  if (s.blind) return [new GuetteurGoal(m), new SniffGoal(m)];
+  if (s.gusts) return [new GustGoal(m), new WanderGoal(m), ...look()];
+  if (s.stump) return [new StumpGoal(m)];
+  if (s.shellMob) return [new ShellGoal(m)];
   // Créatures inventées.
   if (s.swoops) return [new SwoopGoal(m)];
   if (s.collects) return [new LucineGoal(m)];
@@ -159,6 +165,12 @@ export class Mob {
     this.roarCooldown = 0;        // saccageur : attente avant le prochain rugissement
     this.dashTicks = 0;           // nautile monté : ruée en cours
     this.dashCooldown = 0;        // nautile monté : attente avant la prochaine ruée
+    this.sniffTicks = 0;          // guetteur : il renifle l'air
+    this.anger = 0;               // guetteur : colère accumulée par les vibrations (0 à 100)
+    this.frozen = false;          // souche errante : figée sous le regard du joueur
+    this.heart = null;            // souche errante : position de son cœur sylvestre
+    this.open = 0;                // clapet : ouverture du couvercle (0 à 1)
+    this.closedTicks = 0;         // clapet : reste fermé après un coup
 
     this.body = new Body(base.width, base.height);
     this.body.position.set(x, y, z);
@@ -765,7 +777,7 @@ export class Mob {
 
   /** Dégâts d'environnement (chute, feu, lave, asphyxie) : pas d'invulnérabilité ni de recul. */
   damage(amount) {
-    if (this.dead || amount <= 0) return;
+    if (this.dead || amount <= 0 || this.base.invulnerable) return;
     this.hp -= amount;
     this.flash = 0.25;
     const p = this.position;
@@ -779,6 +791,20 @@ export class Mob {
    */
   hurt(amount, dir, { critical = false, attacker = null, knockback = 1 } = {}) {
     if (this.dead || this.removed || this.hurtTime > 0) return false;
+    if (this.base.invulnerable) {
+      // Souche errante : les coups ne lui font rien (seul son cœur peut l'abattre).
+      this.hurtTime = INVULNERABLE;
+      const p = this.position;
+      events.emit('souche:shrug', { mob: this, x: p.x, y: p.y + this.spec.height * 0.6, z: p.z });
+      if (attacker === this.ctx?.player) this.provoke?.(attacker);
+      return false;
+    }
+    if (this.base.shellMob) {
+      // Clapet : fermé, sa coquille encaisse presque tout ; touché, il se referme un instant.
+      if (this.open < 0.3) amount *= 0.2;
+      this.closedTicks = 30;
+      if (this.hp - amount < this.maxHp / 2 && this.hp - amount > 0) events.emit('clapet:hurt', { mob: this });
+    }
     this.hp -= amount;
     this.hurtTime = INVULNERABLE;
     this.flash = critical ? 0.45 : 0.3;
@@ -901,8 +927,9 @@ export class Mob {
       hanging: this.hanging, inWater: b.inWater, vy: b.velocity.y, speed,
       fuse: s.explodes ? this.fuse / (s.fuse * 20) : 0, baby: this.baby,
       cast: this.castTicks > 0 ? 1 : 0, roar: this.roarTicks > 0 ? Math.min(1, this.roarTicks / 6) : 0,
-      charge: this.chargeTicks / (s.laser ? 60 : 20), barter: this.barterTicks > 0 ? 1 : 0, cold: this.cold,
+      charge: this.chargeTicks / (s.laser ? 60 : s.sonic ? SONIC_CHARGE : 20), barter: this.barterTicks > 0 ? 1 : 0, cold: this.cold,
       counsel: this.counselTicks > 0 ? 1 : 0,
+      open: this.open, sniff: this.sniffTicks > 0 ? 1 : 0, frozen: this.frozen ? 1 : 0, anger: this.anger / 100,
       holding: this.heldBlock != null ? 1 : 0,
     });
 
@@ -981,6 +1008,12 @@ export class Mob {
       const k = Math.min(1, this.chargeTicks / 20);
       glow *= 1 + k * (s.hovers ? 1.5 : 0.8) + (s.hovers ? Math.sin(time * 9 + this.id) * 0.15 : 0);
     }
+    if (s.blind) {
+      // Guetteur : les âmes de sa poitrine battent comme un cœur, plus vite quand il est en colère.
+      const bpm = 0.9 + this.anger / 40 + (this.target ? 1.2 : 0), ph = (time * bpm) % 1;
+      glow *= 0.6 + (ph < 0.12 ? 1.6 : ph > 0.22 && ph < 0.32 ? 1.0 : 0) + Math.min(1, this.chargeTicks / SONIC_CHARGE) * 2;
+    }
+    if (s.stump) glow *= this.frozen ? 0.25 : 1.5; // les yeux de résine s'éteignent quand on la regarde
     if (s.vex) glow *= 1 + Math.min(1, this.chargeTicks / 20) * 1.6; // le tourmentin rougeoie quand il fonce
     if (s.laser && this.chargeTicks > 0) glow *= 1 + Math.min(1, this.chargeTicks / 60) * 1.2; // l'œil s'allume avant le rayon
     if (this.cureTicks > 0) glow *= 1.6 + Math.sin(time * (6 + this.shudder * 10)) * 0.6; // lueur dorée qui bat
