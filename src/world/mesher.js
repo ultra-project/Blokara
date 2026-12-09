@@ -26,6 +26,7 @@
 import { STATION_MODELS, STATION_VARIANT, stationRole } from './stationModels.js';
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS, BLOCK_STYLE } from './blocks.js';
 import { CATCH } from './flammability.js';
+import { TEX_SET, texVariant } from './blockTextures.js';
 const PATTERN_COUNT = PATTERNS.length;
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
@@ -711,6 +712,10 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
             type = end ? FACE_TOP : FACE_SIDE;
             const rot = !end && (ba === 1 || (ba === 2 && dx !== 0));
             pat = def.patternId + VARIANT * (end ? (FRONT[id] === f ? 8 : 6) : 6 + (rot ? 1 : 0));
+          } else if (TEX_SET[id] >= 0) {
+            // Texture peinte (blockTextures.js) : motif 'none' et numéro de tuile ; bottes couchées comprises.
+            const rot = axis !== 0 && which === 'side' && (axis === 1 || dx !== 0);
+            pat = VARIANT * texVariant(id, f, rot, axis !== 0 ? which : null);
           } else pat += VARIANT * (WOOD[id] + (FRONT[id] === f ? 1 : 0));
           const base = def[which];
           const start = solid.pos.length / 3;
@@ -749,7 +754,8 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
  * (force le type de face), skip (masque de faces à ne pas dessiner).
  */
 function pushBox(t, def, x, y, z, b, tint, o) {
-  const pattern = o?.pattern ?? def.patternId;
+  const tex = o?.pattern === undefined && o?.variant === undefined && TEX_SET[def.num] >= 0; // escaliers, dalles, tapis…
+  const pattern = tex ? 0 : o?.pattern ?? def.patternId;
   const flame = o?.type === FACE_FLAME;
   for (let f = 0; f < 6; f++) {
     if (o?.skip && (o.skip >> f) & 1) continue;
@@ -765,7 +771,7 @@ function pushBox(t, def, x, y, z, b, tint, o) {
     }
     const front = lightAt(bx, by, bz);
     const color = o?.color ?? def[face.which];
-    const variant = o?.variant === undefined ? WOOD[def.num] : typeof o.variant === 'function' ? o.variant(f) : o.variant;
+    const variant = tex ? texVariant(def.num, f) : o?.variant === undefined ? WOOD[def.num] : typeof o.variant === 'function' ? o.variant(f) : o.variant;
     const infoX = pattern + VARIANT * variant;
     const type = o?.type ?? face.type;
     const start = t.pos.length / 3;
