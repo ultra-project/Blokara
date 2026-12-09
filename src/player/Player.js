@@ -365,13 +365,15 @@ export class Player {
     this.sneaking = false;
   }
 
-  /** Descend du véhicule, posé juste au-dessus. */
+  /** Descend du véhicule : sur la berge ou à côté de la voie si possible, sinon juste au-dessus. */
   dismount() {
     const v = this.vehicle;
     if (!v) return;
     this.vehicle = null;
     if (v.rider === this) v.rider = null;
-    this.position.set(v.position.x, v.position.y + v.spec.height + 0.05, v.position.z);
+    const spot = v.exitSpot && this.world?.getBlock ? v.exitSpot((x, y, z) => this.world.getBlock(x, y, z)) : null;
+    if (spot) this.position.set(spot.x, spot.y, spot.z);
+    else this.position.set(v.position.x, v.position.y + v.spec.height + 0.05, v.position.z);
     this.velocity.set(0, 0, 0);
     this.fallDistance = 0;
     events.emit('vehicle:dismount', { type: v.type });

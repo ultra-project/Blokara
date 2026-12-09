@@ -524,6 +524,8 @@ export class PlayerView {
     if (!g.visible) { this.bodyYaw = p.yaw; return; }
     // Le corps suit le regard avec retard (et tout de suite quand on marche).
     if (p.vehicle?.saddled) this.bodyYaw = p.vehicle.yaw + Math.PI; // en selle : face à l'encolure
+    // Dans une barque, face à l'étrave ; dans un wagonnet, le corps suit le regard (on s'y tourne).
+    else if (p.vehicle?.type === 'bateau') this.bodyYaw = (p.vehicle.shown?.yaw ?? p.vehicle.yaw) + Math.PI;
     // En fouillant, le corps se tourne vers le coffre (la tête suit toujours le regard).
     if (this.rummage > 0.01 && this.chestAt) {
       const want = Math.atan2(-(this.chestAt.x - p.position.x), -(this.chestAt.z - p.position.z));
@@ -532,10 +534,13 @@ export class PlayerView {
     }
     let diff = Math.atan2(Math.sin(p.yaw - this.bodyYaw), Math.cos(p.yaw - this.bodyYaw));
     const limit = 0.9;
-    if (Math.abs(diff) > limit && this.rummage < 0.5) { this.bodyYaw += diff - Math.sign(diff) * limit; diff = Math.sign(diff) * limit; }
-    const turn = Math.min(1, dt * (this.walkAmount > 0.1 ? 10 : 2));
+    const boat = p.vehicle?.type === 'bateau';
+    if (boat) diff = Math.max(-1.3, Math.min(1.3, diff)); // assis dans la barque : seule la tête tourne
+    else if (Math.abs(diff) > limit && this.rummage < 0.5) { this.bodyYaw += diff - Math.sign(diff) * limit; diff = Math.sign(diff) * limit; }
+    const turn = boat ? 0 : Math.min(1, dt * (this.walkAmount > 0.1 ? 10 : 2));
     this.bodyYaw += diff * turn;
     diff = Math.atan2(Math.sin(p.yaw - this.bodyYaw), Math.cos(p.yaw - this.bodyYaw));
+    if (boat) diff = Math.max(-1.3, Math.min(1.3, diff));
     g.position.copy(p.position);
     if (p.sneaking) g.position.y -= 0.12;
     g.position.y -= 0.1 * smooth(this.rummage); // genoux un peu fléchis au-dessus du coffre
@@ -552,6 +557,9 @@ export class PlayerView {
       bowRelease: releaseFollow(this.releaseT) * this.releasePower,
       load: this.pose.load * (1 + Math.sin(time * 30) * 0.04), block: this.pose.block,
       ride: p.vehicle?.saddled ? 1 : 0,
+      seat: p.vehicle && !p.vehicle.saddled ? 1 : 0,
+      row: p.vehicle?.type === 'bateau' ? Math.min(1, Math.max(Math.abs(p.vehicle.oars.pl), Math.abs(p.vehicle.oars.pr)) * 1.5) : 0,
+      rowPhase: p.vehicle?.type === 'bateau' ? (p.vehicle.oars.l + p.vehicle.oars.r) / 2 : 0,
       rummage: smooth(this.rummage), grab: rummageGrab(this.grab), grabSide: this.grabSide,
     });
     const k = 0.22 + 0.9 * this.light;
