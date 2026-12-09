@@ -10,6 +10,7 @@ import { planQuarry, planShaft, QUARRY_REGION, QUARRY_EXTENT, SHAFT_REGION } fro
 import { planPyramid, PYRAMID_REGION, PYRAMID_EXTENT } from './pyramid.js';
 import { planTemple, TEMPLE_REGION, TEMPLE_EXTENT } from './asie.js';
 import { planTreasure, TREASURE_REGION } from './tresor.js';
+import { planTrialHall, TRIAL_REGION } from './epreuves.js';
 
 /**
  * Butin souhaité des coffres de structure, par type (`loot` de chaque coffre). Ce module ne remplit
@@ -17,6 +18,17 @@ import { planTreasure, TREASURE_REGION } from './tresor.js';
  * rolls : nombre de tirages [min, max] ; chaque entrée : objet, quantité [min, max], poids.
  */
 export const LOOT_TABLES = {
+  epreuves: {
+    rolls: [3, 6],
+    entries: [
+      { item: 'fleche', count: [4, 12], weight: 12 }, { item: 'pain', count: [1, 4], weight: 10 },
+      { item: 'charge_vent', count: [2, 6], weight: 8 }, { item: 'lingot_cuivre', count: [2, 6], weight: 10 },
+      { item: 'lingot_fer', count: [1, 3], weight: 6 }, { item: 'emeraude', count: [1, 4], weight: 6 },
+      { item: 'cle_epreuves', count: [1, 1], weight: 3 }, { item: 'pomme_doree', count: [1, 1], weight: 2 },
+      { item: 'motif_bourrasque', count: [1, 1], weight: 1 }, { item: 'ornement_vents', count: [1, 1], weight: 1 },
+      { item: 'carte_epreuves', count: [1, 1], weight: 1 },
+    ],
+  },
   tresor: {
     rolls: [5, 9],
     entries: [
@@ -164,6 +176,7 @@ const KINDS = [
   { name: 'village', region: VILLAGE_REGION, extent: 64, plan: planVillage },
   { name: 'temple', region: TEMPLE_REGION, extent: TEMPLE_EXTENT, plan: planTemple },
   { name: 'tresor', region: TREASURE_REGION, extent: 1, plan: planTreasure },
+  { name: 'epreuves', region: TRIAL_REGION, extent: 10, plan: planTrialHall },
 ];
 
 // Structures de surface : leur zone `clear` (ou leur emprise) reste sans arbres. Leur emprise de

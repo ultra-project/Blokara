@@ -1,6 +1,25 @@
 // Masques 16×16 d'objets précis (papier, marteau de juge, armures, nourriture…), même légende que icons.js.
 // k = encre, b = ligne bleue, W = ombre du papier, y/Y = or, l/L = feuillage.
 export const MASKS_OBJETS = {
+  // Clé des épreuves : anneau serti d'une gemme (p), tige en biais et deux dents en bout.
+  cle_epreuves: [
+    '...oooo.........',
+    '..oHHHho........',
+    '.oHhDDhho.......',
+    'oHhDoohhho......',
+    'oHDoppoHDo......',
+    'oHDopPoHDo......',
+    'ohhhooHhDo......',
+    '.ohhHHhDDo......',
+    '..ohDDDohho.....',
+    '...oooo.ohho....',
+    '.........oHho...',
+    '........oHDDho..',
+    '.......ohDooHho.',
+    '........oooHDDho',
+    '.........ohDooho',
+    '..........oo..o.',
+  ],
   // Carte d'exploration : parchemin roulé aux deux bouts, chemin pointillé et croix (p) de la destination.
   carte_explo: [
     '................',

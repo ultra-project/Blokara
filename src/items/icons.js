@@ -1297,6 +1297,40 @@ export function stationPixel(kind, role, face, x, y) {
     if (role === 2) return Math.hypot((x % 4) + 0.5 - 2, (y % 4) + 0.5 - 2) > 1.6 ? [0.24, 0.17, 0.1] : [0.66, 0.5, 0.31];
     return mul([0.3, 0.21, 0.13], (x + y) % 3 === 0 ? 0.7 : g);
   }
+  if (kind >= 17 && kind <= 19) {
+    const n = 0.85 + 0.3 * hashPix(x >> 1, y >> 1, 131 + kind);
+    const q = { x: x % 16, y: y % 16 };
+    if (kind === 17) {
+      const iron = mul([0.13, 0.13, 0.15], n * g);
+      if (role === 5) return q.x % 3 && q.y % 3 && q.x > 1 && q.x < 14 && q.y > 1 && q.y < 14 ? [0.02, 0.015, 0.02] : mul(iron, 1.2);
+      if (role === 3) return mul(iron, (x + y) % 2 ? 1.25 : 0.95);
+      return mul(iron, role === 4 ? 1.3 : role === 2 ? 1.2 : 1);
+    }
+    const tuff = [0.36, 0.37, 0.33], cu0 = [0.74, 0.43, 0.27], cold = [0.24, 0.42, 0.62];
+    const cu = mul(hashPix(x >> 2, y >> 2, 141) > 0.7 ? [0.3, 0.6, 0.5] : cu0, n * g);
+    const fun = kind === 18 ? role >= 8 : role >= 7;
+    const bricks = (t) => {
+      const row = Math.floor(y / 4), sx = x + (row % 2) * 4;
+      return y % 4 === 0 || sx % 8 === 0 ? mul(t, 0.55) : mul(t, (0.8 + 0.3 * hashPix(sx >> 3, row, 151)) * g);
+    };
+    if ((kind === 18 && role === 0) || (kind === 19 && (role === 0 || role === 10))) return bricks(role === 10 ? [0.3, 0.36, 0.42] : tuff);
+    if (kind === 18) {
+      if (role === 10 || role === 9) return mul([0.5, 0.5, 0.55], g);
+      if (role >= 5 && role !== 9 && role !== 10) {
+        const d = Math.hypot(q.x - 7.5, (q.y - 7.5) * 1.6);
+        const glow = fun ? [0.4, 0.8, 1] : [1, 0.62, 0.18];
+        if (d < 6.2) return (role === 6 || role === 11) && d < 5.2 && d > 1.6 ? glow : (role === 5 || role === 8) && Math.abs(q.y - 7.5) < 0.8 ? mul(glow, 0.6) : [0.12, 0.1, 0.09];
+        return cu;
+      }
+      return mul(cu, role === 3 && y % 2 ? 1.15 : 1);
+    }
+    if (role === 2 || role === 3 || role === 4 || role === 11) return mul(role === 11 ? [0.45, 0.5, 0.6] : cu, role === 4 ? 0.75 : 1.05);
+    const open = role === 5 || role === 8, empty = role === 6 || role === 9;
+    if (q.x < 2 || q.x > 13 || y < 2 || y > 13) return mul(cu, 1.15);
+    if (y >= 8 && y <= 12) return q.x % 3 === 1 || y === 8 || y === 12 ? mul(cu, 1.25) : open ? (fun ? [0.45, 0.85, 1] : [1, 0.8, 0.35]) : empty ? [0.06, 0.06, 0.06] : [0.1, 0.09, 0.08];
+    if (Math.hypot(q.x - 7.5, y - 4.5) < 3) return fun ? [0.86, 0.84, 0.76] : [0.85, 0.66, 0.32];
+    return cu;
+  }
   if (kind === 13) {
     const walnut = [0.26, 0.14, 0.075], alu = [0.72, 0.74, 0.77];
     const r = Math.hypot((x % 16) + 0.5 - 8, (y % 16) + 0.5 - 8);
@@ -1415,7 +1449,7 @@ function drawStationIcon(ctx, def) {
       const c = boxStyleColor(sdef, b[6]);
       return c && (b[6] !== 'flame' || (x + y * 3) % 5 !== 0) ? c.map((v) => Math.min(1, v * (b[6] === 'flame' ? 1.15 : 1))) : null;
     }
-    return stationPixel(model.kind, stationRole(model, b[6], f, 4, alongX) + stationOffset(model, def), face, x, y);
+    return stationPixel(model.kind, stationRole(model, b[6], f, 4, alongX, def.state) + stationOffset(model, def), face, x, y);
   });
 }
 
@@ -1991,7 +2025,7 @@ function drawBlockIcon(ctx, def) {
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
     case 'chest': drawChestIcon(ctx, def); return;
     case 'workbench': drawWorkbenchIcon(ctx, def); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': drawStationIcon(ctx, def); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': case 'spawner': case 'trial_spawner': case 'vault': drawStationIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }

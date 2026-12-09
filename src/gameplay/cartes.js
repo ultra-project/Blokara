@@ -8,7 +8,7 @@ import { events } from '../events.js';
 
 /** Sorte de lieu → nom affiché sur la carte. */
 export const EXPLORE_NAMES = {
-  tresor: 'Trésor enfoui', pyramide: 'Pyramide du désert', temple: 'Sanctuaire', carriere: 'Carrière abandonnée',
+  tresor: 'Trésor enfoui', pyramide: 'Pyramide du désert', temple: 'Sanctuaire', carriere: 'Carrière abandonnée', epreuves: 'Salle des épreuves',
 };
 /** Rayons de recherche successifs (blocs) : le plus proche dans la première boîte qui en contient. */
 export const SEARCH_RADII = [320, 720, 1440];

@@ -30241,6 +30241,88 @@
    },
    "infests": "lepisme",
    "toolLevel": null
+  },
+  {
+   "id": "blokara:generateur_creatures",
+   "key": "generateur_creatures",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 5,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 1,
+   "gravity": false,
+   "colors": {
+    "top": "#26262c",
+    "side": "#222228",
+    "bottom": "#1c1c22"
+   },
+   "model": "spawner"
+  },
+  {
+   "id": "blokara:generateur_epreuves",
+   "key": "generateur_epreuves",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 50,
+   "resistance": 50,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 4,
+   "gravity": false,
+   "colors": {
+    "top": "#b0683e",
+    "side": "#5c5d55",
+    "bottom": "#4a4b45"
+   },
+   "model": "trial_spawner",
+   "states": {
+    "etat": [
+     "veille",
+     "actif",
+     "repos"
+    ],
+    "funeste": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:coffre_fort",
+   "key": "coffre_fort",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 50,
+   "resistance": 50,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 3,
+   "gravity": false,
+   "colors": {
+    "top": "#b0683e",
+    "side": "#5c5d55",
+    "bottom": "#4a4b45"
+   },
+   "model": "vault",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "etat": [
+     "ferme",
+     "ouvert",
+     "vide"
+    ],
+    "funeste": [
+     false,
+     true
+    ]
+   }
   }
  ]
 }
