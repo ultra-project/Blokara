@@ -31,7 +31,7 @@
 // vide, liquide ou occupée par un bloc non solide (plante, torche), qu'il casse au passage.
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, withState } from './blocks.js';
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y, MAX_Y } from './constants.js';
-import { hasRandomTick, randomTick, scheduledTick, neighborChanged } from './behaviors.js';
+import { hasRandomTick, randomTick, scheduledTick, neighborChanged, tickOnSet } from './behaviors.js';
 import { events } from '../events.js';
 
 export const TICKS_PER_SECOND = 20;
@@ -372,6 +372,7 @@ export class Simulation {
     const kind = KIND[num];
     if (kind === KIND_LAVA) { if (this.mixLava(x, y, z, num)) return; }
     if (kind !== 0) this.scheduleTick(x, y, z, kind === KIND_GRAVITY ? GRAVITY_DELAY : kind === KIND_WATER ? WATER_TICK_RATE : this.lavaRate());
+    else if (num > 0) { const d = tickOnSet(num); if (d) this.scheduleTick(x, y, z, d); }
     const world = this.world;
     for (let i = 0; i < 6; i++) {
       const nx = x + N6[i][0], ny = y + N6[i][1], nz = z + N6[i][2];

@@ -2,7 +2,7 @@
 // (entrée, combustible, sortie ; 10 s par objet, §6.2). Indexés par position "x,y,z".
 import { smeltResult, fuelValue, SMELT_SECONDS } from './crafting.js';
 import { maxStack, getItem } from '../items/items.js';
-import { BLOCK_DEFS, BLOCK_COUNT } from '../world/blocks.js';
+import { BLOCK_DEFS, BLOCK_COUNT, withState } from '../world/blocks.js';
 import { newBrewingStand, tickBrewingStand } from './potions.js';
 import { SMELT_XP } from './xp.js';
 
@@ -102,10 +102,13 @@ export class BlockEntities {
     return be ? be.slots.filter(Boolean) : [];
   }
 
-  tick(dt) {
-    for (const be of this.map.values()) {
-      if (be.type === 'fourneau') tickFurnace(be, dt);
-      else if (be.type === 'alambic') tickBrewingStand(be, dt);
+  /** `world` (facultatif) : les fourneaux y passent à l'état allumé (`lit`) pendant la combustion. */
+  tick(dt, world = null) {
+    for (const [k, be] of this.map) {
+      if (be.type === 'fourneau') {
+        tickFurnace(be, dt);
+        if (world && (be.burn > 0) !== !!be.lit) syncFurnaceLit(world, k, be);
+      } else if (be.type === 'alambic') tickBrewingStand(be, dt);
     }
   }
 
@@ -118,6 +121,17 @@ export class BlockEntities {
     if (!Array.isArray(list)) return;
     for (const { k, ...be } of list) this.map.set(k, be);
   }
+}
+
+/** Met le bloc du fourneau à l'état allumé ou éteint selon sa combustion (bouche rougeoyante, lumière). */
+export function syncFurnaceLit(world, k, be) {
+  const lit = be.burn > 0;
+  const [x, y, z] = k.split(',').map(Number);
+  const num = world.getBlock(x, y, z);
+  const d = BLOCK_DEFS[num];
+  if (!d || d.state.lit === undefined) { be.lit = lit; return; }
+  if (d.state.lit !== lit && !world.setBlock(x, y, z, withState(num, { lit }))) return; // chunk pas chargé : on réessaiera
+  be.lit = lit;
 }
 
 /** Un pas de simulation d'un fourneau. Exporté pour les tests. */

@@ -1,5 +1,5 @@
 // Comportements des blocs de la Fournaise : pousse de la verrue ardente, récolte de la verrue mûre,
-// feu (allumage au briquet, extinction hors de la roche ardente), briquet sur l'obsidienne (portail,
+// feu (allumage au briquet), briquet sur l'obsidienne (portail,
 // sinon du feu). Les conditions de support (verrue sur sable des âmes, champignons sur champylium,
 // feu sur bloc plein) sont dans canSurvive (blocks-behaviors.js).
 import { registerRandomTick, registerBreak, registerUse } from '../world/behaviors.js';
@@ -30,12 +30,7 @@ registerBreak(WART, (ctx) => {
   p.spawnDrop(ctx.x + 0.5, ctx.y + 0.5, ctx.z + 0.5, { id: 'verrue_ardente', count: 1 + Math.floor(Math.random() * 3) });
 });
 
-// Le feu brûle sans fin sur la roche ardente et le magma ; ailleurs il finit par s'éteindre.
-const ETERNAL = new Set([BLOCK.ROCHE_ARDENTE, BLOCK.MAGMA]);
-registerRandomTick('feu', ({ world, x, y, z, rng }) => {
-  if (ETERNAL.has(world.getBlock(x, y - 1, z))) return;
-  if ((rng ?? Math.random)() < 0.35) world.setBlock(x, y, z, BLOCK.AIR);
-});
+// La vie du feu (propagation, extinction, feu éternel sur la roche ardente) est dans fire.js.
 
 /** Pose du feu dans la case devant la face visée (briquet). Rend true si le feu est posé. */
 export function igniteAt(world, x, y, z) {

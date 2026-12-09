@@ -573,7 +573,20 @@
     "top": "#6f6f6f",
     "side": "#737373",
     "bottom": "#6f6f6f"
-   }
+   },
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "lit": [
+     false,
+     true
+    ]
+   },
+   "lightWhenLit": 13
   },
   {
    "id": "blokara:coffre",
@@ -21776,7 +21789,20 @@
     "top": "#5c5d63",
     "side": "#4e4f55",
     "bottom": "#46474c"
-   }
+   },
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "lit": [
+     false,
+     true
+    ]
+   },
+   "lightWhenLit": 13
   },
   {
    "id": "blokara:fumoir",
@@ -21793,7 +21819,20 @@
     "top": "#6a4a30",
     "side": "#5a5552",
     "bottom": "#4e4a48"
-   }
+   },
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "lit": [
+     false,
+     true
+    ]
+   },
+   "lightWhenLit": 13
   },
   {
    "id": "blokara:tailleur_pierre",

@@ -744,7 +744,7 @@ function frame() {
   }
   view.update(dt, elapsed);
   portalOpening.update(dt);
-  blockEntities.tick(dt);
+  blockEntities.tick(dt, world);
   // Pendant un chargement (écran titre ou arrivée dans une dimension), les workers sont relancés
   // dès qu'ils rendent un résultat, sans attendre l'image suivante.
   world.setEager(readyTime === null || !!arrival);
