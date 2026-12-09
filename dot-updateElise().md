@@ -1,18 +1,29 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "Hud.js"
-location: "L182"
+community: "portalOpening.js"
+location: "L658"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/portalOpeningjs
 ---
 
 # .updateElise()
 
 ## Connections
-- [[dot-update()_19]] - `calls` [EXTRACTED]
-- [[Hud]] - `method` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
+- [[dot-impactElise()]] - `calls` [EXTRACTED]
+- [[dot-once()]] - `calls` [EXTRACTED]
+- [[dot-sound()]] - `calls` [EXTRACTED]
+- [[dot-update()_12]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
+- [[easeOutBack()]] - `calls` [EXTRACTED]
+- [[phase()]] - `calls` [EXTRACTED]
+- [[portalOpenSound()]] - `indirect_call` [INFERRED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

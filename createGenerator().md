@@ -12,7 +12,7 @@ tags:
 # createGenerator()
 
 ## Connections
-- [[dot-constructor()_48]] - `calls` [EXTRACTED]
+- [[dot-constructor()_58]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `calls` [EXTRACTED]

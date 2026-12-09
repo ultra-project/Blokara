@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "ai-profondeurs.js"
-location: "L516"
+community: "enchantTable.js"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/enchantTablejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ExplodeGoal]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

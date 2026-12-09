@@ -1,25 +1,18 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "World"
-location: "L28"
+community: "Vehicle.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/Vehiclejs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[BlockEntities]] - `calls` [EXTRACTED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
-- [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

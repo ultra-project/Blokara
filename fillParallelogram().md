@@ -12,6 +12,7 @@ tags:
 # fillParallelogram()
 
 ## Connections
+- [[drawBeaconIcon()]] - `calls` [EXTRACTED]
 - [[drawChestIcon()]] - `calls` [EXTRACTED]
 - [[drawWorkbenchIcon()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]

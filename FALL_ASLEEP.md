@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "survie.test.js"
+community: "withState"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/withState
 ---
 
 # FALL_ASLEEP
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sleep.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/withState

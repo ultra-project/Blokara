@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "fonctionnels.js"
+community: "Player.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/Playerjs
 ---
 
 # CONTAINER_KEYS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

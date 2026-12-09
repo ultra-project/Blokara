@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/enchantTable.js"
 type: "code"
-community: "EnchantTables"
+community: "enchantTable.js"
 location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/enchantTablejs
 ---
 
 # shelfPositions()
 
 ## Connections
-- [[dot-acquire()_1]] - `calls` [EXTRACTED]
+- [[dot-acquire()]] - `calls` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

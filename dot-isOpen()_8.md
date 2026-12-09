@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "t"
-location: "L95"
+community: "Options.js"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Optionsjs
 ---
 
 # .isOpen()
 
 ## Connections
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

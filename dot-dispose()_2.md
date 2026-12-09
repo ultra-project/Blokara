@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "PortalOpening"
-location: "L210"
+community: "ParticleSystem"
+location: "L2129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/ParticleSystem
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[setPortalOpener()]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -1,17 +1,25 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "getItem"
+community: "blockIndex"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blockIndex
 ---
 
 # makeWorld()
 
 ## Connections
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[BlockEntities]] - `calls` [EXTRACTED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Goal"
-location: "L304"
+community: "Mob.js"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[SulfurGoal]] - `method` [EXTRACTED]
+- [[StumpGoal]] - `method` [EXTRACTED]
+- [[isWatched()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

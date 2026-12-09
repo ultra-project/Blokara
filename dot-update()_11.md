@@ -1,19 +1,21 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "survie.test.js"
-location: "L90"
+community: "Vehicle.js"
+location: "L170"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/survietestjs
+  - graphify/INFERRED
+  - community/Vehiclejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-remove()]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_53]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/INFERRED #community/Vehiclejs

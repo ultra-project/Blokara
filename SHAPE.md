@@ -12,6 +12,7 @@ tags:
 # SHAPE
 
 ## Connections
+- [[beaconBeams.js]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports` [EXTRACTED]
 - [[enchantTable.js]] - `imports` [EXTRACTED]

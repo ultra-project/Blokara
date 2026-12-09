@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "elise-defis.test.js"
+community: "blocs.test.js"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-defistestjs
+  - community/blocstestjs
 ---
 
 # isLiquid()
@@ -32,4 +32,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-defistestjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

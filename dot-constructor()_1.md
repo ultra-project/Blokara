@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "ChunkWriter"
-location: "L19"
+community: "Player.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/Playerjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/Playerjs

@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "InventoryScreen"
-location: "L561"
+location: "L603"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,11 +12,13 @@ tags:
 # .render()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
+- [[dot-clickBeacon()]] - `calls` [EXTRACTED]
 - [[dot-onCreativeKey()]] - `calls` [EXTRACTED]
 - [[dot-onMouseDown()]] - `calls` [EXTRACTED]
 - [[dot-paintOver()]] - `calls` [EXTRACTED]
+- [[dot-renderBeacon()]] - `calls` [EXTRACTED]
 - [[dot-renderBrewing()]] - `calls` [EXTRACTED]
 - [[dot-renderCursor()]] - `calls` [EXTRACTED]
 - [[dot-renderEnchant()]] - `calls` [EXTRACTED]

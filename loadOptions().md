@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Keybinds"
+community: "Options.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Optionsjs
 ---
 
 # loadOptions()
 
 ## Connections
-- [[dot-constructor()_20]] - `calls` [EXTRACTED]
+- [[dot-constructor()_109]] - `calls` [EXTRACTED]
 - [[Options.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

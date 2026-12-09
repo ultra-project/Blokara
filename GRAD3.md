@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "citadelle.js"
+community: "mulberry32"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/mulberry32
 ---
 
 # GRAD3
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[noise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

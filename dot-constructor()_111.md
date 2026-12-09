@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "buildGoals"
-location: "L79"
+community: "Quality.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Qualityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[levelIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

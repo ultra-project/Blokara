@@ -12,12 +12,12 @@ tags:
 # .land()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [EXTRACTED]
-- [[dot-constructor()_101]] - `calls` [EXTRACTED]
+- [[dot-add()_3]] - `calls` [EXTRACTED]
+- [[dot-constructor()_103]] - `calls` [EXTRACTED]
 - [[dot-frame()_1]] - `calls` [EXTRACTED]
 - [[dot-heatBand()]] - `calls` [EXTRACTED]
 - [[dot-spark()_1]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[rnd()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

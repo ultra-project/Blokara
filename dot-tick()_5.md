@@ -12,7 +12,7 @@ tags:
 # .tick()
 
 ## Connections
-- [[dot-pick()_2]] - `calls` [EXTRACTED]
+- [[dot-pick()]] - `calls` [EXTRACTED]
 - [[FlyGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FlyGoal

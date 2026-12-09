@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "withState"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/withState
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/withState

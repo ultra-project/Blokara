@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L203"
+community: "Player.js"
+location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/Playerjs
 ---
 
 # campfireResult()
@@ -18,4 +18,4 @@ tags:
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[stepCampfire()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

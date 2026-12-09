@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L57"
+community: "t"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/t
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-close()_5]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/t

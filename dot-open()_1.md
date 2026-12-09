@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "Keybinds"
-location: "L145"
+community: "WorldMap"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/WorldMap
 ---
 
 # .open()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[dot-recenter()]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/WorldMap

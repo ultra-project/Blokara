@@ -2,7 +2,7 @@
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
 community: "fonctionnels.js"
-location: "L211"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED

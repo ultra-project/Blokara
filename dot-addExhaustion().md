@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: ".step"
-location: "L54"
+community: ".applyPhysics"
+location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/step
+  - community/applyPhysics
 ---
 
 # .addExhaustion()
@@ -17,7 +17,7 @@ tags:
 - [[dot-attackEntity()]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [INFERRED]
 - [[dot-damage()]] - `calls` [EXTRACTED]
-- [[dot-tick()]] - `calls` [EXTRACTED]
+- [[dot-tick()_2]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/step
+#graphify/code #graphify/INFERRED #community/applyPhysics

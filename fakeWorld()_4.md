@@ -1,19 +1,17 @@
 ---
-source_file: "tests/portalOpening.test.js"
+source_file: "tests/coffres.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L14"
+community: "chestAnimations.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/chestAnimationsjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[neighborChanged()]] - `calls` [EXTRACTED]
-- [[portalOpening.test.js]] - `contains` [EXTRACTED]
-- [[scene()]] - `calls` [EXTRACTED]
+- [[coffres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

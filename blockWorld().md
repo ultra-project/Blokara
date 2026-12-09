@@ -1,12 +1,12 @@
 ---
 source_file: "tests/coffres.test.js"
 type: "code"
-community: "coffres.test.js"
+community: "chestAnimations.js"
 location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/coffrestestjs
+  - community/chestAnimationsjs
 ---
 
 # blockWorld()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[coffres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/coffrestestjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

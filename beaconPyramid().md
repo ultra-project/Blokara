@@ -1,0 +1,18 @@
+---
+source_file: "src/ui/InventoryScreen.js"
+type: "code"
+community: "InventoryScreen"
+location: "L95"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/InventoryScreen
+---
+
+# beaconPyramid()
+
+## Connections
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[InventoryScreen.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

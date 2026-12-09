@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-blocksTree()]] - `method` [EXTRACTED]
 - [[dot-chestsInChunk()]] - `method` [EXTRACTED]
-- [[dot-constructor()_104]] - `calls` [EXTRACTED]
-- [[dot-constructor()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_91]] - `calls` [EXTRACTED]
+- [[dot-constructor()_3]] - `method` [EXTRACTED]
 - [[dot-find()]] - `method` [EXTRACTED]
 - [[dot-place()]] - `method` [EXTRACTED]
 - [[dot-plan()]] - `method` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "enchanting.js"
-location: "L624"
+location: "L719"
 tags:
   - graphify/code
   - graphify/EXTRACTED

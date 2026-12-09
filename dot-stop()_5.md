@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "SlimeGoal"
-location: "L562"
+community: "LookAtPlayerGoal"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SlimeGoal
+  - community/LookAtPlayerGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SlimeGoal
+#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal

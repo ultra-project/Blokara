@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-damage()_1]] - `calls` [INFERRED]
+- [[dot-damage()_2]] - `calls` [INFERRED]
 - [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
 - [[dot-pickBlock()]] - `calls` [INFERRED]
 - [[dot-updateActions()]] - `calls` [INFERRED]
@@ -21,6 +21,6 @@ tags:
 - [[dot-useDurability()]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 - [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()_3]] - `calls` [INFERRED]
+- [[fakePlayer()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/damage

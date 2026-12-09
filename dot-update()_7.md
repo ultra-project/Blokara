@@ -1,18 +1,21 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "ParticlePool"
-location: "L98"
+community: "WorldMap"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticlePool
+  - community/WorldMap
 ---
 
 # .update()
 
 ## Connections
-- [[dot-kill()]] - `calls` [EXTRACTED]
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[dot-drawBase()]] - `calls` [EXTRACTED]
+- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[screenToWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticlePool
+#graphify/code #graphify/EXTRACTED #community/WorldMap

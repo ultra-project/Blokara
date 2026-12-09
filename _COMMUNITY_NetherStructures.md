@@ -10,7 +10,7 @@ members: 11
 ## Members
 - [[dot-blocksTree()_1]] - code - src/world/structures/nether/index.js
 - [[dot-chestsInChunk()_1]] - code - src/world/structures/nether/index.js
-- [[dot-constructor()_12]] - code - src/world/structures/nether/index.js
+- [[dot-constructor()_13]] - code - src/world/structures/nether/index.js
 - [[dot-find()_1]] - code - src/world/structures/nether/index.js
 - [[dot-namesAt()]] - code - src/world/structures/nether/index.js
 - [[dot-overlapsKind()]] - code - src/world/structures/nether/index.js
@@ -28,13 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_blockIndex]]
-- 2 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 2 edges to [[_COMMUNITY_citadelle.js]]
+- 4 edges to [[_COMMUNITY_NetherGenerator]]
+- 2 edges to [[_COMMUNITY_mulberry32]]
 - 2 edges to [[_COMMUNITY_ChunkWriter]]
+- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
 
 ## Top bridge nodes
-- [[NetherStructures]] - degree 12, connects to 2 communities
+- [[NetherStructures]] - degree 12, connects to 3 communities
 - [[dot-place()_1]] - degree 5, connects to 2 communities
 - [[dot-overlapsKind()]] - degree 5, connects to 1 community
 - [[dot-blocksTree()_1]] - degree 3, connects to 1 community

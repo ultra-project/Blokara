@@ -35,21 +35,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_blocks.js]]
+- 7 edges to [[_COMMUNITY_blockIndex]]
+- 6 edges to [[_COMMUNITY_crafting.js]]
 - 6 edges to [[_COMMUNITY_enchanting.js]]
-- 4 edges to [[_COMMUNITY_Player.js]]
-- 4 edges to [[_COMMUNITY_crafting.js]]
-- 4 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_Player.js]]
+- 5 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 2 edges to [[_COMMUNITY_dot-damage]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
-- 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_obtention.test.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_itemName]]
 
 ## Top bridge nodes
-- [[maxDurability()]] - degree 15, connects to 7 communities
-- [[stations.js]] - degree 33, connects to 6 communities
+- [[stations.js]] - degree 33, connects to 7 communities
+- [[maxDurability()]] - degree 15, connects to 5 communities
 - [[anvilResult()]] - degree 9, connects to 3 communities
 - [[ENCHANTMENTS]] - degree 3, connects to 2 communities
 - [[ANVIL_WEAR]] - degree 3, connects to 2 communities

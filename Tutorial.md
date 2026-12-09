@@ -12,17 +12,17 @@ tags:
 # Tutorial
 
 ## Connections
-- [[dot-active()]] - `method` [EXTRACTED]
+- [[dot-active()_2]] - `method` [EXTRACTED]
 - [[dot-advanceIfDone()]] - `method` [EXTRACTED]
-- [[dot-constructor()_21]] - `method` [EXTRACTED]
+- [[dot-constructor()_55]] - `method` [EXTRACTED]
 - [[dot-finish()_1]] - `method` [EXTRACTED]
 - [[dot-read()]] - `method` [EXTRACTED]
-- [[dot-render()_2]] - `method` [EXTRACTED]
+- [[dot-render()_6]] - `method` [EXTRACTED]
 - [[dot-restart()]] - `method` [EXTRACTED]
 - [[dot-skip()]] - `method` [EXTRACTED]
-- [[dot-start()_7]] - `method` [EXTRACTED]
-- [[dot-step()_1]] - `method` [EXTRACTED]
-- [[dot-update()_6]] - `method` [EXTRACTED]
+- [[dot-start()_21]] - `method` [EXTRACTED]
+- [[dot-step()_3]] - `method` [EXTRACTED]
+- [[dot-update()_14]] - `method` [EXTRACTED]
 - [[dot-write()]] - `method` [EXTRACTED]
 - [[Tutorial.js]] - `contains` [EXTRACTED]
 - [[keybinds.test.js]] - `imports` [EXTRACTED]

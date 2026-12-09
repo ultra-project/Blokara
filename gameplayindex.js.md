@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/index.js"
 type: "code"
-community: "events.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/getItem
 ---
 
 # gameplay/index.js
@@ -15,6 +15,8 @@ tags:
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
+- [[balise.js]] - `imports_from` [EXTRACTED]
+- [[balise.test.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.test.js]] - `imports_from` [EXTRACTED]
 - [[blocs.js]] - `imports_from` [EXTRACTED]
@@ -73,4 +75,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

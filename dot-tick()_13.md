@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "FollowPartnerGoal"
-location: "L893"
+community: "Vehicle.js"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowPartnerGoal
+  - community/Vehiclejs
 ---
 
 # .tick()
 
 ## Connections
-- [[FollowPartnerGoal]] - `method` [EXTRACTED]
-- [[findGround()]] - `calls` [EXTRACTED]
+- [[dot-tick()_53]] - `calls` [INFERRED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

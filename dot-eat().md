@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: ".step"
-location: "L83"
+community: ".applyPhysics"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/applyPhysics
 ---
 
 # .eat()
@@ -16,4 +16,4 @@ tags:
 - [[dot-updateActions()]] - `calls` [INFERRED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/applyPhysics

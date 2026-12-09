@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "events.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/eventsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/eventsjs

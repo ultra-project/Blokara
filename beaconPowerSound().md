@@ -1,0 +1,22 @@
+---
+source_file: "src/audio/synth.js"
+type: "code"
+community: "synth.js"
+location: "L1620"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/synthjs
+---
+
+# beaconPowerSound()
+
+## Connections
+- [[bindSoundEvents()]] - `indirect_call` [INFERRED]
+- [[envAD()]] - `calls` [EXTRACTED]
+- [[noise()]] - `calls` [EXTRACTED]
+- [[ping()]] - `calls` [EXTRACTED]
+- [[sounds.js]] - `imports` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/synthjs

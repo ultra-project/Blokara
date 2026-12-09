@@ -18,6 +18,7 @@ tags:
 - [[MAX_HUNGER]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[Vitals]] - `contains` [EXTRACTED]
+- [[balise.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]

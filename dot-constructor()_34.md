@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: ".restore"
-location: "L9"
+community: "Vehicle.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

@@ -2,7 +2,7 @@
 source_file: "src/player/Vitals.js"
 type: "code"
 community: ".restore"
-location: "L191"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED

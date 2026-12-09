@@ -1,18 +1,22 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "obtention.test.js"
-location: "L135"
+community: "beaconBeams.js"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/beaconBeamsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
+- [[dot-setColors()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
+- [[dot-updateShards()]] - `calls` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[litBeacons()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

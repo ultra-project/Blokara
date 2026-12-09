@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "events.js"
+community: "mobilier.js"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/mobilierjs
 ---
 
 # drop()
@@ -15,4 +15,4 @@ tags:
 - [[mobilier.js]] - `contains` [EXTRACTED]
 - [[showcase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/world/light.js"
 type: "code"
-community: "water.js"
-location: "L190"
+community: "blocks.js"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/blocksjs
 ---
 
 # DZ
 
 ## Connections
-- [[water.js]] - `contains` [EXTRACTED]
+- [[light.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

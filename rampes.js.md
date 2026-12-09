@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/rampes.js"
 type: "code"
-community: "Player.js"
+community: "mobilier.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/mobilierjs
 ---
 
 # rampes.js
 
 ## Connections
-- [[B()_1]] - `contains` [EXTRACTED]
+- [[B()_2]] - `contains` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[POLE_ACCEL]] - `contains` [EXTRACTED]
 - [[POLE_BRAKE_SPEED]] - `contains` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
 - [[slideVelocity()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

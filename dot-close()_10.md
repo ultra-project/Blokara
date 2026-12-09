@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L195"
+community: "BookScreen"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/BookScreen
 ---
 
 # .close()
 
 ## Connections
-- [[dot-start()_35]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
+- [[dot-onClose()_5]] - `calls` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/BookScreen

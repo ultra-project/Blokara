@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "buildGoals"
-location: "L158"
+community: "Quality.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Qualityjs
 ---
 
 # .tick()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[run()_5]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

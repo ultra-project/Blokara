@@ -12,14 +12,14 @@ tags:
 # AvoidPlayerGoal
 
 ## Connections
-- [[dot-canContinue()_2]] - `method` [EXTRACTED]
-- [[dot-canStart()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_14]] - `method` [EXTRACTED]
-- [[dot-near()_2]] - `method` [EXTRACTED]
-- [[dot-pick()_1]] - `method` [EXTRACTED]
-- [[dot-start()_3]] - `method` [EXTRACTED]
-- [[dot-stop()_2]] - `method` [EXTRACTED]
-- [[dot-tick()_4]] - `method` [EXTRACTED]
+- [[dot-canContinue()_29]] - `method` [EXTRACTED]
+- [[dot-canStart()_34]] - `method` [EXTRACTED]
+- [[dot-constructor()_125]] - `method` [EXTRACTED]
+- [[dot-near()_6]] - `method` [EXTRACTED]
+- [[dot-pick()_5]] - `method` [EXTRACTED]
+- [[dot-start()_34]] - `method` [EXTRACTED]
+- [[dot-stop()_32]] - `method` [EXTRACTED]
+- [[dot-tick()_54]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

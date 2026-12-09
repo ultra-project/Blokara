@@ -15,6 +15,7 @@ tags:
 - [[blockFacePixels()]] - `calls` [EXTRACTED]
 - [[blockPixel()]] - `calls` [EXTRACTED]
 - [[chestPixel()]] - `calls` [EXTRACTED]
+- [[drawBeaconIcon()]] - `calls` [EXTRACTED]
 - [[drawBlock()]] - `calls` [EXTRACTED]
 - [[drawDoor()]] - `calls` [EXTRACTED]
 - [[fillFace()]] - `calls` [EXTRACTED]

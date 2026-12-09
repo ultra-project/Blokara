@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "blockAnimations.js"
-location: "L89"
+community: "Blokara"
+location: "L970"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationsjs
+  - community/Blokara
 ---
 
 # .near()
 
 ## Connections
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-onPlace()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[dot-canContinue()_27]] - `calls` [EXTRACTED]
+- [[dot-canStart()_32]] - `calls` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/Blokara

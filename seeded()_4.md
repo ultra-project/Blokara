@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "getItem"
-location: "L45"
+community: "blocks.js"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # seeded()
 
 ## Connections
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocksjs

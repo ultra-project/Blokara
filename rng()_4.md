@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/enchantFX.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "InventoryScreen.js"
-location: "L10"
+community: "blockDecor.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/blockDecorjs
 ---
 
 # rng()
 
 ## Connections
-- [[build()]] - `calls` [EXTRACTED]
-- [[enchantFX.js]] - `contains` [EXTRACTED]
+- [[blockDecor.js]] - `contains` [EXTRACTED]
+- [[paintingCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

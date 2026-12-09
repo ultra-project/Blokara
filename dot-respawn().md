@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: ".restore"
-location: "L1162"
+location: "L1163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .respawn()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [INFERRED]
+- [[dot-reset()_1]] - `calls` [INFERRED]
 - [[dot-respawnPosition()]] - `calls` [EXTRACTED]
 - [[dot-restore()_2]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]

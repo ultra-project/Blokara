@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "minimap.test.js"
+community: "blocks.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/blocksjs
 ---
 
 # MAP_ZOOM
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[WorldMap.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

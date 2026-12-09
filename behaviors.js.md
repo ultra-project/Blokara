@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "behaviors.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/withState
 ---
 
 # behaviors.js
@@ -16,11 +16,13 @@ tags:
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[FULL]] - `contains` [EXTRACTED]
-- [[NONE_1]] - `contains` [EXTRACTED]
+- [[NONE]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
+- [[balise.js]] - `imports_from` [EXTRACTED]
+- [[balise.test.js]] - `imports_from` [EXTRACTED]
 - [[biomes.test.js]] - `imports_from` [EXTRACTED]
 - [[blockBroken()]] - `contains` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
@@ -52,7 +54,7 @@ tags:
 - [[nature.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[neighborChanged()]] - `contains` [EXTRACTED]
-- [[neighbors_1]] - `contains` [EXTRACTED]
+- [[neighbors]] - `contains` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[nether.test.js]] - `imports_from` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
@@ -82,7 +84,7 @@ tags:
 - [[selectionBoxes()]] - `contains` [EXTRACTED]
 - [[selectionCache]] - `contains` [EXTRACTED]
 - [[setTicks]] - `contains` [EXTRACTED]
-- [[shapes_1]] - `contains` [EXTRACTED]
+- [[shapes]] - `contains` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
@@ -90,11 +92,11 @@ tags:
 - [[survival.js]] - `imports_from` [EXTRACTED]
 - [[tickOnSet()]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `contains` [EXTRACTED]
-- [[uses_1]] - `contains` [EXTRACTED]
+- [[uses]] - `contains` [EXTRACTED]
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/withState

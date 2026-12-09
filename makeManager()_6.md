@@ -1,8 +1,8 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
 community: "getItem"
-location: "L28"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,8 +13,9 @@ tags:
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
-- [[makeWorld()_5]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[makeWorld()_17]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

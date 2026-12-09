@@ -12,7 +12,7 @@ tags:
 # ignoresWear()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]

@@ -1,19 +1,20 @@
 ---
-source_file: "tests/portalOpening.test.js"
+source_file: "tests/blockAnimations.test.js"
 type: "code"
-community: "PortalOpening"
-location: "L86"
+community: "blocks.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/blocksjs
 ---
 
 # setup()
 
 ## Connections
-- [[ParticleSystem]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `calls` [EXTRACTED]
-- [[portalOpening.test.js]] - `contains` [EXTRACTED]
+- [[BlockAnimations]] - `calls` [EXTRACTED]
+- [[bindBlockAnimations()]] - `calls` [EXTRACTED]
+- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
+- [[makeWorld()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/blocksjs

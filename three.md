@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "getItem"
+community: "three"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/getItem
+  - community/three
 ---
 
 # three
@@ -33,6 +33,7 @@ tags:
 - [[armorModel.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
+- [[beaconBeams.js]] - `imports_from` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports_from` [EXTRACTED]
 - [[blockDecor.js]] - `imports_from` [EXTRACTED]
 - [[bowModel.js]] - `imports_from` [EXTRACTED]
@@ -75,4 +76,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/getItem
+#graphify/concept #graphify/EXTRACTED #community/three

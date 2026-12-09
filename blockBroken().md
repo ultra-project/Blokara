@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "coffres.test.js"
+community: "withState"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/coffrestestjs
+  - community/withState
 ---
 
 # blockBroken()
@@ -22,4 +22,4 @@ tags:
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/coffrestestjs
+#graphify/code #graphify/EXTRACTED #community/withState

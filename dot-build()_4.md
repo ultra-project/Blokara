@@ -1,25 +1,25 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L225"
+community: "Options.js"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/Optionsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-start()_35]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[geometryFrom()_1]] - `calls` [EXTRACTED]
-- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[haloMaterial()]] - `calls` [EXTRACTED]
-- [[meshOne()_1]] - `calls` [EXTRACTED]
-- [[splitWorkbench()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_109]] - `calls` [EXTRACTED]
+- [[dot-keysHtml()]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-open()_8]] - `calls` [EXTRACTED]
+- [[dot-slider()]] - `calls` [EXTRACTED]
+- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[escapeHtml()_1]] - `calls` [EXTRACTED]
+- [[icon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

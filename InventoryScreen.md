@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "InventoryScreen"
-location: "L75"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,31 +17,33 @@ tags:
 - [[dot-arrayRef()]] - `method` [EXTRACTED]
 - [[dot-avatarHtml()]] - `method` [EXTRACTED]
 - [[dot-bookCell()]] - `method` [EXTRACTED]
-- [[dot-build()_1]] - `method` [EXTRACTED]
+- [[dot-build()]] - `method` [EXTRACTED]
 - [[dot-buildCreative()]] - `method` [EXTRACTED]
 - [[dot-bundleClick()]] - `method` [EXTRACTED]
+- [[dot-clickBeacon()]] - `method` [EXTRACTED]
 - [[dot-clickBook()]] - `method` [EXTRACTED]
 - [[dot-clickCreative()]] - `method` [EXTRACTED]
 - [[dot-clickEnchant()]] - `method` [EXTRACTED]
 - [[dot-clickOutput()]] - `method` [EXTRACTED]
 - [[dot-clickSlot()]] - `method` [EXTRACTED]
 - [[dot-clickStation()]] - `method` [EXTRACTED]
-- [[dot-close()_6]] - `method` [EXTRACTED]
-- [[dot-constructor()_69]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_59]] - `method` [EXTRACTED]
 - [[dot-craftBurst()]] - `method` [EXTRACTED]
 - [[dot-fit()]] - `method` [EXTRACTED]
 - [[dot-invRef()]] - `method` [EXTRACTED]
-- [[dot-isOpen()_6]] - `method` [EXTRACTED]
-- [[dot-onClose()_3]] - `method` [EXTRACTED]
+- [[dot-isOpen()_2]] - `method` [EXTRACTED]
+- [[dot-onClose()_1]] - `method` [EXTRACTED]
 - [[dot-onCreativeKey()]] - `method` [EXTRACTED]
 - [[dot-onMouseDown()]] - `method` [EXTRACTED]
-- [[dot-open()_5]] - `method` [EXTRACTED]
+- [[dot-open()_3]] - `method` [EXTRACTED]
 - [[dot-paintOver()]] - `method` [EXTRACTED]
 - [[dot-placeBook()]] - `method` [EXTRACTED]
 - [[dot-quickMove()]] - `method` [EXTRACTED]
 - [[dot-recipeHtml()]] - `method` [EXTRACTED]
 - [[dot-remember()]] - `method` [EXTRACTED]
 - [[dot-render()_7]] - `method` [EXTRACTED]
+- [[dot-renderBeacon()]] - `method` [EXTRACTED]
 - [[dot-renderBook()]] - `method` [EXTRACTED]
 - [[dot-renderBookList()]] - `method` [EXTRACTED]
 - [[dot-renderBrewing()]] - `method` [EXTRACTED]

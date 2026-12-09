@@ -1,20 +1,22 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "music.js"
-location: "L382"
+community: "explosionFX.js"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/explosionFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-move()]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[fireColor()]] - `calls` [EXTRACTED]
+- [[lerp()_1]] - `calls` [EXTRACTED]
+- [[voxelScale()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

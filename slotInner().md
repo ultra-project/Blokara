@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "sacs-livres.test.js"
-location: "L55"
+community: "InventoryScreen.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sacs-livrestestjs
+  - community/InventoryScreenjs
 ---
 
 # slotInner()
@@ -23,4 +23,4 @@ tags:
 - [[isBundle()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

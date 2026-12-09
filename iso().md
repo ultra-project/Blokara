@@ -12,6 +12,7 @@ tags:
 # iso()
 
 ## Connections
+- [[drawBeaconIcon()]] - `calls` [EXTRACTED]
 - [[drawChestIcon()]] - `calls` [EXTRACTED]
 - [[drawIsoBoxes()]] - `calls` [EXTRACTED]
 - [[drawWorkbenchIcon()]] - `calls` [EXTRACTED]

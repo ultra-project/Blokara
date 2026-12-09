@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/entity.test.js"
 type: "code"
-community: "getItem"
-location: "L23"
+community: "EntityManager.js"
+location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/EntityManagerjs
 ---
 
 # DARK
 
 ## Connections
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

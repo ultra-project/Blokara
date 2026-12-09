@@ -12,8 +12,8 @@ tags:
 # BlockAnimations
 
 ## Connections
-- [[dot-clear()_6]] - `method` [EXTRACTED]
-- [[dot-constructor()_70]] - `method` [EXTRACTED]
+- [[dot-clear()_5]] - `method` [EXTRACTED]
+- [[dot-constructor()_87]] - `method` [EXTRACTED]
 - [[dot-count()_2]] - `method` [EXTRACTED]
 - [[dot-dropMesh()]] - `method` [EXTRACTED]
 - [[dot-finishPop()]] - `method` [EXTRACTED]
@@ -21,19 +21,19 @@ tags:
 - [[dot-lightAt()_1]] - `method` [EXTRACTED]
 - [[dot-mesh()_1]] - `method` [EXTRACTED]
 - [[dot-meshed()]] - `method` [EXTRACTED]
-- [[dot-near()_4]] - `method` [EXTRACTED]
+- [[dot-near()_2]] - `method` [EXTRACTED]
 - [[dot-onBreak()]] - `method` [EXTRACTED]
 - [[dot-onFall()]] - `method` [EXTRACTED]
 - [[dot-onPlace()]] - `method` [EXTRACTED]
 - [[dot-onSettle()]] - `method` [EXTRACTED]
-- [[dot-place()_3]] - `method` [EXTRACTED]
+- [[dot-place()_4]] - `method` [EXTRACTED]
 - [[dot-pushPop()]] - `method` [EXTRACTED]
-- [[dot-update()_17]] - `method` [EXTRACTED]
+- [[dot-update()_19]] - `method` [EXTRACTED]
 - [[dot-updateFalling()]] - `method` [EXTRACTED]
 - [[dot-updatePops()]] - `method` [EXTRACTED]
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[setup()_2]] - `calls` [EXTRACTED]
+- [[setup()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vehicules.js"
 type: "code"
-community: "elise-defis.test.js"
+community: "events.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-defistestjs
+  - community/eventsjs
 ---
 
 # headingOf()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[vehicules.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-defistestjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

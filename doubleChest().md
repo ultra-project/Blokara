@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "coffres.test.js"
-location: "L1316"
+community: ".updateActions"
+location: "L1317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/coffrestestjs
+  - community/updateActions
 ---
 
 # doubleChest()
@@ -16,4 +16,4 @@ tags:
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/coffrestestjs
+#graphify/code #graphify/EXTRACTED #community/updateActions

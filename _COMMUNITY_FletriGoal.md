@@ -8,13 +8,13 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-canContinue()_1]] - code - src/entity/ai-merveilles.js
-- [[dot-canStart()_2]] - code - src/entity/ai-merveilles.js
-- [[dot-constructor()_13]] - code - src/entity/ai-merveilles.js
+- [[dot-canContinue()]] - code - src/entity/ai-merveilles.js
+- [[dot-canStart()]] - code - src/entity/ai-merveilles.js
+- [[dot-constructor()_14]] - code - src/entity/ai-merveilles.js
 - [[dot-shoot()]] - code - src/entity/ai-merveilles.js
 - [[dot-sideTarget()]] - code - src/entity/ai-merveilles.js
-- [[dot-start()_2]] - code - src/entity/ai-merveilles.js
-- [[dot-stop()_1]] - code - src/entity/ai-merveilles.js
+- [[dot-start()_1]] - code - src/entity/ai-merveilles.js
+- [[dot-stop()]] - code - src/entity/ai-merveilles.js
 - [[dot-tick()_3]] - code - src/entity/ai-merveilles.js
 - [[FletriGoal]] - code - src/entity/ai-merveilles.js
 - [[headPos()]] - code - src/entity/ai-merveilles.js
@@ -27,11 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Mob.js]]
 - 2 edges to [[_COMMUNITY_ai-merveilles.js]]
-- 1 edge to [[_COMMUNITY_buildGoals]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_Goal]]
 
 ## Top bridge nodes
-- [[FletriGoal]] - degree 12, connects to 4 communities
+- [[FletriGoal]] - degree 12, connects to 3 communities
 - [[headPos()]] - degree 2, connects to 1 community

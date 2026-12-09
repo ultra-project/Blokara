@@ -1,17 +1,18 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "getItem"
+community: "crafting.js"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/craftingjs
 ---
 
 # RECIPES
 
 ## Connections
+- [[balise.test.js]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `contains` [EXTRACTED]
 - [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
@@ -22,4 +23,4 @@ tags:
 - [[recipeBook.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/craftingjs

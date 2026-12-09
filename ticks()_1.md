@@ -1,18 +1,18 @@
 ---
 source_file: "tests/dynamite.test.js"
 type: "code"
-community: ".tick"
+community: "Vehicle.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Vehiclejs
 ---
 
 # ticks()
 
 ## Connections
-- [[dot-tick()_47]] - `calls` [INFERRED]
+- [[dot-tick()_53]] - `calls` [INFERRED]
 - [[dynamite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

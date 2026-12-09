@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/vegetation.js"
+source_file: "src/gameplay/objets.js"
 type: "code"
 community: "events.js"
-location: "L9"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # def()
 
 ## Connections
-- [[boxes()_1]] - `calls` [EXTRACTED]
-- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
+- [[brush()]] - `calls` [EXTRACTED]
+- [[objets.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/eventsjs

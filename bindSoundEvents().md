@@ -13,6 +13,10 @@ tags:
 
 ## Connections
 - [[audioindex.js]] - `imports` [EXTRACTED]
+- [[beaconActivateSound()]] - `indirect_call` [INFERRED]
+- [[beaconDeactivateSound()]] - `indirect_call` [INFERRED]
+- [[beaconPowerSound()]] - `indirect_call` [INFERRED]
+- [[beaconPulseSound()]] - `indirect_call` [INFERRED]
 - [[blockSound()]] - `indirect_call` [INFERRED]
 - [[brushSound()]] - `indirect_call` [INFERRED]
 - [[bundleEmptySound()]] - `indirect_call` [INFERRED]

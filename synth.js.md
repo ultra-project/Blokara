@@ -12,11 +12,15 @@ tags:
 # synth.js
 
 ## Connections
-- [[ACTIONS_1]] - `contains` [EXTRACTED]
+- [[ACTIONS]] - `contains` [EXTRACTED]
 - [[MATERIAL_SOUNDS]] - `contains` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
+- [[beaconActivateSound()]] - `contains` [EXTRACTED]
+- [[beaconDeactivateSound()]] - `contains` [EXTRACTED]
+- [[beaconPowerSound()]] - `contains` [EXTRACTED]
+- [[beaconPulseSound()]] - `contains` [EXTRACTED]
 - [[blockSound()]] - `contains` [EXTRACTED]
 - [[brushSound()]] - `contains` [EXTRACTED]
 - [[bubble()]] - `contains` [EXTRACTED]

@@ -1,57 +1,102 @@
 ---
 type: community
-members: 44
+members: 89
 ---
 
 # blockIndex
 
-**Members:** 44 nodes
+**Members:** 89 nodes
 
 ## Members
-- [[dot-basaltPillars()]] - code - src/world/NetherGenerator.js
-- [[dot-biomeIndex()]] - code - src/world/NetherGenerator.js
-- [[dot-ceilingAt()]] - code - src/world/NetherGenerator.js
-- [[dot-columnDensity()]] - code - src/world/NetherGenerator.js
-- [[dot-decorateColumn()]] - code - src/world/NetherGenerator.js
-- [[dot-fillChunk()]] - code - src/world/NetherGenerator.js
-- [[dot-floorAt()]] - code - src/world/NetherGenerator.js
-- [[dot-fungusAt()]] - code - src/world/NetherGenerator.js
-- [[dot-getBiome()]] - code - src/world/NetherGenerator.js
-- [[dot-getBiome3D()]] - code - src/world/NetherGenerator.js
-- [[dot-getHeight()]] - code - src/world/NetherGenerator.js
+- [[dot-applyMesh()]] - code - src/world/Chunk.js
+- [[dot-applyMeshes()]] - code - src/world/World.js
+- [[dot-constructor()_7]] - code - src/gameplay/BlockEntities.js
+- [[dot-constructor()_8]] - code - src/world/Chunk.js
+- [[dot-dispatch()]] - code - src/world/World.js
+- [[dot-dispose()]] - code - src/world/Chunk.js
+- [[dot-disposeMeshes()_1]] - code - src/world/Chunk.js
+- [[dot-findSafeGround()]] - code - src/world/World.js
+- [[dot-flushLight()]] - code - src/world/World.js
+- [[dot-getBlock()]] - code - src/world/World.js
+- [[dot-getChunk()]] - code - src/world/World.js
 - [[dot-getLocal()]] - code - src/world/Chunk.js
-- [[dot-glowstone()]] - code - src/world/NetherGenerator.js
-- [[dot-growFungus()]] - code - src/world/NetherGenerator.js
-- [[dot-hugeFungi()]] - code - src/world/NetherGenerator.js
-- [[dot-lavaFall()]] - code - src/world/NetherGenerator.js
-- [[dot-lavaPools()]] - code - src/world/NetherGenerator.js
-- [[dot-placeOre()]] - code - src/world/TerrainGenerator.js
-- [[dot-vein()]] - code - src/world/NetherGenerator.js
-- [[CONTINENT_SPLINE]] - code - src/world/TerrainGenerator.js
-- [[NetherGenerator]] - code - src/world/NetherGenerator.js
-- [[ORES]] - code - src/world/TerrainGenerator.js
-- [[ORE_COAL_MOUNTAIN]] - code - src/world/TerrainGenerator.js
-- [[ORE_COPPER_DRIPSTONE]] - code - src/world/TerrainGenerator.js
-- [[ORE_EMERALD]] - code - src/world/TerrainGenerator.js
-- [[ORE_GOLD_BADLANDS]] - code - src/world/TerrainGenerator.js
-- [[ORE_INFESTED]] - code - src/world/TerrainGenerator.js
-- [[ROCK_BLOBS]] - code - src/world/TerrainGenerator.js
-- [[SCRATCH_AQ]] - code - src/world/TerrainGenerator.js
-- [[STRATA]] - code - src/world/TerrainGenerator.js
-- [[TerrainGenerator.js]] - code - src/world/TerrainGenerator.js
+- [[dot-getSurfaceHeight()]] - code - src/world/World.js
+- [[dot-invalidateChunkCache()]] - code - src/world/World.js
+- [[dot-isChunkReadyAt()]] - code - src/world/World.js
+- [[dot-isSolidAt()]] - code - src/world/World.js
+- [[dot-key()]] - code - src/world/World.js
+- [[dot-kick()]] - code - src/world/World.js
+- [[dot-loadedChunkCount()]] - code - src/world/World.js
+- [[dot-markSaved()]] - code - src/world/World.js
+- [[dot-needsMesh()]] - code - src/world/Chunk.js
+- [[dot-placeMesh()]] - code - src/world/World.js
+- [[dot-ready()]] - code - src/world/Chunk.js
+- [[dot-rebuildWanted()]] - code - src/world/World.js
+- [[dot-requestData()]] - code - src/world/World.js
+- [[dot-restore()_1]] - code - src/gameplay/BlockEntities.js
+- [[dot-serialize()_5]] - code - src/gameplay/BlockEntities.js
+- [[dot-setBlock()]] - code - src/world/World.js
+- [[dot-setData()]] - code - src/world/Chunk.js
+- [[dot-setEager()]] - code - src/world/World.js
+- [[dot-setHidden()]] - code - src/world/World.js
+- [[dot-setLocal()]] - code - src/world/Chunk.js
+- [[dot-spawnProgress()]] - code - src/world/World.js
+- [[dot-stitchPending()]] - code - src/world/World.js
+- [[dot-takeUnsaved()]] - code - src/world/World.js
+- [[dot-tryMesh()]] - code - src/world/World.js
+- [[dot-unloadFar()]] - code - src/world/World.js
+- [[dot-update()_4]] - code - src/world/World.js
+- [[dot-updateEnvironment()]] - code - src/player/Player.js
+- [[dot-updateShaders()]] - code - src/world/World.js
+- [[BASES]] - code - src/world/blocks.js
+- [[BlockEntities]] - code - src/gameplay/BlockEntities.js
+- [[CONTAINER_TYPES]] - code - src/gameplay/BlockEntities.js
+- [[Chunk]] - code - src/world/Chunk.js
+- [[NEW_KEYS]] - code - tests/fonctionnels.test.js
+- [[OTHERS]] - code - tests/mobilier.test.js
+- [[WOODS]] - code - tests/mobilier.test.js
+- [[World]] - code - src/world/World.js
 - [[blockIndex()]] - code - src/world/constants.js
-- [[chunk()]] - code - tests/nether.test.js
-- [[decorateCaves()]] - code - src/world/features/vegetation.js
-- [[decorateDeep()]] - code - src/world/features/vegetation.js
-- [[decorateLakes()]] - code - src/world/features/water.js
-- [[decorateSulfur()]] - code - src/world/features/vegetation.js
-- [[hash2D()]] - code - src/world/noise.js
-- [[placeCaveFalls()]] - code - src/world/features/water.js
-- [[placeVegetation()]] - code - src/world/features/vegetation.js
-- [[placeWaterfalls()]] - code - src/world/features/water.js
-- [[touchesAir()]] - code - src/world/TerrainGenerator.js
-- [[triangular()]] - code - src/world/TerrainGenerator.js
-- [[upper()]] - code - src/world/features/vegetation.js
+- [[collisionBoxes()]] - code - src/world/behaviors.js
+- [[computeChunkLight()]] - code - src/world/light.js
+- [[count()]] - code - tests/voltite-machines.test.js
+- [[equalBytes()]] - code - src/world/World.js
+- [[fakeEntities()]] - code - tests/voltite-machines.test.js
+- [[fakePlayer()_1]] - code - tests/fonctionnels.test.js
+- [[fakePlayer()_2]] - code - tests/mobilier.test.js
+- [[flatWorld()]] - code - tests/blocs.test.js
+- [[fonctionnels.test.js]] - code - tests/fonctionnels.test.js
+- [[isSolid()]] - code - src/world/blocks.js
+- [[key()_3]] - code - tests/voltite-machines.test.js
+- [[key()_4]] - code - tests/voltite.test.js
+- [[keyAt()_1]] - code - tests/simulation.test.js
+- [[makeField()]] - code - tests/simulation.test.js
+- [[makeWorld()_1]] - code - tests/blockAnimations.test.js
+- [[makeWorld()_2]] - code - tests/fire.test.js
+- [[makeWorld()_3]] - code - tests/fonctionnels.test.js
+- [[makeWorld()_4]] - code - tests/mobilier.test.js
+- [[makeWorld()_5]] - code - tests/simulation.test.js
+- [[makeWorld()_6]] - code - tests/survie.test.js
+- [[makeWorld()_7]] - code - tests/voltite-machines.test.js
+- [[makeWorld()_8]] - code - tests/voltite.test.js
+- [[mobilier.test.js]] - code - tests/mobilier.test.js
+- [[place()]] - code - tests/voltite-machines.test.js
+- [[place()_1]] - code - tests/voltite.test.js
+- [[pointInBoxes()]] - code - src/player/Player.js
+- [[run()]] - code - tests/voltite-machines.test.js
+- [[run()_1]] - code - tests/voltite.test.js
+- [[setMachineBlockEntities()]] - code - src/gameplay/voltite-machines.js
+- [[st()]] - code - tests/fonctionnels.test.js
+- [[st()_1]] - code - tests/mobilier.test.js
+- [[st()_2]] - code - tests/voltite-machines.test.js
+- [[st()_3]] - code - tests/voltite.test.js
+- [[use()]] - code - tests/fonctionnels.test.js
+- [[use()_1]] - code - tests/mobilier.test.js
+- [[use()_2]] - code - tests/voltite-machines.test.js
+- [[use()_3]] - code - tests/voltite.test.js
+- [[useBlock()]] - code - src/world/behaviors.js
+- [[voltite-machines.test.js]] - code - tests/voltite-machines.test.js
+- [[voltite.test.js]] - code - tests/voltite.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,34 +106,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_blocks.js]]
-- 17 edges to [[_COMMUNITY_TerrainGenerator]]
-- 14 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 13 edges to [[_COMMUNITY_water.js]]
-- 12 edges to [[_COMMUNITY_World]]
-- 11 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 10 edges to [[_COMMUNITY_structuresindex.js]]
-- 9 edges to [[_COMMUNITY_asie.js]]
-- 8 edges to [[_COMMUNITY_featuresvegetation.js]]
-- 7 edges to [[_COMMUNITY_EliseGenerator]]
-- 6 edges to [[_COMMUNITY_treePlacement.js]]
-- 4 edges to [[_COMMUNITY_citadelle.js]]
-- 3 edges to [[_COMMUNITY_NetherStructures]]
-- 3 edges to [[_COMMUNITY_ChunkWriter]]
-- 3 edges to [[_COMMUNITY_LightEngine]]
-- 2 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_minimap.test.js]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_useBlock]]
+- 85 edges to [[_COMMUNITY_blocks.js]]
+- 47 edges to [[_COMMUNITY_getItem]]
+- 32 edges to [[_COMMUNITY_Player.js]]
+- 30 edges to [[_COMMUNITY_withState]]
+- 18 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 14 edges to [[_COMMUNITY_voltite-machines.js]]
+- 11 edges to [[_COMMUNITY_blocs.test.js]]
+- 11 edges to [[_COMMUNITY_crafting.js]]
+- 10 edges to [[_COMMUNITY_LightEngine]]
+- 10 edges to [[_COMMUNITY_events.js]]
+- 10 edges to [[_COMMUNITY_voltite.js]]
+- 9 edges to [[_COMMUNITY_hash2D]]
+- 8 edges to [[_COMMUNITY_NetherGenerator]]
+- 7 edges to [[_COMMUNITY_mobilier.js]]
+- 7 edges to [[_COMMUNITY_stations.js]]
+- 5 edges to [[_COMMUNITY_Simulation]]
+- 5 edges to [[_COMMUNITY_mesher.js]]
+- 5 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 3 edges to [[_COMMUNITY_Player]]
+- 3 edges to [[_COMMUNITY_ai.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_ChunkWriter]]
+- 2 edges to [[_COMMUNITY_dot-updateActions]]
+- 2 edges to [[_COMMUNITY_chestAnimations.js]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_elise-ville.test.js]]
+- 2 edges to [[_COMMUNITY_fonctionnels.js]]
+- 1 edge to [[_COMMUNITY_Vehicle.js]]
+- 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_TreeFalls]]
+- 1 edge to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
+- 1 edge to [[_COMMUNITY_EliseGenerator]]
+- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
+- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
 - 1 edge to [[_COMMUNITY_pyramid.js]]
-- 1 edge to [[_COMMUNITY_elise-defis.test.js]]
-- 1 edge to [[_COMMUNITY_coffres.test.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_merveilles.js]]
+- 1 edge to [[_COMMUNITY_particles.js]]
 
 ## Top bridge nodes
-- [[blockIndex()]] - degree 74, connects to 16 communities
-- [[TerrainGenerator.js]] - degree 59, connects to 13 communities
-- [[hash2D()]] - degree 52, connects to 12 communities
-- [[NetherGenerator]] - degree 27, connects to 3 communities
-- [[decorateCaves()]] - degree 7, connects to 3 communities
+- [[blockIndex()]] - degree 74, connects to 15 communities
+- [[BASES]] - degree 26, connects to 12 communities
+- [[fonctionnels.test.js]] - degree 60, connects to 11 communities
+- [[voltite-machines.test.js]] - degree 56, connects to 10 communities
+- [[mobilier.test.js]] - degree 50, connects to 10 communities

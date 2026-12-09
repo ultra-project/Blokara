@@ -62,6 +62,7 @@ tags:
 - [[fortuneDrops()]] - `imports` [EXTRACTED]
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[harvestDrops()]] - `imports` [EXTRACTED]
+- [[hasteFactor()]] - `imports` [EXTRACTED]
 - [[hitbox.test.js]] - `dynamic_import` [EXTRACTED]
 - [[hugPoint()]] - `imports` [EXTRACTED]
 - [[ignoresWear()]] - `imports` [EXTRACTED]

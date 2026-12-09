@@ -1,25 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "PortalOpening"
-location: "L46"
+community: "enchantTable.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/enchantTablejs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-addRing()]] - `calls` [EXTRACTED]
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-burnFrame()]] - `calls` [EXTRACTED]
-- [[dot-burnGold()]] - `calls` [EXTRACTED]
-- [[dot-geyser()]] - `calls` [EXTRACTED]
-- [[dot-impactElise()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
+- [[dot-updateBurst()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

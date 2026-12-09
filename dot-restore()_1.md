@@ -1,20 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Experience"
-location: "L75"
+community: "blockIndex"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/blockIndex
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[dot-restore()_2]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[pointsToNext()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/blockIndex

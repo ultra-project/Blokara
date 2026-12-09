@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "blockDecor.js"
-location: "L1612"
+location: "L1652"
 tags:
   - graphify/code
   - graphify/EXTRACTED

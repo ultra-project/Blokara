@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Body.js"
+community: "ai.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bodyjs
+  - community/aijs
 ---
 
 # TIP_GEO
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Arrow.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bodyjs
+#graphify/code #graphify/EXTRACTED #community/aijs

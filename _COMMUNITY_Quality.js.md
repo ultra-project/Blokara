@@ -8,12 +8,12 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-constructor()_121]] - code - src/render/Quality.js
+- [[dot-constructor()_111]] - code - src/render/Quality.js
 - [[dot-level()_1]] - code - src/render/Quality.js
-- [[dot-reset()_5]] - code - src/render/Quality.js
+- [[dot-reset()_4]] - code - src/render/Quality.js
 - [[dot-setBaseFov()]] - code - src/player/PlayerView.js
-- [[dot-step()_6]] - code - src/render/Quality.js
-- [[dot-tick()_55]] - code - src/render/Quality.js
+- [[dot-step()_7]] - code - src/render/Quality.js
+- [[dot-tick()_51]] - code - src/render/Quality.js
 - [[QUALITY_IDS]] - code - src/render/Quality.js
 - [[QUALITY_LEVELS]] - code - src/render/Quality.js
 - [[Quality.js]] - code - src/render/Quality.js
@@ -28,7 +28,7 @@ members: 21
 - [[quality.test.js]] - code - tests/quality.test.js
 - [[qualityLevel()]] - code - src/main.js
 - [[renderDistanceFor()]] - code - src/render/Quality.js
-- [[run()_12]] - code - tests/quality.test.js
+- [[run()_5]] - code - tests/quality.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +40,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_t]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_PlayerView]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
 

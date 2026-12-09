@@ -1,17 +1,18 @@
 ---
-source_file: "tests/blocks.test.js"
+source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "coffres.test.js"
-location: "L15"
+community: "getItem"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/coffrestestjs
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[blocks.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_11]] - `calls` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/coffrestestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -9,12 +9,12 @@ members: 16
 
 ## Members
 - [[dot-add()]] - code - src/gameplay/xp.js
-- [[dot-constructor()_3]] - code - src/gameplay/xp.js
+- [[dot-constructor()_4]] - code - src/gameplay/xp.js
 - [[dot-dropOnDeath()]] - code - src/gameplay/xp.js
 - [[dot-progress()]] - code - src/gameplay/xp.js
 - [[dot-reseed()]] - code - src/gameplay/xp.js
 - [[dot-reset()]] - code - src/gameplay/xp.js
-- [[dot-restore()_1]] - code - src/gameplay/xp.js
+- [[dot-restore()]] - code - src/gameplay/xp.js
 - [[dot-serialize()]] - code - src/gameplay/xp.js
 - [[dot-serialize()_1]] - code - src/items/Inventory.js
 - [[dot-serialize()_2]] - code - src/player/Player.js
@@ -33,16 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_survie.test.js]]
-- 2 edges to [[_COMMUNITY_Player.js]]
+- 9 edges to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_Player]]
 - 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_dot-constructor]]
 - 1 edge to [[_COMMUNITY_dot-restore]]
 
 ## Top bridge nodes
-- [[Experience]] - degree 14, connects to 3 communities
+- [[Experience]] - degree 14, connects to 2 communities
 - [[pointsToNext()]] - degree 7, connects to 1 community
-- [[dot-restore()_1]] - degree 4, connects to 1 community
+- [[dot-restore()]] - degree 4, connects to 1 community
 - [[dot-serialize()_2]] - degree 4, connects to 1 community
 - [[newSeed()]] - degree 3, connects to 1 community

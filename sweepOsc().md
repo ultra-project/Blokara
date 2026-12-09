@@ -13,6 +13,8 @@ tags:
 
 ## Connections
 - [[ambience.js]] - `imports` [EXTRACTED]
+- [[beaconActivateSound()]] - `calls` [EXTRACTED]
+- [[beaconDeactivateSound()]] - `calls` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
 - [[blockSound()]] - `calls` [EXTRACTED]
 - [[bubble()]] - `calls` [EXTRACTED]

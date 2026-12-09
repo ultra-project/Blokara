@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: ".tick"
-location: "L105"
+community: "three"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/three
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_26]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
-- [[fuseLook()]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/three

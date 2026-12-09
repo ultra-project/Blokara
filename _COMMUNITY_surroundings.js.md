@@ -10,7 +10,7 @@ members: 14
 ## Members
 - [[dot-constructor()_6]] - code - src/audio/surroundings.js
 - [[dot-scan()]] - code - src/audio/surroundings.js
-- [[dot-update()_1]] - code - src/audio/surroundings.js
+- [[dot-update()_3]] - code - src/audio/surroundings.js
 - [[dot-updateContext()]] - code - src/audio/surroundings.js
 - [[FACING_INDEX]] - code - src/audio/surroundings.js
 - [[FURNACE_KIND]] - code - src/audio/surroundings.js

@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "fonctionnels.js"
-location: "L61"
+community: "mobilier.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/fonctionnelsjs
+  - community/mobilierjs
 ---
 
 # .key()
 
 ## Connections
 - [[dot-ensure()]] - `calls` [EXTRACTED]
-- [[dot-get()_4]] - `calls` [EXTRACTED]
+- [[dot-get()_3]] - `calls` [EXTRACTED]
 - [[dot-remove()_1]] - `calls` [EXTRACTED]
 - [[BlockEntities]] - `method` [EXTRACTED]
 - [[fire.js]] - `indirect_call` [INFERRED]
@@ -23,4 +23,4 @@ tags:
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 - [[voltite-machines.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/fonctionnelsjs
+#graphify/code #graphify/INFERRED #community/mobilierjs

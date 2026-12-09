@@ -12,6 +12,10 @@ tags:
 # ping()
 
 ## Connections
+- [[beaconActivateSound()]] - `calls` [EXTRACTED]
+- [[beaconDeactivateSound()]] - `calls` [EXTRACTED]
+- [[beaconPowerSound()]] - `calls` [EXTRACTED]
+- [[beaconPulseSound()]] - `calls` [EXTRACTED]
 - [[chestOpenSound()]] - `calls` [EXTRACTED]
 - [[chestSlamSound()]] - `calls` [EXTRACTED]
 - [[cloudBirthSound()]] - `calls` [EXTRACTED]

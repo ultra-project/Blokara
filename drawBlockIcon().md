@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "items/icons.js"
-location: "L1570"
+location: "L1609"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # drawBlockIcon()
 
 ## Connections
+- [[drawBeaconIcon()]] - `calls` [EXTRACTED]
 - [[drawBlock()]] - `calls` [EXTRACTED]
 - [[drawChestIcon()]] - `calls` [EXTRACTED]
 - [[drawDoor()]] - `calls` [EXTRACTED]

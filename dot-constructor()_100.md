@@ -1,17 +1,18 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L29"
+community: "explosionFX.js"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

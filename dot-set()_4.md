@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "Atlas"
-location: "L58"
+community: "Options.js"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Atlas
+  - community/Optionsjs
 ---
 
 # .set()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
-- [[paintedBox()]] - `calls` [INFERRED]
+- [[Options]] - `method` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Atlas
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

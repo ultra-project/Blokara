@@ -12,9 +12,9 @@ tags:
 # VolumeSettings
 
 ## Connections
-- [[dot-constructor()_105]] - `calls` [EXTRACTED]
-- [[dot-constructor()_108]] - `method` [EXTRACTED]
-- [[dot-get()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_112]] - `calls` [EXTRACTED]
+- [[dot-constructor()_116]] - `method` [EXTRACTED]
+- [[dot-get()_5]] - `method` [EXTRACTED]
 - [[dot-load()]] - `method` [EXTRACTED]
 - [[dot-onChange()_2]] - `method` [EXTRACTED]
 - [[dot-save()_3]] - `method` [EXTRACTED]

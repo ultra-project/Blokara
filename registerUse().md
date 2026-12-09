@@ -1,18 +1,19 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "events.js"
+community: "withState"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/withState
 ---
 
 # registerUse()
 
 ## Connections
 - [[attelage.js]] - `imports` [EXTRACTED]
+- [[balise.js]] - `imports` [EXTRACTED]
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 - [[farming.js]] - `imports` [EXTRACTED]
@@ -28,4 +29,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/withState

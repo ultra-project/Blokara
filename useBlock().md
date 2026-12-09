@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "useBlock"
+community: "blockIndex"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useBlock
+  - community/blockIndex
 ---
 
 # useBlock()
@@ -15,6 +15,7 @@ tags:
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[attelage.test.js]] - `imports` [EXTRACTED]
+- [[balise.test.js]] - `imports` [EXTRACTED]
 - [[behaviors.js]] - `contains` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
@@ -36,4 +37,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useBlock
+#graphify/code #graphify/EXTRACTED #community/blockIndex

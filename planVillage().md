@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[farm()]] - `calls` [EXTRACTED]
 - [[house()]] - `calls` [EXTRACTED]
-- [[int()_1]] - `calls` [EXTRACTED]
+- [[int()]] - `calls` [EXTRACTED]
 - [[lamp()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[plaza()]] - `calls` [EXTRACTED]

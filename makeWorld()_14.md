@@ -1,23 +1,17 @@
 ---
-source_file: "tests/survie.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "World"
-location: "L32"
+community: "three"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/three
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[survie.test.js]] - `contains` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/three

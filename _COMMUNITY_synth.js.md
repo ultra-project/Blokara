@@ -1,19 +1,23 @@
 ---
 type: community
-members: 106
+members: 108
 ---
 
 # synth.js
 
-**Members:** 106 nodes
+**Members:** 108 nodes
 
 ## Members
-- [[ACTIONS_1]] - code - src/audio/synth.js
+- [[ACTIONS]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
 - [[P]] - code - src/audio/sounds.js
 - [[PICKUP_BURST]] - code - src/audio/sounds.js
+- [[beaconActivateSound()]] - code - src/audio/synth.js
+- [[beaconDeactivateSound()]] - code - src/audio/synth.js
+- [[beaconPowerSound()]] - code - src/audio/synth.js
+- [[beaconPulseSound()]] - code - src/audio/synth.js
 - [[bindSoundEvents()]] - code - src/audio/sounds.js
 - [[blockSound()]] - code - src/audio/synth.js
 - [[brushSound()]] - code - src/audio/synth.js
@@ -42,6 +46,7 @@ members: 106
 - [[explosionSound()]] - code - src/audio/synth.js
 - [[fangSound()]] - code - src/audio/synth.js
 - [[fireworkSound()]] - code - src/audio/synth.js
+- [[fuseSound()]] - code - src/audio/synth.js
 - [[glassSound()]] - code - src/audio/synth.js
 - [[golemBuildSound()]] - code - src/audio/synth.js
 - [[golemClankSound()]] - code - src/audio/synth.js
@@ -49,7 +54,6 @@ members: 106
 - [[guetteurRoarSound()]] - code - src/audio/synth.js
 - [[gurgleSound()]] - code - src/audio/synth.js
 - [[harnessSound()]] - code - src/audio/synth.js
-- [[heartbeatSound()]] - code - src/audio/synth.js
 - [[hornSound()]] - code - src/audio/synth.js
 - [[hurtSound()]] - code - src/audio/synth.js
 - [[inkSound()]] - code - src/audio/synth.js
@@ -73,8 +77,6 @@ members: 106
 - [[poleGrabSound()]] - code - src/audio/synth.js
 - [[poleLandSound()]] - code - src/audio/synth.js
 - [[poleRubSound()]] - code - src/audio/synth.js
-- [[portalFlameSound()]] - code - src/audio/synth.js
-- [[portalOpenSound()]] - code - src/audio/synth.js
 - [[puffSound()]] - code - src/audio/synth.js
 - [[rand()]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
@@ -123,15 +125,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 84 edges to [[_COMMUNITY_offline.js]]
-- 24 edges to [[_COMMUNITY_audio.test.js]]
-- 5 edges to [[_COMMUNITY_portalOpening.js]]
-- 3 edges to [[_COMMUNITY_PortalOpening]]
+- 52 edges to [[_COMMUNITY_offline.js]]
+- 36 edges to [[_COMMUNITY_portalOpening.js]]
+- 28 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 120, connects to 4 communities
-- [[heartbeatSound()]] - degree 8, connects to 3 communities
-- [[portalOpenSound()]] - degree 8, connects to 3 communities
-- [[sounds.js]] - degree 94, connects to 2 communities
-- [[noise()]] - degree 91, connects to 2 communities
+- [[synth.js]] - degree 124, connects to 4 communities
+- [[noise()]] - degree 93, connects to 3 communities
+- [[envAD()]] - degree 86, connects to 3 communities
+- [[sweepOsc()]] - degree 81, connects to 3 communities
+- [[rand()]] - degree 73, connects to 3 communities

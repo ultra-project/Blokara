@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: ".step"
-location: "L77"
+community: ".applyPhysics"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/applyPhysics
 ---
 
 # .heal()
 
 ## Connections
 - [[dot-addEffect()]] - `calls` [EXTRACTED]
-- [[dot-tick()]] - `calls` [EXTRACTED]
+- [[dot-tick()_2]] - `calls` [EXTRACTED]
 - [[dot-updateVitals()]] - `calls` [INFERRED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/applyPhysics

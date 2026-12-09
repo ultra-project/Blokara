@@ -2,7 +2,7 @@
 source_file: "src/player/Vitals.js"
 type: "code"
 community: "Experience"
-location: "L186"
+location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED

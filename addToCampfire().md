@@ -2,7 +2,7 @@
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
 community: "voltite-machines.js"
-location: "L233"
+location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED

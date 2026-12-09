@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[audio.test.js]] - `imports` [EXTRACTED]
+- [[beaconBeams.js]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[enchantTable.js]] - `imports` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]

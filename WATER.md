@@ -1,17 +1,17 @@
 ---
-source_file: "tests/faune.test.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "getItem"
-location: "L14"
+community: "ai.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/aijs
 ---
 
 # WATER
 
 ## Connections
-- [[faune.test.js]] - `contains` [EXTRACTED]
+- [[blockReader.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/aijs
