@@ -14,6 +14,7 @@ import { AudioEngine } from './AudioEngine.js';
 import { Ambience } from './ambience.js';
 import { MusicDirector } from './music.js';
 import { Surroundings } from './surroundings.js';
+import { WaterfallFX } from '../render/waterfalls.js';
 import { buildMaterialTable } from './materials.js';
 import { bindSoundEvents } from './sounds.js';
 import { clickSound } from './synth.js';
@@ -40,6 +41,8 @@ export function initAudioAndParticles({ events, scene, camera, player, cycle, wo
   const ambience = new Ambience(engine, around);
   const music = new MusicDirector(engine);
   const particles = new ParticleSystem({ scene, world, cycle, capacity: maxParticles });
+  // Embruns des cascades, et chute la plus proche pour son grondement (ambience.js).
+  const waterfalls = new WaterfallFX({ world, particles, around });
 
   // Tourne-disque : le disque inséré joue son morceau (composé d'après son ambiance et sa graine).
   let jukebox = null; // { x, y, z } du tourne-disque qui joue
@@ -100,12 +103,13 @@ export function initAudioAndParticles({ events, scene, camera, player, cycle, wo
     engine.update();
 
     particles.emitAmbient(dt, around, eye, env.headInWater);
+    waterfalls.update(dt, eye);
     particles.update(dt);
     stats.updateMs += (performance.now() - t0 - stats.updateMs) * 0.05;
   }
 
   const audio = {
-    engine, music, ambience, around, stats,
+    engine, music, ambience, around, stats, waterfalls,
     /** Catégories de volume : 'general', 'musique', 'blocs', 'creatures', 'joueur', 'ambiance'. */
     categories: engine.categories,
     setVolume: (category, value) => engine.setVolume(category, value),
