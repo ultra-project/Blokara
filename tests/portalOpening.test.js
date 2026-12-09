@@ -108,10 +108,15 @@ test('Fournaise : flammes, souffle qui repousse, puis portail ouvert', () => {
     assert.ok(lightByPlayer(w, 1, 11, 0, PORTAL_TYPES.fournaise, player));
     assert.ok(po.busy);
     assert.equal(w.count('portail_fournaise'), 0);
-    let pushed = 0;
-    run(po, FOURNAISE_TIMES.fill - 0.1, () => { pushed = Math.max(pushed, player.velocity.z); });
+    let pushed = 0, pulled = 0, last = 0;
+    run(po, FOURNAISE_TIMES.fill - 0.1, () => {
+      pushed = Math.max(pushed, player.velocity.z - last); // saut de vitesse d'une image à l'autre
+      pulled = Math.min(pulled, player.velocity.z);
+      last = player.velocity.z;
+    });
     assert.ok(particles.count > 50, 'des flammes et des braises');
-    assert.ok(pushed > 1, 'le souffle repousse le joueur, loin du portail');
+    assert.ok(pulled < -0.5, 'l’aspiration attire le joueur vers le portail');
+    assert.ok(pushed > 1, 'le rugissement repousse le joueur, loin du portail');
     assert.equal(w.count('portail_fournaise'), 0);
     run(po, FOURNAISE_TIMES.end - FOURNAISE_TIMES.fill + 0.3);
     assert.equal(po.busy, false);

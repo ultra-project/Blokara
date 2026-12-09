@@ -16,12 +16,19 @@ import { animateModel } from '../entity/models.js';
 import { buildHeldItem, disposeHeldItem } from '../player/heldItem.js';
 import { BLOCK_DEFS, isSolid } from '../world/blocks.js';
 import { openFrame, setPortalOpener } from '../gameplay/portal.js';
-import { portalFlameSound, portalBlastSound, portalOpenSound, gavelSlamSound } from '../audio/synth.js';
+import { portalFlameSound, portalBlastSound, portalOpenSound, gavelSlamSound,
+  heartbeatSound, portalDroneSound, demonGrowlSound, demonRoarSound } from '../audio/synth.js';
 
 // --- Horaires (secondes de cinématique) ----------------------------------------------------------
 
-/** Fournaise : flammes, aspiration, souffle, ouverture, remplissage, fin. */
-export const FOURNAISE_TIMES = { inhale: 1.05, blast: 1.45, open: 1.5, fill: 2.5, end: 3.2 };
+/**
+ * Fournaise : flammes autour du cadre (le cœur se met à battre), ténèbres qui montent dans le cadre,
+ * deux yeux rouges qui s'ouvrent, une gueule de crocs, aspiration qui attire le joueur, rugissement
+ * et souffle de feu, puis ouverture.
+ */
+export const FOURNAISE_TIMES = {
+  dark: 1.1, eyes: 1.9, mouth: 2.5, inhale: 2.75, blast: 3.35, open: 3.45, fill: 4.5, end: 5.2,
+};
 /** Élise : recul, armé du coup, course, frappe, ouverture, remplissage, retour de la caméra, fin. */
 export const ELISE_TIMES = {
   camIn: 0.6, back: 0.35, backEnd: 1.3, windEnd: 2.05, runEnd: 2.8, impact: 2.92,
@@ -95,7 +102,7 @@ varying vec2 vUv;
 void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`;
 
 const FRAG = /* glsl */`
-uniform float uTime, uOpen, uFade, uFlash;
+uniform float uTime, uOpen, uFade, uFlash, uDark, uEyes, uMouth, uRage;
 uniform vec3 uA, uB, uRim;
 uniform vec2 uSize;
 varying vec2 vUv;
@@ -104,6 +111,8 @@ float vnoise(vec2 p) {
   vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);
   return mix(mix(hash(i), hash(i + vec2(1, 0)), f.x), mix(hash(i + vec2(0, 1)), hash(i + vec2(1, 1)), f.x), f.y);
 }
+// Rectangle (centre c, demi-taille h) en coordonnées de blocs : 1 dedans, 0 dehors.
+float box(vec2 p, vec2 c, vec2 h) { vec2 d = abs(p - c) - h; return step(max(d.x, d.y), 0.0); }
 void main() {
   // Pixels de 1/16 de bloc, comme les textures : tout l'effet est fait de carrés.
   vec2 cells = uSize * 16.0;
@@ -119,8 +128,41 @@ void main() {
   float edge = uOpen * 1.5;
   float mask = step(r, edge - 0.07);
   float rim = step(abs(r - edge), 0.08) * step(0.001, uOpen) * (1.0 - smoothstep(1.3, 1.5, edge));
-  col = col * mask + uRim * rim * 2.2 + vec3(uFlash);
-  gl_FragColor = vec4(col, clamp(mask * 0.92 + rim, 0.0, 1.0) * uFade);
+
+  // Ténèbres : un noir qui monte du bas du cadre, veiné de pixels rouge sombre qui palpitent.
+  float rise = (uv.y + (hash(vec2(floor(uv.x * cells.x), 7.0)) - 0.5) * 0.08) ;
+  float dark = step(rise, uDark * 1.1);
+  float vein = step(0.78, vnoise(p * 3.0 + vec2(0.0, -tStep * 0.7))) * (0.5 + 0.5 * sin(uTime * 7.0));
+  vec3 voidCol = vec3(0.03, 0.0, 0.01) + vec3(0.45, 0.02, 0.0) * vein * (0.4 + uRage);
+  // Visage : deux yeux (fentes à pupille noire) et une gueule de crocs, à l'échelle du cadre.
+  float k = min(uSize.x / 2.0, uSize.y / 3.0);
+  vec2 q = p / k;
+  float blink = step(0.06, fract(uTime * 0.37 + 0.3)); // un clignement de temps en temps
+  float eyeH = 0.15 * uEyes * blink;
+  float eyes = box(q, vec2(-0.42, 0.42), vec2(0.24, eyeH)) + box(q, vec2(0.42, 0.42), vec2(0.24, eyeH));
+  eyes *= step(0.001, eyeH);
+  // Paupières inclinées (air mauvais) : on retire un coin en escalier.
+  eyes *= step(q.y - 0.42, eyeH * (1.0 - 1.6 * (0.66 - abs(q.x)) / 0.48));
+  float pupil = box(vec2(abs(q.x), q.y), vec2(0.42, 0.42), vec2(0.035, eyeH));
+  vec3 eyeCol = mix(vec3(1.9, 0.04, 0.0), vec3(2.6, 0.45, 0.08), uRage); // rouge braise, plus vif avec la rage
+  float mouthH = 0.36 * uMouth;
+  float mouth = box(q, vec2(0.0, -0.45), vec2(0.62, mouthH)) * step(0.001, mouthH);
+  // Crocs : dents triangulaires en escalier en haut et en bas de la gueule.
+  float tx = fract(q.x * 4.0 + 0.5);
+  float tooth = abs(tx - 0.5) * 2.0;             // 0 au milieu d'une dent, 1 entre deux
+  float top = step(q.y, -0.45 + mouthH) * step(-0.45 + mouthH - (1.0 - tooth) * 0.2 * uMouth, q.y);
+  float bot = step(-0.45 - mouthH, q.y) * step(q.y, -0.45 - mouthH + (1.0 - tooth) * 0.2 * uMouth);
+  vec3 face = voidCol;
+  face = mix(face, vec3(0.9, 0.12, 0.02) * (0.6 + 0.8 * uRage), mouth);           // gorge en feu
+  face = mix(face, vec3(1.0, 0.95, 0.8), mouth * max(top, bot));                  // crocs
+  face = mix(face, eyeCol, eyes);
+  face = mix(face, vec3(0.0), eyes * pupil);
+  // Le visage s'efface dans le tourbillon quand le portail s'ouvre.
+  vec3 closed = face;
+  float closedA = dark * (1.0 - mask);
+
+  col = col * mask + closed * closedA + uRim * rim * 2.2 + vec3(uFlash);
+  gl_FragColor = vec4(col, clamp(mask * 0.92 + closedA + rim, 0.0, 1.0) * uFade);
 }`;
 
 const STYLES = {
@@ -175,7 +217,7 @@ export class PortalOpening {
     this.active = s;
     this.buildVisuals(s);
     if (kind === 'elise') this.startElise(s, p0);
-    else this.sound('portail:flammes', portalFlameSound, { duration: FOURNAISE_TIMES.inhale + 0.1 }, C);
+    else this.sound('portail:flammes', portalFlameSound, { duration: FOURNAISE_TIMES.dark + 0.1 }, C);
     return true;
   }
 
@@ -185,6 +227,7 @@ export class PortalOpening {
     const { basis, style, C, n } = s;
     const uniforms = {
       uTime: { value: 0 }, uOpen: { value: 0 }, uFade: { value: 1 }, uFlash: { value: 0 },
+      uDark: { value: 0 }, uEyes: { value: 0 }, uMouth: { value: 0 }, uRage: { value: 0 },
       uA: { value: new THREE.Color(style.a) }, uB: { value: new THREE.Color(style.b) },
       uRim: { value: new THREE.Color(style.rim) }, uSize: { value: new THREE.Vector2(basis.w, basis.h) },
     };
@@ -259,6 +302,19 @@ export class PortalOpening {
     }
   }
 
+  /** Voile rouge sombre plein écran (multiplié) : l'image entière vire au rouge sang. */
+  dread(level) {
+    const doc = globalThis.document;
+    if (!doc) return;
+    if (!this.dreadEl) {
+      if (level <= 0) return;
+      this.dreadEl = doc.createElement('div');
+      this.dreadEl.id = 'portal-dread';
+      doc.body.appendChild(this.dreadEl);
+    }
+    this.dreadEl.style.opacity = String(Math.max(0, Math.min(1, level)));
+  }
+
   flash(color, strength = 1) {
     const doc = globalThis.document;
     if (!doc) return;
@@ -320,17 +376,18 @@ export class PortalOpening {
     s.shake = Math.max(0, s.shake - dt * 1.6);
     s.fovKick = Math.max(0, s.fovKick - dt * 2.2);
     const cam = this.camera;
-    if (s.shake > 0) {
-      const k = s.shake * s.shake;
+    const k = Math.max(s.shake * s.shake, s.tremor ?? 0);
+    if (k > 0) {
       cam.position.x += rnd(-1, 1) * 0.18 * k;
       cam.position.y += rnd(-1, 1) * 0.18 * k;
       cam.position.z += rnd(-1, 1) * 0.18 * k;
       cam.rotateZ(rnd(-1, 1) * 0.05 * k);
     }
-    if (s.fovKick > 0 || s.fovApplied) {
-      cam.fov = (this.view?.baseFov ?? cam.fov) * (this.view?.fovScale ?? 1) * (1 + 0.18 * s.fovKick);
+    const zoom = s.zoom ?? 0; // travelling compensé : le champ se resserre sur le portail
+    if (s.fovKick > 0 || zoom > 0 || s.fovApplied) {
+      cam.fov = (this.view?.baseFov ?? cam.fov) * (this.view?.fovScale ?? 1) * (1 + 0.18 * s.fovKick - 0.3 * zoom);
       cam.updateProjectionMatrix();
-      s.fovApplied = s.fovKick > 0;
+      s.fovApplied = s.fovKick > 0 || zoom > 0;
     }
   }
 
@@ -375,62 +432,113 @@ export class PortalOpening {
     const T = FOURNAISE_TIMES;
     const { C, n, a, basis } = s;
     const pool = this.particles?.pool;
+    const t = s.t;
+    const U = s.uniforms;
     // 1. Les flammes courent autour du cadre.
-    const reach = s.maxDist * smooth(phase(s.t, 0, T.inhale - 0.1));
-    const after = 1 - phase(s.t, T.fill, T.end);
-    this.burnFrame(s, dt, s.t < T.fill ? reach : s.maxDist, s.t < T.blast ? 1 : 0.35 + 0.65 * after);
-    s.light.intensity = 3 + 22 * phase(s.t, 0, T.inhale) + 40 * Math.max(0, 1 - Math.abs(s.t - T.blast) * 3) - 20 * phase(s.t, T.fill, T.end);
+    const reach = s.maxDist * smooth(phase(t, 0, T.dark));
+    const after = 1 - phase(t, T.fill, T.end);
+    this.burnFrame(s, dt, t < T.fill ? reach : s.maxDist, t < T.blast ? 1 : 0.35 + 0.65 * after);
 
-    // 2. Aspiration : l'air (fumée, braises) est attiré au centre du cadre.
-    if (s.t >= T.inhale && s.t < T.blast && pool) {
-      if (this.once(s, 'inhale')) this.sound('portail:souffle', portalBlastSound, { inhale: T.blast - T.inhale }, C);
-      for (let k = Math.floor(dt * 260); k > 0; k--) {
-        const u = Math.random() * 2 - 1, ang = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u);
-        const dir = new THREE.Vector3(h * Math.cos(ang), u, h * Math.sin(ang));
-        const r = rnd(2.5, 4.5), life = Math.max(0.12, T.blast - s.t);
-        const ember = Math.random() < 0.5;
-        pool.spawn(C.x + dir.x * r, C.y + dir.y * r, C.z + dir.z * r, -dir.x * r / life, -dir.y * r / life, -dir.z * r / life,
-          life, ember ? rnd(0.06, 0.12) : rnd(0.12, 0.22), ember ? 1 : 0.35, ember ? 0.55 : 0.2, ember ? 0.15 : 0.18,
-          ember ? 1 : 0.5, SHAPE.SQUARE, 0, 0, FLAG.FADE);
+    // Battements de cœur, de plus en plus rapides jusqu'au rugissement.
+    if (t < T.blast) {
+      s.beatAt = s.beatAt ?? 0.35;
+      if (t >= s.beatAt) {
+        const urgency = phase(t, 0, T.blast);
+        this.sound('portail:coeur', heartbeatSound, { strength: 0.6 + urgency * 0.6 }, this.player.position, { category: 'joueur', burst: [2, 0.05] });
+        s.lastBeat = t;
+        s.beatAt = t + 0.95 - 0.55 * urgency;
       }
-      s.uniforms.uOpen.value = 0.05 * phase(s.t, T.inhale, T.blast); // une étincelle au centre
     }
+    const sinceBeat = s.lastBeat === undefined ? 9 : t - s.lastBeat;
+    const pulse = Math.max(0, 1 - sinceBeat * 5) + Math.max(0, 1 - Math.abs(sinceBeat - 0.22) * 6) * 0.6;
+    // Voile rouge : il monte avec les ténèbres, bat avec le cœur, culmine au rugissement, puis se retire.
+    const dreadBase = 0.15 * phase(t, 0.3, T.dark) + 0.35 * phase(t, T.dark, T.blast);
+    const roarDread = Math.max(0, 1 - Math.abs(t - T.blast - 0.1) * 2.2) * 0.5;
+    this.dread((dreadBase + pulse * 0.12 * phase(t, 0.3, T.blast) + roarDread) * (1 - phase(t, T.open + 0.4, T.end)));
 
-    // 3. Le souffle : déflagration de feu qui sort du portail, onde de choc, recul.
-    if (s.t >= T.blast && this.once(s, 'blast')) {
-      this.flash(s.style.flash, 0.6);
-      s.shake = 1; s.fovKick = 1;
-      const plane = new THREE.Vector3(basis.normal.x, 0, basis.normal.z);
-      this.addRing(s, C, plane, 0xffa040, { from: 0.5, to: 9, life: 0.8, width: 0.22 });
-      this.addRing(s, C, plane, 0xff3a10, { from: 0.3, to: 6, life: 0.6, width: 0.4 });
-      const ground = new THREE.Vector3(C.x, s.frame.y0 + 0.05, C.z);
-      this.addRing(s, ground, new THREE.Vector3(0, 1, 0), 0xff7a20, { from: 0.5, to: 8, life: 0.9, width: 0.15 });
+    // 2. Ténèbres qui montent dans le cadre ; le sol tremble, la lave jaillit autour.
+    U.uDark.value = smooth(phase(t, T.dark, T.eyes - 0.1)) * (t < T.fill ? 1 : 0);
+    if (t >= T.dark && this.once(s, 'drone')) this.sound('portail:grondement', portalDroneSound, { duration: T.blast - T.dark + 0.2 }, C);
+    s.tremor = t < T.blast ? 0.05 + 0.35 * phase(t, T.dark, T.blast) + pulse * 0.08 : 0;
+    if (t >= T.dark && t < T.open + 0.6 && pool) {
+      s.geyserAt = s.geyserAt ?? t;
+      while (t >= s.geyserAt) {
+        s.geyserAt += Math.max(0.06, 0.3 - 0.22 * phase(t, T.dark, T.blast));
+        this.geyser(s);
+      }
+    }
+    s.light.intensity = 3 + 14 * phase(t, 0, T.dark) - 10 * phase(t, T.dark, T.eyes) + 18 * U.uRage.value
+      + 45 * Math.max(0, 1 - Math.abs(t - T.blast) * 3) - 20 * phase(t, T.fill, T.end);
+    s.light.color.setRGB(1, 0.42 - 0.3 * phase(t, T.dark, T.blast), 0.12);
+
+    // 3. Les yeux s'ouvrent, la gueule se fend ; grondement de bête.
+    U.uEyes.value = smooth(phase(t, T.eyes, T.eyes + 0.35)) * (1 - phase(t, T.open, T.open + 0.5));
+    U.uMouth.value = easeOutBack(phase(t, T.mouth, T.inhale + 0.1)) * (1 - phase(t, T.open, T.open + 0.5));
+    U.uRage.value = phase(t, T.mouth, T.blast) * (1 - phase(t, T.open, T.fill));
+    if (t >= T.eyes && this.once(s, 'growl')) this.sound('portail:grognement', demonGrowlSound, { duration: T.blast - T.eyes }, C);
+    // Le champ de vision se resserre sur le visage (travelling « vertige »).
+    s.zoom = smooth(phase(t, T.eyes, T.blast)) * (t < T.blast ? 1 : 0);
+
+    // 4. Aspiration : l'air, les braises et le joueur sont attirés vers la gueule.
+    if (t >= T.inhale && t < T.blast) {
+      if (this.once(s, 'inhale')) this.sound('portail:souffle', portalBlastSound, { inhale: T.blast - T.inhale }, C);
+      const p = this.player, d = p.position.distanceTo(C);
+      if (d < 9 && p.velocity) {
+        const pull = (1 - d / 9) * 26 * dt;
+        p.velocity.x -= n.x * pull; p.velocity.z -= n.z * pull;
+      }
       if (pool) {
-        for (let i = 0; i < 170; i++) {
-          // Cône de feu de part et d'autre du portail, surtout vers le joueur.
-          const dirSide = Math.random() < 0.7 ? 1 : -1;
-          const v = n.clone().multiplyScalar(dirSide * rnd(5, 14))
-            .addScaledVector(a, rnd(-5, 5)).add(new THREE.Vector3(0, rnd(-2, 5), 0));
-          const hot = Math.random();
-          const x = C.x + a.x * rnd(-basis.w / 2, basis.w / 2), y = C.y + rnd(-basis.h / 2, basis.h / 2), z = C.z + a.z * rnd(-basis.w / 2, basis.w / 2);
-          if (i % 3 === 0) pool.spawn(x, y, z, v.x, v.y, v.z, rnd(0.6, 1.2), rnd(0.22, 0.4), 0.3, 0.12, 0.08, 0.7, SHAPE.SQUARE, -1, 2.6, FLAG.FADE, 0.6);
-          else pool.spawn(x, y, z, v.x, v.y, v.z, rnd(0.4, 0.9), rnd(0.12, 0.26), 1.5, 0.6 + hot * 0.45, 0.08 + hot * 0.1, 1, SHAPE.SQUARE, 2, 2.2, FLAG.FADE | FLAG.SHRINK);
+        for (let k = Math.floor(dt * 300); k > 0; k--) {
+          const u = Math.random() * 2 - 1, ang = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u);
+          const dir = new THREE.Vector3(h * Math.cos(ang), u, h * Math.sin(ang));
+          const r = rnd(2.5, 5), life = Math.max(0.12, T.blast - t);
+          const ember = Math.random() < 0.5;
+          pool.spawn(C.x + dir.x * r, C.y + dir.y * r, C.z + dir.z * r, -dir.x * r / life, -dir.y * r / life, -dir.z * r / life,
+            life, ember ? rnd(0.06, 0.12) : rnd(0.12, 0.22), ember ? 1.4 : 0.2, ember ? 0.5 : 0.05, ember ? 0.1 : 0.05,
+            ember ? 1 : 0.6, SHAPE.SQUARE, 0, 0, FLAG.FADE);
         }
       }
-      // Le souffle repousse le joueur s'il est proche.
+    }
+
+    // 5. Rugissement : déflagration de feu qui sort de la gueule, ondes de choc, recul.
+    if (t >= T.blast && this.once(s, 'blast')) {
+      this.flash('rgba(255,40,0,0.9)', 0.85);
+      this.sound('portail:rugissement', demonRoarSound, null, C, { maxDistance: 96 });
+      s.shake = 1.35; s.fovKick = 1.3;
+      const plane = new THREE.Vector3(basis.normal.x, 0, basis.normal.z);
+      this.addRing(s, C, plane, 0xffa040, { from: 0.5, to: 11, life: 0.9, width: 0.22 });
+      this.addRing(s, C, plane, 0xff2a08, { from: 0.3, to: 7, life: 0.7, width: 0.4 });
+      this.addRing(s, C, plane, 0x3a0000, { from: 0.2, to: 14, life: 1.3, width: 0.3 });
+      const ground = new THREE.Vector3(C.x, s.frame.y0 + 0.05, C.z);
+      this.addRing(s, ground, new THREE.Vector3(0, 1, 0), 0xff7a20, { from: 0.5, to: 10, life: 1.0, width: 0.15 });
+      this.addRing(s, ground, new THREE.Vector3(0, 1, 0), 0xff2000, { from: 0.3, to: 6, life: 0.8, width: 0.3 });
+      if (pool) {
+        for (let i = 0; i < 260; i++) {
+          // Cône de feu craché par la gueule, surtout vers le joueur.
+          const dirSide = Math.random() < 0.8 ? 1 : -1;
+          const v = n.clone().multiplyScalar(dirSide * rnd(6, 17))
+            .addScaledVector(a, rnd(-5, 5)).add(new THREE.Vector3(0, rnd(-2, 6), 0));
+          const hot = Math.random();
+          const x = C.x + a.x * rnd(-basis.w / 2, basis.w / 2), y = C.y + rnd(-basis.h / 2, basis.h / 2), z = C.z + a.z * rnd(-basis.w / 2, basis.w / 2);
+          if (i % 3 === 0) pool.spawn(x, y, z, v.x, v.y, v.z, rnd(0.8, 1.5), rnd(0.22, 0.4), 0.12, 0.04, 0.04, 0.8, SHAPE.SQUARE, -1, 2.6, FLAG.FADE, 0.6);
+          else pool.spawn(x, y, z, v.x, v.y, v.z, rnd(0.4, 0.9), rnd(0.12, 0.26), 1.6, 0.35 + hot * 0.6, 0.05 + hot * 0.1, 1, SHAPE.SQUARE, 2, 2.2, FLAG.FADE | FLAG.SHRINK);
+        }
+      }
+      for (let i = 0; i < 6; i++) this.geyser(s, 1.6);
+      // Le souffle repousse violemment le joueur s'il est proche.
       const p = this.player, d = p.position.distanceTo(C);
-      if (d < 7 && p.velocity) {
-        const push = (1 - d / 7) * 9;
+      if (d < 8 && p.velocity) {
+        const push = (1 - d / 8) * 12;
         p.velocity.x += n.x * push; p.velocity.z += n.z * push;
-        p.velocity.y = Math.max(p.velocity.y, 3 * (1 - d / 7));
+        p.velocity.y = Math.max(p.velocity.y, 4 * (1 - d / 8));
       }
     }
 
-    // 4. Ouverture : la surface du portail s'ouvre en tourbillonnant depuis le centre.
-    if (s.t >= T.open) {
+    // 6. Ouverture : le visage se dissout, la surface s'ouvre en tourbillonnant depuis le centre.
+    if (t >= T.open) {
       if (this.once(s, 'open')) this.sound('portail:ouverture', portalOpenSound, { tone: 'fournaise', duration: T.fill - T.open + 0.3 }, C);
-      s.uniforms.uOpen.value = Math.max(0.05, easeOutBack(phase(s.t, T.open, T.fill - 0.15)));
-      s.uniforms.uFlash.value = 0.6 * Math.max(0, 1 - (s.t - T.open) * 4);
+      U.uOpen.value = Math.max(0.05, easeOutBack(phase(t, T.open, T.fill - 0.15)));
+      U.uFlash.value = 0.6 * Math.max(0, 1 - (t - T.open) * 4);
       if (pool) {
         // Volutes violettes aspirées par le portail.
         for (let k = Math.floor(dt * 40); k > 0; k--) {
@@ -438,6 +546,25 @@ export class PortalOpening {
           pool.spawn(x + n.x * 1.2, y, z + n.z * 1.2, -n.x * 1.2, rnd(-0.2, 0.2), -n.z * 1.2, 0.9, rnd(0.08, 0.14), 0.75, 0.3, 1, 1, SHAPE.SQUARE, 0, 0, FLAG.FADE);
         }
       }
+    }
+  }
+
+  /** Éruption de lave : une gerbe de carrés incandescents qui jaillit du sol autour du portail. */
+  geyser(s, power = 1) {
+    const pool = this.particles?.pool;
+    if (!pool) return;
+    const { C, n, a } = s;
+    const side = Math.random() < 0.75 ? 1 : -1;
+    const g = C.clone().addScaledVector(n, side * rnd(1.2, 5.5)).addScaledVector(a, rnd(-5, 5));
+    const gx = Math.floor(g.x) + 0.5, gz = Math.floor(g.z) + 0.5, gy = s.frame.y0 + 0.05;
+    for (let i = 0; i < 16 * power; i++) {
+      const hot = Math.random();
+      pool.spawn(gx + rnd(-0.4, 0.4), gy, gz + rnd(-0.4, 0.4), rnd(-1.2, 1.2), rnd(4, 9) * power, rnd(-1.2, 1.2), rnd(0.7, 1.3), rnd(0.1, 0.22),
+        1.6, 0.25 + hot * 0.6, 0.02 + hot * 0.08, 1, SHAPE.SQUARE, 14, 0.4, FLAG.COLLIDE | FLAG.FADE);
+    }
+    for (let i = 0; i < 4; i++) {
+      pool.spawn(gx + rnd(-0.3, 0.3), gy + 0.3, gz + rnd(-0.3, 0.3), rnd(-0.3, 0.3), rnd(1, 2), rnd(-0.3, 0.3), rnd(1, 1.8), rnd(0.2, 0.32),
+        0.1, 0.06, 0.06, 0.7, SHAPE.SQUARE, -0.5, 0.8, FLAG.FADE, 0.8);
     }
   }
 
@@ -710,6 +837,7 @@ export class PortalOpening {
     for (const r of s.rings) { this.scene.remove(r.mesh); r.mesh.geometry.dispose(); r.mesh.material.dispose(); r.mesh.dispose?.(); }
     this.scene.remove(s.plane); s.plane.geometry.dispose(); s.plane.material.dispose();
     this.scene.remove(s.light); s.light.dispose?.();
-    if (s.fovApplied) { s.fovKick = 0; this.applyShake(s, 0); }
+    if (s.fovApplied) { s.fovKick = 0; s.zoom = 0; s.tremor = 0; this.applyShake(s, 0); }
+    this.dread(0);
   }
 }
