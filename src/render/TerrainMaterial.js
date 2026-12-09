@@ -431,6 +431,27 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             float n = fbm(plane * 1.2 + vec2(uTime * 0.12, -uTime * 0.08));
             col = mix(vec3(0.6, 0.06, 0.0), vec3(1.0, 0.55, 0.08), smoothstep(0.3, 0.72, n));
             detail = 1.0;
+          } else if (bPat == P_TABLE && bVar == 1.0) {
+            // Table d'enchantement : livre ouvert sur le dessus, coins de diamant ; runes lumineuses sur les côtés.
+            detail = mix(0.88, 1.1, grain);
+            if (bFace == 0.0) {
+              if ((p.x <= 1.0 || p.x >= 14.0) && (p.y <= 1.0 || p.y >= 14.0)) { col = vec3(0.36, 0.86, 0.82); detail = (p.x == 0.0 || p.x == 15.0) ? 1.0 : 1.15; }
+              if (inPx(p, vec2(2.0, 4.0), vec2(13.0, 11.0))) { col = vec3(0.5, 0.11, 0.11); detail = 1.0; }
+              if (inPx(p, vec2(3.0, 5.0), vec2(12.0, 10.0))) {
+                col = vec3(0.92, 0.88, 0.74);
+                detail = (mod(p.y, 2.0) == 0.0 && p.x != 3.0 && p.x != 12.0 && p.x != 7.0 && p.x != 8.0) ? 0.72 : 1.0;
+              }
+              if (inPx(p, vec2(7.0, 4.0), vec2(8.0, 11.0))) { col = vec3(0.36, 0.07, 0.07); detail = 1.0; }
+            } else if (bFace == 2.0) {
+              if (p.y >= 13.0) { col = vec3(0.29, 0.16, 0.54); detail = p.y == 15.0 ? 1.15 : 1.0; }
+              else if (p.y == 12.0) detail = 0.6;
+              float gx = floor(p.x / 4.0), lx = mod(p.x, 4.0), ly = p.y - 5.0;
+              if (lx < 3.0 && ly >= 0.0 && ly <= 3.0 && hash21(vec2(gx * 4.0 + lx, ly) + cell * 1.3) > 0.5) {
+                col = vec3(0.55, 0.85, 1.0);
+                detail = 1.0;
+                bEmit = 0.55 + 0.3 * sin(uTime * 1.7 + gx * 1.9 + cell.x);
+              }
+            }
           } else if (bPat == P_TABLE) {
             float plank = 0.9 + 0.2 * hash21(vec2(texel.x, floor(plane.y * 2.0)));
             if (bFace == 0.0) {
@@ -475,6 +496,14 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             // Laine : mailles en chevrons, duvet léger.
             float knit = mod(p.x + abs(mod(p.y, 4.0) - 2.0), 4.0);
             detail = (knit < 1.0 ? 0.88 : knit > 2.5 ? 1.06 : 1.0) * mix(0.95, 1.05, grain) * (0.97 + 0.06 * coarse);
+          } else if (bPat == P_POLISHED && bVar == 1.0) {
+            // Marquage au sol : peinture blanche un peu usée sur le dessus, enrobé sombre sur les côtés.
+            vec3 asph = vec3(0.21, 0.21, 0.23) * mix(0.8, 1.2, grain);
+            if (bFace == 0.0) detail = hash21(texel + 4.4) > 0.9 ? 0.0 : mix(0.95, 1.03, grain);
+            else if (bFace == 2.0 && p.y >= 14.0) detail = mix(0.92, 1.02, grain);
+            else detail = 0.0;
+            col = detail == 0.0 ? asph : col;
+            detail = detail == 0.0 ? 1.0 : detail;
           } else if (bPat == P_POLISHED) {
             // Pierre polie : surface lisse, liseré clair en haut à gauche et sombre en bas à droite.
             detail = mix(0.97, 1.03, grain) * (0.98 + 0.04 * valueNoise(plane * 2.0));
@@ -492,6 +521,20 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               float line = abs(p.x - (8.0 + floor(4.0 * sin(p.y * 0.9 + hash21(cell) * 6.0))));
               if (line < 0.5 && hash21(brick + 2.3) > 0.35) detail *= 0.5;
               if (hash21(texel + 5.1) > 0.97) detail *= 0.7;
+            }
+          } else if (bPat == P_OBSIDIAN && bVar == 1.0) {
+            // Ancre de retour : obsidienne cerclée, cœur lumineux (anneau sur le dessus, fentes sur les côtés).
+            detail = mix(0.82, 1.15, grain);
+            bool rim = p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0;
+            if (rim) detail *= 0.7;
+            float pulse = 0.75 + 0.25 * sin(uTime * 2.2 + cell.x + cell.y);
+            vec3 glow = vec3(0.95, 0.55, 1.0);
+            if (bFace == 0.0) {
+              float d = length(p - 7.5);
+              if (d > 3.2 && d < 5.4) { col = mix(glow * 0.75, glow, grain); detail = 1.0; bEmit = 0.8 * pulse; }
+              else if (d <= 1.6) { col = vec3(0.98, 0.85, 1.0); detail = 1.0; bEmit = pulse; }
+            } else if (bFace == 2.0 && (p.x == 3.0 || p.x == 4.0 || p.x == 11.0 || p.x == 12.0) && p.y >= 4.0 && p.y <= 11.0) {
+              col = mix(glow * 0.7, glow, grain); detail = 1.0; bEmit = 0.7 * pulse;
             }
           } else if (bPat == P_OBSIDIAN) {
             // Obsidienne : noir violacé, éclats vitreux plus clairs.
@@ -520,6 +563,19 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             // Concrétion : bandes verticales ondulées.
             float band = sin(p.x * 1.1 + sin(p.y * 0.5 + cell.x) * 1.5 + cell.y * 3.0);
             detail = (0.9 + 0.12 * band) * mix(0.93, 1.07, grain);
+          } else if (bPat == P_GLOWSTONE && bVar == 1.0) {
+            // Lanterne de ville / phare : cadre de fer, croisillons, quatre vitres lumineuses.
+            bool frame = p.x <= 1.0 || p.x >= 14.0 || p.y <= 1.0 || p.y >= 14.0;
+            bool bar = p.x == 7.0 || p.x == 8.0 || p.y == 7.0 || p.y == 8.0;
+            if (frame || bar) {
+              col = vec3(0.17, 0.18, 0.2);
+              detail = (p.x == 0.0 || p.y == 15.0) ? 1.35 : mix(0.9, 1.1, grain);
+            } else {
+              vec2 q = mod(p, 8.0) - 4.5;
+              col = mix(col * 0.82, vec3(1.0, 0.98, 0.9), clamp(1.0 - length(q) / 3.6, 0.0, 1.0));
+              detail = 1.0;
+              bEmit = 0.85;
+            }
           } else if (bPat == P_GLOWSTONE) {
             // Pierre lumineuse : cristaux clairs et éclats sombres, émissive.
             float c = hash21(floor(plane * 5.0) / 5.0 + cell);
@@ -576,7 +632,21 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             col = mix(col, vec3(1.0), 0.35);
             detail = bVar > 0.5 ? 0.9 : (p.x == 0.0 || p.y == 15.0 ? 1.1 : 1.0);
           } else if (bPat == P_METAL) {
-            if (bVar > 0.5) {
+            if (bVar == 4.0) {
+              // Alambic : cuve de cuivre rivetée, hublot de verre sur les côtés, couvercle rond dessus.
+              bool rim = p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0;
+              detail = rim ? 0.7 : (0.92 + 0.14 * sin(p.y * 0.9 + p.x * 0.2)) * mix(0.95, 1.05, grain);
+              if ((p.x == 1.0 || p.x == 14.0) && mod(p.y, 4.0) == 2.0) detail = 1.3;
+              float d = length(p - vec2(7.5, 8.0));
+              if (bFace == 2.0) {
+                if (d < 3.6) { col = vec3(0.32, 0.55, 0.52) * (d < 2.2 && p.x < 7.0 && p.y > 8.0 ? 1.6 : 1.0); detail = 1.0; bEmit = 0.15; }
+                else if (d < 4.6) { col = vec3(0.45, 0.32, 0.16); detail = 1.0; }
+              } else if (bFace == 0.0) {
+                if (d < 2.0) { col = vec3(0.3, 0.2, 0.1); detail = 1.0; }
+                else if (d < 5.0) detail *= 1.15;
+                else if (d < 6.0) detail *= 0.7;
+              }
+            } else if (bVar > 0.5) {
               // Barreaux (1) et leur chant (2) : métal arrondi.
               float r = mod(p.x, 4.0);
               detail = bVar < 1.5 ? (r == 1.0 ? 1.15 : 0.85) : mix(0.9, 1.05, grain);
@@ -626,10 +696,37 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             }
             detail = mix(0.93, 1.07, grain);
           } else if (bPat == P_HAY) {
-            // Botte de foin : brins dans le sens de l'axe, deux liens rouges ; bouts hérissés.
-            float along = bVar == 1.0 ? p.y : p.x;
-            float across = bVar == 1.0 ? p.x : p.y;
-            if (bFace == 2.0) {
+            // Variante = axe tourné (0/1) + 2 × style : 0 foin, 1 pilier (os, opaline), 2 composteur.
+            float hayStyle = floor(bVar / 2.0 + 0.01);
+            float ax = bVar - 2.0 * hayStyle;
+            float along = ax == 1.0 ? p.y : p.x;
+            float across = ax == 1.0 ? p.x : p.y;
+            bool frame = p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0;
+            if (hayStyle == 2.0) {
+              // Composteur : caisse de lattes verticales disjointes, deux traverses ; compost sombre dessus.
+              if (bFace == 2.0) {
+                detail = (0.88 + 0.22 * hash21(vec2(floor(p.x / 4.0), cell.x + cell.y))) * mix(0.94, 1.06, grain);
+                if (mod(p.x, 4.0) == 0.0) detail = 0.38;
+                if (p.y == 2.0 || p.y == 13.0) detail = 0.95 * mix(0.95, 1.05, grain);
+                if (p.y == 1.0 || p.y == 12.0) detail = 0.62;
+                if (frame) detail = 0.6;
+              } else if (bFace == 0.0 && !(p.x <= 1.0 || p.y <= 1.0 || p.x >= 14.0 || p.y >= 14.0)) {
+                col = mix(vec3(0.2, 0.13, 0.07), vec3(0.34, 0.23, 0.12), grain);
+                if (hash21(texel + 6.6) > 0.88) col = vec3(0.3, 0.42, 0.15);
+                detail = 1.0;
+              } else detail = frame ? 0.6 : mix(0.9, 1.08, grain);
+            } else if (hayStyle == 1.0) {
+              // Pilier : cannelures dans le sens de l'axe, bagues aux deux bouts ; bouts à cercles concentriques.
+              if (bFace == 2.0) {
+                float r = mod(along, 4.0);
+                detail = r == 0.0 ? 0.74 : r == 1.0 ? 1.12 : 1.0;
+                if (across <= 1.0 || across >= 14.0) detail = (across == 0.0 || across == 15.0) ? 0.8 : 1.12;
+              } else {
+                float d = max(abs(p.x - 7.5), abs(p.y - 7.5));
+                detail = d > 6.6 ? 0.8 : d > 5.6 ? 1.12 : 0.94 + 0.1 * sin(length(f - 0.5) * 30.0);
+              }
+              detail *= mix(0.95, 1.05, grain);
+            } else if (bFace == 2.0) {
               detail = 0.86 + 0.24 * hash21(vec2(along, cell.x + cell.y));
               if (across == 3.0 || across == 4.0 || across == 11.0 || across == 12.0) { col = vec3(0.55, 0.22, 0.15); detail = across == 3.0 || across == 11.0 ? 1.1 : 0.9; }
             } else {
@@ -818,7 +915,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
       `);
   };
 
-  material.customProgramCacheKey = () => 'blokara-terrain-v6' + key;
+  material.customProgramCacheKey = () => 'blokara-terrain-v7' + key;
   material.userData.uniforms = uniforms;
   return material;
 }

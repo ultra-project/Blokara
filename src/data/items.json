@@ -972,7 +972,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "lump",
+    "shape": "ball",
     "color": "#a0a7b4"
    }
   },
@@ -981,7 +981,7 @@
    "kind": "material",
    "stack": 16,
    "icon": {
-    "shape": "lump",
+    "shape": "ball",
     "color": "#f4f8ff"
    }
   },
@@ -1409,7 +1409,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "bone",
+    "shape": "rabbit_foot",
     "color": "#c8a47a"
    }
   },
@@ -1418,7 +1418,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "gem",
+    "shape": "scute",
     "color": "#5aa04a"
    }
   },
@@ -1453,7 +1453,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "lump",
+    "shape": "ink_sac",
     "color": "#24263a"
    }
   },
@@ -1489,7 +1489,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "lump",
+    "shape": "ball",
     "color": "#6ccf5a"
    }
   },
@@ -1579,7 +1579,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "lump",
+    "shape": "magma", "spots": "#f8d040", "spots": "#f8d040", "spots": "#f8d040", "spots": "#f8d040", "spots": "#f8d040",
     "color": "#e2642a"
    }
   },
@@ -1588,7 +1588,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "gem",
+    "shape": "tear",
     "color": "#d4ecf2"
    }
   },
@@ -1597,8 +1597,8 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "bone",
-    "color": "#34302e"
+    "shape": "skull",
+    "color": "#5c5652"
    }
   },
   {
@@ -1632,7 +1632,7 @@
    "kind": "material",
    "stack": 1,
    "icon": {
-    "shape": "paper",
+    "shape": "document",
     "color": "#4a8ad8"
    }
   },
@@ -1641,7 +1641,7 @@
    "kind": "material",
    "stack": 1,
    "icon": {
-    "shape": "paper",
+    "shape": "document",
     "color": "#2a9a6a"
    }
   },
@@ -1659,7 +1659,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "lump",
+    "shape": "paper_ball",
     "color": "#ece6d2"
    }
   },
@@ -1668,7 +1668,7 @@
    "kind": "material",
    "stack": 16,
    "icon": {
-    "shape": "book",
+    "shape": "folder",
     "color": "#d8b86a"
    }
   },
@@ -2438,7 +2438,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "string",
+    "shape": "chain",
     "color": "#b8bcc0"
    }
   },
@@ -2447,7 +2447,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "lump",
+    "shape": "raw",
     "color": "#d8af93"
    }
   },
@@ -2456,7 +2456,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "lump",
+    "shape": "raw",
     "color": "#f2c83a"
    }
   },
@@ -2465,7 +2465,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "lump",
+    "shape": "raw",
     "color": "#c8714a"
    }
   },
@@ -2492,7 +2492,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "seeds",
+    "shape": "beans",
     "color": "#7a4a2a"
    }
   },
@@ -2550,7 +2550,7 @@
     "saturation": 0.6
    },
    "icon": {
-    "shape": "leather",
+    "shape": "kelp",
     "color": "#3a5a2a"
    }
   },
@@ -2660,7 +2660,7 @@
    "kind": "material",
    "stack": 64,
    "icon": {
-    "shape": "leather",
+    "shape": "scute",
     "color": "#b88a6a"
    }
   },
@@ -2971,7 +2971,7 @@
    "kind": "material",
    "stack": 1,
    "icon": {
-    "shape": "paper",
+    "shape": "document",
     "color": "#d84a3a"
    }
   },
@@ -2980,7 +2980,7 @@
    "kind": "material",
    "stack": 16,
    "icon": {
-    "shape": "nugget",
+    "shape": "evidence",
     "color": "#c89a3a"
    }
   },
@@ -2998,7 +2998,7 @@
    "kind": "material",
    "stack": 16,
    "icon": {
-    "shape": "nugget",
+    "shape": "seal",
     "color": "#e8c040"
    }
   },

@@ -17,6 +17,20 @@ export const PATTERNS = [...BASE_PATTERNS];
 for (const b of data.blocks) if (b.pattern && !PATTERNS.includes(b.pattern)) PATTERNS.push(b.pattern);
 export const PATTERN = Object.fromEntries(PATTERNS.map((p, i) => [p, i]));
 
+/**
+ * Variante de motif propre à certains blocs (shader de terrain et icônes) : un même motif dessine
+ * alors un objet reconnaissable au lieu de la texture générique. Pour 'hay', la variante est
+ * 2 × style + axe tourné (0 foin, 1 pilier, 2 composteur).
+ */
+export const BLOCK_STYLE = {
+  table_enchantement: 1, // table : livre ouvert et runes
+  lampadaire: 1, phare: 1, // pierre lumineuse : lanterne à croisillons
+  marquage_route: 1, // pierre polie : peinture au sol sur enrobé
+  ancre_retour: 1, // obsidienne : cœur lumineux
+  alambic: 4, // métal : cuve rivetée à hublot
+  bloc_os: 2, pilier_opaline: 2, composteur: 4, // foin : pilier cannelé, caisse de lattes
+};
+
 function hexToRgb(hex) {
   const n = parseInt(hex.slice(1), 16);
   return [((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255];
