@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "stations.js"
+community: "enchanting.js"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/enchantingjs
 ---
 
 # hashKey()
@@ -15,4 +15,4 @@ tags:
 - [[enchantOffers()]] - `calls` [EXTRACTED]
 - [[enchanting.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

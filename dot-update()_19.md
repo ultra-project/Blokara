@@ -1,19 +1,22 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "survie.test.js"
-location: "L90"
+community: ".update"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/update
 ---
 
 # .update()
 
 ## Connections
-- [[dot-remove()]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
+- [[dot-move()]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[fireColor()]] - `calls` [EXTRACTED]
+- [[lerp()]] - `calls` [EXTRACTED]
+- [[voxelScale()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/update

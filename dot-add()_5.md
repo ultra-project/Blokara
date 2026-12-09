@@ -1,21 +1,21 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "ExplosionFX"
-location: "L132"
+community: "PoleSlideFX"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ExplosionFX
+  - community/PoleSlideFX
 ---
 
 # .add()
 
 ## Connections
-- [[dot-beep()_1]] - `calls` [EXTRACTED]
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
-- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[dot-heatBand()]] - `calls` [EXTRACTED]
+- [[dot-land()]] - `calls` [EXTRACTED]
+- [[dot-spark()_2]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[rnd()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ExplosionFX
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

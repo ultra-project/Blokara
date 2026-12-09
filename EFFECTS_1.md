@@ -1,12 +1,12 @@
 ---
 source_file: "tests/attelage.test.js"
 type: "code"
-community: "transport.test.js"
+community: "getItem"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/getItem
 ---
 
 # EFFECTS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[attelage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "texTile"
-location: "L28"
+community: "discFX.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/discFXjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[ramp()]] - `calls` [EXTRACTED]
-- [[texTile()]] - `calls` [EXTRACTED]
+- [[dot-update()_22]] - `calls` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/discFXjs

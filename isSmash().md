@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/masse.js"
 type: "code"
-community: "trident.js"
+community: "Player.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/Playerjs
 ---
 
 # isSmash()
@@ -16,4 +16,4 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[masse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

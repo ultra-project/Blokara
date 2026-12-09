@@ -1,25 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "portalOpening.js"
-location: "L374"
+community: "weatherSounds.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/weatherSoundsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[dot-once()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[smooth()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "rand"
-location: "L96"
+community: "introWater.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[rng()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

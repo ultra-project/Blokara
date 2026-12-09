@@ -12,7 +12,7 @@ tags:
 # .explodeKind()
 
 ## Connections
-- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
 - [[dot-primeDynamite()]] - `calls` [EXTRACTED]
 - [[Blast]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]

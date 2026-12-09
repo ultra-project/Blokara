@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "behaviors.js"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/behaviorsjs
 ---
 
 # nextPose()
@@ -15,4 +15,4 @@ tags:
 - [[mannequin.js]] - `contains` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

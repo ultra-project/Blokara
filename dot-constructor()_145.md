@@ -1,18 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "Vitals"
-location: "L9"
+community: "WeatherState"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/WeatherState
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_5]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/WeatherState

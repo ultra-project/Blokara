@@ -15,7 +15,7 @@ tags:
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[poleGrabSound()]] - `calls` [EXTRACTED]
 - [[poleLandSound()]] - `calls` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

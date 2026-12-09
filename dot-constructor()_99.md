@@ -1,20 +1,17 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Keybinds"
-location: "L52"
+community: "airBox"
+location: "L784"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/airBox
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-emit()]] - `calls` [EXTRACTED]
-- [[dot-rebuild()]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
-- [[load()]] - `calls` [EXTRACTED]
+- [[GhastGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/airBox

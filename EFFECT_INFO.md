@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "potions.js"
+community: "Player.js"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potionsjs
+  - community/Playerjs
 ---
 
 # EFFECT_INFO
@@ -17,4 +17,4 @@ tags:
 - [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potionsjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

@@ -1,19 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "LucineGoal"
-location: "L933"
+community: "airBox"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/airBox
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pickIdle()_1]] - `calls` [EXTRACTED]
-- [[PaperGoal]] - `method` [EXTRACTED]
-- [[airBox()]] - `calls` [EXTRACTED]
+- [[dot-ring()]] - `calls` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[floorBelow()]] - `calls` [EXTRACTED]
+- [[offset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/airBox

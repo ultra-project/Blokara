@@ -1,19 +1,20 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "heldItem.js"
-location: "L125"
+community: "blockReader.js"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/blockReaderjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-applyLight()]] - `calls` [EXTRACTED]
-- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-update()_45]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[fuseLook()]] - `calls` [EXTRACTED]
+- [[ledOn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "discFX.js"
-location: "L168"
+community: "airBox"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/airBox
 ---
 
 # .start()
 
 ## Connections
-- [[dot-confetti()]] - `calls` [EXTRACTED]
-- [[dot-wave()]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/airBox

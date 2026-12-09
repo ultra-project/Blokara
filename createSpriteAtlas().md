@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "constants.js"
+community: "TerrainMaterial.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/TerrainMaterialjs
 ---
 
 # createSpriteAtlas()
@@ -16,4 +16,4 @@ tags:
 - [[createTerrainMaterial()]] - `calls` [EXTRACTED]
 - [[spritePixels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

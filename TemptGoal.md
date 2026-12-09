@@ -12,13 +12,13 @@ tags:
 # TemptGoal
 
 ## Connections
-- [[dot-canContinue()_10]] - `method` [EXTRACTED]
-- [[dot-canStart()_14]] - `method` [EXTRACTED]
-- [[dot-constructor()_55]] - `method` [EXTRACTED]
-- [[dot-start()_13]] - `method` [EXTRACTED]
-- [[dot-stop()_13]] - `method` [EXTRACTED]
+- [[dot-canContinue()_14]] - `method` [EXTRACTED]
+- [[dot-canStart()_18]] - `method` [EXTRACTED]
+- [[dot-constructor()_58]] - `method` [EXTRACTED]
+- [[dot-start()_17]] - `method` [EXTRACTED]
+- [[dot-stop()_16]] - `method` [EXTRACTED]
 - [[dot-tempted()]] - `method` [EXTRACTED]
-- [[dot-tick()_28]] - `method` [EXTRACTED]
+- [[dot-tick()_29]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

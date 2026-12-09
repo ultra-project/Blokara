@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "BannerCloth"
+community: "bannerPatterns.js"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/bannerPatternsjs
 ---
 
 # .fibers()
 
 ## Connections
-- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[dot-update()_16]] - `calls` [EXTRACTED]
 - [[dot-worldPoint()]] - `calls` [EXTRACTED]
 - [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

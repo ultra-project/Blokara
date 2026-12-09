@@ -94,6 +94,7 @@ tags:
 - [[mobVoices.js]] - `imports_from` [EXTRACTED]
 - [[mountSound()]] - `imports` [EXTRACTED]
 - [[nameSound()]] - `imports` [EXTRACTED]
+- [[needleDropSound()]] - `imports` [EXTRACTED]
 - [[noteSound()]] - `imports` [EXTRACTED]
 - [[pageSound()]] - `imports` [EXTRACTED]
 - [[pickupSound()]] - `imports` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "offline.js"
+community: "filter"
 location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/filter
 ---
 
 # ALIASES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mobVoices.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/filter

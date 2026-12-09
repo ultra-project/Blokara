@@ -1,22 +1,22 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "EntityManager"
-location: "L173"
+community: "minimap.test.js"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/minimaptestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_10]] - `calls` [INFERRED]
-- [[dot-render()_7]] - `calls` [INFERRED]
-- [[dot-tick()_46]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-drawBase()]] - `calls` [EXTRACTED]
+- [[dot-drawTarget()]] - `calls` [EXTRACTED]
+- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
+- [[screenToWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

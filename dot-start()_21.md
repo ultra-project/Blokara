@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "LucineGoal"
-location: "L787"
+community: "discFX.js"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/discFXjs
 ---
 
 # .start()
 
 ## Connections
-- [[GhastGoal]] - `method` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-wave()]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/discFXjs

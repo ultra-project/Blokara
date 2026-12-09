@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "src_lang_en"
+community: "getItem"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/src_lang_en
+  - community/getItem
 ---
 
 # blockDef()
@@ -15,4 +15,4 @@ tags:
 - [[categories.js]] - `contains` [EXTRACTED]
 - [[itemCategory()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/src_lang_en
+#graphify/code #graphify/EXTRACTED #community/getItem

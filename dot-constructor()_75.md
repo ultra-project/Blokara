@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "Weather"
-location: "L211"
+community: "discFX.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/discFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/discFXjs

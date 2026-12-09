@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "LucineGoal"
-location: "L43"
+community: "airBox"
+location: "L742"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/airBox
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-roam()]] - `calls` [EXTRACTED]
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[dot-pickIdle()]] - `calls` [EXTRACTED]
+- [[HoverGoal]] - `method` [EXTRACTED]
+- [[airBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/airBox

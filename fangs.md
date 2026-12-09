@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/illageois.js"
 type: "code"
-community: "BLOCK"
+community: "illageois.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/illageoisjs
 ---
 
 # fangs
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[illageois.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/illageoisjs

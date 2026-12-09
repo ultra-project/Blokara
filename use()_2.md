@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blockIndex"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blockIndex
 ---
 
 # use()
@@ -16,4 +16,4 @@ tags:
 - [[useBlock()]] - `calls` [EXTRACTED]
 - [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blockIndex

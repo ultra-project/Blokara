@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "Weather"
-location: "L60"
+community: "PlayerView.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

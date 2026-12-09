@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "texTile"
+community: "Tile"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/Tile
 ---
 
 # .each()
 
 ## Connections
-- [[dot-get()_3]] - `calls` [EXTRACTED]
+- [[dot-get()_5]] - `calls` [EXTRACTED]
 - [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/Tile

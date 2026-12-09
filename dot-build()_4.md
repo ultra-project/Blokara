@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-open()_4]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
-- [[geometryFrom()]] - `calls` [EXTRACTED]
+- [[geometryFrom()_1]] - `calls` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
 - [[glowMaterial()]] - `calls` [EXTRACTED]
-- [[meshOne()]] - `calls` [EXTRACTED]
+- [[meshOne()_1]] - `calls` [EXTRACTED]
 - [[splitBarrel()]] - `calls` [EXTRACTED]
 - [[splitChest()]] - `calls` [EXTRACTED]
 - [[textures()]] - `calls` [EXTRACTED]

@@ -8,13 +8,13 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[dot-canContinue()_8]] - code - src/entity/ai.js
-- [[dot-canStart()_12]] - code - src/entity/ai.js
-- [[dot-constructor()_50]] - code - src/entity/ai.js
+- [[dot-canContinue()_12]] - code - src/entity/ai.js
+- [[dot-canStart()_16]] - code - src/entity/ai.js
+- [[dot-constructor()_52]] - code - src/entity/ai.js
 - [[dot-go()]] - code - src/entity/ai.js
 - [[dot-sheltered()]] - code - src/entity/ai.js
-- [[dot-start()_11]] - code - src/entity/ai.js
-- [[dot-stop()_11]] - code - src/entity/ai.js
+- [[dot-start()_15]] - code - src/entity/ai.js
+- [[dot-stop()_14]] - code - src/entity/ai.js
 - [[dot-tick()_26]] - code - src/entity/ai.js
 - [[GoHomeGoal]] - code - src/entity/ai.js
 
@@ -32,4 +32,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[GoHomeGoal]] - degree 12, connects to 2 communities
-- [[dot-canStart()_12]] - degree 3, connects to 1 community
+- [[dot-canStart()_16]] - degree 3, connects to 1 community

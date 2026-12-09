@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "blockDecor.js"
-location: "L116"
+community: "blockIndex"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

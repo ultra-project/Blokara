@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/vegetation.js"
+source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L9"
+community: "fonctionnels.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/fonctionnelstestjs
 ---
 
 # def()
 
 ## Connections
-- [[boxes()_1]] - `calls` [EXTRACTED]
-- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
+- [[cauldronUse()]] - `calls` [EXTRACTED]
+- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[isCampfire()]] - `calls` [EXTRACTED]
+- [[solidBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

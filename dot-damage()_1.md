@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
+community: ".simulate"
 location: "L827"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/simulate
 ---
 
 # .damage()
@@ -18,4 +18,4 @@ tags:
 - [[dot-simulateSwim()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/simulate

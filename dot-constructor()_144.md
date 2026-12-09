@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "EnchantTables"
-location: "L318"
+community: "attelage.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/attelagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/attelagejs

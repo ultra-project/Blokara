@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "stations.js"
+community: "fonctionnels.test.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/fonctionnelstestjs
 ---
 
 # isStone()
@@ -15,4 +15,4 @@ tags:
 - [[stations.js]] - `contains` [EXTRACTED]
 - [[stonecutterOutputs()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

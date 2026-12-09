@@ -1,19 +1,20 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "audio.test.js"
-location: "L163"
+community: "EnchantTables"
+location: "L582"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/EnchantTables
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-stepScan()]] - `calls` [EXTRACTED]
+- [[dot-syncRigs()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

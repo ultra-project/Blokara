@@ -2,7 +2,7 @@
 source_file: "src/render/enchantTable.js"
 type: "code"
 community: "EnchantTables"
-location: "L462"
+location: "L464"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,9 @@ tags:
 # .enchant()
 
 ## Connections
-- [[dot-note()]] - `calls` [EXTRACTED]
+- [[dot-note()_1]] - `calls` [EXTRACTED]
 - [[dot-syncRigs()]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
-- [[clamp01()_9]] - `calls` [EXTRACTED]
+- [[clamp01()_8]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EnchantTables

@@ -12,9 +12,9 @@ tags:
 # GuetteurGoal
 
 ## Connections
-- [[dot-constructor()_10]] - `method` [EXTRACTED]
-- [[dot-stop()_6]] - `method` [EXTRACTED]
-- [[dot-tick()_10]] - `method` [EXTRACTED]
+- [[dot-constructor()_14]] - `method` [EXTRACTED]
+- [[dot-stop()_8]] - `method` [EXTRACTED]
+- [[dot-tick()_13]] - `method` [EXTRACTED]
 - [[MeleeGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-profondeurs.js]] - `contains` [EXTRACTED]

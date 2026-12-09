@@ -1,27 +1,27 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "LucineGoal"
+community: "airBox"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/airBox
 ---
 
 # SwoopGoal
 
 ## Connections
-- [[dot-canContinue()_22]] - `method` [EXTRACTED]
-- [[dot-canStart()_26]] - `method` [EXTRACTED]
-- [[dot-constructor()_88]] - `method` [EXTRACTED]
+- [[dot-canContinue()_26]] - `method` [EXTRACTED]
+- [[dot-canStart()_30]] - `method` [EXTRACTED]
+- [[dot-constructor()_101]] - `method` [EXTRACTED]
 - [[dot-ring()]] - `method` [EXTRACTED]
-- [[dot-start()_24]] - `method` [EXTRACTED]
-- [[dot-stop()_24]] - `method` [EXTRACTED]
-- [[dot-tick()_42]] - `method` [EXTRACTED]
+- [[dot-start()_30]] - `method` [EXTRACTED]
+- [[dot-stop()_29]] - `method` [EXTRACTED]
+- [[dot-tick()_44]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/airBox

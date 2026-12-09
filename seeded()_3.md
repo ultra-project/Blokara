@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "three"
-location: "L49"
+community: "EntityManager.js"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/EntityManagerjs
 ---
 
 # seeded()
 
 ## Connections
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

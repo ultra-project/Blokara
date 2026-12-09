@@ -1,12 +1,12 @@
 ---
 source_file: "tests/dynamite.test.js"
 type: "code"
-community: "blocks.js"
+community: "blockReader.js"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blockReaderjs
 ---
 
 # setup()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_21]] - `calls` [EXTRACTED]
+- [[makeWorld()_18]] - `calls` [EXTRACTED]
 - [[seeded()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

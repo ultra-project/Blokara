@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "three"
+community: "AchievementsView.js"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/AchievementsViewjs
 ---
 
 # HAVE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[achievements.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

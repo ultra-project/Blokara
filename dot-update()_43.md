@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "audio.test.js"
-location: "L213"
+community: "Player.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Playerjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-sweep()_2]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

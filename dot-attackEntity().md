@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "trident.js"
+community: "Player.js"
 location: "L1052"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tridentjs
+  - community/Playerjs
 ---
 
 # .attackEntity()
@@ -21,4 +21,4 @@ tags:
 - [[smash()]] - `calls` [EXTRACTED]
 - [[strengthBonus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tridentjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

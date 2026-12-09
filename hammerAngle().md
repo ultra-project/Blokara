@@ -1,22 +1,22 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "StationAnimations"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/StationAnimations
 ---
 
 # hammerAngle()
 
 ## Connections
-- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
 - [[dot-stepAnvil()]] - `calls` [EXTRACTED]
 - [[dot-stepSmithing()]] - `calls` [EXTRACTED]
 - [[etabli.test.js]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

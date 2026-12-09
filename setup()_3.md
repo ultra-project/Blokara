@@ -1,17 +1,18 @@
 ---
-source_file: "tests/bardes.test.js"
+source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "items.js"
-location: "L19"
+community: "fonctionnels.test.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/fonctionnelstestjs
 ---
 
 # setup()
 
 ## Connections
-- [[bardes.test.js]] - `contains` [EXTRACTED]
+- [[solid()]] - `indirect_call` [INFERRED]
+- [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

@@ -12,13 +12,13 @@ tags:
 # LookAtPlayerGoal
 
 ## Connections
-- [[dot-canContinue()_16]] - `method` [EXTRACTED]
-- [[dot-canStart()_20]] - `method` [EXTRACTED]
-- [[dot-constructor()_71]] - `method` [EXTRACTED]
-- [[dot-near()]] - `method` [EXTRACTED]
-- [[dot-start()_19]] - `method` [EXTRACTED]
-- [[dot-stop()_19]] - `method` [EXTRACTED]
-- [[dot-tick()_35]] - `method` [EXTRACTED]
+- [[dot-canContinue()_21]] - `method` [EXTRACTED]
+- [[dot-canStart()_25]] - `method` [EXTRACTED]
+- [[dot-constructor()_80]] - `method` [EXTRACTED]
+- [[dot-near()_2]] - `method` [EXTRACTED]
+- [[dot-start()_25]] - `method` [EXTRACTED]
+- [[dot-stop()_24]] - `method` [EXTRACTED]
+- [[dot-tick()_37]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

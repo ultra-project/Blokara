@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Vehicle.js"
+community: "events.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/eventsjs
 ---
 
 # railExits()
@@ -16,4 +16,4 @@ tags:
 - [[Vehicle.js]] - `contains` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

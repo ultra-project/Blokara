@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "stations.js"
+community: "fonctionnels.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/fonctionnelstestjs
 ---
 
 # stations.js
@@ -65,4 +65,4 @@ tags:
 - [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
 - [[xpOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

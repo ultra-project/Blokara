@@ -1,17 +1,24 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L66"
+community: "shellBoxes.js"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/shellBoxesjs
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-drop()]] - `calls` [EXTRACTED]
+- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[easeIn()]] - `calls` [EXTRACTED]
+- [[easeOutBack()]] - `calls` [EXTRACTED]
+- [[isBox()]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

@@ -1,23 +1,23 @@
 ---
 source_file: "src/audio/fearSounds.js"
 type: "code"
-community: "rand"
+community: "filter"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/filter
 ---
 
 # distantScreamSound()
 
 ## Connections
-- [[dot-update()_35]] - `indirect_call` [INFERRED]
-- [[echo()]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `indirect_call` [INFERRED]
+- [[echo()_1]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `contains` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `imports` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
 - [[screamVoice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/filter

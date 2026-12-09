@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "rand"
+community: "filter"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/filter
 ---
 
 # filter()
@@ -19,7 +19,7 @@ tags:
 - [[creepStepsSound()]] - `calls` [EXTRACTED]
 - [[distantScreamSound()]] - `calls` [EXTRACTED]
 - [[dripSound()]] - `calls` [EXTRACTED]
-- [[echo()]] - `calls` [EXTRACTED]
+- [[echo()_1]] - `calls` [EXTRACTED]
 - [[fearHeartSound()]] - `calls` [EXTRACTED]
 - [[fearSounds.js]] - `imports` [EXTRACTED]
 - [[fireSound()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[vocal()]] - `calls` [EXTRACTED]
 - [[weatherSounds.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/filter

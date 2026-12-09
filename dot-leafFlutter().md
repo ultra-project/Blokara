@@ -1,23 +1,23 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "treeFall.js"
+community: "TreeFalls"
 location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/TreeFalls
 ---
 
 # .leafFlutter()
 
 ## Connections
-- [[dot-burst()_1]] - `calls` [EXTRACTED]
-- [[dot-impact()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_28]] - `calls` [EXTRACTED]
+- [[dot-burst()_3]] - `calls` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[dot-update()_42]] - `calls` [EXTRACTED]
 - [[dot-updateFall()]] - `calls` [EXTRACTED]
 - [[dot-worldPos()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
-- [[rnd()_6]] - `calls` [EXTRACTED]
+- [[rnd()_12]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

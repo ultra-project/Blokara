@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # ItemEntity.js
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[dot-collides()_1]] - code - src/entity/Body.js
-- [[dot-constructor()_26]] - code - src/entity/Body.js
-- [[dot-constructor()_27]] - code - src/entity/ItemEntity.js
-- [[dot-moveAxis()_1]] - code - src/entity/Body.js
-- [[dot-scan()]] - code - src/entity/Body.js
+- [[dot-applyLight()]] - code - src/entity/ItemEntity.js
+- [[dot-buildMeshes()]] - code - src/entity/ItemEntity.js
+- [[dot-constructor()_30]] - code - src/entity/ItemEntity.js
+- [[dot-disposeMeshes()]] - code - src/entity/ItemEntity.js
+- [[dot-position()]] - code - src/entity/ItemEntity.js
+- [[dot-render()]] - code - src/entity/ItemEntity.js
 - [[dot-serialize()]] - code - src/entity/ItemEntity.js
-- [[dot-step()_2]] - code - src/entity/Body.js
-- [[dot-updateItems()]] - code - src/entity/EntityManager.js
-- [[Body]] - code - src/entity/Body.js
+- [[dot-tick()_22]] - code - src/entity/ItemEntity.js
 - [[ITEM_LIFETIME]] - code - src/entity/ItemEntity.js
+- [[ItemEntity]] - code - src/entity/ItemEntity.js
 - [[ItemEntity.js]] - code - src/entity/ItemEntity.js
 - [[MERGE_RADIUS]] - code - src/entity/ItemEntity.js
 - [[PICKUP_DELAY_DEFAULT]] - code - src/entity/ItemEntity.js
 - [[PICKUP_DELAY_PLAYER]] - code - src/entity/ItemEntity.js
-- [[canMergeStacks()]] - code - src/entity/ItemEntity.js
-- [[mergeStacks()]] - code - src/entity/ItemEntity.js
+- [[disposeHeldItem()]] - code - src/player/heldItem.js
 - [[round2()]] - code - src/entity/ItemEntity.js
-- [[sameExtra()]] - code - src/items/items.js
-- [[stackExtra()]] - code - src/items/items.js
+- [[tintHeldItem()]] - code - src/player/heldItem.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,26 +34,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_heldItem.js]]
-- 9 edges to [[_COMMUNITY_three]]
-- 6 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 6 edges to [[_COMMUNITY_EntityManager.js]]
-- 5 edges to [[_COMMUNITY_items.js]]
-- 3 edges to [[_COMMUNITY_Vehicle.js]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_EntityManager]]
+- 10 edges to [[_COMMUNITY_buildHeldItem]]
+- 8 edges to [[_COMMUNITY_EntityManager.js]]
+- 6 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_chestAnimations.js]]
+- 3 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_PlayerView]]
+- 3 edges to [[_COMMUNITY_stationAnimations.js]]
+- 3 edges to [[_COMMUNITY_StationAnimations]]
+- 3 edges to [[_COMMUNITY_heldItem.js]]
+- 2 edges to [[_COMMUNITY_Vehicle]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_WorkbenchAnimations]]
+- 2 edges to [[_COMMUNITY_PlayerView.js]]
+- 2 edges to [[_COMMUNITY_blockReader.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_Player]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_Mob]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_ItemPreview]]
 
 ## Top bridge nodes
-- [[ItemEntity.js]] - degree 28, connects to 9 communities
-- [[stackExtra()]] - degree 13, connects to 6 communities
-- [[Body]] - degree 15, connects to 5 communities
-- [[canMergeStacks()]] - degree 7, connects to 4 communities
-- [[mergeStacks()]] - degree 6, connects to 3 communities
+- [[disposeHeldItem()]] - degree 21, connects to 11 communities
+- [[ItemEntity.js]] - degree 28, connects to 8 communities
+- [[tintHeldItem()]] - degree 12, connects to 8 communities
+- [[ItemEntity]] - degree 12, connects to 3 communities
+- [[dot-constructor()_30]] - degree 4, connects to 3 communities

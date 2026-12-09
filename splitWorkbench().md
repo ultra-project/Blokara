@@ -12,8 +12,8 @@ tags:
 # splitWorkbench()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[buffer()_1]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[buffer()]] - `calls` [EXTRACTED]
 - [[etabli.test.js]] - `imports` [EXTRACTED]
 - [[hammerBoxes()]] - `calls` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]

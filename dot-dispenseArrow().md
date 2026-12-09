@@ -12,7 +12,7 @@ tags:
 # .dispenseArrow()
 
 ## Connections
-- [[dot-attach()]] - `calls` [INFERRED]
+- [[dot-attach()_3]] - `calls` [INFERRED]
 - [[Arrow]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 

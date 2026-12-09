@@ -1,20 +1,21 @@
 ---
-source_file: "src/ui/Screamer.js"
+source_file: "src/items/flowerSprites.js"
 type: "code"
-community: "frissons.js"
-location: "L11"
+community: "flowerSprites.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/flowerSpritesjs
 ---
 
 # clamp()
 
 ## Connections
-- [[Screamer.js]] - `contains` [EXTRACTED]
-- [[buildScreamerFace()]] - `calls` [EXTRACTED]
-- [[composeScreamer()]] - `calls` [EXTRACTED]
-- [[showScreamer()]] - `calls` [EXTRACTED]
+- [[dome()]] - `calls` [EXTRACTED]
+- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[mix()_7]] - `calls` [EXTRACTED]
+- [[petal()]] - `calls` [EXTRACTED]
+- [[sh()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs

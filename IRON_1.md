@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/harness.js"
+source_file: "src/items/explosiveTexture.js"
 type: "code"
-community: "transport.test.js"
-location: "L90"
+community: "explosiveTexture.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/explosiveTexturejs
 ---
 
 # IRON
 
 ## Connections
-- [[harness.js]] - `contains` [EXTRACTED]
+- [[explosiveTexture.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/explosiveTexturejs

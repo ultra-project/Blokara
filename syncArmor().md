@@ -18,7 +18,7 @@ tags:
 - [[lookOf()]] - `calls` [EXTRACTED]
 - [[material()]] - `calls` [EXTRACTED]
 - [[mobArmorModel.js]] - `contains` [EXTRACTED]
-- [[settle()]] - `calls` [EXTRACTED]
+- [[settle()_1]] - `calls` [EXTRACTED]
 - [[syncGear()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mobArmorModeljs

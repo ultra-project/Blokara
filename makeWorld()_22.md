@@ -1,18 +1,17 @@
 ---
-source_file: "tests/explosifs.test.js"
+source_file: "tests/balise.test.js"
 type: "code"
-community: "blocks.js"
+community: "Player.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/Playerjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[setup()_5]] - `calls` [EXTRACTED]
+- [[balise.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

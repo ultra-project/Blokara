@@ -12,7 +12,7 @@ tags:
 # .castStart()
 
 ## Connections
-- [[dot-spawn()_2]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

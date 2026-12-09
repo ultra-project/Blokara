@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
 - [[nautile()]] - `calls` [EXTRACTED]
 - [[nautile_zombie()]] - `calls` [EXTRACTED]
 - [[rgb()_1]] - `calls` [EXTRACTED]

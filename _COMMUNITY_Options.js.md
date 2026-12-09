@@ -1,34 +1,35 @@
 ---
 type: community
-members: 22
+members: 23
 ---
 
 # Options.js
 
-**Members:** 22 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-build()]] - code - src/ui/Options.js
-- [[dot-close()]] - code - src/ui/Options.js
-- [[dot-constructor()_20]] - code - src/ui/Options.js
-- [[dot-isOpen()]] - code - src/ui/Options.js
+- [[dot-build()_9]] - code - src/ui/Options.js
+- [[dot-close()_11]] - code - src/ui/Options.js
+- [[dot-constructor()_136]] - code - src/ui/Options.js
+- [[dot-isOpen()_9]] - code - src/ui/Options.js
 - [[dot-keysHtml()]] - code - src/ui/Options.js
 - [[dot-onCaptureKey()]] - code - src/ui/Options.js
 - [[dot-onInput()]] - code - src/ui/Options.js
-- [[dot-open()]] - code - src/ui/Options.js
-- [[dot-set()_1]] - code - src/ui/Options.js
+- [[dot-open()_11]] - code - src/ui/Options.js
+- [[dot-set()_8]] - code - src/ui/Options.js
 - [[dot-slider()]] - code - src/ui/Options.js
 - [[dot-toggle()]] - code - src/ui/Options.js
-- [[DEFAULT_OPTIONS]] - code - src/ui/Options.js
-- [[DIFFICULTIES]] - code - src/ui/Options.js
+- [[DIFFICULTIES_1]] - code - src/ui/Options.js
 - [[FORMATS]] - code - src/ui/Options.js
 - [[Options]] - code - src/ui/Options.js
 - [[Options.js]] - code - src/ui/Options.js
-- [[RESERVED]] - code - src/input/keybinds.js
 - [[TABS]] - code - src/ui/Options.js
 - [[VOLUME_LABELS]] - code - src/ui/Options.js
-- [[escapeHtml()]] - code - src/ui/Options.js
+- [[escapeHtml()_2]] - code - src/ui/Options.js
+- [[i18n.js]] - code - src/i18n.js
+- [[lang]] - code - src/i18n.js
 - [[loadOptions()]] - code - src/ui/Options.js
+- [[nav]] - code - src/i18n.js
 - [[saveOptions()]] - code - src/ui/Options.js
 
 ## Live Query (requires Dataview plugin)
@@ -39,15 +40,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Keybinds]]
 - 5 edges to [[_COMMUNITY_Menus.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_t]]
+- 4 edges to [[_COMMUNITY_t]]
+- 4 edges to [[_COMMUNITY_keybinds.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_Keybinds]]
+- 2 edges to [[_COMMUNITY_commands.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_frissons.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_Quality.js]]
+- 1 edge to [[_COMMUNITY_BookScreen]]
 
 ## Top bridge nodes
+- [[i18n.js]] - degree 17, connects to 8 communities
 - [[Options.js]] - degree 21, connects to 5 communities
 - [[Options]] - degree 13, connects to 1 community
-- [[dot-build()]] - degree 9, connects to 1 community
-- [[dot-constructor()_20]] - degree 8, connects to 1 community
-- [[dot-onCaptureKey()]] - degree 4, connects to 1 community
+- [[dot-build()_9]] - degree 9, connects to 1 community
+- [[dot-constructor()_136]] - degree 8, connects to 1 community

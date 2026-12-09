@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L141"
+community: "beaconBeams.js"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/beaconBeamsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[BeaconBeams]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "ChunkWriter"
-location: "L19"
+community: "blockIndex"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/blockIndex

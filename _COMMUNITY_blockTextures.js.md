@@ -1,13 +1,14 @@
 ---
 type: community
-members: 60
+members: 62
 ---
 
 # blockTextures.js
 
-**Members:** 60 nodes
+**Members:** 62 nodes
 
 ## Members
+- [[dot-set()_6]] - code - src/world/blockTextures.js
 - [[ALL()]] - code - src/world/blockTextures.js
 - [[CORAL_KEYS]] - code - src/world/blockTextures.js
 - [[DEFS]] - code - src/world/blockTextures.js
@@ -16,20 +17,19 @@ members: 60
 - [[SET_KEYS]] - code - src/world/blockTextures.js
 - [[STRAW]] - code - src/world/blockTextures.js
 - [[TEXTURED_KEYS]] - code - src/world/blockTextures.js
-- [[TEX_DRAWS]] - code - src/world/blockTextures.js
 - [[TEX_FRONT]] - code - src/world/blockTextures.js
 - [[TEX_ROLE]] - code - src/world/blockTextures.js
-- [[TEX_ROLES]] - code - src/world/blockTextures.js
 - [[TEX_SET]] - code - src/world/blockTextures.js
 - [[TEX_SET_COUNT]] - code - src/world/blockTextures.js
 - [[TEX_TILE_COUNT]] - code - src/world/blockTextures.js
-- [[TEX_VARIANT]] - code - src/world/blockTextures.js
+- [[W()]] - code - src/world/blockTextures.js
 - [[baleEnd()]] - code - src/world/blockTextures.js
 - [[baleSide()]] - code - src/world/blockTextures.js
 - [[baseKey()]] - code - src/world/blockTextures.js
 - [[bee()]] - code - src/world/blockTextures.js
 - [[blockTextures.js]] - code - src/world/blockTextures.js
 - [[cache_5]] - code - src/world/blockTextures.js
+- [[clamp01()_1]] - code - src/world/blockTextures.js
 - [[comb()]] - code - src/world/blockTextures.js
 - [[coral()]] - code - src/world/blockTextures.js
 - [[coralTones]] - code - src/world/blockTextures.js
@@ -39,13 +39,14 @@ members: 60
 - [[fbm()]] - code - src/world/blockTextures.js
 - [[fineRock()]] - code - src/world/blockTextures.js
 - [[hashI()]] - code - src/world/blockTextures.js
-- [[hex()_2]] - code - src/world/blockTextures.js
+- [[hex()_1]] - code - src/world/blockTextures.js
 - [[hiveBody()]] - code - src/world/blockTextures.js
 - [[hiveBottom()]] - code - src/world/blockTextures.js
 - [[hiveTop()]] - code - src/world/blockTextures.js
 - [[jelly()]] - code - src/world/blockTextures.js
 - [[kelpEnd()]] - code - src/world/blockTextures.js
 - [[kelpSide()]] - code - src/world/blockTextures.js
+- [[lum()_1]] - code - src/world/blockTextures.js
 - [[marble()]] - code - src/world/blockTextures.js
 - [[mix()_3]] - code - src/world/blockTextures.js
 - [[moss()]] - code - src/world/blockTextures.js
@@ -60,10 +61,11 @@ members: 60
 - [[nuggets()]] - code - src/world/blockTextures.js
 - [[ramp()]] - code - src/world/blockTextures.js
 - [[reefStone()]] - code - src/world/blockTextures.js
+- [[rng()_3]] - code - src/world/blockTextures.js
 - [[seeds()]] - code - src/world/blockTextures.js
 - [[sponge()]] - code - src/world/blockTextures.js
-- [[texVariant()]] - code - src/world/blockTextures.js
-- [[textures.test.js]] - code - tests/textures.test.js
+- [[texPixel()]] - code - src/world/blockTextures.js
+- [[texTile()]] - code - src/world/blockTextures.js
 - [[tileNoiseBase()]] - code - src/world/blockTextures.js
 - [[torus()]] - code - src/world/blockTextures.js
 - [[wrapD()]] - code - src/world/blockTextures.js
@@ -77,19 +79,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_texTile]]
-- 8 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
 - 6 edges to [[_COMMUNITY_itemsicons.js]]
-- 5 edges to [[_COMMUNITY_buildChunkMesh]]
-- 5 edges to [[_COMMUNITY_constants.js]]
-- 5 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 4 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 6 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 5 edges to [[_COMMUNITY_Tile]]
+- 3 edges to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_buildHeldItem]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
-- [[textures.test.js]] - degree 29, connects to 9 communities
 - [[blockTextures.js]] - degree 73, connects to 6 communities
-- [[texVariant()]] - degree 5, connects to 2 communities
-- [[TEX_SET]] - degree 4, connects to 2 communities
-- [[ramp()]] - degree 21, connects to 1 community
+- [[texTile()]] - degree 11, connects to 3 communities
+- [[TEX_SET]] - degree 4, connects to 3 communities
+- [[W()]] - degree 6, connects to 2 communities
+- [[TEX_FRONT]] - degree 3, connects to 2 communities

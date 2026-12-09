@@ -1,24 +1,24 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: ".shatter"
-location: "L372"
+community: "StationAnimations"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shatter
+  - community/StationAnimations
 ---
 
 # .play()
 
 ## Connections
 - [[dot-brewed()]] - `calls` [EXTRACTED]
-- [[dot-build()_9]] - `calls` [EXTRACTED]
+- [[dot-build()_8]] - `calls` [EXTRACTED]
 - [[dot-closed()]] - `calls` [EXTRACTED]
-- [[dot-finish()_6]] - `calls` [EXTRACTED]
-- [[dot-near()_7]] - `calls` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-near()_3]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[animatedStation()]] - `calls` [EXTRACTED]
 - [[stationFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shatter
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

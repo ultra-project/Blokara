@@ -1,78 +1,39 @@
 ---
 type: community
-members: 65
+members: 26
 ---
 
 # heldItem.js
 
-**Members:** 65 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[dot-applyLight()]] - code - src/entity/ItemEntity.js
-- [[dot-buildMeshes()]] - code - src/entity/ItemEntity.js
-- [[dot-clear()]] - code - src/ui/ItemPreview.js
-- [[dot-constructor()_39]] - code - src/ui/AvatarPreview.js
-- [[dot-constructor()_40]] - code - src/ui/ItemPreview.js
-- [[dot-disposeMeshes()]] - code - src/entity/ItemEntity.js
-- [[dot-ensureArrow()]] - code - src/player/PlayerView.js
-- [[dot-ensureRenderer()]] - code - src/ui/AvatarPreview.js
-- [[dot-hide()]] - code - src/ui/ItemPreview.js
-- [[dot-init()]] - code - src/ui/ItemPreview.js
-- [[dot-loop()]] - code - src/ui/ItemPreview.js
-- [[dot-place()_1]] - code - src/ui/ItemPreview.js
-- [[dot-position()]] - code - src/entity/ItemEntity.js
-- [[dot-prepare()]] - code - src/ui/AvatarPreview.js
-- [[dot-prepare()_1]] - code - src/ui/ItemPreview.js
-- [[dot-rebuildHeld()]] - code - src/player/PlayerView.js
-- [[dot-render()_3]] - code - src/entity/ItemEntity.js
-- [[dot-setObject()]] - code - src/ui/ItemPreview.js
-- [[dot-show()]] - code - src/ui/ItemPreview.js
-- [[dot-tick()_24]] - code - src/entity/ItemEntity.js
-- [[dot-update()_9]] - code - src/ui/AvatarPreview.js
-- [[AvatarPreview]] - code - src/ui/AvatarPreview.js
-- [[AvatarPreview.js]] - code - src/ui/AvatarPreview.js
-- [[ItemEntity]] - code - src/entity/ItemEntity.js
-- [[ItemPreview]] - code - src/ui/ItemPreview.js
-- [[ItemPreview.js]] - code - src/ui/ItemPreview.js
-- [[addGlint()]] - code - src/render/enchantGlint.js
+- [[BREAK_TIME]] - code - src/render/blockAnimations.js
+- [[FALL_STEP]] - code - src/render/blockAnimations.js
+- [[GRAVITY_DELAY]] - code - src/world/simulation.js
+- [[LAND_TIME]] - code - src/render/blockAnimations.js
+- [[MAX_FALLING]] - code - src/render/blockAnimations.js
+- [[MAX_POPS]] - code - src/render/blockAnimations.js
+- [[NEIGHBORS_2]] - code - src/render/blockAnimations.js
+- [[PLACE_TIME]] - code - src/render/blockAnimations.js
+- [[POP_DISTANCE]] - code - src/render/blockAnimations.js
+- [[TICK_SECONDS]] - code - src/world/simulation.js
+- [[blockAnimations.js]] - code - src/render/blockAnimations.js
 - [[blockGeometries()]] - code - src/player/heldItem.js
 - [[blockGeos]] - code - src/player/heldItem.js
 - [[boxGeometry()]] - code - src/player/heldItem.js
 - [[buildBlockMesh()]] - code - src/player/heldItem.js
-- [[buildHeldItem()]] - code - src/player/heldItem.js
-- [[buildTerrainBlock()]] - code - src/player/heldItem.js
-- [[buildTrident()]] - code - src/render/tridentModel.js
-- [[disposeHeldItem()]] - code - src/player/heldItem.js
+- [[cubeLight()]] - code - src/render/blockAnimations.js
 - [[disposeTrident()]] - code - src/render/tridentModel.js
-- [[enchantGlint.js]] - code - src/render/enchantGlint.js
+- [[easeOutBack()_3]] - code - src/render/blockAnimations.js
 - [[faceTexture()]] - code - src/player/heldItem.js
 - [[faceTextures]] - code - src/player/heldItem.js
 - [[flatGeometry()]] - code - src/player/heldItem.js
 - [[flatGeos]] - code - src/player/heldItem.js
-- [[glintMaterial()]] - code - src/render/enchantGlint.js
-- [[glintWarmObject()]] - code - src/render/enchantGlint.js
-- [[guardShaders()]] - code - src/render/shaderGuard.js
 - [[heldItem.js]] - code - src/player/heldItem.js
-- [[iconBoxes()]] - code - src/items/icons.js
-- [[isEnchanted()]] - code - src/render/enchantGlint.js
-- [[keep]] - code - src/render/shaderGuard.js
-- [[lightStamp()]] - code - src/render/shaderGuard.js
-- [[linkProgram()]] - code - src/render/shaderGuard.js
-- [[linked]] - code - src/render/shaderGuard.js
-- [[nextFrame()]] - code - src/render/shaderGuard.js
-- [[pixelTexture()]] - code - src/render/warmObjects.js
-- [[placeInHand()]] - code - src/player/PlayerView.js
-- [[previewWarmObjects()]] - code - src/ui/AvatarPreview.js
-- [[ready()]] - code - src/render/shaderGuard.js
-- [[removeGlint()]] - code - src/render/enchantGlint.js
-- [[sceneWarmObjects()]] - code - src/render/warmObjects.js
+- [[isFlatBlockIcon()]] - code - src/items/icons.js
 - [[setTerrainMaterial()]] - code - src/player/heldItem.js
-- [[shaderGuard.js]] - code - src/render/shaderGuard.js
 - [[terrainGeos]] - code - src/player/heldItem.js
-- [[uniforms]] - code - src/render/enchantGlint.js
-- [[warmModelTypes()]] - code - src/entity/models.js
-- [[warmObjects.js]] - code - src/render/warmObjects.js
-- [[warmUp()]] - code - src/render/shaderGuard.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -82,43 +43,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_three]]
-- 16 edges to [[_COMMUNITY_main.js]]
-- 9 edges to [[_COMMUNITY_ItemEntity.js]]
-- 8 edges to [[_COMMUNITY_PlayerView.js]]
-- 7 edges to [[_COMMUNITY_PlayerView]]
-- 6 edges to [[_COMMUNITY_chestAnimations.js]]
-- 6 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 5 edges to [[_COMMUNITY_getItem]]
+- 16 edges to [[_COMMUNITY_blocks.js]]
+- 6 edges to [[_COMMUNITY_BlockAnimations]]
+- 6 edges to [[_COMMUNITY_buildHeldItem]]
 - 5 edges to [[_COMMUNITY_itemsicons.js]]
-- 5 edges to [[_COMMUNITY_portalOpening.js]]
-- 5 edges to [[_COMMUNITY_stationAnimations.js]]
-- 4 edges to [[_COMMUNITY_armorModel.js]]
-- 4 edges to [[_COMMUNITY_tridentModel.js]]
-- 4 edges to [[_COMMUNITY_models.js]]
-- 4 edges to [[_COMMUNITY_blockAnimations.test.js]]
-- 4 edges to [[_COMMUNITY_treeFall.js]]
-- 4 edges to [[_COMMUNITY_enchantTable.js]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_items.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 3 edges to [[_COMMUNITY_constants.js]]
-- 2 edges to [[_COMMUNITY_EntityManager]]
-- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_buildChunkMesh]]
-- 2 edges to [[_COMMUNITY_dot-shatter]]
+- 5 edges to [[_COMMUNITY_treeFall.js]]
+- 4 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_tridentModel.js]]
+- 3 edges to [[_COMMUNITY_ItemEntity.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 2 edges to [[_COMMUNITY_mesher.js]]
 - 2 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
-- 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_StationAnimations]]
-- 1 edge to [[_COMMUNITY_weaponAnim.js]]
-- 1 edge to [[_COMMUNITY_texTile]]
-- 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 1 edge to [[_COMMUNITY_portalOpening.js]]
+- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_stationAnimations.js]]
 
 ## Top bridge nodes
-- [[heldItem.js]] - degree 47, connects to 22 communities
-- [[buildHeldItem()]] - degree 25, connects to 8 communities
-- [[disposeHeldItem()]] - degree 21, connects to 8 communities
-- [[ItemPreview.js]] - degree 19, connects to 6 communities
-- [[AvatarPreview.js]] - degree 23, connects to 5 communities
+- [[heldItem.js]] - degree 47, connects to 17 communities
+- [[blockAnimations.js]] - degree 25, connects to 5 communities
+- [[buildBlockMesh()]] - degree 9, connects to 4 communities
+- [[disposeTrident()]] - degree 4, connects to 3 communities
+- [[isFlatBlockIcon()]] - degree 5, connects to 2 communities

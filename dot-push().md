@@ -12,7 +12,7 @@ tags:
 # .push()
 
 ## Connections
-- [[dot-update()_32]] - `calls` [INFERRED]
+- [[dot-update()_22]] - `calls` [INFERRED]
 - [[BeatDetector]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/discFXjs

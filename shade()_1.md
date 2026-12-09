@@ -2,7 +2,7 @@
 source_file: "src/render/enchantTable.js"
 type: "code"
 community: "enchantTable.js"
-location: "L59"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED

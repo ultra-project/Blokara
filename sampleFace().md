@@ -15,9 +15,9 @@ tags:
 - [[faceOf()]] - `calls` [EXTRACTED]
 - [[frissons.js]] - `imports` [EXTRACTED]
 - [[frissons.test.js]] - `imports` [EXTRACTED]
-- [[grain()_1]] - `calls` [EXTRACTED]
+- [[grain()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sampleFace

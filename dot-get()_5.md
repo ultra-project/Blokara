@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L73"
+community: "Tile"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/Tile
 ---
 
 # .get()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-each()_1]] - `calls` [EXTRACTED]
+- [[dot-shade()]] - `calls` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[W()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/Tile

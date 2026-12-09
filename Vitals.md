@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Vitals"
+community: "Player.js"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/Playerjs
 ---
 
 # Vitals
@@ -15,8 +15,8 @@ tags:
 - [[dot-addEffect()]] - `method` [EXTRACTED]
 - [[dot-addExhaustion()]] - `method` [EXTRACTED]
 - [[dot-canSprint()]] - `method` [EXTRACTED]
-- [[dot-constructor()_102]] - `calls` [EXTRACTED]
-- [[dot-constructor()_145]] - `method` [EXTRACTED]
+- [[dot-constructor()_60]] - `calls` [EXTRACTED]
+- [[dot-constructor()_63]] - `method` [EXTRACTED]
 - [[dot-damage()_2]] - `method` [EXTRACTED]
 - [[dot-dead()]] - `method` [EXTRACTED]
 - [[dot-eat()]] - `method` [EXTRACTED]
@@ -24,10 +24,10 @@ tags:
 - [[dot-effectLevel()]] - `method` [EXTRACTED]
 - [[dot-hasEffect()]] - `method` [EXTRACTED]
 - [[dot-heal()]] - `method` [EXTRACTED]
-- [[dot-reset()_5]] - `method` [EXTRACTED]
-- [[dot-restore()_8]] - `method` [EXTRACTED]
-- [[dot-serialize()_11]] - `method` [EXTRACTED]
-- [[dot-tick()_57]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `method` [EXTRACTED]
+- [[dot-restore()_3]] - `method` [EXTRACTED]
+- [[dot-serialize()_5]] - `method` [EXTRACTED]
+- [[dot-tick()_27]] - `method` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[Vitals.js]] - `contains` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/Playerjs

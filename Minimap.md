@@ -1,26 +1,26 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "Minimap"
+community: "minimap.test.js"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/minimaptestjs
 ---
 
 # Minimap
 
 ## Connections
 - [[dot-applySize()]] - `method` [EXTRACTED]
-- [[dot-constructor()_52]] - `method` [EXTRACTED]
+- [[dot-constructor()_86]] - `method` [EXTRACTED]
 - [[dot-prune()]] - `method` [EXTRACTED]
 - [[dot-setEnabled()]] - `method` [EXTRACTED]
 - [[dot-startYFor()]] - `method` [EXTRACTED]
 - [[dot-tile()]] - `method` [EXTRACTED]
 - [[dot-toggleSize()]] - `method` [EXTRACTED]
-- [[dot-update()_16]] - `method` [EXTRACTED]
+- [[dot-update()_25]] - `method` [EXTRACTED]
 - [[Minimap.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

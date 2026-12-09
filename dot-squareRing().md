@@ -2,7 +2,7 @@
 source_file: "src/render/stationAnimations.js"
 type: "code"
 community: "StationAnimations"
-location: "L633"
+location: "L670"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -20,6 +20,7 @@ tags:
 - [[dot-stepAnvil()]] - `calls` [EXTRACTED]
 - [[dot-stepBell()]] - `calls` [EXTRACTED]
 - [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
+- [[dot-stepJukebox()]] - `calls` [EXTRACTED]
 - [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
 - [[dot-stepToss()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]

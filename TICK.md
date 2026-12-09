@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "three"
+community: "blockReader.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/blockReaderjs
 ---
 
 # TICK
@@ -31,4 +31,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[trident.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

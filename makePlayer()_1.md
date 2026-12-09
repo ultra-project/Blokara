@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mannequin.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "behaviors.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/behaviorsjs
 ---
 
 # makePlayer()
@@ -15,4 +15,4 @@ tags:
 - [[Inventory]] - `calls` [EXTRACTED]
 - [[mannequin.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

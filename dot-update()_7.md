@@ -1,24 +1,18 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L115"
+community: "particles.js"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/particlesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drop()]] - `calls` [EXTRACTED]
-- [[dot-puff()]] - `calls` [EXTRACTED]
-- [[ShellBoxes]] - `method` [EXTRACTED]
-- [[easeIn()]] - `calls` [EXTRACTED]
-- [[easeOutBack()]] - `calls` [EXTRACTED]
-- [[isBox()]] - `calls` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
-- [[withState()]] - `calls` [EXTRACTED]
+- [[dot-kill()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

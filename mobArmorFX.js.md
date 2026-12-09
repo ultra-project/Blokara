@@ -1,24 +1,24 @@
 ---
 source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "particles.js"
+community: "MobArmorFX"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/MobArmorFX
 ---
 
 # mobArmorFX.js
 
 ## Connections
-- [[COLORS_3]] - `contains` [EXTRACTED]
+- [[COLORS]] - `contains` [EXTRACTED]
 - [[FLAG]] - `imports` [EXTRACTED]
 - [[MobArmorFX]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
 - [[bindMobArmorFX()]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_5]] - `contains` [EXTRACTED]
+- [[rnd()_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

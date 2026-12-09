@@ -1,21 +1,19 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L101"
+community: "introWater.js"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/introWaterjs
 ---
 
 # .place()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [INFERRED]
-- [[dot-plansIn()_1]] - `calls` [EXTRACTED]
-- [[dot-touches()]] - `calls` [INFERRED]
-- [[ChunkWriter]] - `calls` [EXTRACTED]
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[dot-animateStage()]] - `calls` [EXTRACTED]
+- [[dot-start()_27]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

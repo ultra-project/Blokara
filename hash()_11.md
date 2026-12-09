@@ -1,17 +1,17 @@
 ---
-source_file: "tests/biomes.test.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "biomes.test.js"
-location: "L15"
+community: "mannequins.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/biomestestjs
+  - community/mannequinsjs
 ---
 
 # hash()
 
 ## Connections
-- [[biomes.test.js]] - `contains` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/biomestestjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

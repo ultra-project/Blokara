@@ -1,22 +1,18 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Throwables"
-location: "L160"
+community: ".applyPhysics"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/applyPhysics
 ---
 
 # .update()
 
 ## Connections
-- [[dot-hitsMob()]] - `calls` [EXTRACTED]
-- [[dot-removeMesh()]] - `calls` [EXTRACTED]
-- [[dot-splash()_1]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
-- [[run()_1]] - `calls` [INFERRED]
-- [[solidAt()_1]] - `calls` [EXTRACTED]
+- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/applyPhysics

@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "DayCycle.js"
-location: "L21"
+community: "BlockReader"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "main.js"
+community: "portalOpening.js"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/portalOpeningjs
 ---
 
 # completeArrival()
@@ -19,4 +19,4 @@ tags:
 - [[main.js]] - `contains` [EXTRACTED]
 - [[portalTypeOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

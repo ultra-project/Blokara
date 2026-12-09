@@ -1,12 +1,12 @@
 ---
 source_file: "tests/succes.test.js"
 type: "code"
-community: "three"
+community: "getItem"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/getItem
 ---
 
 # store
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[succes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/getItem

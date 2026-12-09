@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "Weather"
-location: "L828"
+community: "bannerPatterns.js"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/bannerPatternsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

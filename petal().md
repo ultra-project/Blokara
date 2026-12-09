@@ -12,14 +12,14 @@ tags:
 # petal()
 
 ## Connections
-- [[clamp()]] - `calls` [EXTRACTED]
+- [[clamp()_4]] - `calls` [EXTRACTED]
 - [[drawBlackRose()]] - `calls` [EXTRACTED]
 - [[drawFlowerSprite()]] - `calls` [EXTRACTED]
 - [[drawSunflowerHead()]] - `calls` [EXTRACTED]
 - [[flowerSprites.js]] - `contains` [EXTRACTED]
-- [[grain()]] - `calls` [EXTRACTED]
+- [[grain()_2]] - `calls` [EXTRACTED]
 - [[leafBlade()]] - `calls` [EXTRACTED]
 - [[rosette()]] - `calls` [EXTRACTED]
-- [[sh()]] - `calls` [EXTRACTED]
+- [[sh()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/flowerSpritesjs

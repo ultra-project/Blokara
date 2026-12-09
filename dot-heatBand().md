@@ -12,9 +12,9 @@ tags:
 # .heatBand()
 
 ## Connections
-- [[dot-add()_4]] - `calls` [EXTRACTED]
+- [[dot-add()_5]] - `calls` [EXTRACTED]
 - [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-land()]] - `calls` [EXTRACTED]
 - [[dot-sliding()]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
 - [[rnd()_11]] - `calls` [EXTRACTED]

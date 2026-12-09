@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nature.test.js"
 type: "code"
-community: "three"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/getItem
 ---
 
 # nature.test.js
@@ -18,8 +18,8 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[ESSENCES_1]] - `contains` [EXTRACTED]
-- [[FLOWERS]] - `contains` [EXTRACTED]
+- [[ESSENCES]] - `contains` [EXTRACTED]
+- [[FLOWERS_1]] - `contains` [EXTRACTED]
 - [[LEAVES]] - `imports` [EXTRACTED]
 - [[LOGS]] - `imports` [EXTRACTED]
 - [[LOOT_1]] - `imports` [EXTRACTED]
@@ -47,7 +47,7 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[memoryWorld()]] - `contains` [EXTRACTED]
+- [[memoryWorld()_1]] - `contains` [EXTRACTED]
 - [[mobVoices.js]] - `imports_from` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[nature.js]] - `imports_from` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[voiceKeyFor()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,18 +1,17 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "src_lang_en"
-location: "L18"
+community: "EntityManager.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/src_lang_en
+  - community/EntityManagerjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/src_lang_en
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

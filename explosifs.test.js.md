@@ -1,12 +1,12 @@
 ---
 source_file: "tests/explosifs.test.js"
 type: "code"
-community: "blocks.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/getItem
 ---
 
 # explosifs.test.js
@@ -38,14 +38,14 @@ tags:
 - [[ignite()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[ledOn()]] - `imports` [EXTRACTED]
-- [[makeWorld()_22]] - `contains` [EXTRACTED]
+- [[makeWorld()_15]] - `contains` [EXTRACTED]
 - [[rayGrid()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[seeded()_8]] - `contains` [EXTRACTED]
-- [[setup()_5]] - `contains` [EXTRACTED]
+- [[seeded()_6]] - `contains` [EXTRACTED]
+- [[setup()_2]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[ticks()_2]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/getItem

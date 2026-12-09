@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "survie.test.js"
+community: "Experience"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/Experience
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-reset()_3]] - `calls` [EXTRACTED]
-- [[dot-restore()_7]] - `calls` [INFERRED]
+- [[dot-reset()_1]] - `calls` [EXTRACTED]
+- [[dot-restore()_2]] - `calls` [INFERRED]
 - [[Experience]] - `method` [EXTRACTED]
 - [[pointsToNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/Experience

@@ -9,12 +9,12 @@ members: 9
 
 ## Members
 - [[dot-airAt()]] - code - src/entity/ai.js
-- [[dot-canContinue()_7]] - code - src/entity/ai.js
-- [[dot-canStart()_11]] - code - src/entity/ai.js
-- [[dot-constructor()_49]] - code - src/entity/ai.js
+- [[dot-canContinue()_11]] - code - src/entity/ai.js
+- [[dot-canStart()_15]] - code - src/entity/ai.js
+- [[dot-constructor()_51]] - code - src/entity/ai.js
 - [[dot-pick()_1]] - code - src/entity/ai.js
-- [[dot-start()_10]] - code - src/entity/ai.js
-- [[dot-stop()_10]] - code - src/entity/ai.js
+- [[dot-start()_14]] - code - src/entity/ai.js
+- [[dot-stop()_13]] - code - src/entity/ai.js
 - [[dot-tick()_25]] - code - src/entity/ai.js
 - [[FlyGoal]] - code - src/entity/ai.js
 

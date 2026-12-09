@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "heldItem.js"
+community: "ItemPreview"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/ItemPreview
 ---
 
 # .show()
@@ -20,4 +20,4 @@ tags:
 - [[ItemPreview]] - `method` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mobilier.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blockIndex"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blockIndex
 ---
 
 # OTHERS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mobilier.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blockIndex

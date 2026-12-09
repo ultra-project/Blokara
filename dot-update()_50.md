@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "Blast.js"
-location: "L111"
+community: "WeatherState"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/WeatherState
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/WeatherState

@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "Vitals"
-location: "L196"
+community: "WeatherState"
+location: "L412"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/WeatherState
 ---
 
 # .serialize()
 
 ## Connections
 - [[dot-serialize()_10]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/WeatherState

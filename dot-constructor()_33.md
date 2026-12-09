@@ -1,22 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "Achievements"
-location: "L95"
+community: "WorkbenchAnimations"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Achievements
+  - community/WorkbenchAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [EXTRACTED]
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
-- [[blockKey()]] - `calls` [EXTRACTED]
-- [[isHostile()]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Achievements
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

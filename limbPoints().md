@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/bowModel.js"
 type: "code"
-community: "weaponAnim.js"
+community: "bowModel.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weaponAnimjs
+  - community/bowModeljs
 ---
 
 # limbPoints()
 
 ## Connections
 - [[bowModel.js]] - `contains` [EXTRACTED]
-- [[update()_1]] - `calls` [EXTRACTED]
+- [[update()]] - `calls` [EXTRACTED]
 - [[weaponAnim.test.js]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weaponAnimjs
+#graphify/code #graphify/EXTRACTED #community/bowModeljs

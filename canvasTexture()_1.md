@@ -2,7 +2,7 @@
 source_file: "src/render/enchantTable.js"
 type: "code"
 community: "enchantTable.js"
-location: "L39"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[coverTexture()]] - `calls` [EXTRACTED]
 - [[edgeTexture()]] - `calls` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[haloTexture()_2]] - `calls` [EXTRACTED]
+- [[haloTexture()_1]] - `calls` [EXTRACTED]
 - [[pageTexture()]] - `calls` [EXTRACTED]
 - [[sigilTexture()]] - `calls` [EXTRACTED]
 - [[waveTexture()]] - `calls` [EXTRACTED]

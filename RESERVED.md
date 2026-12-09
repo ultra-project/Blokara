@@ -1,12 +1,12 @@
 ---
 source_file: "src/input/keybinds.js"
 type: "code"
-community: "Options.js"
+community: "keybinds.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/keybindsjs
 ---
 
 # RESERVED
@@ -15,4 +15,4 @@ tags:
 - [[Options.js]] - `imports` [EXTRACTED]
 - [[keybinds.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

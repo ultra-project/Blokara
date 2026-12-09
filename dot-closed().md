@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: ".shatter"
-location: "L354"
+community: "StationAnimations"
+location: "L376"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shatter
+  - community/StationAnimations
 ---
 
 # .closed()
@@ -15,4 +15,4 @@ tags:
 - [[dot-play()]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shatter
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

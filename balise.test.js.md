@@ -1,12 +1,12 @@
 ---
 source_file: "tests/balise.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/Playerjs
 ---
 
 # balise.test.js
@@ -37,10 +37,10 @@ tags:
 - [[jumpFactor()]] - `imports` [EXTRACTED]
 - [[litBeacons()]] - `imports` [EXTRACTED]
 - [[makePlayer()_3]] - `contains` [EXTRACTED]
-- [[makeWorld()_17]] - `contains` [EXTRACTED]
+- [[makeWorld()_22]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[num()_3]] - `contains` [EXTRACTED]
+- [[num()_4]] - `contains` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[powersFor()]] - `imports` [EXTRACTED]
 - [[pyramidLevel()]] - `imports` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[validChoice()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/Playerjs

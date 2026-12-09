@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "src_lang_en"
+community: "getItem"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/src_lang_en
+  - community/getItem
 ---
 
 # FUNCTIONAL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[categories.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/src_lang_en
+#graphify/code #graphify/EXTRACTED #community/getItem

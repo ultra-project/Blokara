@@ -1,22 +1,22 @@
 ---
 source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "rand"
+community: "weatherSounds.js"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/weatherSoundsjs
 ---
 
 # WeatherAudio
 
 ## Connections
-- [[dot-build()_6]] - `method` [EXTRACTED]
-- [[dot-constructor()_96]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_49]] - `method` [EXTRACTED]
 - [[dot-thunder()]] - `method` [EXTRACTED]
-- [[dot-update()_30]] - `method` [EXTRACTED]
+- [[dot-update()_14]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[weatherSounds.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

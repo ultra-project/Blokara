@@ -1,17 +1,18 @@
 ---
-source_file: "tests/blocks.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L15"
+community: "blockReader.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blockReaderjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[blocks.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

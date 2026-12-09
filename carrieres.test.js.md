@@ -1,12 +1,12 @@
 ---
 source_file: "tests/carrieres.test.js"
 type: "code"
-community: "asie.test.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/blocksjs
 ---
 
 # carrieres.test.js
@@ -17,21 +17,21 @@ tags:
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_2]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[TerrainGenerator]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
 - [[at()_2]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[cache_9]] - `contains` [EXTRACTED]
-- [[chunk()_4]] - `contains` [EXTRACTED]
+- [[cache_8]] - `contains` [EXTRACTED]
+- [[chunk()_3]] - `contains` [EXTRACTED]
 - [[commands.js]] - `imports_from` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[g_3]] - `contains` [EXTRACTED]
-- [[hash()_9]] - `contains` [EXTRACTED]
+- [[hash()_7]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[key()_5]] - `contains` [EXTRACTED]
+- [[key()_3]] - `contains` [EXTRACTED]
 - [[nearest()_2]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_crypto]] - `imports_from` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[runCommand()]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

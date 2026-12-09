@@ -1,25 +1,24 @@
 ---
-source_file: "src/gameplay/voltite-machines.js"
+source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L36"
+community: "blocs.test.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/blocstestjs
 ---
 
 # def()
 
 ## Connections
-- [[bulbTick()]] - `calls` [EXTRACTED]
-- [[dispense()]] - `calls` [EXTRACTED]
-- [[hookLine()]] - `calls` [EXTRACTED]
-- [[hopperStep()]] - `calls` [EXTRACTED]
-- [[placeLiquid()]] - `calls` [EXTRACTED]
-- [[readBlock()]] - `calls` [EXTRACTED]
-- [[sideInput()]] - `calls` [EXTRACTED]
-- [[voltite-machines.js]] - `contains` [EXTRACTED]
-- [[wakeHooks()]] - `calls` [EXTRACTED]
+- [[absorbWater()]] - `calls` [EXTRACTED]
+- [[axeResult()]] - `calls` [EXTRACTED]
+- [[blocs.js]] - `contains` [EXTRACTED]
+- [[chainBox()]] - `calls` [EXTRACTED]
+- [[isWater()_2]] - `calls` [EXTRACTED]
+- [[phareActive()]] - `calls` [EXTRACTED]
+- [[swapBase()]] - `calls` [EXTRACTED]
+- [[waxResult()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

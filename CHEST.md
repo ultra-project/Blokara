@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/elytres.js"
 type: "code"
-community: "items.js"
+community: "Player.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/Playerjs
 ---
 
 # CHEST
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[elytres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

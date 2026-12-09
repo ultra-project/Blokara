@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "items.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/getItem
 ---
 
 # items.js
@@ -96,6 +96,7 @@ tags:
 - [[src_data_items]] - `imports_from` [EXTRACTED]
 - [[stackExtra()]] - `contains` [EXTRACTED]
 - [[stackIcons.js]] - `imports_from` [EXTRACTED]
+- [[stationAnimations.js]] - `imports_from` [EXTRACTED]
 - [[stations.js]] - `imports_from` [EXTRACTED]
 - [[succes.test.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
@@ -108,4 +109,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

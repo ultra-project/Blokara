@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/mobArmorFX.js"
+source_file: "tests/blocs.test.js"
 type: "code"
-community: "particles.js"
-location: "L12"
+community: "blocs.test.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/blocstestjs
 ---
 
 # COLORS
 
 ## Connections
-- [[mobArmorFX.js]] - `contains` [EXTRACTED]
+- [[blocs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "blockIndex"
-location: "L48"
+community: "getItem"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/getItem
 ---
 
 # seeded()
 
 ## Connections
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/getItem

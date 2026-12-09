@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/armorTrims.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "armorModel.js"
-location: "L8"
+community: "tridentModel.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/tridentModeljs
 ---
 
 # hash()
 
 ## Connections
-- [[armorTrims.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

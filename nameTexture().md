@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "transport.test.js"
+community: "harness.js"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/harnessjs
 ---
 
 # nameTexture()
@@ -15,4 +15,4 @@ tags:
 - [[buildLabel()]] - `calls` [EXTRACTED]
 - [[harness.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/harnessjs

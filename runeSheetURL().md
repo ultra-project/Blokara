@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/enchantFX.js"
 type: "code"
-community: ".renderEnchant"
+community: "enchantFX.js"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/renderEnchant
+  - community/enchantFXjs
 ---
 
 # runeSheetURL()
@@ -15,4 +15,4 @@ tags:
 - [[build()]] - `calls` [EXTRACTED]
 - [[enchantFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/renderEnchant
+#graphify/code #graphify/EXTRACTED #community/enchantFXjs

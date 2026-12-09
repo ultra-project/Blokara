@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "Weather"
-location: "L416"
+community: "Options.js"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/Optionsjs
 ---
 
 # .set()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "three"
+community: "crafting.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/three
+  - community/craftingjs
 ---
 
 # src_data_recipes_creatures
@@ -14,4 +14,4 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/three
+#graphify/concept #graphify/EXTRACTED #community/craftingjs

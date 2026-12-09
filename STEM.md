@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/flowerSprites.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "flowerSprites.js"
-location: "L20"
+community: "items/icons.js"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/flowerSpritesjs
+  - community/items/iconsjs
 ---
 
 # STEM
 
 ## Connections
-- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

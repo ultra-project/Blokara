@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-constructor()_48]] - `method` [EXTRACTED]
-- [[dot-light()_2]] - `method` [EXTRACTED]
+- [[dot-light()_3]] - `method` [EXTRACTED]
 - [[dot-onBrush()]] - `method` [EXTRACTED]
 - [[dot-onEquip()]] - `method` [EXTRACTED]
 - [[dot-onRemove()]] - `method` [EXTRACTED]

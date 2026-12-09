@@ -1,12 +1,12 @@
 ---
 source_file: "tests/survie.test.js"
 type: "code"
-community: "survie.test.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/Playerjs
 ---
 
 # survie.test.js
@@ -62,7 +62,7 @@ tags:
 - [[ignoresWear()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_14]] - `contains` [EXTRACTED]
+- [[makeWorld()_9]] - `contains` [EXTRACTED]
 - [[maxDurability()]] - `imports` [EXTRACTED]
 - [[miningMultiplier()]] - `imports` [EXTRACTED]
 - [[mobXp()]] - `imports` [EXTRACTED]
@@ -74,7 +74,7 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollCatch()]] - `imports` [EXTRACTED]
-- [[seq()]] - `contains` [EXTRACTED]
+- [[seq()_1]] - `contains` [EXTRACTED]
 - [[setSimulationContext()]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
 - [[sleep.js]] - `imports_from` [EXTRACTED]
@@ -94,4 +94,4 @@ tags:
 - [[xp.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

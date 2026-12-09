@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "BannerCloth"
-location: "L44"
+community: "bannerPatterns.js"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/bannerPatternsjs
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
+- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

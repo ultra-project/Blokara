@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "sampleFace"
-location: "L42"
+community: "WorkerPool"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sampleFace
+  - community/WorkerPool
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sampleFace
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "world.test.js"
-location: "L192"
+community: "WorldStorage.js"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/WorldStoragejs
 ---
 
 # V1_KEYS
@@ -15,4 +15,4 @@ tags:
 - [[WorldStorage.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

@@ -30,7 +30,7 @@ members: 45
 - [[SKINS]] - code - src/entity/models.js
 - [[VILLAGER_ROBES]] - code - src/entity/models.js
 - [[WOOL_COLORS]] - code - src/entity/models.js
-- [[cache_6]] - code - src/entity/models.js
+- [[cache_10]] - code - src/entity/models.js
 - [[cochon()]] - code - src/entity/models.js
 - [[cochonGarrigue()]] - code - src/entity/models.js
 - [[cochonLaineux()]] - code - src/entity/models.js
@@ -44,7 +44,7 @@ members: 45
 - [[fishEye()]] - code - src/entity/models.js
 - [[fishModel()]] - code - src/entity/models.js
 - [[grand_veilleur()]] - code - src/entity/models.js
-- [[hash()_4]] - code - src/entity/models.js
+- [[hash()_10]] - code - src/entity/models.js
 - [[models.js]] - code - src/entity/models.js
 - [[poisson_globe()]] - code - src/entity/models.js
 - [[poisson_tropical()]] - code - src/entity/models.js
@@ -68,25 +68,23 @@ SORT file.name ASC
 - 19 edges to [[_COMMUNITY_headPainter]]
 - 19 edges to [[_COMMUNITY_retintAll]]
 - 18 edges to [[_COMMUNITY_mix]]
-- 18 edges to [[_COMMUNITY_three]]
+- 14 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_EntityManager.js]]
 - 4 edges to [[_COMMUNITY_sampleFace]]
-- 4 edges to [[_COMMUNITY_heldItem.js]]
+- 4 edges to [[_COMMUNITY_buildHeldItem]]
+- 2 edges to [[_COMMUNITY_blockReader.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_frissons.js]]
 - 1 edge to [[_COMMUNITY_Blokara]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 - 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_transport.test.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_Vehicle.js]]
-- 1 edge to [[_COMMUNITY_merveilles.js]]
+- 1 edge to [[_COMMUNITY_events.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_merveilles.js]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 222, connects to 21 communities
+- [[models.js]] - degree 222, connects to 19 communities
 - [[dragonModel()]] - degree 11, connects to 5 communities
 - [[cochonLaineux()]] - degree 5, connects to 3 communities
 - [[poisson_globe()]] - degree 5, connects to 3 communities

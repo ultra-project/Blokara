@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "treeFall.js"
-location: "L241"
+community: "getItem"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/getItem
 ---
 
 # .count()
 
 ## Connections
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/getItem

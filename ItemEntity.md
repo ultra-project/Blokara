@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "heldItem.js"
+community: "ItemEntity.js"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/ItemEntityjs
 ---
 
 # ItemEntity
@@ -14,15 +14,15 @@ tags:
 ## Connections
 - [[dot-applyLight()]] - `method` [EXTRACTED]
 - [[dot-buildMeshes()]] - `method` [EXTRACTED]
-- [[dot-constructor()_27]] - `method` [EXTRACTED]
+- [[dot-constructor()_30]] - `method` [EXTRACTED]
 - [[dot-disposeMeshes()]] - `method` [EXTRACTED]
 - [[dot-position()]] - `method` [EXTRACTED]
-- [[dot-render()_3]] - `method` [EXTRACTED]
+- [[dot-render()]] - `method` [EXTRACTED]
 - [[dot-serialize()]] - `method` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
-- [[dot-tick()_24]] - `method` [EXTRACTED]
+- [[dot-tick()_22]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `contains` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

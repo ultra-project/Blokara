@@ -12,8 +12,8 @@ tags:
 # explosiveKey()
 
 ## Connections
-- [[consume()_4]] - `calls` [EXTRACTED]
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[consume()_1]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[detonate()]] - `calls` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 - [[ignite()]] - `calls` [EXTRACTED]

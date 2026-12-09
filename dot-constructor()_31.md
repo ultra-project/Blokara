@@ -1,20 +1,22 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "BlockReader"
-location: "L56"
+community: "Achievements"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Achievements
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-get()_1]] - `calls` [INFERRED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[rayGrid()]] - `calls` [EXTRACTED]
+- [[dot-add()]] - `calls` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
+- [[blockKey()]] - `calls` [EXTRACTED]
+- [[isHostile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Achievements

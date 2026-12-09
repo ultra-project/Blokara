@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "transport.test.js"
+community: "attelage.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/attelagejs
 ---
 
 # LEASH_SLACK
@@ -16,4 +16,4 @@ tags:
 - [[attelage.test.js]] - `imports` [EXTRACTED]
 - [[leashes.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

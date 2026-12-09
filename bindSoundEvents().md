@@ -86,6 +86,7 @@ tags:
 - [[mobVoice()]] - `indirect_call` [INFERRED]
 - [[mountSound()]] - `indirect_call` [INFERRED]
 - [[nameSound()]] - `indirect_call` [INFERRED]
+- [[needleDropSound()]] - `indirect_call` [INFERRED]
 - [[noteSound()]] - `indirect_call` [INFERRED]
 - [[pageSound()]] - `indirect_call` [INFERRED]
 - [[pickupSound()]] - `indirect_call` [INFERRED]

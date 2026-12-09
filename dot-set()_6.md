@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "sampleFace"
-location: "L58"
+community: "blockTextures.js"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sampleFace
+  - community/blockTexturesjs
 ---
 
 # .set()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
-- [[paintedBox()]] - `calls` [INFERRED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[W()]] - `calls` [EXTRACTED]
+- [[texTile()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/sampleFace
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L139"
+community: "Vehicle"
+location: "L1881"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - graphify/INFERRED
+  - community/Vehicle
 ---
 
 # .serialize()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-serialize()_7]] - `calls` [INFERRED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[save()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/INFERRED #community/Vehicle

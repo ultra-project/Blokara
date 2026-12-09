@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/music.js"
 type: "code"
-community: "music.js"
+community: "discFX.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/discFXjs
 ---
 
 # MOODS
@@ -16,4 +16,4 @@ tags:
 - [[disques.test.js]] - `imports` [EXTRACTED]
 - [[music.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

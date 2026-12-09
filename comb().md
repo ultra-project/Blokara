@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[hex()_2]] - `calls` [EXTRACTED]
+- [[hex()_1]] - `calls` [EXTRACTED]
 - [[mix()_3]] - `calls` [EXTRACTED]
 - [[mul()_2]] - `calls` [EXTRACTED]
 - [[nestBottom()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/dynamite.test.js"
 type: "code"
-community: "blocks.js"
+community: "blockReader.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blockReaderjs
 ---
 
 # seeded()
@@ -15,4 +15,4 @@ tags:
 - [[dynamite.test.js]] - `contains` [EXTRACTED]
 - [[setup()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

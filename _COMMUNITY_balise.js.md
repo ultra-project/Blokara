@@ -1,17 +1,21 @@
 ---
 type: community
-members: 24
+members: 28
 ---
 
 # balise.js
 
-**Members:** 24 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[dot-renderBeacon()]] - code - src/ui/InventoryScreen.js
+- [[MAX_LEVEL]] - code - src/gameplay/balise.js
+- [[PAYMENTS]] - code - src/gameplay/balise.js
+- [[POWERS]] - code - src/gameplay/balise.js
 - [[PULSE_SECONDS]] - code - src/gameplay/balise.js
 - [[PYRAMID_KEYS]] - code - src/gameplay/balise.js
 - [[SCAN_SECONDS]] - code - src/gameplay/balise.js
+- [[SECONDARY]] - code - src/gameplay/balise.js
 - [[TRACK_DISTANCE]] - code - src/gameplay/balise.js
 - [[WHITE_2]] - code - src/gameplay/balise.js
 - [[balise.js]] - code - src/gameplay/balise.js
@@ -22,7 +26,7 @@ members: 24
 - [[chooseBeaconPowers()]] - code - src/gameplay/balise.js
 - [[effectSeconds()]] - code - src/gameplay/balise.js
 - [[inRange()]] - code - src/gameplay/balise.js
-- [[keyOf()_1]] - code - src/gameplay/balise.js
+- [[keyOf()_2]] - code - src/gameplay/balise.js
 - [[letsBeamThrough()]] - code - src/gameplay/balise.js
 - [[powersFor()]] - code - src/gameplay/balise.js
 - [[pulseBeacon()]] - code - src/gameplay/balise.js
@@ -41,15 +45,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 10 edges to [[_COMMUNITY_Player.js]]
 - 9 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_InventoryScreen]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_items.js]]
 - 2 edges to [[_COMMUNITY_beaconBeams.js]]
-- 2 edges to [[_COMMUNITY_constants.js]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[balise.js]] - degree 40, connects to 8 communities

@@ -1,18 +1,18 @@
 ---
 source_file: "tests/dynamite.test.js"
 type: "code"
-community: "EntityManager"
+community: "blockReader.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/blockReaderjs
 ---
 
 # ticks()
 
 ## Connections
-- [[dot-tick()_46]] - `calls` [INFERRED]
+- [[dot-tick()_55]] - `calls` [INFERRED]
 - [[dynamite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

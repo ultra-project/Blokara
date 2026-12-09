@@ -12,9 +12,9 @@ tags:
 # .drawVignette()
 
 ## Connections
-- [[dot-update()_35]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
 - [[Frissons]] - `method` [EXTRACTED]
 - [[cellNoise()]] - `calls` [EXTRACTED]
-- [[clamp()_3]] - `calls` [EXTRACTED]
+- [[clamp()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frissonsjs

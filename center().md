@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: ".shatter"
-location: "L131"
+community: "stationAnimations.js"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shatter
+  - community/stationAnimationsjs
 ---
 
 # center()
@@ -16,4 +16,4 @@ tags:
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 - [[stationFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shatter
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

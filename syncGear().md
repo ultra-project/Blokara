@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "transport.test.js"
+community: "harness.js"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/harnessjs
 ---
 
 # syncGear()
 
 ## Connections
-- [[dot-render()_5]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[buildLabel()]] - `calls` [EXTRACTED]
 - [[buildSaddle()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[saddleDropOffset()]] - `calls` [EXTRACTED]
 - [[syncArmor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/harnessjs

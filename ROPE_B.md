@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/leashes.js"
 type: "code"
-community: "transport.test.js"
+community: "attelage.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/attelagejs
 ---
 
 # ROPE_B
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[leashes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

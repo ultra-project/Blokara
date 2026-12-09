@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "items.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/eventsjs
 ---
 
 # throwables.js
@@ -35,8 +35,8 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[registerItemUse()]] - `imports` [EXTRACTED]
 - [[registerThrowableItems()]] - `contains` [EXTRACTED]
-- [[solidAt()_1]] - `contains` [EXTRACTED]
+- [[solidAt()]] - `contains` [EXTRACTED]
 - [[throwHeld()]] - `contains` [EXTRACTED]
 - [[throwables.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

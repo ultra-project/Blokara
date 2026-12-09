@@ -18,6 +18,6 @@ tags:
 - [[fract()]] - `calls` [EXTRACTED]
 - [[hash2()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosiveTexturejs

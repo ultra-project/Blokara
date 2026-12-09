@@ -9,22 +9,22 @@ members: 37
 
 ## Members
 - [[dot-animateStage()]] - code - src/ui/Intro.js
-- [[dot-constructor()_116]] - code - src/ui/Intro.js
-- [[dot-constructor()_117]] - code - src/ui/introWater.js
+- [[dot-constructor()_95]] - code - src/ui/Intro.js
+- [[dot-constructor()_96]] - code - src/ui/introWater.js
 - [[dot-finish()_4]] - code - src/ui/Intro.js
 - [[dot-frame()_1]] - code - src/ui/Intro.js
-- [[dot-level()_1]] - code - src/ui/introWater.js
+- [[dot-level()]] - code - src/ui/introWater.js
 - [[dot-paint()_1]] - code - src/ui/introWater.js
-- [[dot-place()_4]] - code - src/ui/Intro.js
-- [[dot-setProgress()_1]] - code - src/ui/Intro.js
+- [[dot-place()_2]] - code - src/ui/Intro.js
+- [[dot-setProgress()]] - code - src/ui/Intro.js
 - [[dot-skip()_1]] - code - src/ui/Intro.js
-- [[dot-start()_31]] - code - src/ui/Intro.js
+- [[dot-start()_27]] - code - src/ui/Intro.js
 - [[dot-step()_6]] - code - src/ui/introWater.js
 - [[dot-surface()]] - code - src/ui/introWater.js
 - [[CELL_EMPTY]] - code - src/ui/introWater.js
 - [[CELL_FILL]] - code - src/ui/introWater.js
 - [[CELL_OUTLINE]] - code - src/ui/introWater.js
-- [[FOAM]] - code - src/ui/introWater.js
+- [[FOAM_1]] - code - src/ui/introWater.js
 - [[GLASS]] - code - src/ui/introWater.js
 - [[INTRO_DURATION]] - code - src/ui/introWater.js
 - [[INTRO_TIMELINE]] - code - src/ui/introWater.js
@@ -35,16 +35,16 @@ members: 37
 - [[SHALLOW]] - code - src/ui/introWater.js
 - [[WaterSim]] - code - src/ui/introWater.js
 - [[buildCells()]] - code - src/ui/introWater.js
-- [[clamp01()_5]] - code - src/ui/Intro.js
-- [[clamp01()_6]] - code - src/ui/introWater.js
+- [[clamp01()_4]] - code - src/ui/Intro.js
+- [[clamp01()_5]] - code - src/ui/introWater.js
 - [[easeInOut()]] - code - src/ui/Intro.js
 - [[easeInOut()_1]] - code - src/ui/introWater.js
 - [[fakeLogo()]] - code - tests/intro.test.js
 - [[intro.test.js]] - code - tests/intro.test.js
 - [[introWater.js]] - code - src/ui/introWater.js
 - [[phase()_1]] - code - src/ui/introWater.js
-- [[rng()_6]] - code - src/ui/introWater.js
-- [[smooth()_6]] - code - src/ui/introWater.js
+- [[rng()_5]] - code - src/ui/introWater.js
+- [[smooth()_5]] - code - src/ui/introWater.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,7 +55,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[intro.test.js]] - degree 11, connects to 1 community

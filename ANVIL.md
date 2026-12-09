@@ -2,7 +2,7 @@
 source_file: "src/render/stationAnimations.js"
 type: "code"
 community: "stationAnimations.js"
-location: "L292"
+location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED

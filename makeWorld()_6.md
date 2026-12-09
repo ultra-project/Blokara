@@ -1,17 +1,25 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "three"
-location: "L25"
+community: "blockIndex"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/blockIndex
 ---
 
 # makeWorld()
 
 ## Connections
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [INFERRED]
+- [[dot-setData()]] - `calls` [INFERRED]
+- [[BlockEntities]] - `calls` [EXTRACTED]
+- [[Chunk]] - `calls` [EXTRACTED]
+- [[World]] - `calls` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/blockIndex

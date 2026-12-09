@@ -1,8 +1,8 @@
 ---
-source_file: "tests/objets.test.js"
+source_file: "tests/inventes.test.js"
 type: "code"
 community: "getItem"
-location: "L24"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # g()
 
 ## Connections
-- [[objets.test.js]] - `contains` [EXTRACTED]
+- [[inventes.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

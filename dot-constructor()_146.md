@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "LightEngine"
-location: "L137"
+community: "WeatherState"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/WeatherState
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[Bolt]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/WeatherState

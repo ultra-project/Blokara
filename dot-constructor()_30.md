@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L46"
+community: "ItemEntity.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/ItemEntityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[stackExtra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntityjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "src_lang_en"
+community: "getItem"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/src_lang_en
+  - community/getItem
 ---
 
 # itemsInCategory()
@@ -19,4 +19,4 @@ tags:
 - [[itemCategory()]] - `calls` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/src_lang_en
+#graphify/code #graphify/EXTRACTED #community/getItem

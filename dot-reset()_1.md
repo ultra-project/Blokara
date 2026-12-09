@@ -1,19 +1,21 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "BlockReader"
-location: "L54"
+community: "Experience"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Experience
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-advance()]] - `calls` [INFERRED]
-- [[dot-constructor()_32]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[dot-constructor()_39]] - `calls` [EXTRACTED]
+- [[dot-dropOnDeath()]] - `calls` [EXTRACTED]
+- [[dot-restore()_1]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[newSeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Experience

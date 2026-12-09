@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/stationModels.js"
 type: "code"
-community: "stationAnimations.js"
+community: "mesher.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/mesherjs
 ---
 
 # stationModels.js
@@ -16,6 +16,7 @@ tags:
 - [[STATION_VARIANT]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
+- [[pixelDisc()]] - `contains` [EXTRACTED]
 - [[postes.test.js]] - `imports_from` [EXTRACTED]
 - [[stationAnimations.js]] - `imports_from` [EXTRACTED]
 - [[stationBoxes()]] - `contains` [EXTRACTED]
@@ -24,4 +25,4 @@ tags:
 - [[stationOffset()]] - `contains` [EXTRACTED]
 - [[stationRole()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

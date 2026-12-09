@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "Goal"
-location: "L254"
+community: "Tile"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/Tile
 ---
 
 # .constructor()
 
 ## Connections
-- [[BreedGoal]] - `method` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/Tile

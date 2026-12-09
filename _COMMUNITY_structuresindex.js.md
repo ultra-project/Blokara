@@ -1,16 +1,16 @@
 ---
 type: community
-members: 55
+members: 59
 ---
 
 # structures/index.js
 
-**Members:** 55 nodes
+**Members:** 59 nodes
 
 ## Members
 - [[CRYPT]] - code - src/world/structures/pyramid.js
 - [[DEEP_ORE]] - code - src/world/structures/underground.js
-- [[DIRS_1]] - code - src/world/structures/underground.js
+- [[DIRS]] - code - src/world/structures/underground.js
 - [[DUNGEON_REGION]] - code - src/world/structures/underground.js
 - [[KINDS]] - code - src/world/structures/index.js
 - [[LOOSE]] - code - src/world/structures/common.js
@@ -20,14 +20,15 @@ members: 55
 - [[PYRAMID_REGION]] - code - src/world/structures/pyramid.js
 - [[QUARRY_EXTENT]] - code - src/world/structures/quarries.js
 - [[QUARRY_REGION]] - code - src/world/structures/quarries.js
-- [[SEA_LEVEL]] - code - src/world/constants.js
 - [[SHAFT_REGION]] - code - src/world/structures/quarries.js
 - [[STAIR_B]] - code - src/world/structures/pyramid.js
+- [[STRUCTURE_CHESTS]] - code - src/world/structures/index.js
 - [[SURFACE_KINDS]] - code - src/world/structures/index.js
 - [[TREASURE_REGION]] - code - src/world/structures/tresor.js
 - [[VEIN_DEEP]] - code - src/world/structures/underground.js
 - [[VEIN_HIGH]] - code - src/world/structures/underground.js
 - [[VEIN_MID]] - code - src/world/structures/underground.js
+- [[VILLAGE_REGION]] - code - src/world/structures/village.js
 - [[WET]] - code - src/world/structures/pyramid.js
 - [[WET_1]] - code - src/world/structures/quarries.js
 - [[carveCell()]] - code - src/world/structures/underground.js
@@ -38,8 +39,9 @@ members: 55
 - [[desertSite()]] - code - src/world/structures/pyramid.js
 - [[facingBlock()]] - code - src/world/structures/pyramid.js
 - [[growGalleries()]] - code - src/world/structures/underground.js
-- [[house()]] - code - src/world/structures/village.js
 - [[int()]] - code - src/world/structures/common.js
+- [[interior()]] - code - src/world/structures/pyramid.js
+- [[mainPiece()]] - code - src/world/structures/pyramid.js
 - [[miniPiece()]] - code - src/world/structures/pyramid.js
 - [[mulberry32()]] - code - src/world/noise.js
 - [[nearVillage()]] - code - src/world/structures/quarries.js
@@ -51,11 +53,13 @@ members: 55
 - [[planQuarry()]] - code - src/world/structures/quarries.js
 - [[planShaft()]] - code - src/world/structures/quarries.js
 - [[planTreasure()]] - code - src/world/structures/tresor.js
+- [[porch()]] - code - src/world/structures/pyramid.js
 - [[pyramid.js]] - code - src/world/structures/pyramid.js
 - [[quarries.js]] - code - src/world/structures/quarries.js
 - [[recorded]] - code - src/world/structures/index.js
 - [[regionSeed()]] - code - src/world/structures/common.js
 - [[room()]] - code - src/world/structures/underground.js
+- [[shaftPiece()]] - code - src/world/structures/quarries.js
 - [[siteOk()]] - code - src/world/structures/quarries.js
 - [[skirtColumn()]] - code - src/world/structures/pyramid.js
 - [[solidColumn()]] - code - src/world/structures/pyramid.js
@@ -72,31 +76,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_withState]]
+- 31 edges to [[_COMMUNITY_blocks.js]]
 - 27 edges to [[_COMMUNITY_citadelle.js]]
-- 12 edges to [[_COMMUNITY_constants.js]]
-- 11 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 9 edges to [[_COMMUNITY_biomes.test.js]]
-- 6 edges to [[_COMMUNITY_asie.test.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_items.js]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
+- 23 edges to [[_COMMUNITY_asie.js]]
+- 10 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 6 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_treePlacement.js]]
 - 3 edges to [[_COMMUNITY_ChunkWriter]]
-- 3 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_stations.js]]
-- 1 edge to [[_COMMUNITY_trees.js]]
+- 2 edges to [[_COMMUNITY_enchanting.js]]
+- 2 edges to [[_COMMUNITY_NetherGenerator]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_Weather.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_src_lang_en]]
-- 1 edge to [[_COMMUNITY_obtention.test.js]]
-- 1 edge to [[_COMMUNITY_featuresvegetation.js]]
-- 1 edge to [[_COMMUNITY_world.test.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_trident.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_trees.js]]
+- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_discFX.js]]
+- 1 edge to [[_COMMUNITY_fonctionnels.test.js]]
 
 ## Top bridge nodes
-- [[structuresindex.js]] - degree 48, connects to 11 communities
-- [[mulberry32()]] - degree 33, connects to 8 communities
-- [[SEA_LEVEL]] - degree 16, connects to 8 communities
-- [[quarries.js]] - degree 28, connects to 7 communities
-- [[structurescommon.js]] - degree 20, connects to 7 communities
+- [[structuresindex.js]] - degree 48, connects to 10 communities
+- [[mulberry32()]] - degree 33, connects to 9 communities
+- [[quarries.js]] - degree 28, connects to 6 communities
+- [[pyramid.js]] - degree 28, connects to 5 communities
+- [[structurescommon.js]] - degree 20, connects to 5 communities

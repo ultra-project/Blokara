@@ -13,7 +13,7 @@ members: 19
 - [[PAINTERS]] - code - src/entity/mobArmorModel.js
 - [[WOLF_PIECES]] - code - src/entity/mobArmorModel.js
 - [[buildPieces()]] - code - src/entity/mobArmorModel.js
-- [[clamp()_1]] - code - src/entity/mobArmorModel.js
+- [[clamp()]] - code - src/entity/mobArmorModel.js
 - [[crackedScale()]] - code - src/entity/mobArmorModel.js
 - [[disposeArmor()]] - code - src/entity/mobArmorModel.js
 - [[disposePieces()]] - code - src/entity/mobArmorModel.js
@@ -24,7 +24,7 @@ members: 19
 - [[mobArmorModel.js]] - code - src/entity/mobArmorModel.js
 - [[plate()]] - code - src/entity/mobArmorModel.js
 - [[scale()]] - code - src/entity/mobArmorModel.js
-- [[settle()]] - code - src/entity/mobArmorModel.js
+- [[settle()_1]] - code - src/entity/mobArmorModel.js
 - [[syncArmor()]] - code - src/entity/mobArmorModel.js
 - [[tile()]] - code - src/entity/mobArmorModel.js
 
@@ -36,13 +36,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_transport.test.js]]
+- 3 edges to [[_COMMUNITY_harness.js]]
 - 2 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_Mob]]
-- 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[mobArmorModel.js]] - degree 22, connects to 4 communities
+- [[mobArmorModel.js]] - degree 22, connects to 3 communities
 - [[disposeArmor()]] - degree 4, connects to 2 communities
 - [[syncArmor()]] - degree 8, connects to 1 community

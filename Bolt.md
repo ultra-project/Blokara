@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/Weather.js"
 type: "code"
-community: "Weather"
+community: "WeatherState"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/WeatherState
 ---
 
 # Bolt
 
 ## Connections
-- [[dot-build()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_76]] - `calls` [EXTRACTED]
-- [[dot-constructor()_75]] - `method` [EXTRACTED]
-- [[dot-update()_21]] - `method` [EXTRACTED]
-- [[Weather.js]] - `contains` [EXTRACTED]
+- [[dot-build()_10]] - `method` [EXTRACTED]
+- [[dot-constructor()_147]] - `calls` [EXTRACTED]
+- [[dot-constructor()_146]] - `method` [EXTRACTED]
+- [[dot-update()_50]] - `method` [EXTRACTED]
+- [[Weather.js_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/WeatherState

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "Spring"
+community: "PlayerView.js"
 location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Spring
+  - community/PlayerViewjs
 ---
 
 # .step()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Spring
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
