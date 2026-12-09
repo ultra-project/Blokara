@@ -209,7 +209,7 @@ export const STATION_MODELS = {
   bell: {
     kind: 11,
     roles: { bfoot: 0, bpost: 1, bbeam: 2, byoke: 3, bbell: 4, blip: 5, bclap: 3 },
-    skip: { bpost: 3, bbeam: 0, byoke: 0 },
+    skip: { bpost: 2 },
     boxes: [
       [0, 0, 5.5, 3, 2, 10.5, 'bfoot'], [13, 0, 5.5, 16, 2, 10.5, 'bfoot'],
       [0.5, 2, 6.5, 2.5, 16, 9.5, 'bpost'], [13.5, 2, 6.5, 15.5, 16, 9.5, 'bpost'],
