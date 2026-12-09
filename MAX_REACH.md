@@ -2,7 +2,7 @@
 source_file: "src/gameplay/abattage.js"
 type: "code"
 community: "treeFall.js"
-location: "L30"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
