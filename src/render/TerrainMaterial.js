@@ -1200,6 +1200,64 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             // Pixels restants du verre : cadre et reflets ; chants des vitres pleins.
             col = mix(col, vec3(1.0), 0.35);
             detail = bVar > 0.5 ? 0.9 : (p.x == 0.0 || p.y == 15.0 ? 1.1 : 1.0);
+          } else if (bPat == P_METAL && bVar > 15.5) {
+            // Rampe de fer (16 fût, 17 manchon, 18 platine, 19 boulon, 20 bouchon). Le fût est un tube
+            // d'acier poli de 4 pixels : chaque colonne de pixels prend la normale d'un cylindre virtuel,
+            // d'où un reflet net qui suit le regard (il glisse d'une face à l'autre quand on tourne
+            // autour) et des bords assombris ; stries de brossage verticales, rayures fines, poli plus
+            // clair là où les mains frottent. Dessus et dessous : la tranche du tube creux.
+            vec3 vd = normalize(cameraPosition - vWorldPos);
+            vec3 nn = vFaceNormal;
+            vec3 tg = abs(nn.x) > 0.5 ? vec3(0.0, 0.0, 1.0) : vec3(1.0, 0.0, 0.0);
+            float part = bVar - 16.0;
+            if (part < 0.5 || part > 3.5) {
+              if (bFace == 2.0) {
+                float w = part < 0.5 ? 4.0 : 3.0;
+                float lo = part < 0.5 ? 6.0 : 6.5;
+                float u = clamp((f.x * 16.0 - lo) / w, 0.0, 1.0);
+                u = (floor(u * w) + 0.5) / w;                        // un pixel = une facette
+                float a = (u - 0.5) * 2.6;
+                vec3 cn = normalize(nn * cos(a) + tg * sin(a));
+                vec3 vh = normalize(vec3(vd.x, 0.0, vd.z) + 1e-4);
+                float facing = max(dot(cn, vh), 0.0);
+                float spec = pow(facing, 18.0);
+                // Reflets de l'environnement : bandes claires et sombres selon l'azimut du rayon réfléchi
+                // (fixes dans le monde, elles glissent sur le tube quand on se déplace).
+                vec3 rr = reflect(-vh, cn);
+                float az = atan(rr.z, rr.x);
+                float env = 0.55 + 0.28 * sin(az * 2.0 + 0.7) + 0.17 * sin(az * 5.0 + 2.0);
+                float edge = pow(facing, 0.7);
+                float brush = hash21(vec2(p.x + cell.x * 16.0, floor(plane.y * 16.0 / 5.0) + p.x * 3.0));
+                float scratch = step(0.975, hash21(texel + 3.1)) * 0.2;
+                detail = (0.38 + 0.62 * env) * (0.42 + 0.58 * edge) * mix(0.94, 1.06, brush) * 1.25 - scratch;
+                col = mix(col, vec3(0.72, 0.8, 0.95), 0.3 * (1.0 - edge));            // le ciel au bord (Fresnel)
+                col = mix(col, vec3(1.0, 0.99, 0.96), spec * 0.9);
+                detail += spec * 0.75;
+                // Poli des mains : à mi-hauteur de chaque segment, l'acier est plus clair.
+                detail *= 1.0 + 0.08 * (1.0 - abs(f.y - 0.55) * 2.0);
+              } else {
+                float r = max(abs(p.x - 7.5), abs(p.y - 7.5));
+                detail = r < 1.0 ? 0.25 : mix(1.05, 1.2, grain); // tube creux
+              }
+            } else if (part < 1.5) {
+              // Manchon d'accouplement : acier plus sombre, deux gorges usinées, un boulon six pans.
+              bool groove = mod(p.y, 2.0) == 0.0;
+              detail = mix(0.86, 0.96, grain) * (groove ? 0.74 : 1.0);
+              if (bFace == 2.0 && (p.x == 7.0 || p.x == 8.0) && !groove) detail = p.x == 7.0 ? 1.3 : 1.0;
+              if (bFace != 2.0) detail = mix(0.9, 1.05, grain);
+            } else if (part < 2.5) {
+              // Platine en tôle larmée : losanges en relief, alternés d'un carreau à l'autre.
+              if (bFace == 0.0 || bFace == 1.0) {
+                vec2 q = mod(p, 4.0);
+                bool alt = mod(floor(p.x / 4.0) + floor(p.y / 4.0), 2.0) < 0.5;
+                bool bump = alt ? (q.x == q.y && q.x >= 1.0) : (q.x + q.y == 3.0 && q.x >= 1.0 && q.x <= 2.0);
+                detail = bump ? 1.22 : mix(0.78, 0.88, grain);
+                if (p.x <= 2.0 || p.y <= 2.0 || p.x >= 13.0 || p.y >= 13.0) detail *= 0.92;
+              } else detail = mix(0.62, 0.72, grain);
+            } else {
+              // Boulon : tête claire, fente sombre.
+              detail = bFace == 0.0 ? 1.3 : 0.85;
+            }
           } else if (bPat == P_METAL) {
             if (bVar == 4.0) {
               // Alambic : cuve de cuivre rivetée, hublot de verre sur les côtés, couvercle rond dessus.

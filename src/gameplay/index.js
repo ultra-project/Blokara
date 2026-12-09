@@ -25,6 +25,7 @@ import './morts-vivants.js';          // sortie de terre, guérison, zombificati
 import './illageois.js';
 import './profondeurs.js';           // guetteur, bourrasque, souche errante, mite d'ombre, clapet            // crocs, tourmentins, rugissement, malédiction du grand veilleur
 import './sacs.js';                   // sacs : plusieurs sortes d'objets dans une case
+import './rampes.js';                 // rampes de fer : on glisse vers le bas (jamais vers le haut)
 import './livres.js';                 // livre et plume, livre écrit               // étiquette, laisse, selle et montures
 import { registerThrowableItems } from './throwables.js'; // potions jetables et persistantes, fusées
 import { ITEMS as ALL_ITEMS } from '../items/items.js';

@@ -4,6 +4,20 @@
  "shaped": [
   {
    "pattern": [
+    "#",
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "bloc_fer"
+   },
+   "result": {
+    "id": "rampe_fer",
+    "count": 8
+   }
+  },
+  {
+   "pattern": [
     "X X",
     "X#X",
     "X X"

@@ -4826,6 +4826,26 @@ export function animateModel(model, s) {
       P.legR.rotation.x = P.legR.rotation.x * (1 - ride) - 1.05 * ride;
       P.legL.rotation.z = 0.5 * ride;
       P.legR.rotation.z = -0.5 * ride;
+      // Rampe de fer : les deux bras levés serrent la barre devant soi (le droit au-dessus), les jambes
+      // se croisent autour, le buste se colle ; tout vibre un peu avec la vitesse.
+      const pole = s.pole ?? 0;
+      if (pole > 0.001) {
+        const t = s.time ?? 0, v = Math.min(1, (s.poleSpeed ?? 0) / 14);
+        const jit = Math.sin(t * 43) * 0.035 * v, jit2 = Math.sin(t * 37 + 1.3) * 0.035 * v;
+        const mix = (a, b) => a * (1 - pole) + b * pole;
+        P.armR.rotation.x = mix(P.armR.rotation.x, -2.6 + jit);
+        P.armR.rotation.y = mix(P.armR.rotation.y, 0.42);
+        P.armR.rotation.z = mix(P.armR.rotation.z, -0.18);
+        P.armL.rotation.x = mix(P.armL.rotation.x, -1.85 + jit2);
+        P.armL.rotation.y = mix(P.armL.rotation.y, -0.42);
+        P.armL.rotation.z = mix(P.armL.rotation.z, 0.18);
+        P.legL.rotation.x = mix(P.legL.rotation.x, -0.42 + jit2 * 0.5);
+        P.legR.rotation.x = mix(P.legR.rotation.x, -0.12);
+        P.legL.rotation.z = mix(P.legL.rotation.z, -0.1);
+        P.legR.rotation.z = mix(P.legR.rotation.z, 0.1);
+        P.torso.rotation.x += pole * 0.1;
+        P.head.rotation.x -= pole * 0.12;
+      }
       // Assis dans une barque ou un wagonnet : jambes allongées vers l'avant, genoux un peu écartés ;
       // en ramant, les bras tirent les avirons d'avant en arrière.
       const seat = s.seat ?? 0;
