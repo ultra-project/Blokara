@@ -8,17 +8,19 @@
 //     feuilles se détachent d'autant plus qu'il prend de la vitesse.
 //  3. Impact : quand un bloc touche le sol, l'arbre rebondit (deux fois au plus), la caméra tremble
 //     selon la distance, la poussière du sol et le feuillage giclent tout le long du tronc.
-//  4. Éclatement : du pied vers la cime, chaque bloc se ramasse sur lui-même et vole en petits cubes
-//     (2 × 2 × 2 pour une bûche, plus fins pour les feuilles) qui rebondissent et fondent. Les objets
+//  4. Éclatement : du pied vers la cime, chaque bloc se fend en huit morceaux (2 × 2 × 2) qui portent
+//     chacun leur coin de la vraie texture du bloc (écorce, cernes, feuillage ajouré), dans l'axe de
+//     l'arbre couché, puis volent, tournoient, rebondissent et fondent. Les objets
 //     récoltés apparaissent là où chaque bloc s'est brisé.
 //
 // Tout est carré : l'arbre reste une grille de cubes, les éclats sont des cubes, les particules des
-// carrés. Les cubes d'éclats sont les instances d'un seul maillage (un appel de dessin).
+// carrés. Les éclats sont dessinés avec le shader du terrain : un maillage instancié par bloc et par
+// coin (huitième de cube), soit quelques appels de dessin pour des centaines de morceaux.
 import * as THREE from 'three';
 import { BLOCK_DEFS, isSolid } from '../world/blocks.js';
 import { CHUNK_HEIGHT, MIN_Y } from '../world/constants.js';
 import { buildChunkMesh, PAD, paddedIndex } from '../world/mesher.js';
-import { getTerrainMaterial } from '../player/heldItem.js';
+import { getTerrainMaterial, terrainGeometry } from '../player/heldItem.js';
 import { SHAPE, FLAG } from './particles.js';
 import { isTreeLog } from '../gameplay/abattage.js';
 
@@ -57,17 +59,29 @@ export function tipAcceleration(model, theta, g = TIP_GRAVITY) {
   return Math.max(a, 0.9);
 }
 
-/** Cube unité aux faces ombrées (dessus clair, dessous sombre), pour les éclats. */
-function shadedCube() {
-  const geo = new THREE.BoxGeometry(1, 1, 1);
-  const shade = [0.8, 0.68, 1, 0.48, 0.9, 0.6];
-  const colors = new Float32Array(24 * 3);
-  for (let f = 0; f < 6; f++) for (let k = 0; k < 4; k++) colors.fill(shade[f], (f * 4 + k) * 3, (f * 4 + k) * 3 + 3);
-  geo.setAttribute('color', new THREE.BufferAttribute(colors, 3));
-  return geo;
+/** Coins d'un bloc (huitièmes) : origine (0 ou 0,5 sur chaque axe) du coin n° k. */
+export function octant(k) {
+  return [(k & 1) * 0.5, ((k >> 1) & 1) * 0.5, ((k >> 2) & 1) * 0.5];
 }
 
-const srgbToLinear = (c) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+/**
+ * Géométrie du coin k du bloc `num` : la géométrie du terrain ramenée dans ce huitième de cube. Le
+ * shader local tire ses motifs de la position du sommet : le morceau montre exactement le coin de
+ * texture qu'il occupait dans le bloc (écorce et cernes pour une bûche, trous du feuillage…).
+ */
+function octantGeometry(num, k) {
+  const base = terrainGeometry(num);
+  if (!base) return null;
+  const [ox, oy, oz] = octant(k);
+  const geo = new THREE.BufferGeometry();
+  const pos = base.getAttribute('position').array.slice();
+  for (let i = 0; i < pos.length; i += 3) { pos[i] = ox + pos[i] * 0.5; pos[i + 1] = oy + pos[i + 1] * 0.5; pos[i + 2] = oz + pos[i + 2] * 0.5; }
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  for (const name of ['normal', 'color', 'blockInfo']) geo.setAttribute(name, base.getAttribute(name));
+  geo.setAttribute('lightLevels', base.getAttribute('lightLevels').clone());
+  geo.setIndex(base.index);
+  return geo;
+}
 
 /**
  * Maillage d'un ensemble de blocs, découpé en tuiles de 16 × 16 passées au mailleur du terrain.
@@ -161,24 +175,19 @@ export class TreeFalls {
     this.frag = {
       count: 0,
       pos: new Float32Array(n * 3), vel: new Float32Array(n * 3), rot: new Float32Array(n * 3), spin: new Float32Array(n * 3),
-      age: new Float32Array(n), life: new Float32Array(n), size: new Float32Array(n), col: new Float32Array(n * 3),
+      age: new Float32Array(n), life: new Float32Array(n), size: new Float32Array(n),
+      num: new Uint16Array(n), oct: new Uint8Array(n), quat: new Float32Array(n * 4),
     };
-    this.mesh = null;
-    if (scene) {
-      this.mesh = new THREE.InstancedMesh(shadedCube(), new THREE.MeshBasicMaterial({ vertexColors: true }), n);
-      this.mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-      this.mesh.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(n * 3), 3);
-      this.mesh.instanceColor.setUsage(THREE.DynamicDrawUsage);
-      this.mesh.frustumCulled = false;
-      this.mesh.count = 0;
-      this.mesh.name = 'eclats-arbres';
-      scene.add(this.mesh);
-    }
+    /** Maillages instanciés des morceaux, par « bloc:coin », créés à la demande. */
+    this.batches = new Map();
+    this.fragLight = [1, 0];
     this._m = new THREE.Matrix4();
     this._q = new THREE.Quaternion();
     this._e = new THREE.Euler();
     this._v = new THREE.Vector3();
     this._s = new THREE.Vector3();
+    this._t = new THREE.Matrix4();
+    this._q2 = new THREE.Quaternion();
   }
 
   get count() { return this.falls.length; }
@@ -254,12 +263,13 @@ export class TreeFalls {
       light: this.lightAt(base.x + 0.5, base.y + 1.5, base.z + 0.5),
       shed: 0, lastSound: -1e9, logNum: foot[0]?.num ?? blocks[0].num,
     };
+    const sky = (this.world.getSkyLight?.(base.x, base.y + 1, base.z) ?? 15) / 15;
+    const blk = (this.world.getBlockLight?.(base.x, base.y + 1, base.z) ?? 0) / 15;
+    f.blockLight = [sky, blk];
     const material = getTerrainMaterial();
     if (this.scene && material) {
       f.mesh = buildTreeMesh(blocks, material);
       // Même lumière qu'au pied de l'arbre pour tout l'arbre (il ne quitte pas l'endroit).
-      const sky = (this.world.getSkyLight?.(base.x, base.y + 1, base.z) ?? 15) / 15;
-      const blk = (this.world.getBlockLight?.(base.x, base.y + 1, base.z) ?? 0) / 15;
       for (const t of f.mesh.tiles) {
         const lit = t.geo.getAttribute('lightLevels');
         for (let i = 0; i < lit.count; i++) lit.setXY(i, sky, blk);
@@ -496,24 +506,18 @@ export class TreeFalls {
     const v = this.worldPos(f, i, new THREE.Vector3());
     const log = f.parts[i].log;
     const def = BLOCK_DEFS[b.num];
-    const light = this.lightAt(v.x, v.y + 0.6, v.z);
-    // Éclats en cubes : 2 × 2 × 2 pour une bûche, quelques dés pour les feuilles.
+    // Le bloc se fend en huit coins texturés, encore alignés sur l'arbre couché, qui s'écartent.
     const q = f.quat;
     if (def) {
-      const n = log ? 2 : 1;
-      const size = log ? 0.42 : 0.3;
-      const grid = log ? [-0.25, 0.25] : [0];
-      for (const ox of grid) for (const oy of grid) for (const oz of grid) {
-        const o = this._s.set(ox, oy, oz).applyQuaternion(q);
-        const top = oy > 0 || n === 1;
-        const c = top && Math.random() < 0.5 ? def.top : def.side;
+      this.fragLight = f.blockLight ?? this.fragLight;
+      for (let k = 0; k < 8; k++) {
+        if (!log && Math.random() < 0.45) continue; // feuillage : moins de morceaux, plus de feuilles volantes
+        const [ox, oy, oz] = octant(k);
+        const o = this._s.set(ox - 0.25, oy - 0.25, oz - 0.25).applyQuaternion(q);
+        const kick = log ? rnd(3, 6) : rnd(2, 4);
         this.spawnFrag(v.x + o.x, v.y + o.y, v.z + o.z,
-          o.x * rnd(3, 6) + rnd(-0.6, 0.6), rnd(2.5, 5.5) + o.y * 2, o.z * rnd(3, 6) + rnd(-0.6, 0.6),
-          size * rnd(0.85, 1.1), rnd(0.9, 1.5), c, light);
-      }
-      if (!log) for (let k = 0; k < 2; k++) {
-        this.spawnFrag(v.x + rnd(-0.3, 0.3), v.y + rnd(-0.3, 0.3), v.z + rnd(-0.3, 0.3),
-          rnd(-2, 2), rnd(1.5, 4), rnd(-2, 2), rnd(0.14, 0.2), rnd(0.7, 1.1), def.side, light);
+          o.x * kick * 2 + rnd(-0.6, 0.6), rnd(2.5, 5.5) + o.y * 3, o.z * kick * 2 + rnd(-0.6, 0.6),
+          log ? rnd(0.85, 1) : rnd(0.7, 0.95), rnd(0.9, 1.5), b.num, k, q);
       }
     }
     const P = this.particles;
@@ -528,25 +532,50 @@ export class TreeFalls {
     f.e.deliver?.(i, v.x, v.y + 0.1, v.z);
   }
 
-  spawnFrag(x, y, z, vx, vy, vz, size, life, color, light) {
+  /** Morceau : coin `k` du bloc `num`, taille relative `size`, orientation de départ `q`. */
+  spawnFrag(x, y, z, vx, vy, vz, size, life, num, k, q) {
     const F = this.frag;
     if (F.count >= MAX_FRAGMENTS) return;
     const i = F.count++;
     F.pos[i * 3] = x; F.pos[i * 3 + 1] = y; F.pos[i * 3 + 2] = z;
     F.vel[i * 3] = vx; F.vel[i * 3 + 1] = vy; F.vel[i * 3 + 2] = vz;
-    F.rot[i * 3] = rnd(0, 6.3); F.rot[i * 3 + 1] = rnd(0, 6.3); F.rot[i * 3 + 2] = rnd(0, 6.3);
-    F.spin[i * 3] = rnd(-9, 9); F.spin[i * 3 + 1] = rnd(-9, 9); F.spin[i * 3 + 2] = rnd(-9, 9);
+    F.rot[i * 3] = 0; F.rot[i * 3 + 1] = 0; F.rot[i * 3 + 2] = 0;
+    F.spin[i * 3] = rnd(-8, 8); F.spin[i * 3 + 1] = rnd(-8, 8); F.spin[i * 3 + 2] = rnd(-8, 8);
     F.age[i] = 0; F.life[i] = life; F.size[i] = size;
-    const k = light * rnd(0.85, 1.1);
-    F.col[i * 3] = srgbToLinear(color[0]) * k; F.col[i * 3 + 1] = srgbToLinear(color[1]) * k; F.col[i * 3 + 2] = srgbToLinear(color[2]) * k;
+    F.num[i] = num; F.oct[i] = k;
+    F.quat[i * 4] = q.x; F.quat[i * 4 + 1] = q.y; F.quat[i * 4 + 2] = q.z; F.quat[i * 4 + 3] = q.w;
+    if (this.scene) this.batch(num, k);
+  }
+
+  /** Maillage instancié du coin k du bloc num (créé au premier morceau). */
+  batch(num, k) {
+    const key = num * 8 + k;
+    let b = this.batches.get(key);
+    if (b !== undefined) return b;
+    b = null;
+    const material = getTerrainMaterial();
+    const geo = material ? octantGeometry(num, k) : null;
+    if (geo) {
+      const mesh = new THREE.InstancedMesh(geo, material, MAX_FRAGMENTS);
+      mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+      mesh.frustumCulled = false;
+      mesh.castShadow = true;
+      mesh.count = 0;
+      mesh.name = 'eclats-arbres';
+      this.scene.add(mesh);
+      b = { mesh, geo, n: 0, light: [-1, -1] };
+    }
+    this.batches.set(key, b);
+    return b;
   }
 
   killFrag(i) {
     const F = this.frag;
     const j = --F.count;
     if (i === j) return;
-    for (const a of [F.pos, F.vel, F.rot, F.spin, F.col]) { a[i * 3] = a[j * 3]; a[i * 3 + 1] = a[j * 3 + 1]; a[i * 3 + 2] = a[j * 3 + 2]; }
-    F.age[i] = F.age[j]; F.life[i] = F.life[j]; F.size[i] = F.size[j];
+    for (const a of [F.pos, F.vel, F.rot, F.spin]) { a[i * 3] = a[j * 3]; a[i * 3 + 1] = a[j * 3 + 1]; a[i * 3 + 2] = a[j * 3 + 2]; }
+    for (let c = 0; c < 4; c++) F.quat[i * 4 + c] = F.quat[j * 4 + c];
+    F.age[i] = F.age[j]; F.life[i] = F.life[j]; F.size[i] = F.size[j]; F.num[i] = F.num[j]; F.oct[i] = F.oct[j];
   }
 
   updateFrags(dt) {
@@ -573,20 +602,36 @@ export class TreeFalls {
       F.pos[p] = nx; F.pos[p + 1] = ny; F.pos[p + 2] = nz;
       F.rot[p] += F.spin[p] * dt; F.rot[p + 1] += F.spin[p + 1] * dt; F.rot[p + 2] += F.spin[p + 2] * dt;
     }
-    if (!this.mesh) return;
-    const m = this._m, q = this._q, e = this._e, s = this._s, t = this._v;
+    if (!this.batches.size) return;
+    for (const b of this.batches.values()) if (b) b.n = 0;
+    const m = this._m, q = this._q, q2 = this._q2, e = this._e, s = this._s, t = this._v, tc = this._t;
+    const [sky, blk] = this.fragLight;
     for (let i = 0; i < F.count; i++) {
+      const b = this.batches.get(F.num[i] * 8 + F.oct[i]);
+      if (!b) continue;
       const p = i * 3;
       const u = F.age[i] / F.life[i];
       const sc = F.size[i] * (u < 0.7 ? 1 : Math.max(0.001, 1 - (u - 0.7) / 0.3));
-      q.setFromEuler(e.set(F.rot[p], F.rot[p + 1], F.rot[p + 2]));
+      // Orientation : celle de l'arbre au moment de l'éclatement, puis le morceau tournoie.
+      q2.set(F.quat[i * 4], F.quat[i * 4 + 1], F.quat[i * 4 + 2], F.quat[i * 4 + 3]);
+      q.setFromEuler(e.set(F.rot[p], F.rot[p + 1], F.rot[p + 2])).premultiply(q2);
+      const [ox, oy, oz] = octant(F.oct[i]);
+      // Le coin tourne autour de son propre centre (ox + 0,25…), posé en F.pos.
       m.compose(t.set(F.pos[p], F.pos[p + 1], F.pos[p + 2]), q, s.set(sc, sc, sc));
-      this.mesh.setMatrixAt(i, m);
-      this.mesh.instanceColor.setXYZ(i, F.col[p], F.col[p + 1], F.col[p + 2]);
+      m.multiply(tc.makeTranslation(-(ox + 0.25), -(oy + 0.25), -(oz + 0.25)));
+      b.mesh.setMatrixAt(b.n++, m);
     }
-    this.mesh.count = F.count;
-    this.mesh.instanceMatrix.needsUpdate = true;
-    this.mesh.instanceColor.needsUpdate = true;
+    for (const b of this.batches.values()) {
+      if (!b) continue;
+      b.mesh.count = b.n;
+      if (b.n) b.mesh.instanceMatrix.needsUpdate = true;
+      if (b.n && (b.light[0] !== sky || b.light[1] !== blk)) {
+        b.light = [sky, blk];
+        const lit = b.geo.getAttribute('lightLevels');
+        for (let v = 0; v < lit.count; v++) lit.setXY(v, sky, blk);
+        lit.needsUpdate = true;
+      }
+    }
   }
 
   // --- Boucle ------------------------------------------------------------------------------------
@@ -610,7 +655,7 @@ export class TreeFalls {
       }
       if (f.shrinking.length) this.updateShrink(f, dt);
     }
-    if (this.frag.count || this.mesh?.count) this.updateFrags(dt);
+    if (this.frag.count || this.fragsShown) { this.updateFrags(dt); this.fragsShown = this.frag.count > 0; }
   }
 
   /** Termine une chute : objets non encore rendus, maillage retiré. */
@@ -636,7 +681,7 @@ export class TreeFalls {
   clear() {
     for (const f of [...this.falls]) this.finish(f, true);
     this.frag.count = 0;
-    if (this.mesh) this.mesh.count = 0;
+    for (const b of this.batches.values()) if (b) b.mesh.count = 0;
   }
 }
 
