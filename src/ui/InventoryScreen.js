@@ -10,6 +10,7 @@ import { t } from '../i18n.js';
 import { CATEGORIES, itemsInCategory, itemCategory, normalize } from '../items/categories.js';
 import { ARMOR_SLOTS, SLOT_LABELS, fitsSlot } from '../player/armor.js';
 import { icon } from './icons.js';
+import { enchantBurstUI, offerRunes } from './enchantFX.js';
 import { enchantOffers, applyOffer, applyBook, bookCost, countBookshelves, describeEnchants, enchantLabel, isEnchantable } from '../gameplay/enchanting.js';
 import { INGREDIENTS, BREW_SECONDS, FUEL_BREWS, canBrew } from '../gameplay/potions.js';
 import { EFFECT_INFO } from '../gameplay/potions.js';
@@ -17,6 +18,7 @@ import { takeFurnaceXp } from '../gameplay/BlockEntities.js';
 import { STATIONS, ANVIL_WEAR } from '../gameplay/stations.js';
 import { BLOCK_BY_KEY } from '../world/blocks.js';
 import { events } from '../events.js';
+/** Conteneur que l'on voit s'ouvrir et que le joueur fouille (coffres, malle, tonneau). */
 import { lang } from '../i18n.js';
 import { ItemPreview } from './ItemPreview.js';
 import { recipesFor, ingredientItems, droppedBy, dropsItself, craftingSteps } from '../gameplay/recipeBook.js';
@@ -52,8 +54,10 @@ const stackSig = (s) => (s ? `${s.id}|${s.count}|${s.damage ?? 0}|${s.ench ? JSO
 /** Contenu HTML d'une case (icône, quantité, barre d'usure). */
 export function slotInner(stack) {
   if (!stack) return '';
-  let html = `<img src="${iconURL(stack.id)}" draggable="false" alt="">`;
-  if (stack.ench) html += '<span class="glint"></span>';
+  const url = iconURL(stack.id);
+  let html = `<img src="${url}" draggable="false" alt="">`;
+  // Objet enchanté : voile violet découpé à la forme de l'icône, étincelles carrées (style.css).
+  if (stack.ench) html += `<span class="glint" style="--icon:url(${url})"></span><i class="glint-spark"></i><i class="glint-spark b"></i>`;
   if (stack.count > 1) html += `<span class="count">${stack.count}</span>`;
   if (isBundle(stack.id) && stack.contents?.length) {
     // Sac : jauge de remplissage (bleue, rouge quand il est plein).
@@ -181,8 +185,10 @@ export class InventoryScreen {
     this.craft = [];
     this.cursor = null;
     this.preview?.hide();
+    const be = this.be;
     this.kind = null;
     this.be = null;
+    events.emit('container:close', { be });
     this.root.className = 'modal hidden';
     this.renderCursor();
     this.onClose();
@@ -233,7 +239,16 @@ export class InventoryScreen {
   }
 
   arrayRef(group, arr, i, accepts = () => true) {
-    return { group, index: i, get: () => arr[i], set: (s) => { arr[i] = s && s.count > 0 ? s : null; }, accepts };
+    const set = (s) => { arr[i] = s && s.count > 0 ? s : null; };
+    // Coffre : chaque objet pris ou rangé est un geste de fouille (render/chestAnimations.js, PlayerView.js).
+    const rummage = group === 'chest' ? (s) => {
+      const before = arr[i];
+      set(s);
+      const after = arr[i];
+      if (before?.id === after?.id && before?.count === after?.count) return;
+      events.emit('chest:rummage', { taking: (after?.count ?? 0) < (before?.count ?? 0) || before?.id !== after?.id && !after, id: (after ?? before)?.id });
+    } : set;
+    return { group, index: i, get: () => arr[i], set: rummage, accepts };
   }
 
   build() {
@@ -309,6 +324,7 @@ export class InventoryScreen {
     } else if (k === 'coffre') {
       // Coffre (27 cases), coffre piégé, malle, entonnoir (5), distributeur et lanceur (3×3).
       title = CONTAINER_TITLES[this.be.block] ?? 'Coffre';
+      if (this.be.double) title = this.be.block === 'malle_voyage' ? 'Grande malle' : `Grand ${title.charAt(0).toLowerCase()}${title.slice(1)}`;
       const n = this.be.slots.length;
       const cols = n === 9 ? 3 : n < 9 ? n : 9;
       const cells = grid(this.be.slots.map((_, i) => slot(this.arrayRef('chest', this.be.slots, i))), cols);
@@ -627,7 +643,7 @@ export class InventoryScreen {
         if (!o) return `<button class="offer off" disabled><span class="offer-cost">—</span><span class="offer-text"><small>${i === 0 ? 'Pose un outil, une arme, une armure, une canne ou un livre' : ''}</small></span></button>`;
         const n = Object.keys(o.ench).length;
         return `<button class="offer${can(o.cost, o.lapis) ? '' : ' off'}" data-offer="${i}">
-          <span class="offer-cost">${o.cost}</span><span class="offer-text"><b>${enchantLabel(o.hint.id, o.hint.level, lang)}${n > 1 ? ' …' : ''}</b>
+          <span class="offer-cost">${o.cost}</span><span class="offer-text">${offerRunes(i)}<b>${enchantLabel(o.hint.id, o.hint.level, lang)}${n > 1 ? ' …' : ''}</b>
           <small>${o.lapis} lapis · ${o.lapis} niveau${o.lapis > 1 ? 'x' : ''}${n > 1 ? ` · ${n} enchantements` : ''}</small></span></button>`;
       }).join('');
     }
@@ -638,8 +654,9 @@ export class InventoryScreen {
   clickEnchant(target) {
     const p = this.player;
     const [item, lapis] = this.craft;
+    let cost;
     if (target.dataset.book !== undefined) {
-      const cost = bookCost(lapis);
+      cost = bookCost(lapis);
       const result = applyBook(item, lapis);
       if (!result || (!p.creative && !p.xp.spend(cost))) return;
       this.craft[0] = result;
@@ -648,12 +665,17 @@ export class InventoryScreen {
       const o = this.offers?.[Number(target.dataset.offer)];
       const result = applyOffer(item, o, p, lapis);
       if (!result) return;
+      cost = o.cost;
       this.craft[0] = result;
       if (lapis && lapis.count <= 0) this.craft[1] = null;
       p.xp.reseed();
     }
-    events.emit('player:enchant', {});
+    // Transe de la table (render/enchantTable.js), son, et gerbe de runes dans l'écran.
+    const be = this.be;
+    events.emit('player:enchant', { x: be?.x, y: be?.y, z: be?.z, cost });
     this.lastOffers = null;
+    const power = Math.min(1, (cost ?? 10) / 30);
+    requestAnimationFrame(() => enchantBurstUI(this.root.querySelector('.slot.ench-item'), this.root.querySelector('.frame'), power));
   }
 
   renderBrewing() {

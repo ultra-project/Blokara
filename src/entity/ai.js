@@ -743,6 +743,7 @@ export class HoverGoal extends Goal {
     const m = this.mob, ctx = m.ctx, p = m.position, t = m.target;
     m.flying = true;
     if (!t) {
+      m.aiming = false;
       m.chargeTicks = 0;
       this.burst = 0;
       if (--this.timer <= 0 || !m.flyTarget) this.pickIdle();
@@ -750,8 +751,10 @@ export class HoverGoal extends Goal {
     }
     const dx = t.position.x - p.x, dz = t.position.z - p.z;
     const dist = Math.hypot(dx, dz) || 1;
+    m.aiming = true;
     m.lookAtTarget();
     m.faceToward(dx, dz);
+    const facing = m.facing(dx, dz);
     if (m.age % 10 === 0 || !m.flyTarget) {
       let k = 0;
       if (dist > 10) k = 3; else if (dist < 5) k = -3;
@@ -760,7 +763,8 @@ export class HoverGoal extends Goal {
       m.flyTarget = airBox(ctx.reader, x, y, z, m.spec.width, m.spec.height) ? { x, y, z } : { x: p.x, y: p.y, z: p.z };
     }
     if (this.burst > 0) {
-      if (--this.gap <= 0) {
+      // Il ne tire que de face : tant qu'il se retourne, la rafale attend.
+      if (--this.gap <= 0 && facing) {
         ctx.shootFireball(m, t, 'petite');
         this.gap = 6;
         if (--this.burst === 0) { m.chargeTicks = 0; m.attackCooldown = m.spec.attackInterval; }
@@ -769,7 +773,7 @@ export class HoverGoal extends Goal {
       if (++m.chargeTicks >= 20) { this.burst = 3; this.gap = 0; }
     } else if (m.chargeTicks > 0) m.chargeTicks--;
   }
-  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; }
+  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; m.aiming = false; }
 }
 
 /**
@@ -797,21 +801,24 @@ export class GhastGoal extends Goal {
     const m = this.mob, ctx = m.ctx, p = m.position, t = m.target;
     m.flying = true;
     if (--this.timer <= 0 || !m.flyTarget || m.body.hitWall || p.distanceToSquared(m.flyTarget) < 1) this.pick();
-    if (!t) { if (m.chargeTicks > 0) m.chargeTicks--; return; }
+    if (!t) { m.aiming = false; if (m.chargeTicks > 0) m.chargeTicks--; return; }
     const dx = t.position.x - p.x, dz = t.position.z - p.z;
+    m.aiming = true; // il dérive, mais son visage reste tourné vers la cible
     m.lookAtTarget();
     m.faceToward(dx, dz);
     const dist = Math.hypot(dx, t.position.y - p.y, dz);
     if (m.attackCooldown <= 0 && m.canSeeTarget && dist < 48) {
       if (m.chargeTicks === 0) events.emit('mob:ambient', { mob: m, x: p.x, y: p.y, z: p.z, type: m.type, scream: true });
-      if (++m.chargeTicks >= 20) {
+      // La bouche s'ouvre, mais la boule ne part que face à la cible, jamais du dos ou du flanc.
+      if (m.chargeTicks < 20) m.chargeTicks++;
+      if (m.chargeTicks >= 20 && m.facing(dx, dz)) {
         ctx.shootFireball(m, t, 'grosse');
         m.chargeTicks = 0;
         m.attackCooldown = m.spec.attackInterval * (0.8 + ctx.rng() * 0.5);
       }
     } else if (m.chargeTicks > 0) m.chargeTicks--;
   }
-  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; }
+  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; m.aiming = false; }
 }
 
 /**
@@ -951,7 +958,7 @@ export class PaperGoal extends Goal {
       }
     } else if (m.chargeTicks > 0) m.chargeTicks--;
   }
-  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; }
+  stop() { const m = this.mob; m.flying = false; m.flyTarget = null; m.lookAt = null; m.chargeTicks = 0; m.aiming = false; }
 }
 
 /**

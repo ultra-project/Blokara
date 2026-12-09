@@ -176,3 +176,21 @@ test('easeOutBack : part de 0, dépasse un peu 1, finit à 1', () => {
   assert.ok(easeOutBack(0.8) > 1);
   assert.ok(LAND_TIME > 0);
 });
+
+test('pose : le cube du « pop » prend la lumière de ses voisines, pas celle (nulle) de sa propre case', () => {
+  const world = makeWorld();
+  const lights = [];
+  const anims = new BlockAnimations({
+    world,
+    makeMesh: () => ({ group: new THREE.Group(), materials: [], setLight: (s, b) => lights.push([s, b]) }),
+  });
+  const unbind = bindBlockAnimations(events, anims);
+  try {
+    world.setBlock(5, Y, 5, BLOCK.PIERRE);
+    assert.equal(world.getSkyLight(5, Y, 5), 0, 'un bloc opaque n\'a pas de lumière dans sa case');
+    events.emit('block:place', { x: 5, y: Y, z: 5, num: BLOCK.PIERRE, by: 'player' });
+    anims.update(0.016);
+    assert.ok(lights.length > 0);
+    assert.equal(lights.at(-1)[0], 1, 'plein ciel au-dessus : le cube est éclairé, pas noir');
+  } finally { unbind(); }
+});

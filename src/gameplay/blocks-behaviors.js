@@ -10,10 +10,10 @@
 //   torche murale, échelle, lianes, trappe posée sur un côté : direction opposée au support.
 import { neighbourCatch } from '../world/flammability.js';
 import {
-  registerShape, registerPlacement, registerUse, registerBreak, resetShapeCache, FULL,
+  registerShape, registerPlacement, registerUse, registerBreak, registerNeighborUpdate, resetShapeCache, FULL,
 } from '../world/behaviors.js';
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, withState, isLiquid } from '../world/blocks.js';
-import { modelBoxes, connectionMask, rotateBox, DIRS, DIR_NAMES, OPPOSITE, CONN } from '../world/mesher.js';
+import { modelBoxes, connectionMask, rotateBox, DIRS, DIR_NAMES, OPPOSITE, CONN, chestPartner } from '../world/mesher.js';
 import { blockDrops } from './crafting.js';
 import { events } from '../events.js';
 
@@ -92,6 +92,10 @@ registerShape('trapdoor', { collision: (n) => boxesOf(n) });
 registerShape('path', { collision: (n) => boxesOf(n) });
 registerShape('carpet', { collision: (n) => boxesOf(n) });
 registerShape('bed', { collision: () => [B(0, 0, 0, 16, 9, 16)] });
+// Coffres : caisse de 14 × 14 (le moraillon ne gêne pas), posés façade vers le joueur.
+// Double coffre : la caisse va jusqu'à la jointure (mesher.js).
+const chestBox = (n) => { const b = modelBoxes(def(n))[0]; return [[b[0], 0, b[2], b[3], 14 / 16, b[5]]]; };
+registerShape('chest', { collision: chestBox, selection: chestBox });
 registerShape('cactus', { collision: () => [B(1, 0, 1, 15, 15, 15)], selection: () => [B(1, 0, 1, 15, 16, 15)] });
 registerShape('bamboo', { collision: () => [B(5, 0, 5, 11, 16, 11)] });
 registerShape('lily', { collision: () => [B(1, 0, 1, 15, 1.5, 15)] });
@@ -418,6 +422,35 @@ registerPlacement('slab', (ctx) => {
     return placeDirect(ctx, [{ x: ctx.x, y: ctx.y, z: ctx.z, num: withState(here, { type: 'double' }) }]);
   }
   return one(ctx, withState(ctx.num, { type: upperHalf(ctx) ? 'top' : 'bottom' }));
+});
+
+// Pose : façade vers le joueur. À côté d'un coffre seul de la même sorte, tourné pareil, les deux
+// s'assemblent en double coffre (pas accroupi ; jamais pour le coffre d'Élise, qui n'a pas d'état `type`).
+registerPlacement('chest', (ctx) => {
+  remember(ctx);
+  const facing = OPPOSITE[lookFacing(ctx.yaw)];
+  const num = withState(ctx.num, { facing });
+  if (!def(num).base.states?.type || ctx.player?.sneaking) return one(ctx, num);
+  const r = { n: [1, 0], e: [0, 1], s: [-1, 0], w: [0, -1] }[facing];
+  for (const [sign, mine, theirs] of [[1, 'left', 'right'], [-1, 'right', 'left']]) {
+    const x = ctx.x + r[0] * sign, z = ctx.z + r[1] * sign;
+    const other = ctx.world?.getBlock(x, ctx.y, z);
+    const od = def(other);
+    if (od?.key === def(num).key && od.state.facing === facing && od.state.type === 'single') {
+      return [{ x: ctx.x, y: ctx.y, z: ctx.z, num: withState(num, { type: mine }) }, { x, y: ctx.y, z, num: withState(other, { type: theirs }), restate: true }];
+    }
+  }
+  return one(ctx, num);
+});
+
+// Moitié d'un double coffre dont la jumelle a disparu (cassée, déplacée) : redevient un coffre seul.
+registerNeighborUpdate('chest', ({ world, x, y, z, num }) => {
+  const p = chestPartner(def(num));
+  if (!p) return;
+  const o = def(world.getBlock(x + p[0], y, z + p[1]));
+  const back = chestPartner(o);
+  if (o?.key === def(num).key && back && back[0] === -p[0] && back[1] === -p[1]) return;
+  world.setBlock(x, y, z, withState(num, { type: 'single' }));
 });
 
 registerPlacement('stairs', (ctx) => {

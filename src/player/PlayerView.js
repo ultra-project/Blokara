@@ -6,6 +6,7 @@ import { buildModel, animateModel } from '../entity/models.js';
 import { BLOCK_DEFS, isSolid } from '../world/blocks.js';
 import { getItem } from '../items/items.js';
 import { buildHeldItem, tintHeldItem, disposeHeldItem } from './heldItem.js';
+import { addGlint, isEnchanted } from '../render/enchantGlint.js';
 import { applyArmor, tintArmor } from './armorModel.js';
 import { events } from '../events.js';
 import { BOW_FULL, CROSSBOW_LOAD } from '../gameplay/tir.js';
@@ -36,6 +37,13 @@ const GRIP_AT = { lance: 0.22, canne: 0.36 };
 const GRIP_ROT = { lance: [-1.3, -0.3, 0.55], default: [-0.78, -0.55, 0.3] };
 const BOW_ZOOM = 0.86;         // champ de vision à pleine tension de l'arc
 const smooth = (t) => t * t * (3 - 2 * t);
+/** Geste « prendre un objet » : la main plonge vite (0 → 1), puis ressort plus lentement. `t` va de 1 à 0. */
+export const rummageGrab = (t) => (t <= 0 ? 0 : t > 0.75 ? (1 - t) / 0.25 : Math.sin((t / 0.75) * Math.PI * 0.5));
+/** Blocs que l'on fouille en les ouvrant (coffres, malle, tonneau). */
+export function isRummaged(num) {
+  const d = BLOCK_DEFS[num];
+  return !!d && (d.model === 'chest' || d.key === 'tonneau');
+}
 const q1 = new THREE.Quaternion(), q2 = new THREE.Quaternion(), e1 = new THREE.Euler();
 const EQUIP_TIME = 0.22;       // s : l'objet descend puis remonte quand on change d'objet
 const SPRINT_FOV = 1.13;       // champ de vision élargi en sprint
@@ -163,6 +171,22 @@ export class PlayerView {
     this.heldFull = 0;
     this.drawShown = 0;
 
+    // Fouille d'un coffre (render/chestAnimations.js) : le joueur se penche et plonge les mains dedans
+    // tant que l'écran du coffre est ouvert ; chaque objet pris ou rangé est un geste de la main.
+    this.rummage = 0;          // 0..1, lissé
+    this.rummageOn = false;
+    this.chestAt = null;       // centre du coffre fouillé
+    this.grab = 0;             // 1 → 0 : la main plonge puis ressort
+    this.grabSide = 1;
+    events.on('container:open', (e) => {
+      if (!isRummaged(e.num)) return;
+      this.rummageOn = true;
+      const hs = e.halves ?? [e];
+      const mx = hs.reduce((a, h) => a + h.x, 0) / hs.length, mz = hs.reduce((a, h) => a + h.z, 0) / hs.length;
+      this.chestAt = { x: mx + 0.5, y: e.y + 0.6, z: mz + 0.5 };
+    });
+    events.on('container:close', () => { this.rummageOn = false; });
+    events.on('chest:rummage', () => { this.grab = 1; this.grabSide = -this.grabSide; });
     events.on('player:swing', (e) => this.startSwing(false, !!e?.hit));
     events.on('player:shoot', (e) => {
       this.kick = 1;
@@ -295,13 +319,21 @@ export class PlayerView {
     this.kick = Math.max(0, this.kick - dt * 5);
     this.releaseT += dt;
     this.updatePose(dt);
+    this.rummage = ease(this.rummage, this.rummageOn ? 1 : 0, Math.min(1, dt * (this.rummageOn ? 5 : 7)));
+    this.grab = Math.max(0, this.grab - dt * 2.6);
 
     // Changement d'objet tenu.
     const stack = p.selectedStack;
     const key = stack?.id ?? null;
+    const ench = isEnchanted(stack);
     if (key !== this.heldKey) {
       if (this.heldKey !== undefined && this.equip < 0.5) this.equip = Math.max(this.equip, 0.999);
       this.heldKey = key;
+      this.heldEnch = ench;
+      this.rebuildHeld();
+    } else if (ench !== !!this.heldEnch) {
+      // Même objet qui vient d'être enchanté (ou désenchanté à la meule) : on refait la lueur.
+      this.heldEnch = ench;
       this.rebuildHeld();
     }
     this.equip = Math.max(0, this.equip - dt / EQUIP_TIME);
@@ -384,11 +416,14 @@ export class PlayerView {
       this.rig.add(this.held1.group);
       this.handSocketL.add(this.held3.group);
       this.held3.group.scale.setScalar(0.78);
+      if (this.heldEnch) { addGlint(this.held1); addGlint(this.held3); }
       return;
     }
     this.held1 = buildHeldItem(this.heldKey);
     this.held3 = buildHeldItem(this.heldKey);
     if (this.held1.kind === 'none') { this.held1 = this.held3 = null; return; }
+    // Objet enchanté : lueur violette qui balaie l'objet (render/enchantGlint.js).
+    if (this.heldEnch) { addGlint(this.held1); addGlint(this.held3); }
     const tool = getItem(this.heldKey)?.tool;
     // Armes et outils : tenus au poing, bras visible ; le reste flotte devant soi comme avant.
     this.held1.wield = !!tool && !NOT_WIELDED.has(tool.type);
@@ -411,6 +446,10 @@ export class PlayerView {
       cam.rotateX(k[0] + sh * 0.012 * Math.sin(this.clock * 90) + rel * 0.012);
       cam.rotateY(k[1] + sh * 0.008 * Math.sin(this.clock * 70 + 1));
       cam.rotateZ(k[2]);
+      // Penché sur le coffre fouillé : le regard plonge un peu, petit hochement à chaque objet pris.
+      if (this.rummage > 0.001) {
+        cam.rotateX(-0.06 * smooth(this.rummage) - 0.025 * rummageGrab(this.grab));
+      }
       this.applyBlastShake(cam);
       return;
     }
@@ -463,14 +502,21 @@ export class PlayerView {
     if (!g.visible) { this.bodyYaw = p.yaw; return; }
     // Le corps suit le regard avec retard (et tout de suite quand on marche).
     if (p.vehicle?.saddled) this.bodyYaw = p.vehicle.yaw + Math.PI; // en selle : face à l'encolure
+    // En fouillant, le corps se tourne vers le coffre (la tête suit toujours le regard).
+    if (this.rummage > 0.01 && this.chestAt) {
+      const want = Math.atan2(-(this.chestAt.x - p.position.x), -(this.chestAt.z - p.position.z));
+      const d = Math.atan2(Math.sin(want - this.bodyYaw), Math.cos(want - this.bodyYaw));
+      this.bodyYaw += d * Math.min(1, dt * 8) * this.rummage;
+    }
     let diff = Math.atan2(Math.sin(p.yaw - this.bodyYaw), Math.cos(p.yaw - this.bodyYaw));
     const limit = 0.9;
-    if (Math.abs(diff) > limit) { this.bodyYaw += diff - Math.sign(diff) * limit; diff = Math.sign(diff) * limit; }
+    if (Math.abs(diff) > limit && this.rummage < 0.5) { this.bodyYaw += diff - Math.sign(diff) * limit; diff = Math.sign(diff) * limit; }
     const turn = Math.min(1, dt * (this.walkAmount > 0.1 ? 10 : 2));
     this.bodyYaw += diff * turn;
     diff = Math.atan2(Math.sin(p.yaw - this.bodyYaw), Math.cos(p.yaw - this.bodyYaw));
     g.position.copy(p.position);
     if (p.sneaking) g.position.y -= 0.12;
+    g.position.y -= 0.1 * smooth(this.rummage); // genoux un peu fléchis au-dessus du coffre
     g.rotation.set(0, this.bodyYaw + Math.PI, 0);
     animateModel(this.model, {
       walk: this.walkDist * 2.4, amount: this.walkAmount * (p.sprinting ? 1.3 : 1),
@@ -484,6 +530,7 @@ export class PlayerView {
       bowRelease: releaseFollow(this.releaseT) * this.releasePower,
       load: this.pose.load * (1 + Math.sin(time * 30) * 0.04), block: this.pose.block,
       ride: p.vehicle?.saddled ? 1 : 0,
+      rummage: smooth(this.rummage), grab: rummageGrab(this.grab), grabSide: this.grabSide,
     });
     const k = 0.22 + 0.9 * this.light;
     this.model.material.color.setScalar(k);
@@ -574,6 +621,9 @@ export class PlayerView {
     x = ease(x, 0.16, P.drink); y = ease(y, -0.2 + Math.abs(shake(0.03, 9)), P.drink); z = ease(z, -0.55, P.drink);
     rx += 0.95 * P.drink;
 
+    // Fouille : voir reachIntoChest (le bras part de l'épaule et plonge dans le coffre).
+    const R = smooth(this.rummage);
+
     // Arc : de la hanche à la ligne de visée ; la main d'arc pousse pendant que l'autre tire ; à pleine
     // tension le bras fatigue et tremble ; à la décoche l'arc part en avant et bascule.
     const rel = releaseFollow(this.releaseT) * this.releasePower;
@@ -607,6 +657,7 @@ export class PlayerView {
     this.armHolder.visible = !held;
     this.armR1.visible = false;
     this.armL1.visible = false;
+    if (this.reachIntoChest(R, time)) return;
     if (held && bow) this.updateBow1(held, rel);
     else if (held) {
       const g = held.group;
@@ -663,6 +714,40 @@ export class PlayerView {
     else if (held) tintHeldItem(held, k);
     this.armMaterial.color.setScalar(k);
     this.weaponArmMaterial.color.setScalar(k);
+  }
+
+  /**
+   * Fouille à la 1re personne : l'objet tenu disparaît, le bras droit part de l'épaule (hors de l'écran,
+   * en bas à droite) et la main plonge dans l'ouverture du coffre, là où on la voit à l'écran ; elle
+   * remue, et chaque objet pris la fait plonger plus bas puis ressortir. Rend vrai si le bras est posé.
+   */
+  reachIntoChest(R, time) {
+    if (R < 0.02 || !this.chestAt) return false;
+    // Ouverture du coffre à l'écran (caméra du monde), reportée à faible profondeur dans la scène de la
+    // main : le bras, plus long que la moitié de l'écran à cette distance, sort toujours par le bas.
+    this.camera.updateMatrixWorld();
+    _v4.set(this.chestAt.x, this.chestAt.y, this.chestAt.z).project(this.camera);
+    if (_v4.z > 1 || Math.abs(_v4.x) > 1.3 || Math.abs(_v4.y) > 1.3) return false;
+    const depth = 0.32;
+    const ty = Math.tan((this.handCamera.fov * Math.PI) / 360);
+    const g = rummageGrab(this.grab);
+    const dig = Math.sin(time * 7.5), dig2 = Math.sin(time * 3.7 + 1.1);
+    const hand = _v3.set(_v4.x * ty * this.handCamera.aspect * depth, _v4.y * ty * depth, -depth);
+    // Repos : la main sort de l'écran par le bas ; fouille : elle monte jusqu'à l'ouverture et remue.
+    hand.y += (1 - R) * -0.3 + Math.abs(dig) * 0.012 - g * 0.03;
+    hand.x += dig2 * 0.02 - g * 0.012 * this.grabSide;
+    hand.z -= g * 0.03;
+    const shoulder = _v2.set(0.26, -0.38, 0.3);
+    this.rig.visible = false;
+    this.armR1.visible = true;
+    this.armR1.scale.setScalar(0.38);
+    this.placeArm(this.armR1, hand.clone(), shoulder.clone(), _v1.set(-0.3, 0, -1).normalize());
+    this.armR1.rotateY(dig * 0.15); // le poignet tourne en fouillant
+    this.copyWorldLights();
+    const k = 0.22 + 0.9 * this.light;
+    this.armMaterial.color.setScalar(k);
+    this.weaponArmMaterial.color.setScalar(k);
+    return true;
   }
 
   /** Arc à la 1re personne : branches, corde tirée par la main droite, flèche encochée, décoche. */

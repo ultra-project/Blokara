@@ -18,6 +18,10 @@ let terrainMaterial = null;
 export function setTerrainMaterial(material) {
   terrainMaterial = material;
 }
+/** Matériau « local » du terrain (null hors navigateur) : coffres animés (render/chestAnimations.js). */
+export function getTerrainMaterial() {
+  return terrainMaterial;
+}
 
 const terrainGeos = new Map();
 function terrainGeometry(num) {

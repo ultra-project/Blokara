@@ -634,6 +634,42 @@ export function talismanSound(ctx, out, t) {
   return 2.2;
 }
 
+/**
+ * Enchantement : souffle qui aspire (0,55 s, comme les runes qui affluent), puis accord mystérieux
+ * (lydien) en verre chantant, grave sourd et pluie de clochettes qui s'éteignent en écho.
+ * `power` 0..1 : plus l'offre est chère, plus l'accord est riche.
+ */
+export function enchantSound(ctx, out, t, p = {}) {
+  const power = p.power ?? 0.5;
+  const charge = 0.55;
+  // Aspiration : bruit rose dont le filtre monte.
+  const n = noise(ctx, t, charge + 0.15, 'pink');
+  const f = filter(ctx, 'bandpass', 400, 2.2);
+  f.frequency.setValueAtTime(300, t);
+  f.frequency.exponentialRampToValueAtTime(3800, t + charge);
+  n.connect(f).connect(envASR(ctx, t, charge * 0.8, 0.05, 0.1, 0.32)).connect(out);
+  const r = t + charge;
+  // Coup sourd de la libération.
+  sweepOsc(ctx, r, 'sine', 140, 48, 0.9).connect(envAD(ctx, r, 0.005, 0.8, 0.55)).connect(out);
+  // Accord lydien (do, mi, fa#, sol, si, ré) en sinus doublés légèrement désaccordés : verre chantant.
+  const notes = [60, 64, 66, 67, 71, 74, 78].slice(0, 4 + Math.round(power * 3));
+  notes.forEach((m, i) => {
+    const fr = 440 * 2 ** ((m - 69) / 12);
+    for (const det of [0.997, 1.004]) {
+      const o = ctx.createOscillator(); o.type = i % 2 ? 'triangle' : 'sine'; o.frequency.value = fr * det;
+      o.connect(envASR(ctx, r + i * 0.025, 0.02, 0.5, 1.5, 0.07)).connect(out);
+      o.start(r); o.stop(r + 2.2);
+    }
+  });
+  // Clochettes qui tombent en pluie.
+  for (let i = 0; i < 10 + Math.round(power * 8); i++) {
+    const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = rand(1600, 4200);
+    const s = r + 0.05 + i * rand(0.05, 0.1);
+    o.connect(envAD(ctx, s, 0.002, 0.35, 0.05)).connect(out); o.start(s); o.stop(s + 0.4);
+  }
+  return charge + 2.3;
+}
+
 /** Corne d'appel : note grave et longue, un peu rauque, qui monte légèrement puis retombe. */
 export function hornSound(ctx, out, t) {
   const base = rand(150, 175);
@@ -894,6 +930,53 @@ export function inkSound(ctx, out, t) {
   noise(ctx, t, 0.4, 'pink').connect(f).connect(envAD(ctx, t, 0.01, 0.35, 0.45)).connect(out);
   for (let i = 0; i < 4; i++) bubble(ctx, out, t + 0.05 + i * rand(0.04, 0.08), rand(300, 700), 0.12);
   return 0.5;
+}
+
+// --- Coffres -------------------------------------------------------------------------------------
+// style : 0 chêne, 1 piégé, 2 malle de cuir, 3 cuivre, 4 Élise ; -1 tonneau.
+
+function ping(ctx, out, t, f, decay, peak, type = 'sine') {
+  const o = ctx.createOscillator(); o.type = type; o.frequency.value = f;
+  o.connect(envAD(ctx, t, 0.002, decay, peak)).connect(out);
+  o.start(t); o.stop(t + decay + 0.05);
+}
+
+/** Coffre qui s'ouvre : le moraillon claque, les charnières grincent, un souffle sort du coffre. */
+export function chestOpenSound(ctx, out, t, { style = 0 } = {}) {
+  const leather = style === 2;
+  // Moraillon.
+  noise(ctx, t, 0.04).connect(filter(ctx, 'highpass', leather ? 900 : 2200, 0.8)).connect(envAD(ctx, t, 0.001, 0.035, leather ? 0.25 : 0.45)).connect(out);
+  ping(ctx, out, t + 0.004, leather ? rand(1300, 1500) : rand(2300, 2700), 0.09, leather ? 0.08 : 0.12);
+  // Grincement des charnières (le cuir craque plus bas).
+  const s = t + 0.07;
+  const creak = sweepOsc(ctx, s, 'sawtooth', leather ? 120 : 170, leather ? 190 : 330, 0.34);
+  const wob = ctx.createOscillator(); wob.frequency.value = rand(26, 34);
+  const wobGain = ctx.createGain(); wobGain.gain.value = 18;
+  wob.connect(wobGain).connect(creak.frequency); wob.start(s); wob.stop(s + 0.4);
+  creak.connect(filter(ctx, 'bandpass', leather ? 700 : 1100, 3)).connect(envASR(ctx, s, 0.05, 0.18, 0.12, style === 3 ? 0.05 : 0.11)).connect(out);
+  // Souffle de l'ouverture.
+  const air = filter(ctx, 'lowpass', 500, 0.7);
+  air.frequency.setValueAtTime(500, s);
+  air.frequency.linearRampToValueAtTime(2200, s + 0.3);
+  noise(ctx, s, 0.45, 'pink').connect(air).connect(envASR(ctx, s, 0.12, 0.08, 0.25, 0.16)).connect(out);
+  // Cuivre : la tôle sonne ; Élise : carillon cristallin.
+  if (style === 3) { ping(ctx, out, s, rand(880, 940), 0.7, 0.06, 'triangle'); ping(ctx, out, s, rand(1310, 1380), 0.5, 0.04); }
+  if (style === 4) [88, 92, 95, 100].forEach((m, i) => ping(ctx, out, s + i * 0.06, 440 * 2 ** ((m - 69) / 12), 0.6, 0.07, 'triangle'));
+  return 0.8;
+}
+
+/** Couvercle qui retombe : coup sourd du bois (plus fort selon la vitesse), cliquetis du moraillon. */
+export function chestSlamSound(ctx, out, t, { style = 0, force = 4 } = {}) {
+  const k = Math.min(1.2, 0.45 + force / 8);
+  sweepOsc(ctx, t, 'sine', style === 2 ? 120 : 150, 50, 0.2).connect(envAD(ctx, t, 0.002, 0.18, 0.6 * k)).connect(out);
+  noise(ctx, t, 0.12, 'pink').connect(filter(ctx, 'lowpass', style === 2 ? 500 : 900, 1)).connect(envAD(ctx, t, 0.001, 0.1, 0.5 * k)).connect(out);
+  if (style !== 2) {
+    noise(ctx, t + 0.045, 0.03).connect(filter(ctx, 'highpass', 2500, 0.8)).connect(envAD(ctx, t + 0.045, 0.001, 0.025, 0.3 * k)).connect(out);
+    ping(ctx, out, t + 0.05, rand(2000, 2400), 0.07, 0.08 * k);
+  }
+  if (style === 3) { ping(ctx, out, t, rand(620, 680), 0.9, 0.09 * k, 'triangle'); ping(ctx, out, t, rand(1010, 1080), 0.6, 0.05 * k); }
+  if (style === 4) ping(ctx, out, t, 440 * 2 ** ((76 - 69) / 12), 0.8, 0.06, 'triangle');
+  return 0.9;
 }
 
 // --- Commerce ---------------------------------------------------------------------------------------------

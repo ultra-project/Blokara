@@ -67,6 +67,7 @@ const SOLIDISH = new Uint8Array(BLOCK_COUNT);   // retient le liquide (ne tire p
 const FALLING = new Uint8Array(BLOCK_COUNT);    // liquide qui tombe (colonne pleine)
 const WOOD = new Uint8Array(BLOCK_COUNT);       // essence de bois (motifs planches et portes), 0 = chêne
 const FRONT = new Uint8Array(BLOCK_COUNT).fill(255); // face avant (bouche des fourneaux), 255 = aucune
+const BARREL_AXIS = new Uint8Array(BLOCK_COUNT).fill(255); // tonneau : axe 0 = y, 1 = x, 2 = z ; 255 = pas un tonneau
 /** Essences de bois, dans l'ordre des variantes du shader (TerrainMaterial.js). */
 export const ESSENCES = ['chene', 'epicea', 'bouleau', 'acajou', 'acacia', 'chene_noir', 'cerisier'];
 const essenceOf = (key) => {
@@ -99,6 +100,11 @@ for (let i = 0; i < BLOCK_COUNT; i++) {
   }
   if (SPRITE_MODELS.has(d.model)) SPRITE_TILE[i] = spriteCount++;
   // Fourneaux : variante = 4 × sorte (fourneau, haut fourneau, fumoir) + 2 × allumé (+1 sur la face avant).
+  // Tonneau : fonds sur les faces dans l'axe de `facing` (couvercle devant), douelles le long de l'axe.
+  if (d.key === 'tonneau') {
+    BARREL_AXIS[i] = d.state.facing === 'up' || d.state.facing === 'down' ? 0 : d.state.facing === 'e' || d.state.facing === 'w' ? 1 : 2;
+    FRONT[i] = { up: 0, down: 1, e: 2, w: 3, s: 4, n: 5 }[d.state.facing] ?? 0;
+  }
   if (d.pattern === 'furnace') {
     WOOD[i] = 4 * Math.max(0, ['fourneau', 'haut_fourneau', 'fumoir'].indexOf(d.key)) + (d.state.lit ? 2 : 0);
     FRONT[i] = { n: 5, e: 2, s: 4, w: 3 }[d.state.facing] ?? 5;
@@ -431,6 +437,15 @@ function computeBoxes(def, conn) {
       return rotateAll([B(2, 0, 6, 4, 12, 10, 'handle'), B(12, 0, 6, 14, 12, 10, 'handle'), B(4, 4, 2, 12, 16, 14, 'stone')], st.facing);
     case 'anvil':
       return rotateAll([B(2, 0, 2, 14, 4, 14), B(4, 4, 3, 12, 5, 13), B(6, 5, 4, 10, 10, 12), B(3, 10, 0, 13, 16, 16)], st.facing);
+    case 'chest': {
+      // Coffre (décrit pour `facing = n`, façade au nord) : caisse de 14 × 10 × 14, couvercle de 4 de
+      // haut par-dessus, moraillon qui pend du couvercle sur la façade. Rendu : chestBoxesOpen et pushModel.
+      // Double coffre : 'left' a sa moitié jumelle du côté +x (dans ce repère), 'right' du côté −x ; la
+      // caisse va jusqu'au bord commun et le moraillon est à cheval sur la jointure.
+      if (st.type === 'left') return rotateAll([B(1, 0, 1, 16, 10, 15, 'cbody'), B(1, 10, 1, 16, 14, 15, 'clid'), B(15, 7, 0.2, 16, 11, 1, 'clatch')], st.facing);
+      if (st.type === 'right') return rotateAll([B(0, 0, 1, 15, 10, 15, 'cbody'), B(0, 10, 1, 15, 14, 15, 'clid'), B(0, 7, 0.2, 1, 11, 1, 'clatch')], st.facing);
+      return rotateAll([B(1, 0, 1, 15, 10, 15, 'cbody'), B(1, 10, 1, 15, 14, 15, 'clid'), B(7, 7, 0.2, 9, 11, 1, 'clatch')], st.facing);
+    }
     case 'lectern': {
       const out = [B(0, 0, 0, 16, 2, 16), B(4, 2, 4, 12, 13, 12), B(1, 13, 1, 15, 15, 15), B(1, 15, 12, 15, 16, 15)];
       if (st.livre) out.push(B(3, 15, 3, 13, 16, 12, 'book'));
@@ -627,7 +642,16 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
             type = end ? FACE_TOP : FACE_SIDE;
             if (!end && (axis === 1 || dx !== 0)) pat += VARIANT; // fil du bois tourné
           }
-          pat += VARIANT * (WOOD[id] + (FRONT[id] === f ? 1 : 0));
+          if (BARREL_AXIS[id] !== 255) {
+            // Tonneau (motif foin, style 3 = douelles, 4 = fond avec bonde) : variante = 2 × style + douelles
+            // tournées (le fil du bois suit l'axe du tonneau dans le plan de la face).
+            const ba = BARREL_AXIS[id];
+            const end = ba === 0 ? dy !== 0 : ba === 1 ? dx !== 0 : dz !== 0;
+            which = end ? 'top' : 'side';
+            type = end ? FACE_TOP : FACE_SIDE;
+            const rot = !end && (ba === 1 || (ba === 2 && dx !== 0));
+            pat = def.patternId + VARIANT * (end ? (FRONT[id] === f ? 8 : 6) : 6 + (rot ? 1 : 0));
+          } else pat += VARIANT * (WOOD[id] + (FRONT[id] === f ? 1 : 0));
           const base = def[which];
           const start = solid.pos.length / 3;
           const bx = x + dx, by = y + dy, bz = z + dz;
@@ -790,6 +814,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
         pushBox(t, def, x, y, z, b, tint, color ? { color, pattern, variant: glow ? GLOW_VARIANT : 0, type: glow ? FACE_FLAME : undefined } : undefined);
       }
       return;
+    case 'chest': pushChest(t, def, x, y, z, tint); return;
     case 'stonecutter': case 'grindstone': case 'anvil': case 'lectern': case 'cauldron': case 'bell':
     case 'campfire': case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
@@ -942,6 +967,74 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     default:
       for (const b of modelBoxes(def)) pushBox(t, def, x, y, z, b, tint, undefined);
+  }
+}
+
+// --- Coffres -------------------------------------------------------------------------------------
+// Variante envoyée au shader (motif P_CHEST) : 8 × style + rôle de la face.
+//   style : 0 coffre en chêne cerclé de fer, 1 coffre piégé, 2 malle de voyage (cuir et laiton),
+//           3 coffre en cuivre (tôles rivetées), 4 coffre d'Élise (pierre sombre, gravures lumineuses)
+//   rôle  : 0 côté de la caisse, 1 façade de la caisse, 2 côté du couvercle, 3 façade du couvercle,
+//           4 moraillon, 5 intérieur (planches dans l'ombre), 6 tranche des parois (coffre ouvert)
+// + 40 × jointure d'un double coffre (côté de la moitié jumelle) : 0 aucune, 1 +x, 2 −x, 3 +z, 4 −z.
+export const CHEST_ROLE = { body: 0, front: 1, lid: 2, lidFront: 3, latch: 4, inside: 5, rim: 6 };
+/** Direction (dx, dz) de la moitié jumelle d'un double coffre, ou null. */
+export function chestPartner(def) {
+  const t = def?.state?.type;
+  if (def?.model !== 'chest' || !t || t === 'single') return null;
+  const r = { n: [1, 0], e: [0, 1], s: [-1, 0], w: [0, -1] }[def.state.facing] ?? [1, 0];
+  return t === 'left' ? r : [0 - r[0], 0 - r[1]];
+}
+const JOIN_CODE = (p) => (!p ? 0 : p[0] > 0 ? 1 : p[0] < 0 ? 2 : p[1] > 0 ? 3 : 4);
+export function chestStyle(key) {
+  if (key === 'coffre_piege') return 1;
+  if (key === 'malle_voyage') return 2;
+  if (key.startsWith('coffre_cuivre')) return 3;
+  if (key === 'coffre_elise') return 4;
+  return 0;
+}
+/** Index de face (FACES) de la façade d'un bloc orienté. */
+export const FRONT_FACE = { n: 5, e: 2, s: 4, w: 3 };
+const INNER_FACE = [4, 5, 2, 3]; // parois nord, sud, ouest, est : face tournée vers l'intérieur
+let chestOpenMeshing = false;
+/**
+ * Maillage « ouvert » des coffres (animation d'ouverture, render/chestAnimations.js) : la caisse est
+ * creuse (quatre parois et un fond), le dessous du couvercle est visible. Seulement hors des chunks.
+ */
+export function setChestOpenMeshing(on) { chestOpenMeshing = !!on; }
+
+function pushChest(t, def, x, y, z, tint) {
+  const st = def.state;
+  const front = FRONT_FACE[st.facing] ?? 5;
+  const partner = chestPartner(def);
+  const base = 8 * chestStyle(def.key) + 40 * JOIN_CODE(partner);
+  // Paroi intérieure du côté de la moitié jumelle : absente (une seule grande caisse).
+  const joinWall = !partner ? -1 : partner[0] < 0 ? 2 : partner[0] > 0 ? 3 : partner[1] < 0 ? 0 : 1;
+  for (const b of modelBoxes(def)) {
+    if (b[6] === 'clatch') { pushBox(t, def, x, y, z, b, tint, { variant: base + CHEST_ROLE.latch }); continue; }
+    if (b[6] === 'clid') {
+      // Dessous du couvercle : caché coffre fermé ; planches de l'intérieur coffre ouvert.
+      pushBox(t, def, x, y, z, b, tint, {
+        skip: chestOpenMeshing ? 0 : 2,
+        variant: (f) => base + (f === 1 ? CHEST_ROLE.inside : f === front ? CHEST_ROLE.lidFront : CHEST_ROLE.lid),
+      });
+      continue;
+    }
+    const sideRole = (f) => base + (f === front ? CHEST_ROLE.front : CHEST_ROLE.body);
+    if (!chestOpenMeshing) { pushBox(t, def, x, y, z, b, tint, { skip: 1, variant: sideRole }); continue; }
+    // Caisse ouverte : quatre parois d'un seizième, un fond, l'intérieur en planches sombres.
+    const [x0, y0, z0, x1, y1, z1] = b, w = 1 / 16;
+    // Le fond va jusqu'à la jointure.
+    const fx0 = joinWall === 2 ? x0 : x0 + w, fx1 = joinWall === 3 ? x1 : x1 - w;
+    const fz0 = joinWall === 0 ? z0 : z0 + w, fz1 = joinWall === 1 ? z1 : z1 - w;
+    const walls = [[x0, y0, z0, x1, y1, z0 + w], [x0, y0, z1 - w, x1, y1, z1],
+      [x0, y0, z0 + w, x0 + w, y1, z1 - w], [x1 - w, y0, z0 + w, x1, y1, z1 - w]];
+    walls.forEach((wb, i) => i !== joinWall && pushBox(t, def, x, y, z, wb, tint, {
+      variant: (f) => (f === INNER_FACE[i] ? base + CHEST_ROLE.inside : f === 0 ? base + CHEST_ROLE.rim : sideRole(f)),
+    }));
+    pushBox(t, def, x, y, z, [fx0, y0, fz0, fx1, y0 + w, fz1], tint, {
+      skip: 0b111100, variant: (f) => base + (f === 0 ? CHEST_ROLE.inside : CHEST_ROLE.body),
+    });
   }
 }
 

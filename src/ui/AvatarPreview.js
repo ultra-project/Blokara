@@ -5,6 +5,7 @@ import * as THREE from 'three';
 import { buildModel, animateModel } from '../entity/models.js';
 import { applyArmor } from '../player/armorModel.js';
 import { buildHeldItem, disposeHeldItem } from '../player/heldItem.js';
+import { addGlint, glintWarmObject, isEnchanted } from '../render/enchantGlint.js';
 import { placeInHand } from '../player/PlayerView.js';
 import { guardShaders, warmUp } from '../render/shaderGuard.js';
 
@@ -16,6 +17,7 @@ export function previewWarmObjects() {
     held.setLight?.(1, 0);
     if (held.kind !== 'none') objs.push(held.group);
   }
+  objs.push(glintWarmObject()); // lueur des objets enchantés
   const dummy = buildModel('joueur');
   applyArmor(dummy, [{ id: 'casque_fer' }, { id: 'plastron_fer' }, null, null]);
   objs.push(dummy.group);
@@ -96,12 +98,14 @@ export class AvatarPreview {
     const p = this.player;
     applyArmor(this.model, p.armor.slots);
     const key = p.selectedStack?.id ?? null;
-    if (key !== this.heldKey) {
+    const ench = isEnchanted(p.selectedStack);
+    if (key !== this.heldKey || ench !== this.heldEnch) {
       this.heldKey = key;
+      this.heldEnch = ench;
       disposeHeldItem(this.held);
       this.held = key ? buildHeldItem(key) : null;
       if (this.held?.kind === 'none') this.held = null;
-      if (this.held) { placeInHand(this.held); this.socket.add(this.held.group); this.held.setLight?.(1, 0); }
+      if (this.held) { if (ench) addGlint(this.held); placeInHand(this.held); this.socket.add(this.held.group); this.held.setLight?.(1, 0); }
     }
 
     // La tête suit la souris (repère : centre du canevas), le corps un peu.

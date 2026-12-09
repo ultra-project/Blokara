@@ -10,6 +10,7 @@ import { CONTAINER_TYPES } from '../gameplay/BlockEntities.js';
 import { stationOf } from '../gameplay/stations.js';
 import { collisionBoxes, selectionBoxes, placementFor, useBlock, blockBroken } from '../world/behaviors.js';
 import { events } from '../events.js';
+import { chestPartner } from '../world/mesher.js';
 import { Experience } from '../gameplay/xp.js';
 import { bedRespawnSpot } from '../gameplay/sleep.js';
 import { useItem, DEATH_SAVERS } from '../gameplay/itemUse.js';
@@ -686,9 +687,11 @@ export class Player {
       const station = stationOf(tg.id);
       if (station) { this.onOpenScreen(station, { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z }); return; }
       if (CONTAINER_TYPES[tg.id] && this.blockEntities) {
-        const be = this.blockEntities.ensure(tg.pos.x, tg.pos.y, tg.pos.z, tg.id);
+        let be = this.blockEntities.ensure(tg.pos.x, tg.pos.y, tg.pos.z, tg.id);
+        const halves = this.doubleChestHalves(tg.pos, tg.id, be);
+        if (halves) be = doubleChest(halves, BLOCK_DEFS[tg.id].key);
         this.onOpenScreen(be.type, be);
-        events.emit('container:open', { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id, be, world: this.world });
+        events.emit('container:open', { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z, num: tg.id, be, halves, world: this.world });
         return;
       }
     }
@@ -863,6 +866,8 @@ export class Player {
     const a = this.aabb();
     for (const w of writes) {
       if (w.y < MIN_Y || w.y > MAX_Y) return;
+      // Changement d'état d'un bloc déjà là (moitié d'un grand coffre) : rien à remplacer.
+      if (w.restate) continue;
       const existing = this.world.getBlock(w.x, w.y, w.z);
       if (existing !== BLOCK.AIR && !isLiquid(existing) && !BLOCK_DEFS[existing].replaceable) return;
       for (const b of collisionBoxes(w.num)) {
@@ -870,7 +875,7 @@ export class Player {
       }
     }
     for (const w of writes) if (!this.world.setBlock(w.x, w.y, w.z, w.num)) return;
-    for (const w of writes) events.emit('block:place', { x: w.x, y: w.y, z: w.z, num: w.num, by: 'player', world: this.world });
+    for (const w of writes) if (!w.restate) events.emit('block:place', { x: w.x, y: w.y, z: w.z, num: w.num, by: 'player', world: this.world });
     if (this.blockEntities && CONTAINER_TYPES[block]) {
       const be = this.blockEntities.ensure(p.x, p.y, p.z, block, { placed: true });
       const packed = this.selectedStack?.contents;
@@ -1238,3 +1243,49 @@ function raycastVoxels(world, origin, dir, maxDist, liquids = false) {
   }
   return null;
 }
+
+/**
+ * Grand coffre : les 54 cases des deux moitiés vues comme un seul tableau.
+ * La moitié « right » (à gauche vue de face) vient en premier, comme à l'écran.
+ */
+export function doubleChest(halves, key) {
+  const parts = halves.map((h) => h.be);
+  const at = (i) => (i < 27 ? [parts[0].slots, i] : [parts[1].slots, i - 27]);
+  const slots = new Proxy([], {
+    get(_t, p) {
+      if (p === 'length') return 54;
+      if (typeof p === 'string' && /^\d+$/.test(p)) { const [a, i] = at(+p); return a[i] ?? null; }
+      if (p === Symbol.iterator) return function* () { for (let i = 0; i < 54; i++) { const [a, j] = at(i); yield a[j] ?? null; } };
+      const arr = Array.from({ length: 54 }, (_, i) => { const [a, j] = at(i); return a[j] ?? null; });
+      const v = arr[p];
+      return typeof v === 'function' ? v.bind(arr) : v;
+    },
+    set(_t, p, v) {
+      if (typeof p === 'string' && /^\d+$/.test(p)) { const [a, i] = at(+p); a[i] = v; return true; }
+      return true;
+    },
+    has(_t, p) { return p === 'length' || (typeof p === 'string' && /^\d+$/.test(p) && +p < 54); },
+    ownKeys() { return [...Array.from({ length: 54 }, (_, i) => String(i)), 'length']; },
+    getOwnPropertyDescriptor(_t, p) {
+      if (p === 'length') return { value: 54, writable: true, enumerable: false, configurable: false };
+      if (typeof p === 'string' && /^\d+$/.test(p) && +p < 54) { const [a, i] = at(+p); return { value: a[i] ?? null, writable: true, enumerable: true, configurable: true }; }
+      return undefined;
+    },
+  });
+  return { type: 'coffre', block: key, slots, double: true, parts };
+}
+
+/** Les deux moitiés d'un double coffre ([right, left]) ou null pour un coffre seul. */
+Player.prototype.doubleChestHalves = function (pos, num, be) {
+  const d = BLOCK_DEFS[num];
+  const p = chestPartner(d);
+  if (!p) return null;
+  const ox = pos.x + p[0], oz = pos.z + p[1];
+  const on = this.world.getBlock(ox, pos.y, oz);
+  const od = BLOCK_DEFS[on];
+  const back = chestPartner(od);
+  if (od?.key !== d.key || !back || back[0] !== -p[0] || back[1] !== -p[1]) return null;
+  const other = { x: ox, y: pos.y, z: oz, num: on, be: this.blockEntities.ensure(ox, pos.y, oz, on) };
+  const mine = { x: pos.x, y: pos.y, z: pos.z, num, be };
+  return d.state.type === 'right' ? [mine, other] : [other, mine];
+};

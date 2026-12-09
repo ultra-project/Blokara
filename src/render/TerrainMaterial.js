@@ -261,6 +261,165 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         bool inRect(vec2 f, vec2 lo, vec2 hi) {
           return f.x > lo.x && f.x < hi.x && f.y > lo.y && f.y < hi.y;
         }
+        // Coffres (motif P_CHEST, voir mesher.js pushChest) : couleur finale (rgb) et émission (a) d'un
+        // pixel. style : chêne cerclé de fer, piégé, malle de cuir, cuivre riveté, Élise. role : face de
+        // la caisse, du couvercle, moraillon, intérieur, tranche. Caisse : pixels 1..14 de large, 0..9
+        // de haut ; couvercle : 10..13.
+        vec4 chestTexel(float style, float role, float join, float face, vec2 p, vec2 cell, vec3 base) {
+          float g = hash21(p + cell * 7.13);
+          bool side = face == 2.0, top = face == 0.0;
+          bool lid = role == 2.0 || role == 3.0, front = role == 1.0 || role == 3.0;
+          float x = p.x, y = p.y;
+          // Double coffre (join : moitié jumelle en +x, −x, +z, −z) : coordonnées sur les deux moitiés,
+          // de 1 à 30, pour que coins, sangles et serrure se placent sur le grand coffre entier.
+          float Wx = 14.0, Wy = 14.0;
+          if (join > 0.0) {
+            bool alongX = join < 2.5;
+            float shift = (join == 2.0 || join == 4.0) ? 16.0 : 0.0;
+            bool nx = abs(vFaceNormal.x) > 0.5;
+            if (top || face == 1.0) { if (alongX) { x += shift; Wx = 30.0; } else { y += shift; Wy = 30.0; } }
+            else if (alongX != nx) { x += shift; Wx = 30.0; }
+          }
+          float ex = min(x - 1.0, Wx - x);                // 0 sur les colonnes du bord
+          float ey = top || face == 1.0 ? min(y - 1.0, Wy - y) : 99.0;
+          float cx = x - (Wx + 1.0) * 0.5;                // 0 au milieu (serrure)
+          vec3 iron = vec3(0.3, 0.3, 0.33), ironHi = vec3(0.62, 0.62, 0.66), ironDk = vec3(0.14, 0.14, 0.16);
+          vec3 brass = vec3(0.86, 0.66, 0.26), brassDk = vec3(0.52, 0.36, 0.12);
+          float pulse = 0.75 + 0.25 * sin(uTime * 2.2 + cell.x * 0.7 + cell.y * 1.3);
+          vec3 rune = vec3(0.32, 0.98, 0.86);
+          vec3 c = base;
+          float emit = 0.0;
+
+          // --- Moraillon ---------------------------------------------------------------------------
+          if (role == 4.0) {
+            if (style == 4.0) return vec4(rune * (0.75 + 0.35 * pulse), 1.1 * pulse);
+            vec3 m = style == 2.0 ? brass : style == 3.0 ? base * 0.72 : iron;
+            if (style == 1.0) m = vec3(0.46, 0.13, 0.11);
+            float hi = side && y >= 10.0 ? 1.45 : side && y <= 7.0 ? 0.7 : top ? 1.3 : 1.0;
+            if (side && y == 8.0 && style != 2.0) return vec4(ironDk, 0.0); // fente de la serrure
+            return vec4(m * hi * mix(0.94, 1.06, g), 0.0);
+          }
+
+          // --- Intérieur ---------------------------------------------------------------------------
+          if (role == 5.0) {
+            float depth = side ? 0.55 + 0.45 * clamp(y / 9.0, 0.0, 1.0) : face == 1.0 ? 0.8 : 0.5;
+            if (style == 2.0) {
+              // Malle : doublure de velours bordeaux capitonnée en losanges, boutons dorés.
+              vec3 vel = vec3(0.34, 0.07, 0.12);
+              vec2 q = vec2(x + y, x - y);
+              float seam = (mod(q.x, 6.0) == 0.0 || mod(q.y, 6.0) == 0.0) ? 0.62 : 1.0;
+              if (mod(q.x, 6.0) == 0.0 && mod(q.y, 6.0) == 0.0) return vec4(brass * depth, 0.0);
+              return vec4(vel * seam * depth * mix(0.9, 1.1, g), 0.0);
+            }
+            if (style == 3.0) return vec4(base * 0.4 * depth * (mod(x + y, 7.0) < 1.0 ? 1.25 : 1.0), 0.0);
+            if (style == 4.0) {
+              float spark = step(0.965, hash21(p + cell * 3.1 + floor(uTime * 1.5)));
+              return vec4(mix(base * 0.5 * depth, rune, spark * 0.8), spark * 1.2);
+            }
+            // Bois : planches verticales dans l'ombre, joints sombres.
+            float boardIn = side ? x : y;
+            float seamIn = mod(boardIn, 3.0) == 0.0 ? 0.62 : 1.0;
+            float streak = 0.88 + 0.2 * hash21(vec2(floor(boardIn / 3.0), floor((side ? y : x) / 4.0)) + cell);
+            return vec4(base * 0.5 * depth * seamIn * streak * mix(0.93, 1.07, g), 0.0);
+          }
+          // --- Tranche des parois (coffre ouvert) -------------------------------------------------
+          if (role == 6.0) {
+            if (style == 4.0) return vec4(rune * pulse, 0.9 * pulse);
+            if (style == 3.0) return vec4(base * 1.15, 0.0);
+            if (style == 2.0) return vec4(brass * mix(0.9, 1.05, g), 0.0);
+            return vec4(base * 1.12 * mix(0.9, 1.06, g) * (mod(x + y, 3.0) == 0.0 ? 0.85 : 1.0), 0.0);
+          }
+
+          // --- Faces extérieures ---------------------------------------------------------------------
+          if (style <= 1.0) {
+            // Chêne : lattes horizontales de 3 pixels, veinage, montants d'angle plus sombres.
+            float along = side ? x : x, across = side ? y : y;
+            float seamW = side ? (lid ? (y == 10.0 ? 0.72 : 1.0) : (mod(y + 1.0, 3.0) == 0.0 ? 0.68 : 1.0)) : (mod(y, 3.0) == 1.0 ? 0.7 : 1.0);
+            float board = floor((across + 1.0) / 3.0);
+            float streak = 0.86 + 0.24 * hash21(vec2(floor((along + hash21(vec2(board, 3.0) + cell) * 5.0) / 4.0), board) + cell);
+            c = base * seamW * streak * mix(0.92, 1.08, g);
+            if (side && (ex == 0.0)) c *= 0.74;
+            if (!side && (ex == 0.0 || ey == 0.0)) c *= 0.76;
+            if (side && !lid && y == 9.0) c *= 0.55;               // ombre sous le couvercle
+            if (side && lid && y == 13.0) c *= 1.1;
+            if (hash21(vec2(along, across) + cell * 2.7) > 0.985) c *= 0.6; // nœuds du bois
+            // Fer : cerclage au bas du couvercle et équerres rivetées aux coins.
+            vec3 fe = style == 1.0 ? vec3(0.27, 0.25, 0.26) : iron;
+            vec3 rivet = style == 1.0 ? vec3(0.85, 0.2, 0.14) : ironHi;
+            bool cxEdge = ex <= 2.0;
+            bool bracket = side ? (cxEdge && (y <= 2.0 || (y >= 7.0 && y <= 8.0) || y >= 11.0)) : (cxEdge && ey <= 2.0);
+            if (side && lid && y == 10.0) { c = fe * mix(0.9, 1.15, g); if (mod(x, 4.0) == 2.0) c = rivet; }
+            else if (bracket) {
+              c = fe * mix(0.88, 1.12, g);
+              bool inner = side ? (ex == 2.0 || y == 2.0 || y == 7.0 || y == 11.0) : (ex == 2.0 || ey == 2.0);
+              if (inner) c = ironDk;
+              if (ex == 1.0 && (side ? (y == 1.0 || y == 8.0 || y == 12.0) : ey == 1.0)) c = rivet;
+              if (style == 1.0 && ex == 1.0 && (side ? (y == 1.0 || y == 12.0) : ey == 1.0)) emit = 0.35;
+            }
+            // Serrure sous le moraillon.
+            if (front && !lid && abs(cx) <= 1.5 && y >= 4.0 && y <= 7.0) {
+              c = style == 1.0 ? vec3(0.42, 0.11, 0.09) : fe * 1.15;
+              if (abs(cx) == 1.5 || y == 4.0) c *= 0.6;
+              if (abs(cx) == 0.5 && y == 5.0) c = vec3(0.03);
+            }
+            if (face == 1.0) c = base * 0.62 * mix(0.9, 1.1, g);
+            return vec4(c, emit);
+          }
+          if (style == 2.0) {
+            // Malle : cuir marbré, coutures claires, deux sangles brunes à boucles de laiton, coins de laiton.
+            float mott = valueNoise(p * 0.45 + cell * 3.7) * 0.6 + valueNoise(p * 1.3 + cell) * 0.4;
+            c = base * (0.82 + 0.3 * mott) * mix(0.95, 1.05, g);
+            if (side && ex == 0.0) c *= 0.8;
+            if (side && !lid && y == 9.0) c *= 0.55;
+            if (side && lid && y == 10.0) c *= 0.7;
+            bool stitch = side ? (ex == 1.0 && mod(y, 2.0) == 0.0) || ((y == 1.0 || y == 12.0) && mod(x, 2.0) == 0.0)
+                               : ((ex == 1.0 || ey == 1.0) && mod(x + y, 2.0) == 0.0);
+            if (stitch) c = mix(c, vec3(0.86, 0.8, 0.66), 0.65);
+            bool strap = ex == 3.0 || ex == 4.0;
+            if (strap && !front) {
+              c = vec3(0.36, 0.22, 0.12) * mix(0.88, 1.1, g) * ((cx < 0.0 ? ex == 3.0 : ex == 4.0) ? 0.85 : 1.05);
+              if (side && (y == 9.0 || y == 10.0)) { c = brass * (y == 10.0 ? 1.1 : 0.85); if (cx < 0.0 ? ex == 4.0 : ex == 3.0) c = brassDk; }
+            }
+            bool corner = side ? (ex <= 1.0 && (y <= 1.0 || y >= 12.0)) : (ex <= 1.0 && ey <= 1.0);
+            if (corner) c = brass * mix(0.85, 1.15, g) * (ex == 1.0 ? 0.85 : 1.0);
+            if (front && !lid && abs(cx) <= 1.5 && y >= 4.0 && y <= 7.0) {
+              c = brass * (cx == -1.5 || y == 4.0 ? 0.75 : 1.05);
+              if (abs(cx) == 0.5 && y == 5.0) c = vec3(0.05);
+            }
+            if (face == 1.0) c = base * 0.6;
+            return vec4(c, 0.0);
+          }
+          if (style == 3.0) {
+            // Cuivre : tôles rivetées, reflet en biais, vert-de-gris qui gagne les creux.
+            float sheen = mod(x + y + floor(cell.x + cell.y) * 3.0, 11.0) < 2.0 ? 1.14 : 1.0;
+            c = base * sheen * mix(0.93, 1.07, g);
+            float green = clamp((base.g - base.r * 0.75) * 3.0, 0.0, 1.0);
+            float pat = smoothstep(0.55, 0.7, valueNoise(p * 0.35 + cell * 5.1));
+            c = mix(c, vec3(0.36, 0.66, 0.55), pat * (0.25 + 0.5 * green));
+            if (side ? ex == 0.0 : (ex == 0.0 || ey == 0.0)) c *= 0.72;
+            if (side && !lid && y == 9.0) c *= 0.55;
+            if (side && lid && y == 10.0) c *= 0.8;
+            bool rv = side ? ((ex == 1.0 && mod(y, 3.0) == 1.0) || ((y == 1.0 || y == 8.0 || y == 12.0) && mod(x, 3.0) == 1.0 && ex > 0.0))
+                           : ((ex == 1.0 || ey == 1.0) && mod(x + y, 3.0) == 0.0 && ex >= 1.0 && ey >= 1.0);
+            if (rv) c = base * 1.42 + 0.04;
+            if (front && !lid && abs(cx) <= 1.5 && y >= 4.0 && y <= 7.0) {
+              c = base * (cx == -1.5 || y == 4.0 ? 0.55 : 0.8);
+              if (abs(cx) == 0.5 && y == 5.0) c = vec3(0.04);
+            }
+            if (face == 1.0) c = base * 0.6;
+            return vec4(c, 0.0);
+          }
+          // Élise : pierre sombre polie, gravures lumineuses qui respirent.
+          c = base * (0.86 + 0.24 * valueNoise(p * 0.3 + cell * 2.3)) * mix(0.94, 1.06, g);
+          if (side ? ex == 0.0 : (ex == 0.0 || ey == 0.0)) c *= 0.7;
+          if (side && !lid && y == 9.0) c *= 0.5;
+          bool line = side ? ((ex == 1.0 && ((!lid && y >= 1.0 && y <= 8.0) || (lid && y >= 11.0))) || (!lid && (y == 1.0 || y == 8.0) && ex >= 1.0) || (lid && y == 11.0 && ex >= 1.0))
+                           : (((ex == 2.0 && ey >= 2.0) || (ey == 2.0 && ex >= 2.0)) || abs(x - 7.5) + abs(y - 7.5) == 3.0);
+          if (front && !lid) line = line || abs(x - 7.5) + abs(y - 4.5) == 2.0;
+          if (line) { c = rune * pulse; emit = 0.9 * pulse; }
+          if (face == 1.0) { c = base * 0.6; emit = 0.0; }
+          return vec4(c, emit);
+        }
         float cobble(vec2 plane, vec2 cell, float grain) {
           vec2 q = plane * 4.0;
           q.x += mod(floor(q.y), 2.0) * 0.5;
@@ -624,12 +783,13 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             }
             if (glow > 0.0) bEmit = glow;
           } else if (bPat == P_CHEST) {
-            float gap = step(fract(plane.y * 2.0), 0.05);
-            detail = (0.9 + 0.2 * hash21(vec2(texel.x, floor(plane.y * 2.0)))) * (1.0 - gap * 0.4);
-            if (bFace == 2.0) {
-              if (f.y > 0.56 && f.y < 0.63) detail *= 0.55;
-              if (inRect(f, vec2(0.44, 0.45), vec2(0.56, 0.68))) { col = vec3(0.6, 0.6, 0.65); detail = 1.0; }
-            }
+            float cJoin = floor(bVar / 40.0 + 0.01);
+            float cRest = bVar - 40.0 * cJoin;
+            float cStyle = floor(cRest / 8.0 + 0.01);
+            vec4 ct = chestTexel(cStyle, cRest - 8.0 * cStyle, cJoin, bFace, p, cell, col);
+            col = ct.rgb;
+            detail = 1.0;
+            if (ct.a > 0.0) bEmit = ct.a;
           } else if (bPat == P_SNOW) {
             // Neige : congères douces, creux légèrement bleutés, grains fins et quelques cristaux brillants.
             float drift = valueNoise(plane * 1.7 + cell * 0.31);
@@ -966,7 +1126,57 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             float along = ax == 1.0 ? p.y : p.x;
             float across = ax == 1.0 ? p.x : p.y;
             bool frame = p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0;
-            if (hayStyle == 2.0) {
+            if (hayStyle >= 3.0) {
+              // Tonneau (mesher.js : style 3 douelles et fond, 4 fond avant avec la bonde ; ax = douelles
+              // tournées). Côtés : douelles de 4 pixels bombées (plus sombres vers les bords de la face),
+              // joints sombres, veinage ; cercles de fer rivetés, larges près des fonds, fins au quart.
+              // Fonds : planches du fond dans un cercle, rainure, couronne des bouts de douelles.
+              float sv = ax == 1.0 ? p.y : p.x;
+              float hv = ax == 1.0 ? p.x : p.y;
+              if (bFace == 2.0) {
+                float stave = floor(sv / 4.0), ls = mod(sv, 4.0);
+                float curve = 0.8 + 0.28 * sin(3.14159 * (sv + 0.5) / 16.0);
+                float tone = 0.86 + 0.22 * hash21(vec2(stave, cell.x * 3.0 + cell.y));
+                float streak = mix(0.92, 1.08, hash21(vec2(sv, floor((hv + stave * 3.0) / 5.0)) + cell));
+                detail = curve * tone * streak * mix(0.96, 1.04, grain);
+                if (ls == 0.0) detail *= 0.55;
+                else if (ls == 1.0) detail *= 1.08;
+                if (hash21(vec2(sv, hv) + cell * 2.3) > 0.985) detail *= 0.65; // nœud
+                if (hv == 0.0 || hv == 15.0) detail *= 0.72;
+                bool hoop = hv == 1.0 || hv == 2.0 || hv == 13.0 || hv == 14.0 || hv == 5.0 || hv == 10.0;
+                if (hoop) {
+                  col = vec3(0.25, 0.25, 0.27);
+                  detail = curve * (hv == 1.0 || hv == 13.0 || hv == 5.0 ? 1.28 : hv == 10.0 ? 0.95 : 0.82) * mix(0.9, 1.1, grain);
+                  if ((hv == 2.0 || hv == 14.0) && ls == 2.0) { col = vec3(0.62, 0.62, 0.66); detail = curve; }
+                  if (hash21(vec2(sv, hv) + cell * 1.7) > 0.86) col = mix(col, vec3(0.45, 0.24, 0.12), 0.6); // rouille
+                }
+              } else {
+                vec2 q = p + 0.5 - 8.0;
+                float d = length(q);
+                if (d > 6.2) {
+                  float seg = floor((atan(q.y, q.x) + 3.14159) / 6.28318 * 18.0);
+                  float edgeA = fract((atan(q.y, q.x) + 3.14159) / 6.28318 * 18.0);
+                  detail = (0.74 + 0.22 * hash21(vec2(seg, cell.x + cell.y))) * mix(0.9, 1.1, grain);
+                  if (edgeA < 0.12) detail *= 0.55;
+                  if (d > 8.2) detail *= 0.8;
+                } else if (d > 5.3) {
+                  detail = 0.46 * mix(0.9, 1.1, grain);
+                } else {
+                  float bx = p.x - 1.0;
+                  float board = floor(bx / 4.0);
+                  detail = (0.92 + 0.18 * hash21(vec2(board, cell.y + cell.x * 5.0))) * mix(0.9, 1.08, hash21(vec2(board, floor(p.y / 3.0)) + cell));
+                  if (mod(bx, 4.0) == 0.0) detail *= 0.6;
+                  detail *= 1.0 - 0.18 * smoothstep(3.5, 5.3, d); // le fond s'enfonce sous la couronne
+                  if (hayStyle == 4.0) {
+                    // Bonde : bouchon de bois cerclé, et deux clous.
+                    float b = length(p + 0.5 - vec2(8.0, 11.5));
+                    if (b < 1.6) { col = vec3(0.42, 0.28, 0.15); detail = mix(0.9, 1.1, grain); }
+                    else if (b < 2.3) detail = 0.5;
+                    if ((p.x == 4.0 || p.x == 11.0) && p.y == 5.0) { col = vec3(0.55, 0.55, 0.58); detail = 1.0; }
+                  }
+                }
+              }
+            } else if (hayStyle == 2.0) {
               // Composteur : caisse de lattes verticales disjointes, deux traverses ; compost sombre dessus.
               if (bFace == 2.0) {
                 detail = (0.88 + 0.22 * hash21(vec2(floor(p.x / 4.0), cell.x + cell.y))) * mix(0.94, 1.06, grain);
