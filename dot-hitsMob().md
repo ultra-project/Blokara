@@ -12,7 +12,7 @@ tags:
 # .hitsMob()
 
 ## Connections
-- [[dot-update()_28]] - `calls` [EXTRACTED]
+- [[dot-update()_31]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Throwables

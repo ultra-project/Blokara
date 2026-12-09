@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen"
+community: "fonctionnels.test.js"
 location: "L578"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/fonctionnelstestjs
 ---
 
 # .renderFooter()
 
 ## Connections
-- [[dot-constructor()_40]] - `calls` [EXTRACTED]
-- [[dot-render()_3]] - `calls` [EXTRACTED]
+- [[dot-constructor()_106]] - `calls` [EXTRACTED]
+- [[dot-render()_9]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[bundleWeight()]] - `calls` [EXTRACTED]
 - [[describeEnchants()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[itemName()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

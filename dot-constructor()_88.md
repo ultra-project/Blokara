@@ -1,22 +1,25 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "audio.test.js"
-location: "L65"
+community: "World.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Worldjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applyVolume()]] - `calls` [EXTRACTED]
-- [[dot-onChange()_1]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
-- [[RateLimiter]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `calls` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[Simulation]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
+- [[createGenerator()]] - `calls` [EXTRACTED]
+- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[createWaterMaterial()]] - `calls` [EXTRACTED]
+- [[getDimension()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Worldjs

@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "survival.js"
-location: "L135"
+community: "XpOrbs"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/XpOrbs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/XpOrbs

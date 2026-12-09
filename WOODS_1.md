@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/categories.js"
+source_file: "tests/bois.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L22"
+community: "getItem"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/getItem
 ---
 
 # WOODS
 
 ## Connections
-- [[categories.js]] - `contains` [EXTRACTED]
+- [[bois.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

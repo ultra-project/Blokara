@@ -47,6 +47,7 @@ tags:
 - [[signSound()]] - `imports` [EXTRACTED]
 - [[snapSound()]] - `imports` [EXTRACTED]
 - [[splashSound()]] - `imports` [EXTRACTED]
+- [[sporeSound()]] - `imports` [EXTRACTED]
 - [[swingSound()]] - `imports` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[talismanSound()]] - `imports` [EXTRACTED]

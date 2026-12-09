@@ -12,10 +12,10 @@ tags:
 # Stats
 
 ## Connections
-- [[dot-constructor()_33]] - `method` [EXTRACTED]
+- [[dot-constructor()_26]] - `method` [EXTRACTED]
 - [[dot-reset()_1]] - `method` [EXTRACTED]
 - [[dot-save()]] - `method` [EXTRACTED]
-- [[dot-tick()_26]] - `method` [EXTRACTED]
+- [[dot-tick()_16]] - `method` [EXTRACTED]
 - [[Stats.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

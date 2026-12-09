@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L1773"
+community: "initAudioAndParticles"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/initAudioAndParticles
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-detach()]] - `calls` [INFERRED]
-- [[dot-detach()_1]] - `calls` [INFERRED]
-- [[dot-restore()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-free()]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

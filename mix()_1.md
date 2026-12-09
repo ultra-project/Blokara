@@ -27,7 +27,8 @@ tags:
 - [[rodeur()]] - `calls` [EXTRACTED]
 - [[slime()]] - `calls` [EXTRACTED]
 - [[squelette_givre()]] - `calls` [EXTRACTED]
-- [[vache()]] - `calls` [EXTRACTED]
+- [[vacheFroide()]] - `calls` [EXTRACTED]
+- [[vacheTemperee()]] - `calls` [EXTRACTED]
 - [[vice_de_procedure()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mul

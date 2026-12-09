@@ -1,17 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L1000"
+community: ".tick"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/tick
 ---
 
 # .tick()
 
 ## Connections
-- [[BossGoal]] - `method` [EXTRACTED]
+- [[dot-tick()_29]] - `calls` [INFERRED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/tick

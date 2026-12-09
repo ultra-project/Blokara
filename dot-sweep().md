@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "EntityManager"
-location: "L305"
+community: "initAudioAndParticles"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/initAudioAndParticles
 ---
 
 # .sweep()
 
 ## Connections
-- [[dot-tick()_17]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-free()]] - `calls` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [INFERRED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

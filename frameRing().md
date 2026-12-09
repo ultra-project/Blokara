@@ -12,7 +12,7 @@ tags:
 # frameRing()
 
 ## Connections
-- [[dot-start()_20]] - `calls` [EXTRACTED]
+- [[dot-start()_12]] - `calls` [EXTRACTED]
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 

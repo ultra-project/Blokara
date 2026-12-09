@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "FollowPartnerGoal"
-location: "L886"
+community: "dynamite.test.js"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowPartnerGoal
+  - community/dynamitetestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[FollowPartnerGoal]] - `method` [EXTRACTED]
-- [[findGround()]] - `calls` [EXTRACTED]
+- [[dot-detonate()]] - `calls` [EXTRACTED]
+- [[dot-tick()_29]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

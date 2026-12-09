@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "InventoryScreen"
-location: "L115"
+community: "i18n.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/i18njs
 ---
 
 # .open()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-showLoader()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[countBookshelves()]] - `calls` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-showSign()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/i18njs

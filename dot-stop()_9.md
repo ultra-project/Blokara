@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Goal"
-location: "L67"
+community: "BreedGoal"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/BreedGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[BreedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/BreedGoal

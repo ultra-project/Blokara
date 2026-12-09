@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "Mob.js"
-location: "L13"
+community: "PlayerView"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/PlayerView
 ---
 
 # .constructor()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[Spring]] - `calls` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

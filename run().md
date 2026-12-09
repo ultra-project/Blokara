@@ -1,18 +1,17 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "EntityManager"
-location: "L59"
+community: "getItem"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/getItem
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_17]] - `calls` [INFERRED]
-- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/getItem

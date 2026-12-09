@@ -12,7 +12,7 @@ tags:
 # .save()
 
 ## Connections
-- [[dot-tick()_26]] - `calls` [EXTRACTED]
+- [[dot-tick()_16]] - `calls` [EXTRACTED]
 - [[Stats]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Stats

@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "TerrainGenerator"
-location: "L39"
+community: "blockIndex"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/blockIndex
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-sample()]] - `calls` [EXTRACTED]
-- [[TerrainGenerator.js]] - `contains` [EXTRACTED]
+- [[cavernBoost()]] - `calls` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/blockIndex

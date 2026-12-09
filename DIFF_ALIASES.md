@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "commands.js"
+community: "blocks.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/blocksjs
 ---
 
 # DIFF_ALIASES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[commands.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

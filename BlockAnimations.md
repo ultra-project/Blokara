@@ -12,13 +12,13 @@ tags:
 # BlockAnimations
 
 ## Connections
-- [[dot-clear()_5]] - `method` [EXTRACTED]
+- [[dot-clear()_7]] - `method` [EXTRACTED]
 - [[dot-constructor()_94]] - `method` [EXTRACTED]
 - [[dot-count()_3]] - `method` [EXTRACTED]
 - [[dot-dropMesh()]] - `method` [EXTRACTED]
 - [[dot-finishPop()]] - `method` [EXTRACTED]
 - [[dot-land()]] - `method` [EXTRACTED]
-- [[dot-lightAt()_2]] - `method` [EXTRACTED]
+- [[dot-lightAt()_1]] - `method` [EXTRACTED]
 - [[dot-mesh()]] - `method` [EXTRACTED]
 - [[dot-meshed()]] - `method` [EXTRACTED]
 - [[dot-near()_3]] - `method` [EXTRACTED]

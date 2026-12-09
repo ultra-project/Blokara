@@ -9,11 +9,11 @@ members: 18
 
 ## Members
 - [[dot-clockText()]] - code - src/render/DayCycle.js
-- [[dot-constructor()_99]] - code - src/render/DayCycle.js
+- [[dot-constructor()_101]] - code - src/render/DayCycle.js
 - [[dot-dayFraction()]] - code - src/render/DayCycle.js
 - [[dot-moonPhase()]] - code - src/render/DayCycle.js
 - [[dot-ticks()]] - code - src/render/DayCycle.js
-- [[dot-update()_26]] - code - src/render/DayCycle.js
+- [[dot-update()_28]] - code - src/render/DayCycle.js
 - [[DAY_LENGTH]] - code - src/render/DayCycle.js
 - [[DayCycle]] - code - src/render/DayCycle.js
 - [[DayCycle.js]] - code - src/render/DayCycle.js
@@ -43,4 +43,4 @@ SORT file.name ASC
 - [[DayCycle.js]] - degree 15, connects to 3 communities
 - [[DAY_LENGTH]] - degree 4, connects to 2 communities
 - [[DayCycle]] - degree 8, connects to 1 community
-- [[dot-update()_26]] - degree 2, connects to 1 community
+- [[dot-update()_28]] - degree 2, connects to 1 community

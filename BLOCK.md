@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "BLOCK"
+community: "getItem"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/getItem
 ---
 
 # BLOCK
@@ -39,6 +39,7 @@ tags:
 - [[carrieres.test.js]] - `imports` [EXTRACTED]
 - [[citadelle.js]] - `imports` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
+- [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
 - [[deco.test.js]] - `imports` [EXTRACTED]
 - [[dragons.test.js]] - `imports` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
@@ -96,4 +97,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/getItem

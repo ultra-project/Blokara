@@ -12,15 +12,15 @@ tags:
 # Options
 
 ## Connections
-- [[dot-build()_2]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `method` [EXTRACTED]
 - [[dot-close()_6]] - `method` [EXTRACTED]
-- [[dot-constructor()_82]] - `method` [EXTRACTED]
+- [[dot-constructor()_97]] - `method` [EXTRACTED]
 - [[dot-isOpen()_7]] - `method` [EXTRACTED]
 - [[dot-keysHtml()]] - `method` [EXTRACTED]
 - [[dot-onCaptureKey()]] - `method` [EXTRACTED]
 - [[dot-onInput()]] - `method` [EXTRACTED]
-- [[dot-open()_6]] - `method` [EXTRACTED]
-- [[dot-set()_3]] - `method` [EXTRACTED]
+- [[dot-open()_5]] - `method` [EXTRACTED]
+- [[dot-set()_4]] - `method` [EXTRACTED]
 - [[dot-slider()]] - `method` [EXTRACTED]
 - [[dot-toggle()]] - `method` [EXTRACTED]
 - [[Options.js]] - `contains` [EXTRACTED]

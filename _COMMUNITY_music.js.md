@@ -1,26 +1,24 @@
 ---
 type: community
-members: 30
+members: 28
 ---
 
 # music.js
 
-**Members:** 30 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[dot-constructor()_62]] - code - src/audio/music.js
+- [[dot-constructor()_69]] - code - src/audio/music.js
 - [[dot-ensureBus()]] - code - src/audio/music.js
 - [[dot-moodFor()]] - code - src/audio/music.js
-- [[dot-play()]] - code - src/audio/music.js
-- [[dot-stop()_24]] - code - src/audio/music.js
-- [[dot-update()_17]] - code - src/audio/music.js
+- [[dot-play()_1]] - code - src/audio/music.js
+- [[dot-stop()_18]] - code - src/audio/music.js
+- [[dot-update()_20]] - code - src/audio/music.js
 - [[FIRST_DELAY]] - code - src/audio/music.js
 - [[LENGTHS]] - code - src/audio/music.js
-- [[MOODS]] - code - src/audio/music.js
 - [[MusicDirector]] - code - src/audio/music.js
 - [[PAD_HARMONICS]] - code - src/audio/music.js
 - [[PIANO_HARMONICS]] - code - src/audio/music.js
-- [[SILENCE]] - code - src/audio/music.js
 - [[STEPS_3]] - code - src/audio/music.js
 - [[bell()]] - code - src/audio/music.js
 - [[composePiece()]] - code - src/audio/music.js
@@ -47,14 +45,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_audio.test.js]]
+- 8 edges to [[_COMMUNITY_audio.test.js]]
 - 7 edges to [[_COMMUNITY_offline.js]]
-- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 5 edges to [[_COMMUNITY_initAudioAndParticles]]
 - 3 edges to [[_COMMUNITY_synth.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[music.js]] - degree 25, connects to 4 communities
 - [[composePiece()]] - degree 9, connects to 3 communities
+- [[MusicDirector]] - degree 10, connects to 2 communities
 - [[renderWav()]] - degree 7, connects to 2 communities
 - [[encodeWav()]] - degree 3, connects to 2 communities
-- [[shared()]] - degree 3, connects to 2 communities

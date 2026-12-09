@@ -1,22 +1,22 @@
 ---
 source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Tutorial"
+community: "keybinds.js"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/keybindsjs
 ---
 
 # .finish()
 
 ## Connections
 - [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-render()_9]] - `calls` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [EXTRACTED]
 - [[dot-skip()]] - `calls` [EXTRACTED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[dot-update()_17]] - `calls` [EXTRACTED]
 - [[dot-write()]] - `calls` [EXTRACTED]
 - [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

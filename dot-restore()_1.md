@@ -1,20 +1,21 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "survival.js"
-location: "L75"
+community: "EntityManager"
+location: "L1760"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/EntityManager
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[dot-restore()_3]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[pointsToNext()]] - `calls` [EXTRACTED]
+- [[dot-clear()_4]] - `calls` [EXTRACTED]
+- [[dot-spawnItem()]] - `calls` [EXTRACTED]
+- [[dot-spawnMob()]] - `calls` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

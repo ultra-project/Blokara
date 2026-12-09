@@ -1,21 +1,19 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "survival.js"
-location: "L24"
+community: ".restore"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/restore
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_31]] - `calls` [EXTRACTED]
-- [[dot-dropOnDeath()]] - `calls` [EXTRACTED]
-- [[dot-restore()_1]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[newSeed()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_17]] - `calls` [EXTRACTED]
+- [[dot-respawn()]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/restore

@@ -12,7 +12,7 @@ tags:
 # .onHotbarChange()
 
 ## Connections
-- [[dot-constructor()_102]] - `calls` [EXTRACTED]
+- [[dot-constructor()_5]] - `calls` [EXTRACTED]
 - [[dot-selectSlot()]] - `calls` [EXTRACTED]
 - [[dot-setMode()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mobilier.test.js"
 type: "code"
-community: "behaviors.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/getItem
 ---
 
 # mobilier.test.js
@@ -38,13 +38,13 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[fakePlayer()_1]] - `contains` [EXTRACTED]
+- [[fakePlayer()]] - `contains` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_4]] - `contains` [EXTRACTED]
+- [[makeWorld()_12]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,22 +1,21 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "music.js"
-location: "L349"
+community: "initAudioAndParticles"
+location: "L163"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/musicjs
+  - graphify/INFERRED
+  - community/initAudioAndParticles
 ---
 
 # .play()
 
 ## Connections
-- [[dot-ensureBus()]] - `calls` [EXTRACTED]
-- [[dot-stop()_24]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[composePiece()]] - `calls` [EXTRACTED]
+- [[dot-acquire()]] - `calls` [INFERRED]
+- [[dot-allow()]] - `calls` [INFERRED]
+- [[dot-bus()]] - `calls` [EXTRACTED]
+- [[AudioEngine]] - `method` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/INFERRED #community/initAudioAndParticles

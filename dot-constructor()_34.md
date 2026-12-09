@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "Clouds"
-location: "L6"
+community: "audio.test.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Clouds
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Clouds
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

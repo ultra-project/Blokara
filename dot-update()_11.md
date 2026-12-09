@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "minimap.test.js"
-location: "L171"
+community: "survie.test.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/survietestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-prune()]] - `calls` [EXTRACTED]
-- [[dot-startYFor()]] - `calls` [EXTRACTED]
-- [[dot-tile()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,25 +1,25 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Mob.js"
+community: "ai.js"
 location: "L535"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/aijs
 ---
 
 # SlimeGoal
 
 ## Connections
-- [[dot-canContinue()_22]] - `method` [EXTRACTED]
-- [[dot-canStart()_28]] - `method` [EXTRACTED]
-- [[dot-constructor()_72]] - `method` [EXTRACTED]
-- [[dot-stop()_27]] - `method` [EXTRACTED]
-- [[dot-tick()_37]] - `method` [EXTRACTED]
+- [[dot-canContinue()_13]] - `method` [EXTRACTED]
+- [[dot-canStart()_15]] - `method` [EXTRACTED]
+- [[dot-constructor()_44]] - `method` [EXTRACTED]
+- [[dot-stop()_16]] - `method` [EXTRACTED]
+- [[dot-tick()_21]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/aijs

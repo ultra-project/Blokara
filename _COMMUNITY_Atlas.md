@@ -9,7 +9,7 @@ members: 8
 
 ## Members
 - [[dot-alloc()]] - code - src/entity/models.js
-- [[dot-constructor()_27]] - code - src/entity/models.js
+- [[dot-constructor()_16]] - code - src/entity/models.js
 - [[dot-set()]] - code - src/entity/models.js
 - [[dot-texture()]] - code - src/entity/models.js
 - [[Atlas]] - code - src/entity/models.js

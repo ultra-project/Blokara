@@ -1,20 +1,20 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # mul
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[bateau()]] - code - src/entity/models.js
 - [[boulette_papier()]] - code - src/entity/models.js
 - [[canard()]] - code - src/entity/models.js
 - [[cerf()]] - code - src/entity/models.js
+- [[chevre()]] - code - src/entity/models.js
 - [[hippocampe()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
-- [[lapin()]] - code - src/entity/models.js
 - [[mix()_1]] - code - src/entity/models.js
 - [[mouton()]] - code - src/entity/models.js
 - [[mul()]] - code - src/entity/models.js
@@ -24,6 +24,10 @@ members: 17
 - [[slime()]] - code - src/entity/models.js
 - [[tortue()]] - code - src/entity/models.js
 - [[vache()]] - code - src/entity/models.js
+- [[vacheChaude()]] - code - src/entity/models.js
+- [[vacheFroide()]] - code - src/entity/models.js
+- [[vacheTemperee()]] - code - src/entity/models.js
+- [[vache_champignon()]] - code - src/entity/models.js
 - [[vice_de_procedure()]] - code - src/entity/models.js
 
 ## Live Query (requires Dataview plugin)
@@ -34,16 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_rgb]]
-- 21 edges to [[_COMMUNITY_models.js]]
-- 16 edges to [[_COMMUNITY_vnoise]]
+- 31 edges to [[_COMMUNITY_rgb]]
+- 26 edges to [[_COMMUNITY_models.js]]
+- 18 edges to [[_COMMUNITY_vnoise]]
 - 9 edges to [[_COMMUNITY_headPainter]]
 - 4 edges to [[_COMMUNITY_momie]]
 - 1 edge to [[_COMMUNITY_Atlas]]
 
 ## Top bridge nodes
-- [[mul()]] - degree 40, connects to 6 communities
-- [[mix()_1]] - degree 17, connects to 5 communities
+- [[mul()]] - degree 44, connects to 6 communities
+- [[mix()_1]] - degree 18, connects to 5 communities
 - [[cerf()]] - degree 6, connects to 3 communities
-- [[lapin()]] - degree 5, connects to 3 communities
-- [[pile_de_dossiers()]] - degree 5, connects to 3 communities
+- [[chevre()]] - degree 6, connects to 3 communities
+- [[vacheFroide()]] - degree 6, connects to 3 communities

@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "momie"
-location: "L2322"
+location: "L2543"
 tags:
   - graphify/code
   - graphify/EXTRACTED

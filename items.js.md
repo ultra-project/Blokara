@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "items.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/getItem
 ---
 
 # items.js
@@ -36,6 +36,7 @@ tags:
 - [[commands.js]] - `imports_from` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
+- [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
 - [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[dragons.test.js]] - `imports_from` [EXTRACTED]
@@ -86,4 +87,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

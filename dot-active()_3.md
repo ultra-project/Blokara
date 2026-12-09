@@ -1,17 +1,17 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "audio.test.js"
-location: "L19"
+community: "Mob.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Mobjs
 ---
 
 # .active()
 
 ## Connections
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[GoalSelector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

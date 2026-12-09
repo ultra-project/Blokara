@@ -8,7 +8,7 @@ members: 58
 **Members:** 58 nodes
 
 ## Members
-- [[ACTIONS]] - code - src/audio/synth.js
+- [[ACTIONS_1]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
@@ -49,7 +49,6 @@ members: 58
 - [[playerVoice()]] - code - src/audio/synth.js
 - [[portalBlastSound()]] - code - src/audio/synth.js
 - [[portalDroneSound()]] - code - src/audio/synth.js
-- [[portalOpenSound()]] - code - src/audio/synth.js
 - [[rand()]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
 - [[rocketSound()]] - code - src/audio/synth.js
@@ -59,6 +58,7 @@ members: 58
 - [[snapSound()]] - code - src/audio/synth.js
 - [[sounds.js]] - code - src/audio/sounds.js
 - [[splashSound()]] - code - src/audio/synth.js
+- [[sporeSound()]] - code - src/audio/synth.js
 - [[sweepOsc()]] - code - src/audio/synth.js
 - [[swingSound()]] - code - src/audio/synth.js
 - [[synth.js]] - code - src/audio/synth.js
@@ -75,14 +75,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 72 edges to [[_COMMUNITY_offline.js]]
-- 20 edges to [[_COMMUNITY_portalOpening.js]]
-- 8 edges to [[_COMMUNITY_audio.test.js]]
+- 71 edges to [[_COMMUNITY_offline.js]]
+- 21 edges to [[_COMMUNITY_portalOpening.js]]
+- 6 edges to [[_COMMUNITY_audio.test.js]]
 - 3 edges to [[_COMMUNITY_music.js]]
+- 2 edges to [[_COMMUNITY_initAudioAndParticles]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 65, connects to 4 communities
-- [[noise()]] - degree 45, connects to 2 communities
-- [[sounds.js]] - degree 41, connects to 2 communities
-- [[rand()]] - degree 39, connects to 2 communities
-- [[envAD()]] - degree 38, connects to 2 communities
+- [[synth.js]] - degree 66, connects to 4 communities
+- [[bindSoundEvents()]] - degree 36, connects to 3 communities
+- [[clickSound()]] - degree 9, connects to 3 communities
+- [[noise()]] - degree 46, connects to 2 communities
+- [[sounds.js]] - degree 42, connects to 2 communities

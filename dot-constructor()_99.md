@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "DayCycle.js"
-location: "L21"
+community: "TerrainMaterial.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/TerrainMaterialjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

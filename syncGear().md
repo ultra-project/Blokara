@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "harness.js"
+community: "Mob.js"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/Mobjs
 ---
 
 # syncGear()
 
 ## Connections
-- [[dot-render()_5]] - `calls` [EXTRACTED]
+- [[dot-render()_2]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[buildLabel()]] - `calls` [EXTRACTED]
 - [[buildSaddle()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[popScale()]] - `calls` [EXTRACTED]
 - [[saddleDropOffset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

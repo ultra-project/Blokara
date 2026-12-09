@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "survival.js"
-location: "L90"
+community: "ParticleSystem"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-remove()]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
+- [[dot-kill()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

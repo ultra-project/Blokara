@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/ruines.js"
 type: "code"
-community: "citadelle.js"
+community: "mulberry32"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/mulberry32
 ---
 
 # planRuines()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[cellHash()]] - `calls` [EXTRACTED]
 - [[clear()]] - `calls` [EXTRACTED]
-- [[int()_1]] - `calls` [EXTRACTED]
+- [[int()]] - `calls` [EXTRACTED]
 - [[isLoose()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[netherindex.js]] - `indirect_call` [INFERRED]
@@ -23,4 +23,4 @@ tags:
 - [[regionSeed()]] - `calls` [EXTRACTED]
 - [[ruines.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

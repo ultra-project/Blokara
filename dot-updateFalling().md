@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-dropMesh()]] - `calls` [EXTRACTED]
 - [[dot-land()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_1]] - `calls` [EXTRACTED]
 - [[dot-place()_3]] - `calls` [EXTRACTED]
 - [[dot-update()_25]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]

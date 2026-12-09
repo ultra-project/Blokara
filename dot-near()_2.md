@@ -12,8 +12,8 @@ tags:
 # .near()
 
 ## Connections
-- [[dot-canContinue()_21]] - `calls` [EXTRACTED]
-- [[dot-canStart()_24]] - `calls` [EXTRACTED]
+- [[dot-canContinue()_22]] - `calls` [EXTRACTED]
+- [[dot-canStart()_27]] - `calls` [EXTRACTED]
 - [[FugitiveGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FugitiveGoal

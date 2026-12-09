@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "commands.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commandsjs
+  - community/blocksjs
 ---
 
 # commands.js
@@ -41,4 +41,4 @@ tags:
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[runCommand()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commandsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

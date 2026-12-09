@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # three
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Clouds.js]] - code - src/render/Clouds.js
-- [[GLSL_LIGHT]] - code - src/render/shaderLib.js
-- [[GLSL_NOISE]] - code - src/render/shaderLib.js
-- [[PATTERN_DEFINES]] - code - src/render/TerrainMaterial.js
-- [[SPRITE_COUNT]] - code - src/world/mesher.js
-- [[SPRITE_TILE]] - code - src/world/mesher.js
-- [[Sky.js]] - code - src/render/Sky.js
-- [[TerrainMaterial.js]] - code - src/render/TerrainMaterial.js
-- [[WaterMaterial.js]] - code - src/render/WaterMaterial.js
-- [[createSpriteAtlas()]] - code - src/render/TerrainMaterial.js
-- [[createTerrainMaterial()]] - code - src/render/TerrainMaterial.js
-- [[shaderLib.js]] - code - src/render/shaderLib.js
+- [[PIECES]] - code - src/player/armorModel.js
+- [[addEventListener()_2]] - code - tests/player.test.js
+- [[applyArmor()]] - code - src/player/armorModel.js
+- [[armorModel.js]] - code - src/player/armorModel.js
+- [[dependencies]] - code - package.json
+- [[grainTexture()]] - code - src/player/armorModel.js
+- [[makePlayer()]] - code - tests/player.test.js
+- [[platform()]] - code - tests/player.test.js
+- [[player.test.js]] - code - tests/player.test.js
+- [[speed()]] - code - tests/player.test.js
 - [[three]] - concept - package.json
+- [[three@0.170.0]] - code - package.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,48 +29,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_BLOCK]]
-- 5 edges to [[_COMMUNITY_main.js]]
-- 4 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 3 edges to [[_COMMUNITY_items.js]]
-- 3 edges to [[_COMMUNITY_mesher.js]]
+- 11 edges to [[_COMMUNITY_getItem]]
+- 10 edges to [[_COMMUNITY_buildModel]]
+- 4 edges to [[_COMMUNITY_Player.js]]
+- 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 3 edges to [[_COMMUNITY_PlayerView.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_blockReader.js]]
 - 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_Mob.js]]
-- 3 edges to [[_COMMUNITY_buildModel]]
-- 2 edges to [[_COMMUNITY_spritePixels]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_dynamite.test.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_PlayerView]]
 - 2 edges to [[_COMMUNITY_package.json]]
-- 1 edge to [[_COMMUNITY_Clouds]]
-- 1 edge to [[_COMMUNITY_Sky]]
-- 1 edge to [[_COMMUNITY_bowModel.js]]
+- 2 edges to [[_COMMUNITY_models.js]]
+- 2 edges to [[_COMMUNITY_audio.test.js]]
+- 2 edges to [[_COMMUNITY_explosionFX.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_dynamite.test.js]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
 - 1 edge to [[_COMMUNITY_PostFX]]
-- 1 edge to [[_COMMUNITY_player.test.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
 - 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_Arrow.js]]
-- 1 edge to [[_COMMUNITY_attelage.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_weaponAnim.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_audio.test.js]]
 - 1 edge to [[_COMMUNITY_blockDecor.js]]
-- 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
-- 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_harness.js]]
 - 1 edge to [[_COMMUNITY_DayCycle.js]]
-- 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_Effects]]
-- 1 edge to [[_COMMUNITY_explosionFX.js]]
+- 1 edge to [[_COMMUNITY_attelage.js]]
+- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
 
 ## Top bridge nodes
-- [[three]] - degree 50, connects to 31 communities
-- [[TerrainMaterial.js]] - degree 17, connects to 8 communities
-- [[createTerrainMaterial()]] - degree 5, connects to 2 communities
-- [[Clouds.js]] - degree 5, connects to 2 communities
-- [[Sky.js]] - degree 5, connects to 2 communities
+- [[three]] - degree 51, connects to 26 communities
+- [[player.test.js]] - degree 15, connects to 5 communities
+- [[armorModel.js]] - degree 12, connects to 5 communities
+- [[applyArmor()]] - degree 9, connects to 4 communities
+- [[dependencies]] - degree 2, connects to 1 community

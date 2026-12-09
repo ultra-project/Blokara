@@ -12,9 +12,9 @@ tags:
 # MiniWorld
 
 ## Connections
-- [[dot-add()_4]] - `method` [EXTRACTED]
+- [[dot-add()_3]] - `method` [EXTRACTED]
 - [[dot-block()]] - `method` [EXTRACTED]
-- [[dot-constructor()_86]] - `method` [EXTRACTED]
+- [[dot-constructor()_78]] - `method` [EXTRACTED]
 - [[dot-getBlock()_1]] - `method` [EXTRACTED]
 - [[dot-setBlock()_1]] - `method` [EXTRACTED]
 - [[dot-sky()]] - `method` [EXTRACTED]

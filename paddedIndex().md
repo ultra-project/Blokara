@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "BLOCK"
+community: "buildChunkMesh"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/buildChunkMesh
 ---
 
 # paddedIndex()
@@ -26,4 +26,4 @@ tags:
 - [[terrainGeometry()]] - `calls` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

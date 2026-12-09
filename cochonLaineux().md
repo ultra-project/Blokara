@@ -1,0 +1,21 @@
+---
+source_file: "src/entity/models.js"
+type: "code"
+community: "models.js"
+location: "L335"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/modelsjs
+---
+
+# cochonLaineux()
+
+## Connections
+- [[cochon()]] - `calls` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
+- [[rgb()]] - `calls` [EXTRACTED]
+- [[vnoise()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/modelsjs

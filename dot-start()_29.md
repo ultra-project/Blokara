@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Tutorial"
-location: "L123"
+community: "FugitiveGoal"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/FugitiveGoal
 ---
 
 # .start()
 
 ## Connections
-- [[dot-render()_9]] - `calls` [EXTRACTED]
-- [[dot-restart()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-pick()_6]] - `calls` [EXTRACTED]
+- [[PanicGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

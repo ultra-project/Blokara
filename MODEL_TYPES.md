@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "elise-entities.test.js"
-location: "L2911"
+location: "L3132"
 tags:
   - graphify/code
   - graphify/EXTRACTED

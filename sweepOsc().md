@@ -44,6 +44,7 @@ tags:
 - [[saddleSound()]] - `calls` [EXTRACTED]
 - [[snapSound()]] - `calls` [EXTRACTED]
 - [[splashSound()]] - `calls` [EXTRACTED]
+- [[sporeSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[talismanSound()]] - `calls` [EXTRACTED]
 - [[thwackSound()]] - `calls` [EXTRACTED]

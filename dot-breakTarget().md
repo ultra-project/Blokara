@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".updateActions"
+community: ".breakTarget"
 location: "L795"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/breakTarget
 ---
 
 # .breakTarget()
@@ -22,4 +22,4 @@ tags:
 - [[fortuneDrops()]] - `calls` [EXTRACTED]
 - [[harvestDrops()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/breakTarget

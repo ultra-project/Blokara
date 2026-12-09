@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Vitals"
-location: "L71"
+community: ".tick"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/tick
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_6]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[dot-serialize()_3]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/tick

@@ -51,6 +51,7 @@ tags:
 - [[signSound()]] - `calls` [EXTRACTED]
 - [[snapSound()]] - `calls` [EXTRACTED]
 - [[splashSound()]] - `calls` [EXTRACTED]
+- [[sporeSound()]] - `calls` [EXTRACTED]
 - [[swingSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[talismanSound()]] - `calls` [EXTRACTED]

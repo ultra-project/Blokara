@@ -15,6 +15,7 @@ tags:
 - [[dot-spawnHerd()]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[biomeSpawns()]] - `calls` [EXTRACTED]
+- [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
 - [[dragons.test.js]] - `imports` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]

@@ -13,9 +13,9 @@ members: 32
 - [[dot-biomeIndex()]] - code - src/world/NetherGenerator.js
 - [[dot-ceilingAt()]] - code - src/world/NetherGenerator.js
 - [[dot-columnDensity()]] - code - src/world/NetherGenerator.js
-- [[dot-constructor()_53]] - code - src/world/NetherGenerator.js
-- [[dot-constructor()_54]] - code - src/world/noise.js
-- [[dot-constructor()_55]] - code - src/world/TerrainGenerator.js
+- [[dot-constructor()_59]] - code - src/world/NetherGenerator.js
+- [[dot-constructor()_60]] - code - src/world/noise.js
+- [[dot-constructor()_61]] - code - src/world/TerrainGenerator.js
 - [[dot-decorateColumn()]] - code - src/world/NetherGenerator.js
 - [[dot-fbm2D()]] - code - src/world/noise.js
 - [[dot-fillChunk()]] - code - src/world/NetherGenerator.js
@@ -39,7 +39,7 @@ members: 32
 - [[NetherGenerator]] - code - src/world/NetherGenerator.js
 - [[SimplexNoise]] - code - src/world/noise.js
 - [[bilerp()]] - code - src/world/NetherGenerator.js
-- [[chunk()_3]] - code - tests/nether.test.js
+- [[chunk()_1]] - code - tests/nether.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,17 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 8 edges to [[_COMMUNITY_blockIndex]]
+- 17 edges to [[_COMMUNITY_blockIndex]]
 - 5 edges to [[_COMMUNITY_ChunkWriter]]
 - 5 edges to [[_COMMUNITY_TerrainGenerator]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
-- 4 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 2 edges to [[_COMMUNITY_withState]]
+- 3 edges to [[_COMMUNITY_NetherGenerator.js]]
+- 3 edges to [[_COMMUNITY_mulberry32]]
+- 2 edges to [[_COMMUNITY_World.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[dot-fillChunk()]] - degree 15, connects to 4 communities
-- [[NetherGenerator]] - degree 27, connects to 3 communities
-- [[SimplexNoise]] - degree 9, connects to 2 communities
+- [[NetherGenerator]] - degree 27, connects to 4 communities
+- [[dot-fillChunk()]] - degree 15, connects to 3 communities
+- [[SimplexNoise]] - degree 9, connects to 3 communities
 - [[dot-noise2D()]] - degree 9, connects to 2 communities
 - [[dot-fungusAt()]] - degree 6, connects to 2 communities

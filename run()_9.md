@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/transport.test.js"
 type: "code"
-community: "behaviors.js"
-location: "L52"
+community: ".tick"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/tick
 ---
 
 # run()
 
 ## Connections
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_29]] - `calls` [INFERRED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/tick

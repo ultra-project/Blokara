@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "gameplay/vegetation.js"
-location: "L57"
+community: "Fireball"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/vegetationjs
+  - community/Fireball
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/vegetationjs
+#graphify/code #graphify/EXTRACTED #community/Fireball

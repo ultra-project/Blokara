@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Effects"
-location: "L99"
+community: "explosionFX.js"
+location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Effects
+  - community/explosionFXjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_7]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-clear()_5]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Effects
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

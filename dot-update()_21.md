@@ -1,27 +1,21 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "PlayerView"
-location: "L256"
+community: ".tick"
+location: "L169"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/PlayerView
+  - graphify/INFERRED
+  - community/tick
 ---
 
 # .update()
 
 ## Connections
-- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
-- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
-- [[dot-updateHand()]] - `calls` [EXTRACTED]
-- [[dot-updateModel()]] - `calls` [EXTRACTED]
-- [[dot-updatePose()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [INFERRED]
+- [[dot-render()_6]] - `calls` [INFERRED]
+- [[dot-tick()_29]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 - [[frame()_1]] - `calls` [INFERRED]
-- [[impactTime()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/INFERRED #community/tick

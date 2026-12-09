@@ -12,7 +12,7 @@ tags:
 # ChunkWriter
 
 ## Connections
-- [[dot-constructor()_63]] - `method` [EXTRACTED]
+- [[dot-constructor()_73]] - `method` [EXTRACTED]
 - [[dot-each()]] - `method` [EXTRACTED]
 - [[dot-foundation()]] - `method` [EXTRACTED]
 - [[dot-get()_2]] - `method` [EXTRACTED]

@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "InventoryScreen"
-location: "L86"
+community: "i18n.js"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/i18njs
 ---
 
 # .onClose()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[dot-close()_4]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/i18njs

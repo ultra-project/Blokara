@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "Goal"
-location: "L78"
+community: "ItemPreview"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/ItemPreview
 ---
 
 # .constructor()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

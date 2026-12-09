@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "SignEditor"
+community: "i18n.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SignEditor
+  - community/i18njs
 ---
 
 # SignEditor.js
@@ -19,4 +19,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[t()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SignEditor
+#graphify/code #graphify/EXTRACTED #community/i18njs

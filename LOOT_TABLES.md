@@ -1,17 +1,17 @@
 ---
-source_file: "tests/obtention.test.js"
+source_file: "src/main.js"
 type: "code"
-community: "crafting.js"
-location: "L22"
+community: "main.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/mainjs
 ---
 
 # LOOT_TABLES
 
 ## Connections
-- [[obtention.test.js]] - `contains` [EXTRACTED]
+- [[main.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

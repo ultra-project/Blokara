@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "items.js"
+community: "BLOCK_DEFS"
 location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # saveByTalisman()
@@ -15,4 +15,4 @@ tags:
 - [[objets-lot5.test.js]] - `indirect_call` [INFERRED]
 - [[objets.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/itemsjs
+#graphify/code #graphify/INFERRED #community/BLOCK_DEFS

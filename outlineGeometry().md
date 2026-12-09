@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".constructor"
+community: "raycastVoxels"
 location: "L1157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/raycastVoxels
 ---
 
 # outlineGeometry()
 
 ## Connections
-- [[dot-updateTarget()_1]] - `calls` [EXTRACTED]
+- [[dot-updateTarget()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[createHighlight()]] - `calls` [EXTRACTED]
 - [[outlineBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/raycastVoxels

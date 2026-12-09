@@ -1,19 +1,19 @@
 ---
 source_file: "tests/player.test.js"
 type: "code"
-community: "player.test.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/playertestjs
+  - community/three
 ---
 
 # player.test.js
 
 ## Connections
 - [[Player.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()]] - `contains` [EXTRACTED]
+- [[addEventListener()_2]] - `contains` [EXTRACTED]
 - [[animateModel()]] - `calls` [EXTRACTED]
 - [[applyArmor()]] - `calls` [EXTRACTED]
 - [[armorModel.js]] - `imports_from` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[speed()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/playertestjs
+#graphify/code #graphify/EXTRACTED #community/three

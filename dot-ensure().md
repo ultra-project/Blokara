@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "gameplay/vegetation.js"
+community: "Chunk"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplay/vegetationjs
+  - community/Chunk
 ---
 
 # .ensure()
@@ -17,4 +17,4 @@ tags:
 - [[BlockEntities]] - `method` [EXTRACTED]
 - [[newBrewingStand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplay/vegetationjs
+#graphify/code #graphify/EXTRACTED #community/Chunk

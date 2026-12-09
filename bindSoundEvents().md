@@ -42,6 +42,7 @@ tags:
 - [[snapSound()]] - `indirect_call` [INFERRED]
 - [[sounds.js]] - `contains` [EXTRACTED]
 - [[splashSound()]] - `indirect_call` [INFERRED]
+- [[sporeSound()]] - `indirect_call` [INFERRED]
 - [[swingSound()]] - `indirect_call` [INFERRED]
 - [[talismanSound()]] - `indirect_call` [INFERRED]
 - [[thwackSound()]] - `indirect_call` [INFERRED]

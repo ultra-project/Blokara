@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "initAudioAndParticles"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/initAudioAndParticles
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

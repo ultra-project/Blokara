@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "behaviors.js"
+community: "fonctionnels.test.js"
 location: "L77"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/behaviorsjs
+  - community/fonctionnelstestjs
 ---
 
 # .getBlock()
@@ -18,8 +18,8 @@ tags:
 - [[dot-key()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[key()_3]] - `calls` [INFERRED]
-- [[key()_4]] - `calls` [INFERRED]
+- [[key()]] - `calls` [INFERRED]
+- [[key()_1]] - `calls` [INFERRED]
 - [[keyAt()_1]] - `calls` [INFERRED]
 - [[levelAt()]] - `calls` [INFERRED]
 - [[st()]] - `calls` [INFERRED]
@@ -31,4 +31,4 @@ tags:
 - [[use()_2]] - `calls` [INFERRED]
 - [[use()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/behaviorsjs
+#graphify/code #graphify/INFERRED #community/fonctionnelstestjs

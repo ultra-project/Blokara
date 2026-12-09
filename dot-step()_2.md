@@ -12,7 +12,7 @@ tags:
 # .step()
 
 ## Connections
-- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/dynamitetestjs

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # specials.js
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
 - [[DIG_CHANCE]] - code - src/entity/specials.js
 - [[MOVABLE]] - code - src/entity/specials.js
 - [[MOVABLE_KEYS]] - code - src/entity/specials.js
 - [[MOVE_CHANCE]] - code - src/entity/specials.js
-- [[SEEDS]] - code - src/entity/specials.js
 - [[isMovable()]] - code - src/entity/specials.js
 - [[moveBlock()]] - code - src/entity/specials.js
 - [[specialTick()]] - code - src/entity/specials.js
@@ -28,16 +27,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_EntityManager]]
-- 3 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_findGround]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_blockReader.js]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_dot-tick]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes
 - [[specials.js]] - degree 23, connects to 8 communities
 - [[specialTick()]] - degree 5, connects to 2 communities
 - [[teleportAway()]] - degree 5, connects to 2 communities
-- [[SEEDS]] - degree 3, connects to 2 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "Menus.js"
-location: "L114"
+community: "i18n.js"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/i18njs
 ---
 
 # .isOpen()
 
 ## Connections
-- [[Sheet]] - `method` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/i18njs

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # PlayerView.js
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
 - [[BOW3_AIM_Q]] - code - src/player/PlayerView.js
@@ -28,7 +28,6 @@ members: 21
 - [[e1]] - code - src/player/PlayerView.js
 - [[q1]] - code - src/player/PlayerView.js
 - [[q2]] - code - src/player/PlayerView.js
-- [[tintArmor()]] - code - src/player/armorModel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,19 +37,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_weaponAnim.js]]
-- 7 edges to [[_COMMUNITY_PlayerView]]
-- 7 edges to [[_COMMUNITY_buildModel]]
-- 6 edges to [[_COMMUNITY_items.js]]
-- 3 edges to [[_COMMUNITY_bowModel.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 10 edges to [[_COMMUNITY_PlayerView]]
+- 10 edges to [[_COMMUNITY_weaponAnim.js]]
+- 6 edges to [[_COMMUNITY_buildModel]]
+- 3 edges to [[_COMMUNITY_three]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_tir.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_Spring]]
+- 1 edge to [[_COMMUNITY_World]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[PlayerView.js]] - degree 62, connects to 12 communities
-- [[tintArmor()]] - degree 3, connects to 2 communities
+- [[PlayerView.js]] - degree 62, connects to 13 communities

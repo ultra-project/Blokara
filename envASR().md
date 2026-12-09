@@ -29,6 +29,7 @@ tags:
 - [[portalOpenSound()]] - `calls` [EXTRACTED]
 - [[rocketSound()]] - `calls` [EXTRACTED]
 - [[rumbleSound()]] - `calls` [EXTRACTED]
+- [[sporeSound()]] - `calls` [EXTRACTED]
 - [[swingSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[talismanSound()]] - `calls` [EXTRACTED]

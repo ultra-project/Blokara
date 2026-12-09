@@ -12,7 +12,7 @@ tags:
 # synth.js
 
 ## Connections
-- [[ACTIONS]] - `contains` [EXTRACTED]
+- [[ACTIONS_1]] - `contains` [EXTRACTED]
 - [[MATERIAL_SOUNDS]] - `contains` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
@@ -70,6 +70,7 @@ tags:
 - [[snapSound()]] - `contains` [EXTRACTED]
 - [[sounds.js]] - `imports_from` [EXTRACTED]
 - [[splashSound()]] - `contains` [EXTRACTED]
+- [[sporeSound()]] - `contains` [EXTRACTED]
 - [[sweepOsc()]] - `contains` [EXTRACTED]
 - [[swingSound()]] - `contains` [EXTRACTED]
 - [[talismanSound()]] - `contains` [EXTRACTED]

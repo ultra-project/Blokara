@@ -12,8 +12,8 @@ tags:
 # swapHeld()
 
 ## Connections
-- [[drop()_1]] - `calls` [EXTRACTED]
+- [[drop()_2]] - `calls` [EXTRACTED]
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
-- [[held()]] - `calls` [EXTRACTED]
+- [[held()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

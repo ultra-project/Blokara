@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "NameTagEditor"
-location: "L7"
+community: "ParticleSystem"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NameTagEditor
+  - community/ParticleSystem
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_1]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NameTagEditor
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

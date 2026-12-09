@@ -23,6 +23,7 @@ tags:
 - [[cheval()]] - `calls` [EXTRACTED]
 - [[chevre()]] - `calls` [EXTRACTED]
 - [[citoyen()]] - `calls` [EXTRACTED]
+- [[cochonLaineux()]] - `calls` [EXTRACTED]
 - [[dragonModel()]] - `calls` [EXTRACTED]
 - [[dromadaire()]] - `calls` [EXTRACTED]
 - [[earOf()]] - `calls` [EXTRACTED]
@@ -50,6 +51,9 @@ tags:
 - [[squelette()]] - `calls` [EXTRACTED]
 - [[squelette_fletri()]] - `calls` [EXTRACTED]
 - [[tortue()]] - `calls` [EXTRACTED]
+- [[vacheChaude()]] - `calls` [EXTRACTED]
+- [[vacheFroide()]] - `calls` [EXTRACTED]
+- [[vache_champignon()]] - `calls` [EXTRACTED]
 - [[vice_de_procedure()]] - `calls` [EXTRACTED]
 - [[villageois()]] - `calls` [EXTRACTED]
 

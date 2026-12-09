@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "code"
-community: "scripts"
+community: "package.json"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scripts
+  - community/packagejson
 ---
 
 # graph
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[scripts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scripts
+#graphify/code #graphify/EXTRACTED #community/packagejson

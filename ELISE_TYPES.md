@@ -2,7 +2,7 @@
 source_file: "src/entity/species.js"
 type: "code"
 community: "elise-entities.test.js"
-location: "L391"
+location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED

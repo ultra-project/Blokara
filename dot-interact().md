@@ -20,6 +20,7 @@ tags:
 - [[dot-particles()]] - `calls` [EXTRACTED]
 - [[dot-spawnFromEgg()]] - `calls` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
+- [[dot-spawnMob()]] - `calls` [EXTRACTED]
 - [[dot-warrantInfo()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/entity/species.js"
 type: "code"
 community: "Mob.js"
-location: "L332"
+location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # sizesOf()
 
 ## Connections
-- [[dot-constructor()_73]] - `calls` [EXTRACTED]
+- [[dot-constructor()_49]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 

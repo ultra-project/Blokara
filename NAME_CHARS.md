@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "NameTagEditor"
+community: "attelage.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NameTagEditor
+  - community/attelagejs
 ---
 
 # NAME_CHARS
@@ -15,4 +15,4 @@ tags:
 - [[NameTagEditor.js]] - `imports` [EXTRACTED]
 - [[attelage.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NameTagEditor
+#graphify/code #graphify/EXTRACTED #community/attelagejs

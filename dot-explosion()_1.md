@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "Effects"
+community: "explosionFX.js"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Effects
+  - community/explosionFXjs
 ---
 
 # .explosion()
@@ -15,4 +15,4 @@ tags:
 - [[dot-explode()_1]] - `calls` [INFERRED]
 - [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Effects
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "enchanting.js"
+community: "fonctionnels.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantingjs
+  - community/fonctionnelstestjs
 ---
 
 # stations.js
@@ -20,7 +20,7 @@ tags:
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[MATERIALS]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
-- [[RECIPES_1]] - `imports` [EXTRACTED]
+- [[RECIPES]] - `imports` [EXTRACTED]
 - [[STATIONS]] - `contains` [EXTRACTED]
 - [[anvilResult()]] - `contains` [EXTRACTED]
 - [[applyBook()]] - `imports` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[takeFrom()]] - `contains` [EXTRACTED]
 - [[xpOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantingjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

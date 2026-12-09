@@ -12,7 +12,7 @@ tags:
 # CLAUDE.md
 
 ## Connections
-- [[Obsidian_1]] - `contains` [EXTRACTED]
+- [[Obsidian]] - `contains` [EXTRACTED]
 - [[graphify]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/CLAUDEmd

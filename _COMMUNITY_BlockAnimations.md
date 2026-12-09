@@ -8,13 +8,13 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[dot-clear()_5]] - code - src/render/blockAnimations.js
+- [[dot-clear()_7]] - code - src/render/blockAnimations.js
 - [[dot-constructor()_94]] - code - src/render/blockAnimations.js
 - [[dot-count()_3]] - code - src/render/blockAnimations.js
 - [[dot-dropMesh()]] - code - src/render/blockAnimations.js
 - [[dot-finishPop()]] - code - src/render/blockAnimations.js
 - [[dot-land()]] - code - src/render/blockAnimations.js
-- [[dot-lightAt()_2]] - code - src/render/blockAnimations.js
+- [[dot-lightAt()_1]] - code - src/render/blockAnimations.js
 - [[dot-mesh()]] - code - src/render/blockAnimations.js
 - [[dot-meshed()]] - code - src/render/blockAnimations.js
 - [[dot-near()_3]] - code - src/render/blockAnimations.js
@@ -39,13 +39,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
+- 6 edges to [[_COMMUNITY_blockAnimations.test.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
-- [[BlockAnimations]] - degree 23, connects to 3 communities
+- [[BlockAnimations]] - degree 23, connects to 2 communities
+- [[animatable()]] - degree 6, connects to 2 communities
 - [[dot-updatePops()]] - degree 7, connects to 1 community
-- [[animatable()]] - degree 6, connects to 1 community
 - [[dot-update()_25]] - degree 4, connects to 1 community
 - [[key()_5]] - degree 4, connects to 1 community

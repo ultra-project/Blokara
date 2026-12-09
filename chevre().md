@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "rgb"
-location: "L433"
+community: "mul"
+location: "L627"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rgb
+  - community/mul
 ---
 
 # chevre()
@@ -19,4 +19,4 @@ tags:
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rgb
+#graphify/code #graphify/EXTRACTED #community/mul

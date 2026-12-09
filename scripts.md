@@ -1,23 +1,23 @@
 ---
 source_file: "package.json"
 type: "code"
-community: "scripts"
+community: "package.json"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scripts
+  - community/packagejson
 ---
 
 # scripts
 
 ## Connections
-- [[build]] - `contains` [EXTRACTED]
+- [[build_1]] - `contains` [EXTRACTED]
 - [[dev]] - `contains` [EXTRACTED]
 - [[graph]] - `contains` [EXTRACTED]
-- [[obsidian]] - `contains` [EXTRACTED]
+- [[obsidian_1]] - `contains` [EXTRACTED]
 - [[package.json]] - `contains` [EXTRACTED]
 - [[preview]] - `contains` [EXTRACTED]
 - [[test]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scripts
+#graphify/code #graphify/EXTRACTED #community/packagejson

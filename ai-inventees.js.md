@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "Goal"
+community: "buildGoals"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/buildGoals
 ---
 
 # ai-inventees.js
@@ -28,4 +28,4 @@ tags:
 - [[floorBelow()]] - `imports` [EXTRACTED]
 - [[offset()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/buildGoals

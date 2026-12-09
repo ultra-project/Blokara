@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "rgb"
-location: "L496"
+location: "L690"
 tags:
   - graphify/code
   - graphify/INFERRED

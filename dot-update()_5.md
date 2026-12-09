@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "Sky"
-location: "L95"
+community: "initAudioAndParticles"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sky
+  - community/initAudioAndParticles
 ---
 
 # .update()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-sweep()]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sky
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

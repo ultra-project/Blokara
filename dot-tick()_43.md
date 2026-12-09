@@ -1,20 +1,20 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "Vehicle"
-location: "L78"
+community: "Quality.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/Qualityjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-tick()_17]] - `calls` [INFERRED]
-- [[dot-tickBoat()]] - `calls` [EXTRACTED]
-- [[dot-tickCart()]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
+- [[run()_11]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

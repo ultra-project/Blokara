@@ -9,7 +9,7 @@ members: 31
 
 ## Members
 - [[branches]] - code - .github/workflows/pages.yml
-- [[build_1]] - code - .github/workflows/pages.yml
+- [[build]] - code - .github/workflows/pages.yml
 - [[cache_4]] - code - .github/workflows/pages.yml
 - [[cancel-in-progress]] - code - .github/workflows/pages.yml
 - [[concurrency]] - code - .github/workflows/pages.yml
@@ -33,10 +33,10 @@ members: 31
 - [[run]] - code - .github/workflows/pages.yml
 - [[runs-on]] - code - .github/workflows/pages.yml
 - [[runs-on_1]] - code - .github/workflows/pages.yml
+- [[steps]] - code - .github/workflows/pages.yml
 - [[steps_1]] - code - .github/workflows/pages.yml
-- [[steps_2]] - code - .github/workflows/pages.yml
 - [[url]] - code - .github/workflows/pages.yml
-- [[uses]] - code - .github/workflows/pages.yml
+- [[uses_1]] - code - .github/workflows/pages.yml
 - [[with]] - code - .github/workflows/pages.yml
 - [[workflow_dispatch]] - code - .github/workflows/pages.yml
 

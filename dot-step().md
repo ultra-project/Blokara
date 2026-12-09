@@ -1,21 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "survival.js"
-location: "L163"
+community: "Spring"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survivaljs
+  - community/Spring
 ---
 
 # .step()
 
 ## Connections
-- [[dot-update()_1]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
-- [[biteDelay()]] - `calls` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
-- [[isWaterNum()]] - `calls` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survivaljs
+#graphify/code #graphify/EXTRACTED #community/Spring

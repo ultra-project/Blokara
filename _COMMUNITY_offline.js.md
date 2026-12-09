@@ -1,21 +1,20 @@
 ---
 type: community
-members: 32
+members: 31
 ---
 
 # offline.js
 
-**Members:** 32 nodes
+**Members:** 31 nodes
 
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()_1]] - code - src/audio/ambience.js
-- [[dot-constructor()_52]] - code - src/audio/ambience.js
-- [[dot-update()_15]] - code - src/audio/ambience.js
+- [[dot-build()]] - code - src/audio/ambience.js
+- [[dot-constructor()_62]] - code - src/audio/ambience.js
+- [[dot-update()_14]] - code - src/audio/ambience.js
 - [[ALIASES]] - code - src/audio/mobVoices.js
 - [[Ambience]] - code - src/audio/ambience.js
-- [[KNOWN_VOICES]] - code - src/audio/mobVoices.js
-- [[RECIPES]] - code - src/audio/offline.js
+- [[RECIPES_1]] - code - src/audio/offline.js
 - [[VOICES]] - code - src/audio/mobVoices.js
 - [[ambience.js]] - code - src/audio/ambience.js
 - [[birdSong()]] - code - src/audio/ambience.js
@@ -49,17 +48,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 72 edges to [[_COMMUNITY_synth.js]]
-- 14 edges to [[_COMMUNITY_audio.test.js]]
+- 71 edges to [[_COMMUNITY_synth.js]]
+- 9 edges to [[_COMMUNITY_audio.test.js]]
 - 7 edges to [[_COMMUNITY_music.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
+- 5 edges to [[_COMMUNITY_initAudioAndParticles]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_water.test.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_nature.test.js]]
 
 ## Top bridge nodes
-- [[offline.js]] - degree 45, connects to 4 communities
+- [[offline.js]] - degree 45, connects to 5 communities
 - [[mobVoices.js]] - degree 22, connects to 4 communities
 - [[ambience.js]] - degree 23, connects to 3 communities
 - [[voiceKeyFor()]] - degree 5, connects to 3 communities
-- [[noiseBuffer()]] - degree 5, connects to 2 communities
+- [[Ambience]] - degree 7, connects to 2 communities

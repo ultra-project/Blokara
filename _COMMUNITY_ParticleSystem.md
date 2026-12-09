@@ -1,11 +1,11 @@
 ---
 type: community
-members: 48
+members: 49
 ---
 
 # ParticleSystem
 
-**Members:** 48 nodes
+**Members:** 49 nodes
 
 ## Members
 - [[dot-archeoFound()]] - code - src/render/particles.js
@@ -19,9 +19,9 @@ members: 48
 - [[dot-bundleEmpty()]] - code - src/render/particles.js
 - [[dot-chip()]] - code - src/render/particles.js
 - [[dot-clear()_2]] - code - src/render/particles.js
-- [[dot-constructor()_38]] - code - src/render/particles.js
-- [[dot-constructor()_39]] - code - src/render/particles.js
-- [[dot-count()_1]] - code - src/render/particles.js
+- [[dot-constructor()_28]] - code - src/render/particles.js
+- [[dot-constructor()_29]] - code - src/render/particles.js
+- [[dot-count()_2]] - code - src/render/particles.js
 - [[dot-dispose()_2]] - code - src/render/particles.js
 - [[dot-dust()]] - code - src/render/particles.js
 - [[dot-emitAmbient()]] - code - src/render/particles.js
@@ -47,15 +47,16 @@ members: 48
 - [[dot-saddle()]] - code - src/render/particles.js
 - [[dot-smoke()]] - code - src/render/particles.js
 - [[dot-spark()]] - code - src/render/particles.js
-- [[dot-spawn()_1]] - code - src/render/particles.js
+- [[dot-spawn()]] - code - src/render/particles.js
 - [[dot-splash()]] - code - src/render/particles.js
+- [[dot-sporeBurst()]] - code - src/render/particles.js
 - [[dot-talisman()]] - code - src/render/particles.js
-- [[dot-update()_8]] - code - src/render/particles.js
-- [[dot-update()_9]] - code - src/render/particles.js
+- [[dot-update()_3]] - code - src/render/particles.js
+- [[dot-update()_4]] - code - src/render/particles.js
 - [[ParticlePool]] - code - src/render/particles.js
 - [[ParticleSystem]] - code - src/render/particles.js
 - [[hexRgb()]] - code - src/render/particles.js
-- [[rnd()_2]] - code - src/render/particles.js
+- [[rnd()_1]] - code - src/render/particles.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,12 +66,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_particles.js]]
-- 4 edges to [[_COMMUNITY_audio.test.js]]
+- 8 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 1 edge to [[_COMMUNITY_initAudioAndParticles]]
 
 ## Top bridge nodes
-- [[ParticleSystem]] - degree 45, connects to 3 communities
-- [[ParticlePool]] - degree 8, connects to 2 communities
-- [[rnd()_2]] - degree 35, connects to 1 community
+- [[ParticleSystem]] - degree 46, connects to 3 communities
+- [[rnd()_1]] - degree 36, connects to 1 community
+- [[ParticlePool]] - degree 8, connects to 1 community
 - [[hexRgb()]] - degree 5, connects to 1 community

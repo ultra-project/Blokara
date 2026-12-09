@@ -1,17 +1,18 @@
 ---
 type: community
-members: 23
+members: 24
 ---
 
 # EliseCity.js
 
-**Members:** 23 nodes
+**Members:** 24 nodes
 
 ## Members
+- [[dot-cityColumn()]] - code - src/world/EliseGenerator.js
 - [[AWNINGS]] - code - src/world/EliseCity.js
 - [[EliseCity.js]] - code - src/world/EliseCity.js
 - [[FACADES]] - code - src/world/EliseCity.js
-- [[FLOWERS_1]] - code - src/world/EliseCity.js
+- [[FLOWERS]] - code - src/world/EliseCity.js
 - [[GLASS]] - code - src/world/EliseCity.js
 - [[HOUSES]] - code - src/world/EliseCity.js
 - [[STYLES_2]] - code - src/world/EliseCity.js
@@ -40,17 +41,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 7 edges to [[_COMMUNITY_blockIndex]]
 - 6 edges to [[_COMMUNITY_EliseGenerator.js]]
 - 5 edges to [[_COMMUNITY_elise-ville.test.js]]
 - 4 edges to [[_COMMUNITY_EliseGenerator]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_dot-landmarkColumn]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_mulberry32]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
 
 ## Top bridge nodes
 - [[EliseCity.js]] - degree 33, connects to 6 communities
 - [[districtOf()]] - degree 5, connects to 3 communities
-- [[blockColumn()]] - degree 7, connects to 2 communities
-- [[streetColumn()]] - degree 5, connects to 2 communities
-- [[sidewalkColumn()]] - degree 4, connects to 2 communities
+- [[dot-cityColumn()]] - degree 7, connects to 2 communities
+- [[blockColumn()]] - degree 7, connects to 1 community
+- [[towerPlot()]] - degree 6, connects to 1 community
