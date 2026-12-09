@@ -831,13 +831,20 @@ function fillFace(ctx, pts, color, k, seed, opts = {}) {
   ctx.restore();
 }
 
+const ICON_GLOW = {
+  glowrod: (def) => def.top,
+  lava: () => [1, 0.45, 0.08],
+  flame: (def) => (def.key === 'feu_de_camp_ames' ? [0.35, 0.85, 0.95] : [1, 0.72, 0.25]),
+};
+
 /** Icône en boîtes isométriques (escaliers, dalles, barrières, murets, lits…). */
 function drawIsoBoxes(ctx, def, boxes) {
   const sorted = [...boxes].sort((a, b) => (a[0] + a[2] + a[1] * 0.01) - (b[0] + b[2] + b[1] * 0.01));
   const boards = def.pattern === 'planks' || def.pattern === 'door';
   for (const [bi, b] of sorted.entries()) {
     const [x0, y0, z0, x1, y1, z1] = b;
-    const styled = boxStyleColor(def, b[6]); // mécanismes de voltite : manche, plots, face de piston…
+    // Mécanismes de voltite (manche, plots, face de piston…) ; lueurs plus vives qu'en jeu (pas d'émission ici).
+    const styled = ICON_GLOW[b[6]]?.(def) ?? boxStyleColor(def, b[6]);
     const top = styled ?? (b[6] === 'blanket' ? def.top : b[6] === 'sheet' || b[6] === 'pillow' ? [0.94, 0.94, 0.9] : def.top);
     const side = styled ?? (b[6] === 'blanket' ? def.top : b[6] === 'sheet' || b[6] === 'pillow' ? [0.9, 0.9, 0.86] : def.side);
     const wood = b[6] === 'wood';
@@ -1141,14 +1148,22 @@ function drawBlock(ctx, def) {
   }
 }
 
+const TORCH_FLAMES = {
+  torche: ['#ff8a1c', '#ffd36a', '#fff6c8'],
+  torche_voltite: ['#a01810', '#ff3a22', '#ffb0a0'],
+  torche_cuivre: ['#2e9a3a', '#6ae07a', '#e0ffe0'],
+  torche_ames: ['#1e7a9a', '#5ad0ea', '#e0f8ff'],
+};
+
 function drawTorch(ctx, def) {
   // Torche de voltite : tête rouge braise au lieu de la flamme.
-  const volt = def?.key === 'torche_voltite';
+  // Torches de cuivre et des âmes : flamme verte ou bleue.
+  const [outer, inner, core] = TORCH_FLAMES[def?.key] ?? TORCH_FLAMES.torche;
   ctx.fillStyle = '#5a3e1e'; ctx.fillRect(14, 12, 4, 18);
   ctx.fillStyle = '#8a6232'; ctx.fillRect(14, 12, 2, 18);
-  ctx.fillStyle = volt ? '#a01810' : '#ff8a1c'; ctx.fillRect(12, 6, 8, 8);
-  ctx.fillStyle = volt ? '#ff3a22' : '#ffd36a'; ctx.fillRect(14, 4, 4, 8);
-  ctx.fillStyle = volt ? '#ffb0a0' : '#fff6c8'; ctx.fillRect(14, 8, 2, 2);
+  ctx.fillStyle = outer; ctx.fillRect(12, 6, 8, 8);
+  ctx.fillStyle = inner; ctx.fillRect(14, 4, 4, 8);
+  ctx.fillStyle = core; ctx.fillRect(14, 8, 2, 2);
 }
 
 /** Boîtes représentatives d'un modèle pour son icône (barrières raccordées, lit entier…). */
@@ -1162,6 +1177,8 @@ function iconBoxes(def) {
     case 'piston': case 'observer': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'up' })]);
     case 'repeater': case 'comparator': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
     case 'dispenser': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 's' })]);
+    case 'rod': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'up' })]);
+    case 'bell': case 'grindstone': case 'stonecutter': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
     case 'bed': {
       // Pied et tête à l'échelle d'un seul bloc.
       const foot = modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e', part: 'foot' })]);

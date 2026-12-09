@@ -13,6 +13,8 @@ import { enchantOffers, applyOffer, applyBook, bookCost, countBookshelves, descr
 import { INGREDIENTS, BREW_SECONDS, FUEL_BREWS, canBrew } from '../gameplay/potions.js';
 import { EFFECT_INFO } from '../gameplay/potions.js';
 import { takeFurnaceXp } from '../gameplay/BlockEntities.js';
+import { STATIONS, ANVIL_WEAR } from '../gameplay/stations.js';
+import { BLOCK_BY_KEY } from '../world/blocks.js';
 import { events } from '../events.js';
 import { lang } from '../i18n.js';
 import { ItemPreview } from './ItemPreview.js';
@@ -31,7 +33,7 @@ function saveList(key, list) {
 }
 const escapeHtml = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', '\'': '&#39;' })[c]);
 
-const CONTAINER_TITLES = { coffre: 'Coffre', coffre_piege: 'Coffre piégé', malle_voyage: 'Malle de voyage', entonnoir: 'Entonnoir', distributeur: 'Distributeur', lanceur: 'Lanceur' };
+const CONTAINER_TITLES = { tonneau: 'Tonneau', coffre_elise: 'Coffre d\'Élise', coffre_cuivre: 'Coffre en cuivre', haut_fourneau: 'Haut fourneau', fumoir: 'Fumoir', coffre: 'Coffre', coffre_piege: 'Coffre piégé', malle_voyage: 'Malle de voyage', entonnoir: 'Entonnoir', distributeur: 'Distributeur', lanceur: 'Lanceur' };
 const SCREEN_ICONS = { inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', fourneau: 'flame', coffre: 'chest', enchantement: 'star', alambic: 'flame' };
 
 export function itemName(id) {
@@ -104,7 +106,7 @@ export class InventoryScreen {
     this.kind = kind;
     this.be = be;
     // Table d'enchantement : ses deux cases (objet, lapis ou livre) sont rendues à la fermeture comme la grille.
-    this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : kind === 'enchantement' ? 2 : 0).fill(null);
+    this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : kind === 'enchantement' ? 2 : STATIONS[kind]?.slots ?? 0).fill(null);
     if (kind === 'enchantement' && be) this.shelves = countBookshelves(this.player.world, be.x, be.y, be.z);
     this.build();
     this.root.classList.remove('hidden');
@@ -211,8 +213,16 @@ export class InventoryScreen {
       title = 'Établi'; plank = 'red'; subtitle = 'Fabrication 3×3';
       const cells = this.craft.map((_, i) => slot(this.arrayRef('craft', this.craft, i)));
       top = `<div class="box"><div class="craft">${grid(cells, 3, 'grid')}${ARROW}<div class="result">${craftOut(3)}<span class="result-name"></span></div></div></div>`;
+    } else if (STATIONS[k]) {
+      // Tailleur de pierre, meule, enclume, table de forge (src/gameplay/stations.js).
+      const st = STATIONS[k];
+      title = st.title; hint = st.hint; subtitle = '<span class="station-cost"></span>';
+      const ins = this.craft.map((_, i) => slot(this.arrayRef('station', this.craft, i, (x) => st.accepts(i, x))));
+      const n = k === 'tailleur_pierre' ? 12 : 1;
+      const outs = Array.from({ length: n }, (_, i) => slot({ group: 'stationOut', index: i, output: true, get: () => this.stationOptions()[i]?.stack ?? null, set: () => {}, accepts: () => false }, 'output'));
+      top = `<div class="box"><div class="craft">${grid(ins, ins.length, 'grid')}${ARROW}${n > 1 ? grid(outs, 6, 'grid') : `<div class="result">${outs[0]}<span class="result-name"></span></div>`}</div></div>`;
     } else if (k === 'fourneau') {
-      title = 'Fourneau'; plank = 'gold'; subtitle = '<span class="furnace-state"></span>';
+      title = CONTAINER_TITLES[this.be?.block] ?? 'Fourneau'; plank = 'gold'; subtitle = '<span class="furnace-state"></span>';
       const s = this.be.slots;
       top = `<div class="box"><div class="furnace">
         <div class="col">${slot(this.arrayRef('furnace', s, 0))}${FLAME}${slot(this.arrayRef('furnace', s, 1, (st) => fuelValue(st.id) > 0))}</div>
@@ -481,6 +491,8 @@ export class InventoryScreen {
     if (this.kind === 'fourneau') this.renderFurnace();
     if (this.kind === 'alambic') this.renderBrewing();
     if (this.kind === 'enchantement') this.renderEnchant();
+    const costEl = this.root.querySelector('.station-cost');
+    if (costEl) { const o = this.stationOptions()[0]; costEl.textContent = o?.cost ? `${o.cost} niveau${o.cost > 1 ? 'x' : ''} · tu as ${this.player.xp.level}` : ''; }
     this.renderFooter();
     this.renderCursor();
   }
@@ -741,7 +753,36 @@ export class InventoryScreen {
     }
   }
 
+  /** Sorties proposées par le poste ouvert (tailleur, meule, enclume, forge). */
+  stationOptions() {
+    return STATIONS[this.kind]?.options(this.craft) ?? [];
+  }
+
+  clickStation(ref, shift) {
+    const o = this.stationOptions()[ref.index];
+    if (!o) return;
+    const p = this.player, s = o.stack;
+    if (!shift && this.cursor && !(same(this.cursor, s) && this.cursor.count + s.count <= maxStack(s.id))) return;
+    if (o.cost && !p.creative && !p.xp.spend(o.cost)) return;
+    if (shift) { const left = p.inventory.add(s.id, s.count, s.damage ?? 0, s.ench); if (left) this.throwStack({ ...s, count: left }); }
+    else if (this.cursor) this.cursor.count += s.count;
+    else this.cursor = { ...s };
+    o.take(this.craft);
+    if (o.xp) events.emit('furnace:take', { xp: o.xp });
+    events.emit('station:use', { kind: this.kind });
+    // L'enclume s'abîme à l'usage (12 %), jusqu'à casser.
+    if (this.kind.startsWith('enclume') && this.be && Math.random() < 0.12) {
+      const next = ANVIL_WEAR[this.kind];
+      const w = p.world, { x, y, z } = this.be;
+      const cur = w.getBlock(x, y, z);
+      if (next) w.setBlock(x, y, z, BLOCK_BY_KEY[next] + (cur - BLOCK_BY_KEY[this.kind]));
+      else { w.setBlock(x, y, z, 0); this.close(); events.emit('anvil:break', { x, y, z }); return; }
+      this.kind = next;
+    }
+  }
+
   clickOutput(ref, shift) {
+    if (ref.group === 'stationOut') { this.clickStation(ref, shift); return; }
     if (ref.group === 'furnaceOut') {
       const s = ref.get();
       if (!s) return;

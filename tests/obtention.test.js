@@ -51,6 +51,8 @@ const SPECIAL = [
   ['oeuf', []],                      // Mob.js : les poules pondent
   ['mandat_arret', ['dossier']],     // EntityManager.js : un juge délivre un mandat contre un dossier
   ...SEEDS.map((id) => [id, []]),    // specials.js : le fouisseur déterre des graines
+  ['enclume_ebrechee', ['enclume']],            // InventoryScreen.js : l'enclume s'use à chaque travail
+  ['enclume_endommagee', ['enclume_ebrechee']],
   ['obsidienne', ['seau_lave', 'seau_eau']], // simulation.js : source de lave touchée par l'eau
   ...SHEEP_COLORS.map(([c]) => [woolItem(c), ['cisailles']]), // EntityManager.js : tondre un mouton
 ];

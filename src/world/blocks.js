@@ -102,7 +102,9 @@ for (const b of data.blocks) {
       side: colors ? hexToRgb(colors.side) : [0, 0, 0],
       bottom: colors ? hexToRgb(colors.bottom) : [0, 0, 0],
     };
-    if (b.lightWhenLit !== undefined) def.light = state.lit === false ? 0 : b.lightWhenLit;
+    if (b.lightWhenLit !== undefined) def.light = (b.onState ? state[b.onState] : state.lit) === false ? 0 : b.lightWhenLit;
+    // Bougies : 3 de lumière par bougie allumée.
+    if (b.lightPerCandle !== undefined) def.light = state.lit ? b.lightPerCandle * (state.count ?? 1) : 0;
     // Atténuation de la lumière (0 = transparente, 15 = bloque tout).
     def.lightOpacity = layer === 'air' ? 0
       : layer === 'lava' ? 15

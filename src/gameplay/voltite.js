@@ -570,7 +570,8 @@ registerUse('dynamite', ({ world, x, y, z, player }) => {
 /** Blocs qu'aucun piston ne déplace. */
 const IMMOVABLE = new Set(['roche_mere', 'obsidienne', 'obsidienne_pleureuse', 'portail_fournaise', 'portail_elise',
   'coffre', 'fourneau', 'alambic', 'malle_voyage', 'table_enchantement', 'phare', 'ancre_retour', 'barre_tribunal',
-  'tete_piston', 'coffre_piege', 'entonnoir', 'distributeur', 'lanceur']);
+  'tete_piston', 'coffre_piege', 'entonnoir', 'distributeur', 'lanceur', 'haut_fourneau', 'fumoir', 'tonneau',
+  'coffre_elise', 'tourne_disque', 'feu_de_camp', 'feu_de_camp_ames', 'pupitre', 'bibliotheque_sculptee', 'conduit']);
 /** Blocs détruits (et lâchés) par une poussée plutôt que déplacés. */
 const FRAGILE_MODELS = new Set(['door', 'bed', 'cross', 'crop', 'torch', 'wire', 'lever', 'button', 'plate', 'repeater',
   'ladder', 'vine', 'lantern', 'lily', 'rail', 'cactus', 'portal', 'layer', 'carpet', 'comparator', 'hook', 'tripwire']);
@@ -580,7 +581,7 @@ function movability(num) {
   const d = def(num);
   if (!d) return 'blocked';
   if (d.replaceable) return 'empty';
-  if (IMMOVABLE.has(d.key) || d.hardness < 0) return 'blocked';
+  if (IMMOVABLE.has(d.key) || d.key.startsWith('coffre_cuivre') || d.hardness < 0) return 'blocked';
   if (d.model === 'piston' && d.state.extended) return 'blocked';
   if (FRAGILE_MODELS.has(d.model) || !d.solid) return 'fragile';
   return 'move';
