@@ -16,8 +16,12 @@ import { takeFurnaceXp } from '../gameplay/BlockEntities.js';
 import { events } from '../events.js';
 import { lang } from '../i18n.js';
 import { ItemPreview } from './ItemPreview.js';
+import { recipesFor, ingredientItems, droppedBy, dropsItself, craftingSteps } from '../gameplay/recipeBook.js';
 
 const FAV_KEY = 'blokara.creative.favoris';
+const BOOK_KEY = 'blokara.recettes.ouvert';
+const BOOK_W = 290; // largeur du livre de recettes (px, avant échelle)
+const BOOK_GAP = 14;
 const RECENT_KEY = 'blokara.creative.recents';
 function loadList(key) {
   try { const v = JSON.parse(localStorage.getItem(key) ?? '[]'); return Array.isArray(v) ? v : []; } catch { return []; }
@@ -84,7 +88,7 @@ export class InventoryScreen {
     });
     window.addEventListener('mouseup', (e) => { if (e.button === 2) this.paint = null; });
     window.addEventListener('blur', () => { this.paint = null; });
-    window.addEventListener('resize', () => { if (this.isOpen) this.fit(); });
+    window.addEventListener('resize', () => { if (this.isOpen) { this.fit(); this.placeBook(); } });
     document.addEventListener('mousemove', (e) => {
       this.cursorEl.style.left = `${e.clientX}px`;
       this.cursorEl.style.top = `${e.clientY}px`;
@@ -185,6 +189,9 @@ export class InventoryScreen {
     let title = 'Inventaire', plank = '', subtitle = '', top = '', showBag = true, hint = 'Clic droit : moitié · clic droit glissé : une par case · Maj+clic : ranger';
     let tabs = '';
     let tab = null;
+    // Livre de recettes : en Survie, à côté de l'inventaire et de l'établi (posé à gauche, l'inventaire ne bouge pas).
+    const bookable = k === 'inventaire' || k === 'etabli';
+    if (this.bookOpen === undefined) { try { this.bookOpen = localStorage.getItem(BOOK_KEY) === '1'; } catch { this.bookOpen = false; } }
     if (k === 'creatif') {
       title = 'Créatif';
       tab = this.creativeTab ?? 'tout';
@@ -242,6 +249,7 @@ export class InventoryScreen {
     this.root.innerHTML = `<div class="frame panel">
       <header class="panel-head"><span class="panel-icon">${icon(SCREEN_ICONS[k] ?? 'cube')}</span><h1>${title}</h1>
         ${subtitle ? `<span class="panel-sub">${subtitle}</span>` : ''}
+        ${bookable ? `<button class="head-btn${this.bookOpen ? ' on' : ''}" data-rb-toggle title="Livre de recettes">${icon('book')}<span>Recettes</span></button>` : ''}
         <button class="close-btn" data-close aria-label="Fermer">${icon('close')}</button></header>
       <section class="panel-body">
         ${tabs}
@@ -249,10 +257,12 @@ export class InventoryScreen {
         ${showBag ? `<div class="box"><span class="box-title">Sac</span>${bag}<span class="box-title sep">Barre des blocs</span>${hot}</div>` : ''}
         <footer class="inv-footer"><div><span class="name"></span><span class="meta"></span></div>
           <span class="hint">${hint}</span></footer>
-      </section></div>`;
+      </section></div>
+      ${bookable && this.bookOpen ? '<aside class="recipe-book"></aside>' : ''}`;
     this.hovered = null;
     this.render();
     this.fit();
+    if (bookable && this.bookOpen) { this.renderBook(); this.placeBook(); }
     const input = this.root.querySelector('.search');
     if (input) {
       input.addEventListener('input', () => { this.search = input.value; this.creativePage = 0; this.build(); });
@@ -359,8 +369,95 @@ export class InventoryScreen {
     const zoom = Number(getComputedStyle(document.documentElement).getPropertyValue('--ui-scale')) || 1;
     const h = frame.offsetHeight * zoom + 24;
     const w = frame.offsetWidth * zoom + 20;
-    const scale = Math.min(1, (window.innerHeight - 24) / h, (window.innerWidth - 24) / w);
+    let scale = Math.min(1, (window.innerHeight - 24) / h, (window.innerWidth - 24) / w);
+    // Livre ouvert : l'inventaire reste centré, on le réduit seulement s'il n'y a pas la place du livre à gauche.
+    if (this.root.querySelector('.recipe-book')) scale = Math.min(scale, (window.innerWidth / 2 - 12) / ((frame.offsetWidth / 2 + BOOK_GAP + BOOK_W) * zoom));
+    this.fitScale = scale;
     if (scale < 1) frame.style.transform = `scale(${scale})`;
+  }
+
+  /** Pose le livre à gauche du cadre, à sa hauteur et à son échelle. */
+  placeBook() {
+    const book = this.root.querySelector('.recipe-book');
+    const frame = this.root.querySelector('.frame');
+    if (!book || !frame) return;
+    const zoom = Number(getComputedStyle(document.documentElement).getPropertyValue('--ui-scale')) || 1;
+    const s = zoom * (this.fitScale ?? 1);
+    const r = frame.getBoundingClientRect();
+    book.style.transform = `scale(${s})`;
+    book.style.left = `${r.left - BOOK_GAP * s - BOOK_W}px`;
+    book.style.top = `${r.top}px`;
+    book.style.height = `${r.height / s}px`;
+  }
+
+  /** Contenu du livre : la liste filtrée, ou la fiche de l'objet choisi. */
+  renderBook() {
+    const book = this.root.querySelector('.recipe-book');
+    if (!book) return;
+    const id = this.bookItem && getItem(this.bookItem) ? this.bookItem : null;
+    if (!id) {
+      book.innerHTML = `<div class="rb-head">${icon('book')}<b>Recettes</b></div>
+        <label class="search-box rb-search">${icon('search')}<input class="book-search" type="text" placeholder="Rechercher" value="${escapeHtml(this.bookSearch ?? '')}"></label>
+        <div class="rb-list"></div>`;
+      const input = book.querySelector('.book-search');
+      input.addEventListener('mousedown', (e) => e.stopPropagation());
+      input.addEventListener('input', () => { this.bookSearch = input.value; this.bookScroll = 0; this.renderBookList(); });
+      this.renderBookList();
+      return;
+    }
+    const recipes = recipesFor(id);
+    let body = '';
+    if (recipes.length) body += recipes.map((r) => this.recipeHtml(r, id)).join('');
+    else {
+      const from = droppedBy(id);
+      body += '<p class="rb-note">Ne se fabrique pas.</p>';
+      if (from.length) body += `<p class="rb-label">S'obtient en cassant</p><div class="rb-cells">${from.map((b) => this.bookCell(b)).join('')}</div>`;
+      else if (dropsItself(id)) body += '<p class="rb-note">Se récolte en cassant ce bloc dans le monde.</p>';
+      else body += '<p class="rb-note">Se trouve dans le monde : coffres, créatures, échanges…</p>';
+    }
+    const steps = craftingSteps(id);
+    if (steps.length) {
+      body += `<p class="rb-label">Avant, fabrique</p>${steps.map((st) => `<div class="rb-step"><span class="rb-step-name">${escapeHtml(itemName(st.id))}</span>${this.recipeHtml(st.recipe, st.id)}</div>`).join('')}`;
+    }
+    book.innerHTML = `<div class="rb-head"><button class="rb-back" data-rb-back title="Retour">${icon('back')}</button>
+        <img src="${iconURL(id)}" alt=""><b>${escapeHtml(itemName(id))}</b></div>
+      <div class="rb-body">${body}</div>`;
+  }
+
+  renderBookList() {
+    const list = this.root.querySelector('.recipe-book .rb-list');
+    if (!list) return;
+    const q = normalize(this.bookSearch ?? '');
+    const ids = itemsInCategory('tout').filter((id) => getItem(id)?.kind !== 'spawn_egg'
+      && (!q || normalize(itemName(id)).includes(q) || id.includes(q.replace(/ /g, '_'))));
+    list.innerHTML = ids.length ? ids.map((id) => this.bookCell(id)).join('') : '<p class="rb-note">Aucun objet.</p>';
+    list.scrollTop = this.bookScroll ?? 0;
+    list.onscroll = () => { this.bookScroll = list.scrollTop; };
+  }
+
+  /** Case cliquable du livre ; `want` peut être un tag (#planches) : on montre son premier objet. */
+  bookCell(want, count = 1, cls = '') {
+    if (!want) return `<span class="rb-cell empty ${cls}"></span>`;
+    const options = ingredientItems(want);
+    const id = options[0];
+    if (!id) return `<span class="rb-cell empty ${cls}"></span>`;
+    const title = options.length > 1 ? `Au choix : ${options.slice(0, 6).map(itemName).join(', ')}${options.length > 6 ? '…' : ''}` : itemName(id);
+    return `<span class="rb-cell ${cls}" data-rb-item="${id}" title="${escapeHtml(title)}"><img src="${iconURL(id)}" alt="" draggable="false">${count > 1 ? `<span class="count">${count}</span>` : ''}${options.length > 1 ? '<i class="rb-any"></i>' : ''}</span>`;
+  }
+
+  recipeHtml(r, id) {
+    const where = r.kind === 'smelt' ? 'Fourneau' : r.table ? 'Établi' : 'Inventaire';
+    const grid = `<div class="rb-grid" style="grid-template-columns:repeat(${r.w},auto)">${r.cells.map((c) => this.bookCell(c)).join('')}</div>`;
+    return `<div class="rb-recipe">${grid}<span class="rb-arrow">${r.kind === 'smelt' ? icon('flame') : '→'}</span>${this.bookCell(id, r.count, 'out')}<small class="rb-where">${where}</small></div>`;
+  }
+
+  clickBook(e) {
+    if (e.target.closest('[data-rb-back]')) { this.bookItem = this.bookTrail?.pop() ?? null; this.renderBook(); return; }
+    const cell = e.target.closest('[data-rb-item]');
+    if (!cell || cell.dataset.rbItem === this.bookItem) return;
+    (this.bookTrail ??= []).push(this.bookItem ?? null);
+    this.bookItem = cell.dataset.rbItem;
+    this.renderBook();
   }
 
   render() {
@@ -505,6 +602,13 @@ export class InventoryScreen {
   onMouseDown(e) {
     e.preventDefault();
     if (e.target.closest('[data-close]')) { this.close(); return; }
+    if (e.target.closest('[data-rb-toggle]')) {
+      this.bookOpen = !this.bookOpen;
+      try { localStorage.setItem(BOOK_KEY, this.bookOpen ? '1' : '0'); } catch { /* stockage indisponible */ }
+      this.build();
+      return;
+    }
+    if (e.target.closest('.recipe-book')) { this.clickBook(e); return; }
     const offer = e.target.closest('[data-offer], [data-book]');
     if (offer) { if (!offer.classList.contains('off')) { this.clickEnchant(offer); this.render(); } return; }
     const tabBtn = e.target.closest('[data-tab]');

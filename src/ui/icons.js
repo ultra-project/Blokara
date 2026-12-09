@@ -29,6 +29,7 @@ export const UI_ICONS = {
   grid: P('<path fill="currentColor" d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z"/>'),
   bag: P('<path fill="currentColor" d="M8 7V6a4 4 0 0 1 8 0v1h3l1 14H4L5 7h3Zm2 0h4V6a2 2 0 0 0-4 0v1Z"/>'),
   search: P('<circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'),
+  book: P('<path fill="currentColor" d="M5 3.5A2.5 2.5 0 0 1 7.5 1H20v17H7.5a.5.5 0 0 0 0 1H20v2H7.5A2.5 2.5 0 0 1 5 18.5v-15ZM9 5v2h8V5H9Zm0 4v2h6V9H9Z"/>'),
   info: P('<path fill="currentColor" d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Zm-1 8v8h2v-8h-2Zm0-4v2h2V6h-2Z"/>'),
 };
 
