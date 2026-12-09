@@ -1,12 +1,12 @@
 ---
-source_file: "tests/simulation.test.js"
+source_file: "tests/fire.test.js"
 type: "code"
-community: "World"
-location: "L22"
+community: "blockIndex"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/blockIndex
 ---
 
 # makeWorld()
@@ -18,7 +18,6 @@ tags:
 - [[World]] - `calls` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[makeField()]] - `calls` [EXTRACTED]
-- [[simulation.test.js]] - `contains` [EXTRACTED]
+- [[fire.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/blockIndex

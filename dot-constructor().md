@@ -1,22 +1,17 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "Tutorial"
-location: "L81"
+community: "survie.test.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-read()]] - `calls` [EXTRACTED]
-- [[dot-render()]] - `calls` [EXTRACTED]
-- [[dot-skip()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
-- [[createRoot()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/survietestjs

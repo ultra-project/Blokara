@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-canContinue()_1]] - `method` [EXTRACTED]
 - [[dot-canStart()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_5]] - `method` [EXTRACTED]
+- [[dot-constructor()_9]] - `method` [EXTRACTED]
 - [[dot-near()]] - `method` [EXTRACTED]
 - [[dot-pick()]] - `method` [EXTRACTED]
-- [[dot-start()_2]] - `method` [EXTRACTED]
+- [[dot-start()_3]] - `method` [EXTRACTED]
 - [[dot-stop()_1]] - `method` [EXTRACTED]
 - [[dot-tick()_2]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]

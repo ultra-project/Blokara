@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # XpOrbs
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
 - [[dot-clear()_1]] - code - src/gameplay/xpOrbs.js
-- [[dot-constructor()_20]] - code - src/gameplay/xpOrbs.js
+- [[dot-constructor()_13]] - code - src/gameplay/xpOrbs.js
 - [[dot-pending()]] - code - src/gameplay/xpOrbs.js
 - [[dot-remove()_1]] - code - src/gameplay/xpOrbs.js
 - [[dot-spawn()]] - code - src/gameplay/xpOrbs.js
-- [[dot-update()_4]] - code - src/gameplay/xpOrbs.js
+- [[dot-update()_3]] - code - src/gameplay/xpOrbs.js
 - [[XpOrbs]] - code - src/gameplay/xpOrbs.js
 - [[orbTexture()]] - code - src/gameplay/xpOrbs.js
+- [[splitXp()]] - code - src/gameplay/xpOrbs.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +26,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_survival.js]]
-- 3 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_isSolid]]
+- 4 edges to [[_COMMUNITY_survie.test.js]]
+- 3 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 1 edge to [[_COMMUNITY_useBlock]]
 
 ## Top bridge nodes
 - [[XpOrbs]] - degree 9, connects to 2 communities
-- [[dot-spawn()]] - degree 3, connects to 2 communities
-- [[dot-update()_4]] - degree 3, connects to 1 community
+- [[splitXp()]] - degree 3, connects to 2 communities
+- [[dot-spawn()]] - degree 3, connects to 1 community
+- [[dot-update()_3]] - degree 3, connects to 1 community
 - [[orbTexture()]] - degree 2, connects to 1 community

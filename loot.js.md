@@ -18,6 +18,7 @@ tags:
 - [[LOOT]] - `contains` [EXTRACTED]
 - [[VERDICT]] - `contains` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
+- [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[dragons.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports_from` [EXTRACTED]

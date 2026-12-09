@@ -1,18 +1,18 @@
 ---
 source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "dynamite.test.js"
+community: "species.js"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/speciesjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_20]] - `calls` [INFERRED]
+- [[dot-tick()_21]] - `calls` [INFERRED]
 - [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/speciesjs

@@ -1,21 +1,18 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/gameplay/objets.js"
 type: "code"
-community: "fire.js"
-location: "L35"
+community: "blocks.js"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/blocksjs
 ---
 
 # def()
 
 ## Connections
-- [[consume()_2]] - `calls` [EXTRACTED]
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireTick()]] - `calls` [EXTRACTED]
-- [[isWater()_1]] - `calls` [EXTRACTED]
-- [[lavaTick()]] - `calls` [EXTRACTED]
+- [[brush()]] - `calls` [EXTRACTED]
+- [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

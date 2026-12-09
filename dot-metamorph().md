@@ -1,0 +1,20 @@
+---
+source_file: "src/render/particles.js"
+type: "code"
+community: "ParticleSystem"
+location: "L551"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/ParticleSystem
+---
+
+# .metamorph()
+
+## Connections
+- [[dot-spawn()_2]] - `calls` [INFERRED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[hexRgb()]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

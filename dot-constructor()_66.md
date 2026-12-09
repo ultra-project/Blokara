@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "buildGoals"
-location: "L443"
+community: "three"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/three
 ---
 
 # .constructor()
 
 ## Connections
-- [[MeleeGoal]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/three

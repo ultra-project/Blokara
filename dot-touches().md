@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/common.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "ChunkWriter"
 location: "L43"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/NetherGeneratorjs
+  - community/ChunkWriter
 ---
 
 # .touches()
@@ -16,4 +16,4 @@ tags:
 - [[dot-place()_2]] - `calls` [INFERRED]
 - [[ChunkWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/NetherGeneratorjs
+#graphify/code #graphify/INFERRED #community/ChunkWriter

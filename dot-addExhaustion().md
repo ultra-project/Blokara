@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: ".damage"
+community: "Vitals"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/damage
+  - community/Vitals
 ---
 
 # .addExhaustion()
@@ -17,7 +17,7 @@ tags:
 - [[dot-attackEntity()]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [INFERRED]
 - [[dot-damage()_2]] - `calls` [EXTRACTED]
-- [[dot-tick()_35]] - `calls` [EXTRACTED]
+- [[dot-tick()_39]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/damage
+#graphify/code #graphify/INFERRED #community/Vitals

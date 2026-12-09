@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L157"
+community: "spritePixels"
+location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

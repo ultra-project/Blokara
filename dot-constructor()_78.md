@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L60"
+community: "Goal"
+location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[SeekShadeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/Goal

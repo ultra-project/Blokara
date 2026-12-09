@@ -1,18 +1,21 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "EntityManager"
-location: "L44"
+community: "Inventory"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/Inventory
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[makeWorld()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/Inventory

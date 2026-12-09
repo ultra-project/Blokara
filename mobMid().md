@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "audio.test.js"
-location: "L972"
+community: "ParticleSystem"
+location: "L1076"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/ParticleSystem
 ---
 
 # mobMid()
@@ -15,4 +15,4 @@ tags:
 - [[bindParticleEvents()]] - `calls` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

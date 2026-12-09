@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
-location: "L232"
+community: ".think"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/think
 ---
 
 # .think()
@@ -18,4 +18,4 @@ tags:
 - [[dot-tick()_19]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/think

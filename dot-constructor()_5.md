@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "AvoidPlayerGoal"
-location: "L111"
+community: "ItemPreview"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvoidPlayerGoal
+  - community/ItemPreview
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

@@ -1,19 +1,38 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L49"
+community: "specials.js"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/specialsjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-detonate()]] - `calls` [EXTRACTED]
-- [[dot-tick()_20]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[dot-computePaths()]] - `calls` [EXTRACTED]
+- [[dot-onDeath()]] - `calls` [EXTRACTED]
+- [[dot-separate()]] - `calls` [EXTRACTED]
+- [[dot-sweep()_1]] - `calls` [EXTRACTED]
+- [[dot-tick()_22]] - `calls` [INFERRED]
+- [[dot-tick()_24]] - `calls` [INFERRED]
+- [[dot-update()_11]] - `calls` [EXTRACTED]
+- [[dot-updateItems()]] - `calls` [EXTRACTED]
+- [[dot-updateSpawning()]] - `calls` [EXTRACTED]
+- [[dot-updateWither()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[carryItems()]] - `calls` [EXTRACTED]
+- [[run()_5]] - `calls` [INFERRED]
+- [[run()_4]] - `calls` [INFERRED]
+- [[run()_6]] - `calls` [INFERRED]
+- [[run()_7]] - `calls` [INFERRED]
+- [[run()_8]] - `calls` [INFERRED]
+- [[run()_9]] - `calls` [INFERRED]
+- [[run()_10]] - `calls` [INFERRED]
+- [[run()_11]] - `calls` [INFERRED]
+- [[specialTick()]] - `calls` [EXTRACTED]
+- [[ticks()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/specialsjs

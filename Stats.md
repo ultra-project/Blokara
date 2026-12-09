@@ -15,7 +15,7 @@ tags:
 - [[dot-constructor()_36]] - `method` [EXTRACTED]
 - [[dot-reset()]] - `method` [EXTRACTED]
 - [[dot-save()_1]] - `method` [EXTRACTED]
-- [[dot-tick()_18]] - `method` [EXTRACTED]
+- [[dot-tick()_20]] - `method` [EXTRACTED]
 - [[Stats.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

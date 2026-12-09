@@ -12,8 +12,8 @@ tags:
 # .renderFurnace()
 
 ## Connections
-- [[dot-render()_7]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-update()_14]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[smeltResult()]] - `calls` [EXTRACTED]
 

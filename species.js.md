@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "species.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/speciesjs
 ---
 
 # species.js
@@ -23,6 +23,7 @@ tags:
 - [[GOLD_ARMOR]] - `contains` [EXTRACTED]
 - [[GROW_TICKS]] - `contains` [EXTRACTED]
 - [[HOSTILE_TYPES]] - `contains` [EXTRACTED]
+- [[HYBRIDS]] - `contains` [EXTRACTED]
 - [[ItemPreview.js]] - `imports_from` [EXTRACTED]
 - [[LOVE_TICKS]] - `contains` [EXTRACTED]
 - [[MAGMA_SIZES]] - `contains` [EXTRACTED]
@@ -36,6 +37,7 @@ tags:
 - [[SPECIES]] - `contains` [EXTRACTED]
 - [[SURFACE_TYPES]] - `contains` [EXTRACTED]
 - [[VARIANTS]] - `contains` [EXTRACTED]
+- [[canMate()]] - `contains` [EXTRACTED]
 - [[climateOf()]] - `contains` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
@@ -44,12 +46,15 @@ tags:
 - [[elise-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports_from` [EXTRACTED]
+- [[faune.js]] - `imports_from` [EXTRACTED]
 - [[faune.test.js]] - `imports_from` [EXTRACTED]
+- [[hybridOf()]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
+- [[pairKey()]] - `contains` [EXTRACTED]
 - [[pickVariant()]] - `contains` [EXTRACTED]
 - [[sizesOf()]] - `contains` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
@@ -59,4 +64,4 @@ tags:
 - [[wearsGold()]] - `contains` [EXTRACTED]
 - [[woolItem()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/speciesjs

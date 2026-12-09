@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "Vehicle.js"
+community: "entity.test.js"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/entitytestjs
 ---
 
 # .moveAxis()
@@ -16,4 +16,4 @@ tags:
 - [[dot-step()_2]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

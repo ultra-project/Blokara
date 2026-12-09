@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "Ambience"
-location: "L146"
+community: "audio/index.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Ambience
+  - community/audio/indexjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Ambience
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

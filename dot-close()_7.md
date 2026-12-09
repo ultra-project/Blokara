@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "Options.js"
-location: "L151"
+community: "t"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/t
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_89]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
+- [[dot-onClose()_4]] - `calls` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/t

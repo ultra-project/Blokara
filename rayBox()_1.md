@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "EntityManager"
-location: "L1815"
+community: "crafting.js"
+location: "L1183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/craftingjs
 ---
 
 # rayBox()
 
 ## Connections
-- [[dot-pickEntity()]] - `calls` [EXTRACTED]
-- [[EntityManager.js]] - `contains` [EXTRACTED]
+- [[Player.js]] - `contains` [EXTRACTED]
+- [[raycastVoxels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -12,7 +12,7 @@ tags:
 # .constructor()
 
 ## Connections
-- [[dot-close()_1]] - `calls` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
 - [[NameTagEditor]] - `method` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 

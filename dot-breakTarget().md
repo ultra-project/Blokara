@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
+community: "Inventory"
 location: "L795"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/Inventory
 ---
 
 # .breakTarget()
@@ -22,4 +22,4 @@ tags:
 - [[fortuneDrops()]] - `calls` [EXTRACTED]
 - [[harvestDrops()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/Inventory

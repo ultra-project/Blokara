@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "attelage.js"
+community: "faune.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/faunejs
 ---
 
 # hooks.js
@@ -16,5 +16,6 @@ tags:
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[MOB_INTERACTIONS]] - `contains` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
+- [[faune.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/faunejs

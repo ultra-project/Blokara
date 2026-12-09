@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "events.js"
+community: "elise-entities.test.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/elise-entitiestestjs
 ---
 
 # events
@@ -35,6 +35,7 @@ tags:
 - [[entity.test.js]] - `imports` [EXTRACTED]
 - [[events.js]] - `contains` [EXTRACTED]
 - [[farming.js]] - `imports` [EXTRACTED]
+- [[faune.js]] - `imports` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[fishing.js]] - `imports` [EXTRACTED]
@@ -66,4 +67,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

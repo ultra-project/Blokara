@@ -12,7 +12,7 @@ tags:
 # collarPoint()
 
 ## Connections
-- [[dot-update()_22]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
 - [[attelage.js]] - `contains` [EXTRACTED]
 - [[leashes.js]] - `imports` [EXTRACTED]
 - [[snapLeash()]] - `calls` [EXTRACTED]

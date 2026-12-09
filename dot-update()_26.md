@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L95"
+community: "Keybinds"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/Keybinds
 ---
 
 # .update()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

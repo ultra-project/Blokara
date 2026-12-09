@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/structures/common.js"
 type: "code"
-community: "NetherGenerator.js"
+community: "ChunkWriter"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/ChunkWriter
 ---
 
 # .foundation()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [EXTRACTED]
+- [[dot-get()_5]] - `calls` [EXTRACTED]
 - [[dot-inside()]] - `calls` [EXTRACTED]
 - [[ChunkWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

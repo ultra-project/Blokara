@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "audio.test.js"
-location: "L81"
+community: "BlockReader"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/BlockReader
 ---
 
 # .clear()
 
 ## Connections
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[dot-clear()_4]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

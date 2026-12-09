@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Chat.js"
 type: "code"
-community: "InventoryScreen"
+community: "Chat"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Chat
 ---
 
 # .print()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Chat

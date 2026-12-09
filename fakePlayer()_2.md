@@ -12,7 +12,7 @@ tags:
 # fakePlayer()
 
 ## Connections
-- [[dot-set()_6]] - `calls` [INFERRED]
+- [[dot-set()_2]] - `calls` [INFERRED]
 - [[Inventory]] - `calls` [EXTRACTED]
 - [[Vitals]] - `calls` [EXTRACTED]
 - [[objets-lot5.test.js]] - `contains` [EXTRACTED]

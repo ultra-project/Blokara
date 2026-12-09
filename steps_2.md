@@ -1,19 +1,23 @@
 ---
-source_file: ".github/workflows/pages.yml"
+source_file: ".github/workflows/obsidian.yml"
 type: "code"
-community: "pages.yml"
-location: "L42"
+community: "steps"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pagesyml
+  - community/steps
 ---
 
 # steps
 
 ## Connections
-- [[deploy]] - `contains` [EXTRACTED]
-- [[id]] - `contains` [EXTRACTED]
-- [[uses_1]] - `contains` [EXTRACTED]
+- [[env]] - `contains` [EXTRACTED]
+- [[name_3]] - `contains` [EXTRACTED]
+- [[run_1]] - `contains` [EXTRACTED]
+- [[uses_2]] - `contains` [EXTRACTED]
+- [[vault]] - `contains` [EXTRACTED]
+- [[with_1]] - `contains` [EXTRACTED]
+- [[working-directory]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pagesyml
+#graphify/code #graphify/EXTRACTED #community/steps

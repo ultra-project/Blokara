@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "InventoryScreen"
+community: "getItem"
 location: "L1442"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/getItem
 ---
 
 # iconURL()
@@ -25,4 +25,4 @@ tags:
 - [[showTalismanFlash()]] - `calls` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -45,14 +45,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_models.js]]
-- 33 edges to [[_COMMUNITY_rgb]]
+- 36 edges to [[_COMMUNITY_models.js]]
+- 36 edges to [[_COMMUNITY_rgb]]
 - 19 edges to [[_COMMUNITY_mul]]
 - 9 edges to [[_COMMUNITY_headPainter]]
 - 4 edges to [[_COMMUNITY_momie]]
 
 ## Top bridge nodes
-- [[vnoise()]] - degree 62, connects to 5 communities
+- [[vnoise()]] - degree 66, connects to 5 communities
 - [[glow()]] - degree 14, connects to 4 communities
 - [[rodeur()]] - degree 6, connects to 3 communities
 - [[sentinelle()]] - degree 6, connects to 3 communities

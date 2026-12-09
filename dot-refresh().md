@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/waterfalls.js"
 type: "code"
-community: "audio.test.js"
+community: "ParticleSystem"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/ParticleSystem
 ---
 
 # .refresh()
 
 ## Connections
-- [[dot-update()_8]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

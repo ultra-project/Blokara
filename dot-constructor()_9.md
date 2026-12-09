@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Minimap"
-location: "L94"
+community: "AvoidPlayerGoal"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/AvoidPlayerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal

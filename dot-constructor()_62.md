@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "InventoryScreen"
-location: "L5"
+community: "ChunkWriter"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

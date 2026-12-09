@@ -12,8 +12,8 @@ tags:
 # .throwPotion()
 
 ## Connections
-- [[dot-constructor()_106]] - `calls` [EXTRACTED]
-- [[dot-mesh()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_1]] - `calls` [EXTRACTED]
+- [[dot-mesh()]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
 - [[getItem()_1]] - `calls` [EXTRACTED]
 

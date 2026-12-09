@@ -1,22 +1,21 @@
 ---
 type: community
-members: 42
+members: 43
 ---
 
 # items/icons.js
 
-**Members:** 42 nodes
+**Members:** 43 nodes
 
 ## Members
 - [[BARK]] - code - src/items/icons.js
-- [[ESSENCES_2]] - code - src/world/mesher.js
+- [[ESSENCES]] - code - src/world/mesher.js
 - [[GREEN]] - code - src/items/icons.js
 - [[GREEN_D]] - code - src/items/icons.js
 - [[GREEN_L]] - code - src/items/icons.js
 - [[ICON_GLOW]] - code - src/items/icons.js
 - [[MASKS]] - code - src/items/icons.js
 - [[MASKS_OBJETS]] - code - src/items/iconMasks.js
-- [[MASK_PALETTE]] - code - src/items/icons.js
 - [[SHAPE_BY_KEY]] - code - src/items/icons.js
 - [[SHERD_MOTIFS]] - code - src/items/iconMasks.js
 - [[STEM]] - code - src/items/icons.js
@@ -34,6 +33,7 @@ members: 42
 - [[drawIsoBoxes()]] - code - src/items/icons.js
 - [[drawLadder()]] - code - src/items/icons.js
 - [[drawLantern()]] - code - src/items/icons.js
+- [[drawMask()]] - code - src/items/icons.js
 - [[drawPane()]] - code - src/items/icons.js
 - [[drawSprite()]] - code - src/items/icons.js
 - [[drawTorch()]] - code - src/items/icons.js
@@ -47,6 +47,7 @@ members: 42
 - [[mixc()]] - code - src/items/icons.js
 - [[rgbArr()]] - code - src/items/icons.js
 - [[rng()]] - code - src/items/icons.js
+- [[shade()]] - code - src/items/icons.js
 - [[shapeIsCurve()]] - code - src/items/icons.js
 - [[strHash()]] - code - src/items/icons.js
 - [[stylePixel()]] - code - src/items/icons.js
@@ -60,26 +61,26 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 17 edges to [[_COMMUNITY_spritePixels]]
-- 11 edges to [[_COMMUNITY_heldItem.js]]
-- 7 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_getItem]]
+- 13 edges to [[_COMMUNITY_heldItem.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_mesher.js]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
 - 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_InventoryScreen]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_asie.test.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
-- 1 edge to [[_COMMUNITY_simulation.test.js]]
+- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
 - 1 edge to [[_COMMUNITY_blockDecor.js]]
 - 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
 - 1 edge to [[_COMMUNITY_Hud.js]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_attelage.test.js]]
-- 1 edge to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
 
 ## Top bridge nodes
 - [[itemsicons.js]] - degree 85, connects to 17 communities
 - [[drawBlockIcon()]] - degree 13, connects to 3 communities
 - [[blockFacePixels()]] - degree 5, connects to 1 community
 - [[boxStyleColor()]] - degree 4, connects to 1 community
-- [[mixc()]] - degree 2, connects to 1 community
+- [[drawMask()]] - degree 3, connects to 1 community

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-eliseCamera()]] - `calls` [EXTRACTED]
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "EntityManager"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/EntityManager
 ---
 
 # findGround()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-canStart()_3]] - `calls` [EXTRACTED]
 - [[dot-canStart()_24]] - `calls` [EXTRACTED]
-- [[dot-canStart()_14]] - `calls` [EXTRACTED]
+- [[dot-canStart()_15]] - `calls` [EXTRACTED]
 - [[dot-issueWarrant()]] - `calls` [EXTRACTED]
 - [[dot-pick()_1]] - `calls` [EXTRACTED]
 - [[dot-spawnElise()]] - `calls` [EXTRACTED]
@@ -23,8 +23,8 @@ tags:
 - [[dot-spawnVillagers()]] - `calls` [EXTRACTED]
 - [[dot-summonBoss()]] - `calls` [EXTRACTED]
 - [[dot-summonMinions()]] - `calls` [EXTRACTED]
-- [[dot-tick()_6]] - `calls` [EXTRACTED]
-- [[dot-tick()_7]] - `calls` [EXTRACTED]
+- [[dot-tick()_9]] - `calls` [EXTRACTED]
+- [[dot-tick()_10]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[canStandAt()]] - `calls` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[specials.js]] - `imports` [EXTRACTED]
 - [[teleportAway()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

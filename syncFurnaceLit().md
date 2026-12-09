@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "getItem"
+community: "BlockEntities"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/BlockEntities
 ---
 
 # syncFurnaceLit()
 
 ## Connections
-- [[dot-tick()_39]] - `calls` [EXTRACTED]
+- [[dot-tick()_1]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/BlockEntities

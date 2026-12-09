@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-clear()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[XpOrbs]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/XpOrbs

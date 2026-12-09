@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[DIRS4]] - `contains` [EXTRACTED]
+- [[DIRS4_1]] - `contains` [EXTRACTED]
 - [[DIRS8]] - `contains` [EXTRACTED]
 - [[LEAVES]] - `contains` [EXTRACTED]
 - [[LOGS]] - `contains` [EXTRACTED]

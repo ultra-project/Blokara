@@ -1,18 +1,18 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "EntityManager"
-location: "L54"
+community: "species.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/speciesjs
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/speciesjs

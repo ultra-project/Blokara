@@ -1,18 +1,18 @@
 ---
 source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "isSolid"
+community: "useBlock"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isSolid
+  - community/useBlock
 ---
 
 # st()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [INFERRED]
+- [[dot-getBlock()_1]] - `calls` [INFERRED]
 - [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isSolid
+#graphify/code #graphify/EXTRACTED #community/useBlock

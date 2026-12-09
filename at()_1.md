@@ -15,6 +15,6 @@ tags:
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[carrieres.test.js]] - `contains` [EXTRACTED]
 - [[chunk()_1]] - `calls` [EXTRACTED]
-- [[key()_3]] - `calls` [EXTRACTED]
+- [[key()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asietestjs

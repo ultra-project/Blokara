@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "main.js"
-location: "L7"
+community: "BlockReader"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

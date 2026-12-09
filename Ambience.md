@@ -1,23 +1,23 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "Ambience"
+community: "offline.js"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Ambience
+  - community/offlinejs
 ---
 
 # Ambience
 
 ## Connections
 - [[dot-around3D()]] - `method` [EXTRACTED]
-- [[dot-build()]] - `method` [EXTRACTED]
-- [[dot-constructor()_31]] - `method` [EXTRACTED]
-- [[dot-update()_16]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_81]] - `method` [EXTRACTED]
+- [[dot-update()_22]] - `method` [EXTRACTED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Ambience
+#graphify/code #graphify/EXTRACTED #community/offlinejs

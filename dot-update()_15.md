@@ -1,19 +1,23 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "World"
+location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/World
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_23]] - `calls` [EXTRACTED]
-- [[dot-update()_12]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [EXTRACTED]
+- [[dot-update()_19]] - `calls` [INFERRED]
+- [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/World

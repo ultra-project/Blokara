@@ -1,21 +1,21 @@
 ---
 source_file: "src/i18n.js"
 type: "code"
-community: "i18n.js"
+community: "t"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/t
 ---
 
 # t()
 
 ## Connections
-- [[dot-constructor()_52]] - `calls` [EXTRACTED]
+- [[dot-constructor()_94]] - `calls` [EXTRACTED]
 - [[dot-constructor()_35]] - `calls` [EXTRACTED]
-- [[dot-constructor()_53]] - `calls` [EXTRACTED]
-- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-constructor()_16]] - `calls` [EXTRACTED]
+- [[dot-render()_7]] - `calls` [EXTRACTED]
 - [[dot-showSign()]] - `calls` [EXTRACTED]
 - [[BookScreen.js]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[quitToTitle()]] - `calls` [EXTRACTED]
 - [[save()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/t

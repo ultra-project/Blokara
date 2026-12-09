@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "Mob"
-location: "L413"
+community: "Mob.js"
+location: "L436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/Mobjs
 ---
 
 # wearsGold()
@@ -17,4 +17,4 @@ tags:
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/Mobjs

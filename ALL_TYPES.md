@@ -2,7 +2,7 @@
 source_file: "src/entity/species.js"
 type: "code"
 community: "ItemPreview.js"
-location: "L403"
+location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED

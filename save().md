@@ -12,7 +12,7 @@ tags:
 # save()
 
 ## Connections
-- [[dot-serialize()_3]] - `calls` [INFERRED]
+- [[dot-serialize()_2]] - `calls` [INFERRED]
 - [[frame()_1]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[openWorld()]] - `calls` [EXTRACTED]

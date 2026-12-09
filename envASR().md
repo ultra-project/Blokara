@@ -27,6 +27,7 @@ tags:
 - [[playerVoice()]] - `calls` [EXTRACTED]
 - [[portalDroneSound()]] - `calls` [EXTRACTED]
 - [[portalOpenSound()]] - `calls` [EXTRACTED]
+- [[puffSound()]] - `calls` [EXTRACTED]
 - [[rocketSound()]] - `calls` [EXTRACTED]
 - [[rumbleSound()]] - `calls` [EXTRACTED]
 - [[sporeSound()]] - `calls` [EXTRACTED]

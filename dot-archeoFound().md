@@ -12,7 +12,7 @@ tags:
 # .archeoFound()
 
 ## Connections
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()_2]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_2]] - `calls` [EXTRACTED]
 

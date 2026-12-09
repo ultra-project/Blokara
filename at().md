@@ -15,6 +15,6 @@ tags:
 - [[asie.test.js]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[chunk()]] - `calls` [EXTRACTED]
-- [[key()_2]] - `calls` [EXTRACTED]
+- [[key()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asietestjs

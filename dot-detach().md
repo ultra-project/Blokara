@@ -1,21 +1,18 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Mob"
-location: "L802"
+community: "species.js"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/speciesjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-trySpawn()]] - `calls` [INFERRED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[disposeGear()]] - `calls` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/speciesjs

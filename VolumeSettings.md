@@ -1,22 +1,22 @@
 ---
 source_file: "src/audio/settings.js"
 type: "code"
-community: "initAudioAndParticles"
+community: "audio/index.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/audio/indexjs
 ---
 
 # VolumeSettings
 
 ## Connections
-- [[dot-constructor()_26]] - `calls` [EXTRACTED]
-- [[dot-constructor()_30]] - `method` [EXTRACTED]
+- [[dot-constructor()_27]] - `calls` [EXTRACTED]
+- [[dot-constructor()_31]] - `method` [EXTRACTED]
 - [[dot-get()_1]] - `method` [EXTRACTED]
 - [[dot-load()]] - `method` [EXTRACTED]
-- [[dot-onChange()]] - `method` [EXTRACTED]
+- [[dot-onChange()_1]] - `method` [EXTRACTED]
 - [[dot-save()]] - `method` [EXTRACTED]
 - [[dot-set()_1]] - `method` [EXTRACTED]
 - [[AudioEngine.js]] - `imports` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[renderWav()]] - `calls` [EXTRACTED]
 - [[settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

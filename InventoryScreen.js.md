@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "getItem"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/InventoryScreenjs
 ---
 
 # InventoryScreen.js
@@ -51,7 +51,7 @@ tags:
 - [[enchantLabel()]] - `imports` [EXTRACTED]
 - [[enchantOffers()]] - `imports` [EXTRACTED]
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
-- [[escapeHtml()_1]] - `contains` [EXTRACTED]
+- [[escapeHtml()_2]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
@@ -80,7 +80,7 @@ tags:
 - [[recipeBook.js]] - `imports_from` [EXTRACTED]
 - [[recipesFor()]] - `imports` [EXTRACTED]
 - [[sacs.js]] - `imports_from` [EXTRACTED]
-- [[same()_1]] - `contains` [EXTRACTED]
+- [[same()]] - `contains` [EXTRACTED]
 - [[saveList()]] - `contains` [EXTRACTED]
 - [[slotInner()]] - `contains` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
@@ -91,4 +91,4 @@ tags:
 - [[takeOut()]] - `imports` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # BlockEntities
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-constructor()_18]] - code - src/gameplay/BlockEntities.js
+- [[dot-constructor()_4]] - code - src/gameplay/BlockEntities.js
 - [[dot-ensure()]] - code - src/gameplay/BlockEntities.js
 - [[dot-get()]] - code - src/gameplay/BlockEntities.js
 - [[dot-key()]] - code - src/gameplay/BlockEntities.js
 - [[dot-remove()]] - code - src/gameplay/BlockEntities.js
 - [[dot-restore()]] - code - src/gameplay/BlockEntities.js
-- [[dot-serialize()_1]] - code - src/gameplay/BlockEntities.js
+- [[dot-serialize()]] - code - src/gameplay/BlockEntities.js
+- [[dot-tick()_1]] - code - src/gameplay/BlockEntities.js
 - [[BlockEntities]] - code - src/gameplay/BlockEntities.js
+- [[syncFurnaceLit()]] - code - src/gameplay/BlockEntities.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,20 +27,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_World]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_constants.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_fire.js]]
 - 1 edge to [[_COMMUNITY_fonctionnels.js]]
-- 1 edge to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_mobilier.js]]
 - 1 edge to [[_COMMUNITY_voltite-machines.js]]
+- 1 edge to [[_COMMUNITY_potions.js]]
+- 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes
-- [[BlockEntities]] - degree 18, connects to 6 communities
 - [[dot-key()]] - degree 10, connects to 6 communities
+- [[BlockEntities]] - degree 18, connects to 5 communities
+- [[dot-tick()_1]] - degree 4, connects to 2 communities
+- [[syncFurnaceLit()]] - degree 3, connects to 2 communities
 - [[dot-ensure()]] - degree 4, connects to 1 community

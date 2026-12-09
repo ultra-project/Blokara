@@ -12,7 +12,7 @@ tags:
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [INFERRED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
 - [[at()_2]] - `calls` [EXTRACTED]
 - [[pyramides.test.js]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Fishing"
+community: "obtention.test.js"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fishing
+  - community/obtentiontestjs
 ---
 
 # .use()
@@ -16,4 +16,4 @@ tags:
 - [[dot-reel()]] - `calls` [EXTRACTED]
 - [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fishing
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

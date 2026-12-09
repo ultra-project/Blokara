@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Mob"
+community: ".think"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/think
 ---
 
 # .tick()
@@ -15,4 +15,4 @@ tags:
 - [[dot-think()]] - `calls` [INFERRED]
 - [[GoalSelector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/think

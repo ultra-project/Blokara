@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "i18n.js"
-location: "L35"
+community: "minimap.test.js"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/minimaptestjs
 ---
 
 # .isOpen()
 
 ## Connections
-- [[SignEditor]] - `method` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

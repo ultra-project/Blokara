@@ -1,20 +1,24 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L29"
+community: "Inventory"
+location: "L22"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - graphify/INFERRED
+  - community/Inventory
 ---
 
 # .get()
 
 ## Connections
-- [[dot-foundation()]] - `calls` [EXTRACTED]
-- [[dot-inside()]] - `calls` [EXTRACTED]
-- [[ChunkWriter]] - `method` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-selectedStack()]] - `calls` [INFERRED]
+- [[dot-updateVitals()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[selectedStack()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/INFERRED #community/Inventory

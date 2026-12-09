@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "sleep.js"
+community: "survie.test.js"
 location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sleepjs
+  - community/survietestjs
 ---
 
 # useBed()
@@ -17,7 +17,7 @@ tags:
 - [[mobilier.js]] - `imports` [EXTRACTED]
 - [[monsterNear()]] - `calls` [EXTRACTED]
 - [[nextMorning()]] - `calls` [EXTRACTED]
-- [[say()_1]] - `calls` [EXTRACTED]
+- [[say()]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sleepjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

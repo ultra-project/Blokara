@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "initAudioAndParticles"
+community: "audio/index.js"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/audio/indexjs
 ---
 
 # .applyVolume()
 
 ## Connections
-- [[dot-constructor()_26]] - `calls` [EXTRACTED]
+- [[dot-constructor()_27]] - `calls` [EXTRACTED]
 - [[AudioEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sacs.js"
 type: "code"
-community: "events.js"
+community: "sacs-livres.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/sacs-livrestestjs
 ---
 
 # sacs.js
@@ -31,4 +31,4 @@ tags:
 - [[takeOut()]] - `contains` [EXTRACTED]
 - [[weightOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs

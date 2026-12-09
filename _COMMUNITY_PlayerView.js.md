@@ -39,19 +39,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 9 edges to [[_COMMUNITY_PlayerView]]
 - 9 edges to [[_COMMUNITY_weaponAnim.js]]
-- 8 edges to [[_COMMUNITY_PlayerView]]
-- 5 edges to [[_COMMUNITY_ItemPreview.js]]
-- 3 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_ItemPreview.js]]
 - 3 edges to [[_COMMUNITY_bowModel.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_attelage.test.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_isSolid]]
-- 1 edge to [[_COMMUNITY_ItemEntity]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_player.test.js]]
+- 2 edges to [[_COMMUNITY_species.js]]
+- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_useBlock]]
 - 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes

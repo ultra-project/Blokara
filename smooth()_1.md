@@ -1,19 +1,19 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "synth.js"
-location: "L132"
+community: "PlayerView"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/PlayerView
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-update()_16]] - `calls` [EXTRACTED]
-- [[ambience.js]] - `contains` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-updateBow3()]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

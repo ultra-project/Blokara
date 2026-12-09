@@ -1,35 +1,19 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "InventoryScreen"
-location: "L238"
+community: "offline.js"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/offlinejs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-arrayRef()]] - `calls` [EXTRACTED]
-- [[dot-avatarHtml()]] - `calls` [EXTRACTED]
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-fit()]] - `calls` [EXTRACTED]
-- [[dot-invRef()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-open()_6]] - `calls` [EXTRACTED]
-- [[dot-paintOver()]] - `calls` [EXTRACTED]
-- [[dot-placeBook()]] - `calls` [EXTRACTED]
-- [[dot-render()_7]] - `calls` [EXTRACTED]
-- [[dot-renderBook()]] - `calls` [EXTRACTED]
-- [[dot-stationOptions()]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[findRecipe()]] - `calls` [EXTRACTED]
-- [[fuelValue()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_81]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[noiseBuffer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/offlinejs

@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "i18n.js"
-location: "L166"
+community: "NameTagEditor"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/NameTagEditor
 ---
 
 # .close()
 
 ## Connections
-- [[dot-done()]] - `calls` [EXTRACTED]
-- [[dot-onClose()_1]] - `calls` [EXTRACTED]
-- [[dot-startSign()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[dot-constructor()_35]] - `calls` [EXTRACTED]
+- [[dot-onClose()_2]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/NameTagEditor

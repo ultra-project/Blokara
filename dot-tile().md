@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "Minimap"
+community: "minimap.test.js"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/minimaptestjs
 ---
 
 # .tile()
 
 ## Connections
-- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_9]] - `calls` [EXTRACTED]
 - [[Minimap]] - `method` [EXTRACTED]
 - [[chunkPixels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "initAudioAndParticles"
+community: "audio/index.js"
 location: "L163"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/initAudioAndParticles
+  - community/audio/indexjs
 ---
 
 # .play()
@@ -18,4 +18,4 @@ tags:
 - [[AudioEngine]] - `method` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/initAudioAndParticles
+#graphify/code #graphify/INFERRED #community/audio/indexjs

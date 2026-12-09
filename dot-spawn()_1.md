@@ -1,50 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "ParticleSystem"
-location: "L49"
+community: "BlockReader"
+location: "L50"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/ParticleSystem
+  - graphify/EXTRACTED
+  - community/BlockReader
 ---
 
 # .spawn()
 
 ## Connections
-- [[dot-archeoFound()]] - `calls` [INFERRED]
-- [[dot-arrowEffect()]] - `calls` [INFERRED]
-- [[dot-arrowTrail()]] - `calls` [INFERRED]
-- [[dot-bookSigned()]] - `calls` [INFERRED]
-- [[dot-bubble()]] - `calls` [INFERRED]
-- [[dot-bundleEmpty()]] - `calls` [INFERRED]
-- [[dot-burnUp()]] - `calls` [INFERRED]
-- [[dot-chip()]] - `calls` [INFERRED]
-- [[dot-ember()]] - `calls` [INFERRED]
-- [[dot-explosion()]] - `calls` [INFERRED]
-- [[dot-fireOut()]] - `calls` [INFERRED]
-- [[dot-fireSmoke()]] - `calls` [INFERRED]
-- [[dot-fireworkBurst()]] - `calls` [INFERRED]
-- [[dot-hearts()]] - `calls` [INFERRED]
-- [[dot-hornWave()]] - `calls` [INFERRED]
-- [[dot-lavaPop()]] - `calls` [INFERRED]
-- [[dot-leashAttach()]] - `calls` [INFERRED]
-- [[dot-leashKnot()]] - `calls` [INFERRED]
-- [[dot-leashSnap()]] - `calls` [INFERRED]
-- [[dot-mobDeath()]] - `calls` [INFERRED]
-- [[dot-mobEffect()]] - `calls` [INFERRED]
-- [[dot-mobHurt()]] - `calls` [INFERRED]
-- [[dot-mount()]] - `calls` [INFERRED]
-- [[dot-mountJump()]] - `calls` [INFERRED]
-- [[dot-named()]] - `calls` [INFERRED]
-- [[dot-potionCloud()]] - `calls` [INFERRED]
-- [[dot-potionSplash()]] - `calls` [INFERRED]
-- [[dot-saddle()]] - `calls` [INFERRED]
-- [[dot-smoke()]] - `calls` [INFERRED]
-- [[dot-spark()]] - `calls` [INFERRED]
-- [[dot-splash()]] - `calls` [INFERRED]
-- [[dot-sporeBurst()]] - `calls` [INFERRED]
-- [[dot-talisman()]] - `calls` [INFERRED]
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[texture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/BlockReader

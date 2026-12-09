@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Mob"
-location: "L939"
+community: "specials.js"
+location: "L1782"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Mob
+  - graphify/INFERRED
+  - community/specialsjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[Mob]] - `method` [EXTRACTED]
+- [[dot-serialize()_3]] - `calls` [INFERRED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[save()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/INFERRED #community/specialsjs

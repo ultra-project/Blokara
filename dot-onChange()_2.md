@@ -1,18 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: ".step"
-location: "L13"
+community: "Keybinds"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/Keybinds
 ---
 
 # .onChange()
 
 ## Connections
-- [[dot-constructor()_108]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/Keybinds

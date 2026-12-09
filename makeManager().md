@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # makeManager()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[getItem()_1]] - `calls` [EXTRACTED]
-- [[makeWorld()_1]] - `calls` [EXTRACTED]
+- [[makeWorld()]] - `calls` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

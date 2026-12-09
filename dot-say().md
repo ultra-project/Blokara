@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "SleepController"
+community: "survie.test.js"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SleepController
+  - community/survietestjs
 ---
 
 # .say()
 
 ## Connections
-- [[dot-start()_11]] - `calls` [EXTRACTED]
-- [[dot-update()_3]] - `calls` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[dot-wake()]] - `calls` [EXTRACTED]
 - [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SleepController
+#graphify/code #graphify/EXTRACTED #community/survietestjs

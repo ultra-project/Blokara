@@ -19,7 +19,7 @@ members: 33
 - [[dot-showPlace()]] - code - src/ui/Hud.js
 - [[dot-toast()]] - code - src/ui/Hud.js
 - [[dot-toggleDebug()]] - code - src/ui/Hud.js
-- [[dot-update()_14]] - code - src/ui/Hud.js
+- [[dot-update()_13]] - code - src/ui/Hud.js
 - [[dot-updateDebug()]] - code - src/ui/Hud.js
 - [[dot-updateElise()_1]] - code - src/ui/Hud.js
 - [[CARDINALS]] - code - src/ui/Hud.js
@@ -37,7 +37,7 @@ members: 33
 - [[bar()]] - code - src/ui/Hud.js
 - [[headingOf()]] - code - src/ui/Hud.js
 - [[hex()]] - code - src/ui/SkyClock.js
-- [[lerp()]] - code - src/ui/SkyClock.js
+- [[lerp()_1]] - code - src/ui/SkyClock.js
 - [[mix()]] - code - src/ui/SkyClock.js
 - [[skyHtml()]] - code - src/ui/SkyClock.js
 - [[skyState()]] - code - src/ui/SkyClock.js
@@ -51,16 +51,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Menus.js]]
-- 4 edges to [[_COMMUNITY_InventoryScreen]]
-- 4 edges to [[_COMMUNITY_Player.js]]
+- 4 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_crafting.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_sacs-livres.test.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 
 ## Top bridge nodes
 - [[Hud.js]] - degree 21, connects to 7 communities
 - [[Hud]] - degree 17, connects to 2 communities
 - [[SkyClock.js]] - degree 11, connects to 1 community
-- [[dot-update()_14]] - degree 7, connects to 1 community
+- [[dot-update()_13]] - degree 7, connects to 1 community
 - [[skyState()]] - degree 7, connects to 1 community

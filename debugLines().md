@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "i18n.js"
+community: "t"
 location: "L873"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/t
 ---
 
 # debugLines()
@@ -19,4 +19,4 @@ tags:
 - [[qualityLevel()]] - `calls` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/t

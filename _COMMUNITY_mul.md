@@ -10,11 +10,11 @@ members: 21
 ## Members
 - [[bateau()]] - code - src/entity/models.js
 - [[boulette_papier()]] - code - src/entity/models.js
+- [[calmar_luisant()]] - code - src/entity/models.js
 - [[canard()]] - code - src/entity/models.js
-- [[cerf()]] - code - src/entity/models.js
+- [[chevre()]] - code - src/entity/models.js
 - [[hippocampe()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
-- [[lapin()]] - code - src/entity/models.js
 - [[mix()_1]] - code - src/entity/models.js
 - [[mouton()]] - code - src/entity/models.js
 - [[mul()]] - code - src/entity/models.js
@@ -38,16 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_rgb]]
-- 24 edges to [[_COMMUNITY_models.js]]
+- 34 edges to [[_COMMUNITY_rgb]]
+- 29 edges to [[_COMMUNITY_models.js]]
 - 19 edges to [[_COMMUNITY_vnoise]]
-- 11 edges to [[_COMMUNITY_headPainter]]
+- 9 edges to [[_COMMUNITY_headPainter]]
 - 4 edges to [[_COMMUNITY_momie]]
 - 1 edge to [[_COMMUNITY_Atlas]]
 
 ## Top bridge nodes
-- [[mul()]] - degree 44, connects to 6 communities
-- [[mix()_1]] - degree 18, connects to 5 communities
-- [[cerf()]] - degree 6, connects to 3 communities
+- [[mul()]] - degree 46, connects to 6 communities
+- [[mix()_1]] - degree 23, connects to 5 communities
+- [[chevre()]] - degree 6, connects to 3 communities
 - [[vacheFroide()]] - degree 6, connects to 3 communities
 - [[vacheTemperee()]] - degree 6, connects to 3 communities

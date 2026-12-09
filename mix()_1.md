@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[ane()]] - `calls` [EXTRACTED]
+- [[calmar_luisant()]] - `calls` [EXTRACTED]
 - [[cerf()]] - `calls` [EXTRACTED]
 - [[chevre()]] - `calls` [EXTRACTED]
 - [[dragonModel()]] - `calls` [EXTRACTED]
@@ -21,10 +22,14 @@ tags:
 - [[joueur()]] - `calls` [EXTRACTED]
 - [[lapin()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
+- [[mule()]] - `calls` [EXTRACTED]
 - [[noye()]] - `calls` [EXTRACTED]
+- [[ocelot()]] - `calls` [EXTRACTED]
 - [[pile_de_dossiers()]] - `calls` [EXTRACTED]
+- [[poisson_globe()]] - `calls` [EXTRACTED]
 - [[robeCloth()]] - `calls` [EXTRACTED]
 - [[rodeur()]] - `calls` [EXTRACTED]
+- [[saumon()]] - `calls` [EXTRACTED]
 - [[slime()]] - `calls` [EXTRACTED]
 - [[squelette_givre()]] - `calls` [EXTRACTED]
 - [[vacheFroide()]] - `calls` [EXTRACTED]

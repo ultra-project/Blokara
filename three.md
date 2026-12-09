@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "elise-entities.test.js"
+community: "three"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/three
 ---
 
 # three
@@ -64,4 +64,4 @@ tags:
 - [[warmObjects.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/concept #graphify/EXTRACTED #community/three

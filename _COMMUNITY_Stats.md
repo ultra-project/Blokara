@@ -11,7 +11,7 @@ members: 5
 - [[dot-constructor()_36]] - code - src/ui/Stats.js
 - [[dot-reset()]] - code - src/ui/Stats.js
 - [[dot-save()_1]] - code - src/ui/Stats.js
-- [[dot-tick()_18]] - code - src/ui/Stats.js
+- [[dot-tick()_20]] - code - src/ui/Stats.js
 - [[Stats]] - code - src/ui/Stats.js
 
 ## Live Query (requires Dataview plugin)

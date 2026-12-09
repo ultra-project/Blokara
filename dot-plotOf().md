@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-cityColumn()]] - `calls` [EXTRACTED]
-- [[dot-getBiome()]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_1]] - `calls` [EXTRACTED]
 - [[dot-palaisChests()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]
 - [[districtOf()]] - `calls` [EXTRACTED]

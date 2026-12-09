@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[chunk()_2]] - `calls` [EXTRACTED]
-- [[key()_4]] - `calls` [EXTRACTED]
+- [[key()_3]] - `calls` [EXTRACTED]
 - [[pyramides.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asietestjs

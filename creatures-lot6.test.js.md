@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "species.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/speciesjs
 ---
 
 # creatures-lot6.test.js
@@ -22,15 +22,22 @@ tags:
 - [[animateModel()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildModel()]] - `imports` [EXTRACTED]
+- [[canMate()]] - `calls` [EXTRACTED]
+- [[canSaddle()]] - `calls` [EXTRACTED]
 - [[climateOf()]] - `imports` [EXTRACTED]
 - [[disposeModel()]] - `imports` [EXTRACTED]
 - [[eggKey()]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
+- [[faune.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[getItem()_1]] - `imports` [EXTRACTED]
+- [[harness.js]] - `imports_from` [EXTRACTED]
+- [[hybridOf()]] - `calls` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_9]] - `contains` [EXTRACTED]
+- [[loot.js]] - `imports_from` [EXTRACTED]
+- [[makeManager()_7]] - `contains` [EXTRACTED]
+- [[metamorphose()]] - `calls` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickPassiveType()]] - `imports` [EXTRACTED]
 - [[pickVariant()]] - `imports` [EXTRACTED]
@@ -43,6 +50,7 @@ tags:
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
+- [[tickFaune()]] - `calls` [EXTRACTED]
 - [[validVariant()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/speciesjs

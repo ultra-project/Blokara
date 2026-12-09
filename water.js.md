@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "water.js"
+community: "TerrainGenerator.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/TerrainGeneratorjs
 ---
 
 # water.js
@@ -23,9 +23,9 @@ tags:
 - [[LICHEN]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[ROCK]] - `contains` [EXTRACTED]
-- [[SCRATCH_1]] - `contains` [EXTRACTED]
+- [[SCRATCH_2]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
-- [[SOFT_1]] - `contains` [EXTRACTED]
+- [[SOFT_2]] - `contains` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports_from` [EXTRACTED]
 - [[WATERFALL_CHANCE]] - `contains` [EXTRACTED]
 - [[WATERFALL_MIN_DROP]] - `contains` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

@@ -1,17 +1,25 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Fishing"
-location: "L62"
+community: ".constructor"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fishing
+  - community/constructor
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-bindEvents()]] - `calls` [EXTRACTED]
+- [[dot-onChange()]] - `calls` [INFERRED]
+- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
+- [[Experience]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[createCrack()]] - `calls` [EXTRACTED]
+- [[createHighlight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fishing
+#graphify/code #graphify/EXTRACTED #community/constructor

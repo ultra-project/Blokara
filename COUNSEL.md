@@ -2,7 +2,7 @@
 source_file: "src/entity/loot.js"
 type: "code"
 community: "elise-entities.test.js"
-location: "L132"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED

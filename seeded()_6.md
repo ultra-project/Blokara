@@ -1,17 +1,18 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "constants.js"
-location: "L48"
+community: "three"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/three
 ---
 
 # seeded()
 
 ## Connections
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/three

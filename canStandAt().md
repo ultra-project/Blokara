@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "ai.js"
+community: "EntityManager.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/EntityManagerjs
 ---
 
 # canStandAt()
@@ -24,4 +24,4 @@ tags:
 - [[supports()]] - `calls` [EXTRACTED]
 - [[teleportAway()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

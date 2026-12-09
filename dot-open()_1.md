@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "i18n.js"
-location: "L97"
+community: "SignEditor"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/SignEditor
 ---
 
 # .open()
 
 ## Connections
-- [[dot-render()_6]] - `calls` [EXTRACTED]
-- [[dot-showSign()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/SignEditor

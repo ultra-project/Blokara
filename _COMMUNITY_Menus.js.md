@@ -1,18 +1,24 @@
 ---
 type: community
-members: 31
+members: 38
 ---
 
 # Menus.js
 
-**Members:** 31 nodes
+**Members:** 38 nodes
 
 ## Members
 - [[dot-buildNewWorld()]] - code - src/ui/Menus.js
-- [[dot-constructor()_58]] - code - src/ui/Menus.js
+- [[dot-close()_4]] - code - src/ui/Menus.js
+- [[dot-confirm()]] - code - src/ui/Menus.js
+- [[dot-constructor()_47]] - code - src/ui/Menus.js
+- [[dot-constructor()_48]] - code - src/ui/Menus.js
 - [[dot-hide()_1]] - code - src/ui/Menus.js
 - [[dot-isOpen()_4]] - code - src/ui/Menus.js
+- [[dot-isOpen()_5]] - code - src/ui/Menus.js
 - [[dot-nextTip()]] - code - src/ui/Menus.js
+- [[dot-setProgress()]] - code - src/ui/Menus.js
+- [[dot-show()_1]] - code - src/ui/Menus.js
 - [[dot-show()_2]] - code - src/ui/Menus.js
 - [[dot-showMain()]] - code - src/ui/Menus.js
 - [[dot-showWorlds()]] - code - src/ui/Menus.js
@@ -20,6 +26,7 @@ members: 31
 - [[Menus.js]] - code - src/ui/Menus.js
 - [[P()]] - code - src/ui/icons.js
 - [[SPLASHES]] - code - src/ui/Menus.js
+- [[Sheet]] - code - src/ui/Menus.js
 - [[Stats.js]] - code - src/ui/Stats.js
 - [[TIPS]] - code - src/ui/Menus.js
 - [[TitleScreen]] - code - src/ui/Menus.js
@@ -48,20 +55,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_main.js]]
+- 14 edges to [[_COMMUNITY_main.js]]
 - 9 edges to [[_COMMUNITY_Hud.js]]
-- 5 edges to [[_COMMUNITY_Options.js]]
-- 5 edges to [[_COMMUNITY_InventoryScreen]]
-- 3 edges to [[_COMMUNITY_Keybinds]]
+- 8 edges to [[_COMMUNITY_Keybinds]]
 - 3 edges to [[_COMMUNITY_minimap.test.js]]
-- 2 edges to [[_COMMUNITY_Sheet]]
+- 3 edges to [[_COMMUNITY_InventoryScreen]]
 - 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_Stats]]
-- 1 edge to [[_COMMUNITY_world.test.js]]
+- 1 edge to [[_COMMUNITY_WorldStorage.js]]
 
 ## Top bridge nodes
-- [[icon()]] - degree 18, connects to 5 communities
+- [[icon()]] - degree 18, connects to 6 communities
 - [[uiicons.js]] - degree 10, connects to 5 communities
-- [[Menus.js]] - degree 26, connects to 4 communities
-- [[decorate()]] - degree 10, connects to 3 communities
+- [[Menus.js]] - degree 26, connects to 3 communities
 - [[Stats.js]] - degree 7, connects to 3 communities
+- [[decorate()]] - degree 10, connects to 2 communities

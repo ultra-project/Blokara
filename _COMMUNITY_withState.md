@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 40
 ---
 
 # withState
 
-**Members:** 41 nodes
+**Members:** 40 nodes
 
 ## Members
 - [[HANGING_LANTERN]] - code - src/world/structures/asie.js
@@ -21,7 +21,6 @@ members: 41
 - [[bambooClump()]] - code - src/world/structures/asie.js
 - [[door()]] - code - src/world/structures/village.js
 - [[farm()]] - code - src/world/structures/village.js
-- [[house()]] - code - src/world/structures/village.js
 - [[interior()]] - code - src/world/structures/pyramid.js
 - [[inward()]] - code - src/world/structures/asie.js
 - [[lamp()]] - code - src/world/structures/village.js
@@ -58,39 +57,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_structuresindex.js]]
-- 19 edges to [[_COMMUNITY_blocks.js]]
-- 14 edges to [[_COMMUNITY_blockIndex]]
-- 8 edges to [[_COMMUNITY_voltite.js]]
-- 6 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 5 edges to [[_COMMUNITY_behaviors.js]]
+- 20 edges to [[_COMMUNITY_mulberry32]]
+- 17 edges to [[_COMMUNITY_structuresindex.js]]
+- 16 edges to [[_COMMUNITY_BLOCK]]
+- 10 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 9 edges to [[_COMMUNITY_voltite.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
+- 7 edges to [[_COMMUNITY_survie.test.js]]
+- 6 edges to [[_COMMUNITY_nature.test.js]]
 - 5 edges to [[_COMMUNITY_trees.js]]
-- 5 edges to [[_COMMUNITY_citadelle.js]]
-- 5 edges to [[_COMMUNITY_constants.js]]
-- 4 edges to [[_COMMUNITY_asie.test.js]]
-- 3 edges to [[_COMMUNITY_events.js]]
+- 5 edges to [[_COMMUNITY_featuresvegetation.js]]
+- 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 3 edges to [[_COMMUNITY_mobilier.js]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
 - 2 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_fire.js]]
 - 2 edges to [[_COMMUNITY_blocs.js]]
 - 2 edges to [[_COMMUNITY_fonctionnels.js]]
-- 2 edges to [[_COMMUNITY_portal.js]]
-- 2 edges to [[_COMMUNITY_fire.js]]
-- 2 edges to [[_COMMUNITY_world.test.js]]
-- 2 edges to [[_COMMUNITY_mobilier.js]]
-- 2 edges to [[_COMMUNITY_simulation.test.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_BlockEntities]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_WorldStorage.js]]
 - 1 edge to [[_COMMUNITY_EliseGenerator]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 - 1 edge to [[_COMMUNITY_voltite-machines.js]]
 - 1 edge to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_water.js]]
 - 1 edge to [[_COMMUNITY_NetherGenerator.js]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_asie.test.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
-- [[withState()]] - degree 100, connects to 29 communities
-- [[asie.js]] - degree 32, connects to 6 communities
-- [[village.js]] - degree 32, connects to 6 communities
-- [[planTemple()]] - degree 12, connects to 1 community
-- [[planVillage()]] - degree 12, connects to 1 community
+- [[withState()]] - degree 100, connects to 27 communities
+- [[asie.js]] - degree 32, connects to 7 communities
+- [[village.js]] - degree 32, connects to 7 communities
+- [[planTemple()]] - degree 12, connects to 2 communities
+- [[planVillage()]] - degree 12, connects to 2 communities
