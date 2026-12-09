@@ -408,7 +408,7 @@ export const STATION_MODELS = {
   // Ruche : caisse de bois à deux hausses (poignées creusées, joint de cire et coulures de miel), toit
   // couvert de tôle galvanisée qui déborde, plateau d'envol devant le trou de vol, sur quatre pieds.
   beehive: {
-    kind: 17,
+    kind: 20,
     roles: { hleg: 0, hboard: 0, hbox: 1, hbox2: 1, hroof: 3, hridge: 3 },
     front: { hbox: 2, hbox2: 4 },
     skip: { hbox: 3, hbox2: 2, hleg: 1 },
