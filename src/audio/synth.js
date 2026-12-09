@@ -823,3 +823,75 @@ export function sporeSound(ctx, out, t) {
   noise(ctx, t + 0.2, 0.7, 'pink').connect(filter(ctx, 'lowpass', 1200, 0.7)).connect(envASR(ctx, t + 0.2, 0.2, 0.2, 0.3, 0.25)).connect(out);
   return 0.95;
 }
+
+// --- Lot 6a : poisson-globe, têtard, calmar luisant ------------------------------------------------
+
+/**
+ * Poisson-globe. Gonflement : longue aspiration d'eau qui monte, « bloup » élastique et grappe de bulles.
+ * Dégonflement : pet d'eau qui retombe, en vibrato, et chapelet de bulles.
+ */
+export function puffSound(ctx, out, t, p = {}) {
+  if (p.inflate) {
+    const f = filter(ctx, 'bandpass', 600, 2);
+    f.frequency.setValueAtTime(400, t);
+    f.frequency.exponentialRampToValueAtTime(2200, t + 0.28);
+    noise(ctx, t, 0.32, 'pink').connect(f).connect(envASR(ctx, t, 0.05, 0.15, 0.1, 0.35)).connect(out);
+    sweepOsc(ctx, t + 0.22, 'sine', 160, 520, 0.14).connect(envAD(ctx, t + 0.22, 0.004, 0.16, 0.55)).connect(out);
+    for (let i = 0; i < 6; i++) bubble(ctx, out, t + 0.3 + i * rand(0.03, 0.06), rand(500, 1100), 0.18);
+    return 0.7;
+  }
+  const o = sweepOsc(ctx, t, 'sawtooth', 240, 70, 0.32);
+  const am = ctx.createGain();
+  am.gain.value = 0.6;
+  const lfo = ctx.createOscillator();
+  lfo.frequency.value = 38;
+  const depth = ctx.createGain();
+  depth.gain.value = 0.4;
+  lfo.connect(depth).connect(am.gain);
+  lfo.start(t); lfo.stop(t + 0.36);
+  o.connect(am).connect(filter(ctx, 'lowpass', 900, 1)).connect(envAD(ctx, t, 0.01, 0.3, 0.32)).connect(out);
+  for (let i = 0; i < 5; i++) bubble(ctx, out, t + 0.05 + i * rand(0.04, 0.07), rand(400, 800), 0.14);
+  return 0.6;
+}
+
+/** Métamorphose du têtard : arpège scintillant qui monte, remous, puis le premier coassement. */
+export function metamorphSound(ctx, out, t) {
+  const notes = [523, 659, 784, 1046, 1318];
+  notes.forEach((f, i) => {
+    const s = t + i * 0.09;
+    sweepOsc(ctx, s, 'triangle', f, f * 1.01, 0.3).connect(envAD(ctx, s, 0.005, 0.28, 0.16)).connect(out);
+    sweepOsc(ctx, s, 'sine', f * 2, f * 2.02, 0.2).connect(envAD(ctx, s, 0.003, 0.18, 0.05)).connect(out);
+  });
+  for (let i = 0; i < 8; i++) bubble(ctx, out, t + rand(0, 0.5), rand(500, 1200), 0.12);
+  // Coassement : deux impulsions graves et rugueuses.
+  for (let i = 0; i < 2; i++) {
+    const s = t + 0.62 + i * 0.16;
+    const o = sweepOsc(ctx, s, 'square', 150, 120, 0.12);
+    const am = ctx.createGain();
+    am.gain.value = 0.5;
+    const lfo = ctx.createOscillator();
+    lfo.frequency.value = 55;
+    const depth = ctx.createGain();
+    depth.gain.value = 0.5;
+    lfo.connect(depth).connect(am.gain);
+    lfo.start(s); lfo.stop(s + 0.15);
+    o.connect(am).connect(filter(ctx, 'bandpass', 700, 2)).connect(envAD(ctx, s, 0.008, 0.11, 0.5)).connect(out);
+  }
+  return 1.0;
+}
+
+/** Ponte de la grenouille : petits « ploc » mous qui coulent. */
+export function spawnLaidSound(ctx, out, t) {
+  for (let i = 0; i < 6; i++) bubble(ctx, out, t + i * rand(0.05, 0.1), rand(250, 500), 0.16);
+  return 0.6;
+}
+
+/** Calmar touché : jet d'encre (souffle étouffé qui gicle) et bulles. */
+export function inkSound(ctx, out, t) {
+  const f = filter(ctx, 'lowpass', 1400, 1.2);
+  f.frequency.setValueAtTime(1800, t);
+  f.frequency.exponentialRampToValueAtTime(300, t + 0.35);
+  noise(ctx, t, 0.4, 'pink').connect(f).connect(envAD(ctx, t, 0.01, 0.35, 0.45)).connect(out);
+  for (let i = 0; i < 4; i++) bubble(ctx, out, t + 0.05 + i * rand(0.04, 0.08), rand(300, 700), 0.12);
+  return 0.5;
+}

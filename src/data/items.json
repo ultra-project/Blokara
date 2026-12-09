@@ -4375,6 +4375,16 @@
     "color": "#8a4a2a",
     "spots": "#e0b040"
    }
+  },
+  {
+   "key": "poche_encre_luisante",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "glow_ink_sac",
+    "color": "#1f8c92",
+    "spots": "#9ffff0"
+   }
   }
  ]
 }

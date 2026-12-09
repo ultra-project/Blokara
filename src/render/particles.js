@@ -426,6 +426,105 @@ export class ParticleSystem {
     }
   }
 
+  // --- Lot 6a : poisson-globe, têtard, calmar luisant ------------------------------------------------------
+
+  /**
+   * Poisson-globe qui se gonfle : une coquille de bulles jaillit tout autour (sphère de petits carrés
+   * pâles qui remontent), un anneau d'onde s'étend à l'horizontale. Qui se dégonfle : un jet de bulles
+   * part de la bouche vers l'avant et un nuage de petites bulles s'élève.
+   */
+  puffBurst(x, y, z, inflate, yaw = 0) {
+    if (inflate) {
+      for (let i = 0; i < 46; i++) {
+        const u = rnd(-1, 1), a = rnd(0, Math.PI * 2), r = Math.sqrt(1 - u * u), s = rnd(2, 3.6);
+        this.pool.spawn(x, y, z, Math.cos(a) * r * s, u * s + 0.4, Math.sin(a) * r * s, rnd(0.5, 0.9), rnd(0.04, 0.08),
+          0.86, 0.95, 1, 0.85, i % 3 ? SHAPE.SQUARE : SHAPE.SOFT, -1.2, 3, FLAG.FADE | FLAG.SHRINK);
+      }
+      for (let i = 0; i < 32; i++) {
+        const a = (i / 32) * Math.PI * 2;
+        this.pool.spawn(x + Math.cos(a) * 0.3, y, z + Math.sin(a) * 0.3, Math.cos(a) * 3.2, 0, Math.sin(a) * 3.2, 0.45, 0.05,
+          1, 0.92, 0.55, 0.9, SHAPE.SQUARE, 0, 2.5, FLAG.FADE);
+      }
+      return;
+    }
+    const fx = Math.sin(yaw), fz = Math.cos(yaw);
+    for (let i = 0; i < 30; i++) {
+      const s = rnd(2, 5);
+      this.pool.spawn(x + fx * 0.25, y, z + fz * 0.25, fx * s + rnd(-0.6, 0.6), rnd(-0.3, 0.8), fz * s + rnd(-0.6, 0.6), rnd(0.4, 0.8), rnd(0.03, 0.06),
+        0.86, 0.95, 1, 0.85, SHAPE.SQUARE, -1.5, 2.5, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 14; i++) {
+      this.pool.spawn(x + rnd(-0.2, 0.2), y + rnd(-0.1, 0.2), z + rnd(-0.2, 0.2), rnd(-0.3, 0.3), rnd(0.8, 1.6), rnd(-0.3, 0.3), rnd(0.8, 1.3), rnd(0.03, 0.05),
+        0.9, 0.97, 1, 0.8, SHAPE.SOFT, -0.6, 1.2, FLAG.FADE);
+    }
+  }
+
+  /**
+   * Métamorphose du têtard : une double hélice de carrés couleur de la future grenouille monte en
+   * tournoyant, un anneau d'eau s'ouvre au ras de l'eau, des lambeaux de peau brune tombent en virevoltant
+   * et, au sommet, une étoile de lumière éclate en paillettes.
+   */
+  metamorph(x, y, z, color = 0x5a9a3a) {
+    const [r, g, b] = hexRgb(color);
+    for (let i = 0; i < 90; i++) {
+      const strand = i % 2, k = i / 90, a = k * Math.PI * 6 + strand * Math.PI, rr = 0.55 - k * 0.3;
+      const light = 0.85 + 0.3 * Math.sin(k * 20);
+      this.pool.spawn(x + Math.cos(a) * rr, y + k * 1.6, z + Math.sin(a) * rr, -Math.sin(a) * 1.4, 0.9 + k * 0.6, Math.cos(a) * 1.4,
+        rnd(0.7, 1.1), rnd(0.05, 0.09), Math.min(1, r * light), Math.min(1, g * light), Math.min(1, b * light), 1,
+        i % 6 ? SHAPE.SQUARE : SHAPE.GLOW, -0.2, 1.4, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 36; i++) {
+      const a = (i / 36) * Math.PI * 2;
+      this.pool.spawn(x + Math.cos(a) * 0.2, y + 0.05, z + Math.sin(a) * 0.2, Math.cos(a) * 2.6, rnd(0.6, 1.6), Math.sin(a) * 2.6,
+        rnd(0.4, 0.7), rnd(0.05, 0.08), 0.78, 0.9, 1, 0.9, SHAPE.SQUARE, GRAVITY * 0.5, 1.5, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 16; i++) {
+      this.pool.spawn(x + rnd(-0.3, 0.3), y + rnd(0.2, 0.6), z + rnd(-0.3, 0.3), rnd(-1.2, 1.2), rnd(1, 2.4), rnd(-1.2, 1.2),
+        rnd(1, 1.6), rnd(0.06, 0.1), 0.36, 0.3, 0.2, 1, SHAPE.SQUARE, GRAVITY * 0.3, 1.8, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 28; i++) {
+      const u = rnd(-1, 1), a = rnd(0, Math.PI * 2), rr = Math.sqrt(1 - u * u), s = rnd(1.5, 3);
+      this.pool.spawn(x, y + 1.6, z, Math.cos(a) * rr * s, u * s, Math.sin(a) * rr * s, rnd(0.5, 0.9), rnd(0.03, 0.06),
+        1, 1, 0.75, 1, i % 3 ? SHAPE.GLOW : SHAPE.SQUARE, 0.3, 1.5, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Ponte : une grappe d'œufs translucides (points sombres dans des carrés pâles) qui s'étale au fond de l'eau. */
+  spawnLaid(x, y, z, n = 3) {
+    for (let i = 0; i < 18 + n * 4; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(0.2, 1.1);
+      const egg = i % 2 === 0;
+      this.pool.spawn(x + rnd(-0.15, 0.15), y, z + rnd(-0.15, 0.15), Math.cos(a) * s, rnd(-0.4, 0.3), Math.sin(a) * s,
+        rnd(1.4, 2.2), egg ? rnd(0.07, 0.1) : rnd(0.025, 0.035), egg ? 0.86 : 0.12, egg ? 0.9 : 0.1, egg ? 0.8 : 0.08, egg ? 0.55 : 1,
+        egg ? SHAPE.SOFT : SHAPE.SQUARE, GRAVITY * 0.05, 2.5, FLAG.FADE);
+    }
+  }
+
+  /** Calmar luisant : un point de lumière vert d'eau qui s'élève et s'éteint doucement. */
+  glowMote(x, y, z, w = 0.7) {
+    this.pool.spawn(x + rnd(-w / 2, w / 2), y + rnd(0.1, 0.7), z + rnd(-w / 2, w / 2), rnd(-0.15, 0.15), rnd(0.15, 0.4), rnd(-0.15, 0.15),
+      rnd(1.2, 2), rnd(0.04, 0.07), 0.4, 1, 0.88, 1, SHAPE.GLOW, -0.05, 0.6, FLAG.FADE);
+  }
+
+  /**
+   * Nuage d'encre : une bouffée sombre qui s'étale lentement ; celle du calmar luisant est semée de
+   * paillettes lumineuses qui tournoient dans le nuage.
+   */
+  inkCloud(x, y, z, glow = false) {
+    for (let i = 0; i < 40; i++) {
+      const u = rnd(-1, 1), a = rnd(0, Math.PI * 2), rr = Math.sqrt(1 - u * u), s = rnd(0.6, 2.2);
+      const k = rnd(0.7, 1.1);
+      this.pool.spawn(x, y, z, Math.cos(a) * rr * s, u * s * 0.6, Math.sin(a) * rr * s, rnd(1.2, 2), rnd(0.12, 0.22),
+        (glow ? 0.03 : 0.06) * k, (glow ? 0.16 : 0.06) * k, (glow ? 0.18 : 0.1) * k, 0.85, SHAPE.SQUARE, 0, 2.2, FLAG.FADE);
+    }
+    if (!glow) return;
+    for (let i = 0; i < 30; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(0.5, 1.8);
+      this.pool.spawn(x + rnd(-0.2, 0.2), y + rnd(-0.2, 0.2), z + rnd(-0.2, 0.2), Math.cos(a) * s, rnd(-0.3, 0.6), Math.sin(a) * s,
+        rnd(1.4, 2.4), rnd(0.03, 0.06), 0.45, 1, 0.9, 1, SHAPE.GLOW, -0.05, 1.6, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
   // --- Lot 5e : sacs et livres -----------------------------------------------------------------------------
 
   /** Sac vidé : bouffée de poussière de cuir, puis une gerbe de petits carrés qui suit les objets lancés. */
@@ -842,6 +941,11 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('leash:snap', (e) => particles.leashSnap(e.x, e.y, e.z, e.hx, e.hy, e.hz)),
     events.on('leash:knot', (e) => particles.leashKnot(e.x, e.y, e.z)),
     events.on('leash:untie', (e) => particles.leashKnot(e.x, e.y, e.z)),
+    events.on('mob:puff', (e) => particles.puffBurst(e.x, e.y, e.z, e.inflate, e.yaw)),
+    events.on('mob:metamorph', (e) => particles.metamorph(e.x, e.y, e.z, e.color)),
+    events.on('mob:spawnlaid', (e) => particles.spawnLaid(e.x, e.y, e.z, e.n)),
+    events.on('mob:glowmote', (e) => particles.glowMote(e.x, e.y, e.z, e.w)),
+    events.on('mob:ink', (e) => particles.inkCloud(e.x, e.y, e.z, e.glow)),
     events.on('mob:unshroom', (e) => particles.sporeBurst(e.x, e.y, e.z, e.h, e.w, e.brown)),
     events.on('bundle:empty', (e) => particles.bundleEmpty(e.x, e.y, e.z, e.dx, e.dz, e.color ? parseInt(String(e.color).slice(1), 16) : undefined)),
     events.on('book:signed', () => {

@@ -1656,5 +1656,13 @@
  "book.cancel": "Annuler",
  "book.done": "Terminé",
  "book.page": "Page",
- "mob.vache_champignon": "Vache à champignons"
+ "mob.vache_champignon": "Vache à champignons",
+ "item.poche_encre_luisante": "Poche d'encre luisante",
+ "mob.mule": "Mule",
+ "mob.ocelot": "Ocelot",
+ "mob.saumon": "Saumon",
+ "mob.poisson_tropical": "Poisson tropical",
+ "mob.poisson_globe": "Poisson-globe",
+ "mob.calmar_luisant": "Calmar luisant",
+ "mob.tetard": "Têtard"
 }

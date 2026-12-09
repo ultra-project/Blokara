@@ -36,7 +36,7 @@ import { Mob } from './Mob.js';
 import { Arrow, aimArrow, ARROW_SPEED } from './Arrow.js';
 import { Fireball, aimFireball } from './Fireball.js';
 import { ItemEntity, mergeStacks, canMergeStacks, MERGE_RADIUS, PICKUP_DELAY_DEFAULT } from './ItemEntity.js';
-import { SPECIES, FOLLOW_RANGE, LOVE_TICKS, BREED_COOLDOWN, GROW_TICKS, woolItem } from './species.js';
+import { SPECIES, FOLLOW_RANGE, LOVE_TICKS, BREED_COOLDOWN, GROW_TICKS, woolItem, canMate, hybridOf } from './species.js';
 import { rollLoot, rollBarter, rollCounsel, rollVerdict } from './loot.js';
 import {
   PASSIVE_CAP, HOSTILE_CAP, WATER_CAP, AMBIENT_CAP, VILLAGER_CAP, HOSTILE_MIN_DIST, HOSTILE_MAX_DIST,
@@ -1092,9 +1092,26 @@ export class EntityManager {
   findMate(mob) {
     let best = null, bestD = 64;
     for (const o of this.mobs) {
-      if (o === mob || o.type !== mob.type || !o.alive || o.baby || o.loveTicks <= 0) continue;
+      if (o === mob || !canMate(mob.type, o.type) || !o.alive || o.baby || o.loveTicks <= 0) continue;
       const d = o.position.distanceToSquared(mob.position);
       if (d < bestD) { bestD = d; best = o; }
+    }
+    return best;
+  }
+
+  /** Bloc d'eau libre (eau dessus ou air) le plus proche de (x, y, z) dans un rayon `r`, ou null. */
+  waterNear(x, y, z, r) {
+    const rd = this.reader, bx = Math.floor(x), by = Math.floor(y), bz = Math.floor(z);
+    let best = null, bestD = Infinity;
+    for (let dy = -3; dy <= 1; dy++) {
+      for (let dx = -r; dx <= r; dx++) {
+        for (let dz = -r; dz <= r; dz++) {
+          const wx = bx + dx, wy = by + dy, wz = bz + dz;
+          if (!IS_WATER[rd.get(wx, wy, wz)]) continue;
+          const d = dx * dx + dy * dy * 2 + dz * dz;
+          if (d < bestD) { bestD = d; best = { x: wx, y: wy, z: wz }; }
+        }
+      }
     }
     return best;
   }
@@ -1117,8 +1134,26 @@ export class EntityManager {
     a.breedCooldown = b.breedCooldown = BREED_COOLDOWN;
     const x = (a.position.x + b.position.x) / 2, z = (a.position.z + b.position.z) / 2;
     const y = Math.max(a.position.y, b.position.y);
-    const baby = this.spawnMob(a.type, x, y, z, {
-      baby: true, growTicks: GROW_TICKS, variant: (this.rng() < 0.5 ? a : b).variant,
+    if (a.type === 'grenouille') {
+      // Les grenouilles pondent dans l'eau : une poignée de têtards en éclot.
+      const water = this.waterNear(x, y, z, 6);
+      if (water) {
+        const n = 2 + Math.floor(this.rng() * 3);
+        let first = null;
+        for (let i = 0; i < n; i++) {
+          const t = this.spawnMob('tetard', water.x + 0.5 + (this.rng() - 0.5) * 0.6, water.y + 0.2, water.z + 0.5 + (this.rng() - 0.5) * 0.6);
+          t.pop = 1;
+          first ??= t;
+        }
+        this.particles('heart', x, y + a.spec.height + 0.2, z, 8, { spread: 0.6 });
+        events.emit('mob:spawnlaid', { x: water.x + 0.5, y: water.y + 0.6, z: water.z + 0.5, n });
+        events.emit('mob:breed', { x, y, z, type: a.type, baby: first });
+        return first;
+      }
+    }
+    const type = a.type === b.type ? a.type : hybridOf(a.type, b.type);
+    const baby = this.spawnMob(type, x, y, z, {
+      baby: true, growTicks: GROW_TICKS, variant: type === a.type ? (this.rng() < 0.5 ? a : b).variant : undefined,
     });
     this.particles('heart', x, y + a.spec.height + 0.2, z, 8, { spread: 0.6 });
     events.emit('mob:breed', { x, y, z, type: a.type, baby });
@@ -1507,7 +1542,8 @@ export class EntityManager {
     let wy = top - 1;
     for (let i = 0; i < 3 && !IS_WATER[r.get(x, wy, z)]; i++) wy--;
     if (!IS_WATER[r.get(x, wy, z)]) return 0;
-    const type = pickWaterType(this.biomeAt(x, z), this.rng);
+    const biome = this.biomeAt(x, z);
+    const type = pickWaterType(biome, this.rng);
     if (!type) return 0;
     const [min, max] = herdSize(type);
     const size = min + Math.floor(this.rng() * (max - min + 1));
@@ -1516,7 +1552,7 @@ export class EntityManager {
       const mx = x + Math.floor((this.rng() - 0.5) * 6), mz = z + Math.floor((this.rng() - 0.5) * 6);
       const my = wy - 1 - Math.floor(this.rng() * 5);
       if (!canSpawnInWaterAt(r, mx, my, mz)) continue;
-      if (this.trySpawn(type, mx + 0.5, my + 0.2, mz + 0.5)) spawned++;
+      if (this.trySpawn(type, mx + 0.5, my + 0.2, mz + 0.5, { biome })) spawned++;
     }
     return spawned;
   }
@@ -1747,7 +1783,7 @@ export class EntityManager {
     const p = this.player?.position;
     const near = (e) => !p || e.position.distanceToSquared(p) < SAVE_RADIUS * SAVE_RADIUS;
     const d2 = (e) => (p ? e.position.distanceToSquared(p) : 0) - (e.tamed || e.name || e.saddled ? 1e9 : 0);
-    const kept = (m) => m.category === 'passive' || m.category === 'villager' || !!m.name;
+    const kept = (m) => m.category === 'passive' || m.category === 'villager' || !!m.name || !!m.base.metamorph;
     const mobs = this.mobs.filter((m) => m.alive && kept(m) && near(m))
       .sort((a, b) => d2(a) - d2(b)).slice(0, SAVE_MAX_MOBS).map((m) => m.serialize());
     const items = this.items.filter((it) => !it.removed && near(it))
@@ -1775,6 +1811,8 @@ export class EntityManager {
       if (Array.isArray(m.a) && m.a.every(Number.isFinite)) mob.anchor = { x: m.a[0], z: m.a[1], radius: m.a[2] || VILLAGE_RADIUS };
       if (typeof m.nm === 'string' && m.nm.trim()) mob.name = m.nm.slice(0, 32);
       if (m.se === 1) mob.saddled = true;
+      if (m.tr === 1) mob.trusting = true;
+      if (mob.base.metamorph && Number.isFinite(m.mt)) mob.metaTicks = Math.max(1, Math.min(GROW_TICKS, Math.floor(m.mt)));
       if (Array.isArray(m.lf) && m.lf.length === 3 && m.lf.every(Number.isInteger)) mob.leash = { x: m.lf[0], y: m.lf[1], z: m.lf[2] };
       else if (m.lp === 1) mob.leash = { player: true };
     }

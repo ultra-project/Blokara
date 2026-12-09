@@ -93,3 +93,95 @@ test('villageois : treize métiers, chacun sa tenue', () => {
   const total = VARIANTS.villageois.reduce((n, [, w]) => n + w, 0);
   assert.ok(Math.abs(total - 1) < 1e-9, `poids des métiers : ${total}`);
 });
+
+test('lot 6a : modèles, œufs, noms et butin des nouvelles créatures', async () => {
+  const { LOOT } = await import('../src/entity/loot.js');
+  for (const t of ['mule', 'ocelot', 'saumon', 'poisson_tropical', 'poisson_globe', 'calmar_luisant', 'tetard']) {
+    assert.ok(SPECIES[t], t);
+    assert.ok(fr[`mob.${t}`] && en[`mob.${t}`], t);
+    assert.ok(getItem(eggKey(t)), t);
+    assert.ok(Array.isArray(LOOT[t]), t);
+    assert.ok(shapes(t) >= 5, t);
+  }
+  for (const [k] of VARIANTS.poisson_tropical) assert.ok(shapes('poisson_tropical', k) >= 6, k);
+  assert.equal(VARIANTS.poisson_tropical.length, 8);
+  assert.ok(shapes('poisson_globe', 'gonfle') > shapes('poisson_globe') + 15, 'gonflé : hérissé d\'épines');
+  assert.ok(LOOT.calmar_luisant.some((d) => d.id === 'poche_encre_luisante'));
+  assert.ok(getItem('poche_encre_luisante'));
+});
+
+test('mule : née d\'un cheval et d\'un âne, stérile, se selle', async () => {
+  const { canMate, hybridOf } = await import('../src/entity/species.js');
+  const { canSaddle } = await import('../src/entity/harness.js');
+  assert.equal(hybridOf('cheval', 'ane'), 'mule');
+  assert.ok(canMate('ane', 'cheval') && canMate('cheval', 'cheval'));
+  assert.ok(!canMate('mule', 'mule') && !canMate('mule', 'cheval'));
+  const { entities } = makeManager();
+  const h = entities.spawnMob('cheval', 2.5, 1, 0.5), d = entities.spawnMob('ane', 3.5, 1, 0.5);
+  h.loveTicks = d.loveTicks = 100;
+  assert.equal(entities.findMate(h), d);
+  const baby = entities.breed(h, d);
+  assert.equal(baby.type, 'mule');
+  assert.ok(baby.baby);
+  const adult = entities.spawnMob('mule', 5.5, 1, 0.5);
+  assert.ok(canSaddle(adult));
+});
+
+test('ocelot : farouche, il finit par faire confiance au poisson', () => {
+  const { entities, player, inventory } = makeManager();
+  let n = 0;
+  entities.rng = () => [0.9, 0.9, 0.1][n++ % 3];
+  const cat = entities.spawnMob('ocelot', 2.5, 1, 0.5);
+  inventory.set(0, { id: 'saumon_cru', count: 5 });
+  assert.ok(entities.interact(cat, player));
+  assert.ok(!cat.trusting);
+  entities.interact(cat, player); entities.interact(cat, player);
+  assert.ok(cat.trusting);
+  assert.equal(inventory.count('saumon_cru'), 2);
+  const saved = cat.serialize();
+  assert.equal(saved.tr, 1);
+});
+
+test('têtard : éclot de la ponte des grenouilles, puis se métamorphose', async () => {
+  const { metamorphose } = await import('../src/gameplay/faune.js');
+  const { entities } = makeManager();
+  entities.world.getBlock = (x, y) => (y === 0 ? BLOCK.PIERRE : y <= 2 && x > 4 ? BLOCK.EAU : 0);
+  entities.reader.world = entities.world;
+  const a = entities.spawnMob('grenouille', 3.5, 1, 0.5), b = entities.spawnMob('grenouille', 4, 1, 0.5);
+  a.loveTicks = b.loveTicks = 100;
+  let laid = null;
+  const off = events.on('mob:spawnlaid', (e) => { laid = e; });
+  const t = entities.breed(a, b);
+  off();
+  assert.equal(t?.type, 'tetard');
+  assert.ok(laid && laid.n >= 2);
+  assert.ok(entities.mobs.filter((m) => m.type === 'tetard').length >= 2);
+  assert.equal(t.serialize().mt, t.metaTicks);
+  entities.biomeAt = () => 'taiga';
+  let fx = null;
+  const off2 = events.on('mob:metamorph', (e) => { fx = e; });
+  const frog = metamorphose(entities, t);
+  off2();
+  assert.ok(t.removed && frog.type === 'grenouille' && frog.variant === 'gris');
+  assert.ok(fx && frog.pop === 1);
+});
+
+test('poisson-globe : se gonfle à l\'approche, empoisonne au contact, se dégonfle ensuite', async () => {
+  const { tickFaune, PUFF_HOLD } = await import('../src/gameplay/faune.js');
+  const { entities, player } = makeManager();
+  const effects = [];
+  player.vitals = { addEffect: (t, s) => effects.push([t, s]) };
+  const fish = entities.spawnMob('poisson_globe', 0.5, 1, 0.5);
+  const puffs = [];
+  const off = events.on('mob:puff', (e) => puffs.push(e.inflate));
+  fish.age = 0;
+  tickFaune(entities);
+  assert.ok(fish.puffed);
+  assert.equal(fish.modelKey(), 'gonfle');
+  assert.deepEqual(effects[0], ['poison', 6]);
+  player.position.set(20, 1, 20);
+  for (let i = 0; i <= PUFF_HOLD; i++) tickFaune(entities);
+  off();
+  assert.ok(!fish.puffed);
+  assert.deepEqual(puffs, [true, false]);
+});
