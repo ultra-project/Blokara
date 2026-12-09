@@ -1571,7 +1571,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             return c;
           }
 
-          if (kind == 17.0) {
+          if (kind == 20.0) {
             // Ruche : hausses de cèdre (poignées creusées, joint de cire, coulures de miel), trou de vol,
             // plateau et pieds de bois grisé, toit de tôle galvanisée.
             vec3 cedar = vec3(0.62, 0.42, 0.22), grey = vec3(0.42, 0.34, 0.26);
@@ -1599,7 +1599,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             return c;
           }
 
-          if (kind == 18.0) {
+          if (kind == 21.0) {
             // Pancartes et cadres : bois de l'essence (couleur du bloc), fil le long des lattes, chanfreins,
             // clous ; fer forgé ; feutre ; moulure dorée du cadre luisant.
             float grain = valueNoise(vec2(x * 0.15, y * 1.3) + cell * 1.7) * 0.6 + hash21(vec2(x * 0.25, y) + cell) * 0.4;
