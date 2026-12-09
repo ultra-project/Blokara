@@ -842,3 +842,52 @@ body.cinematic::before, body.cinematic::after { height: 11vh; }
 #book-screen .page-flip.back.go { animation: page-back 0.42s steps(7) both; }
 @keyframes page-fwd { 0% { opacity: 1; transform: rotateY(0); filter: brightness(1); } 100% { opacity: 1; transform: rotateY(-180deg); filter: brightness(0.6); } }
 @keyframes page-back { 0% { opacity: 1; transform: rotateY(0); filter: brightness(1); } 100% { opacity: 1; transform: rotateY(180deg); filter: brightness(0.6); } }
+
+/* --- Échanges (src/ui/TradeScreen.js) : étal en planches et parchemin, en gros pixels ------------------ */
+#trade-screen .stall { position: relative; width: 470px; padding: 16px 18px 14px; border-radius: 4px; image-rendering: pixelated;
+  background: var(--planks) 0 0 / 128px 128px; box-shadow: 0 0 0 4px #3e2412, inset 0 0 0 3px rgba(255, 220, 160, 0.18), 0 18px 40px rgba(0, 0, 0, 0.55);
+  animation: stall-in 0.3s steps(5) both; }
+@keyframes stall-in { from { transform: translateY(40px) scale(0.85); opacity: 0; } to { transform: none; opacity: 1; } }
+#trade-screen .stall-head { display: flex; align-items: baseline; justify-content: space-between; margin: 0 4px 8px; }
+#trade-screen .trade-title { margin: 0; font: 700 20px monospace; color: #fff3d6; text-shadow: 2px 2px 0 #3e2412; }
+#trade-screen .trade-level { font: 700 13px monospace; color: #ffd76a; text-shadow: 1px 1px 0 #3e2412; }
+#trade-screen .trade-xp { height: 8px; margin: 0 4px 10px; background: #2a180c; box-shadow: 0 0 0 2px #3e2412; }
+#trade-screen .trade-xp i { display: block; height: 100%; background: repeating-linear-gradient(90deg, #4ad86a 0 6px, #2fb04e 6px 8px); transition: width 0.4s steps(8); }
+#trade-screen .trade-sheet { padding: 10px 12px; background: var(--parchment) 0 0 / 100% 100%; box-shadow: 0 0 0 3px #d8c49a, 3px 4px 0 3px rgba(0, 0, 0, 0.3);
+  max-height: 360px; overflow-y: auto; }
+#trade-screen .trade-list { list-style: none; margin: 0; padding: 0; }
+#trade-screen .trade-row { position: relative; display: flex; align-items: center; gap: 10px; padding: 5px 8px; margin: 3px 0; cursor: pointer;
+  border-bottom: 2px dashed rgba(120, 90, 50, 0.3); }
+#trade-screen .trade-row:hover { background: rgba(90, 200, 110, 0.16); }
+#trade-screen .trade-row.poor { opacity: 0.55; }
+#trade-screen .trade-row.sold { opacity: 0.45; cursor: default; }
+#trade-screen .trade-row.sold::after { content: ''; position: absolute; left: 6px; right: 6px; top: 50%; height: 4px; background: #b8322a; transform: rotate(-3deg); }
+#trade-screen .trade-row.flash { animation: trade-flash 0.6s steps(6); }
+@keyframes trade-flash { 0% { background: rgba(80, 230, 120, 0.7); } 100% { background: transparent; } }
+#trade-screen .trade-row.nope { animation: book-shake 0.35s steps(4); }
+#trade-screen .trade-give, #trade-screen .trade-get { display: flex; align-items: center; gap: 4px; }
+#trade-screen .trade-give { min-width: 160px; }
+#trade-screen .trade-give em { font: 700 14px monospace; color: #6a4a2a; font-style: normal; }
+#trade-screen .trade-arrow { font: 700 18px monospace; color: #6a4a2a; }
+#trade-screen .trade-item { position: relative; width: 34px; height: 34px; background: rgba(80, 50, 20, 0.15); box-shadow: inset 0 0 0 2px rgba(80, 50, 20, 0.3); }
+#trade-screen .trade-item img { width: 100%; height: 100%; image-rendering: pixelated; }
+#trade-screen .trade-item b { position: absolute; right: 1px; bottom: -1px; font: 700 11px monospace; color: #fff; text-shadow: 1px 1px 0 #000; }
+#trade-screen .trade-get.pop .trade-item { animation: trade-pop 0.5s steps(5); }
+@keyframes trade-pop { 0% { transform: scale(0.4); } 40% { transform: scale(1.45); } 70% { transform: scale(0.9); } 100% { transform: none; } }
+#trade-screen .trade-left { margin-left: auto; font: 700 12px monospace; color: #6a4a2a; }
+#trade-screen .trade-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; }
+#trade-screen .trade-purse { display: flex; align-items: center; gap: 6px; font: 700 15px monospace; color: #fff3d6; text-shadow: 1px 1px 0 #3e2412; }
+#trade-screen .trade-purse img { width: 26px; height: 26px; image-rendering: pixelated; }
+#trade-screen .trade-banner { position: absolute; left: 50%; top: -22px; padding: 8px 22px; transform: translateX(-50%);
+  background: repeating-linear-gradient(90deg, #e8b83a 0 8px, #d8a42a 8px 16px); color: #3e2412; font: 700 16px monospace; white-space: nowrap;
+  box-shadow: 0 0 0 3px #7a4e12, 0 6px 0 rgba(0, 0, 0, 0.3); }
+#trade-screen .trade-banner.show { animation: banner-unroll 0.5s steps(6) both; }
+#trade-screen .trade-banner.show::before, #trade-screen .trade-banner.show::after { content: '✦'; position: absolute; top: -14px; color: #ffe98a; animation: banner-spark 0.8s steps(4) infinite; }
+#trade-screen .trade-banner.show::before { left: -10px; }
+#trade-screen .trade-banner.show::after { right: -10px; animation-delay: 0.4s; }
+@keyframes banner-unroll { from { clip-path: inset(0 50% 0 50%); } to { clip-path: inset(0 0 0 0); } }
+@keyframes banner-spark { 0%, 100% { transform: translateY(0) scale(1); opacity: 1; } 50% { transform: translateY(-8px) scale(1.5); opacity: 0.4; } }
+#trade-screen .trade-close { border: 0; border-radius: 2px; padding: 8px 18px; background: #3aa850; color: #f4fff0; font: 700 15px monospace;
+  box-shadow: inset 0 -4px 0 #1e6a2e, inset 0 3px 0 #6ad87a, 0 0 0 3px #3e2412; text-shadow: 1px 1px 0 #1e4a22; cursor: pointer; }
+#trade-screen .trade-close:hover { background: #46bc5e; }
+#trade-screen .trade-close:active { box-shadow: inset 0 4px 0 #1e6a2e, 0 0 0 3px #3e2412; }

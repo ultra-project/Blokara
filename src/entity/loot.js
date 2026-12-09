@@ -30,6 +30,8 @@ export const LOOT = {
   cheval: [{ id: 'cuir', min: 0, max: 2 }],
   ane: [{ id: 'cuir', min: 0, max: 2 }],
   mule: [{ id: 'cuir', min: 0, max: 2 }],
+  marchand_ambulant: [],
+  lama_marchand: [{ id: 'cuir', min: 0, max: 2 }],
   chat: [{ id: 'ficelle', min: 0, max: 2 }],
   ocelot: [],
   panda: [{ id: 'canne_a_sucre', min: 0, max: 2 }],
