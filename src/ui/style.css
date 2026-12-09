@@ -182,9 +182,6 @@ kbd { display: inline-flex; align-items: center; justify-content: center; min-wi
 /* Fond des fenêtres : le monde assombri, quadrillé de carrés très discrets. */
 .modal { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; padding: 16px; box-sizing: border-box;
   background: var(--grid-bg), radial-gradient(ellipse at center, rgba(8, 10, 16, 0.45), rgba(8, 10, 16, 0.75)); z-index: 5; animation: fade-in 0.2s ease-out; }
-/* Coffre ouvert : panneau à droite, le coffre qui s'ouvre et les mains qui fouillent restent visibles à gauche. */
-.modal.chest-side { justify-content: flex-end; padding-right: max(16px, 4vw);
-  background: var(--grid-bg), linear-gradient(90deg, rgba(8, 10, 16, 0) 30%, rgba(8, 10, 16, 0.55) 62%, rgba(8, 10, 16, 0.8)); }
 .modal > .panel, .modal > .death-card, .modal > .pause-layout { animation: pop-in 0.32s cubic-bezier(0.2, 1.3, 0.3, 1); zoom: var(--ui-scale); }
 @keyframes fade-in { from { opacity: 0; } }
 .modal.still, .modal.still > .panel { animation: none; }
