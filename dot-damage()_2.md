@@ -1,20 +1,21 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Vitals"
-location: "L67"
+community: "Mob"
+location: "L779"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/Mob
 ---
 
 # .damage()
 
 ## Connections
-- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
-- [[dot-damage()]] - `calls` [INFERRED]
-- [[dot-tick()_51]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-lifeCycle()]] - `calls` [EXTRACTED]
+- [[dot-simulate()]] - `calls` [EXTRACTED]
+- [[dot-simulateSwim()]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/Mob

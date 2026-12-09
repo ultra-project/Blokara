@@ -16,10 +16,10 @@ members: 70
 - [[dot-bus()]] - code - src/audio/AudioEngine.js
 - [[dot-categories()]] - code - src/audio/AudioEngine.js
 - [[dot-clear()_9]] - code - src/audio/pools.js
-- [[dot-constructor()_112]] - code - src/audio/AudioEngine.js
-- [[dot-constructor()_113]] - code - src/audio/pools.js
-- [[dot-constructor()_114]] - code - src/audio/pools.js
-- [[dot-constructor()_115]] - code - src/audio/settings.js
+- [[dot-constructor()_114]] - code - src/audio/AudioEngine.js
+- [[dot-constructor()_115]] - code - src/audio/pools.js
+- [[dot-constructor()_116]] - code - src/audio/pools.js
+- [[dot-constructor()_117]] - code - src/audio/settings.js
 - [[dot-free()]] - code - src/audio/pools.js
 - [[dot-get()_6]] - code - src/audio/settings.js
 - [[dot-getSkyLight()_2]] - code - tests/audio.test.js
@@ -32,7 +32,7 @@ members: 70
 - [[dot-resume()]] - code - src/audio/AudioEngine.js
 - [[dot-running()]] - code - src/audio/AudioEngine.js
 - [[dot-save()_3]] - code - src/audio/settings.js
-- [[dot-set()_5]] - code - src/audio/settings.js
+- [[dot-set()_6]] - code - src/audio/settings.js
 - [[dot-setListener()]] - code - src/audio/AudioEngine.js
 - [[dot-setUnderwater()]] - code - src/audio/AudioEngine.js
 - [[dot-setVolume()]] - code - src/audio/AudioEngine.js
@@ -40,7 +40,7 @@ members: 70
 - [[dot-started()]] - code - src/audio/AudioEngine.js
 - [[dot-suspend()]] - code - src/audio/AudioEngine.js
 - [[dot-sweep()_2]] - code - src/audio/pools.js
-- [[dot-update()_31]] - code - src/audio/AudioEngine.js
+- [[dot-update()_34]] - code - src/audio/AudioEngine.js
 - [[AudioEngine]] - code - src/audio/AudioEngine.js
 - [[AudioEngine.js]] - code - src/audio/AudioEngine.js
 - [[BY_KEY]] - code - src/audio/materials.js
@@ -89,19 +89,20 @@ SORT file.name ASC
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_offline.js]]
 - 13 edges to [[_COMMUNITY_music.js]]
+- 9 edges to [[_COMMUNITY_particles.js]]
 - 8 edges to [[_COMMUNITY_synth.js]]
-- 7 edges to [[_COMMUNITY_treeFall.js]]
 - 5 edges to [[_COMMUNITY_surroundings.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
 - 4 edges to [[_COMMUNITY_ParticleSystem]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_WaterfallFX]]
 - 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_constants.js]]
 - 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[audioindex.js]] - degree 30, connects to 11 communities
-- [[audio.test.js]] - degree 44, connects to 8 communities
-- [[initAudioAndParticles()]] - degree 24, connects to 8 communities
+- [[audio.test.js]] - degree 44, connects to 9 communities
+- [[initAudioAndParticles()]] - degree 24, connects to 7 communities
 - [[VolumeSettings]] - degree 12, connects to 2 communities
 - [[buildOutputChain()]] - degree 5, connects to 2 communities

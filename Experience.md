@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-add()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_16]] - `calls` [EXTRACTED]
-- [[dot-constructor()_120]] - `method` [EXTRACTED]
+- [[dot-constructor()_21]] - `calls` [EXTRACTED]
+- [[dot-constructor()_122]] - `method` [EXTRACTED]
 - [[dot-dropOnDeath()]] - `method` [EXTRACTED]
 - [[dot-progress()_1]] - `method` [EXTRACTED]
 - [[dot-reseed()]] - `method` [EXTRACTED]
-- [[dot-reset()_4]] - `method` [EXTRACTED]
-- [[dot-restore()_4]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `method` [EXTRACTED]
+- [[dot-restore()_6]] - `method` [EXTRACTED]
 - [[dot-serialize()_6]] - `method` [EXTRACTED]
 - [[dot-spend()]] - `method` [EXTRACTED]
 - [[dot-total()]] - `method` [EXTRACTED]

@@ -1,28 +1,28 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "Menus.js"
+community: "TitleScreen"
 location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/TitleScreen
 ---
 
 # TitleScreen
 
 ## Connections
 - [[dot-buildNewWorld()]] - `method` [EXTRACTED]
-- [[dot-constructor()_50]] - `method` [EXTRACTED]
-- [[dot-hide()_1]] - `method` [EXTRACTED]
-- [[dot-isOpen()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_19]] - `method` [EXTRACTED]
+- [[dot-hide()]] - `method` [EXTRACTED]
+- [[dot-isOpen()]] - `method` [EXTRACTED]
 - [[dot-nextTip()]] - `method` [EXTRACTED]
 - [[dot-setProgress()]] - `method` [EXTRACTED]
 - [[dot-setReady()]] - `method` [EXTRACTED]
-- [[dot-show()_2]] - `method` [EXTRACTED]
+- [[dot-show()]] - `method` [EXTRACTED]
 - [[dot-showMain()]] - `method` [EXTRACTED]
 - [[dot-showWorlds()]] - `method` [EXTRACTED]
 - [[Menus.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/TitleScreen

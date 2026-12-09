@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "Menus.js"
+community: "TitleScreen"
 location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/TitleScreen
 ---
 
 # .buildNewWorld()
@@ -18,4 +18,4 @@ tags:
 - [[escapeHtml()]] - `calls` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/TitleScreen

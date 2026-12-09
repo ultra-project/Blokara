@@ -1,19 +1,20 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "ConjureGoal"
-location: "L17"
+community: "dynamite.test.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ConjureGoal
+  - community/dynamitetestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-begin()]] - `calls` [EXTRACTED]
-- [[dot-release()]] - `calls` [EXTRACTED]
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[dot-tick()_19]] - `calls` [INFERRED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ConjureGoal
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

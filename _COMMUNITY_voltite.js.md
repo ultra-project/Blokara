@@ -58,8 +58,8 @@ members: 60
 - [[reactDelay()]] - code - src/gameplay/voltite.js
 - [[resolvePush()]] - code - src/gameplay/voltite.js
 - [[retract()]] - code - src/gameplay/voltite.js
+- [[schedule()]] - code - src/gameplay/voltite.js
 - [[setPowerState()]] - code - src/gameplay/voltite.js
-- [[sideInput()]] - code - src/gameplay/voltite-machines.js
 - [[strongPower()]] - code - src/gameplay/voltite.js
 - [[updateNetwork()]] - code - src/gameplay/voltite.js
 - [[voltite.js]] - code - src/gameplay/voltite.js
@@ -78,25 +78,28 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 24 edges to [[_COMMUNITY_voltite-machines.js]]
-- 14 edges to [[_COMMUNITY_blocks.js]]
+- 12 edges to [[_COMMUNITY_BLOCK]]
 - 8 edges to [[_COMMUNITY_withState]]
 - 7 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 6 edges to [[_COMMUNITY_behaviors.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
 - 6 edges to [[_COMMUNITY_mesher.js]]
 - 4 edges to [[_COMMUNITY_fire.js]]
-- 4 edges to [[_COMMUNITY_blocs.test.js]]
 - 4 edges to [[_COMMUNITY_mobilier.js]]
-- 3 edges to [[_COMMUNITY_crafting.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 2 edges to [[_COMMUNITY_computeBoxes]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_blocs.js]]
 - 2 edges to [[_COMMUNITY_portal.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_frame]]
+- 1 edge to [[_COMMUNITY_dynamite.test.js]]
+- 1 edge to [[_COMMUNITY_constants.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[voltite.js]] - degree 102, connects to 16 communities
+- [[voltite.js]] - degree 102, connects to 18 communities
 - [[emitPower()]] - degree 10, connects to 3 communities
+- [[voltiteFrame()]] - degree 8, connects to 3 communities
 - [[pressPlate()]] - degree 9, connects to 2 communities
 - [[isWire()]] - degree 9, connects to 2 communities
-- [[voltiteFrame()]] - degree 8, connects to 2 communities

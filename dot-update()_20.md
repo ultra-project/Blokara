@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "explosionFX.js"
-location: "L249"
+community: "Simulation"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/Simulation
 ---
 
 # .update()
 
 ## Connections
-- [[dot-move()]] - `calls` [EXTRACTED]
-- [[dot-update()_19]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[fireColor()]] - `calls` [EXTRACTED]
-- [[lerp()_1]] - `calls` [EXTRACTED]
-- [[voxelScale()]] - `calls` [EXTRACTED]
+- [[dot-tick()_47]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [INFERRED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

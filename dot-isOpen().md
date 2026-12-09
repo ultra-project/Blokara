@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "BookScreen"
-location: "L95"
+community: "TitleScreen"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/TitleScreen
 ---
 
 # .isOpen()
 
 ## Connections
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/TitleScreen

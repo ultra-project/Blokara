@@ -12,13 +12,13 @@ tags:
 # WorldMap
 
 ## Connections
-- [[dot-close()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_55]] - `method` [EXTRACTED]
+- [[dot-close()_5]] - `method` [EXTRACTED]
+- [[dot-constructor()_67]] - `method` [EXTRACTED]
 - [[dot-drawBase()]] - `method` [EXTRACTED]
 - [[dot-fillPreviews()]] - `method` [EXTRACTED]
-- [[dot-isOpen()_5]] - `method` [EXTRACTED]
+- [[dot-isOpen()_6]] - `method` [EXTRACTED]
 - [[dot-local()]] - `method` [EXTRACTED]
-- [[dot-open()_3]] - `method` [EXTRACTED]
+- [[dot-open()_4]] - `method` [EXTRACTED]
 - [[dot-prunePreviews()]] - `method` [EXTRACTED]
 - [[dot-recenter()]] - `method` [EXTRACTED]
 - [[dot-resize()]] - `method` [EXTRACTED]

@@ -54,5 +54,6 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintHeldItem()]] - `contains` [EXTRACTED]
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
+- [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/heldItemjs

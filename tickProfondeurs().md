@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "events.js"
+community: "three"
 location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/three
 ---
 
 # tickProfondeurs()
@@ -18,4 +18,4 @@ tags:
 - [[tickStumps()]] - `calls` [EXTRACTED]
 - [[tickVibrations()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/three

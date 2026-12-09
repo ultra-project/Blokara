@@ -12,7 +12,7 @@ tags:
 # .renderHotbar()
 
 ## Connections
-- [[dot-constructor()_105]] - `calls` [EXTRACTED]
+- [[dot-constructor()_101]] - `calls` [EXTRACTED]
 - [[Hud]] - `method` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
 

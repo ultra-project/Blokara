@@ -1,17 +1,21 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "PostFX"
-location: "L108"
+community: "Keybinds"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/Keybinds
 ---
 
 # .render()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_43]] - `calls` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-start()_15]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/Keybinds

@@ -11,7 +11,7 @@ members: 14
 - [[dot-changed()]] - code - src/items/Inventory.js
 - [[dot-damage()]] - code - src/player/Player.js
 - [[dot-die()]] - code - src/player/Player.js
-- [[dot-get()_1]] - code - src/items/Inventory.js
+- [[dot-get()]] - code - src/items/Inventory.js
 - [[dot-giveCreativeStarter()]] - code - src/player/Player.js
 - [[dot-onDeath()_1]] - code - src/player/Player.js
 - [[dot-onHurt()]] - code - src/player/Player.js
@@ -32,18 +32,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Player]]
-- 8 edges to [[_COMMUNITY_dot-updateActions]]
-- 7 edges to [[_COMMUNITY_getItem]]
-- 7 edges to [[_COMMUNITY_Player.js]]
+- 11 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_BLOCK]]
+- 6 edges to [[_COMMUNITY_dot-updateActions]]
 - 3 edges to [[_COMMUNITY_Vitals]]
 - 2 edges to [[_COMMUNITY_dot-constructor]]
-- 2 edges to [[_COMMUNITY_stations.js]]
-- 1 edge to [[_COMMUNITY_enchanting.js]]
-- 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_dot-restore]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
 
 ## Top bridge nodes
-- [[dot-damage()]] - degree 14, connects to 4 communities
-- [[dot-set()]] - degree 10, connects to 3 communities
-- [[dot-useDurability()]] - degree 10, connects to 3 communities
+- [[dot-set()]] - degree 10, connects to 4 communities
+- [[dot-useDurability()]] - degree 10, connects to 4 communities
+- [[dot-damage()]] - degree 14, connects to 3 communities
+- [[dot-changed()]] - degree 8, connects to 3 communities
 - [[dot-updateVitals()]] - degree 8, connects to 3 communities
-- [[dot-changed()]] - degree 8, connects to 2 communities

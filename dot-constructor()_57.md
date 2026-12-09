@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "introWater.js"
-location: "L19"
+community: "Goal"
+location: "L829"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[dot-start()_20]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[StriderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/Goal

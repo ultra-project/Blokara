@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dome()]] - `calls` [EXTRACTED]
 - [[flowerSprites.js]] - `contains` [EXTRACTED]
-- [[hex()_1]] - `calls` [EXTRACTED]
+- [[hex()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
-- [[mix()_2]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[petal()]] - `calls` [EXTRACTED]
 - [[sh()]] - `calls` [EXTRACTED]
 - [[soften()]] - `calls` [EXTRACTED]

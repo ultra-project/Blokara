@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "treeFall.js"
+community: "particles.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/particlesjs
 ---
 
 # FLAG
@@ -19,5 +19,6 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `imports` [EXTRACTED]
+- [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

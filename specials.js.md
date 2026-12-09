@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "specials.js"
+community: "EntityManager.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/specialsjs
+  - community/EntityManagerjs
 ---
 
 # specials.js
@@ -37,4 +37,4 @@ tags:
 - [[specialTick()]] - `contains` [EXTRACTED]
 - [[teleportAway()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/specialsjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

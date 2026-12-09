@@ -1,17 +1,17 @@
 ---
-source_file: ".github/workflows/obsidian.yml"
+source_file: "src/world/behaviors.js"
 type: "code"
-community: "steps"
-location: "L24"
+community: "blocks.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/steps
+  - community/blocksjs
 ---
 
 # uses
 
 ## Connections
-- [[steps_5]] - `contains` [EXTRACTED]
+- [[behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/steps
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -21,6 +21,6 @@ tags:
 - [[dot-useDurability()]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 - [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()_2]] - `calls` [INFERRED]
+- [[fakePlayer()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/damage

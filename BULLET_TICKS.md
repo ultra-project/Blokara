@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "events.js"
+community: "three"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/three
 ---
 
 # BULLET_TICKS
@@ -15,4 +15,4 @@ tags:
 - [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
 - [[profondeurs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/three

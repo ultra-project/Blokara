@@ -1,18 +1,18 @@
 ---
-source_file: "tests/throwables.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "Throwables"
-location: "L20"
+community: "dynamite.test.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/dynamitetestjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-update()_3]] - `calls` [INFERRED]
-- [[throwables.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_19]] - `calls` [INFERRED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

@@ -36,15 +36,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_asie.test.js]]
 - 5 edges to [[_COMMUNITY_NetherGenerator]]
-- 3 edges to [[_COMMUNITY_asie.test.js]]
-- 3 edges to [[_COMMUNITY_nature.test.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_world.test.js]]
 - 1 edge to [[_COMMUNITY_minimap.test.js]]
+- 1 edge to [[_COMMUNITY_constants.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_water.test.js]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
-- [[TerrainGenerator]] - degree 32, connects to 6 communities
+- [[TerrainGenerator]] - degree 32, connects to 9 communities
 - [[dot-sample()]] - degree 10, connects to 2 communities
 - [[dot-surfaceBlock()]] - degree 4, connects to 2 communities
 - [[dot-blob()]] - degree 3, connects to 1 community

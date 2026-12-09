@@ -1,36 +1,44 @@
 ---
 type: community
-members: 28
+members: 36
 ---
 
 # LucineGoal
 
-**Members:** 28 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[dot-canContinue()_17]] - code - src/entity/ai.js
-- [[dot-canContinue()_18]] - code - src/entity/ai-inventees.js
-- [[dot-canContinue()_19]] - code - src/entity/ai.js
-- [[dot-canStart()_21]] - code - src/entity/ai.js
-- [[dot-canStart()_22]] - code - src/entity/ai-inventees.js
-- [[dot-canStart()_23]] - code - src/entity/ai.js
-- [[dot-constructor()_77]] - code - src/entity/ai.js
-- [[dot-constructor()_78]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_79]] - code - src/entity/ai.js
+- [[dot-canContinue()_20]] - code - src/entity/ai.js
+- [[dot-canContinue()_21]] - code - src/entity/ai.js
+- [[dot-canContinue()_22]] - code - src/entity/ai-inventees.js
+- [[dot-canContinue()_23]] - code - src/entity/ai.js
+- [[dot-canStart()_24]] - code - src/entity/ai.js
+- [[dot-canStart()_25]] - code - src/entity/ai.js
+- [[dot-canStart()_26]] - code - src/entity/ai-inventees.js
+- [[dot-canStart()_27]] - code - src/entity/ai.js
+- [[dot-constructor()_70]] - code - src/entity/ai.js
+- [[dot-constructor()_71]] - code - src/entity/ai.js
+- [[dot-constructor()_72]] - code - src/entity/ai-inventees.js
+- [[dot-constructor()_73]] - code - src/entity/ai.js
 - [[dot-drop()]] - code - src/entity/ai-inventees.js
 - [[dot-findItem()]] - code - src/entity/ai-inventees.js
+- [[dot-pick()_3]] - code - src/entity/ai.js
 - [[dot-pickIdle()]] - code - src/entity/ai.js
 - [[dot-pickIdle()_1]] - code - src/entity/ai.js
-- [[dot-start()_21]] - code - src/entity/ai.js
-- [[dot-start()_22]] - code - src/entity/ai-inventees.js
-- [[dot-start()_23]] - code - src/entity/ai.js
-- [[dot-stop()_21]] - code - src/entity/ai.js
-- [[dot-stop()_22]] - code - src/entity/ai-inventees.js
+- [[dot-start()_25]] - code - src/entity/ai.js
+- [[dot-start()_26]] - code - src/entity/ai.js
+- [[dot-start()_27]] - code - src/entity/ai-inventees.js
+- [[dot-start()_28]] - code - src/entity/ai.js
 - [[dot-stop()_23]] - code - src/entity/ai.js
-- [[dot-tick()_32]] - code - src/entity/ai.js
-- [[dot-tick()_33]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_34]] - code - src/entity/ai.js
+- [[dot-stop()_24]] - code - src/entity/ai.js
+- [[dot-stop()_25]] - code - src/entity/ai-inventees.js
+- [[dot-stop()_26]] - code - src/entity/ai.js
+- [[dot-tick()_39]] - code - src/entity/ai.js
+- [[dot-tick()_40]] - code - src/entity/ai.js
+- [[dot-tick()_41]] - code - src/entity/ai-inventees.js
+- [[dot-tick()_42]] - code - src/entity/ai.js
 - [[dot-wander()]] - code - src/entity/ai-inventees.js
+- [[GhastGoal]] - code - src/entity/ai.js
 - [[HoverGoal]] - code - src/entity/ai.js
 - [[LucineGoal]] - code - src/entity/ai-inventees.js
 - [[PaperGoal]] - code - src/entity/ai.js
@@ -45,15 +53,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Mob.js]]
-- 6 edges to [[_COMMUNITY_buildGoals]]
-- 3 edges to [[_COMMUNITY_Goal]]
-- 2 edges to [[_COMMUNITY_SwoopGoal]]
-- 1 edge to [[_COMMUNITY_GhastGoal]]
+- 13 edges to [[_COMMUNITY_Mob.js]]
+- 5 edges to [[_COMMUNITY_ai.js]]
+- 4 edges to [[_COMMUNITY_Goal]]
 
 ## Top bridge nodes
-- [[airBox()]] - degree 9, connects to 4 communities
-- [[LucineGoal]] - degree 13, connects to 3 communities
+- [[GhastGoal]] - degree 11, connects to 3 communities
 - [[HoverGoal]] - degree 11, connects to 3 communities
 - [[PaperGoal]] - degree 11, connects to 3 communities
-- [[floorBelow()]] - degree 6, connects to 3 communities
+- [[LucineGoal]] - degree 13, connects to 2 communities
+- [[airBox()]] - degree 9, connects to 2 communities

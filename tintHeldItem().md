@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[dot-applyLight()]] - `calls` [EXTRACTED]
+- [[dot-light()]] - `calls` [EXTRACTED]
 - [[dot-pose()_1]] - `calls` [EXTRACTED]
 - [[dot-updateHand()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
@@ -20,5 +21,6 @@ tags:
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `contains` [EXTRACTED]
+- [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ItemEntityjs

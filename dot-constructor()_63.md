@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "BlockReader"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/BlockReader

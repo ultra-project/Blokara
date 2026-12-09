@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "TreeFalls"
-location: "L636"
+community: "BlockAnimations"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/BlockAnimations
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-dropMesh()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

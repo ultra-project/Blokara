@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "FollowParentGoal"
-location: "L296"
+community: "dynamite.test.js"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowParentGoal
+  - community/dynamitetestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[FollowParentGoal]] - `method` [EXTRACTED]
+- [[dot-detonate()]] - `calls` [EXTRACTED]
+- [[dot-tick()_19]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowParentGoal
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

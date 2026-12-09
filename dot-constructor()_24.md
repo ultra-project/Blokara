@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "SwoopGoal"
-location: "L13"
+community: "dynamite.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SwoopGoal
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SwoopGoal
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

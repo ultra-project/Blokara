@@ -1,11 +1,11 @@
 ---
 type: community
-members: 58
+members: 57
 ---
 
 # portalOpening.js
 
-**Members:** 58 nodes
+**Members:** 57 nodes
 
 ## Members
 - [[dot-addRing()]] - code - src/render/portalOpening.js
@@ -14,11 +14,11 @@ members: 58
 - [[dot-burnFrame()]] - code - src/render/portalOpening.js
 - [[dot-burnGold()]] - code - src/render/portalOpening.js
 - [[dot-busy()_1]] - code - src/render/portalOpening.js
-- [[dot-constructor()_35]] - code - src/render/portalOpening.js
+- [[dot-constructor()_50]] - code - src/render/portalOpening.js
 - [[dot-dispose()_1]] - code - src/render/portalOpening.js
 - [[dot-dread()]] - code - src/render/portalOpening.js
 - [[dot-eliseCamera()]] - code - src/render/portalOpening.js
-- [[dot-finish()_1]] - code - src/render/portalOpening.js
+- [[dot-finish()_2]] - code - src/render/portalOpening.js
 - [[dot-flash()]] - code - src/render/portalOpening.js
 - [[dot-geyser()]] - code - src/render/portalOpening.js
 - [[dot-impactElise()]] - code - src/render/portalOpening.js
@@ -30,7 +30,7 @@ members: 58
 - [[dot-standY()]] - code - src/render/portalOpening.js
 - [[dot-start()_16]] - code - src/render/portalOpening.js
 - [[dot-startElise()]] - code - src/render/portalOpening.js
-- [[dot-update()_6]] - code - src/render/portalOpening.js
+- [[dot-update()_8]] - code - src/render/portalOpening.js
 - [[dot-updateElise()]] - code - src/render/portalOpening.js
 - [[dot-updateFournaise()]] - code - src/render/portalOpening.js
 - [[dot-updateRings()]] - code - src/render/portalOpening.js
@@ -46,11 +46,10 @@ members: 58
 - [[demonRoarSound()]] - code - src/audio/synth.js
 - [[easeOutBack()]] - code - src/render/portalOpening.js
 - [[echo()]] - code - src/audio/synth.js
-- [[fakeWorld()_2]] - code - tests/portalOpening.test.js
+- [[fakeWorld()_3]] - code - tests/portalOpening.test.js
 - [[frameBasis()]] - code - src/render/portalOpening.js
 - [[frameRing()]] - code - src/render/portalOpening.js
 - [[gavelSlamSound()]] - code - src/audio/synth.js
-- [[heartbeatSound()]] - code - src/audio/synth.js
 - [[ignitionDistances()]] - code - src/render/portalOpening.js
 - [[phase()]] - code - src/render/portalOpening.js
 - [[planeDistance()]] - code - src/render/portalOpening.js
@@ -60,12 +59,12 @@ members: 58
 - [[portalOpenSound()]] - code - src/audio/synth.js
 - [[portalOpening.js]] - code - src/render/portalOpening.js
 - [[portalOpening.test.js]] - code - tests/portalOpening.test.js
-- [[rnd()_1]] - code - src/render/portalOpening.js
-- [[run()_4]] - code - tests/portalOpening.test.js
+- [[rnd()_2]] - code - src/render/portalOpening.js
+- [[run()_9]] - code - tests/portalOpening.test.js
 - [[scene()]] - code - tests/portalOpening.test.js
 - [[setPortalOpener()]] - code - src/gameplay/portal.js
-- [[setup()_1]] - code - tests/portalOpening.test.js
-- [[smooth()_1]] - code - src/render/portalOpening.js
+- [[setup()_2]] - code - tests/portalOpening.test.js
+- [[smooth()]] - code - src/render/portalOpening.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,23 +74,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_synth.js]]
+- 33 edges to [[_COMMUNITY_synth.js]]
 - 9 edges to [[_COMMUNITY_portal.js]]
-- 8 edges to [[_COMMUNITY_offline.js]]
-- 5 edges to [[_COMMUNITY_behaviors.js]]
+- 7 edges to [[_COMMUNITY_offline.js]]
 - 5 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
 - 4 edges to [[_COMMUNITY_three]]
-- 4 edges to [[_COMMUNITY_treeFall.js]]
+- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 4 edges to [[_COMMUNITY_particles.js]]
+- 3 edges to [[_COMMUNITY_BLOCK]]
 - 2 edges to [[_COMMUNITY_ParticleSystem]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_World]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
-- [[portalOpening.js]] - degree 40, connects to 10 communities
+- [[portalOpening.js]] - degree 40, connects to 11 communities
 - [[portalOpening.test.js]] - degree 29, connects to 7 communities
 - [[demonRoarSound()]] - degree 9, connects to 2 communities
 - [[gavelSlamSound()]] - degree 8, connects to 2 communities
-- [[heartbeatSound()]] - degree 8, connects to 2 communities
+- [[portalBlastSound()]] - degree 8, connects to 2 communities

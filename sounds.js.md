@@ -27,6 +27,7 @@ tags:
 - [[chestOpenSound()]] - `imports` [EXTRACTED]
 - [[chestSlamSound()]] - `imports` [EXTRACTED]
 - [[clickSound()]] - `imports` [EXTRACTED]
+- [[craftTakeSound()]] - `imports` [EXTRACTED]
 - [[creakSound()]] - `imports` [EXTRACTED]
 - [[crumbleSound()]] - `imports` [EXTRACTED]
 - [[cureBeatSound()]] - `imports` [EXTRACTED]
@@ -90,6 +91,8 @@ tags:
 - [[vexSound()]] - `imports` [EXTRACTED]
 - [[vibrationSound()]] - `imports` [EXTRACTED]
 - [[windSound()]] - `imports` [EXTRACTED]
+- [[workbenchCraftSound()]] - `imports` [EXTRACTED]
+- [[workbenchHitSound()]] - `imports` [EXTRACTED]
 - [[zombifySound()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

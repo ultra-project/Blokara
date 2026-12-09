@@ -26,6 +26,7 @@ tags:
 - [[fonctionnels.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[gameplayvegetation.js]] - `imports` [EXTRACTED]
+- [[hammerBoxes()]] - `calls` [EXTRACTED]
 - [[iconBoxes()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
@@ -40,5 +41,6 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
+- [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

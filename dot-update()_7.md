@@ -1,21 +1,24 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: ".tick"
-location: "L169"
+community: "treeFall.js"
+location: "L594"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/tick
+  - graphify/EXTRACTED
+  - community/treeFalljs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_4]] - `calls` [INFERRED]
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-tick()_22]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[dot-updateFall()]] - `calls` [EXTRACTED]
+- [[dot-updateFrags()]] - `calls` [EXTRACTED]
+- [[dot-updateShatter()]] - `calls` [EXTRACTED]
+- [[dot-updateShrink()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/tick
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

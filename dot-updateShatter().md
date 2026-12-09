@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "TreeFalls"
+community: "treeFall.js"
 location: "L453"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/treeFalljs
 ---
 
 # .updateShatter()
 
 ## Connections
 - [[dot-burst()]] - `calls` [EXTRACTED]
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

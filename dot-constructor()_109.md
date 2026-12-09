@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "treeFall.js"
-location: "L149"
+community: "blockDecor.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/blockDecorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[TreeFalls]] - `method` [EXTRACTED]
-- [[shadedCube()_1]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

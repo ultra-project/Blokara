@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "EntityManager.js"
 location: "L4284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/EntityManagerjs
 ---
 
 # MODEL_TYPES
@@ -17,4 +17,4 @@ tags:
 - [[models.js]] - `contains` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

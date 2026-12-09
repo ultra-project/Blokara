@@ -1,19 +1,20 @@
 ---
-source_file: "tests/portalOpening.test.js"
+source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "portalOpening.js"
-location: "L86"
+community: "enchantFX.test.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/enchantFXtestjs
 ---
 
 # setup()
 
 ## Connections
+- [[EnchantTables]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `calls` [EXTRACTED]
-- [[portalOpening.test.js]] - `contains` [EXTRACTED]
+- [[enchantFX.test.js]] - `contains` [EXTRACTED]
+- [[fakeWorld()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs

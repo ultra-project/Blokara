@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockAnimations.js"
+community: "BlockAnimations"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationsjs
+  - community/BlockAnimations
 ---
 
 # .onSettle()
 
 ## Connections
 - [[BlockAnimations]] - `method` [EXTRACTED]
-- [[key()_3]] - `calls` [EXTRACTED]
+- [[key()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "blockIndex"
+community: "World"
 location: "L309"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/World
 ---
 
 # .dispatch()
@@ -16,7 +16,7 @@ tags:
 - [[dot-kick()]] - `calls` [EXTRACTED]
 - [[dot-requestData()]] - `calls` [EXTRACTED]
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
-- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/World

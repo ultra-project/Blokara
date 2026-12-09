@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_59]] - `calls` [EXTRACTED]
-- [[dot-update()_14]] - `calls` [EXTRACTED]
+- [[dot-constructor()_78]] - `calls` [EXTRACTED]
+- [[dot-update()_19]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
 - [[blockSound()]] - `calls` [EXTRACTED]
@@ -25,6 +25,7 @@ tags:
 - [[caveWhisper()]] - `calls` [EXTRACTED]
 - [[chestOpenSound()]] - `calls` [EXTRACTED]
 - [[chestSlamSound()]] - `calls` [EXTRACTED]
+- [[craftTakeSound()]] - `calls` [EXTRACTED]
 - [[creakSound()]] - `calls` [EXTRACTED]
 - [[cricketSound()]] - `calls` [EXTRACTED]
 - [[crumbleSound()]] - `calls` [EXTRACTED]
@@ -71,6 +72,7 @@ tags:
 - [[vanishSound()]] - `calls` [EXTRACTED]
 - [[vexSound()]] - `calls` [EXTRACTED]
 - [[vibrationSound()]] - `calls` [EXTRACTED]
+- [[workbenchHitSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

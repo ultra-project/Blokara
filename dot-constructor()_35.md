@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "portalOpening.js"
-location: "L177"
+community: "SignEditor"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/SignEditor
 ---
 
 # .constructor()
 
 ## Connections
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/SignEditor

@@ -1,30 +1,28 @@
 ---
 type: community
-members: 23
+members: 21
 ---
 
 # weaponAnim.js
 
-**Members:** 23 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-constructor()_104]] - code - src/player/weaponAnim.js
+- [[dot-constructor()_107]] - code - src/player/weaponAnim.js
 - [[dot-kick()_1]] - code - src/player/weaponAnim.js
 - [[dot-sampleSwing()]] - code - src/player/PlayerView.js
 - [[dot-step()_6]] - code - src/player/weaponAnim.js
 - [[CAM]] - code - src/player/weaponAnim.js
+- [[COMBO_WINDOW]] - code - src/player/weaponAnim.js
 - [[FP]] - code - src/player/weaponAnim.js
 - [[IMPACT_T]] - code - src/player/weaponAnim.js
 - [[KINDS_2]] - code - tests/weaponAnim.test.js
+- [[SWING_KIND]] - code - src/player/weaponAnim.js
 - [[SWING_TIMES]] - code - src/player/weaponAnim.js
 - [[Spring]] - code - src/player/weaponAnim.js
 - [[TP]] - code - src/player/weaponAnim.js
-- [[drawCurve()]] - code - src/player/weaponAnim.js
-- [[holdTremble()]] - code - src/player/weaponAnim.js
 - [[impactTime()]] - code - src/player/weaponAnim.js
-- [[releaseFollow()]] - code - src/player/weaponAnim.js
 - [[sampleTrack()]] - code - src/player/weaponAnim.js
-- [[stringVibration()]] - code - src/player/weaponAnim.js
 - [[swingBody()]] - code - src/player/weaponAnim.js
 - [[swingCamera()]] - code - src/player/weaponAnim.js
 - [[swingHand()]] - code - src/player/weaponAnim.js
@@ -40,14 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_PlayerView.js]]
-- 12 edges to [[_COMMUNITY_PlayerView]]
+- 13 edges to [[_COMMUNITY_PlayerView]]
+- 9 edges to [[_COMMUNITY_PlayerView.js]]
 - 6 edges to [[_COMMUNITY_bowModel.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
-- [[weaponAnim.js]] - degree 22, connects to 2 communities
-- [[weaponAnim.test.js]] - degree 19, connects to 2 communities
+- [[weaponAnim.js]] - degree 22, connects to 3 communities
+- [[weaponAnim.test.js]] - degree 19, connects to 3 communities
 - [[Spring]] - degree 7, connects to 2 communities
-- [[releaseFollow()]] - degree 6, connects to 2 communities
 - [[impactTime()]] - degree 5, connects to 2 communities
+- [[dot-sampleSwing()]] - degree 6, connects to 1 community

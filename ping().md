@@ -16,5 +16,7 @@ tags:
 - [[chestSlamSound()]] - `calls` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
+- [[workbenchCraftSound()]] - `calls` [EXTRACTED]
+- [[workbenchHitSound()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

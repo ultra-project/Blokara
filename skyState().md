@@ -12,12 +12,12 @@ tags:
 # skyState()
 
 ## Connections
-- [[dot-update()_28]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
 - [[Hud.js]] - `imports` [EXTRACTED]
 - [[Menus.js]] - `imports` [EXTRACTED]
 - [[SkyClock.js]] - `contains` [EXTRACTED]
 - [[applySky()]] - `calls` [EXTRACTED]
-- [[mix()]] - `calls` [EXTRACTED]
+- [[mix()_2]] - `calls` [EXTRACTED]
 - [[pauseInfoHtml()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Menusjs

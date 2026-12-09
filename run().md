@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite-machines.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "blocks.js"
-location: "L58"
+community: "dynamite.test.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/dynamitetestjs
 ---
 
 # run()
 
 ## Connections
-- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_19]] - `calls` [INFERRED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

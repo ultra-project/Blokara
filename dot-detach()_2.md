@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "three"
-location: "L119"
+community: "Mob"
+location: "L878"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Mob
 ---
 
 # .detach()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-trySpawn()]] - `calls` [INFERRED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[disposeGear()]] - `calls` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Mob

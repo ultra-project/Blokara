@@ -12,7 +12,7 @@ tags:
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [INFERRED]
+- [[dot-fillChunk()]] - `calls` [INFERRED]
 - [[nether.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/NetherGenerator

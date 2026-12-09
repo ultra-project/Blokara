@@ -8,10 +8,10 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[dot-constructor()_118]] - code - src/render/Clouds.js
-- [[dot-constructor()_119]] - code - src/render/Sky.js
-- [[dot-update()_33]] - code - src/render/Clouds.js
-- [[dot-update()_34]] - code - src/render/Sky.js
+- [[dot-constructor()_111]] - code - src/render/Clouds.js
+- [[dot-constructor()_112]] - code - src/render/Sky.js
+- [[dot-update()_31]] - code - src/render/Clouds.js
+- [[dot-update()_32]] - code - src/render/Sky.js
 - [[Clouds]] - code - src/render/Clouds.js
 - [[Clouds.js]] - code - src/render/Clouds.js
 - [[GLSL_LIGHT]] - code - src/render/shaderLib.js
@@ -35,17 +35,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_blocks.js]]
 - 6 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_constants.js]]
 - 4 edges to [[_COMMUNITY_three]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
 - 2 edges to [[_COMMUNITY_spritePixels]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_water.test.js]]
 - 1 edge to [[_COMMUNITY_asie.test.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[TerrainMaterial.js]] - degree 17, connects to 7 communities
-- [[WaterMaterial.js]] - degree 7, connects to 2 communities
-- [[createTerrainMaterial()]] - degree 5, connects to 2 communities
+- [[TerrainMaterial.js]] - degree 17, connects to 8 communities
+- [[WaterMaterial.js]] - degree 7, connects to 4 communities
+- [[createTerrainMaterial()]] - degree 5, connects to 3 communities
 - [[Clouds.js]] - degree 5, connects to 2 communities
 - [[Sky.js]] - degree 5, connects to 2 communities

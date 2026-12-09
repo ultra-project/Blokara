@@ -26,6 +26,7 @@ tags:
 - [[chestOpenSound()]] - `contains` [EXTRACTED]
 - [[chestSlamSound()]] - `contains` [EXTRACTED]
 - [[clickSound()]] - `contains` [EXTRACTED]
+- [[craftTakeSound()]] - `contains` [EXTRACTED]
 - [[creakSound()]] - `contains` [EXTRACTED]
 - [[crumbleSound()]] - `contains` [EXTRACTED]
 - [[cureBeatSound()]] - `contains` [EXTRACTED]
@@ -70,7 +71,7 @@ tags:
 - [[noteSound()]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
 - [[pageSound()]] - `contains` [EXTRACTED]
-- [[pick()]] - `contains` [EXTRACTED]
+- [[pick()_1]] - `contains` [EXTRACTED]
 - [[pickupSound()]] - `contains` [EXTRACTED]
 - [[ping()]] - `contains` [EXTRACTED]
 - [[pistonSound()]] - `contains` [EXTRACTED]
@@ -115,6 +116,8 @@ tags:
 - [[vibrationSound()]] - `contains` [EXTRACTED]
 - [[wave()]] - `contains` [EXTRACTED]
 - [[windSound()]] - `contains` [EXTRACTED]
+- [[workbenchCraftSound()]] - `contains` [EXTRACTED]
+- [[workbenchHitSound()]] - `contains` [EXTRACTED]
 - [[zombifySound()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

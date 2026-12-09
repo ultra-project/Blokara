@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mobilier.test.js"
 type: "code"
-community: "blocks.js"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/constantsjs
 ---
 
 # mobilier.test.js
@@ -25,7 +25,7 @@ tags:
 - [[Chunk.js]] - `imports_from` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[OTHERS]] - `contains` [EXTRACTED]
-- [[WOODS_2]] - `contains` [EXTRACTED]
+- [[WOODS]] - `contains` [EXTRACTED]
 - [[World]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports_from` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_10]] - `contains` [EXTRACTED]
+- [[makeWorld()_14]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

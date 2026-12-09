@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "VexGoal"
-location: "L83"
+community: "Mob.js"
+location: "L378"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/VexGoal
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[SitGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/VexGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: "pushChest"
-location: "L1284"
+location: "L1288"
 tags:
   - graphify/code
   - graphify/EXTRACTED

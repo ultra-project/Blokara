@@ -1,17 +1,22 @@
 ---
-source_file: "src/gameplay/saplings.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "nature.test.js"
-location: "L38"
+community: "buildChunkMesh"
+location: "L561"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/buildChunkMesh
 ---
 
 # lightAt()
 
 ## Connections
-- [[saplings.js]] - `contains` [EXTRACTED]
+- [[buildChunkMesh()]] - `calls` [EXTRACTED]
+- [[cornerLight()]] - `calls` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
+- [[paddedIndex()]] - `calls` [EXTRACTED]
+- [[pushBox()]] - `calls` [EXTRACTED]
+- [[pushLiquid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

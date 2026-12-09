@@ -13,12 +13,12 @@ members: 32
 - [[dot-biomeIndex()]] - code - src/world/NetherGenerator.js
 - [[dot-ceilingAt()]] - code - src/world/NetherGenerator.js
 - [[dot-columnDensity()]] - code - src/world/NetherGenerator.js
-- [[dot-constructor()_67]] - code - src/world/NetherGenerator.js
-- [[dot-constructor()_68]] - code - src/world/noise.js
-- [[dot-constructor()_69]] - code - src/world/TerrainGenerator.js
+- [[dot-constructor()_79]] - code - src/world/NetherGenerator.js
+- [[dot-constructor()_80]] - code - src/world/noise.js
+- [[dot-constructor()_81]] - code - src/world/TerrainGenerator.js
 - [[dot-decorateColumn()]] - code - src/world/NetherGenerator.js
 - [[dot-fbm2D()]] - code - src/world/noise.js
-- [[dot-fillChunk()_1]] - code - src/world/NetherGenerator.js
+- [[dot-fillChunk()]] - code - src/world/NetherGenerator.js
 - [[dot-floorAt()]] - code - src/world/NetherGenerator.js
 - [[dot-fungusAt()]] - code - src/world/NetherGenerator.js
 - [[dot-getBiome()]] - code - src/world/NetherGenerator.js
@@ -53,13 +53,14 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY_blockIndex]]
 - 5 edges to [[_COMMUNITY_ChunkWriter]]
 - 5 edges to [[_COMMUNITY_TerrainGenerator]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 3 edges to [[_COMMUNITY_mulberry32]]
+- 3 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_constants.js]]
 
 ## Top bridge nodes
-- [[dot-fillChunk()_1]] - degree 15, connects to 4 communities
-- [[NetherGenerator]] - degree 27, connects to 3 communities
+- [[NetherGenerator]] - degree 27, connects to 4 communities
+- [[dot-fillChunk()]] - degree 15, connects to 4 communities
 - [[SimplexNoise]] - degree 9, connects to 3 communities
 - [[dot-noise2D()]] - degree 9, connects to 2 communities
 - [[dot-fungusAt()]] - degree 6, connects to 2 communities

@@ -12,8 +12,8 @@ tags:
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [INFERRED]
-- [[at()_2]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
+- [[at()_1]] - `calls` [EXTRACTED]
 - [[carrieres.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asietestjs

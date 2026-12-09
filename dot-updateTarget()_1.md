@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
+community: "species.js"
 location: "L376"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/speciesjs
 ---
 
 # .updateTarget()
@@ -16,4 +16,4 @@ tags:
 - [[Mob]] - `method` [EXTRACTED]
 - [[wearsGold()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/speciesjs

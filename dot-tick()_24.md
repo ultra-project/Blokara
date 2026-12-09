@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: ".tick"
-location: "L78"
+community: "GoHomeGoal"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/GoHomeGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-tick()_22]] - `calls` [INFERRED]
-- [[dot-tickBoat()]] - `calls` [EXTRACTED]
-- [[dot-tickCart()]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-go()]] - `calls` [EXTRACTED]
+- [[GoHomeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/GoHomeGoal

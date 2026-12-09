@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-animateStage()]] - `calls` [EXTRACTED]
-- [[dot-start()_20]] - `calls` [EXTRACTED]
+- [[dot-start()_24]] - `calls` [EXTRACTED]
 - [[Intro]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

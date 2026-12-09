@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: ".damage"
-location: "L999"
+location: "L1003"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
 - [[dot-changed()]] - `calls` [INFERRED]
-- [[dot-damage()_2]] - `calls` [INFERRED]
+- [[dot-damage()_1]] - `calls` [INFERRED]
 - [[dot-die()]] - `calls` [EXTRACTED]
-- [[dot-get()_1]] - `calls` [INFERRED]
+- [[dot-get()]] - `calls` [INFERRED]
 - [[dot-onHurt()]] - `calls` [EXTRACTED]
 - [[dot-set()]] - `calls` [INFERRED]
 - [[dot-useDurability()]] - `calls` [EXTRACTED]

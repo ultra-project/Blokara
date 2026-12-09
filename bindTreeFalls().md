@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "abattage.js"
+community: "treeFall.js"
 location: "L644"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/abattagejs
+  - community/treeFalljs
 ---
 
 # bindTreeFalls()
@@ -16,4 +16,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/abattagejs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

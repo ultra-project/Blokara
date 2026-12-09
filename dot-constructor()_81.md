@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "ChunkWriter"
-location: "L145"
+community: "NetherGenerator"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[Structures]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

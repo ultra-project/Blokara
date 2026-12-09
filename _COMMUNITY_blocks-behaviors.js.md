@@ -11,12 +11,12 @@ members: 43
 - [[B()_2]] - code - src/gameplay/blocks-behaviors.js
 - [[CONN]] - code - src/world/mesher.js
 - [[CONNECTING]] - code - src/gameplay/blocks-behaviors.js
-- [[DIRS_2]] - code - src/world/mesher.js
+- [[DIRS_1]] - code - src/world/mesher.js
 - [[DIR_NAMES]] - code - src/world/mesher.js
 - [[HANGING]] - code - src/gameplay/blocks-behaviors.js
-- [[NEIGHBORS_1]] - code - src/gameplay/blocks-behaviors.js
+- [[NEIGHBORS]] - code - src/gameplay/blocks-behaviors.js
 - [[NETHER_SOIL]] - code - src/gameplay/blocks-behaviors.js
-- [[NONE_1]] - code - src/gameplay/blocks-behaviors.js
+- [[NONE]] - code - src/gameplay/blocks-behaviors.js
 - [[SAND]] - code - src/gameplay/blocks-behaviors.js
 - [[SOIL]] - code - src/gameplay/blocks-behaviors.js
 - [[SOUL]] - code - src/gameplay/blocks-behaviors.js
@@ -60,30 +60,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_blocks.js]]
-- 11 edges to [[_COMMUNITY_mobilier.js]]
+- 16 edges to [[_COMMUNITY_BLOCK]]
+- 12 edges to [[_COMMUNITY_mobilier.js]]
 - 10 edges to [[_COMMUNITY_mesher.js]]
+- 10 edges to [[_COMMUNITY_blocks.js]]
+- 9 edges to [[_COMMUNITY_constants.js]]
 - 7 edges to [[_COMMUNITY_voltite.js]]
 - 7 edges to [[_COMMUNITY_fire.js]]
-- 7 edges to [[_COMMUNITY_blocs.test.js]]
-- 7 edges to [[_COMMUNITY_portal.js]]
-- 7 edges to [[_COMMUNITY_getItem]]
 - 5 edges to [[_COMMUNITY_withState]]
-- 4 edges to [[_COMMUNITY_crafting.js]]
 - 4 edges to [[_COMMUNITY_fonctionnels.js]]
 - 4 edges to [[_COMMUNITY_voltite-machines.js]]
 - 3 edges to [[_COMMUNITY_computeBoxes]]
+- 3 edges to [[_COMMUNITY_getItem]]
 - 3 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 2 edges to [[_COMMUNITY_pushChest]]
-- 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 2 edges to [[_COMMUNITY_blocs.js]]
+- 2 edges to [[_COMMUNITY_portal.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
 - 1 edge to [[_COMMUNITY_chestAnimations.js]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_ai.js]]
 
 ## Top bridge nodes
-- [[blocks-behaviors.js]] - degree 81, connects to 17 communities
-- [[modelBoxes()]] - degree 28, connects to 12 communities
+- [[blocks-behaviors.js]] - degree 81, connects to 18 communities
+- [[modelBoxes()]] - degree 30, connects to 13 communities
 - [[canSurvive()]] - degree 23, connects to 9 communities
 - [[CONN]] - degree 5, connects to 4 communities
 - [[DIR_NAMES]] - degree 4, connects to 3 communities

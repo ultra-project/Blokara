@@ -9,7 +9,7 @@ members: 23
 
 ## Members
 - [[dot-applySettings()]] - code - src/ui/Hud.js
-- [[dot-constructor()_105]] - code - src/ui/Hud.js
+- [[dot-constructor()_101]] - code - src/ui/Hud.js
 - [[dot-flashHurt()]] - code - src/ui/Hud.js
 - [[dot-renderHotbar()]] - code - src/ui/Hud.js
 - [[dot-scheduleOut()]] - code - src/ui/Hud.js
@@ -19,7 +19,7 @@ members: 23
 - [[dot-showPlace()]] - code - src/ui/Hud.js
 - [[dot-toast()]] - code - src/ui/Hud.js
 - [[dot-toggleDebug()]] - code - src/ui/Hud.js
-- [[dot-update()_28]] - code - src/ui/Hud.js
+- [[dot-update()_26]] - code - src/ui/Hud.js
 - [[dot-updateDebug()]] - code - src/ui/Hud.js
 - [[dot-updateElise()_1]] - code - src/ui/Hud.js
 - [[CARDINALS]] - code - src/ui/Hud.js
@@ -40,17 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Menus.js]]
-- 5 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_icon]]
+- 6 edges to [[_COMMUNITY_Menus.js]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_sacs-livres.test.js]]
+- 2 edges to [[_COMMUNITY_maxStack]]
+- 1 edge to [[_COMMUNITY_uiicons.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
 
 ## Top bridge nodes
-- [[Hud.js]] - degree 21, connects to 7 communities
+- [[Hud.js]] - degree 21, connects to 8 communities
 - [[Hud]] - degree 17, connects to 2 communities
-- [[dot-update()_28]] - degree 7, connects to 1 community
+- [[dot-update()_26]] - degree 7, connects to 1 community
 - [[dot-renderHotbar()]] - degree 3, connects to 1 community
 - [[dot-showItemName()]] - degree 3, connects to 1 community

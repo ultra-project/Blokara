@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/common.js"
 type: "code"
-community: "mulberry32"
+community: "citadelle.js"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/citadellejs
 ---
 
 # regionSeed()
@@ -33,4 +33,4 @@ tags:
 - [[underground.js]] - `imports` [EXTRACTED]
 - [[village.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/citadellejs

@@ -1,17 +1,21 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "Menus.js"
-location: "L43"
+community: "Keybinds"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/Keybinds
 ---
 
 # .reset()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-emit()]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[dot-save()]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
+- [[defaultBindings()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

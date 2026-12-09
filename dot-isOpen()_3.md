@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "Menus.js"
-location: "L198"
+community: "SignEditor"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/SignEditor
 ---
 
 # .isOpen()
 
 ## Connections
-- [[TitleScreen]] - `method` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/SignEditor

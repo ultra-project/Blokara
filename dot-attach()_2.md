@@ -1,21 +1,19 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "three"
-location: "L108"
+community: "EntityManager"
+location: "L197"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/three
+  - graphify/EXTRACTED
+  - community/EntityManager
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-dispenseArrow()]] - `calls` [INFERRED]
-- [[dot-shootArrow()]] - `calls` [INFERRED]
-- [[dot-shootPlayerArrow()]] - `calls` [INFERRED]
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/three
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "blocks.js"
-location: "L52"
+community: "dynamite.test.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/dynamitetestjs
 ---
 
 # run()
 
 ## Connections
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_19]] - `calls` [INFERRED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

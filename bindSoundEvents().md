@@ -21,6 +21,7 @@ tags:
 - [[chestOpenSound()]] - `indirect_call` [INFERRED]
 - [[chestSlamSound()]] - `indirect_call` [INFERRED]
 - [[clickSound()]] - `indirect_call` [INFERRED]
+- [[craftTakeSound()]] - `indirect_call` [INFERRED]
 - [[creakSound()]] - `indirect_call` [INFERRED]
 - [[crumbleSound()]] - `indirect_call` [INFERRED]
 - [[cureBeatSound()]] - `indirect_call` [INFERRED]
@@ -84,6 +85,8 @@ tags:
 - [[vexSound()]] - `indirect_call` [INFERRED]
 - [[vibrationSound()]] - `indirect_call` [INFERRED]
 - [[windSound()]] - `indirect_call` [INFERRED]
+- [[workbenchCraftSound()]] - `indirect_call` [INFERRED]
+- [[workbenchHitSound()]] - `indirect_call` [INFERRED]
 - [[zombifySound()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/synthjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "TreeFalls"
+community: "treeFall.js"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/treeFalljs
 ---
 
 # TreeFalls
@@ -14,24 +14,24 @@ tags:
 ## Connections
 - [[dot-burst()]] - `method` [EXTRACTED]
 - [[dot-centerOf()]] - `method` [EXTRACTED]
-- [[dot-clear()_7]] - `method` [EXTRACTED]
-- [[dot-constructor()_109]] - `method` [EXTRACTED]
-- [[dot-count()_3]] - `method` [EXTRACTED]
+- [[dot-clear()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_49]] - `method` [EXTRACTED]
+- [[dot-count()]] - `method` [EXTRACTED]
 - [[dot-crush()]] - `method` [EXTRACTED]
-- [[dot-finish()_3]] - `method` [EXTRACTED]
+- [[dot-finish()_1]] - `method` [EXTRACTED]
 - [[dot-hard()]] - `method` [EXTRACTED]
-- [[dot-impact()_1]] - `method` [EXTRACTED]
+- [[dot-impact()]] - `method` [EXTRACTED]
 - [[dot-killFrag()]] - `method` [EXTRACTED]
 - [[dot-leafFlutter()]] - `method` [EXTRACTED]
-- [[dot-lightAt()_2]] - `method` [EXTRACTED]
-- [[dot-near()_4]] - `method` [EXTRACTED]
+- [[dot-lightAt()]] - `method` [EXTRACTED]
+- [[dot-near()_1]] - `method` [EXTRACTED]
 - [[dot-onFell()]] - `method` [EXTRACTED]
 - [[dot-pose()]] - `method` [EXTRACTED]
 - [[dot-scaleBlock()]] - `method` [EXTRACTED]
 - [[dot-spawnFrag()]] - `method` [EXTRACTED]
 - [[dot-startShatter()]] - `method` [EXTRACTED]
 - [[dot-touching()]] - `method` [EXTRACTED]
-- [[dot-update()_25]] - `method` [EXTRACTED]
+- [[dot-update()_7]] - `method` [EXTRACTED]
 - [[dot-updateFall()]] - `method` [EXTRACTED]
 - [[dot-updateFrags()]] - `method` [EXTRACTED]
 - [[dot-updateShatter()]] - `method` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

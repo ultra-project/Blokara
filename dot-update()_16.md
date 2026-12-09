@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "Player.js"
-location: "L135"
+community: "ParticleSystem"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-kill()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

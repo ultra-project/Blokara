@@ -9,14 +9,14 @@ members: 40
 
 ## Members
 - [[dot-applySize()]] - code - src/ui/Minimap.js
-- [[dot-close()_4]] - code - src/ui/WorldMap.js
-- [[dot-constructor()_54]] - code - src/ui/Minimap.js
-- [[dot-constructor()_55]] - code - src/ui/WorldMap.js
+- [[dot-close()_5]] - code - src/ui/WorldMap.js
+- [[dot-constructor()_66]] - code - src/ui/Minimap.js
+- [[dot-constructor()_67]] - code - src/ui/WorldMap.js
 - [[dot-drawBase()]] - code - src/ui/WorldMap.js
 - [[dot-fillPreviews()]] - code - src/ui/WorldMap.js
-- [[dot-isOpen()_5]] - code - src/ui/WorldMap.js
+- [[dot-isOpen()_6]] - code - src/ui/WorldMap.js
 - [[dot-local()]] - code - src/ui/WorldMap.js
-- [[dot-open()_3]] - code - src/ui/WorldMap.js
+- [[dot-open()_4]] - code - src/ui/WorldMap.js
 - [[dot-prune()]] - code - src/ui/Minimap.js
 - [[dot-prunePreviews()]] - code - src/ui/WorldMap.js
 - [[dot-recenter()]] - code - src/ui/WorldMap.js
@@ -57,19 +57,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_blocks.js]]
+- 12 edges to [[_COMMUNITY_constants.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_icon]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_TerrainGenerator]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_Menus.js]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_uiicons.js]]
+- 1 edge to [[_COMMUNITY_asie.test.js]]
 
 ## Top bridge nodes
-- [[minimap.test.js]] - degree 21, connects to 5 communities
+- [[minimap.test.js]] - degree 21, connects to 6 communities
+- [[mapPreview.js]] - degree 16, connects to 6 communities
+- [[Minimap.js]] - degree 18, connects to 4 communities
 - [[WorldMap.js]] - degree 15, connects to 4 communities
-- [[mapPreview.js]] - degree 16, connects to 3 communities
-- [[Minimap.js]] - degree 18, connects to 2 communities
 - [[WorldMap]] - degree 13, connects to 1 community

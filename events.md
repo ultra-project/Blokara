@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "events.js"
+community: "BLOCK_DEFS"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/BLOCK_DEFS
 ---
 
 # events
@@ -40,6 +40,7 @@ tags:
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[elise.js]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
+- [[etabli.test.js]] - `imports` [EXTRACTED]
 - [[events.js]] - `contains` [EXTRACTED]
 - [[farming.js]] - `imports` [EXTRACTED]
 - [[faune.js]] - `imports` [EXTRACTED]
@@ -77,4 +78,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

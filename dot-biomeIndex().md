@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-basaltPillars()]] - `calls` [EXTRACTED]
 - [[dot-biomeCoords()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[dot-fungusAt()]] - `calls` [EXTRACTED]
 - [[dot-getBiome()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]

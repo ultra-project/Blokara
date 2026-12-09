@@ -1,20 +1,20 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ItemPreview"
-location: "L134"
+community: "dynamite.test.js"
+location: "L1863"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/dynamitetestjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-setObject()]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeModel()]] - `calls` [EXTRACTED]
+- [[dot-detach()]] - `calls` [INFERRED]
+- [[dot-detach()_1]] - `calls` [INFERRED]
+- [[dot-restore()_5]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

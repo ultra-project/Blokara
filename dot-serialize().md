@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L134"
+community: "dynamite.test.js"
+location: "L1804"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - graphify/INFERRED
+  - community/dynamitetestjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[round2()]] - `calls` [EXTRACTED]
+- [[dot-serialize()_1]] - `calls` [INFERRED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[save()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/INFERRED #community/dynamitetestjs

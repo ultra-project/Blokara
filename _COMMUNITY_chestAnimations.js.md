@@ -1,14 +1,14 @@
 ---
 type: community
-members: 33
+members: 32
 ---
 
 # chestAnimations.js
 
-**Members:** 33 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[dot-build()_2]] - code - src/render/chestAnimations.js
+- [[dot-build()_3]] - code - src/render/chestAnimations.js
 - [[dot-layout()]] - code - src/render/chestAnimations.js
 - [[dot-warmObjects()_1]] - code - src/render/chestAnimations.js
 - [[BARREL_GLOW]] - code - src/render/chestAnimations.js
@@ -30,9 +30,8 @@ members: 33
 - [[buffer()]] - code - src/render/chestAnimations.js
 - [[chestAnimations.js]] - code - src/render/chestAnimations.js
 - [[coffres.test.js]] - code - tests/coffres.test.js
-- [[fakeWorld()_3]] - code - tests/coffres.test.js
+- [[fakeWorld()_4]] - code - tests/coffres.test.js
 - [[geometryFrom()]] - code - src/render/chestAnimations.js
-- [[getTerrainMaterial()]] - code - src/player/heldItem.js
 - [[glowMaterial()]] - code - src/render/chestAnimations.js
 - [[hash()_5]] - code - src/render/chestAnimations.js
 - [[pixelTexture()]] - code - src/render/chestAnimations.js
@@ -50,31 +49,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_blocks.js]]
 - 9 edges to [[_COMMUNITY_ChestAnimations]]
 - 9 edges to [[_COMMUNITY_buildChunkMesh]]
-- 4 edges to [[_COMMUNITY_treeFall.js]]
+- 8 edges to [[_COMMUNITY_constants.js]]
+- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_pushChest]]
+- 3 edges to [[_COMMUNITY_particles.js]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
 - 2 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_AvatarPreview.js]]
 - 2 edges to [[_COMMUNITY_PlayerView]]
-- 1 edge to [[_COMMUNITY_ItemEntity.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_dot-updateActions]]
 - 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
 - 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_TreeFalls]]
+- 1 edge to [[_COMMUNITY_ItemEntity.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 - 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
-- [[coffres.test.js]] - degree 42, connects to 14 communities
-- [[chestAnimations.js]] - degree 48, connects to 11 communities
-- [[getTerrainMaterial()]] - degree 5, connects to 3 communities
-- [[dot-build()_2]] - degree 9, connects to 2 communities
+- [[coffres.test.js]] - degree 42, connects to 15 communities
+- [[chestAnimations.js]] - degree 48, connects to 13 communities
+- [[dot-build()_3]] - degree 9, connects to 3 communities
 - [[dot-layout()]] - degree 3, connects to 1 community
+- [[dot-warmObjects()_1]] - degree 3, connects to 1 community

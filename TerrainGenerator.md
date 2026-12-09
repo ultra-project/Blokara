@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-blob()]] - `method` [EXTRACTED]
 - [[dot-classify()]] - `method` [EXTRACTED]
-- [[dot-constructor()_69]] - `method` [EXTRACTED]
-- [[dot-fillChunk()]] - `method` [EXTRACTED]
+- [[dot-constructor()_81]] - `method` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `method` [EXTRACTED]
 - [[dot-getBiome()_2]] - `method` [EXTRACTED]
 - [[dot-getBiome3D()_2]] - `method` [EXTRACTED]
 - [[dot-getHeight()_2]] - `method` [EXTRACTED]

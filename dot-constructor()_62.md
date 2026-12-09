@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "t"
-location: "L7"
+community: "BlockReader"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/BlockReader

@@ -1,8 +1,8 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/audio/pools.js"
 type: "code"
 community: "audio.test.js"
-location: "L17"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

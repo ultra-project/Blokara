@@ -49,6 +49,7 @@ tags:
 - [[treeCreakSound()]] - `calls` [EXTRACTED]
 - [[vanishSound()]] - `calls` [EXTRACTED]
 - [[vocal()]] - `calls` [EXTRACTED]
+- [[workbenchCraftSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

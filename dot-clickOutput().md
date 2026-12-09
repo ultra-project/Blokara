@@ -1,18 +1,19 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "sacs-livres.test.js"
+community: "InventoryScreen"
 location: "L939"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sacs-livrestestjs
+  - community/InventoryScreen
 ---
 
 # .clickOutput()
 
 ## Connections
 - [[dot-clickStation()]] - `calls` [EXTRACTED]
+- [[dot-craftBurst()]] - `calls` [EXTRACTED]
 - [[dot-onMouseDown()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[findRecipe()]] - `calls` [EXTRACTED]
@@ -21,4 +22,4 @@ tags:
 - [[same()]] - `calls` [EXTRACTED]
 - [[takeFurnaceXp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

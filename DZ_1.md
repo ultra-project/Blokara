@@ -1,8 +1,8 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/world/simulation.js"
 type: "code"
 community: "blocks.js"
-location: "L126"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # DZ
 
 ## Connections
-- [[light.js]] - `contains` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

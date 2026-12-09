@@ -1,18 +1,18 @@
 ---
 type: community
-members: 35
+members: 34
 ---
 
 # offline.js
 
-**Members:** 35 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()_1]] - code - src/audio/ambience.js
-- [[dot-constructor()_59]] - code - src/audio/ambience.js
-- [[dot-update()_14]] - code - src/audio/ambience.js
-- [[ALIASES]] - code - src/audio/mobVoices.js
+- [[dot-build()_2]] - code - src/audio/ambience.js
+- [[dot-constructor()_78]] - code - src/audio/ambience.js
+- [[dot-update()_19]] - code - src/audio/ambience.js
+- [[ALIASES_1]] - code - src/audio/mobVoices.js
 - [[Ambience]] - code - src/audio/ambience.js
 - [[BIG_FIRE]] - code - src/audio/ambience.js
 - [[KNOWN_VOICES]] - code - src/audio/mobVoices.js
@@ -35,11 +35,10 @@ members: 35
 - [[mobVoices.js]] - code - src/audio/mobVoices.js
 - [[noiseBuffer()]] - code - src/audio/synth.js
 - [[offline.js]] - code - src/audio/offline.js
-- [[pick()]] - code - src/audio/synth.js
+- [[pick()_1]] - code - src/audio/synth.js
 - [[rumbleSound()]] - code - src/audio/ambience.js
 - [[shape()]] - code - src/audio/mobVoices.js
-- [[shared()]] - code - src/audio/synth.js
-- [[smooth()_3]] - code - src/audio/ambience.js
+- [[smooth()_2]] - code - src/audio/ambience.js
 - [[vocal()]] - code - src/audio/mobVoices.js
 - [[voiceKeyFor()]] - code - src/audio/mobVoices.js
 - [[waterfallLevel()]] - code - src/audio/ambience.js
@@ -54,15 +53,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 69 edges to [[_COMMUNITY_synth.js]]
 - 14 edges to [[_COMMUNITY_audio.test.js]]
-- 8 edges to [[_COMMUNITY_portalOpening.js]]
+- 7 edges to [[_COMMUNITY_portalOpening.js]]
 - 7 edges to [[_COMMUNITY_music.js]]
+- 2 edges to [[_COMMUNITY_water.test.js]]
+- 2 edges to [[_COMMUNITY_three]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_nature.test.js]]
 
 ## Top bridge nodes
 - [[offline.js]] - degree 45, connects to 4 communities
 - [[mobVoices.js]] - degree 22, connects to 4 communities
 - [[ambience.js]] - degree 25, connects to 3 communities
 - [[voiceKeyFor()]] - degree 5, connects to 3 communities
-- [[shared()]] - degree 3, connects to 2 communities
+- [[noiseBuffer()]] - degree 5, connects to 2 communities

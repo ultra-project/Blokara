@@ -12,7 +12,7 @@ tags:
 # .dispose()
 
 ## Connections
-- [[dot-disposeMeshes()_1]] - `calls` [EXTRACTED]
+- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
 - [[dot-unloadFar()]] - `calls` [INFERRED]
 - [[Chunk]] - `method` [EXTRACTED]
 

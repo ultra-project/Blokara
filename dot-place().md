@@ -12,7 +12,7 @@ tags:
 # .place()
 
 ## Connections
-- [[dot-show()]] - `calls` [EXTRACTED]
+- [[dot-show()_2]] - `calls` [EXTRACTED]
 - [[ItemPreview]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ItemPreview

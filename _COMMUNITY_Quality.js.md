@@ -1,27 +1,25 @@
 ---
 type: community
-members: 23
+members: 21
 ---
 
 # Quality.js
 
-**Members:** 23 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-constructor()_103]] - code - src/render/Quality.js
+- [[dot-constructor()_106]] - code - src/render/Quality.js
 - [[dot-level()_1]] - code - src/render/Quality.js
-- [[dot-reset()_3]] - code - src/render/Quality.js
+- [[dot-reset()_4]] - code - src/render/Quality.js
 - [[dot-setBaseFov()]] - code - src/player/PlayerView.js
 - [[dot-step()_5]] - code - src/render/Quality.js
-- [[dot-tick()_50]] - code - src/render/Quality.js
+- [[dot-tick()_51]] - code - src/render/Quality.js
 - [[QUALITY_IDS]] - code - src/render/Quality.js
 - [[QUALITY_LEVELS]] - code - src/render/Quality.js
 - [[Quality.js]] - code - src/render/Quality.js
 - [[QualityGovernor]] - code - src/render/Quality.js
 - [[applyQuality()]] - code - src/main.js
 - [[applyRenderDistance()]] - code - src/main.js
-- [[blockName()]] - code - src/i18n.js
-- [[debugLines()]] - code - src/main.js
 - [[detectLevel()]] - code - src/render/Quality.js
 - [[levelById()]] - code - src/render/Quality.js
 - [[levelIndex()]] - code - src/render/Quality.js
@@ -40,16 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_main.js]]
+- 11 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_frame]]
 - 2 edges to [[_COMMUNITY_t]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_PlayerView]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
-- 1 edge to [[_COMMUNITY_commands.js]]
 
 ## Top bridge nodes
-- [[blockName()]] - degree 4, connects to 3 communities
 - [[options_1]] - degree 7, connects to 2 communities
-- [[debugLines()]] - degree 6, connects to 2 communities
+- [[applyQuality()]] - degree 6, connects to 2 communities
+- [[qualityLevel()]] - degree 6, connects to 2 communities
+- [[levelById()]] - degree 6, connects to 2 communities
 - [[Quality.js]] - degree 10, connects to 1 community
-- [[quality.test.js]] - degree 10, connects to 1 community

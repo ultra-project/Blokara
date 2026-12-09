@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-ceilingAt()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[dot-floorAt()]] - `calls` [EXTRACTED]
 - [[dot-gridColumn()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]

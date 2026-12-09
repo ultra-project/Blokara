@@ -26,10 +26,10 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_chestAnimations.js]]
 - 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
 - 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_buildChunkMesh]]
 - 1 edge to [[_COMMUNITY_dot-updateActions]]
-- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_ChestAnimations]]
+- 1 edge to [[_COMMUNITY_buildChunkMesh]]
 
 ## Top bridge nodes
 - [[chestPartner()]] - degree 6, connects to 4 communities

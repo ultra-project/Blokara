@@ -69,6 +69,7 @@ tags:
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
 - [[warmObjects.js]] - `imports_from` [EXTRACTED]
+- [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/three

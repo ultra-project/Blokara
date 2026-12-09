@@ -16,7 +16,7 @@ tags:
 - [[dot-removeMesh()]] - `calls` [EXTRACTED]
 - [[dot-splash()]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
-- [[run()_2]] - `calls` [INFERRED]
-- [[solidAt()_1]] - `calls` [EXTRACTED]
+- [[run()_8]] - `calls` [INFERRED]
+- [[solidAt()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Throwables

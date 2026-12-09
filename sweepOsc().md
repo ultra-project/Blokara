@@ -21,6 +21,7 @@ tags:
 - [[chestOpenSound()]] - `calls` [EXTRACTED]
 - [[chestSlamSound()]] - `calls` [EXTRACTED]
 - [[clickSound()]] - `calls` [EXTRACTED]
+- [[craftTakeSound()]] - `calls` [EXTRACTED]
 - [[creakSound()]] - `calls` [EXTRACTED]
 - [[cricketSound()]] - `calls` [EXTRACTED]
 - [[cureBeatSound()]] - `calls` [EXTRACTED]
@@ -79,6 +80,7 @@ tags:
 - [[vexSound()]] - `calls` [EXTRACTED]
 - [[vibrationSound()]] - `calls` [EXTRACTED]
 - [[windSound()]] - `calls` [EXTRACTED]
+- [[workbenchHitSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

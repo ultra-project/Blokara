@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Player.js"
+community: "fishing.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/fishingjs
 ---
 
 # rollCatch()
@@ -15,8 +15,8 @@ tags:
 - [[dot-reel()]] - `calls` [EXTRACTED]
 - [[catchCategory()]] - `calls` [EXTRACTED]
 - [[fishing.js]] - `contains` [EXTRACTED]
-- [[pick()_1]] - `calls` [EXTRACTED]
+- [[pick()]] - `calls` [EXTRACTED]
 - [[randomBook()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

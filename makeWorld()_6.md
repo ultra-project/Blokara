@@ -1,8 +1,8 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
 community: "three"
-location: "L17"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # makeWorld()
 
 ## Connections
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[setup()_2]] - `calls` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/three

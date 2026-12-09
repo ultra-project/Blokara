@@ -1,17 +1,17 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "blocks.js"
-location: "L48"
+community: "EntityManager.js"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/EntityManagerjs
 ---
 
 # seeded()
 
 ## Connections
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
