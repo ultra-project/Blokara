@@ -19,9 +19,11 @@ export const RIDEABLE = {
   nautile_zombie: { speed: 6, jump: 0, part: 'shell', swims: true },
   cochon: { speed: 3.6, jump: 9.6 },
   arpenteur: { speed: 3.8, jump: 9.6 },
+  // Nuageon : il ne prend pas de selle mais un harnais (src/gameplay/merveilles.js) ; il vole.
+  nuageon: { speed: 7, jump: 0, part: 'body', harness: true, flies: true },
 };
 
-export const canSaddle = (mob) => !!RIDEABLE[mob.type] && !mob.baby && !mob.dead && (!mob.base?.tameFirst || !!mob.trusting);
+export const canSaddle = (mob) => !!RIDEABLE[mob.type] && !RIDEABLE[mob.type].harness && !mob.baby && !mob.dead && (!mob.base?.tameFirst || !!mob.trusting);
 
 /** Hauteur (repère du modèle, échelle 1) du dessus de la partie qui porte la selle. */
 export function saddleTop(mob) {
@@ -180,7 +182,7 @@ export function syncGear(mob, dt) {
   const model = mob.model;
   if (!model) return;
   // Selle.
-  if (mob.saddled && !model.saddle) {
+  if (mob.saddled && !model.saddle && !RIDEABLE[mob.type]?.harness) {
     const partName = RIDEABLE[mob.type]?.part ?? 'body';
     const part = model.def.parts.find((p) => p.name === partName);
     const joint = model.parts[partName];

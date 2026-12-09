@@ -1726,5 +1726,13 @@
  "mob.bourrasque": "Bourrasque",
  "mob.souche_errante": "Souche errante",
  "mob.mite_ombre": "Mite d'ombre",
- "mob.clapet": "Clapet"
+ "mob.clapet": "Clapet",
+ "item.harnais": "Harnais de nuageon",
+ "item.etoile_fournaise": "Étoile de la Fournaise",
+ "mob.nuageonnet": "Nuageonnet",
+ "mob.nuageon": "Nuageon",
+ "mob.golem_cuivre": "Automate de cuivre",
+ "mob.gelisoufre": "Gélisoufre",
+ "mob.fletrisseur": "Flétrisseur",
+ "block.spectre_desseche": "Spectre desséché"
 }

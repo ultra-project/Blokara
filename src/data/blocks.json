@@ -5670,6 +5670,37 @@
    }
   },
   {
+   "id": "blokara:spectre_desseche",
+   "key": "spectre_desseche",
+   "pattern": "soul_sand",
+   "layer": "opaque",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a8d7f",
+    "side": "#8f8173",
+    "bottom": "#73685d"
+   },
+   "model": "carved",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "eau": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
    "id": "blokara:minerai_quartz_ardent",
    "key": "minerai_quartz_ardent",
    "pattern": "ore_nether",

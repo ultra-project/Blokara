@@ -331,6 +331,36 @@ export const SPECIES = {
     hp: 30, width: 1.0, height: 1.0, hostile: true, speed: 0, runSpeed: 0, eye: 0.5, shellMob: true, anchoredLand: true,
     knockbackResist: 1, attackInterval: 3, followRange: 16, safeFall: Infinity,
   },
+  // Lot 6e. Nuageonnet : petit nuage vivant né d'un spectre desséché réhydraté ; il suit qui le nourrit de
+  // boules de neige et devient, en grandissant, un nuageon.
+  nuageonnet: {
+    hp: 20, width: 0.95, height: 0.95, speed: 1.0, runSpeed: 2.2, eye: 0.6, cloud: true, flySpeed: 2.4,
+    tempts: 'boule_neige', safeFall: Infinity, silentSteps: true,
+  },
+  // Nuageon : grand nuage paisible et joyeux ; harnaché, il emmène son cavalier dans les airs.
+  nuageon: {
+    hp: 20, width: 3.6, height: 3.6, speed: 1.0, runSpeed: 2.0, eye: 2.2, cloud: true, flySpeed: 1.8,
+    tempts: 'boule_neige', safeFall: Infinity, knockbackResist: 0.6,
+  },
+  // Golem de cuivre : petit automate qu'on bâtit (citrouille sculptée sur un bloc de cuivre). Il porte les
+  // objets des coffres de cuivre vers les coffres qui en contiennent déjà, s'oxyde avec le temps et finit en
+  // statue si on ne le cire pas ; la hache le décape.
+  golem_cuivre: {
+    hp: 12, width: 0.5, height: 1.0, speed: 1.4, runSpeed: 2.2, eye: 0.8, copperGolem: true, safeFall: 6,
+  },
+  // Gélisoufre : cube de gelée soufrée des grottes ; il avale le bloc qu'on lui tend et en prend les
+  // propriétés (glace : glisse, bois : se frappe comme un ballon, pierre : lourd, slime : rebondit, laine : flotte).
+  gelisoufre: {
+    hp: 12, width: 0.95, height: 0.95, speed: 1.1, runSpeed: 2.0, eye: 0.5, sulfur: true, safeFall: 10,
+  },
+  // Flétrisseur : boss à trois crânes, invoqué avec trois crânes de flétri sur un T de sable ou de terre des
+  // âmes. Il se charge en bleu puis explose, vole, tire des crânes explosifs qui flétrissent ; à mi-vie, son
+  // armure renvoie les flèches, il appelle des squelettes flétris et fonce sur sa cible.
+  fletrisseur: {
+    hp: 300, width: 0.95, height: 3.4, hostile: true, speed: 1.2, runSpeed: 3.0, eye: 2.9, wither: true, boss: true,
+    persists: true, fireImmune: true, undead: true, flySpeed: 4.5, knockbackResist: 0.9, safeFall: Infinity,
+    followRange: 40, xp: 50, attackInterval: 1.6, withers: 10,
+  },
   // Brigand : bandit des grands chemins, armé d'un arc.
   brigand: {
     hp: 24, width: 0.6, height: 1.9, hostile: true, speed: 1.3, runSpeed: 3.4, eye: 1.62, ranged: true,
