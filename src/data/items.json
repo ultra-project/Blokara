@@ -3393,6 +3393,21 @@
    }
   },
   {
+   "key": "disque_joan",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "src": "audio/disque_joan.mp3",
+    "fx": "joan",
+    "title": "Joan"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#f26aa8",
+    "spots": "#fff1f7"
+   }
+  },
+  {
    "key": "fragment_disque",
    "kind": "material",
    "stack": 64,
