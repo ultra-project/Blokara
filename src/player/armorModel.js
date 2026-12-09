@@ -71,6 +71,8 @@ export function applyArmor(model, stacks) {
       const mesh = new THREE.Mesh(new THREE.BoxGeometry(...size), material);
       mesh.position.fromArray(center);
       mesh.castShadow = true;
+      mesh.userData.slot = slot;
+      mesh.userData.home = mesh.position.clone();
       joint.add(mesh);
       model.armorMeshes.push(mesh);
     }

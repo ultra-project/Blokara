@@ -14888,6 +14888,31 @@
    }
   },
   {
+   "id": "blokara:mannequin",
+   "key": "mannequin",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.6,
+   "resistance": 0.6,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b08d5a",
+    "side": "#a5834f",
+    "bottom": "#8e7044"
+   },
+   "stack": 16,
+   "model": "mannequin",
+   "states": {
+    "half": [
+     "lower",
+     "upper"
+    ]
+   }
+  },
+  {
    "id": "blokara:phare",
    "key": "phare",
    "pattern": "glowstone",
