@@ -1991,7 +1991,7 @@ function drawBlockIcon(ctx, def) {
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
     case 'chest': drawChestIcon(ctx, def); return;
     case 'workbench': drawWorkbenchIcon(ctx, def); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': drawStationIcon(ctx, def); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': drawStationIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }

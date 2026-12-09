@@ -1396,6 +1396,95 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             return base;
           }
 
+          if (kind == 15.0) {
+            // Lumières : torche (bâton d'écorce, bague de fer, mèche goudronnée qui rougeoie), lanterne (fer
+            // forgé de la couleur du bloc, vitres éclairées par une flamme qui vacille), lanterne de papier.
+            if (role == 0.0) {
+              vec3 c = base * (0.7 + 0.45 * hash21(vec2(floor(x * 0.5), floor(y * 0.5)) + cell * 2.1));
+              if (mod(y + floor(x * 0.5), 3.0) == 0.0) c *= 0.72; // nœuds et sillons de l'écorce
+              return c;
+            }
+            if (role == 1.0) return vec3(0.24, 0.24, 0.27) * (top ? 1.4 : mod(x, 2.0) == 0.0 ? 1.15 : 0.8);
+            if (role == 2.0) {
+              // Chiffon goudronné : noir, fibres, braises qui palpitent près de la flamme.
+              vec3 c = vec3(0.1, 0.07, 0.05) * (0.7 + 0.6 * hash21(p + cell * 3.3));
+              float e = hash21(p + cell * 7.1);
+              float pulse = 0.5 + 0.5 * sin(uTime * 5.0 + e * 20.0);
+              if ((top || y >= 8.0) && e > 0.82) { stationGlow = 0.5 * pulse; return mix(c, vec3(1.0, 0.38, 0.08), 0.3 + 0.5 * pulse); }
+              return c;
+            }
+            if (role == 3.0 || role == 8.0) {
+              // Fer forgé (ou cuivre) martelé, rivets, arêtes claires ; coiffes de bois de la lanterne de papier.
+              vec3 c = base * (0.75 + 0.45 * valueNoise(p * 0.8 + cell * 1.9));
+              if (hash21(p + cell * 5.5) > 0.93) c *= 1.6;
+              if (top) c *= 1.15;
+              if (bottom) c *= 0.6;
+              return c;
+            }
+            if (role == 4.0 || role == 5.0) {
+              // Vitres : la bougie et sa flamme vues au travers, halo chaud, reflet vertical.
+              float rel = y - (role == 4.0 ? 1.0 : 3.0);
+              float cx = abs(x + 0.5 - 8.0);
+              float fl = sin(uTime * 7.0 + cell.x * 1.3 + cell.y) * sin(uTime * 4.3 + 0.7);
+              if (rel <= 1.0 && cx < 1.0) return vec3(0.82, 0.76, 0.62) * (rel == 1.0 ? 1.0 : 0.8);
+              bool flame = cx < 1.0 && (rel <= 4.0 || (rel == 5.0 && fl > -0.1));
+              if (flame) {
+                stationGlow = 1.0;
+                return mix(vec3(1.0, 0.78, 0.35), base * 1.1, clamp((rel - 2.0) / 2.5, 0.0, 1.0));
+              }
+              float haze = 0.2 + 0.1 * (1.0 - cx / 3.0) + 0.04 * fl;
+              stationGlow = 0.1 + 0.04 * fl;
+              vec3 c = base * haze;
+              if (x == 6.0 || x == 9.0 && rel == 5.0) c = c * 1.35 + 0.08;
+              return c;
+            }
+            if (role == 6.0 || role == 7.0) {
+              // Papier huilé tendu sur des côtes de bambou ; plus lumineux au centre, où brûle la mèche.
+              float rel = y - (role == 6.0 ? 4.5 : 7.5);
+              float cx = abs(x + 0.5 - 8.0);
+              float fl = sin(uTime * 6.0 + cell.x + cell.y * 1.7) * 0.06;
+              float k = clamp(1.0 - (cx * cx * 0.03 + rel * rel * 0.05), 0.3, 1.0);
+              vec3 c = base * (0.55 + 0.6 * k + fl);
+              if (mod(y, 2.0) == 0.0 && !top && !bottom) c *= 0.62; // côtes de bambou
+              if (top || bottom) c *= 0.75;
+              stationGlow = 0.45 + 0.45 * k + fl;
+              return c;
+            }
+            // Gland de soie : fils serrés.
+            return base * (mod(x, 2.0) == 0.0 ? 0.95 : 0.7);
+          }
+
+          if (kind == 16.0) {
+            // Conduit : laiton vert-de-grisé, nacre irisée, cœur d'océan vivant.
+            if (role == 0.0) {
+              vec3 c = brass * 0.62 * (0.65 + 0.45 * valueNoise(p * 0.9 + cell * 1.3));
+              float vg = valueNoise(p * 0.45 + cell * 3.7);
+              if (vg > 0.6) c = mix(c, vec3(0.3, 0.62, 0.52), (vg - 0.6) * 2.2);
+              return c;
+            }
+            if (role == 1.0) {
+              // Nacre : reflets irisés qui glissent avec le temps.
+              float h = hash21(p + cell * 2.3);
+              vec3 c = vec3(0.92, 0.88, 0.84) * (0.82 + 0.25 * h);
+              c += 0.12 * vec3(sin(uTime * 0.8 + x * 0.9 + y), sin(uTime * 0.8 + x * 0.9 + y + 2.1), sin(uTime * 0.8 + x * 0.9 + y + 4.2));
+              return c;
+            }
+            // Cœur : globe bleu-vert profond, iris doré qui pulse, pupille fendue qui cligne parfois.
+            vec2 q = vec2(x + 0.5 - 8.0, y + 0.5 - 8.0);
+            if (top || bottom) q = p + 0.5 - 8.0;
+            float r = length(q);
+            float pulse = 0.5 + 0.5 * sin(uTime * 2.4 + cell.x * 0.7 + cell.y * 1.1);
+            float blink = step(0.93, fract(uTime * 0.21 + hash21(cell) ));
+            vec3 c = mix(vec3(0.05, 0.32, 0.42), vec3(0.2, 0.75, 0.85), 0.4 + 0.6 * pulse) * (1.2 - r * 0.15);
+            stationGlow = 0.7 + 0.5 * pulse;
+            if (!top && !bottom && r < 1.6) {
+              c = mix(vec3(0.95, 0.72, 0.25), vec3(1.0, 0.92, 0.55), pulse);
+              if (abs(q.x) < 0.6 && blink < 0.5) { c = vec3(0.02, 0.05, 0.08); stationGlow = 0.0; }
+              if (blink > 0.5) c = vec3(0.12, 0.55, 0.65);
+            }
+            return c;
+          }
+
           // Métier à tisser.
           vec3 oakL = vec3(0.56, 0.39, 0.22);
           vec3 wool0 = vec3(0.72, 0.18, 0.16), wool1 = vec3(0.2, 0.38, 0.62), wool2 = vec3(0.92, 0.86, 0.66);
@@ -2527,7 +2616,18 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             // Flamme de torche, cœur de lanterne : dégradé jaune -> orange qui vacille, émissif.
             float flick = 0.85 + 0.15 * sin(uTime * 11.0 + cell.x * 3.1 + cell.y * 1.7) * sin(uTime * 6.3 + 1.3);
             // Variante 7 (voltite : fil, plots du répéteur, torche) : lueur de la couleur du sommet.
+            vec3 vc = col;
             col = bVar == 7.0 ? col * (0.92 + 0.08 * flick) : mix(vec3(1.0, 0.45, 0.08), vec3(1.0, 0.86, 0.4), grain) * flick;
+            if (bVar >= 7.5 && bVar <= 11.5) {
+              // Flamme de torche : cœur blanc-jaune, orange, pointe rouge ; les pixels crépitent. Variantes
+              // 8 et 9 (orange), 10 et 11 (couleur du sommet : cuivre, âmes, voltite) ; 9 et 11 au mur (+3 px).
+              float off = (bVar == 9.0 || bVar == 11.0) ? 3.0 : 0.0;
+              float k = clamp((p.y - 9.5 - off) / 2.5, 0.0, 1.0);
+              float tw = hash21(p + cell * 3.7 + floor(uTime * 9.0));
+              vec3 hot = vec3(1.0, 0.62, 0.16), mid = vec3(0.95, 0.36, 0.05), tip = vec3(0.75, 0.13, 0.02);
+              vec3 fc = k < 0.34 ? hot : k < 0.67 ? mid : tip;
+              col = (bVar < 9.5 ? fc * (0.85 + 0.3 * tw) * flick : vc * (1.4 - 0.65 * k) * (0.85 + 0.3 * tw) + (k < 0.34 ? 0.12 : 0.0)) * 0.5;
+            }
             detail = 1.0;
           }
           diffuseColor.rgb = col * detail * (bPat == P_LAVA ? 0.5 : bPat == P_PORTAL ? 1.0 : bLight);

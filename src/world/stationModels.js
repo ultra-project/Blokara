@@ -293,6 +293,25 @@ export const STATION_MODELS = {
       [1, 12, 1, 3, 13.5, 3, 'egem'], [13, 12, 1, 15, 13.5, 3, 'egem'], [1, 12, 13, 3, 13.5, 15, 'egem'], [13, 12, 13, 15, 13.5, 15, 'egem'],
     ],
   },
+  // Conduit : cage de laiton aux arêtes vert-de-grisées, coins en nacre de coquillage, et au centre le
+  // cœur qui flotte, un œil d'océan qui luit, pulse et cligne (TerrainMaterial.js).
+  conduit: {
+    kind: 16,
+    roles: { cedge: 0, ccorner: 1, cheart: 2 },
+    boxes: (() => {
+      const out = [];
+      const lo = 2.5, hi = 11.5, k = 2; // coins de 2 px de lo à lo + k, et de hi à hi + k
+      for (const x of [lo, hi]) for (const y of [lo, hi]) for (const z of [lo, hi]) out.push([x, y, z, x + k, y + k, z + k, 'ccorner']);
+      const a = lo + 0.5, b = hi + 0.5;
+      for (const u of [a, b]) for (const v of [a, b]) {
+        out.push([lo + k, u, v, hi, u + 1, v + 1, 'cedge']);
+        out.push([u, lo + k, v, u + 1, hi, v + 1, 'cedge']);
+        out.push([u, v, lo + k, u + 1, v + 1, hi, 'cedge']);
+      }
+      out.push([6, 6, 6, 10, 10, 10, 'cheart'], [6.5, 5.5, 6.5, 9.5, 6, 9.5, 'cheart'], [6.5, 10, 6.5, 9.5, 10.5, 9.5, 'cheart']);
+      return out;
+    })(),
+  },
 };
 
 /** Sorte de poste (STATION_MODELS) d'un bloc, d'après son modèle. */

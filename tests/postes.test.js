@@ -343,3 +343,35 @@ test("table d'enchantement : modèle 3D (velours à 12/16), plus un bloc plein",
   const kind = STATION_MODELS.enchanting.kind;
   for (let r = 0; r < 5; r++) assert.ok(Array.isArray(stationPixel(kind, r, 2, 5, 6)));
 });
+
+// --- Lot 6 : torches, lanternes, conduit --------------------------------------------------------------
+
+test('lanternes : ferronnerie, vitres éclairées et chaîne quand elle pend, toutes dans le bloc', async () => {
+  const { lanternBoxes, LIGHT_ROLE } = await import('../src/world/mesher.js');
+  for (const key of ['lanterne', 'lanterne_ames', 'lanterne_cuivre', 'lanterne_papier']) {
+    for (const hanging of [false, true]) {
+      const n = withState(BLOCK[key.toUpperCase()], { hanging });
+      const boxes = modelBoxes(BLOCK_DEFS[n]);
+      assert.deepEqual(boxes.map((b) => b[6]), lanternBoxes(key, hanging).map((b) => b[6]));
+      for (const b of boxes) {
+        for (let i = 0; i < 6; i++) assert.ok(b[i] >= 0 && b[i] <= 1, `${key} ${b[6]}`);
+        assert.ok(LIGHT_ROLE[b[6]] !== undefined, b[6]);
+      }
+      const top = Math.max(...boxes.map((b) => b[4]));
+      if (hanging) assert.equal(top, 1, `${key} : accrochée au plafond`);
+      const m = mesh(n);
+      assert.ok(m.idx.length > 0);
+    }
+  }
+});
+
+test('conduit : cage de laiton, coins de nacre et cœur, dessinés par le shader des postes', () => {
+  const def = BLOCK_DEFS[BLOCK.CONDUIT];
+  const boxes = modelBoxes(def);
+  assert.equal(boxes.filter((b) => b[6] === 'ccorner').length, 8);
+  assert.equal(boxes.filter((b) => b[6] === 'cedge').length, 12);
+  assert.ok(boxes.some((b) => b[6] === 'cheart'));
+  const m = mesh(BLOCK.CONDUIT);
+  const kind = STATION_MODELS.conduit.kind;
+  for (let i = 0; i < m.info.length; i += 3) assert.equal(Math.floor((Math.floor(m.info[i] / 64) - STATION_VARIANT) / 16), kind);
+});
