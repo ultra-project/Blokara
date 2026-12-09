@@ -5,7 +5,7 @@
 import { registerRandomTick, registerBreak, registerUse } from '../world/behaviors.js';
 import { BLOCK, BLOCK_DEFS, stateOf, withState } from '../world/blocks.js';
 import { canSurvive, settleAround } from './blocks-behaviors.js';
-import { tryLight } from './portal.js';
+import { lightByPlayer, PORTAL_TYPES } from './portal.js';
 import { events } from '../events.js';
 
 const WART = 'culture_verrue_ardente';
@@ -71,7 +71,7 @@ registerUse('obsidienne', (ctx) => {
   const item = player?.heldItem;
   if (item?.kind !== 'igniter' || !player.target) return false;
   const p = player.target.pos.clone().add(player.target.normal);
-  if (tryLight(world, p.x, p.y, p.z)) {
+  if (lightByPlayer(world, p.x, p.y, p.z, PORTAL_TYPES.fournaise, player)) {
     player.useDurability?.(player.selected, 1);
     return true;
   }

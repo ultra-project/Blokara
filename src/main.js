@@ -32,6 +32,7 @@ import { SurvivalHud } from './ui/SurvivalHud.js';
 import { events } from './events.js';
 import { initAudioAndParticles } from './audio/index.js';
 import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.js';
+import { PortalOpening } from './render/portalOpening.js';
 import { t, blockName } from './i18n.js';
 
 import { BIOME_NAMES_FR as SURFACE_BIOME_NAMES } from './world/TerrainGenerator.js';
@@ -271,6 +272,8 @@ const entities = new EntityManager({ scene, world, player, cycle });
 // Sons, musique et particules (branchement provisoire) : abonnés au bus d'événements.
 const fx = initAudioAndParticles({ events, scene, camera, player, cycle, world });
 // Animations de blocs : chute du sable et du gravier, casse et pose (render/blockAnimations.js).
+// Ouverture des portails en cinématique (flammes et souffle de la Fournaise, marteau de juge d'Élise).
+const portalOpening = new PortalOpening({ scene, camera, view, player, world, particles: fx.particles, audio: fx.audio.engine }).install();
 const blockAnims = new BlockAnimations({ scene, world, cycle, particles: fx.particles, eye: () => player.eye ?? camera.position });
 bindBlockAnimations(events, blockAnims);
 if (dimMeta.entities) entities.restore(dimMeta.entities);
@@ -676,6 +679,7 @@ function frame() {
     player.update(dt);
   }
   view.update(dt, elapsed);
+  portalOpening.update(dt);
   blockEntities.tick(dt);
   // Pendant un chargement (écran titre ou arrivée dans une dimension), les workers sont relancés
   // dès qu'ils rendent un résultat, sans attendre l'image suivante.
@@ -842,4 +846,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { view, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

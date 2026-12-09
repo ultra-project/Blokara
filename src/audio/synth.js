@@ -379,3 +379,114 @@ export function fuseSound(ctx, out, t, p = {}) {
   noise(ctx, t, dur + 0.02).connect(f).connect(g).connect(out);
   return dur + 0.03;
 }
+
+// --- Ouverture des portails (render/portalOpening.js) ---------------------------------------------
+
+/** Écho simple (délai réinjecté) : donne de l'ampleur aux grands chocs. Rend l'entrée du délai. */
+function echo(ctx, out, t, time, feedback, dur) {
+  const d = ctx.createDelay(1);
+  d.delayTime.value = time;
+  const fb = ctx.createGain();
+  fb.gain.setValueAtTime(feedback, t);
+  fb.gain.linearRampToValueAtTime(0, t + dur);
+  const lp = filter(ctx, 'lowpass', 2400, 0.5);
+  d.connect(lp).connect(fb).connect(d);
+  lp.connect(out);
+  return d;
+}
+
+/** Flammes qui courent sur le cadre : grondement qui enfle, crépitements. `duration` en secondes. */
+export function portalFlameSound(ctx, out, t, p = {}) {
+  const dur = p.duration ?? 1.2;
+  const bp = filter(ctx, 'bandpass', 300, 0.6);
+  bp.frequency.setValueAtTime(260, t);
+  bp.frequency.exponentialRampToValueAtTime(1100, t + dur);
+  const g = ctx.createGain();
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(0.7, t + dur * 0.85);
+  g.gain.linearRampToValueAtTime(0, t + dur + 0.15);
+  noise(ctx, t, dur + 0.2, 'brown', 1.4).connect(bp).connect(g).connect(out);
+  // Crépitements : petits claquements aigus de plus en plus nombreux.
+  for (let i = 0; i < 26; i++) {
+    const at = t + dur * Math.sqrt(Math.random());
+    noise(ctx, at, 0.03).connect(filter(ctx, 'highpass', rand(2500, 5000), 0.8)).connect(envAD(ctx, at, 0.001, 0.025, rand(0.1, 0.3))).connect(out);
+  }
+  return dur + 0.2;
+}
+
+/** Souffle : aspiration (bruit qui monte) puis déflagration de feu (choc grave et ronflement). */
+export function portalBlastSound(ctx, out, t, p = {}) {
+  const inhale = p.inhale ?? 0.4;
+  const hp = filter(ctx, 'bandpass', 400, 0.9);
+  hp.frequency.setValueAtTime(300, t);
+  hp.frequency.exponentialRampToValueAtTime(3200, t + inhale);
+  const gi = ctx.createGain();
+  gi.gain.setValueAtTime(0.0001, t);
+  gi.gain.exponentialRampToValueAtTime(0.5, t + inhale);
+  gi.gain.linearRampToValueAtTime(0, t + inhale + 0.02);
+  noise(ctx, t, inhale + 0.03).connect(hp).connect(gi).connect(out);
+  const b = t + inhale;
+  const tail = echo(ctx, out, b, 0.13, 0.35, 1.2);
+  // Choc.
+  noise(ctx, b, 0.1).connect(filter(ctx, 'bandpass', 900, 0.6)).connect(envAD(ctx, b, 0.001, 0.09, 0.9)).connect(out);
+  sweepOsc(ctx, b, 'sine', 95, 28, 0.9).connect(envAD(ctx, b, 0.003, 0.9, 1.1)).connect(out);
+  // Ronflement du feu qui s'échappe.
+  const lp = filter(ctx, 'lowpass', 1800, 0.7);
+  lp.frequency.setValueAtTime(2600, b);
+  lp.frequency.exponentialRampToValueAtTime(120, b + 1.4);
+  const roar = envAD(ctx, b, 0.01, 1.4, 1.3);
+  noise(ctx, b, 1.5, 'brown', 0.9).connect(lp).connect(roar);
+  roar.connect(out); roar.connect(tail);
+  return inhale + 1.6;
+}
+
+/** Ouverture du portail : nappe tourbillonnante qui monte (`tone` : 'fournaise' grave, 'elise' cristalline). */
+export function portalOpenSound(ctx, out, t, p = {}) {
+  const dur = p.duration ?? 1.4;
+  const bright = p.tone === 'elise';
+  const base = bright ? 392 : 110;
+  const notes = bright ? [1, 1.25, 1.5, 2, 2.5] : [1, 1.5, 2, 3];
+  for (const [i, k] of notes.entries()) {
+    const o = sweepOsc(ctx, t, bright ? 'sine' : 'sawtooth', base * k * 0.5, base * k, dur);
+    const lfo = ctx.createOscillator();
+    lfo.frequency.value = 5 + i * 1.3;
+    const depth = ctx.createGain();
+    depth.gain.value = base * k * 0.012;
+    lfo.connect(depth).connect(o.frequency);
+    lfo.start(t); lfo.stop(t + dur + 0.05);
+    const lp = filter(ctx, 'lowpass', bright ? 6000 : 900, 0.8);
+    o.connect(lp).connect(envASR(ctx, t + i * 0.06, dur * 0.4, dur * 0.3, dur * 0.3, (bright ? 0.12 : 0.1) / Math.sqrt(i + 1))).connect(out);
+  }
+  // Souffle tourbillonnant.
+  const bp = filter(ctx, 'bandpass', 600, 2);
+  bp.frequency.setValueAtTime(400, t);
+  bp.frequency.exponentialRampToValueAtTime(bright ? 3000 : 1400, t + dur);
+  noise(ctx, t, dur).connect(bp).connect(envASR(ctx, t, dur * 0.5, dur * 0.2, dur * 0.3, 0.25)).connect(out);
+  return dur + 0.1;
+}
+
+/** Coup de marteau de juge géant : claquement du bois, choc énorme, cloche du tribunal et écho. */
+export function gavelSlamSound(ctx, out, t) {
+  const tail = echo(ctx, out, t, 0.21, 0.45, 2.2);
+  // Bois dur.
+  for (const f of [1100, 1700]) {
+    const n = noise(ctx, t, 0.12).connect(filter(ctx, 'bandpass', f, 2.5)).connect(envAD(ctx, t, 0.001, 0.11, 1.0));
+    n.connect(out); n.connect(tail);
+  }
+  sweepOsc(ctx, t, 'triangle', 420, 160, 0.12).connect(envAD(ctx, t, 0.001, 0.12, 0.8)).connect(out);
+  // Choc et infra-basse.
+  const lp = filter(ctx, 'lowpass', 1400, 0.8);
+  lp.frequency.setValueAtTime(1400, t);
+  lp.frequency.exponentialRampToValueAtTime(60, t + 1.6);
+  const body = envAD(ctx, t, 0.004, 1.6, 1.6);
+  noise(ctx, t, 1.7, 'brown', 0.8).connect(lp).connect(body);
+  body.connect(out); body.connect(tail);
+  sweepOsc(ctx, t, 'sine', 70, 22, 1.4).connect(envAD(ctx, t, 0.003, 1.4, 1.3)).connect(out);
+  // Cloche : partiels inharmoniques qui résonnent longtemps.
+  for (const [k, a] of [[1, 0.22], [2.76, 0.12], [5.4, 0.07], [8.93, 0.04]]) {
+    const o = sweepOsc(ctx, t, 'sine', 196 * k, 196 * k, 2.6);
+    const g = envAD(ctx, t + 0.01, 0.005, 2.5, a);
+    o.connect(g); g.connect(out); g.connect(tail);
+  }
+  return 3.2;
+}

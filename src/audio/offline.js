@@ -4,7 +4,8 @@
 import { buildOutputChain } from './AudioEngine.js';
 import { VolumeSettings } from './settings.js';
 import { blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
-  clickSound, thwackSound, explosionSound, fuseSound } from './synth.js';
+  clickSound, thwackSound, explosionSound, fuseSound,
+  portalFlameSound, portalBlastSound, portalOpenSound, gavelSlamSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 import { dripSound, rumbleSound, caveWhisper, birdSong, cricketSound, lavaSound, bubblesSound } from './ambience.js';
 import { composePiece, scheduleEvent, createMusicBus } from './music.js';
@@ -47,6 +48,8 @@ export const RECIPES = {
   impact: thwackSound, explosion: explosionSound, meche: fuseSound, creature: mobVoice,
   goutte: dripSound, grondement: rumbleSound, souffle: caveWhisper, oiseau: birdSong,
   grillon: cricketSound, lave: lavaSound, bulles: bubblesSound,
+  portail_flammes: portalFlameSound, portail_souffle: portalBlastSound, portail_ouverture: portalOpenSound,
+  marteau_juge: gavelSlamSound,
 };
 
 /**

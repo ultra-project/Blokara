@@ -169,7 +169,7 @@ export class Player {
 
   bindEvents() {
     document.addEventListener('keydown', (e) => {
-      if (!this.locked) return;
+      if (!this.locked || this.cinematic) return;
       if (e.code === 'Space' || e.code.startsWith('Arrow') || e.ctrlKey || /^F([1-9]|1[01])$/.test(e.code)) e.preventDefault();
       if (!e.repeat) this.onKeyPress(e.code, e);
       this.keys.add(e.code);
@@ -179,7 +179,7 @@ export class Player {
     window.addEventListener('blur', () => { this.keys.clear(); this.mouse.left = this.mouse.right = false; });
 
     document.addEventListener('mousemove', (e) => {
-      if (!this.locked) return;
+      if (!this.locked || this.cinematic) return;
       const k = 0.0022 * (this.sensitivity ?? 1);
       this.yaw -= e.movementX * k;
       this.pitch -= e.movementY * k * (this.invertY ? -1 : 1);
@@ -193,7 +193,7 @@ export class Player {
     });
 
     this.dom.addEventListener('mousedown', (e) => {
-      if (!this.locked || this.dead) return;
+      if (!this.locked || this.dead || this.cinematic) return;
       const now = performance.now();
       if (e.button === 0) {
         // Clic gauche parasite pendant (ou juste après) un clic droit — pavé tactile, souris
@@ -219,7 +219,7 @@ export class Player {
     this.dom.addEventListener('contextmenu', (e) => e.preventDefault());
 
     document.addEventListener('wheel', (e) => {
-      if (!this.locked || e.deltaY === 0) return;
+      if (!this.locked || this.cinematic || e.deltaY === 0) return;
       this.selectSlot(this.selected + Math.sign(e.deltaY));
     }, { passive: true });
   }
@@ -281,6 +281,8 @@ export class Player {
     this.stepDt = dt;
     if (this.dead) { this.updateCamera(); return; }
     if (this.sleeping) { this.velocity.set(0, 0, 0); this.updateCamera(); this.updateVitals(dt); return; }
+    // Cinématique (ouverture d'un portail d'Élise) : le joueur ne bouge plus, la caméra est ailleurs.
+    if (this.cinematic) { this.velocity.set(0, 0, 0); this.updateCamera(); this.updateVitals(dt); return; }
 
     if (this.frozen) {
       if (!this.world.isChunkReadyAt(this.position.x, this.position.z)) { this.updateCamera(); return; }
