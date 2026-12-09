@@ -132,6 +132,43 @@ export const STATION_MODELS = {
       [6, 3, 7.75, 10, 15, 8.25, 'sblade'], [4, 4, 7.7, 12, 14, 8.3, 'sblade'], [3, 5, 7.65, 13, 13, 8.35, 'sblade'], [2, 7, 7.6, 14, 11, 8.4, 'sblade'],
     ],
   },
+  // Alambic : foyer de pierre (gueule de braises en façade), cucurbite de cuivre martelé, chapiteau en
+  // dôme, col de cygne qui redescend dans un ballon de verre ; trois fioles bouchées sur le rebord.
+  alembic: {
+    kind: 7,
+    roles: { hhearth: 0, hpot: 2, hband: 3, hdome: 4, hneck: 5, hflask: 6, hvial: 8, hcork: 10 },
+    front: { hhearth: 1 }, top: { hpot: 11, hflask: 7, hvial: 9 },
+    skip: { hpot: 2, hdome: 2, hband: 2, hflask: 2, hvial: 2, hcork: 2 },
+    boxes: [
+      [1, 0, 1, 15, 4, 15, 'hhearth'],
+      [3.5, 4, 5, 11.5, 9.75, 11, 'hpot'], [4.5, 4, 4, 10.5, 10, 12, 'hpot'],
+      [3.25, 6, 4.75, 11.75, 7, 11.25, 'hband'],
+      [5, 10, 5.5, 10, 12, 10.5, 'hdome'], [6, 12, 6.5, 9, 13, 9.5, 'hdome'],
+      [7, 13, 7.5, 8, 14.5, 8.5, 'hneck'], [8, 13.5, 7.5, 13.5, 14.5, 8.5, 'hneck'], [12.5, 8, 7.5, 13.5, 13.5, 8.5, 'hneck'],
+      [11.75, 4, 6.5, 14.25, 7.5, 9.5, 'hflask'], [12.25, 7.5, 7, 13.75, 8, 9, 'hflask'],
+      [2.5, 4, 1.5, 4.5, 7, 3.5, 'hvial'], [6, 4, 1.5, 8, 7, 3.5, 'hvial'], [11, 4, 1.5, 13, 7, 3.5, 'hvial'],
+      [3, 7, 2, 4, 7.75, 3, 'hcork'], [6.5, 7, 2, 7.5, 7.75, 3, 'hcork'], [11.5, 7, 2, 12.5, 7.75, 3, 'hcork'],
+    ],
+  },
+  // Composteur : bac de lattes d'épicéa clouées sur quatre poteaux, fond de planches ; le compost monte
+  // avec le niveau (0 à 7), et une fois mûr (8) il se couvre de poudre d'os.
+  composter: {
+    kind: 8,
+    roles: { cpost: 0, cslat: 1, cfloor: 2, cfill: 3, cready: 5 },
+    boxesFor: (st) => {
+      const out = [[0.5, 0, 0.5, 2.5, 16, 2.5, 'cpost'], [13.5, 0, 0.5, 15.5, 16, 2.5, 'cpost'], [0.5, 0, 13.5, 2.5, 16, 15.5, 'cpost'], [13.5, 0, 13.5, 15.5, 16, 15.5, 'cpost'],
+        [1, 0, 1, 15, 1, 15, 'cfloor']];
+      for (const [y0, y1] of [[1.5, 5], [6.5, 10], [11.5, 15]]) {
+        out.push([2.5, y0, 0.75, 13.5, y1, 1.75, 'cslat'], [2.5, y0, 14.25, 13.5, y1, 15.25, 'cslat'],
+          [0.75, y0, 2.5, 1.75, y1, 13.5, 'cslat'], [14.25, y0, 2.5, 15.25, y1, 13.5, 'cslat']);
+      }
+      const level = st?.level ?? 0;
+      if (level > 0) out.push([1.75, 1, 1.75, 14.25, 1 + Math.min(8, level) * 1.75, 14.25, level >= 8 ? 'cready' : 'cfill']);
+      return out;
+    },
+    side: { cfill: 4, cready: 4 },
+    skip: { cfill: 2, cready: 2 },
+  },
 };
 
 /** Sorte de poste (STATION_MODELS) d'un bloc, d'après son modèle. */
@@ -150,9 +187,13 @@ export function stationEndsX(model, name, b, facing) {
   return b[3] - b[0] > b[5] - b[2];
 }
 
+/** Boîtes d'un poste pour l'état st (repère `facing = n`). */
+export const stationBoxes = (model, st) => (model.boxesFor ? model.boxesFor(st) : model.boxes);
+
 /** Rôle d'une boîte pour la face f (FACES de mesher.js : 0 dessus, 1 dessous, 2..5 côtés). */
 export function stationRole(model, name, f, front, endAxisX) {
   if (f === 0 && model.top?.[name] !== undefined) return model.top[name];
+  if (f > 1 && model.side?.[name] !== undefined) return model.side[name];
   if (f === front && model.front?.[name] !== undefined) return model.front[name];
   if (model.ends?.[name] !== undefined && (endAxisX ? f === 2 || f === 3 : f === 4 || f === 5)) return model.ends[name];
   return model.roles[name];

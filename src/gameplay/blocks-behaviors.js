@@ -437,7 +437,7 @@ registerPlacement('slab', (ctx) => {
 
 // Postes de travail (table de forge, de cartographie, d'archerie, métier à tisser) : façade vers le joueur ;
 // on bute sur l'enveloppe du modèle.
-for (const model of ['smithing', 'cartography', 'fletching', 'loom']) {
+for (const model of ['smithing', 'cartography', 'fletching', 'loom', 'alembic']) {
   registerPlacement(model, (ctx) => {
     remember(ctx);
     return one(ctx, withState(ctx.num, { facing: OPPOSITE[lookFacing(ctx.yaw)] }));
@@ -450,6 +450,8 @@ for (const model of ['smithing', 'cartography', 'fletching', 'loom']) {
   };
   registerShape(model, { collision: hull, selection: hull });
 }
+// Composteur : un bac plein (on marche sur ses bords, on vise tout le bloc).
+registerShape('composter', { collision: () => [[0, 0, 0, 1, 1, 1]], selection: () => [[0, 0, 0, 1, 1, 1]] });
 // Cartographie, archerie, métier à tisser : clic droit = le poste s'anime (render/stationAnimations.js).
 for (const key of ['table_cartographie', 'table_archerie', 'metier_a_tisser']) {
   registerUse(key, ({ world, x, y, z, num }) => {
