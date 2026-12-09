@@ -404,23 +404,23 @@ export class ParticleSystem {
     for (let i = 0; i < 3; i++) this.smoke(x + 0.5 + rnd(-0.2, 0.2), y + 1.1, z + 0.5 + rnd(-0.2, 0.2), 0.35, 0.14, 0.9);
   }
 
-  /** Explosion : boule de fumée, éclair clair et gerbe d'étincelles. */
+  /**
+   * Explosion : poussière et gravats carrés qui retombent (le gros de l'effet, boule de feu en
+   * cubes, ondes de choc et champignon, est dans render/explosionFX.js).
+   */
   explosion(x, y, z, power = 4) {
-    const r = Math.min(4, 0.6 + power * 0.35);
-    const n = Math.min(90, Math.round(18 + power * 9));
+    const n = Math.min(70, Math.round(12 + power * 7));
     for (let i = 0; i < n; i++) {
-      // Direction uniforme sur la sphère.
       const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u);
-      const dx = h * Math.cos(a), dy = u, dz = h * Math.sin(a);
-      const d = r * Math.cbrt(Math.random()) * 0.6;
-      const shade = i % 5 === 0 ? rnd(0.75, 1) : rnd(0.12, 0.42); // quelques volutes claires dans la fumée sombre
-      this.pool.spawn(x + dx * d, y + dy * d, z + dz * d, dx * rnd(0.6, 2.4), dy * rnd(0.6, 2.4) + 0.5, dz * rnd(0.6, 2.4),
-        rnd(1.0, 2.2), rnd(0.5, 1.0) * (0.6 + r * 0.25), shade, shade, shade * 0.98, 0.6, SHAPE.SOFT, -0.5, 1.4, FLAG.FADE, 1.2);
+      const s = rnd(3, 9), shade = rnd(0.18, 0.4);
+      this.pool.spawn(x, y, z, h * Math.cos(a) * s, Math.abs(u) * s + 2, h * Math.sin(a) * s,
+        rnd(0.8, 1.6), rnd(0.07, 0.16), shade, shade * 0.95, shade * 0.9, 1, SHAPE.SQUARE, GRAVITY, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
     }
     for (let i = 0; i < n * 0.5; i++) {
       const u = Math.random() * 2 - 1, a = Math.random() * Math.PI * 2, h = Math.sqrt(1 - u * u);
-      const s = rnd(4, 11);
-      this.spark(x, y, z, h * Math.cos(a) * s, u * s + 2, h * Math.sin(a) * s, rnd(0.4, 0.9), rnd(0.1, 0.2), 12);
+      const s = rnd(5, 12);
+      this.pool.spawn(x, y, z, h * Math.cos(a) * s, u * s + 2, h * Math.sin(a) * s, rnd(0.4, 0.9), rnd(0.06, 0.12),
+        1.0, rnd(0.45, 0.75), 0.15, 1, SHAPE.SQUARE, 12, 0.5, FLAG.FADE | FLAG.SHRINK);
     }
   }
 
@@ -511,6 +511,7 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
   let burstFrame = -1;
   const off = [
     events.on('block:break', (e) => {
+      if (e.by === 'ignite') return; // dynamite qui devient entité : elle ne se brise pas
       if (e.by === 'player' || e.by === undefined) { particles.blockBreak(e.x, e.y, e.z, e.num); return; }
       // Explosion, physique… : beaucoup de blocs d'un coup, donc peu d'éclats chacun et un plafond par image.
       if (burstFrame !== particles.frame) { burstFrame = particles.frame; burst = 0; }

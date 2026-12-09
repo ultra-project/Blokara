@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test tests/*.test.js"
+    "test": "node --test tests/*.test.js",
+    "graph": "graphify update .",
+    "obsidian": "bash scripts/graphify-obsidian.sh"
   },
   "dependencies": {
     "three": "^0.170.0"

@@ -31,6 +31,7 @@ export function bindSoundEvents(events, engine, materials) {
   const off = [
     // Blocs.
     events.on('block:break', (e) => {
+      if (e.by === 'ignite') return; // dynamite allumée : la mèche a son propre son
       const byPlayer = e.by === 'player' || e.by === undefined;
       block('block:break', 'break', e, byPlayer ? P.high : P.low, byPlayer ? 1 : 0.7);
     }),
