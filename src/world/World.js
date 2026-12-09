@@ -47,6 +47,7 @@ export class World {
     this.wanted = [];
     this.urgent = new Set(); // chunks à remailler en priorité (bloc posé/cassé)
     this.simDirty = new Set(); // chunks changés par la simulation : remaillage groupé
+    this.batchEdits = false;     // grosse explosion en cours : remaillage groupé (setBlock)
     /** Cases masquées au maillage (bloc qui tombe, bloc qui apparaît) : animées à part, voir render/blockAnimations.js. */
     this.hidden = new Map();
     this.simulation = new Simulation(this, { seed, simDistance: Math.min(renderDistance ?? 8, 8) });
@@ -112,8 +113,9 @@ export class World {
     if (old === id) return true;
     chunk.setLocal(lx, wy, lz, id);
     this.unsaved.set(chunk.cx + ',' + chunk.cz, chunk);
-    // Bloc changé par le joueur : remaillage immédiat. Par la simulation : groupé (voir update).
-    const remesh = this.simulation.ticking ? this.simDirty : this.urgent;
+    // Bloc changé par le joueur : remaillage immédiat. Par la simulation ou une grosse explosion
+    // (`batchEdits`, entity/Blast.js) : groupé, au plus un remaillage par SIM_REMESH_MS (voir update).
+    const remesh = this.simulation.ticking || this.batchEdits ? this.simDirty : this.urgent;
     remesh.add(chunk);
     // Lumière : retrait puis re-propagation autour du bloc, tout de suite (travail borné par la
     // portée de 15 blocs), pour que l'API et le prochain maillage soient à jour. Inutile si le

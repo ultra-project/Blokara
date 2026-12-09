@@ -8,7 +8,7 @@ import { modelBoxes, buildChunkMesh, PAD, paddedIndex } from '../src/world/meshe
 import { CHUNK_HEIGHT } from '../src/world/constants.js';
 import { collisionBoxes, placementFor, useBlock } from '../src/world/behaviors.js';
 import { STATION_MODELS, STATION_VARIANT } from '../src/world/stationModels.js';
-import { StationAnimations, stationFrame, splitStation, heatColor, FORGE } from '../src/render/stationAnimations.js';
+import { StationAnimations, stationFrame, splitStation, heatColor, FORGE, bellAngle } from '../src/render/stationAnimations.js';
 import { stationPixel } from '../src/items/icons.js';
 import { events } from '../src/events.js';
 
@@ -232,4 +232,56 @@ test('composteur : l\'objet jeté tombe dans le bac, le compost mûr scintille',
   assert.equal(a.count, 0);
   const b = new StationAnimations({ world: { getBlock: () => num('alambic') } });
   assert.equal(b.toss({ id: 'pomme', x: 0, y: 0, z: 0, compost: 'added' }), null);
+});
+
+// --- Lot 4 : pupitre, chaudron, cloche, feu de camp ------------------------------------------------------
+
+test('pupitre, chaudron, cloche, feu de camp : pièces texturées dans leur sorte, flammes et liquides gardent leur style', () => {
+  const cases = [[withState(BLOCK.PUPITRE, { facing: 'e', livre: true }), 'lectern'], [withState(BLOCK.CHAUDRON, { level: 2 }), 'cauldron'],
+    [withState(BLOCK.CLOCHE, { facing: 'w' }), 'bell'], [BLOCK.FEU_DE_CAMP, 'campfire']];
+  for (const [n, model] of cases) {
+    const def = BLOCK_DEFS[n];
+    assert.equal(def.model, model);
+    const kind = STATION_MODELS[model].kind;
+    const m = mesh(n);
+    let inKind = 0, other = 0;
+    for (let i = 0; i < m.info.length; i += 3) {
+      const v = Math.floor(m.info[i] / 64);
+      if (v >= STATION_VARIANT + 16 * kind && v < STATION_VARIANT + 16 * (kind + 1)) inKind++; else other++;
+    }
+    assert.ok(inKind > 0, model);
+    if (model === 'cauldron' || model === 'campfire') assert.ok(other > 0, `${model} : eau ou flammes`);
+    else assert.equal(other, 0, model);
+  }
+  assert.ok(modelBoxes(BLOCK_DEFS[withState(BLOCK.PUPITRE, { livre: true })]).some((b) => b[6] === 'pbook'));
+  assert.ok(!modelBoxes(BLOCK_DEFS[withState(BLOCK.PUPITRE, { livre: false })]).some((b) => b[6] === 'pbook'));
+  assert.ok(modelBoxes(BLOCK_DEFS[withState(BLOCK.CHAUDRON, { lave: true })]).some((b) => b[6] === 'lava'));
+});
+
+test('cloche : chaque coup relance le balancement, la case réapparaît à la fin', () => {
+  const n = withState(BLOCK.CLOCHE, { facing: 'n' });
+  const world = stationWorld(n);
+  const a = new StationAnimations({ world });
+  const r = a.play({ x: 0, y: 0, z: 0, num: n });
+  for (let t = 0; t < 1; t += 1 / 30) a.update(1 / 30);
+  assert.equal(a.play({ x: 0, y: 0, z: 0, num: n }), r);
+  assert.equal(r.rings.length, 2);
+  assert.ok(Math.abs(bellAngle([0], 0.2)) > 0.3 && Math.abs(bellAngle([0], 3)) < 0.01);
+  for (let t = 0; t < 3; t += 1 / 30) a.update(1 / 30);
+  assert.equal(a.count, 0);
+  assert.equal(world.hidden.size, 0);
+});
+
+test('chaudron, feu de camp, pupitre : les gestes déclenchent leurs effets', () => {
+  const seen = [];
+  const offs = ['cauldron:use', 'campfire:lit', 'campfire:out', 'lectern:book'].map((k) => events.on(k, () => seen.push(k)));
+  const w = new Map();
+  const world = { getBlock: (x, y, z) => w.get(`${x},${y},${z}`) ?? 0, setBlock: (x, y, z, n) => w.set(`${x},${y},${z}`, n) };
+  const player = (id) => ({ selectedStack: id ? { id, count: 1 } : null, heldItem: null, creative: true, selected: 0, inventory: { set() {}, removeFrom() {}, add: () => 0 } });
+  w.set('0,0,0', withState(BLOCK.CHAUDRON, { level: 0 }));
+  useBlock({ x: 0, y: 0, z: 0, num: world.getBlock(0, 0, 0), world, player: player('seau_eau') });
+  w.set('1,0,0', withState(BLOCK.PUPITRE, { livre: false }));
+  useBlock({ x: 1, y: 0, z: 0, num: world.getBlock(1, 0, 0), world, player: player('livre') });
+  offs.forEach((f) => f());
+  assert.ok(seen.includes('cauldron:use') && seen.includes('lectern:book'));
 });

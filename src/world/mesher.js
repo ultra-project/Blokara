@@ -491,27 +491,6 @@ function computeBoxes(def, conn) {
         B(2.5, 15, 3, 3.5, 15.25, 9, 'wsquare'), B(3.5, 15, 8, 8, 15.25, 9, 'wsquare'),
         B(15.25, 5, 4, 15.75, 10, 11, 'wsaw'), B(15.1, 6.5, 11, 15.9, 10, 13, 'whandle'),
       ], st.facing);
-    case 'lectern': {
-      const out = [B(0, 0, 0, 16, 2, 16), B(4, 2, 4, 12, 13, 12), B(1, 13, 1, 15, 15, 15), B(1, 15, 12, 15, 16, 15)];
-      if (st.livre) out.push(B(3, 15, 3, 13, 16, 12, 'book'));
-      return rotateAll(out, st.facing);
-    }
-    case 'cauldron': {
-      const out = [B(0, 3, 0, 16, 16, 2), B(0, 3, 14, 16, 16, 16), B(0, 3, 2, 2, 16, 14), B(14, 3, 2, 16, 16, 14), B(2, 3, 2, 14, 4, 14),
-        B(0, 0, 0, 4, 3, 4), B(12, 0, 0, 16, 3, 4), B(0, 0, 12, 4, 3, 16), B(12, 0, 12, 16, 3, 16)];
-      if (st.lave) out.push(B(2, 4, 2, 14, 15, 14, 'lava'));
-      else if (st.level > 0) out.push(B(2, 4, 2, 14, 4 + 3.5 * st.level, 14, 'water'));
-      return out;
-    }
-    case 'bell':
-      return rotateAll([B(0, 0, 6, 2, 16, 10, 'stone'), B(14, 0, 6, 16, 16, 10, 'stone'), B(2, 13, 7, 14, 15, 9, 'metal'),
-        B(5, 6, 5, 11, 13, 11), B(4, 4, 4, 12, 6, 12)], st.facing);
-    case 'campfire': {
-      const out = [B(1, 0, 0, 5, 4, 16, 'log'), B(11, 0, 0, 15, 4, 16, 'log'), B(0, 3, 1, 16, 7, 5, 'log'), B(0, 3, 11, 16, 7, 15, 'log'),
-        B(5, 0, 5, 11, 1, 11, 'ember')];
-      if (st.lit !== false) out.push(B(4, 1, 7.5, 12, 13, 8.5, 'flame'), B(7.5, 1, 4, 8.5, 13, 12, 'flame'));
-      return out;
-    }
     case 'candle': {
       const spots = [[[7, 7, 7]], [[5, 7, 7], [9, 8, 5]], [[5, 8, 5], [8, 5, 7], [9, 9, 4]], [[4, 5, 6], [9, 4, 7], [5, 9, 5], [10, 9, 4]]][(st.count ?? 1) - 1];
       const out = [];
@@ -894,24 +873,12 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': pushStation(t, def, x, y, z, tint); return;
-    case 'lectern': case 'cauldron': case 'bell':
-    case 'campfire': case 'candle': case 'rod': case 'conduit':
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': pushStation(t, def, x, y, z, tint); return;
+    case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
     case 'scaffold': case 'straw_bed': case 'pickle': case 'big_leaf': case 'azalea': case 'howler': case 'mannequin':
       if (def.model === 'pot' && st.plante && st.plante !== 'vide') pushPotPlant(t, st.plante, x, y, z, tint, sky, blk);
-      for (const b of modelBoxes(def)) {
-        const style = b[6];
-        const color = boxStyleColor(def, style);
-        if (!color) { pushBox(t, def, x, y, z, b, tint, undefined); continue; }
-        const lit = st.lit !== false;
-        // Flammes orangées par défaut ; feu des âmes : lueur de la couleur du bloc (variante 7).
-        const glow = style === 'flame' || style === 'lava' || style === 'glowrod' || style === 'tip' || (style === 'ember' && lit);
-        const variant = style === 'flame' && def.key !== 'feu_de_camp_ames' ? 0 : GLOW_VARIANT;
-        const pattern = style === 'log' ? PATTERN.log ?? 0 : style === 'stone' ? PATTERN.stone : style === 'handle' ? PATTERN.planks
-          : style === 'metal' ? PATTERN.metal ?? 0 : style === 'body' ? def.patternId : style === 'leaf' ? PATTERN.leaves ?? 0 : 0;
-        pushBox(t, def, x, y, z, b, tint, { color, pattern, variant: glow ? variant : 0, type: glow ? FACE_FLAME : undefined });
-      }
+      for (const b of modelBoxes(def)) pushStyledBox(t, def, x, y, z, b, tint);
       return;
     case 'carved': {
       // Citrouille sculptée (variante 1) ou citrouille-lanterne (variante 2, visage lumineux) : visage sur la face `facing`.
@@ -1180,14 +1147,31 @@ function pushWorkbench(t, def, x, y, z, tint) {
 }
 
 /** Postes de travail (stationModels.js) : chaque face reçoit STATION_VARIANT + 16 × sorte + rôle. */
+/** Boîte d'un modèle décrite par son style (couleur et motif propres ; flammes, braises et lave lumineuses). */
+function pushStyledBox(t, def, x, y, z, b, tint) {
+  const st = def.state;
+  const style = b[6];
+  const color = boxStyleColor(def, style);
+  if (!color) { pushBox(t, def, x, y, z, b, tint, undefined); return; }
+  const lit = st.lit !== false;
+  // Flammes orangées par défaut ; feu des âmes : lueur de la couleur du bloc (variante 7).
+  const glow = style === 'flame' || style === 'lava' || style === 'glowrod' || style === 'tip' || (style === 'ember' && lit);
+  const variant = style === 'flame' && def.key !== 'feu_de_camp_ames' ? 0 : GLOW_VARIANT;
+  const pattern = style === 'log' ? PATTERN.log ?? 0 : style === 'stone' ? PATTERN.stone : style === 'handle' ? PATTERN.planks
+    : style === 'metal' ? PATTERN.metal ?? 0 : style === 'body' ? def.patternId : style === 'leaf' ? PATTERN.leaves ?? 0 : 0;
+  pushBox(t, def, x, y, z, b, tint, { color, pattern, variant: glow ? variant : 0, type: glow ? FACE_FLAME : undefined });
+}
+
 function pushStation(t, def, x, y, z, tint) {
   const model = STATION_MODELS[def.model];
   const front = FRONT_FACE[def.state.facing] ?? 5;
   const base = STATION_VARIANT + 16 * model.kind + stationOffset(model, def);
   for (const b of modelBoxes(def)) {
     const name = b[6];
+    // Pièces hors du poste (flammes, braises, eau, lave) : leur style habituel.
+    if (model.roles[name] === undefined) { pushStyledBox(t, def, x, y, z, b, tint); continue; }
     const alongX = stationEndsX(model, name, b, def.state.facing);
-    pushBox(t, def, x, y, z, b, tint, { skip: model.skip?.[name] ?? 0, variant: (f) => base + stationRole(model, name, f, front, alongX) });
+    pushBox(t, def, x, y, z, b, tint, { skip: model.skip?.[name] ?? 0, pattern: PATTERN.table, variant: (f) => base + stationRole(model, name, f, front, alongX) });
   }
 }
 

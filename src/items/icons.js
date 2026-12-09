@@ -3,6 +3,7 @@
 import { drawBannerPatternIcon, drawTemplateIcon } from './patternIcons.js';
 import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
+import { explosivePixel } from './explosiveTexture.js';
 import { modelBoxes, CONN, POLE, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
 import { STATION_MODELS, stationRole, stationOffset, stationEndsX } from '../world/stationModels.js';
 import { MASKS_OBJETS } from './iconMasks.js';
@@ -1267,6 +1268,35 @@ export function stationPixel(kind, role, face, x, y) {
       default: { const h = hashPix(x, y, 82); return h > 0.86 ? [0.3, 0.46, 0.16] : h > 0.8 ? [0.6, 0.36, 0.14] : mul([0.24, 0.16, 0.09], 0.8 + 0.4 * hashPix(x >> 1, y >> 1, 83)); }
     }
   }
+  if (kind === 9) {
+    const oak = [0.56, 0.4, 0.24];
+    if (role === 7) return (x % 16 === 7 || x % 16 === 8) ? [0.7, 0.62, 0.48] : y % 2 === 0 && x > 2 && x < 13 && hashPix(x >> 1, y, 91) > 0.3 ? [0.28, 0.22, 0.18] : [0.93, 0.89, 0.78];
+    if (role === 6) return [0.48, 0.16, 0.12];
+    if (role === 1) return mul(oak, x % 2 ? 1 : 0.82);
+    if (role === 2) return mul(oak, 0.72);
+    return planks(mul(oak, role === 0 ? 0.9 : 1), 101);
+  }
+  if (kind === 10) {
+    const c = mul([0.15, 0.15, 0.165], 0.8 + 0.4 * hashPix(x >> 1, y >> 1, 101));
+    if (role === 4) return [0.38, 0.38, 0.4];
+    if (role === 0 && !top && y === 14) return [0.34, 0.34, 0.37];
+    if (role === 0 && !top && y === 9) return mul(c, 1.35);
+    return c;
+  }
+  if (kind === 11) {
+    const bronze = [0.7, 0.46, 0.16];
+    switch (role) {
+      case 0: return mul([0.5, 0.5, 0.48], g);
+      case 1: case 2: return mul([0.3, 0.2, 0.12], g);
+      case 3: return [0.22, 0.22, 0.24];
+      default: return mul(bronze, ((x % 16 === 6 || x % 16 === 7) && !top ? 1.3 : 1) * (y === 7 || y === 10 ? 0.7 : 1) * g);
+    }
+  }
+  if (kind === 12) {
+    if (role === 0) return mul([0.46, 0.45, 0.43], g);
+    if (role === 2) return Math.hypot((x % 4) + 0.5 - 2, (y % 4) + 0.5 - 2) > 1.6 ? [0.24, 0.17, 0.1] : [0.66, 0.5, 0.31];
+    return mul([0.3, 0.21, 0.13], (x + y) % 3 === 0 ? 0.7 : g);
+  }
   const oakL = [0.56, 0.39, 0.22], w0 = [0.72, 0.18, 0.16], w1 = [0.2, 0.38, 0.62], w2 = [0.92, 0.86, 0.66];
   switch (role) {
     case 0: return mul(oakL, g);
@@ -1335,6 +1365,11 @@ function drawStationIcon(ctx, def) {
     const alongX = stationEndsX(model, b[6], b, 's');
     // Faces vues : dessus (0), façade +z (FACES 4 ; la façade du modèle tourné vers le sud) et +x (FACES 2).
     const f = face === 0 ? 0 : endX ? 2 : 4;
+    // Pièces hors du poste (flammes, braises, eau, lave) : leur couleur de style.
+    if (model.roles[b[6]] === undefined) {
+      const c = boxStyleColor(sdef, b[6]);
+      return c && (b[6] !== 'flame' || (x + y * 3) % 5 !== 0) ? c.map((v) => Math.min(1, v * (b[6] === 'flame' ? 1.15 : 1))) : null;
+    }
     return stationPixel(model.kind, stationRole(model, b[6], f, 4, alongX) + stationOffset(model, def), face, x, y);
   });
 }
@@ -1644,6 +1679,12 @@ function blockPixel(def, fi, x, y, color, k, flat = false) {
     }
     return [col, kk * (flat ? 1 : [1, 0.8, 0.62][fi])];
   }
+  if (def.pattern === 'dynamite' && BLOCK_STYLE[def.key]) {
+    // Gros explosifs : même dessin que le shader (items/explosiveTexture.js).
+    const [px, py] = facePx(fi, x, y, flat);
+    const [c, kk] = explosivePixel(BLOCK_STYLE[def.key], fi === 0 ? 0 : 2, px, py, hashPix(px, py, 13));
+    return [c, kk * (flat ? 1 : [1, 0.8, 0.62][fi])];
+  }
   if (def.pattern === 'dynamite') {
     const [px, py] = facePx(fi, x, y, flat);
     const face = fi === 0 ? 0 : 2;
@@ -1791,7 +1832,6 @@ function iconBoxes(def) {
     case 'sign': case 'hanging_sign': case 'shelf': case 'painting': case 'frame': case 'vase':
       return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 's' })]);
     case 'banner': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 's' })]).map((b) => [b[0], b[1] * 0.53, b[2], b[3], b[4] * 0.53, b[5], b[6]]);
-    case 'bell': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
     case 'bed': {
       // Pied et tête à l'échelle d'un seul bloc.
       const foot = modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e', part: 'foot' })]);
@@ -1906,7 +1946,7 @@ function drawBlockIcon(ctx, def) {
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
     case 'chest': drawChestIcon(ctx, def); return;
     case 'workbench': drawWorkbenchIcon(ctx, def); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': drawStationIcon(ctx, def); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': drawStationIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }

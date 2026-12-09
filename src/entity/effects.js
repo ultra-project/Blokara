@@ -63,9 +63,17 @@ export class Effects {
     }
   }
 
-  /** Explosion de puissance `power` en voxels (render/explosionFX.js) ; `ground` : hauteur du sol. */
-  explosion(x, y, z, power, ground) {
-    this.blast.explode(x, y, z, power, ground ?? y - 1);
+  /**
+   * Explosion de puissance `power` en voxels (render/explosionFX.js) ; `ground` : hauteur du sol ;
+   * `style` : dessin propre à l'explosif (entity/explosives.js, champ fx).
+   */
+  explosion(x, y, z, power, ground, style) {
+    this.blast.explode(x, y, z, power, ground ?? y - 1, style);
+  }
+
+  /** Bip de la charge de plastic ou éclat du gyrophare de la bombe (petit éclair rouge). */
+  beep(x, y, z, siren = false) {
+    this.blast.beep(x, y, z, siren);
   }
 
   /** Étincelles de la mèche d'une dynamite allumée. */
@@ -94,6 +102,14 @@ export class Effects {
       p.sprite.material.opacity = t > 0.6 ? (1 - t) / 0.4 : 1;
     }
     this.blast.update(dt);
+    // Secousse des grosses explosions : la caméra (déjà placée pour l'image) tremble autour de sa place.
+    const k = this.blast.shake, cam = globalThis.blokara?.camera;
+    if (k > 0.01 && cam) {
+      const a = Math.min(1.2, k) * k;
+      cam.position.x += (Math.random() * 2 - 1) * 0.22 * a;
+      cam.position.y += (Math.random() * 2 - 1) * 0.22 * a;
+      cam.position.z += (Math.random() * 2 - 1) * 0.22 * a;
+    }
   }
 
   clear() {

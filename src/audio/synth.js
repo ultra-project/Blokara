@@ -365,6 +365,85 @@ export function explosionSound(ctx, out, t, p = {}) {
   return dur + 0.08;
 }
 
+/**
+ * Grosse explosion (power ≥ 6 : baril, nitroglycérine, plastic, bombes) : claquement sec, souffle,
+ * grondement très long qui roule et revient en écho, infra-basse qui fait trembler. Bombe atomique :
+ * près de six secondes de tonnerre.
+ */
+export function bigExplosionSound(ctx, out, t, p = {}) {
+  const power = p.power ?? 8;
+  const k = Math.min(1.8, 0.9 + power * 0.045);
+  const dur = Math.min(6, 1.6 + power * 0.2);
+  const pitch = rand(0.9, 1.1) * (power >= 16 ? 0.7 : 1);
+  const tail = echo(ctx, out, t, 0.23, 0.45, dur + 1);
+  // Claquement de la détonation (double : l'onde, puis son retour sur le sol).
+  for (const [dt, g] of [[0, 1], [0.035, 0.55]]) {
+    noise(ctx, t + dt, 0.14).connect(filter(ctx, 'bandpass', 1800 * pitch, 0.5)).connect(envAD(ctx, t + dt, 0.001, 0.12, 0.9 * k * g)).connect(out);
+  }
+  // Souffle : bruit blanc qui se referme vite.
+  const hs = filter(ctx, 'lowpass', 6000, 0.6);
+  hs.frequency.setValueAtTime(7000, t);
+  hs.frequency.exponentialRampToValueAtTime(400, t + 0.9);
+  noise(ctx, t, 1).connect(hs).connect(envAD(ctx, t, 0.004, 0.9, 0.6 * k)).connect(out);
+  // Grondement : deux bruits bruns décalés, le second plus grave, envoyés aussi dans l'écho.
+  for (const [dt, f0, g] of [[0, 1100, 1.6], [0.25, 420, 1.2]]) {
+    const lp = filter(ctx, 'lowpass', f0, 0.8);
+    lp.frequency.setValueAtTime(f0 * pitch, t + dt);
+    lp.frequency.exponentialRampToValueAtTime(45, t + dt + dur);
+    const env = envAD(ctx, t + dt, 0.02, dur, g * k);
+    noise(ctx, t + dt, dur + 0.1, 'brown', rand(0.7, 0.9)).connect(lp).connect(env);
+    env.connect(out);
+    env.connect(tail);
+  }
+  // Débris qui retombent en pluie.
+  noise(ctx, t + 0.3, 1.6).connect(filter(ctx, 'bandpass', 2400, 0.6)).connect(envASR(ctx, t + 0.3, 0.2, 0.5, 0.9, 0.08 * k)).connect(out);
+  // Infra-basse.
+  sweepOsc(ctx, t, 'sine', 70 * pitch, 22, dur * 0.8).connect(envAD(ctx, t, 0.01, dur * 0.8, 0.95 * k)).connect(out);
+  return dur + 1.2;
+}
+
+/**
+ * Charge de plastic armée : bips aigus qui se rapprochent (mêmes périodes que la diode,
+ * entity/PrimedDynamite.js, ledOn) jusqu'à la détonation. `duration` en secondes.
+ */
+export function armedSound(ctx, out, t, p = {}) {
+  const total = Math.round((p.duration ?? 5) * 20);
+  for (let e = 0; e < total; e++) {
+    const left = total - e;
+    const period = left > 60 ? 20 : left > 30 ? 10 : left > 12 ? 5 : 2;
+    if (e % period !== 0) continue;
+    const tt = t + e / 20;
+    sweepOsc(ctx, tt, 'square', 2900, 2900, 0.06).connect(filter(ctx, 'lowpass', 5000, 0.7)).connect(envASR(ctx, tt, 0.003, 0.045, 0.01, 0.09)).connect(out);
+  }
+  return total / 20 + 0.1;
+}
+
+/** Bombe atomique : sirène d'alerte qui monte et descend, de plus en plus vite. `duration` en secondes. */
+export function sirenSound(ctx, out, t, p = {}) {
+  const dur = p.duration ?? 10;
+  const o = ctx.createOscillator();
+  o.type = 'sawtooth';
+  const o2 = ctx.createOscillator();
+  o2.type = 'triangle';
+  let tt = t, cycle = 2.6;
+  o.frequency.setValueAtTime(420, t);
+  o2.frequency.setValueAtTime(421.5, t);
+  while (tt < t + dur) {
+    const up = Math.min(t + dur, tt + cycle * 0.6), down = Math.min(t + dur, tt + cycle);
+    o.frequency.linearRampToValueAtTime(980, up); o2.frequency.linearRampToValueAtTime(983, up);
+    o.frequency.linearRampToValueAtTime(420, down); o2.frequency.linearRampToValueAtTime(421.5, down);
+    tt = down;
+    cycle = Math.max(0.7, cycle * 0.86);
+  }
+  const lp = filter(ctx, 'lowpass', 2200, 1.2);
+  const g = envASR(ctx, t, 0.4, dur - 0.6, 0.2, 0.16);
+  o.connect(lp); o2.connect(lp);
+  lp.connect(g).connect(out);
+  o.start(t); o2.start(t);
+  o.stop(t + dur + 0.05); o2.stop(t + dur + 0.05);
+  return dur + 0.1;
+}
+
 /** Mèche d'un rampeur : sifflement qui enfle avant l'explosion. */
 export function fuseSound(ctx, out, t, p = {}) {
   const dur = p.duration ?? 1.5;
@@ -1959,6 +2038,25 @@ export function maceSound(ctx, out, t, p = {}) {
   return 1;
 }
 
+// --- Feu de camp ----------------------------------------------------------------------------------------
+
+/** Feu qui prend : souffle grave qui enfle et crépitements. */
+export function fireWhooshSound(ctx, out, t) {
+  const lp = filter(ctx, 'lowpass', 300, 0.8);
+  lp.frequency.setValueAtTime(300, t);
+  lp.frequency.exponentialRampToValueAtTime(1800, t + 0.35);
+  noise(ctx, t, 0.7, 'pink').connect(lp).connect(envASR(ctx, t, 0.12, 0.15, 0.4, 0.4)).connect(out);
+  for (let i = 0; i < 6; i++) noise(ctx, t + 0.1 + i * rand(0.05, 0.12), 0.02).connect(filter(ctx, 'highpass', 2500)).connect(envAD(ctx, t + 0.1 + i * 0.08, 0.001, 0.02, 0.15)).connect(out);
+  return 0.8;
+}
+/** Feu étouffé : sifflement de braises qui s'éteignent. */
+export function fireHissSound(ctx, out, t) {
+  const hp = filter(ctx, 'highpass', 3500, 0.7);
+  hp.frequency.setValueAtTime(4500, t);
+  hp.frequency.exponentialRampToValueAtTime(1500, t + 0.8);
+  noise(ctx, t, 0.9).connect(hp).connect(envASR(ctx, t, 0.02, 0.25, 0.55, 0.22)).connect(out);
+  return 1;
+}
 /**
  * Armures d'animaux : `kind` = cuir (cuir qui se tend et boucles), fer / or / diamant (plaques qui
  * claquent, résonance du métal ; le diamant tinte), remove (sangles défaites), hit (écailles qui
