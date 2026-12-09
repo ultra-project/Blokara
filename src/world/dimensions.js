@@ -16,8 +16,8 @@ export const DIMENSIONS = {
     lavaLevel: 31, waterEvaporates: true, bedsExplode: true, fastLava: true,
   },
   elise: {
-    // Dimension « Élise » : ville du droit, toujours en plein jour, ciel et brume vert clair.
-    id: 'elise', name: 'Élise', scale: 1, hasSky: false, fixedDay: true, minY: -64, maxY: 319,
+    // Dimension « Ελίζ » : ville du droit, toujours en plein jour, ciel et brume vert clair.
+    id: 'elise', name: 'Ελίζ', scale: 1, hasSky: false, fixedDay: true, minY: -64, maxY: 319,
     ambient: [0.16, 0.2, 0.15], fogFloor: 1, fogColor: 0xc6f2c0, fogNear: 0.55, fogFar: 1.05,
     // On arrive toujours au bord du grand parc, face à la maison.
     fixedArrival: { x: 0.5, z: -40.5 },

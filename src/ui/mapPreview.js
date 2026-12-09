@@ -22,7 +22,7 @@ const CANOPY = {
   [B.PLAINES]: [BLOCK.FEUILLES_CHENE, 0.04],
 };
 
-/** Le générateur sait-il produire un aperçu ? (surface seulement : Fournaise et Élise non) */
+/** Le générateur sait-il produire un aperçu ? (surface seulement : Fournaise et Ελίζ non) */
 export function canPreview(gen) {
   return typeof gen?.sample === 'function' && typeof gen.surfaceBlock === 'function';
 }

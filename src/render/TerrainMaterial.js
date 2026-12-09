@@ -436,7 +436,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           return f.x > lo.x && f.x < hi.x && f.y > lo.y && f.y < hi.y;
         }
         // Coffres (motif P_CHEST, voir mesher.js pushChest) : couleur finale (rgb) et émission (a) d'un
-        // pixel. style : chêne cerclé de fer, piégé, malle de cuir, cuivre riveté, Élise. role : face de
+        // pixel. style : chêne cerclé de fer, piégé, malle de cuir, cuivre riveté, Ελίζ. role : face de
         // la caisse, du couvercle, moraillon, intérieur, tranche. Caisse : pixels 1..14 de large, 0..9
         // de haut ; couvercle : 10..13.
         vec4 chestTexel(float style, float role, float join, float face, vec2 p, vec2 cell, vec3 base) {
@@ -583,7 +583,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             if (face == 1.0) c = base * 0.6;
             return vec4(c, 0.0);
           }
-          // Élise : pierre sombre polie, gravures lumineuses qui respirent.
+          // Ελίζ : pierre sombre polie, gravures lumineuses qui respirent.
           c = base * (0.86 + 0.24 * valueNoise(p * 0.3 + cell * 2.3)) * mix(0.94, 1.06, g);
           if (side ? ex == 0.0 : (ex == 0.0 || ey == 0.0)) c *= 0.7;
           if (side && !lid && y == 9.0) c *= 0.5;
@@ -1342,7 +1342,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             return bud * (0.92 + 0.16 * n);
           }
           if (kind == 23.0) {
-            // Socle du cristal d'Élise : obsidienne polie aux reflets violets, filet d'or carré sur le dessus.
+            // Socle du cristal d'Ελίζ : obsidienne polie aux reflets violets, filet d'or carré sur le dessus.
             vec2 q = mod(p, 16.0);
             if (role == 1.0) return vec3(0.86, 0.66, 0.26) * (mod(x + y, 3.0) == 0.0 ? 1.25 : 0.95);
             vec3 c = vec3(0.08, 0.06, 0.11) * (0.8 + 0.5 * valueNoise(p * 0.7 + cell * 2.0));
@@ -2680,7 +2680,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             float n = fbm(rot * (q + warp) + vec2(t * 0.15, -t * 0.25));
             float band = sin(n * 14.0 - t * 2.4) * 0.5 + 0.5;
             float v = n * 0.7 + band * 0.3;
-            // Teinte du bloc : violet pour la Fournaise, vert clair pour Élise.
+            // Teinte du bloc : violet pour la Fournaise, vert clair pour Ελίζ.
             vec3 pc = diffuseColor.rgb;
             col = mix(pc * 0.33, pc * 1.08, smoothstep(0.3, 0.75, v));
             if (band > 0.93 && n > 0.45) col = mix(pc, vec3(1.0), 0.55);

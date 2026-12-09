@@ -1,13 +1,13 @@
-// Passages (lot 9) : ce qui transporte d'un point à l'autre, et le cristal d'Élise.
+// Passages (lot 9) : ce qui transporte d'un point à l'autre, et le cristal d'Ελίζ.
 //
 //  - Perle d'évasion (lâchée par le prévenu en fuite) : lancée, elle file en cloche ; là où elle touche,
 //    le joueur est transporté (5 points de dégâts, sauf en créatif).
 //  - Œil de Thémis (perle d'évasion + poudre de flambeur) : lancé, il s'élève et file vers la salle des
-//    épreuves la plus proche (dans Élise : la barre du tribunal du parc), s'y arrête un instant, puis
+//    épreuves la plus proche (dans Ελίζ : la barre du tribunal du parc), s'y arrête un instant, puis
 //    retombe (4 fois sur 5) ou se brise.
 //  - Fruit de lyrette : en le mangeant, on est transporté au hasard à moins de 8 blocs.
 //  - Lyrette : la fleur pousse vers le haut ou se ramifie, puis se fane ; une tige sans appui s'effondre.
-//  - Cristal d'Élise : posé sur de l'obsidienne ; il soigne le Grand Contentieux proche (rayon de soin
+//  - Cristal d'Ελίζ : posé sur de l'obsidienne ; il soigne le Grand Contentieux proche (rayon de soin
 //    dessiné par src/render/passageFX.js) et explose quand on le casse.
 //
 // Les vols (perles, yeux) sont dans PASSAGE, que src/render/passageFX.js lit à chaque image.
@@ -21,9 +21,9 @@ export const PEARL = { speed: 26, gravity: 14, damage: 5, cooldown: 1, life: 8 }
 export const EYE = { reach: 12, rise: 4, flight: 1.6, hover: 1.1, breakChance: 0.2 };
 export const FRUIT_RANGE = 8;
 export const CRYSTAL = { healRange: 40, healPerSecond: 1, power: 4 };
-/** Cristaux du parc d'Élise (au-dessus des piliers d'obsidienne du bassin de la balance). */
+/** Cristaux du parc d'Ελίζ (au-dessus des piliers d'obsidienne du bassin de la balance). */
 export { ELISE_CRYSTALS };
-/** Cible de l'œil de Thémis dans Élise : la barre du tribunal du parc. */
+/** Cible de l'œil de Thémis dans Ελίζ : la barre du tribunal du parc. */
 export const ELISE_BAR = { x: 0, z: -57 };
 
 /** Vols en cours : { kind: 'perle'|'oeil', x, y, z, vx, vy, vz, age, … }. */
@@ -202,14 +202,14 @@ export function tickCrystals({ world, entities, dt, bes }) {
   }
 }
 
-// --- Cristal d'Élise -------------------------------------------------------------------------------------
+// --- Cristal d'Ελίζ -------------------------------------------------------------------------------------
 
 const FULL = () => [[0, 0, 0, 1, 1, 1]];
 registerShape('cristal', { collision: FULL, selection: FULL });
 registerShape('lyrette', { collision: (n) => (def(n)?.state?.age !== undefined ? [[2 / 16, 0, 2 / 16, 14 / 16, 1, 14 / 16]] : [[4 / 16, 0, 4 / 16, 12 / 16, 1, 12 / 16]]) });
 resetShapeCache();
 
-/** Socles où l'on peut poser un cristal d'Élise. */
+/** Socles où l'on peut poser un cristal d'Ελίζ. */
 export const CRYSTAL_BASES = new Set(['obsidienne', 'obsidienne_pleureuse']);
 registerPlacement('cristal', (ctx) => {
   const below = ctx.world?.getBlock(ctx.x, ctx.y - 1, ctx.z);

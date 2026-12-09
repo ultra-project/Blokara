@@ -60,7 +60,7 @@ function buildGoals(m) {
     return [new PanicGoal(m), new BreedGoal(m), new TemptGoal(m), new FollowParentGoal(m), new StriderGoal(m), ...look()];
   }
   if (s.piglin) return [new BarterGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
-  // Élise.
+  // Ελίζ.
   if (s.paper) return [new PaperGoal(m)];
   if (s.boss) return [new BossGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
   if (s.fugitive) return [new FugitiveGoal(m), new WanderGoal(m), ...look()];

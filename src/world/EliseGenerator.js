@@ -1,8 +1,8 @@
-// Dimension « Élise » : une immense ville moderne vert clair sur le thème du droit (droit pénal,
+// Dimension « Ελίζ » : une immense ville moderne vert clair sur le thème du droit (droit pénal,
 // droit international, lutte contre le terrorisme). Au centre, dans un grand parc, la parcelle de
 // la maison reproduite depuis OpenStreetMap (src/data/elise-osm.json, © contributeurs OSM, ODbL).
 //
-// Sous la ville : l'équitine (minerai propre à Élise, vert pâle et lumineux) en filons dans la pierre.
+// Sous la ville : l'équitine (minerai propre à Ελίζ, vert pâle et lumineux) en filons dans la pierre.
 // Chaque palais de justice a une salle d'audience (estrade, barre du tribunal, bancs, coffre du greffe)
 // et, par un escalier, des archives souterraines : rayonnages de bibliothèques dans le noir, coffres
 // d'archives et, au centre, la salle des scellés. La barre du tribunal (dans les palais, et au pied de la
@@ -18,13 +18,13 @@ import { CELL, ROAD, WALK, districtOf, DISTRICT_BIOME, streetColumn, sidewalkCol
 
 export const GROUND = 64;            // dessus du sol de la ville
 const PARK = 120;                    // demi-côté du grand parc central
-/** Cristaux d'Élise sur leurs piliers d'obsidienne, aux quatre coins du bassin de la balance (src/gameplay/passage.js). */
+/** Cristaux d'Ελίζ sur leurs piliers d'obsidienne, aux quatre coins du bassin de la balance (src/gameplay/passage.js). */
 export const ELISE_CRYSTALS = [[-8, -8], [8, -8], [-8, 8], [8, 8]].map(([dx, dz]) => ({ x: dx, y: 64 + 5, z: -60 + dz }));
 export const ARCHIVE_FLOOR = GROUND - 12; // sol des archives souterraines des palais
 const ORE_CELL = 6;                  // grille des filons d'équitine
 
 /**
- * Butin des coffres d'Élise (même format que LOOT_TABLES de la surface) : greffe des salles d'audience,
+ * Butin des coffres d'Ελίζ (même format que LOOT_TABLES de la surface) : greffe des salles d'audience,
  * archives souterraines, salle des scellés au cœur des archives.
  */
 export const ELISE_LOOT_TABLES = {
@@ -35,8 +35,8 @@ export const ELISE_LOOT_TABLES = {
       { item: 'papier', count: [3, 12], weight: 25 }, { item: 'dossier', count: [1, 3], weight: 15 },
       { item: 'livre', count: [1, 3], weight: 10 }, { item: 'code_penal', count: [1, 1], weight: 6 },
       { item: 'resolution_1373', count: [1, 1], weight: 5 }, { item: 'emeraude', count: [1, 3], weight: 6 },
-      { item: 'pain', count: [1, 3], weight: 8 }, { item: 'eclat_equitine', count: [1, 2], weight: 4 },
-      { item: 'perle_evasion', count: [1, 2], weight: 4 }, { item: 'fruit_lyrette', count: [1, 4], weight: 5 },
+      { item: 'pain', count: [1, 3], weight: 8 },
+      { item: 'perle_evasion', count: [1, 2], weight: 4 },
     ],
   },
   archives_elise: {
@@ -44,7 +44,7 @@ export const ELISE_LOOT_TABLES = {
     entries: [
       { item: 'ornement_runes', count: [1, 1], weight: 3 },
       { item: 'papier', count: [4, 16], weight: 20 }, { item: 'dossier', count: [1, 4], weight: 15 },
-      { item: 'livre', count: [1, 4], weight: 12 }, { item: 'eclat_equitine', count: [1, 4], weight: 10 },
+      { item: 'livre', count: [1, 4], weight: 12 }, { item: 'eclat_equitine', count: [1, 1], weight: 3 },
       { item: 'convention_1999', count: [1, 1], weight: 5 }, { item: 'statut_rome', count: [1, 1], weight: 5 },
       { item: 'code_penal', count: [1, 1], weight: 4 }, { item: 'resolution_1373', count: [1, 1], weight: 4 },
       { item: 'emeraude', count: [2, 5], weight: 8 }, { item: 'bibliotheque', count: [1, 2], weight: 3 },
@@ -54,11 +54,10 @@ export const ELISE_LOOT_TABLES = {
   scelles_elise: {
     rolls: [4, 7],
     entries: [
-      { item: 'eclat_equitine', count: [3, 8], weight: 20 }, { item: 'emeraude', count: [3, 9], weight: 15 },
+      { item: 'eclat_equitine', count: [1, 3], weight: 10 }, { item: 'emeraude', count: [3, 9], weight: 15 },
       { item: 'diamant', count: [1, 3], weight: 8 }, { item: 'lingot_or', count: [2, 6], weight: 8 },
       { item: 'statut_rome', count: [1, 1], weight: 6 }, { item: 'convention_1999', count: [1, 1], weight: 6 },
-      { item: 'pomme_doree', count: [1, 2], weight: 5 }, { item: 'bloc_equitine', count: [1, 1], weight: 3 },
-      { item: 'epee_equitine', count: [1, 1], weight: 2 }, { item: 'sceau_justice', count: [1, 1], weight: 1 },
+      { item: 'pomme_doree', count: [1, 2], weight: 5 }, { item: 'gabarit_equitine', count: [1, 1], weight: 2 },
     ],
   },
 };
@@ -72,13 +71,13 @@ function hash3(x, y, z, seed) {
 }
 
 export const ELISE_BIOME_NAMES_FR = {
-  elise_ville: 'Ville d’Élise',
-  elise_parc: 'Parc d’Élise',
+  elise_ville: 'Ville d’Ελίζ',
+  elise_parc: 'Parc d’Ελίζ',
   elise_justice: 'Quartier de la Justice',
   elise_affaires: 'Quartier des Affaires',
   elise_residences: 'Quartier des Résidences',
   elise_ateliers: 'Quartier des Ateliers',
-  elise_jardins: 'Square d’Élise',
+  elise_jardins: 'Square d’Ελίζ',
 };
 
 // --- La parcelle OpenStreetMap ---------------------------------------------------------------
@@ -216,7 +215,7 @@ const COURT_CHEST = { lx: 8, lz: 8 };
 const ARCHIVE_CHESTS = [{ lx: 9, lz: 12 }, { lx: 40, lz: 32 }, { lx: 12, lz: 36 }];
 const VAULT = { x0: 20, x1: 33, z0: 17, z1: 28, door: 26, chest: { lx: 26, lz: 19 } };
 
-/** Cases d'un massif de lyrette (dx, dy, dz depuis le pied ; `flower` : âge de la fleur), tiré de `r` (0..1). */
+/** Cases d'un massif de lyrette (dx, dy, dz depuis le pied ; `flower` : âge de la fleur), tiré de `r` (0..1). Les massifs ne poussent plus dans le parc d'Ελίζ ; la forme sert de référence à la pousse (src/gameplay/passage.js). */
 export function lyretteBush(r) {
   let s = Math.floor(r * 2147483647) || 1;
   const rnd = () => ((s = (s * 48271) % 2147483647) / 2147483647);
@@ -314,17 +313,19 @@ export class EliseGenerator {
   }
 
   /**
-   * Filons d'équitine : au plus un petit amas (rayon 1 à 1,8) par case de 6×6×6, plus fréquents en
-   * profondeur. Fonction pure de (x, y, z).
+   * Filons d'équitine : le minerai le plus rare du jeu (environ 2 à 3 blocs par chunk). Rien au-dessus de
+   * Y = 0 ; en dessous, un petit amas (rayon 0,9 à 1,4 : 1 à 7 blocs) dans une case de 6×6×6 sur 250, et
+   * sur 125 tout au fond (sous Y = −40). Il ne cède qu'à une pioche en diamant. Fonction pure de (x, y, z).
    */
   oreAt(x, y, z) {
     const cx = Math.floor(x / ORE_CELL), cy = Math.floor(y / ORE_CELL), cz = Math.floor(z / ORE_CELL);
-    const chance = y < 0 ? 0.03 : 0.015;
+    if (y >= 0) return false;
+    const chance = y < -40 ? 0.008 : 0.004;
     if (hash3(cx, cy, cz, this.seed + 500) >= chance) return false;
     const ox = cx * ORE_CELL + 1.5 + hash3(cx, cy, cz, this.seed + 501) * 3;
     const oy = cy * ORE_CELL + 1.5 + hash3(cx, cy, cz, this.seed + 502) * 3;
     const oz = cz * ORE_CELL + 1.5 + hash3(cx, cy, cz, this.seed + 503) * 3;
-    const r = 1 + hash3(cx, cy, cz, this.seed + 504) * 0.8;
+    const r = 0.9 + hash3(cx, cy, cz, this.seed + 504) * 0.5;
     const dx = x + 0.5 - ox, dy = y + 0.5 - oy, dz = z + 0.5 - oz;
     return dx * dx + dy * dy + dz * dz <= r * r;
   }
@@ -348,8 +349,7 @@ export class EliseGenerator {
     }
     if (nearHouse) { this.houseColumn(x, z, col); return; }
 
-    // Arbres (bouleaux au feuillage clair) sur une grille irrégulière, massifs de lyrette entre eux.
-    this.parkLyrette(x, z, col);
+    // Arbres (bouleaux au feuillage clair) sur une grille irrégulière.
     this.parkTree(x, z, col);
   }
 
@@ -357,26 +357,6 @@ export class EliseGenerator {
     if (Math.abs(x) === 2 && Math.abs(z) % 12 === 0 || Math.abs(z) === 2 && Math.abs(x) % 12 === 0) {
       for (let y = GROUND + 1; y <= GROUND + 3; y++) col(y, BLOCK.BARREAUX_FER);
       col(GROUND + 4, BLOCK.LAMPADAIRE);
-    }
-  }
-
-  /** Massifs de lyrette : une tige qui monte, des bras qui partent et remontent, fleurs (souvent fanées) au bout. */
-  parkLyrette(x, z, col) {
-    const G = 13;
-    const gx = Math.floor(x / G), gz = Math.floor(z / G);
-    for (let ax = gx - 1; ax <= gx + 1; ax++) for (let az = gz - 1; az <= gz + 1; az++) {
-      if (hash2D(ax, az, this.seed + 31) > 0.3) continue;
-      const tx = ax * G + 3 + Math.floor(hash2D(ax, az, this.seed + 32) * 7), tz = az * G + 3 + Math.floor(hash2D(ax, az, this.seed + 33) * 7);
-      if (Math.max(Math.abs(tx), Math.abs(tz)) > PARK - 10 || Math.abs(tx) <= 4 || Math.abs(tz) <= 4 || Math.hypot(tx, tz + 60) < 16) continue;
-      const key = `${ax},${az}`;
-      let cells = this.bushes?.get(key);
-      if (!cells) {
-        this.bushes ??= new Map();
-        if (this.bushes.size > 512) this.bushes.clear();
-        cells = lyretteBush(hash2D(ax, az, this.seed + 34));
-        this.bushes.set(key, cells);
-      }
-      for (const c of cells) if (tx + c.dx === x && tz + c.dz === z) col(GROUND + 1 + c.dy, c.flower === undefined ? BLOCK.PLANTE_LYRETTE : withState(BLOCK.FLEUR_LYRETTE, { age: c.flower }));
     }
   }
 
@@ -407,7 +387,7 @@ export class EliseGenerator {
     if (d > 12.5) return false;
     if (d > 11.5) { col(GROUND, BLOCK.MARBRE_BLANC); col(GROUND + 1, BLOCK.MARBRE_BLANC); return true; }
     if (Math.abs(dx) === 8 && Math.abs(dz) === 8) {
-      // Piliers d'obsidienne sortant du bassin, coiffés d'un cristal d'Élise (il soigne le Grand Contentieux).
+      // Piliers d'obsidienne sortant du bassin, coiffés d'un cristal d'Ελίζ (il soigne le Grand Contentieux).
       for (let y = GROUND; y <= GROUND + 4; y++) col(y, BLOCK.OBSIDIENNE);
       col(GROUND + 5, BLOCK.CRISTAL_ELISE);
       return true;
@@ -610,14 +590,14 @@ export class EliseGenerator {
 
   /**
    * Archives souterraines sous le palais (sol à ARCHIVE_FLOOR, 5 blocs de haut) : murs de briques
-   * d'ardoisombre semés d'équitine, rangées de bibliothèques percées d'allées, toiles dans les coins,
+   * d'ardoisombre où brille, très rarement, un éclat d'équitine, rangées de bibliothèques percées d'allées, toiles dans les coins,
    * trois coffres d'archives et la salle des scellés (marbre vert et barreaux) au centre.
    */
   archiveColumn(plot, lx, lz, x, z, col) {
     const F = ARCHIVE_FLOOR, top = F + 6;
     const a = 6, b = 47;
     const wall = lx === a || lx === b || lz === a || lz === b - 6;
-    const ore = (y, s) => hash3(x, y, z, this.seed + s) < 0.05;
+    const ore = (y, s) => hash3(x, y, z, this.seed + s) < 0.003;
     if (wall) {
       for (let y = F; y <= top; y++) col(y, y > F && y < top && ore(y, 510) ? BLOCK.MINERAI_EQUITINE : BLOCK.BRIQUES_ARDOISOMBRE);
       return;

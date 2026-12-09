@@ -38,7 +38,7 @@ export const ACHIEVEMENTS = [
   { id: 'voyageur', cat: 'exploration', title: 'Grand voyageur', desc: 'Parcourir 10 km.', icon: 'boussole', goal: 10000, unit: 'm' },
   { id: 'carte', cat: 'exploration', title: 'Cartographe', desc: 'Obtenir une carte.', icon: 'carte' },
   { id: 'fournaise', cat: 'exploration', title: 'Plongée dans la Fournaise', desc: 'Entrer dans la Fournaise.', icon: 'obsidienne', tier: 'objectif' },
-  { id: 'elise', cat: 'exploration', title: 'Bienvenue à Élise', desc: 'Entrer dans la ville d\'Élise.', icon: 'livre_plume', tier: 'objectif' },
+  { id: 'elise', cat: 'exploration', title: 'Bienvenue à Ελίζ', desc: 'Entrer dans la ville d\'Ελίζ.', icon: 'livre_plume', tier: 'objectif' },
   // Combat
   { id: 'premier_sang', cat: 'combat', title: 'Premier sang', desc: 'Vaincre une créature hostile.', icon: 'epee_bois' },
   { id: 'chasseur', cat: 'combat', title: 'Chasseur de monstres', desc: 'Vaincre 50 créatures hostiles.', icon: 'epee_fer', goal: 50, tier: 'objectif' },
@@ -46,8 +46,10 @@ export const ACHIEVEMENTS = [
   { id: 'archer', cat: 'combat', title: "Œil de lynx", desc: "Tirer une flèche à l'arc.", icon: 'arc' },
   { id: 'bouclier', cat: 'combat', title: 'Bien paré', desc: 'Parer un coup avec un bouclier.', icon: 'bouclier' },
   { id: 'armure', cat: 'combat', title: "Armé jusqu'aux dents", desc: "Porter une armure complète.", icon: 'plastron_fer', tier: 'objectif' },
-  { id: 'dragon', cat: 'combat', title: 'Tueur de dragons', desc: 'Vaincre un dragon.', icon: 'etoile_fournaise', tier: 'defi', secret: true },
+  // « Tueur de dragons » reviendra avec la dimension des dragons : tant qu'ils n'apparaissent nulle part en
+  // Survie, il rendrait « Maître de Blokara » impossible.
   { id: 'fletrisseur', cat: 'combat', title: 'Le Flétrisseur tombe', desc: 'Vaincre le Flétrisseur.', icon: 'crane_fletri', tier: 'defi', secret: true },
+  { id: 'contentieux', cat: 'combat', title: 'Affaire classée', desc: 'Vaincre le Grand Contentieux dans Ελίζ.', icon: 'sceau_justice', tier: 'defi', secret: true },
   // Artisanat
   { id: 'enchant', cat: 'artisanat', title: 'Magicien', desc: 'Enchanter un objet.', icon: 'livre_enchante', tier: 'objectif' },
   { id: 'potion', cat: 'artisanat', title: 'Alchimiste', desc: 'Boire une potion.', icon: 'potion_soin' },
@@ -140,6 +142,7 @@ export class Achievements {
       const type = e.type ?? '';
       if (type.startsWith('dragon_')) this.unlock('dragon');
       if (type === 'fletrisseur') this.unlock('fletrisseur');
+      if (type === 'grand_contentieux') this.unlock('contentieux');
       if (type === 'rampeur') this.unlock('rampeur');
       if (isHostile(type) || type.startsWith('dragon_')) { this.unlock('premier_sang'); this.add('chasseur'); }
     });

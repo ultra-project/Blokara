@@ -41,7 +41,7 @@ function saveList(key, list) {
 }
 const escapeHtml = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', '\'': '&#39;' })[c]);
 
-const CONTAINER_TITLES = { tonneau: 'Tonneau', coffre_elise: 'Coffre d\'Élise', coffre_cuivre: 'Coffre en cuivre', haut_fourneau: 'Haut fourneau', fumoir: 'Fumoir', coffre: 'Coffre', coffre_piege: 'Coffre piégé', malle_voyage: 'Malle de voyage', entonnoir: 'Entonnoir', distributeur: 'Distributeur', lanceur: 'Lanceur' };
+const CONTAINER_TITLES = { tonneau: 'Tonneau', coffre_elise: 'Coffre d\'Ελίζ', coffre_cuivre: 'Coffre en cuivre', haut_fourneau: 'Haut fourneau', fumoir: 'Fumoir', coffre: 'Coffre', coffre_piege: 'Coffre piégé', malle_voyage: 'Malle de voyage', entonnoir: 'Entonnoir', distributeur: 'Distributeur', lanceur: 'Lanceur' };
 const SCREEN_ICONS = { balise: 'sparkle', inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', fourneau: 'flame', coffre: 'chest', enchantement: 'star', alambic: 'flame' };
 
 export function itemName(id) {

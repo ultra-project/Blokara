@@ -22,10 +22,10 @@
 // Fournaise (world.dimension.id === 'fournaise') : seules les créatures de la Fournaise y apparaissent
 // (table par biome et par structure, `world.generator.structuresAt`), et elles n'apparaissent jamais ailleurs.
 //
-// Élise (world.dimension.id === 'elise') : de même, seules les créatures d'Élise y apparaissent (table par
+// Ελίζ (world.dimension.id === 'elise') : de même, seules les créatures d'Ελίζ y apparaissent (table par
 // biome : elise_ville, elise_parc, elise_justice), et jamais ailleurs. Les gendarmes et agents défendent la
 // foule : ils attaquent les hostiles proches (`findThreat`) et le joueur qui frappe une créature paisible.
-// Défis d'Élise : le juge délivre un mandat d'arrêt contre un dossier (`issueWarrant`) ; le prévenu en fuite
+// Défis d'Ελίζ : le juge délivre un mandat d'arrêt contre un dossier (`issueWarrant`) ; le prévenu en fuite
 // apparaît en ville (`warrantInfo` donne sa distance et sa direction) ; sa pièce à conviction rapportée à un
 // juge rapporte une récompense (`rollVerdict`). Le Recueil du droit posé sur la barre du tribunal fait surgir le
 // Grand Contentieux (`summonBoss`, `bossInfo` pour la barre de vie). Ces deux-là ne disparaissent pas au loin.
@@ -84,7 +84,7 @@ const BARTER_TICKS = 60;         // le groinard examine le lingot 3 s avant de l
 const WITHER_PERIOD = 40;        // flétrissement : 1 PV toutes les 2 s
 const COUNSEL_TICKS = 50;        // l'avocat rédige 2,5 s avant de remettre son texte
 const GUARD_ALERT = 16;          // blocs : gendarmes et agents qui voient le joueur frapper un passant
-const STREET_Y = 65;             // Élise : pieds au niveau des rues
+const STREET_Y = 65;             // Ελίζ : pieds au niveau des rues
 const WARRANT_MIN = 40, WARRANT_MAX = 72; // blocs : où le prévenu se cache
 const BOSS_RANGE = 64;           // blocs : barre de vie du boss affichée en deçà
 const MINION_CAP = 5;            // vices de procédure appelés par le boss, au plus, autour de lui
@@ -146,7 +146,7 @@ export class EntityManager {
     return this.world?.dimension?.id === 'fournaise';
   }
 
-  /** Le monde est-il Élise (dimension du droit) ? */
+  /** Le monde est-il Ελίζ (dimension du droit) ? */
   get inElise() {
     return this.world?.dimension?.id === 'elise';
   }
@@ -463,7 +463,7 @@ export class EntityManager {
         m.threat = entity.threat;
       }
     }
-    // Élise : qui frappe un passant, un juge, un avocat ou un greffier a affaire aux gendarmes et aux agents.
+    // Ελίζ : qui frappe un passant, un juge, un avocat ou un greffier a affaire aux gendarmes et aux agents.
     if (survival && s.elise && !s.hostile && !s.guard && !s.fugitive) this.alertGuards(entity, pl);
     return true;
   }
@@ -966,7 +966,7 @@ export class EntityManager {
     return this.spawnItem(p.x + vx * 0.5, p.y + 1.1, p.z + vz * 0.5, stack, { velocity: { x: vx * 2, y: 3, z: vz * 2 } });
   }
 
-  // --- Défis d'Élise ---------------------------------------------------------------------
+  // --- Défis d'Ελίζ ---------------------------------------------------------------------
 
   /** Message au joueur (toast du HUD, via l'événement `elise:message`). */
   message(text, kind = 'info') {
@@ -1509,7 +1509,7 @@ export class EntityManager {
       return;
     }
     if (this.inElise) {
-      // Élise : la foule va et vient autour du joueur ; les hostiles sortent dans le noir.
+      // Ελίζ : la foule va et vient autour du joueur ; les hostiles sortent dans le noir.
       if (t % 20 === 0) this.despawn();
       if (t % 20 === 10) this.spawnElise(false);
       if (t % 40 === 30) this.spawnElise(true);
@@ -1798,7 +1798,7 @@ export class EntityManager {
   }
 
   /**
-   * Apparitions dans Élise : un groupe de la foule (ou un hostile si `hostile`) de l'espèce du biome, entre
+   * Apparitions dans Ελίζ : un groupe de la foule (ou un hostile si `hostile`) de l'espèce du biome, entre
    * 18 et 56 blocs du joueur (22 pour les hostiles), sur un sol solide à une hauteur proche de la sienne.
    * La foule s'attache à son point d'apparition (promenade dans un rayon de 22 blocs) ; les agents forment
    * un binôme dont le second suit le premier. La nuit, la foule se fait plus rare.
@@ -1866,7 +1866,7 @@ export class EntityManager {
       if (m.category === 'hostile') {
         if (shouldDespawnHostile(dist, this.rng)) m.removed = true;
       } else if (m.category === 'water' || m.category === 'ambient' || m.base.elise) {
-        // Poissons, chauves-souris et foule d'Élise vont et viennent comme les hostiles, de plus près.
+        // Poissons, chauves-souris et foule d'Ελίζ vont et viennent comme les hostiles, de plus près.
         if (dist > 96 || (dist > 48 && this.rng() < 0.03)) m.removed = true;
       } else if (dist > SAVE_RADIUS && chunks instanceof Map) {
         // Passif resté dans un chunk déchargé : il ne compte plus dans le plafond.

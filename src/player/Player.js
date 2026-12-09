@@ -297,7 +297,7 @@ export class Player {
     this.stepDt = dt;
     if (this.dead) { this.updateCamera(); return; }
     if (this.sleeping) { this.velocity.set(0, 0, 0); this.updateCamera(); this.updateVitals(dt); return; }
-    // Cinématique (ouverture d'un portail d'Élise) : le joueur ne bouge plus, la caméra est ailleurs.
+    // Cinématique (ouverture d'un portail d'Ελίζ) : le joueur ne bouge plus, la caméra est ailleurs.
     if (this.cinematic) { this.velocity.set(0, 0, 0); this.updateCamera(); this.updateVitals(dt); return; }
 
     if (this.frozen) {

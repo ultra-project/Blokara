@@ -4,7 +4,7 @@
 // portail aspire l'air puis le recrache dans un souffle de feu qui repousse le joueur, et la surface
 // du portail s'ouvre depuis le centre en tourbillonnant.
 //
-// Élise : la caméra quitte les yeux du joueur et se place en spectatrice, de côté ; le joueur recule
+// Ελίζ : la caméra quitte les yeux du joueur et se place en spectatrice, de côté ; le joueur recule
 // pour prendre de l'élan, lève un marteau de juge qui grandit jusqu'à devenir énorme, court, saute et
 // frappe le portail. Ralenti, éclair, onde de choc, pluie de feuillets et d'or : le portail s'ouvre.
 //
@@ -29,7 +29,7 @@ import { portalFlameSound, portalBlastSound, portalOpenSound, gavelSlamSound,
 export const FOURNAISE_TIMES = {
   dark: 1.1, eyes: 1.9, mouth: 2.5, inhale: 2.75, blast: 3.35, open: 3.45, fill: 4.5, end: 5.2,
 };
-/** Élise : recul, armé du coup, course, frappe, ouverture, remplissage, retour de la caméra, fin. */
+/** Ελίζ : recul, armé du coup, course, frappe, ouverture, remplissage, retour de la caméra, fin. */
 export const ELISE_TIMES = {
   camIn: 0.6, back: 0.35, backEnd: 1.3, windEnd: 2.05, runEnd: 2.8, impact: 2.92,
   open: 3.05, fill: 4.15, camBack: 4.55, end: 5.35,
@@ -591,7 +591,7 @@ export class PortalOpening {
     }
   }
 
-  // --- Élise --------------------------------------------------------------------------------------
+  // --- Ελίζ --------------------------------------------------------------------------------------
 
   /** Sol sous (x, z) près de la hauteur y : hauteur des pieds, ou null s'il n'y a pas de place. */
   standY(x, y, z) {

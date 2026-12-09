@@ -176,7 +176,7 @@ export class Hud {
   }
 
   /**
-   * Élise : barre de vie du boss (ctx.getBoss() → { name, hp, maxHp, enraged } | null) et, mandat d'arrêt en
+   * Ελίζ : barre de vie du boss (ctx.getBoss() → { name, hp, maxHp, enraged } | null) et, mandat d'arrêt en
    * main, la piste du prévenu en fuite (ctx.getTracker() → { distance, direction } | null).
    */
   updateElise(ctx) {

@@ -832,7 +832,7 @@ body.no-hud #effects, body.in-title #effects { display: none; }
 #item-preview .ip-sub { margin: 2px 0 0; font: 500 12px var(--body); color: var(--ink-soft); }
 #item-preview .ip-sub:empty { display: none; }
 
-/* Élise : barre de vie du Grand Contentieux, piste du prévenu en fuite (mandat d'arrêt en main). */
+/* Ελίζ : barre de vie du Grand Contentieux, piste du prévenu en fuite (mandat d'arrêt en main). */
 #boss-bar { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); width: min(460px, 70vw); text-align: center; pointer-events: none; opacity: 0; transition: opacity 0.4s; z-index: 5; zoom: var(--ui-scale); }
 #boss-bar.show { opacity: 1; }
 #boss-bar strong { display: block; font: 700 15px var(--body); color: #fff; letter-spacing: 0.04em; text-shadow: 0 1px 6px rgba(15, 36, 64, 0.7); margin-bottom: 5px; }

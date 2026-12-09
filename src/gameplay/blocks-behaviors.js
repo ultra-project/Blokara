@@ -473,7 +473,7 @@ registerPlacement('workbench', (ctx) => {
 });
 
 // Pose : façade vers le joueur. À côté d'un coffre seul de la même sorte, tourné pareil, les deux
-// s'assemblent en double coffre (pas accroupi ; jamais pour le coffre d'Élise, qui n'a pas d'état `type`).
+// s'assemblent en double coffre (pas accroupi ; jamais pour le coffre d'Ελίζ, qui n'a pas d'état `type`).
 registerPlacement('chest', (ctx) => {
   remember(ctx);
   const facing = OPPOSITE[lookFacing(ctx.yaw)];

@@ -8,7 +8,7 @@ export const MIN_W = 2, MIN_H = 3, MAX_INNER = 21;
 
 /**
  * Types de portails : cadre, bloc de portail, dimension visée. La Fournaise s'ouvre avec un cadre
- * d'obsidienne et un briquet ; Élise avec un cadre de bibliothèques et un marteau de juge.
+ * d'obsidienne et un briquet ; Ελίζ avec un cadre de bibliothèques et un marteau de juge.
  */
 export const PORTAL_TYPES = {
   fournaise: { key: 'portail_fournaise', frame: BLOCK.OBSIDIENNE, portal: BLOCK.PORTAIL_FOURNAISE, dimension: 'fournaise' },
@@ -214,7 +214,7 @@ for (const T of Object.values(PORTAL_TYPES)) {
   });
 }
 
-// Clic droit sur une bibliothèque avec le marteau de juge : ouvre le portail d'Élise.
+// Clic droit sur une bibliothèque avec le marteau de juge : ouvre le portail d'Ελίζ.
 registerUse('bibliotheque', ({ world, player }) => {
   const item = player?.heldItem;
   if (item?.kind !== 'gavel' || !player.target) return false;

@@ -1457,7 +1457,7 @@ function boule_feu(key = 'petite') {
   };
 }
 
-// --- Élise : la foule de la ville du droit ------------------------------------------------------
+// --- Ελίζ : la foule de la ville du droit ------------------------------------------------------
 // Personnages en boîtes : jambes, torse, bras, tête (7 × 7 pixels de face), coiffures et couvre-chefs
 // peints par code. Repère : la créature regarde vers +Z, sa gauche est en +X.
 
@@ -1534,7 +1534,7 @@ const armPainter = (sleeve, skin, { cuff = null, glove = null, sleeveLen = 0.24 
 };
 
 /**
- * Personnage d'Élise : { legs, torso, head, arms } et pièces en plus. `torsoW` : carrure,
+ * Personnage d'Ελίζ : { legs, torso, head, arms } et pièces en plus. `torsoW` : carrure,
  * `gown` : peinture d'un bas de robe (robe d'audience, robe d'été) qui couvre le haut des jambes.
  */
 function person({ legPaint, torsoPaint, armPaint, headPaint, torsoW = 0.5, gown = null, gownLen = 0.5, extras = [] }) {
@@ -5398,7 +5398,7 @@ export function animateModel(model, s) {
       break;
     }
     case 'human': {
-      // Foule d'Élise : bras ballants ; le greffier porte ses dossiers à bout de bras ; l'avocat rédige.
+      // Foule d'Ελίζ : bras ballants ; le greffier porte ses dossiers à bout de bras ; l'avocat rédige.
       P.legL.rotation.x = swing; P.legR.rotation.x = -swing;
       const counsel = s.counsel ?? 0;
       if (model.def.carries) {

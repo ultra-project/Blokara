@@ -32,7 +32,7 @@ const MAX_SHOWN_ITEMS = 7;
 const OPEN_SPRING = { k: 70, c: 7.5 };
 const CLOSE_SPRING = { k: 120, c: 3 };
 
-/** Bloc ouvert avec une animation (coffres, malle, coffre piégé, cuivre, Élise, tonneau). */
+/** Bloc ouvert avec une animation (coffres, malle, coffre piégé, cuivre, Ελίζ, tonneau). */
 export function animatedContainer(num) {
   const d = BLOCK_DEFS[num];
   if (!d) return null;
@@ -47,7 +47,7 @@ const GLOWS = [
   [1.0, 0.5, 0.32],  // piégé : or rougeoyant
   [1.0, 0.66, 0.72], // malle : rose doré
   [1.0, 0.62, 0.3],  // cuivre : orange cuivré
-  [0.36, 1.0, 0.88], // Élise : turquoise
+  [0.36, 1.0, 0.88], // Ελίζ : turquoise
 ];
 const BARREL_GLOW = [1.0, 0.8, 0.45];
 

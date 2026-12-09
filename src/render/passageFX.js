@@ -6,7 +6,7 @@
 //  - Œil de Thémis : il s'élève en spirale vers sa cible, laisse une traînée d'or, s'arrête en
 //    tournant dans un anneau de carrés, puis retombe ou éclate en ses pixels.
 //  - Fruit de lyrette : même passage, en carrés lilas ; la lyrette qui pousse lâche des pétales carrés.
-//  - Cristal d'Élise : au-dessus de son socle, trois cubes emboîtés tournent sur des axes différents
+//  - Cristal d'Ελίζ : au-dessus de son socle, trois cubes emboîtés tournent sur des axes différents
 //    (arêtes de verre vert, cube translucide, cœur d'or) en flottant ; quand le Grand Contentieux est
 //    proche, un flot de carrés va du cœur au boss. Cassé : éclair, gerbe de carrés d'or et d'émeraude,
 //    éclats de verre, carré de choc qui s'étend.
@@ -154,7 +154,7 @@ export class PassageFX {
     for (let i = 0; i < 8; i++) this.sq(e.x + 0.5 + rnd(-0.4, 0.4), e.y + 0.7, e.z + 0.5 + rnd(-0.4, 0.4), 0, rnd(-0.2, 0.2), 0, rnd(1, 1.6), 0.05, [0.4, 0.3, 0.26], { grav: 1.2 });
   }
 
-  // --- Cristal d'Élise ------------------------------------------------------------------------------------
+  // --- Cristal d'Ελίζ ------------------------------------------------------------------------------------
 
   buildCrystal(x, y, z) {
     const group = new THREE.Group();
