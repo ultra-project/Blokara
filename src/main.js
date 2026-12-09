@@ -64,9 +64,12 @@ import { NETHER_LOOT_TABLES } from './world/structures/nether/index.js';
 const BIOME_NAMES = { ...SURFACE_BIOME_NAMES, ...NETHER_BIOME_NAMES_FR, ...ELISE_BIOME_NAMES_FR };
 const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...NETHER_LOOT_TABLES, ...ELISE_LOOT_TABLES };
 import { mulberry32 } from './world/noise.js';
+import { Intro } from './ui/Intro.js';
 import { DIMENSIONS, getDimension } from './world/dimensions.js';
 import { BLOCK } from './world/blocks.js';
 import { findNearbyPortal, findPortalSite, buildPortal, portalTypeOf, PORTAL_TYPES } from './gameplay/portal.js';
+// Animation d'ouverture : le logo se remplit d'eau pendant que le monde se prépare derrière.
+const intro = new Intro({ logoTarget: () => document.querySelector('#overlay .logo-img') });
 const OLD_BIOME_NAMES = {
   ocean: 'Océan', plage: 'Plage', plaines: 'Plaines', foret: 'Forêt', desert: 'Désert',
   plaines_enneigees: 'Plaines enneigées', montagnes: 'Montagnes',
@@ -823,6 +826,7 @@ function frame() {
     const worldProgress = world.spawnProgress(player.position);
     const progress = worldProgress * 0.8 + prep.progress * 0.2;
     title.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
+    intro.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
     if (worldProgress >= 1 && prep.finished && !player.frozen) {
       readyTime = (performance.now() - startTime) / 1000;
       title.setReady(meta?.player ? 'Reprendre' : 'Jouer');
@@ -954,4 +958,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chestAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { intro, enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chestAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
