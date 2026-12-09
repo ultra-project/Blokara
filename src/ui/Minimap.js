@@ -139,6 +139,7 @@ export class Minimap {
     if (t && t.version === chunk.version && t.startY === startY) return t.canvas;
     if (this.budget <= 0) return t?.canvas ?? null; // l'ancienne image en attendant
     this.budget--;
+    this.paints = (this.paints ?? 0) + 1; // la carte du monde sait ainsi quand se redessiner
     if (!t) {
       const canvas = document.createElement('canvas');
       canvas.width = canvas.height = S;

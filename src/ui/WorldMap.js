@@ -2,13 +2,18 @@
 // les créatures proches et le point de réapparition. Molette = zoom (vers le curseur), glisser =
 // déplacer, double-clic ou « Recentrer » = revenir sur le joueur. M ou Échap pour fermer.
 //
-// Elle réutilise les images de chunks de la minicarte : tout ce qui a été chargé pendant la partie
-// reste visible (zones explorées), même une fois le chunk déchargé.
+// La carte n'a pas de limite : au-delà des chunks chargés, le terrain est calculé depuis la seed
+// (mapPreview.js : relief, biomes, eau, forêts). Les chunks chargés pendant la partie (images de la
+// minicarte, avec arbres, structures et constructions) s'affichent par-dessus.
 import { CHUNK_SIZE as S } from '../world/constants.js';
 import { icon } from './icons.js';
+import { canPreview, previewPixels } from './mapPreview.js';
 
-export const MAP_ZOOM = { min: 0.5, max: 12, start: 3 }; // pixels (CSS) par bloc
+export const MAP_ZOOM = { min: 1, max: 12, start: 3 }; // pixels (CSS) par bloc
 const TILES_PER_FRAME = 24;
+const PREVIEW_MS = 7;          // temps de calcul des aperçus par image
+const MAX_PREVIEWS = 24000;    // aperçus gardés en mémoire
+const chunkKey = (cx, cz) => (cx + 32768) * 65536 + (cz + 32768);
 const BG = '#121826';
 
 /** Bloc du monde sous un point de l'écran (coordonnées CSS, relatives au centre du canvas). */
@@ -44,6 +49,7 @@ export class WorldMap {
     this.view = { x: 0, z: 0, zoom: MAP_ZOOM.start };
     this.follow = true; // suit le joueur tant qu'on n'a pas déplacé la carte
     this.cursor = null;
+    this.previews = new Map(); // aperçus calculés depuis la seed (chunks jamais chargés)
     root.innerHTML = `<canvas></canvas>
       <header class="wm-head chip"><span class="wm-badge">${icon('globe')}</span><strong>Carte</strong><span class="wm-dim"></span></header>
       <button class="close-btn wm-close" aria-label="Fermer">${icon('close')}</button>
@@ -127,6 +133,85 @@ export class WorldMap {
     this.dpr = dpr;
   }
 
+  /**
+   * Aperçus calculés depuis la seed pour les chunks visibles jamais chargés, du centre vers les
+   * bords, dans la limite de PREVIEW_MS par image. Plus on zoome, plus l'aperçu est fin.
+   * Renvoie true si de nouveaux aperçus ont été peints.
+   */
+  fillPreviews(x0, x1, z0, z1, zoom) {
+    const gen = this.world.generator;
+    if (!canPreview(gen)) return false;
+    const step = zoom >= 6 ? 1 : zoom >= 1.5 ? 2 : 4;
+    const sig = `${x0}|${x1}|${z0}|${z1}|${step}`;
+    if (sig === this.previewDone) return false; // tout l'écran est déjà calculé
+    const t0 = performance.now();
+    const ccx = (x0 + x1) >> 1, ccz = (z0 + z1) >> 1;
+    const R = Math.max(ccx - x0, x1 - ccx, ccz - z0, z1 - ccz) + 1;
+    let added = false;
+    for (let r = 0; r <= R; r++) {
+      for (let dx = -r; dx <= r; dx++) {
+        for (let dz = -r; dz <= r; dz++) {
+          if (Math.abs(dx) !== r && Math.abs(dz) !== r) continue; // seulement l'anneau
+          const cx = ccx + dx, cz = ccz + dz;
+          if (cx < x0 || cx > x1 || cz < z0 || cz > z1) continue;
+          const key = chunkKey(cx, cz);
+          const prev = this.previews.get(key);
+          if (prev && prev.step <= step) continue;
+          if (this.minimap.tiles.has(`${cx},${cz}`)) continue; // le vrai chunk est déjà connu
+          if (performance.now() - t0 > PREVIEW_MS) return added;
+          const n = S / step;
+          const c = prev?.canvas.width === n ? prev.canvas : document.createElement('canvas');
+          c.width = c.height = n;
+          c.getContext('2d').putImageData(new ImageData(previewPixels(gen, cx, cz, step), n, n), 0, 0);
+          this.previews.set(key, { canvas: c, step, cx, cz });
+          added = true;
+        }
+      }
+    }
+    this.previewDone = sig;
+    this.prunePreviews(ccx, ccz);
+    return added;
+  }
+
+  prunePreviews(ccx, ccz) {
+    if (this.previews.size <= MAX_PREVIEWS) return;
+    const far = [...this.previews].map(([key, t]) => [key, Math.max(Math.abs(t.cx - ccx), Math.abs(t.cz - ccz))])
+      .sort((a, b) => b[1] - a[1]);
+    for (let i = 0; this.previews.size > MAX_PREVIEWS * 0.85 && i < far.length; i++) this.previews.delete(far[i][0]);
+  }
+
+  /** Terrain (aperçus, puis vrais chunks par-dessus) dans le canvas `base`. */
+  drawBase(x0, x1, z0, z1, k) {
+    const W = this.canvas.width, Hc = this.canvas.height, view = this.view;
+    if (!this.base) this.base = document.createElement('canvas');
+    if (this.base.width !== W || this.base.height !== Hc) { this.base.width = W; this.base.height = Hc; }
+    const ctx = this.base.getContext('2d');
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.fillStyle = BG;
+    ctx.fillRect(0, 0, W, Hc);
+    ctx.imageSmoothingEnabled = false;
+    ctx.setTransform(k, 0, 0, k, W / 2 - view.x * k, Hc / 2 - view.z * k);
+    const pad = 1 / k; // un pixel de recouvrement : évite de fines lignes entre les chunks
+    for (const t of this.previews.values()) {
+      if (t.cx < x0 || t.cx > x1 || t.cz < z0 || t.cz > z1) continue;
+      ctx.drawImage(t.canvas, t.cx * S, t.cz * S, S + pad, S + pad);
+    }
+    for (const [key, t] of this.minimap.tiles) {
+      const [cx, cz] = t.pos ?? (t.pos = key.split(',').map(Number));
+      if (cx < x0 || cx > x1 || cz < z0 || cz > z1) continue;
+      ctx.drawImage(t.canvas, cx * S, cz * S, S + pad, S + pad);
+    }
+    // Quadrillage des chunks quand on est très près.
+    if (view.zoom >= 6) {
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.12)';
+      ctx.lineWidth = 1 / k;
+      ctx.beginPath();
+      for (let cx = x0; cx <= x1 + 1; cx++) { ctx.moveTo(cx * S, z0 * S); ctx.lineTo(cx * S, (z1 + 1) * S); }
+      for (let cz = z0; cz <= z1 + 1; cz++) { ctx.moveTo(x0 * S, cz * S); ctx.lineTo((x1 + 1) * S, cz * S); }
+      ctx.stroke();
+    }
+  }
+
   update() {
     if (!this.isOpen) return;
     this.resize();
@@ -144,29 +229,20 @@ export class WorldMap {
       if (chunk.ready) this.minimap.tile(chunk.cx, chunk.cz, startY);
     }
 
-    ctx.setTransform(1, 0, 0, 1, 0, 0);
-    ctx.fillStyle = BG;
-    ctx.fillRect(0, 0, W, Hc);
-    ctx.imageSmoothingEnabled = false;
-    ctx.setTransform(k, 0, 0, k, W / 2 - view.x * k, Hc / 2 - view.z * k);
     // Chunks visibles à l'écran.
     const x0 = Math.floor((view.x - W / 2 / k) / S), x1 = Math.floor((view.x + W / 2 / k) / S);
     const z0 = Math.floor((view.z - Hc / 2 / k) / S), z1 = Math.floor((view.z + Hc / 2 / k) / S);
-    const pad = 1 / k; // un pixel de recouvrement : évite de fines lignes entre les chunks
-    for (const [key, t] of this.minimap.tiles) {
-      const [cx, cz] = t.pos ?? (t.pos = key.split(',').map(Number));
-      if (cx < x0 || cx > x1 || cz < z0 || cz > z1) continue;
-      ctx.drawImage(t.canvas, cx * S, cz * S, S + pad, S + pad);
+    const added = this.fillPreviews(x0, x1, z0, z1, view.zoom);
+
+    // Le terrain n'est redessiné que s'il a changé (vue déplacée, nouveaux chunks) ; sinon on
+    // recopie l'image précédente et on ne redessine que les repères.
+    const sig = `${W}|${Hc}|${view.x}|${view.z}|${view.zoom}|${this.minimap.paints ?? 0}|${this.minimap.tiles.size}`;
+    if (added || sig !== this.baseSig) {
+      this.baseSig = sig;
+      this.drawBase(x0, x1, z0, z1, k);
     }
-    // Quadrillage des chunks quand on est très près.
-    if (view.zoom >= 6) {
-      ctx.strokeStyle = 'rgba(255, 255, 255, 0.12)';
-      ctx.lineWidth = 1 / k;
-      ctx.beginPath();
-      for (let cx = x0; cx <= x1 + 1; cx++) { ctx.moveTo(cx * S, z0 * S); ctx.lineTo(cx * S, (z1 + 1) * S); }
-      for (let cz = z0; cz <= z1 + 1; cz++) { ctx.moveTo(x0 * S, cz * S); ctx.lineTo((x1 + 1) * S, cz * S); }
-      ctx.stroke();
-    }
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.drawImage(this.base, 0, 0);
 
     // Repères dessinés à taille fixe (en pixels CSS), quel que soit le zoom.
     const toScreen = (x, z) => [W / 2 + (x - view.x) * k, Hc / 2 + (z - view.z) * k];

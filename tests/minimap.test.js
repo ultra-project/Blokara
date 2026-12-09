@@ -58,3 +58,23 @@ test('carte du monde : le zoom garde le bloc sous le curseur et reste borné', a
   assert.equal(zoomAt(view, 0, 0, 1000).zoom, MAP_ZOOM.max);
   assert.equal(zoomAt(view, 0, 0, 0.001).zoom, MAP_ZOOM.min);
 });
+
+test('carte du monde : aperçu calculé depuis la seed (océan bleu, terre non bleue)', async () => {
+  const { previewPixels, canPreview, PREVIEW_BLOCKS } = await import('../src/ui/mapPreview.js');
+  const { TerrainGenerator } = await import('../src/world/TerrainGenerator.js');
+  assert.ok(PREVIEW_BLOCKS.every(Boolean), 'feuillages connus');
+  const g = new TerrainGenerator(1234);
+  assert.ok(canPreview(g));
+  // Cherche une colonne d'océan et une de terre, puis vérifie leur couleur dans l'aperçu.
+  const o = {};
+  let sea = null, land = null;
+  for (let cx = -40; cx < 40 && !(sea && land); cx++) {
+    const h = g.sample(cx * 16, 0, o).h;
+    if (h < 50 && !sea) sea = cx;
+    if (h > 70 && !land) land = cx;
+  }
+  const px = (cx) => previewPixels(g, cx, 0, 4).slice(0, 3);
+  if (sea !== null) { const [r, , b] = px(sea); assert.ok(b > r, 'eau bleue'); }
+  if (land !== null) { const [r, gg, b] = px(land); assert.ok(!(b > r && b > gg), 'terre pas bleue'); }
+  assert.equal(previewPixels(g, 3, 5, 2).length, 8 * 8 * 4);
+});
