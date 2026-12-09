@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-canContinue()]] - `method` [EXTRACTED]
 - [[dot-canStart()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_9]] - `method` [EXTRACTED]
+- [[dot-constructor()_8]] - `method` [EXTRACTED]
 - [[dot-start()_2]] - `method` [EXTRACTED]
 - [[dot-stop()_2]] - `method` [EXTRACTED]
 - [[dot-tick()_3]] - `method` [EXTRACTED]

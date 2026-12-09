@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "offline.js"
-location: "L146"
+community: "introWater.js"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[rng()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

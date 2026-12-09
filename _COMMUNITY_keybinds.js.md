@@ -10,7 +10,7 @@ members: 31
 ## Members
 - [[dot-active()_3]] - code - src/ui/Tutorial.js
 - [[dot-advanceIfDone()]] - code - src/ui/Tutorial.js
-- [[dot-constructor()_86]] - code - src/ui/Tutorial.js
+- [[dot-constructor()_90]] - code - src/ui/Tutorial.js
 - [[dot-finish()_3]] - code - src/ui/Tutorial.js
 - [[dot-read()]] - code - src/ui/Tutorial.js
 - [[dot-render()_7]] - code - src/ui/Tutorial.js

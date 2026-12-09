@@ -19,7 +19,7 @@ tags:
 - [[dot-startYFor()]] - `method` [EXTRACTED]
 - [[dot-tile()]] - `method` [EXTRACTED]
 - [[dot-toggleSize()]] - `method` [EXTRACTED]
-- [[dot-update()_13]] - `method` [EXTRACTED]
+- [[dot-update()_12]] - `method` [EXTRACTED]
 - [[Minimap.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

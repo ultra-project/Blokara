@@ -1,25 +1,23 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "portalOpening.js"
-location: "L374"
+community: "simulation-hooks.js"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/simulation-hooksjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[dot-once()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
+- [[dot-monsterNear()]] - `calls` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[dot-wake()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[canSleepAt()]] - `calls` [EXTRACTED]
+- [[dayTicks()]] - `calls` [EXTRACTED]
+- [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

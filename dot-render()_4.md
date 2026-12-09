@@ -12,7 +12,7 @@ tags:
 # .render()
 
 ## Connections
-- [[dot-update()_5]] - `calls` [INFERRED]
+- [[dot-update()_4]] - `calls` [INFERRED]
 - [[Vehicle]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/tick

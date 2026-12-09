@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "survie.test.js"
-location: "L53"
+community: "spritePixels"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[orbTexture()]] - `calls` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

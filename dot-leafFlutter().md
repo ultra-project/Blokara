@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-burst()]] - `calls` [EXTRACTED]
 - [[dot-impact()]] - `calls` [EXTRACTED]
-- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[dot-updateFall()]] - `calls` [EXTRACTED]
 - [[dot-worldPos()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]

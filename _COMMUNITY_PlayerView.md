@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # PlayerView
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 ## Members
 - [[dot-applyBlastShake()]] - code - src/player/PlayerView.js
@@ -20,7 +20,7 @@ members: 25
 - [[dot-reachIntoChest()]] - code - src/player/PlayerView.js
 - [[dot-resize()_1]] - code - src/player/PlayerView.js
 - [[dot-startSwing()]] - code - src/player/PlayerView.js
-- [[dot-update()_23]] - code - src/player/PlayerView.js
+- [[dot-update()_22]] - code - src/player/PlayerView.js
 - [[dot-updateBow1()]] - code - src/player/PlayerView.js
 - [[dot-updateBow3()]] - code - src/player/PlayerView.js
 - [[dot-updateCamera()_1]] - code - src/player/PlayerView.js
@@ -29,10 +29,11 @@ members: 25
 - [[dot-updatePose()]] - code - src/player/PlayerView.js
 - [[PlayerView]] - code - src/player/PlayerView.js
 - [[ease()]] - code - src/player/PlayerView.js
+- [[isEnchanted()]] - code - src/render/enchantGlint.js
 - [[isRummaged()]] - code - src/player/PlayerView.js
-- [[releaseFollow()]] - code - src/player/weaponAnim.js
 - [[rummageGrab()]] - code - src/player/PlayerView.js
 - [[smooth()_5]] - code - src/player/PlayerView.js
+- [[tintArmor()]] - code - src/player/armorModel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,19 +43,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_PlayerView.js]]
-- 5 edges to [[_COMMUNITY_buildModel]]
+- 19 edges to [[_COMMUNITY_PlayerView.js]]
+- 8 edges to [[_COMMUNITY_buildModel]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_armorModel.js]]
+- 2 edges to [[_COMMUNITY_player.test.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_ChestAnimations]]
 - 1 edge to [[_COMMUNITY_Quality.js]]
+- 1 edge to [[_COMMUNITY_ItemEntity]]
 - 1 edge to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_animateModel]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_enchantFX.test.js]]
 
 ## Top bridge nodes
+- [[isEnchanted()]] - degree 8, connects to 5 communities
 - [[PlayerView]] - degree 25, connects to 4 communities
-- [[dot-update()_23]] - degree 12, connects to 3 communities
-- [[dot-updateModel()]] - degree 10, connects to 3 communities
+- [[dot-updateModel()]] - degree 10, connects to 4 communities
+- [[dot-update()_22]] - degree 12, connects to 3 communities
 - [[dot-updateHand()]] - degree 12, connects to 2 communities
-- [[dot-constructor()_92]] - degree 6, connects to 2 communities

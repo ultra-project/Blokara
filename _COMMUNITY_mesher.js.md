@@ -106,7 +106,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_itemsicons.js]]
 - 5 edges to [[_COMMUNITY_heldItem.js]]
 - 5 edges to [[_COMMUNITY_treeFall.js]]
-- 5 edges to [[_COMMUNITY_water.js]]
+- 5 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 3 edges to [[_COMMUNITY_blockIndex]]
 - 3 edges to [[_COMMUNITY_fire.js]]
 - 3 edges to [[_COMMUNITY_mobilier.js]]

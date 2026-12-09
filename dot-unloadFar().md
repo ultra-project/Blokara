@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-dispose()_2]] - `calls` [INFERRED]
 - [[dot-invalidateChunkCache()]] - `calls` [EXTRACTED]
-- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_9]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

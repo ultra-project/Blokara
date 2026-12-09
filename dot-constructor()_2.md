@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "surroundings.js"
-location: "L40"
+community: "Vitals"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/Vitals
 ---
 
 # .constructor()
 
 ## Connections
-- [[Surroundings]] - `method` [EXTRACTED]
-- [[buildKindTable()]] - `calls` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/Vitals

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-hard()]] - `calls` [EXTRACTED]
 - [[dot-killFrag()]] - `calls` [EXTRACTED]
-- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/treeFalljs

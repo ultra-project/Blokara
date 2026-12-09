@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "armorModel.js"
+community: "player.test.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/playertestjs
 ---
 
 # grainTexture()
@@ -15,4 +15,4 @@ tags:
 - [[applyArmor()]] - `calls` [EXTRACTED]
 - [[armorModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/playertestjs

@@ -9,13 +9,13 @@ members: 37
 
 ## Members
 - [[dot-animateStage()]] - code - src/ui/Intro.js
-- [[dot-constructor()_75]] - code - src/ui/Intro.js
-- [[dot-constructor()_76]] - code - src/ui/introWater.js
+- [[dot-constructor()_76]] - code - src/ui/Intro.js
+- [[dot-constructor()_77]] - code - src/ui/introWater.js
 - [[dot-finish()_2]] - code - src/ui/Intro.js
 - [[dot-frame()]] - code - src/ui/Intro.js
 - [[dot-level()]] - code - src/ui/introWater.js
 - [[dot-paint()]] - code - src/ui/introWater.js
-- [[dot-place()_1]] - code - src/ui/Intro.js
+- [[dot-place()_2]] - code - src/ui/Intro.js
 - [[dot-setProgress()]] - code - src/ui/Intro.js
 - [[dot-skip()_1]] - code - src/ui/Intro.js
 - [[dot-start()_28]] - code - src/ui/Intro.js
@@ -44,7 +44,7 @@ members: 37
 - [[introWater.js]] - code - src/ui/introWater.js
 - [[phase()_1]] - code - src/ui/introWater.js
 - [[rng()_3]] - code - src/ui/introWater.js
-- [[smooth()_1]] - code - src/ui/introWater.js
+- [[smooth()_2]] - code - src/ui/introWater.js
 
 ## Live Query (requires Dataview plugin)
 

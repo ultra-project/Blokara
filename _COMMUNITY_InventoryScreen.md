@@ -16,7 +16,7 @@ members: 32
 - [[dot-clickBook()]] - code - src/ui/InventoryScreen.js
 - [[dot-clickCreative()]] - code - src/ui/InventoryScreen.js
 - [[dot-close()_6]] - code - src/ui/InventoryScreen.js
-- [[dot-constructor()_80]] - code - src/ui/InventoryScreen.js
+- [[dot-constructor()_84]] - code - src/ui/InventoryScreen.js
 - [[dot-fit()]] - code - src/ui/InventoryScreen.js
 - [[dot-invRef()]] - code - src/ui/InventoryScreen.js
 - [[dot-isOpen()_7]] - code - src/ui/InventoryScreen.js
@@ -57,7 +57,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_getItem]]
 - 3 edges to [[_COMMUNITY_Menus.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_animateModel]]
+- 1 edge to [[_COMMUNITY_ItemPreview]]
 - 1 edge to [[_COMMUNITY_fonctionnels.test.js]]
 - 1 edge to [[_COMMUNITY_commands.js]]
 - 1 edge to [[_COMMUNITY_Quality.js]]

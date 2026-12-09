@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[dot-clickSlot()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_80]] - `calls` [EXTRACTED]
+- [[dot-constructor()_84]] - `calls` [EXTRACTED]
 - [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 

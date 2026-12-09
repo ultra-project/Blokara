@@ -17,6 +17,6 @@ tags:
 - [[easeInOut()_1]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]
 - [[phase()_1]] - `calls` [EXTRACTED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[smooth()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

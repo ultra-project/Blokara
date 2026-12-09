@@ -8,9 +8,9 @@ members: 23
 **Members:** 23 nodes
 
 ## Members
-- [[dot-constructor()_98]] - code - src/render/leashes.js
+- [[dot-constructor()_95]] - code - src/render/leashes.js
 - [[dot-put()]] - code - src/render/leashes.js
-- [[dot-update()_25]] - code - src/render/leashes.js
+- [[dot-update()_24]] - code - src/render/leashes.js
 - [[ENTITY_TICKERS]] - code - src/entity/hooks.js
 - [[KNOT]] - code - src/render/leashes.js
 - [[LEASH_BREAK]] - code - src/gameplay/attelage.js

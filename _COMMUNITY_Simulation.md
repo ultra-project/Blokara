@@ -9,7 +9,7 @@ members: 32
 
 ## Members
 - [[dot-areaReady()]] - code - src/world/simulation.js
-- [[dot-constructor()_81]] - code - src/world/simulation.js
+- [[dot-constructor()_85]] - code - src/world/simulation.js
 - [[dot-destroyBlock()]] - code - src/world/simulation.js
 - [[dot-flowCosts()]] - code - src/world/simulation.js
 - [[dot-get()_3]] - code - src/world/simulation.js
@@ -51,7 +51,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_behaviors.js]]
 - 5 edges to [[_COMMUNITY_World]]
-- 1 edge to [[_COMMUNITY_LightEngine]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes

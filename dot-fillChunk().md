@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator"
+community: "blockIndex"
 location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/blockIndex
 ---
 
 # .fillChunk()
@@ -24,8 +24,8 @@ tags:
 - [[dot-vein()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()]] - `calls` [INFERRED]
+- [[chunk()_1]] - `calls` [INFERRED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/blockIndex

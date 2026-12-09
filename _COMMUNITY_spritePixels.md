@@ -8,7 +8,7 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[dot-constructor()_113]] - code - src/items/icons.js
+- [[dot-constructor()_111]] - code - src/items/icons.js
 - [[dot-disc()]] - code - src/items/icons.js
 - [[dot-has()]] - code - src/items/icons.js
 - [[dot-line()]] - code - src/items/icons.js

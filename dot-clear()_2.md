@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: ".tick"
-location: "L1863"
+community: "treeFall.js"
+location: "L636"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/treeFalljs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-detach()_1]] - `calls` [INFERRED]
-- [[dot-detach()_2]] - `calls` [INFERRED]
-- [[dot-restore()_2]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

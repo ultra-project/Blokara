@@ -26,16 +26,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_buildModel]]
 - 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 3 edges to [[_COMMUNITY_buildModel]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
 - 1 edge to [[_COMMUNITY_events.js]]
 - 1 edge to [[_COMMUNITY_dot-tick]]
 - 1 edge to [[_COMMUNITY_ChestAnimations]]
+- 1 edge to [[_COMMUNITY_PlayerView]]
 
 ## Top bridge nodes
 - [[ItemEntity]] - degree 12, connects to 4 communities
-- [[dot-buildMeshes()]] - degree 7, connects to 1 community
+- [[dot-buildMeshes()]] - degree 7, connects to 2 communities
 - [[dot-applyLight()]] - degree 4, connects to 1 community
 - [[dot-disposeMeshes()]] - degree 3, connects to 1 community
 - [[round2()]] - degree 2, connects to 1 community

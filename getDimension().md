@@ -12,7 +12,7 @@ tags:
 # getDimension()
 
 ## Connections
-- [[dot-constructor()_96]] - `calls` [EXTRACTED]
+- [[dot-constructor()_70]] - `calls` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[dimensions.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

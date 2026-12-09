@@ -12,7 +12,7 @@ tags:
 # .rebuild()
 
 ## Connections
-- [[dot-constructor()_121]] - `calls` [EXTRACTED]
+- [[dot-constructor()_120]] - `calls` [EXTRACTED]
 - [[dot-reset()_5]] - `calls` [EXTRACTED]
 - [[dot-set()_6]] - `calls` [EXTRACTED]
 - [[Keybinds]] - `method` [EXTRACTED]

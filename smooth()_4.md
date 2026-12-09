@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "water.js"
-location: "L15"
+community: "TerrainGenerator"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/TerrainGenerator
 ---
 
 # smooth()
 
 ## Connections
-- [[cavernBoost()]] - `calls` [EXTRACTED]
-- [[water.js]] - `contains` [EXTRACTED]
+- [[dot-sample()]] - `calls` [EXTRACTED]
+- [[TerrainGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-tick()_43]] - `calls` [EXTRACTED]
-- [[dot-update()_10]] - `calls` [INFERRED]
+- [[dot-update()_9]] - `calls` [INFERRED]
 - [[Simulation]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Simulation

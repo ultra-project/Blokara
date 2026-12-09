@@ -2,7 +2,7 @@
 source_file: "src/entity/ai-profondeurs.js"
 type: "code"
 community: "Mob.js"
-location: "L37"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[GuetteurGoal]] - `method` [EXTRACTED]
+- [[GustGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

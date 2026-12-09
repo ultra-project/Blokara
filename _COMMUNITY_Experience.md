@@ -9,7 +9,7 @@ members: 17
 
 ## Members
 - [[dot-add()_4]] - code - src/gameplay/xp.js
-- [[dot-constructor()_116]] - code - src/gameplay/xp.js
+- [[dot-constructor()_117]] - code - src/gameplay/xp.js
 - [[dot-dropOnDeath()]] - code - src/gameplay/xp.js
 - [[dot-progress()_1]] - code - src/gameplay/xp.js
 - [[dot-reseed()]] - code - src/gameplay/xp.js

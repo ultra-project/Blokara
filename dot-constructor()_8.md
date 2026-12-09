@@ -2,7 +2,7 @@
 source_file: "src/entity/ai-illageois.js"
 type: "code"
 community: "Mob.js"
-location: "L16"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

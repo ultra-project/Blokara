@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
 community: "survie.test.js"
-location: "L57"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/survietestjs

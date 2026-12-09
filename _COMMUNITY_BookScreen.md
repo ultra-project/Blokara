@@ -9,7 +9,7 @@ members: 17
 
 ## Members
 - [[dot-close()_9]] - code - src/ui/BookScreen.js
-- [[dot-constructor()_115]] - code - src/ui/BookScreen.js
+- [[dot-constructor()_116]] - code - src/ui/BookScreen.js
 - [[dot-done()]] - code - src/ui/BookScreen.js
 - [[dot-isOpen()_9]] - code - src/ui/BookScreen.js
 - [[dot-onClose()_5]] - code - src/ui/BookScreen.js
@@ -41,6 +41,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[BookScreen.js]] - degree 12, connects to 3 communities
 - [[BookScreen]] - degree 14, connects to 1 community
-- [[dot-constructor()_115]] - degree 8, connects to 1 community
+- [[dot-constructor()_116]] - degree 8, connects to 1 community
 - [[dot-showSign()]] - degree 5, connects to 1 community
 - [[dot-render()_10]] - degree 4, connects to 1 community

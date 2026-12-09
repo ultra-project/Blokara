@@ -10,8 +10,8 @@ members: 35
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
 - [[dot-build()]] - code - src/audio/ambience.js
-- [[dot-constructor()_77]] - code - src/audio/ambience.js
-- [[dot-update()_15]] - code - src/audio/ambience.js
+- [[dot-constructor()_80]] - code - src/audio/ambience.js
+- [[dot-update()_14]] - code - src/audio/ambience.js
 - [[ALIASES]] - code - src/audio/mobVoices.js
 - [[Ambience]] - code - src/audio/ambience.js
 - [[BIG_FIRE]] - code - src/audio/ambience.js
@@ -39,7 +39,7 @@ members: 35
 - [[rumbleSound()]] - code - src/audio/ambience.js
 - [[shape()]] - code - src/audio/mobVoices.js
 - [[shared()]] - code - src/audio/synth.js
-- [[smooth()_2]] - code - src/audio/ambience.js
+- [[smooth()_3]] - code - src/audio/ambience.js
 - [[vocal()]] - code - src/audio/mobVoices.js
 - [[voiceKeyFor()]] - code - src/audio/mobVoices.js
 - [[waterfallLevel()]] - code - src/audio/ambience.js
@@ -56,7 +56,7 @@ SORT file.name ASC
 - 14 edges to [[_COMMUNITY_audio.test.js]]
 - 7 edges to [[_COMMUNITY_portalOpening.js]]
 - 7 edges to [[_COMMUNITY_music.js]]
-- 2 edges to [[_COMMUNITY_water.js]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 2 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_behaviors.js]]
 

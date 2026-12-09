@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-areaReady()]] - `method` [EXTRACTED]
-- [[dot-constructor()_96]] - `calls` [EXTRACTED]
-- [[dot-constructor()_81]] - `method` [EXTRACTED]
+- [[dot-constructor()_70]] - `calls` [EXTRACTED]
+- [[dot-constructor()_85]] - `method` [EXTRACTED]
 - [[dot-destroyBlock()]] - `method` [EXTRACTED]
 - [[dot-flowCosts()]] - `method` [EXTRACTED]
 - [[dot-get()_3]] - `method` [EXTRACTED]

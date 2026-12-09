@@ -1,11 +1,11 @@
 ---
 type: community
-members: 50
+members: 51
 ---
 
 # World
 
-**Members:** 50 nodes
+**Members:** 51 nodes
 
 ## Members
 - [[dot-applyMesh()]] - code - src/world/Chunk.js
@@ -16,6 +16,7 @@ members: 50
 - [[dot-disposeMeshes()_1]] - code - src/world/Chunk.js
 - [[dot-flushLight()]] - code - src/world/World.js
 - [[dot-getChunk()]] - code - src/world/World.js
+- [[dot-getLocal()]] - code - src/world/Chunk.js
 - [[dot-invalidateChunkCache()]] - code - src/world/World.js
 - [[dot-isChunkReadyAt()]] - code - src/world/World.js
 - [[dot-key()]] - code - src/world/World.js
@@ -37,7 +38,7 @@ members: 50
 - [[dot-takeUnsaved()]] - code - src/world/World.js
 - [[dot-tryMesh()]] - code - src/world/World.js
 - [[dot-unloadFar()]] - code - src/world/World.js
-- [[dot-update()_10]] - code - src/world/World.js
+- [[dot-update()_9]] - code - src/world/World.js
 - [[dot-updateShaders()]] - code - src/world/World.js
 - [[Chunk]] - code - src/world/Chunk.js
 - [[World]] - code - src/world/World.js
@@ -69,21 +70,22 @@ SORT file.name ASC
 ## Connections to other communities
 - 32 edges to [[_COMMUNITY_blocks.js]]
 - 12 edges to [[_COMMUNITY_blockIndex]]
-- 9 edges to [[_COMMUNITY_LightEngine]]
 - 7 edges to [[_COMMUNITY_fonctionnels.test.js]]
 - 7 edges to [[_COMMUNITY_survie.test.js]]
+- 7 edges to [[_COMMUNITY_LightEngine]]
 - 5 edges to [[_COMMUNITY_blockAnimations.test.js]]
 - 5 edges to [[_COMMUNITY_behaviors.js]]
 - 5 edges to [[_COMMUNITY_Simulation]]
 - 4 edges to [[_COMMUNITY_blocs.test.js]]
 - 4 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
 - 1 edge to [[_COMMUNITY_voltite-machines.js]]
 
 ## Top bridge nodes
-- [[World]] - degree 52, connects to 10 communities
-- [[Chunk]] - degree 31, connects to 7 communities
+- [[World]] - degree 52, connects to 11 communities
 - [[computeChunkLight()]] - degree 24, connects to 7 communities
+- [[Chunk]] - degree 31, connects to 6 communities
 - [[dot-setBlock()]] - degree 11, connects to 3 communities
 - [[makeWorld()_8]] - degree 9, connects to 3 communities

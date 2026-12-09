@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "three"
-location: "L95"
+community: "survie.test.js"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/survietestjs
 ---
 
 # .update()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/survietestjs

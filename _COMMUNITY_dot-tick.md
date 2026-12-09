@@ -12,7 +12,7 @@ members: 59
 - [[dot-attach()_1]] - code - src/entity/PrimedDynamite.js
 - [[dot-attach()_2]] - code - src/entity/Vehicle.js
 - [[dot-center()]] - code - src/entity/PrimedDynamite.js
-- [[dot-clear()_2]] - code - src/entity/EntityManager.js
+- [[dot-clear()_3]] - code - src/entity/EntityManager.js
 - [[dot-collides()]] - code - src/entity/Body.js
 - [[dot-computePaths()]] - code - src/entity/EntityManager.js
 - [[dot-constructor()_36]] - code - src/entity/Body.js
@@ -33,7 +33,7 @@ members: 59
 - [[dot-render()_3]] - code - src/entity/PrimedDynamite.js
 - [[dot-render()_4]] - code - src/entity/Vehicle.js
 - [[dot-restore()_2]] - code - src/entity/EntityManager.js
-- [[dot-scan()_1]] - code - src/entity/Body.js
+- [[dot-scan()]] - code - src/entity/Body.js
 - [[dot-seat()_1]] - code - src/entity/Vehicle.js
 - [[dot-separate()]] - code - src/entity/EntityManager.js
 - [[dot-serialize()_2]] - code - src/entity/EntityManager.js
@@ -46,7 +46,7 @@ members: 59
 - [[dot-tick()_24]] - code - src/entity/Vehicle.js
 - [[dot-tickBoat()]] - code - src/entity/Vehicle.js
 - [[dot-tickCart()]] - code - src/entity/Vehicle.js
-- [[dot-update()_5]] - code - src/entity/EntityManager.js
+- [[dot-update()_4]] - code - src/entity/EntityManager.js
 - [[Body]] - code - src/entity/Body.js
 - [[CHAIN_FUSE]] - code - src/entity/PrimedDynamite.js
 - [[DYNAMITE_FUSE]] - code - src/entity/PrimedDynamite.js
@@ -83,13 +83,12 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_blocks.js]]
 - 5 edges to [[_COMMUNITY_dynamite.test.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_buildModel]]
 - 1 edge to [[_COMMUNITY_ItemEntity]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_specials.js]]
 - 1 edge to [[_COMMUNITY_ai.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_buildModel]]
-- 1 edge to [[_COMMUNITY_animateModel]]
 - 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes

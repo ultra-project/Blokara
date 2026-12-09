@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-clockText()]] - `method` [EXTRACTED]
-- [[dot-constructor()_114]] - `method` [EXTRACTED]
+- [[dot-constructor()_112]] - `method` [EXTRACTED]
 - [[dot-dayFraction()]] - `method` [EXTRACTED]
 - [[dot-moonPhase()]] - `method` [EXTRACTED]
 - [[dot-ticks()]] - `method` [EXTRACTED]
-- [[dot-update()_33]] - `method` [EXTRACTED]
+- [[dot-update()_32]] - `method` [EXTRACTED]
 - [[DayCycle.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

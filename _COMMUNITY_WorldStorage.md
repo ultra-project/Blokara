@@ -9,7 +9,7 @@ members: 16
 
 ## Members
 - [[dot-chunkKey()]] - code - src/storage/WorldStorage.js
-- [[dot-constructor()_120]] - code - src/storage/WorldStorage.js
+- [[dot-constructor()_119]] - code - src/storage/WorldStorage.js
 - [[dot-deleteWorld()]] - code - src/storage/WorldStorage.js
 - [[dot-listChunks()]] - code - src/storage/WorldStorage.js
 - [[dot-listWorlds()]] - code - src/storage/WorldStorage.js

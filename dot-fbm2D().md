@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "NetherGenerator"
+community: "blockIndex"
 location: "L122"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/NetherGenerator
+  - community/blockIndex
 ---
 
 # .fbm2D()
@@ -18,4 +18,4 @@ tags:
 - [[dot-sample()]] - `calls` [INFERRED]
 - [[SimplexNoise]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/NetherGenerator
+#graphify/code #graphify/INFERRED #community/blockIndex

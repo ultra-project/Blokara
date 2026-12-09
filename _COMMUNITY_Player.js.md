@@ -20,7 +20,7 @@ members: 70
 - [[SPEED]] - code - src/player/Player.js
 - [[TIER_LEVEL]] - code - src/gameplay/crafting.js
 - [[Vitals.js]] - code - src/player/Vitals.js
-- [[addEventListener()]] - code - tests/hitbox.test.js
+- [[addEventListener()_1]] - code - tests/hitbox.test.js
 - [[armor.js]] - code - src/player/armor.js
 - [[armorEnchantReduction()]] - code - src/gameplay/enchanting.js
 - [[armorStats()]] - code - src/player/armor.js
@@ -111,17 +111,16 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_voltite.js]]
 - 3 edges to [[_COMMUNITY_maxStack]]
 - 3 edges to [[_COMMUNITY_dot-updateTarget]]
+- 3 edges to [[_COMMUNITY_player.test.js]]
 - 2 edges to [[_COMMUNITY_mesher.js]]
 - 2 edges to [[_COMMUNITY_dot-constructor]]
 - 2 edges to [[_COMMUNITY_commands.js]]
 - 2 edges to [[_COMMUNITY_keybinds.js]]
-- 2 edges to [[_COMMUNITY_armorModel.js]]
 - 1 edge to [[_COMMUNITY_Keybinds]]
 - 1 edge to [[_COMMUNITY_Experience]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_animateModel]]
 
 ## Top bridge nodes
 - [[Player.js]] - degree 90, connects to 25 communities

@@ -12,7 +12,7 @@ tags:
 # .moodFor()
 
 ## Connections
-- [[dot-update()_22]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/musicjs

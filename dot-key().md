@@ -12,7 +12,7 @@ tags:
 # .key()
 
 ## Connections
-- [[dot-constructor()_96]] - `calls` [EXTRACTED]
+- [[dot-constructor()_70]] - `calls` [EXTRACTED]
 - [[dot-dispatch()]] - `calls` [EXTRACTED]
 - [[dot-getBlock()]] - `calls` [EXTRACTED]
 - [[dot-getChunk()]] - `calls` [EXTRACTED]

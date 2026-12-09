@@ -9,10 +9,10 @@ members: 17
 
 ## Members
 - [[dot-build()_4]] - code - src/render/blockDecor.js
-- [[dot-constructor()_117]] - code - src/render/blockDecor.js
+- [[dot-constructor()_118]] - code - src/render/blockDecor.js
 - [[dot-dispose()_6]] - code - src/render/blockDecor.js
 - [[dot-lightAt()_4]] - code - src/render/blockDecor.js
-- [[dot-update()_34]] - code - src/render/blockDecor.js
+- [[dot-update()_33]] - code - src/render/blockDecor.js
 - [[BlockDecor]] - code - src/render/blockDecor.js
 - [[DECOR_MODELS]] - code - src/render/blockDecor.js
 - [[MOTIFS]] - code - src/render/blockDecor.js

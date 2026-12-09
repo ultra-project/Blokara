@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "NetherGenerator"
+community: "blockIndex"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/blockIndex
 ---
 
 # SimplexNoise
 
 ## Connections
-- [[dot-constructor()_87]] - `calls` [EXTRACTED]
-- [[dot-constructor()_89]] - `calls` [EXTRACTED]
-- [[dot-constructor()_88]] - `method` [EXTRACTED]
+- [[dot-constructor()_78]] - `calls` [EXTRACTED]
+- [[dot-constructor()_115]] - `calls` [EXTRACTED]
+- [[dot-constructor()_79]] - `method` [EXTRACTED]
 - [[dot-fbm2D()]] - `method` [EXTRACTED]
 - [[dot-noise2D()]] - `method` [EXTRACTED]
 - [[dot-noise3D()]] - `method` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[noise.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -9,7 +9,7 @@ members: 9
 
 ## Members
 - [[dot-addOverlay()]] - code - src/render/PostFX.js
-- [[dot-constructor()_25]] - code - src/render/PostFX.js
+- [[dot-constructor()_24]] - code - src/render/PostFX.js
 - [[dot-render()_1]] - code - src/render/PostFX.js
 - [[dot-setQuality()]] - code - src/render/PostFX.js
 - [[dot-setSize()]] - code - src/render/PostFX.js

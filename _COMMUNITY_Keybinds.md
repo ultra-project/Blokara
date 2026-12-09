@@ -9,7 +9,7 @@ members: 15
 
 ## Members
 - [[dot-codesFor()]] - code - src/input/keybinds.js
-- [[dot-constructor()_121]] - code - src/input/keybinds.js
+- [[dot-constructor()_120]] - code - src/input/keybinds.js
 - [[dot-emit()]] - code - src/input/keybinds.js
 - [[dot-get()_6]] - code - src/input/keybinds.js
 - [[dot-isDefault()]] - code - src/input/keybinds.js
@@ -41,5 +41,5 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[Keybinds]] - degree 21, connects to 5 communities
 - [[dot-reset()_5]] - degree 5, connects to 1 community
-- [[dot-constructor()_121]] - degree 4, connects to 1 community
+- [[dot-constructor()_120]] - degree 4, connects to 1 community
 - [[dot-label()]] - degree 3, connects to 1 community

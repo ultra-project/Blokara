@@ -12,7 +12,7 @@ tags:
 # .put()
 
 ## Connections
-- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
 - [[LeashRenderer]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/attelagejs

@@ -12,7 +12,7 @@ tags:
 # saveOptions()
 
 ## Connections
-- [[dot-constructor()_106]] - `calls` [EXTRACTED]
+- [[dot-constructor()_105]] - `calls` [EXTRACTED]
 - [[dot-set()_3]] - `calls` [EXTRACTED]
 - [[Options.js]] - `contains` [EXTRACTED]
 

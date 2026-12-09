@@ -14,10 +14,10 @@ members: 91
 - [[COMPOST_READY]] - code - src/gameplay/farming.js
 - [[CROPS]] - code - src/gameplay/simulation-hooks.js
 - [[DEFAULT_SIM_DISTANCE]] - code - src/world/simulation.js
-- [[DX_1]] - code - src/world/simulation.js
-- [[DZ_1]] - code - src/world/simulation.js
+- [[DX_2]] - code - src/world/simulation.js
+- [[DZ_2]] - code - src/world/simulation.js
 - [[ESSENCES_2]] - code - tests/nature.test.js
-- [[FLOWERS_1]] - code - tests/nature.test.js
+- [[FLOWERS]] - code - tests/nature.test.js
 - [[FLUID]] - code - src/world/simulation.js
 - [[GRAVITY_DELAY]] - code - src/world/simulation.js
 - [[HARDENS]] - code - src/world/simulation.js
@@ -125,28 +125,28 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_World]]
 - 4 edges to [[_COMMUNITY_portalOpening.js]]
 - 4 edges to [[_COMMUNITY_blockAnimations.test.js]]
+- 3 edges to [[_COMMUNITY_buildModel]]
 - 3 edges to [[_COMMUNITY_fire.js]]
 - 3 edges to [[_COMMUNITY_voltite.js]]
 - 3 edges to [[_COMMUNITY_blockReader.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
 - 2 edges to [[_COMMUNITY_offline.js]]
 - 2 edges to [[_COMMUNITY_profondeurs.js]]
 - 2 edges to [[_COMMUNITY_attelage.js]]
 - 2 edges to [[_COMMUNITY_voltite-machines.js]]
-- 2 edges to [[_COMMUNITY_animateModel]]
 - 2 edges to [[_COMMUNITY_DayCycle.js]]
 - 1 edge to [[_COMMUNITY_TerrainGenerator]]
 - 1 edge to [[_COMMUNITY_treeFall.js]]
 - 1 edge to [[_COMMUNITY_structuresindex.js]]
-- 1 edge to [[_COMMUNITY_buildModel]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
 - 1 edge to [[_COMMUNITY_spritePixels]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 
 ## Top bridge nodes
 - [[behaviors.js]] - degree 81, connects to 19 communities
-- [[nature.test.js]] - degree 55, connects to 15 communities
+- [[nature.test.js]] - degree 55, connects to 14 communities
 - [[registerUse()]] - degree 15, connects to 10 communities
 - [[simulation.test.js]] - degree 51, connects to 9 communities
 - [[stateOf()]] - degree 23, connects to 6 communities

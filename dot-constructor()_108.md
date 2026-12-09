@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "three"
-location: "L9"
+community: "survie.test.js"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/survietestjs

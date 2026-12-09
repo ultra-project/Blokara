@@ -1,12 +1,12 @@
 ---
 source_file: "tests/water.test.js"
 type: "code"
-community: "water.js"
+community: "TerrainGenerator.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/TerrainGeneratorjs
 ---
 
 # water.test.js
@@ -23,6 +23,7 @@ tags:
 - [[WATER_FALLING]] - `imports` [EXTRACTED]
 - [[WATER_FALL_FLAG]] - `imports` [EXTRACTED]
 - [[WATER_FOAM_FLAG]] - `imports` [EXTRACTED]
+- [[WaterMaterial.js]] - `imports_from` [EXTRACTED]
 - [[WaterfallFX]] - `imports` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[aquiferAt()]] - `imports` [EXTRACTED]
@@ -30,9 +31,10 @@ tags:
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildChunkMesh()]] - `imports` [EXTRACTED]
-- [[cache_8]] - `contains` [EXTRACTED]
-- [[chunk()_5]] - `contains` [EXTRACTED]
+- [[cache_7]] - `contains` [EXTRACTED]
+- [[chunk()]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
+- [[createWaterMaterial()]] - `calls` [EXTRACTED]
 - [[g_3]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
@@ -42,4 +44,4 @@ tags:
 - [[waterfallLevel()]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

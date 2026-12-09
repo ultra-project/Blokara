@@ -9,7 +9,7 @@ members: 33
 
 ## Members
 - [[dot-applySettings()]] - code - src/ui/Hud.js
-- [[dot-constructor()_79]] - code - src/ui/Hud.js
+- [[dot-constructor()_83]] - code - src/ui/Hud.js
 - [[dot-flashHurt()]] - code - src/ui/Hud.js
 - [[dot-renderHotbar()]] - code - src/ui/Hud.js
 - [[dot-scheduleOut()]] - code - src/ui/Hud.js

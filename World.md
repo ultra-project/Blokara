@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-applyMeshes()]] - `method` [EXTRACTED]
-- [[dot-constructor()_96]] - `method` [EXTRACTED]
+- [[dot-constructor()_70]] - `method` [EXTRACTED]
 - [[dot-dispatch()]] - `method` [EXTRACTED]
 - [[dot-findSafeGround()]] - `method` [EXTRACTED]
 - [[dot-flushLight()]] - `method` [EXTRACTED]
@@ -41,7 +41,7 @@ tags:
 - [[dot-takeUnsaved()]] - `method` [EXTRACTED]
 - [[dot-tryMesh()]] - `method` [EXTRACTED]
 - [[dot-unloadFar()]] - `method` [EXTRACTED]
-- [[dot-update()_10]] - `method` [EXTRACTED]
+- [[dot-update()_9]] - `method` [EXTRACTED]
 - [[dot-updateShaders()]] - `method` [EXTRACTED]
 - [[World.js]] - `contains` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]

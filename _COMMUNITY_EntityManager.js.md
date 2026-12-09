@@ -167,14 +167,13 @@ SORT file.name ASC
 - 55 edges to [[_COMMUNITY_EntityManager]]
 - 33 edges to [[_COMMUNITY_blockReader.js]]
 - 27 edges to [[_COMMUNITY_blocks.js]]
+- 19 edges to [[_COMMUNITY_buildModel]]
 - 14 edges to [[_COMMUNITY_dot-tick]]
-- 12 edges to [[_COMMUNITY_buildModel]]
 - 10 edges to [[_COMMUNITY_Mob.js]]
 - 10 edges to [[_COMMUNITY_events.js]]
 - 8 edges to [[_COMMUNITY_Mob]]
 - 8 edges to [[_COMMUNITY_behaviors.js]]
 - 8 edges to [[_COMMUNITY_Player.js]]
-- 8 edges to [[_COMMUNITY_animateModel]]
 - 7 edges to [[_COMMUNITY_survie.test.js]]
 - 6 edges to [[_COMMUNITY_dynamite.test.js]]
 - 6 edges to [[_COMMUNITY_ai.js]]
@@ -190,6 +189,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_attelage.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_elise-ville.test.js]]
+- 1 edge to [[_COMMUNITY_PlayerView]]
 - 1 edge to [[_COMMUNITY_mobilier.js]]
 - 1 edge to [[_COMMUNITY_ChestAnimations]]
 - 1 edge to [[_COMMUNITY_portal.js]]
@@ -198,7 +198,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[EntityManager.js]] - degree 128, connects to 20 communities
-- [[entity.test.js]] - degree 60, connects to 15 communities
-- [[elise-entities.test.js]] - degree 56, connects to 12 communities
-- [[nether-entities.test.js]] - degree 50, connects to 12 communities
-- [[ItemEntity.js]] - degree 27, connects to 11 communities
+- [[entity.test.js]] - degree 60, connects to 14 communities
+- [[ItemEntity.js]] - degree 27, connects to 12 communities
+- [[elise-entities.test.js]] - degree 56, connects to 11 communities
+- [[nether-entities.test.js]] - degree 50, connects to 11 communities

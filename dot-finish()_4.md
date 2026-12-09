@@ -12,7 +12,7 @@ tags:
 # .finish()
 
 ## Connections
-- [[dot-clear()_6]] - `calls` [EXTRACTED]
+- [[dot-clear()_7]] - `calls` [EXTRACTED]
 - [[dot-dispose()_5]] - `calls` [EXTRACTED]
 - [[dot-open()_6]] - `calls` [EXTRACTED]
 - [[dot-updateChest()]] - `calls` [EXTRACTED]

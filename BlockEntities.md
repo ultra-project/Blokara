@@ -12,7 +12,7 @@ tags:
 # BlockEntities
 
 ## Connections
-- [[dot-constructor()_109]] - `method` [EXTRACTED]
+- [[dot-constructor()_108]] - `method` [EXTRACTED]
 - [[dot-ensure()]] - `method` [EXTRACTED]
 - [[dot-get()_4]] - `method` [EXTRACTED]
 - [[dot-key()_1]] - `method` [EXTRACTED]

@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-around3D()]] - `method` [EXTRACTED]
 - [[dot-build()]] - `method` [EXTRACTED]
-- [[dot-constructor()_77]] - `method` [EXTRACTED]
-- [[dot-update()_15]] - `method` [EXTRACTED]
+- [[dot-constructor()_80]] - `method` [EXTRACTED]
+- [[dot-update()_14]] - `method` [EXTRACTED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]

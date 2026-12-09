@@ -1,8 +1,8 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
 community: "survie.test.js"
-location: "L62"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/survietestjs

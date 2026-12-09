@@ -30,7 +30,7 @@ members: 58
 - [[dot-standY()]] - code - src/render/portalOpening.js
 - [[dot-start()_12]] - code - src/render/portalOpening.js
 - [[dot-startElise()]] - code - src/render/portalOpening.js
-- [[dot-update()_6]] - code - src/render/portalOpening.js
+- [[dot-update()_5]] - code - src/render/portalOpening.js
 - [[dot-updateElise()]] - code - src/render/portalOpening.js
 - [[dot-updateFournaise()]] - code - src/render/portalOpening.js
 - [[dot-updateRings()]] - code - src/render/portalOpening.js
@@ -79,19 +79,18 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_portal.js]]
 - 7 edges to [[_COMMUNITY_offline.js]]
 - 7 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_buildModel]]
+- 6 edges to [[_COMMUNITY_buildModel]]
 - 4 edges to [[_COMMUNITY_behaviors.js]]
 - 4 edges to [[_COMMUNITY_particles.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_ParticleSystem]]
 - 2 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 2 edges to [[_COMMUNITY_animateModel]]
 - 2 edges to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_models.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
-- [[portalOpening.js]] - degree 40, connects to 11 communities
+- [[portalOpening.js]] - degree 40, connects to 10 communities
 - [[portalOpening.test.js]] - degree 29, connects to 6 communities
 - [[PORTAL_TYPES]] - degree 4, connects to 3 communities
 - [[demonRoarSound()]] - degree 9, connects to 2 communities

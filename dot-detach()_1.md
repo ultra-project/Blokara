@@ -12,7 +12,7 @@ tags:
 # .detach()
 
 ## Connections
-- [[dot-clear()_2]] - `calls` [INFERRED]
+- [[dot-clear()_3]] - `calls` [INFERRED]
 - [[PrimedDynamite]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/tick

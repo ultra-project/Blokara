@@ -12,7 +12,7 @@ tags:
 # GuetteurGoal
 
 ## Connections
-- [[dot-constructor()_11]] - `method` [EXTRACTED]
+- [[dot-constructor()_10]] - `method` [EXTRACTED]
 - [[dot-stop()_3]] - `method` [EXTRACTED]
 - [[dot-tick()_5]] - `method` [EXTRACTED]
 - [[MeleeGoal]] - `inherits` [EXTRACTED]

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-bookCell()]] - `indirect_call` [INFERRED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_80]] - `calls` [EXTRACTED]
+- [[dot-constructor()_84]] - `calls` [EXTRACTED]
 - [[dot-pickup()]] - `calls` [EXTRACTED]
 - [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[dot-render()_5]] - `calls` [EXTRACTED]

@@ -10,7 +10,7 @@ members: 21
 ## Members
 - [[dot-build()_3]] - code - src/ui/Options.js
 - [[dot-close()_8]] - code - src/ui/Options.js
-- [[dot-constructor()_106]] - code - src/ui/Options.js
+- [[dot-constructor()_105]] - code - src/ui/Options.js
 - [[dot-isOpen()_8]] - code - src/ui/Options.js
 - [[dot-keysHtml()]] - code - src/ui/Options.js
 - [[dot-onCaptureKey()]] - code - src/ui/Options.js
@@ -48,5 +48,5 @@ SORT file.name ASC
 - [[Options.js]] - degree 20, connects to 5 communities
 - [[Options]] - degree 13, connects to 1 community
 - [[dot-build()_3]] - degree 9, connects to 1 community
-- [[dot-constructor()_106]] - degree 8, connects to 1 community
+- [[dot-constructor()_105]] - degree 8, connects to 1 community
 - [[dot-onCaptureKey()]] - degree 4, connects to 1 community

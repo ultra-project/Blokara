@@ -2,7 +2,7 @@
 source_file: "src/render/waterfalls.js"
 type: "code"
 community: "particles.js"
-location: "L131"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .emitLava()
 
 ## Connections
-- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[WaterfallFX]] - `method` [EXTRACTED]
 - [[rnd()]] - `calls` [EXTRACTED]
 

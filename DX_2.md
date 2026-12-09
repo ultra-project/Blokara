@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "water.js"
-location: "L190"
+community: "behaviors.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/waterjs
+  - community/behaviorsjs
 ---
 
 # DX
 
 ## Connections
-- [[water.js]] - `contains` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/waterjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

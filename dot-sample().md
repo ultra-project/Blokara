@@ -20,7 +20,7 @@ tags:
 - [[dot-getHeight()_1]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[smooth()_4]] - `calls` [EXTRACTED]
 - [[spline()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TerrainGenerator

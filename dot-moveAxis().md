@@ -12,7 +12,7 @@ tags:
 # .moveAxis()
 
 ## Connections
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
 - [[dot-step()]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 

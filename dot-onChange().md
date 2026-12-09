@@ -12,7 +12,7 @@ tags:
 # .onChange()
 
 ## Connections
-- [[dot-constructor()_18]] - `calls` [INFERRED]
+- [[dot-constructor()_17]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/constructor

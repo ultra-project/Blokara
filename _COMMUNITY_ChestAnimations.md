@@ -9,9 +9,9 @@ members: 23
 
 ## Members
 - [[dot-burstOpen()]] - code - src/render/chestAnimations.js
-- [[dot-clear()_6]] - code - src/render/chestAnimations.js
+- [[dot-clear()_7]] - code - src/render/chestAnimations.js
 - [[dot-close()_7]] - code - src/render/chestAnimations.js
-- [[dot-constructor()_99]] - code - src/render/chestAnimations.js
+- [[dot-constructor()_96]] - code - src/render/chestAnimations.js
 - [[dot-count()_3]] - code - src/render/chestAnimations.js
 - [[dot-dispose()_5]] - code - src/render/chestAnimations.js
 - [[dot-find()_1]] - code - src/render/chestAnimations.js
@@ -25,7 +25,7 @@ members: 23
 - [[dot-slam()]] - code - src/render/chestAnimations.js
 - [[dot-sparkle()]] - code - src/render/chestAnimations.js
 - [[dot-stepLid()]] - code - src/render/chestAnimations.js
-- [[dot-update()_26]] - code - src/render/chestAnimations.js
+- [[dot-update()_25]] - code - src/render/chestAnimations.js
 - [[dot-updateChest()]] - code - src/render/chestAnimations.js
 - [[ChestAnimations]] - code - src/render/chestAnimations.js
 - [[animatedContainer()]] - code - src/render/chestAnimations.js

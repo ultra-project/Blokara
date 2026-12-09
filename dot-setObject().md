@@ -1,21 +1,21 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "animateModel"
+community: "ItemPreview"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/animateModel
+  - community/ItemPreview
 ---
 
 # .setObject()
 
 ## Connections
-- [[dot-clear()_9]] - `calls` [EXTRACTED]
-- [[dot-show()_2]] - `calls` [EXTRACTED]
+- [[dot-clear()_1]] - `calls` [EXTRACTED]
+- [[dot-show()]] - `calls` [EXTRACTED]
 - [[ItemPreview]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/animateModel
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

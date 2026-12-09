@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-build()_3]] - `method` [EXTRACTED]
 - [[dot-close()_8]] - `method` [EXTRACTED]
-- [[dot-constructor()_106]] - `method` [EXTRACTED]
+- [[dot-constructor()_105]] - `method` [EXTRACTED]
 - [[dot-isOpen()_8]] - `method` [EXTRACTED]
 - [[dot-keysHtml()]] - `method` [EXTRACTED]
 - [[dot-onCaptureKey()]] - `method` [EXTRACTED]

@@ -8,7 +8,7 @@ members: 91
 **Members:** 91 nodes
 
 ## Members
-- [[dot-constructor()_78]] - code - src/items/Inventory.js
+- [[dot-constructor()_81]] - code - src/items/Inventory.js
 - [[dot-count()_2]] - code - src/items/Inventory.js
 - [[dot-restore()_3]] - code - src/items/Inventory.js
 - [[BOW_MIN]] - code - src/gameplay/tir.js
@@ -40,7 +40,7 @@ members: 91
 - [[VERDICT]] - code - src/entity/loot.js
 - [[WATER_1]] - code - tests/faune.test.js
 - [[WOODS_2]] - code - src/items/categories.js
-- [[addEventListener()_1]] - code - tests/spawn-eggs.test.js
+- [[addEventListener()_2]] - code - tests/spawn-eggs.test.js
 - [[archer()]] - code - tests/transport.test.js
 - [[arrowPayload()]] - code - src/gameplay/tir.js
 - [[arrowSlot()]] - code - src/gameplay/tir.js
@@ -112,12 +112,11 @@ SORT file.name ASC
 - 84 edges to [[_COMMUNITY_EntityManager.js]]
 - 54 edges to [[_COMMUNITY_events.js]]
 - 44 edges to [[_COMMUNITY_Player.js]]
+- 26 edges to [[_COMMUNITY_buildModel]]
 - 24 edges to [[_COMMUNITY_survie.test.js]]
 - 20 edges to [[_COMMUNITY_EntityManager]]
-- 16 edges to [[_COMMUNITY_animateModel]]
 - 13 edges to [[_COMMUNITY_blocs.test.js]]
 - 12 edges to [[_COMMUNITY_behaviors.js]]
-- 11 edges to [[_COMMUNITY_buildModel]]
 - 10 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 10 edges to [[_COMMUNITY_fonctionnels.test.js]]
 - 9 edges to [[_COMMUNITY_blockReader.js]]
@@ -143,7 +142,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_stations.js]]
 - 3 edges to [[_COMMUNITY_dot-constructor]]
 - 3 edges to [[_COMMUNITY_faune.js]]
-- 3 edges to [[_COMMUNITY_armorModel.js]]
+- 3 edges to [[_COMMUNITY_player.test.js]]
 - 3 edges to [[_COMMUNITY_voltite-machines.js]]
 - 3 edges to [[_COMMUNITY_Player]]
 - 3 edges to [[_COMMUNITY_music.js]]
@@ -158,6 +157,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Experience]]
 - 1 edge to [[_COMMUNITY_Vitals]]
 - 1 edge to [[_COMMUNITY_Throwables]]
+- 1 edge to [[_COMMUNITY_ItemPreview]]
 - 1 edge to [[_COMMUNITY_dot-restore]]
 - 1 edge to [[_COMMUNITY_blockIndex]]
 - 1 edge to [[_COMMUNITY_elise-ville.test.js]]
@@ -169,6 +169,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[getItem()_1]] - degree 93, connects to 26 communities
 - [[items.js]] - degree 76, connects to 21 communities
-- [[transport.test.js]] - degree 47, connects to 15 communities
-- [[creatures-lot6.test.js]] - degree 50, connects to 14 communities
+- [[transport.test.js]] - degree 47, connects to 14 communities
 - [[attelage.test.js]] - degree 46, connects to 14 communities
+- [[creatures-lot6.test.js]] - degree 50, connects to 13 communities

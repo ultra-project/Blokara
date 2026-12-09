@@ -25,8 +25,8 @@ members: 40
 - [[dot-startYFor()]] - code - src/ui/Minimap.js
 - [[dot-tile()]] - code - src/ui/Minimap.js
 - [[dot-toggleSize()]] - code - src/ui/Minimap.js
-- [[dot-update()_13]] - code - src/ui/Minimap.js
-- [[dot-update()_14]] - code - src/ui/WorldMap.js
+- [[dot-update()_12]] - code - src/ui/Minimap.js
+- [[dot-update()_13]] - code - src/ui/WorldMap.js
 - [[AIR_COLOR]] - code - src/ui/Minimap.js
 - [[CANOPY]] - code - src/ui/mapPreview.js
 - [[MAP_ZOOM]] - code - src/ui/WorldMap.js
@@ -60,12 +60,13 @@ SORT file.name ASC
 - 22 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_Menus.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
 - 2 edges to [[_COMMUNITY_pyramid.js]]
 - 1 edge to [[_COMMUNITY_TerrainGenerator]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 
 ## Top bridge nodes
-- [[minimap.test.js]] - degree 21, connects to 3 communities
+- [[minimap.test.js]] - degree 21, connects to 4 communities
 - [[WorldMap.js]] - degree 15, connects to 3 communities
 - [[Minimap.js]] - degree 18, connects to 2 communities
 - [[mapPreview.js]] - degree 16, connects to 2 communities

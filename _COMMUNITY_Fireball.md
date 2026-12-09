@@ -10,8 +10,8 @@ members: 21
 ## Members
 - [[dot-attach()_3]] - code - src/entity/Arrow.js
 - [[dot-attach()_4]] - code - src/entity/Fireball.js
-- [[dot-constructor()_103]] - code - src/entity/Arrow.js
-- [[dot-constructor()_104]] - code - src/entity/Fireball.js
+- [[dot-constructor()_102]] - code - src/entity/Arrow.js
+- [[dot-constructor()_103]] - code - src/entity/Fireball.js
 - [[dot-deflect()]] - code - src/entity/Fireball.js
 - [[dot-detach()_3]] - code - src/entity/Arrow.js
 - [[dot-detach()_4]] - code - src/entity/Fireball.js
@@ -41,8 +41,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_EntityManager.js]]
 - 4 edges to [[_COMMUNITY_EntityManager]]
 - 4 edges to [[_COMMUNITY_blockReader.js]]
-- 2 edges to [[_COMMUNITY_buildModel]]
-- 2 edges to [[_COMMUNITY_animateModel]]
+- 4 edges to [[_COMMUNITY_buildModel]]
 
 ## Top bridge nodes
 - [[Fireball]] - degree 13, connects to 2 communities

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[carrieres.test.js]] - `contains` [EXTRACTED]
-- [[chunk()_2]] - `calls` [EXTRACTED]
+- [[chunk()_3]] - `calls` [EXTRACTED]
 - [[key()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TerrainGenerator

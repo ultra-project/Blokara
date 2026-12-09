@@ -12,7 +12,7 @@ tags:
 # ExplodeGoal
 
 ## Connections
-- [[dot-constructor()_7]] - `method` [EXTRACTED]
+- [[dot-constructor()_6]] - `method` [EXTRACTED]
 - [[dot-start()_1]] - `method` [EXTRACTED]
 - [[dot-stop()_1]] - `method` [EXTRACTED]
 - [[dot-tick()_1]] - `method` [EXTRACTED]

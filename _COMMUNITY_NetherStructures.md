@@ -10,7 +10,7 @@ members: 11
 ## Members
 - [[dot-blocksTree()]] - code - src/world/structures/nether/index.js
 - [[dot-chestsInChunk()]] - code - src/world/structures/nether/index.js
-- [[dot-constructor()_17]] - code - src/world/structures/nether/index.js
+- [[dot-constructor()_16]] - code - src/world/structures/nether/index.js
 - [[dot-find()]] - code - src/world/structures/nether/index.js
 - [[dot-namesAt()]] - code - src/world/structures/nether/index.js
 - [[dot-overlapsKind()]] - code - src/world/structures/nether/index.js
@@ -28,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_NetherGenerator]]
+- 4 edges to [[_COMMUNITY_blockIndex]]
 - 2 edges to [[_COMMUNITY_citadelle.js]]
 - 2 edges to [[_COMMUNITY_ChunkWriter]]
 - 1 edge to [[_COMMUNITY_NetherGenerator.js]]

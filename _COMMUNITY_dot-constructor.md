@@ -9,7 +9,7 @@ members: 10
 
 ## Members
 - [[dot-bindEvents()]] - code - src/player/Player.js
-- [[dot-constructor()_18]] - code - src/player/Player.js
+- [[dot-constructor()_17]] - code - src/player/Player.js
 - [[dot-onChange()]] - code - src/items/Inventory.js
 - [[dot-onHotbarChange()]] - code - src/player/Player.js
 - [[dot-onKeyPress()]] - code - src/player/Player.js
@@ -37,7 +37,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_dot-updateTarget]]
 
 ## Top bridge nodes
-- [[dot-constructor()_18]] - degree 9, connects to 4 communities
+- [[dot-constructor()_17]] - degree 9, connects to 4 communities
 - [[dot-pickBlock()]] - degree 6, connects to 3 communities
 - [[dot-bindEvents()]] - degree 7, connects to 2 communities
 - [[dot-onKeyPress()]] - degree 4, connects to 2 communities

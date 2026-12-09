@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-burst()]] - `method` [EXTRACTED]
 - [[dot-centerOf()]] - `method` [EXTRACTED]
-- [[dot-clear()_1]] - `method` [EXTRACTED]
+- [[dot-clear()_2]] - `method` [EXTRACTED]
 - [[dot-constructor()_35]] - `method` [EXTRACTED]
 - [[dot-count()]] - `method` [EXTRACTED]
 - [[dot-crush()]] - `method` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[dot-spawnFrag()]] - `method` [EXTRACTED]
 - [[dot-startShatter()]] - `method` [EXTRACTED]
 - [[dot-touching()]] - `method` [EXTRACTED]
-- [[dot-update()_4]] - `method` [EXTRACTED]
+- [[dot-update()_3]] - `method` [EXTRACTED]
 - [[dot-updateFall()]] - `method` [EXTRACTED]
 - [[dot-updateFrags()]] - `method` [EXTRACTED]
 - [[dot-updateShatter()]] - `method` [EXTRACTED]

@@ -19,17 +19,17 @@ members: 78
 - [[dot-canStart()_3]] - code - src/entity/ai-profondeurs.js
 - [[dot-canStart()_4]] - code - src/entity/ai.js
 - [[dot-chase()]] - code - src/entity/ai.js
+- [[dot-constructor()_5]] - code - src/entity/ai.js
 - [[dot-constructor()_6]] - code - src/entity/ai.js
-- [[dot-constructor()_7]] - code - src/entity/ai.js
+- [[dot-constructor()_7]] - code - src/entity/ai-illageois.js
 - [[dot-constructor()_8]] - code - src/entity/ai-illageois.js
-- [[dot-constructor()_9]] - code - src/entity/ai-illageois.js
-- [[dot-constructor()_10]] - code - src/entity/ai.js
+- [[dot-constructor()_9]] - code - src/entity/ai.js
+- [[dot-constructor()_10]] - code - src/entity/ai-profondeurs.js
 - [[dot-constructor()_11]] - code - src/entity/ai-profondeurs.js
 - [[dot-constructor()_12]] - code - src/entity/ai-profondeurs.js
 - [[dot-constructor()_13]] - code - src/entity/ai-profondeurs.js
-- [[dot-constructor()_14]] - code - src/entity/ai-profondeurs.js
+- [[dot-constructor()_14]] - code - src/entity/ai.js
 - [[dot-constructor()_15]] - code - src/entity/ai.js
-- [[dot-constructor()_16]] - code - src/entity/ai.js
 - [[dot-release()]] - code - src/entity/ai-illageois.js
 - [[dot-start()]] - code - src/entity/ai.js
 - [[dot-start()_1]] - code - src/entity/ai.js
@@ -103,7 +103,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_FugitiveGoal]]
 - 4 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_animateModel]]
+- 3 edges to [[_COMMUNITY_buildModel]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
 - 1 edge to [[_COMMUNITY_GoHomeGoal]]
 - 1 edge to [[_COMMUNITY_EatGrassGoal]]
@@ -112,12 +112,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_LookAtPlayerGoal]]
 - 1 edge to [[_COMMUNITY_StriderGoal]]
 - 1 edge to [[_COMMUNITY_dot-tick]]
-- 1 edge to [[_COMMUNITY_buildModel]]
 - 1 edge to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
-- [[Mob.js]] - degree 93, connects to 20 communities
+- [[Mob.js]] - degree 93, connects to 19 communities
 - [[ai-profondeurs.js]] - degree 22, connects to 3 communities
 - [[GuetteurGoal]] - degree 8, connects to 2 communities
 - [[StumpGoal]] - degree 7, connects to 2 communities

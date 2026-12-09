@@ -59,11 +59,10 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_Mob.js]]
 - 9 edges to [[_COMMUNITY_getItem]]
 - 6 edges to [[_COMMUNITY_dot-tick]]
+- 6 edges to [[_COMMUNITY_buildModel]]
 - 5 edges to [[_COMMUNITY_ai.js]]
 - 4 edges to [[_COMMUNITY_dynamite.test.js]]
 - 4 edges to [[_COMMUNITY_Fireball]]
-- 3 edges to [[_COMMUNITY_buildModel]]
-- 3 edges to [[_COMMUNITY_animateModel]]
 - 3 edges to [[_COMMUNITY_models.js]]
 - 3 edges to [[_COMMUNITY_three]]
 - 3 edges to [[_COMMUNITY_behaviors.js]]
@@ -74,7 +73,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Body.js]] - degree 27, connects to 8 communities
-- [[Arrow.js]] - degree 19, connects to 8 communities
 - [[blockReader.js]] - degree 34, connects to 7 communities
-- [[Vehicle.js]] - degree 20, connects to 7 communities
-- [[Fireball.js]] - degree 18, connects to 7 communities
+- [[Arrow.js]] - degree 19, connects to 7 communities
+- [[Vehicle.js]] - degree 20, connects to 6 communities
+- [[Fireball.js]] - degree 18, connects to 6 communities

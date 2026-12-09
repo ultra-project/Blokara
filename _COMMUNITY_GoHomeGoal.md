@@ -10,7 +10,7 @@ members: 9
 ## Members
 - [[dot-canContinue()_5]] - code - src/entity/ai.js
 - [[dot-canStart()_6]] - code - src/entity/ai.js
-- [[dot-constructor()_20]] - code - src/entity/ai.js
+- [[dot-constructor()_19]] - code - src/entity/ai.js
 - [[dot-go()]] - code - src/entity/ai.js
 - [[dot-sheltered()]] - code - src/entity/ai.js
 - [[dot-start()_6]] - code - src/entity/ai.js

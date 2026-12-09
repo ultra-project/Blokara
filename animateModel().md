@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "animateModel"
+community: "buildModel"
 location: "L4371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/animateModel
+  - community/buildModel
 ---
 
 # animateModel()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-loop()]] - `calls` [EXTRACTED]
 - [[dot-render()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[shapes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/animateModel
+#graphify/code #graphify/EXTRACTED #community/buildModel

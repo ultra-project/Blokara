@@ -9,15 +9,15 @@ members: 90
 
 ## Members
 - [[dot-add()_3]] - code - src/render/preparation.js
-- [[dot-constructor()_100]] - code - src/render/preparation.js
-- [[dot-constructor()_101]] - code - src/ui/SurvivalHud.js
+- [[dot-constructor()_99]] - code - src/render/preparation.js
+- [[dot-constructor()_100]] - code - src/ui/SurvivalHud.js
 - [[dot-finished()]] - code - src/render/preparation.js
 - [[dot-progress()]] - code - src/render/preparation.js
 - [[dot-pump()_1]] - code - src/render/preparation.js
 - [[dot-renderHand()]] - code - src/player/PlayerView.js
 - [[dot-setProgress()_1]] - code - src/ui/Menus.js
 - [[dot-setReady()]] - code - src/ui/Menus.js
-- [[dot-update()_27]] - code - src/ui/SurvivalHud.js
+- [[dot-update()_26]] - code - src/ui/SurvivalHud.js
 - [[BIOME_NAMES]] - code - src/main.js
 - [[CurseFlash.js]] - code - src/ui/CurseFlash.js
 - [[DEATH_MESSAGES]] - code - src/main.js
@@ -153,15 +153,15 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_EnchantTables]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
 - 1 edge to [[_COMMUNITY_Throwables]]
+- 1 edge to [[_COMMUNITY_ItemPreview]]
 - 1 edge to [[_COMMUNITY_Stats]]
-- 1 edge to [[_COMMUNITY_animateModel]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_elise-ville.test.js]]
 - 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 - 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_pyramid.js]]
 

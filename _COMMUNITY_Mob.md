@@ -83,9 +83,8 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_EntityManager]]
 - 6 edges to [[_COMMUNITY_Mob.js]]
 - 6 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_buildModel]]
 - 2 edges to [[_COMMUNITY_blockReader.js]]
-- 2 edges to [[_COMMUNITY_animateModel]]
-- 1 edge to [[_COMMUNITY_buildModel]]
 - 1 edge to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_attelage.js]]
 

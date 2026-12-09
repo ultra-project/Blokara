@@ -8,7 +8,7 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-constructor()_105]] - code - src/render/Quality.js
+- [[dot-constructor()_104]] - code - src/render/Quality.js
 - [[dot-level()_1]] - code - src/render/Quality.js
 - [[dot-reset()_3]] - code - src/render/Quality.js
 - [[dot-setBaseFov()]] - code - src/player/PlayerView.js
