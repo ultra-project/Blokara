@@ -737,3 +737,16 @@ body.no-hud #effects, body.in-title #effects { display: none; }
 .rb-cells { display: flex; flex-wrap: wrap; gap: 5px; }
 .rb-step { display: flex; flex-direction: column; gap: 4px; }
 .rb-step-name { font: 600 13px var(--body); color: var(--ink); }
+
+/* Ouverture des portails (render/portalOpening.js) : éclair plein écran, bandes de cinéma, HUD masqué. */
+#portal-flash { position: fixed; inset: 0; pointer-events: none; opacity: 0; z-index: 4; mix-blend-mode: screen; }
+body.cinematic #hud-bottom, body.cinematic #crosshair, body.cinematic #hud-top, body.cinematic #minimap,
+body.cinematic #pickups, body.cinematic #place-title, body.cinematic #attack-charge, body.cinematic #effects,
+body.cinematic #tutorial { display: none; }
+body::before, body::after {
+  content: ''; position: fixed; left: 0; right: 0; height: 0; background: #000; pointer-events: none; z-index: 4;
+  transition: height 0.5s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+body::before { top: 0; }
+body::after { bottom: 0; }
+body.cinematic::before, body.cinematic::after { height: 11vh; }

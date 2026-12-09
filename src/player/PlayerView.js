@@ -453,7 +453,7 @@ export class PlayerView {
    * après le monde (même bloom, même étalonnage), ou directement si PostFX n'est pas branché.
    */
   renderHand(visible) {
-    const show = visible && this.firstPerson && !this.player.dead;
+    const show = visible && this.firstPerson && !this.player.dead && !this.cinematic;
     if (this.overlayPass) { this.overlayPass.enabled = show; return; }
     if (!show) return;
     const r = this.renderer;
