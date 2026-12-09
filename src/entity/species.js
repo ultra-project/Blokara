@@ -59,6 +59,8 @@
 export const SPECIES = {
   // --- Passives -------------------------------------------------------------------------------
   vache: { hp: 10, width: 0.9, height: 1.4, speed: 1.3, runSpeed: 3.0, eye: 1.25, grazes: true, food: 'ble' },
+  // Vache à champignons : vit dans les champs de champignons ; tondue, elle perd ses champignons.
+  vache_champignon: { hp: 10, width: 0.9, height: 1.4, speed: 1.3, runSpeed: 3.0, eye: 1.25, grazes: true, food: 'ble' },
   cochon: { hp: 10, width: 0.9, height: 0.9, speed: 1.4, runSpeed: 3.2, eye: 0.7, food: 'carotte' },
   mouton: { hp: 8, width: 0.9, height: 1.25, speed: 1.3, runSpeed: 3.0, eye: 1.0, grazes: true, food: 'ble' },
   poulet: { hp: 4, width: 0.4, height: 0.7, speed: 1.2, runSpeed: 2.8, eye: 0.6, slowFall: true, food: 'graines_ble', laysEggs: true },
@@ -337,7 +339,17 @@ export function sizesOf(type) {
 export const SHEEP_COLORS = [
   ['blanche', 0.8], ['gris_clair', 0.05], ['grise', 0.05], ['noire', 0.05], ['marron', 0.04], ['rose', 0.01],
 ];
+/** Robes de climat (vache, cochon, poule) : tirées d'après le biome, jamais au hasard. */
+const CLIMATE = [['tempere', 1], ['froid', 0], ['chaud', 0]];
+export const CLIMATE_TYPES = ['vache', 'cochon', 'poulet'];
+const COLD_BIOMES = /gele|enneig|taiga|pics|montagnes|alpine|neige/;
+const WARM_BIOMES = /desert|savane|badlands|jungle/;
+/** Climat d'un biome : 'froid', 'chaud' ou 'tempere'. */
+export const climateOf = (biome = '') => (COLD_BIOMES.test(biome) ? 'froid' : WARM_BIOMES.test(biome) ? 'chaud' : 'tempere');
+
 export const VARIANTS = {
+  vache: CLIMATE, cochon: CLIMATE, poulet: CLIMATE,
+  vache_champignon: [['rouge', 0.92], ['brune', 0.08]],
   mouton: SHEEP_COLORS,
   lapin: [['brun', 0.4], ['creme', 0.15], ['gris', 0.2], ['noir', 0.1], ['pie', 0.1], ['blanc', 0.05]],
   perroquet: [['rouge', 0.3], ['bleu', 0.25], ['vert', 0.25], ['jaune', 0.2]],
@@ -351,7 +363,9 @@ export const VARIANTS = {
   grenouille: [['vert', 0.5], ['brun', 0.3], ['gris', 0.2]],
   hippocampe: [['jaune', 0.4], ['orange', 0.35], ['corail', 0.25]],
   axolotl: [['rose', 0.4], ['sauvage', 0.3], ['or', 0.25], ['bleu', 0.05]],
-  villageois: [['fermier', 0.4], ['forgeron', 0.3], ['erudit', 0.3]],
+  // Métiers des villageois (forgeron : armes ; érudit : bibliothécaire).
+  villageois: [['fermier', 0.16], ['forgeron', 0.07], ['erudit', 0.07], ['armurier', 0.07], ['boucher', 0.07], ['cartographe', 0.06],
+    ['pretre', 0.06], ['pecheur', 0.08], ['flechier', 0.07], ['tanneur', 0.07], ['macon', 0.07], ['berger', 0.08], ['outilleur', 0.07]],
   // Foule d'Élise : huit tenues (et autant d'allures).
   citoyen: [
     ['promeneuse', 0.14], ['etudiant', 0.14], ['joggeuse', 0.12], ['touriste', 0.12],
@@ -361,6 +375,7 @@ export const VARIANTS = {
 
 /** Tire une robe pour l'espèce (ou null si elle n'en a qu'une). `biome` : lieu d'apparition. */
 export function pickVariant(type, rng = Math.random, biome = '') {
+  if (CLIMATE_TYPES.includes(type)) return climateOf(biome);
   if (type === 'lapin' && /enneig|gele|neige/.test(biome)) return 'blanc';
   if (type === 'lapin' && /desert|badlands/.test(biome)) return 'creme';
   const list = VARIANTS[type];
