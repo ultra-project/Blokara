@@ -530,6 +530,9 @@ function computeBoxes(def, conn) {
         : [B(7.25, 0, 7.25, 8.75, 13, 8.75), B(6.5, 13, 6.5, 9.5, 16, 9.5)], st.facing);
     case 'conduit':
       return [B(5, 5, 5, 11, 11, 11)];
+    // Boîte à clapet : cube plein, ou seulement la coque basse quand le couvercle est soulevé (render/shellBoxes.js).
+    case 'shellbox':
+      return [st.ouvert ? B(0, 0, 0, 16, 12, 16) : B(0, 0, 0, 16, 16, 16)];
     // Balise : coque de verre, socle d'obsidienne, cœur d'étoile lumineux (styles lus par pushBeacon et les icônes).
     case 'beacon':
       return [B(0, 0, 0, 16, 16, 16, 'bglass'), B(2, 0.01, 2, 14, 3, 14, 'bobs'), B(3, 3, 3, 13, 13, 13, 'bcore')];
@@ -867,6 +870,12 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       }
       return;
     case 'chest': pushChest(t, def, x, y, z, tint); return;
+    case 'shellbox': {
+      // Motif poli, variante 9 (coque) ; dessus ouvert : variante 10 (cavité).
+      const open = !!st.ouvert;
+      for (const b of modelBoxes(def)) pushBox(t, def, x, y, z, b, tint, { variant: (f) => (open && FACES[f].dir[1] === 1 ? 10 : 9) });
+      return;
+    }
     case 'beacon': {
       // Balise : le cœur (motif du verre, variante 40, opaque et lumineux) et le socle d'obsidienne d'abord,
       // puis la coque de verre transparente.

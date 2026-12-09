@@ -345,6 +345,21 @@
     "id": "spectre_desseche",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "C",
+    "K",
+    "C"
+   ],
+   "key": {
+    "C": "coquille_clapet",
+    "K": "coffre"
+   },
+   "result": {
+    "id": "boite_clapet",
+    "count": 1
+   }
   }
  ],
  "shapeless": [
@@ -651,6 +666,166 @@
    "result": {
     "id": "charge_vent",
     "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_blanc"
+   ],
+   "result": {
+    "id": "boite_clapet_blanc",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_orange"
+   ],
+   "result": {
+    "id": "boite_clapet_orange",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_magenta"
+   ],
+   "result": {
+    "id": "boite_clapet_magenta",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_bleu_clair"
+   ],
+   "result": {
+    "id": "boite_clapet_bleu_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_jaune"
+   ],
+   "result": {
+    "id": "boite_clapet_jaune",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_vert_clair"
+   ],
+   "result": {
+    "id": "boite_clapet_vert_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_rose"
+   ],
+   "result": {
+    "id": "boite_clapet_rose",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_gris"
+   ],
+   "result": {
+    "id": "boite_clapet_gris",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_gris_clair"
+   ],
+   "result": {
+    "id": "boite_clapet_gris_clair",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_cyan"
+   ],
+   "result": {
+    "id": "boite_clapet_cyan",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_violet"
+   ],
+   "result": {
+    "id": "boite_clapet_violet",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_bleu"
+   ],
+   "result": {
+    "id": "boite_clapet_bleu",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_marron"
+   ],
+   "result": {
+    "id": "boite_clapet_marron",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_vert"
+   ],
+   "result": {
+    "id": "boite_clapet_vert",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_rouge"
+   ],
+   "result": {
+    "id": "boite_clapet_rouge",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "boite_clapet",
+    "colorant_noir"
+   ],
+   "result": {
+    "id": "boite_clapet_noir",
+    "count": 1
    }
   }
  ],

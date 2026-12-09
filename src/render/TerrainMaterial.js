@@ -1066,6 +1066,44 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             detail = mod(floor(dd / 2.5), 2.0) == 0.0 ? 1.2 : 0.72;
             if (abs(p.x - 7.5) > 5.0 && abs(p.y - 7.5) > 5.0) detail = 1.35;
             detail *= mix(0.96, 1.04, grain);
+          } else if (bPat == P_POLISHED && bVar > 8.5 && bVar < 10.5) {
+            // Boîte à clapet (9 ; 10 : dessus ouvert). Coque de mollusque : stries de croissance ondulées, nacre
+            // irisée sur les arêtes, joint sombre du couvercle (y = 11) et lèvre claire, fermoir au milieu.
+            // Dessus : couvercle bombé en anneaux concentriques autour d'un bouton ; ouvert, l'intérieur sombre
+            // et nacré luit faiblement. Dessous : semelle bordée.
+            float wav = p.y + floor(1.3 * sin(p.x * 0.7 + cell.x * 2.3 + cell.y * 1.1));
+            if (bFace == 2.0) {
+              bool lid = p.y >= 12.0;
+              float band = mod(wav, 3.0);
+              detail = (band == 0.0 ? 0.84 : band == 1.0 ? 1.06 : 0.98) * mix(0.95, 1.05, grain);
+              if (p.x == 0.0 || p.x == 15.0) detail *= 0.72;
+              if (p.y == 0.0) detail *= 0.7;
+              if (p.y == 11.0) { detail = 0.42; }                                    // joint du couvercle
+              if (p.y == 12.0) detail = 1.22;                                          // lèvre du couvercle
+              if (p.y == 15.0) detail = 1.15;
+              if (lid && (p.x == 0.0 || p.x == 15.0)) detail = 0.8;
+              if ((p.x == 7.0 || p.x == 8.0) && (p.y >= 10.0 && p.y <= 13.0)) { detail = p.y == 11.0 ? 0.35 : 0.68; } // fermoir
+              // Nacre : reflets irisés sur les crêtes des stries.
+              if (band == 1.0 && hash21(vec2(floor(p.x / 2.0), wav) + cell) > 0.72) col = mix(col, vec3(0.86, 0.82, 0.95), 0.28);
+            } else if (bFace == 0.0 && bVar > 9.5) {
+              // Ouvert : bord de coque, cavité sombre et nacrée.
+              bool rim = p.x < 1.0 || p.y < 1.0 || p.x > 14.0 || p.y > 14.0;
+              if (rim) detail = 1.15;
+              else {
+                float r = max(abs(p.x - 7.5), abs(p.y - 7.5));
+                col = mix(vec3(0.24, 0.16, 0.3), vec3(0.07, 0.04, 0.09), clamp(r / 6.5, 0.0, 1.0));
+                detail = mix(0.92, 1.08, grain);
+                if (hash21(texel + 5.1) > 0.93) { col = vec3(0.62, 0.55, 0.72); detail = 1.0; }
+                bEmit = 0.12 * (1.0 - r / 7.0) * (0.8 + 0.2 * sin(uTime * 2.0));
+              }
+            } else {
+              float r = max(abs(p.x - 7.5), abs(p.y - 7.5));
+              detail = mod(floor(r), 2.0) == 0.0 ? 1.04 : 0.9;
+              detail *= mix(0.95, 1.05, grain);
+              if (r > 7.0) detail = 0.7;
+              if (bFace == 0.0 && r < 2.0) detail = r < 1.0 ? 0.6 : 1.25;           // bouton du couvercle
+              if (bFace == 1.0 && r < 6.0) detail *= 0.92;
+            }
           } else if (bPat == P_POLISHED) {
             // Pierre polie : surface lisse, liseré clair en haut à gauche et sombre en bas à droite.
             detail = mix(0.97, 1.03, grain) * (0.98 + 0.04 * valueNoise(plane * 2.0));

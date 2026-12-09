@@ -14446,6 +14446,448 @@
    }
   },
   {
+   "id": "blokara:boite_clapet",
+   "key": "boite_clapet",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9974a6",
+    "side": "#8e6c9a",
+    "bottom": "#74587e"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_blanc",
+   "key": "boite_clapet_blanc",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#edede7",
+    "side": "#dcdcd6",
+    "bottom": "#b4b4af"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_orange",
+   "key": "boite_clapet_orange",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f17f2d",
+    "side": "#e0762a",
+    "bottom": "#b76022"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_magenta",
+   "key": "boite_clapet_magenta",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#be4fbe",
+    "side": "#b04ab0",
+    "bottom": "#903c90"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_bleu_clair",
+   "key": "boite_clapet_bleu_clair",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fb1e2",
+    "side": "#4aa4d2",
+    "bottom": "#3c86ac"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_jaune",
+   "key": "boite_clapet_jaune",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#fad131",
+    "side": "#e8c22e",
+    "bottom": "#be9f25"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_vert_clair",
+   "key": "boite_clapet_vert_clair",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#76c22d",
+    "side": "#6eb42a",
+    "bottom": "#5a9322"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_rose",
+   "key": "boite_clapet_rose",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#f195b5",
+    "side": "#e08aa8",
+    "bottom": "#b77189"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_gris",
+   "key": "boite_clapet_gris",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4f545a",
+    "side": "#4a4e54",
+    "bottom": "#3c3f44"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_gris_clair",
+   "key": "boite_clapet_gris_clair",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9f9f99",
+    "side": "#94948e",
+    "bottom": "#797974"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_cyan",
+   "key": "boite_clapet_cyan",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#1c8a92",
+    "side": "#1a8088",
+    "bottom": "#15686f"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_violet",
+   "key": "boite_clapet_violet",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#833eac",
+    "side": "#7a3aa0",
+    "bottom": "#642f83"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_bleu",
+   "key": "boite_clapet_bleu",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#3e47ac",
+    "side": "#3a42a0",
+    "bottom": "#2f3683"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_marron",
+   "key": "boite_clapet_marron",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7d5631",
+    "side": "#74502e",
+    "bottom": "#5f4125"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_vert",
+   "key": "boite_clapet_vert",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#58702d",
+    "side": "#52682a",
+    "bottom": "#435522"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_rouge",
+   "key": "boite_clapet_rouge",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a82f29",
+    "side": "#9c2c26",
+    "bottom": "#7f241f"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:boite_clapet_noir",
+   "key": "boite_clapet_noir",
+   "pattern": "polished",
+   "layer": "cutout",
+   "hardness": 2,
+   "resistance": 2,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#24242d",
+    "side": "#22222a",
+    "bottom": "#1b1b22"
+   },
+   "keepsContents": true,
+   "stack": 1,
+   "model": "shellbox",
+   "states": {
+    "ouvert": [
+     false,
+     true
+    ]
+   }
+  },
+  {
    "id": "blokara:phare",
    "key": "phare",
    "pattern": "glowstone",
