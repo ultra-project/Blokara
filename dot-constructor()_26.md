@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "BreedGoal"
-location: "L254"
+community: "Quality.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BreedGoal
+  - community/Qualityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BreedGoal]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[levelIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BreedGoal
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

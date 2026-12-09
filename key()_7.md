@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockAnimations.js"
+community: "BlockAnimations"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationsjs
+  - community/BlockAnimations
 ---
 
 # key()
@@ -17,4 +17,4 @@ tags:
 - [[dot-onSettle()]] - `calls` [EXTRACTED]
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

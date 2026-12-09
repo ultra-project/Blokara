@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "blockAnimations.js"
-location: "L284"
+community: "StationAnimations"
+location: "L1436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationsjs
+  - community/StationAnimations
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-dropMesh()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "withState"
+community: "blocks.js"
 location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # removeFrom()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[postes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

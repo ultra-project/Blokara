@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "audio.test.js"
-location: "L66"
+community: "chestAnimations.js"
+location: "L626"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/chestAnimationsjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-free()]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

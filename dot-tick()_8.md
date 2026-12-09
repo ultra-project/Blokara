@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "BreedGoal"
-location: "L296"
+community: "Mob.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BreedGoal
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[FollowParentGoal]] - `method` [EXTRACTED]
+- [[dot-begin()]] - `calls` [EXTRACTED]
+- [[dot-release()]] - `calls` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BreedGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

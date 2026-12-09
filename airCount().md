@@ -1,12 +1,12 @@
 ---
 source_file: "tests/explosifs.test.js"
 type: "code"
-community: "items.js"
+community: "crafting.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/craftingjs
 ---
 
 # airCount()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[explosifs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

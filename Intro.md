@@ -2,7 +2,7 @@
 source_file: "src/ui/Intro.js"
 type: "code"
 community: "introWater.js"
-location: "L17"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,13 +13,14 @@ tags:
 
 ## Connections
 - [[dot-animateStage()]] - `method` [EXTRACTED]
-- [[dot-constructor()_119]] - `method` [EXTRACTED]
+- [[dot-constructor()_85]] - `method` [EXTRACTED]
 - [[dot-finish()_3]] - `method` [EXTRACTED]
 - [[dot-frame()_1]] - `method` [EXTRACTED]
 - [[dot-place()_2]] - `method` [EXTRACTED]
-- [[dot-setProgress()_1]] - `method` [EXTRACTED]
+- [[dot-released()]] - `method` [EXTRACTED]
+- [[dot-setProgress()]] - `method` [EXTRACTED]
 - [[dot-skip()_1]] - `method` [EXTRACTED]
-- [[dot-start()_34]] - `method` [EXTRACTED]
+- [[dot-start()_30]] - `method` [EXTRACTED]
 - [[Intro.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

@@ -1,22 +1,17 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "minimap.test.js"
-location: "L42"
+community: "chestAnimations.js"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/chestAnimationsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[dot-local()]] - `calls` [EXTRACTED]
-- [[dot-recenter()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
-- [[zoomAt()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

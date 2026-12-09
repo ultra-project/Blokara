@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "buildGoals"
-location: "L157"
+community: "DayCycle.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/DayCyclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

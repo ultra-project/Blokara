@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/frissons.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "frissons.js"
-location: "L149"
+community: "explosionFX.js"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Frissons]] - `method` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

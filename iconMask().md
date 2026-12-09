@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "getItem"
+community: "crafting.js"
 location: "L2077"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/craftingjs
 ---
 
 # iconMask()
@@ -15,9 +15,9 @@ tags:
 - [[asie.test.js]] - `imports` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]
 - [[drawIcon()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[icones.test.js]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[potions-lot10.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "hash2D"
+community: "EliseGenerator"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/EliseGenerator
 ---
 
 # .getHeight()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

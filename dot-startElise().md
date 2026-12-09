@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "portalOpening.test.js"
+community: "portal.js"
 location: "L608"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningtestjs
+  - community/portaljs
 ---
 
 # .startElise()
 
 ## Connections
 - [[dot-standY()]] - `calls` [EXTRACTED]
-- [[dot-start()_2]] - `calls` [EXTRACTED]
+- [[dot-start()_23]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningtestjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

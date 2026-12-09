@@ -1,17 +1,17 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "src/items/armorTrims.js"
 type: "code"
-community: "BLOCK"
-location: "L14"
+community: "armorModel.js"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/armorModeljs
 ---
 
 # hash()
 
 ## Connections
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[armorTrims.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/armorModeljs

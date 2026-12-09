@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "Goal"
-location: "L135"
+community: "NetherGenerator.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WanderGoal]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

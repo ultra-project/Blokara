@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mannequin.js"
 type: "code"
-community: "mannequin.test.js"
+community: "behaviors.js"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/behaviorsjs
 ---
 
 # dressMannequin()
@@ -16,4 +16,4 @@ tags:
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[slotFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,24 +1,24 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Goal"
+community: "Mob.js"
 location: "L374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/Mobjs
 ---
 
 # SitGoal
 
 ## Connections
-- [[dot-canStart()_28]] - `method` [EXTRACTED]
-- [[dot-constructor()_82]] - `method` [EXTRACTED]
-- [[dot-start()_26]] - `method` [EXTRACTED]
-- [[dot-tick()_41]] - `method` [EXTRACTED]
+- [[dot-canStart()_13]] - `method` [EXTRACTED]
+- [[dot-constructor()_21]] - `method` [EXTRACTED]
+- [[dot-start()_11]] - `method` [EXTRACTED]
+- [[dot-tick()_21]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

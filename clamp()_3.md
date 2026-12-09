@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/Screamer.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "frissons.js"
-location: "L11"
+community: "Vehicle.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frissonsjs
+  - community/Vehiclejs
 ---
 
 # clamp()
 
 ## Connections
-- [[Screamer.js]] - `contains` [EXTRACTED]
-- [[buildScreamerFace()]] - `calls` [EXTRACTED]
-- [[composeScreamer()]] - `calls` [EXTRACTED]
-- [[showScreamer()]] - `calls` [EXTRACTED]
+- [[dot-tickBoat()]] - `calls` [EXTRACTED]
+- [[dot-tickCart()]] - `calls` [EXTRACTED]
+- [[Vehicle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frissonsjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

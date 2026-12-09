@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-free()]] - `calls` [EXTRACTED]
-- [[dot-play()_3]] - `calls` [INFERRED]
+- [[dot-play()]] - `calls` [INFERRED]
 - [[VoicePool]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

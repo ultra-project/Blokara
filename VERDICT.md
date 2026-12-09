@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "crafting.js"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/craftingjs
 ---
 
 # VERDICT
@@ -16,4 +16,4 @@ tags:
 - [[loot.js]] - `contains` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "withState"
+community: "fonctionnels.js"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/fonctionnelsjs
 ---
 
 # isDisc()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

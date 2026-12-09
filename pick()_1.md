@@ -1,21 +1,18 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L88"
+community: "explosionFX.js"
+location: "L468"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/explosionFXjs
 ---
 
 # pick()
 
 ## Connections
-- [[dot-assemble()]] - `calls` [EXTRACTED]
-- [[dot-burst()_2]] - `calls` [EXTRACTED]
-- [[dot-confetti()]] - `calls` [EXTRACTED]
-- [[dot-dissolve()]] - `calls` [EXTRACTED]
-- [[AchievementsView.js]] - `contains` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[rubble()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

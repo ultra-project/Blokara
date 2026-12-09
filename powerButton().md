@@ -1,20 +1,20 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "InventoryScreen"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/InventoryScreen
 ---
 
 # powerButton()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
 - [[dot-renderBeacon()]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 - [[powerSvg()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "EliseGenerator.js"
+community: "passage.test.js"
 location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGeneratorjs
+  - community/passagetestjs
 ---
 
 # lyretteBush()
@@ -16,4 +16,4 @@ tags:
 - [[EliseGenerator.js]] - `contains` [EXTRACTED]
 - [[passage.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/passagetestjs

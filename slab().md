@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/asie.js"
 type: "code"
-community: "asie.js"
+community: "withState"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asiejs
+  - community/withState
 ---
 
 # slab()
@@ -15,4 +15,4 @@ tags:
 - [[asie.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asiejs
+#graphify/code #graphify/EXTRACTED #community/withState

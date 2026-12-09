@@ -1,22 +1,35 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "minimap.test.js"
-location: "L317"
+community: "frissons.js"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/frissonsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drawBase()]] - `calls` [EXTRACTED]
-- [[dot-drawTarget()]] - `calls` [EXTRACTED]
-- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
-- [[dot-resize()_1]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[screenToWorld()]] - `calls` [EXTRACTED]
+- [[dot-behind()]] - `calls` [EXTRACTED]
+- [[dot-darkAt()]] - `calls` [EXTRACTED]
+- [[dot-drawVignette()]] - `calls` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [EXTRACTED]
+- [[dot-scream()]] - `calls` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
+- [[breathSound()]] - `indirect_call` [INFERRED]
+- [[buildEyes()]] - `calls` [EXTRACTED]
+- [[clamp()_1]] - `calls` [EXTRACTED]
+- [[creepStepsSound()]] - `indirect_call` [INFERRED]
+- [[distantScreamSound()]] - `indirect_call` [INFERRED]
+- [[fearHeartSound()]] - `indirect_call` [INFERRED]
+- [[isScary()]] - `calls` [EXTRACTED]
+- [[rand()_1]] - `calls` [EXTRACTED]
+- [[scratchSound()]] - `indirect_call` [INFERRED]
+- [[screamerAllowed()]] - `calls` [EXTRACTED]
+- [[smooth()_5]] - `calls` [EXTRACTED]
+- [[stingerSound()]] - `indirect_call` [INFERRED]
+- [[threatLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

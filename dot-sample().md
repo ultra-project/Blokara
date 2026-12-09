@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "BLOCK"
+community: "TerrainGenerator"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/TerrainGenerator
 ---
 
 # .sample()
@@ -20,7 +20,7 @@ tags:
 - [[dot-getHeight()]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[smooth()]] - `calls` [EXTRACTED]
 - [[spline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "CloudGoal"
-location: "L24"
+community: "weatherSounds.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CloudGoal
+  - community/weatherSoundsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CloudGoal
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "NetherGenerator"
+community: "NetherGenerator.js"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/NetherGeneratorjs
 ---
 
 # NetherGenerator
@@ -17,7 +17,7 @@ tags:
 - [[dot-biomeIndex()]] - `method` [EXTRACTED]
 - [[dot-ceilingAt()]] - `method` [EXTRACTED]
 - [[dot-columnDensity()]] - `method` [EXTRACTED]
-- [[dot-constructor()_125]] - `method` [EXTRACTED]
+- [[dot-constructor()_82]] - `method` [EXTRACTED]
 - [[dot-decorateColumn()]] - `method` [EXTRACTED]
 - [[dot-fillChunk()_1]] - `method` [EXTRACTED]
 - [[dot-floorAt()]] - `method` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[dimensions.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

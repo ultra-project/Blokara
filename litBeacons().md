@@ -12,7 +12,7 @@ tags:
 # litBeacons()
 
 ## Connections
-- [[dot-update()_38]] - `calls` [EXTRACTED]
+- [[dot-update()_41]] - `calls` [EXTRACTED]
 - [[balise.js]] - `contains` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
 - [[beaconBeams.js]] - `imports` [EXTRACTED]

@@ -12,8 +12,8 @@ tags:
 # .done()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[dot-constructor()_16]] - `calls` [EXTRACTED]
+- [[dot-close()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_41]] - `calls` [EXTRACTED]
 - [[BookScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BookScreen

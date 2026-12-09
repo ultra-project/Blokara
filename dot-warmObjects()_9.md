@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/render/potionFX.js"
 type: "code"
-community: "TrialFX"
-location: "L547"
+community: "PotionFX"
+location: "L423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/PotionFX
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[PotionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/PotionFX

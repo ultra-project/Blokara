@@ -12,10 +12,10 @@ tags:
 # .paintOver()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
 - [[dot-clickSlot()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_95]] - `calls` [EXTRACTED]
-- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-constructor()_75]] - `calls` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

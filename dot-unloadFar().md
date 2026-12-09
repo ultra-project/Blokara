@@ -2,7 +2,7 @@
 source_file: "src/world/World.js"
 type: "code"
 community: "World"
-location: "L446"
+location: "L461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,9 @@ tags:
 # .unloadFar()
 
 ## Connections
-- [[dot-dispose()_14]] - `calls` [INFERRED]
+- [[dot-dispose()_13]] - `calls` [INFERRED]
 - [[dot-invalidateChunkCache()]] - `calls` [EXTRACTED]
-- [[dot-update()_46]] - `calls` [EXTRACTED]
+- [[dot-update()_48]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

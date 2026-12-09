@@ -1,21 +1,28 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "PortalOpening"
-location: "L365"
+community: "StationAnimations"
+location: "L510"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/StationAnimations
 ---
 
 # .once()
 
 ## Connections
-- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
-- [[dot-update()_47]] - `calls` [EXTRACTED]
-- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[dot-stepAlembic()]] - `calls` [EXTRACTED]
+- [[dot-stepAnvil()]] - `calls` [EXTRACTED]
+- [[dot-stepBell()]] - `calls` [EXTRACTED]
+- [[dot-stepCartography()]] - `calls` [EXTRACTED]
+- [[dot-stepFletching()]] - `calls` [EXTRACTED]
+- [[dot-stepGrindstone()]] - `calls` [EXTRACTED]
+- [[dot-stepJukebox()]] - `calls` [EXTRACTED]
+- [[dot-stepLoom()]] - `calls` [EXTRACTED]
+- [[dot-stepSmithing()]] - `calls` [EXTRACTED]
+- [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
+- [[dot-stepToss()]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

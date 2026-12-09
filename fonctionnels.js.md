@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "withState"
+community: "fonctionnels.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/fonctionnelsjs
 ---
 
 # fonctionnels.js
@@ -22,23 +22,23 @@ tags:
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[box()]] - `contains` [EXTRACTED]
+- [[box()_4]] - `contains` [EXTRACTED]
 - [[campfireResult()]] - `contains` [EXTRACTED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
 - [[cauldronUse()]] - `contains` [EXTRACTED]
-- [[consume()]] - `contains` [EXTRACTED]
+- [[consume()_4]] - `contains` [EXTRACTED]
 - [[containerAt()]] - `imports` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[currentWorld()]] - `imports` [EXTRACTED]
-- [[def()]] - `contains` [EXTRACTED]
-- [[drop()]] - `contains` [EXTRACTED]
+- [[def()_8]] - `contains` [EXTRACTED]
+- [[drop()_2]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[face6()]] - `contains` [EXTRACTED]
+- [[face6()_1]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
-- [[held()]] - `contains` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[held()_1]] - `contains` [EXTRACTED]
 - [[heldItem()]] - `contains` [EXTRACTED]
 - [[isBook()]] - `contains` [EXTRACTED]
 - [[isCampfire()]] - `contains` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[lookFacing()]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[one()]] - `contains` [EXTRACTED]
+- [[one()_4]] - `contains` [EXTRACTED]
 - [[registerBreak()]] - `imports` [EXTRACTED]
 - [[registerPlacement()]] - `imports` [EXTRACTED]
 - [[registerScheduledTick()]] - `imports` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

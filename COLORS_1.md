@@ -1,17 +1,17 @@
 ---
-source_file: "tests/sacs-livres.test.js"
+source_file: "src/player/bowModel.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L19"
+community: "PlayerView.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/PlayerViewjs
 ---
 
 # COLORS
 
 ## Connections
-- [[sacs-livres.test.js]] - `contains` [EXTRACTED]
+- [[bowModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

@@ -1,24 +1,20 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L115"
+community: "blockDecor.js"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/blockDecorjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drop()]] - `calls` [EXTRACTED]
-- [[dot-puff()]] - `calls` [EXTRACTED]
-- [[ShellBoxes]] - `method` [EXTRACTED]
-- [[easeIn()]] - `calls` [EXTRACTED]
-- [[easeOutBack()]] - `calls` [EXTRACTED]
-- [[isBox()]] - `calls` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
-- [[withState()]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-dispose()_1]] - `calls` [EXTRACTED]
+- [[dot-lightAt()]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

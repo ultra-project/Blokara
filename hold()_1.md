@@ -1,12 +1,12 @@
 ---
 source_file: "tests/attelage.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "events.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/eventsjs
 ---
 
 # hold()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[attelage.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/eventsjs

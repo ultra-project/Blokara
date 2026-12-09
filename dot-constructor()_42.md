@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "LucineGoal"
-location: "L78"
+community: "TrialFX"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/TrialFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/TrialFX

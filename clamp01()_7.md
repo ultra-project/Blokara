@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "PortalOpening"
-location: "L41"
+community: "mannequins.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/mannequinsjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[phase()_1]] - `calls` [EXTRACTED]
-- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[woodCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

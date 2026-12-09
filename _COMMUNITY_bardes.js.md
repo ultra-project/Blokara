@@ -17,7 +17,7 @@ members: 12
 - [[bardes.js]] - code - src/gameplay/bardes.js
 - [[canArmorWolf()]] - code - src/gameplay/bardes.js
 - [[canBard()]] - code - src/gameplay/bardes.js
-- [[creative()]] - code - src/gameplay/bardes.js
+- [[creative()_1]] - code - src/gameplay/bardes.js
 - [[dropAt()]] - code - src/gameplay/bardes.js
 - [[give()]] - code - src/gameplay/bardes.js
 
@@ -29,15 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_stations.js]]
+- 5 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_events.js]]
 - 2 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_merveilles.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_Mob]]
+- 2 edges to [[_COMMUNITY_faune.js]]
+- 1 edge to [[_COMMUNITY_GoalSelector]]
 
 ## Top bridge nodes
-- [[bardes.js]] - degree 21, connects to 6 communities
+- [[bardes.js]] - degree 21, connects to 4 communities
 - [[absorbMobArmor()]] - degree 5, connects to 3 communities
 - [[bardeArmor()]] - degree 3, connects to 1 community

@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "minimap.test.js"
-location: "L94"
+community: "blockReader.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/blockReaderjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

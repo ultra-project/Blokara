@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L93"
+community: "introWater.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-start()_30]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

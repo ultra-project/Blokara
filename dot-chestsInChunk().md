@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "hash2D"
+community: "ChunkWriter"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/ChunkWriter
 ---
 
 # .chestsInChunk()
 
 ## Connections
-- [[dot-constructor()_132]] - `calls` [EXTRACTED]
-- [[dot-palaisChests()]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[dot-plansIn()]] - `calls` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

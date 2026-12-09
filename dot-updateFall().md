@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-centerOf()]] - `calls` [EXTRACTED]
 - [[dot-crush()]] - `calls` [EXTRACTED]
-- [[dot-impact()_2]] - `calls` [EXTRACTED]
+- [[dot-impact()_1]] - `calls` [EXTRACTED]
 - [[dot-leafFlutter()]] - `calls` [EXTRACTED]
 - [[dot-pose()]] - `calls` [EXTRACTED]
 - [[dot-touching()]] - `calls` [EXTRACTED]
-- [[dot-update()_16]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 - [[tipAcceleration()]] - `calls` [EXTRACTED]
 

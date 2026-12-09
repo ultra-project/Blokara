@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "blockTextures.js"
-location: "L90"
+community: "blockIndex"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

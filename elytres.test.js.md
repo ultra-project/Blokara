@@ -1,19 +1,19 @@
 ---
 source_file: "tests/elytres.test.js"
 type: "code"
-community: "items.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/eventsjs
 ---
 
 # elytres.test.js
 
 ## Connections
 - [[Player.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_3]] - `contains` [EXTRACTED]
+- [[addEventListener()_8]] - `contains` [EXTRACTED]
 - [[elytres.js]] - `dynamic_import` [EXTRACTED]
 - [[gameplayindex.js]] - `dynamic_import` [EXTRACTED]
 - [[itemUse.js]] - `dynamic_import` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -8,7 +8,7 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[dot-constructor()_25]] - code - src/render/weaponFX.js
+- [[dot-constructor()_49]] - code - src/render/weaponFX.js
 - [[dot-groundAt()]] - code - src/render/weaponFX.js
 - [[dot-light()]] - code - src/render/weaponFX.js
 - [[dot-onCatch()]] - code - src/render/weaponFX.js
@@ -19,7 +19,7 @@ members: 14
 - [[dot-onSmash()]] - code - src/render/weaponFX.js
 - [[dot-onStuck()]] - code - src/render/weaponFX.js
 - [[dot-onThrow()]] - code - src/render/weaponFX.js
-- [[dot-update()_11]] - code - src/render/weaponFX.js
+- [[dot-update()_12]] - code - src/render/weaponFX.js
 - [[WeaponFX]] - code - src/render/weaponFX.js
 - [[rnd()_4]] - code - src/render/weaponFX.js
 

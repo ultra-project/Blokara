@@ -12,10 +12,10 @@ tags:
 # .fit()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
+- [[dot-build()_5]] - `calls` [EXTRACTED]
 - [[dot-buildAchievements()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_95]] - `calls` [EXTRACTED]
+- [[dot-constructor()_75]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[options_1]] - `calls` [INFERRED]
 

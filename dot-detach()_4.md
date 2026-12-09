@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "EntityManager"
+community: "dynamite.test.js"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/dynamitetestjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_8]] - `calls` [INFERRED]
+- [[dot-clear()_10]] - `calls` [INFERRED]
 - [[Vehicle]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

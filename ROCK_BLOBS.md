@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "BLOCK"
+community: "TerrainGenerator.js"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/TerrainGeneratorjs
 ---
 
 # ROCK_BLOBS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TerrainGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

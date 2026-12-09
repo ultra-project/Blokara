@@ -1,13 +1,21 @@
 ---
 type: community
-members: 25
+members: 32
 ---
 
 # Blokara
 
-**Members:** 25 nodes
+**Members:** 32 nodes
 
 ## Members
+- [[dot-canContinue()_29]] - code - src/entity/ai.js
+- [[dot-canStart()_35]] - code - src/entity/ai.js
+- [[dot-constructor()_129]] - code - src/entity/ai.js
+- [[dot-near()_7]] - code - src/entity/ai.js
+- [[dot-pick()_6]] - code - src/entity/ai.js
+- [[dot-start()_35]] - code - src/entity/ai.js
+- [[dot-stop()_34]] - code - src/entity/ai.js
+- [[dot-tick()_51]] - code - src/entity/ai.js
 - [[Architecture]] - document - README.md
 - [[Blocs génériques]] - document - README.md
 - [[Blocs inventés]] - document - README.md
@@ -17,8 +25,7 @@ members: 25
 - [[Contrôles (§7.1)]] - document - README.md
 - [[Créatures inventées]] - document - README.md
 - [[Dragons]] - document - README.md
-- [[Faune marine]] - document - README.md
-- [[Faune réelle]] - document - README.md
+- [[FugitiveGoal]] - code - src/entity/ai.js
 - [[Interfaces (style « Verre givré »)]] - document - README.md
 - [[Jouer en ligne]] - document - README.md
 - [[Lancer]] - document - README.md
@@ -42,13 +49,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ai.js]]
+- 7 edges to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_AvoidPlayerGoal]]
 - 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_rgb]]
-- 1 edge to [[_COMMUNITY_FugitiveGoal]]
 
 ## Top bridge nodes
 - [[Blokara]] - degree 24, connects to 1 community
-- [[Faune réelle]] - degree 3, connects to 1 community
+- [[FugitiveGoal]] - degree 13, connects to 1 community
+- [[dot-pick()_6]] - degree 4, connects to 1 community
 - [[Dragons]] - degree 2, connects to 1 community
-- [[Faune marine]] - degree 2, connects to 1 community

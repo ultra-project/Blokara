@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mannequin.test.js"
 type: "code"
-community: "mannequin.test.js"
+community: "behaviors.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequintestjs
+  - community/behaviorsjs
 ---
 
 # LOWER
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mannequin.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequintestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "t"
-location: "L93"
+community: "world.test.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/worldtestjs
 ---
 
 # .open()
 
 ## Connections
-- [[dot-render()_9]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[dot-listWorlds()]] - `calls` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
+- [[deleteWorld()]] - `calls` [EXTRACTED]
+- [[req()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

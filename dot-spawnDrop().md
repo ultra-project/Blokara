@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-add()_1]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
-- [[dot-die()]] - `calls` [EXTRACTED]
+- [[dot-die()_1]] - `calls` [EXTRACTED]
 - [[dot-dropSelected()]] - `calls` [EXTRACTED]
 - [[dot-updateActions()]] - `calls` [EXTRACTED]
 - [[dot-useBucket()]] - `calls` [EXTRACTED]

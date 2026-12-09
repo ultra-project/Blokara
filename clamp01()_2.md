@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "discFX.js"
-location: "L23"
+community: "portal.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/portaljs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-update()_27]] - `calls` [EXTRACTED]
-- [[bandLevels()]] - `calls` [EXTRACTED]
-- [[discFX.js]] - `contains` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[phase()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

@@ -12,7 +12,7 @@ tags:
 # main.js
 
 ## Connections
-- [[ACHIEVEMENTS_1]] - `imports` [EXTRACTED]
+- [[ACHIEVEMENTS_2]] - `imports` [EXTRACTED]
 - [[AchievementToast]] - `imports` [EXTRACTED]
 - [[Achievements]] - `imports` [EXTRACTED]
 - [[AchievementsView.js]] - `imports_from` [EXTRACTED]
@@ -62,7 +62,7 @@ tags:
 - [[ItemPreview.js]] - `imports_from` [EXTRACTED]
 - [[Keybinds]] - `imports` [EXTRACTED]
 - [[LOOT_TABLES]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_1]] - `contains` [EXTRACTED]
+- [[LOOT_TABLES_2]] - `contains` [EXTRACTED]
 - [[LeashRenderer]] - `imports` [EXTRACTED]
 - [[Mannequins]] - `imports` [EXTRACTED]
 - [[Menus.js]] - `imports_from` [EXTRACTED]
@@ -127,7 +127,7 @@ tags:
 - [[WorldStorage]] - `imports` [EXTRACTED]
 - [[WorldStorage.js]] - `imports_from` [EXTRACTED]
 - [[achToast]] - `contains` [EXTRACTED]
-- [[achievements_2]] - `contains` [EXTRACTED]
+- [[achievements_1]] - `contains` [EXTRACTED]
 - [[achievements.js]] - `imports_from` [EXTRACTED]
 - [[applyQuality()]] - `contains` [EXTRACTED]
 - [[applyRenderDistance()]] - `contains` [EXTRACTED]
@@ -277,7 +277,7 @@ tags:
 - [[setTerrainMaterial()]] - `imports` [EXTRACTED]
 - [[setTridentModel()]] - `imports` [EXTRACTED]
 - [[shaderGuard.js]] - `imports_from` [EXTRACTED]
-- [[sheet_1]] - `contains` [EXTRACTED]
+- [[sheet_2]] - `contains` [EXTRACTED]
 - [[shellBoxes_1]] - `contains` [EXTRACTED]
 - [[shellBoxes.js]] - `imports_from` [EXTRACTED]
 - [[showCurseFlash()]] - `imports` [EXTRACTED]
@@ -329,7 +329,7 @@ tags:
 - [[weatherSounds.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnims]] - `contains` [EXTRACTED]
-- [[world_1]] - `contains` [EXTRACTED]
+- [[world_3]] - `contains` [EXTRACTED]
 - [[worldMap_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainjs

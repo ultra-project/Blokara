@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "ai.js"
-location: "L158"
+community: "blockReader.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/blockReaderjs
 ---
 
 # .tick()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[dot-impact()_2]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

@@ -1,22 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L95"
+community: "NetherGenerator.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [EXTRACTED]
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
-- [[blockKey()]] - `calls` [EXTRACTED]
-- [[isHostile()]] - `calls` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

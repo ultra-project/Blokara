@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[enchantFX.test.js]] - `contains` [EXTRACTED]
-- [[setup()_6]] - `calls` [EXTRACTED]
+- [[setup()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "WeatherState"
-location: "L413"
+community: "creatures-lot6e.test.js"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/creatures-lot6etestjs
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-restore()]] - `calls` [INFERRED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs

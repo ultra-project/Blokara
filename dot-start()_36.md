@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "keybinds.js"
-location: "L123"
+community: "simulation-hooks.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/simulation-hooksjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-render()_10]] - `calls` [EXTRACTED]
-- [[dot-restart()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-say()]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
+- [[stateOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-build()_10]] - `calls` [EXTRACTED]
-- [[dot-shatter()]] - `calls` [EXTRACTED]
+- [[dot-shatter()_1]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

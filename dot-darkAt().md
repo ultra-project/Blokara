@@ -12,9 +12,9 @@ tags:
 # .darkAt()
 
 ## Connections
-- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
 - [[Frissons]] - `method` [EXTRACTED]
 - [[effectiveSkyLight()]] - `calls` [EXTRACTED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[smooth()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frissonsjs

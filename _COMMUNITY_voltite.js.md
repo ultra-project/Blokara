@@ -1,15 +1,15 @@
 ---
 type: community
-members: 49
+members: 52
 ---
 
 # voltite.js
 
-**Members:** 49 nodes
+**Members:** 52 nodes
 
 ## Members
 - [[AROUND]] - code - src/gameplay/voltite.js
-- [[B()]] - code - src/gameplay/voltite.js
+- [[B()_1]] - code - src/gameplay/voltite.js
 - [[BUTTONS]] - code - src/gameplay/voltite.js
 - [[BUTTON_TICKS]] - code - src/gameplay/voltite.js
 - [[FRAGILE_MODELS]] - code - src/gameplay/voltite.js
@@ -23,10 +23,9 @@ members: 49
 - [[SOURCE_KEYS]] - code - src/gameplay/voltite.js
 - [[boxesOf()]] - code - src/gameplay/voltite.js
 - [[breakWithDrops()]] - code - src/gameplay/voltite.js
-- [[bulbTick()]] - code - src/gameplay/voltite-machines.js
 - [[buttonTicks()]] - code - src/gameplay/voltite.js
 - [[clip()]] - code - src/gameplay/voltite.js
-- [[def()_1]] - code - src/gameplay/voltite.js
+- [[def()_2]] - code - src/gameplay/voltite.js
 - [[detonate()]] - code - src/gameplay/voltite.js
 - [[doorTick()]] - code - src/gameplay/voltite.js
 - [[explosiveTick()]] - code - src/gameplay/voltite.js
@@ -38,10 +37,12 @@ members: 49
 - [[ignite()]] - code - src/gameplay/voltite.js
 - [[inputPower()]] - code - src/gameplay/voltite.js
 - [[instrumentOf()]] - code - src/gameplay/voltite.js
+- [[isWire()]] - code - src/world/mesher.js
 - [[lampOff]] - code - src/gameplay/voltite.js
 - [[movability()]] - code - src/gameplay/voltite.js
 - [[moveBlocks()]] - code - src/gameplay/voltite.js
 - [[networkDone]] - code - src/gameplay/voltite.js
+- [[occludes()]] - code - src/world/mesher.js
 - [[pistonTick()]] - code - src/gameplay/voltite.js
 - [[plateSeen]] - code - src/gameplay/voltite.js
 - [[plateTick()]] - code - src/gameplay/voltite.js
@@ -53,10 +54,12 @@ members: 49
 - [[resolvePush()]] - code - src/gameplay/voltite.js
 - [[retract()]] - code - src/gameplay/voltite.js
 - [[setPowerState()]] - code - src/gameplay/voltite.js
+- [[updateNetwork()]] - code - src/gameplay/voltite.js
 - [[voltite.js]] - code - src/gameplay/voltite.js
 - [[voltiteFrame()]] - code - src/gameplay/voltite.js
 - [[wakeAround()]] - code - src/gameplay/voltite.js
 - [[weightedPower()]] - code - src/gameplay/voltite.js
+- [[wireLinks()]] - code - src/gameplay/voltite.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,32 +69,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_emitPower]]
+- 18 edges to [[_COMMUNITY_emitPower]]
+- 16 edges to [[_COMMUNITY_blocks.js]]
 - 15 edges to [[_COMMUNITY_voltite-machines.js]]
-- 11 edges to [[_COMMUNITY_withState]]
-- 10 edges to [[_COMMUNITY_fire.js]]
-- 7 edges to [[_COMMUNITY_BLOCK]]
+- 8 edges to [[_COMMUNITY_fire.js]]
+- 8 edges to [[_COMMUNITY_withState]]
+- 6 edges to [[_COMMUNITY_mesher.js]]
+- 5 edges to [[_COMMUNITY_crafting.js]]
 - 5 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 4 edges to [[_COMMUNITY_voltite-machines.test.js]]
-- 4 edges to [[_COMMUNITY_mesher.js]]
-- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 4 edges to [[_COMMUNITY_behaviors.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_portal.js]]
+- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 3 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_Blast.js]]
 - 2 edges to [[_COMMUNITY_isLiquid]]
 - 2 edges to [[_COMMUNITY_lookFacing]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_portal.js]]
 - 2 edges to [[_COMMUNITY_dynamite.test.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 2 edges to [[_COMMUNITY_mobilier.js]]
-- 2 edges to [[_COMMUNITY_blocs.test.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_blocs.js]]
 
 ## Top bridge nodes
-- [[voltite.js]] - degree 109, connects to 22 communities
+- [[voltite.js]] - degree 109, connects to 19 communities
 - [[ignite()]] - degree 12, connects to 5 communities
-- [[voltiteFrame()]] - degree 8, connects to 3 communities
-- [[def()_1]] - degree 21, connects to 2 communities
+- [[isWire()]] - degree 9, connects to 3 communities
+- [[def()_2]] - degree 21, connects to 2 communities
 - [[pressPlate()]] - degree 9, connects to 2 communities

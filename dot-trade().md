@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-close()_10]] - `calls` [EXTRACTED]
-- [[dot-render()_9]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
 - [[TradeScreen]] - `method` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 

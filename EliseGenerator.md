@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "hash2D"
+community: "EliseGenerator"
 location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/EliseGenerator
 ---
 
 # EliseGenerator
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-archiveColumn()]] - `method` [EXTRACTED]
 - [[dot-buildingColumn()]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_2]] - `method` [EXTRACTED]
 - [[dot-cityColumn()]] - `method` [EXTRACTED]
-- [[dot-constructor()_132]] - `method` [EXTRACTED]
+- [[dot-constructor()_134]] - `method` [EXTRACTED]
 - [[dot-courtroom()]] - `method` [EXTRACTED]
 - [[dot-fillChunk()_2]] - `method` [EXTRACTED]
 - [[dot-getBiome()_2]] - `method` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 - [[elise-ville.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

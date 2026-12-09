@@ -1,20 +1,18 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Player"
-location: "L645"
+community: "EntityManager"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/EntityManager
 ---
 
 # .sweep()
 
 ## Connections
-- [[dot-aabb()]] - `calls` [EXTRACTED]
-- [[dot-boxesIn()]] - `calls` [EXTRACTED]
-- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-tick()_55]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/EntityManager

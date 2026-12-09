@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "getItem"
+community: "survie.test.js"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/survietestjs
 ---
 
 # SMELT_XP
@@ -15,4 +15,4 @@ tags:
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[xp.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/survietestjs

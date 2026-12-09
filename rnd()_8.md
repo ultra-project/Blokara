@@ -1,24 +1,24 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "mannequins.js"
-location: "L31"
+community: "treeFall.js"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/treeFalljs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-clank()]] - `calls` [EXTRACTED]
-- [[dot-dustRing()]] - `calls` [EXTRACTED]
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-onUndress()]] - `calls` [EXTRACTED]
-- [[dot-sawdust()]] - `calls` [EXTRACTED]
-- [[dot-splinters()]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[mannequins.js]] - `contains` [EXTRACTED]
+- [[dot-burst()_1]] - `calls` [EXTRACTED]
+- [[dot-impact()_1]] - `calls` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-onFell()]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[treeFall.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

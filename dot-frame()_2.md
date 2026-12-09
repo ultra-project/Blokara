@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-grab()]] - `calls` [EXTRACTED]
-- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-land()]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

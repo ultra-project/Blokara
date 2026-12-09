@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "discFX.js"
-location: "L128"
+community: "blockReader.js"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/blockReaderjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeatDetector]] - `calls` [EXTRACTED]
-- [[DiscFX]] - `method` [EXTRACTED]
-- [[shadedCube()_1]] - `calls` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

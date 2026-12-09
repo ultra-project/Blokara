@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "ChunkWriter"
-location: "L63"
+community: "commands.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/commandsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[dot-close()_11]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/commandsjs

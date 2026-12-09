@@ -12,6 +12,7 @@ tags:
 # Intro.js
 
 ## Connections
+- [[HOLD_AT]] - `imports` [EXTRACTED]
 - [[INTRO_DURATION]] - `imports` [EXTRACTED]
 - [[INTRO_TIMELINE]] - `imports` [EXTRACTED]
 - [[Intro]] - `contains` [EXTRACTED]
@@ -20,6 +21,7 @@ tags:
 - [[buildCells()]] - `imports` [EXTRACTED]
 - [[clamp01()_4]] - `contains` [EXTRACTED]
 - [[easeInOut()]] - `contains` [EXTRACTED]
+- [[introGate()]] - `imports` [EXTRACTED]
 - [[introWater.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 

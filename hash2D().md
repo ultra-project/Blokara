@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "hash2D"
+community: "TerrainGenerator.js"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/TerrainGeneratorjs
 ---
 
 # hash2D()
@@ -68,4 +68,4 @@ tags:
 - [[village.js]] - `imports` [EXTRACTED]
 - [[water.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

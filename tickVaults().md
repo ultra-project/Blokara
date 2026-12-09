@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/epreuves.js"
 type: "code"
-community: "obtention.test.js"
+community: "gameplay/epreuves.js"
 location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/gameplay/epreuvesjs
 ---
 
 # tickVaults()
@@ -19,4 +19,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs

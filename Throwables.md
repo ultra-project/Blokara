@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-affectMob()]] - `method` [EXTRACTED]
-- [[dot-constructor()_28]] - `method` [EXTRACTED]
+- [[dot-constructor()_50]] - `method` [EXTRACTED]
 - [[dot-dispose()_4]] - `method` [EXTRACTED]
 - [[dot-hitsMob()]] - `method` [EXTRACTED]
 - [[dot-launchRocket()]] - `method` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[dot-removeMesh()]] - `method` [EXTRACTED]
 - [[dot-splash()_2]] - `method` [EXTRACTED]
 - [[dot-throwPotion()]] - `method` [EXTRACTED]
-- [[dot-update()_12]] - `method` [EXTRACTED]
+- [[dot-update()_13]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[throwables.js]] - `contains` [EXTRACTED]
 - [[throwables.test.js]] - `imports` [EXTRACTED]

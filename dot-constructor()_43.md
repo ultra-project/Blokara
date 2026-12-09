@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "ElytraFX"
-location: "L17"
+community: "TrialFX"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/TrialFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[ElytraFX]] - `method` [EXTRACTED]
+- [[BeatDetector]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/TrialFX

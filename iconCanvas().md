@@ -12,7 +12,7 @@ tags:
 # iconCanvas()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[blockDecor.js]] - `imports` [EXTRACTED]
 - [[drawIcon()]] - `calls` [EXTRACTED]
 - [[flatGeometry()]] - `calls` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/balise.test.js"
 type: "code"
-community: "three"
-location: "L26"
+community: "balise.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/balisetestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[balise.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/balisetestjs

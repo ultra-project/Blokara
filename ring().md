@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseCity.js"
 type: "code"
-community: "EliseGenerator.js"
+community: "EliseCity.js"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGeneratorjs
+  - community/EliseCityjs
 ---
 
 # ring()
@@ -17,4 +17,4 @@ tags:
 - [[rowHouses()]] - `calls` [EXTRACTED]
 - [[square()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/EliseCityjs

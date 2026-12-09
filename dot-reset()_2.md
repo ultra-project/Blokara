@@ -1,21 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "Experience"
-location: "L24"
+community: "Stats"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Stats
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_17]] - `calls` [EXTRACTED]
-- [[dot-dropOnDeath()]] - `calls` [EXTRACTED]
-- [[dot-restore()_2]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[newSeed()]] - `calls` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Stats

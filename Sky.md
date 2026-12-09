@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/Sky.js"
 type: "code"
-community: "blockTextures.js"
+community: "TerrainMaterial.js"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/TerrainMaterialjs
 ---
 
 # Sky
 
 ## Connections
-- [[dot-constructor()_141]] - `method` [EXTRACTED]
-- [[dot-update()_51]] - `method` [EXTRACTED]
+- [[dot-constructor()_28]] - `method` [EXTRACTED]
+- [[dot-update()_1]] - `method` [EXTRACTED]
 - [[Sky.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

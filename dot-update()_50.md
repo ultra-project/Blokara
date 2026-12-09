@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "blockTextures.js"
-location: "L66"
+community: "particles.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/particlesjs
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

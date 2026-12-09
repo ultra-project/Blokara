@@ -1,12 +1,12 @@
 ---
 source_file: "tests/objets.test.js"
 type: "code"
-community: "getItem"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/craftingjs
 ---
 
 # objets.test.js
@@ -26,7 +26,7 @@ tags:
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[g()_2]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[maxDurability()]] - `imports` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/craftingjs

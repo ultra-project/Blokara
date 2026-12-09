@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Options.js"
+community: "Keybinds"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/Keybinds
 ---
 
 # VOLUME_LABELS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Options.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

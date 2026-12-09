@@ -1,19 +1,21 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "audio.test.js"
-location: "L178"
+community: "mannequins.js"
+location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/mannequinsjs
 ---
 
 # .update()
 
 ## Connections
+- [[dot-animate()]] - `calls` [EXTRACTED]
 - [[dot-scan()_4]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

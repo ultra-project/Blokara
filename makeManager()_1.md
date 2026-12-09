@@ -1,22 +1,20 @@
 ---
-source_file: "tests/creatures-lot6e.test.js"
+source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "getItem"
-location: "L29"
+community: "blocks.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # makeManager()
 
 ## Connections
-- [[BlockEntities]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[clearSkulls()]] - `calls` [EXTRACTED]
-- [[creatures-lot6e.test.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[makeWorld()_2]] - `calls` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocksjs

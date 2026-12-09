@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "heldItem.js"
-location: "L2211"
+community: "items/icons.js"
+location: "L2278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/items/iconsjs
 ---
 
 # blockFacePixels()
@@ -19,4 +19,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

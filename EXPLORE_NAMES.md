@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/cartes.js"
 type: "code"
-community: "obtention.test.js"
+community: "gameplay/epreuves.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/gameplay/epreuvesjs
 ---
 
 # EXPLORE_NAMES
@@ -15,4 +15,4 @@ tags:
 - [[cartes.js]] - `contains` [EXTRACTED]
 - [[epreuves.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs

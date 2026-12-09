@@ -12,7 +12,7 @@ members: 13
 - [[CASE]] - code - src/items/explosiveTexture.js
 - [[EXPLOSIVE_GLSL]] - code - src/items/explosiveTexture.js
 - [[FILM]] - code - src/items/explosiveTexture.js
-- [[IRON]] - code - src/items/explosiveTexture.js
+- [[IRON_1]] - code - src/items/explosiveTexture.js
 - [[OAK]] - code - src/items/explosiveTexture.js
 - [[PINE]] - code - src/items/explosiveTexture.js
 - [[YEL]] - code - src/items/explosiveTexture.js
@@ -31,8 +31,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 2 edges to [[_COMMUNITY_blockTextures.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
 
 ## Top bridge nodes
 - [[explosiveTexture.js]] - degree 15, connects to 3 communities

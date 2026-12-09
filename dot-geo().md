@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_5]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_7]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

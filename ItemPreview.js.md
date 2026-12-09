@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "ItemEntity.js"
+community: "buildHeldItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/buildHeldItem
 ---
 
 # ItemPreview.js
@@ -20,7 +20,7 @@ tags:
 - [[buildModel()]] - `imports` [EXTRACTED]
 - [[disposeHeldItem()]] - `imports` [EXTRACTED]
 - [[disposeModel()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[guardShaders()]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[warmModelTypes()]] - `imports` [EXTRACTED]
 - [[warmUp()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "ai.js"
-location: "L120"
+community: "blockReader.js"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/blockReaderjs
 ---
 
 # .tick()
 
 ## Connections
-- [[LaserGoal]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

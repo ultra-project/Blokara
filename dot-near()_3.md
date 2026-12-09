@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "LookAtPlayerGoal"
-location: "L164"
+community: "chestAnimations.js"
+location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LookAtPlayerGoal
+  - community/chestAnimationsjs
 ---
 
 # .near()
 
 ## Connections
-- [[dot-canContinue()_15]] - `calls` [EXTRACTED]
-- [[dot-canStart()_19]] - `calls` [EXTRACTED]
-- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-open()_4]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

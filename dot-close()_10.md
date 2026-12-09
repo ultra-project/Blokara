@@ -12,8 +12,8 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-constructor()_116]] - `calls` [EXTRACTED]
-- [[dot-onClose()_6]] - `calls` [EXTRACTED]
+- [[dot-constructor()_126]] - `calls` [EXTRACTED]
+- [[dot-onClose()_5]] - `calls` [EXTRACTED]
 - [[dot-trade()]] - `calls` [EXTRACTED]
 - [[TradeScreen]] - `method` [EXTRACTED]
 

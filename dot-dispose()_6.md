@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "StationAnimations"
-location: "L1415"
+community: "portal.js"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/portaljs
 ---
 
 # .dispose()
 
 ## Connections
 - [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[setPortalOpener()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/portaljs

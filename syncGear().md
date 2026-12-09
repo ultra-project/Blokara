@@ -12,7 +12,7 @@ tags:
 # syncGear()
 
 ## Connections
-- [[dot-render()_5]] - `calls` [EXTRACTED]
+- [[dot-render()_10]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[buildLabel()]] - `calls` [EXTRACTED]
 - [[buildSaddle()]] - `calls` [EXTRACTED]

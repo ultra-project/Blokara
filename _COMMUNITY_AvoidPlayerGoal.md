@@ -8,20 +8,20 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[dot-canContinue()]] - code - src/entity/ai.js
-- [[dot-canStart()]] - code - src/entity/ai.js
-- [[dot-canStart()_1]] - code - src/entity/ai.js
-- [[dot-constructor()_11]] - code - src/entity/ai.js
-- [[dot-constructor()_12]] - code - src/entity/ai.js
+- [[dot-canContinue()_13]] - code - src/entity/ai.js
+- [[dot-canStart()_18]] - code - src/entity/ai.js
+- [[dot-canStart()_19]] - code - src/entity/ai.js
+- [[dot-constructor()_36]] - code - src/entity/ai.js
+- [[dot-constructor()_37]] - code - src/entity/ai.js
 - [[dot-near()]] - code - src/entity/ai.js
-- [[dot-pick()]] - code - src/entity/ai.js
-- [[dot-pick()_1]] - code - src/entity/ai.js
-- [[dot-start()]] - code - src/entity/ai.js
-- [[dot-start()_1]] - code - src/entity/ai.js
-- [[dot-stop()]] - code - src/entity/ai.js
-- [[dot-stop()_1]] - code - src/entity/ai.js
-- [[dot-tick()_3]] - code - src/entity/ai.js
-- [[dot-tick()_4]] - code - src/entity/ai.js
+- [[dot-pick()_2]] - code - src/entity/ai.js
+- [[dot-pick()_3]] - code - src/entity/ai.js
+- [[dot-start()_13]] - code - src/entity/ai.js
+- [[dot-start()_14]] - code - src/entity/ai.js
+- [[dot-stop()_15]] - code - src/entity/ai.js
+- [[dot-stop()_16]] - code - src/entity/ai.js
+- [[dot-tick()_27]] - code - src/entity/ai.js
+- [[dot-tick()_28]] - code - src/entity/ai.js
 - [[AvoidPlayerGoal]] - code - src/entity/ai.js
 - [[PanicGoal]] - code - src/entity/ai.js
 - [[fleeFrom()]] - code - src/entity/ai.js
@@ -34,14 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ai.js]]
-- 2 edges to [[_COMMUNITY_buildGoals]]
-- 2 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_Goal]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_FugitiveGoal]]
+- 9 edges to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_creatures-lot6d.test.js]]
+- 1 edge to [[_COMMUNITY_Blokara]]
 
 ## Top bridge nodes
-- [[AvoidPlayerGoal]] - degree 12, connects to 4 communities
-- [[PanicGoal]] - degree 10, connects to 4 communities
 - [[fleeFrom()]] - degree 5, connects to 3 communities
+- [[AvoidPlayerGoal]] - degree 12, connects to 1 community
+- [[PanicGoal]] - degree 10, connects to 1 community

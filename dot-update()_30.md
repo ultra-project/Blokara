@@ -1,22 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L174"
+community: "chestAnimations.js"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/chestAnimationsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_7]] - `calls` [INFERRED]
-- [[dot-render()_8]] - `calls` [INFERRED]
-- [[dot-tick()_53]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 - [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

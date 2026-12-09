@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-comet()]] - `calls` [EXTRACTED]
-- [[dot-pop()_1]] - `calls` [EXTRACTED]
+- [[dot-pop()]] - `calls` [EXTRACTED]
 - [[dot-summon()]] - `calls` [EXTRACTED]
 - [[dot-tint()]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]

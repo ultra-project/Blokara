@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "getItem"
-location: "L148"
+community: "WeatherState"
+location: "L412"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/WeatherState
 ---
 
 # .serialize()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-serialize()_5]] - `calls` [INFERRED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/WeatherState

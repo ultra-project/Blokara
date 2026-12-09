@@ -1,18 +1,20 @@
 ---
-source_file: "tests/trident-masse.test.js"
+source_file: "tests/blockAnimations.test.js"
 type: "code"
-community: "trident-masse.test.js"
-location: "L24"
+community: "blockAnimations.test.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trident-massetestjs
+  - community/blockAnimationstestjs
 ---
 
 # setup()
 
 ## Connections
-- [[solid()]] - `indirect_call` [INFERRED]
-- [[trident-masse.test.js]] - `contains` [EXTRACTED]
+- [[BlockAnimations]] - `calls` [EXTRACTED]
+- [[bindBlockAnimations()]] - `calls` [EXTRACTED]
+- [[blockAnimations.test.js]] - `contains` [EXTRACTED]
+- [[makeWorld()_15]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trident-massetestjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

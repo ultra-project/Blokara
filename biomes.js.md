@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/biomes.js"
 type: "code"
-community: "Weather.js"
+community: "TerrainGenerator.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/TerrainGeneratorjs
 ---
 
 # biomes.js
@@ -28,4 +28,4 @@ tags:
 - [[weather.js]] - `imports_from` [EXTRACTED]
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

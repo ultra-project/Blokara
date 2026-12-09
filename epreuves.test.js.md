@@ -1,12 +1,12 @@
 ---
 source_file: "tests/epreuves.test.js"
 type: "code"
-community: "obtention.test.js"
+community: "gameplay/epreuves.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/gameplay/epreuvesjs
 ---
 
 # epreuves.test.js
@@ -31,11 +31,11 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[fakeEntities()_1]] - `contains` [EXTRACTED]
-- [[fakePlayer()_5]] - `contains` [EXTRACTED]
+- [[fakePlayer()_4]] - `contains` [EXTRACTED]
 - [[fakeWorld()_6]] - `contains` [EXTRACTED]
 - [[gameplayepreuves.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[keyVoxels()]] - `imports` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[vaultLoot()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/epreuvesjs

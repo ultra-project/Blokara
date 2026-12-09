@@ -1,22 +1,22 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "buildGoals"
+community: "Mob.js"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Mobjs
 ---
 
 # LurkGoal
 
 ## Connections
-- [[dot-constructor()_34]] - `method` [EXTRACTED]
-- [[dot-tick()_46]] - `method` [EXTRACTED]
+- [[dot-constructor()_12]] - `method` [EXTRACTED]
+- [[dot-tick()_11]] - `method` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[SwimGoal]] - `inherits` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Mobjs

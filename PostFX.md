@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-addOverlay()]] - `method` [EXTRACTED]
-- [[dot-constructor()_52]] - `method` [EXTRACTED]
-- [[dot-render()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_60]] - `method` [EXTRACTED]
+- [[dot-render()_1]] - `method` [EXTRACTED]
 - [[dot-setQuality()]] - `method` [EXTRACTED]
 - [[dot-setSize()]] - `method` [EXTRACTED]
 - [[PostFX.js]] - `contains` [EXTRACTED]

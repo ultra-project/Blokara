@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/passage.js"
 type: "code"
-community: "passage.js"
+community: "passage.test.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/passagejs
+  - community/passagetestjs
 ---
 
 # teleport()
@@ -16,4 +16,4 @@ tags:
 - [[passage.js]] - `contains` [EXTRACTED]
 - [[stepPearl()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/passagejs
+#graphify/code #graphify/EXTRACTED #community/passagetestjs

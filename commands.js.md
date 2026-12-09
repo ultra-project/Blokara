@@ -12,7 +12,7 @@ tags:
 # commands.js
 
 ## Connections
-- [[ALIASES]] - `contains` [EXTRACTED]
+- [[ALIASES_1]] - `contains` [EXTRACTED]
 - [[COMMANDS]] - `contains` [EXTRACTED]
 - [[Chat.js]] - `imports_from` [EXTRACTED]
 - [[CommandError]] - `contains` [EXTRACTED]

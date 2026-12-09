@@ -1,20 +1,21 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L11"
+community: "Menus.js"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/Menusjs
 ---
 
 # escapeHtml()
 
 ## Connections
-- [[dot-next()]] - `calls` [EXTRACTED]
-- [[AchievementsView.js]] - `contains` [EXTRACTED]
-- [[achievementsHtml()]] - `calls` [EXTRACTED]
-- [[cardHtml()]] - `calls` [EXTRACTED]
+- [[dot-buildNewWorld()]] - `calls` [EXTRACTED]
+- [[dot-showWorlds()]] - `calls` [EXTRACTED]
+- [[Menus.js]] - `contains` [EXTRACTED]
+- [[controlsHtml()]] - `calls` [EXTRACTED]
+- [[pauseInfoHtml()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

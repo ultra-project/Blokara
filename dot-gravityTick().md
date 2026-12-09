@@ -12,7 +12,7 @@ tags:
 # .gravityTick()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [EXTRACTED]
+- [[dot-get()_6]] - `calls` [EXTRACTED]
 - [[dot-replace()]] - `calls` [EXTRACTED]
 - [[dot-runScheduled()]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]

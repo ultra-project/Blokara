@@ -2,7 +2,7 @@
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
 community: "ai-merveilles.js"
-location: "L483"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .stop()
 
 ## Connections
-- [[FletriGoal]] - `method` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

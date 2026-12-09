@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nether.test.js"
+source_file: "tests/elise-ville.test.js"
 type: "code"
-community: "items.js"
-location: "L17"
+community: "EliseGenerator.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/EliseGeneratorjs
 ---
 
 # gen
 
 ## Connections
-- [[nether.test.js]] - `contains` [EXTRACTED]
+- [[elise-ville.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs

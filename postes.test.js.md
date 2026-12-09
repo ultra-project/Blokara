@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "withState"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # postes.test.js
@@ -39,7 +39,7 @@ tags:
 - [[mesh()]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[num()_1]] - `contains` [EXTRACTED]
+- [[num()_3]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[pixelDisc()]] - `calls` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/potions-lot10.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "getItem"
-location: "L28"
+community: "crafting.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/craftingjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_2]] - `calls` [EXTRACTED]
-- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/craftingjs

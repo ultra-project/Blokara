@@ -12,7 +12,7 @@ tags:
 # boxesOf()
 
 ## Connections
-- [[dot-shatter()]] - `calls` [EXTRACTED]
+- [[dot-shatter()_1]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 - [[stationFrame()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Blokara"
+community: "Mob.js"
 location: "L284"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Blokara
+  - community/Mobjs
 ---
 
 # Faune réelle
@@ -16,4 +16,4 @@ tags:
 - [[Faune marine]] - `contains` [EXTRACTED]
 - [[quadAnimal()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Blokara
+#graphify/document #graphify/EXTRACTED #community/Mobjs

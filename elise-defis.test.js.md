@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # elise-defis.test.js
@@ -15,7 +15,7 @@ tags:
 - [[ARCHIVE_FLOOR]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[BRIGHT_1]] - `contains` [EXTRACTED]
+- [[BRIGHT]] - `contains` [EXTRACTED]
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[FUGITIVE_RUN]] - `imports` [EXTRACTED]
 - [[GROUND]] - `imports` [EXTRACTED]
-- [[LOOT]] - `imports` [EXTRACTED]
+- [[LOOT_1]] - `imports` [EXTRACTED]
 - [[RECIPES]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[TICK]] - `imports` [EXTRACTED]
@@ -43,24 +43,24 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[listen()_3]] - `contains` [EXTRACTED]
+- [[listen()]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_11]] - `contains` [EXTRACTED]
-- [[makeWorld()_15]] - `contains` [EXTRACTED]
+- [[makeManager()]] - `contains` [EXTRACTED]
+- [[makeWorld()_1]] - `contains` [EXTRACTED]
 - [[reader()]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
 - [[rollVerdict()]] - `imports` [EXTRACTED]
-- [[run()_9]] - `contains` [EXTRACTED]
-- [[seeded()_8]] - `contains` [EXTRACTED]
+- [[run()_10]] - `contains` [EXTRACTED]
+- [[seeded()]] - `contains` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

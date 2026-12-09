@@ -12,29 +12,29 @@ members: 48
 - [[dot-brewed()]] - code - src/render/stationAnimations.js
 - [[dot-campfireFx()]] - code - src/render/stationAnimations.js
 - [[dot-cauldronFx()]] - code - src/render/stationAnimations.js
-- [[dot-clear()_4]] - code - src/render/stationAnimations.js
+- [[dot-clear()_6]] - code - src/render/stationAnimations.js
 - [[dot-closed()]] - code - src/render/stationAnimations.js
-- [[dot-constructor()_92]] - code - src/render/stationAnimations.js
-- [[dot-count()_6]] - code - src/render/stationAnimations.js
-- [[dot-dispose()_6]] - code - src/render/stationAnimations.js
+- [[dot-constructor()_101]] - code - src/render/stationAnimations.js
+- [[dot-count()_4]] - code - src/render/stationAnimations.js
+- [[dot-dispose()_8]] - code - src/render/stationAnimations.js
 - [[dot-dot()]] - code - src/render/stationAnimations.js
 - [[dot-emptied()]] - code - src/render/stationAnimations.js
-- [[dot-finish()_2]] - code - src/render/stationAnimations.js
+- [[dot-finish()_5]] - code - src/render/stationAnimations.js
 - [[dot-forge()]] - code - src/render/stationAnimations.js
 - [[dot-lecternFx()]] - code - src/render/stationAnimations.js
 - [[dot-light()_3]] - code - src/render/stationAnimations.js
-- [[dot-near()_5]] - code - src/render/stationAnimations.js
+- [[dot-near()_4]] - code - src/render/stationAnimations.js
 - [[dot-note()]] - code - src/render/stationAnimations.js
-- [[dot-once()]] - code - src/render/stationAnimations.js
-- [[dot-play()_1]] - code - src/render/stationAnimations.js
+- [[dot-once()_1]] - code - src/render/stationAnimations.js
+- [[dot-play()_3]] - code - src/render/stationAnimations.js
 - [[dot-pose()_2]] - code - src/render/stationAnimations.js
 - [[dot-poseItems()]] - code - src/render/stationAnimations.js
 - [[dot-poseWorkItem()]] - code - src/render/stationAnimations.js
 - [[dot-runes()]] - code - src/render/stationAnimations.js
-- [[dot-shatter()]] - code - src/render/stationAnimations.js
+- [[dot-shatter()_1]] - code - src/render/stationAnimations.js
 - [[dot-spark()_1]] - code - src/render/stationAnimations.js
 - [[dot-squareRing()]] - code - src/render/stationAnimations.js
-- [[dot-step()_3]] - code - src/render/stationAnimations.js
+- [[dot-step()_5]] - code - src/render/stationAnimations.js
 - [[dot-stepAlembic()]] - code - src/render/stationAnimations.js
 - [[dot-stepAnvil()]] - code - src/render/stationAnimations.js
 - [[dot-stepBell()]] - code - src/render/stationAnimations.js
@@ -48,7 +48,7 @@ members: 48
 - [[dot-stepStonecutter()]] - code - src/render/stationAnimations.js
 - [[dot-stepToss()]] - code - src/render/stationAnimations.js
 - [[dot-toss()]] - code - src/render/stationAnimations.js
-- [[dot-update()_24]] - code - src/render/stationAnimations.js
+- [[dot-update()_31]] - code - src/render/stationAnimations.js
 - [[StationAnimations]] - code - src/render/stationAnimations.js
 - [[animatedStation()]] - code - src/render/stationAnimations.js
 - [[boxesOf()_1]] - code - src/render/stationAnimations.js
@@ -65,17 +65,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_stationAnimations.js]]
-- 8 edges to [[_COMMUNITY_withState]]
+- 15 edges to [[_COMMUNITY_stationAnimations.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_buildHeldItem]]
 - 3 edges to [[_COMMUNITY_workbenchAnimations.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_ItemEntity.js]]
 - 1 edge to [[_COMMUNITY_treeFall.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes
 - [[StationAnimations]] - degree 46, connects to 3 communities
-- [[dot-shatter()]] - degree 12, connects to 3 communities
+- [[dot-shatter()_1]] - degree 12, connects to 3 communities
+- [[stationFrame()]] - degree 11, connects to 3 communities
 - [[hammerAngle()]] - degree 6, connects to 3 communities
-- [[stationFrame()]] - degree 11, connects to 2 communities
-- [[dot-toss()]] - degree 6, connects to 2 communities
+- [[boxesOf()_1]] - degree 4, connects to 2 communities

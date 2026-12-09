@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[WeatherAudio]] - `method` [EXTRACTED]
-- [[smooth()_2]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

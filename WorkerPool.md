@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "WorkerPool"
-location: "L2"
+community: "introWater.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkerPool
+  - community/introWaterjs
 ---
 
 # WorkerPool
@@ -14,13 +14,13 @@ tags:
 ## Connections
 - [[dot-averageGenMs()]] - `method` [EXTRACTED]
 - [[dot-averageLightMs()]] - `method` [EXTRACTED]
-- [[dot-busy()]] - `method` [EXTRACTED]
-- [[dot-constructor()_46]] - `calls` [EXTRACTED]
-- [[dot-constructor()_45]] - `method` [EXTRACTED]
+- [[dot-busy()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_30]] - `calls` [EXTRACTED]
+- [[dot-constructor()_87]] - `method` [EXTRACTED]
 - [[dot-onResult()]] - `method` [EXTRACTED]
 - [[dot-pump()]] - `method` [EXTRACTED]
 - [[dot-run()]] - `method` [EXTRACTED]
 - [[WorkerPool.js]] - `contains` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkerPool
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

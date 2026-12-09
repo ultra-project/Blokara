@@ -12,17 +12,17 @@ tags:
 # BannerCloth
 
 ## Connections
-- [[dot-build()_3]] - `method` [EXTRACTED]
+- [[dot-build()_2]] - `method` [EXTRACTED]
 - [[dot-burst()]] - `method` [EXTRACTED]
-- [[dot-constructor()_24]] - `method` [EXTRACTED]
-- [[dot-count()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_48]] - `method` [EXTRACTED]
+- [[dot-count()]] - `method` [EXTRACTED]
 - [[dot-dispose()_3]] - `method` [EXTRACTED]
 - [[dot-fibers()]] - `method` [EXTRACTED]
 - [[dot-lightAt()_1]] - `method` [EXTRACTED]
 - [[dot-onPlace()]] - `method` [EXTRACTED]
 - [[dot-paint()]] - `method` [EXTRACTED]
-- [[dot-scan()_1]] - `method` [EXTRACTED]
-- [[dot-update()_10]] - `method` [EXTRACTED]
+- [[dot-scan()_2]] - `method` [EXTRACTED]
+- [[dot-update()_11]] - `method` [EXTRACTED]
 - [[dot-worldDir()]] - `method` [EXTRACTED]
 - [[dot-worldPoint()]] - `method` [EXTRACTED]
 - [[bannerCloth.js]] - `contains` [EXTRACTED]

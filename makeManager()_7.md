@@ -1,8 +1,8 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
 community: "three"
-location: "L60"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/three

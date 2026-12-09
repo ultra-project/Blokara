@@ -1,18 +1,18 @@
 ---
 source_file: "tests/explosifs.test.js"
 type: "code"
-community: "items.js"
+community: "crafting.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/craftingjs
 ---
 
 # seeded()
 
 ## Connections
 - [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[setup()_3]] - `calls` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

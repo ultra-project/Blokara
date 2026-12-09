@@ -1,80 +1,51 @@
 ---
 type: community
-members: 87
+members: 53
 ---
 
 # blockTextures.js
 
-**Members:** 87 nodes
+**Members:** 53 nodes
 
 ## Members
-- [[dot-constructor()_140]] - code - src/render/Clouds.js
-- [[dot-constructor()_141]] - code - src/render/Sky.js
-- [[dot-constructor()_142]] - code - src/world/blockTextures.js
-- [[dot-each()_1]] - code - src/world/blockTextures.js
-- [[dot-get()_7]] - code - src/world/blockTextures.js
-- [[dot-set()_9]] - code - src/world/blockTextures.js
-- [[dot-shade()]] - code - src/world/blockTextures.js
-- [[dot-update()_50]] - code - src/render/Clouds.js
-- [[dot-update()_51]] - code - src/render/Sky.js
 - [[ALL()]] - code - src/world/blockTextures.js
 - [[CORAL_KEYS]] - code - src/world/blockTextures.js
-- [[Clouds]] - code - src/render/Clouds.js
-- [[Clouds.js]] - code - src/render/Clouds.js
-- [[DEFS_1]] - code - src/world/blockTextures.js
-- [[GLSL_LIGHT]] - code - src/render/shaderLib.js
-- [[GLSL_NOISE]] - code - src/render/shaderLib.js
+- [[DEFS]] - code - src/world/blockTextures.js
 - [[HAY]] - code - src/world/blockTextures.js
-- [[PATTERN_DEFINES]] - code - src/render/TerrainMaterial.js
 - [[REF]] - code - src/world/blockTextures.js
 - [[SET_KEYS]] - code - src/world/blockTextures.js
-- [[SPRITE_COUNT]] - code - src/world/mesher.js
-- [[SPRITE_TILE]] - code - src/world/mesher.js
 - [[STRAW]] - code - src/world/blockTextures.js
-- [[Sky]] - code - src/render/Sky.js
-- [[Sky.js]] - code - src/render/Sky.js
-- [[TEXTURED_KEYS]] - code - src/world/blockTextures.js
-- [[TEX_DRAWS]] - code - src/world/blockTextures.js
-- [[TEX_ROLES]] - code - src/world/blockTextures.js
 - [[TEX_SET_COUNT]] - code - src/world/blockTextures.js
 - [[TEX_TILE_COUNT]] - code - src/world/blockTextures.js
-- [[TEX_VARIANT]] - code - src/world/blockTextures.js
-- [[TerrainMaterial.js]] - code - src/render/TerrainMaterial.js
-- [[Tile]] - code - src/world/blockTextures.js
 - [[W()]] - code - src/world/blockTextures.js
-- [[WaterMaterial.js]] - code - src/render/WaterMaterial.js
 - [[baleEnd()]] - code - src/world/blockTextures.js
 - [[baleSide()]] - code - src/world/blockTextures.js
 - [[baseKey()]] - code - src/world/blockTextures.js
 - [[bee()]] - code - src/world/blockTextures.js
 - [[blockTextures.js]] - code - src/world/blockTextures.js
-- [[cache_11]] - code - src/world/blockTextures.js
-- [[clamp01()_8]] - code - src/world/blockTextures.js
+- [[cache_6]] - code - src/world/blockTextures.js
+- [[clamp01()_3]] - code - src/world/blockTextures.js
 - [[comb()]] - code - src/world/blockTextures.js
 - [[coral()]] - code - src/world/blockTextures.js
 - [[coralTones]] - code - src/world/blockTextures.js
-- [[createBlockTexAtlas()]] - code - src/render/TerrainMaterial.js
-- [[createSpriteAtlas()]] - code - src/render/TerrainMaterial.js
-- [[createTerrainMaterial()]] - code - src/render/TerrainMaterial.js
 - [[crystalline()]] - code - src/world/blockTextures.js
 - [[deadCoral()]] - code - src/world/blockTextures.js
 - [[facets()]] - code - src/world/blockTextures.js
 - [[fbm()]] - code - src/world/blockTextures.js
 - [[fineRock()]] - code - src/world/blockTextures.js
 - [[hashI()]] - code - src/world/blockTextures.js
-- [[hex()_2]] - code - src/world/blockTextures.js
+- [[hex()]] - code - src/world/blockTextures.js
 - [[hiveBody()]] - code - src/world/blockTextures.js
 - [[hiveBottom()]] - code - src/world/blockTextures.js
 - [[hiveTop()]] - code - src/world/blockTextures.js
 - [[jelly()]] - code - src/world/blockTextures.js
 - [[kelpEnd()]] - code - src/world/blockTextures.js
 - [[kelpSide()]] - code - src/world/blockTextures.js
-- [[lum()_1]] - code - src/world/blockTextures.js
 - [[marble()]] - code - src/world/blockTextures.js
-- [[mix()_7]] - code - src/world/blockTextures.js
+- [[mix()_2]] - code - src/world/blockTextures.js
 - [[moss()]] - code - src/world/blockTextures.js
-- [[mul()_2]] - code - src/world/blockTextures.js
-- [[mushroom()_1]] - code - src/world/blockTextures.js
+- [[mul()_1]] - code - src/world/blockTextures.js
+- [[mushroom()]] - code - src/world/blockTextures.js
 - [[nearest()_3]] - code - src/world/blockTextures.js
 - [[nestBottom()]] - code - src/world/blockTextures.js
 - [[nestFront()]] - code - src/world/blockTextures.js
@@ -84,15 +55,10 @@ members: 87
 - [[nuggets()]] - code - src/world/blockTextures.js
 - [[ramp()]] - code - src/world/blockTextures.js
 - [[reefStone()]] - code - src/world/blockTextures.js
-- [[rng()_5]] - code - src/world/blockTextures.js
 - [[seeds()]] - code - src/world/blockTextures.js
-- [[shaderLib.js]] - code - src/render/shaderLib.js
 - [[sponge()]] - code - src/world/blockTextures.js
-- [[texAtlasPixels()]] - code - src/world/blockTextures.js
-- [[texTile()]] - code - src/world/blockTextures.js
 - [[tileNoiseBase()]] - code - src/world/blockTextures.js
 - [[torus()]] - code - src/world/blockTextures.js
-- [[weatherUniforms()]] - code - src/render/TerrainMaterial.js
 - [[wrapD()]] - code - src/world/blockTextures.js
 - [[wrapV()]] - code - src/world/blockTextures.js
 
@@ -104,22 +70,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_withState]]
-- 7 edges to [[_COMMUNITY_itemsicons.js]]
-- 6 edges to [[_COMMUNITY_main.js]]
-- 6 edges to [[_COMMUNITY_BLOCK]]
-- 4 edges to [[_COMMUNITY_three]]
-- 4 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_spritePixels]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_explosiveTexture.js]]
-- 1 edge to [[_COMMUNITY_WorkerPool]]
-- 1 edge to [[_COMMUNITY_ItemEntity.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 9 edges to [[_COMMUNITY_texTile]]
+- 9 edges to [[_COMMUNITY_buildChunkMesh]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 1 edge to [[_COMMUNITY_buildHeldItem]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
 
 ## Top bridge nodes
-- [[TerrainMaterial.js]] - degree 26, connects to 9 communities
-- [[blockTextures.js]] - degree 73, connects to 5 communities
-- [[createTerrainMaterial()]] - degree 7, connects to 3 communities
-- [[texTile()]] - degree 11, connects to 2 communities
-- [[WaterMaterial.js]] - degree 7, connects to 2 communities
+- [[blockTextures.js]] - degree 73, connects to 6 communities
+- [[W()]] - degree 6, connects to 2 communities
+- [[mul()_1]] - degree 19, connects to 1 community
+- [[clamp01()_3]] - degree 3, connects to 1 community

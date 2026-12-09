@@ -19,9 +19,9 @@ tags:
 - [[dot-interact()]] - `calls` [EXTRACTED]
 - [[dot-onDeath()]] - `calls` [EXTRACTED]
 - [[dot-restore()_7]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[ItemEntity]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -1,24 +1,24 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/items/flowerSprites.js"
 type: "code"
-community: "spritePixels"
-location: "L225"
+community: "flowerSprites.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/flowerSpritesjs
 ---
 
 # sh()
 
 ## Connections
-- [[blades()]] - `calls` [EXTRACTED]
-- [[cropSprite()]] - `calls` [EXTRACTED]
-- [[drawRail()]] - `calls` [EXTRACTED]
-- [[drawVegetation()]] - `calls` [EXTRACTED]
-- [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[leaf()_1]] - `calls` [EXTRACTED]
-- [[spritePixels()]] - `calls` [EXTRACTED]
-- [[stem()]] - `calls` [EXTRACTED]
+- [[clamp()_4]] - `calls` [EXTRACTED]
+- [[dome()]] - `calls` [EXTRACTED]
+- [[drawBlackRose()]] - `calls` [EXTRACTED]
+- [[drawFlowerSprite()]] - `calls` [EXTRACTED]
+- [[drawSunflowerHead()]] - `calls` [EXTRACTED]
+- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[petal()]] - `calls` [EXTRACTED]
+- [[stalk()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs

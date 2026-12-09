@@ -1,19 +1,23 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "blockTextures.js"
-location: "L92"
+community: "spritePixels"
+location: "L256"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - graphify/INFERRED
+  - community/spritePixels
 ---
 
 # .set()
 
 ## Connections
-- [[Tile]] - `method` [EXTRACTED]
-- [[W()]] - `calls` [EXTRACTED]
-- [[texTile()]] - `calls` [INFERRED]
+- [[Px]] - `method` [EXTRACTED]
+- [[cropSprite()]] - `calls` [INFERRED]
+- [[drawRail()]] - `calls` [INFERRED]
+- [[drawVegetation()]] - `calls` [INFERRED]
+- [[leaf()_1]] - `calls` [INFERRED]
+- [[spritePixels()]] - `calls` [INFERRED]
+- [[stem()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/INFERRED #community/spritePixels

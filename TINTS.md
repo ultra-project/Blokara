@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "trialFX.js"
-location: "L22"
+community: "TrialFX"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trialFXjs
+  - community/TrialFX
 ---
 
 # TINTS
 
 ## Connections
-- [[passageFX.js]] - `contains` [EXTRACTED]
+- [[trialFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trialFXjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

@@ -1,8 +1,8 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
 community: "three"
-location: "L43"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/three

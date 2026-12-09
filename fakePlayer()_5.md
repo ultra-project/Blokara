@@ -1,17 +1,20 @@
 ---
-source_file: "tests/epreuves.test.js"
+source_file: "tests/objets-lot5.test.js"
 type: "code"
-community: "obtention.test.js"
-location: "L37"
+community: "Inventory"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/Inventory
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[epreuves.test.js]] - `contains` [EXTRACTED]
+- [[dot-set()_10]] - `calls` [INFERRED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[objets-lot5.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/Inventory

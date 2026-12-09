@@ -1,18 +1,18 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/potions-lot10.test.js"
 type: "code"
-community: "items.js"
-location: "L18"
+community: "getItem"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/getItem
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()_3]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_5]] - `calls` [EXTRACTED]
+- [[potions-lot10.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/village.js"
 type: "code"
-community: "asie.js"
+community: "withState"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asiejs
+  - community/withState
 ---
 
 # STYLE_BY_BIOME
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[village.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asiejs
+#graphify/code #graphify/EXTRACTED #community/withState

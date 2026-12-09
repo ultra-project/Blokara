@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "FugitiveGoal"
+community: "Mob.js"
 location: "L388"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/FugitiveGoal
+  - community/Mobjs
 ---
 
 # Élise : des raisons d'y aller
@@ -16,4 +16,4 @@ tags:
 - [[BossGoal]] - `references` [INFERRED]
 - [[FugitiveGoal]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/FugitiveGoal
+#graphify/document #graphify/INFERRED #community/Mobjs

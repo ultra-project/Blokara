@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/mobArmorModel.js"
+source_file: "src/items/flowerSprites.js"
 type: "code"
-community: "harness.js"
-location: "L25"
+community: "flowerSprites.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/flowerSpritesjs
 ---
 
 # clamp()
 
 ## Connections
-- [[mobArmorModel.js]] - `contains` [EXTRACTED]
-- [[tile()]] - `calls` [EXTRACTED]
+- [[dome()]] - `calls` [EXTRACTED]
+- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[mix()_7]] - `calls` [EXTRACTED]
+- [[petal()]] - `calls` [EXTRACTED]
+- [[sh()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs

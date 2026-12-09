@@ -12,9 +12,9 @@ tags:
 # fleeFrom()
 
 ## Connections
-- [[dot-pick()]] - `calls` [EXTRACTED]
 - [[dot-pick()_2]] - `calls` [EXTRACTED]
-- [[dot-pick()_1]] - `calls` [EXTRACTED]
+- [[dot-pick()_6]] - `calls` [EXTRACTED]
+- [[dot-pick()_3]] - `calls` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[findGround()]] - `calls` [EXTRACTED]
 

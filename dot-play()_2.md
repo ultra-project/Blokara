@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-behind()]] - `calls` [EXTRACTED]
 - [[dot-scream()]] - `calls` [EXTRACTED]
-- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
 - [[Frissons]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/frissonsjs

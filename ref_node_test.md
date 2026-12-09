@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "items.js"
+community: "blocks.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/blocksjs
 ---
 
 # ref_node_test
@@ -26,6 +26,7 @@ tags:
 - [[boite-clapet.test.js]] - `imports_from` [EXTRACTED]
 - [[carrieres.test.js]] - `imports_from` [EXTRACTED]
 - [[cartes-exploration.test.js]] - `imports_from` [EXTRACTED]
+- [[chargement.test.js]] - `imports_from` [EXTRACTED]
 - [[coffres.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
@@ -94,4 +95,4 @@ tags:
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/itemsjs
+#graphify/concept #graphify/EXTRACTED #community/blocksjs

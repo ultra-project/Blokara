@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "BLOCK"
+community: "TerrainGenerator.js"
 location: "L347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/TerrainGeneratorjs
 ---
 
 # decorateSulfur()
@@ -18,4 +18,4 @@ tags:
 - [[featuresvegetation.js]] - `contains` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

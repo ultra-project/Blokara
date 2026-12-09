@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6e.test.js"
 type: "code"
-community: "getItem"
+community: "creatures-lot6e.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/creatures-lot6etestjs
 ---
 
 # creatures-lot6e.test.js
@@ -23,7 +23,7 @@ tags:
 - [[FLETRI_SPAWN]] - `imports` [EXTRACTED]
 - [[Inventory]] - `imports` [EXTRACTED]
 - [[Inventory.js]] - `imports_from` [EXTRACTED]
-- [[LOOT]] - `imports` [EXTRACTED]
+- [[LOOT_1]] - `imports` [EXTRACTED]
 - [[LOT6E]] - `contains` [EXTRACTED]
 - [[RECIPES]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[findWitherFrame()]] - `imports` [EXTRACTED]
 - [[freezeGolem()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[growCloud()]] - `indirect_call` [INFERRED]
 - [[harness.js]] - `imports_from` [EXTRACTED]
 - [[hold()]] - `contains` [EXTRACTED]
@@ -51,10 +51,10 @@ tags:
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_1]] - `contains` [EXTRACTED]
+- [[makeManager()_3]] - `contains` [EXTRACTED]
 - [[merveilles.js]] - `imports_from` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
-- [[num()_4]] - `contains` [EXTRACTED]
+- [[num()]] - `contains` [EXTRACTED]
 - [[pendingSkulls()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6etestjs

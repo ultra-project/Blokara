@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[Intro.js]] - `imports` [EXTRACTED]
+- [[chargement.test.js]] - `imports` [EXTRACTED]
 - [[intro.test.js]] - `imports` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]
 

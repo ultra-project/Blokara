@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/discFX.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "discFX.js"
-location: "L177"
+community: "ai-merveilles.js"
+location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/discFXjs
+  - community/ai-merveillesjs
 ---
 
 # .stop()
 
 ## Connections
-- [[DiscFX]] - `method` [EXTRACTED]
+- [[FletriGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/discFXjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/portalOpening.js"
 type: "code"
-community: "PortalOpening"
+community: "portal.js"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PortalOpening
+  - community/portaljs
 ---
 
 # PortalOpening
@@ -17,31 +17,31 @@ tags:
 - [[dot-buildVisuals()]] - `method` [EXTRACTED]
 - [[dot-burnFrame()]] - `method` [EXTRACTED]
 - [[dot-burnGold()]] - `method` [EXTRACTED]
-- [[dot-busy()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_133]] - `method` [EXTRACTED]
-- [[dot-dispose()_11]] - `method` [EXTRACTED]
+- [[dot-busy()]] - `method` [EXTRACTED]
+- [[dot-constructor()_73]] - `method` [EXTRACTED]
+- [[dot-dispose()_6]] - `method` [EXTRACTED]
 - [[dot-dread()]] - `method` [EXTRACTED]
 - [[dot-eliseCamera()]] - `method` [EXTRACTED]
-- [[dot-finish()_6]] - `method` [EXTRACTED]
+- [[dot-finish()_2]] - `method` [EXTRACTED]
 - [[dot-flash()]] - `method` [EXTRACTED]
 - [[dot-geyser()]] - `method` [EXTRACTED]
 - [[dot-impactElise()]] - `method` [EXTRACTED]
 - [[dot-install()]] - `method` [EXTRACTED]
-- [[dot-once()_1]] - `method` [EXTRACTED]
+- [[dot-once()]] - `method` [EXTRACTED]
 - [[dot-placePlayer()]] - `method` [EXTRACTED]
 - [[dot-placeRing()]] - `method` [EXTRACTED]
 - [[dot-sound()]] - `method` [EXTRACTED]
 - [[dot-standY()]] - `method` [EXTRACTED]
-- [[dot-start()_2]] - `method` [EXTRACTED]
+- [[dot-start()_23]] - `method` [EXTRACTED]
 - [[dot-startElise()]] - `method` [EXTRACTED]
-- [[dot-update()_47]] - `method` [EXTRACTED]
-- [[dot-updateElise()_1]] - `method` [EXTRACTED]
+- [[dot-update()_23]] - `method` [EXTRACTED]
+- [[dot-updateElise()]] - `method` [EXTRACTED]
 - [[dot-updateFournaise()]] - `method` [EXTRACTED]
 - [[dot-updateRings()]] - `method` [EXTRACTED]
-- [[dot-warmObjects()_10]] - `method` [EXTRACTED]
+- [[dot-warmObjects()_5]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
-- [[setup()]] - `calls` [EXTRACTED]
+- [[setup()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PortalOpening
+#graphify/code #graphify/EXTRACTED #community/portaljs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "Mob.js"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[ShellGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Mobjs

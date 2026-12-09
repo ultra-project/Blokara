@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[DIRS4]] - `contains` [EXTRACTED]
+- [[DIRS4_1]] - `contains` [EXTRACTED]
 - [[DIRS8]] - `contains` [EXTRACTED]
 - [[LEAVES]] - `contains` [EXTRACTED]
 - [[LOGS]] - `contains` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[SOFT_2]] - `contains` [EXTRACTED]
 - [[TREES]] - `contains` [EXTRACTED]
 - [[VINES]] - `contains` [EXTRACTED]
-- [[WOOD]] - `contains` [EXTRACTED]
+- [[WOOD_1]] - `contains` [EXTRACTED]
 - [[acacia()]] - `indirect_call` [INFERRED]
 - [[acajou()]] - `indirect_call` [INFERRED]
 - [[acajouGeant()]] - `indirect_call` [INFERRED]

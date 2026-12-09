@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/asie.js"
 type: "code"
-community: "asie.js"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asiejs
+  - community/withState
 ---
 
 # asie.js
@@ -32,7 +32,7 @@ tags:
 - [[noise.js]] - `imports_from` [EXTRACTED]
 - [[pagoda()]] - `contains` [EXTRACTED]
 - [[planTemple()]] - `contains` [EXTRACTED]
-- [[platform()_1]] - `contains` [EXTRACTED]
+- [[platform()]] - `contains` [EXTRACTED]
 - [[pond()]] - `contains` [EXTRACTED]
 - [[regionSeed()]] - `imports` [EXTRACTED]
 - [[shrine()]] - `contains` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[village.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asiejs
+#graphify/code #graphify/EXTRACTED #community/withState

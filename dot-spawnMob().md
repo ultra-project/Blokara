@@ -12,7 +12,7 @@ tags:
 # .spawnMob()
 
 ## Connections
-- [[dot-attach()_2]] - `calls` [INFERRED]
+- [[dot-attach()_4]] - `calls` [INFERRED]
 - [[dot-breed()]] - `calls` [EXTRACTED]
 - [[dot-interact()]] - `calls` [EXTRACTED]
 - [[dot-onDeath()]] - `calls` [EXTRACTED]

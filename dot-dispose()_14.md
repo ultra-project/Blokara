@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "Chunk"
-location: "L82"
+community: "EnchantTables"
+location: "L705"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/EnchantTables
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-disposeMeshes()_1]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [INFERRED]
-- [[Chunk]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

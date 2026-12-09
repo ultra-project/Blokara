@@ -1,12 +1,12 @@
 ---
 source_file: "tests/pyramides.test.js"
 type: "code"
-community: "BLOCK"
+community: "pyramides.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/pyramidestestjs
 ---
 
 # pyramides.test.js
@@ -26,19 +26,19 @@ tags:
 - [[biomes.js]] - `imports_from` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[cache_2]] - `contains` [EXTRACTED]
-- [[chunk()_2]] - `contains` [EXTRACTED]
+- [[cache_1]] - `contains` [EXTRACTED]
+- [[chunk()_1]] - `contains` [EXTRACTED]
 - [[commands.js]] - `imports_from` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
-- [[g_2]] - `contains` [EXTRACTED]
-- [[hash()_2]] - `contains` [EXTRACTED]
+- [[g_1]] - `contains` [EXTRACTED]
+- [[hash()_1]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[key()_3]] - `contains` [EXTRACTED]
-- [[nearest()_2]] - `contains` [EXTRACTED]
+- [[key()_4]] - `contains` [EXTRACTED]
+- [[nearest()_1]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_crypto]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[runCommand()]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/pyramidestestjs

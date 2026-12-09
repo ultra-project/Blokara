@@ -17,6 +17,6 @@ tags:
 - [[dot-onTrialStart()]] - `calls` [EXTRACTED]
 - [[dot-sq()_1]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
-- [[rnd()_12]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

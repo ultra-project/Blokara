@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Hud.js"
 type: "code"
-community: "Hud.js"
+community: "InventoryScreen"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/InventoryScreen
 ---
 
 # .pickup()
@@ -16,4 +16,4 @@ tags:
 - [[iconURL()]] - `calls` [EXTRACTED]
 - [[itemName()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-applySettings()]] - `method` [EXTRACTED]
-- [[dot-constructor()_124]] - `method` [EXTRACTED]
+- [[dot-constructor()_128]] - `method` [EXTRACTED]
 - [[dot-flashHurt()]] - `method` [EXTRACTED]
 - [[dot-pickup()]] - `method` [EXTRACTED]
 - [[dot-renderHotbar()]] - `method` [EXTRACTED]
@@ -24,9 +24,9 @@ tags:
 - [[dot-showPlace()]] - `method` [EXTRACTED]
 - [[dot-toast()]] - `method` [EXTRACTED]
 - [[dot-toggleDebug()]] - `method` [EXTRACTED]
-- [[dot-update()_40]] - `method` [EXTRACTED]
+- [[dot-update()_42]] - `method` [EXTRACTED]
 - [[dot-updateDebug()]] - `method` [EXTRACTED]
-- [[dot-updateElise()]] - `method` [EXTRACTED]
+- [[dot-updateElise()_1]] - `method` [EXTRACTED]
 - [[Hud.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

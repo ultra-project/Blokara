@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[dot-move()]] - code - src/render/explosionFX.js
-- [[dot-update()_18]] - code - src/entity/effects.js
-- [[dot-update()_19]] - code - src/render/explosionFX.js
-- [[fireColor()]] - code - src/render/explosionFX.js
-- [[lerp()]] - code - src/render/explosionFX.js
-- [[voxelScale()]] - code - src/render/explosionFX.js
+- [[dot-restore()_2]] - code - src/gameplay/weather.js
+- [[dot-restore()_3]] - code - src/render/Weather.js
+- [[dot-update()_19]] - code - src/gameplay/weather.js
+- [[approach()]] - code - src/gameplay/weather.js
+- [[clamp01()_1]] - code - src/gameplay/weather.js
+- [[run()_4]] - code - tests/weather.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,13 +23,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ExplosionFX]]
-- 3 edges to [[_COMMUNITY_explosionFX.js]]
-- 2 edges to [[_COMMUNITY_dynamite.test.js]]
+- 3 edges to [[_COMMUNITY_Weather.js]]
+- 2 edges to [[_COMMUNITY_WeatherState]]
+- 1 edge to [[_COMMUNITY_Weather]]
 
 ## Top bridge nodes
-- [[fireColor()]] - degree 4, connects to 2 communities
-- [[voxelScale()]] - degree 3, connects to 2 communities
-- [[dot-update()_19]] - degree 6, connects to 1 community
-- [[lerp()]] - degree 3, connects to 1 community
-- [[dot-update()_18]] - degree 2, connects to 1 community
+- [[dot-update()_19]] - degree 4, connects to 1 community
+- [[clamp01()_1]] - degree 3, connects to 1 community
+- [[dot-restore()_2]] - degree 3, connects to 1 community
+- [[approach()]] - degree 2, connects to 1 community
+- [[dot-restore()_3]] - degree 2, connects to 1 community

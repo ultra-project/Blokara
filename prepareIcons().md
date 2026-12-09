@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "items/icons.js"
-location: "L2163"
+location: "L2214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,10 @@ tags:
 # prepareIcons()
 
 ## Connections
+- [[iconCacheKey()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
+- [[readIconCache()]] - `calls` [EXTRACTED]
+- [[writeIconCache()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/items/iconsjs

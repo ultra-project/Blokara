@@ -9,8 +9,8 @@ members: 6
 
 ## Members
 - [[dot-clear()_1]] - code - src/render/particles.js
-- [[dot-constructor()_65]] - code - src/render/particles.js
 - [[dot-constructor()_66]] - code - src/render/particles.js
+- [[dot-constructor()_67]] - code - src/render/particles.js
 - [[dot-kill()]] - code - src/render/particles.js
 - [[dot-update()_20]] - code - src/render/particles.js
 - [[ParticlePool]] - code - src/render/particles.js
@@ -29,4 +29,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[ParticlePool]] - degree 8, connects to 3 communities
-- [[dot-constructor()_66]] - degree 2, connects to 1 community
+- [[dot-constructor()_67]] - degree 2, connects to 1 community

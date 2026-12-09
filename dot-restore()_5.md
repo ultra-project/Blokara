@@ -1,17 +1,23 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "getItem"
-location: "L152"
+community: ".restore"
+location: "L1248"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/getItem
+  - graphify/INFERRED
+  - community/restore
 ---
 
 # .restore()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-add()_1]] - `calls` [INFERRED]
+- [[dot-respawn()]] - `calls` [EXTRACTED]
+- [[dot-restore()_4]] - `calls` [INFERRED]
+- [[dot-restore()]] - `calls` [INFERRED]
+- [[dot-restore()_6]] - `calls` [INFERRED]
+- [[dot-spawnAt()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/INFERRED #community/restore

@@ -1,21 +1,19 @@
 ---
-source_file: "src/gameplay/merveilles.js"
+source_file: "src/gameplay/balise.js"
 type: "code"
-community: "merveilles.js"
+community: "balise.test.js"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/balisetestjs
 ---
 
 # keyOf()
 
 ## Connections
-- [[findWitherFrame()]] - `calls` [EXTRACTED]
-- [[isWater()_1]] - `calls` [EXTRACTED]
-- [[merveilles.js]] - `contains` [EXTRACTED]
-- [[tickSulfur()]] - `calls` [EXTRACTED]
-- [[tryBuildGolem()]] - `calls` [EXTRACTED]
+- [[balise.js]] - `contains` [EXTRACTED]
+- [[pyramidLevel()]] - `calls` [EXTRACTED]
+- [[tickBeacons()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/balisetestjs

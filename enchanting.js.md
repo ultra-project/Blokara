@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "stations.js"
+community: "survie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationsjs
+  - community/survietestjs
 ---
 
 # enchanting.js
@@ -18,7 +18,7 @@ tags:
 - [[EXCLUSIVE]] - `contains` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
-- [[ROMAN_1]] - `contains` [EXTRACTED]
+- [[ROMAN]] - `contains` [EXTRACTED]
 - [[TOOLS]] - `contains` [EXTRACTED]
 - [[abattage.js]] - `imports_from` [EXTRACTED]
 - [[applicableEnchants()]] - `contains` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[enchantOffers()]] - `contains` [EXTRACTED]
 - [[fishing.js]] - `imports_from` [EXTRACTED]
 - [[fortuneDrops()]] - `contains` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[hashKey()]] - `contains` [EXTRACTED]
 - [[ignoresWear()]] - `contains` [EXTRACTED]
 - [[isEnchantable()]] - `contains` [EXTRACTED]
@@ -55,4 +55,4 @@ tags:
 - [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationsjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

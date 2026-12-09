@@ -15,7 +15,7 @@ tags:
 - [[blockTextures.js]] - `contains` [EXTRACTED]
 - [[fineRock()]] - `calls` [EXTRACTED]
 - [[marble()]] - `calls` [EXTRACTED]
-- [[mushroom()_1]] - `calls` [EXTRACTED]
+- [[mushroom()]] - `calls` [EXTRACTED]
 - [[reefStone()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockTexturesjs

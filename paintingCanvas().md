@@ -12,7 +12,7 @@ tags:
 # paintingCanvas()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[blockDecor.js]] - `contains` [EXTRACTED]
 - [[rng()]] - `calls` [EXTRACTED]
 
