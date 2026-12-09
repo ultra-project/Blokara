@@ -245,7 +245,8 @@ export class Ambience {
       this.timer = 0.25;
       const altitude = Math.min(1, Math.max(0, (env.y - 70) / 90));
       const L = this.levels;
-      L.wind = underwater ? 0 : surface * (0.05 + 0.1 * this.gust) * (1 + 1.5 * altitude);
+      // windBoost : vent de la météo (neige, sable, orage), voir render/Weather.js.
+      L.wind = underwater ? 0 : surface * (0.05 + 0.1 * this.gust) * (1 + 1.5 * altitude) + surface * (this.windBoost ?? 0);
       L.cave = underwater ? 0 : (around.underground ? 0.5 : 0) * (1 - around.exposure);
       L.water = underwater ? 0.55 : 0;
       L.fall = waterfallLevel(around.fall) * (underwater ? 0.3 : 1);

@@ -66,6 +66,7 @@ const GLSL_DECODE_PARS = /* glsl */ `
   varying vec3 vWorldPos;   // position au repos (les motifs ne glissent pas quand le vent agite le bloc)
   varying vec3 vFaceNormal;
   uniform float uTime;
+  uniform float uStorm;     // vent de la météo (render/Weather.js) : feuillages et plantes s'agitent
 `;
 const GLSL_DECODE = /* glsl */ `
   float bVariantV = floor(blockInfo.x / 64.0 + 0.004);
@@ -81,8 +82,11 @@ const GLSL_DECODE = /* glsl */ `
   vWorldPos = wp;
   vFaceNormal = normal;
   if (abs(bPatV - P_LEAVES) < 0.5) {
-    float sway = sin(uTime * 1.6 + wp.x * 0.5 + wp.z * 0.3) * 0.05
-               + sin(uTime * 2.7 + wp.y * 0.8) * 0.025;
+    // Tempête : l'amplitude grandit et des rafales rapides s'ajoutent (la fréquence ne change pas,
+    // sinon la phase sauterait pendant que le vent forcit).
+    float sway = (sin(uTime * 1.6 + wp.x * 0.5 + wp.z * 0.3) * 0.05
+               + sin(uTime * 2.7 + wp.y * 0.8) * 0.025) * (1.0 + uStorm * 1.6)
+               + sin(uTime * 6.3 + wp.x * 1.1 + wp.y * 0.7) * 0.035 * uStorm;
     transformed.x += sway;
     transformed.z += sway * 0.6;
   }
@@ -90,7 +94,9 @@ const GLSL_DECODE = /* glsl */ `
     // Plantes : le haut se balance, le pied reste fixe (plantes hautes : continuité entre les moitiés).
     float amount = bTypeV < 5.5 ? vSprite.y : bTypeV < 6.5 ? vSprite.y * 0.5 : 0.5 + vSprite.y * 0.5;
     vec2 cellP = floor(wp.xz + 0.5);
-    float sway = sin(uTime * 1.9 + cellP.x * 0.9 + cellP.y * 0.6) * 0.06 + sin(uTime * 3.1 + cellP.y * 1.3) * 0.025;
+    float sway = (sin(uTime * 1.9 + cellP.x * 0.9 + cellP.y * 0.6) * 0.06
+               + sin(uTime * 3.1 + cellP.y * 1.3) * 0.025) * (1.0 + uStorm * 1.8)
+               + sin(uTime * 7.1 + cellP.x * 1.7 + cellP.y * 0.4) * 0.05 * uStorm;
     transformed.x += sway * amount;
     transformed.z += sway * 0.7 * amount;
   }
@@ -187,6 +193,101 @@ const GLSL_BOOKS = /* glsl */ `
   }
 `;
 
+// --- Météo (render/Weather.js) -----------------------------------------------------------------------
+// Sol mouillé, flaques, anneaux des gouttes, ruissellement sur les murs, neige déposée. Une petite
+// texture autour du joueur dit ce qui tombe où (pluie, neige, sable : selon le biome) ; seules les
+// faces qui voient le ciel (lumière du ciel au maximum) sont touchées : rien sous un toit.
+
+/** Uniforms de la météo, partagés par le terrain (valeurs neutres hors de la surface). */
+export function weatherUniforms() {
+  const empty = new THREE.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1, THREE.RGBAFormat);
+  empty.needsUpdate = true;
+  return {
+    uStorm: { value: 0 }, uWet: { value: 0 }, uSnowCover: { value: 0 }, uRainAmt: { value: 0 },
+    uSkyTint: { value: new THREE.Color(0.6, 0.65, 0.7) },
+    uPrecipMap: { value: empty }, uPrecipOrigin: { value: new THREE.Vector2(0, 0) },
+    uPrecipSize: { value: 256 }, uPrecipEdge: { value: new THREE.Vector3(1, 0, 0) },
+  };
+}
+
+const GLSL_WEATHER_PARS = /* glsl */ `
+  uniform float uWet;        // sol mouillé 0..1 (monte sous la pluie, sèche ensuite)
+  uniform float uSnowCover;  // neige déposée 0..1
+  uniform float uRainAmt;    // pluie qui tombe en ce moment 0..1
+  uniform vec3 uSkyTint;     // couleur du ciel (reflets des flaques)
+  uniform sampler2D uPrecipMap;
+  uniform vec2 uPrecipOrigin;
+  uniform float uPrecipSize;
+  uniform vec3 uPrecipEdge;
+`;
+
+const GLSL_WEATHER = /* glsl */ `
+  float wPuddle = 0.0, wRipple = 0.0;
+  if ((uWet > 0.002 || uSnowCover > 0.002) && bFace != 3.0 && bPat != P_LAVA && bPat != P_FIRE && bPat != P_PORTAL) {
+    vec2 pUv = (vWorldPos.xz - uPrecipOrigin) / uPrecipSize;
+    vec3 pc = (pUv.x < 0.0 || pUv.y < 0.0 || pUv.x > 1.0 || pUv.y > 1.0) ? uPrecipEdge : texture2D(uPrecipMap, pUv).rgb;
+    float open = smoothstep(0.86, 0.985, vLight.x);
+    bool wTop = vFaceNormal.y > 0.5;
+    bool wSide = abs(vFaceNormal.y) < 0.5;
+    bool wSprite = bFace > 3.5;
+    vec2 wPx = floor(facePlane(vWorldPos - vFaceNormal * 0.01, vFaceNormal) * 16.0); // pixel de la face, continu d'un bloc à l'autre
+    float wG = hash21(wPx * 0.37 + 3.1);
+
+    // Neige : elle se dépose pixel par pixel sur les dessus, ourle le haut des côtés, poudre les plantes.
+    float sn = uSnowCover * pc.g * open;
+    bool snowed = false;
+    if (sn > 0.002) {
+      if (wSprite) snowed = vSprite.y > 1.0 - sn * 0.35 - wG * 0.08;
+      else if (wTop) snowed = valueNoise(wPx * 0.19) * 0.75 + wG * 0.25 < sn * 1.3;
+      else if (wSide) {
+        float fromTop = floor((1.0 - fract(vWorldPos.y - 0.0005)) * 16.0); // 0 = rangée du haut
+        snowed = fromTop < floor(sn * 2.5 + hash21(vec2(wPx.x, floor(vWorldPos.y)) + 9.0) * sn * 2.2);
+      }
+      if (snowed) {
+        diffuseColor.rgb = vec3(0.9, 0.93, 0.98) * mix(0.9, 1.04, wG) * (wSprite ? 1.0 : bLight);
+        roughnessFactor = 0.85;
+      }
+    }
+
+    // Pluie : tout fonce et luit ; flaques sur les dessus, filets d'eau sur les murs.
+    float wet = uWet * pc.r * open;
+    if (!snowed && wet > 0.002) {
+      float porous = (bPat == P_GLASS || bPat == P_METAL || bPat == P_ICE) ? 0.25 : 1.0;
+      diffuseColor.rgb *= 1.0 - 0.44 * wet * porous * (wTop ? 1.0 : 0.8);
+      roughnessFactor = mix(roughnessFactor, 0.32, wet);
+      if (wTop && !wSprite && bPat != P_LEAVES) {
+        // Flaques : taches aux bords en marches de 2 pixels, qui s'étendent quand le sol est trempé.
+        // L'eau stagne sur la terre, les chemins, la pierre et le bois ; une pelouse la boit (rares flaques).
+        vec2 q = floor(wPx / 2.0);
+        float n = valueNoise(q * 0.07 + 13.7) * 0.85 + hash21(q) * 0.15;
+        float soak = bPat == P_GRASS ? 0.4 : (bPat == P_SAND || bPat == P_SNOW) ? 0.0 : 1.0;
+        float th = 1.0 - smoothstep(0.35, 1.0, wet) * 0.34 * soak;
+        wPuddle = step(th, n) * smoothstep(0.3, 0.6, wet) * step(0.01, soak);
+        // L'eau assombrit le fond et le teinte du ciel (le reflet s'ajoute avec l'éclairage).
+        diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 0.45 + uSkyTint * 0.06, wPuddle);
+        roughnessFactor = mix(roughnessFactor, 0.05, wPuddle);
+        // Gouttes : un pixel d'impact, puis un anneau carré qui s'élargit et s'efface (cases de 8 pixels).
+        vec2 cellR = floor(wPx / 8.0);
+        vec2 lp = wPx - cellR * 8.0 - 3.5;
+        float d = max(abs(lp.x), abs(lp.y));
+        float ph = uTime * 2.2 + hash21(cellR + 0.71) * 7.0;
+        float r = fract(ph);
+        float on = step(hash21(cellR + floor(ph) * 1.37), uRainAmt * (0.12 + 0.75 * wPuddle));
+        float ring = r < 0.18 ? step(d, 0.5) : step(abs(d - 0.5 - (r - 0.18) * 3.6), 0.5);
+        wRipple = on * ring * (1.0 - r) * mix(0.25, 1.0, wPuddle) * smoothstep(0.1, 0.45, wet);
+        diffuseColor.rgb += uSkyTint * wRipple * 0.1;
+      } else if (wSide && !wSprite) {
+        // Ruissellement : filets d'un pixel qui descendent le mur, chacun à sa vitesse.
+        float speed = 3.0 + hash21(vec2(wPx.x, 1.3)) * 4.0;
+        float v = floor((floor(vWorldPos.y * 16.0) + floor(uTime * speed * 16.0)) / 3.0);
+        float streak = step(0.91, hash21(vec2(wPx.x, v))) * uRainAmt * wet;
+        diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * 1.3 + uSkyTint * 0.12, streak);
+        roughnessFactor = mix(roughnessFactor, 0.12, streak);
+      }
+    }
+  }
+`;
+
 /**
  * Matériau du terrain. Options (bloc tenu en main, blocs animés) :
  *   `local` : les motifs suivent la position locale du maillage (0..1) et non la position dans le monde,
@@ -195,7 +296,7 @@ const GLSL_BOOKS = /* glsl */ `
  */
 export function createTerrainMaterial({ local = false, shareWith = null } = {}) {
   const uniforms = shareWith?.userData.uniforms ?? { uTime: { value: 0 }, uDaylight: { value: 1 }, uSprites: { value: createSpriteAtlas() },
-    uAmbient: { value: new THREE.Color(0, 0, 0) }, uFogFloor: { value: 0.02 } };
+    uAmbient: { value: new THREE.Color(0, 0, 0) }, uFogFloor: { value: 0.02 }, ...weatherUniforms() };
   const decode = local ? GLSL_DECODE.replace('vec3 wp = (modelMatrix * vec4(position, 1.0)).xyz;', 'vec3 wp = position;') : GLSL_DECODE;
   const key = local ? '-local' : '';
   const material = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, metalness: 0 });
@@ -226,7 +327,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         }
       `);
   };
-  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v3' + key;
+  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v4' + key;
   material.onBeforeRender = (renderer, scene, camera, geometry, object) => {
     if (object.customDepthMaterial !== depthMaterial) object.customDepthMaterial = depthMaterial;
   };
@@ -264,6 +365,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         ${GLSL_LIGHT}
         ${GLSL_FRAG_COMMON}
         ${GLSL_BOOKS}
+        ${GLSL_WEATHER_PARS}
 
         bool inRect(vec2 f, vec2 lo, vec2 hi) {
           return f.x > lo.x && f.x < hi.x && f.y > lo.y && f.y < hi.y;
@@ -1621,6 +1723,10 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           diffuseColor.rgb = col * detail * (bPat == P_LAVA ? 0.5 : bPat == P_PORTAL ? 1.0 : bLight);
         }
       `)
+      .replace('#include <roughnessmap_fragment>', /* glsl */ `
+        #include <roughnessmap_fragment>
+        ${local ? 'float wPuddle = 0.0, wRipple = 0.0;' : GLSL_WEATHER}
+      `)
       .replace('#include <emissivemap_fragment>', /* glsl */ `
         #include <emissivemap_fragment>
         if (bFace == 3.0) totalEmissiveRadiance += diffuseColor.rgb * 2.2;
@@ -1637,6 +1743,11 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           reflectedLight.indirectDiffuse *= skyC;
           reflectedLight.indirectSpecular *= skyC;
           reflectedLight.indirectDiffuse += diffuseColor.rgb * (blockGlow(vLight, uDaylight) + LIGHT_FLOOR + uAmbient);
+          // Flaques : reflet du ciel, fort en rasant ; les anneaux des gouttes accrochent la lumière.
+          if (wPuddle + wRipple > 0.0) {
+            float fres = pow(1.0 - clamp(dot(geometryNormal, geometryViewDir), 0.0, 1.0), 4.0);
+            reflectedLight.indirectSpecular += uSkyTint * (wPuddle * (0.04 + 0.4 * fres) + wRipple * 0.3) * skyC;
+          }
         }
       `)
       .replace('#include <fog_fragment>', /* glsl */ `
@@ -1652,7 +1763,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
       `);
   };
 
-  material.customProgramCacheKey = () => 'blokara-terrain-v8' + key;
+  material.customProgramCacheKey = () => 'blokara-terrain-v9' + key;
   material.userData.uniforms = uniforms;
   return material;
 }

@@ -159,6 +159,19 @@ const COMMANDS = {
       throw new CommandError(`Aucun${MASC.has(kind) ? '' : 'e'} ${LOCATE_NAMES[kind].toLowerCase()} à moins de 2 560 blocs`);
     },
   },
+  meteo: {
+    help: '/meteo <clair|pluie|orage> [secondes] — change le temps (surface seulement)',
+    run: ([kind, secs], { weather }) => {
+      if (!weather) throw new CommandError('Pas de météo dans cette dimension');
+      if (!kind) return `Météo : ${weather.state.state}`;
+      const k = WEATHER_ALIASES[normalize(kind)];
+      if (!k) throw new CommandError('Usage : /meteo clair, pluie ou orage [secondes]');
+      const seconds = secs === undefined ? undefined : Number(secs);
+      if (seconds !== undefined && !(seconds > 0)) throw new CommandError('Durée invalide');
+      weather.set(k, seconds);
+      return { clair: 'Le ciel se dégage…', pluie: 'Le ciel se couvre, la pluie arrive…', orage: 'L’orage approche…' }[k];
+    },
+  },
   spawnpoint: {
     help: '/spawnpoint — fixe le point de réapparition ici',
     run: (_, { player }) => {
@@ -168,7 +181,8 @@ const COMMANDS = {
     },
   },
 };
-const ALIASES = { help: 'aide', mode: 'gamemode', gm: 'gamemode', donner: 'give', heure: 'time', difficulte: 'difficulty', tuer: 'kill', vider: 'clear', locate: 'localiser' };
+const WEATHER_ALIASES = { clair: 'clair', clear: 'clair', soleil: 'clair', beau: 'clair', pluie: 'pluie', rain: 'pluie', neige: 'pluie', orage: 'orage', thunder: 'orage', tempete: 'orage' };
+const ALIASES = { weather: 'meteo', temps: 'meteo', help: 'aide', mode: 'gamemode', gm: 'gamemode', donner: 'give', heure: 'time', difficulte: 'difficulty', tuer: 'kill', vider: 'clear', locate: 'localiser' };
 
 /** Exécute une ligne (« /give pain 5 »). Rend { ok, text }. */
 export function runCommand(line, ctx) {
