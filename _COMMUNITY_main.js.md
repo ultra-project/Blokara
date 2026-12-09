@@ -171,8 +171,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
 - 1 edge to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_structuresindex.js]]
-- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
 
 ## Top bridge nodes
 - [[main.js]] - degree 254, connects to 58 communities

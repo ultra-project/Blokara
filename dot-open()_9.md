@@ -12,7 +12,7 @@ tags:
 # .open()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[dot-find()_2]] - `calls` [EXTRACTED]
 - [[dot-finish()_5]] - `calls` [EXTRACTED]
 - [[dot-layout()]] - `calls` [EXTRACTED]

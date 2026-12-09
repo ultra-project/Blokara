@@ -1,25 +1,27 @@
 ---
 type: community
-members: 22
+members: 24
 ---
 
 # InventoryScreen.js
 
-**Members:** 22 nodes
+**Members:** 24 nodes
 
 ## Members
 - [[dot-bundleClick()]] - code - src/ui/InventoryScreen.js
+- [[dot-clickOutput()]] - code - src/ui/InventoryScreen.js
+- [[dot-craftBurst()]] - code - src/ui/InventoryScreen.js
 - [[BUNDLE_CAPACITY]] - code - src/gameplay/sacs.js
 - [[CONTAINER_TITLES]] - code - src/ui/InventoryScreen.js
 - [[FUEL_BREWS]] - code - src/gameplay/potions.js
 - [[InventoryScreen.js]] - code - src/ui/InventoryScreen.js
-- [[PAYMENTS]] - code - src/gameplay/balise.js
 - [[POWER_PIX]] - code - src/ui/InventoryScreen.js
 - [[SCREEN_ICONS]] - code - src/ui/InventoryScreen.js
 - [[SECONDARY]] - code - src/gameplay/balise.js
 - [[SLOT_LABELS]] - code - src/player/armor.js
 - [[bundleFill()]] - code - src/gameplay/sacs.js
 - [[bundleWeight()]] - code - src/gameplay/sacs.js
+- [[countBookshelves()]] - code - src/gameplay/enchanting.js
 - [[insertInto()]] - code - src/gameplay/sacs.js
 - [[isBundle()]] - code - src/gameplay/sacs.js
 - [[maxStack()]] - code - src/items/items.js
@@ -39,22 +41,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_InventoryScreen]]
+- 25 edges to [[_COMMUNITY_InventoryScreen]]
+- 16 edges to [[_COMMUNITY_Player.js]]
 - 15 edges to [[_COMMUNITY_events.js]]
-- 14 edges to [[_COMMUNITY_Player.js]]
 - 14 edges to [[_COMMUNITY_getItem]]
 - 11 edges to [[_COMMUNITY_itemName]]
 - 9 edges to [[_COMMUNITY_balise.js]]
-- 8 edges to [[_COMMUNITY_enchanting.js]]
+- 9 edges to [[_COMMUNITY_enchanting.js]]
 - 5 edges to [[_COMMUNITY_stations.js]]
 - 3 edges to [[_COMMUNITY_AvatarPreview.js]]
 - 3 edges to [[_COMMUNITY_commands.js]]
 - 3 edges to [[_COMMUNITY_EntityManager.js]]
 - 3 edges to [[_COMMUNITY_enchantFX.js]]
+- 3 edges to [[_COMMUNITY_crafting.js]]
 - 3 edges to [[_COMMUNITY_voltite-machines.js]]
 - 3 edges to [[_COMMUNITY_t]]
 - 3 edges to [[_COMMUNITY_Hud.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
 - 2 edges to [[_COMMUNITY_Menus.js]]
 - 2 edges to [[_COMMUNITY_CopperGolemGoal]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
@@ -63,12 +65,12 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_ai-merveilles.js]]
 - 1 edge to [[_COMMUNITY_ItemEntity.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_Options.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
 - [[InventoryScreen.js]] - degree 94, connects to 19 communities
 - [[maxStack()]] - degree 28, connects to 11 communities
 - [[slotInner()]] - degree 10, connects to 5 communities
 - [[isBundle()]] - degree 10, connects to 3 communities
-- [[sacs.js]] - degree 18, connects to 2 communities
+- [[dot-clickOutput()]] - degree 9, connects to 3 communities

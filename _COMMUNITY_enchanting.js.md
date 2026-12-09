@@ -36,9 +36,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Player.js]]
-- 8 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 6 edges to [[_COMMUNITY_InventoryScreen]]
+- 9 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 6 edges to [[_COMMUNITY_stations.js]]
+- 5 edges to [[_COMMUNITY_InventoryScreen]]
 - 4 edges to [[_COMMUNITY_getItem]]
 - 3 edges to [[_COMMUNITY_mulberry32]]
 - 3 edges to [[_COMMUNITY_blocks.js]]
@@ -49,7 +49,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_itemName]]
 
 ## Top bridge nodes
-- [[enchanting.js]] - degree 38, connects to 10 communities
+- [[enchanting.js]] - degree 38, connects to 9 communities
 - [[applyBook()]] - degree 10, connects to 4 communities
 - [[enchantOffers()]] - degree 9, connects to 3 communities
 - [[describeEnchants()]] - degree 6, connects to 3 communities

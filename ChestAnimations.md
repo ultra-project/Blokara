@@ -12,7 +12,7 @@ tags:
 # ChestAnimations
 
 ## Connections
-- [[dot-build()_1]] - `method` [EXTRACTED]
+- [[dot-build()]] - `method` [EXTRACTED]
 - [[dot-burstOpen()]] - `method` [EXTRACTED]
 - [[dot-clear()_10]] - `method` [EXTRACTED]
 - [[dot-close()_9]] - `method` [EXTRACTED]

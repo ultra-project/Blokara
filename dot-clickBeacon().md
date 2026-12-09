@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "balise.js"
-location: "L703"
+location: "L712"
 tags:
   - graphify/code
   - graphify/EXTRACTED

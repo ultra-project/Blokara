@@ -1,16 +1,17 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # balise.js
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 ## Members
 - [[dot-clickBeacon()]] - code - src/ui/InventoryScreen.js
 - [[dot-renderBeacon()]] - code - src/ui/InventoryScreen.js
 - [[MAX_LEVEL]] - code - src/gameplay/balise.js
+- [[PAYMENTS]] - code - src/gameplay/balise.js
 - [[POWERS]] - code - src/gameplay/balise.js
 - [[PULSE_SECONDS]] - code - src/gameplay/balise.js
 - [[PYRAMID_KEYS]] - code - src/gameplay/balise.js

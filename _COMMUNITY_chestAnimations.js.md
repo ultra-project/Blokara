@@ -8,7 +8,7 @@ members: 41
 **Members:** 41 nodes
 
 ## Members
-- [[dot-build()_1]] - code - src/render/chestAnimations.js
+- [[dot-build()]] - code - src/render/chestAnimations.js
 - [[dot-layout()]] - code - src/render/chestAnimations.js
 - [[dot-warmObjects()_2]] - code - src/render/chestAnimations.js
 - [[BARREL_GLOW]] - code - src/render/chestAnimations.js

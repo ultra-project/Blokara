@@ -218,21 +218,21 @@
       }
     },
     {
-      "query": "tag:#community/InventoryScreen",
+      "query": "tag:#community/chestAnimationsjs",
       "color": {
         "a": 1,
         "rgb": 15896107
       }
     },
     {
-      "query": "tag:#community/chestAnimationsjs",
+      "query": "tag:#community/blocks-behaviorsjs",
       "color": {
         "a": 1,
         "rgb": 14767961
       }
     },
     {
-      "query": "tag:#community/blocks-behaviorsjs",
+      "query": "tag:#community/InventoryScreen",
       "color": {
         "a": 1,
         "rgb": 7780274
@@ -407,21 +407,21 @@
       }
     },
     {
-      "query": "tag:#community/Player",
+      "query": "tag:#community/balisejs",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/steps",
+      "query": "tag:#community/Player",
       "color": {
         "a": 1,
         "rgb": 12234924
       }
     },
     {
-      "query": "tag:#community/balisejs",
+      "query": "tag:#community/steps",
       "color": {
         "a": 1,
         "rgb": 5142951
@@ -456,49 +456,49 @@
       }
     },
     {
-      "query": "tag:#community/offlinejs",
+      "query": "tag:#community/InventoryScreenjs",
       "color": {
         "a": 1,
         "rgb": 15583560
       }
     },
     {
-      "query": "tag:#community/Mob",
+      "query": "tag:#community/offlinejs",
       "color": {
         "a": 1,
         "rgb": 11565729
       }
     },
     {
-      "query": "tag:#community/lightAt",
+      "query": "tag:#community/Mob",
       "color": {
         "a": 1,
         "rgb": 16752039
       }
     },
     {
-      "query": "tag:#community/LightEngine",
+      "query": "tag:#community/lightAt",
       "color": {
         "a": 1,
         "rgb": 10253663
       }
     },
     {
-      "query": "tag:#community/EliseGeneratorjs",
+      "query": "tag:#community/LightEngine",
       "color": {
         "a": 1,
         "rgb": 12234924
       }
     },
     {
-      "query": "tag:#community/mul",
+      "query": "tag:#community/EliseGeneratorjs",
       "color": {
         "a": 1,
         "rgb": 5142951
       }
     },
     {
-      "query": "tag:#community/InventoryScreenjs",
+      "query": "tag:#community/mul",
       "color": {
         "a": 1,
         "rgb": 15896107

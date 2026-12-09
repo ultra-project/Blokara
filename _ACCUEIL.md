@@ -7,17 +7,17 @@ Les notes `_COMMUNITY_…` listent les membres de chaque ensemble ; `graph.canva
 # Graph Report - Blokara  (2026-12-09)
 
 ## Corpus Check
-- 297 files · ~641,875 words
+- 297 files · ~641,950 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
 ## Summary
-- 4654 nodes · 13290 edges · 153 communities (115 shown, 38 thin omitted)
+- 4654 nodes · 13291 edges · 153 communities (115 shown, 38 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 680 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `0a274254`
+- Built from commit: `7b6a7270`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -53,9 +53,9 @@ Les notes `_COMMUNITY_…` listent les membres de chaque ensemble ; `graph.canva
 - mobilier.js
 - AvatarPreview.js
 - models.js
-- InventoryScreen
 - chestAnimations.js
 - blocks-behaviors.js
+- InventoryScreen
 - voltite-machines.js
 - Menus.js
 - trees.js
@@ -80,19 +80,19 @@ Les notes `_COMMUNITY_…` listent les membres de chaque ensemble ; `graph.canva
 - Blokara
 - explosionFX.js
 - PlayerView
+- balise.js
 - Player
 - steps
-- balise.js
 - fire.js
 - blocs.test.js
 - commerce.js
 - PoleSlideFX
+- InventoryScreen.js
 - offline.js
 - Mob
 - LightEngine
 - EliseGenerator.js
 - mul
-- InventoryScreen.js
 - illageois.js
 - profondeurs.js
 - Options.js
@@ -317,17 +317,17 @@ Nodes (25): warmModelTypes(), ARMOR_SLOTS, applyArmor(), grainTexture(), PIECES,
 Cohesion: 0.06
 Nodes (41): AXOLOTL_SKINS, BAO_COLORS, BOAT_RIBS, BOAT_WOODS, BUTTERFLY_WINGS, cache, CAT_COATS, CHICKEN_PAL (+33 more)
 
-### Community 31 - "InventoryScreen"
-Cohesion: 0.12
-Nodes (8): countBookshelves(), fitsSlot(), beaconPyramid(), InventoryScreen, loadList(), same(), saveList(), stackSig()
-
-### Community 32 - "chestAnimations.js"
+### Community 31 - "chestAnimations.js"
 Cohesion: 0.09
 Nodes (33): terrainGeometry(), _axis, BARREL_GLOW, barrelFrame(), bindChestAnimations(), buffer(), CHEST_DISTANCE, CLOSE_SPRING (+25 more)
 
-### Community 33 - "blocks-behaviors.js"
+### Community 32 - "blocks-behaviors.js"
 Cohesion: 0.09
 Nodes (33): boxesOf(), chestBox(), connectedState(), CONNECTING, currentPlayer(), def(), freeAt(), HANGING (+25 more)
+
+### Community 33 - "InventoryScreen"
+Cohesion: 0.13
+Nodes (7): fitsSlot(), beaconPyramid(), InventoryScreen, loadList(), same(), saveList(), stackSig()
 
 ### Community 34 - "voltite-machines.js"
 Cohesion: 0.08
@@ -425,17 +425,17 @@ Nodes (14): Effects, SHAPES, texture(), textures, cubeDir(), ExplosionFX, FIRE_R
 Cohesion: 0.15
 Nodes (8): tintHeldItem(), ease(), isRummaged(), PlayerView, rummageGrab(), smooth(), releaseFollow(), stringVibration()
 
-### Community 58 - "Player"
+### Community 58 - "balise.js"
+Cohesion: 0.13
+Nodes (25): beaconEffects(), beaconRange(), beamColor(), beamPath(), chooseBeaconPowers(), effectSeconds(), inRange(), keyOf() (+17 more)
+
+### Community 59 - "Player"
 Cohesion: 0.12
 Nodes (3): hugPoint(), slideVelocity(), Player
 
-### Community 59 - "steps"
+### Community 60 - "steps"
 Cohesion: 0.07
 Nodes (25): concurrency, cancel-in-progress, group, REMOTE, jobs, vault, name, on (+17 more)
-
-### Community 60 - "balise.js"
-Cohesion: 0.13
-Nodes (24): beaconEffects(), beaconRange(), beamColor(), beamPath(), chooseBeaconPowers(), effectSeconds(), inRange(), keyOf() (+16 more)
 
 ### Community 61 - "fire.js"
 Cohesion: 0.15
@@ -453,25 +453,25 @@ Nodes (23): canAfford(), canTrade(), doTrade(), JOB_TRADES, LEVEL_XP, levelOf(),
 Cohesion: 0.19
 Nodes (9): HEAT_RAMP, heatColor(), KIND, lerp(), MAX_POLE_VOXELS, PoleSlideFX, rnd(), shadedCube() (+1 more)
 
-### Community 65 - "offline.js"
+### Community 65 - "InventoryScreen.js"
+Cohesion: 0.16
+Nodes (19): SECONDARY, countBookshelves(), FUEL_BREWS, BUNDLE_CAPACITY, bundleFill(), bundleWeight(), insertInto(), isBundle() (+11 more)
+
+### Community 66 - "offline.js"
 Cohesion: 0.19
 Nodes (17): Ambience, BIG_FIRE, birdSong(), bubblesSound(), caveWhisper(), cricketSound(), dripSound(), fireSound() (+9 more)
 
-### Community 68 - "LightEngine"
+### Community 69 - "LightEngine"
 Cohesion: 0.16
 Nodes (4): LightEngine, MiniWorld, stone(), tunnelWorld()
 
-### Community 69 - "EliseGenerator.js"
+### Community 70 - "EliseGenerator.js"
 Cohesion: 0.10
 Nodes (20): WALK, ALL_CELLS, ARCHIVE_CHESTS, ARCHIVE_FLOOR, centroid, COURT_CHEST, distToLine(), DOOR (+12 more)
 
-### Community 70 - "mul"
+### Community 71 - "mul"
 Cohesion: 0.11
 Nodes (22): bateau(), boulette_papier(), canard(), clapet(), crane_fletrisseur(), earOf(), guetteur(), mouton() (+14 more)
-
-### Community 71 - "InventoryScreen.js"
-Cohesion: 0.18
-Nodes (19): PAYMENTS, SECONDARY, FUEL_BREWS, BUNDLE_CAPACITY, bundleFill(), bundleWeight(), insertInto(), isBundle() (+11 more)
 
 ### Community 72 - "illageois.js"
 Cohesion: 0.12
