@@ -19,11 +19,12 @@ import { WorldMap } from './ui/WorldMap.js';
 import { Hud } from './ui/Hud.js';
 import { InventoryScreen } from './ui/InventoryScreen.js';
 import { AvatarPreview, previewWarmObjects } from './ui/AvatarPreview.js';
-import { ALL_TYPES } from './entity/species.js';
 import { Chat } from './ui/Chat.js';
 import { Options } from './ui/Options.js';
 import { TitleScreen, Sheet, controlsHtml, statsHtml, pauseInfoHtml } from './ui/Menus.js';
 import { Stats, formatDuration, removeStats } from './ui/Stats.js';
+import { Achievements, removeAchievements } from './gameplay/achievements.js';
+import { AchievementToast } from './ui/AchievementsView.js';
 import { decorate } from './ui/icons.js';
 import { Tutorial } from './ui/Tutorial.js';
 import { BlockEntities } from './gameplay/BlockEntities.js';
@@ -40,6 +41,7 @@ import { TreeFalls, bindTreeFalls } from './render/treeFall.js';
 import { ChestAnimations, bindChestAnimations } from './render/chestAnimations.js';
 import { PoleSlideFX } from './render/poleSlideFX.js';
 import { WorkbenchAnimations, bindWorkbenchAnimations } from './render/workbenchAnimations.js';
+import { StationAnimations, bindStationAnimations } from './render/stationAnimations.js';
 import { BlockDecor } from './render/blockDecor.js';
 import { SignEditor } from './ui/SignEditor.js';
 import { NameTagEditor } from './ui/NameTagEditor.js';
@@ -51,6 +53,10 @@ import { showCurseFlash } from './ui/CurseFlash.js';
 import { Throwables } from './gameplay/throwables.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { EnchantTables, bindEnchantTables } from './render/enchantTable.js';
+import { BeaconBeams, bindBeaconBeams } from './render/beaconBeams.js';
+import { ShellBoxes, bindShellBoxes } from './render/shellBoxes.js';
+import { Mannequins, bindMannequins } from './render/mannequins.js';
+import { tickBeacons } from './gameplay/balise.js';
 import { updateGlint } from './render/enchantGlint.js';
 import { t, blockName } from './i18n.js';
 import { guardShaders, warmUp } from './render/shaderGuard.js';
@@ -58,7 +64,7 @@ import { Preparation } from './render/preparation.js';
 import { sceneWarmObjects } from './render/warmObjects.js';
 import { ItemPreview } from './ui/ItemPreview.js';
 import { ITEMS } from './items/items.js';
-import { prepareIcon } from './items/icons.js';
+import { prepareIcons, iconURL } from './items/icons.js';
 
 import { BIOME_NAMES_FR as SURFACE_BIOME_NAMES } from './world/TerrainGenerator.js';
 import { LOOT_TABLES as SURFACE_LOOT_TABLES } from './world/structures/index.js';
@@ -323,6 +329,12 @@ const enchantTables = new EnchantTables({
   activeTable: () => (screen?.kind === 'enchantement' ? screen.be : null),
 });
 bindEnchantTables(events, enchantTables);
+// Balises : faisceau carré jusqu'au ciel, allumage en cinématique, ondes des pouvoirs (render/beaconBeams.js).
+const beaconBeams = new BeaconBeams({ scene, particles: fx.particles, eye: () => player.eye ?? camera.position });
+bindBeaconBeams(events, beaconBeams);
+// Boîtes à clapet : le couvercle se dévisse et se soulève, nacre, claquement (render/shellBoxes.js).
+const shellBoxes = new ShellBoxes({ scene, world: () => player.world ?? world, particles: fx.particles, events });
+bindShellBoxes(events, shellBoxes);
 // Coffres qui s'ouvrent vus de l'extérieur (render/chestAnimations.js) ; la fouille du joueur est dans PlayerView.js.
 const chestAnims = new ChestAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindChestAnimations(events, chestAnims);
@@ -330,6 +342,11 @@ bindChestAnimations(events, chestAnims);
 const poleFX = new PoleSlideFX({ scene, events, player, world: () => player.world ?? world, firstPerson: () => view.firstPerson });
 const workbenchAnims = new WorkbenchAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindWorkbenchAnimations(events, workbenchAnims);
+const stationAnims = new StationAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
+bindStationAnimations(events, stationAnims);
+// Mannequins d'armurier : support de bois articulé, armure, poses, vacillement, casse (render/mannequins.js).
+const mannequins = new Mannequins({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities, particles: fx.particles, player: () => player });
+bindMannequins(events, mannequins);
 // Texte des pancartes, objets des cadres et des étagères, tableaux (render/blockDecor.js).
 const blockDecor = new BlockDecor({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities });
 const signEditor = new SignEditor();
@@ -389,38 +406,74 @@ const screen = new InventoryScreen(player);
 screen.avatar = new AvatarPreview(player);
 player.onOpenScreen = (kind, be) => screen.open(kind, be);
 screen.onClose = () => { if (!player.dead) player.lock(); };
+// Succès (bouton à côté des Recettes dans l'inventaire) et notification en carrés au déblocage.
+const achievements = new Achievements(worldName, events, { player, stats, dimension: dimensionId });
+const achToast = new AchievementToast();
+screen.achievements = achievements;
+achievements.onUnlock = (a) => {
+  achToast.show(a);
+  events.emit('achievement:unlock', { id: a.id, tier: a.tier ?? 'normal' });
+  if (screen.isOpen && screen.achOpen) screen.build(); // écran des succès ouvert : la carte s'allume
+};
 
 // --- Préparation pendant l'écran de chargement --------------------------------
 // Tout ce qui gelait le navigateur à sa première utilisation (shaders des créatures, des explosions,
-// des portails ; icônes et aperçu 3D de l'inventaire) est préparé ici, par petits morceaux à chaque
-// image, en même temps que la génération du monde. « Jouer » n'apparaît qu'une fois tout prêt.
+// des portails ; icônes et aperçu 3D de l'inventaire) est préparé par petits morceaux à chaque image,
+// en même temps que la génération du monde. « Jouer » attend seulement ce qui sert dès la première
+// seconde de jeu (`prep`) ; le reste (`later`) se fait ensuite en tâche de fond quand le navigateur sait
+// compiler les shaders en parallèle (aucun gel possible). Sans cette capacité, tout est fait pendant
+// le chargement, car une compilation en cours de partie gèlerait le jeu.
 const prep = new Preparation();
+const later = new Preparation(); // lancé une fois le monde prêt
+const parallelShaders = renderer.extensions.has('KHR_parallel_shader_compile');
+const deferred = parallelShaders ? later : prep;
 screen.prep = prep;
-prep.add('shaders', ALL_TYPES.length + 8, (function* () {
+const warmTarget = postfx.composer.readBuffer; // le monde et la main sont dessinés dans le post-traitement
+// Essentiel : shaders du monde visible (terrain, eau, ciel…) et des objets tenus en main.
+prep.add('monde', 2, (function* () {
+  // Le terrain et l'eau n'ont pas encore de chunk dans la scène au démarrage : un représentant de chacun.
+  const solid = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), world.materials.solid);
+  solid.castShadow = solid.receiveShadow = true;
+  const water = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), world.materials.water);
+  yield warmUp(renderer, scene, camera, [solid, water], { target: warmTarget });
+  yield warmUp(renderer, view.handScene, view.handCamera, previewWarmObjects(), { target: warmTarget });
+})());
+// Tout ce qui peut apparaître ensuite : créatures, objets au sol, explosions, portails, coffres…
+// Qualité automatique : les ombres peuvent être coupées ou rallumées en jeu ; l'autre variante des
+// shaders est préparée aussi.
+deferred.add('apparitions', 8, (function* () {
   const objs = [];
+<<<<<<< HEAD
   yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...treeFalls.warmObjects(), ...(weatherFX?.warmObjects() ?? [])]);
   // Qualité automatique : les ombres peuvent être coupées ou rallumées en jeu ; les deux variantes
   // des shaders sont préparées.
+=======
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects()]);
+>>>>>>> origin/claude/keen-edison-6odm09
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
-  const target = postfx.composer.readBuffer; // le monde et la main sont dessinés dans le post-traitement
-  yield warmUp(renderer, scene, camera, objs, { flip, target });
-  // Objets tenus en main : scène de la main, rendue à part.
-  yield warmUp(renderer, view.handScene, view.handCamera, previewWarmObjects(), { target });
+  yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
 prep.add('avatar', 4, screen.avatar.prepare());
+// Icônes : dessinées et encodées par un worker, en parallèle du monde (rien sur le fil principal).
 const iconKeys = Object.keys(ITEMS);
-prep.add('icônes', iconKeys.length + 1, (function* () {
-  const encodings = [];
-  for (const key of iconKeys) {
-    const p = prepareIcon(key);
-    if (p) encodings.push(p);
-    yield;
+const icons = { ready: 0, finished: false, ok: false, wake: null };
+prepareIcons(iconKeys, {
+  workers: Math.max(1, Math.min(2, (navigator.hardwareConcurrency || 4) - 4)),
+  onProgress: (n) => { icons.ready = n; icons.wake?.(); },
+}).then((ok) => { icons.ok = ok; icons.finished = true; icons.wake?.(); });
+prep.add('icônes', iconKeys.length, (function* () {
+  let counted = 0;
+  for (;;) {
+    while (counted < icons.ready) { counted++; yield; }
+    if (icons.finished) break;
+    yield new Promise((r) => { icons.wake = r; });
   }
-  yield Promise.all(encodings);
+  // Repli (navigateur sans OffscreenCanvas dans les workers) : dessin découpé sur le fil principal.
+  if (!icons.ok) for (const key of iconKeys) { iconURL(key); yield; }
 })());
 if (player.creative) {
   screen.preview ??= new ItemPreview();
-  prep.add('aperçu', 8, screen.preview.prepare());
+  deferred.add('aperçu', 8, screen.preview.prepare());
 }
 player.onHurt = () => hud.flashHurt();
 
@@ -488,6 +541,7 @@ document.getElementById('overlay-status').textContent =
 
 const startTime = performance.now();
 let readyTime = null;
+let worldReadyAt = null; // fin de la génération du point d'apparition (journal de chargement)
 let titleYaw = null; // panorama : orientation à rendre au joueur en reprenant la partie
 
 /** Ouvre (ou crée) un autre monde : la page est rechargée avec ses paramètres. */
@@ -507,6 +561,7 @@ async function deleteWorld(name) {
   await (await WorldStorage.open(name))?.deleteWorld();
   for (const d of Object.keys(DIMENSIONS)) if (d !== 'surface') await (await WorldStorage.open(`${name}::${d}`))?.deleteWorld();
   removeStats(name);
+  removeAchievements(name);
 }
 const title = new TitleScreen({
   worldName, sheet, dayLength: DAY_LENGTH,
@@ -540,6 +595,7 @@ function showPause() {
 async function quitToTitle() {
   await save('quit');
   stats.save();
+  achievements.save();
   pauseEl.classList.add('hidden');
   title.setReady('Reprendre');
   title.show();
@@ -761,6 +817,7 @@ async function save(reason) {
     world.markSaved(chunks);
     if (reason === 'autosave') hud.toast(t('hud.saved'), 'ok', 'cube');
     if (reason !== 'travel') stats.save();
+    achievements.save();
   } catch (err) {
     console.error('Échec de la sauvegarde', err);
     hud.toast('Échec de la sauvegarde', 'warn');
@@ -781,7 +838,10 @@ let frameNo = 0;
 function frame() {
   const dt = clock.getDelta();
   // Préparation découpée : quelques millisecondes par image (plus pendant le chargement).
-  if (!prep.finished) prep.pump(readyTime === null ? 12 : 4);
+  // Pendant l'animation d'ouverture, on lui laisse de la marge pour rester fluide ; ensuite, sur
+  // l'écran de chargement (animations CSS, hors fil principal), la préparation prend plus de temps.
+  if (!prep.finished) prep.pump(readyTime !== null ? 4 : intro.done ? 24 : 12);
+  else if (readyTime !== null && !later.finished) later.pump(3);
   elapsed += dt;
   frames++; fpsTimer += dt;
   if (fpsTimer >= 0.5) { fps = Math.round(frames / fpsTimer); frames = 0; fpsTimer = 0; }
@@ -804,6 +864,7 @@ function frame() {
   view.update(dt, elapsed);
   portalOpening.update(dt);
   blockEntities.tick(dt, world);
+  if (readyTime !== null) tickBeacons(player.blockEntities ?? blockEntities, player.world ?? world, player, dt);
   // Pendant un chargement (écran titre ou arrivée dans une dimension), les workers sont relancés
   // dès qu'ils rendent un résultat, sans attendre l'image suivante.
   world.setEager(readyTime === null || !!arrival);
@@ -839,10 +900,14 @@ function frame() {
   blockAnims.update(dt);
   treeFalls.update(dt);
   enchantTables.update(dt);
+  beaconBeams.update(dt);
+  shellBoxes.update(dt);
+  mannequins.update(dt, player.position);
   updateGlint(elapsed);
   chestAnims.update(dt);
   poleFX.update(dt);
   workbenchAnims.update(dt);
+  stationAnims.update(dt);
   throwables.update(dt);
   leashes.update();
   blockDecor.update(dt, player.position);
@@ -851,11 +916,13 @@ function frame() {
     treeFalls.prime(camera); // arbre abattu et éclats dessinés une fois : pas de gel au premier abattage
     // Génération du monde et préparation (shaders, icônes, aperçus) avancent ensemble.
     const worldProgress = world.spawnProgress(player.position);
+    if (worldProgress >= 1) worldReadyAt ??= performance.now();
     const progress = worldProgress * 0.8 + prep.progress * 0.2;
     title.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
     intro.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
     if (worldProgress >= 1 && prep.finished && treeFalls.primed && !player.frozen) {
       readyTime = (performance.now() - startTime) / 1000;
+      console.info(`Blokara : prêt en ${readyTime.toFixed(1)} s (monde ${((worldReadyAt ?? performance.now()) - startTime) / 1000 | 0} s, compilation ${parallelShaders ? 'en parallèle' : 'bloquante'})`);
       title.setReady(meta?.player ? 'Reprendre' : 'Jouer');
       if (!meta) save('create');
       events.emit('world:ready', {});
@@ -876,6 +943,7 @@ function frame() {
   }
 
   stats.tick(dt, player, player.locked && readyTime !== null);
+  if (readyTime !== null) achievements.tick(dt);
   tutorial.update(dt);
   hud.update();
   if (readyTime !== null && !title.isOpen && frameNo % minimapEvery === 0) minimap.update();
@@ -986,4 +1054,8 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
+<<<<<<< HEAD
 window.blokara = { weather: weatherFX, intro, enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+=======
+window.blokara = { intro, enchantTables, beaconBeams, shellBoxes, mannequins, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+>>>>>>> origin/claude/keen-edison-6odm09

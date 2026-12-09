@@ -117,15 +117,27 @@ export const EFFECT_INFO = {
   fatigue: { name: 'Fatigue minière', color: '#4a5a3a' },
   levitation: { name: 'Lévitation', color: '#cec0f0' },
   repos: { name: 'Bien reposé', color: '#f0d27a' },
+  celerite: { name: 'Célérité', color: '#e8c84a' },
+  resistance: { name: 'Résistance', color: '#9a6ad0' },
 };
+
+/** Niveau d'un effet (0 absent, 1, 2…), aussi pour les objets de test qui n'ont que hasEffect. */
+const lvl = (v, type) => v?.effectLevel?.(type) ?? (v?.hasEffect?.(type) ? 1 : 0);
 
 /** Bonus de déplacement (Rapidité : +40 %, Lenteur : -30 %), de saut (≈ 2,3 blocs au lieu de 1,25) et de dégâts (Force : +3). */
 export function speedFactor(vitals) {
-  return (vitals.hasEffect?.('rapidite') ? 1.4 : 1) * (vitals.hasEffect?.('lenteur') ? 0.7 : 1);
+  const r = lvl(vitals, 'rapidite');
+  return (r ? 1.15 + 0.25 * r : 1) * (vitals.hasEffect?.('lenteur') ? 0.7 : 1);
 }
 
 export function jumpFactor(vitals) {
-  return vitals.hasEffect?.('saut') ? 1.36 : 1;
+  const s = lvl(vitals, 'saut');
+  return s ? 1.12 + 0.24 * s : 1;
+}
+
+/** Célérité (balise) : on mine 30 % plus vite par niveau. */
+export function hasteFactor(vitals) {
+  return 1 + 0.3 * lvl(vitals, 'celerite');
 }
 
 /** Texte affiché quand on boit une potion : « Rapidité · 3:00 », « Soin : +4 cœurs »… */
@@ -140,5 +152,5 @@ export function drinkMessage(id) {
 
 /** Bonus de dégâts au corps à corps : Force +3, Faiblesse -4 (les coups ne descendent jamais sous zéro). */
 export function strengthBonus(vitals) {
-  return (vitals.hasEffect?.('force') ? 3 : 0) - (vitals.hasEffect?.('faiblesse') ? 4 : 0);
+  return 3 * lvl(vitals, 'force') - (vitals.hasEffect?.('faiblesse') ? 4 : 0);
 }

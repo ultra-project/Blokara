@@ -14,14 +14,16 @@ import { enchantBurstUI, offerRunes } from './enchantFX.js';
 import { enchantOffers, applyOffer, applyBook, bookCost, countBookshelves, describeEnchants, enchantLabel, isEnchantable } from '../gameplay/enchanting.js';
 import { INGREDIENTS, BREW_SECONDS, FUEL_BREWS, canBrew } from '../gameplay/potions.js';
 import { EFFECT_INFO } from '../gameplay/potions.js';
+import { PAYMENTS as BEACON_PAYMENTS, POWERS as BEACON_POWERS, SECONDARY as BEACON_SECONDARY, MAX_LEVEL as BEACON_MAX, beaconRange, powersFor, chooseBeaconPowers } from '../gameplay/balise.js';
 import { takeFurnaceXp } from '../gameplay/BlockEntities.js';
 import { STATIONS, ANVIL_WEAR } from '../gameplay/stations.js';
-import { BLOCK_BY_KEY } from '../world/blocks.js';
+import { BLOCK_BY_KEY, BLOCK_DEFS } from '../world/blocks.js';
 import { events } from '../events.js';
 /** Conteneur que l'on voit s'ouvrir et que le joueur fouille (coffres, malle, tonneau). */
 import { lang } from '../i18n.js';
 import { ItemPreview } from './ItemPreview.js';
 import { recipesFor, ingredientItems, droppedBy, dropsItself, craftingSteps } from '../gameplay/recipeBook.js';
+import { achievementsHtml, TROPHY } from './AchievementsView.js';
 
 const FAV_KEY = 'blokara.creative.favoris';
 const BOOK_KEY = 'blokara.recettes.ouvert';
@@ -37,7 +39,7 @@ function saveList(key, list) {
 const escapeHtml = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', '\'': '&#39;' })[c]);
 
 const CONTAINER_TITLES = { tonneau: 'Tonneau', coffre_elise: 'Coffre d\'Élise', coffre_cuivre: 'Coffre en cuivre', haut_fourneau: 'Haut fourneau', fumoir: 'Fumoir', coffre: 'Coffre', coffre_piege: 'Coffre piégé', malle_voyage: 'Malle de voyage', entonnoir: 'Entonnoir', distributeur: 'Distributeur', lanceur: 'Lanceur' };
-const SCREEN_ICONS = { inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', fourneau: 'flame', coffre: 'chest', enchantement: 'star', alambic: 'flame' };
+const SCREEN_ICONS = { balise: 'sparkle', inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', fourneau: 'flame', coffre: 'chest', enchantement: 'star', alambic: 'flame' };
 
 export function itemName(id) {
   const it = getItem(id);
@@ -70,6 +72,38 @@ export function slotInner(stack) {
     html += `<span class="dura"><span style="width:${Math.round(f * 100)}%;background:hsl(${Math.round(f * 120)},80%,45%)"></span></span>`;
   }
   return html;
+}
+
+// --- Balise : icônes des pouvoirs (pixels carrés) et petite pyramide par étage ---------------------------------
+const POWER_PIX = {
+  rapidite: ['.......', '##..##.', '.##..##', '..##..#', '.##..##', '##..##.', '.......'],
+  celerite: ['.#####.', '##...##', '...#...', '...#...', '...#...', '...#...', '...#...'],
+  resistance: ['#######', '#.....#', '#.###.#', '#.###.#', '.#.#.#.', '..#.#..', '...#...'],
+  saut: ['...#...', '..###..', '.#####.', '...#...', '...#...', '.#####.', '.......'],
+  force: ['......#', '.....#.', '....#..', '#..#...', '.##....', '.##....', '#..#...'],
+  regeneration: ['.##.##.', '#######', '#######', '.#####.', '..###..', '...#...', '.......'],
+};
+function powerSvg(id) {
+  const rows = POWER_PIX[id] ?? [];
+  const c = EFFECT_INFO[id]?.color ?? '#fff';
+  let r = '';
+  rows.forEach((row, y) => [...row].forEach((ch, x) => { if (ch === '#') r += `<rect x="${x}" y="${y}" width="1" height="1"/>`; }));
+  return `<svg viewBox="-0.5 -0.5 8 8" width="30" height="30" shape-rendering="crispEdges"><g fill="${c}" stroke="#0b0f19" stroke-width="0.12">${r}</g></svg>`;
+}
+function powerButton(id, attr, badge = '') {
+  return `<button class="bc-power" ${attr}="${id}" title="${EFFECT_INFO[id]?.name ?? id}">${powerSvg(id)}${badge ? `<b>${badge}</b>` : ''}<span>${EFFECT_INFO[id]?.name ?? id}</span></button>`;
+}
+function beaconPyramid(tier) {
+  let h = '';
+  for (let k = 0; k < tier; k++) h += `<i style="width:${(2 * (k + 1) + 1) * 4}px"></i>`;
+  return `<span class="bc-pyr">${h}</span>`;
+}
+
+/** Teinture d'une boîte à clapet (ou de tout bloc qui garde son contenu) : le contenu suit dans le résultat. */
+function keepContents(result, grid) {
+  if (!result || !BLOCK_DEFS[BLOCK_BY_KEY[result.id]]?.keepsContents) return result;
+  const src = grid.find((st) => st?.contents?.length);
+  return src ? { ...result, contents: src.contents } : result;
 }
 
 export class InventoryScreen {
@@ -121,13 +155,17 @@ export class InventoryScreen {
     this.root.dataset.kind = kind; // couleur d'accent de l'écran (style.css, #screen[data-kind])
     this.be = be;
     // Table d'enchantement : ses deux cases (objet, lapis ou livre) sont rendues à la fermeture comme la grille.
-    this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : kind === 'enchantement' ? 2 : STATIONS[kind]?.slots ?? 0).fill(null);
+    this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : kind === 'enchantement' ? 2 : kind === 'balise' ? 1 : STATIONS[kind]?.slots ?? 0).fill(null);
+    if (kind === 'balise') this.beaconSel = { primary: be?.primary ?? null, secondary: be?.secondary ?? null };
     if (kind === 'enchantement' && be) this.shelves = countBookshelves(this.player.world, be.x, be.y, be.z);
     // Icônes et aperçu 3D pas encore prêts : écran de chargement plutôt qu'un gel du navigateur.
     if (this.prep && !this.prep.finished) this.showLoader();
     else this.build();
     this.root.classList.remove('hidden');
     this.root.classList.add('still'); // les reconstructions suivantes (onglets, recherche) ne rejouent pas l'animation d'ouverture
+    // Le livre a été posé pendant build(), quand l'animation d'ouverture rétrécissait encore le cadre :
+    // on le replace sur le cadre à sa vraie taille, sinon il se colle à l'inventaire.
+    if (!this.loading) this.placeBook();
     document.exitPointerLock();
   }
 
@@ -184,6 +222,7 @@ export class InventoryScreen {
     }
     this.craft = [];
     this.cursor = null;
+    this.achOpen = false; // on rouvre toujours sur l'inventaire
     this.preview?.hide();
     const be = this.be;
     this.kind = null;
@@ -260,7 +299,7 @@ export class InventoryScreen {
     const grid = (cells, cols, cls = 'inv-grid') => `<div class="${cls}" style="grid-template-columns:repeat(${cols},minmax(0,1fr))">${cells.join('')}</div>`;
     const ARROW = `<svg class="arrow-icon" viewBox="0 0 32 24" width="34" height="26"><path fill="#ffc548" stroke="#0b0f19" stroke-width="3" stroke-linejoin="round" d="M3 8h14V3l12 9-12 9v-5H3z"/></svg>`;
     const FLAME = `<svg class="flame-icon" viewBox="0 0 24 24" width="22" height="22"><path fill="#ff7a3c" stroke="#0b0f19" stroke-width="2" stroke-linejoin="round" d="M12 2.5c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2.6 1.4-4 2.4-5.3.3 1.6 1 2.6 2 3 .1-3 .5-5.6 1.1-8.7Z"/><path fill="#ffd36b" d="M12 12c.6 1.6 2.4 2.4 2.4 4.4a2.4 2.4 0 0 1-4.8 0c0-1.4.9-2.4 2.4-4.4Z"/></svg>`;
-    const craftOut = (n) => slot({ group: 'craftOut', output: true, get: () => findRecipe(this.craft.map((s) => s?.id ?? null), n, n), set: () => {}, accepts: () => false }, 'output');
+    const craftOut = (n) => slot({ group: 'craftOut', output: true, get: () => keepContents(findRecipe(this.craft.map((s) => s?.id ?? null), n, n), this.craft), set: () => {}, accepts: () => false }, 'output');
 
     let title = 'Inventaire', plank = '', subtitle = '', top = '', showBag = true, hint = 'Clic droit : moitié · clic droit glissé : une par case · Maj+clic : ranger';
     let tabs = '';
@@ -268,6 +307,8 @@ export class InventoryScreen {
     // Livre de recettes : en Survie, à côté de l'inventaire et de l'établi (posé à gauche, l'inventaire ne bouge pas).
     const bookable = k === 'inventaire' || k === 'etabli';
     if (this.bookOpen === undefined) { try { this.bookOpen = localStorage.getItem(BOOK_KEY) === '1'; } catch { this.bookOpen = false; } }
+    // Succès (src/gameplay/achievements.js) : à la place du cadre, tant qu'on ne revient pas à l'inventaire.
+    if (bookable && this.achOpen && this.achievements) { this.buildAchievements(); return; }
     if (k === 'creatif') {
       title = 'Créatif';
       tab = this.creativeTab ?? 'tout';
@@ -310,6 +351,21 @@ export class InventoryScreen {
         <div class="col">${slot(this.arrayRef('enchant', c, 0, (st) => st.count === 1 || st.id === 'livre'), 'ench-item')}
           ${slot(this.arrayRef('enchant', c, 1, (st) => st.id === 'lapis' || st.id === 'livre_enchante'), 'ench-lapis')}</div>
         <div class="offers"></div></div></div>`;
+    } else if (k === 'balise') {
+      title = 'Balise'; plank = 'gold';
+      subtitle = '<span class="beacon-state"></span>';
+      hint = 'Pyramide de blocs de fer, d\'or, d\'émeraude, de diamant ou d\'équitine · ciel dégagé au-dessus';
+      const pay = slot(this.arrayRef('beacon', this.craft, 0, (st) => BEACON_PAYMENTS.has(st.id)), 'beacon-pay');
+      const tiers = [1, 2, 3].map((tier) => `<div class="bc-tier" data-tier="${tier}">${beaconPyramid(tier)}<div class="bc-powers">${
+        BEACON_POWERS.filter((p) => p.tier === tier).map((p) => powerButton(p.id, 'data-power')).join('')}</div></div>`).join('');
+      top = `<div class="box"><div class="beacon">
+        <div class="bc-col"><span class="box-title">Pouvoir principal</span>${tiers}</div>
+        <div class="bc-col"><span class="box-title">Second pouvoir</span>
+          <div class="bc-tier" data-tier="4">${beaconPyramid(4)}<div class="bc-powers bc-second"></div></div>
+          <div class="bc-pay"><span class="bc-gems">${['lingot_fer', 'lingot_or', 'emeraude', 'diamant', 'eclat_equitine'].map((id) => `<img src="${iconURL(id)}" alt="">`).join('')}</span>
+            ${pay}<button class="bc-ok" data-beacon-ok>${icon('sparkle')}<span>Allumer</span></button></div>
+          <div class="bc-info"></div></div>
+      </div></div>`;
     } else if (k === 'alambic') {
       title = 'Alambic'; plank = 'gold'; subtitle = '<span class="brew-state"></span>';
       hint = 'Fioles d\'eau en bas, ingrédient en haut, poudre de flambeur pour le feu';
@@ -323,11 +379,13 @@ export class InventoryScreen {
       </div></div>`;
     } else if (k === 'coffre') {
       // Coffre (27 cases), coffre piégé, malle, entonnoir (5), distributeur et lanceur (3×3).
-      title = CONTAINER_TITLES[this.be.block] ?? 'Coffre';
+      title = CONTAINER_TITLES[this.be.block] ?? (this.be.block?.startsWith('boite_clapet') ? t(`block.${this.be.block}`) : 'Coffre');
       if (this.be.double) title = this.be.block === 'malle_voyage' ? 'Grande malle' : `Grand ${title.charAt(0).toLowerCase()}${title.slice(1)}`;
       const n = this.be.slots.length;
       const cols = n === 9 ? 3 : n < 9 ? n : 9;
-      const cells = grid(this.be.slots.map((_, i) => slot(this.arrayRef('chest', this.be.slots, i))), cols);
+      // Boîte à clapet : on n'y range pas une autre boîte à clapet.
+      const inBox = this.be.block?.startsWith('boite_clapet');
+      const cells = grid(this.be.slots.map((_, i) => slot(this.arrayRef('chest', this.be.slots, i, (st) => !inBox || !st.id.startsWith('boite_clapet')))), cols);
       top = `<div class="box"><span class="box-title">${title}</span>${n < 27 ? `<div class="small-container" style="width:${cols * 11.1}%;margin:0 auto">${cells}</div>` : cells}</div>`;
     }
 
@@ -338,6 +396,7 @@ export class InventoryScreen {
     this.root.innerHTML = `<div class="frame panel">
       <header class="panel-head"><span class="panel-icon">${icon(SCREEN_ICONS[k] ?? 'cube')}</span><h1>${title}</h1>
         ${subtitle ? `<span class="panel-sub">${subtitle}</span>` : ''}
+        ${bookable && this.achievements ? `<button class="head-btn" data-ach-toggle title="Succès">${TROPHY}<span>Succès</span></button>` : ''}
         ${bookable ? `<button class="head-btn${this.bookOpen ? ' on' : ''}" data-rb-toggle title="Livre de recettes">${icon('book')}<span>Recettes</span></button>` : ''}
         <button class="close-btn" data-close aria-label="Fermer">${icon('close')}</button></header>
       <section class="panel-body">
@@ -351,7 +410,13 @@ export class InventoryScreen {
     this.hovered = null;
     this.render();
     this.fit();
-    if (bookable && this.bookOpen) { this.renderBook(); this.placeBook(); }
+    if (bookable && this.bookOpen) {
+      this.renderBook(); this.placeBook();
+      // Le cadre peut encore changer de taille après coup (avatar 3D, polices, nom en bas) : le livre suit.
+      this.bookRO ??= new ResizeObserver(() => { if (this.isOpen && !this.loading) { this.fit(); this.placeBook(); } });
+      this.bookRO.disconnect();
+      this.bookRO.observe(this.root.querySelector('.frame'));
+    } else this.bookRO?.disconnect();
     const input = this.root.querySelector('.search');
     if (input) {
       input.addEventListener('input', () => { this.search = input.value; this.creativePage = 0; this.build(); });
@@ -457,6 +522,17 @@ export class InventoryScreen {
     const list = loadList(RECENT_KEY).filter((x) => x !== id);
     list.unshift(id);
     saveList(RECENT_KEY, list.slice(0, 10));
+  }
+
+  /** Écran des succès : la liste à obtenir, par catégorie, avec la progression de chacun. */
+  buildAchievements() {
+    this.root.className = this.root.classList.contains('still') ? 'modal still' : 'modal';
+    this.root.innerHTML = achievementsHtml(this.achievements, this.achTab ?? 'tout');
+    this.hovered = null;
+    this.fit();
+    const list = this.root.querySelector('.ach-list');
+    list.scrollTop = this.achScroll ?? 0;
+    list.addEventListener('scroll', () => { this.achScroll = list.scrollTop; });
   }
 
   /** Réduit le cadre pour qu'il tienne entièrement dans la fenêtre (jamais de défilement). */
@@ -585,6 +661,7 @@ export class InventoryScreen {
     if (this.kind === 'fourneau') this.renderFurnace();
     if (this.kind === 'alambic') this.renderBrewing();
     if (this.kind === 'enchantement') this.renderEnchant();
+    if (this.kind === 'balise') this.renderBeacon();
     const costEl = this.root.querySelector('.station-cost');
     if (costEl) { const o = this.stationOptions()[0]; costEl.textContent = o?.cost ? `${o.cost} niveau${o.cost > 1 ? 'x' : ''} · tu as ${this.player.xp.level}` : ''; }
     this.renderFooter();
@@ -614,10 +691,62 @@ export class InventoryScreen {
     if (s.book?.title) extra.push(`« ${s.book.title} » par ${s.book.author || '?'}`);
     Object.assign(kinds, { potion: 'Potion', rod: 'Outil', book: 'Livre', watering_can: 'Outil' });
     meta.textContent = [kinds[it?.kind] ?? '', max ? `${max - (s.damage ?? 0)}/${max}` : `×${s.count}`, ...extra.filter(Boolean)].join(' · ');
-    if (it?.bundle && s.contents?.length) {
+    if ((it?.bundle || it?.kind === 'block') && s.contents?.length) {
       meta.insertAdjacentHTML('beforeend', `<span class="bundle-list">${s.contents.slice(0, 12).map((c) =>
         `<span class="bundle-item"><img src="${iconURL(c.id)}" alt="">${c.count > 1 ? `<b>${c.count}</b>` : ''}</span>`).join('')}${s.contents.length > 12 ? '<span class="bundle-more">…</span>' : ''}</span>`);
     }
+  }
+
+  /** Balise : étages allumés, pouvoirs offerts, choix en cours, bouton « Allumer ». */
+  renderBeacon() {
+    const be = this.be, root = this.root.querySelector('.beacon');
+    if (!be || !root) return;
+    const level = be.level ?? 0, sel = this.beaconSel ?? (this.beaconSel = { primary: null, secondary: null });
+    for (const el of root.querySelectorAll('.bc-tier')) el.classList.toggle('on', Number(el.dataset.tier) <= level);
+    for (const b of root.querySelectorAll('[data-power]')) {
+      const tier = BEACON_POWERS.find((p) => p.id === b.dataset.power)?.tier ?? 9;
+      b.classList.toggle('off', tier > level);
+      b.classList.toggle('sel', sel.primary === b.dataset.power);
+      b.classList.toggle('cur', be.primary === b.dataset.power);
+    }
+    const second = root.querySelector('.bc-second');
+    const offered = level >= BEACON_MAX && sel.primary ? powersFor(level, sel.primary).secondary : [BEACON_SECONDARY];
+    const sig = offered.join() + level;
+    if (second.dataset.sig !== sig) {
+      second.dataset.sig = sig;
+      second.innerHTML = offered.map((id) => powerButton(id, 'data-second', id === sel.primary ? 'II' : '')).join('');
+    }
+    for (const b of second.querySelectorAll('[data-second]')) {
+      b.classList.toggle('off', level < BEACON_MAX || !sel.primary);
+      b.classList.toggle('sel', sel.secondary === b.dataset.second);
+      b.classList.toggle('cur', be.secondary === b.dataset.second);
+    }
+    const paid = this.player.creative || !!this.craft[0];
+    const changed = sel.primary && (sel.primary !== be.primary || (sel.secondary ?? null) !== (be.secondary ?? null));
+    root.querySelector('.bc-ok').classList.toggle('off', !(level > 0 && sel.primary && paid && changed));
+    const state = this.root.querySelector('.beacon-state');
+    if (state) state.textContent = level === 0 ? 'Pas de pyramide sous la balise'
+      : !be.beam && level > 0 ? `Niveau ${level} · le ciel est caché`
+        : `Niveau ${level} · portée ${beaconRange(level)} blocs${be.active ? ' · allumée' : ''}`;
+    const info = root.querySelector('.bc-info');
+    const msg = !sel.primary ? 'Choisis un pouvoir' : !paid ? 'Pose un lingot, une émeraude, un diamant ou un éclat d\'équitine' : !changed ? 'Ces pouvoirs sont déjà actifs' : 'Prêt : clique sur « Allumer »';
+    if (info.textContent !== msg) info.textContent = msg;
+  }
+
+  /** Clic sur un pouvoir ou sur « Allumer ». */
+  clickBeacon(target) {
+    const be = this.be, sel = this.beaconSel;
+    if (target.dataset.power) { sel.primary = target.dataset.power; if (sel.secondary && sel.secondary !== BEACON_SECONDARY) sel.secondary = null; }
+    else if (target.dataset.second) sel.secondary = sel.secondary === target.dataset.second ? null : target.dataset.second;
+    else if (target.dataset.beaconOk !== undefined) {
+      const pay = this.craft[0];
+      if (!this.player.creative && !pay) return;
+      if (!chooseBeaconPowers(this.player.world, be, sel.primary, sel.secondary)) return;
+      if (!this.player.creative) { pay.count--; if (pay.count <= 0) this.craft[0] = null; }
+      this.close(); // on regarde le faisceau s'allumer (render/beaconBeams.js)
+      return;
+    }
+    this.render();
   }
 
   /** Table d'enchantement : trois offres (ou l'application d'un livre). */
@@ -745,6 +874,12 @@ export class InventoryScreen {
       return;
     }
     if (e.target.closest('.recipe-book')) { this.clickBook(e); return; }
+    if (e.target.closest('[data-ach-toggle]')) { this.achOpen = !this.achOpen; this.build(); return; }
+    const achTab = e.target.closest('[data-ach-tab]');
+    if (achTab) { this.achTab = achTab.dataset.achTab; this.achScroll = 0; this.build(); return; }
+    if (e.target.closest('.ach-panel')) return;
+    const power = e.target.closest('[data-power], [data-second], [data-beacon-ok]');
+    if (power) { if (!power.classList.contains('off')) this.clickBeacon(power); return; }
     const offer = e.target.closest('[data-offer], [data-book]');
     if (offer) { if (!offer.classList.contains('off')) { this.clickEnchant(offer); this.render(); } return; }
     const tabBtn = e.target.closest('[data-tab]');
@@ -924,7 +1059,7 @@ export class InventoryScreen {
     else this.cursor = { ...s };
     o.take(this.craft);
     if (o.xp) events.emit('furnace:take', { xp: o.xp });
-    events.emit('station:use', { kind: this.kind });
+    events.emit('station:use', { kind: this.kind, id: s.id, x: this.be?.x, y: this.be?.y, z: this.be?.z });
     // L'enclume s'abîme à l'usage (12 %), jusqu'à casser.
     if (this.kind.startsWith('enclume') && this.be && Math.random() < 0.12) {
       const next = ANVIL_WEAR[this.kind];
@@ -968,7 +1103,7 @@ export class InventoryScreen {
       events.emit('craft:make', { id: stack.id, count: stack.count, kind: this.kind, times });
       this.craftBurst();
     };
-    if (shift) {
+    if (shift && !keepContents(r, this.craft)?.contents) {
       // Fabriquer le maximum possible vers l'inventaire.
       const first = r;
       let times = 0;
@@ -982,7 +1117,9 @@ export class InventoryScreen {
       return;
     }
     // Sac teint : il garde son contenu.
-    const carried = isBundle(r.id) ? this.craft.find((x) => x && isBundle(x.id) && x.contents?.length)?.contents : null;
+    // Boîte à clapet teinte : pareil.
+    const carried = isBundle(r.id) ? this.craft.find((x) => x && isBundle(x.id) && x.contents?.length)?.contents
+      : keepContents(r, this.craft)?.contents ?? null;
     if (carried) {
       if (this.cursor) return;
       this.cursor = { ...r, contents: structuredClone(carried) };

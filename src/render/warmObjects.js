@@ -2,8 +2,7 @@
 // d'explosion, voile de portail, blocs animés…) : leurs shaders sont compilés pendant l'écran de
 // chargement (render/shaderGuard.js), pour que la première apparition de chacun ne gèle pas le jeu.
 import * as THREE from 'three';
-import { buildModel } from '../entity/models.js';
-import { ALL_TYPES } from '../entity/species.js';
+import { buildModel, warmModelTypes } from '../entity/models.js';
 import { previewWarmObjects } from '../ui/AvatarPreview.js';
 
 function pixelTexture() {
@@ -19,14 +18,9 @@ function pixelTexture() {
  */
 export function* sceneWarmObjects(out, extra = []) {
   // Créatures : un modèle opaque et un à pièces translucides (gelée) couvrent tous les shaders.
-  let opaque = false;
-  for (const t of ALL_TYPES) {
-    let m = null;
-    try { m = buildModel(t); } catch { /* espèce sans modèle */ }
+  for (const t of warmModelTypes()) {
+    try { out.push(buildModel(t).group); } catch { /* espèce sans modèle */ }
     yield;
-    if (!m) continue;
-    if (!opaque || m.shell) { out.push(m.group); opaque = true; }
-    if (m.shell) break;
   }
   // Objets tenus et blocs animés (mêmes maillages), armure.
   out.push(...previewWarmObjects());

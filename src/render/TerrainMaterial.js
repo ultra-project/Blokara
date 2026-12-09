@@ -3,6 +3,7 @@ import { GLSL_NOISE, GLSL_LIGHT } from './shaderLib.js';
 import { PATTERNS, BLOCK_COUNT } from '../world/blocks.js';
 import { SPRITE_TILE, SPRITE_COUNT } from '../world/mesher.js';
 import { spritePixels } from '../items/icons.js';
+import { texAtlasPixels, TEX_VARIANT, TEX_ROLES, TEX_DRAWS } from '../world/blockTextures.js';
 
 // Constantes GLSL générées depuis la liste des motifs (blocks.js) : P_STONE, P_GRASS…
 const PATTERN_DEFINES = PATTERNS.map((p, i) => `#define P_${p.toUpperCase()} ${i}.0`).join('\n');
@@ -57,6 +58,16 @@ function createSpriteAtlas() {
   return tex;
 }
 
+/** Atlas des textures peintes (world/blockTextures.js) : 64 tuiles de 16×16 par ligne. */
+function createBlockTexAtlas() {
+  const { data, width, height } = texAtlasPixels();
+  const tex = new THREE.DataTexture(data, width, height, THREE.RGBAFormat);
+  tex.magFilter = tex.minFilter = THREE.NearestFilter;
+  tex.generateMipmaps = false;
+  tex.needsUpdate = true;
+  return tex;
+}
+
 // Décodage des attributs, commun au matériau de terrain et au matériau de profondeur.
 const GLSL_DECODE_PARS = /* glsl */ `
   attribute vec3 blockInfo;
@@ -105,6 +116,13 @@ const GLSL_DECODE = /* glsl */ `
 // Fonctions communes des fragments : plan de face, sprites, pixels ajourés.
 const GLSL_FRAG_COMMON = /* glsl */ `
   uniform sampler2D uSprites;
+  uniform sampler2D uBlockTex;
+  // Texture peinte : variante = ${TEX_VARIANT} + ${TEX_ROLES} × jeu + rôle ; ${TEX_DRAWS} tirages par rôle.
+  vec3 blockTexel(float variant, float draw, vec2 p) {
+    float tile = (variant - ${TEX_VARIANT}.0) * ${TEX_DRAWS}.0 + draw;
+    float row = floor(tile / 64.0 + 0.004);
+    return texelFetch(uBlockTex, ivec2(int(tile - row * 64.0) * 16 + int(p.x), int(row) * 16 + int(p.y)), 0).rgb;
+  }
   vec4 spriteTexel(float tile, vec2 uv) {
     vec2 px = clamp(floor(uv * 16.0), 0.0, 15.0);
     float row = floor(tile / 16.0 + 0.004);
@@ -168,7 +186,9 @@ const GLSL_FRAG_COMMON = /* glsl */ `
     }
     // Établi : dents de la scie accrochée au flanc (un pixel sur deux au bas de la lame).
     // La lame s'effile vers la pointe (variante 29 + pixel de la pointe, voir mesher.js sawRole).
-    if (pat == P_TABLE && variant > 28.5 && face > 1.5) {
+    // Métier à tisser : fils de chaîne d'un pixel, un sur deux.
+    if (pat == P_TABLE && variant > 98.5 && variant < 99.5) return face > 1.5 && mod(p.x, 2.0) == 1.0;
+    if (pat == P_TABLE && variant > 28.5 && variant < 47.5 && face > 1.5) {
       float tip = variant - 29.0;
       float d = tip < 8.0 ? p.x - tip : tip - p.x;
       return (p.y == 5.0 && mod(p.x, 2.0) == 1.0) || p.y > 6.0 + d * 0.6;
@@ -295,7 +315,7 @@ const GLSL_WEATHER = /* glsl */ `
  *   `shareWith` : autre matériau de terrain dont on reprend les uniforms (heure, jour, lumière de la dimension).
  */
 export function createTerrainMaterial({ local = false, shareWith = null } = {}) {
-  const uniforms = shareWith?.userData.uniforms ?? { uTime: { value: 0 }, uDaylight: { value: 1 }, uSprites: { value: createSpriteAtlas() },
+  const uniforms = shareWith?.userData.uniforms ?? { uTime: { value: 0 }, uDaylight: { value: 1 }, uSprites: { value: createSpriteAtlas() }, uBlockTex: { value: createBlockTexAtlas() },
     uAmbient: { value: new THREE.Color(0, 0, 0) }, uFogFloor: { value: 0.02 }, ...weatherUniforms() };
   const decode = local ? GLSL_DECODE.replace('vec3 wp = (modelMatrix * vec4(position, 1.0)).xyz;', 'vec3 wp = position;') : GLSL_DECODE;
   const key = local ? '-local' : '';
@@ -695,6 +715,224 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           }
           return base;
         }
+        // --- Postes de travail (motif P_TABLE, variante 48 + 16 × sorte + rôle ; voir stationModels.js) ------
+        // Planches le long de x (dessus) ou fil vertical (pieds) dans la teinte wood.
+        vec3 stationPlanks(vec3 wood, vec2 p, vec2 cell, float face, float seed) {
+          if (face == 0.0 || face == 1.0) {
+            vec3 c = benchWood(wood * (0.9 + 0.18 * hash21(vec2(floor(p.y / 4.0), seed) + cell)), p.x, p.y, cell, seed);
+            return mod(p.y, 4.0) == 0.0 ? c * 0.62 : c;
+          }
+          return benchWood(wood, p.x, p.y, cell, seed + 3.0);
+        }
+        vec3 stationTexel(float kind, float role, float face, vec2 p, vec2 cell, vec3 base) {
+          bool top = face == 0.0, bottom = face == 1.0, side = face == 2.0;
+          float x = p.x, y = p.y;
+          float g = hash21(p + cell * 5.7 + kind);
+          vec3 steel = vec3(0.3, 0.31, 0.34), brass = vec3(0.86, 0.66, 0.26), parch = vec3(0.86, 0.78, 0.6);
+          float lx = mod(x, 16.0) - (mod(x, 16.0) >= 8.0 ? 12.0 : 1.0); // pieds : colonne dans le pied (0 = arête)
+
+          if (kind == 0.0) {
+            vec3 oak = vec3(0.3, 0.2, 0.12);
+            if (role == 0.0) {
+              vec3 c = stationPlanks(oak, p, cell, face, 11.0);
+              if (side && y == 12.0) c = c * 1.2 + 0.02;
+              return c;
+            }
+            if (role == 1.0) {
+              // Plaque d'acier : brossée, rivets aux coins et sur les bords, traces de chauffe bleutées.
+              vec3 c = steel * (0.86 + 0.18 * valueNoise(vec2(x * 0.25, y * 2.0) + cell)) * mix(0.95, 1.05, g);
+              if (!top) return steel * (y == 13.0 ? 0.7 : 1.1);
+              float sc = smoothstep(0.62, 0.8, valueNoise(p * 0.22 + cell * 2.3));
+              c = mix(c, vec3(0.2, 0.22, 0.34), sc * 0.6);
+              bool rim = x == 1.0 || x == 14.0 || y == 1.0 || y == 14.0;
+              if (rim && mod(x + y, 4.0) == 0.0) c = steel * 1.9;
+              if (rim && mod(x + y, 4.0) == 1.0) c = steel * 0.6;
+              if (hash21(p + cell * 9.3) > 0.97) c = vec3(0.75, 0.78, 0.82);
+              return c;
+            }
+            if (role == 2.0) {
+              if (top || bottom) return oak * 0.8;
+              vec3 c = benchWood(oak, y, x, cell, 21.0);
+              if (lx == 0.0) c = c * 1.25 + 0.02;
+              if (y < 2.0) c = steel * (y == 1.0 ? 1.3 : 0.9);         // sabot de fer
+              if (y == 2.0) c *= 0.6;
+              return c;
+            }
+            if (role == 3.0 || role == 4.0 || role == 12.0) {
+              vec3 c = stationPlanks(oak * (role == 4.0 ? 0.75 : 0.95), p, cell, face, 31.0);
+              if (role == 12.0) {
+                // Façade : enclume de fer forgé en applique, deux clous.
+                bool body = (y == 8.0 && x >= 5.0 && x <= 10.0) || (y == 9.0 && x >= 5.0 && x <= 11.0) || (y == 7.0 && x >= 7.0 && x <= 8.0);
+                if (body) c = steel * (y == 9.0 ? 1.5 : 1.0);
+                if (y == 8.0 && (x == 4.0 || x == 11.0)) c = steel * 0.7;
+              }
+              return c;
+            }
+            if (role == 5.0) {
+              // Seau de trempe : douelles, deux cercles de fer.
+              vec3 c = benchWood(vec3(0.42, 0.29, 0.17) * (mod(x, 2.0) == 0.0 ? 0.88 : 1.0), y, x, cell, 41.0);
+              if (y == 4.0 || y == 6.0) c = steel * (1.1 + 0.2 * g);
+              return c;
+            }
+            if (role == 6.0) {
+              // Eau du seau : rebord de bois, eau sombre qui miroite.
+              float sh = 0.5 + 0.5 * sin(uTime * 2.0 + x * 1.3 + y * 0.7);
+              return mix(vec3(0.08, 0.16, 0.24), vec3(0.24, 0.42, 0.55), sh * 0.6);
+            }
+            if (role == 7.0) {
+              // Tas d'acier : trous carrés en grille sur le dessus, flancs martelés.
+              vec3 c = vec3(0.2, 0.2, 0.23) * (0.85 + 0.3 * hash21(floor(p / 2.0) + cell));
+              if (top && mod(x, 2.0) == 1.0 && mod(y, 2.0) == 1.0) c = vec3(0.04);
+              if (side && y == 15.0) c *= 1.6;
+              return c;
+            }
+            if (role == 8.0) return vec3(0.34, 0.21, 0.12) * (top ? 1.25 : 0.95) * mix(0.88, 1.12, g);
+            if (role == 9.0) return steel * (top ? 1.6 : 1.05) * mix(0.9, 1.1, g);
+            if (role == 10.0) return vec3(0.68, 0.68, 0.72) * (top ? 1.15 : 0.85) * mix(0.92, 1.08, g);
+            return base;
+          }
+
+          if (kind == 1.0) {
+            vec3 walnut = vec3(0.32, 0.21, 0.13);
+            if (role == 0.0) {
+              vec3 c = stationPlanks(walnut, p, cell, face, 51.0);
+              if (side && y == 14.0) c = c * 1.2 + 0.02;
+              return c;
+            }
+            if (role == 1.0) {
+              if (top || bottom) return walnut * 0.8;
+              vec3 c = benchWood(walnut, y, x, cell, 52.0);
+              return (lx == 0.0 ? c * 1.2 : c) * (y < 1.0 ? 0.6 : 1.0);
+            }
+            if (role == 2.0 || role == 7.0) return stationPlanks(walnut * (role == 7.0 ? 0.72 : 0.9), p, cell, face, 53.0);
+            if (role == 3.0) {
+              // Tiroir : cadre, porte-étiquette de laiton avec sa carte, bouton.
+              vec3 c = benchWood(walnut * (x == 3.0 || x == 12.0 || y == 8.0 || y == 11.0 ? 0.7 : 1.0), x, y, cell, 54.0);
+              if (y == 10.0 && x >= 6.0 && x <= 9.0) c = (x == 6.0 || x == 9.0) ? brass : parch * 0.95;
+              if (y == 9.0 && (x == 7.0 || x == 8.0)) c = brass * (x == 7.0 ? 1.15 : 0.85);
+              return c;
+            }
+            if (role == 4.0) {
+              // Carte : terres et mers tirées du bruit (différentes sur chaque table), côtes à l'encre,
+              // quadrillage léger, bords jaunis, rose des vents et itinéraire en pointillés rouges.
+              if (!top) return parch * 0.8;
+              // Même carte sur toutes les tables (le maillage animé n'a pas la position du monde).
+              vec2 q = p + vec2(37.0, 11.0);
+              float land = valueNoise(q * 0.22) * 0.7 + valueNoise(q * 0.5 + 3.1) * 0.3;
+              vec3 c = land > 0.5 ? mix(vec3(0.78, 0.72, 0.48), vec3(0.5, 0.62, 0.34), smoothstep(0.55, 0.72, land)) : mix(vec3(0.5, 0.66, 0.74), vec3(0.62, 0.76, 0.8), smoothstep(0.3, 0.5, land));
+              float landR = valueNoise((q + vec2(1.0, 0.0)) * 0.22) * 0.7 + valueNoise((q + vec2(1.0, 0.0)) * 0.5 + 3.1) * 0.3;
+              float landU = valueNoise((q + vec2(0.0, 1.0)) * 0.22) * 0.7 + valueNoise((q + vec2(0.0, 1.0)) * 0.5 + 3.1) * 0.3;
+              if ((land > 0.5) != (landR > 0.5) || (land > 0.5) != (landU > 0.5)) c = vec3(0.3, 0.22, 0.14);
+              if (land > 0.72 && hash21(p + 4.4) > 0.75) c = vec3(0.42, 0.36, 0.26);   // reliefs
+              if (mod(x, 4.0) == 3.0 || mod(y, 4.0) == 3.0) c *= 0.94;
+              float e = min(min(x - 1.0, 13.0 - x), min(y - 1.0, 14.0 - y));
+              if (e < 1.0) c *= 0.82;
+              // Rose des vents.
+              vec2 rc = vec2(3.5, 12.5);
+              if (abs(x - rc.x) + abs(y - rc.y) <= 1.0) c = vec3(0.55, 0.12, 0.1);
+              if ((x == rc.x - 0.5 || x == rc.x + 0.5) && abs(y - rc.y) == 2.5) c = vec3(0.3, 0.22, 0.14);
+              // Itinéraire : pointillés rouges, croix d'arrivée.
+              float path = abs(y - (5.0 + 3.0 * sin(x * 0.5)));
+              if (path < 0.5 && mod(x, 3.0) == 0.0 && x > 3.0 && x < 11.0) c = vec3(0.55, 0.12, 0.1);
+              if (abs(x - 11.5) == abs(y - 8.5) && abs(x - 11.5) <= 1.5) c = vec3(0.68, 0.12, 0.1);
+              return c * mix(0.96, 1.04, g);
+            }
+            if (role == 5.0) {
+              // Boussole : boîtier de laiton, cadran crème, aiguille rouge et noire, verre qui brille.
+              if (!top) return brass * (y == 15.0 ? 1.15 : 0.8) * mix(0.9, 1.1, g);
+              // Cadran crème, aiguille aimantée rouge et noire, reflet du verre.
+              vec3 c = vec3(0.92, 0.88, 0.76) * (mod(x + y, 2.0) == 0.0 ? 0.94 : 1.0);
+              if (hash21(floor(p) + cell * 1.3) > 0.8) c = vec3(0.72, 0.14, 0.1);
+              return c;
+            }
+            if (role == 6.0) {
+              if (top) return (mod(x, 2.0) == 0.0 && mod(y, 2.0) == 0.0) ? vec3(0.04, 0.05, 0.12) : vec3(0.1, 0.12, 0.25);
+              return vec3(0.12, 0.16, 0.28) * (y == 15.0 ? 1.8 : 1.0) * mix(0.85, 1.15, g);
+            }
+            if (role == 8.0) {
+              vec3 c = parch * (0.86 + 0.14 * hash21(vec2(y, 7.0) + cell));
+              if (mod(x, 16.0) == 7.0 || mod(x, 16.0) == 8.0 || mod(y, 16.0) == 7.0 || mod(y, 16.0) == 8.0) c = vec3(0.62, 0.12, 0.12);
+              return c;
+            }
+            if (role == 9.0) {
+              // Bout du rouleau : spirale de parchemin.
+              return parch * (mod(floor((x + y) * 0.7), 2.0) == 0.0 ? 0.75 : 0.95);
+            }
+            if (role == 10.0) return brass * (top ? (mod(x + y, 2.0) == 0.0 ? 0.72 : 1.05) : 0.8);
+            return base;
+          }
+
+          if (kind == 2.0) {
+            vec3 birch = vec3(0.84, 0.76, 0.58);
+            if (role == 0.0) {
+              vec3 c = stationPlanks(birch, p, cell, face, 61.0);
+              if (top && hash21(p + cell * 3.1) > 0.95) c = vec3(0.92, 0.9, 0.84);  // duvet de plume
+              if (side && y == 13.0) c = c * 1.1;
+              return c;
+            }
+            if (role == 1.0) {
+              if (top || bottom) return birch * 0.85;
+              vec3 c = benchWood(birch * 0.92, y, x, cell, 62.0);
+              if (hash21(vec2(lx, floor(y / 2.0)) + cell * 2.0) > 0.86) c = vec3(0.2, 0.18, 0.16); // marques de bouleau
+              return c;
+            }
+            if (role == 3.0) {
+              // Ceinture : cible peinte, anneaux rouges et blancs, mouche dorée.
+              vec3 c = benchWood(birch * 0.9, x, y, cell, 63.0);
+              if (top || bottom) return c;
+              float cx = mod(x, 16.0);
+              float d = max(abs(cx - 7.5), abs(y - 7.5) * 1.15);
+              float ring = floor(d);
+              if (d < 4.6) c = mod(ring, 2.0) == 0.0 ? vec3(0.78, 0.16, 0.12) : vec3(0.93, 0.9, 0.82);
+              if (d < 1.0) c = vec3(0.95, 0.76, 0.2);
+              return c * mix(0.93, 1.05, g);
+            }
+            if (role == 4.0) return vec3(0.72, 0.56, 0.34) * (top ? 1.15 : 0.9) * mix(0.9, 1.1, g);
+            if (role == 5.0) return vec3(0.22, 0.22, 0.24) * (top ? 1.5 : 1.0) * (hash21(p + cell) > 0.7 ? 1.4 : 1.0);
+            if (role == 6.0) return (mod(y, 2.0) == 0.0 && top ? vec3(0.8, 0.18, 0.14) : vec3(0.95, 0.94, 0.9)) * mix(0.9, 1.05, g);
+            if (role == 7.0) {
+              float h = hash21(floor(p / vec2(1.0, 2.0)) + cell * 1.9);
+              vec3 c = h > 0.75 ? vec3(0.78, 0.2, 0.14) : h > 0.45 ? vec3(0.95, 0.94, 0.9) : h > 0.2 ? vec3(0.72, 0.72, 0.7) : vec3(0.32, 0.3, 0.3);
+              return c * mix(0.9, 1.1, g);
+            }
+            if (role == 8.0) {
+              vec3 c = vec3(0.17, 0.17, 0.19) * (0.8 + 0.5 * hash21(floor(p / 2.0) + cell * 3.0));
+              if (top && hash21(p + cell * 7.0) > 0.8) c = vec3(0.55, 0.55, 0.6);
+              return c;
+            }
+            return base;
+          }
+
+          // Métier à tisser.
+          vec3 oakL = vec3(0.56, 0.39, 0.22);
+          vec3 wool0 = vec3(0.72, 0.18, 0.16), wool1 = vec3(0.2, 0.38, 0.62), wool2 = vec3(0.92, 0.86, 0.66);
+          if (role == 0.0) return top || bottom ? benchEnd(oakL, mod(p, 2.0) + 0.5, vec2(1.0), cell, 71.0) : benchWood(oakL, y, x, cell, 72.0);
+          if (role == 1.0) {
+            // Ensouple du haut : laine enroulée en bandes de couleur.
+            float b = floor(mod(x, 16.0) / 2.0);
+            vec3 c = mod(b, 3.0) == 0.0 ? wool0 : mod(b, 3.0) == 1.0 ? wool1 : wool2;
+            return c * (mod(y + x, 2.0) == 0.0 ? 0.85 : 1.0) * mix(0.92, 1.08, g);
+          }
+          if (role == 2.0 || role == 4.0) {
+            // Tissu : armure en losanges rouge, bleu et crème ; enroulé sur l'ensouple du bas.
+            vec2 q = vec2(mod(x, 16.0), y);
+            float dm = abs(q.x - 7.5) + abs(mod(q.y, 6.0) - 3.0);
+            vec3 c = dm < 2.0 ? wool0 : dm < 3.5 ? wool2 : wool1;
+            if (mod(q.x + q.y, 2.0) == 0.0) c *= 0.86;
+            if (role == 2.0 && side && mod(y, 2.0) == 0.0) c *= 0.8;
+            return c;
+          }
+          if (role == 3.0) return wool2 * (0.9 + 0.1 * hash21(vec2(x, 3.0) + cell));
+          if (role == 5.0) return benchWood(oakL * 0.78, x, y, cell, 75.0) * (top ? 1.1 : 1.0);
+          if (role == 6.0) {
+            // Navette : bois poli effilé, bobine de laine rouge au milieu.
+            vec3 c = vec3(0.62, 0.44, 0.26) * (top ? 1.2 : 1.0);
+            float sx = mod(x, 16.0);
+            if (sx >= 6.0 && sx <= 7.0) c = wool0 * (top ? 1.1 : 0.95);
+            return c * mix(0.92, 1.08, g);
+          }
+          return base;
+        }
         float stoneBricks(vec2 p, vec2 cell, float grain, out float mortar, out vec2 brick) {
           float row = floor(p.y / 8.0);
           float bx = p.x + mod(row + cell.y, 2.0) * 8.0;
@@ -813,7 +1051,13 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           vec3 col = diffuseColor.rgb;
           float detail = mix(0.9, 1.1, grain);
 
-          if (bPat == P_STONE) {
+          if (bPat == P_NONE && bVar >= ${TEX_VARIANT}.0) {
+            // Texture peinte (world/blockTextures.js) : un des 4 tirages, choisi par bloc et par face.
+            vec3 bp = floor(vWorldPos - vFaceNormal * 0.01);
+            float draw = floor(hash21(bp.xz * 1.31 + bp.y * vec2(0.71, 1.93) + vFaceNormal.xz * 3.7 + vFaceNormal.y * 5.3) * ${TEX_DRAWS}.0);
+            col = blockTexel(bVar, min(draw, ${TEX_DRAWS - 1}.0), p);
+            detail = 1.0;
+          } else if (bPat == P_STONE) {
             detail *= 0.86 + 0.28 * coarse;
             detail *= 1.0 - step(0.965, hash21(texel + 7.0)) * 0.35;
           } else if (bPat == P_BEDROCK) {
@@ -921,6 +1165,11 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               if (shimmer > 0.5 && lv >= 2.0) col = vec3(1.0, 0.97, 0.78);
               bEmit = 0.8 + 0.32 * lv;
             }
+            detail = 1.0;
+          } else if (bPat == P_TABLE && bVar >= 48.0) {
+            // Postes de travail en 3D (stationModels.js).
+            float sKind = floor((bVar - 48.0) / 16.0 + 0.01);
+            col = stationTexel(sKind, bVar - 48.0 - 16.0 * sKind, bFace, p, cell, col);
             detail = 1.0;
           } else if (bPat == P_TABLE && bVar >= 16.0) {
             // Établi en 3D (variante 16 + pièce).
@@ -1168,6 +1417,44 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             detail = mod(floor(dd / 2.5), 2.0) == 0.0 ? 1.2 : 0.72;
             if (abs(p.x - 7.5) > 5.0 && abs(p.y - 7.5) > 5.0) detail = 1.35;
             detail *= mix(0.96, 1.04, grain);
+          } else if (bPat == P_POLISHED && bVar > 8.5 && bVar < 10.5) {
+            // Boîte à clapet (9 ; 10 : dessus ouvert). Coque de mollusque : stries de croissance ondulées, nacre
+            // irisée sur les arêtes, joint sombre du couvercle (y = 11) et lèvre claire, fermoir au milieu.
+            // Dessus : couvercle bombé en anneaux concentriques autour d'un bouton ; ouvert, l'intérieur sombre
+            // et nacré luit faiblement. Dessous : semelle bordée.
+            float wav = p.y + floor(1.3 * sin(p.x * 0.7 + cell.x * 2.3 + cell.y * 1.1));
+            if (bFace == 2.0) {
+              bool lid = p.y >= 12.0;
+              float band = mod(wav, 3.0);
+              detail = (band == 0.0 ? 0.84 : band == 1.0 ? 1.06 : 0.98) * mix(0.95, 1.05, grain);
+              if (p.x == 0.0 || p.x == 15.0) detail *= 0.72;
+              if (p.y == 0.0) detail *= 0.7;
+              if (p.y == 11.0) { detail = 0.42; }                                    // joint du couvercle
+              if (p.y == 12.0) detail = 1.22;                                          // lèvre du couvercle
+              if (p.y == 15.0) detail = 1.15;
+              if (lid && (p.x == 0.0 || p.x == 15.0)) detail = 0.8;
+              if ((p.x == 7.0 || p.x == 8.0) && (p.y >= 10.0 && p.y <= 13.0)) { detail = p.y == 11.0 ? 0.35 : 0.68; } // fermoir
+              // Nacre : reflets irisés sur les crêtes des stries.
+              if (band == 1.0 && hash21(vec2(floor(p.x / 2.0), wav) + cell) > 0.72) col = mix(col, vec3(0.86, 0.82, 0.95), 0.28);
+            } else if (bFace == 0.0 && bVar > 9.5) {
+              // Ouvert : bord de coque, cavité sombre et nacrée.
+              bool rim = p.x < 1.0 || p.y < 1.0 || p.x > 14.0 || p.y > 14.0;
+              if (rim) detail = 1.15;
+              else {
+                float r = max(abs(p.x - 7.5), abs(p.y - 7.5));
+                col = mix(vec3(0.24, 0.16, 0.3), vec3(0.07, 0.04, 0.09), clamp(r / 6.5, 0.0, 1.0));
+                detail = mix(0.92, 1.08, grain);
+                if (hash21(texel + 5.1) > 0.93) { col = vec3(0.62, 0.55, 0.72); detail = 1.0; }
+                bEmit = 0.12 * (1.0 - r / 7.0) * (0.8 + 0.2 * sin(uTime * 2.0));
+              }
+            } else {
+              float r = max(abs(p.x - 7.5), abs(p.y - 7.5));
+              detail = mod(floor(r), 2.0) == 0.0 ? 1.04 : 0.9;
+              detail *= mix(0.95, 1.05, grain);
+              if (r > 7.0) detail = 0.7;
+              if (bFace == 0.0 && r < 2.0) detail = r < 1.0 ? 0.6 : 1.25;           // bouton du couvercle
+              if (bFace == 1.0 && r < 6.0) detail *= 0.92;
+            }
           } else if (bPat == P_POLISHED) {
             // Pierre polie : surface lisse, liseré clair en haut à gauche et sombre en bas à droite.
             detail = mix(0.97, 1.03, grain) * (0.98 + 0.04 * valueNoise(plane * 2.0));
@@ -1298,6 +1585,29 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               }
               if (part == 0.0 && (p.x == 12.0 || p.x == 3.0) && p.y >= 11.0 && p.y <= 12.0) { col = vec3(0.3); detail = 1.0; }
             }
+          } else if (bPat == P_GLASS && bVar > 39.5) {
+            // Balise : cœur de cristal (10 pixels) où brûle l'étoile de la Fournaise. Liseré de facettes sarcelle
+            // au bord, dégradé cyan qui blanchit vers le centre, étoile à quatre branches blanche qui respire,
+            // reflets en diagonale et éclats qui scintillent au hasard.
+            float dx = p.x - 7.5, dy = p.y - 7.5;
+            float ring = max(abs(dx), abs(dy));                                   // 0,5 (centre) à 4,5 (bord)
+            float pulse = 0.82 + 0.18 * sin(uTime * 2.2 + cell.x * 0.7 + cell.y * 1.3);
+            vec3 rim = vec3(0.07, 0.36, 0.42), mid = vec3(0.18, 0.7, 0.78), hot = vec3(0.55, 0.95, 0.98);
+            col = ring > 4.0 ? rim : mix(hot, mid, clamp((ring - 0.5) / 3.5, 0.0, 1.0));
+            detail = ring > 4.0 ? (mod(p.x + p.y, 2.0) == 0.0 ? 0.85 : 1.0) : mix(0.94, 1.06, grain);
+            bEmit = ring > 4.0 ? 0.12 : 0.22 + 0.18 * (1.0 - ring / 4.5);
+            bool arm = (abs(dx) < 1.0 && abs(dy) < 3.6) || (abs(dy) < 1.0 && abs(dx) < 3.6);
+            bool diag = abs(abs(dx) - abs(dy)) < 0.1 && ring < 2.1;
+            if (arm || diag) {
+              float k = 1.0 - (ring - 0.5) / 4.0;
+              col = mix(vec3(0.62, 0.98, 1.0), vec3(1.0, 1.0, 0.92), k);
+              detail = 1.0;
+              bEmit = (0.55 + 0.5 * k) * pulse;
+            }
+            if (ring < 1.0) { col = vec3(1.0, 0.98, 0.88); bEmit = 1.2 * pulse; }
+            // Reflet : une diagonale claire sur le cristal, et quelques éclats qui s'allument tour à tour.
+            if (ring > 1.0 && ring < 4.0 && abs(dx + dy - 3.0) < 0.6) detail *= 1.12;
+            if (ring > 1.0 && ring < 4.0 && hash21(texel + floor(uTime * 2.0) * 0.17 + vec2(bFace)) > 0.93) { col = vec3(1.0); detail = 1.0; bEmit = 1.2; }
           } else if (bPat == P_GLASS) {
             // Pixels restants du verre : cadre et reflets ; chants des vitres pleins.
             col = mix(col, vec3(1.0), 0.35);

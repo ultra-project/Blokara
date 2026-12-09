@@ -24,7 +24,7 @@ const WOOD_PARTS = /^(buche|bois|planches|feuilles|pousse|escaliers|dalle|porte|
 const BUILD = /(^|_)(planches|escaliers|dalle|muret|briques|taillee?|polie?|lisse|beton|marbre|crepi|tuiles|verre|vitre|terre_cuite|asphalte|trottoir|marquage|quartz|gres|cuivre|carreaux|sculptee?s?|renforcee|pilier|mosaique|porte|trappe|grille|barriere|portillon)(_|$)/;
 const DECOR = /^(laine_|tapis_|lit_|lanterne|lampadaire|bibliotheque|echelle|lit$|pierre_lumineuse|toile|lettre_|barreaux_|chaine|dalle_laine_|escaliers_laine_|terre_cuite_emaillee_|bougie|torche_(cuivre|ames)|baguette_lumineuse|paratonnerre|banniere_|coussin_|pot_fleurs|vase_decore|tableau|botte_paille|perle_lumineuse_|citrouille_lanterne)/;
 // Blocs fonctionnels et mobilier (lots 3a et 3b).
-const FUNCTIONAL_BLOCKS = /^(haut_fourneau|fumoir|tailleur_pierre|meule|enclume|table_(forge|cartographie|archerie)|metier_a_tisser|tonneau|coffre_(cuivre|elise)|pupitre|chaudron|tourne_disque|cloche|bibliotheque_sculptee|feu_de_camp|conduit|magnetite|pancarte_|etagere_|cadre|echafaudage|lit_paille|ruche)/;
+const FUNCTIONAL_BLOCKS = /^(haut_fourneau|fumoir|tailleur_pierre|meule|enclume|table_(forge|cartographie|archerie)|metier_a_tisser|tonneau|coffre_(cuivre|elise)|pupitre|chaudron|tourne_disque|cloche|bibliotheque_sculptee|feu_de_camp|conduit|balise|magnetite|pancarte_|etagere_|cadre|echafaudage|lit_paille|ruche)/;
 const FUNCTIONAL = new Set(['etabli', 'fourneau', 'coffre', 'torche', 'terre_labouree', 'briquet', 'table_enchantement', 'alambic', 'composteur', 'rail', 'rail_propulseur', 'rampe_fer']);
 /** Mécanismes de voltite (src/gameplay/voltite.js). */
 const MECHANISMS = new Set(['torche_voltite', 'levier', 'bouton_pierre', 'bouton_bois', 'plaque_pression_pierre', 'plaque_pression_bois',

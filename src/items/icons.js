@@ -3,7 +3,9 @@
 import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
 import { modelBoxes, CONN, POLE, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
+import { STATION_MODELS, stationRole } from '../world/stationModels.js';
 import { MASKS_OBJETS } from './iconMasks.js';
+import { TEX_SET, TEX_FRONT, TEX_ROLE, texPixel } from '../world/blockTextures.js';
 import { drawFlowerSprite, drawSunflowerHead, drawBlackRose } from './flowerSprites.js';
 
 // Légende : h = couleur du matériau, H = matériau clair, D = matériau sombre,
@@ -1118,6 +1120,141 @@ function drawWorkbenchIcon(ctx, def) {
   }
 }
 
+// --- Postes de travail en 3D (stationModels.js) : mêmes pièces, dessin simplifié du shader (stationTexel) ---
+/** Couleur d'un pixel d'une pièce de poste (face : 0 dessus, 2 côté), ou null (trou). */
+export function stationPixel(kind, role, face, x, y) {
+  const mul = (c, k) => [c[0] * k, c[1] * k, c[2] * k];
+  const top = face === 0;
+  const g = 0.92 + hashPix(x, y, 13 + kind * 7 + role) * 0.16;
+  const planks = (w, seed) => mul(w, (top && y % 4 === 0 ? 0.62 : 1) * (0.86 + 0.2 * hashPix(x >> 2, y, seed)) * g);
+  const steel = [0.3, 0.31, 0.34], brass = [0.86, 0.66, 0.26], parch = [0.86, 0.78, 0.6];
+  if (kind === 0) {
+    const oak = [0.3, 0.2, 0.12];
+    switch (role) {
+      case 0: return planks(oak, 11);
+      case 1: return top ? ((x === 1 || x === 14 || y === 1 || y === 14) && (x + y) % 4 === 0 ? mul(steel, 1.9) : mul(steel, 0.95 * g)) : mul(steel, 1.1);
+      case 2: return y < 2 ? mul(steel, 1.1) : mul(oak, g);
+      case 12: return (y === 8 && x >= 5 && x <= 10) || (y === 9 && x >= 5 && x <= 11) ? mul(steel, 1.3) : planks(oak, 31);
+      case 3: case 4: return planks(mul(oak, role === 4 ? 0.75 : 0.95), 31);
+      case 5: return y === 4 || y === 6 ? mul(steel, 1.2) : mul([0.42, 0.29, 0.17], x % 2 ? 1 : 0.88);
+      case 6: return [0.14, 0.26, 0.38];
+      case 7: return top && x % 2 && y % 2 ? [0.04, 0.04, 0.04] : mul([0.2, 0.2, 0.23], g);
+      case 8: return mul([0.34, 0.21, 0.12], top ? 1.25 : 0.95);
+      case 9: return mul(steel, top ? 1.6 : 1.05);
+      case 10: return mul([0.68, 0.68, 0.72], top ? 1.15 : 0.85);
+      default: return oak;
+    }
+  }
+  if (kind === 1) {
+    const walnut = [0.32, 0.21, 0.13];
+    switch (role) {
+      case 0: case 1: case 2: case 7: return planks(mul(walnut, role === 7 ? 0.72 : 1), 51);
+      case 3: return y === 10 && x >= 6 && x <= 9 ? parch : y === 9 && (x === 7 || x === 8) ? brass : planks(walnut, 54);
+      case 4: {
+        const land = hashPix(x >> 2, y >> 2, 91) * 0.6 + hashPix(x >> 1, y >> 1, 92) * 0.4;
+        if (Math.abs(y - (5 + 3 * Math.sin(x * 0.5))) < 0.6 && x % 2 === 0 && x > 3 && x < 12) return [0.68, 0.12, 0.1];
+        return land > 0.5 ? [0.66, 0.68, 0.44] : [0.66, 0.72, 0.7];
+      }
+      case 5: return top ? ((x + y) % 2 ? [0.92, 0.88, 0.76] : [0.72, 0.14, 0.1]) : mul(brass, 0.85);
+      case 6: return [0.1, 0.12, 0.25];
+      case 8: return x % 16 === 7 || x % 16 === 8 ? [0.62, 0.12, 0.12] : mul(parch, g);
+      case 9: return mul(parch, (x + y) % 2 ? 0.75 : 0.95);
+      case 10: return mul(brass, top && (x + y) % 2 === 0 ? 0.72 : 1);
+      default: return walnut;
+    }
+  }
+  if (kind === 2) {
+    const birch = [0.84, 0.76, 0.58];
+    switch (role) {
+      case 0: return planks(birch, 61);
+      case 1: return hashPix(x, y >> 1, 62) > 0.86 ? [0.2, 0.18, 0.16] : mul(birch, 0.92 * g);
+      case 3: {
+        if (top) return planks(birch, 63);
+        const d = Math.max(Math.abs((x % 16) - 7.5), Math.abs(y - 7.5) * 1.15);
+        if (d < 1) return [0.95, 0.76, 0.2];
+        if (d < 4.6) return Math.floor(d) % 2 === 0 ? [0.78, 0.16, 0.12] : [0.93, 0.9, 0.82];
+        return planks(birch, 63);
+      }
+      case 4: return mul([0.72, 0.56, 0.34], top ? 1.15 : 0.9);
+      case 5: return mul([0.22, 0.22, 0.24], top ? 1.5 : 1);
+      case 6: return top && y % 2 === 0 ? [0.8, 0.18, 0.14] : [0.95, 0.94, 0.9];
+      case 7: { const h = hashPix(x, y >> 1, 77); return h > 0.75 ? [0.78, 0.2, 0.14] : h > 0.4 ? [0.95, 0.94, 0.9] : [0.72, 0.72, 0.7]; }
+      case 8: return mul([0.17, 0.17, 0.19], 0.8 + 0.5 * hashPix(x >> 1, y >> 1, 78));
+      default: return birch;
+    }
+  }
+  const oakL = [0.56, 0.39, 0.22], w0 = [0.72, 0.18, 0.16], w1 = [0.2, 0.38, 0.62], w2 = [0.92, 0.86, 0.66];
+  switch (role) {
+    case 0: return mul(oakL, g);
+    case 1: { const b = ((x % 16) >> 1) % 3; return b === 0 ? w0 : b === 1 ? w1 : w2; }
+    case 2: case 4: { const dm = Math.abs((x % 16) - 7.5) + Math.abs((y % 6) - 3); return mul(dm < 2 ? w0 : dm < 3.5 ? w2 : w1, (x + y) % 2 ? 1 : 0.86); }
+    case 3: return face === 2 && x % 2 ? null : w2;
+    case 5: return mul(oakL, 0.78 * g);
+    case 6: return (x % 16 === 6 || x % 16 === 7) ? w0 : mul([0.62, 0.44, 0.26], top ? 1.2 : 1);
+    default: return oakL;
+  }
+}
+
+/**
+ * Icône d'un modèle en boîtes, à la profondeur près (tampon de profondeur par pixel) : on voit le dessus
+ * et les faces +z (façade, vers le spectateur) et +x de chaque boîte. pixel(boîte, face, x, y) → couleur.
+ */
+function drawDepthBoxes(ctx, boxes, pixel) {
+  const depth = new Float32Array(32 * 32).fill(-1e9);
+  const out = new Array(32 * 32).fill(null);
+  const faces = (b) => {
+    const [x0, y0, z0, x1, y1, z1] = b;
+    return [
+      { o: [x0, y1, z0], a: [x1 - x0, 0, 0], c: [0, 0, z1 - z0], face: 0, k: 1, px: (p) => [p[0], p[2]] },
+      { o: [x0, y1, z1], a: [x1 - x0, 0, 0], c: [0, y0 - y1, 0], face: 2, k: 0.82, px: (p) => [p[0], p[1]] },
+      { o: [x1, y1, z0], a: [0, 0, z1 - z0], c: [0, y0 - y1, 0], face: 2, k: 0.64, px: (p) => [p[2], p[1]], endX: true },
+    ];
+  };
+  for (const b of boxes) {
+    for (const f of faces(b)) {
+      const P = (q) => iso(q[0] / 16, q[1] / 16, q[2] / 16);
+      const o = P(f.o), A = P([f.o[0] + f.a[0], f.o[1] + f.a[1], f.o[2] + f.a[2]]), C = P([f.o[0] + f.c[0], f.o[1] + f.c[1], f.o[2] + f.c[2]]);
+      const a = [A[0] - o[0], A[1] - o[1]], c = [C[0] - o[0], C[1] - o[1]];
+      const det = a[0] * c[1] - a[1] * c[0];
+      if (Math.abs(det) < 1e-6) continue;
+      const xs = [o[0], A[0], C[0], A[0] + c[0]], ys = [o[1], A[1], C[1], A[1] + c[1]];
+      for (let y = Math.max(0, Math.floor(Math.min(...ys))); y < Math.min(32, Math.ceil(Math.max(...ys))); y++) {
+        for (let x = Math.max(0, Math.floor(Math.min(...xs))); x < Math.min(32, Math.ceil(Math.max(...xs))); x++) {
+          const px = x + 0.5 - o[0], py = y + 0.5 - o[1];
+          const u = (px * c[1] - py * c[0]) / det, v = (a[0] * py - a[1] * px) / det;
+          if (u < -0.001 || u > 1.001 || v < -0.001 || v > 1.001) continue;
+          const q = [f.o[0] + f.a[0] * u + f.c[0] * v, f.o[1] + f.a[1] * u + f.c[1] * v, f.o[2] + f.a[2] * u + f.c[2] * v];
+          const d = q[0] + q[1] + q[2];
+          const i = y * 32 + x;
+          if (d < depth[i] - 0.01) continue;
+          const [tx, ty] = f.px(q);
+          const col = pixel(b, f.face, Math.min(15, Math.floor(tx)), Math.min(15, Math.floor(ty - 0.001)), f.endX);
+          if (!col) continue;
+          depth[i] = d;
+          out[i] = [col[0] * f.k, col[1] * f.k, col[2] * f.k];
+        }
+      }
+    }
+  }
+  for (let i = 0; i < out.length; i++) {
+    if (!out[i]) continue;
+    ctx.fillStyle = rgbArr(out[i], 1);
+    ctx.fillRect(i % 32, Math.floor(i / 32), 1, 1);
+  }
+}
+
+function drawStationIcon(ctx, def) {
+  const model = STATION_MODELS[def.model];
+  const sdef = BLOCK_DEFS[withState(def.num, { facing: 's' })];
+  const boxes = modelBoxes(sdef).map((b) => [...b.slice(0, 6).map((v) => v * 16), b[6]]);
+  drawDepthBoxes(ctx, boxes, (b, face, x, y, endX) => {
+    const alongX = b[3] - b[0] > b[5] - b[2];
+    // Faces vues : dessus (0), façade +z (FACES 4 ; la façade du modèle tourné vers le sud) et +x (FACES 2).
+    const f = face === 0 ? 0 : endX ? 2 : 4;
+    return stationPixel(model.kind, stationRole(model, b[6], f, 4, alongX), face, x, y);
+  });
+}
+
 /** Icône en boîtes isométriques (escaliers, dalles, barrières, murets, lits…). */
 function drawIsoBoxes(ctx, def, boxes) {
   const sorted = [...boxes].sort((a, b) => (a[0] + a[2] + a[1] * 0.01) - (b[0] + b[2] + b[1] * 0.01));
@@ -1399,6 +1536,12 @@ export function dynamitePixel(face, px, py, paper, grain = 0.5) {
 }
 
 function blockPixel(def, fi, x, y, color, k, flat = false) {
+  if (TEX_SET[def.num] >= 0) {
+    // Texture peinte (world/blockTextures.js), la même que sur le terrain ; face avant à gauche.
+    const [px, py] = facePx(fi, x, y, flat);
+    const role = fi === 0 ? TEX_ROLE.top : fi === 1 && !flat && TEX_FRONT[def.num] !== 255 ? TEX_ROLE.front : TEX_ROLE.side;
+    return [texPixel(def.num, role, px, py), flat ? 1 : [1, 0.8, 0.62][fi]];
+  }
   if (def.key === 'spectre_desseche') {
     // Spectre desséché : mêmes plis, craquelures et visage endormi que le shader de terrain (stade 0).
     const [px, py] = facePx(fi, x, y, flat);
@@ -1537,6 +1680,17 @@ function drawTorch(ctx, def) {
   ctx.fillStyle = core; ctx.fillRect(14, 8, 2, 2);
 }
 
+const MANNEQUIN_ICON = [
+  [2, 0, 2, 14, 1, 14, 'stone'],
+  [5.5, 1, 7.25, 7, 7, 8.75, 'handle'], [9, 1, 7.25, 10.5, 7, 8.75, 'handle'],
+  [4.5, 7, 7, 11.5, 8, 9, 'handle'],
+  [7.25, 8, 7.25, 8.75, 11.5, 8.75, 'handle'],
+  [3.25, 11.5, 7, 12.75, 12.5, 9, 'handle'],
+  [3.25, 7, 7.4, 4.5, 11.5, 8.6, 'handle'], [11.5, 7, 7.4, 12.75, 11.5, 8.6, 'handle'],
+  [7.4, 12.5, 7.4, 8.6, 13, 8.6, 'handle'],
+  [6.25, 13, 6.25, 9.75, 16, 9.75, 'body'],
+].map(([a, b, c, d, e, f, s]) => [a / 16, b / 16, c / 16, d / 16, e / 16, f / 16, s]);
+
 /** Boîtes représentatives d'un modèle pour son icône (barrières raccordées, lit entier…). */
 function iconBoxes(def) {
   switch (def.model) {
@@ -1561,14 +1715,100 @@ function iconBoxes(def) {
       const s = (b, dx) => [(b[0] + dx) / 2, b[1], b[2], (b[3] + dx) / 2, b[4], b[5], b[6]];
       return [...foot.map((b) => s(b, 0)), ...head.map((b) => s(b, 1))].map((b) => [b[0], b[1] * 0.9, b[2], b[3], b[4] * 0.9 + 0.05, b[5], b[6]]);
     }
+    // Mannequin d'armurier : tout le support (deux blocs de haut) ramené à la hauteur d'un bloc.
+    case 'mannequin': return MANNEQUIN_ICON;
     // Rampe de fer : un simple tronçon de tube (la platine n'apparaît que posée sur un bloc).
     case 'pole': return modelBoxes(def, POLE.up | POLE.down);
     default: return modelBoxes(def);
   }
 }
 
+/** Pixel du cœur de la balise (x, y de 3 à 12) : mêmes facettes et même étoile que le shader du terrain. */
+export function beaconCorePixel(x, y) {
+  const dx = x - 7.5, dy = y - 7.5, ring = Math.max(Math.abs(dx), Math.abs(dy));
+  const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+  if (ring < 1) return [1, 0.98, 0.9];
+  const arm = (Math.abs(dx) < 1 && Math.abs(dy) < 3.6) || (Math.abs(dy) < 1 && Math.abs(dx) < 3.6);
+  const diag = Math.abs(Math.abs(dx) - Math.abs(dy)) < 0.1 && ring < 2.1;
+  if (arm || diag) return mix([0.7, 1, 1], [1, 1, 0.94], 1 - (ring - 0.5) / 4);
+  if (ring > 4) return (x + y) % 2 === 0 ? [0.06, 0.31, 0.36] : [0.07, 0.36, 0.42];
+  return mix([0.55, 0.95, 0.98], [0.18, 0.7, 0.78], Math.min(1, (ring - 0.5) / 3.5));
+}
+
+/** Balise : socle d'obsidienne, cœur d'étoile, coque de verre (cadre clair et reflets, intérieur visible). */
+function drawBeaconIcon(ctx) {
+  const sub = (p, q) => [p[0] - q[0], p[1] - q[1]];
+  const P = (x, y, z) => iso(x / 16, y / 16, z / 16);
+  const box = (x0, y0, z0, x1, y1, z1, pix) => {
+    fillParallelogram(ctx, P(x0, y1, z0), sub(P(x1, y1, z0), P(x0, y1, z0)), sub(P(x0, y1, z1), P(x0, y1, z0)),
+      (u, v) => pix(0, Math.floor(x0 + u * (x1 - x0)), Math.floor(z0 + v * (z1 - z0)), 1.0));
+    fillParallelogram(ctx, P(x0, y1, z1), sub(P(x1, y1, z1), P(x0, y1, z1)), sub(P(x0, y0, z1), P(x0, y1, z1)),
+      (u, v) => pix(1, Math.floor(x0 + u * (x1 - x0)), Math.floor(y1 - v * (y1 - y0) - 0.001), 0.8));
+    fillParallelogram(ctx, P(x1, y1, z1), sub(P(x1, y1, z0), P(x1, y1, z1)), sub(P(x1, y0, z1), P(x1, y1, z1)),
+      (u, v) => pix(2, Math.floor(z1 - u * (z1 - z0) - 0.001), Math.floor(y1 - v * (y1 - y0) - 0.001), 0.64));
+  };
+  const k3 = (c, k) => [c[0] * k, c[1] * k, c[2] * k];
+  // Fond de verre (faces arrière, très pâles) pour qu'on lise une boîte creuse.
+  ctx.globalAlpha = 0.28;
+  box(0, 0, 0, 16, 16, 16, (f, a, b, k) => k3([0.8, 0.93, 0.95], k));
+  ctx.globalAlpha = 1;
+  box(2, 0, 2, 14, 3, 14, (f, a, b, k) => {
+    const h = hashPix(a, b, 91 + f);
+    return h > 0.9 ? k3([0.36, 0.22, 0.52], k) : k3([0.08 + h * 0.06, 0.06 + h * 0.03, 0.12 + h * 0.08], k);
+  });
+  box(3, 3, 3, 13, 13, 13, (f, a, b, k) => k3(beaconCorePixel(a, b), f === 0 ? 1.08 : Math.min(1, k + 0.18)));
+  // Coque : cadre d'un pixel et deux reflets en diagonale, comme le verre du terrain.
+  const glass = (a, b) => a === 0 || b === 0 || a === 15 || b === 15 || ((a + b === 17 || a + b === 18) && a >= 9 && a <= 13) || (a + b === 10 && a >= 3 && a <= 6);
+  box(0, 0, 0, 16, 16, 16, (f, a, b, k) => (glass(a, b) ? k3([0.92, 0.99, 1], Math.min(1, k + 0.1)) : null));
+}
+
+/**
+ * Pixel de boîte à clapet (même dessin que le shader, cellule 0) : face 0 dessus, 1 dessous, 2 côté ;
+ * x, y de 0 à 15 (y vers le haut). Rend [couleur, éclat].
+ */
+export function shellPixel(face, x, y, color, open = false) {
+  const g = hashPix(x, y, 57 + face);
+  let k = 1, col = color;
+  if (face === 2) {
+    const wav = y + Math.floor(1.3 * Math.sin(x * 0.7));
+    const band = ((wav % 3) + 3) % 3;
+    k = (band === 0 ? 0.84 : band === 1 ? 1.06 : 0.98) * (0.95 + 0.1 * g);
+    if (x === 0 || x === 15) k *= 0.72;
+    if (y === 0) k *= 0.7;
+    if (y === 11) k = 0.42;
+    if (y === 12) k = 1.22;
+    if (y === 15) k = 1.15;
+    if (y >= 12 && (x === 0 || x === 15)) k = 0.8;
+    if ((x === 7 || x === 8) && y >= 10 && y <= 13) k = y === 11 ? 0.35 : 0.68;
+    if (band === 1 && hashPix(x >> 1, wav, 61) > 0.72) col = col.map((c, i) => c + ([0.86, 0.82, 0.95][i] - c) * 0.28);
+    return [col, k];
+  }
+  if (face === 0 && open) {
+    if (x < 1 || y < 1 || x > 14 || y > 14) return [col, 1.15];
+    const r = Math.max(Math.abs(x - 7.5), Math.abs(y - 7.5)), t = Math.min(1, r / 6.5);
+    return [[0.24 + (0.07 - 0.24) * t, 0.16 + (0.04 - 0.16) * t, 0.3 + (0.09 - 0.3) * t], 0.92 + 0.16 * g];
+  }
+  const r = Math.max(Math.abs(x - 7.5), Math.abs(y - 7.5));
+  k = (Math.floor(r) % 2 === 0 ? 1.04 : 0.9) * (0.95 + 0.1 * g);
+  if (r > 7) k = 0.7;
+  if (face === 0 && r < 2) k = r < 1 ? 0.6 : 1.25;
+  return [col, k];
+}
+
+/** Boîte à clapet en perspective : coque striée, joint du couvercle, fermoir, couvercle à anneaux. */
+function drawShellIcon(ctx, def) {
+  const sub = (p, q) => [p[0] - q[0], p[1] - q[1]];
+  const P = (x, y, z) => iso(x / 16, y / 16, z / 16);
+  const px = (face, base, u, v, shadeK) => { const [c, k] = shellPixel(face, u, v, base); return [c[0] * k * shadeK, c[1] * k * shadeK, c[2] * k * shadeK]; };
+  fillParallelogram(ctx, P(0, 16, 0), sub(P(16, 16, 0), P(0, 16, 0)), sub(P(0, 16, 16), P(0, 16, 0)), (u, v) => px(0, def.top, Math.floor(u * 16), Math.floor(v * 16), 1));
+  fillParallelogram(ctx, P(0, 16, 16), sub(P(16, 16, 16), P(0, 16, 16)), sub(P(0, 0, 16), P(0, 16, 16)), (u, v) => px(2, def.side, Math.floor(u * 16), 15 - Math.floor(v * 16), 0.8));
+  fillParallelogram(ctx, P(16, 16, 16), sub(P(16, 16, 0), P(16, 16, 16)), sub(P(16, 0, 16), P(16, 16, 16)), (u, v) => px(2, def.side, Math.floor(u * 16), 15 - Math.floor(v * 16), 0.64));
+}
+
 function drawBlockIcon(ctx, def) {
   switch (def.model) {
+    case 'shellbox': drawShellIcon(ctx, def); return;
+    case 'beacon': drawBeaconIcon(ctx); return;
     case 'torch': drawTorch(ctx, def); return;
     case 'cross': case 'crop': case 'lily': case 'vine': case 'rail': {
       const n = def.base.states?.half ? withState(def.num, { half: def.key === 'grande_herbe' ? 'lower' : 'upper' }) : def.num;
@@ -1582,6 +1822,7 @@ function drawBlockIcon(ctx, def) {
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
     case 'chest': drawChestIcon(ctx, def); return;
     case 'workbench': drawWorkbenchIcon(ctx, def); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': drawStationIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }
@@ -1595,14 +1836,10 @@ export function iconMask(key) {
 /** Lettres comprises par drawMask. */
 export const MASK_PALETTE = '.pPhHDoSswrgGkbWyYlL';
 
-const cache = new Map();
+const cache = new Map(); // clé → { canvas, url }
 
-/** Canvas 32×32 de l'icône (mis en cache). */
-export function iconCanvas(key) {
-  if (cache.has(key)) return cache.get(key).canvas;
-  const canvas = document.createElement('canvas');
-  canvas.width = canvas.height = 32;
-  const ctx = canvas.getContext('2d');
+/** Dessine l'icône `key` dans un contexte 2D de 32×32. */
+function drawIcon(ctx, key) {
   const item = getItem(key);
   if (item?.kind === 'block') {
     drawBlockIcon(ctx, BLOCK_DEFS[item.block]);
@@ -1610,37 +1847,81 @@ export function iconCanvas(key) {
     const shape = SHAPE_BY_KEY[key] ?? item.icon?.shape;
     drawMask(ctx, iconMask(key) ?? MASKS.lump, item.icon?.color ?? '#888888', shape === 'bucket', item.icon?.spots);
   }
-  cache.set(key, { canvas, url: null });
+}
+
+/** Canvas 32×32 de l'icône (mis en cache). Dans un worker, c'est un OffscreenCanvas. */
+export function iconCanvas(key) {
+  const entry = cache.get(key);
+  if (entry?.canvas) return entry.canvas;
+  const canvas = typeof document !== 'undefined' ? document.createElement('canvas') : new OffscreenCanvas(32, 32);
+  canvas.width = canvas.height = 32;
+  drawIcon(canvas.getContext('2d'), key);
+  if (entry) entry.canvas = canvas;
+  else cache.set(key, { canvas, url: null });
   return canvas;
 }
 
 /**
- * URL de l'icône, pour les <img> / background CSS. Une fois l'icône préparée (`prepareIcon`), c'est une
+ * URL de l'icône, pour les <img> / background CSS. Une fois l'icône préparée (`prepareIcons`), c'est une
  * courte URL blob: ; sinon une URL data: calculée sur le moment.
  */
 export function iconURL(key) {
-  iconCanvas(key);
   const entry = cache.get(key);
-  if (!entry.url) entry.url = entry.canvas.toDataURL();
-  return entry.url;
+  if (entry?.url) return entry.url;
+  const canvas = iconCanvas(key);
+  const e = cache.get(key);
+  e.url = canvas.toDataURL();
+  return e.url;
 }
 
 /**
- * Dessine l'icône et l'encode en PNG hors du fil principal (canvas.toBlob) : l'URL obtenue est une
- * courte URL blob:, bien plus légère à poser par centaines dans l'inventaire qu'une URL data:.
- * Renvoie une promesse (ou null si l'icône est déjà prête).
+ * Prépare les icônes de `keys` hors du fil principal : elles sont dessinées et encodées en PNG par des
+ * workers (OffscreenCanvas), en parallèle de la génération du monde ; chacune devient une courte URL
+ * blob:, légère à poser par centaines dans l'inventaire. `onProgress(n)` : icônes prêtes.
+ * Sans OffscreenCanvas dans les workers, les icônes restent dessinées à la demande sur le fil principal.
  */
-export function prepareIcon(key) {
-  iconCanvas(key);
-  const entry = cache.get(key);
-  if (entry.url || entry.encoding || typeof entry.canvas.toBlob !== 'function' || typeof URL?.createObjectURL !== 'function') return null;
-  entry.encoding = new Promise((resolve) => {
-    entry.canvas.toBlob((blob) => {
-      if (blob && !entry.url) entry.url = URL.createObjectURL(blob);
-      resolve();
-    });
-  });
-  return entry.encoding;
+export function prepareIcons(keys, { workers = 2, onProgress = () => {} } = {}) {
+  const todo = keys.filter((k) => !cache.get(k)?.url);
+  if (!todo.length || typeof Worker === 'undefined' || typeof OffscreenCanvas === 'undefined' || typeof URL?.createObjectURL !== 'function') {
+    return Promise.resolve(false);
+  }
+  let done = 0;
+  const n = Math.max(1, Math.min(workers, todo.length));
+  const parts = Array.from({ length: n }, (_, i) => todo.filter((_, j) => j % n === i));
+  return Promise.all(parts.map((part) => new Promise((resolve) => {
+    let w;
+    try {
+      w = new Worker(new URL('./iconWorker.js', import.meta.url), { type: 'module' });
+    } catch {
+      resolve(false);
+      return;
+    }
+    w.onmessage = (e) => {
+      if (e.data.done) { w.terminate(); resolve(true); return; }
+      for (const [key, blob] of e.data.icons) {
+        const entry = cache.get(key);
+        const url = URL.createObjectURL(blob);
+        if (entry) { if (!entry.url) entry.url = url; } else cache.set(key, { canvas: null, url });
+      }
+      done += e.data.icons.length;
+      onProgress(done);
+    };
+    w.onerror = () => { w.terminate(); resolve(false); };
+    w.postMessage({ keys: part });
+  }))).then((r) => r.every(Boolean));
+}
+
+/** Dans le worker d'icônes : dessine et encode les icônes demandées, par paquets (encodages en parallèle). */
+export async function encodeIcons(keys, post) {
+  for (let i = 0; i < keys.length; i += 128) {
+    const part = keys.slice(i, i + 128);
+    const blobs = await Promise.all(part.map((key) => {
+      const canvas = new OffscreenCanvas(32, 32);
+      drawIcon(canvas.getContext('2d'), key);
+      return canvas.convertToBlob({ type: 'image/png' });
+    }));
+    post(part.map((key, j) => [key, blobs[j]]));
+  }
 }
 
 /**
