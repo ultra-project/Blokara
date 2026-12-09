@@ -18,7 +18,7 @@ const TOOLS = ['pioche', 'pelle', 'hache', 'houe', 'cisailles'];
 export const ENCHANTMENTS = {
   efficacite: { max: 5, weight: 10, tools: TOOLS, name: 'Efficacité', en: 'Efficiency' },
   tranchant: { max: 5, weight: 10, tools: ['epee', 'hache'], name: 'Tranchant', en: 'Sharpness' },
-  solidite: { max: 3, weight: 5, tools: [...TOOLS, 'epee', 'canne', 'arrosoir'], armor: ['head', 'chest', 'legs', 'feet'], name: 'Solidité', en: 'Unbreaking' },
+  solidite: { max: 3, weight: 5, tools: [...TOOLS, 'epee', 'canne', 'arrosoir', 'trident', 'masse'], armor: ['head', 'chest', 'legs', 'feet'], name: 'Solidité', en: 'Unbreaking' },
   fortune: { max: 3, weight: 2, tools: ['pioche', 'pelle', 'hache', 'houe'], name: 'Fortune', en: 'Fortune' },
   // Le bloc cassé tombe tel quel (minerai, bloc d'herbe, verre, corail…) : voir harvestDrops (crafting.js).
   toucher_soie: { max: 1, weight: 1, tools: ['pioche', 'pelle', 'hache', 'houe'], name: 'Toucher de soie', en: 'Silk Touch' },
@@ -27,6 +27,14 @@ export const ENCHANTMENTS = {
   apnee: { max: 3, weight: 2, armor: ['head'], name: 'Apnée', en: 'Respiration' },
   appat: { max: 3, weight: 2, tools: ['canne'], name: 'Appât', en: 'Lure' },
   chance_mer: { max: 3, weight: 2, tools: ['canne'], name: 'Chance de la mer', en: 'Luck of the Sea' },
+  // Trident (src/gameplay/trident.js) : retour à la main, dégâts aux créatures marines, propulsion dans l'eau.
+  loyaute: { max: 3, weight: 5, tools: ['trident'], name: 'Loyauté', en: 'Loyalty' },
+  empalement: { max: 5, weight: 2, tools: ['trident'], name: 'Empalement', en: 'Impaling' },
+  impulsion: { max: 3, weight: 2, tools: ['trident'], name: 'Impulsion', en: 'Riptide' },
+  canalisation: { max: 1, weight: 1, tools: ['trident'], name: 'Canalisation', en: 'Channeling' },
+  // Masse (src/gameplay/masse.js) : coup écrasant plus lourd, rebond dans les airs.
+  densite: { max: 5, weight: 5, tools: ['masse'], name: 'Densité', en: 'Density' },
+  souffle: { max: 3, weight: 2, tools: ['masse'], name: 'Souffle', en: 'Wind Burst' },
 };
 
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V'];
@@ -116,7 +124,7 @@ export function rollEnchants(key, cost, rand) {
 }
 
 /** Paires qui ne se cumulent pas sur le même objet. */
-const EXCLUSIVE = [['protection', 'chute_amortie'], ['fortune', 'toucher_soie']];
+const EXCLUSIVE = [['protection', 'chute_amortie'], ['fortune', 'toucher_soie'], ['loyaute', 'impulsion'], ['canalisation', 'impulsion']];
 
 function compatible(current, id) {
   return !EXCLUSIVE.some(([a, b]) => (id === a && current[b]) || (id === b && current[a]));

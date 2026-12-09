@@ -22,6 +22,7 @@ import {
 import { BLOCK } from '../world/blocks.js';
 import { events } from '../events.js';
 import { MIN_Y } from '../world/constants.js';
+import { weatherRef } from '../gameplay/weather.js';
 
 const JUMP_SPEED = 9.6;         // un peu plus d'un bloc
 const INVULNERABLE = 0.5;       // s après un coup (§7.3)
@@ -385,7 +386,9 @@ export class Mob {
     this.light = Math.max(sky, block) / 15;
     this.brightness = Math.max(effectiveSkyLight(sky, ctx.daylight), block) / 15;
     if (ctx.inNether) this.light = Math.max(this.light, NETHER_MIN_LIGHT);
-    this.sunExposed = !!this.spec.burns && ctx.daylight > 0.75 && sky >= 15 && !this.body.inWater && !ctx.inNether;
+    // Ciel couvert (météo) : pas de soleil, les morts-vivants ne brûlent pas.
+    this.sunExposed = !!this.spec.burns && ctx.daylight > 0.75 && sky >= 15 && !this.body.inWater && !ctx.inNether
+      && !((weatherRef.current?.clouds ?? 0) > 0.6);
     if (this.sunExposed) this.fireTime = FIRE_TIME;
     const s = this.base;
     if (s.lavaWalker) this.cold = !this.body.inLava && !IS_LAVA[reader.get(x, Math.floor(p.y - 0.05), z)];

@@ -32,11 +32,13 @@ const BOW3_AIM_Q = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix
 const RELEASE_HOLD = 0.4;      // s : l'archer garde la pose après la décoche
 // Objets tenus sans poing visible (posture propre) ; point de prise le long de la diagonale de l'icône.
 const NOT_WIELDED = new Set(['arc', 'arbalete', 'bouclier']);
-const GRIP_AT = { lance: 0.22, canne: 0.36 };
+const GRIP_AT = { lance: 0.22, canne: 0.36, trident: 0.15 };
 // 3e personne : inclinaison de l'outil vers l'avant depuis l'axe du bras (bras ballant : presque vertical).
 const HOLD_TILT = 0.5;
 // Orientation du poing au repos (la lance pointe vers la cible, les autres lames vers le haut).
 const GRIP_ROT = { lance: [-1.3, -0.3, 0.55], default: [-0.22, -0.5, 0.12] };
+// Trident levé à la 1re personne : position (x, y, z) et rotation (rx, ry, rz) de la main.
+const SPEAR_POSE = [0.4, -0.1, -0.75, 0.3, -0.3, 0];
 const BOW_ZOOM = 0.86;         // champ de vision à pleine tension de l'arc
 const smooth = (t) => t * t * (3 - 2 * t);
 /** Geste « prendre un objet » : la main plonge vite (0 → 1), puis ressort plus lentement. `t` va de 1 à 0. */
@@ -99,7 +101,7 @@ export class PlayerView {
     this.kick = 0;            // recul après un tir (arc, arbalète)
     // Postures lissées (0..1) : arc bandé, arbalète en chargement, arbalète chargée, bouclier levé,
     // longue-vue, boire.
-    this.pose = { aim: 0, load: 0, loaded: 0, block: 0, zoom: 0, drink: 0 };
+    this.pose = { aim: 0, load: 0, loaded: 0, block: 0, zoom: 0, drink: 0, spear: 0 };
     this.draw = 0;            // tension de l'arc (0..1)
     this.equip = 0;           // 1 = objet baissé (changement d'objet en cours)
     this.heldKey = undefined;
@@ -227,6 +229,16 @@ export class PlayerView {
       if (d < reach) this.blastShake = Math.min(0.9, this.blastShake + (1 - d / reach) * 0.55 * Math.min(1.5, e.size ?? 1));
     });
     events.on('player:land', (e) => this.springs.fall.kick(-Math.min(3, 0.6 + (e.fall ?? 0) * 0.35)));
+    // Masse : le coup écrasant fait trembler la vue et tasse les genoux ; trident : le lancer pousse la
+    // main, l'impulsion secoue la vue au départ.
+    events.on('masse:smash', (e) => {
+      const k = Math.min(1, (e.fall ?? 0) / 10);
+      this.blastShake = Math.min(1.4, this.blastShake + 0.35 + 0.6 * k);
+      this.springs.fall.kick(-1.4 - 2 * k);
+      this.springs.impact.kick(2.6);
+    });
+    events.on('trident:throw', () => { this.kick = 1; this.springs.impact.kick(-1.8); });
+    events.on('trident:riptide', () => { this.springs.shake.kick(2.2); this.blastShake = Math.min(1.4, this.blastShake + 0.4); });
     events.on('player:jump', () => this.springs.fall.kick(0.9));
     // Rampe de fer : la prise secoue un peu, l'arrivée en bas écrase la vue (genoux qui encaissent).
     this.poleAmt = 0;          // 0..1, lissé : on enlace une rampe
@@ -375,7 +387,7 @@ export class PlayerView {
     this.poleSpeed = ease(this.poleSpeed, p.pole?.speed ?? 0, Math.min(1, dt * 6));
     this.landDip = Math.max(0, (this.landDip ?? 0) - dt * 1.4);
     // Élytres : ouverture des ailes et vitesse du vol plané (champ de vision, pose du corps).
-    this.glideAmt = ease(this.glideAmt ?? 0, p.gliding ? 1 : 0, Math.min(1, dt * (p.gliding ? 7 : 5)));
+    this.glideAmt = ease(this.glideAmt ?? 0, p.gliding || p.riptide > 0 ? 1 : 0, Math.min(1, dt * (p.gliding || p.riptide > 0 ? 7 : 5)));
     this.glideSpeed = Math.hypot(p.velocity.x, p.velocity.y, p.velocity.z);
     this.blastShake = Math.max(0, this.blastShake - dt * 1.4);
 
@@ -429,7 +441,9 @@ export class PlayerView {
       block: p.blocking ? 1 : 0,
       zoom: p.mouse?.right && item?.zoom ? 1 : 0,
       drink: p.eating > 0 && item?.kind === 'potion' ? 1 : 0,
+      spear: key === 'trident' && drawing > 0 ? 1 : 0, // trident levé au-dessus de l'épaule, prêt à partir
     };
+    this.spearCharge = key === 'trident' ? Math.min(1, drawing / 0.5) : 0;
     const k = Math.min(1, dt * 14);
     for (const n in target) this.pose[n] = ease(this.pose[n], target[n], k);
     this.loadProgress = key === 'arbalete' ? Math.min(1, drawing / CROSSBOW_LOAD) : 0;
@@ -603,6 +617,7 @@ export class PlayerView {
       aim: Math.max(this.pose.aim, this.pose.loaded), bowString: this.bowDrawing ? this.draw : 0,
       bowRelease: releaseFollow(this.releaseT) * this.releasePower,
       load: this.pose.load * (1 + Math.sin(time * 30) * 0.04), block: this.pose.block,
+      spear: this.pose.spear,
       ride: p.vehicle?.saddled ? 1 : 0,
       seat: p.vehicle && !p.vehicle.saddled ? 1 : 0,
       row: p.vehicle?.type === 'bateau' ? Math.min(1, Math.max(Math.abs(p.vehicle.oars.pl), Math.abs(p.vehicle.oars.pr)) * 1.5) : 0,
@@ -678,7 +693,7 @@ export class PlayerView {
     const wield = !!held?.wield;
     const bobPhase = this.walkDist * 2.4;
     const P = this.pose;
-    const busy = Math.max(P.aim, P.load, P.loaded, P.block, P.drink);
+    const busy = Math.max(P.aim, P.load, P.loaded, P.block, P.drink, P.spear);
     const bob = this.walkAmount * (1 - 0.75 * busy);
     const run = this.sprintAmt * (1 - busy);
     const h = this.handNow;
@@ -711,6 +726,14 @@ export class PlayerView {
     // Boire : la fiole monte à la bouche et s'incline.
     x = ease(x, 0.16, P.drink); y = ease(y, -0.2 + Math.abs(shake(0.03, 9)), P.drink); z = ease(z, -0.55, P.drink);
     rx += 0.95 * P.drink;
+    // Trident : remonté au-dessus de l'épaule, les pointes vers l'avant, tiré en arrière à mesure que le
+    // lancer se prépare ; prêt, il tremble un peu dans le poing.
+    if (P.spear > 0.001) {
+      const c = smooth(this.spearCharge ?? 0), ready = c >= 1 ? 1 : 0;
+      const sp = SPEAR_POSE;
+      x = ease(x, sp[0], P.spear); y = ease(y, sp[1] + 0.05 * c + shake(0.004, 37) * ready, P.spear); z = ease(z, sp[2] + 0.12 * c, P.spear);
+      rx = ease(rx, sp[3] - 0.1 * c + shake(0.01, 29) * ready, P.spear); ry = ease(ry, sp[4], P.spear); rz = ease(rz, sp[5], P.spear);
+    }
 
     // Fouille : voir reachIntoChest (le bras part de l'épaule et plonge dans le coffre).
     const R = smooth(this.rummage);
@@ -764,6 +787,11 @@ export class PlayerView {
         g.rotation.set(0, 0, Math.PI / 4);
         g.position.set(0, held.gripAt * sc, 0);
         this.grip.rotation.set(...held.gripRot);
+        // Trident levé : le poing se tourne comme pour une lance, les dents vers la cible.
+        if (P.spear > 0.001) {
+          const L = GRIP_ROT.lance, k = smooth(P.spear);
+          this.grip.rotation.set(ease(held.gripRot[0], L[0], k), ease(held.gripRot[1], L[1], k), ease(held.gripRot[2], L[2], k));
+        }
         r.updateMatrixWorld(true);
         this.grip.getWorldPosition(_v4);
         const twist = _v1.set(0, 0, 1).applyQuaternion(this.grip.getWorldQuaternion(_q)).clone();

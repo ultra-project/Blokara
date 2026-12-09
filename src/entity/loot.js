@@ -66,7 +66,7 @@ export const LOOT = {
   herboriste: [{ id: 'fiole', min: 0, max: 2 }, { id: 'sucre', min: 0, max: 2 }, { id: 'oeil_araignee', min: 0, max: 1 }],
   baudroie: [{ id: 'eclat_recifite', min: 1, max: 2 }, { id: 'morue_crue', min: 0, max: 1 }, { id: 'eponge_mouillee', min: 1, max: 1, chance: 0.2 }],
   momie: [{ id: 'chair_putrefiee', min: 0, max: 2 }, { id: 'ficelle', min: 0, max: 2 }],
-  noye: [{ id: 'chair_putrefiee', min: 0, max: 2 }, { id: 'eclat_recifite', min: 1, max: 1, chance: 0.1 }],
+  noye: [{ id: 'chair_putrefiee', min: 0, max: 2 }, { id: 'eclat_recifite', min: 1, max: 1, chance: 0.1 }, { id: 'trident', min: 1, max: 1, chance: 0.06 }],
   squelette_givre: [{ id: 'os', min: 0, max: 2 }, { id: 'fleche', min: 0, max: 2 }, { id: 'glace', min: 0, max: 1 }],
   cheval_zombie: [{ id: 'chair_putrefiee', min: 0, max: 2 }],
   cheval_squelette: [{ id: 'os', min: 0, max: 2 }],

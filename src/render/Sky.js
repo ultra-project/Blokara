@@ -14,6 +14,10 @@ export class Sky {
       uSunColor: { value: new THREE.Color() },
       uDaylight: { value: 1 },
       uMoonPhase: { value: 0 },
+      // Météo (render/Weather.js) : ciel couvert (soleil, lune et étoiles cachés), éclair.
+      uOvercast: { value: 0 },
+      uFlash: { value: 0 },
+      uFlashDir: { value: new THREE.Vector3(0, 1, 0) },
     };
     const material = new THREE.ShaderMaterial({
       uniforms: this.uniforms,
@@ -36,6 +40,9 @@ export class Sky {
         uniform vec3 uSunColor;
         uniform float uDaylight;
         uniform float uMoonPhase;
+        uniform float uOvercast;
+        uniform float uFlash;
+        uniform vec3 uFlashDir;
         varying vec3 vDir;
         ${GLSL_NOISE}
 
@@ -53,7 +60,8 @@ export class Sky {
           float sd = dot(d, uSunDir);
           float disc = smoothstep(0.9993, 0.9996, sd);
           float halo = pow(max(sd, 0.0), 24.0) * 0.5 + pow(max(sd, 0.0), 4.0) * 0.12;
-          color += uSunColor * (disc * 6.0 + halo) * smoothstep(-0.15, 0.05, uSunDir.y + 0.1);
+          float clear = 1.0 - uOvercast * 0.97;
+          color += uSunColor * (disc * 6.0 * clear * clear + halo * (1.0 - uOvercast * 0.7)) * smoothstep(-0.15, 0.05, uSunDir.y + 0.1);
 
           // Lune à l'opposé du soleil.
           // Lune à l'opposé du soleil, avec 8 phases (terminateur elliptique).
@@ -68,7 +76,7 @@ export class Sky {
           float lit = step(-cos(a) * sqrt(max(0.0, 1.0 - mp.y * mp.y)), mp.x * side);
           float crater = 0.85 + 0.15 * valueNoise(mp * 3.0 + 4.0);
           float moonGlow = pow(max(md, 0.0), 60.0) * 0.25 * (0.3 + 0.7 * cos(a * 0.5) * cos(a * 0.5));
-          float moonNight = 1.0 - uDaylight;
+          float moonNight = (1.0 - uDaylight) * clear;
           color = mix(color, color * 0.4 + vec3(0.02), inDisc * moonNight);
           color += vec3(0.85, 0.9, 1.0) * (inDisc * lit * 1.4 * crater + moonGlow) * moonNight;
 
@@ -80,9 +88,16 @@ export class Sky {
           float dist = length(fract(sp) - 0.5);
           float star = step(0.992, starSeed) * smoothstep(0.22, 0.05, dist);
           float twinkle = 0.5 + 0.5 * hash31(cell + 1.0);
-          float night = pow(1.0 - uDaylight, 3.0);
+          float night = pow(1.0 - uDaylight, 3.0) * clear * clear;
           color += vec3(0.9, 0.95, 1.0) * star * twinkle * 1.6 * night * smoothstep(0.0, 0.15, h);
 
+          // Éclair : tout le ciel s'illumine, surtout du côté de l'impact, à travers des nuées en blocs.
+          if (uFlash > 0.001) {
+            float toward = pow(max(dot(d, normalize(uFlashDir)), 0.0), 3.0);
+            vec2 cellF = floor(vec2(atan(d.z, d.x) * 40.0, h * 40.0));
+            float lumpy = 0.65 + 0.35 * hash21(cellF);
+            color += vec3(0.62, 0.64, 0.86) * min(uFlash, 1.0) * (0.12 + 0.8 * toward * lumpy) * smoothstep(-0.2, 0.3, h);
+          }
           gl_FragColor = vec4(color, 1.0);
         }
       `,
