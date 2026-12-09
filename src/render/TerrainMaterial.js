@@ -3,6 +3,7 @@ import { GLSL_NOISE, GLSL_LIGHT } from './shaderLib.js';
 import { PATTERNS, BLOCK_COUNT } from '../world/blocks.js';
 import { SPRITE_TILE, SPRITE_COUNT } from '../world/mesher.js';
 import { spritePixels } from '../items/icons.js';
+import { texAtlasPixels, TEX_VARIANT, TEX_ROLES, TEX_DRAWS } from '../world/blockTextures.js';
 
 // Constantes GLSL générées depuis la liste des motifs (blocks.js) : P_STONE, P_GRASS…
 const PATTERN_DEFINES = PATTERNS.map((p, i) => `#define P_${p.toUpperCase()} ${i}.0`).join('\n');
@@ -57,6 +58,16 @@ function createSpriteAtlas() {
   return tex;
 }
 
+/** Atlas des textures peintes (world/blockTextures.js) : 64 tuiles de 16×16 par ligne. */
+function createBlockTexAtlas() {
+  const { data, width, height } = texAtlasPixels();
+  const tex = new THREE.DataTexture(data, width, height, THREE.RGBAFormat);
+  tex.magFilter = tex.minFilter = THREE.NearestFilter;
+  tex.generateMipmaps = false;
+  tex.needsUpdate = true;
+  return tex;
+}
+
 // Décodage des attributs, commun au matériau de terrain et au matériau de profondeur.
 const GLSL_DECODE_PARS = /* glsl */ `
   attribute vec3 blockInfo;
@@ -99,6 +110,13 @@ const GLSL_DECODE = /* glsl */ `
 // Fonctions communes des fragments : plan de face, sprites, pixels ajourés.
 const GLSL_FRAG_COMMON = /* glsl */ `
   uniform sampler2D uSprites;
+  uniform sampler2D uBlockTex;
+  // Texture peinte : variante = ${TEX_VARIANT} + ${TEX_ROLES} × jeu + rôle ; ${TEX_DRAWS} tirages par rôle.
+  vec3 blockTexel(float variant, float draw, vec2 p) {
+    float tile = (variant - ${TEX_VARIANT}.0) * ${TEX_DRAWS}.0 + draw;
+    float row = floor(tile / 64.0 + 0.004);
+    return texelFetch(uBlockTex, ivec2(int(tile - row * 64.0) * 16 + int(p.x), int(row) * 16 + int(p.y)), 0).rgb;
+  }
   vec4 spriteTexel(float tile, vec2 uv) {
     vec2 px = clamp(floor(uv * 16.0), 0.0, 15.0);
     float row = floor(tile / 16.0 + 0.004);
@@ -194,7 +212,7 @@ const GLSL_BOOKS = /* glsl */ `
  *   `shareWith` : autre matériau de terrain dont on reprend les uniforms (heure, jour, lumière de la dimension).
  */
 export function createTerrainMaterial({ local = false, shareWith = null } = {}) {
-  const uniforms = shareWith?.userData.uniforms ?? { uTime: { value: 0 }, uDaylight: { value: 1 }, uSprites: { value: createSpriteAtlas() },
+  const uniforms = shareWith?.userData.uniforms ?? { uTime: { value: 0 }, uDaylight: { value: 1 }, uSprites: { value: createSpriteAtlas() }, uBlockTex: { value: createBlockTexAtlas() },
     uAmbient: { value: new THREE.Color(0, 0, 0) }, uFogFloor: { value: 0.02 } };
   const decode = local ? GLSL_DECODE.replace('vec3 wp = (modelMatrix * vec4(position, 1.0)).xyz;', 'vec3 wp = position;') : GLSL_DECODE;
   const key = local ? '-local' : '';
@@ -711,7 +729,13 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           vec3 col = diffuseColor.rgb;
           float detail = mix(0.9, 1.1, grain);
 
-          if (bPat == P_STONE) {
+          if (bPat == P_NONE && bVar >= ${TEX_VARIANT}.0) {
+            // Texture peinte (world/blockTextures.js) : un des 4 tirages, choisi par bloc et par face.
+            vec3 bp = floor(vWorldPos - vFaceNormal * 0.01);
+            float draw = floor(hash21(bp.xz * 1.31 + bp.y * vec2(0.71, 1.93) + vFaceNormal.xz * 3.7 + vFaceNormal.y * 5.3) * ${TEX_DRAWS}.0);
+            col = blockTexel(bVar, min(draw, ${TEX_DRAWS - 1}.0), p);
+            detail = 1.0;
+          } else if (bPat == P_STONE) {
             detail *= 0.86 + 0.28 * coarse;
             detail *= 1.0 - step(0.965, hash21(texel + 7.0)) * 0.35;
           } else if (bPat == P_BEDROCK) {
