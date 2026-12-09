@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Body"
+community: "ItemEntity"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/ItemEntity
 ---
 
 # .applyLight()
 
 ## Connections
 - [[dot-buildMeshes()]] - `calls` [EXTRACTED]
-- [[dot-render()_9]] - `calls` [EXTRACTED]
+- [[dot-render()_2]] - `calls` [EXTRACTED]
 - [[ItemEntity]] - `method` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

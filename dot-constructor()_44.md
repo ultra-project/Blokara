@@ -1,18 +1,24 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "three"
-location: "L30"
+community: "Mob"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Mob
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Mob

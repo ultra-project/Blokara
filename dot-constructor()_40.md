@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "main.js"
-location: "L7"
+community: "audio/index.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/audio/indexjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

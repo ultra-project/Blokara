@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: "BLOCK"
+community: "withState"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/withState
 ---
 
 # count()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/withState

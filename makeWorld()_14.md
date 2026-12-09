@@ -1,23 +1,18 @@
 ---
-source_file: "tests/survie.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "blockIndex"
-location: "L32"
+community: "entity.test.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/entitytestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[survie.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

@@ -1,26 +1,26 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "PlayerView.js"
+community: "PlayerView"
 location: "L498"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/PlayerView
 ---
 
 # .updateModel()
 
 ## Connections
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
 - [[dot-updateBow3()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[animateModel()]] - `calls` [EXTRACTED]
 - [[applyArmor()]] - `calls` [EXTRACTED]
 - [[releaseFollow()]] - `calls` [EXTRACTED]
 - [[rummageGrab()]] - `calls` [EXTRACTED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[smooth()_3]] - `calls` [EXTRACTED]
 - [[tintArmor()]] - `calls` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

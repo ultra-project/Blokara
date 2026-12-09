@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bois.test.js"
 type: "code"
-community: "BLOCK"
+community: "blocks.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/blocksjs
 ---
 
 # WOODS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[bois.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/blocksjs

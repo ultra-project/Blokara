@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "ChestAnimations"
-location: "L626"
+community: "BlockAnimations"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/BlockAnimations
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-dropMesh()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

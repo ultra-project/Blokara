@@ -1,25 +1,22 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "portalOpening.js"
-location: "L374"
+community: "Throwables"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/Throwables
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyShake()]] - `calls` [EXTRACTED]
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[dot-once()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[openFrame()]] - `calls` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
+- [[dot-hitsMob()]] - `calls` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[dot-splash()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
+- [[run()]] - `calls` [INFERRED]
+- [[solidAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/Throwables

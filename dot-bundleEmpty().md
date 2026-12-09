@@ -12,7 +12,7 @@ tags:
 # .bundleEmpty()
 
 ## Connections
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()_2]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[hexRgb()]] - `calls` [EXTRACTED]
 - [[rnd()_3]] - `calls` [EXTRACTED]

@@ -1,20 +1,21 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "ai.js"
-location: "L31"
+community: "Simulation"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Simulation
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-ring()]] - `calls` [EXTRACTED]
-- [[SwoopGoal]] - `method` [EXTRACTED]
-- [[floorBelow()]] - `calls` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[dot-run()_1]] - `calls` [EXTRACTED]
+- [[dot-runRandom()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Simulation

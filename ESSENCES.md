@@ -1,17 +1,17 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/nature.test.js"
 type: "code"
-community: "BLOCK"
+community: "blocks.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/blocksjs
 ---
 
 # ESSENCES
 
 ## Connections
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[nature.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/blocksjs

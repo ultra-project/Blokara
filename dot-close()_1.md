@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "Keybinds"
-location: "L151"
+community: "Sheet"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Sheet
 ---
 
 # .close()
 
 ## Connections
 - [[dot-constructor()_28]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Sheet

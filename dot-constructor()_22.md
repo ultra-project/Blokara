@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "Chat"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/Chat
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-close()]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/Chat

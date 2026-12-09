@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "BLOCK"
+community: "blocks.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/blocksjs
 ---
 
 # ref_node_assert
@@ -40,6 +40,7 @@ tags:
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
 - [[hitbox.test.js]] - `imports_from` [EXTRACTED]
 - [[icones.test.js]] - `imports_from` [EXTRACTED]
+- [[intro.test.js]] - `imports_from` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[keybinds.test.js]] - `imports_from` [EXTRACTED]
 - [[light.test.js]] - `imports_from` [EXTRACTED]
@@ -70,4 +71,4 @@ tags:
 - [[weaponAnim.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/BLOCK
+#graphify/concept #graphify/EXTRACTED #community/blocksjs

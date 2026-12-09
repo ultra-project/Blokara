@@ -1,24 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: ".get"
-location: "L22"
+community: "audio/index.js"
+location: "L40"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/get
+  - graphify/EXTRACTED
+  - community/audio/indexjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-damage()]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-selectedStack()]] - `calls` [INFERRED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[selectedStack()]] - `calls` [INFERRED]
+- [[dot-getVolume()]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/get
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

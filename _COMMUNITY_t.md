@@ -1,27 +1,36 @@
 ---
 type: community
-members: 29
+members: 38
 ---
 
 # t
 
-**Members:** 29 nodes
+**Members:** 38 nodes
 
 ## Members
+- [[dot-close()_3]] - code - src/ui/NameTagEditor.js
 - [[dot-close()_4]] - code - src/ui/SignEditor.js
 - [[dot-close()_5]] - code - src/ui/TradeScreen.js
-- [[dot-constructor()_73]] - code - src/ui/SignEditor.js
-- [[dot-constructor()_74]] - code - src/ui/TradeScreen.js
-- [[dot-isOpen()_5]] - code - src/ui/SignEditor.js
-- [[dot-isOpen()_6]] - code - src/ui/TradeScreen.js
-- [[dot-onClose()_1]] - code - src/ui/SignEditor.js
-- [[dot-onClose()_2]] - code - src/ui/TradeScreen.js
-- [[dot-open()_4]] - code - src/ui/SignEditor.js
-- [[dot-open()_5]] - code - src/ui/TradeScreen.js
-- [[dot-render()_6]] - code - src/ui/TradeScreen.js
+- [[dot-constructor()_53]] - code - src/ui/NameTagEditor.js
+- [[dot-constructor()_54]] - code - src/ui/SignEditor.js
+- [[dot-constructor()_55]] - code - src/ui/TradeScreen.js
+- [[dot-isOpen()_3]] - code - src/ui/NameTagEditor.js
+- [[dot-isOpen()_4]] - code - src/ui/SignEditor.js
+- [[dot-isOpen()_5]] - code - src/ui/TradeScreen.js
+- [[dot-onClose()_1]] - code - src/ui/NameTagEditor.js
+- [[dot-onClose()_2]] - code - src/ui/SignEditor.js
+- [[dot-onClose()_3]] - code - src/ui/TradeScreen.js
+- [[dot-open()_2]] - code - src/ui/NameTagEditor.js
+- [[dot-open()_3]] - code - src/ui/SignEditor.js
+- [[dot-open()_4]] - code - src/ui/TradeScreen.js
+- [[dot-render()_5]] - code - src/ui/TradeScreen.js
 - [[dot-trade()]] - code - src/ui/TradeScreen.js
+- [[LANGS]] - code - src/i18n.js
 - [[LEVEL_KEYS]] - code - src/gameplay/commerce.js
 - [[LEVEL_NAMES]] - code - src/ui/TradeScreen.js
+- [[NAME_CHARS]] - code - src/gameplay/attelage.js
+- [[NameTagEditor]] - code - src/ui/NameTagEditor.js
+- [[NameTagEditor.js]] - code - src/ui/NameTagEditor.js
 - [[SIGN_CHARS]] - code - src/ui/SignEditor.js
 - [[SIGN_LINES]] - code - src/ui/SignEditor.js
 - [[SignEditor]] - code - src/ui/SignEditor.js
@@ -46,23 +55,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_main.js]]
-- 5 edges to [[_COMMUNITY_InventoryScreen]]
+- 13 edges to [[_COMMUNITY_main.js]]
+- 5 edges to [[_COMMUNITY_icon]]
 - 5 edges to [[_COMMUNITY_BookScreen]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_attelage.js]]
+- 4 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_Quality.js]]
-- 2 edges to [[_COMMUNITY_Keybinds]]
+- 2 edges to [[_COMMUNITY_attelage.js]]
 - 2 edges to [[_COMMUNITY_commerce.js]]
 - 2 edges to [[_COMMUNITY_commands.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_Options.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
 - 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[i18n.js]] - degree 17, connects to 9 communities
-- [[t()]] - degree 20, connects to 5 communities
+- [[i18n.js]] - degree 17, connects to 7 communities
 - [[TradeScreen.js]] - degree 14, connects to 5 communities
+- [[t()]] - degree 20, connects to 4 communities
 - [[debugLines()]] - degree 6, connects to 2 communities
-- [[lang]] - degree 3, connects to 2 communities
+- [[NameTagEditor.js]] - degree 6, connects to 2 communities

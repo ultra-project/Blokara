@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "Goal"
-location: "L872"
+community: "buildGoals"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/buildGoals
 ---
 
 # .canStart()
 
 ## Connections
-- [[CounselGoal]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/buildGoals

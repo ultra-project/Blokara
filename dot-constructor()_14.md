@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: ".restore"
-location: "L9"
+community: "WorkerPool"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/WorkerPool
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

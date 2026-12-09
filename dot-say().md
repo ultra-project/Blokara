@@ -12,8 +12,8 @@ tags:
 # .say()
 
 ## Connections
-- [[dot-start()_27]] - `calls` [EXTRACTED]
-- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[dot-start()_14]] - `calls` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [EXTRACTED]
 - [[dot-wake()]] - `calls` [EXTRACTED]
 - [[SleepController]] - `method` [EXTRACTED]
 

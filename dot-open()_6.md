@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "attelage.js"
-location: "L32"
+community: "Options.js"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/Optionsjs
 ---
 
 # .open()
 
 ## Connections
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

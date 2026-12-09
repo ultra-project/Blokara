@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ChaseGoal"
-location: "L478"
+community: "buildGoals"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/buildGoals
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-chase()]] - `calls` [EXTRACTED]
-- [[RangedGoal]] - `method` [EXTRACTED]
+- [[StingGoal]] - `method` [EXTRACTED]
+- [[offset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/buildGoals

@@ -1,19 +1,21 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Vehicle"
-location: "L202"
+community: "elise-entities.test.js"
+location: "L852"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/elise-entitiestestjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_8]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-trySpawn()]] - `calls` [INFERRED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[disposeGear()]] - `calls` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

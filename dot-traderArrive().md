@@ -12,7 +12,7 @@ tags:
 # .traderArrive()
 
 ## Connections
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()_2]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_3]] - `calls` [EXTRACTED]
 

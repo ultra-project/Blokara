@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/icons.js"
 type: "code"
-community: "Menus.js"
+community: "icon"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/icon
 ---
 
 # icon()
 
 ## Connections
 - [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-buildNewWorld()]] - `calls` [EXTRACTED]
 - [[dot-constructor()_52]] - `calls` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[statsHtml()]] - `calls` [EXTRACTED]
 - [[uiicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/icon

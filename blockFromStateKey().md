@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "world.test.js"
+community: "BLOCK_DEFS"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/BLOCK_DEFS
 ---
 
 # blockFromStateKey()
@@ -18,4 +18,4 @@ tags:
 - [[withState()]] - `calls` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

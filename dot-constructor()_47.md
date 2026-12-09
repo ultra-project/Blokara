@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "buildGoals"
-location: "L119"
+community: "BlockReader"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[LaserGoal]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/BlockReader

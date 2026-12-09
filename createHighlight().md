@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".updateTarget"
+community: ".constructor"
 location: "L1131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateTarget
+  - community/constructor
 ---
 
 # createHighlight()
@@ -16,4 +16,4 @@ tags:
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[outlineGeometry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateTarget
+#graphify/code #graphify/EXTRACTED #community/constructor

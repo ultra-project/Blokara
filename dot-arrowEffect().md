@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ParticleSystem"
-location: "L897"
+community: "EntityManager.js"
+location: "L668"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/EntityManagerjs
 ---
 
 # .arrowEffect()
 
 ## Connections
-- [[dot-spawn()_1]] - `calls` [INFERRED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
-- [[hexRgb()]] - `calls` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

@@ -1,0 +1,21 @@
+---
+source_file: "src/ui/introWater.js"
+type: "code"
+community: "introWater.js"
+location: "L123"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/introWaterjs
+---
+
+# .surface()
+
+## Connections
+- [[dot-level()]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[smooth()_2]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 86
+members: 85
 ---
 
 # synth.js
 
-**Members:** 86 nodes
+**Members:** 85 nodes
 
 ## Members
 - [[ACTIONS]] - code - src/audio/synth.js
@@ -23,7 +23,6 @@ members: 86
 - [[castSound()]] - code - src/audio/synth.js
 - [[chestOpenSound()]] - code - src/audio/synth.js
 - [[chestSlamSound()]] - code - src/audio/synth.js
-- [[clickSound()]] - code - src/audio/synth.js
 - [[cureBeatSound()]] - code - src/audio/synth.js
 - [[curedSound()]] - code - src/audio/synth.js
 - [[curseSound()]] - code - src/audio/synth.js
@@ -43,7 +42,7 @@ members: 86
 - [[fuseSound()]] - code - src/audio/synth.js
 - [[gavelSlamSound()]] - code - src/audio/synth.js
 - [[glassSound()]] - code - src/audio/synth.js
-- [[grain()]] - code - src/audio/synth.js
+- [[grain()_1]] - code - src/audio/synth.js
 - [[heartbeatSound()]] - code - src/audio/synth.js
 - [[hornSound()]] - code - src/audio/synth.js
 - [[hurtSound()]] - code - src/audio/synth.js
@@ -103,15 +102,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 60 edges to [[_COMMUNITY_offline.js]]
+- 59 edges to [[_COMMUNITY_offline.js]]
+- 18 edges to [[_COMMUNITY_audio.test.js]]
 - 18 edges to [[_COMMUNITY_portalOpening.js]]
-- 16 edges to [[_COMMUNITY_mobVoices.js]]
-- 8 edges to [[_COMMUNITY_audio.test.js]]
+- 10 edges to [[_COMMUNITY_audioindex.js]]
 - 3 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
 - [[synth.js]] - degree 92, connects to 5 communities
+- [[noise()]] - degree 65, connects to 3 communities
+- [[envAD()]] - degree 60, connects to 3 communities
 - [[sounds.js]] - degree 67, connects to 2 communities
-- [[noise()]] - degree 65, connects to 2 communities
 - [[bindSoundEvents()]] - degree 61, connects to 2 communities
-- [[envAD()]] - degree 60, connects to 2 communities

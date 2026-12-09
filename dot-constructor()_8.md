@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "FollowPartnerGoal"
-location: "L885"
+community: "Arrow"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowPartnerGoal
+  - community/Arrow
 ---
 
 # .constructor()
 
 ## Connections
-- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal
+#graphify/code #graphify/EXTRACTED #community/Arrow

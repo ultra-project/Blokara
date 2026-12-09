@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L6"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Experience

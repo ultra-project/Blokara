@@ -18,7 +18,7 @@ tags:
 - [[dot-dust()]] - `calls` [EXTRACTED]
 - [[dot-emerge()]] - `calls` [EXTRACTED]
 - [[dot-emerging()]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()_2]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_3]] - `calls` [EXTRACTED]
 

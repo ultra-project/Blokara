@@ -12,8 +12,8 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-constructor()_73]] - `calls` [EXTRACTED]
-- [[dot-onClose()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_54]] - `calls` [EXTRACTED]
+- [[dot-onClose()_2]] - `calls` [EXTRACTED]
 - [[SignEditor]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

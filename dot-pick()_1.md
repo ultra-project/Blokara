@@ -12,7 +12,7 @@ tags:
 # .pick()
 
 ## Connections
-- [[dot-tick()_7]] - `calls` [EXTRACTED]
+- [[dot-tick()_11]] - `calls` [EXTRACTED]
 - [[GhastGoal]] - `method` [EXTRACTED]
 - [[airBox()]] - `calls` [EXTRACTED]
 

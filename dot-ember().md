@@ -15,7 +15,7 @@ tags:
 - [[dot-burnUp()]] - `calls` [EXTRACTED]
 - [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
 - [[dot-furnaceTick()]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()_2]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_3]] - `calls` [EXTRACTED]
 

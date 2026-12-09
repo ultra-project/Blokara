@@ -12,8 +12,8 @@ tags:
 # .removeMesh()
 
 ## Connections
-- [[dot-dispose()_6]] - `calls` [EXTRACTED]
-- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-dispose()]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Throwables

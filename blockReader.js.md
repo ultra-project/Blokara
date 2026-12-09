@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "blockReader.js"
+community: "entity.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/entitytestjs
 ---
 
 # blockReader.js
@@ -47,4 +47,4 @@ tags:
 - [[specials.js]] - `imports_from` [EXTRACTED]
 - [[supports()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

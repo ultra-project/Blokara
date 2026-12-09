@@ -12,7 +12,7 @@ tags:
 # .save()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
 - [[dot-set()_2]] - `calls` [EXTRACTED]
 - [[Keybinds]] - `method` [EXTRACTED]
 

@@ -12,7 +12,7 @@ tags:
 # .refresh()
 
 ## Connections
-- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [EXTRACTED]
 - [[WaterfallFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

@@ -44,9 +44,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_t]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
 
 ## Top bridge nodes
 - [[commerce.js]] - degree 34, connects to 4 communities

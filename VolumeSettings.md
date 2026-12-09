@@ -1,20 +1,20 @@
 ---
 source_file: "src/audio/settings.js"
 type: "code"
-community: "audio.test.js"
+community: "audio/index.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/audio/indexjs
 ---
 
 # VolumeSettings
 
 ## Connections
-- [[dot-constructor()_23]] - `calls` [EXTRACTED]
-- [[dot-constructor()_26]] - `method` [EXTRACTED]
-- [[dot-get()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_38]] - `calls` [EXTRACTED]
+- [[dot-constructor()_41]] - `method` [EXTRACTED]
+- [[dot-get()_1]] - `method` [EXTRACTED]
 - [[dot-load()]] - `method` [EXTRACTED]
 - [[dot-onChange()_1]] - `method` [EXTRACTED]
 - [[dot-save()_1]] - `method` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[renderWav()]] - `calls` [EXTRACTED]
 - [[settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

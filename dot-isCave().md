@@ -12,7 +12,7 @@ tags:
 # .isCave()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

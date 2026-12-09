@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-emitAmbient()_1]] - `calls` [EXTRACTED]
-- [[dot-ignite()]] - `calls` [EXTRACTED]
+- [[dot-ignite()_1]] - `calls` [EXTRACTED]
 - [[dot-rocketTrail()]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()_2]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_3]] - `calls` [EXTRACTED]
 

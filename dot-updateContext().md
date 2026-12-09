@@ -12,7 +12,7 @@ tags:
 # .updateContext()
 
 ## Connections
-- [[dot-update()_32]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[Surroundings]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/surroundingsjs

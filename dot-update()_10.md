@@ -1,21 +1,23 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L169"
+community: "blockIndex"
+location: "L262"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/dynamitetestjs
+  - graphify/EXTRACTED
+  - community/blockIndex
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_4]] - `calls` [INFERRED]
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-tick()_17]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [EXTRACTED]
+- [[dot-update()_20]] - `calls` [INFERRED]
+- [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

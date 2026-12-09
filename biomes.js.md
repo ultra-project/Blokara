@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/biomes.js"
 type: "code"
-community: "asie.js"
+community: "pyramides.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asiejs
+  - community/pyramidestestjs
 ---
 
 # biomes.js
@@ -25,4 +25,4 @@ tags:
 - [[treePlacement.js]] - `imports_from` [EXTRACTED]
 - [[village.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asiejs
+#graphify/code #graphify/EXTRACTED #community/pyramidestestjs

@@ -1,17 +1,17 @@
 ---
-source_file: ".github/workflows/pages.yml"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "pages.yml"
-location: "L27"
+community: "pyramides.test.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pagesyml
+  - community/pyramidestestjs
 ---
 
 # cache
 
 ## Connections
-- [[with]] - `contains` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pagesyml
+#graphify/code #graphify/EXTRACTED #community/pyramidestestjs

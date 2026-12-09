@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-constructor()_52]] - `calls` [EXTRACTED]
-- [[dot-open()_2]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/minimaptestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Hud.js"
 type: "code"
-community: "Hud.js"
+community: "Hud"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/Hud
 ---
 
 # .toast()
@@ -16,4 +16,4 @@ tags:
 - [[Hud]] - `method` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/Hud

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "Body"
-location: "L21"
+community: "spritePixels"
+location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/spritePixels

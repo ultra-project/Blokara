@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "attelage.js"
-location: "L28"
+community: "NetherGenerator"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

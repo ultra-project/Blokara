@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-close()_5]] - `method` [EXTRACTED]
-- [[dot-constructor()_74]] - `method` [EXTRACTED]
-- [[dot-isOpen()_6]] - `method` [EXTRACTED]
-- [[dot-onClose()_2]] - `method` [EXTRACTED]
-- [[dot-open()_5]] - `method` [EXTRACTED]
-- [[dot-render()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_55]] - `method` [EXTRACTED]
+- [[dot-isOpen()_5]] - `method` [EXTRACTED]
+- [[dot-onClose()_3]] - `method` [EXTRACTED]
+- [[dot-open()_4]] - `method` [EXTRACTED]
+- [[dot-render()_5]] - `method` [EXTRACTED]
 - [[dot-trade()]] - `method` [EXTRACTED]
 - [[TradeScreen.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

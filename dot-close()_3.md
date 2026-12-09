@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "minimap.test.js"
-location: "L116"
+community: "t"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/t
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_52]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
+- [[dot-constructor()_53]] - `calls` [EXTRACTED]
+- [[dot-onClose()_1]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/t

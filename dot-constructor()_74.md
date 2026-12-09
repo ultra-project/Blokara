@@ -1,21 +1,18 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "t"
-location: "L66"
+community: "NetherGenerator"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

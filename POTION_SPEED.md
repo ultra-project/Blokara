@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "InventoryScreen.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/InventoryScreenjs
 ---
 
 # POTION_SPEED
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[throwables.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

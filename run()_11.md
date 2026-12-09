@@ -1,18 +1,17 @@
 ---
-source_file: "tests/quality.test.js"
+source_file: "tests/portalOpening.test.js"
 type: "code"
-community: "Quality.js"
-location: "L35"
+community: "portalOpening.js"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/portalOpeningjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_40]] - `calls` [INFERRED]
-- [[quality.test.js]] - `contains` [EXTRACTED]
+- [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

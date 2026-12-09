@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/common.js"
 type: "code"
-community: "withState"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK_DEFS
 ---
 
 # structures/common.js
@@ -32,4 +32,4 @@ tags:
 - [[underground.js]] - `imports_from` [EXTRACTED]
 - [[village.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

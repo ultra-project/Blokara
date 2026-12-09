@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # Player.js
@@ -81,7 +81,7 @@ tags:
 - [[player.test.js]] - `dynamic_import` [EXTRACTED]
 - [[pointInBoxes()]] - `contains` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
-- [[rayBox()]] - `contains` [EXTRACTED]
+- [[rayBox()_1]] - `contains` [EXTRACTED]
 - [[raycastVoxels()]] - `contains` [EXTRACTED]
 - [[reduceDamage()]] - `imports` [EXTRACTED]
 - [[selectionBoxes()]] - `imports` [EXTRACTED]
@@ -101,4 +101,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

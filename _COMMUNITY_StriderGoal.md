@@ -10,10 +10,10 @@ members: 7
 ## Members
 - [[dot-canContinue()_11]] - code - src/entity/ai.js
 - [[dot-canStart()_11]] - code - src/entity/ai.js
-- [[dot-constructor()_17]] - code - src/entity/ai.js
+- [[dot-constructor()_24]] - code - src/entity/ai.js
 - [[dot-pick()_2]] - code - src/entity/ai.js
 - [[dot-stop()_11]] - code - src/entity/ai.js
-- [[dot-tick()_12]] - code - src/entity/ai.js
+- [[dot-tick()_14]] - code - src/entity/ai.js
 - [[StriderGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)

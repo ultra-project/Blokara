@@ -12,7 +12,7 @@ tags:
 # rumbleSound()
 
 ## Connections
-- [[dot-update()_27]] - `indirect_call` [INFERRED]
+- [[dot-update()_24]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]

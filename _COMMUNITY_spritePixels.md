@@ -8,7 +8,7 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[dot-constructor()_98]] - code - src/items/icons.js
+- [[dot-constructor()_104]] - code - src/items/icons.js
 - [[dot-disc()]] - code - src/items/icons.js
 - [[dot-has()]] - code - src/items/icons.js
 - [[dot-line()]] - code - src/items/icons.js
@@ -21,7 +21,7 @@ members: 19
 - [[drawFlower()]] - code - src/items/icons.js
 - [[drawRail()]] - code - src/items/icons.js
 - [[drawVegetation()]] - code - src/items/icons.js
-- [[hex()_1]] - code - src/items/icons.js
+- [[hex()]] - code - src/items/icons.js
 - [[leaf()_1]] - code - src/items/icons.js
 - [[sh()]] - code - src/items/icons.js
 - [[spritePixels()]] - code - src/items/icons.js
@@ -38,11 +38,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 17 edges to [[_COMMUNITY_itemsicons.js]]
 - 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_attelage.test.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_blocs.test.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
 - [[spritePixels()]] - degree 28, connects to 7 communities

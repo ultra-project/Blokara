@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/Hud.js"
 type: "code"
-community: "Hud.js"
+community: "Hud"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/Hud
 ---
 
 # .showPlace()
 
 ## Connections
-- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[dot-update()_33]] - `calls` [EXTRACTED]
 - [[Hud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/Hud

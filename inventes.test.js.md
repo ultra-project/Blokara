@@ -1,12 +1,12 @@
 ---
 source_file: "tests/inventes.test.js"
 type: "code"
-community: "BLOCK"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/blocksjs
 ---
 
 # inventes.test.js
@@ -40,4 +40,4 @@ tags:
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/blocksjs

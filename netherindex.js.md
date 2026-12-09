@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "mulberry32"
+community: "citadelle.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/citadellejs
 ---
 
 # nether/index.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BASTION_EXTENT]] - `imports` [EXTRACTED]
 - [[BASTION_REGION]] - `imports` [EXTRACTED]
-- [[BY_NAME_1]] - `contains` [EXTRACTED]
+- [[BY_NAME]] - `contains` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[CITADELLE_EXTENT]] - `imports` [EXTRACTED]
 - [[CITADELLE_REGION]] - `imports` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[ruines.js]] - `imports_from` [EXTRACTED]
 - [[structurescommon.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/citadellejs

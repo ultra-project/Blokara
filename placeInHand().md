@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "three"
+community: "AvatarPreview.js"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/AvatarPreviewjs
 ---
 
 # placeInHand()
 
 ## Connections
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
-- [[dot-update()_12]] - `calls` [EXTRACTED]
+- [[dot-update()_22]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

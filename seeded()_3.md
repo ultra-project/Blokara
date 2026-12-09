@@ -1,17 +1,18 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "elise-entities.test.js"
-location: "L49"
+community: "entity.test.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/entitytestjs
 ---
 
 # seeded()
 
 ## Connections
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

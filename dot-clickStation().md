@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-clickOutput()]] - `calls` [EXTRACTED]
-- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[dot-close()_6]] - `calls` [EXTRACTED]
 - [[dot-stationOptions()]] - `calls` [EXTRACTED]
 - [[dot-throwStack()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
-- [[same()]] - `calls` [EXTRACTED]
+- [[same()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

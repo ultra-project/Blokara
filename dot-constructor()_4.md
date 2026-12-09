@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "Vitals"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/Vitals
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/Vitals

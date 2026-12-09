@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Body"
-location: "L76"
+community: "Player"
+location: "L608"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/Player
 ---
 
 # .collides()
 
 ## Connections
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
+- [[dot-aabb()]] - `calls` [EXTRACTED]
+- [[dot-boxesIn()]] - `calls` [EXTRACTED]
+- [[dot-collidesAt()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/Player

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "constants.js"
+community: "crafting.js"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/craftingjs
 ---
 
 # generatedBlocks()
@@ -15,4 +15,4 @@ tags:
 - [[createGenerator()]] - `calls` [EXTRACTED]
 - [[obtention.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

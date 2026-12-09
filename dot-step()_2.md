@@ -1,21 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "events.js"
-location: "L163"
+community: "Vehicle"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/Vehicle
 ---
 
 # .step()
 
 ## Connections
-- [[dot-update()_6]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
-- [[biteDelay()]] - `calls` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
-- [[isWaterNum()]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/Vehicle

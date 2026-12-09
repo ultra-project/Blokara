@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[environment]] - `contains` [EXTRACTED]
-- [[jobs]] - `contains` [EXTRACTED]
+- [[jobs_1]] - `contains` [EXTRACTED]
 - [[needs]] - `contains` [EXTRACTED]
-- [[runs-on_1]] - `contains` [EXTRACTED]
-- [[steps_2]] - `contains` [EXTRACTED]
+- [[runs-on_2]] - `contains` [EXTRACTED]
+- [[steps_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pagesyml

@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/warmObjects.js"
 type: "code"
-community: "ChestAnimations"
-location: "L191"
+community: "elise-entities.test.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/elise-entitiestestjs
 ---
 
 # pixelTexture()
 
 ## Connections
-- [[chestAnimations.js]] - `contains` [EXTRACTED]
-- [[textures()]] - `calls` [EXTRACTED]
+- [[sceneWarmObjects()]] - `calls` [EXTRACTED]
+- [[warmObjects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

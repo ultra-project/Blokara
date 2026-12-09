@@ -1,38 +1,31 @@
 ---
 type: community
-members: 35
+members: 28
 ---
 
 # buildGoals
 
-**Members:** 35 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[dot-begin()]] - code - src/entity/ai-illageois.js
-- [[dot-canContinue()_14]] - code - src/entity/ai-illageois.js
-- [[dot-canContinue()_15]] - code - src/entity/ai.js
-- [[dot-canStart()_14]] - code - src/entity/ai-illageois.js
-- [[dot-canStart()_15]] - code - src/entity/ai.js
-- [[dot-constructor()_46]] - code - src/entity/ai-illageois.js
-- [[dot-constructor()_47]] - code - src/entity/ai-illageois.js
-- [[dot-constructor()_48]] - code - src/entity/ai-illageois.js
-- [[dot-constructor()_49]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_50]] - code - src/entity/ai.js
+- [[dot-canContinue()_17]] - code - src/entity/ai-illageois.js
+- [[dot-canContinue()_18]] - code - src/entity/ai.js
+- [[dot-canStart()_20]] - code - src/entity/ai-illageois.js
+- [[dot-canStart()_21]] - code - src/entity/ai.js
+- [[dot-constructor()_78]] - code - src/entity/ai-illageois.js
+- [[dot-constructor()_79]] - code - src/entity/ai-illageois.js
+- [[dot-constructor()_80]] - code - src/entity/ai-inventees.js
+- [[dot-constructor()_81]] - code - src/entity/ai.js
 - [[dot-pick()_3]] - code - src/entity/ai.js
-- [[dot-release()_1]] - code - src/entity/ai-illageois.js
-- [[dot-start()_15]] - code - src/entity/ai-illageois.js
-- [[dot-stop()_14]] - code - src/entity/ai-illageois.js
-- [[dot-tick()_19]] - code - src/entity/ai-illageois.js
-- [[dot-tick()_20]] - code - src/entity/ai-illageois.js
-- [[dot-tick()_21]] - code - src/entity/ai-illageois.js
-- [[dot-tick()_22]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_23]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_24]] - code - src/entity/ai.js
+- [[dot-start()_23]] - code - src/entity/ai-illageois.js
+- [[dot-stop()_22]] - code - src/entity/ai-illageois.js
+- [[dot-tick()_33]] - code - src/entity/ai-illageois.js
+- [[dot-tick()_34]] - code - src/entity/ai-illageois.js
+- [[dot-tick()_35]] - code - src/entity/ai-inventees.js
+- [[dot-tick()_36]] - code - src/entity/ai-inventees.js
+- [[dot-tick()_37]] - code - src/entity/ai.js
 - [[CAST_TICKS]] - code - src/entity/ai-illageois.js
-- [[ConjureGoal]] - code - src/entity/ai-illageois.js
 - [[FANG_COOLDOWN]] - code - src/entity/ai-illageois.js
-- [[Faune marine]] - document - README.md
-- [[Faune réelle]] - document - README.md
 - [[LASER_CHARGE]] - code - src/entity/ai-illageois.js
 - [[LaserGoal]] - code - src/entity/ai-illageois.js
 - [[LurkGoal]] - code - src/entity/ai-inventees.js
@@ -53,13 +46,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_ai.js]]
-- 9 edges to [[_COMMUNITY_Mob.js]]
-- 7 edges to [[_COMMUNITY_ChaseGoal]]
-- 5 edges to [[_COMMUNITY_Goal]]
-- 3 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 8 edges to [[_COMMUNITY_ChaseGoal]]
+- 7 edges to [[_COMMUNITY_Mob.js]]
+- 4 edges to [[_COMMUNITY_Goal]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_IdleLookGoal]]
 - 2 edges to [[_COMMUNITY_AvoidPlayerGoal]]
 - 2 edges to [[_COMMUNITY_FugitiveGoal]]
-- 2 edges to [[_COMMUNITY_events.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_LucineGoal]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
 - 1 edge to [[_COMMUNITY_GoHomeGoal]]
@@ -69,17 +63,16 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_GhastGoal]]
 - 1 edge to [[_COMMUNITY_LookAtPlayerGoal]]
 - 1 edge to [[_COMMUNITY_TemptGoal]]
-- 1 edge to [[_COMMUNITY_BreedGoal]]
-- 1 edge to [[_COMMUNITY_IdleLookGoal]]
 - 1 edge to [[_COMMUNITY_StriderGoal]]
+- 1 edge to [[_COMMUNITY_BarterGoal]]
+- 1 edge to [[_COMMUNITY_CounselGoal]]
 - 1 edge to [[_COMMUNITY_FollowParentGoal]]
-- 1 edge to [[_COMMUNITY_SeekShadeGoal]]
-- 1 edge to [[_COMMUNITY_rgb]]
 - 1 edge to [[_COMMUNITY_Blokara]]
+- 1 edge to [[_COMMUNITY_Mob]]
 
 ## Top bridge nodes
-- [[buildGoals()]] - degree 37, connects to 20 communities
+- [[buildGoals()]] - degree 37, connects to 21 communities
 - [[ai-illageois.js]] - degree 16, connects to 5 communities
 - [[SwimGoal]] - degree 14, connects to 3 communities
+- [[StingGoal]] - degree 6, connects to 3 communities
 - [[VexGoal]] - degree 10, connects to 2 communities
-- [[ConjureGoal]] - degree 8, connects to 2 communities

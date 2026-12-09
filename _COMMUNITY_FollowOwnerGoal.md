@@ -8,13 +8,13 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-canContinue()_4]] - code - src/entity/ai.js
-- [[dot-canStart()_4]] - code - src/entity/ai.js
-- [[dot-constructor()_7]] - code - src/entity/ai.js
+- [[dot-canContinue()_6]] - code - src/entity/ai.js
+- [[dot-canStart()_6]] - code - src/entity/ai.js
+- [[dot-constructor()_16]] - code - src/entity/ai.js
 - [[dot-far()]] - code - src/entity/ai.js
-- [[dot-start()_4]] - code - src/entity/ai.js
-- [[dot-stop()_4]] - code - src/entity/ai.js
-- [[dot-tick()_5]] - code - src/entity/ai.js
+- [[dot-start()_7]] - code - src/entity/ai.js
+- [[dot-stop()_6]] - code - src/entity/ai.js
+- [[dot-tick()_9]] - code - src/entity/ai.js
 - [[FollowOwnerGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
@@ -29,8 +29,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_Goal]]
 - 1 edge to [[_COMMUNITY_ai.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
 - [[FollowOwnerGoal]] - degree 11, connects to 4 communities
-- [[dot-tick()_5]] - degree 2, connects to 1 community
+- [[dot-tick()_9]] - degree 2, connects to 1 community

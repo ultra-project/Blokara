@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "main.js"
-location: "L6"
+community: "audio/index.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/audio/indexjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

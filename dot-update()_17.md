@@ -1,23 +1,21 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Hud.js"
-location: "L114"
+community: "Vehicle"
+location: "L169"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Hudjs
+  - graphify/INFERRED
+  - community/Vehicle
 ---
 
 # .update()
 
 ## Connections
-- [[dot-setBar()]] - `calls` [EXTRACTED]
-- [[dot-showPlace()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
-- [[Hud]] - `method` [EXTRACTED]
-- [[clockText()]] - `calls` [EXTRACTED]
-- [[headingOf()_1]] - `calls` [EXTRACTED]
-- [[skyState()]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [INFERRED]
+- [[dot-render()_7]] - `calls` [INFERRED]
+- [[dot-tick()_32]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/INFERRED #community/Vehicle

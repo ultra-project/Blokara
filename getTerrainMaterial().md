@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "ChestAnimations"
+community: "chestAnimations.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/chestAnimationsjs
 ---
 
 # getTerrainMaterial()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

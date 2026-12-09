@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "Player.js"
+community: ".damage"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/damage
 ---
 
 # enchantLevel()
@@ -23,4 +23,4 @@ tags:
 - [[ignoresWear()]] - `calls` [EXTRACTED]
 - [[miningMultiplier()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/damage

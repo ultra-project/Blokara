@@ -1,28 +1,19 @@
 ---
 type: community
-members: 25
+members: 17
 ---
 
 # commands.js
 
-**Members:** 25 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[dot-close()_8]] - code - src/ui/Chat.js
-- [[dot-constructor()_88]] - code - src/ui/Chat.js
-- [[dot-isOpen()_8]] - code - src/ui/Chat.js
-- [[dot-onClose()_4]] - code - src/ui/Chat.js
-- [[dot-open()_8]] - code - src/ui/Chat.js
-- [[dot-print()]] - code - src/ui/Chat.js
-- [[dot-submit()]] - code - src/ui/Chat.js
-- [[ALIASES]] - code - src/gameplay/commands.js
+- [[ALIASES_1]] - code - src/gameplay/commands.js
 - [[COMMANDS]] - code - src/gameplay/commands.js
-- [[Chat]] - code - src/ui/Chat.js
 - [[Chat.js]] - code - src/ui/Chat.js
 - [[CommandError]] - code - src/gameplay/commands.js
 - [[DIFFICULTIES_1]] - code - src/gameplay/commands.js
 - [[DIFF_ALIASES]] - code - src/gameplay/commands.js
-- [[LANGS]] - code - src/i18n.js
 - [[LOCATE]] - code - src/gameplay/commands.js
 - [[LOCATE_NAMES]] - code - src/gameplay/commands.js
 - [[MASC]] - code - src/gameplay/commands.js
@@ -33,6 +24,7 @@ members: 25
 - [[coord()]] - code - src/gameplay/commands.js
 - [[findItem()]] - code - src/gameplay/commands.js
 - [[normalize()]] - code - src/items/categories.js
+- [[runCommand()]] - code - src/gameplay/commands.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,16 +34,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_constants.js]]
-- 5 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_InventoryScreen]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_icon]]
+- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_Chat]]
+- 2 edges to [[_COMMUNITY_asie.test.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_pyramides.test.js]]
 - 2 edges to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[commands.js]] - degree 28, connects to 5 communities
+- [[commands.js]] - degree 28, connects to 8 communities
+- [[runCommand()]] - degree 8, connects to 5 communities
 - [[normalize()]] - degree 7, connects to 4 communities
 - [[findItem()]] - degree 5, connects to 2 communities
 - [[Chat.js]] - degree 4, connects to 2 communities
-- [[Chat]] - degree 9, connects to 1 community

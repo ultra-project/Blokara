@@ -1,17 +1,18 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "spritePixels"
-location: "L248"
+community: "EliseGenerator"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spritePixels
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_2]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spritePixels
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

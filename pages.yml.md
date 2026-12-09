@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[concurrency]] - `contains` [EXTRACTED]
-- [[jobs]] - `contains` [EXTRACTED]
-- [[name_1]] - `contains` [EXTRACTED]
-- [[on]] - `contains` [EXTRACTED]
+- [[jobs_1]] - `contains` [EXTRACTED]
+- [[name_2]] - `contains` [EXTRACTED]
+- [[on_1]] - `contains` [EXTRACTED]
 - [[permissions]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pagesyml

@@ -12,7 +12,7 @@ tags:
 # .collidesAt()
 
 ## Connections
-- [[dot-collides()]] - `calls` [EXTRACTED]
+- [[dot-collides()_1]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Player

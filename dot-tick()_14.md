@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "StriderGoal"
+location: "L852"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/StriderGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-pick()_2]] - `calls` [EXTRACTED]
+- [[StriderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/StriderGoal

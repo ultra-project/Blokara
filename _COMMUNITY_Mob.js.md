@@ -1,17 +1,14 @@
 ---
 type: community
-members: 34
+members: 28
 ---
 
 # Mob.js
 
-**Members:** 34 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[dot-active()_3]] - code - src/entity/ai.js
-- [[dot-constructor()_55]] - code - src/entity/ai.js
-- [[dot-constructor()_56]] - code - src/entity/Mob.js
-- [[dot-seat()]] - code - src/entity/Mob.js
+- [[dot-seat()_1]] - code - src/entity/Mob.js
 - [[BOX]] - code - src/entity/harness.js
 - [[COLD_TINT]] - code - src/entity/Mob.js
 - [[CURE_TINT]] - code - src/entity/Mob.js
@@ -19,7 +16,6 @@ members: 34
 - [[FLAME_GEO]] - code - src/entity/Mob.js
 - [[FLAME_MAT_A]] - code - src/entity/Mob.js
 - [[FLAME_MAT_B]] - code - src/entity/Mob.js
-- [[GoalSelector]] - code - src/entity/ai.js
 - [[HURT_TINT]] - code - src/entity/Mob.js
 - [[IRON]] - code - src/entity/harness.js
 - [[LEATHER]] - code - src/entity/harness.js
@@ -28,20 +24,18 @@ members: 34
 - [[RIDEABLE]] - code - src/entity/harness.js
 - [[ROT_TINT]] - code - src/entity/Mob.js
 - [[SEAT]] - code - src/entity/Mob.js
-- [[box()]] - code - src/entity/harness.js
+- [[box()_3]] - code - src/entity/harness.js
 - [[buildLabel()]] - code - src/entity/harness.js
 - [[buildSaddle()]] - code - src/entity/harness.js
+- [[disposeGear()]] - code - src/entity/harness.js
 - [[harness.js]] - code - src/entity/harness.js
 - [[ironTexture()]] - code - src/entity/harness.js
 - [[leatherTexture()]] - code - src/entity/harness.js
 - [[nameTexture()]] - code - src/entity/harness.js
-- [[pickVariant()]] - code - src/entity/species.js
 - [[popScale()]] - code - src/entity/harness.js
 - [[saddleDropOffset()]] - code - src/entity/harness.js
 - [[saddleTop()]] - code - src/entity/harness.js
-- [[sizesOf()]] - code - src/entity/species.js
 - [[syncGear()]] - code - src/entity/harness.js
-- [[validVariant()]] - code - src/entity/species.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,21 +45,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Mob]]
-- 10 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 9 edges to [[_COMMUNITY_buildGoals]]
-- 8 edges to [[_COMMUNITY_blockReader.js]]
-- 6 edges to [[_COMMUNITY_ai.js]]
-- 4 edges to [[_COMMUNITY_Goal]]
-- 4 edges to [[_COMMUNITY_ChaseGoal]]
-- 4 edges to [[_COMMUNITY_attelage.test.js]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 11 edges to [[_COMMUNITY_entity.test.js]]
+- 8 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 7 edges to [[_COMMUNITY_buildGoals]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_Mob]]
+- 5 edges to [[_COMMUNITY_ai.js]]
+- 5 edges to [[_COMMUNITY_ChaseGoal]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
+- 3 edges to [[_COMMUNITY_Goal]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_IdleLookGoal]]
 - 2 edges to [[_COMMUNITY_AvoidPlayerGoal]]
-- 2 edges to [[_COMMUNITY_Body]]
 - 2 edges to [[_COMMUNITY_FugitiveGoal]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 1 edge to [[_COMMUNITY_LucineGoal]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
 - 1 edge to [[_COMMUNITY_GoHomeGoal]]
@@ -75,22 +69,17 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_GhastGoal]]
 - 1 edge to [[_COMMUNITY_LookAtPlayerGoal]]
 - 1 edge to [[_COMMUNITY_TemptGoal]]
-- 1 edge to [[_COMMUNITY_BreedGoal]]
-- 1 edge to [[_COMMUNITY_IdleLookGoal]]
 - 1 edge to [[_COMMUNITY_StriderGoal]]
+- 1 edge to [[_COMMUNITY_BarterGoal]]
+- 1 edge to [[_COMMUNITY_CounselGoal]]
 - 1 edge to [[_COMMUNITY_FollowParentGoal]]
-- 1 edge to [[_COMMUNITY_SeekShadeGoal]]
-- 1 edge to [[_COMMUNITY_faune.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_constants.js]]
-- 1 edge to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_Vehicle]]
 - 1 edge to [[_COMMUNITY_models.js]]
-- 1 edge to [[_COMMUNITY_dynamite.test.js]]
 - 1 edge to [[_COMMUNITY_attelage.js]]
 
 ## Top bridge nodes
-- [[Mob.js]] - degree 86, connects to 33 communities
-- [[harness.js]] - degree 23, connects to 6 communities
-- [[dot-constructor()_56]] - degree 8, connects to 3 communities
-- [[pickVariant()]] - degree 5, connects to 3 communities
-- [[GoalSelector]] - degree 7, connects to 2 communities
+- [[Mob.js]] - degree 86, connects to 29 communities
+- [[harness.js]] - degree 23, connects to 4 communities
+- [[syncGear()]] - degree 7, connects to 1 community
+- [[disposeGear()]] - degree 3, connects to 1 community
+- [[popScale()]] - degree 3, connects to 1 community

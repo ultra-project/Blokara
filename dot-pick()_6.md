@@ -12,7 +12,7 @@ tags:
 # .pick()
 
 ## Connections
-- [[dot-start()_30]] - `calls` [EXTRACTED]
+- [[dot-start()_31]] - `calls` [EXTRACTED]
 - [[dot-tick()_46]] - `calls` [EXTRACTED]
 - [[FugitiveGoal]] - `method` [EXTRACTED]
 - [[fleeFrom()]] - `calls` [EXTRACTED]

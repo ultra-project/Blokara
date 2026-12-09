@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/SkyClock.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "Hud.js"
-location: "L6"
+community: "spritePixels"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/spritePixels
 ---
 
 # hex()
 
 ## Connections
-- [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[mix()]] - `calls` [EXTRACTED]
+- [[cropSprite()]] - `calls` [EXTRACTED]
+- [[drawVegetation()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

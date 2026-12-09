@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "BlockEntities"
+community: "withState"
 location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/BlockEntities
+  - community/withState
 ---
 
 # .key()
@@ -23,4 +23,4 @@ tags:
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 - [[voltite-machines.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/BlockEntities
+#graphify/code #graphify/INFERRED #community/withState
