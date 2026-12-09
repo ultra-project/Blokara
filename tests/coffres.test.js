@@ -164,3 +164,24 @@ test('icône : moraillon, coins en fer, rivets de cuivre, gravures lumineuses', 
   const rune = chestPixel(4, 0, 2, 2, 4, [0.12, 0.23, 0.24]);
   assert.deepEqual(rune, [0.32, 0.98, 0.86]);
 });
+
+test('tonneau : fonds dans l\'axe du tonneau (bonde devant), douelles le long de l\'axe', () => {
+  const variantOf = (solid, nx, ny, nz) => {
+    for (let v = 0; v < solid.pos.length / 3; v += 4) {
+      if (solid.nor[v * 3] === nx && solid.nor[v * 3 + 1] === ny && solid.nor[v * 3 + 2] === nz) return Math.floor(solid.info[v * 3] / 64 + 1e-4);
+    }
+    return null;
+  };
+  const up = meshOne(withState(BLOCK.TONNEAU, { facing: 'up' }), false);
+  assert.equal(variantOf(up, 0, 1, 0), 8);  // fond avant, avec la bonde
+  assert.equal(variantOf(up, 0, -1, 0), 6); // fond arrière
+  assert.equal(variantOf(up, 1, 0, 0), 6);  // douelles verticales
+  const east = meshOne(withState(BLOCK.TONNEAU, { facing: 'e' }), false);
+  assert.equal(variantOf(east, 1, 0, 0), 8);
+  assert.equal(variantOf(east, 0, 0, 1), 7); // douelles couchées dans le sens de l'axe
+  assert.equal(variantOf(east, 0, 1, 0), 7);
+  const north = meshOne(withState(BLOCK.TONNEAU, { facing: 'n' }), false);
+  assert.equal(variantOf(north, 0, 0, -1), 8);
+  assert.equal(variantOf(north, 1, 0, 0), 7);
+  assert.equal(variantOf(north, 0, 1, 0), 6);
+});

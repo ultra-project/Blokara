@@ -67,6 +67,7 @@ const SOLIDISH = new Uint8Array(BLOCK_COUNT);   // retient le liquide (ne tire p
 const FALLING = new Uint8Array(BLOCK_COUNT);    // liquide qui tombe (colonne pleine)
 const WOOD = new Uint8Array(BLOCK_COUNT);       // essence de bois (motifs planches et portes), 0 = chêne
 const FRONT = new Uint8Array(BLOCK_COUNT).fill(255); // face avant (bouche des fourneaux), 255 = aucune
+const BARREL_AXIS = new Uint8Array(BLOCK_COUNT).fill(255); // tonneau : axe 0 = y, 1 = x, 2 = z ; 255 = pas un tonneau
 /** Essences de bois, dans l'ordre des variantes du shader (TerrainMaterial.js). */
 export const ESSENCES = ['chene', 'epicea', 'bouleau', 'acajou', 'acacia', 'chene_noir', 'cerisier'];
 const essenceOf = (key) => {
@@ -99,6 +100,11 @@ for (let i = 0; i < BLOCK_COUNT; i++) {
   }
   if (SPRITE_MODELS.has(d.model)) SPRITE_TILE[i] = spriteCount++;
   // Fourneaux : variante = 4 × sorte (fourneau, haut fourneau, fumoir) + 2 × allumé (+1 sur la face avant).
+  // Tonneau : fonds sur les faces dans l'axe de `facing` (couvercle devant), douelles le long de l'axe.
+  if (d.key === 'tonneau') {
+    BARREL_AXIS[i] = d.state.facing === 'up' || d.state.facing === 'down' ? 0 : d.state.facing === 'e' || d.state.facing === 'w' ? 1 : 2;
+    FRONT[i] = { up: 0, down: 1, e: 2, w: 3, s: 4, n: 5 }[d.state.facing] ?? 0;
+  }
   if (d.pattern === 'furnace') {
     WOOD[i] = 4 * Math.max(0, ['fourneau', 'haut_fourneau', 'fumoir'].indexOf(d.key)) + (d.state.lit ? 2 : 0);
     FRONT[i] = { n: 5, e: 2, s: 4, w: 3 }[d.state.facing] ?? 5;
@@ -632,7 +638,16 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
             type = end ? FACE_TOP : FACE_SIDE;
             if (!end && (axis === 1 || dx !== 0)) pat += VARIANT; // fil du bois tourné
           }
-          pat += VARIANT * (WOOD[id] + (FRONT[id] === f ? 1 : 0));
+          if (BARREL_AXIS[id] !== 255) {
+            // Tonneau (motif foin, style 3 = douelles, 4 = fond avec bonde) : variante = 2 × style + douelles
+            // tournées (le fil du bois suit l'axe du tonneau dans le plan de la face).
+            const ba = BARREL_AXIS[id];
+            const end = ba === 0 ? dy !== 0 : ba === 1 ? dx !== 0 : dz !== 0;
+            which = end ? 'top' : 'side';
+            type = end ? FACE_TOP : FACE_SIDE;
+            const rot = !end && (ba === 1 || (ba === 2 && dx !== 0));
+            pat = def.patternId + VARIANT * (end ? (FRONT[id] === f ? 8 : 6) : 6 + (rot ? 1 : 0));
+          } else pat += VARIANT * (WOOD[id] + (FRONT[id] === f ? 1 : 0));
           const base = def[which];
           const start = solid.pos.length / 3;
           const bx = x + dx, by = y + dy, bz = z + dz;

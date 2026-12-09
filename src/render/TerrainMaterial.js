@@ -1113,7 +1113,57 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             float along = ax == 1.0 ? p.y : p.x;
             float across = ax == 1.0 ? p.x : p.y;
             bool frame = p.x == 0.0 || p.y == 0.0 || p.x == 15.0 || p.y == 15.0;
-            if (hayStyle == 2.0) {
+            if (hayStyle >= 3.0) {
+              // Tonneau (mesher.js : style 3 douelles et fond, 4 fond avant avec la bonde ; ax = douelles
+              // tournées). Côtés : douelles de 4 pixels bombées (plus sombres vers les bords de la face),
+              // joints sombres, veinage ; cercles de fer rivetés, larges près des fonds, fins au quart.
+              // Fonds : planches du fond dans un cercle, rainure, couronne des bouts de douelles.
+              float sv = ax == 1.0 ? p.y : p.x;
+              float hv = ax == 1.0 ? p.x : p.y;
+              if (bFace == 2.0) {
+                float stave = floor(sv / 4.0), ls = mod(sv, 4.0);
+                float curve = 0.8 + 0.28 * sin(3.14159 * (sv + 0.5) / 16.0);
+                float tone = 0.86 + 0.22 * hash21(vec2(stave, cell.x * 3.0 + cell.y));
+                float streak = mix(0.92, 1.08, hash21(vec2(sv, floor((hv + stave * 3.0) / 5.0)) + cell));
+                detail = curve * tone * streak * mix(0.96, 1.04, grain);
+                if (ls == 0.0) detail *= 0.55;
+                else if (ls == 1.0) detail *= 1.08;
+                if (hash21(vec2(sv, hv) + cell * 2.3) > 0.985) detail *= 0.65; // nœud
+                if (hv == 0.0 || hv == 15.0) detail *= 0.72;
+                bool hoop = hv == 1.0 || hv == 2.0 || hv == 13.0 || hv == 14.0 || hv == 5.0 || hv == 10.0;
+                if (hoop) {
+                  col = vec3(0.25, 0.25, 0.27);
+                  detail = curve * (hv == 1.0 || hv == 13.0 || hv == 5.0 ? 1.28 : hv == 10.0 ? 0.95 : 0.82) * mix(0.9, 1.1, grain);
+                  if ((hv == 2.0 || hv == 14.0) && ls == 2.0) { col = vec3(0.62, 0.62, 0.66); detail = curve; }
+                  if (hash21(vec2(sv, hv) + cell * 1.7) > 0.86) col = mix(col, vec3(0.45, 0.24, 0.12), 0.6); // rouille
+                }
+              } else {
+                vec2 q = p + 0.5 - 8.0;
+                float d = length(q);
+                if (d > 6.2) {
+                  float seg = floor((atan(q.y, q.x) + 3.14159) / 6.28318 * 18.0);
+                  float edgeA = fract((atan(q.y, q.x) + 3.14159) / 6.28318 * 18.0);
+                  detail = (0.74 + 0.22 * hash21(vec2(seg, cell.x + cell.y))) * mix(0.9, 1.1, grain);
+                  if (edgeA < 0.12) detail *= 0.55;
+                  if (d > 8.2) detail *= 0.8;
+                } else if (d > 5.3) {
+                  detail = 0.46 * mix(0.9, 1.1, grain);
+                } else {
+                  float bx = p.x - 1.0;
+                  float board = floor(bx / 4.0);
+                  detail = (0.92 + 0.18 * hash21(vec2(board, cell.y + cell.x * 5.0))) * mix(0.9, 1.08, hash21(vec2(board, floor(p.y / 3.0)) + cell));
+                  if (mod(bx, 4.0) == 0.0) detail *= 0.6;
+                  detail *= 1.0 - 0.18 * smoothstep(3.5, 5.3, d); // le fond s'enfonce sous la couronne
+                  if (hayStyle == 4.0) {
+                    // Bonde : bouchon de bois cerclé, et deux clous.
+                    float b = length(p + 0.5 - vec2(8.0, 11.5));
+                    if (b < 1.6) { col = vec3(0.42, 0.28, 0.15); detail = mix(0.9, 1.1, grain); }
+                    else if (b < 2.3) detail = 0.5;
+                    if ((p.x == 4.0 || p.x == 11.0) && p.y == 5.0) { col = vec3(0.55, 0.55, 0.58); detail = 1.0; }
+                  }
+                }
+              }
+            } else if (hayStyle == 2.0) {
               // Composteur : caisse de lattes verticales disjointes, deux traverses ; compost sombre dessus.
               if (bFace == 2.0) {
                 detail = (0.88 + 0.22 * hash21(vec2(floor(p.x / 4.0), cell.x + cell.y))) * mix(0.94, 1.06, grain);
