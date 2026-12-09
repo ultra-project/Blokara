@@ -1364,7 +1364,7 @@ function drawBlockIcon(ctx, def) {
 /** Masque 16×16 dessiné pour un objet (hors blocs), ou null s'il n'a pas de forme propre. */
 export function iconMask(key) {
   const item = getItem(key);
-  return MASKS[SHAPE_BY_KEY[key] ?? item?.icon?.shape] ?? null;
+  return MASKS[key] ?? MASKS[SHAPE_BY_KEY[key] ?? item?.icon?.shape] ?? null;
 }
 
 /** Lettres comprises par drawMask. */

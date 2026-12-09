@@ -36,6 +36,7 @@ import { initAudioAndParticles } from './audio/index.js';
 import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.js';
 import { BlockDecor } from './render/blockDecor.js';
 import { SignEditor } from './ui/SignEditor.js';
+import { showTalismanFlash } from './ui/TalismanFlash.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { t, blockName } from './i18n.js';
 import { guardShaders, warmUp } from './render/shaderGuard.js';
@@ -292,6 +293,9 @@ bindBlockAnimations(events, blockAnims);
 const blockDecor = new BlockDecor({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities });
 const signEditor = new SignEditor();
 signEditor.onClose = () => { if (!player.dead) player.lock(); };
+// Talisman de survie (gameplay/objets.js) : éclair à l'écran ; cartes : on déplie la carte du monde.
+events.on('talisman:use', () => showTalismanFlash());
+events.on('map:open', () => { if (!worldMap.isOpen) worldMap.open(); });
 events.on('sign:edit', ({ x, y, z }) => {
   const w = player.world ?? world;
   const be = player.blockEntities?.ensure(x, y, z, w.getBlock(x, y, z), { placed: true });
