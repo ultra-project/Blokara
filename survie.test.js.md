@@ -1,12 +1,12 @@
 ---
 source_file: "tests/survie.test.js"
 type: "code"
-community: "withState"
+community: "survie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/survietestjs
 ---
 
 # survie.test.js
@@ -62,7 +62,7 @@ tags:
 - [[ignoresWear()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_14]] - `contains` [EXTRACTED]
+- [[makeWorld()_4]] - `contains` [EXTRACTED]
 - [[maxDurability()]] - `imports` [EXTRACTED]
 - [[miningMultiplier()]] - `imports` [EXTRACTED]
 - [[mobXp()]] - `imports` [EXTRACTED]
@@ -94,4 +94,4 @@ tags:
 - [[xp.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/survietestjs

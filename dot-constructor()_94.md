@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "blockIndex"
-location: "L11"
+community: "Experience"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Experience
 ---
 
 # .constructor()
 
 ## Connections
-- [[Chunk]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Experience

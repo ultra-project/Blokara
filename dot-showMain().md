@@ -12,7 +12,7 @@ tags:
 # .showMain()
 
 ## Connections
-- [[dot-constructor()_46]] - `calls` [EXTRACTED]
+- [[dot-constructor()_47]] - `calls` [EXTRACTED]
 - [[dot-show()_2]] - `calls` [EXTRACTED]
 - [[dot-showWorlds()]] - `calls` [EXTRACTED]
 - [[TitleScreen]] - `method` [EXTRACTED]

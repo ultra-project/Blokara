@@ -1,17 +1,17 @@
 ---
-source_file: "tests/vegetation.test.js"
+source_file: "tests/bois.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L27"
+community: "asie.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/asietestjs
 ---
 
 # tinyWorld()
 
 ## Connections
-- [[vegetation.test.js]] - `contains` [EXTRACTED]
+- [[bois.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/asietestjs

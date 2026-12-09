@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L146"
+community: "ai.js"
+location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[SlimeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/aijs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Hud.js"
-location: "L12"
+community: "entity.test.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/entitytestjs
 ---
 
 # ICONS
 
 ## Connections
-- [[Hud.js]] - `contains` [EXTRACTED]
+- [[ItemEntity.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

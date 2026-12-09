@@ -1,18 +1,22 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "BlockReader"
-location: "L47"
+community: "initAudioAndParticles"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/initAudioAndParticles
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[dot-applyVolume()]] - `calls` [EXTRACTED]
+- [[dot-onChange()]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

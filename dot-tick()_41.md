@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "potions.js"
-location: "L105"
+community: "FugitiveGoal"
+location: "L1000"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potionsjs
+  - community/FugitiveGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
-- [[tickBrewingStand()]] - `calls` [EXTRACTED]
-- [[tickFurnace()]] - `calls` [EXTRACTED]
+- [[BossGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potionsjs
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

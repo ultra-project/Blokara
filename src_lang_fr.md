@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "ref_node_assert"
+community: "asie.test.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/asietestjs
 ---
 
 # src_lang_fr
@@ -29,6 +29,7 @@ tags:
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
+- [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.test.js]] - `imports_from` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
@@ -37,4 +38,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ref_node_assert
+#graphify/concept #graphify/EXTRACTED #community/asietestjs

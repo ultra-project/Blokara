@@ -12,7 +12,7 @@ tags:
 # bar()
 
 ## Connections
-- [[dot-constructor()_47]] - `calls` [EXTRACTED]
+- [[dot-constructor()_49]] - `calls` [EXTRACTED]
 - [[Hud.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Hudjs

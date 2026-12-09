@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
-location: "L13"
+community: "FollowPartnerGoal"
+location: "L878"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/FollowPartnerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[FollowPartnerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal

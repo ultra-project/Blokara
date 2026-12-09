@@ -1,25 +1,18 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: ".constructor"
-location: "L50"
+community: "buildHeldItem"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/buildHeldItem
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-bindEvents()]] - `calls` [EXTRACTED]
-- [[dot-onChange()_2]] - `calls` [INFERRED]
-- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
-- [[Experience]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[createCrack()]] - `calls` [EXTRACTED]
-- [[createHighlight()]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

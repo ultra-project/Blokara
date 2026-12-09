@@ -12,7 +12,7 @@ tags:
 # .renderFooter()
 
 ## Connections
-- [[dot-constructor()_76]] - `calls` [EXTRACTED]
+- [[dot-constructor()_72]] - `calls` [EXTRACTED]
 - [[dot-render()_5]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[describeEnchants()]] - `calls` [EXTRACTED]

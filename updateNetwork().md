@@ -12,9 +12,9 @@ tags:
 # updateNetwork()
 
 ## Connections
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
 - [[isWire()]] - `calls` [EXTRACTED]
-- [[posKey()_1]] - `calls` [EXTRACTED]
+- [[posKey()_2]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[wakeAround()]] - `calls` [EXTRACTED]
 - [[wireInput()]] - `calls` [EXTRACTED]

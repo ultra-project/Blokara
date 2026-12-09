@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "potions.js"
+community: "voltite-machines.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potionsjs
+  - community/voltite-machinesjs
 ---
 
 # INGREDIENTS
@@ -16,4 +16,4 @@ tags:
 - [[potions.js]] - `contains` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potionsjs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

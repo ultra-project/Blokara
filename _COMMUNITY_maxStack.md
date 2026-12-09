@@ -1,22 +1,26 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # maxStack
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[dot-addToArray()]] - code - src/ui/InventoryScreen.js
+- [[dot-buildCreative()]] - code - src/ui/InventoryScreen.js
 - [[dot-clickBook()]] - code - src/ui/InventoryScreen.js
 - [[dot-clickCreative()]] - code - src/ui/InventoryScreen.js
 - [[dot-clickOutput()]] - code - src/ui/InventoryScreen.js
 - [[dot-clickSlot()]] - code - src/ui/InventoryScreen.js
 - [[dot-clickStation()]] - code - src/ui/InventoryScreen.js
-- [[dot-close()_3]] - code - src/ui/InventoryScreen.js
-- [[dot-onClose()_2]] - code - src/ui/InventoryScreen.js
+- [[dot-close()_4]] - code - src/ui/InventoryScreen.js
+- [[dot-invRef()]] - code - src/ui/InventoryScreen.js
+- [[dot-onClose()_1]] - code - src/ui/InventoryScreen.js
+- [[dot-onCreativeKey()]] - code - src/ui/InventoryScreen.js
 - [[dot-onMouseDown()]] - code - src/ui/InventoryScreen.js
+- [[dot-quickMove()]] - code - src/ui/InventoryScreen.js
 - [[dot-remember()]] - code - src/ui/InventoryScreen.js
 - [[dot-throwStack()]] - code - src/ui/InventoryScreen.js
 - [[loadList()]] - code - src/ui/InventoryScreen.js
@@ -32,22 +36,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_InventoryScreen]]
-- 8 edges to [[_COMMUNITY_crafting.js]]
-- 4 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 27 edges to [[_COMMUNITY_InventoryScreen]]
+- 9 edges to [[_COMMUNITY_crafting.js]]
+- 9 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_entity.test.js]]
 - 3 edges to [[_COMMUNITY_voltite-machines.js]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_dot-buildCreative]]
+- 2 edges to [[_COMMUNITY_asie.test.js]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_dot-updateActions]]
-- 1 edge to [[_COMMUNITY_ref_node_assert]]
-- 1 edge to [[_COMMUNITY_stations.js]]
-- 1 edge to [[_COMMUNITY_ItemEntity.js]]
+- 1 edge to [[_COMMUNITY_Menus.js]]
+- 1 edge to [[_COMMUNITY_isLiquid]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_commands.js]]
+- 1 edge to [[_COMMUNITY_enchanting.js]]
 
 ## Top bridge nodes
-- [[maxStack()]] - degree 22, connects to 10 communities
-- [[dot-onMouseDown()]] - degree 15, connects to 3 communities
-- [[dot-clickOutput()]] - degree 7, connects to 3 communities
-- [[same()_1]] - degree 6, connects to 2 communities
-- [[dot-addToArray()]] - degree 4, connects to 2 communities
+- [[maxStack()]] - degree 22, connects to 8 communities
+- [[dot-buildCreative()]] - degree 15, connects to 4 communities
+- [[dot-onMouseDown()]] - degree 15, connects to 2 communities
+- [[dot-quickMove()]] - degree 8, connects to 2 communities
+- [[dot-clickOutput()]] - degree 7, connects to 2 communities

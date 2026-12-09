@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L7"
+community: "blocks.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # byKind
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[itemUse.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,34 +1,25 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "InventoryScreen"
-location: "L183"
+community: "Options.js"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Optionsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-arrayRef()]] - `calls` [EXTRACTED]
-- [[dot-avatarHtml()]] - `calls` [EXTRACTED]
-- [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-fit()]] - `calls` [EXTRACTED]
-- [[dot-invRef()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-open()_1]] - `calls` [EXTRACTED]
-- [[dot-paintOver()]] - `calls` [EXTRACTED]
-- [[dot-placeBook()]] - `calls` [EXTRACTED]
-- [[dot-render()_5]] - `calls` [EXTRACTED]
-- [[dot-renderBook()]] - `calls` [EXTRACTED]
-- [[dot-stationOptions()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[findRecipe()]] - `calls` [EXTRACTED]
-- [[fuelValue()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_75]] - `calls` [EXTRACTED]
+- [[dot-keysHtml()]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-open()_4]] - `calls` [EXTRACTED]
+- [[dot-slider()]] - `calls` [EXTRACTED]
+- [[dot-toggle()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[escapeHtml()_2]] - `calls` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

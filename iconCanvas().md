@@ -1,18 +1,18 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "items/icons.js"
+community: "blockDecor.js"
 location: "L1376"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/blockDecorjs
 ---
 
 # iconCanvas()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[blockDecor.js]] - `imports` [EXTRACTED]
 - [[drawBlockIcon()]] - `calls` [EXTRACTED]
 - [[drawMask()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[iconURL()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

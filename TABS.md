@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Menus.js"
+community: "Options.js"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/Optionsjs
 ---
 
 # TABS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Options.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

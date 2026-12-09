@@ -1,21 +1,25 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "BlockReader"
-location: "L18"
+community: "portalOpening.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/portalOpeningjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [EXTRACTED]
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
-- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
-- [[cubeDir()]] - `calls` [EXTRACTED]
-- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[dot-addRing()]] - `calls` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-burnFrame()]] - `calls` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-geyser()]] - `calls` [EXTRACTED]
+- [[dot-impactElise()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

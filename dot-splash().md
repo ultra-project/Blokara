@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-bubble()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-lightAt()]] - `calls` [EXTRACTED]
+- [[dot-spawn()_2]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_2]] - `calls` [EXTRACTED]
 

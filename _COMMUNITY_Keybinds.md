@@ -1,32 +1,31 @@
 ---
 type: community
-members: 33
+members: 32
 ---
 
 # Keybinds
 
-**Members:** 33 nodes
+**Members:** 32 nodes
 
 ## Members
 - [[dot-codesFor()]] - code - src/input/keybinds.js
-- [[dot-constructor()_48]] - code - src/input/keybinds.js
+- [[dot-constructor()_50]] - code - src/input/keybinds.js
 - [[dot-emit()]] - code - src/input/keybinds.js
-- [[dot-get()_2]] - code - src/input/keybinds.js
+- [[dot-get()_3]] - code - src/input/keybinds.js
 - [[dot-isDefault()]] - code - src/input/keybinds.js
 - [[dot-isDown()]] - code - src/input/keybinds.js
 - [[dot-label()]] - code - src/input/keybinds.js
 - [[dot-labelFor()]] - code - src/input/keybinds.js
 - [[dot-matches()]] - code - src/input/keybinds.js
-- [[dot-onChange()]] - code - src/input/keybinds.js
+- [[dot-onChange()_1]] - code - src/input/keybinds.js
 - [[dot-rebuild()]] - code - src/input/keybinds.js
 - [[dot-reset()_2]] - code - src/input/keybinds.js
-- [[dot-save()_1]] - code - src/input/keybinds.js
-- [[dot-set()_1]] - code - src/input/keybinds.js
+- [[dot-save()_2]] - code - src/input/keybinds.js
+- [[dot-set()_2]] - code - src/input/keybinds.js
 - [[ACTIONS_1]] - code - src/input/keybinds.js
 - [[BY_ID]] - code - src/input/keybinds.js
 - [[Keybinds]] - code - src/input/keybinds.js
 - [[NAMES]] - code - src/input/keybinds.js
-- [[RESERVED]] - code - src/input/keybinds.js
 - [[STEPS]] - code - src/ui/Tutorial.js
 - [[Tutorial.js]] - code - src/ui/Tutorial.js
 - [[createRoot()]] - code - src/ui/Tutorial.js
@@ -50,17 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Menus.js]]
+- 6 edges to [[_COMMUNITY_Options.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_Menus.js]]
 - 3 edges to [[_COMMUNITY_Tutorial]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_ref_node_assert]]
-- 1 edge to [[_COMMUNITY_Options]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
-- [[Keybinds]] - degree 21, connects to 3 communities
-- [[keybinds.js]] - degree 15, connects to 3 communities
+- [[Keybinds]] - degree 21, connects to 4 communities
+- [[keybinds.js]] - degree 15, connects to 4 communities
+- [[keybinds_1]] - degree 6, connects to 4 communities
 - [[Tutorial.js]] - degree 13, connects to 3 communities
-- [[keybinds_1]] - degree 6, connects to 3 communities
 - [[keybinds.test.js]] - degree 11, connects to 2 communities

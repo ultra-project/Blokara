@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "nature.test.js"
+community: "TerrainGenerator.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/TerrainGeneratorjs
 ---
 
 # TerrainGenerator.js
@@ -62,4 +62,4 @@ tags:
 - [[triangular()]] - `contains` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

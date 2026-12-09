@@ -12,7 +12,7 @@ tags:
 # tickFurnace()
 
 ## Connections
-- [[dot-tick()_41]] - `calls` [EXTRACTED]
+- [[dot-tick()_16]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `calls` [EXTRACTED]

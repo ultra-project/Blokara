@@ -1,22 +1,27 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "heldItem.js"
-location: "L47"
+community: "PlayerView"
+location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/PlayerView
 ---
 
 # .update()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[animateModel()]] - `calls` [EXTRACTED]
-- [[applyArmor()]] - `calls` [EXTRACTED]
-- [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[placeInHand()]] - `calls` [EXTRACTED]
+- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
+- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[dot-updateModel()]] - `calls` [EXTRACTED]
+- [[dot-updatePose()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[ease()]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
+- [[impactTime()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

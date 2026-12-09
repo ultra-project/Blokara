@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "withState"
+community: "simulation-hooks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/simulation-hooksjs
 ---
 
 # simulation.js
@@ -30,7 +30,7 @@ tags:
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[N6]] - `contains` [EXTRACTED]
-- [[OPPOSITE_1]] - `contains` [EXTRACTED]
+- [[OPPOSITE]] - `contains` [EXTRACTED]
 - [[RANDOM_TICKS_PER_SECTION]] - `contains` [EXTRACTED]
 - [[SOURCE]] - `contains` [EXTRACTED]
 - [[Simulation]] - `contains` [EXTRACTED]
@@ -53,11 +53,11 @@ tags:
 - [[isWater()]] - `contains` [EXTRACTED]
 - [[liquidBlock()]] - `contains` [EXTRACTED]
 - [[neighborChanged()]] - `imports` [EXTRACTED]
-- [[posKey()_2]] - `contains` [EXTRACTED]
+- [[posKey()_1]] - `contains` [EXTRACTED]
 - [[randomTick()]] - `imports` [EXTRACTED]
 - [[scheduledTick()]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "potions.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potionsjs
+  - community/craftingjs
 ---
 
 # potions.js
@@ -41,4 +41,4 @@ tags:
 - [[tickBrewingStand()]] - `contains` [EXTRACTED]
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potionsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

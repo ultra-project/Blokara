@@ -19,6 +19,7 @@ tags:
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[maxStack()]] - `imports` [EXTRACTED]
+- [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 

@@ -1,20 +1,20 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Options"
+community: "Options.js"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Options
+  - community/Optionsjs
 ---
 
 # .onCaptureKey()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-constructor()_95]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-constructor()_75]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Options
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

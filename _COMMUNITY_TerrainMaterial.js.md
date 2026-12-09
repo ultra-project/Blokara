@@ -1,17 +1,17 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # TerrainMaterial.js
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[dot-constructor()_84]] - code - src/render/Clouds.js
-- [[dot-constructor()_85]] - code - src/render/Sky.js
-- [[dot-update()_22]] - code - src/render/Clouds.js
-- [[dot-update()_23]] - code - src/render/Sky.js
+- [[dot-constructor()_86]] - code - src/render/Clouds.js
+- [[dot-constructor()_87]] - code - src/render/Sky.js
+- [[dot-update()_24]] - code - src/render/Clouds.js
+- [[dot-update()_25]] - code - src/render/Sky.js
 - [[Clouds]] - code - src/render/Clouds.js
 - [[Clouds.js]] - code - src/render/Clouds.js
 - [[GLSL_LIGHT]] - code - src/render/shaderLib.js
@@ -25,7 +25,6 @@ members: 19
 - [[WaterMaterial.js]] - code - src/render/WaterMaterial.js
 - [[createSpriteAtlas()]] - code - src/render/TerrainMaterial.js
 - [[createTerrainMaterial()]] - code - src/render/TerrainMaterial.js
-- [[createWaterMaterial()]] - code - src/render/WaterMaterial.js
 - [[shaderLib.js]] - code - src/render/shaderLib.js
 
 ## Live Query (requires Dataview plugin)
@@ -37,18 +36,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_main.js]]
-- 4 edges to [[_COMMUNITY_blockIndex]]
-- 4 edges to [[_COMMUNITY_Mob.js]]
-- 3 edges to [[_COMMUNITY_itemsicons.js]]
+- 5 edges to [[_COMMUNITY_blockIndex]]
+- 4 edges to [[_COMMUNITY_elise-entities.test.js]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_WorkerPool]]
+- 2 edges to [[_COMMUNITY_spritePixels]]
 - 1 edge to [[_COMMUNITY_asie.test.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
 
 ## Top bridge nodes
-- [[TerrainMaterial.js]] - degree 17, connects to 8 communities
-- [[createTerrainMaterial()]] - degree 5, connects to 3 communities
+- [[TerrainMaterial.js]] - degree 17, connects to 9 communities
 - [[WaterMaterial.js]] - degree 6, connects to 2 communities
+- [[createTerrainMaterial()]] - degree 5, connects to 2 communities
 - [[Clouds.js]] - degree 5, connects to 2 communities
 - [[Sky.js]] - degree 5, connects to 2 communities

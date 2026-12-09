@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "withState"
+community: "simulation-hooks.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/simulation-hooksjs
 ---
 
 # registerUse()
@@ -20,10 +20,11 @@ tags:
 - [[mobilier.js]] - `imports` [EXTRACTED]
 - [[nature.js]] - `imports` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
+- [[objets.js]] - `imports` [EXTRACTED]
 - [[portal.js]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

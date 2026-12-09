@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "FugitiveGoal"
-location: "L962"
+community: "ParticleSystem"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/ParticleSystem
 ---
 
 # .constructor()
 
 ## Connections
-- [[FugitiveGoal]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

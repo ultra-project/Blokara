@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/categories.js"
+source_file: "tests/mobilier.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L22"
+community: "blockIndex"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/blockIndex
 ---
 
 # WOODS
 
 ## Connections
-- [[categories.js]] - `contains` [EXTRACTED]
+- [[mobilier.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/blockIndex

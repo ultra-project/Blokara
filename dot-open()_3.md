@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Options"
-location: "L145"
+community: "InventoryScreen"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Options
+  - community/InventoryScreen
 ---
 
 # .open()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[countBookshelves()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Options
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

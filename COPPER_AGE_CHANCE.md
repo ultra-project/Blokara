@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocs.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocsjs
 ---
 
 # COPPER_AGE_CHANCE
@@ -15,4 +15,4 @@ tags:
 - [[blocs.js]] - `contains` [EXTRACTED]
 - [[blocs.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocsjs

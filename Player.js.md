@@ -17,6 +17,7 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[BlockEntities.js]] - `imports_from` [EXTRACTED]
 - [[CONTAINER_TYPES]] - `imports` [EXTRACTED]
+- [[DEATH_SAVERS]] - `imports` [EXTRACTED]
 - [[DEFAULT_HOTBAR]] - `imports` [EXTRACTED]
 - [[DRINK_TIME]] - `imports` [EXTRACTED]
 - [[Experience]] - `imports` [EXTRACTED]

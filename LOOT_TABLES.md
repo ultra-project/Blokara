@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/index.js"
 type: "code"
-community: "ref_node_assert"
+community: "asie.test.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/asietestjs
 ---
 
 # LOOT_TABLES
@@ -21,4 +21,4 @@ tags:
 - [[pyramides.test.js]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/asietestjs

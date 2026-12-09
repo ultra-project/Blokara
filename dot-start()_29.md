@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "LucineGoal"
-location: "L81"
+community: "Tutorial"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/Tutorial
 ---
 
 # .start()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-restart()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/Tutorial

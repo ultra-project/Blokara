@@ -12,8 +12,8 @@ tags:
 # heightOf()
 
 ## Connections
-- [[dot-tick()_14]] - `calls` [EXTRACTED]
-- [[dot-tick()_18]] - `calls` [EXTRACTED]
+- [[dot-tick()_23]] - `calls` [EXTRACTED]
+- [[dot-tick()_25]] - `calls` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/aijs

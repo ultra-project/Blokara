@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "ai.js"
-location: "L707"
+community: "simulation-hooks.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/simulation-hooksjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BarterGoal]] - `method` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

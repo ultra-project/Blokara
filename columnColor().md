@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "BLOCK"
+community: "minimap.test.js"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/minimaptestjs
 ---
 
 # columnColor()
@@ -18,4 +18,4 @@ tags:
 - [[minimap.test.js]] - `imports` [EXTRACTED]
 - [[previewPixels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

@@ -12,7 +12,7 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-constructor()_36]] - `calls` [EXTRACTED]
+- [[dot-constructor()_25]] - `calls` [EXTRACTED]
 - [[Sheet]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Sheet

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "EatGrassGoal"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/EatGrassGoal
 ---
 
 # .tick()
@@ -15,4 +15,4 @@ tags:
 - [[dot-grassAt()]] - `calls` [EXTRACTED]
 - [[EatGrassGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/EatGrassGoal

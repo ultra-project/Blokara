@@ -12,7 +12,7 @@ tags:
 # .spawnItem()
 
 ## Connections
-- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
 - [[dot-finishBarter()]] - `calls` [EXTRACTED]
 - [[dot-finishCounsel()]] - `calls` [EXTRACTED]
 - [[dot-giveTo()]] - `calls` [EXTRACTED]

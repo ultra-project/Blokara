@@ -12,7 +12,7 @@ tags:
 # computeBoxes()
 
 ## Connections
-- [[B()]] - `calls` [EXTRACTED]
+- [[B()_2]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 - [[orientAll()]] - `calls` [EXTRACTED]

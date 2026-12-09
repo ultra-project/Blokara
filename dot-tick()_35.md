@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L169"
+community: "Fireball"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/Fireball
 ---
 
 # .tick()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/Fireball

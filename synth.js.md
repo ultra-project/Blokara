@@ -18,6 +18,7 @@ tags:
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
 - [[blockSound()]] - `contains` [EXTRACTED]
+- [[brushSound()]] - `contains` [EXTRACTED]
 - [[bubble()]] - `contains` [EXTRACTED]
 - [[clickSound()]] - `contains` [EXTRACTED]
 - [[deathSound()]] - `contains` [EXTRACTED]
@@ -33,6 +34,7 @@ tags:
 - [[gavelSlamSound()]] - `contains` [EXTRACTED]
 - [[grain()]] - `contains` [EXTRACTED]
 - [[heartbeatSound()]] - `contains` [EXTRACTED]
+- [[hornSound()]] - `contains` [EXTRACTED]
 - [[hurtSound()]] - `contains` [EXTRACTED]
 - [[jumpSound()]] - `contains` [EXTRACTED]
 - [[mobVoices.js]] - `imports_from` [EXTRACTED]
@@ -58,7 +60,9 @@ tags:
 - [[splashSound()]] - `contains` [EXTRACTED]
 - [[sweepOsc()]] - `contains` [EXTRACTED]
 - [[swingSound()]] - `contains` [EXTRACTED]
+- [[talismanSound()]] - `contains` [EXTRACTED]
 - [[thwackSound()]] - `contains` [EXTRACTED]
+- [[treasureSound()]] - `contains` [EXTRACTED]
 - [[wave()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

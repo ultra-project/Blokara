@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L53"
+community: "BlockAnimations"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/BlockAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

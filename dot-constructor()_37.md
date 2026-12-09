@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "audio.test.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

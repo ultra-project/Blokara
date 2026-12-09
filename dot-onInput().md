@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Options"
+community: "Options.js"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Options
+  - community/Optionsjs
 ---
 
 # .onInput()
 
 ## Connections
-- [[dot-constructor()_95]] - `calls` [EXTRACTED]
+- [[dot-constructor()_75]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Options
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

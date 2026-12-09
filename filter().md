@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "mobVoices.js"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/mobVoicesjs
 ---
 
 # filter()
@@ -23,4 +23,4 @@ tags:
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[vocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/mobVoicesjs

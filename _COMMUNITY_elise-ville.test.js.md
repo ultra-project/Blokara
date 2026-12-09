@@ -28,20 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 7 edges to [[_COMMUNITY_blockIndex]]
 - 6 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 5 edges to [[_COMMUNITY_blockIndex]]
 - 5 edges to [[_COMMUNITY_EliseCity.js]]
 - 3 edges to [[_COMMUNITY_EliseGenerator]]
-- 2 edges to [[_COMMUNITY_ref_node_assert]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_elise-entities.test.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
-- [[elise-ville.test.js]] - degree 24, connects to 9 communities
+- [[elise-ville.test.js]] - degree 24, connects to 7 communities
 - [[get()]] - degree 4, connects to 2 communities
 - [[CELL]] - degree 3, connects to 2 communities
 - [[DISTRICT_BIOME]] - degree 3, connects to 2 communities

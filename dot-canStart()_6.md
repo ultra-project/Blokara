@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
-location: "L286"
+community: "GhastGoal"
+location: "L781"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/GhastGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[FollowParentGoal]] - `method` [EXTRACTED]
+- [[GhastGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/GhastGoal

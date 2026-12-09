@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[ambience.js]] - `imports` [EXTRACTED]
+- [[brushSound()]] - `calls` [EXTRACTED]
 - [[caveWhisper()]] - `calls` [EXTRACTED]
 - [[clack()]] - `calls` [EXTRACTED]
 - [[clickSound()]] - `calls` [EXTRACTED]
@@ -41,6 +42,7 @@ tags:
 - [[splashSound()]] - `calls` [EXTRACTED]
 - [[swingSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
+- [[talismanSound()]] - `calls` [EXTRACTED]
 - [[thwackSound()]] - `calls` [EXTRACTED]
 - [[vocal()]] - `calls` [EXTRACTED]
 

@@ -27,15 +27,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_ref_node_assert]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_PlayerView.js]]
 - 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_dot-updateActions]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_isLiquid]]
 
 ## Top bridge nodes
-- [[tir.js]] - degree 17, connects to 5 communities
+- [[tir.js]] - degree 17, connects to 4 communities
 - [[updateDrawing()]] - degree 6, connects to 3 communities
 - [[bowDamage()]] - degree 3, connects to 1 community
 - [[BOW_FULL]] - degree 2, connects to 1 community

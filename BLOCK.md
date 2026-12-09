@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "BLOCK"
+community: "blocks.js"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/blocksjs
 ---
 
 # BLOCK
@@ -63,6 +63,8 @@ tags:
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]
+- [[objets-lot5.test.js]] - `imports` [EXTRACTED]
+- [[objets.js]] - `imports` [EXTRACTED]
 - [[objets.test.js]] - `imports` [EXTRACTED]
 - [[portal.js]] - `imports` [EXTRACTED]
 - [[portal.test.js]] - `imports` [EXTRACTED]
@@ -90,4 +92,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/blocksjs

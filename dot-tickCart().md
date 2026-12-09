@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-input()]] - `calls` [EXTRACTED]
 - [[dot-railAt()]] - `calls` [EXTRACTED]
-- [[dot-tick()_39]] - `calls` [EXTRACTED]
+- [[dot-tick()_36]] - `calls` [EXTRACTED]
 - [[Vehicle]] - `method` [EXTRACTED]
 - [[railExits()]] - `calls` [EXTRACTED]
 

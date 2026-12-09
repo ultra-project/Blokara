@@ -1,17 +1,18 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "Keybinds"
-location: "L76"
+community: "initAudioAndParticles"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/initAudioAndParticles
 ---
 
 # .onChange()
 
 ## Connections
-- [[Keybinds]] - `method` [EXTRACTED]
+- [[dot-constructor()_41]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

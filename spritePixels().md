@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "items/icons.js"
+community: "spritePixels"
 location: "L592"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/spritePixels
 ---
 
 # spritePixels()
@@ -17,7 +17,7 @@ tags:
 - [[dot-line()]] - `calls` [INFERRED]
 - [[dot-outline()]] - `calls` [INFERRED]
 - [[dot-rect()]] - `calls` [INFERRED]
-- [[dot-set()_2]] - `calls` [INFERRED]
+- [[dot-set()_4]] - `calls` [INFERRED]
 - [[Px]] - `calls` [EXTRACTED]
 - [[TerrainMaterial.js]] - `imports` [EXTRACTED]
 - [[blades()]] - `calls` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

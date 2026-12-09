@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "ItemEntity.js"
+community: "entity.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/entitytestjs
 ---
 
 # ItemEntity.js
@@ -17,7 +17,7 @@ tags:
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[FIXED]] - `contains` [EXTRACTED]
-- [[ICONS_1]] - `contains` [EXTRACTED]
+- [[ICONS]] - `contains` [EXTRACTED]
 - [[ITEM_LIFETIME]] - `contains` [EXTRACTED]
 - [[ItemEntity]] - `contains` [EXTRACTED]
 - [[MERGE_RADIUS]] - `contains` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[textures_1]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

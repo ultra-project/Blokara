@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "nature.test.js"
+community: "TerrainGenerator.js"
 location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/TerrainGeneratorjs
 ---
 
 # decorateDeep()
@@ -19,4 +19,4 @@ tags:
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

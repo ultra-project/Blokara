@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Atlas"
-location: "L41"
+community: "BlockReader"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Atlas
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Atlas
+#graphify/code #graphify/EXTRACTED #community/BlockReader

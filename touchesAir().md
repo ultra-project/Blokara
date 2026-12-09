@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "nature.test.js"
+community: "TerrainGenerator.js"
 location: "L514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/TerrainGeneratorjs
 ---
 
 # touchesAir()
@@ -16,4 +16,4 @@ tags:
 - [[TerrainGenerator.js]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

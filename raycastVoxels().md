@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "behaviors.js"
-location: "L1154"
+community: "isLiquid"
+location: "L1155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/isLiquid
 ---
 
 # raycastVoxels()
@@ -19,4 +19,4 @@ tags:
 - [[rayBox()_1]] - `calls` [EXTRACTED]
 - [[selectionBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/isLiquid

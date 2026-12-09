@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # itemUse.js
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
+- [[DEATH_SAVERS]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[blocs.js]] - `imports_from` [EXTRACTED]
@@ -27,10 +28,12 @@ tags:
 - [[fishing.js]] - `imports_from` [EXTRACTED]
 - [[isLiquid()]] - `imports` [EXTRACTED]
 - [[lookedAtLiquid()]] - `contains` [EXTRACTED]
+- [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
+- [[objets.js]] - `imports_from` [EXTRACTED]
 - [[registerItemUse()]] - `contains` [EXTRACTED]
 - [[tir.js]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[useItem()]] - `contains` [EXTRACTED]
 - [[vehicules.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

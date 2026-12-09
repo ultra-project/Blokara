@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_99]] - `calls` [EXTRACTED]
+- [[dot-constructor()_100]] - `calls` [EXTRACTED]
 - [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_28]] - `calls` [EXTRACTED]
+- [[dot-start()_29]] - `calls` [EXTRACTED]
 - [[Tutorial]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Tutorial

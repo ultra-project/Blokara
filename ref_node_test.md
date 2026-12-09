@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "ref_node_assert"
+community: "blockIndex"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/blockIndex
 ---
 
 # ref_node_test
@@ -41,6 +41,7 @@ tags:
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[nether.test.js]] - `imports_from` [EXTRACTED]
+- [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 - [[player.test.js]] - `imports_from` [EXTRACTED]
@@ -59,4 +60,4 @@ tags:
 - [[weaponAnim.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ref_node_assert
+#graphify/concept #graphify/EXTRACTED #community/blockIndex

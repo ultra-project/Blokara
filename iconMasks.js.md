@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[MASKS_OBJETS]] - `contains` [EXTRACTED]
+- [[SHERD_MOTIFS]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/items/iconsjs

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/bois.test.js"
+source_file: "src/items/categories.js"
 type: "code"
-community: "ref_node_assert"
-location: "L17"
+community: "asie.test.js"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/asietestjs
 ---
 
 # WOODS
 
 ## Connections
-- [[bois.test.js]] - `contains` [EXTRACTED]
+- [[categories.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/asietestjs

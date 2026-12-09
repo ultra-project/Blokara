@@ -12,7 +12,7 @@ tags:
 # use()
 
 ## Connections
-- [[dot-getBlock()_1]] - `calls` [INFERRED]
+- [[dot-getBlock()]] - `calls` [INFERRED]
 - [[useBlock()]] - `calls` [EXTRACTED]
 - [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 

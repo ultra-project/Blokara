@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "ref_node_assert"
+community: "blockIndex"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/blockIndex
 ---
 
 # createGenerator()
 
 ## Connections
-- [[dot-constructor()_25]] - `calls` [EXTRACTED]
+- [[dot-constructor()_2]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/blockIndex

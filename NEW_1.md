@@ -1,17 +1,17 @@
 ---
-source_file: "tests/objets.test.js"
+source_file: "tests/deco.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L15"
+community: "blocks.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/blocksjs
 ---
 
 # NEW
 
 ## Connections
-- [[objets.test.js]] - `contains` [EXTRACTED]
+- [[deco.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/blocksjs

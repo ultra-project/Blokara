@@ -36,6 +36,8 @@ tags:
 - [[portalFlameSound()]] - `calls` [EXTRACTED]
 - [[splashSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
+- [[talismanSound()]] - `calls` [EXTRACTED]
 - [[thwackSound()]] - `calls` [EXTRACTED]
+- [[treasureSound()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

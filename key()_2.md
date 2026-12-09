@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[asie.test.js]] - `contains` [EXTRACTED]
-- [[at()_2]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 - [[census()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asietestjs

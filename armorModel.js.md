@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "PlayerView.js"
+community: "buildHeldItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/buildHeldItem
 ---
 
 # armorModel.js
@@ -25,4 +25,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintArmor()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

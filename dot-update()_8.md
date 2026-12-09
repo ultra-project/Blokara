@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "audio.test.js"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_34]] - `calls` [EXTRACTED]
-- [[dot-update()_10]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
+- [[dot-updateContext()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -12,7 +12,7 @@ tags:
 # .updateEnvironment()
 
 ## Connections
-- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # .updateCamera()
 
 ## Connections
-- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Player

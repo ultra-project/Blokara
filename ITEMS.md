@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "ref_node_assert"
+community: "asie.test.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/asietestjs
 ---
 
 # ITEMS
@@ -26,6 +26,7 @@ tags:
 - [[icones.test.js]] - `imports` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
+- [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[pyramides.test.js]] - `imports` [EXTRACTED]
 - [[recipeBook.js]] - `imports` [EXTRACTED]
@@ -35,4 +36,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/asietestjs

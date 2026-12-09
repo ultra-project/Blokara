@@ -1,17 +1,18 @@
 ---
-source_file: "tests/nether.test.js"
+source_file: "tests/portal.test.js"
 type: "code"
-community: "ref_node_assert"
-location: "L167"
+community: "behaviors.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/behaviorsjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[nether.test.js]] - `contains` [EXTRACTED]
+- [[neighborChanged()]] - `calls` [EXTRACTED]
+- [[portal.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

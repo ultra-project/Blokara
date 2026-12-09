@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Vitals"
-location: "L1084"
+community: "Experience"
+location: "L1085"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Vitals
+  - community/Experience
 ---
 
 # .serialize()
@@ -17,4 +17,4 @@ tags:
 - [[dot-serialize()_6]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Vitals
+#graphify/code #graphify/INFERRED #community/Experience

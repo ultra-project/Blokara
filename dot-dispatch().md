@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[dot-kick()]] - `calls` [EXTRACTED]
+- [[dot-kick()_1]] - `calls` [EXTRACTED]
 - [[dot-requestData()]] - `calls` [EXTRACTED]
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
-- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_13]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

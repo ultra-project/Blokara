@@ -14,11 +14,13 @@ tags:
 ## Connections
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
+- [[brushSound()]] - `calls` [EXTRACTED]
 - [[caveWhisper()]] - `calls` [EXTRACTED]
 - [[cricketSound()]] - `calls` [EXTRACTED]
 - [[demonGrowlSound()]] - `calls` [EXTRACTED]
 - [[demonRoarSound()]] - `calls` [EXTRACTED]
 - [[hiss()]] - `calls` [EXTRACTED]
+- [[hornSound()]] - `calls` [EXTRACTED]
 - [[mobVoices.js]] - `imports` [EXTRACTED]
 - [[playerVoice()]] - `calls` [EXTRACTED]
 - [[portalDroneSound()]] - `calls` [EXTRACTED]
@@ -26,6 +28,7 @@ tags:
 - [[rumbleSound()]] - `calls` [EXTRACTED]
 - [[swingSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
+- [[talismanSound()]] - `calls` [EXTRACTED]
 - [[vocal()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

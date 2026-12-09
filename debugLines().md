@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "i18n.js"
-location: "L803"
+location: "L807"
 tags:
   - graphify/code
   - graphify/EXTRACTED

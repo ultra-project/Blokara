@@ -9,7 +9,7 @@ members: 9
 
 ## Members
 - [[dot-clear()]] - code - src/ui/ItemPreview.js
-- [[dot-constructor()_29]] - code - src/ui/ItemPreview.js
+- [[dot-constructor()_9]] - code - src/ui/ItemPreview.js
 - [[dot-hide()]] - code - src/ui/ItemPreview.js
 - [[dot-init()]] - code - src/ui/ItemPreview.js
 - [[dot-loop()]] - code - src/ui/ItemPreview.js
@@ -26,8 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
+- 4 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_buildHeldItem]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_crafting.js]]

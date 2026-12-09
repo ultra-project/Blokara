@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "ParticleSystem"
-location: "L237"
+community: "BlockAnimations"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/BlockAnimations
 ---
 
 # .count()
 
 ## Connections
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

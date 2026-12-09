@@ -1,8 +1,8 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
 community: "ChunkWriter"
-location: "L19"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,8 @@ tags:
 # .constructor()
 
 ## Connections
-- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ChunkWriter

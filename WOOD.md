@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "src/world/features/trees.js"
 type: "code"
-community: "mesher.js"
-location: "L67"
+community: "trees.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/treesjs
 ---
 
 # WOOD
 
 ## Connections
-- [[mesher.js]] - `contains` [EXTRACTED]
+- [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

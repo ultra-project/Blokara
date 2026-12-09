@@ -1,24 +1,20 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "items/icons.js"
-location: "L249"
+community: "Keybinds"
+location: "L103"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/items/iconsjs
+  - graphify/EXTRACTED
+  - community/Keybinds
 ---
 
 # .set()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
-- [[cropSprite()]] - `calls` [INFERRED]
-- [[drawFlower()]] - `calls` [INFERRED]
-- [[drawRail()]] - `calls` [INFERRED]
-- [[drawVegetation()]] - `calls` [INFERRED]
-- [[leaf()_1]] - `calls` [INFERRED]
-- [[spritePixels()]] - `calls` [INFERRED]
-- [[stem()]] - `calls` [INFERRED]
+- [[dot-emit()]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[dot-save()_2]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

@@ -1,18 +1,19 @@
 ---
-source_file: "tests/nether.test.js"
+source_file: "tests/carrieres.test.js"
 type: "code"
-community: "hash2D"
-location: "L18"
+community: "asie.test.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/asietestjs
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [INFERRED]
-- [[nether.test.js]] - `contains` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
+- [[at()_1]] - `calls` [EXTRACTED]
+- [[carrieres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/asietestjs

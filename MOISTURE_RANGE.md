@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "withState"
+community: "simulation-hooks.js"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/simulation-hooksjs
 ---
 
 # MOISTURE_RANGE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "blocs.js"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocsjs
 ---
 
 # chainBox()
 
 ## Connections
 - [[blocs.js]] - `indirect_call` [INFERRED]
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocsjs

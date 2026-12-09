@@ -14,11 +14,13 @@ tags:
 ## Connections
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[blockSound()]] - `indirect_call` [INFERRED]
+- [[brushSound()]] - `indirect_call` [INFERRED]
 - [[clickSound()]] - `indirect_call` [INFERRED]
 - [[deathSound()]] - `indirect_call` [INFERRED]
 - [[eatSound()]] - `indirect_call` [INFERRED]
 - [[explosionSound()]] - `indirect_call` [INFERRED]
 - [[fuseSound()]] - `indirect_call` [INFERRED]
+- [[hornSound()]] - `indirect_call` [INFERRED]
 - [[hurtSound()]] - `indirect_call` [INFERRED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[jumpSound()]] - `indirect_call` [INFERRED]
@@ -29,6 +31,8 @@ tags:
 - [[sounds.js]] - `contains` [EXTRACTED]
 - [[splashSound()]] - `indirect_call` [INFERRED]
 - [[swingSound()]] - `indirect_call` [INFERRED]
+- [[talismanSound()]] - `indirect_call` [INFERRED]
 - [[thwackSound()]] - `indirect_call` [INFERRED]
+- [[treasureSound()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/synthjs

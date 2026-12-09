@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: ".buildCreative"
+community: "InventoryScreen.js"
 location: "L1393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildCreative
+  - community/InventoryScreenjs
 ---
 
 # iconURL()
@@ -18,8 +18,10 @@ tags:
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[Hud.js]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
+- [[TalismanFlash.js]] - `imports` [EXTRACTED]
 - [[iconCanvas()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[showTalismanFlash()]] - `calls` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildCreative
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

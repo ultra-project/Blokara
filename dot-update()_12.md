@@ -1,18 +1,21 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Player"
-location: "L272"
+community: "dynamite.test.js"
+location: "L165"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Player
+  - graphify/INFERRED
+  - community/dynamitetestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [INFERRED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-tick()_18]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/INFERRED #community/dynamitetestjs

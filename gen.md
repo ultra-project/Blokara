@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nether.test.js"
 type: "code"
-community: "ref_node_assert"
+community: "crafting.js"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ref_node_assert
+  - community/craftingjs
 ---
 
 # gen
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[nether.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ref_node_assert
+#graphify/code #graphify/EXTRACTED #community/craftingjs

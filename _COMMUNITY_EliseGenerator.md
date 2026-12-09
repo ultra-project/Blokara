@@ -12,7 +12,7 @@ members: 29
 - [[dot-buildingColumn()]] - code - src/world/EliseGenerator.js
 - [[dot-chestsInChunk()]] - code - src/world/EliseGenerator.js
 - [[dot-cityColumn()]] - code - src/world/EliseGenerator.js
-- [[dot-constructor()_63]] - code - src/world/EliseGenerator.js
+- [[dot-constructor()_62]] - code - src/world/EliseGenerator.js
 - [[dot-courtroom()]] - code - src/world/EliseGenerator.js
 - [[dot-fillChunk()_1]] - code - src/world/EliseGenerator.js
 - [[dot-getBiome()_1]] - code - src/world/EliseGenerator.js
@@ -47,13 +47,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 5 edges to [[_COMMUNITY_hash2D]]
+- 5 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 4 edges to [[_COMMUNITY_EliseCity.js]]
+- 3 edges to [[_COMMUNITY_blockIndex]]
 - 3 edges to [[_COMMUNITY_elise-ville.test.js]]
-- 2 edges to [[_COMMUNITY_ref_node_assert]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
 - [[EliseGenerator]] - degree 29, connects to 4 communities

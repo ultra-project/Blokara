@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "items/icons.js"
-location: "L116"
+community: "EliseGenerator"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

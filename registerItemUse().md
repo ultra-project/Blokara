@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L10"
+community: "blocks.js"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/blocksjs
 ---
 
 # registerItemUse()
@@ -17,7 +17,8 @@ tags:
 - [[farming.js]] - `imports` [EXTRACTED]
 - [[fishing.js]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `contains` [EXTRACTED]
+- [[objets.js]] - `imports` [EXTRACTED]
 - [[tir.js]] - `imports` [EXTRACTED]
 - [[vehicules.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/blocksjs

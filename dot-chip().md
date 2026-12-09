@@ -14,8 +14,9 @@ tags:
 ## Connections
 - [[dot-blockBreak()]] - `calls` [EXTRACTED]
 - [[dot-blockHit()]] - `calls` [EXTRACTED]
+- [[dot-brushDust()]] - `calls` [EXTRACTED]
 - [[dot-dust()]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-spawn()_2]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 - [[rnd()_2]] - `calls` [EXTRACTED]
 

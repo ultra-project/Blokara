@@ -1,20 +1,18 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L42"
+community: "audio.test.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/audiotestjs
 ---
 
 # .scan()
 
 ## Connections
-- [[dot-collides()]] - `calls` [EXTRACTED]
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
-- [[collisionBoxes()]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

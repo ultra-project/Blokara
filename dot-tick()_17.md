@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "ai.js"
-location: "L378"
+community: "entity.test.js"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/entitytestjs
 ---
 
 # .tick()
 
 ## Connections
-- [[SitGoal]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

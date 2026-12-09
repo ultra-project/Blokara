@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: ".buildCreative"
+community: "InventoryScreen.js"
 location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildCreative
+  - community/InventoryScreenjs
 ---
 
 # .renderBookList()
@@ -20,4 +20,4 @@ tags:
 - [[itemsInCategory()]] - `calls` [EXTRACTED]
 - [[normalize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildCreative
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

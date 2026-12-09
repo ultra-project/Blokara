@@ -27,6 +27,7 @@ tags:
 - [[gavelSlamSound()]] - `calls` [EXTRACTED]
 - [[grain()]] - `calls` [EXTRACTED]
 - [[heartbeatSound()]] - `calls` [EXTRACTED]
+- [[hornSound()]] - `calls` [EXTRACTED]
 - [[hurtSound()]] - `calls` [EXTRACTED]
 - [[lavaSound()]] - `calls` [EXTRACTED]
 - [[noteSound()]] - `calls` [EXTRACTED]
@@ -39,6 +40,7 @@ tags:
 - [[rumbleSound()]] - `calls` [EXTRACTED]
 - [[splashSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
+- [[talismanSound()]] - `calls` [EXTRACTED]
 - [[thwackSound()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/synthjs

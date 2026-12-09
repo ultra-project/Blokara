@@ -1,18 +1,17 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "mesher.js"
-location: "L105"
+community: "blocks-behaviors.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/blocks-behaviorsjs
 ---
 
 # B()
 
 ## Connections
-- [[computeBoxes()]] - `calls` [EXTRACTED]
-- [[mesher.js]] - `contains` [EXTRACTED]
+- [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs

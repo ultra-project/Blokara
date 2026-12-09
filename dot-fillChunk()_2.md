@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "TerrainGenerator"
+community: "TerrainGenerator.js"
 location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/TerrainGeneratorjs
 ---
 
 # .fillChunk()
@@ -23,9 +23,9 @@ tags:
 - [[dot-subSurfaceBlock()]] - `calls` [EXTRACTED]
 - [[dot-surfaceBlock()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
-- [[chunk()_3]] - `calls` [INFERRED]
 - [[chunk()]] - `calls` [INFERRED]
-- [[chunk()_4]] - `calls` [INFERRED]
+- [[chunk()_1]] - `calls` [INFERRED]
+- [[chunk()_2]] - `calls` [INFERRED]
 - [[decorateCaves()]] - `calls` [EXTRACTED]
 - [[decorateDeep()]] - `calls` [EXTRACTED]
 - [[decorateSulfur()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[placeTrees()]] - `calls` [EXTRACTED]
 - [[placeVegetation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

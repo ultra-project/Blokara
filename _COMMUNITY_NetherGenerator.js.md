@@ -30,20 +30,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_ref_node_assert]]
-- 4 edges to [[_COMMUNITY_hash2D]]
-- 3 edges to [[_COMMUNITY_blockIndex]]
+- 4 edges to [[_COMMUNITY_blockIndex]]
+- 4 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_NetherGenerator]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_citadelle.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_NetherStructures]]
 - 1 edge to [[_COMMUNITY_structuresindex.js]]
 - 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 
 ## Top bridge nodes
-- [[NetherGenerator.js]] - degree 30, connects to 11 communities
+- [[NetherGenerator.js]] - degree 30, connects to 10 communities
 - [[NETHER_BIOME_NAMES_FR]] - degree 3, connects to 2 communities
 - [[LAVA_LEVEL]] - degree 2, connects to 1 community
 - [[NETHER_BIOMES]] - degree 2, connects to 1 community

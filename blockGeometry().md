@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "ItemEntity.js"
+community: "entity.test.js"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/entitytestjs
 ---
 
 # blockGeometry()
@@ -16,4 +16,4 @@ tags:
 - [[ItemEntity.js]] - `contains` [EXTRACTED]
 - [[softenNormals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

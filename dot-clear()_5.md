@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "audio.test.js"
-location: "L66"
+community: "ParticleSystem"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/ParticleSystem
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-free()]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

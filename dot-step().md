@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L81"
+community: "Spring"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/Spring
 ---
 
 # .step()
 
 ## Connections
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
-- [[Body]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/Spring
