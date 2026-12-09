@@ -572,6 +572,7 @@ const aoTmp = [0, 0, 0, 0];
 export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
   const solid = makeBuffer();
   const water = makeBuffer();
+  const falls = []; // (x, y, z, ±hauteur) du pied de chaque chute : + eau, − lave
   const ox = cx * S, oz = cz * S;
   gPadded = padded;
   gLight = paddedLight;
@@ -588,7 +589,15 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
         const def = BLOCK_DEFS[id];
         if (def.model !== 'cube') {
           const light = paddedLight ? paddedLight[column + yi] : 0xf0;
-          if (LIQ[id] !== 0) pushLiquid(LIQ[id] === 1 ? water : solid, def.liquid ? def : BLOCK_DEFS[BLOCK.EAU], LIQ[id], x, y, z, tint);
+          if (LIQ[id] !== 0) {
+            pushLiquid(LIQ[id] === 1 ? water : solid, def.liquid ? def : BLOCK_DEFS[BLOCK.EAU], LIQ[id], x, y, z, tint, LIQ[id] === 1);
+            // Pied d'une chute (eau ou lave qui tombe sur autre chose) : noté pour les embruns.
+            if (FALLING[id] === 1 && FALLING[at(x, y - 1, z)] === 0) {
+              let k = 1;
+              while (k < 96 && FALLING[at(x, y + k, z)] === 1) k++;
+              falls.push(ox + x + 0.5, y, oz + z + 0.5, LIQ[id] === 1 ? k : -k);
+            }
+          }
           if (!def.liquid) pushModel(solid, def, x, y, z, ox + x, oz + z, tint, light);
           continue;
         }
@@ -637,7 +646,7 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
   }
   gPadded = null;
   gLight = null;
-  return { solid: toTyped(solid), water: toTyped(water) };
+  return { solid: toTyped(solid), water: toTyped(water), falls: new Float32Array(falls) };
 }
 
 // --- Boîtes ------------------------------------------------------------------------------------
@@ -959,8 +968,21 @@ function liquidCorner(kind, x, y, z) {
   return weight > 0 ? total / weight : 0;
 }
 
-function pushLiquid(t, def, kind, x, y, z, tint) {
+/**
+ * Marques de l'eau pour son shader (ajoutées au type de face) : face d'une colonne qui tombe
+ * (ruissellement), surface au pied d'une chute (écume qui bouillonne).
+ */
+export const WATER_FALL_FLAG = 16, WATER_FOAM_FLAG = 32;
+
+function pushLiquid(t, def, kind, x, y, z, tint, marks = false) {
   const above = at(x, y + 1, z);
+  let fallMark = 0, foamMark = 0;
+  if (marks) {
+    if (FALLING[at(x, y, z)] === 1) fallMark = WATER_FALL_FLAG;
+    for (let dx = -1; dx <= 1 && !foamMark; dx++) {
+      for (let dz = -1; dz <= 1; dz++) if (FALLING[at(x + dx, y + 1, z + dz)] === 1 || (FALLING[at(x + dx, y, z + dz)] === 1 && !fallMark)) { foamMark = WATER_FOAM_FLAG; break; }
+    }
+  }
   const full = LIQ[above] === kind;
   // Hauteurs des 4 coins : (x, z), (x+1, z), (x, z+1), (x+1, z+1).
   const h00 = full ? 1 : liquidCorner(kind, x, y, z);
@@ -990,7 +1012,7 @@ function pushLiquid(t, def, kind, x, y, z, tint) {
       t.pos.push(x + c[0], y + (c[1] ? hAt(c[0], c[2]) : 0), z + c[2]);
       t.nor.push(dx, dy, dz);
       t.col.push(base[0], base[1], base[2]);
-      t.info.push(pat, face.type, face.shade * tint);
+      t.info.push(pat, face.type + (f >= 2 ? fallMark : 0) + (f === 0 ? foamMark : 0), face.shade * tint);
       t.lit.push(L_SKY, L_BLK);
     }
     if (aoTmp[0] + aoTmp[2] > aoTmp[1] + aoTmp[3]) t.idx.push(start + 1, start + 2, start + 3, start + 1, start + 3, start);
@@ -1012,5 +1034,6 @@ function toTyped(b) {
 export function transferList(mesh) {
   const out = [];
   for (const part of [mesh.solid, mesh.water]) for (const k in part) out.push(part[k].buffer);
+  if (mesh.falls) out.push(mesh.falls.buffer);
   return out;
 }

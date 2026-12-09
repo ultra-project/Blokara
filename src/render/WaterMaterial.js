@@ -5,6 +5,10 @@ import { GLSL_NOISE, GLSL_LIGHT } from './shaderLib.js';
  * Eau : vagues animées en vertex, normales perturbées, fresnel vers la couleur
  * du ciel, reflet spéculaire du soleil, brouillard de la scène. Assombrie par la lumière du ciel
  * et réchauffée par la lumière des blocs (attribut `lightLevels`), comme le terrain.
+ *
+ * Cascades (marques du mailleur dans `blockInfo.y`, voir WATER_FALL_FLAG) : les faces d'une colonne
+ * qui tombe ruissellent, en traînées blanches d'un pixel de large qui descendent pixel par pixel à des
+ * vitesses différentes ; au pied de la chute, la surface bouillonne d'écume en petits carrés.
  */
 export function createWaterMaterial() {
   const uniforms = THREE.UniformsUtils.merge([
@@ -30,9 +34,13 @@ export function createWaterMaterial() {
       uniform float uTime;
       varying vec3 vWorldPos;
       varying vec3 vColor;
+      varying vec3 vNormal;
       attribute vec3 color;
       attribute vec2 lightLevels;
+      attribute vec3 blockInfo;
       varying vec2 vLight;
+      varying float vFall;
+      varying float vFoam;
 
       float wave(vec2 p, float t) {
         return sin(p.x * 1.3 + t * 1.1) * 0.5 + sin(p.y * 1.7 - t * 0.9) * 0.3 + sin((p.x + p.y) * 0.8 + t * 1.6) * 0.2;
@@ -41,10 +49,15 @@ export function createWaterMaterial() {
       void main() {
         vec3 wp = (modelMatrix * vec4(position, 1.0)).xyz;
         // Seule la surface (normale vers le haut) ondule.
-        float h = normal.y > 0.5 ? wave(wp.xz, uTime) * 0.08 : 0.0;
+        float marks = blockInfo.y;
+        vFoam = marks >= 31.5 ? 1.0 : 0.0;
+        vFall = mod(marks, 32.0) >= 15.5 ? 1.0 : 0.0;
+        // L'écume au pied d'une chute agite davantage la surface.
+        float h = normal.y > 0.5 ? wave(wp.xz * (1.0 + vFoam), uTime * (1.0 + 2.0 * vFoam)) * (0.08 + 0.05 * vFoam) : 0.0;
         vec3 transformed = position + vec3(0.0, h, 0.0);
         vWorldPos = (modelMatrix * vec4(transformed, 1.0)).xyz;
         vColor = color;
+        vNormal = normal;
         vLight = lightLevels;
         vec4 mvPosition = modelViewMatrix * vec4(transformed, 1.0);
         gl_Position = projectionMatrix * mvPosition;
@@ -60,8 +73,16 @@ export function createWaterMaterial() {
       uniform float uDaylight;
       varying vec3 vWorldPos;
       varying vec3 vColor;
+      varying vec3 vNormal;
       varying vec2 vLight;
+      varying float vFall;
+      varying float vFoam;
       ${GLSL_NOISE}
+      float h12(vec2 p) {
+        p = fract(p * vec2(0.1031, 0.1030));
+        p += dot(p, p.yx + 33.33);
+        return fract((p.x + p.y) * p.x);
+      }
       ${GLSL_LIGHT}
 
       void main() {
@@ -95,6 +116,34 @@ export function createWaterMaterial() {
         color = mix(color, vec3(0.8, 0.9, 1.0) * shade * (skyC + glow), foam * 0.18);
 
         float alpha = 0.7 + fresnel * 0.25;
+        vec3 lit = skyC * shade + glow;
+
+        if (vFall > 0.5) {
+          // Ruissellement : une colonne de pixels (1/16 de bloc) = une traînée, chacune à sa vitesse ;
+          // le défilement avance pixel par pixel, pour rester dans le style tout en carrés.
+          vec3 fn = abs(vNormal);
+          float u = floor((fn.x > 0.5 ? vWorldPos.z : vWorldPos.x) * 16.0);
+          float speed = 2.4 + h12(vec2(u, 3.7)) * 2.6;
+          float y16 = floor(vWorldPos.y * 16.0);
+          float v1 = floor((y16 + floor(uTime * speed * 16.0)) / 5.0);
+          float v2 = floor((y16 + floor(uTime * speed * 26.0)) / 3.0);
+          float s1 = step(0.5, h12(vec2(u, v1)));
+          float s2 = step(0.82, h12(vec2(u + 57.0, v2)));
+          float streak = s1 * 0.5 + s2 * 0.5;
+          vec3 body = mix(vColor * 1.1, vec3(0.78, 0.9, 1.0), 0.22 + streak * 0.55);
+          color = body * lit;
+          alpha = 0.84 + streak * 0.14;
+        }
+        if (vFoam > 0.5) {
+          // Écume : petits carrés (2 pixels) qui naissent et disparaissent, plus serrés près de la chute.
+          vec2 q = floor(vWorldPos.xz * 8.0);
+          float tick = floor(uTime * 9.0);
+          float f1 = step(0.52, h12(q + tick * vec2(1.7, 9.2)));
+          float f2 = step(0.7, h12(q * 1.3 + 11.0 + floor(uTime * 5.0) * vec2(4.1, 2.3)));
+          float froth = max(f1, f2 * 0.7);
+          color = mix(color, vec3(0.9, 0.96, 1.0) * lit, froth * 0.8);
+          alpha = max(alpha, 0.75 + froth * 0.2);
+        }
         gl_FragColor = vec4(color, alpha);
         #ifdef USE_FOG
           float fogFactor = smoothstep(fogNear, fogFar, vFogDepth);

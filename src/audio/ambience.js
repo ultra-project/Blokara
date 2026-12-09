@@ -116,6 +116,13 @@ export function bubblesSound(ctx, out, t) {
 
 const smooth = (a, b, x) => { const u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
 
+/** Volume du grondement d'une cascade : fort tout près, éteint à 40 blocs, plus fort pour une haute chute. */
+export function waterfallLevel(fall) {
+  if (!fall || !(fall.distance < 40)) return 0;
+  const near = 1 - smooth(2, 40, fall.distance);
+  return 0.55 * near * near * (0.45 + 0.55 * Math.min(1, fall.height / 20));
+}
+
 export class Ambience {
   /**
    * @param engine AudioEngine
@@ -125,7 +132,7 @@ export class Ambience {
     this.engine = engine;
     this.around = around;
     this.nodes = null;
-    this.levels = { wind: 0, cave: 0, water: 0 }; // volumes visés des nappes (lisibles pour le débogage)
+    this.levels = { wind: 0, cave: 0, water: 0, fall: 0 }; // volumes visés des nappes (lisibles pour le débogage)
     this.timer = 0;
     this.gust = 0.5;
     this.gustTimer = 0;
@@ -179,7 +186,16 @@ export class Ambience {
     brown.connect(waterBand).connect(waterMid).connect(water);
     water.connect(bus);
 
-    this.nodes = { wind, windBand, whistle, whistleBand, pan, cave, water, waterBand };
+    // Cascade : souffle blanc adouci (le rideau d'eau) et grondement grave (l'impact), dont le volume
+    // suit la distance de la chute la plus proche et sa hauteur.
+    const fall = gain();
+    const fallHiss = ctx.createGain();
+    fallHiss.gain.value = 0.55;
+    white.connect(filter(ctx, 'highpass', 300, 0.5)).connect(filter(ctx, 'lowpass', 2200, 0.6)).connect(fallHiss).connect(fall);
+    brown.connect(filter(ctx, 'lowpass', 260, 0.8)).connect(fall);
+    fall.connect(bus);
+
+    this.nodes = { wind, windBand, whistle, whistleBand, pan, cave, water, waterBand, fall };
   }
 
   /** Un événement placé au hasard autour de l'écouteur, entre `near` et `far` blocs. */
@@ -217,6 +233,7 @@ export class Ambience {
       L.wind = underwater ? 0 : surface * (0.05 + 0.1 * this.gust) * (1 + 1.5 * altitude);
       L.cave = underwater ? 0 : (around.underground ? 0.5 : 0) * (1 - around.exposure);
       L.water = underwater ? 0.55 : 0;
+      L.fall = waterfallLevel(around.fall) * (underwater ? 0.3 : 1);
       nodes.wind.gain.setTargetAtTime(L.wind, now, 1.2);
       nodes.windBand.frequency.setTargetAtTime(300 + 420 * this.gust + 300 * altitude, now, 1.5);
       nodes.whistle.gain.setTargetAtTime(0.5 * this.gust * this.gust * (0.3 + altitude), now, 1.5);
@@ -224,6 +241,7 @@ export class Ambience {
       nodes.pan?.pan.setTargetAtTime((this.gust - 0.6) * 0.8, now, 3);
       nodes.cave.gain.setTargetAtTime(L.cave, now, 1.5);
       nodes.water.gain.setTargetAtTime(L.water, now, 0.15);
+      nodes.fall.gain.setTargetAtTime(L.fall, now, 0.6);
       nodes.waterBand.frequency.setTargetAtTime(300 + 250 * this.gust, now, 2);
     }
 
