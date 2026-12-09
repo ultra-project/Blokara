@@ -305,6 +305,8 @@ function computeBoxes(def, conn) {
       return [B(0, 0, 0, 16, 1, 16)];
     case 'cactus':
       return [B(1, 0, 1, 15, 16, 15)];
+    case 'bamboo':
+      return [B(5, 0, 5, 11, 16, 11)];
     case 'lantern': {
       const y = st.hanging ? 1 : 0;
       const out = [
@@ -659,6 +661,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       pushBox(t, def, x, y, z, modelBoxes(def)[0], tint, { cull: (n, f) => f > 1 && n.num === def.num });
       return;
     case 'cactus':
+    case 'bamboo':
       pushBox(t, def, x, y, z, modelBoxes(def)[0], tint, { cull: (n, f) => f < 2 && n.key === def.key });
       return;
     case 'door':

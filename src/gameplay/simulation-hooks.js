@@ -75,6 +75,7 @@ export const CROPS = {
   culture_carottes: { chance: 1 / 3 },
   culture_pommes_de_terre: { chance: 1 / 3 },
   culture_betteraves: { chance: 1 / 6 },
+  culture_riz: { chance: 1 / 4 },
   // Pieds de citrouille et de pastèque : une fois mûrs, ils font pousser un fruit à côté d'eux.
   pied_citrouille: { chance: 1 / 4, fruit: 'citrouille' },
   pied_pasteque: { chance: 1 / 4, fruit: 'pasteque' },
@@ -239,22 +240,31 @@ export function cactusCanStay(world, x, y, z) {
     && !isSolid(world.getBlock(x, y, z + 1)) && !isSolid(world.getBlock(x, y, z - 1));
 }
 
-for (const [key, canStay] of [['canne_a_sucre', caneCanStay], ['cactus', cactusCanStay]]) {
+/** Le bambou tient sur un autre bambou ou sur une terre (herbe, terre, podzol, mousse…). */
+export const MAX_BAMBOO_HEIGHT = 12;
+const BAMBOO_SOILS = new Set(['bloc_herbe', 'terre', 'terre_sterile', 'podzol', 'terre_racinee', 'bloc_mousse', 'boue', 'sable', 'gravier']);
+export function bambooCanStay(world, x, y, z) {
+  const below = keyAt(world, x, y - 1, z);
+  return below === 'bambou' || BAMBOO_SOILS.has(below);
+}
+
+for (const [key, canStay, maxHeight] of [['canne_a_sucre', caneCanStay, MAX_STALK_HEIGHT], ['cactus', cactusCanStay, MAX_STALK_HEIGHT], ['bambou', bambooCanStay, MAX_BAMBOO_HEIGHT]]) {
+  if (!BASES[key]) continue;
   const maxAge = Math.max(...BASES[key].states.age);
 
   registerPlacement(key, (ctx) => (canStay(ctx.world, ctx.x, ctx.y, ctx.z) ? [{ x: ctx.x, y: ctx.y, z: ctx.z, num: ctx.num }] : null));
 
   // Seul le bloc du haut pousse : son âge monte à chaque tick aléatoire, puis un nouveau bloc
-  // apparaît au-dessus, jusqu'à 3 de haut.
+  // apparaît au-dessus, jusqu'à 3 de haut (12 pour le bambou, qui pousse vite).
   // (L'eau retirée à côté du sol n'est pas voisine de la canne : c'est ce tick qui la fait tomber.)
   registerRandomTick(key, ({ world, x, y, z, num }) => {
     if (!canStay(world, x, y, z)) { destroy(world, x, y, z); return; }
     if (world.getBlock(x, y + 1, z) !== BLOCK.AIR) return;
     let height = 1;
-    while (height < MAX_STALK_HEIGHT && keyAt(world, x, y - height, z) === key) height++;
-    if (height >= MAX_STALK_HEIGHT) return;
+    while (height < maxHeight && keyAt(world, x, y - height, z) === key) height++;
+    if (height >= maxHeight) return;
     const age = stateOf(num).age;
-    if (age < maxAge) { world.setBlock(x, y, z, withState(num, { age: age + 1 })); return; }
+    if (age < maxAge) { world.setBlock(x, y, z, withState(num, { age: Math.min(maxAge, age + (key === 'bambou' ? 4 : 1)) })); return; }
     world.setBlock(x, y, z, withState(num, { age: 0 }));
     if (key !== 'cactus' || cactusCanStay(world, x, y + 1, z)) world.setBlock(x, y + 1, z, BASES[key].first);
   });

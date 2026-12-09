@@ -752,6 +752,39 @@
    "plants": "culture_ble"
   },
   {
+   "key": "grains_riz",
+   "kind": "seed",
+   "stack": 64,
+   "icon": {
+    "shape": "seeds",
+    "color": "#e8dfb8"
+   },
+   "plants": "culture_riz"
+  },
+  {
+   "key": "riz",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "wheat",
+    "color": "#e2cf7a"
+   }
+  },
+  {
+   "key": "bol_riz",
+   "kind": "food",
+   "stack": 1,
+   "food": {
+    "hunger": 6,
+    "saturation": 7.2,
+    "returns": "bol"
+   },
+   "icon": {
+    "shape": "bowl",
+    "color": "#f4f0e4"
+   }
+  },
+  {
    "key": "ble",
    "kind": "material",
    "stack": 64,

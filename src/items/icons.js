@@ -757,6 +757,21 @@ function cropSprite(p, def, r) {
       p.disc(11, ripe ? 6 : top + 5, 1.2 + t * 1.4, leafC, 1 + t);
       return p.d;
     }
+    case 'culture_riz': {
+      // Riz : touffes de feuilles fines et vertes ; mûr, des panicules dorées qui retombent.
+      const h = 3 + Math.round(t * 10);
+      for (let i = 0; i < 6; i++) {
+        const x = 2 + i * 2.4, lean = (i % 2 ? 1 : -1) * (0.5 + r());
+        const hh = Math.max(2, h - Math.floor(r() * 3));
+        p.line(x, 15, x + lean, 15 - hh, (u) => sh(ripe ? [150, 170, 70] : GREEN_L, 0.75 + u * 0.4));
+        if (t > 0.55) {
+          const tx = Math.round(x + lean), ty = 15 - hh;
+          const head = ripe ? c : [200, 210, 120];
+          for (let k = 0; k < 4; k++) p.set(tx + (lean > 0 ? 1 : -1) * Math.ceil(k / 2), ty + k, sh(head, 1.15 - k * 0.1));
+        }
+      }
+      return p.d;
+    }
     case 'culture_verrue_ardente': {
       // Verrue ardente : bourgeons charnus qui gonflent et rougissent avec l'âge.
       const age = st.age ?? 0;
@@ -940,6 +955,26 @@ function stylePixel(def, fi, x, y, col, k, flat) {
     const qx = (px % 8) - 4.5, qy = (py % 8) - 4.5;
     const t = Math.max(0.35, Math.min(1, 1.2 - Math.hypot(qx, qy) / 3.6));
     return [col.map((c, i) => c * 0.82 + ([1, 0.98, 0.9][i] - c * 0.82) * t), 1];
+  }
+  if (P === 'polished' && st === 2) { // paroi de papier
+    if ([0, 15, 5, 10].includes(px) || [0, 15, 5, 10].includes(py)) return [[0.4, 0.26, 0.15], px === 0 || py === 15 ? 1.15 : g];
+    return [col, g];
+  }
+  if (P === 'polished' && st === 3) return [col, g * (px === 3 || px === 4 ? 1.2 : px === 0 || px === 15 ? 0.78 : 1)]; // bois laqué
+  if (P === 'brick' && st === 1) { // tuiles de toit
+    const tx = px % 4, ty = py % 8;
+    const d = (tx === 0 ? 0.62 : tx === 1 ? 1.18 : tx === 2 ? 1.06 : 0.86) * (ty === 0 ? 0.7 : ty === 1 ? 1.12 : 1);
+    return [col, d * g];
+  }
+  if (P === 'wool' && st === 1) { // tatami
+    if (top ? px <= 1 || px >= 14 : py >= 13) return [[0.16, 0.28, 0.2], g];
+    return [col, (py % 2 === 0 ? 0.9 : 1.06) * g];
+  }
+  if (P === 'cactus' && st === 1) { // bambou
+    if (top) return [col, Math.max(Math.abs(px - 7.5), Math.abs(py - 7.5)) < 1.6 ? 0.5 : g];
+    if (py === 0) return [col, 0.62];
+    if (py === 1) return [[0.8, 0.82, 0.48], 1.1];
+    return [col, g * (px === 7 ? 1.12 : 1)];
   }
   if (P === 'polished') {
     const asph = [0.21, 0.21, 0.23];

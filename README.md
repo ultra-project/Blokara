@@ -160,8 +160,24 @@ la surface, toujours au sec et à l'écart des villages.
 | **Puits de mine** | Chevalement en bois (poteaux, poutres, poulie et lanterne) au-dessus d'un puits de 3×3 équipé d'une échelle, qui descend entre Y = −20 et Y = 30 jusqu'à un réseau de galeries étayées : **rails** au milieu, filons dans les parois (diamant possible en profondeur), coffres. Un coffre de mineur attend à côté du chevalement |
 
 Il y a à peu près une carrière et un puits de mine tous les 500 blocs (selon le relief). **`/localiser carriere`**
-(ou `puits`, `mine`, `village`, `donjon`) donne les coordonnées de la plus proche. Code :
+(ou `puits`, `mine`, `village`, `donjon`, `temple`) donne les coordonnées de la plus proche. Code :
 `src/world/structures/quarries.js` ; tests : `tests/carrieres.test.js`.
+
+## Mise à jour Asie
+
+Villages, temples et matériaux d'inspiration chinoise et japonaise (noms et constructions originaux).
+
+| Contenu | Détail |
+| --- | --- |
+| **Temples** | Un par région de 32×32 chunks environ, dans les bosquets de cerisiers, prairies alpines, forêts et jungle. Esplanade de pierre surélevée avec muret, escalier au sud, bassins aux nénuphars, lanternes de pierre et bambous autour. Deux styles : la **pagode** (3 à 5 étages de papier et de laque, avant-toits de tuiles de jade ou d'ardoise aux coins relevés, lanternes sous les coins, échelle autour d'un pilier central, flèche dorée) et le **sanctuaire** (cour de gravier, allée sous trois portiques laqués, salle surélevée à tatamis sous un grand toit d'ardoise). **Coffre d'offrandes** : riz, bols de riz, papier, lanternes, bambou, émeraudes, or, livres, pousses de cerisier |
+| **Villages « asie »** | Dans les bosquets de cerisiers, prairies alpines et jungle : maisons aux murs de papier entre des poteaux laqués, sol en tatamis, toits de tuiles d'ardoise aux coins relevés, **rizières** irriguées, lanternes de papier sur poteaux laqués, un portique au bout de chaque rue |
+| **Bambou** | Bambouseraies dans la jungle et les cerisiers. Tige fine qui pousse vite jusqu'à 12 blocs, sur la terre ou l'herbe. 4 bambous → 2 planches de bambou (escaliers, dalle ; comptent comme des planches) |
+| **Blocs** | Tuiles d'ardoise et de jade (briques + colorant gris ou vert), avec escaliers et dalles ; bois laqué rouge (8 planches + colorant rouge) et barrière laquée ; paroi de papier (bâtons + papier) ; tatami (4 riz) ; lanterne de papier rouge (papier, torche, colorant rouge), posée ou suspendue |
+| **Riz** | Grains de riz (temples, rizières des villages) à planter sur terre labourée ; récolte : riz et grains. 3 riz + bol → **bol de riz** |
+
+**`/localiser temple`** (ou `pagode`, `sanctuaire`) donne le plus proche. Les nouvelles textures sont des variantes de
+motifs existants (le shader en est à 64 motifs au plus). Code : `src/world/structures/asie.js`, style « asie » de
+`src/world/structures/village.js` ; tests : `tests/asie.test.js`.
 
 ## Contenu « nature »
 
