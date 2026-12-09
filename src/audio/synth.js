@@ -979,6 +979,36 @@ export function chestSlamSound(ctx, out, t, { style = 0, force = 4 } = {}) {
   return 0.9;
 }
 
+// --- Établi ----------------------------------------------------------------------------------------------
+
+/** Coup de marteau sur l'établi : choc sourd du plateau, claquement de l'acier, petit tintement. */
+export function workbenchHitSound(ctx, out, t, { force = 1 } = {}) {
+  const k = Math.min(1.3, 0.4 + force * 0.7);
+  sweepOsc(ctx, t, 'sine', rand(190, 220), 70, 0.14).connect(envAD(ctx, t, 0.001, 0.13, 0.55 * k)).connect(out);
+  noise(ctx, t, 0.06, 'pink').connect(filter(ctx, 'bandpass', rand(700, 900), 1.2)).connect(envAD(ctx, t, 0.001, 0.05, 0.45 * k)).connect(out);
+  noise(ctx, t, 0.025).connect(filter(ctx, 'highpass', 3000, 0.8)).connect(envAD(ctx, t, 0.0005, 0.02, 0.28 * k)).connect(out);
+  ping(ctx, out, t + 0.002, rand(2900, 3300), 0.12, 0.05 * k);
+  if (force > 1) ping(ctx, out, t + 0.002, rand(1900, 2100), 0.25, 0.05, 'triangle');
+  return 0.35;
+}
+
+/** Objets fabriqués qui jaillissent de l'établi : souffle qui monte, arpège clair. */
+export function workbenchCraftSound(ctx, out, t) {
+  const air = filter(ctx, 'bandpass', 600, 0.9);
+  air.frequency.setValueAtTime(600, t);
+  air.frequency.exponentialRampToValueAtTime(3200, t + 0.35);
+  noise(ctx, t, 0.4, 'pink').connect(air).connect(envASR(ctx, t, 0.08, 0.1, 0.22, 0.12)).connect(out);
+  [72, 76, 79, 84].forEach((m, i) => ping(ctx, out, t + 0.04 + i * 0.055, 440 * 2 ** ((m - 69) / 12), 0.5, 0.06, 'triangle'));
+  return 0.8;
+}
+
+/** Résultat pris dans la grille de fabrication : petit « toc » de bois. */
+export function craftTakeSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'sine', rand(330, 380), 160, 0.06).connect(envAD(ctx, t, 0.001, 0.06, 0.25)).connect(out);
+  noise(ctx, t, 0.03, 'pink').connect(filter(ctx, 'bandpass', 1400, 1.5)).connect(envAD(ctx, t, 0.001, 0.025, 0.18)).connect(out);
+  return 0.15;
+}
+
 // --- Commerce ---------------------------------------------------------------------------------------------
 
 /** Échange conclu : « hmm » satisfait du villageois, tintement d'émeraudes qui s'entrechoquent. */
