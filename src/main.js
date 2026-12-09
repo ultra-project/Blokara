@@ -376,6 +376,9 @@ events.on('veilleur:curse', () => showCurseFlash());
 // Potions lancées et fusées de feu d'artifice (gameplay/throwables.js).
 const throwables = new Throwables({ world, player, entities, scene, THREE });
 events.on('map:open', () => { if (!worldMap.isOpen) worldMap.open(); });
+// Cartes d'exploration (gameplay/cartes.js) : chemin tracé et croix tamponnée sur la carte du monde.
+events.on('map:explore', (e) => { if (!worldMap.isOpen) worldMap.open(); worldMap.showTarget(e); });
+events.on('map:nothing', (e) => hud.toast(`Aucun lieu « ${e.name} » assez proche pour cette carte`, 'warn'));
 // Étiquette (gameplay/attelage.js) : on écrit le nom de la créature ; laisses dessinées en cubes tressés.
 const nameTagEditor = new NameTagEditor();
 nameTagEditor.onClose = () => { if (!player.dead) player.lock(); };
