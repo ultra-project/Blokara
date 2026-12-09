@@ -4,7 +4,7 @@ import { PATTERNS, BLOCK_COUNT } from '../world/blocks.js';
 import { SPRITE_TILE, SPRITE_COUNT } from '../world/mesher.js';
 import { spritePixels } from '../items/icons.js';
 import { EXPLOSIVE_GLSL } from '../items/explosiveTexture.js';
-import { texAtlasPixels, TEX_VARIANT, TEX_ROLES, TEX_DRAWS } from '../world/blockTextures.js';
+import { texAtlasPixels, texAtlasSize, TEX_VARIANT, TEX_ROLES, TEX_DRAWS } from '../world/blockTextures.js';
 
 // Constantes GLSL générées depuis la liste des motifs (blocks.js) : P_STONE, P_GRASS…
 const PATTERN_DEFINES = PATTERNS.map((p, i) => `#define P_${p.toUpperCase()} ${i}.0`).join('\n');
@@ -59,13 +59,24 @@ function createSpriteAtlas() {
   return tex;
 }
 
-/** Atlas des textures peintes (world/blockTextures.js) : 64 tuiles de 16×16 par ligne. */
+/**
+ * Atlas des textures peintes (world/blockTextures.js) : 64 tuiles de 16×16 par ligne. Peint dans un
+ * worker (texAtlasWorker.js) pendant que les premiers chunks se génèrent ; sans worker, sur place.
+ */
 function createBlockTexAtlas() {
-  const { data, width, height } = texAtlasPixels();
-  const tex = new THREE.DataTexture(data, width, height, THREE.RGBAFormat);
+  const { width, height } = texAtlasSize();
+  const tex = new THREE.DataTexture(new Uint8Array(width * height * 4), width, height, THREE.RGBAFormat);
   tex.magFilter = tex.minFilter = THREE.NearestFilter;
   tex.generateMipmaps = false;
-  tex.needsUpdate = true;
+  const fill = (data) => { tex.image.data.set(data); tex.needsUpdate = true; };
+  let worker = null;
+  try {
+    if (typeof Worker !== 'undefined') worker = new Worker(new URL('../world/texAtlasWorker.js', import.meta.url), { type: 'module' });
+  } catch { worker = null; }
+  if (worker) {
+    worker.onmessage = (e) => { fill(e.data); worker.terminate(); };
+    worker.onerror = () => { worker.terminate(); fill(texAtlasPixels().data); };
+  } else fill(texAtlasPixels().data);
   return tex;
 }
 
@@ -123,6 +134,17 @@ const GLSL_FRAG_COMMON = /* glsl */ `
     float tile = (variant - ${TEX_VARIANT}.0) * ${TEX_DRAWS}.0 + draw;
     float row = floor(tile / 64.0 + 0.004);
     return texelFetch(uBlockTex, ivec2(int(tile - row * 64.0) * 16 + int(p.x), int(row) * 16 + int(p.y)), 0).rgb;
+  }
+  /** Opacité du même texel : < 0,5 ajouré (verre, grilles, fenêtres) ; < 0,98 visible sans ombre portée. */
+  float blockTexA(float variant, float draw, vec2 p) {
+    float tile = (variant - ${TEX_VARIANT}.0) * ${TEX_DRAWS}.0 + draw;
+    float row = floor(tile / 64.0 + 0.004);
+    return texelFetch(uBlockTex, ivec2(int(tile - row * 64.0) * 16 + int(p.x), int(row) * 16 + int(p.y)), 0).a;
+  }
+  /** Tirage (0..${TEX_DRAWS - 1}) d'une face peinte, choisi par bloc et par face. */
+  float blockTexDraw(vec3 wpos, vec3 n) {
+    vec3 bp = floor(wpos - n * 0.01);
+    return min(floor(hash21(bp.xz * 1.31 + bp.y * vec2(0.71, 1.93) + n.xz * 3.7 + n.y * 5.3) * ${TEX_DRAWS}.0), ${TEX_DRAWS - 1}.0);
   }
   vec4 spriteTexel(float tile, vec2 uv) {
     vec2 px = clamp(floor(uv * 16.0), 0.0, 15.0);
@@ -189,6 +211,7 @@ const GLSL_FRAG_COMMON = /* glsl */ `
     }
     vec2 plane = facePlane(wpos - n * 0.01, n);
     vec2 p = floor(fract(plane) * 16.0);
+    if (pat == P_NONE && variant >= ${TEX_VARIANT}.0) return blockTexA(variant, blockTexDraw(wpos, n), p) < 0.5;
     if (pat == P_LEAVES) return hash21(floor(plane * 16.0) / 16.0 + 31.7) > 0.84;
     if (pat == P_GLASS) return variant < 0.5 && !glassPixel(p);
     if (pat == P_LADDER) {
@@ -360,10 +383,15 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           if (dFace > 3.5 && spriteTexel(dVar, vSprite).a < 0.5) discard;
           if (dPat == P_GLASS || dPat == P_FIRE) discard; // le verre et les flammes ne font pas d'ombre
           if (patternHole(dPat, dVar, dFace, vWorldPos, vFaceNormal)) discard;
+          // Verre peint : visible, mais la lumière le traverse.
+          if (dPat == P_NONE && dVar >= ${TEX_VARIANT}.0 && dFace < 3.5) {
+            vec2 dp = floor(fract(facePlane(vWorldPos - vFaceNormal * 0.01, vFaceNormal)) * 16.0);
+            if (blockTexA(dVar, blockTexDraw(vWorldPos, vFaceNormal), dp) < 0.98) discard;
+          }
         }
       `);
   };
-  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v4' + key;
+  depthMaterial.customProgramCacheKey = () => 'blokara-terrain-depth-v5' + key;
   material.onBeforeRender = (renderer, scene, camera, geometry, object) => {
     if (object.customDepthMaterial !== depthMaterial) object.customDepthMaterial = depthMaterial;
   };
@@ -1844,9 +1872,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
 
           if (bPat == P_NONE && bVar >= ${TEX_VARIANT}.0) {
             // Texture peinte (world/blockTextures.js) : un des 4 tirages, choisi par bloc et par face.
-            vec3 bp = floor(vWorldPos - vFaceNormal * 0.01);
-            float draw = floor(hash21(bp.xz * 1.31 + bp.y * vec2(0.71, 1.93) + vFaceNormal.xz * 3.7 + vFaceNormal.y * 5.3) * ${TEX_DRAWS}.0);
-            col = blockTexel(bVar, min(draw, ${TEX_DRAWS - 1}.0), p);
+            col = blockTexel(bVar, blockTexDraw(vWorldPos, vFaceNormal), p);
             detail = 1.0;
           } else if (bPat == P_STONE) {
             detail *= 0.86 + 0.28 * coarse;

@@ -26,7 +26,7 @@
 import { STATION_MODELS, LYRETTE_CONN, STATION_VARIANT, stationRole, stationOffset, stationEndsX, stationBoxes } from './stationModels.js';
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS, BLOCK_STYLE } from './blocks.js';
 import { CATCH } from './flammability.js';
-import { TEX_SET, texVariant } from './blockTextures.js';
+import { TEX_SET, TEX_ROLE, texVariant, texRoleVariant } from './blockTextures.js';
 const PATTERN_COUNT = PATTERNS.length;
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
@@ -994,6 +994,17 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       const b = modelBoxes(def)[0];
       const big = b[6] === 'z' ? [4, 5] : b[6] === 'x' ? [2, 3] : [0, 1];
       const panel = def.model === 'trapdoor' ? 3 : st.half === 'upper' ? 1 : 0;
+      if (TEX_SET[def.num] >= 0) {
+        // Texture peinte (portes et trappes en cuivre) : rôle « dessus » = haut de porte ou trappe,
+        // « dessous » = bas de porte, « côté » = chant.
+        const role = panel === 0 ? TEX_ROLE.bottom : TEX_ROLE.top;
+        pushBox(t, def, x, y, z, b, tint, {
+          pattern: 0,
+          variant: (f) => texRoleVariant(def.num, f === big[0] || f === big[1] ? role : TEX_ROLE.side),
+          cull: def.model === 'door' ? (n, f) => f < 2 && n.key === def.key : undefined,
+        });
+        return;
+      }
       pushBox(t, def, x, y, z, b, tint, {
         variant: (f) => (f === big[0] || f === big[1] ? panel : 2) + 4 * WOOD[def.num],
         cull: def.model === 'door' ? (n, f) => f < 2 && n.key === def.key : undefined,
@@ -1003,10 +1014,15 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
     case 'pane': {
       // Verre : 0 vitre, 1 chant (cadre plein). Barreaux (motif « metal ») : 1 barreaux, 2 chant.
       const bars = def.pattern !== 'glass';
+      const tex = TEX_SET[def.num] >= 0; // vitre peinte : verre sur les grandes faces, chant plein (rôle « face avant »)
       const conn = connectionMask(def, (dx, dy, dz) => at(x + dx, y + dy, z + dz));
       for (const b of modelBoxes(def, conn)) {
         const big = b[6] === 'z' ? 2 : 4;
-        pushBox(t, def, x, y, z, b, tint, {
+        pushBox(t, def, x, y, z, b, tint, tex ? {
+          pattern: 0,
+          variant: (f) => texRoleVariant(def.num, f === big || f === big + 1 ? TEX_ROLE.side : TEX_ROLE.front),
+          cull: SAME_MODEL(def),
+        } : {
           variant: (f) => (f === big || f === big + 1 ? (bars ? 1 : 0) : (bars ? 2 : 1)),
           cull: SAME_MODEL(def),
         });

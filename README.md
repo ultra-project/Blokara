@@ -268,6 +268,17 @@ données : `src/data/recipes-voltite.json` ; tests : `tests/voltite.test.js`.
 
 Code : `src/gameplay/blocs.js` (hache, patine, coraux, éponge) ; tests : `tests/blocs.test.js`.
 
+## Textures des blocs de construction
+
+Les 378 blocs de la catégorie « Construction » ont des textures peintes pixel par pixel (`src/world/buildingTextures.js`),
+au plus près des vrais matériaux : pierres polies en dalles chanfreinées avec leur grain (cristaux du granite, feuilletage
+de l'ardoisombre), briques aux joints creusés et coins écornés, fissures, mousse qui part des joints, pavés arrondis,
+motifs sculptés en creux (méandre, soleil, masque…), béton coulé et bullé, béton en poudre granuleux, terre cuite marbrée,
+grès stratifié, tuiles canal et ardoises, verre à reflets, cuivre martelé puis taillé, sculpté, en grille, en porte et en
+trappe, à chaque stade de patine (coulures de vert-de-gris) et ciré (reflets). Escaliers, dalles, murets et vitres reprennent
+la texture de leur bloc. Seuls les escaliers, dalles et murets de pierre et de pierre noire gardent le motif du terrain,
+pour rester raccord avec la roche du monde. L'atlas est peint dans un worker (`src/world/texAtlasWorker.js`).
+
 ## Objets génériques
 
 | Famille | Détail |
