@@ -34,6 +34,12 @@
 //   blockLightMax               n'apparaît pas si la lumière de bloc dépasse cette valeur
 //   avoids                      clé du bloc qu'elle fuit (sanglier : champylium biscornu)
 //   followRange                 portée de repérage propre à l'espèce (spectre : 48 blocs)
+//   zombifiesTo                 hors de la Fournaise, se change au bout de 15 s en cette espèce zombifiée
+//   undead                      mort-vivant (chevaux, dromadaire momie…) : ni nourriture ni reproduction
+//   curable                     villageois zombie : espèce rendue par la guérison (faiblesse + pomme dorée)
+//   weakens                     squelette des sables : secondes de faiblesse infligées par flèche
+//   young                       hostile qui peut être petit (sanglier zombifié né d'un petit sanglier ardent)
+//   swarms                      lépisme : blessé, il réveille les lépismes cachés dans la roche infestée voisine
 //
 // Créatures d'Élise (dimension du droit : ville moderne, palais de justice, cour internationale) :
 //   elise                       n'apparaît que dans Élise (et ni les créatures de surface ni celles de la Fournaise là-bas)
@@ -70,6 +76,9 @@ export const SPECIES = {
   perroquet: { hp: 6, width: 0.4, height: 0.7, speed: 1.1, runSpeed: 2.6, eye: 0.6, slowFall: true, flutters: true, flySpeed: 3.2 },
   tortue: { hp: 30, width: 0.9, height: 0.5, speed: 0.6, runSpeed: 1.1, eye: 0.35, amphibious: true, swimSpeed: 2.2 },
   villageois: { hp: 20, width: 0.6, height: 1.9, speed: 1.1, runSpeed: 3.0, eye: 1.65, category: 'villager' },
+  // Marchand ambulant : vient de loin avec deux lamas en longe, vend des curiosités, repart au bout de 40 minutes.
+  marchand_ambulant: { hp: 20, width: 0.6, height: 1.95, speed: 1.1, runSpeed: 3.2, eye: 1.65, category: 'villager', trader: true },
+  lama_marchand: { hp: 20, width: 0.9, height: 1.9, speed: 1.3, runSpeed: 3.6, eye: 1.8, food: 'botte_foin', safeFall: 4 },
   // Faune des bois, des rives et des prés (contenu « nature »).
   cerf: { hp: 14, width: 0.8, height: 1.6, speed: 1.4, runSpeed: 5.0, eye: 1.45, shy: 9, food: 'baies_sauvages', safeFall: 5 },
   canard: {
@@ -87,21 +96,33 @@ export const SPECIES = {
   // Faune réelle (chantier « créatures ») : animaux de ferme, de compagnie et sauvages.
   cheval: { hp: 22, width: 1.3, height: 1.6, speed: 1.8, runSpeed: 5.5, eye: 1.5, grazes: true, food: 'pomme', safeFall: 4 },
   ane: { hp: 18, width: 1.2, height: 1.4, speed: 1.5, runSpeed: 4.4, eye: 1.3, grazes: true, food: 'carotte' },
+  // Mule : née d'un cheval et d'une ânesse (ou l'inverse), stérile ; se selle et se monte.
+  mule: { hp: 20, width: 1.25, height: 1.5, speed: 1.6, runSpeed: 5.0, eye: 1.4, grazes: true, safeFall: 4, hybrid: true },
   chat: { hp: 10, width: 0.5, height: 0.6, speed: 1.4, runSpeed: 4.6, eye: 0.45, shy: 4, food: 'morue_crue', safeFall: 8 },
+  // Ocelot : chat sauvage de la jungle, très farouche ; nourri de poisson cru, il finit par faire confiance.
+  ocelot: { hp: 10, width: 0.5, height: 0.6, speed: 1.5, runSpeed: 5.2, eye: 0.45, shy: 10, food: 'morue_crue', safeFall: 8, trusts: ['morue_crue', 'saumon_cru'] },
   panda: { hp: 20, width: 1.2, height: 1.2, speed: 0.8, runSpeed: 2.2, eye: 0.9, food: 'canne_a_sucre', babyChance: 0.2 },
   tatou: { hp: 12, width: 0.6, height: 0.5, speed: 1.0, runSpeed: 2.6, eye: 0.3, shy: 6, food: 'oeil_araignee' },
   dromadaire: { hp: 32, width: 1.6, height: 2.3, speed: 1.3, runSpeed: 3.6, eye: 2.1, food: 'cactus', safeFall: 4 },
   lama: { hp: 20, width: 0.9, height: 1.9, speed: 1.3, runSpeed: 3.6, eye: 1.8, food: 'botte_foin', safeFall: 4 },
   grenouille: { hp: 8, width: 0.5, height: 0.4, speed: 0.9, runSpeed: 2.4, eye: 0.3, hops: true, amphibious: true, swimSpeed: 2.0, food: 'boule_slime', safeFall: 6 },
+  // Têtard : larve de grenouille, ne vit que dans l'eau ; se métamorphose en grenouille au bout de 20 minutes.
+  tetard: { hp: 6, width: 0.3, height: 0.25, speed: 0.9, runSpeed: 2.2, eye: 0.1, swims: true, category: 'water', metamorph: 'grenouille', grows: 'boule_slime' },
   abeille: {
     hp: 10, width: 0.4, height: 0.4, speed: 1.0, runSpeed: 2.6, eye: 0.25, flutters: true, flutterChance: 0.08,
     flySpeed: 2.4, slowFall: true, safeFall: Infinity, food: 'coquelicot',
   },
   // --- Aquatiques et ambiantes ----------------------------------------------------------------
   poisson: { hp: 3, width: 0.4, height: 0.3, speed: 1.2, runSpeed: 3.2, eye: 0.15, swims: true, category: 'water' },
+  saumon: { hp: 3, width: 0.45, height: 0.35, speed: 1.4, runSpeed: 3.6, eye: 0.15, swims: true, category: 'water' },
+  poisson_tropical: { hp: 3, width: 0.35, height: 0.32, speed: 1.1, runSpeed: 3.0, eye: 0.15, swims: true, category: 'water' },
+  // Poisson-globe : se gonfle d'eau, hérissé d'épines, quand on l'approche ; son contact empoisonne.
+  poisson_globe: { hp: 3, width: 0.45, height: 0.45, speed: 0.7, runSpeed: 1.6, eye: 0.2, swims: true, category: 'water', puffs: true, poisons: 6 },
   dauphin: { hp: 10, width: 0.9, height: 0.6, speed: 2.4, runSpeed: 5.0, eye: 0.4, swims: true, category: 'water' },
   axolotl: { hp: 14, width: 0.6, height: 0.4, speed: 1.0, runSpeed: 2.6, eye: 0.2, swims: true, category: 'water' },
   calmar: { hp: 10, width: 0.7, height: 0.7, speed: 0.8, runSpeed: 2.4, eye: 0.35, swims: true, category: 'water' },
+  // Calmar luisant : ses taches brillent dans le noir des grottes inondées ; touché, il s'éteint un moment.
+  calmar_luisant: { hp: 10, width: 0.7, height: 0.7, speed: 0.8, runSpeed: 2.4, eye: 0.35, swims: true, category: 'water', glows: true },
   // Faune marine : cétacés, poissons, invertébrés et animaux des rivages.
   beluga: { hp: 14, width: 1.0, height: 0.75, speed: 1.8, runSpeed: 4.0, eye: 0.45, swims: true, category: 'water' },
   orque: { hp: 30, width: 1.3, height: 1.0, speed: 2.0, runSpeed: 4.8, eye: 0.6, swims: true, category: 'water' },
@@ -199,6 +220,45 @@ export const SPECIES = {
     hp: 20, width: 0.6, height: 1.9, hostile: true, speed: 1.2, runSpeed: 3.2, eye: 1.65, burns: true,
     ranged: true, attackInterval: 1.8, chills: 4,
   },
+  // --- Lot 6b : morts-vivants et variantes ------------------------------------------------------------
+  // Chevaux morts-vivants : paisibles, ils sortent de terre la nuit dans les grandes étendues ; on peut les
+  // seller et les monter (`undead` : le soleil ne les brûle pas, mais ils ne se nourrissent ni ne se reproduisent).
+  cheval_zombie: {
+    hp: 15, width: 1.3, height: 1.6, speed: 1.5, runSpeed: 4.6, eye: 1.5, category: 'hostile', undead: true, safeFall: 4,
+  },
+  cheval_squelette: {
+    hp: 15, width: 1.3, height: 1.6, speed: 1.7, runSpeed: 5.2, eye: 1.5, category: 'hostile', undead: true, safeFall: 6,
+    amphibious: true, swimSpeed: 3.2,
+  },
+  // Villageois zombie : garde son métier ; affaibli (potion de faiblesse) puis nourri d'une pomme dorée, il guérit.
+  villageois_zombie: {
+    hp: 20, width: 0.6, height: 1.9, hostile: true, speed: 1.1, runSpeed: 3.2, eye: 1.62, burns: true, undead: true,
+    melee: 3, attackInterval: 1.0, curable: 'villageois',
+  },
+  // Araignée venimeuse : petite araignée bleu nuit des galeries de mines, sa morsure empoisonne.
+  araignee_venimeuse: {
+    hp: 12, width: 0.7, height: 0.5, hostile: true, dayNeutral: true, speed: 1.8, runSpeed: 4.6, eye: 0.35,
+    melee: 2, attackInterval: 1.0, climbs: true, leaps: true, safeFall: 12, poisons: 7, modelScale: 0.62,
+  },
+  // Lépisme : insecte argenté qui se cache dans la roche infestée ; blessé, il réveille ses voisins.
+  lepisme: {
+    hp: 8, width: 0.4, height: 0.3, hostile: true, speed: 1.6, runSpeed: 4.0, eye: 0.15, melee: 1, attackInterval: 0.8,
+    swarms: true,
+  },
+  // Squelettes de biome : celui des marais, couvert de mousse et de champignons, tire des flèches
+  // empoisonnées ; celui des sables, blanchi et craquelé par le soleil, tire des flèches qui affaiblissent.
+  squelette_marais: {
+    hp: 16, width: 0.6, height: 1.9, hostile: true, speed: 1.2, runSpeed: 3.2, eye: 1.65, burns: true,
+    ranged: true, attackInterval: 2.0, poisons: 4,
+  },
+  squelette_sables: {
+    hp: 16, width: 0.6, height: 1.9, hostile: true, speed: 1.2, runSpeed: 3.2, eye: 1.65,
+    ranged: true, attackInterval: 2.0, weakens: 8,
+  },
+  // Dromadaire momie : monture morte-vivante du désert, sortie des sables la nuit ; se selle et se monte.
+  dromadaire_momie: {
+    hp: 32, width: 1.6, height: 2.3, speed: 1.2, runSpeed: 3.4, eye: 2.1, category: 'hostile', undead: true, safeFall: 4,
+  },
   // Brigand : bandit des grands chemins, armé d'un arc.
   brigand: {
     hp: 24, width: 0.6, height: 1.9, hostile: true, speed: 1.3, runSpeed: 3.4, eye: 1.62, ranged: true,
@@ -217,7 +277,7 @@ export const SPECIES = {
   // --- Fournaise -------------------------------------------------------------------------------
   groinard: {
     hp: 16, width: 0.6, height: 1.95, speed: 1.2, runSpeed: 3.6, eye: 1.7, nether: true, category: 'hostile',
-    neutral: true, piglin: true, melee: 5, attackInterval: 1.0, pack: true, blockLightMax: 11,
+    neutral: true, piglin: true, melee: 5, attackInterval: 1.0, pack: true, blockLightMax: 11, zombifiesTo: 'groinard_zombifie',
   },
   groinard_zombifie: {
     hp: 20, width: 0.6, height: 1.95, speed: 1.0, runSpeed: 3.4, eye: 1.7, nether: true, fireImmune: true,
@@ -226,7 +286,7 @@ export const SPECIES = {
   sanglier_ardent: {
     hp: 40, width: 1.3, height: 1.4, hostile: true, speed: 1.2, runSpeed: 3.8, eye: 1.0, nether: true,
     melee: 6, attackInterval: 1.5, charges: true, food: 'champignon_carmin', babyChance: 0.2, avoids: 'champylium_biscornu',
-    blockLightMax: 11,
+    blockLightMax: 11, zombifiesTo: 'sanglier_zombifie',
   },
   flambeur: {
     hp: 20, width: 0.7, height: 1.8, hostile: true, speed: 1.0, runSpeed: 2.6, eye: 1.5, nether: true, fireImmune: true,
@@ -243,6 +303,16 @@ export const SPECIES = {
   spectre: {
     hp: 10, width: 3.6, height: 3.6, hostile: true, speed: 1.0, runSpeed: 2.0, eye: 2.0, nether: true, fireImmune: true,
     ghast: true, flySpeed: 1.6, attackInterval: 3.0, safeFall: Infinity, blockLightMax: 11, followRange: 48,
+  },
+  // Sanglier zombifié : sanglier ardent pourri hors de la Fournaise ; il charge tout ce qui bouge.
+  sanglier_zombifie: {
+    hp: 40, width: 1.3, height: 1.4, hostile: true, speed: 1.1, runSpeed: 3.6, eye: 1.0, fireImmune: true, undead: true,
+    melee: 6, attackInterval: 1.5, charges: true, blockLightMax: 11, young: true,
+  },
+  // Groinard barbare : garde des bastions, en cuir noir et or, hache dorée ; il n'accepte aucun troc.
+  groinard_barbare: {
+    hp: 50, width: 0.6, height: 1.95, hostile: true, speed: 1.2, runSpeed: 3.8, eye: 1.7, nether: true,
+    melee: 9, attackInterval: 1.2, blockLightMax: 11, knockbackResist: 0.3,
   },
   arpenteur: {
     hp: 20, width: 0.9, height: 1.7, speed: 1.3, runSpeed: 3.0, eye: 1.5, nether: true, fireImmune: true,
@@ -350,6 +420,9 @@ export const climateOf = (biome = '') => (COLD_BIOMES.test(biome) ? 'froid' : WA
 export const VARIANTS = {
   vache: CLIMATE, cochon: CLIMATE, poulet: CLIMATE,
   vache_champignon: [['rouge', 0.92], ['brune', 0.08]],
+  // Huit poissons des récifs, chacun avec ses vraies couleurs.
+  poisson_tropical: [['clown', 0.16], ['chirurgien', 0.14], ['papillon', 0.13], ['demoiselle', 0.14], ['mandarin', 0.08],
+    ['ange', 0.12], ['idole', 0.1], ['perroquet', 0.13]],
   mouton: SHEEP_COLORS,
   lapin: [['brun', 0.4], ['creme', 0.15], ['gris', 0.2], ['noir', 0.1], ['pie', 0.1], ['blanc', 0.05]],
   perroquet: [['rouge', 0.3], ['bleu', 0.25], ['vert', 0.25], ['jaune', 0.2]],
@@ -360,6 +433,10 @@ export const VARIANTS = {
   cheval: [['bai', 0.3], ['alezan', 0.25], ['gris', 0.2], ['noir', 0.15], ['blanc', 0.1]],
   chat: [['tigre', 0.4], ['roux', 0.25], ['noir', 0.2], ['siamois', 0.15]],
   lama: [['creme', 0.35], ['brun', 0.3], ['blanc', 0.2], ['gris', 0.15]],
+  lama_marchand: [['creme', 0.35], ['brun', 0.3], ['blanc', 0.2], ['gris', 0.15]],
+  marchand_ambulant: [['marchand', 1]],
+  villageois_zombie: [['fermier', 0.2], ['forgeron', 0.07], ['erudit', 0.07], ['armurier', 0.07], ['boucher', 0.07], ['cartographe', 0.06],
+    ['pretre', 0.06], ['pecheur', 0.08], ['flechier', 0.07], ['tanneur', 0.07], ['macon', 0.06], ['berger', 0.06], ['outilleur', 0.06]],
   grenouille: [['vert', 0.5], ['brun', 0.3], ['gris', 0.2]],
   hippocampe: [['jaune', 0.4], ['orange', 0.35], ['corail', 0.25]],
   axolotl: [['rose', 0.4], ['sauvage', 0.3], ['or', 0.25], ['bleu', 0.05]],
@@ -384,6 +461,14 @@ export function pickVariant(type, rng = Math.random, biome = '') {
   for (const [name, w] of list) { if ((r -= w) < 0) return name; }
   return list[0][0];
 }
+
+/** Croisements entre espèces voisines : cheval × âne → mule (stérile). */
+const HYBRIDS = { 'ane+cheval': 'mule' };
+const pairKey = (a, b) => (a < b ? `${a}+${b}` : `${b}+${a}`);
+/** Petit né de deux espèces différentes, ou null si elles ne se croisent pas. */
+export const hybridOf = (a, b) => HYBRIDS[pairKey(a, b)] ?? null;
+/** Deux créatures peuvent-elles s'accoupler ? Même espèce (sauf hybride stérile) ou croisement connu. */
+export const canMate = (a, b) => (a === b ? !SPECIES[a]?.hybrid : !!hybridOf(a, b));
 
 /** La robe est-elle connue pour cette espèce ? (sauvegardes) */
 export function validVariant(type, variant) {

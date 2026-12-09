@@ -859,3 +859,198 @@ export function sporeSound(ctx, out, t) {
   noise(ctx, t + 0.2, 0.7, 'pink').connect(filter(ctx, 'lowpass', 1200, 0.7)).connect(envASR(ctx, t + 0.2, 0.2, 0.2, 0.3, 0.25)).connect(out);
   return 0.95;
 }
+
+// --- Lot 6a : poisson-globe, têtard, calmar luisant ------------------------------------------------
+
+/**
+ * Poisson-globe. Gonflement : longue aspiration d'eau qui monte, « bloup » élastique et grappe de bulles.
+ * Dégonflement : pet d'eau qui retombe, en vibrato, et chapelet de bulles.
+ */
+export function puffSound(ctx, out, t, p = {}) {
+  if (p.inflate) {
+    const f = filter(ctx, 'bandpass', 600, 2);
+    f.frequency.setValueAtTime(400, t);
+    f.frequency.exponentialRampToValueAtTime(2200, t + 0.28);
+    noise(ctx, t, 0.32, 'pink').connect(f).connect(envASR(ctx, t, 0.05, 0.15, 0.1, 0.35)).connect(out);
+    sweepOsc(ctx, t + 0.22, 'sine', 160, 520, 0.14).connect(envAD(ctx, t + 0.22, 0.004, 0.16, 0.55)).connect(out);
+    for (let i = 0; i < 6; i++) bubble(ctx, out, t + 0.3 + i * rand(0.03, 0.06), rand(500, 1100), 0.18);
+    return 0.7;
+  }
+  const o = sweepOsc(ctx, t, 'sawtooth', 240, 70, 0.32);
+  const am = ctx.createGain();
+  am.gain.value = 0.6;
+  const lfo = ctx.createOscillator();
+  lfo.frequency.value = 38;
+  const depth = ctx.createGain();
+  depth.gain.value = 0.4;
+  lfo.connect(depth).connect(am.gain);
+  lfo.start(t); lfo.stop(t + 0.36);
+  o.connect(am).connect(filter(ctx, 'lowpass', 900, 1)).connect(envAD(ctx, t, 0.01, 0.3, 0.32)).connect(out);
+  for (let i = 0; i < 5; i++) bubble(ctx, out, t + 0.05 + i * rand(0.04, 0.07), rand(400, 800), 0.14);
+  return 0.6;
+}
+
+/** Métamorphose du têtard : arpège scintillant qui monte, remous, puis le premier coassement. */
+export function metamorphSound(ctx, out, t) {
+  const notes = [523, 659, 784, 1046, 1318];
+  notes.forEach((f, i) => {
+    const s = t + i * 0.09;
+    sweepOsc(ctx, s, 'triangle', f, f * 1.01, 0.3).connect(envAD(ctx, s, 0.005, 0.28, 0.16)).connect(out);
+    sweepOsc(ctx, s, 'sine', f * 2, f * 2.02, 0.2).connect(envAD(ctx, s, 0.003, 0.18, 0.05)).connect(out);
+  });
+  for (let i = 0; i < 8; i++) bubble(ctx, out, t + rand(0, 0.5), rand(500, 1200), 0.12);
+  // Coassement : deux impulsions graves et rugueuses.
+  for (let i = 0; i < 2; i++) {
+    const s = t + 0.62 + i * 0.16;
+    const o = sweepOsc(ctx, s, 'square', 150, 120, 0.12);
+    const am = ctx.createGain();
+    am.gain.value = 0.5;
+    const lfo = ctx.createOscillator();
+    lfo.frequency.value = 55;
+    const depth = ctx.createGain();
+    depth.gain.value = 0.5;
+    lfo.connect(depth).connect(am.gain);
+    lfo.start(s); lfo.stop(s + 0.15);
+    o.connect(am).connect(filter(ctx, 'bandpass', 700, 2)).connect(envAD(ctx, s, 0.008, 0.11, 0.5)).connect(out);
+  }
+  return 1.0;
+}
+
+/** Ponte de la grenouille : petits « ploc » mous qui coulent. */
+export function spawnLaidSound(ctx, out, t) {
+  for (let i = 0; i < 6; i++) bubble(ctx, out, t + i * rand(0.05, 0.1), rand(250, 500), 0.16);
+  return 0.6;
+}
+
+/** Calmar touché : jet d'encre (souffle étouffé qui gicle) et bulles. */
+export function inkSound(ctx, out, t) {
+  const f = filter(ctx, 'lowpass', 1400, 1.2);
+  f.frequency.setValueAtTime(1800, t);
+  f.frequency.exponentialRampToValueAtTime(300, t + 0.35);
+  noise(ctx, t, 0.4, 'pink').connect(f).connect(envAD(ctx, t, 0.01, 0.35, 0.45)).connect(out);
+  for (let i = 0; i < 4; i++) bubble(ctx, out, t + 0.05 + i * rand(0.04, 0.08), rand(300, 700), 0.12);
+  return 0.5;
+}
+
+// --- Commerce ---------------------------------------------------------------------------------------------
+
+/** Échange conclu : « hmm » satisfait du villageois, tintement d'émeraudes qui s'entrechoquent. */
+export function tradeSound(ctx, out, t) {
+  const o = sweepOsc(ctx, t, 'triangle', 190, 240, 0.22);
+  o.connect(filter(ctx, 'bandpass', 600, 3)).connect(envAD(ctx, t, 0.03, 0.2, 0.5)).connect(out);
+  for (let i = 0; i < 4; i++) {
+    const s = t + 0.12 + i * rand(0.05, 0.09), f = rand(2400, 3600);
+    sweepOsc(ctx, s, 'sine', f, f * 1.003, 0.25).connect(envAD(ctx, s, 0.001, 0.22, 0.12)).connect(out);
+    sweepOsc(ctx, s, 'sine', f * 2.76, f * 2.76, 0.12).connect(envAD(ctx, s, 0.001, 0.1, 0.04)).connect(out);
+  }
+  return 0.6;
+}
+
+/** Nouveau niveau : petite fanfare montante, accord final qui scintille. */
+export function levelUpSound(ctx, out, t) {
+  [392, 523, 659, 784].forEach((f, i) => {
+    const s = t + i * 0.11;
+    sweepOsc(ctx, s, 'square', f, f, 0.16).connect(filter(ctx, 'lowpass', 2400, 0.8)).connect(envAD(ctx, s, 0.005, 0.15, 0.14)).connect(out);
+  });
+  for (const f of [784, 988, 1175]) {
+    sweepOsc(ctx, t + 0.46, 'triangle', f, f * 1.004, 0.7).connect(envAD(ctx, t + 0.46, 0.01, 0.65, 0.12)).connect(out);
+  }
+  return 1.2;
+}
+
+/** Le marchand boit sa potion (glouglou) et s'évapore dans un souffle qui monte. */
+export function vanishSound(ctx, out, t) {
+  for (let i = 0; i < 4; i++) bubble(ctx, out, t + i * 0.09, rand(300, 500), 0.2);
+  const f = filter(ctx, 'bandpass', 500, 2);
+  f.frequency.setValueAtTime(500, t + 0.4);
+  f.frequency.exponentialRampToValueAtTime(4000, t + 1.1);
+  noise(ctx, t + 0.4, 0.8, 'pink').connect(f).connect(envASR(ctx, t + 0.4, 0.1, 0.3, 0.35, 0.35)).connect(out);
+  sweepOsc(ctx, t + 0.4, 'sine', 300, 1400, 0.7).connect(envAD(ctx, t + 0.4, 0.05, 0.65, 0.08)).connect(out);
+  return 1.3;
+}
+
+/** Arrivée du marchand : clochette de lama, deux coups clairs. */
+export function traderBellSound(ctx, out, t) {
+  for (let i = 0; i < 2; i++) {
+    const s = t + i * 0.32;
+    for (const [m, g] of [[1, 0.2], [2.4, 0.08], [3.9, 0.04]]) {
+      sweepOsc(ctx, s, 'sine', 1180 * m, 1180 * m, 0.9).connect(envAD(ctx, s, 0.002, 0.85, g)).connect(out);
+    }
+  }
+  return 1.6;
+}
+
+// --- Lot 6b : morts-vivants -----------------------------------------------------------------------------
+
+/** Sortie de terre : grondement sourd, mottes qui roulent, puis un râle creux. */
+export function emergeSound(ctx, out, t) {
+  const lp = filter(ctx, 'lowpass', 140, 0.9);
+  lp.frequency.setValueAtTime(140, t);
+  lp.frequency.exponentialRampToValueAtTime(520, t + 1.2);
+  noise(ctx, t, 1.6, 'brown').connect(lp).connect(envASR(ctx, t, 0.15, 0.9, 0.5, 1.1)).connect(out);
+  for (let i = 0; i < 14; i++) {
+    const s = t + rand(0, 1.4);
+    noise(ctx, s, 0.06).connect(filter(ctx, 'bandpass', rand(300, 900), 2)).connect(envAD(ctx, s, 0.003, 0.05, rand(0.1, 0.25))).connect(out);
+  }
+  const o = sweepOsc(ctx, t + 1.1, 'sawtooth', 110, 70, 0.7);
+  o.connect(filter(ctx, 'bandpass', 420, 4)).connect(envASR(ctx, t + 1.1, 0.12, 0.35, 0.25, 0.22)).connect(out);
+  return 1.9;
+}
+
+/** Guérison en cours : battement de cœur qui s'accélère et nappe qui monte (t : avancement). */
+export function cureBeatSound(ctx, out, t, p = {}) {
+  const k = p.t ?? 0;
+  heartbeatSound(ctx, out, t, { strength: 0.6 + k * 0.5 });
+  const f = 220 * Math.pow(2, k);
+  sweepOsc(ctx, t, 'triangle', f, f * 1.06, 0.9).connect(envASR(ctx, t, 0.2, 0.4, 0.3, 0.06 + k * 0.06)).connect(out);
+  return 1.0;
+}
+
+/** Guéri : accord majeur de chœur qui s'ouvre, carillon clair et souffle lumineux. */
+export function curedSound(ctx, out, t) {
+  for (const [f, d] of [[262, 0], [330, 0.06], [392, 0.12], [523, 0.18], [659, 0.24]]) {
+    for (const det of [0.996, 1.004]) {
+      const o = sweepOsc(ctx, t + d, 'sawtooth', f * det, f * det, 2.2);
+      o.connect(filter(ctx, 'lowpass', 1600, 0.7)).connect(envASR(ctx, t + d, 0.25, 1.2, 0.7, 0.045)).connect(out);
+    }
+  }
+  [1046, 1318, 1568, 2093].forEach((f, i) => {
+    const s = t + 0.3 + i * 0.1;
+    sweepOsc(ctx, s, 'sine', f, f, 1).connect(envAD(ctx, s, 0.003, 0.95, 0.1)).connect(out);
+  });
+  const hp = filter(ctx, 'bandpass', 2000, 0.8);
+  hp.frequency.setValueAtTime(800, t);
+  hp.frequency.exponentialRampToValueAtTime(6000, t + 1.2);
+  noise(ctx, t, 1.3, 'pink').connect(hp).connect(envASR(ctx, t, 0.3, 0.5, 0.5, 0.18)).connect(out);
+  return 2.4;
+}
+
+/** Zombification : grognement qui se brise en râle, chair qui se déchire. */
+export function zombifySound(ctx, out, t) {
+  const o = sweepOsc(ctx, t, 'sawtooth', 180, 60, 1.2);
+  const lfo = ctx.createOscillator();
+  lfo.frequency.value = 13;
+  const depth = ctx.createGain();
+  depth.gain.value = 14;
+  lfo.connect(depth).connect(o.frequency);
+  lfo.start(t); lfo.stop(t + 1.25);
+  const env = envASR(ctx, t, 0.05, 0.8, 0.35, 0.4);
+  for (const [f, q] of [[380, 4], [900, 5]]) o.connect(filter(ctx, 'bandpass', f, q)).connect(env);
+  env.connect(out);
+  for (let i = 0; i < 5; i++) {
+    const s = t + 0.15 + i * rand(0.08, 0.16);
+    noise(ctx, s, 0.12).connect(filter(ctx, 'bandpass', rand(600, 1400), 3)).connect(envAD(ctx, s, 0.005, 0.1, 0.3)).connect(out);
+    bubble(ctx, out, s + 0.03, rand(150, 300), 0.15);
+  }
+  return 1.4;
+}
+
+/** Lépisme : craquement de pierre et petit grésillement de pattes. */
+export function lepismeSound(ctx, out, t) {
+  noise(ctx, t, 0.1).connect(filter(ctx, 'bandpass', 1800, 1.5)).connect(envAD(ctx, t, 0.002, 0.09, 0.4)).connect(out);
+  for (let i = 0; i < 9; i++) {
+    const s = t + 0.08 + i * 0.03;
+    noise(ctx, s, 0.02).connect(filter(ctx, 'highpass', 5000, 1)).connect(envAD(ctx, s, 0.001, 0.015, 0.18)).connect(out);
+  }
+  return 0.45;
+}

@@ -536,6 +536,323 @@ export class ParticleSystem {
     }
   }
 
+  // --- Lot 6a : poisson-globe, têtard, calmar luisant ------------------------------------------------------
+
+  /**
+   * Poisson-globe qui se gonfle : une coquille de bulles jaillit tout autour (sphère de petits carrés
+   * pâles qui remontent), un anneau d'onde s'étend à l'horizontale. Qui se dégonfle : un jet de bulles
+   * part de la bouche vers l'avant et un nuage de petites bulles s'élève.
+   */
+  puffBurst(x, y, z, inflate, yaw = 0) {
+    if (inflate) {
+      for (let i = 0; i < 46; i++) {
+        const u = rnd(-1, 1), a = rnd(0, Math.PI * 2), r = Math.sqrt(1 - u * u), s = rnd(2, 3.6);
+        this.pool.spawn(x, y, z, Math.cos(a) * r * s, u * s + 0.4, Math.sin(a) * r * s, rnd(0.5, 0.9), rnd(0.04, 0.08),
+          0.86, 0.95, 1, 0.85, i % 3 ? SHAPE.SQUARE : SHAPE.SOFT, -1.2, 3, FLAG.FADE | FLAG.SHRINK);
+      }
+      for (let i = 0; i < 32; i++) {
+        const a = (i / 32) * Math.PI * 2;
+        this.pool.spawn(x + Math.cos(a) * 0.3, y, z + Math.sin(a) * 0.3, Math.cos(a) * 3.2, 0, Math.sin(a) * 3.2, 0.45, 0.05,
+          1, 0.92, 0.55, 0.9, SHAPE.SQUARE, 0, 2.5, FLAG.FADE);
+      }
+      return;
+    }
+    const fx = Math.sin(yaw), fz = Math.cos(yaw);
+    for (let i = 0; i < 30; i++) {
+      const s = rnd(2, 5);
+      this.pool.spawn(x + fx * 0.25, y, z + fz * 0.25, fx * s + rnd(-0.6, 0.6), rnd(-0.3, 0.8), fz * s + rnd(-0.6, 0.6), rnd(0.4, 0.8), rnd(0.03, 0.06),
+        0.86, 0.95, 1, 0.85, SHAPE.SQUARE, -1.5, 2.5, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 14; i++) {
+      this.pool.spawn(x + rnd(-0.2, 0.2), y + rnd(-0.1, 0.2), z + rnd(-0.2, 0.2), rnd(-0.3, 0.3), rnd(0.8, 1.6), rnd(-0.3, 0.3), rnd(0.8, 1.3), rnd(0.03, 0.05),
+        0.9, 0.97, 1, 0.8, SHAPE.SOFT, -0.6, 1.2, FLAG.FADE);
+    }
+  }
+
+  /**
+   * Métamorphose du têtard : une double hélice de carrés couleur de la future grenouille monte en
+   * tournoyant, un anneau d'eau s'ouvre au ras de l'eau, des lambeaux de peau brune tombent en virevoltant
+   * et, au sommet, une étoile de lumière éclate en paillettes.
+   */
+  metamorph(x, y, z, color = 0x5a9a3a) {
+    const [r, g, b] = hexRgb(color);
+    for (let i = 0; i < 90; i++) {
+      const strand = i % 2, k = i / 90, a = k * Math.PI * 6 + strand * Math.PI, rr = 0.55 - k * 0.3;
+      const light = 0.85 + 0.3 * Math.sin(k * 20);
+      this.pool.spawn(x + Math.cos(a) * rr, y + k * 1.6, z + Math.sin(a) * rr, -Math.sin(a) * 1.4, 0.9 + k * 0.6, Math.cos(a) * 1.4,
+        rnd(0.7, 1.1), rnd(0.05, 0.09), Math.min(1, r * light), Math.min(1, g * light), Math.min(1, b * light), 1,
+        i % 6 ? SHAPE.SQUARE : SHAPE.GLOW, -0.2, 1.4, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 36; i++) {
+      const a = (i / 36) * Math.PI * 2;
+      this.pool.spawn(x + Math.cos(a) * 0.2, y + 0.05, z + Math.sin(a) * 0.2, Math.cos(a) * 2.6, rnd(0.6, 1.6), Math.sin(a) * 2.6,
+        rnd(0.4, 0.7), rnd(0.05, 0.08), 0.78, 0.9, 1, 0.9, SHAPE.SQUARE, GRAVITY * 0.5, 1.5, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 16; i++) {
+      this.pool.spawn(x + rnd(-0.3, 0.3), y + rnd(0.2, 0.6), z + rnd(-0.3, 0.3), rnd(-1.2, 1.2), rnd(1, 2.4), rnd(-1.2, 1.2),
+        rnd(1, 1.6), rnd(0.06, 0.1), 0.36, 0.3, 0.2, 1, SHAPE.SQUARE, GRAVITY * 0.3, 1.8, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 28; i++) {
+      const u = rnd(-1, 1), a = rnd(0, Math.PI * 2), rr = Math.sqrt(1 - u * u), s = rnd(1.5, 3);
+      this.pool.spawn(x, y + 1.6, z, Math.cos(a) * rr * s, u * s, Math.sin(a) * rr * s, rnd(0.5, 0.9), rnd(0.03, 0.06),
+        1, 1, 0.75, 1, i % 3 ? SHAPE.GLOW : SHAPE.SQUARE, 0.3, 1.5, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Ponte : une grappe d'œufs translucides (points sombres dans des carrés pâles) qui s'étale au fond de l'eau. */
+  spawnLaid(x, y, z, n = 3) {
+    for (let i = 0; i < 18 + n * 4; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(0.2, 1.1);
+      const egg = i % 2 === 0;
+      this.pool.spawn(x + rnd(-0.15, 0.15), y, z + rnd(-0.15, 0.15), Math.cos(a) * s, rnd(-0.4, 0.3), Math.sin(a) * s,
+        rnd(1.4, 2.2), egg ? rnd(0.07, 0.1) : rnd(0.025, 0.035), egg ? 0.86 : 0.12, egg ? 0.9 : 0.1, egg ? 0.8 : 0.08, egg ? 0.55 : 1,
+        egg ? SHAPE.SOFT : SHAPE.SQUARE, GRAVITY * 0.05, 2.5, FLAG.FADE);
+    }
+  }
+
+  // --- Lot 6b : morts-vivants -----------------------------------------------------------------------------
+
+  /**
+   * Un mort-vivant sort de terre : le sol se fend en étoile (traits sombres posés à plat), une gerbe de
+   * mottes jaillit aux couleurs du sol, une brume froide rampe tout autour.
+   */
+  emerge(x, y, z, num, w = 1, h = 1.6) {
+    const light = this.lightAt(x, y + 0.5, z);
+    const rays = 7, base = rnd(0, Math.PI * 2);
+    for (let r = 0; r < rays; r++) {
+      const a = base + (r / rays) * Math.PI * 2 + rnd(-0.2, 0.2), len = w * rnd(0.9, 1.5);
+      for (let s = 0.15; s < len; s += 0.09) {
+        const j = Math.sin(s * 9 + r) * 0.06;
+        this.pool.spawn(x + Math.cos(a) * s - Math.sin(a) * j, y + 0.03, z + Math.sin(a) * s + Math.cos(a) * j, 0, 0, 0,
+          rnd(1.8, 2.4), 0.11 - s * 0.025, 0.12, 0.09, 0.07, 1, SHAPE.SQUARE, 0, 0, FLAG.FADE);
+      }
+    }
+    for (let i = 0; i < 60; i++) {
+      const a = rnd(0, Math.PI * 2), rr = rnd(0, w * 0.5), s = rnd(1, 3.2);
+      this.chip(num, x + Math.cos(a) * rr, y + 0.1, z + Math.sin(a) * rr, Math.cos(a) * s, rnd(3, 7), Math.sin(a) * s, light, rnd(0.07, 0.16), rnd(0.8, 1.6));
+    }
+    for (let i = 0; i < 30; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(0.4, 1.4);
+      this.pool.spawn(x + Math.cos(a) * w * 0.4, y + rnd(0.05, 0.4), z + Math.sin(a) * w * 0.4, Math.cos(a) * s, rnd(0.05, 0.3), Math.sin(a) * s,
+        rnd(1.6, 2.6), rnd(0.22, 0.4), 0.62, 0.7, 0.66, 0.4, SHAPE.SOFT, -0.05, 1.2, FLAG.FADE);
+    }
+    for (let i = 0; i < 10; i++) {
+      this.pool.spawn(x + rnd(-w, w) * 0.4, y + 0.2, z + rnd(-w, w) * 0.4, rnd(-0.3, 0.3), rnd(1, 2), rnd(-0.3, 0.3),
+        rnd(1, 1.6), rnd(0.04, 0.07), 0.5, 1, 0.8, 1, SHAPE.GLOW, -0.3, 1.2, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Pendant qu'il sort : des mottes giclent du bord du trou, des feux follets montent. `k` : 1 → 0. */
+  emerging(x, y, z, num, w = 1, k = 1) {
+    const light = this.lightAt(x, y + 0.5, z);
+    for (let i = 0; i < 12; i++) {
+      const a = rnd(0, Math.PI * 2), rr = w * rnd(0.45, 0.7);
+      this.chip(num, x + Math.cos(a) * rr, y + 0.05, z + Math.sin(a) * rr, Math.cos(a) * rnd(0.5, 1.6), rnd(2, 4.5), Math.sin(a) * rnd(0.5, 1.6), light, rnd(0.06, 0.12), rnd(0.5, 0.9));
+    }
+    if (Math.random() < 0.6 * k) {
+      this.pool.spawn(x + rnd(-w, w) * 0.5, y + 0.1, z + rnd(-w, w) * 0.5, rnd(-0.2, 0.2), rnd(0.8, 1.6), rnd(-0.2, 0.2),
+        rnd(0.8, 1.3), rnd(0.04, 0.07), 0.55, 1, 0.85, 1, SHAPE.GLOW, -0.2, 1, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /**
+   * Guérison en cours : une double hélice rouge (le mal) et or (la pomme) tourne autour du villageois, de plus
+   * en plus serrée et rapide ; `t` : avancement de 0 à 1.
+   */
+  curing(x, y, z, h = 1.9, t = 0, age = 0) {
+    const n = 12 + Math.round(t * 14), spin = 0.35 + t * 0.6, r = 0.8 - t * 0.3;
+    for (let i = 0; i < n; i++) {
+      const strand = i % 2, a = age * spin + strand * Math.PI + i * 0.2, k = Math.random();
+      const gold = strand === 1;
+      this.pool.spawn(x + Math.cos(a) * r, y + k * h, z + Math.sin(a) * r, -Math.sin(a) * (1 + t * 2), rnd(0.3, 1) * (gold ? 1 : -0.5), Math.cos(a) * (1 + t * 2),
+        rnd(0.6, 1), rnd(0.07, 0.12), gold ? 1 : 0.85, gold ? 0.82 : 0.12, gold ? 0.28 : 0.14, 1,
+        i % 3 === 0 ? SHAPE.GLOW : SHAPE.SQUARE, 0, 1.4, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Battement de la guérison : un anneau d'or s'élargit à hauteur du cœur. */
+  curePulse(x, y, z, t = 0) {
+    const n = 24;
+    for (let i = 0; i < n; i++) {
+      const a = (i / n) * Math.PI * 2;
+      this.pool.spawn(x + Math.cos(a) * 0.3, y + 1.2, z + Math.sin(a) * 0.3, Math.cos(a) * (1.6 + t * 1.6), 0, Math.sin(a) * (1.6 + t * 1.6),
+        rnd(0.4, 0.6), rnd(0.04, 0.06), 1, 0.7 + t * 0.2, 0.3, 1, SHAPE.SQUARE, 0, 1.5, FLAG.FADE);
+    }
+  }
+
+  /**
+   * Villageois guéri : colonne de lumière dorée, onde au sol, lambeaux de chair verte qui se détachent et
+   * tombent, cœurs et gerbe d'étincelles.
+   */
+  cured(x, y, z, h = 1.9) {
+    for (let i = 0; i < 120; i++) {
+      const a = rnd(0, Math.PI * 2), rr = rnd(0, 0.4);
+      this.pool.spawn(x + Math.cos(a) * rr, y + rnd(0, h), z + Math.sin(a) * rr, Math.cos(a) * 0.3, rnd(1.5, 6), Math.sin(a) * 0.3,
+        rnd(1, 1.8), rnd(0.09, 0.18), 1, rnd(0.78, 0.95), rnd(0.3, 0.6), 1, i % 3 ? SHAPE.GLOW : SHAPE.SQUARE, -0.5, 0.8, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 56; i++) {
+      const a = (i / 56) * Math.PI * 2;
+      this.pool.spawn(x + Math.cos(a) * 0.3, y + 0.06, z + Math.sin(a) * 0.3, Math.cos(a) * 4.2, 0.2, Math.sin(a) * 4.2,
+        rnd(0.6, 0.9), rnd(0.06, 0.09), 1, 0.86, 0.4, 1, SHAPE.SQUARE, 0, 1.6, FLAG.FADE);
+    }
+    for (let i = 0; i < 36; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(1, 3);
+      const g = rnd(0.45, 0.6);
+      this.pool.spawn(x + rnd(-0.25, 0.25), y + rnd(0.3, h), z + rnd(-0.25, 0.25), Math.cos(a) * s, rnd(1, 3), Math.sin(a) * s,
+        rnd(1.2, 2), rnd(0.06, 0.11), g * 0.75, g, g * 0.5, 1, SHAPE.SQUARE, GRAVITY, 0.8, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 8; i++) {
+      this.pool.spawn(x + rnd(-0.4, 0.4), y + h + rnd(0, 0.3), z + rnd(-0.4, 0.4), rnd(-0.3, 0.3), rnd(0.8, 1.4), rnd(-0.3, 0.3),
+        rnd(1.2, 1.8), rnd(0.12, 0.18), 1, 0.35, 0.45, 1, SHAPE.HEART, -0.3, 1, FLAG.FADE);
+    }
+    for (let i = 0; i < 40; i++) {
+      const u = rnd(-1, 1), a = rnd(0, Math.PI * 2), rr = Math.sqrt(1 - u * u), s = rnd(2, 4.5);
+      this.pool.spawn(x, y + h * 0.6, z, Math.cos(a) * rr * s, u * s, Math.sin(a) * rr * s, rnd(0.5, 0.9), rnd(0.03, 0.06),
+        1, 1, 0.8, 1, SHAPE.GLOW, 0.4, 1.4, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Zombification : fumerolles vert-de-gris et violettes qui montent, gouttes de pourriture qui tombent. */
+  zombifying(x, y, z, h = 1.9, w = 0.6, t = 0) {
+    const n = 2 + Math.round(t * 5);
+    for (let i = 0; i < n; i++) {
+      const violet = Math.random() < 0.35;
+      this.pool.spawn(x + rnd(-w, w) * 0.6, y + rnd(0.2, h), z + rnd(-w, w) * 0.6, rnd(-0.2, 0.2), rnd(0.5, 1.2), rnd(-0.2, 0.2),
+        rnd(0.9, 1.5), rnd(0.12, 0.24), violet ? 0.45 : 0.42, violet ? 0.28 : 0.6, violet ? 0.55 : 0.3, 0.55, SHAPE.SOFT, -0.1, 1, FLAG.FADE);
+    }
+    if (Math.random() < 0.3 + t * 0.5) {
+      this.pool.spawn(x + rnd(-w, w) * 0.5, y + rnd(0.3, h * 0.8), z + rnd(-w, w) * 0.5, 0, -0.2, 0,
+        rnd(0.8, 1.2), rnd(0.04, 0.07), 0.36, 0.5, 0.18, 1, SHAPE.SQUARE, GRAVITY * 0.7, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+  }
+
+  /** Fin de la zombification : éclatement de chair verte et violette, éclats d'os, fumée sombre, onde au sol. */
+  zombified(x, y, z, h = 1.9, w = 0.6) {
+    for (let i = 0; i < 90; i++) {
+      const u = rnd(-1, 1), a = rnd(0, Math.PI * 2), rr = Math.sqrt(1 - u * u), s = rnd(2, 5);
+      const violet = i % 3 === 0;
+      this.pool.spawn(x, y + h * 0.5, z, Math.cos(a) * rr * s, u * s + 1, Math.sin(a) * rr * s, rnd(0.8, 1.4), rnd(0.09, 0.16),
+        violet ? 0.5 : 0.4, violet ? 0.26 : 0.62, violet ? 0.6 : 0.26, 1, SHAPE.SQUARE, GRAVITY * 0.6, 1, FLAG.FADE | FLAG.SHRINK | FLAG.COLLIDE);
+    }
+    for (let i = 0; i < 14; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(1.5, 3.5);
+      this.pool.spawn(x, y + h * 0.6, z, Math.cos(a) * s, rnd(2, 5), Math.sin(a) * s, rnd(1.2, 1.8), rnd(0.05, 0.08),
+        0.92, 0.88, 0.78, 1, SHAPE.SQUARE, GRAVITY, 0.5, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 22; i++) {
+      this.pool.spawn(x + rnd(-w, w), y + rnd(0, h), z + rnd(-w, w), rnd(-0.6, 0.6), rnd(0.4, 1.4), rnd(-0.6, 0.6),
+        rnd(1.4, 2.2), rnd(0.3, 0.5), 0.2, 0.22, 0.16, 0.55, SHAPE.SOFT, -0.1, 0.8, FLAG.FADE);
+    }
+    for (let i = 0; i < 40; i++) {
+      const a = (i / 40) * Math.PI * 2;
+      this.pool.spawn(x, y + 0.06, z, Math.cos(a) * 3.4, 0.1, Math.sin(a) * 3.4, rnd(0.5, 0.8), rnd(0.06, 0.09),
+        0.4, 0.62, 0.28, 1, SHAPE.SQUARE, 0, 1.4, FLAG.FADE);
+    }
+  }
+
+  /** Un lépisme sort de la roche infestée : éclats du bloc, poussière, reflets argentés. */
+  lepismeOut(x, y, z, num) {
+    this.blockBreak(x, y, z, num, 34);
+    for (let i = 0; i < 12; i++) {
+      this.pool.spawn(x + 0.5 + rnd(-0.4, 0.4), y + rnd(0.1, 0.9), z + 0.5 + rnd(-0.4, 0.4), rnd(-1, 1), rnd(0.5, 2), rnd(-1, 1),
+        rnd(0.4, 0.8), rnd(0.03, 0.05), 0.85, 0.9, 1, 1, SHAPE.GLOW, GRAVITY * 0.2, 1.2, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 14; i++) {
+      this.pool.spawn(x + 0.5 + rnd(-0.5, 0.5), y + rnd(0, 1), z + 0.5 + rnd(-0.5, 0.5), rnd(-0.5, 0.5), rnd(0.2, 0.8), rnd(-0.5, 0.5),
+        rnd(1, 1.6), rnd(0.18, 0.3), 0.55, 0.55, 0.55, 0.45, SHAPE.SOFT, -0.05, 1, FLAG.FADE);
+    }
+  }
+
+  /** Calmar luisant : un point de lumière vert d'eau qui s'élève et s'éteint doucement. */
+  glowMote(x, y, z, w = 0.7) {
+    this.pool.spawn(x + rnd(-w / 2, w / 2), y + rnd(0.1, 0.7), z + rnd(-w / 2, w / 2), rnd(-0.15, 0.15), rnd(0.15, 0.4), rnd(-0.15, 0.15),
+      rnd(1.2, 2), rnd(0.04, 0.07), 0.4, 1, 0.88, 1, SHAPE.GLOW, -0.05, 0.6, FLAG.FADE);
+  }
+
+  /**
+   * Nuage d'encre : une bouffée sombre qui s'étale lentement ; celle du calmar luisant est semée de
+   * paillettes lumineuses qui tournoient dans le nuage.
+   */
+  inkCloud(x, y, z, glow = false) {
+    for (let i = 0; i < 40; i++) {
+      const u = rnd(-1, 1), a = rnd(0, Math.PI * 2), rr = Math.sqrt(1 - u * u), s = rnd(0.6, 2.2);
+      const k = rnd(0.7, 1.1);
+      this.pool.spawn(x, y, z, Math.cos(a) * rr * s, u * s * 0.6, Math.sin(a) * rr * s, rnd(1.2, 2), rnd(0.12, 0.22),
+        (glow ? 0.03 : 0.06) * k, (glow ? 0.16 : 0.06) * k, (glow ? 0.18 : 0.1) * k, 0.85, SHAPE.SQUARE, 0, 2.2, FLAG.FADE);
+    }
+    if (!glow) return;
+    for (let i = 0; i < 30; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(0.5, 1.8);
+      this.pool.spawn(x + rnd(-0.2, 0.2), y + rnd(-0.2, 0.2), z + rnd(-0.2, 0.2), Math.cos(a) * s, rnd(-0.3, 0.6), Math.sin(a) * s,
+        rnd(1.4, 2.4), rnd(0.03, 0.06), 0.45, 1, 0.9, 1, SHAPE.GLOW, -0.05, 1.6, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  // --- Commerce ---------------------------------------------------------------------------------------------
+
+  /**
+   * Échange conclu : une gerbe d'éclats d'émeraude (carrés verts facettés, reflets clairs) jaillit du
+   * villageois et retombe en arc vers le joueur, avec quelques étincelles.
+   */
+  tradeDone(x, y, z, px, py, pz) {
+    const dx = px - x, dz = pz - z, d = Math.hypot(dx, dz) || 1;
+    const t = 0.55, vx = dx / t, vz = dz / t, vy = (py - y) / t + 0.5 * GRAVITY * 0.6 * t;
+    for (let i = 0; i < 18; i++) {
+      const tone = i % 3 === 0 ? [0.6, 1, 0.75] : i % 3 === 1 ? [0.18, 0.82, 0.42] : [0.1, 0.55, 0.28];
+      this.pool.spawn(x + rnd(-0.15, 0.15), y, z + rnd(-0.15, 0.15), vx * rnd(0.85, 1.05), vy * rnd(0.9, 1.1), vz * rnd(0.85, 1.05),
+        t * rnd(0.95, 1.1), rnd(0.05, 0.09), tone[0], tone[1], tone[2], 1, i % 5 ? SHAPE.SQUARE : SHAPE.GLOW, GRAVITY * 0.6, 0, FLAG.SHRINK);
+    }
+    for (let i = 0; i < 10; i++) {
+      const a = rnd(0, Math.PI * 2);
+      this.pool.spawn(x, y + 0.3, z, Math.cos(a) * 1.2, rnd(1, 2.2), Math.sin(a) * 1.2, rnd(0.4, 0.7), rnd(0.03, 0.05),
+        0.75, 1, 0.8, 1, SHAPE.GLOW, 0.2, 1.5, FLAG.FADE);
+    }
+    void d;
+  }
+
+  /**
+   * Nouveau niveau : une colonne de lumière verte et or monte autour du villageois en spirale, puis une
+   * couronne d'étincelles éclate au-dessus de sa tête.
+   */
+  tradeLevelUp(x, y, z, h = 1.9) {
+    for (let i = 0; i < 80; i++) {
+      const k = i / 80, a = k * Math.PI * 8, r = 0.55;
+      const gold = i % 2 === 0;
+      this.pool.spawn(x + Math.cos(a) * r, y + k * h * 1.1, z + Math.sin(a) * r, -Math.sin(a) * 0.8, 1.2, Math.cos(a) * 0.8,
+        rnd(0.8, 1.2), rnd(0.05, 0.08), gold ? 1 : 0.3, gold ? 0.84 : 0.95, gold ? 0.3 : 0.5, 1, i % 4 ? SHAPE.SQUARE : SHAPE.GLOW, -0.2, 1.2, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 36; i++) {
+      const a = (i / 36) * Math.PI * 2;
+      this.pool.spawn(x, y + h + 0.4, z, Math.cos(a) * 2.4, rnd(0.5, 2), Math.sin(a) * 2.4, rnd(0.6, 0.9), rnd(0.04, 0.07),
+        1, 0.92, 0.5, 1, SHAPE.GLOW, GRAVITY * 0.3, 1.2, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /**
+   * Le marchand boit sa potion et s'évapore : un tourbillon violet l'enveloppe de bas en haut, des bulles
+   * de potion éclatent, puis il ne reste qu'une bouffée de fumée bleutée.
+   */
+  traderVanish(x, y, z, h = 1.9) {
+    for (let i = 0; i < 120; i++) {
+      const k = i / 120, a = k * Math.PI * 10, r = 0.6 - k * 0.3;
+      this.pool.spawn(x + Math.cos(a) * r, y + k * h, z + Math.sin(a) * r, -Math.sin(a) * 1.4, 0.9, Math.cos(a) * 1.4,
+        rnd(1.1, 1.6), rnd(0.08, 0.13), 0.62 + rnd(-0.08, 0.08), 0.32, 0.95, 1, i % 3 ? SHAPE.SQUARE : SHAPE.GLOW, -0.6, 0.8, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 24; i++) {
+      this.pool.spawn(x + rnd(-0.4, 0.4), y + rnd(0.2, h), z + rnd(-0.4, 0.4), rnd(-0.6, 0.6), rnd(0.4, 1.2), rnd(-0.6, 0.6),
+        rnd(1.2, 1.8), rnd(0.14, 0.24), 0.7, 0.72, 0.86, 0.6, SHAPE.SOFT, -0.2, 1.2, FLAG.FADE);
+    }
+  }
+
+  /** Arrivée du marchand : poussière du chemin soulevée autour de lui et de ses lamas. */
+  traderArrive(x, y, z) {
+    for (let i = 0; i < 40; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(0.8, 2.4);
+      this.pool.spawn(x + Math.cos(a) * 0.6, y + 0.1, z + Math.sin(a) * 0.6, Math.cos(a) * s, rnd(0.3, 1), Math.sin(a) * s,
+        rnd(0.8, 1.4), rnd(0.08, 0.16), 0.72, 0.62, 0.46, 0.75, SHAPE.SQUARE, -0.1, 1.6, FLAG.FADE);
+    }
+  }
+
   // --- Lot 5e : sacs et livres -----------------------------------------------------------------------------
 
   /** Sac vidé : bouffée de poussière de cuir, puis une gerbe de petits carrés qui suit les objets lancés. */
@@ -977,6 +1294,23 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('leash:snap', (e) => particles.leashSnap(e.x, e.y, e.z, e.hx, e.hy, e.hz)),
     events.on('leash:knot', (e) => particles.leashKnot(e.x, e.y, e.z)),
     events.on('leash:untie', (e) => particles.leashKnot(e.x, e.y, e.z)),
+    events.on('mob:puff', (e) => particles.puffBurst(e.x, e.y, e.z, e.inflate, e.yaw)),
+    events.on('mob:emerge', (e) => particles.emerge(e.x, e.y, e.z, e.num, e.w, e.h)),
+    events.on('mob:emerging', (e) => particles.emerging(e.x, e.y, e.z, e.num, e.w, e.k)),
+    events.on('mob:curing', (e) => particles.curing(e.x, e.y, e.z, e.h, e.t, e.age)),
+    events.on('mob:cure-pulse', (e) => particles.curePulse(e.x, e.y, e.z, e.t)),
+    events.on('mob:cured', (e) => particles.cured(e.x, e.y, e.z, e.h)),
+    events.on('mob:zombifying', (e) => particles.zombifying(e.x, e.y, e.z, e.h, e.w, e.t)),
+    events.on('mob:zombified', (e) => particles.zombified(e.x, e.y, e.z, e.h, e.w)),
+    events.on('lepisme:out', (e) => particles.lepismeOut(e.x, e.y, e.z, e.num)),
+    events.on('mob:metamorph', (e) => particles.metamorph(e.x, e.y, e.z, e.color)),
+    events.on('mob:spawnlaid', (e) => particles.spawnLaid(e.x, e.y, e.z, e.n)),
+    events.on('mob:glowmote', (e) => particles.glowMote(e.x, e.y, e.z, e.w)),
+    events.on('mob:ink', (e) => particles.inkCloud(e.x, e.y, e.z, e.glow)),
+    events.on('trade:done', (e) => particles.tradeDone(e.x, e.y, e.z, e.px, e.py, e.pz)),
+    events.on('trade:levelup', (e) => particles.tradeLevelUp(e.x, e.y, e.z, e.h)),
+    events.on('trader:leave', (e) => particles.traderVanish(e.x, e.y, e.z, e.h)),
+    events.on('trader:arrive', (e) => particles.traderArrive(e.x, e.y, e.z)),
     events.on('mob:unshroom', (e) => particles.sporeBurst(e.x, e.y, e.z, e.h, e.w, e.brown)),
     events.on('bundle:empty', (e) => particles.bundleEmpty(e.x, e.y, e.z, e.dx, e.dz, e.color ? parseInt(String(e.color).slice(1), 16) : undefined)),
     events.on('book:signed', () => {

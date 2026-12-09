@@ -300,6 +300,21 @@
     "id": "sac",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "FFF",
+    "FPF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fleche",
+    "P": "potion_faiblesse_persistante"
+   },
+   "result": {
+    "id": "fleche_faiblesse",
+    "count": 8
+   }
   }
  ],
  "shapeless": [
@@ -525,6 +540,77 @@
    ],
    "result": {
     "id": "livre_plume",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cadre",
+    "poche_encre_luisante"
+   ],
+   "result": {
+    "id": "cadre_luisant",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "oeil_araignee",
+    "champignon_brun",
+    "sucre"
+   ],
+   "result": {
+    "id": "oeil_araignee_fermente",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_infestee",
+    "pierre_taillee"
+   ],
+   "result": {
+    "id": "pierre_taillee_infestee",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_infestee",
+    "briques_pierre"
+   ],
+   "result": {
+    "id": "briques_pierre_infestees",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_infestee",
+    "briques_pierre_moussues"
+   ],
+   "result": {
+    "id": "briques_pierre_moussues_infestees",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_infestee",
+    "briques_pierre_fissurees"
+   ],
+   "result": {
+    "id": "briques_pierre_fissurees_infestees",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "pierre_infestee",
+    "pierre_sculptee"
+   ],
+   "result": {
+    "id": "pierre_sculptee_infestee",
     "count": 1
    }
   }

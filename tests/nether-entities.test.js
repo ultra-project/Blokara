@@ -80,10 +80,10 @@ function listen(name, fn) {
 const GOLD_HELMET = { slots: [{ id: 'casque_or', count: 1 }, null, null, null] };
 
 test('Fournaise : chaque créature s\'instancie, avec un modèle animable et un nom', () => {
-  const expected = ['groinard', 'groinard_zombifie', 'sanglier_ardent', 'flambeur', 'squelette_fletri', 'cube_magma', 'spectre', 'arpenteur'];
+  const expected = ['groinard', 'groinard_zombifie', 'groinard_barbare', 'sanglier_ardent', 'flambeur', 'squelette_fletri', 'cube_magma', 'spectre', 'arpenteur'];
   assert.deepEqual([...NETHER_TYPES].sort(), [...expected].sort());
   assert.ok(SURFACE_TYPES.length >= 58);
-  const hp = { groinard: 16, groinard_zombifie: 20, sanglier_ardent: 40, flambeur: 20, squelette_fletri: 20, cube_magma: 16, spectre: 10, arpenteur: 20 };
+  const hp = { groinard: 16, groinard_zombifie: 20, groinard_barbare: 50, sanglier_ardent: 40, flambeur: 20, squelette_fletri: 20, cube_magma: 16, spectre: 10, arpenteur: 20 };
   const { entities } = makeManager(makeWorld(), { mode: 'creatif' });
   for (const type of NETHER_TYPES) {
     const m = entities.spawnMob(type, 0.5, 1, 0.5);
@@ -97,7 +97,7 @@ test('Fournaise : chaque créature s\'instancie, avec un modèle animable et un 
     disposeModel(model);
     assert.ok(fr[`mob.${type}`] && en[`mob.${type}`], `nom de ${type}`);
     // Insensibles au feu et à la lave, sauf groinards et sangliers.
-    assert.equal(!!SPECIES[type].fireImmune, !['groinard', 'sanglier_ardent'].includes(type), `${type} : ignifugé ?`);
+    assert.equal(!!SPECIES[type].fireImmune, !['groinard', 'groinard_barbare', 'sanglier_ardent'].includes(type), `${type} : ignifugé ?`);
   }
   for (const key of ['petite', 'grosse']) disposeModel(buildModel('boule_feu', key));
   run(entities, 2);

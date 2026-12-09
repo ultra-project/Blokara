@@ -72,7 +72,7 @@ export class LeashRenderer {
         const ang = mob.yaw + k * Math.PI / 2;
         this.put(i++, b.x + Math.sin(ang) * 0.08, b.y, b.z + Math.cos(ang) * 0.08, ROPE_B, 1.3);
       }
-      if (!mob.leash.player) knots.add(`${mob.leash.x},${mob.leash.y},${mob.leash.z}`);
+      if (!mob.leash.player && !mob.leash.mob) knots.add(`${mob.leash.x},${mob.leash.y},${mob.leash.z}`);
     }
     // Nœud sur le piquet : un anneau de cubes.
     for (const key of knots) {
