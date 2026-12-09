@@ -309,7 +309,9 @@ export const ELISE_MIN_DIST = 18;
 export const ELISE_MAX_DIST = 56;
 export const ELISE_HOSTILE_MIN_DIST = 22;
 export const ELISE_ANCHOR_RADIUS = 22; // rayon de promenade autour du point d'apparition
-export const ELISE_BIOME_IDS = ['elise_ville', 'elise_parc', 'elise_justice'];
+export const ELISE_BIOME_IDS = [
+  'elise_ville', 'elise_parc', 'elise_justice', 'elise_affaires', 'elise_residences', 'elise_ateliers', 'elise_jardins',
+];
 
 export const ELISE_SPAWNS = {
   elise_ville: {
@@ -318,6 +320,22 @@ export const ELISE_SPAWNS = {
   },
   elise_parc: {
     civil: [['citoyen', 75], ['gendarme', 7], ['avocat', 4], ['juge', 2]],
+    hostile: [['vice_de_procedure', 70], ['pile_de_dossiers', 30]],
+  },
+  elise_affaires: {
+    civil: [['citoyen', 55], ['avocat', 18], ['gendarme', 13], ['juge', 6], ['greffier', 8]],
+    hostile: [['pile_de_dossiers', 55], ['vice_de_procedure', 45]],
+  },
+  elise_residences: {
+    civil: [['citoyen', 75], ['gendarme', 10], ['avocat', 6], ['juge', 4], ['greffier', 5]],
+    hostile: [['vice_de_procedure', 55], ['pile_de_dossiers', 45]],
+  },
+  elise_ateliers: {
+    civil: [['citoyen', 80], ['gendarme', 8], ['avocat', 6], ['juge', 3], ['greffier', 3]],
+    hostile: [['vice_de_procedure', 60], ['pile_de_dossiers', 40]],
+  },
+  elise_jardins: {
+    civil: [['citoyen', 75], ['gendarme', 7], ['avocat', 5], ['juge', 3]],
     hostile: [['vice_de_procedure', 70], ['pile_de_dossiers', 30]],
   },
   elise_justice: {
