@@ -647,3 +647,37 @@ export function hornSound(ctx, out, t) {
   mix.connect(out);
   return 2.5;
 }
+
+// --- Lot 5c : verre qui éclate, fusée, gerbe ----------------------------------------------------------
+
+/** Fiole qui éclate : tintement aigu et bruit de verre. */
+export function glassSound(ctx, out, t) {
+  noise(ctx, t, 0.3).connect(filter(ctx, 'highpass', 3500, 0.7)).connect(envAD(ctx, t, 0.002, 0.25, 0.35)).connect(out);
+  for (let i = 0; i < 5; i++) {
+    const o = ctx.createOscillator(); o.type = 'sine'; o.frequency.value = rand(2500, 5200);
+    const s = t + rand(0, 0.12);
+    o.connect(envAD(ctx, s, 0.002, 0.18, 0.08)).connect(out); o.start(s); o.stop(s + 0.22);
+  }
+  return 0.4;
+}
+
+/** Fusée qui décolle : sifflement qui monte. */
+export function rocketSound(ctx, out, t) {
+  const src = noise(ctx, t, 1.3);
+  const f = filter(ctx, 'bandpass', 900, 3);
+  f.frequency.setValueAtTime(700, t);
+  f.frequency.exponentialRampToValueAtTime(3200, t + 1.2);
+  src.connect(f).connect(envASR(ctx, t, 0.05, 0.9, 0.3, 0.25)).connect(out);
+  return 1.3;
+}
+
+/** Gerbe : détonation sourde, puis crépitement. */
+export function fireworkSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'sine', 120, 35, 0.7).connect(envAD(ctx, t, 0.004, 0.7, 0.7)).connect(out);
+  noise(ctx, t, 0.6, 'pink').connect(filter(ctx, 'lowpass', 900, 0.7)).connect(envAD(ctx, t, 0.003, 0.5, 0.55)).connect(out);
+  for (let i = 0; i < 26; i++) {
+    const s = t + 0.65 + rand(0, 0.9);
+    noise(ctx, s, 0.03).connect(filter(ctx, 'highpass', 2500, 0.7)).connect(envAD(ctx, s, 0.001, 0.025, rand(0.08, 0.2))).connect(out);
+  }
+  return 1.8;
+}

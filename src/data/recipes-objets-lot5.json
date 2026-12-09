@@ -22,6 +22,24 @@
    "tesson_fleur",
    "tesson_main",
    "tesson_pluie"
+  ],
+  "#colorants": [
+   "colorant_blanc",
+   "colorant_orange",
+   "colorant_magenta",
+   "colorant_bleu_clair",
+   "colorant_jaune",
+   "colorant_vert_clair",
+   "colorant_rose",
+   "colorant_gris",
+   "colorant_gris_clair",
+   "colorant_cyan",
+   "colorant_violet",
+   "colorant_bleu",
+   "colorant_marron",
+   "colorant_vert",
+   "colorant_rouge",
+   "colorant_noir"
   ]
  },
  "shaped": [
@@ -105,6 +123,27 @@
    ],
    "result": {
     "id": "charge_ardente",
+    "count": 3
+   }
+  },
+  {
+   "ingredients": [
+    "poudre_a_canon",
+    "#colorants"
+   ],
+   "result": {
+    "id": "etoile_artifice",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "papier",
+    "poudre_a_canon",
+    "etoile_artifice"
+   ],
+   "result": {
+    "id": "fusee_artifice",
     "count": 3
    }
   }

@@ -4,7 +4,7 @@
 //
 //   fiole d'eau + verrue ardente → potion étrange (base de toutes les autres)
 //   potion étrange + ingrédient → potion à effet (table BREWING ci-dessous)
-import { getItem } from '../items/items.js';
+import { getItem, ITEMS } from '../items/items.js';
 
 export const BREW_SECONDS = 20;
 export const FUEL_BREWS = 20;
@@ -25,6 +25,17 @@ export const BREWING = {
     oeil_araignee: 'potion_poison',
   },
 };
+
+/**
+ * Potions à lancer : potion + poudre à canon → potion jetable ; jetable + éclat d'améthyste →
+ * potion persistante (items.json : `potion.thrown` et `potion.from`).
+ */
+export const THROW_INGREDIENTS = { jetable: 'poudre_a_canon', persistante: 'eclat_amethyste' };
+for (const it of Object.values(ITEMS)) {
+  const p = it.potion;
+  if (!p?.thrown || !p.from) continue;
+  (BREWING[p.from] ??= {})[THROW_INGREDIENTS[p.thrown]] = it.key;
+}
 
 /** Ingrédients que l'alambic accepte. */
 export const INGREDIENTS = new Set(Object.values(BREWING).flatMap((m) => Object.keys(m)));
