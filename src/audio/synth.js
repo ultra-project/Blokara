@@ -1101,3 +1101,40 @@ export function lepismeSound(ctx, out, t) {
   }
   return 0.45;
 }
+
+// --- Abattage ------------------------------------------------------------------------------------
+
+/** Arbre qui lâche : fibres du bois qui craquent en rafale, plainte grave du tronc qui ploie. */
+export function treeCreakSound(ctx, out, t, p = {}) {
+  const k = Math.min(1.3, 0.7 + (p.size ?? 4) * 0.05);
+  // Gémissement du tronc : dent de scie grave, filtrée, qui glisse vers le bas.
+  const groan = sweepOsc(ctx, t, 'sawtooth', rand(95, 120), rand(55, 70), 0.9);
+  groan.connect(filter(ctx, 'bandpass', 320, 2.5)).connect(envASR(ctx, t, 0.12, 0.45, 0.35, 0.12 * k)).connect(out);
+  // Craquements : une rafale de claquements secs qui s'accélère.
+  let at = t;
+  for (let i = 0; i < 9; i++) {
+    at += 0.09 * (1 - i / 12) * rand(0.6, 1.3);
+    noise(ctx, at, 0.03).connect(filter(ctx, 'bandpass', rand(1500, 3200), 1.4)).connect(envAD(ctx, at, 0.001, 0.025, rand(0.15, 0.35) * k)).connect(out);
+  }
+  // Rupture finale.
+  noise(ctx, at + 0.04, 0.12).connect(filter(ctx, 'bandpass', 900, 0.9)).connect(envAD(ctx, at + 0.04, 0.002, 0.11, 0.5 * k)).connect(out);
+  return at + 0.3 - t;
+}
+
+/** Arbre qui s'écrase : coup sourd énorme, branches qui se brisent, froissement du feuillage. */
+export function treeCrashSound(ctx, out, t, p = {}) {
+  const k = Math.min(1.4, 0.5 + (p.size ?? 1) * 0.4);
+  sweepOsc(ctx, t, 'sine', rand(85, 100), 32, 0.5).connect(envAD(ctx, t, 0.003, 0.5, 0.9 * k)).connect(out);
+  const lp = filter(ctx, 'lowpass', 700, 0.8);
+  lp.frequency.setValueAtTime(900, t);
+  lp.frequency.exponentialRampToValueAtTime(90, t + 0.7);
+  noise(ctx, t, 0.8, 'brown').connect(lp).connect(envAD(ctx, t, 0.004, 0.7, 1.1 * k)).connect(out);
+  // Branches qui cassent.
+  for (let i = 0; i < 6; i++) {
+    const at = t + rand(0.01, 0.35);
+    noise(ctx, at, 0.05).connect(filter(ctx, 'bandpass', rand(1200, 2600), 1.2)).connect(envAD(ctx, at, 0.001, 0.04, rand(0.12, 0.3) * k)).connect(out);
+  }
+  // Feuillage : souffle aigu qui retombe.
+  noise(ctx, t, 0.9, 'pink').connect(filter(ctx, 'highpass', 2500, 0.6)).connect(envAD(ctx, t, 0.02, 0.8, 0.18 * k)).connect(out);
+  return 1;
+}

@@ -205,6 +205,14 @@ export class PlayerView {
       const d = Math.hypot(e.x - eye.x, e.y - eye.y, e.z - eye.z);
       if (d < reach) this.blastShake = Math.min(1.4, this.blastShake + (1 - d / reach) * 1.1);
     });
+    // Arbre abattu qui s'écrase : le sol tremble un peu (render/treeFall.js).
+    events.on('tree:crash', (e) => {
+      const eye = this.player?.eye ?? this.player?.position;
+      if (!eye) return;
+      const reach = 10 + 8 * (e.size ?? 1);
+      const d = Math.hypot(e.x - eye.x, e.y - eye.y, e.z - eye.z);
+      if (d < reach) this.blastShake = Math.min(0.9, this.blastShake + (1 - d / reach) * 0.55 * Math.min(1.5, e.size ?? 1));
+    });
     events.on('player:land', (e) => this.springs.fall.kick(-Math.min(3, 0.6 + (e.fall ?? 0) * 0.35)));
     events.on('player:jump', () => this.springs.fall.kick(0.9));
   }

@@ -34,6 +34,7 @@ import { SurvivalHud } from './ui/SurvivalHud.js';
 import { events } from './events.js';
 import { initAudioAndParticles } from './audio/index.js';
 import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.js';
+import { TreeFalls, bindTreeFalls } from './render/treeFall.js';
 import { ChestAnimations, bindChestAnimations } from './render/chestAnimations.js';
 import { BlockDecor } from './render/blockDecor.js';
 import { SignEditor } from './ui/SignEditor.js';
@@ -297,6 +298,9 @@ const fx = initAudioAndParticles({ events, scene, camera, player, cycle, world }
 const portalOpening = new PortalOpening({ scene, camera, view, player, world, particles: fx.particles, audio: fx.audio.engine }).install();
 const blockAnims = new BlockAnimations({ scene, world, cycle, particles: fx.particles, eye: () => player.eye ?? camera.position });
 bindBlockAnimations(events, blockAnims);
+// Arbres abattus à la hache : bascule, impact, éclatement en cubes (render/treeFall.js).
+const treeFalls = new TreeFalls({ scene, world, particles: fx.particles, cycle, events, eye: () => player.eye ?? camera.position });
+bindTreeFalls(events, treeFalls);
 // Tables d'enchantement : livre flottant, sceau de runes, transe quand on enchante (render/enchantTable.js).
 const enchantTables = new EnchantTables({
   scene, world: () => player.world ?? world, particles: fx.particles, cycle,
@@ -809,6 +813,7 @@ function frame() {
   updateFog();
   fx.update(dt);
   blockAnims.update(dt);
+  treeFalls.update(dt);
   enchantTables.update(dt);
   updateGlint(elapsed);
   chestAnims.update(dt);
@@ -952,4 +957,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chestAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

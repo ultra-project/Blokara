@@ -2,7 +2,7 @@
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
 import { emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
-  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound } from './synth.js';
+  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, treeCreakSound, treeCrashSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
 /** Priorités : en cas de polyphonie pleine, les sons les moins importants cèdent leur voix. */
@@ -37,6 +37,10 @@ export function bindSoundEvents(events, engine, materials) {
     }),
     events.on('block:place', (e) => block('block:place', 'place', e, P.normal)),
     events.on('block:hit', (e) => block('block:hit', 'hit', e, P.normal)),
+    // Abattage (render/treeFall.js) : l'arbre craque, s'écrase, puis se brise bloc par bloc.
+    events.on('tree:creak', (e) => engine.play('tree:creak', treeCreakSound, { size: e.size }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.high, maxDistance: 48 })),
+    events.on('tree:crash', (e) => engine.play('tree:crash', treeCrashSound, { size: e.size }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.high, maxDistance: 64 })),
+    events.on('tree:shatter', (e) => block('tree:shatter', 'break', e, P.low, 0.75)),
 
     // Joueur : sons « dans la tête », sans position.
     events.on('player:step', (e) => {
