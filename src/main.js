@@ -58,6 +58,7 @@ import { ShellBoxes, bindShellBoxes } from './render/shellBoxes.js';
 import { Mannequins, bindMannequins } from './render/mannequins.js';
 import { ElytraFX, bindElytraFX } from './render/elytraFX.js';
 import { WeaponFX, bindWeaponFX } from './render/weaponFX.js';
+import { MobArmorFX, bindMobArmorFX } from './render/mobArmorFX.js';
 import { buildTrident, disposeTrident, tintTridents } from './render/tridentModel.js';
 import { setTridentModel } from './gameplay/trident.js';
 import { tickBeacons } from './gameplay/balise.js';
@@ -355,6 +356,8 @@ bindElytraFX(events, elytraFX);
 setTridentModel(buildTrident, disposeTrident, tintTridents);
 const weaponFX = new WeaponFX({ particles: fx.particles, world, player: () => player });
 bindWeaponFX(events, weaponFX);
+// Bardes et cuirasse de loup : éclats, reflets, écailles qui sautent (render/mobArmorFX.js).
+bindMobArmorFX(events, new MobArmorFX({ particles: fx.particles }));
 events.on('trident:channel', (e) => weatherFX?.strikeAt(e.x, e.y, e.z));
 // Mannequins d'armurier : support de bois articulé, armure, poses, vacillement, casse (render/mannequins.js).
 const mannequins = new Mannequins({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities, particles: fx.particles, player: () => player });

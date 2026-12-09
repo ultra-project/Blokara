@@ -28,6 +28,7 @@ import './balise.js';               // balise : pyramide, faisceau, pouvoirs
 import './merveilles.js';            // nuageons, golem de cuivre, gélisoufre, flétrisseur
 import './profondeurs.js';           // guetteur, bourrasque, souche errante, mite d'ombre, clapet            // crocs, tourmentins, rugissement, malédiction du grand veilleur
 import './sacs.js';                   // sacs : plusieurs sortes d'objets dans une case
+import './bardes.js';                 // bardes du cheval, cuirasse du loup, brossage du tatou
 import './rampes.js';                 // rampes de fer : on glisse vers le bas (jamais vers le haut)
 import './livres.js';                 // livre et plume, livre écrit               // étiquette, laisse, selle et montures
 import { registerThrowableItems } from './throwables.js'; // potions jetables et persistantes, fusées

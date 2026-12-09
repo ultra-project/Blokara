@@ -2,6 +2,7 @@
 // une étiquette (écrit en lettres pixelisées au-dessus de la tête, qui jaillit avec un rebond) et réglages
 // des montures (vitesse, saut, hauteur de selle).
 import * as THREE from 'three';
+import { syncArmor } from './mobArmorModel.js';
 
 /**
  * Montures : vitesse (blocs/s) au galop sous le cavalier, vitesse verticale d'un saut, partie du modèle qui
@@ -200,6 +201,8 @@ export function syncGear(mob, dt) {
     mob.saddleDrop = Math.min(1, (mob.saddleDrop ?? 1) + dt * 1.1);
     model.saddle.position.y = model.saddle.userData.top + saddleDropOffset(mob.saddleDrop);
   }
+  // Barde du cheval, cuirasse du loup (src/entity/mobArmorModel.js).
+  if (mob.barding || mob.wolfArmor || model.armor) syncArmor(mob, dt);
   // Nom.
   if (mob.label && mob.label.userData.text !== mob.name) {
     mob.label.removeFromParent();
