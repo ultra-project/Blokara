@@ -90,7 +90,7 @@ function newSeed() {
 /** Minerais qui donnent de l'expérience quand on les casse : [min, max]. */
 export const ORE_XP = {
   minerai_charbon: [0, 2], minerai_charbon_ardoisombre: [0, 2],
-  minerai_diamant: [3, 7], minerai_diamant_ardoisombre: [3, 7],
+  minerai_diamant: [3, 7], minerai_diamant_ardoisombre: [3, 7], minerai_equitine: [4, 8],
   minerai_emeraude: [3, 7], minerai_emeraude_ardoisombre: [3, 7],
   minerai_lapis: [2, 5], minerai_lapis_ardoisombre: [2, 5],
   minerai_voltite: [1, 5], minerai_voltite_ardoisombre: [1, 5],

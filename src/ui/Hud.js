@@ -137,6 +137,7 @@ export class Hud {
 
     const ctx = this.context;
     if (!ctx) return;
+    this.updateElise(ctx);
     // Horloge : texte « Jour 3 · 14:20 · après-midi », sans fond.
     const frac = ctx.fixedTime ?? ctx.cycle.dayFraction;
     const day = Math.floor(ctx.cycle.time / ctx.dayLength) + 1;
@@ -171,6 +172,43 @@ export class Hud {
           this.pendingSince = now;
         }
       }
+    }
+  }
+
+  /**
+   * Élise : barre de vie du boss (ctx.getBoss() → { name, hp, maxHp, enraged } | null) et, mandat d'arrêt en
+   * main, la piste du prévenu en fuite (ctx.getTracker() → { distance, direction } | null).
+   */
+  updateElise(ctx) {
+    const boss = ctx.getBoss?.() ?? null;
+    if (boss || this.bossEl) {
+      if (!this.bossEl) {
+        this.bossEl = document.createElement('div');
+        this.bossEl.id = 'boss-bar';
+        this.bossEl.innerHTML = '<strong></strong><div class="track"><div class="fill"></div></div>';
+        document.body.appendChild(this.bossEl);
+      }
+      this.bossEl.classList.toggle('show', !!boss);
+      if (boss) {
+        const sig = `${boss.name}|${Math.ceil(boss.hp)}|${boss.enraged}`;
+        if (sig !== this.lastBoss) {
+          this.lastBoss = sig;
+          this.bossEl.querySelector('strong').textContent = boss.enraged ? `${boss.name} — furieux` : boss.name;
+          this.bossEl.querySelector('.fill').style.width = `${Math.max(0, Math.min(1, boss.hp / boss.maxHp)) * 100}%`;
+          this.bossEl.classList.toggle('enraged', !!boss.enraged);
+        }
+      }
+    }
+    const track = ctx.getTracker?.() ?? null;
+    if (track || this.trackEl) {
+      if (!this.trackEl) {
+        this.trackEl = document.createElement('div');
+        this.trackEl.id = 'warrant-tracker';
+        document.body.appendChild(this.trackEl);
+      }
+      const text = track ? `Prévenu en fuite · ${track.distance} blocs ${track.direction}` : '';
+      if (text !== this.lastTrack) { this.lastTrack = text; this.trackEl.textContent = text; }
+      this.trackEl.classList.toggle('show', !!track);
     }
   }
 

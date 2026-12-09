@@ -13935,6 +13935,57 @@
    "collision": false,
    "rail": true,
    "boost": true
+  },
+  {
+   "id": "blokara:minerai_equitine",
+   "key": "minerai_equitine",
+   "pattern": "ore",
+   "layer": "opaque",
+   "hardness": 4,
+   "resistance": 4,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 6,
+   "gravity": false,
+   "colors": {
+    "top": "#8ff0b8",
+    "side": "#8ff0b8",
+    "bottom": "#8ff0b8"
+   }
+  },
+  {
+   "id": "blokara:bloc_equitine",
+   "key": "bloc_equitine",
+   "pattern": "metal",
+   "layer": "opaque",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "fer",
+   "light": 9,
+   "gravity": false,
+   "colors": {
+    "top": "#a6f5c6",
+    "side": "#8fe8b4",
+    "bottom": "#7fd6a2"
+   }
+  },
+  {
+   "id": "blokara:barre_tribunal",
+   "key": "barre_tribunal",
+   "pattern": "planks",
+   "layer": "opaque",
+   "hardness": 2.5,
+   "resistance": 6,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#5fae7a",
+    "side": "#6a4428",
+    "bottom": "#5a3a22"
+   }
   }
  ]
 }

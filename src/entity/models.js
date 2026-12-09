@@ -1458,7 +1458,14 @@ const OUTFITS = {
   artiste: { top: 0x7a4aa0, bottom: 0x2a2a30, shoes: 0x6a3a20, skin: SKINS[3], hair: 0x5a3a22, style: 'long', hat: 'beret', scarf: 0xe8b830 },
   retraite: { top: 0xc8b490, bottom: 0x7a7a80, shoes: 0x4a3a2a, skin: SKINS[1], hair: 0xd0d0cc, style: 'chauve', glasses: 0x6a5a4a, brows: 0xd0d0cc },
   cycliste: { top: 0xf0d020, bottom: 0x1a1a1e, shoes: 0x2a2a30, skin: SKINS[2], hair: 0x2a1a10, style: 'court', hat: 'casque_velo', stripes: true, shorts: true },
+  // Prévenu en fuite (pas une tenue de la foule) : combinaison orange, capuche, sac de billets.
+  prevenu: { top: 0xe8701a, bottom: 0xe8701a, shoes: 0xe8e8e8, skin: SKINS[3], hair: 0x16120e, style: 'court', hood: true, extra: 'sac', glasses: 0x101010 },
 };
+
+/** Prévenu en fuite : un citoyen en combinaison orange, lunettes noires et sac sur le dos. */
+function prevenu_en_fuite() {
+  return citoyen('prevenu');
+}
 
 function citoyen(key = 'promeneuse') {
   const o = OUTFITS[key] ?? OUTFITS.promeneuse;
@@ -2729,6 +2736,7 @@ const DEFS = {
   bateau, wagonnet,
   groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
   juge, avocat, greffier, gendarme, agent_antiterroriste, citoyen, vice_de_procedure, pile_de_dossiers, boulette_papier,
+  prevenu_en_fuite, grand_contentieux: pile_de_dossiers,
 };
 const cache = new Map();
 

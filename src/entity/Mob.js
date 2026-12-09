@@ -10,7 +10,7 @@ import {
   GoalSelector, PanicGoal, WanderGoal, LookAtPlayerGoal, IdleLookGoal, SeekShadeGoal, MeleeGoal, RangedGoal,
   AvoidPlayerGoal, EatGrassGoal, TemptGoal, BreedGoal, FollowParentGoal, GoHomeGoal, SitGoal, FollowOwnerGoal,
   ExplodeGoal, SlimeGoal, SwimGoal, FlyGoal, BarterGoal, HoverGoal, GhastGoal, StriderGoal,
-  CounselGoal, FollowPartnerGoal, PaperGoal,
+  CounselGoal, FollowPartnerGoal, PaperGoal, FugitiveGoal, BossGoal,
 } from './ai.js';
 import { SwoopGoal, LucineGoal, LurkGoal, StingGoal } from './ai-inventees.js';
 import { BLOCK } from '../world/blocks.js';
@@ -44,6 +44,8 @@ function buildGoals(m) {
   if (s.piglin) return [new BarterGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
   // Élise.
   if (s.paper) return [new PaperGoal(m)];
+  if (s.boss) return [new BossGoal(m), new MeleeGoal(m), new WanderGoal(m), ...look()];
+  if (s.fugitive) return [new FugitiveGoal(m), new WanderGoal(m), ...look()];
   if (s.counsel) return [new CounselGoal(m), new PanicGoal(m), new WanderGoal(m), ...look()];
   // Créatures inventées.
   if (s.swoops) return [new SwoopGoal(m)];
@@ -206,6 +208,7 @@ export class Mob {
   /** Échelle du modèle (1 = adulte). */
   get scale() {
     if (this.base.slime) return this.size / 4;
+    if (this.base.modelScale) return this.base.modelScale;
     return this.baby ? 0.5 : 1;
   }
 
@@ -726,7 +729,7 @@ export class Mob {
   attach(parent) {
     this.parent = parent;
     const key = this.modelKey();
-    this.model = buildModel(this.type, key);
+    this.model = buildModel(this.base.model ?? this.type, key);
     this.model.key = key;
     this.model.group.rotation.order = 'YXZ';
     parent.add(this.model.group);

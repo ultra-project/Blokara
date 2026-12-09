@@ -24,6 +24,10 @@
 // Élise (world.dimension.id === 'elise') : de même, seules les créatures d'Élise y apparaissent (table par
 // biome : elise_ville, elise_parc, elise_justice), et jamais ailleurs. Les gendarmes et agents défendent la
 // foule : ils attaquent les hostiles proches (`findThreat`) et le joueur qui frappe une créature paisible.
+// Défis d'Élise : le juge délivre un mandat d'arrêt contre un dossier (`issueWarrant`) ; le prévenu en fuite
+// apparaît en ville (`warrantInfo` donne sa distance et sa direction) ; sa pièce à conviction rapportée à un
+// juge rapporte une récompense (`rollVerdict`). Le Recueil du droit posé sur la barre du tribunal fait surgir le
+// Grand Contentieux (`summonBoss`, `bossInfo` pour la barre de vie). Ces deux-là ne disparaissent pas au loin.
 import * as THREE from 'three';
 import { TICK } from './Body.js';
 import { BlockReader, SOLID, LIQUID, IS_WATER } from './blockReader.js';
@@ -32,7 +36,7 @@ import { Arrow, aimArrow, ARROW_SPEED } from './Arrow.js';
 import { Fireball, aimFireball } from './Fireball.js';
 import { ItemEntity, mergeStacks, canMergeStacks, MERGE_RADIUS, PICKUP_DELAY_DEFAULT } from './ItemEntity.js';
 import { SPECIES, FOLLOW_RANGE, LOVE_TICKS, BREED_COOLDOWN, GROW_TICKS, woolItem } from './species.js';
-import { rollLoot, rollBarter, rollCounsel } from './loot.js';
+import { rollLoot, rollBarter, rollCounsel, rollVerdict } from './loot.js';
 import {
   PASSIVE_CAP, HOSTILE_CAP, WATER_CAP, AMBIENT_CAP, VILLAGER_CAP, HOSTILE_MIN_DIST, HOSTILE_MAX_DIST,
   canSpawnHostileAt, canSpawnPassiveAt, canSpawnInWaterAt, canSpawnBatAt, shouldDespawnHostile,
@@ -70,6 +74,10 @@ const BARTER_TICKS = 60;         // le groinard examine le lingot 3 s avant de l
 const WITHER_PERIOD = 40;        // flétrissement : 1 PV toutes les 2 s
 const COUNSEL_TICKS = 50;        // l'avocat rédige 2,5 s avant de remettre son texte
 const GUARD_ALERT = 16;          // blocs : gendarmes et agents qui voient le joueur frapper un passant
+const STREET_Y = 65;             // Élise : pieds au niveau des rues
+const WARRANT_MIN = 40, WARRANT_MAX = 72; // blocs : où le prévenu se cache
+const BOSS_RANGE = 64;           // blocs : barre de vie du boss affichée en deçà
+const MINION_CAP = 5;            // vices de procédure appelés par le boss, au plus, autour de lui
 
 export class EntityManager {
   /**
@@ -432,7 +440,7 @@ export class EntityManager {
       }
     }
     // Élise : qui frappe un passant, un juge, un avocat ou un greffier a affaire aux gendarmes et aux agents.
-    if (survival && s.elise && !s.hostile && !s.guard) this.alertGuards(entity, pl);
+    if (survival && s.elise && !s.hostile && !s.guard && !s.fugitive) this.alertGuards(entity, pl);
     return true;
   }
 
@@ -455,7 +463,7 @@ export class EntityManager {
   findThreat(guard, range) {
     let best = null, bestD = range * range;
     for (const m of this.mobs) {
-      if (!m.hostile || !m.alive || m.frozen) continue;
+      if ((!m.hostile && !m.base.fugitive) || !m.alive || m.frozen) continue;
       const d = m.position.distanceToSquared(guard.position);
       if (d < bestD) { bestD = d; best = m; }
     }
@@ -743,6 +751,30 @@ export class EntityManager {
       return true;
     }
 
+    if (s.judge && (held === 'dossier' || held === 'piece_conviction')) {
+      // Juge : un dossier contre un mandat d'arrêt, une pièce à conviction contre une récompense.
+      if (entity.angryTicks > 0) return false;
+      entity.stopNav();
+      if (player.position) entity.faceToward(player.position.x - p.x, player.position.z - p.z);
+      if (held === 'piece_conviction') {
+        this.consumeHeld(player);
+        this.giveTo(entity, player, rollVerdict(this.rng));
+        this.particles('spark', p.x, top, p.z, 8, { size: 0.16 });
+        this.message('Justice est rendue : le juge vous récompense.', 'ok');
+        events.emit('mob:ambient', { mob: entity, x: p.x, y: p.y, z: p.z, type: entity.type, verdict: true });
+        return true;
+      }
+      const fugitive = this.issueWarrant(entity, player);
+      if (!fugitive) { this.message('Le juge n\'a aucun prévenu à poursuivre ici pour l\'instant.', 'warn'); return true; }
+      this.consumeHeld(player);
+      const hasWarrant = player.inventory?.slots?.some?.((st) => st?.id === 'mandat_arret');
+      if (!hasWarrant) this.giveTo(entity, player, [{ id: 'mandat_arret', count: 1 }]);
+      const info = this.warrantInfo(player);
+      this.message(`Mandat d'arrêt : un prévenu en fuite se cache à ${info.distance} blocs, ${info.direction}.`, 'info');
+      events.emit('mob:ambient', { mob: entity, x: p.x, y: p.y, z: p.z, type: entity.type, warrant: true });
+      return true;
+    }
+
     if (held === 'seau' && entity.type === 'vache' && !entity.baby) {
       // Traite : le seau vide devient un seau de lait.
       if (!player.creative && player.mode !== 'creatif' && player.inventory) {
@@ -838,6 +870,120 @@ export class EntityManager {
     this.particles('paper', p.x, p.y + mob.spec.height + 0.2, p.z, 4, { size: 0.16 });
     events.emit('mob:ambient', { mob, x: p.x, y: p.y, z: p.z, type: mob.type, counsel: true, done: true, item: stack.id });
     return this.spawnItem(p.x + vx * 0.5, p.y + 1.1, p.z + vz * 0.5, stack, { velocity: { x: vx * 2, y: 3, z: vz * 2 } });
+  }
+
+  // --- Défis d'Élise ---------------------------------------------------------------------
+
+  /** Message au joueur (toast du HUD, via l'événement `elise:message`). */
+  message(text, kind = 'info') {
+    events.emit('elise:message', { text, kind });
+  }
+
+  /** `mob` tend des objets au joueur (lancés vers lui). */
+  giveTo(mob, player, stacks) {
+    const p = mob.position;
+    let vx = Math.sin(mob.yaw), vz = Math.cos(mob.yaw);
+    if (player?.position) {
+      const dx = player.position.x - p.x, dz = player.position.z - p.z, d = Math.hypot(dx, dz);
+      if (d > 0.1) { vx = dx / d; vz = dz / d; }
+    }
+    for (const stack of stacks) this.spawnItem(p.x + vx * 0.5, p.y + 1.1, p.z + vz * 0.5, stack, { velocity: { x: vx * 2, y: 3, z: vz * 2 } });
+  }
+
+  /** Prévenu en fuite poursuivi (vivant), ou null. */
+  get fugitive() {
+    const f = this.warrant;
+    return f && f.alive && !f.removed && this.mobs.includes(f) ? f : null;
+  }
+
+  /**
+   * Mandat d'arrêt : fait apparaître un prévenu en fuite dans la ville, entre 40 et 72 blocs du juge (au niveau
+   * des rues), ou garde celui qui court encore. Rend le prévenu, ou null si aucun endroit ne convient.
+   */
+  issueWarrant(judge, player = this.player) {
+    if (this.fugitive) return this.fugitive;
+    const c = judge?.position ?? player.position, rng = this.rng;
+    for (let attempt = 0; attempt < 24; attempt++) {
+      const a = rng() * Math.PI * 2, d = WARRANT_MIN + rng() * (WARRANT_MAX - WARRANT_MIN);
+      const x = Math.floor(c.x + Math.cos(a) * d), z = Math.floor(c.z + Math.sin(a) * d);
+      if (!this.reader.ready(x, z)) continue;
+      const y = findGround(this.reader, x, STREET_Y, z, SPECIES.prevenu_en_fuite.height, 3, 3);
+      if (y === null) continue;
+      const mob = this.trySpawn('prevenu_en_fuite', x + 0.5, y, z + 0.5);
+      if (!mob) continue;
+      this.warrant = mob;
+      return mob;
+    }
+    return null;
+  }
+
+  /** Distance (blocs) et direction (« au nord-est ») du prévenu poursuivi, vues depuis le joueur ; null sinon. */
+  warrantInfo(player = this.player) {
+    const f = this.fugitive;
+    if (!f || !player?.position) return null;
+    const dx = f.position.x - player.position.x, dz = f.position.z - player.position.z;
+    return { distance: Math.round(Math.hypot(dx, dz)), direction: directionText(dx, dz), dx, dz, mob: f };
+  }
+
+  /** Boss en vie (le plus proche), ou null. */
+  get boss() {
+    let best = null, bestD = Infinity;
+    const p = this.player?.position;
+    for (const m of this.mobs) {
+      if (!m.base.boss || !m.alive) continue;
+      const d = p ? m.position.distanceToSquared(p) : 0;
+      if (d < bestD) { bestD = d; best = m; }
+    }
+    return best;
+  }
+
+  /**
+   * Recueil du droit posé sur la barre du tribunal en (x, y, z) : le Grand Contentieux surgit devant la barre.
+   * Un seul à la fois. Rend le boss, ou null.
+   */
+  summonBoss(x, y, z) {
+    if (this.boss) return null;
+    const spec = SPECIES.grand_contentieux;
+    for (const [dx, dz] of [[0, 4], [0, -4], [4, 0], [-4, 0], [3, 3], [-3, -3], [0, 6], [0, -6]]) {
+      const bx = Math.floor(x) + dx, bz = Math.floor(z) + dz;
+      const gy = findGround(this.reader, bx, Math.floor(y), bz, spec.height, 3, 4);
+      if (gy === null) continue;
+      const mob = this.trySpawn('grand_contentieux', bx + 0.5, gy, bz + 0.5);
+      if (!mob) continue;
+      if (this.player) mob.target = this.player;
+      this.particles('paper', bx + 0.5, gy + 2, bz + 0.5, 24, { speed: 2, size: 0.22 });
+      this.particles('smoke', bx + 0.5, gy + 1, bz + 0.5, 16, { size: 0.4 });
+      events.emit('elise:boss', { mob, phase: 1 });
+      return mob;
+    }
+    return null;
+  }
+
+  /** Barre de vie : { name, hp, maxHp, enraged } du boss proche, ou null. */
+  bossInfo() {
+    const b = this.boss, p = this.player?.position;
+    if (!b || (p && b.position.distanceToSquared(p) > BOSS_RANGE * BOSS_RANGE)) return null;
+    return { type: b.type, hp: Math.max(0, b.hp), maxHp: b.maxHp, enraged: !!b.enraged };
+  }
+
+  /** Le boss appelle `n` créatures `type` en renfort autour de lui (plafonné). */
+  summonMinions(mob, type, n) {
+    let around = 0;
+    for (const m of this.mobs) if (m.alive && m.type === type && m.position.distanceToSquared(mob.position) < 24 * 24) around++;
+    const out = [];
+    const spec = SPECIES[type];
+    for (let i = 0; i < n * 3 && out.length < n && around + out.length < MINION_CAP; i++) {
+      const a = this.rng() * Math.PI * 2, r = 2 + this.rng() * 3;
+      const x = Math.floor(mob.position.x + Math.cos(a) * r), z = Math.floor(mob.position.z + Math.sin(a) * r);
+      const y = findGround(this.reader, x, Math.floor(mob.position.y), z, Math.min(spec.height, 2), 3, 3);
+      if (y === null) continue;
+      const m = this.trySpawn(type, x + 0.5, y + (spec.paper ? 1 : 0), z + 0.5);
+      if (!m) continue;
+      m.target = mob.target;
+      this.particles('paper', x + 0.5, y + 1, z + 0.5, 6, { size: 0.16 });
+      out.push(m);
+    }
+    return out;
   }
 
   /** Retire un exemplaire de l'objet tenu (rien en Créatif). */
@@ -1476,6 +1622,7 @@ export class EntityManager {
     for (const m of this.mobs) {
       if (m.dead || m.tamed) continue;
       const dist = m.position.distanceTo(p);
+      if (m.base.persists) { if (dist > 256) m.removed = true; continue; } // prévenu, boss : seulement très loin
       if (m.category === 'hostile') {
         if (shouldDespawnHostile(dist, this.rng)) m.removed = true;
       } else if (m.category === 'water' || m.category === 'ambient' || m.base.elise) {
@@ -1570,4 +1717,11 @@ function rayBox(o, d, x0, y0, z0, x1, y1, z1) {
     if (tmin > tmax) return null;
   }
   return tmin;
+}
+
+/** « au nord », « au sud-ouest »… pour un déplacement (dx, dz) ; le nord est vers -z. */
+export function directionText(dx, dz) {
+  const names = ['au sud', 'au sud-ouest', "à l'ouest", 'au nord-ouest', 'au nord', 'au nord-est', "à l'est", 'au sud-est'];
+  const a = Math.atan2(-dx, dz); // 0 = sud (+z), tourne vers l'ouest (-x)
+  return names[((Math.round(a / (Math.PI / 4)) % 8) + 8) % 8];
 }

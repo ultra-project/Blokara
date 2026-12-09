@@ -10,3 +10,4 @@ import './nature.js';              // nature : buissons de baies sauvages (cueil
 import './tir.js';                 // arc et arbalète : flèches du joueur
 import './vehicules.js';           // pose des bateaux et wagonnets
 import './blocs.js';              // blocs génériques : écorçage, patine du cuivre, coraux, éponge
+import './elise.js';               // Élise : mandat d'arrêt, Recueil du droit à la barre du tribunal
