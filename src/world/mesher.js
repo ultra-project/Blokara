@@ -3,7 +3,9 @@
 // pour le culling des faces en bordure, l'occlusion ambiante et la lumière douce par sommet.
 //
 // Modèles (champ `model` de blocks.json) : cube, liquid, cross, crop, slab, stairs, door, trapdoor,
-// fence, fence_gate, wall, pane, ladder, vine, torch, layer, path, lantern, lily, cactus, bed, portal.
+// fence, fence_gate, wall, pane, ladder, vine, torch, layer, path, lantern, lily, cactus, bed, portal,
+// et les mécanismes de voltite : wire (fil), lever, button, plate, repeater, observer, piston,
+// piston_head, sensor (voir src/gameplay/voltite.js).
 // Les formes en boîtes (modelBoxes) servent aussi aux collisions (src/gameplay/blocks-behaviors.js).
 //
 // Conventions d'orientation (état `facing`, n = −Z, e = +X, s = +Z, w = −X) :
@@ -13,6 +15,9 @@
 //   trappe, échelle, lianes, torche murale : direction opposée au support (le bloc porteur est derrière)
 //   portillon       : direction du regard du poseur (les battants s'ouvrent vers `facing`)
 //   lit             : du pied vers la tête
+//   levier, bouton  : comme la torche (`floor` = posé au sol)
+//   répéteur        : sens du courant (sortie du côté `facing`, entrée à l'opposé)
+//   piston          : côté de la tête (6 directions, up et down compris) ; observateur : côté de l'œil
 //
 // Attributs par sommet (formats imposés par Chunk.js) :
 //   info.x = motif + 64 × variante (variante : tuile de sprite, moitié de porte, fil du bois…)
@@ -49,6 +54,7 @@ export const FACE_SPRITE_SWAY = 5;  // idem, agitée par le vent (plantes d'un b
 export const FACE_SPRITE_LOW = 6;   // moitié basse d'une plante haute
 export const FACE_SPRITE_HIGH = 7;  // moitié haute d'une plante haute
 const VARIANT = 64;                 // info.x = motif + VARIANT × variante
+const GLOW_VARIANT = 7;             // face FACE_FLAME qui garde la couleur du sommet (voltite, TerrainMaterial.js)
 
 // --- Tables précalculées pour la boucle chaude -------------------------------------------------
 const OCCLUDES = new Uint8Array(BLOCK_COUNT);   // cube plein opaque : masque les faces et assombrit (AO)
@@ -136,6 +142,86 @@ export function connectionMask(def, get) {
   return m;
 }
 
+// --- Voltite (src/gameplay/voltite.js) --------------------------------------------------------
+/** Directions des blocs orientés dans les 6 sens (pistons, observateurs). */
+export const DIRS6 = { ...DIRS, up: [0, 1, 0], down: [0, -1, 0] };
+export const OPPOSITE6 = { ...OPPOSITE, up: 'down', down: 'up' };
+const IS_WIRE = new Uint8Array(BLOCK_COUNT);
+/** Mécanismes auxquels le fil se raccorde (dans toutes les directions). */
+const WIRE_LINKS = new Set(['torche_voltite', 'levier', 'bouton_pierre', 'bouton_bois', 'plaque_pression_pierre',
+  'plaque_pression_bois', 'capteur_jour', 'bloc_voltite']);
+for (let i = 0; i < BLOCK_COUNT; i++) if (BLOCK_DEFS[i].model === 'wire') IS_WIRE[i] = 1;
+export const isWire = (num) => IS_WIRE[num] === 1;
+/** Cube plein opaque (masque ses voisins ; conduit le courant de voltite). */
+export const occludes = (num) => OCCLUDES[num] === 1;
+
+/** Le fil se raccorde-t-il au bloc `n`, situé du côté `k` (n, e, s, w) ? */
+function wireLinksTo(n, k) {
+  if (!n) return false;
+  if (n.model === 'wire' || WIRE_LINKS.has(n.key)) return true;
+  if (n.model === 'repeater') return n.state.facing === k || n.state.facing === OPPOSITE[k];
+  if (n.model === 'observer') return n.state.facing === k; // sa sortie (dos) regarde le fil
+  return false;
+}
+
+/**
+ * Raccords d'un fil de voltite d'après ses voisins (`get(dx, dy, dz)` → numéro) : bits CONN n, e, s, w
+ * pour les bras, et CONN[k] << 4 quand le fil grimpe sur le bloc voisin du côté k. Un fil passe à la
+ * marche au-dessus si rien d'opaque ne le recouvre, et à la marche en dessous si le côté est dégagé.
+ */
+export function wireMask(get) {
+  let m = 0;
+  const covered = OCCLUDES[get(0, 1, 0)] === 1;
+  for (const k of DIR_NAMES) {
+    const d = DIRS[k];
+    const side = get(d[0], 0, d[2]);
+    if (wireLinksTo(BLOCK_DEFS[side], k)) { m |= CONN[k]; continue; }
+    if (!covered && OCCLUDES[side] === 1 && IS_WIRE[get(d[0], 1, d[2])]) { m |= CONN[k] | (CONN[k] << 4); continue; }
+    if (OCCLUDES[side] !== 1 && IS_WIRE[get(d[0], -1, d[2])]) m |= CONN[k];
+  }
+  return m;
+}
+
+/** Directions (n, e, s, w) vers lesquelles un fil envoie son courant : ses bras ; un bras seul file tout droit ; sans bras, partout. */
+export function wirePointing(mask) {
+  const arms = mask & 15;
+  if (arms === 0) return 15;
+  if (arms === CONN.n || arms === CONN.s) return CONN.n | CONN.s;
+  if (arms === CONN.e || arms === CONN.w) return CONN.e | CONN.w;
+  return arms;
+}
+
+/** Couleur d'un fil selon sa puissance 0..15 (rouge sombre éteint, vif allumé). */
+export function wireColor(power) {
+  const k = power / 15;
+  // Allumé, le fil est émissif (le shader ajoute ~2 × la couleur) : on garde le vert très bas pour rester rouge.
+  return power > 0 ? [0.3 + 0.45 * k, 0.004 + 0.006 * k, 0.004] : [0.3, 0.03, 0.02];
+}
+
+/** Tourne une boîte décrite pour `facing = up` vers l'une des 6 directions. */
+export function orientBox(b, facing) {
+  if (facing === 'up' || !facing) return b;
+  if (facing === 'down') return [b[0], 1 - b[4], 1 - b[5], b[3], 1 - b[1], 1 - b[2], b[6]];
+  const n = [b[0], b[2], 1 - b[4], b[3], b[5], 1 - b[1], b[6]]; // +Y devient −Z (nord)
+  return rotateBox(n, facing);
+}
+const orientAll = (boxes, facing) => boxes.map((b) => orientBox(b, facing));
+
+/** Couleur d'une boîte de mécanisme selon son style (rendu et icônes) ; null = couleurs du bloc. */
+export function boxStyleColor(def, style) {
+  const st = def.state;
+  switch (style) {
+    case 'stone': return [0.55, 0.55, 0.55];
+    case 'handle': case 'rod': return [0.5, 0.37, 0.21];
+    case 'pin': return st.powered ? [0.6, 0.008, 0.004] : [0.38, 0.08, 0.06];
+    case 'face': return def.top;
+    case 'obsface': return [0.3, 0.3, 0.33];
+    case 'obsback': return st.powered ? [0.6, 0.008, 0.004] : [0.42, 0.24, 0.22];
+    case 'sensor': return st.power > 0 ? [0.55, 0.7, 0.9] : def.top;
+    default: return null;
+  }
+}
+
 const boxCache = new Map();
 
 /**
@@ -143,7 +229,7 @@ const boxCache = new Map();
  * `conn` : masque de connexions pour les barrières, murets et vitres.
  */
 export function modelBoxes(def, conn = 0) {
-  const key = def.num * 32 + conn;
+  const key = def.num * 256 + conn;
   let boxes = boxCache.get(key);
   if (!boxes) {
     boxes = computeBoxes(def, conn);
@@ -242,6 +328,41 @@ function computeBoxes(def, conn) {
       }
       return rotateAll(out, st.facing);
     }
+    case 'wire': {
+      if ((conn & 15) === 0) return [B(5, 0, 5, 11, 0.5, 11)];
+      const out = [B(6, 0, 6, 10, 0.5, 10)];
+      const point = wirePointing(conn);
+      for (const k of DIR_NAMES) {
+        if (point & CONN[k]) out.push(rotateBox(B(6, 0, 0, 10, 0.5, 6), k));
+        if (conn & (CONN[k] << 4)) out.push(rotateBox(B(6, 0, 0, 10, 16, 0.5), k));
+      }
+      return out;
+    }
+    case 'lever': {
+      const on = st.powered;
+      if (st.facing === 'floor') return [B(5, 0, 4, 11, 3, 12, 'stone'), on ? B(7, 3, 5, 9, 11, 7, 'handle') : B(7, 3, 9, 9, 11, 11, 'handle')];
+      return rotateAll([B(5, 4, 13, 11, 12, 16, 'stone'), on ? B(7, 9, 5, 9, 11, 13, 'handle') : B(7, 5, 5, 9, 7, 13, 'handle')], st.facing);
+    }
+    case 'button': {
+      const d = st.powered ? 1 : 2;
+      if (st.facing === 'floor') return [B(5, 0, 6, 11, d, 10)];
+      return rotateAll([B(5, 6, 16 - d, 11, 10, 16)], st.facing);
+    }
+    case 'plate':
+      return [B(1, 0, 1, 15, st.powered ? 0.5 : 1, 15)];
+    case 'repeater': {
+      const back = 6 + 2 * ((st.delay ?? 1) - 1);
+      return rotateAll([B(0, 0, 0, 16, 2, 16, 'stone'), B(7, 2, 2, 9, 7, 4, 'pin'), B(7, 2, back, 9, 7, back + 2, 'pin')], st.facing);
+    }
+    case 'sensor':
+      return [B(0, 0, 0, 16, 6, 16, 'sensor')];
+    case 'observer':
+      // Décrit pour `facing = up` : l'œil dessus, la sortie dessous.
+      return orientAll([B(0, 1, 0, 16, 15, 16), B(0, 15, 0, 16, 16, 16, 'obsface'), B(0, 0, 0, 16, 1, 16, 'obsback')], st.facing);
+    case 'piston':
+      return orientAll(st.extended ? [B(0, 0, 0, 16, 12, 16)] : [B(0, 0, 0, 16, 12, 16), B(0, 12, 0, 16, 16, 16, 'face')], st.facing);
+    case 'piston_head':
+      return orientAll([B(0, 12, 0, 16, 16, 16, 'face'), B(6, -4, 6, 10, 12, 10, 'rod')], st.facing);
     default:
       return [B(0, 0, 0, 16, 16, 16)];
   }
@@ -450,6 +571,21 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
   const st = def.state;
   switch (def.model) {
     case 'torch': pushTorch(t, def, x, y, z, light); return;
+    case 'wire': {
+      const conn = wireMask((dx, dy, dz) => at(x + dx, y + dy, z + dz));
+      const o = { color: wireColor(st.power), pattern: 0, variant: GLOW_VARIANT, type: st.power > 0 ? FACE_FLAME : undefined };
+      for (const b of modelBoxes(def, conn)) pushBox(t, def, x, y, z, b, tint, o);
+      return;
+    }
+    case 'lever': case 'button': case 'plate': case 'repeater': case 'sensor': case 'observer': case 'piston': case 'piston_head':
+      for (const b of modelBoxes(def)) {
+        const color = boxStyleColor(def, b[6]);
+        const glow = (b[6] === 'pin' || b[6] === 'obsback') && st.powered;
+        const pattern = b[6] === 'handle' || b[6] === 'rod' || (b[6] === 'face' && !def.sticky) ? PATTERN.planks
+          : b[6] === 'stone' ? PATTERN.stone : b[6] === 'sensor' || b[6] === 'face' || b[6] === 'pin' ? 0 : undefined;
+        pushBox(t, def, x, y, z, b, tint, color ? { color, pattern, variant: glow ? GLOW_VARIANT : 0, type: glow ? FACE_FLAME : undefined } : undefined);
+      }
+      return;
     case 'portal': {
       // Portail : un plan vertical au milieu de la case, visible des deux côtés, selon `axis`
       // (x : le portail s'étend en X). Il ne masque pas ses voisins (pas un cube plein).
@@ -596,14 +732,16 @@ function pushTorch(t, def, x, y, z, light) {
         t.pos.push(x + cx + (c[0] ? T_HALF : -T_HALF) + sx * yy, y + y00 + yy, z + cz + (c[2] ? T_HALF : -T_HALF) + sz * yy);
         t.nor.push(face.dir[0], face.dir[1], face.dir[2]);
         t.col.push(color[0], color[1], color[2]);
-        t.info.push(def.patternId, type, type === FACE_FLAME ? 1 : face.shade);
+        t.info.push(def.patternId + (type === FACE_FLAME && def.key === 'torche_voltite' ? VARIANT * GLOW_VARIANT : 0), type, type === FACE_FLAME ? 1 : face.shade);
         t.lit.push(sky, blk);
       }
       t.idx.push(start, start + 1, start + 2, start, start + 2, start + 3);
     }
   };
   box(0, T_STICK, def.side, FACE_SIDE, false);
-  box(T_STICK, T_TOP, def.top, FACE_FLAME, true);
+  // Torche de voltite éteinte : tête sombre, sans lueur.
+  const lit = def.state.lit !== false;
+  box(T_STICK, T_TOP, lit ? def.top : [0.32, 0.07, 0.05], lit ? FACE_FLAME : FACE_SIDE, true);
 }
 
 // --- Liquides ----------------------------------------------------------------------------------

@@ -11,6 +11,7 @@ export const CATEGORIES = [
   { id: 'decoration', label: 'Décoration', icon: 'lanterne' },
   { id: 'minerais', label: 'Minerais', icon: 'minerai_diamant' },
   { id: 'fonctionnels', label: 'Blocs utiles', icon: 'etabli' },
+  { id: 'mecanismes', label: 'Mécanismes', icon: 'piston' },
   { id: 'outils', label: 'Outils', icon: 'pioche_fer' },
   { id: 'combat', label: 'Combat', icon: 'epee_diamant' },
   { id: 'nourriture', label: 'Nourriture', icon: 'pomme' },
@@ -23,6 +24,10 @@ const WOOD_PARTS = /^(buche|bois|planches|feuilles|pousse|escaliers|dalle|porte|
 const BUILD = /(^|_)(planches|escaliers|dalle|muret|briques|taillee?|polie?|lisse|beton|marbre|crepi|tuiles|verre|vitre|terre_cuite|asphalte|trottoir|marquage|quartz|gres|cuivre|carreaux)(_|$)/;
 const DECOR = /^(laine_|tapis_|lit_|lanterne|lampadaire|bibliotheque|echelle|lit$|pierre_lumineuse|toile|lettre_|barreaux_)/;
 const FUNCTIONAL = new Set(['etabli', 'fourneau', 'coffre', 'torche', 'terre_labouree', 'briquet', 'table_enchantement', 'alambic', 'composteur', 'rail', 'rail_propulseur']);
+/** Mécanismes de voltite (src/gameplay/voltite.js). */
+const MECHANISMS = new Set(['torche_voltite', 'levier', 'bouton_pierre', 'bouton_bois', 'plaque_pression_pierre', 'plaque_pression_bois',
+  'lampe_voltite', 'repeteur_voltite', 'observateur', 'piston', 'piston_collant', 'capteur_jour', 'dynamite', 'porte_fer', 'trappe_fer',
+  'bloc_musique', 'bloc_slime']);
 const MINERAL = new Set(['fer_brut', 'or_brut', 'cuivre_brut', 'pepite_fer', 'pepite_cuivre', 'eclat_amethyste', 'charbon', 'lingot_fer', 'lingot_or', 'lingot_cuivre', 'diamant', 'emeraude', 'lapis', 'pepite_or', 'quartz_ardent', 'poudre_voltite', 'eclat_equitine']);
 
 function blockDef(it) {
@@ -34,6 +39,7 @@ export function itemCategory(key) {
   if (!it) return null;
   if (it.kind === 'block') {
     if (FUNCTIONAL.has(key)) return 'fonctionnels';
+    if (MECHANISMS.has(key)) return 'mecanismes';
     if (key.startsWith('minerai_') || /^bloc_(charbon|fer|or|diamant|lapis|voltite|cuivre|emeraude|equitine)$/.test(key)) return 'minerais';
     const d = blockDef(it);
     if (d?.pattern === 'plant' || d?.pattern === 'cactus' || /^(citrouille|pasteque|botte_foin|canne_a_sucre|bloc_mousse|tapis_mousse|feuilles_azalee.*|bloc_corail_.*|bloc_champignon_.*|tige_champignon|eponge.*)$/.test(key)) return 'plantes';
