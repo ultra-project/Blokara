@@ -439,7 +439,7 @@ body.has-minimap.minimap-large #toasts { --minimap-top: 284px; }
 .inv-footer .meta { font: 500 13px var(--body); color: var(--ink-soft); margin-left: 10px; }
 .inv-footer .hint { font: 500 12px var(--body); color: var(--ink-dim); text-align: right; }
 #cursor-stack { position: fixed; z-index: 10; pointer-events: none; transform: translate(-50%, -50%) rotate(-4deg); width: 56px; display: none; }
-#cursor-stack .slot { background: transparent; border-color: transparent; }
+#cursor-stack .slot, #cursor-stack .slot:hover { background: transparent; border-color: transparent; box-shadow: none; animation: none; transform: none; } /* juste l'objet, aucune trace de case */
 #cursor-stack .slot img { filter: drop-shadow(0 8px 0 rgba(0, 0, 0, 0.4)); }
 .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
 .tab { display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px 3px; cursor: pointer; border: 0; border-radius: 10px;
