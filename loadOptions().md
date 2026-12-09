@@ -12,7 +12,7 @@ tags:
 # loadOptions()
 
 ## Connections
-- [[dot-constructor()_104]] - `calls` [EXTRACTED]
+- [[dot-constructor()_94]] - `calls` [EXTRACTED]
 - [[Options.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Optionsjs

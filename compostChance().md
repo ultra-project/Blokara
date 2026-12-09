@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/farming.js"
 type: "code"
-community: "withState"
+community: "behaviors.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/behaviorsjs
 ---
 
 # compostChance()
@@ -17,4 +17,4 @@ tags:
 - [[getItem()_1]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

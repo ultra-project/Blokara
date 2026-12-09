@@ -15,7 +15,7 @@ tags:
 - [[at()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[cornerLight()]] - `calls` [EXTRACTED]
-- [[lightAt()_1]] - `calls` [EXTRACTED]
+- [[lightAt()]] - `calls` [EXTRACTED]
 - [[liquidCorner()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 

@@ -9,9 +9,9 @@ members: 35
 
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()]] - code - src/audio/ambience.js
-- [[dot-constructor()_75]] - code - src/audio/ambience.js
-- [[dot-update()_13]] - code - src/audio/ambience.js
+- [[dot-build()_1]] - code - src/audio/ambience.js
+- [[dot-constructor()_68]] - code - src/audio/ambience.js
+- [[dot-update()_16]] - code - src/audio/ambience.js
 - [[ALIASES]] - code - src/audio/mobVoices.js
 - [[Ambience]] - code - src/audio/ambience.js
 - [[BIG_FIRE]] - code - src/audio/ambience.js
@@ -35,11 +35,11 @@ members: 35
 - [[mobVoices.js]] - code - src/audio/mobVoices.js
 - [[noiseBuffer()]] - code - src/audio/synth.js
 - [[offline.js]] - code - src/audio/offline.js
-- [[pick()_1]] - code - src/audio/synth.js
+- [[pick()]] - code - src/audio/synth.js
 - [[rumbleSound()]] - code - src/audio/ambience.js
 - [[shape()]] - code - src/audio/mobVoices.js
 - [[shared()]] - code - src/audio/synth.js
-- [[smooth()_4]] - code - src/audio/ambience.js
+- [[smooth()_2]] - code - src/audio/ambience.js
 - [[vocal()]] - code - src/audio/mobVoices.js
 - [[voiceKeyFor()]] - code - src/audio/mobVoices.js
 - [[waterfallLevel()]] - code - src/audio/ambience.js
@@ -52,17 +52,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 70 edges to [[_COMMUNITY_synth.js]]
+- 69 edges to [[_COMMUNITY_synth.js]]
 - 14 edges to [[_COMMUNITY_audio.test.js]]
-- 7 edges to [[_COMMUNITY_portalOpening.js]]
+- 8 edges to [[_COMMUNITY_portalOpening.js]]
 - 7 edges to [[_COMMUNITY_music.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 2 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
 - [[offline.js]] - degree 45, connects to 4 communities
-- [[mobVoices.js]] - degree 22, connects to 4 communities
 - [[ambience.js]] - degree 25, connects to 3 communities
-- [[voiceKeyFor()]] - degree 5, connects to 3 communities
+- [[mobVoices.js]] - degree 22, connects to 3 communities
+- [[voiceKeyFor()]] - degree 5, connects to 2 communities
 - [[shared()]] - degree 3, connects to 2 communities

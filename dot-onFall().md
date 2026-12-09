@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "BlockAnimations"
+community: "blockAnimations.test.js"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/blockAnimationstestjs
 ---
 
 # .onFall()
@@ -16,6 +16,6 @@ tags:
 - [[dot-mesh()_1]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 - [[animatable()]] - `calls` [EXTRACTED]
-- [[key()_6]] - `calls` [EXTRACTED]
+- [[key()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

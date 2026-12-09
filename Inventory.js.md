@@ -17,6 +17,7 @@ tags:
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports_from` [EXTRACTED]
+- [[creatures-lot6d.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
 - [[getItem()_1]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]

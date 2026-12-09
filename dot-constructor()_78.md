@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "Simulation"
-location: "L118"
+community: "music.js"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/musicjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/musicjs

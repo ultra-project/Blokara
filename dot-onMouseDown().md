@@ -12,17 +12,17 @@ tags:
 # .onMouseDown()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[dot-clickBook()]] - `calls` [EXTRACTED]
 - [[dot-clickCreative()]] - `calls` [EXTRACTED]
 - [[dot-clickEnchant()]] - `calls` [EXTRACTED]
 - [[dot-clickOutput()]] - `calls` [EXTRACTED]
 - [[dot-clickSlot()]] - `calls` [EXTRACTED]
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[dot-constructor()_76]] - `calls` [EXTRACTED]
+- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[dot-constructor()_72]] - `calls` [EXTRACTED]
 - [[dot-quickMove()]] - `calls` [EXTRACTED]
 - [[dot-remember()]] - `calls` [EXTRACTED]
-- [[dot-render()_2]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[dot-throwStack()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[loadList()]] - `calls` [EXTRACTED]

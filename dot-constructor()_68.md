@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "t"
-location: "L7"
+community: "offline.js"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/offlinejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/offlinejs

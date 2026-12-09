@@ -1,22 +1,19 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "keybinds.js"
-location: "L152"
+community: "introWater.js"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/keybindsjs
+  - community/introWaterjs
 ---
 
 # .finish()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-skip()]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [EXTRACTED]
-- [[dot-write()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-constructor()_66]] - `calls` [EXTRACTED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/keybindsjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

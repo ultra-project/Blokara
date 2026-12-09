@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/PostFX.js"
 type: "code"
-community: "three"
+community: "PostFX"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/PostFX
 ---
 
 # .setQuality()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PostFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/PostFX

@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "GhastGoal"
-location: "L800"
+community: "ChaseGoal"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GhastGoal
+  - community/ChaseGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()_2]] - `calls` [EXTRACTED]
-- [[GhastGoal]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GhastGoal
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

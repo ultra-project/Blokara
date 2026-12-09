@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L69"
+community: "buildGoals"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/buildGoals
 ---
 
 # .tick()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[LaserGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

@@ -1,20 +1,20 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L78"
+community: "HoverGoal"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/HoverGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-tick()_41]] - `calls` [INFERRED]
-- [[dot-tickBoat()]] - `calls` [EXTRACTED]
-- [[dot-tickCart()]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-ring()]] - `calls` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[floorBelow()]] - `calls` [EXTRACTED]
+- [[offset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/HoverGoal

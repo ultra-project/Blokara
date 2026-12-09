@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "events.js"
+community: "fonctionnels.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/fonctionnelsjs
 ---
 
 # CAMPFIRE_COOK_TICKS
@@ -15,4 +15,4 @@ tags:
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "EntityManager.js"
-location: "L228"
+community: "EntityManager"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/EntityManager
 ---
 
 # chunkRoll()
@@ -16,4 +16,4 @@ tags:
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

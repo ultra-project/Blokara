@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-bubble()]] - `calls` [EXTRACTED]
 - [[dot-lightAt()_2]] - `calls` [EXTRACTED]
-- [[dot-spawn()_2]] - `calls` [INFERRED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_5]] - `calls` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

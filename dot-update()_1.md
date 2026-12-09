@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "EFFECT_INFO"
-location: "L26"
+community: "surroundings.js"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EFFECT_INFO
+  - community/surroundingsjs
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-scan()]] - `calls` [EXTRACTED]
+- [[dot-updateContext()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EFFECT_INFO
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

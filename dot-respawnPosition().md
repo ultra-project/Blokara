@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".restore"
-location: "L1087"
+community: ".step"
+location: "L1089"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/step
 ---
 
 # .respawnPosition()
@@ -18,4 +18,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[bedRespawnSpot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/step

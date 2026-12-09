@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-remember()]] - `calls` [EXTRACTED]
-- [[dot-render()_2]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 

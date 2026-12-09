@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "ai.js"
-location: "L415"
+community: "audio.test.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChaseGoal]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

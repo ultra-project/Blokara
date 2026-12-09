@@ -12,7 +12,7 @@ tags:
 # .render()
 
 ## Connections
-- [[dot-update()_26]] - `calls` [INFERRED]
+- [[dot-update()_14]] - `calls` [INFERRED]
 - [[Vehicle]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

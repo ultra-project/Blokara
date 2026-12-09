@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "getItem"
-location: "L122"
+community: ".step"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/step
 ---
 
 # speedFactor()
@@ -17,4 +17,4 @@ tags:
 - [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/step

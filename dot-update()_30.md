@@ -1,23 +1,19 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L112"
+community: "ChestAnimations"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/ChestAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-monsterNear()]] - `calls` [EXTRACTED]
-- [[dot-say()]] - `calls` [EXTRACTED]
-- [[dot-wake()]] - `calls` [EXTRACTED]
-- [[SleepController]] - `method` [EXTRACTED]
-- [[canSleepAt()]] - `calls` [EXTRACTED]
-- [[dayTicks()]] - `calls` [EXTRACTED]
-- [[nextMorning()]] - `calls` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

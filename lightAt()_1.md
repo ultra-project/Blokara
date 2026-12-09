@@ -1,22 +1,17 @@
 ---
-source_file: "src/world/mesher.js"
+source_file: "src/gameplay/nature.js"
 type: "code"
-community: "mesher.js"
-location: "L545"
+community: "BLOCK_DEFS"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/BLOCK_DEFS
 ---
 
 # lightAt()
 
 ## Connections
-- [[buildChunkMesh()]] - `calls` [EXTRACTED]
-- [[cornerLight()]] - `calls` [EXTRACTED]
-- [[mesher.js]] - `contains` [EXTRACTED]
-- [[paddedIndex()]] - `calls` [EXTRACTED]
-- [[pushBox()]] - `calls` [EXTRACTED]
-- [[pushLiquid()]] - `calls` [EXTRACTED]
+- [[nature.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

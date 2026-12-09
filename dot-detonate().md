@@ -12,7 +12,7 @@ tags:
 # .detonate()
 
 ## Connections
-- [[dot-tick()_34]] - `calls` [EXTRACTED]
+- [[dot-tick()_32]] - `calls` [EXTRACTED]
 - [[PrimedDynamite]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/dynamitetestjs

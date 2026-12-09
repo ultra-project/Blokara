@@ -1,19 +1,21 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L202"
+community: "Mob.js"
+location: "L878"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Mobjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_6]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-render()_2]] - `calls` [EXTRACTED]
+- [[dot-trySpawn()]] - `calls` [INFERRED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[disposeGear()]] - `calls` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

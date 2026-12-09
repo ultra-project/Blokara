@@ -41,6 +41,6 @@ tags:
 - [[tickIllageois()]] - `indirect_call` [INFERRED]
 - [[tickLifespan()]] - `contains` [EXTRACTED]
 - [[tickRoar()]] - `contains` [EXTRACTED]
-- [[trample()]] - `contains` [EXTRACTED]
+- [[trample()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/illageoisjs

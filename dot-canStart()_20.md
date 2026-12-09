@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "EatGrassGoal"
-location: "L208"
+community: "ChaseGoal"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EatGrassGoal
+  - community/ChaseGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[dot-grassAt()]] - `calls` [EXTRACTED]
-- [[EatGrassGoal]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EatGrassGoal
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

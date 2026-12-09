@@ -8,9 +8,9 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[dot-constructor()_108]] - code - src/render/leashes.js
+- [[dot-constructor()_111]] - code - src/render/leashes.js
 - [[dot-put()]] - code - src/render/leashes.js
-- [[dot-update()_31]] - code - src/render/leashes.js
+- [[dot-update()_29]] - code - src/render/leashes.js
 - [[KNOT]] - code - src/render/leashes.js
 - [[LEASH_BREAK]] - code - src/gameplay/attelage.js
 - [[LEASH_SLACK]] - code - src/gameplay/attelage.js
@@ -37,20 +37,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_events.js]]
+- 6 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 3 edges to [[_COMMUNITY_faune.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_items.js]]
 - 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_harness.js]]
+- 1 edge to [[_COMMUNITY_portal.js]]
+- 1 edge to [[_COMMUNITY_frame]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_Mob]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 
 ## Top bridge nodes
-- [[attelage.js]] - degree 26, connects to 8 communities
+- [[attelage.js]] - degree 26, connects to 9 communities
 - [[leashes.js]] - degree 12, connects to 3 communities
-- [[dot-update()_31]] - degree 6, connects to 1 community
+- [[dot-update()_29]] - degree 6, connects to 1 community
 - [[LeashRenderer]] - degree 5, connects to 1 community
 - [[ropePoints()]] - degree 3, connects to 1 community

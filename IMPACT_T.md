@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "PlayerView.js"
+community: "weaponAnim.js"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/weaponAnimjs
 ---
 
 # IMPACT_T
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[weaponAnim.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

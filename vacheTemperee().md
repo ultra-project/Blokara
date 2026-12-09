@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vacheFroide"
+community: "mul"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vacheFroide
+  - community/mul
 ---
 
 # vacheTemperee()
@@ -19,4 +19,4 @@ tags:
 - [[vache_champignon()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vacheFroide
+#graphify/code #graphify/EXTRACTED #community/mul

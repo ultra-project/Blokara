@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "t"
-location: "L142"
+community: "minimap.test.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/minimaptestjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_70]] - `calls` [EXTRACTED]
-- [[dot-onClose()_3]] - `calls` [EXTRACTED]
-- [[dot-trade()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[dot-constructor()_74]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

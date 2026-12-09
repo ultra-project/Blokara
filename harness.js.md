@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "harness.js"
+community: "Mob"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/Mob
 ---
 
 # harness.js
@@ -20,7 +20,7 @@ tags:
 - [[RIDEABLE]] - `contains` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
-- [[box()_4]] - `contains` [EXTRACTED]
+- [[box()_1]] - `contains` [EXTRACTED]
 - [[buildLabel()]] - `contains` [EXTRACTED]
 - [[buildSaddle()]] - `contains` [EXTRACTED]
 - [[canSaddle()]] - `contains` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[syncGear()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/Mob

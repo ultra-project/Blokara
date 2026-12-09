@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Chat.js"
 type: "code"
-community: "Chat"
+community: "commands.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/commandsjs
 ---
 
 # Chat.js
@@ -17,4 +17,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[runCommand()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/commandsjs

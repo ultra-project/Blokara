@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "harness.js"
-location: "L316"
+community: "Mob"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/Mob
 ---
 
 # .seat()
@@ -15,4 +15,4 @@ tags:
 - [[Mob]] - `method` [EXTRACTED]
 - [[saddleTop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/Mob

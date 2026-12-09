@@ -1,12 +1,12 @@
 ---
 source_file: "tests/gameplay.test.js"
 type: "code"
-community: "getItem"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/blocksjs
 ---
 
 # gameplay.test.js
@@ -32,7 +32,7 @@ tags:
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[fitsSlot()]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `imports` [EXTRACTED]
-- [[g3()_1]] - `contains` [EXTRACTED]
+- [[g3()]] - `contains` [EXTRACTED]
 - [[getItem()_1]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[reduceDamage()]] - `imports` [EXTRACTED]
@@ -43,6 +43,6 @@ tags:
 - [[setMode()]] - `contains` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
 - [[tickFurnace()]] - `imports` [EXTRACTED]
-- [[ticks()_1]] - `contains` [EXTRACTED]
+- [[ticks()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/blocksjs

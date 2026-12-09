@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "items.js"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/itemsjs
 ---
 
 # SPECIES
@@ -18,6 +18,7 @@ tags:
 - [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
+- [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
 - [[dragons.test.js]] - `imports` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
@@ -31,4 +32,4 @@ tags:
 - [[spawnEggs.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

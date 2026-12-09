@@ -1,17 +1,17 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "constants.js"
-location: "L24"
+community: "pyramides.test.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/pyramidestestjs
 ---
 
 # hash()
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/pyramidestestjs

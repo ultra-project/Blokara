@@ -2,7 +2,7 @@
 source_file: ".github/workflows/obsidian.yml"
 type: "code"
 community: "steps"
-location: "L34"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # name
 
 ## Connections
-- [[steps_4]] - `contains` [EXTRACTED]
+- [[obsidian.yml]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

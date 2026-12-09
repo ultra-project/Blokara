@@ -1,26 +1,21 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Player"
-location: "L284"
+community: "fishing.js"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/fishingjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-applyInput()]] - `calls` [EXTRACTED]
-- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-ride()]] - `calls` [EXTRACTED]
-- [[dot-update()_16]] - `calls` [EXTRACTED]
-- [[dot-updateActions()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()]] - `calls` [EXTRACTED]
-- [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
-- [[dot-updateTarget()_1]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
+- [[biteDelay()]] - `calls` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
+- [[isWaterNum()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/fishingjs

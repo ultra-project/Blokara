@@ -12,7 +12,7 @@ tags:
 # .shootFireball()
 
 ## Connections
-- [[dot-attach()_3]] - `calls` [INFERRED]
+- [[dot-attach()_4]] - `calls` [INFERRED]
 - [[dot-shootArrow()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[Fireball]] - `calls` [EXTRACTED]

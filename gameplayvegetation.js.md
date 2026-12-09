@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "events.js"
+community: "mobilier.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/mobilierjs
 ---
 
 # gameplay/vegetation.js
@@ -21,10 +21,10 @@ tags:
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[box()_2]] - `contains` [EXTRACTED]
+- [[box()_3]] - `contains` [EXTRACTED]
 - [[boxes()_1]] - `indirect_call` [INFERRED]
 - [[canSurvive()]] - `imports` [EXTRACTED]
-- [[def()_2]] - `contains` [EXTRACTED]
+- [[def()_5]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

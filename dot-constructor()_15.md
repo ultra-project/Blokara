@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "ai.js"
-location: "L443"
+community: "BlockEntities"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/BlockEntities
 ---
 
 # .constructor()
 
 ## Connections
-- [[MeleeGoal]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/BlockEntities

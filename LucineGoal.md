@@ -12,14 +12,14 @@ tags:
 # LucineGoal
 
 ## Connections
-- [[dot-canContinue()_13]] - `method` [EXTRACTED]
-- [[dot-canStart()_17]] - `method` [EXTRACTED]
-- [[dot-constructor()_24]] - `method` [EXTRACTED]
+- [[dot-canContinue()_5]] - `method` [EXTRACTED]
+- [[dot-canStart()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_22]] - `method` [EXTRACTED]
 - [[dot-drop()]] - `method` [EXTRACTED]
 - [[dot-findItem()]] - `method` [EXTRACTED]
-- [[dot-start()_16]] - `method` [EXTRACTED]
-- [[dot-stop()_16]] - `method` [EXTRACTED]
-- [[dot-tick()_23]] - `method` [EXTRACTED]
+- [[dot-start()_6]] - `method` [EXTRACTED]
+- [[dot-stop()_5]] - `method` [EXTRACTED]
+- [[dot-tick()_10]] - `method` [EXTRACTED]
 - [[dot-wander()]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]

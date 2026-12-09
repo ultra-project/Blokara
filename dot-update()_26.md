@@ -1,21 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "EntityManager"
-location: "L169"
+community: "main.js"
+location: "L95"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/EntityManager
+  - graphify/EXTRACTED
+  - community/mainjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()]] - `calls` [INFERRED]
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-tick()_41]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/mainjs

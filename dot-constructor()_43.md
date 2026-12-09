@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "Stats"
-location: "L6"
+community: "enchantTable.js"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/enchantTablejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Stats]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

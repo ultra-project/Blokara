@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: ".simulate"
-location: "L225"
+community: "Mob"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulate
+  - community/Mob
 ---
 
 # .applyShape()
 
 ## Connections
-- [[dot-constructor()_56]] - `calls` [EXTRACTED]
+- [[dot-constructor()]] - `calls` [EXTRACTED]
 - [[dot-growUp()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulate
+#graphify/code #graphify/EXTRACTED #community/Mob

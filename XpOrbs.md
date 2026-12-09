@@ -12,12 +12,12 @@ tags:
 # XpOrbs
 
 ## Connections
-- [[dot-clear()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_50]] - `method` [EXTRACTED]
+- [[dot-clear()_8]] - `method` [EXTRACTED]
+- [[dot-constructor()_76]] - `method` [EXTRACTED]
 - [[dot-pending()]] - `method` [EXTRACTED]
 - [[dot-remove()_1]] - `method` [EXTRACTED]
-- [[dot-spawn()]] - `method` [EXTRACTED]
-- [[dot-update()_4]] - `method` [EXTRACTED]
+- [[dot-spawn()_2]] - `method` [EXTRACTED]
+- [[dot-update()_21]] - `method` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]

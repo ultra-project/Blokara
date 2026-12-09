@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "survie.test.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/survietestjs
 ---
 
 # FUEL_BREWS
@@ -15,4 +15,4 @@ tags:
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

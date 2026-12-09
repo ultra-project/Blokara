@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "EntityManager"
 location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/EntityManager
 ---
 
 # .dropLoot()
@@ -15,4 +15,4 @@ tags:
 - [[dot-onDeath()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

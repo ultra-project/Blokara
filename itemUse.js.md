@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # itemUse.js
@@ -22,6 +22,7 @@ tags:
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
 - [[byKey]] - `contains` [EXTRACTED]
 - [[byKind]] - `contains` [EXTRACTED]
+- [[creatures-lot6d.test.js]] - `imports_from` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports_from` [EXTRACTED]
 - [[elise.js]] - `imports_from` [EXTRACTED]
@@ -32,6 +33,7 @@ tags:
 - [[lookedAtLiquid()]] - `contains` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.js]] - `imports_from` [EXTRACTED]
+- [[profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[registerItemUse()]] - `contains` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
 - [[sacs.js]] - `imports_from` [EXTRACTED]
@@ -42,4 +44,4 @@ tags:
 - [[useItem()]] - `contains` [EXTRACTED]
 - [[vehicules.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

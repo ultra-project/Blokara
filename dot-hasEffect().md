@@ -12,8 +12,9 @@ tags:
 # .hasEffect()
 
 ## Connections
+- [[dot-applyPhysics()]] - `calls` [INFERRED]
 - [[dot-effect()]] - `calls` [EXTRACTED]
-- [[dot-tick()_46]] - `calls` [EXTRACTED]
+- [[dot-tick()_51]] - `calls` [EXTRACTED]
 - [[dot-updateActions()]] - `calls` [INFERRED]
 - [[Vitals]] - `method` [EXTRACTED]
 

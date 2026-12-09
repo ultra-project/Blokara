@@ -9,28 +9,28 @@ members: 37
 
 ## Members
 - [[dot-animateStage()]] - code - src/ui/Intro.js
-- [[dot-constructor()_73]] - code - src/ui/Intro.js
-- [[dot-constructor()_74]] - code - src/ui/introWater.js
-- [[dot-finish()_2]] - code - src/ui/Intro.js
+- [[dot-constructor()_66]] - code - src/ui/Intro.js
+- [[dot-constructor()_67]] - code - src/ui/introWater.js
+- [[dot-finish()_3]] - code - src/ui/Intro.js
 - [[dot-frame()]] - code - src/ui/Intro.js
 - [[dot-level()]] - code - src/ui/introWater.js
 - [[dot-paint()]] - code - src/ui/introWater.js
-- [[dot-place()_1]] - code - src/ui/Intro.js
+- [[dot-place()_3]] - code - src/ui/Intro.js
 - [[dot-setProgress()_1]] - code - src/ui/Intro.js
 - [[dot-skip()_1]] - code - src/ui/Intro.js
-- [[dot-start()_26]] - code - src/ui/Intro.js
-- [[dot-step()_3]] - code - src/ui/introWater.js
+- [[dot-start()_24]] - code - src/ui/Intro.js
+- [[dot-step()_1]] - code - src/ui/introWater.js
 - [[dot-surface()]] - code - src/ui/introWater.js
 - [[CELL_EMPTY]] - code - src/ui/introWater.js
 - [[CELL_FILL]] - code - src/ui/introWater.js
 - [[CELL_OUTLINE]] - code - src/ui/introWater.js
 - [[FOAM]] - code - src/ui/introWater.js
-- [[GLASS_1]] - code - src/ui/introWater.js
+- [[GLASS]] - code - src/ui/introWater.js
 - [[INTRO_DURATION]] - code - src/ui/introWater.js
 - [[INTRO_TIMELINE]] - code - src/ui/introWater.js
 - [[Intro]] - code - src/ui/Intro.js
 - [[Intro.js]] - code - src/ui/Intro.js
-- [[PAD_1]] - code - src/ui/Intro.js
+- [[PAD]] - code - src/ui/Intro.js
 - [[RIM]] - code - src/ui/introWater.js
 - [[SHALLOW]] - code - src/ui/introWater.js
 - [[WaterSim]] - code - src/ui/introWater.js
@@ -44,7 +44,7 @@ members: 37
 - [[introWater.js]] - code - src/ui/introWater.js
 - [[phase()_1]] - code - src/ui/introWater.js
 - [[rng()_3]] - code - src/ui/introWater.js
-- [[smooth()_3]] - code - src/ui/introWater.js
+- [[smooth()_1]] - code - src/ui/introWater.js
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "t"
+community: "TradeScreen.js"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/TradeScreenjs
 ---
 
 # parchmentTexture()
 
 ## Connections
-- [[dot-constructor()_70]] - `calls` [EXTRACTED]
+- [[dot-constructor()_10]] - `calls` [EXTRACTED]
 - [[TradeScreen.js]] - `contains` [EXTRACTED]
-- [[rng()_2]] - `calls` [EXTRACTED]
+- [[rng()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/TradeScreenjs

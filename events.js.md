@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "events.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/BLOCK_DEFS
 ---
 
 # events.js
@@ -23,6 +23,7 @@ tags:
 - [[abattage.js]] - `imports_from` [EXTRACTED]
 - [[abattage.test.js]] - `imports_from` [EXTRACTED]
 - [[ai-illageois.js]] - `imports_from` [EXTRACTED]
+- [[ai-profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[ai.js]] - `imports_from` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
@@ -33,6 +34,7 @@ tags:
 - [[commerce.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6c.test.js]] - `imports_from` [EXTRACTED]
+- [[creatures-lot6d.test.js]] - `imports_from` [EXTRACTED]
 - [[dynamite.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-entities.test.js]] - `imports_from` [EXTRACTED]
@@ -59,6 +61,7 @@ tags:
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
 - [[objets.js]] - `imports_from` [EXTRACTED]
+- [[profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
 - [[sacs.js]] - `imports_from` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
@@ -75,4 +78,4 @@ tags:
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

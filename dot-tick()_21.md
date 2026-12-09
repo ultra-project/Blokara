@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "WanderGoal"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/WanderGoal
 ---
 
 # .tick()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[WanderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/WanderGoal

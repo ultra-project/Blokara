@@ -12,7 +12,7 @@ tags:
 # releaseFollow()
 
 ## Connections
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()]] - `calls` [EXTRACTED]
 - [[dot-updateHand()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]

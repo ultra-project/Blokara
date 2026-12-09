@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Mob"
-location: "L216"
+community: "dynamite.test.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/dynamitetestjs
 ---
 
 # .position()
 
 ## Connections
-- [[Mob]] - `method` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

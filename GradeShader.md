@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/PostFX.js"
 type: "code"
-community: "three"
+community: "PostFX"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/PostFX
 ---
 
 # GradeShader
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PostFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/PostFX

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/PostFX.js"
 type: "code"
-community: "three"
+community: "PostFX"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/PostFX
 ---
 
 # PostFX.js
@@ -18,4 +18,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/PostFX

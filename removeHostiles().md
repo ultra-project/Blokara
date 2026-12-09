@@ -12,7 +12,7 @@ tags:
 # removeHostiles()
 
 ## Connections
-- [[frame()_1]] - `calls` [EXTRACTED]
+- [[frame()_2]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[setDifficulty()]] - `calls` [EXTRACTED]
 

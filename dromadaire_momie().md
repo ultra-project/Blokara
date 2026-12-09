@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mul"
+community: "rgb"
 location: "L3744"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/rgb
 ---
 
 # dromadaire_momie()
@@ -20,4 +20,4 @@ tags:
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/rgb

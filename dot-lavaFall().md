@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "blockIndex"
+community: "NetherGenerator.js"
 location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/NetherGeneratorjs
 ---
 
 # .lavaFall()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

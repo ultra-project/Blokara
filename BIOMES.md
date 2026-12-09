@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/biomes.js"
 type: "code"
-community: "features/vegetation.js"
+community: "blockIndex"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/features/vegetationjs
+  - community/blockIndex
 ---
 
 # BIOMES
@@ -16,4 +16,4 @@ tags:
 - [[biomes.js]] - `contains` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/features/vegetationjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

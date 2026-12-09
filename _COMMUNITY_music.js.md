@@ -8,11 +8,11 @@ members: 29
 **Members:** 29 nodes
 
 ## Members
-- [[dot-constructor()_87]] - code - src/audio/music.js
+- [[dot-constructor()_78]] - code - src/audio/music.js
 - [[dot-ensureBus()]] - code - src/audio/music.js
 - [[dot-moodFor()]] - code - src/audio/music.js
 - [[dot-play()_1]] - code - src/audio/music.js
-- [[dot-stop()_28]] - code - src/audio/music.js
+- [[dot-stop()_20]] - code - src/audio/music.js
 - [[dot-update()_22]] - code - src/audio/music.js
 - [[FIRST_DELAY]] - code - src/audio/music.js
 - [[LENGTHS]] - code - src/audio/music.js
@@ -21,7 +21,7 @@ members: 29
 - [[PAD_HARMONICS]] - code - src/audio/music.js
 - [[PIANO_HARMONICS]] - code - src/audio/music.js
 - [[SILENCE]] - code - src/audio/music.js
-- [[STEPS_3]] - code - src/audio/music.js
+- [[STEPS_4]] - code - src/audio/music.js
 - [[bell()]] - code - src/audio/music.js
 - [[composePiece()]] - code - src/audio/music.js
 - [[createMusicBus()]] - code - src/audio/music.js

@@ -1,24 +1,27 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # stations.js
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[ENCHANTMENTS]] - code - src/gameplay/enchanting.js
+- [[ANVIL_WEAR]] - code - src/gameplay/stations.js
 - [[MATERIALS]] - code - src/gameplay/stations.js
+- [[STATIONS]] - code - src/gameplay/stations.js
 - [[anvilResult()]] - code - src/gameplay/stations.js
 - [[cutCache]] - code - src/gameplay/stations.js
 - [[directCuts()]] - code - src/gameplay/stations.js
 - [[durability()]] - code - src/gameplay/stations.js
 - [[grindstoneResult()]] - code - src/gameplay/stations.js
 - [[isStone()]] - code - src/gameplay/stations.js
+- [[matches()]] - code - src/gameplay/crafting.js
 - [[maxDurability()]] - code - src/items/items.js
 - [[mergeBooks()]] - code - src/gameplay/stations.js
 - [[repairMaterial()]] - code - src/gameplay/stations.js
+- [[shapedMatch()]] - code - src/gameplay/crafting.js
 - [[smithingResult()]] - code - src/gameplay/stations.js
 - [[stations.js]] - code - src/gameplay/stations.js
 - [[stonecutterOutputs()]] - code - src/gameplay/stations.js
@@ -33,20 +36,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_items.js]]
-- 6 edges to [[_COMMUNITY_enchanting.js]]
-- 6 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 4 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_dot-damage]]
-- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 17 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_enchanting.js]]
+- 4 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_isLiquid]]
+- 1 edge to [[_COMMUNITY_dot-damage]]
+- 1 edge to [[_COMMUNITY_itemName]]
+- 1 edge to [[_COMMUNITY_dot-onRightPress]]
+- 1 edge to [[_COMMUNITY_maxStack]]
 - 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_obtention.test.js]]
 
 ## Top bridge nodes
-- [[stations.js]] - degree 33, connects to 7 communities
-- [[maxDurability()]] - degree 15, connects to 6 communities
-- [[anvilResult()]] - degree 9, connects to 3 communities
-- [[ENCHANTMENTS]] - degree 3, connects to 2 communities
-- [[grindstoneResult()]] - degree 5, connects to 1 community
+- [[stations.js]] - degree 33, connects to 9 communities
+- [[maxDurability()]] - degree 15, connects to 9 communities
+- [[anvilResult()]] - degree 9, connects to 2 communities
+- [[ANVIL_WEAR]] - degree 3, connects to 2 communities
+- [[matches()]] - degree 7, connects to 1 community

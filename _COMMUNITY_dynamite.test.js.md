@@ -1,43 +1,28 @@
 ---
 type: community
-members: 46
+members: 29
 ---
 
 # dynamite.test.js
 
-**Members:** 46 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[dot-alive()]] - code - src/entity/Vehicle.js
-- [[dot-attach()]] - code - src/entity/PrimedDynamite.js
+- [[dot-attach()_2]] - code - src/entity/PrimedDynamite.js
 - [[dot-center()]] - code - src/entity/PrimedDynamite.js
-- [[dot-clear()_6]] - code - src/entity/EntityManager.js
 - [[dot-collides()]] - code - src/entity/Body.js
-- [[dot-constructor()_62]] - code - src/entity/Body.js
-- [[dot-constructor()_63]] - code - src/entity/ItemEntity.js
-- [[dot-constructor()_64]] - code - src/entity/PrimedDynamite.js
-- [[dot-constructor()_65]] - code - src/entity/Vehicle.js
-- [[dot-detach()_1]] - code - src/entity/PrimedDynamite.js
-- [[dot-detach()_2]] - code - src/entity/Vehicle.js
+- [[dot-constructor()_79]] - code - src/entity/Body.js
+- [[dot-constructor()_80]] - code - src/entity/ItemEntity.js
+- [[dot-constructor()_81]] - code - src/entity/PrimedDynamite.js
 - [[dot-detonate()]] - code - src/entity/PrimedDynamite.js
-- [[dot-hit()]] - code - src/entity/Vehicle.js
-- [[dot-input()]] - code - src/entity/Vehicle.js
 - [[dot-moveAxis()]] - code - src/entity/Body.js
-- [[dot-position()]] - code - src/entity/PrimedDynamite.js
-- [[dot-position()_1]] - code - src/entity/Vehicle.js
+- [[dot-position()_3]] - code - src/entity/PrimedDynamite.js
 - [[dot-primeDynamite()]] - code - src/entity/EntityManager.js
 - [[dot-push()]] - code - src/entity/PrimedDynamite.js
-- [[dot-railAt()]] - code - src/entity/Vehicle.js
-- [[dot-render()]] - code - src/entity/PrimedDynamite.js
-- [[dot-scan()]] - code - src/entity/Body.js
-- [[dot-seat()]] - code - src/entity/Vehicle.js
-- [[dot-serialize()_1]] - code - src/entity/EntityManager.js
-- [[dot-serialize()_2]] - code - src/entity/Vehicle.js
+- [[dot-render()_7]] - code - src/entity/PrimedDynamite.js
+- [[dot-scan()_1]] - code - src/entity/Body.js
 - [[dot-step()_2]] - code - src/entity/Body.js
-- [[dot-tick()_34]] - code - src/entity/PrimedDynamite.js
-- [[dot-tick()_35]] - code - src/entity/Vehicle.js
-- [[dot-tickBoat()]] - code - src/entity/Vehicle.js
-- [[dot-tickCart()]] - code - src/entity/Vehicle.js
+- [[dot-tick()_32]] - code - src/entity/PrimedDynamite.js
 - [[Body]] - code - src/entity/Body.js
 - [[CHAIN_FUSE]] - code - src/entity/PrimedDynamite.js
 - [[DYNAMITE_FUSE]] - code - src/entity/PrimedDynamite.js
@@ -45,15 +30,13 @@ members: 46
 - [[FLASH_GEO]] - code - src/entity/PrimedDynamite.js
 - [[PrimedDynamite]] - code - src/entity/PrimedDynamite.js
 - [[PrimedDynamite.js]] - code - src/entity/PrimedDynamite.js
-- [[Vehicle]] - code - src/entity/Vehicle.js
 - [[dynamite.test.js]] - code - tests/dynamite.test.js
 - [[fuseLook()]] - code - src/entity/PrimedDynamite.js
 - [[isDynamiteItem()]] - code - tests/dynamite.test.js
-- [[makeWorld()_8]] - code - tests/dynamite.test.js
-- [[railExits()]] - code - src/entity/Vehicle.js
-- [[seeded()_7]] - code - tests/dynamite.test.js
-- [[setup()_2]] - code - tests/dynamite.test.js
-- [[ticks()]] - code - tests/dynamite.test.js
+- [[makeWorld()_16]] - code - tests/dynamite.test.js
+- [[seeded()_6]] - code - tests/dynamite.test.js
+- [[setup()_3]] - code - tests/dynamite.test.js
+- [[ticks()_1]] - code - tests/dynamite.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,26 +46,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_EntityManager]]
-- 10 edges to [[_COMMUNITY_Mob.js]]
+- 8 edges to [[_COMMUNITY_EntityManager]]
+- 8 edges to [[_COMMUNITY_Mob.js]]
 - 7 edges to [[_COMMUNITY_EntityManager.js]]
 - 5 edges to [[_COMMUNITY_BlockReader]]
 - 5 edges to [[_COMMUNITY_items.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_ItemEntity.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_voltite.js]]
 - 2 edges to [[_COMMUNITY_constants.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_ItemEntity]]
+- 1 edge to [[_COMMUNITY_Vehicle]]
 - 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_voltite.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
-- [[dynamite.test.js]] - degree 29, connects to 10 communities
+- [[dynamite.test.js]] - degree 29, connects to 8 communities
 - [[PrimedDynamite.js]] - degree 16, connects to 5 communities
-- [[Vehicle]] - degree 17, connects to 3 communities
-- [[Body]] - degree 15, connects to 3 communities
+- [[Body]] - degree 15, connects to 4 communities
+- [[PrimedDynamite]] - degree 12, connects to 2 communities
 - [[dot-primeDynamite()]] - degree 5, connects to 2 communities

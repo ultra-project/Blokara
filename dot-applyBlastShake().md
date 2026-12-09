@@ -12,7 +12,7 @@ tags:
 # .applyBlastShake()
 
 ## Connections
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PlayerView

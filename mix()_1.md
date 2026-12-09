@@ -23,6 +23,7 @@ tags:
 - [[hippocampe()]] - `calls` [EXTRACTED]
 - [[joueur()]] - `calls` [EXTRACTED]
 - [[lapin()]] - `calls` [EXTRACTED]
+- [[mite_ombre()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mule()]] - `calls` [EXTRACTED]
 - [[noye()]] - `calls` [EXTRACTED]

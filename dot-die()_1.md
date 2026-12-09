@@ -1,23 +1,20 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: ".damage"
-location: "L1069"
+community: "Mob"
+location: "L845"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/Mob
 ---
 
 # .die()
 
 ## Connections
 - [[dot-damage()_1]] - `calls` [EXTRACTED]
-- [[dot-dismount()]] - `calls` [EXTRACTED]
-- [[dot-onDeath()_1]] - `calls` [EXTRACTED]
-- [[dot-spawnDrop()]] - `calls` [EXTRACTED]
-- [[dot-takeAll()]] - `calls` [INFERRED]
-- [[dot-updateVitals()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-hurt()]] - `calls` [EXTRACTED]
+- [[dot-stopAll()]] - `calls` [INFERRED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/Mob

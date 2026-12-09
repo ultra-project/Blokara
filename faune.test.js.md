@@ -1,12 +1,12 @@
 ---
 source_file: "tests/faune.test.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/itemsjs
 ---
 
 # faune.test.js
@@ -15,7 +15,7 @@ tags:
 - [[BIOME_SPAWNS]] - `imports` [EXTRACTED]
 - [[EGG_COLORS]] - `imports` [EXTRACTED]
 - [[LAND]] - `contains` [EXTRACTED]
-- [[LOOT]] - `imports` [EXTRACTED]
+- [[LOOT_1]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[VARIANTS]] - `imports` [EXTRACTED]
 - [[WATER]] - `contains` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

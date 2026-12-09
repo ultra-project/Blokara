@@ -12,7 +12,7 @@ tags:
 # getTerrainMaterial()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
 - [[dot-onFell()]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `contains` [EXTRACTED]

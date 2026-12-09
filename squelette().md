@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mul"
+community: "retintAll"
 location: "L539"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/retintAll
 ---
 
 # squelette()
@@ -19,4 +19,4 @@ tags:
 - [[squelette_marais()]] - `calls` [EXTRACTED]
 - [[squelette_sables()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/retintAll

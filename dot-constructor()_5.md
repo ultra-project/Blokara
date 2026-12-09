@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "ai.js"
-location: "L285"
+community: "WorldStorage"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/WorldStorage
 ---
 
 # .constructor()
 
 ## Connections
-- [[FollowParentGoal]] - `method` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/WorldStorage

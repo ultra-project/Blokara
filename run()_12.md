@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-tick()_43]] - `calls` [INFERRED]
+- [[dot-tick()_46]] - `calls` [INFERRED]
 - [[quality.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Qualityjs

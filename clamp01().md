@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-load()]] - `calls` [EXTRACTED]
-- [[dot-set()_1]] - `calls` [EXTRACTED]
+- [[dot-set()]] - `calls` [EXTRACTED]
 - [[settings.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

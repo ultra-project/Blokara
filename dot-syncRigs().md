@@ -15,8 +15,8 @@ tags:
 - [[dot-acquire()_1]] - `calls` [EXTRACTED]
 - [[dot-enchant()]] - `calls` [EXTRACTED]
 - [[dot-note()]] - `calls` [EXTRACTED]
-- [[dot-release()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[dot-release()]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

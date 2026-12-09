@@ -1,18 +1,19 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "tests/asie.test.js"
 type: "code"
-community: "blockIndex"
-location: "L22"
+community: "constants.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/constantsjs
 ---
 
 # key()
 
 ## Connections
+- [[asie.test.js]] - `contains` [EXTRACTED]
 - [[at()_2]] - `calls` [EXTRACTED]
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[census()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/constantsjs

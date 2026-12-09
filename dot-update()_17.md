@@ -1,19 +1,23 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "Hud.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/Hudjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_36]] - `calls` [EXTRACTED]
-- [[dot-update()_27]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-setBar()]] - `calls` [EXTRACTED]
+- [[dot-showPlace()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[clockText()]] - `calls` [EXTRACTED]
+- [[headingOf()_1]] - `calls` [EXTRACTED]
+- [[skyState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/Hudjs

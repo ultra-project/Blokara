@@ -19,6 +19,7 @@ tags:
 - [[dot-emerge()]] - `calls` [EXTRACTED]
 - [[dot-emerging()]] - `calls` [EXTRACTED]
 - [[dot-fangRise()]] - `calls` [EXTRACTED]
+- [[dot-gustHop()]] - `calls` [EXTRACTED]
 - [[dot-mobDeath()]] - `calls` [EXTRACTED]
 - [[dot-mobHurt()]] - `calls` [EXTRACTED]
 - [[dot-roarWave()]] - `calls` [EXTRACTED]

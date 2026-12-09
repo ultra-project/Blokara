@@ -23,7 +23,7 @@ tags:
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[easeOutBack()]] - `imports` [EXTRACTED]
-- [[fakeWorld()_5]] - `contains` [EXTRACTED]
+- [[fakeWorld()_1]] - `contains` [EXTRACTED]
 - [[frameBasis()]] - `imports` [EXTRACTED]
 - [[frameRing()]] - `imports` [EXTRACTED]
 - [[ignitionDistances()]] - `imports` [EXTRACTED]
@@ -36,10 +36,10 @@ tags:
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_4]] - `contains` [EXTRACTED]
+- [[run()_3]] - `contains` [EXTRACTED]
 - [[scene()]] - `contains` [EXTRACTED]
 - [[setPortalOpener()]] - `imports` [EXTRACTED]
-- [[setup()_1]] - `contains` [EXTRACTED]
+- [[setup()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

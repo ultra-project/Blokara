@@ -1,24 +1,21 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "InventoryScreen"
-location: "L710"
+community: "EntityManager"
+location: "L169"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/InventoryScreen
+  - graphify/INFERRED
+  - community/EntityManager
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[dot-render()_2]] - `calls` [EXTRACTED]
-- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
-- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
-- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
-- [[dot-updateLoader()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[frame()_1]] - `calls` [INFERRED]
+- [[dot-render()_7]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_31]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/INFERRED #community/EntityManager

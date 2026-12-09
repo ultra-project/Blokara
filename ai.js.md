@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
+community: "Mob.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Mobjs
 ---
 
 # ai.js
@@ -56,6 +56,7 @@ tags:
 - [[WanderGoal]] - `contains` [EXTRACTED]
 - [[ai-illageois.js]] - `imports_from` [EXTRACTED]
 - [[ai-inventees.js]] - `imports_from` [EXTRACTED]
+- [[ai-profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[airBox()]] - `contains` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -67,8 +68,9 @@ tags:
 - [[fleeFrom()]] - `contains` [EXTRACTED]
 - [[floorBelow()]] - `contains` [EXTRACTED]
 - [[heightOf()]] - `contains` [EXTRACTED]
+- [[profondeurs.js]] - `imports_from` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[specials.js]] - `imports_from` [EXTRACTED]
 - [[widthOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

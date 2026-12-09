@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mul"
+community: "retintAll"
 location: "L3517"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/retintAll
 ---
 
 # cheval_zombie()
@@ -20,4 +20,4 @@ tags:
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/retintAll

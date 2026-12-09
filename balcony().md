@@ -15,7 +15,7 @@ tags:
 - [[boxOf()]] - `calls` [EXTRACTED]
 - [[citadelle.js]] - `contains` [EXTRACTED]
 - [[fenceAlong()]] - `calls` [EXTRACTED]
-- [[frame()_2]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [EXTRACTED]
 - [[planCitadelle()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
 

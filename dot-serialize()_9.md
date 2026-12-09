@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Experience"
+community: "Vitals"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/Vitals
 ---
 
 # .serialize()
@@ -15,4 +15,4 @@ tags:
 - [[dot-serialize()_8]] - `calls` [INFERRED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/Vitals

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 80
+members: 89
 ---
 
 # synth.js
 
-**Members:** 80 nodes
+**Members:** 89 nodes
 
 ## Members
 - [[ACTIONS_1]] - code - src/audio/synth.js
@@ -24,6 +24,8 @@ members: 80
 - [[chestOpenSound()]] - code - src/audio/synth.js
 - [[chestSlamSound()]] - code - src/audio/synth.js
 - [[clickSound()]] - code - src/audio/synth.js
+- [[creakSound()]] - code - src/audio/synth.js
+- [[crumbleSound()]] - code - src/audio/synth.js
 - [[cureBeatSound()]] - code - src/audio/synth.js
 - [[curedSound()]] - code - src/audio/synth.js
 - [[curseSound()]] - code - src/audio/synth.js
@@ -40,7 +42,7 @@ members: 80
 - [[fuseSound()]] - code - src/audio/synth.js
 - [[glassSound()]] - code - src/audio/synth.js
 - [[grain()_1]] - code - src/audio/synth.js
-- [[heartbeatSound()]] - code - src/audio/synth.js
+- [[guetteurRoarSound()]] - code - src/audio/synth.js
 - [[hornSound()]] - code - src/audio/synth.js
 - [[hurtSound()]] - code - src/audio/synth.js
 - [[inkSound()]] - code - src/audio/synth.js
@@ -67,9 +69,14 @@ members: 80
 - [[rocketSound()]] - code - src/audio/synth.js
 - [[ropeSound()]] - code - src/audio/synth.js
 - [[saddleSound()]] - code - src/audio/synth.js
+- [[shellPopSound()]] - code - src/audio/synth.js
+- [[shellShotSound()]] - code - src/audio/synth.js
 - [[shockSound()]] - code - src/audio/synth.js
 - [[signSound()]] - code - src/audio/synth.js
 - [[snapSound()]] - code - src/audio/synth.js
+- [[sniffSound()]] - code - src/audio/synth.js
+- [[sonicBoomSound()]] - code - src/audio/synth.js
+- [[sonicChargeSound()]] - code - src/audio/synth.js
 - [[sounds.js]] - code - src/audio/sounds.js
 - [[spawnLaidSound()]] - code - src/audio/synth.js
 - [[splashSound()]] - code - src/audio/synth.js
@@ -87,6 +94,8 @@ members: 80
 - [[treeCreakSound()]] - code - src/audio/synth.js
 - [[vanishSound()]] - code - src/audio/synth.js
 - [[vexSound()]] - code - src/audio/synth.js
+- [[vibrationSound()]] - code - src/audio/synth.js
+- [[windSound()]] - code - src/audio/synth.js
 - [[zombifySound()]] - code - src/audio/synth.js
 
 ## Live Query (requires Dataview plugin)
@@ -97,14 +106,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 70 edges to [[_COMMUNITY_offline.js]]
-- 33 edges to [[_COMMUNITY_portalOpening.js]]
+- 69 edges to [[_COMMUNITY_offline.js]]
+- 36 edges to [[_COMMUNITY_portalOpening.js]]
 - 8 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 94, connects to 4 communities
-- [[sounds.js]] - degree 69, connects to 2 communities
-- [[noise()]] - degree 67, connects to 2 communities
-- [[bindSoundEvents()]] - degree 63, connects to 2 communities
-- [[envAD()]] - degree 62, connects to 2 communities
+- [[synth.js]] - degree 104, connects to 4 communities
+- [[sounds.js]] - degree 79, connects to 2 communities
+- [[noise()]] - degree 76, connects to 2 communities
+- [[bindSoundEvents()]] - degree 73, connects to 2 communities
+- [[envAD()]] - degree 69, connects to 2 communities

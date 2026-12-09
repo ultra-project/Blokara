@@ -1,17 +1,19 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "survie.test.js"
-location: "L115"
+community: "Vehicle"
+location: "L1804"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/survietestjs
+  - graphify/INFERRED
+  - community/Vehicle
 ---
 
 # .serialize()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-serialize()_1]] - `calls` [INFERRED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[save()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/INFERRED #community/Vehicle

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/trees.js"
 type: "code"
-community: "withState"
+community: "constants.js"
 location: "L537"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/constantsjs
 ---
 
 # TREES
@@ -19,4 +19,4 @@ tags:
 - [[treePlacement.js]] - `imports` [EXTRACTED]
 - [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/constantsjs

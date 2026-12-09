@@ -1,8 +1,8 @@
 ---
-source_file: "tests/creatures-lot6c.test.js"
+source_file: "tests/transport.test.js"
 type: "code"
 community: "getItem"
-location: "L25"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,8 +13,6 @@ tags:
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[creatures-lot6c.test.js]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/getItem

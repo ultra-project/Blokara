@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[hash2D()]] - `calls` [EXTRACTED]
-- [[int()]] - `calls` [EXTRACTED]
+- [[int()_1]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
 - [[nearVillage()]] - `calls` [EXTRACTED]
 - [[oreAt()]] - `calls` [EXTRACTED]

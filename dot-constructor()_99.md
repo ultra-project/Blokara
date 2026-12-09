@@ -1,17 +1,18 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L29"
+community: "LightEngine"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/LightEngine

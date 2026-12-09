@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-tick()_41]] - `calls` [INFERRED]
+- [[dot-tick()_31]] - `calls` [INFERRED]
 - [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EntityManager

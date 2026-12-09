@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "withState"
+community: "trees.js"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/treesjs
 ---
 
 # hasRoom()
@@ -15,4 +15,4 @@ tags:
 - [[growSapling()]] - `calls` [EXTRACTED]
 - [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/treesjs

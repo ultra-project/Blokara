@@ -2,7 +2,7 @@
 source_file: "src/entity/species.js"
 type: "code"
 community: "AvatarPreview.js"
-location: "L530"
+location: "L560"
 tags:
   - graphify/code
   - graphify/EXTRACTED

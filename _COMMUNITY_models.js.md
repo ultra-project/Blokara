@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 44
 ---
 
 # models.js
 
-**Members:** 45 nodes
+**Members:** 44 nodes
 
 ## Members
 - [[AXOLOTL_SKINS]] - code - src/entity/models.js
@@ -28,7 +28,7 @@ members: 45
 - [[SKINS]] - code - src/entity/models.js
 - [[VILLAGER_ROBES]] - code - src/entity/models.js
 - [[WOOL_COLORS]] - code - src/entity/models.js
-- [[cache_6]] - code - src/entity/models.js
+- [[cache_4]] - code - src/entity/models.js
 - [[cochon()]] - code - src/entity/models.js
 - [[cochonGarrigue()]] - code - src/entity/models.js
 - [[cochonLaineux()]] - code - src/entity/models.js
@@ -41,16 +41,15 @@ members: 45
 - [[dragon_tempete()]] - code - src/entity/models.js
 - [[fishEye()]] - code - src/entity/models.js
 - [[fishModel()]] - code - src/entity/models.js
-- [[fleche()]] - code - src/entity/models.js
 - [[grand_veilleur()]] - code - src/entity/models.js
-- [[hash()_5]] - code - src/entity/models.js
+- [[hash()_2]] - code - src/entity/models.js
 - [[models.js]] - code - src/entity/models.js
+- [[orque()]] - code - src/entity/models.js
 - [[papillon()]] - code - src/entity/models.js
 - [[poisson_globe()]] - code - src/entity/models.js
 - [[poisson_tropical()]] - code - src/entity/models.js
-- [[raie()]] - code - src/entity/models.js
+- [[requin()]] - code - src/entity/models.js
 - [[saumon()]] - code - src/entity/models.js
-- [[tetard()]] - code - src/entity/models.js
 - [[veilleur()]] - code - src/entity/models.js
 - [[veilleurModel()]] - code - src/entity/models.js
 
@@ -62,28 +61,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 45 edges to [[_COMMUNITY_rgb]]
-- 38 edges to [[_COMMUNITY_mul]]
-- 37 edges to [[_COMMUNITY_vnoise]]
-- 22 edges to [[_COMMUNITY_headPainter]]
-- 11 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 44 edges to [[_COMMUNITY_rgb]]
+- 39 edges to [[_COMMUNITY_vnoise]]
+- 36 edges to [[_COMMUNITY_mul]]
+- 19 edges to [[_COMMUNITY_headPainter]]
+- 16 edges to [[_COMMUNITY_items.js]]
+- 14 edges to [[_COMMUNITY_retintAll]]
 - 5 edges to [[_COMMUNITY_momie]]
-- 5 edges to [[_COMMUNITY_vacheFroide]]
 - 4 edges to [[_COMMUNITY_Atlas]]
 - 4 edges to [[_COMMUNITY_Mob.js]]
 - 3 edges to [[_COMMUNITY_AvatarPreview.js]]
 - 1 edge to [[_COMMUNITY_Blokara]]
-- 1 edge to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_player.test.js]]
 - 1 edge to [[_COMMUNITY_portalOpening.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 198, connects to 18 communities
+- [[models.js]] - degree 204, connects to 14 communities
 - [[dragonModel()]] - degree 11, connects to 4 communities
 - [[cochonLaineux()]] - degree 5, connects to 3 communities
 - [[poisson_globe()]] - degree 5, connects to 3 communities

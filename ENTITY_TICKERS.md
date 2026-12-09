@@ -19,5 +19,6 @@ tags:
 - [[hooks.js]] - `contains` [EXTRACTED]
 - [[illageois.js]] - `imports` [EXTRACTED]
 - [[morts-vivants.js]] - `imports` [EXTRACTED]
+- [[profondeurs.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/faunejs

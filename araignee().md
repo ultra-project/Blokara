@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mul"
+community: "retintAll"
 location: "L966"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/retintAll
 ---
 
 # araignee()
@@ -16,4 +16,4 @@ tags:
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[rgb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/retintAll

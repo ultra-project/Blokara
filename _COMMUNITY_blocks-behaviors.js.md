@@ -1,22 +1,22 @@
 ---
 type: community
-members: 40
+members: 41
 ---
 
 # blocks-behaviors.js
 
-**Members:** 40 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[B()_3]] - code - src/gameplay/blocks-behaviors.js
+- [[B()_2]] - code - src/gameplay/blocks-behaviors.js
 - [[CONN]] - code - src/world/mesher.js
 - [[CONNECTING]] - code - src/gameplay/blocks-behaviors.js
-- [[DIRS_3]] - code - src/world/mesher.js
+- [[DIRS]] - code - src/world/mesher.js
 - [[DIR_NAMES]] - code - src/world/mesher.js
 - [[HANGING]] - code - src/gameplay/blocks-behaviors.js
-- [[NEIGHBORS_1]] - code - src/gameplay/blocks-behaviors.js
+- [[NEIGHBORS]] - code - src/gameplay/blocks-behaviors.js
 - [[NETHER_SOIL]] - code - src/gameplay/blocks-behaviors.js
-- [[NONE_1]] - code - src/gameplay/blocks-behaviors.js
+- [[NONE]] - code - src/gameplay/blocks-behaviors.js
 - [[SAND]] - code - src/gameplay/blocks-behaviors.js
 - [[SOIL]] - code - src/gameplay/blocks-behaviors.js
 - [[SOUL]] - code - src/gameplay/blocks-behaviors.js
@@ -27,13 +27,14 @@ members: 40
 - [[connectionMask()]] - code - src/world/mesher.js
 - [[connectsTo()]] - code - src/world/mesher.js
 - [[currentPlayer()]] - code - src/gameplay/blocks-behaviors.js
-- [[def()_6]] - code - src/gameplay/blocks-behaviors.js
+- [[def()_2]] - code - src/gameplay/blocks-behaviors.js
 - [[faceName()]] - code - src/gameplay/blocks-behaviors.js
 - [[freeAt()]] - code - src/gameplay/blocks-behaviors.js
 - [[isAir()]] - code - src/gameplay/blocks-behaviors.js
 - [[layRails()]] - code - tests/transport.test.js
+- [[modelBoxes()]] - code - src/world/mesher.js
 - [[onBroken()]] - code - src/gameplay/blocks-behaviors.js
-- [[one()_4]] - code - src/gameplay/blocks-behaviors.js
+- [[one()]] - code - src/gameplay/blocks-behaviors.js
 - [[partnerOf()]] - code - src/gameplay/blocks-behaviors.js
 - [[placeDirect()]] - code - src/gameplay/blocks-behaviors.js
 - [[placed()]] - code - src/gameplay/blocks-behaviors.js
@@ -57,27 +58,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_events.js]]
-- 10 edges to [[_COMMUNITY_items.js]]
-- 8 edges to [[_COMMUNITY_mesher.js]]
-- 6 edges to [[_COMMUNITY_withState]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 14 edges to [[_COMMUNITY_blocks.js]]
+- 13 edges to [[_COMMUNITY_mesher.js]]
+- 11 edges to [[_COMMUNITY_mobilier.js]]
+- 9 edges to [[_COMMUNITY_fire.js]]
+- 5 edges to [[_COMMUNITY_voltite.js]]
+- 5 edges to [[_COMMUNITY_portal.js]]
+- 4 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_constants.js]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_fonctionnels.js]]
 - 3 edges to [[_COMMUNITY_voltite-machines.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_blocs.test.js]]
-- 3 edges to [[_COMMUNITY_fire.js]]
-- 3 edges to [[_COMMUNITY_voltite.js]]
-- 2 edges to [[_COMMUNITY_computeBoxes]]
-- 2 edges to [[_COMMUNITY_constants.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 2 edges to [[_COMMUNITY_isLiquid]]
+- 2 edges to [[_COMMUNITY_itemsicons.js]]
+- 2 edges to [[_COMMUNITY_blocs.js]]
+- 1 edge to [[_COMMUNITY_dot-onRightPress]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
 - 1 edge to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
-- [[blocks-behaviors.js]] - degree 81, connects to 16 communities
+- [[blocks-behaviors.js]] - degree 81, connects to 18 communities
+- [[modelBoxes()]] - degree 25, connects to 10 communities
 - [[CONN]] - degree 5, connects to 4 communities
 - [[DIR_NAMES]] - degree 4, connects to 3 communities
-- [[updateConnectionsAround()]] - degree 8, connects to 2 communities
-- [[def()_6]] - degree 15, connects to 1 community
+- [[settleAround()]] - degree 9, connects to 2 communities
