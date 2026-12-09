@@ -73,7 +73,7 @@ export class PlayerView {
     this.model.group.visible = false;
     scene.add(this.model.group);
     this.handSocket = new THREE.Group(); // au bout du bras droit
-    this.handSocket.position.set(0, -0.6, 0.02);
+    this.handSocket.position.set(0, -0.66, 0.02);
     this.model.parts.armR.add(this.handSocket);
     this.held3 = null;
 

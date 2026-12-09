@@ -27,7 +27,7 @@ export class AvatarPreview {
     this.model = buildModel('joueur');
     this.scene.add(this.model.group);
     this.socket = new THREE.Group();
-    this.socket.position.set(0, -0.6, 0.02);
+    this.socket.position.set(0, -0.66, 0.02);
     this.model.parts.armR.add(this.socket);
     this.held = null;
     this.heldKey = undefined;

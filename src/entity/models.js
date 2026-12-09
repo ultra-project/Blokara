@@ -38,15 +38,16 @@ const GLOW = 1;                // pixels lumineux (yeux)
 const FILL = 0.22 / EMISSIVE;   // lueur minimale du reste du corps
 
 class Atlas {
-  constructor() {
-    this.color = new Uint8Array(ATLAS * ATLAS * 4);
-    this.glow = new Uint8Array(ATLAS * ATLAS * 4);
+  constructor(size = ATLAS) {
+    this.size = size; // modèles détaillés (joueur) : atlas plus grand
+    this.color = new Uint8Array(size * size * 4);
+    this.glow = new Uint8Array(size * size * 4);
     this.x = 0; this.y = 0; this.rowH = 0;
   }
 
   alloc(w, h) {
-    if (this.x + w > ATLAS) { this.x = 0; this.y += this.rowH + 1; this.rowH = 0; }
-    if (this.y + h > ATLAS) throw new Error('Atlas de créature plein');
+    if (this.x + w > this.size) { this.x = 0; this.y += this.rowH + 1; this.rowH = 0; }
+    if (this.y + h > this.size) throw new Error('Atlas de créature plein');
     const at = { x: this.x, y: this.y };
     this.x += w + 1;
     this.rowH = Math.max(this.rowH, h);
@@ -54,7 +55,7 @@ class Atlas {
   }
 
   set(x, y, c) {
-    const i = (y * ATLAS + x) * 4;
+    const i = (y * this.size + x) * 4;
     this.color[i] = Math.max(0, Math.min(255, c[0]));
     this.color[i + 1] = Math.max(0, Math.min(255, c[1]));
     this.color[i + 2] = Math.max(0, Math.min(255, c[2]));
@@ -69,7 +70,7 @@ class Atlas {
   }
 
   texture(data) {
-    const t = new THREE.DataTexture(data, ATLAS, ATLAS, THREE.RGBAFormat);
+    const t = new THREE.DataTexture(data, this.size, this.size, THREE.RGBAFormat);
     t.colorSpace = THREE.SRGBColorSpace;
     t.magFilter = THREE.NearestFilter;
     t.minFilter = THREE.NearestFilter;
@@ -90,8 +91,12 @@ const FACES = [
   { name: 'nz', dims: (w, h, d) => [w, h], pos: (u, v, w, h, d) => [w / 2 - u * w, h / 2 - v * h, -d / 2] },
 ];
 
-/** Boîte dont chaque face reçoit sa zone de l'atlas, peinte par `paint(p)`. */
-function paintedBox(atlas, size, origin, density, paint, seed) {
+/**
+ * Boîte dont chaque face reçoit sa zone de l'atlas, peinte par `paint(p)`. `legacy` : densité d'origine
+ * d'un modèle repeint plus finement ; ses peintures qui comptent les pixels (p.i, p.j, p.W, p.H)
+ * gardent ainsi leur dessin, tandis que celles en coordonnées (p.x, p.y) profitent de la finesse.
+ */
+function paintedBox(atlas, size, origin, density, paint, seed, legacy = 0) {
   const [w, h, d] = size;
   const geo = new THREE.BoxGeometry(w, h, d);
   const uv = geo.attributes.uv;
@@ -103,6 +108,10 @@ function paintedBox(atlas, size, origin, density, paint, seed) {
       for (let i = 0; i < W; i++) {
         const [x, y, z] = face.pos((i + 0.5) / W, (j + 0.5) / H, w, h, d);
         const p = { face: face.name, i, j, W, H, x, y, z, mx: origin[0] + x, my: origin[1] + y, mz: origin[2] + z };
+        if (legacy) {
+          p.W = Math.max(1, Math.round(fw * legacy)); p.H = Math.max(1, Math.round(fh * legacy));
+          p.i = Math.min(p.W - 1, Math.floor(((i + 0.5) / W) * p.W)); p.j = Math.min(p.H - 1, Math.floor(((j + 0.5) / H) * p.H));
+        }
         let c = paint(p);
         if (!c[3]) {
           let f2 = 0.93 + 0.14 * grain(p, seed);
@@ -116,7 +125,7 @@ function paintedBox(atlas, size, origin, density, paint, seed) {
     for (let k = 0; k < 4; k++) {
       const idx = f * 4 + k;
       const u = uv.getX(idx), v = uv.getY(idx);
-      uv.setXY(idx, (at.x + e + u * (W - 2 * e)) / ATLAS, (at.y + e + (1 - v) * (H - 2 * e)) / ATLAS);
+      uv.setXY(idx, (at.x + e + u * (W - 2 * e)) / atlas.size, (at.y + e + (1 - v) * (H - 2 * e)) / atlas.size);
     }
   });
   return geo;
@@ -1219,22 +1228,41 @@ function headPainter({ skin, hair, style = 'court', eye = 0x2a2220, mouth = 0x8e
           || (side && p.y > 0.08);
     }
   };
+  // Visage peint en coordonnées (tête de 0,44 : yeux à ±0,115, bouche à −0,14) : net à toute densité.
+  const G = glasses !== null ? rgb(glasses) : null, B = brows !== null ? rgb(brows) : null, MU = mustache !== null ? rgb(mustache) : null;
+  const WHITE = [250, 250, 244], PUPIL = [20, 18, 18];
   return (p) => {
     if (p.face === 'pz') {
-      const { i, j } = p;
-      if (glasses !== null && j === 3 && (i === 0 || i === 2 || i === 4 || i === 6)) return rgb(glasses);
-      if (glasses !== null && j === 3 && i === 3) return mul(rgb(glasses), 0.8);
-      if (j === 3 && (i === 1 || i === 5)) return E;
-      if (j === 2 && brows !== null && i >= 1 && i <= 5 && i !== 3) return rgb(brows);
-      if (mustache !== null && j === 5 && i >= 1 && i <= 5) return i === 3 ? M : rgb(mustache);
-      if (j === 5 && i >= 2 && i <= 4) return i === 3 ? M : mix(M, S, 0.6);
-      if (j === 4 && i === 3) return shade;
-      if (blush && j === 4 && (i === 1 || i === 5)) return mix(S, [230, 120, 110], 0.35);
+      const { x, y } = p, ax = Math.abs(x);
+      const dx = ax - 0.115;
+      if (G && Math.abs(dx) < 0.062 && Math.abs(y) < 0.048 && (Math.abs(dx) > 0.048 || Math.abs(y) > 0.034)) return G; // monture
+      if (G && ax < 0.055 && y > 0.012 && y < 0.03) return mul(G, 0.85);                                              // pont
+      if (Math.abs(dx) < 0.045 && Math.abs(y) < 0.028) {                                                             // œil
+        if (y > 0.016) return shade;                                                                                  // paupière
+        const ix = x > 0 ? x - 0.115 : x + 0.115;
+        if (Math.abs(ix) < 0.024) {
+          if (Math.abs(ix) < 0.01 && y > -0.012) return PUPIL;
+          if (ix > 0.008 && ix < 0.018 && y > 0.002) return [255, 255, 255];                                         // reflet
+          return y < -0.012 ? mul(E, 0.8) : E;
+        }
+        return WHITE;
+      }
+      if (B && ax > 0.06 && ax < 0.17 && y > 0.05 && y < 0.078) return B;
+      if (MU && ax < 0.1 && y > -0.118 && y < -0.088) return ax > 0.085 ? mul(MU, 0.85) : MU;
+      if (ax < 0.06 && y > -0.158 && y < -0.128) return ax > 0.048 ? mix(M, S, 0.6) : y > -0.143 ? mul(M, 0.82) : M; // bouche
+      if (ax < 0.022 && y > -0.09 && y < -0.065) return shade;                                                         // sous le nez
+      if (blush && ax > 0.1 && ax < 0.17 && y < -0.045 && y > -0.1) return mix(S, [230, 120, 110], 0.3);
+      if (y < -0.19 && !isHair(p)) return mix(S, shade, 0.6);                                                          // menton
     }
     if (isHair(p)) return vnoise(p.mx * 14, p.my * 14, p.mz * 14, 701) > 0.62 ? mul(H, 0.82) : H;
     return p.face === 'ny' ? shade : S;
   };
 }
+
+/** Nez et oreilles : la couleur de peau du visage (lue sous l'œil, côté joue), plus sombre dessous. */
+const skinOf = (headPaint) => headPaint({ face: 'pz', x: 0.06, y: -0.04, z: 0.21, i: 2, j: 4, W: 7, H: 7, mx: 0.06, my: 1.56, mz: 0.21 });
+const noseOf = (headPaint) => { const c = skinOf(headPaint); return (p) => (p.face === 'ny' ? mul(c, 0.8) : p.face === 'pz' ? mul(c, 1.05) : c); };
+const earOf = (headPaint) => { const c = skinOf(headPaint); return (p) => (p.face === 'px' && Math.abs(p.y) < 0.025 && Math.abs(p.z) < 0.015 ? mul(c, 0.8) : c); };
 
 /** Jambe : pantalon (ou bas de robe), chaussures en bas. */
 const legPainter = (trousers, shoes = 0x2a2420, sock = null) => (p) => {
@@ -1264,6 +1292,12 @@ function person({ legPaint, torsoPaint, armPaint, headPaint, torsoW = 0.5, gown 
     { name: 'armL', geo: 'arm', size: [0.16, 0.66, 0.18], pivot: [torsoW / 2 + 0.08, 1.32, 0], center: [0, -0.27, 0], paint: armPaint },
     { name: 'armR', geo: 'arm', size: [0.16, 0.66, 0.18], pivot: [-torsoW / 2 - 0.08, 1.32, 0], center: [0, -0.27, 0] },
   ];
+  // Nez et oreilles en relief.
+  parts.push(
+    { name: 'nose', parent: 'head', size: [0.06, 0.07, 0.04], pivot: [0, 0.155, 0.225], paint: noseOf(headPaint) },
+    { name: 'earL', parent: 'head', geo: 'ear', size: [0.04, 0.1, 0.07], pivot: [0.235, 0.22, 0], paint: earOf(headPaint) },
+    { name: 'earR', parent: 'head', geo: 'ear', size: [0.04, 0.1, 0.07], pivot: [-0.235, 0.22, 0] },
+  );
   if (gown) {
     parts.push({ name: 'gown', parent: 'torso', size: [torsoW + 0.06, gownLen, 0.34], pivot: [0, 0.04, 0], center: [0, -gownLen / 2, 0], paint: gown });
   }
@@ -1312,7 +1346,7 @@ function juge() {
       },
     ],
   });
-  return { kind: 'human', density: 16, legSwing: 0.4, parts };
+  return { kind: 'human', density: 32, legacy: 16, atlas: 256, legSwing: 0.4, parts };
 }
 
 function avocat() {
@@ -1346,7 +1380,7 @@ function avocat() {
       { name: 'pen', parent: 'armR', size: [0.03, 0.03, 0.2], pivot: [0.02, -0.6, 0.08], paint: (p) => (p.z > 0.07 ? rgb(0xd8b040) : rgb(0x2a3a8a)) },
     ],
   });
-  return { kind: 'human', density: 16, legSwing: 0.5, parts };
+  return { kind: 'human', density: 32, legacy: 16, atlas: 256, legSwing: 0.5, parts };
 }
 
 function greffier() {
@@ -1377,7 +1411,7 @@ function greffier() {
       { name: 'file2', parent: 'file1', size: [0.42, 0.08, 0.3], pivot: [-0.03, 0.08, 0.01], rot: [0, -0.22, 0], paint: file(2) },
     ],
   });
-  return { kind: 'human', density: 16, legSwing: 0.45, carries: true, parts };
+  return { kind: 'human', density: 32, legacy: 16, atlas: 256, legSwing: 0.45, carries: true, parts };
 }
 
 function gendarme() {
@@ -1405,7 +1439,7 @@ function gendarme() {
       { name: 'insigne', parent: 'kepi', size: [0.06, 0.06, 0.02], pivot: [0, 0.09, 0.21], paint: () => silver },
     ],
   });
-  return { kind: 'human', density: 16, legSwing: 0.55, parts };
+  return { kind: 'human', density: 32, legacy: 16, atlas: 256, legSwing: 0.55, parts };
 }
 
 function agent_antiterroriste() {
@@ -1445,7 +1479,7 @@ function agent_antiterroriste() {
       { name: 'chinR', parent: 'head', size: [0.02, 0.26, 0.04], pivot: [-0.23, 0.12, 0.04], paint: () => strap },
     ],
   });
-  return { kind: 'human', density: 16, legSwing: 0.6, parts };
+  return { kind: 'human', density: 32, legacy: 16, atlas: 256, legSwing: 0.6, parts };
 }
 
 /** Tenues de la foule : haut, bas, chaussures, peau, cheveux, coiffure et accessoire. */
@@ -1521,7 +1555,7 @@ function citoyen(key = 'promeneuse') {
     gown: o.dress ? cloth : null, gownLen: 0.42,
     extras,
   });
-  return { kind: 'human', density: 16, legSwing: 0.5, parts };
+  return { kind: 'human', density: 32, legacy: 16, atlas: 256, legSwing: 0.5, parts };
 }
 
 /**
@@ -1817,7 +1851,6 @@ function moussard() {
   };
 }
 
-/** Le joueur, vu à la 3e personne : veste sarcelle à capuche, jean, baskets. Design original. */
 // --- Faune réelle (chantier « créatures ») --------------------------------------------------------
 // Quadrupèdes construits par un même gabarit : corps, tête, museau, oreilles, quatre pattes, queue.
 
@@ -2408,7 +2441,7 @@ function herboriste() {
       { name: 'pouch', parent: 'torso', size: [0.12, 0.14, 0.08], pivot: [-0.16, 0.06, 0.16], paint: () => sash },
     ],
   });
-  return { kind: 'human', density: 16, legSwing: 0.5, parts };
+  return { kind: 'human', density: 32, legacy: 16, atlas: 256, legSwing: 0.5, parts };
 }
 
 /** Brigand : bandit en gilet de cuir, foulard rouge sur le visage, chapeau à large bord, arc à la main. */
@@ -2433,7 +2466,7 @@ function brigand() {
       { name: 'quiver', parent: 'torso', size: [0.13, 0.42, 0.1], pivot: [0.08, 0.36, -0.18], rot: [0, 0, -0.45], paint: (p) => (p.face === 'py' ? rgb(0xd8d4c8) : leatherDark) },
     ],
   });
-  return { kind: 'human', density: 16, legSwing: 0.55, parts };
+  return { kind: 'human', density: 32, legacy: 16, atlas: 256, legSwing: 0.55, parts };
 }
 
 /** Engoulevent de nuit : grand oiseau crépusculaire au plumage gris-bleu tacheté, yeux pâles luisants. */
@@ -2694,25 +2727,158 @@ function wagonnet() {
   };
 }
 
+/**
+ * Le joueur (vue à la 3e personne, aperçu de l'inventaire) : sweat à capuche sarcelle, jean, baskets
+ * blanches. Design original, peint finement (32 pixels par bloc) : visage expressif (yeux à iris et
+ * reflet, sourcils, nez, bouche), cheveux en volume avec mèche, oreilles, mains, coutures, poche
+ * kangourou, cordons, poignets et bas côtelés, coutures du jean, semelles et lacets.
+ * Peinture en coordonnées continues (p.x, p.y) : indépendante de la densité.
+ */
 function joueur() {
-  const skin = 0xd9a77e, jacket = rgb(0x2f8f8a), jacketDark = rgb(0x22706c), zip = rgb(0xd8d4c8);
-  const jacketPaint = (p) => {
-    if (p.face === 'pz' && Math.abs(p.x) < 0.02 && p.y > -0.28) return zip;              // fermeture éclair
-    if (p.face === 'pz' && p.y < -0.06 && p.y > -0.16 && Math.abs(Math.abs(p.x) - 0.13) < 0.06) return jacketDark; // poches
-    if (p.y < -0.28) return jacketDark;                                                     // bas côtelé
-    if (p.face === 'nz' && p.y > 0.12) return jacketDark;                                   // capuche rabattue
-    return vnoise(p.mx * 9, p.my * 9, p.mz * 9, 801) > 0.7 ? mul(jacket, 0.92) : jacket;
+  const SKIN = rgb(0xe0ac84), SKIN_SH = rgb(0xc48e68), SKIN_HI = rgb(0xeec09a), BLUSH = rgb(0xe49a86);
+  const HAIR = rgb(0x5a3822), HAIR_SH = rgb(0x3e2616), HAIR_HI = rgb(0x7a5034);
+  const HOOD = rgb(0x2f9a92), HOOD_SH = rgb(0x237670), HOOD_DK = rgb(0x1a5a56), HOOD_HI = rgb(0x46b4aa);
+  const RIB = rgb(0x267e78), CORD = rgb(0xf2efe6), ZIP = rgb(0xc9ccd0);
+  const DENIM = rgb(0x34558a), DENIM_SH = rgb(0x263f68), DENIM_HI = rgb(0x5274a8), STITCH = rgb(0xd8a860);
+  const SHOE = rgb(0xf4f4f0), SHOE_SH = rgb(0xd4d4d0), SOLE = rgb(0x4a4a52), ACCENT = rgb(0x2f9a92);
+  const IRIS = rgb(0x4a7a3a), PUPIL = rgb(0x141414), WHITE = rgb(0xfbfbf6), BROW = rgb(0x3e2616), LIP = rgb(0xb8645a);
+  const fine = (p, s) => hash(Math.round(p.mx * 32), Math.round(p.my * 32), Math.round(p.mz * 32), s);
+  // Ombrage doux : plus sombre vers le bas d'une pièce et sur ses bords (occlusion ambiante peinte).
+  const ao = (c, p, h, w) => {
+    const k = 0.9 + 0.12 * Math.max(-1, Math.min(1, p.y / (h / 2)));
+    const edge = w ? Math.min(1, (w / 2 - Math.abs(p.x)) / 0.03) : 1;
+    return mul(c, k * (0.9 + 0.1 * edge));
   };
-  const parts = person({
-    legPaint: (p) => {
-      if (p.y < -0.29) return p.face === 'py' ? rgb(0x2c4a78) : p.y < -0.34 ? rgb(0xeeeeea) : rgb(0x3a3a44); // baskets
-      return Math.round(p.my * 16) % 5 === 0 && p.face === 'pz' ? rgb(0x3a5a8c) : rgb(0x2c4a78);
-    },
-    torsoPaint: jacketPaint,
-    armPaint: armPainter((p) => (p.y < -0.2 ? jacketDark : jacketPaint(p)), skin, { sleeveLen: 0.24 }),
-    headPaint: headPainter({ skin, hair: 0x4a3020, style: 'court', brows: 0x3a2418 }),
-  });
-  return { kind: 'player', density: 16, legSwing: 0.6, parts };
+  const knit = (c, p) => (fine(p, 811) > 0.82 ? mul(c, 0.93) : fine(p, 813) < 0.08 ? mul(c, 1.06) : c);
+
+  // --- Tête : visage peint sur la face avant (x vers la gauche du personnage, y vers le haut).
+  const headPaint = (p) => {
+    const { x, y } = p;
+    if (p.face === 'pz') {
+      const ax = Math.abs(x);
+      // Yeux : blanc, iris, pupille, reflet ; paupière supérieure plus sombre.
+      if (ax > 0.045 && ax < 0.135 && y > -0.035 && y < 0.035) {
+        if (y > 0.02) return SKIN_SH;
+        const cx = x > 0 ? 0.088 : -0.088;
+        const d = Math.abs(x - cx);
+        if (d < 0.032) {
+          if (d < 0.012 && y > -0.012) return PUPIL;
+          if (Math.abs(x - cx - 0.016) < 0.01 && y > 0.004) return [255, 255, 255];
+          return y < -0.015 ? mul(IRIS, 0.8) : IRIS;
+        }
+        return WHITE;
+      }
+      // Sourcils.
+      if (ax > 0.04 && ax < 0.15 && y > 0.06 && y < 0.09 - (ax - 0.04) * 0.15) return BROW;
+      // Nez : arête claire, narines.
+      if (ax < 0.025 && y < -0.04 && y > -0.1) return y < -0.085 ? SKIN_SH : SKIN_HI;
+      // Bouche : lèvres et coin des lèvres.
+      if (ax < 0.07 && y < -0.13 && y > -0.165) return ax > 0.055 ? SKIN_SH : y > -0.148 ? mul(LIP, 0.8) : LIP;
+      // Joues.
+      if (ax > 0.1 && ax < 0.17 && y < -0.06 && y > -0.12) return mix(SKIN, BLUSH, 0.35);
+      // Mâchoire ombrée.
+      if (y < -0.19) return SKIN_SH;
+      return y > 0.16 ? HAIR : SKIN;
+    }
+    // Côtés et arrière : cheveux en haut et à l'arrière, tempes, peau en bas.
+    if (p.face === 'py') return HAIR;
+    if (p.face === 'ny') return SKIN_SH;
+    if (p.face === 'nz') return y > -0.17 ? (fine(p, 821) > 0.7 ? HAIR_SH : HAIR) : SKIN_SH;
+    // Côtés : patte devant l'oreille.
+    const front = p.face === 'px' ? -p.z : p.z; // −1 arrière … +1 avant (approx.)
+    if (y > 0.1 || (front < 0.05 && y > -0.12) || (front < 0.12 && y > 0.02)) return fine(p, 823) > 0.75 ? HAIR_SH : HAIR;
+    return SKIN;
+  };
+  const hairPaint = (p) => {
+    const strand = Math.round((p.face === 'px' || p.face === 'nx' ? p.mz : p.mx) * 40);
+    const c = strand % 3 === 0 ? HAIR_SH : strand % 5 === 0 ? HAIR_HI : HAIR;
+    return p.face === 'ny' ? HAIR_SH : c;
+  };
+
+  // --- Sweat à capuche.
+  const torsoPaint = (p) => {
+    const { x, y } = p;
+    let c = knit(HOOD, p);
+    if (y < -0.25) c = Math.round(p.mx * 40) % 2 === 0 ? RIB : mul(RIB, 0.88);                  // bas côtelé
+    if (p.face === 'pz') {
+      const ax = Math.abs(x);
+      if (ax < 0.012 && y > -0.25) return ZIP;                                                    // fermeture éclair
+      if (ax < 0.025 && y > 0.25) return ZIP;                                                     // tirette
+      if (ax > 0.05 && ax < 0.07 && y > 0.12 && y < 0.3) return CORD;                             // cordons
+      if (ax > 0.045 && ax < 0.075 && y > 0.09 && y < 0.12) return mul(CORD, 0.9);                // embouts
+      if (ax < 0.21 && y < -0.08 && y > -0.24) {                                                  // poche kangourou
+        if (y > -0.1 || ax > 0.19) return HOOD_DK;
+        c = mul(c, 0.94);
+      }
+      if (y > 0.29) return HOOD_SH;                                                               // encolure
+    }
+    if (p.face === 'nz' && Math.abs(x) < 0.006) return HOOD_SH;                                  // couture du dos
+    if ((p.face === 'px' || p.face === 'nx') && Math.abs(p.z) < 0.006) return HOOD_SH;           // coutures latérales
+    if (p.face === 'py') return HOOD_SH;
+    return ao(c, p, 0.66, 0.52);
+  };
+  const hoodPaint = (p) => {
+    if (p.face === 'py') return HOOD_DK;                                   // ouverture de la capuche
+    if (p.face === 'nz') return Math.abs(p.x) < 0.006 ? HOOD_DK : p.y < -0.06 ? HOOD_SH : knit(HOOD, p);
+    return HOOD_SH;
+  };
+  const armPaint = (p) => {
+    const { y } = p;
+    if (y < -0.5) return Math.round(p.my * 60) % 2 === 0 ? RIB : mul(RIB, 0.88);                // poignet côtelé
+    if (Math.abs(y - 0.24) < 0.01 && p.face !== 'py') return HOOD_SH;                             // couture d'épaule
+    let c = knit(HOOD, p);
+    if (p.face === 'py') c = HOOD_HI;
+    return mul(c, 0.92 + 0.1 * Math.max(-1, Math.min(1, (y + 0.3) / 0.4)));
+  };
+  const handPaint = (p) => {
+    if (p.face === 'ny') return SKIN_SH;
+    if (p.face === 'pz' && Math.round((p.x + 0.08) * 40) % 3 === 0 && p.y < 0) return SKIN_SH; // doigts
+    return p.y > 0.04 ? SKIN : mix(SKIN, SKIN_SH, 0.2);
+  };
+
+  // --- Jean et baskets.
+  const legPaint = (p) => {
+    const { y } = p;
+    // Toile sergée : fines diagonales, quelques fils clairs.
+    const twill = (Math.round(p.my * 32) + Math.round((p.face === 'px' || p.face === 'nx' ? p.mz : p.mx) * 32)) % 4 === 0;
+    let c = twill ? mul(DENIM, 0.94) : fine(p, 833) < 0.06 ? DENIM_HI : DENIM;
+    if ((p.face === 'px' || p.face === 'nx') && Math.abs(p.z) < 0.008) return STITCH;            // couture latérale
+    if (p.face === 'pz' && Math.abs(y + 0.36) < 0.05) c = mix(c, DENIM_HI, 0.35);                // genou délavé
+    if (p.face === 'pz' && Math.abs(y + 0.3) < 0.012) c = DENIM_SH;                              // pli du genou
+    if (y > 0.3) c = mul(c, 0.85);                                                               // sous le sweat
+    if (y < -0.56) c = Math.abs(y + 0.58) < 0.01 ? STITCH : mul(c, 0.9);                         // ourlet
+    return mul(c, 0.94 + 0.06 * Math.max(-1, Math.min(1, (y + 0.37) / 0.37)));
+  };
+  const shoePaint = (p) => {
+    const { x, y, z } = p;
+    if (y < -0.035) return p.face === 'ny' ? mul(SOLE, 0.8) : SOLE;                              // semelle
+    if (y < -0.02) return SHOE_SH;
+    if (p.face === 'py' && z > -0.02 && Math.abs(x) < 0.06) return Math.round(z * 60) % 2 === 0 ? SOLE : SHOE; // lacets
+    if ((p.face === 'px' || p.face === 'nx') && Math.abs(y - (z * 0.4)) < 0.012 && z < 0.08) return ACCENT;   // bande latérale
+    if (p.face === 'nz') return ACCENT;                                                           // talon
+    return p.face === 'pz' ? SHOE_SH : SHOE;
+  };
+
+  const parts = [
+    { name: 'legL', geo: 'leg', size: [0.22, 0.74, 0.24], pivot: [0.118, 0.78, 0], center: [0, -0.37, 0], paint: legPaint },
+    { name: 'legR', geo: 'leg', size: [0.22, 0.74, 0.24], pivot: [-0.118, 0.78, 0], center: [0, -0.37, 0] },
+    { name: 'shoeL', parent: 'legL', geo: 'shoe', size: [0.24, 0.12, 0.33], pivot: [0, -0.72, 0.04], paint: shoePaint },
+    { name: 'shoeR', parent: 'legR', geo: 'shoe', size: [0.24, 0.12, 0.33], pivot: [0, -0.72, 0.04] },
+    { name: 'torso', size: [0.52, 0.66, 0.28], pivot: [0, 0.76, 0], center: [0, 0.33, 0], paint: torsoPaint },
+    { name: 'hood', parent: 'torso', size: [0.4, 0.17, 0.07], pivot: [0, 0.56, -0.17], paint: hoodPaint },
+    { name: 'head', size: [0.46, 0.46, 0.44], pivot: [0, 1.42, 0], center: [0, 0.23, 0], paint: headPaint },
+    { name: 'hair', parent: 'head', size: [0.5, 0.13, 0.48], pivot: [0, 0.43, -0.01], paint: hairPaint },
+    { name: 'hairBack', parent: 'head', size: [0.5, 0.26, 0.05], pivot: [0, 0.29, -0.235], paint: hairPaint },
+    { name: 'fringe', parent: 'head', size: [0.4, 0.07, 0.05], pivot: [0.04, 0.38, 0.235], rot: [0, 0, -0.12], paint: hairPaint },
+    { name: 'earL', parent: 'head', geo: 'ear', size: [0.04, 0.1, 0.07], pivot: [0.245, 0.22, 0], paint: (p) => (p.face === 'px' && Math.abs(p.y) < 0.025 && Math.abs(p.z) < 0.015 ? SKIN_SH : SKIN) },
+    { name: 'earR', parent: 'head', geo: 'ear', size: [0.04, 0.1, 0.07], pivot: [-0.245, 0.22, 0] },
+    { name: 'nose', parent: 'head', size: [0.06, 0.07, 0.04], pivot: [0, 0.16, 0.235], paint: (p) => (p.face === 'ny' ? SKIN_SH : p.face === 'pz' ? SKIN_HI : SKIN) },
+    { name: 'armL', geo: 'arm', size: [0.16, 0.6, 0.2], pivot: [0.34, 1.36, 0], center: [0, -0.24, 0], paint: armPaint },
+    { name: 'armR', geo: 'arm', size: [0.16, 0.6, 0.2], pivot: [-0.34, 1.36, 0], center: [0, -0.24, 0] },
+    { name: 'handL', parent: 'armL', geo: 'hand', size: [0.15, 0.12, 0.18], pivot: [0, -0.6, 0], paint: handPaint },
+    { name: 'handR', parent: 'armR', geo: 'hand', size: [0.15, 0.12, 0.18], pivot: [0, -0.6, 0] },
+  ];
+  return { kind: 'player', density: 32, atlas: 256, legSwing: 0.62, parts };
 }
 
 const DEFS = {
@@ -2743,7 +2909,7 @@ function prepare(type, key = '') {
   const make = DEFS[type];
   if (!make) throw new Error(`Modèle inconnu : ${type}`);
   const def = make(key || undefined);
-  const atlas = new Atlas();
+  const atlas = new Atlas(def.atlas);
   const geos = new Map();
   const origins = new Map(); // position du pivot de chaque pièce dans le repère du modèle (au repos)
   const paints = new Map();  // peinture partagée par les pièces d'une même géométrie
@@ -2755,7 +2921,7 @@ function prepare(type, key = '') {
     if (part.paint) paints.set(gk, part.paint);
     if (!geos.has(gk)) {
       const c = part.center ?? [0, 0, 0];
-      geos.set(gk, paintedBox(atlas, part.size, [pivot[0] + c[0], pivot[1] + c[1], pivot[2] + c[2]], def.density, paints.get(gk), n));
+      geos.set(gk, paintedBox(atlas, part.size, [pivot[0] + c[0], pivot[1] + c[1], pivot[2] + c[2]], def.density, paints.get(gk), n, def.legacy));
     }
   });
   entry = {
@@ -2969,9 +3135,23 @@ export function animateModel(model, s) {
       P.torso.rotation.x = 0.45 * sneak;
       P.torso.rotation.y = kind === 'slash' ? -hit * 0.5 : kind === 'chop' ? 0 : -hit * 0.35;
       if (kind === 'chop') P.torso.rotation.x += hit * 0.25;
+      // Marche : le corps monte et descend à chaque pas, les épaules tournent à l'opposé des hanches,
+      // la tête reste stable. Au repos : respiration (épaules qui se soulèvent, bras qui s'écartent à peine).
+      const amt = s.amount ?? 0;
+      const bob = (Math.abs(Math.cos(s.walk)) - 1) * 0.035 * amt;
+      const breath = Math.sin((s.time ?? 0) * 1.7) * (1 - Math.min(1, amt));
+      const twist = Math.sin(s.walk) * 0.09 * amt;
+      P.torso.rotation.y += twist;
+      P.torso.position.y = P.torso.userData.pos[1] + bob;
+      P.head.rotation.y -= twist * 0.6;
+      P.head.rotation.x += breath * 0.015;
       P.head.position.z = P.head.userData.pos[2] + 0.28 * sneak;
-      P.head.position.y = P.head.userData.pos[1] - 0.1 * sneak;
-      for (const a of [P.armL, P.armR]) { a.position.z = a.userData.pos[2] + 0.28 * sneak; a.position.y = a.userData.pos[1] - 0.1 * sneak; }
+      P.head.position.y = P.head.userData.pos[1] - 0.1 * sneak + bob + breath * 0.004;
+      for (const a of [P.armL, P.armR]) { a.position.z = a.userData.pos[2] + 0.28 * sneak; a.position.y = a.userData.pos[1] - 0.1 * sneak + bob + breath * 0.006; }
+      P.armL.rotation.z -= 0.03 + breath * 0.02;
+      P.armR.rotation.z += 0.03 + breath * 0.02;
+      // Pieds : la pointe se relève quand la jambe passe devant.
+      if (P.shoeL) { P.shoeL.rotation.x = Math.min(0, swing) * 0.5; P.shoeR.rotation.x = Math.min(0, -swing) * 0.5; }
       for (const l of [P.legL, P.legR]) l.position.z = l.userData.pos[2] - 0.12 * sneak;
       break;
     }
