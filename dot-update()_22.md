@@ -1,18 +1,25 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "obtention.test.js"
-location: "L135"
+community: "PortalOpening"
+location: "L374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/PortalOpening
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_6]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-once()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

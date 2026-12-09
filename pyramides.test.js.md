@@ -1,12 +1,12 @@
 ---
 source_file: "tests/pyramides.test.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/blocksjs
 ---
 
 # pyramides.test.js
@@ -26,12 +26,12 @@ tags:
 - [[biomes.js]] - `imports_from` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[cache_7]] - `contains` [EXTRACTED]
+- [[cache_2]] - `contains` [EXTRACTED]
 - [[chunk()_3]] - `contains` [EXTRACTED]
 - [[commands.js]] - `imports_from` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[g_2]] - `contains` [EXTRACTED]
-- [[hash()_6]] - `contains` [EXTRACTED]
+- [[hash()_3]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[key()_6]] - `contains` [EXTRACTED]
 - [[nearest()_2]] - `contains` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[runCommand()]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

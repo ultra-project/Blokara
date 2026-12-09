@@ -1,17 +1,24 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "NetherGenerator.js"
-location: "L60"
+community: "Mob.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGeneratorjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

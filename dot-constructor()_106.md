@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "explosionFX.js"
-location: "L98"
+community: "audio.test.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: ".tick"
-location: "L94"
+community: "Body.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Bodyjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_9]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
+- [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Bodyjs

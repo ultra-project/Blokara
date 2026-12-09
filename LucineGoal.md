@@ -1,29 +1,29 @@
 ---
 source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "ai.js"
+community: "LucineGoal"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/LucineGoal
 ---
 
 # LucineGoal
 
 ## Connections
-- [[dot-canContinue()_1]] - `method` [EXTRACTED]
-- [[dot-canStart()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_9]] - `method` [EXTRACTED]
+- [[dot-canContinue()_18]] - `method` [EXTRACTED]
+- [[dot-canStart()_22]] - `method` [EXTRACTED]
+- [[dot-constructor()_75]] - `method` [EXTRACTED]
 - [[dot-drop()]] - `method` [EXTRACTED]
 - [[dot-findItem()]] - `method` [EXTRACTED]
-- [[dot-start()_1]] - `method` [EXTRACTED]
-- [[dot-stop()_1]] - `method` [EXTRACTED]
-- [[dot-tick()_2]] - `method` [EXTRACTED]
+- [[dot-start()_24]] - `method` [EXTRACTED]
+- [[dot-stop()_22]] - `method` [EXTRACTED]
+- [[dot-tick()_35]] - `method` [EXTRACTED]
 - [[dot-wander()]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-inventees.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

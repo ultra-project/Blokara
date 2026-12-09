@@ -2,7 +2,7 @@
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
 community: "profondeurs.js"
-location: "L276"
+location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED

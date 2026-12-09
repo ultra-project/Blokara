@@ -1,17 +1,25 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "World.js"
-location: "L9"
+community: "World"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/World
 ---
 
 # .constructor()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[Simulation]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `calls` [EXTRACTED]
+- [[World]] - `method` [EXTRACTED]
+- [[createGenerator()]] - `calls` [EXTRACTED]
+- [[createTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[createWaterMaterial()]] - `calls` [EXTRACTED]
+- [[getDimension()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/World

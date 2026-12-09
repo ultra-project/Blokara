@@ -15,6 +15,6 @@ tags:
 - [[dot-surface()]] - `calls` [EXTRACTED]
 - [[WaterSim]] - `method` [EXTRACTED]
 - [[easeInOut()_1]] - `calls` [EXTRACTED]
-- [[phase()_1]] - `calls` [EXTRACTED]
+- [[phase()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

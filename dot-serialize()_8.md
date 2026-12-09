@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Simulation"
-location: "L548"
+community: "Vehicle.js"
+location: "L364"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/Vehiclejs
 ---
 
 # .serialize()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-serialize()_7]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

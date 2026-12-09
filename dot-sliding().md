@@ -16,9 +16,9 @@ tags:
 - [[dot-groundBelow()]] - `calls` [EXTRACTED]
 - [[dot-heatBand()]] - `calls` [EXTRACTED]
 - [[dot-spark()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_33]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_6]] - `calls` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 - [[sparkRate()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/coffres.test.js"
 type: "code"
-community: "chestAnimations.js"
+community: "coffres.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/coffrestestjs
 ---
 
 # coffres.test.js
@@ -55,4 +55,4 @@ tags:
 - [[splitChest()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/coffrestestjs

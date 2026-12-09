@@ -1,21 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: ".tick"
-location: "L170"
+community: "TerrainMaterial.js"
+location: "L53"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/tick
+  - graphify/EXTRACTED
+  - community/TerrainMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_8]] - `calls` [INFERRED]
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-tick()_51]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/tick
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

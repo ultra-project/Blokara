@@ -1,15 +1,14 @@
 ---
 type: community
-members: 21
+members: 23
 ---
 
 # blocs.js
 
-**Members:** 21 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[COPPER_AGE_CHANCE]] - code - src/gameplay/blocs.js
-- [[N6_2]] - code - src/gameplay/blocs.js
+- [[N6_3]] - code - src/gameplay/blocs.js
 - [[PHARE_BASE]] - code - src/gameplay/blocs.js
 - [[PHARE_PERIOD]] - code - src/gameplay/blocs.js
 - [[PHARE_RANGE]] - code - src/gameplay/blocs.js
@@ -21,8 +20,11 @@ members: 21
 - [[chainBox()]] - code - src/gameplay/blocs.js
 - [[currentPlayer()_1]] - code - src/gameplay/simulation-hooks.js
 - [[currentWorld()]] - code - src/gameplay/blocks-behaviors.js
-- [[def()_7]] - code - src/gameplay/blocs.js
+- [[def()_8]] - code - src/gameplay/blocs.js
+- [[g()_2]] - code - tests/inventes.test.js
+- [[inventes.test.js]] - code - tests/inventes.test.js
 - [[isWater()_3]] - code - src/gameplay/blocs.js
+- [[memoryWorld()_2]] - code - tests/inventes.test.js
 - [[phareActive()]] - code - src/gameplay/blocs.js
 - [[phareTick()]] - code - src/gameplay/blocs.js
 - [[registerScheduledTick()]] - code - src/world/behaviors.js
@@ -38,22 +40,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_BLOCK]]
+- 20 edges to [[_COMMUNITY_blocks.js]]
 - 6 edges to [[_COMMUNITY_events.js]]
-- 3 edges to [[_COMMUNITY_mobilier.js]]
-- 2 edges to [[_COMMUNITY_withState]]
+- 5 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_survie.test.js]]
+- 4 edges to [[_COMMUNITY_Player.js]]
+- 4 edges to [[_COMMUNITY_elise-defis.test.js]]
+- 3 edges to [[_COMMUNITY_fonctionnels.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
 - 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 2 edges to [[_COMMUNITY_fonctionnels.js]]
 - 2 edges to [[_COMMUNITY_voltite.js]]
 - 2 edges to [[_COMMUNITY_voltite-machines.js]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_nether-behaviors.js]]
-- 1 edge to [[_COMMUNITY_fire.test.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_useBlock]]
+- 1 edge to [[_COMMUNITY_fire.js]]
 
 ## Top bridge nodes
-- [[blocs.js]] - degree 41, connects to 8 communities
-- [[registerScheduledTick()]] - degree 7, connects to 5 communities
+- [[inventes.test.js]] - degree 27, connects to 9 communities
+- [[blocs.js]] - degree 41, connects to 7 communities
+- [[registerScheduledTick()]] - degree 7, connects to 6 communities
 - [[currentWorld()]] - degree 5, connects to 4 communities
 - [[absorbWater()]] - degree 4, connects to 2 communities
-- [[axeResult()]] - degree 5, connects to 1 community

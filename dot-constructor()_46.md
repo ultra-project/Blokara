@@ -1,17 +1,17 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "PlayerView.js"
-location: "L181"
+community: "Stats"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/Stats
 ---
 
 # .constructor()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/Stats

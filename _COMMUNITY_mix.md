@@ -37,7 +37,7 @@ SORT file.name ASC
 - 16 edges to [[_COMMUNITY_vnoise]]
 - 11 edges to [[_COMMUNITY_mul]]
 - 2 edges to [[_COMMUNITY_headPainter]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_Atlas]]
 - 1 edge to [[_COMMUNITY_glow]]
 

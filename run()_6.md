@@ -1,8 +1,8 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
 community: ".tick"
-location: "L56"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # run()
 
 ## Connections
-- [[dot-tick()_51]] - `calls` [INFERRED]
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_47]] - `calls` [INFERRED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/tick

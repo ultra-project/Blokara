@@ -1,18 +1,18 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "blockReader.js"
-location: "L31"
+community: "elise-defis.test.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/elise-defistestjs
 ---
 
 # seeded()
 
 ## Connections
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[setup()_2]] - `calls` [EXTRACTED]
+- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/elise-defistestjs

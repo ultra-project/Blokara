@@ -1,22 +1,17 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "t"
-location: "L100"
+community: "Body.js"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Bodyjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-open()_5]] - `calls` [EXTRACTED]
-- [[dot-trade()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[iconURL()]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Bodyjs

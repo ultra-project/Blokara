@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "items.js"
+community: "elise-defis.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/elise-defistestjs
 ---
 
 # elise-defis.test.js
@@ -15,7 +15,7 @@ tags:
 - [[ARCHIVE_FLOOR]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[BRIGHT]] - `contains` [EXTRACTED]
+- [[BRIGHT_1]] - `contains` [EXTRACTED]
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
@@ -46,21 +46,21 @@ tags:
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[listen()]] - `contains` [EXTRACTED]
+- [[listen()_2]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()]] - `contains` [EXTRACTED]
-- [[makeWorld()_3]] - `contains` [EXTRACTED]
+- [[makeManager()_8]] - `contains` [EXTRACTED]
+- [[makeWorld()_17]] - `contains` [EXTRACTED]
 - [[reader()]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
 - [[rollVerdict()]] - `imports` [EXTRACTED]
-- [[run()_7]] - `contains` [EXTRACTED]
-- [[seeded()_2]] - `contains` [EXTRACTED]
+- [[run()_8]] - `contains` [EXTRACTED]
+- [[seeded()_6]] - `contains` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/elise-defistestjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "music.js"
-location: "L320"
+community: "EnchantTables"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/EnchantTables
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-ensureBus()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

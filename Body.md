@@ -12,13 +12,13 @@ tags:
 # Body
 
 ## Connections
-- [[dot-collides()]] - `method` [EXTRACTED]
-- [[dot-constructor()_66]] - `calls` [EXTRACTED]
-- [[dot-constructor()_83]] - `calls` [EXTRACTED]
-- [[dot-constructor()_116]] - `calls` [EXTRACTED]
-- [[dot-constructor()_67]] - `calls` [EXTRACTED]
-- [[dot-constructor()_65]] - `method` [EXTRACTED]
-- [[dot-moveAxis()]] - `method` [EXTRACTED]
+- [[dot-collides()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_86]] - `calls` [EXTRACTED]
+- [[dot-constructor()_119]] - `calls` [EXTRACTED]
+- [[dot-constructor()_97]] - `calls` [EXTRACTED]
+- [[dot-constructor()_87]] - `calls` [EXTRACTED]
+- [[dot-constructor()_85]] - `method` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `method` [EXTRACTED]
 - [[dot-scan()_1]] - `method` [EXTRACTED]
 - [[dot-step()_4]] - `method` [EXTRACTED]
 - [[Body.js]] - `contains` [EXTRACTED]

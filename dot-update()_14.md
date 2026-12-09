@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "World.js"
-location: "L95"
+community: "minimap.test.js"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/minimaptestjs
 ---
 
 # .update()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-prune()]] - `calls` [EXTRACTED]
+- [[dot-startYFor()]] - `calls` [EXTRACTED]
+- [[dot-tile()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

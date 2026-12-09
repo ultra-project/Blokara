@@ -15,7 +15,7 @@ tags:
 - [[dot-dropLoot()]] - `calls` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
 - [[dot-spawnMob()]] - `calls` [EXTRACTED]
-- [[dot-tick()_51]] - `calls` [EXTRACTED]
+- [[dot-tick()_47]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[rollLoot()]] - `calls` [EXTRACTED]
 

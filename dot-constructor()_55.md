@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Goal"
-location: "L52"
+community: "ai-profondeurs.js"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/ai-profondeursjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Goal]] - `method` [EXTRACTED]
+- [[GuetteurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

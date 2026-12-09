@@ -12,11 +12,11 @@ tags:
 # .open()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[dot-find()_2]] - `calls` [EXTRACTED]
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
 - [[dot-layout()]] - `calls` [EXTRACTED]
-- [[dot-near()_6]] - `calls` [EXTRACTED]
+- [[dot-near()_5]] - `calls` [EXTRACTED]
 - [[dot-refreshItems()]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
 - [[animatedContainer()]] - `calls` [EXTRACTED]

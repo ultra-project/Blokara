@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "getItem"
+community: "events.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/eventsjs
 ---
 
 # creative()
@@ -15,4 +15,4 @@ tags:
 - [[attelage.js]] - `contains` [EXTRACTED]
 - [[consume()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/eventsjs

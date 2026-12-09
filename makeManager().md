@@ -1,19 +1,21 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/attelage.test.js"
 type: "code"
-community: "items.js"
-location: "L54"
+community: "getItem"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/getItem
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[seeded()_2]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
+- [[makeWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

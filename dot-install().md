@@ -12,7 +12,7 @@ tags:
 # .install()
 
 ## Connections
-- [[dot-start()_5]] - `calls` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[setPortalOpener()]] - `calls` [EXTRACTED]
 

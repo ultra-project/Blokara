@@ -12,7 +12,7 @@ tags:
 # .prime()
 
 ## Connections
-- [[dot-warmObjects()_1]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/treeFalljs

@@ -1,17 +1,25 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Atlas"
-location: "L42"
+community: ".constructor"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Atlas
+  - community/constructor
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[dot-bindEvents()]] - `calls` [EXTRACTED]
+- [[dot-onChange()_1]] - `calls` [INFERRED]
+- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
+- [[Experience]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[createCrack()]] - `calls` [EXTRACTED]
+- [[createHighlight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Atlas
+#graphify/code #graphify/EXTRACTED #community/constructor

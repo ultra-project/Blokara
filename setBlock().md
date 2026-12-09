@@ -1,12 +1,12 @@
 ---
 source_file: "tests/rampes.test.js"
 type: "code"
-community: "blocks.js"
+community: "events.js"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/eventsjs
 ---
 
 # setBlock()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

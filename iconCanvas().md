@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "blockDecor.js"
-location: "L1601"
+location: "L1612"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,10 @@ tags:
 ## Connections
 - [[dot-build()_5]] - `calls` [EXTRACTED]
 - [[blockDecor.js]] - `imports` [EXTRACTED]
-- [[drawBlockIcon()]] - `calls` [EXTRACTED]
-- [[drawMask()]] - `calls` [EXTRACTED]
+- [[drawIcon()]] - `calls` [EXTRACTED]
 - [[flatGeometry()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `imports` [EXTRACTED]
-- [[iconMask()]] - `calls` [EXTRACTED]
 - [[iconURL()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[prepareIcon()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockDecorjs

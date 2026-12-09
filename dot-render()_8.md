@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: ".tick"
-location: "L105"
+community: "Vehicle.js"
+location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Vehiclejs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_32]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
-- [[fuseLook()]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
+- [[wrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

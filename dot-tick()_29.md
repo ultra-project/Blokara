@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "Mob.js"
-location: "L710"
+community: "ai-profondeurs.js"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/ai-profondeursjs
 ---
 
 # .tick()
 
 ## Connections
-- [[BarterGoal]] - `method` [EXTRACTED]
+- [[StumpGoal]] - `method` [EXTRACTED]
+- [[isWatched()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs

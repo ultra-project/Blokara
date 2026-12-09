@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Mob.js"
-location: "L18"
+community: "Body.js"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/Bodyjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-think()]] - `calls` [INFERRED]
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/Bodyjs

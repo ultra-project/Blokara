@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "World.js"
+community: "TerrainMaterial.js"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/TerrainMaterialjs
 ---
 
 # SPRITE_TILE
@@ -15,4 +15,4 @@ tags:
 - [[TerrainMaterial.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

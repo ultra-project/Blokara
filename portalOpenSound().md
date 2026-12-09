@@ -12,7 +12,7 @@ tags:
 # portalOpenSound()
 
 ## Connections
-- [[dot-updateElise()]] - `indirect_call` [INFERRED]
+- [[dot-updateElise()_1]] - `indirect_call` [INFERRED]
 - [[dot-updateFournaise()]] - `indirect_call` [INFERRED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]

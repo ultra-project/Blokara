@@ -1,12 +1,12 @@
 ---
 source_file: "tests/water.test.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "water.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/waterjs
 ---
 
 # water.test.js
@@ -32,7 +32,7 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildChunkMesh()]] - `imports` [EXTRACTED]
 - [[cache_8]] - `contains` [EXTRACTED]
-- [[chunk()_4]] - `contains` [EXTRACTED]
+- [[chunk()_5]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[createWaterMaterial()]] - `calls` [EXTRACTED]
 - [[g_3]] - `contains` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[waterfallLevel()]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/waterjs

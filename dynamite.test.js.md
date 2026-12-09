@@ -1,12 +1,12 @@
 ---
 source_file: "tests/dynamite.test.js"
 type: "code"
-community: "blockReader.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/eventsjs
 ---
 
 # dynamite.test.js
@@ -32,14 +32,14 @@ tags:
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[ignite()]] - `imports` [EXTRACTED]
 - [[isDynamiteItem()]] - `indirect_call` [INFERRED]
-- [[makeWorld()_17]] - `contains` [EXTRACTED]
+- [[makeWorld()_7]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[seeded()_6]] - `contains` [EXTRACTED]
-- [[setup()_2]] - `contains` [EXTRACTED]
+- [[seeded()_5]] - `contains` [EXTRACTED]
+- [[setup()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[ticks()_1]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voxelScale()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

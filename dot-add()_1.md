@@ -1,20 +1,17 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "blockIndex"
-location: "L22"
+community: "Preparation"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Preparation
 ---
 
 # .add()
 
 ## Connections
-- [[dot-stitch()]] - `calls` [INFERRED]
-- [[MiniWorld]] - `method` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[tunnelWorld()]] - `calls` [INFERRED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Preparation

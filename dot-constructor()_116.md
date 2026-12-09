@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: ".tick"
-location: "L18"
+community: "LightEngine"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/LightEngine

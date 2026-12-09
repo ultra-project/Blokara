@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L202"
+community: "AvoidPlayerGoal"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/AvoidPlayerGoal
 ---
 
 # .near()
 
 ## Connections
-- [[dot-start()_21]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-canContinue()_2]] - `calls` [EXTRACTED]
+- [[dot-canStart()_3]] - `calls` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal

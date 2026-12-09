@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[asie.test.js]] - `contains` [EXTRACTED]
-- [[key()_4]] - `calls` [EXTRACTED]
+- [[key()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocksjs

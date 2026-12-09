@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L162"
+community: "BlockReader"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

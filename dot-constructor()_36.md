@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Sheet"
-location: "L105"
+community: "PanicGoal"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/PanicGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_1]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[PanicGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/PanicGoal

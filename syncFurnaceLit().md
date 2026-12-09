@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "crafting.js"
+community: "fonctionnels.js"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/fonctionnelsjs
 ---
 
 # syncFurnaceLit()
 
 ## Connections
-- [[dot-tick()_19]] - `calls` [EXTRACTED]
+- [[dot-tick()_31]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

@@ -1,18 +1,17 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "items.js"
-location: "L43"
+community: "getItem"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/getItem
 ---
 
 # seeded()
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[makeManager()]] - `calls` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

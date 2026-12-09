@@ -12,7 +12,7 @@ tags:
 # frameBasis()
 
 ## Connections
-- [[dot-start()_5]] - `calls` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
 - [[portalOpening.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
 

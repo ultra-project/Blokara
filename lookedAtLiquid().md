@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "events.js"
+community: "elise-defis.test.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/elise-defistestjs
 ---
 
 # lookedAtLiquid()
@@ -17,4 +17,4 @@ tags:
 - [[itemUse.js]] - `contains` [EXTRACTED]
 - [[vehicules.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/elise-defistestjs

@@ -1,24 +1,21 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "treeFall.js"
-location: "L41"
+community: "BlockReader"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/BlockReader
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-burst()]] - `calls` [EXTRACTED]
-- [[dot-impact()]] - `calls` [EXTRACTED]
-- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
-- [[dot-onFell()]] - `calls` [EXTRACTED]
-- [[dot-pose()]] - `calls` [EXTRACTED]
-- [[dot-spawnFrag()]] - `calls` [EXTRACTED]
-- [[dot-startShatter()]] - `calls` [EXTRACTED]
-- [[treeFall.js]] - `contains` [EXTRACTED]
+- [[dot-add()_3]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[cubeDir()]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

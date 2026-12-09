@@ -1,17 +1,18 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "audio/index.js"
-location: "L73"
+community: "ParticlePool"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/ParticlePool
 ---
 
 # .constructor()
 
 ## Connections
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

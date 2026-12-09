@@ -1,0 +1,18 @@
+---
+source_file: "src/items/icons.js"
+type: "code"
+community: "items/icons.js"
+location: "L1642"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/items/iconsjs
+---
+
+# prepareIcons()
+
+## Connections
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[main.js]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

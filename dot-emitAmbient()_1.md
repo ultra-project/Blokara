@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantTable.js"
 type: "code"
-community: "enchantTable.js"
+community: "EnchantTables"
 location: "L489"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/EnchantTables
 ---
 
 # .emitAmbient()
@@ -15,6 +15,6 @@ tags:
 - [[dot-runeTo()]] - `calls` [EXTRACTED]
 - [[dot-updateRig()]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[rnd()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

@@ -1,22 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "EntityManager"
-location: "L1820"
+community: "Simulation"
+location: "L560"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/Simulation
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-clear()_9]] - `calls` [EXTRACTED]
-- [[dot-spawnItem()]] - `calls` [EXTRACTED]
-- [[dot-spawnMob()]] - `calls` [EXTRACTED]
-- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[setAbsorbed()]] - `calls` [EXTRACTED]
+- [[dot-park()]] - `calls` [EXTRACTED]
+- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/Simulation

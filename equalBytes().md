@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World.js"
+community: "World"
 location: "L506"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/World
 ---
 
 # equalBytes()
@@ -15,4 +15,4 @@ tags:
 - [[dot-markSaved()]] - `calls` [EXTRACTED]
 - [[World.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/World

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "blocks.js"
+community: "TerrainGenerator"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/TerrainGenerator
 ---
 
 # at()
@@ -15,6 +15,6 @@ tags:
 - [[asie.test.js]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[chunk()_1]] - `calls` [EXTRACTED]
-- [[key()_4]] - `calls` [EXTRACTED]
+- [[key()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

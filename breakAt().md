@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blocks.test.js"
 type: "code"
-community: "BLOCK"
+community: "coffres.test.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/coffrestestjs
 ---
 
 # breakAt()
@@ -15,4 +15,4 @@ tags:
 - [[blockBroken()]] - `calls` [EXTRACTED]
 - [[blocks.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/coffrestestjs

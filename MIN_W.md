@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "portalOpening.js"
+community: "behaviors.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/behaviorsjs
 ---
 
 # MIN_W
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[portal.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

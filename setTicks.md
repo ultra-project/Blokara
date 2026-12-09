@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "BLOCK"
+community: "behaviors.js"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/behaviorsjs
 ---
 
 # setTicks
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

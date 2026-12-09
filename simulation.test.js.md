@@ -1,12 +1,12 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "BLOCK"
+community: "survie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/survietestjs
 ---
 
 # simulation.test.js
@@ -40,13 +40,13 @@ tags:
 - [[isLiquidSource()]] - `imports` [EXTRACTED]
 - [[isMature()]] - `imports` [EXTRACTED]
 - [[isMoist()]] - `imports` [EXTRACTED]
-- [[isWater()]] - `indirect_call` [INFERRED]
+- [[isWater()_1]] - `indirect_call` [INFERRED]
 - [[keyAt()]] - `contains` [EXTRACTED]
 - [[levelAt()]] - `contains` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
 - [[liquidBlock()]] - `imports` [EXTRACTED]
 - [[makeField()]] - `contains` [EXTRACTED]
-- [[makeWorld()_11]] - `contains` [EXTRACTED]
+- [[makeWorld()_13]] - `contains` [EXTRACTED]
 - [[matureBonus()]] - `imports` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[randomTick()]] - `imports` [EXTRACTED]
@@ -64,4 +64,4 @@ tags:
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/survietestjs

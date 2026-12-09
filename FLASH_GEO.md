@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "blockReader.js"
+community: "Body.js"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/Bodyjs
 ---
 
 # FLASH_GEO
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/Bodyjs

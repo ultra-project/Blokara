@@ -12,7 +12,7 @@ tags:
 # synth.js
 
 ## Connections
-- [[ACTIONS]] - `contains` [EXTRACTED]
+- [[ACTIONS_1]] - `contains` [EXTRACTED]
 - [[MATERIAL_SOUNDS]] - `contains` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]

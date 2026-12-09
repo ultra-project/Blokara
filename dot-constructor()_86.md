@@ -1,21 +1,19 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "t"
-location: "L66"
+community: "Vehicle.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

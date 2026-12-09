@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "items.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/getItem
 ---
 
 # species.js
@@ -24,7 +24,6 @@ tags:
 - [[GROW_TICKS]] - `contains` [EXTRACTED]
 - [[HOSTILE_TYPES]] - `contains` [EXTRACTED]
 - [[HYBRIDS]] - `contains` [EXTRACTED]
-- [[ItemPreview.js]] - `imports_from` [EXTRACTED]
 - [[LOVE_TICKS]] - `contains` [EXTRACTED]
 - [[MAGMA_SIZES]] - `contains` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
@@ -53,7 +52,6 @@ tags:
 - [[faune.test.js]] - `imports_from` [EXTRACTED]
 - [[hybridOf()]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[main.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
@@ -63,8 +61,7 @@ tags:
 - [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
 - [[spawnEggs.js]] - `imports_from` [EXTRACTED]
 - [[validVariant()]] - `contains` [EXTRACTED]
-- [[warmObjects.js]] - `imports_from` [EXTRACTED]
 - [[wearsGold()]] - `contains` [EXTRACTED]
 - [[woolItem()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

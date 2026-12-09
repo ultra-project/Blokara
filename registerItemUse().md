@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "events.js"
+community: "elise-defis.test.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/elise-defistestjs
 ---
 
 # registerItemUse()
@@ -27,4 +27,4 @@ tags:
 - [[tir.js]] - `imports` [EXTRACTED]
 - [[vehicules.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/elise-defistestjs

@@ -12,7 +12,7 @@ tags:
 # .tempted()
 
 ## Connections
-- [[dot-canContinue()_13]] - `calls` [EXTRACTED]
+- [[dot-canContinue()_12]] - `calls` [EXTRACTED]
 - [[dot-canStart()_13]] - `calls` [EXTRACTED]
 - [[TemptGoal]] - `method` [EXTRACTED]
 

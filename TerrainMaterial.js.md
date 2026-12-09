@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "World.js"
+community: "TerrainMaterial.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/TerrainMaterialjs
 ---
 
 # TerrainMaterial.js
@@ -30,4 +30,4 @@ tags:
 - [[spritePixels()]] - `imports` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

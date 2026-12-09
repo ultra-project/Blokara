@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Throwables"
-location: "L42"
+community: "CloudGoal"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/CloudGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/CloudGoal

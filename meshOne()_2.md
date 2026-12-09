@@ -1,12 +1,12 @@
 ---
 source_file: "tests/coffres.test.js"
 type: "code"
-community: "mesher.js"
+community: "coffres.test.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/coffrestestjs
 ---
 
 # meshOne()
@@ -17,4 +17,4 @@ tags:
 - [[paddedIndex()]] - `calls` [EXTRACTED]
 - [[setChestOpenMeshing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/coffrestestjs

@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "ItemPreview"
-location: "L134"
+community: "treeFall.js"
+location: "L729"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/treeFalljs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-setObject()]] - `calls` [EXTRACTED]
-- [[ItemPreview]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeModel()]] - `calls` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

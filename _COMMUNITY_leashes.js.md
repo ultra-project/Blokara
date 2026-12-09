@@ -8,7 +8,7 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[dot-constructor()_16]] - code - src/render/leashes.js
+- [[dot-constructor()_7]] - code - src/render/leashes.js
 - [[dot-put()]] - code - src/render/leashes.js
 - [[dot-update()_2]] - code - src/render/leashes.js
 - [[KNOT]] - code - src/render/leashes.js
@@ -16,7 +16,7 @@ members: 14
 - [[ROPE_A]] - code - src/render/leashes.js
 - [[ROPE_B]] - code - src/render/leashes.js
 - [[collarPoint()]] - code - src/gameplay/attelage.js
-- [[drop()]] - code - src/gameplay/attelage.js
+- [[drop()_1]] - code - src/gameplay/attelage.js
 - [[holderPoint()]] - code - src/gameplay/attelage.js
 - [[leashes.js]] - code - src/render/leashes.js
 - [[ropePoints()]] - code - src/render/leashes.js
@@ -31,9 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_getItem]]
+- 9 edges to [[_COMMUNITY_events.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[leashes.js]] - degree 12, connects to 3 communities

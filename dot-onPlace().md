@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockAnimations.test.js"
+community: "blockAnimations.js"
 location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/blockAnimationsjs
 ---
 
 # .onPlace()
 
 ## Connections
 - [[dot-mesh()_1]] - `calls` [EXTRACTED]
-- [[dot-near()_3]] - `calls` [EXTRACTED]
+- [[dot-near()_4]] - `calls` [EXTRACTED]
 - [[dot-pushPop()]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 - [[animatable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

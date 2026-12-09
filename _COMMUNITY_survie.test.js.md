@@ -1,64 +1,78 @@
 ---
 type: community
-members: 102
+members: 118
 ---
 
 # survie.test.js
 
-**Members:** 102 nodes
+**Members:** 118 nodes
 
 ## Members
-- [[dot-active()_2]] - code - src/gameplay/sleep.js
-- [[dot-clear()_4]] - code - src/gameplay/xpOrbs.js
-- [[dot-constructor()_59]] - code - src/gameplay/sleep.js
-- [[dot-constructor()_60]] - code - src/gameplay/xpOrbs.js
-- [[dot-findSafeGround()]] - code - src/world/World.js
-- [[dot-getSurfaceHeight()]] - code - src/world/World.js
+- [[dot-active()_1]] - code - src/gameplay/sleep.js
+- [[dot-clear()_3]] - code - src/gameplay/xpOrbs.js
+- [[dot-constructor()_49]] - code - src/gameplay/sleep.js
+- [[dot-constructor()_50]] - code - src/gameplay/xpOrbs.js
 - [[dot-isSolidAt()]] - code - src/world/World.js
 - [[dot-monsterNear()]] - code - src/gameplay/sleep.js
 - [[dot-pending()]] - code - src/gameplay/xpOrbs.js
-- [[dot-remove()_1]] - code - src/gameplay/xpOrbs.js
+- [[dot-remove()]] - code - src/gameplay/xpOrbs.js
 - [[dot-say()]] - code - src/gameplay/sleep.js
-- [[dot-spawn()_1]] - code - src/gameplay/xpOrbs.js
-- [[dot-start()_20]] - code - src/gameplay/sleep.js
-- [[dot-update()_16]] - code - src/gameplay/sleep.js
-- [[dot-update()_17]] - code - src/gameplay/xpOrbs.js
-- [[dot-updateEnvironment()]] - code - src/player/Player.js
+- [[dot-spawn()]] - code - src/gameplay/xpOrbs.js
+- [[dot-start()_17]] - code - src/gameplay/sleep.js
+- [[dot-update()_10]] - code - src/gameplay/sleep.js
+- [[dot-update()_11]] - code - src/gameplay/xpOrbs.js
 - [[dot-wake()]] - code - src/gameplay/sleep.js
 - [[BAMBOO_SOILS]] - code - src/gameplay/simulation-hooks.js
+- [[BLOCKED]] - code - src/world/simulation.js
 - [[CACTUS_SOILS]] - code - src/gameplay/simulation-hooks.js
 - [[CANE_SOILS]] - code - src/gameplay/simulation-hooks.js
 - [[CAN_CAPACITY]] - code - src/gameplay/farming.js
 - [[COMPOST_FULL]] - code - src/gameplay/farming.js
 - [[COMPOST_READY]] - code - src/gameplay/farming.js
 - [[CROPS]] - code - src/gameplay/simulation-hooks.js
+- [[DAY_LENGTH]] - code - src/render/DayCycle.js
+- [[DEFAULT_SIM_DISTANCE]] - code - src/world/simulation.js
+- [[DX_1]] - code - src/world/simulation.js
+- [[DZ_1]] - code - src/world/simulation.js
 - [[FACING]] - code - src/gameplay/sleep.js
 - [[FALL_ASLEEP]] - code - src/gameplay/sleep.js
+- [[FLUID]] - code - src/world/simulation.js
 - [[FRUIT_SOILS]] - code - src/gameplay/simulation-hooks.js
 - [[GRASS_SPREAD_LIGHT]] - code - src/gameplay/simulation-hooks.js
+- [[HARDENS]] - code - src/world/simulation.js
+- [[KIND]] - code - src/world/simulation.js
+- [[LAVA_TICK_RATE]] - code - src/world/simulation.js
+- [[LEVEL]] - code - src/world/simulation.js
 - [[MAX_STALK_HEIGHT]] - code - src/gameplay/simulation-hooks.js
 - [[MOISTURE_RANGE]] - code - src/gameplay/simulation-hooks.js
 - [[MONSTER_RANGE]] - code - src/gameplay/simulation-hooks.js
+- [[N6_1]] - code - src/world/simulation.js
+- [[OPPOSITE_1]] - code - src/world/simulation.js
 - [[ORE_XP]] - code - src/gameplay/xp.js
+- [[RANDOM_TICKS_PER_SECTION]] - code - src/world/simulation.js
 - [[RESTED_SECONDS]] - code - src/gameplay/sleep.js
-- [[SIZES]] - code - src/gameplay/xpOrbs.js
 - [[SLEEP_END]] - code - src/gameplay/simulation-hooks.js
 - [[SLEEP_START]] - code - src/gameplay/simulation-hooks.js
+- [[SMELT_XP]] - code - src/gameplay/xp.js
+- [[SOURCE]] - code - src/world/simulation.js
 - [[SleepController]] - code - src/gameplay/sleep.js
+- [[TICKS_PER_SECOND]] - code - src/world/simulation.js
 - [[TRAMPLE_FALL]] - code - src/gameplay/simulation-hooks.js
 - [[WAKE_FADE]] - code - src/gameplay/sleep.js
+- [[WATERPROOF]] - code - src/world/simulation.js
 - [[WATER_GROW_CHANCE]] - code - src/gameplay/farming.js
+- [[WATER_TICK_RATE]] - code - src/world/simulation.js
 - [[XpOrbs]] - code - src/gameplay/xpOrbs.js
 - [[addCompost()]] - code - src/gameplay/farming.js
 - [[bambooCanStay()]] - code - src/gameplay/simulation-hooks.js
 - [[bedRespawnSpot()]] - code - src/gameplay/sleep.js
-- [[berryHarvest()]] - code - src/gameplay/nature.js
 - [[cactusCanStay()]] - code - src/gameplay/simulation-hooks.js
 - [[canSleepAt()]] - code - src/gameplay/simulation-hooks.js
 - [[canWater()]] - code - src/gameplay/farming.js
 - [[caneCanStay()]] - code - src/gameplay/simulation-hooks.js
 - [[compostChance()]] - code - src/gameplay/farming.js
 - [[context]] - code - src/gameplay/simulation-hooks.js
+- [[countBlocks()]] - code - tests/simulation.test.js
 - [[dayTicks()]] - code - src/gameplay/simulation-hooks.js
 - [[destroy()]] - code - src/gameplay/simulation-hooks.js
 - [[drinkMessage()]] - code - src/gameplay/potions.js
@@ -70,30 +84,33 @@ members: 102
 - [[initSurvival()]] - code - src/gameplay/survival.js
 - [[isBed()]] - code - src/gameplay/sleep.js
 - [[isCrop()]] - code - src/gameplay/simulation-hooks.js
+- [[isLava()]] - code - src/world/simulation.js
+- [[isLiquidSource()]] - code - src/world/simulation.js
 - [[isMature()]] - code - src/gameplay/simulation-hooks.js
 - [[isMoist()]] - code - src/gameplay/simulation-hooks.js
 - [[isSolid()]] - code - src/world/blocks.js
-- [[isWater()]] - code - src/world/simulation.js
+- [[isWater()_1]] - code - src/world/simulation.js
 - [[keyAt()_1]] - code - src/gameplay/simulation-hooks.js
 - [[levelAt()]] - code - tests/simulation.test.js
-- [[lightAt()_1]] - code - src/gameplay/nature.js
+- [[liquidBlock()]] - code - src/world/simulation.js
 - [[matureBonus()]] - code - src/gameplay/simulation-hooks.js
 - [[mobXp()]] - code - src/gameplay/xp.js
 - [[monsterNear()]] - code - src/gameplay/simulation-hooks.js
-- [[nature.js]] - code - src/gameplay/nature.js
 - [[nextMorning()]] - code - src/gameplay/simulation-hooks.js
 - [[orbTexture()]] - code - src/gameplay/xpOrbs.js
 - [[oreXp()]] - code - src/gameplay/xp.js
 - [[plantLight()]] - code - src/gameplay/simulation-hooks.js
-- [[pointInBoxes()]] - code - src/player/Player.js
-- [[registerUse()]] - code - src/world/behaviors.js
+- [[randomTick()]] - code - src/world/behaviors.js
 - [[rollTable()]] - code - src/gameplay/simulation-hooks.js
 - [[say()_1]] - code - src/gameplay/simulation-hooks.js
 - [[sensorPower()]] - code - src/gameplay/voltite.js
 - [[seq()]] - code - tests/survie.test.js
 - [[setFishing()]] - code - src/gameplay/fishing.js
 - [[setSimulationContext()]] - code - src/gameplay/simulation-hooks.js
+- [[settle()_1]] - code - tests/simulation.test.js
 - [[simulation-hooks.js]] - code - src/gameplay/simulation-hooks.js
+- [[simulation.js]] - code - src/world/simulation.js
+- [[simulation.test.js]] - code - tests/simulation.test.js
 - [[sleep.js]] - code - src/gameplay/sleep.js
 - [[smeltXp()]] - code - src/gameplay/xp.js
 - [[smothers()]] - code - src/gameplay/simulation-hooks.js
@@ -109,7 +126,6 @@ members: 102
 - [[waterArea()]] - code - src/gameplay/farming.js
 - [[waterBeside()]] - code - src/gameplay/simulation-hooks.js
 - [[xp.js]] - code - src/gameplay/xp.js
-- [[xpOrbs.js]] - code - src/gameplay/xpOrbs.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -119,49 +135,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 60 edges to [[_COMMUNITY_BLOCK]]
-- 18 edges to [[_COMMUNITY_events.js]]
-- 16 edges to [[_COMMUNITY_Player.js]]
-- 14 edges to [[_COMMUNITY_blocks.js]]
-- 12 edges to [[_COMMUNITY_crafting.js]]
+- 75 edges to [[_COMMUNITY_blocks.js]]
+- 28 edges to [[_COMMUNITY_events.js]]
+- 20 edges to [[_COMMUNITY_Player.js]]
+- 15 edges to [[_COMMUNITY_behaviors.js]]
 - 12 edges to [[_COMMUNITY_obtention.test.js]]
-- 9 edges to [[_COMMUNITY_blockIndex]]
-- 7 edges to [[_COMMUNITY_getItem]]
+- 11 edges to [[_COMMUNITY_getItem]]
+- 10 edges to [[_COMMUNITY_World]]
+- 10 edges to [[_COMMUNITY_fonctionnels.js]]
 - 7 edges to [[_COMMUNITY_Experience]]
-- 6 edges to [[_COMMUNITY_withState]]
 - 6 edges to [[_COMMUNITY_enchanting.js]]
-- 6 edges to [[_COMMUNITY_items.js]]
-- 5 edges to [[_COMMUNITY_portalOpening.js]]
-- 5 edges to [[_COMMUNITY_nether-behaviors.js]]
-- 5 edges to [[_COMMUNITY_mobilier.js]]
-- 4 edges to [[_COMMUNITY_voltite.js]]
-- 4 edges to [[_COMMUNITY_main.js]]
+- 5 edges to [[_COMMUNITY_Simulation]]
+- 5 edges to [[_COMMUNITY_useBlock]]
+- 5 edges to [[_COMMUNITY_main.js]]
+- 5 edges to [[_COMMUNITY_blocs.js]]
+- 5 edges to [[_COMMUNITY_crafting.js]]
+- 4 edges to [[_COMMUNITY_elise-defis.test.js]]
 - 3 edges to [[_COMMUNITY_treeFall.js]]
-- 3 edges to [[_COMMUNITY_simulation.js]]
-- 3 edges to [[_COMMUNITY_World.js]]
-- 2 edges to [[_COMMUNITY_blocs.js]]
-- 2 edges to [[_COMMUNITY_DayCycle.js]]
-- 1 edge to [[_COMMUNITY_Player]]
-- 1 edge to [[_COMMUNITY_Vitals]]
-- 1 edge to [[_COMMUNITY_stations.js]]
-- 1 edge to [[_COMMUNITY_dot-step]]
+- 3 edges to [[_COMMUNITY_voltite.js]]
+- 3 edges to [[_COMMUNITY_DayCycle.js]]
+- 3 edges to [[_COMMUNITY_blockAnimations.js]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_coffres.test.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_dot-damage]]
 - 1 edge to [[_COMMUNITY_dot-restore]]
-- 1 edge to [[_COMMUNITY_Simulation]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
-- 1 edge to [[_COMMUNITY_fonctionnels.js]]
-- 1 edge to [[_COMMUNITY_voltite-machines.js]]
 - 1 edge to [[_COMMUNITY_PlayerView]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_trees.js]]
-- 1 edge to [[_COMMUNITY_fire.test.js]]
-- 1 edge to [[_COMMUNITY_world.test.js]]
+- 1 edge to [[_COMMUNITY_saplings.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
-- 1 edge to [[_COMMUNITY_dot-damage]]
+- 1 edge to [[_COMMUNITY_stations.js]]
 
 ## Top bridge nodes
 - [[survie.test.js]] - degree 81, connects to 18 communities
-- [[simulation-hooks.js]] - degree 76, connects to 14 communities
-- [[registerUse()]] - degree 15, connects to 10 communities
-- [[stateOf()]] - degree 23, connects to 8 communities
-- [[isSolid()]] - degree 21, connects to 8 communities
+- [[simulation.test.js]] - degree 51, connects to 12 communities
+- [[simulation-hooks.js]] - degree 76, connects to 11 communities
+- [[isSolid()]] - degree 21, connects to 10 communities
+- [[simulation.js]] - degree 48, connects to 6 communities

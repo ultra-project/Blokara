@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/waterfalls.js"
 type: "code"
-community: "enchantTable.js"
+community: "particles.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/particlesjs
 ---
 
 # .refresh()
 
 ## Connections
-- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

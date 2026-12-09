@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Vehicle.js"
-location: "L381"
+community: "Body.js"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/Bodyjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_32]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
-- [[wrap()]] - `calls` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/Bodyjs

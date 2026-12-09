@@ -1,19 +1,21 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: ".tick"
+location: "L170"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Simulation
+  - graphify/INFERRED
+  - community/tick
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_46]] - `calls` [EXTRACTED]
-- [[dot-update()_12]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-render()_9]] - `calls` [INFERRED]
+- [[dot-render()_8]] - `calls` [INFERRED]
+- [[dot-tick()_47]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/INFERRED #community/tick

@@ -1,19 +1,20 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "audio/index.js"
-location: "L26"
+community: ".aabb"
+location: "L589"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/aabb
 ---
 
 # .sweep()
 
 ## Connections
-- [[dot-free()]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [INFERRED]
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[dot-aabb()]] - `calls` [EXTRACTED]
+- [[dot-boxesIn()]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/aabb

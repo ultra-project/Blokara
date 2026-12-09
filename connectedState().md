@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[blocks-behaviors.js]] - `contains` [EXTRACTED]
 - [[connectionMask()]] - `calls` [EXTRACTED]
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()_5]] - `calls` [EXTRACTED]
 - [[updateConnectionsAround()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

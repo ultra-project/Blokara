@@ -1,18 +1,17 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "ItemEntity.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/getItem
 ---
 
 # ItemPreview.js
 
 ## Connections
-- [[ALL_TYPES]] - `imports` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports_from` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[ItemPreview]] - `contains` [EXTRACTED]
@@ -29,8 +28,8 @@ tags:
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[previewWarmObjects()]] - `imports` [EXTRACTED]
 - [[shaderGuard.js]] - `imports_from` [EXTRACTED]
-- [[species.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
+- [[warmModelTypes()]] - `imports` [EXTRACTED]
 - [[warmUp()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/getItem

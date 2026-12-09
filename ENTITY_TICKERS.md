@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "faune.js"
+community: "merveilles.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/faunejs
+  - community/merveillesjs
 ---
 
 # ENTITY_TICKERS
@@ -22,4 +22,4 @@ tags:
 - [[morts-vivants.js]] - `imports` [EXTRACTED]
 - [[profondeurs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/faunejs
+#graphify/code #graphify/EXTRACTED #community/merveillesjs

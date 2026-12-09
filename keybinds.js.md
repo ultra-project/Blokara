@@ -12,7 +12,7 @@ tags:
 # keybinds.js
 
 ## Connections
-- [[ACTIONS_1]] - `contains` [EXTRACTED]
+- [[ACTIONS]] - `contains` [EXTRACTED]
 - [[BY_ID]] - `contains` [EXTRACTED]
 - [[Keybinds]] - `contains` [EXTRACTED]
 - [[Menus.js]] - `imports_from` [EXTRACTED]

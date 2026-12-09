@@ -12,12 +12,12 @@ tags:
 # .updateVitals()
 
 ## Connections
-- [[dot-die()_1]] - `calls` [EXTRACTED]
-- [[dot-get()_6]] - `calls` [INFERRED]
+- [[dot-die()]] - `calls` [EXTRACTED]
+- [[dot-get()_1]] - `calls` [INFERRED]
 - [[dot-heal()]] - `calls` [INFERRED]
 - [[dot-onHurt()]] - `calls` [EXTRACTED]
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[dot-tick()_10]] - `calls` [INFERRED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[dot-tick()]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 

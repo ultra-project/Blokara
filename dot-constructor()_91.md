@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "findGround"
-location: "L885"
+community: "PortalOpening"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/findGround
+  - community/PortalOpening
 ---
 
 # .constructor()
 
 ## Connections
-- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/findGround
+#graphify/code #graphify/EXTRACTED #community/PortalOpening

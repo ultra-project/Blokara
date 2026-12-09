@@ -1,20 +1,20 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "rand"
+community: "synth.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/synthjs
 ---
 
 # rand()
 
 ## Connections
 - [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_108]] - `calls` [EXTRACTED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[dot-constructor()_89]] - `calls` [EXTRACTED]
+- [[dot-update()_20]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
 - [[blockSound()]] - `calls` [EXTRACTED]
@@ -86,4 +86,4 @@ tags:
 - [[workbenchHitSound()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/synthjs

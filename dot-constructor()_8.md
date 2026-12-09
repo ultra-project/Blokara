@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "ai.js"
-location: "L119"
+community: "TradeScreen.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/TradeScreenjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LaserGoal]] - `method` [EXTRACTED]
+- [[dot-close()]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
+- [[parchmentTexture()]] - `calls` [EXTRACTED]
+- [[plankTexture()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/TradeScreenjs

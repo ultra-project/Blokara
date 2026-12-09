@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "synth.js"
+community: "offline.js"
 location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/offlinejs
 ---
 
 # fuseSound()
@@ -18,4 +18,4 @@ tags:
 - [[sounds.js]] - `imports` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

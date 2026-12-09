@@ -1,24 +1,24 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "items.js"
-location: "L4774"
+community: "getItem"
+location: "L4789"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/getItem
 ---
 
 # buildModel()
 
 ## Connections
-- [[dot-attach()_3]] - `calls` [EXTRACTED]
-- [[dot-attach()_4]] - `calls` [EXTRACTED]
-- [[dot-attach()]] - `calls` [EXTRACTED]
+- [[dot-attach()_1]] - `calls` [EXTRACTED]
 - [[dot-attach()_2]] - `calls` [EXTRACTED]
-- [[dot-constructor()_114]] - `calls` [EXTRACTED]
-- [[dot-constructor()_51]] - `calls` [EXTRACTED]
-- [[dot-prepare()]] - `calls` [EXTRACTED]
+- [[dot-attach()]] - `calls` [EXTRACTED]
+- [[dot-attach()_3]] - `calls` [EXTRACTED]
+- [[dot-constructor()_93]] - `calls` [EXTRACTED]
+- [[dot-constructor()_95]] - `calls` [EXTRACTED]
+- [[dot-prepare()_1]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

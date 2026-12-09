@@ -1,17 +1,17 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "audio/index.js"
-location: "L19"
+community: "survie.test.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/survietestjs
 ---
 
 # .active()
 
 ## Connections
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

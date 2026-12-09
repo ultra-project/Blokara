@@ -12,8 +12,8 @@ tags:
 # splitChest()
 
 ## Connections
-- [[dot-build()_1]] - `calls` [EXTRACTED]
-- [[buffer()_1]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[buffer()]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[roleOf()]] - `calls` [EXTRACTED]

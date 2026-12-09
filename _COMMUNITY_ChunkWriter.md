@@ -10,8 +10,8 @@ members: 17
 ## Members
 - [[dot-blocksTree()]] - code - src/world/structures/index.js
 - [[dot-chestsInChunk()]] - code - src/world/structures/index.js
-- [[dot-constructor()_3]] - code - src/world/structures/common.js
-- [[dot-constructor()_4]] - code - src/world/structures/index.js
+- [[dot-constructor()_1]] - code - src/world/structures/common.js
+- [[dot-constructor()_2]] - code - src/world/structures/index.js
 - [[dot-each()]] - code - src/world/structures/common.js
 - [[dot-find()]] - code - src/world/structures/index.js
 - [[dot-foundation()]] - code - src/world/structures/common.js
@@ -34,13 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_hash2D]]
-- 2 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_NetherGenerator]]
+- 3 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_structuresindex.js]]
+- 2 edges to [[_COMMUNITY_NetherStructures]]
+- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
 - 1 edge to [[_COMMUNITY_citadelle.js]]
 - 1 edge to [[_COMMUNITY_pyramid.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator]]
 
 ## Top bridge nodes
 - [[ChunkWriter]] - degree 13, connects to 4 communities

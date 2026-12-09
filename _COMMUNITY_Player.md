@@ -1,32 +1,36 @@
 ---
 type: community
-members: 20
+members: 24
 ---
 
 # Player
 
-**Members:** 20 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-aabb()]] - code - src/player/Player.js
 - [[dot-armorStats()]] - code - src/player/Player.js
 - [[dot-attackCharge()]] - code - src/player/Player.js
 - [[dot-attackEntity()]] - code - src/player/Player.js
+- [[dot-bindEvents()]] - code - src/player/Player.js
 - [[dot-blocking()]] - code - src/player/Player.js
-- [[dot-boxesIn()]] - code - src/player/Player.js
-- [[dot-collides()_1]] - code - src/player/Player.js
-- [[dot-collidesAt()]] - code - src/player/Player.js
 - [[dot-creative()]] - code - src/player/Player.js
-- [[dot-hasGroundBelow()]] - code - src/player/Player.js
+- [[dot-doubleChestHalves()]] - code - src/player/Player.js
+- [[dot-dropSelected()]] - code - src/player/Player.js
 - [[dot-heldItem()]] - code - src/player/Player.js
 - [[dot-isPressed()]] - code - src/player/Player.js
 - [[dot-lock()]] - code - src/player/Player.js
 - [[dot-lookDir()]] - code - src/player/Player.js
-- [[dot-moveAxis()_1]] - code - src/player/Player.js
+- [[dot-onHotbarChange()]] - code - src/player/Player.js
+- [[dot-onKeyPress()]] - code - src/player/Player.js
 - [[dot-onLeftPress()]] - code - src/player/Player.js
+- [[dot-onOpenScreen()]] - code - src/player/Player.js
+- [[dot-onRightPress()]] - code - src/player/Player.js
+- [[dot-pickBlock()]] - code - src/player/Player.js
 - [[dot-reach()]] - code - src/player/Player.js
+- [[dot-selectSlot()]] - code - src/player/Player.js
 - [[dot-selectedBlock()]] - code - src/player/Player.js
-- [[dot-sweep()_2]] - code - src/player/Player.js
+- [[dot-setMode()]] - code - src/player/Player.js
+- [[dot-useSpawnEgg()]] - code - src/player/Player.js
 - [[Player]] - code - src/player/Player.js
 
 ## Live Query (requires Dataview plugin)
@@ -37,24 +41,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_dot-damage]]
-- 11 edges to [[_COMMUNITY_dot-step]]
-- 8 edges to [[_COMMUNITY_dot-constructor]]
-- 4 edges to [[_COMMUNITY_dot-restore]]
-- 3 edges to [[_COMMUNITY_Player.js]]
+- 12 edges to [[_COMMUNITY_dot-damage]]
+- 9 edges to [[_COMMUNITY_dot-step]]
+- 8 edges to [[_COMMUNITY_dot-updateActions]]
+- 7 edges to [[_COMMUNITY_dot-aabb]]
+- 5 edges to [[_COMMUNITY_Player.js]]
+- 5 edges to [[_COMMUNITY_dot-restore]]
+- 4 edges to [[_COMMUNITY_dot-constructor]]
+- 2 edges to [[_COMMUNITY_elise-defis.test.js]]
 - 2 edges to [[_COMMUNITY_treeFall.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_Experience]]
-- 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_dot-updateTarget]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_Vitals]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_useBlock]]
+- 1 edge to [[_COMMUNITY_coffres.test.js]]
 
 ## Top bridge nodes
 - [[Player]] - degree 63, connects to 11 communities
+- [[dot-onRightPress()]] - degree 12, connects to 6 communities
 - [[dot-attackEntity()]] - degree 6, connects to 3 communities
-- [[dot-onLeftPress()]] - degree 4, connects to 2 communities
-- [[dot-aabb()]] - degree 5, connects to 1 community
-- [[dot-boxesIn()]] - degree 5, connects to 1 community
+- [[dot-pickBlock()]] - degree 6, connects to 2 communities
+- [[dot-bindEvents()]] - degree 7, connects to 1 community

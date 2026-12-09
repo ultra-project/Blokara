@@ -1,13 +1,16 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # .restore
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
+- [[dot-constructor()_34]] - code - src/player/Vitals.js
+- [[dot-dismount()]] - code - src/player/Player.js
+- [[dot-reset()_2]] - code - src/player/Vitals.js
 - [[dot-respawn()]] - code - src/player/Player.js
 - [[dot-respawnPosition()]] - code - src/player/Player.js
 - [[dot-restore()_2]] - code - src/player/Player.js
@@ -22,16 +25,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Player]]
-- 2 edges to [[_COMMUNITY_Vitals]]
+- 5 edges to [[_COMMUNITY_Player]]
+- 3 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_dot-step]]
-- 1 edge to [[_COMMUNITY_Experience]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_Experience]]
+- 1 edge to [[_COMMUNITY_dot-damage]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
 
 ## Top bridge nodes
 - [[dot-restore()_2]] - degree 6, connects to 3 communities
 - [[dot-respawnPosition()]] - degree 5, connects to 3 communities
-- [[dot-respawn()]] - degree 4, connects to 2 communities
-- [[dot-spawnAt()]] - degree 4, connects to 2 communities
-- [[dot-restore()_3]] - degree 2, connects to 1 community
+- [[dot-dismount()]] - degree 4, connects to 3 communities
+- [[dot-respawn()]] - degree 4, connects to 1 community
+- [[dot-spawnAt()]] - degree 4, connects to 1 community

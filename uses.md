@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/behaviors.js"
+source_file: ".github/workflows/tests.yml"
 type: "code"
-community: "BLOCK"
-location: "L18"
+community: "steps"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/steps
 ---
 
 # uses
 
 ## Connections
-- [[behaviors.js]] - `contains` [EXTRACTED]
+- [[steps]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/steps

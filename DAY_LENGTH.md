@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/DayCycle.js"
 type: "code"
-community: "DayCycle.js"
+community: "survie.test.js"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/survietestjs
 ---
 
 # DAY_LENGTH
@@ -17,4 +17,4 @@ tags:
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

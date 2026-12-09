@@ -1,23 +1,23 @@
 ---
 source_file: "src/render/preparation.js"
 type: "code"
-community: "main.js"
+community: "Preparation"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/Preparation
 ---
 
 # Preparation
 
 ## Connections
-- [[dot-add()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_94]] - `method` [EXTRACTED]
+- [[dot-add()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_39]] - `method` [EXTRACTED]
 - [[dot-finished()]] - `method` [EXTRACTED]
 - [[dot-progress()_1]] - `method` [EXTRACTED]
 - [[dot-pump()_1]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[preparation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/Preparation

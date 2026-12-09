@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L89"
+community: "LookAtPlayerGoal"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/LookAtPlayerGoal
 ---
 
 # .near()
 
 ## Connections
-- [[dot-onBreak()]] - `calls` [EXTRACTED]
-- [[dot-onPlace()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[dot-canContinue()_11]] - `calls` [EXTRACTED]
+- [[dot-canStart()_12]] - `calls` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal

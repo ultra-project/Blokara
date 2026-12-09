@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/nether-behaviors.js"
 type: "code"
-community: "nether-behaviors.js"
+community: "events.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/nether-behaviorsjs
+  - community/eventsjs
 ---
 
 # igniteAt()
@@ -16,4 +16,4 @@ tags:
 - [[nether-behaviors.js]] - `contains` [EXTRACTED]
 - [[useIgniter()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/nether-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

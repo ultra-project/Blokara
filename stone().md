@@ -1,12 +1,12 @@
 ---
 source_file: "tests/light.test.js"
 type: "code"
-community: "blockIndex"
+community: "LightEngine"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/LightEngine
 ---
 
 # stone()
@@ -15,4 +15,4 @@ tags:
 - [[light.test.js]] - `indirect_call` [INFERRED]
 - [[tunnelWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/LightEngine

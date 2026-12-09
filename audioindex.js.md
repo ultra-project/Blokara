@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/index.js"
 type: "code"
-community: "audio/index.js"
+community: "audio.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/audiotestjs
 ---
 
 # audio/index.js
@@ -16,7 +16,7 @@ tags:
 - [[AudioEngine]] - `re_exports` [EXTRACTED]
 - [[AudioEngine.js]] - `re_exports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[CATEGORIES_1]] - `re_exports` [EXTRACTED]
+- [[CATEGORIES]] - `re_exports` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[MusicDirector]] - `imports` [EXTRACTED]
 - [[ParticleSystem]] - `imports` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[waterfalls.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

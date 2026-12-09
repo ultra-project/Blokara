@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/chunkWorker.js"
 type: "code"
-community: "World.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/blocksjs
 ---
 
 # chunkWorker.js
@@ -23,4 +23,4 @@ tags:
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[transferList()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

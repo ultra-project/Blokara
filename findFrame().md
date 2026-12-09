@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "portalOpening.js"
+community: "behaviors.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/behaviorsjs
 ---
 
 # findFrame()
@@ -19,4 +19,4 @@ tags:
 - [[portal.test.js]] - `imports` [EXTRACTED]
 - [[tryLight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

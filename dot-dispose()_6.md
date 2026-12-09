@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L435"
+community: "ParticleSystem"
+location: "L2129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/ParticleSystem
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-clear()_10]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
-- [[isWater()_1]] - `calls` [EXTRACTED]
+- [[isWater()]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 

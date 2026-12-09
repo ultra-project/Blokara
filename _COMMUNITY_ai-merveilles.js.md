@@ -9,18 +9,18 @@ members: 36
 
 ## Members
 - [[dot-bes()]] - code - src/entity/ai-merveilles.js
-- [[dot-canContinue()_24]] - code - src/entity/ai-merveilles.js
-- [[dot-canStart()_28]] - code - src/entity/ai-merveilles.js
-- [[dot-constructor()_89]] - code - src/entity/ai-merveilles.js
+- [[dot-canContinue()_25]] - code - src/entity/ai-merveilles.js
+- [[dot-canStart()_31]] - code - src/entity/ai-merveilles.js
+- [[dot-constructor()_84]] - code - src/entity/ai-merveilles.js
 - [[dot-give()]] - code - src/entity/ai-merveilles.js
 - [[dot-go()_1]] - code - src/entity/ai-merveilles.js
 - [[dot-hands()]] - code - src/entity/ai-merveilles.js
-- [[dot-plan()_1]] - code - src/entity/ai-merveilles.js
+- [[dot-plan()_2]] - code - src/entity/ai-merveilles.js
 - [[dot-skipped()]] - code - src/entity/ai-merveilles.js
 - [[dot-speed()]] - code - src/entity/ai-merveilles.js
-- [[dot-stop()_26]] - code - src/entity/ai-merveilles.js
+- [[dot-stop()_29]] - code - src/entity/ai-merveilles.js
 - [[dot-take()]] - code - src/entity/ai-merveilles.js
-- [[dot-tick()_43]] - code - src/entity/ai-merveilles.js
+- [[dot-tick()_44]] - code - src/entity/ai-merveilles.js
 - [[BLUE_SKULL_CHANCE]] - code - src/entity/ai-merveilles.js
 - [[CLOUD_GROW_TICKS]] - code - src/entity/ai-merveilles.js
 - [[CLOUD_TEMPT_RANGE]] - code - src/entity/ai-merveilles.js
@@ -53,26 +53,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Mob.js]]
+- 8 edges to [[_COMMUNITY_Mob.js]]
+- 7 edges to [[_COMMUNITY_getItem]]
 - 6 edges to [[_COMMUNITY_merveilles.js]]
-- 6 edges to [[_COMMUNITY_items.js]]
-- 5 edges to [[_COMMUNITY_ai.js]]
-- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_Goal]]
+- 3 edges to [[_COMMUNITY_Goal]]
+- 3 edges to [[_COMMUNITY_sacs-livres.test.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_FletriGoal]]
 - 2 edges to [[_COMMUNITY_CloudGoal]]
-- 2 edges to [[_COMMUNITY_dot-simulate]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_Mob]]
+- 2 edges to [[_COMMUNITY_LucineGoal]]
 - 2 edges to [[_COMMUNITY_EntityManager.js]]
 - 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_buildGoals]]
 - 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_findGround]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_profondeurs.js]]
 
 ## Top bridge nodes
-- [[ai-merveilles.js]] - degree 48, connects to 15 communities
+- [[ai-merveilles.js]] - degree 48, connects to 13 communities
+- [[CopperGolemGoal]] - degree 17, connects to 3 communities
 - [[setAbsorbed()]] - degree 5, connects to 3 communities
-- [[CopperGolemGoal]] - degree 17, connects to 2 communities
 - [[insertInto()]] - degree 4, connects to 2 communities
 - [[canAbsorb()]] - degree 3, connects to 2 communities

@@ -12,7 +12,7 @@ tags:
 # liquidCorner()
 
 ## Connections
-- [[at()_2]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushLiquid()]] - `calls` [EXTRACTED]
 

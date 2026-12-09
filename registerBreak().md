@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "nether-behaviors.js"
+community: "events.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/nether-behaviorsjs
+  - community/eventsjs
 ---
 
 # registerBreak()
@@ -19,4 +19,4 @@ tags:
 - [[nether-behaviors.js]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/nether-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

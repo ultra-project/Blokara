@@ -8,7 +8,7 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[cache_1]] - code - .github/workflows/tests.yml
+- [[cache_3]] - code - .github/workflows/tests.yml
 - [[jobs]] - code - .github/workflows/tests.yml
 - [[name]] - code - .github/workflows/tests.yml
 - [[node-version]] - code - .github/workflows/tests.yml
@@ -19,7 +19,7 @@ members: 13
 - [[steps]] - code - .github/workflows/tests.yml
 - [[tests]] - code - .github/workflows/tests.yml
 - [[tests.yml]] - code - .github/workflows/tests.yml
-- [[uses_1]] - code - .github/workflows/tests.yml
+- [[uses]] - code - .github/workflows/tests.yml
 - [[with]] - code - .github/workflows/tests.yml
 
 ## Live Query (requires Dataview plugin)

@@ -1,19 +1,20 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "introWater.js"
-location: "L121"
+community: "blockAnimations.js"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/blockAnimationsjs
 ---
 
 # .place()
 
 ## Connections
-- [[dot-animateStage()]] - `calls` [EXTRACTED]
-- [[dot-start()_29]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[cubeLight()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs

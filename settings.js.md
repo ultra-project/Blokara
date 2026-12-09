@@ -1,25 +1,25 @@
 ---
 source_file: "src/audio/settings.js"
 type: "code"
-community: "audio/index.js"
+community: "audio.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/audiotestjs
 ---
 
 # settings.js
 
 ## Connections
 - [[AudioEngine.js]] - `imports_from` [EXTRACTED]
-- [[CATEGORIES_1]] - `contains` [EXTRACTED]
+- [[CATEGORIES]] - `contains` [EXTRACTED]
 - [[DEFAULT_VOLUMES]] - `contains` [EXTRACTED]
 - [[STORAGE_KEY]] - `contains` [EXTRACTED]
 - [[VolumeSettings]] - `contains` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `re_exports` [EXTRACTED]
-- [[clamp01()_2]] - `contains` [EXTRACTED]
+- [[clamp01()_3]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -2,7 +2,7 @@
 source_file: "src/ui/ItemPreview.js"
 type: "code"
 community: "ItemPreview"
-location: "L142"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED

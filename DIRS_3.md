@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/underground.js"
+source_file: "src/entity/pathfinding.js"
 type: "code"
-community: "hash2D"
-location: "L14"
+community: "Mob.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/Mobjs
 ---
 
 # DIRS
 
 ## Connections
-- [[underground.js]] - `contains` [EXTRACTED]
+- [[pathfinding.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/Mobjs
