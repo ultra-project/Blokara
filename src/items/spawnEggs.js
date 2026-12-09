@@ -7,6 +7,13 @@ import { SPECIES } from '../entity/species.js';
 export const EGG_COLORS = {
   vache: ['#4a3626', '#e8e2d6'],
   vache_champignon: ['#a8241c', '#e8e0d4'],
+  mule: ['#3e2818', '#8a6a4a'],
+  ocelot: ['#e8c26a', '#5a3c1e'],
+  saumon: ['#a8352e', '#4a6a5a'],
+  poisson_tropical: ['#f07020', '#f8f4ec'],
+  poisson_globe: ['#e8c24a', '#3a8ab0'],
+  calmar_luisant: ['#0e5a62', '#6af8e0'],
+  tetard: ['#5a4630', '#2e2218'],
   cochon: ['#f0a8a0', '#c8706a'],
   mouton: ['#ece8e0', '#f6c8b8'],
   poulet: ['#eeeeee', '#d83a2a'],

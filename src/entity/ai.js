@@ -111,7 +111,7 @@ export class AvoidPlayerGoal extends Goal {
   constructor(mob, priority = 3) { super(mob, priority, MOVE); }
   near(d) {
     const m = this.mob, pl = m.ctx.player;
-    if (!pl || pl.dead || pl.sneaking || m.tamed) return false;
+    if (!pl || pl.dead || pl.sneaking || m.tamed || m.trusting) return false;
     if (m.spec.food && m.ctx.playerHolds === m.spec.food) return false;
     return m.position.distanceToSquared(pl.position) < d * d;
   }

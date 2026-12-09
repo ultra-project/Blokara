@@ -10,6 +10,7 @@ import * as THREE from 'three';
 export const RIDEABLE = {
   cheval: { speed: 8.5, jump: 13.5, part: 'body' },
   ane: { speed: 6, jump: 11 },
+  mule: { speed: 7.5, jump: 12, part: 'body' },
   dromadaire: { speed: 5.5, jump: 10.5, part: 'hump' },
   cochon: { speed: 3.6, jump: 9.6 },
   arpenteur: { speed: 3.8, jump: 9.6 },

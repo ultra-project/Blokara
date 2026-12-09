@@ -527,6 +527,16 @@
     "id": "livre_plume",
     "count": 1
    }
+  },
+  {
+   "ingredients": [
+    "cadre",
+    "poche_encre_luisante"
+   ],
+   "result": {
+    "id": "cadre_luisant",
+    "count": 1
+   }
   }
  ],
  "smelting": [],

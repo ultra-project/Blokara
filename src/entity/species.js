@@ -87,21 +87,33 @@ export const SPECIES = {
   // Faune réelle (chantier « créatures ») : animaux de ferme, de compagnie et sauvages.
   cheval: { hp: 22, width: 1.3, height: 1.6, speed: 1.8, runSpeed: 5.5, eye: 1.5, grazes: true, food: 'pomme', safeFall: 4 },
   ane: { hp: 18, width: 1.2, height: 1.4, speed: 1.5, runSpeed: 4.4, eye: 1.3, grazes: true, food: 'carotte' },
+  // Mule : née d'un cheval et d'une ânesse (ou l'inverse), stérile ; se selle et se monte.
+  mule: { hp: 20, width: 1.25, height: 1.5, speed: 1.6, runSpeed: 5.0, eye: 1.4, grazes: true, safeFall: 4, hybrid: true },
   chat: { hp: 10, width: 0.5, height: 0.6, speed: 1.4, runSpeed: 4.6, eye: 0.45, shy: 4, food: 'morue_crue', safeFall: 8 },
+  // Ocelot : chat sauvage de la jungle, très farouche ; nourri de poisson cru, il finit par faire confiance.
+  ocelot: { hp: 10, width: 0.5, height: 0.6, speed: 1.5, runSpeed: 5.2, eye: 0.45, shy: 10, food: 'morue_crue', safeFall: 8, trusts: ['morue_crue', 'saumon_cru'] },
   panda: { hp: 20, width: 1.2, height: 1.2, speed: 0.8, runSpeed: 2.2, eye: 0.9, food: 'canne_a_sucre', babyChance: 0.2 },
   tatou: { hp: 12, width: 0.6, height: 0.5, speed: 1.0, runSpeed: 2.6, eye: 0.3, shy: 6, food: 'oeil_araignee' },
   dromadaire: { hp: 32, width: 1.6, height: 2.3, speed: 1.3, runSpeed: 3.6, eye: 2.1, food: 'cactus', safeFall: 4 },
   lama: { hp: 20, width: 0.9, height: 1.9, speed: 1.3, runSpeed: 3.6, eye: 1.8, food: 'botte_foin', safeFall: 4 },
   grenouille: { hp: 8, width: 0.5, height: 0.4, speed: 0.9, runSpeed: 2.4, eye: 0.3, hops: true, amphibious: true, swimSpeed: 2.0, food: 'boule_slime', safeFall: 6 },
+  // Têtard : larve de grenouille, ne vit que dans l'eau ; se métamorphose en grenouille au bout de 20 minutes.
+  tetard: { hp: 6, width: 0.3, height: 0.25, speed: 0.9, runSpeed: 2.2, eye: 0.1, swims: true, category: 'water', metamorph: 'grenouille', grows: 'boule_slime' },
   abeille: {
     hp: 10, width: 0.4, height: 0.4, speed: 1.0, runSpeed: 2.6, eye: 0.25, flutters: true, flutterChance: 0.08,
     flySpeed: 2.4, slowFall: true, safeFall: Infinity, food: 'coquelicot',
   },
   // --- Aquatiques et ambiantes ----------------------------------------------------------------
   poisson: { hp: 3, width: 0.4, height: 0.3, speed: 1.2, runSpeed: 3.2, eye: 0.15, swims: true, category: 'water' },
+  saumon: { hp: 3, width: 0.45, height: 0.35, speed: 1.4, runSpeed: 3.6, eye: 0.15, swims: true, category: 'water' },
+  poisson_tropical: { hp: 3, width: 0.35, height: 0.32, speed: 1.1, runSpeed: 3.0, eye: 0.15, swims: true, category: 'water' },
+  // Poisson-globe : se gonfle d'eau, hérissé d'épines, quand on l'approche ; son contact empoisonne.
+  poisson_globe: { hp: 3, width: 0.45, height: 0.45, speed: 0.7, runSpeed: 1.6, eye: 0.2, swims: true, category: 'water', puffs: true, poisons: 6 },
   dauphin: { hp: 10, width: 0.9, height: 0.6, speed: 2.4, runSpeed: 5.0, eye: 0.4, swims: true, category: 'water' },
   axolotl: { hp: 14, width: 0.6, height: 0.4, speed: 1.0, runSpeed: 2.6, eye: 0.2, swims: true, category: 'water' },
   calmar: { hp: 10, width: 0.7, height: 0.7, speed: 0.8, runSpeed: 2.4, eye: 0.35, swims: true, category: 'water' },
+  // Calmar luisant : ses taches brillent dans le noir des grottes inondées ; touché, il s'éteint un moment.
+  calmar_luisant: { hp: 10, width: 0.7, height: 0.7, speed: 0.8, runSpeed: 2.4, eye: 0.35, swims: true, category: 'water', glows: true },
   // Faune marine : cétacés, poissons, invertébrés et animaux des rivages.
   beluga: { hp: 14, width: 1.0, height: 0.75, speed: 1.8, runSpeed: 4.0, eye: 0.45, swims: true, category: 'water' },
   orque: { hp: 30, width: 1.3, height: 1.0, speed: 2.0, runSpeed: 4.8, eye: 0.6, swims: true, category: 'water' },
@@ -350,6 +362,9 @@ export const climateOf = (biome = '') => (COLD_BIOMES.test(biome) ? 'froid' : WA
 export const VARIANTS = {
   vache: CLIMATE, cochon: CLIMATE, poulet: CLIMATE,
   vache_champignon: [['rouge', 0.92], ['brune', 0.08]],
+  // Huit poissons des récifs, chacun avec ses vraies couleurs.
+  poisson_tropical: [['clown', 0.16], ['chirurgien', 0.14], ['papillon', 0.13], ['demoiselle', 0.14], ['mandarin', 0.08],
+    ['ange', 0.12], ['idole', 0.1], ['perroquet', 0.13]],
   mouton: SHEEP_COLORS,
   lapin: [['brun', 0.4], ['creme', 0.15], ['gris', 0.2], ['noir', 0.1], ['pie', 0.1], ['blanc', 0.05]],
   perroquet: [['rouge', 0.3], ['bleu', 0.25], ['vert', 0.25], ['jaune', 0.2]],
@@ -384,6 +399,14 @@ export function pickVariant(type, rng = Math.random, biome = '') {
   for (const [name, w] of list) { if ((r -= w) < 0) return name; }
   return list[0][0];
 }
+
+/** Croisements entre espèces voisines : cheval × âne → mule (stérile). */
+const HYBRIDS = { 'ane+cheval': 'mule' };
+const pairKey = (a, b) => (a < b ? `${a}+${b}` : `${b}+${a}`);
+/** Petit né de deux espèces différentes, ou null si elles ne se croisent pas. */
+export const hybridOf = (a, b) => HYBRIDS[pairKey(a, b)] ?? null;
+/** Deux créatures peuvent-elles s'accoupler ? Même espèce (sauf hybride stérile) ou croisement connu. */
+export const canMate = (a, b) => (a === b ? !SPECIES[a]?.hybrid : !!hybridOf(a, b));
 
 /** La robe est-elle connue pour cette espèce ? (sauvegardes) */
 export function validVariant(type, variant) {

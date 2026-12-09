@@ -19,6 +19,7 @@ import './mobilier.js';                   // pancartes, étagères, cadres, pot 
 import './vegetation.js';                 // concrétions, cornichons de mer, citrouilles sculptées, druses d'améthyste
 import './objets.js';
 import './attelage.js';
+import './faune.js';                  // ocelot, têtard, poisson-globe, calmars
 import './sacs.js';                   // sacs : plusieurs sortes d'objets dans une case
 import './livres.js';                 // livre et plume, livre écrit               // étiquette, laisse, selle et montures
 import { registerThrowableItems } from './throwables.js'; // potions jetables et persistantes, fusées

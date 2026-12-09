@@ -361,6 +361,13 @@ export const MASKS_OBJETS = {
     '..oHhhhhhhhhDo..', '..oHhhhhhhhhDo..', '..oDhhhhhhhhDo..', '...oDhhhhhhDo...',
     '....oDDhhDDoo...', '.....ooDDoooDo..', '.......oo..oDo..', '............o...',
   ],
+  // Poche d'encre luisante : la même poche, constellée de points lumineux (p) et d'un halo (P) autour.
+  glow_ink_sac: [
+    '...........p....', '..p.............', '.......oo.....P.', '......oHDo......',
+    '.....oDDDDo.....', '....oHhphhDo....', '...oHhbhhhpDo...', '..oHhphhhPhhDo..',
+    '..oHhhhphhhhDo..', '..oHPhhhhhphDo..', '..oDhhhphhhhDo..', '...oDhPhhhpDo...',
+    '....oDDhhDDoo...', '.....ooDDoooDo..', '.P.....oo..oDo..', '............o.p.',
+  ],
   raw: [
     '................', '................', '.......ooo......', '....oooHHDoo....',
     '...oHHHhhhHDo...', '...oHhhhhhphDo..', '...oHphhhhhhDo..', '..oHhhhhhhhhhDo.',

@@ -3110,13 +3110,343 @@ function joueur() {
   return { kind: 'player', density: 32, atlas: 256, legSwing: 0.62, parts };
 }
 
+// --- Lot 6a : mule, ocelot, poissons, calmar luisant, têtard ------------------------------------
+
+/**
+ * Mule : gabarit du cheval, longues oreilles de l'âne. Robe bai brun, ventre et mufle farineux, raie de mulet
+ * sombre le long du dos, crinière courte et dressée, queue à toupet.
+ */
+function mule() {
+  const coat = rgb(0x4e3322), belly = rgb(0x9a7a58), dark = rgb(0x22170f), mealy = rgb(0xc0a482), hoof = rgb(0x1e1814);
+  const fur = (p) => {
+    if (p.face === 'py' && Math.abs(p.mx) < 0.035) return dark;
+    const base = p.face !== 'py' && p.my < 0.92 ? mix(coat, belly, 0.45) : coat;
+    return vnoise(p.mx * 6, p.my * 6, p.mz * 6, 1201) > 0.7 ? mul(base, 0.9) : base;
+  };
+  return quadAnimal({
+    bodyY: 1.04, body: [0.48, 0.48, 1.02], head: [0.23, 0.25, 0.48], headAt: [1.52, 0.62], headRot: [0.55, 0, 0],
+    ear: [0.07, 0.25, 0.05], earTilt: 0.2, earPaint: (p) => (p.face === 'pz' && Math.abs(p.x) < 0.015 ? mealy : p.y > 0.09 ? dark : coat),
+    leg: [0.13, 0.8], legX: 0.15, legZ: 0.37, legSwing: 0.55, coat: fur, eyeRow: 2,
+    headPaint: (p) => (p.z > 0.3 || (p.face === 'pz') ? mealy : p.face === 'ny' ? mix(coat, mealy, 0.5) : coat),
+    legPaint: (p) => (p.y < -0.72 ? hoof : p.y < -0.5 ? mul(coat, 0.72) : fur(p)),
+    tail: [0.08, 0.56, 0.08], tailRot: 0.3, tailPaint: (p) => (p.y < -0.3 ? dark : coat),
+    extras: [
+      { name: 'neck', parent: 'body', size: [0.2, 0.48, 0.25], pivot: [0, 0.17, 0.43], center: [0, 0.19, 0], rot: [0.6, 0, 0], paint: fur },
+      { name: 'mane', parent: 'neck', size: [0.05, 0.46, 0.07], pivot: [0, 0.21, -0.14], paint: (p) => (hash(p.i, p.j, 0, 1203) > 0.7 ? mul(dark, 1.5) : dark) },
+    ],
+  });
+}
+
+/**
+ * Ocelot : fauve de la jungle. Robe fauve semée de rosettes (anneau sombre, cœur ocre), ventre crème, front
+ * rayé, larmes noires sous les yeux verts, oreilles noires à tache blanche, queue annelée au bout noir.
+ */
+function ocelot() {
+  const tan = rgb(0xdcae5e), cream = rgb(0xf4e6c4), ring = rgb(0x34220f), core = rgb(0xb07a38), pink = rgb(0xc8766e);
+  const coat = (p) => {
+    if (p.face === 'ny' || (p.face !== 'py' && p.my < 0.27)) return cream;
+    const v = vnoise(p.mx * 26 + 5, p.my * 26, p.mz * 26, 991);
+    if (v > 0.73) return core;
+    if (v > 0.62) return ring;
+    return p.face !== 'py' && p.my < 0.31 ? mix(tan, cream, 0.5) : tan;
+  };
+  const head = (p) => {
+    if (p.face === 'py' && Math.abs(p.mx) < 0.06 && Math.round(Math.abs(p.mx) * 70) % 2 === 0) return ring; // front rayé
+    if (p.face === 'pz') {
+      const side = Math.abs(p.x);
+      if (p.j >= 2 && p.j <= 4 && side > 0.04 && side < 0.07) return ring;  // larmes noires sous les yeux
+      if (p.j >= p.H - 2) return cream;
+    }
+    if (p.face === 'ny') return cream;
+    return coat(p);
+  };
+  return quadAnimal({
+    density: 32, bodyY: 0.35, body: [0.24, 0.23, 0.6], head: [0.22, 0.2, 0.2], headAt: [0.47, 0.28],
+    ear: [0.06, 0.07, 0.03], earTilt: 0.12, eye: rgb(0x8ad04a),
+    earPaint: (p) => (p.face === 'nz' ? (Math.abs(p.x) < 0.012 && Math.abs(p.y) < 0.02 ? cream : ring) : tan),
+    leg: [0.075, 0.25], legX: 0.075, legZ: 0.21, coat, headPaint: head,
+    legPaint: (p) => (p.y < -0.21 ? cream : coat(p)),
+    snout: [0.1, 0.06, 0.04], snoutPaint: (p) => (p.face === 'pz' && p.j === 0 && Math.abs(p.x) < 0.02 ? pink : cream),
+    tail: [0.05, 0.44, 0.05], tailRot: -0.85, tailY: 0.41,
+    tailPaint: (p) => (p.y < -0.36 ? ring : Math.floor((p.y + 1) * 22) % 3 === 0 ? ring : tan),
+  });
+}
+
+/** Œil de poisson sur les flancs : pupille noire, reflet, iris (couleur `iris`). Coordonnées du modèle. */
+function fishEye(p, ey, ez, r, iris = [216, 180, 60]) {
+  if (p.face !== 'px' && p.face !== 'nx') return null;
+  const d = Math.hypot(p.my - ey, p.mz - ez);
+  if (d > r) return null;
+  if (d > r * 0.62) return iris;
+  return p.my > ey && p.mz > ez ? [240, 240, 236] : [10, 10, 12];
+}
+
+/**
+ * Poisson générique : corps, museau, queue, dorsale, pectorales. `paint(p, t, v)` reçoit la position le long
+ * du corps (t : 0 à la queue, 1 au museau) et dans la hauteur (v : 0 au ventre, 1 au dos).
+ */
+function fishModel(o) {
+  const [w, h, d] = o.body, y0 = o.y ?? 0.15;
+  const sn = o.snout ?? [w * 0.8, h * 0.72, 0.07];
+  const zBack = -d / 2, zFront = d / 2 + sn[2];
+  const ey = y0 + h * (o.eyeV ?? 0.16), ez = zFront - (o.eyeBack ?? 0.07);
+  const body = (p) => {
+    const t = (p.mz - zBack) / (zFront - zBack), v = (p.my - (y0 - h / 2)) / h;
+    return fishEye(p, ey, ez, o.eyeR ?? 0.032, o.iris) ?? o.paint(p, t, v);
+  };
+  const fin = o.fin ?? body;
+  const [tw, th, td] = o.tail ?? [0.02, h, 0.15];
+  const parts = [
+    { name: 'body', size: o.body, pivot: [0, y0, 0], paint: body },
+    { name: 'snout', size: sn, pivot: [0, y0 + (o.snoutY ?? -h * 0.06), d / 2 + sn[2] / 2], paint: body },
+    { name: 'tail', size: [tw, th, td], pivot: [0, y0, -d / 2], center: [0, 0, -td / 2], paint: o.tailPaint ?? fin },
+    { name: 'dorsal', size: o.dorsal ?? [0.02, 0.08, d * 0.5], pivot: [0, y0 + h / 2 + (o.dorsal?.[1] ?? 0.08) / 2 - 0.01, o.dorsalZ ?? -0.02], paint: o.dorsalPaint ?? fin },
+    { name: 'finL', geo: 'fin', size: [0.08, 0.02, 0.06], pivot: [w / 2, y0 - h * 0.25, d * 0.2], center: [0.04, 0, 0], paint: o.pectoral ?? fin },
+    { name: 'finR', geo: 'fin', size: [0.08, 0.02, 0.06], pivot: [-w / 2, y0 - h * 0.25, d * 0.2], center: [-0.04, 0, 0] },
+  ];
+  if (o.anal) parts.push({ name: 'anal', size: o.anal, pivot: [0, y0 - h / 2 - o.anal[1] / 2 + 0.01, -d * 0.15], paint: o.dorsalPaint ?? fin });
+  parts.push(...(o.extras ?? []));
+  return { kind: 'fish', density: o.density ?? 40, parts };
+}
+
+/**
+ * Saumon : dos vert olive moucheté de noir, flancs argentés lavés de rose avec une bande rouge de frai,
+ * ventre nacré, mâchoire inférieure en crochet, adipeuse, queue sombre tachetée.
+ */
+function saumon() {
+  const back = rgb(0x45574a), spot = rgb(0x16181a), silver = rgb(0xc8c4bc), pinkish = rgb(0xd08a84), red = rgb(0xb84038), belly = rgb(0xf0ece4);
+  const paint = (p, t, v) => {
+    if (p.face === 'ny' || v < 0.28) return belly;
+    const speck = hash(Math.round(p.mx * 40), Math.round(p.my * 40), Math.round(p.mz * 40), 1301) > 0.8;
+    if (v > 0.68 || p.face === 'py') return speck ? spot : back;
+    if (t > 0.86) return v > 0.5 ? mul(back, 1.1) : silver;                           // tête argentée
+    if (v > 0.46 && v < 0.6) return mix(red, pinkish, hash(p.i, p.j, 0, 1302) * 0.4);  // bande de frai
+    return speck && v > 0.55 ? spot : mix(silver, pinkish, (v - 0.28) * 1.6);
+  };
+  const fin = (p) => (hash(Math.round(p.mx * 40), Math.round(p.my * 40), Math.round(p.mz * 40), 1303) > 0.8 ? spot : rgb(0x3a4238));
+  return fishModel({
+    body: [0.16, 0.24, 0.5], snout: [0.12, 0.16, 0.09], snoutY: -0.03, paint, fin, eyeR: 0.026, eyeBack: 0.06,
+    tail: [0.02, 0.26, 0.16], dorsal: [0.02, 0.09, 0.12], dorsalZ: 0.04, iris: [190, 170, 120],
+    extras: [
+      { name: 'kype', parent: 'snout', size: [0.09, 0.04, 0.05], pivot: [0, -0.075, 0.035], rot: [-0.5, 0, 0], paint: () => mul(silver, 0.85) },
+      { name: 'adipose', size: [0.02, 0.04, 0.04], pivot: [0, 0.29, -0.18], paint: fin },
+    ],
+  });
+}
+
+/** Les huit poissons des récifs : { corps, motif, nageoires, queue, dorsale }. */
+const REEF = {
+  // Poisson-clown : orange, trois bandes blanches cernées de noir, nageoires liserées.
+  clown: {
+    body: [0.11, 0.17, 0.27],
+    paint: (p, t) => {
+      const orange = rgb(0xf06a18);
+      for (const c of [0.84, 0.5, 0.1]) {
+        const dz = Math.abs(t - c);
+        if (dz < 0.055) return rgb(0xf8f6f0);
+        if (dz < 0.08) return rgb(0x141214);
+      }
+      return p.face === 'ny' ? mul(orange, 1.08) : orange;
+    },
+    fin: (p) => (p.face === 'pz' || p.face === 'nz' || Math.abs(p.y) > 0.03 ? rgb(0x141214) : rgb(0xf06a18)),
+    tailPaint: (p) => (p.z < -0.11 ? rgb(0xf8f6f0) : p.z < -0.09 ? rgb(0x141214) : rgb(0xf06a18)),
+  },
+  // Chirurgien bleu : bleu roi, grande « palette » noire sur le flanc, queue jaune vif.
+  chirurgien: {
+    body: [0.08, 0.22, 0.3], dorsal: [0.02, 0.05, 0.26],
+    paint: (p, t, v) => {
+      const blue = rgb(0x1f50d0), black = rgb(0x10121c);
+      if (p.face === 'px' || p.face === 'nx') {
+        const inLoop = v > 0.58 && v < 0.76 && t > 0.36 && t < 0.62;
+        if (inLoop) return blue;
+        if ((v > 0.5 && v < 0.84 && t > 0.24 && t < 0.86) || (v > 0.3 && v < 0.52 && t > 0.08 && t < 0.3)) return black;
+      }
+      return t > 0.97 ? rgb(0x0e1830) : blue;
+    },
+    fin: (p) => (Math.abs(p.y) > 0.015 ? rgb(0x10121c) : rgb(0x2a6ae8)),
+    tailPaint: (p) => (Math.abs(p.y) > 0.1 ? rgb(0x10121c) : rgb(0xf4d018)),
+  },
+  // Poisson-papillon : blanc nacré, arrière jaune, bande noire sur l'œil, ocelle noir près de la queue.
+  papillon: {
+    body: [0.06, 0.26, 0.26], dorsal: [0.02, 0.06, 0.22], anal: [0.02, 0.05, 0.12], eyeV: 0.1,
+    paint: (p, t, v) => {
+      const white = rgb(0xf6f2e2), yellow = rgb(0xf2c820), black = rgb(0x121214);
+      if (t > 0.74 && t < 0.84) return black;
+      if (Math.hypot(t - 0.24, v - 0.7) < 0.08) return Math.hypot(t - 0.24, v - 0.7) < 0.055 ? black : white;
+      if (t < 0.42 || v > 0.86) return yellow;
+      return (Math.round((p.mz * 1.0 + p.my * 0.8) * 60) % 4 === 0) ? rgb(0xd8d4c4) : white;   // fines chevrons
+    },
+    fin: () => rgb(0xf2c820),
+    tailPaint: (p) => (p.z < -0.1 ? rgb(0xf6f2e2) : rgb(0xf2c820)),
+  },
+  // Demoiselle : bleu électrique pailleté, ventre et queue jaune citron.
+  demoiselle: {
+    body: [0.08, 0.17, 0.24],
+    paint: (p, t, v) => {
+      if (v < 0.38 || p.face === 'ny') return rgb(0xf8d820);
+      return hash(p.i, p.j, p.face.length, 1311) > 0.9 ? rgb(0x7ac8ff) : rgb(0x1670ea);
+    },
+    fin: (p) => (p.my < 0.1 ? rgb(0xf8d820) : rgb(0x1670ea)),
+    tailPaint: () => rgb(0xf8d820),
+  },
+  // Mandarin : orange marbré de volutes bleu turquoise cernées de sombre.
+  mandarin: {
+    body: [0.1, 0.15, 0.26],
+    paint: (p) => {
+      const s = Math.sin(p.mz * 70 + Math.sin(p.my * 55 + p.mx * 30) * 2.2);
+      if (Math.abs(s) < 0.18) return rgb(0x18283a);
+      return s > 0 ? rgb(0x1a90c8) : rgb(0xe8681e);
+    },
+    fin: (p) => (Math.round((p.my + p.mz) * 50) % 3 === 0 ? rgb(0xe8681e) : rgb(0x1a90c8)),
+  },
+  // Poisson-ange empereur : haut et plat, bleu nuit rayé de jaune, masque noir sur l'œil, queue jaune.
+  ange: {
+    body: [0.06, 0.3, 0.26], dorsal: [0.02, 0.06, 0.24], anal: [0.02, 0.06, 0.16], eyeV: 0.15,
+    paint: (p, t, v) => {
+      if (t > 0.78 && t < 0.88 && v > 0.45) return rgb(0x0e0e1a);
+      if (t > 0.88) return v < 0.3 ? rgb(0xf4f2ea) : rgb(0x2a3a9a);
+      const f = ((p.my * 1.0 + p.mz * 0.35) * 26) % 1;
+      return f < 0.42 ? rgb(0xf2d030) : rgb(0x1a2a92);
+    },
+    fin: () => rgb(0x1a2a92),
+    tailPaint: () => rgb(0xf2d030),
+  },
+  // Idole des Maures : grandes bandes noires sur blanc et jaune, long fanion blanc, museau orangé.
+  idole: {
+    body: [0.05, 0.3, 0.24], dorsal: [0.02, 0.07, 0.12], dorsalZ: 0.04, anal: [0.02, 0.07, 0.12], eyeV: 0.12,
+    paint: (p, t, v) => {
+      if ((t > 0.58 && t < 0.76) || (t > 0.16 && t < 0.34)) return rgb(0x121214);
+      if (t > 0.92) return v < 0.6 ? rgb(0xe8782a) : rgb(0xf4f0e2);
+      return v > 0.55 && t < 0.58 ? rgb(0xf2d040) : rgb(0xf4f0e2);
+    },
+    fin: () => rgb(0x121214),
+    tailPaint: (p) => (p.z < -0.09 ? rgb(0xf4f0e2) : rgb(0x121214)),
+    extras: [{ name: 'banner', parent: 'dorsal', size: [0.012, 0.24, 0.03], pivot: [0, 0.14, -0.04], center: [0, 0, -0.01], rot: [-0.6, 0, 0], paint: () => rgb(0xf6f4ec) }],
+  },
+  // Poisson-perroquet : turquoise aux écailles bordées de rose, bec nacré.
+  perroquet: {
+    body: [0.11, 0.2, 0.3], snout: [0.09, 0.12, 0.06],
+    paint: (p, t, v) => {
+      if (t > 0.9) return p.my < 0.13 ? rgb(0xe0f4ec) : rgb(0x2aa890);
+      const gi = Math.floor(p.mz * 40), gj = Math.floor(p.my * 40 + (gi % 2) * 0.5);
+      const edge = (p.mz * 40 - gi) < 0.34 || (p.my * 40 + (gi % 2) * 0.5 - gj) < 0.34;
+      if (v < 0.25) return edge ? rgb(0xf0a0c0) : rgb(0x8ad8c8);
+      return edge ? rgb(0xe878a8) : rgb(0x2ab8a0);
+    },
+    fin: (p) => (Math.abs(p.y) > 0.02 ? rgb(0x3a7ad8) : rgb(0xe878a8)),
+    tailPaint: (p) => (Math.abs(p.y) > 0.08 ? rgb(0x3a7ad8) : rgb(0xe878a8)),
+  },
+};
+
+function poisson_tropical(key = 'clown') {
+  const r = REEF[key] ?? REEF.clown;
+  return fishModel({ ...r, y: 0.16, eyeR: 0.026, eyeBack: 0.05, iris: [230, 200, 80] });
+}
+
+/**
+ * Poisson-globe. Dégonflé : petit, jaune sable taché de brun sur le dos, ventre blanc, gros yeux cerclés d'or.
+ * Gonflé (`gonfle`) : une boule d'eau tendue, peau plus pâle, hérissée d'épines à pointe sombre.
+ */
+function poisson_globe(key = '') {
+  const puffed = key === 'gonfle';
+  const top = rgb(puffed ? 0xe8cf72 : 0xd8b84a), blot = rgb(0x6e4e22), belly = rgb(0xf6f2e4);
+  const paint = (p, t, v) => {
+    if (v < (puffed ? 0.42 : 0.36) || p.face === 'ny') return belly;
+    const n = vnoise(p.mx * (puffed ? 18 : 30), p.my * (puffed ? 18 : 30), p.mz * (puffed ? 18 : 30), 1321);
+    if (n > 0.68) return blot;
+    return v < 0.48 ? mix(top, belly, 0.5) : top;
+  };
+  const fin = () => rgb(0xe0c060);
+  const body = puffed ? [0.46, 0.44, 0.46] : [0.22, 0.2, 0.28];
+  const y0 = puffed ? 0.24 : 0.14;
+  const extras = [];
+  if (puffed) {
+    const spine = (p) => (p.y > 0.02 ? rgb(0x3a2a14) : rgb(0xf0e6c0));
+    let k = 0;
+    const add = (x, y, z, rx, rz) => extras.push({ name: `spine${k}`, geo: 'spine', size: [0.035, 0.07, 0.035], pivot: [x, y, z], center: [0, 0.035, 0], rot: [rx, 0, rz], ...(k++ === 0 ? { paint: spine } : {}) });
+    for (const sx of [-0.12, 0.12]) for (const sz of [-0.12, 0.12]) add(sx, y0 + 0.22, sz, 0, 0);            // dessus
+    for (const sx of [-0.12, 0.12]) for (const sz of [-0.12, 0.12]) add(sx, y0 - 0.22, sz, Math.PI, 0);      // dessous
+    for (const s of [-1, 1]) for (const sy of [-0.1, 0.1]) for (const sz of [-0.12, 0.12]) add(s * 0.23, y0 + sy, sz, 0, -s * Math.PI / 2); // flancs
+    for (const sy of [-0.1, 0.12]) for (const sx of [-0.12, 0.12]) add(sx, y0 + sy, -0.23, -Math.PI / 2, 0); // arrière
+    add(0.13, y0 + 0.14, 0.23, Math.PI / 2, 0); add(-0.13, y0 + 0.14, 0.23, Math.PI / 2, 0);
+  }
+  return fishModel({
+    body, y: y0, snout: puffed ? [0.16, 0.12, 0.04] : [0.12, 0.1, 0.05], snoutY: puffed ? -0.08 : -0.02, paint, fin,
+    eyeR: puffed ? 0.05 : 0.035, eyeV: puffed ? 0.2 : 0.18, eyeBack: puffed ? 0.1 : 0.06, iris: [226, 182, 40],
+    tail: [0.02, puffed ? 0.14 : 0.12, 0.08], dorsal: [0.02, 0.05, 0.06], dorsalZ: -0.08, extras,
+    density: puffed ? 32 : 40,
+  });
+}
+
+/**
+ * Calmar luisant : manteau bleu canard profond, taches et anneaux qui brillent d'un vert d'eau (pixels
+ * lumineux), grands yeux luisants, ventouses et pointes des tentacules lumineuses.
+ */
+function calmar_luisant() {
+  const mantle = rgb(0x0f4652), deep = rgb(0x0a2e38), lit = [96, 255, 226, 1], soft = [52, 196, 190, 1];
+  const skin = (p) => {
+    const v = vnoise(p.mx * 10, p.my * 10, p.mz * 10, 1331);
+    if (v > 0.72) return lit;
+    if (v > 0.66) return soft;
+    if (Math.abs(((p.my * 9) % 1) - 0.5) < 0.05 && hash(p.i, 0, 0, 1332) > 0.4) return soft; // anneaux de lumière
+    return v < 0.35 ? deep : mantle;
+  };
+  const parts = [
+    {
+      name: 'body', size: [0.5, 0.52, 0.5], pivot: [0, 0.46, 0],
+      paint: (p) => {
+        if ((p.face === 'px' || p.face === 'nx') && p.j >= 4 && p.j <= 5 && p.z > 0.05 && p.z < 0.16) {
+          return p.j === 5 ? [20, 60, 60, 1] : [200, 255, 240, 1];
+        }
+        return skin(p);
+      },
+    },
+  ];
+  for (let k = 0; k < 8; k++) {
+    const a = (k / 8) * Math.PI * 2;
+    const part = { name: `t${k}`, geo: 'tentacle', size: [0.08, 0.44, 0.08], pivot: [Math.sin(a) * 0.17, 0.22, Math.cos(a) * 0.17], center: [0, -0.22, 0], rot: [0.25, a + Math.PI, 0] };
+    if (k === 0) {
+      part.paint = (p) => {
+        if (p.y < -0.17) return lit;                                          // pointes lumineuses
+        if (p.face === 'pz' && p.j % 3 === 1) return soft;                    // ventouses
+        return p.y < -0.1 ? mix(mantle, rgb(0x2a8a8a), 0.4) : mantle;
+      };
+    }
+    parts.push(part);
+  }
+  return { kind: 'squid', density: 20, parts };
+}
+
+/**
+ * Têtard : tête ronde brun olive pailletée d'or, ventre plus clair, petits yeux sur le dessus, longue queue
+ * aplatie aux bords translucides, et les deux bourgeons des pattes arrière.
+ */
+function tetard() {
+  const skin = rgb(0x3e3424), fleck = rgb(0x9a8a4a), belly = rgb(0x6a5a3a), tail = rgb(0x5e5038), edge = rgb(0x9c9070);
+  const body = (p) => {
+    if ((p.face === 'px' || p.face === 'nx') && p.my > 0.1 && Math.abs(p.mz - 0.05) < 0.02) return p.my > 0.115 ? [12, 10, 8] : rgb(0xc8a440);
+    if (p.face === 'ny' || p.my < 0.05) return belly;
+    return hash(p.i, p.j, p.face.length, 1341) > 0.86 ? fleck : skin;
+  };
+  return {
+    kind: 'fish', density: 48,
+    parts: [
+      { name: 'body', size: [0.15, 0.12, 0.17], pivot: [0, 0.08, 0.03], paint: body },
+      { name: 'snout', size: [0.11, 0.08, 0.04], pivot: [0, 0.07, 0.13], paint: body },
+      { name: 'tail', size: [0.02, 0.1, 0.24], pivot: [0, 0.08, -0.05], center: [0, 0, -0.12], paint: (p) => (Math.abs(p.y) > 0.03 ? edge : tail) },
+      { name: 'finL', geo: 'fin', size: [0.04, 0.02, 0.04], pivot: [0.06, 0.03, -0.04], center: [0.02, 0, 0], paint: () => belly },
+      { name: 'finR', geo: 'fin', size: [0.04, 0.02, 0.04], pivot: [-0.06, 0.03, -0.04], center: [-0.02, 0, 0] },
+    ],
+  };
+}
+
 const DEFS = {
   joueur,
   vache, vache_champignon, cochon, mouton, poulet, zombie, squelette, fleche,
   lapin, chevre, renard, perroquet, tortue, poisson, calmar, chauve_souris, villageois, loup, ours_polaire,
   araignee, rampeur, slime,
   cerf, canard, herisson, papillon, moussard,
-  cheval, ane, chat, panda, tatou, dromadaire, lama, grenouille, axolotl, abeille, dauphin,
+  cheval, ane, mule, chat, ocelot, saumon, poisson_tropical, poisson_globe, calmar_luisant, tetard, panda, tatou, dromadaire, lama, grenouille, axolotl, abeille, dauphin,
   beluga, orque, baleine, requin, raie, meduse, pieuvre, hippocampe, crabe, phoque,
   momie, noye, squelette_givre, sentinelle, bonhomme_givre, rodeur, herboriste, brigand, engoulevent, baudroie,
   lucine, fouisseur,

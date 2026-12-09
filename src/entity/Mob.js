@@ -135,6 +135,11 @@ export class Mob {
     this.rider = null;            // joueur en selle
     this.leash = null;            // { player: true } ou { x, y, z } (piquet de clôture)
     this.status = null;           // effet d'une flèche : { type, ticks, color }
+    this.puffed = false;          // poisson-globe gonflé
+    this.pop = 0;                 // rebond d'apparition ou de gonflement (1 → 0)
+    this.dimTicks = 0;            // calmar luisant éteint après un coup
+    this.trusting = false;        // ocelot apprivoisé par le poisson : ne fuit plus
+    this.metaTicks = base.metamorph ? GROW_TICKS : 0; // têtard : temps avant la métamorphose
 
     this.body = new Body(base.width, base.height);
     this.body.position.set(x, y, z);
@@ -787,6 +792,7 @@ export class Mob {
   modelKey() {
     if (this.type === 'mouton') return `${this.variant}${this.sheared ? '+tondu' : ''}`;
     if (this.type === 'loup') return this.tamed ? 'apprivoise' : this.angryTicks > 0 ? 'colere' : '';
+    if (this.base.puffs) return this.puffed ? 'gonfle' : '';
     return this.variant ?? '';
   }
 
@@ -868,6 +874,13 @@ export class Mob {
       const k = 1 + f * f * 0.35 + Math.sin(f * f * 40) * 0.04 * f;
       sx *= k; sy *= 1 + (k - 1) * 0.6;
     }
+    if (this.pop > 0) {
+      // Rebond élastique : la créature (grenouille qui sort du têtard, poisson-globe qui gonfle) jaillit, dépasse, se stabilise.
+      this.pop = Math.max(0, this.pop - dt * 1.8);
+      const t = 1 - this.pop;
+      const k = 1 + Math.sin(t * Math.PI * 3.5) * 0.32 * this.pop;
+      sx *= k; sy *= 2 - k;
+    }
     g.scale.set(sx, sy, sx);
 
     if (this.shownClimb > 0.01) g.rotation.x = -this.shownClimb * 1.35;      // l'araignée se plaque au mur
@@ -899,6 +912,11 @@ export class Mob {
       // Le flambeur s'embrase et le spectre rougeoie avant de tirer.
       const k = Math.min(1, this.chargeTicks / 20);
       glow *= 1 + k * (s.hovers ? 1.5 : 0.8) + (s.hovers ? Math.sin(time * 9 + this.id) * 0.15 : 0);
+    }
+    if (s.glows) {
+      // Calmar luisant : lueur qui respire lentement ; touché, il s'éteint puis se rallume peu à peu.
+      const dim = Math.min(1, this.dimTicks / 40);
+      glow *= (1 + Math.sin(time * 1.6 + this.id) * 0.25) * (1 - dim * 0.85);
     }
     model.material.emissiveIntensity = model.emissiveBase * glow;
     if (model.shell) model.shell.emissiveIntensity = model.emissiveBase * glow;
@@ -950,6 +968,8 @@ export class Mob {
     if (this.anchor) out.a = [Math.round(this.anchor.x), Math.round(this.anchor.z), this.anchor.radius];
     if (this.name) out.nm = this.name;
     if (this.saddled) out.se = 1;
+    if (this.trusting) out.tr = 1;
+    if (this.base.metamorph) out.mt = this.metaTicks;
     if (this.leash?.player) out.lp = 1;
     else if (this.leash) out.lf = [this.leash.x, this.leash.y, this.leash.z];
     return out;

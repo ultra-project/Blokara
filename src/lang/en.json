@@ -1656,5 +1656,13 @@
  "book.cancel": "Cancel",
  "book.done": "Done",
  "book.page": "Page",
- "mob.vache_champignon": "Mushroom Cow"
+ "mob.vache_champignon": "Mushroom Cow",
+ "item.poche_encre_luisante": "Glow Ink Sac",
+ "mob.mule": "Mule",
+ "mob.ocelot": "Ocelot",
+ "mob.saumon": "Salmon",
+ "mob.poisson_tropical": "Tropical Fish",
+ "mob.poisson_globe": "Pufferfish",
+ "mob.calmar_luisant": "Glow Squid",
+ "mob.tetard": "Tadpole"
 }
