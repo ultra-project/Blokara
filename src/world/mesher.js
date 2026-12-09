@@ -359,17 +359,8 @@ function computeBoxes(def, conn) {
       return [B(1, 0, 1, 15, 16, 15)];
     case 'bamboo':
       return [B(5, 0, 5, 11, 16, 11)];
-    case 'lantern': {
-      const y = st.hanging ? 1 : 0;
-      const out = [
-        B(5, y, 5, 11, y + 1, 11, 'frame'), B(5, y + 6, 5, 11, y + 7, 11, 'frame'),
-        B(5, y + 1, 5, 6, y + 6, 6, 'frame'), B(10, y + 1, 5, 11, y + 6, 6, 'frame'),
-        B(5, y + 1, 10, 6, y + 6, 11, 'frame'), B(10, y + 1, 10, 11, y + 6, 11, 'frame'),
-        B(6, y + 1, 6, 10, y + 6, 10, 'glow'), B(6.5, y + 7, 6.5, 9.5, y + 9, 9.5, 'frame'),
-      ];
-      if (st.hanging) out.push(B(7.5, 10, 7.5, 8.5, 16, 8.5, 'frame'));
-      return out;
-    }
+    case 'lantern':
+      return lanternBoxes(def.key, st.hanging).map((b) => B(...b));
     case 'bed': {
       const head = st.part === 'head';
       const out = [B(0, 3, 0, 16, 6, 16, 'wood')];
@@ -505,8 +496,6 @@ function computeBoxes(def, conn) {
       return orientAll(def.key === 'baguette_lumineuse'
         ? [B(6, 0, 6, 10, 1, 10, 'body'), B(7, 1, 7, 9, 16, 9, 'glowrod')]
         : [B(7.25, 0, 7.25, 8.75, 13, 8.75), B(6.5, 13, 6.5, 9.5, 16, 9.5)], st.facing);
-    case 'conduit':
-      return [B(5, 5, 5, 11, 11, 11)];
     // Boîte à clapet : cube plein, ou seulement la coque basse quand le couvercle est soulevé (render/shellBoxes.js).
     case 'shellbox':
       return [st.ouvert ? B(0, 0, 0, 16, 12, 16) : B(0, 0, 0, 16, 16, 16)];
@@ -873,8 +862,8 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'spawner': case 'trial_spawner': case 'vault': pushStation(t, def, x, y, z, tint); return;
-    case 'candle': case 'rod': case 'conduit':
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': case 'spawner': case 'trial_spawner': case 'vault': pushStation(t, def, x, y, z, tint); return;
+    case 'candle': case 'rod':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
     case 'scaffold': case 'straw_bed': case 'pickle': case 'big_leaf': case 'azalea': case 'howler': case 'mannequin':
       if (def.model === 'pot' && st.plante && st.plante !== 'vide') pushPotPlant(t, st.plante, x, y, z, tint, sky, blk);
@@ -1013,13 +1002,18 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       for (const b of modelBoxes(def, conn)) pushBox(t, def, x, y, z, b, tint, o);
       return;
     }
-    case 'lantern':
+    case 'lantern': {
+      // Lanterne : ferronnerie (couleur du bloc, cuivre oxydé compris) et vitres ou papier éclairés par
+      // la flamme (couleur du sommet), dessinés par le shader des postes (LIGHT_KIND, TerrainMaterial.js).
+      const base = STATION_VARIANT + 16 * LIGHT_KIND;
       for (const b of modelBoxes(def)) {
-        // Lanternes en cuivre : flamme verte (la variante garde la couleur du bloc).
-        if (b[6] === 'glow') pushBox(t, def, x, y, z, b, tint, { type: FACE_FLAME, color: def.top, variant: def.key.startsWith('lanterne_cuivre') ? GLOW_VARIANT : 0 });
-        else pushBox(t, def, x, y, z, b, tint, { color: def.side, pattern: PATTERN.metal ?? 0 });
+        const role = LIGHT_ROLE[b[6]];
+        const lit = role === LIGHT_ROLE.lglass || role === LIGHT_ROLE.ppaper;
+        const r = lit && st.hanging ? role + 1 : role;
+        pushBox(t, def, x, y, z, b, tint, { color: lit || b[6] === 'ptassel' ? def.top : def.side, pattern: PATTERN.table, variant: base + r, skip: LIGHT_SKIP[b[6]] ?? 0 });
       }
       return;
+    }
     case 'bed':
       for (const b of modelBoxes(def)) {
         const o = b[6] === 'wood' ? { color: def.side, pattern: PATTERN.planks }
@@ -1191,7 +1185,43 @@ for (let n = 0; n < BLOCK_COUNT; n++) if (BLOCK_BY_KEY_NUM[BLOCK_DEFS[n].key] ==
 // Torche : bâton de 2/16 de large et 10/16 de haut dont les 2/16 du haut sont la flamme.
 // Au sol : centrée et droite. Au mur : le pied contre le support, penchée vers `facing`.
 const GLOW_TORCHES = new Set(['torche_voltite', 'torche_cuivre', 'torche_ames']);
-const T_HALF = 1 / 16, T_STICK = 8 / 16, T_TOP = 10 / 16, T_TILT = 0.45, T_WALL_Y = 3 / 16;
+const T_HALF = 1 / 16, T_TILT = 0.45, T_WALL_Y = 3 / 16;
+
+// --- Lumières (torches, lanternes) : pièces dessinées par le shader des postes, sorte LIGHT_KIND ------------
+
+/** Sorte du shader des postes pour les torches et les lanternes (TerrainMaterial.js, stationTexel). */
+export const LIGHT_KIND = 15;
+/** Rôles : bois, bague, mèche de la torche ; fer, vitre (posée / suspendue), papier (posé / suspendu), cerclage, gland. */
+export const LIGHT_ROLE = { tstick: 0, tband: 1, twrap: 2, lbase: 3, lpost: 3, lcap: 3, lring: 3, lchain: 3, lglass: 4, ppaper: 6, pcap: 8, pstring: 8, ptassel: 9 };
+const LIGHT_SKIP = { lglass: 3, ppaper: 0 };
+
+/**
+ * Boîtes d'une lanterne (seizièmes). Fer forgé : socle, quatre montants, vitres, toit à deux étages,
+ * anneau, et chaîne à maillons alternés quand elle pend. Lanterne de papier : ballon de papier aux
+ * côtes de bambou, coiffes de bois, cordon et gland.
+ */
+export function lanternBoxes(key, hanging) {
+  if (key === 'lanterne_papier') {
+    const y = hanging ? 3 : 0;
+    const out = [[6, y, 6, 10, y + 1, 10, 'pcap'], [4.5, y + 1, 5, 11.5, y + 2, 11, 'ppaper'], [5, y + 1, 4.5, 11, y + 2, 5, 'ppaper'], [5, y + 1, 11, 11, y + 2, 11.5, 'ppaper'],
+      [4, y + 2, 4.5, 12, y + 7, 11.5, 'ppaper'], [4.5, y + 2, 4, 11.5, y + 7, 4.5, 'ppaper'], [4.5, y + 2, 11.5, 11.5, y + 7, 12, 'ppaper'],
+      [4.5, y + 7, 5, 11.5, y + 8, 11, 'ppaper'], [5, y + 7, 4.5, 11, y + 8, 5, 'ppaper'], [5, y + 7, 11, 11, y + 8, 11.5, 'ppaper'],
+      [6, y + 8, 6, 10, y + 9, 10, 'pcap']];
+    if (hanging) out.push([7.5, y + 9, 7.5, 8.5, 16, 8.5, 'pstring'], [7.5, 1, 7.5, 8.5, 3, 8.5, 'ptassel'], [7, 0, 7, 9, 1, 9, 'ptassel']);
+    else out.push([7.5, y + 9, 7.5, 8.5, y + 10.5, 8.5, 'pstring']);
+    return out;
+  }
+  const y = hanging ? 2 : 0;
+  const out = [
+    [4.5, y, 4.5, 11.5, y + 1, 11.5, 'lbase'],
+    [5, y + 1, 5, 6, y + 8, 6, 'lpost'], [10, y + 1, 5, 11, y + 8, 6, 'lpost'], [5, y + 1, 10, 6, y + 8, 11, 'lpost'], [10, y + 1, 10, 11, y + 8, 11, 'lpost'],
+    [5.5, y + 1, 5.5, 10.5, y + 8, 10.5, 'lglass'],
+    [4.5, y + 8, 4.5, 11.5, y + 9, 11.5, 'lcap'], [6, y + 9, 6, 10, y + 10, 10, 'lcap'],
+    [6.5, y + 10, 7.5, 7.5, y + 11.5, 8.5, 'lring'], [8.5, y + 10, 7.5, 9.5, y + 11.5, 8.5, 'lring'], [6.5, y + 11.5, 7.5, 9.5, y + 12, 8.5, 'lring'],
+  ];
+  if (hanging) out.push([7.5, 14, 7, 8.5, 15, 9, 'lchain'], [7, 15, 7.5, 9, 16, 8.5, 'lchain']);
+  return out;
+}
 
 function pushTorch(t, def, x, y, z, light) {
   const sky = (light >> 4) / 15, blk = (light & 15) / 15;
@@ -1199,26 +1229,35 @@ function pushTorch(t, def, x, y, z, light) {
   const cx = d ? 0.5 - d[0] * (7 / 16) : 0.5, cz = d ? 0.5 - d[2] * (7 / 16) : 0.5;
   const sx = d ? d[0] * T_TILT : 0, sz = d ? d[2] * T_TILT : 0;
   const y00 = d ? T_WALL_Y : 0;
-  const box = (y0, y1, color, type, withTop) => {
+  const box = (y0, y1, half, color, infoX, type, withTop, withBottom = false) => {
     for (let f = 0; f < 6; f++) {
       const face = FACES[f];
-      if (f === 1 || (f === 0 && !withTop)) continue; // jamais de dessous, dessus seulement pour la flamme
+      if ((f === 1 && !withBottom) || (f === 0 && !withTop)) continue;
       const start = t.pos.length / 3;
       for (const c of face.corners) {
         const yy = c[1] ? y1 : y0;
-        t.pos.push(x + cx + (c[0] ? T_HALF : -T_HALF) + sx * yy, y + y00 + yy, z + cz + (c[2] ? T_HALF : -T_HALF) + sz * yy);
+        t.pos.push(x + cx + (c[0] ? half : -half) + sx * yy, y + y00 + yy, z + cz + (c[2] ? half : -half) + sz * yy);
         t.nor.push(face.dir[0], face.dir[1], face.dir[2]);
         t.col.push(color[0], color[1], color[2]);
-        t.info.push(def.patternId + (type === FACE_FLAME && GLOW_TORCHES.has(def.key) ? VARIANT * GLOW_VARIANT : 0), type, type === FACE_FLAME ? 1 : face.shade);
+        t.info.push(infoX, type, type === FACE_FLAME ? 1 : face.shade);
         t.lit.push(sky, blk);
       }
       t.idx.push(start, start + 1, start + 2, start, start + 2, start + 3);
     }
   };
-  box(0, T_STICK, def.side, FACE_SIDE, false);
-  // Torche de voltite éteinte : tête sombre, sans lueur.
-  const lit = def.state.lit !== false;
-  box(T_STICK, T_TOP, lit ? def.top : [0.32, 0.07, 0.05], lit ? FACE_FLAME : FACE_SIDE, true);
+  // Bâton d'écorce, bague de fer, mèche de chiffon goudronné, puis la flamme : cœur et pointe.
+  const part = (role) => PATTERN.table + VARIANT * (STATION_VARIANT + 16 * LIGHT_KIND + role);
+  box(0, 7 / 16, T_HALF, def.side, part(0), FACE_SIDE, false);
+  box(5 / 16, 6 / 16, T_HALF * 1.3, def.side, part(1), FACE_SIDE, true, true);
+  box(7 / 16, 9 / 16, T_HALF * 1.5, def.side, part(2), FACE_SIDE, true, true);
+  // Torche de voltite éteinte : pas de flamme, la mèche reste sombre.
+  if (def.state.lit === false) return;
+  // Flamme : dégradé blanc-jaune, orange, rouge en pointe (variantes 8 et 9 ; 10 et 11 pour les flammes
+  // colorées, qui gardent la couleur du sommet) ; +1 au mur, où la flamme est plus haute de 3 pixels.
+  const v = (GLOW_TORCHES.has(def.key) ? 10 : 8) + (d ? 1 : 0);
+  const flame = def.patternId + VARIANT * v;
+  box(9 / 16, 11 / 16, T_HALF, def.top, flame, FACE_FLAME, false);
+  box(11 / 16, 12.5 / 16, T_HALF * 0.5, def.top, flame, FACE_FLAME, true);
 }
 
 // --- Liquides ----------------------------------------------------------------------------------

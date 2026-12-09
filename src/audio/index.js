@@ -19,6 +19,7 @@ import { buildMaterialTable } from './materials.js';
 import { bindSoundEvents } from './sounds.js';
 import { clickSound } from './synth.js';
 import { ParticleSystem, bindParticleEvents } from '../render/particles.js';
+import { DiscFX } from '../render/discFX.js';
 
 function safeLocalStorage() {
   try { return globalThis.localStorage ?? null; } catch { return null; } // accès interdit (iframe, mode privé)
@@ -44,18 +45,26 @@ export function initAudioAndParticles({ events, scene, camera, player, cycle, wo
   // Embruns des cascades, et chute la plus proche pour son grondement (ambience.js).
   const waterfalls = new WaterfallFX({ world, particles, around });
 
-  // Tourne-disque : le disque inséré joue son morceau (composé d'après son ambiance et sa graine).
+  // Tourne-disque : le disque inséré joue son morceau, composé d'après son ambiance et sa graine,
+  // ou, pour un disque enregistré (`disc.src`), son fichier audio, lu en flux depuis le tourne-disque.
+  // Un disque à effets (`disc.fx`) fait danser des cubes autour du bloc sur le son (render/discFX.js).
   let jukebox = null; // { x, y, z } du tourne-disque qui joue
+  const discFx = scene ? new DiscFX(scene) : null;
   const onJukeboxPlay = ({ x, y, z, id }) => {
     const disc = ITEMS[id]?.disc;
     if (!disc) return;
+    if (jukebox) onJukeboxStop(jukebox); // un seul tourne-disque à la fois
     jukebox = { x, y, z };
-    music.play(disc.mood, disc.seed);
+    if (disc.src) {
+      engine.start(); // le clic droit qui insère le disque est un geste : le contexte peut démarrer
+      if (music.playTrack(disc.src, jukebox) && disc.fx) discFx?.start(jukebox);
+    } else music.play(disc.mood, disc.seed);
   };
   const onJukeboxStop = ({ x, y, z }) => {
     if (!jukebox || jukebox.x !== x || jukebox.y !== y || jukebox.z !== z) return;
     jukebox = null;
     music.stop(1);
+    discFx?.stop();
   };
   const unbind = [
     events.on('jukebox:play', onJukeboxPlay),
@@ -73,7 +82,10 @@ export function initAudioAndParticles({ events, scene, camera, player, cycle, wo
       engine.play('ui:click', clickSound, null, { category: 'joueur', priority: 3, burst: [1, 0.08] });
     }
   };
-  const onVisibility = () => { if (doc.hidden) engine.suspend(); else engine.resume(); };
+  const onVisibility = () => {
+    if (doc.hidden) engine.suspend(); else engine.resume();
+    music.pauseTrack(doc.hidden);
+  };
   if (doc?.addEventListener) {
     // Phase de capture : le contexte démarre même si un écran arrête la propagation du clic.
     for (const type of ['pointerdown', 'keydown', 'click']) doc.addEventListener(type, onGesture, true);
@@ -100,6 +112,10 @@ export function initAudioAndParticles({ events, scene, camera, player, cycle, wo
     env.y = eye.y;
     ambience.update(dt, env);
     music.update(dt, env);
+    if (discFx?.active) {
+      if (discFx.playing && music.state !== 'disque') discFx.stop(); // fin du morceau
+      discFx.update(dt, music.spectrum(), camera);
+    }
     engine.update();
 
     particles.emitAmbient(dt, around, eye, env.headInWater);
@@ -109,7 +125,7 @@ export function initAudioAndParticles({ events, scene, camera, player, cycle, wo
   }
 
   const audio = {
-    engine, music, ambience, around, stats, waterfalls,
+    engine, music, ambience, around, stats, waterfalls, discFx,
     /** Catégories de volume : 'general', 'musique', 'blocs', 'creatures', 'joueur', 'ambiance'. */
     categories: engine.categories,
     setVolume: (category, value) => engine.setVolume(category, value),
@@ -132,6 +148,8 @@ export function initAudioAndParticles({ events, scene, camera, player, cycle, wo
       doc.removeEventListener('visibilitychange', onVisibility);
     }
     particles.dispose();
+    discFx?.dispose();
+    music.track?.el.pause();
     engine.pool.clear();
     engine.ctx?.close().catch(() => {});
   }

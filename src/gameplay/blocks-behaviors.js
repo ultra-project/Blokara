@@ -101,8 +101,13 @@ registerShape('workbench', { collision: () => [B(0, 0, 0, 16, 15, 16)], selectio
 registerShape('cactus', { collision: () => [B(1, 0, 1, 15, 15, 15)], selection: () => [B(1, 0, 1, 15, 16, 15)] });
 registerShape('bamboo', { collision: () => [B(5, 0, 5, 11, 16, 11)] });
 registerShape('lily', { collision: () => [B(1, 0, 1, 15, 1.5, 15)] });
+// Lanterne : l'enveloppe de son modèle (fer forgé ou papier), chaîne comprise quand elle pend.
 registerShape('lantern', {
-  collision: (n) => (def(n).state.hanging ? [B(5, 1, 5, 11, 10, 11)] : [B(5, 0, 5, 11, 9, 11)]),
+  collision: (n) => {
+    const h = [1, 1, 1, 0, 0, 0];
+    for (const b of modelBoxes(def(n))) for (let i = 0; i < 3; i++) { h[i] = Math.min(h[i], b[i]); h[i + 3] = Math.max(h[i + 3], b[i + 3]); }
+    return [h];
+  },
 });
 registerShape('layer', {
   // Comme la neige du jeu de référence : on s'enfonce d'une couche (une seule couche : on la traverse).
@@ -437,7 +442,7 @@ registerPlacement('slab', (ctx) => {
 
 // Postes de travail (table de forge, de cartographie, d'archerie, métier à tisser) : façade vers le joueur ;
 // on bute sur l'enveloppe du modèle.
-for (const model of ['smithing', 'cartography', 'fletching', 'loom', 'alembic']) {
+for (const model of ['smithing', 'cartography', 'fletching', 'loom', 'alembic', 'jukebox']) {
   registerPlacement(model, (ctx) => {
     remember(ctx);
     return one(ctx, withState(ctx.num, { facing: OPPOSITE[lookFacing(ctx.yaw)] }));

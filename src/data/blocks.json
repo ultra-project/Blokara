@@ -7356,7 +7356,7 @@
    "id": "blokara:table_enchantement",
    "key": "table_enchantement",
    "pattern": "table",
-   "layer": "opaque",
+   "layer": "cutout",
    "hardness": 5,
    "resistance": 1200,
    "tool": "pioche",
@@ -7367,7 +7367,8 @@
     "top": "#4a2a8a",
     "side": "#2a1f3d",
     "bottom": "#17121f"
-   }
+   },
+   "model": "enchanting"
   },
   {
    "id": "blokara:alambic",
@@ -23183,8 +23184,8 @@
   {
    "id": "blokara:tourne_disque",
    "key": "tourne_disque",
-   "pattern": "planks",
-   "layer": "opaque",
+   "pattern": "table",
+   "layer": "cutout",
    "hardness": 2,
    "resistance": 2,
    "tool": "hache",
@@ -23197,11 +23198,18 @@
     "bottom": "#5a3a28"
    },
    "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
     "disque": [
      false,
      true
     ]
-   }
+   },
+   "model": "jukebox"
   },
   {
    "id": "blokara:cloche",

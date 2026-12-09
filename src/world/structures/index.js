@@ -146,6 +146,7 @@ export const LOOT_TABLES = {
       { item: 'disque_rosee', count: [1, 1], weight: 1 },
       { item: 'disque_sillage', count: [1, 1], weight: 1 },
       { item: 'disque_zephyr', count: [1, 1], weight: 1 },
+      { item: 'disque_joan', count: [1, 1], weight: 1 },
       { item: 'fragment_disque', count: [1, 3], weight: 3 },
       { item: 'os', count: [1, 8], weight: 10 }, { item: 'chair_putrefiee', count: [1, 8], weight: 10 },
       { item: 'ficelle', count: [1, 8], weight: 10 }, { item: 'pain', count: [1, 1], weight: 15 },

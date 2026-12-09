@@ -31,7 +31,8 @@ import * as THREE from 'three';
 import { BLOCK_DEFS, BLOCK_BY_KEY, withState } from '../world/blocks.js';
 import { buildChunkMesh, PAD, paddedIndex, modelBoxes } from '../world/mesher.js';
 import { CHUNK_HEIGHT } from '../world/constants.js';
-import { STATION_MODELS } from '../world/stationModels.js';
+import { STATION_MODELS, pixelDisc } from '../world/stationModels.js';
+import { ITEMS } from '../items/items.js';
 import { getTerrainMaterial, buildHeldItem, disposeHeldItem, tintHeldItem } from '../player/heldItem.js';
 import { hammerAngle } from './workbenchAnimations.js';
 import { SHAPE, FLAG } from './particles.js';
@@ -51,6 +52,7 @@ const PARTS = {
   alembic: { dome: ['hdome'], flask: ['hflask'] },
   bell: { bell: ['bbell', 'blip', 'byoke'], clapper: ['bclap'] },
   composter: {},
+  jukebox: { platter: ['jplatter', 'jvinyl', 'jlabel', 'jspindle'], arm: ['jarm', 'jpivot', 'jweight', 'jhead'] },
 };
 /** Couleurs des trois fioles de l'alambic (comme la texture). */
 const VIAL_COLORS = [[0.85, 0.16, 0.3], [0.24, 0.42, 0.95], [0.36, 0.85, 0.3]];
@@ -212,6 +214,26 @@ export function stationFrame(def) {
     f.axes.clapper = along;
     const lip = boxesOf(def, 'blip')[0];
     f.lip = [(lip[0] + lip[3]) / 2, lip[1], (lip[2] + lip[5]) / 2];
+  } else if (model === 'jukebox') {
+    // Plateau : tourne sur lui-même (sens horaire vu de dessus) ; bras : pivote sur son pilier jusqu'à
+    // poser la tête sur les sillons (angle cherché, le sens dépend de l'orientation du bloc).
+    f.pivots.platter = [0.5, 0, 0.5];
+    f.axes.platter = [0, -1, 0];
+    const pv = center(boxesOf(def, 'jpivot')[0]);
+    f.pivots.arm = [pv[0], boxesOf(def, 'jpivot')[0][1], pv[2]];
+    f.axes.arm = [0, 1, 0];
+    const hc = center(boxesOf(def, 'jhead')[0]);
+    const rx = hc[0] - pv[0], rz = hc[2] - pv[2];
+    let best = 0, err = Infinity;
+    for (let a = -1; a <= 1; a += 0.01) {
+      const x = pv[0] + rx * Math.cos(a) + rz * Math.sin(a), z = pv[2] - rx * Math.sin(a) + rz * Math.cos(a);
+      const e = Math.abs(Math.hypot(x - 0.5, z - 0.5) - 4.6 / 16);
+      if (e < err) { err = e; best = a; }
+    }
+    f.armAngle = best;
+    f.armTip = hc;
+    const v = boxesOf(def, 'jvinyl');
+    f.vinyl = v.length ? Math.max(...v.map((b) => b[4])) : 12.25 / 16;
   } else if (model === 'composter') {
     const fill = modelBoxes(def).find((b) => b[6] === 'cfill' || b[6] === 'cready');
     f.fill = fill ? fill[4] : 1 / 16;
@@ -369,7 +391,7 @@ export class StationAnimations {
   }
 
   /** Lance l'animation du poste (x, y, z). made : objets fabriqués à montrer (forge). */
-  play({ x, y, z, num, made = [] }) {
+  play({ x, y, z, num, made = [], disc = null }) {
     const model = animatedStation(num);
     if (!this.enabled || !model || !this.near(x, y, z)) return null;
     const old = this.runs.find((r) => r.x === x && r.y === y && r.z === z && r.state !== 'done');
@@ -381,8 +403,9 @@ export class StationAnimations {
     const def = BLOCK_DEFS[num];
     const r = {
       x, y, z, num, model, state: 'run', t: 0, made: made.slice(0, 3), frame: stationFrame(def),
-      pose: {}, squash: 0, squashVel: 0, fired: new Set(), seed: Math.random() * 1000, spin: 0, rings: [0],
+      pose: {}, squash: 0, squashVel: 0, fired: new Set(), seed: Math.random() * 1000, spin: 0, rings: [0], disc,
     };
+    if (model === 'jukebox') r.dur = Infinity; // tourne tant que le disque est dans le tourne-disque
     this.build(r);
     this.world.setHidden?.(x, y, z, true);
     r.hidden = true;
@@ -447,6 +470,20 @@ export class StationAnimations {
         hammer = pivot;
       }
     }
+    // Tourne-disque : étiquette aux couleurs du disque, posée sur le vinyle et tournant avec lui.
+    let label = null;
+    if (r.model === 'jukebox' && parts.platter && r.disc?.color) {
+      label = new THREE.MeshBasicMaterial({ color: new THREE.Color(r.disc.color) });
+      label.userData.base = new THREE.Color(r.disc.color);
+      const pv = r.frame.pivots.platter, top = r.frame.vinyl + 0.25 / 16 + 0.002;
+      for (const b of pixelDisc(8, 8, 2, 0, 1, 'l')) {
+        const geo = new THREE.BoxGeometry((b[3] - b[0]) / 16 - 0.004, 0.004, (b[5] - b[2]) / 16 - 0.004);
+        label.userData.geos = [...(label.userData.geos ?? []), geo];
+        const m = new THREE.Mesh(geo, label);
+        m.position.set((b[0] + b[3]) / 32 - pv[0], top - pv[1], (b[2] + b[5]) / 32 - pv[2]);
+        parts.platter.pivot.add(m);
+      }
+    }
     // Lingot chauffé (forge).
     let hot = null;
     if (r.model === 'smithing') {
@@ -467,7 +504,7 @@ export class StationAnimations {
     });
     root.position.set(r.x, r.y, r.z);
     this.scene.add(root);
-    r.mesh = { root, inner, holder, parts, geos, glow, haloMat, hot, items, hammer };
+    r.mesh = { root, inner, holder, parts, geos, glow, haloMat, hot, items, hammer, label };
   }
 
   once(r, key, t) {
@@ -1075,6 +1112,56 @@ export class StationAnimations {
     }
   }
 
+  /**
+   * Tourne-disque : le bras se lève, pivote et pose la tête sur les sillons (petit nuage de poussière),
+   * le plateau prend sa vitesse (33 tours) ; une onde carrée aux couleurs du disque, puis des notes en
+   * pixels qui montent en se balançant (sauf pour un disque à spectacle, qui a le sien : discFX.js).
+   */
+  stepJukebox(r) {
+    const F = r.frame, t = r.t, X = r.x, Y = r.y, Z = r.z;
+    const swing = ease(Math.min(1, t / 0.7));
+    const lift = t < 0.15 ? t / 0.15 : t < 0.7 ? 1 : Math.max(0, 1 - (t - 0.7) / 0.2);
+    r.pose.arm = { angle: F.armAngle * swing, lift: lift * 0.035 };
+    const spinUp = Math.min(1, Math.max(0, (t - 0.3) / 1.2));
+    r.spin = (r.spin ?? 0) + (r.dt ?? 0) * 3.46 * spinUp * spinUp;
+    r.pose.platter = { angle: r.spin };
+    const col = r.disc?.color ? new THREE.Color(r.disc.color) : new THREE.Color(0.9, 0.8, 0.5);
+    const c = [col.r, col.g, col.b];
+    if (this.once(r, 'drop', 0.9)) {
+      // La tête se pose : poussière et petite onde carrée sur le vinyle.
+      const a = F.armAngle, pv = F.pivots.arm, rx = F.armTip[0] - pv[0], rz = F.armTip[2] - pv[2];
+      const hx = pv[0] + rx * Math.cos(a) + rz * Math.sin(a), hz = pv[2] - rx * Math.sin(a) + rz * Math.cos(a);
+      for (let i = 0; i < 8; i++) this.dot(X + hx + (Math.random() - 0.5) * 0.06, Y + F.vinyl + 0.02, Z + hz + (Math.random() - 0.5) * 0.06, [0.85, 0.82, 0.75], 0.018, 0.5, 0.15 + Math.random() * 0.2);
+      this.squareRing(X + 0.5, Y + F.vinyl + 0.02, Z + 0.5, 24, 0.55, c, 0.03, 0.5);
+      this.squareRing(X + 0.5, Y + 0.05, Z + 0.5, 32, 1.3, c, 0.04, 0.45);
+      this.events?.emit('jukebox:needle', { x: X + 0.5, y: Y + 0.8, z: Z + 0.5 });
+    }
+    if (r.disc?.fx || t < 1.2) return;
+    r.noteT = (r.noteT ?? 0) - (r.dt ?? 0);
+    if (r.noteT <= 0) {
+      r.noteT = 0.55 + Math.random() * 0.5;
+      this.note(X + 0.5 + (Math.random() - 0.5) * 0.5, Y + 0.95, Z + 0.5 + (Math.random() - 0.5) * 0.5, c);
+    }
+  }
+
+  /** Note de musique en pixels (♪ ou ♫) : petits cubes lancés ensemble, qui montent et s'effacent. */
+  note(x, y, z, color) {
+    const P = this.particles;
+    if (!P) return;
+    const NOTES = [['.##', '.#.', '.#.', '##.', '##.'], ['.####', '.#..#', '.#..#', '##.##', '##.##']];
+    const rows = NOTES[Math.random() < 0.6 ? 0 : 1];
+    const px = 0.045, vx = (Math.random() - 0.5) * 0.25, vz = (Math.random() - 0.5) * 0.25, vy = 0.55 + Math.random() * 0.2;
+    const life = 1.6 + Math.random() * 0.5;
+    const k = 0.7 + Math.random() * 0.5;
+    rows.forEach((row, j) => {
+      for (let i = 0; i < row.length; i++) {
+        if (row[i] !== '#') continue;
+        P.pool.spawn(x + (i - row.length / 2) * px, y + (rows.length - j) * px, z, vx, vy, vz, life, px * 1.05,
+          Math.min(1, color[0] * k + 0.15), Math.min(1, color[1] * k + 0.15), Math.min(1, color[2] * k + 0.15), 1, SHAPE.SQUARE, 0, 0, FLAG.FADE);
+      }
+    });
+  }
+
   step(r, dt) {
     if (r.state === 'settle') {
       r.wait += dt;
@@ -1092,6 +1179,7 @@ export class StationAnimations {
     else if (r.model === 'stonecutter') this.stepStonecutter(r);
     else if (r.model === 'alembic') this.stepAlembic(r);
     else if (r.model === 'bell') this.stepBell(r);
+    else if (r.model === 'jukebox') this.stepJukebox(r);
     else if (r.model === 'toss') { this.stepToss(r); if (r.t >= DURATION.toss) this.finish(r, true); return; }
     else if (r.model === 'shatter') { this.stepShatter(r, dt); if (r.t >= DURATION.shatter) this.finish(r, true); return; }
     else this.stepLoom(r);
@@ -1295,6 +1383,7 @@ export class StationAnimations {
       for (let i = 0; i < a.count; i++) a.setXY(i, sky, blk);
       a.needsUpdate = true;
     }
+    if (M.label) M.label.color.copy(M.label.userData.base).multiplyScalar(0.3 + 0.7 * Math.max(sky, blk));
     for (const it of M.items) {
       if (it.held.setLight) it.held.setLight(Math.max(0.6, sky), Math.max(0.6, blk));
       else tintHeldItem(it.held, 0.35 + 0.75 * Math.max(sky, blk));
@@ -1330,6 +1419,7 @@ export class StationAnimations {
     for (const g of M.geos) g.dispose();
     if (M.glow) { M.glow.geometry.dispose(); M.haloMat.dispose(); }
     if (M.hot) { M.hot.geometry.dispose(); M.hot.material.dispose(); }
+    if (M.label) { for (const g of M.label.userData.geos ?? []) g.dispose(); M.label.dispose(); }
     for (const it of M.items) disposeHeldItem(it.held);
     r.mesh = null;
   }
@@ -1364,6 +1454,10 @@ export function bindStationAnimations(events, anims) {
     events.on('station:play', (e) => anims.play(e)),
     events.on('anvil:break', (e) => { if (e?.num !== undefined) anims.shatter(e); }),
     events.on('brew:done', (e) => anims.brewed(e)),
+    events.on('jukebox:play', (e) => {
+      const it = ITEMS[e?.id];
+      anims.play({ x: e.x, y: e.y, z: e.z, num: anims.world.getBlock?.(e.x, e.y, e.z), disc: { color: it?.icon?.color ?? null, fx: it?.disc?.fx ?? null } });
+    }),
     events.on('bell:ring', (e) => anims.play({ ...e, num: anims.world.getBlock?.(e.x, e.y, e.z) })),
     events.on('lectern:book', (e) => anims.lecternFx(e)),
     events.on('cauldron:use', (e) => anims.cauldronFx(e)),

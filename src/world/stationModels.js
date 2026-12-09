@@ -10,6 +10,22 @@
 /** Variante de départ dans le motif « table » (16 à 47 : établi, voir mesher.js WORKBENCH_VARIANT). */
 export const STATION_VARIANT = 48;
 
+/**
+ * Disque en pixels (plateau, vinyle, étiquette) : bandes de 1/16 le long de z, centrées en (cx, cz),
+ * fusionnées quand deux rangées ont la même largeur (pas de faces superposées).
+ */
+export function pixelDisc(cx, cz, r, y0, y1, name) {
+  const out = [];
+  for (let z = -r; z < r; z++) {
+    const zc = z + 0.5;
+    const hw = Math.round(Math.sqrt(Math.max(0, r * r - zc * zc)));
+    const last = out[out.length - 1];
+    if (last && last[3] - last[0] === 2 * hw) last[5] = cz + z + 1;
+    else out.push([cx - hw, y0, cz + z, cx + hw, y1, cz + z + 1, name]);
+  }
+  return out.filter((b) => b[3] > b[0]);
+}
+
 export const STATION_MODELS = {
   // Table de forge : plateau de chêne noir bardé d'une plaque d'acier rivetée, quatre pieds chaussés de
   // fer, étagère basse avec un seau d'eau de trempe et des lingots ; tas d'acier (bloc à étamper) et
@@ -239,7 +255,7 @@ export const STATION_MODELS = {
   // et ceinture à mi-hauteur ; ajourée, pour qu'on voie tourner la créature en miniature et les flammes
   // dedans (src/render/trialFX.js).
   spawner: {
-    kind: 13,
+    kind: 17,
     roles: { sbase: 0, scap: 1, spost: 2, sbar: 3, sbelt: 4 },
     top: { scap: 5 }, side: { sbase: 6 },
     skip: { spost: 3, sbar: 3 },
@@ -258,7 +274,7 @@ export const STATION_MODELS = {
   // et chapeau de cuivre percé d'un œil. L'œil change selon l'état : endormi, ouvert et orangé pendant
   // l'épreuve, éteint au repos ; bleu glacé quand l'épreuve est funeste (la nuit).
   trial_spawner: {
-    kind: 14,
+    kind: 18,
     roles: { tbase: 0, trim: 1, tpost: 2, tbar: 3, tcap: 4, tbarF: 9, trimF: 10 },
     top: { tcap: 5 },
     skip: { tpost: 3, tbar: 3, tbarF: 3 },
@@ -279,7 +295,7 @@ export const STATION_MODELS = {
   // à grille et serrure en façade ; la porte s'illumine ouverte, s'éteint vide. Funeste : tuf bleui,
   // serrure en os.
   vault: {
-    kind: 15,
+    kind: 19,
     roles: { vbody: 0, vcorner: 3, vfoot: 4, vtop: 2, vbodyF: 10, vcornerF: 11 },
     skip: { vcorner: 3, vcornerF: 3 },
     boxesFor: (st) => {
@@ -293,6 +309,68 @@ export const STATION_MODELS = {
       const k = st?.funeste ? { 1: 7, 5: 8, 6: 9 }[r] : r;
       return { vbody: k, vbodyF: k };
     },
+  },
+  // Tourne-disque : meuble de noyer ronceux verni sur pieds noirs, façade à toile de haut-parleur tressée
+  // et filet de laiton, deux boutons moletés ; platine noire cerclée de laiton, plateau d'aluminium à
+  // points stroboscopiques, tapis de caoutchouc ou disque (sillons, étiquette, axe), bras de lecture chromé
+  // sur son socle de laiton avec contrepoids et tête. Le plateau tourne pendant la lecture.
+  jukebox: {
+    kind: 13,
+    roles: { jcase: 0, jdeck: 3, jplatter: 4, jmat: 5, jvinyl: 6, jlabel: 7, jspindle: 8, jarm: 8, jpivot: 8, jrest: 8, jbase: 9, jweight: 10, jknob: 11, jfoot: 12, jhead: 13 },
+    front: { jcase: 2 }, side: { jdeck: 1 },
+    skip: { jcase: 1, jplatter: 2, jmat: 2, jvinyl: 2, jlabel: 2, jspindle: 2, jbase: 2 },
+    boxesFor: (st) => {
+      const out = [
+        [1, 0, 1.5, 3, 1, 3.5, 'jfoot'], [13, 0, 1.5, 15, 1, 3.5, 'jfoot'], [1, 0, 13, 3, 1, 15, 'jfoot'], [13, 0, 13, 15, 1, 15, 'jfoot'],
+        [0.5, 1, 1, 15.5, 10, 15.5, 'jcase'],
+        [0, 10, 0, 16, 11, 16, 'jdeck'],
+        [3, 1.75, 0.25, 5, 3.75, 1, 'jknob'], [11, 1.75, 0.25, 13, 3.75, 1, 'jknob'],
+        ...pixelDisc(8, 8, 6, 11, 12, 'jplatter'),
+        // Bras de lecture : socle, pilier, contrepoids, bras, repose-bras, tête.
+        [0.25, 11, 11, 3, 12, 14.5, 'jbase'], [0.75, 12, 12, 1.75, 14.25, 13, 'jpivot'],
+        [0.5, 13, 13, 2, 14.5, 15, 'jweight'],
+        [0.9, 13.25, 3.5, 1.6, 13.9, 12, 'jarm'],
+        [0.75, 11, 4.5, 1.75, 13.25, 5.5, 'jrest'],
+        [0.5, 12.75, 1.5, 2.75, 13.5, 3.5, 'jhead'],
+      ];
+      if (st?.disque) out.push(...pixelDisc(8, 8, 6, 12, 12.5, 'jvinyl'), ...pixelDisc(8, 8, 2, 12.5, 12.75, 'jlabel'), [7.5, 12, 7.5, 8.5, 13.25, 8.5, 'jspindle']);
+      else out.push(...pixelDisc(8, 8, 5, 12, 12.25, 'jmat'), [7.5, 12, 7.5, 8.5, 12.75, 8.5, 'jspindle']);
+      return out;
+    },
+  },
+  // Table d'enchantement : socle et corps d'obsidienne (reflets violets, runes gravées qui luisent),
+  // piliers de diamant aux coins, nappe de velours rouge brodée d'or et ses quatre pans à franges,
+  // améthystes aux coins. Le livre flottant, le sceau et la colonne violette sont dans enchantTable.js.
+  enchanting: {
+    kind: 14,
+    roles: { eobs: 0, ediam: 1, ecloth: 2, eflap: 3, egem: 4 },
+    skip: { ediam: 3, eflap: 0, egem: 2 },
+    boxes: [
+      [0, 0, 0, 16, 2, 16, 'eobs'], [1, 2, 1, 15, 3, 15, 'eobs'], [2, 3, 2, 14, 10, 14, 'eobs'],
+      [1, 3, 1, 4, 10, 4, 'ediam'], [12, 3, 1, 15, 10, 4, 'ediam'], [1, 3, 12, 4, 10, 15, 'ediam'], [12, 3, 12, 15, 10, 15, 'ediam'],
+      [0.5, 10, 0.5, 15.5, 12, 15.5, 'ecloth'],
+      [5, 6, 0, 11, 10, 0.5, 'eflap'], [5, 6, 15.5, 11, 10, 16, 'eflap'], [0, 6, 5, 0.5, 10, 11, 'eflap'], [15.5, 6, 5, 16, 10, 11, 'eflap'],
+      [1, 12, 1, 3, 13.5, 3, 'egem'], [13, 12, 1, 15, 13.5, 3, 'egem'], [1, 12, 13, 3, 13.5, 15, 'egem'], [13, 12, 13, 15, 13.5, 15, 'egem'],
+    ],
+  },
+  // Conduit : cage de laiton aux arêtes vert-de-grisées, coins en nacre de coquillage, et au centre le
+  // cœur qui flotte, un œil d'océan qui luit, pulse et cligne (TerrainMaterial.js).
+  conduit: {
+    kind: 16,
+    roles: { cedge: 0, ccorner: 1, cheart: 2 },
+    boxes: (() => {
+      const out = [];
+      const lo = 2.5, hi = 11.5, k = 2; // coins de 2 px de lo à lo + k, et de hi à hi + k
+      for (const x of [lo, hi]) for (const y of [lo, hi]) for (const z of [lo, hi]) out.push([x, y, z, x + k, y + k, z + k, 'ccorner']);
+      const a = lo + 0.5, b = hi + 0.5;
+      for (const u of [a, b]) for (const v of [a, b]) {
+        out.push([lo + k, u, v, hi, u + 1, v + 1, 'cedge']);
+        out.push([u, lo + k, v, u + 1, hi, v + 1, 'cedge']);
+        out.push([u, v, lo + k, u + 1, v + 1, hi, 'cedge']);
+      }
+      out.push([6, 6, 6, 10, 10, 10, 'cheart'], [6.5, 5.5, 6.5, 9.5, 6, 9.5, 'cheart'], [6.5, 10, 6.5, 9.5, 10.5, 9.5, 'cheart']);
+      return out;
+    })(),
   },
 };
 
