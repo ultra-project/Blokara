@@ -1,17 +1,24 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "ai.js"
-location: "L916"
+community: "Mob"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Mob
 ---
 
 # .constructor()
 
 ## Connections
-- [[PaperGoal]] - `method` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Mob

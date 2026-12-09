@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "getItem"
+community: "Player.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Playerjs
 ---
 
 # getItem()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-add()]] - `calls` [EXTRACTED]
 - [[dot-avatarHtml()]] - `calls` [EXTRACTED]
-- [[dot-build()_7]] - `calls` [EXTRACTED]
-- [[dot-constructor()_94]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-constructor()_37]] - `calls` [EXTRACTED]
 - [[dot-damage()]] - `calls` [EXTRACTED]
 - [[dot-heldItem()]] - `calls` [EXTRACTED]
 - [[dot-interact()]] - `calls` [EXTRACTED]
@@ -89,12 +89,12 @@ tags:
 - [[itemName()]] - `calls` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
-- [[makeManager()_5]] - `calls` [EXTRACTED]
-- [[makeManager()]] - `calls` [EXTRACTED]
-- [[makeManager()_1]] - `calls` [EXTRACTED]
-- [[makeManager()_2]] - `calls` [EXTRACTED]
 - [[makeManager()_3]] - `calls` [EXTRACTED]
-- [[makeManager()_12]] - `calls` [EXTRACTED]
+- [[makeManager()_4]] - `calls` [EXTRACTED]
+- [[makeManager()_5]] - `calls` [EXTRACTED]
+- [[makeManager()_6]] - `calls` [EXTRACTED]
+- [[makeManager()]] - `calls` [EXTRACTED]
+- [[makeManager()_2]] - `calls` [EXTRACTED]
 - [[mannequin.js]] - `imports` [EXTRACTED]
 - [[mannequins.js]] - `imports` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
@@ -121,4 +121,4 @@ tags:
 - [[wearElytra()]] - `calls` [EXTRACTED]
 - [[wearsElytra()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Playerjs

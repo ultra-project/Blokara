@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[bastion.js]] - `contains` [EXTRACTED]
 - [[cellHash()]] - `calls` [EXTRACTED]
-- [[column()]] - `calls` [EXTRACTED]
+- [[column()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/citadellejs

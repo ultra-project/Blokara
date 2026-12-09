@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "crafting.js"
-location: "L120"
+community: "Vitals"
+location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Vitals
 ---
 
 # .serialize()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-serialize()_10]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Vitals

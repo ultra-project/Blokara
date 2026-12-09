@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "AvoidPlayerGoal"
-location: "L125"
+community: "Quality.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvoidPlayerGoal
+  - community/Qualityjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pick()]] - `calls` [EXTRACTED]
-- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
+- [[run()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

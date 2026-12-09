@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/hooks.js"
 type: "code"
-community: "attelage.js"
+community: "faune.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/faunejs
 ---
 
 # ENTITY_RENDERERS
@@ -15,5 +15,6 @@ tags:
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[hooks.js]] - `contains` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
+- [[trident.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/faunejs

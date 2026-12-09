@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-entities.test.js"
+source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "getItem"
-location: "L78"
+community: "items.js"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # listen()
 
 ## Connections
-- [[elise-entities.test.js]] - `contains` [EXTRACTED]
+- [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemsjs

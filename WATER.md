@@ -1,12 +1,12 @@
 ---
 source_file: "tests/faune.test.js"
 type: "code"
-community: "getItem"
+community: "items.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # WATER
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[faune.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemsjs

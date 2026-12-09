@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-play()]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
-- [[easeOut()]] - `calls` [EXTRACTED]
+- [[easeOut()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

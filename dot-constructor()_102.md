@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L148"
+community: "introWater.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/introWaterjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BeaconBeams]] - `method` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-start()_32]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

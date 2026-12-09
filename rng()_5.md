@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/ui/enchantFX.js"
 type: "code"
-community: "introWater.js"
-location: "L27"
+community: "InventoryScreen.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/InventoryScreenjs
 ---
 
 # rng()
 
 ## Connections
-- [[dot-constructor()_101]] - `calls` [EXTRACTED]
-- [[introWater.js]] - `contains` [EXTRACTED]
+- [[build()]] - `calls` [EXTRACTED]
+- [[enchantFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

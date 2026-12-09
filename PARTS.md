@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bois.test.js"
 type: "code"
-community: "items.js"
+community: "asie.test.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/asietestjs
 ---
 
 # PARTS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[bois.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

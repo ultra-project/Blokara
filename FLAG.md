@@ -12,7 +12,7 @@ tags:
 # FLAG
 
 ## Connections
-- [[Weather.js_1]] - `imports` [EXTRACTED]
+- [[Weather.js]] - `imports` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[beaconBeams.js]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
@@ -25,6 +25,7 @@ tags:
 - [[stationAnimations.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `imports` [EXTRACTED]
+- [[weaponFX.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/particlesjs

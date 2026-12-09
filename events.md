@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "events.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/eventsjs
 ---
 
 # events
@@ -60,6 +60,7 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[mannequin.js]] - `imports` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
+- [[masse.js]] - `imports` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
 - [[mobilier.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
@@ -81,10 +82,11 @@ tags:
 - [[throwables.js]] - `imports` [EXTRACTED]
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[tir.js]] - `imports` [EXTRACTED]
+- [[trident.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/eventsjs

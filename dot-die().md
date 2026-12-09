@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
-location: "L1181"
+community: "Player"
+location: "L1186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/Player
 ---
 
 # .die()
@@ -21,4 +21,4 @@ tags:
 - [[dot-updateVitals()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/Player

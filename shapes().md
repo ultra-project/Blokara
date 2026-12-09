@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "getItem"
+community: "items.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # shapes()
@@ -17,4 +17,4 @@ tags:
 - [[creatures-lot6.test.js]] - `contains` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemsjs

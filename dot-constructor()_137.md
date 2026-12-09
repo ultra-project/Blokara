@@ -1,17 +1,21 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "Fireball"
-location: "L32"
+community: "PoleSlideFX"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/PoleSlideFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-grab()]] - `calls` [EXTRACTED]
+- [[dot-land()_1]] - `calls` [EXTRACTED]
+- [[dot-release()_1]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[shadedCube()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

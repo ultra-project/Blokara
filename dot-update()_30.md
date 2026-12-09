@@ -1,19 +1,23 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "StationAnimations"
-location: "L1028"
+community: "Hud.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/Hudjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_6]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-setBar()]] - `calls` [EXTRACTED]
+- [[dot-showPlace()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[clockText()]] - `calls` [EXTRACTED]
+- [[headingOf()]] - `calls` [EXTRACTED]
+- [[skyState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/Hudjs

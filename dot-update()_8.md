@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "weatherSounds.js"
-location: "L154"
+community: "Player"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weatherSoundsjs
+  - community/Player
 ---
 
 # .update()
 
 ## Connections
-- [[WeatherAudio]] - `method` [EXTRACTED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs
+#graphify/code #graphify/EXTRACTED #community/Player

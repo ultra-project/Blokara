@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "StationAnimations"
-location: "L275"
+community: "audio.test.js"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

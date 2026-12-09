@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".spawnNether"
+community: "EntityManager"
 location: "L1509"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnNether
+  - community/EntityManager
 ---
 
 # .populateVillage()
 
 ## Connections
 - [[dot-countCategory()]] - `calls` [EXTRACTED]
-- [[dot-get()_1]] - `calls` [INFERRED]
+- [[dot-get()]] - `calls` [INFERRED]
 - [[dot-populateChunks()]] - `calls` [EXTRACTED]
 - [[dot-spawnMob()]] - `calls` [EXTRACTED]
 - [[dot-spawnVillagers()]] - `calls` [EXTRACTED]
 - [[dot-surfaceY()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnNether
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -12,7 +12,7 @@ tags:
 # fire.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[AGES]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[FIRE_MAX_AGE]] - `contains` [EXTRACTED]
 - [[FIRE_TICK]] - `contains` [EXTRACTED]
 - [[N6_3]] - `contains` [EXTRACTED]
-- [[OPPOSITE_1]] - `imports` [EXTRACTED]
+- [[OPPOSITE]] - `imports` [EXTRACTED]
 - [[agesOf()]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[canSurvive()]] - `imports` [EXTRACTED]
 - [[catchAt()]] - `contains` [EXTRACTED]
 - [[consume()_3]] - `contains` [EXTRACTED]
-- [[def()_8]] - `contains` [EXTRACTED]
+- [[def()_7]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[fire.test.js]] - `imports_from` [EXTRACTED]
@@ -53,7 +53,7 @@ tags:
 - [[registerTickOnSet()]] - `imports` [EXTRACTED]
 - [[setAge()]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports_from` [EXTRACTED]
-- [[weather.js]] - `imports_from` [EXTRACTED]
+- [[weather.js_1]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/firejs

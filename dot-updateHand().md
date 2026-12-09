@@ -2,7 +2,7 @@
 source_file: "src/player/PlayerView.js"
 type: "code"
 community: "PlayerView"
-location: "L659"
+location: "L674"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,7 +17,7 @@ tags:
 - [[dot-gripPole()]] - `calls` [EXTRACTED]
 - [[dot-placeArm()]] - `calls` [EXTRACTED]
 - [[dot-reachIntoChest()]] - `calls` [EXTRACTED]
-- [[dot-update()_36]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
 - [[dot-updateBow1()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[ease()_1]] - `calls` [EXTRACTED]

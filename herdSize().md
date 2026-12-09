@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: ".spawnNether"
+community: "EntityManager"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnNether
+  - community/EntityManager
 ---
 
 # herdSize()
@@ -19,4 +19,4 @@ tags:
 - [[faune-marine.test.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnNether
+#graphify/code #graphify/EXTRACTED #community/EntityManager

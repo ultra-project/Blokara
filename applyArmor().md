@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "armorModel.js"
+community: "mannequins.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/mannequinsjs
 ---
 
 # applyArmor()
 
 ## Connections
 - [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[dot-update()_37]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[player.test.js]] - `calls` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -12,7 +12,7 @@ tags:
 # .onResult()
 
 ## Connections
-- [[dot-constructor()_27]] - `calls` [EXTRACTED]
+- [[dot-constructor()_25]] - `calls` [EXTRACTED]
 - [[dot-pump()]] - `calls` [EXTRACTED]
 - [[WorkerPool]] - `method` [EXTRACTED]
 

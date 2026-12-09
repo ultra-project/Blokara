@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Player.js"
-location: "L143"
+community: "Vehicle"
+location: "L1871"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/Vehicle
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
-- [[XpOrbs]] - `method` [EXTRACTED]
+- [[dot-detach()_3]] - `calls` [INFERRED]
+- [[dot-detach()_4]] - `calls` [INFERRED]
+- [[dot-restore()_8]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/Vehicle

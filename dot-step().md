@@ -1,27 +1,19 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: ".step"
-location: "L290"
+community: "Quality.js"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/Qualityjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-applyInput()]] - `calls` [EXTRACTED]
-- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-ride()]] - `calls` [EXTRACTED]
-- [[dot-stopGliding()]] - `calls` [EXTRACTED]
-- [[dot-update()_9]] - `calls` [EXTRACTED]
-- [[dot-updateActions()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()]] - `calls` [EXTRACTED]
-- [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
-- [[dot-updateTarget()]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[dot-tick()]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "crafting.js"
-location: "L86"
+community: "events.js"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/eventsjs
 ---
 
 # consume()
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[attelage.js]] - `contains` [EXTRACTED]
+- [[creative()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "particles.js"
-location: "L23"
+community: "blockDecor.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/blockDecorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

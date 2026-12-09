@@ -12,7 +12,7 @@ tags:
 # .pop()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

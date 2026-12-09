@@ -1,49 +1,36 @@
 ---
 type: community
-members: 40
+members: 27
 ---
 
 # mannequin.test.js
 
-**Members:** 40 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[AMETHYST_STAGES]] - code - src/gameplay/vegetation.js
-- [[B()_2]] - code - src/gameplay/rampes.js
-- [[BUD_CHANCE]] - code - src/gameplay/vegetation.js
+- [[dot-constructor()_130]] - code - src/items/Inventory.js
+- [[dot-count()_7]] - code - src/items/Inventory.js
+- [[Inventory]] - code - src/items/Inventory.js
 - [[LOWER]] - code - tests/mannequin.test.js
-- [[OPPOSITE_1]] - code - src/world/mesher.js
-- [[POLE_ACCEL]] - code - src/gameplay/rampes.js
-- [[POLE_BRAKE_SPEED]] - code - src/gameplay/rampes.js
-- [[POLE_HUG]] - code - src/gameplay/rampes.js
-- [[POLE_MAX_SPEED]] - code - src/gameplay/rampes.js
-- [[POLE_MIN_STACK]] - code - src/gameplay/rampes.js
-- [[POLE_REGRIP]] - code - src/gameplay/rampes.js
-- [[POLE_SIDE]] - code - src/gameplay/rampes.js
 - [[UPPER]] - code - tests/mannequin.test.js
 - [[YAW_STEP]] - code - src/gameplay/mannequin.js
-- [[box()_3]] - code - src/gameplay/vegetation.js
-- [[boxes()_1]] - code - src/gameplay/vegetation.js
-- [[def()_4]] - code - src/gameplay/vegetation.js
+- [[archer()]] - code - tests/transport.test.js
+- [[clearShots()]] - code - src/gameplay/profondeurs.js
 - [[dressMannequin()]] - code - src/gameplay/mannequin.js
-- [[gameplayvegetation.js]] - code - src/gameplay/vegetation.js
+- [[fakePlayer()_3]] - code - tests/objets-lot5.test.js
 - [[giveBack()]] - code - src/gameplay/mannequin.js
-- [[isMannequin()_1]] - code - src/gameplay/mannequin.js
-- [[isNight()]] - code - src/gameplay/vegetation.js
-- [[isPole()]] - code - src/gameplay/rampes.js
+- [[isMannequin()]] - code - src/gameplay/mannequin.js
 - [[lowerOf()]] - code - src/gameplay/mannequin.js
-- [[makePlayer()_1]] - code - tests/mannequin.test.js
-- [[makeWorld()_17]] - code - tests/mannequin.test.js
+- [[makeManager()_4]] - code - tests/creatures-lot6.test.js
+- [[makeManager()_5]] - code - tests/creatures-lot6c.test.js
+- [[makeManager()_6]] - code - tests/creatures-lot6d.test.js
+- [[makePlayer()_2]] - code - tests/mannequin.test.js
+- [[makeWorld()_12]] - code - tests/mannequin.test.js
 - [[mannequin.js]] - code - src/gameplay/mannequin.js
 - [[mannequin.test.js]] - code - tests/mannequin.test.js
 - [[metalOf()]] - code - src/gameplay/mannequin.js
 - [[nextPose()]] - code - src/gameplay/mannequin.js
-- [[one()_3]] - code - src/gameplay/vegetation.js
-- [[poleGrip()]] - code - src/gameplay/rampes.js
-- [[rampes.js]] - code - src/gameplay/rampes.js
 - [[registerPlacement()]] - code - src/world/behaviors.js
-- [[registerShape()]] - code - src/world/behaviors.js
-- [[resetShapeCache()]] - code - src/world/behaviors.js
 - [[slotAtHeight()]] - code - src/gameplay/mannequin.js
 - [[slotFor()]] - code - src/gameplay/mannequin.js
 - [[snapYaw()]] - code - src/gameplay/mannequin.js
@@ -57,30 +44,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_items.js]]
-- 11 edges to [[_COMMUNITY_behaviors.js]]
+- 19 edges to [[_COMMUNITY_items.js]]
+- 12 edges to [[_COMMUNITY_events.js]]
+- 11 edges to [[_COMMUNITY_Player.js]]
 - 11 edges to [[_COMMUNITY_blocks.js]]
-- 10 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 9 edges to [[_COMMUNITY_crafting.js]]
-- 9 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 6 edges to [[_COMMUNITY_mobilier.js]]
-- 5 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_Player.js]]
-- 5 edges to [[_COMMUNITY_voltite-machines.js]]
-- 3 edges to [[_COMMUNITY_dot-step]]
-- 3 edges to [[_COMMUNITY_blocs.test.js]]
-- 3 edges to [[_COMMUNITY_voltite.js]]
+- 9 edges to [[_COMMUNITY_Player]]
+- 8 edges to [[_COMMUNITY_behaviors.js]]
+- 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 3 edges to [[_COMMUNITY_EntityManager]]
+- 3 edges to [[_COMMUNITY_voltite-machines.js]]
 - 3 edges to [[_COMMUNITY_mannequins.js]]
-- 3 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_fire.js]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_blocs.test.js]]
+- 2 edges to [[_COMMUNITY_Vitals]]
+- 2 edges to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_BlockEntities]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_profondeurs.js]]
+- 1 edge to [[_COMMUNITY_fire.js]]
+- 1 edge to [[_COMMUNITY_fonctionnels.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 1 edge to [[_COMMUNITY_voltite.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_armorModel.js]]
+- 1 edge to [[_COMMUNITY_BlockEntities.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes
-- [[mannequin.test.js]] - degree 40, connects to 10 communities
-- [[mannequin.js]] - degree 34, connects to 10 communities
-- [[registerShape()]] - degree 12, connects to 9 communities
-- [[gameplayvegetation.js]] - degree 29, connects to 8 communities
+- [[mannequin.test.js]] - degree 40, connects to 12 communities
+- [[mannequin.js]] - degree 34, connects to 9 communities
+- [[Inventory]] - degree 35, connects to 8 communities
 - [[registerPlacement()]] - degree 11, connects to 8 communities
+- [[makeManager()_6]] - degree 5, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6e.test.js"
 type: "code"
-community: "getItem"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # creatures-lot6e.test.js
@@ -25,7 +25,7 @@ tags:
 - [[Inventory.js]] - `imports_from` [EXTRACTED]
 - [[LOOT]] - `imports` [EXTRACTED]
 - [[LOT6E]] - `contains` [EXTRACTED]
-- [[RECIPES_1]] - `imports` [EXTRACTED]
+- [[RECIPES]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[SULFUR_KINDS]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `imports_from` [EXTRACTED]
@@ -47,11 +47,11 @@ tags:
 - [[harness.js]] - `imports_from` [EXTRACTED]
 - [[hold()]] - `contains` [EXTRACTED]
 - [[hydrateTick()]] - `imports` [EXTRACTED]
-- [[insertInto()_1]] - `imports` [EXTRACTED]
+- [[insertInto()]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_3]] - `contains` [EXTRACTED]
+- [[makeManager()]] - `contains` [EXTRACTED]
 - [[merveilles.js]] - `imports_from` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[num()]] - `contains` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemsjs

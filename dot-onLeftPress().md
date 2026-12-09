@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".addExhaustion"
-location: "L770"
+community: "Player"
+location: "L772"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/addExhaustion
+  - community/Player
 ---
 
 # .onLeftPress()
@@ -17,4 +17,4 @@ tags:
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/addExhaustion
+#graphify/code #graphify/EXTRACTED #community/Player

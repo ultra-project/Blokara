@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Chat.js"
 type: "code"
-community: "Chat"
+community: "runCommand"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/runCommand
 ---
 
 # .print()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/runCommand

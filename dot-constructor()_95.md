@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Vehicle.js"
-location: "L65"
+community: "LucineGoal"
+location: "L725"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[HoverGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

@@ -15,7 +15,7 @@ tags:
 - [[dot-showWorlds()]] - `calls` [EXTRACTED]
 - [[TitleScreen]] - `method` [EXTRACTED]
 - [[decorate()]] - `calls` [EXTRACTED]
-- [[escapeHtml()_1]] - `calls` [EXTRACTED]
+- [[escapeHtml()_3]] - `calls` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Menusjs

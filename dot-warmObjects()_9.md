@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "stationAnimations.js"
-location: "L1044"
+community: "EnchantTables"
+location: "L692"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/stationAnimationsjs
+  - community/EnchantTables
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[haloMaterial()_1]] - `calls` [EXTRACTED]
-- [[hotMaterial()]] - `calls` [EXTRACTED]
+- [[dot-buildRig()_1]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "getItem"
+community: "mannequin.test.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/mannequintestjs
 ---
 
 # Inventory
@@ -14,15 +14,15 @@ tags:
 ## Connections
 - [[dot-add()]] - `method` [EXTRACTED]
 - [[dot-changed()]] - `method` [EXTRACTED]
-- [[dot-constructor()_19]] - `calls` [EXTRACTED]
-- [[dot-constructor()_1]] - `method` [EXTRACTED]
-- [[dot-count()]] - `method` [EXTRACTED]
-- [[dot-get()]] - `method` [EXTRACTED]
+- [[dot-constructor()_68]] - `calls` [EXTRACTED]
+- [[dot-constructor()_130]] - `method` [EXTRACTED]
+- [[dot-count()_7]] - `method` [EXTRACTED]
+- [[dot-get()_2]] - `method` [EXTRACTED]
 - [[dot-onChange()_1]] - `method` [EXTRACTED]
 - [[dot-removeFrom()]] - `method` [EXTRACTED]
 - [[dot-restore()]] - `method` [EXTRACTED]
-- [[dot-serialize()_1]] - `method` [EXTRACTED]
-- [[dot-set()]] - `method` [EXTRACTED]
+- [[dot-serialize()_9]] - `method` [EXTRACTED]
+- [[dot-set()_5]] - `method` [EXTRACTED]
 - [[dot-takeAll()]] - `method` [EXTRACTED]
 - [[Inventory.js]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
@@ -35,12 +35,12 @@ tags:
 - [[fakePlayer()_3]] - `calls` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
-- [[makeManager()_5]] - `calls` [EXTRACTED]
-- [[makeManager()]] - `calls` [EXTRACTED]
-- [[makeManager()_1]] - `calls` [EXTRACTED]
-- [[makeManager()_2]] - `calls` [EXTRACTED]
 - [[makeManager()_3]] - `calls` [EXTRACTED]
-- [[makePlayer()_1]] - `calls` [EXTRACTED]
+- [[makeManager()_4]] - `calls` [EXTRACTED]
+- [[makeManager()_5]] - `calls` [EXTRACTED]
+- [[makeManager()_6]] - `calls` [EXTRACTED]
+- [[makeManager()]] - `calls` [EXTRACTED]
+- [[makePlayer()_2]] - `calls` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

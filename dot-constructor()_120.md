@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "buildGoals"
-location: "L119"
+community: "keybinds.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/keybindsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LaserGoal]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-read()]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
+- [[createRoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

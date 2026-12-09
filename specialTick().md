@@ -12,7 +12,7 @@ tags:
 # specialTick()
 
 ## Connections
-- [[dot-tick()_52]] - `calls` [EXTRACTED]
+- [[dot-tick()_54]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[moveBlock()]] - `calls` [EXTRACTED]
 - [[specials.js]] - `contains` [EXTRACTED]

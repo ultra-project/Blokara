@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "rand"
+community: "mobVoices.js"
 location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/mobVoicesjs
 ---
 
 # KNOWN_VOICES
@@ -15,4 +15,4 @@ tags:
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[mobVoices.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/mobVoicesjs

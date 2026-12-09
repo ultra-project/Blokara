@@ -12,12 +12,12 @@ tags:
 # ParticlePool
 
 ## Connections
-- [[dot-clear()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_44]] - `calls` [EXTRACTED]
-- [[dot-constructor()_43]] - `method` [EXTRACTED]
+- [[dot-clear()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_47]] - `calls` [EXTRACTED]
+- [[dot-constructor()_46]] - `method` [EXTRACTED]
 - [[dot-kill()]] - `method` [EXTRACTED]
 - [[dot-spawn()]] - `method` [EXTRACTED]
-- [[dot-update()_14]] - `method` [EXTRACTED]
+- [[dot-update()_12]] - `method` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
 

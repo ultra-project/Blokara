@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "crafting.js"
+community: "fonctionnels.js"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/fonctionnelsjs
 ---
 
 # solidBoxes()
 
 ## Connections
-- [[def()_6]] - `calls` [EXTRACTED]
+- [[def()_8]] - `calls` [EXTRACTED]
 - [[fonctionnels.js]] - `indirect_call` [INFERRED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

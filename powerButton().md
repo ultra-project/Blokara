@@ -12,7 +12,7 @@ tags:
 # powerButton()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[dot-renderBeacon()]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 - [[powerSvg()]] - `calls` [EXTRACTED]

@@ -1,22 +1,20 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "TradeScreen.js"
-location: "L100"
+community: "BookScreen"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TradeScreenjs
+  - community/BookScreen
 ---
 
 # .render()
 
 ## Connections
-- [[dot-open()_1]] - `calls` [EXTRACTED]
-- [[dot-trade()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[iconURL()]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
+- [[dot-open()_3]] - `calls` [EXTRACTED]
+- [[dot-turn()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TradeScreenjs
+#graphify/code #graphify/EXTRACTED #community/BookScreen

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-archeoFound()]] - `calls` [INFERRED]
-- [[dot-arrowEffect()_1]] - `calls` [INFERRED]
+- [[dot-arrowEffect()]] - `calls` [INFERRED]
 - [[dot-arrowTrail()]] - `calls` [INFERRED]
 - [[dot-barkChips()]] - `calls` [INFERRED]
 - [[dot-boatWake()]] - `calls` [INFERRED]
@@ -92,7 +92,7 @@ tags:
 - [[dot-sonicCharge()]] - `calls` [INFERRED]
 - [[dot-spark()]] - `calls` [INFERRED]
 - [[dot-spawnLaid()]] - `calls` [INFERRED]
-- [[dot-splash()]] - `calls` [INFERRED]
+- [[dot-splash()_1]] - `calls` [INFERRED]
 - [[dot-sporeBurst()]] - `calls` [INFERRED]
 - [[dot-stumpCrumble()]] - `calls` [INFERRED]
 - [[dot-talisman()]] - `calls` [INFERRED]

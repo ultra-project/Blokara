@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "explosionFX.js"
+community: "audio.test.js"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Effects]] - `method` [EXTRACTED]
-- [[ExplosionFX]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

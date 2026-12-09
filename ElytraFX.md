@@ -12,9 +12,9 @@ tags:
 # ElytraFX
 
 ## Connections
-- [[dot-constructor()_20]] - `method` [EXTRACTED]
+- [[dot-constructor()_24]] - `method` [EXTRACTED]
 - [[dot-frame()]] - `method` [EXTRACTED]
-- [[dot-light()]] - `method` [EXTRACTED]
+- [[dot-light()_1]] - `method` [EXTRACTED]
 - [[dot-onBoost()]] - `method` [EXTRACTED]
 - [[dot-onClose()]] - `method` [EXTRACTED]
 - [[dot-onCrash()]] - `method` [EXTRACTED]

@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-canStart()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_11]] - `method` [EXTRACTED]
-- [[dot-tick()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_12]] - `method` [EXTRACTED]
+- [[dot-tick()_4]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

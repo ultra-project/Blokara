@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "features/vegetation.js"
+community: "TerrainGenerator.js"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/features/vegetationjs
+  - community/TerrainGeneratorjs
 ---
 
 # upper()
@@ -17,4 +17,4 @@ tags:
 - [[placeVegetation()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/features/vegetationjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Vehicle.js"
+community: "ai.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/aijs
 ---
 
 # Vehicle.js
@@ -42,4 +42,4 @@ tags:
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[wrap()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/aijs

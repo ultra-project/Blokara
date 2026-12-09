@@ -12,7 +12,7 @@ tags:
 # buildGoals()
 
 ## Connections
-- [[dot-constructor()_58]] - `calls` [EXTRACTED]
+- [[dot-constructor()_67]] - `calls` [EXTRACTED]
 - [[AvoidPlayerGoal]] - `calls` [EXTRACTED]
 - [[BarterGoal]] - `calls` [EXTRACTED]
 - [[BossGoal]] - `calls` [EXTRACTED]

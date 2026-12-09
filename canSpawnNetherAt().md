@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: ".spawnNether"
+community: "profondeurs.js"
 location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnNether
+  - community/profondeursjs
 ---
 
 # canSpawnNetherAt()
@@ -17,4 +17,4 @@ tags:
 - [[canStandAt()]] - `calls` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnNether
+#graphify/code #graphify/EXTRACTED #community/profondeursjs

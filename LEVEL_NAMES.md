@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "TradeScreen.js"
+community: "t"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TradeScreenjs
+  - community/t
 ---
 
 # LEVEL_NAMES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TradeScreen.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TradeScreenjs
+#graphify/code #graphify/EXTRACTED #community/t

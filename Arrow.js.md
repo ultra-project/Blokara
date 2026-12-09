@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Arrow.js"
 type: "code"
-community: "getItem"
+community: "Arrow.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Arrowjs
 ---
 
 # Arrow.js
@@ -32,4 +32,4 @@ tags:
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

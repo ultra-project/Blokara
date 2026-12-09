@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dome()]] - `calls` [EXTRACTED]
 - [[flowerSprites.js]] - `contains` [EXTRACTED]
-- [[mix()_4]] - `calls` [EXTRACTED]
+- [[mix()_5]] - `calls` [EXTRACTED]
 - [[petal()]] - `calls` [EXTRACTED]
-- [[sh()]] - `calls` [EXTRACTED]
+- [[sh()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/flowerSpritesjs

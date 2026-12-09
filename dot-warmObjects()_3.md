@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "Weather.js"
-location: "L387"
+community: "portal.js"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/portaljs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-addRing()]] - `calls` [EXTRACTED]
+- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/portaljs

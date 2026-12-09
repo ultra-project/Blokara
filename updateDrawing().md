@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "attelage.test.js"
+community: "events.js"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/eventsjs
 ---
 
 # updateDrawing()
@@ -20,4 +20,4 @@ tags:
 - [[tir.js]] - `contains` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

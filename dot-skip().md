@@ -12,8 +12,8 @@ tags:
 # .skip()
 
 ## Connections
-- [[dot-constructor()_112]] - `calls` [EXTRACTED]
-- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-constructor()_120]] - `calls` [EXTRACTED]
+- [[dot-finish()_5]] - `calls` [EXTRACTED]
 - [[Tutorial]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/keybindsjs

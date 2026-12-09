@@ -42,6 +42,7 @@ tags:
 - [[ignoresWear()]] - `contains` [EXTRACTED]
 - [[isEnchantable()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
+- [[masse.js]] - `imports_from` [EXTRACTED]
 - [[miningMultiplier()]] - `contains` [EXTRACTED]
 - [[mulberry32()]] - `imports` [EXTRACTED]
 - [[noise.js]] - `imports_from` [EXTRACTED]
@@ -51,5 +52,7 @@ tags:
 - [[rollEnchants()]] - `contains` [EXTRACTED]
 - [[stations.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
+- [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
+- [[trident.js]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantingjs

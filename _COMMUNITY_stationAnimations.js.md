@@ -1,21 +1,25 @@
 ---
 type: community
-members: 23
+members: 26
 ---
 
 # stationAnimations.js
 
-**Members:** 23 nodes
+**Members:** 26 nodes
 
 ## Members
 - [[dot-build()_8]] - code - src/render/stationAnimations.js
-- [[dot-warmObjects()_9]] - code - src/render/stationAnimations.js
+- [[dot-closed()]] - code - src/render/stationAnimations.js
+- [[dot-near()_7]] - code - src/render/stationAnimations.js
+- [[dot-play()_3]] - code - src/render/stationAnimations.js
+- [[dot-shatter()]] - code - src/render/stationAnimations.js
+- [[dot-warmObjects()_7]] - code - src/render/stationAnimations.js
 - [[ANVIL]] - code - src/render/stationAnimations.js
 - [[DIR_1]] - code - src/render/stationAnimations.js
 - [[DURATION]] - code - src/render/stationAnimations.js
 - [[FORGE]] - code - src/render/stationAnimations.js
 - [[GRIND]] - code - src/render/stationAnimations.js
-- [[PARTS_1]] - code - src/render/stationAnimations.js
+- [[PARTS_2]] - code - src/render/stationAnimations.js
 - [[SAW]] - code - src/render/stationAnimations.js
 - [[_axis_2]] - code - src/render/stationAnimations.js
 - [[animatedStation()]] - code - src/render/stationAnimations.js
@@ -27,7 +31,6 @@ members: 23
 - [[haloMaterial()_1]] - code - src/render/stationAnimations.js
 - [[haloTexture()_1]] - code - src/render/stationAnimations.js
 - [[hotMaterial()]] - code - src/render/stationAnimations.js
-- [[meshOne()_3]] - code - src/render/stationAnimations.js
 - [[splitStation()]] - code - src/render/stationAnimations.js
 - [[stationAnimations.js]] - code - src/render/stationAnimations.js
 - [[stationFrame()]] - code - src/render/stationAnimations.js
@@ -41,21 +44,21 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_StationAnimations]]
-- 13 edges to [[_COMMUNITY_blocks.js]]
-- 5 edges to [[_COMMUNITY_ItemEntity.js]]
-- 3 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 3 edges to [[_COMMUNITY_items.js]]
-- 3 edges to [[_COMMUNITY_mesher.js]]
+- 14 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_chestAnimations.js]]
+- 3 edges to [[_COMMUNITY_heldItem.js]]
+- 3 edges to [[_COMMUNITY_TreeFalls]]
 - 3 edges to [[_COMMUNITY_particles.js]]
+- 3 edges to [[_COMMUNITY_mesher.js]]
+- 2 edges to [[_COMMUNITY_ChestAnimations]]
+- 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_workbenchAnimations.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
 - [[stationAnimations.js]] - degree 49, connects to 12 communities
-- [[dot-build()_8]] - degree 10, connects to 3 communities
-- [[splitStation()]] - degree 6, connects to 3 communities
-- [[meshOne()_3]] - degree 5, connects to 3 communities
+- [[dot-build()_8]] - degree 10, connects to 5 communities
+- [[dot-shatter()]] - degree 12, connects to 4 communities
 - [[stationFrame()]] - degree 8, connects to 2 communities
+- [[dot-play()_3]] - degree 7, connects to 1 community

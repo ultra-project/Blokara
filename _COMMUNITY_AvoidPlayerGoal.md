@@ -13,15 +13,15 @@ members: 17
 - [[dot-canStart()_1]] - code - src/entity/ai.js
 - [[dot-constructor()_5]] - code - src/entity/ai.js
 - [[dot-constructor()_6]] - code - src/entity/ai.js
-- [[dot-near()]] - code - src/entity/ai.js
+- [[dot-near()_1]] - code - src/entity/ai.js
 - [[dot-pick()]] - code - src/entity/ai.js
 - [[dot-pick()_1]] - code - src/entity/ai.js
+- [[dot-start()]] - code - src/entity/ai.js
 - [[dot-start()_1]] - code - src/entity/ai.js
-- [[dot-start()_2]] - code - src/entity/ai.js
 - [[dot-stop()]] - code - src/entity/ai.js
 - [[dot-stop()_1]] - code - src/entity/ai.js
-- [[dot-tick()]] - code - src/entity/ai.js
 - [[dot-tick()_1]] - code - src/entity/ai.js
+- [[dot-tick()_2]] - code - src/entity/ai.js
 - [[AvoidPlayerGoal]] - code - src/entity/ai.js
 - [[PanicGoal]] - code - src/entity/ai.js
 - [[fleeFrom()]] - code - src/entity/ai.js
@@ -38,7 +38,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_buildGoals]]
 - 2 edges to [[_COMMUNITY_Mob.js]]
 - 2 edges to [[_COMMUNITY_Goal]]
-- 1 edge to [[_COMMUNITY_profondeurs.js]]
+- 1 edge to [[_COMMUNITY_EntityManager]]
 - 1 edge to [[_COMMUNITY_FugitiveGoal]]
 
 ## Top bridge nodes

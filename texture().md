@@ -12,7 +12,7 @@ tags:
 # texture()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[blockDecor.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockDecorjs

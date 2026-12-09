@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-active()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_58]] - `calls` [EXTRACTED]
-- [[dot-constructor()_57]] - `method` [EXTRACTED]
+- [[dot-constructor()_67]] - `calls` [EXTRACTED]
+- [[dot-constructor()_66]] - `method` [EXTRACTED]
 - [[dot-stopAll()]] - `method` [EXTRACTED]
 - [[dot-tick()_29]] - `method` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]

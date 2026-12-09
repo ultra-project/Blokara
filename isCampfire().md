@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "crafting.js"
+community: "fonctionnels.js"
 location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/fonctionnelsjs
 ---
 
 # isCampfire()
 
 ## Connections
-- [[def()_6]] - `calls` [EXTRACTED]
+- [[def()_8]] - `calls` [EXTRACTED]
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

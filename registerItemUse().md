@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "events.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/eventsjs
 ---
 
 # registerItemUse()
@@ -25,6 +25,7 @@ tags:
 - [[sacs.js]] - `imports` [EXTRACTED]
 - [[throwables.js]] - `imports` [EXTRACTED]
 - [[tir.js]] - `imports` [EXTRACTED]
+- [[trident.js]] - `imports` [EXTRACTED]
 - [[vehicules.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L271"
+community: "Vehicle"
+location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/Vehicle
 ---
 
 # .hit()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/Vehicle

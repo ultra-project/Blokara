@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "attelage.test.js"
+community: "events.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/eventsjs
 ---
 
 # hasArrow()
@@ -15,4 +15,4 @@ tags:
 - [[arrowSlot()]] - `calls` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

@@ -14,11 +14,11 @@ members: 16
 - [[dot-constructor()_8]] - code - src/entity/blockReader.js
 - [[dot-exposedToSky()]] - code - src/entity/blockReader.js
 - [[dot-fallbackSkyLight()]] - code - src/entity/blockReader.js
-- [[dot-get()_1]] - code - src/entity/blockReader.js
+- [[dot-get()]] - code - src/entity/blockReader.js
 - [[dot-grassEaten()]] - code - src/entity/EntityManager.js
 - [[dot-liquid()]] - code - src/entity/blockReader.js
 - [[dot-ready()]] - code - src/entity/blockReader.js
-- [[dot-reset()]] - code - src/entity/blockReader.js
+- [[dot-reset()_1]] - code - src/entity/blockReader.js
 - [[dot-skyLight()]] - code - src/entity/blockReader.js
 - [[dot-solid()]] - code - src/entity/blockReader.js
 - [[dot-top()]] - code - src/entity/blockReader.js
@@ -33,15 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_EntityManager]]
-- 2 edges to [[_COMMUNITY_Mob.js]]
+- 3 edges to [[_COMMUNITY_EntityManager]]
+- 2 edges to [[_COMMUNITY_entity.test.js]]
+- 2 edges to [[_COMMUNITY_ai.js]]
 - 1 edge to [[_COMMUNITY_explosionFX.js]]
-- 1 edge to [[_COMMUNITY_dot-spawnNether]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
-- [[BlockReader]] - degree 17, connects to 3 communities
-- [[dot-get()_1]] - degree 10, connects to 1 community
+- [[BlockReader]] - degree 17, connects to 4 communities
+- [[dot-get()]] - degree 10, connects to 1 community
 - [[dot-ready()]] - degree 3, connects to 1 community
 - [[dot-top()]] - degree 3, connects to 1 community
 - [[assertValidPath()]] - degree 3, connects to 1 community

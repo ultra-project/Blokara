@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L46"
+community: "spritePixels"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

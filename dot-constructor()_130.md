@@ -1,17 +1,17 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L29"
+community: "mannequin.test.js"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/mannequintestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

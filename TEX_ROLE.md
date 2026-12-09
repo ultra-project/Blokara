@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blockTextures.js"
 type: "code"
-community: "mesher.js"
+community: "items/icons.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/items/iconsjs
 ---
 
 # TEX_ROLE
@@ -16,4 +16,4 @@ tags:
 - [[itemsicons.js]] - `imports` [EXTRACTED]
 - [[textures.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

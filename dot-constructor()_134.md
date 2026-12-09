@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Player.js"
-location: "L53"
+community: ".tick"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/tick
 ---
 
 # .constructor()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[orbTexture()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/tick

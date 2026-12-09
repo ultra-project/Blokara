@@ -1,21 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: ".tick"
-location: "L170"
+community: "StationAnimations"
+location: "L1028"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/tick
+  - graphify/EXTRACTED
+  - community/StationAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_8]] - `calls` [INFERRED]
-- [[dot-render()_4]] - `calls` [INFERRED]
-- [[dot-tick()_52]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/tick
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

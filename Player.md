@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: "Player"
-location: "L53"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -23,9 +23,9 @@ tags:
 - [[dot-blocking()]] - `method` [EXTRACTED]
 - [[dot-boxesIn()]] - `method` [EXTRACTED]
 - [[dot-breakTarget()]] - `method` [EXTRACTED]
-- [[dot-collides()_1]] - `method` [EXTRACTED]
+- [[dot-collides()]] - `method` [EXTRACTED]
 - [[dot-collidesAt()]] - `method` [EXTRACTED]
-- [[dot-constructor()_19]] - `method` [EXTRACTED]
+- [[dot-constructor()_68]] - `method` [EXTRACTED]
 - [[dot-creative()]] - `method` [EXTRACTED]
 - [[dot-damage()]] - `method` [EXTRACTED]
 - [[dot-die()]] - `method` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[dot-isPressed()]] - `method` [EXTRACTED]
 - [[dot-lock()]] - `method` [EXTRACTED]
 - [[dot-lookDir()]] - `method` [EXTRACTED]
-- [[dot-moveAxis()_1]] - `method` [EXTRACTED]
+- [[dot-moveAxis()]] - `method` [EXTRACTED]
 - [[dot-onDeath()_1]] - `method` [EXTRACTED]
 - [[dot-onHotbarChange()]] - `method` [EXTRACTED]
 - [[dot-onHurt()]] - `method` [EXTRACTED]
@@ -52,26 +52,26 @@ tags:
 - [[dot-reach()]] - `method` [EXTRACTED]
 - [[dot-respawn()]] - `method` [EXTRACTED]
 - [[dot-respawnPosition()]] - `method` [EXTRACTED]
-- [[dot-restore()_5]] - `method` [EXTRACTED]
+- [[dot-restore()_1]] - `method` [EXTRACTED]
 - [[dot-ride()]] - `method` [EXTRACTED]
 - [[dot-selectSlot()]] - `method` [EXTRACTED]
 - [[dot-selectedBlock()]] - `method` [EXTRACTED]
 - [[dot-selectedStack()]] - `method` [EXTRACTED]
-- [[dot-serialize()_2]] - `method` [EXTRACTED]
+- [[dot-serialize()_10]] - `method` [EXTRACTED]
 - [[dot-setMode()]] - `method` [EXTRACTED]
 - [[dot-spawnAt()]] - `method` [EXTRACTED]
 - [[dot-spawnDrop()]] - `method` [EXTRACTED]
 - [[dot-startGliding()]] - `method` [EXTRACTED]
-- [[dot-step()]] - `method` [EXTRACTED]
+- [[dot-step()_1]] - `method` [EXTRACTED]
 - [[dot-stopGliding()]] - `method` [EXTRACTED]
-- [[dot-sweep()_2]] - `method` [EXTRACTED]
-- [[dot-update()_9]] - `method` [EXTRACTED]
+- [[dot-sweep()]] - `method` [EXTRACTED]
+- [[dot-update()_8]] - `method` [EXTRACTED]
 - [[dot-updateActions()]] - `method` [EXTRACTED]
 - [[dot-updateCamera()]] - `method` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `method` [EXTRACTED]
 - [[dot-updateGliding()]] - `method` [EXTRACTED]
 - [[dot-updatePole()]] - `method` [EXTRACTED]
-- [[dot-updateTarget()]] - `method` [EXTRACTED]
+- [[dot-updateTarget()_1]] - `method` [EXTRACTED]
 - [[dot-updateVitals()]] - `method` [EXTRACTED]
 - [[dot-useBucket()]] - `method` [EXTRACTED]
 - [[dot-useDurability()]] - `method` [EXTRACTED]

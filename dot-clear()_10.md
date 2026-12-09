@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L429"
+community: "StationAnimations"
+location: "L1037"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/StationAnimations
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-dispose()_10]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

@@ -1,20 +1,20 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L60"
+community: "AvatarPreview.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/AvatarPreviewjs
 ---
 
 # placeInHand()
 
 ## Connections
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[dot-update()_37]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

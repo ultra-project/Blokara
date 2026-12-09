@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L34"
+community: "weather.test.js"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/weathertestjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[beaconBeams.js]] - `contains` [EXTRACTED]
-- [[vivid()]] - `calls` [EXTRACTED]
+- [[dot-restore()_6]] - `calls` [EXTRACTED]
+- [[dot-update()_45]] - `calls` [EXTRACTED]
+- [[weather.js_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/weathertestjs

@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "blockTextures.js"
-location: "L28"
+community: "introWater.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/introWaterjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[ramp()]] - `calls` [EXTRACTED]
-- [[texTile()]] - `calls` [EXTRACTED]
+- [[dot-setProgress()]] - `calls` [EXTRACTED]
+- [[Intro.js]] - `contains` [EXTRACTED]
+- [[easeInOut()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

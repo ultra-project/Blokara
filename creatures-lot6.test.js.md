@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "getItem"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # creatures-lot6.test.js
@@ -42,7 +42,7 @@ tags:
 - [[isInfested()]] - `calls` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()]] - `contains` [EXTRACTED]
+- [[makeManager()_4]] - `contains` [EXTRACTED]
 - [[metamorphose()]] - `calls` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[morts-vivants.js]] - `imports_from` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[tickMortsVivants()]] - `calls` [EXTRACTED]
 - [[validVariant()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemsjs

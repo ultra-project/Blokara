@@ -1,18 +1,24 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "BookScreen"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/BookScreen
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
+- [[dot-showSign()]] - `calls` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[dot-turn()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
+- [[leatherTexture()_1]] - `calls` [EXTRACTED]
+- [[paperTexture()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/BookScreen

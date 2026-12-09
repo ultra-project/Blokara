@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Mob.js"
+community: "ai.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/aijs
 ---
 
 # blockReader.js
@@ -46,5 +46,6 @@ tags:
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[specials.js]] - `imports_from` [EXTRACTED]
 - [[supports()]] - `contains` [EXTRACTED]
+- [[trident.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/aijs

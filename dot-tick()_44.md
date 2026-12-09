@@ -1,21 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "Simulation"
-location: "L280"
+community: "ai-merveilles.js"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/ai-merveillesjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-run()_1]] - `calls` [EXTRACTED]
-- [[dot-runRandom()]] - `calls` [EXTRACTED]
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-update()_31]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[SulfurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

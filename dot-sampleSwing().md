@@ -2,7 +2,7 @@
 source_file: "src/player/PlayerView.js"
 type: "code"
 community: "PlayerView.js"
-location: "L402"
+location: "L414"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .sampleSwing()
 
 ## Connections
-- [[dot-update()_36]] - `calls` [EXTRACTED]
+- [[dot-update()_39]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[ease()_1]] - `calls` [EXTRACTED]
 - [[swingBody()]] - `calls` [EXTRACTED]

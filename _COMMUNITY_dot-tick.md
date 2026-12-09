@@ -1,31 +1,29 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # .tick
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[dot-attach()_2]] - code - src/entity/PrimedDynamite.js
+- [[dot-attach()_4]] - code - src/entity/PrimedDynamite.js
 - [[dot-center()]] - code - src/entity/PrimedDynamite.js
-- [[dot-clear()_9]] - code - src/entity/EntityManager.js
 - [[dot-computePaths()]] - code - src/entity/EntityManager.js
-- [[dot-constructor()_124]] - code - src/entity/PrimedDynamite.js
-- [[dot-detach()_1]] - code - src/entity/PrimedDynamite.js
-- [[dot-detach()_2]] - code - src/entity/Vehicle.js
+- [[dot-constructor()_134]] - code - src/entity/PrimedDynamite.js
 - [[dot-detonate()]] - code - src/entity/PrimedDynamite.js
 - [[dot-position()_3]] - code - src/entity/PrimedDynamite.js
 - [[dot-primeDynamite()]] - code - src/entity/EntityManager.js
 - [[dot-push()]] - code - src/entity/PrimedDynamite.js
-- [[dot-render()_8]] - code - src/entity/PrimedDynamite.js
+- [[dot-render()_10]] - code - src/entity/PrimedDynamite.js
 - [[dot-separate()]] - code - src/entity/EntityManager.js
-- [[dot-sweep()_1]] - code - src/entity/EntityManager.js
-- [[dot-tick()_52]] - code - src/entity/EntityManager.js
-- [[dot-tick()_53]] - code - src/entity/PrimedDynamite.js
-- [[dot-update()_38]] - code - src/entity/EntityManager.js
+- [[dot-sweep()_2]] - code - src/entity/EntityManager.js
+- [[dot-tick()_54]] - code - src/entity/EntityManager.js
+- [[dot-tick()_55]] - code - src/entity/PrimedDynamite.js
+- [[dot-update()_41]] - code - src/entity/EntityManager.js
 - [[PrimedDynamite]] - code - src/entity/PrimedDynamite.js
+- [[fuseLook()]] - code - src/entity/PrimedDynamite.js
 - [[run()_5]] - code - tests/attelage.test.js
 - [[run()_6]] - code - tests/creatures-inventees.test.js
 - [[run()_7]] - code - tests/dragons.test.js
@@ -44,23 +42,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_EntityManager]]
-- 5 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_Vehicle.js]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_dynamite.test.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_ai.js]]
+- 10 edges to [[_COMMUNITY_EntityManager]]
+- 6 edges to [[_COMMUNITY_items.js]]
+- 4 edges to [[_COMMUNITY_dynamite.test.js]]
+- 3 edges to [[_COMMUNITY_Vehicle]]
+- 2 edges to [[_COMMUNITY_entity.test.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_Body]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_buildGoals]]
 - 1 edge to [[_COMMUNITY_profondeurs.js]]
-- 1 edge to [[_COMMUNITY_dot-spawnNether]]
-- 1 edge to [[_COMMUNITY_frame]]
-- 1 edge to [[_COMMUNITY_attelage.test.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_events.js]]
 
 ## Top bridge nodes
-- [[dot-tick()_52]] - degree 22, connects to 6 communities
-- [[dot-update()_38]] - degree 5, connects to 3 communities
-- [[PrimedDynamite]] - degree 12, connects to 2 communities
+- [[dot-tick()_54]] - degree 22, connects to 5 communities
+- [[PrimedDynamite]] - degree 12, connects to 3 communities
+- [[dot-update()_41]] - degree 5, connects to 3 communities
 - [[dot-primeDynamite()]] - degree 5, connects to 2 communities
-- [[dot-detach()_2]] - degree 3, connects to 2 communities
+- [[fuseLook()]] - degree 3, connects to 1 community

@@ -1,19 +1,17 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: ".restore"
-location: "L13"
+community: "Stats"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/Stats
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_39]] - `calls` [EXTRACTED]
-- [[dot-respawn()]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/Stats

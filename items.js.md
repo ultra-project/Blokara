@@ -95,6 +95,7 @@ tags:
 - [[throwables.test.js]] - `imports_from` [EXTRACTED]
 - [[tir.js]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
+- [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]

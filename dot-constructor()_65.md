@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "ai.js"
-location: "L78"
+community: "survie.test.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

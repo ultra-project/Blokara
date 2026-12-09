@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "mannequins.js"
-location: "L213"
+community: "blockAnimations.test.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/blockAnimationstestjs
 ---
 
 # .lightAt()
 
 ## Connections
-- [[dot-rigAt()]] - `calls` [EXTRACTED]
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

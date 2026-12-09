@@ -1,17 +1,23 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "blocks.js"
-location: "L23"
+community: "blockTextures.js"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blockTexturesjs
 ---
 
 # nearest()
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[crystalline()]] - `calls` [EXTRACTED]
+- [[facets()]] - `calls` [EXTRACTED]
+- [[nuggets()]] - `calls` [EXTRACTED]
+- [[reefStone()]] - `calls` [EXTRACTED]
+- [[torus()]] - `calls` [EXTRACTED]
+- [[wrapV()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-go()_1]] - `calls` [EXTRACTED]
 - [[dot-skipped()]] - `calls` [EXTRACTED]
-- [[dot-tick()_37]] - `calls` [EXTRACTED]
+- [[dot-tick()_43]] - `calls` [EXTRACTED]
 - [[CopperGolemGoal]] - `method` [EXTRACTED]
 - [[chestsAround()]] - `calls` [EXTRACTED]
 - [[isCopperChest()]] - `indirect_call` [INFERRED]

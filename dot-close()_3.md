@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L295"
+community: "BookScreen"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/BookScreen
 ---
 
 # .close()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
+- [[dot-onClose()_1]] - `calls` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/BookScreen

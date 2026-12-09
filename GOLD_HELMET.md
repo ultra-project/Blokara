@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "getItem"
+community: "items.js"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # GOLD_HELMET
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemsjs

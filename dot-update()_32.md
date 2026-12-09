@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "explosionFX.js"
-location: "L76"
+community: "blockTextures.js"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/blockTexturesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-update()_33]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

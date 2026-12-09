@@ -1,21 +1,20 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/ui/SkyClock.js"
 type: "code"
-community: "mannequins.js"
-location: "L101"
+community: "Hud.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/Hudjs
 ---
 
 # mix()
 
 ## Connections
-- [[dot-sawdust()]] - `calls` [EXTRACTED]
-- [[dot-splinters()]] - `calls` [EXTRACTED]
-- [[dot-updateDebris()]] - `calls` [EXTRACTED]
-- [[mannequins.js]] - `contains` [EXTRACTED]
-- [[woodCanvas()]] - `calls` [EXTRACTED]
+- [[SkyClock.js]] - `contains` [EXTRACTED]
+- [[hex()_1]] - `calls` [EXTRACTED]
+- [[lerp()]] - `calls` [EXTRACTED]
+- [[skyState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

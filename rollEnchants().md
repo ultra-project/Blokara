@@ -2,7 +2,7 @@
 source_file: "src/gameplay/enchanting.js"
 type: "code"
 community: "enchanting.js"
-location: "L91"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED

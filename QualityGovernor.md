@@ -1,24 +1,24 @@
 ---
 source_file: "src/render/Quality.js"
 type: "code"
-community: "frame"
+community: "Quality.js"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Qualityjs
 ---
 
 # QualityGovernor
 
 ## Connections
-- [[dot-constructor()_125]] - `method` [EXTRACTED]
-- [[dot-level()_1]] - `method` [EXTRACTED]
-- [[dot-reset()_5]] - `method` [EXTRACTED]
-- [[dot-step()_8]] - `method` [EXTRACTED]
-- [[dot-tick()_54]] - `method` [EXTRACTED]
+- [[dot-constructor()_2]] - `method` [EXTRACTED]
+- [[dot-level()]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `method` [EXTRACTED]
+- [[dot-step()]] - `method` [EXTRACTED]
+- [[dot-tick()]] - `method` [EXTRACTED]
 - [[Quality.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[quality.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

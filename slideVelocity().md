@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/rampes.js"
 type: "code"
-community: ".step"
+community: "Player.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/Playerjs
 ---
 
 # slideVelocity()
@@ -16,4 +16,4 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[rampes.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/Playerjs

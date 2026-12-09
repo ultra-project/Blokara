@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L626"
+community: "ParticlePool"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/ParticlePool
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/ParticlePool

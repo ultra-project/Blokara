@@ -12,7 +12,7 @@ tags:
 # squelette_marais()
 
 ## Connections
-- [[lum()_1]] - `calls` [EXTRACTED]
+- [[lum()]] - `calls` [EXTRACTED]
 - [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()_1]] - `calls` [EXTRACTED]

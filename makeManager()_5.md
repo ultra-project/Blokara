@@ -1,12 +1,12 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/creatures-lot6c.test.js"
 type: "code"
-community: "attelage.test.js"
-location: "L36"
+community: "mannequin.test.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/mannequintestjs
 ---
 
 # makeManager()
@@ -14,8 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[Inventory]] - `calls` [EXTRACTED]
-- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[creatures-lot6c.test.js]] - `contains` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
-- [[makeWorld()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/mannequintestjs

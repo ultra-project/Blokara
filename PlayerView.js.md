@@ -24,6 +24,7 @@ tags:
 - [[GRIP_ROT]] - `contains` [EXTRACTED]
 - [[NOT_WIELDED]] - `contains` [EXTRACTED]
 - [[PlayerView]] - `contains` [EXTRACTED]
+- [[SPEAR_POSE]] - `contains` [EXTRACTED]
 - [[SWING_KIND]] - `imports` [EXTRACTED]
 - [[SWING_TIMES]] - `imports` [EXTRACTED]
 - [[Spring]] - `imports` [EXTRACTED]

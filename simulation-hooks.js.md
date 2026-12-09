@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "behaviors.js"
+community: "simulation-hooks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/simulation-hooksjs
 ---
 
 # simulation-hooks.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
 - [[BAMBOO_SOILS]] - `contains` [EXTRACTED]
 - [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[caneCanStay()]] - `indirect_call` [INFERRED]
 - [[context]] - `contains` [EXTRACTED]
 - [[crafting.js]] - `imports_from` [EXTRACTED]
-- [[currentPlayer()]] - `contains` [EXTRACTED]
+- [[currentPlayer()_1]] - `contains` [EXTRACTED]
 - [[dayTicks()]] - `contains` [EXTRACTED]
 - [[destroy()]] - `contains` [EXTRACTED]
 - [[dropsOf()]] - `contains` [EXTRACTED]
@@ -58,7 +58,7 @@ tags:
 - [[isMoist()]] - `contains` [EXTRACTED]
 - [[isSolid()]] - `imports` [EXTRACTED]
 - [[isWater()]] - `imports` [EXTRACTED]
-- [[keyAt()]] - `contains` [EXTRACTED]
+- [[keyAt()_1]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[matureBonus()]] - `contains` [EXTRACTED]
 - [[mobilier.js]] - `imports_from` [EXTRACTED]
@@ -89,4 +89,4 @@ tags:
 - [[waterBeside()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

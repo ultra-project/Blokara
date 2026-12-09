@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "saplings.js"
+community: "asie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/saplingsjs
+  - community/asietestjs
 ---
 
 # saplings.js
@@ -36,4 +36,4 @@ tags:
 - [[withState()]] - `imports` [EXTRACTED]
 - [[worldIO()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/saplingsjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

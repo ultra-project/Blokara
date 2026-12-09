@@ -1,25 +1,17 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "Weather.js"
-location: "L631"
+community: "SurvivalHud"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/SurvivalHud
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyAtmosphere()]] - `calls` [EXTRACTED]
-- [[dot-heightAt()]] - `calls` [EXTRACTED]
-- [[dot-impact()]] - `calls` [EXTRACTED]
-- [[dot-measureOpen()]] - `calls` [EXTRACTED]
-- [[dot-precipAt()]] - `calls` [EXTRACTED]
-- [[dot-splash()_2]] - `calls` [EXTRACTED]
-- [[dot-updateHeights()]] - `calls` [EXTRACTED]
-- [[dot-updatePrecip()]] - `calls` [EXTRACTED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/SurvivalHud

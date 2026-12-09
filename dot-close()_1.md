@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "TradeScreen.js"
-location: "L142"
+community: "Options.js"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TradeScreenjs
+  - community/Optionsjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_13]] - `calls` [EXTRACTED]
-- [[dot-onClose()_1]] - `calls` [EXTRACTED]
-- [[dot-trade()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[dot-constructor()_1]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TradeScreenjs
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

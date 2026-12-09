@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".addExhaustion"
-location: "L1040"
+community: "enchanting.js"
+location: "L1043"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/addExhaustion
+  - community/enchantingjs
 ---
 
 # .attackEntity()
@@ -17,6 +17,8 @@ tags:
 - [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[bonusDamage()]] - `calls` [EXTRACTED]
+- [[isSmash()]] - `calls` [EXTRACTED]
+- [[smash()]] - `calls` [EXTRACTED]
 - [[strengthBonus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/addExhaustion
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

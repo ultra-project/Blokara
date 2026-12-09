@@ -1,17 +1,17 @@
 ---
-source_file: "tests/rampes.test.js"
+source_file: "tests/hitbox.test.js"
 type: "code"
-community: "items.js"
-location: "L6"
+community: "behaviors.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/behaviorsjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[rampes.test.js]] - `contains` [EXTRACTED]
+- [[hitbox.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

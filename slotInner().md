@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "maxStack"
+community: "InventoryScreen.js"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/maxStack
+  - community/InventoryScreenjs
 ---
 
 # slotInner()
 
 ## Connections
-- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [EXTRACTED]
 - [[dot-renderCursor()]] - `calls` [EXTRACTED]
 - [[dot-renderHotbar()]] - `calls` [EXTRACTED]
 - [[Hud.js]] - `imports` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[isBundle()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/maxStack
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

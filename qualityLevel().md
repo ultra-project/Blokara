@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "frame"
-location: "L165"
+community: "Quality.js"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Qualityjs
 ---
 
 # qualityLevel()
@@ -19,4 +19,4 @@ tags:
 - [[main.js]] - `indirect_call` [INFERRED]
 - [[options_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

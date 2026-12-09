@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/weather.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Weather.js"
-location: "L158"
+community: "Mob"
+location: "L1148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weatherjs
+  - community/Mob
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_5]] - `calls` [INFERRED]
-- [[WeatherState]] - `method` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weatherjs
+#graphify/code #graphify/EXTRACTED #community/Mob

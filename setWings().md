@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "armorModel.js"
+community: "mannequins.js"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/armorModeljs
+  - community/mannequinsjs
 ---
 
 # setWings()
@@ -17,4 +17,4 @@ tags:
 - [[armorModel.js]] - `contains` [EXTRACTED]
 - [[buildWings()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/armorModeljs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -9,7 +9,7 @@ members: 3
 
 ## Members
 - [[CLAUDE]] - document - CLAUDE.md
-- [[Obsidian]] - document - CLAUDE.md
+- [[Obsidian_1]] - document - CLAUDE.md
 - [[graphify]] - document - CLAUDE.md
 
 ## Live Query (requires Dataview plugin)

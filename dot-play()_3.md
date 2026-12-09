@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "StationAnimations"
+community: "stationAnimations.js"
 location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/stationAnimationsjs
 ---
 
 # .play()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-build()_8]] - `calls` [EXTRACTED]
 - [[dot-closed()]] - `calls` [EXTRACTED]
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[dot-near()_5]] - `calls` [EXTRACTED]
+- [[dot-finish()_6]] - `calls` [EXTRACTED]
+- [[dot-near()_7]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 - [[animatedStation()]] - `calls` [EXTRACTED]
 - [[stationFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "explosionFX.js"
-location: "L99"
+community: "workbenchAnimations.js"
+location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/workbenchAnimationsjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_7]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

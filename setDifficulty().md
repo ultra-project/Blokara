@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "main.js"
-location: "L610"
+location: "L618"
 tags:
   - graphify/code
   - graphify/INFERRED

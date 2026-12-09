@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".updateTarget"
-location: "L1273"
+community: "Player.js"
+location: "L1284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateTarget
+  - community/Playerjs
 ---
 
 # outlineBoxes()
@@ -16,4 +16,4 @@ tags:
 - [[outlineGeometry()]] - `calls` [EXTRACTED]
 - [[unionBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateTarget
+#graphify/code #graphify/EXTRACTED #community/Playerjs

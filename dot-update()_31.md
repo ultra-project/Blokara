@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/render/Clouds.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "blockTextures.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/blockTexturesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_44]] - `calls` [EXTRACTED]
-- [[dot-update()_15]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[Clouds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,21 +1,17 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "tests/entity.test.js"
 type: "code"
-community: "enchantTable.js"
-location: "L53"
+community: "entity.test.js"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/entitytestjs
 ---
 
 # seeded()
 
 ## Connections
-- [[coverTexture()]] - `calls` [EXTRACTED]
-- [[edgeTexture()]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[pageTexture()]] - `calls` [EXTRACTED]
-- [[sigilTexture()]] - `calls` [EXTRACTED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

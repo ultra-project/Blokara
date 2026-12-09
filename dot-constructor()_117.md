@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "ChunkWriter"
-location: "L60"
+community: "explosionFX.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

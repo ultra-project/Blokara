@@ -8,11 +8,11 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[dot-clear()_1]] - code - src/render/particles.js
-- [[dot-constructor()_43]] - code - src/render/particles.js
-- [[dot-constructor()_44]] - code - src/render/particles.js
+- [[dot-clear()_2]] - code - src/render/particles.js
+- [[dot-constructor()_46]] - code - src/render/particles.js
+- [[dot-constructor()_47]] - code - src/render/particles.js
 - [[dot-kill()]] - code - src/render/particles.js
-- [[dot-update()_14]] - code - src/render/particles.js
+- [[dot-update()_12]] - code - src/render/particles.js
 - [[ParticlePool]] - code - src/render/particles.js
 
 ## Live Query (requires Dataview plugin)
@@ -29,4 +29,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[ParticlePool]] - degree 8, connects to 3 communities
-- [[dot-constructor()_44]] - degree 2, connects to 1 community
+- [[dot-constructor()_47]] - degree 2, connects to 1 community

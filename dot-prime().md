@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "heldItem.js"
+community: "TreeFalls"
 location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/TreeFalls
 ---
 
 # .prime()
 
 ## Connections
-- [[dot-warmObjects()_1]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_6]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

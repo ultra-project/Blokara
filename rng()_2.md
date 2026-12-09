@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "texTile"
-location: "L31"
+community: "items/icons.js"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/texTile
+  - community/items/iconsjs
 ---
 
 # rng()
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[texTile()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[spritePixels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/texTile
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

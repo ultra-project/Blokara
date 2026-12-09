@@ -1,20 +1,21 @@
 ---
-source_file: "tests/coffres.test.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "blocks.js"
-location: "L19"
+community: "chestAnimations.js"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/chestAnimationsjs
 ---
 
 # meshOne()
 
 ## Connections
+- [[dot-build()_8]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
-- [[coffres.test.js]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
-- [[setChestOpenMeshing()]] - `calls` [EXTRACTED]
+- [[stationAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

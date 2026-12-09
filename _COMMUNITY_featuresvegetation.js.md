@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 23
 ---
 
 # features/vegetation.js
 
-**Members:** 27 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[AMETHYST]] - code - src/world/features/vegetation.js
@@ -29,11 +29,7 @@ members: 27
 - [[VINE_N]] - code - src/world/features/vegetation.js
 - [[VINE_S]] - code - src/world/features/vegetation.js
 - [[VINE_W]] - code - src/world/features/vegetation.js
-- [[decorateCaves()]] - code - src/world/features/vegetation.js
-- [[decorateSulfur()]] - code - src/world/features/vegetation.js
 - [[featuresvegetation.js]] - code - src/world/features/vegetation.js
-- [[placeVegetation()]] - code - src/world/features/vegetation.js
-- [[upper()]] - code - src/world/features/vegetation.js
 - [[veg()]] - code - src/world/features/vegetation.js
 
 ## Live Query (requires Dataview plugin)
@@ -44,17 +40,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 10 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_blockIndex]]
-- 3 edges to [[_COMMUNITY_TerrainGenerator]]
-- 1 edge to [[_COMMUNITY_Weather.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 8 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_pyramides.test.js]]
+- 1 edge to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
 - 1 edge to [[_COMMUNITY_citadelle.js]]
 
 ## Top bridge nodes
 - [[featuresvegetation.js]] - degree 41, connects to 6 communities
-- [[decorateCaves()]] - degree 7, connects to 4 communities
-- [[placeVegetation()]] - degree 7, connects to 4 communities
-- [[decorateSulfur()]] - degree 5, connects to 3 communities
-- [[upper()]] - degree 4, connects to 1 community

@@ -1,26 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: ".damage"
-location: "L26"
+community: "Options.js"
+location: "L157"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/damage
+  - graphify/EXTRACTED
+  - community/Optionsjs
 ---
 
 # .set()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-damage()]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()_3]] - `calls` [INFERRED]
+- [[Options]] - `method` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/damage
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

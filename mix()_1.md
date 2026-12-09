@@ -1,26 +1,18 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "blockTextures.js"
-location: "L26"
+community: "heldItem.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/heldItemjs
 ---
 
 # mix()
 
 ## Connections
-- [[baleSide()]] - `calls` [EXTRACTED]
-- [[blockTextures.js]] - `contains` [EXTRACTED]
-- [[comb()]] - `calls` [EXTRACTED]
-- [[deadCoral()]] - `calls` [EXTRACTED]
-- [[hiveTop()]] - `calls` [EXTRACTED]
-- [[jelly()]] - `calls` [EXTRACTED]
-- [[marble()]] - `calls` [EXTRACTED]
-- [[nestFront()]] - `calls` [EXTRACTED]
-- [[ramp()]] - `calls` [EXTRACTED]
-- [[sponge()]] - `calls` [EXTRACTED]
+- [[material()]] - `calls` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

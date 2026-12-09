@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
-location: "L1109"
+community: "Player"
+location: "L1114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/Player
 ---
 
 # .damage()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
 - [[dot-changed()]] - `calls` [INFERRED]
-- [[dot-damage()_1]] - `calls` [INFERRED]
+- [[dot-damage()_2]] - `calls` [INFERRED]
 - [[dot-die()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [INFERRED]
+- [[dot-get()_2]] - `calls` [INFERRED]
 - [[dot-onHurt()]] - `calls` [EXTRACTED]
-- [[dot-set()]] - `calls` [INFERRED]
+- [[dot-set()_5]] - `calls` [INFERRED]
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
 - [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[reduceDamage()]] - `calls` [EXTRACTED]
 - [[shieldBlocks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/Player

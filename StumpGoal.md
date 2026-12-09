@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "ai-profondeurs.js"
+community: "Mob.js"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-profondeursjs
+  - community/Mobjs
 ---
 
 # StumpGoal
 
 ## Connections
-- [[dot-stop()_20]] - `method` [EXTRACTED]
+- [[dot-stop()_18]] - `method` [EXTRACTED]
 - [[dot-tick()_27]] - `method` [EXTRACTED]
 - [[MeleeGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[buildGoals()]] - `calls` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-profondeursjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

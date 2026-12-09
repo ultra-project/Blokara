@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "portal.js"
-location: "L210"
+community: "blockDecor.js"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/blockDecorjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[setPortalOpener()]] - `calls` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

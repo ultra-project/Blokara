@@ -1,8 +1,8 @@
 ---
-source_file: "tests/blocs.test.js"
+source_file: "tests/inventes.test.js"
 type: "code"
 community: "blocs.test.js"
-location: "L27"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # memoryWorld()
 
 ## Connections
-- [[blocs.test.js]] - `contains` [EXTRACTED]
+- [[inventes.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blocstestjs

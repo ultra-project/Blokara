@@ -1,19 +1,22 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "rand"
-location: "L146"
+community: "AchievementsView.js"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/AchievementsViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[dot-add()_2]] - `calls` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
+- [[blockKey()]] - `calls` [EXTRACTED]
+- [[isHostile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

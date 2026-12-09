@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "frame"
-location: "L654"
+community: "Quality.js"
+location: "L662"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Qualityjs
 ---
 
 # options
@@ -20,4 +20,4 @@ tags:
 - [[qualityLevel()]] - `calls` [EXTRACTED]
 - [[renderDistanceFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

@@ -116,7 +116,7 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[validVariant()]] - `imports` [EXTRACTED]
 - [[wearsGold()]] - `imports` [EXTRACTED]
-- [[weather.js]] - `imports_from` [EXTRACTED]
+- [[weather.js_1]] - `imports_from` [EXTRACTED]
 - [[weatherRef]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/render/PostFX.js"
 type: "code"
-community: "Vehicle.js"
-location: "L381"
+community: "PostFX"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/PostFX
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_38]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
-- [[wrap()]] - `calls` [EXTRACTED]
+- [[PostFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/PostFX

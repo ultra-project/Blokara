@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: ".tick"
-location: "L18"
+community: "StationAnimations"
+location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/StationAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

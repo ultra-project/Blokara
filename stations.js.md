@@ -20,7 +20,7 @@ tags:
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[MATERIALS]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
-- [[RECIPES_1]] - `imports` [EXTRACTED]
+- [[RECIPES]] - `imports` [EXTRACTED]
 - [[STATIONS]] - `contains` [EXTRACTED]
 - [[anvilResult()]] - `contains` [EXTRACTED]
 - [[applyBook()]] - `imports` [EXTRACTED]
@@ -45,6 +45,7 @@ tags:
 - [[stationOf()]] - `contains` [EXTRACTED]
 - [[stonecutterOutputs()]] - `contains` [EXTRACTED]
 - [[takeFrom()]] - `contains` [EXTRACTED]
+- [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
 - [[xpOf()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/stationsjs

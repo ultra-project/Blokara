@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6d.test.js"
 type: "code"
-community: "getItem"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # creatures-lot6d.test.js
@@ -41,7 +41,7 @@ tags:
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_2]] - `contains` [EXTRACTED]
+- [[makeManager()_6]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pendingShots()]] - `imports` [EXTRACTED]
 - [[pickHostileType()]] - `imports` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[vibrate()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemsjs

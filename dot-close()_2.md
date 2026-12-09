@@ -1,20 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "Chat"
-location: "L38"
+community: "shellBoxes.js"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/shellBoxesjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_26]] - `calls` [EXTRACTED]
-- [[dot-onClose()_2]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

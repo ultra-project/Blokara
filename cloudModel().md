@@ -12,7 +12,7 @@ tags:
 # cloudModel()
 
 ## Connections
-- [[grain()]] - `calls` [EXTRACTED]
+- [[grain()_1]] - `calls` [EXTRACTED]
 - [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[mul()_1]] - `calls` [EXTRACTED]

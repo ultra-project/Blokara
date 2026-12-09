@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AudioEngine.js]] - `imports_from` [EXTRACTED]
-- [[CATEGORIES]] - `contains` [EXTRACTED]
+- [[CATEGORIES_1]] - `contains` [EXTRACTED]
 - [[DEFAULT_VOLUMES]] - `contains` [EXTRACTED]
 - [[STORAGE_KEY]] - `contains` [EXTRACTED]
 - [[VolumeSettings]] - `contains` [EXTRACTED]

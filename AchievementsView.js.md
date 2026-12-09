@@ -12,7 +12,7 @@ tags:
 # AchievementsView.js
 
 ## Connections
-- [[ACHIEVEMENTS_1]] - `imports` [EXTRACTED]
+- [[ACHIEVEMENTS_2]] - `imports` [EXTRACTED]
 - [[ACH_BY_ID]] - `imports` [EXTRACTED]
 - [[ACH_CATEGORIES]] - `imports` [EXTRACTED]
 - [[AchievementToast]] - `contains` [EXTRACTED]
@@ -26,14 +26,14 @@ tags:
 - [[bricks()]] - `contains` [EXTRACTED]
 - [[cardHtml()]] - `contains` [EXTRACTED]
 - [[dateFmt()]] - `contains` [EXTRACTED]
-- [[easeOut()]] - `contains` [EXTRACTED]
-- [[escapeHtml()]] - `contains` [EXTRACTED]
+- [[easeOut()_1]] - `contains` [EXTRACTED]
+- [[escapeHtml()_2]] - `contains` [EXTRACTED]
 - [[fmt()]] - `contains` [EXTRACTED]
 - [[icon()]] - `imports` [EXTRACTED]
 - [[iconURL()]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
-- [[pick()]] - `contains` [EXTRACTED]
+- [[pick()_1]] - `contains` [EXTRACTED]
 - [[rand()]] - `contains` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 

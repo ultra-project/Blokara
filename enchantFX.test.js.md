@@ -1,12 +1,12 @@
 ---
 source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "enchantTable.js"
+community: "enchantFX.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/enchantFXtestjs
 ---
 
 # enchantFX.test.js
@@ -24,7 +24,7 @@ tags:
 - [[buildEnchantBook()]] - `imports` [EXTRACTED]
 - [[enchantGlint.js]] - `imports_from` [EXTRACTED]
 - [[enchantTable.js]] - `imports_from` [EXTRACTED]
-- [[fakeWorld()_5]] - `contains` [EXTRACTED]
+- [[fakeWorld()_1]] - `contains` [EXTRACTED]
 - [[isEnchanted()]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
 - [[poseEnchantBook()]] - `imports` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[removeGlint()]] - `imports` [EXTRACTED]
 - [[rune()]] - `imports` [EXTRACTED]
-- [[setup()_3]] - `contains` [EXTRACTED]
+- [[setup()_1]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/enchantFXtestjs

@@ -30,9 +30,11 @@ tags:
 - [[buildChunkMesh()]] - `imports` [EXTRACTED]
 - [[buildHeldItem()]] - `contains` [EXTRACTED]
 - [[buildTerrainBlock()]] - `contains` [EXTRACTED]
+- [[buildTrident()]] - `imports` [EXTRACTED]
 - [[chestAnimations.js]] - `imports_from` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[disposeHeldItem()]] - `contains` [EXTRACTED]
+- [[disposeTrident()]] - `imports` [EXTRACTED]
 - [[faceTexture()]] - `contains` [EXTRACTED]
 - [[faceTextures]] - `contains` [EXTRACTED]
 - [[flatGeometry()]] - `contains` [EXTRACTED]
@@ -55,6 +57,7 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintHeldItem()]] - `contains` [EXTRACTED]
 - [[treeFall.js]] - `imports_from` [EXTRACTED]
+- [[tridentModel.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/heldItemjs

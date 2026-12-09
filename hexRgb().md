@@ -12,7 +12,7 @@ tags:
 # hexRgb()
 
 ## Connections
-- [[dot-arrowEffect()_1]] - `calls` [EXTRACTED]
+- [[dot-arrowEffect()]] - `calls` [EXTRACTED]
 - [[dot-arrowTrail()]] - `calls` [EXTRACTED]
 - [[dot-bundleEmpty()]] - `calls` [EXTRACTED]
 - [[dot-metamorph()]] - `calls` [EXTRACTED]
