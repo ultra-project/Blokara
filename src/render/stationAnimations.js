@@ -13,6 +13,11 @@
 //    de runes et file vers le joueur. Une enclume usée jusqu'à casser éclate en morceaux (shatter).
 //  - Meule : la manivelle lance la roue, l'objet est plaqué contre le grès dans une gerbe d'étincelles,
 //    ses enchantements s'arrachent en runes violettes et retombent en perles d'expérience.
+//  - Alambic (potion prête) : la cucurbite tremble et bouillonne, le chapiteau saute dans un jet de
+//    vapeur, une goutte lumineuse file dans le col de cygne et tombe dans le ballon, les fioles scintillent.
+//    Pendant l'infusion, il bouillonne doucement (brewBubble).
+//  - Composteur : l'objet jeté tombe dans le bac en tournoyant ; feuilles et terre volent, et quand le
+//    compost est mûr, une couronne de poudre d'os scintille. Le vider fait jaillir la poudre d'os.
 //  - Tailleur de pierre : la lame dentée prend de la vitesse, la pierre glisse sur la table et passe
 //    sous la lame (éclats, poussière, étincelles), puis la pièce taillée saute vers le joueur.
 //
@@ -39,7 +44,11 @@ const PARTS = {
   anvil: {},
   grindstone: { wheel: ['gwheel', 'gcrank', 'gknob'] },
   stonecutter: { blade: ['sblade'] },
+  alembic: { dome: ['hdome'], flask: ['hflask'] },
+  composter: {},
 };
+/** Couleurs des trois fioles de l'alambic (comme la texture). */
+const VIAL_COLORS = [[0.85, 0.16, 0.3], [0.24, 0.42, 0.95], [0.36, 0.85, 0.3]];
 
 /** Poste animé (modèle des stationModels) d'un bloc, ou null. */
 export function animatedStation(num) {
@@ -175,6 +184,23 @@ export function stationFrame(def) {
     const S = f.hammerScale;
     f.pivots.hammer = [f.face[0] - (ff.head[0] - pv[0]) * S, f.face[1] + 0.035 - (ff.head[1] - pv[1]) * S, f.face[2] - (ff.head[2] - pv[2]) * S];
     f.axes.hammer = ff.axes.hammer;
+  } else if (model === 'alembic') {
+    const d = boxesOf(def, 'hdome')[0];
+    f.pivots.dome = [(d[0] + d[3]) / 2, d[1], (d[2] + d[5]) / 2];
+    const fl = boxesOf(def, 'hflask')[0];
+    f.pivots.flask = [(fl[0] + fl[3]) / 2, fl[1], (fl[2] + fl[5]) / 2];
+    f.flaskTop = [(fl[0] + fl[3]) / 2, fl[4], (fl[2] + fl[5]) / 2];
+    f.domeTop = [(d[0] + d[3]) / 2, boxesOf(def, 'hdome')[1][4], (d[2] + d[5]) / 2];
+    // Col de cygne : du haut du chapiteau au ballon, par le milieu de chaque tronçon.
+    const neck = boxesOf(def, 'hneck');
+    const up = neck[0], across = neck[1], down = neck[2];
+    const mid = (b) => [(b[0] + b[3]) / 2, (b[1] + b[4]) / 2, (b[2] + b[5]) / 2];
+    const a = mid(across), dn = mid(down);
+    f.neck = [[mid(up)[0], up[1], mid(up)[2]], [mid(up)[0], a[1], mid(up)[2]], [dn[0], a[1], dn[2]], [dn[0], down[1], dn[2]]];
+    f.vials = boxesOf(def, 'hvial').map((b) => [(b[0] + b[3]) / 2, b[4], (b[2] + b[5]) / 2]);
+  } else if (model === 'composter') {
+    const fill = modelBoxes(def).find((b) => b[6] === 'cfill' || b[6] === 'cready');
+    f.fill = fill ? fill[4] : 1 / 16;
   } else if (model === 'grindstone' || model === 'stonecutter') {
     const name = model === 'grindstone' ? 'gwheel' : 'sblade';
     const part = model === 'grindstone' ? 'wheel' : 'blade';
@@ -258,7 +284,10 @@ export const GRIND = { spinUp: 0.4, runes: [0.55, 1.6], xp: 1.7, release: 1.95, 
 /** Tailleur : course de la pierre sous la lame, envol. */
 export const SAW = { feed: [0.35, 1.55], pop: 1.6, fly: 1.95, end: 2.4 };
 
-const DURATION = { smithing: FORGE.end, cartography: 2.4, fletching: 1.9, loom: 2.3, anvil: ANVIL.end, grindstone: GRIND.end, stonecutter: SAW.end, shatter: 1.7 };
+/** Alambic : pression, chapiteau qui saute, goutte dans le col, fioles qui scintillent. */
+export const BREW = { pop: 0.9, drop: [1.0, 1.65], sparkle: 1.8, end: 2.6 };
+
+const DURATION = { alembic: BREW.end, toss: 0.9, smithing: FORGE.end, cartography: 2.4, fletching: 1.9, loom: 2.3, anvil: ANVIL.end, grindstone: GRIND.end, stonecutter: SAW.end, shatter: 1.7 };
 /** Postes qui jouent leur animation à la fermeture de l'écran (sortie prise pendant qu'il était ouvert). */
 const ON_CLOSE = /^(table_forge|enclume|enclume_ebrechee|enclume_endommagee|meule|tailleur_pierre)$/;
 
@@ -366,7 +395,7 @@ export class StationAnimations {
       holder.add(pivot);
       parts[name] = { pivot, base: pv };
     }
-    const HALO = { smithing: [1, 0.55, 0.2], cartography: [1, 0.82, 0.4], anvil: [1, 0.7, 0.3], grindstone: [0.75, 0.45, 1], stonecutter: [1, 0.95, 0.85] };
+    const HALO = { smithing: [1, 0.55, 0.2], cartography: [1, 0.82, 0.4], anvil: [1, 0.7, 0.3], grindstone: [0.75, 0.45, 1], stonecutter: [1, 0.95, 0.85], alembic: [1, 0.7, 0.3] };
     const haloMat = haloMaterial(HALO[r.model] ?? [1, 0.95, 0.8]);
     const glow = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 0.8), haloMat);
     glow.rotation.x = -Math.PI / 2;
@@ -774,13 +803,168 @@ export class StationAnimations {
     }
   }
 
+  stepAlembic(r) {
+    const F = r.frame, t = r.t, P = this.particles;
+    const X = r.x, Y = r.y, Z = r.z;
+    // Pression : la cucurbite tremble de plus en plus, les fioles bouillonnent.
+    if (t < BREW.pop && Math.random() < 0.25 + t * 0.5) r.squashVel += (Math.random() - 0.5) * 0.9 * (0.3 + t);
+    if (P && t < BREW.sparkle + 0.3 && Math.random() < 0.6) {
+      const i = Math.floor(Math.random() * F.vials.length), v = F.vials[i], c = VIAL_COLORS[i % 3];
+      P.pool.spawn(X + v[0] + (Math.random() - 0.5) * 0.06, Y + v[1] + 0.1, Z + v[2] + (Math.random() - 0.5) * 0.06, (Math.random() - 0.5) * 0.1, 0.35 + Math.random() * 0.3, (Math.random() - 0.5) * 0.1,
+        0.6 + Math.random() * 0.4, 0.035 + Math.random() * 0.03, c[0], c[1], c[2], 0.9, SHAPE.BUBBLE, -0.4, 1.5, FLAG.FADE);
+    }
+    if (P && t < BREW.pop && Math.random() < 0.3) {
+      // Filets de vapeur à la jointure du chapiteau.
+      const d = F.pivots.dome, a = Math.random() * Math.PI * 2;
+      P.pool.spawn(X + d[0] + Math.cos(a) * 0.17, Y + d[1], Z + d[2] + Math.sin(a) * 0.17, Math.cos(a) * 0.3, 0.4, Math.sin(a) * 0.3, 0.5, 0.04, 0.94, 0.95, 0.96, 0.7, SHAPE.SQUARE, -0.3, 2, FLAG.FADE);
+    }
+    if (this.once(r, 'boil', 0.01)) this.events?.emit('brew:boil', { x: X + 0.5, y: Y + 0.6, z: Z + 0.5 });
+    // Le chapiteau saute dans un jet de vapeur.
+    const k = t - BREW.pop;
+    r.pose.dome = { lift: k > 0 ? Math.max(0, Math.sin(Math.min(1, k / 0.45) * Math.PI)) * 0.14 : 0 };
+    if (this.once(r, 'pop', BREW.pop)) {
+      const d = F.domeTop;
+      this.events?.emit('brew:pop', { x: X + d[0], y: Y + d[1], z: Z + d[2] });
+      r.squashVel -= 1.6;
+      if (P) {
+        for (let n = 0; n < 30; n++) {
+          const a = Math.random() * Math.PI * 2, sp = 0.3 + Math.random() * 0.6;
+          P.pool.spawn(X + d[0], Y + d[1] - 0.1, Z + d[2], Math.cos(a) * sp, 1.2 + Math.random() * 1.6, Math.sin(a) * sp, 0.8 + Math.random() * 0.8, 0.07 + Math.random() * 0.07,
+            0.95, 0.96, 0.97, 0.85, SHAPE.SQUARE, -0.5, 1.6, FLAG.FADE);
+        }
+      }
+      this.squareRing(X + d[0], Y + d[1] - 0.12, Z + d[2], 24, 1.3, [1, 0.8, 0.45], 0.035, 0.4);
+    }
+    // Goutte lumineuse dans le col de cygne, puis dans le ballon.
+    if (P && t > BREW.drop[0] && t < BREW.drop[1]) {
+      const u = (t - BREW.drop[0]) / (BREW.drop[1] - BREW.drop[0]);
+      const pts = [...F.neck, F.flaskTop];
+      const seg = Math.min(pts.length - 2, Math.floor(u * (pts.length - 1))), f = u * (pts.length - 1) - seg;
+      const a = pts[seg], b = pts[seg + 1];
+      const p = [X + a[0] + (b[0] - a[0]) * f, Y + a[1] + (b[1] - a[1]) * f, Z + a[2] + (b[2] - a[2]) * f];
+      P.pool.spawn(p[0], p[1], p[2], 0, 0, 0, 0.35, 0.06, 1, 0.75, 0.3, 1, SHAPE.GLOW, 0, 0, FLAG.FADE | FLAG.SHRINK);
+      P.pool.spawn(p[0], p[1], p[2], 0, 0, 0, 0.18, 0.035, 1, 1, 0.85, 1, SHAPE.GLOW, 0, 0, FLAG.FADE);
+    }
+    if (this.once(r, 'drip', BREW.drop[1])) {
+      const fl = F.flaskTop;
+      this.events?.emit('brew:drip', { x: X + fl[0], y: Y + fl[1], z: Z + fl[2] });
+      this.spark(X + fl[0], Y + fl[1], Z + fl[2], 18, 0.9, [1, 0.75, 0.3], 0.04, -2, 0.6);
+      r.pose.flask = { scaleY: 1 };
+      r.flaskHit = t;
+    }
+    if (r.flaskHit !== undefined) {
+      const e = t - r.flaskHit;
+      r.pose.flask = { scaleY: 1 + Math.sin(Math.min(1, e / 0.3) * Math.PI) * 0.18 * Math.exp(-e * 3) };
+    }
+    // Les fioles scintillent, chacune de sa couleur.
+    if (this.once(r, 'sparkle', BREW.sparkle)) {
+      this.events?.emit('brew:sparkle', { x: X + 0.5, y: Y + 0.5, z: Z + 0.5 });
+      F.vials.forEach((v, i) => {
+        const c = VIAL_COLORS[i % 3];
+        this.spark(X + v[0], Y + v[1] + 0.05, Z + v[2], 12, 0.7, c, 0.045, -0.6, 0.9);
+        this.squareRing(X + v[0], Y + v[1] + 0.02, Z + v[2], 12, 0.7, c, 0.03, 0.35);
+      });
+    }
+  }
+
+  /** Infusion en cours : quelques bulles dans le ballon, un filet de vapeur au chapiteau. */
+  brewBubble({ x, y, z }) {
+    const P = this.particles;
+    const num = this.world.getBlock?.(x, y, z);
+    const def = BLOCK_DEFS[num];
+    if (!P || def?.model !== 'alembic' || !this.near(x, y, z)) return;
+    if (this.runs.some((r) => r.x === x && r.y === y && r.z === z && r.state === 'run')) return;
+    const F = stationFrame(def);
+    for (let n = 0; n < 3; n++) {
+      P.pool.spawn(x + F.flaskTop[0] + (Math.random() - 0.5) * 0.05, y + F.flaskTop[1] - 0.05, z + F.flaskTop[2] + (Math.random() - 0.5) * 0.05, 0, 0.25 + Math.random() * 0.2, 0,
+        0.5, 0.025 + Math.random() * 0.02, 1, 0.8, 0.4, 0.9, SHAPE.BUBBLE, -0.2, 1, FLAG.FADE);
+    }
+    const d = F.domeTop;
+    P.pool.spawn(x + d[0], y + d[1], z + d[2], (Math.random() - 0.5) * 0.1, 0.35, (Math.random() - 0.5) * 0.1, 1.1, 0.05, 0.95, 0.95, 0.97, 0.5, SHAPE.SOFT, -0.2, 1.2, FLAG.FADE);
+    this.events?.emit('brew:bubbling', { x: x + 0.5, y: y + 0.6, z: z + 0.5 });
+  }
+
+  /** Objet jeté dans le composteur (result : 'added', 'full', 'missed'). */
+  toss({ id, x, y, z, compost }) {
+    const num = this.world.getBlock?.(x, y, z);
+    const def = BLOCK_DEFS[num];
+    if (!this.enabled || def?.model !== 'composter' || !this.near(x, y, z)) return null;
+    const r = { x, y, z, num, model: 'toss', state: 'run', t: 0, frame: stationFrame(def), pose: {}, squash: 0, squashVel: 0, fired: new Set(), result: compost, spin: Math.random() * 6 };
+    if (this.scene && id) {
+      const held = buildHeldItem(id);
+      if (held.kind !== 'none') {
+        const root = new THREE.Group();
+        held.group.traverse((o) => { o.castShadow = false; });
+        root.add(held.group);
+        root.position.set(x, y, z);
+        this.scene.add(root);
+        r.mesh = { root, inner: root, holder: root, parts: {}, geos: [], glow: null, haloMat: null, hot: null, items: [{ held, i: 0, base: held.kind === 'block' ? 0.22 : 0.38 }], hammer: null };
+        this.light(r);
+      } else disposeHeldItem(held);
+    }
+    this.runs.push(r);
+    return r;
+  }
+
+  stepToss(r) {
+    const t = r.t, F = r.frame, P = this.particles;
+    const land = 0.32;
+    const it = r.mesh?.items[0];
+    if (it) {
+      const g = it.held.group;
+      const k = Math.min(1, t / land);
+      const yTop = 1.45, yEnd = F.fill + 0.06;
+      g.visible = t < land + 0.12;
+      g.position.set(0.5, yTop + (yEnd - yTop) * k * k, 0.5);
+      g.rotation.set(t * 9 + r.spin, t * 6, 0);
+      g.scale.setScalar(it.base * (t < land ? 1 : Math.max(0.001, 1 - (t - land) / 0.12)));
+    }
+    if (this.once(r, 'land', land)) {
+      const X = r.x + 0.5, Yf = r.y + F.fill + 0.05, Z = r.z + 0.5;
+      this.events?.emit('compost:fill', { x: X, y: Yf, z: Z, result: r.result });
+      if (P) {
+        const n = r.result === 'missed' ? 5 : 14;
+        for (let i = 0; i < n; i++) {
+          const a = Math.random() * Math.PI * 2, sp = 0.5 + Math.random() * 1.2;
+          const leaf = r.result !== 'missed' && Math.random() < 0.6;
+          const c = leaf ? [0.3 + Math.random() * 0.15, 0.5 + Math.random() * 0.2, 0.15] : [0.3, 0.2, 0.11];
+          P.pool.spawn(X + Math.cos(a) * 0.2, Yf, Z + Math.sin(a) * 0.2, Math.cos(a) * sp * 0.6, 1.4 + Math.random() * 1.4, Math.sin(a) * sp * 0.6,
+            0.7 + Math.random() * 0.4, 0.035 + Math.random() * 0.035, c[0], c[1], c[2], 1, SHAPE.SQUARE, 9, 0.8, FLAG.FADE | FLAG.COLLIDE);
+        }
+      }
+      if (r.result === 'full') {
+        this.squareRing(X, r.y + 1.02, Z, 32, 1.2, [0.98, 0.96, 0.9], 0.05, 0.5);
+        this.spark(X, r.y + 1.05, Z, 24, 1.1, [1, 0.98, 0.85], 0.05, -1.2, 0.9);
+        this.events?.emit('compost:ready', { x: X, y: r.y + 1, z: Z });
+      }
+    }
+  }
+
+  /** Composteur vidé : la poudre d'os jaillit en gerbe blanche. */
+  emptied({ key, x, y, z }) {
+    const P = this.particles;
+    if (key !== 'composteur' || !P || !this.near(x, y, z)) return;
+    for (let i = 0; i < 26; i++) {
+      const a = Math.random() * Math.PI * 2, sp = 0.4 + Math.random() * 1.1;
+      P.pool.spawn(x + 0.5, y + 0.9, z + 0.5, Math.cos(a) * sp, 2 + Math.random() * 1.8, Math.sin(a) * sp, 0.8 + Math.random() * 0.5, 0.04 + Math.random() * 0.04,
+        0.95, 0.94, 0.88, 1, SHAPE.SQUARE, 9, 0.6, FLAG.FADE | FLAG.COLLIDE);
+    }
+    this.squareRing(x + 0.5, y + 1.01, z + 0.5, 28, 1.4, [0.98, 0.96, 0.9], 0.05, 0.45);
+    this.events?.emit('compost:empty', { x: x + 0.5, y: y + 1, z: z + 0.5 });
+  }
+
+  /** Potion prête dans l'alambic (x, y, z). */
+  brewed({ x, y, z }) {
+    return this.play({ x, y, z, num: this.world.getBlock?.(x, y, z) });
+  }
+
   step(r, dt) {
     if (r.state === 'settle') {
       r.wait += dt;
       if (!r.chunk || (r.chunk.meshedVersion ?? 0) >= r.version || r.chunk.disposed || r.wait > MESH_WAIT) this.finish(r, true);
       return;
     }
-    if (r.model !== 'shatter' && this.world.getBlock && this.world.getBlock(r.x, r.y, r.z) !== r.num) { this.finish(r, true); return; }
+    if (r.model !== 'shatter' && r.model !== 'toss' && this.world.getBlock && this.world.getBlock(r.x, r.y, r.z) !== r.num) { this.finish(r, true); return; }
     r.t += dt;
     r.dt = dt;
     if (r.model === 'smithing') this.stepSmithing(r);
@@ -789,6 +973,8 @@ export class StationAnimations {
     else if (r.model === 'anvil') this.stepAnvil(r);
     else if (r.model === 'grindstone') this.stepGrindstone(r);
     else if (r.model === 'stonecutter') this.stepStonecutter(r);
+    else if (r.model === 'alembic') this.stepAlembic(r);
+    else if (r.model === 'toss') { this.stepToss(r); if (r.t >= DURATION.toss) this.finish(r, true); return; }
     else if (r.model === 'shatter') { this.stepShatter(r, dt); if (r.t >= DURATION.shatter) this.finish(r, true); return; }
     else this.stepLoom(r);
     r.squashVel += (-300 * r.squash - 16 * r.squashVel) * dt;
@@ -859,6 +1045,11 @@ export class StationAnimations {
     if (r.model === 'stonecutter' && t > SAW.pop - 0.05 && t < SAW.fly + 0.2) {
       glowOn = Math.min(1, (t - SAW.pop + 0.05) / 0.1) * Math.max(0, 1 - (t - SAW.pop) / 0.5);
       gp = [F.center[0] + F.along[0] * (r.feed ?? 0), F.table + 0.006, F.center[2] + F.along[2] * (r.feed ?? 0)];
+    }
+    if (r.model === 'alembic' && t > BREW.drop[1] - 0.05) {
+      glowOn = Math.min(1, (t - BREW.drop[1] + 0.05) / 0.1) * Math.max(0, 1 - (t - BREW.drop[1]) / 0.8);
+      gp = [F.pivots.flask[0], F.pivots.flask[1] + 0.01, F.pivots.flask[2]];
+      M.glow.scale.setScalar(0.45);
     }
     if (r.model === 'cartography' && r.markAt) { glowOn = Math.max(0, 1 - (t - 1.55) / 0.8); gp = [r.markAt[0], F.map[4] + 0.006, r.markAt[1]]; M.glow.scale.setScalar(0.35); }
     M.glow.visible = glowOn > 0.01;
@@ -1054,6 +1245,10 @@ export function bindStationAnimations(events, anims) {
     events.on('container:close', (e) => anims.closed(e?.be)),
     events.on('station:play', (e) => anims.play(e)),
     events.on('anvil:break', (e) => { if (e?.num !== undefined) anims.shatter(e); }),
+    events.on('brew:done', (e) => anims.brewed(e)),
+    events.on('brew:bubble', (e) => anims.brewBubble(e)),
+    events.on('item:use', (e) => { if (e?.compost) anims.toss(e); }),
+    events.on('block:harvest', (e) => anims.emptied(e ?? {})),
   ];
   return () => { off.forEach((fn) => fn()); anims.clear(); };
 }

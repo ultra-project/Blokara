@@ -959,6 +959,95 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             return base;
           }
 
+          if (kind == 7.0) {
+            // Alambic : foyer de briques, cuivre martelé, verre et potions.
+            vec3 copper = vec3(0.7, 0.38, 0.2), brick = vec3(0.52, 0.3, 0.22), glassC = vec3(0.78, 0.86, 0.88);
+            if (role == 0.0 || role == 1.0) {
+              if (top) return vec3(0.42, 0.41, 0.4) * (0.85 + 0.2 * hash21(floor(p / 4.0) + cell)) * mix(0.92, 1.08, g);
+              // Petites briques réfractaires, joints clairs, suie qui monte.
+              float row = floor(y / 2.0);
+              float bx = mod(x + mod(row, 2.0) * 2.0, 4.0);
+              vec3 c = brick * (0.82 + 0.25 * hash21(vec2(floor((x + mod(row, 2.0) * 2.0) / 4.0), row) + cell)) * mix(0.92, 1.08, g);
+              if (bx == 0.0 || mod(y, 2.0) == 0.0) c = vec3(0.6, 0.56, 0.5) * mix(0.9, 1.05, g);
+              c *= 1.0 - 0.25 * smoothstep(1.0, 4.0, y);
+              if (role == 1.0) {
+                // Gueule du foyer : voûte, braises qui palpitent.
+                float fx = abs(mod(x, 16.0) - 7.5);
+                bool mouth = fx < 3.0 && y < 3.0 && !(y == 2.0 && fx > 2.0);
+                if (mouth) {
+                  float fl = 0.5 + 0.5 * sin(uTime * 5.0 + x * 1.7 + hash21(p + cell) * 6.0);
+                  c = mix(vec3(0.35, 0.05, 0.02), vec3(1.0, 0.55, 0.12), fl * (y == 0.0 ? 1.0 : 0.6) * (0.6 + 0.4 * hash21(p + floor(uTime * 3.0))));
+                }
+                if (!mouth && fx < 4.0 && y == 3.0) c = vec3(0.3, 0.3, 0.32);   // linteau de fer
+              }
+              return c;
+            }
+            if (role == 2.0 || role == 4.0 || role == 5.0 || role == 11.0) {
+              // Cuivre martelé : facettes, reflet vertical, quelques taches de vert-de-gris.
+              vec3 c = copper * (0.8 + 0.3 * hash21(floor(p / 2.0) + cell * 1.3 + role)) * mix(0.94, 1.06, g);
+              if (!top && !bottom && mod(x, 16.0) >= 6.0 && mod(x, 16.0) <= 7.0) c = c * 1.35 + 0.04;
+              if (valueNoise(p * 0.45 + cell * 3.7 + role) > 0.78 && hash21(p + cell) > 0.35) c = mix(c, vec3(0.3, 0.62, 0.5), 0.45);
+              if (role == 4.0 && top) c = c * 1.3;
+              if (role == 11.0) {
+                float r = length(p + 0.5 - 8.0);
+                if (abs(r - 3.6) < 0.5) c *= 0.7;
+              }
+              return c;
+            }
+            if (role == 3.0) {
+              vec3 c = vec3(0.62, 0.48, 0.2) * mix(0.9, 1.1, g);
+              if (mod(x, 3.0) == 1.0) c = vec3(0.86, 0.72, 0.38);
+              return c;
+            }
+            if (role == 6.0 || role == 7.0) {
+              // Ballon de verre : liqueur ambrée qui luit, reflet.
+              vec3 c = glassC * 0.9;
+              if (y < 6.5 && !top) c = mix(vec3(0.85, 0.5, 0.12), vec3(1.0, 0.78, 0.3), 0.5 + 0.5 * sin(uTime * 2.0 + y));
+              if (top) c = vec3(0.85, 0.55, 0.15);
+              if (!top && mod(x, 16.0) == 12.0 + mod(floor(cell.x), 1.0)) c = c * 1.4 + 0.08;
+              return c * mix(0.94, 1.06, g);
+            }
+            if (role == 8.0 || role == 9.0) {
+              // Fioles : potions rouge, bleue, verte ; verre clair au-dessus du liquide.
+              float k = mod(floor(mod(x, 16.0) / 4.0) + floor(cell.x + cell.y), 3.0);
+              vec3 liq = k == 0.0 ? vec3(0.85, 0.16, 0.3) : k == 1.0 ? vec3(0.24, 0.42, 0.95) : vec3(0.36, 0.85, 0.3);
+              liq *= 0.8 + 0.25 * sin(uTime * 2.5 + x + y * 0.7);
+              if (top) return glassC;
+              vec3 c = y < 6.0 ? liq : glassC * 0.95;
+              if (y == 5.0) c = liq * 1.35;
+              return c;
+            }
+            if (role == 10.0) return vec3(0.6, 0.44, 0.28) * (0.85 + 0.3 * hash21(p + cell)) * (top ? 1.1 : 0.95);
+            return base;
+          }
+
+          if (kind == 8.0) {
+            // Composteur : poteaux d'épicéa, lattes de chêne patinées, compost.
+            vec3 spruce = vec3(0.3, 0.21, 0.13), oakW = vec3(0.55, 0.42, 0.27);
+            if (role == 0.0) {
+              if (top || bottom) return benchEnd(spruce, mod(p, 2.0) + 0.5, vec2(1.0), cell, 91.0);
+              return benchWood(spruce, y, x, cell, 92.0) * (lx == 0.0 ? 1.15 : 1.0);
+            }
+            if (role == 1.0) {
+              // Lattes clouées : fil horizontal, bords usés, deux clous à chaque bout.
+              vec3 c = benchWood(oakW * (0.9 + 0.15 * hash21(vec2(floor(y / 5.0), 3.0) + cell)), x, y, cell, 93.0);
+              float sx = mod(x, 16.0);
+              if ((sx == 3.0 || sx == 12.0) && mod(y, 5.0) == 3.0 && !top) c = vec3(0.24, 0.24, 0.26);
+              if (top || bottom) c *= 0.85;
+              return c * (1.0 - 0.15 * valueNoise(p * 0.5 + cell));
+            }
+            if (role == 2.0) return stationPlanks(oakW * 0.8, p, cell, face, 94.0);
+            // Compost : terre sombre, brins verts, épluchures, brindilles ; mûr : poudre d'os.
+            float h = hash21(p + cell * 7.1);
+            vec3 c = vec3(0.24, 0.16, 0.09) * (0.7 + 0.5 * valueNoise(p * 0.6 + cell));
+            if (h > 0.86) c = vec3(0.3, 0.46, 0.16) * mix(0.8, 1.2, g);
+            else if (h > 0.8) c = vec3(0.6, 0.36, 0.14);
+            else if (h < 0.06) c = vec3(0.42, 0.32, 0.2);
+            if (role == 4.0 && mod(y, 3.0) == 0.0) c *= 0.8;
+            if (role == 5.0 && (hash21(floor(p / 2.0) + cell * 3.3) > 0.6 || h > 0.75)) c = vec3(0.92, 0.9, 0.84) * mix(0.85, 1.05, g);
+            return c;
+          }
+
           // Métier à tisser.
           vec3 oakL = vec3(0.56, 0.39, 0.22);
           vec3 wool0 = vec3(0.72, 0.18, 0.16), wool1 = vec3(0.2, 0.38, 0.62), wool2 = vec3(0.92, 0.86, 0.66);

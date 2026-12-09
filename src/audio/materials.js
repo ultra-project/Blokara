@@ -28,7 +28,7 @@ const BY_PATTERN = {
 
 /** Exceptions par clé de bloc (prioritaires sur le motif). */
 const BY_KEY = {
-  enclume: 'metal', enclume_ebrechee: 'metal', enclume_endommagee: 'metal', meule: 'pierre', tailleur_pierre: 'pierre',
+  enclume: 'metal', enclume_ebrechee: 'metal', enclume_endommagee: 'metal', meule: 'pierre', tailleur_pierre: 'pierre', alambic: 'metal', composteur: 'bois',
   bloc_charbon: 'pierre',
   torche: 'bois',
   lanterne: 'metal',
