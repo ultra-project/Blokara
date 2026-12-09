@@ -17,7 +17,7 @@ Les notes `_COMMUNITY_…` listent les membres de chaque ensemble ; `graph.canva
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `85ff3e3f`
+- Built from commit: `95242bb8`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
