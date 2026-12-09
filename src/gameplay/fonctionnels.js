@@ -75,6 +75,7 @@ registerShape('candle', { collision: solidBoxes });
 registerShape('rod', { collision: solidBoxes });
 registerShape('conduit', { collision: solidBoxes });
 registerShape('beacon', { collision: box(0, 0, 0, 16, 16, 16) });
+registerShape('shellbox', { collision: box(0, 0, 0, 16, 16, 16) });
 resetShapeCache();
 
 // --- Outils ---------------------------------------------------------------------------------------

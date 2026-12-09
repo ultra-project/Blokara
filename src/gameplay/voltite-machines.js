@@ -134,6 +134,7 @@ const same = (a, b) => a && b && a.id === b.id && (a.damage ?? 0) === (b.damage 
 
 /** Cases d'un contenu où un objet peut entrer, selon le côté d'arrivée ('down' : par le dessus). */
 function insertSlots(be, stack, from) {
+  if (be.type === 'mannequin' || be.type === 'balise') return [];
   if (be.type === 'fourneau') {
     if (from === 'down') return smeltResult(stack.id) ? [0] : [];
     return fuelValue(stack.id) > 0 ? [1] : [];
@@ -149,7 +150,7 @@ function insertSlots(be, stack, from) {
 /** Cases d'où un entonnoir placé dessous peut tirer. */
 function extractSlots(be) {
   if (be.type === 'fourneau') return [2];
-  if (be.type === 'alambic') return [];
+  if (be.type === 'alambic' || be.type === 'mannequin') return [];
   return be.slots.map((_, i) => i);
 }
 

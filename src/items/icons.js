@@ -1673,6 +1673,17 @@ function drawTorch(ctx, def) {
   ctx.fillStyle = core; ctx.fillRect(14, 8, 2, 2);
 }
 
+const MANNEQUIN_ICON = [
+  [2, 0, 2, 14, 1, 14, 'stone'],
+  [5.5, 1, 7.25, 7, 7, 8.75, 'handle'], [9, 1, 7.25, 10.5, 7, 8.75, 'handle'],
+  [4.5, 7, 7, 11.5, 8, 9, 'handle'],
+  [7.25, 8, 7.25, 8.75, 11.5, 8.75, 'handle'],
+  [3.25, 11.5, 7, 12.75, 12.5, 9, 'handle'],
+  [3.25, 7, 7.4, 4.5, 11.5, 8.6, 'handle'], [11.5, 7, 7.4, 12.75, 11.5, 8.6, 'handle'],
+  [7.4, 12.5, 7.4, 8.6, 13, 8.6, 'handle'],
+  [6.25, 13, 6.25, 9.75, 16, 9.75, 'body'],
+].map(([a, b, c, d, e, f, s]) => [a / 16, b / 16, c / 16, d / 16, e / 16, f / 16, s]);
+
 /** Boîtes représentatives d'un modèle pour son icône (barrières raccordées, lit entier…). */
 function iconBoxes(def) {
   switch (def.model) {
@@ -1697,6 +1708,8 @@ function iconBoxes(def) {
       const s = (b, dx) => [(b[0] + dx) / 2, b[1], b[2], (b[3] + dx) / 2, b[4], b[5], b[6]];
       return [...foot.map((b) => s(b, 0)), ...head.map((b) => s(b, 1))].map((b) => [b[0], b[1] * 0.9, b[2], b[3], b[4] * 0.9 + 0.05, b[5], b[6]]);
     }
+    // Mannequin d'armurier : tout le support (deux blocs de haut) ramené à la hauteur d'un bloc.
+    case 'mannequin': return MANNEQUIN_ICON;
     // Rampe de fer : un simple tronçon de tube (la platine n'apparaît que posée sur un bloc).
     case 'pole': return modelBoxes(def, POLE.up | POLE.down);
     default: return modelBoxes(def);
@@ -1742,8 +1755,52 @@ function drawBeaconIcon(ctx) {
   box(0, 0, 0, 16, 16, 16, (f, a, b, k) => (glass(a, b) ? k3([0.92, 0.99, 1], Math.min(1, k + 0.1)) : null));
 }
 
+/**
+ * Pixel de boîte à clapet (même dessin que le shader, cellule 0) : face 0 dessus, 1 dessous, 2 côté ;
+ * x, y de 0 à 15 (y vers le haut). Rend [couleur, éclat].
+ */
+export function shellPixel(face, x, y, color, open = false) {
+  const g = hashPix(x, y, 57 + face);
+  let k = 1, col = color;
+  if (face === 2) {
+    const wav = y + Math.floor(1.3 * Math.sin(x * 0.7));
+    const band = ((wav % 3) + 3) % 3;
+    k = (band === 0 ? 0.84 : band === 1 ? 1.06 : 0.98) * (0.95 + 0.1 * g);
+    if (x === 0 || x === 15) k *= 0.72;
+    if (y === 0) k *= 0.7;
+    if (y === 11) k = 0.42;
+    if (y === 12) k = 1.22;
+    if (y === 15) k = 1.15;
+    if (y >= 12 && (x === 0 || x === 15)) k = 0.8;
+    if ((x === 7 || x === 8) && y >= 10 && y <= 13) k = y === 11 ? 0.35 : 0.68;
+    if (band === 1 && hashPix(x >> 1, wav, 61) > 0.72) col = col.map((c, i) => c + ([0.86, 0.82, 0.95][i] - c) * 0.28);
+    return [col, k];
+  }
+  if (face === 0 && open) {
+    if (x < 1 || y < 1 || x > 14 || y > 14) return [col, 1.15];
+    const r = Math.max(Math.abs(x - 7.5), Math.abs(y - 7.5)), t = Math.min(1, r / 6.5);
+    return [[0.24 + (0.07 - 0.24) * t, 0.16 + (0.04 - 0.16) * t, 0.3 + (0.09 - 0.3) * t], 0.92 + 0.16 * g];
+  }
+  const r = Math.max(Math.abs(x - 7.5), Math.abs(y - 7.5));
+  k = (Math.floor(r) % 2 === 0 ? 1.04 : 0.9) * (0.95 + 0.1 * g);
+  if (r > 7) k = 0.7;
+  if (face === 0 && r < 2) k = r < 1 ? 0.6 : 1.25;
+  return [col, k];
+}
+
+/** Boîte à clapet en perspective : coque striée, joint du couvercle, fermoir, couvercle à anneaux. */
+function drawShellIcon(ctx, def) {
+  const sub = (p, q) => [p[0] - q[0], p[1] - q[1]];
+  const P = (x, y, z) => iso(x / 16, y / 16, z / 16);
+  const px = (face, base, u, v, shadeK) => { const [c, k] = shellPixel(face, u, v, base); return [c[0] * k * shadeK, c[1] * k * shadeK, c[2] * k * shadeK]; };
+  fillParallelogram(ctx, P(0, 16, 0), sub(P(16, 16, 0), P(0, 16, 0)), sub(P(0, 16, 16), P(0, 16, 0)), (u, v) => px(0, def.top, Math.floor(u * 16), Math.floor(v * 16), 1));
+  fillParallelogram(ctx, P(0, 16, 16), sub(P(16, 16, 16), P(0, 16, 16)), sub(P(0, 0, 16), P(0, 16, 16)), (u, v) => px(2, def.side, Math.floor(u * 16), 15 - Math.floor(v * 16), 0.8));
+  fillParallelogram(ctx, P(16, 16, 16), sub(P(16, 16, 0), P(16, 16, 16)), sub(P(16, 0, 16), P(16, 16, 16)), (u, v) => px(2, def.side, Math.floor(u * 16), 15 - Math.floor(v * 16), 0.64));
+}
+
 function drawBlockIcon(ctx, def) {
   switch (def.model) {
+    case 'shellbox': drawShellIcon(ctx, def); return;
     case 'beacon': drawBeaconIcon(ctx); return;
     case 'torch': drawTorch(ctx, def); return;
     case 'cross': case 'crop': case 'lily': case 'vine': case 'rail': {

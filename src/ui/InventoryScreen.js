@@ -17,7 +17,7 @@ import { EFFECT_INFO } from '../gameplay/potions.js';
 import { PAYMENTS as BEACON_PAYMENTS, POWERS as BEACON_POWERS, SECONDARY as BEACON_SECONDARY, MAX_LEVEL as BEACON_MAX, beaconRange, powersFor, chooseBeaconPowers } from '../gameplay/balise.js';
 import { takeFurnaceXp } from '../gameplay/BlockEntities.js';
 import { STATIONS, ANVIL_WEAR } from '../gameplay/stations.js';
-import { BLOCK_BY_KEY } from '../world/blocks.js';
+import { BLOCK_BY_KEY, BLOCK_DEFS } from '../world/blocks.js';
 import { events } from '../events.js';
 /** Conteneur que l'on voit s'ouvrir et que le joueur fouille (coffres, malle, tonneau). */
 import { lang } from '../i18n.js';
@@ -97,6 +97,13 @@ function beaconPyramid(tier) {
   let h = '';
   for (let k = 0; k < tier; k++) h += `<i style="width:${(2 * (k + 1) + 1) * 4}px"></i>`;
   return `<span class="bc-pyr">${h}</span>`;
+}
+
+/** Teinture d'une boîte à clapet (ou de tout bloc qui garde son contenu) : le contenu suit dans le résultat. */
+function keepContents(result, grid) {
+  if (!result || !BLOCK_DEFS[BLOCK_BY_KEY[result.id]]?.keepsContents) return result;
+  const src = grid.find((st) => st?.contents?.length);
+  return src ? { ...result, contents: src.contents } : result;
 }
 
 export class InventoryScreen {
@@ -292,7 +299,7 @@ export class InventoryScreen {
     const grid = (cells, cols, cls = 'inv-grid') => `<div class="${cls}" style="grid-template-columns:repeat(${cols},minmax(0,1fr))">${cells.join('')}</div>`;
     const ARROW = `<svg class="arrow-icon" viewBox="0 0 32 24" width="34" height="26"><path fill="#ffc548" stroke="#0b0f19" stroke-width="3" stroke-linejoin="round" d="M3 8h14V3l12 9-12 9v-5H3z"/></svg>`;
     const FLAME = `<svg class="flame-icon" viewBox="0 0 24 24" width="22" height="22"><path fill="#ff7a3c" stroke="#0b0f19" stroke-width="2" stroke-linejoin="round" d="M12 2.5c1 3.5 5.5 5.5 5.5 11a5.5 5.5 0 0 1-11 0c0-2.6 1.4-4 2.4-5.3.3 1.6 1 2.6 2 3 .1-3 .5-5.6 1.1-8.7Z"/><path fill="#ffd36b" d="M12 12c.6 1.6 2.4 2.4 2.4 4.4a2.4 2.4 0 0 1-4.8 0c0-1.4.9-2.4 2.4-4.4Z"/></svg>`;
-    const craftOut = (n) => slot({ group: 'craftOut', output: true, get: () => findRecipe(this.craft.map((s) => s?.id ?? null), n, n), set: () => {}, accepts: () => false }, 'output');
+    const craftOut = (n) => slot({ group: 'craftOut', output: true, get: () => keepContents(findRecipe(this.craft.map((s) => s?.id ?? null), n, n), this.craft), set: () => {}, accepts: () => false }, 'output');
 
     let title = 'Inventaire', plank = '', subtitle = '', top = '', showBag = true, hint = 'Clic droit : moitié · clic droit glissé : une par case · Maj+clic : ranger';
     let tabs = '';
@@ -372,11 +379,13 @@ export class InventoryScreen {
       </div></div>`;
     } else if (k === 'coffre') {
       // Coffre (27 cases), coffre piégé, malle, entonnoir (5), distributeur et lanceur (3×3).
-      title = CONTAINER_TITLES[this.be.block] ?? 'Coffre';
+      title = CONTAINER_TITLES[this.be.block] ?? (this.be.block?.startsWith('boite_clapet') ? t(`block.${this.be.block}`) : 'Coffre');
       if (this.be.double) title = this.be.block === 'malle_voyage' ? 'Grande malle' : `Grand ${title.charAt(0).toLowerCase()}${title.slice(1)}`;
       const n = this.be.slots.length;
       const cols = n === 9 ? 3 : n < 9 ? n : 9;
-      const cells = grid(this.be.slots.map((_, i) => slot(this.arrayRef('chest', this.be.slots, i))), cols);
+      // Boîte à clapet : on n'y range pas une autre boîte à clapet.
+      const inBox = this.be.block?.startsWith('boite_clapet');
+      const cells = grid(this.be.slots.map((_, i) => slot(this.arrayRef('chest', this.be.slots, i, (st) => !inBox || !st.id.startsWith('boite_clapet')))), cols);
       top = `<div class="box"><span class="box-title">${title}</span>${n < 27 ? `<div class="small-container" style="width:${cols * 11.1}%;margin:0 auto">${cells}</div>` : cells}</div>`;
     }
 
@@ -682,7 +691,7 @@ export class InventoryScreen {
     if (s.book?.title) extra.push(`« ${s.book.title} » par ${s.book.author || '?'}`);
     Object.assign(kinds, { potion: 'Potion', rod: 'Outil', book: 'Livre', watering_can: 'Outil' });
     meta.textContent = [kinds[it?.kind] ?? '', max ? `${max - (s.damage ?? 0)}/${max}` : `×${s.count}`, ...extra.filter(Boolean)].join(' · ');
-    if (it?.bundle && s.contents?.length) {
+    if ((it?.bundle || it?.kind === 'block') && s.contents?.length) {
       meta.insertAdjacentHTML('beforeend', `<span class="bundle-list">${s.contents.slice(0, 12).map((c) =>
         `<span class="bundle-item"><img src="${iconURL(c.id)}" alt="">${c.count > 1 ? `<b>${c.count}</b>` : ''}</span>`).join('')}${s.contents.length > 12 ? '<span class="bundle-more">…</span>' : ''}</span>`);
     }
@@ -1094,7 +1103,7 @@ export class InventoryScreen {
       events.emit('craft:make', { id: stack.id, count: stack.count, kind: this.kind, times });
       this.craftBurst();
     };
-    if (shift) {
+    if (shift && !keepContents(r, this.craft)?.contents) {
       // Fabriquer le maximum possible vers l'inventaire.
       const first = r;
       let times = 0;
@@ -1108,7 +1117,9 @@ export class InventoryScreen {
       return;
     }
     // Sac teint : il garde son contenu.
-    const carried = isBundle(r.id) ? this.craft.find((x) => x && isBundle(x.id) && x.contents?.length)?.contents : null;
+    // Boîte à clapet teinte : pareil.
+    const carried = isBundle(r.id) ? this.craft.find((x) => x && isBundle(x.id) && x.contents?.length)?.contents
+      : keepContents(r, this.craft)?.contents ?? null;
     if (carried) {
       if (this.cursor) return;
       this.cursor = { ...r, contents: structuredClone(carried) };
