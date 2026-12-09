@@ -4,6 +4,7 @@ import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
 import { modelBoxes, CONN, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
 import { MASKS_OBJETS } from './iconMasks.js';
+import { drawFlowerSprite, drawSunflowerHead, drawBlackRose } from './flowerSprites.js';
 
 // Légende : h = couleur du matériau, H = matériau clair, D = matériau sombre,
 // s = bois du manche, S = manche sombre, o = contour, w = blanc, r = rouge.
@@ -265,20 +266,6 @@ class Px {
   rect(x0, y0, x1, y1, c) {
     for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) this.set(x, y, typeof c === 'function' ? c(x, y) : c);
   }
-  /** Contour sombre d'un pixel autour de la forme (lisibilité des fleurs). */
-  outline(c, only = null) {
-    const add = [];
-    for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) {
-      if (this.has(x, y)) continue;
-      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
-        if (!this.has(x + dx, y + dy)) continue;
-        const i = ((y + dy) * 16 + x + dx) * 4;
-        if (only && !only(this.d[i], this.d[i + 1], this.d[i + 2])) continue;
-        add.push([x, y]); break;
-      }
-    }
-    for (const [x, y] of add) this.set(x, y, c);
-  }
 }
 
 /** Touffe de brins : `n` brins de hauteur `h0..h1` partant du bas (ou de `base`). */
@@ -299,110 +286,6 @@ function stem(p, x, y0, y1, c = STEM) {
 
 function leaf(p, x, y, dir, c = GREEN) {
   p.set(x + dir, y, c); p.set(x + 2 * dir, y - 1, sh(c, 1.1)); p.set(x + dir, y - 1, sh(c, 0.85));
-}
-
-/** Fleurs d'un bloc (forme selon la clé), couleur principale `c`. */
-function drawFlower(p, key, c, r) {
-  const dark = sh(c, 0.7), light = sh(c, 1.2);
-  switch (key) {
-    case 'pissenlit': // pompon jaune sur tige courte
-      stem(p, 8, 9, 15); leaf(p, 8, 13, -1); leaf(p, 8, 12, 1);
-      p.disc(8, 7, 2.6, (x, y) => ((x + y) % 2 ? c : light));
-      p.set(8, 7, dark);
-      break;
-    case 'coquelicot': // quatre pétales rouges, cœur noir
-      stem(p, 8, 8, 15); leaf(p, 8, 12, 1);
-      p.disc(8, 6, 3.2, c, 2.6); p.disc(6, 5, 1.4, light); p.disc(10, 5, 1.2, dark);
-      p.set(8, 6, [30, 24, 20]); p.set(8, 7, [30, 24, 20]);
-      break;
-    case 'orchidee_bleue': // plusieurs petites fleurs étoilées
-      p.line(8, 15, 8, 6, STEM); p.line(8, 10, 5, 6, STEM); p.line(8, 9, 11, 5, STEM);
-      for (const [x, y] of [[8, 4], [5, 5], [11, 4]]) {
-        p.set(x, y, c); p.set(x - 1, y, light); p.set(x + 1, y, c); p.set(x, y - 1, light); p.set(x, y + 1, dark);
-      }
-      break;
-    case 'allium': // boule violette au bout d'une longue tige
-      stem(p, 8, 7, 15); leaf(p, 8, 14, -1);
-      p.disc(8, 4, 3.2, (x, y) => (((x * 3 + y * 5) % 4) ? c : light));
-      break;
-    case 'houstonie': // touffe de minuscules fleurs blanches
-      blades(p, r, GREEN, 5, 3, 6);
-      for (const [x, y] of [[4, 9], [8, 7], [11, 9], [6, 11], [10, 11], [13, 8]]) {
-        p.set(x, y, c); p.set(x + 1, y, c); p.set(x, y + 1, c); p.set(x + 1, y + 1, YELLOW_P);
-      }
-      break;
-    case 'tulipe_rouge': case 'tulipe_orange': case 'tulipe_blanche': case 'tulipe_rose': // coupe
-      stem(p, 8, 8, 15); leaf(p, 8, 13, -1); leaf(p, 8, 11, 1);
-      p.rect(6, 4, 10, 7, (x) => (x === 6 ? dark : x === 10 ? sh(c, 0.85) : c));
-      p.set(6, 3, c); p.set(8, 3, light); p.set(10, 3, c); p.set(7, 4, light);
-      break;
-    case 'marguerite': // pétales blancs, cœur jaune
-      stem(p, 8, 9, 15); leaf(p, 8, 13, 1);
-      for (const [dx, dy] of [[0, -3], [0, 3], [-3, 0], [3, 0], [-2, -2], [2, -2], [-2, 2], [2, 2]]) p.line(8, 6, 8 + dx, 6 + dy, c);
-      p.disc(8, 6, 1.1, YELLOW_P);
-      break;
-    case 'bleuet': // fleur bleue hérissée
-      stem(p, 8, 8, 15); leaf(p, 8, 12, -1);
-      for (const [dx, dy] of [[0, -3], [-3, -1], [3, -1], [-2, 1], [2, 1], [-1, -3], [1, -3]]) p.line(8, 5, 8 + dx, 5 + dy, (t) => (t > 0.6 ? light : c));
-      p.set(8, 5, dark);
-      break;
-    case 'muguet': // tige courbée et clochettes
-      p.line(7, 15, 7, 5, STEM); p.line(7, 5, 11, 4, STEM); leaf(p, 7, 14, -1); leaf(p, 7, 12, -1);
-      for (const [x, y] of [[8, 6], [10, 6], [12, 5], [11, 8]]) { p.set(x, y, c); p.set(x, y + 1, c); p.set(x - 1, y + 1, sh(c, 0.85)); }
-      break;
-    case 'lavande': // épis violets serrés sur trois tiges
-      for (const [x, top] of [[5, 4], [8, 2], [11, 5]]) {
-        p.line(x, 15, x, top + 4, STEM);
-        for (let y = top; y < top + 5; y++) { p.set(x, y, (y % 2 ? c : light)); if (y > top) p.set(x + (y % 2 ? 1 : -1), y, dark); }
-      }
-      leaf(p, 8, 13, -1); leaf(p, 8, 12, 1);
-      break;
-    case 'edelweiss': // étoile laineuse blanche à cœur jaune pâle
-      stem(p, 8, 9, 15, GREEN_L); leaf(p, 8, 14, -1, GREEN_L); leaf(p, 8, 13, 1, GREEN_L);
-      for (const [dx, dy] of [[0, -3], [0, 3], [-3, 0], [3, 0], [-2, -2], [2, -2], [-2, 2], [2, 2]]) {
-        p.line(8, 6, 8 + dx, 6 + dy, (t) => (t > 0.5 ? sh(c, 0.9) : c));
-      }
-      p.disc(8, 6, 1.2, [226, 214, 140]); p.set(8, 6, [200, 180, 90]);
-      break;
-    case 'myosotis': // bouquet de minuscules fleurs bleues à œil jaune
-      blades(p, r, GREEN, 4, 4, 7);
-      p.line(8, 15, 8, 8, STEM); p.line(8, 11, 5, 8, STEM); p.line(8, 10, 11, 7, STEM);
-      for (const [x, y] of [[8, 6], [5, 7], [11, 6], [6, 10], [10, 9], [3, 9], [12, 9]]) {
-        p.set(x - 1, y, c); p.set(x + 1, y, c); p.set(x, y - 1, light); p.set(x, y + 1, dark); p.set(x, y, YELLOW_P);
-      }
-      break;
-    case 'campanule': // tige arquée portant des cloches bleues pendantes
-      p.line(6, 15, 6, 4, STEM); p.line(6, 4, 11, 3, STEM); leaf(p, 6, 13, -1); leaf(p, 6, 11, 1);
-      for (const [x, y] of [[8, 5], [11, 4], [7, 8]]) {
-        p.rect(x - 1, y, x + 1, y + 2, (xx) => (xx === x - 1 ? dark : xx === x + 1 ? c : light));
-        p.set(x - 2, y + 3, c); p.set(x + 2, y + 3, c); p.set(x, y + 3, dark);
-      }
-      break;
-    case 'chardon': // feuilles piquantes, pompon violet sur un calice vert
-      stem(p, 8, 8, 15);
-      for (const y of [14, 11]) { p.line(8, y, 3, y - 2, GREEN_D); p.line(8, y, 13, y - 2, GREEN_D); p.set(4, y - 3, GREEN_L); p.set(12, y - 3, GREEN_L); }
-      p.rect(6, 6, 10, 8, (x, y) => ((x + y) % 2 ? GREEN : GREEN_D));
-      for (let x = 6; x <= 10; x++) p.line(x, 5, 8 + (x - 8) * 1.6, 1, (t) => (t > 0.5 ? light : c));
-      break;
-    case 'iris': // trois pétales retombants et deux dressés, longues feuilles en lame
-      p.line(5, 15, 3, 6, GREEN_D); p.line(11, 15, 13, 7, GREEN_D); p.line(9, 15, 10, 8, GREEN);
-      stem(p, 8, 8, 15);
-      p.rect(7, 2, 9, 5, (x) => (x === 7 ? dark : light));
-      p.line(7, 5, 4, 8, c); p.line(9, 5, 12, 8, c); p.line(8, 6, 8, 8, c);
-      p.set(5, 7, YELLOW_P); p.set(11, 7, YELLOW_P);
-      break;
-    case 'rose_des_sables': // rosette charnue rose posée à même le sable
-      for (const [x, y, rr] of [[8, 11, 4.2], [8, 9, 3], [8, 7.5, 1.8]]) p.disc(x, y, rr, (xx, yy) => sh(c, 0.75 + ((xx * 5 + yy * 3) % 4) * 0.12), rr * 0.7);
-      p.line(3, 14, 13, 14, [120, 140, 70]); p.set(8, 7, light);
-      break;
-    case 'fleur_de_lune': // corolle pâle et lumineuse, étamines argentées
-      stem(p, 8, 8, 15, [70, 110, 120]); leaf(p, 8, 13, -1, [90, 140, 150]); leaf(p, 8, 11, 1, [90, 140, 150]);
-      for (const [dx, dy] of [[-3, -1], [3, -1], [-2, -3], [2, -3], [0, -4], [-3, 1], [3, 1]]) p.line(8, 6, 8 + dx, 6 + dy, (t) => (t > 0.6 ? [240, 252, 255] : c));
-      p.disc(8, 6, 1.2, [255, 255, 236]); p.set(7, 3, [255, 255, 255]); p.set(10, 2, [255, 255, 255]);
-      break;
-    default:
-      stem(p, 8, 8, 15); p.disc(8, 6, 2.5, c);
-  }
 }
 
 /**
@@ -515,8 +398,7 @@ function drawVegetation(p, def, key, st, c, r) {
       p.set(7, 8, hex('#f8e070')); p.set(8, 8, hex('#f8e070'));
       return true;
     case 'rose_noire':
-      stem(p, 8, 7, 15, hex('#2a3a22')); leaf(p, 8, 12, -1, hex('#2a3a22')); leaf(p, 8, 11, 1, hex('#2a3a22'));
-      p.disc(8, 5, 3, (x, y) => ((x * 2 + y) % 3 ? c : sh(c, 1.6)), 2.6);
+      drawBlackRose(p, c);
       return true;
     case 'flammeche':
       stem(p, 8, 6, 15); leaf(p, 8, 13, -1); leaf(p, 8, 11, 1);
@@ -538,17 +420,23 @@ function drawVegetation(p, def, key, st, c, r) {
       return true;
     }
     case 'lianes_pleureuses': case 'racines_suspendues': case 'mousse_pale_suspendue':
-      for (const x of [3, 6, 9, 12]) {
-        const len = 9 + Math.floor(r() * 7);
-        let xx = x;
-        for (let y = 0; y < len; y++) { if (r() < 0.2) xx += r() < 0.5 ? -1 : 1; p.set(xx, y, sh(c, 0.8 + r() * 0.4)); }
-        if (key === 'lianes_pleureuses') p.set(xx, len, light);
+      // Brins continus : chacun entre en haut et ressort en bas dans la même colonne, pour se raccorder
+      // au bloc du dessous quand la plante pend sur plusieurs blocs.
+      for (const [x0, ph] of [[3, 0.4], [6, 2.2], [9, 4.1], [12, 1.3]]) {
+        for (let y = 0; y < 16; y++) {
+          const x = x0 + vineSway(y, ph, 1);
+          p.set(x, y, sh(c, 0.8 + 0.35 * ((y * 7 + x0 * 3) % 5) / 4));
+          if (key === 'mousse_pale_suspendue' && (y + x0) % 3 === 0) p.set(x + ((y >> 2) % 2 ? 1 : -1), y, sh(c, 1.1)); // touffes
+          if (key === 'lianes_pleureuses' && (y + x0 * 5) % 7 === 0) { p.set(x + 1, y, sh(c, 1.15)); p.set(x - 1, y + 1, sh(c, 1.0)); }
+          if (key === 'racines_suspendues' && (y + x0 * 3) % 6 === 0) p.set(x + ((y + x0) % 2 ? 1 : -1), y + 1, sh(c, 0.75)); // radicelles
+        }
       }
+      if (key === 'lianes_pleureuses') for (const [x, y] of [[4, 6], [10, 12]]) p.set(x, y, light); // baies luisantes
       return true;
     case 'lianes_tortueuses':
       for (const x0 of [5, 10]) {
         for (let y = 15; y >= 0; y--) {
-          const x = x0 + Math.round(Math.sin(y * 0.8 + x0) * 1.5);
+          const x = x0 + vineSway(y, x0, 1.5); // période de 16 px : la tige se raccorde au bloc du dessus
           p.set(x, y, sh(c, 0.85 + (y % 3) * 0.12));
           if (y % 4 === 0) p.set(x + 1, y, light);
         }
@@ -585,6 +473,9 @@ function drawVegetation(p, def, key, st, c, r) {
       return false;
   }
 }
+
+/** Décalage horizontal d'une tige de liane à la rangée y, périodique sur 16 px (raccord exact entre blocs empilés). */
+const vineSway = (y, phase, amp) => Math.round(Math.sin((y / 16) * Math.PI * 2 + phase) * amp);
 
 const shapeIsCurve = (shape) => shape && shape !== 'ns' && shape !== 'ew';
 
@@ -682,10 +573,7 @@ export function spritePixels(num) {
         p.rect(7, 0, 8, 15, (x) => (x === 7 ? sh(STEM, 1.1) : STEM));
         for (const y of [4, 10]) { p.line(8, y, 13, y - 3, GREEN); p.line(9, y, 13, y - 2, GREEN_D); p.line(7, y + 3, 2, y, GREEN); }
       } else {
-        p.rect(7, 9, 8, 15, (x) => (x === 7 ? sh(STEM, 1.1) : STEM));
-        leaf(p, 8, 13, 1);
-        p.disc(8, 5, 5, (x, y) => sh(c, 0.85 + r() * 0.3), 4.5);
-        p.disc(8, 5, 2.4, (x, y) => ((x + y) % 2 ? [92, 58, 24] : [70, 42, 16]), 2.2);
+        drawSunflowerHead(p, c);
       }
       return p.d;
     case 'lilas': case 'rosier': case 'pivoine': {
@@ -718,14 +606,18 @@ export function spritePixels(num) {
       return p.d;
     }
     case 'lianes': {
-      // Tiges pendantes avec feuilles, ajourées.
-      for (const x0 of [1, 5, 9, 13]) {
-        let x = x0 + Math.floor(r() * 2);
-        const len = 9 + Math.floor(r() * 7);
-        for (let y = 0; y < len; y++) {
-          p.set(x, y, sh(c, 0.75));
-          if (r() > 0.55) { p.set(x + 1, y, sh(c, 1.1)); p.set(x - 1, y + 1, sh(c, 1.0)); }
-          if (r() > 0.8) x += r() > 0.5 ? 1 : -1;
+      // Lianes plaquées au mur : chaque tige traverse tout le bloc et ressort en bas dans la même colonne qu'en
+      // haut, si bien que les blocs empilés forment des brins continus. Feuilles en cœur alternées le long des tiges.
+      const vineStem = sh(c, 0.6), leafHi = sh(c, 1.18), leafMid = sh(c, 1.0), leafLo = sh(c, 0.8);
+      for (const [x0, ph, amp, off] of [[2, 0.3, 1, 0], [6, 2.1, 0.8, 2], [10, 3.7, 1, 1], [13, 5.2, 0.7, 3]]) {
+        const xs = (y) => x0 + vineSway(y, ph, amp);
+        for (let y = 0; y < 16; y++) p.set(xs(y), y, sh(vineStem, 0.9 + ((y + x0) % 3) * 0.08));
+        for (let y = off; y < 16; y += 4) {
+          const side = ((y - off) / 4) % 2 ? 1 : -1, x = xs(y);
+          // Feuille : deux lobes en haut, pointe en bas, éclairée d'en haut à gauche.
+          p.set(x + side, y, side < 0 ? leafHi : leafMid); p.set(x + 2 * side, y, side < 0 ? leafMid : leafLo);
+          p.set(x + side, y + 1, leafMid); p.set(x + 2 * side, y + 1, leafLo);
+          p.set(x + side, y + 2, leafLo);
         }
       }
       return p.d;
@@ -852,8 +744,7 @@ export function spritePixels(num) {
     return p.d;
   }
   if (def.model === 'crop') return cropSprite(p, def, r);
-  drawFlower(p, key, c, r);
-  p.outline([34, 60, 24], (rr, gg, bb) => !(gg > rr + 10 && gg > bb + 10)); // contour discret autour des pétales
+  drawFlowerSprite(p, key, c, r); // pétales modelés un à un, sans contour (flowerSprites.js)
   return p.d;
 }
 

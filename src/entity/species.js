@@ -301,6 +301,36 @@ export const SPECIES = {
     hp: 15, width: 0.9, height: 0.9, speed: 1.1, runSpeed: 3.2, eye: 0.45, swims: true, category: 'water', undead: true,
     trusts: ['chair_putrefiee'], tameFirst: true, givesAir: true,
   },
+  // Lot 6d. Guetteur des abîmes : colosse aveugle des grandes profondeurs ; il ne voit rien mais sent les
+  // vibrations (pas, coups de pioche, projectiles). Assez dérangé, il charge, frappe très fort et, de loin,
+  // lance une onde sonore qui traverse les murs.
+  guetteur: {
+    hp: 500, width: 0.9, height: 2.9, neutral: true, blind: true, speed: 0.9, runSpeed: 3.4, eye: 2.5, melee: 30,
+    attackInterval: 1.4, knockbackResist: 1, fireImmune: true, followRange: 24, persists: true, sonic: 10, safeFall: Infinity,
+  },
+  // Bourrasque : esprit du vent fait de tiges et de tourbillons ; il bondit d'un coin à l'autre et lance des
+  // charges de vent qui renversent tout autour du point d'impact.
+  bourrasque: {
+    hp: 30, width: 0.6, height: 1.8, hostile: true, speed: 1.2, runSpeed: 3.0, eye: 1.4, gusts: true,
+    attackInterval: 2.5, safeFall: Infinity, fireImmune: true,
+  },
+  // Souche errante : tronc de chêne pâle qui marche la nuit, lié à un cœur sylvestre. Elle se fige quand on la
+  // regarde, ne craint aucun coup ; casser son cœur la fait tomber en miettes.
+  souche_errante: {
+    hp: 1, width: 0.9, height: 2.7, hostile: true, speed: 1.0, runSpeed: 3.8, eye: 2.3, melee: 3, attackInterval: 1.2,
+    stump: true, invulnerable: true, knockbackResist: 1, safeFall: Infinity,
+  },
+  // Mite d'ombre : minuscule vermine violette que le rôdeur d'ombre laisse parfois derrière lui en se déplaçant.
+  mite_ombre: {
+    hp: 8, width: 0.4, height: 0.3, hostile: true, speed: 1.6, runSpeed: 4.2, eye: 0.15, melee: 2, attackInterval: 0.8,
+    lifespan: [2400, 2400],
+  },
+  // Clapet : créature-coquillage des cimes, accrochée à la roche ; elle s'entrouvre pour tirer des
+  // projectiles à tête chercheuse qui font léviter, et se referme (presque invulnérable) quand on la frappe.
+  clapet: {
+    hp: 30, width: 1.0, height: 1.0, hostile: true, speed: 0, runSpeed: 0, eye: 0.5, shellMob: true, anchoredLand: true,
+    knockbackResist: 1, attackInterval: 3, followRange: 16, safeFall: Infinity,
+  },
   // Brigand : bandit des grands chemins, armé d'un arc.
   brigand: {
     hp: 24, width: 0.6, height: 1.9, hostile: true, speed: 1.3, runSpeed: 3.4, eye: 1.62, ranged: true,
