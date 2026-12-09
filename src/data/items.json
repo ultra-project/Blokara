@@ -4529,6 +4529,128 @@
    }
   },
   {
+   "key": "trident",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "trident",
+    "tier": "trident",
+    "level": 0,
+    "durability": 250,
+    "speed": 1,
+    "damage": 9,
+    "attackSpeed": 1.1
+   },
+   "repair": "eclat_recifite",
+   "icon": {
+    "shape": "trident",
+    "color": "#8fb8b0",
+    "spots": "#5a4632"
+   }
+  },
+  {
+   "key": "masse",
+   "kind": "tool",
+   "stack": 1,
+   "tool": {
+    "type": "masse",
+    "tier": "masse",
+    "level": 0,
+    "durability": 500,
+    "speed": 1,
+    "damage": 6,
+    "attackSpeed": 0.6
+   },
+   "repair": "tige_bourrasque",
+   "icon": {
+    "shape": "masse",
+    "color": "#6e7078",
+    "spots": "#c8d4f0"
+   }
+  },
+  {
+   "key": "coeur_pesant",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "coeur_pesant",
+    "color": "#55575f",
+    "spots": "#2a2c33"
+   }
+  },
+  {
+   "key": "barde_cuir",
+   "kind": "gadget",
+   "stack": 1,
+   "barde": {
+    "armor": 3,
+    "mat": "cuir"
+   },
+   "icon": {
+    "shape": "barde",
+    "color": "#8b5a2b",
+    "spots": "#d8b878"
+   }
+  },
+  {
+   "key": "barde_fer",
+   "kind": "gadget",
+   "stack": 1,
+   "barde": {
+    "armor": 5,
+    "mat": "fer"
+   },
+   "icon": {
+    "shape": "barde",
+    "color": "#b8bcc2",
+    "spots": "#7a5a3a"
+   }
+  },
+  {
+   "key": "barde_or",
+   "kind": "gadget",
+   "stack": 1,
+   "barde": {
+    "armor": 7,
+    "mat": "or"
+   },
+   "icon": {
+    "shape": "barde",
+    "color": "#e8c040",
+    "spots": "#9a2a22"
+   }
+  },
+  {
+   "key": "barde_diamant",
+   "kind": "gadget",
+   "stack": 1,
+   "barde": {
+    "armor": 11,
+    "mat": "diamant"
+   },
+   "icon": {
+    "shape": "barde",
+    "color": "#5ae0d8",
+    "spots": "#3a4a6a"
+   }
+  },
+  {
+   "key": "armure_loup",
+   "kind": "gadget",
+   "stack": 1,
+   "armor": {
+    "slot": "loup",
+    "durability": 64,
+    "defense": 0
+   },
+   "repair": "ecaille_tatou",
+   "icon": {
+    "shape": "armure_loup",
+    "color": "#b88a6a",
+    "spots": "#6a4a3a"
+   }
+  },
+  {
    "key": "harnais",
    "kind": "material",
    "stack": 1,

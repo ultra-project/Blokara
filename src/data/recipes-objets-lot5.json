@@ -375,6 +375,48 @@
     "id": "mannequin",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "C",
+    "T"
+   ],
+   "key": {
+    "C": "coeur_pesant",
+    "T": "tige_bourrasque"
+   },
+   "result": {
+    "id": "masse",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "CCC",
+    "C C"
+   ],
+   "key": {
+    "C": "cuir"
+   },
+   "result": {
+    "id": "barde_cuir",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "E  ",
+    "EEE",
+    "E E"
+   ],
+   "key": {
+    "E": "ecaille_tatou"
+   },
+   "result": {
+    "id": "armure_loup",
+    "count": 1
+   }
   }
  ],
  "shapeless": [

@@ -7372,8 +7372,8 @@
   {
    "id": "blokara:alambic",
    "key": "alambic",
-   "pattern": "metal",
-   "layer": "opaque",
+   "pattern": "table",
+   "layer": "cutout",
    "hardness": 0.5,
    "resistance": 0.5,
    "tool": "pioche",
@@ -7384,13 +7384,22 @@
     "top": "#c8a04a",
     "side": "#9a7a3a",
     "bottom": "#6a5430"
+   },
+   "model": "alembic",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ]
    }
   },
   {
    "id": "blokara:composteur",
    "key": "composteur",
-   "pattern": "hay",
-   "layer": "opaque",
+   "pattern": "table",
+   "layer": "cutout",
    "hardness": 0.6,
    "resistance": 0.6,
    "tool": "hache",
@@ -7414,7 +7423,8 @@
      7,
      8
     ]
-   }
+   },
+   "model": "composter"
   },
   {
    "id": "blokara:pied_citrouille",

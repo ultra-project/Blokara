@@ -1236,6 +1236,37 @@ export function stationPixel(kind, role, face, x, y) {
       default: return stone;
     }
   }
+  if (kind === 7) {
+    const copper = [0.7, 0.38, 0.2], glass = [0.78, 0.86, 0.88];
+    switch (role) {
+      case 0: case 1: {
+        if (top) return mul([0.42, 0.41, 0.4], g);
+        if (role === 1 && Math.abs((x % 16) - 7.5) < 3 && y < 3) return y === 0 ? [1, 0.55, 0.12] : [0.8, 0.25, 0.05];
+        const row = y >> 1;
+        return ((x + (row % 2) * 2) % 4 === 0 || y % 2 === 0) ? [0.6, 0.56, 0.5] : mul([0.52, 0.3, 0.22], g);
+      }
+      case 2: case 4: case 5: case 11: return mul(copper, (x % 16 === 6 || x % 16 === 7) && !top ? 1.35 : (0.85 + 0.25 * hashPix(x >> 1, y >> 1, 71)));
+      case 3: return x % 3 === 1 ? [0.86, 0.72, 0.38] : [0.62, 0.48, 0.2];
+      case 6: case 7: return top ? [0.85, 0.55, 0.15] : y < 6.5 ? [0.92, 0.62, 0.2] : glass;
+      case 8: case 9: {
+        const k = Math.floor((x % 16) / 4) % 3;
+        const liq = k === 0 ? [0.85, 0.16, 0.3] : k === 1 ? [0.24, 0.42, 0.95] : [0.36, 0.85, 0.3];
+        return top ? glass : y < 6 ? liq : glass;
+      }
+      case 10: return mul([0.6, 0.44, 0.28], g);
+      default: return copper;
+    }
+  }
+  if (kind === 8) {
+    const spruce = [0.3, 0.21, 0.13], oak = [0.55, 0.42, 0.27];
+    switch (role) {
+      case 0: return mul(spruce, g);
+      case 1: return ((x % 16 === 3 || x % 16 === 12) && y % 5 === 3 && !top) ? [0.22, 0.22, 0.24] : mul(oak, g * (top ? 0.85 : 1));
+      case 2: return planks(mul(oak, 0.8), 94);
+      case 5: return hashPix(x >> 1, y >> 1, 81) > 0.45 ? [0.92, 0.9, 0.84] : [0.24, 0.16, 0.09];
+      default: { const h = hashPix(x, y, 82); return h > 0.86 ? [0.3, 0.46, 0.16] : h > 0.8 ? [0.6, 0.36, 0.14] : mul([0.24, 0.16, 0.09], 0.8 + 0.4 * hashPix(x >> 1, y >> 1, 83)); }
+    }
+  }
   const oakL = [0.56, 0.39, 0.22], w0 = [0.72, 0.18, 0.16], w1 = [0.2, 0.38, 0.62], w2 = [0.92, 0.86, 0.66];
   switch (role) {
     case 0: return mul(oakL, g);
@@ -1298,7 +1329,7 @@ function drawDepthBoxes(ctx, boxes, pixel) {
 
 function drawStationIcon(ctx, def) {
   const model = STATION_MODELS[def.model];
-  const sdef = BLOCK_DEFS[withState(def.num, { facing: 's' })];
+  const sdef = BLOCK_DEFS[withState(def.num, def.model === 'composter' ? { level: 6 } : { facing: 's' })];
   const boxes = modelBoxes(sdef).map((b) => [...b.slice(0, 6).map((v) => v * 16), b[6]]);
   drawDepthBoxes(ctx, boxes, (b, face, x, y, endX) => {
     const alongX = stationEndsX(model, b[6], b, 's');
@@ -1881,7 +1912,7 @@ function drawBlockIcon(ctx, def) {
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
     case 'chest': drawChestIcon(ctx, def); return;
     case 'workbench': drawWorkbenchIcon(ctx, def); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': drawStationIcon(ctx, def); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': drawStationIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }

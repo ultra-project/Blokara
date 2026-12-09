@@ -2,8 +2,9 @@
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
 import { vibrationSound, sniffSound, guetteurRoarSound, sonicChargeSound, sonicBoomSound, windSound, creakSound, crumbleSound, shellShotSound, shellPopSound, fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
-  clickSound, thwackSound, explosionSound, bigExplosionSound, armedSound, sirenSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, forgeHitSound, forgeDunkSound, forgeQuenchSound, quillSound, mapMarkSound, featherSound, arrowWhooshSound, shuttleSound, loomBeatSound, anvilClangSound, anvilShatterSound, grindSound, disenchantSound, sawSpinSound, sawCutSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
-  shellOpenSound, shellCloseSound, mannequinSound, elytraSound, beaconActivateSound, beaconDeactivateSound, beaconPulseSound, beaconPowerSound, gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
+  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, forgeHitSound, forgeDunkSound, forgeQuenchSound, quillSound, mapMarkSound, featherSound, arrowWhooshSound, shuttleSound, loomBeatSound, anvilClangSound, anvilShatterSound, grindSound, disenchantSound, sawSpinSound, sawCutSound, bubblingSound, brewPopSound, brewDripSound, brewSparkleSound, compostFillSound, compostReadySound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
+  shellOpenSound, shellCloseSound, mannequinSound, elytraSound, tridentSound, maceSound, bardeSound, beaconActivateSound, beaconDeactivateSound, beaconPulseSound, beaconPowerSound, gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
+import { bigExplosionSound, armedSound, sirenSound } from './synth.js'; // gros explosifs (entity/explosives.js)
 import { mobVoice } from './mobVoices.js';
 
 /** Priorités : en cas de polyphonie pleine, les sons les moins importants cèdent leur voix. */
@@ -142,6 +143,19 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('fletri:birth', (e) => engine.play('fletri:birth', witherSound, { kind: 'birth' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
     events.on('fletri:shoot', (e) => engine.play('fletri:shoot', witherSound, { blue: e.blue }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('fletri:armor', (e) => engine.play('fletri:armor', witherSound, { kind: 'armor' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('barde:equip', (e) => engine.play('barde:equip', bardeSound, { kind: e.kind }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('barde:remove', (e) => engine.play('barde:remove', bardeSound, { kind: 'remove' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('loup:armorhit', (e) => engine.play('loup:armorhit', bardeSound, { kind: 'hit' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('loup:armorbreak', (e) => engine.play('loup:armorbreak', bardeSound, { kind: 'break' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('loup:armorrepair', (e) => engine.play('loup:armorrepair', bardeSound, { kind: 'repair' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('tatou:brush', (e) => engine.play('tatou:brush', brushSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('trident:throw', (e) => engine.play('trident:throw', tridentSound, { kind: 'throw' }, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('trident:hit', (e) => engine.play('trident:hit', tridentSound, { kind: 'hit' }, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('trident:stuck', (e) => engine.play('trident:stuck', tridentSound, { kind: 'stuck' }, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('trident:return', (e) => engine.play('trident:return', tridentSound, { kind: 'return' }, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('trident:catch', (e) => engine.play('trident:catch', tridentSound, { kind: 'catch' }, { category: 'joueur', priority: P.normal })),
+    events.on('trident:riptide', (e) => engine.play('trident:riptide', tridentSound, { kind: 'riptide', level: e.level }, { category: 'joueur', priority: P.high })),
+    events.on('masse:smash', (e) => engine.play('masse:smash', maceSound, { fall: e.fall, burst: e.burst }, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('elytres:open', (e) => engine.play('elytres:open', elytraSound, { kind: 'open' }, { category: 'joueur', priority: P.high })),
     events.on('elytres:wind', (e) => engine.play('elytres:wind', elytraSound, { kind: 'wind', speed: e.speed }, { category: 'joueur', priority: P.low })),
     events.on('elytres:boost', (e) => engine.play('elytres:boost', elytraSound, { kind: 'boost' }, { category: 'joueur', priority: P.high })),
@@ -207,6 +221,14 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('grind:spin', (e) => engine.play('grind:spin', grindSound, { dur: e.dur }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('grind:runes', (e) => engine.play('grind:runes', disenchantSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('saw:spin', (e) => engine.play('saw:spin', sawSpinSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('brew:boil', (e) => engine.play('brew:boil', bubblingSound, { n: 9, dur: 0.9 }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('brew:bubbling', (e) => engine.play('brew:bubbling', bubblingSound, { n: 3, dur: 0.5 }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.low })),
+    events.on('brew:pop', (e) => engine.play('brew:pop', brewPopSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('brew:drip', (e) => engine.play('brew:drip', brewDripSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('brew:sparkle', (e) => engine.play('brew:sparkle', brewSparkleSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('compost:fill', (e) => engine.play('compost:fill', compostFillSound, { result: e.result }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('compost:ready', (e) => engine.play('compost:ready', compostReadySound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('compost:empty', (e) => engine.play('compost:empty', compostReadySound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('saw:cut', (e) => engine.play('saw:cut', sawCutSound, { dur: e.dur }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('workbench:hit', (e) => engine.play('workbench:hit', workbenchHitSound, { force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('workbench:craft', (e) => engine.play('workbench:craft', workbenchCraftSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),

@@ -23,7 +23,7 @@
 //   info.x = motif + 64 × variante (variante : tuile de sprite, moitié de porte, fil du bois…)
 //   info.y = type de face + 8 × (u + 64 × v), u et v en seizièmes (sprites seulement)
 //   info.z = ombrage directionnel × teinte de colonne × occlusion ambiante
-import { STATION_MODELS, STATION_VARIANT, stationRole, stationOffset, stationEndsX } from './stationModels.js';
+import { STATION_MODELS, STATION_VARIANT, stationRole, stationOffset, stationEndsX, stationBoxes } from './stationModels.js';
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS, BLOCK_STYLE } from './blocks.js';
 import { CATCH } from './flammability.js';
 import { TEX_SET, texVariant } from './blockTextures.js';
@@ -291,7 +291,7 @@ export function modelBoxes(def, conn = 0) {
 function computeBoxes(def, conn) {
   const st = def.state;
   const station = STATION_MODELS[def.model];
-  if (station) return rotateAll(station.boxes.map((b) => B(...b)), st.facing ?? 'n');
+  if (station) return rotateAll(stationBoxes(station, st).map((b) => B(...b)), st.facing ?? 'n');
   switch (def.model) {
     case 'slab':
       return st.type === 'double' ? [B(0, 0, 0, 16, 16, 16)] : st.type === 'top' ? [B(0, 8, 0, 16, 16, 16)] : [B(0, 0, 0, 16, 8, 16)];
@@ -894,7 +894,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': pushStation(t, def, x, y, z, tint); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': pushStation(t, def, x, y, z, tint); return;
     case 'lectern': case 'cauldron': case 'bell':
     case 'campfire': case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':

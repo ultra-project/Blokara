@@ -1937,3 +1937,148 @@ export function elytraSound(ctx, out, t, p = {}) {
   ping(ctx, out, t + 0.16, rand(1600, 1900), 0.05, 0.05, 'triangle');
   return 0.5;
 }
+
+// --- Alambic, composteur ------------------------------------------------------------------------------
+
+/** Bouillonnement : petites bulles qui éclatent (sinus qui montent très vite). */
+export function bubblingSound(ctx, out, t, { n = 5, dur = 0.6 } = {}) {
+  for (let i = 0; i < n; i++) {
+    const d = t + Math.random() * dur, f = rand(300, 700);
+    sweepOsc(ctx, d, 'sine', f, f * rand(1.6, 2.4), 0.05).connect(envAD(ctx, d, 0.004, 0.045, rand(0.03, 0.07))).connect(out);
+  }
+  return dur + 0.1;
+}
+/** Chapiteau qui saute : « pop » creux puis jet de vapeur. */
+export function brewPopSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'sine', 240, 620, 0.06).connect(envAD(ctx, t, 0.002, 0.07, 0.35)).connect(out);
+  ping(ctx, out, t + 0.01, 1320, 0.25, 0.05, 'triangle');
+  const hiss = filter(ctx, 'highpass', 2500, 0.7);
+  noise(ctx, t + 0.02, 0.7).connect(hiss).connect(envASR(ctx, t + 0.02, 0.02, 0.2, 0.45, 0.2)).connect(out);
+  return 0.8;
+}
+/** Goutte de potion dans le ballon : « plic » cristallin. */
+export function brewDripSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'sine', 900, 2200, 0.04).connect(envAD(ctx, t, 0.002, 0.05, 0.16)).connect(out);
+  ping(ctx, out, t + 0.05, 1760, 0.5, 0.05, 'triangle');
+  ping(ctx, out, t + 0.1, 2637, 0.5, 0.035);
+  return 0.7;
+}
+/** Fioles prêtes : arpège montant scintillant. */
+export function brewSparkleSound(ctx, out, t) {
+  [76, 81, 84, 88, 93].forEach((m, i) => ping(ctx, out, t + i * 0.055, 440 * 2 ** ((m - 69) / 12), 0.55, 0.04, 'triangle'));
+  return 0.9;
+}
+/** Objet qui tombe dans le compost : « floc » mou et froissement de feuilles. */
+export function compostFillSound(ctx, out, t, { result = 'added' } = {}) {
+  noise(ctx, t, 0.16, 'brown').connect(filter(ctx, 'lowpass', 700, 1)).connect(envAD(ctx, t, 0.004, 0.14, 0.45)).connect(out);
+  sweepOsc(ctx, t, 'sine', 180, 90, 0.1).connect(envAD(ctx, t, 0.003, 0.09, 0.25)).connect(out);
+  if (result !== 'missed') noise(ctx, t + 0.04, 0.2, 'pink').connect(filter(ctx, 'bandpass', 2400, 1.2)).connect(envASR(ctx, t + 0.04, 0.02, 0.06, 0.1, 0.1)).connect(out);
+  return 0.35;
+}
+/** Compost mûr / vidé : bruissement sec et petit carillon. */
+export function compostReadySound(ctx, out, t) {
+  noise(ctx, t, 0.3, 'pink').connect(filter(ctx, 'bandpass', 3000, 1)).connect(envASR(ctx, t, 0.02, 0.1, 0.18, 0.12)).connect(out);
+  [84, 88, 91].forEach((m, i) => ping(ctx, out, t + 0.05 + i * 0.06, 440 * 2 ** ((m - 69) / 12), 0.4, 0.035, 'triangle'));
+  return 0.6;
+}
+/**
+ * Trident : `kind` = throw (sifflement d'air qui s'éloigne), hit (chair touchée, éclaboussure), stuck
+ * (acier planté qui vibre), return (appel aigu en glissando), catch (claquement dans la main), riptide
+ * (vague qui s'enroule et rugit).
+ */
+export function tridentSound(ctx, out, t, p = {}) {
+  const k = p.kind ?? 'throw';
+  if (k === 'throw') {
+    noise(ctx, t, 0.35).connect(filter(ctx, 'bandpass', 2400, 2)).connect(envAD(ctx, t, 0.005, 0.3, 0.35)).connect(out);
+    sweepOsc(ctx, t, 'triangle', 900, 420, 0.3).connect(envAD(ctx, t, 0.005, 0.28, 0.06)).connect(out);
+    return 0.4;
+  }
+  if (k === 'hit') {
+    noise(ctx, t, 0.12, 'brown').connect(filter(ctx, 'lowpass', 900, 1)).connect(envAD(ctx, t, 0.002, 0.1, 0.55)).connect(out);
+    noise(ctx, t + 0.02, 0.3, 'pink').connect(filter(ctx, 'bandpass', 1800, 1.2)).connect(envAD(ctx, t + 0.02, 0.005, 0.25, 0.25)).connect(out);
+    ping(ctx, out, t, rand(2600, 2900), 0.12, 0.05, 'triangle');
+    return 0.4;
+  }
+  if (k === 'stuck') {
+    noise(ctx, t, 0.06, 'brown').connect(filter(ctx, 'lowpass', 1200, 1)).connect(envAD(ctx, t, 0.001, 0.05, 0.6)).connect(out);
+    // L'acier vibre : deux partiels qui battent.
+    ping(ctx, out, t + 0.005, rand(1150, 1250), 0.5, 0.07, 'triangle');
+    ping(ctx, out, t + 0.005, rand(1170, 1280) * 2.01, 0.35, 0.03, 'sine');
+    return 0.6;
+  }
+  if (k === 'return') {
+    sweepOsc(ctx, t, 'sine', 600, 1500, 0.5).connect(envASR(ctx, t, 0.05, 0.3, 0.2, 0.08)).connect(out);
+    sweepOsc(ctx, t + 0.04, 'triangle', 900, 2200, 0.5).connect(envASR(ctx, t + 0.04, 0.05, 0.3, 0.2, 0.04)).connect(out);
+    noise(ctx, t, 0.5, 'pink').connect(filter(ctx, 'bandpass', 3000, 3)).connect(envASR(ctx, t, 0.1, 0.25, 0.2, 0.06)).connect(out);
+    return 0.6;
+  }
+  if (k === 'catch') {
+    noise(ctx, t, 0.05).connect(filter(ctx, 'bandpass', 1400, 1.5)).connect(envAD(ctx, t, 0.001, 0.04, 0.45)).connect(out);
+    ping(ctx, out, t + 0.01, rand(1700, 1900), 0.18, 0.05, 'triangle');
+    return 0.25;
+  }
+  // Impulsion : grondement de vague, puis l'eau siffle autour de soi.
+  const L = Math.max(1, p.level ?? 1);
+  noise(ctx, t, 1.1, 'brown').connect(filter(ctx, 'lowpass', 500 + L * 120, 0.9)).connect(envASR(ctx, t, 0.03, 0.6, 0.45, 0.5)).connect(out);
+  noise(ctx, t + 0.05, 1, 'pink').connect(filter(ctx, 'bandpass', 1200, 1)).connect(envASR(ctx, t + 0.05, 0.08, 0.5, 0.4, 0.28)).connect(out);
+  sweepOsc(ctx, t, 'sawtooth', 110, 220 + L * 40, 0.9).connect(filter(ctx, 'lowpass', 700, 1)).connect(envASR(ctx, t, 0.05, 0.5, 0.35, 0.07)).connect(out);
+  return 1.2;
+}
+
+/** Masse : coup écrasant (impact sourd, craquement du sol, souffle grave), plus fort avec la chute. */
+export function maceSound(ctx, out, t, p = {}) {
+  const k = Math.min(1, (p.fall ?? 3) / 12);
+  noise(ctx, t, 0.5, 'brown').connect(filter(ctx, 'lowpass', 300 + 400 * k, 1.2)).connect(envAD(ctx, t, 0.002, 0.45, 0.8)).connect(out);
+  sweepOsc(ctx, t, 'sine', 120, 38, 0.5 + 0.3 * k).connect(envAD(ctx, t, 0.002, 0.5 + 0.3 * k, 0.7)).connect(out);
+  noise(ctx, t, 0.12).connect(filter(ctx, 'bandpass', 2200, 1.5)).connect(envAD(ctx, t, 0.001, 0.1, 0.35)).connect(out);
+  ping(ctx, out, t + 0.004, rand(700, 800), 0.25, 0.08, 'triangle');
+  // Le sol craque autour.
+  for (let i = 0; i < 4; i++) noise(ctx, t + 0.05 + i * 0.05, 0.06, 'pink').connect(filter(ctx, 'bandpass', rand(600, 1400), 2)).connect(envAD(ctx, t + 0.05 + i * 0.05, 0.002, 0.05, 0.2)).connect(out);
+  if (p.burst) noise(ctx, t + 0.05, 0.9, 'pink').connect(filter(ctx, 'bandpass', 900, 0.8)).connect(envASR(ctx, t + 0.05, 0.05, 0.4, 0.4, 0.3)).connect(out);
+  return 1;
+}
+
+/**
+ * Armures d'animaux : `kind` = cuir (cuir qui se tend et boucles), fer / or / diamant (plaques qui
+ * claquent, résonance du métal ; le diamant tinte), remove (sangles défaites), hit (écailles qui
+ * craquent), break (carapace qui éclate), repair (écaille qui se clipse).
+ */
+export function bardeSound(ctx, out, t, p = {}) {
+  const k = p.kind ?? 'fer';
+  if (k === 'cuir' || k === 'ecaille') {
+    noise(ctx, t, 0.3, 'pink').connect(filter(ctx, 'bandpass', 900, 1.2)).connect(envAD(ctx, t, 0.02, 0.25, 0.3)).connect(out);
+    ping(ctx, out, t + 0.18, rand(1500, 1700), 0.06, 0.05, 'triangle');
+    ping(ctx, out, t + 0.26, rand(1300, 1500), 0.06, 0.04, 'triangle');
+    if (k === 'ecaille') noise(ctx, t + 0.05, 0.12, 'white').connect(filter(ctx, 'bandpass', 3000, 2)).connect(envAD(ctx, t + 0.05, 0.002, 0.1, 0.18)).connect(out);
+    return 0.4;
+  }
+  if (k === 'remove') {
+    noise(ctx, t, 0.25, 'pink').connect(filter(ctx, 'bandpass', 700, 1)).connect(envAD(ctx, t, 0.01, 0.22, 0.25)).connect(out);
+    ping(ctx, out, t + 0.1, rand(1100, 1300), 0.08, 0.05, 'triangle');
+    return 0.35;
+  }
+  if (k === 'hit') {
+    for (let i = 0; i < 3; i++) noise(ctx, t + i * 0.025, 0.04, 'white').connect(filter(ctx, 'bandpass', rand(1800, 3200), 2)).connect(envAD(ctx, t + i * 0.025, 0.001, 0.035, 0.3)).connect(out);
+    noise(ctx, t, 0.1, 'brown').connect(filter(ctx, 'lowpass', 700, 1)).connect(envAD(ctx, t, 0.002, 0.08, 0.35)).connect(out);
+    return 0.2;
+  }
+  if (k === 'break') {
+    noise(ctx, t, 0.35, 'brown').connect(filter(ctx, 'lowpass', 900, 1)).connect(envAD(ctx, t, 0.002, 0.3, 0.6)).connect(out);
+    for (let i = 0; i < 7; i++) noise(ctx, t + i * 0.03, 0.05, 'white').connect(filter(ctx, 'bandpass', rand(1500, 4200), 2)).connect(envAD(ctx, t + i * 0.03, 0.001, 0.05, 0.3)).connect(out);
+    return 0.5;
+  }
+  if (k === 'repair') {
+    ping(ctx, out, t, rand(1700, 1900), 0.05, 0.06, 'triangle');
+    noise(ctx, t, 0.06, 'white').connect(filter(ctx, 'bandpass', 2400, 2)).connect(envAD(ctx, t, 0.001, 0.05, 0.2)).connect(out);
+    return 0.2;
+  }
+  // Métal : deux plaques qui claquent, puis la résonance (plus claire pour l'or, cristalline pour le diamant).
+  const f0 = k === 'diamant' ? 2400 : k === 'or' ? 1300 : 900;
+  noise(ctx, t, 0.06).connect(filter(ctx, 'bandpass', 2000, 1.5)).connect(envAD(ctx, t, 0.001, 0.05, 0.45)).connect(out);
+  ping(ctx, out, t + 0.004, f0 * rand(0.97, 1.03), 0.45, 0.07, 'triangle');
+  ping(ctx, out, t + 0.004, f0 * 2.76 * rand(0.98, 1.02), 0.3, 0.03, 'sine');
+  noise(ctx, t + 0.12, 0.05).connect(filter(ctx, 'bandpass', 2400, 1.5)).connect(envAD(ctx, t + 0.12, 0.001, 0.05, 0.35)).connect(out);
+  ping(ctx, out, t + 0.124, f0 * 1.18 * rand(0.97, 1.03), 0.4, 0.05, 'triangle');
+  if (k === 'diamant') for (let i = 0; i < 3; i++) ping(ctx, out, t + 0.2 + i * 0.07, rand(3500, 5200), 0.2, 0.025, 'sine');
+  return 0.8;
+}

@@ -20,6 +20,7 @@ export const LOOT_TABLES = {
     rolls: [3, 7],
     entries: [
       { item: 'disque_horizon', count: [1, 1], weight: 1 },
+      { item: 'barde_cuir', count: [1, 1], weight: 3 }, { item: 'barde_fer', count: [1, 1], weight: 2 }, { item: 'barde_or', count: [1, 1], weight: 1 },
       { item: 'pain', count: [1, 4], weight: 15 }, { item: 'pomme', count: [1, 5], weight: 15 },
       { item: 'ble', count: [2, 8], weight: 10 }, { item: 'graines_ble', count: [2, 6], weight: 10 },
       { item: 'carotte', count: [1, 4], weight: 8 }, { item: 'pomme_de_terre', count: [1, 4], weight: 8 },
@@ -68,6 +69,7 @@ export const LOOT_TABLES = {
     entries: [
       { item: 'disque_dune', count: [1, 1], weight: 1 },
       { item: 'selle', count: [1, 1], weight: 4 }, { item: 'etiquette', count: [1, 1], weight: 3 },
+      { item: 'barde_fer', count: [1, 1], weight: 3 }, { item: 'barde_or', count: [1, 1], weight: 2 }, { item: 'barde_diamant', count: [1, 1], weight: 1 },
       { item: 'os', count: [2, 7], weight: 15 }, { item: 'chair_putrefiee', count: [2, 7], weight: 15 },
       { item: 'pepite_or', count: [3, 12], weight: 14 }, { item: 'lingot_or', count: [1, 4], weight: 10 },
       { item: 'lingot_fer', count: [1, 4], weight: 8 }, { item: 'emeraude', count: [1, 3], weight: 6 },
@@ -78,7 +80,7 @@ export const LOOT_TABLES = {
   pyramide_crypte: {
     rolls: [4, 7],
     entries: [
-      { item: 'talisman_survie', count: [1, 1], weight: 2 }, { item: 'elytres', count: [1, 1], weight: 2 },
+      { item: 'talisman_survie', count: [1, 1], weight: 2 }, { item: 'elytres', count: [1, 1], weight: 2 }, { item: 'coeur_pesant', count: [1, 1], weight: 1 },
       { item: 'disque_eclipse', count: [1, 1], weight: 1 },
       { item: 'disque_nebuleuse', count: [1, 1], weight: 1 },
       { item: 'lingot_or', count: [2, 6], weight: 15 }, { item: 'bloc_or', count: [1, 1], weight: 3 },
@@ -91,8 +93,9 @@ export const LOOT_TABLES = {
   donjon: {
     rolls: [4, 8],
     entries: [
-      { item: 'talisman_survie', count: [1, 1], weight: 1 },
+      { item: 'talisman_survie', count: [1, 1], weight: 1 }, { item: 'coeur_pesant', count: [1, 1], weight: 1 },
       { item: 'selle', count: [1, 1], weight: 5 }, { item: 'etiquette', count: [1, 1], weight: 4 },
+      { item: 'barde_fer', count: [1, 1], weight: 4 }, { item: 'barde_or', count: [1, 1], weight: 2 }, { item: 'barde_diamant', count: [1, 1], weight: 1 },
       { item: 'laisse', count: [1, 2], weight: 3 },
       { item: 'disque_aube', count: [1, 1], weight: 1 },
       { item: 'disque_braise', count: [1, 1], weight: 1 },

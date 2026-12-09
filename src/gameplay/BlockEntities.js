@@ -5,6 +5,10 @@ import { maxStack, getItem } from '../items/items.js';
 import { BLOCK_DEFS, BLOCK_COUNT, withState } from '../world/blocks.js';
 import { newBrewingStand, tickBrewingStand } from './potions.js';
 import { SMELT_XP } from './xp.js';
+import { events } from '../events.js';
+
+/** Temps depuis le dernier bouillonnement de chaque alambic (hors sauvegarde). */
+const BUBBLE = new WeakMap();
 
 /** Type d'entité de chaque bloc à contenu (par clé ; tous ses états comptent). */
 const CONTAINER_KEYS = {
@@ -113,7 +117,20 @@ export class BlockEntities {
       if (be.type === 'fourneau') {
         tickFurnace(be, dt);
         if (world && (be.burn > 0) !== !!be.lit) syncFurnaceLit(world, k, be);
-      } else if (be.type === 'alambic') tickBrewingStand(be, dt);
+      } else if (be.type === 'alambic') {
+        // Infusion : bouillonnement de temps en temps, grande animation quand la potion est prête
+        // (render/stationAnimations.js).
+        const done = tickBrewingStand(be, dt);
+        if (done || be.brew > 0) {
+          const [x, y, z] = k.split(',').map(Number);
+          if (done) events.emit('brew:done', { x, y, z });
+          else {
+            const b = (BUBBLE.get(be) ?? 0) + dt;
+            BUBBLE.set(be, b > 0.6 ? 0 : b);
+            if (b > 0.6) events.emit('brew:bubble', { x, y, z });
+          }
+        }
+      }
     }
   }
 

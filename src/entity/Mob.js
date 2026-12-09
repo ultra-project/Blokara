@@ -7,6 +7,7 @@ import { effectiveSkyLight } from './spawning.js';
 import { findPath } from './pathfinding.js';
 import { buildModel, animateModel, disposeModel } from './models.js';
 import { RIDEABLE, saddleTop, syncGear, disposeGear } from './harness.js';
+import { disposeArmor } from './mobArmorModel.js';
 import {
   GoalSelector, PanicGoal, WanderGoal, LookAtPlayerGoal, IdleLookGoal, SeekShadeGoal, MeleeGoal, RangedGoal,
   AvoidPlayerGoal, EatGrassGoal, TemptGoal, BreedGoal, FollowParentGoal, GoHomeGoal, SitGoal, FollowOwnerGoal,
@@ -23,6 +24,7 @@ import { BLOCK } from '../world/blocks.js';
 import { events } from '../events.js';
 import { MIN_Y } from '../world/constants.js';
 import { weatherRef } from '../gameplay/weather.js';
+import { absorbMobArmor } from '../gameplay/bardes.js';
 
 const JUMP_SPEED = 9.6;         // un peu plus d'un bloc
 const INVULNERABLE = 0.5;       // s après un coup (§7.3)
@@ -155,6 +157,8 @@ export class Mob {
     this.leader = null;           // agent : équipier de tête du binôme (null pour celui de tête)
     this.name = null;             // nom donné avec une étiquette (affiché au-dessus, jamais de disparition)
     this.saddled = false;         // sellé : le joueur peut monter dessus
+    this.barding = null;          // barde du cheval (clé de l’objet), src/gameplay/bardes.js
+    this.wolfArmor = null;        // cuirasse du loup : { damage }
     this.rider = null;            // joueur en selle
     this.leash = null;            // { player: true } ou { x, y, z } (piquet de clôture)
     this.status = null;           // effet d'une flèche : { type, ticks, color }
@@ -869,6 +873,8 @@ export class Mob {
       this.closedTicks = 30;
       if (this.hp - amount < this.maxHp / 2 && this.hp - amount > 0) events.emit('clapet:hurt', { mob: this });
     }
+    // Barde du cheval, cuirasse du loup (src/gameplay/bardes.js).
+    if (this.barding || this.wolfArmor) amount = absorbMobArmor(this, amount);
     this.hp -= amount;
     this.hurtTime = INVULNERABLE;
     this.flash = critical ? 0.45 : 0.3;
@@ -944,7 +950,7 @@ export class Mob {
 
   detach() {
     disposeGear(this);
-    if (this.model) disposeModel(this.model);
+    if (this.model) { disposeArmor(this.model); disposeModel(this.model); }
     this.model = null;
     this.flames = null;
   }
@@ -1159,6 +1165,8 @@ export class Mob {
     if (this.anchor) out.a = [Math.round(this.anchor.x), Math.round(this.anchor.z), this.anchor.radius];
     if (this.name) out.nm = this.name;
     if (this.saddled) out.se = 1;
+    if (this.barding) out.ba = this.barding;
+    if (this.wolfArmor) out.wa = this.wolfArmor.damage;
     if (this.trusting) out.tr = 1;
     if (this.base.metamorph) out.mt = this.metaTicks;
     if (this.cureTicks > 0) out.cu = this.cureTicks;

@@ -57,6 +57,10 @@ import { BeaconBeams, bindBeaconBeams } from './render/beaconBeams.js';
 import { ShellBoxes, bindShellBoxes } from './render/shellBoxes.js';
 import { Mannequins, bindMannequins } from './render/mannequins.js';
 import { ElytraFX, bindElytraFX } from './render/elytraFX.js';
+import { WeaponFX, bindWeaponFX } from './render/weaponFX.js';
+import { MobArmorFX, bindMobArmorFX } from './render/mobArmorFX.js';
+import { buildTrident, disposeTrident, tintTridents } from './render/tridentModel.js';
+import { setTridentModel } from './gameplay/trident.js';
 import { tickBeacons } from './gameplay/balise.js';
 import { updateGlint } from './render/enchantGlint.js';
 import { t, blockName } from './i18n.js';
@@ -348,6 +352,13 @@ bindStationAnimations(events, stationAnims);
 // Élytres : éclats du déploiement, sillages des ailes, poussée de fusée, atterrissage (render/elytraFX.js).
 const elytraFX = new ElytraFX({ particles: fx.particles, player: () => player });
 bindElytraFX(events, elytraFX);
+// Trident et masse : lancer, sillages, loyauté, impulsion, coup écrasant (render/weaponFX.js).
+setTridentModel(buildTrident, disposeTrident, tintTridents);
+const weaponFX = new WeaponFX({ particles: fx.particles, world, player: () => player });
+bindWeaponFX(events, weaponFX);
+// Bardes et cuirasse de loup : éclats, reflets, écailles qui sautent (render/mobArmorFX.js).
+bindMobArmorFX(events, new MobArmorFX({ particles: fx.particles }));
+events.on('trident:channel', (e) => weatherFX?.strikeAt(e.x, e.y, e.z));
 // Mannequins d'armurier : support de bois articulé, armure, poses, vacillement, casse (render/mannequins.js).
 const mannequins = new Mannequins({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities, particles: fx.particles, player: () => player });
 bindMannequins(events, mannequins);
@@ -903,6 +914,7 @@ function frame() {
   shellBoxes.update(dt);
   mannequins.update(dt, player.position);
   elytraFX.update(dt);
+  weaponFX.update(dt);
   updateGlint(elapsed);
   chestAnims.update(dt);
   poleFX.update(dt);
@@ -1054,4 +1066,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { weather: weatherFX, intro, enchantTables, beaconBeams, shellBoxes, mannequins, elytraFX, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { weather: weatherFX, intro, enchantTables, beaconBeams, shellBoxes, mannequins, elytraFX, weaponFX, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
