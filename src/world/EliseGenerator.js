@@ -29,6 +29,7 @@ export const ELISE_LOOT_TABLES = {
   greffe_elise: {
     rolls: [3, 6],
     entries: [
+      { item: 'ornement_justice', count: [1, 1], weight: 3 },
       { item: 'papier', count: [3, 12], weight: 25 }, { item: 'dossier', count: [1, 3], weight: 15 },
       { item: 'livre', count: [1, 3], weight: 10 }, { item: 'code_penal', count: [1, 1], weight: 6 },
       { item: 'resolution_1373', count: [1, 1], weight: 5 }, { item: 'emeraude', count: [1, 3], weight: 6 },
@@ -38,6 +39,7 @@ export const ELISE_LOOT_TABLES = {
   archives_elise: {
     rolls: [4, 8],
     entries: [
+      { item: 'ornement_runes', count: [1, 1], weight: 3 },
       { item: 'papier', count: [4, 16], weight: 20 }, { item: 'dossier', count: [1, 4], weight: 15 },
       { item: 'livre', count: [1, 4], weight: 12 }, { item: 'eclat_equitine', count: [1, 4], weight: 10 },
       { item: 'convention_1999', count: [1, 1], weight: 5 }, { item: 'statut_rome', count: [1, 1], weight: 5 },

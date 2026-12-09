@@ -2,7 +2,10 @@
 // inventaire (grille 2×2), établi (3×3), fourneau, coffre, onglet Créatif.
 // Actions : clic (prendre/poser/échanger/fusionner), clic droit (moitié / un seul),
 // Maj+clic (transfert rapide), clic hors du panneau (jeter la pile tenue).
-import { ITEMS, getItem, maxStack, maxDurability } from '../items/items.js';
+import { stackIconURL } from '../items/stackIcons.js';
+import { trimLabel } from '../items/armorTrims.js';
+import { PATTERNS, DYE_NAMES } from '../items/bannerPatterns.js';
+import { ITEMS, getItem, maxStack, maxDurability, stackExtra, sameExtra } from '../items/items.js';
 import { iconURL } from '../items/icons.js';
 import { findRecipe, fuelValue, smeltResult, SMELT_SECONDS } from '../gameplay/crafting.js';
 import { isBundle, insertInto, takeOut, bundleFill, bundleWeight, BUNDLE_CAPACITY } from '../gameplay/sacs.js';
@@ -48,15 +51,15 @@ export function itemName(id) {
   return t(it.kind === 'block' ? `block.${id}` : `item.${id}`);
 }
 
-const same = (a, b) => a && b && a.id === b.id && !a.damage && !b.damage && !a.ench && !b.ench;
+const same = (a, b) => a && b && a.id === b.id && !a.damage && !b.damage && !a.ench && !b.ench && sameExtra(a, b);
 
 /** Signature du contenu d'une case (sert à ne réécrire que les cases qui changent). */
-const stackSig = (s) => (s ? `${s.id}|${s.count}|${s.damage ?? 0}|${s.ench ? JSON.stringify(s.ench) : ''}|${s.contents && isBundle(s.id) ? JSON.stringify(s.contents) : ''}` : '-');
+const stackSig = (s) => (s ? `${s.id}|${s.count}|${s.damage ?? 0}|${s.ench ? JSON.stringify(s.ench) : ''}|${stackExtra(s) ? JSON.stringify(stackExtra(s)) : ''}` : '-');
 
 /** Contenu HTML d'une case (icône, quantité, barre d'usure). */
 export function slotInner(stack) {
   if (!stack) return '';
-  const url = iconURL(stack.id);
+  const url = stackIconURL(stack);
   let html = `<img src="${url}" draggable="false" alt="">`;
   // Objet enchanté : voile violet découpé à la forme de l'icône, étincelles carrées (style.css).
   if (stack.ench) html += `<span class="glint" style="--icon:url(${url})"></span><i class="glint-spark"></i><i class="glint-spark b"></i>`;
@@ -217,7 +220,7 @@ export class InventoryScreen {
     // Les objets de la grille de fabrication et la pile tenue reviennent dans l'inventaire.
     for (const s of [...this.craft, this.cursor]) {
       if (!s) continue;
-      const left = this.player.inventory.add(s.id, s.count, s.damage ?? 0, s.ench);
+      const left = this.player.inventory.add(s.id, s.count, s.damage ?? 0, s.ench, stackExtra(s));
       if (left > 0) this.throwStack({ ...s, count: left });
     }
     this.craft = [];
@@ -327,13 +330,13 @@ export class InventoryScreen {
       const cells = this.craft.map((_, i) => slot(this.arrayRef('craft', this.craft, i)));
       top = `<div class="box"><div class="craft">${grid(cells, 3, 'grid')}${ARROW}<div class="result">${craftOut(3)}<span class="result-name"></span></div></div></div>`;
     } else if (STATIONS[k]) {
-      // Tailleur de pierre, meule, enclume, table de forge (src/gameplay/stations.js).
+      // Tailleur de pierre, meule, enclume, table de forge, métier à tisser (src/gameplay/stations.js).
       const st = STATIONS[k];
       title = st.title; hint = st.hint; subtitle = '<span class="station-cost"></span>';
       const ins = this.craft.map((_, i) => slot(this.arrayRef('station', this.craft, i, (x) => st.accepts(i, x))));
-      const n = k === 'tailleur_pierre' ? 12 : 1;
+      const n = st.outputs ?? 1;
       const outs = Array.from({ length: n }, (_, i) => slot({ group: 'stationOut', index: i, output: true, get: () => this.stationOptions()[i]?.stack ?? null, set: () => {}, accepts: () => false }, 'output'));
-      top = `<div class="box"><div class="craft">${grid(ins, ins.length, 'grid')}${ARROW}${n > 1 ? grid(outs, 6, 'grid') : `<div class="result">${outs[0]}<span class="result-name"></span></div>`}</div></div>`;
+      top = `<div class="box station-${k}"><div class="craft">${grid(ins, ins.length, 'grid')}${ARROW}${n > 1 ? grid(outs, 6, 'grid') : `<div class="result">${outs[0]}<span class="result-name"></span></div>`}</div></div>`;
     } else if (k === 'fourneau') {
       title = CONTAINER_TITLES[this.be?.block] ?? 'Fourneau'; plank = 'gold'; subtitle = '<span class="furnace-state"></span>';
       const s = this.be.slots;
@@ -689,6 +692,9 @@ export class InventoryScreen {
     if (it?.capacity) extra.push(`eau ${it.capacity - (s.damage ?? 0)}/${it.capacity}`);
     if (it?.bundle) extra.push(`${Math.round(bundleWeight(s))}/${BUNDLE_CAPACITY}`);
     if (s.book?.title) extra.push(`« ${s.book.title} » par ${s.book.author || '?'}`);
+    if (s.trim) extra.push(trimLabel(s.trim));
+    if (s.banner?.length) extra.push(s.banner.map((l) => `${PATTERNS[l.p]?.name ?? l.p} ${DYE_NAMES[l.c] ?? l.c}`).join(', '));
+    if (it?.bannerPattern) extra.push(`Motif : ${PATTERNS[it.bannerPattern]?.name ?? ''}`);
     Object.assign(kinds, { potion: 'Potion', rod: 'Outil', book: 'Livre', watering_can: 'Outil' });
     meta.textContent = [kinds[it?.kind] ?? '', max ? `${max - (s.damage ?? 0)}/${max}` : `×${s.count}`, ...extra.filter(Boolean)].join(' · ');
     if ((it?.bundle || it?.kind === 'block') && s.contents?.length) {
@@ -1054,7 +1060,7 @@ export class InventoryScreen {
     const p = this.player, s = o.stack;
     if (!shift && this.cursor && !(same(this.cursor, s) && this.cursor.count + s.count <= maxStack(s.id))) return;
     if (o.cost && !p.creative && !p.xp.spend(o.cost)) return;
-    if (shift) { const left = p.inventory.add(s.id, s.count, s.damage ?? 0, s.ench); if (left) this.throwStack({ ...s, count: left }); }
+    if (shift) { const left = p.inventory.add(s.id, s.count, s.damage ?? 0, s.ench, stackExtra(s)); if (left) this.throwStack({ ...s, count: left }); }
     else if (this.cursor) this.cursor.count += s.count;
     else this.cursor = { ...s };
     o.take(this.craft);

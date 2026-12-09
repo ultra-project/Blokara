@@ -8,12 +8,15 @@
 //    d'expérience ; deux objets identiques usés fusionnent leur usure (+5 %).
 //  - Enclume : répare avec le matériau de l'objet (25 % par unité), fusionne deux objets identiques
 //    (usure et enchantements), applique un livre enchanté ; coûte des niveaux, et l'enclume s'use.
-//  - Table de forge : un objet en diamant et un éclat d'équitine → le même objet en équitine
-//    (enchantements et usure gardés).
+//  - Table de forge : gabarit, pièce, matériau → ornement gravé, ou objet en diamant passé à l'équitine.
+//  - Métier à tisser : bannière, colorant, motif → une couche de plus sur la bannière.
 import { RECIPES, matches } from './crafting.js';
 import { getItem, maxDurability, ITEMS } from '../items/items.js';
 import { BLOCK_DEFS, BASES } from '../world/blocks.js';
 import { applyBook, bookCost, ENCHANTMENTS } from './enchanting.js';
+import { TRIMS, TRIM_MATERIALS } from '../items/armorTrims.js';
+import { ARMOR_SLOTS } from '../player/armor.js';
+import { BASIC_PATTERNS, ITEM_PATTERNS, DYE_HEX, MAX_LAYERS, bannerDye } from '../items/bannerPatterns.js';
 
 // --- Tailleur de pierre ---------------------------------------------------------------------------------
 
@@ -132,15 +135,52 @@ export const ANVIL_WEAR = { enclume: 'enclume_ebrechee', enclume_ebrechee: 'encl
 // --- Table de forge ------------------------------------------------------------------------------------------
 
 /** Sortie de la table de forge pour [objet en diamant, éclat d'équitine] : { stack } ou null. */
-export function smithingResult([a, b]) {
-  if (!a || !b || b.id !== 'eclat_equitine' || !a.id.endsWith('_diamant')) return null;
-  const id = a.id.replace(/_diamant$/, '_equitine');
-  if (!ITEMS[id]) return null;
-  // L'usure garde la même proportion.
-  const fromMax = maxDurability(a.id), toMax = maxDurability(id);
-  const damage = fromMax && toMax ? Math.round((a.damage ?? 0) / fromMax * toMax) : 0;
-  const { damage: _d, ...rest } = a;
-  return { stack: { ...rest, id, ...(damage ? { damage } : {}) } };
+/**
+ * Table de forge : [gabarit, pièce, matériau].
+ *  - Gabarit d'amélioration en équitine + objet en diamant + éclat d'équitine → le même objet en équitine
+ *    (enchantements, ornement et proportion d'usure gardés).
+ *  - Ornement (gabarit « ornement_<motif> ») + pièce d'armure + matériau d'ornement → la pièce gravée.
+ * Le gabarit est consommé, comme une unité de matériau.
+ */
+export function smithingResult([tpl, a, b]) {
+  if (!tpl || !a || !b) return null;
+  const t = getItem(tpl.id);
+  if (tpl.id === 'gabarit_equitine') {
+    if (b.id !== 'eclat_equitine' || !a.id.endsWith('_diamant')) return null;
+    const id = a.id.replace(/_diamant$/, '_equitine');
+    if (!ITEMS[id]) return null;
+    // L'usure garde la même proportion.
+    const fromMax = maxDurability(a.id), toMax = maxDurability(id);
+    const damage = fromMax && toMax ? Math.round((a.damage ?? 0) / fromMax * toMax) : 0;
+    const { damage: _d, ...rest } = a;
+    return { stack: { ...rest, id, count: 1, ...(damage ? { damage } : {}) } };
+  }
+  const p = t?.trimTemplate;
+  const armor = getItem(a.id)?.armor;
+  if (!p || !TRIMS[p] || !armor || !ARMOR_SLOTS.includes(armor.slot) || getItem(a.id)?.elytra || !TRIM_MATERIALS[b.id]) return null;
+  if (a.trim?.p === p && a.trim?.m === b.id) return null; // déjà gravée ainsi
+  return { stack: { ...a, count: 1, trim: { p, m: b.id } } };
+}
+
+/** Le gabarit d'ornement ou d'amélioration va dans la première case de la table de forge. */
+export const isSmithingTemplate = (id) => id === 'gabarit_equitine' || !!getItem(id)?.trimTemplate;
+
+// --- Métier à tisser ---------------------------------------------------------------------------------------
+
+const dyeOf = (id) => (/^colorant_/.test(id ?? '') ? id.slice(9) : null);
+/**
+ * Métier à tisser : [bannière, colorant, motif facultatif] → une bannière par motif possible, avec la
+ * nouvelle couche par-dessus. Sans gabarit : les motifs simples ; avec : seulement le sien (gardé).
+ */
+export function loomOptions([banner, dye, motif]) {
+  if (!banner || !dye || !bannerDye(banner.id) || !DYE_HEX[dyeOf(dye.id)]) return [];
+  const layers = banner.banner ?? [];
+  if (layers.length >= MAX_LAYERS) return [];
+  const c = dyeOf(dye.id);
+  const tpl = motif ? getItem(motif.id)?.bannerPattern : null;
+  if (motif && !ITEM_PATTERNS[tpl]) return [];
+  const list = tpl ? [tpl] : Object.keys(BASIC_PATTERNS);
+  return list.map((p) => ({ id: banner.id, count: 1, banner: [...layers, { p, c }] }));
 }
 
 // --- Description des postes pour l'écran ------------------------------------------------------------------------
@@ -151,7 +191,7 @@ export function smithingResult([a, b]) {
  */
 export const STATIONS = {
   tailleur_pierre: {
-    title: 'Tailleur de pierre', icon: 'pick', slots: 1,
+    title: 'Tailleur de pierre', icon: 'pick', slots: 1, outputs: 12,
     hint: 'Pose un bloc de pierre, puis choisis ce qu\'il devient',
     accepts: (i, s) => isStone(s.id),
     options: (c) => stonecutterOutputs(c[0]?.id).map((o) => ({ stack: { id: o.id, count: o.count }, take: (cc) => takeFrom(cc, 0, 1) })),
@@ -175,13 +215,19 @@ export const STATIONS = {
     },
   },
   table_forge: {
-    title: 'Table de forge', icon: 'pick', slots: 2,
-    hint: 'Un objet en diamant et un éclat d\'équitine : le même objet en équitine',
-    accepts: (i, s) => (i === 0 ? s.id.endsWith('_diamant') : s.id === 'eclat_equitine'),
+    title: 'Table de forge', icon: 'pick', slots: 3,
+    hint: 'Gabarit, pièce, matériau : grave un ornement sur une armure, ou passe un objet en diamant à l\'équitine',
+    accepts: (i, s) => (i === 0 ? isSmithingTemplate(s.id) : i === 1 ? !!maxDurability(s.id) : s.id === 'eclat_equitine' || !!TRIM_MATERIALS[s.id]),
     options: (c) => {
       const r = smithingResult(c);
-      return r ? [{ stack: r.stack, take: (cc) => { cc[0] = null; takeFrom(cc, 1, 1); } }] : [];
+      return r ? [{ stack: r.stack, take: (cc) => { takeFrom(cc, 0, 1); cc[1] = null; takeFrom(cc, 2, 1); } }] : [];
     },
+  },
+  metier_a_tisser: {
+    title: 'Métier à tisser', icon: 'pick', slots: 3, outputs: 20,
+    hint: 'Bannière, colorant et, si tu en as un, un motif : choisis ce que tu tisses (6 couches au plus)',
+    accepts: (i, s) => (i === 0 ? !!bannerDye(s.id) : i === 1 ? !!DYE_HEX[dyeOf(s.id)] : !!getItem(s.id)?.bannerPattern),
+    options: (c) => loomOptions(c).map((stack) => ({ stack, take: (cc) => { takeFrom(cc, 0, 1); takeFrom(cc, 1, 1); } })),
   },
 };
 STATIONS.enclume_ebrechee = STATIONS.enclume;

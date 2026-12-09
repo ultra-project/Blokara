@@ -452,8 +452,9 @@ for (const model of ['smithing', 'cartography', 'fletching', 'loom', 'alembic'])
 }
 // Composteur : un bac plein (on marche sur ses bords, on vise tout le bloc).
 registerShape('composter', { collision: () => [[0, 0, 0, 1, 1, 1]], selection: () => [[0, 0, 0, 1, 1, 1]] });
-// Cartographie, archerie, métier à tisser : clic droit = le poste s'anime (render/stationAnimations.js).
-for (const key of ['table_cartographie', 'table_archerie', 'metier_a_tisser']) {
+// Cartographie, archerie : clic droit = le poste s'anime (render/stationAnimations.js). Le métier à tisser
+// a son écran (src/gameplay/stations.js) et s'anime à la fermeture, quand on y a tissé une bannière.
+for (const key of ['table_cartographie', 'table_archerie']) {
   registerUse(key, ({ world, x, y, z, num }) => {
     events.emit('station:play', { x, y, z, num, world });
     return true;

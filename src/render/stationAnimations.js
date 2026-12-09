@@ -314,7 +314,7 @@ export function bellAngle(rings, t) {
 
 const DURATION = { bell: BELL.ring, alembic: BREW.end, toss: 0.9, smithing: FORGE.end, cartography: 2.4, fletching: 1.9, loom: 2.3, anvil: ANVIL.end, grindstone: GRIND.end, stonecutter: SAW.end, shatter: 1.7 };
 /** Postes qui jouent leur animation à la fermeture de l'écran (sortie prise pendant qu'il était ouvert). */
-const ON_CLOSE = /^(table_forge|enclume|enclume_ebrechee|enclume_endommagee|meule|tailleur_pierre)$/;
+const ON_CLOSE = /^(table_forge|enclume|enclume_ebrechee|enclume_endommagee|meule|tailleur_pierre|metier_a_tisser)$/;
 
 // --- Animation -----------------------------------------------------------------------------------
 

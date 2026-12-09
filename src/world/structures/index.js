@@ -19,6 +19,7 @@ export const LOOT_TABLES = {
   village: {
     rolls: [3, 7],
     entries: [
+      { item: 'ornement_bourgs', count: [1, 1], weight: 2 }, { item: 'motif_soleil', count: [1, 1], weight: 1 },
       { item: 'disque_horizon', count: [1, 1], weight: 1 },
       { item: 'barde_cuir', count: [1, 1], weight: 3 }, { item: 'barde_fer', count: [1, 1], weight: 2 }, { item: 'barde_or', count: [1, 1], weight: 1 },
       { item: 'pain', count: [1, 4], weight: 15 }, { item: 'pomme', count: [1, 5], weight: 15 },
@@ -32,6 +33,7 @@ export const LOOT_TABLES = {
   mine: {
     rolls: [3, 6],
     entries: [
+      { item: 'ornement_galeries', count: [1, 1], weight: 3 },
       { item: 'disque_meandres', count: [1, 1], weight: 1 },
       { item: 'fragment_disque', count: [1, 3], weight: 3 },
       { item: 'pain', count: [1, 3], weight: 15 }, { item: 'charbon', count: [3, 8], weight: 10 },
@@ -44,6 +46,7 @@ export const LOOT_TABLES = {
   carriere: {
     rolls: [3, 6],
     entries: [
+      { item: 'ornement_carriers', count: [1, 1], weight: 3 }, { item: 'motif_loup', count: [1, 1], weight: 2 },
       { item: 'disque_vertige', count: [1, 1], weight: 1 },
       { item: 'pioche_pierre', count: [1, 1], weight: 10 }, { item: 'pioche_fer', count: [1, 1], weight: 3 },
       { item: 'pelle_pierre', count: [1, 1], weight: 6 }, { item: 'torche', count: [4, 16], weight: 14 },
@@ -55,6 +58,7 @@ export const LOOT_TABLES = {
   temple: {
     rolls: [4, 8],
     entries: [
+      { item: 'ornement_pagodes', count: [1, 1], weight: 3 }, { item: 'motif_tourbillon', count: [1, 1], weight: 2 },
       { item: 'disque_pollen', count: [1, 1], weight: 1 },
       { item: 'riz', count: [2, 6], weight: 12 }, { item: 'grains_riz', count: [2, 6], weight: 12 },
       { item: 'bol_riz', count: [1, 2], weight: 8 }, { item: 'papier', count: [2, 8], weight: 10 },
@@ -67,6 +71,7 @@ export const LOOT_TABLES = {
   pyramide: {
     rolls: [3, 6],
     entries: [
+      { item: 'ornement_sables', count: [1, 1], weight: 3 },
       { item: 'disque_dune', count: [1, 1], weight: 1 },
       { item: 'selle', count: [1, 1], weight: 4 }, { item: 'etiquette', count: [1, 1], weight: 3 },
       { item: 'barde_fer', count: [1, 1], weight: 3 }, { item: 'barde_or', count: [1, 1], weight: 2 }, { item: 'barde_diamant', count: [1, 1], weight: 1 },
@@ -80,6 +85,7 @@ export const LOOT_TABLES = {
   pyramide_crypte: {
     rolls: [4, 7],
     entries: [
+      { item: 'ornement_cryptes', count: [1, 1], weight: 4 },
       { item: 'talisman_survie', count: [1, 1], weight: 2 }, { item: 'elytres', count: [1, 1], weight: 2 }, { item: 'coeur_pesant', count: [1, 1], weight: 1 },
       { item: 'disque_eclipse', count: [1, 1], weight: 1 },
       { item: 'disque_nebuleuse', count: [1, 1], weight: 1 },
@@ -93,6 +99,7 @@ export const LOOT_TABLES = {
   donjon: {
     rolls: [4, 8],
     entries: [
+      { item: 'ornement_cachots', count: [1, 1], weight: 3 },
       { item: 'talisman_survie', count: [1, 1], weight: 1 }, { item: 'coeur_pesant', count: [1, 1], weight: 1 },
       { item: 'selle', count: [1, 1], weight: 5 }, { item: 'etiquette', count: [1, 1], weight: 4 },
       { item: 'barde_fer', count: [1, 1], weight: 4 }, { item: 'barde_or', count: [1, 1], weight: 2 }, { item: 'barde_diamant', count: [1, 1], weight: 1 },

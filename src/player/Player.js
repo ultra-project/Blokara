@@ -2,7 +2,9 @@ import * as THREE from 'three';
 import { BLOCK, BLOCK_DEFS, DEFAULT_HOTBAR, isLiquid, isSolid } from '../world/blocks.js';
 import { MIN_Y, MAX_Y } from '../world/constants.js';
 import { Inventory } from '../items/Inventory.js';
-import { getItem, itemKeyForBlock, maxDurability } from '../items/items.js';
+import { getItem, itemKeyForBlock, maxDurability, stackExtra } from '../items/items.js';
+/** Entités de bloc sans écran : le clic droit ne les ouvre pas. */
+const NO_SCREEN = new Set(['mannequin', 'banniere']);
 import { Vitals } from './Vitals.js';
 import { armorStats, reduceDamage, ARMORED_SOURCES } from './armor.js';
 import { canGlide, glideStep, fallFromSpeed, wallDamage, wearElytra } from '../gameplay/elytres.js';
@@ -800,7 +802,7 @@ export class Player {
       // Tailleur de pierre, meule, enclume, table de forge (src/gameplay/stations.js).
       const station = stationOf(tg.id);
       if (station) { this.onOpenScreen(station, { x: tg.pos.x, y: tg.pos.y, z: tg.pos.z }); return; }
-      if (CONTAINER_TYPES[tg.id] && CONTAINER_TYPES[tg.id] !== 'mannequin' && this.blockEntities) {
+      if (CONTAINER_TYPES[tg.id] && !NO_SCREEN.has(CONTAINER_TYPES[tg.id]) && this.blockEntities) {
         let be = this.blockEntities.ensure(tg.pos.x, tg.pos.y, tg.pos.z, tg.id);
         const halves = this.doubleChestHalves(tg.pos, tg.id, be);
         if (halves) be = doubleChest(halves, BLOCK_DEFS[tg.id].key);
@@ -934,6 +936,8 @@ export class Player {
       }
       return;
     }
+    // Bannière à motifs : ses couches suivent l'objet lâché.
+    const layers = CONTAINER_TYPES[id] === 'banniere' ? this.blockEntities?.get(p.x, p.y, p.z)?.banner : null;
     // Contenu des coffres et fourneaux.
     if (this.blockEntities && CONTAINER_TYPES[id]) {
       for (const stack of this.blockEntities.remove(p.x, p.y, p.z, id)) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
@@ -942,6 +946,7 @@ export class Player {
 
     const held = this.heldItem;
     const drops = fortuneDrops(harvestDrops(id, held, this.selectedStack), BLOCK_DEFS[id].key, this.selectedStack);
+    if (layers?.length) for (const st of drops) if (st.id === BLOCK_DEFS[id].key) st.banner = layers.map((l) => ({ ...l }));
     for (const stack of drops) this.spawnDrop(p.x + 0.5, p.y + 0.5, p.z + 0.5, stack);
     if (drops.length) events.emit('block:harvested', { x: p.x, y: p.y, z: p.z, num: id, key: BLOCK_DEFS[id].key });
     this.vitals.addExhaustion(0.005);
@@ -998,6 +1003,10 @@ export class Player {
       const be = this.blockEntities.ensure(p.x, p.y, p.z, block, { placed: true });
       const packed = this.selectedStack?.contents;
       if (packed && be?.slots) packed.forEach((st, i) => { if (i < be.slots.length) be.slots[i] = st ? { ...st } : null; });
+      if (be?.type === 'banniere') {
+        be.banner = (this.selectedStack?.banner ?? []).map((l) => ({ ...l }));
+        if (be.banner.length) events.emit('banner:place', { x: p.x, y: p.y, z: p.z, layers: be.banner });
+      }
     }
     if (!this.creative) this.inventory.removeFrom(this.selected, 1);
   }
@@ -1083,7 +1092,7 @@ export class Player {
     const s = this.selectedStack;
     if (!s) return;
     const n = all ? s.count : 1;
-    const stack = { id: s.id, count: n, ...(s.damage ? { damage: s.damage } : {}), ...(s.ench ? { ench: s.ench } : {}) };
+    const stack = { ...(stackExtra(s) ?? {}), id: s.id, count: n, ...(s.damage ? { damage: s.damage } : {}), ...(s.ench ? { ench: s.ench } : {}) };
     this.inventory.removeFrom(this.selected, n);
     const eye = this.eye;
     const dir = this.lookDir;
@@ -1095,7 +1104,7 @@ export class Player {
   /** Fait apparaître un objet au sol (ou directement dans l'inventaire sans gestionnaire d'entités). */
   spawnDrop(x, y, z, stack, opts) {
     if (this.entities) this.entities.spawnItem(x, y, z, stack, opts);
-    else this.inventory.add(stack.id, stack.count, stack.damage ?? 0, stack.ench, stack.contents || stack.book ? { ...(stack.contents ? { contents: stack.contents } : {}), ...(stack.book ? { book: stack.book } : {}) } : null);
+    else this.inventory.add(stack.id, stack.count, stack.damage ?? 0, stack.ench, stackExtra(stack));
   }
 
   // --- Vie ---------------------------------------------------------------------

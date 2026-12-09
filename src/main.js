@@ -59,6 +59,7 @@ import { Mannequins, bindMannequins } from './render/mannequins.js';
 import { ElytraFX, bindElytraFX } from './render/elytraFX.js';
 import { WeaponFX, bindWeaponFX } from './render/weaponFX.js';
 import { MobArmorFX, bindMobArmorFX } from './render/mobArmorFX.js';
+import { BannerCloth, bindBannerCloth } from './render/bannerCloth.js';
 import { buildTrident, disposeTrident, tintTridents } from './render/tridentModel.js';
 import { setTridentModel } from './gameplay/trident.js';
 import { tickBeacons } from './gameplay/balise.js';
@@ -359,6 +360,9 @@ bindWeaponFX(events, weaponFX);
 // Bardes et cuirasse de loup : éclats, reflets, écailles qui sautent (render/mobArmorFX.js).
 bindMobArmorFX(events, new MobArmorFX({ particles: fx.particles }));
 events.on('trident:channel', (e) => weatherFX?.strikeAt(e.x, e.y, e.z));
+// Bannières à motifs : étoffe tissée devant et derrière la toile, tissage animé à la pose (render/bannerCloth.js).
+const bannerCloth = new BannerCloth({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities, particles: fx.particles });
+bindBannerCloth(events, bannerCloth);
 // Mannequins d'armurier : support de bois articulé, armure, poses, vacillement, casse (render/mannequins.js).
 const mannequins = new Mannequins({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities, particles: fx.particles, player: () => player });
 bindMannequins(events, mannequins);
@@ -913,6 +917,7 @@ function frame() {
   beaconBeams.update(dt);
   shellBoxes.update(dt);
   mannequins.update(dt, player.position);
+  bannerCloth.update(dt, player.position);
   elytraFX.update(dt);
   weaponFX.update(dt);
   updateGlint(elapsed);
@@ -975,7 +980,7 @@ function frame() {
   requestAnimationFrame(frame);
 }
 frame();
-if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, get ready() { return readyTime !== null; } };
+if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, title, bannerCloth, get ready() { return readyTime !== null; } };
 
 // Vision nocturne (potion) : le terrain reçoit une lumière ambiante forte.
 function updateNightVision() {

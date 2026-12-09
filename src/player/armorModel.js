@@ -4,6 +4,33 @@
 import * as THREE from 'three';
 import { getItem } from '../items/items.js';
 import { ARMOR_SLOTS } from './armor.js';
+import { trimPixels, TRIM_MATERIALS, TRIMS } from '../items/armorTrims.js';
+
+// Ornements (src/items/armorTrims.js) : une coque à peine plus grande que la pièce, découpée selon le
+// motif (alphaTest), teinte du matériau, relief gravé et éclat propre (or, diamant…). Même programme de
+// shader que les objets plats au sol (carte + alphaTest), déjà préparé avant la partie.
+const trimTextures = new Map();
+function trimTexture(p) {
+  let t = trimTextures.get(p);
+  if (t) return t;
+  const src = trimPixels(p);
+  const data = new Uint8Array(16 * 16 * 4);
+  // Ligne 0 d'une DataTexture = bas de l'image.
+  for (let y = 0; y < 16; y++) data.set(src.subarray(y * 64, y * 64 + 64), (15 - y) * 64);
+  t = new THREE.DataTexture(data, 16, 16, THREE.RGBAFormat);
+  t.magFilter = THREE.NearestFilter;
+  t.minFilter = THREE.NearestFilter;
+  t.needsUpdate = true;
+  trimTextures.set(p, t);
+  return t;
+}
+function trimMaterial(trim) {
+  const mat = TRIM_MATERIALS[trim.m];
+  const color = new THREE.Color(mat.color);
+  const m = new THREE.MeshLambertMaterial({ color, map: trimTexture(trim.p), alphaTest: 0.5, emissive: color.clone().multiplyScalar(0.12 + mat.shine * 0.22) });
+  m.userData.base = color.clone();
+  return m;
+}
 
 let grainTex = null;
 function grainTexture() {
@@ -52,7 +79,7 @@ const PIECES = {
  * Les matériaux sont dans model.armorMaterials (pour les teinter selon la lumière).
  */
 export function applyArmor(model, stacks) {
-  const sig = stacks.map((s) => s?.id ?? '').join('|');
+  const sig = stacks.map((s) => (s ? `${s.id}${s.trim ? `#${s.trim.p}.${s.trim.m}` : ''}` : '')).join('|');
   if (model.armorSig === sig) return false;
   model.armorSig = sig;
   for (const m of model.armorMeshes ?? []) { m.removeFromParent(); m.geometry.dispose(); }
@@ -78,6 +105,22 @@ export function applyArmor(model, stacks) {
       mesh.userData.home = mesh.position.clone();
       joint.add(mesh);
       model.armorMeshes.push(mesh);
+    }
+    const trim = stacks[i].trim;
+    if (trim && TRIMS[trim.p] && TRIM_MATERIALS[trim.m]) {
+      const tm = trimMaterial(trim);
+      model.armorMaterials.push(tm);
+      for (const [part, size, center] of PIECES[slot]) {
+        const joint = model.parts[part];
+        if (!joint) continue;
+        const mesh = new THREE.Mesh(new THREE.BoxGeometry(...size.map((v) => v * 1.03 + 0.008)), tm);
+        mesh.position.fromArray(center);
+        mesh.userData.slot = slot;
+        mesh.userData.home = mesh.position.clone();
+        mesh.userData.trim = true;
+        joint.add(mesh);
+        model.armorMeshes.push(mesh);
+      }
     }
   });
   return true;

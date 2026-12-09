@@ -18,8 +18,9 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { SPECIES, SHEEP_COLORS, woolItem } from '../src/entity/species.js';
 import { LOOT_TABLES as SURFACE_LOOT_TABLES } from '../src/world/structures/index.js';
 import { ELISE_LOOT_TABLES } from '../src/world/EliseGenerator.js';
+import { NETHER_LOOT_TABLES } from '../src/world/structures/nether/index.js';
 
-const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...ELISE_LOOT_TABLES };
+const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...ELISE_LOOT_TABLES, ...NETHER_LOOT_TABLES };
 import { FISH, JUNK, TREASURE } from '../src/gameplay/fishing.js';
 import { BREWING } from '../src/gameplay/potions.js';
 import { ARCHEO } from '../src/gameplay/objets.js';
