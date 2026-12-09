@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "blocks.js"
+community: "survie.test.js"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/survietestjs
 ---
 
 # SEA_LEVEL
@@ -27,4 +27,4 @@ tags:
 - [[village.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

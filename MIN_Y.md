@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "constants.js"
+community: "survie.test.js"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/survietestjs
 ---
 
 # MIN_Y
@@ -36,4 +36,4 @@ tags:
 - [[treePlacement.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "BLOCK"
+community: "tir.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/tirjs
 ---
 
 # BOW_MIN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/tirjs

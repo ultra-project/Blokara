@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "isLiquid"
+community: "Inventory"
 location: "L1060"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isLiquid
+  - community/Inventory
 ---
 
 # .die()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[dot-dismount()]] - `calls` [EXTRACTED]
 - [[dot-onDeath()_1]] - `calls` [EXTRACTED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[dot-updateVitals()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isLiquid
+#graphify/code #graphify/EXTRACTED #community/Inventory

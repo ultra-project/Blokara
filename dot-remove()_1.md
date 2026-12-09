@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "XpOrbs"
+community: "survival.js"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/XpOrbs
+  - community/survivaljs
 ---
 
 # .remove()
 
 ## Connections
-- [[dot-clear()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[dot-clear()_7]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/XpOrbs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

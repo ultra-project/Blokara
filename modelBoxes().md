@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "items.js"
 location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/itemsjs
 ---
 
 # modelBoxes()
@@ -35,4 +35,4 @@ tags:
 - [[voltite.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

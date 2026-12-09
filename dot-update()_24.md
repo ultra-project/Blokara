@@ -1,21 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "Vehicle"
-location: "L165"
+community: "TerrainMaterial.js"
+location: "L95"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Vehicle
+  - graphify/EXTRACTED
+  - community/TerrainMaterialjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_8]] - `calls` [INFERRED]
-- [[dot-render()_7]] - `calls` [INFERRED]
-- [[dot-tick()_31]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

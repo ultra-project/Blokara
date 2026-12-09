@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mul"
+community: "rgb"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/rgb
 ---
 
 # mix()
@@ -30,4 +30,4 @@ tags:
 - [[vache()]] - `calls` [EXTRACTED]
 - [[vice_de_procedure()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/rgb

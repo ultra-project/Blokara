@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-applyBlastShake()]] - `calls` [EXTRACTED]
 - [[dot-obstacleDistance()]] - `calls` [EXTRACTED]
-- [[dot-update()_21]] - `calls` [EXTRACTED]
+- [[dot-update()_22]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[ease()]] - `calls` [EXTRACTED]
 - [[releaseFollow()]] - `calls` [EXTRACTED]

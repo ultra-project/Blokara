@@ -12,11 +12,11 @@ tags:
 # .renderFooter()
 
 ## Connections
-- [[dot-constructor()_38]] - `calls` [EXTRACTED]
-- [[dot-render()_2]] - `calls` [EXTRACTED]
+- [[dot-constructor()_40]] - `calls` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[describeEnchants()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[itemName()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 

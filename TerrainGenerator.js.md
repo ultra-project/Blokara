@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "blockIndex"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/blockIndex
 ---
 
 # TerrainGenerator.js
@@ -54,7 +54,7 @@ tags:
 - [[placeTrees()]] - `imports` [EXTRACTED]
 - [[placeVegetation()]] - `imports` [EXTRACTED]
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
-- [[smooth()_3]] - `contains` [EXTRACTED]
+- [[smooth()]] - `contains` [EXTRACTED]
 - [[spline()]] - `contains` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[touchesAir()]] - `contains` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[triangular()]] - `contains` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

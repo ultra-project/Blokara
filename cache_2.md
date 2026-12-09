@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "blocks.js"
-location: "L15"
+community: "items/icons.js"
+location: "L1373"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/items/iconsjs
 ---
 
 # cache
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

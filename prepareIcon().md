@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "blockDecor.js"
+community: "items/icons.js"
 location: "L1408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/items/iconsjs
 ---
 
 # prepareIcon()
@@ -16,4 +16,4 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

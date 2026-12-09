@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/surroundings.js"
 type: "code"
-community: "audio.test.js"
+community: "Surroundings"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Surroundings
 ---
 
 # surroundings.js
@@ -18,4 +18,4 @@ tags:
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
 - [[buildKindTable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Surroundings

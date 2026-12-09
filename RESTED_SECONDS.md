@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "sleep.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/sleepjs
 ---
 
 # RESTED_SECONDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sleep.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/sleepjs

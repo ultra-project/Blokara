@@ -1,20 +1,20 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "explosionFX.js"
+community: "BlockReader"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/BlockReader
 ---
 
 # fireColor()
 
 ## Connections
-- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
-- [[lerp()]] - `calls` [EXTRACTED]
+- [[lerp()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

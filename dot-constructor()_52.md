@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "hash2D"
-location: "L68"
+community: "Simulation"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/Simulation
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherGenerator]] - `method` [EXTRACTED]
-- [[NetherStructures]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/Simulation

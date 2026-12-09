@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/index.js"
 type: "code"
-community: "withState"
+community: "structures/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/structures/indexjs
 ---
 
 # structures/index.js
@@ -16,7 +16,7 @@ tags:
 - [[ChunkWriter]] - `imports` [EXTRACTED]
 - [[DUNGEON_REGION]] - `imports` [EXTRACTED]
 - [[KINDS]] - `contains` [EXTRACTED]
-- [[LOOT_TABLES_2]] - `contains` [EXTRACTED]
+- [[LOOT_TABLES]] - `contains` [EXTRACTED]
 - [[MINE_EXTENT]] - `imports` [EXTRACTED]
 - [[MINE_REGION]] - `imports` [EXTRACTED]
 - [[PYRAMID_EXTENT]] - `imports` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[underground.js]] - `imports_from` [EXTRACTED]
 - [[village.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

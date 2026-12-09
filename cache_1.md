@@ -1,17 +1,17 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "blocks.js"
-location: "L26"
+community: "blockIndex"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/blockIndex
 ---
 
 # cache
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

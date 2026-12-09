@@ -1,12 +1,12 @@
 ---
 source_file: "tests/light.test.js"
 type: "code"
-community: "blockIndex"
+community: "LightEngine"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/LightEngine
 ---
 
 # MiniWorld
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-add()_1]] - `method` [EXTRACTED]
 - [[dot-block()]] - `method` [EXTRACTED]
-- [[dot-constructor()_50]] - `method` [EXTRACTED]
-- [[dot-getBlock()]] - `method` [EXTRACTED]
-- [[dot-setBlock()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_75]] - `method` [EXTRACTED]
+- [[dot-getBlock()_1]] - `method` [EXTRACTED]
+- [[dot-setBlock()]] - `method` [EXTRACTED]
 - [[dot-sky()]] - `method` [EXTRACTED]
 - [[light.test.js]] - `contains` [EXTRACTED]
 - [[tunnelWorld()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/LightEngine

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Player.js"
+community: "InventoryScreen"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/InventoryScreen
 ---
 
 # same()
@@ -19,4 +19,4 @@ tags:
 - [[dot-quickMove()]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

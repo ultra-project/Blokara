@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/survival.js"
 type: "code"
-community: "obtention.test.js"
+community: "survival.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/survivaljs
 ---
 
 # survival.js
@@ -38,4 +38,4 @@ tags:
 - [[xp.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

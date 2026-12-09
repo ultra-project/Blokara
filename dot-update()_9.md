@@ -1,17 +1,20 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/ui/Minimap.js"
 type: "code"
-community: "main.js"
-location: "L26"
+community: "minimap.test.js"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/minimaptestjs
 ---
 
 # .update()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-prune()]] - `calls` [EXTRACTED]
+- [[dot-startYFor()]] - `calls` [EXTRACTED]
+- [[dot-tile()]] - `calls` [EXTRACTED]
+- [[Minimap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/minimaptestjs

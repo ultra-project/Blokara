@@ -1,28 +1,26 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # blockDecor.js
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[dot-build()_3]] - code - src/render/blockDecor.js
-- [[dot-constructor()_90]] - code - src/render/blockDecor.js
+- [[dot-constructor()_94]] - code - src/render/blockDecor.js
 - [[dot-dispose()_3]] - code - src/render/blockDecor.js
 - [[dot-lightAt()_2]] - code - src/render/blockDecor.js
-- [[dot-update()_26]] - code - src/render/blockDecor.js
+- [[dot-update()_28]] - code - src/render/blockDecor.js
 - [[BlockDecor]] - code - src/render/blockDecor.js
 - [[DECOR_MODELS]] - code - src/render/blockDecor.js
 - [[MOTIFS]] - code - src/render/blockDecor.js
 - [[YAW_1]] - code - src/render/blockDecor.js
 - [[blockDecor.js]] - code - src/render/blockDecor.js
 - [[frontOf()]] - code - src/render/blockDecor.js
-- [[iconCanvas()]] - code - src/items/icons.js
 - [[paintingCanvas()]] - code - src/render/blockDecor.js
 - [[plane()]] - code - src/render/blockDecor.js
-- [[prepareIcon()]] - code - src/items/icons.js
 - [[rng()_1]] - code - src/render/blockDecor.js
 - [[signCanvas()]] - code - src/render/blockDecor.js
 - [[texCache]] - code - src/render/blockDecor.js
@@ -36,17 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_itemsicons.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_Hud.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
 
 ## Top bridge nodes
 - [[blockDecor.js]] - degree 17, connects to 5 communities
-- [[iconCanvas()]] - degree 11, connects to 5 communities
-- [[prepareIcon()]] - degree 3, connects to 2 communities
+- [[dot-build()_3]] - degree 8, connects to 1 community
 - [[BlockDecor]] - degree 7, connects to 1 community

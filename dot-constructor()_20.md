@@ -1,22 +1,17 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "initAudioAndParticles"
-location: "L65"
+community: "SleepController"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/SleepController
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applyVolume()]] - `calls` [EXTRACTED]
-- [[dot-onChange()]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
-- [[RateLimiter]] - `calls` [EXTRACTED]
-- [[VoicePool]] - `calls` [EXTRACTED]
-- [[VolumeSettings]] - `calls` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/SleepController

@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "buildModel"
+community: "elise-entities.test.js"
 location: "L2998"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/elise-entitiestestjs
 ---
 
 # animateModel()
 
 ## Connections
 - [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-render()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[dot-render()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[player.test.js]] - `calls` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

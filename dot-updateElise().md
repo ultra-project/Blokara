@@ -17,13 +17,13 @@ tags:
 - [[dot-impactElise()]] - `calls` [EXTRACTED]
 - [[dot-once()]] - `calls` [EXTRACTED]
 - [[dot-sound()]] - `calls` [EXTRACTED]
-- [[dot-update()_7]] - `calls` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[animateModel()]] - `calls` [EXTRACTED]
 - [[easeOutBack()]] - `calls` [EXTRACTED]
 - [[phase()]] - `calls` [EXTRACTED]
 - [[portalOpenSound()]] - `indirect_call` [INFERRED]
 - [[rnd()]] - `calls` [EXTRACTED]
-- [[smooth()]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

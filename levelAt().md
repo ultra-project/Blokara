@@ -12,7 +12,7 @@ tags:
 # levelAt()
 
 ## Connections
-- [[dot-getBlock()_1]] - `calls` [INFERRED]
+- [[dot-getBlock()]] - `calls` [INFERRED]
 - [[isWater()]] - `calls` [EXTRACTED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 - [[stateOf()]] - `calls` [EXTRACTED]

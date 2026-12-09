@@ -1,20 +1,20 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "minimap.test.js"
-location: "L171"
+community: "blockAnimations.test.js"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/blockAnimationstestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-prune()]] - `calls` [EXTRACTED]
-- [[dot-startYFor()]] - `calls` [EXTRACTED]
-- [[dot-tile()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[dot-updateFalling()]] - `calls` [EXTRACTED]
+- [[dot-updatePops()]] - `calls` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

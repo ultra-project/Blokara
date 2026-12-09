@@ -1,17 +1,17 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "initAudioAndParticles"
-location: "L10"
+community: "PanicGoal"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/PanicGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[VoicePool]] - `method` [EXTRACTED]
+- [[PanicGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/PanicGoal

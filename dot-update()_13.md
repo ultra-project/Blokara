@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "Keybinds"
-location: "L130"
+community: "ParticleSystem"
+location: "L557"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-basaltPillars()]] - `calls` [EXTRACTED]
 - [[dot-biomeCoords()]] - `calls` [EXTRACTED]
-- [[dot-fillChunk()]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
 - [[dot-fungusAt()]] - `calls` [EXTRACTED]
-- [[dot-getBiome()]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_1]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/hash2D

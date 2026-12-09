@@ -12,7 +12,7 @@ tags:
 # movability()
 
 ## Connections
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[resolvePush()]] - `calls` [EXTRACTED]
 - [[retract()]] - `calls` [EXTRACTED]

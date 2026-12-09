@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "ai.js"
-location: "L13"
+community: "Menus.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

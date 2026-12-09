@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "Player.js"
+community: "stations.js"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/stationsjs
 ---
 
 # repairMaterial()
 
 ## Connections
 - [[anvilResult()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/stationsjs

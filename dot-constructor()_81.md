@@ -1,18 +1,22 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: ".tick"
-location: "L18"
+community: "Keybinds"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Keybinds
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-read()]] - `calls` [EXTRACTED]
+- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
+- [[createRoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Keybinds

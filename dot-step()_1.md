@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".step"
+community: "Player"
 location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/Player
 ---
 
 # .step()
@@ -15,12 +15,12 @@ tags:
 - [[dot-applyInput()]] - `calls` [EXTRACTED]
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
 - [[dot-ride()]] - `calls` [EXTRACTED]
-- [[dot-update()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_14]] - `calls` [EXTRACTED]
 - [[dot-updateActions()]] - `calls` [EXTRACTED]
 - [[dot-updateCamera()]] - `calls` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
-- [[dot-updateTarget()]] - `calls` [EXTRACTED]
+- [[dot-updateTarget()_1]] - `calls` [EXTRACTED]
 - [[dot-updateVitals()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/Player

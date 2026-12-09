@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-buildNewWorld()]] - `method` [EXTRACTED]
-- [[dot-constructor()_51]] - `method` [EXTRACTED]
-- [[dot-hide()_1]] - `method` [EXTRACTED]
-- [[dot-isOpen()_5]] - `method` [EXTRACTED]
+- [[dot-constructor()_48]] - `method` [EXTRACTED]
+- [[dot-hide()]] - `method` [EXTRACTED]
+- [[dot-isOpen()_3]] - `method` [EXTRACTED]
 - [[dot-nextTip()]] - `method` [EXTRACTED]
 - [[dot-setProgress()]] - `method` [EXTRACTED]
 - [[dot-setReady()]] - `method` [EXTRACTED]
-- [[dot-show()_2]] - `method` [EXTRACTED]
+- [[dot-show()_1]] - `method` [EXTRACTED]
 - [[dot-showMain()]] - `method` [EXTRACTED]
 - [[dot-showWorlds()]] - `method` [EXTRACTED]
 - [[Menus.js]] - `contains` [EXTRACTED]

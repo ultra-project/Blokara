@@ -1,24 +1,26 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "spritePixels"
-location: "L249"
+community: "Inventory"
+location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/spritePixels
+  - community/Inventory
 ---
 
 # .set()
 
 ## Connections
-- [[Px]] - `method` [EXTRACTED]
-- [[cropSprite()]] - `calls` [INFERRED]
-- [[drawFlower()]] - `calls` [INFERRED]
-- [[drawRail()]] - `calls` [INFERRED]
-- [[drawVegetation()]] - `calls` [INFERRED]
-- [[leaf()_1]] - `calls` [INFERRED]
-- [[spritePixels()]] - `calls` [INFERRED]
-- [[stem()]] - `calls` [INFERRED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[archer()]] - `calls` [INFERRED]
+- [[fakePlayer()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/spritePixels
+#graphify/code #graphify/INFERRED #community/Inventory

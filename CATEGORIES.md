@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/settings.js"
 type: "code"
-community: "audio.test.js"
+community: "audio/index.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/audio/indexjs
 ---
 
 # CATEGORIES
@@ -17,4 +17,4 @@ tags:
 - [[audioindex.js]] - `re_exports` [EXTRACTED]
 - [[settings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

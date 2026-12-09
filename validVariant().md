@@ -12,7 +12,7 @@ tags:
 # validVariant()
 
 ## Connections
-- [[dot-constructor()_80]] - `calls` [EXTRACTED]
+- [[dot-constructor()_11]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 

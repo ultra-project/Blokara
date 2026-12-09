@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/WaterMaterial.js"
 type: "code"
-community: "three"
+community: "TerrainMaterial.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/TerrainMaterialjs
 ---
 
 # createWaterMaterial()
 
 ## Connections
-- [[dot-constructor()_75]] - `calls` [EXTRACTED]
+- [[dot-constructor()_2]] - `calls` [EXTRACTED]
 - [[WaterMaterial.js]] - `contains` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs

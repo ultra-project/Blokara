@@ -12,7 +12,7 @@ tags:
 # plateTick()
 
 ## Connections
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
 - [[posKey()_2]] - `calls` [EXTRACTED]
 - [[schedule()]] - `calls` [EXTRACTED]
 - [[setPowerState()]] - `calls` [EXTRACTED]

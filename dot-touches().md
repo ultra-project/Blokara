@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-place()_3]] - `calls` [INFERRED]
-- [[dot-place()]] - `calls` [INFERRED]
+- [[dot-place()_1]] - `calls` [INFERRED]
 - [[ChunkWriter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/ChunkWriter

@@ -1,36 +1,21 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "ParticleSystem"
-location: "L180"
+community: "BlockReader"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/BlockReader
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-archeoFound()]] - `calls` [EXTRACTED]
-- [[dot-blockBreak()]] - `calls` [EXTRACTED]
-- [[dot-blockHit()]] - `calls` [EXTRACTED]
-- [[dot-brushDust()]] - `calls` [EXTRACTED]
-- [[dot-bubble()]] - `calls` [EXTRACTED]
-- [[dot-chip()]] - `calls` [EXTRACTED]
-- [[dot-dust()]] - `calls` [EXTRACTED]
-- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
-- [[dot-explosion()]] - `calls` [EXTRACTED]
-- [[dot-hearts()]] - `calls` [EXTRACTED]
-- [[dot-hornWave()]] - `calls` [EXTRACTED]
-- [[dot-ignite()]] - `calls` [EXTRACTED]
-- [[dot-mobDeath()]] - `calls` [EXTRACTED]
-- [[dot-mobHurt()]] - `calls` [EXTRACTED]
-- [[dot-smoke()]] - `calls` [EXTRACTED]
-- [[dot-spark()]] - `calls` [EXTRACTED]
-- [[dot-splash()]] - `calls` [EXTRACTED]
-- [[dot-talisman()]] - `calls` [EXTRACTED]
-- [[bindParticleEvents()]] - `calls` [EXTRACTED]
-- [[particles.js]] - `contains` [EXTRACTED]
+- [[dot-add()]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[cubeDir()]] - `calls` [EXTRACTED]
+- [[explosionFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/BlockReader

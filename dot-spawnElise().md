@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".spawnHerd"
+community: "EntityManager.js"
 location: "L1625"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnHerd
+  - community/EntityManagerjs
 ---
 
 # .spawnElise()
@@ -22,4 +22,4 @@ tags:
 - [[findGround()]] - `calls` [EXTRACTED]
 - [[pickEliseType()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnHerd
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

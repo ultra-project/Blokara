@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 23
 ---
 
 # LightEngine
 
-**Members:** 16 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[dot-_at()]] - code - src/world/light.js
@@ -13,17 +13,24 @@ members: 16
 - [[dot-_raw()]] - code - src/world/light.js
 - [[dot-_touch()]] - code - src/world/light.js
 - [[dot-_unflood()]] - code - src/world/light.js
+- [[dot-add()_1]] - code - tests/light.test.js
 - [[dot-block()]] - code - tests/light.test.js
-- [[dot-constructor()_99]] - code - src/world/light.js
+- [[dot-constructor()_74]] - code - src/world/light.js
+- [[dot-constructor()_75]] - code - tests/light.test.js
+- [[dot-getBlock()_1]] - code - tests/light.test.js
 - [[dot-getBlockLight()]] - code - src/world/light.js
 - [[dot-getBlockLight()_1]] - code - src/world/World.js
 - [[dot-getSkyLight()]] - code - src/world/light.js
 - [[dot-getSkyLight()_1]] - code - src/world/World.js
 - [[dot-invalidateCache()_1]] - code - src/world/light.js
 - [[dot-onBlockChanged()_1]] - code - src/world/light.js
+- [[dot-setBlock()]] - code - tests/light.test.js
 - [[dot-sky()]] - code - tests/light.test.js
 - [[dot-stitch()]] - code - src/world/light.js
 - [[LightEngine]] - code - src/world/light.js
+- [[MiniWorld]] - code - tests/light.test.js
+- [[stone()]] - code - tests/light.test.js
+- [[tunnelWorld()]] - code - tests/light.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,13 +40,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_blockIndex]]
-- 5 edges to [[_COMMUNITY_World]]
-- 3 edges to [[_COMMUNITY_constants.js]]
+- 6 edges to [[_COMMUNITY_survie.test.js]]
+- 3 edges to [[_COMMUNITY_World]]
+- 3 edges to [[_COMMUNITY_blockIndex]]
+- 3 edges to [[_COMMUNITY_Chunk]]
+- 1 edge to [[_COMMUNITY_WorkerPool]]
+- 1 edge to [[_COMMUNITY_dot-invalidateChunkCache]]
 
 ## Top bridge nodes
-- [[LightEngine]] - degree 16, connects to 3 communities
-- [[dot-stitch()]] - degree 6, connects to 2 communities
+- [[LightEngine]] - degree 16, connects to 2 communities
+- [[tunnelWorld()]] - degree 5, connects to 2 communities
 - [[dot-invalidateCache()_1]] - degree 4, connects to 2 communities
+- [[MiniWorld]] - degree 8, connects to 1 community
 - [[dot-onBlockChanged()_1]] - degree 7, connects to 1 community
-- [[dot-getBlockLight()_1]] - degree 2, connects to 1 community

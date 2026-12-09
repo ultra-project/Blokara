@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "XpOrbs"
+community: "survival.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/XpOrbs
+  - community/survivaljs
 ---
 
 # orbTexture()
 
 ## Connections
-- [[dot-constructor()_28]] - `calls` [EXTRACTED]
+- [[dot-constructor()_92]] - `calls` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/XpOrbs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

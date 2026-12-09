@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "hash2D"
-location: "L109"
+community: "blockIndex"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/blockIndex
 ---
 
 # .getBiome3D()
 
 ## Connections
-- [[dot-getBiome()]] - `calls` [EXTRACTED]
-- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[dot-inCaveBiomeRange()]] - `calls` [EXTRACTED]
+- [[dot-sample()]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/blockIndex

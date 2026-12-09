@@ -1,12 +1,12 @@
 ---
 source_file: "tests/entity.test.js"
 type: "code"
-community: "entity.test.js"
+community: "EntityManager.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/EntityManagerjs
 ---
 
 # entity.test.js
@@ -24,7 +24,7 @@ tags:
 - [[GROW_TICKS]] - `imports` [EXTRACTED]
 - [[ITEM_LIFETIME]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `imports_from` [EXTRACTED]
-- [[LOOT]] - `imports` [EXTRACTED]
+- [[LOOT_1]] - `imports` [EXTRACTED]
 - [[MODEL_TYPES]] - `imports` [EXTRACTED]
 - [[NEW_TYPES]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
@@ -45,12 +45,12 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findPath()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[listen()_3]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_5]] - `contains` [EXTRACTED]
-- [[makeWorld()_9]] - `contains` [EXTRACTED]
+- [[makeManager()_7]] - `contains` [EXTRACTED]
+- [[makeWorld()_10]] - `contains` [EXTRACTED]
 - [[mergeStacks()]] - `imports` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pathfinding.js]] - `imports_from` [EXTRACTED]
@@ -62,8 +62,8 @@ tags:
 - [[registerShape()]] - `imports` [EXTRACTED]
 - [[resetShapeCache()]] - `imports` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_7]] - `contains` [EXTRACTED]
-- [[seeded()_5]] - `contains` [EXTRACTED]
+- [[run()_4]] - `contains` [EXTRACTED]
+- [[seeded()_6]] - `contains` [EXTRACTED]
 - [[shouldDespawnHostile()]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[useDurability()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

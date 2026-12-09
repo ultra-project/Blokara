@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "three"
+community: "Mob.js"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/three
+  - community/Mobjs
 ---
 
 # three
@@ -59,4 +59,4 @@ tags:
 - [[warmObjects.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/three
+#graphify/concept #graphify/EXTRACTED #community/Mobjs

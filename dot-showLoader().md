@@ -12,7 +12,7 @@ tags:
 # .showLoader()
 
 ## Connections
-- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[dot-open()]] - `calls` [EXTRACTED]
 - [[dot-updateLoader()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]

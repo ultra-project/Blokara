@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "isLiquid"
+community: "Inventory"
 location: "L159"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/isLiquid
+  - community/Inventory
 ---
 
 # .giveCreativeStarter()
 
 ## Connections
-- [[dot-get()_4]] - `calls` [INFERRED]
-- [[dot-set()_4]] - `calls` [INFERRED]
+- [[dot-get()_5]] - `calls` [INFERRED]
+- [[dot-set()_5]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/isLiquid
+#graphify/code #graphify/INFERRED #community/Inventory

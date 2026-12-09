@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "mul"
+community: "rgb"
 location: "L2745"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mul
+  - community/rgb
 ---
 
 # joueur()
@@ -17,4 +17,4 @@ tags:
 - [[mul()]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mul
+#graphify/code #graphify/EXTRACTED #community/rgb

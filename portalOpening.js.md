@@ -19,7 +19,7 @@ tags:
 - [[HIT_STOP]] - `contains` [EXTRACTED]
 - [[PortalOpening]] - `contains` [EXTRACTED]
 - [[SHAPE]] - `imports` [EXTRACTED]
-- [[STYLES_1]] - `contains` [EXTRACTED]
+- [[STYLES]] - `contains` [EXTRACTED]
 - [[animateModel()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildHeldItem()]] - `imports` [EXTRACTED]
@@ -49,7 +49,7 @@ tags:
 - [[portalOpening.test.js]] - `imports_from` [EXTRACTED]
 - [[rnd()]] - `contains` [EXTRACTED]
 - [[setPortalOpener()]] - `imports` [EXTRACTED]
-- [[smooth()]] - `contains` [EXTRACTED]
+- [[smooth()_1]] - `contains` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 

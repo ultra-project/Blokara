@@ -1,17 +1,18 @@
 ---
 source_file: "src/gameplay/index.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/blocksjs
 ---
 
 # gameplay/index.js
 
 ## Connections
+- [[ITEMS]] - `imports` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.test.js]] - `imports_from` [EXTRACTED]
 - [[blocs.js]] - `imports_from` [EXTRACTED]
@@ -25,6 +26,7 @@ tags:
 - [[gameplayvegetation.js]] - `imports_from` [EXTRACTED]
 - [[hitbox.test.js]] - `dynamic_import` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
+- [[items.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.js]] - `imports_from` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
@@ -36,8 +38,11 @@ tags:
 - [[objets.js]] - `imports_from` [EXTRACTED]
 - [[objets.test.js]] - `imports_from` [EXTRACTED]
 - [[portal.js]] - `imports_from` [EXTRACTED]
+- [[registerThrowableItems()]] - `imports` [EXTRACTED]
 - [[saplings.js]] - `imports_from` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
+- [[throwables.js]] - `imports_from` [EXTRACTED]
+- [[throwables.test.js]] - `imports_from` [EXTRACTED]
 - [[tir.js]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
@@ -47,4 +52,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "fonctionnels.test.js"
+community: "items.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/itemsjs
 ---
 
 # ref_node_assert
@@ -54,6 +54,7 @@ tags:
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
+- [[throwables.test.js]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
@@ -61,4 +62,4 @@ tags:
 - [[weaponAnim.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/concept #graphify/EXTRACTED #community/itemsjs

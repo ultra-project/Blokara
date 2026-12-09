@@ -16,7 +16,7 @@ tags:
 - [[citadelle.js]] - `contains` [EXTRACTED]
 - [[clear()]] - `calls` [EXTRACTED]
 - [[fenceAlong()]] - `calls` [EXTRACTED]
-- [[frame()_1]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [EXTRACTED]
 - [[planCitadelle()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
 

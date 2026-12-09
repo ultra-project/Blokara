@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "fonctionnels.test.js"
+community: "items.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/itemsjs
 ---
 
 # src_lang_fr
@@ -33,9 +33,10 @@ tags:
 - [[objets.test.js]] - `imports_from` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
+- [[throwables.test.js]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/concept #graphify/EXTRACTED #community/itemsjs

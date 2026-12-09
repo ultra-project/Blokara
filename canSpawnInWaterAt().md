@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: ".spawnHerd"
+community: "EntityManager"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnHerd
+  - community/EntityManager
 ---
 
 # canSpawnInWaterAt()
@@ -16,4 +16,4 @@ tags:
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnHerd
+#graphify/code #graphify/EXTRACTED #community/EntityManager

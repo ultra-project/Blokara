@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "constants.js"
+community: "survie.test.js"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/survietestjs
 ---
 
 # DX
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[light.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

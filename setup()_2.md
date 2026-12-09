@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_16]] - `calls` [EXTRACTED]
-- [[seeded()_6]] - `calls` [EXTRACTED]
+- [[makeWorld()_9]] - `calls` [EXTRACTED]
+- [[seeded()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/dynamitetestjs

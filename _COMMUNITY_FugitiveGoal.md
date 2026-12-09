@@ -11,8 +11,8 @@ members: 14
 - [[dot-canContinue()_22]] - code - src/entity/ai.js
 - [[dot-canStart()_27]] - code - src/entity/ai.js
 - [[dot-canStart()_28]] - code - src/entity/ai.js
+- [[dot-constructor()_100]] - code - src/entity/ai.js
 - [[dot-constructor()_101]] - code - src/entity/ai.js
-- [[dot-constructor()_102]] - code - src/entity/ai.js
 - [[dot-near()_3]] - code - src/entity/ai.js
 - [[dot-pick()_6]] - code - src/entity/ai.js
 - [[dot-start()_29]] - code - src/entity/ai.js
@@ -31,15 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_Mob.js]]
 - 2 edges to [[_COMMUNITY_Goal]]
 - 2 edges to [[_COMMUNITY_buildGoals]]
-- 2 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_ai.js]]
-- 1 edge to [[_COMMUNITY_AvoidPlayerGoal]]
+- 1 edge to [[_COMMUNITY_EntityManager]]
 - 1 edge to [[_COMMUNITY_Blokara]]
 
 ## Top bridge nodes
-- [[FugitiveGoal]] - degree 13, connects to 4 communities
-- [[BossGoal]] - degree 8, connects to 4 communities
+- [[FugitiveGoal]] - degree 13, connects to 3 communities
+- [[BossGoal]] - degree 8, connects to 3 communities
 - [[dot-pick()_6]] - degree 4, connects to 1 community
 - [[Élise  des raisons d'y aller]] - degree 3, connects to 1 community

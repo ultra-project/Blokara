@@ -1,12 +1,12 @@
 ---
 source_file: "tests/light.test.js"
 type: "code"
-community: "blockIndex"
+community: "LightEngine"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/LightEngine
 ---
 
 # .add()
@@ -17,4 +17,4 @@ tags:
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
 - [[tunnelWorld()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/LightEngine

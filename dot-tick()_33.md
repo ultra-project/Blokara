@@ -1,20 +1,19 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Vehicle"
-location: "L78"
+community: "InventoryScreen.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/InventoryScreenjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-tick()_31]] - `calls` [INFERRED]
-- [[dot-tickBoat()]] - `calls` [EXTRACTED]
-- [[dot-tickCart()]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

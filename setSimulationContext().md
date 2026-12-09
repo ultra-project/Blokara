@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "obtention.test.js"
+community: "behaviors.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/behaviorsjs
 ---
 
 # setSimulationContext()
@@ -21,4 +21,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

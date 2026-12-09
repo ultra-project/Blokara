@@ -1,19 +1,19 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "pushModel"
+community: "mesher.js"
 location: "L715"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pushModel
+  - community/mesherjs
 ---
 
 # pushModel()
 
 ## Connections
 - [[SAME_MODEL()]] - `calls` [EXTRACTED]
-- [[at()_3]] - `calls` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
 - [[boxStyleColor()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[connectionMask()]] - `calls` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[wireColor()]] - `calls` [EXTRACTED]
 - [[wireMask()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pushModel
+#graphify/code #graphify/EXTRACTED #community/mesherjs

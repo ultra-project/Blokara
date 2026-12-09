@@ -1,17 +1,19 @@
 ---
-source_file: "package.json"
+source_file: ".github/workflows/pages.yml"
 type: "code"
-community: "scripts"
-location: "L8"
+community: "pages.yml"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scripts
+  - community/pagesyml
 ---
 
 # build
 
 ## Connections
-- [[scripts]] - `contains` [EXTRACTED]
+- [[jobs]] - `contains` [EXTRACTED]
+- [[runs-on]] - `contains` [EXTRACTED]
+- [[steps]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scripts
+#graphify/code #graphify/EXTRACTED #community/pagesyml

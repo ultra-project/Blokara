@@ -1,19 +1,19 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "Keybinds"
-location: "L123"
+community: "audio/index.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/audio/indexjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-restart()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[buildOutputChain()]] - `calls` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

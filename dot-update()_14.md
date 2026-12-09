@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "Player"
+location: "L274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/Player
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_19]] - `calls` [EXTRACTED]
-- [[dot-update()_22]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/Player

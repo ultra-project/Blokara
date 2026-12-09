@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-invalidateChunkCache()]] - `calls` [INFERRED]
-- [[dot-setBlock()]] - `calls` [INFERRED]
+- [[dot-setBlock()_1]] - `calls` [INFERRED]
 - [[dot-stitch()]] - `calls` [EXTRACTED]
 - [[LightEngine]] - `method` [EXTRACTED]
 

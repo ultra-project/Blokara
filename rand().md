@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_19]] - `calls` [EXTRACTED]
-- [[dot-update()_19]] - `calls` [EXTRACTED]
+- [[dot-constructor()_25]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
 - [[blockSound()]] - `calls` [EXTRACTED]
@@ -27,6 +27,8 @@ tags:
 - [[dripSound()]] - `calls` [EXTRACTED]
 - [[eatSound()]] - `calls` [EXTRACTED]
 - [[explosionSound()]] - `calls` [EXTRACTED]
+- [[fireworkSound()]] - `calls` [EXTRACTED]
+- [[glassSound()]] - `calls` [EXTRACTED]
 - [[grain()_1]] - `calls` [EXTRACTED]
 - [[hornSound()]] - `calls` [EXTRACTED]
 - [[hurtSound()]] - `calls` [EXTRACTED]

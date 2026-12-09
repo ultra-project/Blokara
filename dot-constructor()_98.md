@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "ChaseGoal"
+location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/ChaseGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[ExplodeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

@@ -1,21 +1,21 @@
 ---
 source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "initAudioAndParticles"
+community: "audio/index.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/audio/indexjs
 ---
 
 # buildOutputChain()
 
 ## Connections
-- [[dot-start()_10]] - `calls` [EXTRACTED]
+- [[dot-start()_14]] - `calls` [EXTRACTED]
 - [[AudioEngine.js]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports` [EXTRACTED]
 - [[renderWav()]] - `calls` [EXTRACTED]
 - [[softClipCurve()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

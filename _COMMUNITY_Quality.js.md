@@ -1,18 +1,19 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # Quality.js
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-constructor()_85]] - code - src/render/Quality.js
+- [[dot-constructor()_83]] - code - src/render/Quality.js
 - [[dot-level()]] - code - src/render/Quality.js
-- [[dot-reset()_2]] - code - src/render/Quality.js
+- [[dot-reset()_4]] - code - src/render/Quality.js
+- [[dot-setBaseFov()]] - code - src/player/PlayerView.js
 - [[dot-step()_5]] - code - src/render/Quality.js
-- [[dot-tick()_35]] - code - src/render/Quality.js
+- [[dot-tick()_37]] - code - src/render/Quality.js
 - [[QUALITY_IDS]] - code - src/render/Quality.js
 - [[QUALITY_LEVELS]] - code - src/render/Quality.js
 - [[Quality.js]] - code - src/render/Quality.js
@@ -37,15 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_commands.js]]
-- 2 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 11 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_frame]]
+- 2 edges to [[_COMMUNITY_t]]
+- 2 edges to [[_COMMUNITY_items.js]]
 - 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_InventoryScreen]]
 
 ## Top bridge nodes
-- [[options_1]] - degree 7, connects to 3 communities
+- [[options_1]] - degree 7, connects to 2 communities
+- [[applyQuality()]] - degree 6, connects to 2 communities
 - [[qualityLevel()]] - degree 6, connects to 2 communities
 - [[levelById()]] - degree 6, connects to 2 communities
 - [[Quality.js]] - degree 10, connects to 1 community
-- [[quality.test.js]] - degree 10, connects to 1 community

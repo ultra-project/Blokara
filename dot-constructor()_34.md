@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "Clouds"
+community: "SurvivalHud"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Clouds
+  - community/SurvivalHud
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Clouds
+#graphify/code #graphify/EXTRACTED #community/SurvivalHud

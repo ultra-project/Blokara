@@ -1,20 +1,18 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "initAudioAndParticles"
-location: "L45"
+community: "Atlas"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/Atlas
 ---
 
 # .set()
 
 ## Connections
-- [[dot-save()]] - `calls` [EXTRACTED]
-- [[dot-setVolume()]] - `calls` [INFERRED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()]] - `calls` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
+- [[paintedBox()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/Atlas

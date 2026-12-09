@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "initAudioAndParticles"
+community: "audio/index.js"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/audio/indexjs
 ---
 
 # AudioEngine
@@ -16,7 +16,7 @@ tags:
 - [[dot-applyVolume()]] - `method` [EXTRACTED]
 - [[dot-bus()]] - `method` [EXTRACTED]
 - [[dot-categories()]] - `method` [EXTRACTED]
-- [[dot-constructor()_20]] - `method` [EXTRACTED]
+- [[dot-constructor()_29]] - `method` [EXTRACTED]
 - [[dot-getVolume()]] - `method` [EXTRACTED]
 - [[dot-now()]] - `method` [EXTRACTED]
 - [[dot-onStart()]] - `method` [EXTRACTED]
@@ -26,13 +26,13 @@ tags:
 - [[dot-setListener()]] - `method` [EXTRACTED]
 - [[dot-setUnderwater()]] - `method` [EXTRACTED]
 - [[dot-setVolume()]] - `method` [EXTRACTED]
-- [[dot-start()_10]] - `method` [EXTRACTED]
+- [[dot-start()_14]] - `method` [EXTRACTED]
 - [[dot-started()]] - `method` [EXTRACTED]
 - [[dot-suspend()]] - `method` [EXTRACTED]
-- [[dot-update()_4]] - `method` [EXTRACTED]
+- [[dot-update()_3]] - `method` [EXTRACTED]
 - [[AudioEngine.js]] - `contains` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[audioindex.js]] - `re_exports` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

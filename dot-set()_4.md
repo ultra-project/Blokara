@@ -1,26 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "isLiquid"
-location: "L26"
+community: "Keybinds"
+location: "L157"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/isLiquid
+  - graphify/EXTRACTED
+  - community/Keybinds
 ---
 
 # .set()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-damage()_1]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()]] - `calls` [INFERRED]
+- [[Options]] - `method` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/isLiquid
+#graphify/code #graphify/EXTRACTED #community/Keybinds

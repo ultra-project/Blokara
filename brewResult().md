@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "items.js"
-location: "L37"
+community: "InventoryScreen.js"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/InventoryScreenjs
 ---
 
 # brewResult()
@@ -15,6 +15,7 @@ tags:
 - [[canBrew()]] - `calls` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
+- [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[tickBrewingStand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

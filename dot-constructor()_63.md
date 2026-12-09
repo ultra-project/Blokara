@@ -1,21 +1,18 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "PlayerView"
-location: "L65"
+community: "ItemPreview.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/ItemPreviewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-makeArmHolder()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
-- [[Spring]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

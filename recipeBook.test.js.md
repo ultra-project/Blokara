@@ -1,12 +1,12 @@
 ---
 source_file: "tests/recipeBook.test.js"
 type: "code"
-community: "Player.js"
+community: "icon"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/icon
 ---
 
 # recipeBook.test.js
@@ -23,4 +23,4 @@ tags:
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/icon

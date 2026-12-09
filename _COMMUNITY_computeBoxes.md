@@ -28,7 +28,7 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_mesher.js]]
 - 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
 - 2 edges to [[_COMMUNITY_voltite.js]]
-- 1 edge to [[_COMMUNITY_fonctionnels.test.js]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
 - [[computeBoxes()]] - degree 7, connects to 2 communities

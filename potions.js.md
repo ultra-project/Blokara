@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "items.js"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/InventoryScreenjs
 ---
 
 # potions.js
@@ -19,15 +19,17 @@ tags:
 - [[EFFECT_INFO]] - `contains` [EXTRACTED]
 - [[FUEL_BREWS]] - `contains` [EXTRACTED]
 - [[INGREDIENTS]] - `contains` [EXTRACTED]
+- [[ITEMS]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[SurvivalHud.js]] - `imports_from` [EXTRACTED]
+- [[THROW_INGREDIENTS]] - `contains` [EXTRACTED]
 - [[brewResult()]] - `contains` [EXTRACTED]
 - [[canBrew()]] - `contains` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
 - [[drinkMessage()]] - `contains` [EXTRACTED]
 - [[drinkPotion()]] - `contains` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[isBottle()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[jumpFactor()]] - `contains` [EXTRACTED]
@@ -38,7 +40,8 @@ tags:
 - [[strengthBonus()]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
 - [[survival.js]] - `imports_from` [EXTRACTED]
+- [[throwables.test.js]] - `imports_from` [EXTRACTED]
 - [[tickBrewingStand()]] - `contains` [EXTRACTED]
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

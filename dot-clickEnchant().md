@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Player.js"
+community: "enchanting.js"
 location: "L618"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/enchantingjs
 ---
 
 # .clickEnchant()
@@ -18,4 +18,4 @@ tags:
 - [[applyOffer()]] - `calls` [EXTRACTED]
 - [[bookCost()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

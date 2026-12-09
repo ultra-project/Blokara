@@ -1,28 +1,36 @@
 ---
 type: community
-members: 15
+members: 23
 ---
 
 # Vitals
 
-**Members:** 15 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[dot-addEffect()]] - code - src/player/Vitals.js
 - [[dot-addExhaustion()]] - code - src/player/Vitals.js
 - [[dot-canSprint()]] - code - src/player/Vitals.js
-- [[dot-constructor()_100]] - code - src/player/Vitals.js
-- [[dot-damage()_2]] - code - src/player/Vitals.js
+- [[dot-constructor()_72]] - code - src/player/Vitals.js
+- [[dot-damage()_1]] - code - src/player/Vitals.js
 - [[dot-dead()]] - code - src/player/Vitals.js
 - [[dot-eat()]] - code - src/player/Vitals.js
 - [[dot-effect()]] - code - src/player/Vitals.js
 - [[dot-hasEffect()]] - code - src/player/Vitals.js
 - [[dot-heal()]] - code - src/player/Vitals.js
-- [[dot-onHurt()]] - code - src/player/Player.js
-- [[dot-reset()_5]] - code - src/player/Vitals.js
-- [[dot-tick()_41]] - code - src/player/Vitals.js
+- [[dot-reset()_2]] - code - src/player/Vitals.js
+- [[dot-respawn()]] - code - src/player/Player.js
+- [[dot-restore()_3]] - code - src/items/Inventory.js
+- [[dot-restore()_4]] - code - src/player/Player.js
+- [[dot-restore()_5]] - code - src/player/Vitals.js
+- [[dot-serialize()_6]] - code - src/gameplay/xp.js
+- [[dot-serialize()_7]] - code - src/items/Inventory.js
+- [[dot-serialize()_8]] - code - src/player/Player.js
+- [[dot-serialize()_9]] - code - src/player/Vitals.js
+- [[dot-tick()_34]] - code - src/player/Vitals.js
 - [[dot-updateVitals()]] - code - src/player/Player.js
 - [[Vitals]] - code - src/player/Vitals.js
+- [[player()]] - code - tests/throwables.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,21 +40,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_isLiquid]]
-- 4 edges to [[_COMMUNITY_Player.js]]
-- 3 edges to [[_COMMUNITY_Player]]
-- 3 edges to [[_COMMUNITY_dot-step]]
-- 2 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 2 edges to [[_COMMUNITY_dot-restore]]
+- 9 edges to [[_COMMUNITY_Player]]
+- 8 edges to [[_COMMUNITY_Inventory]]
+- 3 edges to [[_COMMUNITY_Player.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_Experience]]
+- 2 edges to [[_COMMUNITY_dot-updateActions]]
 - 1 edge to [[_COMMUNITY_dot-constructor]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
 - 1 edge to [[_COMMUNITY_Hud.js]]
-- 1 edge to [[_COMMUNITY_Experience]]
 
 ## Top bridge nodes
-- [[Vitals]] - degree 23, connects to 8 communities
-- [[dot-updateVitals()]] - degree 8, connects to 4 communities
+- [[Vitals]] - degree 25, connects to 8 communities
+- [[dot-updateVitals()]] - degree 8, connects to 3 communities
 - [[dot-addExhaustion()]] - degree 7, connects to 3 communities
-- [[dot-onHurt()]] - degree 3, connects to 2 communities
-- [[dot-damage()_2]] - degree 4, connects to 1 community
+- [[dot-restore()_4]] - degree 6, connects to 2 communities
+- [[dot-restore()_3]] - degree 4, connects to 2 communities

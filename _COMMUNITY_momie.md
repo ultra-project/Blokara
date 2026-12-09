@@ -24,14 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 8 edges to [[_COMMUNITY_rgb]]
 - 7 edges to [[_COMMUNITY_models.js]]
-- 4 edges to [[_COMMUNITY_rgb]]
-- 4 edges to [[_COMMUNITY_mul]]
 - 4 edges to [[_COMMUNITY_vnoise]]
 
 ## Top bridge nodes
-- [[momie()]] - degree 7, connects to 4 communities
-- [[noye()]] - degree 6, connects to 4 communities
+- [[momie()]] - degree 7, connects to 3 communities
+- [[noye()]] - degree 6, connects to 3 communities
 - [[squelette_givre()]] - degree 5, connects to 3 communities
 - [[zombie()]] - degree 5, connects to 3 communities
-- [[squelette()]] - degree 4, connects to 3 communities
+- [[squelette()]] - degree 4, connects to 2 communities

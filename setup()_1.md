@@ -15,6 +15,6 @@ tags:
 - [[BlockAnimations]] - `calls` [EXTRACTED]
 - [[bindBlockAnimations()]] - `calls` [EXTRACTED]
 - [[blockAnimations.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_10]] - `calls` [EXTRACTED]
+- [[makeWorld()_11]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

@@ -12,8 +12,8 @@ tags:
 # .restore()
 
 ## Connections
-- [[dot-reset()_4]] - `calls` [EXTRACTED]
-- [[dot-restore()_2]] - `calls` [INFERRED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[dot-restore()_4]] - `calls` [INFERRED]
 - [[Experience]] - `method` [EXTRACTED]
 - [[pointsToNext()]] - `calls` [EXTRACTED]
 

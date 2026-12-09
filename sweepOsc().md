@@ -24,6 +24,7 @@ tags:
 - [[dripSound()]] - `calls` [EXTRACTED]
 - [[eatSound()]] - `calls` [EXTRACTED]
 - [[explosionSound()]] - `calls` [EXTRACTED]
+- [[fireworkSound()]] - `calls` [EXTRACTED]
 - [[gavelSlamSound()]] - `calls` [EXTRACTED]
 - [[grain()_1]] - `calls` [EXTRACTED]
 - [[heartbeatSound()]] - `calls` [EXTRACTED]

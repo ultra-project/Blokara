@@ -12,7 +12,7 @@ tags:
 # .place()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [INFERRED]
+- [[dot-fillChunk()]] - `calls` [INFERRED]
 - [[dot-inside()]] - `calls` [INFERRED]
 - [[dot-plansIn()_1]] - `calls` [EXTRACTED]
 - [[dot-touches()]] - `calls` [INFERRED]

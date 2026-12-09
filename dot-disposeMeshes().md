@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "entity.test.js"
-location: "L117"
+community: ".invalidateChunkCache"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/invalidateChunkCache
 ---
 
 # .disposeMeshes()
 
 ## Connections
-- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[dot-applyMesh()]] - `calls` [EXTRACTED]
+- [[dot-dispose()]] - `calls` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/invalidateChunkCache

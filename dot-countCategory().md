@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".spawnHerd"
+community: "EntityManager"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnHerd
+  - community/EntityManager
 ---
 
 # .countCategory()
@@ -21,4 +21,4 @@ tags:
 - [[dot-spawnWater()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnHerd
+#graphify/code #graphify/EXTRACTED #community/EntityManager

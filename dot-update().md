@@ -1,18 +1,21 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "obtention.test.js"
-location: "L135"
+community: "EntityManager"
+location: "L165"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - graphify/INFERRED
+  - community/EntityManager
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-render()]] - `calls` [INFERRED]
+- [[dot-tick()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/INFERRED #community/EntityManager

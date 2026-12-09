@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/preparation.js"
 type: "code"
-community: "Preparation"
+community: "frame"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Preparation
+  - community/frame
 ---
 
 # .finished()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Preparation
+#graphify/code #graphify/EXTRACTED #community/frame

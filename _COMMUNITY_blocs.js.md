@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # blocs.js
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
 - [[COPPER_AGE_CHANCE]] - code - src/gameplay/blocs.js
@@ -25,7 +25,6 @@ members: 21
 - [[isWater()_1]] - code - src/gameplay/blocs.js
 - [[phareActive()]] - code - src/gameplay/blocs.js
 - [[phareTick()]] - code - src/gameplay/blocs.js
-- [[registerScheduledTick()]] - code - src/world/behaviors.js
 - [[swapBase()]] - code - src/gameplay/blocs.js
 - [[touchesWater()]] - code - src/gameplay/blocs.js
 - [[waxResult()]] - code - src/gameplay/blocs.js
@@ -38,23 +37,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 6 edges to [[_COMMUNITY_BLOCK]]
-- 3 edges to [[_COMMUNITY_behaviors.js]]
-- 3 edges to [[_COMMUNITY_mobilier.js]]
+- 9 edges to [[_COMMUNITY_blocks.js]]
+- 8 edges to [[_COMMUNITY_items.js]]
 - 2 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_mobilier.js]]
+- 2 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 2 edges to [[_COMMUNITY_fonctionnels.js]]
-- 2 edges to [[_COMMUNITY_voltite.js]]
-- 2 edges to [[_COMMUNITY_voltite-machines.js]]
-- 2 edges to [[_COMMUNITY_isLiquid]]
 - 2 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_constants.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_portal.js]]
+- 1 edge to [[_COMMUNITY_fonctionnels.js]]
+- 1 edge to [[_COMMUNITY_voltite.js]]
+- 1 edge to [[_COMMUNITY_voltite-machines.js]]
 
 ## Top bridge nodes
-- [[blocs.js]] - degree 41, connects to 9 communities
-- [[registerScheduledTick()]] - degree 6, connects to 5 communities
+- [[blocs.js]] - degree 41, connects to 11 communities
 - [[currentWorld()]] - degree 5, connects to 4 communities
+- [[axeResult()]] - degree 5, connects to 2 communities
 - [[absorbWater()]] - degree 4, connects to 2 communities
-- [[axeResult()]] - degree 5, connects to 1 community
+- [[swapBase()]] - degree 5, connects to 1 community

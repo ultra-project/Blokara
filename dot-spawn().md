@@ -1,19 +1,18 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "obtention.test.js"
-location: "L65"
+community: "BlockReader"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/BlockReader
 ---
 
 # .spawn()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[initSurvival()]] - `calls` [INFERRED]
-- [[splitXp()]] - `calls` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[texture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

@@ -1,42 +1,44 @@
 ---
 type: community
-members: 29
+members: 31
 ---
 
 # Player
 
-**Members:** 29 nodes
+**Members:** 31 nodes
 
 ## Members
 - [[dot-aabb()]] - code - src/player/Player.js
+- [[dot-applyInput()]] - code - src/player/Player.js
+- [[dot-applyPhysics()]] - code - src/player/Player.js
 - [[dot-armorStats()]] - code - src/player/Player.js
 - [[dot-attackCharge()]] - code - src/player/Player.js
-- [[dot-attackEntity()]] - code - src/player/Player.js
-- [[dot-bindEvents()]] - code - src/player/Player.js
+- [[dot-blockUnderFeet()]] - code - src/player/Player.js
 - [[dot-blocking()]] - code - src/player/Player.js
 - [[dot-boxesIn()]] - code - src/player/Player.js
-- [[dot-collides()_1]] - code - src/player/Player.js
+- [[dot-collides()]] - code - src/player/Player.js
 - [[dot-collidesAt()]] - code - src/player/Player.js
 - [[dot-creative()]] - code - src/player/Player.js
+- [[dot-dismount()]] - code - src/player/Player.js
 - [[dot-hasGroundBelow()]] - code - src/player/Player.js
 - [[dot-heldItem()]] - code - src/player/Player.js
+- [[dot-isAction()]] - code - src/player/Player.js
 - [[dot-isPressed()]] - code - src/player/Player.js
 - [[dot-lock()]] - code - src/player/Player.js
 - [[dot-lookDir()]] - code - src/player/Player.js
-- [[dot-moveAxis()_1]] - code - src/player/Player.js
-- [[dot-onHotbarChange()]] - code - src/player/Player.js
-- [[dot-onKeyPress()]] - code - src/player/Player.js
-- [[dot-onLeftPress()]] - code - src/player/Player.js
-- [[dot-onOpenScreen()]] - code - src/player/Player.js
-- [[dot-onRightPress()]] - code - src/player/Player.js
-- [[dot-pickBlock()]] - code - src/player/Player.js
+- [[dot-moveAxis()]] - code - src/player/Player.js
 - [[dot-reach()]] - code - src/player/Player.js
-- [[dot-selectSlot()]] - code - src/player/Player.js
+- [[dot-respawnPosition()]] - code - src/player/Player.js
+- [[dot-ride()]] - code - src/player/Player.js
 - [[dot-selectedBlock()]] - code - src/player/Player.js
-- [[dot-setMode()]] - code - src/player/Player.js
-- [[dot-sweep()_1]] - code - src/player/Player.js
-- [[dot-useSpawnEgg()]] - code - src/player/Player.js
+- [[dot-spawnAt()]] - code - src/player/Player.js
+- [[dot-step()_1]] - code - src/player/Player.js
+- [[dot-sweep()_2]] - code - src/player/Player.js
+- [[dot-update()_14]] - code - src/player/Player.js
+- [[dot-updateCamera()]] - code - src/player/Player.js
 - [[Player]] - code - src/player/Player.js
+- [[jumpFactor()]] - code - src/gameplay/potions.js
+- [[speedFactor()]] - code - src/gameplay/potions.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,21 +48,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_isLiquid]]
-- 10 edges to [[_COMMUNITY_dot-step]]
-- 5 edges to [[_COMMUNITY_dot-restore]]
-- 4 edges to [[_COMMUNITY_Player.js]]
-- 4 edges to [[_COMMUNITY_dot-constructor]]
-- 3 edges to [[_COMMUNITY_Vitals]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 2 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 12 edges to [[_COMMUNITY_dot-updateActions]]
+- 9 edges to [[_COMMUNITY_Vitals]]
+- 9 edges to [[_COMMUNITY_Inventory]]
+- 8 edges to [[_COMMUNITY_Player.js]]
+- 7 edges to [[_COMMUNITY_dot-constructor]]
+- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_Experience]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_sleep.js]]
 
 ## Top bridge nodes
-- [[Player]] - degree 61, connects to 8 communities
-- [[dot-onRightPress()]] - degree 10, connects to 4 communities
-- [[dot-attackEntity()]] - degree 6, connects to 4 communities
-- [[dot-pickBlock()]] - degree 6, connects to 2 communities
-- [[dot-bindEvents()]] - degree 7, connects to 1 community
+- [[Player]] - degree 61, connects to 6 communities
+- [[dot-step()_1]] - degree 10, connects to 3 communities
+- [[speedFactor()]] - degree 4, connects to 3 communities
+- [[dot-applyPhysics()]] - degree 7, connects to 2 communities
+- [[dot-respawnPosition()]] - degree 5, connects to 2 communities

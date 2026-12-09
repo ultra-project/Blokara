@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "entity.test.js"
+community: "heldItem.js"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/heldItemjs
 ---
 
 # .render()
@@ -16,4 +16,4 @@ tags:
 - [[dot-buildMeshes()]] - `calls` [EXTRACTED]
 - [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

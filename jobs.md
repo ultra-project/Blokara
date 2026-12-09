@@ -12,7 +12,7 @@ tags:
 # jobs
 
 ## Connections
-- [[build_1]] - `contains` [EXTRACTED]
+- [[build]] - `contains` [EXTRACTED]
 - [[deploy]] - `contains` [EXTRACTED]
 - [[pages.yml]] - `contains` [EXTRACTED]
 

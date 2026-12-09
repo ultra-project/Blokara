@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "BLOCK"
+community: "Mob.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/Mobjs
 ---
 
 # events
@@ -48,6 +48,8 @@ tags:
 - [[sleep.js]] - `imports` [EXTRACTED]
 - [[specials.js]] - `imports` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
+- [[throwables.js]] - `imports` [EXTRACTED]
+- [[throwables.test.js]] - `imports` [EXTRACTED]
 - [[tir.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
@@ -55,4 +57,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/Mobjs
