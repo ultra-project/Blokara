@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L434"
+community: "dynamite.test.js"
+location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/dynamitetestjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-clear()_7]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

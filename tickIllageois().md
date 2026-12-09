@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/illageois.js"
 type: "code"
-community: "events.js"
+community: "illageois.js"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/illageoisjs
 ---
 
 # tickIllageois()
@@ -18,6 +18,6 @@ tags:
 - [[tickFangs()]] - `calls` [EXTRACTED]
 - [[tickLifespan()]] - `calls` [EXTRACTED]
 - [[tickRoar()]] - `calls` [EXTRACTED]
-- [[trample()]] - `calls` [EXTRACTED]
+- [[trample()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/illageoisjs

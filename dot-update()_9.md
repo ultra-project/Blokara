@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "Keybinds"
-location: "L130"
+community: "weatherSounds.js"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/weatherSoundsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[smooth()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/weatherSoundsjs

@@ -2,7 +2,7 @@
 source_file: "src/world/EliseGenerator.js"
 type: "code"
 community: "EliseGenerator"
-location: "L463"
+location: "L465"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .cityColumn()
 
 ## Connections
-- [[dot-fillChunk()_1]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
 - [[dot-landmarkColumn()]] - `calls` [EXTRACTED]
 - [[dot-plotOf()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]

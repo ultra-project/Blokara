@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "InventoryScreen"
-location: "L539"
+location: "L542"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[dot-build()_4]] - `calls` [EXTRACTED]
 - [[dot-buildAchievements()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_88]] - `calls` [EXTRACTED]
+- [[dot-constructor()_76]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[options_1]] - `calls` [INFERRED]
 

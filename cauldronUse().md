@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "withState"
+community: "fonctionnels.js"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/fonctionnelsjs
 ---
 
 # cauldronUse()
 
 ## Connections
-- [[def()_8]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

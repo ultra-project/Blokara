@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-jellyKick()]] - `calls` [EXTRACTED]
 - [[dot-lightAt()_5]] - `calls` [EXTRACTED]
-- [[dot-spawn()]] - `calls` [INFERRED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/jelly

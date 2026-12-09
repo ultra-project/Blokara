@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "ParticlePool"
-location: "L216"
+community: "Vehicle.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticlePool
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ParticlePool]] - `calls` [EXTRACTED]
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticlePool
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "crafting.js"
-location: "L64"
+community: "StationAnimations"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/StationAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

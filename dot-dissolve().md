@@ -15,7 +15,7 @@ tags:
 - [[dot-next()]] - `calls` [EXTRACTED]
 - [[dot-play()_1]] - `calls` [EXTRACTED]
 - [[AchievementToast]] - `method` [EXTRACTED]
-- [[pick()_1]] - `calls` [EXTRACTED]
-- [[rand()_1]] - `calls` [EXTRACTED]
+- [[pick()]] - `calls` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AchievementsViewjs

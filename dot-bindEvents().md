@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: "Player"
-location: "L181"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .bindEvents()
 
 ## Connections
-- [[dot-constructor()_92]] - `calls` [EXTRACTED]
+- [[dot-constructor()_60]] - `calls` [EXTRACTED]
 - [[dot-onKeyPress()]] - `calls` [EXTRACTED]
 - [[dot-onLeftPress()]] - `calls` [EXTRACTED]
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]

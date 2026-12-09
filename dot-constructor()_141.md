@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/leashes.js"
 type: "code"
-community: "ExplosionFX"
-location: "L101"
+community: "attelage.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ExplosionFX
+  - community/attelagejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[LeashRenderer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ExplosionFX
+#graphify/code #graphify/EXTRACTED #community/attelagejs

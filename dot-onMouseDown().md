@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "InventoryScreen"
-location: "L867"
+location: "L873"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -20,7 +20,7 @@ tags:
 - [[dot-clickOutput()]] - `calls` [EXTRACTED]
 - [[dot-clickSlot()]] - `calls` [EXTRACTED]
 - [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[dot-constructor()_88]] - `calls` [EXTRACTED]
+- [[dot-constructor()_76]] - `calls` [EXTRACTED]
 - [[dot-quickMove()]] - `calls` [EXTRACTED]
 - [[dot-remember()]] - `calls` [EXTRACTED]
 - [[dot-render()_4]] - `calls` [EXTRACTED]

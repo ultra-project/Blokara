@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Inventory"
+community: "Vitals"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/Vitals
 ---
 
 # .effect()
@@ -16,4 +16,4 @@ tags:
 - [[dot-hasEffect()]] - `calls` [EXTRACTED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/Vitals

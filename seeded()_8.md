@@ -1,18 +1,17 @@
 ---
-source_file: "tests/explosifs.test.js"
+source_file: "tests/entity.test.js"
 type: "code"
-community: "blocks.js"
-location: "L36"
+community: "EntityManager.js"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/EntityManagerjs
 ---
 
 # seeded()
 
 ## Connections
-- [[explosifs.test.js]] - `contains` [EXTRACTED]
-- [[setup()_5]] - `calls` [EXTRACTED]
+- [[entity.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

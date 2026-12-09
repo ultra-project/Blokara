@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "ItemEntity.js"
+community: "AvatarPreview.js"
 location: "L4778"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/AvatarPreviewjs
 ---
 
 # warmModelTypes()
@@ -18,4 +18,4 @@ tags:
 - [[sceneWarmObjects()]] - `calls` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

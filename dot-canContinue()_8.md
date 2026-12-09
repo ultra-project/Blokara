@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
 community: "Mob.js"
-location: "L73"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .canContinue()
 
 ## Connections
-- [[SniffGoal]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

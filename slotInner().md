@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "sacs-livres.test.js"
-location: "L57"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -18,9 +18,9 @@ tags:
 - [[Hud.js]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 - [[bundleFill()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[iconURL()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[isBundle()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
+- [[stackIconURL()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs

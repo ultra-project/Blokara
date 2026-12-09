@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "crafting.js"
-location: "L103"
+community: "Player.js"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Playerjs
 ---
 
 # .remove()
 
 ## Connections
-- [[dot-ensure()]] - `calls` [EXTRACTED]
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-clear()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

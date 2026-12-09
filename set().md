@@ -1,17 +1,17 @@
 ---
-source_file: "tests/postes.test.js"
+source_file: "tests/gameplay.test.js"
 type: "code"
-community: "withState"
-location: "L278"
+community: "crafting.js"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/craftingjs
 ---
 
 # set()
 
 ## Connections
-- [[postes.test.js]] - `contains` [EXTRACTED]
+- [[gameplay.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/craftingjs

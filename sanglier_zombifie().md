@@ -12,12 +12,12 @@ tags:
 # sanglier_zombifie()
 
 ## Connections
-- [[lum()_1]] - `calls` [EXTRACTED]
+- [[lum()]] - `calls` [EXTRACTED]
 - [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()_2]] - `calls` [EXTRACTED]
 - [[retintAll()]] - `calls` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[sanglier_ardent()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 

@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "blockTextures.js"
-location: "L663"
+community: "constants.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockTexturesjs
+  - community/constantsjs
 ---
 
 # cache
 
 ## Connections
-- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockTexturesjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

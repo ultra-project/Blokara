@@ -1,17 +1,17 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "weaponAnim.js"
-location: "L181"
+community: "BlockAnimations"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weaponAnimjs
+  - community/BlockAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weaponAnimjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

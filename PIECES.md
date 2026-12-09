@@ -2,7 +2,7 @@
 source_file: "src/player/armorModel.js"
 type: "code"
 community: "armorModel.js"
-location: "L25"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "hash2D"
-location: "L68"
+community: "AvatarPreview.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/AvatarPreviewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherGenerator]] - `method` [EXTRACTED]
-- [[NetherStructures]] - `calls` [EXTRACTED]
-- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

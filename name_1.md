@@ -1,17 +1,17 @@
 ---
-source_file: ".github/workflows/tests.yml"
+source_file: ".github/workflows/pages.yml"
 type: "code"
-community: "steps"
-location: "L2"
+community: "pages.yml"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/steps
+  - community/pagesyml
 ---
 
 # name
 
 ## Connections
-- [[tests.yml]] - `contains` [EXTRACTED]
+- [[environment]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/steps
+#graphify/code #graphify/EXTRACTED #community/pagesyml

@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "EntityManager.js"
+community: "three"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/three
 ---
 
 # three
@@ -30,10 +30,11 @@ tags:
 - [[Sky.js]] - `imports_from` [EXTRACTED]
 - [[TerrainMaterial.js]] - `imports_from` [EXTRACTED]
 - [[WaterMaterial.js]] - `imports_from` [EXTRACTED]
-- [[Weather.js]] - `imports_from` [EXTRACTED]
+- [[Weather.js_1]] - `imports_from` [EXTRACTED]
 - [[armorModel.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
+- [[bannerCloth.js]] - `imports_from` [EXTRACTED]
 - [[beaconBeams.js]] - `imports_from` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports_from` [EXTRACTED]
 - [[blockDecor.js]] - `imports_from` [EXTRACTED]
@@ -86,4 +87,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/concept #graphify/EXTRACTED #community/three

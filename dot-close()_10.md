@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
 community: "t"
-location: "L142"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,9 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-constructor()_115]] - `calls` [EXTRACTED]
-- [[dot-onClose()_6]] - `calls` [EXTRACTED]
-- [[dot-trade()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
+- [[dot-onClose()_5]] - `calls` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/t

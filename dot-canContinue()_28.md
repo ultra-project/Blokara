@@ -12,7 +12,7 @@ tags:
 # .canContinue()
 
 ## Connections
-- [[dot-near()_6]] - `calls` [EXTRACTED]
+- [[dot-near()_5]] - `calls` [EXTRACTED]
 - [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FugitiveGoal

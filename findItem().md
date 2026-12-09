@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "gameplay.test.js"
+community: "commands.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplaytestjs
+  - community/commandsjs
 ---
 
 # findItem()
@@ -18,4 +18,4 @@ tags:
 - [[itemName()]] - `indirect_call` [INFERRED]
 - [[normalize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplaytestjs
+#graphify/code #graphify/EXTRACTED #community/commandsjs

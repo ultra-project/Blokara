@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Inventory"
-location: "L1306"
+community: ".constructor"
+location: "L1315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/constructor
 ---
 
 # createCrack()
 
 ## Connections
-- [[dot-constructor()_92]] - `calls` [EXTRACTED]
+- [[dot-constructor()_60]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/constructor

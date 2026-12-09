@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armor.js"
 type: "code"
-community: "gameplay.test.js"
+community: "InventoryScreen.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplaytestjs
+  - community/InventoryScreenjs
 ---
 
 # ARMOR_SLOTS
@@ -16,5 +16,6 @@ tags:
 - [[armor.js]] - `contains` [EXTRACTED]
 - [[armorModel.js]] - `imports` [EXTRACTED]
 - [[mannequin.js]] - `imports` [EXTRACTED]
+- [[stations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplaytestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

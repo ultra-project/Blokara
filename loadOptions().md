@@ -12,7 +12,7 @@ tags:
 # loadOptions()
 
 ## Connections
-- [[dot-constructor()_46]] - `calls` [EXTRACTED]
+- [[dot-constructor()_72]] - `calls` [EXTRACTED]
 - [[Options.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Keybinds

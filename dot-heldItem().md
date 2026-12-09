@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "getItem"
-location: "L134"
+community: "Player"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Player
 ---
 
 # .heldItem()
 
 ## Connections
 - [[Player]] - `method` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Player

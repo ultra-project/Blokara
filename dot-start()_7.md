@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai.js"
 type: "code"
 community: "Mob.js"
-location: "L82"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .start()
 
 ## Connections
-- [[VexGoal]] - `method` [EXTRACTED]
+- [[Goal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

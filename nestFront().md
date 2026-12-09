@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[bee()]] - `calls` [EXTRACTED]
 - [[blockTextures.js]] - `indirect_call` [INFERRED]
-- [[hex()]] - `calls` [EXTRACTED]
-- [[mix()_1]] - `calls` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[hex()_2]] - `calls` [EXTRACTED]
+- [[mix()_5]] - `calls` [EXTRACTED]
+- [[mul()_3]] - `calls` [EXTRACTED]
 - [[nestPaper()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "blockIndex"
-location: "L82"
+community: "ParticleSystem"
+location: "L2129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/ParticleSystem
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [INFERRED]
-- [[Chunk]] - `method` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

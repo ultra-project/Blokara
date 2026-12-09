@@ -12,8 +12,8 @@ tags:
 # TradeScreen
 
 ## Connections
-- [[dot-close()_10]] - `method` [EXTRACTED]
-- [[dot-constructor()_115]] - `method` [EXTRACTED]
+- [[dot-close()_11]] - `method` [EXTRACTED]
+- [[dot-constructor()_110]] - `method` [EXTRACTED]
 - [[dot-isOpen()_9]] - `method` [EXTRACTED]
 - [[dot-onClose()_6]] - `method` [EXTRACTED]
 - [[dot-open()_10]] - `method` [EXTRACTED]

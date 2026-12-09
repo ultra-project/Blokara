@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "Simulation"
-location: "L118"
+community: "ChunkWriter"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/ChunkWriter
 ---
 
 # .constructor()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

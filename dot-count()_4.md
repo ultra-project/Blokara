@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "EntityManager"
-location: "L140"
+community: "chestAnimations.js"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/chestAnimationsjs
 ---
 
 # .count()
 
 ## Connections
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

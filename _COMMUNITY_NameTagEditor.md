@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # NameTagEditor
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[dot-close()_4]] - code - src/ui/NameTagEditor.js
-- [[dot-constructor()_81]] - code - src/ui/NameTagEditor.js
-- [[dot-isOpen()_3]] - code - src/ui/NameTagEditor.js
-- [[dot-onClose()_2]] - code - src/ui/NameTagEditor.js
-- [[dot-open()_5]] - code - src/ui/NameTagEditor.js
+- [[dot-close()_3]] - code - src/ui/NameTagEditor.js
+- [[dot-constructor()_59]] - code - src/ui/NameTagEditor.js
+- [[dot-isOpen()_2]] - code - src/ui/NameTagEditor.js
+- [[dot-onClose()_3]] - code - src/ui/NameTagEditor.js
+- [[dot-open()_3]] - code - src/ui/NameTagEditor.js
+- [[NAME_CHARS]] - code - src/gameplay/attelage.js
 - [[NameTagEditor]] - code - src/ui/NameTagEditor.js
+- [[NameTagEditor.js]] - code - src/ui/NameTagEditor.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_attelage.js]]
-- 1 edge to [[_COMMUNITY_t]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_t]]
+- 2 edges to [[_COMMUNITY_attelage.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[NameTagEditor]] - degree 7, connects to 2 communities
-- [[dot-constructor()_81]] - degree 3, connects to 1 community
+- [[NameTagEditor.js]] - degree 6, connects to 4 communities
+- [[NameTagEditor]] - degree 7, connects to 1 community
+- [[dot-constructor()_59]] - degree 3, connects to 1 community
+- [[NAME_CHARS]] - degree 2, connects to 1 community

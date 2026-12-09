@@ -1,24 +1,18 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "t"
-location: "L54"
+community: "hash2D"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/hash2D
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-done()]] - `calls` [EXTRACTED]
-- [[dot-showSign()]] - `calls` [EXTRACTED]
-- [[dot-startSign()]] - `calls` [EXTRACTED]
-- [[dot-turn()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
-- [[leatherTexture()_1]] - `calls` [EXTRACTED]
-- [[paperTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/hash2D

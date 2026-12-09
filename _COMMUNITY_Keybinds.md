@@ -1,54 +1,54 @@
 ---
 type: community
-members: 67
+members: 68
 ---
 
 # Keybinds
 
-**Members:** 67 nodes
+**Members:** 68 nodes
 
 ## Members
-- [[dot-active()_1]] - code - src/ui/Tutorial.js
+- [[dot-active()_2]] - code - src/ui/Tutorial.js
 - [[dot-advanceIfDone()]] - code - src/ui/Tutorial.js
-- [[dot-build()_2]] - code - src/ui/Options.js
-- [[dot-close()_1]] - code - src/ui/Options.js
+- [[dot-build()_3]] - code - src/ui/Options.js
+- [[dot-close()_4]] - code - src/ui/Options.js
 - [[dot-codesFor()]] - code - src/input/keybinds.js
-- [[dot-constructor()_45]] - code - src/input/keybinds.js
-- [[dot-constructor()_46]] - code - src/ui/Options.js
-- [[dot-constructor()_47]] - code - src/ui/Tutorial.js
+- [[dot-constructor()_71]] - code - src/input/keybinds.js
+- [[dot-constructor()_72]] - code - src/ui/Options.js
+- [[dot-constructor()_73]] - code - src/ui/Tutorial.js
 - [[dot-emit()]] - code - src/input/keybinds.js
-- [[dot-finish()]] - code - src/ui/Tutorial.js
+- [[dot-finish()_2]] - code - src/ui/Tutorial.js
 - [[dot-get()_2]] - code - src/input/keybinds.js
 - [[dot-isDefault()]] - code - src/input/keybinds.js
 - [[dot-isDown()]] - code - src/input/keybinds.js
-- [[dot-isOpen()]] - code - src/ui/Options.js
+- [[dot-isOpen()_3]] - code - src/ui/Options.js
 - [[dot-keysHtml()]] - code - src/ui/Options.js
 - [[dot-label()]] - code - src/input/keybinds.js
 - [[dot-labelFor()]] - code - src/input/keybinds.js
 - [[dot-matches()]] - code - src/input/keybinds.js
 - [[dot-onCaptureKey()]] - code - src/ui/Options.js
-- [[dot-onChange()]] - code - src/input/keybinds.js
+- [[dot-onChange()_2]] - code - src/input/keybinds.js
 - [[dot-onInput()]] - code - src/ui/Options.js
-- [[dot-open()_2]] - code - src/ui/Options.js
+- [[dot-open()_4]] - code - src/ui/Options.js
 - [[dot-read()]] - code - src/ui/Tutorial.js
 - [[dot-rebuild()]] - code - src/input/keybinds.js
-- [[dot-render()_1]] - code - src/ui/Tutorial.js
-- [[dot-reset()_2]] - code - src/input/keybinds.js
+- [[dot-render()_3]] - code - src/ui/Tutorial.js
+- [[dot-reset()_3]] - code - src/input/keybinds.js
 - [[dot-restart()]] - code - src/ui/Tutorial.js
-- [[dot-save()_1]] - code - src/input/keybinds.js
+- [[dot-save()_2]] - code - src/input/keybinds.js
 - [[dot-set()_2]] - code - src/input/keybinds.js
 - [[dot-set()_3]] - code - src/ui/Options.js
 - [[dot-skip()]] - code - src/ui/Tutorial.js
 - [[dot-slider()]] - code - src/ui/Options.js
-- [[dot-start()_16]] - code - src/ui/Tutorial.js
-- [[dot-step()]] - code - src/ui/Tutorial.js
+- [[dot-start()_25]] - code - src/ui/Tutorial.js
+- [[dot-step()_1]] - code - src/ui/Tutorial.js
 - [[dot-toggle()]] - code - src/ui/Options.js
-- [[dot-update()_9]] - code - src/ui/Tutorial.js
+- [[dot-update()_17]] - code - src/ui/Tutorial.js
 - [[dot-write()]] - code - src/ui/Tutorial.js
 - [[ACTIONS]] - code - src/input/keybinds.js
 - [[BY_ID]] - code - src/input/keybinds.js
 - [[DEFAULT_OPTIONS]] - code - src/ui/Options.js
-- [[DIFFICULTIES]] - code - src/ui/Options.js
+- [[DIFFICULTIES_1]] - code - src/ui/Options.js
 - [[FORMATS]] - code - src/ui/Options.js
 - [[Keybinds]] - code - src/input/keybinds.js
 - [[NAMES]] - code - src/input/keybinds.js
@@ -69,6 +69,7 @@ members: 67
 - [[keybinds_1]] - code - src/input/keybinds.js
 - [[keybinds.js]] - code - src/input/keybinds.js
 - [[keybinds.test.js]] - code - tests/keybinds.test.js
+- [[lang]] - code - src/i18n.js
 - [[load()]] - code - src/input/keybinds.js
 - [[loadOptions()]] - code - src/ui/Options.js
 - [[ls()]] - code - src/input/keybinds.js
@@ -86,11 +87,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_main.js]]
 - 6 edges to [[_COMMUNITY_Menus.js]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 3 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_gameplay.test.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 
 ## Top bridge nodes
 - [[Options.js]] - degree 20, connects to 4 communities

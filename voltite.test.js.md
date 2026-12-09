@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite.test.js"
 type: "code"
-community: "BLOCK"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/BLOCK_DEFS
 ---
 
 # voltite.test.js
@@ -40,9 +40,9 @@ tags:
 - [[instrumentOf()]] - `imports` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[key()_2]] - `contains` [EXTRACTED]
+- [[key()_5]] - `contains` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_13]] - `contains` [EXTRACTED]
+- [[makeWorld()_22]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
 - [[place()_2]] - `contains` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[wireMask()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

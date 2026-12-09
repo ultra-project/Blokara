@@ -1,18 +1,21 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L31"
+community: "enchantTable.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/enchantTablejs
 ---
 
 # seeded()
 
 ## Connections
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[setup()_4]] - `calls` [EXTRACTED]
+- [[coverTexture()]] - `calls` [EXTRACTED]
+- [[edgeTexture()]] - `calls` [EXTRACTED]
+- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[pageTexture()]] - `calls` [EXTRACTED]
+- [[sigilTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

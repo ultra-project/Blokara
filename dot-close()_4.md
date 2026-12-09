@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "NameTagEditor"
-location: "L40"
+community: "Keybinds"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NameTagEditor
+  - community/Keybinds
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_81]] - `calls` [EXTRACTED]
-- [[dot-onClose()_2]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[dot-constructor()_72]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NameTagEditor
+#graphify/code #graphify/EXTRACTED #community/Keybinds

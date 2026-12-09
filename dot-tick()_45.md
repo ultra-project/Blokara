@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L224"
+community: "ai-merveilles.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/ai-merveillesjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-save()_4]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[dot-roam()]] - `calls` [EXTRACTED]
+- [[CloudGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

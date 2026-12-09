@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "EntityManager"
-location: "L1725"
+community: "ChunkWriter"
+location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/ChunkWriter
 ---
 
 # .structuresAt()
 
 ## Connections
-- [[dot-spawnNether()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-namesAt()]] - `calls` [INFERRED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

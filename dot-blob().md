@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "constants.js"
 location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/constantsjs
 ---
 
 # .blob()
@@ -16,4 +16,4 @@ tags:
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "throwables.js"
+community: "blocks.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/throwablesjs
+  - community/blocksjs
 ---
 
 # ROCKET_FLIGHT
@@ -15,4 +15,4 @@ tags:
 - [[throwables.js]] - `contains` [EXTRACTED]
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/throwablesjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

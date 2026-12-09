@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/explosiveTexture.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "explosiveTexture.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/explosiveTexturejs
 ---
 
 # explosiveTexture.js
@@ -16,8 +16,8 @@ tags:
 - [[CASE]] - `contains` [EXTRACTED]
 - [[EXPLOSIVE_GLSL]] - `contains` [EXTRACTED]
 - [[FILM]] - `contains` [EXTRACTED]
-- [[IRON_1]] - `contains` [EXTRACTED]
-- [[OAK_1]] - `contains` [EXTRACTED]
+- [[IRON]] - `contains` [EXTRACTED]
+- [[OAK]] - `contains` [EXTRACTED]
 - [[PINE]] - `contains` [EXTRACTED]
 - [[TerrainMaterial.js]] - `imports_from` [EXTRACTED]
 - [[YEL]] - `contains` [EXTRACTED]
@@ -26,6 +26,6 @@ tags:
 - [[fract()]] - `contains` [EXTRACTED]
 - [[hash2()]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
-- [[mul()_1]] - `contains` [EXTRACTED]
+- [[mul()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/explosiveTexturejs

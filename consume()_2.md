@@ -1,22 +1,18 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "fire.js"
-location: "L63"
+community: "behaviors.js"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/behaviorsjs
 ---
 
 # consume()
 
 ## Connections
-- [[chainFuse()]] - `calls` [EXTRACTED]
-- [[explosiveKey()]] - `calls` [EXTRACTED]
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireTick()]] - `calls` [EXTRACTED]
-- [[ignite()]] - `calls` [EXTRACTED]
-- [[setAge()]] - `calls` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[showcase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

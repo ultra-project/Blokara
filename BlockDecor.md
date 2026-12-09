@@ -12,8 +12,8 @@ tags:
 # BlockDecor
 
 ## Connections
-- [[dot-build()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_31]] - `method` [EXTRACTED]
+- [[dot-build()]] - `method` [EXTRACTED]
+- [[dot-constructor()_37]] - `method` [EXTRACTED]
 - [[dot-dispose()]] - `method` [EXTRACTED]
 - [[dot-lightAt()]] - `method` [EXTRACTED]
 - [[dot-update()_2]] - `method` [EXTRACTED]

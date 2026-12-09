@@ -2,7 +2,7 @@
 source_file: "src/world/EliseGenerator.js"
 type: "code"
 community: "EliseGenerator"
-location: "L214"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[dot-archiveColumn()]] - `method` [EXTRACTED]
 - [[dot-buildingColumn()]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()_2]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `method` [EXTRACTED]
 - [[dot-cityColumn()]] - `method` [EXTRACTED]
-- [[dot-constructor()_125]] - `method` [EXTRACTED]
+- [[dot-constructor()_120]] - `method` [EXTRACTED]
 - [[dot-courtroom()]] - `method` [EXTRACTED]
-- [[dot-fillChunk()_1]] - `method` [EXTRACTED]
-- [[dot-getBiome()_1]] - `method` [EXTRACTED]
-- [[dot-getBiome3D()_1]] - `method` [EXTRACTED]
-- [[dot-getHeight()_1]] - `method` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `method` [EXTRACTED]
+- [[dot-getBiome()_2]] - `method` [EXTRACTED]
+- [[dot-getBiome3D()_2]] - `method` [EXTRACTED]
+- [[dot-getHeight()_2]] - `method` [EXTRACTED]
 - [[dot-houseColumn()]] - `method` [EXTRACTED]
 - [[dot-inscription()]] - `method` [EXTRACTED]
 - [[dot-institutionTower()]] - `method` [EXTRACTED]

@@ -15,12 +15,11 @@ tags:
 - [[dot-bundleClick()]] - `calls` [EXTRACTED]
 - [[dot-clickOutput()]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[insertInto()_1]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[insertInto()]] - `calls` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 - [[sacs.js]] - `contains` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
-- [[stackSig()]] - `calls` [EXTRACTED]
 - [[weightOf()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs

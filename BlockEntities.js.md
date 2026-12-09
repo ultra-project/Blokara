@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "crafting.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Playerjs
 ---
 
 # BlockEntities.js
@@ -37,13 +37,14 @@ tags:
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[fuelValue()]] - `imports` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[mannequin.test.js]] - `imports_from` [EXTRACTED]
 - [[maxStack()]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
+- [[motifs-ornements.test.js]] - `dynamic_import` [EXTRACTED]
 - [[newBrewingStand()]] - `imports` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
@@ -57,4 +58,4 @@ tags:
 - [[withState()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

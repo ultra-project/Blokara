@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "dynamite.test.js"
+community: "Blast.js"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Blastjs
 ---
 
 # VITRIFY
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Blast.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Blastjs

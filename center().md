@@ -12,7 +12,7 @@ tags:
 # center()
 
 ## Connections
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[stationAnimations.js]] - `contains` [EXTRACTED]
 - [[stationFrame()]] - `calls` [EXTRACTED]
 

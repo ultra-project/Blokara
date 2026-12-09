@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "WorldMap"
-location: "L109"
+community: "NameTagEditor"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldMap
+  - community/NameTagEditor
 ---
 
 # .open()
 
 ## Connections
-- [[dot-recenter()]] - `calls` [EXTRACTED]
-- [[dot-resize()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldMap
+#graphify/code #graphify/EXTRACTED #community/NameTagEditor

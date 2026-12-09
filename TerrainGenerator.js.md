@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/constantsjs
 ---
 
 # TerrainGenerator.js
@@ -62,7 +62,7 @@ tags:
 - [[placeVegetation()]] - `imports` [EXTRACTED]
 - [[placeWaterfalls()]] - `imports` [EXTRACTED]
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
-- [[smooth()_6]] - `contains` [EXTRACTED]
+- [[smooth()_1]] - `contains` [EXTRACTED]
 - [[spline()]] - `contains` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[touchesAir()]] - `contains` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[weather.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

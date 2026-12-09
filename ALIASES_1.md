@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/commands.js"
+source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "gameplay.test.js"
-location: "L185"
+community: "audio.test.js"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplaytestjs
+  - community/audiotestjs
 ---
 
 # ALIASES
 
 ## Connections
-- [[commands.js]] - `contains` [EXTRACTED]
+- [[mobVoices.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplaytestjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

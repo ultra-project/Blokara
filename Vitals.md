@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Inventory"
+community: "Vitals"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/Vitals
 ---
 
 # Vitals
@@ -15,23 +15,23 @@ tags:
 - [[dot-addEffect()]] - `method` [EXTRACTED]
 - [[dot-addExhaustion()]] - `method` [EXTRACTED]
 - [[dot-canSprint()]] - `method` [EXTRACTED]
-- [[dot-constructor()_92]] - `calls` [EXTRACTED]
-- [[dot-constructor()_93]] - `method` [EXTRACTED]
-- [[dot-damage()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_60]] - `calls` [EXTRACTED]
+- [[dot-constructor()_36]] - `method` [EXTRACTED]
+- [[dot-damage()]] - `method` [EXTRACTED]
 - [[dot-dead()]] - `method` [EXTRACTED]
 - [[dot-eat()]] - `method` [EXTRACTED]
 - [[dot-effect()]] - `method` [EXTRACTED]
 - [[dot-effectLevel()]] - `method` [EXTRACTED]
 - [[dot-hasEffect()]] - `method` [EXTRACTED]
 - [[dot-heal()]] - `method` [EXTRACTED]
-- [[dot-reset()_4]] - `method` [EXTRACTED]
-- [[dot-restore()_5]] - `method` [EXTRACTED]
-- [[dot-serialize()_6]] - `method` [EXTRACTED]
-- [[dot-tick()_41]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `method` [EXTRACTED]
+- [[dot-restore()_2]] - `method` [EXTRACTED]
+- [[dot-serialize()_3]] - `method` [EXTRACTED]
+- [[dot-tick()_34]] - `method` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[Vitals.js]] - `contains` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
-- [[fakePlayer()]] - `calls` [EXTRACTED]
+- [[fakePlayer()_3]] - `calls` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
 - [[makePlayer()_1]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/Vitals

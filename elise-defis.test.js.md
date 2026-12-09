@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "obtention.test.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/craftingjs
 ---
 
 # elise-defis.test.js
@@ -15,7 +15,7 @@ tags:
 - [[ARCHIVE_FLOOR]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[BRIGHT_1]] - `contains` [EXTRACTED]
+- [[BRIGHT]] - `contains` [EXTRACTED]
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
@@ -26,8 +26,8 @@ tags:
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[FUGITIVE_RUN]] - `imports` [EXTRACTED]
 - [[GROUND]] - `imports` [EXTRACTED]
-- [[LOOT_1]] - `imports` [EXTRACTED]
-- [[RECIPES_1]] - `imports` [EXTRACTED]
+- [[LOOT]] - `imports` [EXTRACTED]
+- [[RECIPES]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[TICK]] - `imports` [EXTRACTED]
 - [[VERDICT]] - `imports` [EXTRACTED]
@@ -43,24 +43,24 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[listen()_3]] - `contains` [EXTRACTED]
+- [[listen()]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_11]] - `contains` [EXTRACTED]
-- [[makeWorld()_21]] - `contains` [EXTRACTED]
+- [[makeManager()_3]] - `contains` [EXTRACTED]
+- [[makeWorld()_3]] - `contains` [EXTRACTED]
 - [[reader()]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
 - [[rollVerdict()]] - `imports` [EXTRACTED]
 - [[run()_7]] - `contains` [EXTRACTED]
-- [[seeded()_7]] - `contains` [EXTRACTED]
+- [[seeded()_3]] - `contains` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

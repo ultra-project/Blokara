@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "nether.test.js"
-location: "L531"
+community: "constants.js"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/nethertestjs
+  - community/constantsjs
 ---
 
 # SCRATCH
 
 ## Connections
-- [[NetherGenerator.js]] - `contains` [EXTRACTED]
+- [[treePlacement.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/nethertestjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

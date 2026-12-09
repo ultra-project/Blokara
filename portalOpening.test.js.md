@@ -39,7 +39,7 @@ tags:
 - [[run()_2]] - `contains` [EXTRACTED]
 - [[scene()]] - `contains` [EXTRACTED]
 - [[setPortalOpener()]] - `imports` [EXTRACTED]
-- [[setup()_1]] - `contains` [EXTRACTED]
+- [[setup()_2]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

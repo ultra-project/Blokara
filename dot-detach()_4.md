@@ -1,22 +1,18 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "obtention.test.js"
-location: "L951"
+community: "blockReader.js"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/blockReaderjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-render()_6]] - `calls` [EXTRACTED]
-- [[dot-trySpawn()]] - `calls` [INFERRED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[disposeArmor()]] - `calls` [EXTRACTED]
-- [[disposeGear()]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

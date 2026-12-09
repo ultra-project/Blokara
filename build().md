@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/enchantFX.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "enchanting.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/enchantingjs
 ---
 
 # build()
@@ -19,4 +19,4 @@ tags:
 - [[rng()_4]] - `calls` [EXTRACTED]
 - [[runeSheetURL()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

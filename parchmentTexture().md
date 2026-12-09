@@ -12,7 +12,7 @@ tags:
 # parchmentTexture()
 
 ## Connections
-- [[dot-constructor()_115]] - `calls` [EXTRACTED]
+- [[dot-constructor()_110]] - `calls` [EXTRACTED]
 - [[TradeScreen.js]] - `contains` [EXTRACTED]
 - [[rng()_3]] - `calls` [EXTRACTED]
 

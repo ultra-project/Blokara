@@ -1,25 +1,25 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "crafting.js"
-location: "L63"
+community: "Player.js"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Playerjs
 ---
 
 # BlockEntities
 
 ## Connections
-- [[dot-constructor()_94]] - `method` [EXTRACTED]
+- [[dot-constructor()_48]] - `method` [EXTRACTED]
 - [[dot-ensure()]] - `method` [EXTRACTED]
-- [[dot-get()_5]] - `method` [EXTRACTED]
-- [[dot-key()_1]] - `method` [EXTRACTED]
-- [[dot-remove()_1]] - `method` [EXTRACTED]
-- [[dot-restore()_6]] - `method` [EXTRACTED]
-- [[dot-serialize()_7]] - `method` [EXTRACTED]
-- [[dot-tick()_42]] - `method` [EXTRACTED]
+- [[dot-get()_1]] - `method` [EXTRACTED]
+- [[dot-key()]] - `method` [EXTRACTED]
+- [[dot-remove()]] - `method` [EXTRACTED]
+- [[dot-restore()_3]] - `method` [EXTRACTED]
+- [[dot-serialize()_4]] - `method` [EXTRACTED]
+- [[dot-tick()_35]] - `method` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[alambic-events.test.js]] - `imports` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
@@ -28,13 +28,13 @@ tags:
 - [[fire.test.js]] - `imports` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[makeManager()_12]] - `calls` [EXTRACTED]
-- [[makeWorld()_8]] - `calls` [EXTRACTED]
-- [[makeWorld()_9]] - `calls` [EXTRACTED]
-- [[makeWorld()_12]] - `calls` [EXTRACTED]
+- [[makeManager()_1]] - `calls` [EXTRACTED]
+- [[makeWorld()_17]] - `calls` [EXTRACTED]
+- [[makeWorld()_18]] - `calls` [EXTRACTED]
+- [[makeWorld()_21]] - `calls` [EXTRACTED]
 - [[mannequin.test.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

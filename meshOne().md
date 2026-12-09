@@ -1,8 +1,8 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
 community: "buildChunkMesh"
-location: "L73"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,10 +12,10 @@ tags:
 # meshOne()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-build()_9]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
-- [[chestAnimations.js]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `calls` [EXTRACTED]
-- [[setChestOpenMeshing()]] - `calls` [EXTRACTED]
+- [[stationAnimations.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/buildChunkMesh

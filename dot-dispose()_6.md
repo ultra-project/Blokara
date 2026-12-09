@@ -1,19 +1,17 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "StationAnimations"
-location: "L1326"
+community: "enchantTable.js"
+location: "L703"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/enchantTablejs
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

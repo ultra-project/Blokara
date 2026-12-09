@@ -2,7 +2,7 @@
 source_file: "src/gameplay/crafting.js"
 type: "code"
 community: "InventoryScreen.js"
-location: "L44"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED

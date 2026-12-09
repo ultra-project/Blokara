@@ -1,24 +1,18 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "InventoryScreen"
-location: "L110"
+community: "dynamite.test.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-fit()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-paintOver()]] - `calls` [EXTRACTED]
-- [[dot-placeBook()]] - `calls` [EXTRACTED]
-- [[dot-renderFooter()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[ItemPreview]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

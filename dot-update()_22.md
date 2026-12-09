@@ -1,18 +1,22 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Player"
-location: "L284"
+community: "dynamite.test.js"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/dynamitetestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-move()]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [INFERRED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[fireColor()]] - `calls` [EXTRACTED]
+- [[lerp()]] - `calls` [EXTRACTED]
+- [[voxelScale()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

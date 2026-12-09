@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
 community: "Mob.js"
-location: "L130"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,9 @@ tags:
 # .tick()
 
 ## Connections
-- [[StumpGoal]] - `method` [EXTRACTED]
-- [[isWatched()]] - `calls` [EXTRACTED]
+- [[dot-ring()]] - `calls` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[floorBelow()]] - `calls` [EXTRACTED]
+- [[offset()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

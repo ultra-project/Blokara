@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/elytraFX.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "ElytraFX"
-location: "L82"
+community: "EFFECT_INFO"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ElytraFX
+  - community/EFFECT_INFO
 ---
 
 # .update()
 
 ## Connections
-- [[dot-frame()]] - `calls` [EXTRACTED]
-- [[dot-light()_1]] - `calls` [EXTRACTED]
-- [[ElytraFX]] - `method` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ElytraFX
+#graphify/code #graphify/EXTRACTED #community/EFFECT_INFO

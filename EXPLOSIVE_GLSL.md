@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/explosiveTexture.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "explosiveTexture.js"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/explosiveTexturejs
 ---
 
 # EXPLOSIVE_GLSL
@@ -15,4 +15,4 @@ tags:
 - [[TerrainMaterial.js]] - `imports` [EXTRACTED]
 - [[explosiveTexture.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/explosiveTexturejs

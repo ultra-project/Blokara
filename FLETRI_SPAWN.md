@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "merveilles.js"
+community: "three"
 location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/merveillesjs
+  - community/three
 ---
 
 # FLETRI_SPAWN
@@ -16,4 +16,4 @@ tags:
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 - [[creatures-lot6e.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/merveillesjs
+#graphify/code #graphify/EXTRACTED #community/three

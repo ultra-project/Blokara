@@ -1,24 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/render/preparation.js"
 type: "code"
-community: "Inventory"
-location: "L35"
+community: "Preparation"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/Preparation
 ---
 
 # .add()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-restore()_4]] - `calls` [INFERRED]
-- [[dot-spawnDrop()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[maxStack()]] - `calls` [EXTRACTED]
+- [[Preparation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/Preparation

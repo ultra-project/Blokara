@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "sacs-livres.test.js"
+community: "t"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sacs-livrestestjs
+  - community/t
 ---
 
 # BookScreen.js
@@ -22,7 +22,7 @@ tags:
 - [[livres.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[paperTexture()]] - `contains` [EXTRACTED]
-- [[rng()_5]] - `contains` [EXTRACTED]
+- [[rng()_2]] - `contains` [EXTRACTED]
 - [[t()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs
+#graphify/code #graphify/EXTRACTED #community/t

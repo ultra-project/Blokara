@@ -12,7 +12,7 @@ tags:
 # buildChunkMesh()
 
 ## Connections
-- [[at()]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
 - [[buildTreeMesh()]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
@@ -29,8 +29,8 @@ tags:
 - [[makeBuffer()]] - `calls` [EXTRACTED]
 - [[mesh()]] - `calls` [EXTRACTED]
 - [[meshOf()]] - `calls` [EXTRACTED]
-- [[meshOne()]] - `calls` [EXTRACTED]
 - [[meshOne()_3]] - `calls` [EXTRACTED]
+- [[meshOne()]] - `calls` [EXTRACTED]
 - [[meshOne()_1]] - `calls` [EXTRACTED]
 - [[meshOne()_2]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]

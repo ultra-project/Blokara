@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player"
-location: "L504"
+community: "elytres.js"
+location: "L506"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/elytresjs
 ---
 
 # .applyPhysics()
@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[dot-addExhaustion()]] - `calls` [INFERRED]
 - [[dot-blockUnderFeet()]] - `calls` [EXTRACTED]
-- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
 - [[dot-hasEffect()]] - `calls` [INFERRED]
-- [[dot-moveAxis()]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
 - [[dot-respawnPosition()]] - `calls` [EXTRACTED]
-- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
 - [[dot-updateGliding()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[fallFromSpeed()]] - `calls` [EXTRACTED]
 - [[glideStep()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/elytresjs

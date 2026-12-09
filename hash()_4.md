@@ -1,17 +1,17 @@
 ---
-source_file: "tests/biomes.test.js"
+source_file: "tests/world.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L15"
+community: "constants.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/constantsjs
 ---
 
 # hash()
 
 ## Connections
-- [[biomes.test.js]] - `contains` [EXTRACTED]
+- [[world.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/constantsjs

@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "harness.js"
+community: "Mob"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/harnessjs
+  - community/Mob
 ---
 
 # harness.js
 
 ## Connections
 - [[BOX]] - `contains` [EXTRACTED]
-- [[IRON]] - `contains` [EXTRACTED]
+- [[IRON_1]] - `contains` [EXTRACTED]
 - [[LEATHER]] - `contains` [EXTRACTED]
 - [[LEATHER_DARK]] - `contains` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[syncGear()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/harnessjs
+#graphify/code #graphify/EXTRACTED #community/Mob

@@ -1,18 +1,24 @@
 ---
-source_file: "src/ui/Minimap.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Minimap"
-location: "L94"
+community: "Mob"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Minimap
+  - community/Mob
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applySize()]] - `calls` [EXTRACTED]
-- [[Minimap]] - `method` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Minimap
+#graphify/code #graphify/EXTRACTED #community/Mob

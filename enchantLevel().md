@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "Player.js"
+community: "trident.js"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/tridentjs
 ---
 
 # enchantLevel()
 
 ## Connections
 - [[dot-cast()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_132]] - `calls` [EXTRACTED]
+- [[dot-constructor()_124]] - `calls` [EXTRACTED]
 - [[dot-updateVitals()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[armorEnchantReduction()]] - `calls` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[tridentDamage()]] - `calls` [EXTRACTED]
 - [[updateTrident()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/tridentjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/weatherSounds.js"
 type: "code"
-community: "weather.test.js"
+community: "Weather.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/weathertestjs
+  - community/Weatherjs
 ---
 
 # SOUND_SPEED
@@ -15,4 +15,4 @@ tags:
 - [[weather.test.js]] - `imports` [EXTRACTED]
 - [[weatherSounds.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/weathertestjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

@@ -12,8 +12,8 @@ tags:
 # .rebuild()
 
 ## Connections
-- [[dot-constructor()_45]] - `calls` [EXTRACTED]
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[dot-constructor()_71]] - `calls` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
 - [[dot-set()_2]] - `calls` [EXTRACTED]
 - [[Keybinds]] - `method` [EXTRACTED]
 

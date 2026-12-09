@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "introWater.js"
-location: "L129"
+community: "Vehicle.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/Vehiclejs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-surface()]] - `calls` [EXTRACTED]
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[clamp01()_7]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

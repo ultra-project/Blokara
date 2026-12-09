@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/explosiveTexture.js"
+source_file: "src/entity/harness.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L29"
+community: "Mob"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/Mob
 ---
 
 # IRON
 
 ## Connections
-- [[explosiveTexture.js]] - `contains` [EXTRACTED]
+- [[harness.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Mob

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blockAnimations.test.js"
 type: "code"
-community: "constants.js"
+community: "blockAnimations.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/blockAnimationstestjs
 ---
 
 # blockAnimations.test.js
@@ -31,11 +31,11 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[computeChunkLight()]] - `imports` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
-- [[easeOutBack()_3]] - `imports` [EXTRACTED]
+- [[easeOutBack()_1]] - `imports` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_6]] - `contains` [EXTRACTED]
+- [[makeWorld()_15]] - `contains` [EXTRACTED]
 - [[meshAll()]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

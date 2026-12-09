@@ -1,18 +1,20 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L179"
+community: "WorldStorage.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/WorldStoragejs
 ---
 
 # .open()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[isWorkbench()]] - `calls` [EXTRACTED]
+- [[dot-listWorlds()]] - `calls` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
+- [[deleteWorld()]] - `calls` [EXTRACTED]
+- [[req()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/WorldStoragejs

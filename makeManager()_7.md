@@ -1,21 +1,18 @@
 ---
-source_file: "tests/creatures-lot6d.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "Inventory"
-location: "L24"
+community: "EntityManager.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/EntityManagerjs
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[clearShots()]] - `calls` [EXTRACTED]
-- [[creatures-lot6d.test.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

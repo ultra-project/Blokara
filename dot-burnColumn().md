@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "Blast"
+community: "Blast.js"
 location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blast
+  - community/Blastjs
 ---
 
 # .burnColumn()
@@ -16,4 +16,4 @@ tags:
 - [[Blast]] - `method` [EXTRACTED]
 - [[burntOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blast
+#graphify/code #graphify/EXTRACTED #community/Blastjs

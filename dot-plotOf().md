@@ -2,7 +2,7 @@
 source_file: "src/world/EliseGenerator.js"
 type: "code"
 community: "EliseGenerator"
-location: "L262"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-cityColumn()]] - `calls` [EXTRACTED]
-- [[dot-getBiome()_1]] - `calls` [EXTRACTED]
+- [[dot-getBiome()_2]] - `calls` [EXTRACTED]
 - [[dot-palaisChests()]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `method` [EXTRACTED]
 - [[districtOf()]] - `calls` [EXTRACTED]

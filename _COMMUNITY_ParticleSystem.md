@@ -16,12 +16,12 @@ members: 76
 - [[dot-castStart()]] - code - src/render/particles.js
 - [[dot-casting()]] - code - src/render/particles.js
 - [[dot-cloudFeed()]] - code - src/render/particles.js
-- [[dot-count()]] - code - src/render/particles.js
+- [[dot-count()_1]] - code - src/render/particles.js
 - [[dot-curePulse()]] - code - src/render/particles.js
 - [[dot-cured()]] - code - src/render/particles.js
 - [[dot-curing()]] - code - src/render/particles.js
 - [[dot-curse()]] - code - src/render/particles.js
-- [[dot-dispose()_1]] - code - src/render/particles.js
+- [[dot-dispose()_3]] - code - src/render/particles.js
 - [[dot-explosion()]] - code - src/render/particles.js
 - [[dot-fangSnap()]] - code - src/render/particles.js
 - [[dot-fireworkBurst()]] - code - src/render/particles.js
@@ -56,7 +56,7 @@ members: 76
 - [[dot-sniff()]] - code - src/render/particles.js
 - [[dot-sonicBoom()]] - code - src/render/particles.js
 - [[dot-sonicCharge()]] - code - src/render/particles.js
-- [[dot-spawn()]] - code - src/render/particles.js
+- [[dot-spawn()_1]] - code - src/render/particles.js
 - [[dot-spawnLaid()]] - code - src/render/particles.js
 - [[dot-sporeBurst()]] - code - src/render/particles.js
 - [[dot-stumpCrumble()]] - code - src/render/particles.js
@@ -65,7 +65,7 @@ members: 76
 - [[dot-tradeLevelUp()]] - code - src/render/particles.js
 - [[dot-traderArrive()]] - code - src/render/particles.js
 - [[dot-traderVanish()]] - code - src/render/particles.js
-- [[dot-update()_4]] - code - src/render/particles.js
+- [[dot-update()_14]] - code - src/render/particles.js
 - [[dot-vexFade()]] - code - src/render/particles.js
 - [[dot-vexSummoned()]] - code - src/render/particles.js
 - [[dot-vexTrail()]] - code - src/render/particles.js
@@ -83,7 +83,7 @@ members: 76
 - [[dot-zombified()]] - code - src/render/particles.js
 - [[dot-zombifying()]] - code - src/render/particles.js
 - [[ParticleSystem]] - code - src/render/particles.js
-- [[rnd()]] - code - src/render/particles.js
+- [[rnd()_4]] - code - src/render/particles.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -98,15 +98,13 @@ SORT file.name ASC
 - 15 edges to [[_COMMUNITY_hexRgb]]
 - 5 edges to [[_COMMUNITY_dot-jelly]]
 - 4 edges to [[_COMMUNITY_dot-itemArc]]
+- 3 edges to [[_COMMUNITY_audio.test.js]]
 - 3 edges to [[_COMMUNITY_particles.js]]
 - 2 edges to [[_COMMUNITY_ParticlePool]]
 - 2 edges to [[_COMMUNITY_enchantTable.js]]
 - 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_initAudioAndParticles]]
-- 1 edge to [[_COMMUNITY_rand]]
-- 1 edge to [[_COMMUNITY_audio.test.js]]
 
 ## Top bridge nodes
-- [[ParticleSystem]] - degree 129, connects to 12 communities
-- [[rnd()]] - degree 111, connects to 6 communities
-- [[dot-spawn()]] - degree 105, connects to 6 communities
+- [[ParticleSystem]] - degree 129, connects to 10 communities
+- [[rnd()_4]] - degree 111, connects to 6 communities
+- [[dot-spawn()_1]] - degree 105, connects to 6 communities

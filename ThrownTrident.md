@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-canPickUp()]] - `method` [EXTRACTED]
-- [[dot-constructor()_132]] - `method` [EXTRACTED]
+- [[dot-constructor()_124]] - `method` [EXTRACTED]
 - [[dot-giveBack()]] - `method` [EXTRACTED]
-- [[dot-tick()_57]] - `method` [EXTRACTED]
+- [[dot-tick()_53]] - `method` [EXTRACTED]
 - [[dot-tryPickUp()]] - `method` [EXTRACTED]
 - [[throwTrident()]] - `calls` [EXTRACTED]
 - [[trident.js]] - `contains` [EXTRACTED]

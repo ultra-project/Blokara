@@ -12,7 +12,7 @@ tags:
 # .each()
 
 ## Connections
-- [[dot-get()_3]] - `calls` [EXTRACTED]
+- [[dot-get()_7]] - `calls` [EXTRACTED]
 - [[Tile]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/blockTexturesjs

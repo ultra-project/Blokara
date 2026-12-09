@@ -2,7 +2,7 @@
 source_file: "src/entity/EntityManager.js"
 type: "code"
 community: "EntityManager"
-location: "L1308"
+location: "L1307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .blastHit()
 
 ## Connections
-- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[dot-explode()_1]] - `calls` [EXTRACTED]
 - [[dot-exposure()]] - `calls` [EXTRACTED]
 - [[dot-hurtPlayer()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]

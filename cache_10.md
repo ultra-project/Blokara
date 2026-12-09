@@ -1,17 +1,17 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "survie.test.js"
-location: "L26"
+community: "buildHeldItem"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/buildHeldItem
 ---
 
 # cache
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

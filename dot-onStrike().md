@@ -12,7 +12,7 @@ tags:
 # .onStrike()
 
 ## Connections
-- [[dot-constructor()_29]] - `calls` [INFERRED]
+- [[dot-constructor()_144]] - `calls` [INFERRED]
 - [[WeatherState]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeatherState

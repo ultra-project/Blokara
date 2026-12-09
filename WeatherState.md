@@ -12,17 +12,17 @@ tags:
 # WeatherState
 
 ## Connections
-- [[dot-constructor()_29]] - `calls` [EXTRACTED]
-- [[dot-constructor()_27]] - `method` [EXTRACTED]
+- [[dot-constructor()_144]] - `calls` [EXTRACTED]
+- [[dot-constructor()_142]] - `method` [EXTRACTED]
 - [[dot-onStrike()]] - `method` [EXTRACTED]
 - [[dot-raining()]] - `method` [EXTRACTED]
-- [[dot-restore()]] - `method` [EXTRACTED]
-- [[dot-serialize()]] - `method` [EXTRACTED]
-- [[dot-set()]] - `method` [EXTRACTED]
+- [[dot-restore()_7]] - `method` [EXTRACTED]
+- [[dot-serialize()_10]] - `method` [EXTRACTED]
+- [[dot-set()_9]] - `method` [EXTRACTED]
 - [[dot-targets()]] - `method` [EXTRACTED]
-- [[dot-update()]] - `method` [EXTRACTED]
-- [[Weather.js]] - `imports` [EXTRACTED]
-- [[weather.js_1]] - `contains` [EXTRACTED]
+- [[dot-update()_46]] - `method` [EXTRACTED]
+- [[Weather.js_1]] - `imports` [EXTRACTED]
+- [[weather.js]] - `contains` [EXTRACTED]
 - [[weather.test.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeatherState

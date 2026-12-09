@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Inventory"
-location: "L915"
+community: "treeFall.js"
+location: "L917"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/treeFalljs
 ---
 
 # .breakTarget()
@@ -23,4 +23,4 @@ tags:
 - [[fortuneDrops()]] - `calls` [EXTRACTED]
 - [[harvestDrops()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

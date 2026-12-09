@@ -2,7 +2,7 @@
 source_file: "src/world/structures/index.js"
 type: "code"
 community: "ChunkWriter"
-location: "L147"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[dot-blocksTree()]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()]] - `method` [EXTRACTED]
-- [[dot-constructor()_121]] - `calls` [EXTRACTED]
-- [[dot-constructor()_38]] - `method` [EXTRACTED]
-- [[dot-find()]] - `method` [EXTRACTED]
-- [[dot-place()]] - `method` [EXTRACTED]
-- [[dot-plan()]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_114]] - `calls` [EXTRACTED]
+- [[dot-constructor()_122]] - `method` [EXTRACTED]
+- [[dot-find()_1]] - `method` [EXTRACTED]
+- [[dot-place()_2]] - `method` [EXTRACTED]
+- [[dot-plan()_1]] - `method` [EXTRACTED]
 - [[dot-plansIn()]] - `method` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `contains` [EXTRACTED]

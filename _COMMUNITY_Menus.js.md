@@ -1,24 +1,22 @@
 ---
 type: community
-members: 39
+members: 36
 ---
 
 # Menus.js
 
-**Members:** 39 nodes
+**Members:** 36 nodes
 
 ## Members
 - [[dot-buildNewWorld()]] - code - src/ui/Menus.js
-- [[dot-close()_7]] - code - src/ui/Menus.js
+- [[dot-close()_8]] - code - src/ui/Menus.js
 - [[dot-confirm()]] - code - src/ui/Menus.js
-- [[dot-constructor()_100]] - code - src/ui/Menus.js
-- [[dot-constructor()_101]] - code - src/ui/Menus.js
+- [[dot-constructor()_106]] - code - src/ui/Menus.js
+- [[dot-constructor()_107]] - code - src/ui/Menus.js
 - [[dot-hide()_1]] - code - src/ui/Menus.js
-- [[dot-isOpen()_5]] - code - src/ui/Menus.js
 - [[dot-isOpen()_6]] - code - src/ui/Menus.js
+- [[dot-isOpen()_7]] - code - src/ui/Menus.js
 - [[dot-nextTip()]] - code - src/ui/Menus.js
-- [[dot-setProgress()]] - code - src/ui/Menus.js
-- [[dot-setReady()]] - code - src/ui/Menus.js
 - [[dot-show()_2]] - code - src/ui/Menus.js
 - [[dot-show()_3]] - code - src/ui/Menus.js
 - [[dot-showMain()]] - code - src/ui/Menus.js
@@ -42,7 +40,6 @@ members: 39
 - [[formatDuration()]] - code - src/ui/Stats.js
 - [[groups()]] - code - src/ui/Menus.js
 - [[pauseInfoHtml()]] - code - src/ui/Menus.js
-- [[quitToTitle()]] - code - src/main.js
 - [[showPause()]] - code - src/main.js
 - [[statsHtml()]] - code - src/ui/Menus.js
 - [[uiicons.js]] - code - src/ui/icons.js
@@ -56,15 +53,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_main.js]]
+- 15 edges to [[_COMMUNITY_main.js]]
 - 7 edges to [[_COMMUNITY_Hud.js]]
 - 6 edges to [[_COMMUNITY_Keybinds]]
 - 6 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_frame]]
 - 1 edge to [[_COMMUNITY_Stats]]
-- 1 edge to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_constants.js]]
 - 1 edge to [[_COMMUNITY_AchievementsView.js]]
+- 1 edge to [[_COMMUNITY_minimap.test.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 
 ## Top bridge nodes

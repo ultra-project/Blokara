@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "survie.test.js"
+community: "simulation-hooks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/simulation-hooksjs
 ---
 
 # simulation.js
@@ -24,7 +24,7 @@ tags:
 - [[FLUID]] - `contains` [EXTRACTED]
 - [[GRAVITY_DELAY]] - `contains` [EXTRACTED]
 - [[HARDENS]] - `contains` [EXTRACTED]
-- [[KIND_1]] - `contains` [EXTRACTED]
+- [[KIND_2]] - `contains` [EXTRACTED]
 - [[LAVA_TICK_RATE]] - `contains` [EXTRACTED]
 - [[LEVEL]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[tickOnSet()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/explosiveTexture.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "explosiveTexture.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/explosiveTexturejs
 ---
 
 # PINE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[explosiveTexture.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/explosiveTexturejs

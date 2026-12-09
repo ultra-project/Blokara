@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "obtention.test.js"
+community: "Mob"
 location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/Mob
 ---
 
 # disposeGear()
 
 ## Connections
-- [[dot-detach()_4]] - `calls` [EXTRACTED]
+- [[dot-detach()]] - `calls` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[harness.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/Mob

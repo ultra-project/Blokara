@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "ai-inventees.js"
-location: "L24"
+community: "NameTagEditor"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-inventeesjs
+  - community/NameTagEditor
 ---
 
 # .constructor()
 
 ## Connections
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-inventeesjs
+#graphify/code #graphify/EXTRACTED #community/NameTagEditor

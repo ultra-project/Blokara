@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-pose()_2]] - `calls` [EXTRACTED]
 - [[dot-stepAlembic()]] - `calls` [EXTRACTED]
 - [[dot-stepAnvil()]] - `calls` [EXTRACTED]
 - [[dot-stepBell()]] - `calls` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[dot-stepSmithing()]] - `calls` [EXTRACTED]
 - [[dot-stepStonecutter()]] - `calls` [EXTRACTED]
 - [[dot-stepToss()]] - `calls` [EXTRACTED]
-- [[dot-update()_39]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
 - [[StationAnimations]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/StationAnimations

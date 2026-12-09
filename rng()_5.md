@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "sacs-livres.test.js"
-location: "L9"
+community: "spritePixels"
+location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sacs-livrestestjs
+  - community/spritePixels
 ---
 
 # rng()
 
 ## Connections
-- [[BookScreen.js]] - `contains` [EXTRACTED]
-- [[leatherTexture()_1]] - `calls` [EXTRACTED]
-- [[paperTexture()]] - `calls` [EXTRACTED]
+- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[spritePixels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

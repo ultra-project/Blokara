@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/spawnEggs.js"
 type: "code"
-community: "obtention.test.js"
+community: "three"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/three
 ---
 
 # EGG_COLORS
@@ -19,4 +19,4 @@ tags:
 - [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
 - [[spawnEggs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/three

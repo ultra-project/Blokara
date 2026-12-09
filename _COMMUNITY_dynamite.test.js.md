@@ -1,48 +1,63 @@
 ---
 type: community
-members: 35
+members: 50
 ---
 
 # dynamite.test.js
 
-**Members:** 35 nodes
+**Members:** 50 nodes
 
 ## Members
-- [[dot-center()]] - code - src/entity/PrimedDynamite.js
-- [[dot-clear()_5]] - code - src/entity/EntityManager.js
-- [[dot-constructor()_109]] - code - src/entity/PrimedDynamite.js
-- [[dot-detach()_2]] - code - src/entity/PrimedDynamite.js
-- [[dot-detach()_3]] - code - src/entity/Vehicle.js
-- [[dot-detonate()]] - code - src/entity/PrimedDynamite.js
-- [[dot-position()_3]] - code - src/entity/PrimedDynamite.js
-- [[dot-push()]] - code - src/entity/PrimedDynamite.js
-- [[dot-render()_8]] - code - src/entity/PrimedDynamite.js
-- [[dot-tick()_49]] - code - src/entity/PrimedDynamite.js
-- [[BURNT]] - code - src/entity/Blast.js
-- [[Blast.js]] - code - src/entity/Blast.js
-- [[CHAIN_FUSE]] - code - src/entity/PrimedDynamite.js
-- [[CREATIVE_EXPLOSIVES]] - code - src/entity/explosives.js
-- [[DYNAMITE_FUSE]] - code - src/entity/PrimedDynamite.js
-- [[DYNAMITE_POWER]] - code - src/entity/PrimedDynamite.js
-- [[EXPLOSIVES]] - code - src/entity/explosives.js
-- [[EXPLOSIVE_BLOCKS]] - code - src/entity/explosives.js
-- [[FLASH_GEO]] - code - src/entity/PrimedDynamite.js
-- [[LED_GEO]] - code - src/entity/PrimedDynamite.js
-- [[PrimedDynamite]] - code - src/entity/PrimedDynamite.js
-- [[PrimedDynamite.js]] - code - src/entity/PrimedDynamite.js
-- [[RING_CACHE]] - code - src/entity/Blast.js
-- [[VITRIFY]] - code - src/entity/Blast.js
+- [[dot-add()_4]] - code - src/render/explosionFX.js
+- [[dot-beep()]] - code - src/entity/effects.js
+- [[dot-beep()_1]] - code - src/render/explosionFX.js
+- [[dot-clear()_7]] - code - src/entity/effects.js
+- [[dot-clear()_8]] - code - src/render/explosionFX.js
+- [[dot-constructor()_88]] - code - src/entity/effects.js
+- [[dot-constructor()_89]] - code - src/entity/EntityManager.js
+- [[dot-constructor()_90]] - code - src/render/explosionFX.js
+- [[dot-core()]] - code - src/render/explosionFX.js
+- [[dot-emit()_1]] - code - src/render/explosionFX.js
+- [[dot-explode()]] - code - src/render/explosionFX.js
+- [[dot-explosion()_1]] - code - src/entity/effects.js
+- [[dot-flashScreen()]] - code - src/render/explosionFX.js
+- [[dot-fuseSparks()]] - code - src/entity/effects.js
+- [[dot-fuseSparks()_1]] - code - src/render/explosionFX.js
+- [[dot-move()]] - code - src/render/explosionFX.js
+- [[dot-quake()]] - code - src/render/explosionFX.js
+- [[dot-spawn()_2]] - code - src/entity/effects.js
+- [[dot-update()_21]] - code - src/entity/effects.js
+- [[dot-update()_22]] - code - src/render/explosionFX.js
+- [[dot-wave()]] - code - src/render/explosionFX.js
+- [[Effects]] - code - src/entity/effects.js
+- [[ExplosionFX]] - code - src/render/explosionFX.js
+- [[FIRE_RAMP]] - code - src/render/explosionFX.js
+- [[KIND]] - code - src/render/explosionFX.js
+- [[MAX_VOXELS]] - code - src/render/explosionFX.js
+- [[ROCK_1]] - code - src/render/explosionFX.js
+- [[SHAPES]] - code - src/entity/effects.js
+- [[STYLES_3]] - code - src/render/explosionFX.js
+- [[cubeDir()]] - code - src/render/explosionFX.js
+- [[dustRing()]] - code - src/render/explosionFX.js
 - [[dynamite.test.js]] - code - tests/dynamite.test.js
-- [[explosiveOf()]] - code - src/entity/explosives.js
-- [[explosives.js]] - code - src/entity/explosives.js
-- [[fuseLook()]] - code - src/entity/PrimedDynamite.js
+- [[effects.js]] - code - src/entity/effects.js
+- [[explosionFX.js]] - code - src/render/explosionFX.js
+- [[fireColor()]] - code - src/render/explosionFX.js
+- [[fireball()]] - code - src/render/explosionFX.js
 - [[isDynamiteItem()]] - code - tests/dynamite.test.js
-- [[ledOn()]] - code - src/entity/PrimedDynamite.js
-- [[makeWorld()_19]] - code - tests/dynamite.test.js
-- [[rayGrid()]] - code - src/entity/explosives.js
-- [[seeded()_5]] - code - tests/dynamite.test.js
-- [[setup()_4]] - code - tests/dynamite.test.js
+- [[lerp()]] - code - src/render/explosionFX.js
+- [[makeWorld()_6]] - code - tests/dynamite.test.js
+- [[mushroom()]] - code - src/render/explosionFX.js
+- [[pick()_1]] - code - src/render/explosionFX.js
+- [[rnd()_8]] - code - src/render/explosionFX.js
+- [[rubble()]] - code - src/render/explosionFX.js
+- [[seeded()_6]] - code - tests/dynamite.test.js
+- [[setup()_6]] - code - tests/dynamite.test.js
+- [[shadedCube()]] - code - src/render/explosionFX.js
+- [[texture()_1]] - code - src/entity/effects.js
+- [[textures]] - code - src/entity/effects.js
 - [[ticks()_1]] - code - tests/dynamite.test.js
+- [[voxelScale()]] - code - src/render/explosionFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,26 +67,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_EntityManager.js]]
-- 9 edges to [[_COMMUNITY_EntityManager]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
-- 6 edges to [[_COMMUNITY_Blast]]
-- 6 edges to [[_COMMUNITY_BLOCK]]
-- 5 edges to [[_COMMUNITY_voltite.js]]
-- 5 edges to [[_COMMUNITY_Mob.js]]
-- 4 edges to [[_COMMUNITY_explosionFX.js]]
-- 4 edges to [[_COMMUNITY_constants.js]]
-- 4 edges to [[_COMMUNITY_events.js]]
-- 3 edges to [[_COMMUNITY_Vehicle.js]]
-- 3 edges to [[_COMMUNITY_obtention.test.js]]
-- 2 edges to [[_COMMUNITY_BlockReader]]
-- 2 edges to [[_COMMUNITY_fire.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_ExplosionFX]]
+- 9 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
+- 4 edges to [[_COMMUNITY_EntityManager]]
+- 4 edges to [[_COMMUNITY_Vehicle.js]]
+- 3 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_voltite.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_Blast.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_blockReader.js]]
 
 ## Top bridge nodes
-- [[dynamite.test.js]] - degree 29, connects to 10 communities
-- [[Blast.js]] - degree 24, connects to 9 communities
-- [[PrimedDynamite.js]] - degree 21, connects to 6 communities
-- [[explosives.js]] - degree 13, connects to 5 communities
-- [[EXPLOSIVES]] - degree 6, connects to 3 communities
+- [[dynamite.test.js]] - degree 29, connects to 9 communities
+- [[explosionFX.js]] - degree 21, connects to 2 communities
+- [[effects.js]] - degree 8, connects to 2 communities
+- [[dot-constructor()_89]] - degree 3, connects to 2 communities
+- [[ExplosionFX]] - degree 18, connects to 1 community

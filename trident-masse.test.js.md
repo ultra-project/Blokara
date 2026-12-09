@@ -1,12 +1,12 @@
 ---
 source_file: "tests/trident-masse.test.js"
 type: "code"
-community: "Player.js"
+community: "trident-masse.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/trident-massetestjs
 ---
 
 # trident-masse.test.js
@@ -24,13 +24,13 @@ tags:
 - [[mob()]] - `contains` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[setup()_2]] - `contains` [EXTRACTED]
+- [[setup()_1]] - `contains` [EXTRACTED]
 - [[solid()]] - `contains` [EXTRACTED]
 - [[stations.js]] - `dynamic_import` [EXTRACTED]
 - [[structuresindex.js]] - `dynamic_import` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tick()]] - `contains` [EXTRACTED]
 - [[trident.js]] - `dynamic_import` [EXTRACTED]
-- [[weather.js_1]] - `imports_from` [EXTRACTED]
+- [[weather.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/trident-massetestjs

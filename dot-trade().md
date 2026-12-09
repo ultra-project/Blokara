@@ -12,7 +12,7 @@ tags:
 # .trade()
 
 ## Connections
-- [[dot-close()_10]] - `calls` [EXTRACTED]
+- [[dot-close()_11]] - `calls` [EXTRACTED]
 - [[dot-render()_10]] - `calls` [EXTRACTED]
 - [[TradeScreen]] - `method` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]

@@ -1,20 +1,18 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "Experience"
-location: "L75"
+community: "isLiquid"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/isLiquid
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[dot-restore()_4]] - `calls` [INFERRED]
-- [[Experience]] - `method` [EXTRACTED]
-- [[pointsToNext()]] - `calls` [EXTRACTED]
+- [[dot-restore()_1]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/isLiquid

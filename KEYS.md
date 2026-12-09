@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "withState"
-location: "L14"
+community: "BLOCK_DEFS"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK_DEFS
 ---
 
 # KEYS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[postes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

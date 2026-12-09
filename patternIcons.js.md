@@ -1,0 +1,37 @@
+---
+source_file: "src/items/patternIcons.js"
+type: "code"
+community: "bannerPatterns.js"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/bannerPatternsjs
+---
+
+# patternIcons.js
+
+## Connections
+- [[BANNER_H]] - `imports` [EXTRACTED]
+- [[BANNER_W]] - `imports` [EXTRACTED]
+- [[OUTLINE]] - `contains` [EXTRACTED]
+- [[TRIM_MATERIALS]] - `imports` [EXTRACTED]
+- [[armorTrims.js]] - `imports_from` [EXTRACTED]
+- [[bannerPatterns.js]] - `imports_from` [EXTRACTED]
+- [[composeBanner()]] - `imports` [EXTRACTED]
+- [[drawBannerIcon()]] - `contains` [EXTRACTED]
+- [[drawBannerPatternIcon()]] - `contains` [EXTRACTED]
+- [[drawTemplateIcon()]] - `contains` [EXTRACTED]
+- [[hash()_10]] - `contains` [EXTRACTED]
+- [[hexRGB()_1]] - `imports` [EXTRACTED]
+- [[itemsicons.js]] - `imports_from` [EXTRACTED]
+- [[mix()_2]] - `contains` [EXTRACTED]
+- [[mul()_1]] - `contains` [EXTRACTED]
+- [[overlayTrimIcon()]] - `contains` [EXTRACTED]
+- [[patternAt()]] - `imports` [EXTRACTED]
+- [[px()_1]] - `contains` [EXTRACTED]
+- [[rgb()]] - `contains` [EXTRACTED]
+- [[stackIcons.js]] - `imports_from` [EXTRACTED]
+- [[trimAt()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs

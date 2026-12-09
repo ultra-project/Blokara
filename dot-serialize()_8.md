@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Mob"
-location: "L1154"
+community: "Vehicle.js"
+location: "L364"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/Vehiclejs
 ---
 
 # .serialize()
 
 ## Connections
-- [[Mob]] - `method` [EXTRACTED]
+- [[dot-serialize()_7]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

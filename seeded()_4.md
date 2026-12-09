@@ -1,17 +1,18 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "constants.js"
-location: "L48"
+community: "BLOCK_DEFS"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constantsjs
+  - community/BLOCK_DEFS
 ---
 
 # seeded()
 
 ## Connections
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constantsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

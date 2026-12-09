@@ -2,7 +2,7 @@
 source_file: "tests/obtention.test.js"
 type: "code"
 community: "obtention.test.js"
-location: "L75"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,34 +1,24 @@
 ---
 type: community
-members: 135
+members: 98
 ---
 
 # EntityManager.js
 
-**Members:** 135 nodes
+**Members:** 98 nodes
 
 ## Members
-- [[dot-attach()]] - code - src/entity/Fireball.js
-- [[dot-constructor()_26]] - code - src/entity/Fireball.js
-- [[dot-deflect()]] - code - src/entity/Fireball.js
-- [[dot-detach()]] - code - src/entity/Fireball.js
-- [[dot-impact()]] - code - src/entity/Fireball.js
-- [[dot-radius()]] - code - src/entity/Fireball.js
-- [[dot-render()]] - code - src/entity/Fireball.js
-- [[dot-shootFireball()]] - code - src/entity/EntityManager.js
-- [[dot-tick()_23]] - code - src/entity/Fireball.js
+- [[dot-despawn()]] - code - src/entity/EntityManager.js
 - [[dot-updateItems()]] - code - src/entity/EntityManager.js
 - [[AMBIENT_CAP]] - code - src/entity/spawning.js
 - [[BAT_MAX_Y]] - code - src/entity/spawning.js
 - [[BIOME_IDS]] - code - src/entity/spawning.js
-- [[BREED_COOLDOWN]] - code - src/entity/species.js
-- [[BRIGHT]] - code - tests/elise-entities.test.js
+- [[BRIGHT_1]] - code - tests/elise-entities.test.js
 - [[COLD_HOSTILES]] - code - src/entity/spawning.js
 - [[DARK]] - code - tests/elise-entities.test.js
 - [[DARK_1]] - code - tests/entity.test.js
 - [[DARK_2]] - code - tests/nether-entities.test.js
 - [[DESERT_HOSTILES]] - code - src/entity/spawning.js
-- [[DRAGON_TYPES]] - code - src/entity/species.js
 - [[ELISE_AGENT_CAP]] - code - src/entity/spawning.js
 - [[ELISE_ANCHOR_RADIUS]] - code - src/entity/spawning.js
 - [[ELISE_BIOME_IDS]] - code - src/entity/spawning.js
@@ -38,16 +28,12 @@ members: 135
 - [[ELISE_MAX_DIST]] - code - src/entity/spawning.js
 - [[ELISE_MIN_DIST]] - code - src/entity/spawning.js
 - [[ELISE_SPAWNS]] - code - src/entity/spawning.js
-- [[ELISE_TYPES]] - code - src/entity/species.js
 - [[EntityManager.js]] - code - src/entity/EntityManager.js
 - [[FALLBACK]] - code - src/entity/spawning.js
 - [[FARM]] - code - src/entity/spawning.js
-- [[FISH]] - code - src/entity/spawning.js
-- [[Fireball]] - code - src/entity/Fireball.js
-- [[Fireball.js]] - code - src/entity/Fireball.js
+- [[FISH_1]] - code - src/entity/spawning.js
 - [[GOLD_HELMET]] - code - tests/nether-entities.test.js
 - [[GRASS]] - code - src/entity/spawning.js
-- [[GROW_TICKS]] - code - src/entity/species.js
 - [[HOSTILES_DEFAULT]] - code - src/entity/spawning.js
 - [[HOSTILES_SURFACE]] - code - src/entity/spawning.js
 - [[HOSTILES_UNDERGROUND]] - code - src/entity/spawning.js
@@ -56,9 +42,10 @@ members: 135
 - [[HOSTILE_MAX_DIST]] - code - src/entity/spawning.js
 - [[HOSTILE_MAX_SKY]] - code - src/entity/spawning.js
 - [[HOSTILE_MIN_DIST]] - code - src/entity/spawning.js
-- [[HOSTILE_TYPES]] - code - src/entity/species.js
-- [[LARGE_FIREBALL]] - code - src/entity/Fireball.js
+- [[ITEM_LIFETIME]] - code - src/entity/ItemEntity.js
+- [[ItemEntity.js]] - code - src/entity/ItemEntity.js
 - [[LEGAL]] - code - tests/elise-entities.test.js
+- [[MERGE_RADIUS]] - code - src/entity/ItemEntity.js
 - [[MODEL_TYPES]] - code - src/entity/models.js
 - [[NETHER_BIOME_IDS]] - code - src/entity/spawning.js
 - [[NETHER_CAP]] - code - src/entity/spawning.js
@@ -66,82 +53,58 @@ members: 135
 - [[NETHER_MIN_DIST]] - code - src/entity/spawning.js
 - [[NETHER_PASSIVE_CAP]] - code - src/entity/spawning.js
 - [[NETHER_SPAWNS]] - code - src/entity/spawning.js
-- [[NETHER_TYPES]] - code - src/entity/species.js
 - [[NEW_TYPES]] - code - tests/entity.test.js
-- [[NIGHT]] - code - src/entity/spawning.js
+- [[NIGHT_1]] - code - src/entity/spawning.js
 - [[OPEN_HOSTILES]] - code - src/entity/spawning.js
-- [[PAPER_BALL]] - code - src/entity/Fireball.js
 - [[PASSIVE_CAP]] - code - src/entity/spawning.js
 - [[PASSIVE_MIN_LIGHT]] - code - src/entity/spawning.js
+- [[PICKUP_DELAY_DEFAULT]] - code - src/entity/ItemEntity.js
+- [[PICKUP_DELAY_PLAYER]] - code - src/entity/ItemEntity.js
 - [[RAIDERS]] - code - src/entity/spawning.js
-- [[SHAPES]] - code - src/entity/effects.js
 - [[SHORE_HOSTILES]] - code - src/entity/spawning.js
 - [[SLIME_MAX_Y]] - code - src/entity/spawning.js
-- [[SMALL_FIREBALL]] - code - src/entity/Fireball.js
 - [[SPAWN_GROUND]] - code - src/entity/spawning.js
 - [[STRIDER_CHANCE]] - code - src/entity/spawning.js
 - [[STRUCTURE_SPAWNS]] - code - src/entity/spawning.js
-- [[SURFACE_TYPES]] - code - src/entity/species.js
 - [[SWAMP_HOSTILES]] - code - src/entity/spawning.js
 - [[TICK]] - code - src/entity/Body.js
-- [[TYPES]] - code - tests/dragons.test.js
 - [[UNDEAD_HORSES]] - code - src/entity/spawning.js
 - [[VILLAGER_CAP]] - code - src/entity/spawning.js
 - [[WATER_CAP]] - code - src/entity/spawning.js
-- [[aimFireball()]] - code - src/entity/Fireball.js
 - [[biomeSpawns()]] - code - src/entity/spawning.js
 - [[canMergeStacks()]] - code - src/entity/ItemEntity.js
-- [[canSpawnBatAt()]] - code - src/entity/spawning.js
 - [[canSpawnEliseAt()]] - code - src/entity/spawning.js
 - [[canSpawnHostileAt()]] - code - src/entity/spawning.js
-- [[canSpawnInWaterAt()]] - code - src/entity/spawning.js
-- [[canSpawnNetherAt()]] - code - src/entity/spawning.js
 - [[canSpawnPassiveAt()]] - code - src/entity/spawning.js
-- [[canStandAt()]] - code - src/entity/spawning.js
-- [[chunkRoll()]] - code - src/entity/spawning.js
-- [[dragons.test.js]] - code - tests/dragons.test.js
 - [[effectiveSkyLight()]] - code - src/entity/spawning.js
-- [[effects.js]] - code - src/entity/effects.js
 - [[elise-entities.test.js]] - code - tests/elise-entities.test.js
-- [[eliseGroupSize()]] - code - src/entity/spawning.js
 - [[eliseSpawns()]] - code - src/entity/spawning.js
 - [[entity.test.js]] - code - tests/entity.test.js
-- [[extraOf()]] - code - src/entity/EntityManager.js
-- [[heartTick()]] - code - src/gameplay/profondeurs.js
 - [[keys()]] - code - src/entity/spawning.js
-- [[lavaSurfaceY()]] - code - src/entity/spawning.js
-- [[listen()]] - code - tests/elise-entities.test.js
-- [[listen()_1]] - code - tests/entity.test.js
-- [[listen()_2]] - code - tests/nether-entities.test.js
-- [[makeManager()]] - code - tests/dragons.test.js
-- [[makeManager()_1]] - code - tests/elise-entities.test.js
-- [[makeManager()_2]] - code - tests/entity.test.js
-- [[makeManager()_3]] - code - tests/nether-entities.test.js
-- [[makeWorld()]] - code - tests/dragons.test.js
-- [[makeWorld()_1]] - code - tests/elise-entities.test.js
-- [[makeWorld()_2]] - code - tests/entity.test.js
-- [[makeWorld()_3]] - code - tests/nether-entities.test.js
+- [[listen()_1]] - code - tests/elise-entities.test.js
+- [[listen()_2]] - code - tests/entity.test.js
+- [[listen()_3]] - code - tests/nether-entities.test.js
+- [[makeManager()_7]] - code - tests/elise-entities.test.js
+- [[makeManager()_8]] - code - tests/entity.test.js
+- [[makeManager()_9]] - code - tests/nether-entities.test.js
+- [[makeWorld()_12]] - code - tests/elise-entities.test.js
+- [[makeWorld()_13]] - code - tests/entity.test.js
+- [[makeWorld()_14]] - code - tests/nether-entities.test.js
 - [[mergeStacks()]] - code - src/entity/ItemEntity.js
 - [[nether-entities.test.js]] - code - tests/nether-entities.test.js
-- [[netherGroupSize()]] - code - src/entity/spawning.js
 - [[netherSpawns()]] - code - src/entity/spawning.js
 - [[pickEliseType()]] - code - src/entity/spawning.js
 - [[pickHostileType()]] - code - src/entity/spawning.js
 - [[pickNetherType()]] - code - src/entity/spawning.js
 - [[pickPassiveType()]] - code - src/entity/spawning.js
 - [[pickWaterType()]] - code - src/entity/spawning.js
-- [[seeded()]] - code - tests/dragons.test.js
-- [[seeded()_1]] - code - tests/elise-entities.test.js
-- [[seeded()_2]] - code - tests/entity.test.js
-- [[seeded()_3]] - code - tests/nether-entities.test.js
+- [[seeded()_7]] - code - tests/elise-entities.test.js
+- [[seeded()_8]] - code - tests/entity.test.js
+- [[seeded()_9]] - code - tests/nether-entities.test.js
 - [[shouldDespawnHostile()]] - code - src/entity/spawning.js
 - [[spawnGround()]] - code - src/entity/spawning.js
 - [[spawning.js]] - code - src/entity/spawning.js
-- [[supports()]] - code - src/entity/blockReader.js
-- [[textures]] - code - src/entity/effects.js
-- [[three]] - concept - package.json
 - [[useDurability()]] - code - tests/entity.test.js
-- [[wearsGold()]] - code - src/entity/species.js
 - [[weighted()]] - code - src/entity/spawning.js
 
 ## Live Query (requires Dataview plugin)
@@ -152,70 +115,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 84 edges to [[_COMMUNITY_obtention.test.js]]
-- 40 edges to [[_COMMUNITY_EntityManager]]
-- 35 edges to [[_COMMUNITY_Mob.js]]
-- 33 edges to [[_COMMUNITY_BLOCK]]
-- 18 edges to [[_COMMUNITY_events.js]]
-- 14 edges to [[_COMMUNITY_ItemEntity.js]]
-- 14 edges to [[_COMMUNITY_creatures-lot6d.test.js]]
-- 11 edges to [[_COMMUNITY_dynamite.test.js]]
+- 76 edges to [[_COMMUNITY_three]]
+- 48 edges to [[_COMMUNITY_EntityManager]]
+- 30 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 29 edges to [[_COMMUNITY_blockReader.js]]
+- 13 edges to [[_COMMUNITY_behaviors.js]]
+- 11 edges to [[_COMMUNITY_Vehicle.js]]
 - 11 edges to [[_COMMUNITY_merveilles.js]]
-- 9 edges to [[_COMMUNITY_constants.js]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
-- 7 edges to [[_COMMUNITY_models.js]]
-- 6 edges to [[_COMMUNITY_getItem]]
-- 4 edges to [[_COMMUNITY_ExplosionFX]]
-- 4 edges to [[_COMMUNITY_Vehicle.js]]
-- 4 edges to [[_COMMUNITY_heldItem.js]]
-- 4 edges to [[_COMMUNITY_crafting.js]]
-- 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 9 edges to [[_COMMUNITY_Blast.js]]
+- 9 edges to [[_COMMUNITY_crafting.js]]
+- 7 edges to [[_COMMUNITY_InventoryScreen]]
+- 7 edges to [[_COMMUNITY_Mob.js]]
+- 6 edges to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_constants.js]]
+- 4 edges to [[_COMMUNITY_dynamite.test.js]]
+- 4 edges to [[_COMMUNITY_faune.js]]
+- 4 edges to [[_COMMUNITY_models.js]]
 - 3 edges to [[_COMMUNITY_Mob]]
-- 3 edges to [[_COMMUNITY_BlockReader]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
-- 3 edges to [[_COMMUNITY_attelage.test.js]]
+- 3 edges to [[_COMMUNITY_ItemEntity]]
+- 3 edges to [[_COMMUNITY_heldItem.js]]
+- 3 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 2 edges to [[_COMMUNITY_ai-merveilles.js]]
 - 2 edges to [[_COMMUNITY_sacs-livres.test.js]]
-- 2 edges to [[_COMMUNITY_rampes.js]]
-- 2 edges to [[_COMMUNITY_ai-inventees.js]]
-- 2 edges to [[_COMMUNITY_trident.js]]
-- 2 edges to [[_COMMUNITY_explosionFX.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 2 edges to [[_COMMUNITY_package.json]]
-- 2 edges to [[_COMMUNITY_armorModel.js]]
-- 2 edges to [[_COMMUNITY_Player.js]]
-- 2 edges to [[_COMMUNITY_enchantTable.js]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_Blast]]
-- 1 edge to [[_COMMUNITY_Inventory]]
-- 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_PostFX]]
-- 1 edge to [[_COMMUNITY_rand]]
-- 1 edge to [[_COMMUNITY_harness.js]]
-- 1 edge to [[_COMMUNITY_mobArmorModel.js]]
-- 1 edge to [[_COMMUNITY_fishing.js]]
-- 1 edge to [[_COMMUNITY_xpOrbs.js]]
-- 1 edge to [[_COMMUNITY_bowModel.js]]
-- 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_balise.js]]
-- 1 edge to [[_COMMUNITY_blockDecor.js]]
 - 1 edge to [[_COMMUNITY_chestAnimations.js]]
-- 1 edge to [[_COMMUNITY_DayCycle.js]]
-- 1 edge to [[_COMMUNITY_attelage.js]]
-- 1 edge to [[_COMMUNITY_mannequins.js]]
-- 1 edge to [[_COMMUNITY_particles.js]]
-- 1 edge to [[_COMMUNITY_PoleSlideFX]]
-- 1 edge to [[_COMMUNITY_shellBoxes.js]]
-- 1 edge to [[_COMMUNITY_stationAnimations.js]]
-- 1 edge to [[_COMMUNITY_treeFall.js]]
-- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_fire.js]]
+- 1 edge to [[_COMMUNITY_buildHeldItem]]
+- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_trident.js]]
+- 1 edge to [[_COMMUNITY_profondeurs.js]]
 
 ## Top bridge nodes
-- [[three]] - degree 73, connects to 44 communities
-- [[EntityManager.js]] - degree 138, connects to 28 communities
-- [[entity.test.js]] - degree 60, connects to 14 communities
-- [[spawning.js]] - degree 99, connects to 9 communities
-- [[elise-entities.test.js]] - degree 56, connects to 9 communities
+- [[EntityManager.js]] - degree 138, connects to 22 communities
+- [[ItemEntity.js]] - degree 28, connects to 14 communities
+- [[spawning.js]] - degree 99, connects to 12 communities
+- [[entity.test.js]] - degree 60, connects to 12 communities
+- [[nether-entities.test.js]] - degree 50, connects to 10 communities

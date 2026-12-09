@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "InventoryScreen"
-location: "L637"
+location: "L640"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -25,7 +25,7 @@ tags:
 - [[dot-renderFooter()]] - `calls` [EXTRACTED]
 - [[dot-renderFurnace()]] - `calls` [EXTRACTED]
 - [[dot-stationOptions()]] - `calls` [EXTRACTED]
-- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[itemName()]] - `calls` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]

@@ -1,20 +1,19 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/NameTagEditor.js"
 type: "code"
-community: "runCommand"
-location: "L38"
+community: "NameTagEditor"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/runCommand
+  - community/NameTagEditor
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_62]] - `calls` [EXTRACTED]
-- [[dot-onClose()_1]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-constructor()_59]] - `calls` [EXTRACTED]
+- [[dot-onClose()_3]] - `calls` [EXTRACTED]
+- [[NameTagEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/runCommand
+#graphify/code #graphify/EXTRACTED #community/NameTagEditor

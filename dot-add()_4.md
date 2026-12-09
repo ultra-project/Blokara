@@ -1,21 +1,21 @@
 ---
-source_file: "src/render/poleSlideFX.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "PoleSlideFX"
-location: "L145"
+community: "dynamite.test.js"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PoleSlideFX
+  - community/dynamitetestjs
 ---
 
 # .add()
 
 ## Connections
-- [[dot-heatBand()]] - `calls` [EXTRACTED]
-- [[dot-land()_1]] - `calls` [EXTRACTED]
-- [[dot-spark()_2]] - `calls` [EXTRACTED]
-- [[PoleSlideFX]] - `method` [EXTRACTED]
-- [[rnd()_10]] - `calls` [EXTRACTED]
+- [[dot-beep()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
+- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[rnd()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PoleSlideFX
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

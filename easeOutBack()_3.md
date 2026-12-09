@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "blockAnimations.js"
-location: "L36"
+community: "mannequins.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationsjs
+  - community/mannequinsjs
 ---
 
 # easeOutBack()
 
 ## Connections
-- [[dot-updatePops()]] - `calls` [EXTRACTED]
-- [[blockAnimations.js]] - `contains` [EXTRACTED]
-- [[blockAnimations.test.js]] - `imports` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[mannequins.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

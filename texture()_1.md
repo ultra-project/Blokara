@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "ExplosionFX"
+community: "dynamite.test.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ExplosionFX
+  - community/dynamitetestjs
 ---
 
 # texture()
@@ -15,4 +15,4 @@ tags:
 - [[dot-spawn()_2]] - `calls` [EXTRACTED]
 - [[effects.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ExplosionFX
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

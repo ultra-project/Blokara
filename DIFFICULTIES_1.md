@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/commands.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "gameplay.test.js"
-location: "L9"
+community: "Keybinds"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gameplaytestjs
+  - community/Keybinds
 ---
 
 # DIFFICULTIES
 
 ## Connections
-- [[commands.js]] - `contains` [EXTRACTED]
+- [[Options.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gameplaytestjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

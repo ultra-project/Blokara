@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/synth.js"
 type: "code"
-community: "portalOpening.js"
+community: "demonRoarSound"
 location: "L465"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/demonRoarSound
 ---
 
 # echo()
@@ -18,4 +18,4 @@ tags:
 - [[portalBlastSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/demonRoarSound

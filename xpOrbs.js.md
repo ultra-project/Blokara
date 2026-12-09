@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "xpOrbs.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/xpOrbsjs
+  - community/behaviorsjs
 ---
 
 # xpOrbs.js
@@ -24,4 +24,4 @@ tags:
 - [[survival.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/xpOrbsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

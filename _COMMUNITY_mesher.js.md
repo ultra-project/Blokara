@@ -1,11 +1,11 @@
 ---
 type: community
-members: 84
+members: 79
 ---
 
 # mesher.js
 
-**Members:** 84 nodes
+**Members:** 79 nodes
 
 ## Members
 - [[AO_LEVELS]] - code - src/world/mesher.js
@@ -35,6 +35,7 @@ members: 84
 - [[LIQ]] - code - src/world/mesher.js
 - [[LIQ_H]] - code - src/world/mesher.js
 - [[NO_JITTER]] - code - src/world/mesher.js
+- [[OCCLUDES]] - code - src/world/mesher.js
 - [[PATTERN]] - code - src/world/blocks.js
 - [[PILLOW]] - code - src/world/mesher.js
 - [[POLE_PART]] - code - src/world/mesher.js
@@ -55,22 +56,16 @@ members: 84
 - [[WOOD]] - code - src/world/mesher.js
 - [[WORKBENCH_VARIANT]] - code - src/world/mesher.js
 - [[aoTmp]] - code - src/world/mesher.js
-- [[at()]] - code - src/world/mesher.js
 - [[boxCache]] - code - src/world/mesher.js
 - [[chestStyle()]] - code - src/world/mesher.js
 - [[computeBoxes()]] - code - src/world/mesher.js
-- [[cornerLight()]] - code - src/world/mesher.js
 - [[essenceOf()]] - code - src/world/mesher.js
-- [[lightAt()]] - code - src/world/mesher.js
-- [[liquidCorner()]] - code - src/world/mesher.js
 - [[mesher.js]] - code - src/world/mesher.js
 - [[orientAll()]] - code - src/world/mesher.js
 - [[orientBox()]] - code - src/world/mesher.js
 - [[poleMask()]] - code - src/world/mesher.js
-- [[pushBox()]] - code - src/world/mesher.js
 - [[pushChest()]] - code - src/world/mesher.js
 - [[pushFire()]] - code - src/world/mesher.js
-- [[pushLiquid()]] - code - src/world/mesher.js
 - [[pushModel()]] - code - src/world/mesher.js
 - [[pushPotPlant()]] - code - src/world/mesher.js
 - [[pushQuad()]] - code - src/world/mesher.js
@@ -86,7 +81,7 @@ members: 84
 - [[stationEndsX()]] - code - src/world/stationModels.js
 - [[stationModel()]] - code - src/world/stationModels.js
 - [[stationModels.js]] - code - src/world/stationModels.js
-- [[stationOffset()]] - code - src/world/stationModels.js
+- [[stationRole()]] - code - src/world/stationModels.js
 - [[transferList()]] - code - src/world/mesher.js
 - [[wireColor()]] - code - src/world/mesher.js
 - [[wireLinksTo()]] - code - src/world/mesher.js
@@ -101,35 +96,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_BLOCK]]
-- 18 edges to [[_COMMUNITY_itemsicons.js]]
-- 16 edges to [[_COMMUNITY_buildChunkMesh]]
+- 26 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 19 edges to [[_COMMUNITY_buildChunkMesh]]
+- 19 edges to [[_COMMUNITY_itemsicons.js]]
 - 16 edges to [[_COMMUNITY_constants.js]]
 - 9 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 8 edges to [[_COMMUNITY_voltite.js]]
-- 4 edges to [[_COMMUNITY_chestAnimations.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 4 edges to [[_COMMUNITY_withState]]
+- 7 edges to [[_COMMUNITY_behaviors.js]]
+- 6 edges to [[_COMMUNITY_voltite.js]]
+- 5 edges to [[_COMMUNITY_chestAnimations.js]]
+- 4 edges to [[_COMMUNITY_Player.js]]
+- 4 edges to [[_COMMUNITY_blockTextures.js]]
 - 3 edges to [[_COMMUNITY_fire.js]]
-- 3 edges to [[_COMMUNITY_mobilier.js]]
 - 3 edges to [[_COMMUNITY_voltite-machines.js]]
 - 3 edges to [[_COMMUNITY_stationAnimations.js]]
-- 2 edges to [[_COMMUNITY_Player]]
+- 2 edges to [[_COMMUNITY_emitPower]]
 - 2 edges to [[_COMMUNITY_hash2D]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_fonctionnels.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_fonctionnels.js]]
 - 1 edge to [[_COMMUNITY_treeFall.js]]
 - 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
-- 1 edge to [[_COMMUNITY_blockTextures.js]]
-- 1 edge to [[_COMMUNITY_mulberry32]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_citadelle.js]]
 
 ## Top bridge nodes
-- [[mesher.js]] - degree 162, connects to 25 communities
+- [[mesher.js]] - degree 162, connects to 21 communities
 - [[pushModel()]] - degree 20, connects to 5 communities
 - [[stationModels.js]] - degree 11, connects to 3 communities
-- [[STATION_MODELS]] - degree 5, connects to 3 communities
-- [[pushStation()]] - degree 8, connects to 2 communities
+- [[pushStation()]] - degree 8, connects to 3 communities
+- [[pushChest()]] - degree 7, connects to 3 communities

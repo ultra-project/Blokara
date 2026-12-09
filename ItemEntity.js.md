@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "ItemEntity.js"
+community: "EntityManager.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/EntityManagerjs
 ---
 
 # ItemEntity.js
@@ -29,7 +29,7 @@ tags:
 - [[disposeHeldItem()]] - `imports` [EXTRACTED]
 - [[enchantGlint.js]] - `imports_from` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
 - [[isEnchanted()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
@@ -37,7 +37,8 @@ tags:
 - [[mergeStacks()]] - `contains` [EXTRACTED]
 - [[round2()]] - `contains` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports_from` [EXTRACTED]
+- [[stackExtra()]] - `imports` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintHeldItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

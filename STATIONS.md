@@ -2,7 +2,7 @@
 source_file: "src/gameplay/stations.js"
 type: "code"
 community: "InventoryScreen.js"
-location: "L152"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/creatures-lot6d.test.js"
 type: "code"
-community: "creatures-lot6d.test.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-lot6dtestjs
+  - community/three
 ---
 
 # creatures-lot6d.test.js
@@ -20,7 +20,7 @@ tags:
 - [[GuetteurGoal]] - `imports` [EXTRACTED]
 - [[Inventory]] - `imports` [EXTRACTED]
 - [[Inventory.js]] - `imports_from` [EXTRACTED]
-- [[LOOT_1]] - `imports` [EXTRACTED]
+- [[LOOT]] - `imports` [EXTRACTED]
 - [[LOT6D]] - `contains` [EXTRACTED]
 - [[SONIC_CHARGE]] - `imports` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
@@ -35,13 +35,13 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[heartTick()]] - `imports` [EXTRACTED]
 - [[isWatched()]] - `imports` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_7]] - `contains` [EXTRACTED]
+- [[makeManager()_12]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pendingShots()]] - `imports` [EXTRACTED]
 - [[pickHostileType()]] - `imports` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[vibrate()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs
+#graphify/code #graphify/EXTRACTED #community/three

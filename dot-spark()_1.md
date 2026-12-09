@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-campfireFx()]] - `calls` [EXTRACTED]
-- [[dot-shatter()_1]] - `calls` [EXTRACTED]
+- [[dot-shatter()]] - `calls` [EXTRACTED]
 - [[dot-stepAlembic()]] - `calls` [EXTRACTED]
 - [[dot-stepAnvil()]] - `calls` [EXTRACTED]
 - [[dot-stepCartography()]] - `calls` [EXTRACTED]

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/quality.test.js"
+source_file: "tests/weather.test.js"
 type: "code"
-community: "frame"
-location: "L35"
+community: "WeatherState"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/WeatherState
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_53]] - `calls` [INFERRED]
-- [[quality.test.js]] - `contains` [EXTRACTED]
+- [[dot-update()_46]] - `calls` [INFERRED]
+- [[weather.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/WeatherState

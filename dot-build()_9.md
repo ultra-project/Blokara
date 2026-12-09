@@ -1,21 +1,26 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "Mannequins"
-location: "L177"
+community: "stationAnimations.js"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mannequins
+  - community/stationAnimationsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-applyPose()]] - `calls` [EXTRACTED]
-- [[dot-geo()]] - `calls` [EXTRACTED]
-- [[dot-rigAt()]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-play()_2]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[geometryFrom()_2]] - `calls` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[haloMaterial()_1]] - `calls` [EXTRACTED]
+- [[hotMaterial()]] - `calls` [EXTRACTED]
+- [[meshOne()]] - `calls` [EXTRACTED]
+- [[splitStation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mannequins
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

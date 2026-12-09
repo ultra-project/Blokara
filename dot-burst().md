@@ -1,21 +1,20 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/render/bannerCloth.js"
 type: "code"
-community: "balise.js"
-location: "L302"
+community: "BannerCloth"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/BannerCloth
 ---
 
 # .burst()
 
 ## Connections
-- [[dot-powerUp()]] - `calls` [EXTRACTED]
-- [[dot-shard()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
-- [[rnd()_6]] - `calls` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [EXTRACTED]
+- [[dot-worldDir()]] - `calls` [EXTRACTED]
+- [[dot-worldPoint()]] - `calls` [EXTRACTED]
+- [[BannerCloth]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/BannerCloth

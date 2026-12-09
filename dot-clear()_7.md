@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/stationAnimations.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "StationAnimations"
-location: "L1346"
+community: "dynamite.test.js"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StationAnimations
+  - community/dynamitetestjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[StationAnimations]] - `method` [EXTRACTED]
+- [[dot-clear()_8]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StationAnimations
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

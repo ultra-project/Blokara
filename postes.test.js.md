@@ -1,12 +1,12 @@
 ---
 source_file: "tests/postes.test.js"
 type: "code"
-community: "withState"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK_DEFS
 ---
 
 # postes.test.js
@@ -37,20 +37,22 @@ tags:
 - [[mesh()]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[num()_3]] - `contains` [EXTRACTED]
+- [[num()_4]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[removeFrom()]] - `contains` [EXTRACTED]
-- [[set()]] - `contains` [EXTRACTED]
+- [[set()_1]] - `contains` [EXTRACTED]
 - [[splitStation()]] - `imports` [EXTRACTED]
 - [[stationAnimations.js]] - `imports_from` [EXTRACTED]
 - [[stationFrame()]] - `imports` [EXTRACTED]
 - [[stationModels.js]] - `imports_from` [EXTRACTED]
+- [[stationOf()]] - `imports` [EXTRACTED]
 - [[stationPixel()]] - `imports` [EXTRACTED]
 - [[stationWorld()]] - `contains` [EXTRACTED]
+- [[stations.js]] - `imports_from` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

@@ -1,22 +1,18 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "balise.js"
-location: "L312"
+community: "dynamite.test.js"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/dynamitetestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-buildRig()]] - `calls` [EXTRACTED]
-- [[dot-setColors()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[dot-updateShards()]] - `calls` [EXTRACTED]
-- [[BeaconBeams]] - `method` [EXTRACTED]
-- [[litBeacons()]] - `calls` [EXTRACTED]
+- [[dot-update()_22]] - `calls` [INFERRED]
+- [[Effects]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

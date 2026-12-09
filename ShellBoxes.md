@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[dot-close()]] - `method` [EXTRACTED]
-- [[dot-constructor()_33]] - `method` [EXTRACTED]
-- [[dot-drop()]] - `method` [EXTRACTED]
+- [[dot-constructor()_34]] - `method` [EXTRACTED]
+- [[dot-drop()_1]] - `method` [EXTRACTED]
 - [[dot-lidMaterials()]] - `method` [EXTRACTED]
 - [[dot-open()]] - `method` [EXTRACTED]
 - [[dot-puff()]] - `method` [EXTRACTED]
-- [[dot-update()_5]] - `method` [EXTRACTED]
+- [[dot-update()]] - `method` [EXTRACTED]
 - [[dot-warmObjects()]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[shellBoxes.js]] - `contains` [EXTRACTED]

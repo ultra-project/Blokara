@@ -1,20 +1,24 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "MusicDirector"
-location: "L382"
+community: "InventoryScreen"
+location: "L845"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MusicDirector
+  - community/InventoryScreen
 ---
 
 # .update()
 
 ## Connections
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-renderBrewing()]] - `calls` [EXTRACTED]
+- [[dot-renderEnchant()]] - `calls` [EXTRACTED]
+- [[dot-renderFurnace()]] - `calls` [EXTRACTED]
+- [[dot-updateLoader()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/MusicDirector
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

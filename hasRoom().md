@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "nature.test.js"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/naturetestjs
 ---
 
 # hasRoom()
@@ -15,4 +15,4 @@ tags:
 - [[growSapling()]] - `calls` [EXTRACTED]
 - [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

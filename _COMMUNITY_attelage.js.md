@@ -1,22 +1,20 @@
 ---
 type: community
-members: 22
+members: 20
 ---
 
 # attelage.js
 
-**Members:** 22 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-constructor()_138]] - code - src/render/leashes.js
+- [[dot-constructor()_141]] - code - src/render/leashes.js
 - [[dot-put()]] - code - src/render/leashes.js
-- [[dot-update()_43]] - code - src/render/leashes.js
+- [[dot-update()_45]] - code - src/render/leashes.js
 - [[KNOT]] - code - src/render/leashes.js
 - [[LEASH_BREAK]] - code - src/gameplay/attelage.js
 - [[LEASH_SLACK]] - code - src/gameplay/attelage.js
 - [[LeashRenderer]] - code - src/render/leashes.js
-- [[NAME_CHARS]] - code - src/gameplay/attelage.js
-- [[NameTagEditor.js]] - code - src/ui/NameTagEditor.js
 - [[ROPE_A]] - code - src/render/leashes.js
 - [[ROPE_B]] - code - src/render/leashes.js
 - [[attelage.js]] - code - src/gameplay/attelage.js
@@ -39,24 +37,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_attelage.test.js]]
-- 4 edges to [[_COMMUNITY_merveilles.js]]
+- 8 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 4 edges to [[_COMMUNITY_behaviors.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_NameTagEditor]]
-- 1 edge to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_frame]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
-- 1 edge to [[_COMMUNITY_harness.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_gameplay.test.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_faune.js]]
+- 2 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_NameTagEditor]]
+- 1 edge to [[_COMMUNITY_Mob]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[attelage.js]] - degree 26, connects to 8 communities
-- [[NameTagEditor.js]] - degree 6, connects to 4 communities
+- [[attelage.js]] - degree 26, connects to 7 communities
 - [[leashes.js]] - degree 12, connects to 3 communities
-- [[dot-update()_43]] - degree 6, connects to 1 community
+- [[dot-update()_45]] - degree 6, connects to 1 community
 - [[LeashRenderer]] - degree 5, connects to 1 community
+- [[ropePoints()]] - degree 3, connects to 1 community

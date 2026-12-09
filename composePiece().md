@@ -12,7 +12,7 @@ tags:
 # composePiece()
 
 ## Connections
-- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[disques.test.js]] - `imports` [EXTRACTED]
 - [[music.js]] - `contains` [EXTRACTED]

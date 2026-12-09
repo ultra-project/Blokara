@@ -8,7 +8,7 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[dot-constructor()_44]] - code - src/render/weaponFX.js
+- [[dot-constructor()_45]] - code - src/render/weaponFX.js
 - [[dot-groundAt()]] - code - src/render/weaponFX.js
 - [[dot-light()]] - code - src/render/weaponFX.js
 - [[dot-onCatch()]] - code - src/render/weaponFX.js
@@ -19,9 +19,9 @@ members: 14
 - [[dot-onSmash()]] - code - src/render/weaponFX.js
 - [[dot-onStuck()]] - code - src/render/weaponFX.js
 - [[dot-onThrow()]] - code - src/render/weaponFX.js
-- [[dot-update()_7]] - code - src/render/weaponFX.js
+- [[dot-update()_6]] - code - src/render/weaponFX.js
 - [[WeaponFX]] - code - src/render/weaponFX.js
-- [[rnd()_2]] - code - src/render/weaponFX.js
+- [[rnd()_1]] - code - src/render/weaponFX.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,4 +36,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[WeaponFX]] - degree 14, connects to 2 communities
-- [[rnd()_2]] - degree 10, connects to 1 community
+- [[rnd()_1]] - degree 10, connects to 1 community

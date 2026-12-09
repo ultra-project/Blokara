@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Quality.js"
 type: "code"
-community: "frame"
+community: "Quality.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/Qualityjs
 ---
 
 # levelById()
@@ -19,4 +19,4 @@ tags:
 - [[quality.test.js]] - `imports` [EXTRACTED]
 - [[qualityLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

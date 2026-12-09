@@ -12,10 +12,10 @@ tags:
 # scripts
 
 ## Connections
-- [[build]] - `contains` [EXTRACTED]
+- [[build_1]] - `contains` [EXTRACTED]
 - [[dev]] - `contains` [EXTRACTED]
 - [[graph]] - `contains` [EXTRACTED]
-- [[obsidian]] - `contains` [EXTRACTED]
+- [[obsidian_1]] - `contains` [EXTRACTED]
 - [[package.json]] - `contains` [EXTRACTED]
 - [[preview]] - `contains` [EXTRACTED]
 - [[test]] - `contains` [EXTRACTED]

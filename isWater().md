@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[hydrateTick()]] - `calls` [EXTRACTED]
-- [[keyOf()_2]] - `calls` [EXTRACTED]
+- [[keyOf()]] - `calls` [EXTRACTED]
 - [[merveilles.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/merveillesjs

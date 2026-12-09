@@ -1,19 +1,20 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "music.js"
+location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/musicjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_50]] - `calls` [EXTRACTED]
-- [[dot-update()_20]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-moodFor()]] - `calls` [EXTRACTED]
+- [[dot-play()_3]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[scheduleEvent()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/musicjs

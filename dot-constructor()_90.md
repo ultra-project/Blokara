@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/weatherSounds.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "rand"
-location: "L96"
+community: "dynamite.test.js"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_6]] - `calls` [EXTRACTED]
-- [[WeatherAudio]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

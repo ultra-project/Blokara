@@ -1,23 +1,23 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Inventory"
-location: "L1236"
+community: "ai-merveilles.js"
+location: "L1895"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Inventory
+  - graphify/EXTRACTED
+  - community/ai-merveillesjs
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-add()_2]] - `calls` [INFERRED]
-- [[dot-respawn()]] - `calls` [EXTRACTED]
-- [[dot-restore()_3]] - `calls` [INFERRED]
-- [[dot-restore()_2]] - `calls` [INFERRED]
-- [[dot-restore()_5]] - `calls` [INFERRED]
-- [[dot-spawnAt()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-clear()_5]] - `calls` [EXTRACTED]
+- [[dot-spawnItem()]] - `calls` [EXTRACTED]
+- [[dot-spawnMob()]] - `calls` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[setAbsorbed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

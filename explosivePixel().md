@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/explosiveTexture.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "explosiveTexture.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/explosiveTexturejs
 ---
 
 # explosivePixel()
@@ -18,6 +18,6 @@ tags:
 - [[fract()]] - `calls` [EXTRACTED]
 - [[hash2()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
-- [[mul()_1]] - `calls` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/explosiveTexturejs

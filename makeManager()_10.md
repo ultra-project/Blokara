@@ -1,18 +1,20 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/creatures-lot6.test.js"
 type: "code"
-community: "obtention.test.js"
-location: "L54"
+community: "Inventory"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/Inventory
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[creatures-lot6.test.js]] - `contains` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/Inventory

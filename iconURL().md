@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "InventoryScreen"
-location: "L1991"
+location: "L1996"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -30,6 +30,7 @@ tags:
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[showTalismanFlash()]] - `calls` [EXTRACTED]
-- [[slotInner()]] - `calls` [EXTRACTED]
+- [[stackIconURL()]] - `calls` [EXTRACTED]
+- [[stackIcons.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

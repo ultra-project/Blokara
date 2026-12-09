@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/illageois.js"
 type: "code"
-community: "events.js"
+community: "illageois.js"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/illageoisjs
 ---
 
 # roarBlast()
@@ -15,4 +15,4 @@ tags:
 - [[illageois.js]] - `contains` [EXTRACTED]
 - [[tickRoar()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/illageoisjs

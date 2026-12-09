@@ -8,27 +8,28 @@ members: 53
 **Members:** 53 nodes
 
 ## Members
-- [[dot-constructor()_94]] - code - src/gameplay/BlockEntities.js
-- [[dot-ensure()]] - code - src/gameplay/BlockEntities.js
-- [[dot-get()_5]] - code - src/gameplay/BlockEntities.js
-- [[dot-key()_1]] - code - src/gameplay/BlockEntities.js
-- [[dot-remove()_1]] - code - src/gameplay/BlockEntities.js
-- [[dot-restore()_6]] - code - src/gameplay/BlockEntities.js
-- [[dot-serialize()_7]] - code - src/gameplay/BlockEntities.js
-- [[dot-tick()_42]] - code - src/gameplay/BlockEntities.js
-- [[BUBBLE]] - code - src/gameplay/BlockEntities.js
-- [[BlockEntities]] - code - src/gameplay/BlockEntities.js
-- [[BlockEntities.js]] - code - src/gameplay/BlockEntities.js
-- [[CONTAINER_KEYS]] - code - src/gameplay/BlockEntities.js
-- [[CONTAINER_SIZE]] - code - src/gameplay/BlockEntities.js
-- [[FURNACE_KINDS]] - code - src/gameplay/BlockEntities.js
-- [[SHARED]] - code - src/gameplay/BlockEntities.js
-- [[SMELT_SECONDS]] - code - src/gameplay/crafting.js
+- [[BRIGHT]] - code - tests/elise-defis.test.js
+- [[RECIPES]] - code - src/gameplay/crafting.js
 - [[TIER_LEVEL]] - code - src/gameplay/crafting.js
+- [[VERDICT]] - code - src/entity/loot.js
+- [[armorStats()]] - code - src/player/armor.js
+- [[blockDrops()]] - code - src/gameplay/crafting.js
+- [[breakTime()]] - code - src/gameplay/crafting.js
+- [[canHarvest()]] - code - src/gameplay/crafting.js
 - [[crafting.js]] - code - src/gameplay/crafting.js
-- [[loot]] - code - src/gameplay/crafting.js
-- [[newBrewingStand()]] - code - src/gameplay/potions.js
-- [[shapedMatch()]] - code - src/gameplay/crafting.js
+- [[elise-defis.test.js]] - code - tests/elise-defis.test.js
+- [[g3()]] - code - tests/gameplay.test.js
+- [[gameplay.test.js]] - code - tests/gameplay.test.js
+- [[listen()]] - code - tests/elise-defis.test.js
+- [[loot_1]] - code - src/gameplay/crafting.js
+- [[makeManager()_3]] - code - tests/elise-defis.test.js
+- [[makeWorld()_3]] - code - tests/elise-defis.test.js
+- [[reader()]] - code - tests/elise-defis.test.js
+- [[reduceDamage()]] - code - src/player/armor.js
+- [[runCommand()]] - code - src/gameplay/commands.js
+- [[seeded()_3]] - code - tests/elise-defis.test.js
+- [[set()]] - code - tests/gameplay.test.js
+- [[setMode()]] - code - tests/gameplay.test.js
 - [[src_data_loot]] - concept
 - [[src_data_loot_blocs]] - concept
 - [[src_data_loot_construction]] - concept
@@ -53,13 +54,12 @@ members: 53
 - [[src_data_recipes_nature]] - concept
 - [[src_data_recipes_objets]] - concept
 - [[src_data_recipes_objets_lot5]] - concept
+- [[src_data_recipes_objets_lot6]] - concept
 - [[src_data_recipes_survie]] - concept
 - [[src_data_recipes_transport]] - concept
 - [[src_data_recipes_vegetation]] - concept
 - [[src_data_recipes_voltite]] - concept
-- [[syncFurnaceLit()]] - code - src/gameplay/BlockEntities.js
-- [[takeFurnaceXp()]] - code - src/gameplay/BlockEntities.js
-- [[tickFurnace()]] - code - src/gameplay/BlockEntities.js
+- [[ticks()]] - code - tests/gameplay.test.js
 - [[trim()]] - code - src/gameplay/crafting.js
 
 ## Live Query (requires Dataview plugin)
@@ -70,42 +70,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_BLOCK]]
-- 13 edges to [[_COMMUNITY_survie.test.js]]
-- 7 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 6 edges to [[_COMMUNITY_voltite-machines.js]]
-- 6 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 6 edges to [[_COMMUNITY_obtention.test.js]]
-- 5 edges to [[_COMMUNITY_gameplay.test.js]]
-- 5 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_Player.js]]
-- 4 edges to [[_COMMUNITY_merveilles.js]]
-- 4 edges to [[_COMMUNITY_constants.js]]
-- 4 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_blockIndex]]
-- 3 edges to [[_COMMUNITY_behaviors.js]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 2 edges to [[_COMMUNITY_fonctionnels.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_Experience]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_Inventory]]
-- 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_throwables.js]]
-- 1 edge to [[_COMMUNITY_mobilier.js]]
-- 1 edge to [[_COMMUNITY_attelage.test.js]]
-- 1 edge to [[_COMMUNITY_nether.test.js]]
-- 1 edge to [[_COMMUNITY_voltite.js]]
-- 1 edge to [[_COMMUNITY_treeFall.js]]
-- 1 edge to [[_COMMUNITY_blocs.test.js]]
+- 40 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 17 edges to [[_COMMUNITY_Player.js]]
+- 10 edges to [[_COMMUNITY_constants.js]]
+- 10 edges to [[_COMMUNITY_three]]
+- 9 edges to [[_COMMUNITY_getItem]]
+- 9 edges to [[_COMMUNITY_EntityManager.js]]
+- 8 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 7 edges to [[_COMMUNITY_behaviors.js]]
+- 6 edges to [[_COMMUNITY_EntityManager]]
+- 5 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 5 edges to [[_COMMUNITY_fonctionnels.js]]
+- 5 edges to [[_COMMUNITY_obtention.test.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_commands.js]]
+- 4 edges to [[_COMMUNITY_treeFall.js]]
+- 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 4 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 3 edges to [[_COMMUNITY_voltite.js]]
+- 2 edges to [[_COMMUNITY_Inventory]]
+- 2 edges to [[_COMMUNITY_EliseGenerator]]
+- 2 edges to [[_COMMUNITY_Chat]]
+- 2 edges to [[_COMMUNITY_InventoryScreen]]
+- 2 edges to [[_COMMUNITY_nature.test.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_Vitals]]
+- 1 edge to [[_COMMUNITY_isLiquid]]
+- 1 edge to [[_COMMUNITY_Weather.js]]
 - 1 edge to [[_COMMUNITY_sacs-livres.test.js]]
+- 1 edge to [[_COMMUNITY_trident-masse.test.js]]
+- 1 edge to [[_COMMUNITY_voltite-machines.js]]
+- 1 edge to [[_COMMUNITY_blockReader.js]]
 
 ## Top bridge nodes
-- [[crafting.js]] - degree 96, connects to 23 communities
-- [[BlockEntities.js]] - degree 44, connects to 17 communities
-- [[BlockEntities]] - degree 24, connects to 7 communities
-- [[dot-key()_1]] - degree 11, connects to 7 communities
-- [[tickFurnace()]] - degree 8, connects to 6 communities
+- [[crafting.js]] - degree 98, connects to 20 communities
+- [[blockDrops()]] - degree 23, connects to 13 communities
+- [[elise-defis.test.js]] - degree 50, connects to 12 communities
+- [[gameplay.test.js]] - degree 32, connects to 10 communities
+- [[RECIPES]] - degree 13, connects to 8 communities

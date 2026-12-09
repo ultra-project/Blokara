@@ -1,25 +1,37 @@
 ---
-source_file: "src/gameplay/voltite-machines.js"
+source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "voltite-machines.js"
+community: "voltite.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/voltitejs
 ---
 
 # def()
 
 ## Connections
-- [[bulbTick()]] - `calls` [EXTRACTED]
-- [[dispense()]] - `calls` [EXTRACTED]
-- [[hookLine()]] - `calls` [EXTRACTED]
-- [[hopperStep()]] - `calls` [EXTRACTED]
-- [[placeLiquid()]] - `calls` [EXTRACTED]
-- [[readBlock()]] - `calls` [EXTRACTED]
-- [[sideInput()]] - `calls` [EXTRACTED]
-- [[voltite-machines.js]] - `contains` [EXTRACTED]
-- [[wakeHooks()]] - `calls` [EXTRACTED]
+- [[boxesOf()]] - `calls` [EXTRACTED]
+- [[doorTick()]] - `calls` [EXTRACTED]
+- [[emitPower()]] - `calls` [EXTRACTED]
+- [[explosiveKey()]] - `calls` [EXTRACTED]
+- [[explosiveTick()]] - `calls` [EXTRACTED]
+- [[extend()]] - `calls` [EXTRACTED]
+- [[ignite()]] - `calls` [EXTRACTED]
+- [[instrumentOf()]] - `calls` [EXTRACTED]
+- [[isConductor()]] - `calls` [EXTRACTED]
+- [[movability()]] - `calls` [EXTRACTED]
+- [[pistonTick()]] - `calls` [EXTRACTED]
+- [[plateTick()]] - `calls` [EXTRACTED]
+- [[playNote()]] - `calls` [EXTRACTED]
+- [[pressPlate()]] - `calls` [EXTRACTED]
+- [[reactDelay()]] - `calls` [EXTRACTED]
+- [[resolvePush()]] - `calls` [EXTRACTED]
+- [[retract()]] - `calls` [EXTRACTED]
+- [[strongPower()]] - `calls` [EXTRACTED]
+- [[updateNetwork()]] - `calls` [EXTRACTED]
+- [[voltite.js]] - `contains` [EXTRACTED]
+- [[voltiteFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/voltitejs

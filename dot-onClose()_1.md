@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/Chat.js"
 type: "code"
-community: "runCommand"
+community: "Chat"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/runCommand
+  - community/Chat
 ---
 
 # .onClose()
 
 ## Connections
-- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[dot-close()_1]] - `calls` [EXTRACTED]
 - [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/runCommand
+#graphify/code #graphify/EXTRACTED #community/Chat

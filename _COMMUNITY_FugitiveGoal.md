@@ -13,17 +13,17 @@ members: 26
 - [[dot-canStart()_33]] - code - src/entity/ai.js
 - [[dot-canStart()_34]] - code - src/entity/ai.js
 - [[dot-canStart()_35]] - code - src/entity/ai.js
-- [[dot-constructor()_129]] - code - src/entity/ai.js
-- [[dot-constructor()_130]] - code - src/entity/ai.js
-- [[dot-constructor()_131]] - code - src/entity/ai.js
+- [[dot-constructor()_125]] - code - src/entity/ai.js
+- [[dot-constructor()_126]] - code - src/entity/ai.js
+- [[dot-constructor()_127]] - code - src/entity/ai.js
+- [[dot-near()_5]] - code - src/entity/ai.js
 - [[dot-near()_6]] - code - src/entity/ai.js
-- [[dot-near()_7]] - code - src/entity/ai.js
 - [[dot-pick()_4]] - code - src/entity/ai.js
 - [[dot-pick()_5]] - code - src/entity/ai.js
 - [[dot-pick()_6]] - code - src/entity/ai.js
+- [[dot-start()_32]] - code - src/entity/ai.js
 - [[dot-start()_33]] - code - src/entity/ai.js
 - [[dot-start()_34]] - code - src/entity/ai.js
-- [[dot-start()_35]] - code - src/entity/ai.js
 - [[dot-stop()_31]] - code - src/entity/ai.js
 - [[dot-stop()_32]] - code - src/entity/ai.js
 - [[dot-stop()_33]] - code - src/entity/ai.js
@@ -44,7 +44,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_merveilles.js]]
 
 ## Top bridge nodes
 - [[fleeFrom()]] - degree 5, connects to 2 communities

@@ -2,7 +2,7 @@
 source_file: "src/gameplay/stations.js"
 type: "code"
 community: "getItem"
-location: "L41"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED

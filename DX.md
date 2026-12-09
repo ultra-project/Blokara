@@ -1,8 +1,8 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/world/features/water.js"
 type: "code"
 community: "constants.js"
-location: "L124"
+location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # DX
 
 ## Connections
-- [[light.js]] - `contains` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/constantsjs

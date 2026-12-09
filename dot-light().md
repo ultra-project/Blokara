@@ -16,7 +16,7 @@ tags:
 - [[dot-onRiptide()]] - `calls` [EXTRACTED]
 - [[dot-onSmash()]] - `calls` [EXTRACTED]
 - [[dot-onThrow()]] - `calls` [EXTRACTED]
-- [[dot-update()_7]] - `calls` [EXTRACTED]
+- [[dot-update()_6]] - `calls` [EXTRACTED]
 - [[WeaponFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WeaponFX

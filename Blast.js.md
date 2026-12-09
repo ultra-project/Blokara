@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Blast.js"
 type: "code"
-community: "dynamite.test.js"
+community: "Blast.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Blastjs
 ---
 
 # Blast.js
@@ -22,7 +22,7 @@ tags:
 - [[LIQUID]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[RING_CACHE]] - `contains` [EXTRACTED]
-- [[SOLID]] - `imports` [EXTRACTED]
+- [[SOLID_1]] - `imports` [EXTRACTED]
 - [[VITRIFY]] - `contains` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -31,10 +31,10 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[explosives.js]] - `imports_from` [EXTRACTED]
-- [[keyOf()]] - `contains` [EXTRACTED]
+- [[keyOf()_1]] - `contains` [EXTRACTED]
 - [[now()]] - `contains` [EXTRACTED]
 - [[rayGrid()]] - `imports` [EXTRACTED]
 - [[ringColumns()]] - `contains` [EXTRACTED]
 - [[vitrified()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Blastjs

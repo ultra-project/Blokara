@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "explosionFX.js"
+community: "dynamite.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/dynamitetestjs
 ---
 
 # explosionFX.js
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ExplosionFX]] - `contains` [EXTRACTED]
 - [[FIRE_RAMP]] - `contains` [EXTRACTED]
-- [[KIND_2]] - `contains` [EXTRACTED]
+- [[KIND]] - `contains` [EXTRACTED]
 - [[MAX_VOXELS]] - `contains` [EXTRACTED]
 - [[ROCK_1]] - `contains` [EXTRACTED]
 - [[STYLES_3]] - `contains` [EXTRACTED]
@@ -25,13 +25,13 @@ tags:
 - [[explosifs.test.js]] - `imports_from` [EXTRACTED]
 - [[fireColor()]] - `contains` [EXTRACTED]
 - [[fireball()]] - `contains` [EXTRACTED]
-- [[lerp()_2]] - `contains` [EXTRACTED]
-- [[mushroom()_1]] - `contains` [EXTRACTED]
-- [[pick()_3]] - `contains` [EXTRACTED]
-- [[rnd()_12]] - `contains` [EXTRACTED]
+- [[lerp()]] - `contains` [EXTRACTED]
+- [[mushroom()]] - `contains` [EXTRACTED]
+- [[pick()_1]] - `contains` [EXTRACTED]
+- [[rnd()_8]] - `contains` [EXTRACTED]
 - [[rubble()]] - `contains` [EXTRACTED]
-- [[shadedCube()_1]] - `contains` [EXTRACTED]
+- [[shadedCube()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[voxelScale()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

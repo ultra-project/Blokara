@@ -2,7 +2,7 @@
 source_file: "tests/postes.test.js"
 type: "code"
 community: "buildChunkMesh"
-location: "L16"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED

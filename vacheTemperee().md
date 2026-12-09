@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[mix()]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
-- [[rgb()]] - `calls` [EXTRACTED]
+- [[rgb()_1]] - `calls` [EXTRACTED]
 - [[vache()]] - `calls` [EXTRACTED]
 - [[vache_champignon()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
