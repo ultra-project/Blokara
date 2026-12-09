@@ -435,7 +435,8 @@ prep.add('monde', 2, (function* () {
   const solid = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), world.materials.solid);
   solid.castShadow = solid.receiveShadow = true;
   const water = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), world.materials.water);
-  yield warmUp(renderer, scene, camera, [solid, water], { target: warmTarget });
+  // Pluie, neige, sable et éclairs : une partie peut s'ouvrir sous l'averse.
+  yield warmUp(renderer, scene, camera, [solid, water, ...(weatherFX?.warmObjects() ?? [])], { target: warmTarget });
   yield warmUp(renderer, view.handScene, view.handCamera, previewWarmObjects(), { target: warmTarget });
 })());
 // Tout ce qui peut apparaître ensuite : créatures, objets au sol, explosions, portails, coffres…
@@ -443,13 +444,7 @@ prep.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-<<<<<<< HEAD
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...treeFalls.warmObjects(), ...(weatherFX?.warmObjects() ?? [])]);
-  // Qualité automatique : les ombres peuvent être coupées ou rallumées en jeu ; les deux variantes
-  // des shaders sont préparées.
-=======
   yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects()]);
->>>>>>> origin/claude/keen-edison-6odm09
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -1054,8 +1049,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-<<<<<<< HEAD
-window.blokara = { weather: weatherFX, intro, enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
-=======
-window.blokara = { intro, enchantTables, beaconBeams, shellBoxes, mannequins, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
->>>>>>> origin/claude/keen-edison-6odm09
+window.blokara = { weather: weatherFX, intro, enchantTables, beaconBeams, shellBoxes, mannequins, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
