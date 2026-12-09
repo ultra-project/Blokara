@@ -44,6 +44,23 @@ export function animatable(num) {
   return !!def && num !== 0 && def.layer !== 'liquid' && def.model !== 'liquid' && !isFlatBlockIcon(num);
 }
 
+const NEIGHBORS = [[0, 0, 0], [0, 1, 0], [0, -1, 0], [1, 0, 0], [-1, 0, 0], [0, 0, 1], [0, 0, -1]];
+
+/**
+ * Lumière (ciel, blocs ; 0..15) d'un cube animé dans la case (x, y, z). Un bloc opaque n'a pas de
+ * lumière dans sa propre case (elle vaut 0 dès qu'il est posé) : le terrain éclaire chaque face avec
+ * la case voisine qu'elle regarde. On prend donc la plus forte de la case et de ses six voisines, sans
+ * quoi un bloc tout juste posé (ou du sable qui tombe) s'affichait noir jusqu'au remaillage du chunk.
+ */
+export function cubeLight(world, x, y, z) {
+  let sky = 0, block = 0;
+  for (const [dx, dy, dz] of NEIGHBORS) {
+    sky = Math.max(sky, world.getSkyLight(x + dx, y + dy, z + dz));
+    block = Math.max(block, world.getBlockLight(x + dx, y + dy, z + dz));
+  }
+  return [sky, block];
+}
+
 export class BlockAnimations {
   /**
    * @param scene      scène Three.js (null en test)
@@ -105,8 +122,8 @@ export class BlockAnimations {
     g.scale.setScalar(scale);
     // Bloc dessiné avec le shader du terrain : mêmes niveaux de lumière qu'un bloc posé dans cette case.
     if (m.setLight && this.world?.getSkyLight) {
-      const cx = Math.floor(x), cy = Math.floor(y + 0.5), cz = Math.floor(z);
-      m.setLight(this.world.getSkyLight(cx, cy, cz) / 15, this.world.getBlockLight(cx, cy, cz) / 15);
+      const [sky, block] = cubeLight(this.world, Math.floor(x), Math.floor(y + 0.5), Math.floor(z));
+      m.setLight(sky / 15, block / 15);
     } else if (light !== null) for (const mat of m.materials ?? []) mat.color?.setScalar(0.25 + 0.8 * light);
   }
 
