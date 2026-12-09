@@ -4501,6 +4501,34 @@
    }
   },
   {
+   "key": "elytres",
+   "kind": "armor",
+   "stack": 1,
+   "elytra": true,
+   "repair": "membrane_engoulevent",
+   "icon": {
+    "shape": "elytres",
+    "color": "#2f6a4c",
+    "spots": "#6a3c8a"
+   },
+   "armor": {
+    "slot": "chest",
+    "defense": 0,
+    "toughness": 0,
+    "durability": 432
+   }
+  },
+  {
+   "key": "membrane_engoulevent",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "membrane_engoulevent",
+    "color": "#b8a8c8",
+    "spots": "#7a6a90"
+   }
+  },
+  {
    "key": "harnais",
    "kind": "material",
    "stack": 1,

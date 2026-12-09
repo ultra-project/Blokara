@@ -62,7 +62,7 @@ export const LOOT = {
   sentinelle: [{ id: 'pierre_taillee', min: 2, max: 5 }, { id: 'pepite_fer', min: 1, max: 4 }],
   bonhomme_givre: [{ id: 'boule_neige', min: 2, max: 8 }, { id: 'baton', min: 0, max: 2 }],
   rodeur: [{ id: 'ficelle', min: 0, max: 2 }, { id: 'eclat_amethyste', min: 0, max: 1 }],
-  engoulevent: [{ id: 'plume', min: 1, max: 3 }, { id: 'cuir', min: 0, max: 1 }],
+  engoulevent: [{ id: 'plume', min: 1, max: 3 }, { id: 'membrane_engoulevent', min: 0, max: 1 }],
   herboriste: [{ id: 'fiole', min: 0, max: 2 }, { id: 'sucre', min: 0, max: 2 }, { id: 'oeil_araignee', min: 0, max: 1 }],
   baudroie: [{ id: 'eclat_recifite', min: 1, max: 2 }, { id: 'morue_crue', min: 0, max: 1 }, { id: 'eponge_mouillee', min: 1, max: 1, chance: 0.2 }],
   momie: [{ id: 'chair_putrefiee', min: 0, max: 2 }, { id: 'ficelle', min: 0, max: 2 }],
@@ -82,7 +82,7 @@ export const LOOT = {
   // Dragons (dimension à venir).
   dragon_braise: [{ id: 'poudre_flambeur', min: 1, max: 3 }, { id: 'os', min: 1, max: 2 }, { id: 'lingot_or', min: 1, max: 1, chance: 0.3 }],
   dragon_givre: [{ id: 'glace_compactee', min: 1, max: 3 }, { id: 'os', min: 1, max: 2 }, { id: 'diamant', min: 1, max: 1, chance: 0.1 }],
-  dragon_tempete: [{ id: 'plume', min: 2, max: 4 }, { id: 'poudre_voltite', min: 1, max: 2 }],
+  dragon_tempete: [{ id: 'plume', min: 2, max: 4 }, { id: 'poudre_voltite', min: 1, max: 2 }, { id: 'elytres', min: 1, max: 1, chance: 0.25 }],
   dragon_obsidienne: [{ id: 'obsidienne', min: 2, max: 4 }, { id: 'eclat_amethyste', min: 1, max: 3 }, { id: 'diamant', min: 1, max: 1, chance: 0.2 }],
   dragon_jade: [{ id: 'emeraude', min: 1, max: 2 }, { id: 'cuir', min: 1, max: 2 }, { id: 'oeil_araignee', min: 0, max: 1 }],
   // Fournaise.
