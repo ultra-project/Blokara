@@ -4967,6 +4967,50 @@
     "color": "#3a3036",
     "spots": "#8ff0b8"
    }
+  },
+  {
+   "key": "carte_tresor",
+   "kind": "gadget",
+   "stack": 16,
+   "explore": "tresor",
+   "icon": {
+    "shape": "carte_explo",
+    "color": "#e2d2a8",
+    "spots": "#b03a2a"
+   }
+  },
+  {
+   "key": "carte_pyramides",
+   "kind": "gadget",
+   "stack": 16,
+   "explore": "pyramide",
+   "icon": {
+    "shape": "carte_explo",
+    "color": "#e2d2a8",
+    "spots": "#c89a3a"
+   }
+  },
+  {
+   "key": "carte_sanctuaires",
+   "kind": "gadget",
+   "stack": 16,
+   "explore": "temple",
+   "icon": {
+    "shape": "carte_explo",
+    "color": "#e2d2a8",
+    "spots": "#a03a5a"
+   }
+  },
+  {
+   "key": "carte_carrieres",
+   "kind": "gadget",
+   "stack": 16,
+   "explore": "carriere",
+   "icon": {
+    "shape": "carte_explo",
+    "color": "#e2d2a8",
+    "spots": "#5a5a62"
+   }
   }
  ]
 }

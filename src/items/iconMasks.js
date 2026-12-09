@@ -1,6 +1,25 @@
 // Masques 16×16 d'objets précis (papier, marteau de juge, armures, nourriture…), même légende que icons.js.
 // k = encre, b = ligne bleue, W = ombre du papier, y/Y = or, l/L = feuillage.
 export const MASKS_OBJETS = {
+  // Carte d'exploration : parchemin roulé aux deux bouts, chemin pointillé et croix (p) de la destination.
+  carte_explo: [
+    '................',
+    '.oooooooooooooo.',
+    'oSWhhhhhhhhhhWSo',
+    'oShhhhhhhhhhhhSo',
+    'oShkhhhhhhhpohSo',
+    'oShhkhhhhhhhphSo',
+    'oShhhhkhhhphhpSo',
+    'oShhhhhhkhhhhhSo',
+    'oShhhhhhhhkhhhSo',
+    'oShhhphphhhkhhSo',
+    'oShhhhphhhhhkhSo',
+    'oShhhphphhhhhhSo',
+    'oShhhhhhhhhhhhSo',
+    'oSWhhhhhhhhhhWSo',
+    '.oooooooooooooo.',
+    '................',
+  ],
   // Motif de bannière (silhouette de secours ; l'icône réelle est dessinée par patternIcons.js).
   motif_banniere: [
     '................',
