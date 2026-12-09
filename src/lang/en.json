@@ -928,5 +928,10 @@
  "item.bateau_cerisier": "Cherry Boat",
  "item.bateau_erable": "Maple Boat",
  "item.bateau_saule": "Willow Boat",
- "item.bateau_sylvelune": "Moonwood Boat"
+ "item.bateau_sylvelune": "Moonwood Boat",
+ "mob.dragon_braise": "Ember dragon",
+ "mob.dragon_givre": "Frost dragon",
+ "mob.dragon_tempete": "Storm dragon",
+ "mob.dragon_obsidienne": "Obsidian dragon",
+ "mob.dragon_jade": "Jade dragon"
 }

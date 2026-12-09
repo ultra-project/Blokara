@@ -2517,6 +2517,135 @@ function fouisseur() {
   });
 }
 
+// --- Dragons (dimension à venir) ------------------------------------------------------------------
+// Un même gabarit : corps écailleux, cou dressé, tête cornue à mâchoire articulée, quatre pattes, deux
+// ailes membraneuses en deux pans, queue en quatre segments terminée par une pointe. Designs originaux.
+
+/**
+ * Gabarit de dragon. `o` : { k (échelle), density, pal: { scale, dark, belly, membrane, horn, eye, vein? },
+ * veins (p) → bool (lueur sur le dos), wingSpan (multiplicateur), neck (longueur), hornStyle ('droites',
+ * 'arrière', 'couronne'), spikes (nombre de piques dorsales) }.
+ */
+function dragonModel(o) {
+  const k = o.k;
+  const S = (a) => a.map((v) => v * k);
+  const pal = Object.fromEntries(Object.entries(o.pal).map(([n, v]) => [n, rgb(v)]));
+  const eyeC = glow(o.pal.eye);
+  const veinC = o.pal.vein != null ? glow(o.pal.vein, 0.9) : null;
+  // Écailles : damier décalé assombri, ventre clair, veines lumineuses éventuelles sur le dessus.
+  const hide = (p) => {
+    if (p.face === 'ny' || p.my < (o.bellyY ?? 0) * k) return pal.belly;
+    if (veinC && p.face === 'py' && o.veins?.(p)) return veinC;
+    const row = Math.floor(p.my * 14 / k), col = Math.floor((p.mx + p.mz) * 10 / k + (row % 2) * 0.5);
+    return (row + col) % 3 === 0 ? mix(pal.scale, pal.dark, 0.45) : pal.scale;
+  };
+  const membrane = (p) => (p.i % 4 === 0 ? pal.dark : hash(p.i, p.j, 3, 2011) > 0.9 ? mul(pal.membrane, 0.85) : pal.membrane);
+  const legH = 0.45 * k, legW = 0.18 * k;
+  const [bw, bh, bd] = S([0.7, 0.55, 1.1]);
+  const bodyY = legH + bh / 2 - 0.05 * k;
+  const neckL = (o.neck ?? 0.65) * k, neckW = 0.26 * k;
+  const [hw, hh, hd] = S([0.38, 0.3, 0.5]);
+  const span = 1.1 * k * (o.wingSpan ?? 1), chord = 0.6 * k;
+  const legSpec = { size: [legW, legH, legW], center: [0, -legH / 2, 0], paint: (p) => (p.y < -legH / 2 + 0.06 * k ? pal.horn : hide(p)) };
+  const top = bodyY - bh / 2 + 0.04 * k;
+  const parts = [
+    { name: 'body', size: [bw, bh, bd], pivot: [0, bodyY, 0], paint: hide },
+    { name: 'neck', size: [neckW, neckW, neckL], pivot: [0, bodyY + bh * 0.2, bd / 2 - 0.08 * k], center: [0, 0, neckL / 2], rot: [-0.65, 0, 0], paint: hide },
+    {
+      name: 'head', parent: 'neck', size: [hw, hh, hd], pivot: [0, 0.02 * k, neckL], center: [0, 0.02 * k, hd / 2 - 0.04 * k], rot: [0.65, 0, 0],
+      paint: (p) => {
+        if ((p.face === 'px' || p.face === 'nx') && p.j === 1 && p.z > hd * 0.05 && p.z < hd * 0.3) return eyeC;
+        if (p.face === 'pz' && p.j <= 1 && (p.i === 1 || p.i === p.W - 2)) return pal.dark;   // naseaux
+        return hide(p);
+      },
+    },
+    { name: 'jaw', parent: 'head', size: S([0.32, 0.08, 0.42]), pivot: [0, -hh / 2 + 0.02 * k, 0], center: [0, -0.04 * k, 0.21 * k], paint: (p) => (p.face === 'py' ? rgb(0x5a1a1a) : p.face === 'pz' && p.i % 2 === 0 ? rgb(0xf0ead8) : pal.belly) },
+    { ...legSpec, name: 'legFL', geo: 'leg', pivot: [bw / 2 - legW / 2, top, bd / 2 - 0.16 * k] },
+    { ...legSpec, name: 'legFR', geo: 'leg', pivot: [-bw / 2 + legW / 2, top, bd / 2 - 0.16 * k] },
+    { ...legSpec, name: 'legBL', geo: 'leg', pivot: [bw / 2 - legW / 2, top, -bd / 2 + 0.18 * k] },
+    { ...legSpec, name: 'legBR', geo: 'leg', pivot: [-bw / 2 + legW / 2, top, -bd / 2 + 0.18 * k] },
+    // Ailes : pan intérieur puis pan extérieur (l'extrémité), membrane tendue sur un bras sombre.
+    { name: 'wingL', geo: 'wing', size: [span * 0.55, 0.04 * k, chord], pivot: [bw / 2 - 0.05 * k, bodyY + bh / 2, 0.12 * k], center: [span * 0.275, 0, -chord / 2 + 0.1 * k], paint: membrane },
+    { name: 'wingR', geo: 'wing', size: [span * 0.55, 0.04 * k, chord], pivot: [-bw / 2 + 0.05 * k, bodyY + bh / 2, 0.12 * k], center: [-span * 0.275, 0, -chord / 2 + 0.1 * k] },
+    { name: 'tipL', parent: 'wingL', geo: 'tip', size: [span * 0.45, 0.03 * k, chord * 0.75], pivot: [span * 0.55, 0, 0], center: [span * 0.225, 0, -chord * 0.375 + 0.1 * k], paint: membrane },
+    { name: 'tipR', parent: 'wingR', geo: 'tip', size: [span * 0.45, 0.03 * k, chord * 0.75], pivot: [-span * 0.55, 0, 0], center: [-span * 0.225, 0, -chord * 0.375 + 0.1 * k] },
+  ];
+  // Queue : quatre segments de plus en plus fins, puis une pointe.
+  let parent = null;
+  const segs = [0.3, 0.24, 0.18, 0.13];
+  segs.forEach((w, n) => {
+    const len = 0.38 * k, sw = w * k;
+    parts.push({
+      name: `tail${n}`, parent: parent ?? undefined, size: [sw, sw, len],
+      pivot: parent ? [0, 0, -0.38 * k + 0.02 * k] : [0, bodyY + 0.04 * k, -bd / 2 + 0.04 * k], center: [0, 0, -len / 2],
+      rot: [parent ? 0.08 : 0.25, 0, 0], paint: hide,
+    });
+    parent = `tail${n}`;
+  });
+  parts.push({ name: 'tailTip', parent, size: S([0.24, 0.05, 0.22]), pivot: [0, 0, -0.36 * k], center: [0, 0, -0.1 * k], paint: () => pal.horn });
+  // Cornes.
+  const hornStyle = o.hornStyle ?? 'arriere';
+  const hornRot = hornStyle === 'droites' ? [-0.2, 0, 0.25] : hornStyle === 'couronne' ? [-0.9, 0, 0.5] : [-1.1, 0, 0.18];
+  const hornSize = S(hornStyle === 'couronne' ? [0.06, 0.2, 0.06] : [0.07, 0.26, 0.07]);
+  parts.push({ name: 'hornL', parent: 'head', geo: 'horn', size: hornSize, pivot: [hw * 0.3, hh / 2, 0.02 * k], center: [0, hornSize[1] / 2, 0], rot: hornRot, paint: () => pal.horn });
+  parts.push({ name: 'hornR', parent: 'head', geo: 'horn', size: hornSize, pivot: [-hw * 0.3, hh / 2, 0.02 * k], center: [0, hornSize[1] / 2, 0], rot: [hornRot[0], 0, -hornRot[2]] });
+  if (hornStyle === 'couronne') {
+    parts.push({ name: 'hornM', parent: 'head', geo: 'horn', size: hornSize, pivot: [0, hh / 2, -0.02 * k], center: [0, hornSize[1] / 2, 0], rot: [-1.0, 0, 0] });
+  }
+  // Piques dorsales le long du dos.
+  const n = o.spikes ?? 3;
+  for (let i = 0; i < n; i++) {
+    const z = bd / 2 - 0.2 * k - i * ((bd - 0.3 * k) / Math.max(1, n - 1));
+    parts.push({ name: `spike${i}`, geo: 'spike', size: S([0.05, 0.14, 0.12]), pivot: [0, bodyY + bh / 2, z], center: [0, 0.06 * k, 0], rot: [-0.35, 0, 0], paint: () => pal.horn });
+  }
+  return { kind: 'dragon', density: o.density, legSwing: 0.5, parts };
+}
+
+/** Dragon de braise : écailles rouge sombre veinées de lave, ventre ambré, cornes noires. */
+function dragon_braise() {
+  return dragonModel({
+    k: 1.0, density: 16, neck: 0.7, wingSpan: 1.1, hornStyle: 'arriere', spikes: 4,
+    pal: { scale: 0x7a1e12, dark: 0x3a0e0a, belly: 0xe8a03a, membrane: 0xb8361e, horn: 0x2a1a16, eye: 0xffd23a, vein: 0xff7a1a },
+    veins: (p) => vnoise(p.mx * 7, 0, p.mz * 7, 2101) > 0.66,
+  });
+}
+
+/** Dragon de givre : bleu glacier, ventre blanc, cornes droites d'un blanc de neige, givre scintillant. */
+function dragon_givre() {
+  return dragonModel({
+    k: 1.2, density: 13, neck: 0.75, wingSpan: 0.9, hornStyle: 'droites', spikes: 4,
+    pal: { scale: 0x9fd4ec, dark: 0x5a8ab0, belly: 0xeaf6fc, membrane: 0xc8eaf8, horn: 0xf4fbff, eye: 0x4ae0ff, vein: 0xe8fbff },
+    veins: (p) => hash(Math.round(p.mx * 20), 0, Math.round(p.mz * 20), 2111) > 0.9,
+  });
+}
+
+/** Dragon des tempêtes : wyverne gris d'orage aux très grandes ailes, éclairs bleutés le long du dos. */
+function dragon_tempete() {
+  return dragonModel({
+    k: 0.7, density: 22, neck: 0.85, wingSpan: 1.9, hornStyle: 'arriere', spikes: 2,
+    pal: { scale: 0x3a4a6a, dark: 0x1e2638, belly: 0x8a9ab8, membrane: 0x5a6a9a, horn: 0xd8dce8, eye: 0xf8f06a, vein: 0xa8e0ff },
+    veins: (p) => Math.abs(Math.sin(p.mz * 14) * 0.08 - p.mx) < 0.025,
+  });
+}
+
+/** Dragon d'obsidienne : colosse noir violacé, veines d'améthyste lumineuses, couronne de cornes. */
+function dragon_obsidienne() {
+  return dragonModel({
+    k: 1.6, density: 10, neck: 0.6, wingSpan: 0.8, hornStyle: 'couronne', spikes: 5,
+    pal: { scale: 0x241e2e, dark: 0x120e18, belly: 0x4a3e5a, membrane: 0x3a2a4a, horn: 0x8a5ac8, eye: 0xc87aff, vein: 0xb070ff },
+    veins: (p) => Math.abs(vnoise(p.mx * 4, 0, p.mz * 4, 2121) - 0.5) < 0.04,
+  });
+}
+
+/** Dragon de jade : petit dragon vert vif tacheté de jaune venimeux, cornes sombres. */
+function dragon_jade() {
+  return dragonModel({
+    k: 0.7, density: 22, neck: 0.65, wingSpan: 0.8, hornStyle: 'droites', spikes: 3,
+    pal: { scale: 0x2e8a4a, dark: 0x1a5a30, belly: 0xd8e07a, membrane: 0x6ac88a, horn: 0x1e2a1e, eye: 0xd8ff3a, vein: 0xb8f03a },
+    veins: (p) => vnoise(p.mx * 12, 0, p.mz * 12, 2131) > 0.72,
+  });
+}
+
 // --- Véhicules (bateaux, wagonnet) ----------------------------------------------------------------
 // L'avant est vers +Z (comme les créatures : yaw = atan2(dx, dz)).
 
@@ -2596,6 +2725,7 @@ const DEFS = {
   beluga, orque, baleine, requin, raie, meduse, pieuvre, hippocampe, crabe, phoque,
   momie, noye, squelette_givre, sentinelle, bonhomme_givre, rodeur, herboriste, brigand, engoulevent, baudroie,
   lucine, fouisseur,
+  dragon_braise, dragon_givre, dragon_tempete, dragon_obsidienne, dragon_jade,
   bateau, wagonnet,
   groinard, groinard_zombifie, sanglier_ardent, flambeur, squelette_fletri, cube_magma, spectre, arpenteur, boule_feu,
   juge, avocat, greffier, gendarme, agent_antiterroriste, citoyen, vice_de_procedure, pile_de_dossiers, boulette_papier,
@@ -2977,6 +3107,33 @@ export function animateModel(model, s) {
       P.body.rotation.x = Math.sin(s.time * 1.7) * 0.08 - hit * 0.7;
       P.body.position.y = P.body.userData.pos[1] + Math.sin(s.time * 3) * 0.05;
       P.flap.rotation.x = P.flap.userData.rest[0] + Math.sin(s.time * 9) * 0.25;
+      break;
+    }
+    case 'dragon': {
+      // Dragons : pattes repliées et ailes qui battent en vol ; au sol, ailes rabattues le long du dos.
+      const fly = s.flying || s.airborne;
+      const tuck = s.flying ? 0.9 : 0;
+      P.legFL.rotation.x = swing * (1 - tuck) + tuck * 0.6; P.legBR.rotation.x = swing * (1 - tuck) + tuck * 0.9;
+      P.legFR.rotation.x = -swing * (1 - tuck) + tuck * 0.6; P.legBL.rotation.x = -swing * (1 - tuck) + tuck * 0.9;
+      if (fly) {
+        const f = Math.sin(s.time * (s.flying ? 7 : 12));
+        P.wingL.rotation.set(0, 0, 0.15 + f * 0.75); P.wingR.rotation.set(0, 0, -0.15 - f * 0.75);
+        P.tipL.rotation.z = 0.1 + f * 0.45; P.tipR.rotation.z = -0.1 - f * 0.45;
+      } else {
+        const breathe = Math.sin(s.time * 1.4) * 0.04;
+        P.wingL.rotation.set(0, 1.2, 0.75 + breathe); P.wingR.rotation.set(0, -1.2, -0.75 - breathe);
+        P.tipL.rotation.z = -1.2; P.tipR.rotation.z = 1.2;
+      }
+      if (P.body) P.body.position.y = P.body.userData.pos[1] + (s.flying ? Math.sin(s.time * 7 + 1) * 0.04 : 0);
+      // Gueule qui s'ouvre pour mordre ou avant de cracher du feu ; coup de tête en avant.
+      const open = Math.max(hit, Math.min(1, (s.charge ?? 0) * 1.5));
+      P.jaw.rotation.x = open * 0.55;
+      if (P.neck) P.neck.rotation.x = P.neck.userData.rest[0] + hit * 0.35;
+      for (let k = 0; k < 4; k++) {
+        const t = P[`tail${k}`];
+        t.rotation.y = Math.sin(s.time * 2.2 - k * 0.7) * (0.12 + 0.05 * k) + swing * 0.15;
+        t.rotation.x = t.userData.rest[0] + (s.flying ? -0.1 : 0);
+      }
       break;
     }
     case 'golem': {

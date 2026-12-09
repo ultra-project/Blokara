@@ -61,6 +61,12 @@ export const LOOT = {
   brigand: [{ id: 'fleche', min: 0, max: 2 }, { id: 'pain', min: 0, max: 1 }, { id: 'emeraude', min: 1, max: 1, chance: 0.1 }],
   lucine: [],
   fouisseur: [{ id: 'cuir', min: 0, max: 2 }, { id: 'graines_citrouille', min: 0, max: 2 }],
+  // Dragons (dimension à venir).
+  dragon_braise: [{ id: 'poudre_flambeur', min: 1, max: 3 }, { id: 'os', min: 1, max: 2 }, { id: 'lingot_or', min: 1, max: 1, chance: 0.3 }],
+  dragon_givre: [{ id: 'glace_compactee', min: 1, max: 3 }, { id: 'os', min: 1, max: 2 }, { id: 'diamant', min: 1, max: 1, chance: 0.1 }],
+  dragon_tempete: [{ id: 'plume', min: 2, max: 4 }, { id: 'poudre_voltite', min: 1, max: 2 }],
+  dragon_obsidienne: [{ id: 'obsidienne', min: 2, max: 4 }, { id: 'eclat_amethyste', min: 1, max: 3 }, { id: 'diamant', min: 1, max: 1, chance: 0.2 }],
+  dragon_jade: [{ id: 'emeraude', min: 1, max: 2 }, { id: 'cuir', min: 1, max: 2 }, { id: 'oeil_araignee', min: 0, max: 1 }],
   // Fournaise.
   groinard: [{ id: 'epee_or', min: 1, max: 1, chance: 0.085 }],
   groinard_zombifie: [
