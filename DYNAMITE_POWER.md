@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Mob.js"
+community: "dynamite.test.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/dynamitetestjs
 ---
 
 # DYNAMITE_POWER
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

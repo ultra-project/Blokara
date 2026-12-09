@@ -1,29 +1,21 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "offline.js"
-location: "L231"
+community: "EntityManager"
+location: "L169"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/offlinejs
+  - community/EntityManager
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[fireSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_5]] - `calls` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-render()]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_41]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/offlinejs
+#graphify/code #graphify/INFERRED #community/EntityManager

@@ -9,7 +9,7 @@ members: 86
 
 ## Members
 - [[dot-archeoFound()]] - code - src/render/particles.js
-- [[dot-arrowEffect()_1]] - code - src/render/particles.js
+- [[dot-arrowEffect()]] - code - src/render/particles.js
 - [[dot-arrowTrail()]] - code - src/render/particles.js
 - [[dot-blockBreak()]] - code - src/render/particles.js
 - [[dot-blockHit()]] - code - src/render/particles.js
@@ -21,10 +21,10 @@ members: 86
 - [[dot-castStart()]] - code - src/render/particles.js
 - [[dot-casting()]] - code - src/render/particles.js
 - [[dot-chip()]] - code - src/render/particles.js
-- [[dot-clear()_6]] - code - src/render/particles.js
-- [[dot-constructor()_78]] - code - src/render/particles.js
-- [[dot-constructor()_79]] - code - src/render/particles.js
-- [[dot-count()_3]] - code - src/render/particles.js
+- [[dot-clear()_7]] - code - src/render/particles.js
+- [[dot-constructor()_83]] - code - src/render/particles.js
+- [[dot-constructor()_84]] - code - src/render/particles.js
+- [[dot-count()_1]] - code - src/render/particles.js
 - [[dot-curePulse()]] - code - src/render/particles.js
 - [[dot-cured()]] - code - src/render/particles.js
 - [[dot-curing()]] - code - src/render/particles.js
@@ -46,7 +46,7 @@ members: 86
 - [[dot-glowMote()]] - code - src/render/particles.js
 - [[dot-hearts()]] - code - src/render/particles.js
 - [[dot-hornWave()]] - code - src/render/particles.js
-- [[dot-ignite()_1]] - code - src/render/particles.js
+- [[dot-ignite()]] - code - src/render/particles.js
 - [[dot-inkCloud()]] - code - src/render/particles.js
 - [[dot-kill()]] - code - src/render/particles.js
 - [[dot-laserCharge()]] - code - src/render/particles.js
@@ -83,8 +83,8 @@ members: 86
 - [[dot-tradeLevelUp()]] - code - src/render/particles.js
 - [[dot-traderArrive()]] - code - src/render/particles.js
 - [[dot-traderVanish()]] - code - src/render/particles.js
-- [[dot-update()_20]] - code - src/render/particles.js
-- [[dot-update()_21]] - code - src/render/particles.js
+- [[dot-update()_18]] - code - src/render/particles.js
+- [[dot-update()_19]] - code - src/render/particles.js
 - [[dot-vexFade()]] - code - src/render/particles.js
 - [[dot-vexSummoned()]] - code - src/render/particles.js
 - [[dot-vexTrail()]] - code - src/render/particles.js
@@ -104,12 +104,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_enchantTable.js]]
-- 2 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_audioindex.js]]
+- 4 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_portalOpening.js]]
 
 ## Top bridge nodes
-- [[ParticleSystem]] - degree 85, connects to 4 communities
+- [[ParticleSystem]] - degree 85, connects to 3 communities
 - [[ParticlePool]] - degree 8, connects to 2 communities
 - [[rnd()_5]] - degree 72, connects to 1 community
 - [[hexRgb()]] - degree 6, connects to 1 community

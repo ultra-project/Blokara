@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-step()_2]] - `calls` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
 - [[easeInOut()_1]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]
 - [[phase()_1]] - `calls` [EXTRACTED]

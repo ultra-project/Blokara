@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blocs.js"
+community: "blocs.test.js"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocsjs
+  - community/blocstestjs
 ---
 
 # currentWorld()
@@ -18,4 +18,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocsjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "blockIndex"
-location: "L26"
+community: "Chunk"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Chunk
 ---
 
 # makeWorld()
@@ -19,7 +19,7 @@ tags:
 - [[World]] - `calls` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 - [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Chunk

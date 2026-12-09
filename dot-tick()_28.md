@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ChaseGoal"
-location: "L17"
+community: "FollowPartnerGoal"
+location: "L893"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/FollowPartnerGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-begin()]] - `calls` [EXTRACTED]
-- [[dot-release()_1]] - `calls` [EXTRACTED]
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal

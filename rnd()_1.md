@@ -1,8 +1,8 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
 community: "enchantTable.js"
-location: "L33"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,8 @@ tags:
 # rnd()
 
 ## Connections
-- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
-- [[dot-updateBurst()]] - `calls` [EXTRACTED]
-- [[enchantTable.js]] - `contains` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[waterfalls.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

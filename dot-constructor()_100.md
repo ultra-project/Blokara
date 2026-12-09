@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/world/Chunk.js"
 type: "code"
-community: "BlockAnimations"
-location: "L73"
+community: "Chunk"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockAnimations
+  - community/Chunk
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockAnimations
+#graphify/code #graphify/EXTRACTED #community/Chunk

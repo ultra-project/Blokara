@@ -1,26 +1,19 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "Player"
-location: "L284"
+community: "introWater.js"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/introWaterjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-applyInput()]] - `calls` [EXTRACTED]
-- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-ride()]] - `calls` [EXTRACTED]
-- [[dot-update()_23]] - `calls` [EXTRACTED]
-- [[dot-updateActions()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()]] - `calls` [EXTRACTED]
-- [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
-- [[dot-updateTarget()]] - `calls` [EXTRACTED]
-- [[dot-updateVitals()]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-surface()]] - `calls` [EXTRACTED]
+- [[WaterSim]] - `method` [EXTRACTED]
+- [[clamp01()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

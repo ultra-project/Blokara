@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[DEEP_ORE]] - `contains` [EXTRACTED]
-- [[DIRS_2]] - `contains` [EXTRACTED]
+- [[DIRS_1]] - `contains` [EXTRACTED]
 - [[DUNGEON_REGION]] - `contains` [EXTRACTED]
 - [[MINE_EXTENT]] - `contains` [EXTRACTED]
 - [[MINE_REGION]] - `contains` [EXTRACTED]

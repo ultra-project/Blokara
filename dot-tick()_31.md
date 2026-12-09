@@ -1,19 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ChaseGoal"
-location: "L539"
+community: "StriderGoal"
+location: "L852"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/StriderGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
-- [[heightOf()]] - `calls` [EXTRACTED]
-- [[widthOf()]] - `calls` [EXTRACTED]
+- [[dot-pick()_3]] - `calls` [EXTRACTED]
+- [[StriderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/StriderGoal

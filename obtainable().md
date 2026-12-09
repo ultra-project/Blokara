@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "obtention.test.js"
+community: "elise-entities.test.js"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/elise-entitiestestjs
 ---
 
 # obtainable()
@@ -15,4 +15,4 @@ tags:
 - [[isShearable()]] - `calls` [EXTRACTED]
 - [[obtention.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

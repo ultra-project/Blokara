@@ -1,19 +1,24 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "attelage.js"
-location: "L7"
+community: "InventoryScreen"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/InventoryScreen
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_5]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-fit()]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[dot-paintOver()]] - `calls` [EXTRACTED]
+- [[dot-placeBook()]] - `calls` [EXTRACTED]
+- [[dot-renderFooter()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `calls` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

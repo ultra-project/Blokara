@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "obtention.test.js"
+community: "elise-entities.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/elise-entitiestestjs
 ---
 
 # loot.js
@@ -36,4 +36,4 @@ tags:
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[woolItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

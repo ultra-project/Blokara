@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Goal"
-location: "L707"
+community: "keybinds.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/keybindsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BarterGoal]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-read()]] - `calls` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
+- [[createRoot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

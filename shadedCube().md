@@ -12,7 +12,7 @@ tags:
 # shadedCube()
 
 ## Connections
-- [[dot-constructor()_29]] - `calls` [EXTRACTED]
+- [[dot-constructor()_54]] - `calls` [EXTRACTED]
 - [[treeFall.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/treeFalljs

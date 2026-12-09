@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "isSolid"
+community: "items.js"
 location: "L77"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/isSolid
+  - community/itemsjs
 ---
 
 # .getBlock()
@@ -18,8 +18,8 @@ tags:
 - [[dot-key()_1]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[key()_2]] - `calls` [INFERRED]
-- [[key()_3]] - `calls` [INFERRED]
+- [[key()]] - `calls` [INFERRED]
+- [[key()_1]] - `calls` [INFERRED]
 - [[keyAt()]] - `calls` [INFERRED]
 - [[levelAt()]] - `calls` [INFERRED]
 - [[st()]] - `calls` [INFERRED]
@@ -31,4 +31,4 @@ tags:
 - [[use()_2]] - `calls` [INFERRED]
 - [[use()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/isSolid
+#graphify/code #graphify/INFERRED #community/itemsjs

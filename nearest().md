@@ -1,12 +1,12 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "BLOCK"
+community: "constants.js"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/constantsjs
 ---
 
 # nearest()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[asie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/constantsjs

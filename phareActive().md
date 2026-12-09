@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocs.js"
+community: "blocs.test.js"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocsjs
+  - community/blocstestjs
 ---
 
 # phareActive()
@@ -17,4 +17,4 @@ tags:
 - [[inventes.test.js]] - `imports` [EXTRACTED]
 - [[phareTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocsjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

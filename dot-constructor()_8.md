@@ -1,24 +1,17 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Keybinds"
-location: "L51"
+community: "ai.js"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-close()]] - `calls` [EXTRACTED]
-- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-onInput()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
-- [[loadOptions()]] - `calls` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[IdleLookGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/aijs

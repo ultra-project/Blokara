@@ -1,17 +1,18 @@
 ---
-source_file: "tests/voltite-machines.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "BLOCK"
-location: "L58"
+community: "elise-entities.test.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/elise-entitiestestjs
 ---
 
 # run()
 
 ## Connections
-- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_41]] - `calls` [INFERRED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

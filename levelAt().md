@@ -1,20 +1,20 @@
 ---
 source_file: "tests/simulation.test.js"
 type: "code"
-community: "BLOCK"
+community: "simulation-hooks.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/simulation-hooksjs
 ---
 
 # levelAt()
 
 ## Connections
 - [[dot-getBlock()]] - `calls` [INFERRED]
-- [[isWater()]] - `calls` [EXTRACTED]
+- [[isWater()_2]] - `calls` [EXTRACTED]
 - [[simulation.test.js]] - `contains` [EXTRACTED]
 - [[stateOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Goal"
+community: "ai.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/aijs
 ---
 
 # Goal
 
 ## Connections
-- [[dot-canContinue()_21]] - `method` [EXTRACTED]
-- [[dot-canStart()_26]] - `method` [EXTRACTED]
-- [[dot-constructor()_87]] - `method` [EXTRACTED]
-- [[dot-start()_28]] - `method` [EXTRACTED]
-- [[dot-stop()_27]] - `method` [EXTRACTED]
-- [[dot-tick()_37]] - `method` [EXTRACTED]
+- [[dot-canContinue()_2]] - `method` [EXTRACTED]
+- [[dot-canStart()_5]] - `method` [EXTRACTED]
+- [[dot-constructor()_6]] - `method` [EXTRACTED]
+- [[dot-start()_5]] - `method` [EXTRACTED]
+- [[dot-stop()_6]] - `method` [EXTRACTED]
+- [[dot-tick()_5]] - `method` [EXTRACTED]
 - [[AvoidPlayerGoal]] - `inherits` [EXTRACTED]
 - [[BarterGoal]] - `inherits` [EXTRACTED]
 - [[BossGoal]] - `inherits` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[ai-inventees.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/aijs

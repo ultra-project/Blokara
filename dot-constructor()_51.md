@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "Sheet"
-location: "L105"
+community: "enchantTable.js"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/enchantTablejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

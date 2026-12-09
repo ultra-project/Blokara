@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "events.js"
+community: "getItem"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/getItem
 ---
 
 # takeArrow()
@@ -17,4 +17,4 @@ tags:
 - [[tir.js]] - `contains` [EXTRACTED]
 - [[updateDrawing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/getItem

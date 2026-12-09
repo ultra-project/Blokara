@@ -1,21 +1,18 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "t"
-location: "L66"
+community: "ParticleSystem"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/ParticleSystem
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_7]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".spawnNether"
+community: "EntityManager.js"
 location: "L1450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnNether
+  - community/EntityManagerjs
 ---
 
 # .biomeAt()
@@ -19,4 +19,4 @@ tags:
 - [[dot-spawnShoal()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnNether
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

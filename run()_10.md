@@ -1,18 +1,18 @@
 ---
-source_file: "tests/transport.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: ".tick"
-location: "L59"
+community: "EntityManager"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_2]] - `calls` [INFERRED]
-- [[transport.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_41]] - `calls` [INFERRED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/EntityManager

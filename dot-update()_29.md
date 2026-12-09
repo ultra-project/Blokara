@@ -1,28 +1,19 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "PlayerView"
-location: "L288"
+community: "ChestAnimations"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/ChestAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
-- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
-- [[dot-startSwing()]] - `calls` [EXTRACTED]
-- [[dot-updateCamera()_1]] - `calls` [EXTRACTED]
-- [[dot-updateHand()]] - `calls` [EXTRACTED]
-- [[dot-updateModel()]] - `calls` [EXTRACTED]
-- [[dot-updatePose()]] - `calls` [EXTRACTED]
-- [[PlayerView]] - `method` [EXTRACTED]
-- [[ease()]] - `calls` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
-- [[impactTime()]] - `calls` [EXTRACTED]
-- [[isEnchanted()]] - `calls` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

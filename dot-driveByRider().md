@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "GoalSelector"
+community: ".think"
 location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GoalSelector
+  - community/think
 ---
 
 # .driveByRider()
@@ -17,4 +17,4 @@ tags:
 - [[dot-think()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GoalSelector
+#graphify/code #graphify/EXTRACTED #community/think

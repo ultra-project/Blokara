@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseCity.js"
 type: "code"
-community: "EliseCity.js"
+community: "EliseGenerator.js"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseCityjs
+  - community/EliseGeneratorjs
 ---
 
 # FACADES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EliseCity.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseCityjs
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs

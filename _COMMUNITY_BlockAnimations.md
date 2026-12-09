@@ -8,9 +8,9 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[dot-clear()_7]] - code - src/render/blockAnimations.js
-- [[dot-constructor()_100]] - code - src/render/blockAnimations.js
-- [[dot-count()_4]] - code - src/render/blockAnimations.js
+- [[dot-clear()_8]] - code - src/render/blockAnimations.js
+- [[dot-constructor()_101]] - code - src/render/blockAnimations.js
+- [[dot-count()_3]] - code - src/render/blockAnimations.js
 - [[dot-dropMesh()]] - code - src/render/blockAnimations.js
 - [[dot-finishPop()]] - code - src/render/blockAnimations.js
 - [[dot-land()]] - code - src/render/blockAnimations.js
@@ -22,9 +22,9 @@ members: 22
 - [[dot-onFall()]] - code - src/render/blockAnimations.js
 - [[dot-onPlace()]] - code - src/render/blockAnimations.js
 - [[dot-onSettle()]] - code - src/render/blockAnimations.js
-- [[dot-place()_3]] - code - src/render/blockAnimations.js
+- [[dot-place()_4]] - code - src/render/blockAnimations.js
 - [[dot-pushPop()]] - code - src/render/blockAnimations.js
-- [[dot-update()_27]] - code - src/render/blockAnimations.js
+- [[dot-update()_28]] - code - src/render/blockAnimations.js
 - [[dot-updateFalling()]] - code - src/render/blockAnimations.js
 - [[dot-updatePops()]] - code - src/render/blockAnimations.js
 - [[BlockAnimations]] - code - src/render/blockAnimations.js
@@ -47,5 +47,5 @@ SORT file.name ASC
 - [[BlockAnimations]] - degree 23, connects to 2 communities
 - [[animatable()]] - degree 6, connects to 2 communities
 - [[dot-updatePops()]] - degree 7, connects to 1 community
-- [[dot-place()_3]] - degree 4, connects to 1 community
-- [[dot-update()_27]] - degree 4, connects to 1 community
+- [[dot-place()_4]] - degree 4, connects to 1 community
+- [[dot-update()_28]] - degree 4, connects to 1 community

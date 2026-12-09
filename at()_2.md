@@ -1,12 +1,12 @@
 ---
 source_file: "tests/carrieres.test.js"
 type: "code"
-community: "TerrainGenerator.js"
+community: "blockIndex"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGeneratorjs
+  - community/blockIndex
 ---
 
 # at()
@@ -17,4 +17,4 @@ tags:
 - [[chunk()_3]] - `calls` [EXTRACTED]
 - [[key()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

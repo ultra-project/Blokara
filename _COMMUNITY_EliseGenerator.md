@@ -1,24 +1,28 @@
 ---
 type: community
-members: 22
+members: 29
 ---
 
 # EliseGenerator
 
-**Members:** 22 nodes
+**Members:** 29 nodes
 
 ## Members
 - [[dot-archiveColumn()]] - code - src/world/EliseGenerator.js
 - [[dot-buildingColumn()]] - code - src/world/EliseGenerator.js
-- [[dot-chestsInChunk()_1]] - code - src/world/EliseGenerator.js
-- [[dot-constructor()_101]] - code - src/world/EliseGenerator.js
+- [[dot-chestsInChunk()]] - code - src/world/EliseGenerator.js
+- [[dot-cityColumn()]] - code - src/world/EliseGenerator.js
+- [[dot-constructor()_88]] - code - src/world/EliseGenerator.js
 - [[dot-courtroom()]] - code - src/world/EliseGenerator.js
 - [[dot-fillChunk()_2]] - code - src/world/EliseGenerator.js
 - [[dot-getBiome()_2]] - code - src/world/EliseGenerator.js
 - [[dot-getBiome3D()_2]] - code - src/world/EliseGenerator.js
 - [[dot-getHeight()_2]] - code - src/world/EliseGenerator.js
 - [[dot-houseColumn()]] - code - src/world/EliseGenerator.js
+- [[dot-inscription()]] - code - src/world/EliseGenerator.js
+- [[dot-institutionTower()]] - code - src/world/EliseGenerator.js
 - [[dot-isChimney()]] - code - src/world/EliseGenerator.js
+- [[dot-landmarkColumn()]] - code - src/world/EliseGenerator.js
 - [[dot-monument()]] - code - src/world/EliseGenerator.js
 - [[dot-onPath()]] - code - src/world/EliseGenerator.js
 - [[dot-oreAt()]] - code - src/world/EliseGenerator.js
@@ -26,10 +30,13 @@ members: 22
 - [[dot-parkColumn()]] - code - src/world/EliseGenerator.js
 - [[dot-parkLamp()]] - code - src/world/EliseGenerator.js
 - [[dot-parkTree()]] - code - src/world/EliseGenerator.js
+- [[dot-plotOf()]] - code - src/world/EliseGenerator.js
 - [[dot-stairColumn()]] - code - src/world/EliseGenerator.js
 - [[EliseGenerator]] - code - src/world/EliseGenerator.js
 - [[hash3()]] - code - src/world/EliseGenerator.js
 - [[reader()]] - code - tests/elise-defis.test.js
+- [[textPixel()]] - code - src/world/EliseGenerator.js
+- [[textWidth()]] - code - src/world/EliseGenerator.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,19 +46,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_dot-cityColumn]]
-- 5 edges to [[_COMMUNITY_dot-landmarkColumn]]
-- 3 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 3 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_obtention.test.js]]
-- 2 edges to [[_COMMUNITY_elise-ville.test.js]]
+- 12 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 5 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_constants.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_blockIndex]]
 - 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes
-- [[EliseGenerator]] - degree 29, connects to 6 communities
-- [[dot-fillChunk()_2]] - degree 7, connects to 3 communities
-- [[dot-archiveColumn()]] - degree 4, connects to 2 communities
+- [[EliseGenerator]] - degree 29, connects to 3 communities
+- [[dot-fillChunk()_2]] - degree 7, connects to 2 communities
+- [[dot-plotOf()]] - degree 7, connects to 2 communities
 - [[reader()]] - degree 3, connects to 2 communities
-- [[dot-parkColumn()]] - degree 7, connects to 1 community
+- [[dot-cityColumn()]] - degree 7, connects to 1 community

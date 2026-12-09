@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ChaseGoal"
+community: "ai.js"
 location: "L472"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/aijs
 ---
 
 # RangedGoal
 
 ## Connections
-- [[dot-constructor()_73]] - `method` [EXTRACTED]
-- [[dot-start()_22]] - `method` [EXTRACTED]
-- [[dot-tick()_30]] - `method` [EXTRACTED]
+- [[dot-constructor()_17]] - `method` [EXTRACTED]
+- [[dot-start()_12]] - `method` [EXTRACTED]
+- [[dot-tick()_17]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/aijs

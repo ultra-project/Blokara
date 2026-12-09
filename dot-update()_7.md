@@ -1,20 +1,24 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/treeFall.js"
 type: "code"
-community: "enchantTable.js"
-location: "L63"
+community: "treeFall.js"
+location: "L594"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/treeFalljs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[dot-refresh()]] - `calls` [EXTRACTED]
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-startShatter()]] - `calls` [EXTRACTED]
+- [[dot-updateFall()]] - `calls` [EXTRACTED]
+- [[dot-updateFrags()]] - `calls` [EXTRACTED]
+- [[dot-updateShatter()]] - `calls` [EXTRACTED]
+- [[dot-updateShrink()]] - `calls` [EXTRACTED]
+- [[TreeFalls]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/treeFalljs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "ChestAnimations"
-location: "L240"
+community: "spritePixels"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/spritePixels

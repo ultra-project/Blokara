@@ -12,12 +12,12 @@ tags:
 # MusicDirector
 
 ## Connections
-- [[dot-constructor()_69]] - `method` [EXTRACTED]
+- [[dot-constructor()_87]] - `method` [EXTRACTED]
 - [[dot-ensureBus()]] - `method` [EXTRACTED]
 - [[dot-moodFor()]] - `method` [EXTRACTED]
 - [[dot-play()_1]] - `method` [EXTRACTED]
-- [[dot-stop()_18]] - `method` [EXTRACTED]
-- [[dot-update()_17]] - `method` [EXTRACTED]
+- [[dot-stop()_28]] - `method` [EXTRACTED]
+- [[dot-update()_22]] - `method` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]

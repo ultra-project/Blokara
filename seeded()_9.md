@@ -1,18 +1,18 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "src/gameplay/commerce.js"
 type: "code"
-community: "Mob.js"
-location: "L31"
+community: "commerce.js"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/commercejs
 ---
 
 # seeded()
 
 ## Connections
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[setup()_3]] - `calls` [EXTRACTED]
+- [[commerce.js]] - `contains` [EXTRACTED]
+- [[offersFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/commercejs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "mobilier.js"
+community: "events.js"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/eventsjs
 ---
 
 # box()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mobilier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

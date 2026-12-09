@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "t"
-location: "L10"
+community: "ParticleSystem"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/ParticleSystem
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[SignEditor]] - `method` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

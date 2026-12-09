@@ -2,7 +2,7 @@
 source_file: ".github/workflows/pages.yml"
 type: "code"
 community: "pages.yml"
-location: "L40"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # name
 
 ## Connections
-- [[environment]] - `contains` [EXTRACTED]
+- [[pages.yml]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pagesyml

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: ".spawnNether"
+community: "EntityManager.js"
 location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnNether
+  - community/EntityManagerjs
 ---
 
 # lavaSurfaceY()
@@ -16,4 +16,4 @@ tags:
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnNether
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

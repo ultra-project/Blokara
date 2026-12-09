@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".interact"
+community: "EntityManager"
 location: "L932"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/interact
+  - community/EntityManager
 ---
 
 # .finishBarter()
@@ -17,4 +17,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[rollBarter()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/interact
+#graphify/code #graphify/EXTRACTED #community/EntityManager

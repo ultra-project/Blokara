@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "GoalSelector"
+community: ".think"
 location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GoalSelector
+  - community/think
 ---
 
 # .think()
@@ -15,7 +15,7 @@ tags:
 - [[dot-driveByRider()]] - `calls` [EXTRACTED]
 - [[dot-followPath()]] - `calls` [EXTRACTED]
 - [[dot-sense()]] - `calls` [EXTRACTED]
-- [[dot-tick()_3]] - `calls` [INFERRED]
+- [[dot-tick()_22]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GoalSelector
+#graphify/code #graphify/EXTRACTED #community/think

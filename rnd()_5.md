@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-archeoFound()]] - `calls` [EXTRACTED]
-- [[dot-arrowEffect()_1]] - `calls` [EXTRACTED]
+- [[dot-arrowEffect()]] - `calls` [EXTRACTED]
 - [[dot-arrowTrail()]] - `calls` [EXTRACTED]
 - [[dot-blockBreak()]] - `calls` [EXTRACTED]
 - [[dot-blockHit()]] - `calls` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[dot-glowMote()]] - `calls` [EXTRACTED]
 - [[dot-hearts()]] - `calls` [EXTRACTED]
 - [[dot-hornWave()]] - `calls` [EXTRACTED]
-- [[dot-ignite()_1]] - `calls` [EXTRACTED]
+- [[dot-ignite()]] - `calls` [EXTRACTED]
 - [[dot-inkCloud()]] - `calls` [EXTRACTED]
 - [[dot-laserCharge()]] - `calls` [EXTRACTED]
 - [[dot-laserFire()]] - `calls` [EXTRACTED]

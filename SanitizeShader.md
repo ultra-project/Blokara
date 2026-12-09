@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/PostFX.js"
 type: "code"
-community: "PostFX"
+community: "three"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/three
 ---
 
 # SanitizeShader
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PostFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/three

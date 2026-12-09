@@ -1,22 +1,22 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "buildChunkMesh"
-location: "L1116"
+community: "mesher.js"
+location: "L1118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/mesherjs
 ---
 
 # pushLiquid()
 
 ## Connections
-- [[at()_1]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[cornerLight()]] - `calls` [EXTRACTED]
-- [[lightAt()]] - `calls` [EXTRACTED]
+- [[lightAt()_1]] - `calls` [EXTRACTED]
 - [[liquidCorner()]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/mesherjs

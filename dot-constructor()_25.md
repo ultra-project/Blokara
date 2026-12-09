@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "Body"
-location: "L18"
+community: "ItemPreview"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Body
+  - community/ItemPreview
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Body
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

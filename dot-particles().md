@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".interact"
+community: "EntityManager"
 location: "L765"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/interact
+  - community/EntityManager
 ---
 
 # .particles()
@@ -20,4 +20,4 @@ tags:
 - [[dot-summonMinions()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/interact
+#graphify/code #graphify/EXTRACTED #community/EntityManager

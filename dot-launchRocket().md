@@ -12,7 +12,7 @@ tags:
 # .launchRocket()
 
 ## Connections
-- [[dot-constructor()_6]] - `calls` [EXTRACTED]
+- [[dot-constructor()_23]] - `calls` [EXTRACTED]
 - [[dot-mesh()]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
 

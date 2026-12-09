@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[buildModel()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[pixelTexture()_1]] - `calls` [EXTRACTED]
+- [[pixelTexture()]] - `calls` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 - [[warmObjects.js]] - `contains` [EXTRACTED]
 

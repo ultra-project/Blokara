@@ -12,26 +12,26 @@ tags:
 # EnchantTables
 
 ## Connections
-- [[dot-acquire()]] - `method` [EXTRACTED]
+- [[dot-acquire()_1]] - `method` [EXTRACTED]
 - [[dot-bookPoint()]] - `method` [EXTRACTED]
 - [[dot-buildRig()]] - `method` [EXTRACTED]
-- [[dot-constructor()_14]] - `method` [EXTRACTED]
-- [[dot-dispose()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_51]] - `method` [EXTRACTED]
+- [[dot-dispose()_1]] - `method` [EXTRACTED]
 - [[dot-emitAmbient()]] - `method` [EXTRACTED]
 - [[dot-enchant()]] - `method` [EXTRACTED]
 - [[dot-lightAt()]] - `method` [EXTRACTED]
 - [[dot-note()]] - `method` [EXTRACTED]
-- [[dot-release()]] - `method` [EXTRACTED]
+- [[dot-release()_1]] - `method` [EXTRACTED]
 - [[dot-runeTo()]] - `method` [EXTRACTED]
 - [[dot-stepScan()]] - `method` [EXTRACTED]
 - [[dot-syncRigs()]] - `method` [EXTRACTED]
-- [[dot-update()_6]] - `method` [EXTRACTED]
+- [[dot-update()_5]] - `method` [EXTRACTED]
 - [[dot-updateBurst()]] - `method` [EXTRACTED]
 - [[dot-updateRig()]] - `method` [EXTRACTED]
-- [[dot-warmObjects()_1]] - `method` [EXTRACTED]
+- [[dot-warmObjects()]] - `method` [EXTRACTED]
 - [[enchantFX.test.js]] - `imports` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[setup()_2]] - `calls` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

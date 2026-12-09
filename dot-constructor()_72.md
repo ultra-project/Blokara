@@ -1,17 +1,23 @@
 ---
-source_file: "src/entity/ai-illageois.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "ChaseGoal"
-location: "L16"
+community: "Menus.js"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChaseGoal
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ConjureGoal]] - `method` [EXTRACTED]
+- [[dot-nextTip()]] - `calls` [EXTRACTED]
+- [[dot-showMain()]] - `calls` [EXTRACTED]
+- [[dot-showWorlds()]] - `calls` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
+- [[controlsHtml()]] - `calls` [EXTRACTED]
+- [[creditsHtml()]] - `calls` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChaseGoal
+#graphify/code #graphify/EXTRACTED #community/Menusjs

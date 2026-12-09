@@ -12,8 +12,8 @@ tags:
 # .buildRig()
 
 ## Connections
-- [[dot-acquire()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_1]] - `calls` [EXTRACTED]
+- [[dot-acquire()_1]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 - [[buildEnchantBook()]] - `calls` [EXTRACTED]
 - [[sharedResources()]] - `calls` [EXTRACTED]

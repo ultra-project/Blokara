@@ -54,8 +54,8 @@ SORT file.name ASC
 - 14 edges to [[_COMMUNITY_headPainter]]
 - 5 edges to [[_COMMUNITY_momie]]
 - 5 edges to [[_COMMUNITY_vacheFroide]]
+- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
 - 1 edge to [[_COMMUNITY_Atlas]]
-- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
 - [[mul()]] - degree 60, connects to 7 communities

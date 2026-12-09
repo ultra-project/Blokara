@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Player.js"
+community: "InventoryScreen.js"
 location: "L998"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/InventoryScreenjs
 ---
 
 # .quickMove()
@@ -17,8 +17,8 @@ tags:
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[fitsSlot()]] - `calls` [EXTRACTED]
 - [[fuelValue()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[same()_1]] - `calls` [EXTRACTED]
 - [[smeltResult()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

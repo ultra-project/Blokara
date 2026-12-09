@@ -1,25 +1,19 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "Keybinds"
-location: "L175"
+community: "offline.js"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/offlinejs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_8]] - `calls` [EXTRACTED]
-- [[dot-keysHtml()]] - `calls` [EXTRACTED]
-- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-open()_1]] - `calls` [EXTRACTED]
-- [[dot-slider()]] - `calls` [EXTRACTED]
-- [[dot-toggle()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
-- [[escapeHtml()]] - `calls` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_75]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[noiseBuffer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/offlinejs

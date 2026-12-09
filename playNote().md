@@ -12,7 +12,7 @@ tags:
 # playNote()
 
 ## Connections
-- [[def()]] - `calls` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
 - [[instrumentOf()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "getItem"
+community: "AvatarPreview.js"
 location: "L530"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/AvatarPreviewjs
 ---
 
 # ALL_TYPES
@@ -17,4 +17,4 @@ tags:
 - [[species.js]] - `contains` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

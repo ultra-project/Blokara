@@ -12,7 +12,7 @@ tags:
 # .stopAll()
 
 ## Connections
-- [[dot-die()_1]] - `calls` [INFERRED]
+- [[dot-die()]] - `calls` [INFERRED]
 - [[dot-driveByRider()]] - `calls` [INFERRED]
 - [[GoalSelector]] - `method` [EXTRACTED]
 

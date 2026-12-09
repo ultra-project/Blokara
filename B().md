@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "voltite.js"
-location: "L36"
+community: "computeBoxes"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/computeBoxes
 ---
 
 # B()
 
 ## Connections
-- [[voltite.js]] - `contains` [EXTRACTED]
+- [[computeBoxes()]] - `calls` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/computeBoxes

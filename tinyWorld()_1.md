@@ -1,12 +1,12 @@
 ---
 source_file: "tests/vegetation.test.js"
 type: "code"
-community: "BLOCK"
+community: "items.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/itemsjs
 ---
 
 # tinyWorld()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[vegetation.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/itemsjs

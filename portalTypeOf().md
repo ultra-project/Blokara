@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/portal.js"
 type: "code"
-community: "portalOpening.js"
+community: "main.js"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/mainjs
 ---
 
 # portalTypeOf()
@@ -16,4 +16,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[portal.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

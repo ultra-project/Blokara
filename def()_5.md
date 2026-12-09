@@ -1,21 +1,25 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "fire.js"
-location: "L35"
+community: "voltite-machines.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/voltite-machinesjs
 ---
 
 # def()
 
 ## Connections
-- [[consume()_2]] - `calls` [EXTRACTED]
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireTick()]] - `calls` [EXTRACTED]
-- [[isWater()_1]] - `calls` [EXTRACTED]
-- [[lavaTick()]] - `calls` [EXTRACTED]
+- [[bulbTick()]] - `calls` [EXTRACTED]
+- [[dispense()]] - `calls` [EXTRACTED]
+- [[hookLine()]] - `calls` [EXTRACTED]
+- [[hopperStep()]] - `calls` [EXTRACTED]
+- [[placeLiquid()]] - `calls` [EXTRACTED]
+- [[readBlock()]] - `calls` [EXTRACTED]
+- [[sideInput()]] - `calls` [EXTRACTED]
+- [[voltite-machines.js]] - `contains` [EXTRACTED]
+- [[wakeHooks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

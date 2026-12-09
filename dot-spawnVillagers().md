@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".spawnNether"
+community: "EntityManager"
 location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/spawnNether
+  - community/EntityManager
 ---
 
 # .spawnVillagers()
@@ -18,4 +18,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/spawnNether
+#graphify/code #graphify/EXTRACTED #community/EntityManager

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "getItem"
+community: "elise-entities.test.js"
 location: "L535"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/elise-entitiestestjs
 ---
 
 # SURFACE_TYPES
@@ -17,4 +17,4 @@ tags:
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

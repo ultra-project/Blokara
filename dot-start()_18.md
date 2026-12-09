@@ -1,19 +1,18 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "audio/index.js"
-location: "L106"
+community: "GoHomeGoal"
+location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/GoHomeGoal
 ---
 
 # .start()
 
 ## Connections
-- [[AudioEngine]] - `method` [EXTRACTED]
-- [[buildOutputChain()]] - `calls` [EXTRACTED]
-- [[initAudioAndParticles()]] - `calls` [INFERRED]
+- [[dot-go()]] - `calls` [EXTRACTED]
+- [[GoHomeGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/GoHomeGoal

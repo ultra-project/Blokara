@@ -1,23 +1,18 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "Menus.js"
-location: "L169"
+community: "BlockReader"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-nextTip()]] - `calls` [EXTRACTED]
-- [[dot-showMain()]] - `calls` [EXTRACTED]
-- [[dot-showWorlds()]] - `calls` [EXTRACTED]
-- [[TitleScreen]] - `method` [EXTRACTED]
-- [[controlsHtml()]] - `calls` [EXTRACTED]
-- [[creditsHtml()]] - `calls` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

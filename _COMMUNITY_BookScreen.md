@@ -22,9 +22,9 @@ members: 17
 - [[BookScreen.js]] - code - src/ui/BookScreen.js
 - [[PAGE_CHARS]] - code - src/gameplay/livres.js
 - [[TITLE_CHARS]] - code - src/gameplay/livres.js
-- [[leatherTexture()]] - code - src/ui/BookScreen.js
+- [[leatherTexture()_1]] - code - src/ui/BookScreen.js
 - [[paperTexture()]] - code - src/ui/BookScreen.js
-- [[rng()_4]] - code - src/ui/BookScreen.js
+- [[rng()_5]] - code - src/ui/BookScreen.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,10 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_events.js]]
-- 4 edges to [[_COMMUNITY_t]]
+- 5 edges to [[_COMMUNITY_t]]
+- 4 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_commands.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
 
 ## Top bridge nodes
 - [[BookScreen.js]] - degree 12, connects to 4 communities

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[consume()_2]] - `calls` [EXTRACTED]
-- [[def()]] - `calls` [EXTRACTED]
+- [[def()_3]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 - [[forceSchedule()]] - `calls` [EXTRACTED]

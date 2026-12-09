@@ -1,17 +1,20 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "attelage.js"
-location: "L32"
+community: "InventoryScreen"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/InventoryScreen
 ---
 
 # .open()
 
 ## Connections
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-showLoader()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[countBookshelves()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
+community: ".simulate"
 location: "L752"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/simulate
 ---
 
 # .canHop()
@@ -16,4 +16,4 @@ tags:
 - [[Mob]] - `method` [EXTRACTED]
 - [[blockTop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/simulate

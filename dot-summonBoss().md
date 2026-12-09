@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".interact"
+community: "EntityManager"
 location: "L1031"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/interact
+  - community/EntityManager
 ---
 
 # .summonBoss()
@@ -17,4 +17,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/interact
+#graphify/code #graphify/EXTRACTED #community/EntityManager

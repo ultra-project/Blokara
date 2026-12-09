@@ -1,18 +1,18 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/throwables.test.js"
 type: "code"
-community: ".tick"
-location: "L59"
+community: "Throwables"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Throwables
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_2]] - `calls` [INFERRED]
-- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[dot-update()]] - `calls` [INFERRED]
+- [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Throwables

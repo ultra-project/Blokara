@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "PrimedDynamite"
+community: "dynamite.test.js"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrimedDynamite
+  - community/dynamitetestjs
 ---
 
 # .attach()
@@ -15,4 +15,4 @@ tags:
 - [[dot-primeDynamite()]] - `calls` [INFERRED]
 - [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrimedDynamite
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Fireball"
-location: "L44"
+community: "ai.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/aijs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-impact()]] - `calls` [EXTRACTED]
-- [[Fireball]] - `method` [EXTRACTED]
+- [[Goal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/aijs

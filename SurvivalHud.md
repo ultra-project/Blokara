@@ -1,20 +1,20 @@
 ---
 source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "main.js"
+community: "EFFECT_INFO"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/EFFECT_INFO
 ---
 
 # SurvivalHud
 
 ## Connections
-- [[dot-constructor()_91]] - `method` [EXTRACTED]
-- [[dot-update()_25]] - `method` [EXTRACTED]
+- [[dot-constructor()_42]] - `method` [EXTRACTED]
+- [[dot-update()_1]] - `method` [EXTRACTED]
 - [[SurvivalHud.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/EFFECT_INFO

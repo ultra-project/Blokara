@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Vehicle"
+community: "dynamite.test.js"
 location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/dynamitetestjs
 ---
 
 # .hit()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

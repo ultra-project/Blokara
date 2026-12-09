@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "ItemEntity"
-location: "L134"
+community: "survie.test.js"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntity
+  - community/survietestjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[round2()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntity
+#graphify/code #graphify/EXTRACTED #community/survietestjs

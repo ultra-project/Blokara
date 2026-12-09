@@ -1,31 +1,32 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # Mob
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-alive()]] - code - src/entity/Mob.js
+- [[dot-alive()_1]] - code - src/entity/Mob.js
 - [[dot-applyEffect()]] - code - src/entity/Mob.js
-- [[dot-canHop()]] - code - src/entity/Mob.js
+- [[dot-attach()_4]] - code - src/entity/Mob.js
 - [[dot-dash()]] - code - src/entity/Mob.js
+- [[dot-faceToward()]] - code - src/entity/Mob.js
 - [[dot-facing()]] - code - src/entity/Mob.js
 - [[dot-leap()]] - code - src/entity/Mob.js
 - [[dot-lookAtEntity()]] - code - src/entity/Mob.js
 - [[dot-lookAtPlayer()]] - code - src/entity/Mob.js
 - [[dot-lookAtTarget()]] - code - src/entity/Mob.js
+- [[dot-modelKey()]] - code - src/entity/Mob.js
 - [[dot-navigateTo()]] - code - src/entity/Mob.js
-- [[dot-position()_2]] - code - src/entity/Mob.js
+- [[dot-position()_3]] - code - src/entity/Mob.js
 - [[dot-provoke()]] - code - src/entity/Mob.js
+- [[dot-render()_9]] - code - src/entity/Mob.js
+- [[dot-renderFlames()]] - code - src/entity/Mob.js
 - [[dot-safeStep()]] - code - src/entity/Mob.js
 - [[dot-scale()]] - code - src/entity/Mob.js
-- [[dot-sense()]] - code - src/entity/Mob.js
-- [[dot-serialize()_3]] - code - src/entity/Mob.js
-- [[dot-simulateWalk()]] - code - src/entity/Mob.js
-- [[dot-updateTarget()_1]] - code - src/entity/Mob.js
+- [[dot-serialize()_5]] - code - src/entity/Mob.js
 - [[Mob]] - code - src/entity/Mob.js
 
 ## Live Query (requires Dataview plugin)
@@ -36,19 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_dot-simulate]]
-- 7 edges to [[_COMMUNITY_GoalSelector]]
-- 5 edges to [[_COMMUNITY_dot-render]]
-- 4 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_dot-interact]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_dot-die]]
-- 1 edge to [[_COMMUNITY_harness.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 10 edges to [[_COMMUNITY_dot-simulate]]
+- 8 edges to [[_COMMUNITY_dot-think]]
+- 5 edges to [[_COMMUNITY_Mob.js]]
+- 3 edges to [[_COMMUNITY_EntityManager]]
+- 2 edges to [[_COMMUNITY_harness.js]]
+- 2 edges to [[_COMMUNITY_GoalSelector]]
+- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 
 ## Top bridge nodes
-- [[Mob]] - degree 46, connects to 9 communities
-- [[dot-sense()]] - degree 4, connects to 2 communities
-- [[dot-canHop()]] - degree 3, connects to 1 community
-- [[dot-simulateWalk()]] - degree 3, connects to 1 community
-- [[dot-updateTarget()_1]] - degree 3, connects to 1 community
+- [[Mob]] - degree 46, connects to 7 communities
+- [[dot-render()_9]] - degree 7, connects to 3 communities
+- [[dot-attach()_4]] - degree 5, connects to 2 communities
+- [[dot-faceToward()]] - degree 2, connects to 1 community

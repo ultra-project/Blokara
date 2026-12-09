@@ -15,9 +15,9 @@ tags:
 - [[dot-flushLight()]] - `calls` [EXTRACTED]
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
 - [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[dot-kick()]] - `calls` [EXTRACTED]
+- [[dot-kick()_1]] - `calls` [EXTRACTED]
 - [[dot-stitch()]] - `calls` [INFERRED]
-- [[dot-update()_22]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

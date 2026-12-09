@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nature.test.js"
 type: "code"
-community: "BLOCK"
+community: "withState"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/withState
 ---
 
 # nature.test.js
@@ -18,12 +18,12 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[ESSENCES]] - `contains` [EXTRACTED]
+- [[ESSENCES_1]] - `contains` [EXTRACTED]
 - [[FLOWERS]] - `contains` [EXTRACTED]
 - [[LEAVES]] - `imports` [EXTRACTED]
 - [[LOGS]] - `imports` [EXTRACTED]
 - [[LOOT]] - `imports` [EXTRACTED]
-- [[NEW_BLOCKS_1]] - `contains` [EXTRACTED]
+- [[NEW_BLOCKS]] - `contains` [EXTRACTED]
 - [[NEW_MOBS]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[TREES]] - `imports` [EXTRACTED]
@@ -41,13 +41,13 @@ tags:
 - [[disposeModel()]] - `imports` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[growSapling()]] - `imports` [EXTRACTED]
 - [[growTree()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[memoryWorld()_2]] - `contains` [EXTRACTED]
+- [[memoryWorld()_1]] - `contains` [EXTRACTED]
 - [[mobVoices.js]] - `imports_from` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[nature.js]] - `imports_from` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[voiceKeyFor()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/withState

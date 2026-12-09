@@ -1,19 +1,17 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "PrimedDynamite"
-location: "L49"
+community: "ai.js"
+location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PrimedDynamite
+  - community/aijs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-detonate()]] - `calls` [EXTRACTED]
-- [[dot-tick()_2]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[FollowParentGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PrimedDynamite
+#graphify/code #graphify/EXTRACTED #community/aijs

@@ -1,21 +1,22 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # LucineGoal
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-canContinue()_4]] - code - src/entity/ai-inventees.js
-- [[dot-canStart()_5]] - code - src/entity/ai-inventees.js
-- [[dot-constructor()_21]] - code - src/entity/ai-inventees.js
+- [[dot-canContinue()_13]] - code - src/entity/ai-inventees.js
+- [[dot-canStart()_17]] - code - src/entity/ai-inventees.js
+- [[dot-constructor()_24]] - code - src/entity/ai-inventees.js
 - [[dot-drop()]] - code - src/entity/ai-inventees.js
 - [[dot-findItem()]] - code - src/entity/ai-inventees.js
-- [[dot-start()_6]] - code - src/entity/ai-inventees.js
-- [[dot-stop()_4]] - code - src/entity/ai-inventees.js
-- [[dot-tick()_9]] - code - src/entity/ai-inventees.js
+- [[dot-start()_16]] - code - src/entity/ai-inventees.js
+- [[dot-stop()_16]] - code - src/entity/ai-inventees.js
+- [[dot-tick()_23]] - code - src/entity/ai-inventees.js
+- [[dot-wander()]] - code - src/entity/ai-inventees.js
 - [[LucineGoal]] - code - src/entity/ai-inventees.js
 
 ## Live Query (requires Dataview plugin)
@@ -26,11 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_HoverGoal]]
-- 1 edge to [[_COMMUNITY_buildGoals]]
-- 1 edge to [[_COMMUNITY_Goal]]
+- 5 edges to [[_COMMUNITY_ai.js]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
 
 ## Top bridge nodes
-- [[LucineGoal]] - degree 13, connects to 4 communities
-- [[dot-tick()_9]] - degree 4, connects to 1 community
+- [[LucineGoal]] - degree 13, connects to 2 communities
+- [[dot-wander()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "obtention.test.js"
+community: "elise-entities.test.js"
 location: "L521"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/elise-entitiestestjs
 ---
 
 # woolItem()
@@ -19,4 +19,4 @@ tags:
 - [[rollLoot()]] - `calls` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

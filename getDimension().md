@@ -1,21 +1,21 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "main.js"
+community: "constants.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/constantsjs
 ---
 
 # getDimension()
 
 ## Connections
-- [[dot-constructor()_17]] - `calls` [EXTRACTED]
+- [[dot-constructor()_98]] - `calls` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[dimensions.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[travel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

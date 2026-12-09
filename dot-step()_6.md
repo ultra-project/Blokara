@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[dot-tick()_44]] - `calls` [EXTRACTED]
+- [[dot-tick()_43]] - `calls` [EXTRACTED]
 - [[QualityGovernor]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Qualityjs

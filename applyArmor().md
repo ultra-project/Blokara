@@ -1,25 +1,25 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "getItem"
+community: "AvatarPreview.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/AvatarPreviewjs
 ---
 
 # applyArmor()
 
 ## Connections
-- [[dot-update()_19]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[armorModel.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[grainTexture()]] - `calls` [EXTRACTED]
 - [[player.test.js]] - `calls` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

@@ -12,7 +12,7 @@ tags:
 # .setObject()
 
 ## Connections
-- [[dot-clear()_1]] - `calls` [EXTRACTED]
+- [[dot-clear()]] - `calls` [EXTRACTED]
 - [[dot-show()]] - `calls` [EXTRACTED]
 - [[ItemPreview]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]

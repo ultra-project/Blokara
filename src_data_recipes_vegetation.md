@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Player.js"
+community: "crafting.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/craftingjs
 ---
 
 # src_data_recipes_vegetation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Playerjs
+#graphify/concept #graphify/EXTRACTED #community/craftingjs

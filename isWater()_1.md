@@ -12,7 +12,7 @@ tags:
 # isWater()
 
 ## Connections
-- [[def()_5]] - `calls` [EXTRACTED]
+- [[def()_8]] - `calls` [EXTRACTED]
 - [[fire.js]] - `contains` [EXTRACTED]
 - [[fireTick()]] - `calls` [EXTRACTED]
 

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-archeoFound()]] - `calls` [INFERRED]
-- [[dot-arrowEffect()_1]] - `calls` [INFERRED]
+- [[dot-arrowEffect()]] - `calls` [INFERRED]
 - [[dot-arrowTrail()]] - `calls` [INFERRED]
 - [[dot-bookSigned()]] - `calls` [INFERRED]
 - [[dot-bubble()]] - `calls` [INFERRED]

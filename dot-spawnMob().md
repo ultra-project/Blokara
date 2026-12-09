@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".interact"
+community: "EntityManager"
 location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/interact
+  - community/EntityManager
 ---
 
 # .spawnMob()
 
 ## Connections
-- [[dot-attach()_3]] - `calls` [INFERRED]
+- [[dot-attach()_4]] - `calls` [INFERRED]
 - [[dot-breed()]] - `calls` [EXTRACTED]
 - [[dot-interact()]] - `calls` [EXTRACTED]
 - [[dot-onDeath()]] - `calls` [EXTRACTED]
 - [[dot-populateVillage()]] - `calls` [EXTRACTED]
-- [[dot-restore()_5]] - `calls` [EXTRACTED]
+- [[dot-restore()_4]] - `calls` [EXTRACTED]
 - [[dot-spawnFromEgg()]] - `calls` [EXTRACTED]
 - [[dot-spawnVillagers()]] - `calls` [EXTRACTED]
 - [[dot-trySpawn()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[elise-entities.test.js]] - `calls` [EXTRACTED]
 - [[nether-entities.test.js]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/interact
+#graphify/code #graphify/EXTRACTED #community/EntityManager

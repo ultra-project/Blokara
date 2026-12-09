@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "chestAnimations.js"
-location: "L980"
+location: "L982"
 tags:
   - graphify/code
   - graphify/EXTRACTED

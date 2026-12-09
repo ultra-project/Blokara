@@ -18,7 +18,7 @@ tags:
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[lightStamp()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[ready()]] - `contains` [EXTRACTED]
+- [[ready()_1]] - `contains` [EXTRACTED]
 - [[shaderGuard.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

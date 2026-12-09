@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-archeoFound()]] - `method` [EXTRACTED]
-- [[dot-arrowEffect()_1]] - `method` [EXTRACTED]
+- [[dot-arrowEffect()]] - `method` [EXTRACTED]
 - [[dot-arrowTrail()]] - `method` [EXTRACTED]
 - [[dot-blockBreak()]] - `method` [EXTRACTED]
 - [[dot-blockHit()]] - `method` [EXTRACTED]
@@ -25,8 +25,8 @@ tags:
 - [[dot-castStart()]] - `method` [EXTRACTED]
 - [[dot-casting()]] - `method` [EXTRACTED]
 - [[dot-chip()]] - `method` [EXTRACTED]
-- [[dot-constructor()_79]] - `method` [EXTRACTED]
-- [[dot-count()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_84]] - `method` [EXTRACTED]
+- [[dot-count()_1]] - `method` [EXTRACTED]
 - [[dot-curePulse()]] - `method` [EXTRACTED]
 - [[dot-cured()]] - `method` [EXTRACTED]
 - [[dot-curing()]] - `method` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[dot-glowMote()]] - `method` [EXTRACTED]
 - [[dot-hearts()]] - `method` [EXTRACTED]
 - [[dot-hornWave()]] - `method` [EXTRACTED]
-- [[dot-ignite()_1]] - `method` [EXTRACTED]
+- [[dot-ignite()]] - `method` [EXTRACTED]
 - [[dot-inkCloud()]] - `method` [EXTRACTED]
 - [[dot-laserCharge()]] - `method` [EXTRACTED]
 - [[dot-laserFire()]] - `method` [EXTRACTED]
@@ -83,7 +83,7 @@ tags:
 - [[dot-tradeLevelUp()]] - `method` [EXTRACTED]
 - [[dot-traderArrive()]] - `method` [EXTRACTED]
 - [[dot-traderVanish()]] - `method` [EXTRACTED]
-- [[dot-update()_21]] - `method` [EXTRACTED]
+- [[dot-update()_19]] - `method` [EXTRACTED]
 - [[dot-vexFade()]] - `method` [EXTRACTED]
 - [[dot-vexSummoned()]] - `method` [EXTRACTED]
 - [[dot-vexTrail()]] - `method` [EXTRACTED]
@@ -95,7 +95,7 @@ tags:
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
 - [[portalOpening.test.js]] - `imports` [EXTRACTED]
-- [[setup()_2]] - `calls` [EXTRACTED]
 - [[setup()]] - `calls` [EXTRACTED]
+- [[setup()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

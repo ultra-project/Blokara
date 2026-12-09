@@ -12,7 +12,7 @@ tags:
 # unionBox()
 
 ## Connections
-- [[dot-updateTarget()]] - `calls` [EXTRACTED]
+- [[dot-updateTarget()_1]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 - [[outlineBoxes()]] - `calls` [EXTRACTED]
 

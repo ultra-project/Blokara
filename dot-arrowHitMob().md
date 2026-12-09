@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: ".die"
+community: "GoalSelector"
 location: "L659"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/die
+  - community/GoalSelector
 ---
 
 # .arrowHitMob()
@@ -15,4 +15,4 @@ tags:
 - [[dot-hurt()]] - `calls` [INFERRED]
 - [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/die
+#graphify/code #graphify/EXTRACTED #community/GoalSelector

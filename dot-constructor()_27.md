@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "TerrainGenerator.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/TerrainGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

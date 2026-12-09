@@ -12,7 +12,7 @@ tags:
 # clamp01()
 
 ## Connections
-- [[dot-setProgress()]] - `calls` [EXTRACTED]
+- [[dot-setProgress()_1]] - `calls` [EXTRACTED]
 - [[Intro.js]] - `contains` [EXTRACTED]
 - [[easeInOut()]] - `calls` [EXTRACTED]
 

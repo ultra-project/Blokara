@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "main.js"
-location: "L6"
+community: "three"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/three
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/three

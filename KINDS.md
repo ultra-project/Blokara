@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "tests/weaponAnim.test.js"
 type: "code"
-community: "mulberry32"
-location: "L52"
+community: "PlayerView.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mulberry32
+  - community/PlayerViewjs
 ---
 
 # KINDS
 
 ## Connections
-- [[netherindex.js]] - `contains` [EXTRACTED]
+- [[weaponAnim.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mulberry32
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

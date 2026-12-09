@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[canvasTexture()]] - `calls` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[seeded()_4]] - `calls` [EXTRACTED]
+- [[seeded()_5]] - `calls` [EXTRACTED]
 - [[sharedResources()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

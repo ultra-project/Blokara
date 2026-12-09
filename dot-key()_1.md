@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "blockIndex"
+community: "Chunk"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Chunk
 ---
 
 # .key()
 
 ## Connections
-- [[dot-constructor()_17]] - `calls` [EXTRACTED]
+- [[dot-constructor()_98]] - `calls` [EXTRACTED]
 - [[dot-dispatch()]] - `calls` [EXTRACTED]
 - [[dot-getBlock()]] - `calls` [EXTRACTED]
 - [[dot-getChunk()]] - `calls` [EXTRACTED]
@@ -23,7 +23,6 @@ tags:
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[flatWorld()]] - `calls` [INFERRED]
-- [[makeWorld()_9]] - `calls` [INFERRED]
 - [[makeWorld()_10]] - `calls` [INFERRED]
 - [[makeWorld()_11]] - `calls` [INFERRED]
 - [[makeWorld()_12]] - `calls` [INFERRED]
@@ -31,5 +30,6 @@ tags:
 - [[makeWorld()_14]] - `calls` [INFERRED]
 - [[makeWorld()_15]] - `calls` [INFERRED]
 - [[makeWorld()_16]] - `calls` [INFERRED]
+- [[makeWorld()_17]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Chunk

@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "spritePixels"
-location: "L256"
+location: "L257"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -15,7 +15,6 @@ tags:
 - [[Px]] - `method` [EXTRACTED]
 - [[blades()]] - `calls` [INFERRED]
 - [[cropSprite()]] - `calls` [INFERRED]
-- [[drawFlower()]] - `calls` [INFERRED]
 - [[drawVegetation()]] - `calls` [INFERRED]
 - [[spritePixels()]] - `calls` [INFERRED]
 

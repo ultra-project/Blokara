@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "pushModel"
+community: "mesher.js"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pushModel
+  - community/mesherjs
 ---
 
 # wireMask()
@@ -19,4 +19,4 @@ tags:
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 - [[wireLinksTo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pushModel
+#graphify/code #graphify/EXTRACTED #community/mesherjs
