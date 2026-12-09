@@ -25,9 +25,18 @@ const CONTAINER_KEYS = {
   feu_de_camp: 'coffre', feu_de_camp_ames: 'coffre', // quatre aliments qui cuisent (sans écran)
   tourne_disque: 'coffre', // le disque inséré (sans écran)
 };
+// Mobilier (src/gameplay/mobilier.js) : texte des pancartes, objet du cadre, trois objets de l'étagère,
+// tableaux (entité vide, pour que le décor les retrouve). Sans écran de coffre.
+for (const d of BLOCK_DEFS) {
+  if (['sign', 'hanging_sign', 'frame', 'shelf', 'painting'].includes(d?.model)) CONTAINER_KEYS[d.key] = 'coffre';
+}
 for (const k of ['coffre_cuivre', 'coffre_cuivre_terni', 'coffre_cuivre_vert_de_gris', 'coffre_cuivre_patine']) CONTAINER_KEYS[k] = CONTAINER_KEYS[`${k}_cire`] = 'coffre';
 /** Nombre de cases des blocs de type « coffre » (27 par défaut). */
-export const CONTAINER_SIZE = { entonnoir: 5, distributeur: 9, lanceur: 9, feu_de_camp: 4, feu_de_camp_ames: 4, tourne_disque: 1 };
+export const CONTAINER_SIZE = { entonnoir: 5, distributeur: 9, lanceur: 9, feu_de_camp: 4, feu_de_camp_ames: 4, tourne_disque: 1, cadre: 1, cadre_luisant: 1 };
+for (const d of BLOCK_DEFS) {
+  if (d?.model === 'shelf') CONTAINER_SIZE[d.key] = 3;
+  else if (d?.model === 'sign' || d?.model === 'hanging_sign' || d?.model === 'painting') CONTAINER_SIZE[d.key] = 0;
+}
 /** Blocs dont le contenu est partagé (une seule entité pour tous). */
 const SHARED = { coffre_elise: 'partage:elise' };
 

@@ -1,0 +1,1213 @@
+{
+ "_comment": "Recettes du lot 3b : pancartes, étagères, bannières, coussins, pot de fleurs, vase, tableau, cadres, échafaudage, paille.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_chene",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_chene",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_chene"
+   },
+   "result": {
+    "id": "pancarte_suspendue_chene",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_chene"
+   },
+   "result": {
+    "id": "etagere_chene",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_epicea",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_epicea",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_epicea"
+   },
+   "result": {
+    "id": "pancarte_suspendue_epicea",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_epicea"
+   },
+   "result": {
+    "id": "etagere_epicea",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_bouleau",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_bouleau",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_bouleau"
+   },
+   "result": {
+    "id": "pancarte_suspendue_bouleau",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_bouleau"
+   },
+   "result": {
+    "id": "etagere_bouleau",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_acajou",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_acajou",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_acajou"
+   },
+   "result": {
+    "id": "pancarte_suspendue_acajou",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_acajou"
+   },
+   "result": {
+    "id": "etagere_acajou",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_acacia",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_acacia",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_acacia"
+   },
+   "result": {
+    "id": "pancarte_suspendue_acacia",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_acacia"
+   },
+   "result": {
+    "id": "etagere_acacia",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_chene_noir",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_chene_noir",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_chene_noir"
+   },
+   "result": {
+    "id": "pancarte_suspendue_chene_noir",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_chene_noir"
+   },
+   "result": {
+    "id": "etagere_chene_noir",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_cerisier",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_cerisier",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_cerisier"
+   },
+   "result": {
+    "id": "pancarte_suspendue_cerisier",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_cerisier"
+   },
+   "result": {
+    "id": "etagere_cerisier",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_bambou",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_bambou",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "bloc_bambou_ecorce"
+   },
+   "result": {
+    "id": "pancarte_suspendue_bambou",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "bloc_bambou_ecorce"
+   },
+   "result": {
+    "id": "etagere_bambou",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_carmin",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_carmin",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "tige_carmin_denudee"
+   },
+   "result": {
+    "id": "pancarte_suspendue_carmin",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "tige_carmin_denudee"
+   },
+   "result": {
+    "id": "etagere_carmin",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_biscornues",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_biscornu",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "tige_biscornue_denudee"
+   },
+   "result": {
+    "id": "pancarte_suspendue_biscornu",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "tige_biscornue_denudee"
+   },
+   "result": {
+    "id": "etagere_biscornu",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_erable",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_erable",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_erable"
+   },
+   "result": {
+    "id": "pancarte_suspendue_erable",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_erable"
+   },
+   "result": {
+    "id": "etagere_erable",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_saule",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_saule",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_saule"
+   },
+   "result": {
+    "id": "pancarte_suspendue_saule",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_saule"
+   },
+   "result": {
+    "id": "etagere_saule",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PPP",
+    " B "
+   ],
+   "key": {
+    "P": "planches_sylvelune",
+    "B": "baton"
+   },
+   "result": {
+    "id": "pancarte_sylvelune",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "C C",
+    "LLL",
+    "LLL"
+   ],
+   "key": {
+    "C": "chaine",
+    "L": "buche_ecorcee_sylvelune"
+   },
+   "result": {
+    "id": "pancarte_suspendue_sylvelune",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "LLL",
+    "   ",
+    "LLL"
+   ],
+   "key": {
+    "L": "buche_ecorcee_sylvelune"
+   },
+   "result": {
+    "id": "etagere_sylvelune",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_blanche",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_blanche",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_blanche",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_blanc",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_orange",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_orange",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_orange",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_orange",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_magenta",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_magenta",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_magenta",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_magenta",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_bleu_clair",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_bleu_clair",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_bleu_clair",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_bleu_clair",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_jaune",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_jaune",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_jaune",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_jaune",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_vert_clair",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_vert_clair",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_vert_clair",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_vert_clair",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_rose",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_rose",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_rose",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_rose",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_grise",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_grise",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_grise",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_gris",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_gris_clair",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_gris_clair",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_gris_clair",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_gris_clair",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_cyan",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_cyan",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_cyan",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_cyan",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_violette",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_violette",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_violette",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_violet",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_bleue",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_bleue",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_bleue",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_bleu",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_marron",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_marron",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_marron",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_marron",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_verte",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_verte",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_verte",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_vert",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_rouge",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_rouge",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_rouge",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_rouge",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "WWW",
+    "WWW",
+    " B "
+   ],
+   "key": {
+    "W": "laine_noire",
+    "B": "baton"
+   },
+   "result": {
+    "id": "banniere_noire",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "WW",
+    "FF"
+   ],
+   "key": {
+    "W": "laine_noire",
+    "F": "plume"
+   },
+   "result": {
+    "id": "coussin_noir",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "B B",
+    " B "
+   ],
+   "key": {
+    "B": "brique"
+   },
+   "result": {
+    "id": "pot_fleurs",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " B ",
+    "B B",
+    " B "
+   ],
+   "key": {
+    "B": "brique"
+   },
+   "result": {
+    "id": "vase_decore",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SSS",
+    "SWS",
+    "SSS"
+   ],
+   "key": {
+    "S": "baton",
+    "W": "#laines"
+   },
+   "result": {
+    "id": "tableau",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+   ],
+   "key": {
+    "S": "baton",
+    "C": "cuir"
+   },
+   "result": {
+    "id": "cadre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "BFB",
+    "B B",
+    "B B"
+   ],
+   "key": {
+    "B": "bambou",
+    "F": "ficelle"
+   },
+   "result": {
+    "id": "echafaudage",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "BB",
+    "BB"
+   ],
+   "key": {
+    "B": "ble"
+   },
+   "result": {
+    "id": "botte_paille",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PPP"
+   ],
+   "key": {
+    "P": "botte_paille"
+   },
+   "result": {
+    "id": "lit_paille",
+    "count": 2
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "cadre",
+    "pierre_lumineuse"
+   ],
+   "result": {
+    "id": "cadre_luisant",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "botte_paille"
+   ],
+   "result": {
+    "id": "ble",
+    "count": 4
+   }
+  }
+ ],
+ "smelting": [],
+ "fuels": {
+  "pancarte_chene": 1,
+  "pancarte_suspendue_chene": 1,
+  "etagere_chene": 1,
+  "pancarte_epicea": 1,
+  "pancarte_suspendue_epicea": 1,
+  "etagere_epicea": 1,
+  "pancarte_bouleau": 1,
+  "pancarte_suspendue_bouleau": 1,
+  "etagere_bouleau": 1,
+  "pancarte_acajou": 1,
+  "pancarte_suspendue_acajou": 1,
+  "etagere_acajou": 1,
+  "pancarte_acacia": 1,
+  "pancarte_suspendue_acacia": 1,
+  "etagere_acacia": 1,
+  "pancarte_chene_noir": 1,
+  "pancarte_suspendue_chene_noir": 1,
+  "etagere_chene_noir": 1,
+  "pancarte_cerisier": 1,
+  "pancarte_suspendue_cerisier": 1,
+  "etagere_cerisier": 1,
+  "pancarte_bambou": 1,
+  "pancarte_suspendue_bambou": 1,
+  "etagere_bambou": 1,
+  "pancarte_erable": 1,
+  "pancarte_suspendue_erable": 1,
+  "etagere_erable": 1,
+  "pancarte_saule": 1,
+  "pancarte_suspendue_saule": 1,
+  "etagere_saule": 1,
+  "pancarte_sylvelune": 1,
+  "pancarte_suspendue_sylvelune": 1,
+  "etagere_sylvelune": 1,
+  "banniere_blanche": 1,
+  "banniere_orange": 1,
+  "banniere_magenta": 1,
+  "banniere_bleu_clair": 1,
+  "banniere_jaune": 1,
+  "banniere_vert_clair": 1,
+  "banniere_rose": 1,
+  "banniere_grise": 1,
+  "banniere_gris_clair": 1,
+  "banniere_cyan": 1,
+  "banniere_violette": 1,
+  "banniere_bleue": 1,
+  "banniere_marron": 1,
+  "banniere_verte": 1,
+  "banniere_rouge": 1,
+  "banniere_noire": 1,
+  "echafaudage": 0.25
+ }
+}

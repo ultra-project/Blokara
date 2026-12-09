@@ -237,6 +237,8 @@ export function boxStyleColor(def, style) {
     case 'book': return [0.46, 0.2, 0.13];
     case 'glowrod': return [0.38, 0.36, 0.44];
     case 'body': return def.side;
+    case 'pillow': return [0.94, 0.92, 0.84];
+    case 'canvas': return [0.9, 0.86, 0.76];
     default: return null;
   }
 }
@@ -457,6 +459,32 @@ function computeBoxes(def, conn) {
         : [B(7.25, 0, 7.25, 8.75, 13, 8.75), B(6.5, 13, 6.5, 9.5, 16, 9.5)], st.facing);
     case 'conduit':
       return [B(5, 5, 5, 11, 11, 11)];
+    // Mobilier (lot 3b). Décrits pour `facing = n` : la face avant (texte, image, objets) regarde −Z.
+    case 'sign':
+      return rotateAll(st.mur ? [B(0, 4, 14.5, 16, 12, 16)]
+        : [B(7.25, 0, 7.25, 8.75, 8, 8.75, 'handle'), B(0, 8, 7.25, 16, 16, 8.75)], st.facing);
+    case 'hanging_sign':
+      return rotateAll([B(1, 0, 7.25, 15, 10, 8.75), B(3, 10, 7.5, 4, 16, 8.5, 'metal'), B(12, 10, 7.5, 13, 16, 8.5, 'metal')], st.facing);
+    case 'shelf':
+      return rotateAll([B(0, 0, 13, 16, 16, 16), B(0, 14, 0, 16, 16, 13), B(0, 0, 0, 16, 2, 13), B(0, 2, 0, 1, 14, 13), B(15, 2, 0, 16, 14, 13)], st.facing);
+    case 'banner':
+      return rotateAll(st.mur ? [B(1, 14, 14, 15, 16, 16, 'handle'), B(1, -12, 14.5, 15, 14, 15.5)]
+        : [B(7.25, 0, 7.25, 8.75, 30, 8.75, 'handle'), B(1, 28, 6.75, 15, 30, 9.25, 'handle'), B(1, 3, 6.25, 15, 28, 7.25)], st.facing);
+    case 'cushion':
+      return [B(1, 0, 1, 15, 4, 15), B(2, 4, 2, 14, 5, 14)];
+    case 'pot':
+      return [B(5, 0, 5, 11, 6, 11)];
+    case 'vase':
+      return rotateAll([B(4, 0, 4, 12, 11, 12), B(5.5, 11, 5.5, 10.5, 13, 10.5), B(4.5, 13, 4.5, 11.5, 15, 11.5)], st.facing);
+    case 'painting':
+      return rotateAll([B(0, 0, 15, 16, 16, 16), B(1, 1, 14.9, 15, 15, 15, 'canvas')], st.facing);
+    case 'frame':
+      return orientAll([B(2, 0, 2, 14, 1, 14), B(3, 1, 3, 13, 1.05, 13, 'canvas')], st.facing);
+    case 'scaffold':
+      return [B(0, 14, 0, 16, 16, 16), B(0, 0, 0, 2, 14, 2), B(14, 0, 0, 16, 14, 2), B(0, 0, 14, 2, 14, 16), B(14, 0, 14, 16, 14, 16),
+        B(2, 6, 0, 14, 8, 1), B(2, 6, 15, 14, 8, 16)];
+    case 'straw_bed':
+      return [B(0, 0, 0, 16, 5, 16), B(3, 5, 1, 13, 7, 5, 'pillow')];
     case 'sensor':
       return [B(0, 0, 0, 16, 6, 16, 'sensor')];
     case 'observer':
@@ -695,6 +723,9 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     case 'stonecutter': case 'grindstone': case 'anvil': case 'lectern': case 'cauldron': case 'bell':
     case 'campfire': case 'candle': case 'rod': case 'conduit':
+    case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
+    case 'scaffold': case 'straw_bed':
+      if (def.model === 'pot' && st.plante && st.plante !== 'vide') pushPotPlant(t, st.plante, x, y, z, tint, sky, blk);
       for (const b of modelBoxes(def)) {
         const style = b[6];
         const color = boxStyleColor(def, style);
@@ -835,6 +866,19 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       for (const b of modelBoxes(def)) pushBox(t, def, x, y, z, b, tint, undefined);
   }
 }
+
+// Plante en pot : la même croix que la plante, réduite et posée dans le pot.
+function pushPotPlant(t, key, x, y, z, tint, sky, blk) {
+  const n = BLOCK_BY_KEY_NUM[key];
+  if (n === undefined || SPRITE_TILE[n] < 0) return;
+  const pd = BLOCK_DEFS[n];
+  const infoX = pd.patternId + VARIANT * SPRITE_TILE[n];
+  const a = 0.22, b = 0.78, y0 = y + 5 / 16, y1 = y0 + 0.62;
+  pushQuad(t, [x + a, y0, z + a, x + b, y0, z + b, x + b, y1, z + b, x + a, y1, z + a], 0, 1, 0, WHITE, infoX, FACE_SPRITE, UV_FULL, tint, sky, blk, true);
+  pushQuad(t, [x + a, y0, z + b, x + b, y0, z + a, x + b, y1, z + a, x + a, y1, z + b], 0, 1, 0, WHITE, infoX, FACE_SPRITE, UV_FULL, tint, sky, blk, true);
+}
+const BLOCK_BY_KEY_NUM = {};
+for (let n = 0; n < BLOCK_COUNT; n++) if (BLOCK_BY_KEY_NUM[BLOCK_DEFS[n].key] === undefined) BLOCK_BY_KEY_NUM[BLOCK_DEFS[n].key] = n;
 
 // Torche : bâton de 2/16 de large et 10/16 de haut dont les 2/16 du haut sont la flamme.
 // Au sol : centrée et droite. Au mur : le pied contre le support, penchée vers `facing`.
