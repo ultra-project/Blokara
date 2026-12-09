@@ -895,3 +895,51 @@ export function inkSound(ctx, out, t) {
   for (let i = 0; i < 4; i++) bubble(ctx, out, t + 0.05 + i * rand(0.04, 0.08), rand(300, 700), 0.12);
   return 0.5;
 }
+
+// --- Commerce ---------------------------------------------------------------------------------------------
+
+/** Échange conclu : « hmm » satisfait du villageois, tintement d'émeraudes qui s'entrechoquent. */
+export function tradeSound(ctx, out, t) {
+  const o = sweepOsc(ctx, t, 'triangle', 190, 240, 0.22);
+  o.connect(filter(ctx, 'bandpass', 600, 3)).connect(envAD(ctx, t, 0.03, 0.2, 0.5)).connect(out);
+  for (let i = 0; i < 4; i++) {
+    const s = t + 0.12 + i * rand(0.05, 0.09), f = rand(2400, 3600);
+    sweepOsc(ctx, s, 'sine', f, f * 1.003, 0.25).connect(envAD(ctx, s, 0.001, 0.22, 0.12)).connect(out);
+    sweepOsc(ctx, s, 'sine', f * 2.76, f * 2.76, 0.12).connect(envAD(ctx, s, 0.001, 0.1, 0.04)).connect(out);
+  }
+  return 0.6;
+}
+
+/** Nouveau niveau : petite fanfare montante, accord final qui scintille. */
+export function levelUpSound(ctx, out, t) {
+  [392, 523, 659, 784].forEach((f, i) => {
+    const s = t + i * 0.11;
+    sweepOsc(ctx, s, 'square', f, f, 0.16).connect(filter(ctx, 'lowpass', 2400, 0.8)).connect(envAD(ctx, s, 0.005, 0.15, 0.14)).connect(out);
+  });
+  for (const f of [784, 988, 1175]) {
+    sweepOsc(ctx, t + 0.46, 'triangle', f, f * 1.004, 0.7).connect(envAD(ctx, t + 0.46, 0.01, 0.65, 0.12)).connect(out);
+  }
+  return 1.2;
+}
+
+/** Le marchand boit sa potion (glouglou) et s'évapore dans un souffle qui monte. */
+export function vanishSound(ctx, out, t) {
+  for (let i = 0; i < 4; i++) bubble(ctx, out, t + i * 0.09, rand(300, 500), 0.2);
+  const f = filter(ctx, 'bandpass', 500, 2);
+  f.frequency.setValueAtTime(500, t + 0.4);
+  f.frequency.exponentialRampToValueAtTime(4000, t + 1.1);
+  noise(ctx, t + 0.4, 0.8, 'pink').connect(f).connect(envASR(ctx, t + 0.4, 0.1, 0.3, 0.35, 0.35)).connect(out);
+  sweepOsc(ctx, t + 0.4, 'sine', 300, 1400, 0.7).connect(envAD(ctx, t + 0.4, 0.05, 0.65, 0.08)).connect(out);
+  return 1.3;
+}
+
+/** Arrivée du marchand : clochette de lama, deux coups clairs. */
+export function traderBellSound(ctx, out, t) {
+  for (let i = 0; i < 2; i++) {
+    const s = t + i * 0.32;
+    for (const [m, g] of [[1, 0.2], [2.4, 0.08], [3.9, 0.04]]) {
+      sweepOsc(ctx, s, 'sine', 1180 * m, 1180 * m, 0.9).connect(envAD(ctx, s, 0.002, 0.85, g)).connect(out);
+    }
+  }
+  return 1.6;
+}

@@ -185,3 +185,64 @@ test('poisson-globe : se gonfle à l\'approche, empoisonne au contact, se dégon
   assert.ok(!fish.puffed);
   assert.deepEqual(puffs, [true, false]);
 });
+
+test('commerce : offres par métier, échange, expérience et niveaux, réapprovisionnement', async () => {
+  const c = await import('../src/gameplay/commerce.js');
+  const { ITEMS } = await import('../src/items/items.js');
+  for (const [job, levels] of Object.entries(c.JOB_TRADES)) {
+    assert.equal(levels.length, 5, job);
+    for (const l of levels) for (const o of l) for (const st of [...o.give, o.get]) assert.ok(ITEMS[st.id], `${job} : ${st.id}`);
+  }
+  for (const [id] of [...c.TRADER_GOODS, ...c.TRADER_RARE]) assert.ok(ITEMS[id], id);
+  assert.equal(c.levelOf(0), 1); assert.equal(c.levelOf(10), 2); assert.equal(c.levelOf(250), 5);
+  const { entities, player, inventory } = makeManager();
+  const v = entities.spawnMob('villageois', 2.5, 1, 0.5, { variant: 'fermier' });
+  let opened = null;
+  const off = events.on('trade:open', (e) => { opened = e; });
+  inventory.set(0, null);
+  assert.ok(entities.interact(v, player));
+  off();
+  assert.ok(opened);
+  const view = opened.view();
+  assert.equal(view.level, 1);
+  assert.equal(view.offers.length, 2);
+  const offer = view.offers[0];
+  for (const g of offer.give) inventory.add(g.id, g.count * 3);
+  const before = inventory.count(offer.get.id);
+  const r = opened.trade(offer.key);
+  assert.ok(r.ok);
+  assert.equal(inventory.count(offer.get.id), before + offer.get.count);
+  assert.ok(v.trade.xp > 0);
+  assert.equal(opened.trade('inconnue').ok, false);
+  // Niveau suivant : deux offres de plus.
+  v.trade.xp = 10;
+  assert.equal(c.offersFor(v).length, 4);
+  // Sauvegarde.
+  const saved = v.serialize();
+  assert.equal(saved.td.x, 10);
+  // Réapprovisionnement.
+  v.age = c.RESTOCK_TICKS - 1; v.age++;
+  c.tickCommerce(entities);
+  assert.deepEqual(v.trade.uses, {});
+});
+
+test('marchand ambulant : arrive avec deux lamas en longe, vend des curiosités, repart', async () => {
+  const c = await import('../src/gameplay/commerce.js');
+  const { entities } = makeManager();
+  const trader = c.spawnTrader(entities, { x: 3.5, y: 1, z: 0.5 });
+  assert.equal(trader.type, 'marchand_ambulant');
+  const lamas = entities.mobs.filter((m) => m.type === 'lama_marchand');
+  assert.equal(lamas.length, 2);
+  assert.ok(lamas.every((l) => l.leash?.mob === trader));
+  assert.ok(shapes('lama_marchand', 'brun') > 15);
+  const offers = c.offersFor(trader);
+  assert.equal(offers.length, 6);
+  assert.ok(offers.every((o) => o.give[0].id === 'emeraude'));
+  let left = 0;
+  const off = events.on('trader:leave', () => left++);
+  trader.traderLife = 1;
+  for (let i = 0; i <= c.VANISH_TICKS + 1; i++) c.tickCommerce(entities);
+  off();
+  assert.ok(trader.removed && lamas.every((l) => l.removed));
+  assert.equal(left, 3);
+});

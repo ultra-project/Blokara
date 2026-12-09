@@ -30,6 +30,10 @@ export function collarPoint(mob) {
 
 /** Point tenu par le joueur (la main) ou nœud sur le piquet de barrière. */
 export function holderPoint(leash, player) {
+  if (leash.mob) {
+    const t = leash.mob, p = t.position, yaw = t.yaw ?? 0;
+    return { x: p.x + Math.sin(yaw) * 0.25 - Math.cos(yaw) * 0.3, y: p.y + t.spec.height * 0.55, z: p.z + Math.cos(yaw) * 0.25 + Math.sin(yaw) * 0.3 };
+  }
   if (leash.player) {
     if (!player) return null;
     const p = player.position, yaw = player.yaw ?? 0;
@@ -143,7 +147,7 @@ export function tickLeashes(m) {
   manager = m;
   const pl = m.player;
   for (const mob of m.mobs) {
-    if (!mob.leash) continue;
+    if (!mob.leash || mob.leash.mob) continue; // longe tenue par une créature : gameplay/commerce.js
     if (!mob.alive) { mob.leash = null; continue; }
     if (mob.frozen) continue;
     if (!mob.leash.player) {

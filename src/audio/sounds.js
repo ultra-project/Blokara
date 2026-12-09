@@ -1,7 +1,7 @@
 // Branchement des bruitages sur le bus d'événements (src/events.js) : chaque événement du jeu
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
-import { puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
+import { tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
   clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
@@ -100,6 +100,10 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('potion:splash', (e) => engine.play('potion:splash', glassSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('firework:launch-sound', (e) => engine.play('firework:launch', rocketSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('firework:burst', (e) => engine.play('firework:burst', fireworkSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.high, maxDistance: 120 })),
+    events.on('trade:done', (e) => engine.play('trade:done', tradeSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('trade:levelup', (e) => engine.play('trade:levelup', levelUpSound, null, { category: 'joueur', priority: P.vital })),
+    events.on('trader:leave', (e) => engine.play('trader:leave', vanishSound, null, { category: 'creatures', x: e.x, y: e.y + 1, z: e.z, priority: P.normal })),
+    events.on('trader:arrive', (e) => engine.play('trader:arrive', traderBellSound, null, { category: 'creatures', x: e.x, y: e.y + 1, z: e.z, priority: P.high, maxDistance: 64 })),
     events.on('mob:puff', (e) => engine.play('mob:puff', puffSound, { inflate: e.inflate }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('mob:metamorph', (e) => engine.play('mob:metamorph', metamorphSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('mob:spawnlaid', (e) => engine.play('mob:spawnlaid', spawnLaidSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),

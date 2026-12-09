@@ -881,6 +881,11 @@ export class Mob {
       const k = 1 + Math.sin(t * Math.PI * 3.5) * 0.32 * this.pop;
       sx *= k; sy *= 2 - k;
     }
+    if (this.vanishTicks > 0) {
+      // Marchand qui s'évapore : il s'étire en une colonne de plus en plus fine.
+      const k = this.vanishTicks / 24;
+      sx *= k * k; sy *= 1 + (1 - k) * 0.7;
+    }
     g.scale.set(sx, sy, sx);
 
     if (this.shownClimb > 0.01) g.rotation.x = -this.shownClimb * 1.35;      // l'araignée se plaque au mur
@@ -970,8 +975,10 @@ export class Mob {
     if (this.saddled) out.se = 1;
     if (this.trusting) out.tr = 1;
     if (this.base.metamorph) out.mt = this.metaTicks;
+    if (this.trade) out.td = { s: this.trade.seed, x: this.trade.xp, u: this.trade.uses };
+    if (this.traderLife !== undefined) out.tl = this.traderLife;
     if (this.leash?.player) out.lp = 1;
-    else if (this.leash) out.lf = [this.leash.x, this.leash.y, this.leash.z];
+    else if (this.leash && !this.leash.mob) out.lf = [this.leash.x, this.leash.y, this.leash.z];
     return out;
   }
 }

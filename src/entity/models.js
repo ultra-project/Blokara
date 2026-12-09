@@ -825,6 +825,8 @@ const VILLAGER_ROBES = {
   macon: { robe: 0x8a8478, trim: 0x5a5048, hat: null, dust: true },
   berger: { robe: 0xb0a07a, trim: 0xf0ece0, hat: 0x6a4a2a, wool: true },
   outilleur: { robe: 0x343638, trim: 0x8a5a2a, hat: null, apron: true, goggles: true },
+  // Marchand ambulant : longue robe de voyage bleu nuit à galon safran, capuche, sac à dos et couverture roulée.
+  marchand: { robe: 0x24427e, trim: 0xd89a2a, hat: null, hood: true, pack: true },
 };
 
 function villageois(key = 'fermier') {
@@ -875,6 +877,36 @@ function villageois(key = 'fermier') {
       { name: 'crown', parent: 'head', size: [0.42, 0.12, 0.42], pivot: [0, 0.54, 0], paint: (p) => (p.j === p.H - 1 ? rgb(key === 'fermier' ? 0x9a3a2a : style.trim) : rgb(style.hat)) },
     );
     if (style.feather) parts.push({ name: 'feather', parent: 'head', size: [0.03, 0.26, 0.08], pivot: [0.2, 0.62, -0.06], center: [0, 0.1, 0], rot: [-0.4, 0, -0.3], paint: (p) => (p.y > 0.06 ? rgb(0xc83a2a) : rgb(0xf0e8d8)) });
+  }
+  if (style.hood) {
+    // Capuche : posée sur le crâne, retombe derrière et sur les côtés ; doublure safran au bord du visage.
+    const hood = (p) => {
+      if (p.face === 'pz') return trim;
+      const h = hash(Math.round(p.mx * 40), Math.round(p.my * 40), Math.round(p.mz * 40), 157);
+      return h > 0.86 ? mul(robe, 0.8) : Math.round(p.my * 24) % 5 === 0 ? mul(robe, 0.9) : robe;
+    };
+    parts.push(
+      { name: 'hoodTop', parent: 'head', size: [0.48, 0.06, 0.46], pivot: [0, 0.49, -0.01], paint: hood },
+      { name: 'hoodBack', parent: 'head', size: [0.48, 0.52, 0.05], pivot: [0, 0.24, -0.225], paint: hood },
+      { name: 'hoodL', parent: 'head', geo: 'hoodSide', size: [0.04, 0.5, 0.42], pivot: [0.22, 0.25, 0.0], paint: hood },
+      { name: 'hoodR', parent: 'head', geo: 'hoodSide', size: [0.04, 0.5, 0.42], pivot: [-0.22, 0.25, 0.0] },
+      { name: 'cape', parent: 'torso', size: [0.5, 0.9, 0.04], pivot: [0, 0.0, -0.16], center: [0, 0.27, 0], paint: hood },
+    );
+  }
+  if (style.pack) {
+    // Sac à dos de cuir (rabat, boucles de laiton, coutures) et couverture roulée par-dessus.
+    const leather = rgb(0x7a4e2a);
+    const bag = (p) => {
+      if (p.face === 'nz' && p.y > 0.08) return p.y > 0.09 && Math.abs(p.x) < 0.03 && p.y < 0.12 ? rgb(0xd8b040) : mul(leather, 0.82); // rabat et boucle
+      if (Math.abs(Math.abs(p.x) - 0.1) < 0.015 && p.face === 'nz') return rgb(0x3a2414);                               // sangles
+      return hash(Math.round(p.mx * 40), Math.round(p.my * 40), Math.round(p.mz * 40), 159) > 0.85 ? mul(leather, 0.88) : leather;
+    };
+    const roll = (p) => (Math.round(p.x * 40) % 4 === 0 ? rgb(0x9a2a24) : Math.abs(p.x) > 0.17 ? rgb(0x6a5a40) : rgb(0x4e6a4a));
+    parts.push(
+      { name: 'pack', parent: 'torso', size: [0.38, 0.42, 0.18], pivot: [0, 0.38, -0.27], paint: bag },
+      { name: 'bedroll', parent: 'torso', size: [0.44, 0.13, 0.13], pivot: [0, 0.66, -0.26], paint: roll },
+      { name: 'cup', parent: 'pack', size: [0.07, 0.08, 0.07], pivot: [0.22, -0.1, 0], paint: () => rgb(0xa8acb0) },
+    );
   }
   return { kind: 'villager', density: 16, legSwing: 0.5, parts };
 }
@@ -2206,6 +2238,35 @@ function lama(key = 'creme') {
   });
 }
 
+/**
+ * Lama de marchand : le lama, paré d'une couverture de laine bleue tissée de losanges d'or, bordée de rouge,
+ * aux pompons rouges aux quatre coins, et d'un licol tressé.
+ */
+function lama_marchand(key = 'creme') {
+  const def = lama(key);
+  const blue = rgb(0x2a4a9a), gold = rgb(0xe0b040), red = rgb(0xb8322a), cream = rgb(0xf0e4c4);
+  const weave = (u, v) => {
+    if (v < 0.12 || v > 0.88 || u < 0.06 || u > 0.94) return red;                 // bordure
+    const du = Math.abs(((u * 4) % 1) - 0.5), dv = Math.abs(((v * 2) % 1) - 0.5);
+    const d = du + dv;
+    if (d < 0.18) return gold;                                                     // losange
+    if (Math.abs(d - 0.32) < 0.05) return cream;                                   // liseré
+    return hash(Math.round(u * 40), Math.round(v * 40), 0, 977) > 0.9 ? mul(blue, 0.85) : blue;
+  };
+  const top = (p) => weave((p.z + 0.31) / 0.62, (p.x + 0.28) / 0.56);
+  const side = (p) => weave((p.z + 0.31) / 0.62, (0.16 - p.y) / 0.32);
+  def.parts.push(
+    { name: 'blanket', parent: 'body', size: [0.56, 0.05, 0.62], pivot: [0, 0.27, 0], paint: top },
+    { name: 'drapeL', parent: 'body', geo: 'drape', size: [0.03, 0.32, 0.62], pivot: [0.28, 0.1, 0], paint: side },
+    { name: 'drapeR', parent: 'body', geo: 'drape', size: [0.03, 0.32, 0.62], pivot: [-0.28, 0.1, 0] },
+    ...[[0.29, 0.3], [0.29, -0.3], [-0.29, 0.3], [-0.29, -0.3]].map(([x, z], i) => ({
+      name: `tassel${i}`, parent: 'body', geo: 'tassel', size: [0.05, 0.1, 0.05], pivot: [x, -0.1, z], ...(i === 0 ? { paint: (p) => (p.y > 0.03 ? gold : red) } : {}),
+    })),
+    { name: 'halter', parent: 'head', size: [0.24, 0.05, 0.26], pivot: [0, -0.02, 0.12], paint: (p) => (Math.round((p.x + p.z) * 50) % 2 ? red : gold) },
+  );
+  return def;
+}
+
 const FROG_SKINS = { vert: [0x5a9a3a, 0xc8d890], brun: [0x9a6a3a, 0xe0c890], gris: [0x8a948a, 0xe0e4d8] };
 function grenouille(key = 'vert') {
   const [a, b] = FROG_SKINS[key] ?? FROG_SKINS.vert;
@@ -3446,6 +3507,7 @@ const DEFS = {
   lapin, chevre, renard, perroquet, tortue, poisson, calmar, chauve_souris, villageois, loup, ours_polaire,
   araignee, rampeur, slime,
   cerf, canard, herisson, papillon, moussard,
+  lama_marchand, marchand_ambulant: () => villageois('marchand'),
   cheval, ane, mule, chat, ocelot, saumon, poisson_tropical, poisson_globe, calmar_luisant, tetard, panda, tatou, dromadaire, lama, grenouille, axolotl, abeille, dauphin,
   beluga, orque, baleine, requin, raie, meduse, pieuvre, hippocampe, crabe, phoque,
   momie, noye, squelette_givre, sentinelle, bonhomme_givre, rodeur, herboriste, brigand, engoulevent, baudroie,
