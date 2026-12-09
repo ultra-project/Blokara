@@ -4767,6 +4767,55 @@ function prepare(type, key = '') {
 }
 
 /**
+ * Face avant (+Z) d'une pièce, repeinte à `density` pixels par bloc (les peintures qui comptent les pixels
+ * gardent leur dessin, comme pour `legacy`) : visages des screamers et halos des yeux (gameplay/frissons.js).
+ * Rend { W, H, size: [l, h, p], center, pixels: [[r, g, b, lumineux]] ligne par ligne, glow: [{ x, y, z, c }] }
+ * (positions dans le repère de l'articulation de la pièce), ou null si l'espèce ou la pièce n'existe pas.
+ */
+export function sampleFace(type, key = '', partName = 'head', density = 0) {
+  if (!DEFS[type]) return null;
+  const { def } = prepare(type, key);
+  const origins = new Map();
+  let part = null, paint = null, origin = null;
+  for (const pt of def.parts) {
+    const base = pt.parent ? origins.get(pt.parent) : [0, 0, 0];
+    const pivot = [base[0] + pt.pivot[0], base[1] + pt.pivot[1], base[2] + pt.pivot[2]];
+    origins.set(pt.name, pivot);
+    if (pt.name === partName) {
+      part = pt;
+      const c = pt.center ?? [0, 0, 0];
+      origin = [pivot[0] + c[0], pivot[1] + c[1], pivot[2] + c[2]];
+    }
+  }
+  if (!part) return null;
+  paint = part.paint ?? def.parts.find((pt) => (pt.geo ?? pt.name) === (part.geo ?? part.name) && pt.paint)?.paint;
+  if (!paint) return null;
+  const [w, h, d] = part.size;
+  const face = FACES[4]; // pz
+  const legacy = def.legacy || (density && density !== def.density ? def.density : 0);
+  const dens = density || def.density;
+  const W = Math.max(1, Math.round(w * dens)), H = Math.max(1, Math.round(h * dens));
+  const c0 = part.center ?? [0, 0, 0];
+  const pixels = [], glow = [];
+  for (let j = 0; j < H; j++) {
+    for (let i = 0; i < W; i++) {
+      const [x, y, z] = face.pos((i + 0.5) / W, (j + 0.5) / H, w, h, d);
+      const p = { face: 'pz', i, j, W, H, x, y, z, mx: origin[0] + x, my: origin[1] + y, mz: origin[2] + z };
+      if (legacy) {
+        p.W = Math.max(1, Math.round(w * legacy)); p.H = Math.max(1, Math.round(h * legacy));
+        p.i = Math.min(p.W - 1, Math.floor(((i + 0.5) / W) * p.W)); p.j = Math.min(p.H - 1, Math.floor(((j + 0.5) / H) * p.H));
+      }
+      let c = paint(p);
+      const lit = !!c[3];
+      if (!lit) c = mul(c, 0.93 + 0.14 * grain(p, 0));
+      pixels.push([Math.round(Math.max(0, Math.min(255, c[0]))), Math.round(Math.max(0, Math.min(255, c[1]))), Math.round(Math.max(0, Math.min(255, c[2]))), lit]);
+      if (lit) glow.push({ i, j, x: c0[0] + x, y: c0[1] + y, z: c0[2] + z, c: [c[0], c[1], c[2]] });
+    }
+  }
+  return { W, H, size: part.size, center: c0, pixels, glow };
+}
+
+/**
  * Construit une instance de modèle : { group, parts: { nom: Group }, material, shell, kind, def, emissiveBase }.
  * Les géométries et textures sont partagées par espèce et par robe ; les matériaux sont propres à l'instance
  * (teinte). `shell` : matériau translucide des pièces `shell` (gelée du slime), ou null.

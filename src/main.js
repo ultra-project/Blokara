@@ -50,6 +50,7 @@ import { TradeScreen } from './ui/TradeScreen.js';
 import { LeashRenderer } from './render/leashes.js';
 import { showTalismanFlash } from './ui/TalismanFlash.js';
 import { showCurseFlash } from './ui/CurseFlash.js';
+import { Frissons } from './gameplay/frissons.js';
 import { Throwables } from './gameplay/throwables.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { EnchantTables, bindEnchantTables } from './render/enchantTable.js';
@@ -313,6 +314,8 @@ hud.setContext({
 const entities = new EntityManager({ scene, world, player, cycle });
 // Sons, musique et particules (branchement provisoire) : abonnés au bus d'événements.
 const fx = initAudioAndParticles({ events, scene, camera, player, cycle, world });
+// Frissons : yeux luisants, cœur qui bat, présences et screamers (gameplay/frissons.js).
+const frissons = new Frissons({ entities, player, camera, view, world, cycle, audio: fx.audio.engine, isPaused: () => !player.locked });
 // Météo (surface seulement) : pluie, neige ou sable selon le biome, orages, sol mouillé (render/Weather.js).
 const weatherFX = dimension.hasSky ? new Weather({
   scene, camera, world, player, cycle, particles: fx.particles, sky, clouds, view, events,
@@ -678,6 +681,7 @@ const options = new Options({
     document.documentElement.style.setProperty('--ui-scale', o.uiScale ?? 1);
     hud.applySettings({ showCoords: o.showCoords, showFps: o.showFps, showCompass: o.showCompass });
     minimap.setEnabled(o.showMinimap !== false);
+    frissons.setOptions({ screamers: o.screamers !== false });
     screen.fit?.();
     wantedRenderDistance = o.renderDistance;
     if (qualityChoice !== (o.quality ?? 'auto')) {
@@ -914,6 +918,7 @@ function frame() {
   updateFog();
   weatherFX?.postUpdate(scene.fog, player.headInWater || player.headInLava);
   fx.update(dt);
+  if (readyTime !== null) frissons.update(dt);
   blockAnims.update(dt);
   treeFalls.update(dt);
   enchantTables.update(dt);
@@ -983,7 +988,7 @@ function frame() {
   requestAnimationFrame(frame);
 }
 frame();
-if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, title, bannerCloth, get ready() { return readyTime !== null; } };
+if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, title, bannerCloth, frissons, cycle, get ready() { return readyTime !== null; } };
 
 // Vision nocturne (potion) : le terrain reçoit une lumière ambiante forte.
 function updateNightVision() {
