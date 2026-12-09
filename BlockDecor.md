@@ -1,23 +1,23 @@
 ---
 source_file: "src/render/blockDecor.js"
 type: "code"
-community: "items/icons.js"
+community: "blockDecor.js"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/blockDecorjs
 ---
 
 # BlockDecor
 
 ## Connections
-- [[dot-build()]] - `method` [EXTRACTED]
-- [[dot-constructor()_59]] - `method` [EXTRACTED]
-- [[dot-dispose()_3]] - `method` [EXTRACTED]
-- [[dot-lightAt()_2]] - `method` [EXTRACTED]
-- [[dot-update()_10]] - `method` [EXTRACTED]
+- [[dot-build()_4]] - `method` [EXTRACTED]
+- [[dot-constructor()_101]] - `method` [EXTRACTED]
+- [[dot-dispose()_6]] - `method` [EXTRACTED]
+- [[dot-lightAt()_3]] - `method` [EXTRACTED]
+- [[dot-update()_32]] - `method` [EXTRACTED]
 - [[blockDecor.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

@@ -1,19 +1,21 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "ItemEntity"
-location: "L125"
+community: "Tutorial"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntity
+  - community/Tutorial
 ---
 
 # .render()
 
 ## Connections
-- [[dot-applyLight()]] - `calls` [EXTRACTED]
-- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_5]] - `calls` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntity
+#graphify/code #graphify/EXTRACTED #community/Tutorial

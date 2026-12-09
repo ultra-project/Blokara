@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "three"
+community: "dynamite.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/dynamitetestjs
 ---
 
 # PrimedDynamite.js
@@ -29,4 +29,4 @@ tags:
 - [[fuseLook()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

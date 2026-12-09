@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "Inventory"
-location: "L8"
+community: "DayCycle.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/DayCyclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

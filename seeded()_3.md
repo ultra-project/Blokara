@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/commerce.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "commerce.js"
-location: "L133"
+community: "elise-entities.test.js"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/elise-entitiestestjs
 ---
 
 # seeded()
 
 ## Connections
-- [[commerce.js]] - `contains` [EXTRACTED]
-- [[offersFor()]] - `calls` [EXTRACTED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "LucineGoal"
-location: "L78"
+community: "Vitals"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/Vitals
 ---
 
 # .constructor()
 
 ## Connections
-- [[LucineGoal]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/Vitals

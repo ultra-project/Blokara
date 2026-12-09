@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "elise-entities.test.js"
-location: "L119"
+community: "dynamite.test.js"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/dynamitetestjs
 ---
 
 # .detach()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-clear()_4]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

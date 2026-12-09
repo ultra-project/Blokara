@@ -1,17 +1,19 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L29"
+community: "Quality.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/Qualityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[levelIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

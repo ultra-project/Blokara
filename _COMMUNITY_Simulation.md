@@ -9,10 +9,10 @@ members: 32
 
 ## Members
 - [[dot-areaReady()]] - code - src/world/simulation.js
-- [[dot-constructor()_77]] - code - src/world/simulation.js
+- [[dot-constructor()_65]] - code - src/world/simulation.js
 - [[dot-destroyBlock()]] - code - src/world/simulation.js
 - [[dot-flowCosts()]] - code - src/world/simulation.js
-- [[dot-get()_3]] - code - src/world/simulation.js
+- [[dot-get()_4]] - code - src/world/simulation.js
 - [[dot-gravityTick()]] - code - src/world/simulation.js
 - [[dot-invalidateCache()]] - code - src/world/simulation.js
 - [[dot-lavaRate()]] - code - src/world/simulation.js
@@ -35,8 +35,8 @@ members: 32
 - [[dot-scheduleTick()_1]] - code - src/world/World.js
 - [[dot-serialize()_5]] - code - src/world/simulation.js
 - [[dot-slope()]] - code - src/world/simulation.js
-- [[dot-tick()_38]] - code - src/world/simulation.js
-- [[dot-update()_20]] - code - src/world/simulation.js
+- [[dot-tick()_24]] - code - src/world/simulation.js
+- [[dot-update()_21]] - code - src/world/simulation.js
 - [[Simulation]] - code - src/world/simulation.js
 - [[blocked()]] - code - src/world/simulation.js
 - [[posKey()_2]] - code - src/world/simulation.js
@@ -49,14 +49,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_World]]
+- 5 edges to [[_COMMUNITY_blockIndex]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 3 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
-- [[Simulation]] - degree 31, connects to 3 communities
+- [[Simulation]] - degree 31, connects to 2 communities
 - [[dot-onBlockChanged()]] - degree 8, connects to 2 communities
 - [[dot-runScheduled()]] - degree 9, connects to 1 community
 - [[blocked()]] - degree 5, connects to 1 community

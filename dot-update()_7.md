@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "enchantTable.js"
-location: "L580"
+community: "SurvivalHud.js"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/SurvivalHudjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-stepScan()]] - `calls` [EXTRACTED]
-- [[dot-syncRigs()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/SurvivalHudjs

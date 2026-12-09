@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/blockDecor.js"
 type: "code"
-community: "items/icons.js"
+community: "blockDecor.js"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/blockDecorjs
 ---
 
 # paintingCanvas()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
 - [[blockDecor.js]] - `contains` [EXTRACTED]
-- [[rng()_2]] - `calls` [EXTRACTED]
+- [[rng()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

@@ -1,18 +1,18 @@
 ---
-source_file: "tests/player.test.js"
+source_file: "src/world/structures/asie.js"
 type: "code"
-community: "player.test.js"
-location: "L26"
+community: "withState"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/playertestjs
+  - community/withState
 ---
 
 # platform()
 
 ## Connections
-- [[makePlayer()]] - `calls` [EXTRACTED]
-- [[player.test.js]] - `contains` [EXTRACTED]
+- [[asie.js]] - `contains` [EXTRACTED]
+- [[planTemple()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/playertestjs
+#graphify/code #graphify/EXTRACTED #community/withState

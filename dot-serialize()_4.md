@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L115"
+community: "Mob"
+location: "L994"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/Mob
 ---
 
 # .serialize()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/Mob

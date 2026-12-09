@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "Mob.js"
-location: "L13"
+community: "Chat"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/Chat
 ---
 
 # .constructor()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[dot-close()]] - `calls` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/Chat

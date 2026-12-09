@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "audio.test.js"
-location: "L23"
+community: "HoverGoal"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/HoverGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[SwoopGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/HoverGoal

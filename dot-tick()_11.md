@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Mob.js"
-location: "L181"
+community: "LookAtPlayerGoal"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/LookAtPlayerGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[StingGoal]] - `method` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[LookAtPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/LookAtPlayerGoal

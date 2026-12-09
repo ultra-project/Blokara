@@ -12,7 +12,7 @@ tags:
 # lerp()
 
 ## Connections
-- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[dot-update()_12]] - `calls` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
 - [[fireColor()]] - `calls` [EXTRACTED]
 

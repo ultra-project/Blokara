@@ -12,8 +12,8 @@ tags:
 # .renderFooter()
 
 ## Connections
-- [[dot-constructor()_75]] - `calls` [EXTRACTED]
-- [[dot-render()_8]] - `calls` [EXTRACTED]
+- [[dot-constructor()_56]] - `calls` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[bundleWeight()]] - `calls` [EXTRACTED]
 - [[describeEnchants()]] - `calls` [EXTRACTED]

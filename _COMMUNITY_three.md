@@ -1,67 +1,77 @@
 ---
 type: community
-members: 54
+members: 64
 ---
 
 # three
 
-**Members:** 54 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[dot-attach()_3]] - code - src/entity/Arrow.js
-- [[dot-attach()_4]] - code - src/entity/Fireball.js
-- [[dot-computePath()]] - code - src/entity/Mob.js
-- [[dot-constructor()_50]] - code - src/entity/Arrow.js
-- [[dot-constructor()_51]] - code - src/entity/Fireball.js
-- [[dot-deflect()]] - code - src/entity/Fireball.js
-- [[dot-dispenseArrow()]] - code - src/entity/EntityManager.js
-- [[dot-impact()]] - code - src/entity/Fireball.js
-- [[dot-radius()]] - code - src/entity/Fireball.js
-- [[dot-render()_5]] - code - src/entity/Arrow.js
-- [[dot-render()_6]] - code - src/entity/Fireball.js
-- [[dot-shootArrow()]] - code - src/entity/EntityManager.js
-- [[dot-shootFireball()]] - code - src/entity/EntityManager.js
-- [[dot-shootPlayerArrow()]] - code - src/entity/EntityManager.js
-- [[dot-tick()_35]] - code - src/entity/Arrow.js
-- [[dot-tick()_36]] - code - src/entity/Fireball.js
-- [[ARROW_GRAVITY]] - code - src/entity/Arrow.js
-- [[ARROW_SPEED]] - code - src/entity/Arrow.js
-- [[Arrow]] - code - src/entity/Arrow.js
-- [[Arrow.js]] - code - src/entity/Arrow.js
-- [[Body.js]] - code - src/entity/Body.js
-- [[CHAIN_FUSE]] - code - src/entity/PrimedDynamite.js
-- [[DIRS_1]] - code - src/entity/pathfinding.js
-- [[DIRS4]] - code - src/entity/blockReader.js
-- [[DYNAMITE_FUSE]] - code - src/entity/PrimedDynamite.js
-- [[DYNAMITE_POWER]] - code - src/entity/PrimedDynamite.js
-- [[FLASH_GEO]] - code - src/entity/PrimedDynamite.js
-- [[FORWARD]] - code - src/entity/Arrow.js
-- [[FULL]] - code - src/world/behaviors.js
-- [[Fireball]] - code - src/entity/Fireball.js
-- [[Fireball.js]] - code - src/entity/Fireball.js
-- [[IS_LAVA]] - code - src/entity/blockReader.js
-- [[LARGE_FIREBALL]] - code - src/entity/Fireball.js
-- [[LAVA]] - code - src/entity/blockReader.js
-- [[LIQUID]] - code - src/entity/blockReader.js
-- [[OPAQUE]] - code - src/entity/blockReader.js
-- [[PAPER_BALL]] - code - src/entity/Fireball.js
-- [[PrimedDynamite.js]] - code - src/entity/PrimedDynamite.js
-- [[SMALL_FIREBALL]] - code - src/entity/Fireball.js
-- [[SOLID]] - code - src/entity/blockReader.js
-- [[TICK]] - code - src/entity/Body.js
-- [[TIP_GEO]] - code - src/entity/Arrow.js
-- [[WATER_1]] - code - src/entity/blockReader.js
-- [[aimArrow()]] - code - src/entity/Arrow.js
-- [[aimFireball()]] - code - src/entity/Fireball.js
-- [[blockReader.js]] - code - src/entity/blockReader.js
-- [[blockTop()]] - code - src/entity/blockReader.js
-- [[classify()]] - code - src/entity/pathfinding.js
-- [[findPath()]] - code - src/entity/pathfinding.js
-- [[floorOffset()]] - code - src/entity/pathfinding.js
-- [[hit]] - code - src/entity/Body.js
-- [[pathfinding.js]] - code - src/entity/pathfinding.js
-- [[supports()]] - code - src/entity/blockReader.js
+- [[dot-applyLight()]] - code - src/entity/ItemEntity.js
+- [[dot-buildMeshes()]] - code - src/entity/ItemEntity.js
+- [[dot-clear()_3]] - code - src/ui/ItemPreview.js
+- [[dot-constructor()_40]] - code - src/ui/AvatarPreview.js
+- [[dot-constructor()_41]] - code - src/ui/ItemPreview.js
+- [[dot-disposeMeshes()]] - code - src/entity/ItemEntity.js
+- [[dot-ensureRenderer()]] - code - src/ui/AvatarPreview.js
+- [[dot-hide()]] - code - src/ui/ItemPreview.js
+- [[dot-init()]] - code - src/ui/ItemPreview.js
+- [[dot-loop()]] - code - src/ui/ItemPreview.js
+- [[dot-place()]] - code - src/ui/ItemPreview.js
+- [[dot-position()]] - code - src/entity/ItemEntity.js
+- [[dot-prepare()]] - code - src/ui/AvatarPreview.js
+- [[dot-prepare()_1]] - code - src/ui/ItemPreview.js
+- [[dot-rebuildHeld()]] - code - src/player/PlayerView.js
+- [[dot-render()_2]] - code - src/entity/ItemEntity.js
+- [[dot-serialize()_1]] - code - src/entity/ItemEntity.js
+- [[dot-setObject()]] - code - src/ui/ItemPreview.js
+- [[dot-show()_1]] - code - src/ui/ItemPreview.js
+- [[dot-tick()_19]] - code - src/entity/ItemEntity.js
+- [[dot-update()_8]] - code - src/ui/AvatarPreview.js
+- [[ALL_TYPES]] - code - src/entity/species.js
+- [[ARMOR_SLOTS]] - code - src/player/armor.js
+- [[AvatarPreview]] - code - src/ui/AvatarPreview.js
+- [[AvatarPreview.js]] - code - src/ui/AvatarPreview.js
+- [[ITEM_LIFETIME]] - code - src/entity/ItemEntity.js
+- [[ItemEntity]] - code - src/entity/ItemEntity.js
+- [[ItemEntity.js]] - code - src/entity/ItemEntity.js
+- [[ItemPreview]] - code - src/ui/ItemPreview.js
+- [[ItemPreview.js]] - code - src/ui/ItemPreview.js
+- [[MERGE_RADIUS]] - code - src/entity/ItemEntity.js
+- [[PICKUP_DELAY_DEFAULT]] - code - src/entity/ItemEntity.js
+- [[PICKUP_DELAY_PLAYER]] - code - src/entity/ItemEntity.js
+- [[PIECES]] - code - src/player/armorModel.js
+- [[addEventListener()_2]] - code - tests/player.test.js
+- [[addGlint()]] - code - src/render/enchantGlint.js
+- [[applyArmor()]] - code - src/player/armorModel.js
+- [[armorModel.js]] - code - src/player/armorModel.js
+- [[buildHeldItem()]] - code - src/player/heldItem.js
+- [[disposeHeldItem()]] - code - src/player/heldItem.js
+- [[enchantGlint.js]] - code - src/render/enchantGlint.js
+- [[glintMaterial()]] - code - src/render/enchantGlint.js
+- [[glintWarmObject()]] - code - src/render/enchantGlint.js
+- [[grainTexture()]] - code - src/player/armorModel.js
+- [[guardShaders()]] - code - src/render/shaderGuard.js
+- [[isEnchanted()]] - code - src/render/enchantGlint.js
+- [[keep]] - code - src/render/shaderGuard.js
+- [[lightStamp()]] - code - src/render/shaderGuard.js
+- [[makePlayer()]] - code - tests/player.test.js
+- [[pixelTexture()]] - code - src/render/warmObjects.js
+- [[placeInHand()]] - code - src/player/PlayerView.js
+- [[platform()]] - code - tests/player.test.js
+- [[player.test.js]] - code - tests/player.test.js
+- [[previewWarmObjects()]] - code - src/ui/AvatarPreview.js
+- [[ready()]] - code - src/render/shaderGuard.js
+- [[round2()]] - code - src/entity/ItemEntity.js
+- [[sceneWarmObjects()]] - code - src/render/warmObjects.js
+- [[shaderGuard.js]] - code - src/render/shaderGuard.js
+- [[speed()]] - code - tests/player.test.js
 - [[three]] - concept - package.json
+- [[tintArmor()]] - code - src/player/armorModel.js
+- [[uniforms]] - code - src/render/enchantGlint.js
+- [[warmObjects.js]] - code - src/render/warmObjects.js
+- [[warmUp()]] - code - src/render/shaderGuard.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,43 +81,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_EntityManager.js]]
-- 20 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 15 edges to [[_COMMUNITY_BLOCK]]
-- 13 edges to [[_COMMUNITY_Mob.js]]
-- 13 edges to [[_COMMUNITY_events.js]]
-- 11 edges to [[_COMMUNITY_buildModel]]
-- 8 edges to [[_COMMUNITY_dot-tick]]
-- 8 edges to [[_COMMUNITY_getItem]]
-- 7 edges to [[_COMMUNITY_behaviors.js]]
-- 4 edges to [[_COMMUNITY_EntityManager]]
-- 4 edges to [[_COMMUNITY_BlockReader]]
+- 25 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 19 edges to [[_COMMUNITY_PlayerView.js]]
+- 16 edges to [[_COMMUNITY_getItem]]
+- 14 edges to [[_COMMUNITY_main.js]]
+- 10 edges to [[_COMMUNITY_EntityManager.js]]
+- 8 edges to [[_COMMUNITY_heldItem.js]]
+- 6 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 6 edges to [[_COMMUNITY_portalOpening.js]]
+- 6 edges to [[_COMMUNITY_Mob.js]]
+- 5 edges to [[_COMMUNITY_enchantFX.test.js]]
+- 5 edges to [[_COMMUNITY_ChestAnimations]]
+- 5 edges to [[_COMMUNITY_models.js]]
+- 4 edges to [[_COMMUNITY_dynamite.test.js]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
 - 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 3 edges to [[_COMMUNITY_Mob]]
-- 3 edges to [[_COMMUNITY_models.js]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_PlayerView.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_specials.js]]
+- 3 edges to [[_COMMUNITY_chestAnimations.js]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_InventoryScreen]]
+- 2 edges to [[_COMMUNITY_Player.js]]
 - 2 edges to [[_COMMUNITY_package.json]]
-- 2 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_player.test.js]]
-- 2 edges to [[_COMMUNITY_enchantTable.js]]
+- 2 edges to [[_COMMUNITY_BlockReader]]
+- 1 edge to [[_COMMUNITY_EntityManager]]
+- 1 edge to [[_COMMUNITY_particles.js]]
 - 1 edge to [[_COMMUNITY_PostFX]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 1 edge to [[_COMMUNITY_audio.test.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_harness.js]]
+- 1 edge to [[_COMMUNITY_fishing.js]]
+- 1 edge to [[_COMMUNITY_blockDecor.js]]
 - 1 edge to [[_COMMUNITY_DayCycle.js]]
-- 1 edge to [[_COMMUNITY_leashes.js]]
-- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
+- 1 edge to [[_COMMUNITY_enchantTable.js]]
+- 1 edge to [[_COMMUNITY_attelage.js]]
 
 ## Top bridge nodes
-- [[three]] - degree 55, connects to 27 communities
-- [[blockReader.js]] - degree 34, connects to 8 communities
-- [[Body.js]] - degree 27, connects to 8 communities
-- [[TICK]] - degree 17, connects to 7 communities
-- [[Arrow.js]] - degree 19, connects to 6 communities
+- [[three]] - degree 55, connects to 28 communities
+- [[ItemEntity.js]] - degree 27, connects to 10 communities
+- [[ItemPreview.js]] - degree 20, connects to 6 communities
+- [[buildHeldItem()]] - degree 18, connects to 6 communities
+- [[AvatarPreview.js]] - degree 23, connects to 5 communities

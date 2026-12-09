@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "InventoryScreen"
 location: "L939"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/InventoryScreen
 ---
 
 # .clickOutput()
@@ -18,7 +18,7 @@ tags:
 - [[findRecipe()]] - `calls` [EXTRACTED]
 - [[isBundle()]] - `calls` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
-- [[same()_1]] - `calls` [EXTRACTED]
+- [[same()]] - `calls` [EXTRACTED]
 - [[takeFurnaceXp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

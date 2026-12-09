@@ -1,18 +1,18 @@
 ---
 source_file: "src/world/dimensions.js"
 type: "code"
-community: "nature.test.js"
+community: "BLOCK"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/BLOCK
 ---
 
 # createGenerator()
 
 ## Connections
-- [[dot-constructor()_84]] - `calls` [EXTRACTED]
+- [[dot-constructor()_37]] - `calls` [EXTRACTED]
 - [[EliseGenerator]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

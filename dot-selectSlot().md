@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".bindEvents"
+community: ".constructor"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bindEvents
+  - community/constructor
 ---
 
 # .selectSlot()
@@ -18,4 +18,4 @@ tags:
 - [[dot-pickBlock()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bindEvents
+#graphify/code #graphify/EXTRACTED #community/constructor

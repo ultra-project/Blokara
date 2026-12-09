@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "BLOCK"
+community: "heldItem.js"
 location: "L1555"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/heldItemjs
 ---
 
 # iconMask()
@@ -18,4 +18,4 @@ tags:
 - [[icones.test.js]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/heldItemjs

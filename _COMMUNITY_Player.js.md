@@ -1,90 +1,88 @@
 ---
 type: community
-members: 77
+members: 75
 ---
 
 # Player.js
 
-**Members:** 77 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[dot-canSprint()]] - code - src/player/Vitals.js
-- [[dot-dead()]] - code - src/player/Vitals.js
+- [[dot-cancel()]] - code - src/gameplay/fishing.js
+- [[dot-clear()]] - code - src/gameplay/xpOrbs.js
+- [[dot-constructor()_2]] - code - src/gameplay/BlockEntities.js
+- [[dot-constructor()_3]] - code - src/gameplay/xpOrbs.js
+- [[dot-ensure()]] - code - src/gameplay/BlockEntities.js
+- [[dot-get()]] - code - src/gameplay/BlockEntities.js
+- [[dot-key()]] - code - src/gameplay/BlockEntities.js
+- [[dot-pending()]] - code - src/gameplay/xpOrbs.js
+- [[dot-remove()]] - code - src/gameplay/BlockEntities.js
+- [[dot-remove()_1]] - code - src/gameplay/xpOrbs.js
+- [[dot-restore()_1]] - code - src/gameplay/BlockEntities.js
+- [[dot-serialize()]] - code - src/gameplay/BlockEntities.js
+- [[dot-spawn()]] - code - src/gameplay/xpOrbs.js
+- [[dot-tick()]] - code - src/gameplay/BlockEntities.js
+- [[dot-update()]] - code - src/gameplay/xpOrbs.js
+- [[dot-updateEnvironment()]] - code - src/player/Player.js
 - [[ARMORED_SOURCES]] - code - src/player/armor.js
+- [[BLOCK_COUNT]] - code - src/world/blocks.js
 - [[BREWING]] - code - src/gameplay/potions.js
 - [[BREW_SECONDS]] - code - src/gameplay/potions.js
+- [[BlockEntities]] - code - src/gameplay/BlockEntities.js
+- [[BlockEntities.js]] - code - src/gameplay/BlockEntities.js
+- [[COMPOST_READY]] - code - src/gameplay/farming.js
+- [[CONTAINER_KEYS]] - code - src/gameplay/BlockEntities.js
+- [[CONTAINER_SIZE]] - code - src/gameplay/BlockEntities.js
 - [[DEFAULT_HOTBAR]] - code - src/world/blocks.js
 - [[DRINK_TIME]] - code - src/gameplay/potions.js
+- [[FUEL_BREWS]] - code - src/gameplay/potions.js
 - [[FULL_BOX]] - code - src/player/Player.js
+- [[FURNACE_KINDS]] - code - src/gameplay/BlockEntities.js
 - [[HAND]] - code - src/player/Player.js
-- [[INGREDIENTS]] - code - src/gameplay/potions.js
-- [[NEW_2]] - code - tests/objets.test.js
+- [[ORE_XP]] - code - src/gameplay/xp.js
 - [[Player.js]] - code - src/player/Player.js
 - [[REACH]] - code - src/player/Player.js
+- [[SHARED]] - code - src/gameplay/BlockEntities.js
+- [[SMELT_SECONDS]] - code - src/gameplay/crafting.js
+- [[SMELT_XP]] - code - src/gameplay/xp.js
 - [[SPEED]] - code - src/player/Player.js
 - [[THROW_INGREDIENTS]] - code - src/gameplay/potions.js
-- [[TIER_LEVEL_1]] - code - src/gameplay/crafting.js
-- [[Vitals]] - code - src/player/Vitals.js
-- [[Vitals.js]] - code - src/player/Vitals.js
-- [[armor.js]] - code - src/player/armor.js
-- [[armorStats()]] - code - src/player/armor.js
-- [[blockDrops()]] - code - src/gameplay/crafting.js
-- [[breakTime()]] - code - src/gameplay/crafting.js
+- [[XpOrbs]] - code - src/gameplay/xpOrbs.js
+- [[absorbWater()]] - code - src/gameplay/blocs.js
+- [[addCompost()]] - code - src/gameplay/farming.js
+- [[armorEnchantReduction()]] - code - src/gameplay/enchanting.js
+- [[bonusDamage()]] - code - src/gameplay/enchanting.js
 - [[brewResult()]] - code - src/gameplay/potions.js
 - [[canBrew()]] - code - src/gameplay/potions.js
-- [[canHarvest()]] - code - src/gameplay/crafting.js
-- [[crafting.js]] - code - src/gameplay/crafting.js
-- [[drinkPotion()]] - code - src/gameplay/potions.js
-- [[findRecipe()]] - code - src/gameplay/crafting.js
-- [[g()_3]] - code - tests/objets.test.js
-- [[g3()_1]] - code - tests/gameplay.test.js
-- [[gameplay.test.js]] - code - tests/gameplay.test.js
-- [[harvestDrops()]] - code - src/gameplay/crafting.js
+- [[compostChance()]] - code - src/gameplay/farming.js
+- [[drinkMessage()]] - code - src/gameplay/potions.js
+- [[enchantLevel()]] - code - src/gameplay/enchanting.js
+- [[fortuneDrops()]] - code - src/gameplay/enchanting.js
+- [[initSurvival()]] - code - src/gameplay/survival.js
 - [[isBottle()]] - code - src/gameplay/potions.js
+- [[isLiquid()]] - code - src/world/blocks.js
+- [[itemKeyForBlock()]] - code - src/items/items.js
 - [[jumpFactor()]] - code - src/gameplay/potions.js
-- [[loot_1]] - code - src/gameplay/crafting.js
-- [[objets.test.js]] - code - tests/objets.test.js
+- [[miningMultiplier()]] - code - src/gameplay/enchanting.js
+- [[mobXp()]] - code - src/gameplay/xp.js
+- [[newBrewingStand()]] - code - src/gameplay/potions.js
+- [[orbTexture()]] - code - src/gameplay/xpOrbs.js
+- [[oreXp()]] - code - src/gameplay/xp.js
 - [[outlineCache]] - code - src/player/Player.js
-- [[player()]] - code - tests/throwables.test.js
+- [[pointInBoxes()]] - code - src/player/Player.js
 - [[potions.js]] - code - src/gameplay/potions.js
-- [[rayBox()_1]] - code - src/player/Player.js
+- [[rayBox()]] - code - src/player/Player.js
 - [[raycastVoxels()]] - code - src/player/Player.js
-- [[reduceDamage()]] - code - src/player/armor.js
-- [[selectionBoxes()]] - code - src/world/behaviors.js
-- [[set()]] - code - tests/gameplay.test.js
-- [[setMode()]] - code - tests/gameplay.test.js
-- [[shieldBlocks()]] - code - src/player/Player.js
+- [[seq()]] - code - tests/survie.test.js
+- [[setFishing()]] - code - src/gameplay/fishing.js
+- [[smeltXp()]] - code - src/gameplay/xp.js
 - [[speedFactor()]] - code - src/gameplay/potions.js
-- [[src_data_loot]] - concept
-- [[src_data_loot_blocs]] - concept
-- [[src_data_loot_construction]] - concept
-- [[src_data_loot_elise]] - concept
-- [[src_data_loot_equipement]] - concept
-- [[src_data_loot_nature]] - concept
-- [[src_data_loot_survie]] - concept
-- [[src_data_loot_voltite]] - concept
-- [[src_data_recipes]] - concept
-- [[src_data_recipes_agriculture]] - concept
-- [[src_data_recipes_asie]] - concept
-- [[src_data_recipes_blocs]] - concept
-- [[src_data_recipes_bois]] - concept
-- [[src_data_recipes_construction]] - concept
-- [[src_data_recipes_creatures]] - concept
-- [[src_data_recipes_elise]] - concept
-- [[src_data_recipes_equipement]] - concept
-- [[src_data_recipes_fonctionnels]] - concept
-- [[src_data_recipes_inventes]] - concept
-- [[src_data_recipes_mobilier]] - concept
-- [[src_data_recipes_nature]] - concept
-- [[src_data_recipes_objets]] - concept
-- [[src_data_recipes_objets_lot5]] - concept
-- [[src_data_recipes_survie]] - concept
-- [[src_data_recipes_transport]] - concept
-- [[src_data_recipes_vegetation]] - concept
-- [[src_data_recipes_voltite]] - concept
+- [[splitXp()]] - code - src/gameplay/xpOrbs.js
+- [[survie.test.js]] - code - tests/survie.test.js
+- [[syncFurnaceLit()]] - code - src/gameplay/BlockEntities.js
 - [[tickBrewingStand()]] - code - src/gameplay/potions.js
-- [[ticks()_1]] - code - tests/gameplay.test.js
-- [[trim()]] - code - src/gameplay/crafting.js
+- [[totalForLevel()]] - code - src/gameplay/xp.js
+- [[xp.js]] - code - src/gameplay/xp.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -94,46 +92,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_getItem]]
-- 29 edges to [[_COMMUNITY_events.js]]
-- 29 edges to [[_COMMUNITY_BLOCK]]
-- 18 edges to [[_COMMUNITY_survie.test.js]]
-- 18 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 12 edges to [[_COMMUNITY_nature.test.js]]
-- 12 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 10 edges to [[_COMMUNITY_blocs.js]]
-- 10 edges to [[_COMMUNITY_blocks.js]]
-- 10 edges to [[_COMMUNITY_behaviors.js]]
-- 9 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 8 edges to [[_COMMUNITY_dot-updateVitals]]
-- 8 edges to [[_COMMUNITY_stations.js]]
+- 52 edges to [[_COMMUNITY_getItem]]
+- 42 edges to [[_COMMUNITY_blocks.js]]
+- 21 edges to [[_COMMUNITY_BLOCK]]
+- 19 edges to [[_COMMUNITY_blockIndex]]
+- 13 edges to [[_COMMUNITY_enchanting.js]]
+- 12 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 11 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 9 edges to [[_COMMUNITY_fishing.js]]
+- 8 edges to [[_COMMUNITY_Experience]]
+- 8 edges to [[_COMMUNITY_dot-updateActions]]
 - 8 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 8 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 7 edges to [[_COMMUNITY_dot-constructor]]
-- 6 edges to [[_COMMUNITY_Inventory]]
-- 4 edges to [[_COMMUNITY_Player]]
-- 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 4 edges to [[_COMMUNITY_dot-updateActions]]
-- 4 edges to [[_COMMUNITY_Hud.js]]
-- 3 edges to [[_COMMUNITY_dot-restore]]
+- 5 edges to [[_COMMUNITY_Player]]
+- 5 edges to [[_COMMUNITY_voltite-machines.js]]
+- 5 edges to [[_COMMUNITY_dot-damage]]
+- 4 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_withState]]
+- 3 edges to [[_COMMUNITY_Keybinds]]
+- 3 edges to [[_COMMUNITY_blocs.js]]
+- 3 edges to [[_COMMUNITY_blocks-behaviors.js]]
 - 3 edges to [[_COMMUNITY_voltite.js]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_voltite-machines.js]]
-- 3 edges to [[_COMMUNITY_player.test.js]]
-- 2 edges to [[_COMMUNITY_Experience]]
+- 3 edges to [[_COMMUNITY_mesher.js]]
+- 3 edges to [[_COMMUNITY_stations.js]]
+- 2 edges to [[_COMMUNITY_Vitals]]
+- 2 edges to [[_COMMUNITY_fire.js]]
 - 2 edges to [[_COMMUNITY_InventoryScreen]]
-- 2 edges to [[_COMMUNITY_commands.js]]
-- 2 edges to [[_COMMUNITY_mesher.js]]
-- 2 edges to [[_COMMUNITY_keybinds.js]]
-- 2 edges to [[_COMMUNITY_itemName]]
-- 1 edge to [[_COMMUNITY_Keybinds]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_enchanting.js]]
+- 2 edges to [[_COMMUNITY_SurvivalHud.js]]
+- 2 edges to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_fonctionnels.js]]
+- 1 edge to [[_COMMUNITY_mobilier.js]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
 
 ## Top bridge nodes
-- [[Player.js]] - degree 88, connects to 22 communities
-- [[crafting.js]] - degree 87, connects to 18 communities
-- [[findRecipe()]] - degree 30, connects to 13 communities
-- [[blockDrops()]] - degree 23, connects to 11 communities
-- [[potions.js]] - degree 32, connects to 10 communities
+- [[Player.js]] - degree 88, connects to 19 communities
+- [[survie.test.js]] - degree 81, connects to 14 communities
+- [[BlockEntities.js]] - degree 36, connects to 10 communities
+- [[isLiquid()]] - degree 19, connects to 9 communities
+- [[BLOCK_COUNT]] - degree 11, connects to 9 communities

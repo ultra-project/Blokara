@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "buildModel"
+community: "three"
 location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/three
 ---
 
 # ALL_TYPES
@@ -17,4 +17,4 @@ tags:
 - [[species.js]] - `contains` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/three

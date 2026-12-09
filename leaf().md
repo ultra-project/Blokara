@@ -1,22 +1,27 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/world/features/trees.js"
 type: "code"
-community: "items/icons.js"
-location: "L300"
+community: "trees.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/treesjs
 ---
 
 # leaf()
 
 ## Connections
-- [[dot-set()_1]] - `calls` [INFERRED]
-- [[drawFlower()]] - `calls` [EXTRACTED]
-- [[drawVegetation()]] - `calls` [EXTRACTED]
-- [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[sh()]] - `calls` [EXTRACTED]
-- [[spritePixels()]] - `calls` [EXTRACTED]
+- [[cerisier()]] - `calls` [EXTRACTED]
+- [[champignonBrun()]] - `calls` [EXTRACTED]
+- [[champignonRouge()]] - `calls` [EXTRACTED]
+- [[chenePale()]] - `calls` [EXTRACTED]
+- [[disc()]] - `calls` [EXTRACTED]
+- [[epicea()]] - `calls` [EXTRACTED]
+- [[erable()]] - `calls` [EXTRACTED]
+- [[peuplier()]] - `calls` [EXTRACTED]
+- [[roundCanopy()]] - `calls` [EXTRACTED]
+- [[sylvelune()]] - `calls` [EXTRACTED]
+- [[trees.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

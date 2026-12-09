@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "buildModel"
+community: "three"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/three
 ---
 
 # glintMaterial()
@@ -16,4 +16,4 @@ tags:
 - [[enchantGlint.js]] - `contains` [EXTRACTED]
 - [[glintWarmObject()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/three

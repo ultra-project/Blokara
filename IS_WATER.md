@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: ".tick"
+community: "Mob.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Mobjs
 ---
 
 # IS_WATER
@@ -19,4 +19,4 @@ tags:
 - [[blockReader.js]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Mobjs

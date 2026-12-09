@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ItemEntity"
-location: "L69"
+community: "HoverGoal"
+location: "L742"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntity
+  - community/HoverGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-pickIdle()]] - `calls` [EXTRACTED]
+- [[HoverGoal]] - `method` [EXTRACTED]
+- [[airBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntity
+#graphify/code #graphify/EXTRACTED #community/HoverGoal

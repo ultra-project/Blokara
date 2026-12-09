@@ -1,12 +1,12 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "BLOCK"
+community: "asie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/asietestjs
 ---
 
 # asie.test.js
@@ -20,7 +20,7 @@ tags:
 - [[Chunk]] - `imports` [EXTRACTED]
 - [[Chunk.js]] - `imports_from` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES_2]] - `imports` [EXTRACTED]
 - [[MAX_BAMBOO_HEIGHT]] - `imports` [EXTRACTED]
 - [[NEW_BLOCKS]] - `contains` [EXTRACTED]
 - [[PATTERNS]] - `imports` [EXTRACTED]
@@ -34,7 +34,7 @@ tags:
 - [[blockDrops()]] - `imports` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[cache]] - `contains` [EXTRACTED]
+- [[cache_1]] - `contains` [EXTRACTED]
 - [[census()]] - `contains` [EXTRACTED]
 - [[chunk()]] - `contains` [EXTRACTED]
 - [[commands.js]] - `imports_from` [EXTRACTED]
@@ -65,4 +65,4 @@ tags:
 - [[temples]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/asietestjs

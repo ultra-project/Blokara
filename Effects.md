@@ -12,13 +12,13 @@ tags:
 # Effects
 
 ## Connections
-- [[dot-clear()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_56]] - `calls` [EXTRACTED]
-- [[dot-constructor()_55]] - `method` [EXTRACTED]
+- [[dot-clear()_5]] - `method` [EXTRACTED]
+- [[dot-constructor()_50]] - `calls` [EXTRACTED]
+- [[dot-constructor()_49]] - `method` [EXTRACTED]
 - [[dot-explosion()_1]] - `method` [EXTRACTED]
 - [[dot-fuseSparks()]] - `method` [EXTRACTED]
 - [[dot-spawn()_2]] - `method` [EXTRACTED]
-- [[dot-update()_8]] - `method` [EXTRACTED]
+- [[dot-update()_11]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[effects.js]] - `contains` [EXTRACTED]
 

@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: ".tick"
-location: "L202"
+community: "dynamite.test.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/dynamitetestjs
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_3]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
-- [[disposeModel()]] - `calls` [EXTRACTED]
+- [[dot-clear()_4]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

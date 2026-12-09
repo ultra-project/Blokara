@@ -2,7 +2,7 @@
 source_file: "src/entity/ai.js"
 type: "code"
 community: "FugitiveGoal"
-location: "L961"
+location: "L968"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,14 +12,14 @@ tags:
 # FugitiveGoal
 
 ## Connections
-- [[dot-canContinue()_21]] - `method` [EXTRACTED]
-- [[dot-canStart()_26]] - `method` [EXTRACTED]
-- [[dot-constructor()_87]] - `method` [EXTRACTED]
-- [[dot-near()_3]] - `method` [EXTRACTED]
-- [[dot-pick()_5]] - `method` [EXTRACTED]
-- [[dot-start()_27]] - `method` [EXTRACTED]
-- [[dot-stop()_25]] - `method` [EXTRACTED]
-- [[dot-tick()_40]] - `method` [EXTRACTED]
+- [[dot-canContinue()_22]] - `method` [EXTRACTED]
+- [[dot-canStart()_28]] - `method` [EXTRACTED]
+- [[dot-constructor()_107]] - `method` [EXTRACTED]
+- [[dot-near()_4]] - `method` [EXTRACTED]
+- [[dot-pick()_6]] - `method` [EXTRACTED]
+- [[dot-start()_29]] - `method` [EXTRACTED]
+- [[dot-stop()_27]] - `method` [EXTRACTED]
+- [[dot-tick()_42]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

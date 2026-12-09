@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "TemptGoal"
-location: "L228"
+community: "Sheet"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TemptGoal
+  - community/Sheet
 ---
 
 # .constructor()
 
 ## Connections
-- [[TemptGoal]] - `method` [EXTRACTED]
+- [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TemptGoal
+#graphify/code #graphify/EXTRACTED #community/Sheet

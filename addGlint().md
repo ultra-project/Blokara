@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "buildModel"
+community: "three"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildModel
+  - community/three
 ---
 
 # addGlint()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-buildMeshes()]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
-- [[dot-update()_13]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[ItemEntity.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[enchantGlint.js]] - `contains` [EXTRACTED]
 - [[glintMaterial()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildModel
+#graphify/code #graphify/EXTRACTED #community/three

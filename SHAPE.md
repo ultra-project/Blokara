@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "audio.test.js"
+community: "particles.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/particlesjs
 ---
 
 # SHAPE
@@ -19,4 +19,4 @@ tags:
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

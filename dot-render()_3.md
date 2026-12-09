@@ -1,19 +1,19 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: ".tick"
+community: "dynamite.test.js"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/dynamitetestjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_6]] - `calls` [INFERRED]
+- [[dot-update()_9]] - `calls` [INFERRED]
 - [[PrimedDynamite]] - `method` [EXTRACTED]
 - [[fuseLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

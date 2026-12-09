@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: ".tick"
+community: "dynamite.test.js"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/dynamitetestjs
 ---
 
 # .collides()
@@ -15,4 +15,4 @@ tags:
 - [[dot-scan()]] - `calls` [EXTRACTED]
 - [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

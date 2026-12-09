@@ -1,15 +1,14 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # stations.js
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[ANVIL_WEAR]] - code - src/gameplay/stations.js
-- [[ENCHANTMENTS]] - code - src/gameplay/enchanting.js
 - [[MATERIALS]] - code - src/gameplay/stations.js
 - [[STATIONS]] - code - src/gameplay/stations.js
 - [[anvilResult()]] - code - src/gameplay/stations.js
@@ -37,22 +36,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 8 edges to [[_COMMUNITY_Player.js]]
-- 6 edges to [[_COMMUNITY_enchanting.js]]
+- 12 edges to [[_COMMUNITY_getItem]]
+- 7 edges to [[_COMMUNITY_blockIndex]]
 - 5 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_Inventory]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_nature.test.js]]
+- 5 edges to [[_COMMUNITY_enchanting.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_dot-damage]]
+- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
-- [[stations.js]] - degree 33, connects to 9 communities
-- [[maxDurability()]] - degree 15, connects to 6 communities
+- [[stations.js]] - degree 33, connects to 8 communities
+- [[maxDurability()]] - degree 15, connects to 5 communities
 - [[anvilResult()]] - degree 9, connects to 2 communities
-- [[matches()]] - degree 7, connects to 2 communities
-- [[ENCHANTMENTS]] - degree 3, connects to 2 communities
+- [[ANVIL_WEAR]] - degree 3, connects to 2 communities
+- [[matches()]] - degree 7, connects to 1 community

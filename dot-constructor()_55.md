@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "BlockReader"
-location: "L40"
+community: "PlayerView.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/PlayerViewjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Effects]] - `method` [EXTRACTED]
-- [[ExplosionFX]] - `calls` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

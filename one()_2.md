@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "fonctionnels.test.js"
-location: "L22"
+community: "mobilier.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/mobilierjs
 ---
 
 # one()
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

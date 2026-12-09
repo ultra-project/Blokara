@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "fonctionnels.test.js"
+community: "blockIndex"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelstestjs
+  - community/blockIndex
 ---
 
 # fonctionnels.test.js
@@ -43,7 +43,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[fakePlayer()_1]] - `contains` [EXTRACTED]
+- [[fakePlayer()_2]] - `contains` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[fonctionnels.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
@@ -51,10 +51,10 @@ tags:
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[light.js]] - `imports_from` [EXTRACTED]
-- [[makeWorld()_9]] - `contains` [EXTRACTED]
+- [[makeWorld()_12]] - `contains` [EXTRACTED]
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[modelBoxes()]] - `imports` [EXTRACTED]
-- [[num()_1]] - `contains` [EXTRACTED]
+- [[num()]] - `contains` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
@@ -62,15 +62,15 @@ tags:
 - [[smithingResult()]] - `imports` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
-- [[st()_3]] - `contains` [EXTRACTED]
+- [[st()]] - `contains` [EXTRACTED]
 - [[stationOf()]] - `imports` [EXTRACTED]
 - [[stations.js]] - `imports_from` [EXTRACTED]
 - [[stepCampfire()]] - `imports` [EXTRACTED]
 - [[stonecutterOutputs()]] - `imports` [EXTRACTED]
 - [[tickFurnace()]] - `imports` [EXTRACTED]
-- [[use()_3]] - `contains` [EXTRACTED]
+- [[use()]] - `contains` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

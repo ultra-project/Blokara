@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "survie.test.js"
-location: "L135"
+community: "particles.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/particlesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

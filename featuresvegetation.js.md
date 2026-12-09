@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "features/vegetation.js"
+community: "hash2D"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/features/vegetationjs
+  - community/hash2D
 ---
 
 # features/vegetation.js
@@ -24,7 +24,7 @@ tags:
 - [[CORALS]] - `contains` [EXTRACTED]
 - [[DEAD_PLANTS]] - `contains` [EXTRACTED]
 - [[FANS]] - `contains` [EXTRACTED]
-- [[FLOWERS_2]] - `contains` [EXTRACTED]
+- [[FLOWERS]] - `contains` [EXTRACTED]
 - [[GREEN_SOIL]] - `contains` [EXTRACTED]
 - [[LUSH_FLOWERS]] - `contains` [EXTRACTED]
 - [[SEABED]] - `contains` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[veg()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/features/vegetationjs
+#graphify/code #graphify/EXTRACTED #community/hash2D

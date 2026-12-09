@@ -1,18 +1,24 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "Player"
-location: "L626"
+community: "PlayerView.js"
+location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/PlayerViewjs
 ---
 
 # .updateCamera()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-applyBlastShake()]] - `calls` [EXTRACTED]
+- [[dot-obstacleDistance()]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[ease()]] - `calls` [EXTRACTED]
+- [[releaseFollow()]] - `calls` [EXTRACTED]
+- [[rummageGrab()]] - `calls` [EXTRACTED]
+- [[smooth()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

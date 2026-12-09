@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "three"
+community: "Mob.js"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/Mobjs
 ---
 
 # DIRS4
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blockReader.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/Mobjs

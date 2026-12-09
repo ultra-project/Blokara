@@ -1,8 +1,8 @@
 ---
-source_file: ".github/workflows/tests.yml"
+source_file: ".github/workflows/obsidian.yml"
 type: "code"
 community: "steps"
-location: "L13"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,9 @@ tags:
 # with
 
 ## Connections
-- [[cache_7]] - `contains` [EXTRACTED]
-- [[node-version_1]] - `contains` [EXTRACTED]
+- [[include-hidden-files]] - `contains` [EXTRACTED]
+- [[name_5]] - `contains` [EXTRACTED]
+- [[path_2]] - `contains` [EXTRACTED]
 - [[steps_5]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

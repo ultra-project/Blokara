@@ -12,7 +12,7 @@ tags:
 # .local()
 
 ## Connections
-- [[dot-constructor()_61]] - `calls` [EXTRACTED]
+- [[dot-constructor()_53]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/minimaptestjs

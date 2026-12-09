@@ -1,12 +1,12 @@
 ---
 source_file: "tests/carrieres.test.js"
 type: "code"
-community: "BLOCK"
+community: "TerrainGenerator.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/TerrainGeneratorjs
 ---
 
 # nearest()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[carrieres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

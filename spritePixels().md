@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "items/icons.js"
+community: "spritePixels"
 location: "L592"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/spritePixels
 ---
 
 # spritePixels()
@@ -17,7 +17,7 @@ tags:
 - [[dot-line()]] - `calls` [INFERRED]
 - [[dot-outline()]] - `calls` [INFERRED]
 - [[dot-rect()]] - `calls` [INFERRED]
-- [[dot-set()_1]] - `calls` [INFERRED]
+- [[dot-set()_5]] - `calls` [INFERRED]
 - [[Px]] - `calls` [EXTRACTED]
 - [[TerrainMaterial.js]] - `imports` [EXTRACTED]
 - [[attelage.test.js]] - `imports` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[drawRail()]] - `calls` [EXTRACTED]
 - [[drawVegetation()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[leaf()]] - `calls` [EXTRACTED]
+- [[leaf()_1]] - `calls` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[rng()_1]] - `calls` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

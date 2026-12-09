@@ -12,7 +12,7 @@ tags:
 # .close()
 
 ## Connections
-- [[dot-constructor()_28]] - `calls` [EXTRACTED]
+- [[dot-constructor()_13]] - `calls` [EXTRACTED]
 - [[dot-onClose()]] - `calls` [EXTRACTED]
 - [[dot-submit()]] - `calls` [EXTRACTED]
 - [[Chat]] - `method` [EXTRACTED]

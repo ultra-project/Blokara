@@ -12,7 +12,7 @@ tags:
 # .sampleSwing()
 
 ## Connections
-- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[dot-update()_15]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[ease()]] - `calls` [EXTRACTED]
 - [[swingBody()]] - `calls` [EXTRACTED]

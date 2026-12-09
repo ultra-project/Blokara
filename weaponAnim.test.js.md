@@ -12,7 +12,7 @@ tags:
 # weaponAnim.test.js
 
 ## Connections
-- [[KINDS_1]] - `contains` [EXTRACTED]
+- [[KINDS_2]] - `contains` [EXTRACTED]
 - [[SWING_TIMES]] - `imports` [EXTRACTED]
 - [[Spring]] - `imports` [EXTRACTED]
 - [[bowModel.js]] - `imports_from` [EXTRACTED]

@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "ChestAnimations"
-location: "L295"
+community: "Options.js"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/Optionsjs
 ---
 
 # .close()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-constructor()_90]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

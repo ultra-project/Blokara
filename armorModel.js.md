@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "player.test.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/playertestjs
+  - community/three
 ---
 
 # armorModel.js
@@ -25,4 +25,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintArmor()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/playertestjs
+#graphify/code #graphify/EXTRACTED #community/three

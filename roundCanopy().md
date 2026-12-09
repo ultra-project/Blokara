@@ -15,7 +15,7 @@ tags:
 - [[acajou()]] - `calls` [EXTRACTED]
 - [[chene()]] - `calls` [EXTRACTED]
 - [[disc()]] - `calls` [EXTRACTED]
-- [[leaf()_1]] - `calls` [EXTRACTED]
+- [[leaf()]] - `calls` [EXTRACTED]
 - [[trees.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/treesjs

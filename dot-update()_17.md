@@ -23,7 +23,7 @@ tags:
 - [[lavaSound()]] - `indirect_call` [INFERRED]
 - [[rand()]] - `calls` [EXTRACTED]
 - [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[smooth()_4]] - `calls` [EXTRACTED]
 - [[waterfallLevel()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/offlinejs

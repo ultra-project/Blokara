@@ -1,17 +1,17 @@
 ---
-source_file: "tests/world.test.js"
+source_file: "tests/biomes.test.js"
 type: "code"
-community: "BLOCK"
-location: "L20"
+community: "TerrainGenerator.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/TerrainGeneratorjs
 ---
 
 # hash()
 
 ## Connections
-- [[world.test.js]] - `contains` [EXTRACTED]
+- [[biomes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

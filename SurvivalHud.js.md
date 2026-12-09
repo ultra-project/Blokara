@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "main.js"
+community: "SurvivalHud.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/SurvivalHudjs
 ---
 
 # SurvivalHud.js
@@ -17,4 +17,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/SurvivalHudjs

@@ -16,6 +16,6 @@ tags:
 - [[dot-lepismeOut()]] - `calls` [EXTRACTED]
 - [[dot-lightAt()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

@@ -28,19 +28,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_EntityManager.js]]
+- 4 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_Mob.js]]
 - 2 edges to [[_COMMUNITY_EntityManager]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 2 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_nature.test.js]]
-- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 1 edge to [[_COMMUNITY_dot-tick]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_dynamite.test.js]]
 - 1 edge to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[specials.js]] - degree 23, connects to 10 communities
+- [[specials.js]] - degree 23, connects to 6 communities
 - [[specialTick()]] - degree 5, connects to 2 communities
 - [[teleportAway()]] - degree 5, connects to 2 communities
-- [[SEEDS]] - degree 3, connects to 2 communities
+- [[SEEDS]] - degree 3, connects to 1 community

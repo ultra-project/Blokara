@@ -1,22 +1,22 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "simulation-hooks.js"
+community: "blockIndex"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/blockIndex
 ---
 
 # .findSafeGround()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [EXTRACTED]
+- [[dot-getBlock()_1]] - `calls` [EXTRACTED]
 - [[dot-getSurfaceHeight()]] - `calls` [EXTRACTED]
 - [[dot-isChunkReadyAt()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

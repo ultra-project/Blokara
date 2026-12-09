@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "main.js"
+community: "SurvivalHud.js"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/SurvivalHudjs
 ---
 
 # EFFECT_INFO
@@ -16,4 +16,4 @@ tags:
 - [[SurvivalHud.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/SurvivalHudjs

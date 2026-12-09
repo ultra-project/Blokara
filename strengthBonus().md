@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "getItem"
+community: ".updateActions"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/updateActions
 ---
 
 # strengthBonus()
@@ -17,4 +17,4 @@ tags:
 - [[creatures-lot6.test.js]] - `calls` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/updateActions

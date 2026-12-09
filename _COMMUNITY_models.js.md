@@ -16,7 +16,7 @@ members: 38
 - [[CHICKEN_PAL]] - code - src/entity/models.js
 - [[DEFS]] - code - src/entity/models.js
 - [[DUCK_PLUMES]] - code - src/entity/models.js
-- [[FACES]] - code - src/entity/models.js
+- [[FACES_1]] - code - src/entity/models.js
 - [[FROG_SKINS]] - code - src/entity/models.js
 - [[HORSE_COATS]] - code - src/entity/models.js
 - [[LLAMA_COATS]] - code - src/entity/models.js
@@ -41,7 +41,7 @@ members: 38
 - [[dragon_tempete()]] - code - src/entity/models.js
 - [[fishEye()]] - code - src/entity/models.js
 - [[fishModel()]] - code - src/entity/models.js
-- [[hash()_5]] - code - src/entity/models.js
+- [[hash()_2]] - code - src/entity/models.js
 - [[models.js]] - code - src/entity/models.js
 - [[poisson_globe()]] - code - src/entity/models.js
 - [[poisson_tropical()]] - code - src/entity/models.js
@@ -60,23 +60,20 @@ SORT file.name ASC
 - 27 edges to [[_COMMUNITY_mul]]
 - 18 edges to [[_COMMUNITY_headPainter]]
 - 14 edges to [[_COMMUNITY_retintAll]]
+- 11 edges to [[_COMMUNITY_elise-entities.test.js]]
 - 5 edges to [[_COMMUNITY_momie]]
-- 5 edges to [[_COMMUNITY_buildModel]]
-- 5 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 5 edges to [[_COMMUNITY_three]]
 - 4 edges to [[_COMMUNITY_Atlas]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_three]]
-- 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 4 edges to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_Blokara]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_dot-tick]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
-- 1 edge to [[_COMMUNITY_player.test.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 185, connects to 18 communities
+- [[models.js]] - degree 185, connects to 15 communities
 - [[dragonModel()]] - degree 11, connects to 4 communities
 - [[cochonLaineux()]] - degree 5, connects to 3 communities
 - [[poisson_globe()]] - degree 5, connects to 3 communities

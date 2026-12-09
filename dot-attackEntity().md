@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".bindEvents"
+community: ".updateActions"
 location: "L924"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bindEvents
+  - community/updateActions
 ---
 
 # .attackEntity()
@@ -19,4 +19,4 @@ tags:
 - [[bonusDamage()]] - `calls` [EXTRACTED]
 - [[strengthBonus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bindEvents
+#graphify/code #graphify/EXTRACTED #community/updateActions

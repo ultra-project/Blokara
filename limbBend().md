@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[bowModel.js]] - `imports` [EXTRACTED]
 - [[buildBow()]] - `calls` [EXTRACTED]
-- [[update()]] - `calls` [EXTRACTED]
+- [[update()_1]] - `calls` [EXTRACTED]
 - [[weaponAnim.js]] - `contains` [EXTRACTED]
 - [[weaponAnim.test.js]] - `imports` [EXTRACTED]
 

@@ -12,7 +12,7 @@ tags:
 # .keysHtml()
 
 ## Connections
-- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
 - [[escapeHtml()_1]] - `calls` [EXTRACTED]
 

@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "items/icons.js"
-location: "L162"
+community: "EnchantTables"
+location: "L703"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/EnchantTables
 ---
 
 # .dispose()
 
 ## Connections
-- [[dot-update()_10]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

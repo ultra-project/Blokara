@@ -12,6 +12,6 @@ tags:
 # cache
 
 ## Connections
-- [[with]] - `contains` [EXTRACTED]
+- [[with_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pagesyml

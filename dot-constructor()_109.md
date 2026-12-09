@@ -1,19 +1,21 @@
 ---
-source_file: "src/gameplay/throwables.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "Throwables"
-location: "L42"
+community: "TradeScreen.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Throwables
+  - community/TradeScreenjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-launchRocket()]] - `calls` [EXTRACTED]
-- [[dot-throwPotion()]] - `calls` [EXTRACTED]
-- [[Throwables]] - `method` [EXTRACTED]
+- [[dot-close()_9]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
+- [[parchmentTexture()]] - `calls` [EXTRACTED]
+- [[plankTexture()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Throwables
+#graphify/code #graphify/EXTRACTED #community/TradeScreenjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/crafting.js"
+source_file: "tests/obtention.test.js"
 type: "code"
-community: "Player.js"
-location: "L48"
+community: "elise-entities.test.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/elise-entitiestestjs
 ---
 
 # TIER_LEVEL
 
 ## Connections
-- [[crafting.js]] - `contains` [EXTRACTED]
+- [[obtention.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

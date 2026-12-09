@@ -9,7 +9,7 @@ members: 60
 
 ## Members
 - [[AROUND]] - code - src/gameplay/voltite.js
-- [[B()]] - code - src/gameplay/voltite.js
+- [[B()_1]] - code - src/gameplay/voltite.js
 - [[BUTTONS]] - code - src/gameplay/voltite.js
 - [[BUTTON_TICKS]] - code - src/gameplay/voltite.js
 - [[FRAGILE_MODELS]] - code - src/gameplay/voltite.js
@@ -29,7 +29,7 @@ members: 60
 - [[clip()]] - code - src/gameplay/voltite.js
 - [[comparatorRear()]] - code - src/gameplay/voltite-machines.js
 - [[conductorPower()]] - code - src/gameplay/voltite.js
-- [[def()_2]] - code - src/gameplay/voltite.js
+- [[def()]] - code - src/gameplay/voltite.js
 - [[detonate()]] - code - src/gameplay/voltite.js
 - [[doorTick()]] - code - src/gameplay/voltite.js
 - [[emitPower()]] - code - src/gameplay/voltite.js
@@ -77,23 +77,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_voltite-machines.js]]
-- 14 edges to [[_COMMUNITY_events.js]]
-- 9 edges to [[_COMMUNITY_blocks.js]]
+- 25 edges to [[_COMMUNITY_voltite-machines.js]]
+- 10 edges to [[_COMMUNITY_blockIndex]]
 - 8 edges to [[_COMMUNITY_mesher.js]]
-- 6 edges to [[_COMMUNITY_behaviors.js]]
+- 8 edges to [[_COMMUNITY_withState]]
+- 7 edges to [[_COMMUNITY_blocks.js]]
 - 5 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 5 edges to [[_COMMUNITY_mobilier.js]]
 - 4 edges to [[_COMMUNITY_fire.js]]
-- 4 edges to [[_COMMUNITY_blocs.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
 - 3 edges to [[_COMMUNITY_Player.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
 - 3 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 2 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_fonctionnels.test.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_blocs.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_portal.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_dynamite.test.js]]
 
 ## Top bridge nodes
-- [[voltite.js]] - degree 102, connects to 14 communities
+- [[voltite.js]] - degree 102, connects to 17 communities
 - [[emitPower()]] - degree 10, connects to 2 communities
 - [[pressPlate()]] - degree 9, connects to 2 communities
 - [[isWire()]] - degree 9, connects to 2 communities

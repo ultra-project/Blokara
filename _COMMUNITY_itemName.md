@@ -37,22 +37,22 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_InventoryScreen]]
+- 12 edges to [[_COMMUNITY_getItem]]
 - 10 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 8 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_t]]
 - 4 edges to [[_COMMUNITY_Hud.js]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
-- 3 edges to [[_COMMUNITY_itemsicons.js]]
+- 4 edges to [[_COMMUNITY_TradeScreen.js]]
 - 3 edges to [[_COMMUNITY_commands.js]]
 - 2 edges to [[_COMMUNITY_Menus.js]]
+- 2 edges to [[_COMMUNITY_itemsicons.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_Player.js]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
-- [[itemName()]] - degree 17, connects to 6 communities
-- [[iconURL()]] - degree 14, connects to 5 communities
-- [[recipeBook.js]] - degree 14, connects to 5 communities
+- [[itemName()]] - degree 17, connects to 7 communities
+- [[iconURL()]] - degree 14, connects to 6 communities
 - [[dot-renderBook()]] - degree 15, connects to 3 communities
+- [[recipeBook.js]] - degree 14, connects to 3 communities
 - [[dot-renderBookList()]] - degree 7, connects to 3 communities

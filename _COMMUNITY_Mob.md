@@ -1,24 +1,28 @@
 ---
 type: community
-members: 60
+members: 48
 ---
 
 # Mob
 
-**Members:** 60 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[dot-alive()]] - code - src/entity/Mob.js
+- [[dot-active()_2]] - code - src/entity/ai.js
+- [[dot-alive()_1]] - code - src/entity/Mob.js
 - [[dot-applyEffect()]] - code - src/entity/Mob.js
 - [[dot-applyShape()]] - code - src/entity/Mob.js
 - [[dot-arrowHitMob()]] - code - src/entity/EntityManager.js
-- [[dot-attach()]] - code - src/entity/Mob.js
+- [[dot-attach()_2]] - code - src/entity/Mob.js
 - [[dot-canHop()]] - code - src/entity/Mob.js
-- [[dot-damage()_1]] - code - src/entity/Mob.js
+- [[dot-computePath()]] - code - src/entity/Mob.js
+- [[dot-constructor()_47]] - code - src/entity/ai.js
+- [[dot-damage()]] - code - src/entity/Mob.js
 - [[dot-dash()]] - code - src/entity/Mob.js
 - [[dot-die()]] - code - src/entity/Mob.js
 - [[dot-driveByRider()]] - code - src/entity/Mob.js
 - [[dot-faceToward()]] - code - src/entity/Mob.js
+- [[dot-facing()]] - code - src/entity/Mob.js
 - [[dot-fireballHitMob()]] - code - src/entity/EntityManager.js
 - [[dot-followPath()]] - code - src/entity/Mob.js
 - [[dot-growUp()]] - code - src/entity/Mob.js
@@ -30,15 +34,14 @@ members: 60
 - [[dot-lookAtTarget()]] - code - src/entity/Mob.js
 - [[dot-modelKey()]] - code - src/entity/Mob.js
 - [[dot-navigateTo()]] - code - src/entity/Mob.js
-- [[dot-position()_1]] - code - src/entity/Mob.js
+- [[dot-position()_3]] - code - src/entity/Mob.js
 - [[dot-provoke()]] - code - src/entity/Mob.js
-- [[dot-render()_2]] - code - src/entity/Mob.js
+- [[dot-render()_5]] - code - src/entity/Mob.js
 - [[dot-renderFlames()]] - code - src/entity/Mob.js
 - [[dot-safeStep()]] - code - src/entity/Mob.js
 - [[dot-scale()]] - code - src/entity/Mob.js
-- [[dot-seat()]] - code - src/entity/Mob.js
 - [[dot-sense()]] - code - src/entity/Mob.js
-- [[dot-serialize()_1]] - code - src/entity/Mob.js
+- [[dot-serialize()_4]] - code - src/entity/Mob.js
 - [[dot-simulate()]] - code - src/entity/Mob.js
 - [[dot-simulateFly()]] - code - src/entity/Mob.js
 - [[dot-simulateSwim()]] - code - src/entity/Mob.js
@@ -48,26 +51,11 @@ members: 60
 - [[dot-stopNav()]] - code - src/entity/Mob.js
 - [[dot-teleport()]] - code - src/entity/Mob.js
 - [[dot-think()]] - code - src/entity/Mob.js
-- [[dot-tick()_31]] - code - src/entity/ai.js
+- [[dot-tick()_23]] - code - src/entity/ai.js
+- [[dot-updateTarget()]] - code - src/entity/Mob.js
 - [[dot-walkOnLava()]] - code - src/entity/Mob.js
-- [[BOX]] - code - src/entity/harness.js
-- [[IRON]] - code - src/entity/harness.js
-- [[LEATHER]] - code - src/entity/harness.js
-- [[LEATHER_DARK]] - code - src/entity/harness.js
+- [[GoalSelector]] - code - src/entity/ai.js
 - [[Mob]] - code - src/entity/Mob.js
-- [[RIDEABLE]] - code - src/entity/harness.js
-- [[box()_2]] - code - src/entity/harness.js
-- [[buildLabel()]] - code - src/entity/harness.js
-- [[buildSaddle()]] - code - src/entity/harness.js
-- [[disposeGear()]] - code - src/entity/harness.js
-- [[harness.js]] - code - src/entity/harness.js
-- [[ironTexture()]] - code - src/entity/harness.js
-- [[leatherTexture()]] - code - src/entity/harness.js
-- [[nameTexture()]] - code - src/entity/harness.js
-- [[popScale()]] - code - src/entity/harness.js
-- [[saddleDropOffset()]] - code - src/entity/harness.js
-- [[saddleTop()]] - code - src/entity/harness.js
-- [[syncGear()]] - code - src/entity/harness.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -78,16 +66,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Mob.js]]
-- 7 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 6 edges to [[_COMMUNITY_getItem]]
 - 5 edges to [[_COMMUNITY_EntityManager]]
-- 3 edges to [[_COMMUNITY_three]]
+- 5 edges to [[_COMMUNITY_elise-entities.test.js]]
 - 2 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_buildModel]]
+- 2 edges to [[_COMMUNITY_harness.js]]
 
 ## Top bridge nodes
-- [[Mob]] - degree 45, connects to 5 communities
-- [[harness.js]] - degree 22, connects to 3 communities
-- [[dot-render()_2]] - degree 7, connects to 2 communities
-- [[dot-attach()]] - degree 5, connects to 2 communities
-- [[dot-sense()]] - degree 4, connects to 2 communities
+- [[Mob]] - degree 46, connects to 5 communities
+- [[dot-render()_5]] - degree 7, connects to 3 communities
+- [[GoalSelector]] - degree 7, connects to 2 communities
+- [[dot-attach()_2]] - degree 5, connects to 2 communities
+- [[dot-sense()]] - degree 4, connects to 1 community

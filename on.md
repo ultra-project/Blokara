@@ -1,19 +1,18 @@
 ---
-source_file: ".github/workflows/pages.yml"
+source_file: ".github/workflows/tests.yml"
 type: "code"
-community: "pages.yml"
-location: "L5"
+community: "steps"
+location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pagesyml
+  - community/steps
 ---
 
 # on
 
 ## Connections
-- [[pages.yml]] - `contains` [EXTRACTED]
-- [[push]] - `contains` [EXTRACTED]
-- [[workflow_dispatch]] - `contains` [EXTRACTED]
+- [[pull_request]] - `contains` [EXTRACTED]
+- [[tests.yml]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pagesyml
+#graphify/code #graphify/EXTRACTED #community/steps

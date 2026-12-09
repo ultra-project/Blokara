@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-add()_2]] - `method` [EXTRACTED]
 - [[dot-block()]] - `method` [EXTRACTED]
-- [[dot-constructor()_93]] - `method` [EXTRACTED]
-- [[dot-getBlock()_1]] - `method` [EXTRACTED]
-- [[dot-setBlock()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_85]] - `method` [EXTRACTED]
+- [[dot-getBlock()]] - `method` [EXTRACTED]
+- [[dot-setBlock()]] - `method` [EXTRACTED]
 - [[dot-sky()]] - `method` [EXTRACTED]
 - [[light.test.js]] - `contains` [EXTRACTED]
 - [[tunnelWorld()]] - `calls` [EXTRACTED]

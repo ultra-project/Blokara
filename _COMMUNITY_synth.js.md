@@ -1,11 +1,11 @@
 ---
 type: community
-members: 75
+members: 74
 ---
 
 # synth.js
 
-**Members:** 75 nodes
+**Members:** 74 nodes
 
 ## Members
 - [[ACTIONS]] - code - src/audio/synth.js
@@ -26,7 +26,6 @@ members: 75
 - [[cureBeatSound()]] - code - src/audio/synth.js
 - [[curedSound()]] - code - src/audio/synth.js
 - [[deathSound()]] - code - src/audio/synth.js
-- [[demonGrowlSound()]] - code - src/audio/synth.js
 - [[demonRoarSound()]] - code - src/audio/synth.js
 - [[eatSound()]] - code - src/audio/synth.js
 - [[echo()]] - code - src/audio/synth.js
@@ -92,8 +91,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 75 edges to [[_COMMUNITY_offline.js]]
-- 21 edges to [[_COMMUNITY_portalOpening.js]]
+- 74 edges to [[_COMMUNITY_offline.js]]
+- 23 edges to [[_COMMUNITY_portalOpening.js]]
 - 8 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_music.js]]
 

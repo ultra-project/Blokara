@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "t"
+community: "main.js"
 location: "L895"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/mainjs
 ---
 
 # debugLines()
@@ -19,4 +19,4 @@ tags:
 - [[qualityLevel()]] - `calls` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/mainjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/asie.test.js"
 type: "code"
-community: "BLOCK"
+community: "asie.test.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/asietestjs
 ---
 
 # chunk()
@@ -16,4 +16,4 @@ tags:
 - [[asie.test.js]] - `contains` [EXTRACTED]
 - [[at()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/asietestjs

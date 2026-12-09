@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "Player.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/getItem
 ---
 
 # crafting.js
@@ -18,9 +18,9 @@ tags:
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[LOOT_BLOCKS]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
-- [[RECIPES_1]] - `contains` [EXTRACTED]
+- [[RECIPES]] - `contains` [EXTRACTED]
 - [[SMELT_SECONDS]] - `contains` [EXTRACTED]
-- [[TIER_LEVEL_1]] - `contains` [EXTRACTED]
+- [[TIER_LEVEL]] - `contains` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
 - [[blockDrops()]] - `contains` [EXTRACTED]
@@ -46,7 +46,7 @@ tags:
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[isShearable()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[loot_1]] - `contains` [EXTRACTED]
+- [[loot]] - `contains` [EXTRACTED]
 - [[matches()]] - `contains` [EXTRACTED]
 - [[mobilier.test.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
@@ -100,4 +100,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/getItem
