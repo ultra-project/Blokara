@@ -2,7 +2,7 @@
 // Blocs : petit cube isométrique, boîtes isométriques (escaliers, dalles…) ou sprite plat (plantes, portes…). Objets : silhouettes pixel-art 16×16 colorées selon le matériau.
 import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
-import { modelBoxes, CONN, ESSENCES, boxStyleColor } from '../world/mesher.js';
+import { modelBoxes, CONN, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
 import { MASKS_OBJETS } from './iconMasks.js';
 
 // Légende : h = couleur du matériau, H = matériau clair, D = matériau sombre,
@@ -1104,6 +1104,117 @@ function drawChestIcon(ctx, def) {
   }
 }
 
+// --- Établi : mêmes pièces et même dessin que le shader du terrain (TerrainMaterial.js, workbenchTexel) ---
+/**
+ * Couleur d'un pixel (x, y en seizièmes) d'une pièce d'établi. face : 0 dessus, 2 côté ; endX : face
+ * tournée vers ±x (bois de bout du plateau). Rôles : voir mesher.js WORKBENCH_ROLE.
+ */
+const R_SAW_TIP = 13;
+export function workbenchPixel(role, face, x, y, base, endX = false) {
+  const mul = (c, k) => [c[0] * k, c[1] * k, c[2] * k];
+  const top = face === 0;
+  const wood = (tone, u, v, seed) => mul(tone, (0.84 + 0.22 * hashPix(u >> 2, v, seed)) * (0.95 + 0.1 * hashPix(u, v, seed + 1)));
+  const oakDk = [base[0] * 0.74, base[1] * 0.69, base[2] * 0.64];
+  const steel = [0.47, 0.49, 0.53], brass = [0.86, 0.66, 0.26], walnut = [0.34, 0.21, 0.12];
+  switch (role) {
+    case 0: {
+      if (top) {
+        const b = y >> 2, ly = y % 4;
+        let c = wood(mul(base, 0.88 + 0.22 * hashPix(b, 7, 3)), x, y, b + 10);
+        if (ly === 0) c = mul(c, 0.58);
+        const wear = 1 - Math.min(1, Math.max(0, (Math.hypot(x - 7.5, y - 7.5) - 1.5) / 5.5));
+        c = c.map((v) => v * (1 + 0.16 * wear * 0.55) + 0.014 * wear);
+        const inGrid = x >= 3 && x <= 12 && y >= 3 && y <= 12;
+        if (inGrid && (x % 3 === 0 || y % 3 === 0)) c = mul(c, 0.7);
+        if ((x === 1 || x === 14) && ly === 2) c = mul(oakDk, 0.62);
+        if ((x <= 1 || x >= 14 || y <= 1 || y >= 14) && hashPix(x, y, 44) > 0.93) c = [0.86, 0.72, 0.48];
+        return c;
+      }
+      const ly = y - 11;
+      let c = endX ? mul(base, (Math.hypot((x % 4) - 1.5, ly + 1.5) | 0) % 2 ? 0.8 : 1) : wood(mul(base, 0.94), x, ly, 9);
+      if (endX && x % 4 === 0) c = mul(c, 0.6);
+      if (ly >= 3) c = c.map((v) => v * 1.14 + 0.02);
+      if (ly < 1) c = mul(c, 0.7);
+      return c;
+    }
+    case 1: {
+      if (top) return mul(oakDk, (x + y) % 2 ? 0.85 : 1);
+      let c = wood(oakDk, y, x, 21);
+      const lx = x - (x >= 8 ? 12 : 1);
+      if (lx === 0) c = c.map((v) => v * 1.15 + 0.02);
+      if (lx === 2) c = mul(c, 0.8);
+      if (y < 1) c = mul(c, 0.55);
+      if (lx === 1 && (y === 9 || y === 3)) c = mul(walnut, 0.7);
+      return c;
+    }
+    case 2: case 10: return mul(wood(role === 10 ? mul(oakDk, 0.86) : mul(base, 0.84), x, y, 31), !top && role === 2 && y < 9 ? 0.78 : 1);
+    case 3: {
+      const frame = x === 4 || x === 11 || y <= 7 || y === 10;
+      let c = wood(mul(base, frame ? 0.7 : 0.92), x, y, 51);
+      if (y === 10) c = mul(c, 0.7);
+      if ((x === 7 || x === 8) && y === 9) c = mul(brass, x === 7 ? 1.15 : 0.9);
+      if ((x === 7 || x === 8) && y === 8) c = mul(c, 0.55);
+      return c;
+    }
+    case 11: {
+      let c = wood(mul(oakDk, 0.86), x, y, 41);
+      const jx = x % 4;
+      if ((jx === 1 || jx === 2) && (y === 9 || y === 10)) c = mul(steel, jx === 1 && y === 10 ? 1.35 : 0.95);
+      if (jx === 2 && y === 9) c = [0.12, 0.12, 0.14];
+      return c;
+    }
+    case 4: {
+      let c = wood(mul(base, 0.7), x, y, 61);
+      if (top && hashPix(x, y, 62) > 0.9) c = [0.9, 0.77, 0.5];
+      return c;
+    }
+    case 5: return mul(wood([0.8, 0.64, 0.42], x, y, 72), !top && y === 4 ? 0.75 : 1);
+    case 12: return mul([0.8, 0.64, 0.42], (x + y) % 3 === 0 ? 0.72 : 0.94);
+    case 6: return mul(steel, top ? 1.3 : 0.85);
+    case 7: return mul(walnut, top ? 1.25 : 0.95);
+    case 8: return y === 5 ? (x % 2 ? null : [0.5, 0.52, 0.56]) : mul([0.68, 0.7, 0.74], (x + y) % 7 < 1 ? 1.1 : 0.9);
+    default:
+      if (role >= R_SAW_TIP) {
+        // Lame effilée vers la pointe (même découpe que le shader).
+        const tip = role - R_SAW_TIP, d = tip < 8 ? x - tip : tip - x;
+        if (face === 2 && ((y === 5 && x % 2) || y > 6 + d * 0.6)) return null;
+        return workbenchPixel(8, face, x, y, base);
+      }
+      return base;
+    case 9: return mul(brass, top ? ((x + y) % 2 ? 1 : 0.72) : 0.75);
+  }
+}
+
+/** Établi en 3D vu de trois quarts : tiroir et presse face au spectateur (+z). */
+function drawWorkbenchIcon(ctx, def) {
+  const sub = (p, q) => [p[0] - q[0], p[1] - q[1]];
+  const R = WORKBENCH_ROLE;
+  const boxes = modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 's' })]).map((b) => b.map((v, i) => (i < 6 ? v * 16 : v)));
+  // Ordre du peintre : dessous et arrière d'abord, plateau, puis les objets posés dessus.
+  const rank = (b) => {
+    const n = b[6];
+    if (n === 'wleg') return b[2] < 8 ? 0 : 5;
+    return { wshelf: 1, wstock: 2, wapron: 3, wdrawer: 4, wjaw: 6, wsaw: 7, wtop: 9, wsquare: 10, wiron: 12 }[n]
+      ?? (n === 'whandle' ? (b[1] >= 15 ? 11 : 8) : 3);
+  };
+  boxes.sort((a, b) => rank(a) - rank(b) || (a[0] + a[2]) - (b[0] + b[2]));
+  const P = (x, y, z) => iso(x / 16, y / 16, z / 16);
+  const saw = sawRole(boxes.map((b) => b.map((v, i) => (i < 6 ? v / 16 : v))));
+  for (const [x0, y0, z0, x1, y1, z1, name] of boxes) {
+    const role = name === 'wsaw' ? saw : R[name];
+    const draw = (fn, k) => (u, v) => { const c = fn(u, v); return c && [c[0] * k, c[1] * k, c[2] * k]; };
+    const onlyFront = name === 'wdrawer';
+    const sideRole = name === 'wstock' ? (x1 - x0 > z1 - z0 ? R.stockEnd : role) : role;
+    const frontRole = name === 'wdrawer' ? R.drawerFront : name === 'wjaw' ? R.jawFront : name === 'wstock' ? (x1 - x0 > z1 - z0 ? role : R.stockEnd) : role;
+    if (!onlyFront) fillParallelogram(ctx, P(x0, y1, z0), sub(P(x1, y1, z0), P(x0, y1, z0)), sub(P(x0, y1, z1), P(x0, y1, z0)),
+      draw((u, v) => workbenchPixel(role, 0, Math.floor(x0 + u * (x1 - x0)), Math.floor(z0 + v * (z1 - z0)), def.top), 1.0));
+    fillParallelogram(ctx, P(x0, y1, z1), sub(P(x1, y1, z1), P(x0, y1, z1)), sub(P(x0, y0, z1), P(x0, y1, z1)),
+      draw((u, v) => workbenchPixel(frontRole, 2, Math.floor(x0 + u * (x1 - x0)), Math.floor(y1 - v * (y1 - y0) - 0.001), def.side), 0.82));
+    if (!onlyFront) fillParallelogram(ctx, P(x1, y1, z0), sub(P(x1, y1, z1), P(x1, y1, z0)), sub(P(x1, y0, z0), P(x1, y1, z0)),
+      draw((u, v) => workbenchPixel(sideRole, 2, Math.floor(z0 + u * (z1 - z0)), Math.floor(y1 - v * (y1 - y0) - 0.001), def.side, true), 0.64));
+  }
+}
+
 /** Icône en boîtes isométriques (escaliers, dalles, barrières, murets, lits…). */
 function drawIsoBoxes(ctx, def, boxes) {
   const sorted = [...boxes].sort((a, b) => (a[0] + a[2] + a[1] * 0.01) - (b[0] + b[2] + b[1] * 0.01));
@@ -1547,6 +1658,7 @@ function drawBlockIcon(ctx, def) {
     case 'lantern': drawLantern(ctx, def); return;
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
     case 'chest': drawChestIcon(ctx, def); return;
+    case 'workbench': drawWorkbenchIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }

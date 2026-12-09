@@ -446,6 +446,22 @@ function computeBoxes(def, conn) {
       if (st.type === 'right') return rotateAll([B(0, 0, 1, 15, 10, 15, 'cbody'), B(0, 10, 1, 15, 14, 15, 'clid'), B(0, 7, 0.2, 1, 11, 1, 'clatch')], st.facing);
       return rotateAll([B(1, 0, 1, 15, 10, 15, 'cbody'), B(1, 10, 1, 15, 14, 15, 'clid'), B(7, 7, 0.2, 9, 11, 1, 'clatch')], st.facing);
     }
+    case 'workbench':
+      // Établi (décrit pour `facing = n`, façade au nord) : plateau épais de 4 sur quatre pieds de 3 × 3,
+      // ceintures sous le plateau, tiroir en façade, presse à bois sur le pied avant gauche, étagère basse
+      // avec des planches en réserve ; marteau et équerre posés dessus, scie accrochée sur le flanc.
+      return rotateAll([
+        B(0, 11, 0, 16, 15, 16, 'wtop'),
+        B(1, 0, 1, 4, 11, 4, 'wleg'), B(12, 0, 1, 15, 11, 4, 'wleg'), B(1, 0, 12, 4, 11, 15, 'wleg'), B(12, 0, 12, 15, 11, 15, 'wleg'),
+        B(4, 8, 13, 12, 11, 14, 'wapron'), B(1.5, 8, 4, 2.5, 11, 12, 'wapron'), B(13.5, 8, 4, 14.5, 11, 12, 'wapron'),
+        B(4, 7, 1.5, 12, 11, 12, 'wdrawer'),
+        B(0, 8, 0, 4, 11, 1, 'wjaw'),
+        B(1.5, 2, 1.5, 14.5, 4, 14.5, 'wshelf'),
+        B(4.5, 4, 4, 11.5, 5, 13, 'wstock'), B(5.5, 5, 3.5, 10.5, 6, 12, 'wstock'),
+        B(10, 15, 3.5, 11, 15.75, 10.5, 'whandle'), B(9, 15, 10, 12, 16, 11.5, 'wiron'),
+        B(2.5, 15, 3, 3.5, 15.25, 9, 'wsquare'), B(3.5, 15, 8, 8, 15.25, 9, 'wsquare'),
+        B(15.25, 5, 4, 15.75, 10, 11, 'wsaw'), B(15.1, 6.5, 11, 15.9, 10, 13, 'whandle'),
+      ], st.facing);
     case 'lectern': {
       const out = [B(0, 0, 0, 16, 2, 16), B(4, 2, 4, 12, 13, 12), B(1, 13, 1, 15, 15, 15), B(1, 15, 12, 15, 16, 15)];
       if (st.livre) out.push(B(3, 15, 3, 13, 16, 12, 'book'));
@@ -815,6 +831,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       }
       return;
     case 'chest': pushChest(t, def, x, y, z, tint); return;
+    case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
     case 'stonecutter': case 'grindstone': case 'anvil': case 'lectern': case 'cauldron': case 'bell':
     case 'campfire': case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
@@ -1035,6 +1052,51 @@ function pushChest(t, def, x, y, z, tint) {
     pushBox(t, def, x, y, z, [fx0, y0, fz0, fx1, y0 + w, fz1], tint, {
       skip: 0b111100, variant: (f) => base + (f === 0 ? CHEST_ROLE.inside : CHEST_ROLE.body),
     });
+  }
+}
+
+/**
+ * Pièces de l'établi : variante envoyée au shader (TerrainMaterial.js, workbenchTexel), décalée de
+ * WORKBENCH_VARIANT (motif « table », partagé avec la table d'enchantement, variante 1).
+ */
+export const WORKBENCH_VARIANT = 16;
+export const WORKBENCH_ROLE = {
+  wtop: 0, wleg: 1, wapron: 2, wdrawer: 3, wshelf: 4, wstock: 5, wiron: 6, whandle: 7, wsaw: 8, wsquare: 9, wjaw: 10,
+  drawerFront: 3, jawFront: 11, stockEnd: 12, sawTip: 13,
+};
+/**
+ * Lame de scie : rôle sawTip + T, où T est le pixel de la pointe le long de la lame (coordonnée du
+ * plan de la face) ; la lame s'effile vers la pointe, à l'opposé du manche.
+ */
+export function sawRole(boxes) {
+  const blade = boxes.find((b) => b[6] === 'wsaw');
+  const handle = boxes.find((b) => b[6] === 'whandle' && b[1] < 15 / 16);
+  if (!blade || !handle) return WORKBENCH_ROLE.wsaw;
+  const alongZ = blade[5] - blade[2] > blade[3] - blade[0];
+  const [lo, hi, hc] = alongZ ? [blade[2], blade[5], (handle[2] + handle[5]) / 2] : [blade[0], blade[3], (handle[0] + handle[3]) / 2];
+  const tip = hc > (lo + hi) / 2 ? Math.round(lo * 16) : Math.round(hi * 16) - 1;
+  return WORKBENCH_ROLE.sawTip + tip;
+}
+// Faces cachées : dessus des pièces collées sous le plateau, dessous des objets posés.
+const WB_SKIP = { wleg: 1, wapron: 1, wdrawer: 1, wjaw: 1, wstock: 2, whandle: 0, wiron: 2, wsquare: 2 };
+
+function pushWorkbench(t, def, x, y, z, tint) {
+  const front = FRONT_FACE[def.state.facing] ?? 5;
+  const boxes = modelBoxes(def);
+  const saw = sawRole(boxes);
+  for (const b of boxes) {
+    const name = b[6];
+    const V = WORKBENCH_VARIANT, role = V + (name === 'wsaw' ? saw : WORKBENCH_ROLE[name]);
+    let variant = role;
+    if (name === 'wdrawer') variant = (f) => V + (f === front ? WORKBENCH_ROLE.drawerFront : WORKBENCH_ROLE.wapron);
+    else if (name === 'wjaw') variant = (f) => (f === front ? V + WORKBENCH_ROLE.jawFront : role);
+    else if (name === 'wstock') {
+      // Planches en réserve : bois de bout sur les deux faces perpendiculaires à leur longueur.
+      const alongX = b[3] - b[0] > b[5] - b[2];
+      variant = (f) => ((alongX ? f === 2 || f === 3 : f === 4 || f === 5) ? V + WORKBENCH_ROLE.stockEnd : role);
+    }
+    const skip = name === 'whandle' && b[1] === 15 / 16 ? 2 : WB_SKIP[name] ?? 0;
+    pushBox(t, def, x, y, z, b, tint, { skip, variant });
   }
 }
 
