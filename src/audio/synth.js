@@ -2038,6 +2038,25 @@ export function maceSound(ctx, out, t, p = {}) {
   return 1;
 }
 
+// --- Feu de camp ----------------------------------------------------------------------------------------
+
+/** Feu qui prend : souffle grave qui enfle et crépitements. */
+export function fireWhooshSound(ctx, out, t) {
+  const lp = filter(ctx, 'lowpass', 300, 0.8);
+  lp.frequency.setValueAtTime(300, t);
+  lp.frequency.exponentialRampToValueAtTime(1800, t + 0.35);
+  noise(ctx, t, 0.7, 'pink').connect(lp).connect(envASR(ctx, t, 0.12, 0.15, 0.4, 0.4)).connect(out);
+  for (let i = 0; i < 6; i++) noise(ctx, t + 0.1 + i * rand(0.05, 0.12), 0.02).connect(filter(ctx, 'highpass', 2500)).connect(envAD(ctx, t + 0.1 + i * 0.08, 0.001, 0.02, 0.15)).connect(out);
+  return 0.8;
+}
+/** Feu étouffé : sifflement de braises qui s'éteignent. */
+export function fireHissSound(ctx, out, t) {
+  const hp = filter(ctx, 'highpass', 3500, 0.7);
+  hp.frequency.setValueAtTime(4500, t);
+  hp.frequency.exponentialRampToValueAtTime(1500, t + 0.8);
+  noise(ctx, t, 0.9).connect(hp).connect(envASR(ctx, t, 0.02, 0.25, 0.55, 0.22)).connect(out);
+  return 1;
+}
 /**
  * Armures d'animaux : `kind` = cuir (cuir qui se tend et boucles), fer / or / diamant (plaques qui
  * claquent, résonance du métal ; le diamant tinte), remove (sangles défaites), hit (écailles qui

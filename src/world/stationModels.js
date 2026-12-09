@@ -169,6 +169,71 @@ export const STATION_MODELS = {
     side: { cfill: 4, cready: 4 },
     skip: { cfill: 2, cready: 2 },
   },
+  // Pupitre : socle de chêne mouluré, colonne tournée cerclée de deux bagues, pupitre incliné (en
+  // gradins de pixels) avec son rebord ; livre ouvert posé dessus quand il y en a un.
+  lectern: {
+    kind: 9,
+    roles: { pbase: 0, pcol: 1, pring: 2, pdesk: 3, ptop: 4, plip: 5, pbook: 6 },
+    top: { pbook: 7 },
+    skip: { pcol: 3, pring: 0, ptop: 2, pbook: 2, plip: 2 },
+    boxesFor: (st) => {
+      const out = [[1, 0, 2, 15, 1.5, 14, 'pbase'], [2.5, 1.5, 3.5, 13.5, 2.5, 12.5, 'pbase'],
+        [5.5, 2.5, 5.5, 10.5, 11.5, 10.5, 'pcol'], [5, 2.5, 5, 11, 3.5, 11, 'pring'], [5, 10, 5, 11, 11, 11, 'pring'],
+        [3, 11.5, 4, 13, 12.5, 12, 'pdesk'],
+        [1, 12.5, 1, 15, 13, 4.5, 'ptop'], [1, 12.5, 4.5, 15, 13.75, 8, 'ptop'], [1, 12.5, 8, 15, 14.5, 11.5, 'ptop'], [1, 12.5, 11.5, 15, 15.25, 15, 'ptop'],
+        [1, 12.5, 0.25, 15, 14, 1, 'plip']];
+      if (st?.livre) out.push([2.5, 13, 1.25, 13.5, 13.75, 4.5, 'pbook'], [2.5, 13.75, 4.5, 13.5, 14.5, 8, 'pbook'], [2.5, 14.5, 8, 13.5, 15.25, 11.5, 'pbook'], [2.5, 15.25, 11.5, 13.5, 16, 14, 'pbook']);
+      return out;
+    },
+  },
+  // Chaudron : marmite de fonte aux parois arrondies (coins en pixels), lèvre épaisse, deux oreilles,
+  // quatre pieds trapus ; l'eau ou la lave (styles habituels, lumineux) dedans.
+  cauldron: {
+    kind: 10,
+    roles: { cwall: 0, ccorner: 0, cfloor: 1, cleg: 2, cear: 3 },
+    top: { cwall: 4, ccorner: 4 },
+    boxesFor: (st) => {
+      const out = [[3, 3, 1, 13, 15, 3, 'cwall'], [3, 3, 13, 13, 15, 15, 'cwall'], [1, 3, 3, 3, 15, 13, 'cwall'], [13, 3, 3, 15, 15, 13, 'cwall'],
+        [2, 3, 2, 3, 15, 3, 'ccorner'], [13, 3, 2, 14, 15, 3, 'ccorner'], [2, 3, 13, 3, 15, 14, 'ccorner'], [13, 3, 13, 14, 15, 14, 'ccorner'],
+        [3, 4, 3, 4, 15, 4, 'ccorner'], [12, 4, 3, 13, 15, 4, 'ccorner'], [3, 4, 12, 4, 15, 13, 'ccorner'], [12, 4, 12, 13, 15, 13, 'ccorner'],
+        [3, 2, 3, 13, 4, 13, 'cfloor'],
+        [2, 0, 2, 5, 3, 5, 'cleg'], [11, 0, 2, 14, 3, 5, 'cleg'], [2, 0, 11, 5, 3, 14, 'cleg'], [11, 0, 11, 14, 3, 14, 'cleg'],
+        [7, 11, 0, 9, 14, 1, 'cear'], [7, 11, 15, 9, 14, 16, 'cear']];
+      if (st?.lave) out.push([3, 4, 3, 13, 14, 13, 'lava']);
+      else if (st?.level > 0) out.push([3, 4, 3, 13, 4 + 3.4 * st.level, 13, 'water']);
+      return out;
+    },
+  },
+  // Cloche : deux poteaux de chêne sombre sur socles de pierre, traverse, joug de fer ; cloche de bronze
+  // évasée (couronne, robe en gradins, lèvre) et son battant.
+  bell: {
+    kind: 11,
+    roles: { bfoot: 0, bpost: 1, bbeam: 2, byoke: 3, bbell: 4, blip: 5, bclap: 3 },
+    skip: { bpost: 3, bbeam: 0, byoke: 0 },
+    boxes: [
+      [0, 0, 5.5, 3, 2, 10.5, 'bfoot'], [13, 0, 5.5, 16, 2, 10.5, 'bfoot'],
+      [0.5, 2, 6.5, 2.5, 16, 9.5, 'bpost'], [13.5, 2, 6.5, 15.5, 16, 9.5, 'bpost'],
+      [2.5, 13, 7, 13.5, 15, 9, 'bbeam'],
+      [6.5, 12, 7.25, 9.5, 13, 8.75, 'byoke'],
+      [7, 11, 7, 9, 12, 9, 'bbell'], [6, 9, 6, 10, 11, 10, 'bbell'], [5.5, 6, 5.5, 10.5, 9, 10.5, 'bbell'], [4.75, 4, 4.75, 11.25, 6, 11.25, 'bbell'],
+      [4.25, 3.25, 4.25, 11.75, 4, 11.75, 'blip'],
+      [7.5, 2.25, 7.5, 8.5, 3.25, 8.5, 'bclap'],
+    ],
+  },
+  // Feu de camp : cercle de galets, bûches d'écorce croisées aux bouts sciés, lit de braises ; flammes et
+  // braises gardent leur style lumineux.
+  campfire: {
+    kind: 12,
+    roles: { fstone: 0, flog: 1 },
+    ends: { flog: 2 },
+    boxesFor: (st) => {
+      const out = [[1, 0, 0, 5, 4, 16, 'flog'], [11, 0, 0, 15, 4, 16, 'flog'], [0, 3, 1, 16, 7, 5, 'flog'], [0, 3, 11, 16, 7, 15, 'flog'],
+        [5, 0, 5, 11, 1, 11, 'ember'],
+        [5.5, 0, 0, 7.5, 1.5, 1.5, 'fstone'], [8.5, 0, 14.5, 10.5, 1.25, 16, 'fstone'], [0, 0, 6, 1, 1.5, 8, 'fstone'], [15, 0, 8.5, 16, 1.25, 10.5, 'fstone']];
+      if (st?.lit !== false) out.push([4, 1, 7.5, 12, 13, 8.5, 'flame'], [7.5, 1, 4, 8.5, 13, 12, 'flame']);
+      return out;
+    },
+  },
 };
 
 /** Sorte de poste (STATION_MODELS) d'un bloc, d'après son modèle. */

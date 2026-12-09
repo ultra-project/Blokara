@@ -116,11 +116,13 @@ registerUse('pupitre', ({ world, player, x, y, z, num }) => {
   if (!st.livre && s && isBook(s.id)) {
     world.setBlock(x, y, z, withState(num, { livre: true }));
     consume(player);
+    events.emit('lectern:book', { x, y, z, put: true });
     return true;
   }
   if (st.livre && !s) {
     world.setBlock(x, y, z, withState(num, { livre: false }));
     drop(player, x + 0.5, y + 1.1, z + 0.5, 'livre');
+    events.emit('lectern:book', { x, y, z, put: false });
     return true;
   }
   return st.livre; // le pupitre garni ne laisse pas poser contre lui par erreur
@@ -161,6 +163,7 @@ registerUse('chaudron', ({ world, player, x, y, z, num }) => {
   world.setBlock(x, y, z, r.num);
   swapHeld(player, r.give);
   events.emit('player:splash', { x: x + 0.5, y: y + 0.8, z: z + 0.5, small: true });
+  events.emit('cauldron:use', { x, y, z, from: num, to: r.num, id: s.id });
   return true;
 });
 COMPARATOR_READERS.chaudron = (world, x, y, z, num) => (def(num).state.lave ? 3 : def(num).state.level);
@@ -218,12 +221,14 @@ registerUse('campfire', ({ world, player, x, y, z, num }) => {
   if (st.lit !== false && isShovel(item)) {
     world.setBlock(x, y, z, withState(num, { lit: false }));
     player?.useDurability?.(player.selected, 1);
+    events.emit('campfire:out', { x, y, z });
     return true;
   }
   if (st.lit === false && item?.kind === 'igniter') {
     world.setBlock(x, y, z, withState(num, { lit: true }));
     player?.useDurability?.(player.selected, 1);
     world.simulation?.scheduleTick(x, y, z, CAMPFIRE_STEP);
+    events.emit('campfire:lit', { x, y, z, soul: def(num).key === 'feu_de_camp_ames' });
     return true;
   }
   const s = held(player);

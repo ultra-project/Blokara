@@ -18,6 +18,10 @@
 //    Pendant l'infusion, il bouillonne doucement (brewBubble).
 //  - Composteur : l'objet jeté tombe dans le bac en tournoyant ; feuilles et terre volent, et quand le
 //    compost est mûr, une couronne de poudre d'os scintille. Le vider fait jaillir la poudre d'os.
+//  - Cloche : elle se balance sur son joug (chaque coup relance le balancement), le battant suit avec
+//    retard, des ondes dorées carrées s'élargissent à chaque aller-retour.
+//  - Pupitre, chaudron, feu de camp : effets sans maquette (pages qui volettent, éclaboussures et
+//    ronds dans l'eau, bulles de lave, gerbe de flammes à l'allumage, fumée quand on l'éteint).
 //  - Tailleur de pierre : la lame dentée prend de la vitesse, la pierre glisse sur la table et passe
 //    sous la lame (éclats, poussière, étincelles), puis la pièce taillée saute vers le joueur.
 //
@@ -45,6 +49,7 @@ const PARTS = {
   grindstone: { wheel: ['gwheel', 'gcrank', 'gknob'] },
   stonecutter: { blade: ['sblade'] },
   alembic: { dome: ['hdome'], flask: ['hflask'] },
+  bell: { bell: ['bbell', 'blip', 'byoke'], clapper: ['bclap'] },
   composter: {},
 };
 /** Couleurs des trois fioles de l'alambic (comme la texture). */
@@ -198,6 +203,15 @@ export function stationFrame(def) {
     const a = mid(across), dn = mid(down);
     f.neck = [[mid(up)[0], up[1], mid(up)[2]], [mid(up)[0], a[1], mid(up)[2]], [dn[0], a[1], dn[2]], [dn[0], down[1], dn[2]]];
     f.vials = boxesOf(def, 'hvial').map((b) => [(b[0] + b[3]) / 2, b[4], (b[2] + b[5]) / 2]);
+  } else if (model === 'bell') {
+    const beam = boxesOf(def, 'bbeam')[0];
+    const along = beam[3] - beam[0] > beam[5] - beam[2] ? [1, 0, 0] : [0, 0, 1];
+    f.pivots.bell = [(beam[0] + beam[3]) / 2, beam[1], (beam[2] + beam[5]) / 2];
+    f.pivots.clapper = f.pivots.bell;
+    f.axes.bell = along;
+    f.axes.clapper = along;
+    const lip = boxesOf(def, 'blip')[0];
+    f.lip = [(lip[0] + lip[3]) / 2, lip[1], (lip[2] + lip[5]) / 2];
   } else if (model === 'composter') {
     const fill = modelBoxes(def).find((b) => b[6] === 'cfill' || b[6] === 'cready');
     f.fill = fill ? fill[4] : 1 / 16;
@@ -287,7 +301,18 @@ export const SAW = { feed: [0.35, 1.55], pop: 1.6, fly: 1.95, end: 2.4 };
 /** Alambic : pression, chapiteau qui saute, goutte dans le col, fioles qui scintillent. */
 export const BREW = { pop: 0.9, drop: [1.0, 1.65], sparkle: 1.8, end: 2.6 };
 
-const DURATION = { alembic: BREW.end, toss: 0.9, smithing: FORGE.end, cartography: 2.4, fletching: 1.9, loom: 2.3, anvil: ANVIL.end, grindstone: GRIND.end, stonecutter: SAW.end, shatter: 1.7 };
+/** Cloche : balancement amorti après chaque coup. */
+export const BELL = { amp: 0.75, omega: 7.5, damp: 1.6, ring: 2.6 };
+export function bellAngle(rings, t) {
+  let a = 0;
+  for (const t0 of rings) {
+    const k = t - t0;
+    if (k > 0) a += BELL.amp * Math.sin(BELL.omega * k) * Math.exp(-BELL.damp * k);
+  }
+  return Math.max(-1.1, Math.min(1.1, a));
+}
+
+const DURATION = { bell: BELL.ring, alembic: BREW.end, toss: 0.9, smithing: FORGE.end, cartography: 2.4, fletching: 1.9, loom: 2.3, anvil: ANVIL.end, grindstone: GRIND.end, stonecutter: SAW.end, shatter: 1.7 };
 /** Postes qui jouent leur animation à la fermeture de l'écran (sortie prise pendant qu'il était ouvert). */
 const ON_CLOSE = /^(table_forge|enclume|enclume_ebrechee|enclume_endommagee|meule|tailleur_pierre)$/;
 
@@ -349,13 +374,14 @@ export class StationAnimations {
     if (!this.enabled || !model || !this.near(x, y, z)) return null;
     const old = this.runs.find((r) => r.x === x && r.y === y && r.z === z && r.state !== 'done');
     if (old) {
+      if (model === 'bell' && old.state === 'run') { old.rings.push(old.t); old.dur = old.t + BELL.ring; return old; } // relancée
       if (old.state === 'run' && old.t < DURATION[model] * 0.6 && !made.length) return old; // déjà en cours
       this.finish(old, true);
     }
     const def = BLOCK_DEFS[num];
     const r = {
       x, y, z, num, model, state: 'run', t: 0, made: made.slice(0, 3), frame: stationFrame(def),
-      pose: {}, squash: 0, squashVel: 0, fired: new Set(), seed: Math.random() * 1000, spin: 0,
+      pose: {}, squash: 0, squashVel: 0, fired: new Set(), seed: Math.random() * 1000, spin: 0, rings: [0],
     };
     this.build(r);
     this.world.setHidden?.(x, y, z, true);
@@ -395,7 +421,7 @@ export class StationAnimations {
       holder.add(pivot);
       parts[name] = { pivot, base: pv };
     }
-    const HALO = { smithing: [1, 0.55, 0.2], cartography: [1, 0.82, 0.4], anvil: [1, 0.7, 0.3], grindstone: [0.75, 0.45, 1], stonecutter: [1, 0.95, 0.85], alembic: [1, 0.7, 0.3] };
+    const HALO = { smithing: [1, 0.55, 0.2], cartography: [1, 0.82, 0.4], anvil: [1, 0.7, 0.3], grindstone: [0.75, 0.45, 1], stonecutter: [1, 0.95, 0.85], alembic: [1, 0.7, 0.3], bell: [1, 0.8, 0.35] };
     const haloMat = haloMaterial(HALO[r.model] ?? [1, 0.95, 0.8]);
     const glow = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 0.8), haloMat);
     glow.rotation.x = -Math.PI / 2;
@@ -958,6 +984,97 @@ export class StationAnimations {
     return this.play({ x, y, z, num: this.world.getBlock?.(x, y, z) });
   }
 
+  stepBell(r) {
+    const F = r.frame, t = r.t;
+    const a = bellAngle(r.rings, t);
+    // Le battant suit avec un temps de retard (il frappe la robe aux extrémités du balancement).
+    r.pose.bell = { angle: a };
+    r.pose.clapper = { angle: bellAngle(r.rings, t - 0.07) * 1.25 };
+    // Ondes dorées carrées et notes lumineuses à chaque bout de course.
+    const half = Math.PI / BELL.omega;
+    r.rings.forEach((t0, n) => {
+      for (let i = 0; i < 4; i++) {
+        if (!this.once(r, `wave${n}_${i}`, t0 + half * (i + 0.5))) continue;
+        const k = Math.exp(-BELL.damp * half * (i + 0.5));
+        const p = [r.x + F.lip[0], r.y + F.lip[1] + 0.15, r.z + F.lip[2]];
+        this.squareRing(p[0], p[1], p[2], 24 + Math.round(16 * k), 1 + 1.8 * k, [1, 0.82, 0.38], 0.04 + 0.03 * k, 0.45);
+        if (this.particles) {
+          for (let j = 0; j < 3; j++) {
+            const ang = Math.random() * Math.PI * 2;
+            this.particles.pool.spawn(p[0], p[1] + 0.2, p[2], Math.cos(ang) * 0.6, 0.8 + Math.random() * 0.5, Math.sin(ang) * 0.6, 1, 0.06, 1, 0.85, 0.4, 1, SHAPE.GLOW, -0.2, 1.4, FLAG.FADE);
+          }
+        }
+      }
+    });
+  }
+
+  /** Livre posé sur le pupitre (ou repris) : pages qui volettent, lettres dorées qui montent. */
+  lecternFx({ x, y, z, put }) {
+    const P = this.particles;
+    if (!P || !this.near(x, y, z)) return;
+    this.events?.emit('book:page', { x: x + 0.5, y: y + 1, z: z + 0.5 });
+    for (let i = 0; i < (put ? 14 : 8); i++) {
+      const a = Math.random() * Math.PI * 2, sp = 0.3 + Math.random() * 0.6;
+      P.pool.spawn(x + 0.5 + Math.cos(a) * 0.2, y + 1.02, z + 0.5 + Math.sin(a) * 0.2, Math.cos(a) * sp, 0.8 + Math.random() * 0.8, Math.sin(a) * sp,
+        0.9 + Math.random() * 0.5, 0.05 + Math.random() * 0.03, 0.95, 0.92, 0.82, 1, SHAPE.SQUARE, 1.2, 2.2, FLAG.FADE | FLAG.SHRINK);
+    }
+    if (put) this.runes(x + 0.5, y + 1.05, z + 0.5, 10, [1, 0.85, 0.45], 1);
+  }
+
+  /** Chaudron rempli, vidé ou mis à la lave : éclaboussures, ronds dans l'eau, bulles ou fumée. */
+  cauldronFx({ x, y, z, from, to }) {
+    const P = this.particles;
+    if (!P || !this.near(x, y, z)) return;
+    const a = BLOCK_DEFS[from]?.state ?? {}, b = BLOCK_DEFS[to]?.state ?? {};
+    const surf = (st) => (st.lave ? 14 : 4 + 3.4 * (st.level ?? 0)) / 16;
+    const yS = y + Math.max(surf(a), surf(b)) + 0.01;
+    if (b.lave || a.lave) {
+      // Lave : gros bouillons orangés, braises, fumée noire.
+      for (let i = 0; i < 16; i++) {
+        P.pool.spawn(x + 0.25 + Math.random() * 0.5, yS, z + 0.25 + Math.random() * 0.5, (Math.random() - 0.5) * 0.4, 0.8 + Math.random() * 1.2, (Math.random() - 0.5) * 0.4,
+          0.5 + Math.random() * 0.4, 0.04 + Math.random() * 0.03, 1, 0.45 + Math.random() * 0.3, 0.08, 1, SHAPE.GLOW, -6, 0.6, FLAG.FADE | FLAG.SHRINK);
+      }
+      for (let i = 0; i < 8; i++) {
+        P.pool.spawn(x + 0.5, yS + 0.1, z + 0.5, (Math.random() - 0.5) * 0.3, 0.5 + Math.random() * 0.4, (Math.random() - 0.5) * 0.3, 1.2 + Math.random() * 0.6, 0.1 + Math.random() * 0.06, 0.2, 0.18, 0.17, 0.7, SHAPE.SOFT, -0.3, 1.2, FLAG.FADE);
+      }
+      this.events?.emit('brew:bubbling', { x: x + 0.5, y: yS, z: z + 0.5 });
+      return;
+    }
+    // Eau : gouttes qui sautent, ronds carrés qui s'élargissent à la surface, quelques bulles.
+    for (let i = 0; i < 18; i++) {
+      const ang = Math.random() * Math.PI * 2, sp = 0.3 + Math.random() * 0.7;
+      P.pool.spawn(x + 0.5, yS, z + 0.5, Math.cos(ang) * sp, 1.5 + Math.random() * 1.5, Math.sin(ang) * sp, 0.6, 0.035 + Math.random() * 0.025, 0.55, 0.72, 0.95, 1, SHAPE.SQUARE, 10, 0.3, FLAG.FADE | FLAG.COLLIDE);
+    }
+    this.squareRing(x + 0.5, yS, z + 0.5, 20, 0.5, [0.75, 0.88, 1], 0.03, 0.55);
+    this.squareRing(x + 0.5, yS, z + 0.5, 12, 0.25, [0.85, 0.94, 1], 0.03, 0.7);
+    for (let i = 0; i < 5; i++) P.pool.spawn(x + 0.3 + Math.random() * 0.4, yS - 0.05, z + 0.3 + Math.random() * 0.4, 0, 0.3, 0, 0.5, 0.03, 0.8, 0.9, 1, 0.9, SHAPE.BUBBLE, -0.2, 1, FLAG.FADE);
+  }
+
+  /** Feu de camp allumé (gerbe de flammes et d'étincelles) ou éteint (nuage de fumée, braises qui meurent). */
+  campfireFx({ x, y, z, soul }, lit) {
+    const P = this.particles;
+    if (!P || !this.near(x, y, z)) return;
+    const c0 = soul ? [0.35, 0.85, 1] : [1, 0.55, 0.12];
+    if (lit) {
+      for (let i = 0; i < 26; i++) {
+        const a = Math.random() * Math.PI * 2, sp = 0.2 + Math.random() * 0.6;
+        P.pool.spawn(x + 0.5 + Math.cos(a) * 0.15, y + 0.2, z + 0.5 + Math.sin(a) * 0.15, Math.cos(a) * sp, 1.6 + Math.random() * 1.6, Math.sin(a) * sp,
+          0.5 + Math.random() * 0.4, 0.07 + Math.random() * 0.06, c0[0], c0[1], c0[2], 1, SHAPE.GLOW, -1.5, 1.4, FLAG.FADE | FLAG.SHRINK);
+      }
+      this.spark(x + 0.5, y + 0.4, z + 0.5, 22, 1.6, soul ? [0.5, 0.9, 1] : [1, 0.7, 0.2], 0.035, -3, 0.9);
+      this.squareRing(x + 0.5, y + 0.05, z + 0.5, 28, 1.4, c0, 0.04, 0.4);
+      this.events?.emit('campfire:whoosh', { x: x + 0.5, y: y + 0.4, z: z + 0.5 });
+    } else {
+      for (let i = 0; i < 22; i++) {
+        const g = 0.35 + Math.random() * 0.3;
+        P.pool.spawn(x + 0.3 + Math.random() * 0.4, y + 0.3, z + 0.3 + Math.random() * 0.4, (Math.random() - 0.5) * 0.5, 0.6 + Math.random() * 0.9, (Math.random() - 0.5) * 0.5,
+          1.4 + Math.random() * 1, 0.1 + Math.random() * 0.1, g, g, g, 0.8, SHAPE.SOFT, -0.4, 1, FLAG.FADE);
+      }
+      this.spark(x + 0.5, y + 0.15, z + 0.5, 10, 0.6, c0, 0.03, -2, 0.5);
+      this.events?.emit('campfire:hiss', { x: x + 0.5, y: y + 0.3, z: z + 0.5 });
+    }
+  }
+
   step(r, dt) {
     if (r.state === 'settle') {
       r.wait += dt;
@@ -974,12 +1091,13 @@ export class StationAnimations {
     else if (r.model === 'grindstone') this.stepGrindstone(r);
     else if (r.model === 'stonecutter') this.stepStonecutter(r);
     else if (r.model === 'alembic') this.stepAlembic(r);
+    else if (r.model === 'bell') this.stepBell(r);
     else if (r.model === 'toss') { this.stepToss(r); if (r.t >= DURATION.toss) this.finish(r, true); return; }
     else if (r.model === 'shatter') { this.stepShatter(r, dt); if (r.t >= DURATION.shatter) this.finish(r, true); return; }
     else this.stepLoom(r);
     r.squashVel += (-300 * r.squash - 16 * r.squashVel) * dt;
     r.squash += r.squashVel * dt;
-    if (r.t >= DURATION[r.model]) { this.finish(r); return; }
+    if (r.t >= (r.dur ?? DURATION[r.model])) { this.finish(r); return; }
     this.pose(r);
   }
 
@@ -1246,6 +1364,11 @@ export function bindStationAnimations(events, anims) {
     events.on('station:play', (e) => anims.play(e)),
     events.on('anvil:break', (e) => { if (e?.num !== undefined) anims.shatter(e); }),
     events.on('brew:done', (e) => anims.brewed(e)),
+    events.on('bell:ring', (e) => anims.play({ ...e, num: anims.world.getBlock?.(e.x, e.y, e.z) })),
+    events.on('lectern:book', (e) => anims.lecternFx(e)),
+    events.on('cauldron:use', (e) => anims.cauldronFx(e)),
+    events.on('campfire:lit', (e) => anims.campfireFx(e, true)),
+    events.on('campfire:out', (e) => anims.campfireFx(e, false)),
     events.on('brew:bubble', (e) => anims.brewBubble(e)),
     events.on('item:use', (e) => { if (e?.compost) anims.toss(e); }),
     events.on('block:harvest', (e) => anims.emptied(e ?? {})),
