@@ -210,7 +210,7 @@ export function buildHeldItem(key) {
   const mesh = new THREE.Mesh(flatGeometry(key), m);
   mesh.castShadow = true;
   group.add(mesh);
-  return { group, kind: 'flat', materials, tool: !!item.tool };
+  return { group, kind: 'flat', materials, tool: !!item.tool, toolType: item.tool?.type };
 }
 
 /** Teinte (0..1+) de tous les matériaux d'un objet tenu. */
