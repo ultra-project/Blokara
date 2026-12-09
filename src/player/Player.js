@@ -814,7 +814,7 @@ export class Player {
     this.actionCooldown = CREATIVE_REPEAT;
     events.emit('block:break', { x: p.x, y: p.y, z: p.z, num: id, by: 'player', world: this.world });
     blockBroken({ world: this.world, player: this, x: p.x, y: p.y, z: p.z, num: id });
-    // Pied d'un tronc cassé à la hache : tout l'arbre tombe (gameplay/abattage.js, render/treeFall.js).
+    // Bûche d'un tronc cassée à la hache : tout ce qui est au-dessus tombe (gameplay/abattage.js, render/treeFall.js).
     fellTree(this, p.x, p.y, p.z, id);
 
     // Malle de voyage : elle part avec tout son contenu, dans un seul objet.

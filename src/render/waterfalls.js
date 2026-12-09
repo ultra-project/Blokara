@@ -69,7 +69,8 @@ export class WaterfallFX {
       // Moins de particules au loin : à 40 blocs on n'en voit presque plus le détail.
       const lod = f.d < 16 ? 1 : f.d < 32 ? 0.55 : 0.25;
       const h = Math.min(40, Math.abs(f.h));
-      f.acc += dt * (20 + h * 1.6) * lod;
+      // Une petite marche (moins de 3 blocs) ne fait que clapoter : quelques gouttes, pas de brume.
+      f.acc += dt * (h < 3 ? 2 + h * 2 : 20 + h * 1.6) * lod;
       let n = Math.floor(f.acc);
       if (n > 16) n = 16; // rattrapage borné après une image lente
       f.acc -= Math.floor(f.acc);
@@ -86,7 +87,8 @@ export class WaterfallFX {
   emitWater(f, h) {
     const pool = this.particles.pool;
     const light = this.particles.lightAt(f.x, f.y + 1, f.z);
-    const r = Math.random();
+    // Petite marche : seulement gouttes et écume (sinon une eau qui dévale une pente serait noyée de brume).
+    const r = h < 3 ? Math.random() * 0.52 : Math.random();
     const power = 0.6 + Math.min(1, h / 20) * 0.8; // une chute haute frappe plus fort
     if (r < 0.42) {
       // Goutte projetée en couronne depuis le point d'impact.
