@@ -1009,6 +1009,73 @@ export function craftTakeSound(ctx, out, t) {
   return 0.15;
 }
 
+// --- Postes de travail (render/stationAnimations.js) ------------------------------------------------------
+
+/** Marteau sur le métal chauffé : choc, tintement d'enclume qui résonne (plus aigu et long si fort). */
+export function forgeHitSound(ctx, out, t, { force = 1 } = {}) {
+  const k = Math.min(1.3, 0.5 + force * 0.6);
+  noise(ctx, t, 0.04).connect(filter(ctx, 'bandpass', 2600, 1.5)).connect(envAD(ctx, t, 0.0005, 0.035, 0.4 * k)).connect(out);
+  sweepOsc(ctx, t, 'sine', 160, 80, 0.1).connect(envAD(ctx, t, 0.001, 0.09, 0.35 * k)).connect(out);
+  const f = rand(1150, 1250) * (0.95 + force * 0.08);
+  ping(ctx, out, t + 0.002, f, 0.5 + force * 0.4, 0.09 * k, 'triangle');
+  ping(ctx, out, t + 0.002, f * 2.76, 0.3, 0.04 * k);
+  ping(ctx, out, t + 0.002, f * 5.4, 0.15, 0.02 * k);
+  return 1;
+}
+/** Lingot plongé dans l'eau : plouf bref. */
+export function forgeDunkSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'sine', 700, 260, 0.08).connect(envAD(ctx, t, 0.002, 0.08, 0.2)).connect(out);
+  noise(ctx, t, 0.12, 'pink').connect(filter(ctx, 'bandpass', 900, 1)).connect(envAD(ctx, t, 0.005, 0.1, 0.25)).connect(out);
+  return 0.2;
+}
+/** Trempe : sifflement de vapeur qui s'éteint, bouillonnement. */
+export function forgeQuenchSound(ctx, out, t) {
+  const hiss = filter(ctx, 'highpass', 3000, 0.7);
+  hiss.frequency.setValueAtTime(5000, t);
+  hiss.frequency.exponentialRampToValueAtTime(1800, t + 1.1);
+  noise(ctx, t, 1.2).connect(hiss).connect(envASR(ctx, t, 0.02, 0.35, 0.8, 0.22)).connect(out);
+  for (let i = 0; i < 6; i++) sweepOsc(ctx, t + 0.05 + i * rand(0.06, 0.12), 'sine', rand(380, 620), rand(700, 1000), 0.04).connect(envAD(ctx, t + 0.05 + i * 0.09, 0.002, 0.04, 0.05)).connect(out);
+  return 1.3;
+}
+/** Plume qui gratte le parchemin. */
+export function quillSound(ctx, out, t) {
+  noise(ctx, t, 0.09).connect(filter(ctx, 'bandpass', rand(3500, 4500), 3)).connect(envASR(ctx, t, 0.02, 0.03, 0.04, 0.08)).connect(out);
+  return 0.12;
+}
+/** Croix tracée sur la carte : petit carillon doré. */
+export function mapMarkSound(ctx, out, t) {
+  [79, 84, 88].forEach((m, i) => ping(ctx, out, t + i * 0.07, 440 * 2 ** ((m - 69) / 12), 0.6, 0.06, 'triangle'));
+  return 0.8;
+}
+/** Plumes qui s'envolent : froissements doux. */
+export function featherSound(ctx, out, t) {
+  for (let i = 0; i < 4; i++) noise(ctx, t + i * 0.09, 0.08, 'pink').connect(filter(ctx, 'bandpass', rand(1400, 2200), 1.2)).connect(envASR(ctx, t + i * 0.09, 0.02, 0.02, 0.05, 0.08)).connect(out);
+  return 0.5;
+}
+/** Flèche qui part : vibration de la corde, sifflement. */
+export function arrowWhooshSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'triangle', 220, 140, 0.12).connect(envAD(ctx, t, 0.001, 0.12, 0.18)).connect(out);
+  const f = filter(ctx, 'bandpass', 1200, 2);
+  f.frequency.setValueAtTime(1200, t);
+  f.frequency.exponentialRampToValueAtTime(3800, t + 0.3);
+  noise(ctx, t, 0.32).connect(f).connect(envASR(ctx, t, 0.03, 0.08, 0.2, 0.22)).connect(out);
+  return 0.4;
+}
+/** Navette lancée à travers la nappe : souffle glissant. */
+export function shuttleSound(ctx, out, t) {
+  const f = filter(ctx, 'bandpass', 900, 1.5);
+  f.frequency.setValueAtTime(700, t);
+  f.frequency.linearRampToValueAtTime(1500, t + 0.35);
+  noise(ctx, t, 0.4, 'pink').connect(f).connect(envASR(ctx, t, 0.08, 0.15, 0.15, 0.12)).connect(out);
+  return 0.45;
+}
+/** Battant qui tasse la duite : claquement de bois. */
+export function loomBeatSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'sine', rand(240, 280), 110, 0.07).connect(envAD(ctx, t, 0.001, 0.07, 0.35)).connect(out);
+  noise(ctx, t, 0.04, 'pink').connect(filter(ctx, 'bandpass', 1300, 1.4)).connect(envAD(ctx, t, 0.001, 0.035, 0.3)).connect(out);
+  return 0.15;
+}
+
 // --- Commerce ---------------------------------------------------------------------------------------------
 
 /** Échange conclu : « hmm » satisfait du villageois, tintement d'émeraudes qui s'entrechoquent. */

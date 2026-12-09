@@ -23,8 +23,10 @@
 //   info.x = motif + 64 × variante (variante : tuile de sprite, moitié de porte, fil du bois…)
 //   info.y = type de face + 8 × (u + 64 × v), u et v en seizièmes (sprites seulement)
 //   info.z = ombrage directionnel × teinte de colonne × occlusion ambiante
+import { STATION_MODELS, STATION_VARIANT, stationRole } from './stationModels.js';
 import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS, BLOCK_STYLE } from './blocks.js';
 import { CATCH } from './flammability.js';
+import { TEX_SET, texVariant } from './blockTextures.js';
 const PATTERN_COUNT = PATTERNS.length;
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
@@ -288,6 +290,8 @@ export function modelBoxes(def, conn = 0) {
 
 function computeBoxes(def, conn) {
   const st = def.state;
+  const station = STATION_MODELS[def.model];
+  if (station) return rotateAll(station.boxes.map((b) => B(...b)), st.facing ?? 'n');
   switch (def.model) {
     case 'slab':
       return st.type === 'double' ? [B(0, 0, 0, 16, 16, 16)] : st.type === 'top' ? [B(0, 8, 0, 16, 16, 16)] : [B(0, 0, 0, 16, 8, 16)];
@@ -708,6 +712,10 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
             type = end ? FACE_TOP : FACE_SIDE;
             const rot = !end && (ba === 1 || (ba === 2 && dx !== 0));
             pat = def.patternId + VARIANT * (end ? (FRONT[id] === f ? 8 : 6) : 6 + (rot ? 1 : 0));
+          } else if (TEX_SET[id] >= 0) {
+            // Texture peinte (blockTextures.js) : motif 'none' et numéro de tuile ; bottes couchées comprises.
+            const rot = axis !== 0 && which === 'side' && (axis === 1 || dx !== 0);
+            pat = VARIANT * texVariant(id, f, rot, axis !== 0 ? which : null);
           } else pat += VARIANT * (WOOD[id] + (FRONT[id] === f ? 1 : 0));
           const base = def[which];
           const start = solid.pos.length / 3;
@@ -746,7 +754,8 @@ export function buildChunkMesh(padded, cx, cz, paddedLight = null) {
  * (force le type de face), skip (masque de faces à ne pas dessiner).
  */
 function pushBox(t, def, x, y, z, b, tint, o) {
-  const pattern = o?.pattern ?? def.patternId;
+  const tex = o?.pattern === undefined && o?.variant === undefined && TEX_SET[def.num] >= 0; // escaliers, dalles, tapis…
+  const pattern = tex ? 0 : o?.pattern ?? def.patternId;
   const flame = o?.type === FACE_FLAME;
   for (let f = 0; f < 6; f++) {
     if (o?.skip && (o.skip >> f) & 1) continue;
@@ -762,7 +771,7 @@ function pushBox(t, def, x, y, z, b, tint, o) {
     }
     const front = lightAt(bx, by, bz);
     const color = o?.color ?? def[face.which];
-    const variant = o?.variant === undefined ? WOOD[def.num] : typeof o.variant === 'function' ? o.variant(f) : o.variant;
+    const variant = tex ? texVariant(def.num, f) : o?.variant === undefined ? WOOD[def.num] : typeof o.variant === 'function' ? o.variant(f) : o.variant;
     const infoX = pattern + VARIANT * variant;
     const type = o?.type ?? face.type;
     const start = t.pos.length / 3;
@@ -891,6 +900,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': pushStation(t, def, x, y, z, tint); return;
     case 'stonecutter': case 'grindstone': case 'anvil': case 'lectern': case 'cauldron': case 'bell':
     case 'campfire': case 'candle': case 'rod': case 'conduit':
     case 'sign': case 'hanging_sign': case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting': case 'frame':
@@ -1172,6 +1182,18 @@ function pushWorkbench(t, def, x, y, z, tint) {
     }
     const skip = name === 'whandle' && b[1] === 15 / 16 ? 2 : WB_SKIP[name] ?? 0;
     pushBox(t, def, x, y, z, b, tint, { skip, variant });
+  }
+}
+
+/** Postes de travail (stationModels.js) : chaque face reçoit STATION_VARIANT + 16 × sorte + rôle. */
+function pushStation(t, def, x, y, z, tint) {
+  const model = STATION_MODELS[def.model];
+  const front = FRONT_FACE[def.state.facing] ?? 5;
+  const base = STATION_VARIANT + 16 * model.kind;
+  for (const b of modelBoxes(def)) {
+    const name = b[6];
+    const alongX = b[3] - b[0] > b[5] - b[2];
+    pushBox(t, def, x, y, z, b, tint, { skip: model.skip?.[name] ?? 0, variant: (f) => base + stationRole(model, name, f, front, alongX) });
   }
 }
 

@@ -435,6 +435,29 @@ registerPlacement('slab', (ctx) => {
   return one(ctx, withState(ctx.num, { type: upperHalf(ctx) ? 'top' : 'bottom' }));
 });
 
+// Postes de travail (table de forge, de cartographie, d'archerie, métier à tisser) : façade vers le joueur ;
+// on bute sur l'enveloppe du modèle.
+for (const model of ['smithing', 'cartography', 'fletching', 'loom']) {
+  registerPlacement(model, (ctx) => {
+    remember(ctx);
+    return one(ctx, withState(ctx.num, { facing: OPPOSITE[lookFacing(ctx.yaw)] }));
+  });
+  const hull = (n) => {
+    const bs = modelBoxes(def(n));
+    const h = [1, 1, 1, 0, 0, 0];
+    for (const b of bs) for (let i = 0; i < 3; i++) { h[i] = Math.min(h[i], b[i]); h[i + 3] = Math.max(h[i + 3], b[i + 3]); }
+    return [h];
+  };
+  registerShape(model, { collision: hull, selection: hull });
+}
+// Cartographie, archerie, métier à tisser : clic droit = le poste s'anime (render/stationAnimations.js).
+for (const key of ['table_cartographie', 'table_archerie', 'metier_a_tisser']) {
+  registerUse(key, ({ world, x, y, z, num }) => {
+    events.emit('station:play', { x, y, z, num, world });
+    return true;
+  });
+}
+
 // Établi : tiroir et presse du côté du joueur.
 registerPlacement('workbench', (ctx) => {
   remember(ctx);
