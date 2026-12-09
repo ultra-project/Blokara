@@ -57,7 +57,9 @@ import { MOB_INTERACTIONS, ENTITY_TICKERS, ENTITY_RENDERERS } from './hooks.js';
 const extraOf = (s) => (s.contents || s.book ? { ...(s.contents ? { contents: s.contents } : {}), ...(s.book ? { book: s.book } : {}) } : null);
 import { specialTick, teleportAway } from './specials.js';
 import { Effects } from './effects.js';
-import { PrimedDynamite, CHAIN_FUSE, DYNAMITE_FUSE } from './PrimedDynamite.js';
+import { PrimedDynamite, DYNAMITE_FUSE } from './PrimedDynamite.js';
+import { EXPLOSIVES, chainFuse } from './explosives.js';
+import { Blast } from './Blast.js';
 import { buildBlockMesh } from '../player/heldItem.js';
 import { events } from '../events.js';
 import { getItem, maxStack } from '../items/items.js';
@@ -78,6 +80,7 @@ const SAVE_MAX_ITEMS = 64;
 const SAVE_MAX_CHUNKS = 1024;
 const VILLAGE_RADIUS = 16;       // rayon de promenade des villageois autour de leur village
 const EXPLOSION_RAYS = 12;       // rayons par arête du cube de directions (12³ − 10³ = 728 rayons)
+const BLAST_BUDGET_MS = 5;       // grosses explosions : temps de calcul par image (cratère, souffle thermique)
 const BARTER_TICKS = 60;         // le groinard examine le lingot 3 s avant de lâcher son troc
 const WITHER_PERIOD = 40;        // flétrissement : 1 PV toutes les 2 s
 const COUNSEL_TICKS = 50;        // l'avocat rédige 2,5 s avant de remettre son texte
@@ -111,6 +114,7 @@ export class EntityManager {
     this.arrows = [];
     this.fireballs = [];
     this.dynamites = [];           // dynamites allumées (entités, plus des blocs)
+    this.blasts = [];              // grosses explosions en cours (cratère creusé sur plusieurs images)
     this.vehicles = [];            // bateaux et wagonnets
     this.wither = 0;               // s de flétrissement restantes (joueur)
     this.witherClock = 0;
@@ -186,6 +190,7 @@ export class EntityManager {
     for (const a of this.arrows) a.render(alpha);
     for (const f of this.fireballs) f.render(alpha, this.time);
     for (const d of this.dynamites) d.render(alpha, this);
+    this.updateBlasts(dt);
     for (const v of this.vehicles) v.render(alpha);
     for (const fn of ENTITY_RENDERERS) fn(this, alpha, this.time);
     this.effects?.update(dt);
@@ -724,8 +729,8 @@ export class EntityManager {
    * Dynamite allumée en entité, posée au centre de la case (x, y, z). `fuse` en ticks.
    * @returns la PrimedDynamite créée
    */
-  primeDynamite(x, y, z, fuse = DYNAMITE_FUSE, { velocity = null } = {}) {
-    const d = new PrimedDynamite(x + 0.5, y, z + 0.5, fuse, { velocity, rng: this.rng });
+  primeDynamite(x, y, z, fuse = DYNAMITE_FUSE, { velocity = null, kind = 'dynamite' } = {}) {
+    const d = new PrimedDynamite(x + 0.5, y, z + 0.5, fuse, { velocity, rng: this.rng, kind });
     if (this.scene) d.attach(this.group, buildBlockMesh);
     this.dynamites.push(d);
     return d;
@@ -1238,42 +1243,8 @@ export class EntityManager {
     const radius = power * 2;
 
     // 1. Dégâts aux êtres vivants (avant de casser les blocs : un mur protège).
-    let hurt = 0;
-    const attacker = source instanceof PrimedDynamite ? null : source; // une dynamite n'est l'ennemie de personne
-    const blast = (pos, w, h) => {
-      const cx = pos.x, cy = pos.y + h / 2, cz = pos.z;
-      const dist = Math.hypot(cx - x, cy - y, cz - z);
-      if (dist >= radius) return null;
-      const impact = (1 - dist / radius) * this.exposure(x, y, z, pos, w, h);
-      if (impact <= 0) return null;
-      const dx = cx - x, dz = cz - z;
-      return { damage: Math.floor((impact * impact + impact) / 2 * 7 * radius + 1), impact, dx, dz };
-    };
-    for (const m of this.mobs) {
-      if (m === source || !m.alive || m.frozen) continue;
-      const b = blast(m.position, m.spec.width, m.spec.height);
-      if (!b) continue;
-      m.hurtTime = 0;
-      if (m.hurt(b.damage, { x: b.dx, z: b.dz }, { attacker: attacker?.target === this.player ? null : attacker, knockback: 0.5 + b.impact })) hurt++;
-    }
+    const hurt = this.blastHit(x, y, z, power, source);
     const pl = this.player;
-    if (pl && !pl.dead) {
-      const b = blast(pl.position, pl.width ?? 0.6, pl.height ?? 1.8);
-      if (b && this.hurtPlayer(attacker, b.damage, 'explosion', b.dx, b.dz)) hurt++;
-    }
-    for (const it of this.items) {
-      const dx = it.position.x - x, dy = it.position.y - y, dz = it.position.z - z;
-      const d = Math.hypot(dx, dy, dz);
-      if (d < radius && d > 0.01) it.body?.velocity.set(dx / d * 6, 4, dz / d * 6);
-    }
-    // Les dynamites déjà allumées sont soufflées (elles ne sont plus des blocs, rien ne les retient).
-    for (const dyn of this.dynamites) {
-      if (dyn === source || dyn.removed) continue;
-      const c = dyn.center;
-      const dx = c.x - x, dy = c.y - y, dz = c.z - z;
-      const d = Math.hypot(dx, dy, dz);
-      if (d < radius) dyn.push(dx, dy, dz, (1 - d / radius) * 10);
-    }
 
     // 2. Blocs détruits selon leur résistance.
     const destroyed = new Map();
@@ -1305,34 +1276,9 @@ export class EntityManager {
     let broken = 0, chained = 0;
     const piles = new Map(); // objet -> piles déjà lâchées (on regroupe pour ne pas noyer le sol d'entités)
     for (const b of destroyed.values()) {
-      if (!world.setBlock(b.x, b.y, b.z, BLOCK.AIR)) continue;
-      broken++;
-      events.emit('block:break', { x: b.x, y: b.y, z: b.z, num: b.id, by: 'explosion' });
-      // Dynamite soufflée : elle ne se ramasse pas, elle s'allume avec une mèche courte et part à son tour.
-      if (BLOCK_DEFS[b.id]?.key === 'dynamite') {
-        const fuse = CHAIN_FUSE[0] + Math.floor(rng() * (CHAIN_FUSE[1] - CHAIN_FUSE[0] + 1));
-        const dx = b.x + 0.5 - x, dz = b.z + 0.5 - z, d = Math.hypot(dx, dz) || 1;
-        const kick = 1.5 + rng() * 2;
-        this.primeDynamite(b.x, b.y, b.z, fuse, { velocity: { x: dx / d * kick, y: 3 + rng() * 3, z: dz / d * kick } });
-        chained++;
-        continue;
-      }
-      try { blockBroken({ world, player: pl, x: b.x, y: b.y, z: b.z, num: b.id }); } catch (err) { console.error(err); }
-      const def = BLOCK_DEFS[b.id];
-      // L'explosion récolte comme le bon outil : la pierre donne de la pierre taillée, le minerai son butin.
-      const drops = blockDrops(b.id, def.tool ? { tool: { type: def.tool, level: 3 } } : null, rng);
-      for (const stack of pl?.blockEntities?.remove?.(b.x, b.y, b.z) ?? []) drops.push(stack);
-      for (const stack of drops) {
-        const list = piles.get(stack.id) ?? [];
-        piles.set(stack.id, list);
-        const into = stack.damage || list.length < 3 ? null
-          : list.find((it) => !it.removed && it.stack.count + stack.count <= maxStack(stack.id));
-        if (into) into.stack.count += stack.count;
-        else {
-          const item = this.spawnItem(b.x + 0.5, b.y + 0.5, b.z + 0.5, { ...stack });
-          if (item) list.push(item);
-        }
-      }
+      const r = this.shatter(b, x, z, piles);
+      if (r) broken++;
+      if (r === 'chained') chained++;
     }
     if (fire) {
       // Explosion incendiaire (boule du spectre) : un tiers des cases soufflées prend feu.
@@ -1350,6 +1296,136 @@ export class EntityManager {
     }
     events.emit('explosion', { x, y, z, power });
     return { blocks: broken, hurt, chained };
+  }
+
+  /**
+   * Dégâts et souffle d'une explosion de puissance `power` en (x, y, z) sur les créatures, le joueur,
+   * les objets au sol et les explosifs allumés situés entre `minD` (inclus) et `maxD` (exclu, 2 × power
+   * par défaut) du centre. Les grosses explosions appellent cette fonction à chaque image, couronne par
+   * couronne, à mesure que l'onde de choc s'éloigne.
+   * @returns nombre d'êtres touchés
+   */
+  blastHit(x, y, z, power, source = null, minD = 0, maxD = power * 2) {
+    const radius = power * 2;
+    let hurt = 0;
+    const attacker = source instanceof PrimedDynamite ? null : source; // une dynamite n'est l'ennemie de personne
+    const inRing = (d) => d >= minD && d < maxD && d < radius;
+    const blast = (pos, w, h) => {
+      const cx = pos.x, cy = pos.y + h / 2, cz = pos.z;
+      const dist = Math.hypot(cx - x, cy - y, cz - z);
+      if (!inRing(dist)) return null;
+      const impact = (1 - dist / radius) * this.exposure(x, y, z, pos, w, h);
+      if (impact <= 0) return null;
+      const dx = cx - x, dz = cz - z;
+      return { damage: Math.floor((impact * impact + impact) / 2 * 7 * radius + 1), impact, dx, dz };
+    };
+    for (const m of this.mobs) {
+      if (m === source || !m.alive || m.frozen) continue;
+      const b = blast(m.position, m.spec.width, m.spec.height);
+      if (!b) continue;
+      m.hurtTime = 0;
+      if (m.hurt(b.damage, { x: b.dx, z: b.dz }, { attacker: attacker?.target === this.player ? null : attacker, knockback: 0.5 + b.impact })) hurt++;
+    }
+    const pl = this.player;
+    if (pl && !pl.dead) {
+      const b = blast(pl.position, pl.width ?? 0.6, pl.height ?? 1.8);
+      if (b && this.hurtPlayer(attacker, b.damage, 'explosion', b.dx, b.dz)) hurt++;
+    }
+    const kick = Math.min(14, 4 + power * 0.5);
+    for (const it of this.items) {
+      const dx = it.position.x - x, dy = it.position.y - y, dz = it.position.z - z;
+      const d = Math.hypot(dx, dy, dz);
+      if (inRing(d) && d > 0.01) it.body?.velocity.set(dx / d * kick, 4, dz / d * kick);
+    }
+    // Les dynamites déjà allumées sont soufflées (elles ne sont plus des blocs, rien ne les retient).
+    for (const dyn of this.dynamites) {
+      if (dyn === source || dyn.removed) continue;
+      const c = dyn.center;
+      const dx = c.x - x, dy = c.y - y, dz = c.z - z;
+      const d = Math.hypot(dx, dy, dz);
+      if (inRing(d)) dyn.push(dx, dy, dz, (1 - d / radius) * 10);
+    }
+    return hurt;
+  }
+
+  /**
+   * Casse le bloc `b` ({ x, y, z, id }) soufflé par une explosion centrée en (ox, ·, oz) : événement,
+   * comportements, butin (regroupé dans `piles`, lâché avec la probabilité `dropChance`). Un explosif
+   * soufflé ne se ramasse pas : il s'allume avec une mèche courte et part à son tour.
+   * @returns false (rien cassé), 'broken' ou 'chained'
+   */
+  shatter(b, ox, oz, piles, dropChance = 1) {
+    const world = this.world, rng = this.rng, pl = this.player;
+    if (!world.setBlock(b.x, b.y, b.z, BLOCK.AIR)) return false;
+    events.emit('block:break', { x: b.x, y: b.y, z: b.z, num: b.id, by: 'explosion' });
+    const def = BLOCK_DEFS[b.id];
+    if (EXPLOSIVES[def?.key]) {
+      const fuse = chainFuse(def.key, rng);
+      const dx = b.x + 0.5 - ox, dz = b.z + 0.5 - oz, d = Math.hypot(dx, dz) || 1;
+      const kick = 1.5 + rng() * 2;
+      this.primeDynamite(b.x, b.y, b.z, fuse, { kind: def.key, velocity: { x: dx / d * kick, y: 3 + rng() * 3, z: dz / d * kick } });
+      return 'chained';
+    }
+    try { blockBroken({ world, player: pl, x: b.x, y: b.y, z: b.z, num: b.id }); } catch (err) { console.error(err); }
+    const contents = pl?.blockEntities?.remove?.(b.x, b.y, b.z) ?? [];
+    if (dropChance < 1 && !contents.length && rng() >= dropChance) return 'broken';
+    // L'explosion récolte comme le bon outil : la pierre donne de la pierre taillée, le minerai son butin.
+    const drops = blockDrops(b.id, def.tool ? { tool: { type: def.tool, level: 3 } } : null, rng);
+    for (const stack of contents) drops.push(stack);
+    for (const stack of drops) {
+      const list = piles.get(stack.id) ?? [];
+      piles.set(stack.id, list);
+      const into = stack.damage || list.length < 3 ? null
+        : list.find((it) => !it.removed && it.stack.count + stack.count <= maxStack(stack.id));
+      if (into) into.stack.count += stack.count;
+      else {
+        const item = this.spawnItem(b.x + 0.5, b.y + 0.5, b.z + 0.5, { ...stack });
+        if (item) list.push(item);
+      }
+    }
+    return 'broken';
+  }
+
+  /**
+   * Explosion d'un gros explosif (entity/explosives.js) : le cratère se creuse sur plusieurs images
+   * (entity/Blast.js), l'onde de choc blesse couronne par couronne, les sous-munitions partent.
+   * La dynamite garde l'explosion immédiate (`explode`).
+   * @returns le Blast créé (ou le résultat d'`explode` pour la dynamite)
+   */
+  explodeKind(kind, x, y, z, { source = null, breakBlocks = true } = {}) {
+    const cfg = EXPLOSIVES[kind];
+    if (!cfg || kind === 'dynamite') return this.explode(x, y, z, cfg?.power ?? 4, { source, breakBlocks });
+    const blast = new Blast(this, x, y, z, kind, { source, breakBlocks });
+    this.blasts.push(blast);
+    // Sous-munitions : projetées en gerbe, chacune explose en touchant le sol.
+    const rng = this.rng;
+    for (let i = 0; i < (cfg.bomblets ?? 0); i++) {
+      const a = (i / cfg.bomblets) * Math.PI * 2 + rng() * 0.4, s = 5 + rng() * 7;
+      this.primeDynamite(x - 0.5, y - 0.2, z - 0.5, 30 + Math.floor(rng() * 40), {
+        kind: 'sous_munition', velocity: { x: Math.cos(a) * s, y: 7 + rng() * 6, z: Math.sin(a) * s },
+      });
+    }
+    return blast;
+  }
+
+  /** Fait avancer les grosses explosions, dans un budget de temps par image. */
+  updateBlasts(dt) {
+    if (!this.blasts.length) return;
+    const t0 = performance.now();
+    for (let i = 0; i < this.blasts.length; i++) {
+      const left = BLAST_BUDGET_MS - (performance.now() - t0);
+      this.blasts[i].update(dt, Math.max(0.6, left / (this.blasts.length - i)));
+    }
+    this.blasts = this.blasts.filter((b) => !b.done);
+  }
+
+  /** Termine d'un coup les grosses explosions en cours (tests, sauvegarde). */
+  finishBlasts() {
+    let guard = 0;
+    while (this.blasts.length && guard++ < 100000) {
+      for (const b of this.blasts) b.update(0.05, Infinity);
+      this.blasts = this.blasts.filter((b) => !b.done);
+    }
   }
 
   /** Part (0 à 1) du corps en `pos` (largeur w, hauteur h) visible depuis (x, y, z). */
@@ -1873,6 +1949,7 @@ export class EntityManager {
     for (const a of this.arrows) a.detach();
     for (const f of this.fireballs) f.detach();
     for (const d of this.dynamites) d.detach();
+    this.blasts.length = 0;
     for (const v of this.vehicles) { if (v.rider) v.rider.dismount?.(); v.detach(); }
     for (const it of this.items) { it.group.removeFromParent(); it.disposeMeshes(); }
     this.effects?.clear();

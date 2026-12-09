@@ -29,6 +29,7 @@ import { lookFacing, canSurvive, currentWorld } from './blocks-behaviors.js';
 import { blockDrops } from './crafting.js';
 import { dayTicks } from './simulation-hooks.js';
 import { events } from '../events.js';
+import { EXPLOSIVES, EXPLOSIVE_BLOCKS } from '../entity/explosives.js';
 
 const SIDES = ['n', 'e', 's', 'w', 'up', 'down'];
 const AIR = BLOCK.AIR;
@@ -244,6 +245,7 @@ function reactDelay(num) {
     case 'torche_voltite': return 2;
     case 'repeteur_voltite': return 2 * d.state.delay;
     case 'lampe_voltite': case 'piston': case 'piston_collant': case 'dynamite': case 'bloc_musique': return 1;
+    case 'baril_poudre': case 'nitroglycerine': case 'charge_plastique': case 'bombe_sous_munitions': case 'bombe_atomique': return 1;
     case 'comparateur_voltite': return 2;
     case 'entonnoir': case 'distributeur': case 'lanceur': case 'rail_declencheur': case 'crochet': return 1;
     default:
@@ -515,17 +517,29 @@ registerScheduledTick('bloc_musique', ({ world, x, y, z, num }) => {
 
 // --- Dynamite -------------------------------------------------------------------------------------------
 
-/** Allume la mèche de la dynamite en (x, y, z). */
-export function ignite(world, x, y, z, fuse = FUSE_TICKS) {
+/** L'explosif (dynamite, baril de poudre, nitroglycérine, plastic, bombes) du bloc `num`, ou null. */
+export function explosiveKey(num) {
+  const key = def(num)?.key;
+  return key && key !== 'sous_munition' && EXPLOSIVES[key] ? key : null;
+}
+
+/** Allume la mèche de l'explosif en (x, y, z) ; `fuse` : sa mèche propre par défaut. */
+export function ignite(world, x, y, z, fuse) {
   const num = world.getBlock(x, y, z);
-  if (def(num)?.key !== 'dynamite' || def(num).state.lit) return false;
-  // En jeu, la dynamite allumée quitte la grille : c'est une entité qui tombe, glisse et se fait souffler.
+  const key = explosiveKey(num);
+  if (!key || def(num).state.lit) return false;
+  const cfg = EXPLOSIVES[key];
+  fuse ??= key === 'dynamite' ? FUSE_TICKS : cfg.fuse;
+  // En jeu, l'explosif allumé quitte la grille : c'est une entité qui tombe, glisse et se fait souffler.
   const entities = globalThis.blokara?.entities;
   if (entities?.primeDynamite && entities.world === world) {
     if (!world.setBlock(x, y, z, AIR)) return false;
     events.emit('block:break', { x, y, z, num, by: 'ignite', world }); // ni éclats ni bruit de casse
-    entities.primeDynamite(x, y, z, fuse);
-    events.emit('mob:fuse', { x: x + 0.5, y, z: z + 0.5, duration: fuse / 20 });
+    entities.primeDynamite(x, y, z, fuse, { kind: key });
+    // Mèche qui siffle (dynamite, poudre, bombe à sous-munitions) ; bips du plastic ; sirène de la bombe.
+    if (cfg.siren) events.emit('explosive:siren', { x: x + 0.5, y, z: z + 0.5, duration: fuse / 20 });
+    else if (cfg.beep) events.emit('explosive:armed', { x: x + 0.5, y, z: z + 0.5, duration: fuse / 20 });
+    else events.emit('mob:fuse', { x: x + 0.5, y, z: z + 0.5, duration: fuse / 20 });
     return true;
   }
   // Sans gestionnaire d'entités (tests de la simulation seule) : bloc allumé à mèche programmée.
@@ -546,15 +560,18 @@ function forceSchedule(world, x, y, z, delay) {
 }
 const fuseDue = new Map();
 
-/** Fait exploser la dynamite (puissance 4, comme la dynamite du jeu de référence). */
+/** Fait exploser l'explosif en (x, y, z) (dynamite : puissance 4, comme la dynamite du jeu de référence). */
 export function detonate(world, x, y, z) {
+  const key = explosiveKey(world.getBlock(x, y, z)) ?? 'dynamite';
   world.setBlock(x, y, z, AIR);
   const entities = globalThis.blokara?.entities;
-  if (entities?.explode && entities.world === world) entities.explode(x + 0.5, y + 0.5, z + 0.5, 4, { breakBlocks: true });
-  else events.emit('explosion', { x: x + 0.5, y: y + 0.5, z: z + 0.5, power: 4 });
+  const power = EXPLOSIVES[key].power;
+  if (key !== 'dynamite' && entities?.explodeKind && entities.world === world) entities.explodeKind(key, x + 0.5, y + 0.5, z + 0.5);
+  else if (entities?.explode && entities.world === world) entities.explode(x + 0.5, y + 0.5, z + 0.5, power, { breakBlocks: true });
+  else events.emit('explosion', { x: x + 0.5, y: y + 0.5, z: z + 0.5, power });
 }
 
-registerScheduledTick('dynamite', ({ world, x, y, z, num }) => {
+const explosiveTick = ({ world, x, y, z, num }) => {
   if (def(num).state.lit) {
     const k = posKey(x, y, z);
     const due = fuseDue.get(k);
@@ -565,14 +582,30 @@ registerScheduledTick('dynamite', ({ world, x, y, z, num }) => {
     return;
   }
   if (inputPower(world, x, y, z) > 0) ignite(world, x, y, z);
-});
+};
 
-registerUse('dynamite', ({ world, x, y, z, player }) => {
+const explosiveUse = ({ world, x, y, z, player }) => {
   const held = player?.heldItem;
   if (held?.key !== 'briquet') return false;
   ignite(world, x, y, z);
   player.useDurability?.(player.selected, 1);
   return true;
+};
+
+for (const key of EXPLOSIVE_BLOCKS) {
+  registerScheduledTick(key, explosiveTick);
+  registerUse(key, explosiveUse);
+}
+
+// Nitroglycérine : le moindre coup la fait partir. Cassée à la main (ou par la physique), elle ne
+// tombe pas en objet : elle s'allume avec une mèche d'un tick et explose aussitôt.
+events.on('block:break', (e) => {
+  if (e.by !== 'player' && e.by !== 'physics') return;
+  if (def(e.num)?.key !== 'nitroglycerine') return;
+  const entities = globalThis.blokara?.entities;
+  const world = e.world ?? currentWorld();
+  if (!entities?.primeDynamite || (world && entities.world !== world)) return;
+  entities.primeDynamite(e.x, e.y, e.z, 2, { kind: 'nitroglycerine', velocity: { x: 0, y: 0, z: 0 } });
 });
 
 // --- Pistons ---------------------------------------------------------------------------------------------

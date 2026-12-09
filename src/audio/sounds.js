@@ -2,7 +2,7 @@
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
 import { vibrationSound, sniffSound, guetteurRoarSound, sonicChargeSound, sonicBoomSound, windSound, creakSound, crumbleSound, shellShotSound, shellPopSound, fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
-  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
+  clickSound, thwackSound, explosionSound, bigExplosionSound, armedSound, sirenSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
   gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
@@ -198,8 +198,15 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('pole:grab', () => engine.play('pole:grab', poleGrabSound, null, { category: 'joueur', priority: P.high })),
     events.on('pole:rub', (e) => engine.play('pole:rub', poleRubSound, { speed: e.speed, braking: e.braking }, { category: 'joueur', priority: P.low, burst: [2, 0.05] })),
     events.on('pole:land', (e) => engine.play('pole:land', poleLandSound, { speed: e.speed }, { category: 'joueur', priority: P.high })),
-    events.on('explosion', (e) => engine.play('explosion', explosionSound, { power: e.power ?? 4 }, {
-      category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.vital, maxDistance: 16 + (e.power ?? 4) * 12, burst: EXPLOSION_BURST,
+    events.on('explosion', (e) => engine.play('explosion', (e.power ?? 4) >= 6 ? bigExplosionSound : explosionSound, { power: e.power ?? 4 }, {
+      category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.vital, maxDistance: 16 + Math.min(20, e.power ?? 4) * 12, burst: EXPLOSION_BURST,
+    })),
+    // Gros explosifs : bips de la charge de plastic armée, sirène de la bombe atomique.
+    events.on('explosive:armed', (e) => engine.play('explosive:armed', armedSound, { duration: e.duration ?? 5 }, {
+      category: 'blocs', x: e.x, y: e.y + 0.5, z: e.z, priority: P.high, maxDistance: 40,
+    })),
+    events.on('explosive:siren', (e) => engine.play('explosive:siren', sirenSound, { duration: e.duration ?? 10 }, {
+      category: 'blocs', x: e.x, y: e.y + 0.5, z: e.z, priority: P.vital, maxDistance: 160,
     })),
   ];
   return () => off.forEach((fn) => fn());

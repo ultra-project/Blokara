@@ -29,7 +29,8 @@ const FUNCTIONAL = new Set(['etabli', 'fourneau', 'coffre', 'torche', 'terre_lab
 /** Mécanismes de voltite (src/gameplay/voltite.js). */
 const MECHANISMS = new Set(['torche_voltite', 'levier', 'bouton_pierre', 'bouton_bois', 'plaque_pression_pierre', 'plaque_pression_bois',
   'lampe_voltite', 'repeteur_voltite', 'observateur', 'piston', 'piston_collant', 'capteur_jour', 'dynamite', 'porte_fer', 'trappe_fer',
-  'bloc_musique', 'bloc_slime', 'coffre_piege', 'rail_detecteur', 'rail_declencheur']);
+  'bloc_musique', 'bloc_slime', 'coffre_piege', 'rail_detecteur', 'rail_declencheur',
+  'baril_poudre', 'nitroglycerine', 'charge_plastique', 'bombe_sous_munitions', 'bombe_atomique']);
 /** Boutons et plaques de chaque matière, comparateur, entonnoir, distributeur, lanceur, cible, crochet. */
 const MECHANISM_MODELS = new Set(['button', 'plate', 'comparator', 'hopper', 'dispenser', 'target', 'hook']);
 const MINERAL = new Set(['fer_brut', 'or_brut', 'cuivre_brut', 'pepite_fer', 'pepite_cuivre', 'eclat_amethyste', 'charbon', 'lingot_fer', 'lingot_or', 'lingot_cuivre', 'diamant', 'emeraude', 'lapis', 'pepite_or', 'quartz_ardent', 'poudre_voltite', 'eclat_equitine']);

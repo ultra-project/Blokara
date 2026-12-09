@@ -15083,6 +15083,151 @@
    }
   },
   {
+   "id": "blokara:baril_poudre",
+   "key": "baril_poudre",
+   "pattern": "dynamite",
+   "style": 1,
+   "layer": "opaque",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6b4426",
+    "side": "#6b4426",
+    "bottom": "#6b4426"
+   },
+   "colorsOn": {
+    "top": "#ffd9b0",
+    "side": "#ffd9b0",
+    "bottom": "#ffd9b0"
+   },
+   "states": {
+    "lit": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:nitroglycerine",
+   "key": "nitroglycerine",
+   "pattern": "dynamite",
+   "style": 2,
+   "layer": "opaque",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c9b98a",
+    "side": "#c9b98a",
+    "bottom": "#c9b98a"
+   },
+   "colorsOn": {
+    "top": "#fff6c8",
+    "side": "#fff6c8",
+    "bottom": "#fff6c8"
+   },
+   "states": {
+    "lit": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:charge_plastique",
+   "key": "charge_plastique",
+   "pattern": "dynamite",
+   "style": 3,
+   "layer": "opaque",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8d0b8",
+    "side": "#d8d0b8",
+    "bottom": "#d8d0b8"
+   },
+   "colorsOn": {
+    "top": "#ffffff",
+    "side": "#ffffff",
+    "bottom": "#ffffff"
+   },
+   "states": {
+    "lit": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bombe_sous_munitions",
+   "key": "bombe_sous_munitions",
+   "pattern": "dynamite",
+   "style": 4,
+   "layer": "opaque",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4f5a3a",
+    "side": "#4f5a3a",
+    "bottom": "#4f5a3a"
+   },
+   "colorsOn": {
+    "top": "#ffe9c0",
+    "side": "#ffe9c0",
+    "bottom": "#ffe9c0"
+   },
+   "states": {
+    "lit": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bombe_atomique",
+   "key": "bombe_atomique",
+   "pattern": "dynamite",
+   "style": 5,
+   "layer": "opaque",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8a62a",
+    "side": "#c8a62a",
+    "bottom": "#c8a62a"
+   },
+   "colorsOn": {
+    "top": "#fffbe0",
+    "side": "#fffbe0",
+    "bottom": "#fffbe0"
+   },
+   "states": {
+    "lit": [
+     false,
+     true
+    ]
+   }
+  },
+  {
    "id": "blokara:porte_fer",
    "key": "porte_fer",
    "pattern": "door",

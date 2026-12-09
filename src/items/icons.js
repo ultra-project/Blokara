@@ -2,6 +2,7 @@
 // Blocs : petit cube isométrique, boîtes isométriques (escaliers, dalles…) ou sprite plat (plantes, portes…). Objets : silhouettes pixel-art 16×16 colorées selon le matériau.
 import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
+import { explosivePixel } from './explosiveTexture.js';
 import { modelBoxes, CONN, POLE, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
 import { MASKS_OBJETS } from './iconMasks.js';
 import { drawFlowerSprite, drawSunflowerHead, drawBlackRose } from './flowerSprites.js';
@@ -1416,6 +1417,12 @@ function blockPixel(def, fi, x, y, color, k, flat = false) {
       else if (tear) { col = [0.93, 0.92, 0.88]; kk = 1; }
     }
     return [col, kk * (flat ? 1 : [1, 0.8, 0.62][fi])];
+  }
+  if (def.pattern === 'dynamite' && BLOCK_STYLE[def.key]) {
+    // Gros explosifs : même dessin que le shader (items/explosiveTexture.js).
+    const [px, py] = facePx(fi, x, y, flat);
+    const [c, kk] = explosivePixel(BLOCK_STYLE[def.key], fi === 0 ? 0 : 2, px, py, hashPix(px, py, 13));
+    return [c, kk * (flat ? 1 : [1, 0.8, 0.62][fi])];
   }
   if (def.pattern === 'dynamite') {
     const [px, py] = facePx(fi, x, y, flat);

@@ -29,7 +29,7 @@ import { INGREDIENTS } from './potions.js';
 import { CONTAINER_TYPES } from './BlockEntities.js';
 import {
   powerFrom, inputPower, isConductor, emitPower, setPowerState, schedule, neighbor, sideOf, one, lookFacing6,
-  onVoltiteFrame, pressPlate, ignite,
+  onVoltiteFrame, pressPlate, ignite, explosiveKey,
 } from './voltite.js';
 import { events } from '../events.js';
 
@@ -270,7 +270,7 @@ registerDispense('dynamite', (c) => {
 });
 registerDispense('briquet', (c) => {
   const n = c.world.getBlock(c.tx, c.ty, c.tz);
-  if (def(n)?.key === 'dynamite') { ignite(c.world, c.tx, c.ty, c.tz); return c.keep(); }
+  if (explosiveKey(n)) { ignite(c.world, c.tx, c.ty, c.tz); return c.keep(); }
   const entities = globalThis.blokara?.entities;
   if (n === AIR && entities?.ignite) { entities.ignite(c.tx, c.ty, c.tz); return c.keep(); }
   return c.keep(); // le briquet reste dans le distributeur, même s'il n'allume rien

@@ -23,6 +23,7 @@ const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...ELISE_LOOT_TABLES };
 import { FISH, JUNK, TREASURE } from '../src/gameplay/fishing.js';
 import { BREWING } from '../src/gameplay/potions.js';
 import { ARCHEO } from '../src/gameplay/objets.js';
+import { CREATIVE_EXPLOSIVES } from '../src/entity/explosives.js';
 import lootAgriculture from '../src/data/loot-agriculture.json' with { type: 'json' };
 
 const TIER_LEVEL = { bois: 0, pierre: 1, fer: 2, diamant: 3 };
@@ -33,6 +34,8 @@ const TIER_LEVEL = { bois: 0, pierre: 1, fer: 2, diamant: 3 };
  */
 const CREATIVE_ONLY = new Set([
   'roche_mere', // incassable, comme dans tout jeu de ce genre
+  // Gros explosifs (entity/explosives.js) : pas encore fabricables ni trouvables, demandé ainsi.
+  ...CREATIVE_EXPLOSIVES,
 ]);
 const isCreativeOnly = (key) => CREATIVE_ONLY.has(key) || ITEMS[key]?.kind === 'spawn_egg';
 

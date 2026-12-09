@@ -3,6 +3,7 @@ import { GLSL_NOISE, GLSL_LIGHT } from './shaderLib.js';
 import { PATTERNS, BLOCK_COUNT } from '../world/blocks.js';
 import { SPRITE_TILE, SPRITE_COUNT } from '../world/mesher.js';
 import { spritePixels } from '../items/icons.js';
+import { EXPLOSIVE_GLSL } from '../items/explosiveTexture.js';
 
 // Constantes GLSL générées depuis la liste des motifs (blocks.js) : P_STONE, P_GRASS…
 const PATTERN_DEFINES = PATTERNS.map((p, i) => `#define P_${p.toUpperCase()} ${i}.0`).join('\n');
@@ -264,6 +265,7 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
         ${GLSL_LIGHT}
         ${GLSL_FRAG_COMMON}
         ${GLSL_BOOKS}
+        ${EXPLOSIVE_GLSL}
 
         bool inRect(vec2 f, vec2 lo, vec2 hi) {
           return f.x > lo.x && f.x < hi.x && f.y > lo.y && f.y < hi.y;
@@ -984,6 +986,12 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             float mortar = clamp(step(b.x, 0.08) + step(b.y, 0.12), 0.0, 1.0);
             detail = mix(detail, 1.35, mortar);
             col *= mix(vec3(1.0), vec3(0.75, 0.72, 0.7), mortar);
+          } else if (bPat == P_DYNAMITE && bVar > 0.5) {
+            // Gros explosifs (baril de poudre, nitroglycérine, plastic, bombes) : items/explosiveTexture.js.
+            vec4 ex = explosiveTexel(bVar, bFace == 0.0 ? 0.0 : bFace == 2.0 ? 2.0 : 1.0, p, grain);
+            col = ex.rgb;
+            detail = 1.0;
+            bEmit = max(bEmit, ex.a);
           } else if (bPat == P_DYNAMITE) {
             // Dynamite : faisceau de 4 × 4 bâtons de papier rouge, deux bandes de chatterton noir ;
             // dessus et dessous, bouts des bâtons (papier roulé puis replié), mèche tressée dessus.

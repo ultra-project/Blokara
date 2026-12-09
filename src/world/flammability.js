@@ -14,7 +14,8 @@ const WOODY = /(chene|epicea|bouleau|acajou|acacia|cerisier|bambou|mangrove|pale
 const EXTRA = {
   bois_laque: [5, 20], paroi_papier: [30, 60], bloc_charbon: [5, 5], botte_foin: [60, 20],
   tonneau: [5, 20], composteur: [5, 20], cible: [15, 20], lit_paille: [60, 60], echafaudage: [60, 60],
-  bambou: [60, 60], dynamite: [15, 100], bibliotheque: [30, 20], bibliotheque_sculptee: [30, 20],
+  bambou: [60, 60], dynamite: [15, 100], baril_poudre: [15, 100], nitroglycerine: [15, 100], charge_plastique: [5, 60],
+  bombe_sous_munitions: [5, 40], bombe_atomique: [5, 20], bibliotheque: [30, 20], bibliotheque_sculptee: [30, 20],
   etabli: [5, 20], metier_a_tisser: [5, 20], table_cartographie: [5, 20], table_archerie: [5, 20], pupitre: [30, 20],
   bloc_mousse: [15, 60], tapis_mousse_pale: [60, 100], feuille_pluie_grande: [60, 100],
 };

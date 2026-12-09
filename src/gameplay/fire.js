@@ -20,7 +20,8 @@ import { BLOCK, BLOCK_DEFS, withState } from '../world/blocks.js';
 import { OPPOSITE } from '../world/mesher.js';
 import { CATCH, BURN, neighbourCatch } from '../world/flammability.js';
 import { canSurvive, lookFacing } from './blocks-behaviors.js';
-import { ignite as igniteDynamite } from './voltite.js';
+import { ignite as igniteDynamite, explosiveKey } from './voltite.js';
+import { chainFuse } from '../entity/explosives.js';
 import { events } from '../events.js';
 
 const AIR = BLOCK.AIR;
@@ -59,7 +60,8 @@ function putOut(world, x, y, z, steam = false) {
 
 /** Le bloc `num` en (x, y, z) est dévoré par les flammes. */
 function consume(world, x, y, z, num, age, rng) {
-  if (def(num)?.key === 'dynamite') { igniteDynamite(world, x, y, z, 10 + Math.floor(rng() * 20)); return; }
+  const boom = explosiveKey(num);
+  if (boom) { igniteDynamite(world, x, y, z, chainFuse(boom, rng)); return; }
   // Le plus souvent, les flammes prennent la place du bloc (elles retombent vite sur un feu vieux).
   const fire = rng() * (age + 10) < 10 ? BLOCK.FEU : AIR;
   const sim = world.simulation;
