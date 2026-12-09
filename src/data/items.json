@@ -4579,6 +4579,78 @@
    }
   },
   {
+   "key": "barde_cuir",
+   "kind": "gadget",
+   "stack": 1,
+   "barde": {
+    "armor": 3,
+    "mat": "cuir"
+   },
+   "icon": {
+    "shape": "barde",
+    "color": "#8b5a2b",
+    "spots": "#d8b878"
+   }
+  },
+  {
+   "key": "barde_fer",
+   "kind": "gadget",
+   "stack": 1,
+   "barde": {
+    "armor": 5,
+    "mat": "fer"
+   },
+   "icon": {
+    "shape": "barde",
+    "color": "#b8bcc2",
+    "spots": "#7a5a3a"
+   }
+  },
+  {
+   "key": "barde_or",
+   "kind": "gadget",
+   "stack": 1,
+   "barde": {
+    "armor": 7,
+    "mat": "or"
+   },
+   "icon": {
+    "shape": "barde",
+    "color": "#e8c040",
+    "spots": "#9a2a22"
+   }
+  },
+  {
+   "key": "barde_diamant",
+   "kind": "gadget",
+   "stack": 1,
+   "barde": {
+    "armor": 11,
+    "mat": "diamant"
+   },
+   "icon": {
+    "shape": "barde",
+    "color": "#5ae0d8",
+    "spots": "#3a4a6a"
+   }
+  },
+  {
+   "key": "armure_loup",
+   "kind": "gadget",
+   "stack": 1,
+   "armor": {
+    "slot": "loup",
+    "durability": 64,
+    "defense": 0
+   },
+   "repair": "ecaille_tatou",
+   "icon": {
+    "shape": "armure_loup",
+    "color": "#b88a6a",
+    "spots": "#6a4a3a"
+   }
+  },
+  {
    "key": "harnais",
    "kind": "material",
    "stack": 1,

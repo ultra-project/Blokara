@@ -1978,3 +1978,47 @@ export function fireHissSound(ctx, out, t) {
   noise(ctx, t, 0.9).connect(hp).connect(envASR(ctx, t, 0.02, 0.25, 0.55, 0.22)).connect(out);
   return 1;
 }
+/**
+ * Armures d'animaux : `kind` = cuir (cuir qui se tend et boucles), fer / or / diamant (plaques qui
+ * claquent, résonance du métal ; le diamant tinte), remove (sangles défaites), hit (écailles qui
+ * craquent), break (carapace qui éclate), repair (écaille qui se clipse).
+ */
+export function bardeSound(ctx, out, t, p = {}) {
+  const k = p.kind ?? 'fer';
+  if (k === 'cuir' || k === 'ecaille') {
+    noise(ctx, t, 0.3, 'pink').connect(filter(ctx, 'bandpass', 900, 1.2)).connect(envAD(ctx, t, 0.02, 0.25, 0.3)).connect(out);
+    ping(ctx, out, t + 0.18, rand(1500, 1700), 0.06, 0.05, 'triangle');
+    ping(ctx, out, t + 0.26, rand(1300, 1500), 0.06, 0.04, 'triangle');
+    if (k === 'ecaille') noise(ctx, t + 0.05, 0.12, 'white').connect(filter(ctx, 'bandpass', 3000, 2)).connect(envAD(ctx, t + 0.05, 0.002, 0.1, 0.18)).connect(out);
+    return 0.4;
+  }
+  if (k === 'remove') {
+    noise(ctx, t, 0.25, 'pink').connect(filter(ctx, 'bandpass', 700, 1)).connect(envAD(ctx, t, 0.01, 0.22, 0.25)).connect(out);
+    ping(ctx, out, t + 0.1, rand(1100, 1300), 0.08, 0.05, 'triangle');
+    return 0.35;
+  }
+  if (k === 'hit') {
+    for (let i = 0; i < 3; i++) noise(ctx, t + i * 0.025, 0.04, 'white').connect(filter(ctx, 'bandpass', rand(1800, 3200), 2)).connect(envAD(ctx, t + i * 0.025, 0.001, 0.035, 0.3)).connect(out);
+    noise(ctx, t, 0.1, 'brown').connect(filter(ctx, 'lowpass', 700, 1)).connect(envAD(ctx, t, 0.002, 0.08, 0.35)).connect(out);
+    return 0.2;
+  }
+  if (k === 'break') {
+    noise(ctx, t, 0.35, 'brown').connect(filter(ctx, 'lowpass', 900, 1)).connect(envAD(ctx, t, 0.002, 0.3, 0.6)).connect(out);
+    for (let i = 0; i < 7; i++) noise(ctx, t + i * 0.03, 0.05, 'white').connect(filter(ctx, 'bandpass', rand(1500, 4200), 2)).connect(envAD(ctx, t + i * 0.03, 0.001, 0.05, 0.3)).connect(out);
+    return 0.5;
+  }
+  if (k === 'repair') {
+    ping(ctx, out, t, rand(1700, 1900), 0.05, 0.06, 'triangle');
+    noise(ctx, t, 0.06, 'white').connect(filter(ctx, 'bandpass', 2400, 2)).connect(envAD(ctx, t, 0.001, 0.05, 0.2)).connect(out);
+    return 0.2;
+  }
+  // Métal : deux plaques qui claquent, puis la résonance (plus claire pour l'or, cristalline pour le diamant).
+  const f0 = k === 'diamant' ? 2400 : k === 'or' ? 1300 : 900;
+  noise(ctx, t, 0.06).connect(filter(ctx, 'bandpass', 2000, 1.5)).connect(envAD(ctx, t, 0.001, 0.05, 0.45)).connect(out);
+  ping(ctx, out, t + 0.004, f0 * rand(0.97, 1.03), 0.45, 0.07, 'triangle');
+  ping(ctx, out, t + 0.004, f0 * 2.76 * rand(0.98, 1.02), 0.3, 0.03, 'sine');
+  noise(ctx, t + 0.12, 0.05).connect(filter(ctx, 'bandpass', 2400, 1.5)).connect(envAD(ctx, t + 0.12, 0.001, 0.05, 0.35)).connect(out);
+  ping(ctx, out, t + 0.124, f0 * 1.18 * rand(0.97, 1.03), 0.4, 0.05, 'triangle');
+  if (k === 'diamant') for (let i = 0; i < 3; i++) ping(ctx, out, t + 0.2 + i * 0.07, rand(3500, 5200), 0.2, 0.025, 'sine');
+  return 0.8;
+}
