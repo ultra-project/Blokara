@@ -44,6 +44,11 @@
 //   patrols                     agent : patrouille en binôme (le second suit le premier)
 //   paper                       vice de procédure : feuille volante qui tire des boulettes de papier
 //   shoves                      pile de dossiers : charge et repousse sa cible (recul surtout horizontal)
+//
+// Dragons (réservés à une dimension à venir : aucune apparition naturelle pour l'instant, seulement l'œuf
+// d'apparition du Créatif) :
+//   dragon                      dragon : jamais tiré par les tables d'apparition de la surface, de la
+//                               Fournaise ni d'Élise
 export const SPECIES = {
   // --- Passives -------------------------------------------------------------------------------
   vache: { hp: 10, width: 0.9, height: 1.4, speed: 1.3, runSpeed: 3.0, eye: 1.25, grazes: true, food: 'ble' },
@@ -258,6 +263,32 @@ export const SPECIES = {
     hp: 30, width: 0.9, height: 1.9, hostile: true, speed: 0.9, runSpeed: 3.0, eye: 1.55, elise: true,
     melee: 5, attackInterval: 1.4, charges: true, shoves: true,
   },
+  // --- Dragons (dimension à venir) ---------------------------------------------------------------
+  // Dragon de braise : il plane à quelques blocs du sol et crache des rafales de boules de feu.
+  dragon_braise: {
+    hp: 60, width: 1.4, height: 1.5, hostile: true, speed: 1.2, runSpeed: 3.0, eye: 1.3, dragon: true, fireImmune: true,
+    hovers: true, flySpeed: 3.0, attackInterval: 3.0, safeFall: Infinity, followRange: 40,
+  },
+  // Dragon de givre : lourd marcheur des glaces ; ses morsures glacées ralentissent (effet Lenteur).
+  dragon_givre: {
+    hp: 70, width: 1.6, height: 1.8, hostile: true, speed: 1.1, runSpeed: 3.4, eye: 1.6, dragon: true,
+    melee: 7, attackInterval: 1.3, chills: 6, knockbackResist: 0.5, safeFall: 8,
+  },
+  // Dragon des tempêtes : wyverne qui tourne haut dans le ciel puis pique sur sa proie.
+  dragon_tempete: {
+    hp: 50, width: 1.2, height: 1.0, hostile: true, speed: 1.4, runSpeed: 3.6, eye: 0.85, dragon: true,
+    swoops: true, flySpeed: 7.5, melee: 6, attackInterval: 1.0, safeFall: Infinity, followRange: 48,
+  },
+  // Dragon d'obsidienne : colosse lent, ignifugé, qui charge tête baissée ; presque impossible à repousser.
+  dragon_obsidienne: {
+    hp: 120, width: 2.2, height: 2.4, hostile: true, speed: 0.9, runSpeed: 2.8, eye: 2.1, dragon: true, fireImmune: true,
+    melee: 12, attackInterval: 1.8, charges: true, knockbackResist: 0.9, safeFall: Infinity,
+  },
+  // Dragon de jade : petit dragon vif qui bondit sur sa proie ; sa morsure empoisonne.
+  dragon_jade: {
+    hp: 34, width: 1.0, height: 1.0, hostile: true, speed: 1.6, runSpeed: 4.6, eye: 0.85, dragon: true,
+    melee: 4, attackInterval: 0.9, poisons: 5, leaps: true, safeFall: 10,
+  },
 };
 
 for (const [type, s] of Object.entries(SPECIES)) {
@@ -338,10 +369,11 @@ export const PASSIVE_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].categ
 export const NEUTRAL_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].neutral);
 export const HOSTILE_TYPES = Object.keys(SPECIES).filter((t) => SPECIES[t].hostile);
 export const ALL_TYPES = Object.keys(SPECIES);
-/** Créatures de la Fournaise, d'Élise, et celles de la surface. */
+/** Créatures de la Fournaise, d'Élise, les dragons (dimension à venir), et celles de la surface. */
 export const NETHER_TYPES = ALL_TYPES.filter((t) => SPECIES[t].nether);
 export const ELISE_TYPES = ALL_TYPES.filter((t) => SPECIES[t].elise);
-export const SURFACE_TYPES = ALL_TYPES.filter((t) => !SPECIES[t].nether && !SPECIES[t].elise);
+export const DRAGON_TYPES = ALL_TYPES.filter((t) => SPECIES[t].dragon);
+export const SURFACE_TYPES = ALL_TYPES.filter((t) => !SPECIES[t].nether && !SPECIES[t].elise && !SPECIES[t].dragon);
 /** Pièces d'armure en or : le groinard laisse en paix qui en porte au moins une. */
 export const GOLD_ARMOR = new Set(['casque_or', 'plastron_or', 'jambieres_or', 'bottes_or']);
 
