@@ -14,7 +14,8 @@ export const MINIMAP_SIZES = {
   normal: { px: 168, radius: 48 },
   large: { px: 260, radius: 96 },
 };
-const TILES_PER_FRAME = 6; // chunks peints au plus par image (évite les à-coups en arrivant)
+const TILES_PER_FRAME = 6;
+const MAX_TILES = 8000;   // images de chunks gardées (≈ 2 Mo) pour la carte des zones explorées // chunks peints au plus par image (évite les à-coups en arrivant)
 
 /** Le bloc compte-t-il pour la carte ? Air, plantes, torches… (traversables) sont ignorés. */
 function visible(def) {
@@ -111,7 +112,7 @@ export class Minimap {
     document.body.classList.toggle('has-minimap', on);
   }
 
-  /** Touche M : normale ↔ agrandie. Renvoie la nouvelle taille. */
+  /** Maj + M : normale ↔ agrandie. Renvoie la nouvelle taille. */
   toggleSize() {
     this.size = this.size === 'normal' ? 'large' : 'normal';
     this.applySize();
@@ -130,10 +131,11 @@ export class Minimap {
 
   /** Image 16 × 16 d'un chunk, refaite si le chunk a changé (dans la limite du budget par image). */
   tile(cx, cz, startY) {
-    const chunk = this.world.getChunk(cx, cz);
-    if (!chunk?.ready || !chunk.data) return null;
     const key = `${cx},${cz}`;
     let t = this.tiles.get(key);
+    const chunk = this.world.getChunk(cx, cz);
+    // Chunk déchargé : on garde l'image déjà peinte (zone explorée, pour la carte du monde).
+    if (!chunk?.ready || !chunk.data) return t?.canvas ?? null;
     if (t && t.version === chunk.version && t.startY === startY) return t.canvas;
     if (this.budget <= 0) return t?.canvas ?? null; // l'ancienne image en attendant
     this.budget--;
@@ -149,12 +151,20 @@ export class Minimap {
     return t.canvas;
   }
 
-  /** Oublie les images des chunks trop loin (déchargés). */
-  prune(pcx, pcz, reach) {
-    for (const key of this.tiles.keys()) {
+  /** Hauteur de départ du balayage : tout en haut, ou au-dessus du joueur sous un plafond. */
+  startYFor(y) {
+    // Fournaise : on part juste au-dessus du joueur pour voir sous le plafond (par paliers de 4).
+    return this.ceiling ? Math.min(MAX_Y, Math.floor(y / 4) * 4 + 6) : MAX_Y;
+  }
+
+  /** Les zones explorées restent en mémoire ; au-delà de MAX_TILES, on oublie les plus lointaines. */
+  prune(pcx, pcz) {
+    if (this.tiles.size <= MAX_TILES) return;
+    const far = [...this.tiles.keys()].map((key) => {
       const [cx, cz] = key.split(',').map(Number);
-      if (Math.abs(cx - pcx) > reach || Math.abs(cz - pcz) > reach) this.tiles.delete(key);
-    }
+      return [key, Math.max(Math.abs(cx - pcx), Math.abs(cz - pcz))];
+    }).sort((a, b) => b[1] - a[1]);
+    for (let i = 0; i < this.tiles.size - MAX_TILES * 0.9 && i < far.length; i++) this.tiles.delete(far[i][0]);
   }
 
   update() {
@@ -165,8 +175,7 @@ export class Minimap {
     const scale = w / (radius * 2); // pixels du canvas par bloc
     const p = this.player.position;
     const yaw = this.player.yaw;
-    // Fournaise : on part juste au-dessus du joueur pour voir sous le plafond (par paliers de 4).
-    const startY = this.ceiling ? Math.min(MAX_Y, Math.floor(p.y / 4) * 4 + 6) : MAX_Y;
+    const startY = this.startYFor(p.y);
     this.budget = TILES_PER_FRAME;
 
     ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -228,6 +237,6 @@ export class Minimap {
     const sx = Math.sin(yaw), sy = -Math.cos(yaw);
     const r = (px / 2 - 2) / Math.max(Math.abs(sx), Math.abs(sy));
     this.northEl.style.transform = `translate(${sx * r}px, ${sy * r}px)`;
-    if ((this.frame = (this.frame ?? 0) + 1) % 120 === 0) this.prune(pcx, pcz, reach + 4);
+    if ((this.frame = (this.frame ?? 0) + 1) % 120 === 0) this.prune(pcx, pcz);
   }
 }
