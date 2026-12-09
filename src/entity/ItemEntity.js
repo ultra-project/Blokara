@@ -14,7 +14,7 @@ const LIGHT_LEVELS = 6;
 
 /** Deux piles peuvent-elles fusionner ? (même objet, empilable, pas d'usure ni d'enchantement) */
 export function canMergeStacks(a, b) {
-  return a.id === b.id && !a.damage && !b.damage && !a.ench && !b.ench && maxStack(a.id) > 1;
+  return a.id === b.id && !a.damage && !b.damage && !a.ench && !b.ench && !a.contents && !b.contents && !a.book && !b.book && maxStack(a.id) > 1;
 }
 
 /** Verse `from` dans `into` jusqu'à la taille de pile maximale. Retourne le nombre d'objets déplacés. */
@@ -41,7 +41,7 @@ let nextId = 1;
 export class ItemEntity {
   constructor(stack, x, y, z, { velocity, pickupDelay = PICKUP_DELAY_DEFAULT, age = 0 } = {}) {
     this.id = nextId++;
-    this.stack = { id: stack.id, count: stack.count ?? 1, ...(stack.damage ? { damage: stack.damage } : {}), ...(stack.ench ? { ench: { ...stack.ench } } : {}), ...(stack.contents ? { contents: stack.contents } : {}) };
+    this.stack = { id: stack.id, count: stack.count ?? 1, ...(stack.damage ? { damage: stack.damage } : {}), ...(stack.ench ? { ench: { ...stack.ench } } : {}), ...(stack.contents ? { contents: stack.contents } : {}), ...(stack.book ? { book: stack.book } : {}) };
     this.item = getItem(stack.id);
     this.body = new Body(SIZE, SIZE);
     this.body.bounce = 0.35;
@@ -134,6 +134,7 @@ export class ItemEntity {
     return {
       id: this.stack.id, count: this.stack.count, ...(this.stack.damage ? { damage: this.stack.damage } : {}),
       ...(this.stack.ench ? { ench: this.stack.ench } : {}),
+      ...(this.stack.contents ? { contents: this.stack.contents } : {}), ...(this.stack.book ? { book: this.stack.book } : {}),
       x: round2(p.x), y: round2(p.y), z: round2(p.z), age: Math.round(this.age),
     };
   }

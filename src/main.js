@@ -37,6 +37,7 @@ import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.j
 import { BlockDecor } from './render/blockDecor.js';
 import { SignEditor } from './ui/SignEditor.js';
 import { NameTagEditor } from './ui/NameTagEditor.js';
+import { BookScreen } from './ui/BookScreen.js';
 import { LeashRenderer } from './render/leashes.js';
 import { showTalismanFlash } from './ui/TalismanFlash.js';
 import { Throwables } from './gameplay/throwables.js';
@@ -306,6 +307,10 @@ const nameTagEditor = new NameTagEditor();
 nameTagEditor.onClose = () => { if (!player.dead) player.lock(); };
 events.on('nametag:open', (e) => nameTagEditor.open(e));
 const leashes = new LeashRenderer(scene, entities, player);
+// Livre et plume, livre écrit (gameplay/livres.js).
+const bookScreen = new BookScreen();
+bookScreen.onClose = () => { if (!player.dead) player.lock(); };
+events.on('book:open', (e) => bookScreen.open(e));
 events.on('sign:edit', ({ x, y, z }) => {
   const w = player.world ?? world;
   const be = player.blockEntities?.ensure(x, y, z, w.getBlock(x, y, z), { placed: true });
@@ -470,7 +475,7 @@ const title = new TitleScreen({
 
 document.addEventListener('pointerlockchange', () => {
   const locked = document.pointerLockElement === renderer.domElement;
-  const busy = worldMap.isOpen || screen.isOpen || signEditor.isOpen || nameTagEditor.isOpen || chat.isOpen || options.isOpen || sheet.isOpen || !deathEl.classList.contains('hidden') || title.isOpen;
+  const busy = worldMap.isOpen || screen.isOpen || signEditor.isOpen || nameTagEditor.isOpen || bookScreen.isOpen || chat.isOpen || options.isOpen || sheet.isOpen || !deathEl.classList.contains('hidden') || title.isOpen;
   if (locked) {
     if (title.isOpen && titleYaw !== null) { player.yaw = titleYaw; titleYaw = null; }
     title.hide(); pauseEl.classList.add('hidden'); sheet.close();
@@ -593,6 +598,7 @@ document.addEventListener('keydown', (e) => {
   }
   if (signEditor.isOpen) { if (e.code === 'Escape') signEditor.close(); return; }
   if (nameTagEditor.isOpen) { if (e.code === 'Escape') nameTagEditor.close(false); return; }
+  if (bookScreen.isOpen) { if (e.code === 'Escape') bookScreen.close(); return; }
   if (e.target instanceof HTMLInputElement && e.code !== 'Escape') return; // saisie dans un champ (recherche, seed)
   if (worldMap.isOpen) {
     if (e.code === 'Escape' || keybinds.matches('minimap', e.code)) { e.preventDefault(); worldMap.close(); }
@@ -924,4 +930,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { throwables, nameTagEditor, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { throwables, nameTagEditor, bookScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

@@ -969,7 +969,7 @@ export class Player {
   /** Fait apparaître un objet au sol (ou directement dans l'inventaire sans gestionnaire d'entités). */
   spawnDrop(x, y, z, stack, opts) {
     if (this.entities) this.entities.spawnItem(x, y, z, stack, opts);
-    else this.inventory.add(stack.id, stack.count, stack.damage ?? 0, stack.ench, stack.contents ? { contents: stack.contents } : null);
+    else this.inventory.add(stack.id, stack.count, stack.damage ?? 0, stack.ench, stack.contents || stack.book ? { ...(stack.contents ? { contents: stack.contents } : {}), ...(stack.book ? { book: stack.book } : {}) } : null);
   }
 
   // --- Vie ---------------------------------------------------------------------
