@@ -362,6 +362,8 @@ export const MASKS_OBJETS = {
     '....oDDhhDDoo...', '.....ooDDoooDo..', '.......oo..oDo..', '............o...',
   ],
   // Poche d'encre luisante : la même poche, constellée de points lumineux (p) et d'un halo (P) autour.
+  // Coquille de nautile : spirale crème (h), flammes brun-roux (P) sur le dos, ouverture sombre (k) à droite.
+  coquille_nautile: ['................','....oooooo......','..ooPHHPHhoo....','.oPHhPHhPhhhoo..','.oHPhhPhhPhhhoo.','oHhPhooooohhhDko','oHPhoDhhhDohhDko','ohPhoDhkhDohhDko','oPhhoDkkkDohhDko','ohPhooDhDoohhDko','oPhhhooooohhhDko','.oPhhhhhhhhhDDo.','.oDPhhhhhhhDDoo.','..ooDDhhhDDDoo..','....oooooooo....','................'],
   // Œil d'araignée fermenté : l'œil (h) tourné, pupille sombre (k), coiffé d'un champignon brun (p/P), grains de sucre (w).
   fermented_eye: [
     '................', '.........oooo...', '........oPppPo..', '.......oPpwpppo.',

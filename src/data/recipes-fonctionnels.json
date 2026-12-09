@@ -390,6 +390,21 @@
     "id": "paratonnerre",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "CCC",
+    "CDC",
+    "CCC"
+   ],
+   "key": {
+    "C": "coquille_nautile",
+    "D": "diamant"
+   },
+   "result": {
+    "id": "conduit",
+    "count": 1
+   }
   }
  ],
  "shapeless": [

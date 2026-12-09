@@ -975,6 +975,241 @@ export class ParticleSystem {
   }
 
   /** Montée en selle : anneau de poussière sous les sabots, quelques reflets dorés. */
+  // ─── Lot 6c : pillards, esprits, veilleurs, nautiles ───────────────────────────────────────────
+
+  /**
+   * Mâchoire d'os qui jaillit du sol : deux rangées de cinq crocs (colonnes de carrés blancs qui
+   * s'effilent, ombrés à la base) montent face à face et restent dressées le temps de la morsure.
+   */
+  fangRise(x, y, z, yaw = 0) {
+    const cx = Math.cos(yaw), cz = -Math.sin(yaw); // de part et d'autre de la ligne des crocs
+    const ax = Math.sin(yaw), az = Math.cos(yaw);  // le long de la ligne
+    // Les crocs sont une forme : jamais clairsemés, même en qualité réduite.
+    const density = this.pool.density;
+    this.pool.density = 1;
+    for (const side of [-1, 1]) {
+      for (let k = -2; k <= 2; k++) {
+        const ox = x + ax * k * 0.17 + cx * side * 0.32, oz = z + az * k * 0.17 + cz * side * 0.32;
+        const tall = 5 - Math.abs(k);                 // les crocs du milieu sont les plus longs
+        for (let h = 0; h < tall; h++) {
+          const w = 0.17 - h * 0.024, b = 0.62 + h * 0.08 + rnd(-0.03, 0.03); // base ombrée, pointe claire
+          const lean = h * 0.035;                       // la pointe penche déjà vers l'autre rangée
+          this.pool.spawn(ox - cx * side * lean, y - 0.35 + h * 0.15, oz - cz * side * lean, 0, 3.2, 0,
+            0.42, w, b, b * 0.97, b * 0.86, 1, SHAPE.SQUARE, 0, 9, 0);
+        }
+      }
+      // Gencive : rangée de carrés gris-brun à la racine.
+      for (let k = -3; k <= 3; k++) {
+        this.pool.spawn(x + ax * k * 0.13 + cx * side * 0.36, y + 0.02, z + az * k * 0.13 + cz * side * 0.36, 0, 1.2, 0,
+          0.42, 0.12, 0.42, 0.36, 0.32, 1, SHAPE.SQUARE, 0, 9, 0);
+      }
+    }
+    this.pool.density = density;
+    const light = this.lightAt(x, y + 0.5, z);
+    for (let i = 0; i < 18; i++) {
+      const a = rnd(0, Math.PI * 2), sp = rnd(0.8, 2.2);
+      this.pool.spawn(x, y + 0.05, z, Math.cos(a) * sp, rnd(1.5, 3.5), Math.sin(a) * sp,
+        rnd(0.4, 0.8), rnd(0.05, 0.1), 0.42 * light, 0.34 * light, 0.26 * light, 1, SHAPE.SQUARE, GRAVITY, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 6; i++) {
+      this.pool.spawn(x + rnd(-0.4, 0.4), y + 0.1, z + rnd(-0.4, 0.4), rnd(-0.3, 0.3), rnd(0.2, 0.6), rnd(-0.3, 0.3),
+        rnd(0.8, 1.3), rnd(0.22, 0.34), 0.55, 0.5, 0.45, 0.45, SHAPE.SOFT, -0.1, 1.4, FLAG.FADE);
+    }
+  }
+
+  /** Les crocs se referment : les deux rangées claquent l'une contre l'autre, éclats d'os, éclair blanc-violet, puis elles s'enfoncent. */
+  fangSnap(x, y, z, yaw = 0) {
+    const cx = Math.cos(yaw), cz = -Math.sin(yaw), ax = Math.sin(yaw), az = Math.cos(yaw);
+    const density = this.pool.density;
+    this.pool.density = 1;
+    for (const side of [-1, 1]) {
+      for (let k = -2; k <= 2; k++) {
+        const tall = 5 - Math.abs(k);
+        for (let h = 0; h < tall; h++) {
+          // Rangée refermée : la pointe touche le milieu, puis tout redescend sous terre.
+          const t = h / 4, off = 0.32 * (1 - t) + 0.02, b = 0.66 + h * 0.07;
+          this.pool.spawn(x + ax * k * 0.17 + cx * side * off, y + 0.12 + h * 0.15, z + az * k * 0.17 + cz * side * off, 0, -2.4, 0,
+            0.45, 0.17 - h * 0.024, b, b * 0.97, b * 0.86, 1, SHAPE.SQUARE, 0, 0.5, FLAG.SHRINK);
+        }
+      }
+    }
+    this.pool.density = density;
+    for (let i = 0; i < 22; i++) {
+      const side = i % 2 ? 1 : -1, b = rnd(0.82, 0.98), sp = rnd(1, 2.4);
+      this.pool.spawn(x, y + rnd(0.5, 0.8), z, cx * side * sp + rnd(-0.6, 0.6), rnd(1.5, 4.5), cz * side * sp + rnd(-0.6, 0.6),
+        rnd(0.5, 0.9), rnd(0.05, 0.09), b, b * 0.96, b * 0.86, 1, SHAPE.SQUARE, GRAVITY, 0.4, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 8; i++) {
+      this.pool.spawn(x + rnd(-0.15, 0.15), y + rnd(0.5, 0.8), z + rnd(-0.15, 0.15), rnd(-0.5, 0.5), rnd(0.5, 1.5), rnd(-0.5, 0.5),
+        rnd(0.25, 0.45), rnd(0.12, 0.2), 0.86, 0.72, 1, 1, SHAPE.GLOW, 0, 2, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Début d'incantation : un anneau de carrés s'ouvre aux pieds du conjureur. */
+  castStart(x, y, z, spell) {
+    const [r, g, b] = spell === 'summon' ? [0.72, 0.78, 0.86] : [0.56, 0.32, 0.72];
+    for (let i = 0; i < 36; i++) {
+      const a = (i / 36) * Math.PI * 2, s = 2.6;
+      this.pool.spawn(x + Math.cos(a) * 0.4, y + 0.08, z + Math.sin(a) * 0.4, Math.cos(a) * s, 0.2, Math.sin(a) * s,
+        0.7, 0.08, r, g, b, 1, i % 3 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 2.6, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Pendant l'incantation : deux spirales montent autour des mains levées (violet pour les crocs, gris-bleu pour l'invocation). */
+  casting(x, y, z, h = 1.95, yaw = 0, spell = 'line', t = 0) {
+    const summon = spell === 'summon';
+    const [r, g, b] = summon ? [0.7, 0.76, 0.86] : [0.54, 0.3, 0.7];
+    const sx = Math.cos(yaw), sz = -Math.sin(yaw);
+    for (const side of [-1, 1]) {
+      const hx = x + sx * side * 0.42 + Math.sin(yaw) * 0.15, hz = z + sz * side * 0.42 + Math.cos(yaw) * 0.15, hy = y + h * 0.95;
+      for (let i = 0; i < 3; i++) {
+        const a = t * 0.9 + i * 2.1 + side, rr = 0.25;
+        this.pool.spawn(hx + Math.cos(a) * rr, hy, hz + Math.sin(a) * rr, -Math.sin(a) * 1.2, rnd(1.2, 2), Math.cos(a) * 1.2,
+          rnd(0.6, 0.9), rnd(0.06, 0.1), r * rnd(0.85, 1.15), g * rnd(0.85, 1.15), b, 1, i ? SHAPE.SQUARE : SHAPE.GLOW, -0.6, 1.2, FLAG.FADE | FLAG.SHRINK);
+      }
+    }
+    if (!summon) {
+      // Runes au sol qui tournent.
+      for (let i = 0; i < 4; i++) {
+        const a = t * 0.3 + (i / 4) * Math.PI * 2;
+        this.pool.spawn(x + Math.cos(a) * 1.1, y + 0.06, z + Math.sin(a) * 1.1, 0, 0.05, 0,
+          0.45, 0.09, 0.62, 0.36, 0.82, 1, SHAPE.GLOW, 0, 0, FLAG.FADE);
+      }
+    }
+  }
+
+  /** Tourmentin invoqué : il se déchire hors de l'air, éclat bleu pâle et anneau de fumée grise. */
+  vexSummoned(x, y, z) {
+    for (let i = 0; i < 26; i++) {
+      const a = rnd(0, Math.PI * 2), e = rnd(-1, 1), s = rnd(1.5, 3.2), c = Math.sqrt(1 - e * e);
+      this.pool.spawn(x, y + 0.4, z, Math.cos(a) * c * s, e * s, Math.sin(a) * c * s,
+        rnd(0.4, 0.7), rnd(0.05, 0.09), 0.78, 0.86, 1, 1, i % 3 ? SHAPE.SQUARE : SHAPE.GLOW, 0, 2.4, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 12; i++) {
+      const a = (i / 12) * Math.PI * 2;
+      this.pool.spawn(x, y + 0.4, z, Math.cos(a) * 1.4, 0, Math.sin(a) * 1.4,
+        rnd(0.6, 1), rnd(0.18, 0.26), 0.5, 0.52, 0.58, 0.55, SHAPE.SOFT, -0.2, 1.6, FLAG.FADE);
+    }
+  }
+
+  /** Traînée du tourmentin qui fonce : petits carrés rouges et gris qui s'éteignent. */
+  vexTrail(x, y, z) {
+    for (let i = 0; i < 2; i++) {
+      const red = i === 0;
+      this.pool.spawn(x + rnd(-0.1, 0.1), y + rnd(-0.1, 0.1), z + rnd(-0.1, 0.1), 0, rnd(-0.1, 0.1), 0,
+        rnd(0.3, 0.5), rnd(0.05, 0.08), red ? 1 : 0.6, red ? 0.25 : 0.64, red ? 0.2 : 0.7, 0.9, red ? SHAPE.GLOW : SHAPE.SQUARE, 0, 0, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Le tourmentin s'épuise : il se défait en éclats gris qui retombent. */
+  vexFade(x, y, z) {
+    for (let i = 0; i < 18; i++) {
+      this.pool.spawn(x + rnd(-0.2, 0.2), y + rnd(0.1, 0.6), z + rnd(-0.2, 0.2), rnd(-0.6, 0.6), rnd(-0.2, 0.8), rnd(-0.6, 0.6),
+        rnd(0.8, 1.4), rnd(0.04, 0.08), 0.58, 0.62, 0.7, 0.9, SHAPE.SQUARE, 1.2, 1, FLAG.FADE);
+    }
+  }
+
+  /**
+   * Rayon du veilleur en charge : une rangée de carrés le long du trait, violet sombre qui vire au jaune
+   * puis au blanc à mesure que `t` (0 → 1) approche du tir ; l'œil scintille.
+   */
+  laserCharge(x, y, z, tx, ty, tz, t = 0) {
+    const dx = tx - x, dy = ty - y, dz = tz - z, len = Math.hypot(dx, dy, dz) || 1;
+    const r = 0.45 + 0.55 * t, g = 0.15 + 0.75 * t * t, b = 0.55 * (1 - t) + 0.25 * t * t;
+    const step = 0.16, off = (performance.now() / 60) % 1;
+    const density = this.pool.density;
+    this.pool.density = 1; // le rayon est une ligne : jamais troué, même en qualité réduite
+    for (let s = step * off; s < len; s += step) {
+      const k = s / len, j = (1 - t) * 0.05;
+      this.pool.spawn(x + dx * k + rnd(-j, j), y + dy * k + rnd(-j, j), z + dz * k + rnd(-j, j), 0, 0, 0,
+        0.2, 0.08 + t * 0.08, r, g, b, 1, t > 0.6 ? SHAPE.GLOW : SHAPE.SQUARE, 0, 0, FLAG.FADE);
+    }
+    this.pool.density = density;
+    for (let i = 0; i < 2 + Math.floor(t * 4); i++) {
+      this.pool.spawn(x + rnd(-0.15, 0.15), y + rnd(-0.15, 0.15), z + rnd(-0.15, 0.15), rnd(-0.4, 0.4), rnd(-0.4, 0.4), rnd(-0.4, 0.4),
+        rnd(0.2, 0.4), rnd(0.06, 0.1), 1, 0.85, 0.35, 1, SHAPE.GLOW, 0, 1.5, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /** Tir du rayon : trait blanc-jaune éclatant, gerbe d'étincelles et bulles à l'impact. */
+  laserFire(x, y, z, tx, ty, tz) {
+    const dx = tx - x, dy = ty - y, dz = tz - z, len = Math.hypot(dx, dy, dz) || 1;
+    const density = this.pool.density;
+    this.pool.density = 1;
+    for (let s = 0; s < len; s += 0.1) {
+      const k = s / len;
+      this.pool.spawn(x + dx * k, y + dy * k, z + dz * k, 0, 0, 0, 0.3, 0.16, 1, 0.96, 0.7, 1, SHAPE.GLOW, 0, 0, FLAG.FADE | FLAG.SHRINK);
+      if (k > 0.05) this.pool.spawn(x + dx * k, y + dy * k, z + dz * k, 0, 0, 0, 0.18, 0.3, 1, 0.85, 0.35, 0.5, SHAPE.GLOW, 0, 0, FLAG.FADE);
+    }
+    this.pool.density = density;
+    for (let i = 0; i < 30; i++) {
+      const a = rnd(0, Math.PI * 2), e = rnd(-1, 1), s = rnd(2, 5), c = Math.sqrt(1 - e * e);
+      this.pool.spawn(tx, ty, tz, Math.cos(a) * c * s, e * s, Math.sin(a) * c * s,
+        rnd(0.3, 0.6), rnd(0.05, 0.1), 1, rnd(0.7, 0.95), 0.3, 1, i % 2 ? SHAPE.GLOW : SHAPE.SQUARE, 3, 1.5, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 10; i++) {
+      this.pool.spawn(tx + rnd(-0.4, 0.4), ty + rnd(-0.4, 0.4), tz + rnd(-0.4, 0.4), 0, rnd(0.6, 1.4), 0,
+        rnd(0.8, 1.4), rnd(0.06, 0.12), 0.85, 0.93, 1, 0.8, SHAPE.BUBBLE, 0, 0, FLAG.WATER_ONLY | FLAG.FADE);
+    }
+  }
+
+  /** Souffle du saccageur qui rugit : bave et vapeur projetées devant la gueule. */
+  roaring(x, y, z, yaw = 0) {
+    const fx = Math.sin(yaw), fz = Math.cos(yaw);
+    for (let i = 0; i < 4; i++) {
+      const s = rnd(2, 4);
+      this.pool.spawn(x, y, z, fx * s + rnd(-0.8, 0.8), rnd(-0.2, 0.8), fz * s + rnd(-0.8, 0.8),
+        rnd(0.5, 0.9), rnd(0.16, 0.28), 0.78, 0.76, 0.72, 0.5, SHAPE.SOFT, -0.2, 1.4, FLAG.FADE);
+    }
+    this.pool.spawn(x, y - 0.1, z, fx * 2 + rnd(-0.5, 0.5), rnd(0.5, 1.5), fz * 2 + rnd(-0.5, 0.5),
+      rnd(0.5, 0.8), 0.05, 0.88, 0.9, 0.86, 0.9, SHAPE.SQUARE, GRAVITY, 0.3, FLAG.COLLIDE | FLAG.SHRINK);
+  }
+
+  /** Onde du rugissement : deux anneaux de carrés qui filent au ras du sol, poussière soulevée, cailloux qui sautent. */
+  roarWave(x, y, z, range = 6) {
+    const light = this.lightAt(x, y + 0.5, z);
+    for (const [n, speed, yy, col] of [[64, range * 2.4, 0.15, 0.82], [48, range * 1.6, 0.55, 0.7]]) {
+      for (let i = 0; i < n; i++) {
+        const a = (i / n) * Math.PI * 2;
+        this.pool.spawn(x + Math.cos(a) * 0.8, y + yy, z + Math.sin(a) * 0.8, Math.cos(a) * speed, 0.3, Math.sin(a) * speed,
+          0.42, 0.13, col * light, col * light * 0.97, col * light * 0.9, 1, SHAPE.SQUARE, 0, 2.2, FLAG.FADE | FLAG.SHRINK);
+      }
+    }
+    for (let i = 0; i < 40; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(2, range * 1.4);
+      this.pool.spawn(x + Math.cos(a), y + 0.2, z + Math.sin(a), Math.cos(a) * s, rnd(0.2, 1.2), Math.sin(a) * s,
+        rnd(1.2, 2), rnd(0.3, 0.5), 0.6 * light, 0.55 * light, 0.48 * light, 0.45, SHAPE.SOFT, -0.05, 1.6, FLAG.FADE);
+    }
+    for (let i = 0; i < 24; i++) {
+      const a = rnd(0, Math.PI * 2), rr = rnd(1, range);
+      this.pool.spawn(x + Math.cos(a) * rr, y + 0.1, z + Math.sin(a) * rr, rnd(-0.5, 0.5), rnd(3, 6), rnd(-0.5, 0.5),
+        rnd(0.6, 1), rnd(0.06, 0.12), 0.45 * light, 0.42 * light, 0.38 * light, 1, SHAPE.SQUARE, GRAVITY, 0.3, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+  }
+
+  /** Ruée du nautile monté : cône de bulles derrière lui, sillage clair. */
+  nautileDash(x, y, z, yaw = 0, pitch = 0) {
+    const k = Math.cos(pitch), fx = Math.sin(yaw) * k, fy = Math.sin(pitch), fz = Math.cos(yaw) * k;
+    for (let i = 0; i < 40; i++) {
+      const s = rnd(2, 5), spread = 1.4;
+      this.pool.spawn(x - fx * 0.8, y - fy * 0.8, z - fz * 0.8, -fx * s + rnd(-spread, spread), -fy * s + rnd(-spread, spread) + 0.6, -fz * s + rnd(-spread, spread),
+        rnd(0.8, 1.6), rnd(0.05, 0.14), 0.85, 0.93, 1, 0.85, SHAPE.BUBBLE, -1.2, 2, FLAG.WATER_ONLY | FLAG.FADE);
+    }
+    for (let i = 0; i < 12; i++) {
+      this.pool.spawn(x - fx * rnd(0.5, 2), y - fy * rnd(0.5, 2), z - fz * rnd(0.5, 2), 0, 0, 0,
+        rnd(0.5, 0.9), rnd(0.2, 0.3), 0.75, 0.9, 1, 0.35, SHAPE.SOFT, 0, 0, FLAG.FADE);
+    }
+  }
+
+  /** Malédiction du grand veilleur : volute de carrés gris-vert qui s'enroule autour du joueur. */
+  curse(x, y, z) {
+    for (let i = 0; i < 40; i++) {
+      const a = (i / 40) * Math.PI * 4, rr = 1.2 - i * 0.02;
+      this.pool.spawn(x + Math.cos(a) * rr, y + i * 0.05, z + Math.sin(a) * rr, -Math.sin(a) * 0.8, 0.3, Math.cos(a) * 0.8,
+        rnd(1, 1.6), rnd(0.06, 0.1), 0.42, 0.58, 0.48, 1, i % 4 ? SHAPE.SQUARE : SHAPE.GLOW, -0.1, 0.6, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
   mount(x, y, z, w = 1) {
     for (let i = 0; i < 36; i++) {
       const a = (i / 36) * Math.PI * 2;
@@ -1302,6 +1537,19 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('mob:cured', (e) => particles.cured(e.x, e.y, e.z, e.h)),
     events.on('mob:zombifying', (e) => particles.zombifying(e.x, e.y, e.z, e.h, e.w, e.t)),
     events.on('mob:zombified', (e) => particles.zombified(e.x, e.y, e.z, e.h, e.w)),
+    events.on('fang:rise', (e) => particles.fangRise(e.x, e.y, e.z, e.yaw)),
+    events.on('fang:snap', (e) => particles.fangSnap(e.x, e.y, e.z, e.yaw)),
+    events.on('mob:cast', (e) => particles.castStart(e.x, e.y, e.z, e.spell)),
+    events.on('mob:casting', (e) => particles.casting(e.x, e.y, e.z, e.h, e.yaw, e.spell, e.t)),
+    events.on('vex:summoned', (e) => particles.vexSummoned(e.x, e.y, e.z)),
+    events.on('vex:trail', (e) => particles.vexTrail(e.x, e.y, e.z)),
+    events.on('vex:fade', (e) => particles.vexFade(e.x, e.y, e.z)),
+    events.on('laser:charge', (e) => particles.laserCharge(e.x, e.y, e.z, e.tx, e.ty, e.tz, e.t)),
+    events.on('laser:fire', (e) => particles.laserFire(e.x, e.y, e.z, e.tx, e.ty, e.tz)),
+    events.on('mob:roaring', (e) => particles.roaring(e.x, e.y, e.z, e.yaw)),
+    events.on('mob:roar', (e) => particles.roarWave(e.x, e.y, e.z, e.range)),
+    events.on('mount:dash', (e) => particles.nautileDash(e.x, e.y, e.z, e.yaw, e.pitch)),
+    events.on('veilleur:curse', (e) => particles.curse(e.x, e.y, e.z)),
     events.on('lepisme:out', (e) => particles.lepismeOut(e.x, e.y, e.z, e.num)),
     events.on('mob:metamorph', (e) => particles.metamorph(e.x, e.y, e.z, e.color)),
     events.on('mob:spawnlaid', (e) => particles.spawnLaid(e.x, e.y, e.z, e.n)),

@@ -260,6 +260,35 @@ test('spectre : grosse boule explosive ; renvoyée d\'un coup, elle le tue', () 
   assert.ok(sp2.dead || sp2.removed, 'le spectre meurt de sa propre boule');
 });
 
+test('spectre et flambeur : la boule de feu part toujours de face, jamais du dos', () => {
+  for (const [type, seed] of [['spectre', 21], ['flambeur', 22]]) {
+    const { entities, player } = makeManager(makeWorld(), {}, { rng: seeded(seed) });
+    player.position.set(14.5, 1, 0.5);
+    const mob = entities.spawnMob(type, 0.5, 4, 0.5);
+    mob.yaw = -Math.PI / 2; // dos tourné au joueur
+    const balls = [];
+    const shots = listen('mob:shoot', () => {
+      for (let i = 0; i < Math.round(8 / TICK); i++) {
+        // Il dérive en s'éloignant du joueur : sa course ne doit pas l'orienter.
+        if (type === 'spectre') mob.flyTarget = { x: mob.position.x - 6, y: mob.position.y, z: mob.position.z + 3 };
+        const before = entities.fireballs.length;
+        entities.tick();
+        for (const b of entities.fireballs.slice(before)) {
+          const p = mob.position, to = player.position;
+          const out = { x: b.previous.x - p.x, z: b.previous.z - p.z }, aim = { x: to.x - p.x, z: to.z - p.z };
+          balls.push({ dot: (out.x * aim.x + out.z * aim.z) / (Math.hypot(out.x, out.z) * Math.hypot(aim.x, aim.z)), facing: mob.facing(aim.x, aim.z, 0.05) });
+        }
+      }
+    });
+    assert.ok(shots.length >= 1, `${type} : au moins un tir`);
+    assert.ok(balls.length >= 1);
+    for (const b of balls) {
+      assert.ok(b.facing, `${type} : tourné vers le joueur au tir`);
+      assert.ok(b.dot > 0.9, `${type} : la boule naît devant lui (cos = ${b.dot.toFixed(2)})`);
+    }
+  }
+});
+
 test('immunité au feu et à la lave ; l\'arpenteur marche sur la lave et frissonne au sec', () => {
   const lavaPool = (x, y) => (y === 0 ? (x >= -4 && x <= 4 ? LAVE : PIERRE) : y === -1 ? PIERRE : AIR);
   const { entities } = makeManager(makeWorld({ floor: lavaPool }), { mode: 'creatif' });

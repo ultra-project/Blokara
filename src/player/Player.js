@@ -772,7 +772,8 @@ export class Player {
     // Survie : temps de minage selon dureté et outil (§4.3).
     const held = this.heldItem;
     const rightTool = !!held?.tool && held.tool.type === BLOCK_DEFS[this.target.id]?.tool;
-    const time = breakTime(this.target.id, held) / miningMultiplier(this.selectedStack, rightTool);
+    const time = breakTime(this.target.id, held) / miningMultiplier(this.selectedStack, rightTool)
+      * (this.vitals.hasEffect('fatigue') ? 3.3 : 1); // malédiction du grand veilleur
     if (!Number.isFinite(time)) return;
     const key = this.target.pos.toArray().join(',');
     if (this.mining.key !== key) this.mining = { key, progress: 0 };

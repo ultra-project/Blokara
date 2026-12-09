@@ -1,7 +1,7 @@
 // Branchement des bruitages sur le bus d'événements (src/events.js) : chaque événement du jeu
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
-import { emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
+import { fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
   clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, treeCreakSound, treeCrashSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
@@ -113,6 +113,15 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('trader:arrive', (e) => engine.play('trader:arrive', traderBellSound, null, { category: 'creatures', x: e.x, y: e.y + 1, z: e.z, priority: P.high, maxDistance: 64 })),
     events.on('mob:puff', (e) => engine.play('mob:puff', puffSound, { inflate: e.inflate }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('mob:metamorph', (e) => engine.play('mob:metamorph', metamorphSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('fang:rise', (e) => engine.play('fang:rise', fangSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('mob:cast', (e) => engine.play('mob:cast', castSound, { spell: e.spell }, { category: 'creatures', x: e.x, y: e.y + 1.5, z: e.z, priority: P.high })),
+    events.on('vex:summoned', (e) => engine.play('vex:summoned', vexSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('laser:charge', (e) => { if (e.mob.chargeTicks % 8 === 0) engine.play('laser:charge', laserChargeSound, { t: e.t }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high }); }),
+    events.on('laser:fire', (e) => engine.play('laser:fire', laserFireSound, null, { category: 'creatures', x: e.tx, y: e.ty, z: e.tz, priority: P.high })),
+    events.on('mob:roar-start', (e) => engine.play('mob:roar-start', roarSound, null, { category: 'creatures', x: e.x, y: e.y + 1.5, z: e.z, priority: P.high })),
+    events.on('mob:roar', (e) => engine.play('mob:roar', shockSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('mount:dash', (e) => engine.play('mount:dash', dashSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('veilleur:curse', () => engine.play('veilleur:curse', curseSound, null, { category: 'creatures', priority: P.vital })),
     events.on('mob:emerge', (e) => engine.play('mob:emerge', emergeSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('mob:cure-pulse', (e) => engine.play('mob:cure-pulse', cureBeatSound, { t: e.t }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('mob:cured', (e) => engine.play('mob:cured', curedSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),

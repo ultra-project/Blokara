@@ -16,10 +16,9 @@ import { INGREDIENTS, BREW_SECONDS, FUEL_BREWS, canBrew } from '../gameplay/poti
 import { EFFECT_INFO } from '../gameplay/potions.js';
 import { takeFurnaceXp } from '../gameplay/BlockEntities.js';
 import { STATIONS, ANVIL_WEAR } from '../gameplay/stations.js';
-import { BLOCK_BY_KEY, BASES } from '../world/blocks.js';
+import { BLOCK_BY_KEY } from '../world/blocks.js';
 import { events } from '../events.js';
 /** Conteneur que l'on voit s'ouvrir et que le joueur fouille (coffres, malle, tonneau). */
-const isRummagedKey = (key) => !!key && (BASES[key]?.model === 'chest' || key === 'tonneau');
 import { lang } from '../i18n.js';
 import { ItemPreview } from './ItemPreview.js';
 import { recipesFor, ingredientItems, droppedBy, dropsItself, craftingSteps } from '../gameplay/recipeBook.js';
@@ -336,9 +335,6 @@ export class InventoryScreen {
     const hot = grid(Array.from({ length: 9 }, (_, i) => slot(this.invRef(i), '', `<span class="num">${i + 1}</span>`)), 9);
 
     this.root.className = this.root.classList.contains('still') ? 'modal still' : 'modal';
-    // Coffre, malle, tonneau : l'écran se range à droite pour laisser voir le couvercle qui s'ouvre et
-    // les mains qui fouillent (render/chestAnimations.js, PlayerView.js tourne un peu la vue).
-    if (k === 'coffre' && isRummagedKey(this.be?.block)) this.root.classList.add('chest-side');
     this.root.innerHTML = `<div class="frame panel">
       <header class="panel-head"><span class="panel-icon">${icon(SCREEN_ICONS[k] ?? 'cube')}</span><h1>${title}</h1>
         ${subtitle ? `<span class="panel-sub">${subtitle}</span>` : ''}
