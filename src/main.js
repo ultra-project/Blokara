@@ -22,6 +22,8 @@ import { Chat } from './ui/Chat.js';
 import { Options } from './ui/Options.js';
 import { TitleScreen, Sheet, controlsHtml, statsHtml, pauseInfoHtml } from './ui/Menus.js';
 import { Stats, formatDuration, removeStats } from './ui/Stats.js';
+import { Achievements, removeAchievements } from './gameplay/achievements.js';
+import { AchievementToast } from './ui/AchievementsView.js';
 import { decorate } from './ui/icons.js';
 import { Tutorial } from './ui/Tutorial.js';
 import { BlockEntities } from './gameplay/BlockEntities.js';
@@ -380,6 +382,15 @@ const screen = new InventoryScreen(player);
 screen.avatar = new AvatarPreview(player);
 player.onOpenScreen = (kind, be) => screen.open(kind, be);
 screen.onClose = () => { if (!player.dead) player.lock(); };
+// Succès (bouton à côté des Recettes dans l'inventaire) et notification en carrés au déblocage.
+const achievements = new Achievements(worldName, events, { player, stats, dimension: dimensionId });
+const achToast = new AchievementToast();
+screen.achievements = achievements;
+achievements.onUnlock = (a) => {
+  achToast.show(a);
+  events.emit('achievement:unlock', { id: a.id, tier: a.tier ?? 'normal' });
+  if (screen.isOpen && screen.achOpen) screen.build(); // écran des succès ouvert : la carte s'allume
+};
 
 // --- Préparation pendant l'écran de chargement --------------------------------
 // Tout ce qui gelait le navigateur à sa première utilisation (shaders des créatures, des explosions,
@@ -497,6 +508,7 @@ async function deleteWorld(name) {
   await (await WorldStorage.open(name))?.deleteWorld();
   for (const d of Object.keys(DIMENSIONS)) if (d !== 'surface') await (await WorldStorage.open(`${name}::${d}`))?.deleteWorld();
   removeStats(name);
+  removeAchievements(name);
 }
 const title = new TitleScreen({
   worldName, sheet, dayLength: DAY_LENGTH,
@@ -530,6 +542,7 @@ function showPause() {
 async function quitToTitle() {
   await save('quit');
   stats.save();
+  achievements.save();
   pauseEl.classList.add('hidden');
   title.setReady('Reprendre');
   title.show();
@@ -750,6 +763,7 @@ async function save(reason) {
     world.markSaved(chunks);
     if (reason === 'autosave') hud.toast(t('hud.saved'), 'ok', 'cube');
     if (reason !== 'travel') stats.save();
+    achievements.save();
   } catch (err) {
     console.error('Échec de la sauvegarde', err);
     hud.toast('Échec de la sauvegarde', 'warn');
@@ -863,6 +877,7 @@ function frame() {
   }
 
   stats.tick(dt, player, player.locked && readyTime !== null);
+  if (readyTime !== null) achievements.tick(dt);
   tutorial.update(dt);
   hud.update();
   if (readyTime !== null && !title.isOpen && frameNo % minimapEvery === 0) minimap.update();

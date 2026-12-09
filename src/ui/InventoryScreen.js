@@ -22,6 +22,7 @@ import { events } from '../events.js';
 import { lang } from '../i18n.js';
 import { ItemPreview } from './ItemPreview.js';
 import { recipesFor, ingredientItems, droppedBy, dropsItself, craftingSteps } from '../gameplay/recipeBook.js';
+import { achievementsHtml, TROPHY } from './AchievementsView.js';
 
 const FAV_KEY = 'blokara.creative.favoris';
 const BOOK_KEY = 'blokara.recettes.ouvert';
@@ -184,6 +185,7 @@ export class InventoryScreen {
     }
     this.craft = [];
     this.cursor = null;
+    this.achOpen = false; // on rouvre toujours sur l'inventaire
     this.preview?.hide();
     const be = this.be;
     this.kind = null;
@@ -268,6 +270,8 @@ export class InventoryScreen {
     // Livre de recettes : en Survie, à côté de l'inventaire et de l'établi (posé à gauche, l'inventaire ne bouge pas).
     const bookable = k === 'inventaire' || k === 'etabli';
     if (this.bookOpen === undefined) { try { this.bookOpen = localStorage.getItem(BOOK_KEY) === '1'; } catch { this.bookOpen = false; } }
+    // Succès (src/gameplay/achievements.js) : à la place du cadre, tant qu'on ne revient pas à l'inventaire.
+    if (bookable && this.achOpen && this.achievements) { this.buildAchievements(); return; }
     if (k === 'creatif') {
       title = 'Créatif';
       tab = this.creativeTab ?? 'tout';
@@ -338,6 +342,7 @@ export class InventoryScreen {
     this.root.innerHTML = `<div class="frame panel">
       <header class="panel-head"><span class="panel-icon">${icon(SCREEN_ICONS[k] ?? 'cube')}</span><h1>${title}</h1>
         ${subtitle ? `<span class="panel-sub">${subtitle}</span>` : ''}
+        ${bookable && this.achievements ? `<button class="head-btn" data-ach-toggle title="Succès">${TROPHY}<span>Succès</span></button>` : ''}
         ${bookable ? `<button class="head-btn${this.bookOpen ? ' on' : ''}" data-rb-toggle title="Livre de recettes">${icon('book')}<span>Recettes</span></button>` : ''}
         <button class="close-btn" data-close aria-label="Fermer">${icon('close')}</button></header>
       <section class="panel-body">
@@ -457,6 +462,17 @@ export class InventoryScreen {
     const list = loadList(RECENT_KEY).filter((x) => x !== id);
     list.unshift(id);
     saveList(RECENT_KEY, list.slice(0, 10));
+  }
+
+  /** Écran des succès : la liste à obtenir, par catégorie, avec la progression de chacun. */
+  buildAchievements() {
+    this.root.className = this.root.classList.contains('still') ? 'modal still' : 'modal';
+    this.root.innerHTML = achievementsHtml(this.achievements, this.achTab ?? 'tout');
+    this.hovered = null;
+    this.fit();
+    const list = this.root.querySelector('.ach-list');
+    list.scrollTop = this.achScroll ?? 0;
+    list.addEventListener('scroll', () => { this.achScroll = list.scrollTop; });
   }
 
   /** Réduit le cadre pour qu'il tienne entièrement dans la fenêtre (jamais de défilement). */
@@ -745,6 +761,10 @@ export class InventoryScreen {
       return;
     }
     if (e.target.closest('.recipe-book')) { this.clickBook(e); return; }
+    if (e.target.closest('[data-ach-toggle]')) { this.achOpen = !this.achOpen; this.build(); return; }
+    const achTab = e.target.closest('[data-ach-tab]');
+    if (achTab) { this.achTab = achTab.dataset.achTab; this.achScroll = 0; this.build(); return; }
+    if (e.target.closest('.ach-panel')) return;
     const offer = e.target.closest('[data-offer], [data-book]');
     if (offer) { if (!offer.classList.contains('off')) { this.clickEnchant(offer); this.render(); } return; }
     const tabBtn = e.target.closest('[data-tab]');
