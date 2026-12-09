@@ -51,6 +51,9 @@ import { findGround } from './ai.js';
 import { carryItems } from './ai-inventees.js';
 import { Vehicle } from './Vehicle.js';
 import { MOB_INTERACTIONS, ENTITY_TICKERS } from './hooks.js';
+
+/** Données propres d'une pile ramassée (contenu d'une boîte ou d'un sac, texte d'un livre). */
+const extraOf = (s) => (s.contents || s.book ? { ...(s.contents ? { contents: s.contents } : {}), ...(s.book ? { book: s.book } : {}) } : null);
 import { specialTick, teleportAway } from './specials.js';
 import { Effects } from './effects.js';
 import { PrimedDynamite, CHAIN_FUSE, DYNAMITE_FUSE } from './PrimedDynamite.js';
@@ -1328,7 +1331,7 @@ export class EntityManager {
       if (Math.abs(p.x - q.x) > hw || Math.abs(p.z - q.z) > hw) continue;
       if (p.y < q.y - 0.5 || p.y > q.y + (pl.height ?? 1.8) + 0.5) continue;
       const had = it.stack.count;
-      const left = pl.inventory.add(it.stack.id, had, it.stack.damage ?? 0, it.stack.ench, it.stack.contents ? { contents: it.stack.contents } : null);
+      const left = pl.inventory.add(it.stack.id, had, it.stack.damage ?? 0, it.stack.ench, extraOf(it.stack));
       if (left < had) events.emit('item:pickup', { id: it.stack.id, count: had - Math.max(0, left) });
       if (left <= 0) it.removed = true;
       else if (left < had) it.stack.count = left;
@@ -1754,7 +1757,7 @@ export class EntityManager {
     }
     for (const it of Array.isArray(data.items) ? data.items.slice(0, SAVE_MAX_ITEMS) : []) {
       if (![it.x, it.y, it.z].every(Number.isFinite)) continue;
-      this.spawnItem(it.x, it.y, it.z, { id: it.id, count: it.count, damage: it.damage, ench: it.ench },
+      this.spawnItem(it.x, it.y, it.z, { id: it.id, count: it.count, damage: it.damage, ench: it.ench, contents: Array.isArray(it.contents) ? it.contents : undefined, book: it.book && typeof it.book === 'object' ? it.book : undefined },
         { velocity: { x: 0, y: 0, z: 0 }, age: it.age > 0 ? it.age : 0 });
     }
     for (const v of Array.isArray(data.vehicles) ? data.vehicles.slice(0, SAVE_MAX_ITEMS) : []) {

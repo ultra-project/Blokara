@@ -59,6 +59,7 @@ const SPECIAL = [
   ['oeil_de_nuit_ouvert', ['oeil_de_nuit_ferme']],        // … et s'ouvre la nuit
   ['obsidienne', ['seau_lave', 'seau_eau']],
   ['carte', ['carte_vierge']],                 // objets.js : une carte vierge dépliée devient une carte
+  ['livre_ecrit', ['livre_plume']],            // livres.js : on signe un livre et plume
   ...Object.entries(ARCHEO).flatMap(([block, table]) => table.map(([id]) => [id, ['pinceau', block]])), // objets.js : brosser // simulation.js : source de lave touchée par l'eau
   ...SHEEP_COLORS.map(([c]) => [woolItem(c), ['cisailles']]), // EntityManager.js : tondre un mouton
 ];

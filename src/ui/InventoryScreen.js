@@ -5,6 +5,7 @@
 import { ITEMS, getItem, maxStack, maxDurability } from '../items/items.js';
 import { iconURL } from '../items/icons.js';
 import { findRecipe, fuelValue, smeltResult, SMELT_SECONDS } from '../gameplay/crafting.js';
+import { isBundle, insertInto, takeOut, bundleFill, bundleWeight, BUNDLE_CAPACITY } from '../gameplay/sacs.js';
 import { t } from '../i18n.js';
 import { CATEGORIES, itemsInCategory, itemCategory, normalize } from '../items/categories.js';
 import { ARMOR_SLOTS, SLOT_LABELS, fitsSlot } from '../player/armor.js';
@@ -46,7 +47,7 @@ export function itemName(id) {
 const same = (a, b) => a && b && a.id === b.id && !a.damage && !b.damage && !a.ench && !b.ench;
 
 /** Signature du contenu d'une case (sert à ne réécrire que les cases qui changent). */
-const stackSig = (s) => (s ? `${s.id}|${s.count}|${s.damage ?? 0}|${s.ench ? JSON.stringify(s.ench) : ''}` : '-');
+const stackSig = (s) => (s ? `${s.id}|${s.count}|${s.damage ?? 0}|${s.ench ? JSON.stringify(s.ench) : ''}|${s.contents && isBundle(s.id) ? JSON.stringify(s.contents) : ''}` : '-');
 
 /** Contenu HTML d'une case (icône, quantité, barre d'usure). */
 export function slotInner(stack) {
@@ -54,6 +55,11 @@ export function slotInner(stack) {
   let html = `<img src="${iconURL(stack.id)}" draggable="false" alt="">`;
   if (stack.ench) html += '<span class="glint"></span>';
   if (stack.count > 1) html += `<span class="count">${stack.count}</span>`;
+  if (isBundle(stack.id) && stack.contents?.length) {
+    // Sac : jauge de remplissage (bleue, rouge quand il est plein).
+    const f = bundleFill(stack);
+    html += `<span class="dura bundle-fill"><span style="width:${Math.round(f * 100)}%;background:${f >= 1 ? '#e05050' : '#6aa8ff'}"></span></span>`;
+  }
   const max = maxDurability(stack.id) || getItem(stack.id)?.capacity || 0;
   if (max && stack.damage) {
     const f = Math.max(0, 1 - stack.damage / max);
@@ -547,7 +553,14 @@ export class InventoryScreen {
       const num = [...el.querySelectorAll('.num, .keep')].map((n) => n.outerHTML).join('');
       el.innerHTML = num + slotInner(s);
       el.classList.toggle('empty', !s && !ref.output);
+      if (s && s === this.bumped) {
+        // Sac qui vient d'avaler ou de rendre un objet : il se tasse puis rebondit.
+        el.classList.remove('bump');
+        void el.offsetWidth;
+        el.classList.add('bump');
+      }
     }
+    this.bumped = null;
     for (const el of this.root.querySelectorAll('.result')) {
       const out = this.refs[Number(el.querySelector('[data-ref]').dataset.ref)].get();
       el.querySelector('.result-name').textContent = out ? itemName(out.id) : '';
@@ -580,8 +593,14 @@ export class InventoryScreen {
       extra.push(effect.type === 'soin' ? 'Soin instantané' : `${EFFECT_INFO[effect.type]?.name ?? effect.type} ${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`);
     }
     if (it?.capacity) extra.push(`eau ${it.capacity - (s.damage ?? 0)}/${it.capacity}`);
+    if (it?.bundle) extra.push(`${Math.round(bundleWeight(s))}/${BUNDLE_CAPACITY}`);
+    if (s.book?.title) extra.push(`« ${s.book.title} » par ${s.book.author || '?'}`);
     Object.assign(kinds, { potion: 'Potion', rod: 'Outil', book: 'Livre', watering_can: 'Outil' });
     meta.textContent = [kinds[it?.kind] ?? '', max ? `${max - (s.damage ?? 0)}/${max}` : `×${s.count}`, ...extra.filter(Boolean)].join(' · ');
+    if (it?.bundle && s.contents?.length) {
+      meta.insertAdjacentHTML('beforeend', `<span class="bundle-list">${s.contents.slice(0, 12).map((c) =>
+        `<span class="bundle-item"><img src="${iconURL(c.id)}" alt="">${c.count > 1 ? `<b>${c.count}</b>` : ''}</span>`).join('')}${s.contents.length > 12 ? '<span class="bundle-more">…</span>' : ''}</span>`);
+    }
   }
 
   /** Table d'enchantement : trois offres (ou l'application d'un livre). */
@@ -810,6 +829,7 @@ export class InventoryScreen {
       }
       ref.set(c); this.cursor = s; // échange
     } else if (button === 2) {
+      if (this.bundleClick(ref, s, c)) return;
       if (!c) {
         if (!s) return;
         const half = Math.ceil(s.count / 2);
@@ -825,6 +845,44 @@ export class InventoryScreen {
       c.count--;
       if (c.count <= 0) this.cursor = null;
     }
+  }
+
+  /** Clic droit avec un sac (src/gameplay/sacs.js). Retourne true si le geste concerne un sac. */
+  bundleClick(ref, s, c) {
+    const bump = (stack, kind, id) => {
+      this.bumped = stack;
+      events.emit(kind, { id });
+    };
+    if (c && isBundle(c.id)) {
+      if (s && s !== c) {
+        // Sac tenu sur une case pleine : l'objet de la case entre dans le sac.
+        const n = insertInto(c, s);
+        if (n) { ref.set(s.count > 0 ? s : null); bump(c, 'bundle:insert', s.id); }
+        return true;
+      }
+      if (!s && c.contents?.length && ref.accepts(c.contents[0])) {
+        const out = takeOut(c);
+        ref.set(out);
+        bump(c, 'bundle:remove', out.id);
+        return true;
+      }
+      return !s;
+    }
+    if (s && isBundle(s.id)) {
+      if (c) {
+        // Objet tenu sur un sac : il y entre.
+        const n = insertInto(s, c);
+        if (n) { ref.set(s); if (c.count <= 0) this.cursor = null; bump(s, 'bundle:insert', c.id); }
+        return true;
+      }
+      if (s.contents?.length) {
+        this.cursor = takeOut(s);
+        ref.set(s);
+        bump(s, 'bundle:remove', this.cursor.id);
+        return true;
+      }
+    }
+    return false;
   }
 
   /** Sorties proposées par le poste ouvert (tailleur, meule, enclume, forge). */
@@ -890,6 +948,14 @@ export class InventoryScreen {
         consume();
         r = recipe();
       }
+      return;
+    }
+    // Sac teint : il garde son contenu.
+    const carried = isBundle(r.id) ? this.craft.find((x) => x && isBundle(x.id) && x.contents?.length)?.contents : null;
+    if (carried) {
+      if (this.cursor) return;
+      this.cursor = { ...r, contents: structuredClone(carried) };
+      consume();
       return;
     }
     if (!this.cursor) this.cursor = { ...r };

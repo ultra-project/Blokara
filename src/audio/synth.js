@@ -761,3 +761,49 @@ export function mountSound(ctx, out, t) {
   }
   return 0.5;
 }
+
+// --- Lot 5e : sacs et livres ----------------------------------------------------------------------------
+
+/** Objet glissé dans un sac (ou tiré dehors : plus aigu) : froissement de cuir étouffé. */
+export function bundleSound(ctx, out, t, { out: taking = false } = {}) {
+  const f = filter(ctx, 'bandpass', taking ? 1400 : 700, 1.2);
+  f.frequency.setValueAtTime(taking ? 900 : 1100, t);
+  f.frequency.linearRampToValueAtTime(taking ? 1800 : 500, t + 0.14);
+  noise(ctx, t, 0.16, 'pink').connect(f).connect(envAD(ctx, t, 0.01, 0.13, 0.55)).connect(out);
+  sweepOsc(ctx, t + 0.02, 'sine', taking ? 220 : 160, taking ? 300 : 90, 0.1).connect(envAD(ctx, t + 0.02, 0.003, 0.08, 0.25)).connect(out);
+  return 0.25;
+}
+
+/** Sac vidé : froissement long et objets qui se déversent. */
+export function bundleEmptySound(ctx, out, t) {
+  noise(ctx, t, 0.35, 'pink').connect(filter(ctx, 'bandpass', 900, 0.9)).connect(envASR(ctx, t, 0.03, 0.15, 0.18, 0.5)).connect(out);
+  for (let i = 0; i < 6; i++) {
+    const s = t + 0.12 + i * rand(0.03, 0.06);
+    noise(ctx, s, 0.05).connect(filter(ctx, 'bandpass', rand(1500, 3000), 2)).connect(envAD(ctx, s, 0.002, 0.04, 0.3)).connect(out);
+  }
+  return 0.55;
+}
+
+/** Page qu'on tourne : souffle de papier qui monte puis retombe. */
+export function pageSound(ctx, out, t) {
+  const f = filter(ctx, 'bandpass', 2400, 0.8);
+  f.frequency.setValueAtTime(1600, t);
+  f.frequency.linearRampToValueAtTime(3600, t + 0.12);
+  f.frequency.linearRampToValueAtTime(1800, t + 0.28);
+  noise(ctx, t, 0.3).connect(f).connect(envASR(ctx, t, 0.04, 0.1, 0.14, 0.32)).connect(out);
+  return 0.32;
+}
+
+/** Livre signé : grattement de plume puis petit carillon. */
+export function signSound(ctx, out, t) {
+  for (let i = 0; i < 5; i++) {
+    const s = t + i * 0.07;
+    noise(ctx, s, 0.05).connect(filter(ctx, 'highpass', 3000, 1)).connect(envAD(ctx, s, 0.003, 0.045, 0.3)).connect(out);
+  }
+  [0, 7, 12].forEach((m, i) => {
+    const s = t + 0.42 + i * 0.09, o = ctx.createOscillator();
+    o.type = 'triangle'; o.frequency.value = 784 * 2 ** (m / 12);
+    o.connect(envAD(ctx, s, 0.004, 0.5, 0.12)).connect(out); o.start(s); o.stop(s + 0.55);
+  });
+  return 1;
+}

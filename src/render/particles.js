@@ -404,6 +404,33 @@ export class ParticleSystem {
     for (let i = 0; i < 3; i++) this.smoke(x + 0.5 + rnd(-0.2, 0.2), y + 1.1, z + 0.5 + rnd(-0.2, 0.2), 0.35, 0.14, 0.9);
   }
 
+  // --- Lot 5e : sacs et livres -----------------------------------------------------------------------------
+
+  /** Sac vidé : bouffée de poussière de cuir, puis une gerbe de petits carrés qui suit les objets lancés. */
+  bundleEmpty(x, y, z, dx, dz, color = 0xa0703c) {
+    const [r, g, b] = hexRgb(color);
+    for (let i = 0; i < 26; i++) {
+      const a = rnd(-0.9, 0.9), s = rnd(1.5, 3.5);
+      const vx = (dx * Math.cos(a) - dz * Math.sin(a)) * s, vz = (dz * Math.cos(a) + dx * Math.sin(a)) * s;
+      const k = rnd(0.75, 1.15);
+      this.pool.spawn(x, y, z, vx, rnd(1, 3.5), vz, rnd(0.5, 0.9), rnd(0.06, 0.11),
+        Math.min(1, r * k), Math.min(1, g * k), Math.min(1, b * k), 1, SHAPE.SQUARE, GRAVITY * 0.6, 0.8, FLAG.COLLIDE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 10; i++) {
+      this.pool.spawn(x + rnd(-0.2, 0.2), y + rnd(-0.1, 0.2), z + rnd(-0.2, 0.2), rnd(-0.6, 0.6), rnd(0.3, 1), rnd(-0.6, 0.6),
+        rnd(0.6, 1), rnd(0.1, 0.18), 0.85, 0.78, 0.66, 0.7, SHAPE.SQUARE, -0.3, 1.5, FLAG.FADE);
+    }
+  }
+
+  /** Livre signé : petite pluie dorée en spirale devant le joueur. */
+  bookSigned(x, y, z) {
+    for (let i = 0; i < 36; i++) {
+      const a = (i / 36) * Math.PI * 4, rr = 0.25 + i * 0.008;
+      this.pool.spawn(x + Math.cos(a) * rr, y - 0.3 + i * 0.015, z + Math.sin(a) * rr, -Math.sin(a) * 0.8, 0.6, Math.cos(a) * 0.8,
+        rnd(0.7, 1.1), rnd(0.03, 0.05), 1, 0.85, 0.35, 1, i % 4 ? SHAPE.SQUARE : SHAPE.GLOW, 0.2, 1, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
   // --- Lot 5d : flèches à effets, étiquette, selle, monture, laisse ------------------------------------------
 
   /** Traînée d'une flèche à effet : carrés de la couleur de la potion qui se détachent et retombent en tournoyant. */
@@ -793,6 +820,13 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('leash:snap', (e) => particles.leashSnap(e.x, e.y, e.z, e.hx, e.hy, e.hz)),
     events.on('leash:knot', (e) => particles.leashKnot(e.x, e.y, e.z)),
     events.on('leash:untie', (e) => particles.leashKnot(e.x, e.y, e.z)),
+    events.on('bundle:empty', (e) => particles.bundleEmpty(e.x, e.y, e.z, e.dx, e.dz, e.color ? parseInt(String(e.color).slice(1), 16) : undefined)),
+    events.on('book:signed', () => {
+      const p = eyes();
+      if (!p) return;
+      if (player) dir.copy(player.lookDir); else camera?.getWorldDirection(dir);
+      particles.bookSigned(p.x + dir.x * 0.8, p.y + dir.y * 0.8, p.z + dir.z * 0.8);
+    }),
   ];
   return () => off.forEach((fn) => fn());
 }
