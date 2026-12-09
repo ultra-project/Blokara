@@ -375,6 +375,20 @@
     "id": "mannequin",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "C",
+    "T"
+   ],
+   "key": {
+    "C": "coeur_pesant",
+    "T": "tige_bourrasque"
+   },
+   "result": {
+    "id": "masse",
+    "count": 1
+   }
   }
  ],
  "shapeless": [

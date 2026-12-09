@@ -78,7 +78,7 @@ export const LOOT_TABLES = {
   pyramide_crypte: {
     rolls: [4, 7],
     entries: [
-      { item: 'talisman_survie', count: [1, 1], weight: 2 }, { item: 'elytres', count: [1, 1], weight: 2 },
+      { item: 'talisman_survie', count: [1, 1], weight: 2 }, { item: 'elytres', count: [1, 1], weight: 2 }, { item: 'coeur_pesant', count: [1, 1], weight: 1 },
       { item: 'disque_eclipse', count: [1, 1], weight: 1 },
       { item: 'disque_nebuleuse', count: [1, 1], weight: 1 },
       { item: 'lingot_or', count: [2, 6], weight: 15 }, { item: 'bloc_or', count: [1, 1], weight: 3 },
@@ -91,7 +91,7 @@ export const LOOT_TABLES = {
   donjon: {
     rolls: [4, 8],
     entries: [
-      { item: 'talisman_survie', count: [1, 1], weight: 1 },
+      { item: 'talisman_survie', count: [1, 1], weight: 1 }, { item: 'coeur_pesant', count: [1, 1], weight: 1 },
       { item: 'selle', count: [1, 1], weight: 5 }, { item: 'etiquette', count: [1, 1], weight: 4 },
       { item: 'laisse', count: [1, 2], weight: 3 },
       { item: 'disque_aube', count: [1, 1], weight: 1 },

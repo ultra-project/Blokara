@@ -82,6 +82,7 @@ registerItemUse({ key: 'arbalete' }, ({ player }) => {
 export function updateDrawing(player, dt) {
   if (!(player.drawing > 0)) return;
   const key = player.heldItem?.key;
+  if (key === 'trident') return; // le trident a son propre lever (src/gameplay/trident.js)
   if (key !== 'arc' && key !== 'arbalete') { player.drawing = 0; return; }
   if (player.mouse.right) {
     player.drawing += dt;

@@ -3,7 +3,7 @@
 // 3D quand l'événement a une position dans le monde.
 import { vibrationSound, sniffSound, guetteurRoarSound, sonicChargeSound, sonicBoomSound, windSound, creakSound, crumbleSound, shellShotSound, shellPopSound, fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
   clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, forgeHitSound, forgeDunkSound, forgeQuenchSound, quillSound, mapMarkSound, featherSound, arrowWhooshSound, shuttleSound, loomBeatSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
-  shellOpenSound, shellCloseSound, mannequinSound, elytraSound, beaconActivateSound, beaconDeactivateSound, beaconPulseSound, beaconPowerSound, gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
+  shellOpenSound, shellCloseSound, mannequinSound, elytraSound, tridentSound, maceSound, beaconActivateSound, beaconDeactivateSound, beaconPulseSound, beaconPowerSound, gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
 /** Priorités : en cas de polyphonie pleine, les sons les moins importants cèdent leur voix. */
@@ -142,6 +142,13 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('fletri:birth', (e) => engine.play('fletri:birth', witherSound, { kind: 'birth' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
     events.on('fletri:shoot', (e) => engine.play('fletri:shoot', witherSound, { blue: e.blue }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('fletri:armor', (e) => engine.play('fletri:armor', witherSound, { kind: 'armor' }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.vital })),
+    events.on('trident:throw', (e) => engine.play('trident:throw', tridentSound, { kind: 'throw' }, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('trident:hit', (e) => engine.play('trident:hit', tridentSound, { kind: 'hit' }, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.high })),
+    events.on('trident:stuck', (e) => engine.play('trident:stuck', tridentSound, { kind: 'stuck' }, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('trident:return', (e) => engine.play('trident:return', tridentSound, { kind: 'return' }, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('trident:catch', (e) => engine.play('trident:catch', tridentSound, { kind: 'catch' }, { category: 'joueur', priority: P.normal })),
+    events.on('trident:riptide', (e) => engine.play('trident:riptide', tridentSound, { kind: 'riptide', level: e.level }, { category: 'joueur', priority: P.high })),
+    events.on('masse:smash', (e) => engine.play('masse:smash', maceSound, { fall: e.fall, burst: e.burst }, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('elytres:open', (e) => engine.play('elytres:open', elytraSound, { kind: 'open' }, { category: 'joueur', priority: P.high })),
     events.on('elytres:wind', (e) => engine.play('elytres:wind', elytraSound, { kind: 'wind', speed: e.speed }, { category: 'joueur', priority: P.low })),
     events.on('elytres:boost', (e) => engine.play('elytres:boost', elytraSound, { kind: 'boost' }, { category: 'joueur', priority: P.high })),
