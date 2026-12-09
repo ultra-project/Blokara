@@ -19,6 +19,7 @@ import { drinkPotion, DRINK_TIME, speedFactor, jumpFactor, strengthBonus } from 
 import { miningMultiplier, bonusDamage, ignoresWear, armorEnchantReduction, fortuneDrops, enchantLevel } from '../gameplay/enchanting.js';
 import { SPECIES } from '../entity/species.js';
 import { keybinds } from '../input/keybinds.js';
+import { poleGrip, slideVelocity, hugPoint, POLE_REGRIP } from '../gameplay/rampes.js';
 
 // Valeurs du cahier des charges §7.5 (1 tick = 1/20 s).
 const GRAVITY = 32;               // 0,08 bloc/tick²
@@ -104,6 +105,8 @@ export class Player {
     this.eating = 0;
     this.drawing = 0;              // arc ou arbalète en train d'être bandé (s), src/gameplay/tir.js
     this.vehicle = null;           // bateau ou wagonnet occupé
+    this.pole = null;              // rampe de fer enlacée (gameplay/rampes.js), voir updatePole
+    this.poleRegrip = 0;
     this.lastAttack = -10;
 
     this.target = null; // { pos, normal, id, distance }
@@ -412,8 +415,10 @@ export class Player {
     this.velocity.x += (move.x - this.velocity.x) * k;
     this.velocity.z += (move.z - this.velocity.z) * k;
 
+    // Rampes de fer (gameplay/rampes.js) : on enlace la barre et on glisse, sans jamais remonter.
+    this.updatePole(dt, move);
     // Échelles et lianes : on grimpe en avançant contre elles, on descend lentement sinon.
-    this.climbing = !this.flying && !!(feetDef?.climbable || BLOCK_DEFS[this.world.getBlock(Math.floor(this.position.x), Math.floor(this.position.y + 1), Math.floor(this.position.z))]?.climbable);
+    this.climbing = !this.pole && !this.flying && !!(feetDef?.climbable || BLOCK_DEFS[this.world.getBlock(Math.floor(this.position.x), Math.floor(this.position.y + 1), Math.floor(this.position.z))]?.climbable);
     if (this.climbing) {
       this.fallDistance = 0;
       if (move.lengthSq() > 0 || this.isAction('jump')) this.velocity.y = 2.35;
@@ -440,8 +445,50 @@ export class Player {
     }
   }
 
+  /**
+   * Rampe de fer : s'agripper (en tombant ou en marchant dans la colonne), glisser, freiner accroupi,
+   * lâcher d'un saut. `this.pole` = { x, z, bottom, top, speed, time } pendant la glissade, sinon null.
+   */
+  updatePole(dt, move) {
+    this.poleRegrip = Math.max(0, (this.poleRegrip ?? 0) - dt);
+    const was = this.pole;
+    const grip = this.flying || this.vehicle || this.inLiquid || this.dead || this.poleRegrip > 0
+      ? null : poleGrip(this.world, this.position);
+    // On ne s'agrippe pas en montant (saut au pied de la barre) : on attend de retomber.
+    const sliding = grip && !(this.onGround && !was) && (was || this.velocity.y <= 0.5);
+    if (!sliding) {
+      if (was) {
+        this.pole = null;
+        if (!this.onGround) events.emit('pole:release', { x: was.x, y: this.position.y, z: was.z, speed: was.speed });
+      }
+      return;
+    }
+    if (was && this.isAction('jump')) {
+      // Lâcher : petite poussée vers l'arrière, on retombe librement.
+      this.pole = null;
+      this.poleRegrip = POLE_REGRIP;
+      this.velocity.x = Math.sin(this.yaw) * 3.2;
+      this.velocity.z = Math.cos(this.yaw) * 3.2;
+      this.velocity.y = Math.min(this.velocity.y, 0);
+      events.emit('pole:release', { x: was.x, y: this.position.y, z: was.z, speed: was.speed, jump: true });
+      return;
+    }
+    this.velocity.y = slideVelocity(this.velocity.y, dt, this.sneaking);
+    // Le corps se cale derrière la barre, face à elle : tourner la tête fait tourner autour.
+    const hug = hugPoint(grip, this.yaw);
+    const k = was ? 14 : 22;
+    this.velocity.x = (hug.x - this.position.x) * k + move.x * 0.15;
+    this.velocity.z = (hug.z - this.position.z) * k + move.z * 0.15;
+    this.sprinting = false;
+    this.fallDistance = 0;
+    this.climbing = false;
+    const speed = -this.velocity.y;
+    this.pole = { x: grip.x, z: grip.z, bottom: grip.bottom, top: grip.top, speed, time: (was?.time ?? 0) + dt, braking: this.sneaking };
+    if (!was) events.emit('pole:grab', { x: grip.x, y: this.position.y, z: grip.z, speed, bottom: grip.bottom });
+  }
+
   applyPhysics(dt) {
-    if (!this.flying) {
+    if (!this.flying && !this.pole) {
       if (this.inLiquid) {
         this.velocity.y = Math.max(this.velocity.y - 6 * dt, -3.5);
       } else {
@@ -467,7 +514,14 @@ export class Player {
 
     // Dégâts de chute : 1 PV par bloc au-delà de 3 ; l'eau et le vol annulent.
     const dy = this.position.y - before.y;
-    if (this.flying || this.inLiquid || this.creative) this.fallDistance = 0;
+    if (this.flying || this.inLiquid || this.creative || this.pole) this.fallDistance = 0;
+    // Arrivée en bas de la rampe : le joueur lâche la barre et l'atterrissage a sa propre animation.
+    if (this.pole && this.onGround) {
+      const p = this.pole;
+      this.pole = null;
+      this.poleRegrip = 0.15;
+      events.emit('pole:land', { x: p.x, y: this.position.y, z: p.z, speed: p.speed, num: this.blockUnderFeet() });
+    }
     else if (dy < 0) this.fallDistance -= dy;
     if (this.onGround && !wasOnGround) {
       events.emit('player:land', { x: this.position.x, y: this.position.y, z: this.position.z,

@@ -144,6 +144,16 @@ export function connectsTo(def, n) {
   return false;
 }
 
+/** Voisins d'une rampe de fer (modèle 'pole') : rampe au-dessus, en dessous, plafond plein. */
+export const POLE = { up: 1, down: 2, ceiling: 4 };
+/** Variante du motif « metal » de chaque pièce de la rampe (shader de terrain : 16 fût, 17 manchon, 18 platine, 19 boulon, 20 bouchon). */
+export const POLE_PART = { shaft: 16, collar: 17, plate: 18, bolt: 19, cap: 20 };
+export function poleMask(get) {
+  const above = BLOCK_DEFS[get(0, 1, 0)], below = BLOCK_DEFS[get(0, -1, 0)];
+  return (above?.model === 'pole' ? POLE.up : 0) | (below?.model === 'pole' ? POLE.down : 0)
+    | (above?.fullCube && above.layer === 'opaque' ? POLE.ceiling : 0);
+}
+
 /** Masque de connexions d'un bloc à partir d'une fonction `get(dx, dy, dz) → numéro` de ses voisins. */
 export function connectionMask(def, get) {
   let m = 0;
@@ -422,6 +432,25 @@ function computeBoxes(def, conn) {
       if (st.axis === 'x') return links.map((b) => [b[1], b[0], b[2], b[4], b[3], b[5]]);
       if (st.axis === 'z') return links.map((b) => [b[0], b[2], b[1], b[3], b[5], b[4]]);
       return links;
+    }
+    case 'pole': {
+      // Rampe de fer : tube d'acier de 4 pixels. `conn` : POLE.up / POLE.down (rampe au-dessus / en
+      // dessous), POLE.ceiling (plafond plein au-dessus). Manchon d'accouplement à chaque jointure,
+      // platine boulonnée en tôle larmée au pied, platine de plafond ou bouchon poli en haut.
+      const up = conn & POLE.up, down = conn & POLE.down;
+      const out = [B(6, down ? 0 : 1, 6, 10, up || conn & POLE.ceiling ? 16 : 15, 10, 'shaft')];
+      if (down) out.push(B(5, 0, 5, 11, 2, 11, 'collar'));
+      else {
+        out.push(B(2, 0, 2, 14, 1, 14, 'plate'), B(5, 1, 5, 11, 3, 11, 'collar'));
+        for (const [bx, bz] of [[3, 3], [12, 3], [3, 12], [12, 12]]) out.push(B(bx, 1, bz, bx + 1, 1.5, bz + 1, 'bolt'));
+      }
+      if (!up) {
+        if (conn & POLE.ceiling) {
+          out.push(B(3, 15, 3, 13, 16, 13, 'plate'), B(5, 13, 5, 11, 15, 11, 'collar'));
+          for (const [bx, bz] of [[4, 4], [11, 4], [4, 11], [11, 11]]) out.push(B(bx, 14.5, bz, bx + 1, 15, bz + 1, 'bolt'));
+        } else out.push(B(5, 14, 5, 11, 15, 11, 'collar'), B(6.5, 15, 6.5, 9.5, 16, 9.5, 'cap'));
+      }
+      return out;
     }
     case 'tripwire': {
       const y = st.powered ? 1 : 1.5;
@@ -940,6 +969,13 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
           variant: (f) => (f === big || f === big + 1 ? (bars ? 1 : 0) : (bars ? 2 : 1)),
           cull: SAME_MODEL(def),
         });
+      }
+      return;
+    }
+    case 'pole': {
+      const conn = poleMask((dx, dy, dz) => at(x + dx, y + dy, z + dz));
+      for (const b of modelBoxes(def, conn)) {
+        pushBox(t, def, x, y, z, b, tint, { variant: POLE_PART[b[6]] ?? 16, color: b[6] === 'plate' || b[6] === 'collar' ? def.bottom : undefined });
       }
       return;
     }

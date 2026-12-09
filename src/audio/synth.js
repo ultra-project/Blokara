@@ -1201,3 +1201,52 @@ export function curseSound(ctx, out, t) {
   noise(ctx, t, 2.2, 'pink').connect(filter(ctx, 'bandpass', 500, 0.8)).connect(envASR(ctx, t, 0.5, 1, 0.7, 0.08)).connect(out);
   return 2.3;
 }
+
+// --- Rampes de fer (render/poleSlideFX.js) --------------------------------------------------------
+
+/** Partiels inharmoniques d'un tube d'acier frappé (rapport des modes d'une barre libre). */
+function steelRing(ctx, out, t, f0, dur, peak) {
+  for (const [r, g] of [[1, 1], [2.76, 0.55], [5.4, 0.3], [8.93, 0.16]]) {
+    const o = ctx.createOscillator();
+    o.type = 'sine';
+    o.frequency.value = f0 * r * rand(0.995, 1.005);
+    o.connect(envAD(ctx, t, 0.002, dur / Math.sqrt(r), peak * g)).connect(out);
+    o.start(t); o.stop(t + dur + 0.05);
+  }
+}
+
+/** On attrape la barre : « clang » métallique bref et sonnant. */
+export function poleGrabSound(ctx, out, t) {
+  const f0 = rand(420, 520);
+  noise(ctx, t, 0.04).connect(filter(ctx, 'highpass', 2500, 0.7)).connect(envAD(ctx, t, 0.001, 0.035, 0.5)).connect(out);
+  steelRing(ctx, out, t, f0, 0.9, 0.18);
+  return 0.95;
+}
+
+/** Frottement des mains sur l'acier : grain de chuintement qui monte avec la vitesse (crissement au freinage). */
+export function poleRubSound(ctx, out, t, p = {}) {
+  const s = Math.min(1, (p.speed ?? 6) / 14);
+  const dur = rand(0.09, 0.13);
+  const bp = filter(ctx, 'bandpass', (p.braking ? 5200 : 2400 + 3400 * s) * rand(0.92, 1.08), p.braking ? 9 : 2.5);
+  noise(ctx, t, dur + 0.02).connect(bp).connect(envASR(ctx, t, 0.02, dur - 0.05, 0.04, (p.braking ? 0.24 : 0.1) + 0.12 * s)).connect(out);
+  if (p.braking) {
+    // Crissement : une note aiguë qui grince un peu.
+    sweepOsc(ctx, t, 'sawtooth', rand(1900, 2300), rand(1800, 2200), dur).connect(filter(ctx, 'bandpass', 2100, 6))
+      .connect(envASR(ctx, t, 0.02, dur - 0.05, 0.03, 0.05)).connect(out);
+  }
+  return dur + 0.05;
+}
+
+/** Arrivée en bas : choc sourd des pieds, le tube qui résonne, petite pluie d'étincelles. */
+export function poleLandSound(ctx, out, t, p = {}) {
+  const s = Math.min(1, (p.speed ?? 10) / 14);
+  const lp = filter(ctx, 'lowpass', 600, 0.8);
+  noise(ctx, t, 0.3, 'brown').connect(lp).connect(envAD(ctx, t, 0.003, 0.25, 0.9 * (0.4 + s))).connect(out);
+  sweepOsc(ctx, t, 'sine', 120, 45, 0.3).connect(envAD(ctx, t, 0.003, 0.28, 0.6 * s)).connect(out);
+  steelRing(ctx, out, t + 0.005, rand(300, 360), 1.4, 0.14 * (0.5 + s));
+  for (let i = 0; i < 6; i++) {
+    const tt = t + 0.05 + Math.random() * 0.35;
+    noise(ctx, tt, 0.02).connect(filter(ctx, 'bandpass', rand(5000, 8000), 4)).connect(envAD(ctx, tt, 0.001, 0.02, 0.12)).connect(out);
+  }
+  return 1.5;
+}

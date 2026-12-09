@@ -35,6 +35,7 @@ import { events } from './events.js';
 import { initAudioAndParticles } from './audio/index.js';
 import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.js';
 import { ChestAnimations, bindChestAnimations } from './render/chestAnimations.js';
+import { PoleSlideFX } from './render/poleSlideFX.js';
 import { BlockDecor } from './render/blockDecor.js';
 import { SignEditor } from './ui/SignEditor.js';
 import { NameTagEditor } from './ui/NameTagEditor.js';
@@ -308,6 +309,8 @@ bindEnchantTables(events, enchantTables);
 // Coffres qui s'ouvrent vus de l'extérieur (render/chestAnimations.js) ; la fouille du joueur est dans PlayerView.js.
 const chestAnims = new ChestAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindChestAnimations(events, chestAnims);
+// Rampes de fer : étincelles, acier chauffé, souffle et onde de choc à l'arrivée (render/poleSlideFX.js).
+const poleFX = new PoleSlideFX({ scene, events, player, world: () => player.world ?? world, firstPerson: () => view.firstPerson });
 // Texte des pancartes, objets des cadres et des étagères, tableaux (render/blockDecor.js).
 const blockDecor = new BlockDecor({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities });
 const signEditor = new SignEditor();
@@ -814,6 +817,7 @@ function frame() {
   enchantTables.update(dt);
   updateGlint(elapsed);
   chestAnims.update(dt);
+  poleFX.update(dt);
   throwables.update(dt);
   leashes.update();
   blockDecor.update(dt, player.position);
@@ -954,4 +958,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chestAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, chestAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

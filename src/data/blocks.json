@@ -20107,6 +20107,26 @@
    }
   },
   {
+   "id": "blokara:rampe_fer",
+   "key": "rampe_fer",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 5,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": "bois",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c9ced4",
+    "side": "#b4bac2",
+    "bottom": "#8f959c"
+   },
+   "model": "pole",
+   "collision": false,
+   "slidePole": true
+  },
+  {
    "id": "blokara:bloc_cuivre_cire",
    "key": "bloc_cuivre_cire",
    "pattern": "metal",
