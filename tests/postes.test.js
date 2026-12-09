@@ -375,3 +375,38 @@ test('conduit : cage de laiton, coins de nacre et cœur, dessinés par le shader
   const kind = STATION_MODELS.conduit.kind;
   for (let i = 0; i < m.info.length; i += 3) assert.equal(Math.floor((Math.floor(m.info[i] / 64) - STATION_VARIANT) / 16), kind);
 });
+
+// --- Lot 7 : pancartes, cadres, ruche -----------------------------------------------------------------
+
+test('pancartes : la face avant reste là où le texte se pose ; pièces dans le bloc', () => {
+  const sign = BLOCK_DEFS[withState(BLOCK.PANCARTE_CHENE, { facing: 'n', mur: false })];
+  const wall = BLOCK_DEFS[withState(BLOCK.PANCARTE_CHENE, { facing: 'n', mur: true })];
+  const hang = BLOCK_DEFS[withState(BLOCK.PANCARTE_SUSPENDUE_CHENE, { facing: 'n' })];
+  const front = (def, name) => Math.min(...modelBoxes(def).filter((b) => b[6] === name).map((b) => b[2]));
+  assert.equal(front(sign, 'sboard'), 7.25 / 16);
+  assert.equal(front(wall, 'sboard'), 14.5 / 16);
+  assert.equal(front(hang, 'shang'), 7.25 / 16);
+  for (const def of [sign, wall, hang]) for (const b of modelBoxes(def)) for (let i = 0; i < 6; i++) assert.ok(b[i] >= 0 && b[i] <= 1, `${def.key} ${b[6]}`);
+  assert.ok(mesh(hang.num).idx.length > 0);
+});
+
+test('cadre : moulure en relief autour du creux où se pose l\'objet', () => {
+  const def = BLOCK_DEFS[withState(BLOCK.CADRE, { facing: 'n' })];
+  const boxes = modelBoxes(def);
+  assert.equal(boxes.filter((b) => b[6] === 'fwood').length, 4);
+  // Collé au mur (z = 1), l'objet se pose devant le feutre, dans l'épaisseur de la moulure.
+  assert.equal(Math.max(...boxes.map((b) => b[5])), 1);
+  const back = boxes.find((b) => b[6] === 'fback');
+  const item = 15 / 16 - 0.02; // render/blockDecor.js (frontOf, cadre)
+  assert.ok(item < back[2] && item > Math.min(...boxes.map((b) => b[2])));
+});
+
+test('ruche : modèle 3D orienté (hausses, toit, plateau d\'envol), plus un cube texturé', () => {
+  for (const f of ['n', 'e', 's', 'w']) {
+    const def = BLOCK_DEFS[withState(BLOCK.RUCHE, { facing: f })];
+    assert.equal(def.model, 'beehive');
+    const names = new Set(modelBoxes(def).map((b) => b[6]));
+    for (const n of ['hbox', 'hbox2', 'hroof', 'hboard', 'hleg']) assert.ok(names.has(n), `${f} ${n}`);
+    assert.ok(mesh(def.num).idx.length > 0);
+  }
+});

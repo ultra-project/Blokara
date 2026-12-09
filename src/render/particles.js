@@ -2100,6 +2100,17 @@ export class ParticleSystem {
       }
       const furn = around.furnaceCount ?? 0, U = around.furnaces;
       for (let i = 0; i < furn; i++) this.furnaceTick(U[i * 5], U[i * 5 + 1], U[i * 5 + 2], U[i * 5 + 3], U[i * 5 + 4], dt);
+      // Ruches : des abeilles (pixels jaunes et noirs) volettent devant le trou de vol.
+      const hn = around.hiveCount ?? 0, Hv = around.hives;
+      for (let i = 0; i < hn; i++) {
+        if (Math.random() > dt * 2.5) continue;
+        const f = Hv[i * 4 + 3], dx = f === 1 ? 1 : f === 3 ? -1 : 0, dz = f === 0 ? -1 : f === 2 ? 1 : 0;
+        const x = Hv[i * 4] + dx * 0.55 + rnd(-0.3, 0.3), y = Hv[i * 4 + 1] + rnd(0.2, 0.6), z = Hv[i * 4 + 2] + dz * 0.55 + rnd(-0.3, 0.3);
+        const a = Math.random() * Math.PI * 2, sp = rnd(0.4, 0.9), vy = rnd(-0.2, 0.4), life = rnd(0.6, 1.1);
+        const vx = Math.cos(a) * sp + dx * 0.4, vz = Math.sin(a) * sp + dz * 0.4;
+        this.pool.spawn(x, y, z, vx, vy, vz, life, 0.045, 0.98, 0.78, 0.12, 1, SHAPE.SQUARE, 0, 0, FLAG.FADE);
+        this.pool.spawn(x - vx * 0.03, y - vy * 0.03, z - vz * 0.03, vx, vy, vz, life, 0.035, 0.08, 0.06, 0.04, 1, SHAPE.SQUARE, 0, 0, FLAG.FADE);
+      }
       // Conduits : des lucioles carrées bleu-vert et dorées naissent autour et plongent dans le cœur.
       const cn = around.conduitCount ?? 0, C = around.conduits;
       for (let i = 0; i < cn; i++) {

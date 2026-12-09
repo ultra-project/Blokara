@@ -170,8 +170,18 @@ const GLSL_FRAG_COMMON = /* glsl */ `
    * Pixel transparent d'un motif « cutout » ? (même test pour le rendu et pour les ombres)
    * face : type de face (0..3), variant : variante (voir l'en-tête).
    */
+  /** Feu de camp : hauteur (pixels au-dessus des bûches) de chaque colonne des langues de flamme. */
+  float campFlameH(float c) {
+    return c < 0.5 ? 5.0 : c < 1.5 ? 9.0 : c < 2.5 ? 7.0 : c < 3.5 ? 11.0 : c < 4.5 ? 12.0 : c < 5.5 ? 8.0 : c < 6.5 ? 10.0 : 4.0;
+  }
   bool patternHole(float pat, float variant, float face, vec3 wpos, vec3 n) {
-    if (face > 2.5) return false;
+    if (face > 2.5) {
+      // Flammes du feu de camp (variantes 12 et 13) : langues découpées.
+      if (face > 3.5 || variant < 11.5 || variant > 13.5) return false;
+      vec2 fp = floor(fract(facePlane(wpos - n * 0.01, n)) * 16.0);
+      float c = fp.x - 4.0;
+      return c < 0.0 || c > 7.0 || fp.y - 1.0 >= campFlameH(c);
+    }
     vec2 plane = facePlane(wpos - n * 0.01, n);
     vec2 p = floor(fract(plane) * 16.0);
     if (pat == P_LEAVES) return hash21(floor(plane * 16.0) / 16.0 + 31.7) > 0.84;
@@ -1561,6 +1571,75 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             return c;
           }
 
+          if (kind == 17.0) {
+            // Ruche : hausses de cèdre (poignées creusées, joint de cire, coulures de miel), trou de vol,
+            // plateau et pieds de bois grisé, toit de tôle galvanisée.
+            vec3 cedar = vec3(0.62, 0.42, 0.22), grey = vec3(0.42, 0.34, 0.26);
+            float grain = valueNoise(vec2(x * 0.18, y * 1.4) + cell * 2.2);
+            if (role == 0.0) return grey * (0.75 + 0.4 * grain) * (top ? 1.1 : 1.0);
+            if (role == 3.0) {
+              vec3 c = vec3(0.6, 0.62, 0.64) * (0.8 + 0.3 * valueNoise(p * 0.6 + cell * 3.0));
+              if (hash21(p + cell * 4.0) > 0.92) c *= 1.25;                // fleurs de zinc
+              if (valueNoise(p * 0.4 + cell * 5.0) > 0.78) c = mix(c, vec3(0.55, 0.3, 0.14), 0.6); // rouille
+              if (side && y == 13.0) c *= 0.7;
+              return c;
+            }
+            vec3 c = cedar * (0.75 + 0.45 * grain);
+            if (top || bottom) return c * 0.8;
+            if (mod(y, 5.0) == 2.0) c *= 0.8;                                 // joints des planches
+            if (y == 8.0 || y == 3.0) c *= 0.6;                               // joint entre les hausses
+            float lx = x;
+            // Coulures de miel sous le joint.
+            float drip = hash21(vec2(lx, 3.0) + cell * 1.9);
+            if (y < 8.0 && y >= 8.0 - floor((drip - 0.86) * 20.0) && drip > 0.86) return vec3(0.78, 0.45, 0.06) * (1.0 + 0.15 * (8.0 - y));
+            bool handle = lx >= 5.0 && lx <= 10.0 && (y == 5.0 || y == 10.0);
+            if (handle && (role == 1.0 || role == 4.0)) return c * 0.35;      // poignée creusée
+            if (role == 2.0 && y == 3.0 && lx >= 4.0 && lx <= 11.0) return vec3(0.05, 0.035, 0.02); // trou de vol
+            if (role == 2.0 && y == 4.0 && lx >= 4.0 && lx <= 11.0) return c * 0.6 + vec3(0.25, 0.15, 0.0) * hash21(p + cell); // cire au bord
+            return c;
+          }
+
+          if (kind == 18.0) {
+            // Pancartes et cadres : bois de l'essence (couleur du bloc), fil le long des lattes, chanfreins,
+            // clous ; fer forgé ; feutre ; moulure dorée du cadre luisant.
+            float grain = valueNoise(vec2(x * 0.15, y * 1.3) + cell * 1.7) * 0.6 + hash21(vec2(x * 0.25, y) + cell) * 0.4;
+            if (role == 0.0 || role == 4.0) {
+              vec3 c = base * (0.72 + 0.45 * grain);
+              float ly = mod(y, 4.0);
+              if (!top && !bottom && (ly == 0.0 || ly == 3.0)) c *= ly == 0.0 ? 0.72 : 1.12; // chanfrein de la latte
+              if (!top && !bottom && ly == 1.0 && (x == 1.0 || x == 14.0)) return vec3(0.26, 0.26, 0.28) * (hash21(p + cell) > 0.5 ? 1.5 : 1.0); // clous
+              if (role == 4.0) {
+                if (!top && !bottom && (x <= 2.0 || x >= 13.0) && (y <= 1.0 || y >= 8.0)) return vec3(0.22, 0.22, 0.25) * (mod(x + y, 2.0) == 0.0 ? 1.4 : 1.0); // coins ferrés
+                if (!top && !bottom && (y == 0.0 || y == 9.0)) c *= 0.7;
+              }
+              if (valueNoise(p * 0.3 + cell * 6.0) > 0.75) c *= 0.8; // usure, eau
+              return c;
+            }
+            if (role == 1.0) {
+              vec3 c = base * (0.7 + 0.45 * valueNoise(vec2(x * 1.3, y * 0.15) + cell * 2.5));
+              if (top) c *= 1.1;
+              if (y < 2.0) c *= 0.55 + 0.2 * y;                               // pied en terre
+              return c;
+            }
+            if (role == 2.0 || role == 3.0) {
+              vec3 iron = vec3(0.25, 0.25, 0.28) * (0.8 + 0.4 * hash21(p + cell * 3.0));
+              if (role == 3.0 && mod(y, 2.0) == 0.0) iron *= 1.35;
+              return top ? iron * 1.3 : iron;
+            }
+            // Moulure du cadre : profil en doucine, plus clair sur l'arête, ombre vers le creux.
+            float e = min(min(x - 2.0, 13.0 - x), min(y - 2.0, 13.0 - y));
+            if (role == 6.0) return vec3(0.32, 0.1, 0.12) * (0.75 + 0.4 * valueNoise(p * 1.3 + cell)); // feutre
+            float prof = e <= 0.0 ? 0.7 : e == 1.0 ? 1.2 : 0.85;
+            if (role == 7.0) {
+              vec3 gold = vec3(0.95, 0.74, 0.28);
+              vec3 c = gold * prof * (0.85 + 0.3 * hash21(p + cell * 2.0));
+              if (mod(x + y, 3.0) == 0.0 && e == 1.0) c *= 1.25;               // perles de la moulure
+              stationGlow = 0.25;
+              return c;
+            }
+            return base * prof * (0.8 + 0.35 * grain);
+          }
+
           // Métier à tisser.
           vec3 oakL = vec3(0.56, 0.39, 0.22);
           vec3 wool0 = vec3(0.72, 0.18, 0.16), wool1 = vec3(0.2, 0.38, 0.62), wool2 = vec3(0.92, 0.86, 0.66);
@@ -2694,6 +2773,14 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             // Variante 7 (voltite : fil, plots du répéteur, torche) : lueur de la couleur du sommet.
             vec3 vc = col;
             col = bVar == 7.0 ? col * (0.92 + 0.08 * flick) : mix(vec3(1.0, 0.45, 0.08), vec3(1.0, 0.86, 0.4), grain) * flick;
+            if (bVar >= 11.5 && bVar <= 13.5) {
+              // Feu de camp : chaque langue monte du blanc-jaune au rouge, ondule et crépite.
+              float c = clamp(p.x - 4.0, 0.0, 7.0);
+              float k = clamp((p.y - 1.0) / campFlameH(c) + 0.14 * sin(uTime * 9.0 + c * 1.7) * sin(uTime * 5.3 + c), 0.0, 1.0);
+              float tw = hash21(p + cell * 2.9 + floor(uTime * 10.0));
+              vec3 fc = k < 0.3 ? vec3(1.0, 0.78, 0.32) : k < 0.55 ? vec3(1.0, 0.52, 0.1) : k < 0.8 ? vec3(0.95, 0.3, 0.04) : vec3(0.7, 0.12, 0.02);
+              col = (bVar < 12.5 ? fc : vc * (1.1 - 0.6 * k) + (k < 0.3 ? 0.08 : 0.0)) * (0.8 + 0.35 * tw) * 0.6;
+            }
             if (bVar >= 7.5 && bVar <= 11.5) {
               // Flamme de torche : cœur blanc-jaune, orange, pointe rouge ; les pixels crépitent. Variantes
               // 8 et 9 (orange), 10 et 11 (couleur du sommet : cuivre, âmes, voltite) ; 9 et 11 au mur (+3 px).

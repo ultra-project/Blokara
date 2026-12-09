@@ -5,12 +5,13 @@
 // quelques blocs par image (un tour complet en moins d'une seconde), ce qui ne coûte presque rien.
 // Logique pure (le monde est injecté) : testée dans tests/audio.test.js.
 
-const KIND_TORCH = 1, KIND_LAVA = 2, KIND_LEAVES = 3, KIND_FIRE = 4, KIND_SOUL_FIRE = 5, KIND_FURNACE = 6, KIND_CONDUIT = 7;
+const KIND_TORCH = 1, KIND_LAVA = 2, KIND_LEAVES = 3, KIND_FIRE = 4, KIND_SOUL_FIRE = 5, KIND_FURNACE = 6, KIND_CONDUIT = 7, KIND_HIVE = 8;
 export const MAX_TORCHES = 24;
 export const MAX_FIRES = 40;
 export const MAX_LAVA_TOPS = 32;
 export const MAX_FURNACES = 12;
 export const MAX_CONDUITS = 8;
+export const MAX_HIVES = 8;
 const FURNACE_KIND = { fourneau: 0, haut_fourneau: 1, fumoir: 2 };
 const FACING_INDEX = { n: 0, e: 1, s: 2, w: 3 };
 
@@ -24,6 +25,7 @@ export function buildKindTable(blockDefs) {
     else if (def.pattern === 'fire') kinds[i] = def.key === 'feu_ames' ? KIND_SOUL_FIRE : KIND_FIRE;
     else if (def.pattern === 'furnace' && def.state?.lit === true) kinds[i] = KIND_FURNACE;
     else if (def.model === 'conduit') kinds[i] = KIND_CONDUIT;
+    else if (def.model === 'beehive') kinds[i] = KIND_HIVE;
   });
   return kinds;
 }
@@ -64,6 +66,8 @@ export class Surroundings {
     this.furnaceCount = 0;
     this.conduits = new Float32Array(MAX_CONDUITS * 3);  // centres des conduits (lucioles qui y plongent)
     this.conduitCount = 0;
+    this.hives = new Float32Array(MAX_HIVES * 4);        // (x, y, z, façade 0..3 = n e s w) des ruches
+    this.hiveCount = 0;
     this.blockDefs = blockDefs;
     // État courant (mis à jour par updateContext).
     this.exposure = 1;       // lumière du ciel à la tête, 0..1
@@ -78,7 +82,7 @@ export class Surroundings {
       torches: new Float32Array(MAX_TORCHES * 3), torchCount: 0, lavaCount: 0, lava: { x: 0, y: 0, z: 0, d2: Infinity }, leaves: 0,
       fires: new Float32Array(MAX_FIRES * 4), fireCount: 0, fire: { x: 0, y: 0, z: 0, d2: Infinity },
       lavaTops: new Float32Array(MAX_LAVA_TOPS * 3), lavaTopCount: 0, furnaces: new Float32Array(MAX_FURNACES * 5), furnaceCount: 0,
-      conduits: new Float32Array(MAX_CONDUITS * 3), conduitCount: 0,
+      conduits: new Float32Array(MAX_CONDUITS * 3), conduitCount: 0, hives: new Float32Array(MAX_HIVES * 4), hiveCount: 0,
     };
     this.contextTimer = 0;
     this.passes = 0;
@@ -92,7 +96,7 @@ export class Surroundings {
       if (this.cursor === 0) {
         this.origin.x = Math.floor(p.x); this.origin.y = Math.floor(p.y); this.origin.z = Math.floor(p.z);
         pending.torchCount = 0; pending.lavaCount = 0; pending.leaves = 0; pending.lava.d2 = Infinity;
-        pending.fireCount = 0; pending.fire.d2 = Infinity; pending.lavaTopCount = 0; pending.furnaceCount = 0; pending.conduitCount = 0;
+        pending.fireCount = 0; pending.fire.d2 = Infinity; pending.lavaTopCount = 0; pending.furnaceCount = 0; pending.conduitCount = 0; pending.hiveCount = 0;
       }
       const i = this.cursor;
       const lx = i % side, lz = Math.floor(i / side) % side, ly = Math.floor(i / (side * side));
@@ -123,6 +127,9 @@ export class Surroundings {
         const dx = x + 0.5 - p.x, dy = y + 0.5 - p.y, dz = z + 0.5 - p.z;
         const d2 = dx * dx + dy * dy + dz * dz;
         if (d2 < pending.fire.d2) { pending.fire.d2 = d2; pending.fire.x = x + 0.5; pending.fire.y = y + 0.5; pending.fire.z = z + 0.5; }
+      } else if (kind === KIND_HIVE && pending.hiveCount < MAX_HIVES) {
+        const k = pending.hiveCount++ * 4;
+        pending.hives[k] = x + 0.5; pending.hives[k + 1] = y; pending.hives[k + 2] = z + 0.5; pending.hives[k + 3] = FACING_INDEX[this.blockDefs[num].state.facing] ?? 0;
       } else if (kind === KIND_CONDUIT && pending.conduitCount < MAX_CONDUITS) {
         const k = pending.conduitCount++ * 3;
         pending.conduits[k] = x + 0.5; pending.conduits[k + 1] = y + 0.5; pending.conduits[k + 2] = z + 0.5;
@@ -141,7 +148,7 @@ export class Surroundings {
         this.leaves = pending.leaves;
         this.lava.x = pending.lava.x; this.lava.y = pending.lava.y; this.lava.z = pending.lava.z;
         this.lava.distance = Math.sqrt(pending.lava.d2);
-        for (const [list, count] of [['fires', 'fireCount'], ['lavaTops', 'lavaTopCount'], ['furnaces', 'furnaceCount'], ['conduits', 'conduitCount']]) {
+        for (const [list, count] of [['fires', 'fireCount'], ['lavaTops', 'lavaTopCount'], ['furnaces', 'furnaceCount'], ['conduits', 'conduitCount'], ['hives', 'hiveCount']]) {
           const sw = this[list]; this[list] = pending[list]; pending[list] = sw;
           this[count] = pending[count];
         }
