@@ -3097,6 +3097,309 @@
     "shape": "ingot",
     "color": "#d86a28"
    }
+  },
+  {
+   "key": "disque_aube",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "jour",
+    "seed": 1101,
+    "title": "Aube"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#f0b860"
+   }
+  },
+  {
+   "key": "disque_braise",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "vif",
+    "seed": 1102,
+    "title": "Braise"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#d8502a"
+   }
+  },
+  {
+   "key": "disque_cascade",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "jour",
+    "seed": 1103,
+    "title": "Cascade"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#4aa0d8"
+   }
+  },
+  {
+   "key": "disque_crepuscule",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "nuit",
+    "seed": 1104,
+    "title": "Crépuscule"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#8a5ac0"
+   }
+  },
+  {
+   "key": "disque_dune",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "vif",
+    "seed": 1105,
+    "title": "Dune"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#e0c070"
+   }
+  },
+  {
+   "key": "disque_echo",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "grotte",
+    "seed": 1106,
+    "title": "Écho"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#3a8a9a"
+   }
+  },
+  {
+   "key": "disque_ecume",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "songe",
+    "seed": 1107,
+    "title": "Écume"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#b8e0e8"
+   }
+  },
+  {
+   "key": "disque_eclipse",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "nuit",
+    "seed": 1108,
+    "title": "Éclipse"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#2a2a3a"
+   }
+  },
+  {
+   "key": "disque_givre",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "songe",
+    "seed": 1109,
+    "title": "Givre"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#d0e8f8"
+   }
+  },
+  {
+   "key": "disque_horizon",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "jour",
+    "seed": 1110,
+    "title": "Horizon"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#e89060"
+   }
+  },
+  {
+   "key": "disque_lucioles",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "nuit",
+    "seed": 1111,
+    "title": "Lucioles"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#c8e040"
+   }
+  },
+  {
+   "key": "disque_marees",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "songe",
+    "seed": 1112,
+    "title": "Marées"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#2a6aa8"
+   }
+  },
+  {
+   "key": "disque_meandres",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "grotte",
+    "seed": 1113,
+    "title": "Méandres"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#6a9a4a"
+   }
+  },
+  {
+   "key": "disque_nebuleuse",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "songe",
+    "seed": 1114,
+    "title": "Nébuleuse"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#c05ab0"
+   }
+  },
+  {
+   "key": "disque_orage",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "vif",
+    "seed": 1115,
+    "title": "Orage"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#5a6a7a"
+   }
+  },
+  {
+   "key": "disque_pollen",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "jour",
+    "seed": 1116,
+    "title": "Pollen"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#f0d838"
+   }
+  },
+  {
+   "key": "disque_rosee",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "jour",
+    "seed": 1117,
+    "title": "Rosée"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#8ad0a0"
+   }
+  },
+  {
+   "key": "disque_sillage",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "vif",
+    "seed": 1118,
+    "title": "Sillage"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#e0e0e0"
+   }
+  },
+  {
+   "key": "disque_vertige",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "grotte",
+    "seed": 1119,
+    "title": "Vertige"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#a03a3a"
+   }
+  },
+  {
+   "key": "disque_zephyr",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "jour",
+    "seed": 1120,
+    "title": "Zéphyr"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#a8d8f0"
+   }
+  },
+  {
+   "key": "disque_eclats",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "mood": "grotte",
+    "seed": 1121,
+    "title": "Éclats"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#6a7a6a"
+   }
+  },
+  {
+   "key": "fragment_disque",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "disc_fragment",
+    "color": "#3a3a40"
+   }
   }
  ]
 }

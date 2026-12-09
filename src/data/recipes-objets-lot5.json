@@ -1,0 +1,23 @@
+{
+ "_comment": "Recettes du lot 5a : disque assemblé à partir de fragments.",
+ "tags": {},
+ "shaped": [
+  {
+   "pattern": [
+    "FFF",
+    "FFF",
+    "FFF"
+   ],
+   "key": {
+    "F": "fragment_disque"
+   },
+   "result": {
+    "id": "disque_eclats",
+    "count": 1
+   }
+  }
+ ],
+ "shapeless": [],
+ "smelting": [],
+ "fuels": {}
+}

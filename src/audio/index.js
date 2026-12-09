@@ -9,6 +9,7 @@
 // Le contexte audio démarre au premier clic ou à la première touche (politique des navigateurs).
 import * as THREE from 'three';
 import { BLOCK_DEFS } from '../world/blocks.js';
+import { ITEMS } from '../items/items.js';
 import { AudioEngine } from './AudioEngine.js';
 import { Ambience } from './ambience.js';
 import { MusicDirector } from './music.js';
@@ -40,7 +41,23 @@ export function initAudioAndParticles({ events, scene, camera, player, cycle, wo
   const music = new MusicDirector(engine);
   const particles = new ParticleSystem({ scene, world, cycle, capacity: maxParticles });
 
+  // Tourne-disque : le disque inséré joue son morceau (composé d'après son ambiance et sa graine).
+  let jukebox = null; // { x, y, z } du tourne-disque qui joue
+  const onJukeboxPlay = ({ x, y, z, id }) => {
+    const disc = ITEMS[id]?.disc;
+    if (!disc) return;
+    jukebox = { x, y, z };
+    music.play(disc.mood, disc.seed);
+  };
+  const onJukeboxStop = ({ x, y, z }) => {
+    if (!jukebox || jukebox.x !== x || jukebox.y !== y || jukebox.z !== z) return;
+    jukebox = null;
+    music.stop(1);
+  };
   const unbind = [
+    events.on('jukebox:play', onJukeboxPlay),
+    events.on('jukebox:stop', onJukeboxStop),
+    events.on('block:break', onJukeboxStop), // tourne-disque cassé : la musique s'arrête
     bindSoundEvents(events, engine, buildMaterialTable(BLOCK_DEFS)),
     bindParticleEvents(events, particles, { camera, player }),
   ];
