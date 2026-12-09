@@ -362,6 +362,13 @@ export const MASKS_OBJETS = {
     '....oDDhhDDoo...', '.....ooDDoooDo..', '.......oo..oDo..', '............o...',
   ],
   // Poche d'encre luisante : la même poche, constellée de points lumineux (p) et d'un halo (P) autour.
+  // Œil d'araignée fermenté : l'œil (h) tourné, pupille sombre (k), coiffé d'un champignon brun (p/P), grains de sucre (w).
+  fermented_eye: [
+    '................', '.........oooo...', '........oPppPo..', '.......oPpwpppo.',
+    '.......oPPPPPPo.', '....ooooo.ww.o..', '...oHHhhhoww....', '..oHhhwhhhDo....',
+    '..oHhkkkhhhDo...', '.oHhkkkkkhhDo...', '.oHhkkkkhhwDo...', '.ohhhkkhhhhDo...',
+    '..ohwhhhhhDDo...', '...oDhhhDDDo....', '....ooDDDoo.....', '......ooo.......',
+  ],
   glow_ink_sac: [
     '...........p....', '..p.............', '.......oo.....P.', '......oHDo......',
     '.....oDDDDo.....', '....oHhphhDo....', '...oHhbhhhpDo...', '..oHhphhhPhhDo..',

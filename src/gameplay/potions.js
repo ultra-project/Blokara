@@ -12,7 +12,6 @@ export const DRINK_TIME = 1.6;
 
 /** Infusions : potion de départ → ingrédient → potion obtenue. */
 export const BREWING = {
-  fiole_eau: { verrue_ardente: 'potion_etrange' },
   potion_etrange: {
     pasteque_scintillante: 'potion_soin',
     larme_spectre: 'potion_regeneration',
@@ -23,7 +22,10 @@ export const BREWING = {
     carotte_doree: 'potion_vision_nocturne',
     patte_lapin: 'potion_saut',
     oeil_araignee: 'potion_poison',
+    oeil_araignee_fermente: 'potion_faiblesse',
   },
+  // L'œil fermenté se passe de base : versé dans une fiole d'eau, il donne directement la faiblesse.
+  fiole_eau: { verrue_ardente: 'potion_etrange', oeil_araignee_fermente: 'potion_faiblesse' },
 };
 
 /**
@@ -109,6 +111,7 @@ export const EFFECT_INFO = {
   vision_nocturne: { name: 'Vision nocturne', color: '#5a6ae0' },
   saut: { name: 'Saut', color: '#5ae07a' },
   poison: { name: 'Poison', color: '#6a9a2a' },
+  faiblesse: { name: 'Faiblesse', color: '#4a4e4a' },
   faim: { name: 'Faim', color: '#8a6a3a' },
   lenteur: { name: 'Lenteur', color: '#8aa0b8' },
   repos: { name: 'Bien reposé', color: '#f0d27a' },
@@ -133,6 +136,7 @@ export function drinkMessage(id) {
   return `${EFFECT_INFO[e.type]?.name ?? e.type} · ${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 }
 
+/** Bonus de dégâts au corps à corps : Force +3, Faiblesse -4 (les coups ne descendent jamais sous zéro). */
 export function strengthBonus(vitals) {
-  return vitals.hasEffect?.('force') ? 3 : 0;
+  return (vitals.hasEffect?.('force') ? 3 : 0) - (vitals.hasEffect?.('faiblesse') ? 4 : 0);
 }

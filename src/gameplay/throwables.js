@@ -135,6 +135,8 @@ export class Throwables {
     const t = p.effect.type;
     if (t === 'soin') m.hp = Math.min(m.maxHp, m.hp + (p.effect.amount ?? 4));
     else if (t === 'poison') m.damage?.(Math.min(Math.max(0, m.hp - 1), 4));
+    // Les autres effets s'installent sur la créature (faiblesse du villageois zombie à guérir, rapidité…).
+    if (t !== 'soin' && t !== 'poison') m.applyEffect?.(p.effect, p.color ?? 0xffffff);
   }
 
   // --- Fusées -----------------------------------------------------------------------------------------------
@@ -181,6 +183,12 @@ export class Throwables {
         if (q && !pl.dead && pl.vitals && Math.hypot(q.x - c.x, q.z - c.z) < c.radius && Math.abs(q.y - c.y) < 2) {
           const e = c.effect;
           pl.vitals.addEffect(e.type, Math.max(2, Math.round((e.seconds ?? 0) / 4)), { amount: Math.max(1, Math.round((e.amount ?? 0) / 4)) });
+        }
+        // Les créatures dans le nuage prennent aussi l'effet (faiblesse d'un villageois zombie à guérir…).
+        if (c.effect.type !== 'soin' && c.effect.type !== 'poison') {
+          for (const m of this.entities?.mobs ?? []) {
+            if (m.alive && Math.hypot(m.position.x - c.x, m.position.z - c.z) < c.radius && Math.abs(m.position.y - c.y) < 2) m.applyEffect?.(c.effect, c.color);
+          }
         }
       }
     }

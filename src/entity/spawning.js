@@ -109,17 +109,21 @@ export function shouldDespawnHostile(dist, rng = Math.random) {
 // Les villageois n'apparaissent que par `entities.spawnVillagers` (villages).
 const FARM = [['vache', 3], ['mouton', 3], ['cochon', 2], ['poulet', 2]];
 const FISH = [['poisson', 4], ['calmar', 1]];
-const HOSTILES_DEFAULT = [['zombie', 35], ['squelette', 25], ['araignee', 22], ['rampeur', 18]];
+const HOSTILES_DEFAULT = [['zombie', 35], ['squelette', 25], ['araignee', 22], ['rampeur', 18], ['villageois_zombie', 3]];
+// Sous terre s'y ajoutent l'araignée venimeuse et le lépisme.
+const HOSTILES_UNDERGROUND = [...HOSTILES_DEFAULT, ['araignee_venimeuse', 7], ['lepisme', 3]];
+// Chevaux morts-vivants : ils sortent de terre la nuit dans les grandes étendues.
+const UNDEAD_HORSES = [['cheval_squelette', 1.5], ['cheval_zombie', 1]];
 // En surface s'y ajoutent le rôdeur d'ombre et l'engoulevent de nuit (jamais sous terre).
 const NIGHT = [['rodeur', 6], ['engoulevent', 4]];
 const HOSTILES_SURFACE = [...HOSTILES_DEFAULT, ...NIGHT];
 // Variantes de biome : momie au désert, noyé sur les rives, squelette givré dans le froid, herboriste au
 // marais, brigands sur les grandes étendues.
-const DESERT_HOSTILES = [['momie', 32], ['zombie', 5], ['squelette', 25], ['araignee', 22], ['rampeur', 18], ...NIGHT];
+const DESERT_HOSTILES = [['momie', 32], ['zombie', 5], ['squelette', 10], ['squelette_sables', 16], ['araignee', 22], ['rampeur', 18], ['dromadaire_momie', 2], ...NIGHT];
 const SHORE_HOSTILES = [['noye', 25], ['zombie', 12], ['squelette', 25], ['araignee', 20], ['rampeur', 18], ...NIGHT];
 const COLD_HOSTILES = [['zombie', 30], ['squelette_givre', 22], ['squelette', 5], ['araignee', 20], ['rampeur', 18], ...NIGHT];
-const OPEN_HOSTILES = [...HOSTILES_SURFACE, ['brigand', 7]];
-const SWAMP_HOSTILES = [['zombie', 30], ['noye', 8], ['squelette', 22], ['araignee', 20], ['rampeur', 15], ['herboriste', 9], ...NIGHT];
+const OPEN_HOSTILES = [...HOSTILES_SURFACE, ['brigand', 7], ...UNDEAD_HORSES];
+const SWAMP_HOSTILES = [['zombie', 30], ['noye', 8], ['squelette', 8], ['squelette_marais', 16], ['araignee', 20], ['rampeur', 15], ['herboriste', 9], ...NIGHT];
 
 export const BIOME_SPAWNS = {
   ocean: { passive: [], water: [['poisson', 4], ['calmar', 2], ['poisson_tropical', 2], ['poisson_globe', 0.6], ['saumon', 0.6], ['dauphin', 1], ['raie', 0.6], ['meduse', 0.8], ['pieuvre', 0.6], ['hippocampe', 0.5], ['requin', 0.3], ['orque', 0.2]], hostile: SHORE_HOSTILES },
@@ -187,7 +191,7 @@ export function pickHostileType(biome, y, rng = Math.random, underground = y < S
   const spawns = biomeSpawns(biome);
   if (y < SLIME_MAX_Y) { if (rng() < 0.22) return 'slime'; }
   else if (!underground && spawns.slimes && rng() < 0.4) return 'slime';
-  return weighted(underground ? HOSTILES_DEFAULT : spawns.hostile ?? HOSTILES_SURFACE, rng);
+  return weighted(underground ? HOSTILES_UNDERGROUND : spawns.hostile ?? HOSTILES_SURFACE, rng);
 }
 
 /** Taille d'un groupe à l'apparition : [min, max]. */
@@ -208,6 +212,9 @@ export function herdSize(type) {
     case 'araignee': case 'rampeur': case 'slime': return [1, 2];
     case 'rodeur': case 'engoulevent': case 'herboriste': case 'brigand': case 'lucine': case 'fouisseur': return [1, 2];
     case 'sentinelle': case 'bonhomme_givre': case 'baudroie': return [1, 1];
+    case 'cheval_zombie': case 'cheval_squelette': case 'dromadaire_momie': case 'villageois_zombie': return [1, 1];
+    case 'araignee_venimeuse': case 'squelette_marais': case 'squelette_sables': return [1, 2];
+    case 'lepisme': return [2, 4];
     default: return [2, 4];
   }
 }
@@ -240,8 +247,8 @@ export const NETHER_SPAWNS = {
 };
 export const STRUCTURE_SPAWNS = {
   citadelle: [['flambeur', 10], ['squelette_fletri', 8], ['cube_magma', 3]],
-  bastion: [['groinard', 20], ['sanglier_ardent', 3]],
-  vestige_bastion: [['groinard', 20], ['sanglier_ardent', 3]], // nom renvoyé par le générateur
+  bastion: [['groinard', 20], ['sanglier_ardent', 3], ['groinard_barbare', 5]],
+  vestige_bastion: [['groinard', 20], ['sanglier_ardent', 3], ['groinard_barbare', 5]], // nom renvoyé par le générateur
   ruines_portail: [],
 };
 /** Probabilité, par tentative, de chercher plutôt un arpenteur sur la lave. */
@@ -270,6 +277,7 @@ export function netherGroupSize(type) {
   switch (type) {
     case 'groinard_zombifie': case 'groinard': case 'sanglier_ardent': return [2, 4];
     case 'cube_magma': return [1, 3];
+    case 'groinard_barbare': return [1, 1];
     case 'arpenteur': case 'flambeur': return [1, 2];
     default: return [1, 1];
   }

@@ -29299,6 +29299,133 @@
      "bas"
     ]
    }
+  },
+  {
+   "id": "blokara:pierre_infestee",
+   "key": "pierre_infestee",
+   "pattern": "stone",
+   "layer": "opaque",
+   "hardness": 0.75,
+   "resistance": 0.75,
+   "tool": "pioche",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#848484",
+    "side": "#848484",
+    "bottom": "#848484"
+   },
+   "infests": "lepisme",
+   "toolLevel": null
+  },
+  {
+   "id": "blokara:pierre_taillee_infestee",
+   "key": "pierre_taillee_infestee",
+   "pattern": "cobble",
+   "layer": "opaque",
+   "hardness": 1.0,
+   "resistance": 0.75,
+   "tool": "pioche",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a7a7a",
+    "side": "#7a7a7a",
+    "bottom": "#7a7a7a"
+   },
+   "infests": "lepisme",
+   "toolLevel": null
+  },
+  {
+   "id": "blokara:briques_pierre_infestees",
+   "key": "briques_pierre_infestees",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 0.75,
+   "resistance": 0.75,
+   "tool": "pioche",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#808080",
+    "side": "#808080",
+    "bottom": "#717171"
+   },
+   "infests": "lepisme",
+   "toolLevel": null
+  },
+  {
+   "id": "blokara:briques_pierre_moussues_infestees",
+   "key": "briques_pierre_moussues_infestees",
+   "pattern": "stone_bricks_mossy",
+   "layer": "opaque",
+   "hardness": 0.75,
+   "resistance": 0.75,
+   "tool": "pioche",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#717f68",
+    "side": "#717f68",
+    "bottom": "#63705c"
+   },
+   "infests": "lepisme",
+   "toolLevel": null
+  },
+  {
+   "id": "blokara:briques_pierre_fissurees_infestees",
+   "key": "briques_pierre_fissurees_infestees",
+   "pattern": "stone_bricks_cracked",
+   "layer": "opaque",
+   "hardness": 0.75,
+   "resistance": 0.75,
+   "tool": "pioche",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a7a7a",
+    "side": "#7a7a7a",
+    "bottom": "#6b6b6b"
+   },
+   "infests": "lepisme",
+   "toolLevel": null
+  },
+  {
+   "id": "blokara:pierre_sculptee_infestee",
+   "key": "pierre_sculptee_infestee",
+   "pattern": "stone_bricks",
+   "layer": "opaque",
+   "hardness": 0.75,
+   "resistance": 0.75,
+   "tool": "pioche",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#808080",
+    "side": "#808080",
+    "bottom": "#717171"
+   },
+   "style": 1,
+   "infests": "lepisme",
+   "toolLevel": null
+  },
+  {
+   "id": "blokara:ardoisombre_infestee",
+   "key": "ardoisombre_infestee",
+   "pattern": "deepslate",
+   "layer": "opaque",
+   "hardness": 1.5,
+   "resistance": 0.75,
+   "tool": "pioche",
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4e4e57",
+    "side": "#4e4e57",
+    "bottom": "#4e4e57"
+   },
+   "infests": "lepisme",
+   "toolLevel": null
   }
  ]
 }

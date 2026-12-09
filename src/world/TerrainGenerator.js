@@ -64,6 +64,8 @@ const ORES = [
 ];
 // Bonus par biome (§3.4) : charbon et émeraude en montagne, or en badlands, cuivre dans les concrétions.
 const ORE_COAL_MOUNTAIN = { id: BLOCK.MINERAI_CHARBON, deep: BLOCK.MINERAI_CHARBON_ARDOISOMBRE, min: 90, max: 320, peak: 150, tries: 12, size: 10 };
+// Roche infestée : des lépismes cachés dans la pierre des montagnes.
+const ORE_INFESTED = { id: BLOCK.PIERRE_INFESTEE, deep: BLOCK.ARDOISOMBRE_INFESTEE, min: -64, max: 160, peak: 40, tries: 7, size: 9 };
 const ORE_EMERALD = { id: BLOCK.MINERAI_EMERAUDE, deep: BLOCK.MINERAI_EMERAUDE_ARDOISOMBRE, min: -16, max: 320, peak: 236, tries: 26, size: 2 };
 const ORE_GOLD_BADLANDS = { id: BLOCK.MINERAI_OR, deep: BLOCK.MINERAI_OR_ARDOISOMBRE, min: 32, max: 256, peak: 80, tries: 14, size: 6 };
 const ORE_COPPER_DRIPSTONE = { id: BLOCK.MINERAI_CUIVRE, deep: BLOCK.MINERAI_CUIVRE_ARDOISOMBRE, min: -16, max: 112, peak: 30, tries: 16, size: 12 };
@@ -341,6 +343,7 @@ export class TerrainGenerator {
     if (center === B.PRAIRIE_ALPINE || center === B.MONTAGNES || center === B.PICS_ENNEIGES) {
       this.placeOre(data, rng, ORE_COAL_MOUNTAIN);
       this.placeOre(data, rng, ORE_EMERALD);
+      this.placeOre(data, rng, ORE_INFESTED);
     }
     if (center === B.BADLANDS) this.placeOre(data, rng, ORE_GOLD_BADLANDS);
     if (caveBiomes[8 * S + 8] === B.GROTTES_CONCRETIONS) this.placeOre(data, rng, ORE_COPPER_DRIPSTONE);

@@ -990,3 +990,78 @@ export function traderBellSound(ctx, out, t) {
   }
   return 1.6;
 }
+
+// --- Lot 6b : morts-vivants -----------------------------------------------------------------------------
+
+/** Sortie de terre : grondement sourd, mottes qui roulent, puis un râle creux. */
+export function emergeSound(ctx, out, t) {
+  const lp = filter(ctx, 'lowpass', 140, 0.9);
+  lp.frequency.setValueAtTime(140, t);
+  lp.frequency.exponentialRampToValueAtTime(520, t + 1.2);
+  noise(ctx, t, 1.6, 'brown').connect(lp).connect(envASR(ctx, t, 0.15, 0.9, 0.5, 1.1)).connect(out);
+  for (let i = 0; i < 14; i++) {
+    const s = t + rand(0, 1.4);
+    noise(ctx, s, 0.06).connect(filter(ctx, 'bandpass', rand(300, 900), 2)).connect(envAD(ctx, s, 0.003, 0.05, rand(0.1, 0.25))).connect(out);
+  }
+  const o = sweepOsc(ctx, t + 1.1, 'sawtooth', 110, 70, 0.7);
+  o.connect(filter(ctx, 'bandpass', 420, 4)).connect(envASR(ctx, t + 1.1, 0.12, 0.35, 0.25, 0.22)).connect(out);
+  return 1.9;
+}
+
+/** Guérison en cours : battement de cœur qui s'accélère et nappe qui monte (t : avancement). */
+export function cureBeatSound(ctx, out, t, p = {}) {
+  const k = p.t ?? 0;
+  heartbeatSound(ctx, out, t, { strength: 0.6 + k * 0.5 });
+  const f = 220 * Math.pow(2, k);
+  sweepOsc(ctx, t, 'triangle', f, f * 1.06, 0.9).connect(envASR(ctx, t, 0.2, 0.4, 0.3, 0.06 + k * 0.06)).connect(out);
+  return 1.0;
+}
+
+/** Guéri : accord majeur de chœur qui s'ouvre, carillon clair et souffle lumineux. */
+export function curedSound(ctx, out, t) {
+  for (const [f, d] of [[262, 0], [330, 0.06], [392, 0.12], [523, 0.18], [659, 0.24]]) {
+    for (const det of [0.996, 1.004]) {
+      const o = sweepOsc(ctx, t + d, 'sawtooth', f * det, f * det, 2.2);
+      o.connect(filter(ctx, 'lowpass', 1600, 0.7)).connect(envASR(ctx, t + d, 0.25, 1.2, 0.7, 0.045)).connect(out);
+    }
+  }
+  [1046, 1318, 1568, 2093].forEach((f, i) => {
+    const s = t + 0.3 + i * 0.1;
+    sweepOsc(ctx, s, 'sine', f, f, 1).connect(envAD(ctx, s, 0.003, 0.95, 0.1)).connect(out);
+  });
+  const hp = filter(ctx, 'bandpass', 2000, 0.8);
+  hp.frequency.setValueAtTime(800, t);
+  hp.frequency.exponentialRampToValueAtTime(6000, t + 1.2);
+  noise(ctx, t, 1.3, 'pink').connect(hp).connect(envASR(ctx, t, 0.3, 0.5, 0.5, 0.18)).connect(out);
+  return 2.4;
+}
+
+/** Zombification : grognement qui se brise en râle, chair qui se déchire. */
+export function zombifySound(ctx, out, t) {
+  const o = sweepOsc(ctx, t, 'sawtooth', 180, 60, 1.2);
+  const lfo = ctx.createOscillator();
+  lfo.frequency.value = 13;
+  const depth = ctx.createGain();
+  depth.gain.value = 14;
+  lfo.connect(depth).connect(o.frequency);
+  lfo.start(t); lfo.stop(t + 1.25);
+  const env = envASR(ctx, t, 0.05, 0.8, 0.35, 0.4);
+  for (const [f, q] of [[380, 4], [900, 5]]) o.connect(filter(ctx, 'bandpass', f, q)).connect(env);
+  env.connect(out);
+  for (let i = 0; i < 5; i++) {
+    const s = t + 0.15 + i * rand(0.08, 0.16);
+    noise(ctx, s, 0.12).connect(filter(ctx, 'bandpass', rand(600, 1400), 3)).connect(envAD(ctx, s, 0.005, 0.1, 0.3)).connect(out);
+    bubble(ctx, out, s + 0.03, rand(150, 300), 0.15);
+  }
+  return 1.4;
+}
+
+/** Lépisme : craquement de pierre et petit grésillement de pattes. */
+export function lepismeSound(ctx, out, t) {
+  noise(ctx, t, 0.1).connect(filter(ctx, 'bandpass', 1800, 1.5)).connect(envAD(ctx, t, 0.002, 0.09, 0.4)).connect(out);
+  for (let i = 0; i < 9; i++) {
+    const s = t + 0.08 + i * 0.03;
+    noise(ctx, s, 0.02).connect(filter(ctx, 'highpass', 5000, 1)).connect(envAD(ctx, s, 0.001, 0.015, 0.18)).connect(out);
+  }
+  return 0.45;
+}
