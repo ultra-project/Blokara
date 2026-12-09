@@ -227,7 +227,7 @@ kbd { display: inline-flex; align-items: center; justify-content: center; min-wi
   background: rgba(255, 255, 255, 0.4); border-radius: 2px; display: none; pointer-events: none; }
 #attack-charge span { display: block; height: 100%; background: #fff; border-radius: 2px; }
 
-.chip, #hotbar, #item-name, .pickup, .chat-line, #debug {
+.chip, #hotbar, .pickup, .chat-line, #debug {
   background: rgba(18, 20, 28, 0.9); border: 2px solid var(--edge); box-shadow: var(--shadow-s); }
 #hud-top { position: fixed; top: 14px; left: 14px; right: 14px; display: flex; align-items: flex-start; justify-content: center; pointer-events: none; zoom: var(--ui-scale); }
 .chip { display: inline-flex; align-items: center; gap: 10px; height: 36px; padding: 0 14px 0 5px; border-radius: 18px;
@@ -285,7 +285,9 @@ body.has-minimap.minimap-large #toasts { --minimap-top: 284px; }
 
 #hud-bottom { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); width: 620px; max-width: calc(100vw - 24px);
   display: flex; flex-direction: column; align-items: center; gap: 8px; pointer-events: none; zoom: var(--ui-scale); }
-#item-name { min-height: 30px; box-sizing: border-box; padding: 6px 16px; border-radius: 8px; font: 600 14px/1.2 var(--body); color: var(--ink);
+/* Nom de l'objet tenu : juste le texte posé sur le monde, détouré pour rester lisible. */
+#item-name { min-height: 30px; box-sizing: border-box; padding: 6px 16px; font: 700 15px/1.2 var(--body); color: #fff;
+  text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.55), 0 0 6px rgba(0, 0, 0, 0.45);
   opacity: 0; transform: translateY(6px); transition: opacity 0.4s, transform 0.4s; }
 #item-name.show { opacity: 1; transform: none; transition: opacity 0.1s, transform 0.2s; }
 #item-name:empty { visibility: hidden; }
