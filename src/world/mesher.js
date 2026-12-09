@@ -389,6 +389,13 @@ function computeBoxes(def, conn) {
       const ring = st.powered ? B(6.5, 5, 6, 9.5, 7, 14, 'metal') : B(6.5, 7, 6, 9.5, 9, 14, 'metal');
       return rotateAll([B(6, 2, 14, 10, 12, 16, 'handle'), B(7, 6, 13, 9, 10, 14, 'metal'), ring], st.facing);
     }
+    case 'chain': {
+      // Deux maillons croisés, dans l'axe de la chaîne.
+      const links = [B(6.5, 0, 7.5, 9.5, 16, 8.5), B(7.5, 0, 6.5, 8.5, 16, 9.5)];
+      if (st.axis === 'x') return links.map((b) => [b[1], b[0], b[2], b[4], b[3], b[5]]);
+      if (st.axis === 'z') return links.map((b) => [b[0], b[2], b[1], b[3], b[5], b[4]]);
+      return links;
+    }
     case 'tripwire': {
       const y = st.powered ? 1 : 1.5;
       return [st.axis === 'x' ? B(0, y, 7.75, 16, y + 0.25, 8.25, 'string') : B(7.75, y, 0, 8.25, y + 0.25, 16, 'string')];
@@ -743,7 +750,8 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
     }
     case 'lantern':
       for (const b of modelBoxes(def)) {
-        if (b[6] === 'glow') pushBox(t, def, x, y, z, b, tint, { type: FACE_FLAME, color: def.top });
+        // Lanternes en cuivre : flamme verte (la variante garde la couleur du bloc).
+        if (b[6] === 'glow') pushBox(t, def, x, y, z, b, tint, { type: FACE_FLAME, color: def.top, variant: def.key.startsWith('lanterne_cuivre') ? GLOW_VARIANT : 0 });
         else pushBox(t, def, x, y, z, b, tint, { color: def.side, pattern: PATTERN.metal ?? 0 });
       }
       return;

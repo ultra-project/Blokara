@@ -1,0 +1,2164 @@
+{
+ "_comment": "Recettes des familles décoratives (lot 2) : bois de la Fournaise et bambou, laine et béton en dalles et escaliers, terre cuite émaillée, cuivre complet (ciré compris), pierres sculptées.",
+ "shaped": [
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "tige_carmin"
+   },
+   "result": {
+    "id": "hyphes_carmin",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_carmin"
+   },
+   "result": {
+    "id": "escaliers_carmin",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_carmin"
+   },
+   "result": {
+    "id": "dalle_carmin",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#B#",
+    "#B#"
+   ],
+   "key": {
+    "#": "planches_carmin",
+    "B": "baton"
+   },
+   "result": {
+    "id": "barriere_carmin",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "B#B",
+    "B#B"
+   ],
+   "key": {
+    "#": "planches_carmin",
+    "B": "baton"
+   },
+   "result": {
+    "id": "portillon_carmin",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_carmin"
+   },
+   "result": {
+    "id": "porte_carmin",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_carmin"
+   },
+   "result": {
+    "id": "trappe_carmin",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "tige_biscornue"
+   },
+   "result": {
+    "id": "hyphes_biscornu",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "planches_biscornues"
+   },
+   "result": {
+    "id": "escaliers_biscornu",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "planches_biscornues"
+   },
+   "result": {
+    "id": "dalle_biscornu",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#B#",
+    "#B#"
+   ],
+   "key": {
+    "#": "planches_biscornues",
+    "B": "baton"
+   },
+   "result": {
+    "id": "barriere_biscornu",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "B#B",
+    "B#B"
+   ],
+   "key": {
+    "#": "planches_biscornues",
+    "B": "baton"
+   },
+   "result": {
+    "id": "portillon_biscornu",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_biscornues"
+   },
+   "result": {
+    "id": "porte_biscornu",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_biscornues"
+   },
+   "result": {
+    "id": "trappe_biscornu",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "#B#",
+    "#B#"
+   ],
+   "key": {
+    "#": "planches_bambou",
+    "B": "baton"
+   },
+   "result": {
+    "id": "barriere_bambou",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "B#B",
+    "B#B"
+   ],
+   "key": {
+    "#": "planches_bambou",
+    "B": "baton"
+   },
+   "result": {
+    "id": "portillon_bambou",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "planches_bambou"
+   },
+   "result": {
+    "id": "porte_bambou",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "planches_bambou"
+   },
+   "result": {
+    "id": "trappe_bambou",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "bambou"
+   },
+   "result": {
+    "id": "bloc_bambou",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_bambou"
+   },
+   "result": {
+    "id": "mosaique_bambou",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "mosaique_bambou"
+   },
+   "result": {
+    "id": "escaliers_mosaique_bambou",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "mosaique_bambou"
+   },
+   "result": {
+    "id": "dalle_mosaique_bambou",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_blanche"
+   },
+   "result": {
+    "id": "dalle_laine_blanche",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_blanche"
+   },
+   "result": {
+    "id": "escaliers_laine_blanche",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_blanc"
+   },
+   "result": {
+    "id": "dalle_beton_blanc",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_blanc"
+   },
+   "result": {
+    "id": "escaliers_beton_blanc",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_orange"
+   },
+   "result": {
+    "id": "dalle_laine_orange",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_orange"
+   },
+   "result": {
+    "id": "escaliers_laine_orange",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_orange"
+   },
+   "result": {
+    "id": "dalle_beton_orange",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_orange"
+   },
+   "result": {
+    "id": "escaliers_beton_orange",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_magenta"
+   },
+   "result": {
+    "id": "dalle_laine_magenta",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_magenta"
+   },
+   "result": {
+    "id": "escaliers_laine_magenta",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_magenta"
+   },
+   "result": {
+    "id": "dalle_beton_magenta",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_magenta"
+   },
+   "result": {
+    "id": "escaliers_beton_magenta",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_bleu_clair"
+   },
+   "result": {
+    "id": "dalle_laine_bleu_clair",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_bleu_clair"
+   },
+   "result": {
+    "id": "escaliers_laine_bleu_clair",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_bleu_clair"
+   },
+   "result": {
+    "id": "dalle_beton_bleu_clair",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_bleu_clair"
+   },
+   "result": {
+    "id": "escaliers_beton_bleu_clair",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_jaune"
+   },
+   "result": {
+    "id": "dalle_laine_jaune",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_jaune"
+   },
+   "result": {
+    "id": "escaliers_laine_jaune",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_jaune"
+   },
+   "result": {
+    "id": "dalle_beton_jaune",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_jaune"
+   },
+   "result": {
+    "id": "escaliers_beton_jaune",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_vert_clair"
+   },
+   "result": {
+    "id": "dalle_laine_vert_clair",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_vert_clair"
+   },
+   "result": {
+    "id": "escaliers_laine_vert_clair",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_vert_clair"
+   },
+   "result": {
+    "id": "dalle_beton_vert_clair",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_vert_clair"
+   },
+   "result": {
+    "id": "escaliers_beton_vert_clair",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_rose"
+   },
+   "result": {
+    "id": "dalle_laine_rose",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_rose"
+   },
+   "result": {
+    "id": "escaliers_laine_rose",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_rose"
+   },
+   "result": {
+    "id": "dalle_beton_rose",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_rose"
+   },
+   "result": {
+    "id": "escaliers_beton_rose",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_grise"
+   },
+   "result": {
+    "id": "dalle_laine_grise",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_grise"
+   },
+   "result": {
+    "id": "escaliers_laine_grise",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_gris"
+   },
+   "result": {
+    "id": "dalle_beton_gris",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_gris"
+   },
+   "result": {
+    "id": "escaliers_beton_gris",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_gris_clair"
+   },
+   "result": {
+    "id": "dalle_laine_gris_clair",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_gris_clair"
+   },
+   "result": {
+    "id": "escaliers_laine_gris_clair",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_gris_clair"
+   },
+   "result": {
+    "id": "dalle_beton_gris_clair",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_gris_clair"
+   },
+   "result": {
+    "id": "escaliers_beton_gris_clair",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_cyan"
+   },
+   "result": {
+    "id": "dalle_laine_cyan",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_cyan"
+   },
+   "result": {
+    "id": "escaliers_laine_cyan",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_cyan"
+   },
+   "result": {
+    "id": "dalle_beton_cyan",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_cyan"
+   },
+   "result": {
+    "id": "escaliers_beton_cyan",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_violette"
+   },
+   "result": {
+    "id": "dalle_laine_violette",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_violette"
+   },
+   "result": {
+    "id": "escaliers_laine_violette",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_violet"
+   },
+   "result": {
+    "id": "dalle_beton_violet",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_violet"
+   },
+   "result": {
+    "id": "escaliers_beton_violet",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_bleue"
+   },
+   "result": {
+    "id": "dalle_laine_bleue",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_bleue"
+   },
+   "result": {
+    "id": "escaliers_laine_bleue",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_bleu"
+   },
+   "result": {
+    "id": "dalle_beton_bleu",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_bleu"
+   },
+   "result": {
+    "id": "escaliers_beton_bleu",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_marron"
+   },
+   "result": {
+    "id": "dalle_laine_marron",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_marron"
+   },
+   "result": {
+    "id": "escaliers_laine_marron",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_marron"
+   },
+   "result": {
+    "id": "dalle_beton_marron",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_marron"
+   },
+   "result": {
+    "id": "escaliers_beton_marron",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_verte"
+   },
+   "result": {
+    "id": "dalle_laine_verte",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_verte"
+   },
+   "result": {
+    "id": "escaliers_laine_verte",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_vert"
+   },
+   "result": {
+    "id": "dalle_beton_vert",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_vert"
+   },
+   "result": {
+    "id": "escaliers_beton_vert",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_rouge"
+   },
+   "result": {
+    "id": "dalle_laine_rouge",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_rouge"
+   },
+   "result": {
+    "id": "escaliers_laine_rouge",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_rouge"
+   },
+   "result": {
+    "id": "dalle_beton_rouge",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_rouge"
+   },
+   "result": {
+    "id": "escaliers_beton_rouge",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "laine_noire"
+   },
+   "result": {
+    "id": "dalle_laine_noire",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "laine_noire"
+   },
+   "result": {
+    "id": "escaliers_laine_noire",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "beton_noir"
+   },
+   "result": {
+    "id": "dalle_beton_noir",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "beton_noir"
+   },
+   "result": {
+    "id": "escaliers_beton_noir",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_cuivre_taille"
+   },
+   "result": {
+    "id": "cuivre_sculpte",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " # ",
+    "# #",
+    " # "
+   ],
+   "key": {
+    "#": "bloc_cuivre"
+   },
+   "result": {
+    "id": "grille_cuivre",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_cuivre_taille_terni"
+   },
+   "result": {
+    "id": "cuivre_sculpte_terni",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " # ",
+    "# #",
+    " # "
+   ],
+   "key": {
+    "#": "cuivre_terni"
+   },
+   "result": {
+    "id": "grille_cuivre_terni",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_cuivre_taille_vert_de_gris"
+   },
+   "result": {
+    "id": "cuivre_sculpte_vert_de_gris",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " # ",
+    "# #",
+    " # "
+   ],
+   "key": {
+    "#": "cuivre_vert_de_gris"
+   },
+   "result": {
+    "id": "grille_cuivre_vert_de_gris",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_cuivre_taille_patine"
+   },
+   "result": {
+    "id": "cuivre_sculpte_patine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    " # ",
+    "# #",
+    " # "
+   ],
+   "key": {
+    "#": "cuivre_patine"
+   },
+   "result": {
+    "id": "grille_cuivre_patine",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "lingot_cuivre"
+   },
+   "result": {
+    "id": "porte_cuivre",
+    "count": 3
+   }
+  },
+  {
+   "pattern": [
+    "##",
+    "##"
+   ],
+   "key": {
+    "#": "lingot_cuivre"
+   },
+   "result": {
+    "id": "trappe_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "P",
+    "L",
+    "P"
+   ],
+   "key": {
+    "P": "pepite_cuivre",
+    "L": "lingot_cuivre"
+   },
+   "result": {
+    "id": "chaine_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "PPP",
+    "PTP",
+    "PPP"
+   ],
+   "key": {
+    "P": "pepite_cuivre",
+    "T": "torche"
+   },
+   "result": {
+    "id": "lanterne_cuivre",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "P",
+    "L",
+    "P"
+   ],
+   "key": {
+    "P": "pepite_fer",
+    "L": "lingot_fer"
+   },
+   "result": {
+    "id": "chaine",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_briques_pierre"
+   },
+   "result": {
+    "id": "pierre_sculptee",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_pierre_noire_polie"
+   },
+   "result": {
+    "id": "pierre_noire_sculptee",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_ardoisombre_taillee"
+   },
+   "result": {
+    "id": "ardoisombre_sculptee",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_tuf_poli"
+   },
+   "result": {
+    "id": "tuf_sculpte",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_briques_tuf"
+   },
+   "result": {
+    "id": "briques_tuf_sculptees",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_gres_taille"
+   },
+   "result": {
+    "id": "gres_sculpte",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_gres_rouge"
+   },
+   "result": {
+    "id": "gres_rouge_sculpte",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_quartz"
+   },
+   "result": {
+    "id": "quartz_sculpte",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "dalle_briques_ardentes"
+   },
+   "result": {
+    "id": "briques_ardentes_sculptees",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#",
+    "#"
+   ],
+   "key": {
+    "#": "bloc_quartz"
+   },
+   "result": {
+    "id": "pilier_quartz",
+    "count": 2
+   }
+  },
+  {
+   "pattern": [
+    "VB",
+    "BV"
+   ],
+   "key": {
+    "V": "verrue_ardente",
+    "B": "brique_ardente"
+   },
+   "result": {
+    "id": "briques_ardentes_rouges",
+    "count": 1
+   }
+  },
+  {
+   "pattern": [
+    "#  ",
+    "## ",
+    "###"
+   ],
+   "key": {
+    "#": "briques_ardentes_rouges"
+   },
+   "result": {
+    "id": "escaliers_briques_ardentes_rouges",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    "###"
+   ],
+   "key": {
+    "#": "briques_ardentes_rouges"
+   },
+   "result": {
+    "id": "dalle_briques_ardentes_rouges",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "###",
+    "###"
+   ],
+   "key": {
+    "#": "briques_ardentes_rouges"
+   },
+   "result": {
+    "id": "muret_briques_ardentes_rouges",
+    "count": 6
+   }
+  },
+  {
+   "pattern": [
+    "AAA",
+    "AOA",
+    "AAA"
+   ],
+   "key": {
+    "A": "briques_ardoisombre",
+    "O": "obsidienne"
+   },
+   "result": {
+    "id": "ardoisombre_renforcee",
+    "count": 4
+   }
+  },
+  {
+   "pattern": [
+    " E ",
+    "EVE",
+    " E "
+   ],
+   "key": {
+    "E": "eclat_amethyste",
+    "V": "verre"
+   },
+   "result": {
+    "id": "verre_teinte",
+    "count": 2
+   }
+  }
+ ],
+ "shapeless": [
+  {
+   "ingredients": [
+    "tige_carmin_denudee"
+   ],
+   "result": {
+    "id": "planches_carmin",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "hyphes_carmin"
+   ],
+   "result": {
+    "id": "planches_carmin",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "hyphes_carmin_denudees"
+   ],
+   "result": {
+    "id": "planches_carmin",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "tige_biscornue_denudee"
+   ],
+   "result": {
+    "id": "planches_biscornues",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "hyphes_biscornu"
+   ],
+   "result": {
+    "id": "planches_biscornues",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "hyphes_biscornu_denudees"
+   ],
+   "result": {
+    "id": "planches_biscornues",
+    "count": 4
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_bambou"
+   ],
+   "result": {
+    "id": "planches_bambou",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_bambou_ecorce"
+   ],
+   "result": {
+    "id": "planches_bambou",
+    "count": 2
+   }
+  },
+  {
+   "ingredients": [
+    "bloc_cuivre",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "bloc_cuivre_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cuivre_taille",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "cuivre_taille_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "escaliers_cuivre_taille",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "escaliers_cuivre_taille_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "dalle_cuivre_taille",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "dalle_cuivre_taille_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cuivre_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "cuivre_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cuivre_taille_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "cuivre_taille_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "escaliers_cuivre_taille_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "escaliers_cuivre_taille_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "dalle_cuivre_taille_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "dalle_cuivre_taille_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cuivre_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "cuivre_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cuivre_taille_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "cuivre_taille_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "escaliers_cuivre_taille_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "escaliers_cuivre_taille_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "dalle_cuivre_taille_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "dalle_cuivre_taille_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cuivre_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "cuivre_patine_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cuivre_taille_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "cuivre_taille_patine_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "escaliers_cuivre_taille_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "escaliers_cuivre_taille_patine_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "dalle_cuivre_taille_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "dalle_cuivre_taille_patine_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "barreaux_cuivre",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "barreaux_cuivre_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "ampoule_cuivre",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "ampoule_cuivre_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "ampoule_cuivre_ternie",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "ampoule_cuivre_ternie_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "ampoule_cuivre_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "ampoule_cuivre_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "ampoule_cuivre_patinee",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "ampoule_cuivre_patinee_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cuivre_sculpte",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "cuivre_sculpte_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "grille_cuivre",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "grille_cuivre_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "porte_cuivre",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "porte_cuivre_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "trappe_cuivre",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "trappe_cuivre_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "chaine_cuivre",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "chaine_cuivre_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "lanterne_cuivre",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "lanterne_cuivre_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cuivre_sculpte_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "cuivre_sculpte_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "grille_cuivre_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "grille_cuivre_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "porte_cuivre_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "porte_cuivre_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "trappe_cuivre_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "trappe_cuivre_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "chaine_cuivre_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "chaine_cuivre_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "lanterne_cuivre_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "lanterne_cuivre_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "barreaux_cuivre_terni",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "barreaux_cuivre_terni_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cuivre_sculpte_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "cuivre_sculpte_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "grille_cuivre_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "grille_cuivre_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "porte_cuivre_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "porte_cuivre_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "trappe_cuivre_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "trappe_cuivre_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "chaine_cuivre_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "chaine_cuivre_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "lanterne_cuivre_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "lanterne_cuivre_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "barreaux_cuivre_vert_de_gris",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "barreaux_cuivre_vert_de_gris_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "cuivre_sculpte_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "cuivre_sculpte_patine_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "grille_cuivre_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "grille_cuivre_patine_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "porte_cuivre_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "porte_cuivre_patine_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "trappe_cuivre_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "trappe_cuivre_patine_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "chaine_cuivre_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "chaine_cuivre_patine_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "lanterne_cuivre_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "lanterne_cuivre_patine_cire",
+    "count": 1
+   }
+  },
+  {
+   "ingredients": [
+    "barreaux_cuivre_patine",
+    "alveole_miel"
+   ],
+   "result": {
+    "id": "barreaux_cuivre_patine_cire",
+    "count": 1
+   }
+  }
+ ],
+ "smelting": [
+  {
+   "input": "terre_cuite_blanche",
+   "result": "terre_cuite_emaillee_blanche"
+  },
+  {
+   "input": "terre_cuite_orange",
+   "result": "terre_cuite_emaillee_orange"
+  },
+  {
+   "input": "terre_cuite_magenta",
+   "result": "terre_cuite_emaillee_magenta"
+  },
+  {
+   "input": "terre_cuite_bleu_clair",
+   "result": "terre_cuite_emaillee_bleu_clair"
+  },
+  {
+   "input": "terre_cuite_jaune",
+   "result": "terre_cuite_emaillee_jaune"
+  },
+  {
+   "input": "terre_cuite_vert_clair",
+   "result": "terre_cuite_emaillee_vert_clair"
+  },
+  {
+   "input": "terre_cuite_rose",
+   "result": "terre_cuite_emaillee_rose"
+  },
+  {
+   "input": "terre_cuite_grise",
+   "result": "terre_cuite_emaillee_grise"
+  },
+  {
+   "input": "terre_cuite_gris_clair",
+   "result": "terre_cuite_emaillee_gris_clair"
+  },
+  {
+   "input": "terre_cuite_cyan",
+   "result": "terre_cuite_emaillee_cyan"
+  },
+  {
+   "input": "terre_cuite_violette",
+   "result": "terre_cuite_emaillee_violette"
+  },
+  {
+   "input": "terre_cuite_bleue",
+   "result": "terre_cuite_emaillee_bleue"
+  },
+  {
+   "input": "terre_cuite_marron",
+   "result": "terre_cuite_emaillee_marron"
+  },
+  {
+   "input": "terre_cuite_verte",
+   "result": "terre_cuite_emaillee_verte"
+  },
+  {
+   "input": "terre_cuite_rouge",
+   "result": "terre_cuite_emaillee_rouge"
+  },
+  {
+   "input": "terre_cuite_noire",
+   "result": "terre_cuite_emaillee_noire"
+  },
+  {
+   "input": "briques_ardentes",
+   "result": "briques_ardentes_fissurees"
+  },
+  {
+   "input": "basalte",
+   "result": "basalte_lisse"
+  }
+ ],
+ "fuels": {
+  "barriere_bambou": 1.5,
+  "portillon_bambou": 1.5,
+  "porte_bambou": 1.5,
+  "trappe_bambou": 1.5,
+  "bloc_bambou": 1.5,
+  "mosaique_bambou": 1.5,
+  "escaliers_mosaique_bambou": 1.5,
+  "dalle_mosaique_bambou": 1.5
+ }
+}

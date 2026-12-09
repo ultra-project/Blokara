@@ -106,6 +106,7 @@ for (const b of data.blocks) {
     // Atténuation de la lumière (0 = transparente, 15 = bloque tout).
     def.lightOpacity = layer === 'air' ? 0
       : layer === 'lava' ? 15
+      : b.blocksLight ? 15 // verre teinté : laisse voir mais pas passer la lumière
       : layer === 'liquid' || b.pattern === 'leaves' || layer === 'translucent' ? 1
       : fullCube && layer === 'opaque' ? 15 : 0;
     BLOCK_DEFS.push(def);
@@ -113,6 +114,9 @@ for (const b of data.blocks) {
   }
   BLOCK[b.key.toUpperCase()] = first;
 }
+
+// Variante de motif déclarée dans blocks.json (`style`) : pierres sculptées, terre cuite émaillée…
+for (const b of data.blocks) if (b.style !== undefined && BLOCK_STYLE[b.key] === undefined) BLOCK_STYLE[b.key] = b.style;
 
 export const BLOCK_COUNT = BLOCK_DEFS.length;
 export const DATA_VERSION = data.dataVersion;

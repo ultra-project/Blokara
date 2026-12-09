@@ -19,10 +19,10 @@ export const CATEGORIES = [
   { id: 'creatures', label: 'Créatures', icon: 'oeuf_apparition_vache' },
 ];
 
-const WOODS = ['chene_noir', 'chene', 'epicea', 'bouleau', 'acajou', 'acacia', 'cerisier', 'erable', 'saule', 'sylvelune', 'carmin', 'biscornu'];
+const WOODS = ['chene_noir', 'chene', 'bambou', 'epicea', 'bouleau', 'acajou', 'acacia', 'cerisier', 'erable', 'saule', 'sylvelune', 'carmin', 'biscornu'];
 const WOOD_PARTS = /^(buche|bois|planches|feuilles|pousse|escaliers|dalle|porte|trappe|barriere|portillon|tige|champylium|racines)_/;
-const BUILD = /(^|_)(planches|escaliers|dalle|muret|briques|taillee?|polie?|lisse|beton|marbre|crepi|tuiles|verre|vitre|terre_cuite|asphalte|trottoir|marquage|quartz|gres|cuivre|carreaux)(_|$)/;
-const DECOR = /^(laine_|tapis_|lit_|lanterne|lampadaire|bibliotheque|echelle|lit$|pierre_lumineuse|toile|lettre_|barreaux_)/;
+const BUILD = /(^|_)(planches|escaliers|dalle|muret|briques|taillee?|polie?|lisse|beton|marbre|crepi|tuiles|verre|vitre|terre_cuite|asphalte|trottoir|marquage|quartz|gres|cuivre|carreaux|sculptee?s?|renforcee|pilier|mosaique|porte|trappe|grille|barriere|portillon)(_|$)/;
+const DECOR = /^(laine_|tapis_|lit_|lanterne|lampadaire|bibliotheque|echelle|lit$|pierre_lumineuse|toile|lettre_|barreaux_|chaine|dalle_laine_|escaliers_laine_|terre_cuite_emaillee_)/;
 const FUNCTIONAL = new Set(['etabli', 'fourneau', 'coffre', 'torche', 'terre_labouree', 'briquet', 'table_enchantement', 'alambic', 'composteur', 'rail', 'rail_propulseur']);
 /** Mécanismes de voltite (src/gameplay/voltite.js). */
 const MECHANISMS = new Set(['torche_voltite', 'levier', 'bouton_pierre', 'bouton_bois', 'plaque_pression_pierre', 'plaque_pression_bois',
@@ -45,7 +45,9 @@ export function itemCategory(key) {
     if (key.startsWith('minerai_') || /^bloc_(charbon|fer|or|diamant|lapis|voltite|cuivre|emeraude|equitine)$/.test(key)) return 'minerais';
     const d = blockDef(it);
     if (d?.pattern === 'plant' || d?.pattern === 'cactus' || /^(citrouille|pasteque|botte_foin|canne_a_sucre|bloc_mousse|tapis_mousse|feuilles_azalee.*|bloc_corail_.*|bloc_champignon_.*|tige_champignon|eponge.*)$/.test(key)) return 'plantes';
-    if (WOOD_PARTS.test(key) || WOODS.some((w) => key.endsWith(`_${w}`) || key.endsWith(`_${w}e`) || key.endsWith(`_${w}es`))) return 'bois';
+    // Les préfixes d'escaliers, dalles, portes… ne rangent dans « Bois » que les blocs en bois.
+    const woody = ['planks', 'log', 'leaves', 'stem', 'nylium', 'plant'].includes(d?.pattern) || (d?.pattern === 'door' && d.tool === 'hache');
+    if ((WOOD_PARTS.test(key) && woody) || WOODS.some((w) => key.endsWith(`_${w}`) || key.endsWith(`_${w}e`) || key.endsWith(`_${w}es`))) return 'bois';
     if (DECOR.test(key)) return 'decoration';
     if (BUILD.test(key)) return 'construction';
     return 'nature';
