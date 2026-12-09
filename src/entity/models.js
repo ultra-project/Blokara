@@ -4320,6 +4320,21 @@ function prepare(type, key = '') {
  * Les géométries et textures sont partagées par espèce et par robe ; les matériaux sont propres à l'instance
  * (teinte). `shell` : matériau translucide des pièces `shell` (gelée du slime), ou null.
  */
+/**
+ * Espèces à préchauffer (render/warmObjects.js) : une créature ordinaire et une à pièces translucides,
+ * trouvées en lisant les définitions, sans construire tous les modèles.
+ */
+export function warmModelTypes() {
+  let plain = null, shell = null;
+  for (const [type, make] of Object.entries(DEFS)) {
+    let def;
+    try { def = make(undefined); } catch { continue; }
+    if (def.parts.some((p) => p.shell)) shell ??= type; else plain ??= type;
+    if (plain && shell) break;
+  }
+  return [plain, shell].filter(Boolean);
+}
+
 export function buildModel(type, key = '') {
   const { def, geos, map, glow } = prepare(type, key);
   const material = new THREE.MeshLambertMaterial({

@@ -4,8 +4,7 @@
 import * as THREE from 'three';
 import { getItem } from '../items/items.js';
 import { buildHeldItem, disposeHeldItem } from '../player/heldItem.js';
-import { buildModel, disposeModel, animateModel } from '../entity/models.js';
-import { ALL_TYPES } from '../entity/species.js';
+import { buildModel, disposeModel, animateModel, warmModelTypes } from '../entity/models.js';
 import { guardShaders, warmUp } from '../render/shaderGuard.js';
 import { previewWarmObjects } from './AvatarPreview.js';
 
@@ -52,13 +51,9 @@ export class ItemPreview {
     yield;
     const objs = previewWarmObjects();
     // Un modèle de créature, puis un à pièces translucides (gelée) : les deux shaders des créatures.
-    for (const t of ALL_TYPES) {
-      let m = null;
-      try { m = buildModel(t); } catch { /* espèce sans modèle */ }
+    for (const t of warmModelTypes()) {
+      try { objs.push(buildModel(t).group); } catch { /* espèce sans modèle */ }
       yield;
-      if (!m) continue;
-      if (!objs.some((o) => o.userData.creature) || m.shell) { m.group.userData.creature = true; objs.push(m.group); }
-      if (m.shell) break;
     }
     yield warmUp(this.renderer, this.scene, this.camera, objs);
   }
