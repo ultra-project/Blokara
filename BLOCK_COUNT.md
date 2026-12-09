@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "blocks.js"
+community: "behaviors.js"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/behaviorsjs
 ---
 
 # BLOCK_COUNT
@@ -15,6 +15,7 @@ tags:
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[TerrainMaterial.js]] - `imports` [EXTRACTED]
 - [[blockReader.js]] - `imports` [EXTRACTED]
+- [[blockTextures.js]] - `imports` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
@@ -24,4 +25,4 @@ tags:
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

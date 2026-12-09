@@ -1,28 +1,28 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "FugitiveGoal"
+community: "AvoidPlayerGoal"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FugitiveGoal
+  - community/AvoidPlayerGoal
 ---
 
 # AvoidPlayerGoal
 
 ## Connections
-- [[dot-canContinue()_28]] - `method` [EXTRACTED]
-- [[dot-canStart()_32]] - `method` [EXTRACTED]
-- [[dot-constructor()_101]] - `method` [EXTRACTED]
-- [[dot-near()_6]] - `method` [EXTRACTED]
-- [[dot-pick()_4]] - `method` [EXTRACTED]
-- [[dot-start()_32]] - `method` [EXTRACTED]
-- [[dot-stop()_30]] - `method` [EXTRACTED]
-- [[dot-tick()_48]] - `method` [EXTRACTED]
+- [[dot-canContinue()_1]] - `method` [EXTRACTED]
+- [[dot-canStart()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_19]] - `method` [EXTRACTED]
+- [[dot-near()]] - `method` [EXTRACTED]
+- [[dot-pick()]] - `method` [EXTRACTED]
+- [[dot-start()_2]] - `method` [EXTRACTED]
+- [[dot-stop()_1]] - `method` [EXTRACTED]
+- [[dot-tick()_4]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FugitiveGoal
+#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal

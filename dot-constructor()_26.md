@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "Sheet"
-location: "L105"
+community: "WorkerPool"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/WorkerPool
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_3]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

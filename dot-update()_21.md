@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L277"
+community: "main.js"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/mainjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-updateFalling()]] - `calls` [EXTRACTED]
-- [[dot-updatePops()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

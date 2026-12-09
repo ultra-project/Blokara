@@ -12,9 +12,9 @@ tags:
 # phase()
 
 ## Connections
-- [[dot-level()]] - `calls` [EXTRACTED]
+- [[dot-level()_1]] - `calls` [EXTRACTED]
 - [[dot-paint()]] - `calls` [EXTRACTED]
-- [[clamp01()_4]] - `calls` [EXTRACTED]
+- [[clamp01()_6]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

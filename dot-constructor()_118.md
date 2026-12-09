@@ -1,18 +1,17 @@
 ---
-source_file: "tests/light.test.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "LightEngine"
-location: "L16"
+community: "buildGoals"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `calls` [EXTRACTED]
-- [[MiniWorld]] - `method` [EXTRACTED]
+- [[LurkGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/buildGoals

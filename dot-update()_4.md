@@ -1,20 +1,24 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/render/shellBoxes.js"
 type: "code"
-community: "particles.js"
-location: "L63"
+community: "shellBoxes.js"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/shellBoxesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-emitLava()]] - `calls` [EXTRACTED]
-- [[dot-emitWater()]] - `calls` [EXTRACTED]
-- [[dot-refresh()]] - `calls` [EXTRACTED]
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-drop()]] - `calls` [EXTRACTED]
+- [[dot-puff()]] - `calls` [EXTRACTED]
+- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[easeIn()]] - `calls` [EXTRACTED]
+- [[easeOutBack()]] - `calls` [EXTRACTED]
+- [[isBox()]] - `calls` [EXTRACTED]
+- [[rnd()]] - `calls` [EXTRACTED]
+- [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/shellBoxesjs

@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "leashes.js"
-location: "L55"
+community: "survival.js"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/leashesjs
+  - community/survivaljs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-put()]] - `calls` [EXTRACTED]
-- [[LeashRenderer]] - `method` [EXTRACTED]
-- [[collarPoint()]] - `calls` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
-- [[holderPoint()]] - `calls` [EXTRACTED]
-- [[ropePoints()]] - `calls` [EXTRACTED]
+- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/leashesjs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

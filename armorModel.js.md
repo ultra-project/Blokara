@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "PlayerView.js"
+community: "mannequins.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerViewjs
+  - community/mannequinsjs
 ---
 
 # armorModel.js
@@ -18,7 +18,7 @@ tags:
 - [[PlayerView.js]] - `imports_from` [EXTRACTED]
 - [[applyArmor()]] - `contains` [EXTRACTED]
 - [[armor.js]] - `imports_from` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[grainTexture()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[mannequins.js]] - `imports_from` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintArmor()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerViewjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "ItemEntity.js"
+community: "EntityManager.js"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/EntityManagerjs
 ---
 
 # extraOf()
@@ -15,4 +15,4 @@ tags:
 - [[dot-updateItems()]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

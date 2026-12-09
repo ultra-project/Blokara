@@ -1,39 +1,30 @@
 ---
 type: community
-members: 31
+members: 22
 ---
 
 # FugitiveGoal
 
-**Members:** 31 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[dot-canContinue()_28]] - code - src/entity/ai.js
 - [[dot-canContinue()_29]] - code - src/entity/ai.js
-- [[dot-canStart()_32]] - code - src/entity/ai.js
 - [[dot-canStart()_33]] - code - src/entity/ai.js
 - [[dot-canStart()_34]] - code - src/entity/ai.js
 - [[dot-canStart()_35]] - code - src/entity/ai.js
-- [[dot-constructor()_101]] - code - src/entity/ai.js
-- [[dot-constructor()_102]] - code - src/entity/ai.js
-- [[dot-constructor()_103]] - code - src/entity/ai.js
-- [[dot-constructor()_104]] - code - src/entity/ai.js
-- [[dot-near()_6]] - code - src/entity/ai.js
-- [[dot-near()_7]] - code - src/entity/ai.js
-- [[dot-pick()_4]] - code - src/entity/ai.js
+- [[dot-constructor()_126]] - code - src/entity/ai.js
+- [[dot-constructor()_127]] - code - src/entity/ai.js
+- [[dot-constructor()_128]] - code - src/entity/ai.js
+- [[dot-near()_5]] - code - src/entity/ai.js
 - [[dot-pick()_5]] - code - src/entity/ai.js
 - [[dot-pick()_6]] - code - src/entity/ai.js
-- [[dot-start()_32]] - code - src/entity/ai.js
-- [[dot-start()_33]] - code - src/entity/ai.js
 - [[dot-start()_34]] - code - src/entity/ai.js
-- [[dot-stop()_30]] - code - src/entity/ai.js
-- [[dot-stop()_31]] - code - src/entity/ai.js
+- [[dot-start()_35]] - code - src/entity/ai.js
 - [[dot-stop()_32]] - code - src/entity/ai.js
-- [[dot-tick()_48]] - code - src/entity/ai.js
-- [[dot-tick()_49]] - code - src/entity/ai.js
-- [[dot-tick()_50]] - code - src/entity/ai.js
-- [[dot-tick()_51]] - code - src/entity/ai.js
-- [[AvoidPlayerGoal]] - code - src/entity/ai.js
+- [[dot-stop()_33]] - code - src/entity/ai.js
+- [[dot-tick()_52]] - code - src/entity/ai.js
+- [[dot-tick()_53]] - code - src/entity/ai.js
+- [[dot-tick()_54]] - code - src/entity/ai.js
 - [[BossGoal]] - code - src/entity/ai.js
 - [[FugitiveGoal]] - code - src/entity/ai.js
 - [[PanicGoal]] - code - src/entity/ai.js
@@ -48,14 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Mob.js]]
-- 4 edges to [[_COMMUNITY_Goal]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 4 edges to [[_COMMUNITY_ai.js]]
+- 3 edges to [[_COMMUNITY_Goal]]
+- 3 edges to [[_COMMUNITY_buildGoals]]
+- 3 edges to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_AvoidPlayerGoal]]
+- 1 edge to [[_COMMUNITY_EntityManager]]
 - 1 edge to [[_COMMUNITY_Blokara]]
 
 ## Top bridge nodes
-- [[FugitiveGoal]] - degree 13, connects to 2 communities
-- [[AvoidPlayerGoal]] - degree 12, connects to 2 communities
-- [[PanicGoal]] - degree 10, connects to 2 communities
-- [[BossGoal]] - degree 8, connects to 2 communities
-- [[fleeFrom()]] - degree 5, connects to 2 communities
+- [[FugitiveGoal]] - degree 13, connects to 4 communities
+- [[PanicGoal]] - degree 10, connects to 4 communities
+- [[BossGoal]] - degree 8, connects to 4 communities
+- [[fleeFrom()]] - degree 5, connects to 3 communities
+- [[Élise  des raisons d'y aller]] - degree 3, connects to 1 community

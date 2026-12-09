@@ -1,18 +1,18 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "WorkbenchAnimations"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/WorkbenchAnimations
 ---
 
 # .near()
 
 ## Connections
-- [[dot-start()_31]] - `calls` [EXTRACTED]
+- [[dot-start()_33]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

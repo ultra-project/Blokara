@@ -72,6 +72,7 @@ tags:
 - [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
 - [[succes.test.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
+- [[textures.test.js]] - `imports_from` [EXTRACTED]
 - [[throwables.test.js]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]

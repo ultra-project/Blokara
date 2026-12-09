@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-reseed()]] - `calls` [EXTRACTED]
-- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
 - [[xp.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Experience

@@ -1,20 +1,17 @@
 ---
-source_file: "tests/objets-lot5.test.js"
+source_file: "tests/fonctionnels.test.js"
 type: "code"
-community: "Player.js"
-location: "L20"
+community: "BLOCK_DEFS"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/BLOCK_DEFS
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[dot-set()_1]] - `calls` [INFERRED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[objets-lot5.test.js]] - `contains` [EXTRACTED]
+- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

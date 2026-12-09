@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[def()_4]] - `calls` [EXTRACTED]
-- [[frame()_2]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[posKey()]] - `calls` [EXTRACTED]
 - [[pressPlate()]] - `calls` [EXTRACTED]

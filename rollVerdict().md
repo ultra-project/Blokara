@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "getItem"
+community: "crafting.js"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/craftingjs
 ---
 
 # rollVerdict()
@@ -17,4 +17,4 @@ tags:
 - [[elise-defis.test.js]] - `imports` [EXTRACTED]
 - [[loot.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/craftingjs

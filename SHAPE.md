@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "particles.js"
+community: "stationAnimations.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/stationAnimationsjs
 ---
 
 # SHAPE
@@ -25,4 +25,4 @@ tags:
 - [[waterfalls.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "blockIndex"
-location: "L102"
+community: "ai.js"
+location: "L725"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `calls` [EXTRACTED]
-- [[Structures]] - `calls` [EXTRACTED]
-- [[TerrainGenerator]] - `method` [EXTRACTED]
+- [[HoverGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/aijs

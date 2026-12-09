@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "WorldStorage.js"
+community: "WorldStorage"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/WorldStorage
 ---
 
 # .loadChunk()
@@ -17,4 +17,4 @@ tags:
 - [[decodeChunk()]] - `calls` [EXTRACTED]
 - [[req()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/WorldStorage

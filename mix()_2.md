@@ -1,20 +1,20 @@
 ---
 source_file: "src/ui/SkyClock.js"
 type: "code"
-community: "Hud.js"
+community: "SkyClock.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/SkyClockjs
 ---
 
 # mix()
 
 ## Connections
 - [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[hex()]] - `calls` [EXTRACTED]
-- [[lerp()_1]] - `calls` [EXTRACTED]
+- [[hex()_2]] - `calls` [EXTRACTED]
+- [[lerp()]] - `calls` [EXTRACTED]
 - [[skyState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/SkyClockjs

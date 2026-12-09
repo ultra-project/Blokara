@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "items/icons.js"
-location: "L1142"
+community: "stationAnimations.js"
+location: "L1148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/stationAnimationsjs
 ---
 
 # WORKBENCH_ROLE
@@ -16,4 +16,4 @@ tags:
 - [[itemsicons.js]] - `imports` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

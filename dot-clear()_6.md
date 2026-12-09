@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "BlockReader"
-location: "L99"
+community: "dynamite.test.js"
+location: "L1871"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/dynamitetestjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_7]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-detach()_1]] - `calls` [INFERRED]
+- [[dot-detach()_2]] - `calls` [INFERRED]
+- [[dot-restore()_4]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

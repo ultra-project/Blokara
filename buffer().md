@@ -1,19 +1,18 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L70"
+community: "stationAnimations.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/stationAnimationsjs
 ---
 
 # buffer()
 
 ## Connections
-- [[chestAnimations.js]] - `contains` [EXTRACTED]
-- [[splitBarrel()]] - `calls` [EXTRACTED]
-- [[splitChest()]] - `calls` [EXTRACTED]
+- [[splitStation()]] - `calls` [EXTRACTED]
+- [[stationAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

@@ -1,19 +1,18 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/transport.test.js"
 type: "code"
-community: "EntityManager"
-location: "L54"
+community: "three"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/three
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[seeded()_8]] - `calls` [EXTRACTED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/three

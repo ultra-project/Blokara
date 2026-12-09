@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "Mob.js"
-location: "L304"
+community: "Stats"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/Stats
 ---
 
 # .tick()
 
 ## Connections
-- [[SulfurGoal]] - `method` [EXTRACTED]
+- [[dot-save()_2]] - `calls` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/Stats

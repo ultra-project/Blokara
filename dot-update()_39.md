@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L95"
+community: "ChestAnimations"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/ChestAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

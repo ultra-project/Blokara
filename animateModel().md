@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-loop()]] - `calls` [EXTRACTED]
-- [[dot-render()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_27]] - `calls` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
 - [[dot-updateElise()]] - `calls` [EXTRACTED]
 - [[dot-updateModel()]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[entity.test.js]] - `imports` [EXTRACTED]
 - [[faune-marine.test.js]] - `imports` [EXTRACTED]
 - [[faune.test.js]] - `imports` [EXTRACTED]
-- [[mix()]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]

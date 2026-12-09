@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Mob"
-location: "L251"
+community: "enchantGlint.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/enchantGlintjs
 ---
 
 # .position()
 
 ## Connections
-- [[Mob]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/enchantGlintjs

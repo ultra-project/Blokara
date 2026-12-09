@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L249"
+community: "EatGrassGoal"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/EatGrassGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[EatGrassGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/EatGrassGoal

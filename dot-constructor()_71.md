@@ -1,20 +1,24 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "Keybinds"
-location: "L52"
+community: "InventoryScreen"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/InventoryScreen
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-emit()]] - `calls` [EXTRACTED]
-- [[dot-rebuild()]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
-- [[load()]] - `calls` [EXTRACTED]
+- [[dot-fit()]] - `calls` [EXTRACTED]
+- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
+- [[dot-paintOver()]] - `calls` [EXTRACTED]
+- [[dot-placeBook()]] - `calls` [EXTRACTED]
+- [[dot-renderFooter()]] - `calls` [EXTRACTED]
+- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `calls` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

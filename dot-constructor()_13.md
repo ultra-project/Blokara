@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "PostFX"
-location: "L66"
+community: "sleep.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/sleepjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/sleepjs

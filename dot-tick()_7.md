@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L43"
+community: "SlimeGoal"
+location: "L444"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/SlimeGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-roam()]] - `calls` [EXTRACTED]
-- [[CloudGoal]] - `method` [EXTRACTED]
+- [[dot-chase()]] - `calls` [EXTRACTED]
+- [[MeleeGoal]] - `method` [EXTRACTED]
+- [[heightOf()]] - `calls` [EXTRACTED]
+- [[widthOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/SlimeGoal

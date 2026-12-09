@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Menus.js"
-location: "L24"
+community: "Achievements"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/Achievements
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()_2]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-save()_4]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/Achievements

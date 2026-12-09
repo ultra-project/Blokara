@@ -12,11 +12,11 @@ tags:
 # .explode()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [EXTRACTED]
-- [[dot-explosion()_1]] - `calls` [INFERRED]
+- [[dot-add()_2]] - `calls` [EXTRACTED]
+- [[dot-explosion()]] - `calls` [INFERRED]
 - [[dot-wave()]] - `calls` [EXTRACTED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
 - [[cubeDir()]] - `calls` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[rnd()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockReader

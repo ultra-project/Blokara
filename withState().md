@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "blocks.js"
+community: "withState"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/withState
 ---
 
 # withState()
 
 ## Connections
 - [[dot-buildingColumn()]] - `calls` [EXTRACTED]
-- [[dot-open()]] - `calls` [EXTRACTED]
-- [[dot-update()]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[dot-update()_4]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[EliseGenerator.js]] - `imports` [EXTRACTED]
 - [[NetherGenerator.js]] - `imports` [EXTRACTED]
@@ -104,8 +104,8 @@ tags:
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[slab()]] - `calls` [EXTRACTED]
-- [[stairs()_1]] - `calls` [EXTRACTED]
 - [[stairs()]] - `calls` [EXTRACTED]
+- [[stairs()_1]] - `calls` [EXTRACTED]
 - [[stateKeyOf()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[swapBase()]] - `calls` [EXTRACTED]
@@ -128,4 +128,4 @@ tags:
 - [[water.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/withState

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "Mob.js"
+community: "ChaseGoal"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/ChaseGoal
 ---
 
 # ai-illageois.js
@@ -29,4 +29,4 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/ChaseGoal

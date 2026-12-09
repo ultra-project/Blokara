@@ -1,38 +1,17 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "EntityManager"
-location: "L195"
+community: "FugitiveGoal"
+location: "L1007"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/FugitiveGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-computePaths()]] - `calls` [EXTRACTED]
-- [[dot-onDeath()]] - `calls` [EXTRACTED]
-- [[dot-separate()]] - `calls` [EXTRACTED]
-- [[dot-sweep()]] - `calls` [EXTRACTED]
-- [[dot-tick()_39]] - `calls` [INFERRED]
-- [[dot-tick()_38]] - `calls` [INFERRED]
-- [[dot-update()_34]] - `calls` [EXTRACTED]
-- [[dot-updateItems()]] - `calls` [EXTRACTED]
-- [[dot-updateSpawning()]] - `calls` [EXTRACTED]
-- [[dot-updateWither()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[carryItems()]] - `calls` [EXTRACTED]
-- [[run()_4]] - `calls` [INFERRED]
-- [[run()_5]] - `calls` [INFERRED]
-- [[run()_6]] - `calls` [INFERRED]
-- [[run()_7]] - `calls` [INFERRED]
-- [[run()_8]] - `calls` [INFERRED]
-- [[run()_9]] - `calls` [INFERRED]
-- [[run()_10]] - `calls` [INFERRED]
-- [[run()_11]] - `calls` [INFERRED]
-- [[specialTick()]] - `calls` [EXTRACTED]
-- [[ticks()_1]] - `calls` [INFERRED]
+- [[BossGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

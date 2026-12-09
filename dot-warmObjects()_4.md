@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/mannequins.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "mannequins.js"
-location: "L559"
+community: "enchantTable.js"
+location: "L692"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mannequinsjs
+  - community/enchantTablejs
 ---
 
 # .warmObjects()
 
 ## Connections
-- [[dot-geo()]] - `calls` [EXTRACTED]
-- [[Mannequins]] - `method` [EXTRACTED]
+- [[dot-buildRig()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mannequinsjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

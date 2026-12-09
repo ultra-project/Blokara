@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK_DEFS"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK_DEFS
 ---
 
 # BLOCK_DEFS
@@ -37,6 +37,7 @@ tags:
 - [[blockAnimations.js]] - `imports` [EXTRACTED]
 - [[blockDecor.js]] - `imports` [EXTRACTED]
 - [[blockReader.js]] - `imports` [EXTRACTED]
+- [[blockTextures.js]] - `imports` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
@@ -108,6 +109,7 @@ tags:
 - [[stations.js]] - `imports` [EXTRACTED]
 - [[structurescommon.js]] - `imports` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
+- [[textures.test.js]] - `imports` [EXTRACTED]
 - [[throwables.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[treeFall.js]] - `imports` [EXTRACTED]
@@ -122,4 +124,4 @@ tags:
 - [[workbenchAnimations.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

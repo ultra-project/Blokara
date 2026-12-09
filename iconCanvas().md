@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "blockDecor.js"
-location: "L1846"
+location: "L1853"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # iconCanvas()
 
 ## Connections
-- [[dot-build()_7]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[blockDecor.js]] - `imports` [EXTRACTED]
 - [[drawIcon()]] - `calls` [EXTRACTED]
 - [[flatGeometry()]] - `calls` [EXTRACTED]

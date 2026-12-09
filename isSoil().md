@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "trees.js"
+community: "biomes.test.js"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treesjs
+  - community/biomestestjs
 ---
 
 # isSoil()
@@ -15,4 +15,4 @@ tags:
 - [[treeAt()]] - `calls` [EXTRACTED]
 - [[treePlacement.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treesjs
+#graphify/code #graphify/EXTRACTED #community/biomestestjs

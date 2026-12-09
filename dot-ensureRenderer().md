@@ -13,8 +13,9 @@ tags:
 
 ## Connections
 - [[dot-prepare()]] - `calls` [EXTRACTED]
-- [[dot-update()_27]] - `calls` [EXTRACTED]
+- [[dot-update()_26]] - `calls` [EXTRACTED]
 - [[AvatarPreview]] - `method` [EXTRACTED]
+- [[W()]] - `indirect_call` [INFERRED]
 - [[guardShaders()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

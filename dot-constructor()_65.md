@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "chestAnimations.js"
-location: "L240"
+community: "main.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chestAnimationsjs
+  - community/mainjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

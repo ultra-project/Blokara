@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "surroundings.js"
-location: "L40"
+community: "spritePixels"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/surroundingsjs
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[Surroundings]] - `method` [EXTRACTED]
-- [[buildKindTable()]] - `calls` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/surroundingsjs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

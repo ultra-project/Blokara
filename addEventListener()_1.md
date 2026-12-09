@@ -1,17 +1,17 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/hitbox.test.js"
 type: "code"
-community: "getItem"
-location: "L14"
+community: "behaviors.js"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/behaviorsjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[hitbox.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

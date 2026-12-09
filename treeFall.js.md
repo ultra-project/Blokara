@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/treeFall.js"
 type: "code"
-community: "treeFall.js"
+community: "stationAnimations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/stationAnimationsjs
 ---
 
 # treeFall.js
@@ -47,10 +47,10 @@ tags:
 - [[octantGeometry()]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_6]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 - [[terrainGeometry()]] - `imports` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tipAcceleration()]] - `contains` [EXTRACTED]
 - [[tipModel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

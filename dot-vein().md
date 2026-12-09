@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "blockIndex"
+community: "NetherGenerator.js"
 location: "L517"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/NetherGeneratorjs
 ---
 
 # .vein()
@@ -16,4 +16,4 @@ tags:
 - [[NetherGenerator]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

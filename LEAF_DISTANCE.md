@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/abattage.js"
 type: "code"
-community: "treeFall.js"
+community: "TreeFalls"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/TreeFalls
 ---
 
 # LEAF_DISTANCE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[abattage.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

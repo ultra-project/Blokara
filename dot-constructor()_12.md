@@ -1,25 +1,24 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: ".constructor"
-location: "L53"
+community: "BookScreen"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/BookScreen
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-bindEvents()]] - `calls` [EXTRACTED]
-- [[dot-onChange()]] - `calls` [INFERRED]
-- [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
-- [[Experience]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[createCrack()]] - `calls` [EXTRACTED]
-- [[createHighlight()]] - `calls` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
+- [[dot-showSign()]] - `calls` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[dot-turn()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
+- [[leatherTexture()]] - `calls` [EXTRACTED]
+- [[paperTexture()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/BookScreen

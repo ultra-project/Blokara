@@ -8,7 +8,7 @@ members: 120
 **Members:** 120 nodes
 
 ## Members
-- [[ACTIONS_1]] - code - src/audio/synth.js
+- [[ACTIONS]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
@@ -55,7 +55,7 @@ members: 120
 - [[glassSound()]] - code - src/audio/synth.js
 - [[golemBuildSound()]] - code - src/audio/synth.js
 - [[golemClankSound()]] - code - src/audio/synth.js
-- [[grain()_1]] - code - src/audio/synth.js
+- [[grain()]] - code - src/audio/synth.js
 - [[guetteurRoarSound()]] - code - src/audio/synth.js
 - [[gurgleSound()]] - code - src/audio/synth.js
 - [[harnessSound()]] - code - src/audio/synth.js
@@ -137,14 +137,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 52 edges to [[_COMMUNITY_offline.js]]
+- 68 edges to [[_COMMUNITY_offline.js]]
 - 36 edges to [[_COMMUNITY_portalOpening.js]]
-- 28 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_music.js]]
+- 14 edges to [[_COMMUNITY_audio.test.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 136, connects to 4 communities
+- [[synth.js]] - degree 136, connects to 3 communities
 - [[noise()]] - degree 104, connects to 3 communities
 - [[envAD()]] - degree 94, connects to 3 communities
 - [[sweepOsc()]] - degree 89, connects to 3 communities
-- [[rand()]] - degree 79, connects to 3 communities
+- [[sounds.js]] - degree 110, connects to 2 communities

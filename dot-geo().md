@@ -12,8 +12,8 @@ tags:
 # .geo()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_4]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_5]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mannequinsjs

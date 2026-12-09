@@ -12,10 +12,10 @@ tags:
 # gelisoufre()
 
 ## Connections
-- [[grain()]] - `calls` [EXTRACTED]
-- [[mix()]] - `calls` [EXTRACTED]
+- [[grain()_1]] - `calls` [EXTRACTED]
+- [[mix()_1]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 

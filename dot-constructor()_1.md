@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/shellBoxes.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "shellBoxes.js"
-location: "L46"
+community: "Quality.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/shellBoxesjs
+  - community/Qualityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ShellBoxes]] - `method` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[levelIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/shellBoxesjs
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

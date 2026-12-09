@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AudioEngine]] - `contains` [EXTRACTED]
-- [[CATEGORIES_1]] - `imports` [EXTRACTED]
+- [[CATEGORIES]] - `imports` [EXTRACTED]
 - [[DEFAULT_BURST]] - `contains` [EXTRACTED]
 - [[HEARING_DISTANCE]] - `contains` [EXTRACTED]
 - [[NO_PARAMS]] - `contains` [EXTRACTED]

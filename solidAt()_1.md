@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/profondeurs.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "profondeurs.js"
-location: "L34"
+community: "throwables.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/throwablesjs
 ---
 
 # solidAt()
 
 ## Connections
-- [[profondeurs.js]] - `contains` [EXTRACTED]
-- [[tickShots()]] - `calls` [EXTRACTED]
+- [[dot-update()_32]] - `calls` [EXTRACTED]
+- [[throwables.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/throwablesjs

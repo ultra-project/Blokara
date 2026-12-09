@@ -1,22 +1,22 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "BeaconBeams"
+community: "beaconBeams.js"
 location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BeaconBeams
+  - community/beaconBeamsjs
 ---
 
 # .setColors()
 
 ## Connections
 - [[dot-activate()]] - `calls` [EXTRACTED]
-- [[dot-update()_33]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_8]] - `calls` [EXTRACTED]
+- [[dot-update()_27]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_7]] - `calls` [EXTRACTED]
 - [[BeaconBeams]] - `method` [EXTRACTED]
 - [[beamMaterial()]] - `calls` [EXTRACTED]
 - [[vivid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BeaconBeams
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

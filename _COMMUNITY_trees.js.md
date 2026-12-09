@@ -1,26 +1,19 @@
 ---
 type: community
-members: 56
+members: 36
 ---
 
 # trees.js
 
-**Members:** 56 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[DIRS4]] - code - src/world/features/trees.js
+- [[DIRS4_1]] - code - src/world/features/trees.js
 - [[DIRS8]] - code - src/world/features/trees.js
-- [[MAX_TREE_RADIUS]] - code - src/world/features/trees.js
 - [[NESTS]] - code - src/world/features/trees.js
 - [[POPLAR_LEAVES]] - code - src/world/features/trees.js
-- [[SAPLINGS]] - code - src/gameplay/saplings.js
-- [[SCRATCH_2]] - code - src/world/features/treePlacement.js
-- [[SCRATCH2]] - code - src/world/features/treePlacement.js
-- [[SOFT_1]] - code - src/world/features/trees.js
-- [[SOILS]] - code - src/gameplay/saplings.js
-- [[TABLE]] - code - src/world/features/treePlacement.js
 - [[VINES]] - code - src/world/features/trees.js
-- [[WOOD_1]] - code - src/world/features/trees.js
+- [[WOOD]] - code - src/world/features/trees.js
 - [[acacia()]] - code - src/world/features/trees.js
 - [[acajou()]] - code - src/world/features/trees.js
 - [[acajouGeant()]] - code - src/world/features/trees.js
@@ -40,30 +33,17 @@ members: 56
 - [[epicea()]] - code - src/world/features/trees.js
 - [[erable()]] - code - src/world/features/trees.js
 - [[facingOf()]] - code - src/world/features/trees.js
-- [[findSquare()]] - code - src/gameplay/saplings.js
-- [[growSapling()]] - code - src/gameplay/saplings.js
-- [[growTree()]] - code - src/world/features/trees.js
-- [[hasRoom()]] - code - src/gameplay/saplings.js
-- [[int()]] - code - src/world/features/trees.js
-- [[isSoil()]] - code - src/world/features/treePlacement.js
-- [[leaf()]] - code - src/world/features/trees.js
-- [[lightAt()_2]] - code - src/gameplay/saplings.js
+- [[int()_1]] - code - src/world/features/trees.js
+- [[leaf()_1]] - code - src/world/features/trees.js
 - [[log()]] - code - src/world/features/trees.js
 - [[paletuvier()]] - code - src/world/features/trees.js
 - [[peuplier()]] - code - src/world/features/trees.js
-- [[placeTrees()]] - code - src/world/features/treePlacement.js
 - [[roundCanopy()]] - code - src/world/features/trees.js
-- [[sameBase()]] - code - src/world/blocks.js
-- [[saplings.js]] - code - src/gameplay/saplings.js
 - [[saule()]] - code - src/world/features/trees.js
 - [[sylvelune()]] - code - src/world/features/trees.js
-- [[table()]] - code - src/world/features/treePlacement.js
-- [[treeAt()]] - code - src/world/features/treePlacement.js
-- [[treePlacement.js]] - code - src/world/features/treePlacement.js
 - [[trees.js]] - code - src/world/features/trees.js
 - [[trunk2()]] - code - src/world/features/trees.js
 - [[vine()]] - code - src/world/features/trees.js
-- [[worldIO()]] - code - src/world/features/trees.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,20 +53,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 4 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
-- 2 edges to [[_COMMUNITY_pyramid.js]]
-- 2 edges to [[_COMMUNITY_citadelle.js]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 10 edges to [[_COMMUNITY_biomes.test.js]]
+- 5 edges to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_citadelle.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[treePlacement.js]] - degree 25, connects to 5 communities
-- [[trees.js]] - degree 53, connects to 4 communities
-- [[saplings.js]] - degree 23, connects to 4 communities
-- [[growTree()]] - degree 8, connects to 3 communities
-- [[placeTrees()]] - degree 6, connects to 3 communities
+- [[trees.js]] - degree 53, connects to 7 communities
+- [[chenePale()]] - degree 6, connects to 1 community
+- [[erable()]] - degree 5, connects to 1 community
+- [[beeNest()]] - degree 4, connects to 1 community
+- [[saule()]] - degree 4, connects to 1 community

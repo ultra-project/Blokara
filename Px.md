@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "spritePixels"
-location: "L251"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,12 +12,12 @@ tags:
 # Px
 
 ## Connections
-- [[dot-constructor()_130]] - `method` [EXTRACTED]
+- [[dot-constructor()_7]] - `method` [EXTRACTED]
 - [[dot-disc()]] - `method` [EXTRACTED]
-- [[dot-has()_1]] - `method` [EXTRACTED]
+- [[dot-has()]] - `method` [EXTRACTED]
 - [[dot-line()]] - `method` [EXTRACTED]
 - [[dot-rect()]] - `method` [EXTRACTED]
-- [[dot-set()_7]] - `method` [EXTRACTED]
+- [[dot-set()_2]] - `method` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[spritePixels()]] - `calls` [EXTRACTED]
 

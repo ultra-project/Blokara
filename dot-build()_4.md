@@ -1,25 +1,25 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
-location: "L225"
+community: "chestAnimations.js"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/chestAnimationsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-start()_31]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[buildHeldItem()]] - `calls` [EXTRACTED]
-- [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[geometryFrom()_2]] - `calls` [EXTRACTED]
+- [[dot-open()_11]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[geometryFrom()_1]] - `calls` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[haloMaterial()_1]] - `calls` [EXTRACTED]
-- [[meshOne()_2]] - `calls` [EXTRACTED]
-- [[splitWorkbench()]] - `calls` [EXTRACTED]
+- [[glowMaterial()]] - `calls` [EXTRACTED]
+- [[meshOne()]] - `calls` [EXTRACTED]
+- [[splitBarrel()]] - `calls` [EXTRACTED]
+- [[splitChest()]] - `calls` [EXTRACTED]
+- [[textures()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

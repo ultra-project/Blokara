@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "Fireball"
-location: "L32"
+community: "WorkbenchAnimations"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/WorkbenchAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

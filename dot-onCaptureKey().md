@@ -12,8 +12,8 @@ tags:
 # .onCaptureKey()
 
 ## Connections
-- [[dot-build()_5]] - `calls` [EXTRACTED]
-- [[dot-constructor()_111]] - `calls` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_2]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
 

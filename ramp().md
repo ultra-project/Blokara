@@ -1,0 +1,37 @@
+---
+source_file: "src/world/blockTextures.js"
+type: "code"
+community: "blockTextures.js"
+location: "L98"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/blockTexturesjs
+---
+
+# ramp()
+
+## Connections
+- [[baleEnd()]] - `calls` [EXTRACTED]
+- [[baleSide()]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[clamp01()]] - `calls` [EXTRACTED]
+- [[comb()]] - `calls` [EXTRACTED]
+- [[coral()]] - `calls` [EXTRACTED]
+- [[facets()]] - `calls` [EXTRACTED]
+- [[fineRock()]] - `calls` [EXTRACTED]
+- [[hiveBody()]] - `calls` [EXTRACTED]
+- [[hiveBottom()]] - `calls` [EXTRACTED]
+- [[hiveTop()]] - `calls` [EXTRACTED]
+- [[jelly()]] - `calls` [EXTRACTED]
+- [[kelpEnd()]] - `calls` [EXTRACTED]
+- [[kelpSide()]] - `calls` [EXTRACTED]
+- [[marble()]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
+- [[moss()]] - `calls` [EXTRACTED]
+- [[mushroom()]] - `calls` [EXTRACTED]
+- [[nuggets()]] - `calls` [EXTRACTED]
+- [[reefStone()]] - `calls` [EXTRACTED]
+- [[sponge()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "getItem"
+community: "EntityManager.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/EntityManagerjs
 ---
 
 # TICK
@@ -30,4 +30,4 @@ tags:
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/boite-clapet.test.js"
 type: "code"
-community: "Player.js"
+community: "BLOCK_DEFS"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/BLOCK_DEFS
 ---
 
 # BOXES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[boite-clapet.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

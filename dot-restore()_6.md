@@ -1,19 +1,20 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Simulation"
-location: "L560"
+community: "Experience"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/Experience
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-park()]] - `calls` [EXTRACTED]
-- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `calls` [EXTRACTED]
+- [[dot-restore()_2]] - `calls` [INFERRED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[pointsToNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/Experience

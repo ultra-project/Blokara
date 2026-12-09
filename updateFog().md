@@ -12,7 +12,7 @@ tags:
 # updateFog()
 
 ## Connections
-- [[frame()_2]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainjs

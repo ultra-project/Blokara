@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "stationAnimations.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/stationAnimationsjs
 ---
 
 # MAX_SHOWN
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".step"
+community: "Vitals"
 location: "L654"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/step
+  - community/Vitals
 ---
 
 # .blockUnderFeet()
@@ -16,4 +16,4 @@ tags:
 - [[dot-applyPhysics()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/step
+#graphify/code #graphify/EXTRACTED #community/Vitals

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/heldItem.js"
 type: "code"
-community: "AvatarPreview.js"
+community: "blockDecor.js"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AvatarPreviewjs
+  - community/blockDecorjs
 ---
 
 # flatGeometry()
@@ -16,4 +16,4 @@ tags:
 - [[heldItem.js]] - `contains` [EXTRACTED]
 - [[iconCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/render/explosionFX.js"
 type: "code"
-community: "Vehicle.js"
-location: "L21"
+community: "BlockReader"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `method` [EXTRACTED]
+- [[shadedCube()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

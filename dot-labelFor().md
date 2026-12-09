@@ -1,12 +1,12 @@
 ---
 source_file: "src/input/keybinds.js"
 type: "code"
-community: "Options.js"
+community: "Keybinds"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/Keybinds
 ---
 
 # .labelFor()
@@ -15,4 +15,4 @@ tags:
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[Keybinds]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

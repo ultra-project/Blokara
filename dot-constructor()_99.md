@@ -1,20 +1,23 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "Hud.js"
-location: "L39"
+community: "Menus.js"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/Menusjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-renderHotbar()]] - `calls` [EXTRACTED]
-- [[dot-showItemName()]] - `calls` [EXTRACTED]
-- [[Hud]] - `method` [EXTRACTED]
-- [[bar()]] - `calls` [EXTRACTED]
+- [[dot-nextTip()]] - `calls` [EXTRACTED]
+- [[dot-showMain()]] - `calls` [EXTRACTED]
+- [[dot-showWorlds()]] - `calls` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
+- [[controlsHtml()]] - `calls` [EXTRACTED]
+- [[creditsHtml()]] - `calls` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

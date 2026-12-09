@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/abattage.js"
 type: "code"
-community: "treeFall.js"
+community: "TreeFalls"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/TreeFalls
 ---
 
 # isTreeLeaf()
@@ -16,4 +16,4 @@ tags:
 - [[abattage.test.js]] - `imports` [EXTRACTED]
 - [[findTree()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/TreeFalls

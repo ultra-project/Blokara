@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "behaviors.js"
+community: "farming.js"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/farmingjs
 ---
 
 # hasRandomTick()
@@ -20,4 +20,4 @@ tags:
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[waterArea()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/farmingjs

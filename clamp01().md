@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/beaconBeams.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "beaconBeams.js"
-location: "L34"
+community: "blockTextures.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/beaconBeamsjs
+  - community/blockTexturesjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-updateRig()_1]] - `calls` [EXTRACTED]
-- [[beaconBeams.js]] - `contains` [EXTRACTED]
-- [[vivid()]] - `calls` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[ramp()]] - `calls` [EXTRACTED]
+- [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

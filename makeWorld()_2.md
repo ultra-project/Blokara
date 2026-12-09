@@ -1,17 +1,17 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/rampes.test.js"
 type: "code"
-community: "getItem"
-location: "L24"
+community: "rampes.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/rampesjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[rampes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/rampesjs

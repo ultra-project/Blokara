@@ -2,7 +2,7 @@
 source_file: "src/entity/ai.js"
 type: "code"
 community: "Goal"
-location: "L831"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .canContinue()
 
 ## Connections
-- [[StriderGoal]] - `method` [EXTRACTED]
+- [[dot-canStart()_23]] - `calls` [EXTRACTED]
+- [[Goal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Goal

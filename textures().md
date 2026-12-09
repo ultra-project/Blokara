@@ -12,8 +12,8 @@ tags:
 # textures()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-warmObjects()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_6]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `contains` [EXTRACTED]
 - [[pixelTexture()]] - `calls` [EXTRACTED]
 

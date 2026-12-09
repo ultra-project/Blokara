@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "audio.test.js"
-location: "L213"
+community: "WorkbenchAnimations"
+location: "L425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/WorkbenchAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-sweep()_2]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations

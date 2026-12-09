@@ -1,23 +1,17 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/ui/SurvivalHud.js"
 type: "code"
-community: "World"
-location: "L262"
+community: "SurvivalHud"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/SurvivalHud
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_26]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[SurvivalHud]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/SurvivalHud

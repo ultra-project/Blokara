@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Player.js"
+community: "BlockEntities.js"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/BlockEntitiesjs
 ---
 
 # .tick()
@@ -17,4 +17,4 @@ tags:
 - [[tickBrewingStand()]] - `calls` [EXTRACTED]
 - [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/BlockEntitiesjs

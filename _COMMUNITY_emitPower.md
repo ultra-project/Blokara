@@ -31,10 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_voltite.js]]
-- 12 edges to [[_COMMUNITY_voltite-machines.js]]
+- 21 edges to [[_COMMUNITY_voltite.js]]
+- 11 edges to [[_COMMUNITY_voltite-machines.js]]
 - 4 edges to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_withState]]
 
 ## Top bridge nodes
 - [[emitPower()]] - degree 10, connects to 3 communities

@@ -12,11 +12,11 @@ tags:
 # commands.js
 
 ## Connections
-- [[ALIASES]] - `contains` [EXTRACTED]
+- [[ALIASES_1]] - `contains` [EXTRACTED]
 - [[COMMANDS]] - `contains` [EXTRACTED]
 - [[Chat.js]] - `imports_from` [EXTRACTED]
 - [[CommandError]] - `contains` [EXTRACTED]
-- [[DIFFICULTIES]] - `contains` [EXTRACTED]
+- [[DIFFICULTIES_1]] - `contains` [EXTRACTED]
 - [[DIFF_ALIASES]] - `contains` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]

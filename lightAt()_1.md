@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/nature.js"
+source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "behaviors.js"
-location: "L15"
+community: "biomes.test.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/biomestestjs
 ---
 
 # lightAt()
 
 ## Connections
-- [[nature.js]] - `contains` [EXTRACTED]
+- [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/biomestestjs

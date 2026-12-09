@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "getItem"
+community: "elise-entities.test.js"
 location: "L1115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/elise-entitiestestjs
 ---
 
 # .findMate()
@@ -15,4 +15,4 @@ tags:
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[canMate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

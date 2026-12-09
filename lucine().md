@@ -15,7 +15,7 @@ tags:
 - [[eyes()]] - `calls` [EXTRACTED]
 - [[glow()]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 - [[rgb()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/rgb

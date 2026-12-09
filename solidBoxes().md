@@ -12,7 +12,7 @@ tags:
 # solidBoxes()
 
 ## Connections
-- [[def()_3]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[fonctionnels.js]] - `indirect_call` [INFERRED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 

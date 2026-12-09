@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "BlockReader"
-location: "L116"
+community: "Achievements"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Achievements
 ---
 
 # .add()
 
 ## Connections
-- [[dot-explode()]] - `calls` [EXTRACTED]
-- [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_112]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Achievements

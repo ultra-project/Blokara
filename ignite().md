@@ -12,7 +12,7 @@ tags:
 # ignite()
 
 ## Connections
-- [[consume()_3]] - `calls` [EXTRACTED]
+- [[consume()_4]] - `calls` [EXTRACTED]
 - [[def()_4]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]

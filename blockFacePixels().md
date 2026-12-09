@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "items/icons.js"
-location: "L1924"
+location: "L1931"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,5 +17,6 @@ tags:
 - [[hashPix()]] - `calls` [EXTRACTED]
 - [[heldItem.js]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[textures.test.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/items/iconsjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/TerrainMaterial.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "World.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/Worldjs
 ---
 
 # TerrainMaterial.js
@@ -19,8 +19,13 @@ tags:
 - [[PATTERN_DEFINES]] - `contains` [EXTRACTED]
 - [[SPRITE_COUNT]] - `imports` [EXTRACTED]
 - [[SPRITE_TILE]] - `imports` [EXTRACTED]
+- [[TEX_DRAWS]] - `imports` [EXTRACTED]
+- [[TEX_ROLES]] - `imports` [EXTRACTED]
+- [[TEX_VARIANT]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports_from` [EXTRACTED]
+- [[blockTextures.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
+- [[createBlockTexAtlas()]] - `contains` [EXTRACTED]
 - [[createSpriteAtlas()]] - `contains` [EXTRACTED]
 - [[createTerrainMaterial()]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
@@ -28,6 +33,7 @@ tags:
 - [[mesher.js]] - `imports_from` [EXTRACTED]
 - [[shaderLib.js]] - `imports_from` [EXTRACTED]
 - [[spritePixels()]] - `imports` [EXTRACTED]
+- [[texAtlasPixels()]] - `imports` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Worldjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/beaconBeams.js"
 type: "code"
-community: "BeaconBeams"
+community: "beaconBeams.js"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BeaconBeams
+  - community/beaconBeamsjs
 ---
 
 # beamMaterial()
@@ -15,4 +15,4 @@ tags:
 - [[dot-setColors()]] - `calls` [EXTRACTED]
 - [[beaconBeams.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BeaconBeams
+#graphify/code #graphify/EXTRACTED #community/beaconBeamsjs

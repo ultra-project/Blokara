@@ -1,29 +1,22 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "offline.js"
-location: "L231"
+community: "throwables.js"
+location: "L159"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/offlinejs
+  - graphify/EXTRACTED
+  - community/throwablesjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[fireSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_5]] - `calls` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-hitsMob()]] - `calls` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[dot-splash()_1]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
+- [[run()_12]] - `calls` [INFERRED]
+- [[solidAt()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/throwablesjs

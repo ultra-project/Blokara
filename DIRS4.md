@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/trees.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "trees.js"
-location: "L52"
+community: "EntityManager.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treesjs
+  - community/EntityManagerjs
 ---
 
 # DIRS4
 
 ## Connections
-- [[trees.js]] - `contains` [EXTRACTED]
+- [[blockReader.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treesjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

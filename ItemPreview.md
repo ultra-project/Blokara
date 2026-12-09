@@ -1,20 +1,20 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "ItemPreview"
+community: "AvatarPreview.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/AvatarPreviewjs
 ---
 
 # ItemPreview
 
 ## Connections
-- [[dot-clear()]] - `method` [EXTRACTED]
-- [[dot-constructor()_73]] - `calls` [EXTRACTED]
-- [[dot-constructor()_15]] - `method` [EXTRACTED]
+- [[dot-clear()_7]] - `method` [EXTRACTED]
+- [[dot-constructor()_71]] - `calls` [EXTRACTED]
+- [[dot-constructor()_81]] - `method` [EXTRACTED]
 - [[dot-hide()]] - `method` [EXTRACTED]
 - [[dot-init()]] - `method` [EXTRACTED]
 - [[dot-loop()]] - `method` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[ItemPreview.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/AvatarPreviewjs

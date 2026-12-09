@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "audio.test.js"
+community: "offline.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/offlinejs
 ---
 
 # mobVoices.js
 
 ## Connections
-- [[ALIASES_1]] - `contains` [EXTRACTED]
+- [[ALIASES]] - `contains` [EXTRACTED]
 - [[KNOWN_VOICES]] - `contains` [EXTRACTED]
 - [[VOICES]] - `contains` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[vocal()]] - `contains` [EXTRACTED]
 - [[voiceKeyFor()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

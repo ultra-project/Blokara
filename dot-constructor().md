@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "fonctionnels.js"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/fonctionnelsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

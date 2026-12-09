@@ -12,7 +12,7 @@ tags:
 # setPortalOpener()
 
 ## Connections
-- [[dot-dispose()_2]] - `calls` [EXTRACTED]
+- [[dot-dispose()_1]] - `calls` [EXTRACTED]
 - [[dot-install()]] - `calls` [EXTRACTED]
 - [[portal.js]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]

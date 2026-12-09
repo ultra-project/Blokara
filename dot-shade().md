@@ -1,0 +1,19 @@
+---
+source_file: "src/world/blockTextures.js"
+type: "code"
+community: "blockTextures.js"
+location: "L93"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/blockTexturesjs
+---
+
+# .shade()
+
+## Connections
+- [[dot-get()_1]] - `calls` [EXTRACTED]
+- [[Tile]] - `method` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

@@ -12,9 +12,9 @@ tags:
 # sigilTexture()
 
 ## Connections
-- [[canvasTexture()_1]] - `calls` [EXTRACTED]
+- [[canvasTexture()]] - `calls` [EXTRACTED]
 - [[enchantTable.js]] - `contains` [EXTRACTED]
-- [[seeded()_9]] - `calls` [EXTRACTED]
+- [[seeded()_6]] - `calls` [EXTRACTED]
 - [[sharedResources()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

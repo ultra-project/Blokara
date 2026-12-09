@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "AchievementsView.js"
+community: "Achievements"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/Achievements
 ---
 
 # achievements.js
@@ -18,7 +18,7 @@ tags:
 - [[Achievements]] - `contains` [EXTRACTED]
 - [[AchievementsView.js]] - `re_exports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[HAVE]] - `contains` [EXTRACTED]
+- [[HAVE_1]] - `contains` [EXTRACTED]
 - [[SPECIES]] - `imports` [EXTRACTED]
 - [[blockKey()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[succes.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/Achievements

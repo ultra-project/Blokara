@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/world/structures/village.js"
 type: "code"
-community: "portalOpening.js"
-location: "L168"
+community: "withState"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/withState
 ---
 
 # STYLES
 
 ## Connections
-- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[village.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/withState

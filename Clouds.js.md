@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Clouds.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "World.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/Worldjs
 ---
 
 # Clouds.js
@@ -18,4 +18,4 @@ tags:
 - [[shaderLib.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Worldjs

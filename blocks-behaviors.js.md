@@ -12,8 +12,8 @@ tags:
 # blocks-behaviors.js
 
 ## Connections
-- [[dot-key()_1]] - `indirect_call` [INFERRED]
-- [[B()_3]] - `contains` [EXTRACTED]
+- [[dot-key()]] - `indirect_call` [INFERRED]
+- [[B()_2]] - `contains` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_COUNT]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
@@ -29,7 +29,7 @@ tags:
 - [[OPPOSITE]] - `imports` [EXTRACTED]
 - [[SAND]] - `contains` [EXTRACTED]
 - [[SOIL]] - `contains` [EXTRACTED]
-- [[SOUL]] - `contains` [EXTRACTED]
+- [[SOUL_1]] - `contains` [EXTRACTED]
 - [[behaviors.js]] - `re_exports` [EXTRACTED]
 - [[blockDrops()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -67,7 +67,7 @@ tags:
 - [[nether-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[nether.test.js]] - `imports_from` [EXTRACTED]
 - [[onBroken()]] - `indirect_call` [INFERRED]
-- [[one()_2]] - `contains` [EXTRACTED]
+- [[one()_3]] - `contains` [EXTRACTED]
 - [[partnerOf()]] - `contains` [EXTRACTED]
 - [[placeDirect()]] - `contains` [EXTRACTED]
 - [[placed()]] - `contains` [EXTRACTED]

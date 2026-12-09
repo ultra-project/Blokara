@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[PlayerView]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[frame()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/mainjs

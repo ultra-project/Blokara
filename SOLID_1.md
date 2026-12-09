@@ -1,27 +1,17 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "EntityManager.js"
-location: "L7"
+community: "NetherGenerator.js"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/NetherGeneratorjs
 ---
 
 # SOLID
 
 ## Connections
-- [[Arrow.js]] - `imports` [EXTRACTED]
-- [[Body.js]] - `imports` [EXTRACTED]
-- [[EntityManager.js]] - `imports` [EXTRACTED]
-- [[Fireball.js]] - `imports` [EXTRACTED]
-- [[Mob.js]] - `imports` [EXTRACTED]
-- [[Vehicle.js]] - `imports` [EXTRACTED]
-- [[ai.js]] - `imports` [EXTRACTED]
-- [[blockReader.js]] - `contains` [EXTRACTED]
-- [[pathfinding.js]] - `imports` [EXTRACTED]
-- [[spawning.js]] - `imports` [EXTRACTED]
-- [[specials.js]] - `imports` [EXTRACTED]
+- [[NetherGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "stationAnimations.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/stationAnimationsjs
 ---
 
 # workbenchAnimations.js
@@ -22,16 +22,16 @@ tags:
 - [[SHAPE]] - `imports` [EXTRACTED]
 - [[STRIKE_TIME]] - `contains` [EXTRACTED]
 - [[WorkbenchAnimations]] - `contains` [EXTRACTED]
-- [[_axis_2]] - `contains` [EXTRACTED]
+- [[_axis_1]] - `contains` [EXTRACTED]
 - [[bindWorkbenchAnimations()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
-- [[buffer()_2]] - `contains` [EXTRACTED]
+- [[buffer()_1]] - `contains` [EXTRACTED]
 - [[buildChunkMesh()]] - `imports` [EXTRACTED]
 - [[buildHeldItem()]] - `imports` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[disposeHeldItem()]] - `imports` [EXTRACTED]
 - [[etabli.test.js]] - `imports_from` [EXTRACTED]
-- [[geometryFrom()_2]] - `contains` [EXTRACTED]
+- [[geometryFrom()]] - `contains` [EXTRACTED]
 - [[getTerrainMaterial()]] - `imports` [EXTRACTED]
 - [[halo()]] - `contains` [EXTRACTED]
 - [[haloMaterial()_1]] - `contains` [EXTRACTED]
@@ -52,4 +52,4 @@ tags:
 - [[timeline()]] - `contains` [EXTRACTED]
 - [[tintHeldItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

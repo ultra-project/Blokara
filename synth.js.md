@@ -12,7 +12,7 @@ tags:
 # synth.js
 
 ## Connections
-- [[ACTIONS_1]] - `contains` [EXTRACTED]
+- [[ACTIONS]] - `contains` [EXTRACTED]
 - [[MATERIAL_SOUNDS]] - `contains` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[arrowWhooshSound()]] - `contains` [EXTRACTED]
@@ -63,7 +63,7 @@ tags:
 - [[glassSound()]] - `contains` [EXTRACTED]
 - [[golemBuildSound()]] - `contains` [EXTRACTED]
 - [[golemClankSound()]] - `contains` [EXTRACTED]
-- [[grain()_1]] - `contains` [EXTRACTED]
+- [[grain()]] - `contains` [EXTRACTED]
 - [[guetteurRoarSound()]] - `contains` [EXTRACTED]
 - [[gurgleSound()]] - `contains` [EXTRACTED]
 - [[harnessSound()]] - `contains` [EXTRACTED]
@@ -91,7 +91,7 @@ tags:
 - [[noteSound()]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
 - [[pageSound()]] - `contains` [EXTRACTED]
-- [[pick()_2]] - `contains` [EXTRACTED]
+- [[pick()]] - `contains` [EXTRACTED]
 - [[pickupSound()]] - `contains` [EXTRACTED]
 - [[ping()]] - `contains` [EXTRACTED]
 - [[pistonSound()]] - `contains` [EXTRACTED]

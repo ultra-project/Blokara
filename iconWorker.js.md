@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/iconWorker.js"
 type: "code"
-community: "blockDecor.js"
+community: "items/icons.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/items/iconsjs
 ---
 
 # iconWorker.js
@@ -15,4 +15,4 @@ tags:
 - [[encodeIcons()]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

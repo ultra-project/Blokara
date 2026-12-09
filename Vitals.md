@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Player.js"
+community: "Vitals"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/Vitals
 ---
 
 # Vitals
@@ -15,9 +15,9 @@ tags:
 - [[dot-addEffect()]] - `method` [EXTRACTED]
 - [[dot-addExhaustion()]] - `method` [EXTRACTED]
 - [[dot-canSprint()]] - `method` [EXTRACTED]
-- [[dot-constructor()_12]] - `calls` [EXTRACTED]
-- [[dot-constructor()_21]] - `method` [EXTRACTED]
-- [[dot-damage()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_17]] - `calls` [EXTRACTED]
+- [[dot-constructor()_9]] - `method` [EXTRACTED]
+- [[dot-damage()]] - `method` [EXTRACTED]
 - [[dot-dead()]] - `method` [EXTRACTED]
 - [[dot-eat()]] - `method` [EXTRACTED]
 - [[dot-effect()]] - `method` [EXTRACTED]
@@ -26,12 +26,12 @@ tags:
 - [[dot-heal()]] - `method` [EXTRACTED]
 - [[dot-reset()_1]] - `method` [EXTRACTED]
 - [[dot-restore()_3]] - `method` [EXTRACTED]
-- [[dot-serialize()_3]] - `method` [EXTRACTED]
+- [[dot-serialize()_9]] - `method` [EXTRACTED]
 - [[dot-tick()_1]] - `method` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[Vitals.js]] - `contains` [EXTRACTED]
 - [[balise.test.js]] - `imports` [EXTRACTED]
-- [[fakePlayer()_2]] - `calls` [EXTRACTED]
+- [[fakePlayer()]] - `calls` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
 - [[inventes.test.js]] - `imports` [EXTRACTED]
 - [[makePlayer()_2]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/Vitals

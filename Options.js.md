@@ -12,9 +12,9 @@ tags:
 # Options.js
 
 ## Connections
-- [[ACTIONS]] - `imports` [EXTRACTED]
+- [[ACTIONS_1]] - `imports` [EXTRACTED]
 - [[DEFAULT_OPTIONS]] - `contains` [EXTRACTED]
-- [[DIFFICULTIES_1]] - `contains` [EXTRACTED]
+- [[DIFFICULTIES]] - `contains` [EXTRACTED]
 - [[FORMATS]] - `contains` [EXTRACTED]
 - [[Keybinds]] - `imports` [EXTRACTED]
 - [[Options]] - `contains` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[TABS]] - `contains` [EXTRACTED]
 - [[VOLUME_LABELS]] - `contains` [EXTRACTED]
 - [[decorate()]] - `imports` [EXTRACTED]
-- [[escapeHtml()_2]] - `contains` [EXTRACTED]
+- [[escapeHtml()]] - `contains` [EXTRACTED]
 - [[i18n.js]] - `imports_from` [EXTRACTED]
 - [[icon()]] - `imports` [EXTRACTED]
 - [[keybinds_1]] - `imports` [EXTRACTED]

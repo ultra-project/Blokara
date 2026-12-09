@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "spritePixels"
-location: "L260"
+location: "L261"
 tags:
   - graphify/code
   - graphify/INFERRED

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-animate()]] - `calls` [EXTRACTED]
-- [[dot-scan()_2]] - `calls` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
 - [[dot-updateDebris()]] - `calls` [EXTRACTED]
 - [[dot-updateGhosts()]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]

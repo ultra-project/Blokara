@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "leashes.js"
-location: "L28"
+community: "survival.js"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/leashesjs
+  - community/survivaljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/leashesjs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

@@ -12,7 +12,7 @@ tags:
 # .onBreak()
 
 ## Connections
-- [[dot-dispose()_6]] - `calls` [EXTRACTED]
+- [[dot-dispose()_4]] - `calls` [EXTRACTED]
 - [[dot-dustRing()]] - `calls` [EXTRACTED]
 - [[dot-splinters()]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]

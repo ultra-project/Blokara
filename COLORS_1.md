@@ -1,17 +1,17 @@
 ---
-source_file: "src/player/bowModel.js"
+source_file: "tests/blocs.test.js"
 type: "code"
-community: "bowModel.js"
-location: "L15"
+community: "BLOCK_DEFS"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bowModeljs
+  - community/BLOCK_DEFS
 ---
 
 # COLORS
 
 ## Connections
-- [[bowModel.js]] - `contains` [EXTRACTED]
+- [[blocs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bowModeljs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
