@@ -793,14 +793,14 @@ body.no-hud #effects, body.in-title #effects { display: none; }
   45% { transform: scale(0.92) rotate(3deg); filter: brightness(1.4) drop-shadow(0 0 6px #b06cff); }
   100% { transform: scale(1); }
 }
-.ench-burst { position: absolute; inset: 0; pointer-events: none; z-index: 20; overflow: visible; }
+.ench-burst { position: fixed; inset: 0; pointer-events: none; z-index: 50; overflow: hidden; }
 .ench-burst i { position: absolute; display: block; }
 .ench-wave { width: 40px; height: 40px; margin: -20px 0 0 -20px; border: 3px solid #b070ff; box-shadow: 0 0 12px #b070ff, inset 0 0 8px #ff8af0;
   opacity: 0; animation: ench-wave 0.85s ease-out forwards; }
 @keyframes ench-wave { 0% { opacity: 1; transform: scale(0.6) rotate(0deg); } 100% { opacity: 0; transform: scale(7) rotate(45deg); } }
 .ench-rune { margin: -9px 0 0 -9px; background: var(--hue); image-rendering: pixelated; opacity: 0;
   -webkit-mask: var(--g) center / 100% 100% no-repeat; mask: var(--g) center / 100% 100% no-repeat;
-  filter: drop-shadow(0 0 4px var(--hue)); animation: ench-rune 1.25s cubic-bezier(0.15, 0.8, 0.3, 1) forwards; }
+  filter: drop-shadow(0 0 4px var(--hue)); animation: ench-rune 1.5s cubic-bezier(0.15, 0.8, 0.3, 1) forwards; }
 @keyframes ench-rune {
   0% { opacity: 0; transform: translate(0, 0) scale(0.3) rotate(0deg); }
   12% { opacity: 1; }

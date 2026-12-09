@@ -59,8 +59,8 @@ export function offerRunes(i) {
 }
 
 /**
- * Explosion de runes autour de `slot` (élément de la case de l'objet) dans `frame` (le cadre de
- * l'écran). `power` 0..1 : nombre et portée des runes.
+ * Explosion de runes autour de `slot` (élément de la case de l'objet), éclair sur `frame` (le cadre
+ * de l'écran). `power` 0..1 : nombre et portée des runes.
  */
 export function enchantBurstUI(slot, frame, power = 0.5) {
   build();
@@ -73,10 +73,9 @@ export function enchantBurstUI(slot, frame, power = 0.5) {
   slot.classList.add('ench-pop');
   setTimeout(() => { frame.classList.remove('ench-flash'); slot.classList.remove('ench-pop'); }, 1300);
   if (reduce) return;
+  // Calque à part, posé sur la page : l'écran peut redessiner son cadre sans couper la gerbe.
   const box = slot.getBoundingClientRect();
-  const host = frame.getBoundingClientRect();
-  const zoom = host.width / (frame.offsetWidth || host.width) || 1;
-  const cx = (box.left + box.width / 2 - host.left) / zoom, cy = (box.top + box.height / 2 - host.top) / zoom;
+  const cx = box.left + box.width / 2, cy = box.top + box.height / 2;
   const layer = document.createElement('div');
   layer.className = 'ench-burst';
   // Deux ondes carrées.
@@ -106,6 +105,6 @@ export function enchantBurstUI(slot, frame, power = 0.5) {
     s.style.cssText = `left:${cx}px;top:${cy}px;--dx:${Math.cos(a) * d}px;--dy:${Math.sin(a) * d}px;animation-delay:${(Math.random() * 0.1).toFixed(2)}s`;
     layer.appendChild(s);
   }
-  frame.appendChild(layer);
-  setTimeout(() => layer.remove(), 1600);
+  document.body.appendChild(layer);
+  setTimeout(() => layer.remove(), 1900);
 }
