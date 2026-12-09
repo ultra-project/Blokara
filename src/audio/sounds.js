@@ -2,7 +2,7 @@
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
 import { emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
-  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound } from './synth.js';
+  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
 /** Priorités : en cas de polyphonie pleine, les sons les moins importants cèdent leur voix. */
@@ -120,6 +120,10 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('bundle:insert', () => engine.play('bundle:insert', bundleSound, {}, { category: 'joueur', priority: P.normal })),
     events.on('bundle:remove', () => engine.play('bundle:remove', bundleSound, { out: true }, { category: 'joueur', priority: P.normal })),
     events.on('bundle:empty', (e) => engine.play('bundle:empty', bundleEmptySound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    // Coffres (render/chestAnimations.js) : ouverture, couvercle qui claque, objets pris ou rangés.
+    events.on('chest:open', (e) => engine.play('chest:open', chestOpenSound, { style: e.style }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('chest:slam', (e) => engine.play('chest:slam', chestSlamSound, { style: e.style, force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('chest:rummage', (e) => engine.play('chest:rummage', bundleSound, { out: !!e.taking }, { category: 'joueur', priority: P.low, gain: 0.7 })),
     events.on('book:page', () => engine.play('book:page', pageSound, null, { category: 'joueur', priority: P.normal })),
     events.on('book:signed', () => engine.play('book:signed', signSound, null, { category: 'joueur', priority: P.high })),
     events.on('arrow:effect', (e) => engine.play('arrow:effect', tippedHitSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.normal })),

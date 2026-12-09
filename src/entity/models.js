@@ -4115,6 +4115,27 @@ export function animateModel(model, s) {
       // Pieds : la pointe se relève quand la jambe passe devant.
       if (P.shoeL) { P.shoeL.rotation.x = Math.min(0, swing) * 0.5; P.shoeR.rotation.x = Math.min(0, -swing) * 0.5; }
       for (const l of [P.legL, P.legR]) l.position.z = l.userData.pos[2] - 0.12 * sneak;
+      // Fouille d'un coffre : buste penché, tête baissée, les deux bras plongés devant soi qui remuent
+      // en décalé ; un objet pris : un bras plonge plus loin et remonte.
+      const rum = s.rummage ?? 0;
+      if (rum > 0.001) {
+        const t = s.time ?? 0, g = s.grab ?? 0, gs = s.grabSide ?? 1;
+        const digR = Math.sin(t * 7.5), digL = Math.sin(t * 7.5 + 2.2);
+        const reach = -1.05;
+        const mix = (a, b) => a * (1 - rum) + b * rum;
+        P.armR.rotation.x = mix(P.armR.rotation.x, reach + digR * 0.22 - (gs > 0 ? g * 0.45 : 0));
+        P.armR.rotation.y = mix(P.armR.rotation.y, -0.25 + Math.sin(t * 3.7) * 0.15);
+        P.armR.rotation.z = mix(P.armR.rotation.z, 0.08);
+        P.armL.rotation.x = mix(P.armL.rotation.x, reach + digL * 0.22 - (gs < 0 ? g * 0.45 : 0));
+        P.armL.rotation.y = mix(P.armL.rotation.y, 0.25 + Math.sin(t * 3.7 + 1.4) * 0.15);
+        P.armL.rotation.z = mix(P.armL.rotation.z, -0.08);
+        P.torso.rotation.x += rum * (0.42 + g * 0.08);
+        P.torso.rotation.y += rum * Math.sin(t * 3.7) * 0.06;
+        P.head.rotation.x += rum * 0.35;
+        P.head.position.z += rum * 0.24;
+        P.head.position.y -= rum * 0.09;
+        for (const a of [P.armL, P.armR]) { a.position.z += rum * 0.24; a.position.y -= rum * 0.09; }
+      }
       // En selle : jambes écartées de part et d'autre de la monture, pieds vers l'avant.
       const ride = s.ride ?? 0;
       P.legL.rotation.x = P.legL.rotation.x * (1 - ride) - 1.05 * ride;
