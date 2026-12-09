@@ -1389,12 +1389,33 @@ export function iconCanvas(key) {
   return canvas;
 }
 
-/** URL data: de l'icône, pour les <img> / background CSS. */
+/**
+ * URL de l'icône, pour les <img> / background CSS. Une fois l'icône préparée (`prepareIcon`), c'est une
+ * courte URL blob: ; sinon une URL data: calculée sur le moment.
+ */
 export function iconURL(key) {
   iconCanvas(key);
   const entry = cache.get(key);
   if (!entry.url) entry.url = entry.canvas.toDataURL();
   return entry.url;
+}
+
+/**
+ * Dessine l'icône et l'encode en PNG hors du fil principal (canvas.toBlob) : l'URL obtenue est une
+ * courte URL blob:, bien plus légère à poser par centaines dans l'inventaire qu'une URL data:.
+ * Renvoie une promesse (ou null si l'icône est déjà prête).
+ */
+export function prepareIcon(key) {
+  iconCanvas(key);
+  const entry = cache.get(key);
+  if (entry.url || entry.encoding || typeof entry.canvas.toBlob !== 'function' || typeof URL?.createObjectURL !== 'function') return null;
+  entry.encoding = new Promise((resolve) => {
+    entry.canvas.toBlob((blob) => {
+      if (blob && !entry.url) entry.url = URL.createObjectURL(blob);
+      resolve();
+    });
+  });
+  return entry.encoding;
 }
 
 /**

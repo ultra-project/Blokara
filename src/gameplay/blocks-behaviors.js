@@ -158,7 +158,8 @@ registerShape('pane', { collision: (n) => boxesOf(n, stateConn(def(n).state)) })
 registerShape('fence_gate', {
   // Fermé : une barrière de 1,5 bloc ; ouvert : on passe.
   collision: (n) => (def(n).state.open ? NONE : rot([B(0, 0, 7, 16, 24, 9)], def(n).state.facing)),
-  selection: (n) => rot([B(0, 5, 7, 16, 16, 9)], def(n).state.facing),
+  // Ouvert : les battants sont rabattus contre les poteaux, on vise ce qu'on voit.
+  selection: (n) => (def(n).state.open ? boxesOf(n) : rot([B(0, 5, 7, 16, 16, 9)], def(n).state.facing)),
 });
 resetShapeCache();
 

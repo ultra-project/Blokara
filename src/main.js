@@ -16,7 +16,8 @@ import { Minimap } from './ui/Minimap.js';
 import { WorldMap } from './ui/WorldMap.js';
 import { Hud } from './ui/Hud.js';
 import { InventoryScreen } from './ui/InventoryScreen.js';
-import { AvatarPreview } from './ui/AvatarPreview.js';
+import { AvatarPreview, previewWarmObjects } from './ui/AvatarPreview.js';
+import { ALL_TYPES } from './entity/species.js';
 import { Chat } from './ui/Chat.js';
 import { Options } from './ui/Options.js';
 import { TitleScreen, Sheet, controlsHtml, statsHtml, pauseInfoHtml } from './ui/Menus.js';
@@ -39,6 +40,12 @@ import { showTalismanFlash } from './ui/TalismanFlash.js';
 import { Throwables } from './gameplay/throwables.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { t, blockName } from './i18n.js';
+import { guardShaders, warmUp } from './render/shaderGuard.js';
+import { Preparation } from './render/preparation.js';
+import { sceneWarmObjects } from './render/warmObjects.js';
+import { ItemPreview } from './ui/ItemPreview.js';
+import { ITEMS } from './items/items.js';
+import { prepareIcon } from './items/icons.js';
 
 import { BIOME_NAMES_FR as SURFACE_BIOME_NAMES } from './world/TerrainGenerator.js';
 import { LOOT_TABLES as SURFACE_LOOT_TABLES } from './world/structures/index.js';
@@ -100,6 +107,8 @@ renderer.shadowMap.autoUpdate = false;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.05;
 document.body.prepend(renderer.domElement);
+// Shaders compilés en tâche de fond, jamais au milieu d'une image (pas de gel du navigateur).
+guardShaders(renderer);
 
 // Carte graphique réellement utilisée par le navigateur (F3) : un rendu logiciel
 // (SwiftShader, llvmpipe, Basic Render) ou un GPU intégré explique un FPS bas.
@@ -326,6 +335,39 @@ const screen = new InventoryScreen(player);
 screen.avatar = new AvatarPreview(player);
 player.onOpenScreen = (kind, be) => screen.open(kind, be);
 screen.onClose = () => { if (!player.dead) player.lock(); };
+
+// --- Préparation pendant l'écran de chargement --------------------------------
+// Tout ce qui gelait le navigateur à sa première utilisation (shaders des créatures, des explosions,
+// des portails ; icônes et aperçu 3D de l'inventaire) est préparé ici, par petits morceaux à chaque
+// image, en même temps que la génération du monde. « Jouer » n'apparaît qu'une fois tout prêt.
+const prep = new Preparation();
+screen.prep = prep;
+prep.add('shaders', ALL_TYPES.length + 8, (function* () {
+  const objs = [];
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects()]);
+  // Qualité automatique : les ombres peuvent être coupées ou rallumées en jeu ; les deux variantes
+  // des shaders sont préparées.
+  const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
+  const target = postfx.composer.readBuffer; // le monde et la main sont dessinés dans le post-traitement
+  yield warmUp(renderer, scene, camera, objs, { flip, target });
+  // Objets tenus en main : scène de la main, rendue à part.
+  yield warmUp(renderer, view.handScene, view.handCamera, previewWarmObjects(), { target });
+})());
+prep.add('avatar', 4, screen.avatar.prepare());
+const iconKeys = Object.keys(ITEMS);
+prep.add('icônes', iconKeys.length + 1, (function* () {
+  const encodings = [];
+  for (const key of iconKeys) {
+    const p = prepareIcon(key);
+    if (p) encodings.push(p);
+    yield;
+  }
+  yield Promise.all(encodings);
+})());
+if (player.creative) {
+  screen.preview ??= new ItemPreview();
+  prep.add('aperçu', 8, screen.preview.prepare());
+}
 player.onHurt = () => hud.flashHurt();
 
 // --- Mort et réapparition (§7.3) --------------------------------------------
@@ -679,6 +721,8 @@ let frameNo = 0;
 
 function frame() {
   const dt = clock.getDelta();
+  // Préparation découpée : quelques millisecondes par image (plus pendant le chargement).
+  if (!prep.finished) prep.pump(readyTime === null ? 12 : 4);
   elapsed += dt;
   frames++; fpsTimer += dt;
   if (fpsTimer >= 0.5) { fps = Math.round(frames / fpsTimer); frames = 0; fpsTimer = 0; }
@@ -736,9 +780,11 @@ function frame() {
   blockDecor.update(dt, player.position);
 
   if (readyTime === null) {
-    const progress = world.spawnProgress(player.position);
-    title.setProgress(progress);
-    if (progress >= 1 && !player.frozen) {
+    // Génération du monde et préparation (shaders, icônes, aperçus) avancent ensemble.
+    const worldProgress = world.spawnProgress(player.position);
+    const progress = worldProgress * 0.8 + prep.progress * 0.2;
+    title.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
+    if (worldProgress >= 1 && prep.finished && !player.frozen) {
       readyTime = (performance.now() - startTime) / 1000;
       title.setReady(meta?.player ? 'Reprendre' : 'Jouer');
       if (!meta) save('create');
@@ -779,6 +825,7 @@ function frame() {
   requestAnimationFrame(frame);
 }
 frame();
+if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, get ready() { return readyTime !== null; } };
 
 // Vision nocturne (potion) : le terrain reçoit une lumière ambiante forte.
 function updateNightVision() {
