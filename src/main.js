@@ -442,7 +442,7 @@ document.getElementById('death-menu-btn').addEventListener('click', async () => 
 const overlay = document.getElementById('overlay');
 const sheet = new Sheet();
 decorate(document);
-document.getElementById('version').textContent = 'v0.3 · Verre givré';
+document.getElementById('version').textContent = 'v0.4 · Ardoise';
 document.getElementById('overlay-world').textContent = worldName;
 document.getElementById('world-badge').textContent = dimension.name;
 document.getElementById('overlay-status').textContent =
