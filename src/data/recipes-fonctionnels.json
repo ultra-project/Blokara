@@ -405,6 +405,22 @@
     "id": "conduit",
     "count": 1
    }
+  },
+  {
+   "pattern": [
+    "VVV",
+    "VEV",
+    "OOO"
+   ],
+   "key": {
+    "V": "verre",
+    "E": "etoile_fournaise",
+    "O": "obsidienne"
+   },
+   "result": {
+    "id": "balise",
+    "count": 1
+   }
   }
  ],
  "shapeless": [

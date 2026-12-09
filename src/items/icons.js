@@ -1567,8 +1567,48 @@ function iconBoxes(def) {
   }
 }
 
+/** Pixel du cœur de la balise (x, y de 3 à 12) : mêmes facettes et même étoile que le shader du terrain. */
+export function beaconCorePixel(x, y) {
+  const dx = x - 7.5, dy = y - 7.5, ring = Math.max(Math.abs(dx), Math.abs(dy));
+  const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+  if (ring < 1) return [1, 0.98, 0.9];
+  const arm = (Math.abs(dx) < 1 && Math.abs(dy) < 3.6) || (Math.abs(dy) < 1 && Math.abs(dx) < 3.6);
+  const diag = Math.abs(Math.abs(dx) - Math.abs(dy)) < 0.1 && ring < 2.1;
+  if (arm || diag) return mix([0.7, 1, 1], [1, 1, 0.94], 1 - (ring - 0.5) / 4);
+  if (ring > 4) return (x + y) % 2 === 0 ? [0.06, 0.31, 0.36] : [0.07, 0.36, 0.42];
+  return mix([0.55, 0.95, 0.98], [0.18, 0.7, 0.78], Math.min(1, (ring - 0.5) / 3.5));
+}
+
+/** Balise : socle d'obsidienne, cœur d'étoile, coque de verre (cadre clair et reflets, intérieur visible). */
+function drawBeaconIcon(ctx) {
+  const sub = (p, q) => [p[0] - q[0], p[1] - q[1]];
+  const P = (x, y, z) => iso(x / 16, y / 16, z / 16);
+  const box = (x0, y0, z0, x1, y1, z1, pix) => {
+    fillParallelogram(ctx, P(x0, y1, z0), sub(P(x1, y1, z0), P(x0, y1, z0)), sub(P(x0, y1, z1), P(x0, y1, z0)),
+      (u, v) => pix(0, Math.floor(x0 + u * (x1 - x0)), Math.floor(z0 + v * (z1 - z0)), 1.0));
+    fillParallelogram(ctx, P(x0, y1, z1), sub(P(x1, y1, z1), P(x0, y1, z1)), sub(P(x0, y0, z1), P(x0, y1, z1)),
+      (u, v) => pix(1, Math.floor(x0 + u * (x1 - x0)), Math.floor(y1 - v * (y1 - y0) - 0.001), 0.8));
+    fillParallelogram(ctx, P(x1, y1, z1), sub(P(x1, y1, z0), P(x1, y1, z1)), sub(P(x1, y0, z1), P(x1, y1, z1)),
+      (u, v) => pix(2, Math.floor(z1 - u * (z1 - z0) - 0.001), Math.floor(y1 - v * (y1 - y0) - 0.001), 0.64));
+  };
+  const k3 = (c, k) => [c[0] * k, c[1] * k, c[2] * k];
+  // Fond de verre (faces arrière, très pâles) pour qu'on lise une boîte creuse.
+  ctx.globalAlpha = 0.28;
+  box(0, 0, 0, 16, 16, 16, (f, a, b, k) => k3([0.8, 0.93, 0.95], k));
+  ctx.globalAlpha = 1;
+  box(2, 0, 2, 14, 3, 14, (f, a, b, k) => {
+    const h = hashPix(a, b, 91 + f);
+    return h > 0.9 ? k3([0.36, 0.22, 0.52], k) : k3([0.08 + h * 0.06, 0.06 + h * 0.03, 0.12 + h * 0.08], k);
+  });
+  box(3, 3, 3, 13, 13, 13, (f, a, b, k) => k3(beaconCorePixel(a, b), f === 0 ? 1.08 : Math.min(1, k + 0.18)));
+  // Coque : cadre d'un pixel et deux reflets en diagonale, comme le verre du terrain.
+  const glass = (a, b) => a === 0 || b === 0 || a === 15 || b === 15 || ((a + b === 17 || a + b === 18) && a >= 9 && a <= 13) || (a + b === 10 && a >= 3 && a <= 6);
+  box(0, 0, 0, 16, 16, 16, (f, a, b, k) => (glass(a, b) ? k3([0.92, 0.99, 1], Math.min(1, k + 0.1)) : null));
+}
+
 function drawBlockIcon(ctx, def) {
   switch (def.model) {
+    case 'beacon': drawBeaconIcon(ctx); return;
     case 'torch': drawTorch(ctx, def); return;
     case 'cross': case 'crop': case 'lily': case 'vine': case 'rail': {
       const n = def.base.states?.half ? withState(def.num, { half: def.key === 'grande_herbe' ? 'lower' : 'upper' }) : def.num;
@@ -1595,14 +1635,10 @@ export function iconMask(key) {
 /** Lettres comprises par drawMask. */
 export const MASK_PALETTE = '.pPhHDoSswrgGkbWyYlL';
 
-const cache = new Map();
+const cache = new Map(); // clé → { canvas, url }
 
-/** Canvas 32×32 de l'icône (mis en cache). */
-export function iconCanvas(key) {
-  if (cache.has(key)) return cache.get(key).canvas;
-  const canvas = document.createElement('canvas');
-  canvas.width = canvas.height = 32;
-  const ctx = canvas.getContext('2d');
+/** Dessine l'icône `key` dans un contexte 2D de 32×32. */
+function drawIcon(ctx, key) {
   const item = getItem(key);
   if (item?.kind === 'block') {
     drawBlockIcon(ctx, BLOCK_DEFS[item.block]);
@@ -1610,37 +1646,81 @@ export function iconCanvas(key) {
     const shape = SHAPE_BY_KEY[key] ?? item.icon?.shape;
     drawMask(ctx, iconMask(key) ?? MASKS.lump, item.icon?.color ?? '#888888', shape === 'bucket', item.icon?.spots);
   }
-  cache.set(key, { canvas, url: null });
+}
+
+/** Canvas 32×32 de l'icône (mis en cache). Dans un worker, c'est un OffscreenCanvas. */
+export function iconCanvas(key) {
+  const entry = cache.get(key);
+  if (entry?.canvas) return entry.canvas;
+  const canvas = typeof document !== 'undefined' ? document.createElement('canvas') : new OffscreenCanvas(32, 32);
+  canvas.width = canvas.height = 32;
+  drawIcon(canvas.getContext('2d'), key);
+  if (entry) entry.canvas = canvas;
+  else cache.set(key, { canvas, url: null });
   return canvas;
 }
 
 /**
- * URL de l'icône, pour les <img> / background CSS. Une fois l'icône préparée (`prepareIcon`), c'est une
+ * URL de l'icône, pour les <img> / background CSS. Une fois l'icône préparée (`prepareIcons`), c'est une
  * courte URL blob: ; sinon une URL data: calculée sur le moment.
  */
 export function iconURL(key) {
-  iconCanvas(key);
   const entry = cache.get(key);
-  if (!entry.url) entry.url = entry.canvas.toDataURL();
-  return entry.url;
+  if (entry?.url) return entry.url;
+  const canvas = iconCanvas(key);
+  const e = cache.get(key);
+  e.url = canvas.toDataURL();
+  return e.url;
 }
 
 /**
- * Dessine l'icône et l'encode en PNG hors du fil principal (canvas.toBlob) : l'URL obtenue est une
- * courte URL blob:, bien plus légère à poser par centaines dans l'inventaire qu'une URL data:.
- * Renvoie une promesse (ou null si l'icône est déjà prête).
+ * Prépare les icônes de `keys` hors du fil principal : elles sont dessinées et encodées en PNG par des
+ * workers (OffscreenCanvas), en parallèle de la génération du monde ; chacune devient une courte URL
+ * blob:, légère à poser par centaines dans l'inventaire. `onProgress(n)` : icônes prêtes.
+ * Sans OffscreenCanvas dans les workers, les icônes restent dessinées à la demande sur le fil principal.
  */
-export function prepareIcon(key) {
-  iconCanvas(key);
-  const entry = cache.get(key);
-  if (entry.url || entry.encoding || typeof entry.canvas.toBlob !== 'function' || typeof URL?.createObjectURL !== 'function') return null;
-  entry.encoding = new Promise((resolve) => {
-    entry.canvas.toBlob((blob) => {
-      if (blob && !entry.url) entry.url = URL.createObjectURL(blob);
-      resolve();
-    });
-  });
-  return entry.encoding;
+export function prepareIcons(keys, { workers = 2, onProgress = () => {} } = {}) {
+  const todo = keys.filter((k) => !cache.get(k)?.url);
+  if (!todo.length || typeof Worker === 'undefined' || typeof OffscreenCanvas === 'undefined' || typeof URL?.createObjectURL !== 'function') {
+    return Promise.resolve(false);
+  }
+  let done = 0;
+  const n = Math.max(1, Math.min(workers, todo.length));
+  const parts = Array.from({ length: n }, (_, i) => todo.filter((_, j) => j % n === i));
+  return Promise.all(parts.map((part) => new Promise((resolve) => {
+    let w;
+    try {
+      w = new Worker(new URL('./iconWorker.js', import.meta.url), { type: 'module' });
+    } catch {
+      resolve(false);
+      return;
+    }
+    w.onmessage = (e) => {
+      if (e.data.done) { w.terminate(); resolve(true); return; }
+      for (const [key, blob] of e.data.icons) {
+        const entry = cache.get(key);
+        const url = URL.createObjectURL(blob);
+        if (entry) { if (!entry.url) entry.url = url; } else cache.set(key, { canvas: null, url });
+      }
+      done += e.data.icons.length;
+      onProgress(done);
+    };
+    w.onerror = () => { w.terminate(); resolve(false); };
+    w.postMessage({ keys: part });
+  }))).then((r) => r.every(Boolean));
+}
+
+/** Dans le worker d'icônes : dessine et encode les icônes demandées, par paquets (encodages en parallèle). */
+export async function encodeIcons(keys, post) {
+  for (let i = 0; i < keys.length; i += 128) {
+    const part = keys.slice(i, i + 128);
+    const blobs = await Promise.all(part.map((key) => {
+      const canvas = new OffscreenCanvas(32, 32);
+      drawIcon(canvas.getContext('2d'), key);
+      return canvas.convertToBlob({ type: 'image/png' });
+    }));
+    post(part.map((key, j) => [key, blobs[j]]));
+  }
 }
 
 /**

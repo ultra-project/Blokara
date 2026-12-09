@@ -14,6 +14,7 @@ import { enchantBurstUI, offerRunes } from './enchantFX.js';
 import { enchantOffers, applyOffer, applyBook, bookCost, countBookshelves, describeEnchants, enchantLabel, isEnchantable } from '../gameplay/enchanting.js';
 import { INGREDIENTS, BREW_SECONDS, FUEL_BREWS, canBrew } from '../gameplay/potions.js';
 import { EFFECT_INFO } from '../gameplay/potions.js';
+import { PAYMENTS as BEACON_PAYMENTS, POWERS as BEACON_POWERS, SECONDARY as BEACON_SECONDARY, MAX_LEVEL as BEACON_MAX, beaconRange, powersFor, chooseBeaconPowers } from '../gameplay/balise.js';
 import { takeFurnaceXp } from '../gameplay/BlockEntities.js';
 import { STATIONS, ANVIL_WEAR } from '../gameplay/stations.js';
 import { BLOCK_BY_KEY } from '../world/blocks.js';
@@ -38,7 +39,7 @@ function saveList(key, list) {
 const escapeHtml = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', '\'': '&#39;' })[c]);
 
 const CONTAINER_TITLES = { tonneau: 'Tonneau', coffre_elise: 'Coffre d\'Élise', coffre_cuivre: 'Coffre en cuivre', haut_fourneau: 'Haut fourneau', fumoir: 'Fumoir', coffre: 'Coffre', coffre_piege: 'Coffre piégé', malle_voyage: 'Malle de voyage', entonnoir: 'Entonnoir', distributeur: 'Distributeur', lanceur: 'Lanceur' };
-const SCREEN_ICONS = { inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', fourneau: 'flame', coffre: 'chest', enchantement: 'star', alambic: 'flame' };
+const SCREEN_ICONS = { balise: 'sparkle', inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', fourneau: 'flame', coffre: 'chest', enchantement: 'star', alambic: 'flame' };
 
 export function itemName(id) {
   const it = getItem(id);
@@ -71,6 +72,31 @@ export function slotInner(stack) {
     html += `<span class="dura"><span style="width:${Math.round(f * 100)}%;background:hsl(${Math.round(f * 120)},80%,45%)"></span></span>`;
   }
   return html;
+}
+
+// --- Balise : icônes des pouvoirs (pixels carrés) et petite pyramide par étage ---------------------------------
+const POWER_PIX = {
+  rapidite: ['.......', '##..##.', '.##..##', '..##..#', '.##..##', '##..##.', '.......'],
+  celerite: ['.#####.', '##...##', '...#...', '...#...', '...#...', '...#...', '...#...'],
+  resistance: ['#######', '#.....#', '#.###.#', '#.###.#', '.#.#.#.', '..#.#..', '...#...'],
+  saut: ['...#...', '..###..', '.#####.', '...#...', '...#...', '.#####.', '.......'],
+  force: ['......#', '.....#.', '....#..', '#..#...', '.##....', '.##....', '#..#...'],
+  regeneration: ['.##.##.', '#######', '#######', '.#####.', '..###..', '...#...', '.......'],
+};
+function powerSvg(id) {
+  const rows = POWER_PIX[id] ?? [];
+  const c = EFFECT_INFO[id]?.color ?? '#fff';
+  let r = '';
+  rows.forEach((row, y) => [...row].forEach((ch, x) => { if (ch === '#') r += `<rect x="${x}" y="${y}" width="1" height="1"/>`; }));
+  return `<svg viewBox="-0.5 -0.5 8 8" width="30" height="30" shape-rendering="crispEdges"><g fill="${c}" stroke="#0b0f19" stroke-width="0.12">${r}</g></svg>`;
+}
+function powerButton(id, attr, badge = '') {
+  return `<button class="bc-power" ${attr}="${id}" title="${EFFECT_INFO[id]?.name ?? id}">${powerSvg(id)}${badge ? `<b>${badge}</b>` : ''}<span>${EFFECT_INFO[id]?.name ?? id}</span></button>`;
+}
+function beaconPyramid(tier) {
+  let h = '';
+  for (let k = 0; k < tier; k++) h += `<i style="width:${(2 * (k + 1) + 1) * 4}px"></i>`;
+  return `<span class="bc-pyr">${h}</span>`;
 }
 
 export class InventoryScreen {
@@ -122,13 +148,17 @@ export class InventoryScreen {
     this.root.dataset.kind = kind; // couleur d'accent de l'écran (style.css, #screen[data-kind])
     this.be = be;
     // Table d'enchantement : ses deux cases (objet, lapis ou livre) sont rendues à la fermeture comme la grille.
-    this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : kind === 'enchantement' ? 2 : STATIONS[kind]?.slots ?? 0).fill(null);
+    this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : kind === 'enchantement' ? 2 : kind === 'balise' ? 1 : STATIONS[kind]?.slots ?? 0).fill(null);
+    if (kind === 'balise') this.beaconSel = { primary: be?.primary ?? null, secondary: be?.secondary ?? null };
     if (kind === 'enchantement' && be) this.shelves = countBookshelves(this.player.world, be.x, be.y, be.z);
     // Icônes et aperçu 3D pas encore prêts : écran de chargement plutôt qu'un gel du navigateur.
     if (this.prep && !this.prep.finished) this.showLoader();
     else this.build();
     this.root.classList.remove('hidden');
     this.root.classList.add('still'); // les reconstructions suivantes (onglets, recherche) ne rejouent pas l'animation d'ouverture
+    // Le livre a été posé pendant build(), quand l'animation d'ouverture rétrécissait encore le cadre :
+    // on le replace sur le cadre à sa vraie taille, sinon il se colle à l'inventaire.
+    if (!this.loading) this.placeBook();
     document.exitPointerLock();
   }
 
@@ -314,6 +344,21 @@ export class InventoryScreen {
         <div class="col">${slot(this.arrayRef('enchant', c, 0, (st) => st.count === 1 || st.id === 'livre'), 'ench-item')}
           ${slot(this.arrayRef('enchant', c, 1, (st) => st.id === 'lapis' || st.id === 'livre_enchante'), 'ench-lapis')}</div>
         <div class="offers"></div></div></div>`;
+    } else if (k === 'balise') {
+      title = 'Balise'; plank = 'gold';
+      subtitle = '<span class="beacon-state"></span>';
+      hint = 'Pyramide de blocs de fer, d\'or, d\'émeraude, de diamant ou d\'équitine · ciel dégagé au-dessus';
+      const pay = slot(this.arrayRef('beacon', this.craft, 0, (st) => BEACON_PAYMENTS.has(st.id)), 'beacon-pay');
+      const tiers = [1, 2, 3].map((tier) => `<div class="bc-tier" data-tier="${tier}">${beaconPyramid(tier)}<div class="bc-powers">${
+        BEACON_POWERS.filter((p) => p.tier === tier).map((p) => powerButton(p.id, 'data-power')).join('')}</div></div>`).join('');
+      top = `<div class="box"><div class="beacon">
+        <div class="bc-col"><span class="box-title">Pouvoir principal</span>${tiers}</div>
+        <div class="bc-col"><span class="box-title">Second pouvoir</span>
+          <div class="bc-tier" data-tier="4">${beaconPyramid(4)}<div class="bc-powers bc-second"></div></div>
+          <div class="bc-pay"><span class="bc-gems">${['lingot_fer', 'lingot_or', 'emeraude', 'diamant', 'eclat_equitine'].map((id) => `<img src="${iconURL(id)}" alt="">`).join('')}</span>
+            ${pay}<button class="bc-ok" data-beacon-ok>${icon('sparkle')}<span>Allumer</span></button></div>
+          <div class="bc-info"></div></div>
+      </div></div>`;
     } else if (k === 'alambic') {
       title = 'Alambic'; plank = 'gold'; subtitle = '<span class="brew-state"></span>';
       hint = 'Fioles d\'eau en bas, ingrédient en haut, poudre de flambeur pour le feu';
@@ -356,7 +401,13 @@ export class InventoryScreen {
     this.hovered = null;
     this.render();
     this.fit();
-    if (bookable && this.bookOpen) { this.renderBook(); this.placeBook(); }
+    if (bookable && this.bookOpen) {
+      this.renderBook(); this.placeBook();
+      // Le cadre peut encore changer de taille après coup (avatar 3D, polices, nom en bas) : le livre suit.
+      this.bookRO ??= new ResizeObserver(() => { if (this.isOpen && !this.loading) { this.fit(); this.placeBook(); } });
+      this.bookRO.disconnect();
+      this.bookRO.observe(this.root.querySelector('.frame'));
+    } else this.bookRO?.disconnect();
     const input = this.root.querySelector('.search');
     if (input) {
       input.addEventListener('input', () => { this.search = input.value; this.creativePage = 0; this.build(); });
@@ -601,6 +652,7 @@ export class InventoryScreen {
     if (this.kind === 'fourneau') this.renderFurnace();
     if (this.kind === 'alambic') this.renderBrewing();
     if (this.kind === 'enchantement') this.renderEnchant();
+    if (this.kind === 'balise') this.renderBeacon();
     const costEl = this.root.querySelector('.station-cost');
     if (costEl) { const o = this.stationOptions()[0]; costEl.textContent = o?.cost ? `${o.cost} niveau${o.cost > 1 ? 'x' : ''} · tu as ${this.player.xp.level}` : ''; }
     this.renderFooter();
@@ -634,6 +686,58 @@ export class InventoryScreen {
       meta.insertAdjacentHTML('beforeend', `<span class="bundle-list">${s.contents.slice(0, 12).map((c) =>
         `<span class="bundle-item"><img src="${iconURL(c.id)}" alt="">${c.count > 1 ? `<b>${c.count}</b>` : ''}</span>`).join('')}${s.contents.length > 12 ? '<span class="bundle-more">…</span>' : ''}</span>`);
     }
+  }
+
+  /** Balise : étages allumés, pouvoirs offerts, choix en cours, bouton « Allumer ». */
+  renderBeacon() {
+    const be = this.be, root = this.root.querySelector('.beacon');
+    if (!be || !root) return;
+    const level = be.level ?? 0, sel = this.beaconSel ?? (this.beaconSel = { primary: null, secondary: null });
+    for (const el of root.querySelectorAll('.bc-tier')) el.classList.toggle('on', Number(el.dataset.tier) <= level);
+    for (const b of root.querySelectorAll('[data-power]')) {
+      const tier = BEACON_POWERS.find((p) => p.id === b.dataset.power)?.tier ?? 9;
+      b.classList.toggle('off', tier > level);
+      b.classList.toggle('sel', sel.primary === b.dataset.power);
+      b.classList.toggle('cur', be.primary === b.dataset.power);
+    }
+    const second = root.querySelector('.bc-second');
+    const offered = level >= BEACON_MAX && sel.primary ? powersFor(level, sel.primary).secondary : [BEACON_SECONDARY];
+    const sig = offered.join() + level;
+    if (second.dataset.sig !== sig) {
+      second.dataset.sig = sig;
+      second.innerHTML = offered.map((id) => powerButton(id, 'data-second', id === sel.primary ? 'II' : '')).join('');
+    }
+    for (const b of second.querySelectorAll('[data-second]')) {
+      b.classList.toggle('off', level < BEACON_MAX || !sel.primary);
+      b.classList.toggle('sel', sel.secondary === b.dataset.second);
+      b.classList.toggle('cur', be.secondary === b.dataset.second);
+    }
+    const paid = this.player.creative || !!this.craft[0];
+    const changed = sel.primary && (sel.primary !== be.primary || (sel.secondary ?? null) !== (be.secondary ?? null));
+    root.querySelector('.bc-ok').classList.toggle('off', !(level > 0 && sel.primary && paid && changed));
+    const state = this.root.querySelector('.beacon-state');
+    if (state) state.textContent = level === 0 ? 'Pas de pyramide sous la balise'
+      : !be.beam && level > 0 ? `Niveau ${level} · le ciel est caché`
+        : `Niveau ${level} · portée ${beaconRange(level)} blocs${be.active ? ' · allumée' : ''}`;
+    const info = root.querySelector('.bc-info');
+    const msg = !sel.primary ? 'Choisis un pouvoir' : !paid ? 'Pose un lingot, une émeraude, un diamant ou un éclat d\'équitine' : !changed ? 'Ces pouvoirs sont déjà actifs' : 'Prêt : clique sur « Allumer »';
+    if (info.textContent !== msg) info.textContent = msg;
+  }
+
+  /** Clic sur un pouvoir ou sur « Allumer ». */
+  clickBeacon(target) {
+    const be = this.be, sel = this.beaconSel;
+    if (target.dataset.power) { sel.primary = target.dataset.power; if (sel.secondary && sel.secondary !== BEACON_SECONDARY) sel.secondary = null; }
+    else if (target.dataset.second) sel.secondary = sel.secondary === target.dataset.second ? null : target.dataset.second;
+    else if (target.dataset.beaconOk !== undefined) {
+      const pay = this.craft[0];
+      if (!this.player.creative && !pay) return;
+      if (!chooseBeaconPowers(this.player.world, be, sel.primary, sel.secondary)) return;
+      if (!this.player.creative) { pay.count--; if (pay.count <= 0) this.craft[0] = null; }
+      this.close(); // on regarde le faisceau s'allumer (render/beaconBeams.js)
+      return;
+    }
+    this.render();
   }
 
   /** Table d'enchantement : trois offres (ou l'application d'un livre). */
@@ -765,6 +869,8 @@ export class InventoryScreen {
     const achTab = e.target.closest('[data-ach-tab]');
     if (achTab) { this.achTab = achTab.dataset.achTab; this.achScroll = 0; this.build(); return; }
     if (e.target.closest('.ach-panel')) return;
+    const power = e.target.closest('[data-power], [data-second], [data-beacon-ok]');
+    if (power) { if (!power.classList.contains('off')) this.clickBeacon(power); return; }
     const offer = e.target.closest('[data-offer], [data-book]');
     if (offer) { if (!offer.classList.contains('off')) { this.clickEnchant(offer); this.render(); } return; }
     const tabBtn = e.target.closest('[data-tab]');
