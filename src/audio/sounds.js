@@ -110,6 +110,8 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('firework:burst', (e) => engine.play('firework:burst', fireworkSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.high, maxDistance: 120 })),
     events.on('trade:done', (e) => engine.play('trade:done', tradeSound, null, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('trade:levelup', (e) => engine.play('trade:levelup', levelUpSound, null, { category: 'joueur', priority: P.vital })),
+    events.on('achievement:unlock', (e) => engine.play('achievement:unlock', e.tier === 'normal' ? levelUpSound : treasureSound, null, { category: 'joueur', priority: P.vital })),
+    events.on('achievement:unlock', (e) => { if (e.tier !== 'normal') engine.play('achievement:fanfare', levelUpSound, null, { category: 'joueur', priority: P.vital }); }),
     events.on('trader:leave', (e) => engine.play('trader:leave', vanishSound, null, { category: 'creatures', x: e.x, y: e.y + 1, z: e.z, priority: P.normal })),
     events.on('trader:arrive', (e) => engine.play('trader:arrive', traderBellSound, null, { category: 'creatures', x: e.x, y: e.y + 1, z: e.z, priority: P.high, maxDistance: 64 })),
     events.on('mob:puff', (e) => engine.play('mob:puff', puffSound, { inflate: e.inflate }, { category: 'creatures', x: e.x, y: e.y, z: e.z, priority: P.normal })),
