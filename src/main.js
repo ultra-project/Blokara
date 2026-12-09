@@ -504,7 +504,10 @@ document.addEventListener('keydown', (e) => {
   }
   if (keybinds.matches('inventory', e.code)) {
     if (screen.isOpen) screen.close();
-    else if (player.locked && !player.dead) screen.open(player.creative ? 'creatif' : 'inventaire');
+    else if (player.locked && !player.dead) {
+      e.preventDefault(); // sinon la touche d'ouverture (E) s'écrit dans la recherche du Créatif, qui prend le focus
+      screen.open(player.creative ? 'creatif' : 'inventaire');
+    }
   }
   if (e.code === 'Escape' && sheet.isOpen) { sheet.close(); return; }
   if (e.code === 'Escape' && options.isOpen) options.close();

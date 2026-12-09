@@ -296,26 +296,27 @@ export class InventoryScreen {
     const isFav = sel && favs.includes(sel);
     const catOf = sel ? CATEGORIES.find((c) => c.id === itemCategory(sel))?.label ?? '' : '';
     const detail = sel ? `<div class="big-icon"><img src="${iconURL(sel)}" alt=""></div>
-        <p class="dname">${escapeHtml(itemName(sel))}</p><p class="dmeta">${catOf} · pile de ${maxStack(sel)}</p>
-        <button class="dbtn primary" data-take="1">Prendre ×1</button>
-        ${maxStack(sel) > 1 ? `<button class="dbtn" data-take="${maxStack(sel)}">Prendre ×${maxStack(sel)}</button>` : ''}
-        <button class="dbtn${isFav ? ' on' : ''}" data-fav>${icon('star')}${isFav ? 'Retirer des favoris' : 'Favori'}</button>`
-      : `<div class="big-icon empty">${icon('cube')}</div><p class="dmeta">Clique sur un objet pour voir sa fiche.<br>Survole-le puis appuie sur 1–9 pour le ranger directement dans ta barre.</p>`;
+        <p class="dname">${escapeHtml(itemName(sel))}</p><p class="dmeta">${catOf}</p>
+        <div class="dbtns">
+          <button class="dbtn primary" data-take="1">×1</button>
+          ${maxStack(sel) > 1 ? `<button class="dbtn" data-take="${maxStack(sel)}">×${maxStack(sel)}</button>` : ''}
+          <button class="dbtn fav${isFav ? ' on' : ''}" data-fav title="${isFav ? 'Retirer des favoris' : 'Ajouter aux favoris'}">${icon('star')}</button>
+        </div>`
+      : '';
     const hotCells = Array.from({ length: 9 }, (_, i) => slot(this.invRef(i), '', `<span class="num">${i + 1}</span>`));
     const TRASH = `<span class="keep">${icon('trash')}</span>`;
     this.root.className = this.root.classList.contains('still') ? 'modal still' : 'modal';
     this.root.innerHTML = `<div class="frame panel creative-panel">
-      <header class="panel-head"><span class="panel-icon">${icon('sparkle')}</span><h1>Créatif</h1>
-        <label class="search-box">${icon('search')}<input class="search" type="text" placeholder="Tape pour chercher un bloc, une fleur, un outil…" value="${escapeHtml(this.search ?? '')}"></label>
+      <header class="panel-head">
+        <label class="search-box">${icon('search')}<input class="search" type="text" placeholder="Rechercher" value="${escapeHtml(this.search ?? '')}"></label>
         <button class="close-btn" data-close aria-label="Fermer">${icon('close')}</button></header>
       <section class="panel-body creative-body">
         <nav class="rail" aria-label="Catégories">${rail}</nav>
         <div class="creative-list">${list}</div>
-        <aside class="detail">${detail}</aside>
+        <aside class="detail${sel ? '' : ' empty'}">${detail}</aside>
       </section>
       <footer class="creative-foot">
         <div class="hot-row">${grid(hotCells, 9)}${slot({ group: 'trash', get: () => null, set: () => {}, accepts: () => true }, 'trash', TRASH)}</div>
-        <p class="hint">Maj+clic : pile entière · clic droit glissé : une par case · 1–9 sur un objet : dans la case · Maj+clic corbeille : tout vider</p>
       </footer></div>`;
     this.hovered = null;
     this.render();
