@@ -760,3 +760,34 @@ body.cinematic::before, body.cinematic::after { height: 11vh; }
   font: 700 18px var(--body); color: #2a1a0c; outline: none; }
 .sign-line:focus { background: rgba(255, 245, 225, 0.7); }
 .sign-actions { display: flex; justify-content: flex-end; padding: 14px 22px 20px; }
+
+/* --- Chargement de l'inventaire (préparation pas finie) : cubes posés en spirale ------------ */
+#screen .frame.inv-loader { width: 360px; }
+.loader-stage { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 18px 0 8px; }
+.loader-grid { display: grid; grid-template: repeat(5, 26px) / repeat(5, 26px); gap: 4px; padding: 8px;
+  background: var(--tint); border-radius: 6px; box-shadow: inset 0 0 0 2px var(--line); }
+.loader-grid .lc { display: block; border-radius: 3px; background: rgba(15, 36, 64, 0.08);
+  animation: lc-wait 1.2s ease-in-out infinite; animation-delay: var(--d); }
+.loader-grid .lc.on { background: var(--c);
+  box-shadow: inset 0 -5px 0 rgba(0, 0, 0, 0.22), inset 0 4px 0 rgba(255, 255, 255, 0.35), 0 3px 0 rgba(15, 36, 64, 0.18);
+  animation: lc-drop 0.42s cubic-bezier(0.2, 1.5, 0.4, 1) both; }
+@keyframes lc-wait { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+@keyframes lc-drop {
+  0% { transform: translateY(-34px) rotate(-90deg) scale(0.3); opacity: 0; }
+  60% { transform: translateY(3px) rotate(0) scale(1.12); opacity: 1; }
+  100% { transform: none; }
+}
+.loader-hop { height: 34px; width: 26px; position: relative; }
+.loader-hop i { position: absolute; left: 3px; bottom: 0; width: 20px; height: 20px; border-radius: 3px; background: var(--blue);
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.25), inset 0 3px 0 rgba(255, 255, 255, 0.35);
+  animation: hop 0.7s cubic-bezier(0.3, 0, 0.7, 1) infinite alternate; }
+@keyframes hop {
+  0% { transform: translateY(0) scale(1.18, 0.82); }
+  25% { transform: translateY(-4px) scale(0.92, 1.08); }
+  100% { transform: translateY(-14px) rotate(90deg); }
+}
+.loader-label { margin: 0; font: 600 14px var(--title); color: var(--ink-soft); }
+.loader-label b { color: var(--ink); font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { .loader-grid .lc, .loader-hop i { animation: none; } }
+.creative-list .chunks { display: flex; flex-direction: column; gap: 6px; }
+.creative-list .inv-grid.chunk { content-visibility: auto; contain-intrinsic-size: auto 290px; }

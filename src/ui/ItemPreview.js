@@ -5,6 +5,9 @@ import * as THREE from 'three';
 import { getItem } from '../items/items.js';
 import { buildHeldItem, disposeHeldItem } from '../player/heldItem.js';
 import { buildModel, disposeModel, animateModel } from '../entity/models.js';
+import { ALL_TYPES } from '../entity/species.js';
+import { guardShaders, warmUp } from '../render/shaderGuard.js';
+import { previewWarmObjects } from './AvatarPreview.js';
 
 const SIZE = 168;
 
@@ -39,7 +42,25 @@ export class ItemPreview {
     this.camera = new THREE.PerspectiveCamera(30, 1, 0.1, 50);
     this.pivot = new THREE.Group();
     this.scene.add(this.pivot);
+    guardShaders(this.renderer);
     return true;
+  }
+
+  /** Préparation découpée : contexte WebGL et shaders des objets et créatures, avant le premier survol. */
+  *prepare() {
+    if (!this.init()) return;
+    yield;
+    const objs = previewWarmObjects();
+    // Un modèle de créature, puis un à pièces translucides (gelée) : les deux shaders des créatures.
+    for (const t of ALL_TYPES) {
+      let m = null;
+      try { m = buildModel(t); } catch { /* espèce sans modèle */ }
+      yield;
+      if (!m) continue;
+      if (!objs.some((o) => o.userData.creature) || m.shell) { m.group.userData.creature = true; objs.push(m.group); }
+      if (m.shell) break;
+    }
+    yield warmUp(this.renderer, this.scene, this.camera, objs);
   }
 
   /** Montre l'aperçu de `key` (nom affiché : `name`) à côté de l'élément `anchor` (case survolée). */
