@@ -1150,6 +1150,113 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             return c;
           }
 
+          if (kind == 9.0) {
+            // Pupitre : chêne ciré, colonne cannelée, pupitre en lattes ; livre ouvert.
+            vec3 oakP = vec3(0.56, 0.4, 0.24);
+            if (role == 0.0) {
+              vec3 c = stationPlanks(oakP * 0.9, p, cell, face, 101.0);
+              if (side && (y == 1.0 || y == 2.0)) c = c * 1.18;
+              return c;
+            }
+            if (role == 1.0) {
+              if (top || bottom) return benchEnd(oakP, mod(p, 5.0) + 0.5, vec2(2.5), cell, 102.0);
+              vec3 c = benchWood(oakP, y, x, cell, 103.0);
+              if (mod(x, 2.0) == 0.0) c *= 0.82;                  // cannelures
+              return c;
+            }
+            if (role == 2.0) return benchWood(oakP * 0.72, x, y, cell, 104.0) * (top ? 1.15 : 1.0);
+            if (role == 3.0 || role == 5.0) return benchWood(oakP * 0.85, x, y, cell, 105.0) * (top ? 1.1 : 1.0);
+            if (role == 4.0) {
+              vec3 c = stationPlanks(oakP, p, cell, face, 106.0);
+              if (top && hash21(p + cell * 2.0) > 0.93) c *= 1.18;   // cire qui brille
+              return c;
+            }
+            if (role == 6.0) {
+              // Tranche du livre : feuillets crème, couverture de cuir rouge sombre dessous.
+              if (bottom) return vec3(0.42, 0.14, 0.1);
+              return mod(y, 1.0) < 0.5 && y > 13.0 ? vec3(0.9, 0.86, 0.74) * (mod(x, 2.0) == 0.0 ? 0.9 : 1.0) : vec3(0.48, 0.16, 0.12);
+            }
+            // Pages ouvertes : lignes d'écriture, lettrine rouge, ruban.
+            vec3 c = vec3(0.93, 0.89, 0.78) * mix(0.95, 1.03, g);
+            float sx = mod(x, 16.0);
+            if (abs(sx - 7.5) < 0.6) c = vec3(0.7, 0.62, 0.48);                    // pli
+            else if (mod(y, 2.0) == 0.0 && hash21(vec2(floor(sx / 2.0), y) + cell) > 0.25 && sx > 2.0 && sx < 13.0) c = vec3(0.28, 0.22, 0.18);
+            if (sx == 4.0 && mod(y, 8.0) == 2.0) c = vec3(0.7, 0.12, 0.1);
+            if (sx == 9.0 || sx == 10.0) { if (hash21(vec2(y, 2.0) + cell) > 0.92) c = vec3(0.72, 0.1, 0.12); }
+            return c;
+          }
+
+          if (kind == 10.0) {
+            // Chaudron de fonte : surface granuleuse, couture de moulage, lèvre usée par les seaux.
+            vec3 castI = vec3(0.15, 0.15, 0.165);
+            vec3 c = castI * (0.75 + 0.45 * valueNoise(p * 0.7 + cell * 2.1 + role)) * mix(0.9, 1.1, g);
+            if (hash21(p + cell * 3.7) > 0.985) c = vec3(0.26, 0.15, 0.08);             // rouille
+            if (role == 0.0) {
+              if (side && y == 14.0) c = vec3(0.34, 0.34, 0.37) * mix(0.9, 1.1, g);   // lèvre
+              if (side && y == 13.0) c *= 0.6;
+              if (side && y == 9.0) c *= 1.35;                                        // couture
+              if (side && y < 5.0) c *= 0.75;
+              return c;
+            }
+            if (role == 4.0) return vec3(0.38, 0.38, 0.4) * (0.85 + 0.25 * hash21(p + cell)) ;
+            if (role == 1.0) return c * 0.6 + (hash21(p + cell * 9.0) > 0.9 ? vec3(0.05) : vec3(0.0));
+            if (role == 3.0) return c * 1.2;
+            return c * 0.9;
+          }
+
+          if (kind == 11.0) {
+            // Cloche : socles de pierre, chêne sombre, joug de fer ; bronze doré à frise gravée.
+            vec3 bronze = vec3(0.7, 0.46, 0.16);
+            if (role == 0.0) {
+              vec3 c = vec3(0.5, 0.5, 0.48) * (0.78 + 0.3 * hash21(floor(p / vec2(3.0, 2.0)) + cell)) * mix(0.9, 1.08, g);
+              if (side && y == 1.0) c *= 1.15;
+              return c;
+            }
+            if (role == 1.0) {
+              if (top || bottom) return benchEnd(vec3(0.3, 0.2, 0.12), mod(p, 2.0) + 0.5, vec2(1.0), cell, 111.0);
+              return benchWood(vec3(0.3, 0.2, 0.12), y, x, cell, 112.0);
+            }
+            if (role == 2.0) return benchWood(vec3(0.28, 0.19, 0.11), x + y, y, cell, 113.0) * (top ? 1.12 : 1.0);
+            if (role == 3.0) return vec3(0.2, 0.2, 0.22) * (top ? 1.5 : 1.0) * mix(0.85, 1.15, g);
+            if (role == 4.0 || role == 5.0) {
+              // Bronze : reflet vertical, frise gravée, quelques taches de vert-de-gris.
+              vec3 c = bronze * (0.7 + 0.35 * valueNoise(vec2(x * 0.6, y * 0.2) + cell));
+              float sx = mod(x, 16.0);
+              if (!top && !bottom && (sx == 6.0 || sx == 7.0)) c = c * 1.45 + 0.06;
+              if (!top && !bottom && (sx == 10.0 || sx == 11.0)) c *= 0.7;
+              if (!top && (y == 7.0 || y == 10.0)) c *= 0.7;
+              if (!top && y == 8.0 && mod(sx, 2.0) == 0.0) c *= 0.8;
+              if (hash21(p + cell * 4.3) > 0.94) c = mix(c, vec3(0.32, 0.62, 0.48), 0.6);
+              if (role == 5.0) c = bronze * (top ? 1.25 : 1.1);
+              if (bottom) c = vec3(0.12, 0.1, 0.06);
+              return c * mix(0.94, 1.06, g);
+            }
+            return base;
+          }
+
+          if (kind == 12.0) {
+            // Feu de camp : galets, bûches d'écorce (lichen, suie), bouts sciés à cernes.
+            if (role == 0.0) {
+              vec3 c = vec3(0.46, 0.45, 0.43) * (0.75 + 0.4 * valueNoise(p * 0.9 + cell * 2.0)) * mix(0.9, 1.1, g);
+              if (top) c *= 1.12;
+              return c;
+            }
+            vec3 bark = vec3(0.3, 0.21, 0.13);
+            if (role == 2.0) {
+              // Bout scié : aubier clair, cernes, écorce en couronne, noirci au centre.
+              vec2 q = mod(p, 4.0);
+              float r = length(q + 0.5 - 2.0);
+              vec3 c = r > 1.6 ? bark * 0.8 : vec3(0.66, 0.5, 0.31) * (mod(floor(r * 2.0), 2.0) == 0.0 ? 0.88 : 1.0);
+              return c * mix(0.92, 1.06, g);
+            }
+            // Écorce : sillons le long de la bûche, plaques de lichen, suie en dessous.
+            vec3 c = bark * (0.7 + 0.45 * hash21(vec2(floor(x * 0.5), floor(y)) + cell * 1.7)) * mix(0.9, 1.1, g);
+            if (mod(x + floor(y * 1.7), 3.0) == 0.0) c *= 0.7;
+            if (valueNoise(p * 0.5 + cell * 3.3) > 0.82) c = mix(c, vec3(0.42, 0.5, 0.28), 0.4);
+            if (bottom || (side && y < 1.0)) c *= 0.45;
+            return c;
+          }
+
           // Métier à tisser.
           vec3 oakL = vec3(0.56, 0.39, 0.22);
           vec3 wool0 = vec3(0.72, 0.18, 0.16), wool1 = vec3(0.2, 0.38, 0.62), wool2 = vec3(0.92, 0.86, 0.66);
