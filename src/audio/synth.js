@@ -1101,3 +1101,103 @@ export function lepismeSound(ctx, out, t) {
   }
   return 0.45;
 }
+
+// --- Lot 6c : pillards, esprits, veilleurs ------------------------------------------------------
+
+/** Crocs qui jaillissent : craquement sec de terre puis claquement d'os. */
+export function fangSound(ctx, out, t) {
+  noise(ctx, t, 0.25, 'brown').connect(filter(ctx, 'lowpass', 600, 1)).connect(envAD(ctx, t, 0.005, 0.2, 0.5)).connect(out);
+  for (let i = 0; i < 2; i++) {
+    const s = t + 0.1 + i * 0.03;
+    noise(ctx, s, 0.05).connect(filter(ctx, 'bandpass', rand(1800, 2600), 6)).connect(envAD(ctx, s, 0.001, 0.04, 0.5)).connect(out);
+  }
+  sweepOsc(ctx, t + 0.1, 'square', 420, 160, 0.08).connect(filter(ctx, 'lowpass', 1200, 2)).connect(envAD(ctx, t + 0.1, 0.002, 0.07, 0.12)).connect(out);
+  return 0.4;
+}
+
+/** Incantation : nappe chuchotée qui monte, deux voix qui frottent (violet : grave, invocation : aigu). */
+export function castSound(ctx, out, t, p = {}) {
+  const base = p.spell === 'summon' ? 330 : 196;
+  for (const det of [1, 1.06, 1.5]) {
+    sweepOsc(ctx, t, 'sawtooth', base * det, base * det * 1.5, 1.2).connect(filter(ctx, 'bandpass', 900, 3)).connect(envASR(ctx, t, 0.3, 0.6, 0.3, 0.05)).connect(out);
+  }
+  const hp = filter(ctx, 'bandpass', 3000, 1.2);
+  hp.frequency.setValueAtTime(1500, t);
+  hp.frequency.exponentialRampToValueAtTime(5000, t + 1.2);
+  noise(ctx, t, 1.3).connect(hp).connect(envASR(ctx, t, 0.4, 0.5, 0.3, 0.16)).connect(out);
+  return 1.3;
+}
+
+/** Tourmentin invoqué : déchirure d'air aiguë et ricanement de clochettes. */
+export function vexSound(ctx, out, t) {
+  const bp = filter(ctx, 'bandpass', 2000, 4);
+  bp.frequency.setValueAtTime(5000, t);
+  bp.frequency.exponentialRampToValueAtTime(900, t + 0.4);
+  noise(ctx, t, 0.45).connect(bp).connect(envAD(ctx, t, 0.01, 0.4, 0.35)).connect(out);
+  for (let i = 0; i < 4; i++) {
+    const s = t + 0.15 + i * 0.07, f = rand(1400, 2200);
+    sweepOsc(ctx, s, 'triangle', f, f * 0.8, 0.1).connect(envAD(ctx, s, 0.003, 0.09, 0.08)).connect(out);
+  }
+  return 0.6;
+}
+
+/** Rayon du veilleur : bourdonnement qui grimpe pendant la charge (t : 0 → 1). */
+export function laserChargeSound(ctx, out, t, p = {}) {
+  const k = p.t ?? 0, f = 110 * Math.pow(2, k * 2.5);
+  for (const det of [1, 1.01]) {
+    sweepOsc(ctx, t, 'sawtooth', f * det, f * det * 1.08, 0.35).connect(filter(ctx, 'lowpass', 600 + k * 2400, 3)).connect(envASR(ctx, t, 0.04, 0.22, 0.08, 0.05 + k * 0.05)).connect(out);
+  }
+  return 0.4;
+}
+
+/** Tir du rayon : claquement électrique et sifflement qui retombe. */
+export function laserFireSound(ctx, out, t) {
+  noise(ctx, t, 0.35).connect(filter(ctx, 'highpass', 2500, 0.7)).connect(envAD(ctx, t, 0.002, 0.3, 0.45)).connect(out);
+  sweepOsc(ctx, t, 'square', 1800, 120, 0.5).connect(filter(ctx, 'lowpass', 3000, 2)).connect(envAD(ctx, t, 0.002, 0.45, 0.2)).connect(out);
+  sweepOsc(ctx, t, 'sine', 90, 40, 0.5).connect(envAD(ctx, t, 0.005, 0.45, 0.5)).connect(out);
+  return 0.6;
+}
+
+/** Rugissement du saccageur : grondement rauque à deux formants qui enfle et retombe. */
+export function roarSound(ctx, out, t) {
+  for (const [f0, f1, q] of [[70, 55, 1], [140, 95, 2]]) {
+    sweepOsc(ctx, t, 'sawtooth', f0, f1, 1.4).connect(filter(ctx, 'lowpass', 500, q)).connect(envASR(ctx, t, 0.25, 0.7, 0.45, 0.35)).connect(out);
+  }
+  const bp = filter(ctx, 'bandpass', 400, 1.5);
+  bp.frequency.setValueAtTime(300, t);
+  bp.frequency.linearRampToValueAtTime(700, t + 0.6);
+  bp.frequency.linearRampToValueAtTime(250, t + 1.4);
+  noise(ctx, t, 1.5, 'brown').connect(bp).connect(envASR(ctx, t, 0.2, 0.8, 0.5, 0.6)).connect(out);
+  return 1.6;
+}
+
+/** Onde du rugissement : coup sourd qui fait trembler le sol. */
+export function shockSound(ctx, out, t) {
+  sweepOsc(ctx, t, 'sine', 80, 30, 0.6).connect(envAD(ctx, t, 0.005, 0.55, 0.8)).connect(out);
+  noise(ctx, t, 0.6, 'brown').connect(filter(ctx, 'lowpass', 300, 1)).connect(envAD(ctx, t, 0.01, 0.5, 0.6)).connect(out);
+  return 0.7;
+}
+
+/** Ruée du nautile : bouillonnement de bulles qui file. */
+export function dashSound(ctx, out, t) {
+  const bp = filter(ctx, 'bandpass', 600, 2);
+  bp.frequency.setValueAtTime(400, t);
+  bp.frequency.exponentialRampToValueAtTime(1400, t + 0.5);
+  noise(ctx, t, 0.6, 'pink').connect(bp).connect(envAD(ctx, t, 0.03, 0.55, 0.4)).connect(out);
+  for (let i = 0; i < 8; i++) {
+    const s = t + rand(0, 0.5), f = rand(500, 1200);
+    sweepOsc(ctx, s, 'sine', f, f * 1.8, 0.06).connect(envAD(ctx, s, 0.003, 0.05, 0.12)).connect(out);
+  }
+  return 0.7;
+}
+
+/** Malédiction du grand veilleur : plainte spectrale grave, trois notes qui descendent dans l'écho. */
+export function curseSound(ctx, out, t) {
+  for (const [f, d] of [[220, 0], [185, 0.35], [147, 0.7]]) {
+    for (const det of [0.995, 1.005]) {
+      sweepOsc(ctx, t + d, 'triangle', f * det, f * det * 0.97, 1.4).connect(filter(ctx, 'lowpass', 900, 1)).connect(envASR(ctx, t + d, 0.15, 0.6, 0.6, 0.12)).connect(out);
+    }
+  }
+  noise(ctx, t, 2.2, 'pink').connect(filter(ctx, 'bandpass', 500, 0.8)).connect(envASR(ctx, t, 0.5, 1, 0.7, 0.08)).connect(out);
+  return 2.3;
+}

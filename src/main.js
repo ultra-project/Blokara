@@ -42,6 +42,7 @@ import { BookScreen } from './ui/BookScreen.js';
 import { TradeScreen } from './ui/TradeScreen.js';
 import { LeashRenderer } from './render/leashes.js';
 import { showTalismanFlash } from './ui/TalismanFlash.js';
+import { showCurseFlash } from './ui/CurseFlash.js';
 import { Throwables } from './gameplay/throwables.js';
 import { PortalOpening } from './render/portalOpening.js';
 import { EnchantTables, bindEnchantTables } from './render/enchantTable.js';
@@ -313,6 +314,7 @@ const signEditor = new SignEditor();
 signEditor.onClose = () => { if (!player.dead) player.lock(); };
 // Talisman de survie (gameplay/objets.js) : éclair à l'écran ; cartes : on déplie la carte du monde.
 events.on('talisman:use', () => showTalismanFlash());
+events.on('veilleur:curse', () => showCurseFlash());
 // Potions lancées et fusées de feu d'artifice (gameplay/throwables.js).
 const throwables = new Throwables({ world, player, entities, scene, THREE });
 events.on('map:open', () => { if (!worldMap.isOpen) worldMap.open(); });

@@ -114,6 +114,7 @@ export const EFFECT_INFO = {
   faiblesse: { name: 'Faiblesse', color: '#4a4e4a' },
   faim: { name: 'Faim', color: '#8a6a3a' },
   lenteur: { name: 'Lenteur', color: '#8aa0b8' },
+  fatigue: { name: 'Fatigue minière', color: '#4a5a3a' },
   repos: { name: 'Bien reposé', color: '#f0d27a' },
 };
 

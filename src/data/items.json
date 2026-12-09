@@ -4459,6 +4459,16 @@
     "shape": "arrow_tipped",
     "color": "#4a4e4a"
    }
+  },
+  {
+   "key": "coquille_nautile",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "coquille_nautile",
+    "color": "#eadcbc",
+    "spots": "#a4502c"
+   }
   }
  ]
 }
