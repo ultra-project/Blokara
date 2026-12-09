@@ -51,7 +51,7 @@ test('recettes des nouvelles essences : planches, escaliers, bateau', () => {
     assert.equal(findRecipe([`buche_${w}`], 1, 1)?.id, `planches_${w}`);
     const P = `planches_${w}`;
     assert.equal(findRecipe([P, null, null, P, P, null, P, P, P], 3, 3)?.id, `escaliers_${w}`);
-    assert.equal(findRecipe([P, null, P, P, P, P], 3, 2)?.id, `bateau_${w}`);
+    assert.equal(findRecipe(['baton', P, 'baton', P, null, P, P, P, P], 3, 3)?.id, `bateau_${w}`); // barque : 6 planches et 2 avirons
   }
 });
 

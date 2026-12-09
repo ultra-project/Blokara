@@ -36,6 +36,8 @@ import { initAudioAndParticles } from './audio/index.js';
 import { BlockAnimations, bindBlockAnimations } from './render/blockAnimations.js';
 import { TreeFalls, bindTreeFalls } from './render/treeFall.js';
 import { ChestAnimations, bindChestAnimations } from './render/chestAnimations.js';
+import { PoleSlideFX } from './render/poleSlideFX.js';
+import { WorkbenchAnimations, bindWorkbenchAnimations } from './render/workbenchAnimations.js';
 import { BlockDecor } from './render/blockDecor.js';
 import { SignEditor } from './ui/SignEditor.js';
 import { NameTagEditor } from './ui/NameTagEditor.js';
@@ -315,6 +317,10 @@ bindEnchantTables(events, enchantTables);
 // Coffres qui s'ouvrent vus de l'extérieur (render/chestAnimations.js) ; la fouille du joueur est dans PlayerView.js.
 const chestAnims = new ChestAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindChestAnimations(events, chestAnims);
+// Rampes de fer : étincelles, acier chauffé, souffle et onde de choc à l'arrivée (render/poleSlideFX.js).
+const poleFX = new PoleSlideFX({ scene, events, player, world: () => player.world ?? world, firstPerson: () => view.firstPerson });
+const workbenchAnims = new WorkbenchAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
+bindWorkbenchAnimations(events, workbenchAnims);
 // Texte des pancartes, objets des cadres et des étagères, tableaux (render/blockDecor.js).
 const blockDecor = new BlockDecor({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities });
 const signEditor = new SignEditor();
@@ -383,7 +389,7 @@ const prep = new Preparation();
 screen.prep = prep;
 prep.add('shaders', ALL_TYPES.length + 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), ...chestAnims.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...treeFalls.warmObjects()]);
   // Qualité automatique : les ombres peuvent être coupées ou rallumées en jeu ; les deux variantes
   // des shaders sont préparées.
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
@@ -822,17 +828,20 @@ function frame() {
   enchantTables.update(dt);
   updateGlint(elapsed);
   chestAnims.update(dt);
+  poleFX.update(dt);
+  workbenchAnims.update(dt);
   throwables.update(dt);
   leashes.update();
   blockDecor.update(dt, player.position);
 
   if (readyTime === null) {
+    treeFalls.prime(camera); // arbre abattu et éclats dessinés une fois : pas de gel au premier abattage
     // Génération du monde et préparation (shaders, icônes, aperçus) avancent ensemble.
     const worldProgress = world.spawnProgress(player.position);
     const progress = worldProgress * 0.8 + prep.progress * 0.2;
     title.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
     intro.setProgress(progress, worldProgress >= 1 ? 'Préparation' : 'Génération');
-    if (worldProgress >= 1 && prep.finished && !player.frozen) {
+    if (worldProgress >= 1 && prep.finished && treeFalls.primed && !player.frozen) {
       readyTime = (performance.now() - startTime) / 1000;
       title.setReady(meta?.player ? 'Reprendre' : 'Jouer');
       if (!meta) save('create');
@@ -963,4 +972,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { intro, enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { intro, enchantTables, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

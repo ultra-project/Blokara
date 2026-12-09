@@ -48,12 +48,15 @@ export function createWaterMaterial() {
 
       void main() {
         vec3 wp = (modelMatrix * vec4(position, 1.0)).xyz;
-        // Seule la surface (normale vers le haut) ondule.
         float marks = blockInfo.y;
         vFoam = marks >= 31.5 ? 1.0 : 0.0;
         vFall = mod(marks, 32.0) >= 15.5 ? 1.0 : 0.0;
-        // L'écume au pied d'une chute agite davantage la surface.
-        float h = normal.y > 0.5 ? wave(wp.xz * (1.0 + vFoam), uTime * (1.0 + 2.0 * vFoam)) * (0.08 + 0.05 * vFoam) : 0.0;
+        // La surface ondule : tout sommet posé à une hauteur fractionnaire (coin de surface, qu'il
+        // appartienne au dessus ou au haut d'une face de côté). Le déplacement ne dépend que de la
+        // position : deux faces qui partagent un coin bougent ensemble, sans fente entre elles. Les
+        // sommets à hauteur entière (bas des faces, colonnes qui tombent, coins pleins) ne bougent pas.
+        float fy = fract(wp.y);
+        float h = step(0.002, fy) * step(fy, 0.998) * wave(wp.xz, uTime) * 0.08;
         vec3 transformed = position + vec3(0.0, h, 0.0);
         vWorldPos = (modelMatrix * vec4(transformed, 1.0)).xyz;
         vColor = color;

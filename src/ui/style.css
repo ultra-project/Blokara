@@ -439,7 +439,7 @@ body.has-minimap.minimap-large #toasts { --minimap-top: 284px; }
 .inv-footer .meta { font: 500 13px var(--body); color: var(--ink-soft); margin-left: 10px; }
 .inv-footer .hint { font: 500 12px var(--body); color: var(--ink-dim); text-align: right; }
 #cursor-stack { position: fixed; z-index: 10; pointer-events: none; transform: translate(-50%, -50%) rotate(-4deg); width: 56px; display: none; }
-#cursor-stack .slot { background: transparent; border-color: transparent; }
+#cursor-stack .slot, #cursor-stack .slot:hover { background: transparent; border-color: transparent; box-shadow: none; animation: none; transform: none; } /* juste l'objet, aucune trace de case */
 #cursor-stack .slot img { filter: drop-shadow(0 8px 0 rgba(0, 0, 0, 0.4)); }
 .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
 .tab { display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px 3px; cursor: pointer; border: 0; border-radius: 10px;
@@ -1041,3 +1041,19 @@ body.cinematic::before, body.cinematic::after { height: 11vh; }
   box-shadow: inset 0 -4px 0 #1e6a2e, inset 0 3px 0 #6ad87a, 0 0 0 3px #3e2412; text-shadow: 1px 1px 0 #1e4a22; cursor: pointer; }
 #trade-screen .trade-close:hover { background: #46bc5e; }
 #trade-screen .trade-close:active { box-shadow: inset 0 4px 0 #1e6a2e, 0 0 0 3px #3e2412; }
+
+/* Fabrication : la case du résultat bondit, une gerbe de pixels carrés en jaillit (InventoryScreen.craftBurst). */
+.result .slot.crafted { animation: craft-pop 0.36s cubic-bezier(0.2, 1.6, 0.4, 1); }
+@keyframes craft-pop {
+  0% { transform: scale(1); }
+  30% { transform: scale(0.84, 0.9); filter: brightness(1.8); }
+  70% { transform: scale(1.12); }
+  100% { transform: none; }
+}
+.craft-pixel { position: fixed; z-index: 60; width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2);
+  pointer-events: none; image-rendering: pixelated; animation: craft-pixel 0.6s cubic-bezier(0.15, 0.7, 0.35, 1) forwards; }
+@keyframes craft-pixel {
+  0% { transform: translate(0, 0); opacity: 1; }
+  70% { opacity: 1; }
+  100% { transform: translate(var(--dx), calc(var(--dy) + 22px)); opacity: 0; }
+}

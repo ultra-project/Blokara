@@ -2,7 +2,7 @@
 // déclenche la recette de synthèse qui lui correspond, dans la bonne catégorie de volume, et en
 // 3D quand l'événement a une position dans le monde.
 import { vibrationSound, sniffSound, guetteurRoarSound, sonicChargeSound, sonicBoomSound, windSound, creakSound, crumbleSound, shellShotSound, shellPopSound, fangSound, castSound, vexSound, laserChargeSound, laserFireSound, roarSound, shockSound, dashSound, curseSound, emergeSound, cureBeatSound, curedSound, zombifySound, lepismeSound, tradeSound, levelUpSound, vanishSound, traderBellSound, puffSound, metamorphSound, spawnLaidSound, inkSound, sporeSound, bundleSound, bundleEmptySound, pageSound, signSound, tippedHitSound, nameSound, ropeSound, snapSound, saddleSound, mountSound, glassSound, rocketSound, fireworkSound, brushSound, treasureSound, talismanSound, enchantSound, hornSound, blockSound, jumpSound, hurtSound, deathSound, eatSound, swingSound, splashSound, pickupSound,
-  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, treeCreakSound, treeCrashSound,
+  clickSound, thwackSound, explosionSound, fuseSound, noteSound, pistonSound, chestOpenSound, chestSlamSound, workbenchHitSound, workbenchCraftSound, craftTakeSound, treeCreakSound, treeCrashSound, poleGrabSound, poleRubSound, poleLandSound,
   gurgleSound, cloudBirthSound, cloudCooSound, harnessSound, golemBuildSound, golemClankSound, copperSound, jellySound, witherSound } from './synth.js';
 import { mobVoice } from './mobVoices.js';
 
@@ -178,6 +178,9 @@ export function bindSoundEvents(events, engine, materials) {
     // Coffres (render/chestAnimations.js) : ouverture, couvercle qui claque, objets pris ou rangés.
     events.on('chest:open', (e) => engine.play('chest:open', chestOpenSound, { style: e.style }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
     events.on('chest:slam', (e) => engine.play('chest:slam', chestSlamSound, { style: e.style, force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('workbench:hit', (e) => engine.play('workbench:hit', workbenchHitSound, { force: e.force }, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('workbench:craft', (e) => engine.play('workbench:craft', workbenchCraftSound, null, { category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.normal })),
+    events.on('craft:make', () => engine.play('craft:make', craftTakeSound, null, { category: 'joueur', priority: P.normal })),
     events.on('chest:rummage', (e) => engine.play('chest:rummage', bundleSound, { out: !!e.taking }, { category: 'joueur', priority: P.low, gain: 0.7 })),
     events.on('book:page', () => engine.play('book:page', pageSound, null, { category: 'joueur', priority: P.normal })),
     events.on('book:signed', () => engine.play('book:signed', signSound, null, { category: 'joueur', priority: P.high })),
@@ -191,6 +194,10 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('mob:saddle', (e) => engine.play('mob:saddle', saddleSound, null, { category: 'joueur', x: e.x, y: e.y + 1, z: e.z, priority: P.high })),
     events.on('mount:ride', (e) => engine.play('mount:ride', mountSound, null, { category: 'joueur', x: e.x, y: e.y, z: e.z, priority: P.high })),
     events.on('horn:blow', (e) => engine.play('horn:blow', hornSound, null, { category: 'joueur', x: e.x, y: e.y + 1.5, z: e.z, priority: P.vital, maxDistance: 96 })),
+    // Rampes de fer : prise, frottement (grains émis par render/poleSlideFX.js), arrivée.
+    events.on('pole:grab', () => engine.play('pole:grab', poleGrabSound, null, { category: 'joueur', priority: P.high })),
+    events.on('pole:rub', (e) => engine.play('pole:rub', poleRubSound, { speed: e.speed, braking: e.braking }, { category: 'joueur', priority: P.low, burst: [2, 0.05] })),
+    events.on('pole:land', (e) => engine.play('pole:land', poleLandSound, { speed: e.speed }, { category: 'joueur', priority: P.high })),
     events.on('explosion', (e) => engine.play('explosion', explosionSound, { power: e.power ?? 4 }, {
       category: 'blocs', x: e.x, y: e.y, z: e.z, priority: P.vital, maxDistance: 16 + (e.power ?? 4) * 12, burst: EXPLOSION_BURST,
     })),

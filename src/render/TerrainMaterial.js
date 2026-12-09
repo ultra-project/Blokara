@@ -160,6 +160,13 @@ const GLSL_FRAG_COMMON = /* glsl */ `
       // Barreaux de fer : barres verticales de 2 pixels, traverses en haut et en bas.
       return !(mod(p.x, 4.0) == 1.0 || mod(p.x, 4.0) == 2.0 || p.y == 1.0 || p.y == 14.0);
     }
+    // Établi : dents de la scie accrochée au flanc (un pixel sur deux au bas de la lame).
+    // La lame s'effile vers la pointe (variante 29 + pixel de la pointe, voir mesher.js sawRole).
+    if (pat == P_TABLE && variant > 28.5 && face > 1.5) {
+      float tip = variant - 29.0;
+      float d = tip < 8.0 ? p.x - tip : tip - p.x;
+      return (p.y == 5.0 && mod(p.x, 2.0) == 1.0) || p.y > 6.0 + d * 0.6;
+    }
     if (pat == P_DOOR) {
       float ess = floor(variant / 4.0 + 0.01);
       return woodWindow(ess, variant - 4.0 * ess, p);
@@ -429,6 +436,163 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
           return stone * (edge < 0.13 ? 0.62 : 1.0) * mix(0.93, 1.07, grain);
         }
         // Briques de pierre : deux rangées de 8 pixels par bloc, décalées d'une demi-brique.
+        // --- Établi (motif P_TABLE, variante 16 + pièce ; voir mesher.js pushWorkbench) ---------------------------------
+        // Bois le long du fil (u) : veinage étiré, fibres fines, teinte qui varie d'une planche à l'autre.
+        vec3 benchWood(vec3 tone, float u, float v, vec2 cell, float seed) {
+          // Chaque rangée de pixels est une fibre : teinte propre, longues traînées lentes le long du fil.
+          float row = hash21(vec2(v, seed * 1.3) + cell * 0.7);
+          float streak = valueNoise(vec2(u * 0.11 + seed * 1.7, v * 0.45) + cell * 1.9);
+          float fibre = hash21(vec2(floor(u / 5.0 + row * 3.0), v) + cell + seed);
+          vec3 c = tone * (0.86 + 0.16 * row) * (0.86 + 0.2 * streak) * (0.97 + 0.05 * fibre);
+          if (hash21(vec2(floor(u / 2.0), v) + cell * 1.3 + seed * 5.1) > 0.985) c *= 0.62; // petit nœud
+          return c;
+        }
+        // Bois de bout : cernes concentriques autour du cœur, fentes de séchage.
+        vec3 benchEnd(vec3 tone, vec2 q, vec2 heart, vec2 cell, float seed) {
+          float d = length(q - heart) + 0.35 * valueNoise(q * 0.7 + cell + seed);
+          float ring = mod(floor(d * 1.2), 2.0);
+          vec3 c = tone * (ring > 0.5 ? 0.8 : 1.02) * mix(0.94, 1.06, hash21(q + cell * 2.1 + seed));
+          if (d < 0.9) c *= 0.72;
+          return c;
+        }
+        // Couleur d'un pixel de l'établi. role : 0 plateau, 1 pied, 2 ceinture, 3 façade du tiroir, 4 étagère,
+        // 5 planches en réserve (12 : leur bois de bout), 6 acier, 7 manche, 8 lame de scie, 9 équerre de
+        // laiton, 10 mâchoire de la presse (11 : sa façade avec la vis).
+        vec3 workbenchTexel(float role, float face, vec2 p, vec2 cell, vec3 base) {
+          bool top = face == 0.0, bottom = face == 1.0;
+          bool nx = abs(vFaceNormal.x) > 0.5;
+          float x = p.x, y = p.y;
+          float g = hash21(p + cell * 5.3);
+          vec3 oak = base;
+          vec3 oakDk = base * vec3(0.74, 0.69, 0.64);
+          vec3 steel = vec3(0.47, 0.49, 0.53);
+          vec3 brass = vec3(0.86, 0.66, 0.26);
+          vec3 walnut = vec3(0.34, 0.21, 0.12);
+
+          if (role == 0.0) {
+            if (top) {
+              // Plateau : quatre madriers de 4 pixels le long de x, chacun sa teinte, chevillés aux bouts.
+              float b = floor(y / 4.0), ly = mod(y, 4.0);
+              vec3 c = benchWood(oak * (0.88 + 0.22 * hash21(vec2(b, 7.0) + cell)), x, y, cell, b);
+              if (ly == 0.0) c *= 0.58;                       // joint entre madriers
+              if (ly == 1.0) c *= 1.07;
+              // Usure : le centre, frotté par le travail, est plus clair et plus lisse.
+              float wear = 1.0 - smoothstep(1.5, 7.0, length(p - vec2(7.5)));
+              c = mix(c, c * 1.16 + 0.025, wear * 0.55);
+              // Grille de travail gravée (3 × 3) : sillon sombre, lèvre claire.
+              bool inGrid = x >= 3.0 && x <= 12.0 && y >= 3.0 && y <= 12.0;
+              if (inGrid && (mod(x, 3.0) == 0.0 || mod(y, 3.0) == 0.0)) c = c * 0.7;
+              else if (inGrid && (mod(x, 3.0) == 1.0 || mod(y, 3.0) == 1.0)) c *= 1.05;
+              // Une entaille de couteau, en biais, à un endroit différent sur chaque établi.
+              float k = floor(hash21(cell * 1.7) * 6.0) + 2.0;
+              if (x - y == k - 6.0 && x >= k && x <= k + 3.0 && !inGrid) c = c * 0.72;
+              // Tache de colle sombre dans un coin, chevilles aux bouts des madriers.
+              if (length(p - vec2(12.5, 13.5)) < 1.3) c *= 0.66;
+              if ((x == 1.0 || x == 14.0) && ly == 2.0) c = oakDk * 0.62;
+              // Sciure sur les bords.
+              if ((x <= 1.0 || x >= 14.0 || y <= 1.0 || y >= 14.0) && hash21(p + cell * 1.7 + 4.0) > 0.93) c = vec3(0.86, 0.72, 0.48);
+              return c;
+            }
+            if (bottom) return benchWood(oak * 0.66, x, y, cell, 3.0) * (mod(y, 4.0) == 0.0 ? 0.7 : 1.0);
+            // Chant du plateau (4 pixels d'épaisseur) : bois de bout des madriers sur les faces est/ouest.
+            float ly = y - 11.0;
+            vec3 c;
+            if (nx) {
+              float b = floor(x / 4.0);
+              c = benchEnd(oak * (0.86 + 0.2 * hash21(vec2(b, 7.0) + cell)), vec2(mod(x, 4.0) + 0.5, ly + 0.5),
+                           vec2(0.5 + 3.0 * hash21(vec2(b, 1.0) + cell), -1.5), cell, b);
+              if (mod(x, 4.0) == 0.0) c *= 0.6;
+            } else {
+              c = benchWood(oak * 0.94, x, ly, cell, 9.0);
+            }
+            if (ly >= 3.0) c = c * 1.14 + 0.02;              // arête arrondie par l'usure
+            if (ly < 1.0) c *= 0.7;
+            return c;
+          }
+          if (role == 1.0) {
+            // Pieds : fil vertical, arêtes chanfreinées (une claire, une sombre), pied encrassé.
+            if (top || bottom) return benchEnd(oakDk, mod(p, 4.0) + 0.5, vec2(2.0), cell, 5.0);
+            vec3 c = benchWood(oakDk, y, x, cell, 21.0);
+            float lx = x - (x >= 8.0 ? 12.0 : 1.0);
+            if (lx == 0.0) c = c * 1.15 + 0.02;
+            if (lx == 2.0) c *= 0.8;
+            if (y < 1.0) c *= 0.55;
+            else if (y < 2.0) c *= 0.8;
+            if (lx == 1.0 && (y == 9.0 || y == 3.0)) c = walnut * 0.7;   // chevilles des tenons
+            return c;
+          }
+          if (role == 2.0 || role == 3.0 || role == 10.0 || role == 11.0) {
+            bool jaw = role >= 10.0;
+            vec3 tone = jaw ? oakDk * 0.86 : oak * 0.84;
+            vec3 c = top || bottom ? benchWood(tone * 0.8, x, y, cell, 33.0) : benchWood(tone, x, y, cell, jaw ? 41.0 : 31.0);
+            if (role == 3.0) {
+              // Tiroir : cadre mouluré, panneau, poignée de laiton et son ombre.
+              bool frame = x == 4.0 || x == 11.0 || y <= 7.0 || y == 10.0;
+              c = frame ? benchWood(oak * 0.7, x, y, cell, 51.0) : benchWood(oak * 0.92, x, y, cell, 52.0);
+              if (y == 10.0) c *= 0.7;                       // ombre sous le plateau
+              if (!frame && (x == 5.0 || y == 9.0)) c *= 1.08;
+              if ((x == 7.0 || x == 8.0) && y == 9.0) c = brass * (x == 7.0 ? 1.15 : 0.9);
+              if ((x == 7.0 || x == 8.0) && y == 8.0) c *= 0.55;
+              return c;
+            }
+            if (role == 11.0) {
+              // Presse : bossage d'acier de la vis, tige qui dépasse, mâchoire marquée par le serrage.
+              float jx = mod(x, 4.0);
+              if ((jx == 1.0 || jx == 2.0) && (y == 9.0 || y == 10.0)) c = steel * (jx == 1.0 && y == 10.0 ? 1.35 : 0.95);
+              if (jx == 2.0 && y == 9.0) c = vec3(0.12, 0.12, 0.14);
+              if (y == 8.0) c *= 0.75;
+              return c;
+            }
+            if (!jaw && !top && !bottom) {
+              if (y < 9.0) c *= 0.78;
+              if (hash21(vec2(x, 3.0) + cell) > 0.82 && y == 9.0) c = walnut * 0.7;
+            }
+            return c;
+          }
+          if (role == 4.0) {
+            // Étagère : planches dans l'ombre de l'établi, copeaux clairs.
+            vec3 c = benchWood(oak * 0.7, x, y, cell, 61.0);
+            if (top && mod(y, 4.0) == 1.0) c *= 0.66;
+            if (top && hash21(p + cell * 3.3 + 2.0) > 0.9) c = vec3(0.82, 0.68, 0.44) * (hash21(p + 9.0) > 0.5 ? 1.0 : 0.85);
+            return c;
+          }
+          if (role == 5.0 || role == 12.0) {
+            // Réserve : planches de sapin clair, cernes serrés sur leurs bouts.
+            vec3 pine = vec3(0.8, 0.64, 0.42);
+            if (role == 12.0) return pine * (mod(x + y, 3.0) == 0.0 ? 0.72 : 0.94) * mix(0.9, 1.1, g);
+            vec3 c = benchWood(pine, top ? max(x, y) : x, top ? min(x, y) : y, cell, 72.0);
+            if (!top && y == 4.0) c *= 0.75;
+            return c;
+          }
+          if (role == 6.0) {
+            // Acier : tête du marteau, reflet sur le dessus, piqûres de rouille.
+            vec3 c = steel * (top ? 1.3 : 0.85) * mix(0.92, 1.08, g);
+            if (hash21(p + cell * 4.1 + 1.0) > 0.93) c = vec3(0.45, 0.25, 0.12);
+            return c;
+          }
+          if (role == 7.0) {
+            // Manche de noyer verni : veine claire, reflet.
+            vec3 c = walnut * (top ? 1.25 : 0.95) * mix(0.88, 1.12, hash21(vec2(floor((x + y) / 2.0), 3.0) + cell));
+            if (mod(x + y, 5.0) == 0.0) c *= 1.2;
+            return c;
+          }
+          if (role >= 13.0) role = 8.0;
+          if (role == 8.0) {
+            // Lame de scie : acier poli, reflet en biais, dents en bas, trou pour la pendre.
+            vec3 c = vec3(0.68, 0.7, 0.74) * (0.88 + 0.03 * (y - 5.0)) * mix(0.95, 1.05, g);
+            if (mod(x + y, 7.0) < 1.0) c *= 1.22;
+            if (y == 5.0) c = vec3(0.5, 0.52, 0.56);
+            if (y == 9.0 && mod(x, 16.0) == 6.0) c = vec3(0.1, 0.1, 0.12);
+            return c;
+          }
+          if (role == 9.0) {
+            // Équerre de laiton graduée.
+            vec3 c = brass * (top ? 1.0 : 0.75) * mix(0.92, 1.08, g);
+            if (top && mod(x + y, 2.0) == 0.0) c *= 0.72;
+            return c;
+          }
+          return base;
+        }
         float stoneBricks(vec2 p, vec2 cell, float grain, out float mortar, out vec2 brick) {
           float row = floor(p.y / 8.0);
           float bx = p.x + mod(row + cell.y, 2.0) * 8.0;
@@ -655,6 +819,10 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
               if (shimmer > 0.5 && lv >= 2.0) col = vec3(1.0, 0.97, 0.78);
               bEmit = 0.8 + 0.32 * lv;
             }
+            detail = 1.0;
+          } else if (bPat == P_TABLE && bVar >= 16.0) {
+            // Établi en 3D (variante 16 + pièce).
+            col = workbenchTexel(bVar - 16.0, bFace, p, cell, col);
             detail = 1.0;
           } else if (bPat == P_TABLE && bVar == 1.0) {
             // Table d'enchantement : livre ouvert sur le dessus, coins de diamant ; runes lumineuses sur les côtés.
@@ -1032,6 +1200,64 @@ export function createTerrainMaterial({ local = false, shareWith = null } = {}) 
             // Pixels restants du verre : cadre et reflets ; chants des vitres pleins.
             col = mix(col, vec3(1.0), 0.35);
             detail = bVar > 0.5 ? 0.9 : (p.x == 0.0 || p.y == 15.0 ? 1.1 : 1.0);
+          } else if (bPat == P_METAL && bVar > 15.5) {
+            // Rampe de fer (16 fût, 17 manchon, 18 platine, 19 boulon, 20 bouchon). Le fût est un tube
+            // d'acier poli de 4 pixels : chaque colonne de pixels prend la normale d'un cylindre virtuel,
+            // d'où un reflet net qui suit le regard (il glisse d'une face à l'autre quand on tourne
+            // autour) et des bords assombris ; stries de brossage verticales, rayures fines, poli plus
+            // clair là où les mains frottent. Dessus et dessous : la tranche du tube creux.
+            vec3 vd = normalize(cameraPosition - vWorldPos);
+            vec3 nn = vFaceNormal;
+            vec3 tg = abs(nn.x) > 0.5 ? vec3(0.0, 0.0, 1.0) : vec3(1.0, 0.0, 0.0);
+            float part = bVar - 16.0;
+            if (part < 0.5 || part > 3.5) {
+              if (bFace == 2.0) {
+                float w = part < 0.5 ? 4.0 : 3.0;
+                float lo = part < 0.5 ? 6.0 : 6.5;
+                float u = clamp((f.x * 16.0 - lo) / w, 0.0, 1.0);
+                u = (floor(u * w) + 0.5) / w;                        // un pixel = une facette
+                float a = (u - 0.5) * 2.6;
+                vec3 cn = normalize(nn * cos(a) + tg * sin(a));
+                vec3 vh = normalize(vec3(vd.x, 0.0, vd.z) + 1e-4);
+                float facing = max(dot(cn, vh), 0.0);
+                float spec = pow(facing, 18.0);
+                // Reflets de l'environnement : bandes claires et sombres selon l'azimut du rayon réfléchi
+                // (fixes dans le monde, elles glissent sur le tube quand on se déplace).
+                vec3 rr = reflect(-vh, cn);
+                float az = atan(rr.z, rr.x);
+                float env = 0.55 + 0.28 * sin(az * 2.0 + 0.7) + 0.17 * sin(az * 5.0 + 2.0);
+                float edge = pow(facing, 0.7);
+                float brush = hash21(vec2(p.x + cell.x * 16.0, floor(plane.y * 16.0 / 5.0) + p.x * 3.0));
+                float scratch = step(0.975, hash21(texel + 3.1)) * 0.2;
+                detail = (0.38 + 0.62 * env) * (0.42 + 0.58 * edge) * mix(0.94, 1.06, brush) * 1.25 - scratch;
+                col = mix(col, vec3(0.72, 0.8, 0.95), 0.3 * (1.0 - edge));            // le ciel au bord (Fresnel)
+                col = mix(col, vec3(1.0, 0.99, 0.96), spec * 0.9);
+                detail += spec * 0.75;
+                // Poli des mains : à mi-hauteur de chaque segment, l'acier est plus clair.
+                detail *= 1.0 + 0.08 * (1.0 - abs(f.y - 0.55) * 2.0);
+              } else {
+                float r = max(abs(p.x - 7.5), abs(p.y - 7.5));
+                detail = r < 1.0 ? 0.25 : mix(1.05, 1.2, grain); // tube creux
+              }
+            } else if (part < 1.5) {
+              // Manchon d'accouplement : acier plus sombre, deux gorges usinées, un boulon six pans.
+              bool groove = mod(p.y, 2.0) == 0.0;
+              detail = mix(0.86, 0.96, grain) * (groove ? 0.74 : 1.0);
+              if (bFace == 2.0 && (p.x == 7.0 || p.x == 8.0) && !groove) detail = p.x == 7.0 ? 1.3 : 1.0;
+              if (bFace != 2.0) detail = mix(0.9, 1.05, grain);
+            } else if (part < 2.5) {
+              // Platine en tôle larmée : losanges en relief, alternés d'un carreau à l'autre.
+              if (bFace == 0.0 || bFace == 1.0) {
+                vec2 q = mod(p, 4.0);
+                bool alt = mod(floor(p.x / 4.0) + floor(p.y / 4.0), 2.0) < 0.5;
+                bool bump = alt ? (q.x == q.y && q.x >= 1.0) : (q.x + q.y == 3.0 && q.x >= 1.0 && q.x <= 2.0);
+                detail = bump ? 1.22 : mix(0.78, 0.88, grain);
+                if (p.x <= 2.0 || p.y <= 2.0 || p.x >= 13.0 || p.y >= 13.0) detail *= 0.92;
+              } else detail = mix(0.62, 0.72, grain);
+            } else {
+              // Boulon : tête claire, fente sombre.
+              detail = bFace == 0.0 ? 1.3 : 0.85;
+            }
           } else if (bPat == P_METAL) {
             if (bVar == 4.0) {
               // Alambic : cuve de cuivre rivetée, hublot de verre sur les côtés, couvercle rond dessus.
