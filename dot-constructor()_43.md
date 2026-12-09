@@ -1,22 +1,24 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "Keybinds"
-location: "L81"
+community: "Mob"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Mob
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-read()]] - `calls` [EXTRACTED]
-- [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-skip()]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
-- [[createRoot()]] - `calls` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Mob

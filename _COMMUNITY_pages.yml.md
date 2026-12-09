@@ -33,10 +33,10 @@ members: 31
 - [[run_1]] - code - .github/workflows/pages.yml
 - [[runs-on_1]] - code - .github/workflows/pages.yml
 - [[runs-on_2]] - code - .github/workflows/pages.yml
+- [[steps_1]] - code - .github/workflows/pages.yml
 - [[steps_2]] - code - .github/workflows/pages.yml
-- [[steps_3]] - code - .github/workflows/pages.yml
 - [[url]] - code - .github/workflows/pages.yml
-- [[uses_1]] - code - .github/workflows/pages.yml
+- [[uses_2]] - code - .github/workflows/pages.yml
 - [[with_1]] - code - .github/workflows/pages.yml
 - [[workflow_dispatch]] - code - .github/workflows/pages.yml
 

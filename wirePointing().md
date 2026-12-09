@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "computeBoxes"
+community: "voltite.js"
 location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/computeBoxes
+  - community/voltitejs
 ---
 
 # wirePointing()
@@ -17,4 +17,4 @@ tags:
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/computeBoxes
+#graphify/code #graphify/EXTRACTED #community/voltitejs

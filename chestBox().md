@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "blocks-behaviors.js"
+community: "mobilier.js"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocks-behaviorsjs
+  - community/mobilierjs
 ---
 
 # chestBox()
@@ -16,4 +16,4 @@ tags:
 - [[def()_2]] - `calls` [EXTRACTED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocks-behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

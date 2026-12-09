@@ -1,17 +1,17 @@
 ---
-source_file: "tests/entity.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "EntityManager.js"
-location: "L25"
+community: "entity.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/entitytestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[entity.test.js]] - `contains` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 43
+members: 40
 ---
 
 # blocks-behaviors.js
 
-**Members:** 43 nodes
+**Members:** 40 nodes
 
 ## Members
 - [[B()_2]] - code - src/gameplay/blocks-behaviors.js
@@ -14,16 +14,14 @@ members: 43
 - [[DIRS_1]] - code - src/world/mesher.js
 - [[DIR_NAMES]] - code - src/world/mesher.js
 - [[HANGING]] - code - src/gameplay/blocks-behaviors.js
-- [[NEIGHBORS]] - code - src/gameplay/blocks-behaviors.js
+- [[NEIGHBORS_1]] - code - src/gameplay/blocks-behaviors.js
 - [[NETHER_SOIL]] - code - src/gameplay/blocks-behaviors.js
 - [[NONE]] - code - src/gameplay/blocks-behaviors.js
 - [[SAND]] - code - src/gameplay/blocks-behaviors.js
 - [[SOIL]] - code - src/gameplay/blocks-behaviors.js
 - [[SOUL]] - code - src/gameplay/blocks-behaviors.js
 - [[blocks-behaviors.js]] - code - src/gameplay/blocks-behaviors.js
-- [[boxesOf()_1]] - code - src/gameplay/blocks-behaviors.js
 - [[canSurvive()]] - code - src/gameplay/blocks-behaviors.js
-- [[chestBox()]] - code - src/gameplay/blocks-behaviors.js
 - [[connectedState()]] - code - src/gameplay/blocks-behaviors.js
 - [[connectionMask()]] - code - src/world/mesher.js
 - [[connectsTo()]] - code - src/world/mesher.js
@@ -33,7 +31,6 @@ members: 43
 - [[freeAt()]] - code - src/gameplay/blocks-behaviors.js
 - [[isAir()]] - code - src/gameplay/blocks-behaviors.js
 - [[layRails()]] - code - tests/transport.test.js
-- [[modelBoxes()]] - code - src/world/mesher.js
 - [[onBroken()]] - code - src/gameplay/blocks-behaviors.js
 - [[one()]] - code - src/gameplay/blocks-behaviors.js
 - [[one()_1]] - code - src/gameplay/voltite.js
@@ -60,32 +57,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_BLOCK]]
-- 12 edges to [[_COMMUNITY_mobilier.js]]
-- 10 edges to [[_COMMUNITY_mesher.js]]
-- 10 edges to [[_COMMUNITY_blocks.js]]
-- 9 edges to [[_COMMUNITY_constants.js]]
-- 7 edges to [[_COMMUNITY_voltite.js]]
-- 7 edges to [[_COMMUNITY_fire.js]]
+- 17 edges to [[_COMMUNITY_blocks.js]]
+- 14 edges to [[_COMMUNITY_mobilier.js]]
+- 9 edges to [[_COMMUNITY_mesher.js]]
+- 8 edges to [[_COMMUNITY_fire.js]]
+- 7 edges to [[_COMMUNITY_behaviors.js]]
 - 5 edges to [[_COMMUNITY_withState]]
-- 4 edges to [[_COMMUNITY_fonctionnels.js]]
-- 4 edges to [[_COMMUNITY_voltite-machines.js]]
-- 3 edges to [[_COMMUNITY_computeBoxes]]
-- 3 edges to [[_COMMUNITY_getItem]]
-- 3 edges to [[_COMMUNITY_itemsicons.js]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_pushChest]]
-- 2 edges to [[_COMMUNITY_workbenchAnimations.js]]
+- 5 edges to [[_COMMUNITY_voltite.js]]
+- 4 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
+- 3 edges to [[_COMMUNITY_voltite-machines.js]]
+- 2 edges to [[_COMMUNITY_fonctionnels.js]]
+- 2 edges to [[_COMMUNITY_constants.js]]
 - 2 edges to [[_COMMUNITY_blocs.js]]
-- 2 edges to [[_COMMUNITY_portal.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_portal.js]]
 - 1 edge to [[_COMMUNITY_chestAnimations.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_ai.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
 
 ## Top bridge nodes
-- [[blocks-behaviors.js]] - degree 81, connects to 18 communities
-- [[modelBoxes()]] - degree 30, connects to 13 communities
+- [[blocks-behaviors.js]] - degree 81, connects to 16 communities
 - [[canSurvive()]] - degree 23, connects to 9 communities
 - [[CONN]] - degree 5, connects to 4 communities
 - [[DIR_NAMES]] - degree 4, connects to 3 communities
+- [[updateConnectionsAround()]] - degree 8, connects to 2 communities

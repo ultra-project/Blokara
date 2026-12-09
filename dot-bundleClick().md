@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "maxStack"
+community: "getItem"
 location: "L874"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/maxStack
+  - community/getItem
 ---
 
 # .bundleClick()
@@ -18,4 +18,4 @@ tags:
 - [[isBundle()]] - `calls` [EXTRACTED]
 - [[takeOut()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/maxStack
+#graphify/code #graphify/EXTRACTED #community/getItem

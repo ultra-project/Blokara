@@ -11,31 +11,31 @@ members: 47
 - [[dot-_load()]] - code - src/entity/blockReader.js
 - [[dot-add()_1]] - code - src/render/explosionFX.js
 - [[dot-blockLight()]] - code - src/entity/blockReader.js
-- [[dot-clear()_4]] - code - src/entity/effects.js
-- [[dot-clear()_5]] - code - src/render/explosionFX.js
+- [[dot-clear()_5]] - code - src/entity/effects.js
+- [[dot-clear()_6]] - code - src/render/explosionFX.js
 - [[dot-columnSky()]] - code - src/entity/blockReader.js
-- [[dot-constructor()_60]] - code - src/entity/blockReader.js
-- [[dot-constructor()_61]] - code - src/entity/effects.js
-- [[dot-constructor()_62]] - code - src/entity/EntityManager.js
-- [[dot-constructor()_63]] - code - src/render/explosionFX.js
-- [[dot-explode()]] - code - src/render/explosionFX.js
-- [[dot-explosion()]] - code - src/entity/effects.js
+- [[dot-constructor()_53]] - code - src/entity/blockReader.js
+- [[dot-constructor()_54]] - code - src/entity/effects.js
+- [[dot-constructor()_55]] - code - src/entity/EntityManager.js
+- [[dot-constructor()_56]] - code - src/render/explosionFX.js
+- [[dot-explode()_1]] - code - src/render/explosionFX.js
+- [[dot-explosion()_1]] - code - src/entity/effects.js
 - [[dot-exposedToSky()]] - code - src/entity/blockReader.js
 - [[dot-fallbackSkyLight()]] - code - src/entity/blockReader.js
 - [[dot-fuseSparks()]] - code - src/entity/effects.js
 - [[dot-fuseSparks()_1]] - code - src/render/explosionFX.js
-- [[dot-get()_3]] - code - src/entity/blockReader.js
+- [[dot-get()_2]] - code - src/entity/blockReader.js
 - [[dot-grassEaten()]] - code - src/entity/EntityManager.js
 - [[dot-liquid()]] - code - src/entity/blockReader.js
 - [[dot-move()]] - code - src/render/explosionFX.js
-- [[dot-ready()]] - code - src/entity/blockReader.js
+- [[dot-ready()_1]] - code - src/entity/blockReader.js
 - [[dot-reset()_3]] - code - src/entity/blockReader.js
 - [[dot-skyLight()]] - code - src/entity/blockReader.js
 - [[dot-solid()]] - code - src/entity/blockReader.js
-- [[dot-spawn()]] - code - src/entity/effects.js
+- [[dot-spawn()_2]] - code - src/entity/effects.js
 - [[dot-top()]] - code - src/entity/blockReader.js
-- [[dot-update()_10]] - code - src/entity/effects.js
-- [[dot-update()_11]] - code - src/render/explosionFX.js
+- [[dot-update()_14]] - code - src/entity/effects.js
+- [[dot-update()_15]] - code - src/render/explosionFX.js
 - [[dot-wave()]] - code - src/render/explosionFX.js
 - [[BlockReader]] - code - src/entity/blockReader.js
 - [[Effects]] - code - src/entity/effects.js
@@ -51,7 +51,7 @@ members: 47
 - [[fireColor()]] - code - src/render/explosionFX.js
 - [[lerp()]] - code - src/render/explosionFX.js
 - [[rnd()_3]] - code - src/render/explosionFX.js
-- [[shadedCube()_1]] - code - src/render/explosionFX.js
+- [[shadedCube()]] - code - src/render/explosionFX.js
 - [[texture()]] - code - src/entity/effects.js
 - [[textures]] - code - src/entity/effects.js
 - [[voxelScale()]] - code - src/render/explosionFX.js
@@ -64,15 +64,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_dynamite.test.js]]
-- 5 edges to [[_COMMUNITY_EntityManager.js]]
+- 9 edges to [[_COMMUNITY_entity.test.js]]
 - 4 edges to [[_COMMUNITY_EntityManager]]
-- 2 edges to [[_COMMUNITY_ai.js]]
-- 2 edges to [[_COMMUNITY_three]]
+- 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_blockReader.js]]
 
 ## Top bridge nodes
-- [[BlockReader]] - degree 17, connects to 2 communities
-- [[explosionFX.js]] - degree 13, connects to 2 communities
+- [[BlockReader]] - degree 17, connects to 3 communities
 - [[effects.js]] - degree 8, connects to 2 communities
+- [[explosionFX.js]] - degree 13, connects to 1 community
 - [[ExplosionFX]] - degree 12, connects to 1 community
-- [[dot-get()_3]] - degree 10, connects to 1 community
+- [[dot-get()_2]] - degree 10, connects to 1 community

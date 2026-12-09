@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "ParticleSystem"
-location: "L1630"
+community: "chestAnimations.js"
+location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/chestAnimationsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

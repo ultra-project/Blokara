@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "ui/icons.js"
-location: "L105"
+community: "Atlas"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ui/iconsjs
+  - community/Atlas
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[Atlas]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ui/iconsjs
+#graphify/code #graphify/EXTRACTED #community/Atlas

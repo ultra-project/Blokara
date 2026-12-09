@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "blockDecor.js"
-location: "L116"
+community: "NetherGenerator.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

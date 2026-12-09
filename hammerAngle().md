@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "WorkbenchAnimations"
+community: "workbenchAnimations.js"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/workbenchAnimationsjs
 ---
 
 # hammerAngle()
 
 ## Connections
-- [[dot-step()_7]] - `calls` [EXTRACTED]
+- [[dot-step()_3]] - `calls` [EXTRACTED]
 - [[etabli.test.js]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

@@ -12,12 +12,12 @@ tags:
 # VexGoal
 
 ## Connections
-- [[dot-canContinue()_1]] - `method` [EXTRACTED]
-- [[dot-canStart()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_7]] - `method` [EXTRACTED]
-- [[dot-start()_4]] - `method` [EXTRACTED]
-- [[dot-stop()_5]] - `method` [EXTRACTED]
-- [[dot-tick()_6]] - `method` [EXTRACTED]
+- [[dot-canContinue()_20]] - `method` [EXTRACTED]
+- [[dot-canStart()_23]] - `method` [EXTRACTED]
+- [[dot-constructor()_69]] - `method` [EXTRACTED]
+- [[dot-start()_24]] - `method` [EXTRACTED]
+- [[dot-stop()_24]] - `method` [EXTRACTED]
+- [[dot-tick()_34]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-illageois.js]] - `contains` [EXTRACTED]

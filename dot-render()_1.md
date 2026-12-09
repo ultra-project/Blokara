@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L208"
+community: "ItemEntity"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/ItemEntity
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_2]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-applyLight()]] - `calls` [EXTRACTED]
+- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

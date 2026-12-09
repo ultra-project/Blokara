@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/introWater.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "introWater.js"
-location: "L89"
+community: "Mob.js"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterSim]] - `method` [EXTRACTED]
-- [[rng()_2]] - `calls` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

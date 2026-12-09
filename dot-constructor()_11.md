@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "Mob.js"
-location: "L37"
+community: "NetherStructures"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/NetherStructures
 ---
 
 # .constructor()
 
 ## Connections
-- [[GuetteurGoal]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/NetherStructures

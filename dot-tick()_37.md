@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "ai.js"
-location: "L444"
+community: "Mob.js"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-chase()]] - `calls` [EXTRACTED]
-- [[MeleeGoal]] - `method` [EXTRACTED]
-- [[heightOf()]] - `calls` [EXTRACTED]
-- [[widthOf()]] - `calls` [EXTRACTED]
+- [[GuetteurGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

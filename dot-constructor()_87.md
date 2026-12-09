@@ -1,18 +1,17 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "music.js"
-location: "L320"
+community: "FugitiveGoal"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/FugitiveGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-ensureBus()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

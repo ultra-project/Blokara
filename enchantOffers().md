@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "getItem"
+community: "enchanting.js"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/enchantingjs
 ---
 
 # enchantOffers()
@@ -22,4 +22,4 @@ tags:
 - [[rollEnchants()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

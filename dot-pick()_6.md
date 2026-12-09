@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-start()_31]] - `calls` [EXTRACTED]
-- [[dot-tick()_46]] - `calls` [EXTRACTED]
+- [[dot-tick()_49]] - `calls` [EXTRACTED]
 - [[PanicGoal]] - `method` [EXTRACTED]
 - [[fleeFrom()]] - `calls` [EXTRACTED]
 

@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Goal"
-location: "L254"
+community: "BlockReader"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[BreedGoal]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/BlockReader

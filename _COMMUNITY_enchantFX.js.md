@@ -24,9 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_getItem]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_enchanting.js]]
 
 ## Top bridge nodes
+- [[enchantBurstUI()]] - degree 4, connects to 2 communities
+- [[offerRunes()]] - degree 4, connects to 2 communities
 - [[enchantFX.js]] - degree 7, connects to 1 community
-- [[enchantBurstUI()]] - degree 4, connects to 1 community
-- [[offerRunes()]] - degree 4, connects to 1 community

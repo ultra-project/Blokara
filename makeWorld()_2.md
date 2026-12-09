@@ -1,17 +1,18 @@
 ---
-source_file: "tests/nether-entities.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "EntityManager.js"
-location: "L25"
+community: "entity.test.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/entitytestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[nether-entities.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

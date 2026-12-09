@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "getItem"
+community: "enchanting.js"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/enchantingjs
 ---
 
 # enchantLabel()
@@ -17,4 +17,4 @@ tags:
 - [[describeEnchants()]] - `calls` [EXTRACTED]
 - [[enchanting.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

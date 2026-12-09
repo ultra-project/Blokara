@@ -2,7 +2,7 @@
 source_file: "src/entity/models.js"
 type: "code"
 community: "retintAll"
-location: "L3507"
+location: "L3665"
 tags:
   - graphify/code
   - graphify/EXTRACTED

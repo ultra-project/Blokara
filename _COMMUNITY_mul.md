@@ -12,13 +12,12 @@ members: 29
 - [[boulette_papier()]] - code - src/entity/models.js
 - [[calmar_luisant()]] - code - src/entity/models.js
 - [[canard()]] - code - src/entity/models.js
-- [[cerf()]] - code - src/entity/models.js
 - [[clapet()]] - code - src/entity/models.js
 - [[earOf()]] - code - src/entity/models.js
 - [[guetteur()]] - code - src/entity/models.js
 - [[hippocampe()]] - code - src/entity/models.js
 - [[joueur()]] - code - src/entity/models.js
-- [[mix()]] - code - src/entity/models.js
+- [[mix()_1]] - code - src/entity/models.js
 - [[mouton()]] - code - src/entity/models.js
 - [[mul()]] - code - src/entity/models.js
 - [[noseOf()]] - code - src/entity/models.js
@@ -37,6 +36,7 @@ members: 29
 - [[vice_de_procedure()]] - code - src/entity/models.js
 - [[villageois()]] - code - src/entity/models.js
 - [[villageois_zombie()]] - code - src/entity/models.js
+- [[wagonnet()]] - code - src/entity/models.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,18 +46,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 42 edges to [[_COMMUNITY_rgb]]
-- 36 edges to [[_COMMUNITY_models.js]]
-- 23 edges to [[_COMMUNITY_vnoise]]
+- 41 edges to [[_COMMUNITY_rgb]]
+- 35 edges to [[_COMMUNITY_models.js]]
+- 22 edges to [[_COMMUNITY_vnoise]]
 - 14 edges to [[_COMMUNITY_headPainter]]
-- 12 edges to [[_COMMUNITY_retintAll]]
-- 3 edges to [[_COMMUNITY_momie]]
+- 13 edges to [[_COMMUNITY_retintAll]]
+- 6 edges to [[_COMMUNITY_glow]]
+- 1 edge to [[_COMMUNITY_entity.test.js]]
 - 1 edge to [[_COMMUNITY_Atlas]]
-- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[mul()]] - degree 62, connects to 7 communities
-- [[mix()]] - degree 30, connects to 7 communities
+- [[mul()]] - degree 63, connects to 7 communities
+- [[mix()_1]] - degree 31, connects to 7 communities
 - [[villageois_zombie()]] - degree 7, connects to 4 communities
-- [[cerf()]] - degree 6, connects to 3 communities
 - [[vacheFroide()]] - degree 6, connects to 3 communities
+- [[vacheTemperee()]] - degree 6, connects to 3 communities

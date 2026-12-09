@@ -1,21 +1,25 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L129"
+community: "Vehicle.js"
+location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Vehiclejs
 ---
 
 # .tickCart()
 
 ## Connections
 - [[dot-input()]] - `calls` [EXTRACTED]
+- [[dot-nextRail()]] - `calls` [EXTRACTED]
 - [[dot-railAt()]] - `calls` [EXTRACTED]
-- [[dot-tick()_21]] - `calls` [EXTRACTED]
+- [[dot-tick()_30]] - `calls` [EXTRACTED]
 - [[Vehicle]] - `method` [EXTRACTED]
+- [[clamp()]] - `calls` [EXTRACTED]
 - [[railExits()]] - `calls` [EXTRACTED]
+- [[railHeight()]] - `calls` [EXTRACTED]
+- [[railUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

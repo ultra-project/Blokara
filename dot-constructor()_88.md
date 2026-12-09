@@ -1,17 +1,17 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "world.test.js"
-location: "L29"
+community: "FugitiveGoal"
+location: "L1005"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/FugitiveGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[BossGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

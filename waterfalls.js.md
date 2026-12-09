@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/waterfalls.js"
 type: "code"
-community: "particles.js"
+community: "audio.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/audiotestjs
 ---
 
 # waterfalls.js
@@ -17,7 +17,7 @@ tags:
 - [[WaterfallFX]] - `contains` [EXTRACTED]
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()]] - `contains` [EXTRACTED]
+- [[rnd()_5]] - `contains` [EXTRACTED]
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "Keybinds"
-location: "L140"
+community: "Menus.js"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Menusjs
 ---
 
 # .isOpen()
 
 ## Connections
-- [[Options]] - `method` [EXTRACTED]
+- [[TitleScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Menusjs

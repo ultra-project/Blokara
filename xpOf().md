@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: "getItem"
+community: "enchanting.js"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/enchantingjs
 ---
 
 # xpOf()
@@ -15,4 +15,4 @@ tags:
 - [[grindstoneResult()]] - `calls` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

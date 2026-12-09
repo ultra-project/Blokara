@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "asie.test.js"
+community: "InventoryScreen"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/InventoryScreen
 ---
 
 # runCommand()
@@ -21,4 +21,4 @@ tags:
 - [[normalize()]] - `calls` [EXTRACTED]
 - [[pyramides.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

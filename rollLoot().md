@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "EntityManager.js"
+community: "entity.test.js"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/entitytestjs
 ---
 
 # rollLoot()
@@ -25,4 +25,4 @@ tags:
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[woolItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

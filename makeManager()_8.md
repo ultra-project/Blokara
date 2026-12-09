@@ -1,20 +1,20 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/creatures-lot6c.test.js"
 type: "code"
-community: "BLOCK"
-location: "L28"
+community: "Player.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/Playerjs
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[creatures-lot6c.test.js]] - `contains` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
-- [[makeWorld()_9]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/Playerjs

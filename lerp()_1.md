@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/SkyClock.js"
 type: "code"
-community: "Menus.js"
+community: "Hud.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/Hudjs
 ---
 
 # lerp()
 
 ## Connections
 - [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[mix()_2]] - `calls` [EXTRACTED]
+- [[mix()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

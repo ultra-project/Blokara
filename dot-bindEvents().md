@@ -12,7 +12,7 @@ tags:
 # .bindEvents()
 
 ## Connections
-- [[dot-constructor()_21]] - `calls` [EXTRACTED]
+- [[dot-constructor()_15]] - `calls` [EXTRACTED]
 - [[dot-onKeyPress()]] - `calls` [EXTRACTED]
 - [[dot-onLeftPress()]] - `calls` [EXTRACTED]
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]

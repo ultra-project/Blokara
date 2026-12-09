@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/elise.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/eventsjs
 ---
 
 # elise.js
@@ -22,4 +22,4 @@ tags:
 - [[registerItemUse()]] - `imports` [EXTRACTED]
 - [[say()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/eventsjs

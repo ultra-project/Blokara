@@ -1,23 +1,21 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L112"
+community: "Vehicle.js"
+location: "L169"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - graphify/INFERRED
+  - community/Vehiclejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-monsterNear()]] - `calls` [EXTRACTED]
-- [[dot-say()]] - `calls` [EXTRACTED]
-- [[dot-wake()]] - `calls` [EXTRACTED]
-- [[SleepController]] - `method` [EXTRACTED]
-- [[canSleepAt()]] - `calls` [EXTRACTED]
-- [[dayTicks()]] - `calls` [EXTRACTED]
-- [[nextMorning()]] - `calls` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-render()_5]] - `calls` [INFERRED]
+- [[dot-tick()_1]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/INFERRED #community/Vehiclejs

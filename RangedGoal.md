@@ -12,9 +12,9 @@ tags:
 # RangedGoal
 
 ## Connections
-- [[dot-constructor()_15]] - `method` [EXTRACTED]
-- [[dot-start()_7]] - `method` [EXTRACTED]
-- [[dot-tick()_15]] - `method` [EXTRACTED]
+- [[dot-constructor()_76]] - `method` [EXTRACTED]
+- [[dot-start()_26]] - `method` [EXTRACTED]
+- [[dot-tick()_42]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

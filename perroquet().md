@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "rgb"
+community: "models.js"
 location: "L690"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/rgb
+  - community/modelsjs
 ---
 
 # perroquet()
@@ -15,4 +15,4 @@ tags:
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[rgb()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/rgb
+#graphify/code #graphify/INFERRED #community/modelsjs

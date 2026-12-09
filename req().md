@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "world.test.js"
+community: "WorldStorage"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/WorldStorage
 ---
 
 # req()
@@ -16,7 +16,7 @@ tags:
 - [[dot-listWorlds()]] - `calls` [EXTRACTED]
 - [[dot-loadChunk()]] - `calls` [EXTRACTED]
 - [[dot-loadMeta()]] - `calls` [EXTRACTED]
-- [[dot-open()_6]] - `calls` [EXTRACTED]
+- [[dot-open()]] - `calls` [EXTRACTED]
 - [[WorldStorage.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/WorldStorage

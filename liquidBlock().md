@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "blocks.js"
+community: "simulation.test.js"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/simulationtestjs
 ---
 
 # liquidBlock()
@@ -15,4 +15,4 @@ tags:
 - [[simulation.js]] - `contains` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/simulationtestjs

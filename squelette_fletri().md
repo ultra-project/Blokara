@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "vnoise"
+community: "glow"
 location: "L1239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vnoise
+  - community/glow
 ---
 
 # squelette_fletri()
@@ -18,4 +18,4 @@ tags:
 - [[rgb()]] - `calls` [EXTRACTED]
 - [[vnoise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vnoise
+#graphify/code #graphify/EXTRACTED #community/glow

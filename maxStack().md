@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "maxStack"
+community: "getItem"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/maxStack
+  - community/getItem
 ---
 
 # maxStack()
@@ -19,7 +19,7 @@ tags:
 - [[dot-clickOutput()]] - `calls` [EXTRACTED]
 - [[dot-clickSlot()]] - `calls` [EXTRACTED]
 - [[dot-clickStation()]] - `calls` [EXTRACTED]
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[dot-onCreativeKey()]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
@@ -38,4 +38,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[weightOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/maxStack
+#graphify/code #graphify/EXTRACTED #community/getItem

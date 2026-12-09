@@ -1,18 +1,19 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # retintAll
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
 - [[araignee()]] - code - src/entity/models.js
 - [[araignee_venimeuse()]] - code - src/entity/models.js
-- [[cheval()]] - code - src/entity/models.js
-- [[cheval_squelette()]] - code - src/entity/models.js
 - [[cheval_zombie()]] - code - src/entity/models.js
+- [[dromadaire_momie()]] - code - src/entity/models.js
+- [[groinard()]] - code - src/entity/models.js
+- [[groinard_barbare()]] - code - src/entity/models.js
 - [[lepisme()]] - code - src/entity/models.js
 - [[lum()]] - code - src/entity/models.js
 - [[mite_ombre()]] - code - src/entity/models.js
@@ -31,15 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_rgb]]
-- 14 edges to [[_COMMUNITY_models.js]]
-- 12 edges to [[_COMMUNITY_vnoise]]
-- 12 edges to [[_COMMUNITY_mul]]
-- 2 edges to [[_COMMUNITY_momie]]
+- 15 edges to [[_COMMUNITY_rgb]]
+- 15 edges to [[_COMMUNITY_models.js]]
+- 13 edges to [[_COMMUNITY_vnoise]]
+- 13 edges to [[_COMMUNITY_mul]]
+- 1 edge to [[_COMMUNITY_glow]]
 
 ## Top bridge nodes
-- [[retintAll()]] - degree 11, connects to 4 communities
-- [[lum()]] - degree 10, connects to 4 communities
 - [[sanglier_zombifie()]] - degree 8, connects to 4 communities
 - [[squelette_marais()]] - degree 8, connects to 4 communities
 - [[araignee_venimeuse()]] - degree 7, connects to 4 communities
+- [[cheval_zombie()]] - degree 7, connects to 4 communities
+- [[dromadaire_momie()]] - degree 7, connects to 4 communities

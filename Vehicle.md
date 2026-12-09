@@ -1,33 +1,35 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L33"
+community: "Vehicle.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Vehiclejs
 ---
 
 # Vehicle
 
 ## Connections
-- [[dot-alive()]] - `method` [EXTRACTED]
-- [[dot-attach()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_27]] - `method` [EXTRACTED]
-- [[dot-detach()_1]] - `method` [EXTRACTED]
+- [[dot-alive()_1]] - `method` [EXTRACTED]
+- [[dot-attach()]] - `method` [EXTRACTED]
+- [[dot-constructor()_47]] - `method` [EXTRACTED]
+- [[dot-detach()_3]] - `method` [EXTRACTED]
+- [[dot-exitSpot()]] - `method` [EXTRACTED]
 - [[dot-hit()]] - `method` [EXTRACTED]
 - [[dot-input()]] - `method` [EXTRACTED]
-- [[dot-position()_1]] - `method` [EXTRACTED]
+- [[dot-nextRail()]] - `method` [EXTRACTED]
+- [[dot-position()_3]] - `method` [EXTRACTED]
 - [[dot-railAt()]] - `method` [EXTRACTED]
-- [[dot-render()_1]] - `method` [EXTRACTED]
+- [[dot-render()_5]] - `method` [EXTRACTED]
 - [[dot-seat()]] - `method` [EXTRACTED]
-- [[dot-serialize()_1]] - `method` [EXTRACTED]
+- [[dot-serialize()_3]] - `method` [EXTRACTED]
 - [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
-- [[dot-tick()_21]] - `method` [EXTRACTED]
+- [[dot-tick()_30]] - `method` [EXTRACTED]
 - [[dot-tickBoat()]] - `method` [EXTRACTED]
 - [[dot-tickCart()]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[Vehicle.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

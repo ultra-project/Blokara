@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantTable.js"
 type: "code"
-community: "EnchantTables"
+community: "enchantTable.js"
 location: "L692"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/enchantTablejs
 ---
 
 # .warmObjects()
@@ -15,4 +15,4 @@ tags:
 - [[dot-buildRig()]] - `calls` [EXTRACTED]
 - [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

@@ -12,7 +12,7 @@ tags:
 # floodStructures()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[water.js]] - `contains` [EXTRACTED]
 

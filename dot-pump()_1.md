@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/preparation.js"
 type: "code"
-community: "frame"
+community: "main.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/frame
+  - community/mainjs
 ---
 
 # .pump()
@@ -15,4 +15,4 @@ tags:
 - [[Preparation]] - `method` [EXTRACTED]
 - [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/frame
+#graphify/code #graphify/EXTRACTED #community/mainjs

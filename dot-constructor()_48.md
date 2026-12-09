@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "SurvivalHud"
-location: "L6"
+community: "blockIndex"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SurvivalHud
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SurvivalHud
+#graphify/code #graphify/EXTRACTED #community/blockIndex

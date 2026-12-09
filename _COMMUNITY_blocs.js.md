@@ -37,23 +37,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_BLOCK]]
-- 5 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 16 edges to [[_COMMUNITY_blocks.js]]
+- 4 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_mobilier.js]]
 - 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_mobilier.js]]
 - 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
 - 2 edges to [[_COMMUNITY_fonctionnels.js]]
 - 2 edges to [[_COMMUNITY_voltite.js]]
 - 2 edges to [[_COMMUNITY_voltite-machines.js]]
 - 2 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_fire.js]]
-- 1 edge to [[_COMMUNITY_portal.js]]
+- 1 edge to [[_COMMUNITY_simulation.test.js]]
 
 ## Top bridge nodes
-- [[blocs.js]] - degree 41, connects to 9 communities
-- [[registerScheduledTick()]] - degree 7, connects to 5 communities
+- [[blocs.js]] - degree 41, connects to 8 communities
+- [[registerScheduledTick()]] - degree 7, connects to 6 communities
 - [[currentWorld()]] - degree 5, connects to 4 communities
 - [[def()_8]] - degree 8, connects to 1 community
 - [[axeResult()]] - degree 5, connects to 1 community

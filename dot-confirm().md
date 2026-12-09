@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "ui/icons.js"
+community: "Menus.js"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ui/iconsjs
+  - community/Menusjs
 ---
 
 # .confirm()
@@ -15,4 +15,4 @@ tags:
 - [[dot-show()_1]] - `calls` [EXTRACTED]
 - [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ui/iconsjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

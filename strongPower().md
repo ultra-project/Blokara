@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[attachSide()]] - `calls` [EXTRACTED]
 - [[conductorPower()]] - `calls` [EXTRACTED]
-- [[def()_1]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/voltitejs

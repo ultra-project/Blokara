@@ -1,18 +1,19 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Player"
-location: "L276"
+community: "keybinds.js"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/keybindsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_4]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

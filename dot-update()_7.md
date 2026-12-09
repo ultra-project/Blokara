@@ -1,24 +1,18 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "treeFall.js"
-location: "L594"
+community: "ParticleSystem"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-leafFlutter()]] - `calls` [EXTRACTED]
-- [[dot-pose()]] - `calls` [EXTRACTED]
-- [[dot-startShatter()]] - `calls` [EXTRACTED]
-- [[dot-updateFall()]] - `calls` [EXTRACTED]
-- [[dot-updateFrags()]] - `calls` [EXTRACTED]
-- [[dot-updateShatter()]] - `calls` [EXTRACTED]
-- [[dot-updateShrink()]] - `calls` [EXTRACTED]
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[dot-kill()]] - `calls` [EXTRACTED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

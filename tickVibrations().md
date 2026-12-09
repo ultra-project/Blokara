@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "three"
+community: "creatures-lot6d.test.js"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/creatures-lot6dtestjs
 ---
 
 # tickVibrations()
@@ -16,4 +16,4 @@ tags:
 - [[tickProfondeurs()]] - `calls` [EXTRACTED]
 - [[vibrate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/creatures-lot6dtestjs

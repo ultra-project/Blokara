@@ -15,8 +15,8 @@ tags:
 - [[dot-finishPop()]] - `calls` [EXTRACTED]
 - [[dot-lightAt()_3]] - `calls` [EXTRACTED]
 - [[dot-meshed()]] - `calls` [EXTRACTED]
-- [[dot-place()_4]] - `calls` [EXTRACTED]
-- [[dot-update()_28]] - `calls` [EXTRACTED]
+- [[dot-place()_3]] - `calls` [EXTRACTED]
+- [[dot-update()_30]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 - [[easeOutBack()_1]] - `calls` [EXTRACTED]
 

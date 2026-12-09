@@ -1,12 +1,12 @@
 ---
 source_file: "tests/transport.test.js"
 type: "code"
-community: "BLOCK"
+community: "blocks.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/blocksjs
 ---
 
 # transport.test.js
@@ -41,8 +41,8 @@ tags:
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
 - [[layRails()]] - `contains` [EXTRACTED]
-- [[makeManager()_11]] - `contains` [EXTRACTED]
-- [[makeWorld()_10]] - `contains` [EXTRACTED]
+- [[makeManager()_5]] - `contains` [EXTRACTED]
+- [[makeWorld()_17]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[railExits()]] - `imports` [EXTRACTED]
 - [[railShape()]] - `imports` [EXTRACTED]
@@ -60,4 +60,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/blocksjs

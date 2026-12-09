@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "items/icons.js"
-location: "L1080"
+community: "mobilier.js"
+location: "L1092"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/mobilierjs
 ---
 
 # drawWorkbenchIcon()
@@ -21,4 +21,4 @@ tags:
 - [[withState()]] - `calls` [EXTRACTED]
 - [[workbenchPixel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

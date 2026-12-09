@@ -12,7 +12,7 @@ tags:
 # caneCanStay()
 
 ## Connections
-- [[keyAt()]] - `calls` [EXTRACTED]
+- [[keyAt()_1]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 - [[waterBeside()]] - `calls` [EXTRACTED]
 

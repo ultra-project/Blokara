@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "dynamite.test.js"
+community: "Vehicle.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/Vehiclejs
 ---
 
 # Vehicle.js
@@ -21,16 +21,25 @@ tags:
 - [[CART_PUSH]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[IS_WATER]] - `imports` [EXTRACTED]
+- [[LIQUID]] - `imports` [EXTRACTED]
 - [[RAIL_DIRS]] - `contains` [EXTRACTED]
+- [[SLOPE_ACCEL]] - `contains` [EXTRACTED]
+- [[SOLID]] - `imports` [EXTRACTED]
 - [[SPECS]] - `contains` [EXTRACTED]
 - [[TICK]] - `imports` [EXTRACTED]
 - [[Vehicle]] - `contains` [EXTRACTED]
 - [[blockReader.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildModel()]] - `imports` [EXTRACTED]
+- [[clamp()]] - `contains` [EXTRACTED]
 - [[disposeModel()]] - `imports` [EXTRACTED]
+- [[events]] - `imports` [EXTRACTED]
+- [[events.js]] - `imports_from` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[railExits()]] - `contains` [EXTRACTED]
+- [[railHeight()]] - `contains` [EXTRACTED]
+- [[railUp()]] - `contains` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
+- [[wrap()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

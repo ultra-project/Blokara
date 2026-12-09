@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "BlockReader"
-location: "L99"
+community: "survie.test.js"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/survietestjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_5]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-remove()]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/survietestjs

@@ -1,19 +1,18 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L54"
+community: "EntityManager"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/EntityManager
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
-- [[seeded()_7]] - `calls` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/EntityManager

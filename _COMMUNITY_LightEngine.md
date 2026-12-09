@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 23
 ---
 
 # LightEngine
 
-**Members:** 27 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[dot-_at()]] - code - src/world/light.js
@@ -13,10 +13,10 @@ members: 27
 - [[dot-_raw()]] - code - src/world/light.js
 - [[dot-_touch()]] - code - src/world/light.js
 - [[dot-_unflood()]] - code - src/world/light.js
-- [[dot-add()_2]] - code - tests/light.test.js
+- [[dot-add()_3]] - code - tests/light.test.js
 - [[dot-block()]] - code - tests/light.test.js
-- [[dot-constructor()_96]] - code - src/world/light.js
-- [[dot-constructor()_97]] - code - tests/light.test.js
+- [[dot-constructor()_103]] - code - src/world/light.js
+- [[dot-constructor()_104]] - code - tests/light.test.js
 - [[dot-getBlock()_1]] - code - tests/light.test.js
 - [[dot-getBlockLight()]] - code - src/world/light.js
 - [[dot-getBlockLight()_1]] - code - src/world/World.js
@@ -24,15 +24,11 @@ members: 27
 - [[dot-getSkyLight()_1]] - code - src/world/World.js
 - [[dot-invalidateCache()_1]] - code - src/world/light.js
 - [[dot-onBlockChanged()_1]] - code - src/world/light.js
-- [[dot-setBlock()]] - code - src/world/World.js
 - [[dot-setBlock()_1]] - code - tests/light.test.js
 - [[dot-sky()]] - code - tests/light.test.js
 - [[dot-stitch()]] - code - src/world/light.js
 - [[LightEngine]] - code - src/world/light.js
 - [[MiniWorld]] - code - tests/light.test.js
-- [[makeField()]] - code - tests/simulation.test.js
-- [[place()_1]] - code - tests/voltite-machines.test.js
-- [[place()_2]] - code - tests/voltite.test.js
 - [[stone()]] - code - tests/light.test.js
 - [[tunnelWorld()]] - code - tests/light.test.js
 
@@ -44,17 +40,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_World]]
-- 7 edges to [[_COMMUNITY_blockIndex]]
-- 6 edges to [[_COMMUNITY_constants.js]]
-- 2 edges to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_Simulation]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_blockIndex]]
+- 7 edges to [[_COMMUNITY_constants.js]]
 
 ## Top bridge nodes
-- [[dot-setBlock()]] - degree 11, connects to 3 communities
-- [[LightEngine]] - degree 16, connects to 2 communities
 - [[tunnelWorld()]] - degree 5, connects to 2 communities
-- [[makeField()]] - degree 3, connects to 2 communities
+- [[LightEngine]] - degree 16, connects to 1 community
 - [[MiniWorld]] - degree 8, connects to 1 community
+- [[dot-onBlockChanged()_1]] - degree 7, connects to 1 community
+- [[dot-stitch()]] - degree 6, connects to 1 community

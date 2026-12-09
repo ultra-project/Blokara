@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "rgb"
-location: "L3485"
+community: "models.js"
+location: "L3643"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rgb
+  - community/modelsjs
 ---
 
 # tetard()
@@ -15,4 +15,4 @@ tags:
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[rgb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rgb
+#graphify/code #graphify/EXTRACTED #community/modelsjs

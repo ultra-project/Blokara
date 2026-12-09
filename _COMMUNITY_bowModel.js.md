@@ -31,7 +31,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_weaponAnim.js]]
 - 3 edges to [[_COMMUNITY_PlayerView.js]]
 - 1 edge to [[_COMMUNITY_AvatarPreview.js]]
-- 1 edge to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_entity.test.js]]
 
 ## Top bridge nodes
 - [[bowModel.js]] - degree 11, connects to 3 communities

@@ -1,22 +1,22 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: ".damage"
+community: "Player.js"
 location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/Playerjs
 ---
 
 # ignoresWear()
 
 ## Connections
-- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [EXTRACTED]
 - [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 - [[enchanting.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/Playerjs

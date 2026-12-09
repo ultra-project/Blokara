@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "TitleScreen"
-location: "L208"
+community: "ItemPreview"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TitleScreen
+  - community/ItemPreview
 ---
 
 # .hide()
 
 ## Connections
-- [[TitleScreen]] - `method` [EXTRACTED]
+- [[dot-show()]] - `calls` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TitleScreen
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

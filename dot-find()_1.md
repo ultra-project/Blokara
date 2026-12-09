@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "ChunkWriter"
-location: "L135"
+community: "chestAnimations.js"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/chestAnimationsjs
 ---
 
 # .find()
 
 ## Connections
-- [[dot-plansIn()_1]] - `calls` [EXTRACTED]
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

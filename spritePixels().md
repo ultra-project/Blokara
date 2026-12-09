@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "spritePixels"
-location: "L483"
+location: "L495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -31,6 +31,7 @@ tags:
 - [[drawVegetation()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
+- [[railImage()]] - `calls` [EXTRACTED]
 - [[rng()_1]] - `calls` [EXTRACTED]
 - [[sacs-livres.test.js]] - `imports` [EXTRACTED]
 - [[sh()_1]] - `calls` [EXTRACTED]

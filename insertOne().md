@@ -16,7 +16,7 @@ tags:
 - [[hopperStep()]] - `calls` [EXTRACTED]
 - [[insertSlots()]] - `calls` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
-- [[same()_1]] - `calls` [EXTRACTED]
+- [[same()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

@@ -1,18 +1,18 @@
 ---
 source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "dynamite.test.js"
+community: "EntityManager"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/EntityManager
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_19]] - `calls` [INFERRED]
+- [[dot-tick()_1]] - `calls` [INFERRED]
 - [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

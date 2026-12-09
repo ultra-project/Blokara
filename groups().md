@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "TitleScreen"
+community: "Menus.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TitleScreen
+  - community/Menusjs
 ---
 
 # groups()
@@ -15,4 +15,4 @@ tags:
 - [[Menus.js]] - `contains` [EXTRACTED]
 - [[controlsHtml()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TitleScreen
+#graphify/code #graphify/EXTRACTED #community/Menusjs

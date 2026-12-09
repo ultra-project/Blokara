@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/attelage.js"
 type: "code"
-community: "attelage.js"
+community: "attelage.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/attelagetestjs
 ---
 
 # attelage.js
@@ -25,9 +25,9 @@ tags:
 - [[canLeash()]] - `contains` [EXTRACTED]
 - [[canSaddle()]] - `imports` [EXTRACTED]
 - [[collarPoint()]] - `contains` [EXTRACTED]
-- [[consume()_2]] - `contains` [EXTRACTED]
+- [[consume()_3]] - `contains` [EXTRACTED]
 - [[creative()]] - `contains` [EXTRACTED]
-- [[drop()_1]] - `contains` [EXTRACTED]
+- [[drop()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[snapLeash()]] - `contains` [EXTRACTED]
 - [[tickLeashes()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/attelagetestjs

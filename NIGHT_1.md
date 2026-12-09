@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/SkyClock.js"
+source_file: "src/entity/spawning.js"
 type: "code"
-community: "Menus.js"
-location: "L13"
+community: "EntityManager.js"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/EntityManagerjs
 ---
 
 # NIGHT
 
 ## Connections
-- [[SkyClock.js]] - `contains` [EXTRACTED]
+- [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

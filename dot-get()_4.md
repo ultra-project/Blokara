@@ -1,25 +1,18 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "Simulation"
-location: "L155"
+community: "audio.test.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/audiotestjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-destroyBlock()]] - `calls` [EXTRACTED]
-- [[dot-flowCosts()]] - `calls` [EXTRACTED]
-- [[dot-gravityTick()]] - `calls` [EXTRACTED]
-- [[dot-liquidTick()]] - `calls` [EXTRACTED]
-- [[dot-mixLava()]] - `calls` [EXTRACTED]
-- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-slope()]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-getVolume()]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

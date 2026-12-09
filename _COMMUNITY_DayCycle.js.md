@@ -9,11 +9,11 @@ members: 18
 
 ## Members
 - [[dot-clockText()]] - code - src/render/DayCycle.js
-- [[dot-constructor()_113]] - code - src/render/DayCycle.js
+- [[dot-constructor()_117]] - code - src/render/DayCycle.js
 - [[dot-dayFraction()]] - code - src/render/DayCycle.js
 - [[dot-moonPhase()]] - code - src/render/DayCycle.js
 - [[dot-ticks()]] - code - src/render/DayCycle.js
-- [[dot-update()_33]] - code - src/render/DayCycle.js
+- [[dot-update()_34]] - code - src/render/DayCycle.js
 - [[DAY_LENGTH]] - code - src/render/DayCycle.js
 - [[DayCycle]] - code - src/render/DayCycle.js
 - [[DayCycle.js]] - code - src/render/DayCycle.js
@@ -35,14 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_main.js]]
 - 2 edges to [[_COMMUNITY_simulation-hooks.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_frame]]
-- 1 edge to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_simulation.test.js]]
+- 1 edge to [[_COMMUNITY_entity.test.js]]
 
 ## Top bridge nodes
 - [[DayCycle.js]] - degree 15, connects to 4 communities
 - [[DAY_LENGTH]] - degree 4, connects to 3 communities
 - [[DayCycle]] - degree 8, connects to 1 community
-- [[dot-update()_33]] - degree 2, connects to 1 community
+- [[dot-update()_34]] - degree 2, connects to 1 community

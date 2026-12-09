@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/icons.js"
 type: "code"
-community: "ui/icons.js"
+community: "Menus.js"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ui/iconsjs
+  - community/Menusjs
 ---
 
 # P()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[uiicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ui/iconsjs
+#graphify/code #graphify/EXTRACTED #community/Menusjs

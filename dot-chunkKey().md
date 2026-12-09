@@ -1,19 +1,19 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "world.test.js"
+community: "WorldStorage"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/worldtestjs
+  - community/WorldStorage
 ---
 
 # .chunkKey()
 
 ## Connections
 - [[dot-loadChunk()]] - `calls` [EXTRACTED]
-- [[dot-save()_2]] - `calls` [EXTRACTED]
+- [[dot-save()]] - `calls` [EXTRACTED]
 - [[WorldStorage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/worldtestjs
+#graphify/code #graphify/EXTRACTED #community/WorldStorage

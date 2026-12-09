@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/CurseFlash.js"
 type: "code"
-community: "CurseFlash.js"
+community: "main.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CurseFlashjs
+  - community/mainjs
 ---
 
 # CurseFlash.js
@@ -16,4 +16,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[showCurseFlash()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CurseFlashjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

@@ -22,7 +22,7 @@ tags:
 - [[fireColor()]] - `contains` [EXTRACTED]
 - [[lerp()]] - `contains` [EXTRACTED]
 - [[rnd()_3]] - `contains` [EXTRACTED]
-- [[shadedCube()_1]] - `contains` [EXTRACTED]
+- [[shadedCube()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[voxelScale()]] - `contains` [EXTRACTED]
 

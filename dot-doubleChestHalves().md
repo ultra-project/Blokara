@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "pushChest"
-location: "L1288"
+community: "chestAnimations.js"
+location: "L1290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pushChest
+  - community/chestAnimationsjs
 ---
 
 # .doubleChestHalves()
@@ -16,4 +16,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[chestPartner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pushChest
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

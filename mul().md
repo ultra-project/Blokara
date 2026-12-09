@@ -74,5 +74,6 @@ tags:
 - [[vice_de_procedure()]] - `calls` [EXTRACTED]
 - [[villageois()]] - `calls` [EXTRACTED]
 - [[villageois_zombie()]] - `calls` [EXTRACTED]
+- [[wagonnet()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mul

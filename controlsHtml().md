@@ -1,21 +1,21 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "TitleScreen"
+community: "Menus.js"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TitleScreen
+  - community/Menusjs
 ---
 
 # controlsHtml()
 
 ## Connections
-- [[dot-constructor()_19]] - `calls` [EXTRACTED]
+- [[dot-constructor()_63]] - `calls` [EXTRACTED]
 - [[Menus.js]] - `contains` [EXTRACTED]
 - [[escapeHtml()]] - `calls` [EXTRACTED]
 - [[groups()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TitleScreen
+#graphify/code #graphify/EXTRACTED #community/Menusjs

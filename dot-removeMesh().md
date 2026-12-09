@@ -12,7 +12,7 @@ tags:
 # .removeMesh()
 
 ## Connections
-- [[dot-dispose()]] - `calls` [EXTRACTED]
+- [[dot-dispose()_1]] - `calls` [EXTRACTED]
 - [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[Throwables]] - `method` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Menus.js"
 type: "code"
-community: "TitleScreen"
+community: "Menus.js"
 location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TitleScreen
+  - community/Menusjs
 ---
 
 # ago()
@@ -15,4 +15,4 @@ tags:
 - [[dot-showWorlds()]] - `calls` [EXTRACTED]
 - [[Menus.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TitleScreen
+#graphify/code #graphify/EXTRACTED #community/Menusjs

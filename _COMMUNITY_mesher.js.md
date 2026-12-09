@@ -1,15 +1,16 @@
 ---
 type: community
-members: 53
+members: 63
 ---
 
 # mesher.js
 
-**Members:** 53 nodes
+**Members:** 63 nodes
 
 ## Members
 - [[AO_LEVELS]] - code - src/world/mesher.js
 - [[AXIS]] - code - src/world/mesher.js
+- [[B()]] - code - src/world/mesher.js
 - [[BARREL_AXIS]] - code - src/world/mesher.js
 - [[BLOCK_BY_KEY_NUM]] - code - src/world/mesher.js
 - [[FACES]] - code - src/world/mesher.js
@@ -32,14 +33,17 @@ members: 53
 - [[LIQ]] - code - src/world/mesher.js
 - [[LIQ_H]] - code - src/world/mesher.js
 - [[NO_JITTER]] - code - src/world/mesher.js
+- [[OCCLUDES]] - code - src/world/mesher.js
 - [[PATTERN]] - code - src/world/blocks.js
 - [[PILLOW]] - code - src/world/mesher.js
 - [[RIGID]] - code - src/world/mesher.js
 - [[SAME_MODEL()]] - code - src/world/mesher.js
-- [[SHEET_2]] - code - src/world/mesher.js
+- [[SHEET_1]] - code - src/world/mesher.js
 - [[SOLIDISH]] - code - src/world/mesher.js
 - [[SPRITE_MODELS]] - code - src/world/mesher.js
 - [[UV_FULL]] - code - src/world/mesher.js
+- [[WATER_FALL_FLAG]] - code - src/world/mesher.js
+- [[WATER_FOAM_FLAG]] - code - src/world/mesher.js
 - [[WB_SKIP]] - code - src/world/mesher.js
 - [[WHITE]] - code - src/world/mesher.js
 - [[WIRE_LINKS]] - code - src/world/mesher.js
@@ -48,14 +52,20 @@ members: 53
 - [[WORKBENCH_VARIANT]] - code - src/world/mesher.js
 - [[aoTmp]] - code - src/world/mesher.js
 - [[boxCache]] - code - src/world/mesher.js
+- [[computeBoxes()]] - code - src/world/mesher.js
 - [[essenceOf()]] - code - src/world/mesher.js
 - [[mesher.js]] - code - src/world/mesher.js
+- [[orientAll()]] - code - src/world/mesher.js
+- [[orientBox()]] - code - src/world/mesher.js
 - [[pushFire()]] - code - src/world/mesher.js
 - [[pushModel()]] - code - src/world/mesher.js
 - [[pushPotPlant()]] - code - src/world/mesher.js
 - [[pushQuad()]] - code - src/world/mesher.js
 - [[pushTorch()]] - code - src/world/mesher.js
 - [[pushWorkbench()]] - code - src/world/mesher.js
+- [[rot()]] - code - src/gameplay/blocks-behaviors.js
+- [[rotateAll()]] - code - src/world/mesher.js
+- [[rotateBox()]] - code - src/world/mesher.js
 - [[sawRole()]] - code - src/world/mesher.js
 - [[transferList()]] - code - src/world/mesher.js
 - [[wireColor()]] - code - src/world/mesher.js
@@ -70,36 +80,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_constants.js]]
 - 16 edges to [[_COMMUNITY_buildChunkMesh]]
-- 10 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 7 edges to [[_COMMUNITY_computeBoxes]]
-- 7 edges to [[_COMMUNITY_itemsicons.js]]
-- 6 edges to [[_COMMUNITY_voltite.js]]
-- 6 edges to [[_COMMUNITY_BLOCK]]
-- 5 edges to [[_COMMUNITY_pushChest]]
-- 3 edges to [[_COMMUNITY_water.test.js]]
-- 3 edges to [[_COMMUNITY_chestAnimations.js]]
-- 3 edges to [[_COMMUNITY_fire.js]]
-- 3 edges to [[_COMMUNITY_mobilier.js]]
+- 16 edges to [[_COMMUNITY_blocks.js]]
+- 10 edges to [[_COMMUNITY_constants.js]]
+- 9 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 8 edges to [[_COMMUNITY_voltite.js]]
+- 8 edges to [[_COMMUNITY_mobilier.js]]
+- 8 edges to [[_COMMUNITY_chestAnimations.js]]
+- 6 edges to [[_COMMUNITY_itemsicons.js]]
+- 4 edges to [[_COMMUNITY_fire.js]]
+- 4 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 3 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 3 edges to [[_COMMUNITY_voltite-machines.js]]
-- 3 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_asie.test.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
-- 1 edge to [[_COMMUNITY_treeFall.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_fonctionnels.js]]
-- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
-- 1 edge to [[_COMMUNITY_withState]]
+- 2 edges to [[_COMMUNITY_hash2D]]
 - 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
 - 1 edge to [[_COMMUNITY_world.test.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_fonctionnels.js]]
+- 1 edge to [[_COMMUNITY_treeFall.js]]
+- 1 edge to [[_COMMUNITY_workbenchAnimations.js]]
+- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
 
 ## Top bridge nodes
-- [[mesher.js]] - degree 139, connects to 26 communities
-- [[pushModel()]] - degree 17, connects to 5 communities
+- [[mesher.js]] - degree 139, connects to 21 communities
+- [[pushModel()]] - degree 17, connects to 6 communities
+- [[sawRole()]] - degree 5, connects to 3 communities
+- [[computeBoxes()]] - degree 7, connects to 2 communities
 - [[wireMask()]] - degree 6, connects to 2 communities
-- [[pushWorkbench()]] - degree 5, connects to 2 communities
-- [[sawRole()]] - degree 5, connects to 2 communities

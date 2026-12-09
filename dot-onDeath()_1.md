@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
+community: ".die"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/die
 ---
 
 # .onDeath()
@@ -15,4 +15,4 @@ tags:
 - [[dot-die()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/die

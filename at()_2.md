@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_3]] - `calls` [EXTRACTED]
-- [[key()_3]] - `calls` [EXTRACTED]
+- [[chunk()_4]] - `calls` [EXTRACTED]
+- [[key()_5]] - `calls` [EXTRACTED]
 - [[pyramides.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asietestjs

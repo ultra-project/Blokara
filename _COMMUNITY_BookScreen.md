@@ -1,15 +1,15 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # BookScreen
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[dot-close()_9]] - code - src/ui/BookScreen.js
-- [[dot-constructor()_119]] - code - src/ui/BookScreen.js
+- [[dot-close()_10]] - code - src/ui/BookScreen.js
+- [[dot-constructor()_121]] - code - src/ui/BookScreen.js
 - [[dot-done()]] - code - src/ui/BookScreen.js
 - [[dot-isOpen()_9]] - code - src/ui/BookScreen.js
 - [[dot-onClose()_5]] - code - src/ui/BookScreen.js
@@ -20,7 +20,6 @@ members: 17
 - [[dot-turn()]] - code - src/ui/BookScreen.js
 - [[BookScreen]] - code - src/ui/BookScreen.js
 - [[BookScreen.js]] - code - src/ui/BookScreen.js
-- [[PAGE_CHARS]] - code - src/gameplay/livres.js
 - [[TITLE_CHARS]] - code - src/gameplay/livres.js
 - [[leatherTexture()_1]] - code - src/ui/BookScreen.js
 - [[paperTexture()]] - code - src/ui/BookScreen.js
@@ -34,15 +33,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 4 edges to [[_COMMUNITY_t]]
+- 5 edges to [[_COMMUNITY_t]]
+- 3 edges to [[_COMMUNITY_getItem]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_events.js]]
 
 ## Top bridge nodes
 - [[BookScreen.js]] - degree 12, connects to 4 communities
-- [[PAGE_CHARS]] - degree 3, connects to 2 communities
 - [[BookScreen]] - degree 14, connects to 1 community
-- [[dot-constructor()_119]] - degree 8, connects to 1 community
+- [[dot-constructor()_121]] - degree 8, connects to 1 community
 - [[dot-showSign()]] - degree 5, connects to 1 community
+- [[dot-render()_10]] - degree 4, connects to 1 community

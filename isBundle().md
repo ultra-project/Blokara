@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sacs.js"
 type: "code"
-community: "maxStack"
+community: "getItem"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/maxStack
+  - community/getItem
 ---
 
 # isBundle()
@@ -23,4 +23,4 @@ tags:
 - [[stackSig()]] - `calls` [EXTRACTED]
 - [[weightOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/maxStack
+#graphify/code #graphify/EXTRACTED #community/getItem

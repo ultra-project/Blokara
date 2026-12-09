@@ -8,12 +8,12 @@ members: 30
 **Members:** 30 nodes
 
 ## Members
-- [[dot-constructor()_87]] - code - src/audio/music.js
+- [[dot-constructor()_93]] - code - src/audio/music.js
 - [[dot-ensureBus()]] - code - src/audio/music.js
 - [[dot-moodFor()]] - code - src/audio/music.js
 - [[dot-play()]] - code - src/audio/music.js
 - [[dot-stop()_30]] - code - src/audio/music.js
-- [[dot-update()_21]] - code - src/audio/music.js
+- [[dot-update()_24]] - code - src/audio/music.js
 - [[FIRST_DELAY]] - code - src/audio/music.js
 - [[LENGTHS]] - code - src/audio/music.js
 - [[MOODS]] - code - src/audio/music.js
@@ -48,8 +48,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_audio.test.js]]
-- 7 edges to [[_COMMUNITY_offline.js]]
-- 3 edges to [[_COMMUNITY_BLOCK]]
+- 7 edges to [[_COMMUNITY_rand]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_synth.js]]
 
 ## Top bridge nodes

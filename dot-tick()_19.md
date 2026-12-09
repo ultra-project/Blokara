@@ -1,38 +1,20 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L193"
+community: "crafting.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/craftingjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-computePaths()]] - `calls` [EXTRACTED]
-- [[dot-onDeath()]] - `calls` [EXTRACTED]
-- [[dot-separate()]] - `calls` [EXTRACTED]
-- [[dot-sweep()]] - `calls` [EXTRACTED]
-- [[dot-tick()_21]] - `calls` [INFERRED]
-- [[dot-tick()_20]] - `calls` [INFERRED]
-- [[dot-update()_2]] - `calls` [EXTRACTED]
-- [[dot-updateItems()]] - `calls` [EXTRACTED]
-- [[dot-updateSpawning()]] - `calls` [EXTRACTED]
-- [[dot-updateWither()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[carryItems()]] - `calls` [EXTRACTED]
-- [[run()]] - `calls` [INFERRED]
-- [[run()_1]] - `calls` [INFERRED]
-- [[run()_2]] - `calls` [INFERRED]
-- [[run()_3]] - `calls` [INFERRED]
-- [[run()_4]] - `calls` [INFERRED]
-- [[run()_5]] - `calls` [INFERRED]
-- [[run()_6]] - `calls` [INFERRED]
-- [[run()_7]] - `calls` [INFERRED]
-- [[specialTick()]] - `calls` [EXTRACTED]
-- [[ticks()]] - `calls` [INFERRED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[syncFurnaceLit()]] - `calls` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

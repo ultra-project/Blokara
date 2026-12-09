@@ -1,20 +1,18 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "ChunkWriter"
-location: "L29"
+community: "fonctionnels.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/fonctionnelsjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-foundation()]] - `calls` [EXTRACTED]
-- [[dot-inside()]] - `calls` [EXTRACTED]
-- [[ChunkWriter]] - `method` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

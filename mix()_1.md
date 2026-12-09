@@ -1,21 +1,47 @@
 ---
-source_file: "src/items/flowerSprites.js"
+source_file: "src/entity/models.js"
 type: "code"
-community: "flowerSprites.js"
+community: "mul"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/flowerSpritesjs
+  - community/mul
 ---
 
 # mix()
 
 ## Connections
-- [[clamp()]] - `calls` [EXTRACTED]
-- [[drawBlackRose()]] - `calls` [EXTRACTED]
-- [[drawFlowerSprite()]] - `calls` [EXTRACTED]
-- [[drawSunflowerHead()]] - `calls` [EXTRACTED]
-- [[flowerSprites.js]] - `contains` [EXTRACTED]
+- [[ane()]] - `calls` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
+- [[araignee_venimeuse()]] - `calls` [EXTRACTED]
+- [[calmar_luisant()]] - `calls` [EXTRACTED]
+- [[cerf()]] - `calls` [EXTRACTED]
+- [[chevre()]] - `calls` [EXTRACTED]
+- [[dragonModel()]] - `calls` [EXTRACTED]
+- [[headPainter()]] - `calls` [EXTRACTED]
+- [[hippocampe()]] - `calls` [EXTRACTED]
+- [[joueur()]] - `calls` [EXTRACTED]
+- [[lapin()]] - `calls` [EXTRACTED]
+- [[mite_ombre()]] - `calls` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
+- [[mule()]] - `calls` [EXTRACTED]
+- [[noye()]] - `calls` [EXTRACTED]
+- [[ocelot()]] - `calls` [EXTRACTED]
+- [[pile_de_dossiers()]] - `calls` [EXTRACTED]
+- [[poisson_globe()]] - `calls` [EXTRACTED]
+- [[robeCloth()]] - `calls` [EXTRACTED]
+- [[rodeur()]] - `calls` [EXTRACTED]
+- [[sanglier_zombifie()]] - `calls` [EXTRACTED]
+- [[saumon()]] - `calls` [EXTRACTED]
+- [[slime()]] - `calls` [EXTRACTED]
+- [[squelette_givre()]] - `calls` [EXTRACTED]
+- [[squelette_marais()]] - `calls` [EXTRACTED]
+- [[squelette_sables()]] - `calls` [EXTRACTED]
+- [[vacheFroide()]] - `calls` [EXTRACTED]
+- [[vacheTemperee()]] - `calls` [EXTRACTED]
+- [[vice_de_procedure()]] - `calls` [EXTRACTED]
+- [[villageois_zombie()]] - `calls` [EXTRACTED]
+- [[wagonnet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/flowerSpritesjs
+#graphify/code #graphify/EXTRACTED #community/mul
