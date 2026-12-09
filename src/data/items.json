@@ -3393,6 +3393,21 @@
    }
   },
   {
+   "key": "disque_joan",
+   "kind": "disc",
+   "stack": 1,
+   "disc": {
+    "src": "audio/disque_joan.mp3",
+    "fx": "joan",
+    "title": "Joan"
+   },
+   "icon": {
+    "shape": "disc",
+    "color": "#f26aa8",
+    "spots": "#fff1f7"
+   }
+  },
+  {
    "key": "fragment_disque",
    "kind": "material",
    "stack": 64,
@@ -4669,6 +4684,347 @@
     "shape": "etoile_fournaise",
     "color": "#f4eedc",
     "spots": "#e0462a"
+   }
+  },
+  {
+   "key": "motif_crane",
+   "kind": "material",
+   "stack": 1,
+   "bannerPattern": "crane",
+   "icon": {
+    "shape": "motif_banniere",
+    "color": "#eadfc4",
+    "spots": "#4a3020"
+   }
+  },
+  {
+   "key": "motif_fleur",
+   "kind": "material",
+   "stack": 1,
+   "bannerPattern": "fleur",
+   "icon": {
+    "shape": "motif_banniere",
+    "color": "#eadfc4",
+    "spots": "#4a3020"
+   }
+  },
+  {
+   "key": "motif_soleil",
+   "kind": "material",
+   "stack": 1,
+   "bannerPattern": "soleil",
+   "icon": {
+    "shape": "motif_banniere",
+    "color": "#eadfc4",
+    "spots": "#4a3020"
+   }
+  },
+  {
+   "key": "motif_maconnerie",
+   "kind": "material",
+   "stack": 1,
+   "bannerPattern": "maconnerie",
+   "icon": {
+    "shape": "motif_banniere",
+    "color": "#eadfc4",
+    "spots": "#4a3020"
+   }
+  },
+  {
+   "key": "motif_dentelle",
+   "kind": "material",
+   "stack": 1,
+   "bannerPattern": "dentelle",
+   "icon": {
+    "shape": "motif_banniere",
+    "color": "#eadfc4",
+    "spots": "#4a3020"
+   }
+  },
+  {
+   "key": "motif_tourbillon",
+   "kind": "material",
+   "stack": 1,
+   "bannerPattern": "tourbillon",
+   "icon": {
+    "shape": "motif_banniere",
+    "color": "#eadfc4",
+    "spots": "#4a3020"
+   }
+  },
+  {
+   "key": "motif_loup",
+   "kind": "material",
+   "stack": 1,
+   "bannerPattern": "loup",
+   "icon": {
+    "shape": "motif_banniere",
+    "color": "#eadfc4",
+    "spots": "#4a3020"
+   }
+  },
+  {
+   "key": "motif_couronne",
+   "kind": "material",
+   "stack": 1,
+   "bannerPattern": "couronne",
+   "icon": {
+    "shape": "motif_banniere",
+    "color": "#eadfc4",
+    "spots": "#4a3020"
+   }
+  },
+  {
+   "key": "motif_rose_vents",
+   "kind": "material",
+   "stack": 1,
+   "bannerPattern": "rose_vents",
+   "icon": {
+    "shape": "motif_banniere",
+    "color": "#eadfc4",
+    "spots": "#4a3020"
+   }
+  },
+  {
+   "key": "motif_bourrasque",
+   "kind": "material",
+   "stack": 1,
+   "bannerPattern": "bourrasque",
+   "icon": {
+    "shape": "motif_banniere",
+    "color": "#eadfc4",
+    "spots": "#4a3020"
+   }
+  },
+  {
+   "key": "ornement_bourgs",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "bourgs",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#8a5a44",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_galeries",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "galeries",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#4a4a52",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_carriers",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "carriers",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#7a7a76",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_pagodes",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "pagodes",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#9a5a3a",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_sables",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "sables",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#c8aa6a",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_cryptes",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "cryptes",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#a8884a",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_cachots",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "cachots",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#5a6458",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_citadelles",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "citadelles",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#5a2a30",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_remparts",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "remparts",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#3a2a2e",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_braises",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "braises",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#7a2a22",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_justice",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "justice",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#d8d0c4",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_abimes",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "abimes",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#1e2a36",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_vents",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "vents",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#8ca0b8",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_marees",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "marees",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#3a7a70",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_sylves",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "sylves",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#4a6a2a",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "ornement_runes",
+   "kind": "material",
+   "stack": 64,
+   "trimTemplate": "runes",
+   "icon": {
+    "shape": "gabarit",
+    "color": "#6a4a8a",
+    "spots": "#5fe0d8"
+   }
+  },
+  {
+   "key": "gabarit_equitine",
+   "kind": "material",
+   "stack": 64,
+   "upgradeTemplate": true,
+   "icon": {
+    "shape": "gabarit",
+    "color": "#3a3036",
+    "spots": "#8ff0b8"
+   }
+  },
+  {
+   "key": "carte_tresor",
+   "kind": "gadget",
+   "stack": 16,
+   "explore": "tresor",
+   "icon": {
+    "shape": "carte_explo",
+    "color": "#e2d2a8",
+    "spots": "#b03a2a"
+   }
+  },
+  {
+   "key": "carte_pyramides",
+   "kind": "gadget",
+   "stack": 16,
+   "explore": "pyramide",
+   "icon": {
+    "shape": "carte_explo",
+    "color": "#e2d2a8",
+    "spots": "#c89a3a"
+   }
+  },
+  {
+   "key": "carte_sanctuaires",
+   "kind": "gadget",
+   "stack": 16,
+   "explore": "temple",
+   "icon": {
+    "shape": "carte_explo",
+    "color": "#e2d2a8",
+    "spots": "#a03a5a"
+   }
+  },
+  {
+   "key": "carte_carrieres",
+   "kind": "gadget",
+   "stack": 16,
+   "explore": "carriere",
+   "icon": {
+    "shape": "carte_explo",
+    "color": "#e2d2a8",
+    "spots": "#5a5a62"
    }
   }
  ]

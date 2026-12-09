@@ -16,6 +16,7 @@ export const NETHER_LOOT_TABLES = {
   citadelle: {
     rolls: [2, 5],
     entries: [
+      { item: 'ornement_citadelles', count: [1, 1], weight: 3 },
       { item: 'lingot_or', count: [1, 3], weight: 15 }, { item: 'lingot_fer', count: [1, 5], weight: 6 },
       { item: 'diamant', count: [1, 3], weight: 5 }, { item: 'epee_or', count: [1, 1], weight: 5 },
       { item: 'plastron_or', count: [1, 1], weight: 5 }, { item: 'briquet', count: [1, 1], weight: 5 },
@@ -26,6 +27,7 @@ export const NETHER_LOOT_TABLES = {
   bastion: {
     rolls: [3, 6],
     entries: [
+      { item: 'gabarit_equitine', count: [1, 1], weight: 6 }, { item: 'ornement_remparts', count: [1, 1], weight: 3 }, { item: 'motif_couronne', count: [1, 1], weight: 2 },
       { item: 'lingot_or', count: [3, 9], weight: 12 }, { item: 'pepite_or', count: [4, 16], weight: 12 },
       { item: 'bloc_or', count: [1, 1], weight: 3 }, { item: 'pierre_noire_doree', count: [1, 5], weight: 5 },
       { item: 'fragment_scories', count: [1, 2], weight: 2 }, { item: 'diamant', count: [1, 2], weight: 3 },
@@ -38,6 +40,7 @@ export const NETHER_LOOT_TABLES = {
   ruines_portail: {
     rolls: [4, 8],
     entries: [
+      { item: 'ornement_braises', count: [1, 1], weight: 6 },
       { item: 'obsidienne', count: [1, 2], weight: 40 }, { item: 'silex', count: [1, 4], weight: 40 },
       { item: 'briquet', count: [1, 1], weight: 40 }, { item: 'lingot_fer', count: [1, 3], weight: 20 },
       { item: 'pepite_or', count: [4, 24], weight: 15 }, { item: 'lingot_or', count: [2, 8], weight: 15 },

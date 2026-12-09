@@ -19,7 +19,7 @@ export function biteDelay(lure = 0, rand = Math.random) {
 
 export const FISH = [['morue_crue', 60], ['saumon_cru', 25], ['poisson_globe', 13], ['poisson_tropical', 2]];
 export const JUNK = [['baton', 10], ['ficelle', 10], ['os', 10], ['chair_putrefiee', 10], ['bottes_cuir', 10], ['bol', 10], ['nenuphar', 17], ['poche_encre', 8]];
-export const TREASURE = [['livre_enchante', 4], ['canne_a_peche', 2], ['arc', 1], ['emeraude', 1]];
+export const TREASURE = [['livre_enchante', 4], ['canne_a_peche', 2], ['arc', 1], ['emeraude', 1], ['ornement_marees', 1]];
 
 function pick(table, rand) {
   const total = table.reduce((n, [, w]) => n + w, 0);

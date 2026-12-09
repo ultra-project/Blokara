@@ -113,8 +113,110 @@ export class WorldMap {
     this.resize();
   }
 
+  /**
+   * Carte d'exploration dépliée : la vue se cadre sur le joueur et la destination ; le chemin se trace en
+   * pointillés carrés puis la croix est tamponnée (animation jouée seulement si `fresh`, à la première
+   * lecture ; sinon tout est déjà dessiné).
+   */
+  showTarget({ x, z, name = '', fresh = false }) {
+    const p = this.player.position;
+    this.target = { x, z, name, t0: performance.now() / 1000 - (fresh ? 0 : 10), fresh };
+    this.follow = false;
+    const r = this.canvas.getBoundingClientRect();
+    const W = r.width || window.innerWidth, H = r.height || window.innerHeight;
+    const span = Math.max(Math.abs(x - p.x) / (W * 0.7), Math.abs(z - p.z) / (H * 0.7), 1e-3);
+    this.view.zoom = Math.max(MAP_ZOOM.min, Math.min(4, 1 / span));
+    // Centrée entre les deux, sans laisser sortir le joueur si la destination est trop loin.
+    const half = { x: (W * 0.42) / this.view.zoom, z: (H * 0.42) / this.view.zoom };
+    const cx = (p.x + x) / 2, cz = (p.z + z) / 2;
+    this.view.x = Math.max(p.x - half.x, Math.min(p.x + half.x, cx));
+    this.view.z = Math.max(p.z - half.z, Math.min(p.z + half.z, cz));
+  }
+
+  /** Chemin pointillé, croix et étiquette de la destination (pixels carrés). */
+  drawTarget(toScreen, W, Hc, u) {
+    const tg = this.target;
+    if (!tg) return;
+    const ctx = this.ctx;
+    const t = performance.now() / 1000 - tg.t0;
+    const p = this.player.position;
+    const [ax, ay] = toScreen(p.x, p.z);
+    let [bx, by] = toScreen(tg.x, tg.z);
+    const off = bx < 24 * u || by < 24 * u || bx > W - 24 * u || by > Hc - 24 * u;
+    if (off) {
+      // Hors de l'écran : la croix se pose sur le bord, dans la bonne direction.
+      const dx = bx - W / 2, dy = by - Hc / 2;
+      const k = Math.min((W / 2 - 30 * u) / Math.abs(dx || 1e-6), (Hc / 2 - 30 * u) / Math.abs(dy || 1e-6));
+      bx = W / 2 + dx * k; by = Hc / 2 + dy * k;
+    }
+    const PATH = 1.6, STAMP = 0.3;
+    const len = Math.hypot(bx - ax, by - ay);
+    const step = 14 * u, n = Math.max(1, Math.floor(len / step));
+    const shown = Math.min(n, Math.floor(n * Math.min(1, t / PATH)));
+    const sq = (x, y, s, fill) => { ctx.fillStyle = '#2a140c'; ctx.fillRect(Math.round(x - s / 2 - u), Math.round(y - s / 2 - u), Math.round(s + 2 * u), Math.round(s + 2 * u)); ctx.fillStyle = fill; ctx.fillRect(Math.round(x - s / 2), Math.round(y - s / 2), Math.round(s), Math.round(s)); };
+    for (let i = 1; i < shown; i++) {
+      const f = i / n;
+      // Le dernier pas posé grossit un instant, comme une goutte d'encre.
+      const fresh = i >= shown - 2 && t < PATH ? 1.6 : 1;
+      sq(ax + (bx - ax) * f, ay + (by - ay) * f, 5 * u * fresh, i % 2 ? '#c8402e' : '#e0623e');
+    }
+    // Plume : un carré clair qui court en tête du tracé.
+    if (t < PATH) {
+      const f = Math.min(1, t / PATH);
+      sq(ax + (bx - ax) * f, ay + (by - ay) * f, 8 * u, '#fff1c8');
+      return;
+    }
+    // Tampon : la croix tombe de haut (grande, puis à sa taille), gerbe de carrés d'encre.
+    const ts = t - PATH;
+    const k = ts < STAMP ? 2.4 - 1.4 * (ts / STAMP) ** 2 : 1 + Math.max(0, 0.12 * Math.sin((ts - STAMP) * 20) * Math.exp(-(ts - STAMP) * 6));
+    // Croix épaisse en pixels : contour d'encre sèche, puis l'encre rouge, puis un reflet humide.
+    const cell = 4 * u * k;
+    const cells = [];
+    for (let i = -3; i <= 3; i++) cells.push([i, i], [i, -i]);
+    const pass = (grow, col, dx = 0, dy = 0) => {
+      ctx.fillStyle = col;
+      for (const [i, j] of cells) ctx.fillRect(Math.round(bx + i * cell - cell / 2 - grow + dx), Math.round(by + j * cell - cell / 2 - grow + dy), Math.round(cell + 2 * grow), Math.round(cell + 2 * grow));
+    };
+    pass(1.5 * u, '#2a140c', 1.5 * u, 1.5 * u);
+    pass(1.5 * u, '#2a140c');
+    pass(0, '#b8281c');
+    ctx.fillStyle = '#ff7a5a';
+    for (const [i, j] of cells) if ((i + 3) % 2 === 0) ctx.fillRect(Math.round(bx + i * cell - cell / 2), Math.round(by + j * cell - cell / 2), Math.round(cell / 2), Math.round(cell / 2));
+    if (ts >= STAMP && ts < STAMP + 0.7) {
+      const e = (ts - STAMP) / 0.7;
+      for (let i = 0; i < 22; i++) {
+        const a = (i / 22) * Math.PI * 2 + i;
+        const r = (20 + 64 * e) * u * (0.7 + (i % 3) * 0.2);
+        ctx.globalAlpha = 1 - e;
+        sq(bx + Math.cos(a) * r, by + Math.sin(a) * r, (5 - 3 * e) * u, i % 2 ? '#c8402e' : '#5a2a1a');
+      }
+      ctx.globalAlpha = 1;
+    }
+    // Anneau carré qui pulse autour de la destination.
+    if (ts > STAMP) {
+      const pulse = ((ts - STAMP) % 1.6) / 1.6;
+      const R = (14 + pulse * 22) * u;
+      ctx.globalAlpha = 0.9 * (1 - pulse);
+      ctx.strokeStyle = '#ffe2a0';
+      ctx.lineWidth = 3 * u;
+      ctx.strokeRect(Math.round(bx - R), Math.round(by - R), Math.round(2 * R), Math.round(2 * R));
+      ctx.globalAlpha = 1;
+    }
+    // Étiquette : nom du lieu et distance.
+    const dist = Math.round(Math.hypot(tg.x - p.x, tg.z - p.z));
+    const label = `${tg.name} · ${dist} blocs`;
+    ctx.font = `600 ${13 * u}px system-ui, sans-serif`;
+    const tw = ctx.measureText(label).width + 16 * u;
+    const lx = Math.max(4 * u, Math.min(W - tw - 4 * u, bx - tw / 2)), ly = by + (off ? -50 : 44) * u;
+    ctx.fillStyle = 'rgba(15, 20, 30, 0.88)';
+    ctx.fillRect(lx, ly - 15 * u, tw, 22 * u);
+    ctx.fillStyle = '#ffe2a0';
+    ctx.fillText(label, lx + 8 * u, ly + 1 * u);
+  }
+
   close() {
     if (!this.isOpen) return;
+    this.target = null;
     this.root.classList.add('hidden');
     this.drag = null;
     this.onClose?.();
@@ -292,6 +394,8 @@ export class WorldMap {
     ctx.stroke();
     ctx.fill();
     ctx.restore();
+
+    this.drawTarget(toScreen, W, Hc, u);
 
     // Coordonnées : sous le curseur s'il est sur la carte, sinon celles du joueur.
     const at = this.cursor ? screenToWorld(view, this.cursor.sx, this.cursor.sy) : { x: p.x, z: p.z };

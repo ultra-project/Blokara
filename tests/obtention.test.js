@@ -18,8 +18,10 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { SPECIES, SHEEP_COLORS, woolItem } from '../src/entity/species.js';
 import { LOOT_TABLES as SURFACE_LOOT_TABLES } from '../src/world/structures/index.js';
 import { ELISE_LOOT_TABLES } from '../src/world/EliseGenerator.js';
+import { NETHER_LOOT_TABLES } from '../src/world/structures/nether/index.js';
+import { JOB_TRADES } from '../src/gameplay/commerce.js';
 
-const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...ELISE_LOOT_TABLES };
+const LOOT_TABLES = { ...SURFACE_LOOT_TABLES, ...ELISE_LOOT_TABLES, ...NETHER_LOOT_TABLES };
 import { FISH, JUNK, TREASURE } from '../src/gameplay/fishing.js';
 import { BREWING } from '../src/gameplay/potions.js';
 import { ARCHEO } from '../src/gameplay/objets.js';
@@ -117,6 +119,8 @@ function obtainable(world) {
   const mobs = Object.keys(SPECIES);
   for (const m of mobs) for (const e of LOOT[m] ?? []) add(e.id);
   for (const t of Object.values(LOOT_TABLES)) for (const e of t.entries) add(e.item);
+  // Échanges des villageois (un cartographe vend ses cartes d'exploration).
+  for (const levels of Object.values(JOB_TRADES)) for (const lv of levels) for (const tr of lv) add(tr.get.id);
   let changed = true;
   while (changed) {
     changed = false;
