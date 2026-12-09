@@ -1812,6 +1812,12 @@ export class EntityManager {
       if (typeof m.nm === 'string' && m.nm.trim()) mob.name = m.nm.slice(0, 32);
       if (m.se === 1) mob.saddled = true;
       if (m.tr === 1) mob.trusting = true;
+      if (m.td && Number.isFinite(m.td.s)) {
+        const uses = {};
+        if (m.td.u && typeof m.td.u === 'object') for (const [k, v] of Object.entries(m.td.u)) if (Number.isFinite(v)) uses[k] = v;
+        mob.trade = { seed: m.td.s, xp: Number.isFinite(m.td.x) ? Math.max(0, m.td.x) : 0, uses };
+      }
+      if (Number.isFinite(m.tl)) mob.traderLife = m.tl;
       if (mob.base.metamorph && Number.isFinite(m.mt)) mob.metaTicks = Math.max(1, Math.min(GROW_TICKS, Math.floor(m.mt)));
       if (Array.isArray(m.lf) && m.lf.length === 3 && m.lf.every(Number.isInteger)) mob.leash = { x: m.lf[0], y: m.lf[1], z: m.lf[2] };
       else if (m.lp === 1) mob.leash = { player: true };

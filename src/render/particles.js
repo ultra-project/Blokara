@@ -609,6 +609,71 @@ export class ParticleSystem {
     }
   }
 
+  // --- Commerce ---------------------------------------------------------------------------------------------
+
+  /**
+   * Échange conclu : une gerbe d'éclats d'émeraude (carrés verts facettés, reflets clairs) jaillit du
+   * villageois et retombe en arc vers le joueur, avec quelques étincelles.
+   */
+  tradeDone(x, y, z, px, py, pz) {
+    const dx = px - x, dz = pz - z, d = Math.hypot(dx, dz) || 1;
+    const t = 0.55, vx = dx / t, vz = dz / t, vy = (py - y) / t + 0.5 * GRAVITY * 0.6 * t;
+    for (let i = 0; i < 18; i++) {
+      const tone = i % 3 === 0 ? [0.6, 1, 0.75] : i % 3 === 1 ? [0.18, 0.82, 0.42] : [0.1, 0.55, 0.28];
+      this.pool.spawn(x + rnd(-0.15, 0.15), y, z + rnd(-0.15, 0.15), vx * rnd(0.85, 1.05), vy * rnd(0.9, 1.1), vz * rnd(0.85, 1.05),
+        t * rnd(0.95, 1.1), rnd(0.05, 0.09), tone[0], tone[1], tone[2], 1, i % 5 ? SHAPE.SQUARE : SHAPE.GLOW, GRAVITY * 0.6, 0, FLAG.SHRINK);
+    }
+    for (let i = 0; i < 10; i++) {
+      const a = rnd(0, Math.PI * 2);
+      this.pool.spawn(x, y + 0.3, z, Math.cos(a) * 1.2, rnd(1, 2.2), Math.sin(a) * 1.2, rnd(0.4, 0.7), rnd(0.03, 0.05),
+        0.75, 1, 0.8, 1, SHAPE.GLOW, 0.2, 1.5, FLAG.FADE);
+    }
+    void d;
+  }
+
+  /**
+   * Nouveau niveau : une colonne de lumière verte et or monte autour du villageois en spirale, puis une
+   * couronne d'étincelles éclate au-dessus de sa tête.
+   */
+  tradeLevelUp(x, y, z, h = 1.9) {
+    for (let i = 0; i < 80; i++) {
+      const k = i / 80, a = k * Math.PI * 8, r = 0.55;
+      const gold = i % 2 === 0;
+      this.pool.spawn(x + Math.cos(a) * r, y + k * h * 1.1, z + Math.sin(a) * r, -Math.sin(a) * 0.8, 1.2, Math.cos(a) * 0.8,
+        rnd(0.8, 1.2), rnd(0.05, 0.08), gold ? 1 : 0.3, gold ? 0.84 : 0.95, gold ? 0.3 : 0.5, 1, i % 4 ? SHAPE.SQUARE : SHAPE.GLOW, -0.2, 1.2, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 36; i++) {
+      const a = (i / 36) * Math.PI * 2;
+      this.pool.spawn(x, y + h + 0.4, z, Math.cos(a) * 2.4, rnd(0.5, 2), Math.sin(a) * 2.4, rnd(0.6, 0.9), rnd(0.04, 0.07),
+        1, 0.92, 0.5, 1, SHAPE.GLOW, GRAVITY * 0.3, 1.2, FLAG.FADE | FLAG.SHRINK);
+    }
+  }
+
+  /**
+   * Le marchand boit sa potion et s'évapore : un tourbillon violet l'enveloppe de bas en haut, des bulles
+   * de potion éclatent, puis il ne reste qu'une bouffée de fumée bleutée.
+   */
+  traderVanish(x, y, z, h = 1.9) {
+    for (let i = 0; i < 120; i++) {
+      const k = i / 120, a = k * Math.PI * 10, r = 0.6 - k * 0.3;
+      this.pool.spawn(x + Math.cos(a) * r, y + k * h, z + Math.sin(a) * r, -Math.sin(a) * 1.4, 0.9, Math.cos(a) * 1.4,
+        rnd(1.1, 1.6), rnd(0.08, 0.13), 0.62 + rnd(-0.08, 0.08), 0.32, 0.95, 1, i % 3 ? SHAPE.SQUARE : SHAPE.GLOW, -0.6, 0.8, FLAG.FADE | FLAG.SHRINK);
+    }
+    for (let i = 0; i < 24; i++) {
+      this.pool.spawn(x + rnd(-0.4, 0.4), y + rnd(0.2, h), z + rnd(-0.4, 0.4), rnd(-0.6, 0.6), rnd(0.4, 1.2), rnd(-0.6, 0.6),
+        rnd(1.2, 1.8), rnd(0.14, 0.24), 0.7, 0.72, 0.86, 0.6, SHAPE.SOFT, -0.2, 1.2, FLAG.FADE);
+    }
+  }
+
+  /** Arrivée du marchand : poussière du chemin soulevée autour de lui et de ses lamas. */
+  traderArrive(x, y, z) {
+    for (let i = 0; i < 40; i++) {
+      const a = rnd(0, Math.PI * 2), s = rnd(0.8, 2.4);
+      this.pool.spawn(x + Math.cos(a) * 0.6, y + 0.1, z + Math.sin(a) * 0.6, Math.cos(a) * s, rnd(0.3, 1), Math.sin(a) * s,
+        rnd(0.8, 1.4), rnd(0.08, 0.16), 0.72, 0.62, 0.46, 0.75, SHAPE.SQUARE, -0.1, 1.6, FLAG.FADE);
+    }
+  }
+
   // --- Lot 5e : sacs et livres -----------------------------------------------------------------------------
 
   /** Sac vidé : bouffée de poussière de cuir, puis une gerbe de petits carrés qui suit les objets lancés. */
@@ -1055,6 +1120,10 @@ export function bindParticleEvents(events, particles, { camera = null, player = 
     events.on('mob:spawnlaid', (e) => particles.spawnLaid(e.x, e.y, e.z, e.n)),
     events.on('mob:glowmote', (e) => particles.glowMote(e.x, e.y, e.z, e.w)),
     events.on('mob:ink', (e) => particles.inkCloud(e.x, e.y, e.z, e.glow)),
+    events.on('trade:done', (e) => particles.tradeDone(e.x, e.y, e.z, e.px, e.py, e.pz)),
+    events.on('trade:levelup', (e) => particles.tradeLevelUp(e.x, e.y, e.z, e.h)),
+    events.on('trader:leave', (e) => particles.traderVanish(e.x, e.y, e.z, e.h)),
+    events.on('trader:arrive', (e) => particles.traderArrive(e.x, e.y, e.z)),
     events.on('mob:unshroom', (e) => particles.sporeBurst(e.x, e.y, e.z, e.h, e.w, e.brown)),
     events.on('bundle:empty', (e) => particles.bundleEmpty(e.x, e.y, e.z, e.dx, e.dz, e.color ? parseInt(String(e.color).slice(1), 16) : undefined)),
     events.on('book:signed', () => {

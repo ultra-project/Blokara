@@ -114,6 +114,7 @@ export class InventoryScreen {
 
   open(kind, be = null) {
     this.kind = kind;
+    this.root.dataset.kind = kind; // couleur d'accent de l'écran (style.css, #screen[data-kind])
     this.be = be;
     // Table d'enchantement : ses deux cases (objet, lapis ou livre) sont rendues à la fermeture comme la grille.
     this.craft = new Array(kind === 'etabli' ? 9 : kind === 'inventaire' || kind === 'creatif' ? 4 : kind === 'enchantement' ? 2 : STATIONS[kind]?.slots ?? 0).fill(null);

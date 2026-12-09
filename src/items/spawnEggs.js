@@ -8,6 +8,8 @@ export const EGG_COLORS = {
   vache: ['#4a3626', '#e8e2d6'],
   vache_champignon: ['#a8241c', '#e8e0d4'],
   mule: ['#3e2818', '#8a6a4a'],
+  marchand_ambulant: ['#24427e', '#d89a2a'],
+  lama_marchand: ['#e4d4b0', '#2a4a9a'],
   ocelot: ['#e8c26a', '#5a3c1e'],
   saumon: ['#a8352e', '#4a6a5a'],
   poisson_tropical: ['#f07020', '#f8f4ec'],

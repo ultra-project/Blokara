@@ -70,6 +70,9 @@ export const SPECIES = {
   perroquet: { hp: 6, width: 0.4, height: 0.7, speed: 1.1, runSpeed: 2.6, eye: 0.6, slowFall: true, flutters: true, flySpeed: 3.2 },
   tortue: { hp: 30, width: 0.9, height: 0.5, speed: 0.6, runSpeed: 1.1, eye: 0.35, amphibious: true, swimSpeed: 2.2 },
   villageois: { hp: 20, width: 0.6, height: 1.9, speed: 1.1, runSpeed: 3.0, eye: 1.65, category: 'villager' },
+  // Marchand ambulant : vient de loin avec deux lamas en longe, vend des curiosités, repart au bout de 40 minutes.
+  marchand_ambulant: { hp: 20, width: 0.6, height: 1.95, speed: 1.1, runSpeed: 3.2, eye: 1.65, category: 'villager', trader: true },
+  lama_marchand: { hp: 20, width: 0.9, height: 1.9, speed: 1.3, runSpeed: 3.6, eye: 1.8, food: 'botte_foin', safeFall: 4 },
   // Faune des bois, des rives et des prés (contenu « nature »).
   cerf: { hp: 14, width: 0.8, height: 1.6, speed: 1.4, runSpeed: 5.0, eye: 1.45, shy: 9, food: 'baies_sauvages', safeFall: 5 },
   canard: {
@@ -375,6 +378,8 @@ export const VARIANTS = {
   cheval: [['bai', 0.3], ['alezan', 0.25], ['gris', 0.2], ['noir', 0.15], ['blanc', 0.1]],
   chat: [['tigre', 0.4], ['roux', 0.25], ['noir', 0.2], ['siamois', 0.15]],
   lama: [['creme', 0.35], ['brun', 0.3], ['blanc', 0.2], ['gris', 0.15]],
+  lama_marchand: [['creme', 0.35], ['brun', 0.3], ['blanc', 0.2], ['gris', 0.15]],
+  marchand_ambulant: [['marchand', 1]],
   grenouille: [['vert', 0.5], ['brun', 0.3], ['gris', 0.2]],
   hippocampe: [['jaune', 0.4], ['orange', 0.35], ['corail', 0.25]],
   axolotl: [['rose', 0.4], ['sauvage', 0.3], ['or', 0.25], ['bleu', 0.05]],
