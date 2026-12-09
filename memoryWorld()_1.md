@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nature.test.js"
+source_file: "tests/inventes.test.js"
 type: "code"
-community: "blocks.js"
-location: "L33"
+community: "BLOCK"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # memoryWorld()
 
 ## Connections
-- [[nature.test.js]] - `contains` [EXTRACTED]
+- [[inventes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "entity.test.js"
+community: "Mob.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/Mobjs
 ---
 
 # DYNAMITE_FUSE
@@ -16,4 +16,4 @@ tags:
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

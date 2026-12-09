@@ -1,20 +1,22 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "enchantTable.js"
-location: "L580"
+community: "Throwables"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/Throwables
 ---
 
 # .update()
 
 ## Connections
-- [[dot-stepScan()]] - `calls` [EXTRACTED]
-- [[dot-syncRigs()]] - `calls` [EXTRACTED]
-- [[dot-updateRig()]] - `calls` [EXTRACTED]
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-hitsMob()]] - `calls` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[dot-splash()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
+- [[run()_11]] - `calls` [INFERRED]
+- [[solidAt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/Throwables

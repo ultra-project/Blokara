@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-canContinue()_6]] - `calls` [EXTRACTED]
-- [[dot-canStart()_6]] - `calls` [EXTRACTED]
+- [[dot-canStart()_7]] - `calls` [EXTRACTED]
 - [[FollowOwnerGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FollowOwnerGoal

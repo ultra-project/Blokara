@@ -2,7 +2,7 @@
 source_file: "src/player/PlayerView.js"
 type: "code"
 community: "AvatarPreview.js"
-location: "L407"
+location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .rebuildHeld()
 
 ## Connections
-- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[addGlint()]] - `calls` [EXTRACTED]
 - [[buildBow()]] - `calls` [EXTRACTED]

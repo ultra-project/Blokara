@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/Fireball.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "Fireball"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/Fireball
 ---
 
 # .impact()
 
 ## Connections
-- [[dot-tick()_38]] - `calls` [EXTRACTED]
+- [[dot-tick()_5]] - `calls` [EXTRACTED]
 - [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/Fireball

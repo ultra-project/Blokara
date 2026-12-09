@@ -2,7 +2,7 @@
 source_file: "src/entity/ai.js"
 type: "code"
 community: "ChaseGoal"
-location: "L562"
+location: "L531"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .stop()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[ExplodeGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ChaseGoal

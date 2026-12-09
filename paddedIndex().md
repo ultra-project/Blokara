@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "behaviors.js"
+community: "buildChunkMesh"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/buildChunkMesh
 ---
 
 # paddedIndex()
@@ -14,10 +14,11 @@ tags:
 ## Connections
 - [[dot-tryMesh()]] - `calls` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
-- [[at()]] - `calls` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
+- [[buildTreeMesh()]] - `calls` [EXTRACTED]
 - [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[fire.test.js]] - `imports` [EXTRACTED]
@@ -29,6 +30,7 @@ tags:
 - [[meshOne()_1]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[terrainGeometry()]] - `calls` [EXTRACTED]
+- [[treeFall.js]] - `imports` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/buildChunkMesh

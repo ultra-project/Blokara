@@ -12,7 +12,7 @@ tags:
 # def()
 
 ## Connections
-- [[consume()_1]] - `calls` [EXTRACTED]
+- [[consume()_2]] - `calls` [EXTRACTED]
 - [[fire.js]] - `contains` [EXTRACTED]
 - [[fireTick()]] - `calls` [EXTRACTED]
 - [[isWater()_1]] - `calls` [EXTRACTED]

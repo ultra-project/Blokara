@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: ".constructor"
-location: "L1179"
+location: "L1182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # createCrack()
 
 ## Connections
-- [[dot-constructor()_3]] - `calls` [EXTRACTED]
+- [[dot-constructor()_11]] - `calls` [EXTRACTED]
 - [[Player.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/constructor

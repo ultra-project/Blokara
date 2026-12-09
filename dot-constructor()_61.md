@@ -1,24 +1,24 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "InventoryScreen"
-location: "L76"
+community: "getItem"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/getItem
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-fit()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-paintOver()]] - `calls` [EXTRACTED]
-- [[dot-placeBook()]] - `calls` [EXTRACTED]
-- [[dot-renderFooter()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
-- [[ItemPreview]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
+- [[dot-applyShape()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[buildGoals()]] - `calls` [EXTRACTED]
+- [[pickVariant()]] - `calls` [EXTRACTED]
+- [[sizesOf()]] - `calls` [EXTRACTED]
+- [[validVariant()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/getItem

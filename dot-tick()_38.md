@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "elise-entities.test.js"
-location: "L44"
+community: "buildGoals"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/buildGoals
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-impact()]] - `calls` [EXTRACTED]
-- [[Fireball]] - `method` [EXTRACTED]
+- [[LaserGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

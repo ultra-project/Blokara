@@ -1,20 +1,17 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "music.js"
-location: "L382"
+community: "ParticleSystem"
+location: "L1445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-moodFor()]] - `calls` [EXTRACTED]
-- [[dot-play()_1]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
-- [[scheduleEvent()]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

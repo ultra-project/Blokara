@@ -1,23 +1,20 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/ui/introWater.js"
 type: "code"
-community: "portalOpening.js"
-location: "L43"
+community: "introWater.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/introWaterjs
 ---
 
 # phase()
 
 ## Connections
-- [[dot-burnGold()]] - `calls` [EXTRACTED]
-- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
-- [[dot-update()_25]] - `calls` [EXTRACTED]
-- [[dot-updateElise()]] - `calls` [EXTRACTED]
-- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[dot-level()]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
 - [[clamp01()_4]] - `calls` [EXTRACTED]
-- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[introWater.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

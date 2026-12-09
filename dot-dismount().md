@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: "Player"
-location: "L368"
+location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .dismount()
 
 ## Connections
-- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-die()]] - `calls` [EXTRACTED]
 - [[dot-ride()]] - `calls` [EXTRACTED]
 - [[dot-spawnAt()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]

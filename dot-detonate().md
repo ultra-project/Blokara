@@ -1,18 +1,18 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Vehicle"
+community: "PrimedDynamite"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/PrimedDynamite
 ---
 
 # .detonate()
 
 ## Connections
-- [[dot-tick()_21]] - `calls` [EXTRACTED]
+- [[dot-tick()_4]] - `calls` [EXTRACTED]
 - [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/PrimedDynamite

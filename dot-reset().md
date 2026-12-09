@@ -1,19 +1,21 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/input/keybinds.js"
 type: "code"
-community: "Vitals"
-location: "L13"
+community: "Keybinds"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/Keybinds
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_4]] - `calls` [EXTRACTED]
-- [[dot-respawn()]] - `calls` [INFERRED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-emit()]] - `calls` [EXTRACTED]
+- [[dot-rebuild()]] - `calls` [EXTRACTED]
+- [[dot-save()_1]] - `calls` [EXTRACTED]
+- [[Keybinds]] - `method` [EXTRACTED]
+- [[defaultBindings()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/Keybinds

@@ -1,22 +1,19 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/ui/Intro.js"
 type: "code"
-community: "ChunkWriter"
-location: "L176"
+community: "introWater.js"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/introWaterjs
 ---
 
 # .place()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [INFERRED]
-- [[dot-inside()]] - `calls` [INFERRED]
-- [[dot-plansIn()]] - `calls` [EXTRACTED]
-- [[dot-touches()]] - `calls` [INFERRED]
-- [[ChunkWriter]] - `calls` [EXTRACTED]
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-animateStage()]] - `calls` [EXTRACTED]
+- [[dot-start()_19]] - `calls` [EXTRACTED]
+- [[Intro]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

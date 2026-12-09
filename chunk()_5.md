@@ -1,19 +1,18 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "tests/world.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L16"
+community: "TerrainGenerator.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/TerrainGeneratorjs
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()]] - `calls` [INFERRED]
-- [[at()_3]] - `calls` [EXTRACTED]
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[TerrainGenerator]] - `calls` [EXTRACTED]
+- [[world.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

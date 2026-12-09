@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager.js"
+community: ".spawnNether"
 location: "L1558"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/spawnNether
 ---
 
 # .spawnShoal()
@@ -22,4 +22,4 @@ tags:
 - [[herdSize()]] - `calls` [EXTRACTED]
 - [[pickWaterType()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/spawnNether

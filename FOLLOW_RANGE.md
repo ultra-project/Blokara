@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "getItem"
 location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/getItem
 ---
 
 # FOLLOW_RANGE
@@ -15,4 +15,4 @@ tags:
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/getItem

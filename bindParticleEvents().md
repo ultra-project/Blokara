@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "audio/index.js"
+community: "enchantTable.js"
 location: "L1471"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/enchantTablejs
 ---
 
 # bindParticleEvents()
@@ -17,6 +17,6 @@ tags:
 - [[initAudioAndParticles()]] - `calls` [EXTRACTED]
 - [[mobMid()]] - `calls` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
+- [[rnd()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

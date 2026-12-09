@@ -1,22 +1,22 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "minimap.test.js"
-location: "L42"
+community: "audio/index.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/audio/indexjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[dot-local()]] - `calls` [EXTRACTED]
-- [[dot-recenter()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
-- [[zoomAt()]] - `calls` [EXTRACTED]
+- [[dot-applyVolume()]] - `calls` [EXTRACTED]
+- [[dot-onChange()_2]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

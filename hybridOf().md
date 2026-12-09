@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/species.js"
 type: "code"
-community: "EntityManager.js"
+community: "getItem"
 location: "L511"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/getItem
 ---
 
 # hybridOf()
@@ -19,4 +19,4 @@ tags:
 - [[pairKey()]] - `calls` [EXTRACTED]
 - [[species.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/getItem

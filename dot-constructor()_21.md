@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "Atlas"
-location: "L41"
+community: "LucineGoal"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Atlas
+  - community/LucineGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Atlas
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "BlockReader"
-location: "L97"
+community: "NetherGenerator.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

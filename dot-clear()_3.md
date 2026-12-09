@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "BlockReader"
-location: "L99"
+community: "audio/index.js"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/audio/indexjs
 ---
 
 # .clear()
 
 ## Connections
-- [[dot-clear()_4]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-free()]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/audio/indexjs

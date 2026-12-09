@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "getItem"
-location: "L8"
+community: "Body"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Body
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Body

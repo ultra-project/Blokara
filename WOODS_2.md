@@ -1,12 +1,12 @@
 ---
 source_file: "tests/mobilier.test.js"
 type: "code"
-community: "withState"
+community: "BLOCK"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK
 ---
 
 # WOODS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mobilier.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Arrow"
-location: "L125"
+community: "PrimedDynamite"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Arrow
+  - community/PrimedDynamite
 ---
 
 # .render()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[fuseLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Arrow
+#graphify/code #graphify/EXTRACTED #community/PrimedDynamite

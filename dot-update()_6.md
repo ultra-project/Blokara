@@ -1,18 +1,20 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "survie.test.js"
-location: "L135"
+community: "enchantTable.js"
+location: "L580"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/enchantTablejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
+- [[dot-stepScan()]] - `calls` [EXTRACTED]
+- [[dot-syncRigs()]] - `calls` [EXTRACTED]
+- [[dot-updateRig()]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

@@ -17,6 +17,7 @@ tags:
 - [[enchantTable.js]] - `imports` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
+- [[treeFall.js]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/enchantTablejs

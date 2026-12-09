@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".constructor"
-location: "L642"
+community: ".updateTarget"
+location: "L643"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/updateTarget
 ---
 
 # .updateTarget()
@@ -18,4 +18,4 @@ tags:
 - [[raycastVoxels()]] - `calls` [EXTRACTED]
 - [[unionBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/updateTarget

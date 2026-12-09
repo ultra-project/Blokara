@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: "Player"
-location: "L50"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -25,10 +25,10 @@ tags:
 - [[dot-breakTarget()]] - `method` [EXTRACTED]
 - [[dot-collides()_1]] - `method` [EXTRACTED]
 - [[dot-collidesAt()]] - `method` [EXTRACTED]
-- [[dot-constructor()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_11]] - `method` [EXTRACTED]
 - [[dot-creative()]] - `method` [EXTRACTED]
-- [[dot-damage()_2]] - `method` [EXTRACTED]
-- [[dot-die()_1]] - `method` [EXTRACTED]
+- [[dot-damage()]] - `method` [EXTRACTED]
+- [[dot-die()]] - `method` [EXTRACTED]
 - [[dot-dismount()]] - `method` [EXTRACTED]
 - [[dot-doubleChestHalves()]] - `method` [EXTRACTED]
 - [[dot-dropSelected()]] - `method` [EXTRACTED]
@@ -57,13 +57,13 @@ tags:
 - [[dot-selectSlot()]] - `method` [EXTRACTED]
 - [[dot-selectedBlock()]] - `method` [EXTRACTED]
 - [[dot-selectedStack()]] - `method` [EXTRACTED]
-- [[dot-serialize()_8]] - `method` [EXTRACTED]
+- [[dot-serialize()_6]] - `method` [EXTRACTED]
 - [[dot-setMode()]] - `method` [EXTRACTED]
 - [[dot-spawnAt()]] - `method` [EXTRACTED]
 - [[dot-spawnDrop()]] - `method` [EXTRACTED]
 - [[dot-step()_3]] - `method` [EXTRACTED]
 - [[dot-sweep()_1]] - `method` [EXTRACTED]
-- [[dot-update()_18]] - `method` [EXTRACTED]
+- [[dot-update()_23]] - `method` [EXTRACTED]
 - [[dot-updateActions()]] - `method` [EXTRACTED]
 - [[dot-updateCamera()]] - `method` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `method` [EXTRACTED]

@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "offline.js"
-location: "L146"
+community: "buildGoals"
+location: "L567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offlinejs
+  - community/buildGoals
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[SwimGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/buildGoals

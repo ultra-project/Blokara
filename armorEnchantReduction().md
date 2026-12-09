@@ -1,21 +1,21 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: ".damage"
+community: "enchanting.js"
 location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/enchantingjs
 ---
 
 # armorEnchantReduction()
 
 ## Connections
-- [[dot-damage()_2]] - `calls` [EXTRACTED]
+- [[dot-damage()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 - [[enchanting.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

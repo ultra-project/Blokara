@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "TerrainMaterial.js"
+community: "Vitals"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/Vitals
 ---
 
 # .constructor()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/Vitals

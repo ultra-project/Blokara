@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-close()_9]] - `calls` [EXTRACTED]
-- [[dot-constructor()_113]] - `calls` [EXTRACTED]
+- [[dot-constructor()_112]] - `calls` [EXTRACTED]
 - [[BookScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BookScreen

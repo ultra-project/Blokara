@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "Mob.js"
+community: "events.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/eventsjs
 ---
 
 # RIDEABLE
@@ -16,4 +16,4 @@ tags:
 - [[attelage.test.js]] - `imports` [EXTRACTED]
 - [[harness.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

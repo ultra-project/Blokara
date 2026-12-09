@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-start()_5]] - `calls` [EXTRACTED]
-- [[dot-tick()_6]] - `calls` [EXTRACTED]
+- [[dot-tick()_8]] - `calls` [EXTRACTED]
 - [[GoHomeGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GoHomeGoal

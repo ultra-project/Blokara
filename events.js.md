@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/eventsjs
 ---
 
 # events.js
@@ -20,6 +20,8 @@ tags:
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[PlayerView.js]] - `imports_from` [EXTRACTED]
 - [[Tutorial.js]] - `imports_from` [EXTRACTED]
+- [[abattage.js]] - `imports_from` [EXTRACTED]
+- [[abattage.test.js]] - `imports_from` [EXTRACTED]
 - [[ai-illageois.js]] - `imports_from` [EXTRACTED]
 - [[ai.js]] - `imports_from` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
@@ -73,4 +75,4 @@ tags:
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

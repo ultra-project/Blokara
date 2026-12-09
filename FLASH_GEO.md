@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "entity.test.js"
+community: "Mob.js"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/Mobjs
 ---
 
 # FLASH_GEO
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

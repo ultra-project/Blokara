@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocs.test.js"
+community: "blocs.js"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/blocsjs
 ---
 
 # isWater()
@@ -16,4 +16,4 @@ tags:
 - [[def()_7]] - `calls` [EXTRACTED]
 - [[touchesWater()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/blocsjs

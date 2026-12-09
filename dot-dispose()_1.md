@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "enchantTable.js"
-location: "L703"
+community: "Throwables"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantTablejs
+  - community/Throwables
 ---
 
 # .dispose()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[dot-removeMesh()]] - `calls` [EXTRACTED]
+- [[Throwables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantTablejs
+#graphify/code #graphify/EXTRACTED #community/Throwables

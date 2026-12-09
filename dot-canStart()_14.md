@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "FollowParentGoal"
-location: "L286"
+community: "VexGoal"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowParentGoal
+  - community/VexGoal
 ---
 
 # .canStart()
 
 ## Connections
-- [[FollowParentGoal]] - `method` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowParentGoal
+#graphify/code #graphify/EXTRACTED #community/VexGoal

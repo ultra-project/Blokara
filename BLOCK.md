@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "blocks.js"
+community: "BLOCK"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/BLOCK
 ---
 
 # BLOCK
@@ -21,6 +21,8 @@ tags:
 - [[PrimedDynamite.js]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
+- [[abattage.js]] - `imports` [EXTRACTED]
+- [[abattage.test.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `imports` [EXTRACTED]
 - [[asie.js]] - `imports` [EXTRACTED]
 - [[asie.test.js]] - `imports` [EXTRACTED]
@@ -105,4 +107,4 @@ tags:
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,20 +1,18 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "audio/index.js"
-location: "L45"
+community: "Keybinds"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/Keybinds
 ---
 
 # .set()
 
 ## Connections
-- [[dot-save()_1]] - `calls` [EXTRACTED]
-- [[dot-setVolume()]] - `calls` [INFERRED]
-- [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()_1]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

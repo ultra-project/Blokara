@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
-location: "L662"
+community: ".constructor"
+location: "L663"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/constructor
 ---
 
 # .onLeftPress()
@@ -17,4 +17,4 @@ tags:
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/constructor

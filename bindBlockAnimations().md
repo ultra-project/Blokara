@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "simulation.js"
+community: "blockAnimations.test.js"
 location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/blockAnimationstestjs
 ---
 
 # bindBlockAnimations()
@@ -17,4 +17,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[setup()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

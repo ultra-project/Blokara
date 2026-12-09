@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/mesher.js"
 type: "code"
-community: "mesher.js"
+community: "pushChest"
 location: "L1006"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mesherjs
+  - community/pushChest
 ---
 
 # pushChest()
@@ -20,4 +20,4 @@ tags:
 - [[pushBox()]] - `calls` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mesherjs
+#graphify/code #graphify/EXTRACTED #community/pushChest

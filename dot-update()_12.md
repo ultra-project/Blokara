@@ -1,22 +1,23 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "BlockReader"
-location: "L249"
+community: "Hud.js"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Hudjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-move()]] - `calls` [EXTRACTED]
-- [[dot-update()_11]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[fireColor()]] - `calls` [EXTRACTED]
-- [[lerp()]] - `calls` [EXTRACTED]
-- [[voxelScale()]] - `calls` [EXTRACTED]
+- [[dot-setBar()]] - `calls` [EXTRACTED]
+- [[dot-showPlace()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[clockText()]] - `calls` [EXTRACTED]
+- [[headingOf()]] - `calls` [EXTRACTED]
+- [[skyState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Hudjs

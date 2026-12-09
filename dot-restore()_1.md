@@ -1,21 +1,20 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "Vehicle"
-location: "L1818"
+community: "getItem"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/getItem
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-clear()_6]] - `calls` [EXTRACTED]
-- [[dot-spawnItem()]] - `calls` [EXTRACTED]
-- [[dot-spawnMob()]] - `calls` [EXTRACTED]
-- [[dot-spawnVehicle()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-restore()_3]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/getItem

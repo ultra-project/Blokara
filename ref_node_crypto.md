@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "BLOCK_DEFS"
+community: "BLOCK"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/BLOCK
 ---
 
 # ref_node_crypto
@@ -17,4 +17,4 @@ tags:
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/concept #graphify/EXTRACTED #community/BLOCK

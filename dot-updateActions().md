@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: "isLiquid"
-location: "L719"
+location: "L720"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -18,7 +18,7 @@ tags:
 - [[dot-hasEffect()]] - `calls` [INFERRED]
 - [[dot-placeBlock()]] - `calls` [EXTRACTED]
 - [[dot-removeFrom()]] - `calls` [INFERRED]
-- [[dot-set()_4]] - `calls` [INFERRED]
+- [[dot-set()_2]] - `calls` [INFERRED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
 - [[dot-step()_3]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]

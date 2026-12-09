@@ -1,19 +1,20 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "simulation.js"
-location: "L36"
+community: "portalOpening.js"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/portalOpeningjs
 ---
 
 # easeOutBack()
 
 ## Connections
-- [[dot-updatePops()]] - `calls` [EXTRACTED]
-- [[blockAnimations.js]] - `contains` [EXTRACTED]
-- [[blockAnimations.test.js]] - `imports` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[portalOpening.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

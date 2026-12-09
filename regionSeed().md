@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/common.js"
 type: "code"
-community: "structures/index.js"
+community: "mulberry32"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/mulberry32
 ---
 
 # regionSeed()
@@ -33,4 +33,4 @@ tags:
 - [[underground.js]] - `imports` [EXTRACTED]
 - [[village.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".constructor"
-location: "L1163"
+community: ".updateTarget"
+location: "L1166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/constructor
+  - community/updateTarget
 ---
 
 # outlineGeometry()
@@ -17,4 +17,4 @@ tags:
 - [[createHighlight()]] - `calls` [EXTRACTED]
 - [[outlineBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/constructor
+#graphify/code #graphify/EXTRACTED #community/updateTarget

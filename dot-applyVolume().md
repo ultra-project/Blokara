@@ -12,7 +12,7 @@ tags:
 # .applyVolume()
 
 ## Connections
-- [[dot-constructor()_38]] - `calls` [EXTRACTED]
+- [[dot-constructor()_52]] - `calls` [EXTRACTED]
 - [[AudioEngine]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audio/indexjs

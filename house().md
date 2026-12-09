@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/village.js"
 type: "code"
-community: "structures/index.js"
+community: "mulberry32"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/mulberry32
 ---
 
 # house()
@@ -18,4 +18,4 @@ tags:
 - [[village.js]] - `contains` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/mulberry32

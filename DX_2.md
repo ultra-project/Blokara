@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L124"
+community: "TerrainGenerator.js"
+location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/TerrainGeneratorjs
 ---
 
 # DX
 
 ## Connections
-- [[light.js]] - `contains` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

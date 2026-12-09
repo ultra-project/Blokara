@@ -1,29 +1,29 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Options.js"
+community: "Keybinds"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/Keybinds
 ---
 
 # Options
 
 ## Connections
-- [[dot-build()_3]] - `method` [EXTRACTED]
-- [[dot-close()_7]] - `method` [EXTRACTED]
-- [[dot-constructor()_100]] - `method` [EXTRACTED]
-- [[dot-isOpen()_8]] - `method` [EXTRACTED]
+- [[dot-build()]] - `method` [EXTRACTED]
+- [[dot-close()]] - `method` [EXTRACTED]
+- [[dot-constructor()_8]] - `method` [EXTRACTED]
+- [[dot-isOpen()]] - `method` [EXTRACTED]
 - [[dot-keysHtml()]] - `method` [EXTRACTED]
 - [[dot-onCaptureKey()]] - `method` [EXTRACTED]
 - [[dot-onInput()]] - `method` [EXTRACTED]
-- [[dot-open()_6]] - `method` [EXTRACTED]
-- [[dot-set()_5]] - `method` [EXTRACTED]
+- [[dot-open()_1]] - `method` [EXTRACTED]
+- [[dot-set()_1]] - `method` [EXTRACTED]
 - [[dot-slider()]] - `method` [EXTRACTED]
 - [[dot-toggle()]] - `method` [EXTRACTED]
 - [[Options.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

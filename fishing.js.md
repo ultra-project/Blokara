@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "survie.test.js"
+community: "fishing.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/fishingjs
 ---
 
 # fishing.js
@@ -30,7 +30,7 @@ tags:
 - [[isWaterNum()]] - `contains` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
-- [[pick()]] - `contains` [EXTRACTED]
+- [[pick()_1]] - `contains` [EXTRACTED]
 - [[randomBook()]] - `imports` [EXTRACTED]
 - [[registerItemUse()]] - `imports` [EXTRACTED]
 - [[rollCatch()]] - `contains` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[survival.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/fishingjs

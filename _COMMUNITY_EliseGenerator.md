@@ -10,8 +10,8 @@ members: 22
 ## Members
 - [[dot-archiveColumn()]] - code - src/world/EliseGenerator.js
 - [[dot-buildingColumn()]] - code - src/world/EliseGenerator.js
-- [[dot-chestsInChunk()_2]] - code - src/world/EliseGenerator.js
-- [[dot-constructor()_98]] - code - src/world/EliseGenerator.js
+- [[dot-chestsInChunk()_1]] - code - src/world/EliseGenerator.js
+- [[dot-constructor()_101]] - code - src/world/EliseGenerator.js
 - [[dot-courtroom()]] - code - src/world/EliseGenerator.js
 - [[dot-fillChunk()_2]] - code - src/world/EliseGenerator.js
 - [[dot-getBiome()_2]] - code - src/world/EliseGenerator.js
@@ -43,8 +43,8 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_dot-landmarkColumn]]
 - 3 edges to [[_COMMUNITY_EliseGenerator.js]]
 - 3 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_obtention.test.js]]
 - 2 edges to [[_COMMUNITY_elise-ville.test.js]]
 - 2 edges to [[_COMMUNITY_blockIndex]]
 - 1 edge to [[_COMMUNITY_withState]]

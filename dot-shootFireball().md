@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "Fireball"
 location: "L680"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/Fireball
 ---
 
 # .shootFireball()
 
 ## Connections
-- [[dot-attach()_4]] - `calls` [INFERRED]
+- [[dot-attach()_1]] - `calls` [INFERRED]
 - [[dot-shootArrow()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
 - [[Fireball]] - `calls` [EXTRACTED]
 - [[aimFireball()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/Fireball

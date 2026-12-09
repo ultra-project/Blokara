@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "BLOCK"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/BLOCK
 ---
 
 # MIN_Y
@@ -23,6 +23,7 @@ tags:
 - [[PrimedDynamite.js]] - `imports` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
+- [[abattage.js]] - `imports` [EXTRACTED]
 - [[biomes.test.js]] - `imports` [EXTRACTED]
 - [[blockReader.js]] - `imports` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
@@ -33,8 +34,9 @@ tags:
 - [[quarries.js]] - `imports` [EXTRACTED]
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[structurescommon.js]] - `imports` [EXTRACTED]
+- [[treeFall.js]] - `imports` [EXTRACTED]
 - [[treePlacement.js]] - `imports` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/BLOCK

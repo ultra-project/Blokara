@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blockAnimations.test.js"
 type: "code"
-community: "simulation.js"
+community: "blockAnimations.test.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/blockAnimationstestjs
 ---
 
 # setup()
@@ -15,6 +15,6 @@ tags:
 - [[BlockAnimations]] - `calls` [EXTRACTED]
 - [[bindBlockAnimations()]] - `calls` [EXTRACTED]
 - [[blockAnimations.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_6]] - `calls` [EXTRACTED]
+- [[makeWorld()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs

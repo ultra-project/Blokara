@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "entity.test.js"
+community: "Mob.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/Mobjs
 ---
 
 # SOLID
@@ -23,4 +23,4 @@ tags:
 - [[spawning.js]] - `imports` [EXTRACTED]
 - [[specials.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

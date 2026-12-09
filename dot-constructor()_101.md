@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "attelage.js"
-location: "L28"
+community: "EliseGenerator"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

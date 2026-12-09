@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-begin()]] - `method` [EXTRACTED]
-- [[dot-constructor()_69]] - `method` [EXTRACTED]
+- [[dot-constructor()_72]] - `method` [EXTRACTED]
 - [[dot-release()_1]] - `method` [EXTRACTED]
 - [[dot-tick()_28]] - `method` [EXTRACTED]
 - [[ChaseGoal]] - `inherits` [EXTRACTED]

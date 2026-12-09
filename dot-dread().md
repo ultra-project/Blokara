@@ -12,7 +12,7 @@ tags:
 # .dread()
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
 - [[dot-updateFournaise()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 

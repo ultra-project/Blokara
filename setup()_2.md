@@ -1,20 +1,20 @@
 ---
-source_file: "tests/dynamite.test.js"
+source_file: "tests/enchantFX.test.js"
 type: "code"
-community: "entity.test.js"
-location: "L42"
+community: "enchantTable.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/enchantTablejs
 ---
 
 # setup()
 
 ## Connections
-- [[EntityManager]] - `calls` [EXTRACTED]
-- [[dynamite.test.js]] - `contains` [EXTRACTED]
-- [[makeWorld()_14]] - `calls` [EXTRACTED]
-- [[seeded()_3]] - `calls` [EXTRACTED]
+- [[EnchantTables]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `calls` [EXTRACTED]
+- [[enchantFX.test.js]] - `contains` [EXTRACTED]
+- [[fakeWorld()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/enchantTablejs

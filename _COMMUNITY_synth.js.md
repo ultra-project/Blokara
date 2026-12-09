@@ -1,14 +1,14 @@
 ---
 type: community
-members: 85
+members: 87
 ---
 
 # synth.js
 
-**Members:** 85 nodes
+**Members:** 87 nodes
 
 ## Members
-- [[ACTIONS]] - code - src/audio/synth.js
+- [[ACTIONS_1]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
@@ -90,6 +90,8 @@ members: 85
 - [[tradeSound()]] - code - src/audio/synth.js
 - [[traderBellSound()]] - code - src/audio/synth.js
 - [[treasureSound()]] - code - src/audio/synth.js
+- [[treeCrashSound()]] - code - src/audio/synth.js
+- [[treeCreakSound()]] - code - src/audio/synth.js
 - [[vanishSound()]] - code - src/audio/synth.js
 - [[vexSound()]] - code - src/audio/synth.js
 - [[zombifySound()]] - code - src/audio/synth.js
@@ -102,15 +104,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 59 edges to [[_COMMUNITY_offline.js]]
-- 18 edges to [[_COMMUNITY_audio.test.js]]
+- 60 edges to [[_COMMUNITY_offline.js]]
 - 18 edges to [[_COMMUNITY_portalOpening.js]]
+- 18 edges to [[_COMMUNITY_audio.test.js]]
 - 10 edges to [[_COMMUNITY_audioindex.js]]
-- 3 edges to [[_COMMUNITY_music.js]]
+- 2 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 92, connects to 5 communities
-- [[noise()]] - degree 65, connects to 3 communities
-- [[envAD()]] - degree 60, connects to 3 communities
-- [[sounds.js]] - degree 67, connects to 2 communities
-- [[bindSoundEvents()]] - degree 61, connects to 2 communities
+- [[synth.js]] - degree 94, connects to 5 communities
+- [[noise()]] - degree 67, connects to 3 communities
+- [[envAD()]] - degree 62, connects to 3 communities
+- [[sounds.js]] - degree 69, connects to 2 communities
+- [[bindSoundEvents()]] - degree 63, connects to 2 communities

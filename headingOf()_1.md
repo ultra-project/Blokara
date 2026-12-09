@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/gameplay/vehicules.js"
 type: "code"
-community: "Hud"
-location: "L30"
+community: "events.js"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hud
+  - community/eventsjs
 ---
 
 # headingOf()
 
 ## Connections
-- [[dot-update()_33]] - `calls` [EXTRACTED]
-- [[Hud.js]] - `contains` [EXTRACTED]
+- [[vehicules.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hud
+#graphify/code #graphify/EXTRACTED #community/eventsjs

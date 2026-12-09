@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "elise-entities.test.js"
-location: "L111"
+community: "Vehicle"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/Vehicle
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-shootFireball()]] - `calls` [INFERRED]
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-spawnVehicle()]] - `calls` [INFERRED]
+- [[Vehicle]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/Vehicle

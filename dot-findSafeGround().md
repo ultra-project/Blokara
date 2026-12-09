@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "withState"
+community: "isSolid"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/isSolid
 ---
 
 # .findSafeGround()
@@ -19,4 +19,4 @@ tags:
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/isSolid

@@ -1,20 +1,18 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "Chat"
-location: "L38"
+community: "Keybinds"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/Keybinds
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_22]] - `calls` [EXTRACTED]
-- [[dot-onClose()]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[dot-constructor()_8]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/Keybinds

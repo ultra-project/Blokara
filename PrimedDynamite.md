@@ -1,28 +1,28 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Vehicle"
+community: "PrimedDynamite"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/PrimedDynamite
 ---
 
 # PrimedDynamite
 
 ## Connections
-- [[dot-attach()_2]] - `method` [EXTRACTED]
+- [[dot-attach()]] - `method` [EXTRACTED]
 - [[dot-center()]] - `method` [EXTRACTED]
-- [[dot-constructor()_57]] - `method` [EXTRACTED]
-- [[dot-detach()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_25]] - `method` [EXTRACTED]
+- [[dot-detach()_3]] - `method` [EXTRACTED]
 - [[dot-detonate()]] - `method` [EXTRACTED]
-- [[dot-position()_2]] - `method` [EXTRACTED]
+- [[dot-position()]] - `method` [EXTRACTED]
 - [[dot-primeDynamite()]] - `calls` [EXTRACTED]
 - [[dot-push()]] - `method` [EXTRACTED]
-- [[dot-render()_6]] - `method` [EXTRACTED]
-- [[dot-tick()_21]] - `method` [EXTRACTED]
+- [[dot-render()_1]] - `method` [EXTRACTED]
+- [[dot-tick()_4]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/PrimedDynamite

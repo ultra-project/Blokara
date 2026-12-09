@@ -24,8 +24,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_EliseGenerator]]
 - 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 - 1 edge to [[_COMMUNITY_dot-cityColumn]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 
 ## Top bridge nodes
 - [[dot-landmarkColumn()]] - degree 6, connects to 2 communities

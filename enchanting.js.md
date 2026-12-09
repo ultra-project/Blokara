@@ -20,6 +20,7 @@ tags:
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[ROMAN]] - `contains` [EXTRACTED]
 - [[TOOLS]] - `contains` [EXTRACTED]
+- [[abattage.js]] - `imports_from` [EXTRACTED]
 - [[applicableEnchants()]] - `contains` [EXTRACTED]
 - [[applyBook()]] - `contains` [EXTRACTED]
 - [[applyOffer()]] - `contains` [EXTRACTED]

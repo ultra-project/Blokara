@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "crafting.js"
+community: "EntityManager.js"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/EntityManagerjs
 ---
 
 # specialTick()
 
 ## Connections
-- [[dot-tick()_32]] - `calls` [EXTRACTED]
+- [[dot-tick()_2]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[moveBlock()]] - `calls` [EXTRACTED]
 - [[specials.js]] - `contains` [EXTRACTED]
 - [[teleportAway()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

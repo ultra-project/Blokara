@@ -12,7 +12,7 @@ tags:
 # .resize()
 
 ## Connections
-- [[dot-open()_1]] - `calls` [EXTRACTED]
+- [[dot-open()_4]] - `calls` [EXTRACTED]
 - [[dot-update()_16]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 

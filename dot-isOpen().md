@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "Chat"
-location: "L26"
+community: "Keybinds"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/Keybinds
 ---
 
 # .isOpen()
 
 ## Connections
-- [[Chat]] - `method` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/Keybinds

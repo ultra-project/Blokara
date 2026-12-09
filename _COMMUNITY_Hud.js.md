@@ -1,15 +1,30 @@
 ---
 type: community
-members: 17
+members: 33
 ---
 
 # Hud.js
 
-**Members:** 17 nodes
+**Members:** 33 nodes
 
 ## Members
+- [[dot-applySettings()]] - code - src/ui/Hud.js
+- [[dot-constructor()_63]] - code - src/ui/Hud.js
+- [[dot-flashHurt()]] - code - src/ui/Hud.js
+- [[dot-renderHotbar()]] - code - src/ui/Hud.js
+- [[dot-scheduleOut()]] - code - src/ui/Hud.js
+- [[dot-setBar()]] - code - src/ui/Hud.js
+- [[dot-setContext()]] - code - src/ui/Hud.js
+- [[dot-showItemName()]] - code - src/ui/Hud.js
+- [[dot-showPlace()]] - code - src/ui/Hud.js
+- [[dot-toast()]] - code - src/ui/Hud.js
+- [[dot-toggleDebug()]] - code - src/ui/Hud.js
+- [[dot-update()_12]] - code - src/ui/Hud.js
+- [[dot-updateDebug()]] - code - src/ui/Hud.js
+- [[dot-updateElise()_1]] - code - src/ui/Hud.js
 - [[CARDINALS]] - code - src/ui/Hud.js
 - [[DAY]] - code - src/ui/SkyClock.js
+- [[Hud]] - code - src/ui/Hud.js
 - [[Hud.js]] - code - src/ui/Hud.js
 - [[ICONS]] - code - src/ui/Hud.js
 - [[MAX_AIR]] - code - src/player/Vitals.js
@@ -18,11 +33,12 @@ members: 17
 - [[NIGHT_1]] - code - src/ui/SkyClock.js
 - [[SkyClock.js]] - code - src/ui/SkyClock.js
 - [[TWILIGHT]] - code - src/ui/SkyClock.js
-- [[Vitals.js]] - code - src/player/Vitals.js
 - [[applySky()]] - code - src/ui/SkyClock.js
-- [[hex()_1]] - code - src/ui/SkyClock.js
-- [[lerp()_1]] - code - src/ui/SkyClock.js
-- [[mix()_1]] - code - src/ui/SkyClock.js
+- [[bar()]] - code - src/ui/Hud.js
+- [[headingOf()]] - code - src/ui/Hud.js
+- [[hex()]] - code - src/ui/SkyClock.js
+- [[lerp()]] - code - src/ui/SkyClock.js
+- [[mix()]] - code - src/ui/SkyClock.js
 - [[skyHtml()]] - code - src/ui/SkyClock.js
 - [[skyState()]] - code - src/ui/SkyClock.js
 
@@ -34,21 +50,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Menus.js]]
-- 4 edges to [[_COMMUNITY_Hud]]
-- 3 edges to [[_COMMUNITY_icon]]
+- 9 edges to [[_COMMUNITY_Menus.js]]
+- 4 edges to [[_COMMUNITY_itemName]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
 - 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_Vitals]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
-- 1 edge to [[_COMMUNITY_getItem]]
-- 1 edge to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_objets-lot5.test.js]]
 
 ## Top bridge nodes
-- [[Vitals.js]] - degree 12, connects to 7 communities
 - [[Hud.js]] - degree 21, connects to 6 communities
-- [[skyState()]] - degree 7, connects to 2 communities
+- [[Hud]] - degree 17, connects to 2 communities
 - [[SkyClock.js]] - degree 11, connects to 1 community
+- [[dot-update()_12]] - degree 7, connects to 1 community
+- [[skyState()]] - degree 7, connects to 1 community

@@ -1,19 +1,19 @@
 ---
 type: community
-members: 17
+members: 19
 ---
 
 # commands.js
 
-**Members:** 17 nodes
+**Members:** 19 nodes
 
 ## Members
 - [[ALIASES_1]] - code - src/gameplay/commands.js
 - [[COMMANDS]] - code - src/gameplay/commands.js
-- [[Chat.js]] - code - src/ui/Chat.js
 - [[CommandError]] - code - src/gameplay/commands.js
 - [[DIFFICULTIES_1]] - code - src/gameplay/commands.js
 - [[DIFF_ALIASES]] - code - src/gameplay/commands.js
+- [[LANGS]] - code - src/i18n.js
 - [[LOCATE]] - code - src/gameplay/commands.js
 - [[LOCATE_NAMES]] - code - src/gameplay/commands.js
 - [[MASC]] - code - src/gameplay/commands.js
@@ -23,8 +23,10 @@ members: 17
 - [[commands.js]] - code - src/gameplay/commands.js
 - [[coord()]] - code - src/gameplay/commands.js
 - [[findItem()]] - code - src/gameplay/commands.js
+- [[i18n.js]] - code - src/i18n.js
+- [[lang]] - code - src/i18n.js
+- [[nav]] - code - src/i18n.js
 - [[normalize()]] - code - src/items/categories.js
-- [[runCommand()]] - code - src/gameplay/commands.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,21 +36,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_icon]]
-- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 3 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_Chat]]
-- 2 edges to [[_COMMUNITY_asie.test.js]]
-- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_pyramides.test.js]]
-- 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 11 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_t]]
+- 4 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 3 edges to [[_COMMUNITY_itemName]]
+- 2 edges to [[_COMMUNITY_InventoryScreen]]
+- 2 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_Keybinds]]
+- 1 edge to [[_COMMUNITY_Chat]]
+- 1 edge to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_attelage.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_BookScreen]]
 
 ## Top bridge nodes
-- [[commands.js]] - degree 28, connects to 8 communities
-- [[runCommand()]] - degree 8, connects to 5 communities
+- [[i18n.js]] - degree 17, connects to 8 communities
+- [[commands.js]] - degree 28, connects to 7 communities
 - [[normalize()]] - degree 7, connects to 4 communities
 - [[findItem()]] - degree 5, connects to 2 communities
-- [[Chat.js]] - degree 4, connects to 2 communities
+- [[lang]] - degree 3, connects to 2 communities

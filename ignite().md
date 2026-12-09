@@ -12,8 +12,8 @@ tags:
 # ignite()
 
 ## Connections
-- [[consume()_1]] - `calls` [EXTRACTED]
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[consume()_2]] - `calls` [EXTRACTED]
+- [[def()]] - `calls` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[fire.js]] - `imports` [EXTRACTED]
 - [[forceSchedule()]] - `calls` [EXTRACTED]

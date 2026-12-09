@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "simulation.js"
+community: "behaviors.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/behaviorsjs
 ---
 
 # simulation.js
@@ -24,13 +24,13 @@ tags:
 - [[FLUID]] - `contains` [EXTRACTED]
 - [[GRAVITY_DELAY]] - `contains` [EXTRACTED]
 - [[HARDENS]] - `contains` [EXTRACTED]
-- [[KIND_1]] - `contains` [EXTRACTED]
+- [[KIND]] - `contains` [EXTRACTED]
 - [[LAVA_TICK_RATE]] - `contains` [EXTRACTED]
 - [[LEVEL]] - `contains` [EXTRACTED]
 - [[MAX_Y]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
-- [[N6]] - `contains` [EXTRACTED]
-- [[OPPOSITE_1]] - `contains` [EXTRACTED]
+- [[N6_1]] - `contains` [EXTRACTED]
+- [[OPPOSITE]] - `contains` [EXTRACTED]
 - [[RANDOM_TICKS_PER_SECTION]] - `contains` [EXTRACTED]
 - [[SOURCE]] - `contains` [EXTRACTED]
 - [[Simulation]] - `contains` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[tickOnSet()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

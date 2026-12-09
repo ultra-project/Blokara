@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "EntityManager.js"
+community: "EntityManager"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManagerjs
+  - community/EntityManager
 ---
 
 # EntityManager
@@ -21,12 +21,12 @@ tags:
 - [[dot-boss()]] - `method` [EXTRACTED]
 - [[dot-bossInfo()]] - `method` [EXTRACTED]
 - [[dot-breed()]] - `method` [EXTRACTED]
-- [[dot-clear()_6]] - `method` [EXTRACTED]
+- [[dot-clear()_8]] - `method` [EXTRACTED]
 - [[dot-clearLine()]] - `method` [EXTRACTED]
 - [[dot-computePaths()]] - `method` [EXTRACTED]
-- [[dot-constructor()_47]] - `method` [EXTRACTED]
+- [[dot-constructor()_66]] - `method` [EXTRACTED]
 - [[dot-consumeHeld()]] - `method` [EXTRACTED]
-- [[dot-count()]] - `method` [EXTRACTED]
+- [[dot-count()_1]] - `method` [EXTRACTED]
 - [[dot-countCategory()]] - `method` [EXTRACTED]
 - [[dot-cubThreatened()]] - `method` [EXTRACTED]
 - [[dot-daylight()]] - `method` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[dot-issueWarrant()]] - `method` [EXTRACTED]
 - [[dot-lineOfSight()]] - `method` [EXTRACTED]
 - [[dot-message()]] - `method` [EXTRACTED]
-- [[dot-mount()]] - `method` [EXTRACTED]
+- [[dot-mount()_1]] - `method` [EXTRACTED]
 - [[dot-nearestAdult()]] - `method` [EXTRACTED]
 - [[dot-occupied()]] - `method` [EXTRACTED]
 - [[dot-onDeath()]] - `method` [EXTRACTED]
@@ -68,10 +68,10 @@ tags:
 - [[dot-populateVillage()]] - `method` [EXTRACTED]
 - [[dot-primeDynamite()]] - `method` [EXTRACTED]
 - [[dot-respawnPassives()]] - `method` [EXTRACTED]
-- [[dot-restore()_1]] - `method` [EXTRACTED]
+- [[dot-restore()_5]] - `method` [EXTRACTED]
 - [[dot-riseFromGround()]] - `method` [EXTRACTED]
 - [[dot-separate()]] - `method` [EXTRACTED]
-- [[dot-serialize()_3]] - `method` [EXTRACTED]
+- [[dot-serialize()_8]] - `method` [EXTRACTED]
 - [[dot-shootArrow()]] - `method` [EXTRACTED]
 - [[dot-shootFireball()]] - `method` [EXTRACTED]
 - [[dot-shootPlayerArrow()]] - `method` [EXTRACTED]
@@ -87,16 +87,16 @@ tags:
 - [[dot-spawnVehicle()]] - `method` [EXTRACTED]
 - [[dot-spawnVillagers()]] - `method` [EXTRACTED]
 - [[dot-spawnWater()]] - `method` [EXTRACTED]
-- [[dot-structuresAt()]] - `method` [EXTRACTED]
+- [[dot-structuresAt()_1]] - `method` [EXTRACTED]
 - [[dot-summonBoss()]] - `method` [EXTRACTED]
 - [[dot-summonMinions()]] - `method` [EXTRACTED]
 - [[dot-surfaceY()]] - `method` [EXTRACTED]
-- [[dot-sweep()_2]] - `method` [EXTRACTED]
+- [[dot-sweep()]] - `method` [EXTRACTED]
 - [[dot-syncWitherEffect()]] - `method` [EXTRACTED]
 - [[dot-teleportAway()]] - `method` [EXTRACTED]
-- [[dot-tick()_32]] - `method` [EXTRACTED]
+- [[dot-tick()_2]] - `method` [EXTRACTED]
 - [[dot-trySpawn()]] - `method` [EXTRACTED]
-- [[dot-update()_17]] - `method` [EXTRACTED]
+- [[dot-update()_5]] - `method` [EXTRACTED]
 - [[dot-updateItems()]] - `method` [EXTRACTED]
 - [[dot-updateSpawning()]] - `method` [EXTRACTED]
 - [[dot-updateWither()]] - `method` [EXTRACTED]
@@ -113,20 +113,20 @@ tags:
 - [[elise-entities.test.js]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[makeManager()_4]] - `calls` [EXTRACTED]
-- [[makeManager()]] - `calls` [EXTRACTED]
-- [[makeManager()_5]] - `calls` [EXTRACTED]
-- [[makeManager()_6]] - `calls` [EXTRACTED]
-- [[makeManager()_8]] - `calls` [EXTRACTED]
-- [[makeManager()_2]] - `calls` [EXTRACTED]
-- [[makeManager()_9]] - `calls` [EXTRACTED]
-- [[makeManager()_7]] - `calls` [EXTRACTED]
 - [[makeManager()_10]] - `calls` [EXTRACTED]
-- [[makeManager()_3]] - `calls` [EXTRACTED]
+- [[makeManager()]] - `calls` [EXTRACTED]
+- [[makeManager()_7]] - `calls` [EXTRACTED]
+- [[makeManager()_8]] - `calls` [EXTRACTED]
 - [[makeManager()_1]] - `calls` [EXTRACTED]
+- [[makeManager()_2]] - `calls` [EXTRACTED]
+- [[makeManager()_3]] - `calls` [EXTRACTED]
+- [[makeManager()_4]] - `calls` [EXTRACTED]
+- [[makeManager()_5]] - `calls` [EXTRACTED]
+- [[makeManager()_9]] - `calls` [EXTRACTED]
+- [[makeManager()_6]] - `calls` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
-- [[setup()_2]] - `calls` [EXTRACTED]
+- [[setup()_3]] - `calls` [EXTRACTED]
 - [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManagerjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

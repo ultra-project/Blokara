@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-canContinue()_10]] - `calls` [EXTRACTED]
-- [[dot-canStart()_10]] - `calls` [EXTRACTED]
+- [[dot-canStart()_11]] - `calls` [EXTRACTED]
 - [[TemptGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TemptGoal

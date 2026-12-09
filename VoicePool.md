@@ -13,12 +13,12 @@ tags:
 
 ## Connections
 - [[dot-acquire()_1]] - `method` [EXTRACTED]
-- [[dot-active()_3]] - `method` [EXTRACTED]
-- [[dot-clear()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_38]] - `calls` [EXTRACTED]
-- [[dot-constructor()_40]] - `method` [EXTRACTED]
+- [[dot-active()_2]] - `method` [EXTRACTED]
+- [[dot-clear()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_52]] - `calls` [EXTRACTED]
+- [[dot-constructor()_54]] - `method` [EXTRACTED]
 - [[dot-free()]] - `method` [EXTRACTED]
-- [[dot-sweep()]] - `method` [EXTRACTED]
+- [[dot-sweep()_2]] - `method` [EXTRACTED]
 - [[AudioEngine.js]] - `imports` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[pools.js]] - `contains` [EXTRACTED]

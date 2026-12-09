@@ -1,12 +1,12 @@
 ---
 source_file: "tests/dynamite.test.js"
 type: "code"
-community: "entity.test.js"
+community: "Mob.js"
 location: "L55"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/entitytestjs
+  - community/Mobjs
 ---
 
 # isDynamiteItem()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dynamite.test.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/entitytestjs
+#graphify/code #graphify/INFERRED #community/Mobjs

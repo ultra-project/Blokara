@@ -43,6 +43,7 @@ tags:
 - [[swingSound()]] - `calls` [EXTRACTED]
 - [[synth.js]] - `contains` [EXTRACTED]
 - [[talismanSound()]] - `calls` [EXTRACTED]
+- [[treeCreakSound()]] - `calls` [EXTRACTED]
 - [[vanishSound()]] - `calls` [EXTRACTED]
 - [[vocal()]] - `calls` [EXTRACTED]
 - [[zombifySound()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: ".damage"
+community: "enchanting.js"
 location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/enchantingjs
 ---
 
 # fortuneDrops()
@@ -14,8 +14,10 @@ tags:
 ## Connections
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
+- [[abattage.js]] - `imports` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 - [[enchanting.js]] - `contains` [EXTRACTED]
+- [[fellTree()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

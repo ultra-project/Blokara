@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/Menus.js"
 type: "code"
-community: "minimap.test.js"
-location: "L116"
+community: "Sheet"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/Sheet
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_52]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
+- [[dot-constructor()_51]] - `calls` [EXTRACTED]
+- [[Sheet]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/Sheet

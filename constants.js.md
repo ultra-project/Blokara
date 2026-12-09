@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/BLOCK
 ---
 
 # constants.js
@@ -32,6 +32,7 @@ tags:
 - [[World.js]] - `imports_from` [EXTRACTED]
 - [[WorldMap.js]] - `imports_from` [EXTRACTED]
 - [[WorldStorage.js]] - `imports_from` [EXTRACTED]
+- [[abattage.js]] - `imports_from` [EXTRACTED]
 - [[asie.js]] - `imports_from` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[biomes.test.js]] - `imports_from` [EXTRACTED]
@@ -70,6 +71,7 @@ tags:
 - [[structurescommon.js]] - `imports_from` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
+- [[treeFall.js]] - `imports_from` [EXTRACTED]
 - [[treePlacement.js]] - `imports_from` [EXTRACTED]
 - [[vegetation.test.js]] - `imports_from` [EXTRACTED]
 - [[village.js]] - `imports_from` [EXTRACTED]
@@ -79,4 +81,4 @@ tags:
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/BLOCK

@@ -1,17 +1,18 @@
 ---
-source_file: "tests/fire.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "BLOCK_DEFS"
-location: "L48"
+community: "Mob.js"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/Mobjs
 ---
 
 # seeded()
 
 ## Connections
-- [[fire.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/Mobjs

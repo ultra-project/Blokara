@@ -1,19 +1,17 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/gameplay/vegetation.js"
 type: "code"
-community: "voltite-machines.js"
-location: "L768"
+community: "mobilier.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltite-machinesjs
+  - community/mobilierjs
 ---
 
 # one()
 
 ## Connections
-- [[canSurvive()]] - `calls` [EXTRACTED]
-- [[voltite-machines.js]] - `imports` [EXTRACTED]
-- [[voltite.js]] - `contains` [EXTRACTED]
+- [[gameplayvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

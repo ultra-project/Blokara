@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "withState"
+community: "isSolid"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/isSolid
 ---
 
 # isSolid()
@@ -14,11 +14,12 @@ tags:
 ## Connections
 - [[dot-findSafeGround()]] - `calls` [EXTRACTED]
 - [[dot-getSurfaceHeight()]] - `calls` [EXTRACTED]
+- [[dot-hard()]] - `calls` [EXTRACTED]
 - [[dot-isSolidAt()]] - `calls` [EXTRACTED]
 - [[dot-obstacleDistance()]] - `calls` [EXTRACTED]
 - [[dot-standY()]] - `calls` [EXTRACTED]
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_7]] - `calls` [EXTRACTED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[dot-update()_1]] - `calls` [EXTRACTED]
 - [[dot-updateEnvironment()]] - `calls` [EXTRACTED]
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
@@ -30,6 +31,7 @@ tags:
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
 - [[sleep.js]] - `imports` [EXTRACTED]
 - [[standable()]] - `calls` [EXTRACTED]
+- [[treeFall.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/isSolid

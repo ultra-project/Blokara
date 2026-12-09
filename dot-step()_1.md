@@ -1,21 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "survie.test.js"
-location: "L163"
+community: "Body"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/Body
 ---
 
 # .step()
 
 ## Connections
-- [[dot-update()_6]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
-- [[biteDelay()]] - `calls` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
-- [[isWaterNum()]] - `calls` [EXTRACTED]
+- [[dot-moveAxis()]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/Body

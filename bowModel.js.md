@@ -12,7 +12,7 @@ tags:
 # bowModel.js
 
 ## Connections
-- [[COLORS]] - `contains` [EXTRACTED]
+- [[COLORS_1]] - `contains` [EXTRACTED]
 - [[DRAW_LENGTH]] - `contains` [EXTRACTED]
 - [[PlayerView.js]] - `imports_from` [EXTRACTED]
 - [[box()]] - `contains` [EXTRACTED]

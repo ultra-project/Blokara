@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "withState"
+community: "isSolid"
 location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/isSolid
 ---
 
 # .getSurfaceHeight()
@@ -17,4 +17,4 @@ tags:
 - [[World]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/isSolid

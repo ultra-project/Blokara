@@ -32,14 +32,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 6 edges to [[_COMMUNITY_getItem]]
 - 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_commerce.js]]
 - 3 edges to [[_COMMUNITY_attelage.js]]
+- 3 edges to [[_COMMUNITY_commerce.js]]
 - 3 edges to [[_COMMUNITY_morts-vivants.js]]
 - 2 edges to [[_COMMUNITY_illageois.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 2 edges to [[_COMMUNITY_events.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[hooks.js]] - degree 8, connects to 5 communities

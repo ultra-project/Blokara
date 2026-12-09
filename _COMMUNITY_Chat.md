@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Chat
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[dot-close()]] - code - src/ui/Chat.js
-- [[dot-constructor()_22]] - code - src/ui/Chat.js
-- [[dot-isOpen()]] - code - src/ui/Chat.js
+- [[dot-close()_1]] - code - src/ui/Chat.js
+- [[dot-constructor()_28]] - code - src/ui/Chat.js
+- [[dot-isOpen()_1]] - code - src/ui/Chat.js
 - [[dot-onClose()]] - code - src/ui/Chat.js
-- [[dot-open()]] - code - src/ui/Chat.js
+- [[dot-open()_2]] - code - src/ui/Chat.js
 - [[dot-print()]] - code - src/ui/Chat.js
 - [[dot-submit()]] - code - src/ui/Chat.js
 - [[Chat]] - code - src/ui/Chat.js
+- [[Chat.js]] - code - src/ui/Chat.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_commands.js]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_commands.js]]
 
 ## Top bridge nodes
-- [[Chat]] - degree 9, connects to 2 communities
+- [[Chat.js]] - degree 4, connects to 3 communities
+- [[Chat]] - degree 9, connects to 1 community
 - [[dot-submit()]] - degree 4, connects to 1 community

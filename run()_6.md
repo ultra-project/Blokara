@@ -1,18 +1,18 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "entity.test.js"
+community: ".tick"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/tick
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_32]] - `calls` [INFERRED]
+- [[dot-tick()_2]] - `calls` [INFERRED]
 - [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/tick

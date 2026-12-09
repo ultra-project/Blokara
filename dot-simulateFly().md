@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
+community: ".simulate"
 location: "L730"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/simulate
 ---
 
 # .simulateFly()
@@ -15,4 +15,4 @@ tags:
 - [[dot-simulate()]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/simulate

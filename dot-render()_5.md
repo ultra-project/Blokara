@@ -1,22 +1,19 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "t"
-location: "L100"
+community: "ItemEntity"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/ItemEntity
 ---
 
 # .render()
 
 ## Connections
-- [[dot-open()_4]] - `calls` [EXTRACTED]
-- [[dot-trade()]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[iconURL()]] - `calls` [EXTRACTED]
-- [[itemName()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[dot-applyLight()]] - `calls` [EXTRACTED]
+- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "getItem"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/Playerjs
 ---
 
 # Player.js
@@ -34,6 +34,7 @@ tags:
 - [[SPEED]] - `contains` [EXTRACTED]
 - [[Vitals]] - `imports` [EXTRACTED]
 - [[Vitals.js]] - `imports_from` [EXTRACTED]
+- [[abattage.js]] - `imports_from` [EXTRACTED]
 - [[armor.js]] - `imports_from` [EXTRACTED]
 - [[armorEnchantReduction()]] - `imports` [EXTRACTED]
 - [[armorStats()]] - `imports` [EXTRACTED]
@@ -56,6 +57,7 @@ tags:
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
+- [[fellTree()]] - `imports` [EXTRACTED]
 - [[fortuneDrops()]] - `imports` [EXTRACTED]
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[harvestDrops()]] - `imports` [EXTRACTED]
@@ -81,7 +83,7 @@ tags:
 - [[player.test.js]] - `dynamic_import` [EXTRACTED]
 - [[pointInBoxes()]] - `contains` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
-- [[rayBox()_1]] - `contains` [EXTRACTED]
+- [[rayBox()]] - `contains` [EXTRACTED]
 - [[raycastVoxels()]] - `contains` [EXTRACTED]
 - [[reduceDamage()]] - `imports` [EXTRACTED]
 - [[selectionBoxes()]] - `imports` [EXTRACTED]
@@ -101,4 +103,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/Playerjs

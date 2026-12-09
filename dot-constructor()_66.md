@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "Simulation"
-location: "L118"
+community: "explosionFX.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Simulation]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

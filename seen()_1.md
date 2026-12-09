@@ -1,17 +1,17 @@
 ---
-source_file: "tests/objets-lot5.test.js"
+source_file: "tests/throwables.test.js"
 type: "code"
-community: "objets-lot5.test.js"
-location: "L32"
+community: "events.js"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/objets-lot5testjs
+  - community/eventsjs
 ---
 
 # seen()
 
 ## Connections
-- [[objets-lot5.test.js]] - `contains` [EXTRACTED]
+- [[throwables.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/objets-lot5testjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

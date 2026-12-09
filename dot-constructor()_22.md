@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Chat.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Chat"
-location: "L5"
+community: "Arrow"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chat
+  - community/Arrow
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()]] - `calls` [EXTRACTED]
-- [[dot-submit()]] - `calls` [EXTRACTED]
-- [[Chat]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chat
+#graphify/code #graphify/EXTRACTED #community/Arrow

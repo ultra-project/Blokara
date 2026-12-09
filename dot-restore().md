@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "withState"
+community: "BlockEntities"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BlockEntities
 ---
 
 # .restore()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BlockEntities

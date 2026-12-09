@@ -12,7 +12,7 @@ tags:
 # synth.js
 
 ## Connections
-- [[ACTIONS]] - `contains` [EXTRACTED]
+- [[ACTIONS_1]] - `contains` [EXTRACTED]
 - [[MATERIAL_SOUNDS]] - `contains` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
@@ -67,7 +67,7 @@ tags:
 - [[noteSound()]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
 - [[pageSound()]] - `contains` [EXTRACTED]
-- [[pick()_1]] - `contains` [EXTRACTED]
+- [[pick()]] - `contains` [EXTRACTED]
 - [[pickupSound()]] - `contains` [EXTRACTED]
 - [[ping()]] - `contains` [EXTRACTED]
 - [[pistonSound()]] - `contains` [EXTRACTED]
@@ -100,6 +100,8 @@ tags:
 - [[tradeSound()]] - `contains` [EXTRACTED]
 - [[traderBellSound()]] - `contains` [EXTRACTED]
 - [[treasureSound()]] - `contains` [EXTRACTED]
+- [[treeCrashSound()]] - `contains` [EXTRACTED]
+- [[treeCreakSound()]] - `contains` [EXTRACTED]
 - [[vanishSound()]] - `contains` [EXTRACTED]
 - [[vexSound()]] - `contains` [EXTRACTED]
 - [[wave()]] - `contains` [EXTRACTED]

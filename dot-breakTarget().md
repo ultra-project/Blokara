@@ -2,7 +2,7 @@
 source_file: "src/player/Player.js"
 type: "code"
 community: "isLiquid"
-location: "L799"
+location: "L800"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -19,6 +19,7 @@ tags:
 - [[dot-useDurability()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[blockBroken()]] - `calls` [EXTRACTED]
+- [[fellTree()]] - `calls` [EXTRACTED]
 - [[fortuneDrops()]] - `calls` [EXTRACTED]
 - [[harvestDrops()]] - `calls` [EXTRACTED]
 

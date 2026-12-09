@@ -56,7 +56,7 @@ SORT file.name ASC
 - 17 edges to [[_COMMUNITY_headPainter]]
 - 4 edges to [[_COMMUNITY_vacheFroide]]
 - 3 edges to [[_COMMUNITY_momie]]
-- 1 edge to [[_COMMUNITY_Blokara]]
+- 1 edge to [[_COMMUNITY_buildGoals]]
 
 ## Top bridge nodes
 - [[rgb()]] - degree 120, connects to 6 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocs.js"
 type: "code"
-community: "blocs.test.js"
+community: "blocs.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/blocsjs
 ---
 
 # blocs.js
@@ -16,7 +16,7 @@ tags:
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[COPPER_AGE_CHANCE]] - `contains` [EXTRACTED]
-- [[N6_2]] - `contains` [EXTRACTED]
+- [[N6_3]] - `contains` [EXTRACTED]
 - [[PHARE_BASE]] - `contains` [EXTRACTED]
 - [[PHARE_PERIOD]] - `contains` [EXTRACTED]
 - [[PHARE_RANGE]] - `contains` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[waxResult()]] - `contains` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/blocsjs
