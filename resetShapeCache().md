@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "mobilier.js"
-location: "L61"
+community: "behaviors.js"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mobilierjs
+  - community/behaviorsjs
 ---
 
 # resetShapeCache()
@@ -22,4 +22,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mobilierjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

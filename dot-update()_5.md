@@ -1,18 +1,25 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "BlockReader"
-location: "L76"
+community: "portalOpening.js"
+location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/portalOpeningjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-update()_6]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-once()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

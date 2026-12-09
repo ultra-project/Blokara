@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "entity.test.js"
+community: "dynamite.test.js"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/dynamitetestjs
 ---
 
 # Body
 
 ## Connections
 - [[dot-collides()]] - `method` [EXTRACTED]
-- [[dot-constructor()_40]] - `calls` [EXTRACTED]
-- [[dot-constructor()_31]] - `calls` [EXTRACTED]
-- [[dot-constructor()_46]] - `calls` [EXTRACTED]
-- [[dot-constructor()_80]] - `calls` [EXTRACTED]
-- [[dot-constructor()_39]] - `method` [EXTRACTED]
+- [[dot-constructor()_49]] - `calls` [EXTRACTED]
+- [[dot-constructor()_34]] - `calls` [EXTRACTED]
+- [[dot-constructor()_50]] - `calls` [EXTRACTED]
+- [[dot-constructor()_51]] - `calls` [EXTRACTED]
+- [[dot-constructor()_48]] - `method` [EXTRACTED]
 - [[dot-moveAxis()]] - `method` [EXTRACTED]
 - [[dot-scan()_1]] - `method` [EXTRACTED]
 - [[dot-step()_2]] - `method` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[Vehicle.js]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

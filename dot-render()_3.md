@@ -12,7 +12,7 @@ tags:
 # .render()
 
 ## Connections
-- [[dot-update()_12]] - `calls` [INFERRED]
+- [[dot-update()_18]] - `calls` [INFERRED]
 - [[PrimedDynamite]] - `method` [EXTRACTED]
 - [[fuseLook()]] - `calls` [EXTRACTED]
 

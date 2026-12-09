@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/pools.js"
 type: "code"
-community: "initAudioAndParticles"
+community: "audio.test.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/audiotestjs
 ---
 
 # VoicePool
@@ -14,13 +14,13 @@ tags:
 ## Connections
 - [[dot-acquire()]] - `method` [EXTRACTED]
 - [[dot-active()_3]] - `method` [EXTRACTED]
-- [[dot-clear()_4]] - `method` [EXTRACTED]
-- [[dot-constructor()_41]] - `calls` [EXTRACTED]
-- [[dot-constructor()_42]] - `method` [EXTRACTED]
+- [[dot-clear()_5]] - `method` [EXTRACTED]
+- [[dot-constructor()_43]] - `calls` [EXTRACTED]
+- [[dot-constructor()_45]] - `method` [EXTRACTED]
 - [[dot-free()]] - `method` [EXTRACTED]
 - [[dot-sweep()]] - `method` [EXTRACTED]
 - [[AudioEngine.js]] - `imports` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[pools.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

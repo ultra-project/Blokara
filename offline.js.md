@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AudioEngine.js]] - `imports_from` [EXTRACTED]
-- [[RECIPES]] - `contains` [EXTRACTED]
+- [[RECIPES_1]] - `contains` [EXTRACTED]
 - [[VolumeSettings]] - `imports` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]

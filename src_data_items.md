@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "crafting.js"
+community: "items.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/itemsjs
 ---
 
 # src_data_items
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[items.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/craftingjs
+#graphify/concept #graphify/EXTRACTED #community/itemsjs

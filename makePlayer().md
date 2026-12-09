@@ -1,18 +1,18 @@
 ---
 source_file: "tests/player.test.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "items.js"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/itemsjs
 ---
 
 # makePlayer()
 
 ## Connections
-- [[platform()_1]] - `calls` [EXTRACTED]
+- [[platform()]] - `calls` [EXTRACTED]
 - [[player.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

@@ -1,23 +1,23 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "Mob.js"
 location: "L2950"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/Mobjs
 ---
 
 # buildModel()
 
 ## Connections
-- [[dot-attach()_2]] - `calls` [EXTRACTED]
 - [[dot-attach()_3]] - `calls` [EXTRACTED]
-- [[dot-attach()]] - `calls` [EXTRACTED]
 - [[dot-attach()_4]] - `calls` [EXTRACTED]
-- [[dot-constructor()_63]] - `calls` [EXTRACTED]
-- [[dot-constructor()_98]] - `calls` [EXTRACTED]
+- [[dot-attach()]] - `calls` [EXTRACTED]
+- [[dot-attach()_2]] - `calls` [EXTRACTED]
+- [[dot-constructor()_59]] - `calls` [EXTRACTED]
+- [[dot-constructor()_101]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[prepare()]] - `calls` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

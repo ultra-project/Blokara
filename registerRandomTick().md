@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L98"
+community: "behaviors.js"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/behaviorsjs
 ---
 
 # registerRandomTick()
@@ -22,4 +22,4 @@ tags:
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

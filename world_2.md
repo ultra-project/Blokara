@@ -1,17 +1,18 @@
 ---
-source_file: "src/main.js"
+source_file: "tests/audio.test.js"
 type: "code"
-community: "main.js"
-location: "L151"
+community: "audio.test.js"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/audiotestjs
 ---
 
 # world
 
 ## Connections
-- [[main.js]] - `contains` [EXTRACTED]
+- [[dot-getSkyLight()_2]] - `method` [EXTRACTED]
+- [[audio.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

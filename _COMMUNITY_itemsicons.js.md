@@ -9,7 +9,7 @@ members: 43
 
 ## Members
 - [[BARK]] - code - src/items/icons.js
-- [[ESSENCES_1]] - code - src/world/mesher.js
+- [[ESSENCES_2]] - code - src/world/mesher.js
 - [[GREEN]] - code - src/items/icons.js
 - [[GREEN_D]] - code - src/items/icons.js
 - [[GREEN_L]] - code - src/items/icons.js
@@ -26,7 +26,7 @@ members: 43
 - [[blockFacePixels()]] - code - src/items/icons.js
 - [[blockPixel()]] - code - src/items/icons.js
 - [[boxStyleColor()]] - code - src/world/mesher.js
-- [[cache_3]] - code - src/items/icons.js
+- [[cache_2]] - code - src/items/icons.js
 - [[doorWindow()]] - code - src/items/icons.js
 - [[drawBlock()]] - code - src/items/icons.js
 - [[drawBlockIcon()]] - code - src/items/icons.js
@@ -61,23 +61,27 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 17 edges to [[_COMMUNITY_spritePixels]]
-- 7 edges to [[_COMMUNITY_heldItem.js]]
-- 4 edges to [[_COMMUNITY_asie.test.js]]
-- 4 edges to [[_COMMUNITY_blockDecor.js]]
-- 4 edges to [[_COMMUNITY_mesher.js]]
+- 9 edges to [[_COMMUNITY_heldItem.js]]
+- 7 edges to [[_COMMUNITY_items.js]]
 - 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_blockIndex]]
-- 3 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
+- 1 edge to [[_COMMUNITY_dot-build]]
+- 1 edge to [[_COMMUNITY_simulation.js]]
+- 1 edge to [[_COMMUNITY_nature.test.js]]
 - 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 1 edge to [[_COMMUNITY_blockDecor.js]]
 - 1 edge to [[_COMMUNITY_TerrainMaterial.js]]
 - 1 edge to [[_COMMUNITY_Hud.js]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_asie.test.js]]
+- 1 edge to [[_COMMUNITY_blocs.test.js]]
 
 ## Top bridge nodes
-- [[itemsicons.js]] - degree 80, connects to 14 communities
-- [[drawBlockIcon()]] - degree 13, connects to 4 communities
+- [[itemsicons.js]] - degree 80, connects to 18 communities
+- [[drawBlockIcon()]] - degree 13, connects to 3 communities
 - [[blockFacePixels()]] - degree 5, connects to 1 community
 - [[boxStyleColor()]] - degree 4, connects to 1 community
 - [[drawMask()]] - degree 3, connects to 1 community

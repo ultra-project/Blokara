@@ -1,27 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "synth.js"
-location: "L200"
+community: ".step"
+location: "L274"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/synthjs
+  - graphify/EXTRACTED
+  - community/step
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/step

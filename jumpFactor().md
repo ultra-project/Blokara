@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "crafting.js"
+community: "Player.js"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Playerjs
 ---
 
 # jumpFactor()
@@ -16,4 +16,4 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

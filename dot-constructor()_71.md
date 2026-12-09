@@ -2,7 +2,7 @@
 source_file: "src/entity/ai.js"
 type: "code"
 community: "buildGoals"
-location: "L567"
+location: "L707"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[SwimGoal]] - `method` [EXTRACTED]
+- [[BarterGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/buildGoals

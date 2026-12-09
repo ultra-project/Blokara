@@ -12,7 +12,7 @@ tags:
 # LurkGoal
 
 ## Connections
-- [[dot-constructor()_69]] - `method` [EXTRACTED]
+- [[dot-constructor()_72]] - `method` [EXTRACTED]
 - [[dot-tick()_29]] - `method` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[SwimGoal]] - `inherits` [EXTRACTED]

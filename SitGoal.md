@@ -12,10 +12,10 @@ tags:
 # SitGoal
 
 ## Connections
-- [[dot-canStart()_20]] - `method` [EXTRACTED]
-- [[dot-constructor()_68]] - `method` [EXTRACTED]
+- [[dot-canStart()_23]] - `method` [EXTRACTED]
+- [[dot-constructor()_85]] - `method` [EXTRACTED]
 - [[dot-start()_22]] - `method` [EXTRACTED]
-- [[dot-tick()_28]] - `method` [EXTRACTED]
+- [[dot-tick()_37]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

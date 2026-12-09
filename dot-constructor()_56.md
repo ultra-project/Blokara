@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "ai.js"
-location: "L415"
+community: "music.js"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/musicjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChaseGoal]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/musicjs

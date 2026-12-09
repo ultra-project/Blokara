@@ -12,13 +12,13 @@ tags:
 # Experience
 
 ## Connections
-- [[dot-add()_2]] - `method` [EXTRACTED]
-- [[dot-constructor()_101]] - `calls` [EXTRACTED]
-- [[dot-constructor()_94]] - `method` [EXTRACTED]
+- [[dot-add()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_10]] - `calls` [EXTRACTED]
+- [[dot-constructor()_92]] - `method` [EXTRACTED]
 - [[dot-dropOnDeath()]] - `method` [EXTRACTED]
 - [[dot-progress()]] - `method` [EXTRACTED]
 - [[dot-reseed()]] - `method` [EXTRACTED]
-- [[dot-reset()_4]] - `method` [EXTRACTED]
+- [[dot-reset()_5]] - `method` [EXTRACTED]
 - [[dot-restore()_6]] - `method` [EXTRACTED]
 - [[dot-serialize()_6]] - `method` [EXTRACTED]
 - [[dot-spend()]] - `method` [EXTRACTED]

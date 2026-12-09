@@ -12,7 +12,7 @@ tags:
 # buildKindTable()
 
 ## Connections
-- [[dot-constructor()_38]] - `calls` [EXTRACTED]
+- [[dot-constructor()_47]] - `calls` [EXTRACTED]
 - [[surroundings.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

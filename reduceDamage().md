@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armor.js"
 type: "code"
-community: "crafting.js"
+community: "Player.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Playerjs
 ---
 
 # reduceDamage()
@@ -17,4 +17,4 @@ tags:
 - [[armor.js]] - `contains` [EXTRACTED]
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

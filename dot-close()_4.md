@@ -1,22 +1,18 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "maxStack"
-location: "L117"
+community: "Options.js"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/maxStack
+  - community/Optionsjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-clickStation()]] - `calls` [EXTRACTED]
-- [[dot-onClose()_1]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-renderCursor()]] - `calls` [EXTRACTED]
-- [[dot-throwStack()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[dot-constructor()_80]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/maxStack
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

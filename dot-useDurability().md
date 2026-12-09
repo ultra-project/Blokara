@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Inventory"
-location: "L923"
+community: "Vitals"
+location: "L936"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/Vitals
 ---
 
 # .useDurability()
@@ -16,11 +16,11 @@ tags:
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[dot-changed()]] - `calls` [INFERRED]
 - [[dot-damage()_1]] - `calls` [EXTRACTED]
-- [[dot-get()_5]] - `calls` [INFERRED]
+- [[dot-get()_1]] - `calls` [INFERRED]
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
-- [[dot-set()_5]] - `calls` [INFERRED]
+- [[dot-set()_1]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 - [[ignoresWear()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/Vitals

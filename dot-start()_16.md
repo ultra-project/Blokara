@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "ai.js"
-location: "L417"
+community: "audio.test.js"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/audiotestjs
 ---
 
 # .start()
 
 ## Connections
-- [[ChaseGoal]] - `method` [EXTRACTED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[buildOutputChain()]] - `calls` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

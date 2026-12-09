@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "World"
-location: "L71"
+community: "ItemEntity"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/ItemEntity
 ---
 
 # .disposeMeshes()
 
 ## Connections
-- [[dot-applyMesh()]] - `calls` [EXTRACTED]
-- [[dot-dispose()_1]] - `calls` [EXTRACTED]
-- [[Chunk]] - `method` [EXTRACTED]
+- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

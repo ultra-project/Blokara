@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "ai.js"
-location: "L516"
+community: "EliseGenerator"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[ExplodeGoal]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

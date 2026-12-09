@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/audio/synth.js"
 type: "code"
-community: "survie.test.js"
-location: "L24"
+community: "synth.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/synthjs
 ---
 
 # pick()
 
 ## Connections
-- [[fishing.js]] - `contains` [EXTRACTED]
-- [[rollCatch()]] - `calls` [EXTRACTED]
+- [[ambience.js]] - `imports` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/synthjs

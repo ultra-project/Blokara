@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "entity.test.js"
-location: "L219"
+community: "Mob"
+location: "L873"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/Mob
 ---
 
 # .serialize()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
-- [[round2()]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/Mob

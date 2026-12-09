@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Inventory"
-location: "L157"
+community: ".updateVitals"
+location: "L159"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Inventory
+  - community/updateVitals
 ---
 
 # .giveCreativeStarter()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [INFERRED]
-- [[dot-set()_5]] - `calls` [INFERRED]
+- [[dot-get()_1]] - `calls` [INFERRED]
+- [[dot-set()_1]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Inventory
+#graphify/code #graphify/INFERRED #community/updateVitals

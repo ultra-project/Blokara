@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "Mob"
-location: "L13"
+community: "FollowParentGoal"
+location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/FollowParentGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[FollowParentGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/FollowParentGoal

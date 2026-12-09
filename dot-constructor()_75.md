@@ -1,24 +1,17 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "Options.js"
-location: "L51"
+community: "main.js"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/mainjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[dot-close()_3]] - `calls` [EXTRACTED]
-- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-onInput()]] - `calls` [EXTRACTED]
-- [[Options]] - `method` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
-- [[loadOptions()]] - `calls` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

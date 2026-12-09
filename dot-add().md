@@ -15,6 +15,6 @@ tags:
 - [[dot-explode()]] - `calls` [EXTRACTED]
 - [[dot-fuseSparks()_1]] - `calls` [EXTRACTED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockReader

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "isLiquid"
-location: "L782"
+community: "Vitals"
+location: "L795"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isLiquid
+  - community/Vitals
 ---
 
 # .breakTarget()
@@ -22,4 +22,4 @@ tags:
 - [[fortuneDrops()]] - `calls` [EXTRACTED]
 - [[harvestDrops()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isLiquid
+#graphify/code #graphify/EXTRACTED #community/Vitals

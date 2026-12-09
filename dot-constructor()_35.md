@@ -1,18 +1,17 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "BlockReader"
-location: "L70"
+community: "Mob"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Mob
 ---
 
 # .constructor()
 
 ## Connections
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[shadedCube()]] - `calls` [EXTRACTED]
+- [[GoalSelector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Mob

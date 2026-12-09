@@ -1,29 +1,29 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "isLiquid"
-location: "L705"
+community: "Vitals"
+location: "L716"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isLiquid
+  - community/Vitals
 ---
 
 # .updateActions()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [INFERRED]
+- [[dot-add()_1]] - `calls` [INFERRED]
 - [[dot-breakTarget()]] - `calls` [EXTRACTED]
 - [[dot-eat()]] - `calls` [INFERRED]
 - [[dot-placeBlock()]] - `calls` [EXTRACTED]
 - [[dot-removeFrom()]] - `calls` [INFERRED]
-- [[dot-set()_5]] - `calls` [INFERRED]
+- [[dot-set()_1]] - `calls` [INFERRED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
-- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 - [[breakTime()]] - `calls` [EXTRACTED]
 - [[drinkPotion()]] - `calls` [EXTRACTED]
 - [[miningMultiplier()]] - `calls` [EXTRACTED]
 - [[updateDrawing()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isLiquid
+#graphify/code #graphify/EXTRACTED #community/Vitals

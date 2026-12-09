@@ -1,19 +1,19 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "survie.test.js"
+community: "obtention.test.js"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/obtentiontestjs
 ---
 
 # XpOrbs
 
 ## Connections
 - [[dot-clear()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_29]] - `method` [EXTRACTED]
+- [[dot-constructor()_9]] - `method` [EXTRACTED]
 - [[dot-pending()]] - `method` [EXTRACTED]
 - [[dot-remove()_1]] - `method` [EXTRACTED]
 - [[dot-spawn()]] - `method` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[survival.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/obtentiontestjs

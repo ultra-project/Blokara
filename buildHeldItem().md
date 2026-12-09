@@ -12,12 +12,14 @@ tags:
 # buildHeldItem()
 
 ## Connections
+- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
 - [[dot-ensureArrow()]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[dot-startElise()]] - `calls` [EXTRACTED]
 - [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
+- [[ItemEntity.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[buildBlockMesh()]] - `calls` [EXTRACTED]

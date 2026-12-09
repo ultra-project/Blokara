@@ -12,9 +12,9 @@ tags:
 # Surroundings
 
 ## Connections
-- [[dot-constructor()_38]] - `method` [EXTRACTED]
+- [[dot-constructor()_47]] - `method` [EXTRACTED]
 - [[dot-scan()]] - `method` [EXTRACTED]
-- [[dot-update()_8]] - `method` [EXTRACTED]
+- [[dot-update()_12]] - `method` [EXTRACTED]
 - [[dot-updateContext()]] - `method` [EXTRACTED]
 - [[audio.test.js]] - `imports` [EXTRACTED]
 - [[audioindex.js]] - `imports` [EXTRACTED]

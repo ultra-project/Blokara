@@ -1,18 +1,18 @@
 ---
-source_file: "tests/entity.test.js"
+source_file: "tests/transport.test.js"
 type: "code"
-community: "entity.test.js"
-location: "L339"
+community: "EntityManager"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/EntityManager
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[entity.test.js]] - `contains` [EXTRACTED]
+- [[transport.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/EntityManager

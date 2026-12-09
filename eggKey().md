@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/spawnEggs.js"
 type: "code"
-community: "asie.test.js"
+community: "items.js"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/itemsjs
 ---
 
 # eggKey()
@@ -16,4 +16,4 @@ tags:
 - [[spawnEggItems()]] - `calls` [EXTRACTED]
 - [[spawnEggs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

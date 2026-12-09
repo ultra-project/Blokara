@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "blockIndex"
+community: "World.js"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Worldjs
 ---
 
 # OPACITY
@@ -15,4 +15,4 @@ tags:
 - [[World.js]] - `imports` [EXTRACTED]
 - [[light.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Worldjs

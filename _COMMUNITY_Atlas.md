@@ -9,11 +9,11 @@ members: 8
 
 ## Members
 - [[dot-alloc()]] - code - src/entity/models.js
-- [[dot-constructor()_17]] - code - src/entity/models.js
+- [[dot-constructor()_22]] - code - src/entity/models.js
 - [[dot-set()]] - code - src/entity/models.js
 - [[dot-texture()]] - code - src/entity/models.js
 - [[Atlas]] - code - src/entity/models.js
-- [[grain()_1]] - code - src/entity/models.js
+- [[grain()]] - code - src/entity/models.js
 - [[paintedBox()]] - code - src/entity/models.js
 - [[prepare()]] - code - src/entity/models.js
 
@@ -27,10 +27,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_models.js]]
 - 1 edge to [[_COMMUNITY_mul]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
 
 ## Top bridge nodes
 - [[paintedBox()]] - degree 6, connects to 2 communities
 - [[prepare()]] - degree 5, connects to 2 communities
 - [[Atlas]] - degree 6, connects to 1 community
-- [[grain()_1]] - degree 2, connects to 1 community
+- [[grain()]] - degree 2, connects to 1 community

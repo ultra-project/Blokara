@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "BarterGoal"
-location: "L710"
+community: "TemptGoal"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BarterGoal
+  - community/TemptGoal
 ---
 
 # .tick()
 
 ## Connections
-- [[BarterGoal]] - `method` [EXTRACTED]
+- [[TemptGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BarterGoal
+#graphify/code #graphify/EXTRACTED #community/TemptGoal

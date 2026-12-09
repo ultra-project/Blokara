@@ -1,18 +1,21 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "synth.js"
-location: "L117"
+community: "portalOpening.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/portalOpeningjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-update()_1]] - `calls` [EXTRACTED]
-- [[ambience.js]] - `contains` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

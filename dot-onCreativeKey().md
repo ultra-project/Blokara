@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "maxStack"
+community: "InventoryScreen"
 location: "L362"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/maxStack
+  - community/InventoryScreen
 ---
 
 # .onCreativeKey()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-remember()]] - `calls` [EXTRACTED]
-- [[dot-render()_5]] - `calls` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/maxStack
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

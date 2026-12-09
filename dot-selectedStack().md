@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Inventory"
-location: "L120"
+community: ".updateVitals"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/updateVitals
 ---
 
 # .selectedStack()
 
 ## Connections
-- [[dot-get()_5]] - `calls` [INFERRED]
+- [[dot-get()_1]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/updateVitals

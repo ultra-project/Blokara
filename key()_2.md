@@ -1,19 +1,18 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "tests/pyramides.test.js"
 type: "code"
-community: "asie.test.js"
-location: "L33"
+community: "nature.test.js"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/naturetestjs
 ---
 
 # key()
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
-- [[at()]] - `calls` [EXTRACTED]
-- [[census()]] - `calls` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
+- [[pyramides.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "elise-entities.test.js"
+community: "Mob.js"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/Mobjs
 ---
 
 # three
@@ -58,4 +58,4 @@ tags:
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/concept #graphify/EXTRACTED #community/Mobjs

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # weaponAnim.js
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
+- [[dot-constructor()_79]] - code - src/player/weaponAnim.js
+- [[dot-kick()_1]] - code - src/player/weaponAnim.js
 - [[dot-sampleSwing()]] - code - src/player/PlayerView.js
+- [[dot-step()_4]] - code - src/player/weaponAnim.js
 - [[CAM]] - code - src/player/weaponAnim.js
 - [[COMBO_WINDOW]] - code - src/player/weaponAnim.js
 - [[FP]] - code - src/player/weaponAnim.js
@@ -16,6 +19,7 @@ members: 17
 - [[KINDS_2]] - code - tests/weaponAnim.test.js
 - [[SWING_KIND]] - code - src/player/weaponAnim.js
 - [[SWING_TIMES]] - code - src/player/weaponAnim.js
+- [[Spring]] - code - src/player/weaponAnim.js
 - [[TP]] - code - src/player/weaponAnim.js
 - [[impactTime()]] - code - src/player/weaponAnim.js
 - [[sampleTrack()]] - code - src/player/weaponAnim.js
@@ -34,15 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_PlayerView]]
-- 8 edges to [[_COMMUNITY_PlayerView.js]]
+- 13 edges to [[_COMMUNITY_PlayerView]]
+- 9 edges to [[_COMMUNITY_PlayerView.js]]
 - 6 edges to [[_COMMUNITY_bowModel.js]]
-- 2 edges to [[_COMMUNITY_Spring]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[weaponAnim.js]] - degree 22, connects to 4 communities
-- [[weaponAnim.test.js]] - degree 19, connects to 4 communities
+- [[weaponAnim.js]] - degree 22, connects to 3 communities
+- [[weaponAnim.test.js]] - degree 19, connects to 3 communities
+- [[Spring]] - degree 7, connects to 2 communities
 - [[impactTime()]] - degree 5, connects to 2 communities
 - [[dot-sampleSwing()]] - degree 6, connects to 1 community
-- [[swingBody()]] - degree 6, connects to 1 community

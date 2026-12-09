@@ -1,18 +1,22 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "entity.test.js"
-location: "L211"
+community: "Mob"
+location: "L744"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/Mob
 ---
 
 # .render()
 
 ## Connections
-- [[dot-buildMeshes()]] - `calls` [EXTRACTED]
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-attach()]] - `calls` [EXTRACTED]
+- [[dot-detach()]] - `calls` [EXTRACTED]
+- [[dot-modelKey()]] - `calls` [EXTRACTED]
+- [[dot-renderFlames()]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/Mob

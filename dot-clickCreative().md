@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "maxStack"
+community: "InventoryScreen"
 location: "L827"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/maxStack
+  - community/InventoryScreen
 ---
 
 # .clickCreative()
@@ -16,4 +16,4 @@ tags:
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/maxStack
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

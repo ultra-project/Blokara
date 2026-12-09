@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: ".invalidateChunkCache"
 location: "L444"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/invalidateChunkCache
 ---
 
 # .unloadFar()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-dispose()_1]] - `calls` [INFERRED]
 - [[dot-invalidateChunkCache()]] - `calls` [EXTRACTED]
-- [[dot-update()_13]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/invalidateChunkCache

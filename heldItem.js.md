@@ -16,6 +16,7 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
+- [[ItemEntity.js]] - `imports_from` [EXTRACTED]
 - [[ItemPreview.js]] - `imports_from` [EXTRACTED]
 - [[PAD]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports_from` [EXTRACTED]

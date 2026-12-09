@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-add()]] - `method` [EXTRACTED]
-- [[dot-clear()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_33]] - `calls` [EXTRACTED]
-- [[dot-constructor()_35]] - `method` [EXTRACTED]
+- [[dot-clear()_4]] - `method` [EXTRACTED]
+- [[dot-constructor()_37]] - `calls` [EXTRACTED]
+- [[dot-constructor()_39]] - `method` [EXTRACTED]
 - [[dot-explode()]] - `method` [EXTRACTED]
 - [[dot-fuseSparks()_1]] - `method` [EXTRACTED]
 - [[dot-move()]] - `method` [EXTRACTED]
-- [[dot-update()_6]] - `method` [EXTRACTED]
+- [[dot-update()_8]] - `method` [EXTRACTED]
 - [[dot-wave()]] - `method` [EXTRACTED]
 - [[dynamite.test.js]] - `imports` [EXTRACTED]
 - [[effects.js]] - `imports` [EXTRACTED]

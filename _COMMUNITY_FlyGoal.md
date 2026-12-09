@@ -9,13 +9,13 @@ members: 9
 
 ## Members
 - [[dot-airAt()]] - code - src/entity/ai.js
-- [[dot-canContinue()_1]] - code - src/entity/ai.js
-- [[dot-canStart()_1]] - code - src/entity/ai.js
-- [[dot-constructor()_4]] - code - src/entity/ai.js
-- [[dot-pick()]] - code - src/entity/ai.js
+- [[dot-canContinue()_2]] - code - src/entity/ai.js
+- [[dot-canStart()_2]] - code - src/entity/ai.js
+- [[dot-constructor()_3]] - code - src/entity/ai.js
+- [[dot-pick()_1]] - code - src/entity/ai.js
 - [[dot-start()_2]] - code - src/entity/ai.js
-- [[dot-stop()_1]] - code - src/entity/ai.js
-- [[dot-tick()_1]] - code - src/entity/ai.js
+- [[dot-stop()_2]] - code - src/entity/ai.js
+- [[dot-tick()_2]] - code - src/entity/ai.js
 - [[FlyGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
@@ -34,4 +34,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[FlyGoal]] - degree 12, connects to 4 communities
-- [[dot-pick()]] - degree 4, connects to 1 community
+- [[dot-pick()_1]] - degree 4, connects to 1 community

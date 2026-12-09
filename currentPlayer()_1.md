@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "blocs.js"
+community: "blocs.test.js"
 location: "L416"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocsjs
+  - community/blocstestjs
 ---
 
 # currentPlayer()
@@ -15,4 +15,4 @@ tags:
 - [[blocs.js]] - `imports` [EXTRACTED]
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocsjs
+#graphify/code #graphify/EXTRACTED #community/blocstestjs

@@ -10,8 +10,8 @@ members: 40
 ## Members
 - [[dot-applySize()]] - code - src/ui/Minimap.js
 - [[dot-close()_2]] - code - src/ui/WorldMap.js
-- [[dot-constructor()_44]] - code - src/ui/Minimap.js
-- [[dot-constructor()_45]] - code - src/ui/WorldMap.js
+- [[dot-constructor()_41]] - code - src/ui/Minimap.js
+- [[dot-constructor()_42]] - code - src/ui/WorldMap.js
 - [[dot-drawBase()]] - code - src/ui/WorldMap.js
 - [[dot-fillPreviews()]] - code - src/ui/WorldMap.js
 - [[dot-isOpen()_2]] - code - src/ui/WorldMap.js
@@ -25,8 +25,8 @@ members: 40
 - [[dot-startYFor()]] - code - src/ui/Minimap.js
 - [[dot-tile()]] - code - src/ui/Minimap.js
 - [[dot-toggleSize()]] - code - src/ui/Minimap.js
-- [[dot-update()_10]] - code - src/ui/Minimap.js
-- [[dot-update()_11]] - code - src/ui/WorldMap.js
+- [[dot-update()_9]] - code - src/ui/Minimap.js
+- [[dot-update()_10]] - code - src/ui/WorldMap.js
 - [[AIR_COLOR]] - code - src/ui/Minimap.js
 - [[CANOPY]] - code - src/ui/mapPreview.js
 - [[MAP_ZOOM]] - code - src/ui/WorldMap.js
@@ -57,16 +57,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_blockIndex]]
+- 11 edges to [[_COMMUNITY_blockIndex]]
 - 7 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_Menus.js]]
+- 3 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_dot-build]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_World.js]]
+- 1 edge to [[_COMMUNITY_Hud.js]]
 
 ## Top bridge nodes
+- [[minimap.test.js]] - degree 21, connects to 5 communities
+- [[Minimap.js]] - degree 18, connects to 5 communities
 - [[mapPreview.js]] - degree 16, connects to 4 communities
-- [[minimap.test.js]] - degree 21, connects to 3 communities
-- [[Minimap.js]] - degree 18, connects to 3 communities
-- [[WorldMap.js]] - degree 15, connects to 3 communities
+- [[WorldMap.js]] - degree 15, connects to 4 communities
 - [[WorldMap]] - degree 13, connects to 1 community

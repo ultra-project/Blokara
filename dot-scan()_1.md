@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "entity.test.js"
+community: "dynamite.test.js"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/entitytestjs
+  - community/dynamitetestjs
 ---
 
 # .scan()
@@ -17,4 +17,4 @@ tags:
 - [[Body]] - `method` [EXTRACTED]
 - [[collisionBoxes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/entitytestjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[dot-attach()_1]] - `method` [EXTRACTED]
 - [[dot-center()]] - `method` [EXTRACTED]
-- [[dot-constructor()_46]] - `method` [EXTRACTED]
+- [[dot-constructor()_50]] - `method` [EXTRACTED]
 - [[dot-detach()_1]] - `method` [EXTRACTED]
 - [[dot-detonate()]] - `method` [EXTRACTED]
 - [[dot-position()_2]] - `method` [EXTRACTED]
 - [[dot-primeDynamite()]] - `calls` [EXTRACTED]
 - [[dot-push()]] - `method` [EXTRACTED]
 - [[dot-render()_3]] - `method` [EXTRACTED]
-- [[dot-tick()_19]] - `method` [EXTRACTED]
+- [[dot-tick()_22]] - `method` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[PrimedDynamite.js]] - `contains` [EXTRACTED]
 

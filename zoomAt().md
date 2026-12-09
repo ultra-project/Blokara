@@ -12,7 +12,7 @@ tags:
 # zoomAt()
 
 ## Connections
-- [[dot-constructor()_45]] - `calls` [EXTRACTED]
+- [[dot-constructor()_42]] - `calls` [EXTRACTED]
 - [[WorldMap.js]] - `contains` [EXTRACTED]
 - [[minimap.test.js]] - `calls` [EXTRACTED]
 - [[screenToWorld()]] - `calls` [EXTRACTED]

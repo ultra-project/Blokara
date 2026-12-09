@@ -1,18 +1,17 @@
 ---
-source_file: "tests/spawn-eggs.test.js"
+source_file: "tests/blocks.test.js"
 type: "code"
-community: "asie.test.js"
-location: "L18"
+community: "blocks.test.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/blockstestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[makeManager()]] - `calls` [EXTRACTED]
-- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
+- [[blocks.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/blockstestjs

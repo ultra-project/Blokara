@@ -86,6 +86,7 @@ tags:
 - [[gameplayvegetation.js]] - `imports_from` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
 - [[hexToRgb()]] - `contains` [EXTRACTED]
+- [[hitbox.test.js]] - `dynamic_import` [EXTRACTED]
 - [[i18n.js]] - `imports_from` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[isLiquid()]] - `contains` [EXTRACTED]

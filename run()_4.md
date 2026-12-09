@@ -1,18 +1,18 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/elise-entities.test.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L56"
+community: ".tick"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/tick
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_18]] - `calls` [INFERRED]
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_25]] - `calls` [INFERRED]
+- [[elise-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/tick

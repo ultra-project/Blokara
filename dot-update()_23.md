@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "blockDecor.js"
-location: "L131"
+community: "main.js"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/mainjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
-- [[dot-dispose()_3]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

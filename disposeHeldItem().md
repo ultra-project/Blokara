@@ -12,11 +12,13 @@ tags:
 # disposeHeldItem()
 
 ## Connections
-- [[dot-clear()]] - `calls` [EXTRACTED]
+- [[dot-clear()_2]] - `calls` [EXTRACTED]
+- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
 - [[dot-finish()]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
 - [[dot-update()_27]] - `calls` [EXTRACTED]
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
+- [[ItemEntity.js]] - `imports` [EXTRACTED]
 - [[ItemPreview.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `contains` [EXTRACTED]

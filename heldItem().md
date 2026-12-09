@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/fonctionnels.js"
 type: "code"
-community: "fonctionnels.js"
+community: "behaviors.js"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fonctionnelsjs
+  - community/behaviorsjs
 ---
 
 # heldItem()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[fonctionnels.js]] - `contains` [EXTRACTED]
 - [[getItem()_1]] - `calls` [EXTRACTED]
-- [[held()_1]] - `calls` [EXTRACTED]
+- [[held()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

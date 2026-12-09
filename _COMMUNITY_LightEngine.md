@@ -13,11 +13,11 @@ members: 23
 - [[dot-_raw()]] - code - src/world/light.js
 - [[dot-_touch()]] - code - src/world/light.js
 - [[dot-_unflood()]] - code - src/world/light.js
-- [[dot-add()_1]] - code - tests/light.test.js
+- [[dot-add()_2]] - code - tests/light.test.js
 - [[dot-block()]] - code - tests/light.test.js
-- [[dot-constructor()_73]] - code - src/world/light.js
-- [[dot-constructor()_74]] - code - tests/light.test.js
-- [[dot-getBlock()_1]] - code - tests/light.test.js
+- [[dot-constructor()_69]] - code - src/world/light.js
+- [[dot-constructor()_70]] - code - tests/light.test.js
+- [[dot-getBlock()]] - code - tests/light.test.js
 - [[dot-getBlockLight()]] - code - src/world/light.js
 - [[dot-getBlockLight()_1]] - code - src/world/World.js
 - [[dot-getSkyLight()]] - code - src/world/light.js
@@ -40,12 +40,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_blockIndex]]
-- 6 edges to [[_COMMUNITY_World]]
+- 7 edges to [[_COMMUNITY_World.js]]
+- 4 edges to [[_COMMUNITY_blockIndex]]
+- 3 edges to [[_COMMUNITY_World]]
+- 2 edges to [[_COMMUNITY_dot-setBlock]]
+- 1 edge to [[_COMMUNITY_dot-invalidateChunkCache]]
 
 ## Top bridge nodes
+- [[tunnelWorld()]] - degree 5, connects to 2 communities
+- [[dot-invalidateCache()_1]] - degree 4, connects to 2 communities
 - [[LightEngine]] - degree 16, connects to 1 community
 - [[MiniWorld]] - degree 8, connects to 1 community
 - [[dot-onBlockChanged()_1]] - degree 7, connects to 1 community
-- [[dot-stitch()]] - degree 6, connects to 1 community
-- [[tunnelWorld()]] - degree 5, connects to 1 community

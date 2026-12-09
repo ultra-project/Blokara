@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[axisOf()]] - `calls` [EXTRACTED]
-- [[def()_2]] - `calls` [EXTRACTED]
+- [[def()_6]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 

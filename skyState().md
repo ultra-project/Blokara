@@ -1,18 +1,18 @@
 ---
 source_file: "src/ui/SkyClock.js"
 type: "code"
-community: "Hud.js"
+community: "SkyClock.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/SkyClockjs
 ---
 
 # skyState()
 
 ## Connections
-- [[dot-update()_14]] - `calls` [EXTRACTED]
+- [[dot-update()_20]] - `calls` [EXTRACTED]
 - [[Hud.js]] - `imports` [EXTRACTED]
 - [[Menus.js]] - `imports` [EXTRACTED]
 - [[SkyClock.js]] - `contains` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[mix()]] - `calls` [EXTRACTED]
 - [[pauseInfoHtml()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/SkyClockjs

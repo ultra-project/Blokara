@@ -2,7 +2,7 @@
 source_file: "src/world/behaviors.js"
 type: "code"
 community: "behaviors.js"
-location: "L97"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED

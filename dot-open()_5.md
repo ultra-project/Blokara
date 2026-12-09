@@ -1,17 +1,20 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "i18n.js"
-location: "L37"
+community: "WorldStorage"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/WorldStorage
 ---
 
 # .open()
 
 ## Connections
-- [[SignEditor]] - `method` [EXTRACTED]
+- [[dot-listWorlds()]] - `calls` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
+- [[deleteWorld()]] - `calls` [EXTRACTED]
+- [[req()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/WorldStorage

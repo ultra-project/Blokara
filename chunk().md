@@ -1,19 +1,19 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "tests/carrieres.test.js"
 type: "code"
-community: "asie.test.js"
-location: "L27"
+community: "nature.test.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/naturetestjs
 ---
 
 # chunk()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [INFERRED]
-- [[asie.test.js]] - `contains` [EXTRACTED]
+- [[dot-fillChunk()_1]] - `calls` [INFERRED]
 - [[at()]] - `calls` [EXTRACTED]
+- [[carrieres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/particles.js"
 type: "code"
-community: "audio.test.js"
+community: "portalOpening.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/portalOpeningjs
 ---
 
 # DEFAULT_CAPACITY
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[particles.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

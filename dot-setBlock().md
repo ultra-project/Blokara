@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: ".setBlock"
 location: "L105"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/World
+  - community/setBlock
 ---
 
 # .setBlock()
@@ -24,4 +24,4 @@ tags:
 - [[place()]] - `calls` [INFERRED]
 - [[place()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/World
+#graphify/code #graphify/INFERRED #community/setBlock

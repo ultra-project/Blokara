@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "crafting.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Playerjs
 ---
 
 # crafting.js
@@ -18,9 +18,9 @@ tags:
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
 - [[LOOT_BLOCKS]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
-- [[RECIPES_1]] - `contains` [EXTRACTED]
+- [[RECIPES]] - `contains` [EXTRACTED]
 - [[SMELT_SECONDS]] - `contains` [EXTRACTED]
-- [[TIER_LEVEL]] - `contains` [EXTRACTED]
+- [[TIER_LEVEL_1]] - `contains` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[blockDrops()]] - `contains` [EXTRACTED]
 - [[blocks-behaviors.js]] - `imports_from` [EXTRACTED]
@@ -96,4 +96,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

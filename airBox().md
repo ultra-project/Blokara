@@ -12,12 +12,12 @@ tags:
 # airBox()
 
 ## Connections
-- [[dot-pick()_1]] - `calls` [EXTRACTED]
+- [[dot-pick()_2]] - `calls` [EXTRACTED]
 - [[dot-pickIdle()]] - `calls` [EXTRACTED]
 - [[dot-pickIdle()_1]] - `calls` [EXTRACTED]
 - [[dot-ring()]] - `calls` [EXTRACTED]
-- [[dot-tick()_37]] - `calls` [EXTRACTED]
 - [[dot-tick()_38]] - `calls` [EXTRACTED]
+- [[dot-tick()_39]] - `calls` [EXTRACTED]
 - [[dot-wander()]] - `calls` [EXTRACTED]
 - [[ai-inventees.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

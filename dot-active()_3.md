@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/pools.js"
 type: "code"
-community: "initAudioAndParticles"
+community: "audio.test.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/initAudioAndParticles
+  - community/audiotestjs
 ---
 
 # .active()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

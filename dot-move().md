@@ -12,7 +12,7 @@ tags:
 # .move()
 
 ## Connections
-- [[dot-update()_6]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockReader

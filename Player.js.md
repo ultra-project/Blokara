@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "crafting.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/Playerjs
 ---
 
 # Player.js
@@ -21,6 +21,7 @@ tags:
 - [[DEFAULT_HOTBAR]] - `imports` [EXTRACTED]
 - [[DRINK_TIME]] - `imports` [EXTRACTED]
 - [[Experience]] - `imports` [EXTRACTED]
+- [[FULL_BOX]] - `contains` [EXTRACTED]
 - [[HAND]] - `contains` [EXTRACTED]
 - [[Inventory]] - `imports` [EXTRACTED]
 - [[Inventory.js]] - `imports_from` [EXTRACTED]
@@ -55,6 +56,7 @@ tags:
 - [[fortuneDrops()]] - `imports` [EXTRACTED]
 - [[getItem()_1]] - `imports` [EXTRACTED]
 - [[harvestDrops()]] - `imports` [EXTRACTED]
+- [[hitbox.test.js]] - `dynamic_import` [EXTRACTED]
 - [[ignoresWear()]] - `imports` [EXTRACTED]
 - [[isLiquid()]] - `imports` [EXTRACTED]
 - [[isSolid()]] - `imports` [EXTRACTED]
@@ -68,8 +70,12 @@ tags:
 - [[maxDurability()]] - `imports` [EXTRACTED]
 - [[miningMultiplier()]] - `imports` [EXTRACTED]
 - [[objets.test.js]] - `imports_from` [EXTRACTED]
+- [[outlineBoxes()]] - `contains` [EXTRACTED]
+- [[outlineCache]] - `contains` [EXTRACTED]
+- [[outlineGeometry()]] - `contains` [EXTRACTED]
 - [[placementFor()]] - `imports` [EXTRACTED]
 - [[player.test.js]] - `dynamic_import` [EXTRACTED]
+- [[pointInBoxes()]] - `contains` [EXTRACTED]
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[rayBox()_1]] - `contains` [EXTRACTED]
 - [[raycastVoxels()]] - `contains` [EXTRACTED]
@@ -85,9 +91,10 @@ tags:
 - [[strengthBonus()]] - `imports` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tir.js]] - `imports_from` [EXTRACTED]
+- [[unionBox()]] - `contains` [EXTRACTED]
 - [[updateDrawing()]] - `imports` [EXTRACTED]
 - [[useBlock()]] - `imports` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

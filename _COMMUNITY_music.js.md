@@ -8,12 +8,12 @@ members: 29
 **Members:** 29 nodes
 
 ## Members
-- [[dot-constructor()_61]] - code - src/audio/music.js
+- [[dot-constructor()_56]] - code - src/audio/music.js
 - [[dot-ensureBus()]] - code - src/audio/music.js
 - [[dot-moodFor()]] - code - src/audio/music.js
 - [[dot-play()_1]] - code - src/audio/music.js
-- [[dot-stop()_18]] - code - src/audio/music.js
-- [[dot-update()_19]] - code - src/audio/music.js
+- [[dot-stop()_17]] - code - src/audio/music.js
+- [[dot-update()_17]] - code - src/audio/music.js
 - [[FIRST_DELAY]] - code - src/audio/music.js
 - [[LENGTHS]] - code - src/audio/music.js
 - [[MOODS]] - code - src/audio/music.js
@@ -46,15 +46,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_audio.test.js]]
+- 13 edges to [[_COMMUNITY_audio.test.js]]
 - 8 edges to [[_COMMUNITY_synth.js]]
-- 5 edges to [[_COMMUNITY_initAudioAndParticles]]
-- 3 edges to [[_COMMUNITY_asie.test.js]]
+- 3 edges to [[_COMMUNITY_items.js]]
 - 1 edge to [[_COMMUNITY_Ambience]]
 
 ## Top bridge nodes
 - [[music.js]] - degree 25, connects to 3 communities
 - [[composePiece()]] - degree 9, connects to 3 communities
-- [[MusicDirector]] - degree 10, connects to 2 communities
 - [[renderWav()]] - degree 7, connects to 2 communities
 - [[wave()]] - degree 5, connects to 2 communities
+- [[encodeWav()]] - degree 3, connects to 2 communities

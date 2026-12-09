@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "blockIndex"
+community: "items.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/itemsjs
 ---
 
 # ref_node_test
@@ -32,6 +32,7 @@ tags:
 - [[faune.test.js]] - `imports_from` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports_from` [EXTRACTED]
 - [[gameplay.test.js]] - `imports_from` [EXTRACTED]
+- [[hitbox.test.js]] - `imports_from` [EXTRACTED]
 - [[icones.test.js]] - `imports_from` [EXTRACTED]
 - [[inventes.test.js]] - `imports_from` [EXTRACTED]
 - [[keybinds.test.js]] - `imports_from` [EXTRACTED]
@@ -60,4 +61,4 @@ tags:
 - [[weaponAnim.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/blockIndex
+#graphify/concept #graphify/EXTRACTED #community/itemsjs

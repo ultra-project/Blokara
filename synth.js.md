@@ -12,7 +12,7 @@ tags:
 # synth.js
 
 ## Connections
-- [[ACTIONS]] - `contains` [EXTRACTED]
+- [[ACTIONS_1]] - `contains` [EXTRACTED]
 - [[MATERIAL_SOUNDS]] - `contains` [EXTRACTED]
 - [[ambience.js]] - `imports_from` [EXTRACTED]
 - [[audio.test.js]] - `imports_from` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[filter()]] - `contains` [EXTRACTED]
 - [[fuseSound()]] - `contains` [EXTRACTED]
 - [[gavelSlamSound()]] - `contains` [EXTRACTED]
-- [[grain()]] - `contains` [EXTRACTED]
+- [[grain()_1]] - `contains` [EXTRACTED]
 - [[heartbeatSound()]] - `contains` [EXTRACTED]
 - [[hornSound()]] - `contains` [EXTRACTED]
 - [[hurtSound()]] - `contains` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[noteFrequency()]] - `contains` [EXTRACTED]
 - [[noteSound()]] - `contains` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
-- [[pick()]] - `contains` [EXTRACTED]
+- [[pick()_1]] - `contains` [EXTRACTED]
 - [[pickupSound()]] - `contains` [EXTRACTED]
 - [[pistonSound()]] - `contains` [EXTRACTED]
 - [[playerVoice()]] - `contains` [EXTRACTED]

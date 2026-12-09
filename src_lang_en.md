@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "blockIndex"
+community: "items.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/itemsjs
 ---
 
 # src_lang_en
@@ -37,4 +37,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/blockIndex
+#graphify/concept #graphify/EXTRACTED #community/itemsjs

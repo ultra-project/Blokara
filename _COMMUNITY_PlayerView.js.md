@@ -37,20 +37,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_PlayerView]]
-- 8 edges to [[_COMMUNITY_weaponAnim.js]]
-- 7 edges to [[_COMMUNITY_buildHeldItem]]
-- 3 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 9 edges to [[_COMMUNITY_PlayerView]]
+- 9 edges to [[_COMMUNITY_weaponAnim.js]]
+- 6 edges to [[_COMMUNITY_buildHeldItem]]
 - 3 edges to [[_COMMUNITY_bowModel.js]]
 - 3 edges to [[_COMMUNITY_tir.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
-- 2 edges to [[_COMMUNITY_survie.test.js]]
-- 1 edge to [[_COMMUNITY_Spring]]
+- 1 edge to [[_COMMUNITY_Mob]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_World]]
+- 1 edge to [[_COMMUNITY_items.js]]
 - 1 edge to [[_COMMUNITY_models.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
 
 ## Top bridge nodes
-- [[PlayerView.js]] - degree 62, connects to 14 communities
+- [[PlayerView.js]] - degree 62, connects to 15 communities

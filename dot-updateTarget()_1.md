@@ -1,19 +1,19 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "isLiquid"
-location: "L635"
+community: "Mob"
+location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/isLiquid
+  - community/Mob
 ---
 
 # .updateTarget()
 
 ## Connections
-- [[dot-step()_3]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
-- [[raycastVoxels()]] - `calls` [EXTRACTED]
+- [[dot-sense()]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[wearsGold()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/isLiquid
+#graphify/code #graphify/EXTRACTED #community/Mob

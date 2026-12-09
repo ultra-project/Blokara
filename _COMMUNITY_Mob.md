@@ -1,11 +1,11 @@
 ---
 type: community
-members: 50
+members: 47
 ---
 
 # Mob
 
-**Members:** 50 nodes
+**Members:** 47 nodes
 
 ## Members
 - [[dot-active()_2]] - code - src/entity/ai.js
@@ -14,12 +14,12 @@ members: 50
 - [[dot-arrowHitMob()]] - code - src/entity/EntityManager.js
 - [[dot-attach()]] - code - src/entity/Mob.js
 - [[dot-canHop()]] - code - src/entity/Mob.js
-- [[dot-constructor()_30]] - code - src/entity/ai.js
-- [[dot-constructor()_31]] - code - src/entity/Mob.js
+- [[dot-constructor()_35]] - code - src/entity/ai.js
 - [[dot-damage()]] - code - src/entity/Mob.js
 - [[dot-dash()]] - code - src/entity/Mob.js
 - [[dot-detach()]] - code - src/entity/Mob.js
-- [[dot-die()]] - code - src/entity/Mob.js
+- [[dot-die()_1]] - code - src/entity/Mob.js
+- [[dot-faceToward()]] - code - src/entity/Mob.js
 - [[dot-fireballHitMob()]] - code - src/entity/EntityManager.js
 - [[dot-followPath()]] - code - src/entity/Mob.js
 - [[dot-growUp()]] - code - src/entity/Mob.js
@@ -31,14 +31,14 @@ members: 50
 - [[dot-lookAtTarget()]] - code - src/entity/Mob.js
 - [[dot-modelKey()]] - code - src/entity/Mob.js
 - [[dot-navigateTo()]] - code - src/entity/Mob.js
-- [[dot-position()]] - code - src/entity/Mob.js
+- [[dot-position()_1]] - code - src/entity/Mob.js
 - [[dot-provoke()]] - code - src/entity/Mob.js
-- [[dot-render()_1]] - code - src/entity/Mob.js
+- [[dot-render()_2]] - code - src/entity/Mob.js
 - [[dot-renderFlames()]] - code - src/entity/Mob.js
 - [[dot-safeStep()]] - code - src/entity/Mob.js
 - [[dot-scale()]] - code - src/entity/Mob.js
 - [[dot-sense()]] - code - src/entity/Mob.js
-- [[dot-serialize()_1]] - code - src/entity/Mob.js
+- [[dot-serialize()_2]] - code - src/entity/Mob.js
 - [[dot-simulate()]] - code - src/entity/Mob.js
 - [[dot-simulateFly()]] - code - src/entity/Mob.js
 - [[dot-simulateSwim()]] - code - src/entity/Mob.js
@@ -48,15 +48,12 @@ members: 50
 - [[dot-stopNav()]] - code - src/entity/Mob.js
 - [[dot-teleport()]] - code - src/entity/Mob.js
 - [[dot-think()]] - code - src/entity/Mob.js
-- [[dot-tick()_15]] - code - src/entity/ai.js
-- [[dot-updateTarget()]] - code - src/entity/Mob.js
+- [[dot-tick()_20]] - code - src/entity/ai.js
+- [[dot-updateTarget()_1]] - code - src/entity/Mob.js
 - [[dot-walkOnLava()]] - code - src/entity/Mob.js
 - [[GoalSelector]] - code - src/entity/ai.js
 - [[Mob]] - code - src/entity/Mob.js
-- [[effectiveSkyLight()]] - code - src/entity/spawning.js
-- [[pickVariant()]] - code - src/entity/species.js
-- [[sizesOf()]] - code - src/entity/species.js
-- [[validVariant()]] - code - src/entity/species.js
+- [[animateModel()]] - code - src/entity/models.js
 - [[wearsGold()]] - code - src/entity/species.js
 
 ## Live Query (requires Dataview plugin)
@@ -67,17 +64,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Mob.js]]
-- 8 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 12 edges to [[_COMMUNITY_Mob.js]]
+- 7 edges to [[_COMMUNITY_elise-entities.test.js]]
 - 6 edges to [[_COMMUNITY_EntityManager]]
-- 4 edges to [[_COMMUNITY_EntityManager.js]]
-- 2 edges to [[_COMMUNITY_entity.test.js]]
+- 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_buildHeldItem]]
 - 1 edge to [[_COMMUNITY_ai.js]]
-- 1 edge to [[_COMMUNITY_buildGoals]]
+- 1 edge to [[_COMMUNITY_ItemPreview]]
+- 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_PlayerView.js]]
+- 1 edge to [[_COMMUNITY_creatures-inventees.test.js]]
+- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_models.js]]
 
 ## Top bridge nodes
+- [[animateModel()]] - degree 20, connects to 12 communities
 - [[Mob]] - degree 42, connects to 3 communities
-- [[effectiveSkyLight()]] - degree 6, connects to 3 communities
-- [[dot-constructor()_31]] - degree 8, connects to 2 communities
 - [[GoalSelector]] - degree 7, connects to 2 communities
 - [[dot-attach()]] - degree 5, connects to 2 communities
+- [[dot-detach()]] - degree 4, connects to 2 communities

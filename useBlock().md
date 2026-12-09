@@ -2,7 +2,7 @@
 source_file: "src/world/behaviors.js"
 type: "code"
 community: "blockIndex"
-location: "L77"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED

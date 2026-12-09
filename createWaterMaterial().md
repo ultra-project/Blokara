@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/WaterMaterial.js"
 type: "code"
-community: "blockIndex"
+community: "World.js"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/Worldjs
 ---
 
 # createWaterMaterial()
 
 ## Connections
-- [[dot-constructor()_2]] - `calls` [EXTRACTED]
+- [[dot-constructor()_67]] - `calls` [EXTRACTED]
 - [[WaterMaterial.js]] - `contains` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/Worldjs

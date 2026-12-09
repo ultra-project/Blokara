@@ -15,7 +15,7 @@ members: 31
 - [[CAT_COATS]] - code - src/entity/models.js
 - [[DEFS]] - code - src/entity/models.js
 - [[DUCK_PLUMES]] - code - src/entity/models.js
-- [[FACES]] - code - src/entity/models.js
+- [[FACES_1]] - code - src/entity/models.js
 - [[FROG_SKINS]] - code - src/entity/models.js
 - [[HORSE_COATS]] - code - src/entity/models.js
 - [[LLAMA_COATS]] - code - src/entity/models.js
@@ -34,7 +34,7 @@ members: 31
 - [[dragon_obsidienne()]] - code - src/entity/models.js
 - [[dragon_tempete()]] - code - src/entity/models.js
 - [[earOf()]] - code - src/entity/models.js
-- [[hash()_5]] - code - src/entity/models.js
+- [[hash()_4]] - code - src/entity/models.js
 - [[models.js]] - code - src/entity/models.js
 - [[noseOf()]] - code - src/entity/models.js
 - [[orque()]] - code - src/entity/models.js
@@ -52,20 +52,22 @@ SORT file.name ASC
 - 30 edges to [[_COMMUNITY_rgb]]
 - 21 edges to [[_COMMUNITY_mul]]
 - 17 edges to [[_COMMUNITY_headPainter]]
-- 12 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 8 edges to [[_COMMUNITY_Mob.js]]
 - 7 edges to [[_COMMUNITY_momie]]
+- 6 edges to [[_COMMUNITY_elise-entities.test.js]]
 - 4 edges to [[_COMMUNITY_Atlas]]
-- 4 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_entity.test.js]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 1 edge to [[_COMMUNITY_Mob]]
 - 1 edge to [[_COMMUNITY_Blokara]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_portalOpening.js]]
 - 1 edge to [[_COMMUNITY_nature.test.js]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
 - 1 edge to [[_COMMUNITY_buildHeldItem]]
+- 1 edge to [[_COMMUNITY_creatures-inventees.test.js]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 153, connects to 14 communities
+- [[models.js]] - degree 153, connects to 16 communities
 - [[dragonModel()]] - degree 11, connects to 4 communities
 - [[earOf()]] - degree 4, connects to 2 communities
 - [[noseOf()]] - degree 4, connects to 2 communities

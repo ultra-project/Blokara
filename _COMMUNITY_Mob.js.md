@@ -1,16 +1,16 @@
 ---
 type: community
-members: 43
+members: 50
 ---
 
 # Mob.js
 
-**Members:** 43 nodes
+**Members:** 50 nodes
 
 ## Members
 - [[dot-computePath()]] - code - src/entity/Mob.js
+- [[dot-constructor()_34]] - code - src/entity/Mob.js
 - [[ARROW_GRAVITY]] - code - src/entity/Arrow.js
-- [[ARROW_SPEED]] - code - src/entity/Arrow.js
 - [[Arrow.js]] - code - src/entity/Arrow.js
 - [[BOAT_SPEED]] - code - src/entity/Vehicle.js
 - [[BOAT_TURN]] - code - src/entity/Vehicle.js
@@ -18,7 +18,7 @@ members: 43
 - [[CART_MAX]] - code - src/entity/Vehicle.js
 - [[CART_PUSH]] - code - src/entity/Vehicle.js
 - [[COLD_TINT]] - code - src/entity/Mob.js
-- [[DIRS_1]] - code - src/entity/pathfinding.js
+- [[DIRS]] - code - src/entity/pathfinding.js
 - [[DIRS4]] - code - src/entity/blockReader.js
 - [[FIRE_TINT]] - code - src/entity/Mob.js
 - [[FLAME_GEO]] - code - src/entity/Mob.js
@@ -27,13 +27,14 @@ members: 43
 - [[FORWARD]] - code - src/entity/Arrow.js
 - [[FULL]] - code - src/world/behaviors.js
 - [[Fireball.js]] - code - src/entity/Fireball.js
-- [[GROW_TICKS]] - code - src/entity/species.js
 - [[HURT_TINT]] - code - src/entity/Mob.js
 - [[IS_LAVA]] - code - src/entity/blockReader.js
 - [[IS_WATER]] - code - src/entity/blockReader.js
+- [[ItemPreview.js]] - code - src/ui/ItemPreview.js
 - [[LARGE_FIREBALL]] - code - src/entity/Fireball.js
 - [[LAVA]] - code - src/entity/blockReader.js
 - [[LIQUID]] - code - src/entity/blockReader.js
+- [[MIN_Y]] - code - src/world/constants.js
 - [[Mob.js]] - code - src/entity/Mob.js
 - [[PAPER_BALL]] - code - src/entity/Fireball.js
 - [[RAIL_DIRS]] - code - src/entity/Vehicle.js
@@ -43,14 +44,20 @@ members: 43
 - [[TICK]] - code - src/entity/Body.js
 - [[Vehicle.js]] - code - src/entity/Vehicle.js
 - [[WATER]] - code - src/entity/blockReader.js
-- [[aimArrow()]] - code - src/entity/Arrow.js
 - [[blockReader.js]] - code - src/entity/blockReader.js
 - [[blockTop()]] - code - src/entity/blockReader.js
+- [[buildModel()]] - code - src/entity/models.js
 - [[classify()]] - code - src/entity/pathfinding.js
+- [[disposeModel()]] - code - src/entity/models.js
 - [[findPath()]] - code - src/entity/pathfinding.js
 - [[floorOffset()]] - code - src/entity/pathfinding.js
 - [[hit]] - code - src/entity/Body.js
 - [[pathfinding.js]] - code - src/entity/pathfinding.js
+- [[pickVariant()]] - code - src/entity/species.js
+- [[sizesOf()]] - code - src/entity/species.js
+- [[supports()]] - code - src/entity/blockReader.js
+- [[three]] - concept - package.json
+- [[validVariant()]] - code - src/entity/species.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,47 +67,76 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 21 edges to [[_COMMUNITY_EntityManager.js]]
-- 14 edges to [[_COMMUNITY_blockIndex]]
-- 12 edges to [[_COMMUNITY_blocks.js]]
-- 11 edges to [[_COMMUNITY_entity.test.js]]
+- 33 edges to [[_COMMUNITY_EntityManager.js]]
+- 27 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 12 edges to [[_COMMUNITY_Mob]]
+- 12 edges to [[_COMMUNITY_dynamite.test.js]]
+- 12 edges to [[_COMMUNITY_blockIndex]]
+- 11 edges to [[_COMMUNITY_items.js]]
 - 10 edges to [[_COMMUNITY_ai.js]]
-- 9 edges to [[_COMMUNITY_Mob]]
+- 8 edges to [[_COMMUNITY_Fireball]]
+- 8 edges to [[_COMMUNITY_models.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
+- 7 edges to [[_COMMUNITY_creatures-inventees.test.js]]
+- 7 edges to [[_COMMUNITY_behaviors.js]]
 - 6 edges to [[_COMMUNITY_buildGoals]]
-- 4 edges to [[_COMMUNITY_Fireball]]
-- 4 edges to [[_COMMUNITY_survie.test.js]]
-- 4 edges to [[_COMMUNITY_models.js]]
-- 4 edges to [[_COMMUNITY_dynamite.test.js]]
-- 3 edges to [[_COMMUNITY_Goal]]
-- 3 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_Vehicle]]
-- 2 edges to [[_COMMUNITY_BlockReader]]
+- 6 edges to [[_COMMUNITY_buildHeldItem]]
+- 5 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 4 edges to [[_COMMUNITY_BlockReader]]
+- 4 edges to [[_COMMUNITY_blocks.test.js]]
+- 4 edges to [[_COMMUNITY_World.js]]
+- 3 edges to [[_COMMUNITY_dot-tick]]
+- 3 edges to [[_COMMUNITY_ItemPreview]]
+- 3 edges to [[_COMMUNITY_nature.test.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
+- 3 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_Goal]]
 - 2 edges to [[_COMMUNITY_HoverGoal]]
-- 2 edges to [[_COMMUNITY_AvoidPlayerGoal]]
 - 2 edges to [[_COMMUNITY_FugitiveGoal]]
-- 2 edges to [[_COMMUNITY_specials.js]]
+- 2 edges to [[_COMMUNITY_ChaseGoal]]
+- 2 edges to [[_COMMUNITY_PlayerView.js]]
+- 2 edges to [[_COMMUNITY_simulation.js]]
+- 2 edges to [[_COMMUNITY_heldItem.js]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_package.json]]
 - 1 edge to [[_COMMUNITY_LucineGoal]]
+- 1 edge to [[_COMMUNITY_AvoidPlayerGoal]]
 - 1 edge to [[_COMMUNITY_FlyGoal]]
 - 1 edge to [[_COMMUNITY_GoHomeGoal]]
+- 1 edge to [[_COMMUNITY_SlimeGoal]]
 - 1 edge to [[_COMMUNITY_EatGrassGoal]]
 - 1 edge to [[_COMMUNITY_FollowOwnerGoal]]
 - 1 edge to [[_COMMUNITY_FollowPartnerGoal]]
 - 1 edge to [[_COMMUNITY_GhastGoal]]
+- 1 edge to [[_COMMUNITY_SwoopGoal]]
 - 1 edge to [[_COMMUNITY_LookAtPlayerGoal]]
 - 1 edge to [[_COMMUNITY_TemptGoal]]
 - 1 edge to [[_COMMUNITY_BreedGoal]]
 - 1 edge to [[_COMMUNITY_IdleLookGoal]]
+- 1 edge to [[_COMMUNITY_PanicGoal]]
 - 1 edge to [[_COMMUNITY_StriderGoal]]
-- 1 edge to [[_COMMUNITY_WanderGoal]]
-- 1 edge to [[_COMMUNITY_BarterGoal]]
 - 1 edge to [[_COMMUNITY_FollowParentGoal]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_Atlas]]
+- 1 edge to [[_COMMUNITY_PlayerView]]
+- 1 edge to [[_COMMUNITY_obtention.test.js]]
+- 1 edge to [[_COMMUNITY_PostFX]]
+- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
 - 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
+- 1 edge to [[_COMMUNITY_minimap.test.js]]
+- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
+- 1 edge to [[_COMMUNITY_pyramid.js]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_audio.test.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
+- 1 edge to [[_COMMUNITY_bowModel.js]]
+- 1 edge to [[_COMMUNITY_blockDecor.js]]
+- 1 edge to [[_COMMUNITY_DayCycle.js]]
 
 ## Top bridge nodes
-- [[Mob.js]] - degree 74, connects to 29 communities
-- [[blockReader.js]] - degree 34, connects to 9 communities
-- [[Body.js]] - degree 26, connects to 7 communities
-- [[Vehicle.js]] - degree 20, connects to 6 communities
-- [[Arrow.js]] - degree 18, connects to 6 communities
+- [[Mob.js]] - degree 74, connects to 31 communities
+- [[three]] - degree 45, connects to 24 communities
+- [[MIN_Y]] - degree 23, connects to 15 communities
+- [[buildModel()]] - degree 26, connects to 14 communities
+- [[blockReader.js]] - degree 34, connects to 10 communities

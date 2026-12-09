@@ -1,18 +1,18 @@
 ---
-source_file: "tests/pyramides.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "asie.test.js"
-location: "L23"
+community: "blockIndex"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/blockIndex
 ---
 
 # key()
 
 ## Connections
-- [[at()_2]] - `calls` [EXTRACTED]
-- [[pyramides.test.js]] - `contains` [EXTRACTED]
+- [[dot-getBlock()_1]] - `calls` [INFERRED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

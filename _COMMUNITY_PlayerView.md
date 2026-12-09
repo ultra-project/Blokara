@@ -1,15 +1,15 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # PlayerView
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[dot-applyBlastShake()]] - code - src/player/PlayerView.js
-- [[dot-constructor()_63]] - code - src/player/PlayerView.js
+- [[dot-constructor()_59]] - code - src/player/PlayerView.js
 - [[dot-copyWorldLights()]] - code - src/player/PlayerView.js
 - [[dot-cyclePerspective()]] - code - src/player/PlayerView.js
 - [[dot-ensureArrow()]] - code - src/player/PlayerView.js
@@ -19,7 +19,7 @@ members: 26
 - [[dot-placeArm()]] - code - src/player/PlayerView.js
 - [[dot-resize()_1]] - code - src/player/PlayerView.js
 - [[dot-startSwing()]] - code - src/player/PlayerView.js
-- [[dot-update()_20]] - code - src/player/PlayerView.js
+- [[dot-update()_19]] - code - src/player/PlayerView.js
 - [[dot-updateBow1()]] - code - src/player/PlayerView.js
 - [[dot-updateBow3()]] - code - src/player/PlayerView.js
 - [[dot-updateCamera()_1]] - code - src/player/PlayerView.js
@@ -33,6 +33,7 @@ members: 26
 - [[releaseFollow()]] - code - src/player/weaponAnim.js
 - [[smooth()_2]] - code - src/player/PlayerView.js
 - [[stringVibration()]] - code - src/player/weaponAnim.js
+- [[tintArmor()]] - code - src/player/armorModel.js
 - [[tintHeldItem()]] - code - src/player/heldItem.js
 
 ## Live Query (requires Dataview plugin)
@@ -43,19 +44,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_weaponAnim.js]]
-- 8 edges to [[_COMMUNITY_PlayerView.js]]
+- 13 edges to [[_COMMUNITY_weaponAnim.js]]
+- 9 edges to [[_COMMUNITY_PlayerView.js]]
 - 5 edges to [[_COMMUNITY_buildHeldItem]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 1 edge to [[_COMMUNITY_Spring]]
 - 1 edge to [[_COMMUNITY_Quality.js]]
-- 1 edge to [[_COMMUNITY_World]]
+- 1 edge to [[_COMMUNITY_ItemEntity]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_Mob]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_World]]
 
 ## Top bridge nodes
 - [[PlayerView]] - degree 24, connects to 5 communities
-- [[dot-update()_20]] - degree 11, connects to 3 communities
+- [[tintHeldItem()]] - degree 6, connects to 4 communities
+- [[dot-update()_19]] - degree 11, connects to 3 communities
 - [[dot-updateModel()]] - degree 8, connects to 2 communities
 - [[ease()]] - degree 6, connects to 2 communities
-- [[releaseFollow()]] - degree 6, connects to 2 communities
