@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai.js"
 type: "code"
 community: "Mob.js"
-location: "L20"
+location: "L538"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .canContinue()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[SlimeGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

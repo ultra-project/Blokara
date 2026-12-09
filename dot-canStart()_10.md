@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
 community: "Mob.js"
-location: "L181"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .canStart()
 
 ## Connections
-- [[IdleLookGoal]] - `method` [EXTRACTED]
+- [[SniffGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mobjs

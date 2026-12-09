@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "behaviors.js"
-location: "L90"
+community: "blockIndex"
+location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/blockIndex
 ---
 
 # DX
 
 ## Connections
-- [[simulation.js]] - `contains` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -1,20 +1,20 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "ItemEntity.js"
+community: "buildModel"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/buildModel
 ---
 
 # ItemPreview
 
 ## Connections
-- [[dot-clear()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_35]] - `calls` [EXTRACTED]
-- [[dot-constructor()_65]] - `method` [EXTRACTED]
+- [[dot-clear()_4]] - `method` [EXTRACTED]
+- [[dot-constructor()_63]] - `calls` [EXTRACTED]
+- [[dot-constructor()_74]] - `method` [EXTRACTED]
 - [[dot-hide()]] - `method` [EXTRACTED]
 - [[dot-init()]] - `method` [EXTRACTED]
 - [[dot-loop()]] - `method` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[ItemPreview.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/buildModel

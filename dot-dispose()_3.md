@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "ParticleSystem"
-location: "L1687"
+community: "workbenchAnimations.js"
+location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/workbenchAnimationsjs
 ---
 
 # .dispose()
 
 ## Connections
-- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

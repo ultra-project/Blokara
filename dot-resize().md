@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "minimap.test.js"
+community: "WorldMap"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/WorldMap
 ---
 
 # .resize()
 
 ## Connections
-- [[dot-open()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_17]] - `calls` [EXTRACTED]
+- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/WorldMap

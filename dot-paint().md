@@ -16,6 +16,6 @@ tags:
 - [[WaterSim]] - `method` [EXTRACTED]
 - [[clamp01()_3]] - `calls` [EXTRACTED]
 - [[phase()_1]] - `calls` [EXTRACTED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[smooth()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/index.js"
 type: "code"
-community: "crafting.js"
+community: "biomes.test.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/biomestestjs
 ---
 
 # LOOT_TABLES
@@ -21,4 +21,4 @@ tags:
 - [[pyramides.test.js]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/biomestestjs

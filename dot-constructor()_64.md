@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L30"
+community: "Vehicle.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

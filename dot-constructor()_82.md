@@ -1,19 +1,20 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "introWater.js"
-location: "L19"
+community: "Hud.js"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/Hudjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[dot-start()_30]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
+- [[dot-renderHotbar()]] - `calls` [EXTRACTED]
+- [[dot-showItemName()]] - `calls` [EXTRACTED]
+- [[Hud]] - `method` [EXTRACTED]
+- [[bar()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

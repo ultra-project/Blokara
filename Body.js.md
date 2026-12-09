@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Body.js"
 type: "code"
-community: "blockReader.js"
+community: "three"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/three
 ---
 
 # Body.js
@@ -22,7 +22,7 @@ tags:
 - [[LIQUID]] - `imports` [EXTRACTED]
 - [[Mob.js]] - `imports_from` [EXTRACTED]
 - [[PrimedDynamite.js]] - `imports_from` [EXTRACTED]
-- [[SOLID_1]] - `imports` [EXTRACTED]
+- [[SOLID]] - `imports` [EXTRACTED]
 - [[TICK]] - `contains` [EXTRACTED]
 - [[Vehicle.js]] - `imports_from` [EXTRACTED]
 - [[attelage.test.js]] - `imports_from` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/three

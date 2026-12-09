@@ -1,19 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "BlockReader"
-location: "L97"
+community: "NetherGenerator.js"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/NetherGeneratorjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[Effects]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/NetherGeneratorjs

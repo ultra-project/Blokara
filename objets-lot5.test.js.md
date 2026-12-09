@@ -1,12 +1,12 @@
 ---
 source_file: "tests/objets-lot5.test.js"
 type: "code"
-community: "blocks.js"
+community: "objets-lot5.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/objets-lot5testjs
 ---
 
 # objets-lot5.test.js
@@ -28,7 +28,7 @@ tags:
 - [[crafting.js]] - `imports_from` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
-- [[fakePlayer()_3]] - `contains` [EXTRACTED]
+- [[fakePlayer()_1]] - `contains` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[itemUse.js]] - `imports_from` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/objets-lot5testjs

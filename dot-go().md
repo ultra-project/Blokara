@@ -12,8 +12,8 @@ tags:
 # .go()
 
 ## Connections
-- [[dot-start()_22]] - `calls` [EXTRACTED]
-- [[dot-tick()_30]] - `calls` [EXTRACTED]
+- [[dot-start()_14]] - `calls` [EXTRACTED]
+- [[dot-tick()_23]] - `calls` [EXTRACTED]
 - [[GoHomeGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GoHomeGoal

@@ -1,25 +1,25 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "XpOrbs"
+community: "BLOCK"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/XpOrbs
+  - community/BLOCK
 ---
 
 # XpOrbs
 
 ## Connections
 - [[dot-clear()]] - `method` [EXTRACTED]
-- [[dot-constructor()_40]] - `method` [EXTRACTED]
+- [[dot-constructor()_25]] - `method` [EXTRACTED]
 - [[dot-pending()]] - `method` [EXTRACTED]
 - [[dot-remove()]] - `method` [EXTRACTED]
 - [[dot-spawn()]] - `method` [EXTRACTED]
-- [[dot-update()_6]] - `method` [EXTRACTED]
+- [[dot-update()_1]] - `method` [EXTRACTED]
 - [[initSurvival()]] - `calls` [EXTRACTED]
 - [[survival.js]] - `imports` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/XpOrbs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

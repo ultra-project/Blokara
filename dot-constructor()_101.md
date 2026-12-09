@@ -1,17 +1,21 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "ChunkWriter"
-location: "L60"
+community: "PoleSlideFX"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/PoleSlideFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[dot-grab()]] - `calls` [EXTRACTED]
+- [[dot-land()]] - `calls` [EXTRACTED]
+- [[dot-release()_1]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[shadedCube()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

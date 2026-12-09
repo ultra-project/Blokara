@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/warmObjects.js"
 type: "code"
-community: "ItemEntity.js"
+community: "buildModel"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/buildModel
 ---
 
 # warmObjects.js
@@ -23,4 +23,4 @@ tags:
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/buildModel

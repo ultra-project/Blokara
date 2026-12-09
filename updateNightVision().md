@@ -1,18 +1,18 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "main.js"
-location: "L887"
+community: "frame"
+location: "L888"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/frame
 ---
 
 # updateNightVision()
 
 ## Connections
-- [[frame()_2]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/frame

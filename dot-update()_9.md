@@ -1,18 +1,25 @@
 ---
-source_file: "src/audio/AudioEngine.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "audio/index.js"
-location: "L213"
+community: "portalOpening.js"
+location: "L374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/portalOpeningjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-sweep()_1]] - `calls` [INFERRED]
-- [[AudioEngine]] - `method` [EXTRACTED]
+- [[dot-applyShake()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-once()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[dot-updateRings()]] - `calls` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
+- [[openFrame()]] - `calls` [EXTRACTED]
+- [[phase()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

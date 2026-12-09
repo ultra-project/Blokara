@@ -2,7 +2,7 @@
 source_file: "src/render/treeFall.js"
 type: "code"
 community: "TreeFalls"
-location: "L536"
+location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,6 +15,6 @@ tags:
 - [[dot-batch()]] - `calls` [EXTRACTED]
 - [[dot-burst()]] - `calls` [EXTRACTED]
 - [[TreeFalls]] - `method` [EXTRACTED]
-- [[rnd()_4]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TreeFalls

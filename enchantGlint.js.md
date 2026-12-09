@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/enchantGlint.js"
 type: "code"
-community: "ItemEntity.js"
+community: "enchantGlint.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/enchantGlintjs
 ---
 
 # enchantGlint.js
@@ -26,4 +26,4 @@ tags:
 - [[uniforms]] - `contains` [EXTRACTED]
 - [[updateGlint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/enchantGlintjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/shaderGuard.js"
 type: "code"
-community: "ItemEntity.js"
+community: "buildModel"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/buildModel
 ---
 
 # shaderGuard.js
@@ -20,4 +20,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[warmUp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/buildModel

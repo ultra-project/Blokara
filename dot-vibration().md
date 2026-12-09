@@ -12,7 +12,7 @@ tags:
 # .vibration()
 
 ## Connections
-- [[dot-spawn()_2]] - `calls` [INFERRED]
+- [[dot-spawn()_1]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

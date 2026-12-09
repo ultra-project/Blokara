@@ -12,8 +12,8 @@ tags:
 # .renderCursor()
 
 ## Connections
-- [[dot-close()]] - `calls` [EXTRACTED]
-- [[dot-render()]] - `calls` [EXTRACTED]
+- [[dot-close()_3]] - `calls` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
 

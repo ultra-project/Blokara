@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Keybinds]] - `imports` [EXTRACTED]
-- [[STEPS_2]] - `contains` [EXTRACTED]
+- [[STEPS_1]] - `contains` [EXTRACTED]
 - [[Tutorial]] - `contains` [EXTRACTED]
 - [[createRoot()]] - `contains` [EXTRACTED]
 - [[esc()]] - `contains` [EXTRACTED]

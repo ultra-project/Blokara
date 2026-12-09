@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Mob"
-location: "L228"
+community: "Vehicle.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/Vehiclejs
 ---
 
 # .position()
 
 ## Connections
-- [[Mob]] - `method` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

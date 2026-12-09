@@ -15,9 +15,9 @@ members: 28
 - [[dot-_unflood()]] - code - src/world/light.js
 - [[dot-add()_3]] - code - tests/light.test.js
 - [[dot-block()]] - code - tests/light.test.js
-- [[dot-constructor()_97]] - code - src/world/light.js
-- [[dot-constructor()_98]] - code - tests/light.test.js
-- [[dot-getBlock()_1]] - code - tests/light.test.js
+- [[dot-constructor()_94]] - code - src/world/light.js
+- [[dot-constructor()_95]] - code - tests/light.test.js
+- [[dot-getBlock()]] - code - tests/light.test.js
 - [[dot-getBlockLight()]] - code - src/world/light.js
 - [[dot-getBlockLight()_1]] - code - src/world/World.js
 - [[dot-getSkyLight()]] - code - src/world/light.js
@@ -32,8 +32,8 @@ members: 28
 - [[LightEngine]] - code - src/world/light.js
 - [[MiniWorld]] - code - tests/light.test.js
 - [[makeField()]] - code - tests/simulation.test.js
-- [[place()_1]] - code - tests/voltite-machines.test.js
-- [[place()_2]] - code - tests/voltite.test.js
+- [[place()]] - code - tests/voltite-machines.test.js
+- [[place()_1]] - code - tests/voltite.test.js
 - [[stone()]] - code - tests/light.test.js
 - [[tunnelWorld()]] - code - tests/light.test.js
 
@@ -45,14 +45,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_BLOCK]]
 - 10 edges to [[_COMMUNITY_World]]
+- 6 edges to [[_COMMUNITY_constants.js]]
+- 5 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_WorkerPool]]
 - 1 edge to [[_COMMUNITY_Simulation]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 
 ## Top bridge nodes
 - [[dot-setBlock()]] - degree 11, connects to 3 communities
+- [[LightEngine]] - degree 16, connects to 2 communities
+- [[tunnelWorld()]] - degree 5, connects to 2 communities
 - [[dot-setLocal()]] - degree 3, connects to 2 communities
 - [[makeField()]] - degree 3, connects to 2 communities
-- [[LightEngine]] - degree 16, connects to 1 community
-- [[MiniWorld]] - degree 8, connects to 1 community

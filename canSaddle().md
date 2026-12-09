@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/harness.js"
 type: "code"
-community: "three"
+community: "getItem"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/getItem
 ---
 
 # canSaddle()
@@ -18,4 +18,4 @@ tags:
 - [[creatures-lot6c.test.js]] - `imports` [EXTRACTED]
 - [[harness.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/getItem

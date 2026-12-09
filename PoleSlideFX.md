@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-add()_4]] - `method` [EXTRACTED]
 - [[dot-clear()_8]] - `method` [EXTRACTED]
-- [[dot-constructor()_102]] - `method` [EXTRACTED]
+- [[dot-constructor()_101]] - `method` [EXTRACTED]
 - [[dot-contact()]] - `method` [EXTRACTED]
-- [[dot-dispose()_4]] - `method` [EXTRACTED]
+- [[dot-dispose()_5]] - `method` [EXTRACTED]
 - [[dot-frame()_1]] - `method` [EXTRACTED]
 - [[dot-grab()]] - `method` [EXTRACTED]
 - [[dot-groundBelow()]] - `method` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[dot-release()_1]] - `method` [EXTRACTED]
 - [[dot-sliding()]] - `method` [EXTRACTED]
 - [[dot-spark()_1]] - `method` [EXTRACTED]
-- [[dot-update()_24]] - `method` [EXTRACTED]
+- [[dot-update()_27]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[poleSlideFX.js]] - `contains` [EXTRACTED]
 

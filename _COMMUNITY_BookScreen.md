@@ -33,10 +33,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_t]]
-- 3 edges to [[_COMMUNITY_InventoryScreen]]
+- 5 edges to [[_COMMUNITY_events.js]]
+- 4 edges to [[_COMMUNITY_t]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_commands.js]]
 
 ## Top bridge nodes
 - [[BookScreen.js]] - degree 12, connects to 4 communities

@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "XpOrbs"
+community: "BLOCK"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/XpOrbs
+  - community/BLOCK
 ---
 
 # orbTexture()
 
 ## Connections
-- [[dot-constructor()_40]] - `calls` [EXTRACTED]
+- [[dot-constructor()_25]] - `calls` [EXTRACTED]
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/XpOrbs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

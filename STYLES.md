@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/EliseCity.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "hash2D"
-location: "L239"
+community: "portalOpening.js"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/portalOpeningjs
 ---
 
 # STYLES
 
 ## Connections
-- [[EliseCity.js]] - `contains` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

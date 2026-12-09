@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/spawnEggs.js"
 type: "code"
-community: "three"
+community: "getItem"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/getItem
 ---
 
 # EGG_PREFIX
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[spawnEggs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/getItem

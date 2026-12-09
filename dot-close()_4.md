@@ -1,19 +1,18 @@
 ---
-source_file: "src/ui/NameTagEditor.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "t"
-location: "L40"
+community: "workbenchAnimations.js"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/workbenchAnimationsjs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_84]] - `calls` [EXTRACTED]
-- [[dot-onClose()_2]] - `calls` [EXTRACTED]
-- [[NameTagEditor]] - `method` [EXTRACTED]
+- [[dot-start()_28]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

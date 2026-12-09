@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-bindEvents()]] - `calls` [EXTRACTED]
-- [[dot-onChange()]] - `calls` [INFERRED]
+- [[dot-onChange()_1]] - `calls` [INFERRED]
 - [[dot-onHotbarChange()]] - `calls` [EXTRACTED]
 - [[Experience]] - `calls` [EXTRACTED]
 - [[Inventory]] - `calls` [EXTRACTED]

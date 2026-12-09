@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "withState"
+community: "blockIndex"
 location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blockIndex
 ---
 
 # .blob()
@@ -16,4 +16,4 @@ tags:
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Quality.js"
 type: "code"
-community: "Quality.js"
+community: "frame"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/frame
 ---
 
 # QUALITY_IDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Quality.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/frame

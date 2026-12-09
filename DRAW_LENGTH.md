@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/bowModel.js"
 type: "code"
-community: "bowModel.js"
+community: "PlayerView.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bowModeljs
+  - community/PlayerViewjs
 ---
 
 # DRAW_LENGTH
@@ -15,4 +15,4 @@ tags:
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[bowModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bowModeljs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

@@ -1,26 +1,23 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "portal.js"
-location: "L218"
+community: "workbenchAnimations.js"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/workbenchAnimationsjs
 ---
 
 # .start()
 
 ## Connections
-- [[dot-buildVisuals()]] - `calls` [EXTRACTED]
-- [[dot-install()]] - `calls` [EXTRACTED]
-- [[dot-sound()]] - `calls` [EXTRACTED]
-- [[dot-startElise()]] - `calls` [EXTRACTED]
-- [[PortalOpening]] - `method` [EXTRACTED]
-- [[frameBasis()]] - `calls` [EXTRACTED]
-- [[frameRing()]] - `calls` [EXTRACTED]
-- [[ignitionDistances()]] - `calls` [EXTRACTED]
-- [[planeDistance()]] - `calls` [EXTRACTED]
-- [[portalFlameSound()]] - `indirect_call` [INFERRED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-close()_4]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-near()_1]] - `calls` [EXTRACTED]
+- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[hammerFrame()]] - `calls` [EXTRACTED]
+- [[timeline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs

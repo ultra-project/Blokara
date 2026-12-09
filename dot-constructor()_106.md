@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "attelage.js"
-location: "L28"
+community: "BlockAnimations"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagejs
+  - community/BlockAnimations
 ---
 
 # .constructor()
 
 ## Connections
-- [[LeashRenderer]] - `method` [EXTRACTED]
+- [[BlockAnimations]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagejs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".damage"
+community: ".get"
 location: "L1131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/damage
+  - community/get
 ---
 
 # .die()
 
 ## Connections
-- [[dot-damage()]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [EXTRACTED]
 - [[dot-dismount()]] - `calls` [EXTRACTED]
 - [[dot-onDeath()_1]] - `calls` [EXTRACTED]
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[dot-updateVitals()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/damage
+#graphify/code #graphify/EXTRACTED #community/get

@@ -12,7 +12,7 @@ tags:
 # .clear()
 
 ## Connections
-- [[dot-dispose()_4]] - `calls` [EXTRACTED]
+- [[dot-dispose()_5]] - `calls` [EXTRACTED]
 - [[PoleSlideFX]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PoleSlideFX

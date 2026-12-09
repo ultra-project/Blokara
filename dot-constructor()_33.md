@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/world/WorkerPool.js"
 type: "code"
-community: "particles.js"
-location: "L23"
+community: "WorkerPool"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/particlesjs
+  - community/WorkerPool
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[dot-onResult()]] - `calls` [EXTRACTED]
+- [[WorkerPool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/particlesjs
+#graphify/code #graphify/EXTRACTED #community/WorkerPool

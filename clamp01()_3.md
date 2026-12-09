@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[dot-step()_6]] - `calls` [EXTRACTED]
 - [[easeInOut()_1]] - `calls` [EXTRACTED]
 - [[introWater.js]] - `contains` [EXTRACTED]
 - [[phase()_1]] - `calls` [EXTRACTED]
-- [[smooth()_1]] - `calls` [EXTRACTED]
+- [[smooth()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

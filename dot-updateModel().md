@@ -1,18 +1,18 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: ".updateHand"
+community: "PlayerView"
 location: "L550"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateHand
+  - community/PlayerView
 ---
 
 # .updateModel()
 
 ## Connections
-- [[dot-update()_36]] - `calls` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [EXTRACTED]
 - [[dot-updateBow3()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[animateModel()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[tintArmor()]] - `calls` [EXTRACTED]
 - [[tintHeldItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateHand
+#graphify/code #graphify/EXTRACTED #community/PlayerView

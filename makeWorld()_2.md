@@ -1,17 +1,17 @@
 ---
-source_file: "tests/rampes.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "blocks.js"
-location: "L24"
+community: "elise-entities.test.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/elise-entitiestestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[rampes.test.js]] - `contains` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

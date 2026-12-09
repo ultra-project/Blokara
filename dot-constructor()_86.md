@@ -1,21 +1,18 @@
 ---
-source_file: "src/ui/TradeScreen.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "t"
-location: "L66"
+community: "explosionFX.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/explosionFXjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_6]] - `calls` [EXTRACTED]
-- [[TradeScreen]] - `method` [EXTRACTED]
-- [[parchmentTexture()]] - `calls` [EXTRACTED]
-- [[plankTexture()]] - `calls` [EXTRACTED]
-- [[t()]] - `calls` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

@@ -1,23 +1,19 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L322"
+community: "frame"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/frame
 ---
 
 # .step()
 
 ## Connections
-- [[dot-finish()_5]] - `calls` [EXTRACTED]
-- [[dot-hit()_1]] - `calls` [EXTRACTED]
-- [[dot-pop()]] - `calls` [EXTRACTED]
-- [[dot-pose()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_35]] - `calls` [EXTRACTED]
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
-- [[hammerAngle()]] - `calls` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[dot-tick()_46]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/frame

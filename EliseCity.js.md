@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseCity.js"
 type: "code"
-community: "hash2D"
+community: "EliseGenerator.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/EliseGeneratorjs
 ---
 
 # EliseCity.js
@@ -23,7 +23,7 @@ tags:
 - [[GLASS]] - `contains` [EXTRACTED]
 - [[HOUSES]] - `contains` [EXTRACTED]
 - [[ROAD]] - `contains` [EXTRACTED]
-- [[STYLES]] - `contains` [EXTRACTED]
+- [[STYLES_1]] - `contains` [EXTRACTED]
 - [[WALK]] - `contains` [EXTRACTED]
 - [[blockColumn()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[towerPlot()]] - `contains` [EXTRACTED]
 - [[tree()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs

@@ -9,7 +9,7 @@ members: 16
 
 ## Members
 - [[dot-chunkKey()]] - code - src/storage/WorldStorage.js
-- [[dot-constructor()_122]] - code - src/storage/WorldStorage.js
+- [[dot-constructor()_123]] - code - src/storage/WorldStorage.js
 - [[dot-deleteWorld()]] - code - src/storage/WorldStorage.js
 - [[dot-listChunks()]] - code - src/storage/WorldStorage.js
 - [[dot-listWorlds()]] - code - src/storage/WorldStorage.js
@@ -33,7 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_world.test.js]]
+- 5 edges to [[_COMMUNITY_constants.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_Menus.js]]
 

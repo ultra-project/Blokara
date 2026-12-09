@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "blockReader.js"
-location: "L32"
+community: "Vehicle.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

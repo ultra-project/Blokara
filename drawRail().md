@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-set()_6]] - `calls` [INFERRED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[sh()_1]] - `calls` [EXTRACTED]
+- [[sh()]] - `calls` [EXTRACTED]
 - [[spritePixels()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/spritePixels

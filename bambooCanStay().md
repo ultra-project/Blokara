@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "behaviors.js"
+community: "simulation-hooks.js"
 location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/simulation-hooksjs
 ---
 
 # bambooCanStay()
@@ -15,4 +15,4 @@ tags:
 - [[keyAt()]] - `calls` [EXTRACTED]
 - [[simulation-hooks.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "BlockReader"
+community: "explosionFX.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/explosionFXjs
 ---
 
 # explosionFX.js
@@ -20,10 +20,10 @@ tags:
 - [[dynamite.test.js]] - `imports_from` [EXTRACTED]
 - [[effects.js]] - `imports_from` [EXTRACTED]
 - [[fireColor()]] - `contains` [EXTRACTED]
-- [[lerp()]] - `contains` [EXTRACTED]
-- [[rnd()_2]] - `contains` [EXTRACTED]
+- [[lerp()_1]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 - [[shadedCube()]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[voxelScale()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/explosionFXjs

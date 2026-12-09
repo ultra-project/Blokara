@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "blockDecor.js"
-location: "L116"
+community: "AvoidPlayerGoal"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockDecorjs
+  - community/AvoidPlayerGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[PanicGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockDecorjs
+#graphify/code #graphify/EXTRACTED #community/AvoidPlayerGoal

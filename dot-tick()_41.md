@@ -1,17 +1,22 @@
 ---
-source_file: "src/entity/ItemEntity.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "ItemEntity.js"
-location: "L69"
+community: "Player.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemEntityjs
+  - community/Playerjs
 ---
 
 # .tick()
 
 ## Connections
-- [[ItemEntity]] - `method` [EXTRACTED]
+- [[dot-addExhaustion()]] - `calls` [EXTRACTED]
+- [[dot-damage()_2]] - `calls` [EXTRACTED]
+- [[dot-hasEffect()]] - `calls` [EXTRACTED]
+- [[dot-heal()]] - `calls` [EXTRACTED]
+- [[dot-updateVitals()]] - `calls` [INFERRED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemEntityjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

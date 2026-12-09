@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-constructor()_81]] - `calls` [EXTRACTED]
 - [[Menus.js]] - `contains` [EXTRACTED]
-- [[escapeHtml()_1]] - `calls` [EXTRACTED]
+- [[escapeHtml()_2]] - `calls` [EXTRACTED]
 - [[groups()]] - `calls` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 

@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "Vehicle.js"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/Vehiclejs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[dot-detonate()]] - `calls` [EXTRACTED]
+- [[dot-tick()_45]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

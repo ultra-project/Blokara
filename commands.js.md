@@ -1,22 +1,22 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "asie.test.js"
+community: "commands.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/asietestjs
+  - community/commandsjs
 ---
 
 # commands.js
 
 ## Connections
-- [[ALIASES]] - `contains` [EXTRACTED]
+- [[ALIASES_1]] - `contains` [EXTRACTED]
 - [[COMMANDS]] - `contains` [EXTRACTED]
 - [[Chat.js]] - `imports_from` [EXTRACTED]
 - [[CommandError]] - `contains` [EXTRACTED]
-- [[DIFFICULTIES]] - `contains` [EXTRACTED]
+- [[DIFFICULTIES_1]] - `contains` [EXTRACTED]
 - [[DIFF_ALIASES]] - `contains` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[runCommand()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/asietestjs
+#graphify/code #graphify/EXTRACTED #community/commandsjs

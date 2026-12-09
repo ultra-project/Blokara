@@ -1,18 +1,21 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "withState"
-location: "L15"
+community: "portalOpening.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/portalOpeningjs
 ---
 
 # smooth()
 
 ## Connections
-- [[cavernBoost()]] - `calls` [EXTRACTED]
-- [[water.js]] - `contains` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

@@ -1,21 +1,17 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "obtention.test.js"
-location: "L163"
+community: "PlayerView.js"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/PlayerViewjs
 ---
 
 # .step()
 
 ## Connections
-- [[dot-update()_15]] - `calls` [EXTRACTED]
-- [[Fishing]] - `method` [EXTRACTED]
-- [[biteDelay()]] - `calls` [EXTRACTED]
-- [[isSolid()]] - `calls` [EXTRACTED]
-- [[isWaterNum()]] - `calls` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/PlayerViewjs

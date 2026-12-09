@@ -1,8 +1,8 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
 community: "Vehicle.js"
-location: "L369"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,7 @@ tags:
 # .attach()
 
 ## Connections
-- [[dot-spawnVehicle()]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[dot-primeDynamite()]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Vehiclejs

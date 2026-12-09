@@ -12,7 +12,7 @@ tags:
 # .pickIdle()
 
 ## Connections
-- [[dot-tick()_19]] - `calls` [EXTRACTED]
+- [[dot-tick()_13]] - `calls` [EXTRACTED]
 - [[PaperGoal]] - `method` [EXTRACTED]
 - [[airBox()]] - `calls` [EXTRACTED]
 - [[floorBelow()]] - `calls` [EXTRACTED]

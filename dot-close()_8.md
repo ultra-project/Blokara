@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/chestAnimations.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "ChestAnimations"
-location: "L295"
+community: "t"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChestAnimations
+  - community/t
 ---
 
 # .close()
 
 ## Connections
-- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[dot-constructor()_104]] - `calls` [EXTRACTED]
+- [[dot-onClose()_4]] - `calls` [EXTRACTED]
+- [[dot-trade()]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChestAnimations
+#graphify/code #graphify/EXTRACTED #community/t

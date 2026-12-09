@@ -1,18 +1,18 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # buildChunkMesh
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[at()_3]] - code - src/world/mesher.js
+- [[at()]] - code - src/world/mesher.js
 - [[buildChunkMesh()]] - code - src/world/mesher.js
 - [[buildTreeMesh()]] - code - src/render/treeFall.js
 - [[cornerLight()]] - code - src/world/mesher.js
-- [[lightAt()_2]] - code - src/world/mesher.js
+- [[lightAt()]] - code - src/world/mesher.js
 - [[liquidCorner()]] - code - src/world/mesher.js
 - [[makeBuffer()]] - code - src/world/mesher.js
 - [[meshOf()]] - code - tests/blocks.test.js
@@ -23,7 +23,6 @@ members: 17
 - [[pushBox()]] - code - src/world/mesher.js
 - [[pushLiquid()]] - code - src/world/mesher.js
 - [[setChestOpenMeshing()]] - code - src/world/mesher.js
-- [[terrainGeometry()]] - code - src/player/heldItem.js
 - [[toTyped()]] - code - src/world/mesher.js
 
 ## Live Query (requires Dataview plugin)
@@ -35,20 +34,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 17 edges to [[_COMMUNITY_mesher.js]]
-- 17 edges to [[_COMMUNITY_BLOCK]]
-- 5 edges to [[_COMMUNITY_chestAnimations.js]]
+- 9 edges to [[_COMMUNITY_chestAnimations.js]]
+- 7 edges to [[_COMMUNITY_constants.js]]
+- 6 edges to [[_COMMUNITY_workbenchAnimations.js]]
 - 4 edges to [[_COMMUNITY_heldItem.js]]
-- 4 edges to [[_COMMUNITY_workbenchAnimations.js]]
-- 4 edges to [[_COMMUNITY_treeFall.js]]
-- 2 edges to [[_COMMUNITY_TreeFalls]]
-- 1 edge to [[_COMMUNITY_hash2D]]
+- 3 edges to [[_COMMUNITY_treeFall.js]]
+- 3 edges to [[_COMMUNITY_blockIndex]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_TreeFalls]]
 - 1 edge to [[_COMMUNITY_World]]
-- 1 edge to [[_COMMUNITY_world.test.js]]
 - 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
 
 ## Top bridge nodes
+- [[paddedIndex()]] - degree 23, connects to 10 communities
 - [[buildChunkMesh()]] - degree 28, connects to 8 communities
-- [[paddedIndex()]] - degree 23, connects to 8 communities
-- [[terrainGeometry()]] - degree 6, connects to 3 communities
-- [[setChestOpenMeshing()]] - degree 5, connects to 3 communities
+- [[setChestOpenMeshing()]] - degree 5, connects to 2 communities
 - [[buildTreeMesh()]] - degree 4, connects to 2 communities
+- [[at()]] - degree 9, connects to 1 community

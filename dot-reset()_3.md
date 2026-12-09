@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/Quality.js"
 type: "code"
-community: "Quality.js"
+community: "frame"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/frame
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-constructor()_108]] - `calls` [EXTRACTED]
-- [[dot-step()_6]] - `calls` [EXTRACTED]
+- [[dot-constructor()_99]] - `calls` [EXTRACTED]
+- [[dot-step()_7]] - `calls` [EXTRACTED]
 - [[QualityGovernor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/frame

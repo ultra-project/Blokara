@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/Quality.js"
 type: "code"
-community: "Quality.js"
+community: "frame"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/frame
 ---
 
 # detectLevel()
@@ -16,4 +16,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[quality.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/frame

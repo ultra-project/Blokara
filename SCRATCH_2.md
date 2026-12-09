@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/world/features/treePlacement.js"
 type: "code"
-community: "withState"
-location: "L191"
+community: "biomes.test.js"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/biomestestjs
 ---
 
 # SCRATCH
 
 ## Connections
-- [[water.js]] - `contains` [EXTRACTED]
+- [[treePlacement.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/biomestestjs

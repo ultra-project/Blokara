@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: ".updateHand"
+community: "PlayerView"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateHand
+  - community/PlayerView
 ---
 
 # rummageGrab()
@@ -18,4 +18,4 @@ tags:
 - [[PlayerView.js]] - `contains` [EXTRACTED]
 - [[coffres.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateHand
+#graphify/code #graphify/EXTRACTED #community/PlayerView

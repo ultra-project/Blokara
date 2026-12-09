@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/workbenchAnimations.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "WorkbenchAnimations"
-location: "L162"
+community: "BlockReader"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkbenchAnimations
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorkbenchAnimations]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkbenchAnimations
+#graphify/code #graphify/EXTRACTED #community/BlockReader

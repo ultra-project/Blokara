@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerView.js"
 type: "code"
-community: ".updateHand"
+community: "PlayerView"
 location: "L894"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateHand
+  - community/PlayerView
 ---
 
 # .copyWorldLights()
@@ -17,4 +17,4 @@ tags:
 - [[dot-updateHand()]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateHand
+#graphify/code #graphify/EXTRACTED #community/PlayerView

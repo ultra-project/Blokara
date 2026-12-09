@@ -12,7 +12,7 @@ tags:
 # .detach()
 
 ## Connections
-- [[dot-clear()_1]] - `calls` [INFERRED]
+- [[dot-clear()_2]] - `calls` [INFERRED]
 - [[Vehicle]] - `method` [EXTRACTED]
 - [[disposeModel()]] - `calls` [EXTRACTED]
 

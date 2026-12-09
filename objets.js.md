@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "blocks.js"
+community: "objets-lot5.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/objets-lot5testjs
 ---
 
 # objets.js
@@ -38,4 +38,4 @@ tags:
 - [[saveByTalisman()]] - `indirect_call` [INFERRED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/objets-lot5testjs

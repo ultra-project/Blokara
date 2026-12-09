@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "Player.js"
+community: "enchanting.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/enchantingjs
 ---
 
 # isEnchantable()
@@ -19,4 +19,4 @@ tags:
 - [[enchantOffers()]] - `calls` [EXTRACTED]
 - [[enchanting.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/enchantingjs

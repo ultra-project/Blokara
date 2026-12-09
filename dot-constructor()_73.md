@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/Chunk.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "World"
-location: "L11"
+community: "buildModel"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/buildModel
 ---
 
 # .constructor()
 
 ## Connections
-- [[Chunk]] - `method` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/buildModel

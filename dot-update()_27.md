@@ -1,29 +1,22 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/poleSlideFX.js"
 type: "code"
-community: "ambience.js"
-location: "L231"
+community: "PoleSlideFX"
+location: "L326"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/ambiencejs
+  - graphify/EXTRACTED
+  - community/PoleSlideFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[fireSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_4]] - `calls` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-move()_1]] - `calls` [EXTRACTED]
+- [[dot-sliding()]] - `calls` [EXTRACTED]
+- [[PoleSlideFX]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
+- [[heatColor()]] - `calls` [EXTRACTED]
+- [[lerp()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ambiencejs
+#graphify/code #graphify/EXTRACTED #community/PoleSlideFX

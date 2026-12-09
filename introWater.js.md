@@ -29,6 +29,6 @@ tags:
 - [[intro.test.js]] - `imports_from` [EXTRACTED]
 - [[phase()_1]] - `contains` [EXTRACTED]
 - [[rng()_1]] - `contains` [EXTRACTED]
-- [[smooth()_1]] - `contains` [EXTRACTED]
+- [[smooth()_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

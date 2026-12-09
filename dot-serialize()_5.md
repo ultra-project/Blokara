@@ -1,20 +1,18 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: ".serialize"
-location: "L1169"
+community: "enchantGlint.js"
+location: "L134"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/serialize
+  - graphify/EXTRACTED
+  - community/enchantGlintjs
 ---
 
 # .serialize()
 
 ## Connections
-- [[dot-serialize()_4]] - `calls` [INFERRED]
-- [[dot-serialize()_6]] - `calls` [INFERRED]
-- [[dot-serialize()_3]] - `calls` [INFERRED]
-- [[Player]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[round2()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/serialize
+#graphify/code #graphify/EXTRACTED #community/enchantGlintjs

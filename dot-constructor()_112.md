@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L6"
+community: "particles.js"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/particlesjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

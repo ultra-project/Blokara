@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/treeFall.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "TreeFalls"
-location: "L193"
+community: "EntityManager"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TreeFalls
+  - community/EntityManager
 ---
 
 # .count()
 
 ## Connections
-- [[TreeFalls]] - `method` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TreeFalls
+#graphify/code #graphify/EXTRACTED #community/EntityManager

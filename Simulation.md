@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-areaReady()]] - `method` [EXTRACTED]
-- [[dot-constructor()_77]] - `calls` [EXTRACTED]
-- [[dot-constructor()_89]] - `method` [EXTRACTED]
+- [[dot-constructor()_34]] - `calls` [EXTRACTED]
+- [[dot-constructor()_90]] - `method` [EXTRACTED]
 - [[dot-destroyBlock()]] - `method` [EXTRACTED]
 - [[dot-flowCosts()]] - `method` [EXTRACTED]
-- [[dot-get()_5]] - `method` [EXTRACTED]
+- [[dot-get()_4]] - `method` [EXTRACTED]
 - [[dot-gravityTick()]] - `method` [EXTRACTED]
 - [[dot-invalidateCache()]] - `method` [EXTRACTED]
 - [[dot-lavaRate()]] - `method` [EXTRACTED]
@@ -37,10 +37,10 @@ tags:
 - [[dot-runRandom()]] - `method` [EXTRACTED]
 - [[dot-runScheduled()]] - `method` [EXTRACTED]
 - [[dot-scheduleTick()]] - `method` [EXTRACTED]
-- [[dot-serialize()_9]] - `method` [EXTRACTED]
+- [[dot-serialize()_4]] - `method` [EXTRACTED]
 - [[dot-slope()]] - `method` [EXTRACTED]
-- [[dot-tick()_47]] - `method` [EXTRACTED]
-- [[dot-update()_19]] - `method` [EXTRACTED]
+- [[dot-tick()_44]] - `method` [EXTRACTED]
+- [[dot-update()_23]] - `method` [EXTRACTED]
 - [[World.js]] - `imports` [EXTRACTED]
 - [[simulation.js]] - `contains` [EXTRACTED]
 

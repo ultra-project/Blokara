@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/items/icons.js"
 type: "code"
-community: "ambience.js"
-location: "L146"
+community: "spritePixels"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ambiencejs
+  - community/spritePixels
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[Px]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ambiencejs
+#graphify/code #graphify/EXTRACTED #community/spritePixels

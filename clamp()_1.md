@@ -16,6 +16,6 @@ tags:
 - [[flowerSprites.js]] - `contains` [EXTRACTED]
 - [[mix()_2]] - `calls` [EXTRACTED]
 - [[petal()]] - `calls` [EXTRACTED]
-- [[sh()]] - `calls` [EXTRACTED]
+- [[sh()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/flowerSpritesjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/enchantFX.js"
 type: "code"
-community: "Player.js"
+community: "enchantFX.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/enchantFXjs
 ---
 
 # build()
@@ -16,7 +16,7 @@ tags:
 - [[enchantBurstUI()]] - `calls` [EXTRACTED]
 - [[enchantFX.js]] - `contains` [EXTRACTED]
 - [[offerRunes()]] - `calls` [EXTRACTED]
-- [[rng()_3]] - `calls` [EXTRACTED]
+- [[rng()]] - `calls` [EXTRACTED]
 - [[runeSheetURL()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/enchantFXjs

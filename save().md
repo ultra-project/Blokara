@@ -12,8 +12,8 @@ tags:
 # save()
 
 ## Connections
-- [[dot-serialize()_1]] - `calls` [INFERRED]
-- [[frame()_2]] - `calls` [EXTRACTED]
+- [[dot-serialize()_2]] - `calls` [INFERRED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[openWorld()]] - `calls` [EXTRACTED]
 - [[quitToTitle()]] - `calls` [EXTRACTED]

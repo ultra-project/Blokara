@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "ChunkWriter"
-location: "L19"
+community: "frame"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/frame
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[levelIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/frame

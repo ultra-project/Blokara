@@ -1,19 +1,18 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # trees.js
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
 - [[DIRS4_1]] - code - src/world/features/trees.js
 - [[DIRS8]] - code - src/world/features/trees.js
-- [[MAX_TREE_RADIUS]] - code - src/world/features/trees.js
 - [[NESTS]] - code - src/world/features/trees.js
 - [[POPLAR_LEAVES]] - code - src/world/features/trees.js
-- [[SOFT]] - code - src/world/features/trees.js
+- [[SOFT_2]] - code - src/world/features/trees.js
 - [[VINES]] - code - src/world/features/trees.js
 - [[WOOD_1]] - code - src/world/features/trees.js
 - [[acacia()]] - code - src/world/features/trees.js
@@ -55,11 +54,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_nature.test.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
 - 5 edges to [[_COMMUNITY_withState]]
-- 3 edges to [[_COMMUNITY_BLOCK]]
-- 1 edge to [[_COMMUNITY_asie.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 5 edges to [[_COMMUNITY_biomes.test.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
 - 1 edge to [[_COMMUNITY_citadelle.js]]
 
 ## Top bridge nodes

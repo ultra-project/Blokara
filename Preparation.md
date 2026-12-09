@@ -12,8 +12,8 @@ tags:
 # Preparation
 
 ## Connections
-- [[dot-add()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_51]] - `method` [EXTRACTED]
+- [[dot-add()]] - `method` [EXTRACTED]
+- [[dot-constructor()_47]] - `method` [EXTRACTED]
 - [[dot-finished()]] - `method` [EXTRACTED]
 - [[dot-progress()]] - `method` [EXTRACTED]
 - [[dot-pump()_1]] - `method` [EXTRACTED]

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[run]] - `contains` [EXTRACTED]
 - [[tests]] - `contains` [EXTRACTED]
-- [[uses_1]] - `contains` [EXTRACTED]
+- [[uses]] - `contains` [EXTRACTED]
 - [[with]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

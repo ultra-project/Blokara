@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[Preparation]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[frame()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Preparation

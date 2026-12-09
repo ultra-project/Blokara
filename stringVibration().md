@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/weaponAnim.js"
 type: "code"
-community: ".updateHand"
+community: "PlayerView"
 location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateHand
+  - community/PlayerView
 ---
 
 # stringVibration()
@@ -18,4 +18,4 @@ tags:
 - [[weaponAnim.js]] - `contains` [EXTRACTED]
 - [[weaponAnim.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateHand
+#graphify/code #graphify/EXTRACTED #community/PlayerView

@@ -12,8 +12,8 @@ tags:
 # .far()
 
 ## Connections
-- [[dot-canContinue()_22]] - `calls` [EXTRACTED]
-- [[dot-canStart()_27]] - `calls` [EXTRACTED]
+- [[dot-canContinue()_15]] - `calls` [EXTRACTED]
+- [[dot-canStart()_19]] - `calls` [EXTRACTED]
 - [[FollowPartnerGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal

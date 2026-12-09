@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "three"
+community: "buildModel"
 location: "L4481"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/three
+  - community/buildModel
 ---
 
 # buildModel()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[dot-attach()_3]] - `calls` [EXTRACTED]
 - [[dot-attach()_4]] - `calls` [EXTRACTED]
+- [[dot-attach()]] - `calls` [EXTRACTED]
 - [[dot-attach()_2]] - `calls` [EXTRACTED]
-- [[dot-attach()_1]] - `calls` [EXTRACTED]
-- [[dot-constructor()_123]] - `calls` [EXTRACTED]
-- [[dot-constructor()_64]] - `calls` [EXTRACTED]
+- [[dot-constructor()_93]] - `calls` [EXTRACTED]
+- [[dot-constructor()_73]] - `calls` [EXTRACTED]
 - [[dot-prepare()_1]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[Arrow.js]] - `imports` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[transport.test.js]] - `imports` [EXTRACTED]
 - [[warmObjects.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/three
+#graphify/code #graphify/EXTRACTED #community/buildModel

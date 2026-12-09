@@ -1,18 +1,18 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/creatures-inventees.test.js"
 type: "code"
-community: "EntityManager"
-location: "L59"
+community: "elise-entities.test.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/elise-entitiestestjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_31]] - `calls` [INFERRED]
-- [[attelage.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_45]] - `calls` [INFERRED]
+- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

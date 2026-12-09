@@ -1,40 +1,35 @@
 ---
 type: community
-members: 58
+members: 51
 ---
 
 # crafting.js
 
-**Members:** 58 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[DISCS]] - code - tests/disques.test.js
-- [[LOOT_TABLES]] - code - src/world/structures/index.js
-- [[NEW]] - code - tests/objets.test.js
+- [[BRIGHT_1]] - code - tests/elise-defis.test.js
+- [[RECIPES]] - code - src/gameplay/crafting.js
 - [[TIER_LEVEL]] - code - src/gameplay/crafting.js
+- [[Vitals.js]] - code - src/player/Vitals.js
 - [[blockDrops()]] - code - src/gameplay/crafting.js
 - [[breakTime()]] - code - src/gameplay/crafting.js
 - [[canHarvest()]] - code - src/gameplay/crafting.js
 - [[crafting.js]] - code - src/gameplay/crafting.js
-- [[disques.test.js]] - code - tests/disques.test.js
-- [[fakeWorld()_3]] - code - tests/nether.test.js
+- [[elise-defis.test.js]] - code - tests/elise-defis.test.js
 - [[findRecipe()]] - code - src/gameplay/crafting.js
-- [[fuelValue()]] - code - src/gameplay/crafting.js
-- [[g()_1]] - code - tests/objets.test.js
-- [[g3()]] - code - tests/gameplay.test.js
-- [[g3()_1]] - code - tests/nether.test.js
+- [[g3()_1]] - code - tests/gameplay.test.js
 - [[gameplay.test.js]] - code - tests/gameplay.test.js
-- [[gen_1]] - code - tests/nether.test.js
 - [[harvestDrops()]] - code - src/gameplay/crafting.js
-- [[insertSlots()]] - code - src/gameplay/voltite-machines.js
-- [[loot]] - code - src/gameplay/crafting.js
+- [[listen()_3]] - code - tests/elise-defis.test.js
+- [[loot_1]] - code - src/gameplay/crafting.js
+- [[makeManager()_5]] - code - tests/elise-defis.test.js
+- [[makeWorld()_5]] - code - tests/elise-defis.test.js
 - [[matches()]] - code - src/gameplay/crafting.js
-- [[nether.test.js]] - code - tests/nether.test.js
-- [[objets.test.js]] - code - tests/objets.test.js
+- [[seeded()_6]] - code - tests/elise-defis.test.js
 - [[set()]] - code - tests/gameplay.test.js
 - [[setMode()]] - code - tests/gameplay.test.js
 - [[shapedMatch()]] - code - src/gameplay/crafting.js
-- [[smeltResult()]] - code - src/gameplay/crafting.js
 - [[src_data_loot]] - concept
 - [[src_data_loot_blocs]] - concept
 - [[src_data_loot_construction]] - concept
@@ -50,7 +45,6 @@ members: 58
 - [[src_data_recipes_bois]] - concept
 - [[src_data_recipes_construction]] - concept
 - [[src_data_recipes_creatures]] - concept
-- [[src_data_recipes_deco]] - concept
 - [[src_data_recipes_elise]] - concept
 - [[src_data_recipes_equipement]] - concept
 - [[src_data_recipes_fonctionnels]] - concept
@@ -63,8 +57,7 @@ members: 58
 - [[src_data_recipes_transport]] - concept
 - [[src_data_recipes_vegetation]] - concept
 - [[src_data_recipes_voltite]] - concept
-- [[tickFurnace()]] - code - src/gameplay/BlockEntities.js
-- [[ticks()_1]] - code - tests/gameplay.test.js
+- [[ticks()]] - code - tests/gameplay.test.js
 - [[trim()]] - code - src/gameplay/crafting.js
 
 ## Live Query (requires Dataview plugin)
@@ -75,37 +68,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_BLOCK]]
-- 40 edges to [[_COMMUNITY_Player.js]]
-- 19 edges to [[_COMMUNITY_getItem]]
-- 12 edges to [[_COMMUNITY_behaviors.js]]
-- 11 edges to [[_COMMUNITY_blocks.js]]
-- 9 edges to [[_COMMUNITY_InventoryScreen]]
-- 8 edges to [[_COMMUNITY_asie.test.js]]
-- 8 edges to [[_COMMUNITY_three]]
+- 30 edges to [[_COMMUNITY_getItem]]
+- 18 edges to [[_COMMUNITY_Player.js]]
+- 15 edges to [[_COMMUNITY_fonctionnels.test.js]]
+- 13 edges to [[_COMMUNITY_BLOCK]]
+- 9 edges to [[_COMMUNITY_behaviors.js]]
+- 8 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 8 edges to [[_COMMUNITY_blocks.js]]
+- 7 edges to [[_COMMUNITY_simulation-hooks.js]]
+- 7 edges to [[_COMMUNITY_events.js]]
 - 7 edges to [[_COMMUNITY_obtention.test.js]]
-- 6 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 5 edges to [[_COMMUNITY_nature.test.js]]
-- 5 edges to [[_COMMUNITY_voltite-machines.js]]
-- 4 edges to [[_COMMUNITY_NetherGenerator.js]]
+- 6 edges to [[_COMMUNITY_EntityManager]]
+- 6 edges to [[_COMMUNITY_blocs.test.js]]
+- 6 edges to [[_COMMUNITY_InventoryScreen.js]]
+- 4 edges to [[_COMMUNITY_blocks-behaviors.js]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
+- 4 edges to [[_COMMUNITY_InventoryScreen]]
+- 4 edges to [[_COMMUNITY_Hud.js]]
 - 3 edges to [[_COMMUNITY_voltite.js]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 3 edges to [[_COMMUNITY_objets-lot5.test.js]]
 - 3 edges to [[_COMMUNITY_treeFall.js]]
-- 3 edges to [[_COMMUNITY_offline.js]]
-- 2 edges to [[_COMMUNITY_NetherGenerator]]
-- 2 edges to [[_COMMUNITY_Vitals]]
-- 2 edges to [[_COMMUNITY_isLiquid]]
-- 2 edges to [[_COMMUNITY_fonctionnels.js]]
-- 2 edges to [[_COMMUNITY_withState]]
-- 2 edges to [[_COMMUNITY_structuresindex.js]]
-- 2 edges to [[_COMMUNITY_Hud.js]]
-- 2 edges to [[_COMMUNITY_citadelle.js]]
-- 1 edge to [[_COMMUNITY_EntityManager]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_commands.js]]
+- 3 edges to [[_COMMUNITY_constants.js]]
+- 3 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 3 edges to [[_COMMUNITY_three]]
+- 2 edges to [[_COMMUNITY_EliseGenerator]]
+- 2 edges to [[_COMMUNITY_attelage.test.js]]
+- 2 edges to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_voltite-machines.js]]
 
 ## Top bridge nodes
-- [[crafting.js]] - degree 89, connects to 16 communities
-- [[nether.test.js]] - degree 34, connects to 10 communities
-- [[blockDrops()]] - degree 23, connects to 10 communities
-- [[findRecipe()]] - degree 30, connects to 8 communities
+- [[crafting.js]] - degree 89, connects to 20 communities
+- [[elise-defis.test.js]] - degree 50, connects to 15 communities
+- [[findRecipe()]] - degree 30, connects to 13 communities
+- [[blockDrops()]] - degree 23, connects to 11 communities
 - [[gameplay.test.js]] - degree 32, connects to 7 communities

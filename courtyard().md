@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseCity.js"
 type: "code"
-community: "hash2D"
+community: "EliseGenerator.js"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/EliseGeneratorjs
 ---
 
 # courtyard()
@@ -17,4 +17,4 @@ tags:
 - [[haussmann()]] - `calls` [EXTRACTED]
 - [[tree()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs

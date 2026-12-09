@@ -30,7 +30,7 @@ members: 31
 - [[bindTreeFalls()]] - code - src/render/treeFall.js
 - [[chop()]] - code - tests/abattage.test.js
 - [[fakePlayer()_2]] - code - tests/abattage.test.js
-- [[fakeWorld()_5]] - code - tests/abattage.test.js
+- [[fakeWorld()_3]] - code - tests/abattage.test.js
 - [[fellTree()]] - code - src/gameplay/abattage.js
 - [[findTree()]] - code - src/gameplay/abattage.js
 - [[holdsAxe()]] - code - src/gameplay/abattage.js
@@ -48,25 +48,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_BLOCK]]
-- 9 edges to [[_COMMUNITY_TreeFalls]]
+- 10 edges to [[_COMMUNITY_TreeFalls]]
+- 6 edges to [[_COMMUNITY_constants.js]]
 - 5 edges to [[_COMMUNITY_Player.js]]
-- 4 edges to [[_COMMUNITY_buildChunkMesh]]
-- 4 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_buildChunkMesh]]
 - 3 edges to [[_COMMUNITY_crafting.js]]
-- 3 edges to [[_COMMUNITY_particles.js]]
 - 3 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_particles.js]]
+- 2 edges to [[_COMMUNITY_heldItem.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
-- 1 edge to [[_COMMUNITY_isLiquid]]
-- 1 edge to [[_COMMUNITY_chestAnimations.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 - 1 edge to [[_COMMUNITY_mesher.js]]
 - 1 edge to [[_COMMUNITY_three]]
-- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_enchanting.js]]
 
 ## Top bridge nodes
-- [[treeFall.js]] - degree 39, connects to 11 communities
-- [[abattage.js]] - degree 26, connects to 5 communities
-- [[abattage.test.js]] - degree 20, connects to 4 communities
-- [[fellTree()]] - degree 9, connects to 3 communities
+- [[treeFall.js]] - degree 40, connects to 11 communities
+- [[abattage.js]] - degree 26, connects to 7 communities
+- [[abattage.test.js]] - degree 20, connects to 5 communities
+- [[fellTree()]] - degree 9, connects to 2 communities
 - [[isTreeLog()]] - degree 5, connects to 1 community

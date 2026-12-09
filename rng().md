@@ -1,18 +1,18 @@
 ---
-source_file: "src/items/icons.js"
+source_file: "src/ui/enchantFX.js"
 type: "code"
-community: "items/icons.js"
-location: "L239"
+community: "enchantFX.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/enchantFXjs
 ---
 
 # rng()
 
 ## Connections
-- [[itemsicons.js]] - `contains` [EXTRACTED]
-- [[spritePixels()]] - `calls` [EXTRACTED]
+- [[build()]] - `calls` [EXTRACTED]
+- [[enchantFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/enchantFXjs

@@ -1,17 +1,17 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # TerrainMaterial.js
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-constructor()_112]] - code - src/render/Clouds.js
-- [[dot-constructor()_113]] - code - src/render/Sky.js
-- [[dot-update()_30]] - code - src/render/Clouds.js
-- [[dot-update()_31]] - code - src/render/Sky.js
+- [[dot-constructor()_114]] - code - src/render/Clouds.js
+- [[dot-constructor()_115]] - code - src/render/Sky.js
+- [[dot-update()_34]] - code - src/render/Clouds.js
+- [[dot-update()_35]] - code - src/render/Sky.js
 - [[Clouds]] - code - src/render/Clouds.js
 - [[Clouds.js]] - code - src/render/Clouds.js
 - [[GLSL_LIGHT]] - code - src/render/shaderLib.js
@@ -25,6 +25,7 @@ members: 18
 - [[WaterMaterial.js]] - code - src/render/WaterMaterial.js
 - [[createSpriteAtlas()]] - code - src/render/TerrainMaterial.js
 - [[createTerrainMaterial()]] - code - src/render/TerrainMaterial.js
+- [[createWaterMaterial()]] - code - src/render/WaterMaterial.js
 - [[shaderLib.js]] - code - src/render/shaderLib.js
 
 ## Live Query (requires Dataview plugin)
@@ -35,18 +36,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_BLOCK]]
 - 6 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_constants.js]]
 - 4 edges to [[_COMMUNITY_three]]
 - 3 edges to [[_COMMUNITY_mesher.js]]
+- 2 edges to [[_COMMUNITY_WorkerPool]]
 - 2 edges to [[_COMMUNITY_spritePixels]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_fonctionnels.test.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
-- 1 edge to [[_COMMUNITY_asie.test.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_getItem]]
 
 ## Top bridge nodes
-- [[TerrainMaterial.js]] - degree 17, connects to 8 communities
-- [[WaterMaterial.js]] - degree 7, connects to 2 communities
-- [[createTerrainMaterial()]] - degree 5, connects to 2 communities
+- [[TerrainMaterial.js]] - degree 17, connects to 9 communities
+- [[WaterMaterial.js]] - degree 7, connects to 3 communities
+- [[createTerrainMaterial()]] - degree 5, connects to 3 communities
+- [[createWaterMaterial()]] - degree 4, connects to 3 communities
 - [[Clouds.js]] - degree 5, connects to 2 communities
-- [[Sky.js]] - degree 5, connects to 2 communities

@@ -1,18 +1,18 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "ambience.js"
+community: "offline.js"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ambiencejs
+  - community/offlinejs
 ---
 
 # rumbleSound()
 
 ## Connections
-- [[dot-update()_27]] - `indirect_call` [INFERRED]
+- [[dot-update()_18]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envASR()]] - `calls` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[rand()]] - `calls` [EXTRACTED]
 - [[sweepOsc()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ambiencejs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

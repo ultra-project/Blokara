@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "ambience.js"
+community: "offline.js"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ambiencejs
+  - community/offlinejs
 ---
 
 # hiss()
@@ -17,4 +17,4 @@ tags:
 - [[mobVoices.js]] - `contains` [EXTRACTED]
 - [[noise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ambiencejs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

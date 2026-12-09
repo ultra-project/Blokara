@@ -12,6 +12,7 @@ tags:
 # treeFall.js
 
 ## Connections
+- [[BLOCK]] - `imports` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CREAK_TIME]] - `contains` [EXTRACTED]
@@ -46,7 +47,7 @@ tags:
 - [[octantGeometry()]] - `contains` [EXTRACTED]
 - [[paddedIndex()]] - `imports` [EXTRACTED]
 - [[particles.js]] - `imports_from` [EXTRACTED]
-- [[rnd()_4]] - `contains` [EXTRACTED]
+- [[rnd()_2]] - `contains` [EXTRACTED]
 - [[terrainGeometry()]] - `imports` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tipAcceleration()]] - `contains` [EXTRACTED]

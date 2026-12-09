@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Mob.js"
+community: "Blokara"
 location: "L366"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Mobjs
+  - community/Blokara
 ---
 
 # Élise : des raisons d'y aller
@@ -16,4 +16,4 @@ tags:
 - [[BossGoal]] - `references` [INFERRED]
 - [[FugitiveGoal]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Mobjs
+#graphify/document #graphify/INFERRED #community/Blokara

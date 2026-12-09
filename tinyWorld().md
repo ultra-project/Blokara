@@ -1,12 +1,12 @@
 ---
 source_file: "tests/objets-lot5.test.js"
 type: "code"
-community: "blocks.js"
+community: "objets-lot5.test.js"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/objets-lot5testjs
 ---
 
 # tinyWorld()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[objets-lot5.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/objets-lot5testjs

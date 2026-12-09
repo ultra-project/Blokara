@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "ambience.js"
+community: "offline.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ambiencejs
+  - community/offlinejs
 ---
 
 # ambience.js
@@ -38,4 +38,4 @@ tags:
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[waterfallLevel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ambiencejs
+#graphify/code #graphify/EXTRACTED #community/offlinejs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/player/weaponAnim.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Spring"
-location: "L181"
+community: "Goal"
+location: "L606"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Spring
+  - community/Goal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Spring]] - `method` [EXTRACTED]
+- [[FlyGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Spring
+#graphify/code #graphify/EXTRACTED #community/Goal

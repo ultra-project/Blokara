@@ -55,7 +55,7 @@ tags:
 - [[ItemPreview.js]] - `imports_from` [EXTRACTED]
 - [[Keybinds]] - `imports` [EXTRACTED]
 - [[LOOT_TABLES]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_2]] - `contains` [EXTRACTED]
+- [[LOOT_TABLES_1]] - `contains` [EXTRACTED]
 - [[LeashRenderer]] - `imports` [EXTRACTED]
 - [[Menus.js]] - `imports_from` [EXTRACTED]
 - [[Minimap]] - `imports` [EXTRACTED]
@@ -154,7 +154,7 @@ tags:
 - [[findSpawn()]] - `contains` [EXTRACTED]
 - [[fixedDayCycle]] - `contains` [EXTRACTED]
 - [[formatDuration()]] - `imports` [EXTRACTED]
-- [[frame()_2]] - `contains` [EXTRACTED]
+- [[frame()_1]] - `contains` [EXTRACTED]
 - [[fx]] - `contains` [EXTRACTED]
 - [[gameplayindex.js]] - `imports_from` [EXTRACTED]
 - [[getDimension()]] - `imports` [EXTRACTED]
@@ -256,7 +256,7 @@ tags:
 - [[warmUp()]] - `imports` [EXTRACTED]
 - [[workbenchAnimations.js]] - `imports_from` [EXTRACTED]
 - [[workbenchAnims]] - `contains` [EXTRACTED]
-- [[world_4]] - `contains` [EXTRACTED]
+- [[world_3]] - `contains` [EXTRACTED]
 - [[worldMap_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainjs
