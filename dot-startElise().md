@@ -2,7 +2,7 @@
 source_file: "src/render/portalOpening.js"
 type: "code"
 community: "portalOpening.js"
-location: "L585"
+location: "L608"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-standY()]] - `calls` [EXTRACTED]
-- [[dot-start()_15]] - `calls` [EXTRACTED]
+- [[dot-start()_13]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 

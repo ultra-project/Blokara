@@ -17,7 +17,7 @@ tags:
 - [[dot-damage()_1]] - `calls` [EXTRACTED]
 - [[dot-moveAxis()_1]] - `calls` [EXTRACTED]
 - [[dot-respawnPosition()]] - `calls` [EXTRACTED]
-- [[dot-step()]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/step

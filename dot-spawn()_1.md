@@ -1,18 +1,29 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "BlockReader"
-location: "L50"
+community: "ParticleSystem"
+location: "L49"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/BlockReader
+  - graphify/INFERRED
+  - community/ParticleSystem
 ---
 
 # .spawn()
 
 ## Connections
-- [[Effects]] - `method` [EXTRACTED]
-- [[texture()]] - `calls` [EXTRACTED]
+- [[dot-archeoFound()]] - `calls` [INFERRED]
+- [[dot-bubble()]] - `calls` [INFERRED]
+- [[dot-chip()]] - `calls` [INFERRED]
+- [[dot-explosion()]] - `calls` [INFERRED]
+- [[dot-hearts()]] - `calls` [INFERRED]
+- [[dot-hornWave()]] - `calls` [INFERRED]
+- [[dot-mobDeath()]] - `calls` [INFERRED]
+- [[dot-mobHurt()]] - `calls` [INFERRED]
+- [[dot-smoke()]] - `calls` [INFERRED]
+- [[dot-spark()]] - `calls` [INFERRED]
+- [[dot-splash()]] - `calls` [INFERRED]
+- [[dot-talisman()]] - `calls` [INFERRED]
+- [[ParticlePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/INFERRED #community/ParticleSystem

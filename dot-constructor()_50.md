@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L18"
+community: "blockIndex"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

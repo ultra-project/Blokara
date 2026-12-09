@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "Goal"
-location: "L864"
+community: "ExplosionFX"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/ExplosionFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[CounselGoal]] - `method` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[ExplosionFX]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

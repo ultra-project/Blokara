@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "InventoryScreen"
-location: "L757"
+location: "L831"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,9 @@ tags:
 # .stationOptions()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[dot-clickStation()]] - `calls` [EXTRACTED]
-- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-render()_2]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

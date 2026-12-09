@@ -12,7 +12,7 @@ tags:
 # .update()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/step

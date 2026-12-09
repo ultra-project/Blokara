@@ -1,17 +1,18 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "creatures-inventees.test.js"
-location: "L26"
+community: "items.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-inventeestestjs
+  - community/itemsjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[makeManager()_4]] - `calls` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-inventeestestjs
+#graphify/code #graphify/EXTRACTED #community/itemsjs

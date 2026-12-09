@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: "Vitals"
+community: "Hud.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/Hudjs
 ---
 
 # Vitals.js
@@ -24,4 +24,4 @@ tags:
 - [[objets.test.js]] - `imports_from` [EXTRACTED]
 - [[survie.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/Hudjs

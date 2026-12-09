@@ -2,7 +2,7 @@
 source_file: "src/render/portalOpening.js"
 type: "code"
 community: "portalOpening.js"
-location: "L257"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,6 +15,7 @@ tags:
 - [[dot-impactElise()]] - `calls` [EXTRACTED]
 - [[dot-placeRing()]] - `calls` [EXTRACTED]
 - [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[rnd()]] - `calls` [EXTRACTED]
 

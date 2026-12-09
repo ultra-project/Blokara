@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "BlockEntities"
-location: "L112"
+community: "Mob"
+location: "L873"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockEntities
+  - community/Mob
 ---
 
 # .serialize()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockEntities
+#graphify/code #graphify/EXTRACTED #community/Mob

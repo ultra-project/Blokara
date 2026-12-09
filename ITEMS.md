@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "items.js"
+community: "fonctionnels.test.js"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/fonctionnelstestjs
 ---
 
 # ITEMS
@@ -25,6 +25,7 @@ tags:
 - [[gameplay.test.js]] - `imports` [EXTRACTED]
 - [[icones.test.js]] - `imports` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
+- [[main.js]] - `imports` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
@@ -36,4 +37,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

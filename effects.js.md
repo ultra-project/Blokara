@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/effects.js"
 type: "code"
-community: "BlockReader"
+community: "ExplosionFX"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/ExplosionFX
 ---
 
 # effects.js
@@ -21,4 +21,4 @@ tags:
 - [[textures]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "blockIndex"
+community: "fonctionnels.test.js"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/fonctionnelstestjs
 ---
 
 # useBlock()
@@ -35,4 +35,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

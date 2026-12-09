@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "survie.test.js"
+community: "simulation-hooks.js"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/simulation-hooksjs
 ---
 
 # dayTicks()
@@ -21,4 +21,4 @@ tags:
 - [[useBed()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

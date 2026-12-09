@@ -2,7 +2,7 @@
 source_file: "src/render/portalOpening.js"
 type: "code"
 community: "portalOpening.js"
-location: "L553"
+location: "L576"
 tags:
   - graphify/code
   - graphify/EXTRACTED

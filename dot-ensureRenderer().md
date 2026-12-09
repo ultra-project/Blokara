@@ -1,0 +1,20 @@
+---
+source_file: "src/ui/AvatarPreview.js"
+type: "code"
+community: "buildModel"
+location: "L61"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/buildModel
+---
+
+# .ensureRenderer()
+
+## Connections
+- [[dot-prepare()]] - `calls` [EXTRACTED]
+- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[guardShaders()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/buildModel

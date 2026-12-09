@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "portalOpening.js"
-location: "L177"
+community: "XpOrbs"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/XpOrbs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
+- [[orbTexture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/XpOrbs

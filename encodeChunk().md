@@ -1,12 +1,12 @@
 ---
 source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "blocks.js"
+community: "world.test.js"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/worldtestjs
 ---
 
 # encodeChunk()
@@ -17,4 +17,4 @@ tags:
 - [[rleEncode()]] - `calls` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

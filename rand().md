@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_29]] - `calls` [EXTRACTED]
-- [[dot-update()_26]] - `calls` [EXTRACTED]
+- [[dot-constructor()_19]] - `calls` [EXTRACTED]
+- [[dot-update()_19]] - `calls` [EXTRACTED]
 - [[ambience.js]] - `imports` [EXTRACTED]
 - [[birdSong()]] - `calls` [EXTRACTED]
 - [[blockSound()]] - `calls` [EXTRACTED]

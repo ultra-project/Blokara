@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Player.js]] - `dynamic_import` [EXTRACTED]
-- [[addEventListener()_1]] - `contains` [EXTRACTED]
+- [[addEventListener()]] - `contains` [EXTRACTED]
 - [[animateModel()]] - `calls` [EXTRACTED]
 - [[applyArmor()]] - `calls` [EXTRACTED]
 - [[armorModel.js]] - `imports_from` [EXTRACTED]

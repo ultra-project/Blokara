@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-ensureBus()]] - `calls` [EXTRACTED]
-- [[dot-stop()_17]] - `calls` [EXTRACTED]
+- [[dot-stop()_16]] - `calls` [EXTRACTED]
 - [[dot-update()_17]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 - [[composePiece()]] - `calls` [EXTRACTED]

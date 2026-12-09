@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "BlockReader"
-location: "L47"
+community: "audio.test.js"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

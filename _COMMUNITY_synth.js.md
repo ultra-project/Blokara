@@ -1,21 +1,21 @@
 ---
 type: community
-members: 62
+members: 63
 ---
 
 # synth.js
 
-**Members:** 62 nodes
+**Members:** 63 nodes
 
 ## Members
-- [[dot-update()_26]] - code - src/audio/ambience.js
+- [[dot-update()_19]] - code - src/audio/ambience.js
 - [[ACTIONS_1]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
 - [[ONCE]] - code - src/audio/sounds.js
 - [[P]] - code - src/audio/sounds.js
 - [[PICKUP_BURST]] - code - src/audio/sounds.js
-- [[RECIPES_1]] - code - src/audio/offline.js
+- [[RECIPES]] - code - src/audio/offline.js
 - [[ambience.js]] - code - src/audio/ambience.js
 - [[bindSoundEvents()]] - code - src/audio/sounds.js
 - [[birdSong()]] - code - src/audio/ambience.js
@@ -47,6 +47,7 @@ members: 62
 - [[jumpSound()]] - code - src/audio/synth.js
 - [[lavaSound()]] - code - src/audio/ambience.js
 - [[noise()]] - code - src/audio/synth.js
+- [[noiseBuffer()]] - code - src/audio/synth.js
 - [[noteFrequency()]] - code - src/audio/synth.js
 - [[noteSound()]] - code - src/audio/synth.js
 - [[offline.js]] - code - src/audio/offline.js
@@ -61,7 +62,7 @@ members: 62
 - [[rand()]] - code - src/audio/synth.js
 - [[resources]] - code - src/audio/synth.js
 - [[rumbleSound()]] - code - src/audio/ambience.js
-- [[smooth()_3]] - code - src/audio/ambience.js
+- [[smooth()_1]] - code - src/audio/ambience.js
 - [[sounds.js]] - code - src/audio/sounds.js
 - [[splashSound()]] - code - src/audio/synth.js
 - [[sweepOsc()]] - code - src/audio/synth.js
@@ -79,15 +80,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 28 edges to [[_COMMUNITY_audio.test.js]]
 - 18 edges to [[_COMMUNITY_portalOpening.js]]
-- 18 edges to [[_COMMUNITY_mobVoices.js]]
-- 16 edges to [[_COMMUNITY_audio.test.js]]
-- 9 edges to [[_COMMUNITY_Ambience]]
-- 8 edges to [[_COMMUNITY_music.js]]
+- 12 edges to [[_COMMUNITY_initAudioAndParticles]]
+- 10 edges to [[_COMMUNITY_music.js]]
 
 ## Top bridge nodes
-- [[synth.js]] - degree 52, connects to 5 communities
+- [[synth.js]] - degree 52, connects to 3 communities
 - [[offline.js]] - degree 45, connects to 3 communities
-- [[noise()]] - degree 33, connects to 2 communities
 - [[rand()]] - degree 31, connects to 2 communities
-- [[sounds.js]] - degree 28, connects to 2 communities
+- [[bindSoundEvents()]] - degree 22, connects to 2 communities
+- [[ambience.js]] - degree 21, connects to 2 communities

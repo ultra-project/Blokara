@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-alloc()]] - `method` [EXTRACTED]
-- [[dot-constructor()_22]] - `method` [EXTRACTED]
-- [[dot-set()]] - `method` [EXTRACTED]
+- [[dot-constructor()_24]] - `method` [EXTRACTED]
+- [[dot-set()_1]] - `method` [EXTRACTED]
 - [[dot-texture()]] - `method` [EXTRACTED]
 - [[models.js]] - `contains` [EXTRACTED]
 - [[prepare()]] - `calls` [EXTRACTED]

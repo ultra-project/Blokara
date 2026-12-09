@@ -1,12 +1,12 @@
 ---
 source_file: "src/events.js"
 type: "code"
-community: "behaviors.js"
+community: "BLOCK"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/BLOCK
 ---
 
 # listeners
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[events.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

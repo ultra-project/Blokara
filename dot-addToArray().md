@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen"
-location: "L872"
+community: "Player.js"
+location: "L946"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Playerjs
 ---
 
 # .addToArray()
@@ -15,6 +15,6 @@ tags:
 - [[dot-quickMove()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
-- [[same()_1]] - `calls` [EXTRACTED]
+- [[same()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Playerjs

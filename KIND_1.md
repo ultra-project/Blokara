@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "BlockReader"
-location: "L67"
+community: "constants.js"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/constantsjs
 ---
 
 # KIND
 
 ## Connections
-- [[explosionFX.js]] - `contains` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/constantsjs

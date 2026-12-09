@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "survie.test.js"
+community: "simulation-hooks.js"
 location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/simulation-hooksjs
 ---
 
 # canSleepAt()
@@ -17,4 +17,4 @@ tags:
 - [[sleep.js]] - `imports` [EXTRACTED]
 - [[useBed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "Vitals"
+community: "BLOCK"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/BLOCK
 ---
 
 # useItem()
@@ -21,4 +21,4 @@ tags:
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[transport.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/BLOCK

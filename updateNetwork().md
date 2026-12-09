@@ -1,24 +1,24 @@
 ---
 source_file: "src/gameplay/voltite.js"
 type: "code"
-community: "emitPower"
+community: "voltite.js"
 location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/emitPower
+  - community/voltitejs
 ---
 
 # updateNetwork()
 
 ## Connections
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_5]] - `calls` [EXTRACTED]
 - [[isWire()]] - `calls` [EXTRACTED]
-- [[posKey()]] - `calls` [EXTRACTED]
+- [[posKey()_2]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[wakeAround()]] - `calls` [EXTRACTED]
 - [[wireInput()]] - `calls` [EXTRACTED]
 - [[wireLinks()]] - `calls` [EXTRACTED]
 - [[withState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/emitPower
+#graphify/code #graphify/EXTRACTED #community/voltitejs

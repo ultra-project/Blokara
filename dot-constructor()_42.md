@@ -1,22 +1,24 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "minimap.test.js"
-location: "L42"
+community: "Keybinds"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/Keybinds
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-close()_2]] - `calls` [EXTRACTED]
-- [[dot-local()]] - `calls` [EXTRACTED]
-- [[dot-recenter()]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[icon()]] - `calls` [EXTRACTED]
-- [[zoomAt()]] - `calls` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-close()_4]] - `calls` [EXTRACTED]
+- [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
+- [[dot-onInput()]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
+- [[decorate()]] - `calls` [EXTRACTED]
+- [[loadOptions()]] - `calls` [EXTRACTED]
+- [[saveOptions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/Keybinds

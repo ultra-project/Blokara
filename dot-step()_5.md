@@ -1,17 +1,19 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "Tutorial"
-location: "L113"
+community: "Quality.js"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/Qualityjs
 ---
 
 # .step()
 
 ## Connections
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[dot-tick()_35]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

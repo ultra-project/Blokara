@@ -1,12 +1,12 @@
 ---
 source_file: "tests/deco.test.js"
 type: "code"
-community: "items.js"
+community: "fonctionnels.test.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/fonctionnelstestjs
 ---
 
 # NEW
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[deco.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

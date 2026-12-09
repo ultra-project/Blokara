@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "FollowParentGoal"
-location: "L301"
+community: "music.js"
+location: "L366"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowParentGoal
+  - community/musicjs
 ---
 
 # .stop()
 
 ## Connections
-- [[FollowParentGoal]] - `method` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[initAudioAndParticles()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowParentGoal
+#graphify/code #graphify/EXTRACTED #community/musicjs

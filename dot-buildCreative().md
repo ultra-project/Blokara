@@ -1,24 +1,24 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: ".build"
-location: "L295"
+community: "InventoryScreen"
+location: "L345"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/build
+  - community/InventoryScreen
 ---
 
 # .buildCreative()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[dot-fit()]] - `calls` [EXTRACTED]
 - [[dot-invRef()]] - `calls` [EXTRACTED]
 - [[dot-onCreativeKey()]] - `calls` [EXTRACTED]
-- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-render()_2]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
-- [[escapeHtml()_2]] - `calls` [EXTRACTED]
+- [[escapeHtml()]] - `calls` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 - [[iconURL()]] - `calls` [EXTRACTED]
 - [[itemCategory()]] - `calls` [EXTRACTED]
@@ -27,5 +27,6 @@ tags:
 - [[loadList()]] - `calls` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
 - [[normalize()]] - `calls` [EXTRACTED]
+- [[stackSig()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/build
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-attach()]] - `calls` [EXTRACTED]
-- [[dot-render()_2]] - `calls` [EXTRACTED]
+- [[dot-render()_1]] - `calls` [EXTRACTED]
 - [[Mob]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mob

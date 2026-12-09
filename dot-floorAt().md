@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-columnDensity()]] - `calls` [EXTRACTED]
 - [[dot-fungusAt()]] - `calls` [EXTRACTED]
-- [[dot-getHeight()_2]] - `calls` [EXTRACTED]
+- [[dot-getHeight()]] - `calls` [EXTRACTED]
 - [[NetherGenerator]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/hash2D

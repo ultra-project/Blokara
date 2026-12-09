@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-_at()]] - `calls` [EXTRACTED]
 - [[dot-_flood()]] - `calls` [EXTRACTED]
-- [[dot-add()_2]] - `calls` [INFERRED]
+- [[dot-add()_1]] - `calls` [INFERRED]
 - [[dot-invalidateCache()_1]] - `calls` [EXTRACTED]
 - [[dot-stitchPending()]] - `calls` [INFERRED]
 - [[LightEngine]] - `method` [EXTRACTED]

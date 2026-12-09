@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "ParticleSystem"
+location: "L480"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_23]] - `calls` [EXTRACTED]
-- [[dot-update()_21]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

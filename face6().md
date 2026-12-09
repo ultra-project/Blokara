@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/fonctionnels.js"
+source_file: "src/gameplay/mobilier.js"
 type: "code"
-community: "behaviors.js"
-location: "L37"
+community: "mobilier.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/mobilierjs
 ---
 
 # face6()
 
 ## Connections
-- [[fonctionnels.js]] - `contains` [EXTRACTED]
+- [[mobilier.js]] - `contains` [EXTRACTED]
+- [[sideOf()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

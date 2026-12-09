@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "behaviors.js"
+community: "crafting.js"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/craftingjs
 ---
 
 # tickFurnace()
 
 ## Connections
-- [[dot-tick()_24]] - `calls` [EXTRACTED]
+- [[dot-tick()_34]] - `calls` [EXTRACTED]
 - [[BlockEntities.js]] - `contains` [EXTRACTED]
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `calls` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[smeltResult()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

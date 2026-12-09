@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Body.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L21"
+community: "ai.js"
+location: "L909"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/aijs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `method` [EXTRACTED]
+- [[PaperGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/aijs

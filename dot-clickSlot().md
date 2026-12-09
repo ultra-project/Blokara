@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "InventoryScreen"
-location: "L723"
+location: "L797"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,6 +16,6 @@ tags:
 - [[dot-paintOver()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
-- [[same()_1]] - `calls` [EXTRACTED]
+- [[same()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

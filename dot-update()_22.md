@@ -1,17 +1,23 @@
 ---
-source_file: "src/render/Clouds.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "main.js"
-location: "L53"
+community: "World"
+location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainjs
+  - community/World
 ---
 
 # .update()
 
 ## Connections
-- [[Clouds]] - `method` [EXTRACTED]
+- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [EXTRACTED]
+- [[dot-update()_14]] - `calls` [INFERRED]
+- [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainjs
+#graphify/code #graphify/EXTRACTED #community/World

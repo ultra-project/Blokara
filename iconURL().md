@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: ".build"
-location: "L1393"
+community: "Hud.js"
+location: "L1396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/build
+  - community/Hudjs
 ---
 
 # iconURL()
@@ -24,4 +24,4 @@ tags:
 - [[showTalismanFlash()]] - `calls` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/build
+#graphify/code #graphify/EXTRACTED #community/Hudjs

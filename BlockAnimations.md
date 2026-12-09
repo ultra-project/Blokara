@@ -1,39 +1,39 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "simulation.js"
+community: "BlockAnimations"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/BlockAnimations
 ---
 
 # BlockAnimations
 
 ## Connections
-- [[dot-clear()]] - `method` [EXTRACTED]
-- [[dot-constructor()]] - `method` [EXTRACTED]
-- [[dot-count()]] - `method` [EXTRACTED]
+- [[dot-clear()_4]] - `method` [EXTRACTED]
+- [[dot-constructor()_77]] - `method` [EXTRACTED]
+- [[dot-count()_2]] - `method` [EXTRACTED]
 - [[dot-dropMesh()]] - `method` [EXTRACTED]
 - [[dot-finishPop()]] - `method` [EXTRACTED]
 - [[dot-land()]] - `method` [EXTRACTED]
-- [[dot-lightAt()]] - `method` [EXTRACTED]
+- [[dot-lightAt()_1]] - `method` [EXTRACTED]
 - [[dot-mesh()]] - `method` [EXTRACTED]
 - [[dot-meshed()]] - `method` [EXTRACTED]
-- [[dot-near()]] - `method` [EXTRACTED]
+- [[dot-near()_1]] - `method` [EXTRACTED]
 - [[dot-onBreak()]] - `method` [EXTRACTED]
 - [[dot-onFall()]] - `method` [EXTRACTED]
 - [[dot-onPlace()]] - `method` [EXTRACTED]
 - [[dot-onSettle()]] - `method` [EXTRACTED]
-- [[dot-place()]] - `method` [EXTRACTED]
+- [[dot-place()_2]] - `method` [EXTRACTED]
 - [[dot-pushPop()]] - `method` [EXTRACTED]
-- [[dot-update()]] - `method` [EXTRACTED]
+- [[dot-update()_23]] - `method` [EXTRACTED]
 - [[dot-updateFalling()]] - `method` [EXTRACTED]
 - [[dot-updatePops()]] - `method` [EXTRACTED]
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[setup()]] - `calls` [EXTRACTED]
+- [[setup()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

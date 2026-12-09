@@ -1,12 +1,12 @@
 ---
 source_file: "tests/blocs.test.js"
 type: "code"
-community: "blocs.test.js"
+community: "fonctionnels.test.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocstestjs
+  - community/fonctionnelstestjs
 ---
 
 # FEM
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[blocs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocstestjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

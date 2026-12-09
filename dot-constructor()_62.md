@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/noise.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "TerrainGenerator"
-location: "L25"
+community: "buildModel"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainGenerator
+  - community/buildModel
 ---
 
 # .constructor()
 
 ## Connections
-- [[SimplexNoise]] - `method` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainGenerator
+#graphify/code #graphify/EXTRACTED #community/buildModel

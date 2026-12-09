@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/pyramid.js"
+source_file: "src/world/structures/quarries.js"
 type: "code"
-community: "pyramid.js"
-location: "L14"
+community: "withState"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pyramidjs
+  - community/withState
 ---
 
 # WET
 
 ## Connections
-- [[pyramid.js]] - `contains` [EXTRACTED]
+- [[quarries.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pyramidjs
+#graphify/code #graphify/EXTRACTED #community/withState

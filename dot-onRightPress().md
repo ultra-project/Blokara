@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Vitals"
+community: "Player"
 location: "L675"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/Player
 ---
 
 # .onRightPress()
@@ -23,4 +23,4 @@ tags:
 - [[useBlock()]] - `calls` [EXTRACTED]
 - [[useItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/Player

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "obtention.test.js"
+community: "simulation-hooks.js"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/simulation-hooksjs
 ---
 
 # .monsterNear()
@@ -15,4 +15,4 @@ tags:
 - [[dot-update()_3]] - `calls` [EXTRACTED]
 - [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

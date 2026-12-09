@@ -1,41 +1,34 @@
 ---
 type: community
-members: 28
+members: 21
 ---
 
 # .tick
 
-**Members:** 28 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-alive()_1]] - code - src/entity/Vehicle.js
-- [[dot-attach()_2]] - code - src/entity/Vehicle.js
+- [[dot-attach()_3]] - code - src/entity/PrimedDynamite.js
+- [[dot-center()]] - code - src/entity/PrimedDynamite.js
 - [[dot-computePaths()]] - code - src/entity/EntityManager.js
-- [[dot-hit()]] - code - src/entity/Vehicle.js
-- [[dot-input()]] - code - src/entity/Vehicle.js
-- [[dot-position()_3]] - code - src/entity/Vehicle.js
-- [[dot-railAt()]] - code - src/entity/Vehicle.js
-- [[dot-render()_5]] - code - src/entity/Vehicle.js
-- [[dot-seat()]] - code - src/entity/Vehicle.js
+- [[dot-constructor()_81]] - code - src/entity/PrimedDynamite.js
+- [[dot-detonate()]] - code - src/entity/PrimedDynamite.js
+- [[dot-position()_2]] - code - src/entity/PrimedDynamite.js
+- [[dot-primeDynamite()]] - code - src/entity/EntityManager.js
+- [[dot-push()]] - code - src/entity/PrimedDynamite.js
 - [[dot-separate()]] - code - src/entity/EntityManager.js
-- [[dot-serialize()_4]] - code - src/entity/EntityManager.js
-- [[dot-serialize()_5]] - code - src/entity/Vehicle.js
-- [[dot-spawnVehicle()]] - code - src/entity/EntityManager.js
-- [[dot-sweep()_1]] - code - src/entity/EntityManager.js
-- [[dot-tick()_25]] - code - src/entity/EntityManager.js
-- [[dot-tick()_26]] - code - src/entity/Vehicle.js
-- [[dot-tickBoat()]] - code - src/entity/Vehicle.js
-- [[dot-tickCart()]] - code - src/entity/Vehicle.js
-- [[dot-update()_18]] - code - src/entity/EntityManager.js
-- [[Vehicle]] - code - src/entity/Vehicle.js
-- [[railExits()]] - code - src/entity/Vehicle.js
-- [[run()_1]] - code - tests/creatures-inventees.test.js
-- [[run()_2]] - code - tests/dragons.test.js
-- [[run()_3]] - code - tests/elise-defis.test.js
-- [[run()_4]] - code - tests/elise-entities.test.js
-- [[run()_5]] - code - tests/entity.test.js
-- [[run()_6]] - code - tests/nether-entities.test.js
-- [[run()_7]] - code - tests/transport.test.js
+- [[dot-sweep()_2]] - code - src/entity/EntityManager.js
+- [[dot-tick()_31]] - code - src/entity/EntityManager.js
+- [[dot-tick()_32]] - code - src/entity/PrimedDynamite.js
+- [[PrimedDynamite]] - code - src/entity/PrimedDynamite.js
+- [[carryItems()]] - code - src/entity/ai-inventees.js
+- [[run()_4]] - code - tests/creatures-inventees.test.js
+- [[run()_5]] - code - tests/elise-defis.test.js
+- [[run()_6]] - code - tests/elise-entities.test.js
+- [[run()_7]] - code - tests/entity.test.js
+- [[run()_8]] - code - tests/nether-entities.test.js
+- [[run()_9]] - code - tests/transport.test.js
+- [[ticks()]] - code - tests/dynamite.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,20 +38,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_EntityManager]]
-- 5 edges to [[_COMMUNITY_dynamite.test.js]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
-- 3 edges to [[_COMMUNITY_Mob.js]]
+- 8 edges to [[_COMMUNITY_EntityManager]]
+- 3 edges to [[_COMMUNITY_dynamite.test.js]]
+- 3 edges to [[_COMMUNITY_Vehicle]]
+- 3 edges to [[_COMMUNITY_entity.test.js]]
 - 3 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_creatures-inventees.test.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_EntityManager.js]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_specials.js]]
+- 1 edge to [[_COMMUNITY_dot-spawnHerd]]
 - 1 edge to [[_COMMUNITY_ai.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[dot-tick()_25]] - degree 21, connects to 5 communities
-- [[Vehicle]] - degree 17, connects to 3 communities
-- [[dot-update()_18]] - degree 5, connects to 3 communities
-- [[dot-serialize()_4]] - degree 3, connects to 2 communities
-- [[railExits()]] - degree 3, connects to 2 communities
+- [[dot-tick()_31]] - degree 21, connects to 6 communities
+- [[PrimedDynamite]] - degree 12, connects to 3 communities
+- [[dot-primeDynamite()]] - degree 5, connects to 2 communities
+- [[carryItems()]] - degree 3, connects to 2 communities
+- [[dot-computePaths()]] - degree 2, connects to 1 community

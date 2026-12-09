@@ -2,7 +2,7 @@
 source_file: "src/ui/ItemPreview.js"
 type: "code"
 community: "ItemPreview"
-location: "L46"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -18,6 +18,6 @@ tags:
 - [[dot-place()_1]] - `calls` [EXTRACTED]
 - [[dot-setObject()]] - `calls` [EXTRACTED]
 - [[ItemPreview]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ItemPreview

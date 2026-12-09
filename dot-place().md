@@ -1,19 +1,21 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "simulation.js"
-location: "L101"
+community: "NetherStructures"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/NetherStructures
 ---
 
 # .place()
 
 ## Connections
-- [[dot-updateFalling()]] - `calls` [EXTRACTED]
-- [[dot-updatePops()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[dot-fillChunk()]] - `calls` [INFERRED]
+- [[dot-plansIn()]] - `calls` [EXTRACTED]
+- [[dot-touches()]] - `calls` [INFERRED]
+- [[ChunkWriter]] - `calls` [EXTRACTED]
+- [[NetherStructures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/NetherStructures

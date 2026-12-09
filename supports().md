@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Mob.js"
+community: "blockReader.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/blockReaderjs
 ---
 
 # supports()
@@ -17,4 +17,4 @@ tags:
 - [[canStandAt()]] - `calls` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

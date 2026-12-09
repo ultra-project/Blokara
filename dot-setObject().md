@@ -2,7 +2,7 @@
 source_file: "src/ui/ItemPreview.js"
 type: "code"
 community: "ItemPreview"
-location: "L81"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .setObject()
 
 ## Connections
-- [[dot-clear()_2]] - `calls` [EXTRACTED]
+- [[dot-clear()]] - `calls` [EXTRACTED]
 - [[dot-show()]] - `calls` [EXTRACTED]
 - [[ItemPreview]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]

@@ -1,18 +1,17 @@
 ---
-source_file: "src/gameplay/xp.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "Experience"
-location: "L20"
+community: "three"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Experience
+  - community/three
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_5]] - `calls` [EXTRACTED]
-- [[Experience]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Experience
+#graphify/code #graphify/EXTRACTED #community/three

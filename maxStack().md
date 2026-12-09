@@ -1,18 +1,18 @@
 ---
 source_file: "src/items/items.js"
 type: "code"
-community: "InventoryScreen"
+community: "voltite-machines.js"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/voltite-machinesjs
 ---
 
 # maxStack()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [EXTRACTED]
+- [[dot-add()_2]] - `calls` [EXTRACTED]
 - [[dot-addToArray()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-clickCreative()]] - `calls` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[tickFurnace()]] - `calls` [EXTRACTED]
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/voltite-machinesjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/simulation.js"
 type: "code"
-community: "simulation.js"
+community: "constants.js"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationjs
+  - community/constantsjs
 ---
 
 # HARDENS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

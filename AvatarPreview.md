@@ -1,20 +1,22 @@
 ---
 source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "buildHeldItem"
-location: "L12"
+community: "buildModel"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildHeldItem
+  - community/buildModel
 ---
 
 # AvatarPreview
 
 ## Connections
-- [[dot-constructor()_101]] - `method` [EXTRACTED]
-- [[dot-update()_27]] - `method` [EXTRACTED]
+- [[dot-constructor()_62]] - `method` [EXTRACTED]
+- [[dot-ensureRenderer()]] - `method` [EXTRACTED]
+- [[dot-prepare()]] - `method` [EXTRACTED]
+- [[dot-update()_20]] - `method` [EXTRACTED]
 - [[AvatarPreview.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildHeldItem
+#graphify/code #graphify/EXTRACTED #community/buildModel

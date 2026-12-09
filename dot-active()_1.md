@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "obtention.test.js"
+community: "simulation-hooks.js"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/simulation-hooksjs
 ---
 
 # .active()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SleepController]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

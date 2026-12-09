@@ -34,7 +34,7 @@ members: 31
 - [[dragon_obsidienne()]] - code - src/entity/models.js
 - [[dragon_tempete()]] - code - src/entity/models.js
 - [[earOf()]] - code - src/entity/models.js
-- [[hash()_4]] - code - src/entity/models.js
+- [[hash()_3]] - code - src/entity/models.js
 - [[models.js]] - code - src/entity/models.js
 - [[noseOf()]] - code - src/entity/models.js
 - [[orque()]] - code - src/entity/models.js
@@ -52,22 +52,24 @@ SORT file.name ASC
 - 30 edges to [[_COMMUNITY_rgb]]
 - 21 edges to [[_COMMUNITY_mul]]
 - 17 edges to [[_COMMUNITY_headPainter]]
-- 8 edges to [[_COMMUNITY_Mob.js]]
 - 7 edges to [[_COMMUNITY_momie]]
-- 6 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 5 edges to [[_COMMUNITY_items.js]]
+- 5 edges to [[_COMMUNITY_buildModel]]
 - 4 edges to [[_COMMUNITY_Atlas]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_Mob]]
+- 4 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_blockReader.js]]
 - 1 edge to [[_COMMUNITY_Blokara]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_portalOpening.js]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 1 edge to [[_COMMUNITY_entity.test.js]]
+- 1 edge to [[_COMMUNITY_Arrow.js]]
+- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_three]]
 - 1 edge to [[_COMMUNITY_PlayerView.js]]
-- 1 edge to [[_COMMUNITY_buildHeldItem]]
-- 1 edge to [[_COMMUNITY_creatures-inventees.test.js]]
+- 1 edge to [[_COMMUNITY_nature.test.js]]
 
 ## Top bridge nodes
-- [[models.js]] - degree 153, connects to 16 communities
+- [[models.js]] - degree 154, connects to 18 communities
 - [[dragonModel()]] - degree 11, connects to 4 communities
 - [[earOf()]] - degree 4, connects to 2 communities
 - [[noseOf()]] - degree 4, connects to 2 communities

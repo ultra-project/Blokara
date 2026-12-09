@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "Mob"
-location: "L46"
+community: "initAudioAndParticles"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/initAudioAndParticles
 ---
 
 # .active()
 
 ## Connections
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

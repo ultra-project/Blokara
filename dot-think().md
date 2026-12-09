@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-followPath()]] - `calls` [EXTRACTED]
 - [[dot-sense()]] - `calls` [EXTRACTED]
-- [[dot-tick()_20]] - `calls` [INFERRED]
+- [[dot-tick()_14]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mob

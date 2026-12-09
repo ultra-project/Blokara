@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "citadelle.js"
-location: "L52"
+community: "withState"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citadellejs
+  - community/withState
 ---
 
 # KINDS
 
 ## Connections
-- [[netherindex.js]] - `contains` [EXTRACTED]
+- [[structuresindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citadellejs
+#graphify/code #graphify/EXTRACTED #community/withState

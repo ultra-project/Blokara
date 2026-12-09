@@ -1,23 +1,20 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "Vitals"
-location: "L35"
+community: "blockIndex"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/blockIndex
 ---
 
 # .add()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-spawnDrop()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
-- [[maxStack()]] - `calls` [EXTRACTED]
+- [[dot-stitch()]] - `calls` [INFERRED]
+- [[MiniWorld]] - `method` [EXTRACTED]
+- [[computeChunkLight()]] - `calls` [EXTRACTED]
+- [[tunnelWorld()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: ".build"
-location: "L464"
+community: "InventoryScreen"
+location: "L523"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/build
+  - community/InventoryScreen
 ---
 
 # .recipeHtml()
@@ -17,4 +17,4 @@ tags:
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/build
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

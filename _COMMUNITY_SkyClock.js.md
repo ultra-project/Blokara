@@ -9,12 +9,12 @@ members: 10
 
 ## Members
 - [[DAY]] - code - src/ui/SkyClock.js
-- [[NIGHT_1]] - code - src/ui/SkyClock.js
+- [[NIGHT]] - code - src/ui/SkyClock.js
 - [[SkyClock.js]] - code - src/ui/SkyClock.js
 - [[TWILIGHT]] - code - src/ui/SkyClock.js
 - [[applySky()]] - code - src/ui/SkyClock.js
 - [[hex()]] - code - src/ui/SkyClock.js
-- [[lerp()]] - code - src/ui/SkyClock.js
+- [[lerp()_1]] - code - src/ui/SkyClock.js
 - [[mix()]] - code - src/ui/SkyClock.js
 - [[skyHtml()]] - code - src/ui/SkyClock.js
 - [[skyState()]] - code - src/ui/SkyClock.js

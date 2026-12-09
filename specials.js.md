@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "creatures-inventees.test.js"
+community: "specials.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/creatures-inventeestestjs
+  - community/specialsjs
 ---
 
 # specials.js
@@ -36,4 +36,4 @@ tags:
 - [[specialTick()]] - `contains` [EXTRACTED]
 - [[teleportAway()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/creatures-inventeestestjs
+#graphify/code #graphify/EXTRACTED #community/specialsjs

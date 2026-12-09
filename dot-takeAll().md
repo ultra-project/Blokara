@@ -1,19 +1,19 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "Vitals"
+community: "isLiquid"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/isLiquid
 ---
 
 # .takeAll()
 
 ## Connections
 - [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-die()]] - `calls` [INFERRED]
+- [[dot-die()_1]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/isLiquid

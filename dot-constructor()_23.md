@@ -1,18 +1,18 @@
 ---
-source_file: "src/player/Vitals.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: ".restore"
-location: "L9"
+community: "initAudioAndParticles"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/initAudioAndParticles
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()]] - `calls` [EXTRACTED]
-- [[Vitals]] - `method` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Vitals"
+community: "isLiquid"
 location: "L956"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/isLiquid
 ---
 
 # .dropSelected()
@@ -17,4 +17,4 @@ tags:
 - [[dot-spawnDrop()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/isLiquid

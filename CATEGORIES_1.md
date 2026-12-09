@@ -1,20 +1,19 @@
 ---
-source_file: "src/audio/settings.js"
+source_file: "src/items/categories.js"
 type: "code"
-community: "audio.test.js"
-location: "L5"
+community: "fonctionnels.test.js"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/fonctionnelstestjs
 ---
 
 # CATEGORIES
 
 ## Connections
-- [[AudioEngine.js]] - `imports` [EXTRACTED]
-- [[audio.test.js]] - `imports` [EXTRACTED]
-- [[audioindex.js]] - `re_exports` [EXTRACTED]
-- [[settings.js]] - `contains` [EXTRACTED]
+- [[InventoryScreen.js]] - `imports` [EXTRACTED]
+- [[categories.js]] - `contains` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

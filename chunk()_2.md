@@ -1,8 +1,8 @@
 ---
-source_file: "tests/world.test.js"
+source_file: "tests/carrieres.test.js"
 type: "code"
 community: "TerrainGenerator"
-location: "L15"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,8 @@ tags:
 # chunk()
 
 ## Connections
-- [[TerrainGenerator]] - `calls` [EXTRACTED]
-- [[world.test.js]] - `contains` [EXTRACTED]
+- [[dot-fillChunk()_2]] - `calls` [INFERRED]
+- [[at()_1]] - `calls` [EXTRACTED]
+- [[carrieres.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TerrainGenerator

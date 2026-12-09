@@ -13,6 +13,7 @@ members: 17
 - [[TEMPLE_BIOMES]] - code - src/world/structures/asie.js
 - [[TEMPLE_EXTENT]] - code - src/world/structures/asie.js
 - [[TEMPLE_REGION]] - code - src/world/structures/asie.js
+- [[TILES]] - code - src/world/structures/asie.js
 - [[asie.js]] - code - src/world/structures/asie.js
 - [[bambooClump()]] - code - src/world/structures/asie.js
 - [[inward()]] - code - src/world/structures/asie.js
@@ -22,9 +23,8 @@ members: 17
 - [[pond()]] - code - src/world/structures/asie.js
 - [[shrine()]] - code - src/world/structures/asie.js
 - [[slab()]] - code - src/world/structures/asie.js
-- [[stairs()]] - code - src/world/structures/asie.js
+- [[stairs()_1]] - code - src/world/structures/asie.js
 - [[stoneLantern()]] - code - src/world/structures/asie.js
-- [[torii()]] - code - src/world/structures/asie.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,19 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_structuresindex.js]]
-- 6 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_village.js]]
+- 19 edges to [[_COMMUNITY_withState]]
 - 3 edges to [[_COMMUNITY_hash2D]]
 - 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_constants.js]]
 - 1 edge to [[_COMMUNITY_citadelle.js]]
-- 1 edge to [[_COMMUNITY_pyramid.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
 
 ## Top bridge nodes
-- [[asie.js]] - degree 32, connects to 9 communities
+- [[asie.js]] - degree 32, connects to 7 communities
 - [[planTemple()]] - degree 12, connects to 1 community
-- [[torii()]] - degree 4, connects to 1 community
 - [[bambooClump()]] - degree 3, connects to 1 community
 - [[pagoda()]] - degree 3, connects to 1 community
+- [[pond()]] - degree 3, connects to 1 community

@@ -12,7 +12,7 @@ tags:
 # isWaterNum()
 
 ## Connections
-- [[dot-step()_1]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
 - [[fishing.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/obtentiontestjs

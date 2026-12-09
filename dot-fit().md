@@ -1,21 +1,21 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: ".build"
-location: "L381"
+community: "InventoryScreen"
+location: "L440"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/build
+  - community/InventoryScreen
 ---
 
 # .fit()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_81]] - `calls` [EXTRACTED]
+- [[dot-constructor()_38]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[options_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/build
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

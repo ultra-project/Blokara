@@ -1,18 +1,26 @@
 ---
-source_file: "src/ui/Options.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "Options.js"
-location: "L157"
+community: "isLiquid"
+location: "L26"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Optionsjs
+  - graphify/INFERRED
+  - community/isLiquid
 ---
 
 # .set()
 
 ## Connections
-- [[Options]] - `method` [EXTRACTED]
-- [[saveOptions()]] - `calls` [EXTRACTED]
+- [[dot-changed()]] - `calls` [EXTRACTED]
+- [[dot-damage()_1]] - `calls` [INFERRED]
+- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
+- [[dot-pickBlock()]] - `calls` [INFERRED]
+- [[dot-updateActions()]] - `calls` [INFERRED]
+- [[dot-useBucket()]] - `calls` [INFERRED]
+- [[dot-useDurability()]] - `calls` [INFERRED]
+- [[Inventory]] - `method` [EXTRACTED]
+- [[archer()]] - `calls` [INFERRED]
+- [[fakePlayer()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/INFERRED #community/isLiquid

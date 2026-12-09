@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "Mob.js"
+community: "three"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/three
 ---
 
 # three
@@ -56,6 +56,7 @@ tags:
 - [[spawn-eggs.test.js]] - `imports_from` [EXTRACTED]
 - [[three@0.170.0]] - `declares` [EXTRACTED]
 - [[transport.test.js]] - `imports_from` [EXTRACTED]
+- [[warmObjects.js]] - `imports_from` [EXTRACTED]
 - [[xpOrbs.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mobjs
+#graphify/concept #graphify/EXTRACTED #community/three

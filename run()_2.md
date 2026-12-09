@@ -1,18 +1,17 @@
 ---
-source_file: "tests/dragons.test.js"
+source_file: "tests/voltite-machines.test.js"
 type: "code"
-community: ".tick"
-location: "L56"
+community: "fonctionnels.test.js"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/fonctionnelstestjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_25]] - `calls` [INFERRED]
-- [[dragons.test.js]] - `contains` [EXTRACTED]
+- [[voltite-machines.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

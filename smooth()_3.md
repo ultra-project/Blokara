@@ -1,18 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "synth.js"
-location: "L117"
+community: "TerrainGenerator"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/synthjs
+  - community/TerrainGenerator
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-update()_26]] - `calls` [EXTRACTED]
-- [[ambience.js]] - `contains` [EXTRACTED]
+- [[dot-sample()]] - `calls` [EXTRACTED]
+- [[TerrainGenerator.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

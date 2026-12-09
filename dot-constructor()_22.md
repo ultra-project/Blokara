@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/models.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "Atlas"
-location: "L41"
+community: "initAudioAndParticles"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Atlas
+  - community/initAudioAndParticles
 ---
 
 # .constructor()
 
 ## Connections
-- [[Atlas]] - `method` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Atlas
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

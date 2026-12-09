@@ -1,23 +1,23 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: ".build"
-location: "L501"
+community: "InventoryScreen"
+location: "L565"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/build
+  - community/InventoryScreen
 ---
 
 # .renderFooter()
 
 ## Connections
-- [[dot-constructor()_81]] - `calls` [EXTRACTED]
-- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-constructor()_38]] - `calls` [EXTRACTED]
+- [[dot-render()_2]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[describeEnchants()]] - `calls` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[itemName()]] - `calls` [EXTRACTED]
 - [[maxDurability()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/build
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

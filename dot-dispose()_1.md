@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/Chunk.js"
 type: "code"
-community: ".invalidateChunkCache"
+community: "blockIndex"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/invalidateChunkCache
+  - community/blockIndex
 ---
 
 # .dispose()
@@ -16,4 +16,4 @@ tags:
 - [[dot-unloadFar()]] - `calls` [INFERRED]
 - [[Chunk]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/invalidateChunkCache
+#graphify/code #graphify/EXTRACTED #community/blockIndex

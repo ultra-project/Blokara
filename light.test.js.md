@@ -1,12 +1,12 @@
 ---
 source_file: "tests/light.test.js"
 type: "code"
-community: "World.js"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Worldjs
+  - community/constantsjs
 ---
 
 # light.test.js
@@ -35,4 +35,4 @@ tags:
 - [[stone()]] - `indirect_call` [INFERRED]
 - [[tunnelWorld()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Worldjs
+#graphify/code #graphify/EXTRACTED #community/constantsjs

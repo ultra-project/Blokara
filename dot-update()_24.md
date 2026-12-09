@@ -1,18 +1,21 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "DayCycle.js"
-location: "L60"
+community: "Vehicle"
+location: "L165"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/DayCyclejs
+  - graphify/INFERRED
+  - community/Vehicle
 ---
 
 # .update()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-render()_8]] - `calls` [INFERRED]
+- [[dot-render()_7]] - `calls` [INFERRED]
+- [[dot-tick()_31]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/INFERRED #community/Vehicle

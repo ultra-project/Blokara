@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BITE_WINDOW]] - `contains` [EXTRACTED]
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[FISH_1]] - `contains` [EXTRACTED]
+- [[FISH]] - `contains` [EXTRACTED]
 - [[Fishing]] - `contains` [EXTRACTED]
 - [[JUNK]] - `contains` [EXTRACTED]
 - [[MAX_LINE]] - `contains` [EXTRACTED]

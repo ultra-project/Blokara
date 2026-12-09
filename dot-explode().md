@@ -1,22 +1,22 @@
 ---
 source_file: "src/render/explosionFX.js"
 type: "code"
-community: "BlockReader"
+community: "ExplosionFX"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/ExplosionFX
 ---
 
 # .explode()
 
 ## Connections
-- [[dot-add()]] - `calls` [EXTRACTED]
-- [[dot-explosion()]] - `calls` [INFERRED]
+- [[dot-add()_3]] - `calls` [EXTRACTED]
+- [[dot-explosion()_1]] - `calls` [INFERRED]
 - [[dot-wave()]] - `calls` [EXTRACTED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
 - [[cubeDir()]] - `calls` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

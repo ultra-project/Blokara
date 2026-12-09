@@ -12,7 +12,7 @@ tags:
 # .stopAll()
 
 ## Connections
-- [[dot-die()_1]] - `calls` [INFERRED]
+- [[dot-die()]] - `calls` [INFERRED]
 - [[GoalSelector]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mob

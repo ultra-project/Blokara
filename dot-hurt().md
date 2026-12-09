@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-arrowHitMob()]] - `calls` [INFERRED]
-- [[dot-die()_1]] - `calls` [EXTRACTED]
+- [[dot-die()]] - `calls` [EXTRACTED]
 - [[dot-fireballHitMob()]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 

@@ -1,18 +1,17 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: ".tick"
-location: "L70"
+community: "fonctionnels.test.js"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/fonctionnelstestjs
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()_25]] - `calls` [INFERRED]
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/fonctionnelstestjs

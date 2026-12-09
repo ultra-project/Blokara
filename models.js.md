@@ -98,7 +98,7 @@ tags:
 - [[grenouille()]] - `indirect_call` [INFERRED]
 - [[groinard()]] - `indirect_call` [INFERRED]
 - [[groinard_zombifie()]] - `indirect_call` [INFERRED]
-- [[hash()_4]] - `contains` [EXTRACTED]
+- [[hash()_3]] - `contains` [EXTRACTED]
 - [[headPainter()]] - `contains` [EXTRACTED]
 - [[herboriste()]] - `indirect_call` [INFERRED]
 - [[herisson()]] - `indirect_call` [INFERRED]
@@ -164,6 +164,7 @@ tags:
 - [[villageois()]] - `indirect_call` [INFERRED]
 - [[vnoise()]] - `contains` [EXTRACTED]
 - [[wagonnet()]] - `indirect_call` [INFERRED]
+- [[warmObjects.js]] - `imports_from` [EXTRACTED]
 - [[zombie()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/modelsjs

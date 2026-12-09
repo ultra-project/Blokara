@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # EliseCity.js
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[AWNINGS]] - code - src/world/EliseCity.js
@@ -14,8 +14,7 @@ members: 24
 - [[FLOWERS_2]] - code - src/world/EliseCity.js
 - [[GLASS]] - code - src/world/EliseCity.js
 - [[HOUSES]] - code - src/world/EliseCity.js
-- [[STYLES_1]] - code - src/world/EliseCity.js
-- [[WALK]] - code - src/world/EliseCity.js
+- [[STYLES_2]] - code - src/world/EliseCity.js
 - [[blockColumn()]] - code - src/world/EliseCity.js
 - [[boxColumn()]] - code - src/world/EliseCity.js
 - [[courtyard()]] - code - src/world/EliseCity.js
@@ -41,14 +40,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_EliseGenerator.js]]
 - 7 edges to [[_COMMUNITY_hash2D]]
+- 6 edges to [[_COMMUNITY_EliseGenerator.js]]
+- 5 edges to [[_COMMUNITY_elise-ville.test.js]]
 - 4 edges to [[_COMMUNITY_EliseGenerator]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_citadelle.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[EliseCity.js]] - degree 33, connects to 4 communities
+- [[EliseCity.js]] - degree 33, connects to 6 communities
 - [[districtOf()]] - degree 5, connects to 3 communities
 - [[blockColumn()]] - degree 7, connects to 2 communities
 - [[streetColumn()]] - degree 5, connects to 2 communities

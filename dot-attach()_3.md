@@ -1,21 +1,18 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "Fireball"
-location: "L99"
+community: ".tick"
+location: "L76"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Fireball
+  - graphify/EXTRACTED
+  - community/tick
 ---
 
 # .attach()
 
 ## Connections
-- [[dot-dispenseArrow()]] - `calls` [INFERRED]
-- [[dot-shootArrow()]] - `calls` [INFERRED]
-- [[dot-shootPlayerArrow()]] - `calls` [INFERRED]
-- [[Arrow]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[dot-primeDynamite()]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/tick

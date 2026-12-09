@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
-community: "lookFacing"
+community: "mobilier.js"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lookFacing
+  - community/mobilierjs
 ---
 
 # lookFacing()
@@ -23,4 +23,4 @@ tags:
 - [[voltite-machines.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lookFacing
+#graphify/code #graphify/EXTRACTED #community/mobilierjs

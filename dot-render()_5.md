@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/entity/Arrow.js"
 type: "code"
-community: ".tick"
-location: "L208"
+community: "Arrow.js"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/tick
+  - community/Arrowjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_18]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[Arrow]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/tick
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

@@ -1,0 +1,27 @@
+---
+source_file: "src/entity/loot.js"
+type: "code"
+community: "items.js"
+location: "L4"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/itemsjs
+---
+
+# LOOT
+
+## Connections
+- [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
+- [[dragons.test.js]] - `imports` [EXTRACTED]
+- [[elise-defis.test.js]] - `imports` [EXTRACTED]
+- [[elise-entities.test.js]] - `imports` [EXTRACTED]
+- [[entity.test.js]] - `imports` [EXTRACTED]
+- [[faune-marine.test.js]] - `imports` [EXTRACTED]
+- [[faune.test.js]] - `imports` [EXTRACTED]
+- [[loot.js]] - `contains` [EXTRACTED]
+- [[nature.test.js]] - `imports` [EXTRACTED]
+- [[nether-entities.test.js]] - `imports` [EXTRACTED]
+- [[obtention.test.js]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/itemsjs

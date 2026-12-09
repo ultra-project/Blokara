@@ -1,23 +1,18 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: ".updateVitals"
-location: "L22"
+community: "initAudioAndParticles"
+location: "L40"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/updateVitals
+  - graphify/EXTRACTED
+  - community/initAudioAndParticles
 ---
 
 # .get()
 
 ## Connections
-- [[dot-damage()_1]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-selectedStack()]] - `calls` [INFERRED]
-- [[dot-updateVitals()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
+- [[dot-getVolume()]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/updateVitals
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

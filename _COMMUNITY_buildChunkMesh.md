@@ -29,18 +29,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_mesher.js]]
+- 11 edges to [[_COMMUNITY_mesher.js]]
 - 4 edges to [[_COMMUNITY_heldItem.js]]
-- 4 edges to [[_COMMUNITY_World.js]]
-- 3 edges to [[_COMMUNITY_blocks.test.js]]
-- 1 edge to [[_COMMUNITY_World]]
+- 3 edges to [[_COMMUNITY_pushModel]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
+- 3 edges to [[_COMMUNITY_constants.js]]
 - 1 edge to [[_COMMUNITY_hash2D]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_simulation.js]]
+- 1 edge to [[_COMMUNITY_World]]
+- 1 edge to [[_COMMUNITY_world.test.js]]
+- 1 edge to [[_COMMUNITY_blockAnimations.test.js]]
 
 ## Top bridge nodes
-- [[buildChunkMesh()]] - degree 17, connects to 6 communities
+- [[buildChunkMesh()]] - degree 17, connects to 7 communities
 - [[paddedIndex()]] - degree 12, connects to 6 communities
-- [[at()_3]] - degree 8, connects to 1 community
+- [[at()_3]] - degree 8, connects to 2 communities
+- [[pushBox()]] - degree 5, connects to 2 communities
 - [[cornerLight()]] - degree 6, connects to 1 community
-- [[lightAt()_2]] - degree 6, connects to 1 community

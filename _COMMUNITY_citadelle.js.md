@@ -10,13 +10,13 @@ members: 41
 ## Members
 - [[BASTION_EXTENT]] - code - src/world/structures/nether/bastion.js
 - [[BASTION_REGION]] - code - src/world/structures/nether/bastion.js
-- [[BY_NAME]] - code - src/world/structures/nether/index.js
+- [[BY_NAME_1]] - code - src/world/structures/nether/index.js
 - [[CITADELLE_EXTENT]] - code - src/world/structures/nether/citadelle.js
 - [[CITADELLE_REGION]] - code - src/world/structures/nether/citadelle.js
 - [[DIRS_2]] - code - src/world/structures/nether/citadelle.js
 - [[GRAD3]] - code - src/world/noise.js
-- [[KINDS]] - code - src/world/structures/nether/index.js
-- [[LOOSE]] - code - src/world/structures/nether/common.js
+- [[KINDS_1]] - code - src/world/structures/nether/index.js
+- [[LOOSE_1]] - code - src/world/structures/nether/common.js
 - [[NETHER_LOOT_TABLES]] - code - src/world/structures/nether/index.js
 - [[RUINES_EXTENT]] - code - src/world/structures/nether/ruines.js
 - [[RUINES_REGION]] - code - src/world/structures/nether/ruines.js
@@ -35,7 +35,7 @@ members: 41
 - [[crossing()]] - code - src/world/structures/nether/citadelle.js
 - [[fenceAlong()]] - code - src/world/structures/nether/citadelle.js
 - [[findTop()]] - code - src/world/structures/nether/ruines.js
-- [[frame()]] - code - src/world/structures/nether/citadelle.js
+- [[frame()_1]] - code - src/world/structures/nether/citadelle.js
 - [[isLoose()]] - code - src/world/structures/nether/common.js
 - [[nethercommon.js]] - code - src/world/structures/nether/common.js
 - [[netherindex.js]] - code - src/world/structures/nether/index.js
@@ -58,28 +58,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_structuresindex.js]]
-- 11 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_NetherGenerator.js]]
-- 4 edges to [[_COMMUNITY_blockIndex]]
-- 3 edges to [[_COMMUNITY_hash2D]]
+- 30 edges to [[_COMMUNITY_withState]]
+- 4 edges to [[_COMMUNITY_hash2D]]
+- 4 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_pyramid.js]]
+- 2 edges to [[_COMMUNITY_NetherStructures]]
+- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_constants.js]]
+- 2 edges to [[_COMMUNITY_trees.js]]
 - 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator]]
+- 2 edges to [[_COMMUNITY_NetherGenerator.js]]
 - 1 edge to [[_COMMUNITY_ChunkWriter]]
-- 1 edge to [[_COMMUNITY_mesher.js]]
-- 1 edge to [[_COMMUNITY_enchanting.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 - 1 edge to [[_COMMUNITY_EliseCity.js]]
 - 1 edge to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_trees.js]]
-- 1 edge to [[_COMMUNITY_featuresvegetation.js]]
+- 1 edge to [[_COMMUNITY_mesher.js]]
 - 1 edge to [[_COMMUNITY_asie.js]]
-- 1 edge to [[_COMMUNITY_village.js]]
 
 ## Top bridge nodes
-- [[noise.js]] - degree 23, connects to 15 communities
-- [[netherindex.js]] - degree 25, connects to 6 communities
+- [[noise.js]] - degree 23, connects to 11 communities
+- [[netherindex.js]] - degree 25, connects to 7 communities
 - [[nethercommon.js]] - degree 20, connects to 4 communities
-- [[citadelle.js]] - degree 28, connects to 2 communities
-- [[bastion.js]] - degree 18, connects to 2 communities
+- [[citadelle.js]] - degree 28, connects to 3 communities
+- [[bastion.js]] - degree 18, connects to 3 communities

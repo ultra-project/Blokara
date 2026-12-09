@@ -1,29 +1,18 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/entity/effects.js"
 type: "code"
-community: "ParticleSystem"
-location: "L49"
+community: "ExplosionFX"
+location: "L50"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/ParticleSystem
+  - graphify/EXTRACTED
+  - community/ExplosionFX
 ---
 
 # .spawn()
 
 ## Connections
-- [[dot-archeoFound()]] - `calls` [INFERRED]
-- [[dot-bubble()]] - `calls` [INFERRED]
-- [[dot-chip()]] - `calls` [INFERRED]
-- [[dot-explosion()_1]] - `calls` [INFERRED]
-- [[dot-hearts()]] - `calls` [INFERRED]
-- [[dot-hornWave()]] - `calls` [INFERRED]
-- [[dot-mobDeath()]] - `calls` [INFERRED]
-- [[dot-mobHurt()]] - `calls` [INFERRED]
-- [[dot-smoke()]] - `calls` [INFERRED]
-- [[dot-spark()]] - `calls` [INFERRED]
-- [[dot-splash()]] - `calls` [INFERRED]
-- [[dot-talisman()]] - `calls` [INFERRED]
-- [[ParticlePool]] - `method` [EXTRACTED]
+- [[Effects]] - `method` [EXTRACTED]
+- [[texture()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/ExplosionFX

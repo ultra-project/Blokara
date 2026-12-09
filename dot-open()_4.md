@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "i18n.js"
+community: "commands.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/i18njs
+  - community/commandsjs
 ---
 
 # .open()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SignEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/i18njs
+#graphify/code #graphify/EXTRACTED #community/commandsjs

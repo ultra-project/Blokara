@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sleep.js"
 type: "code"
-community: "obtention.test.js"
+community: "simulation-hooks.js"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/simulation-hooksjs
 ---
 
 # .update()
@@ -20,4 +20,4 @@ tags:
 - [[dayTicks()]] - `calls` [EXTRACTED]
 - [[nextMorning()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

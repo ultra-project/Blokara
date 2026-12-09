@@ -30,7 +30,7 @@ tags:
 - [[pick()_1]] - `imports` [EXTRACTED]
 - [[rand()]] - `imports` [EXTRACTED]
 - [[rumbleSound()]] - `contains` [EXTRACTED]
-- [[smooth()_3]] - `contains` [EXTRACTED]
+- [[smooth()_1]] - `contains` [EXTRACTED]
 - [[sweepOsc()]] - `imports` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 
