@@ -404,6 +404,12 @@ export class Mob {
     this.faceYaw = Math.atan2(dx, dz);
   }
 
+  /** Le corps est-il tourné vers (dx, dz), à `tolerance` radians près ? */
+  facing(dx, dz, tolerance = 0.2) {
+    const d = Math.atan2(dx, dz) - this.yaw;
+    return Math.abs(Math.atan2(Math.sin(d), Math.cos(d))) <= tolerance;
+  }
+
   /** Charge du sanglier ardent : élan horizontal, à peine décollé du sol. */
   dash(nx, nz) {
     const v = this.body.velocity;
@@ -707,7 +713,8 @@ export class Mob {
     v.x += (dx / len * sp - v.x) * 0.2;
     v.y += (dy / len * sp + bob - v.y) * 0.2;
     v.z += (dz / len * sp - v.z) * 0.2;
-    if (Math.hypot(dx, dz) > 0.2) this.faceYaw = Math.atan2(dx, dz);
+    // En combat, le flambeur et le spectre restent tournés vers leur cible, quelle que soit leur dérive.
+    if (!this.aiming && Math.hypot(dx, dz) > 0.2) this.faceYaw = Math.atan2(dx, dz);
   }
 
   /** Y a-t-il devant un obstacle d'un seul bloc de haut, franchissable en sautant ? */

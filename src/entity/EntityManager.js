@@ -679,17 +679,20 @@ export class EntityManager {
   /** Boule de feu tirée par `mob` vers `target` ('petite' : flambeur, 'grosse' : spectre, 'boulette' : papier). */
   shootFireball(mob, target, kind = 'petite') {
     const big = kind === 'grosse', paper = kind === 'boulette';
-    const from = new THREE.Vector3(mob.position.x, mob.position.y + mob.spec.eye - (big ? 0.6 : 0.2), mob.position.z);
+    const p = mob.position;
     const th = target.height ?? target.spec?.height ?? 1.8;
     const to = new THREE.Vector3(target.position.x, target.position.y + th * 0.5, target.position.z);
+    // On ne tire que face à sa cible : le corps est remis dans l'axe au moment du tir.
+    const dx = to.x - p.x, dz = to.z - p.z;
+    if (Math.hypot(dx, dz) > 1e-3) { mob.yaw = Math.atan2(dx, dz); mob.faceYaw = undefined; }
+    const fx = Math.sin(mob.yaw), fz = Math.cos(mob.yaw);
+    // Elle naît devant la créature (la bouche du spectre), pas en son centre ni dans son dos.
+    const reach = mob.spec.width / 2 + 0.4;
+    const from = new THREE.Vector3(p.x + fx * reach, p.y + mob.spec.eye - (big ? 0.4 : 0.2), p.z + fz * reach);
     const speed = big ? 11 : paper ? 12 : 14, spread = big ? 0.02 : paper ? 0.05 : 0.07;
     const ball = new Fireball(kind, from, aimFireball(from, to, speed, this.rng, spread), { shooter: mob });
-    // Elle part du bord de la créature, pas de son centre.
-    ball.position.addScaledVector(ball.velocity, (mob.spec.width / 2 + 0.4) / ball.velocity.length());
-    ball.previous.copy(ball.position);
     if (this.scene) ball.attach(this.group);
     this.fireballs.push(ball);
-    const p = mob.position;
     events.emit('mob:shoot', { mob, x: p.x, y: p.y, z: p.z, type: mob.type, kind });
     return ball;
   }
