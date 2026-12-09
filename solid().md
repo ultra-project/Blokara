@@ -12,7 +12,7 @@ tags:
 # solid()
 
 ## Connections
-- [[setup()_4]] - `indirect_call` [INFERRED]
+- [[setup()_2]] - `indirect_call` [INFERRED]
 - [[trident-masse.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Playerjs

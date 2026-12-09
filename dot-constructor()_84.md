@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/trialFX.js"
 type: "code"
-community: "ai-merveilles.js"
-location: "L141"
+community: "TrialFX"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ai-merveillesjs
+  - community/TrialFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[CopperGolemGoal]] - `method` [EXTRACTED]
+- [[TrialFX]] - `method` [EXTRACTED]
+- [[keyVoxels()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs
+#graphify/code #graphify/EXTRACTED #community/TrialFX

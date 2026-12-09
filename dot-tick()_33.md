@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "ai.js"
+community: "Mob.js"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Mobjs
 ---
 
 # .tick()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LaserGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/commands.js"
 type: "code"
-community: "InventoryScreen"
+community: "commands.js"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/commandsjs
 ---
 
 # COMMANDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[commands.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/commandsjs

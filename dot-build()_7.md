@@ -1,25 +1,25 @@
 ---
 source_file: "src/render/workbenchAnimations.js"
 type: "code"
-community: "workbenchAnimations.js"
+community: "buildHeldItem"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workbenchAnimationsjs
+  - community/buildHeldItem
 ---
 
 # .build()
 
 ## Connections
-- [[dot-start()_34]] - `calls` [EXTRACTED]
+- [[dot-start()_32]] - `calls` [EXTRACTED]
 - [[WorkbenchAnimations]] - `method` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]
 - [[disposeHeldItem()]] - `calls` [EXTRACTED]
-- [[geometryFrom()_1]] - `calls` [EXTRACTED]
+- [[geometryFrom()_2]] - `calls` [EXTRACTED]
 - [[getTerrainMaterial()]] - `calls` [EXTRACTED]
-- [[haloMaterial()]] - `calls` [EXTRACTED]
+- [[haloMaterial()_1]] - `calls` [EXTRACTED]
 - [[meshOne()_2]] - `calls` [EXTRACTED]
 - [[splitWorkbench()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workbenchAnimationsjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/sacs.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "events.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/eventsjs
 ---
 
 # sacs.js
@@ -31,4 +31,4 @@ tags:
 - [[takeOut()]] - `contains` [EXTRACTED]
 - [[weightOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

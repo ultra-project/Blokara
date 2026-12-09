@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-chip()]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_6]] - `calls` [EXTRACTED]
-- [[dot-spawn()_1]] - `calls` [INFERRED]
+- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
+- [[dot-spawn()]] - `calls` [INFERRED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lightAt

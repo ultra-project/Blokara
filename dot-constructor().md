@@ -1,18 +1,19 @@
 ---
-source_file: "src/gameplay/xpOrbs.js"
+source_file: "src/render/Quality.js"
 type: "code"
-community: "behaviors.js"
-location: "L53"
+community: "Quality.js"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/Qualityjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[XpOrbs]] - `method` [EXTRACTED]
-- [[orbTexture()]] - `calls` [EXTRACTED]
+- [[dot-reset()]] - `calls` [EXTRACTED]
+- [[QualityGovernor]] - `method` [EXTRACTED]
+- [[levelIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/Qualityjs

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 22
 ---
 
 # EliseGenerator.js
 
-**Members:** 24 nodes
+**Members:** 22 nodes
 
 ## Members
 - [[ALL_CELLS]] - code - src/world/EliseGenerator.js
@@ -14,7 +14,6 @@ members: 24
 - [[COURT_CHEST]] - code - src/world/EliseGenerator.js
 - [[DOOR]] - code - src/world/EliseGenerator.js
 - [[ELISE_HOUSE]] - code - src/world/EliseGenerator.js
-- [[ELISE_LOOT_TABLES]] - code - src/world/EliseGenerator.js
 - [[ELISE_ORIGIN]] - code - src/world/EliseGenerator.js
 - [[EliseGenerator.js]] - code - src/world/EliseGenerator.js
 - [[FONT]] - code - src/world/EliseGenerator.js
@@ -30,7 +29,6 @@ members: 24
 - [[centroid]] - code - src/world/EliseGenerator.js
 - [[distToLine()]] - code - src/world/EliseGenerator.js
 - [[inPolygon()]] - code - src/world/EliseGenerator.js
-- [[lyretteBush()]] - code - src/world/EliseGenerator.js
 - [[src_data_elise_osm]] - concept
 
 ## Live Query (requires Dataview plugin)
@@ -42,25 +40,22 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_elise-ville.test.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
-- 4 edges to [[_COMMUNITY_EliseGenerator]]
 - 4 edges to [[_COMMUNITY_EliseCity.js]]
-- 3 edges to [[_COMMUNITY_obtention.test.js]]
-- 3 edges to [[_COMMUNITY_getItem]]
+- 4 edges to [[_COMMUNITY_constants.js]]
+- 3 edges to [[_COMMUNITY_EliseGenerator]]
+- 3 edges to [[_COMMUNITY_dot-fillChunk]]
+- 3 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_items.js]]
 - 2 edges to [[_COMMUNITY_dot-cityColumn]]
-- 2 edges to [[_COMMUNITY_dot-landmarkColumn]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_passage.js]]
-- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
-- 1 edge to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_structuresindex.js]]
-- 1 edge to [[_COMMUNITY_NetherGenerator.js]]
-- 1 edge to [[_COMMUNITY_blockReader.js]]
+- 1 edge to [[_COMMUNITY_gameplayepreuves.js]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[EliseGenerator.js]] - degree 55, connects to 16 communities
-- [[ELISE_LOOT_TABLES]] - degree 4, connects to 3 communities
-- [[lyretteBush()]] - degree 3, connects to 2 communities
+- [[EliseGenerator.js]] - degree 55, connects to 14 communities
 - [[distToLine()]] - degree 3, connects to 1 community
 - [[WALK]] - degree 2, connects to 1 community
+- [[ARCHIVE_FLOOR]] - degree 2, connects to 1 community

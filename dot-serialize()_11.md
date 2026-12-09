@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/render/Weather.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L148"
+community: "Weather"
+location: "L412"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/Weather
 ---
 
 # .serialize()
 
 ## Connections
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-serialize()_10]] - `calls` [INFERRED]
+- [[Weather]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/Weather

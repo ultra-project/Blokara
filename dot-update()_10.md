@@ -1,23 +1,20 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/render/elytraFX.js"
 type: "code"
-community: "SleepController"
-location: "L112"
+community: "ElytraFX"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SleepController
+  - community/ElytraFX
 ---
 
 # .update()
 
 ## Connections
-- [[dot-monsterNear()]] - `calls` [EXTRACTED]
-- [[dot-say()]] - `calls` [EXTRACTED]
-- [[dot-wake()]] - `calls` [EXTRACTED]
-- [[SleepController]] - `method` [EXTRACTED]
-- [[canSleepAt()]] - `calls` [EXTRACTED]
-- [[dayTicks()]] - `calls` [EXTRACTED]
-- [[nextMorning()]] - `calls` [EXTRACTED]
+- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[dot-light()_1]] - `calls` [EXTRACTED]
+- [[ElytraFX]] - `method` [EXTRACTED]
+- [[rnd()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SleepController
+#graphify/code #graphify/EXTRACTED #community/ElytraFX

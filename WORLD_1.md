@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "obtention.test.js"
+community: "crafting.js"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/craftingjs
 ---
 
 # WORLD
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[obtention.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

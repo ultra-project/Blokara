@@ -21,7 +21,7 @@ members: 15
 - [[dot-rocketTrail()]] - code - src/render/particles.js
 - [[dot-smoke()]] - code - src/render/particles.js
 - [[dot-spark()]] - code - src/render/particles.js
-- [[dot-splash()_1]] - code - src/render/particles.js
+- [[dot-splash()]] - code - src/render/particles.js
 - [[dot-wheelSparks()]] - code - src/render/particles.js
 
 ## Live Query (requires Dataview plugin)
@@ -36,7 +36,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_dot-lightAt]]
 
 ## Top bridge nodes
-- [[dot-splash()_1]] - degree 5, connects to 2 communities
+- [[dot-splash()]] - degree 5, connects to 2 communities
 - [[dot-emitAmbient()]] - degree 11, connects to 1 community
 - [[dot-spark()]] - degree 9, connects to 1 community
 - [[dot-fireSmoke()]] - degree 8, connects to 1 community

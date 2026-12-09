@@ -1,17 +1,18 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/dynamite.test.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L21"
+community: "explosifs.test.js"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/explosifstestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[dynamite.test.js]] - `contains` [EXTRACTED]
+- [[setup()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

@@ -1,17 +1,18 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "LucineGoal"
-location: "L918"
+community: "FugitiveGoal"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LucineGoal
+  - community/FugitiveGoal
 ---
 
 # .canContinue()
 
 ## Connections
-- [[PaperGoal]] - `method` [EXTRACTED]
+- [[dot-near()_6]] - `calls` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LucineGoal
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

@@ -1,22 +1,19 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L174"
+community: "StationAnimations"
+location: "L1427"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/StationAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_6]] - `calls` [INFERRED]
-- [[dot-render()_9]] - `calls` [INFERRED]
-- [[dot-tick()_31]] - `calls` [EXTRACTED]
-- [[dot-updateBlasts()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-step()_5]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/StationAnimations

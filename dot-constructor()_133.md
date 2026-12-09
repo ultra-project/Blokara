@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/structures/index.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "ChunkWriter"
-location: "L189"
+community: "offline.js"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/offlinejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Structures]] - `method` [EXTRACTED]
+- [[dot-build()_10]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/offlinejs

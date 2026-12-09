@@ -1,22 +1,25 @@
 ---
-source_file: "src/ui/WorldMap.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "minimap.test.js"
-location: "L317"
+community: "buildHeldItem"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/buildHeldItem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-drawBase()]] - `calls` [EXTRACTED]
-- [[dot-drawTarget()]] - `calls` [EXTRACTED]
-- [[dot-fillPreviews()]] - `calls` [EXTRACTED]
-- [[dot-resize()_1]] - `calls` [EXTRACTED]
-- [[WorldMap]] - `method` [EXTRACTED]
-- [[screenToWorld()]] - `calls` [EXTRACTED]
+- [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[addGlint()]] - `calls` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
+- [[applyArmor()]] - `calls` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[isEnchanted()]] - `calls` [EXTRACTED]
+- [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/buildHeldItem

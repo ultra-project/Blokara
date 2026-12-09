@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "potions-lot10.test.js"
+community: "Player"
 location: "L1217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/Player
 ---
 
 # .respawnPosition()
@@ -18,4 +18,4 @@ tags:
 - [[Player]] - `method` [EXTRACTED]
 - [[bedRespawnSpot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/Player

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Arrow.js"
 type: "code"
-community: "blockReader.js"
+community: "Arrow.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockReaderjs
+  - community/Arrowjs
 ---
 
 # TIP_GEO
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Arrow.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockReaderjs
+#graphify/code #graphify/EXTRACTED #community/Arrowjs

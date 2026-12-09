@@ -12,7 +12,7 @@ tags:
 # .onOpen()
 
 ## Connections
-- [[dot-frame()]] - `calls` [EXTRACTED]
+- [[dot-frame()_2]] - `calls` [EXTRACTED]
 - [[dot-light()_1]] - `calls` [EXTRACTED]
 - [[ElytraFX]] - `method` [EXTRACTED]
 - [[rnd()_4]] - `calls` [EXTRACTED]

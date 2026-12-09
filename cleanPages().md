@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/livres.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "events.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/eventsjs
 ---
 
 # cleanPages()
@@ -17,4 +17,4 @@ tags:
 - [[saveDraft()]] - `calls` [EXTRACTED]
 - [[signBook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

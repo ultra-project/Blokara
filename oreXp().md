@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xp.js"
 type: "code"
-community: "behaviors.js"
+community: "survival.js"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/survivaljs
 ---
 
 # oreXp()
@@ -17,4 +17,4 @@ tags:
 - [[survival.js]] - `imports` [EXTRACTED]
 - [[xp.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

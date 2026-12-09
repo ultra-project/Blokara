@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "Player.js"
+community: "InventoryScreen.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/InventoryScreenjs
 ---
 
 # enchanting.js
@@ -55,4 +55,4 @@ tags:
 - [[trident-masse.test.js]] - `dynamic_import` [EXTRACTED]
 - [[trident.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

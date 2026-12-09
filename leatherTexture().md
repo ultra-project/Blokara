@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "BookScreen"
+community: "t"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/t
 ---
 
 # leatherTexture()
 
 ## Connections
-- [[dot-constructor()_17]] - `calls` [EXTRACTED]
+- [[dot-constructor()_71]] - `calls` [EXTRACTED]
 - [[BookScreen.js]] - `contains` [EXTRACTED]
-- [[rng()_1]] - `calls` [EXTRACTED]
+- [[rng()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/t

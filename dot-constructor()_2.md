@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "Fireball"
-location: "L32"
+community: "EliseGenerator"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/EliseGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

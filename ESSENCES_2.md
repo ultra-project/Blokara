@@ -1,17 +1,18 @@
 ---
-source_file: "tests/nature.test.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "getItem"
-location: "L24"
+community: "mesher.js"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/mesherjs
 ---
 
 # ESSENCES
 
 ## Connections
-- [[nature.test.js]] - `contains` [EXTRACTED]
+- [[itemsicons.js]] - `imports` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/mesherjs

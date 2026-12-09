@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "ai.js"
-location: "L536"
+community: "survival.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/survivaljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[dot-reset()_4]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

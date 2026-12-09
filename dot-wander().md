@@ -12,7 +12,7 @@ tags:
 # .wander()
 
 ## Connections
-- [[dot-tick()_50]] - `calls` [EXTRACTED]
+- [[dot-tick()_15]] - `calls` [EXTRACTED]
 - [[LucineGoal]] - `method` [EXTRACTED]
 - [[airBox()]] - `calls` [EXTRACTED]
 - [[floorBelow()]] - `calls` [EXTRACTED]

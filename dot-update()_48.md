@@ -1,17 +1,20 @@
 ---
-source_file: "src/render/Sky.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "TerrainMaterial.js"
-location: "L110"
+community: "particles.js"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TerrainMaterialjs
+  - community/particlesjs
 ---
 
 # .update()
 
 ## Connections
-- [[Sky]] - `method` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TerrainMaterialjs
+#graphify/code #graphify/EXTRACTED #community/particlesjs

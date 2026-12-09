@@ -1,19 +1,27 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/stationAnimations.js"
 type: "code"
-community: "rand"
-location: "L160"
+community: "stationAnimations.js"
+location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/stationAnimationsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_116]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[noiseBuffer()]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
+- [[StationAnimations]] - `method` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[geometryFrom()_1]] - `calls` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[haloMaterial()]] - `calls` [EXTRACTED]
+- [[hotMaterial()]] - `calls` [EXTRACTED]
+- [[meshOne()_1]] - `calls` [EXTRACTED]
+- [[pixelDisc()]] - `calls` [EXTRACTED]
+- [[splitStation()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/stationAnimationsjs

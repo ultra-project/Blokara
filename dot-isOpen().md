@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/ui/Options.js"
 type: "code"
-community: "BookScreen"
-location: "L95"
+community: "Keybinds"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/Keybinds
 ---
 
 # .isOpen()
 
 ## Connections
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/Keybinds

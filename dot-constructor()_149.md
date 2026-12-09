@@ -1,24 +1,17 @@
 ---
-source_file: "src/entity/Mob.js"
+source_file: "src/world/light.js"
 type: "code"
-community: "Mob.js"
-location: "L117"
+community: "LightEngine"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-applyShape()]] - `calls` [EXTRACTED]
-- [[Body]] - `calls` [EXTRACTED]
-- [[GoalSelector]] - `calls` [EXTRACTED]
-- [[Mob]] - `method` [EXTRACTED]
-- [[buildGoals()]] - `calls` [EXTRACTED]
-- [[pickVariant()]] - `calls` [EXTRACTED]
-- [[sizesOf()]] - `calls` [EXTRACTED]
-- [[validVariant()]] - `calls` [EXTRACTED]
+- [[LightEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/LightEngine

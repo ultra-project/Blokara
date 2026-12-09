@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/BlockEntities.js"
+source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L114"
+community: "survival.js"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/survivaljs
 ---
 
 # .remove()
 
 ## Connections
-- [[dot-ensure()]] - `calls` [EXTRACTED]
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[BlockEntities]] - `method` [EXTRACTED]
+- [[dot-clear()_5]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
+- [[XpOrbs]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

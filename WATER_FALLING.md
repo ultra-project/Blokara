@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "buildChunkMesh"
+community: "constants.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildChunkMesh
+  - community/constantsjs
 ---
 
 # WATER_FALLING
@@ -15,4 +15,4 @@ tags:
 - [[water.js]] - `contains` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildChunkMesh
+#graphify/code #graphify/EXTRACTED #community/constantsjs

@@ -1,24 +1,24 @@
 ---
 source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "buildGoals"
+community: "Mob.js"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Mobjs
 ---
 
 # GuetteurGoal
 
 ## Connections
-- [[dot-constructor()_61]] - `method` [EXTRACTED]
-- [[dot-stop()_18]] - `method` [EXTRACTED]
-- [[dot-tick()_23]] - `method` [EXTRACTED]
+- [[dot-constructor()_102]] - `method` [EXTRACTED]
+- [[dot-stop()_27]] - `method` [EXTRACTED]
+- [[dot-tick()_38]] - `method` [EXTRACTED]
 - [[MeleeGoal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai-profondeurs.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 - [[creatures-lot6d.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Mobjs

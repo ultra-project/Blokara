@@ -1,19 +1,28 @@
 ---
-source_file: "src/audio/surroundings.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "audio.test.js"
-location: "L178"
+community: "PlayerView"
+location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/PlayerView
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()_4]] - `calls` [EXTRACTED]
-- [[dot-updateContext()]] - `calls` [EXTRACTED]
-- [[Surroundings]] - `method` [EXTRACTED]
+- [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
+- [[dot-sampleSwing()]] - `calls` [EXTRACTED]
+- [[dot-startSwing()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[dot-updateModel()]] - `calls` [EXTRACTED]
+- [[dot-updatePose()]] - `calls` [EXTRACTED]
+- [[PlayerView]] - `method` [EXTRACTED]
+- [[ease()_2]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
+- [[impactTime()]] - `calls` [EXTRACTED]
+- [[isEnchanted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/PlayerView

@@ -12,7 +12,7 @@ tags:
 # beaconPyramid()
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-build()_4]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/InventoryScreen

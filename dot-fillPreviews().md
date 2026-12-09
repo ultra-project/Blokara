@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-prunePreviews()]] - `calls` [EXTRACTED]
-- [[dot-update()_30]] - `calls` [EXTRACTED]
+- [[dot-update()_40]] - `calls` [EXTRACTED]
 - [[WorldMap]] - `method` [EXTRACTED]
 - [[canPreview()]] - `calls` [EXTRACTED]
 - [[chunkKey()]] - `calls` [EXTRACTED]

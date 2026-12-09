@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[dot-build()_5]] - `calls` [EXTRACTED]
 - [[dot-find()]] - `calls` [EXTRACTED]
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
 - [[dot-layout()]] - `calls` [EXTRACTED]
-- [[dot-near()_4]] - `calls` [EXTRACTED]
+- [[dot-near()_2]] - `calls` [EXTRACTED]
 - [[dot-refreshItems()]] - `calls` [EXTRACTED]
 - [[ChestAnimations]] - `method` [EXTRACTED]
 - [[animatedContainer()]] - `calls` [EXTRACTED]

@@ -1,21 +1,18 @@
 ---
-source_file: "src/render/trialFX.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "TrialFX"
-location: "L443"
+community: "Player"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrialFX
+  - community/Player
 ---
 
 # .update()
 
 ## Connections
-- [[dot-ambient()_1]] - `calls` [EXTRACTED]
-- [[dot-scan()_5]] - `calls` [EXTRACTED]
-- [[dot-stepComet()]] - `calls` [EXTRACTED]
-- [[dot-stepUnlock()]] - `calls` [EXTRACTED]
-- [[TrialFX]] - `method` [EXTRACTED]
+- [[dot-step()_8]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrialFX
+#graphify/code #graphify/EXTRACTED #community/Player

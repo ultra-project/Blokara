@@ -1,17 +1,22 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "WeatherState"
-location: "L211"
+community: "Achievements"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeatherState
+  - community/Achievements
 ---
 
 # .constructor()
 
 ## Connections
-- [[Bolt]] - `method` [EXTRACTED]
+- [[dot-add()]] - `calls` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
+- [[blockKey()]] - `calls` [EXTRACTED]
+- [[isHostile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeatherState
+#graphify/code #graphify/EXTRACTED #community/Achievements

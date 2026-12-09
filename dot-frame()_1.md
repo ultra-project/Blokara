@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/Intro.js"
+source_file: "src/ui/LoadingScreen.js"
 type: "code"
 community: "introWater.js"
-location: "L133"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,11 +12,12 @@ tags:
 # .frame()
 
 ## Connections
-- [[dot-animateStage()]] - `calls` [EXTRACTED]
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[dot-start()_21]] - `calls` [EXTRACTED]
-- [[Intro]] - `method` [EXTRACTED]
-- [[easeInOut()]] - `calls` [EXTRACTED]
-- [[introGate()]] - `calls` [EXTRACTED]
+- [[dot-puff()_1]] - `calls` [EXTRACTED]
+- [[dot-show()]] - `calls` [EXTRACTED]
+- [[dot-sprite()]] - `calls` [EXTRACTED]
+- [[LoadingScreen]] - `method` [EXTRACTED]
+- [[dropOffset()]] - `calls` [EXTRACTED]
+- [[project()]] - `calls` [EXTRACTED]
+- [[rng()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

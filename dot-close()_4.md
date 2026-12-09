@@ -1,18 +1,20 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/BookScreen.js"
 type: "code"
-community: "Sheet"
-location: "L137"
+community: "t"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/t
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_52]] - `calls` [EXTRACTED]
-- [[Sheet]] - `method` [EXTRACTED]
+- [[dot-done()]] - `calls` [EXTRACTED]
+- [[dot-onClose()_2]] - `calls` [EXTRACTED]
+- [[dot-startSign()]] - `calls` [EXTRACTED]
+- [[BookScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/t

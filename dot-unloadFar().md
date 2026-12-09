@@ -12,9 +12,9 @@ tags:
 # .unloadFar()
 
 ## Connections
-- [[dot-dispose()_13]] - `calls` [INFERRED]
+- [[dot-dispose()_6]] - `calls` [INFERRED]
 - [[dot-invalidateChunkCache()]] - `calls` [EXTRACTED]
-- [[dot-update()_50]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/World

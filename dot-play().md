@@ -1,21 +1,20 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/gameplay/frissons.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L226"
+community: "frissons.js"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/frissonsjs
 ---
 
 # .play()
 
 ## Connections
-- [[dot-assemble()]] - `calls` [EXTRACTED]
-- [[dot-dissolve()]] - `calls` [EXTRACTED]
-- [[dot-draw()]] - `calls` [EXTRACTED]
-- [[dot-next()]] - `calls` [EXTRACTED]
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[dot-behind()]] - `calls` [EXTRACTED]
+- [[dot-scream()]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[Frissons]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/frissonsjs

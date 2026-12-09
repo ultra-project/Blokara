@@ -8,14 +8,14 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-constructor()_30]] - code - src/render/elytraFX.js
-- [[dot-frame()]] - code - src/render/elytraFX.js
+- [[dot-constructor()_22]] - code - src/render/elytraFX.js
+- [[dot-frame()_2]] - code - src/render/elytraFX.js
 - [[dot-light()_1]] - code - src/render/elytraFX.js
 - [[dot-onBoost()]] - code - src/render/elytraFX.js
 - [[dot-onClose()]] - code - src/render/elytraFX.js
 - [[dot-onCrash()]] - code - src/render/elytraFX.js
 - [[dot-onOpen()]] - code - src/render/elytraFX.js
-- [[dot-update()_18]] - code - src/render/elytraFX.js
+- [[dot-update()_10]] - code - src/render/elytraFX.js
 - [[ElytraFX]] - code - src/render/elytraFX.js
 - [[rnd()_4]] - code - src/render/elytraFX.js
 

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-merveilles.js"
+source_file: "src/render/enchantTable.js"
 type: "code"
-community: "Mob.js"
-location: "L301"
+community: "EnchantTables"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/EnchantTables
 ---
 
 # .constructor()
 
 ## Connections
-- [[SulfurGoal]] - `method` [EXTRACTED]
+- [[EnchantTables]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/EnchantTables

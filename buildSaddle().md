@@ -12,7 +12,7 @@ tags:
 # buildSaddle()
 
 ## Connections
-- [[box()_4]] - `calls` [EXTRACTED]
+- [[box()_2]] - `calls` [EXTRACTED]
 - [[harness.js]] - `contains` [EXTRACTED]
 - [[syncGear()]] - `calls` [EXTRACTED]
 

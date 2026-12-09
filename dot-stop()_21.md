@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "ai.js"
-location: "L562"
+community: "ai-merveilles.js"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/ai-merveillesjs
 ---
 
 # .stop()
 
 ## Connections
-- [[SlimeGoal]] - `method` [EXTRACTED]
+- [[CopperGolemGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

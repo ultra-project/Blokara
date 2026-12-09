@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-clank()]] - `calls` [EXTRACTED]
 - [[dot-dustRing()]] - `calls` [EXTRACTED]
-- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
 - [[dot-onUndress()]] - `calls` [EXTRACTED]
 - [[dot-sawdust()]] - `calls` [EXTRACTED]
 - [[dot-splinters()]] - `calls` [EXTRACTED]

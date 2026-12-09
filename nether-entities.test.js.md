@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "getItem"
+community: "items.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # nether-entities.test.js
@@ -17,7 +17,7 @@ tags:
 - [[BIOME_SPAWNS]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]
 - [[Body.js]] - `imports_from` [EXTRACTED]
-- [[DARK_1]] - `contains` [EXTRACTED]
+- [[DARK_2]] - `contains` [EXTRACTED]
 - [[EntityManager]] - `imports` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[Fireball]] - `imports` [EXTRACTED]
@@ -42,10 +42,10 @@ tags:
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[getItem()]] - `imports` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
-- [[listen()_2]] - `contains` [EXTRACTED]
+- [[listen()_3]] - `contains` [EXTRACTED]
 - [[loot.js]] - `imports_from` [EXTRACTED]
-- [[makeManager()_11]] - `contains` [EXTRACTED]
-- [[makeWorld()_11]] - `contains` [EXTRACTED]
+- [[makeManager()_10]] - `contains` [EXTRACTED]
+- [[makeWorld()_8]] - `contains` [EXTRACTED]
 - [[models.js]] - `imports_from` [EXTRACTED]
 - [[pickHostileType()]] - `imports` [EXTRACTED]
 - [[pickNetherType()]] - `imports` [EXTRACTED]
@@ -54,8 +54,8 @@ tags:
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
 - [[rollBarter()]] - `imports` [EXTRACTED]
 - [[rollLoot()]] - `imports` [EXTRACTED]
-- [[run()_12]] - `contains` [EXTRACTED]
-- [[seeded()_7]] - `contains` [EXTRACTED]
+- [[run()_11]] - `contains` [EXTRACTED]
+- [[seeded()_6]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports_from` [EXTRACTED]
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[src_lang_en]] - `imports_from` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[wearsGold()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemsjs

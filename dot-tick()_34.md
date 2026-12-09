@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "ai.js"
-location: "L158"
+community: "Mob.js"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[LurkGoal]] - `method` [EXTRACTED]
-- [[offset()]] - `calls` [EXTRACTED]
+- [[VexGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

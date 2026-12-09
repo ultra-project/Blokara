@@ -1,18 +1,25 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "Blast.js"
-location: "L111"
+community: "discFX.js"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/discFXjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advance()]] - `calls` [EXTRACTED]
-- [[Blast]] - `method` [EXTRACTED]
+- [[dot-confetti()]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[dot-glyph()]] - `calls` [EXTRACTED]
+- [[dot-push()_1]] - `calls` [INFERRED]
+- [[dot-wave()]] - `calls` [EXTRACTED]
+- [[DiscFX]] - `method` [EXTRACTED]
+- [[bandLevels()]] - `calls` [EXTRACTED]
+- [[bassLevel()]] - `calls` [EXTRACTED]
+- [[clamp01()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

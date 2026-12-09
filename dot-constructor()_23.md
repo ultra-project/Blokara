@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/weaponFX.js"
+source_file: "src/render/mobArmorFX.js"
 type: "code"
-community: "WeaponFX"
-location: "L27"
+community: "MobArmorFX"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WeaponFX
+  - community/MobArmorFX
 ---
 
 # .constructor()
 
 ## Connections
-- [[WeaponFX]] - `method` [EXTRACTED]
+- [[MobArmorFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WeaponFX
+#graphify/code #graphify/EXTRACTED #community/MobArmorFX

@@ -36,11 +36,11 @@ tags:
 - [[potions.js]] - `imports_from` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[run()_4]] - `contains` [EXTRACTED]
+- [[run()_3]] - `contains` [EXTRACTED]
 - [[seen()_1]] - `contains` [EXTRACTED]
 - [[src_lang_fr]] - `imports_from` [EXTRACTED]
 - [[throwables.js]] - `imports_from` [EXTRACTED]
 - [[useItem()]] - `imports` [EXTRACTED]
-- [[world_4]] - `contains` [EXTRACTED]
+- [[world_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

@@ -12,7 +12,7 @@ tags:
 # solidAt()
 
 ## Connections
-- [[dot-update()_16]] - `calls` [EXTRACTED]
+- [[dot-update()_8]] - `calls` [EXTRACTED]
 - [[throwables.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Throwables

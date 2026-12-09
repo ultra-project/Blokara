@@ -1,28 +1,18 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Blast.js"
-location: "L69"
+community: "potions-lot10.test.js"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/potions-lot10testjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-_load()]] - `calls` [EXTRACTED]
-- [[dot-after()]] - `calls` [INFERRED]
-- [[dot-columnSky()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_96]] - `calls` [INFERRED]
-- [[dot-fallbackSkyLight()]] - `calls` [EXTRACTED]
-- [[dot-grassEaten()]] - `calls` [INFERRED]
-- [[dot-liquid()]] - `calls` [EXTRACTED]
-- [[dot-populateVillage()]] - `calls` [INFERRED]
-- [[dot-solid()]] - `calls` [EXTRACTED]
-- [[dot-top()]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
-- [[assertValidPath()]] - `calls` [INFERRED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs

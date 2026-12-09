@@ -12,7 +12,7 @@ tags:
 # .shatter()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[dot-primeDynamite()]] - `calls` [EXTRACTED]
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]

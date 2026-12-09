@@ -1,20 +1,22 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L129"
+community: "t"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/t
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_25]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
-- [[fuseLook()]] - `calls` [EXTRACTED]
-- [[ledOn()]] - `calls` [EXTRACTED]
+- [[dot-open()_7]] - `calls` [EXTRACTED]
+- [[dot-trade()]] - `calls` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
+- [[iconURL()]] - `calls` [EXTRACTED]
+- [[itemName()]] - `calls` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/t

@@ -8,21 +8,21 @@ members: 36
 **Members:** 36 nodes
 
 ## Members
-- [[dot-seat()]] - code - src/entity/Mob.js
+- [[dot-seat()_1]] - code - src/entity/Mob.js
 - [[BOX]] - code - src/entity/harness.js
 - [[HORSE_PIECES]] - code - src/entity/mobArmorModel.js
 - [[IRON_1]] - code - src/entity/harness.js
-- [[LEATHER]] - code - src/entity/harness.js
+- [[LEATHER_1]] - code - src/entity/harness.js
 - [[LEATHER_DARK]] - code - src/entity/harness.js
 - [[MAT_OF]] - code - src/entity/mobArmorModel.js
 - [[PAINTERS]] - code - src/entity/mobArmorModel.js
 - [[RIDEABLE]] - code - src/entity/harness.js
 - [[WOLF_PIECES]] - code - src/entity/mobArmorModel.js
-- [[box()_4]] - code - src/entity/harness.js
+- [[box()_2]] - code - src/entity/harness.js
 - [[buildLabel()]] - code - src/entity/harness.js
 - [[buildPieces()]] - code - src/entity/mobArmorModel.js
 - [[buildSaddle()]] - code - src/entity/harness.js
-- [[clamp()_3]] - code - src/entity/mobArmorModel.js
+- [[clamp()_4]] - code - src/entity/mobArmorModel.js
 - [[crackedScale()]] - code - src/entity/mobArmorModel.js
 - [[disposeArmor()]] - code - src/entity/mobArmorModel.js
 - [[disposePieces()]] - code - src/entity/mobArmorModel.js
@@ -31,7 +31,7 @@ members: 36
 - [[ironTexture()]] - code - src/entity/harness.js
 - [[leatherTexture()_1]] - code - src/entity/harness.js
 - [[lookOf()]] - code - src/entity/mobArmorModel.js
-- [[material()]] - code - src/entity/mobArmorModel.js
+- [[material()_1]] - code - src/entity/mobArmorModel.js
 - [[materials_1]] - code - src/entity/mobArmorModel.js
 - [[mobArmorModel.js]] - code - src/entity/mobArmorModel.js
 - [[nameTexture()]] - code - src/entity/harness.js
@@ -53,12 +53,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_getItem]]
+- 6 edges to [[_COMMUNITY_items.js]]
 - 6 edges to [[_COMMUNITY_Mob.js]]
 - 4 edges to [[_COMMUNITY_Mob]]
-- 3 edges to [[_COMMUNITY_transport.test.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 - 1 edge to [[_COMMUNITY_attelage.js]]
-- 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
 - [[harness.js]] - degree 26, connects to 5 communities

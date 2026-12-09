@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "bannerPatterns.js"
+community: "items/icons.js"
 location: "L2108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/bannerPatternsjs
+  - community/items/iconsjs
 ---
 
 # drawIcon()
@@ -23,4 +23,4 @@ tags:
 - [[iconMask()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/bannerPatternsjs
+#graphify/code #graphify/EXTRACTED #community/items/iconsjs

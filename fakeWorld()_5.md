@@ -1,17 +1,17 @@
 ---
-source_file: "tests/epreuves.test.js"
+source_file: "tests/coffres.test.js"
 type: "code"
-community: "obtention.test.js"
-location: "L22"
+community: "chestAnimations.js"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/obtentiontestjs
+  - community/chestAnimationsjs
 ---
 
 # fakeWorld()
 
 ## Connections
-- [[epreuves.test.js]] - `contains` [EXTRACTED]
+- [[coffres.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/obtentiontestjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

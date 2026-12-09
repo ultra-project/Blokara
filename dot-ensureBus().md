@@ -12,7 +12,7 @@ tags:
 # .ensureBus()
 
 ## Connections
-- [[dot-constructor()_120]] - `calls` [EXTRACTED]
+- [[dot-constructor()_144]] - `calls` [EXTRACTED]
 - [[dot-play()_4]] - `calls` [EXTRACTED]
 - [[MusicDirector]] - `method` [EXTRACTED]
 - [[createMusicBus()]] - `calls` [EXTRACTED]

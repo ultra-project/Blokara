@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "getItem"
+community: "items.js"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemsjs
 ---
 
 # LOOT
@@ -28,4 +28,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[passage.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemsjs

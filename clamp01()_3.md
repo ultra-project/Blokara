@@ -1,19 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/world/blockTextures.js"
 type: "code"
-community: "portalOpening.js"
-location: "L41"
+community: "blockTextures.js"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/blockTexturesjs
 ---
 
 # clamp01()
 
 ## Connections
-- [[dot-updateRings()]] - `calls` [EXTRACTED]
-- [[phase()]] - `calls` [EXTRACTED]
-- [[portalOpening.js]] - `contains` [EXTRACTED]
+- [[blockTextures.js]] - `contains` [EXTRACTED]
+- [[ramp()]] - `calls` [EXTRACTED]
+- [[texTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/blockTexturesjs

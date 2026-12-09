@@ -35,20 +35,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_getItem]]
-- 5 edges to [[_COMMUNITY_Player.js]]
+- 7 edges to [[_COMMUNITY_InventoryScreen.js]]
 - 4 edges to [[_COMMUNITY_bannerPatterns.js]]
-- 4 edges to [[_COMMUNITY_AvatarPreview.js]]
+- 4 edges to [[_COMMUNITY_buildHeldItem]]
+- 4 edges to [[_COMMUNITY_items.js]]
 - 3 edges to [[_COMMUNITY_PlayerView]]
 - 3 edges to [[_COMMUNITY_mannequins.js]]
 - 3 edges to [[_COMMUNITY_PlayerView.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_potions-lot10.test.js]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
 
 ## Top bridge nodes
-- [[armorModel.js]] - degree 24, connects to 7 communities
-- [[applyArmor()]] - degree 13, connects to 5 communities
+- [[armorModel.js]] - degree 24, connects to 8 communities
+- [[applyArmor()]] - degree 13, connects to 6 communities
 - [[armorTrims.js]] - degree 13, connects to 3 communities
 - [[setWings()]] - degree 4, connects to 2 communities
 - [[TRIM_MATERIALS]] - degree 4, connects to 2 communities

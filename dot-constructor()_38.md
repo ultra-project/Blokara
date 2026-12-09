@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/ItemPreview.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: "ItemPreview"
-location: "L14"
+community: "Stats"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreview
+  - community/Stats
 ---
 
 # .constructor()
 
 ## Connections
-- [[ItemPreview]] - `method` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreview
+#graphify/code #graphify/EXTRACTED #community/Stats

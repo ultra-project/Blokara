@@ -1,18 +1,18 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/spawn-eggs.test.js"
 type: "code"
-community: "transport.test.js"
-location: "L26"
+community: "blocks.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transporttestjs
+  - community/blocksjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[attelage.test.js]] - `contains` [EXTRACTED]
 - [[makeManager()]] - `calls` [EXTRACTED]
+- [[spawn-eggs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transporttestjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

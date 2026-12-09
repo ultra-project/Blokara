@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/entity/ai-profondeurs.js"
 type: "code"
-community: "PotionFX"
-location: "L68"
+community: "Mob.js"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[GustGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/Mobjs

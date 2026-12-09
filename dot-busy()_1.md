@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "introWater.js"
-location: "L42"
+community: "portalOpening.js"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/introWaterjs
+  - community/portalOpeningjs
 ---
 
 # .busy()
 
 ## Connections
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[PortalOpening]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/introWaterjs
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "ai.js"
-location: "L13"
+community: "survival.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/survivaljs
 ---
 
 # .constructor()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

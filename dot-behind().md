@@ -12,8 +12,8 @@ tags:
 # .behind()
 
 ## Connections
-- [[dot-play()_2]] - `calls` [EXTRACTED]
-- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
 - [[Frissons]] - `method` [EXTRACTED]
 - [[rand()_1]] - `calls` [EXTRACTED]
 

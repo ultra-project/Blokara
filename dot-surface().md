@@ -2,7 +2,7 @@
 source_file: "src/ui/introWater.js"
 type: "code"
 community: "introWater.js"
-location: "L140"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-level()_1]] - `calls` [EXTRACTED]
-- [[dot-paint()_1]] - `calls` [EXTRACTED]
-- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[dot-paint()]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `calls` [EXTRACTED]
 - [[WaterSim]] - `method` [EXTRACTED]
-- [[smooth()_4]] - `calls` [EXTRACTED]
+- [[smooth()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

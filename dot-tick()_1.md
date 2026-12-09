@@ -1,18 +1,20 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/gameplay/achievements.js"
 type: "code"
-community: "Fireball"
-location: "L44"
+community: "Achievements"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/Achievements
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-impact()]] - `calls` [EXTRACTED]
-- [[Fireball]] - `method` [EXTRACTED]
+- [[dot-checkItem()]] - `calls` [EXTRACTED]
+- [[dot-save()]] - `calls` [EXTRACTED]
+- [[dot-unlock()]] - `calls` [EXTRACTED]
+- [[Achievements]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/Achievements

@@ -16,7 +16,7 @@ tags:
 - [[dot-onClose()]] - `calls` [EXTRACTED]
 - [[dot-onCrash()]] - `calls` [EXTRACTED]
 - [[dot-onOpen()]] - `calls` [EXTRACTED]
-- [[dot-update()_18]] - `calls` [EXTRACTED]
+- [[dot-update()_10]] - `calls` [EXTRACTED]
 - [[elytraFX.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ElytraFX

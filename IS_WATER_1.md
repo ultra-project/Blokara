@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/blockReader.js"
 type: "code"
-community: "Vehicle.js"
+community: "ai.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehiclejs
+  - community/aijs
 ---
 
 # IS_WATER
@@ -19,4 +19,4 @@ tags:
 - [[blockReader.js]] - `contains` [EXTRACTED]
 - [[spawning.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehiclejs
+#graphify/code #graphify/EXTRACTED #community/aijs

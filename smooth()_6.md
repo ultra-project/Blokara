@@ -1,19 +1,23 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "rand"
-location: "L132"
+community: "PlayerView"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rand
+  - community/PlayerView
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-update()_37]] - `calls` [EXTRACTED]
-- [[ambience.js]] - `contains` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-glideTilt()]] - `calls` [EXTRACTED]
+- [[dot-gripPole()]] - `calls` [EXTRACTED]
+- [[dot-updateBow3()]] - `calls` [EXTRACTED]
+- [[dot-updateCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[dot-updateModel()]] - `calls` [EXTRACTED]
+- [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rand
+#graphify/code #graphify/EXTRACTED #community/PlayerView

@@ -1,29 +1,36 @@
 ---
 type: community
-members: 21
+members: 28
 ---
 
 # attelage.js
 
-**Members:** 21 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[dot-constructor()_4]] - code - src/render/leashes.js
+- [[dot-close()_10]] - code - src/ui/NameTagEditor.js
+- [[dot-constructor()_128]] - code - src/render/leashes.js
+- [[dot-constructor()_129]] - code - src/ui/NameTagEditor.js
+- [[dot-isOpen()_8]] - code - src/ui/NameTagEditor.js
+- [[dot-onClose()_5]] - code - src/ui/NameTagEditor.js
+- [[dot-open()_10]] - code - src/ui/NameTagEditor.js
 - [[dot-put()]] - code - src/render/leashes.js
-- [[dot-update()_2]] - code - src/render/leashes.js
+- [[dot-update()_46]] - code - src/render/leashes.js
 - [[KNOT]] - code - src/render/leashes.js
 - [[LEASH_BREAK]] - code - src/gameplay/attelage.js
 - [[LEASH_SLACK]] - code - src/gameplay/attelage.js
 - [[LeashRenderer]] - code - src/render/leashes.js
-- [[MOB_INTERACTIONS]] - code - src/entity/hooks.js
+- [[NAME_CHARS]] - code - src/gameplay/attelage.js
+- [[NameTagEditor]] - code - src/ui/NameTagEditor.js
+- [[NameTagEditor.js]] - code - src/ui/NameTagEditor.js
 - [[ROPE_A]] - code - src/render/leashes.js
 - [[ROPE_B]] - code - src/render/leashes.js
 - [[attelage.js]] - code - src/gameplay/attelage.js
 - [[canLeash()]] - code - src/gameplay/attelage.js
 - [[collarPoint()]] - code - src/gameplay/attelage.js
-- [[consume()]] - code - src/gameplay/attelage.js
-- [[creative()]] - code - src/gameplay/attelage.js
-- [[drop()]] - code - src/gameplay/attelage.js
+- [[consume()_3]] - code - src/gameplay/attelage.js
+- [[creative()_2]] - code - src/gameplay/attelage.js
+- [[drop()_1]] - code - src/gameplay/attelage.js
 - [[holderPoint()]] - code - src/gameplay/attelage.js
 - [[leashes.js]] - code - src/render/leashes.js
 - [[ropePoints()]] - code - src/render/leashes.js
@@ -38,25 +45,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_transport.test.js]]
-- 3 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_potionEffects.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_t]]
-- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 6 edges to [[_COMMUNITY_getItem]]
+- 5 edges to [[_COMMUNITY_main.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_events.js]]
+- 3 edges to [[_COMMUNITY_t]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_potionEffects.js]]
 - 1 edge to [[_COMMUNITY_bardes.js]]
-- 1 edge to [[_COMMUNITY_commerce.js]]
-- 1 edge to [[_COMMUNITY_faune.js]]
-- 1 edge to [[_COMMUNITY_merveilles.js]]
-- 1 edge to [[_COMMUNITY_morts-vivants.js]]
 - 1 edge to [[_COMMUNITY_harness.js]]
 
 ## Top bridge nodes
-- [[attelage.js]] - degree 26, connects to 8 communities
-- [[MOB_INTERACTIONS]] - degree 8, connects to 7 communities
+- [[attelage.js]] - degree 26, connects to 7 communities
 - [[leashes.js]] - degree 12, connects to 3 communities
-- [[dot-update()_2]] - degree 6, connects to 1 community
-- [[LeashRenderer]] - degree 5, connects to 1 community
+- [[NameTagEditor.js]] - degree 6, connects to 2 communities
+- [[NameTagEditor]] - degree 7, connects to 1 community
+- [[dot-update()_46]] - degree 6, connects to 1 community

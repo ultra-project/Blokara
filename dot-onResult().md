@@ -2,7 +2,7 @@
 source_file: "src/world/WorkerPool.js"
 type: "code"
 community: "introWater.js"
-location: "L68"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,8 @@ tags:
 # .onResult()
 
 ## Connections
-- [[dot-constructor()_68]] - `calls` [EXTRACTED]
-- [[dot-pump()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_15]] - `calls` [EXTRACTED]
+- [[dot-pump()]] - `calls` [EXTRACTED]
 - [[WorkerPool]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

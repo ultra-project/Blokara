@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/enchantTable.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "EnchantTables"
-location: "L320"
+community: "audio.test.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EnchantTables
+  - community/audiotestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[EnchantTables]] - `method` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EnchantTables
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

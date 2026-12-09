@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/commerce.js"
+source_file: "tests/explosifs.test.js"
 type: "code"
-community: "commerce.js"
-location: "L133"
+community: "explosifs.test.js"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/commercejs
+  - community/explosifstestjs
 ---
 
 # seeded()
 
 ## Connections
-- [[commerce.js]] - `contains` [EXTRACTED]
-- [[offersFor()]] - `calls` [EXTRACTED]
+- [[explosifs.test.js]] - `contains` [EXTRACTED]
+- [[setup()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/commercejs
+#graphify/code #graphify/EXTRACTED #community/explosifstestjs

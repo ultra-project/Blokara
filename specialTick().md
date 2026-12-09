@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "profondeurs.js"
+community: "EntityManager.js"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/EntityManagerjs
 ---
 
 # specialTick()
 
 ## Connections
-- [[dot-tick()_31]] - `calls` [EXTRACTED]
+- [[dot-tick()_30]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[moveBlock()]] - `calls` [EXTRACTED]
 - [[specials.js]] - `contains` [EXTRACTED]
 - [[teleportAway()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

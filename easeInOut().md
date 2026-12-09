@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-animateStage()]] - `calls` [EXTRACTED]
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
+- [[dot-frame()]] - `calls` [EXTRACTED]
 - [[Intro.js]] - `contains` [EXTRACTED]
-- [[clamp01()_4]] - `calls` [EXTRACTED]
+- [[clamp01()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -13,11 +13,11 @@ tags:
 
 ## Connections
 - [[dot-areaReady()]] - `calls` [EXTRACTED]
-- [[dot-get()_5]] - `calls` [EXTRACTED]
+- [[dot-get()_4]] - `calls` [EXTRACTED]
 - [[dot-gravityTick()]] - `calls` [EXTRACTED]
 - [[dot-liquidTick()]] - `calls` [EXTRACTED]
 - [[dot-park()]] - `calls` [EXTRACTED]
-- [[dot-tick()_52]] - `calls` [EXTRACTED]
+- [[dot-tick()_49]] - `calls` [EXTRACTED]
 - [[Simulation]] - `method` [EXTRACTED]
 - [[posKey()_2]] - `calls` [EXTRACTED]
 - [[scheduledTick()]] - `calls` [EXTRACTED]

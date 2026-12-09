@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "glow"
+community: "vnoise"
 location: "L1119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/glow
+  - community/vnoise
 ---
 
 # glow()
@@ -27,4 +27,4 @@ tags:
 - [[rodeur()]] - `calls` [EXTRACTED]
 - [[sentinelle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/glow
+#graphify/code #graphify/EXTRACTED #community/vnoise

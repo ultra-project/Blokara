@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-buildCrystal()]] - `method` [EXTRACTED]
-- [[dot-constructor()_10]] - `method` [EXTRACTED]
+- [[dot-constructor()_21]] - `method` [EXTRACTED]
 - [[dot-onExplode()]] - `method` [EXTRACTED]
 - [[dot-onEyeDrop()]] - `method` [EXTRACTED]
 - [[dot-onEyeHover()]] - `method` [EXTRACTED]
@@ -23,10 +23,10 @@ tags:
 - [[dot-onRefused()]] - `method` [EXTRACTED]
 - [[dot-onTeleport()]] - `method` [EXTRACTED]
 - [[dot-onWilt()]] - `method` [EXTRACTED]
-- [[dot-scan()]] - `method` [EXTRACTED]
+- [[dot-scan()_1]] - `method` [EXTRACTED]
 - [[dot-sq()]] - `method` [EXTRACTED]
-- [[dot-update()_11]] - `method` [EXTRACTED]
-- [[dot-warmObjects()_2]] - `method` [EXTRACTED]
+- [[dot-update()_5]] - `method` [EXTRACTED]
+- [[dot-warmObjects()_1]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[passageFX.js]] - `contains` [EXTRACTED]
 

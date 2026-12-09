@@ -1,22 +1,17 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L95"
+community: "Vehicle.js"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-add()_2]] - `calls` [EXTRACTED]
-- [[dot-checkItem()]] - `calls` [EXTRACTED]
-- [[dot-unlock()]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
-- [[blockKey()]] - `calls` [EXTRACTED]
-- [[isHostile()]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

@@ -1,19 +1,21 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "Blast.js"
-location: "L54"
+community: "survival.js"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/survivaljs
 ---
 
 # .reset()
 
 ## Connections
-- [[dot-advance()]] - `calls` [INFERRED]
-- [[dot-constructor()_97]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[dot-constructor()_82]] - `calls` [EXTRACTED]
+- [[dot-dropOnDeath()]] - `calls` [EXTRACTED]
+- [[dot-restore()_1]] - `calls` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[newSeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

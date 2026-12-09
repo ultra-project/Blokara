@@ -1,26 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/weather.js"
 type: "code"
-community: "Player.js"
-location: "L26"
+community: "Weather.js"
+location: "L78"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Playerjs
+  - graphify/EXTRACTED
+  - community/Weatherjs
 ---
 
 # .set()
 
 ## Connections
-- [[dot-changed()]] - `calls` [EXTRACTED]
-- [[dot-damage()_1]] - `calls` [INFERRED]
-- [[dot-giveCreativeStarter()]] - `calls` [INFERRED]
-- [[dot-pickBlock()]] - `calls` [INFERRED]
-- [[dot-updateActions()]] - `calls` [INFERRED]
-- [[dot-useBucket()]] - `calls` [INFERRED]
-- [[dot-useDurability()]] - `calls` [INFERRED]
-- [[Inventory]] - `method` [EXTRACTED]
-- [[archer()]] - `calls` [INFERRED]
-- [[fakePlayer()_4]] - `calls` [INFERRED]
+- [[WeatherState]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/Weatherjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/abattage.js"
 type: "code"
-community: "treeFall.js"
+community: "crafting.js"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/treeFalljs
+  - community/craftingjs
 ---
 
 # holdsAxe()
@@ -15,4 +15,4 @@ tags:
 - [[abattage.js]] - `contains` [EXTRACTED]
 - [[fellTree()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/treeFalljs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

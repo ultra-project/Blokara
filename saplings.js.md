@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "saplings.js"
+community: "trees.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/saplingsjs
+  - community/treesjs
 ---
 
 # saplings.js
@@ -27,7 +27,7 @@ tags:
 - [[growSapling()]] - `contains` [EXTRACTED]
 - [[growTree()]] - `imports` [EXTRACTED]
 - [[hasRoom()]] - `contains` [EXTRACTED]
-- [[lightAt()_1]] - `contains` [EXTRACTED]
+- [[lightAt()_2]] - `contains` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[registerRandomTick()]] - `imports` [EXTRACTED]
 - [[sameBase()]] - `imports` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[withState()]] - `imports` [EXTRACTED]
 - [[worldIO()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/saplingsjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

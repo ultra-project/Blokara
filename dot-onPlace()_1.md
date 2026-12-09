@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/bannerCloth.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "BannerCloth"
-location: "L122"
+community: "mannequins.js"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BannerCloth
+  - community/mannequinsjs
 ---
 
 # .onPlace()
 
 ## Connections
-- [[dot-paint()]] - `calls` [EXTRACTED]
-- [[dot-scan()_1]] - `calls` [EXTRACTED]
-- [[BannerCloth]] - `method` [EXTRACTED]
-- [[hexRGB()_1]] - `calls` [EXTRACTED]
+- [[dot-rigAt()]] - `calls` [EXTRACTED]
+- [[dot-sawdust()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BannerCloth
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

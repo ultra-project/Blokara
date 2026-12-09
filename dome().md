@@ -17,7 +17,7 @@ tags:
 - [[drawFlowerSprite()]] - `calls` [EXTRACTED]
 - [[drawSunflowerHead()]] - `calls` [EXTRACTED]
 - [[flowerSprites.js]] - `contains` [EXTRACTED]
-- [[grain()]] - `calls` [EXTRACTED]
+- [[grain()_1]] - `calls` [EXTRACTED]
 - [[sh()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/flowerSpritesjs

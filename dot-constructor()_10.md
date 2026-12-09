@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/audio/surroundings.js"
 type: "code"
-community: "trialFX.js"
-location: "L70"
+community: "surroundings.js"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trialFXjs
+  - community/surroundingsjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[orbGeometry()]] - `calls` [EXTRACTED]
+- [[Surroundings]] - `method` [EXTRACTED]
+- [[buildKindTable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trialFXjs
+#graphify/code #graphify/EXTRACTED #community/surroundingsjs

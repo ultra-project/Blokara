@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/saplings.js"
 type: "code"
-community: "saplings.js"
+community: "trees.js"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/saplingsjs
+  - community/treesjs
 ---
 
 # SAPLINGS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[saplings.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/saplingsjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

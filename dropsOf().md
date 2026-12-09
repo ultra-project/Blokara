@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "blocks.js"
+community: "simulation-hooks.js"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/simulation-hooksjs
 ---
 
 # dropsOf()
@@ -19,4 +19,4 @@ tags:
 - [[simulation-hooks.js]] - `contains` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocksjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

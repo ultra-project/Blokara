@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/render/mannequins.js"
 type: "code"
-community: "explosionFX.js"
-location: "L84"
+community: "mannequins.js"
+location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/explosionFXjs
+  - community/mannequinsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-update()_27]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-animate()]] - `calls` [EXTRACTED]
+- [[dot-scan()_4]] - `calls` [EXTRACTED]
+- [[dot-updateDebris()]] - `calls` [EXTRACTED]
+- [[dot-updateGhosts()]] - `calls` [EXTRACTED]
+- [[Mannequins]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/explosionFXjs
+#graphify/code #graphify/EXTRACTED #community/mannequinsjs

@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai-profondeurs.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "buildGoals"
-location: "L74"
+community: "Vehicle.js"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/buildGoals
+  - community/Vehiclejs
 ---
 
 # .tick()
 
 ## Connections
-- [[SniffGoal]] - `method` [EXTRACTED]
+- [[dot-detonate()]] - `calls` [EXTRACTED]
+- [[dot-tick()_30]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/buildGoals
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

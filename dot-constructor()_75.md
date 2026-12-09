@@ -1,17 +1,18 @@
 ---
-source_file: "src/ui/AchievementsView.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L93"
+community: "Vehicle.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[AchievementToast]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

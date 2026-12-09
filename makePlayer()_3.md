@@ -1,18 +1,18 @@
 ---
-source_file: "tests/balise.test.js"
+source_file: "tests/mannequin.test.js"
 type: "code"
-community: "potions-lot10.test.js"
-location: "L38"
+community: "Player"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/potions-lot10testjs
+  - community/Player
 ---
 
 # makePlayer()
 
 ## Connections
-- [[Vitals]] - `calls` [EXTRACTED]
-- [[balise.test.js]] - `contains` [EXTRACTED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[mannequin.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/potions-lot10testjs
+#graphify/code #graphify/EXTRACTED #community/Player

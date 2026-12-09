@@ -12,8 +12,8 @@ tags:
 # tile()
 
 ## Connections
-- [[clamp()_3]] - `calls` [EXTRACTED]
-- [[material()]] - `calls` [EXTRACTED]
+- [[clamp()_4]] - `calls` [EXTRACTED]
+- [[material()_1]] - `calls` [EXTRACTED]
 - [[mobArmorModel.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/harnessjs

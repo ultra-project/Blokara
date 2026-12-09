@@ -12,7 +12,7 @@ tags:
 # showcase()
 
 ## Connections
-- [[consume()_2]] - `calls` [EXTRACTED]
+- [[consume()_4]] - `calls` [EXTRACTED]
 - [[containerAt()]] - `calls` [EXTRACTED]
 - [[drop()_2]] - `calls` [EXTRACTED]
 - [[held()_1]] - `calls` [EXTRACTED]

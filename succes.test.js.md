@@ -12,7 +12,7 @@ tags:
 # succes.test.js
 
 ## Connections
-- [[ACHIEVEMENTS_1]] - `imports` [EXTRACTED]
+- [[ACHIEVEMENTS_2]] - `imports` [EXTRACTED]
 - [[ACH_CATEGORIES]] - `imports` [EXTRACTED]
 - [[Achievements]] - `imports` [EXTRACTED]
 - [[BLOCK]] - `imports` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "tests/cartes-exploration.test.js"
+source_file: "tests/bardes.test.js"
 type: "code"
-community: "cartes-exploration.test.js"
+community: "crafting.js"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cartes-explorationtestjs
+  - community/craftingjs
 ---
 
 # addEventListener()
 
 ## Connections
-- [[cartes-exploration.test.js]] - `contains` [EXTRACTED]
+- [[bardes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cartes-explorationtestjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/saplings.js"
+source_file: "src/gameplay/nature.js"
 type: "code"
-community: "saplings.js"
-location: "L38"
+community: "events.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/saplingsjs
+  - community/eventsjs
 ---
 
 # lightAt()
 
 ## Connections
-- [[saplings.js]] - `contains` [EXTRACTED]
+- [[nature.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/saplingsjs
+#graphify/code #graphify/EXTRACTED #community/eventsjs

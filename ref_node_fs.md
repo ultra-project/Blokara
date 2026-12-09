@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "concept"
-community: "blocks.js"
+community: "crafting.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/blocksjs
+  - community/craftingjs
 ---
 
 # ref_node_fs
 
 ## Connections
+- [[chargement.test.js]] - `imports_from` [EXTRACTED]
 - [[disques.test.js]] - `imports_from` [EXTRACTED]
 - [[obtention.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/blocksjs
+#graphify/concept #graphify/EXTRACTED #community/craftingjs

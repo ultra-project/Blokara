@@ -8,28 +8,28 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[dot-clear()_1]] - code - src/render/blockAnimations.js
-- [[dot-constructor()_1]] - code - src/render/blockAnimations.js
-- [[dot-count()]] - code - src/render/blockAnimations.js
+- [[dot-clear()_12]] - code - src/render/blockAnimations.js
+- [[dot-constructor()_151]] - code - src/render/blockAnimations.js
+- [[dot-count()_9]] - code - src/render/blockAnimations.js
 - [[dot-dropMesh()]] - code - src/render/blockAnimations.js
 - [[dot-finishPop()]] - code - src/render/blockAnimations.js
-- [[dot-land()]] - code - src/render/blockAnimations.js
-- [[dot-lightAt()]] - code - src/render/blockAnimations.js
-- [[dot-mesh()]] - code - src/render/blockAnimations.js
+- [[dot-land()_1]] - code - src/render/blockAnimations.js
+- [[dot-lightAt()_6]] - code - src/render/blockAnimations.js
+- [[dot-mesh()_1]] - code - src/render/blockAnimations.js
 - [[dot-meshed()]] - code - src/render/blockAnimations.js
-- [[dot-near()]] - code - src/render/blockAnimations.js
-- [[dot-onBreak()]] - code - src/render/blockAnimations.js
+- [[dot-near()_8]] - code - src/render/blockAnimations.js
+- [[dot-onBreak()_1]] - code - src/render/blockAnimations.js
 - [[dot-onFall()]] - code - src/render/blockAnimations.js
-- [[dot-onPlace()]] - code - src/render/blockAnimations.js
+- [[dot-onPlace()_2]] - code - src/render/blockAnimations.js
 - [[dot-onSettle()]] - code - src/render/blockAnimations.js
-- [[dot-place()]] - code - src/render/blockAnimations.js
+- [[dot-place()_4]] - code - src/render/blockAnimations.js
 - [[dot-pushPop()]] - code - src/render/blockAnimations.js
-- [[dot-update()_1]] - code - src/render/blockAnimations.js
+- [[dot-update()_53]] - code - src/render/blockAnimations.js
 - [[dot-updateFalling()]] - code - src/render/blockAnimations.js
 - [[dot-updatePops()]] - code - src/render/blockAnimations.js
 - [[BlockAnimations]] - code - src/render/blockAnimations.js
 - [[animatable()]] - code - src/render/blockAnimations.js
-- [[key()_4]] - code - src/render/blockAnimations.js
+- [[key()_7]] - code - src/render/blockAnimations.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,7 +39,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_blockAnimations.test.js]]
+- 7 edges to [[_COMMUNITY_simulation.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
 - 1 edge to [[_COMMUNITY_heldItem.js]]
 
@@ -47,5 +47,5 @@ SORT file.name ASC
 - [[BlockAnimations]] - degree 23, connects to 2 communities
 - [[animatable()]] - degree 6, connects to 2 communities
 - [[dot-updatePops()]] - degree 7, connects to 1 community
-- [[dot-place()]] - degree 4, connects to 1 community
-- [[dot-update()_1]] - degree 4, connects to 1 community
+- [[dot-place()_4]] - degree 4, connects to 1 community
+- [[dot-update()_53]] - degree 4, connects to 1 community

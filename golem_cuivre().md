@@ -12,7 +12,7 @@ tags:
 # golem_cuivre()
 
 ## Connections
-- [[grain()_1]] - `calls` [EXTRACTED]
+- [[grain()_2]] - `calls` [EXTRACTED]
 - [[mix()_2]] - `calls` [EXTRACTED]
 - [[models.js]] - `indirect_call` [INFERRED]
 - [[mul()_3]] - `calls` [EXTRACTED]

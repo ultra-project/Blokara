@@ -1,24 +1,19 @@
 ---
-source_file: "src/render/potionFX.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "PotionFX"
-location: "L105"
+community: "FugitiveGoal"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PotionFX
+  - community/FugitiveGoal
 ---
 
 # .near()
 
 ## Connections
-- [[dot-onBlessure()]] - `calls` [EXTRACTED]
-- [[dot-onBrew()]] - `calls` [EXTRACTED]
-- [[dot-onGust()]] - `calls` [EXTRACTED]
-- [[dot-onOoze()]] - `calls` [EXTRACTED]
-- [[dot-onTrialOmen()]] - `calls` [EXTRACTED]
-- [[dot-onVermin()]] - `calls` [EXTRACTED]
-- [[dot-onWebs()]] - `calls` [EXTRACTED]
-- [[PotionFX]] - `method` [EXTRACTED]
+- [[dot-canContinue()_28]] - `calls` [EXTRACTED]
+- [[dot-canStart()_32]] - `calls` [EXTRACTED]
+- [[AvoidPlayerGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PotionFX
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

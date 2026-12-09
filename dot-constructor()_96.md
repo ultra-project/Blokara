@@ -1,20 +1,17 @@
 ---
-source_file: "src/entity/Blast.js"
+source_file: "src/entity/ai-illageois.js"
 type: "code"
-community: "Blast.js"
-location: "L56"
+community: "Mob.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Blastjs
+  - community/Mobjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-get()_3]] - `calls` [INFERRED]
-- [[Blast]] - `method` [EXTRACTED]
-- [[BlockReader]] - `calls` [EXTRACTED]
-- [[rayGrid()]] - `calls` [EXTRACTED]
+- [[ConjureGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Blastjs
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/passageFX.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "PassageFX"
-location: "L227"
+community: "ParticleSystem"
+location: "L2135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PassageFX
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-scan()]] - `calls` [EXTRACTED]
-- [[dot-sq()]] - `calls` [EXTRACTED]
-- [[PassageFX]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PassageFX
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

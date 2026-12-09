@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/passageFX.js"
 type: "code"
-community: "trialFX.js"
+community: "passageFX.js"
 location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/trialFXjs
+  - community/passageFXjs
 ---
 
 # bindPassageFX()
@@ -15,4 +15,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[passageFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/trialFXjs
+#graphify/code #graphify/EXTRACTED #community/passageFXjs

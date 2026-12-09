@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[Tile]] - `method` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
+- [[mul()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/texTile

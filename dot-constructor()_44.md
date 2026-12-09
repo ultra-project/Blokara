@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/preparation.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "Preparation"
-location: "L7"
+community: "blockIndex"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Preparation
+  - community/blockIndex
 ---
 
 # .constructor()
 
 ## Connections
-- [[Preparation]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Preparation
+#graphify/code #graphify/EXTRACTED #community/blockIndex

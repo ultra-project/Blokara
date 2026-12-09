@@ -25,10 +25,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_EliseCity.js]]
-- 5 edges to [[_COMMUNITY_EliseGenerator]]
-- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 4 edges to [[_COMMUNITY_EliseGenerator]]
+- 2 edges to [[_COMMUNITY_dot-fillChunk]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
 - 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_dot-landmarkColumn]]
 - 1 edge to [[_COMMUNITY_elise-ville.test.js]]
 
 ## Top bridge nodes

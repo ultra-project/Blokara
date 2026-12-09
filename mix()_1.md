@@ -1,26 +1,18 @@
 ---
-source_file: "src/world/blockTextures.js"
+source_file: "src/render/tridentModel.js"
 type: "code"
-community: "ramp"
-location: "L27"
+community: "tridentModel.js"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ramp
+  - community/tridentModeljs
 ---
 
 # mix()
 
 ## Connections
-- [[baleSide()]] - `calls` [EXTRACTED]
-- [[blockTextures.js]] - `indirect_call` [INFERRED]
-- [[comb()]] - `calls` [EXTRACTED]
-- [[deadCoral()]] - `calls` [EXTRACTED]
-- [[hiveTop()]] - `calls` [EXTRACTED]
-- [[jelly()]] - `calls` [EXTRACTED]
-- [[marble()]] - `calls` [EXTRACTED]
-- [[nestFront()]] - `calls` [EXTRACTED]
-- [[ramp()]] - `calls` [EXTRACTED]
-- [[sponge()]] - `calls` [EXTRACTED]
+- [[material()]] - `calls` [EXTRACTED]
+- [[tridentModel.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ramp
+#graphify/code #graphify/EXTRACTED #community/tridentModeljs

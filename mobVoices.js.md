@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/mobVoices.js"
 type: "code"
-community: "filter"
+community: "audio.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/filter
+  - community/audiotestjs
 ---
 
 # mobVoices.js
@@ -28,11 +28,11 @@ tags:
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[noise()]] - `imports` [EXTRACTED]
 - [[offline.js]] - `imports_from` [EXTRACTED]
-- [[rand()_2]] - `imports` [EXTRACTED]
+- [[rand()]] - `imports` [EXTRACTED]
 - [[shape()]] - `contains` [EXTRACTED]
 - [[sounds.js]] - `imports_from` [EXTRACTED]
 - [[synth.js]] - `imports_from` [EXTRACTED]
 - [[vocal()]] - `contains` [EXTRACTED]
 - [[voiceKeyFor()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/filter
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

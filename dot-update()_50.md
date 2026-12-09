@@ -1,23 +1,18 @@
 ---
-source_file: "src/world/World.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "World"
-location: "L264"
+community: "audio.test.js"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
-- [[dot-dispatch()]] - `calls` [EXTRACTED]
-- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
-- [[dot-stitchPending()]] - `calls` [EXTRACTED]
-- [[dot-unloadFar()]] - `calls` [EXTRACTED]
-- [[dot-update()_44]] - `calls` [INFERRED]
-- [[World]] - `method` [EXTRACTED]
+- [[dot-sweep()_2]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

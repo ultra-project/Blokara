@@ -1,17 +1,23 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/entity/Mob.js"
 type: "code"
-community: "PostFX"
-location: "L108"
+community: "Mob"
+location: "L973"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/Mob
 ---
 
 # .render()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[dot-attach()]] - `calls` [EXTRACTED]
+- [[dot-detach()]] - `calls` [EXTRACTED]
+- [[dot-modelKey()]] - `calls` [EXTRACTED]
+- [[dot-renderFlames()]] - `calls` [EXTRACTED]
+- [[Mob]] - `method` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
+- [[syncGear()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/Mob

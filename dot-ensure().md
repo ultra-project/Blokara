@@ -12,8 +12,8 @@ tags:
 # .ensure()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [EXTRACTED]
-- [[dot-remove()_1]] - `calls` [EXTRACTED]
+- [[dot-key()]] - `calls` [EXTRACTED]
+- [[dot-remove()]] - `calls` [EXTRACTED]
 - [[BlockEntities]] - `method` [EXTRACTED]
 - [[newBrewingStand()]] - `calls` [EXTRACTED]
 

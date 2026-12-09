@@ -1,18 +1,18 @@
 ---
-source_file: "src/gameplay/achievements.js"
+source_file: "src/gameplay/xp.js"
 type: "code"
-community: "AchievementsView.js"
-location: "L191"
+community: "survival.js"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AchievementsViewjs
+  - community/survivaljs
 ---
 
 # .add()
 
 ## Connections
-- [[dot-constructor()_74]] - `calls` [EXTRACTED]
-- [[Achievements]] - `method` [EXTRACTED]
+- [[Experience]] - `method` [EXTRACTED]
+- [[pointsToNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AchievementsViewjs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

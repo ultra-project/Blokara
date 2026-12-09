@@ -1,19 +1,20 @@
 ---
-source_file: "src/ui/BookScreen.js"
+source_file: "src/storage/WorldStorage.js"
 type: "code"
-community: "BookScreen"
-location: "L97"
+community: "WorldStorage"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BookScreen
+  - community/WorldStorage
 ---
 
 # .open()
 
 ## Connections
-- [[dot-render()_2]] - `calls` [EXTRACTED]
-- [[dot-showSign()]] - `calls` [EXTRACTED]
-- [[BookScreen]] - `method` [EXTRACTED]
+- [[dot-listWorlds()]] - `calls` [EXTRACTED]
+- [[WorldStorage]] - `method` [EXTRACTED]
+- [[deleteWorld()]] - `calls` [EXTRACTED]
+- [[req()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BookScreen
+#graphify/code #graphify/EXTRACTED #community/WorldStorage

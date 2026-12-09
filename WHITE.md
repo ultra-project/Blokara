@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/balise.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "balise.js"
-location: "L36"
+community: "discFX.js"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/balisejs
+  - community/discFXjs
 ---
 
 # WHITE
 
 ## Connections
-- [[balise.js]] - `contains` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/balisejs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/Quality.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Quality.js"
-location: "L94"
+community: "enchantGlint.js"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qualityjs
+  - community/enchantGlintjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-step()]] - `calls` [EXTRACTED]
-- [[QualityGovernor]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
-- [[run()_3]] - `calls` [INFERRED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qualityjs
+#graphify/code #graphify/EXTRACTED #community/enchantGlintjs

@@ -1,18 +1,18 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/LoadingScreen.js"
 type: "code"
-community: "Menus.js"
-location: "L213"
+community: "introWater.js"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/introWaterjs
 ---
 
 # .nextTip()
 
 ## Connections
-- [[dot-constructor()_127]] - `calls` [EXTRACTED]
-- [[TitleScreen]] - `method` [EXTRACTED]
+- [[dot-show()]] - `calls` [EXTRACTED]
+- [[LoadingScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/introWaterjs

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/survie.test.js"
 type: "code"
-community: "behaviors.js"
+community: "InventoryScreen.js"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/InventoryScreenjs
 ---
 
 # seq()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[survie.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

@@ -26,6 +26,6 @@ tags:
 - [[fract()]] - `contains` [EXTRACTED]
 - [[hash2()]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports_from` [EXTRACTED]
-- [[mul()_1]] - `contains` [EXTRACTED]
+- [[mul()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/explosiveTexturejs

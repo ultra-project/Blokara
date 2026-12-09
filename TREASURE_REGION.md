@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/tresor.js"
 type: "code"
-community: "structures/index.js"
+community: "withState"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/structures/indexjs
+  - community/withState
 ---
 
 # TREASURE_REGION
@@ -15,4 +15,4 @@ tags:
 - [[structuresindex.js]] - `imports` [EXTRACTED]
 - [[tresor.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/structures/indexjs
+#graphify/code #graphify/EXTRACTED #community/withState

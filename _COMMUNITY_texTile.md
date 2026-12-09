@@ -1,26 +1,24 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # texTile
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[dot-constructor()_24]] - code - src/world/blockTextures.js
+- [[dot-constructor()_19]] - code - src/world/blockTextures.js
 - [[dot-each()]] - code - src/world/blockTextures.js
 - [[dot-get()_1]] - code - src/world/blockTextures.js
 - [[dot-getA()]] - code - src/world/blockTextures.js
-- [[dot-set()_3]] - code - src/world/blockTextures.js
+- [[dot-set()_2]] - code - src/world/blockTextures.js
 - [[dot-setA()]] - code - src/world/blockTextures.js
 - [[dot-shade()]] - code - src/world/blockTextures.js
 - [[Tile]] - code - src/world/blockTextures.js
 - [[W()]] - code - src/world/blockTextures.js
-- [[clamp01()_1]] - code - src/world/blockTextures.js
-- [[lum()]] - code - src/world/blockTextures.js
-- [[rng()_2]] - code - src/world/blockTextures.js
-- [[texPixel()]] - code - src/world/blockTextures.js
+- [[lum()_1]] - code - src/world/blockTextures.js
+- [[rng()_3]] - code - src/world/blockTextures.js
 - [[texTile()]] - code - src/world/blockTextures.js
 
 ## Live Query (requires Dataview plugin)
@@ -31,16 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_blockTextures.js]]
-- 5 edges to [[_COMMUNITY_ramp]]
-- 3 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_AvatarPreview.js]]
+- 10 edges to [[_COMMUNITY_blockTextures.js]]
+- 3 edges to [[_COMMUNITY_textures.test.js]]
+- 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_buildHeldItem]]
 
 ## Top bridge nodes
 - [[texTile()]] - degree 13, connects to 3 communities
-- [[W()]] - degree 9, connects to 3 communities
-- [[texPixel()]] - degree 5, connects to 2 communities
-- [[clamp01()_1]] - degree 3, connects to 2 communities
+- [[W()]] - degree 9, connects to 2 communities
 - [[Tile]] - degree 9, connects to 1 community
+- [[dot-shade()]] - degree 3, connects to 1 community
+- [[lum()_1]] - degree 2, connects to 1 community

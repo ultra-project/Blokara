@@ -1,21 +1,21 @@
 ---
-source_file: "src/render/Weather.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "Weather"
-location: "L733"
+community: ".emitAmbient"
+location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather
+  - community/emitAmbient
 ---
 
 # .splash()
 
 ## Connections
-- [[dot-heightAt()]] - `calls` [EXTRACTED]
-- [[dot-precipAt()]] - `calls` [EXTRACTED]
-- [[dot-topBlock()]] - `calls` [EXTRACTED]
-- [[dot-update()_3]] - `calls` [EXTRACTED]
-- [[Weather]] - `method` [EXTRACTED]
+- [[dot-bubble()]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_5]] - `calls` [EXTRACTED]
+- [[dot-spawn()]] - `calls` [INFERRED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
+- [[rnd()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather
+#graphify/code #graphify/EXTRACTED #community/emitAmbient

@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-burstCage()]] - `calls` [EXTRACTED]
 - [[dot-cagePoint()]] - `calls` [EXTRACTED]
-- [[dot-pop()_1]] - `calls` [EXTRACTED]
+- [[dot-pop()]] - `calls` [EXTRACTED]
 - [[dot-sq()_1]] - `calls` [EXTRACTED]
 - [[dot-squareWave()]] - `calls` [EXTRACTED]
 - [[dot-tint()]] - `calls` [EXTRACTED]
 - [[TrialFX]] - `method` [EXTRACTED]
-- [[rnd()_13]] - `calls` [EXTRACTED]
+- [[rnd()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TrialFX

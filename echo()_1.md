@@ -1,20 +1,21 @@
 ---
-source_file: "src/audio/fearSounds.js"
+source_file: "src/audio/synth.js"
 type: "code"
-community: "filter"
-location: "L62"
+community: "offline.js"
+location: "L465"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/filter
+  - community/offlinejs
 ---
 
 # echo()
 
 ## Connections
-- [[distantScreamSound()]] - `calls` [EXTRACTED]
-- [[fearSounds.js]] - `contains` [EXTRACTED]
-- [[filter()]] - `calls` [EXTRACTED]
-- [[screamSound()]] - `calls` [EXTRACTED]
+- [[bigExplosionSound()]] - `calls` [EXTRACTED]
+- [[demonRoarSound()]] - `calls` [EXTRACTED]
+- [[gavelSlamSound()]] - `calls` [EXTRACTED]
+- [[portalBlastSound()]] - `calls` [EXTRACTED]
+- [[synth.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/filter
+#graphify/code #graphify/EXTRACTED #community/offlinejs

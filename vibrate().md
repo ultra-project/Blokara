@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/profondeurs.js"
 type: "code"
-community: "profondeurs.js"
+community: "trees.js"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/profondeursjs
+  - community/treesjs
 ---
 
 # vibrate()
@@ -17,4 +17,4 @@ tags:
 - [[tickVibrations()]] - `calls` [EXTRACTED]
 - [[windBurst()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/profondeursjs
+#graphify/code #graphify/EXTRACTED #community/treesjs

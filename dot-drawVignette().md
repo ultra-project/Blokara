@@ -12,7 +12,7 @@ tags:
 # .drawVignette()
 
 ## Connections
-- [[dot-update()_31]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
 - [[Frissons]] - `method` [EXTRACTED]
 - [[cellNoise()]] - `calls` [EXTRACTED]
 - [[clamp()_1]] - `calls` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/ui/introWater.js"
 type: "code"
 community: "introWater.js"
-location: "L103"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,11 +12,11 @@ tags:
 # WaterSim
 
 ## Connections
-- [[dot-constructor()_67]] - `method` [EXTRACTED]
+- [[dot-constructor()_13]] - `method` [EXTRACTED]
 - [[dot-level()_1]] - `method` [EXTRACTED]
-- [[dot-paint()_1]] - `method` [EXTRACTED]
-- [[dot-start()_21]] - `calls` [EXTRACTED]
-- [[dot-step()_3]] - `method` [EXTRACTED]
+- [[dot-paint()]] - `method` [EXTRACTED]
+- [[dot-start()_1]] - `calls` [EXTRACTED]
+- [[dot-step()_1]] - `method` [EXTRACTED]
 - [[dot-surface()]] - `method` [EXTRACTED]
 - [[Intro.js]] - `imports` [EXTRACTED]
 - [[chargement.test.js]] - `imports` [EXTRACTED]

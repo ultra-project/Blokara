@@ -1,18 +1,18 @@
 ---
-source_file: "src/render/tridentModel.js"
+source_file: "src/render/discFX.js"
 type: "code"
-community: "heldItem.js"
-location: "L14"
+community: "discFX.js"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/discFXjs
 ---
 
 # mix()
 
 ## Connections
-- [[material()_1]] - `calls` [EXTRACTED]
-- [[tridentModel.js]] - `contains` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[discFX.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/discFXjs

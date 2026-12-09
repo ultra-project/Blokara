@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "portalOpening.js"
+community: "passage.js"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/passagejs
 ---
 
 # registerNeighborUpdate()
@@ -19,4 +19,4 @@ tags:
 - [[simulation-hooks.js]] - `imports` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/passagejs

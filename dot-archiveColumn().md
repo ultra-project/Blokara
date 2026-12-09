@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "EliseGenerator"
+community: ".fillChunk"
 location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/fillChunk
 ---
 
 # .archiveColumn()
@@ -17,4 +17,4 @@ tags:
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[hash3()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/fillChunk

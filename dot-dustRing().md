@@ -12,7 +12,7 @@ tags:
 # .dustRing()
 
 ## Connections
-- [[dot-onBreak()_1]] - `calls` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
 - [[Mannequins]] - `method` [EXTRACTED]
 - [[rnd()_9]] - `calls` [EXTRACTED]
 

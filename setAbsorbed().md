@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/ai-merveilles.js"
 type: "code"
-community: "EntityManager"
+community: "ai-merveilles.js"
 location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/ai-merveillesjs
 ---
 
 # setAbsorbed()
 
 ## Connections
-- [[dot-restore()_5]] - `calls` [EXTRACTED]
+- [[dot-restore()_2]] - `calls` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[ai-merveilles.js]] - `contains` [EXTRACTED]
 - [[merveilles.js]] - `imports` [EXTRACTED]
 - [[sulfurKind()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/ai-merveillesjs

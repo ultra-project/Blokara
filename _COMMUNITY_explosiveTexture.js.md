@@ -20,7 +20,7 @@ members: 13
 - [[explosiveTexture.js]] - code - src/items/explosiveTexture.js
 - [[fract()]] - code - src/items/explosiveTexture.js
 - [[hash2()]] - code - src/items/explosiveTexture.js
-- [[mul()_1]] - code - src/items/explosiveTexture.js
+- [[mul()]] - code - src/items/explosiveTexture.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,8 +31,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_itemsicons.js]]
-- 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_TerrainMaterial.js]]
+- 2 edges to [[_COMMUNITY_explosifs.test.js]]
+- 2 edges to [[_COMMUNITY_textures.test.js]]
 
 ## Top bridge nodes
 - [[explosiveTexture.js]] - degree 15, connects to 3 communities

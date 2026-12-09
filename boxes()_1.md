@@ -12,7 +12,7 @@ tags:
 # boxes()
 
 ## Connections
-- [[def()_4]] - `calls` [EXTRACTED]
+- [[def()_9]] - `calls` [EXTRACTED]
 - [[gameplayvegetation.js]] - `indirect_call` [INFERRED]
 - [[modelBoxes()]] - `calls` [EXTRACTED]
 
