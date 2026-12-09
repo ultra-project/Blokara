@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/objets.js"
 type: "code"
-community: "BLOCK"
+community: "gameplay/index.js"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/gameplay/indexjs
 ---
 
 # openMap()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[objets.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/gameplay/indexjs

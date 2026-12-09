@@ -9,18 +9,18 @@ members: 85
 
 ## Members
 - [[dot-acquire()]] - code - src/audio/pools.js
-- [[dot-active()_2]] - code - src/audio/pools.js
+- [[dot-active()]] - code - src/audio/pools.js
 - [[dot-activeVoices()]] - code - src/audio/AudioEngine.js
 - [[dot-allow()]] - code - src/audio/pools.js
 - [[dot-applyVolume()]] - code - src/audio/AudioEngine.js
 - [[dot-bus()]] - code - src/audio/AudioEngine.js
 - [[dot-categories()]] - code - src/audio/AudioEngine.js
-- [[dot-clear()_1]] - code - src/audio/pools.js
-- [[dot-constructor()_37]] - code - src/audio/AudioEngine.js
-- [[dot-constructor()_38]] - code - src/audio/pools.js
-- [[dot-constructor()_39]] - code - src/audio/pools.js
-- [[dot-constructor()_40]] - code - src/audio/settings.js
-- [[dot-constructor()_41]] - code - src/render/waterfalls.js
+- [[dot-clear()]] - code - src/audio/pools.js
+- [[dot-constructor()_2]] - code - src/audio/AudioEngine.js
+- [[dot-constructor()_3]] - code - src/audio/pools.js
+- [[dot-constructor()_4]] - code - src/audio/pools.js
+- [[dot-constructor()_5]] - code - src/audio/settings.js
+- [[dot-constructor()_6]] - code - src/render/waterfalls.js
 - [[dot-emitLava()]] - code - src/render/waterfalls.js
 - [[dot-emitWater()]] - code - src/render/waterfalls.js
 - [[dot-free()]] - code - src/audio/pools.js
@@ -35,24 +35,24 @@ members: 85
 - [[dot-refresh()]] - code - src/render/waterfalls.js
 - [[dot-resume()]] - code - src/audio/AudioEngine.js
 - [[dot-running()]] - code - src/audio/AudioEngine.js
-- [[dot-save()_1]] - code - src/audio/settings.js
+- [[dot-save()]] - code - src/audio/settings.js
 - [[dot-set()_1]] - code - src/audio/settings.js
 - [[dot-setListener()]] - code - src/audio/AudioEngine.js
 - [[dot-setUnderwater()]] - code - src/audio/AudioEngine.js
 - [[dot-setVolume()]] - code - src/audio/AudioEngine.js
-- [[dot-start()_16]] - code - src/audio/AudioEngine.js
+- [[dot-start()]] - code - src/audio/AudioEngine.js
 - [[dot-started()]] - code - src/audio/AudioEngine.js
 - [[dot-suspend()]] - code - src/audio/AudioEngine.js
 - [[dot-sweep()_1]] - code - src/audio/pools.js
-- [[dot-update()_4]] - code - src/audio/AudioEngine.js
-- [[dot-update()_5]] - code - src/render/waterfalls.js
+- [[dot-update()_1]] - code - src/audio/AudioEngine.js
+- [[dot-update()_2]] - code - src/render/waterfalls.js
 - [[AudioEngine]] - code - src/audio/AudioEngine.js
 - [[AudioEngine.js]] - code - src/audio/AudioEngine.js
 - [[BY_KEY]] - code - src/audio/materials.js
 - [[BY_NAME]] - code - src/audio/materials.js
 - [[BY_PATTERN]] - code - src/audio/materials.js
 - [[BY_TOOL]] - code - src/audio/materials.js
-- [[CATEGORIES_1]] - code - src/audio/settings.js
+- [[CATEGORIES]] - code - src/audio/settings.js
 - [[DEFAULT_BURST]] - code - src/audio/AudioEngine.js
 - [[DEFAULT_CAPACITY]] - code - src/render/particles.js
 - [[DEFAULT_VOLUMES]] - code - src/audio/settings.js
@@ -73,26 +73,26 @@ members: 85
 - [[bindParticleEvents()]] - code - src/render/particles.js
 - [[buildMaterialTable()]] - code - src/audio/materials.js
 - [[buildOutputChain()]] - code - src/audio/AudioEngine.js
-- [[clamp01()_1]] - code - src/audio/settings.js
+- [[clamp01()]] - code - src/audio/settings.js
 - [[dispose()]] - code - src/audio/index.js
 - [[emit()]] - code - tests/audio.test.js
 - [[fakeStorage()]] - code - tests/audio.test.js
-- [[getItem()_1]] - code - tests/audio.test.js
+- [[getItem()]] - code - tests/audio.test.js
 - [[initAudioAndParticles()]] - code - src/audio/index.js
 - [[materials.js]] - code - src/audio/materials.js
 - [[mobMid()]] - code - src/render/particles.js
 - [[on()]] - code - tests/audio.test.js
 - [[particles.js]] - code - src/render/particles.js
 - [[pools.js]] - code - src/audio/pools.js
-- [[rnd()_1]] - code - src/render/waterfalls.js
+- [[rnd()]] - code - src/render/waterfalls.js
 - [[safeLocalStorage()]] - code - src/audio/index.js
 - [[setItem()]] - code - tests/audio.test.js
 - [[settings.js]] - code - src/audio/settings.js
 - [[softClipCurve()]] - code - src/audio/AudioEngine.js
 - [[soundMaterialOf()]] - code - src/audio/materials.js
-- [[update()_1]] - code - src/audio/index.js
+- [[update()]] - code - src/audio/index.js
 - [[waterfalls.js]] - code - src/render/waterfalls.js
-- [[world_2]] - code - tests/audio.test.js
+- [[world_1]] - code - tests/audio.test.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -106,15 +106,16 @@ SORT file.name ASC
 - 13 edges to [[_COMMUNITY_music.js]]
 - 9 edges to [[_COMMUNITY_ParticleSystem]]
 - 5 edges to [[_COMMUNITY_Surroundings]]
+- 5 edges to [[_COMMUNITY_BLOCK_DEFS]]
 - 4 edges to [[_COMMUNITY_mobVoices.js]]
-- 4 edges to [[_COMMUNITY_BLOCK]]
-- 4 edges to [[_COMMUNITY_items.js]]
 - 4 edges to [[_COMMUNITY_portalOpening.js]]
 - 3 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_mesher.js]]
 - 2 edges to [[_COMMUNITY_Ambience]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_ai.js]]
+- 2 edges to [[_COMMUNITY_items.js]]
+- 2 edges to [[_COMMUNITY_entity.test.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
 - [[audioindex.js]] - degree 30, connects to 10 communities

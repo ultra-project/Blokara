@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/entity/blockReader.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L56"
+community: "BlockReader"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockAnimations]] - `method` [EXTRACTED]
+- [[dot-reset()_1]] - `calls` [EXTRACTED]
+- [[BlockReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/BlockReader

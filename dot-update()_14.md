@@ -1,20 +1,19 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "items/icons.js"
-location: "L131"
+community: "Simulation"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/Simulation
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[dot-dispose()_2]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-tick()_24]] - `calls` [EXTRACTED]
+- [[dot-update()_7]] - `calls` [INFERRED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/Simulation

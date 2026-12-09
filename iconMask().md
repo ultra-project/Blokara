@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "items.js"
-location: "L1365"
+location: "L1411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[asie.test.js]] - `imports` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[iconCanvas()]] - `calls` [EXTRACTED]
 - [[icones.test.js]] - `imports` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]

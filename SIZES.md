@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/xpOrbs.js"
 type: "code"
-community: "ai.js"
+community: "survival.js"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/survivaljs
 ---
 
 # SIZES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[xpOrbs.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/survivaljs

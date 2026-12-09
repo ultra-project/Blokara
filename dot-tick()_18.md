@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Stats.js"
 type: "code"
-community: ".think"
-location: "L18"
+community: "Stats"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/think
+  - community/Stats
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-think()]] - `calls` [INFERRED]
-- [[GoalSelector]] - `method` [EXTRACTED]
+- [[dot-save()_1]] - `calls` [EXTRACTED]
+- [[Stats]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/think
+#graphify/code #graphify/EXTRACTED #community/Stats

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/recipeBook.js"
 type: "code"
-community: ".renderBook"
+community: "InventoryScreen"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/renderBook
+  - community/InventoryScreen
 ---
 
 # dropsItself()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[recipeBook.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/renderBook
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

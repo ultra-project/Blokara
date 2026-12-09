@@ -1,23 +1,20 @@
 ---
-source_file: "src/ui/Hud.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "Hud.js"
-location: "L114"
+community: "music.js"
+location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hudjs
+  - community/musicjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-setBar()]] - `calls` [EXTRACTED]
-- [[dot-showPlace()]] - `calls` [EXTRACTED]
-- [[dot-updateElise()_1]] - `calls` [EXTRACTED]
-- [[Hud]] - `method` [EXTRACTED]
-- [[clockText()]] - `calls` [EXTRACTED]
-- [[headingOf()_1]] - `calls` [EXTRACTED]
-- [[skyState()]] - `calls` [EXTRACTED]
+- [[dot-moodFor()]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
+- [[scheduleEvent()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hudjs
+#graphify/code #graphify/EXTRACTED #community/musicjs

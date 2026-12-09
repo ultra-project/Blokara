@@ -12,7 +12,7 @@ tags:
 # .monsterNear()
 
 ## Connections
-- [[dot-update()_2]] - `calls` [EXTRACTED]
+- [[dot-update()_5]] - `calls` [EXTRACTED]
 - [[SleepController]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SleepController

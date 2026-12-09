@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/loot.js"
 type: "code"
-community: "ai.js"
+community: "elise-entities.test.js"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/elise-entitiestestjs
 ---
 
 # VERDICT
@@ -16,4 +16,4 @@ tags:
 - [[loot.js]] - `contains` [EXTRACTED]
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

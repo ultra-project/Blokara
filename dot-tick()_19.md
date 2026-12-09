@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "SitGoal"
-location: "L378"
+community: "Mob.js"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SitGoal
+  - community/Mobjs
 ---
 
 # .tick()
 
 ## Connections
-- [[SitGoal]] - `method` [EXTRACTED]
+- [[WanderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SitGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

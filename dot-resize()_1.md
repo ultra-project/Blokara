@@ -1,17 +1,19 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "PlayerView"
-location: "L250"
+community: "WorldMap"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/WorldMap
 ---
 
 # .resize()
 
 ## Connections
-- [[PlayerView]] - `method` [EXTRACTED]
+- [[dot-open()_6]] - `calls` [EXTRACTED]
+- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[WorldMap]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/WorldMap

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-render()_3]] - `calls` [EXTRACTED]
-- [[dot-update()_10]] - `calls` [EXTRACTED]
+- [[dot-update()_6]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[smeltResult()]] - `calls` [EXTRACTED]
 

@@ -12,9 +12,9 @@ tags:
 # .set()
 
 ## Connections
-- [[dot-save()_1]] - `calls` [EXTRACTED]
+- [[dot-save()]] - `calls` [EXTRACTED]
 - [[dot-setVolume()]] - `calls` [INFERRED]
 - [[VolumeSettings]] - `method` [EXTRACTED]
-- [[clamp01()_1]] - `calls` [EXTRACTED]
+- [[clamp01()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/audiotestjs

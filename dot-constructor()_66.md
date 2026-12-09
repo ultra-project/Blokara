@@ -1,17 +1,18 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/audio/music.js"
 type: "code"
-community: "ChunkWriter"
-location: "L19"
+community: "music.js"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChunkWriter
+  - community/musicjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[dot-ensureBus()]] - `calls` [EXTRACTED]
+- [[MusicDirector]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ChunkWriter
+#graphify/code #graphify/EXTRACTED #community/musicjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/spawning.js"
 type: "code"
-community: "EntityManager"
+community: "EntityManager.js"
 location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/EntityManagerjs
 ---
 
 # eliseGroupSize()
@@ -16,4 +16,4 @@ tags:
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 - [[spawning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

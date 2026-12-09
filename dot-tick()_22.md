@@ -1,19 +1,18 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "HoverGoal"
-location: "L742"
+community: "buildModel"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HoverGoal
+  - community/buildModel
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-pickIdle()]] - `calls` [EXTRACTED]
-- [[HoverGoal]] - `method` [EXTRACTED]
-- [[airBox()]] - `calls` [EXTRACTED]
+- [[dot-impact()]] - `calls` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HoverGoal
+#graphify/code #graphify/EXTRACTED #community/buildModel

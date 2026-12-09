@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-canStart()_27]] - `method` [EXTRACTED]
-- [[dot-constructor()_104]] - `method` [EXTRACTED]
+- [[dot-constructor()_101]] - `method` [EXTRACTED]
 - [[dot-tick()_42]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]

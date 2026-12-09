@@ -12,9 +12,9 @@ tags:
 # ItemPreview
 
 ## Connections
-- [[dot-clear()]] - `method` [EXTRACTED]
-- [[dot-constructor()_48]] - `calls` [EXTRACTED]
-- [[dot-constructor()_2]] - `method` [EXTRACTED]
+- [[dot-clear()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_47]] - `calls` [EXTRACTED]
+- [[dot-constructor()_7]] - `method` [EXTRACTED]
 - [[dot-hide()]] - `method` [EXTRACTED]
 - [[dot-init()]] - `method` [EXTRACTED]
 - [[dot-loop()]] - `method` [EXTRACTED]

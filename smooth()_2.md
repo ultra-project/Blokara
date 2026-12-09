@@ -1,18 +1,19 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/player/PlayerView.js"
 type: "code"
-community: "blockIndex"
-location: "L39"
+community: "PlayerView"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/PlayerView
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-sample()]] - `calls` [EXTRACTED]
-- [[TerrainGenerator.js]] - `contains` [EXTRACTED]
+- [[dot-updateBow3()]] - `calls` [EXTRACTED]
+- [[dot-updateHand()]] - `calls` [EXTRACTED]
+- [[PlayerView.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/PlayerView

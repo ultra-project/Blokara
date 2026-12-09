@@ -1,17 +1,19 @@
 ---
-source_file: "src/audio/pools.js"
+source_file: "src/audio/ambience.js"
 type: "code"
-community: "audio.test.js"
-location: "L73"
+community: "Ambience"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audiotestjs
+  - community/Ambience
 ---
 
 # .constructor()
 
 ## Connections
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[dot-build()]] - `calls` [EXTRACTED]
+- [[Ambience]] - `method` [EXTRACTED]
+- [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audiotestjs
+#graphify/code #graphify/EXTRACTED #community/Ambience

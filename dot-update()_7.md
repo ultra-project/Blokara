@@ -1,22 +1,23 @@
 ---
-source_file: "src/render/explosionFX.js"
+source_file: "src/world/World.js"
 type: "code"
-community: "BlockReader"
-location: "L249"
+community: "blockIndex"
+location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/blockIndex
 ---
 
 # .update()
 
 ## Connections
-- [[dot-move()]] - `calls` [EXTRACTED]
-- [[dot-update()_6]] - `calls` [INFERRED]
-- [[ExplosionFX]] - `method` [EXTRACTED]
-- [[fireColor()]] - `calls` [EXTRACTED]
-- [[lerp()]] - `calls` [EXTRACTED]
-- [[voxelScale()]] - `calls` [EXTRACTED]
+- [[dot-applyMeshes()]] - `calls` [EXTRACTED]
+- [[dot-dispatch()]] - `calls` [EXTRACTED]
+- [[dot-rebuildWanted()]] - `calls` [EXTRACTED]
+- [[dot-stitchPending()]] - `calls` [EXTRACTED]
+- [[dot-unloadFar()]] - `calls` [EXTRACTED]
+- [[dot-update()_14]] - `calls` [INFERRED]
+- [[World]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -1,21 +1,18 @@
 ---
-source_file: "tests/attelage.test.js"
+source_file: "tests/dragons.test.js"
 type: "code"
-community: "BLOCK"
-location: "L36"
+community: "elise-entities.test.js"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/elise-entitiestestjs
 ---
 
 # makeManager()
 
 ## Connections
 - [[EntityManager]] - `calls` [EXTRACTED]
-- [[Inventory]] - `calls` [EXTRACTED]
-- [[attelage.test.js]] - `contains` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
-- [[makeWorld()]] - `calls` [EXTRACTED]
+- [[dragons.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

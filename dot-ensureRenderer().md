@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-prepare()_1]] - `calls` [EXTRACTED]
-- [[dot-update()_22]] - `calls` [EXTRACTED]
+- [[dot-update()_18]] - `calls` [EXTRACTED]
 - [[AvatarPreview]] - `method` [EXTRACTED]
 - [[guardShaders()]] - `calls` [EXTRACTED]
 

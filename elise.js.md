@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/elise.js"
 type: "code"
-community: "ai.js"
+community: "gameplay/index.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/gameplay/indexjs
 ---
 
 # elise.js
@@ -22,4 +22,4 @@ tags:
 - [[registerItemUse()]] - `imports` [EXTRACTED]
 - [[say()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/gameplay/indexjs

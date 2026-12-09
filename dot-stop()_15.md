@@ -1,17 +1,17 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "ai.js"
-location: "L323"
+community: "CounselGoal"
+location: "L873"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/CounselGoal
 ---
 
 # .stop()
 
 ## Connections
-- [[SeekShadeGoal]] - `method` [EXTRACTED]
+- [[CounselGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/CounselGoal

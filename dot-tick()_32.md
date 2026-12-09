@@ -12,7 +12,7 @@ tags:
 # .tick()
 
 ## Connections
-- [[dot-step()_3]] - `calls` [EXTRACTED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
 - [[QualityGovernor]] - `method` [EXTRACTED]
 - [[frame()_2]] - `calls` [INFERRED]
 - [[run()_11]] - `calls` [INFERRED]

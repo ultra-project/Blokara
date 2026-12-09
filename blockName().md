@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n.js"
 type: "code"
-community: "Options.js"
+community: "i18n.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Optionsjs
+  - community/i18njs
 ---
 
 # blockName()
@@ -17,4 +17,4 @@ tags:
 - [[main.js]] - `imports` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Optionsjs
+#graphify/code #graphify/EXTRACTED #community/i18njs

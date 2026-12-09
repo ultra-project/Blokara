@@ -1,25 +1,17 @@
 ---
-source_file: "tests/mobilier.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "Chunk"
-location: "L26"
+community: "elise-entities.test.js"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/elise-entitiestestjs
 ---
 
 # makeWorld()
 
 ## Connections
-- [[dot-key()_1]] - `calls` [INFERRED]
-- [[dot-setData()]] - `calls` [INFERRED]
-- [[BlockEntities]] - `calls` [EXTRACTED]
-- [[Chunk]] - `calls` [EXTRACTED]
-- [[World]] - `calls` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[computeChunkLight()]] - `calls` [EXTRACTED]
-- [[mobilier.test.js]] - `contains` [EXTRACTED]
-- [[setMachineBlockEntities()]] - `calls` [EXTRACTED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

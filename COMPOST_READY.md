@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/farming.js"
 type: "code"
-community: "simulation.test.js"
+community: "survie.test.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationtestjs
+  - community/survietestjs
 ---
 
 # COMPOST_READY
@@ -15,4 +15,4 @@ tags:
 - [[farming.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationtestjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

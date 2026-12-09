@@ -23,7 +23,7 @@ members: 17
 - [[SOLID_1]] - code - src/world/NetherGenerator.js
 - [[fakeWorld()_2]] - code - tests/nether.test.js
 - [[g3()_1]] - code - tests/nether.test.js
-- [[gen_1]] - code - tests/nether.test.js
+- [[gen]] - code - tests/nether.test.js
 - [[nether.test.js]] - code - tests/nether.test.js
 
 ## Live Query (requires Dataview plugin)
@@ -34,23 +34,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_blockIndex]]
-- 5 edges to [[_COMMUNITY_NetherGenerator]]
+- 11 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 6 edges to [[_COMMUNITY_NetherGenerator]]
 - 5 edges to [[_COMMUNITY_crafting.js]]
-- 5 edges to [[_COMMUNITY_BLOCK]]
-- 3 edges to [[_COMMUNITY_items.js]]
+- 3 edges to [[_COMMUNITY_behaviors.js]]
 - 3 edges to [[_COMMUNITY_citadelle.js]]
 - 2 edges to [[_COMMUNITY_structuresindex.js]]
-- 2 edges to [[_COMMUNITY_behaviors.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
 - 2 edges to [[_COMMUNITY_blocks-behaviors.js]]
-- 2 edges to [[_COMMUNITY_simulation.test.js]]
 - 2 edges to [[_COMMUNITY_withState]]
 - 2 edges to [[_COMMUNITY_blocks.js]]
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_ChunkWriter]]
-- 1 edge to [[_COMMUNITY_hash2D]]
+- 2 edges to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
+- 1 edge to [[_COMMUNITY_gameplayindex.js]]
+- 1 edge to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
-- [[nether.test.js]] - degree 34, connects to 11 communities
+- [[nether.test.js]] - degree 34, connects to 12 communities
 - [[NetherGenerator.js]] - degree 30, connects to 10 communities
 - [[NETHER_BIOME_NAMES_FR]] - degree 3, connects to 1 community

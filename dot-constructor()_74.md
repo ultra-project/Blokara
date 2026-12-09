@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "Goal"
-location: "L864"
+community: "i18n.js"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/i18njs
 ---
 
 # .constructor()
 
 ## Connections
-- [[CounselGoal]] - `method` [EXTRACTED]
+- [[dot-close()_4]] - `calls` [EXTRACTED]
+- [[SignEditor]] - `method` [EXTRACTED]
+- [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/i18njs

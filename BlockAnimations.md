@@ -1,19 +1,19 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockAnimations.test.js"
+community: "BlockAnimations"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/BlockAnimations
 ---
 
 # BlockAnimations
 
 ## Connections
-- [[dot-clear()_5]] - `method` [EXTRACTED]
-- [[dot-constructor()_51]] - `method` [EXTRACTED]
+- [[dot-clear()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_79]] - `method` [EXTRACTED]
 - [[dot-count()_3]] - `method` [EXTRACTED]
 - [[dot-dropMesh()]] - `method` [EXTRACTED]
 - [[dot-finishPop()]] - `method` [EXTRACTED]
@@ -26,14 +26,14 @@ tags:
 - [[dot-onFall()]] - `method` [EXTRACTED]
 - [[dot-onPlace()]] - `method` [EXTRACTED]
 - [[dot-onSettle()]] - `method` [EXTRACTED]
-- [[dot-place()_1]] - `method` [EXTRACTED]
+- [[dot-place()_3]] - `method` [EXTRACTED]
 - [[dot-pushPop()]] - `method` [EXTRACTED]
-- [[dot-update()_13]] - `method` [EXTRACTED]
+- [[dot-update()_19]] - `method` [EXTRACTED]
 - [[dot-updateFalling()]] - `method` [EXTRACTED]
 - [[dot-updatePops()]] - `method` [EXTRACTED]
 - [[blockAnimations.js]] - `contains` [EXTRACTED]
 - [[blockAnimations.test.js]] - `imports` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
-- [[setup()_1]] - `calls` [EXTRACTED]
+- [[setup()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[at()_3]] - `calls` [EXTRACTED]
 - [[cornerLight()]] - `calls` [EXTRACTED]
-- [[lightAt()_2]] - `calls` [EXTRACTED]
+- [[lightAt()_1]] - `calls` [EXTRACTED]
 - [[mesher.js]] - `contains` [EXTRACTED]
 - [[pushModel()]] - `calls` [EXTRACTED]
 

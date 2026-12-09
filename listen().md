@@ -1,12 +1,12 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "ai.js"
+community: "elise-entities.test.js"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/elise-entitiestestjs
 ---
 
 # listen()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

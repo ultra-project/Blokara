@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-canStart()_5]] - `calls` [EXTRACTED]
-- [[dot-tick()_8]] - `calls` [EXTRACTED]
+- [[dot-tick()_7]] - `calls` [EXTRACTED]
 - [[EatGrassGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EatGrassGoal

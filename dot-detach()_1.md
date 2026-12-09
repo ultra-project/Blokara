@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/PrimedDynamite.js"
+source_file: "src/entity/Fireball.js"
 type: "code"
-community: "Vehicle"
-location: "L94"
+community: "buildModel"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vehicle
+  - community/buildModel
 ---
 
 # .detach()
 
 ## Connections
-- [[dot-clear()_6]] - `calls` [INFERRED]
-- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[Fireball]] - `method` [EXTRACTED]
+- [[disposeModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vehicle
+#graphify/code #graphify/EXTRACTED #community/buildModel

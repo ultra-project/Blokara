@@ -1,23 +1,23 @@
 ---
 source_file: "src/gameplay/voltite-machines.js"
 type: "code"
-community: "Chunk"
+community: "blockIndex"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/blockIndex
 ---
 
 # setMachineBlockEntities()
 
 ## Connections
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
-- [[makeWorld()_12]] - `calls` [EXTRACTED]
-- [[makeWorld()_13]] - `calls` [EXTRACTED]
-- [[makeWorld()_16]] - `calls` [EXTRACTED]
+- [[makeWorld()_3]] - `calls` [EXTRACTED]
+- [[makeWorld()_4]] - `calls` [EXTRACTED]
+- [[makeWorld()_7]] - `calls` [EXTRACTED]
 - [[mobilier.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.js]] - `contains` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/blockIndex

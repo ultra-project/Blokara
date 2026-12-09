@@ -1,21 +1,18 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/player/Player.js"
 type: "code"
-community: "EntityManager"
-location: "L166"
+community: "Player.js"
+location: "L274"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/EntityManager
+  - graphify/EXTRACTED
+  - community/Playerjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-render()]] - `calls` [INFERRED]
-- [[dot-tick()]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/Playerjs

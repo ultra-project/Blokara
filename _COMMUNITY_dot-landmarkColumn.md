@@ -24,7 +24,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_EliseGenerator]]
 - 2 edges to [[_COMMUNITY_EliseGenerator.js]]
-- 1 edge to [[_COMMUNITY_hash2D]]
+- 1 edge to [[_COMMUNITY_TerrainGenerator.js]]
 - 1 edge to [[_COMMUNITY_EliseCity.js]]
 
 ## Top bridge nodes

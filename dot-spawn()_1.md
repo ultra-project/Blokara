@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-archeoFound()]] - `calls` [INFERRED]
-- [[dot-arrowEffect()_1]] - `calls` [INFERRED]
+- [[dot-arrowEffect()]] - `calls` [INFERRED]
 - [[dot-arrowTrail()]] - `calls` [INFERRED]
 - [[dot-bubble()]] - `calls` [INFERRED]
 - [[dot-chip()]] - `calls` [INFERRED]
@@ -27,7 +27,7 @@ tags:
 - [[dot-mobDeath()]] - `calls` [INFERRED]
 - [[dot-mobEffect()]] - `calls` [INFERRED]
 - [[dot-mobHurt()]] - `calls` [INFERRED]
-- [[dot-mount()_1]] - `calls` [INFERRED]
+- [[dot-mount()]] - `calls` [INFERRED]
 - [[dot-mountJump()]] - `calls` [INFERRED]
 - [[dot-named()]] - `calls` [INFERRED]
 - [[dot-potionCloud()]] - `calls` [INFERRED]

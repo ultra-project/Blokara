@@ -12,7 +12,7 @@ tags:
 # .ring()
 
 ## Connections
-- [[dot-tick()_23]] - `calls` [EXTRACTED]
+- [[dot-tick()_27]] - `calls` [EXTRACTED]
 - [[SwoopGoal]] - `method` [EXTRACTED]
 - [[airBox()]] - `calls` [EXTRACTED]
 

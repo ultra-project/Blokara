@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/TalismanFlash.js"
 type: "code"
-community: ".renderBook"
+community: "InventoryScreen"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/renderBook
+  - community/InventoryScreen
 ---
 
 # TalismanFlash.js
@@ -17,4 +17,4 @@ tags:
 - [[main.js]] - `imports_from` [EXTRACTED]
 - [[showTalismanFlash()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/renderBook
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

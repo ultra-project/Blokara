@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-active()_4]] - `method` [EXTRACTED]
 - [[dot-advanceIfDone()]] - `method` [EXTRACTED]
-- [[dot-constructor()_107]] - `method` [EXTRACTED]
+- [[dot-constructor()_104]] - `method` [EXTRACTED]
 - [[dot-finish()_1]] - `method` [EXTRACTED]
 - [[dot-read()]] - `method` [EXTRACTED]
 - [[dot-render()_8]] - `method` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[dot-skip()]] - `method` [EXTRACTED]
 - [[dot-start()_29]] - `method` [EXTRACTED]
 - [[dot-step()_5]] - `method` [EXTRACTED]
-- [[dot-update()_31]] - `method` [EXTRACTED]
+- [[dot-update()_28]] - `method` [EXTRACTED]
 - [[dot-write()]] - `method` [EXTRACTED]
 - [[Tutorial.js]] - `contains` [EXTRACTED]
 - [[keybinds.test.js]] - `imports` [EXTRACTED]

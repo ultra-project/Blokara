@@ -1,19 +1,17 @@
 ---
-source_file: "src/ui/Tutorial.js"
+source_file: "src/render/Sky.js"
 type: "code"
-community: "Tutorial"
-location: "L130"
+community: "shaderLib.js"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Tutorial
+  - community/shaderLibjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
-- [[Tutorial]] - `method` [EXTRACTED]
+- [[Sky]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Tutorial
+#graphify/code #graphify/EXTRACTED #community/shaderLibjs

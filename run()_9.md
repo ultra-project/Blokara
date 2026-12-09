@@ -1,18 +1,18 @@
 ---
-source_file: "tests/elise-defis.test.js"
+source_file: "tests/nether-entities.test.js"
 type: "code"
-community: "ai.js"
-location: "L70"
+community: ".tick"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aijs
+  - community/tick
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()]] - `calls` [INFERRED]
-- [[elise-defis.test.js]] - `contains` [EXTRACTED]
+- [[dot-tick()_29]] - `calls` [INFERRED]
+- [[nether-entities.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aijs
+#graphify/code #graphify/EXTRACTED #community/tick

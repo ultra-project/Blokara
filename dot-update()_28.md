@@ -1,18 +1,19 @@
 ---
-source_file: "src/render/DayCycle.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "DayCycle.js"
-location: "L60"
+community: "Tutorial"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DayCyclejs
+  - community/Tutorial
 ---
 
 # .update()
 
 ## Connections
-- [[DayCycle]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DayCyclejs
+#graphify/code #graphify/EXTRACTED #community/Tutorial

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-clear()_7]] - `calls` [EXTRACTED]
-- [[dot-update()_29]] - `calls` [EXTRACTED]
+- [[dot-update()_24]] - `calls` [EXTRACTED]
 - [[XpOrbs]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/survivaljs

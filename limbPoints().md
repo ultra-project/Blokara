@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[bowModel.js]] - `contains` [EXTRACTED]
-- [[update()]] - `calls` [EXTRACTED]
+- [[update()_1]] - `calls` [EXTRACTED]
 - [[weaponAnim.test.js]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/bowModeljs

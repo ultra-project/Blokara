@@ -1,17 +1,17 @@
 ---
-source_file: "tests/inventes.test.js"
+source_file: "tests/blocs.test.js"
 type: "code"
-community: "crafting.js"
-location: "L17"
+community: "BLOCK_DEFS"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/BLOCK_DEFS
 ---
 
 # memoryWorld()
 
 ## Connections
-- [[inventes.test.js]] - `contains` [EXTRACTED]
+- [[blocs.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "dynamite.test.js"
+community: ".tick"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/tick
 ---
 
 # .detonate()
@@ -15,4 +15,4 @@ tags:
 - [[dot-tick()_30]] - `calls` [EXTRACTED]
 - [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/tick

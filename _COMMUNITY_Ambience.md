@@ -10,7 +10,7 @@ members: 6
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
 - [[dot-build()]] - code - src/audio/ambience.js
-- [[dot-constructor()_27]] - code - src/audio/ambience.js
+- [[dot-constructor()_38]] - code - src/audio/ambience.js
 - [[Ambience]] - code - src/audio/ambience.js
 - [[noiseBuffer()]] - code - src/audio/synth.js
 - [[shared()]] - code - src/audio/synth.js
@@ -32,4 +32,4 @@ SORT file.name ASC
 - [[shared()]] - degree 3, connects to 2 communities
 - [[noiseBuffer()]] - degree 5, connects to 1 community
 - [[dot-around3D()]] - degree 3, connects to 1 community
-- [[dot-constructor()_27]] - degree 3, connects to 1 community
+- [[dot-constructor()_38]] - degree 3, connects to 1 community

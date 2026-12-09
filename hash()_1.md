@@ -1,17 +1,17 @@
 ---
-source_file: "tests/carrieres.test.js"
+source_file: "tests/biomes.test.js"
 type: "code"
-community: "items.js"
-location: "L13"
+community: "asie.test.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/asietestjs
 ---
 
 # hash()
 
 ## Connections
-- [[carrieres.test.js]] - `contains` [EXTRACTED]
+- [[biomes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/asietestjs

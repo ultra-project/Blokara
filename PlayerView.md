@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-applyBlastShake()]] - `method` [EXTRACTED]
-- [[dot-constructor()_72]] - `method` [EXTRACTED]
+- [[dot-constructor()_67]] - `method` [EXTRACTED]
 - [[dot-copyWorldLights()]] - `method` [EXTRACTED]
 - [[dot-cyclePerspective()]] - `method` [EXTRACTED]
 - [[dot-ensureArrow()]] - `method` [EXTRACTED]
@@ -23,11 +23,11 @@ tags:
 - [[dot-placeArm()]] - `method` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `method` [EXTRACTED]
 - [[dot-renderHand()]] - `method` [EXTRACTED]
-- [[dot-resize()_1]] - `method` [EXTRACTED]
+- [[dot-resize()]] - `method` [EXTRACTED]
 - [[dot-sampleSwing()]] - `method` [EXTRACTED]
 - [[dot-setBaseFov()]] - `method` [EXTRACTED]
 - [[dot-startSwing()]] - `method` [EXTRACTED]
-- [[dot-update()_20]] - `method` [EXTRACTED]
+- [[dot-update()_16]] - `method` [EXTRACTED]
 - [[dot-updateBow1()]] - `method` [EXTRACTED]
 - [[dot-updateBow3()]] - `method` [EXTRACTED]
 - [[dot-updateCamera()_1]] - `method` [EXTRACTED]

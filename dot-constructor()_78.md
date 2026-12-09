@@ -1,17 +1,18 @@
 ---
-source_file: "src/storage/WorldStorage.js"
+source_file: "src/player/Vitals.js"
 type: "code"
-community: "WorldStorage.js"
-location: "L29"
+community: "Vitals"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorldStoragejs
+  - community/Vitals
 ---
 
 # .constructor()
 
 ## Connections
-- [[WorldStorage]] - `method` [EXTRACTED]
+- [[dot-reset()_3]] - `calls` [EXTRACTED]
+- [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorldStoragejs
+#graphify/code #graphify/EXTRACTED #community/Vitals

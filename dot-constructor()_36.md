@@ -1,18 +1,19 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "Mob.js"
-location: "L35"
+community: "NetherGenerator"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mobjs
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[Body]] - `calls` [EXTRACTED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mobjs
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

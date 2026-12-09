@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "crafting.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/craftingjs
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
+- [[tickBrewingStand()]] - `calls` [EXTRACTED]
+- [[tickFurnace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/craftingjs

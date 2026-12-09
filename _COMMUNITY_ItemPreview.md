@@ -8,8 +8,8 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-clear()]] - code - src/ui/ItemPreview.js
-- [[dot-constructor()_2]] - code - src/ui/ItemPreview.js
+- [[dot-clear()_1]] - code - src/ui/ItemPreview.js
+- [[dot-constructor()_7]] - code - src/ui/ItemPreview.js
 - [[dot-hide()]] - code - src/ui/ItemPreview.js
 - [[dot-init()]] - code - src/ui/ItemPreview.js
 - [[dot-loop()]] - code - src/ui/ItemPreview.js
@@ -28,15 +28,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_ItemPreview.js]]
-- 4 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 3 edges to [[_COMMUNITY_buildModel]]
 - 1 edge to [[_COMMUNITY_InventoryScreen]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
 - 1 edge to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
 - [[ItemPreview]] - degree 13, connects to 4 communities
 - [[dot-prepare()]] - degree 5, connects to 2 communities
 - [[dot-setObject()]] - degree 5, connects to 2 communities
-- [[dot-clear()]] - degree 4, connects to 2 communities
+- [[dot-clear()_1]] - degree 4, connects to 2 communities
 - [[dot-show()]] - degree 7, connects to 1 community

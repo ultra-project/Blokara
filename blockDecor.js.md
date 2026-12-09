@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockDecor.js"
 type: "code"
-community: "items/icons.js"
+community: "blockDecor.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/blockDecorjs
 ---
 
 # blockDecor.js
@@ -30,4 +30,4 @@ tags:
 - [[texture()_1]] - `contains` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

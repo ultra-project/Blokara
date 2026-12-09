@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-ensure()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[dot-remove()]] - `calls` [EXTRACTED]
 - [[BlockEntities]] - `method` [EXTRACTED]
 - [[fonctionnels.js]] - `indirect_call` [INFERRED]

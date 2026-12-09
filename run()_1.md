@@ -1,18 +1,17 @@
 ---
-source_file: "tests/creatures-inventees.test.js"
+source_file: "tests/voltite.test.js"
 type: "code"
-community: "EntityManager"
-location: "L68"
+community: "BLOCK_DEFS"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EntityManager
+  - community/BLOCK_DEFS
 ---
 
 # run()
 
 ## Connections
-- [[dot-tick()]] - `calls` [INFERRED]
-- [[creatures-inventees.test.js]] - `contains` [EXTRACTED]
+- [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EntityManager
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

@@ -32,14 +32,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_structuresindex.js]]
-- 4 edges to [[_COMMUNITY_blockIndex]]
+- 12 edges to [[_COMMUNITY_structuresindex.js]]
 - 3 edges to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
+- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 1 edge to [[_COMMUNITY_asie.test.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 
 ## Top bridge nodes
-- [[pyramid.js]] - degree 28, connects to 5 communities
+- [[pyramid.js]] - degree 28, connects to 7 communities
 - [[planPyramid()]] - degree 10, connects to 2 communities
 - [[desertCandidates()]] - degree 3, connects to 1 community
 - [[LOOSE_1]] - degree 2, connects to 1 community

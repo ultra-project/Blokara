@@ -1,19 +1,18 @@
 ---
-source_file: "src/player/PlayerView.js"
+source_file: "src/world/features/water.js"
 type: "code"
-community: "PlayerView"
-location: "L38"
+community: "TerrainGenerator.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/TerrainGeneratorjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-updateBow3()]] - `calls` [EXTRACTED]
-- [[dot-updateHand()]] - `calls` [EXTRACTED]
-- [[PlayerView.js]] - `contains` [EXTRACTED]
+- [[cavernBoost()]] - `calls` [EXTRACTED]
+- [[water.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

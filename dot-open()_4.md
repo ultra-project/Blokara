@@ -1,8 +1,8 @@
 ---
-source_file: "src/ui/SignEditor.js"
+source_file: "src/ui/Options.js"
 type: "code"
 community: "Options.js"
-location: "L37"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # .open()
 
 ## Connections
-- [[SignEditor]] - `method` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[Options]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Optionsjs

@@ -12,7 +12,7 @@ members: 24
 - [[AWNINGS]] - code - src/world/EliseCity.js
 - [[EliseCity.js]] - code - src/world/EliseCity.js
 - [[FACADES]] - code - src/world/EliseCity.js
-- [[FLOWERS_2]] - code - src/world/EliseCity.js
+- [[FLOWERS_1]] - code - src/world/EliseCity.js
 - [[GLASS]] - code - src/world/EliseCity.js
 - [[HOUSES]] - code - src/world/EliseCity.js
 - [[STYLES_2]] - code - src/world/EliseCity.js
@@ -41,13 +41,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_hash2D]]
+- 7 edges to [[_COMMUNITY_TerrainGenerator.js]]
 - 6 edges to [[_COMMUNITY_EliseGenerator.js]]
 - 5 edges to [[_COMMUNITY_elise-ville.test.js]]
 - 4 edges to [[_COMMUNITY_EliseGenerator]]
 - 1 edge to [[_COMMUNITY_dot-landmarkColumn]]
-- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_structuresindex.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes

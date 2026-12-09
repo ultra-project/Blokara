@@ -10,10 +10,10 @@ members: 9
 ## Members
 - [[dot-canContinue()_3]] - code - src/entity/ai.js
 - [[dot-canStart()_3]] - code - src/entity/ai.js
-- [[dot-constructor()_8]] - code - src/entity/ai.js
+- [[dot-constructor()_11]] - code - src/entity/ai.js
 - [[dot-stop()_3]] - code - src/entity/ai.js
+- [[dot-tick()_3]] - code - src/entity/ai.js
 - [[dot-tick()_4]] - code - src/entity/ai.js
-- [[dot-tick()_5]] - code - src/entity/ai.js
 - [[SlimeGoal]] - code - src/entity/ai.js
 - [[heightOf()]] - code - src/entity/ai.js
 - [[widthOf()]] - code - src/entity/ai.js
@@ -26,14 +26,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_ai.js]]
+- 5 edges to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_buildGoals]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_Goal]]
 - 1 edge to [[_COMMUNITY_ChaseGoal]]
 
 ## Top bridge nodes
-- [[SlimeGoal]] - degree 9, connects to 4 communities
-- [[dot-tick()_4]] - degree 4, connects to 2 communities
+- [[SlimeGoal]] - degree 9, connects to 3 communities
+- [[dot-tick()_3]] - degree 4, connects to 2 communities
 - [[heightOf()]] - degree 3, connects to 1 community
 - [[widthOf()]] - degree 3, connects to 1 community

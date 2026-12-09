@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "minimap.test.js"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/minimaptestjs
+  - community/BLOCK
 ---
 
 # WorldMap.js
@@ -28,4 +28,4 @@ tags:
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 - [[zoomAt()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/minimaptestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

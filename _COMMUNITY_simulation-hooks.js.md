@@ -28,7 +28,7 @@ members: 33
 - [[destroy()]] - code - src/gameplay/simulation-hooks.js
 - [[growFruit()]] - code - src/gameplay/simulation-hooks.js
 - [[isCrop()]] - code - src/gameplay/simulation-hooks.js
-- [[keyAt()_1]] - code - src/gameplay/simulation-hooks.js
+- [[keyAt()]] - code - src/gameplay/simulation-hooks.js
 - [[monsterNear()]] - code - src/gameplay/simulation-hooks.js
 - [[nextMorning()]] - code - src/gameplay/simulation-hooks.js
 - [[plantLight()]] - code - src/gameplay/simulation-hooks.js
@@ -50,30 +50,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_simulation.test.js]]
-- 5 edges to [[_COMMUNITY_crafting.js]]
+- 20 edges to [[_COMMUNITY_behaviors.js]]
 - 5 edges to [[_COMMUNITY_sleep.js]]
 - 3 edges to [[_COMMUNITY_SleepController]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
 - 3 edges to [[_COMMUNITY_voltite.js]]
 - 3 edges to [[_COMMUNITY_mobilier.js]]
-- 3 edges to [[_COMMUNITY_BLOCK]]
-- 2 edges to [[_COMMUNITY_World]]
+- 3 edges to [[_COMMUNITY_portal.js]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
+- 2 edges to [[_COMMUNITY_isSolid]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
 - 2 edges to [[_COMMUNITY_blocs.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 2 edges to [[_COMMUNITY_ai.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_asie.test.js]]
 - 2 edges to [[_COMMUNITY_DayCycle.js]]
 - 1 edge to [[_COMMUNITY_BlockEntities]]
-- 1 edge to [[_COMMUNITY_blocks-behaviors.js]]
 - 1 edge to [[_COMMUNITY_withState]]
-- 1 edge to [[_COMMUNITY_portal.js]]
-- 1 edge to [[_COMMUNITY_behaviors.js]]
+- 1 edge to [[_COMMUNITY_gameplayindex.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_obtention.test.js]]
 - 1 edge to [[_COMMUNITY_survival.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[simulation-hooks.js]] - degree 76, connects to 20 communities
+- [[simulation-hooks.js]] - degree 76, connects to 21 communities
 - [[dayTicks()]] - degree 8, connects to 4 communities
 - [[canSleepAt()]] - degree 4, connects to 2 communities
 - [[nextMorning()]] - degree 4, connects to 2 communities

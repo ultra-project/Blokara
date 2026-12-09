@@ -11,7 +11,7 @@ members: 33
 - [[dot-codesFor()]] - code - src/input/keybinds.js
 - [[dot-constructor()_60]] - code - src/input/keybinds.js
 - [[dot-emit()]] - code - src/input/keybinds.js
-- [[dot-get()_3]] - code - src/input/keybinds.js
+- [[dot-get()_5]] - code - src/input/keybinds.js
 - [[dot-isDefault()]] - code - src/input/keybinds.js
 - [[dot-isDown()]] - code - src/input/keybinds.js
 - [[dot-label()]] - code - src/input/keybinds.js
@@ -21,7 +21,7 @@ members: 33
 - [[dot-rebuild()]] - code - src/input/keybinds.js
 - [[dot-reset()_2]] - code - src/input/keybinds.js
 - [[dot-save()_2]] - code - src/input/keybinds.js
-- [[dot-set()_3]] - code - src/input/keybinds.js
+- [[dot-set()_4]] - code - src/input/keybinds.js
 - [[ACTIONS]] - code - src/input/keybinds.js
 - [[BY_ID]] - code - src/input/keybinds.js
 - [[Keybinds]] - code - src/input/keybinds.js
@@ -50,14 +50,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Options.js]]
+- 6 edges to [[_COMMUNITY_Options.js]]
 - 4 edges to [[_COMMUNITY_main.js]]
-- 3 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
 - 3 edges to [[_COMMUNITY_Menus.js]]
 - 3 edges to [[_COMMUNITY_Tutorial]]
-- 2 edges to [[_COMMUNITY_ai.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_Options]]
+- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_BLOCK_DEFS]]
 
 ## Top bridge nodes
 - [[Keybinds]] - degree 21, connects to 4 communities

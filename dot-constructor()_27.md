@@ -1,19 +1,17 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Ambience"
-location: "L131"
+community: "BreedGoal"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Ambience
+  - community/BreedGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[rand()]] - `calls` [EXTRACTED]
+- [[BreedGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Ambience
+#graphify/code #graphify/EXTRACTED #community/BreedGoal

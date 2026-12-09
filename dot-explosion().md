@@ -12,7 +12,7 @@ tags:
 # .explosion()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [INFERRED]
+- [[dot-explode()]] - `calls` [INFERRED]
 - [[Effects]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockReader

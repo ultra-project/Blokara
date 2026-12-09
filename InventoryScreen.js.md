@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "survie.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/survietestjs
 ---
 
 # InventoryScreen.js
@@ -17,7 +17,7 @@ tags:
 - [[BLOCK_BY_KEY]] - `imports` [EXTRACTED]
 - [[BREW_SECONDS]] - `imports` [EXTRACTED]
 - [[BlockEntities.js]] - `imports_from` [EXTRACTED]
-- [[CATEGORIES]] - `imports` [EXTRACTED]
+- [[CATEGORIES_1]] - `imports` [EXTRACTED]
 - [[CONTAINER_TITLES]] - `contains` [EXTRACTED]
 - [[EFFECT_INFO]] - `imports` [EXTRACTED]
 - [[FUEL_BREWS]] - `imports` [EXTRACTED]
@@ -48,13 +48,13 @@ tags:
 - [[enchantLabel()]] - `imports` [EXTRACTED]
 - [[enchantOffers()]] - `imports` [EXTRACTED]
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
-- [[escapeHtml()_1]] - `contains` [EXTRACTED]
+- [[escapeHtml()]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
 - [[fitsSlot()]] - `imports` [EXTRACTED]
 - [[fuelValue()]] - `imports` [EXTRACTED]
-- [[getItem()]] - `imports` [EXTRACTED]
+- [[getItem()_1]] - `imports` [EXTRACTED]
 - [[i18n.js]] - `imports_from` [EXTRACTED]
 - [[icon()]] - `imports` [EXTRACTED]
 - [[iconURL()]] - `imports` [EXTRACTED]
@@ -84,4 +84,4 @@ tags:
 - [[takeFurnaceXp()]] - `imports` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/survietestjs

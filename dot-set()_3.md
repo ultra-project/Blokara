@@ -1,20 +1,19 @@
 ---
-source_file: "src/input/keybinds.js"
+source_file: "src/world/structures/common.js"
 type: "code"
-community: "Keybinds"
-location: "L103"
+community: "NetherGenerator"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/NetherGenerator
 ---
 
 # .set()
 
 ## Connections
-- [[dot-emit()]] - `calls` [EXTRACTED]
-- [[dot-rebuild()]] - `calls` [EXTRACTED]
-- [[dot-save()_2]] - `calls` [EXTRACTED]
-- [[Keybinds]] - `method` [EXTRACTED]
+- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[ChunkWriter]] - `method` [EXTRACTED]
+- [[blockIndex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

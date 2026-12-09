@@ -1,20 +1,20 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: "isSolid"
 location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/isSolid
 ---
 
 # .getSurfaceHeight()
 
 ## Connections
 - [[dot-findSafeGround()]] - `calls` [EXTRACTED]
-- [[dot-getBlock()]] - `calls` [EXTRACTED]
+- [[dot-getBlock()_1]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/isSolid

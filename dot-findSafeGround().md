@@ -1,22 +1,22 @@
 ---
 source_file: "src/world/World.js"
 type: "code"
-community: "World"
+community: "isSolid"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/World
+  - community/isSolid
 ---
 
 # .findSafeGround()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [EXTRACTED]
+- [[dot-getBlock()_1]] - `calls` [EXTRACTED]
 - [[dot-getSurfaceHeight()]] - `calls` [EXTRACTED]
 - [[dot-isChunkReadyAt()]] - `calls` [EXTRACTED]
 - [[World]] - `method` [EXTRACTED]
 - [[isLiquid()]] - `calls` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/World
+#graphify/code #graphify/EXTRACTED #community/isSolid

@@ -12,8 +12,8 @@ tags:
 # heightOf()
 
 ## Connections
+- [[dot-tick()_3]] - `calls` [EXTRACTED]
 - [[dot-tick()_4]] - `calls` [EXTRACTED]
-- [[dot-tick()_5]] - `calls` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SlimeGoal

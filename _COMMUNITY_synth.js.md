@@ -8,7 +8,7 @@ members: 69
 **Members:** 69 nodes
 
 ## Members
-- [[dot-update()_25]] - code - src/audio/ambience.js
+- [[dot-update()_26]] - code - src/audio/ambience.js
 - [[ACTIONS_1]] - code - src/audio/synth.js
 - [[BLOCK_BURST]] - code - src/audio/sounds.js
 - [[EXPLOSION_BURST]] - code - src/audio/sounds.js
@@ -91,7 +91,7 @@ SORT file.name ASC
 - 16 edges to [[_COMMUNITY_audio.test.js]]
 - 9 edges to [[_COMMUNITY_Ambience]]
 - 8 edges to [[_COMMUNITY_music.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_mesher.js]]
 
 ## Top bridge nodes
 - [[synth.js]] - degree 61, connects to 5 communities

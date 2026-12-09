@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: ".renderBook"
-location: "L1396"
+community: "InventoryScreen"
+location: "L1442"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/renderBook
+  - community/InventoryScreen
 ---
 
 # iconURL()
@@ -24,4 +24,4 @@ tags:
 - [[showTalismanFlash()]] - `calls` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/renderBook
+#graphify/code #graphify/EXTRACTED #community/InventoryScreen

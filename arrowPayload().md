@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/tir.js"
 type: "code"
-community: "BLOCK"
+community: "transport.test.js"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK
+  - community/transporttestjs
 ---
 
 # arrowPayload()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[attelage.test.js]] - `imports` [EXTRACTED]
 - [[fire()]] - `calls` [EXTRACTED]
-- [[getItem()]] - `calls` [EXTRACTED]
+- [[getItem()_1]] - `calls` [EXTRACTED]
 - [[tir.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK
+#graphify/code #graphify/EXTRACTED #community/transporttestjs

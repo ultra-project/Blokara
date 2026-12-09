@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/features/water.js"
+source_file: "src/world/light.js"
 type: "code"
-community: "hash2D"
-location: "L190"
+community: "BLOCK_DEFS"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/BLOCK_DEFS
 ---
 
 # DX
 
 ## Connections
-- [[water.js]] - `contains` [EXTRACTED]
+- [[light.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

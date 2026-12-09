@@ -12,6 +12,7 @@ tags:
 # facePx()
 
 ## Connections
+- [[blockPixel()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[stylePixel()]] - `calls` [EXTRACTED]
 

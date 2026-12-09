@@ -1,17 +1,18 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "items/icons.js"
-location: "L116"
+community: "ParticleSystem"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/ParticleSystem
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[ParticlePool]] - `calls` [EXTRACTED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

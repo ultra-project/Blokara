@@ -2,7 +2,7 @@
 source_file: "src/items/icons.js"
 type: "code"
 community: "items/icons.js"
-location: "L1204"
+location: "L1244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,6 +14,8 @@ tags:
 ## Connections
 - [[blockFacePixels()]] - `calls` [EXTRACTED]
 - [[drawBlock()]] - `calls` [EXTRACTED]
+- [[dynamitePixel()]] - `calls` [EXTRACTED]
+- [[facePx()]] - `calls` [EXTRACTED]
 - [[hashPix()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 - [[stylePixel()]] - `calls` [EXTRACTED]

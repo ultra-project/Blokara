@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-canStart()_26]] - `method` [EXTRACTED]
 - [[dot-chase()]] - `method` [EXTRACTED]
-- [[dot-constructor()_97]] - `method` [EXTRACTED]
+- [[dot-constructor()_98]] - `method` [EXTRACTED]
 - [[dot-start()_25]] - `method` [EXTRACTED]
 - [[dot-stop()_25]] - `method` [EXTRACTED]
 - [[ExplodeGoal]] - `inherits` [EXTRACTED]

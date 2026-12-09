@@ -1,18 +1,20 @@
 ---
-source_file: "tests/voltite.test.js"
+source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "behaviors.js"
-location: "L46"
+community: "BlockAnimations"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/BlockAnimations
 ---
 
 # key()
 
 ## Connections
-- [[dot-getBlock()]] - `calls` [INFERRED]
-- [[voltite.test.js]] - `contains` [EXTRACTED]
+- [[dot-onBreak()]] - `calls` [EXTRACTED]
+- [[dot-onFall()]] - `calls` [EXTRACTED]
+- [[dot-onSettle()]] - `calls` [EXTRACTED]
+- [[blockAnimations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

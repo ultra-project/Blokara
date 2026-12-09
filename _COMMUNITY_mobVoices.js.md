@@ -32,7 +32,7 @@ SORT file.name ASC
 - 24 edges to [[_COMMUNITY_synth.js]]
 - 4 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_items.js]]
 
 ## Top bridge nodes
 - [[mobVoices.js]] - degree 22, connects to 4 communities

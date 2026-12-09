@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/light.js"
+source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "LightEngine"
-location: "L137"
+community: "weaponAnim.js"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LightEngine
+  - community/weaponAnimjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[LightEngine]] - `method` [EXTRACTED]
+- [[Spring]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LightEngine
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

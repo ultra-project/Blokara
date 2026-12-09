@@ -8,9 +8,9 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-constructor()_12]] - code - src/audio/surroundings.js
+- [[dot-constructor()_17]] - code - src/audio/surroundings.js
 - [[dot-scan()]] - code - src/audio/surroundings.js
-- [[dot-update()_1]] - code - src/audio/surroundings.js
+- [[dot-update()_4]] - code - src/audio/surroundings.js
 - [[dot-updateContext()]] - code - src/audio/surroundings.js
 - [[MAX_TORCHES]] - code - src/audio/surroundings.js
 - [[Surroundings]] - code - src/audio/surroundings.js

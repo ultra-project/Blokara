@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "simulation.test.js"
+community: "gameplay/index.js"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulationtestjs
+  - community/gameplay/indexjs
 ---
 
 # lookedAtLiquid()
@@ -17,4 +17,4 @@ tags:
 - [[itemUse.js]] - `contains` [EXTRACTED]
 - [[vehicules.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulationtestjs
+#graphify/code #graphify/EXTRACTED #community/gameplay/indexjs

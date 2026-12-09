@@ -12,7 +12,7 @@ tags:
 # .step()
 
 ## Connections
-- [[dot-update()_24]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [EXTRACTED]
 - [[Fishing]] - `method` [EXTRACTED]
 - [[biteDelay()]] - `calls` [EXTRACTED]
 - [[isSolid()]] - `calls` [EXTRACTED]

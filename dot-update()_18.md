@@ -1,19 +1,23 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/ui/AvatarPreview.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "ItemPreview.js"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/ItemPreviewjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_21]] - `calls` [EXTRACTED]
-- [[dot-update()_16]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-ensureRenderer()]] - `calls` [EXTRACTED]
+- [[AvatarPreview]] - `method` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
+- [[applyArmor()]] - `calls` [EXTRACTED]
+- [[buildHeldItem()]] - `calls` [EXTRACTED]
+- [[disposeHeldItem()]] - `calls` [EXTRACTED]
+- [[placeInHand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

@@ -33,12 +33,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_items.js]]
-- 3 edges to [[_COMMUNITY_dot-renderBook]]
-- 2 edges to [[_COMMUNITY_InventoryScreen]]
+- 5 edges to [[_COMMUNITY_InventoryScreen]]
+- 5 edges to [[_COMMUNITY_asie.test.js]]
+- 4 edges to [[_COMMUNITY_items.js]]
 - 2 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_InventoryScreen.js]]
-- 2 edges to [[_COMMUNITY_Options.js]]
+- 2 edges to [[_COMMUNITY_survie.test.js]]
+- 2 edges to [[_COMMUNITY_i18n.js]]
 - 1 edge to [[_COMMUNITY_Chat]]
 
 ## Top bridge nodes

@@ -1,28 +1,20 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/blockDecor.js"
 type: "code"
-community: "synth.js"
-location: "L216"
+community: "blockDecor.js"
+location: "L131"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/synthjs
+  - graphify/EXTRACTED
+  - community/blockDecorjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_4]] - `calls` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-dispose()_3]] - `calls` [EXTRACTED]
+- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
+- [[BlockDecor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/blockDecorjs

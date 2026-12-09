@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/icons.js"
+source_file: ".github/workflows/pages.yml"
 type: "code"
-community: "items/icons.js"
-location: "L1373"
+community: "pages.yml"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/pagesyml
 ---
 
 # cache
 
 ## Connections
-- [[itemsicons.js]] - `contains` [EXTRACTED]
+- [[with]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/pagesyml

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[SkyClock.js]] - `contains` [EXTRACTED]
-- [[hex()_1]] - `calls` [EXTRACTED]
+- [[hex()]] - `calls` [EXTRACTED]
 - [[lerp()_1]] - `calls` [EXTRACTED]
 - [[skyState()]] - `calls` [EXTRACTED]
 

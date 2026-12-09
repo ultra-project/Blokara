@@ -10,12 +10,12 @@ members: 9
 ## Members
 - [[dot-canContinue()]] - code - src/entity/ai.js
 - [[dot-canStart()]] - code - src/entity/ai.js
-- [[dot-constructor()_5]] - code - src/entity/ai.js
+- [[dot-constructor()_8]] - code - src/entity/ai.js
 - [[dot-near()]] - code - src/entity/ai.js
 - [[dot-pick()]] - code - src/entity/ai.js
-- [[dot-start()]] - code - src/entity/ai.js
+- [[dot-start()_1]] - code - src/entity/ai.js
 - [[dot-stop()]] - code - src/entity/ai.js
-- [[dot-tick()_1]] - code - src/entity/ai.js
+- [[dot-tick()]] - code - src/entity/ai.js
 - [[AvoidPlayerGoal]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
@@ -26,11 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ai.js]]
+- 3 edges to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_buildGoals]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
 - 1 edge to [[_COMMUNITY_Goal]]
 
 ## Top bridge nodes
-- [[AvoidPlayerGoal]] - degree 12, connects to 4 communities
+- [[AvoidPlayerGoal]] - degree 12, connects to 3 communities
 - [[dot-pick()]] - degree 4, connects to 1 community

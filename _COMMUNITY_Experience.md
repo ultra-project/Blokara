@@ -8,7 +8,7 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[dot-add()_3]] - code - src/gameplay/xp.js
+- [[dot-add()_4]] - code - src/gameplay/xp.js
 - [[dot-constructor()_95]] - code - src/gameplay/xp.js
 - [[dot-dropOnDeath()]] - code - src/gameplay/xp.js
 - [[dot-progress()_1]] - code - src/gameplay/xp.js
@@ -34,14 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_crafting.js]]
+- 4 edges to [[_COMMUNITY_survie.test.js]]
+- 3 edges to [[_COMMUNITY_Player.js]]
 - 3 edges to [[_COMMUNITY_survival.js]]
 - 2 edges to [[_COMMUNITY_Vitals]]
-- 1 edge to [[_COMMUNITY_dot-constructor]]
+- 2 edges to [[_COMMUNITY_crafting.js]]
 
 ## Top bridge nodes
+- [[xp.js]] - degree 13, connects to 4 communities
 - [[Experience]] - degree 14, connects to 3 communities
-- [[xp.js]] - degree 13, connects to 2 communities
 - [[pointsToNext()]] - degree 7, connects to 1 community
 - [[dot-restore()_6]] - degree 4, connects to 1 community
 - [[totalForLevel()]] - degree 4, connects to 1 community

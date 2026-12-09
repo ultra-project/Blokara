@@ -1,21 +1,21 @@
 ---
 source_file: "src/entity/Mob.js"
 type: "code"
-community: "Mob"
+community: ".render"
 location: "L793"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mob
+  - community/render
 ---
 
 # .attach()
 
 ## Connections
 - [[dot-modelKey()]] - `calls` [EXTRACTED]
-- [[dot-render()_4]] - `calls` [EXTRACTED]
+- [[dot-render()_2]] - `calls` [EXTRACTED]
 - [[dot-spawnMob()]] - `calls` [INFERRED]
 - [[Mob]] - `method` [EXTRACTED]
 - [[buildModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mob
+#graphify/code #graphify/EXTRACTED #community/render
