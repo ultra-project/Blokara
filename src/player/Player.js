@@ -920,7 +920,7 @@ export class Player {
     events.emit('player:swing', { hit: true }); // l'arme marque l'impact (vues du joueur)
     const held = this.heldItem;
     const charge = this.attackCharge;
-    const base = (held?.tool?.damage ?? HAND.damage) + bonusDamage(this.selectedStack) + strengthBonus(this.vitals);
+    const base = Math.max(0.5, (held?.tool?.damage ?? HAND.damage) + bonusDamage(this.selectedStack) + strengthBonus(this.vitals));
     let damage = base * (0.2 + 0.8 * charge * charge);
     const critical = charge > 0.9 && this.velocity.y < 0 && !this.onGround && !this.inLiquid && !this.flying;
     if (critical) damage *= 1.5;

@@ -246,3 +246,124 @@ test('marchand ambulant : arrive avec deux lamas en longe, vend des curiosités,
   assert.ok(trader.removed && lamas.every((l) => l.removed));
   assert.equal(left, 3);
 });
+
+// --- Lot 6b : morts-vivants et variantes ------------------------------------------------------------------
+
+const LOT6B = ['cheval_zombie', 'cheval_squelette', 'villageois_zombie', 'araignee_venimeuse', 'lepisme', 'squelette_marais',
+  'squelette_sables', 'dromadaire_momie', 'sanglier_zombifie', 'groinard_barbare'];
+
+test('lot 6b : modèles, œufs, noms et butin des morts-vivants', async () => {
+  const { LOOT } = await import('../src/entity/loot.js');
+  const { canSaddle } = await import('../src/entity/harness.js');
+  for (const t of LOT6B) {
+    assert.ok(SPECIES[t], t);
+    assert.ok(fr[`mob.${t}`] && en[`mob.${t}`], t);
+    assert.ok(getItem(eggKey(t)), t);
+    assert.ok(Array.isArray(LOOT[t]), t);
+    assert.ok(shapes(t) >= 6, t);
+  }
+  for (const [k] of VARIANTS.villageois_zombie) assert.ok(shapes('villageois_zombie', k) >= 7, k);
+  const { entities } = makeManager();
+  for (const t of ['cheval_zombie', 'cheval_squelette', 'dromadaire_momie']) assert.ok(canSaddle(entities.spawnMob(t, 2.5, 1, 0.5)), t);
+  assert.ok(shapes('lepisme') >= 12, 'lépisme : anneaux, antennes, soies');
+});
+
+test('sortie de terre : le cheval squelette surgit du sol, immobile le temps d\'émerger', async () => {
+  const { tickMortsVivants, EMERGE_TICKS } = await import('../src/gameplay/morts-vivants.js');
+  const { entities, player } = makeManager();
+  const seen = [];
+  const off = events.on('mob:emerge', (e) => seen.push(e));
+  const off2 = events.on('mob:emerging', (e) => seen.push(e));
+  const h = entities.spawnFromEgg('cheval_squelette', 2.5, 1, 0.5, player);
+  assert.equal(h.emerge, 1);
+  assert.equal(seen[0].num, BLOCK.PIERRE);
+  for (let i = 0; i < EMERGE_TICKS + 1; i++) { h.age++; tickMortsVivants(entities); }
+  off(); off2();
+  assert.equal(h.emerge, 0);
+  assert.ok(seen.length > 5, 'gerbes pendant la sortie');
+  // Les créatures vivantes ne sortent pas de terre.
+  assert.equal(entities.spawnFromEgg('cheval', 4.5, 1, 0.5, player).emerge, 0);
+});
+
+test('villageois zombie : affaibli puis nourri d\'une pomme dorée, il redevient villageois du même métier', async () => {
+  const { tickMortsVivants, CURE_TICKS } = await import('../src/gameplay/morts-vivants.js');
+  const { entities, player, inventory } = makeManager();
+  const z = entities.spawnMob('villageois_zombie', 2.5, 1, 0.5, { variant: 'forgeron' });
+  inventory.set(0, { id: 'pomme_doree', count: 2 });
+  assert.ok(!entities.interact(z, player), 'sans faiblesse, la pomme ne fait rien');
+  z.applyEffect({ type: 'faiblesse', seconds: 90 }, 0x4a4e4a);
+  assert.ok(entities.interact(z, player));
+  assert.equal(inventory.count('pomme_doree'), 1);
+  assert.equal(z.cureTicks, CURE_TICKS);
+  assert.equal(z.serialize().cu, CURE_TICKS);
+  const fx = [];
+  const off = events.on('mob:cured', (e) => fx.push(e));
+  for (let i = 0; i < CURE_TICKS; i++) { z.age++; tickMortsVivants(entities); assert.equal(z.target, null); }
+  off();
+  assert.ok(z.removed);
+  const v = fx[0]?.mob;
+  assert.equal(v?.type, 'villageois');
+  assert.equal(v.variant, 'forgeron');
+  assert.equal(v.pop, 1);
+});
+
+test('potion de faiblesse : œil fermenté, alambic, effet sur le joueur et sur les créatures', async () => {
+  const { brewResult, strengthBonus, EFFECT_INFO } = await import('../src/gameplay/potions.js');
+  assert.equal(brewResult('potion_etrange', 'oeil_araignee_fermente'), 'potion_faiblesse');
+  assert.equal(brewResult('fiole_eau', 'oeil_araignee_fermente'), 'potion_faiblesse');
+  assert.equal(brewResult('potion_faiblesse', 'poudre_a_canon'), 'potion_faiblesse_jetable');
+  assert.ok(EFFECT_INFO.faiblesse);
+  assert.equal(strengthBonus({ hasEffect: (t) => t === 'faiblesse' }), -4);
+  for (const k of ['oeil_araignee_fermente', 'potion_faiblesse', 'potion_faiblesse_persistante', 'fleche_faiblesse']) {
+    assert.ok(getItem(k), k);
+    assert.ok(fr[`item.${k}`] && en[`item.${k}`], k);
+  }
+  // Le squelette des sables affaiblit d'un tir.
+  const { entities, player } = makeManager();
+  const effects = [];
+  player.vitals = { addEffect: (t, s) => effects.push([t, s]) };
+  const sk = entities.spawnMob('squelette_sables', 4.5, 1, 0.5);
+  entities.hurtPlayer(sk, 2, 'arrow', 1, 0);
+  assert.deepEqual(effects[0], ['faiblesse', 8]);
+});
+
+test('zombification : hors de la Fournaise, le groinard et le sanglier ardent pourrissent en 15 s', async () => {
+  const { tickMortsVivants, ZOMBIFY_TICKS } = await import('../src/gameplay/morts-vivants.js');
+  const { entities } = makeManager();
+  const g = entities.spawnMob('groinard', 2.5, 1, 0.5), s = entities.spawnMob('sanglier_ardent', 5.5, 1, 0.5, { baby: true });
+  const out = [];
+  const off = events.on('mob:zombified', (e) => out.push(e.mob));
+  for (let i = 0; i < ZOMBIFY_TICKS; i++) tickMortsVivants(entities);
+  off();
+  assert.ok(g.removed && s.removed);
+  assert.deepEqual(out.map((m) => m.type).sort(), ['groinard_zombifie', 'sanglier_zombifie']);
+  assert.ok(out.find((m) => m.type === 'sanglier_zombifie').baby, 'le petit reste petit');
+  // Dans la Fournaise, rien ne se passe.
+  entities.world.dimension = { id: 'fournaise' };
+  const g2 = entities.spawnMob('groinard', 8.5, 1, 0.5);
+  for (let i = 0; i < ZOMBIFY_TICKS + 5; i++) tickMortsVivants(entities);
+  assert.ok(!g2.removed && g2.zombTicks === 0);
+});
+
+test('lépismes : la roche infestée en libère un, et un lépisme blessé réveille ses voisins', async () => {
+  const { tickMortsVivants, isInfested } = await import('../src/gameplay/morts-vivants.js');
+  const { BLOCK_DEFS } = await import('../src/world/blocks.js');
+  const { harvestDrops } = await import('../src/gameplay/crafting.js');
+  assert.ok(isInfested(BLOCK.PIERRE_INFESTEE) && isInfested(BLOCK.ARDOISOMBRE_INFESTEE) && !isInfested(BLOCK.PIERRE));
+  assert.ok(BLOCK_DEFS[BLOCK.PIERRE_INFESTEE].hardness < BLOCK_DEFS[BLOCK.PIERRE].hardness);
+  assert.deepEqual(harvestDrops(BLOCK.PIERRE_INFESTEE, getItem('pioche_fer')), []);
+  const { entities } = makeManager();
+  const blocks = new Map([['3,1,0', BLOCK.PIERRE_INFESTEE], ['0,2,3', BLOCK.BRIQUES_PIERRE_INFESTEES], ['9,1,9', BLOCK.PIERRE_INFESTEE]]);
+  entities.world.getBlock = (x, y, z) => blocks.get(`${x},${y},${z}`) ?? (y === 0 ? BLOCK.PIERRE : 0);
+  entities.world.setBlock = (x, y, z, n) => { blocks.set(`${x},${y},${z}`, n); return true; };
+  tickMortsVivants(entities);
+  events.emit('block:break', { x: 6, y: 1, z: 0, num: BLOCK.PIERRE_INFESTEE, by: 'player' });
+  const first = entities.mobs.find((m) => m.type === 'lepisme');
+  assert.ok(first, 'un lépisme sort du bloc cassé');
+  first.position.set(1.5, 1, 0.5);
+  first.hurt(1, { x: 1, z: 0 });
+  const all = entities.mobs.filter((m) => m.type === 'lepisme');
+  assert.equal(all.length, 3, 'deux voisins réveillés, pas celui trop loin');
+  assert.equal(blocks.get('3,1,0'), BLOCK.AIR);
+  assert.equal(blocks.get('9,1,9'), BLOCK.PIERRE_INFESTEE);
+});

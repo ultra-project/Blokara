@@ -133,6 +133,13 @@
    {
     "id": "cuivre_brut"
    }
-  ]
+  ],
+  "pierre_infestee": [],
+  "pierre_taillee_infestee": [],
+  "briques_pierre_infestees": [],
+  "briques_pierre_moussues_infestees": [],
+  "briques_pierre_fissurees_infestees": [],
+  "pierre_sculptee_infestee": [],
+  "ardoisombre_infestee": []
  }
 }

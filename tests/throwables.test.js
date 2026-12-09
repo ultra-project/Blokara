@@ -24,7 +24,7 @@ test('alambic : potion + poudre à canon → jetable ; jetable + éclat d’amé
   assert.equal(brewResult('potion_saut_jetable', 'eclat_amethyste'), 'potion_saut_persistante');
   assert.ok(INGREDIENTS.has('poudre_a_canon') && INGREDIENTS.has('eclat_amethyste'));
   assert.equal(fr['item.potion_vision_nocturne_persistante'], 'Potion persistante de vision nocturne');
-  assert.equal(Object.values(ITEMS).filter((i) => i.potion?.thrown).length, 18);
+  assert.equal(Object.values(ITEMS).filter((i) => i.potion?.thrown).length, 20);
 });
 
 test('une potion jetable éclate au sol et donne son effet au joueur proche', () => {
