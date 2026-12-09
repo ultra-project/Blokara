@@ -409,7 +409,7 @@ function drawFlower(p, key, c, r) {
  * Rail vu de dessus : traverses (couleur `tie`) et deux rails (`metal`). L'image est posée à plat :
  * colonne 0 = ouest, rangée 0 = nord. `shape` : ns, ew, ou un virage (ne, nw, se, sw) qui relie deux côtés.
  */
-function drawRail(p, shape, metal, tie, boost) {
+function drawRail(p, shape, metal, tie, boost, mark = null) {
   const hi = sh(metal, 1.25), lo = sh(metal, 0.7), dark = sh(tie, 0.7);
   if (shape === 'ns' || shape === 'ew') {
     const put = (a, b, col) => (shape === 'ns' ? p.set(a, b, col) : p.set(b, a, col));
@@ -418,6 +418,8 @@ function drawRail(p, shape, metal, tie, boost) {
       for (const x of [3, 12]) { put(x, y, hi); put(x + 1, y, lo); }
       if (boost && y % 4 === 2) for (let x = 6; x <= 9; x++) put(x, y, [220, 60, 40]); // repères rouges
     }
+    // Rail détecteur : une plaque au milieu ; rail déclencheur : une barre de voltite (vive si alimenté).
+    if (mark) for (let a = 6; a <= 9; a++) for (let b = 5; b <= 10; b++) put(a, b, (a === 6 || a === 9) && mark.edge ? mark.edge : mark.color);
     return;
   }
   // Virage : arcs centrés sur le coin commun aux deux côtés reliés.
@@ -435,6 +437,8 @@ function drawRail(p, shape, metal, tie, boost) {
   }
 }
 
+const shapeIsCurve = (shape) => shape && shape !== 'ns' && shape !== 'ew';
+
 /** Image 16×16 d'un état de bloc (modèles cross, crop, lily, vine, rail). */
 export function spritePixels(num) {
   const def = BLOCK_DEFS[num];
@@ -444,7 +448,14 @@ export function spritePixels(num) {
   const st = def.state ?? {};
   const r = rng(strHash(key + (st.half ?? '') + (st.age ?? '')));
   const c = toByte(def.top);
-  if (def.model === 'rail') { drawRail(p, st.shape ?? 'ns', c, toByte(def.side), !!def.boost); return p.d; }
+  if (def.model === 'rail') {
+    const lit = [230, 40, 30], dim = [110, 30, 24];
+    const mark = def.detector ? { color: st.powered ? [200, 70, 60] : [150, 150, 156], edge: lit.map((v, i) => (st.powered ? v : dim[i])) }
+      : def.activator ? { color: st.powered ? lit : dim } : null;
+    drawRail(p, st.shape ?? 'ns', c, toByte(def.side), !!def.boost, mark);
+    if (mark && shapeIsCurve(st.shape)) for (let a = 6; a <= 9; a++) for (let b = 6; b <= 9; b++) p.set(a, b, mark.color);
+    return p.d;
+  }
   if (key.startsWith('pousse_')) {
     // Pousse : tige de bois et houppier (conique pour l'épicéa, fleuri pour le cerisier).
     p.line(8, 15, 8, 8, BARK); p.set(7, 15, BARK); p.line(8, 11, 10, 9, BARK);
@@ -1139,7 +1150,8 @@ function iconBoxes(def) {
     case 'fence_gate': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
     // Piston et observateur : la face (tête, œil) vers le haut ; levier et répéteur de profil.
     case 'piston': case 'observer': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'up' })]);
-    case 'repeater': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
+    case 'repeater': case 'comparator': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e' })]);
+    case 'dispenser': return modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 's' })]);
     case 'bed': {
       // Pied et tête à l'échelle d'un seul bloc.
       const foot = modelBoxes(BLOCK_DEFS[withState(def.num, { facing: 'e', part: 'foot' })]);

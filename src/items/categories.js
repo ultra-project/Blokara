@@ -27,7 +27,9 @@ const FUNCTIONAL = new Set(['etabli', 'fourneau', 'coffre', 'torche', 'terre_lab
 /** Mécanismes de voltite (src/gameplay/voltite.js). */
 const MECHANISMS = new Set(['torche_voltite', 'levier', 'bouton_pierre', 'bouton_bois', 'plaque_pression_pierre', 'plaque_pression_bois',
   'lampe_voltite', 'repeteur_voltite', 'observateur', 'piston', 'piston_collant', 'capteur_jour', 'dynamite', 'porte_fer', 'trappe_fer',
-  'bloc_musique', 'bloc_slime']);
+  'bloc_musique', 'bloc_slime', 'coffre_piege', 'rail_detecteur', 'rail_declencheur']);
+/** Boutons et plaques de chaque matière, comparateur, entonnoir, distributeur, lanceur, cible, crochet. */
+const MECHANISM_MODELS = new Set(['button', 'plate', 'comparator', 'hopper', 'dispenser', 'target', 'hook']);
 const MINERAL = new Set(['fer_brut', 'or_brut', 'cuivre_brut', 'pepite_fer', 'pepite_cuivre', 'eclat_amethyste', 'charbon', 'lingot_fer', 'lingot_or', 'lingot_cuivre', 'diamant', 'emeraude', 'lapis', 'pepite_or', 'quartz_ardent', 'poudre_voltite', 'eclat_equitine']);
 
 function blockDef(it) {
@@ -39,7 +41,7 @@ export function itemCategory(key) {
   if (!it) return null;
   if (it.kind === 'block') {
     if (FUNCTIONAL.has(key)) return 'fonctionnels';
-    if (MECHANISMS.has(key)) return 'mecanismes';
+    if (MECHANISMS.has(key) || MECHANISM_MODELS.has(blockDef(it)?.model) || key.startsWith('ampoule_cuivre')) return 'mecanismes';
     if (key.startsWith('minerai_') || /^bloc_(charbon|fer|or|diamant|lapis|voltite|cuivre|emeraude|equitine)$/.test(key)) return 'minerais';
     const d = blockDef(it);
     if (d?.pattern === 'plant' || d?.pattern === 'cactus' || /^(citrouille|pasteque|botte_foin|canne_a_sucre|bloc_mousse|tapis_mousse|feuilles_azalee.*|bloc_corail_.*|bloc_champignon_.*|tige_champignon|eponge.*)$/.test(key)) return 'plantes';

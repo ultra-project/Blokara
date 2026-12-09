@@ -15133,6 +15133,1308 @@
    },
    "bounce": true,
    "sticky": true
+  },
+  {
+   "id": "blokara:comparateur_voltite",
+   "key": "comparateur_voltite",
+   "pattern": "stone",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a3a3a3",
+    "side": "#8d8d8d",
+    "bottom": "#8d8d8d"
+   },
+   "model": "comparator",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "mode": [
+     "compare",
+     "subtract"
+    ],
+    "power": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  {
+   "id": "blokara:entonnoir",
+   "key": "entonnoir",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 3,
+   "resistance": 4.8,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4c4c52",
+    "side": "#434349",
+    "bottom": "#3a3a40"
+   },
+   "model": "hopper",
+   "states": {
+    "facing": [
+     "down",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:distributeur",
+   "key": "distributeur",
+   "pattern": "cobble",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a7a7a",
+    "side": "#6f6f6f",
+    "bottom": "#6f6f6f"
+   },
+   "model": "dispenser",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w",
+     "up",
+     "down"
+    ],
+    "triggered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:lanceur",
+   "key": "lanceur",
+   "pattern": "cobble",
+   "layer": "cutout",
+   "hardness": 3.5,
+   "resistance": 3.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a7a7a",
+    "side": "#6f6f6f",
+    "bottom": "#6f6f6f"
+   },
+   "model": "dispenser",
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w",
+     "up",
+     "down"
+    ],
+    "triggered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:coffre_piege",
+   "key": "coffre_piege",
+   "pattern": "chest",
+   "layer": "opaque",
+   "hardness": 2.5,
+   "resistance": 2.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8662f",
+    "side": "#9b5c29",
+    "bottom": "#a8662f"
+   },
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rail_detecteur",
+   "key": "rail_detecteur",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0.7,
+   "resistance": 0.7,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#8a8a90",
+    "side": "#5a4636",
+    "bottom": "#5a4636"
+   },
+   "model": "rail",
+   "collision": false,
+   "rail": true,
+   "detector": true,
+   "states": {
+    "shape": [
+     "ns",
+     "ew",
+     "ne",
+     "nw",
+     "se",
+     "sw"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:rail_declencheur",
+   "key": "rail_declencheur",
+   "pattern": "plant",
+   "layer": "cutout",
+   "hardness": 0.7,
+   "resistance": 0.7,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9a8f86",
+    "side": "#6a3a2a",
+    "bottom": "#6a3a2a"
+   },
+   "model": "rail",
+   "collision": false,
+   "rail": true,
+   "activator": true,
+   "states": {
+    "shape": [
+     "ns",
+     "ew",
+     "ne",
+     "nw",
+     "se",
+     "sw"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_or",
+   "key": "plaque_pression_or",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e8c040",
+    "side": "#d6ac30",
+    "bottom": "#d6ac30"
+   },
+   "model": "plate",
+   "collision": false,
+   "weighted": 1,
+   "states": {
+    "power": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_fer",
+   "key": "plaque_pression_fer",
+   "pattern": "metal",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c9c9c9",
+    "side": "#b8b8b8",
+    "bottom": "#b8b8b8"
+   },
+   "model": "plate",
+   "collision": false,
+   "weighted": 10,
+   "states": {
+    "power": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_epicea",
+   "key": "bouton_epicea",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a5a38",
+    "side": "#7a5a38",
+    "bottom": "#7a5a38"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_epicea",
+   "key": "plaque_pression_epicea",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#7a5a38",
+    "side": "#7a5a38",
+    "bottom": "#7a5a38"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_bouleau",
+   "key": "bouton_bouleau",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d6c58a",
+    "side": "#d6c58a",
+    "bottom": "#d6c58a"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_bouleau",
+   "key": "plaque_pression_bouleau",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d6c58a",
+    "side": "#d6c58a",
+    "bottom": "#d6c58a"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_acajou",
+   "key": "bouton_acajou",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b07a52",
+    "side": "#b07a52",
+    "bottom": "#b07a52"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_acajou",
+   "key": "plaque_pression_acajou",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b07a52",
+    "side": "#b07a52",
+    "bottom": "#b07a52"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_acacia",
+   "key": "bouton_acacia",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b9603a",
+    "side": "#b9603a",
+    "bottom": "#b9603a"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_acacia",
+   "key": "plaque_pression_acacia",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b9603a",
+    "side": "#b9603a",
+    "bottom": "#b9603a"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_chene_noir",
+   "key": "bouton_chene_noir",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a2f1a",
+    "side": "#4a2f1a",
+    "bottom": "#4a2f1a"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_chene_noir",
+   "key": "plaque_pression_chene_noir",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4a2f1a",
+    "side": "#4a2f1a",
+    "bottom": "#4a2f1a"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_cerisier",
+   "key": "bouton_cerisier",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e2b8b0",
+    "side": "#e2b8b0",
+    "bottom": "#e2b8b0"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_cerisier",
+   "key": "plaque_pression_cerisier",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e2b8b0",
+    "side": "#e2b8b0",
+    "bottom": "#e2b8b0"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_bambou",
+   "key": "bouton_bambou",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0c76a",
+    "side": "#e0c76a",
+    "bottom": "#e0c76a"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_bambou",
+   "key": "plaque_pression_bambou",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#e0c76a",
+    "side": "#e0c76a",
+    "bottom": "#e0c76a"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_carmin",
+   "key": "bouton_carmin",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e3448",
+    "side": "#6e3448",
+    "bottom": "#6e3448"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_carmin",
+   "key": "plaque_pression_carmin",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6e3448",
+    "side": "#6e3448",
+    "bottom": "#6e3448"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_biscornu",
+   "key": "bouton_biscornu",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c6e66",
+    "side": "#2c6e66",
+    "bottom": "#2c6e66"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_biscornu",
+   "key": "plaque_pression_biscornu",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c6e66",
+    "side": "#2c6e66",
+    "bottom": "#2c6e66"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_erable",
+   "key": "bouton_erable",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c98a52",
+    "side": "#c98a52",
+    "bottom": "#c98a52"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_erable",
+   "key": "plaque_pression_erable",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c98a52",
+    "side": "#c98a52",
+    "bottom": "#c98a52"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_saule",
+   "key": "bouton_saule",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b9b07a",
+    "side": "#b9b07a",
+    "bottom": "#b9b07a"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_saule",
+   "key": "plaque_pression_saule",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#b9b07a",
+    "side": "#b9b07a",
+    "bottom": "#b9b07a"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_sylvelune",
+   "key": "bouton_sylvelune",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a9b4e0",
+    "side": "#a9b4e0",
+    "bottom": "#a9b4e0"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_sylvelune",
+   "key": "plaque_pression_sylvelune",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "hache",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a9b4e0",
+    "side": "#a9b4e0",
+    "bottom": "#a9b4e0"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:bouton_pierre_noire",
+   "key": "bouton_pierre_noire",
+   "pattern": "blackstone",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c2629",
+    "side": "#2c2629",
+    "bottom": "#2c2629"
+   },
+   "model": "button",
+   "collision": false,
+   "states": {
+    "facing": [
+     "floor",
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:plaque_pression_pierre_noire",
+   "key": "plaque_pression_pierre_noire",
+   "pattern": "blackstone",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#2c2629",
+    "side": "#2c2629",
+    "bottom": "#2c2629"
+   },
+   "model": "plate",
+   "collision": false,
+   "states": {
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:cible",
+   "key": "cible",
+   "pattern": "hay",
+   "layer": "cutout",
+   "hardness": 0.5,
+   "resistance": 0.5,
+   "tool": "houe",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#eadfc4",
+    "side": "#eadfc4",
+    "bottom": "#eadfc4"
+   },
+   "model": "target",
+   "states": {
+    "power": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  {
+   "id": "blokara:ampoule_cuivre",
+   "key": "ampoule_cuivre",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#c8714a",
+    "side": "#c8714a",
+    "bottom": "#b06341"
+   },
+   "patternOn": "glowstone",
+   "colorsOn": {
+    "top": "#ffd77a",
+    "side": "#ffd77a",
+    "bottom": "#f0c060"
+   },
+   "onState": "lit",
+   "lightWhenLit": 15,
+   "states": {
+    "lit": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "ampoule_cuivre_ternie"
+  },
+  {
+   "id": "blokara:ampoule_cuivre_ternie",
+   "key": "ampoule_cuivre_ternie",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#a8806a",
+    "side": "#a8806a",
+    "bottom": "#94715d"
+   },
+   "patternOn": "glowstone",
+   "colorsOn": {
+    "top": "#ffd77a",
+    "side": "#ffd77a",
+    "bottom": "#f0c060"
+   },
+   "onState": "lit",
+   "lightWhenLit": 12,
+   "states": {
+    "lit": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "ampoule_cuivre_vert_de_gris",
+   "scrapesTo": "ampoule_cuivre"
+  },
+  {
+   "id": "blokara:ampoule_cuivre_vert_de_gris",
+   "key": "ampoule_cuivre_vert_de_gris",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#6f9a7a",
+    "side": "#6f9a7a",
+    "bottom": "#62886b"
+   },
+   "patternOn": "glowstone",
+   "colorsOn": {
+    "top": "#ffd77a",
+    "side": "#ffd77a",
+    "bottom": "#f0c060"
+   },
+   "onState": "lit",
+   "lightWhenLit": 8,
+   "states": {
+    "lit": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "agesTo": "ampoule_cuivre_patinee",
+   "scrapesTo": "ampoule_cuivre_ternie"
+  },
+  {
+   "id": "blokara:ampoule_cuivre_patinee",
+   "key": "ampoule_cuivre_patinee",
+   "pattern": "polished",
+   "layer": "opaque",
+   "hardness": 3,
+   "resistance": 6,
+   "tool": "pioche",
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#4fa58f",
+    "side": "#4fa58f",
+    "bottom": "#46917e"
+   },
+   "patternOn": "glowstone",
+   "colorsOn": {
+    "top": "#ffd77a",
+    "side": "#ffd77a",
+    "bottom": "#f0c060"
+   },
+   "onState": "lit",
+   "lightWhenLit": 4,
+   "states": {
+    "lit": [
+     false,
+     true
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   },
+   "scrapesTo": "ampoule_cuivre_vert_de_gris"
+  },
+  {
+   "id": "blokara:crochet",
+   "key": "crochet",
+   "pattern": "planks",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#9c9ca4",
+    "side": "#8a6a44",
+    "bottom": "#8a6a44"
+   },
+   "model": "hook",
+   "collision": false,
+   "states": {
+    "facing": [
+     "n",
+     "e",
+     "s",
+     "w"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "blokara:fil_detente",
+   "key": "fil_detente",
+   "pattern": "none",
+   "layer": "cutout",
+   "hardness": 0,
+   "resistance": 0,
+   "tool": null,
+   "toolLevel": null,
+   "light": 0,
+   "gravity": false,
+   "colors": {
+    "top": "#d8d8d8",
+    "side": "#d8d8d8",
+    "bottom": "#d8d8d8"
+   },
+   "model": "tripwire",
+   "collision": false,
+   "noItem": true,
+   "states": {
+    "axis": [
+     "x",
+     "z"
+    ],
+    "powered": [
+     false,
+     true
+    ]
+   }
   }
  ]
 }

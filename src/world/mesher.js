@@ -148,8 +148,9 @@ export const DIRS6 = { ...DIRS, up: [0, 1, 0], down: [0, -1, 0] };
 export const OPPOSITE6 = { ...OPPOSITE, up: 'down', down: 'up' };
 const IS_WIRE = new Uint8Array(BLOCK_COUNT);
 /** Mécanismes auxquels le fil se raccorde (dans toutes les directions). */
-const WIRE_LINKS = new Set(['torche_voltite', 'levier', 'bouton_pierre', 'bouton_bois', 'plaque_pression_pierre',
-  'plaque_pression_bois', 'capteur_jour', 'bloc_voltite']);
+const WIRE_LINKS = new Set(['torche_voltite', 'levier', 'capteur_jour', 'bloc_voltite', 'cible']);
+/** Modèles auxquels le fil se raccorde dans toutes les directions (boutons et plaques de chaque matière). */
+const WIRE_LINK_MODELS = new Set(['button', 'plate']);
 for (let i = 0; i < BLOCK_COUNT; i++) if (BLOCK_DEFS[i].model === 'wire') IS_WIRE[i] = 1;
 export const isWire = (num) => IS_WIRE[num] === 1;
 /** Cube plein opaque (masque ses voisins ; conduit le courant de voltite). */
@@ -158,8 +159,8 @@ export const occludes = (num) => OCCLUDES[num] === 1;
 /** Le fil se raccorde-t-il au bloc `n`, situé du côté `k` (n, e, s, w) ? */
 function wireLinksTo(n, k) {
   if (!n) return false;
-  if (n.model === 'wire' || WIRE_LINKS.has(n.key)) return true;
-  if (n.model === 'repeater') return n.state.facing === k || n.state.facing === OPPOSITE[k];
+  if (n.model === 'wire' || WIRE_LINKS.has(n.key) || WIRE_LINK_MODELS.has(n.model)) return true;
+  if (n.model === 'repeater' || n.model === 'comparator') return n.state.facing === k || n.state.facing === OPPOSITE[k];
   if (n.model === 'observer') return n.state.facing === k; // sa sortie (dos) regarde le fil
   return false;
 }
@@ -218,6 +219,14 @@ export function boxStyleColor(def, style) {
     case 'obsface': return [0.3, 0.3, 0.33];
     case 'obsback': return st.powered ? [0.6, 0.008, 0.004] : [0.42, 0.24, 0.22];
     case 'sensor': return st.power > 0 ? [0.55, 0.7, 0.9] : def.top;
+    // Comparateur : plots arrière allumés en sortie, plot avant allumé en mode soustraction.
+    case 'cpin': return st.power > 0 ? [0.6, 0.008, 0.004] : [0.38, 0.08, 0.06];
+    case 'fpin': return st.mode === 'subtract' ? [0.6, 0.008, 0.004] : [0.38, 0.08, 0.06];
+    case 'dface': return def.side.map((c) => c * 0.82);
+    case 'hole': return [0.08, 0.08, 0.09];
+    case 'ring': return [0.78, 0.16, 0.14];
+    case 'metal': return [0.7, 0.7, 0.74];
+    case 'string': return st.powered ? [0.62, 0.6, 0.58] : [0.86, 0.86, 0.84];
     default: return null;
   }
 }
@@ -351,7 +360,39 @@ function computeBoxes(def, conn) {
       return rotateAll([B(5, 6, 16 - d, 11, 10, 16)], st.facing);
     }
     case 'plate':
-      return [B(1, 0, 1, 15, st.powered ? 0.5 : 1, 15)];
+      return [B(1, 0, 1, 15, st.powered || st.power > 0 ? 0.5 : 1, 15)];
+    case 'comparator':
+      return rotateAll([B(0, 0, 0, 16, 2, 16, 'stone'), B(4, 2, 11, 6, 6, 13, 'cpin'), B(10, 2, 11, 12, 6, 13, 'cpin'),
+        B(7, 2, 2, 9, st.mode === 'subtract' ? 6 : 5, 4, 'fpin')], st.facing);
+    case 'hopper': {
+      // Cuve (quatre bords, fond sombre), corps, puis bec vers le bas ou sur le côté.
+      const out = [B(0, 10, 0, 16, 16, 2), B(0, 10, 14, 16, 16, 16), B(0, 10, 2, 2, 16, 14), B(14, 10, 2, 16, 16, 14),
+        B(2, 10, 2, 14, 11, 14, 'hole'), B(4, 4, 4, 12, 10, 12)];
+      out.push(st.facing === 'down' ? B(6, 0, 6, 10, 4, 10) : rotateBox(B(6, 4, 0, 10, 8, 4), st.facing));
+      return out;
+    }
+    case 'dispenser': {
+      // Décrit pour `facing = up` : la bouche dessus (ronde pour le distributeur, en croix pour le lanceur).
+      const mouth = def.key === 'lanceur'
+        ? [B(4, 16, 7, 12, 16.1, 9, 'hole'), B(7, 16, 4, 9, 16.1, 12, 'hole')]
+        : [B(5, 16, 5, 11, 16.1, 11, 'hole')];
+      return orientAll([B(0, 0, 0, 16, 15.95, 16), B(0, 15.95, 0, 16, 16, 16, 'dface'), ...mouth], st.facing);
+    }
+    case 'target': {
+      const out = [B(0, 0, 0, 16, 16, 16)];
+      const face = [B(3, 16, 3, 13, 16.1, 5, 'ring'), B(3, 16, 11, 13, 16.1, 13, 'ring'), B(3, 16, 5, 5, 16.1, 11, 'ring'),
+        B(11, 16, 5, 13, 16.1, 11, 'ring'), B(6.5, 16, 6.5, 9.5, 16.1, 9.5, 'ring')];
+      for (const f of ['up', 'down', 'n', 'e', 's', 'w']) out.push(...orientAll(face, f));
+      return out;
+    }
+    case 'hook': {
+      const ring = st.powered ? B(6.5, 5, 6, 9.5, 7, 14, 'metal') : B(6.5, 7, 6, 9.5, 9, 14, 'metal');
+      return rotateAll([B(6, 2, 14, 10, 12, 16, 'handle'), B(7, 6, 13, 9, 10, 14, 'metal'), ring], st.facing);
+    }
+    case 'tripwire': {
+      const y = st.powered ? 1 : 1.5;
+      return [st.axis === 'x' ? B(0, y, 7.75, 16, y + 0.25, 8.25, 'string') : B(7.75, y, 0, 8.25, y + 0.25, 16, 'string')];
+    }
     case 'repeater': {
       const back = 6 + 2 * ((st.delay ?? 1) - 1);
       return rotateAll([B(0, 0, 0, 16, 2, 16, 'stone'), B(7, 2, 2, 9, 7, 4, 'pin'), B(7, 2, back, 9, 7, back + 2, 'pin')], st.facing);
@@ -580,11 +621,15 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'lever': case 'button': case 'plate': case 'repeater': case 'sensor': case 'observer': case 'piston': case 'piston_head':
+    case 'comparator': case 'hopper': case 'dispenser': case 'target': case 'hook': case 'tripwire':
       for (const b of modelBoxes(def)) {
         const color = boxStyleColor(def, b[6]);
-        const glow = (b[6] === 'pin' || b[6] === 'obsback') && st.powered;
+        const glow = ((b[6] === 'pin' || b[6] === 'obsback') && st.powered) || (b[6] === 'cpin' && st.power > 0)
+          || (b[6] === 'fpin' && st.mode === 'subtract');
         const pattern = b[6] === 'handle' || b[6] === 'rod' || (b[6] === 'face' && !def.sticky) ? PATTERN.planks
-          : b[6] === 'stone' ? PATTERN.stone : b[6] === 'sensor' || b[6] === 'face' || b[6] === 'pin' ? 0 : undefined;
+          : b[6] === 'stone' ? PATTERN.stone : b[6] === 'dface' ? def.patternId
+          : b[6] && b[6] !== 'face' && b[6] !== 'obsface' && b[6] !== 'obsback' ? 0
+          : b[6] === 'face' ? 0 : undefined;
         pushBox(t, def, x, y, z, b, tint, color ? { color, pattern, variant: glow ? GLOW_VARIANT : 0, type: glow ? FACE_FLAME : undefined } : undefined);
       }
       return;

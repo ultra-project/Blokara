@@ -31,6 +31,7 @@ function saveList(key, list) {
 }
 const escapeHtml = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', '\'': '&#39;' })[c]);
 
+const CONTAINER_TITLES = { coffre: 'Coffre', coffre_piege: 'Coffre piégé', malle_voyage: 'Malle de voyage', entonnoir: 'Entonnoir', distributeur: 'Distributeur', lanceur: 'Lanceur' };
 const SCREEN_ICONS = { inventaire: 'cube', creatif: 'sparkle', etabli: 'pick', fourneau: 'flame', coffre: 'chest', enchantement: 'star', alambic: 'flame' };
 
 export function itemName(id) {
@@ -239,8 +240,12 @@ export class InventoryScreen {
           <div class="bottles">${[0, 1, 2].map((i) => slot(this.arrayRef('brew', s, i, isPotion))).join('')}</div></div>
       </div></div>`;
     } else if (k === 'coffre') {
-      title = 'Coffre';
-      top = `<div class="box"><span class="box-title">Coffre</span>${grid(this.be.slots.map((_, i) => slot(this.arrayRef('chest', this.be.slots, i))), 9)}</div>`;
+      // Coffre (27 cases), coffre piégé, malle, entonnoir (5), distributeur et lanceur (3×3).
+      title = CONTAINER_TITLES[this.be.block] ?? 'Coffre';
+      const n = this.be.slots.length;
+      const cols = n === 9 ? 3 : n < 9 ? n : 9;
+      const cells = grid(this.be.slots.map((_, i) => slot(this.arrayRef('chest', this.be.slots, i))), cols);
+      top = `<div class="box"><span class="box-title">${title}</span>${n < 27 ? `<div class="small-container" style="width:${cols * 11.1}%;margin:0 auto">${cells}</div>` : cells}</div>`;
     }
 
     const bag = grid(Array.from({ length: 27 }, (_, i) => slot(this.invRef(9 + i))), 9);

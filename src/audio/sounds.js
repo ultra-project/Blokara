@@ -81,6 +81,13 @@ export function bindSoundEvents(events, engine, materials) {
     events.on('piston:move', (e) => engine.play('piston:move', pistonSound, { extended: e.extended }, {
       category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.normal, burst: BLOCK_BURST,
     })),
+    // Distributeur et lanceur : un déclic pour chaque objet envoyé.
+    events.on('dispenser:drop', (e) => engine.play('voltite:click', clickSound, null, {
+      category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.normal, burst: BLOCK_BURST,
+    })),
+    events.on('dispenser:shoot', (e) => engine.play('voltite:click', clickSound, null, {
+      category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.normal, burst: BLOCK_BURST,
+    })),
     events.on('note:play', (e) => engine.play('note:play', noteSound, { note: e.note, instrument: e.instrument }, {
       category: 'blocs', x: e.x + 0.5, y: e.y + 0.5, z: e.z + 0.5, priority: P.high, maxDistance: 48, burst: [4, 0.02],
     })),

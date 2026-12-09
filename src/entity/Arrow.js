@@ -4,6 +4,7 @@ import { TICK } from './Body.js';
 import { SOLID } from './blockReader.js';
 import { buildModel, disposeModel } from './models.js';
 import { MIN_Y } from '../world/constants.js';
+import { events } from '../events.js';
 
 export const ARROW_SPEED = 26;   // blocs/s
 export const ARROW_GRAVITY = 20; // blocs/s²
@@ -59,7 +60,7 @@ export class Arrow {
     const pl = ctx.player;
     const hittable = pl && !pl.dead && pl.mode === 'survie' && this.shooter !== pl;
     // Les flèches du joueur touchent les créatures.
-    const mobs = this.shooter === pl && ctx.mobs ? ctx.mobs : null;
+    const mobs = (this.shooter === pl || this.dispensed) && ctx.mobs ? ctx.mobs : null;
     for (let i = 0; i < steps; i++) {
       p.x += sx; p.y += sy; p.z += sz;
       if (hittable) {
@@ -82,7 +83,10 @@ export class Arrow {
           }
         }
       }
-      if (SOLID[ctx.reader.get(Math.floor(p.x), Math.floor(p.y), Math.floor(p.z))]) {
+      const bx = Math.floor(p.x), by = Math.floor(p.y), bz = Math.floor(p.z);
+      if (SOLID[ctx.reader.get(bx, by, bz)]) {
+        // Point d'impact (dans le bloc touché) : la cible de voltite s'en sert pour sa précision.
+        events.emit('arrow:stuck', { arrow: this, x: bx, y: by, z: bz, hit: { x: p.x, y: p.y, z: p.z }, dir: { x: sx, y: sy, z: sz } });
         p.x -= sx * 0.5; p.y -= sy * 0.5; p.z -= sz * 0.5; // la pointe reste plantée dans le bloc
         this.stuck = true;
         this.previous.copy(p);
