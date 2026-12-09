@@ -1670,16 +1670,17 @@ export function prepareIcons(keys, { workers = 2, onProgress = () => {} } = {}) 
   }))).then((r) => r.every(Boolean));
 }
 
-/** Dans le worker d'icônes : dessine et encode les icônes demandées, par paquets. */
+/** Dans le worker d'icônes : dessine et encode les icônes demandées, par paquets (encodages en parallèle). */
 export async function encodeIcons(keys, post) {
-  let batch = [];
-  for (const key of keys) {
-    const canvas = new OffscreenCanvas(32, 32);
-    drawIcon(canvas.getContext('2d'), key);
-    batch.push([key, await canvas.convertToBlob({ type: 'image/png' })]);
-    if (batch.length >= 64) { post(batch); batch = []; }
+  for (let i = 0; i < keys.length; i += 128) {
+    const part = keys.slice(i, i + 128);
+    const blobs = await Promise.all(part.map((key) => {
+      const canvas = new OffscreenCanvas(32, 32);
+      drawIcon(canvas.getContext('2d'), key);
+      return canvas.convertToBlob({ type: 'image/png' });
+    }));
+    post(part.map((key, j) => [key, blobs[j]]));
   }
-  if (batch.length) post(batch);
 }
 
 /**
