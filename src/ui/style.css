@@ -305,7 +305,9 @@ body.has-minimap.minimap-large #toasts { --minimap-top: 284px; }
 .top-row { display: flex; gap: 10px; align-items: stretch; }
 .avatar { width: 150px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px 10px;
   background: radial-gradient(circle at 50% 45%, rgba(31, 95, 209, 0.14), rgba(255, 255, 255, 0.4) 70%); }
-.avatar > * { animation: idle 3s ease-in-out infinite; }
+.avatar-figure { display: flex; flex-direction: column; align-items: center; }
+.avatar-figure > * { animation: idle 3s ease-in-out infinite; }
+.avatar-figure > canvas.avatar-3d { width: 130px; height: 200px; animation: none; cursor: grab; }
 @keyframes idle { 50% { transform: translateY(-2px); } }
 .avatar .head { width: 30px; height: 30px; background: #e8bc92; box-shadow: inset 0 9px 0 #3b2a1e; border-radius: 3px; }
 .avatar .torso { display: flex; }

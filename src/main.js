@@ -15,6 +15,7 @@ import { WorldStorage } from './storage/WorldStorage.js';
 import { Minimap } from './ui/Minimap.js';
 import { Hud } from './ui/Hud.js';
 import { InventoryScreen } from './ui/InventoryScreen.js';
+import { AvatarPreview } from './ui/AvatarPreview.js';
 import { Chat } from './ui/Chat.js';
 import { Options } from './ui/Options.js';
 import { TitleScreen, Sheet, controlsHtml, statsHtml, pauseInfoHtml } from './ui/Menus.js';
@@ -278,6 +279,8 @@ world.simulation.restore(dimMeta.simulation);
 const survival = initSurvival({ scene, world, player, entities, cycle, hud });
 const survivalHud = new SurvivalHud(player, survival.sleep);
 const screen = new InventoryScreen(player);
+// Personnage en 3D dans l'inventaire : le même modèle qu'en vue à la 3e personne (F5).
+screen.avatar = new AvatarPreview(player);
 player.onOpenScreen = (kind, be) => screen.open(kind, be);
 screen.onClose = () => { if (!player.dead) player.lock(); };
 player.onHurt = () => hud.flashHurt();
