@@ -1,17 +1,17 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/ui/TradeScreen.js"
 type: "code"
-community: "Sheet"
-location: "L114"
+community: "t"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sheet
+  - community/t
 ---
 
 # .isOpen()
 
 ## Connections
-- [[Sheet]] - `method` [EXTRACTED]
+- [[TradeScreen]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sheet
+#graphify/code #graphify/EXTRACTED #community/t

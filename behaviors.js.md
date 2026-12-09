@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/behaviors.js"
 type: "code"
-community: "behaviors.js"
+community: "Player.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/Playerjs
 ---
 
 # behaviors.js
@@ -16,7 +16,7 @@ tags:
 - [[Body.js]] - `imports_from` [EXTRACTED]
 - [[EntityManager.js]] - `imports_from` [EXTRACTED]
 - [[FULL]] - `contains` [EXTRACTED]
-- [[NONE_1]] - `contains` [EXTRACTED]
+- [[NONE]] - `contains` [EXTRACTED]
 - [[Player.js]] - `imports_from` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[attelage.js]] - `imports_from` [EXTRACTED]
@@ -30,6 +30,7 @@ tags:
 - [[blocs.js]] - `imports_from` [EXTRACTED]
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
 - [[breaks]] - `contains` [EXTRACTED]
+- [[coffres.test.js]] - `imports_from` [EXTRACTED]
 - [[collisionBoxes()]] - `contains` [EXTRACTED]
 - [[collisionCache]] - `contains` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
@@ -49,7 +50,7 @@ tags:
 - [[nature.js]] - `imports_from` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[neighborChanged()]] - `contains` [EXTRACTED]
-- [[neighbors_1]] - `contains` [EXTRACTED]
+- [[neighbors]] - `contains` [EXTRACTED]
 - [[nether-behaviors.js]] - `imports_from` [EXTRACTED]
 - [[nether.test.js]] - `imports_from` [EXTRACTED]
 - [[objets-lot5.test.js]] - `imports_from` [EXTRACTED]
@@ -76,7 +77,7 @@ tags:
 - [[selectionBoxes()]] - `contains` [EXTRACTED]
 - [[selectionCache]] - `contains` [EXTRACTED]
 - [[setTicks]] - `contains` [EXTRACTED]
-- [[shapes_1]] - `contains` [EXTRACTED]
+- [[shapes]] - `contains` [EXTRACTED]
 - [[simulation-hooks.js]] - `imports_from` [EXTRACTED]
 - [[simulation.js]] - `imports_from` [EXTRACTED]
 - [[simulation.test.js]] - `imports_from` [EXTRACTED]
@@ -91,4 +92,4 @@ tags:
 - [[voltite.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/Playerjs

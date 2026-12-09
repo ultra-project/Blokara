@@ -1,21 +1,20 @@
 ---
-source_file: "src/entity/EntityManager.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L169"
+community: "ParticleSystem"
+location: "L63"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/dynamitetestjs
+  - graphify/EXTRACTED
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-render()_5]] - `calls` [INFERRED]
-- [[dot-render()_6]] - `calls` [INFERRED]
-- [[dot-tick()_25]] - `calls` [EXTRACTED]
-- [[EntityManager]] - `method` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[dot-refresh()]] - `calls` [EXTRACTED]
+- [[WaterfallFX]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

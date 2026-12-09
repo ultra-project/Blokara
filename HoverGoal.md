@@ -1,27 +1,27 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "HoverGoal"
+community: "Mob.js"
 location: "L724"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/HoverGoal
+  - community/Mobjs
 ---
 
 # HoverGoal
 
 ## Connections
-- [[dot-canContinue()_20]] - `method` [EXTRACTED]
-- [[dot-canStart()_25]] - `method` [EXTRACTED]
-- [[dot-constructor()_101]] - `method` [EXTRACTED]
+- [[dot-canContinue()_4]] - `method` [EXTRACTED]
+- [[dot-canStart()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_6]] - `method` [EXTRACTED]
 - [[dot-pickIdle()]] - `method` [EXTRACTED]
-- [[dot-start()_26]] - `method` [EXTRACTED]
-- [[dot-stop()_25]] - `method` [EXTRACTED]
-- [[dot-tick()_40]] - `method` [EXTRACTED]
+- [[dot-start()_5]] - `method` [EXTRACTED]
+- [[dot-stop()_6]] - `method` [EXTRACTED]
+- [[dot-tick()_6]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]
 - [[buildGoals()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/HoverGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

@@ -1,22 +1,19 @@
 ---
-source_file: "src/render/leashes.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "attelage.test.js"
-location: "L55"
+community: "ChestAnimations"
+location: "L614"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/ChestAnimations
 ---
 
 # .update()
 
 ## Connections
-- [[dot-put()]] - `calls` [EXTRACTED]
-- [[LeashRenderer]] - `method` [EXTRACTED]
-- [[collarPoint()]] - `calls` [EXTRACTED]
-- [[frame()]] - `calls` [INFERRED]
-- [[holderPoint()]] - `calls` [EXTRACTED]
-- [[ropePoints()]] - `calls` [EXTRACTED]
+- [[dot-updateChest()]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[frame()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "Menus.js"
-location: "L670"
+community: "main.js"
+location: "L674"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/mainjs
 ---
 
 # travel()
@@ -16,4 +16,4 @@ tags:
 - [[main.js]] - `contains` [EXTRACTED]
 - [[save()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

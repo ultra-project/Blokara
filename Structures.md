@@ -1,26 +1,26 @@
 ---
 source_file: "src/world/structures/index.js"
 type: "code"
-community: "NetherGenerator"
+community: "ChunkWriter"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/ChunkWriter
 ---
 
 # Structures
 
 ## Connections
-- [[dot-blocksTree()]] - `method` [EXTRACTED]
-- [[dot-chestsInChunk()]] - `method` [EXTRACTED]
-- [[dot-constructor()_47]] - `calls` [EXTRACTED]
-- [[dot-constructor()_45]] - `method` [EXTRACTED]
-- [[dot-find()]] - `method` [EXTRACTED]
-- [[dot-place()_1]] - `method` [EXTRACTED]
-- [[dot-plan()]] - `method` [EXTRACTED]
-- [[dot-plansIn()]] - `method` [EXTRACTED]
+- [[dot-blocksTree()_1]] - `method` [EXTRACTED]
+- [[dot-chestsInChunk()_2]] - `method` [EXTRACTED]
+- [[dot-constructor()_81]] - `calls` [EXTRACTED]
+- [[dot-constructor()_106]] - `method` [EXTRACTED]
+- [[dot-find()_2]] - `method` [EXTRACTED]
+- [[dot-place()_3]] - `method` [EXTRACTED]
+- [[dot-plan()_1]] - `method` [EXTRACTED]
+- [[dot-plansIn()_1]] - `method` [EXTRACTED]
 - [[TerrainGenerator.js]] - `imports` [EXTRACTED]
 - [[structuresindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

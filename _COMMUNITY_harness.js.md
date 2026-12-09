@@ -1,14 +1,13 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # harness.js
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[dot-seat()_1]] - code - src/entity/Mob.js
 - [[BOX]] - code - src/entity/harness.js
 - [[IRON]] - code - src/entity/harness.js
 - [[LEATHER]] - code - src/entity/harness.js
@@ -17,13 +16,13 @@ members: 17
 - [[box()_4]] - code - src/entity/harness.js
 - [[buildLabel()]] - code - src/entity/harness.js
 - [[buildSaddle()]] - code - src/entity/harness.js
+- [[canSaddle()]] - code - src/entity/harness.js
 - [[harness.js]] - code - src/entity/harness.js
 - [[ironTexture()]] - code - src/entity/harness.js
 - [[leatherTexture()_1]] - code - src/entity/harness.js
 - [[nameTexture()]] - code - src/entity/harness.js
 - [[popScale()]] - code - src/entity/harness.js
 - [[saddleDropOffset()]] - code - src/entity/harness.js
-- [[saddleTop()]] - code - src/entity/harness.js
 - [[syncGear()]] - code - src/entity/harness.js
 
 ## Live Query (requires Dataview plugin)
@@ -34,15 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_attelage.test.js]]
 - 4 edges to [[_COMMUNITY_Mob.js]]
+- 4 edges to [[_COMMUNITY_attelage.test.js]]
 - 2 edges to [[_COMMUNITY_Mob]]
 - 2 edges to [[_COMMUNITY_elise-entities.test.js]]
+- 2 edges to [[_COMMUNITY_attelage.js]]
 - 1 edge to [[_COMMUNITY_entity.test.js]]
 
 ## Top bridge nodes
-- [[harness.js]] - degree 22, connects to 4 communities
+- [[harness.js]] - degree 22, connects to 6 communities
+- [[canSaddle()]] - degree 4, connects to 3 communities
 - [[syncGear()]] - degree 7, connects to 2 communities
 - [[RIDEABLE]] - degree 3, connects to 2 communities
 - [[popScale()]] - degree 3, connects to 1 community
-- [[saddleTop()]] - degree 3, connects to 1 community

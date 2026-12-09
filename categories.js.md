@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "withState"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK
 ---
 
 # categories.js
@@ -42,4 +42,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK

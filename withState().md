@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "withState"
+community: "blocks.js"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/blocksjs
 ---
 
 # withState()
@@ -34,6 +34,7 @@ tags:
 - [[cauldronUse()]] - `calls` [EXTRACTED]
 - [[chenePale()]] - `calls` [EXTRACTED]
 - [[citadelle.js]] - `imports` [EXTRACTED]
+- [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[connectedState()]] - `calls` [EXTRACTED]
 - [[corridor()]] - `calls` [EXTRACTED]
 - [[deco.test.js]] - `imports` [EXTRACTED]
@@ -89,8 +90,8 @@ tags:
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[simulation.test.js]] - `imports` [EXTRACTED]
 - [[slab()]] - `calls` [EXTRACTED]
-- [[stairs()_1]] - `calls` [EXTRACTED]
 - [[stairs()]] - `calls` [EXTRACTED]
+- [[stairs()_1]] - `calls` [EXTRACTED]
 - [[stateKeyOf()]] - `calls` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 - [[swapBase()]] - `calls` [EXTRACTED]
@@ -113,4 +114,4 @@ tags:
 - [[water.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/blocksjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/crafting.js"
 type: "code"
-community: "getItem"
+community: "itemName"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemName
 ---
 
 # LOOT_BLOCKS
@@ -16,4 +16,4 @@ tags:
 - [[obtention.test.js]] - `imports` [EXTRACTED]
 - [[recipeBook.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemName

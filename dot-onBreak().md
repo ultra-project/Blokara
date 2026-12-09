@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockAnimations.test.js"
+community: "BlockAnimations"
 location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/BlockAnimations
 ---
 
 # .onBreak()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[dot-dropMesh()]] - `calls` [EXTRACTED]
 - [[dot-lightAt()_1]] - `calls` [EXTRACTED]
-- [[dot-mesh()]] - `calls` [EXTRACTED]
-- [[dot-near()_2]] - `calls` [EXTRACTED]
+- [[dot-mesh()_1]] - `calls` [EXTRACTED]
+- [[dot-near()_3]] - `calls` [EXTRACTED]
 - [[dot-pushPop()]] - `calls` [EXTRACTED]
 - [[BlockAnimations]] - `method` [EXTRACTED]
 - [[animatable()]] - `calls` [EXTRACTED]
-- [[key()_1]] - `calls` [EXTRACTED]
+- [[key()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

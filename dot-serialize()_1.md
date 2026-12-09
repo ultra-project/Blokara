@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "BlockEntities"
+community: "blockIndex"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockEntities
+  - community/blockIndex
 ---
 
 # .serialize()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockEntities
+#graphify/code #graphify/EXTRACTED #community/blockIndex

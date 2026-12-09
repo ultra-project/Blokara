@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/icons.js"
 type: "code"
-community: "getItem"
-location: "L1442"
+community: "itemName"
+location: "L1560"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/itemName
 ---
 
 # iconURL()
@@ -15,7 +15,7 @@ tags:
 - [[dot-bookCell()]] - `calls` [EXTRACTED]
 - [[dot-buildCreative()]] - `calls` [EXTRACTED]
 - [[dot-pickup()]] - `calls` [EXTRACTED]
-- [[dot-render()_7]] - `calls` [EXTRACTED]
+- [[dot-render()_4]] - `calls` [EXTRACTED]
 - [[dot-renderBook()]] - `calls` [EXTRACTED]
 - [[dot-renderFooter()]] - `calls` [EXTRACTED]
 - [[Hud.js]] - `imports` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[showTalismanFlash()]] - `calls` [EXTRACTED]
 - [[slotInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/itemName

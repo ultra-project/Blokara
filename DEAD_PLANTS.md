@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/vegetation.js"
 type: "code"
-community: "blockIndex"
+community: "hash2D"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/hash2D
 ---
 
 # DEAD_PLANTS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[featuresvegetation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/hash2D

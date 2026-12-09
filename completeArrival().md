@@ -2,7 +2,7 @@
 source_file: "src/main.js"
 type: "code"
 community: "portal.js"
-location: "L194"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[buildPortal()]] - `calls` [EXTRACTED]
 - [[findNearbyPortal()]] - `calls` [EXTRACTED]
 - [[findPortalSite()]] - `calls` [EXTRACTED]
-- [[frame()]] - `calls` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 - [[main.js]] - `contains` [EXTRACTED]
 - [[portalTypeOf()]] - `calls` [EXTRACTED]
 

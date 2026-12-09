@@ -1,17 +1,18 @@
 ---
-source_file: "src/entity/Arrow.js"
+source_file: "src/world/noise.js"
 type: "code"
-community: "Fireball"
-location: "L32"
+community: "TerrainGenerator"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/TerrainGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[Arrow]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `method` [EXTRACTED]
+- [[mulberry32()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

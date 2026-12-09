@@ -1,17 +1,17 @@
 ---
-source_file: "src/render/waterfalls.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "ParticleSystem"
-location: "L23"
+community: "Blokara"
+location: "L962"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/Blokara
 ---
 
 # .constructor()
 
 ## Connections
-- [[WaterfallFX]] - `method` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/Blokara

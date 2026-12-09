@@ -1,18 +1,17 @@
 ---
-source_file: "src/ui/Stats.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "Stats"
-location: "L24"
+community: "ItemEntity"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Stats
+  - community/ItemEntity
 ---
 
 # .tick()
 
 ## Connections
-- [[dot-save()]] - `calls` [EXTRACTED]
-- [[Stats]] - `method` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Stats
+#graphify/code #graphify/EXTRACTED #community/ItemEntity

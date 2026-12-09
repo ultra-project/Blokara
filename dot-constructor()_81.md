@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "Fireball"
-location: "L22"
+community: "TerrainGenerator"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/TerrainGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

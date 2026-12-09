@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/fishing.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "fishing.js"
-location: "L62"
+community: "LightEngine"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fishingjs
+  - community/LightEngine
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fishing]] - `method` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fishingjs
+#graphify/code #graphify/EXTRACTED #community/LightEngine

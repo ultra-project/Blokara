@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Vitals.js"
 type: "code"
-community: ".restore"
+community: "Player"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/Player
 ---
 
 # .restore()
@@ -15,4 +15,4 @@ tags:
 - [[dot-restore()_3]] - `calls` [INFERRED]
 - [[Vitals]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/Player

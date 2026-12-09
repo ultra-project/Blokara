@@ -1,17 +1,18 @@
 ---
 source_file: "src/world/blocks.js"
 type: "code"
-community: "withState"
+community: "BLOCK"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK
 ---
 
 # BASES
 
 ## Connections
+- [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `contains` [EXTRACTED]
 - [[blocks.test.js]] - `imports` [EXTRACTED]
 - [[blocs.js]] - `imports` [EXTRACTED]
@@ -35,4 +36,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK

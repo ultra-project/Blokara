@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "constants.js"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/constantsjs
 ---
 
 # AIR_COLOR
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Minimap.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/constantsjs

@@ -1,19 +1,19 @@
 ---
-source_file: "src/gameplay/blocs.js"
+source_file: "src/gameplay/fire.js"
 type: "code"
-community: "blocs.js"
-location: "L29"
+community: "fire.js"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blocsjs
+  - community/firejs
 ---
 
 # isWater()
 
 ## Connections
-- [[blocs.js]] - `contains` [EXTRACTED]
-- [[def()_8]] - `calls` [EXTRACTED]
-- [[touchesWater()]] - `calls` [EXTRACTED]
+- [[def()_7]] - `calls` [EXTRACTED]
+- [[fire.js]] - `contains` [EXTRACTED]
+- [[fireTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blocsjs
+#graphify/code #graphify/EXTRACTED #community/firejs

@@ -8,13 +8,13 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-active()_2]] - code - src/gameplay/fishing.js
+- [[dot-active()_4]] - code - src/gameplay/fishing.js
 - [[dot-cancel()]] - code - src/gameplay/fishing.js
 - [[dot-cast()]] - code - src/gameplay/fishing.js
-- [[dot-constructor()_83]] - code - src/gameplay/fishing.js
+- [[dot-constructor()_87]] - code - src/gameplay/fishing.js
 - [[dot-reel()]] - code - src/gameplay/fishing.js
-- [[dot-step()_2]] - code - src/gameplay/fishing.js
-- [[dot-update()_25]] - code - src/gameplay/fishing.js
+- [[dot-step()_4]] - code - src/gameplay/fishing.js
+- [[dot-update()_26]] - code - src/gameplay/fishing.js
 - [[dot-use()]] - code - src/gameplay/fishing.js
 - [[BITE_WINDOW]] - code - src/gameplay/fishing.js
 - [[FISH_1]] - code - src/gameplay/fishing.js
@@ -40,18 +40,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Player.js]]
 - 5 edges to [[_COMMUNITY_survival.js]]
-- 4 edges to [[_COMMUNITY_crafting.js]]
-- 2 edges to [[_COMMUNITY_World]]
-- 2 edges to [[_COMMUNITY_objets-lot5.test.js]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
+- 4 edges to [[_COMMUNITY_elise-entities.test.js]]
 - 2 edges to [[_COMMUNITY_enchanting.js]]
-- 2 edges to [[_COMMUNITY_events.js]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 2 edges to [[_COMMUNITY_useBlock]]
 - 1 edge to [[_COMMUNITY_entity.test.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[fishing.js]] - degree 26, connects to 10 communities
+- [[fishing.js]] - degree 26, connects to 8 communities
 - [[Fishing]] - degree 11, connects to 1 community
 - [[rollCatch()]] - degree 6, connects to 1 community
-- [[dot-step()_2]] - degree 5, connects to 1 community
+- [[dot-step()_4]] - degree 5, connects to 1 community
 - [[randomBook()]] - degree 3, connects to 1 community

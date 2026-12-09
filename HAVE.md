@@ -1,12 +1,12 @@
 ---
 source_file: "tests/obtention.test.js"
 type: "code"
-community: "crafting.js"
+community: "elise-entities.test.js"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/elise-entitiestestjs
 ---
 
 # HAVE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[obtention.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs

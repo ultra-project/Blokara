@@ -12,7 +12,7 @@ tags:
 # .fuseSparks()
 
 ## Connections
-- [[dot-add()_3]] - `calls` [EXTRACTED]
+- [[dot-add()_1]] - `calls` [EXTRACTED]
 - [[dot-fuseSparks()]] - `calls` [INFERRED]
 - [[ExplosionFX]] - `method` [EXTRACTED]
 - [[rnd()_1]] - `calls` [EXTRACTED]

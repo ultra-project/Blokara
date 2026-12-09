@@ -1,12 +1,12 @@
 ---
 source_file: "tests/biomes.test.js"
 type: "code"
-community: "nature.test.js"
+community: "TerrainGenerator.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/TerrainGeneratorjs
 ---
 
 # biomes.test.js
@@ -19,7 +19,7 @@ tags:
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
 - [[LEAVES]] - `imports` [EXTRACTED]
 - [[LOGS]] - `imports` [EXTRACTED]
-- [[LOOT_TABLES_2]] - `imports` [EXTRACTED]
+- [[LOOT_TABLES_1]] - `imports` [EXTRACTED]
 - [[MIN_Y]] - `imports` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[STRUCTURE_CHESTS]] - `imports` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[gen()]] - `contains` [EXTRACTED]
 - [[generator()]] - `contains` [EXTRACTED]
 - [[gens]] - `contains` [EXTRACTED]
-- [[hash()_1]] - `contains` [EXTRACTED]
+- [[hash()]] - `contains` [EXTRACTED]
 - [[randomTick()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_crypto]] - `imports_from` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[trees.js]] - `imports_from` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

@@ -1,17 +1,19 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Goal"
-location: "L59"
+community: "keybinds.js"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Goal
+  - community/keybindsjs
 ---
 
 # .start()
 
 ## Connections
-- [[Goal]] - `method` [EXTRACTED]
+- [[dot-render()_6]] - `calls` [EXTRACTED]
+- [[dot-restart()]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Goal
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

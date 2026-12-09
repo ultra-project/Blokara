@@ -1,21 +1,21 @@
 ---
 source_file: "src/render/leashes.js"
 type: "code"
-community: "attelage.test.js"
+community: "attelage.js"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/attelagetestjs
+  - community/attelagejs
 ---
 
 # LeashRenderer
 
 ## Connections
-- [[dot-constructor()_76]] - `method` [EXTRACTED]
+- [[dot-constructor()_94]] - `method` [EXTRACTED]
 - [[dot-put()]] - `method` [EXTRACTED]
-- [[dot-update()_23]] - `method` [EXTRACTED]
+- [[dot-update()_27]] - `method` [EXTRACTED]
 - [[leashes.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/attelagetestjs
+#graphify/code #graphify/EXTRACTED #community/attelagejs

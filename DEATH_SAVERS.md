@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/itemUse.js"
 type: "code"
-community: "objets-lot5.test.js"
+community: "BLOCK"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/objets-lot5testjs
+  - community/BLOCK
 ---
 
 # DEATH_SAVERS
@@ -17,4 +17,4 @@ tags:
 - [[objets-lot5.test.js]] - `imports` [EXTRACTED]
 - [[objets.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/objets-lot5testjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

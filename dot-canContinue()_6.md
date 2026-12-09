@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/entity/ai-inventees.js"
 type: "code"
-community: "FollowPartnerGoal"
-location: "L884"
+community: "Mob.js"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FollowPartnerGoal
+  - community/Mobjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[dot-far()_1]] - `calls` [EXTRACTED]
-- [[FollowPartnerGoal]] - `method` [EXTRACTED]
+- [[LucineGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FollowPartnerGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

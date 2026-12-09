@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: ".restore"
+community: "Player"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/restore
+  - community/Player
 ---
 
 # .restore()
@@ -17,4 +17,4 @@ tags:
 - [[Inventory]] - `method` [EXTRACTED]
 - [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/restore
+#graphify/code #graphify/EXTRACTED #community/Player

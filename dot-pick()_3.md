@@ -1,20 +1,20 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "PanicGoal"
-location: "L96"
+community: "FlyGoal"
+location: "L626"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PanicGoal
+  - community/FlyGoal
 ---
 
 # .pick()
 
 ## Connections
-- [[dot-start()_14]] - `calls` [EXTRACTED]
-- [[dot-tick()_14]] - `calls` [EXTRACTED]
-- [[PanicGoal]] - `method` [EXTRACTED]
-- [[fleeFrom()]] - `calls` [EXTRACTED]
+- [[dot-airAt()]] - `calls` [EXTRACTED]
+- [[dot-tick()_20]] - `calls` [EXTRACTED]
+- [[FlyGoal]] - `method` [EXTRACTED]
+- [[findGround()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PanicGoal
+#graphify/code #graphify/EXTRACTED #community/FlyGoal

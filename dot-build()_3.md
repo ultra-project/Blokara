@@ -1,25 +1,25 @@
 ---
 source_file: "src/ui/Options.js"
 type: "code"
-community: "Keybinds"
+community: "Options.js"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Optionsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-constructor()_104]] - `calls` [EXTRACTED]
+- [[dot-constructor()_89]] - `calls` [EXTRACTED]
 - [[dot-keysHtml()]] - `calls` [EXTRACTED]
 - [[dot-onCaptureKey()]] - `calls` [EXTRACTED]
-- [[dot-open()_7]] - `calls` [EXTRACTED]
+- [[dot-open()_8]] - `calls` [EXTRACTED]
 - [[dot-slider()]] - `calls` [EXTRACTED]
 - [[dot-toggle()]] - `calls` [EXTRACTED]
 - [[Options]] - `method` [EXTRACTED]
-- [[escapeHtml()_2]] - `calls` [EXTRACTED]
+- [[escapeHtml()_1]] - `calls` [EXTRACTED]
 - [[icon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Optionsjs

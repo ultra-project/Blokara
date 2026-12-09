@@ -1,20 +1,25 @@
 ---
-source_file: "tests/asie.test.js"
+source_file: "src/world/mesher.js"
 type: "code"
-community: "simulation-hooks.js"
-location: "L32"
+community: "mesher.js"
+location: "L531"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/simulation-hooksjs
+  - community/mesherjs
 ---
 
 # at()
 
 ## Connections
-- [[asie.test.js]] - `contains` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_5]] - `calls` [EXTRACTED]
-- [[key()_6]] - `calls` [EXTRACTED]
+- [[buildChunkMesh()]] - `calls` [EXTRACTED]
+- [[cornerLight()]] - `calls` [EXTRACTED]
+- [[liquidCorner()]] - `calls` [EXTRACTED]
+- [[mesher.js]] - `contains` [EXTRACTED]
+- [[paddedIndex()]] - `calls` [EXTRACTED]
+- [[pushBox()]] - `calls` [EXTRACTED]
+- [[pushFire()]] - `calls` [EXTRACTED]
+- [[pushLiquid()]] - `calls` [EXTRACTED]
+- [[pushModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs
+#graphify/code #graphify/EXTRACTED #community/mesherjs

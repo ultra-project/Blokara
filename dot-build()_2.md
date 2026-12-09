@@ -1,24 +1,25 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/render/chestAnimations.js"
 type: "code"
-community: "items/icons.js"
-location: "L169"
+community: "chestAnimations.js"
+location: "L346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/chestAnimationsjs
 ---
 
 # .build()
 
 ## Connections
-- [[dot-update()_18]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
-- [[frontOf()]] - `calls` [EXTRACTED]
-- [[iconCanvas()]] - `calls` [EXTRACTED]
-- [[paintingCanvas()]] - `calls` [EXTRACTED]
-- [[plane()]] - `calls` [EXTRACTED]
-- [[signCanvas()]] - `calls` [EXTRACTED]
-- [[texture()_1]] - `calls` [EXTRACTED]
+- [[dot-open()_7]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+- [[geometryFrom()]] - `calls` [EXTRACTED]
+- [[getTerrainMaterial()]] - `calls` [EXTRACTED]
+- [[glowMaterial()]] - `calls` [EXTRACTED]
+- [[meshOne()]] - `calls` [EXTRACTED]
+- [[splitBarrel()]] - `calls` [EXTRACTED]
+- [[splitChest()]] - `calls` [EXTRACTED]
+- [[textures()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

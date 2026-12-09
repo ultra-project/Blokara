@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[dot-attach()_3]] - `method` [EXTRACTED]
-- [[dot-constructor()_80]] - `method` [EXTRACTED]
+- [[dot-constructor()_91]] - `method` [EXTRACTED]
 - [[dot-detach()_3]] - `method` [EXTRACTED]
 - [[dot-dispenseArrow()]] - `calls` [EXTRACTED]
 - [[dot-render()_8]] - `method` [EXTRACTED]
 - [[dot-shootArrow()]] - `calls` [EXTRACTED]
 - [[dot-shootPlayerArrow()]] - `calls` [EXTRACTED]
-- [[dot-tick()_29]] - `method` [EXTRACTED]
+- [[dot-tick()_37]] - `method` [EXTRACTED]
 - [[Arrow.js]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 

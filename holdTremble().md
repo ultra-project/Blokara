@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/weaponAnim.js"
 type: "code"
-community: "PlayerView"
+community: "weaponAnim.js"
 location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PlayerView
+  - community/weaponAnimjs
 ---
 
 # holdTremble()
@@ -17,4 +17,4 @@ tags:
 - [[weaponAnim.js]] - `contains` [EXTRACTED]
 - [[weaponAnim.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PlayerView
+#graphify/code #graphify/EXTRACTED #community/weaponAnimjs

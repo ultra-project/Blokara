@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/mapPreview.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/constantsjs
 ---
 
 # mapPreview.js
@@ -29,4 +29,4 @@ tags:
 - [[minimap.test.js]] - `imports_from` [EXTRACTED]
 - [[previewPixels()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/constantsjs

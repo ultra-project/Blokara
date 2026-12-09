@@ -38,6 +38,7 @@ tags:
 - [[bois.test.js]] - `imports` [EXTRACTED]
 - [[carrieres.test.js]] - `imports` [EXTRACTED]
 - [[citadelle.js]] - `imports` [EXTRACTED]
+- [[coffres.test.js]] - `imports` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports` [EXTRACTED]
 - [[deco.test.js]] - `imports` [EXTRACTED]

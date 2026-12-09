@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "blockIndex"
+community: "constants.js"
 location: "L480"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/constantsjs
 ---
 
 # .isCaveAt()
@@ -16,4 +16,4 @@ tags:
 - [[aquiferAt()]] - `calls` [EXTRACTED]
 - [[cavernBoost()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/constantsjs

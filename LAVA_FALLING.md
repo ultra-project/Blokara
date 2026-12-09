@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/features/water.js"
 type: "code"
-community: "blockIndex"
+community: "constants.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/constantsjs
 ---
 
 # LAVA_FALLING
@@ -15,4 +15,4 @@ tags:
 - [[water.js]] - `contains` [EXTRACTED]
 - [[water.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/constantsjs

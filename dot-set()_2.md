@@ -1,19 +1,20 @@
 ---
-source_file: "src/world/structures/common.js"
+source_file: "src/audio/settings.js"
 type: "code"
-community: "NetherGenerator"
-location: "L33"
+community: "audio.test.js"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/audiotestjs
 ---
 
 # .set()
 
 ## Connections
-- [[dot-inside()]] - `calls` [EXTRACTED]
-- [[ChunkWriter]] - `method` [EXTRACTED]
-- [[blockIndex()]] - `calls` [EXTRACTED]
+- [[dot-save()_3]] - `calls` [EXTRACTED]
+- [[dot-setVolume()]] - `calls` [INFERRED]
+- [[VolumeSettings]] - `method` [EXTRACTED]
+- [[clamp01()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

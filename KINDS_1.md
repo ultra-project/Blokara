@@ -1,17 +1,17 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "nether/index.js"
-location: "L52"
+community: "structures/index.js"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/nether/indexjs
+  - community/structures/indexjs
 ---
 
 # KINDS
 
 ## Connections
-- [[netherindex.js]] - `contains` [EXTRACTED]
+- [[structuresindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/nether/indexjs
+#graphify/code #graphify/EXTRACTED #community/structures/indexjs

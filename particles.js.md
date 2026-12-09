@@ -22,6 +22,7 @@ tags:
 - [[audioindex.js]] - `imports_from` [EXTRACTED]
 - [[bindParticleEvents()]] - `contains` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
+- [[chestAnimations.js]] - `imports_from` [EXTRACTED]
 - [[hexRgb()]] - `contains` [EXTRACTED]
 - [[mobMid()]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports_from` [EXTRACTED]

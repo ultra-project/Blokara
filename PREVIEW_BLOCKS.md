@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/mapPreview.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "constants.js"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/constantsjs
 ---
 
 # PREVIEW_BLOCKS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mapPreview.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/constantsjs

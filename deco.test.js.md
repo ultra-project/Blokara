@@ -1,12 +1,12 @@
 ---
 source_file: "tests/deco.test.js"
 type: "code"
-community: "withState"
+community: "BLOCK"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK
 ---
 
 # deco.test.js
@@ -17,7 +17,7 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[BLOCK_STYLE]] - `imports` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
-- [[NEW_2]] - `contains` [EXTRACTED]
+- [[NEW]] - `contains` [EXTRACTED]
 - [[axeResult()]] - `imports` [EXTRACTED]
 - [[behaviors.js]] - `imports_from` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[waxResult()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/BLOCK

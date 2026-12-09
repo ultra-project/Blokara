@@ -1,17 +1,17 @@
 ---
-source_file: "src/gameplay/sleep.js"
+source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "SleepController"
-location: "L62"
+community: "ItemPreview"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SleepController
+  - community/ItemPreview
 ---
 
 # .constructor()
 
 ## Connections
-- [[SleepController]] - `method` [EXTRACTED]
+- [[ItemPreview]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SleepController
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

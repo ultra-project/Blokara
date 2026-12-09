@@ -2,7 +2,7 @@
 source_file: "src/player/PlayerView.js"
 type: "code"
 community: "ItemPreview.js"
-location: "L375"
+location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # .rebuildHeld()
 
 ## Connections
-- [[dot-update()_20]] - `calls` [EXTRACTED]
+- [[dot-update()_21]] - `calls` [EXTRACTED]
 - [[PlayerView]] - `method` [EXTRACTED]
 - [[buildBow()]] - `calls` [EXTRACTED]
 - [[buildHeldItem()]] - `calls` [EXTRACTED]

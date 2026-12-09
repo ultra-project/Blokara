@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/constantsjs
 ---
 
 # constants.js
@@ -42,7 +42,9 @@ tags:
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
 - [[bois.test.js]] - `imports_from` [EXTRACTED]
 - [[carrieres.test.js]] - `imports_from` [EXTRACTED]
+- [[chestAnimations.js]] - `imports_from` [EXTRACTED]
 - [[chunkWorker.js]] - `imports_from` [EXTRACTED]
+- [[coffres.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-defis.test.js]] - `imports_from` [EXTRACTED]
 - [[elise-ville.test.js]] - `imports_from` [EXTRACTED]
 - [[featuresvegetation.js]] - `imports_from` [EXTRACTED]
@@ -77,4 +79,4 @@ tags:
 - [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/constantsjs

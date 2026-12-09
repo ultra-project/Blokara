@@ -1,18 +1,18 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "BlockReader"
-location: "L47"
+community: "Vehicle.js"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

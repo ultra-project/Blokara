@@ -1,29 +1,29 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "throwables.test.js"
+community: "Throwables"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/throwablestestjs
+  - community/Throwables
 ---
 
 # Throwables
 
 ## Connections
 - [[dot-affectMob()]] - `method` [EXTRACTED]
-- [[dot-constructor()_70]] - `method` [EXTRACTED]
-- [[dot-dispose()_3]] - `method` [EXTRACTED]
+- [[dot-constructor()_21]] - `method` [EXTRACTED]
+- [[dot-dispose()]] - `method` [EXTRACTED]
 - [[dot-hitsMob()]] - `method` [EXTRACTED]
 - [[dot-launchRocket()]] - `method` [EXTRACTED]
-- [[dot-mesh()_1]] - `method` [EXTRACTED]
+- [[dot-mesh()]] - `method` [EXTRACTED]
 - [[dot-removeMesh()]] - `method` [EXTRACTED]
-- [[dot-splash()_1]] - `method` [EXTRACTED]
+- [[dot-splash()]] - `method` [EXTRACTED]
 - [[dot-throwPotion()]] - `method` [EXTRACTED]
-- [[dot-update()_19]] - `method` [EXTRACTED]
+- [[dot-update()]] - `method` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]
 - [[throwables.js]] - `contains` [EXTRACTED]
 - [[throwables.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/throwablestestjs
+#graphify/code #graphify/EXTRACTED #community/Throwables

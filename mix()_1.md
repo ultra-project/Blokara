@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[ane()]] - `calls` [EXTRACTED]
+- [[animateModel()]] - `calls` [EXTRACTED]
 - [[araignee_venimeuse()]] - `calls` [EXTRACTED]
 - [[calmar_luisant()]] - `calls` [EXTRACTED]
 - [[cerf()]] - `calls` [EXTRACTED]

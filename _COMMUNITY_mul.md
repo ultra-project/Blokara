@@ -45,10 +45,11 @@ SORT file.name ASC
 - 11 edges to [[_COMMUNITY_headPainter]]
 - 3 edges to [[_COMMUNITY_momie]]
 - 1 edge to [[_COMMUNITY_Atlas]]
+- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
 
 ## Top bridge nodes
 - [[mul()]] - degree 53, connects to 7 communities
-- [[mix()_1]] - degree 28, connects to 6 communities
+- [[mix()_1]] - degree 29, connects to 7 communities
 - [[villageois_zombie()]] - degree 7, connects to 4 communities
 - [[vacheFroide()]] - degree 6, connects to 3 communities
 - [[vacheTemperee()]] - degree 6, connects to 3 communities

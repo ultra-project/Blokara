@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/index.js"
 type: "code"
-community: "nether/index.js"
+community: "citadelle.js"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/nether/indexjs
+  - community/citadellejs
 ---
 
 # NETHER_LOOT_TABLES
@@ -16,4 +16,4 @@ tags:
 - [[nether.test.js]] - `imports` [EXTRACTED]
 - [[netherindex.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/nether/indexjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

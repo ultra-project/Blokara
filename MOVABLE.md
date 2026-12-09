@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "specials.js"
+community: "EntityManager.js"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/specialsjs
+  - community/EntityManagerjs
 ---
 
 # MOVABLE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[specials.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/specialsjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

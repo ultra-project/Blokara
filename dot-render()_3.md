@@ -12,7 +12,7 @@ tags:
 # .render()
 
 ## Connections
-- [[dot-attach()_1]] - `calls` [EXTRACTED]
+- [[dot-attach()]] - `calls` [EXTRACTED]
 - [[dot-detach()]] - `calls` [EXTRACTED]
 - [[dot-modelKey()]] - `calls` [EXTRACTED]
 - [[dot-renderFlames()]] - `calls` [EXTRACTED]

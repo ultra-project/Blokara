@@ -1,20 +1,18 @@
 ---
-source_file: "src/render/blockDecor.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "items/icons.js"
-location: "L131"
+community: "audio.test.js"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/items/iconsjs
+  - community/audiotestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
-- [[dot-dispose()_2]] - `calls` [EXTRACTED]
-- [[dot-lightAt()_2]] - `calls` [EXTRACTED]
-- [[BlockDecor]] - `method` [EXTRACTED]
+- [[dot-sweep()_1]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/items/iconsjs
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

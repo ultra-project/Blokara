@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/Arrow.js"
 type: "code"
-community: "Fireball"
+community: "entity.test.js"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/entitytestjs
 ---
 
 # aimArrow()
@@ -16,4 +16,4 @@ tags:
 - [[Arrow.js]] - `contains` [EXTRACTED]
 - [[EntityManager.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

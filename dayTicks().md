@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/simulation-hooks.js"
 type: "code"
-community: "sleep.js"
+community: "simulation-hooks.js"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/sleepjs
+  - community/simulation-hooksjs
 ---
 
 # dayTicks()
@@ -21,4 +21,4 @@ tags:
 - [[useBed()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/sleepjs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

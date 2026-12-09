@@ -1,0 +1,20 @@
+---
+source_file: "src/render/chestAnimations.js"
+type: "code"
+community: "chestAnimations.js"
+location: "L207"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/chestAnimationsjs
+---
+
+# textures()
+
+## Connections
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-warmObjects()_1]] - `calls` [EXTRACTED]
+- [[chestAnimations.js]] - `contains` [EXTRACTED]
+- [[pixelTexture()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/chestAnimationsjs

@@ -1,20 +1,21 @@
 ---
 type: community
-members: 34
+members: 35
 ---
 
 # offline.js
 
-**Members:** 34 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[dot-around3D()]] - code - src/audio/ambience.js
-- [[dot-build()_1]] - code - src/audio/ambience.js
-- [[dot-constructor()_62]] - code - src/audio/ambience.js
-- [[dot-update()_15]] - code - src/audio/ambience.js
+- [[dot-build()]] - code - src/audio/ambience.js
+- [[dot-constructor()_58]] - code - src/audio/ambience.js
+- [[dot-update()_8]] - code - src/audio/ambience.js
 - [[ALIASES]] - code - src/audio/mobVoices.js
 - [[Ambience]] - code - src/audio/ambience.js
 - [[BIG_FIRE]] - code - src/audio/ambience.js
+- [[KNOWN_VOICES]] - code - src/audio/mobVoices.js
 - [[RECIPES_1]] - code - src/audio/offline.js
 - [[VOICES]] - code - src/audio/mobVoices.js
 - [[ambience.js]] - code - src/audio/ambience.js
@@ -38,7 +39,7 @@ members: 34
 - [[rumbleSound()]] - code - src/audio/ambience.js
 - [[shape()]] - code - src/audio/mobVoices.js
 - [[shared()]] - code - src/audio/synth.js
-- [[smooth()_3]] - code - src/audio/ambience.js
+- [[smooth()_1]] - code - src/audio/ambience.js
 - [[vocal()]] - code - src/audio/mobVoices.js
 - [[voiceKeyFor()]] - code - src/audio/mobVoices.js
 - [[waterfallLevel()]] - code - src/audio/ambience.js
@@ -51,13 +52,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 76 edges to [[_COMMUNITY_synth.js]]
+- 75 edges to [[_COMMUNITY_synth.js]]
 - 14 edges to [[_COMMUNITY_audio.test.js]]
 - 7 edges to [[_COMMUNITY_music.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_constants.js]]
 - 2 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 2 edges to [[_COMMUNITY_nature.test.js]]
-- 1 edge to [[_COMMUNITY_portalOpening.js]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
 
 ## Top bridge nodes
 - [[offline.js]] - degree 45, connects to 4 communities

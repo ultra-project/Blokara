@@ -12,7 +12,7 @@ tags:
 # .setBar()
 
 ## Connections
-- [[dot-update()_21]] - `calls` [EXTRACTED]
+- [[dot-update()_9]] - `calls` [EXTRACTED]
 - [[Hud]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Hudjs

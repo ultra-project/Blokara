@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/bastion.js"
 type: "code"
-community: "nether/index.js"
+community: "citadelle.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/nether/indexjs
+  - community/citadellejs
 ---
 
 # bastion.js
@@ -31,4 +31,4 @@ tags:
 - [[regionSeed()]] - `imports` [EXTRACTED]
 - [[wallBlock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/nether/indexjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

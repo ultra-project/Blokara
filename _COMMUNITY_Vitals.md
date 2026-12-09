@@ -1,17 +1,17 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Vitals
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
 - [[dot-addEffect()]] - code - src/player/Vitals.js
 - [[dot-addExhaustion()]] - code - src/player/Vitals.js
 - [[dot-canSprint()]] - code - src/player/Vitals.js
-- [[dot-constructor()_90]] - code - src/player/Vitals.js
+- [[dot-constructor()_95]] - code - src/player/Vitals.js
 - [[dot-damage()_2]] - code - src/player/Vitals.js
 - [[dot-dead()]] - code - src/player/Vitals.js
 - [[dot-eat()]] - code - src/player/Vitals.js
@@ -23,9 +23,8 @@ members: 19
 - [[dot-serialize()_7]] - code - src/items/Inventory.js
 - [[dot-serialize()_8]] - code - src/player/Player.js
 - [[dot-serialize()_9]] - code - src/player/Vitals.js
-- [[dot-tick()_35]] - code - src/player/Vitals.js
+- [[dot-tick()_39]] - code - src/player/Vitals.js
 - [[Vitals]] - code - src/player/Vitals.js
-- [[fakePlayer()_2]] - code - tests/objets-lot5.test.js
 - [[player()]] - code - tests/throwables.test.js
 
 ## Live Query (requires Dataview plugin)
@@ -36,23 +35,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Player.js]]
-- 4 edges to [[_COMMUNITY_dot-damage]]
-- 2 edges to [[_COMMUNITY_Player]]
-- 2 edges to [[_COMMUNITY_transport.test.js]]
-- 2 edges to [[_COMMUNITY_objets-lot5.test.js]]
-- 2 edges to [[_COMMUNITY_throwables.test.js]]
-- 2 edges to [[_COMMUNITY_dot-restore]]
-- 2 edges to [[_COMMUNITY_isLiquid]]
-- 2 edges to [[_COMMUNITY_dot-step]]
-- 1 edge to [[_COMMUNITY_Experience]]
-- 1 edge to [[_COMMUNITY_dot-constructor]]
-- 1 edge to [[_COMMUNITY_withState]]
+- 5 edges to [[_COMMUNITY_Player]]
+- 5 edges to [[_COMMUNITY_Inventory]]
+- 5 edges to [[_COMMUNITY_BLOCK]]
+- 2 edges to [[_COMMUNITY_dot-constructor]]
+- 2 edges to [[_COMMUNITY_Player.js]]
+- 2 edges to [[_COMMUNITY_dot-updateActions]]
+- 1 edge to [[_COMMUNITY_crafting.js]]
 - 1 edge to [[_COMMUNITY_Hud.js]]
+- 1 edge to [[_COMMUNITY_Experience]]
 
 ## Top bridge nodes
 - [[Vitals]] - degree 25, connects to 7 communities
 - [[dot-addExhaustion()]] - degree 7, connects to 3 communities
-- [[fakePlayer()_2]] - degree 4, connects to 3 communities
-- [[dot-tick()_35]] - degree 6, connects to 1 community
+- [[dot-tick()_39]] - degree 6, connects to 1 community
 - [[dot-serialize()_8]] - degree 4, connects to 1 community
+- [[dot-damage()_2]] - degree 4, connects to 1 community

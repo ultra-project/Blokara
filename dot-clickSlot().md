@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen.js"
-location: "L817"
+community: "sacs-livres.test.js"
+location: "L833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/sacs-livrestestjs
 ---
 
 # .clickSlot()
@@ -17,6 +17,6 @@ tags:
 - [[dot-paintOver()]] - `calls` [EXTRACTED]
 - [[InventoryScreen]] - `method` [EXTRACTED]
 - [[maxStack()]] - `calls` [EXTRACTED]
-- [[same()]] - `calls` [EXTRACTED]
+- [[same()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/sacs-livrestestjs

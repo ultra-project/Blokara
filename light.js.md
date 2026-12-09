@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/light.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/constantsjs
 ---
 
 # light.js
@@ -16,9 +16,9 @@ tags:
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
 - [[CHUNK_HEIGHT]] - `imports` [EXTRACTED]
 - [[CHUNK_SIZE]] - `imports` [EXTRACTED]
-- [[DX_1]] - `contains` [EXTRACTED]
+- [[DX_2]] - `contains` [EXTRACTED]
 - [[DY]] - `contains` [EXTRACTED]
-- [[DZ_1]] - `contains` [EXTRACTED]
+- [[DZ_2]] - `contains` [EXTRACTED]
 - [[EDGE_XM]] - `contains` [EXTRACTED]
 - [[EDGE_XP]] - `contains` [EXTRACTED]
 - [[EDGE_ZM]] - `contains` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/constantsjs

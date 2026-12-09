@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "withState"
+community: "BLOCK"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/withState
+  - community/BLOCK
 ---
 
 # ref_node_assert
@@ -20,6 +20,7 @@ tags:
 - [[blocs.test.js]] - `imports_from` [EXTRACTED]
 - [[bois.test.js]] - `imports_from` [EXTRACTED]
 - [[carrieres.test.js]] - `imports_from` [EXTRACTED]
+- [[coffres.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[deco.test.js]] - `imports_from` [EXTRACTED]
@@ -67,4 +68,4 @@ tags:
 - [[weaponAnim.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/withState
+#graphify/concept #graphify/EXTRACTED #community/BLOCK

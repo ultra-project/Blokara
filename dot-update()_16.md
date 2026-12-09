@@ -1,19 +1,19 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Simulation"
-location: "L247"
+community: "keybinds.js"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/keybindsjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-tick()_27]] - `calls` [EXTRACTED]
-- [[dot-update()_22]] - `calls` [INFERRED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

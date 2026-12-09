@@ -12,7 +12,7 @@ tags:
 # dripSound()
 
 ## Connections
-- [[dot-update()_15]] - `indirect_call` [INFERRED]
+- [[dot-update()_8]] - `indirect_call` [INFERRED]
 - [[ambience.js]] - `contains` [EXTRACTED]
 - [[envAD()]] - `calls` [EXTRACTED]
 - [[filter()]] - `calls` [EXTRACTED]

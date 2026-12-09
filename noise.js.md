@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "nether/index.js"
+community: "noise.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/nether/indexjs
+  - community/noisejs
 ---
 
 # noise.js
@@ -37,4 +37,4 @@ tags:
 - [[village.js]] - `imports_from` [EXTRACTED]
 - [[water.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/nether/indexjs
+#graphify/code #graphify/EXTRACTED #community/noisejs

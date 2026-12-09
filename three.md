@@ -36,6 +36,7 @@ tags:
 - [[blockAnimations.test.js]] - `imports_from` [EXTRACTED]
 - [[blockDecor.js]] - `imports_from` [EXTRACTED]
 - [[bowModel.js]] - `imports_from` [EXTRACTED]
+- [[chestAnimations.js]] - `imports_from` [EXTRACTED]
 - [[creatures-inventees.test.js]] - `imports_from` [EXTRACTED]
 - [[creatures-lot6.test.js]] - `imports_from` [EXTRACTED]
 - [[dragons.test.js]] - `imports_from` [EXTRACTED]

@@ -12,6 +12,7 @@ tags:
 # SHAPE
 
 ## Connections
+- [[chestAnimations.js]] - `imports` [EXTRACTED]
 - [[particles.js]] - `contains` [EXTRACTED]
 - [[portalOpening.js]] - `imports` [EXTRACTED]
 - [[waterfalls.js]] - `imports` [EXTRACTED]

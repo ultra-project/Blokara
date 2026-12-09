@@ -1,0 +1,40 @@
+---
+source_file: "src/render/chestAnimations.js"
+type: "code"
+community: "ChestAnimations"
+location: "L232"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/ChestAnimations
+---
+
+# ChestAnimations
+
+## Connections
+- [[dot-build()_2]] - `method` [EXTRACTED]
+- [[dot-burstOpen()]] - `method` [EXTRACTED]
+- [[dot-clear()_6]] - `method` [EXTRACTED]
+- [[dot-close()_7]] - `method` [EXTRACTED]
+- [[dot-constructor()_84]] - `method` [EXTRACTED]
+- [[dot-count()_1]] - `method` [EXTRACTED]
+- [[dot-dispose()_4]] - `method` [EXTRACTED]
+- [[dot-find()_1]] - `method` [EXTRACTED]
+- [[dot-finish()_2]] - `method` [EXTRACTED]
+- [[dot-layout()]] - `method` [EXTRACTED]
+- [[dot-near()_2]] - `method` [EXTRACTED]
+- [[dot-open()_7]] - `method` [EXTRACTED]
+- [[dot-pose()]] - `method` [EXTRACTED]
+- [[dot-refreshItems()]] - `method` [EXTRACTED]
+- [[dot-rummage()]] - `method` [EXTRACTED]
+- [[dot-slam()]] - `method` [EXTRACTED]
+- [[dot-sparkle()]] - `method` [EXTRACTED]
+- [[dot-stepLid()]] - `method` [EXTRACTED]
+- [[dot-update()_23]] - `method` [EXTRACTED]
+- [[dot-updateChest()]] - `method` [EXTRACTED]
+- [[dot-warmObjects()_1]] - `method` [EXTRACTED]
+- [[chestAnimations.js]] - `contains` [EXTRACTED]
+- [[coffres.test.js]] - `imports` [EXTRACTED]
+- [[main.js]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

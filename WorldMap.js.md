@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/WorldMap.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "constants.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/constantsjs
 ---
 
 # WorldMap.js
@@ -28,4 +28,4 @@ tags:
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 - [[zoomAt()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/constantsjs

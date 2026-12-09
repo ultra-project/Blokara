@@ -18,6 +18,7 @@ tags:
 - [[drawLantern()]] - `calls` [EXTRACTED]
 - [[drawPane()]] - `calls` [EXTRACTED]
 - [[fillFace()]] - `calls` [EXTRACTED]
+- [[fillParallelogram()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/items/iconsjs

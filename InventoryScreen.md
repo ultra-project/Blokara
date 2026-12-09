@@ -2,7 +2,7 @@
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
 community: "InventoryScreen"
-location: "L71"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,7 +17,7 @@ tags:
 - [[dot-arrayRef()]] - `method` [EXTRACTED]
 - [[dot-avatarHtml()]] - `method` [EXTRACTED]
 - [[dot-bookCell()]] - `method` [EXTRACTED]
-- [[dot-build()]] - `method` [EXTRACTED]
+- [[dot-build()_1]] - `method` [EXTRACTED]
 - [[dot-buildCreative()]] - `method` [EXTRACTED]
 - [[dot-bundleClick()]] - `method` [EXTRACTED]
 - [[dot-clickBook()]] - `method` [EXTRACTED]
@@ -27,20 +27,20 @@ tags:
 - [[dot-clickSlot()]] - `method` [EXTRACTED]
 - [[dot-clickStation()]] - `method` [EXTRACTED]
 - [[dot-close()_5]] - `method` [EXTRACTED]
-- [[dot-constructor()_58]] - `method` [EXTRACTED]
+- [[dot-constructor()_60]] - `method` [EXTRACTED]
 - [[dot-fit()]] - `method` [EXTRACTED]
 - [[dot-invRef()]] - `method` [EXTRACTED]
 - [[dot-isOpen()_5]] - `method` [EXTRACTED]
 - [[dot-onClose()_3]] - `method` [EXTRACTED]
 - [[dot-onCreativeKey()]] - `method` [EXTRACTED]
 - [[dot-onMouseDown()]] - `method` [EXTRACTED]
-- [[dot-open()_4]] - `method` [EXTRACTED]
+- [[dot-open()_5]] - `method` [EXTRACTED]
 - [[dot-paintOver()]] - `method` [EXTRACTED]
 - [[dot-placeBook()]] - `method` [EXTRACTED]
 - [[dot-quickMove()]] - `method` [EXTRACTED]
 - [[dot-recipeHtml()]] - `method` [EXTRACTED]
 - [[dot-remember()]] - `method` [EXTRACTED]
-- [[dot-render()_4]] - `method` [EXTRACTED]
+- [[dot-render()_5]] - `method` [EXTRACTED]
 - [[dot-renderBook()]] - `method` [EXTRACTED]
 - [[dot-renderBookList()]] - `method` [EXTRACTED]
 - [[dot-renderBrewing()]] - `method` [EXTRACTED]
@@ -51,7 +51,7 @@ tags:
 - [[dot-showLoader()]] - `method` [EXTRACTED]
 - [[dot-stationOptions()]] - `method` [EXTRACTED]
 - [[dot-throwStack()]] - `method` [EXTRACTED]
-- [[dot-update()_12]] - `method` [EXTRACTED]
+- [[dot-update()_10]] - `method` [EXTRACTED]
 - [[dot-updateLoader()]] - `method` [EXTRACTED]
 - [[InventoryScreen.js]] - `contains` [EXTRACTED]
 - [[main.js]] - `imports` [EXTRACTED]

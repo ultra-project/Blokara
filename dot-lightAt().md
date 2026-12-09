@@ -20,7 +20,7 @@ tags:
 - [[dot-emerging()]] - `calls` [EXTRACTED]
 - [[dot-mobDeath()]] - `calls` [EXTRACTED]
 - [[dot-mobHurt()]] - `calls` [EXTRACTED]
-- [[dot-splash()]] - `calls` [EXTRACTED]
+- [[dot-splash()_1]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

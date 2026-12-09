@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/PostFX.js"
+source_file: "src/entity/PrimedDynamite.js"
 type: "code"
-community: "PostFX"
-location: "L108"
+community: "entity.test.js"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PostFX
+  - community/entitytestjs
 ---
 
 # .render()
 
 ## Connections
-- [[PostFX]] - `method` [EXTRACTED]
+- [[dot-update()_25]] - `calls` [INFERRED]
+- [[PrimedDynamite]] - `method` [EXTRACTED]
+- [[fuseLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PostFX
+#graphify/code #graphify/EXTRACTED #community/entitytestjs

@@ -1,18 +1,18 @@
 ---
 source_file: "src/gameplay/throwables.js"
 type: "code"
-community: "throwables.test.js"
+community: "Throwables"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/throwablestestjs
+  - community/Throwables
 ---
 
 # solidAt()
 
 ## Connections
-- [[dot-update()_19]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[throwables.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/throwablestestjs
+#graphify/code #graphify/EXTRACTED #community/Throwables

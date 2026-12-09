@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/asie.js"
 type: "code"
-community: "village.js"
+community: "asie.js"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/villagejs
+  - community/asiejs
 ---
 
 # TILES
@@ -15,4 +15,4 @@ tags:
 - [[asie.js]] - `contains` [EXTRACTED]
 - [[village.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/villagejs
+#graphify/code #graphify/EXTRACTED #community/asiejs

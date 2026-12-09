@@ -1,22 +1,30 @@
 ---
 type: community
-members: 9
+members: 17
 ---
 
 # AvoidPlayerGoal
 
-**Members:** 9 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[dot-canContinue()_1]] - code - src/entity/ai.js
-- [[dot-canStart()_1]] - code - src/entity/ai.js
-- [[dot-constructor()_8]] - code - src/entity/ai.js
-- [[dot-near()]] - code - src/entity/ai.js
-- [[dot-pick()]] - code - src/entity/ai.js
-- [[dot-start()_1]] - code - src/entity/ai.js
-- [[dot-stop()_1]] - code - src/entity/ai.js
-- [[dot-tick()_1]] - code - src/entity/ai.js
+- [[dot-canContinue()_22]] - code - src/entity/ai.js
+- [[dot-canStart()_26]] - code - src/entity/ai.js
+- [[dot-canStart()_27]] - code - src/entity/ai.js
+- [[dot-constructor()_99]] - code - src/entity/ai.js
+- [[dot-constructor()_100]] - code - src/entity/ai.js
+- [[dot-near()_4]] - code - src/entity/ai.js
+- [[dot-pick()_5]] - code - src/entity/ai.js
+- [[dot-pick()_6]] - code - src/entity/ai.js
+- [[dot-start()_25]] - code - src/entity/ai.js
+- [[dot-start()_26]] - code - src/entity/ai.js
+- [[dot-stop()_24]] - code - src/entity/ai.js
+- [[dot-stop()_25]] - code - src/entity/ai.js
+- [[dot-tick()_40]] - code - src/entity/ai.js
+- [[dot-tick()_41]] - code - src/entity/ai.js
 - [[AvoidPlayerGoal]] - code - src/entity/ai.js
+- [[PanicGoal]] - code - src/entity/ai.js
+- [[fleeFrom()]] - code - src/entity/ai.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Mob.js]]
-- 1 edge to [[_COMMUNITY_buildGoals]]
-- 1 edge to [[_COMMUNITY_Goal]]
-- 1 edge to [[_COMMUNITY_FugitiveGoal]]
+- 9 edges to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_Blokara]]
 
 ## Top bridge nodes
-- [[AvoidPlayerGoal]] - degree 12, connects to 3 communities
-- [[dot-pick()]] - degree 4, connects to 1 community
+- [[fleeFrom()]] - degree 5, connects to 3 communities
+- [[AvoidPlayerGoal]] - degree 12, connects to 1 community
+- [[PanicGoal]] - degree 10, connects to 1 community

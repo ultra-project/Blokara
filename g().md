@@ -1,17 +1,17 @@
 ---
-source_file: "tests/objets.test.js"
+source_file: "tests/inventes.test.js"
 type: "code"
-community: "Player.js"
-location: "L24"
+community: "BLOCK"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/BLOCK
 ---
 
 # g()
 
 ## Connections
-- [[objets.test.js]] - `contains` [EXTRACTED]
+- [[inventes.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK

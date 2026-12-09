@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite.test.js"
 type: "code"
-community: "withState"
+community: "useBlock"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/useBlock
 ---
 
 # st()
@@ -15,4 +15,4 @@ tags:
 - [[dot-getBlock()_1]] - `calls` [INFERRED]
 - [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/useBlock

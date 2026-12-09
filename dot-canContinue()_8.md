@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai-inventees.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "SwoopGoal"
-location: "L20"
+community: "Mob.js"
+location: "L911"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SwoopGoal
+  - community/Mobjs
 ---
 
 # .canContinue()
 
 ## Connections
-- [[SwoopGoal]] - `method` [EXTRACTED]
+- [[PaperGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SwoopGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

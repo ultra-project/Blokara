@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/livres.js"
 type: "code"
-community: "events.js"
+community: "BookScreen"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eventsjs
+  - community/BookScreen
 ---
 
 # TITLE_CHARS
@@ -15,4 +15,4 @@ tags:
 - [[BookScreen.js]] - `imports` [EXTRACTED]
 - [[livres.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eventsjs
+#graphify/code #graphify/EXTRACTED #community/BookScreen

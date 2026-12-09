@@ -1,0 +1,24 @@
+---
+source_file: "src/render/chestAnimations.js"
+type: "code"
+community: "ChestAnimations"
+location: "L543"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/ChestAnimations
+---
+
+# .updateChest()
+
+## Connections
+- [[dot-burstOpen()]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-pose()]] - `calls` [EXTRACTED]
+- [[dot-refreshItems()]] - `calls` [EXTRACTED]
+- [[dot-sparkle()]] - `calls` [EXTRACTED]
+- [[dot-stepLid()]] - `calls` [EXTRACTED]
+- [[dot-update()_23]] - `calls` [EXTRACTED]
+- [[ChestAnimations]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/ChestAnimations

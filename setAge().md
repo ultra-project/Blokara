@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[agesOf()]] - `calls` [EXTRACTED]
 - [[catchAt()]] - `calls` [EXTRACTED]
-- [[consume()_2]] - `calls` [EXTRACTED]
+- [[consume()_1]] - `calls` [EXTRACTED]
 - [[fire.js]] - `contains` [EXTRACTED]
 - [[fireTick()]] - `calls` [EXTRACTED]
 - [[posKey()_3]] - `calls` [EXTRACTED]

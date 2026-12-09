@@ -35,18 +35,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_mulberry32]]
-- 5 edges to [[_COMMUNITY_structuresindex.js]]
-- 4 edges to [[_COMMUNITY_withState]]
-- 3 edges to [[_COMMUNITY_BLOCK_DEFS]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_netherindex.js]]
-- 1 edge to [[_COMMUNITY_blocks.js]]
+- 11 edges to [[_COMMUNITY_structuresindex.js]]
+- 5 edges to [[_COMMUNITY_blocks.js]]
+- 3 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 3 edges to [[_COMMUNITY_constants.js]]
 - 1 edge to [[_COMMUNITY_BLOCK]]
+- 1 edge to [[_COMMUNITY_noise.js]]
 
 ## Top bridge nodes
-- [[pyramid.js]] - degree 28, connects to 8 communities
-- [[planPyramid()]] - degree 10, connects to 2 communities
+- [[pyramid.js]] - degree 28, connects to 6 communities
+- [[planPyramid()]] - degree 10, connects to 1 community
 - [[mainPiece()]] - degree 5, connects to 1 community
 - [[desertCandidates()]] - degree 3, connects to 1 community
 - [[interior()]] - degree 2, connects to 1 community

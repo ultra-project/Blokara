@@ -1,17 +1,19 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "NetherGenerator"
-location: "L60"
+community: "BlockReader"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/BlockReader
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[BlockReader]] - `calls` [EXTRACTED]
+- [[Effects]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/BlockReader

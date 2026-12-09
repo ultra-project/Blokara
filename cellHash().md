@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/common.js"
 type: "code"
-community: "nether/index.js"
+community: "citadelle.js"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/nether/indexjs
+  - community/citadellejs
 ---
 
 # cellHash()
@@ -22,4 +22,4 @@ tags:
 - [[wallBlock()]] - `calls` [EXTRACTED]
 - [[wartRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/nether/indexjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

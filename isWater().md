@@ -1,19 +1,22 @@
 ---
-source_file: "src/gameplay/fire.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "fire.js"
-location: "L51"
+community: "simulation-hooks.js"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/firejs
+  - community/simulation-hooksjs
 ---
 
 # isWater()
 
 ## Connections
-- [[def()_5]] - `calls` [EXTRACTED]
-- [[fire.js]] - `contains` [EXTRACTED]
-- [[fireTick()]] - `calls` [EXTRACTED]
+- [[isMoist()]] - `calls` [EXTRACTED]
+- [[levelAt()]] - `calls` [EXTRACTED]
+- [[simulation-hooks.js]] - `imports` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
+- [[simulation.test.js]] - `indirect_call` [INFERRED]
+- [[waterBeside()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/firejs
+#graphify/code #graphify/EXTRACTED #community/simulation-hooksjs

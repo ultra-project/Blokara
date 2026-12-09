@@ -12,10 +12,10 @@ tags:
 # getItem()
 
 ## Connections
-- [[dot-add()_1]] - `calls` [EXTRACTED]
+- [[dot-add()]] - `calls` [EXTRACTED]
 - [[dot-avatarHtml()]] - `calls` [EXTRACTED]
-- [[dot-build()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_68]] - `calls` [EXTRACTED]
+- [[dot-build()_1]] - `calls` [EXTRACTED]
+- [[dot-constructor()_49]] - `calls` [EXTRACTED]
 - [[dot-heldItem()]] - `calls` [EXTRACTED]
 - [[dot-interact()]] - `calls` [EXTRACTED]
 - [[dot-quickMove()]] - `calls` [EXTRACTED]
@@ -80,9 +80,9 @@ tags:
 - [[itemName()]] - `calls` [EXTRACTED]
 - [[items.js]] - `contains` [EXTRACTED]
 - [[itemsicons.js]] - `imports` [EXTRACTED]
+- [[makeManager()_8]] - `calls` [EXTRACTED]
 - [[makeManager()_9]] - `calls` [EXTRACTED]
-- [[makeManager()_1]] - `calls` [EXTRACTED]
-- [[makeManager()_6]] - `calls` [EXTRACTED]
+- [[makeManager()_4]] - `calls` [EXTRACTED]
 - [[nature.test.js]] - `imports` [EXTRACTED]
 - [[nether-entities.test.js]] - `imports` [EXTRACTED]
 - [[nether.test.js]] - `imports` [EXTRACTED]

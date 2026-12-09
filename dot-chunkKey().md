@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-loadChunk()]] - `calls` [EXTRACTED]
-- [[dot-save()_3]] - `calls` [EXTRACTED]
+- [[dot-save()_1]] - `calls` [EXTRACTED]
 - [[WorldStorage]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WorldStorage

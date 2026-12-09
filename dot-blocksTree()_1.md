@@ -1,19 +1,18 @@
 ---
-source_file: "src/world/structures/nether/index.js"
+source_file: "src/world/structures/index.js"
 type: "code"
-community: "NetherGenerator"
-location: "L129"
+community: "ChunkWriter"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/ChunkWriter
 ---
 
 # .blocksTree()
 
 ## Connections
-- [[dot-fungusAt()]] - `calls` [INFERRED]
-- [[dot-overlapsKind()]] - `calls` [EXTRACTED]
-- [[NetherStructures]] - `method` [EXTRACTED]
+- [[dot-plan()_1]] - `calls` [EXTRACTED]
+- [[Structures]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/ChunkWriter

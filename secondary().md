@@ -2,7 +2,7 @@
 source_file: "src/gameplay/blocks-behaviors.js"
 type: "code"
 community: "blocks-behaviors.js"
-location: "L308"
+location: "L310"
 tags:
   - graphify/code
   - graphify/EXTRACTED

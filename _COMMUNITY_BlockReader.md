@@ -9,33 +9,33 @@ members: 47
 
 ## Members
 - [[dot-_load()]] - code - src/entity/blockReader.js
-- [[dot-add()_3]] - code - src/render/explosionFX.js
+- [[dot-add()_1]] - code - src/render/explosionFX.js
 - [[dot-blockLight()]] - code - src/entity/blockReader.js
-- [[dot-clear()_2]] - code - src/entity/effects.js
-- [[dot-clear()_3]] - code - src/render/explosionFX.js
+- [[dot-clear()_1]] - code - src/entity/effects.js
+- [[dot-clear()_2]] - code - src/render/explosionFX.js
 - [[dot-columnSky()]] - code - src/entity/blockReader.js
-- [[dot-constructor()_50]] - code - src/entity/blockReader.js
-- [[dot-constructor()_51]] - code - src/entity/effects.js
-- [[dot-constructor()_52]] - code - src/entity/EntityManager.js
-- [[dot-constructor()_53]] - code - src/render/explosionFX.js
+- [[dot-constructor()_44]] - code - src/entity/blockReader.js
+- [[dot-constructor()_45]] - code - src/entity/effects.js
+- [[dot-constructor()_46]] - code - src/entity/EntityManager.js
+- [[dot-constructor()_47]] - code - src/render/explosionFX.js
 - [[dot-explode()]] - code - src/render/explosionFX.js
 - [[dot-explosion()]] - code - src/entity/effects.js
 - [[dot-exposedToSky()]] - code - src/entity/blockReader.js
 - [[dot-fallbackSkyLight()]] - code - src/entity/blockReader.js
 - [[dot-fuseSparks()]] - code - src/entity/effects.js
 - [[dot-fuseSparks()_1]] - code - src/render/explosionFX.js
-- [[dot-get()_3]] - code - src/entity/blockReader.js
+- [[dot-get()_1]] - code - src/entity/blockReader.js
 - [[dot-grassEaten()]] - code - src/entity/EntityManager.js
 - [[dot-liquid()]] - code - src/entity/blockReader.js
 - [[dot-move()]] - code - src/render/explosionFX.js
-- [[dot-ready()]] - code - src/entity/blockReader.js
+- [[dot-ready()_1]] - code - src/entity/blockReader.js
 - [[dot-reset()_2]] - code - src/entity/blockReader.js
 - [[dot-skyLight()]] - code - src/entity/blockReader.js
 - [[dot-solid()]] - code - src/entity/blockReader.js
-- [[dot-spawn()_1]] - code - src/entity/effects.js
+- [[dot-spawn()]] - code - src/entity/effects.js
 - [[dot-top()]] - code - src/entity/blockReader.js
-- [[dot-update()_7]] - code - src/entity/effects.js
-- [[dot-update()_8]] - code - src/render/explosionFX.js
+- [[dot-update()_6]] - code - src/entity/effects.js
+- [[dot-update()_7]] - code - src/render/explosionFX.js
 - [[dot-wave()]] - code - src/render/explosionFX.js
 - [[BlockReader]] - code - src/entity/blockReader.js
 - [[Effects]] - code - src/entity/effects.js
@@ -43,13 +43,13 @@ members: 47
 - [[FIRE_RAMP]] - code - src/render/explosionFX.js
 - [[KIND]] - code - src/render/explosionFX.js
 - [[MAX_VOXELS]] - code - src/render/explosionFX.js
-- [[SHAPES]] - code - src/entity/effects.js
+- [[SHAPES_1]] - code - src/entity/effects.js
 - [[assertValidPath()]] - code - tests/entity.test.js
 - [[cubeDir()]] - code - src/render/explosionFX.js
 - [[effects.js]] - code - src/entity/effects.js
 - [[explosionFX.js]] - code - src/render/explosionFX.js
 - [[fireColor()]] - code - src/render/explosionFX.js
-- [[lerp()_1]] - code - src/render/explosionFX.js
+- [[lerp()]] - code - src/render/explosionFX.js
 - [[rnd()_1]] - code - src/render/explosionFX.js
 - [[shadedCube()]] - code - src/render/explosionFX.js
 - [[texture()]] - code - src/entity/effects.js
@@ -64,15 +64,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_dynamite.test.js]]
-- 4 edges to [[_COMMUNITY_EntityManager]]
-- 4 edges to [[_COMMUNITY_entity.test.js]]
-- 3 edges to [[_COMMUNITY_EntityManager.js]]
+- 9 edges to [[_COMMUNITY_entity.test.js]]
+- 4 edges to [[_COMMUNITY_EntityManager.js]]
+- 3 edges to [[_COMMUNITY_EntityManager]]
 - 2 edges to [[_COMMUNITY_Mob.js]]
 
 ## Top bridge nodes
 - [[BlockReader]] - degree 17, connects to 3 communities
-- [[explosionFX.js]] - degree 13, connects to 2 communities
 - [[effects.js]] - degree 8, connects to 2 communities
+- [[explosionFX.js]] - degree 13, connects to 1 community
 - [[ExplosionFX]] - degree 12, connects to 1 community
-- [[dot-get()_3]] - degree 10, connects to 1 community
+- [[dot-get()_1]] - degree 10, connects to 1 community

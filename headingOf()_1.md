@@ -1,17 +1,18 @@
 ---
-source_file: "src/gameplay/vehicules.js"
+source_file: "src/ui/Hud.js"
 type: "code"
-community: "objets-lot5.test.js"
-location: "L7"
+community: "Hud.js"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/objets-lot5testjs
+  - community/Hudjs
 ---
 
 # headingOf()
 
 ## Connections
-- [[vehicules.js]] - `contains` [EXTRACTED]
+- [[dot-update()_9]] - `calls` [EXTRACTED]
+- [[Hud.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/objets-lot5testjs
+#graphify/code #graphify/EXTRACTED #community/Hudjs

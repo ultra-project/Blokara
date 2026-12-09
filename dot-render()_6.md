@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/Vehicle.js"
+source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "dynamite.test.js"
-location: "L208"
+community: "keybinds.js"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dynamitetestjs
+  - community/keybindsjs
 ---
 
 # .render()
 
 ## Connections
-- [[dot-update()_13]] - `calls` [INFERRED]
-- [[Vehicle]] - `method` [EXTRACTED]
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_66]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-start()_23]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dynamitetestjs
+#graphify/code #graphify/EXTRACTED #community/keybindsjs

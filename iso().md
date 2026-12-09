@@ -12,6 +12,7 @@ tags:
 # iso()
 
 ## Connections
+- [[drawChestIcon()]] - `calls` [EXTRACTED]
 - [[drawIsoBoxes()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 

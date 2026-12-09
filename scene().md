@@ -12,7 +12,7 @@ tags:
 # scene()
 
 ## Connections
-- [[fakeWorld()]] - `calls` [EXTRACTED]
+- [[fakeWorld()_2]] - `calls` [EXTRACTED]
 - [[portalOpening.test.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/portalOpeningjs

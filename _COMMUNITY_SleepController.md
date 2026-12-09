@@ -9,10 +9,10 @@ members: 8
 
 ## Members
 - [[dot-active()]] - code - src/gameplay/sleep.js
-- [[dot-constructor()_25]] - code - src/gameplay/sleep.js
+- [[dot-constructor()_39]] - code - src/gameplay/sleep.js
 - [[dot-monsterNear()]] - code - src/gameplay/sleep.js
 - [[dot-say()]] - code - src/gameplay/sleep.js
-- [[dot-start()_11]] - code - src/gameplay/sleep.js
+- [[dot-start()_20]] - code - src/gameplay/sleep.js
 - [[dot-update()_4]] - code - src/gameplay/sleep.js
 - [[dot-wake()]] - code - src/gameplay/sleep.js
 - [[SleepController]] - code - src/gameplay/sleep.js
@@ -25,12 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_sleep.js]]
+- 3 edges to [[_COMMUNITY_simulation-hooks.js]]
 - 2 edges to [[_COMMUNITY_survival.js]]
-- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
+- 2 edges to [[_COMMUNITY_sleep.js]]
+- 1 edge to [[_COMMUNITY_Player.js]]
 
 ## Top bridge nodes
 - [[SleepController]] - degree 10, connects to 2 communities
 - [[dot-update()_4]] - degree 7, connects to 1 community
 - [[dot-wake()]] - degree 4, connects to 1 community
-- [[dot-start()_11]] - degree 3, connects to 1 community
+- [[dot-start()_20]] - degree 3, connects to 1 community

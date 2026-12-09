@@ -20,14 +20,14 @@ members: 87
 - [[dot-burnUp()]] - code - src/render/particles.js
 - [[dot-chip()]] - code - src/render/particles.js
 - [[dot-clear()_4]] - code - src/render/particles.js
-- [[dot-constructor()_54]] - code - src/render/particles.js
-- [[dot-constructor()_55]] - code - src/render/particles.js
-- [[dot-constructor()_56]] - code - src/render/waterfalls.js
+- [[dot-constructor()_61]] - code - src/render/particles.js
+- [[dot-constructor()_62]] - code - src/render/particles.js
+- [[dot-constructor()_63]] - code - src/render/waterfalls.js
 - [[dot-count()]] - code - src/render/particles.js
 - [[dot-curePulse()]] - code - src/render/particles.js
 - [[dot-cured()]] - code - src/render/particles.js
 - [[dot-curing()]] - code - src/render/particles.js
-- [[dot-dispose()_1]] - code - src/render/particles.js
+- [[dot-dispose()_3]] - code - src/render/particles.js
 - [[dot-dust()]] - code - src/render/particles.js
 - [[dot-ember()]] - code - src/render/particles.js
 - [[dot-emerge()]] - code - src/render/particles.js
@@ -68,18 +68,18 @@ members: 87
 - [[dot-saddle()]] - code - src/render/particles.js
 - [[dot-smoke()]] - code - src/render/particles.js
 - [[dot-spark()]] - code - src/render/particles.js
-- [[dot-spawn()_2]] - code - src/render/particles.js
+- [[dot-spawn()_1]] - code - src/render/particles.js
 - [[dot-spawnLaid()]] - code - src/render/particles.js
-- [[dot-splash()]] - code - src/render/particles.js
+- [[dot-splash()_1]] - code - src/render/particles.js
 - [[dot-sporeBurst()]] - code - src/render/particles.js
 - [[dot-talisman()]] - code - src/render/particles.js
 - [[dot-tradeDone()]] - code - src/render/particles.js
 - [[dot-tradeLevelUp()]] - code - src/render/particles.js
 - [[dot-traderArrive()]] - code - src/render/particles.js
 - [[dot-traderVanish()]] - code - src/render/particles.js
-- [[dot-update()_9]] - code - src/render/particles.js
-- [[dot-update()_10]] - code - src/render/particles.js
-- [[dot-update()_11]] - code - src/render/waterfalls.js
+- [[dot-update()_11]] - code - src/render/particles.js
+- [[dot-update()_12]] - code - src/render/particles.js
+- [[dot-update()_13]] - code - src/render/waterfalls.js
 - [[dot-zombified()]] - code - src/render/particles.js
 - [[dot-zombifying()]] - code - src/render/particles.js
 - [[DEFAULT_CAPACITY]] - code - src/render/particles.js
@@ -106,14 +106,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_audio.test.js]]
 - 6 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_blockIndex]]
-- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_chestAnimations.js]]
+- 2 edges to [[_COMMUNITY_constants.js]]
+- 1 edge to [[_COMMUNITY_BLOCK]]
 - 1 edge to [[_COMMUNITY_entity.test.js]]
 - 1 edge to [[_COMMUNITY_blocks.js]]
 
 ## Top bridge nodes
-- [[particles.js]] - degree 17, connects to 5 communities
+- [[particles.js]] - degree 18, connects to 6 communities
+- [[FLAG]] - degree 5, connects to 3 communities
 - [[ParticleSystem]] - degree 70, connects to 2 communities
 - [[WaterfallFX]] - degree 9, connects to 2 communities
 - [[waterfalls.js]] - degree 7, connects to 2 communities
-- [[FLAG]] - degree 4, connects to 2 communities

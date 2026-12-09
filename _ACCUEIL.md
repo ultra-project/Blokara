@@ -7,191 +7,174 @@ Les notes `_COMMUNITY_…` listent les membres de chaque ensemble ; `graph.canva
 # Graph Report - Blokara  (2026-12-09)
 
 ## Corpus Check
-- 264 files · ~525,747 words
+- 266 files · ~537,661 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
 ## Summary
-- 3847 nodes · 10876 edges · 154 communities (114 shown, 40 thin omitted)
-- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 548 edges (avg confidence: 0.85)
+- 3917 nodes · 11085 edges · 137 communities (109 shown, 28 thin omitted)
+- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 552 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7ee1f000`
+- Built from commit: `4d50b888`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- elise-entities.test.js
-- blockIndex
-- ParticleSystem
-- EntityManager
-- items/icons.js
-- withState
-- simulation-hooks.js
-- synth.js
-- audio.test.js
-- Keybinds
-- EntityManager.js
-- mesher.js
-- main.js
-- voltite.js
 - Mob.js
-- NetherGenerator
+- BLOCK
+- EntityManager.js
+- elise-entities.test.js
+- ParticleSystem
+- audio.test.js
+- main.js
+- EntityManager
+- mesher.js
+- constants.js
+- synth.js
 - crafting.js
-- portalOpening.js
-- BLOCK_DEFS
-- BlockReader
+- blockIndex
+- voltite.js
 - Player.js
+- TerrainGenerator.js
+- portalOpening.js
+- entity.test.js
 - Mob
-- InventoryScreen
+- BlockReader
+- items/icons.js
+- Vehicle.js
+- enchanting.js
+- citadelle.js
 - models.js
+- t
 - blocks-behaviors.js
 - voltite-machines.js
 - trees.js
+- Blokara
 - mobilier.js
-- Menus.js
-- dynamite.test.js
-- nature.test.js
-- blockAnimations.test.js
-- offline.js
-- entity.test.js
-- behaviors.js
 - structures/index.js
+- offline.js
+- simulation-hooks.js
+- Hud.js
+- InventoryScreen
+- hash2D
+- asie.test.js
+- EliseGenerator.js
 - rgb
+- getItem
 - Simulation
 - pages.yml
-- music.js
-- Vehicle.js
-- vnoise
-- throwables.test.js
+- keybinds.js
+- Menus.js
+- blocs.test.js
 - EliseGenerator
-- PlayerView.js
-- LightEngine
-- steps
-- PlayerView
-- Hud.js
-- World
-- attelage.test.js
-- fire.js
-- commerce.js
-- t
-- nether/index.js
-- mulberry32
-- Blokara
-- objets-lot5.test.js
+- music.js
+- vnoise
 - blocks.js
-- EliseGenerator.js
 - Player
-- Chunk
+- simulation.test.js
+- steps
+- fire.js
+- chestAnimations.js
+- commerce.js
+- PlayerView
+- NetherGenerator
+- commands.js
 - EliseCity.js
-- fonctionnels.js
-- Fireball
-- mul
 - ItemPreview.js
-- fishing.js
-- weaponAnim.js
-- Quality.js
-- package.json
-- Goal
-- InventoryScreen.js
-- blocs.js
-- getItem
-- stations.js
+- fonctionnels.js
+- PlayerView.js
+- TerrainGenerator
+- sacs-livres.test.js
 - portal.js
-- transport.test.js
+- LightEngine
+- ChestAnimations
+- weaponAnim.js
+- BlockAnimations
+- mul
+- fishing.js
+- Quality.js
+- Options.js
+- attelage.test.js
+- Inventory
+- heldItem.js
+- useBlock
+- package.json
+- Fireball
+- itemName
+- spritePixels
+- headPainter
+- attelage.js
+- morts-vivants.js
 - Vitals
 - TerrainMaterial.js
-- buildGoals
-- headPainter
-- events.js
-- enchanting.js
-- morts-vivants.js
 - DayCycle.js
-- BLOCK
 - pyramid.js
-- HoverGoal
-- harness.js
-- sleep.js
-- village.js
-- commands.js
-- WorldStorage
-- asie.js
-- citadelle.js
-- FugitiveGoal
-- faune.js
-- heldItem.js
-- surroundings.js
-- retintAll
-- .damage
-- steps
-- Experience
-- isLiquid
-- WorldMap
-- potions.js
-- bowModel.js
-- BookScreen
-- elise-ville.test.js
-- LucineGoal
-- specials.js
-- survival.js
-- .step
-- ItemPreview
-- SkyClock.js
-- WorkerPool
 - AvoidPlayerGoal
+- BookScreen
+- Experience
+- blockDecor.js
+- asie.js
+- village.js
+- ChunkWriter
+- harness.js
+- ChaseGoal
+- faune.js
+- survival.js
+- Keybinds
+- retintAll
+- WorldStorage
+- steps
+- Throwables
+- WorldMap
+- NetherGenerator.js
+- .constructor
+- bowModel.js
+- blockAnimations.js
+- NetherStructures
+- ItemPreview
 - FlyGoal
 - GoHomeGoal
 - ItemEntity
-- XpOrbs
+- sleep.js
 - PostFX
-- Chat
 - Minimap
-- SignEditor
+- WorkerPool
 - EatGrassGoal
 - FollowOwnerGoal
 - FollowPartnerGoal
-- GhastGoal
-- SwoopGoal
 - LookAtPlayerGoal
 - TemptGoal
 - Atlas
-- BlockEntities
 - SleepController
-- .constructor
-- BreedGoal
-- IdleLookGoal
-- PanicGoal
-- StriderGoal
-- WanderGoal
-- Preparation
-- FollowParentGoal
-- SeekShadeGoal
 - Sheet
 - momie
+- .updateTarget
 - Stats
+- player.test.js
 - CLAUDE.md
 - graphify-hook.sh
-- SurvivalHud
 - graphify-session.sh
+- noise.js
 
 ## God Nodes (most connected - your core abstractions)
 1. `EntityManager` - 114 edges
 2. `rgb()` - 109 edges
-3. `withState()` - 100 edges
+3. `withState()` - 101 edges
 4. `getItem()` - 89 edges
-5. `BLOCK` - 87 edges
-6. `BLOCK_DEFS` - 84 edges
+5. `BLOCK` - 88 edges
+6. `BLOCK_DEFS` - 86 edges
 7. `vnoise()` - 76 edges
 8. `blockIndex()` - 74 edges
 9. `ParticleSystem` - 70 edges
 10. `Player` - 61 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Faune marine` --references--> `StingGoal`  [INFERRED]
-  README.md → src/entity/ai-inventees.js
 - `Dragons` --references--> `dragonModel()`  [INFERRED]
   README.md → src/entity/models.js
+- `Faune marine` --references--> `StingGoal`  [INFERRED]
+  README.md → src/entity/ai-inventees.js
 - `Faune réelle` --references--> `quadAnimal()`  [INFERRED]
   README.md → src/entity/models.js
 - `Élise : des raisons d'y aller` --references--> `FugitiveGoal`  [INFERRED]
@@ -202,483 +185,463 @@ Les notes `_COMMUNITY_…` listent les membres de chaque ensemble ; `graph.canva
 ## Import Cycles
 - None detected.
 
-## Communities (154 total, 40 thin omitted)
+## Communities (137 total, 28 thin omitted)
 
-### Community 0 - "elise-entities.test.js"
+### Community 0 - "Mob.js"
+Cohesion: 0.02
+Nodes (57): Faune marine, Faune réelle, airBox(), BarterGoal, BreedGoal, CounselGoal, floorBelow(), FollowParentGoal (+49 more)
+
+### Community 1 - "BLOCK"
+Cohesion: 0.05
+Nodes (61): events, listeners, CONTAINER_TYPES, findRecipe(), byKey, byKind, DEATH_SAVERS, registerItemUse() (+53 more)
+
+### Community 2 - "EntityManager.js"
 Cohesion: 0.04
-Nodes (69): disposeGear(), BARTER, COUNSEL, LOOT, rollLoot(), animateModel(), buildModel(), disposeModel() (+61 more)
+Nodes (73): findGround(), AMBIENT_CAP, BAT_MAX_Y, biomeSpawns(), canSpawnBatAt(), canSpawnEliseAt(), canSpawnHostileAt(), canSpawnInWaterAt() (+65 more)
 
-### Community 1 - "blockIndex"
+### Community 3 - "elise-entities.test.js"
 Cohesion: 0.04
-Nodes (72): blockIndex(), B, BIOME_NAMES_FR, BIOMES, AMETHYST, BERRY_BIOMES, CAVE_ROCK, CLOVER_BIOMES (+64 more)
+Nodes (70): BARTER, COUNSEL, LOOT, rollLoot(), VERDICT, animateModel(), buildModel(), disposeModel() (+62 more)
 
-### Community 2 - "ParticleSystem"
+### Community 4 - "ParticleSystem"
 Cohesion: 0.07
 Nodes (11): bindParticleEvents(), DEFAULT_CAPACITY, FLAG, hexRgb(), mobMid(), ParticlePool, ParticleSystem, rnd() (+3 more)
 
-### Community 3 - "EntityManager"
-Cohesion: 0.05
-Nodes (14): findGround(), directionText(), EntityManager, rollBarter(), rollCounsel(), rollVerdict(), canSpawnBatAt(), chunkRoll() (+6 more)
-
-### Community 4 - "items/icons.js"
-Cohesion: 0.05
-Nodes (70): MASKS_OBJETS, SHERD_MOTIFS, BARK, blades(), blockFacePixels(), blockPixel(), cache, cropSprite() (+62 more)
-
-### Community 5 - "withState"
-Cohesion: 0.06
-Nodes (44): CONTAINER_TYPES, findRecipe(), trim(), cauldronUse(), nav, blockDef(), CATEGORIES, FUNCTIONAL (+36 more)
-
-### Community 6 - "simulation-hooks.js"
+### Community 5 - "audio.test.js"
 Cohesion: 0.04
-Nodes (65): blockDrops(), addCompost(), CAN_CAPACITY, COMPOST_FULL, COMPOST_READY, compostChance(), WATER_GROW_CHANCE, BAMBOO_SOILS (+57 more)
+Nodes (33): AudioEngine, buildOutputChain(), DEFAULT_BURST, HEARING_DISTANCE, NO_PARAMS, softClipCurve(), initAudioAndParticles(), safeLocalStorage() (+25 more)
 
-### Community 7 - "synth.js"
-Cohesion: 0.14
-Nodes (70): bindSoundEvents(), BLOCK_BURST, EXPLOSION_BURST, ONCE, P, PICKUP_BURST, ACTIONS, blockSound() (+62 more)
-
-### Community 8 - "audio.test.js"
-Cohesion: 0.05
-Nodes (25): AudioEngine, buildOutputChain(), DEFAULT_BURST, HEARING_DISTANCE, NO_PARAMS, softClipCurve(), initAudioAndParticles(), safeLocalStorage() (+17 more)
-
-### Community 9 - "Keybinds"
-Cohesion: 0.05
-Nodes (23): lang, ACTIONS, BY_ID, defaultBindings(), Keybinds, keybinds, load(), NAMES (+15 more)
-
-### Community 10 - "EntityManager.js"
-Cohesion: 0.06
-Nodes (57): rayBox(), AMBIENT_CAP, BAT_MAX_Y, biomeSpawns(), canSpawnEliseAt(), canSpawnHostileAt(), canSpawnInWaterAt(), canSpawnNetherAt() (+49 more)
-
-### Community 11 - "mesher.js"
-Cohesion: 0.05
-Nodes (62): rot(), PATTERN, AO_LEVELS, aoTmp, at(), AXIS, B(), BLOCK_BY_KEY_NUM (+54 more)
-
-### Community 12 - "main.js"
+### Community 6 - "main.js"
 Cohesion: 0.03
-Nodes (59): BIOME_NAMES, blockAnims, blockDecor, blockEntities, bookScreen, camera, chat, clock (+51 more)
+Nodes (69): BIOME_NAMES, blockAnims, blockDecor, blockEntities, bookScreen, camera, chat, chestAnims (+61 more)
+
+### Community 7 - "EntityManager"
+Cohesion: 0.04
+Nodes (17): directionText(), EntityManager, rayBox(), rollBarter(), rollCounsel(), rollVerdict(), run(), makeManager() (+9 more)
+
+### Community 8 - "mesher.js"
+Cohesion: 0.04
+Nodes (74): rot(), terrainGeometry(), meshOne(), PATTERN, AO_LEVELS, aoTmp, at(), AXIS (+66 more)
+
+### Community 9 - "constants.js"
+Cohesion: 0.06
+Nodes (56): createWaterMaterial(), CANOPY, canPreview(), PREVIEW_BLOCKS, previewPixels(), AIR_COLOR, chunkPixels(), columnColor() (+48 more)
+
+### Community 10 - "synth.js"
+Cohesion: 0.14
+Nodes (72): bindSoundEvents(), BLOCK_BURST, EXPLOSION_BURST, ONCE, P, PICKUP_BURST, ACTIONS, blockSound() (+64 more)
+
+### Community 11 - "crafting.js"
+Cohesion: 0.04
+Nodes (23): CONTAINER_KEYS, CONTAINER_SIZE, FURNACE_KINDS, SHARED, syncFurnaceLit(), tickFurnace(), blockDrops(), breakTime() (+15 more)
+
+### Community 12 - "blockIndex"
+Cohesion: 0.09
+Nodes (22): BlockEntities, setMachineBlockEntities(), bindBlockAnimations(), Chunk, blockIndex(), computeChunkLight(), equalBytes(), World (+14 more)
 
 ### Community 13 - "voltite.js"
 Cohesion: 0.08
-Nodes (58): AROUND, attachSide(), boxesOf(), breakWithDrops(), BUTTON_TICKS, BUTTONS, buttonTicks(), clip() (+50 more)
+Nodes (56): AROUND, attachSide(), boxesOf(), breakWithDrops(), BUTTON_TICKS, BUTTONS, buttonTicks(), clip() (+48 more)
 
-### Community 14 - "Mob.js"
-Cohesion: 0.05
-Nodes (35): ChaseGoal, ExplodeGoal, floorBelow(), FUGITIVE_REST, FUGITIVE_RUN, heightOf(), LOOK, MeleeGoal (+27 more)
+### Community 14 - "Player.js"
+Cohesion: 0.06
+Nodes (47): armorEnchantReduction(), bonusDamage(), enchantLevel(), fortuneDrops(), miningMultiplier(), addCompost(), CAN_CAPACITY, COMPOST_FULL (+39 more)
 
-### Community 15 - "NetherGenerator"
+### Community 15 - "TerrainGenerator.js"
+Cohesion: 0.06
+Nodes (40): berryHarvest(), findSquare(), growSapling(), hasRoom(), SAPLINGS, SOILS, registerRandomTick(), sameBase() (+32 more)
+
+### Community 16 - "portalOpening.js"
+Cohesion: 0.10
+Nodes (21): portalFlameSound(), portalOpenSound(), setPortalOpener(), clamp01(), easeOutBack(), ELISE_TIMES, FOURNAISE_TIMES, frameBasis() (+13 more)
+
+### Community 17 - "entity.test.js"
+Cohesion: 0.06
+Nodes (34): three, aimArrow(), ARROW_GRAVITY, ARROW_SPEED, FORWARD, TIP_GEO, hit, TICK (+26 more)
+
+### Community 18 - "Mob"
 Cohesion: 0.07
-Nodes (7): bilerp(), NetherGenerator, SimplexNoise, ChunkWriter, Structures, NetherStructures, chunk()
-
-### Community 16 - "crafting.js"
-Cohesion: 0.04
-Nodes (19): VERDICT, SHEEP_COLORS, harvestDrops(), isShearable(), loot, TIER_LEVEL, ENCHANTMENTS, useItem() (+11 more)
-
-### Community 17 - "portalOpening.js"
-Cohesion: 0.10
-Nodes (21): portalOpenSound(), openFrame(), setPortalOpener(), clamp01(), easeOutBack(), ELISE_TIMES, FOURNAISE_TIMES, frameBasis() (+13 more)
-
-### Community 18 - "BLOCK_DEFS"
-Cohesion: 0.10
-Nodes (35): CANOPY, canPreview(), PREVIEW_BLOCKS, previewPixels(), AIR_COLOR, chunkPixels(), columnColor(), MINIMAP_SIZES (+27 more)
+Nodes (3): GoalSelector, saddleTop(), Mob
 
 ### Community 19 - "BlockReader"
 Cohesion: 0.07
 Nodes (16): BlockReader, Effects, SHAPES, texture(), textures, cubeDir(), ExplosionFX, FIRE_RAMP (+8 more)
 
-### Community 20 - "Player.js"
+### Community 20 - "items/icons.js"
+Cohesion: 0.08
+Nodes (45): MASKS_OBJETS, SHERD_MOTIFS, BARK, blockFacePixels(), blockPixel(), cache, CHEST_KINDS(), chestPixel() (+37 more)
+
+### Community 21 - "Vehicle.js"
 Cohesion: 0.07
-Nodes (33): CONTAINER_KEYS, CONTAINER_SIZE, FURNACE_KINDS, SHARED, syncFurnaceLit(), tickFurnace(), runCommand(), breakTime() (+25 more)
+Nodes (10): Body, PrimedDynamite, BOAT_SPEED, BOAT_TURN, CART_MAX, CART_PUSH, RAIL_DIRS, railExits() (+2 more)
 
-### Community 22 - "InventoryScreen"
-Cohesion: 0.12
-Nodes (9): fuelValue(), countBookshelves(), fitsSlot(), icon(), InventoryScreen, loadList(), same(), saveList() (+1 more)
+### Community 22 - "enchanting.js"
+Cohesion: 0.10
+Nodes (34): matches(), shapedMatch(), applicableEnchants(), applyBook(), applyOffer(), bookCost(), compatible(), countBookshelves() (+26 more)
 
-### Community 23 - "models.js"
+### Community 23 - "citadelle.js"
+Cohesion: 0.15
+Nodes (34): BASTION_EXTENT, BASTION_REGION, column(), wallBlock(), balcony(), blazeRoom(), boxOf(), bridge() (+26 more)
+
+### Community 24 - "models.js"
 Cohesion: 0.07
 Nodes (36): AXOLOTL_SKINS, BAO_COLORS, BOAT_WOODS, BUTTERFLY_WINGS, cache, CAT_COATS, CHICKEN_PAL, cochon() (+28 more)
 
-### Community 24 - "blocks-behaviors.js"
+### Community 25 - "t"
 Cohesion: 0.09
-Nodes (32): connectedState(), CONNECTING, currentPlayer(), def(), freeAt(), HANGING, isAir(), NEIGHBORS (+24 more)
+Nodes (17): NAME_CHARS, LEVEL_KEYS, blockName(), lang, LANGS, nav, t(), debugLines() (+9 more)
 
-### Community 25 - "voltite-machines.js"
+### Community 26 - "blocks-behaviors.js"
+Cohesion: 0.09
+Nodes (32): boxesOf(), connectedState(), CONNECTING, currentPlayer(), def(), freeAt(), HANGING, isAir() (+24 more)
+
+### Community 27 - "voltite-machines.js"
 Cohesion: 0.08
-Nodes (33): addToCampfire(), axisOf(), blockEntities(), bulbTick(), comparatorOutput(), containerAt(), def(), dispense() (+25 more)
+Nodes (33): addToCampfire(), axisOf(), blockEntities(), comparatorOutput(), containerAt(), def(), dispense(), DISPENSE_ACTIONS (+25 more)
 
-### Community 26 - "trees.js"
+### Community 28 - "trees.js"
 Cohesion: 0.14
 Nodes (36): acacia(), acajou(), acajouGeant(), beeNest(), blob(), bouleau(), buisson(), cerisier() (+28 more)
 
-### Community 27 - "mobilier.js"
+### Community 29 - "Blokara"
+Cohesion: 0.06
+Nodes (24): Architecture, Blocs génériques, Blocs inventés, Blokara, Carrières et puits de mine, Contenu « nature », Contrôles (§7.1), Créatures inventées (+16 more)
+
+### Community 30 - "mobilier.js"
 Cohesion: 0.08
-Nodes (29): boxesOf(), lookFacing(), boxes(), consume(), def(), drop(), face6(), held() (+21 more)
+Nodes (28): lookFacing(), boxes(), consume(), def(), drop(), face6(), held(), paintingMotif() (+20 more)
 
-### Community 28 - "Menus.js"
-Cohesion: 0.09
-Nodes (24): frame(), openWorld(), quitToTitle(), save(), showPause(), travel(), updateFog(), updateNightVision() (+16 more)
-
-### Community 29 - "dynamite.test.js"
-Cohesion: 0.07
-Nodes (18): carryItems(), CHAIN_FUSE, DYNAMITE_FUSE, DYNAMITE_POWER, FLASH_GEO, fuseLook(), PrimedDynamite, run() (+10 more)
-
-### Community 30 - "nature.test.js"
-Cohesion: 0.09
-Nodes (25): berryHarvest(), findSquare(), growSapling(), hasRoom(), SAPLINGS, SOILS, registerRandomTick(), sameBase() (+17 more)
-
-### Community 31 - "blockAnimations.test.js"
-Cohesion: 0.12
-Nodes (14): animatable(), bindBlockAnimations(), BlockAnimations, BREAK_TIME, easeOutBack(), FALL_STEP, key(), LAND_TIME (+6 more)
+### Community 31 - "structures/index.js"
+Cohesion: 0.13
+Nodes (32): mulberry32(), int(), regionSeed(), KINDS, recorded, STRUCTURE_CHESTS, SURFACE_KINDS, planBastion() (+24 more)
 
 ### Community 32 - "offline.js"
 Cohesion: 0.12
-Nodes (27): Ambience, BIG_FIRE, birdSong(), bubblesSound(), caveWhisper(), cricketSound(), dripSound(), fireSound() (+19 more)
+Nodes (28): Ambience, BIG_FIRE, birdSong(), bubblesSound(), caveWhisper(), cricketSound(), dripSound(), fireSound() (+20 more)
 
-### Community 33 - "entity.test.js"
+### Community 33 - "simulation-hooks.js"
+Cohesion: 0.08
+Nodes (30): BAMBOO_SOILS, bambooCanStay(), CACTUS_SOILS, cactusCanStay(), CANE_SOILS, caneCanStay(), canSleepAt(), context (+22 more)
+
+### Community 34 - "Hud.js"
 Cohesion: 0.09
-Nodes (23): three, ARROW_GRAVITY, ARROW_SPEED, FORWARD, TIP_GEO, SOLID, hit, TICK (+15 more)
+Nodes (16): MAX_AIR, MAX_HEALTH, MAX_HUNGER, bar(), CARDINALS, headingOf(), Hud, ICONS (+8 more)
 
-### Community 34 - "behaviors.js"
+### Community 35 - "InventoryScreen"
+Cohesion: 0.15
+Nodes (4): InventoryScreen, loadList(), saveList(), stackSig()
+
+### Community 36 - "hash2D"
 Cohesion: 0.09
-Nodes (25): waterArea(), blockBroken(), breaks, collisionBoxes(), collisionCache, hasRandomTick(), lookup(), neighbors (+17 more)
+Nodes (30): AMETHYST, BERRY_BIOMES, CAVE_ROCK, CLOVER_BIOMES, CORALS, DEAD_PLANTS, decorateCaves(), decorateDeep() (+22 more)
 
-### Community 35 - "structures/index.js"
-Cohesion: 0.09
-Nodes (23): SEA_LEVEL, KINDS, LOOT_TABLES, recorded, STRUCTURE_CHESTS, SURFACE_KINDS, QUARRY_EXTENT, QUARRY_REGION (+15 more)
+### Community 37 - "asie.test.js"
+Cohesion: 0.08
+Nodes (22): BLOCK_STYLE, PATTERNS, LOOT_TABLES, at(), cache, census(), chunk(), g (+14 more)
 
-### Community 36 - "rgb"
+### Community 38 - "EliseGenerator.js"
+Cohesion: 0.08
+Nodes (29): ELISE_SPAWNS, CELL, DISTRICT_BIOME, DISTRICTS, ROAD, ALL_CELLS, ARCHIVE_CHESTS, ARCHIVE_FLOOR (+21 more)
+
+### Community 39 - "rgb"
 Cohesion: 0.11
 Nodes (32): abeille(), ane(), axolotl(), cerf(), chat(), chauve_souris(), chevre(), dauphin() (+24 more)
 
-### Community 37 - "Simulation"
+### Community 40 - "getItem"
+Cohesion: 0.10
+Nodes (25): takeFurnaceXp(), BREW_SECONDS, BREWING, brewResult(), canBrew(), DRINK_TIME, EFFECT_INFO, FUEL_BREWS (+17 more)
+
+### Community 41 - "Simulation"
 Cohesion: 0.13
 Nodes (3): blocked(), posKey(), Simulation
 
-### Community 38 - "pages.yml"
+### Community 42 - "pages.yml"
 Cohesion: 0.07
 Nodes (30): runs-on, steps, concurrency, cancel-in-progress, group, environment, needs, runs-on (+22 more)
 
-### Community 39 - "music.js"
+### Community 43 - "keybinds.js"
+Cohesion: 0.12
+Nodes (12): ACTIONS, BY_ID, defaultBindings(), keybinds, load(), NAMES, RESERVED, createRoot() (+4 more)
+
+### Community 44 - "Menus.js"
+Cohesion: 0.13
+Nodes (19): showPause(), clockText(), decorate(), icon(), UI_ICONS, ago(), controlsHtml(), creditsHtml() (+11 more)
+
+### Community 45 - "blocs.test.js"
+Cohesion: 0.10
+Nodes (24): currentWorld(), absorbWater(), axeResult(), chainBox(), COPPER_AGE_CHANCE, def(), isWater(), N6 (+16 more)
+
+### Community 46 - "EliseGenerator"
+Cohesion: 0.12
+Nodes (7): EliseGenerator, hash3(), textPixel(), textWidth(), get(), plotsOf(), topY()
+
+### Community 47 - "music.js"
 Cohesion: 0.13
 Nodes (22): bell(), composePiece(), createMusicBus(), drone(), FIRST_DELAY, LENGTHS, midiToFreq(), MOODS (+14 more)
 
-### Community 40 - "Vehicle.js"
-Cohesion: 0.09
-Nodes (10): IS_WATER, Body, BOAT_SPEED, BOAT_TURN, CART_MAX, CART_PUSH, RAIL_DIRS, railExits() (+2 more)
-
-### Community 41 - "vnoise"
+### Community 48 - "vnoise"
 Cohesion: 0.10
 Nodes (29): arpenteur(), baleine(), baudroie(), beluga(), biped(), bonhomme_givre(), boule_feu(), calmar() (+21 more)
 
-### Community 42 - "throwables.test.js"
+### Community 49 - "blocks.js"
+Cohesion: 0.14
+Nodes (19): cauldronUse(), decode(), rleDecode(), rleDecode8(), rleEncode(), decodeChunk(), encodeChunk(), BASE_PATTERNS (+11 more)
+
+### Community 50 - "Player"
 Cohesion: 0.11
-Nodes (16): INGREDIENTS, BURST_SHAPES, CLOUD_RADIUS, CLOUD_SECONDS, FIREWORK_PALETTES, launchHeld(), POTION_GRAVITY, POTION_SPEED (+8 more)
+Nodes (3): jumpFactor(), speedFactor(), Player
 
-### Community 43 - "EliseGenerator"
-Cohesion: 0.13
-Nodes (5): EliseGenerator, hash3(), textPixel(), textWidth(), plotsOf()
+### Community 51 - "simulation.test.js"
+Cohesion: 0.09
+Nodes (23): CROPS, dropsOf(), isMature(), matureBonus(), setSimulationContext(), BLOCKED, DEFAULT_SIM_DISTANCE, DX (+15 more)
 
-### Community 44 - "PlayerView.js"
-Cohesion: 0.08
-Nodes (26): BOW_FULL, CROSSBOW_LOAD, ARMOR_SLOTS, applyArmor(), grainTexture(), PIECES, tintArmor(), _a (+18 more)
-
-### Community 45 - "LightEngine"
-Cohesion: 0.12
-Nodes (7): LightEngine, MiniWorld, stone(), tunnelWorld(), makeField(), place(), place()
-
-### Community 46 - "steps"
+### Community 52 - "steps"
 Cohesion: 0.07
 Nodes (25): concurrency, cancel-in-progress, group, REMOTE, jobs, vault, name, on (+17 more)
 
-### Community 47 - "PlayerView"
-Cohesion: 0.14
-Nodes (8): tintHeldItem(), ease(), PlayerView, smooth(), drawCurve(), holdTremble(), releaseFollow(), stringVibration()
-
-### Community 48 - "Hud.js"
-Cohesion: 0.11
-Nodes (9): MAX_AIR, MAX_HEALTH, MAX_HUNGER, bar(), CARDINALS, headingOf(), Hud, ICONS (+1 more)
-
-### Community 49 - "World"
+### Community 53 - "fire.js"
 Cohesion: 0.15
-Nodes (3): isSolid(), equalBytes(), World
+Nodes (23): canSurvive(), AGES, agesOf(), catchAt(), consume(), def(), ETERNAL, FIRE_MAX_AGE (+15 more)
 
-### Community 50 - "attelage.test.js"
-Cohesion: 0.14
-Nodes (19): canSaddle(), canLeash(), collarPoint(), consume(), creative(), drop(), holderPoint(), LEASH_BREAK (+11 more)
+### Community 54 - "chestAnimations.js"
+Cohesion: 0.11
+Nodes (23): getTerrainMaterial(), _axis, BARREL_GLOW, bindChestAnimations(), buffer(), CHEST_DISTANCE, CLOSE_SPRING, DIR (+15 more)
 
-### Community 51 - "fire.js"
-Cohesion: 0.16
-Nodes (22): canSurvive(), AGES, agesOf(), catchAt(), consume(), def(), ETERNAL, FIRE_MAX_AGE (+14 more)
-
-### Community 52 - "commerce.js"
+### Community 55 - "commerce.js"
 Cohesion: 0.13
 Nodes (23): canAfford(), canTrade(), doTrade(), JOB_TRADES, LEVEL_XP, levelOf(), offersFor(), pickN() (+15 more)
 
-### Community 53 - "t"
-Cohesion: 0.13
-Nodes (11): NAME_CHARS, LEVEL_KEYS, blockName(), t(), debugLines(), NameTagEditor, LEVEL_NAMES, parchmentTexture() (+3 more)
-
-### Community 54 - "nether/index.js"
+### Community 56 - "PlayerView"
 Cohesion: 0.16
-Nodes (20): GRAD3, BASTION_EXTENT, BASTION_REGION, column(), wallBlock(), CITADELLE_EXTENT, CITADELLE_REGION, cellHash() (+12 more)
+Nodes (8): ease(), isRummaged(), PlayerView, rummageGrab(), smooth(), drawCurve(), releaseFollow(), stringVibration()
 
-### Community 55 - "mulberry32"
-Cohesion: 0.16
-Nodes (23): mulberry32(), int(), regionSeed(), planBastion(), nearVillage(), planQuarry(), planShaft(), siteOk() (+15 more)
-
-### Community 56 - "Blokara"
-Cohesion: 0.08
-Nodes (23): Architecture, Blocs génériques, Blocs inventés, Blokara, Carrières et puits de mine, Contenu « nature », Contrôles (§7.1), Créatures inventées (+15 more)
-
-### Community 57 - "objets-lot5.test.js"
-Cohesion: 0.13
-Nodes (14): byKey, byKind, DEATH_SAVERS, lookedAtLiquid(), registerItemUse(), ARCHEO, ARCHEO_ITEMS, archeoPick() (+6 more)
-
-### Community 58 - "blocks.js"
+### Community 57 - "NetherGenerator"
 Cohesion: 0.17
-Nodes (14): decode(), rleDecode(), rleDecode8(), rleEncode(), decodeChunk(), encodeChunk(), BASE_PATTERNS, BLOCK_BY_KEY (+6 more)
+Nodes (3): bilerp(), NetherGenerator, chunk()
 
-### Community 59 - "EliseGenerator.js"
-Cohesion: 0.09
-Nodes (21): WALK, ALL_CELLS, ARCHIVE_CHESTS, ARCHIVE_FLOOR, centroid, COURT_CHEST, distToLine(), DOOR (+13 more)
-
-### Community 61 - "Chunk"
-Cohesion: 0.20
-Nodes (14): setMachineBlockEntities(), Chunk, makeMesh(), computeChunkLight(), floodLocal(), makeWorld(), flatWorld(), makeWorld() (+6 more)
-
-### Community 62 - "EliseCity.js"
-Cohesion: 0.16
-Nodes (22): AWNINGS, blockColumn(), boxColumn(), courtyard(), districtOf(), FACADES, floorDiv(), FLOWERS (+14 more)
-
-### Community 63 - "fonctionnels.js"
+### Community 58 - "commands.js"
 Cohesion: 0.11
-Nodes (13): currentWorld(), BOOKSHELF_SLOTS, CAMPFIRE_COOK_TICKS, def(), drop(), held(), heldItem(), isCampfire() (+5 more)
+Nodes (15): ALIASES, CommandError, COMMANDS, coord(), DIFF_ALIASES, DIFFICULTIES, findItem(), LOCATE (+7 more)
 
-### Community 64 - "Fireball"
+### Community 59 - "EliseCity.js"
+Cohesion: 0.15
+Nodes (23): AWNINGS, blockColumn(), boxColumn(), courtyard(), districtOf(), FACADES, floorDiv(), FLOWERS (+15 more)
+
+### Community 60 - "ItemPreview.js"
+Cohesion: 0.18
+Nodes (13): ALL_TYPES, applyArmor(), buildHeldItem(), disposeHeldItem(), placeInHand(), guardShaders(), keep, lightStamp() (+5 more)
+
+### Community 61 - "fonctionnels.js"
+Cohesion: 0.11
+Nodes (11): BOOKSHELF_SLOTS, CAMPFIRE_COOK_TICKS, def(), drop(), held(), heldItem(), isCampfire(), SOFT (+3 more)
+
+### Community 62 - "PlayerView.js"
+Cohesion: 0.09
+Nodes (22): grainTexture(), PIECES, tintArmor(), _a, _b, BOW3_AIM_Q, BOW3_REST_Q, _c (+14 more)
+
+### Community 63 - "TerrainGenerator"
 Cohesion: 0.12
-Nodes (4): aimArrow(), Arrow, aimFireball(), Fireball
+Nodes (6): SimplexNoise, smooth(), spline(), TerrainGenerator, generator(), chunk()
 
-### Community 65 - "mul"
+### Community 64 - "sacs-livres.test.js"
+Cohesion: 0.20
+Nodes (16): BOOK_PAGES, cleanPages(), saveDraft(), signBook(), BUNDLE_CAPACITY, bundleFill(), bundleWeight(), insertInto() (+8 more)
+
+### Community 65 - "portal.js"
+Cohesion: 0.16
+Nodes (20): buildPortal(), buildPortalInner(), fillFrame(), findFrame(), findNearbyPortal(), findPortalSite(), isAnyPortal(), isFillable() (+12 more)
+
+### Community 66 - "LightEngine"
+Cohesion: 0.16
+Nodes (4): LightEngine, MiniWorld, stone(), tunnelWorld()
+
+### Community 67 - "ChestAnimations"
+Cohesion: 0.16
+Nodes (4): tintHeldItem(), animatedContainer(), barrelFrame(), ChestAnimations
+
+### Community 68 - "weaponAnim.js"
+Cohesion: 0.16
+Nodes (16): CAM, COMBO_WINDOW, FP, holdTremble(), IMPACT_T, impactTime(), sampleTrack(), Spring (+8 more)
+
+### Community 69 - "BlockAnimations"
+Cohesion: 0.21
+Nodes (3): animatable(), BlockAnimations, key()
+
+### Community 70 - "mul"
 Cohesion: 0.14
 Nodes (21): bateau(), boulette_papier(), calmar_luisant(), canard(), hippocampe(), joueur(), mix(), mouton() (+13 more)
 
-### Community 66 - "ItemPreview.js"
-Cohesion: 0.19
-Nodes (11): ALL_TYPES, disposeHeldItem(), placeInHand(), guardShaders(), keep, lightStamp(), warmUp(), pixelTexture() (+3 more)
-
-### Community 67 - "fishing.js"
+### Community 71 - "fishing.js"
 Cohesion: 0.14
 Nodes (12): randomBook(), BITE_WINDOW, biteDelay(), catchCategory(), FISH, Fishing, isWaterNum(), JUNK (+4 more)
 
-### Community 68 - "weaponAnim.js"
-Cohesion: 0.17
-Nodes (15): CAM, COMBO_WINDOW, FP, IMPACT_T, impactTime(), sampleTrack(), Spring, SWING_KIND (+7 more)
-
-### Community 69 - "Quality.js"
-Cohesion: 0.19
+### Community 72 - "Quality.js"
+Cohesion: 0.18
 Nodes (13): applyQuality(), applyRenderDistance(), options, qualityLevel(), detectLevel(), levelById(), levelIndex(), pixelRatioFor() (+5 more)
 
-### Community 70 - "package.json"
+### Community 73 - "Options.js"
+Cohesion: 0.16
+Nodes (9): DEFAULT_OPTIONS, DIFFICULTIES, escapeHtml(), FORMATS, loadOptions(), Options, saveOptions(), TABS (+1 more)
+
+### Community 74 - "attelage.test.js"
+Cohesion: 0.16
+Nodes (17): canLeash(), LEASH_BREAK, arrowPayload(), arrowSlot(), BOW_FULL, BOW_MIN, bowDamage(), CROSSBOW_DAMAGE (+9 more)
+
+### Community 75 - "Inventory"
+Cohesion: 0.17
+Nodes (6): ignoresWear(), Inventory, makeManager(), fakePlayer(), selectedStack(), archer()
+
+### Community 76 - "heldItem.js"
+Cohesion: 0.14
+Nodes (18): iconBoxes(), iconCanvas(), iconMask(), isFlatBlockIcon(), MASK_PALETTE, prepareIcon(), blockGeometries(), blockGeos (+10 more)
+
+### Community 77 - "useBlock"
+Cohesion: 0.13
+Nodes (15): pointInBoxes(), useBlock(), isSolid(), st(), use(), st(), use(), keyAt() (+7 more)
+
+### Community 78 - "package.json"
 Cohesion: 0.11
 Nodes (16): dependencies, three@^0.170.0, devDependencies, vite@^6.0.0, name, private, scripts, build (+8 more)
 
-### Community 71 - "Goal"
-Cohesion: 0.11
-Nodes (3): BarterGoal, CounselGoal, Goal
-
-### Community 72 - "InventoryScreen.js"
-Cohesion: 0.23
-Nodes (15): takeFurnaceXp(), BUNDLE_CAPACITY, bundleFill(), bundleWeight(), insertInto(), isBundle(), plain(), takeOut() (+7 more)
-
-### Community 73 - "blocs.js"
-Cohesion: 0.17
-Nodes (18): absorbWater(), axeResult(), chainBox(), COPPER_AGE_CHANCE, def(), isWater(), N6, PHARE_BASE (+10 more)
-
-### Community 74 - "getItem"
-Cohesion: 0.25
+### Community 80 - "itemName"
+Cohesion: 0.22
 Nodes (11): LOOT_BLOCKS, bookItems(), craftingSteps(), droppedBy(), dropsItself(), ingredientItems(), recipesFor(), iconURL() (+3 more)
 
-### Community 75 - "stations.js"
-Cohesion: 0.19
-Nodes (17): matches(), shapedMatch(), ANVIL_WEAR, anvilResult(), cutCache, directCuts(), durability(), grindstoneResult() (+9 more)
+### Community 81 - "spritePixels"
+Cohesion: 0.33
+Nodes (12): blades(), cropSprite(), drawFlower(), drawRail(), drawVegetation(), hex(), leaf(), Px (+4 more)
 
-### Community 76 - "portal.js"
-Cohesion: 0.17
-Nodes (18): buildPortal(), buildPortalInner(), fillFrame(), findFrame(), findNearbyPortal(), findPortalSite(), isAnyPortal(), isFillable() (+10 more)
-
-### Community 77 - "transport.test.js"
-Cohesion: 0.18
-Nodes (13): arrowPayload(), arrowSlot(), BOW_MIN, bowDamage(), CROSSBOW_DAMAGE, fire(), hasArrow(), isArrow() (+5 more)
-
-### Community 78 - "Vitals"
-Cohesion: 0.16
-Nodes (3): Vitals, fakePlayer(), player()
-
-### Community 79 - "TerrainMaterial.js"
-Cohesion: 0.15
-Nodes (10): Clouds, GLSL_LIGHT, GLSL_NOISE, Sky, createSpriteAtlas(), createTerrainMaterial(), PATTERN_DEFINES, createWaterMaterial() (+2 more)
-
-### Community 80 - "buildGoals"
-Cohesion: 0.14
-Nodes (6): LurkGoal, offset(), StingGoal, SitGoal, SwimGoal, buildGoals()
-
-### Community 81 - "headPainter"
+### Community 82 - "headPainter"
 Cohesion: 0.25
 Nodes (18): agent_antiterroriste(), armPainter(), avocat(), brigand(), citoyen(), earOf(), gendarme(), greffier() (+10 more)
 
-### Community 82 - "events.js"
-Cohesion: 0.22
-Nodes (13): events, listeners, BOOK_PAGES, cleanPages(), PAGE_CHARS, saveDraft(), signBook(), TITLE_CHARS (+5 more)
-
-### Community 83 - "enchanting.js"
-Cohesion: 0.23
-Nodes (15): applicableEnchants(), applyBook(), applyOffer(), bookCost(), compatible(), describeEnchants(), enchantLabel(), enchantOffers() (+7 more)
+### Community 83 - "attelage.js"
+Cohesion: 0.19
+Nodes (13): collarPoint(), consume(), creative(), drop(), holderPoint(), LEASH_SLACK, snapLeash(), tickLeashes() (+5 more)
 
 ### Community 84 - "morts-vivants.js"
 Cohesion: 0.18
 Nodes (16): cure(), CURE_TICKS, EMERGE_TICKS, freeze(), isInfested(), releaseLepisme(), SWARM_MAX, SWARM_RADIUS (+8 more)
 
-### Community 85 - "DayCycle.js"
+### Community 86 - "TerrainMaterial.js"
+Cohesion: 0.16
+Nodes (9): Clouds, GLSL_LIGHT, GLSL_NOISE, Sky, createSpriteAtlas(), createTerrainMaterial(), PATTERN_DEFINES, SPRITE_COUNT (+1 more)
+
+### Community 87 - "DayCycle.js"
 Cohesion: 0.11
 Nodes (11): DAY_LENGTH, DayCycle, HORIZON_DAY, HORIZON_NIGHT, HORIZON_SUNSET, MOON, SUN_DAY, SUN_SUNSET (+3 more)
 
-### Community 86 - "BLOCK"
-Cohesion: 0.14
-Nodes (14): BLOCK, BIOME_POINTS, HOST, LAVA_FALL, LAVA_LEVEL, N4, NETHER_BIOME_NAMES_FR, NETHER_BIOMES (+6 more)
-
-### Community 87 - "pyramid.js"
+### Community 88 - "pyramid.js"
 Cohesion: 0.15
 Nodes (16): LOOSE, crowded(), CRYPT, desertCandidates(), desertSite(), facingBlock(), mainPiece(), interior() (+8 more)
 
-### Community 88 - "HoverGoal"
-Cohesion: 0.15
-Nodes (3): airBox(), HoverGoal, PaperGoal
-
-### Community 89 - "harness.js"
+### Community 89 - "AvoidPlayerGoal"
 Cohesion: 0.16
-Nodes (13): BOX, box(), buildLabel(), buildSaddle(), IRON, LEATHER, LEATHER_DARK, nameTexture() (+5 more)
+Nodes (3): AvoidPlayerGoal, fleeFrom(), PanicGoal
 
-### Community 90 - "sleep.js"
-Cohesion: 0.15
-Nodes (16): canSleepAt(), dayTicks(), MONSTER_RANGE, monsterNear(), nextMorning(), plantLight(), say(), useBed() (+8 more)
+### Community 90 - "BookScreen"
+Cohesion: 0.23
+Nodes (6): PAGE_CHARS, TITLE_CHARS, BookScreen, leatherTexture(), paperTexture(), rng()
 
-### Community 91 - "village.js"
+### Community 91 - "Experience"
+Cohesion: 0.20
+Nodes (6): Experience, newSeed(), ORE_XP, pointsToNext(), SMELT_XP, totalForLevel()
+
+### Community 92 - "blockDecor.js"
+Cohesion: 0.18
+Nodes (11): BlockDecor, DECOR_MODELS, frontOf(), MOTIFS, paintingCanvas(), plane(), rng(), signCanvas() (+3 more)
+
+### Community 93 - "asie.js"
 Cohesion: 0.16
-Nodes (14): TILES, torii(), door(), farm(), lamp(), planVillage(), plaza(), road() (+6 more)
+Nodes (15): bambooClump(), HANGING_LANTERN, pagoda(), planTemple(), platform(), pond(), shrine(), slab() (+7 more)
 
-### Community 92 - "commands.js"
+### Community 94 - "village.js"
+Cohesion: 0.17
+Nodes (14): torii(), door(), farm(), house(), lamp(), planVillage(), plaza(), road() (+6 more)
+
+### Community 96 - "harness.js"
+Cohesion: 0.17
+Nodes (13): BOX, box(), buildLabel(), buildSaddle(), canSaddle(), IRON, LEATHER, LEATHER_DARK (+5 more)
+
+### Community 97 - "ChaseGoal"
 Cohesion: 0.15
-Nodes (14): ALIASES, CommandError, COMMANDS, coord(), DIFF_ALIASES, DIFFICULTIES, findItem(), LOCATE (+6 more)
+Nodes (3): ChaseGoal, ExplodeGoal, RangedGoal
 
-### Community 93 - "WorldStorage"
-Cohesion: 0.19
-Nodes (6): deleteWorld(), title, done(), req(), WorldStorage, removeStats()
-
-### Community 94 - "asie.js"
-Cohesion: 0.17
-Nodes (14): bambooClump(), HANGING_LANTERN, pagoda(), planTemple(), platform(), pond(), shrine(), slab() (+6 more)
-
-### Community 95 - "citadelle.js"
-Cohesion: 0.37
-Nodes (15): balcony(), blazeRoom(), boxOf(), bridge(), covered(), crossing(), DIRS, fenceAlong() (+7 more)
-
-### Community 96 - "FugitiveGoal"
-Cohesion: 0.17
-Nodes (4): Élise : des raisons d'y aller, BossGoal, fleeFrom(), FugitiveGoal
-
-### Community 97 - "faune.js"
+### Community 98 - "faune.js"
 Cohesion: 0.19
 Nodes (13): ENTITY_TICKERS, MOB_INTERACTIONS, biomeUnder(), DIM_TICKS, FROG_COLOR, FROG_OF_CLIMATE, frogVariantFor(), metamorphose() (+5 more)
 
-### Community 98 - "heldItem.js"
+### Community 99 - "survival.js"
 Cohesion: 0.21
-Nodes (14): iconBoxes(), isFlatBlockIcon(), blockGeometries(), blockGeos, boxGeometry(), buildBlockMesh(), buildHeldItem(), buildTerrainBlock() (+6 more)
+Nodes (8): setFishing(), drinkMessage(), initSurvival(), mobXp(), oreXp(), orbTexture(), splitXp(), XpOrbs
 
-### Community 99 - "surroundings.js"
-Cohesion: 0.19
-Nodes (9): buildKindTable(), FACING_INDEX, FURNACE_KIND, furnaceInfo(), MAX_FIRES, MAX_FURNACES, MAX_LAVA_TOPS, MAX_TORCHES (+1 more)
-
-### Community 100 - "retintAll"
+### Community 101 - "retintAll"
 Cohesion: 0.23
 Nodes (14): araignee(), araignee_venimeuse(), cheval(), cheval_squelette(), cheval_zombie(), dromadaire_momie(), groinard_barbare(), lum() (+6 more)
 
-### Community 102 - "steps"
+### Community 102 - "WorldStorage"
+Cohesion: 0.23
+Nodes (4): title, done(), req(), WorldStorage
+
+### Community 103 - "steps"
 Cohesion: 0.15
 Nodes (12): jobs, tests, name, on, pull_request, run, uses, with (+4 more)
 
-### Community 103 - "Experience"
-Cohesion: 0.26
-Nodes (4): Experience, newSeed(), pointsToNext(), totalForLevel()
+### Community 104 - "Throwables"
+Cohesion: 0.27
+Nodes (3): solidAt(), Throwables, run()
 
-### Community 104 - "isLiquid"
-Cohesion: 0.26
-Nodes (4): pointInBoxes(), rayBox(), raycastVoxels(), isLiquid()
+### Community 106 - "NetherGenerator.js"
+Cohesion: 0.15
+Nodes (12): BIOME_POINTS, HOST, LAVA_FALL, LAVA_LEVEL, N4, NETHER_BIOME_NAMES_FR, NETHER_BIOMES, NETHER_CEILING (+4 more)
 
-### Community 106 - "potions.js"
-Cohesion: 0.23
-Nodes (10): BREW_SECONDS, BREWING, brewResult(), canBrew(), DRINK_TIME, EFFECT_INFO, FUEL_BREWS, isBottle() (+2 more)
-
-### Community 107 - "bowModel.js"
+### Community 109 - "bowModel.js"
 Cohesion: 0.31
 Nodes (10): box(), buildBow(), lookQuat(), placeStrand(), update(), COLORS, DRAW_LENGTH, limbPoints() (+2 more)
 
-### Community 109 - "elise-ville.test.js"
-Cohesion: 0.20
-Nodes (10): CELL, DISTRICT_BIOME, DISTRICTS, ROAD, ELISE_BIOME_NAMES_FR, GROUND, cache, gen (+2 more)
+### Community 110 - "blockAnimations.js"
+Cohesion: 0.18
+Nodes (10): BREAK_TIME, easeOutBack(), FALL_STEP, LAND_TIME, MAX_FALLING, MAX_POPS, PLACE_TIME, POP_DISTANCE (+2 more)
 
-### Community 111 - "specials.js"
-Cohesion: 0.27
-Nodes (9): DIG_CHANCE, isMovable(), MOVABLE, MOVABLE_KEYS, MOVE_CHANCE, moveBlock(), SEEDS, specialTick() (+1 more)
-
-### Community 112 - "survival.js"
-Cohesion: 0.33
-Nodes (7): setFishing(), drinkMessage(), initSurvival(), mobXp(), ORE_XP, oreXp(), SMELT_XP
-
-### Community 115 - "SkyClock.js"
-Cohesion: 0.29
-Nodes (8): applySky(), DAY, hex(), lerp(), mix(), NIGHT, skyState(), TWILIGHT
-
-### Community 121 - "XpOrbs"
+### Community 116 - "sleep.js"
 Cohesion: 0.28
-Nodes (3): orbTexture(), splitXp(), XpOrbs
+Nodes (8): MONSTER_RANGE, bedRespawnSpot(), FACING, FALL_ASLEEP, isBed(), RESTED_SECONDS, standable(), WAKE_FADE
 
-### Community 122 - "PostFX"
+### Community 117 - "PostFX"
 Cohesion: 0.22
 Nodes (3): GradeShader, PostFX, SanitizeShader
 
-### Community 125 - "SignEditor"
-Cohesion: 0.28
-Nodes (3): SIGN_CHARS, SIGN_LINES, SignEditor
-
-### Community 133 - "Atlas"
+### Community 125 - "Atlas"
 Cohesion: 0.36
 Nodes (4): Atlas, grain(), paintedBox(), prepare()
 
-### Community 136 - ".constructor"
-Cohesion: 0.29
-Nodes (5): createCrack(), createHighlight(), outlineBoxes(), outlineGeometry(), unionBox()
-
-### Community 148 - "momie"
+### Community 129 - "momie"
 Cohesion: 0.50
 Nodes (5): momie(), noye(), retint(), squelette_givre(), zombie()
 
+### Community 130 - ".updateTarget"
+Cohesion: 0.50
+Nodes (4): createHighlight(), outlineBoxes(), outlineGeometry(), unionBox()
+
 ## Knowledge Gaps
 - **1 isolated node(s):** `PATH`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1174 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **40 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1192 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **28 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `EntityManager` connect `EntityManager` to `Fireball`, `elise-entities.test.js`, `entity.test.js`, `withState`, `Vehicle.js`, `EntityManager.js`, `main.js`, `transport.test.js`, `crafting.js`, `attelage.test.js`, `BlockReader`, `Mob`, `dynamite.test.js`?**
-  _High betweenness centrality (0.083) - this node is a cross-community bridge._
+- **Why does `EntityManager` connect `EntityManager` to `BLOCK`, `EntityManager.js`, `elise-entities.test.js`, `main.js`, `getItem`, `attelage.test.js`, `Inventory`, `Fireball`, `entity.test.js`, `Mob`, `BlockReader`, `Vehicle.js`?**
+  _High betweenness centrality (0.081) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `rgb()` (e.g. with `papillon()` and `perroquet()`) actually correct?**
   _`rgb()` has 2 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PATH` to the rest of the system?**
   _1 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `elise-entities.test.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.041666666666666664 - nodes in this community are weakly interconnected._
-- **Why does `BLOCK` connect `BLOCK` to `elise-entities.test.js`, `blockIndex`, `withState`, `simulation-hooks.js`, `audio.test.js`, `EntityManager.js`, `mesher.js`, `main.js`, `voltite.js`, `Mob.js`, `crafting.js`, `portalOpening.js`, `BLOCK_DEFS`, `Player.js`, `blocks-behaviors.js`, `voltite-machines.js`, `trees.js`, `mobilier.js`, `dynamite.test.js`, `nature.test.js`, `blockAnimations.test.js`, `entity.test.js`, `behaviors.js`, `structures/index.js`, `throwables.test.js`, `attelage.test.js`, `fire.js`, `nether/index.js`, `mulberry32`, `objets-lot5.test.js`, `blocks.js`, `EliseGenerator.js`, `EliseCity.js`, `blocs.js`, `portal.js`, `transport.test.js`, `enchanting.js`, `morts-vivants.js`, `pyramid.js`, `village.js`, `asie.js`, `citadelle.js`, `elise-ville.test.js`, `specials.js`?**
+- **Should `Mob.js` be split into smaller, more focused modules?**
+  _Cohesion score 0.01956143404107205 - nodes in this community are weakly interconnected._
+- **Why does `BLOCK` connect `BLOCK` to `Mob.js`, `EntityManager.js`, `elise-entities.test.js`, `audio.test.js`, `main.js`, `mesher.js`, `constants.js`, `crafting.js`, `blockIndex`, `voltite.js`, `Player.js`, `TerrainGenerator.js`, `portalOpening.js`, `entity.test.js`, `enchanting.js`, `citadelle.js`, `blocks-behaviors.js`, `voltite-machines.js`, `trees.js`, `mobilier.js`, `structures/index.js`, `simulation-hooks.js`, `hash2D`, `asie.test.js`, `EliseGenerator.js`, `blocs.test.js`, `blocks.js`, `simulation.test.js`, `fire.js`, `EliseCity.js`, `portal.js`, `attelage.test.js`, `morts-vivants.js`, `pyramid.js`, `asie.js`, `village.js`, `NetherGenerator.js`?**
   _High betweenness centrality (0.064) - this node is a cross-community bridge._
-- **Should `blockIndex` be split into smaller, more focused modules?**
-  _Cohesion score 0.040036604895904826 - nodes in this community are weakly interconnected._
-- **Why does `BLOCK_DEFS` connect `BLOCK_DEFS` to `blockIndex`, `ParticleSystem`, `items/icons.js`, `withState`, `simulation-hooks.js`, `audio.test.js`, `EntityManager.js`, `mesher.js`, `voltite.js`, `Mob.js`, `crafting.js`, `portalOpening.js`, `Player.js`, `blocks-behaviors.js`, `voltite-machines.js`, `trees.js`, `mobilier.js`, `dynamite.test.js`, `nature.test.js`, `blockAnimations.test.js`, `entity.test.js`, `behaviors.js`, `structures/index.js`, `Vehicle.js`, `throwables.test.js`, `PlayerView.js`, `attelage.test.js`, `fire.js`, `nether/index.js`, `objets-lot5.test.js`, `blocks.js`, `fonctionnels.js`, `fishing.js`, `blocs.js`, `stations.js`, `portal.js`, `transport.test.js`, `enchanting.js`, `morts-vivants.js`, `BLOCK`, `sleep.js`, `heldItem.js`?**
-  _High betweenness centrality (0.047) - this node is a cross-community bridge._
+- **Should `BLOCK` be split into smaller, more focused modules?**
+  _Cohesion score 0.052608311229000886 - nodes in this community are weakly interconnected._
+- **Why does `BLOCK_DEFS` connect `BLOCK` to `Mob.js`, `EntityManager.js`, `elise-entities.test.js`, `ParticleSystem`, `audio.test.js`, `mesher.js`, `constants.js`, `crafting.js`, `voltite.js`, `Player.js`, `TerrainGenerator.js`, `portalOpening.js`, `entity.test.js`, `items/icons.js`, `Vehicle.js`, `enchanting.js`, `citadelle.js`, `t`, `blocks-behaviors.js`, `voltite-machines.js`, `trees.js`, `mobilier.js`, `simulation-hooks.js`, `hash2D`, `asie.test.js`, `blocs.test.js`, `blocks.js`, `simulation.test.js`, `fire.js`, `chestAnimations.js`, `fonctionnels.js`, `PlayerView.js`, `portal.js`, `fishing.js`, `heldItem.js`, `attelage.js`, `morts-vivants.js`, `blockDecor.js`, `NetherGenerator.js`, `blockAnimations.js`, `sleep.js`?**
+  _High betweenness centrality (0.043) - this node is a cross-community bridge._

@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/InventoryScreen.js"
 type: "code"
-community: "InventoryScreen.js"
+community: "getItem"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreenjs
+  - community/getItem
 ---
 
 # InventoryScreen.js
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[ANVIL_WEAR]] - `imports` [EXTRACTED]
 - [[ARMOR_SLOTS]] - `imports` [EXTRACTED]
+- [[BASES]] - `imports` [EXTRACTED]
 - [[BLOCK_BY_KEY]] - `imports` [EXTRACTED]
 - [[BREW_SECONDS]] - `imports` [EXTRACTED]
 - [[BUNDLE_CAPACITY]] - `imports` [EXTRACTED]
@@ -52,7 +53,7 @@ tags:
 - [[enchantLabel()]] - `imports` [EXTRACTED]
 - [[enchantOffers()]] - `imports` [EXTRACTED]
 - [[enchanting.js]] - `imports_from` [EXTRACTED]
-- [[escapeHtml()_1]] - `contains` [EXTRACTED]
+- [[escapeHtml()_2]] - `contains` [EXTRACTED]
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[findRecipe()]] - `imports` [EXTRACTED]
@@ -66,6 +67,7 @@ tags:
 - [[insertInto()]] - `imports` [EXTRACTED]
 - [[isBundle()]] - `imports` [EXTRACTED]
 - [[isEnchantable()]] - `imports` [EXTRACTED]
+- [[isRummagedKey()]] - `contains` [EXTRACTED]
 - [[itemCategory()]] - `imports` [EXTRACTED]
 - [[itemName()]] - `contains` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
@@ -81,7 +83,7 @@ tags:
 - [[recipeBook.js]] - `imports_from` [EXTRACTED]
 - [[recipesFor()]] - `imports` [EXTRACTED]
 - [[sacs.js]] - `imports_from` [EXTRACTED]
-- [[same()]] - `contains` [EXTRACTED]
+- [[same()_1]] - `contains` [EXTRACTED]
 - [[saveList()]] - `contains` [EXTRACTED]
 - [[slotInner()]] - `contains` [EXTRACTED]
 - [[smeltResult()]] - `imports` [EXTRACTED]
@@ -92,4 +94,4 @@ tags:
 - [[takeOut()]] - `imports` [EXTRACTED]
 - [[uiicons.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs
+#graphify/code #graphify/EXTRACTED #community/getItem

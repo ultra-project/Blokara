@@ -1,17 +1,19 @@
 ---
-source_file: "src/render/portalOpening.js"
+source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "portalOpening.js"
-location: "L177"
+community: "Vehicle.js"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portalOpeningjs
+  - community/Vehiclejs
 ---
 
 # .constructor()
 
 ## Connections
-- [[PortalOpening]] - `method` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[ItemEntity]] - `method` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portalOpeningjs
+#graphify/code #graphify/EXTRACTED #community/Vehiclejs

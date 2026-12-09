@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Minimap.js"
 type: "code"
-community: "BLOCK_DEFS"
+community: "constants.js"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BLOCK_DEFS
+  - community/constantsjs
 ---
 
 # scanColumns()
@@ -17,4 +17,4 @@ tags:
 - [[minimap.test.js]] - `imports` [EXTRACTED]
 - [[visible()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS
+#graphify/code #graphify/EXTRACTED #community/constantsjs

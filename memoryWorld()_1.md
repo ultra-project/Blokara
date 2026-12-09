@@ -1,17 +1,17 @@
 ---
-source_file: "tests/blocs.test.js"
+source_file: "tests/nature.test.js"
 type: "code"
-community: "withState"
-location: "L27"
+community: "TerrainGenerator.js"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/withState
+  - community/TerrainGeneratorjs
 ---
 
 # memoryWorld()
 
 ## Connections
-- [[blocs.test.js]] - `contains` [EXTRACTED]
+- [[nature.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/withState
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

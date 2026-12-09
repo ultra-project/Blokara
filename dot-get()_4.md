@@ -1,25 +1,18 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Simulation"
-location: "L155"
+community: "fonctionnels.js"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/fonctionnelsjs
 ---
 
 # .get()
 
 ## Connections
-- [[dot-destroyBlock()]] - `calls` [EXTRACTED]
-- [[dot-flowCosts()]] - `calls` [EXTRACTED]
-- [[dot-gravityTick()]] - `calls` [EXTRACTED]
-- [[dot-liquidTick()]] - `calls` [EXTRACTED]
-- [[dot-mixLava()]] - `calls` [EXTRACTED]
-- [[dot-onBlockChanged()]] - `calls` [EXTRACTED]
-- [[dot-runScheduled()]] - `calls` [EXTRACTED]
-- [[dot-slope()]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[dot-key()_1]] - `calls` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/fonctionnelsjs

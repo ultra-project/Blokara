@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[blockFacePixels()]] - `calls` [EXTRACTED]
 - [[blockPixel()]] - `calls` [EXTRACTED]
+- [[chestPixel()]] - `calls` [EXTRACTED]
 - [[drawBlock()]] - `calls` [EXTRACTED]
 - [[drawDoor()]] - `calls` [EXTRACTED]
 - [[fillFace()]] - `calls` [EXTRACTED]

@@ -1,19 +1,19 @@
 ---
 source_file: "tests/elise-defis.test.js"
 type: "code"
-community: "crafting.js"
+community: "blockIndex"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/craftingjs
+  - community/blockIndex
 ---
 
 # reader()
 
 ## Connections
-- [[dot-fillChunk()_2]] - `calls` [INFERRED]
+- [[dot-fillChunk()_1]] - `calls` [INFERRED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
 - [[elise-defis.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/craftingjs
+#graphify/code #graphify/EXTRACTED #community/blockIndex

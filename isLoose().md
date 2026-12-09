@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/structures/nether/common.js"
 type: "code"
-community: "nether/index.js"
+community: "citadelle.js"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/nether/indexjs
+  - community/citadellejs
 ---
 
 # isLoose()
@@ -18,4 +18,4 @@ tags:
 - [[planRuines()]] - `calls` [EXTRACTED]
 - [[ruines.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/nether/indexjs
+#graphify/code #graphify/EXTRACTED #community/citadellejs

@@ -12,6 +12,7 @@ tags:
 # shade()
 
 ## Connections
+- [[drawChestIcon()]] - `calls` [EXTRACTED]
 - [[drawMask()]] - `calls` [EXTRACTED]
 - [[itemsicons.js]] - `contains` [EXTRACTED]
 

@@ -1,31 +1,23 @@
 ---
-source_file: "src/world/NetherGenerator.js"
+source_file: "src/world/EliseGenerator.js"
 type: "code"
-community: "NetherGenerator"
-location: "L209"
+community: "EliseGenerator"
+location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/NetherGenerator
+  - community/EliseGenerator
 ---
 
 # .fillChunk()
 
 ## Connections
-- [[dot-basaltPillars()]] - `calls` [EXTRACTED]
-- [[dot-biomeIndex()]] - `calls` [EXTRACTED]
-- [[dot-columnDensity()]] - `calls` [EXTRACTED]
-- [[dot-decorateColumn()]] - `calls` [EXTRACTED]
-- [[dot-glowstone()]] - `calls` [EXTRACTED]
-- [[dot-hugeFungi()]] - `calls` [EXTRACTED]
-- [[dot-lavaFall()]] - `calls` [EXTRACTED]
-- [[dot-lavaPools()]] - `calls` [EXTRACTED]
-- [[dot-place()_2]] - `calls` [INFERRED]
-- [[dot-vein()]] - `calls` [EXTRACTED]
-- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[dot-cityColumn()]] - `calls` [EXTRACTED]
+- [[dot-oreAt()]] - `calls` [EXTRACTED]
+- [[dot-parkColumn()]] - `calls` [EXTRACTED]
+- [[EliseGenerator]] - `method` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_2]] - `calls` [INFERRED]
-- [[hash2D()]] - `calls` [EXTRACTED]
-- [[mulberry32()]] - `calls` [EXTRACTED]
+- [[get()]] - `calls` [INFERRED]
+- [[reader()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/NetherGenerator
+#graphify/code #graphify/EXTRACTED #community/EliseGenerator

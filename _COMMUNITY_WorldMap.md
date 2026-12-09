@@ -9,16 +9,16 @@ members: 13
 
 ## Members
 - [[dot-close()]] - code - src/ui/WorldMap.js
-- [[dot-constructor()_2]] - code - src/ui/WorldMap.js
+- [[dot-constructor()_22]] - code - src/ui/WorldMap.js
 - [[dot-drawBase()]] - code - src/ui/WorldMap.js
 - [[dot-fillPreviews()]] - code - src/ui/WorldMap.js
 - [[dot-isOpen()]] - code - src/ui/WorldMap.js
 - [[dot-local()]] - code - src/ui/WorldMap.js
-- [[dot-open()]] - code - src/ui/WorldMap.js
+- [[dot-open()_1]] - code - src/ui/WorldMap.js
 - [[dot-prunePreviews()]] - code - src/ui/WorldMap.js
 - [[dot-recenter()]] - code - src/ui/WorldMap.js
 - [[dot-resize()]] - code - src/ui/WorldMap.js
-- [[dot-update()]] - code - src/ui/WorldMap.js
+- [[dot-update()_1]] - code - src/ui/WorldMap.js
 - [[WorldMap]] - code - src/ui/WorldMap.js
 - [[chunkKey()]] - code - src/ui/WorldMap.js
 
@@ -30,13 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 6 edges to [[_COMMUNITY_constants.js]]
 - 1 edge to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_InventoryScreen]]
+- 1 edge to [[_COMMUNITY_Menus.js]]
 
 ## Top bridge nodes
 - [[WorldMap]] - degree 13, connects to 2 communities
-- [[dot-constructor()_2]] - degree 6, connects to 2 communities
+- [[dot-constructor()_22]] - degree 6, connects to 2 communities
 - [[dot-fillPreviews()]] - degree 6, connects to 1 community
-- [[dot-update()]] - degree 5, connects to 1 community
+- [[dot-update()_1]] - degree 5, connects to 1 community
 - [[chunkKey()]] - degree 2, connects to 1 community

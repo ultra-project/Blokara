@@ -1,29 +1,19 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "offline.js"
-location: "L231"
+community: "Simulation"
+location: "L247"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/offlinejs
+  - graphify/EXTRACTED
+  - community/Simulation
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[fireSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
-- [[waterfallLevel()]] - `calls` [EXTRACTED]
+- [[dot-tick()_34]] - `calls` [EXTRACTED]
+- [[dot-update()_3]] - `calls` [INFERRED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/offlinejs
+#graphify/code #graphify/EXTRACTED #community/Simulation

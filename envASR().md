@@ -17,6 +17,7 @@ tags:
 - [[brushSound()]] - `calls` [EXTRACTED]
 - [[bundleEmptySound()]] - `calls` [EXTRACTED]
 - [[caveWhisper()]] - `calls` [EXTRACTED]
+- [[chestOpenSound()]] - `calls` [EXTRACTED]
 - [[cricketSound()]] - `calls` [EXTRACTED]
 - [[cureBeatSound()]] - `calls` [EXTRACTED]
 - [[curedSound()]] - `calls` [EXTRACTED]

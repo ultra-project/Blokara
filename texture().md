@@ -12,7 +12,7 @@ tags:
 # texture()
 
 ## Connections
-- [[dot-spawn()_1]] - `calls` [EXTRACTED]
+- [[dot-spawn()]] - `calls` [EXTRACTED]
 - [[effects.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/BlockReader
