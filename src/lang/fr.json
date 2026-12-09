@@ -956,5 +956,10 @@
  "item.bateau_cerisier": "Bateau en cerisier",
  "item.bateau_erable": "Bateau en érable",
  "item.bateau_saule": "Bateau en saule",
- "item.bateau_sylvelune": "Bateau en sylvelune"
+ "item.bateau_sylvelune": "Bateau en sylvelune",
+ "mob.dragon_braise": "Dragon de braise",
+ "mob.dragon_givre": "Dragon de givre",
+ "mob.dragon_tempete": "Dragon des tempêtes",
+ "mob.dragon_obsidienne": "Dragon d'obsidienne",
+ "mob.dragon_jade": "Dragon de jade"
 }

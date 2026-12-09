@@ -5,6 +5,7 @@ import * as THREE from 'three';
 import { buildModel, animateModel } from '../entity/models.js';
 import { BLOCK_DEFS, isSolid } from '../world/blocks.js';
 import { buildHeldItem, tintHeldItem, disposeHeldItem } from './heldItem.js';
+import { applyArmor, tintArmor } from './armorModel.js';
 import { events } from '../events.js';
 import { BOW_FULL, CROSSBOW_LOAD } from '../gameplay/tir.js';
 
@@ -24,6 +25,21 @@ const SPRINT_FOV = 1.13;       // champ de vision élargi en sprint
 const FLY_FOV = 1.05;
 
 const ease = (a, b, k) => a + (b - a) * k;
+
+/** Pose d'un objet tenu dans la main du modèle (repère du bras : −Y le long du bras, +Z devant). */
+export function placeInHand(held) {
+  const g = held.group;
+  if (held.kind === 'block') {
+    g.scale.setScalar(0.3);
+    g.position.set(0, -0.05, 0.14);
+    g.rotation.set(0, Math.PI / 4, 0);
+  } else {
+    g.scale.setScalar(0.7);
+    g.position.set(0, 0.02, 0.24);
+    // Outils : le manche dans le poing, la pointe vers l'avant ; le reste tenu à plat.
+    g.rotation.set(held.tool ? -Math.PI / 2 - 0.3 : -Math.PI / 2, Math.PI / 2, held.tool ? Math.PI / 4 : 0);
+  }
+}
 
 export class PlayerView {
   constructor({ renderer, scene, camera, player, world, cycle }) {
@@ -218,18 +234,7 @@ export class PlayerView {
     if (this.held1.kind === 'none') { this.held1 = this.held3 = null; return; }
     this.rig.add(this.held1.group);
     this.handSocket.add(this.held3.group);
-    // Pose dans la main du modèle (repère du bras : −Y le long du bras, +Z devant).
-    const g = this.held3.group;
-    if (this.held3.kind === 'block') {
-      g.scale.setScalar(0.3);
-      g.position.set(0, -0.05, 0.14);
-      g.rotation.set(0, Math.PI / 4, 0);
-    } else {
-      g.scale.setScalar(0.7);
-      g.position.set(0, 0.02, 0.24);
-      // Outils : le manche dans le poing, la pointe vers l'avant ; le reste tenu à plat.
-      g.rotation.set(this.held3.tool ? -Math.PI / 2 - 0.3 : -Math.PI / 2, Math.PI / 2, this.held3.tool ? Math.PI / 4 : 0);
-    }
+    placeInHand(this.held3);
   }
 
   /** Caméra : aux yeux (1re personne) ou à quelques blocs derrière / devant, sans traverser les murs. */
@@ -296,6 +301,8 @@ export class PlayerView {
     });
     const k = 0.22 + 0.9 * this.light;
     this.model.material.color.setScalar(k);
+    if (p.armor) applyArmor(this.model, p.armor.slots);
+    tintArmor(this.model, k);
     if (this.held3?.setLight) this.held3.setLight(this.skyLevel, this.blockLevel);
     else if (this.held3) tintHeldItem(this.held3, 0.3 + 0.75 * this.light);
   }

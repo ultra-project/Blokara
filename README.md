@@ -308,6 +308,23 @@ Code : `src/world/EliseGenerator.js` (minerai, palais, archives, coffres), `src/
 `src/entity/EntityManager.js` (juge, prévenu, boss), `src/entity/ai.js` (`FugitiveGoal`, `BossGoal`) ; données :
 `src/data/recipes-elise.json`, `src/data/loot-elise.json` ; tests : `tests/elise-defis.test.js`.
 
+## Dragons
+
+Cinq dragons hostiles, prévus pour une dimension à venir. **Ils n'apparaissent pas encore naturellement**
+(ni en surface, ni dans la Fournaise, ni dans Élise) : on les fait venir avec leur œuf d'apparition du Créatif.
+
+| Dragon | Comportement |
+| --- | --- |
+| **Dragon de braise** | Plane à quelques blocs du sol et crache des rafales de boules de feu ; insensible au feu (60 PV) |
+| **Dragon de givre** | Lourd marcheur ; ses morsures ralentissent (effet Lenteur), difficile à repousser (70 PV) |
+| **Dragon des tempêtes** | Wyverne aux grandes ailes : tourne haut dans le ciel puis pique sur sa proie (50 PV) |
+| **Dragon d'obsidienne** | Colosse ignifugé qui charge tête baissée, presque impossible à repousser (120 PV) |
+| **Dragon de jade** | Petit dragon vif qui bondit sur sa proie ; sa morsure empoisonne (34 PV) |
+
+Pour les faire apparaître dans la future dimension, il suffira d'ajouter une table d'apparition qui tire dans
+`DRAGON_TYPES`. Code : `src/entity/species.js` (drapeau `dragon`), `src/entity/models.js` (gabarit `dragonModel`) ;
+tests : `tests/dragons.test.js`.
+
 ## Architecture
 
 ```

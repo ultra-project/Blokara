@@ -15,6 +15,7 @@ import { WorldStorage } from './storage/WorldStorage.js';
 import { Minimap } from './ui/Minimap.js';
 import { Hud } from './ui/Hud.js';
 import { InventoryScreen } from './ui/InventoryScreen.js';
+import { AvatarPreview } from './ui/AvatarPreview.js';
 import { Chat } from './ui/Chat.js';
 import { Options } from './ui/Options.js';
 import { TitleScreen, Sheet, controlsHtml, statsHtml, pauseInfoHtml } from './ui/Menus.js';
@@ -286,6 +287,8 @@ world.simulation.restore(dimMeta.simulation);
 const survival = initSurvival({ scene, world, player, entities, cycle, hud });
 const survivalHud = new SurvivalHud(player, survival.sleep);
 const screen = new InventoryScreen(player);
+// Personnage en 3D dans l'inventaire : le même modèle qu'en vue à la 3e personne (F5).
+screen.avatar = new AvatarPreview(player);
 player.onOpenScreen = (kind, be) => screen.open(kind, be);
 screen.onClose = () => { if (!player.dead) player.lock(); };
 player.onHurt = () => hud.flashHurt();
@@ -496,6 +499,14 @@ document.getElementById('options-btn').addEventListener('click', () => {
 document.getElementById('quit-btn').addEventListener('click', () => quitToTitle());
 
 document.addEventListener('keydown', (e) => {
+  // Recherche du Créatif (qui prend le focus à l'ouverture) : la touche d'inventaire ne s'y écrit pas
+  // tant que la recherche est vide (ni quand elle se répète parce qu'on la tient enfoncée) : elle referme l'écran.
+  if (screen.isOpen && e.target instanceof HTMLInputElement && e.target.classList.contains('search')
+    && keybinds.matches('inventory', e.code) && (e.repeat || e.target.value === '')) {
+    e.preventDefault();
+    if (!e.repeat) screen.close();
+    return;
+  }
   if (e.target instanceof HTMLInputElement && e.code !== 'Escape') return; // saisie dans un champ (recherche, seed)
   if (keybinds.matches('hideHud', e.code)) { e.preventDefault(); document.body.classList.toggle('no-hud'); }
   if (keybinds.matches('debug', e.code)) { e.preventDefault(); hud.toggleDebug(); }
