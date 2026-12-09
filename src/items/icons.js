@@ -1,8 +1,9 @@
 // Icônes d'objets générées par code (cahier des charges §11.5 : style original, aucune texture reprise).
 // Blocs : petit cube isométrique, boîtes isométriques (escaliers, dalles…) ou sprite plat (plantes, portes…). Objets : silhouettes pixel-art 16×16 colorées selon le matériau.
 import { getItem } from './items.js';
-import { BLOCK_DEFS, withState } from '../world/blocks.js';
+import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
 import { modelBoxes, CONN, ESSENCES } from '../world/mesher.js';
+import { MASKS_OBJETS } from './iconMasks.js';
 
 // Légende : h = couleur du matériau, H = matériau clair, D = matériau sombre,
 // s = bois du manche, S = manche sombre, o = contour, w = blanc, r = rouge.
@@ -168,6 +169,8 @@ const MASKS = {
 };
 
 /** Formes propres à certains objets (sinon : forme `icon.shape` de items.json). */
+Object.assign(MASKS, MASKS_OBJETS);
+
 const SHAPE_BY_KEY = { quartz_ardent: 'quartz', pepite_or: 'nugget', pepite_fer: 'nugget', pepite_cuivre: 'nugget', verrue_ardente: 'wart', fragment_scories: 'scrap' };
 
 function shade(hex, k) {
@@ -192,6 +195,7 @@ function drawMask(ctx, mask, color, metal = false, spots = '#4a4a4a') {
     h: color, H: shade(color, 1.3), D: shade(color, 0.62), o: 'rgba(20,16,12,0.9)',
     s: '#8a6232', S: '#5a3e1e', w: metal ? '#c8ccd2' : '#f4f1ea', r: '#9a2a22',
     g: '#3a3840', G: '#6c6a74',
+    k: '#26283a', b: '#9cb4d8', W: '#cdc6b0', y: '#e8c040', Y: '#a8821e', l: '#4f9a32', L: '#2f6a1e',
   };
   for (let y = 0; y < 16; y++) {
     for (let x = 0; x < 16; x++) {
@@ -891,7 +895,101 @@ function drawLantern(ctx, def) {
  * Couleur d'un pixel (pas de 2) d'une face de bloc : `fi` 0 = dessus, 1 et 2 = côtés.
  * `flat` : face carrée vue de face (texture du bloc tenu en main) au lieu du losange isométrique.
  */
+/**
+ * Pixel (0..15, y vers le haut comme dans le shader) d'une face de l'icône : `fi` 0 = dessus, 1 = gauche,
+ * 2 = droite ; (x, y) en pixels de l'icône 32×32 (cube isométrique) ou de la face à plat.
+ */
+function facePx(fi, x, y, flat) {
+  const cx = x + 1, cy = y + 1;
+  let u, v;
+  if (flat) { u = cx / 32; v = cy / 32; }
+  else if (fi === 0) { u = ((cx - 16) / 14 + (cy - 2) / 7) / 2; v = ((cy - 2) / 7 - (cx - 16) / 14) / 2; }
+  else if (fi === 1) { u = (cx - 2) / 14; v = (cy - 2 - (u + 1) * 7) / 14; }
+  else { u = (cx - 16) / 14; v = (cy - 2 - (2 - u) * 7) / 14; }
+  const c = (t) => Math.max(0, Math.min(15, Math.floor(t * 16)));
+  return [c(u), 15 - c(v)];
+}
+
+/** Motifs propres (BLOCK_STYLE) : mêmes dessins que le shader de terrain, en plus simple. */
+function stylePixel(def, fi, x, y, col, k, flat) {
+  const st = BLOCK_STYLE[def.key];
+  if (!st) return null;
+  const [px, py] = facePx(fi, x, y, flat);
+  const top = fi === 0;
+  const g = 0.92 + hashPix(px, py, def.num) * 0.16;
+  const rim = px === 0 || py === 0 || px === 15 || py === 15;
+  const inPx = (x0, y0, x1, y1) => px >= x0 && px <= x1 && py >= y0 && py <= y1;
+  const P = def.pattern;
+  if (P === 'table') {
+    if (top) {
+      if ((px <= 1 || px >= 14) && (py <= 1 || py >= 14)) return [[0.36, 0.86, 0.82], 1];
+      if (inPx(7, 4, 8, 11)) return [[0.36, 0.07, 0.07], 1];
+      if (inPx(3, 5, 12, 10)) return [[0.92, 0.88, 0.74], py % 2 === 0 && px !== 3 && px !== 12 ? 0.72 : 1];
+      if (inPx(2, 4, 13, 11)) return [[0.5, 0.11, 0.11], 1];
+      return [col, g];
+    }
+    if (py >= 13) return [[0.29, 0.16, 0.54], (py === 15 ? 1.15 : 1)];
+    if (py === 12) return [col, 0.6];
+    const gx = px >> 2, lx = px % 4, ly = py - 5;
+    if (lx < 3 && ly >= 0 && ly <= 3 && hashPix(gx * 4 + lx, ly, 77) > 0.5) return [[0.55, 0.85, 1.0], 1];
+    return [col, g];
+  }
+  if (P === 'glowstone') {
+    if (px <= 1 || px >= 14 || py <= 1 || py >= 14 || (!top || flat) && (px === 8 || py === 8) || (flat && (px === 7 || py === 7))) return [[0.17, 0.18, 0.2], (px === 0 || py === 15 ? 1.35 : g)];
+    const qx = (px % 8) - 4.5, qy = (py % 8) - 4.5;
+    const t = Math.max(0.35, Math.min(1, 1.2 - Math.hypot(qx, qy) / 3.6));
+    return [col.map((c, i) => c * 0.82 + ([1, 0.98, 0.9][i] - c * 0.82) * t), 1];
+  }
+  if (P === 'polished') {
+    const asph = [0.21, 0.21, 0.23];
+    if (top) return hashPix(px, py, 44) > 0.9 ? [asph, g] : [col, g];
+    return py >= 14 ? [col, g] : [asph, g * 1.1];
+  }
+  if (P === 'obsidian') {
+    const glow = [0.95, 0.55, 1.0];
+    if (top) {
+      const d = Math.hypot(px - 7.5, py - 7.5);
+      if (d > 3.2 && d < 5.4) return [glow, g];
+      if (d <= 1.6) return [[0.98, 0.85, 1.0], 1];
+    } else if ([3, 4, 11, 12].includes(px) && py >= 4 && py <= 11) return [glow, g];
+    return [col, g * (rim ? 0.7 : 1)];
+  }
+  if (P === 'metal') {
+    const d = Math.hypot(px - 7.5, py - 8);
+    if (!top && d < 3.6) return [[0.32, 0.55, 0.52], d < 2.2 && px < 7 && py > 8 ? 1.6 : 1];
+    if (!top && d < 4.6) return [[0.45, 0.32, 0.16], 1];
+    if (top && d < 2) return [[0.3, 0.2, 0.1], 1];
+    if ((px === 1 || px === 14) && py % 4 === 2) return [col, 1.3];
+    return [col, g * (rim ? 0.7 : 1) * (top && d >= 5 && d < 6 ? 0.7 : 1)];
+  }
+  if (P === 'hay' && st === 4) {
+    if (top) {
+      if (px <= 1 || py <= 1 || px >= 14 || py >= 14) return [def.side, rim ? 0.6 : g];
+      return hashPix(px, py, 66) > 0.88 ? [[0.3, 0.42, 0.15], 1] : [[0.2 + 0.14 * hashPix(px, py, 5), 0.13 + 0.1 * hashPix(px, py, 5), 0.07 + 0.05 * hashPix(px, py, 5)], 1];
+    }
+    let d = (0.88 + 0.22 * hashPix(px >> 2, 0, def.num)) * g;
+    if (px % 4 === 0) d = 0.38;
+    if (py === 2 || py === 13) d = 0.95;
+    if (py === 1 || py === 12) d = 0.62;
+    if (rim) d = 0.6;
+    return [col, d];
+  }
+  if (P === 'hay') {
+    if (top) {
+      const d = Math.max(Math.abs(px - 7.5), Math.abs(py - 7.5));
+      return [col, g * (d > 6.6 ? 0.8 : d > 5.6 ? 1.12 : 0.97)];
+    }
+    const r = px % 4;
+    let d = r === 0 ? 0.74 : r === 1 ? 1.12 : 1;
+    if (py <= 1 || py >= 14) d = py === 0 || py === 15 ? 0.8 : 1.12;
+    return [col, d * g];
+  }
+  return null;
+}
+
 function blockPixel(def, fi, x, y, color, k, flat = false) {
+  const styled = stylePixel(def, fi, x, y, color, k, flat);
+  if (styled) return [styled[0], styled[1] * (flat ? 1 : [1, 0.8, 0.62][fi])];
   let col = color;
   if (def.pattern === 'ore' || def.pattern === 'ore_deep') {
     const speck = hashPix(x >> 2, y >> 2, def.num) > 0.62 && hashPix(x, y, 9) > 0.3;
@@ -1029,6 +1127,15 @@ function drawBlockIcon(ctx, def) {
   }
 }
 
+/** Masque 16×16 dessiné pour un objet (hors blocs), ou null s'il n'a pas de forme propre. */
+export function iconMask(key) {
+  const item = getItem(key);
+  return MASKS[SHAPE_BY_KEY[key] ?? item?.icon?.shape] ?? null;
+}
+
+/** Lettres comprises par drawMask. */
+export const MASK_PALETTE = '.pPhHDoSswrgGkbWyYlL';
+
 const cache = new Map();
 
 /** Canvas 32×32 de l'icône (mis en cache). */
@@ -1042,7 +1149,7 @@ export function iconCanvas(key) {
     drawBlockIcon(ctx, BLOCK_DEFS[item.block]);
   } else if (item) {
     const shape = SHAPE_BY_KEY[key] ?? item.icon?.shape;
-    drawMask(ctx, MASKS[shape] ?? MASKS.lump, item.icon?.color ?? '#888888', shape === 'bucket', item.icon?.spots);
+    drawMask(ctx, iconMask(key) ?? MASKS.lump, item.icon?.color ?? '#888888', shape === 'bucket', item.icon?.spots);
   }
   cache.set(key, { canvas, url: null });
   return canvas;

@@ -18,7 +18,7 @@
 //   info.x = motif + 64 × variante (variante : tuile de sprite, moitié de porte, fil du bois…)
 //   info.y = type de face + 8 × (u + 64 × v), u et v en seizièmes (sprites seulement)
 //   info.z = ombrage directionnel × teinte de colonne × occlusion ambiante
-import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS } from './blocks.js';
+import { BLOCK, BLOCK_DEFS, BLOCK_COUNT, PATTERN, PATTERNS, BLOCK_STYLE } from './blocks.js';
 const PATTERN_COUNT = PATTERNS.length;
 import { CHUNK_SIZE as S, CHUNK_HEIGHT as H, MIN_Y } from './constants.js';
 import { hash2D } from './noise.js';
@@ -75,6 +75,7 @@ for (let i = 0; i < BLOCK_COUNT; i++) {
   // Les dalles doubles opaques masquent et assombrissent comme un cube.
   OCCLUDES[i] = (d.fullCube || (d.model === 'slab' && d.state.type === 'double')) && d.layer === 'opaque' ? 1 : 0;
   if (d.pattern === 'planks' || d.pattern === 'door') WOOD[i] = essenceOf(d.key);
+  if (BLOCK_STYLE[d.key]) WOOD[i] = BLOCK_STYLE[d.key];
   // Champylium : la variante choisit la couleur du dessus (0 = carmin, 1 = biscornu).
   if (d.pattern === 'nylium') WOOD[i] = d.key.endsWith('_biscornu') ? 1 : 0;
   LEAFY[i] = d.pattern === 'leaves' ? 1 : 0;
