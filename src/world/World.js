@@ -54,6 +54,13 @@ export class World {
     this._gc = null; this._gcx = 0; this._gcz = 0;
     this.light = new LightEngine((cx, cz) => this.chunks.get(this.key(cx, cz)));
     this.meshJobs = 0; // nombre de maillages lancés (diagnostic)
+    /**
+     * Maillages reçus des workers, posés dans la scène au fil des images dans la limite de
+     * `meshBudgetMs` (envoi des géométries à la carte graphique) : sur une petite machine, une rafale
+     * de chunks arrivés ensemble ne fige plus l'image. Pendant un chargement, tout est posé aussitôt.
+     */
+    this.meshQueue = [];
+    this.meshBudgetMs = 4;
     this.toStitch = []; // chunks dont la lumière doit encore être raccordée à celle des voisins
     /** Mesures (ms cumulées et nombre) du raccord entre chunks et des mises à jour après modification. */
     this.lightStats = { stitchMs: 0, stitchCount: 0, editMs: 0, editCount: 0 };
@@ -260,6 +267,7 @@ export class World {
       this.unloadFar(cx, cz);
     }
 
+    this.applyMeshes();
     this.stitchPending();
     this.simulation.update();
 
@@ -306,8 +314,12 @@ export class World {
     // Puis du plus proche au plus loin : données (un anneau de plus que la distance de rendu,
     // pour les voisins) et maillage dès que les 8 voisins sont prêts.
     const maxInFlight = this.pool.size * 3;
+    // Préparer un maillage (copie des voisins) prend un peu de temps sur le fil principal :
+    // hors chargement, on s'arrête quand le budget de l'image est dépassé.
+    const t0 = performance.now();
     for (const w of this.wanted) {
       if (this.pool.busy >= maxInFlight) break;
+      if (!this.eager && performance.now() - t0 > this.meshBudgetMs) break;
       const chunk = this.chunks.get(w.key);
       if (!chunk) this.requestData(w.cx, w.cz);
       else if (w.dist <= this.renderDistance && !this.simDirty.has(chunk)) this.tryMesh(chunk);
@@ -399,17 +411,34 @@ export class World {
       }
     }
     const version = chunk.version;
+    const urgent = this.urgent.has(chunk);
     chunk.meshing = true;
     this.meshJobs++;
     this.pool.run({ type: 'mesh', cx: chunk.cx, cz: chunk.cz, padded, paddedLight }, [padded.buffer, paddedLight.buffer]).then(({ mesh }) => {
-      chunk.meshing = false;
-      if (this.chunks.get(this.key(chunk.cx, chunk.cz)) !== chunk) return;
-      chunk.applyMesh(mesh, this.materials);
-      chunk.meshedVersion = version;
-      if (!chunk.group.parent) this.scene.add(chunk.group);
+      // Bloc posé ou cassé par le joueur, ou chargement : tout de suite. Sinon, à la file.
+      if (this.eager || urgent) this.placeMesh(chunk, mesh, version);
+      else this.meshQueue.push({ chunk, mesh, version });
       this.kick();
     });
     return true;
+  }
+
+  placeMesh(chunk, mesh, version) {
+    chunk.meshing = false;
+    if (this.chunks.get(this.key(chunk.cx, chunk.cz)) !== chunk) return;
+    chunk.applyMesh(mesh, this.materials);
+    chunk.meshedVersion = version;
+    if (!chunk.group.parent) this.scene.add(chunk.group);
+  }
+
+  /** Pose les maillages en attente, au moins un par image, dans la limite du budget. */
+  applyMeshes() {
+    if (!this.meshQueue.length) return;
+    const t0 = performance.now();
+    do {
+      const { chunk, mesh, version } = this.meshQueue.shift();
+      this.placeMesh(chunk, mesh, version);
+    } while (this.meshQueue.length && performance.now() - t0 < this.meshBudgetMs);
   }
 
   unloadFar(cx, cz) {

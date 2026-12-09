@@ -29,6 +29,26 @@ Puis ouvrir http://localhost:5173.
 | `?rd=12` | Distance de rendu en chunks, 2 à 32 (défaut : 8) |
 | `?lang=en` | Langue (`fr` ou `en`, sinon celle du navigateur) |
 
+## Petits PC : qualité qui s'adapte
+
+**Options › Affichage › Qualité graphique** vaut « Auto » par défaut : au lancement, le jeu devine un niveau
+d'après la carte graphique, le nombre de cœurs et la mémoire (un rendu logiciel, sans accélération matérielle,
+part au plus bas et un message le signale). Ensuite, il mesure les images par seconde en jeu : sous 40 FPS il
+baisse d'un cran, et après un long moment fluide il remonte ; un niveau qui a ramé deux fois n'est plus retenté.
+Le niveau atteint est retenu pour la partie suivante. On peut aussi fixer un niveau à la main.
+
+| Niveau | Résolution | Ombres | Halo | Nuages | Particules | Distance max |
+| --- | --- | --- | --- | --- | --- | --- |
+| Très basse | 60 % | non | non | non | 35 % | 4 chunks |
+| Basse | 75 % | non | non | oui | 50 % | 6 chunks |
+| Moyenne | 100 % | 1024, une image sur deux | oui | oui | 75 % | 8 chunks |
+| Haute | jusqu'à 150 % (écrans haute densité) | 2048 | oui | oui | 100 % | 12 chunks |
+| Ultra | jusqu'à 200 % | 2048 | oui | oui | 100 % | 32 chunks |
+
+Autres gains : plus d'anticrénelage inutile sur le canevas, chunks posés dans la scène au fil des images (un
+budget de quelques ms) au lieu d'une rafale qui fige l'image, minicarte redessinée moins souvent sur les petits
+niveaux. F3 affiche le niveau en cours. Code : `src/render/Quality.js` ; tests : `tests/quality.test.js`.
+
 Tests unitaires :
 
 ```bash
