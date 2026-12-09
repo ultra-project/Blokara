@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "blockIndex"
-location: "L371"
+community: "TerrainGenerator"
+location: "L410"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/TerrainGenerator
 ---
 
 # .isSnowyColumn()
@@ -15,4 +15,4 @@ tags:
 - [[dot-surfaceBlock()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/TerrainGenerator

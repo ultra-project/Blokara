@@ -1,12 +1,12 @@
 ---
 source_file: "tests/nether.test.js"
 type: "code"
-community: "behaviors.js"
+community: "BLOCK_DEFS"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/behaviorsjs
+  - community/BLOCK_DEFS
 ---
 
 # fakeWorld()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[nether.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/behaviorsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

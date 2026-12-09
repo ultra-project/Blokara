@@ -1,12 +1,12 @@
 ---
 source_file: "tests/voltite.test.js"
 type: "code"
-community: "Chunk"
+community: "blockIndex"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Chunk
+  - community/blockIndex
 ---
 
 # makeWorld()
@@ -20,4 +20,4 @@ tags:
 - [[computeChunkLight()]] - `calls` [EXTRACTED]
 - [[voltite.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Chunk
+#graphify/code #graphify/EXTRACTED #community/blockIndex

@@ -2,7 +2,7 @@
 source_file: "src/entity/ai.js"
 type: "code"
 community: "LucineGoal"
-location: "L911"
+location: "L782"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .canContinue()
 
 ## Connections
-- [[PaperGoal]] - `method` [EXTRACTED]
+- [[GhastGoal]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/LucineGoal

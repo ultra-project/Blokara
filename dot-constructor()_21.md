@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/ai.js"
+source_file: "src/items/Inventory.js"
 type: "code"
-community: "BreedGoal"
-location: "L254"
+community: "blocks.js"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BreedGoal
+  - community/blocksjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[BreedGoal]] - `method` [EXTRACTED]
+- [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BreedGoal
+#graphify/code #graphify/EXTRACTED #community/blocksjs

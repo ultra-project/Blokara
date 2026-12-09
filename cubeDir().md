@@ -12,7 +12,7 @@ tags:
 # cubeDir()
 
 ## Connections
-- [[dot-explode()_1]] - `calls` [EXTRACTED]
+- [[dot-explode()]] - `calls` [EXTRACTED]
 - [[explosionFX.js]] - `contains` [EXTRACTED]
 - [[rnd()_1]] - `calls` [EXTRACTED]
 

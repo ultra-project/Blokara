@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "WanderGoal"
+community: "Mob.js"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WanderGoal
+  - community/Mobjs
 ---
 
 # .start()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[WanderGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WanderGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

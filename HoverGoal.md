@@ -12,13 +12,13 @@ tags:
 # HoverGoal
 
 ## Connections
-- [[dot-canContinue()_14]] - `method` [EXTRACTED]
-- [[dot-canStart()_16]] - `method` [EXTRACTED]
-- [[dot-constructor()_43]] - `method` [EXTRACTED]
+- [[dot-canContinue()_18]] - `method` [EXTRACTED]
+- [[dot-canStart()_23]] - `method` [EXTRACTED]
+- [[dot-constructor()_53]] - `method` [EXTRACTED]
 - [[dot-pickIdle()]] - `method` [EXTRACTED]
-- [[dot-start()_16]] - `method` [EXTRACTED]
-- [[dot-stop()_16]] - `method` [EXTRACTED]
-- [[dot-tick()_20]] - `method` [EXTRACTED]
+- [[dot-start()_22]] - `method` [EXTRACTED]
+- [[dot-stop()_21]] - `method` [EXTRACTED]
+- [[dot-tick()_31]] - `method` [EXTRACTED]
 - [[Goal]] - `inherits` [EXTRACTED]
 - [[Mob.js]] - `imports` [EXTRACTED]
 - [[ai.js]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "TemptGoal"
+community: "Mob.js"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TemptGoal
+  - community/Mobjs
 ---
 
 # .constructor()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TemptGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TemptGoal
+#graphify/code #graphify/EXTRACTED #community/Mobjs

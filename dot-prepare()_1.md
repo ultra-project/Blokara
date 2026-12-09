@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/ItemPreview.js"
 type: "code"
-community: "ItemPreview.js"
+community: "ItemPreview"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/ItemPreview
 ---
 
 # .prepare()
@@ -18,4 +18,4 @@ tags:
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/ItemPreview

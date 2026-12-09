@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Player.js"
+community: "crafting.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/craftingjs
 ---
 
 # Player.js
@@ -54,7 +54,7 @@ tags:
 - [[events]] - `imports` [EXTRACTED]
 - [[events.js]] - `imports_from` [EXTRACTED]
 - [[fortuneDrops()]] - `imports` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[harvestDrops()]] - `imports` [EXTRACTED]
 - [[hitbox.test.js]] - `dynamic_import` [EXTRACTED]
 - [[ignoresWear()]] - `imports` [EXTRACTED]
@@ -97,4 +97,4 @@ tags:
 - [[useItem()]] - `imports` [EXTRACTED]
 - [[xp.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/craftingjs

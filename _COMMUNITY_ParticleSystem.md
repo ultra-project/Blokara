@@ -14,10 +14,10 @@ members: 35
 - [[dot-brushDust()]] - code - src/render/particles.js
 - [[dot-bubble()]] - code - src/render/particles.js
 - [[dot-chip()]] - code - src/render/particles.js
-- [[dot-clear()_4]] - code - src/render/particles.js
-- [[dot-constructor()_50]] - code - src/render/particles.js
-- [[dot-constructor()_51]] - code - src/render/particles.js
-- [[dot-count()_2]] - code - src/render/particles.js
+- [[dot-clear()_3]] - code - src/render/particles.js
+- [[dot-constructor()_56]] - code - src/render/particles.js
+- [[dot-constructor()_57]] - code - src/render/particles.js
+- [[dot-count()_1]] - code - src/render/particles.js
 - [[dot-dispose()_2]] - code - src/render/particles.js
 - [[dot-dust()]] - code - src/render/particles.js
 - [[dot-emitAmbient()]] - code - src/render/particles.js
@@ -25,9 +25,9 @@ members: 35
 - [[dot-fireworkBurst()]] - code - src/render/particles.js
 - [[dot-hearts()]] - code - src/render/particles.js
 - [[dot-hornWave()]] - code - src/render/particles.js
-- [[dot-ignite()_1]] - code - src/render/particles.js
+- [[dot-ignite()]] - code - src/render/particles.js
 - [[dot-kill()]] - code - src/render/particles.js
-- [[dot-lightAt()_1]] - code - src/render/particles.js
+- [[dot-lightAt()]] - code - src/render/particles.js
 - [[dot-mobDeath()]] - code - src/render/particles.js
 - [[dot-mobHurt()]] - code - src/render/particles.js
 - [[dot-potionCloud()]] - code - src/render/particles.js
@@ -38,11 +38,11 @@ members: 35
 - [[dot-spawn()_1]] - code - src/render/particles.js
 - [[dot-splash()]] - code - src/render/particles.js
 - [[dot-talisman()]] - code - src/render/particles.js
-- [[dot-update()_12]] - code - src/render/particles.js
-- [[dot-update()_13]] - code - src/render/particles.js
+- [[dot-update()_10]] - code - src/render/particles.js
+- [[dot-update()_11]] - code - src/render/particles.js
 - [[ParticlePool]] - code - src/render/particles.js
 - [[ParticleSystem]] - code - src/render/particles.js
-- [[rnd()_2]] - code - src/render/particles.js
+- [[rnd()_3]] - code - src/render/particles.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,11 +52,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_audio.test.js]]
-- 2 edges to [[_COMMUNITY_audioindex.js]]
+- 7 edges to [[_COMMUNITY_audio.test.js]]
 - 2 edges to [[_COMMUNITY_portalOpening.js]]
+- 1 edge to [[_COMMUNITY_initAudioAndParticles]]
 
 ## Top bridge nodes
 - [[ParticleSystem]] - degree 33, connects to 3 communities
-- [[rnd()_2]] - degree 24, connects to 1 community
+- [[rnd()_3]] - degree 24, connects to 1 community
 - [[ParticlePool]] - degree 8, connects to 1 community

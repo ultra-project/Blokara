@@ -1,20 +1,20 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: "enchanting.js"
+community: "InventoryScreen.js"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/enchantingjs
+  - community/InventoryScreenjs
 ---
 
 # countBookshelves()
 
 ## Connections
-- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports` [EXTRACTED]
 - [[enchanting.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/enchantingjs
+#graphify/code #graphify/EXTRACTED #community/InventoryScreenjs

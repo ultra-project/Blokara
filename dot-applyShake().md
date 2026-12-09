@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-finish()]] - `calls` [EXTRACTED]
-- [[dot-update()_5]] - `calls` [EXTRACTED]
+- [[dot-update()]] - `calls` [EXTRACTED]
 - [[PortalOpening]] - `method` [EXTRACTED]
 - [[rnd()]] - `calls` [EXTRACTED]
 

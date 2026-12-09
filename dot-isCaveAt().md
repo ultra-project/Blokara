@@ -1,17 +1,19 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "blockIndex"
-location: "L438"
+community: "water.js"
+location: "L477"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/waterjs
 ---
 
 # .isCaveAt()
 
 ## Connections
 - [[TerrainGenerator]] - `method` [EXTRACTED]
+- [[aquiferAt()]] - `calls` [EXTRACTED]
+- [[cavernBoost()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/waterjs

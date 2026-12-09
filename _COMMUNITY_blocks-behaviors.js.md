@@ -8,10 +8,10 @@ members: 41
 **Members:** 41 nodes
 
 ## Members
-- [[B()_1]] - code - src/gameplay/blocks-behaviors.js
+- [[B()_2]] - code - src/gameplay/blocks-behaviors.js
 - [[CONN]] - code - src/world/mesher.js
 - [[CONNECTING]] - code - src/gameplay/blocks-behaviors.js
-- [[DIRS_2]] - code - src/world/mesher.js
+- [[DIRS_3]] - code - src/world/mesher.js
 - [[DIR_NAMES]] - code - src/world/mesher.js
 - [[HANGING]] - code - src/gameplay/blocks-behaviors.js
 - [[NEIGHBORS]] - code - src/gameplay/blocks-behaviors.js
@@ -21,13 +21,13 @@ members: 41
 - [[SOIL]] - code - src/gameplay/blocks-behaviors.js
 - [[SOUL]] - code - src/gameplay/blocks-behaviors.js
 - [[blocks-behaviors.js]] - code - src/gameplay/blocks-behaviors.js
-- [[boxesOf()]] - code - src/gameplay/blocks-behaviors.js
+- [[boxesOf()_1]] - code - src/gameplay/blocks-behaviors.js
 - [[canSurvive()]] - code - src/gameplay/blocks-behaviors.js
 - [[connectedState()]] - code - src/gameplay/blocks-behaviors.js
 - [[connectionMask()]] - code - src/world/mesher.js
 - [[connectsTo()]] - code - src/world/mesher.js
 - [[currentPlayer()]] - code - src/gameplay/blocks-behaviors.js
-- [[def()_1]] - code - src/gameplay/blocks-behaviors.js
+- [[def()_2]] - code - src/gameplay/blocks-behaviors.js
 - [[faceName()]] - code - src/gameplay/blocks-behaviors.js
 - [[freeAt()]] - code - src/gameplay/blocks-behaviors.js
 - [[isAir()]] - code - src/gameplay/blocks-behaviors.js
@@ -58,26 +58,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_items.js]]
-- 8 edges to [[_COMMUNITY_behaviors.js]]
-- 7 edges to [[_COMMUNITY_mesher.js]]
-- 7 edges to [[_COMMUNITY_mobilier.js]]
-- 6 edges to [[_COMMUNITY_portal.js]]
+- 11 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 9 edges to [[_COMMUNITY_mesher.js]]
+- 9 edges to [[_COMMUNITY_blocks.js]]
+- 8 edges to [[_COMMUNITY_mobilier.js]]
+- 7 edges to [[_COMMUNITY_behaviors.js]]
 - 5 edges to [[_COMMUNITY_withState]]
 - 5 edges to [[_COMMUNITY_voltite.js]]
-- 4 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_Player.js]]
+- 4 edges to [[_COMMUNITY_crafting.js]]
+- 3 edges to [[_COMMUNITY_isLiquid]]
+- 3 edges to [[_COMMUNITY_fonctionnels.js]]
 - 3 edges to [[_COMMUNITY_voltite-machines.js]]
-- 3 edges to [[_COMMUNITY_Mob.js]]
-- 2 edges to [[_COMMUNITY_computeBoxes]]
-- 2 edges to [[_COMMUNITY_fonctionnels.js]]
-- 2 edges to [[_COMMUNITY_blocs.js]]
-- 1 edge to [[_COMMUNITY_nature.test.js]]
-- 1 edge to [[_COMMUNITY_crafting.js]]
+- 1 edge to [[_COMMUNITY_portal.js]]
+- 1 edge to [[_COMMUNITY_blockReader.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_survie.test.js]]
+- 1 edge to [[_COMMUNITY_blocs.js]]
 
 ## Top bridge nodes
-- [[blocks-behaviors.js]] - degree 74, connects to 16 communities
+- [[blocks-behaviors.js]] - degree 74, connects to 15 communities
 - [[canSurvive()]] - degree 18, connects to 8 communities
 - [[CONN]] - degree 5, connects to 4 communities
 - [[DIR_NAMES]] - degree 4, connects to 3 communities

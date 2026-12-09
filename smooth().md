@@ -1,18 +1,21 @@
 ---
-source_file: "src/world/TerrainGenerator.js"
+source_file: "src/render/portalOpening.js"
 type: "code"
-community: "blockIndex"
-location: "L38"
+community: "portalOpening.js"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/portalOpeningjs
 ---
 
 # smooth()
 
 ## Connections
-- [[dot-sample()]] - `calls` [EXTRACTED]
-- [[TerrainGenerator.js]] - `contains` [EXTRACTED]
+- [[dot-burnGold()]] - `calls` [EXTRACTED]
+- [[dot-eliseCamera()]] - `calls` [EXTRACTED]
+- [[dot-updateElise()]] - `calls` [EXTRACTED]
+- [[dot-updateFournaise()]] - `calls` [EXTRACTED]
+- [[portalOpening.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/portalOpeningjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "survie.test.js"
+community: "BLOCK_DEFS"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/BLOCK_DEFS
 ---
 
 # CHUNK_SIZE
@@ -56,6 +56,8 @@ tags:
 - [[vegetation.test.js]] - `imports` [EXTRACTED]
 - [[voltite-machines.test.js]] - `imports` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]
+- [[water.js]] - `imports` [EXTRACTED]
+- [[water.test.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

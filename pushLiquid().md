@@ -2,7 +2,7 @@
 source_file: "src/world/mesher.js"
 type: "code"
 community: "mesher.js"
-location: "L962"
+location: "L977"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # pushLiquid()
 
 ## Connections
-- [[at()_2]] - `calls` [EXTRACTED]
+- [[at()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[cornerLight()]] - `calls` [EXTRACTED]
 - [[lightAt()]] - `calls` [EXTRACTED]

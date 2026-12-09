@@ -1,18 +1,17 @@
 ---
-source_file: "src/entity/blockReader.js"
+source_file: "src/audio/pools.js"
 type: "code"
-community: "BlockReader"
-location: "L47"
+community: "initAudioAndParticles"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockReader
+  - community/initAudioAndParticles
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-reset()_1]] - `calls` [EXTRACTED]
-- [[BlockReader]] - `method` [EXTRACTED]
+- [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

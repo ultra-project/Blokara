@@ -1,18 +1,19 @@
 ---
-source_file: "src/audio/music.js"
+source_file: "src/world/NetherGenerator.js"
 type: "code"
-community: "music.js"
-location: "L320"
+community: "NetherGenerator"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/musicjs
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-ensureBus()]] - `calls` [EXTRACTED]
-- [[MusicDirector]] - `method` [EXTRACTED]
+- [[NetherGenerator]] - `method` [EXTRACTED]
+- [[NetherStructures]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/musicjs
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

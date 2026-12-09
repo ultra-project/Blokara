@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "blockIndex"
-location: "L233"
+community: "TerrainGenerator.js"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/TerrainGeneratorjs
 ---
 
 # .fillChunk()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-isCave()]] - `calls` [EXTRACTED]
 - [[dot-noise2D()]] - `calls` [INFERRED]
-- [[dot-place()_3]] - `calls` [INFERRED]
+- [[dot-place()]] - `calls` [INFERRED]
 - [[dot-placeOre()]] - `calls` [EXTRACTED]
 - [[dot-placeRocks()]] - `calls` [EXTRACTED]
 - [[dot-prepareCaveColumn()]] - `calls` [EXTRACTED]
@@ -23,15 +23,22 @@ tags:
 - [[dot-subSurfaceBlock()]] - `calls` [EXTRACTED]
 - [[dot-surfaceBlock()]] - `calls` [EXTRACTED]
 - [[TerrainGenerator]] - `method` [EXTRACTED]
-- [[chunk()_4]] - `calls` [INFERRED]
+- [[aquiferAt()]] - `calls` [EXTRACTED]
+- [[cavernBoost()]] - `calls` [EXTRACTED]
+- [[chunk()_5]] - `calls` [INFERRED]
 - [[chunk()]] - `calls` [INFERRED]
 - [[chunk()_1]] - `calls` [INFERRED]
+- [[chunk()_3]] - `calls` [INFERRED]
 - [[decorateCaves()]] - `calls` [EXTRACTED]
 - [[decorateDeep()]] - `calls` [EXTRACTED]
+- [[decorateLakes()]] - `calls` [EXTRACTED]
 - [[decorateSulfur()]] - `calls` [EXTRACTED]
+- [[floodStructures()]] - `calls` [EXTRACTED]
 - [[hash2D()]] - `calls` [EXTRACTED]
 - [[mulberry32()]] - `calls` [EXTRACTED]
+- [[placeCaveFalls()]] - `calls` [EXTRACTED]
 - [[placeTrees()]] - `calls` [EXTRACTED]
 - [[placeVegetation()]] - `calls` [EXTRACTED]
+- [[placeWaterfalls()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

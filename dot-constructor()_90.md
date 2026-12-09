@@ -1,17 +1,17 @@
 ---
-source_file: "src/items/Inventory.js"
+source_file: "src/gameplay/fishing.js"
 type: "code"
-community: "Inventory"
-location: "L8"
+community: "survie.test.js"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/survietestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[Inventory]] - `method` [EXTRACTED]
+- [[Fishing]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/survietestjs

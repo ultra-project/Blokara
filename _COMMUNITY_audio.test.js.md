@@ -1,48 +1,57 @@
 ---
 type: community
-members: 36
+members: 45
 ---
 
 # audio.test.js
 
-**Members:** 36 nodes
+**Members:** 45 nodes
 
 ## Members
+- [[dot-constructor()_43]] - code - src/audio/surroundings.js
+- [[dot-constructor()_44]] - code - src/render/waterfalls.js
+- [[dot-emitLava()]] - code - src/render/waterfalls.js
+- [[dot-emitWater()]] - code - src/render/waterfalls.js
 - [[dot-getSkyLight()_2]] - code - tests/audio.test.js
-- [[ALIASES]] - code - src/audio/mobVoices.js
+- [[dot-refresh()]] - code - src/render/waterfalls.js
+- [[dot-scan()]] - code - src/audio/surroundings.js
+- [[dot-update()_4]] - code - src/audio/surroundings.js
+- [[dot-update()_5]] - code - src/render/waterfalls.js
+- [[dot-updateContext()]] - code - src/audio/surroundings.js
 - [[BY_KEY]] - code - src/audio/materials.js
-- [[BY_NAME_1]] - code - src/audio/materials.js
+- [[BY_NAME]] - code - src/audio/materials.js
 - [[BY_PATTERN]] - code - src/audio/materials.js
 - [[BY_TOOL]] - code - src/audio/materials.js
+- [[CATEGORIES_1]] - code - src/audio/settings.js
 - [[DEFAULT_CAPACITY]] - code - src/render/particles.js
+- [[DEFAULT_VOLUMES]] - code - src/audio/settings.js
 - [[FLAG]] - code - src/render/particles.js
 - [[KNOWN_VOICES]] - code - src/audio/mobVoices.js
 - [[MATERIAL_SOUNDS]] - code - src/audio/synth.js
+- [[MAX_TORCHES]] - code - src/audio/surroundings.js
 - [[SHAPE]] - code - src/render/particles.js
 - [[SOUND_MATERIALS]] - code - src/audio/materials.js
-- [[VOICES]] - code - src/audio/mobVoices.js
+- [[STORAGE_KEY]] - code - src/audio/settings.js
+- [[Surroundings]] - code - src/audio/surroundings.js
+- [[WaterfallFX]] - code - src/render/waterfalls.js
 - [[audio.test.js]] - code - tests/audio.test.js
+- [[audioindex.js]] - code - src/audio/index.js
 - [[bindParticleEvents()]] - code - src/render/particles.js
+- [[buildKindTable()]] - code - src/audio/surroundings.js
 - [[buildMaterialTable()]] - code - src/audio/materials.js
-- [[clack()]] - code - src/audio/mobVoices.js
-- [[defaultVoice()]] - code - src/audio/mobVoices.js
 - [[emit()]] - code - tests/audio.test.js
 - [[fakeStorage()]] - code - tests/audio.test.js
-- [[filter()]] - code - src/audio/synth.js
-- [[getItem()]] - code - tests/audio.test.js
-- [[hash01()]] - code - src/audio/mobVoices.js
-- [[hiss()]] - code - src/audio/mobVoices.js
+- [[getItem()_1]] - code - tests/audio.test.js
 - [[materials.js]] - code - src/audio/materials.js
 - [[mobMid()]] - code - src/render/particles.js
-- [[mobVoice()]] - code - src/audio/mobVoices.js
-- [[mobVoices.js]] - code - src/audio/mobVoices.js
 - [[on()]] - code - tests/audio.test.js
 - [[particles.js]] - code - src/render/particles.js
+- [[rnd()_2]] - code - src/render/waterfalls.js
 - [[setItem()]] - code - tests/audio.test.js
-- [[shape()]] - code - src/audio/mobVoices.js
+- [[settings.js]] - code - src/audio/settings.js
 - [[soundMaterialOf()]] - code - src/audio/materials.js
-- [[vocal()]] - code - src/audio/mobVoices.js
-- [[voiceKeyFor()]] - code - src/audio/mobVoices.js
+- [[surroundings.js]] - code - src/audio/surroundings.js
+- [[waterfalls.js]] - code - src/render/waterfalls.js
 - [[world_3]] - code - tests/audio.test.js
 
 ## Live Query (requires Dataview plugin)
@@ -53,21 +62,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_synth.js]]
-- 15 edges to [[_COMMUNITY_audioindex.js]]
-- 6 edges to [[_COMMUNITY_ParticleSystem]]
-- 6 edges to [[_COMMUNITY_music.js]]
-- 5 edges to [[_COMMUNITY_blocks.js]]
+- 18 edges to [[_COMMUNITY_initAudioAndParticles]]
+- 11 edges to [[_COMMUNITY_synth.js]]
+- 8 edges to [[_COMMUNITY_music.js]]
+- 7 edges to [[_COMMUNITY_ParticleSystem]]
+- 4 edges to [[_COMMUNITY_mobVoices.js]]
+- 4 edges to [[_COMMUNITY_blocks.js]]
 - 4 edges to [[_COMMUNITY_portalOpening.js]]
-- 2 edges to [[_COMMUNITY_Surroundings]]
-- 2 edges to [[_COMMUNITY_elise-entities.test.js]]
-- 2 edges to [[_COMMUNITY_nature.test.js]]
-- 2 edges to [[_COMMUNITY_items.js]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 4 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_water.js]]
+- 2 edges to [[_COMMUNITY_three]]
+- 1 edge to [[_COMMUNITY_main.js]]
 
 ## Top bridge nodes
-- [[audio.test.js]] - degree 44, connects to 7 communities
-- [[particles.js]] - degree 15, connects to 5 communities
-- [[mobVoices.js]] - degree 22, connects to 3 communities
-- [[bindParticleEvents()]] - degree 6, connects to 2 communities
-- [[voiceKeyFor()]] - degree 5, connects to 2 communities
+- [[audioindex.js]] - degree 30, connects to 9 communities
+- [[audio.test.js]] - degree 44, connects to 8 communities
+- [[particles.js]] - degree 16, connects to 5 communities
+- [[WaterfallFX]] - degree 9, connects to 2 communities
+- [[settings.js]] - degree 9, connects to 2 communities

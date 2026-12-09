@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-buildNewWorld()]] - `calls` [EXTRACTED]
-- [[dot-constructor()_48]] - `calls` [EXTRACTED]
-- [[dot-constructor()_80]] - `calls` [EXTRACTED]
+- [[dot-constructor()_59]] - `calls` [EXTRACTED]
+- [[dot-constructor()_82]] - `calls` [EXTRACTED]
 - [[dot-show()]] - `calls` [EXTRACTED]
 - [[dot-showWorlds()]] - `calls` [EXTRACTED]
 - [[Menus.js]] - `imports` [EXTRACTED]

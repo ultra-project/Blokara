@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[extend()]] - `calls` [EXTRACTED]
 - [[isWire()]] - `calls` [EXTRACTED]
-- [[posKey()_2]] - `calls` [EXTRACTED]
+- [[posKey()]] - `calls` [EXTRACTED]
 - [[reactDelay()]] - `calls` [EXTRACTED]
 - [[retract()]] - `calls` [EXTRACTED]
 - [[setPowerState()]] - `calls` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # instrumentOf()
 
 ## Connections
-- [[def()_7]] - `calls` [EXTRACTED]
+- [[def()_1]] - `calls` [EXTRACTED]
 - [[playNote()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 - [[voltite.test.js]] - `imports` [EXTRACTED]

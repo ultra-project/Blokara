@@ -1,17 +1,17 @@
 ---
-source_file: "tests/nature.test.js"
+source_file: "src/world/EliseCity.js"
 type: "code"
-community: "nature.test.js"
-location: "L25"
+community: "EliseGenerator.js"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/naturetestjs
+  - community/EliseGeneratorjs
 ---
 
 # FLOWERS
 
 ## Connections
-- [[nature.test.js]] - `contains` [EXTRACTED]
+- [[EliseCity.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/naturetestjs
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs

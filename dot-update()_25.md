@@ -1,27 +1,18 @@
 ---
-source_file: "src/audio/ambience.js"
+source_file: "src/render/DayCycle.js"
 type: "code"
-community: "synth.js"
-location: "L200"
+community: "DayCycle.js"
+location: "L60"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/synthjs
+  - graphify/EXTRACTED
+  - community/DayCyclejs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-around3D()]] - `calls` [EXTRACTED]
-- [[Ambience]] - `method` [EXTRACTED]
-- [[birdSong()]] - `indirect_call` [INFERRED]
-- [[bubblesSound()]] - `indirect_call` [INFERRED]
-- [[caveWhisper()]] - `indirect_call` [INFERRED]
-- [[cricketSound()]] - `indirect_call` [INFERRED]
-- [[dripSound()]] - `indirect_call` [INFERRED]
-- [[lavaSound()]] - `indirect_call` [INFERRED]
-- [[rand()]] - `calls` [EXTRACTED]
-- [[rumbleSound()]] - `indirect_call` [INFERRED]
-- [[smooth()_3]] - `calls` [EXTRACTED]
+- [[DayCycle]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/synthjs
+#graphify/code #graphify/EXTRACTED #community/DayCyclejs

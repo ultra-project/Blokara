@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/potions.js"
 type: "code"
-community: "Player.js"
+community: ".attackEntity"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Playerjs
+  - community/attackEntity
 ---
 
 # strengthBonus()
@@ -16,4 +16,4 @@ tags:
 - [[Player.js]] - `imports` [EXTRACTED]
 - [[potions.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Playerjs
+#graphify/code #graphify/EXTRACTED #community/attackEntity

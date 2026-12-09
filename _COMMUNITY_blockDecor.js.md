@@ -8,11 +8,11 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[dot-build()_3]] - code - src/render/blockDecor.js
-- [[dot-constructor()_94]] - code - src/render/blockDecor.js
+- [[dot-build()_2]] - code - src/render/blockDecor.js
+- [[dot-constructor()_95]] - code - src/render/blockDecor.js
 - [[dot-dispose()_3]] - code - src/render/blockDecor.js
 - [[dot-lightAt()_2]] - code - src/render/blockDecor.js
-- [[dot-update()_28]] - code - src/render/blockDecor.js
+- [[dot-update()_27]] - code - src/render/blockDecor.js
 - [[BlockDecor]] - code - src/render/blockDecor.js
 - [[DECOR_MODELS]] - code - src/render/blockDecor.js
 - [[MOTIFS]] - code - src/render/blockDecor.js
@@ -35,12 +35,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_main.js]]
-- 2 edges to [[_COMMUNITY_getItem]]
-- 2 edges to [[_COMMUNITY_blocks.js]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 2 edges to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_blocks.js]]
 - 1 edge to [[_COMMUNITY_itemsicons.js]]
+- 1 edge to [[_COMMUNITY_BLOCK_DEFS]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
-- [[blockDecor.js]] - degree 17, connects to 5 communities
-- [[dot-build()_3]] - degree 8, connects to 1 community
+- [[blockDecor.js]] - degree 17, connects to 6 communities
+- [[dot-build()_2]] - degree 8, connects to 1 community
 - [[BlockDecor]] - degree 7, connects to 1 community

@@ -1,23 +1,18 @@
 ---
-source_file: "src/ui/Menus.js"
+source_file: "src/entity/Vehicle.js"
 type: "code"
-community: "Menus.js"
-location: "L169"
+community: "dynamite.test.js"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/dynamitetestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-nextTip()]] - `calls` [EXTRACTED]
-- [[dot-showMain()]] - `calls` [EXTRACTED]
-- [[dot-showWorlds()]] - `calls` [EXTRACTED]
-- [[TitleScreen]] - `method` [EXTRACTED]
-- [[controlsHtml()]] - `calls` [EXTRACTED]
-- [[creditsHtml()]] - `calls` [EXTRACTED]
-- [[decorate()]] - `calls` [EXTRACTED]
+- [[Body]] - `calls` [EXTRACTED]
+- [[Vehicle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

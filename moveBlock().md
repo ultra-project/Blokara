@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/specials.js"
 type: "code"
-community: "specials.js"
+community: "blockReader.js"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/specialsjs
+  - community/blockReaderjs
 ---
 
 # moveBlock()
@@ -16,4 +16,4 @@ tags:
 - [[specialTick()]] - `calls` [EXTRACTED]
 - [[specials.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/specialsjs
+#graphify/code #graphify/EXTRACTED #community/blockReaderjs

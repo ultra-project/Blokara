@@ -12,8 +12,8 @@ tags:
 # disposeHeldItem()
 
 ## Connections
-- [[dot-clear()_5]] - `calls` [EXTRACTED]
-- [[dot-disposeMeshes()_1]] - `calls` [EXTRACTED]
+- [[dot-clear()_7]] - `calls` [EXTRACTED]
+- [[dot-disposeMeshes()]] - `calls` [EXTRACTED]
 - [[dot-finish()]] - `calls` [EXTRACTED]
 - [[dot-rebuildHeld()]] - `calls` [EXTRACTED]
 - [[dot-update()_18]] - `calls` [EXTRACTED]

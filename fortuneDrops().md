@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/enchanting.js"
 type: "code"
-community: ".updateActions"
+community: "crafting.js"
 location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/craftingjs
 ---
 
 # fortuneDrops()
@@ -18,4 +18,4 @@ tags:
 - [[enchanting.js]] - `contains` [EXTRACTED]
 - [[survie.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/craftingjs

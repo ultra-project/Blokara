@@ -1,12 +1,12 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "Menus.js"
+community: "main.js"
 location: "L485"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Menusjs
+  - community/mainjs
 ---
 
 # quitToTitle()
@@ -18,4 +18,4 @@ tags:
 - [[save()]] - `calls` [EXTRACTED]
 - [[t()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Menusjs
+#graphify/code #graphify/EXTRACTED #community/mainjs

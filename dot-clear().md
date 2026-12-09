@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/pools.js"
 type: "code"
-community: "audio/index.js"
+community: "initAudioAndParticles"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/initAudioAndParticles
 ---
 
 # .clear()
@@ -15,4 +15,4 @@ tags:
 - [[dot-free()]] - `calls` [EXTRACTED]
 - [[VoicePool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/blockAnimations.js"
 type: "code"
-community: "blockAnimations.test.js"
+community: "BlockAnimations"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/BlockAnimations
 ---
 
 # .onSettle()
@@ -15,4 +15,4 @@ tags:
 - [[BlockAnimations]] - `method` [EXTRACTED]
 - [[key()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/BlockAnimations

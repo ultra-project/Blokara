@@ -16,6 +16,6 @@ tags:
 - [[dot-spawn()_1]] - `calls` [INFERRED]
 - [[dot-splash()]] - `calls` [EXTRACTED]
 - [[ParticleSystem]] - `method` [EXTRACTED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ParticleSystem

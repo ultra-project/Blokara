@@ -1,18 +1,19 @@
 ---
-source_file: "src/ui/AvatarPreview.js"
+source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "ItemPreview.js"
-location: "L28"
+community: "NetherGenerator"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ItemPreviewjs
+  - community/NetherGenerator
 ---
 
 # .constructor()
 
 ## Connections
-- [[AvatarPreview]] - `method` [EXTRACTED]
-- [[buildModel()]] - `calls` [EXTRACTED]
+- [[SimplexNoise]] - `calls` [EXTRACTED]
+- [[Structures]] - `calls` [EXTRACTED]
+- [[TerrainGenerator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs
+#graphify/code #graphify/EXTRACTED #community/NetherGenerator

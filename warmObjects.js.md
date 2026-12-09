@@ -1,12 +1,12 @@
 ---
 source_file: "src/render/warmObjects.js"
 type: "code"
-community: "elise-entities.test.js"
+community: "ItemPreview.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-entitiestestjs
+  - community/ItemPreviewjs
 ---
 
 # warmObjects.js
@@ -23,4 +23,4 @@ tags:
 - [[species.js]] - `imports_from` [EXTRACTED]
 - [[three]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-entitiestestjs
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

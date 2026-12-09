@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-affectMob()]] - `method` [EXTRACTED]
-- [[dot-constructor()_103]] - `method` [EXTRACTED]
+- [[dot-constructor()_101]] - `method` [EXTRACTED]
 - [[dot-dispose()_4]] - `method` [EXTRACTED]
 - [[dot-hitsMob()]] - `method` [EXTRACTED]
 - [[dot-launchRocket()]] - `method` [EXTRACTED]

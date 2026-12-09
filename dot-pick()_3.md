@@ -1,20 +1,19 @@
 ---
 source_file: "src/entity/ai.js"
 type: "code"
-community: "PanicGoal"
-location: "L96"
+community: "LucineGoal"
+location: "L784"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PanicGoal
+  - community/LucineGoal
 ---
 
 # .pick()
 
 ## Connections
-- [[dot-start()_11]] - `calls` [EXTRACTED]
-- [[dot-tick()_13]] - `calls` [EXTRACTED]
-- [[PanicGoal]] - `method` [EXTRACTED]
-- [[fleeFrom()]] - `calls` [EXTRACTED]
+- [[dot-tick()_30]] - `calls` [EXTRACTED]
+- [[GhastGoal]] - `method` [EXTRACTED]
+- [[airBox()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PanicGoal
+#graphify/code #graphify/EXTRACTED #community/LucineGoal

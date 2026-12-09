@@ -1,19 +1,19 @@
 ---
 source_file: "src/ui/SignEditor.js"
 type: "code"
-community: "t"
+community: "i18n.js"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/t
+  - community/i18njs
 ---
 
 # .close()
 
 ## Connections
-- [[dot-constructor()_104]] - `calls` [EXTRACTED]
+- [[dot-constructor()_97]] - `calls` [EXTRACTED]
 - [[dot-onClose()_2]] - `calls` [EXTRACTED]
 - [[SignEditor]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/t
+#graphify/code #graphify/EXTRACTED #community/i18njs

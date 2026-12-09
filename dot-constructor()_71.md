@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/EliseGenerator.js"
+source_file: "tests/light.test.js"
 type: "code"
-community: "EliseGenerator"
-location: "L215"
+community: "light.test.js"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseGenerator
+  - community/lighttestjs
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-chestsInChunk()_1]] - `calls` [EXTRACTED]
-- [[EliseGenerator]] - `method` [EXTRACTED]
+- [[LightEngine]] - `calls` [EXTRACTED]
+- [[MiniWorld]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseGenerator
+#graphify/code #graphify/EXTRACTED #community/lighttestjs

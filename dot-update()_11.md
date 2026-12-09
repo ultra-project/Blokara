@@ -1,20 +1,17 @@
 ---
-source_file: "src/render/blockAnimations.js"
+source_file: "src/render/particles.js"
 type: "code"
-community: "blockAnimations.test.js"
-location: "L260"
+community: "ParticleSystem"
+location: "L557"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockAnimationstestjs
+  - community/ParticleSystem
 ---
 
 # .update()
 
 ## Connections
-- [[dot-updateFalling()]] - `calls` [EXTRACTED]
-- [[dot-updatePops()]] - `calls` [EXTRACTED]
-- [[BlockAnimations]] - `method` [EXTRACTED]
-- [[frame()_2]] - `calls` [INFERRED]
+- [[ParticleSystem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockAnimationstestjs
+#graphify/code #graphify/EXTRACTED #community/ParticleSystem

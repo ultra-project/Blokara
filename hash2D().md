@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/noise.js"
 type: "code"
-community: "hash2D"
+community: "TerrainGenerator.js"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hash2D
+  - community/TerrainGeneratorjs
 ---
 
 # hash2D()
@@ -32,10 +32,12 @@ tags:
 - [[bambooClump()]] - `calls` [EXTRACTED]
 - [[buildChunkMesh()]] - `calls` [EXTRACTED]
 - [[cellHash()]] - `calls` [EXTRACTED]
+- [[cellLevel()]] - `calls` [EXTRACTED]
 - [[corridor()]] - `calls` [EXTRACTED]
 - [[courtyard()]] - `calls` [EXTRACTED]
 - [[decorateCaves()]] - `calls` [EXTRACTED]
 - [[decorateDeep()]] - `calls` [EXTRACTED]
+- [[decorateLakes()]] - `calls` [EXTRACTED]
 - [[decorateSulfur()]] - `calls` [EXTRACTED]
 - [[districtOf()]] - `calls` [EXTRACTED]
 - [[farm()]] - `calls` [EXTRACTED]
@@ -45,7 +47,9 @@ tags:
 - [[nethercommon.js]] - `imports` [EXTRACTED]
 - [[noise.js]] - `contains` [EXTRACTED]
 - [[oreAt()]] - `calls` [EXTRACTED]
+- [[placeCaveFalls()]] - `calls` [EXTRACTED]
 - [[placeVegetation()]] - `calls` [EXTRACTED]
+- [[placeWaterfalls()]] - `calls` [EXTRACTED]
 - [[planDungeon()]] - `calls` [EXTRACTED]
 - [[planQuarry()]] - `calls` [EXTRACTED]
 - [[pond()]] - `calls` [EXTRACTED]
@@ -59,5 +63,6 @@ tags:
 - [[treePlacement.js]] - `imports` [EXTRACTED]
 - [[underground.js]] - `imports` [EXTRACTED]
 - [[village.js]] - `imports` [EXTRACTED]
+- [[water.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hash2D
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

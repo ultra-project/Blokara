@@ -1,17 +1,22 @@
 ---
-source_file: "src/ui/SurvivalHud.js"
+source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "SurvivalHud"
-location: "L6"
+community: "initAudioAndParticles"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SurvivalHud
+  - community/initAudioAndParticles
 ---
 
 # .constructor()
 
 ## Connections
-- [[SurvivalHud]] - `method` [EXTRACTED]
+- [[dot-applyVolume()]] - `calls` [EXTRACTED]
+- [[dot-onChange()]] - `calls` [INFERRED]
+- [[AudioEngine]] - `method` [EXTRACTED]
+- [[RateLimiter]] - `calls` [EXTRACTED]
+- [[VoicePool]] - `calls` [EXTRACTED]
+- [[VolumeSettings]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SurvivalHud
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

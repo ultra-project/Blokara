@@ -1,24 +1,24 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: "Vitals"
+community: "isLiquid"
 location: "L1032"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vitals
+  - community/isLiquid
 ---
 
 # .updateVitals()
 
 ## Connections
 - [[dot-die()_1]] - `calls` [EXTRACTED]
-- [[dot-get()_5]] - `calls` [INFERRED]
+- [[dot-get()_6]] - `calls` [INFERRED]
 - [[dot-heal()]] - `calls` [INFERRED]
 - [[dot-onHurt()]] - `calls` [EXTRACTED]
-- [[dot-step()_1]] - `calls` [EXTRACTED]
-- [[dot-tick()_34]] - `calls` [INFERRED]
+- [[dot-step()_4]] - `calls` [EXTRACTED]
+- [[dot-tick()_43]] - `calls` [INFERRED]
 - [[Player]] - `method` [EXTRACTED]
 - [[enchantLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vitals
+#graphify/code #graphify/EXTRACTED #community/isLiquid

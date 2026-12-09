@@ -1,18 +1,18 @@
 ---
-source_file: "src/world/WorkerPool.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "WorkerPool"
-location: "L26"
+community: "Simulation"
+location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WorkerPool
+  - community/Simulation
 ---
 
 # .run()
 
 ## Connections
-- [[dot-pump()]] - `calls` [EXTRACTED]
-- [[WorkerPool]] - `method` [EXTRACTED]
+- [[dot-tick()_34]] - `calls` [EXTRACTED]
+- [[Simulation]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WorkerPool
+#graphify/code #graphify/EXTRACTED #community/Simulation

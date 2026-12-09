@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[asie.test.js]] - `contains` [EXTRACTED]
 - [[blockIndex()]] - `calls` [EXTRACTED]
-- [[chunk()_4]] - `calls` [EXTRACTED]
+- [[chunk()_5]] - `calls` [EXTRACTED]
 - [[key()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/asietestjs

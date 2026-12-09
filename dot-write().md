@@ -1,12 +1,12 @@
 ---
 source_file: "src/ui/Tutorial.js"
 type: "code"
-community: "Keybinds"
+community: "Tutorial"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Keybinds
+  - community/Tutorial
 ---
 
 # .write()
@@ -17,4 +17,4 @@ tags:
 - [[dot-restart()]] - `calls` [EXTRACTED]
 - [[Tutorial]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Keybinds
+#graphify/code #graphify/EXTRACTED #community/Tutorial

@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/models.js"
 type: "code"
-community: "rgb"
+community: "mul"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/rgb
+  - community/mul
 ---
 
 # mul()
@@ -53,4 +53,4 @@ tags:
 - [[vice_de_procedure()]] - `calls` [EXTRACTED]
 - [[villageois()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/rgb
+#graphify/code #graphify/EXTRACTED #community/mul

@@ -1,18 +1,21 @@
 ---
-source_file: "src/entity/effects.js"
+source_file: "src/entity/EntityManager.js"
 type: "code"
-community: "BlockReader"
-location: "L76"
+community: "dynamite.test.js"
+location: "L165"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/BlockReader
+  - graphify/INFERRED
+  - community/dynamitetestjs
 ---
 
 # .update()
 
 ## Connections
-- [[dot-update()_7]] - `calls` [INFERRED]
-- [[Effects]] - `method` [EXTRACTED]
+- [[dot-render()_3]] - `calls` [INFERRED]
+- [[dot-render()_4]] - `calls` [INFERRED]
+- [[dot-tick()_28]] - `calls` [EXTRACTED]
+- [[EntityManager]] - `method` [EXTRACTED]
+- [[frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockReader
+#graphify/code #graphify/INFERRED #community/dynamitetestjs

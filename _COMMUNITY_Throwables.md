@@ -9,7 +9,7 @@ members: 13
 
 ## Members
 - [[dot-affectMob()]] - code - src/gameplay/throwables.js
-- [[dot-constructor()_103]] - code - src/gameplay/throwables.js
+- [[dot-constructor()_101]] - code - src/gameplay/throwables.js
 - [[dot-dispose()_4]] - code - src/gameplay/throwables.js
 - [[dot-hitsMob()]] - code - src/gameplay/throwables.js
 - [[dot-launchRocket()]] - code - src/gameplay/throwables.js

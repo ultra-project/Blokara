@@ -22,7 +22,7 @@ tags:
 - [[dot-spawnItem()]] - `calls` [EXTRACTED]
 - [[dot-warrantInfo()]] - `calls` [EXTRACTED]
 - [[EntityManager]] - `method` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[rollVerdict()]] - `calls` [EXTRACTED]
 - [[woolItem()]] - `calls` [EXTRACTED]
 

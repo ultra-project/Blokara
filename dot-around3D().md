@@ -1,19 +1,19 @@
 ---
 source_file: "src/audio/ambience.js"
 type: "code"
-community: "Ambience"
-location: "L186"
+community: "synth.js"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Ambience
+  - community/synthjs
 ---
 
 # .around3D()
 
 ## Connections
-- [[dot-update()_25]] - `calls` [EXTRACTED]
+- [[dot-update()_28]] - `calls` [EXTRACTED]
 - [[Ambience]] - `method` [EXTRACTED]
 - [[rand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Ambience
+#graphify/code #graphify/EXTRACTED #community/synthjs

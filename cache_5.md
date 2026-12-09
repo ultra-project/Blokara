@@ -1,17 +1,17 @@
 ---
-source_file: ".github/workflows/tests.yml"
+source_file: "src/entity/models.js"
 type: "code"
-community: "steps"
-location: "L15"
+community: "models.js"
+location: "L2908"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/steps
+  - community/modelsjs
 ---
 
 # cache
 
 ## Connections
-- [[with_2]] - `contains` [EXTRACTED]
+- [[models.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/steps
+#graphify/code #graphify/EXTRACTED #community/modelsjs

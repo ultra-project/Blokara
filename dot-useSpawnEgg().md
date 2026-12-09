@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/Player.js"
 type: "code"
-community: ".updateActions"
+community: "Player"
 location: "L834"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/Player
 ---
 
 # .useSpawnEgg()
@@ -15,4 +15,4 @@ tags:
 - [[dot-onRightPress()]] - `calls` [EXTRACTED]
 - [[Player]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/Player

@@ -1,27 +1,27 @@
 ---
 source_file: "src/main.js"
 type: "code"
-community: "frame"
+community: "main.js"
 location: "L722"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/frame
+  - community/mainjs
 ---
 
 # frame()
 
 ## Connections
-- [[dot-pump()_1]] - `calls` [INFERRED]
+- [[dot-pump()]] - `calls` [INFERRED]
 - [[dot-renderHand()]] - `calls` [INFERRED]
 - [[dot-setProgress()]] - `calls` [INFERRED]
 - [[dot-setReady()]] - `calls` [INFERRED]
-- [[dot-tick()_37]] - `calls` [INFERRED]
-- [[dot-update()_22]] - `calls` [INFERRED]
-- [[dot-update()_26]] - `calls` [INFERRED]
-- [[dot-update()]] - `calls` [INFERRED]
-- [[dot-update()_11]] - `calls` [INFERRED]
-- [[dot-update()_8]] - `calls` [INFERRED]
+- [[dot-tick()_40]] - `calls` [INFERRED]
+- [[dot-update()_17]] - `calls` [INFERRED]
+- [[dot-update()_25]] - `calls` [INFERRED]
+- [[dot-update()_6]] - `calls` [INFERRED]
+- [[dot-update()_20]] - `calls` [INFERRED]
+- [[dot-update()_7]] - `calls` [INFERRED]
 - [[applyQuality()]] - `calls` [EXTRACTED]
 - [[completeArrival()]] - `calls` [EXTRACTED]
 - [[debugLines()]] - `calls` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[updateNightVision()]] - `calls` [EXTRACTED]
 - [[voltiteFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/frame
+#graphify/code #graphify/INFERRED #community/mainjs

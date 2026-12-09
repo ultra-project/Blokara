@@ -1,22 +1,20 @@
 ---
-source_file: "src/ui/InventoryScreen.js"
+source_file: "src/ui/Chat.js"
 type: "code"
-community: "InventoryScreen"
-location: "L165"
+community: "Chat"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/InventoryScreen
+  - community/Chat
 ---
 
 # .close()
 
 ## Connections
-- [[dot-clickStation()]] - `calls` [EXTRACTED]
+- [[dot-constructor()_25]] - `calls` [EXTRACTED]
 - [[dot-onClose()]] - `calls` [EXTRACTED]
-- [[dot-onMouseDown()]] - `calls` [EXTRACTED]
-- [[dot-renderCursor()]] - `calls` [EXTRACTED]
-- [[dot-throwStack()]] - `calls` [EXTRACTED]
-- [[InventoryScreen]] - `method` [EXTRACTED]
+- [[dot-submit()]] - `calls` [EXTRACTED]
+- [[Chat]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/InventoryScreen
+#graphify/code #graphify/EXTRACTED #community/Chat

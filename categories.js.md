@@ -1,19 +1,19 @@
 ---
 source_file: "src/items/categories.js"
 type: "code"
-community: "items.js"
+community: "BLOCK_DEFS"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/BLOCK_DEFS
 ---
 
 # categories.js
 
 ## Connections
 - [[BLOCK_DEFS]] - `imports` [EXTRACTED]
-- [[CATEGORIES_1]] - `contains` [EXTRACTED]
+- [[CATEGORIES]] - `contains` [EXTRACTED]
 - [[FUNCTIONAL]] - `contains` [EXTRACTED]
 - [[ITEMS]] - `imports` [EXTRACTED]
 - [[InventoryScreen.js]] - `imports_from` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[voltite-machines.test.js]] - `imports_from` [EXTRACTED]
 - [[voltite.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

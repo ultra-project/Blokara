@@ -1,25 +1,19 @@
 ---
-source_file: "src/gameplay/voltite.js"
+source_file: "src/world/simulation.js"
 type: "code"
-community: "voltite.js"
-location: "L184"
+community: "Simulation"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voltitejs
+  - community/Simulation
 ---
 
 # posKey()
 
 ## Connections
-- [[forceSchedule()]] - `calls` [EXTRACTED]
-- [[moveBlocks()]] - `calls` [EXTRACTED]
-- [[plateTick()]] - `calls` [EXTRACTED]
-- [[pressPlate()]] - `calls` [EXTRACTED]
-- [[resolvePush()]] - `calls` [EXTRACTED]
-- [[updateNetwork()]] - `calls` [EXTRACTED]
-- [[voltite.js]] - `contains` [EXTRACTED]
-- [[voltiteFrame()]] - `calls` [EXTRACTED]
-- [[wakeAround()]] - `calls` [EXTRACTED]
+- [[dot-runScheduled()]] - `calls` [EXTRACTED]
+- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
+- [[simulation.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voltitejs
+#graphify/code #graphify/EXTRACTED #community/Simulation

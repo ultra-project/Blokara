@@ -1,20 +1,19 @@
 ---
-source_file: "src/player/Player.js"
+source_file: "src/entity/Body.js"
 type: "code"
-community: "Player"
-location: "L552"
+community: "dynamite.test.js"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Player
+  - community/dynamitetestjs
 ---
 
 # .moveAxis()
 
 ## Connections
-- [[dot-applyPhysics()]] - `calls` [EXTRACTED]
-- [[dot-hasGroundBelow()]] - `calls` [EXTRACTED]
-- [[dot-sweep()_2]] - `calls` [EXTRACTED]
-- [[Player]] - `method` [EXTRACTED]
+- [[dot-scan()_1]] - `calls` [EXTRACTED]
+- [[dot-step()]] - `calls` [EXTRACTED]
+- [[Body]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Player
+#graphify/code #graphify/EXTRACTED #community/dynamitetestjs

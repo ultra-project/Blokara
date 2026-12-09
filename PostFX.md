@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-addOverlay()]] - `method` [EXTRACTED]
-- [[dot-constructor()_8]] - `method` [EXTRACTED]
+- [[dot-constructor()_24]] - `method` [EXTRACTED]
 - [[dot-render()_1]] - `method` [EXTRACTED]
 - [[dot-setQuality()]] - `method` [EXTRACTED]
 - [[dot-setSize()]] - `method` [EXTRACTED]

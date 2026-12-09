@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/armorModel.js"
 type: "code"
-community: "getItem"
+community: "ItemPreview.js"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/getItem
+  - community/ItemPreviewjs
 ---
 
 # applyArmor()
@@ -17,9 +17,9 @@ tags:
 - [[AvatarPreview.js]] - `imports` [EXTRACTED]
 - [[PlayerView.js]] - `imports` [EXTRACTED]
 - [[armorModel.js]] - `contains` [EXTRACTED]
-- [[getItem()_1]] - `calls` [EXTRACTED]
+- [[getItem()]] - `calls` [EXTRACTED]
 - [[grainTexture()]] - `calls` [EXTRACTED]
 - [[player.test.js]] - `calls` [EXTRACTED]
 - [[previewWarmObjects()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/getItem
+#graphify/code #graphify/EXTRACTED #community/ItemPreviewjs

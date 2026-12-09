@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/AudioEngine.js"
 type: "code"
-community: "audio/index.js"
+community: "initAudioAndParticles"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/initAudioAndParticles
 ---
 
 # .now()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AudioEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

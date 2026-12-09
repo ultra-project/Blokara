@@ -1,40 +1,19 @@
 ---
-source_file: "src/render/particles.js"
+source_file: "src/render/waterfalls.js"
 type: "code"
-community: "ParticleSystem"
-location: "L180"
+community: "audio.test.js"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ParticleSystem
+  - community/audiotestjs
 ---
 
 # rnd()
 
 ## Connections
-- [[dot-archeoFound()]] - `calls` [EXTRACTED]
-- [[dot-blockBreak()]] - `calls` [EXTRACTED]
-- [[dot-blockHit()]] - `calls` [EXTRACTED]
-- [[dot-brushDust()]] - `calls` [EXTRACTED]
-- [[dot-bubble()]] - `calls` [EXTRACTED]
-- [[dot-chip()]] - `calls` [EXTRACTED]
-- [[dot-dust()]] - `calls` [EXTRACTED]
-- [[dot-emitAmbient()]] - `calls` [EXTRACTED]
-- [[dot-explosion()_1]] - `calls` [EXTRACTED]
-- [[dot-fireworkBurst()]] - `calls` [EXTRACTED]
-- [[dot-hearts()]] - `calls` [EXTRACTED]
-- [[dot-hornWave()]] - `calls` [EXTRACTED]
-- [[dot-ignite()_1]] - `calls` [EXTRACTED]
-- [[dot-mobDeath()]] - `calls` [EXTRACTED]
-- [[dot-mobHurt()]] - `calls` [EXTRACTED]
-- [[dot-potionCloud()]] - `calls` [EXTRACTED]
-- [[dot-potionSplash()]] - `calls` [EXTRACTED]
-- [[dot-rocketTrail()]] - `calls` [EXTRACTED]
-- [[dot-smoke()]] - `calls` [EXTRACTED]
-- [[dot-spark()]] - `calls` [EXTRACTED]
-- [[dot-splash()]] - `calls` [EXTRACTED]
-- [[dot-talisman()]] - `calls` [EXTRACTED]
-- [[bindParticleEvents()]] - `calls` [EXTRACTED]
-- [[particles.js]] - `contains` [EXTRACTED]
+- [[dot-emitLava()]] - `calls` [EXTRACTED]
+- [[dot-emitWater()]] - `calls` [EXTRACTED]
+- [[waterfalls.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ParticleSystem
+#graphify/code #graphify/EXTRACTED #community/audiotestjs

@@ -1,17 +1,20 @@
 ---
-source_file: "tests/fonctionnels.test.js"
+source_file: "tests/objets-lot5.test.js"
 type: "code"
-community: "items.js"
-location: "L56"
+community: "blocks.js"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/itemsjs
+  - community/blocksjs
 ---
 
 # fakePlayer()
 
 ## Connections
-- [[fonctionnels.test.js]] - `contains` [EXTRACTED]
+- [[dot-set()_4]] - `calls` [INFERRED]
+- [[Inventory]] - `calls` [EXTRACTED]
+- [[Vitals]] - `calls` [EXTRACTED]
+- [[objets-lot5.test.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/itemsjs
+#graphify/code #graphify/EXTRACTED #community/blocksjs

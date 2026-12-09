@@ -1,0 +1,19 @@
+---
+source_file: "src/ui/Tutorial.js"
+type: "code"
+community: "Tutorial"
+location: "L130"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Tutorial
+---
+
+# .update()
+
+## Connections
+- [[dot-advanceIfDone()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[Tutorial]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Tutorial

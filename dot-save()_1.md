@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/settings.js"
 type: "code"
-community: "audio/index.js"
+community: "initAudioAndParticles"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/initAudioAndParticles
 ---
 
 # .save()
@@ -15,4 +15,4 @@ tags:
 - [[dot-set()_1]] - `calls` [EXTRACTED]
 - [[VolumeSettings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

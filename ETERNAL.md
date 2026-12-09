@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/nether-behaviors.js"
 type: "code"
-community: "portal.js"
+community: "behaviors.js"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/portaljs
+  - community/behaviorsjs
 ---
 
 # ETERNAL
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[nether-behaviors.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/portaljs
+#graphify/code #graphify/EXTRACTED #community/behaviorsjs

@@ -1,24 +1,23 @@
 ---
 type: community
-members: 36
+members: 34
 ---
 
 # Menus.js
 
-**Members:** 36 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[dot-buildNewWorld()]] - code - src/ui/Menus.js
-- [[dot-close()_2]] - code - src/ui/Menus.js
+- [[dot-close()_3]] - code - src/ui/Menus.js
 - [[dot-confirm()]] - code - src/ui/Menus.js
-- [[dot-constructor()_47]] - code - src/ui/Menus.js
-- [[dot-constructor()_48]] - code - src/ui/Menus.js
+- [[dot-constructor()_58]] - code - src/ui/Menus.js
+- [[dot-constructor()_59]] - code - src/ui/Menus.js
 - [[dot-hide()]] - code - src/ui/Menus.js
-- [[dot-isOpen()_2]] - code - src/ui/Menus.js
 - [[dot-isOpen()_3]] - code - src/ui/Menus.js
+- [[dot-isOpen()_4]] - code - src/ui/Menus.js
 - [[dot-nextTip()]] - code - src/ui/Menus.js
 - [[dot-setProgress()]] - code - src/ui/Menus.js
-- [[dot-setReady()]] - code - src/ui/Menus.js
 - [[dot-show()]] - code - src/ui/Menus.js
 - [[dot-show()_1]] - code - src/ui/Menus.js
 - [[dot-showMain()]] - code - src/ui/Menus.js
@@ -40,7 +39,6 @@ members: 36
 - [[formatDuration()]] - code - src/ui/Stats.js
 - [[groups()]] - code - src/ui/Menus.js
 - [[pauseInfoHtml()]] - code - src/ui/Menus.js
-- [[quitToTitle()]] - code - src/main.js
 - [[showPause()]] - code - src/main.js
 - [[statsHtml()]] - code - src/ui/Menus.js
 - [[worldColor()]] - code - src/ui/Menus.js
@@ -53,18 +51,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_main.js]]
-- 5 edges to [[_COMMUNITY_Keybinds]]
+- 13 edges to [[_COMMUNITY_main.js]]
+- 5 edges to [[_COMMUNITY_InventoryScreen]]
 - 5 edges to [[_COMMUNITY_Hud.js]]
-- 5 edges to [[_COMMUNITY_icon]]
+- 3 edges to [[_COMMUNITY_Keybinds]]
 - 3 edges to [[_COMMUNITY_SkyClock.js]]
-- 3 edges to [[_COMMUNITY_frame]]
+- 2 edges to [[_COMMUNITY_Options.js]]
 - 1 edge to [[_COMMUNITY_Stats]]
-- 1 edge to [[_COMMUNITY_t]]
+- 1 edge to [[_COMMUNITY_world.test.js]]
 
 ## Top bridge nodes
 - [[Menus.js]] - degree 26, connects to 5 communities
 - [[decorate()]] - degree 10, connects to 4 communities
-- [[quitToTitle()]] - degree 5, connects to 3 communities
+- [[Stats.js]] - degree 7, connects to 3 communities
 - [[pauseInfoHtml()]] - degree 7, connects to 2 communities
-- [[Stats.js]] - degree 7, connects to 2 communities
+- [[statsHtml()]] - degree 5, connects to 2 communities

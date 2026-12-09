@@ -1,15 +1,15 @@
 ---
 type: community
-members: 21
+members: 26
 ---
 
 # PlayerView
 
-**Members:** 21 nodes
+**Members:** 26 nodes
 
 ## Members
 - [[dot-applyBlastShake()]] - code - src/player/PlayerView.js
-- [[dot-constructor()_84]] - code - src/player/PlayerView.js
+- [[dot-constructor()_79]] - code - src/player/PlayerView.js
 - [[dot-copyWorldLights()]] - code - src/player/PlayerView.js
 - [[dot-cyclePerspective()]] - code - src/player/PlayerView.js
 - [[dot-ensureArrow()]] - code - src/player/PlayerView.js
@@ -19,16 +19,21 @@ members: 21
 - [[dot-placeArm()]] - code - src/player/PlayerView.js
 - [[dot-resize()_1]] - code - src/player/PlayerView.js
 - [[dot-startSwing()]] - code - src/player/PlayerView.js
-- [[dot-update()_22]] - code - src/player/PlayerView.js
+- [[dot-update()_17]] - code - src/player/PlayerView.js
 - [[dot-updateBow1()]] - code - src/player/PlayerView.js
-- [[dot-updateCamera()_1]] - code - src/player/PlayerView.js
+- [[dot-updateBow3()]] - code - src/player/PlayerView.js
+- [[dot-updateCamera()]] - code - src/player/PlayerView.js
 - [[dot-updateHand()]] - code - src/player/PlayerView.js
+- [[dot-updateModel()]] - code - src/player/PlayerView.js
 - [[dot-updatePose()]] - code - src/player/PlayerView.js
 - [[PlayerView]] - code - src/player/PlayerView.js
 - [[drawCurve()]] - code - src/player/weaponAnim.js
 - [[ease()]] - code - src/player/PlayerView.js
 - [[holdTremble()]] - code - src/player/weaponAnim.js
 - [[releaseFollow()]] - code - src/player/weaponAnim.js
+- [[smooth()_2]] - code - src/player/PlayerView.js
+- [[stringVibration()]] - code - src/player/weaponAnim.js
+- [[tintHeldItem()]] - code - src/player/heldItem.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,20 +43,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_weaponAnim.js]]
-- 8 edges to [[_COMMUNITY_PlayerView.js]]
-- 5 edges to [[_COMMUNITY_heldItem.js]]
-- 2 edges to [[_COMMUNITY_ItemPreview.js]]
-- 2 edges to [[_COMMUNITY_frame]]
-- 1 edge to [[_COMMUNITY_Spring]]
-- 1 edge to [[_COMMUNITY_main.js]]
+- 13 edges to [[_COMMUNITY_weaponAnim.js]]
+- 9 edges to [[_COMMUNITY_PlayerView.js]]
+- 4 edges to [[_COMMUNITY_ItemPreview.js]]
+- 3 edges to [[_COMMUNITY_main.js]]
+- 2 edges to [[_COMMUNITY_getItem]]
 - 1 edge to [[_COMMUNITY_Quality.js]]
-- 1 edge to [[_COMMUNITY_elise-entities.test.js]]
-- 1 edge to [[_COMMUNITY_sleep.js]]
+- 1 edge to [[_COMMUNITY_ItemEntity]]
+- 1 edge to [[_COMMUNITY_EntityManager.js]]
+- 1 edge to [[_COMMUNITY_heldItem.js]]
+- 1 edge to [[_COMMUNITY_simulation-hooks.js]]
 
 ## Top bridge nodes
-- [[PlayerView]] - degree 24, connects to 7 communities
-- [[dot-update()_22]] - degree 11, connects to 4 communities
-- [[releaseFollow()]] - degree 6, connects to 3 communities
-- [[dot-updateHand()]] - degree 11, connects to 2 communities
+- [[PlayerView]] - degree 24, connects to 5 communities
+- [[tintHeldItem()]] - degree 6, connects to 4 communities
+- [[dot-update()_17]] - degree 11, connects to 3 communities
+- [[dot-updateModel()]] - degree 8, connects to 3 communities
 - [[ease()]] - degree 6, connects to 2 communities

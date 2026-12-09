@@ -1,12 +1,12 @@
 ---
 source_file: "src/audio/pools.js"
 type: "code"
-community: "audio/index.js"
+community: "initAudioAndParticles"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/audio/indexjs
+  - community/initAudioAndParticles
 ---
 
 # .allow()
@@ -15,4 +15,4 @@ tags:
 - [[dot-play()]] - `calls` [INFERRED]
 - [[RateLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/audio/indexjs
+#graphify/code #graphify/EXTRACTED #community/initAudioAndParticles

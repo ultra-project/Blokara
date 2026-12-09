@@ -1,19 +1,17 @@
 ---
-source_file: "src/world/simulation.js"
+source_file: "src/gameplay/BlockEntities.js"
 type: "code"
-community: "Simulation"
-location: "L559"
+community: "BlockEntities"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Simulation
+  - community/BlockEntities
 ---
 
 # .restore()
 
 ## Connections
-- [[dot-park()]] - `calls` [EXTRACTED]
-- [[dot-scheduleTick()]] - `calls` [EXTRACTED]
-- [[Simulation]] - `method` [EXTRACTED]
+- [[BlockEntities]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Simulation
+#graphify/code #graphify/EXTRACTED #community/BlockEntities

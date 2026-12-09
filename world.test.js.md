@@ -1,12 +1,12 @@
 ---
 source_file: "tests/world.test.js"
 type: "code"
-community: "survie.test.js"
+community: "world.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/worldtestjs
 ---
 
 # world.test.js
@@ -28,7 +28,7 @@ tags:
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[buildChunkMesh()]] - `imports` [EXTRACTED]
-- [[chunk()_2]] - `contains` [EXTRACTED]
+- [[chunk()_4]] - `contains` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[decodeChunk()]] - `imports` [EXTRACTED]
 - [[encodeChunk()]] - `imports` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[stateOf()]] - `imports` [EXTRACTED]
 - [[withState()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/worldtestjs

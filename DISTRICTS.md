@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseCity.js"
 type: "code"
-community: "elise-ville.test.js"
+community: "EliseGenerator.js"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/elise-villetestjs
+  - community/EliseGeneratorjs
 ---
 
 # DISTRICTS
@@ -15,4 +15,4 @@ tags:
 - [[EliseCity.js]] - `contains` [EXTRACTED]
 - [[elise-ville.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/elise-villetestjs
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ignite()]] - `calls` [EXTRACTED]
-- [[posKey()_2]] - `calls` [EXTRACTED]
+- [[posKey()]] - `calls` [EXTRACTED]
 - [[voltite.js]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/voltitejs

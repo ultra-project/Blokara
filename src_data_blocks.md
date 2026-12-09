@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "survie.test.js"
+community: "world.test.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/worldtestjs
 ---
 
 # src_data_blocks
@@ -14,4 +14,4 @@ tags:
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/survietestjs
+#graphify/concept #graphify/EXTRACTED #community/worldtestjs

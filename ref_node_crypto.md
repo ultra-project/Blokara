@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "blockIndex"
+community: "nature.test.js"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/naturetestjs
 ---
 
 # ref_node_crypto
@@ -17,4 +17,4 @@ tags:
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/blockIndex
+#graphify/concept #graphify/EXTRACTED #community/naturetestjs

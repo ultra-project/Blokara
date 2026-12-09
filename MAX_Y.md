@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "survie.test.js"
+community: "BLOCK_DEFS"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/BLOCK_DEFS
 ---
 
 # MAX_Y
@@ -25,6 +25,7 @@ tags:
 - [[simulation.js]] - `imports` [EXTRACTED]
 - [[structurescommon.js]] - `imports` [EXTRACTED]
 - [[treePlacement.js]] - `imports` [EXTRACTED]
+- [[water.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/BLOCK_DEFS

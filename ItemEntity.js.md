@@ -1,12 +1,12 @@
 ---
 source_file: "src/entity/ItemEntity.js"
 type: "code"
-community: "heldItem.js"
+community: "EntityManager.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/heldItemjs
+  - community/EntityManagerjs
 ---
 
 # ItemEntity.js
@@ -27,7 +27,7 @@ tags:
 - [[canMergeStacks()]] - `contains` [EXTRACTED]
 - [[disposeHeldItem()]] - `imports` [EXTRACTED]
 - [[entity.test.js]] - `imports_from` [EXTRACTED]
-- [[getItem()_1]] - `imports` [EXTRACTED]
+- [[getItem()]] - `imports` [EXTRACTED]
 - [[heldItem.js]] - `imports_from` [EXTRACTED]
 - [[items.js]] - `imports_from` [EXTRACTED]
 - [[maxStack()]] - `imports` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[three]] - `imports_from` [EXTRACTED]
 - [[tintHeldItem()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/heldItemjs
+#graphify/code #graphify/EXTRACTED #community/EntityManagerjs

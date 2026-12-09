@@ -1,17 +1,17 @@
 ---
-source_file: "src/entity/Fireball.js"
+source_file: "src/entity/ai.js"
 type: "code"
-community: "Fireball"
-location: "L22"
+community: "FugitiveGoal"
+location: "L962"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fireball
+  - community/FugitiveGoal
 ---
 
 # .constructor()
 
 ## Connections
-- [[Fireball]] - `method` [EXTRACTED]
+- [[FugitiveGoal]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fireball
+#graphify/code #graphify/EXTRACTED #community/FugitiveGoal

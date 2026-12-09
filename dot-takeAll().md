@@ -1,12 +1,12 @@
 ---
 source_file: "src/items/Inventory.js"
 type: "code"
-community: "Inventory"
+community: "isLiquid"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inventory
+  - community/isLiquid
 ---
 
 # .takeAll()
@@ -16,4 +16,4 @@ tags:
 - [[dot-die()_1]] - `calls` [INFERRED]
 - [[Inventory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inventory
+#graphify/code #graphify/EXTRACTED #community/isLiquid

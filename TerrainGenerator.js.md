@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/TerrainGenerator.js"
 type: "code"
-community: "blockIndex"
+community: "TerrainGenerator.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/blockIndex
+  - community/TerrainGeneratorjs
 ---
 
 # TerrainGenerator.js
@@ -27,23 +27,28 @@ tags:
 - [[ORE_EMERALD]] - `contains` [EXTRACTED]
 - [[ORE_GOLD_BADLANDS]] - `contains` [EXTRACTED]
 - [[ROCK_BLOBS]] - `contains` [EXTRACTED]
+- [[SCRATCH_AQ]] - `contains` [EXTRACTED]
 - [[SEA_LEVEL]] - `imports` [EXTRACTED]
 - [[STRATA]] - `contains` [EXTRACTED]
 - [[SimplexNoise]] - `imports` [EXTRACTED]
 - [[Structures]] - `imports` [EXTRACTED]
 - [[TerrainGenerator]] - `contains` [EXTRACTED]
+- [[aquiferAt()]] - `imports` [EXTRACTED]
 - [[asie.test.js]] - `imports_from` [EXTRACTED]
 - [[biomes.js]] - `re_exports` [EXTRACTED]
 - [[biomes.test.js]] - `imports_from` [EXTRACTED]
 - [[blockIndex()]] - `imports` [EXTRACTED]
 - [[blocks.js]] - `imports_from` [EXTRACTED]
 - [[carrieres.test.js]] - `imports_from` [EXTRACTED]
+- [[cavernBoost()]] - `imports` [EXTRACTED]
 - [[constants.js]] - `imports_from` [EXTRACTED]
 - [[decorateCaves()]] - `imports` [EXTRACTED]
 - [[decorateDeep()]] - `imports` [EXTRACTED]
+- [[decorateLakes()]] - `imports` [EXTRACTED]
 - [[decorateSulfur()]] - `imports` [EXTRACTED]
 - [[dimensions.js]] - `imports_from` [EXTRACTED]
 - [[featuresvegetation.js]] - `imports_from` [EXTRACTED]
+- [[floodStructures()]] - `imports` [EXTRACTED]
 - [[hash2D()]] - `imports` [EXTRACTED]
 - [[light.test.js]] - `imports_from` [EXTRACTED]
 - [[main.js]] - `imports_from` [EXTRACTED]
@@ -51,15 +56,19 @@ tags:
 - [[mulberry32()]] - `imports` [EXTRACTED]
 - [[nature.test.js]] - `imports_from` [EXTRACTED]
 - [[noise.js]] - `imports_from` [EXTRACTED]
+- [[placeCaveFalls()]] - `imports` [EXTRACTED]
 - [[placeTrees()]] - `imports` [EXTRACTED]
 - [[placeVegetation()]] - `imports` [EXTRACTED]
+- [[placeWaterfalls()]] - `imports` [EXTRACTED]
 - [[pyramides.test.js]] - `imports_from` [EXTRACTED]
-- [[smooth()]] - `contains` [EXTRACTED]
+- [[smooth()_3]] - `contains` [EXTRACTED]
 - [[spline()]] - `contains` [EXTRACTED]
 - [[structuresindex.js]] - `imports_from` [EXTRACTED]
 - [[touchesAir()]] - `contains` [EXTRACTED]
 - [[treePlacement.js]] - `imports_from` [EXTRACTED]
 - [[triangular()]] - `contains` [EXTRACTED]
+- [[water.js]] - `imports_from` [EXTRACTED]
+- [[water.test.js]] - `imports_from` [EXTRACTED]
 - [[world.test.js]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/blockIndex
+#graphify/code #graphify/EXTRACTED #community/TerrainGeneratorjs

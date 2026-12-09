@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/constants.js"
 type: "code"
-community: "survie.test.js"
+community: "nature.test.js"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/naturetestjs
 ---
 
 # SEA_LEVEL
@@ -25,6 +25,7 @@ tags:
 - [[quarries.js]] - `imports` [EXTRACTED]
 - [[treePlacement.js]] - `imports` [EXTRACTED]
 - [[village.js]] - `imports` [EXTRACTED]
+- [[water.js]] - `imports` [EXTRACTED]
 - [[world.test.js]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/naturetestjs

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gameplay/stations.js"
 type: "code"
-community: ".updateActions"
+community: "crafting.js"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/updateActions
+  - community/craftingjs
 ---
 
 # stationOf()
@@ -17,4 +17,4 @@ tags:
 - [[fonctionnels.test.js]] - `imports` [EXTRACTED]
 - [[stations.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/updateActions
+#graphify/code #graphify/EXTRACTED #community/craftingjs

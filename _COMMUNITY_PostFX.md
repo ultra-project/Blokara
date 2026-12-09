@@ -9,7 +9,7 @@ members: 9
 
 ## Members
 - [[dot-addOverlay()]] - code - src/render/PostFX.js
-- [[dot-constructor()_8]] - code - src/render/PostFX.js
+- [[dot-constructor()_24]] - code - src/render/PostFX.js
 - [[dot-render()_1]] - code - src/render/PostFX.js
 - [[dot-setQuality()]] - code - src/render/PostFX.js
 - [[dot-setSize()]] - code - src/render/PostFX.js
@@ -27,7 +27,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_main.js]]
-- 1 edge to [[_COMMUNITY_Mob.js]]
+- 1 edge to [[_COMMUNITY_three]]
 
 ## Top bridge nodes
 - [[PostFX.js]] - degree 5, connects to 2 communities

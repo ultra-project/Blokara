@@ -1,29 +1,15 @@
 ---
 type: community
-members: 30
+members: 19
 ---
 
 # NetherGenerator.js
 
-**Members:** 30 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-blocksTree()]] - code - src/world/structures/nether/index.js
-- [[dot-chestsInChunk()]] - code - src/world/structures/nether/index.js
-- [[dot-constructor()_57]] - code - src/world/NetherGenerator.js
-- [[dot-constructor()_58]] - code - src/world/noise.js
-- [[dot-constructor()_59]] - code - src/world/structures/nether/index.js
-- [[dot-constructor()_60]] - code - src/world/TerrainGenerator.js
-- [[dot-find()]] - code - src/world/structures/nether/index.js
-- [[dot-namesAt()]] - code - src/world/structures/nether/index.js
-- [[dot-noise3D()]] - code - src/world/noise.js
-- [[dot-overlapsKind()]] - code - src/world/structures/nether/index.js
-- [[dot-place()_1]] - code - src/world/structures/nether/index.js
-- [[dot-plan()]] - code - src/world/structures/nether/index.js
-- [[dot-plansIn()]] - code - src/world/structures/nether/index.js
-- [[dot-sampleCaveGrids()]] - code - src/world/TerrainGenerator.js
-- [[dot-structuresAt()]] - code - src/world/NetherGenerator.js
 - [[BIOME_POINTS]] - code - src/world/NetherGenerator.js
+- [[DIMENSIONS]] - code - src/world/dimensions.js
 - [[HOST]] - code - src/world/NetherGenerator.js
 - [[LAVA_FALL]] - code - src/world/NetherGenerator.js
 - [[LAVA_LEVEL]] - code - src/world/NetherGenerator.js
@@ -33,11 +19,14 @@ members: 30
 - [[NETHER_CEILING]] - code - src/world/NetherGenerator.js
 - [[NETHER_FLOOR]] - code - src/world/NetherGenerator.js
 - [[NetherGenerator.js]] - code - src/world/NetherGenerator.js
-- [[NetherStructures]] - code - src/world/structures/nether/index.js
 - [[OPEN]] - code - src/world/NetherGenerator.js
-- [[SCRATCH_1]] - code - src/world/NetherGenerator.js
+- [[SCRATCH_2]] - code - src/world/NetherGenerator.js
 - [[SOLID_1]] - code - src/world/NetherGenerator.js
-- [[SimplexNoise]] - code - src/world/noise.js
+- [[chunkWorker.js]] - code - src/world/chunkWorker.js
+- [[createGenerator()]] - code - src/world/dimensions.js
+- [[dimensions.js]] - code - src/world/dimensions.js
+- [[generatedBlocks()]] - code - tests/obtention.test.js
+- [[transferList()]] - code - src/world/mesher.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,20 +36,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_hash2D]]
-- 5 edges to [[_COMMUNITY_blockIndex]]
-- 4 edges to [[_COMMUNITY_structuresindex.js]]
-- 4 edges to [[_COMMUNITY_behaviors.js]]
-- 3 edges to [[_COMMUNITY_citadelle.js]]
-- 3 edges to [[_COMMUNITY_ChunkWriter]]
-- 3 edges to [[_COMMUNITY_blocks.js]]
-- 3 edges to [[_COMMUNITY_survie.test.js]]
-- 2 edges to [[_COMMUNITY_main.js]]
+- 17 edges to [[_COMMUNITY_BLOCK_DEFS]]
+- 5 edges to [[_COMMUNITY_NetherGenerator]]
+- 5 edges to [[_COMMUNITY_main.js]]
+- 3 edges to [[_COMMUNITY_mesher.js]]
+- 3 edges to [[_COMMUNITY_getItem]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator]]
+- 2 edges to [[_COMMUNITY_EliseGenerator]]
+- 2 edges to [[_COMMUNITY_TerrainGenerator.js]]
+- 2 edges to [[_COMMUNITY_blockIndex]]
+- 2 edges to [[_COMMUNITY_blocks.js]]
+- 2 edges to [[_COMMUNITY_citadelle.js]]
+- 1 edge to [[_COMMUNITY_ChunkWriter]]
+- 1 edge to [[_COMMUNITY_structuresindex.js]]
 - 1 edge to [[_COMMUNITY_withState]]
+- 1 edge to [[_COMMUNITY_WorkerPool]]
+- 1 edge to [[_COMMUNITY_EliseGenerator.js]]
 
 ## Top bridge nodes
-- [[NetherGenerator.js]] - degree 30, connects to 9 communities
-- [[SimplexNoise]] - degree 9, connects to 3 communities
-- [[dot-place()_1]] - degree 5, connects to 2 communities
-- [[dot-constructor()_60]] - degree 3, connects to 2 communities
+- [[NetherGenerator.js]] - degree 30, connects to 10 communities
+- [[dimensions.js]] - degree 15, connects to 8 communities
+- [[createGenerator()]] - degree 11, connects to 6 communities
+- [[chunkWorker.js]] - degree 10, connects to 3 communities
 - [[NETHER_BIOME_NAMES_FR]] - degree 3, connects to 2 communities

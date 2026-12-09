@@ -1,12 +1,12 @@
 ---
 source_file: "tests/light.test.js"
 type: "code"
-community: "survie.test.js"
+community: "light.test.js"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/survietestjs
+  - community/lighttestjs
 ---
 
 # light.test.js
@@ -35,4 +35,4 @@ tags:
 - [[stone()]] - `indirect_call` [INFERRED]
 - [[tunnelWorld()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/survietestjs
+#graphify/code #graphify/EXTRACTED #community/lighttestjs

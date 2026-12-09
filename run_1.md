@@ -12,6 +12,6 @@ tags:
 # run
 
 ## Connections
-- [[steps_3]] - `contains` [EXTRACTED]
+- [[steps_4]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/steps

@@ -1,12 +1,12 @@
 ---
 source_file: "src/world/EliseCity.js"
 type: "code"
-community: "EliseCity.js"
+community: "EliseGenerator.js"
 location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EliseCityjs
+  - community/EliseGeneratorjs
 ---
 
 # shaftColumn()
@@ -15,4 +15,4 @@ tags:
 - [[EliseCity.js]] - `contains` [EXTRACTED]
 - [[towerPlot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EliseCityjs
+#graphify/code #graphify/EXTRACTED #community/EliseGeneratorjs
