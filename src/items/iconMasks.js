@@ -1,6 +1,44 @@
 // Masques 16×16 d'objets précis (papier, marteau de juge, armures, nourriture…), même légende que icons.js.
 // k = encre, b = ligne bleue, W = ombre du papier, y/Y = or, l/L = feuillage.
 export const MASKS_OBJETS = {
+  // Élytres : deux étuis d'ailes de coléoptère, vert métallique (h), reflets violets (p).
+  elytres: [
+    '................',
+    '......oooo......',
+    '.....oHooho.....',
+    '....oHwooHho....',
+    '....oHwooHho....',
+    '...oHwhoohHho...',
+    '...oHhpooPhho...',
+    '..oHhhpooPhhho..',
+    '..oHhphoohPhho..',
+    '..ohhhhDDhhhho..',
+    '.oHhphhDDhhPhho.',
+    '.ohhhhDooDhhhho.',
+    '.ohhhDo..oDhhho.',
+    '.ohhDo....oDhho.',
+    '..ooo......ooo..',
+    '................',
+  ],
+  // Membrane d'engoulevent : peau fine et translucide, veinée (p).
+  membrane_engoulevent: [
+    '................',
+    '..oo.......oo...',
+    '.oHHoo...ooHho..',
+    '.oHhhhoooohhhDo.',
+    '..ohwhhhhhhhhDo.',
+    '..ohhPhhhhPhhDo.',
+    '..ohhhPhhPhhhDo.',
+    '.ohhhhhPPhhhhDo.',
+    '.oHhwhhPPhhhhDo.',
+    '.ohhhhPhhPhhDo..',
+    '..ohhPhhhhPhDo..',
+    '..ohhhhhhhhhDo..',
+    '...ohhhoohhDo...',
+    '....ooo..ooo....',
+    '................',
+    '................',
+  ],
   potion_splash: [
     '......oooo......',
     '......oSSo......',

@@ -5,6 +5,7 @@ import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
 import { modelBoxes, CONN, POLE, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
 import { STATION_MODELS, stationRole, stationOffset, stationEndsX } from '../world/stationModels.js';
 import { MASKS_OBJETS } from './iconMasks.js';
+import { TEX_SET, TEX_FRONT, TEX_ROLE, texPixel } from '../world/blockTextures.js';
 import { drawFlowerSprite, drawSunflowerHead, drawBlackRose } from './flowerSprites.js';
 
 // Légende : h = couleur du matériau, H = matériau clair, D = matériau sombre,
@@ -1587,6 +1588,12 @@ export function dynamitePixel(face, px, py, paper, grain = 0.5) {
 }
 
 function blockPixel(def, fi, x, y, color, k, flat = false) {
+  if (TEX_SET[def.num] >= 0) {
+    // Texture peinte (world/blockTextures.js), la même que sur le terrain ; face avant à gauche.
+    const [px, py] = facePx(fi, x, y, flat);
+    const role = fi === 0 ? TEX_ROLE.top : fi === 1 && !flat && TEX_FRONT[def.num] !== 255 ? TEX_ROLE.front : TEX_ROLE.side;
+    return [texPixel(def.num, role, px, py), flat ? 1 : [1, 0.8, 0.62][fi]];
+  }
   if (def.key === 'spectre_desseche') {
     // Spectre desséché : mêmes plis, craquelures et visage endormi que le shader de terrain (stade 0).
     const [px, py] = facePx(fi, x, y, flat);
