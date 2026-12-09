@@ -39,6 +39,7 @@ import { TreeFalls, bindTreeFalls } from './render/treeFall.js';
 import { ChestAnimations, bindChestAnimations } from './render/chestAnimations.js';
 import { PoleSlideFX } from './render/poleSlideFX.js';
 import { WorkbenchAnimations, bindWorkbenchAnimations } from './render/workbenchAnimations.js';
+import { StationAnimations, bindStationAnimations } from './render/stationAnimations.js';
 import { BlockDecor } from './render/blockDecor.js';
 import { SignEditor } from './ui/SignEditor.js';
 import { NameTagEditor } from './ui/NameTagEditor.js';
@@ -332,6 +333,8 @@ bindChestAnimations(events, chestAnims);
 const poleFX = new PoleSlideFX({ scene, events, player, world: () => player.world ?? world, firstPerson: () => view.firstPerson });
 const workbenchAnims = new WorkbenchAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
 bindWorkbenchAnimations(events, workbenchAnims);
+const stationAnims = new StationAnimations({ scene, world, particles: fx.particles, events, eye: () => player.eye ?? camera.position });
+bindStationAnimations(events, stationAnims);
 // Mannequins d'armurier : support de bois articulé, armure, poses, vacillement, casse (render/mannequins.js).
 const mannequins = new Mannequins({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities, particles: fx.particles, player: () => player });
 bindMannequins(events, mannequins);
@@ -431,7 +434,7 @@ prep.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...treeFalls.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects()]);
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -885,6 +888,7 @@ function frame() {
   chestAnims.update(dt);
   poleFX.update(dt);
   workbenchAnims.update(dt);
+  stationAnims.update(dt);
   throwables.update(dt);
   leashes.update();
   blockDecor.update(dt, player.position);
@@ -1030,4 +1034,4 @@ function parseSeed(value) {
 }
 
 // Pour bidouiller dans la console du navigateur.
-window.blokara = { intro, enchantTables, beaconBeams, shellBoxes, mannequins, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };
+window.blokara = { intro, enchantTables, beaconBeams, shellBoxes, mannequins, throwables, nameTagEditor, bookScreen, tradeScreen, leashes, view, portalOpening, stats, title, sheet, showPause, audio: fx.audio, particles: fx.particles, blockAnims, treeFalls, chestAnims, workbenchAnims, stationAnims, poleFX, blockDecor, signEditor, chat, options, events, world, player, entities, scene, camera, seed, cycle, renderer, postfx, save, storage, blockEntities, screen, hud, minimap, worldMap, dimension, BLOCK, travel, survival };

@@ -3,6 +3,7 @@
 import { getItem } from './items.js';
 import { BLOCK_DEFS, BLOCK_STYLE, withState } from '../world/blocks.js';
 import { modelBoxes, CONN, POLE, ESSENCES, boxStyleColor, WORKBENCH_ROLE, sawRole } from '../world/mesher.js';
+import { STATION_MODELS, stationRole } from '../world/stationModels.js';
 import { MASKS_OBJETS } from './iconMasks.js';
 import { drawFlowerSprite, drawSunflowerHead, drawBlackRose } from './flowerSprites.js';
 
@@ -1118,6 +1119,141 @@ function drawWorkbenchIcon(ctx, def) {
   }
 }
 
+// --- Postes de travail en 3D (stationModels.js) : mêmes pièces, dessin simplifié du shader (stationTexel) ---
+/** Couleur d'un pixel d'une pièce de poste (face : 0 dessus, 2 côté), ou null (trou). */
+export function stationPixel(kind, role, face, x, y) {
+  const mul = (c, k) => [c[0] * k, c[1] * k, c[2] * k];
+  const top = face === 0;
+  const g = 0.92 + hashPix(x, y, 13 + kind * 7 + role) * 0.16;
+  const planks = (w, seed) => mul(w, (top && y % 4 === 0 ? 0.62 : 1) * (0.86 + 0.2 * hashPix(x >> 2, y, seed)) * g);
+  const steel = [0.3, 0.31, 0.34], brass = [0.86, 0.66, 0.26], parch = [0.86, 0.78, 0.6];
+  if (kind === 0) {
+    const oak = [0.3, 0.2, 0.12];
+    switch (role) {
+      case 0: return planks(oak, 11);
+      case 1: return top ? ((x === 1 || x === 14 || y === 1 || y === 14) && (x + y) % 4 === 0 ? mul(steel, 1.9) : mul(steel, 0.95 * g)) : mul(steel, 1.1);
+      case 2: return y < 2 ? mul(steel, 1.1) : mul(oak, g);
+      case 12: return (y === 8 && x >= 5 && x <= 10) || (y === 9 && x >= 5 && x <= 11) ? mul(steel, 1.3) : planks(oak, 31);
+      case 3: case 4: return planks(mul(oak, role === 4 ? 0.75 : 0.95), 31);
+      case 5: return y === 4 || y === 6 ? mul(steel, 1.2) : mul([0.42, 0.29, 0.17], x % 2 ? 1 : 0.88);
+      case 6: return [0.14, 0.26, 0.38];
+      case 7: return top && x % 2 && y % 2 ? [0.04, 0.04, 0.04] : mul([0.2, 0.2, 0.23], g);
+      case 8: return mul([0.34, 0.21, 0.12], top ? 1.25 : 0.95);
+      case 9: return mul(steel, top ? 1.6 : 1.05);
+      case 10: return mul([0.68, 0.68, 0.72], top ? 1.15 : 0.85);
+      default: return oak;
+    }
+  }
+  if (kind === 1) {
+    const walnut = [0.32, 0.21, 0.13];
+    switch (role) {
+      case 0: case 1: case 2: case 7: return planks(mul(walnut, role === 7 ? 0.72 : 1), 51);
+      case 3: return y === 10 && x >= 6 && x <= 9 ? parch : y === 9 && (x === 7 || x === 8) ? brass : planks(walnut, 54);
+      case 4: {
+        const land = hashPix(x >> 2, y >> 2, 91) * 0.6 + hashPix(x >> 1, y >> 1, 92) * 0.4;
+        if (Math.abs(y - (5 + 3 * Math.sin(x * 0.5))) < 0.6 && x % 2 === 0 && x > 3 && x < 12) return [0.68, 0.12, 0.1];
+        return land > 0.5 ? [0.66, 0.68, 0.44] : [0.66, 0.72, 0.7];
+      }
+      case 5: return top ? ((x + y) % 2 ? [0.92, 0.88, 0.76] : [0.72, 0.14, 0.1]) : mul(brass, 0.85);
+      case 6: return [0.1, 0.12, 0.25];
+      case 8: return x % 16 === 7 || x % 16 === 8 ? [0.62, 0.12, 0.12] : mul(parch, g);
+      case 9: return mul(parch, (x + y) % 2 ? 0.75 : 0.95);
+      case 10: return mul(brass, top && (x + y) % 2 === 0 ? 0.72 : 1);
+      default: return walnut;
+    }
+  }
+  if (kind === 2) {
+    const birch = [0.84, 0.76, 0.58];
+    switch (role) {
+      case 0: return planks(birch, 61);
+      case 1: return hashPix(x, y >> 1, 62) > 0.86 ? [0.2, 0.18, 0.16] : mul(birch, 0.92 * g);
+      case 3: {
+        if (top) return planks(birch, 63);
+        const d = Math.max(Math.abs((x % 16) - 7.5), Math.abs(y - 7.5) * 1.15);
+        if (d < 1) return [0.95, 0.76, 0.2];
+        if (d < 4.6) return Math.floor(d) % 2 === 0 ? [0.78, 0.16, 0.12] : [0.93, 0.9, 0.82];
+        return planks(birch, 63);
+      }
+      case 4: return mul([0.72, 0.56, 0.34], top ? 1.15 : 0.9);
+      case 5: return mul([0.22, 0.22, 0.24], top ? 1.5 : 1);
+      case 6: return top && y % 2 === 0 ? [0.8, 0.18, 0.14] : [0.95, 0.94, 0.9];
+      case 7: { const h = hashPix(x, y >> 1, 77); return h > 0.75 ? [0.78, 0.2, 0.14] : h > 0.4 ? [0.95, 0.94, 0.9] : [0.72, 0.72, 0.7]; }
+      case 8: return mul([0.17, 0.17, 0.19], 0.8 + 0.5 * hashPix(x >> 1, y >> 1, 78));
+      default: return birch;
+    }
+  }
+  const oakL = [0.56, 0.39, 0.22], w0 = [0.72, 0.18, 0.16], w1 = [0.2, 0.38, 0.62], w2 = [0.92, 0.86, 0.66];
+  switch (role) {
+    case 0: return mul(oakL, g);
+    case 1: { const b = ((x % 16) >> 1) % 3; return b === 0 ? w0 : b === 1 ? w1 : w2; }
+    case 2: case 4: { const dm = Math.abs((x % 16) - 7.5) + Math.abs((y % 6) - 3); return mul(dm < 2 ? w0 : dm < 3.5 ? w2 : w1, (x + y) % 2 ? 1 : 0.86); }
+    case 3: return face === 2 && x % 2 ? null : w2;
+    case 5: return mul(oakL, 0.78 * g);
+    case 6: return (x % 16 === 6 || x % 16 === 7) ? w0 : mul([0.62, 0.44, 0.26], top ? 1.2 : 1);
+    default: return oakL;
+  }
+}
+
+/**
+ * Icône d'un modèle en boîtes, à la profondeur près (tampon de profondeur par pixel) : on voit le dessus
+ * et les faces +z (façade, vers le spectateur) et +x de chaque boîte. pixel(boîte, face, x, y) → couleur.
+ */
+function drawDepthBoxes(ctx, boxes, pixel) {
+  const depth = new Float32Array(32 * 32).fill(-1e9);
+  const out = new Array(32 * 32).fill(null);
+  const faces = (b) => {
+    const [x0, y0, z0, x1, y1, z1] = b;
+    return [
+      { o: [x0, y1, z0], a: [x1 - x0, 0, 0], c: [0, 0, z1 - z0], face: 0, k: 1, px: (p) => [p[0], p[2]] },
+      { o: [x0, y1, z1], a: [x1 - x0, 0, 0], c: [0, y0 - y1, 0], face: 2, k: 0.82, px: (p) => [p[0], p[1]] },
+      { o: [x1, y1, z0], a: [0, 0, z1 - z0], c: [0, y0 - y1, 0], face: 2, k: 0.64, px: (p) => [p[2], p[1]], endX: true },
+    ];
+  };
+  for (const b of boxes) {
+    for (const f of faces(b)) {
+      const P = (q) => iso(q[0] / 16, q[1] / 16, q[2] / 16);
+      const o = P(f.o), A = P([f.o[0] + f.a[0], f.o[1] + f.a[1], f.o[2] + f.a[2]]), C = P([f.o[0] + f.c[0], f.o[1] + f.c[1], f.o[2] + f.c[2]]);
+      const a = [A[0] - o[0], A[1] - o[1]], c = [C[0] - o[0], C[1] - o[1]];
+      const det = a[0] * c[1] - a[1] * c[0];
+      if (Math.abs(det) < 1e-6) continue;
+      const xs = [o[0], A[0], C[0], A[0] + c[0]], ys = [o[1], A[1], C[1], A[1] + c[1]];
+      for (let y = Math.max(0, Math.floor(Math.min(...ys))); y < Math.min(32, Math.ceil(Math.max(...ys))); y++) {
+        for (let x = Math.max(0, Math.floor(Math.min(...xs))); x < Math.min(32, Math.ceil(Math.max(...xs))); x++) {
+          const px = x + 0.5 - o[0], py = y + 0.5 - o[1];
+          const u = (px * c[1] - py * c[0]) / det, v = (a[0] * py - a[1] * px) / det;
+          if (u < -0.001 || u > 1.001 || v < -0.001 || v > 1.001) continue;
+          const q = [f.o[0] + f.a[0] * u + f.c[0] * v, f.o[1] + f.a[1] * u + f.c[1] * v, f.o[2] + f.a[2] * u + f.c[2] * v];
+          const d = q[0] + q[1] + q[2];
+          const i = y * 32 + x;
+          if (d < depth[i] - 0.01) continue;
+          const [tx, ty] = f.px(q);
+          const col = pixel(b, f.face, Math.min(15, Math.floor(tx)), Math.min(15, Math.floor(ty - 0.001)), f.endX);
+          if (!col) continue;
+          depth[i] = d;
+          out[i] = [col[0] * f.k, col[1] * f.k, col[2] * f.k];
+        }
+      }
+    }
+  }
+  for (let i = 0; i < out.length; i++) {
+    if (!out[i]) continue;
+    ctx.fillStyle = rgbArr(out[i], 1);
+    ctx.fillRect(i % 32, Math.floor(i / 32), 1, 1);
+  }
+}
+
+function drawStationIcon(ctx, def) {
+  const model = STATION_MODELS[def.model];
+  const sdef = BLOCK_DEFS[withState(def.num, { facing: 's' })];
+  const boxes = modelBoxes(sdef).map((b) => [...b.slice(0, 6).map((v) => v * 16), b[6]]);
+  drawDepthBoxes(ctx, boxes, (b, face, x, y, endX) => {
+    const alongX = b[3] - b[0] > b[5] - b[2];
+    // Faces vues : dessus (0), façade +z (FACES 4 ; la façade du modèle tourné vers le sud) et +x (FACES 2).
+    const f = face === 0 ? 0 : endX ? 2 : 4;
+    return stationPixel(model.kind, stationRole(model, b[6], f, 4, alongX), face, x, y);
+  });
+}
+
 /** Icône en boîtes isométriques (escaliers, dalles, barrières, murets, lits…). */
 function drawIsoBoxes(ctx, def, boxes) {
   const sorted = [...boxes].sort((a, b) => (a[0] + a[2] + a[1] * 0.01) - (b[0] + b[2] + b[1] * 0.01));
@@ -1679,6 +1815,7 @@ function drawBlockIcon(ctx, def) {
     case 'cube': case 'liquid': drawBlock(ctx, def); return;
     case 'chest': drawChestIcon(ctx, def); return;
     case 'workbench': drawWorkbenchIcon(ctx, def); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': drawStationIcon(ctx, def); return;
     default: drawIsoBoxes(ctx, def, iconBoxes(def));
   }
 }
