@@ -61,9 +61,11 @@ import { ElytraFX, bindElytraFX } from './render/elytraFX.js';
 import { WeaponFX, bindWeaponFX } from './render/weaponFX.js';
 import { MobArmorFX, bindMobArmorFX } from './render/mobArmorFX.js';
 import { BannerCloth, bindBannerCloth } from './render/bannerCloth.js';
+import { TrialFX, bindTrialFX } from './render/trialFX.js';
 import { buildTrident, disposeTrident, tintTridents } from './render/tridentModel.js';
 import { setTridentModel } from './gameplay/trident.js';
 import { tickBeacons } from './gameplay/balise.js';
+import { tickTrials, tickVaults } from './gameplay/epreuves.js';
 import { updateGlint } from './render/enchantGlint.js';
 import { t, blockName } from './i18n.js';
 import { guardShaders, warmUp } from './render/shaderGuard.js';
@@ -366,6 +368,9 @@ events.on('trident:channel', (e) => weatherFX?.strikeAt(e.x, e.y, e.z));
 // Bannières à motifs : étoffe tissée devant et derrière la toile, tissage animé à la pose (render/bannerCloth.js).
 const bannerCloth = new BannerCloth({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities, particles: fx.particles });
 bindBannerCloth(events, bannerCloth);
+// Générateurs et coffres-forts : miniature dans la cage, flammes, comètes d'apparition, clé en voxels (render/trialFX.js).
+const trialFX = new TrialFX({ scene, world: () => player.world ?? world, blockEntities: () => player.blockEntities ?? blockEntities, particles: fx.particles });
+bindTrialFX(events, trialFX);
 // Mannequins d'armurier : support de bois articulé, armure, poses, vacillement, casse (render/mannequins.js).
 const mannequins = new Mannequins({ scene, cycle, world: () => player.world ?? world, blockEntities: () => player.blockEntities, particles: fx.particles, player: () => player });
 bindMannequins(events, mannequins);
@@ -469,7 +474,7 @@ prep.add('monde', 2, (function* () {
 // shaders est préparée aussi.
 deferred.add('apparitions', 8, (function* () {
   const objs = [];
-  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects()]);
+  yield* sceneWarmObjects(objs, [portalOpening.warmObjects(), enchantTables.warmObjects(), beaconBeams.warmObjects(), shellBoxes.warmObjects(), mannequins.warmObjects(), ...chestAnims.warmObjects(), ...workbenchAnims.warmObjects(), ...stationAnims.warmObjects(), ...treeFalls.warmObjects(), trialFX.warmObjects()]);
   const flip = qualityChoice === 'auto' && dimShadows ? () => { cycle.sun.castShadow = !cycle.sun.castShadow; } : null;
   yield warmUp(renderer, scene, camera, objs, { flip, target: warmTarget, sliced: parallelShaders });
 })());
@@ -886,6 +891,12 @@ function frame() {
   portalOpening.update(dt);
   blockEntities.tick(dt, world);
   if (readyTime !== null) tickBeacons(player.blockEntities ?? blockEntities, player.world ?? world, player, dt);
+  if (readyTime !== null && !arrival) {
+    // Générateurs (donjons, salles des épreuves) et coffres-forts : l'épreuve est funeste la nuit.
+    const bes = player.blockEntities ?? blockEntities, w = player.world ?? world;
+    tickTrials({ bes, world: w, player, entities, dt, night: dimension.hasSky && !dimension.fixedDay && cycle.daylight < 0.35 });
+    tickVaults({ bes, world: w, entities, dt });
+  }
   // Pendant un chargement (écran titre ou arrivée dans une dimension), les workers sont relancés
   // dès qu'ils rendent un résultat, sans attendre l'image suivante.
   world.setEager(readyTime === null || !!arrival);
@@ -926,6 +937,7 @@ function frame() {
   shellBoxes.update(dt);
   mannequins.update(dt, player.position);
   bannerCloth.update(dt, player.position);
+  trialFX.update(dt, player.position);
   elytraFX.update(dt);
   weaponFX.update(dt);
   updateGlint(elapsed);
@@ -988,7 +1000,7 @@ function frame() {
   requestAnimationFrame(frame);
 }
 frame();
-if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, title, bannerCloth, frissons, cycle, get ready() { return readyTime !== null; } };
+if (import.meta.env.DEV) window.__blokara = { renderer, scene, camera, player, world, entities, screen, fx, portalOpening, view, events, title, bannerCloth, frissons, trialFX, blockEntities, cycle, get ready() { return readyTime !== null; } };
 
 // Vision nocturne (potion) : le terrain reçoit une lumière ambiante forte.
 function updateNightVision() {

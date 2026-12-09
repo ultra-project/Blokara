@@ -250,6 +250,66 @@ export const STATION_MODELS = {
       return out;
     },
   },
+
+  // Générateur de créatures : cage de fer forgé noirci, socle et chapeau rivetés, poteaux d'angle, barreaux
+  // et ceinture à mi-hauteur ; ajourée, pour qu'on voie tourner la créature en miniature et les flammes
+  // dedans (src/render/trialFX.js).
+  spawner: {
+    kind: 17,
+    roles: { sbase: 0, scap: 1, spost: 2, sbar: 3, sbelt: 4 },
+    top: { scap: 5 }, side: { sbase: 6 },
+    skip: { spost: 3, sbar: 3 },
+    boxesFor: () => {
+      const out = [[0, 0, 0, 16, 2, 16, 'sbase'], [0, 14, 0, 16, 16, 16, 'scap'],
+        [0, 2, 0, 2, 14, 2, 'spost'], [14, 2, 0, 16, 14, 2, 'spost'], [0, 2, 14, 2, 14, 16, 'spost'], [14, 2, 14, 16, 14, 16, 'spost']];
+      for (const u of [4.5, 7.5, 10.5]) {
+        out.push([u, 2, 0.25, u + 1, 14, 1.25, 'sbar'], [u, 2, 14.75, u + 1, 14, 15.75, 'sbar'],
+          [0.25, 2, u, 1.25, 14, u + 1, 'sbar'], [14.75, 2, u, 15.75, 14, u + 1, 'sbar']);
+      }
+      out.push([2, 7.5, 0, 14, 8.5, 1.5, 'sbelt'], [2, 7.5, 14.5, 14, 8.5, 16, 'sbelt'], [0, 7.5, 2, 1.5, 8.5, 14, 'sbelt'], [14.5, 7.5, 2, 16, 8.5, 14, 'sbelt']);
+      return out;
+    },
+  },
+  // Générateur des épreuves : socle de briques de tuf, liseré de cuivre patiné, cage de barreaux de cuivre
+  // et chapeau de cuivre percé d'un œil. L'œil change selon l'état : endormi, ouvert et orangé pendant
+  // l'épreuve, éteint au repos ; bleu glacé quand l'épreuve est funeste (la nuit).
+  trial_spawner: {
+    kind: 18,
+    roles: { tbase: 0, trim: 1, tpost: 2, tbar: 3, tcap: 4, tbarF: 9, trimF: 10 },
+    top: { tcap: 5 },
+    skip: { tpost: 3, tbar: 3, tbarF: 3 },
+    boxesFor: (st) => {
+      const f = st?.funeste, bar = f ? 'tbarF' : 'tbar', rim = f ? 'trimF' : 'trim';
+      const out = [[0, 0, 0, 16, 5, 16, 'tbase'], [0, 5, 0, 16, 6.5, 16, rim], [0, 14, 0, 16, 16, 16, 'tcap'],
+        [0, 6.5, 0, 2, 14, 2, 'tpost'], [14, 6.5, 0, 16, 14, 2, 'tpost'], [0, 6.5, 14, 2, 14, 16, 'tpost'], [14, 6.5, 14, 16, 14, 16, 'tpost']];
+      for (const u of [5, 10]) {
+        out.push([u, 6.5, 0.25, u + 1, 14, 1.25, bar], [u, 6.5, 14.75, u + 1, 14, 15.75, bar],
+          [0.25, 6.5, u, 1.25, 14, u + 1, bar], [14.75, 6.5, u, 15.75, 14, u + 1, bar]);
+      }
+      return out;
+    },
+    // Œil du chapeau (dessus) : 5 endormi, 6 ouvert, 7 éteint ; +3 funeste (8, 11, 12).
+    topFor: (st) => ({ tcap: (st?.etat === 'actif' ? 6 : st?.etat === 'repos' ? 7 : 5) + (st?.funeste ? (st?.etat === 'actif' ? 5 : st?.etat === 'repos' ? 5 : 3) : 0) }),
+  },
+  // Coffre-fort des épreuves : caisson de briques de tuf cerclé de cuivre, pieds de cuivre, porte blindée
+  // à grille et serrure en façade ; la porte s'illumine ouverte, s'éteint vide. Funeste : tuf bleui,
+  // serrure en os.
+  vault: {
+    kind: 19,
+    roles: { vbody: 0, vcorner: 3, vfoot: 4, vtop: 2, vbodyF: 10, vcornerF: 11 },
+    skip: { vcorner: 3, vcornerF: 3 },
+    boxesFor: (st) => {
+      const f = st?.funeste, body = f ? 'vbodyF' : 'vbody', corner = f ? 'vcornerF' : 'vcorner';
+      return [[0, 0, 0, 16, 1.5, 16, 'vfoot'], [1, 1.5, 1, 15, 14.5, 15, body], [0.5, 14.5, 0.5, 15.5, 16, 15.5, 'vtop'],
+        [0.5, 1.5, 0.5, 2.5, 14.5, 2.5, corner], [13.5, 1.5, 0.5, 15.5, 14.5, 2.5, corner], [0.5, 1.5, 13.5, 2.5, 14.5, 15.5, corner], [13.5, 1.5, 13.5, 15.5, 14.5, 15.5, corner]];
+    },
+    // Façade (porte) : 1 fermée, 5 ouverte, 6 vide ; funeste 7, 8, 9.
+    frontFor: (st) => {
+      const r = st?.etat === 'ouvert' ? 5 : st?.etat === 'vide' ? 6 : 1;
+      const k = st?.funeste ? { 1: 7, 5: 8, 6: 9 }[r] : r;
+      return { vbody: k, vbodyF: k };
+    },
+  },
   // Tourne-disque : meuble de noyer ronceux verni sur pieds noirs, façade à toile de haut-parleur tressée
   // et filet de laiton, deux boutons moletés ; platine noire cerclée de laiton, plateau d'aluminium à
   // points stroboscopiques, tapis de caoutchouc ou disque (sillons, étiquette, axe), bras de lecture chromé
@@ -348,7 +408,9 @@ export function stationEndsX(model, name, b, facing) {
 export const stationBoxes = (model, st) => (model.boxesFor ? model.boxesFor(st) : model.boxes);
 
 /** Rôle d'une boîte pour la face f (FACES de mesher.js : 0 dessus, 1 dessous, 2..5 côtés). */
-export function stationRole(model, name, f, front, endAxisX) {
+export function stationRole(model, name, f, front, endAxisX, st = null) {
+  if (f === 0 && model.topFor) { const r = model.topFor(st)[name]; if (r !== undefined) return r; }
+  if (f === front && model.frontFor) { const r = model.frontFor(st)[name]; if (r !== undefined) return r; }
   if (f === 0 && model.top?.[name] !== undefined) return model.top[name];
   if (f > 1 && model.side?.[name] !== undefined) return model.side[name];
   if (f === front && model.front?.[name] !== undefined) return model.front[name];

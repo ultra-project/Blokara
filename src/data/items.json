@@ -5026,6 +5026,37 @@
     "color": "#e2d2a8",
     "spots": "#5a5a62"
    }
+  },
+  {
+   "key": "cle_epreuves",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "cle_epreuves",
+    "color": "#c8743e",
+    "spots": "#f6b844"
+   }
+  },
+  {
+   "key": "cle_epreuves_funeste",
+   "kind": "material",
+   "stack": 64,
+   "icon": {
+    "shape": "cle_epreuves",
+    "color": "#5e5a6c",
+    "spots": "#5ad6e6"
+   }
+  },
+  {
+   "key": "carte_epreuves",
+   "kind": "gadget",
+   "stack": 16,
+   "explore": "epreuves",
+   "icon": {
+    "shape": "carte_explo",
+    "color": "#e2d2a8",
+    "spots": "#c06a2e"
+   }
   }
  ]
 }

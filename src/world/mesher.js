@@ -874,7 +874,7 @@ function pushModel(t, def, x, y, z, wx, wz, tint, light) {
       return;
     }
     case 'workbench': pushWorkbench(t, def, x, y, z, tint); return;
-    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': case 'beehive': pushStation(t, def, x, y, z, tint); return;
+    case 'smithing': case 'cartography': case 'fletching': case 'loom': case 'anvil': case 'grindstone': case 'stonecutter': case 'alembic': case 'composter': case 'lectern': case 'cauldron': case 'bell': case 'campfire': case 'jukebox': case 'enchanting': case 'conduit': case 'beehive': case 'spawner': case 'trial_spawner': case 'vault': pushStation(t, def, x, y, z, tint); return;
     case 'candle': case 'rod':
     case 'sign': case 'hanging_sign': case 'frame': pushWoodcraft(t, def, x, y, z, tint); return;
     case 'shelf': case 'banner': case 'cushion': case 'pot': case 'vase': case 'painting':
@@ -1172,7 +1172,7 @@ function pushStyledBox(t, def, x, y, z, b, tint) {
 }
 
 /** Sorte du shader des postes pour les pancartes et les cadres (TerrainMaterial.js, stationTexel). */
-export const WOOD_KIND = 18;
+export const WOOD_KIND = 21;
 /** Rôles : latte de pancarte, poteau, fer (pitons, taquet), chaîne, planche suspendue, moulure, feutre, moulure dorée. */
 export const WOOD_ROLE = { sboard: 0, spost: 1, siron: 2, schain: 3, shang: 4, fwood: 5, fback: 6 };
 const WOOD_SKIP = { sboard: 0 };
@@ -1197,7 +1197,7 @@ function pushStation(t, def, x, y, z, tint) {
     // Pièces hors du poste (flammes, braises, eau, lave) : leur style habituel.
     if (model.roles[name] === undefined) { pushStyledBox(t, def, x, y, z, b, tint); continue; }
     const alongX = stationEndsX(model, name, b, def.state.facing);
-    pushBox(t, def, x, y, z, b, tint, { skip: model.skip?.[name] ?? 0, pattern: PATTERN.table, variant: (f) => base + stationRole(model, name, f, front, alongX) });
+    pushBox(t, def, x, y, z, b, tint, { skip: model.skip?.[name] ?? 0, pattern: PATTERN.table, variant: (f) => base + stationRole(model, name, f, front, alongX, def.state) });
   }
 }
 
